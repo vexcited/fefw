@@ -16515,7 +16515,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5ac140,452,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5ac140
 5ac310,452,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5ac310
 5ac4e0,456,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5ac4e0
-5ac6c0,452,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5ac6c0
+5ac6c0,676,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5ac6c0
 5ac990,40,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_Unknown11
 5ac9c0,60,verified,src/game/unnamed/b003_1.c,GameHr_5ac9c0
 5aca00,308,verified,src/game/unnamed/b003_1.c,GameHr_5aca00
@@ -19121,7 +19121,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6cdf80,536,verified,src/game/unit.c,Unit_6cdf80
 6ce1c0,944,verified,src/game/unit.c,Unit_6ce1c0
 6ce590,184,verified,src/game/unnamed/b004_2.c,GameHr_6ce590
-6ce660,1988,verified,src/game/unit.c,Unit_6ce660
+6ce660,2116,verified,src/game/unit.c,Unit_6ce660
 6cef00,652,verified,src/game/unit.c,Unit_6cef00
 6cf1c0,472,verified,src/game/unit.c,Unit_6cf1c0
 6cf460,680,verified,src/game/unit.c,Unit_6cf460
@@ -38820,7 +38820,7 @@ cd4140,336,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hu
 cd4290,272,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character15IsPlayingMotionENS_3hub15CharacterHandleE
 cd43a0,352,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character11PauseMotionENS_3hub15CharacterHandleERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEf
 cd4500,348,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character12GetMotionSecENS_3hub15CharacterHandleERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE
-cd4660,540,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd4660
+cd4660,700,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd4660
 cd4920,276,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character12SetPenetrateENS_3hub15CharacterHandleEb
 cd4a40,256,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character7FadeOutENS_3hub15CharacterHandleEf
 cd4b40,260,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character6FadeInENS_3hub15CharacterHandleEf
@@ -43458,7 +43458,7 @@ e52220,88,verified,src/game/combat/gambit_camera_spot_index.c,GambitCameraSpotIn
 e52280,620,verified,src/game/combat/gambit_camera_shake_vec.c,GambitCameraShakeVec_Dispatch
 e524f0,32,verified,src/game/combat/gambit_camera_shake_power.c,GambitCameraShakePower_Dispatch
 e52510,92,verified,src/game/combat/gambit_effect_legion.c,game_combat_GambitEffectLegion_Run
-e52580,124,verified,src/game/combat/gambit_effect_main_chara.c,GambitEffectMainChara_Dispatch
+e52580,284,verified,src/game/combat/gambit_effect_main_chara.c,GambitEffectMainChara_Dispatch
 e526c0,20,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_e526c0m
 e526e0,32,verified,src/game/combat/gambit_blur.c,GambitBlur_Dispatch
 e52700,168,verified,src/game/combat/gambit_run_func.c,GambitRunFunc_Destructor
@@ -49094,8 +49094,8 @@ ff1d50,92,verified,src/game/zview/extrusion_entry_shape.c,ExtrusionEntryShape_Re
 ff1db0,132,verified,src/game/zview/extrusion_entry_shape/result.c,Result_DeletingDestructor
 ff1e40,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 ff1e60,28,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_ff1e60v
-ff1e80,616,verified,src/game/hub/global_hash_util.c,game_hub_GlobalHashUtil_FindFacilityList
-ff21e0,588,verified,src/game/hub/global_hash_util.c,GlobalHashUtil_ff21e0
+ff1e80,716,verified,src/game/hub/global_hash_util.c,game_hub_GlobalHashUtil_FindFacilityList
+ff21e0,592,verified,src/game/hub/global_hash_util.c,GlobalHashUtil_ff21e0
 ff24c0,1196,verified,src/game/hub/global_hash_util.c,GlobalHashUtil_ff24c0
 ff2a00,1280,verified,src/game/hub/global_hash_util.c,GlobalHashUtil_ff2a00
 ff2fc0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::GlobalHashUtil::FindFacilityList()::$_0, void (std::__1::shared_ptr<game::hub::AreaEvent> const&)>::deleting destructor"
@@ -82430,7 +82430,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1869a90,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1869a90m
 1869aa0,352,verified,src/game/facility/shop_menu_item_buy.c,ShopMenuItem_Buy_Unknown82
 1869c00,328,verified,src/game/facility/shop_menu_item_buy.c,ShopMenuItem_Buy_Unknown2
-1869d60,160,verified,src/game/facility/shop_menu_item_buy.c,ShopMenuItem_Buy_Unknown83
+1869d60,344,verified,src/game/facility/shop_menu_item_buy.c,ShopMenuItem_Buy_Unknown83
 1869ec0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1869ec0m
 1869ed0,252,verified,src/game/facility/shop_menu_item_buy.c,ShopMenuItem_Buy_BCall
 1869fd0,332,verified,src/game/facility/shop_menu_item_buy.c,ShopMenuItem_Buy_Unknown69
