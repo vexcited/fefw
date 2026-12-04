@@ -40780,7 +40780,7 @@ d66750,652,verified,src/game/script/hub_event_natives_impl.c,hub_event_PushArran
 d669e0,720,verified,src/game/script/hub_event_natives_impl.c,HubEventNatives_d669e0
 d66da0,812,verified,src/game/script/hub_event_natives_impl.c,HubEventNatives_d66da0
 d67180,928,verified,src/game/script/hub_event_natives_impl.c,HubEventNatives_d67180
-d675c0,616,verified,src/game/script/hub_event_natives_impl.c,HubEventNatives_d675c0
+d675c0,736,verified,src/game/script/hub_event_natives_impl.c,HubEventNatives_d675c0
 d67940,372,verified,src/game/script/hub_event_natives_impl.c,hub_event_SetDestinationOverride
 d67ac0,268,verified,src/game/script/hub_event_natives.cpp,_ZN4game6script3hub5event15GetNearLengthXZENS_3hub15AreaEventHandleERKN4math4Vec3E
 d67bd0,264,verified,src/game/script/hub_event_natives.cpp,_ZN4game6script3hub5event17SetShowAccessIconENS_3hub15AreaEventHandleEb
@@ -52518,7 +52518,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10f03a0,580,verified,src/game/unplaced_11.c,game_10f03a0
 10f0680,556,verified,src/game/unplaced_5.c,game_10f0680
 10f0920,1224,verified,src/game/unplaced_5.c,game_10f0920
-10f0fa0,164,verified,src/game/unnamed/b015_1.c,GameHr_10f0fa0
+10f0fa0,316,verified,src/game/unnamed/b015_1.c,GameHr_10f0fa0
 10f1120,716,verified,src/game/unnamed/e006_3.c,GameHr_10f1120
 10f15b0,248,verified,src/game/unnamed/b015_1.c,GameHr_10f15b0
 10f16c0,776,verified,src/game/unnamed/e006_3.c,GameHr_10f16c0
@@ -82332,7 +82332,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1864060,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1864060v
 1864080,3032,verified,src/game/unplaced_14.c,game_1864080
 1864cd0,372,verified,src/game/unplaced_14.c,game_1864cd0
-1864e60,712,verified,src/game/unplaced_14.c,game_1864e60
+1864e60,796,verified,src/game/unplaced_14.c,game_1864e60
 18651c0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::AnimalPoolMenu::OnInit()::$_0, void (nn::ui2d::Picture*, int)>::deleting destructor"
 18651f0,60,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::AnimalPoolMenu::OnInit()::$_0, void (nn::ui2d::Picture*, int)>::__clone()"
 1865230,16,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::AnimalPoolMenu::OnInit()::$_0, void (nn::ui2d::Picture*, int)>::__clone(__base*)"
