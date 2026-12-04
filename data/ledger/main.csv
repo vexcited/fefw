@@ -68808,7 +68808,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15cb030,8,verified,src/game/game_trivial.cpp,_Z16GameStub_15cb030v
 15cb040,152,verified,src/game/menu/menu_item_leaf_dtors.cpp,_ZN4game4menu12_GLOBAL__N_122EquipMenuItem_UnitItemD0Ev
 15cb0e0,92,verified,src/game/menu/anonymous/equip_menu_item_unit_item.c,EquipMenuItem_UnitItem_Unknown5
-15cb140,2588,verified,src/game/menu/anonymous/unplaced_8.c,game_menu_anonymous_15cb140
+15cb140,3076,verified,src/game/menu/anonymous/unplaced_8.c,game_menu_anonymous_15cb140
 15cbdd0,524,verified,src/game/menu/anonymous/equip_menu_item_unit_item.c,EquipMenuItem_UnitItem_Unknown55
 15cbfe0,352,verified,src/game/menu/anonymous/equip_menu_item_unit_item.c,EquipMenuItem_UnitItem_Unknown58
 15cc140,44,verified,src/game/menu/anonymous/equip_menu_item_unit_item.c,EquipMenuItem_UnitItem_Unknown60
