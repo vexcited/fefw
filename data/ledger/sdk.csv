@@ -32255,7 +32255,6 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7af940,8,verified,src/nnmusl/math/math_errf.c,__math_uflowf
 7af950,20,verified,src/nnmusl/math/math_errf.c,__math_xflowf
 7af970,8,verified,src/nnmusl/math/math_errf.c,__math_oflowf
-7af980,28,verified,src/nnmusl/math/math_errf.c,__math_divzerof
 7af9a0,12,verified,src/nnmusl/math/math_errf.c,__math_invalidf
 7af9b0,1204,verified,src/nnmusl/math/pow.c,pow
 7afee0,912,verified,src/libm/exp_power.cpp,powf

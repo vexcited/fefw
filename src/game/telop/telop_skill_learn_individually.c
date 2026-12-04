@@ -645,7 +645,7 @@ void TelopSkillLearnIndividually_Unknown63(_QWORD* a1, int* a2, char* a3)
           if (v17 != 0) {
             v18 = __dynamic_cast(v17, GameData_212d670[0], GameData_212d690, 0);
             if (v18 != 0) {
-              GameRoutine_156c910(v18, "%d", 1);
+              GameRoutine_156c910(v18, "%d", 1, (unsigned __int8)v12);
             }
           }
           v19 = a1[146];

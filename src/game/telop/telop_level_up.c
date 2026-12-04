@@ -2551,7 +2551,8 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
                 v102 = __dynamic_cast(v101, GameData_212d670[0],
                                       GameData_212d690, 0);
                 if (v102 != 0) {
-                  GameRoutine_156c910(v102, "%d", 1);
+                  GameRoutine_156c910(v102, "%d", 1,
+                                      v53 - v51 < 0 ? v51 - v53 : v53 - v51);
                 }
               }
               v142_.v142 = "L_NumStatus";

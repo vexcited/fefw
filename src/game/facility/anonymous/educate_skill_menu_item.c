@@ -167,7 +167,11 @@ __int64 EducateSkillMenuItem_Unknown55(_DWORD* a1)
               v23 =
                   __dynamic_cast(v22, GameData_212d670[0], GameData_212d690, 0);
               if (v23 != 0) {
-                GameRoutine_156c910(v23, "%d", 1);
+                GameRoutine_156c910(
+                    v23, "%d", 1,
+                    *(unsigned __int16*)((*(__int64**)(*GameData_212c880[0] +
+                                                       64))[a1[24] & 0xFFF] +
+                                         752));
               }
             }
             v24 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 464LL))(a1);

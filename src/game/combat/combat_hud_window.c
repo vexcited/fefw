@@ -566,7 +566,7 @@ __int64 CombatHUDWindow_183e6e0(__int64 result, unsigned int a2)
       if (v16 != 0) {
         v17 = __dynamic_cast(v16, GameData_212d670[0], GameData_212d690, 0);
         if (v17 != 0) {
-          GameRoutine_156c910(v17, "%d", 1);
+          GameRoutine_156c910(v17, "%d", 1, v10);
         }
       }
       GameRoutine_18334c0(v3, v12 & 1, v2, v10, v10, v6);

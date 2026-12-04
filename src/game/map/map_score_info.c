@@ -411,6 +411,8 @@ LABEL_24:
 
 __int64 MapScoreInfo_19aad80(__int64 result)
 {
+  __int64 found;
+  int score;
   int v1;
   __int64 v2;
   __int64 v3;
@@ -427,29 +429,38 @@ __int64 MapScoreInfo_19aad80(__int64 result)
       v4 = "Forces_2";
     }
     GameRoutine_1562680(v3, v4, 1.0);
+    score = 0;
     if (game_GameModeData_instance_ != 0) {
-      game_GameVariableTable_Find(*(_QWORD*)(game_GameModeData_instance_ + 48),
-                                  &game_map_kVariablePlayerScore);
+      found = game_GameVariableTable_Find(
+          *(_QWORD*)(game_GameModeData_instance_ + 48),
+          &game_map_kVariablePlayerScore);
+      if (found != 0) {
+        score = *(int*)(found + 32);
+      }
     }
     result = ui_LayoutAccessor_FindPane(v2 + 40, "T_Num_00");
     if (result != 0) {
       result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
       if (result != 0) {
-        result = GameRoutine_156c910(result, "%d", 1);
+        result = GameRoutine_156c910(result, "%d", 1, score);
       }
     }
     if ((*(_BYTE*)(v2 + 144) & 1) == 0) {
+      score = 0;
       if (game_GameModeData_instance_ != 0) {
-        game_GameVariableTable_Find(
+        found = game_GameVariableTable_Find(
             *(_QWORD*)(game_GameModeData_instance_ + 48),
             &game_map_kVariableEnemyScore);
+        if (found != 0) {
+          score = *(int*)(found + 32);
+        }
       }
       result = ui_LayoutAccessor_FindPane(v2 + 40, "T_Num_01");
       if (result != 0) {
         result =
             __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
         if (result != 0) {
-          return GameRoutine_156c910(result, "%d", 1);
+          return GameRoutine_156c910(result, "%d", 1, score);
         }
       }
     }

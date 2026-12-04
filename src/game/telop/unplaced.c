@@ -2308,7 +2308,7 @@ void game_telop_1766400(__int64 a1, int* a2, _BYTE* a3)
         if (v17 != 0) {
           v18 = __dynamic_cast(v17, GameData_212d670[0], GameData_212d690, 0);
           if (v18 != 0) {
-            GameRoutine_156c910(v18, "%d", 1);
+            GameRoutine_156c910(v18, "%d", 1, *(unsigned __int8*)(v12 + 32));
           }
         }
         GameRoutine_1763490(v16, (__int64)"L_Skill00", *(_QWORD*)(v12 + 48));

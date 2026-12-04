@@ -93,6 +93,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
 
 __int64 MaterialSellMenuItem_Unknown55(_QWORD* a1)
 {
+  int stock;
   __int64 v2;
   __int64 v3;
   __int64* v4;
@@ -152,12 +153,12 @@ __int64 MaterialSellMenuItem_Unknown55(_QWORD* a1)
 
 LABEL_6:
   v5 = (*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
-  GameRoutine_1212520(v5);
+  stock = GameRoutine_1212520(v5);
   v6 = ui_LayoutAccessor_FindPane(v4, "T_StockNum");
   if (v6 != 0) {
     v7 = __dynamic_cast(v6, GameData_212d670[0], GameData_212d690, 0);
     if (v7 != 0) {
-      GameRoutine_156c910(v7, "%d", 1);
+      GameRoutine_156c910(v7, "%d", 1, stock);
     }
   }
   v8 = a1[7];

@@ -520,6 +520,7 @@ LABEL_44:
 
 __int64 FacilityUnitMenu_15e8f40(__int64* a1, _BYTE* a2)
 {
+  __int64 extra;
   __int64* v5;
   __int64 v6;
   __int64 v7;
@@ -589,12 +590,13 @@ __int64 FacilityUnitMenu_15e8f40(__int64* a1, _BYTE* a2)
   GameRoutine_15b7780(a2);
   v17 = *a1;
   ++*((_DWORD*)a1 + 302);
-  (*(void (**)(__int64*))(v17 + 1192))(a1);
+  extra = (*(__int64 (**)(__int64*))(v17 + 1192))(a1);
   v18 = ui_LayoutAccessor_FindPane(a1 + 119, "L_Num/T_Num");
   if (v18 != 0) {
     v19 = __dynamic_cast(v18, GameData_212d670[0], GameData_212d690, 0);
     if (v19 != 0) {
-      GameRoutine_156c910(v19, "%d", 1);
+      GameRoutine_156c910(v19, "%d", 1,
+                          *((_DWORD*)a1 + 302) + (int)(extra & 1));
     }
   }
   return 1;
@@ -625,8 +627,10 @@ _QWORD* game_facility_FacilityUnitMenu_Cancel(_QWORD* a1)
   _QWORD* v22;
   __int64 v23;
   int v24;
-  _QWORD v25[4];
-  _QWORD* v26;
+  struct {
+    _QWORD v25[4];
+    _QWORD* v26;
+  } v25_;
   __int64 v27;
 
   v2 = (__int64*)(a1[149] - 8LL);
@@ -686,10 +690,10 @@ _QWORD* game_facility_FacilityUnitMenu_Cancel(_QWORD* a1)
   LABEL_24:
     v13 = (_QWORD*)a1[29];
     v14 = (_QWORD*)a1[30];
-    result = v25;
-    v25[0] = GameData_205e148;
-    v25[1] = v3;
-    v26 = v25;
+    result = v25_.v25;
+    v25_.v25[0] = GameData_205e148;
+    v25_.v25[1] = v3;
+    v25_.v26 = v25_.v25;
     if (v13 == v14) {
       v17 = nullptr;
     }
@@ -701,10 +705,11 @@ _QWORD* game_facility_FacilityUnitMenu_Cancel(_QWORD* a1)
           if (v16 != 0) {
             v17 = (_DWORD*)v16;
             v27 = v16;
-            if (v26 == nullptr) {
+            if (v25_.v26 == nullptr) {
               GameRoutine_60a310(0, v5);
             }
-            if (((*(__int64 (**)(_QWORD*, __int64*))(*v26 + 48LL))(v26, &v27) &
+            if (((*(__int64 (**)(_QWORD*, __int64*))(*v25_.v26 + 48LL))(
+                     v25_.v26, &v27) &
                  1) != 0) {
               break;
             }
@@ -715,9 +720,9 @@ _QWORD* game_facility_FacilityUnitMenu_Cancel(_QWORD* a1)
           break;
         }
       }
-      result = v26;
-      if (v26 != v25) {
-        if (v26 != nullptr) {
+      result = v25_.v26;
+      if (v25_.v26 != v25_.v25) {
+        if (v25_.v26 != nullptr) {
           v18 = 40;
         LABEL_38:
           result = (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v18))(

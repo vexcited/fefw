@@ -15,7 +15,7 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212e030[4];
 __int64 ExchangeNumMenuItem_Unknown70(__int64 a1);
 __int64 ExchangeNumMenuItem_Unknown71(__int64 a1, int a2);
-__int64 ExchangeNumMenuItem_Unknown72(__int64 a1);
+__int64 ExchangeNumMenuItem_Unknown72(__int64 a1, int a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -95,7 +95,7 @@ __int64 ExchangeNumMenuItem_Unknown71(__int64 a1, int a2)
   return result;
 }
 
-__int64 ExchangeNumMenuItem_Unknown72(__int64 a1)
+__int64 ExchangeNumMenuItem_Unknown72(__int64 a1, int a2)
 {
   __int64 result;
   __int64 v3;
@@ -114,7 +114,7 @@ __int64 ExchangeNumMenuItem_Unknown72(__int64 a1)
         if (v5 != 0) {
           v6 = __dynamic_cast(v5, GameData_212d670[0], GameData_212d690, 0);
           if (v6 != 0) {
-            GameRoutine_156c910(v6, "%d", 1);
+            GameRoutine_156c910(v6, "%d", 1, a2);
           }
         }
         result = ui_LayoutAccessor_FindAlignment(v3, "A_Num");

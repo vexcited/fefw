@@ -6702,6 +6702,7 @@ __int64 GameHr_137aea0(__int64 a1, const char* a2, const char* a3)
 
 __int64 GameHr_137b040(__int64 a1)
 {
+  int turn;
   char v1;
   __int64 v2;
   __int64 v3;
@@ -6745,37 +6746,37 @@ __int64 GameHr_137b040(__int64 a1)
   if (*(_DWORD*)(a1 + 876) != 0) {
     GameRoutine_1560ec0(a1 + 168, "Turn_Bg", 1);
     GameRoutine_1560ec0(a1 + 168, "N_Turn", 1);
-    (*(void (**)(__int64))(*(_QWORD*)a1 + 440LL))(a1);
+    turn = (*(int (**)(__int64))(*(_QWORD*)a1 + 440LL))(a1);
     v10 = GameRoutine_155f480(a1 + 168, "T_Turn_Num");
     if (v10 != 0) {
       v11 = GameRoutine_1a0a6c0(v10, GameData_212d670[0], GameData_212d690, 0);
       if (v11 != 0) {
-        GameRoutine_156c910(v11, "%d", 1);
+        GameRoutine_156c910(v11, "%d", 1, turn);
       }
     }
-    (*(void (**)(__int64))(*(_QWORD*)a1 + 440LL))(a1);
+    turn = (*(int (**)(__int64))(*(_QWORD*)a1 + 440LL))(a1);
     v12 = GameRoutine_155f480(a1 + 168, "T_Turn_Num_Overlay");
     if (v12 != 0) {
       v13 = GameRoutine_1a0a6c0(v12, GameData_212d670[0], GameData_212d690, 0);
       if (v13 != 0) {
-        GameRoutine_156c910(v13, "%d", 1);
+        GameRoutine_156c910(v13, "%d", 1, turn);
       }
     }
-    (*(void (**)(__int64))(*(_QWORD*)a1 + 448LL))(a1);
+    turn = (*(int (**)(__int64))(*(_QWORD*)a1 + 448LL))(a1);
     v14 = GameRoutine_155f480(a1 + 168, "T_Turn_MaxNum");
     if (v14 != 0) {
       v15 = GameRoutine_1a0a6c0(v14, GameData_212d670[0], GameData_212d690, 0);
       if (v15 != 0) {
-        GameRoutine_156c910(v15, "%d", 1);
+        GameRoutine_156c910(v15, "%d", 1, turn);
       }
     }
-    (*(void (**)(__int64))(*(_QWORD*)a1 + 448LL))(a1);
+    turn = (*(int (**)(__int64))(*(_QWORD*)a1 + 448LL))(a1);
     result = GameRoutine_155f480(a1 + 168, "T_Turn_MaxNum_Overlay");
     if (result != 0) {
       result =
           GameRoutine_1a0a6c0(result, GameData_212d670[0], GameData_212d690, 0);
       if (result != 0) {
-        return GameRoutine_156c910(result, "%d", 1);
+        return GameRoutine_156c910(result, "%d", 1, turn);
       }
     }
   }

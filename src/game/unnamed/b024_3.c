@@ -229,7 +229,7 @@ __int64 GameHr_183e230(__int64 a1)
     if (v11 != 0) {
       v12 = GameRoutine_1a0a6c0(v11, GameData_212d670[0], GameData_212d690, 0);
       if (v12 != 0) {
-        GameRoutine_156c910(v12, "%d", 1);
+        GameRoutine_156c910(v12, "%d", 1, v10);
       }
     }
     GameRoutine_18334c0(a1, 1, v5 & 1, v10, v4, v6);
@@ -263,7 +263,7 @@ __int64 GameHr_183e230(__int64 a1)
     if (v20 != 0) {
       v21 = GameRoutine_1a0a6c0(v20, GameData_212d670[0], GameData_212d690, 0);
       if (v21 != 0) {
-        GameRoutine_156c910(v21, "%d", 1);
+        GameRoutine_156c910(v21, "%d", 1, v19);
       }
     }
     GameRoutine_18334c0(a1, 0, (v5 & 1) == 0, v19, v14, v15);

@@ -22,7 +22,7 @@ __int64 ChangeNumMenuItem_17116e0(__int64 a1);
 __int64 ChangeNumMenuItem_17117b0(__int64 a1);
 __int64 ChangeNumMenuItem_1711830(__int64 a1);
 __int64 ChangeNumMenuItem_17119f0(__int64 a1, char a2);
-__int64 ChangeNumMenuItem_Unknown72(__int64 a1);
+__int64 ChangeNumMenuItem_Unknown72(__int64 a1, int a2);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
@@ -680,7 +680,7 @@ __int64 ChangeNumMenuItem_1711bd0(_DWORD* a1, char a2)
   return 0;
 }
 
-__int64 ChangeNumMenuItem_Unknown72(__int64 a1)
+__int64 ChangeNumMenuItem_Unknown72(__int64 a1, int a2)
 {
   __int64 result;
   __int64 v3;
@@ -697,7 +697,7 @@ __int64 ChangeNumMenuItem_Unknown72(__int64 a1)
           result =
               __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
           if (result != 0) {
-            result = GameRoutine_156c910(result, "%d", 1);
+            result = GameRoutine_156c910(result, "%d", 1, a2);
           }
         }
       }

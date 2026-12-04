@@ -4609,24 +4609,26 @@ __int64 GameHr_17be200(__int64 result)
 
 __int64 GameHr_17c0750(__int64 result, __int16* a2, __int16* a3)
 {
+  int turns;
   __int64 v3;
   __int64 v4;
   __int64 v5;
 
   if (a2[1] * *a2 * a2[2] != 0 && a3[1] * *a3 * a3[2] != 0) {
     v3 = result;
+    turns = 0;
     if (((__int64)a2[1] << 24) + ((__int64)*a2 << 32) + ((__int64)a2[2] << 18) +
             ((__int64)a2[3] << 12) + ((__int64)a2[4] << 6) + a2[5] <=
         (unsigned __int64)(((__int64)a3[1] << 24) + ((__int64)*a3 << 32) +
                            ((__int64)a3[2] << 18) + ((__int64)a3[3] << 12) +
                            ((__int64)a3[4] << 6) + a3[5])) {
-      GameRoutine_70e760(a2, a3);
+      turns = GameRoutine_70e760(a2, a3);
     }
     v4 = GameRoutine_155f480(v3, "T_TurnNum");
     if (v4 != 0) {
       v5 = GameRoutine_1a0a6c0(v4, GameData_212d670[0], GameData_212d690, 0);
       if (v5 != 0) {
-        GameRoutine_156c910(v5, "%d", 1);
+        GameRoutine_156c910(v5, "%d", 1, turns);
       }
     }
     result = GameRoutine_1563e00(v3, "A_Remaining");

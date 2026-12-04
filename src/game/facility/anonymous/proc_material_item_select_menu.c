@@ -549,7 +549,9 @@ __int64 ProcMaterialItemSelectMenu_Unknown141(__int64 a1)
   if (result != 0) {
     result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
     if (result != 0) {
-      return GameRoutine_156c910(result, "%d", 1);
+      return GameRoutine_156c910(
+          result, "%d", 1,
+          (int)((*(_QWORD*)(a1 + 1112) - *(_QWORD*)(a1 + 1104)) >> 3));
     }
   }
   return result;

@@ -53,6 +53,8 @@ __int64 game_facility_anonymous_ReinforceSkillMenuItem_ACall(__int64 a1);
 
 __int64 ReinforceSkillMenuItem_Unknown55(_DWORD* a1)
 {
+  __int64 next;
+  int cost;
   int v2;
   int v3;
   void (**v4)(_DWORD*);
@@ -178,7 +180,20 @@ __int64 ReinforceSkillMenuItem_Unknown55(_DWORD* a1)
               v24 =
                   __dynamic_cast(v23, GameData_212d670[0], GameData_212d690, 0);
               if (v24 != 0) {
-                GameRoutine_156c910(v24, "%d", 1);
+                // The cost is the level of the skill this one reinforces into.
+                next = *(__int64*)((*(__int64**)(*GameData_212c880[0] +
+                                                 64))[a1[24] & 0xFFF] +
+                                   24);
+                cost =
+                    (*(_DWORD*)(next + 8) & 0xFFF) != 0
+                        ? *(unsigned __int16*)((*(__int64**)(*GameData_212c880
+                                                                 [0] +
+                                                             64))
+                                                   [*(_DWORD*)(next + 8) &
+                                                    0xFFF] +
+                                               728)
+                        : 0;
+                GameRoutine_156c910(v24, "%d", 1, cost);
               }
             }
             v25 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 464LL))(a1);

@@ -220,6 +220,7 @@ __int64* BattleInfoStatus_19ad4e0(__int64 a1)
 
 __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4)
 {
+  const char* percent;
   __int64* result;
   __int64* v9;
   __int64 v11;
@@ -289,9 +290,9 @@ __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4)
         v15_.v30 = 8;
         v15_.v16 = -65529;
         v15_.v17 = -65528;
-        GameRoutine_a4dbe0(v11, "MID_Sys_Percent", 0, v15_.v15);
-        result = (__int64*)GameRoutine_156c910(v9, "%d%s", 2,
-                                               (const char*)(unsigned int)a3);
+        percent = (const char*)GameRoutine_a4dbe0(v11, "MID_Sys_Percent", 0,
+                                                  v15_.v15);
+        result = (__int64*)GameRoutine_156c910(v9, "%d%s", 2, a3, percent);
       }
     }
     if ((a4 & 1) != 0) {

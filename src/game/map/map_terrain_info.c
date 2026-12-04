@@ -4461,7 +4461,7 @@ __int64 MapTerrainInfo_1827f00(__int64 a1, int a2, int a3, char a4)
     if (v14 != 0) {
       v15 = __dynamic_cast(v14, GameData_212d670[0], GameData_212d690, 0);
       if (v15 != 0) {
-        GameRoutine_156c910(v15, "%d", 1);
+        GameRoutine_156c910(v15, "%d", 1, a3 < 0 ? -a3 : a3);
       }
     }
     result = ui_LayoutAccessor_FindAlignment(v8, "A_Num");

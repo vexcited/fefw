@@ -211,8 +211,8 @@ __int64 FloatingHelp_18a4560(__int64 a1, int a2)
         v19_.v24 = -65528;
         v16 =
             (const char*)GameRoutine_a4dbe0(v15, "MID_Sys_Plus", 0, &v19_.v19);
-        game_util_Format("%s%d", v16, a2);
-        result = GameRoutine_156c910(v14, "%s", (_BYTE*)((_UNKNOWN*)0x0LL) + 1);
+        result = GameRoutine_156c910(v14, "%s", 1,
+                                     game_util_Format("%s%d", v16, a2));
         if (v14 == 0) {
         LABEL_19:
           if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
@@ -231,7 +231,7 @@ __int64 FloatingHelp_18a4560(__int64 a1, int a2)
         goto LABEL_19;
       }
     }
-    result = GameRoutine_156c910(v14, "%d", 1);
+    result = GameRoutine_156c910(v14, "%d", 1, a2);
     if (v14 == 0) {
       goto LABEL_19;
     }

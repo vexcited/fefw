@@ -894,7 +894,8 @@ __int64 ProcItemShopMenu_Unknown141(_QWORD* a1)
   if (result != 0) {
     result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
     if (result != 0) {
-      return GameRoutine_156c910(result, "%d", 1);
+      return GameRoutine_156c910(result, "%d", 1,
+                                 (int)((a1[142] - a1[141]) >> 3));
     }
   }
   return result;

@@ -501,7 +501,7 @@ __int64 ProcObeliskDepositoryTransporterMenu_Unknown141(__int64 a1)
   if (result != 0) {
     result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
     if (result != 0) {
-      return GameRoutine_156c910(result, "%d", 1);
+      return GameRoutine_156c910(result, "%d", 1, v38);
     }
   }
   return result;
