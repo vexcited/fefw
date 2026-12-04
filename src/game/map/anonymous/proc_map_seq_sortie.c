@@ -149,9 +149,11 @@ __int64 game_map_anonymous_ProcMapSeqSortie_PickCursorTick(
   __int64 v66;
   int v67;
   int v68;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v69[4];
     _QWORD* v70;
+    char gap40_[160];
   } v69_;
 
   v9 = *(_DWORD*)(a1 + 216);

@@ -25,7 +25,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 EquipMenuItem_ItemExchange_15c9400_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "EquipMenuItem_ItemExchange_15c9400");
-__int64 ExchangeMenu_15c7680(void);
+__int64 ExchangeMenu_15c7680(__int64);
 __int64 GameRoutine_15de9d0(_QWORD, _QWORD);
 __int64 GameRoutine_15dea90(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
@@ -117,7 +117,7 @@ __int64 EquipMenuItem_ItemExchange_Unknown5(__int64 a1)
     return 1;
   }
   if ((*(_BYTE*)(*(_QWORD*)(a1 + 96) + 356LL) & 1) != 0) {
-    v5 = ExchangeMenu_15c7680();
+    v5 = ExchangeMenu_15c7680((*(_QWORD*)(a1 + 96)));
     if (v5 != 0) {
       v6 = v5;
       if (((*(__int64 (**)(__int64))(*(_QWORD*)v5 + 480LL))(v5) & 1) != 0) {
@@ -271,9 +271,11 @@ __int64 game_menu_anonymous_EquipMenuItem_ItemExchange_ACall(__int64 a1)
   unsigned int v93;
   int v94;
   _QWORD v95[2];
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v96[4];
     _QWORD* v97;
+    char gap40_[160];
   } v96_;
 
   v1 = *(int*)(a1 + 40);
