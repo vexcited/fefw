@@ -16909,7 +16909,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5d6260,968,verified,src/nn/vfx/unplaced_3.c,nn_vfx_5d6260
 5d66c0,600,verified,src/nn/vfx/unplaced_3.c,nn_vfx_5d66c0
 5d6960,324,verified,src/nn/vfx/unplaced_6.c,nn_vfx_5d6960
-5d6ac0,2436,verified,src/nn/vfx/unplaced.c,nn_vfx_5d6ac0
+5d6ac0,2456,verified,src/nn/vfx/unplaced.c,nn_vfx_5d6ac0
 5d7520,428,verified,src/nn/vfx/unplaced_10.c,nn_vfx_5d7520
 5d76e0,320,verified,src/game/unnamed/r001_0.c,GameHr_5d76e0
 5d7840,296,verified,src/nn/vfx/unplaced_3.c,nn_vfx_5d7840
@@ -36613,7 +36613,7 @@ be2ec0,1456,verified,src/game/templates/unplaced_3.c,game_templates_be2ec0
 be34a0,892,verified,src/game/templates/unplaced_3.c,game_templates_be34a0
 be3840,1236,verified,src/wld/material_anim_module.c,MaterialAnimModule_be3840
 be3d60,904,verified,src/wld/material_anim_module.c,wld_MaterialAnimModule_LoadAnimAsync
-be4120,980,verified,src/wld/material_anim_module.c,MaterialAnimModule_Destructor
+be4120,1088,verified,src/wld/material_anim_module.c,MaterialAnimModule_Destructor
 be45e0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xbe45e0
 be4640,6520,verified,src/wld/material_anim_module.c,MaterialAnimModule_Unknown5
 be6200,312,verified,src/wld/material_anim_module.c,MaterialAnimModule_be6200
@@ -39963,7 +39963,7 @@ d19410,604,verified,src/game/zview/character_anim.c,CharacterAnim_Destructor
 d19670,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd19670
 d196c0,476,verified,src/memory/unplaced_18.c,memory_d196c0
 d198c0,840,verified,src/game/zview/unplaced_4.c,game_zview_d198c0
-d19c40,684,verified,src/game/unnamed/b011_1.c,GameHr_d19c40
+d19c40,820,verified,src/game/unnamed/b011_1.c,GameHr_d19c40
 d19fc0,716,verified,src/game/unnamed/b011_1.c,GameHr_d19fc0
 d1a2a0,904,verified,src/game/zview/character_model.c,CharacterModel_d1a2a0
 d1a690,884,verified,src/game/zview/unplaced_4.c,game_zview_d1a690
@@ -67709,7 +67709,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15a4990,1588,verified,src/game/gameui/unplaced.c,game_gameui_15a4990
 15a5020,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setBattleStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, (anonymous namespace)::BattleStatusElements const&, (anonymous namespace)::BattleStatusElements const&, game::Unit const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::target(std::type_info const&)"
 15a5040,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setBattleStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, (anonymous namespace)::BattleStatusElements const&, (anonymous namespace)::BattleStatusElements const&, game::Unit const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::target_type()"
-15a5060,2940,verified,src/game/unnamed/b020_1.c,GameHr_15a5060
+15a5060,2960,verified,src/game/unnamed/b020_1.c,GameHr_15a5060
 15a5ce0,680,verified,src/game/unnamed/b020_1.c,GameHr_15a5ce0
 15a6060,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 15a6080,2924,verified,src/game/unnamed/b020_1.c,GameHr_15a6080
