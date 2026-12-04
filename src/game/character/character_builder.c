@@ -245,9 +245,11 @@ __int64 GameHr_10e8690(_QWORD*);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameHr_d31080(__int64 result);
 __int64 CharacterBuilder_Unknown5(__int64 a1);
-__int64 GameRoutine_1085a10(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64
-game_character_CharacterBuilder_PickGroundWide_lambda0_Invoke(__int64 a1,
+__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
+                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+game_character_CharacterBuilder_PickGroundWide_lambda0_Invoke(PSEUDO_X8 x8_,
+                                                              __int64 a1,
                                                               int8x16_t* a2);
 
 __int64 CharacterBuilder_Destructor(_QWORD* a1)
@@ -6414,9 +6416,9 @@ float game_character_CharacterBuilder_SetDitherAlpha_lambda1_Invoke(__int64 a1,
   return result;
 }
 
-__int64
-
-game_character_CharacterBuilder_PickGroundWide_lambda0_Invoke(__int64 a1,
+__attribute__((swiftcall)) void
+game_character_CharacterBuilder_PickGroundWide_lambda0_Invoke(PSEUDO_X8 x8_,
+                                                              __int64 a1,
                                                               int8x16_t* a2)
 {
   int8x16_t v2;
@@ -6436,7 +6438,7 @@ game_character_CharacterBuilder_PickGroundWide_lambda0_Invoke(__int64 a1,
   LANES128(v2).n128_u32[1] = -1027080192;
   LANES128(v2).n128_u64[1] = *((_QWORD*)&v5 + 1);
   v7 = v2;
-  return GameRoutine_1085a10(v4, &v8, &v7, v3);
+  GameRoutine_1085a10(x8_, v4, &v8, &v7, v3);
 }
 
 #pragma GCC visibility pop
