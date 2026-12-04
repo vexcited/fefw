@@ -21029,6 +21029,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 771b60,16,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game6combat12CombatRecordENS_9allocatorIS3_EEED2Ev
 771b70,92,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game6combat12CombatRecordENS_9allocatorIS3_EEED0Ev
 771bd0,1228,verified,src/game/map/anonymous/proc_unit_blaze_on.c,ProcUnitBlazeOn_771bd0
+771be0,44,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game6combat12CombatRecordENS_9allocatorIS3_EEE21__on_zero_shared_weakEv
 7720f0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::ProcUnitBlazeOn::TryCombat()::'lambda1'(game::ProcInst*), void (game::ProcInst*)>::deleting destructor"
 772120,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::ProcUnitBlazeOn::TryCombat()::'lambda1'(game::ProcInst*), void (game::ProcInst*)>::__clone()"
 772170,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::ProcUnitBlazeOn::TryCombat()::'lambda1'(game::ProcInst*), void (game::ProcInst*)>::__clone(__base*)"
