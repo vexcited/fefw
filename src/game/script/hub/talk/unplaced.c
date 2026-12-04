@@ -15,7 +15,7 @@ __int64 HubTalkNatives_e14270(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-char* GameRoutine_a4dbe0(__int64, unsigned __int8*, char);
+char* GameRoutine_a4dbe0(__int64, unsigned __int8*, char, void*);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 (*GameData_1fe2c00[])();
 extern __int64 (*GameData_1fe2c80[])();
@@ -521,7 +521,7 @@ LABEL_9:
     v98_.v100 = 0xFFFF0006FFFF0005LL;
     v98_.v114 = 8;
     v98_.v101 = (__int64**)0xFFFF0008FFFF0007LL;
-    v35 = GameRoutine_a4dbe0(v34, v24, 0),
+    v35 = GameRoutine_a4dbe0(v34, v24, 0, v98_.v98),
     v45 = COERCE_AS(__typeof__(v45),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v87 = COERCE_AS(__typeof__(v87),

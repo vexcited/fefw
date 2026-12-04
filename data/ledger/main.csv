@@ -39968,7 +39968,7 @@ d19c40,820,verified,src/game/unnamed/b011_1.c,GameHr_d19c40
 d19fc0,716,verified,src/game/unnamed/b011_1.c,GameHr_d19fc0
 d1a2a0,904,verified,src/game/zview/character_model.c,CharacterModel_d1a2a0
 d1a690,884,verified,src/game/zview/unplaced_4.c,game_zview_d1a690
-d1aa20,1992,verified,src/game/unnamed/r004_0.c,GameHr_d1aa20
+d1aa20,2064,verified,src/game/unnamed/r004_0.c,GameHr_d1aa20
 d1b2a0,292,verified,src/game/unnamed/b011_0.c,GameHr_d1b2a0
 d1b3e0,576,verified,src/game/unnamed/b011_0.c,GameHr_d1b3e0
 d1b660,380,verified,src/game/zview/character_model.c,CharacterModel_d1b660
@@ -41412,7 +41412,7 @@ da5fe0,448,verified,src/game/hub/anonymous/proc_hub_seq_field_kill.c,ProcHubSeqF
 da61b0,180,verified,src/game/hub/anonymous/proc_hub_seq_encounter_base.c,ProcHubSeqEncounterBase_DeletingDestructor
 da6270,80,verified,src/game/unnamed/r004_1.c,GameHr_da6270
 da62c0,128,verified,src/game/unnamed/b011_2.c,GameHr_da62c0
-da6360,1512,verified,src/game/hub/anonymous/unplaced_4.c,game_hub_anonymous_da6360
+da6360,1516,verified,src/game/hub/anonymous/unplaced_4.c,game_hub_anonymous_da6360
 da69d0,160,verified,src/game/hub/anonymous/unplaced.c,game_hub_anonymous_da69d0
 da6aa0,124,verified,src/game/unnamed/b011_2.c,GameHr_da6aa0
 da6b30,180,verified,src/game/unnamed/r004_0.c,GameHr_da6b30
@@ -42411,7 +42411,7 @@ e07410,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 e07460,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ObjectControllerAccessDropItem::InitializeImpl()::$_0, void ()>::__clone(__base*)"
 e07480,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ObjectControllerAccessDropItem::InitializeImpl()::$_0, void ()>::destroy()"
 e07490,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ObjectControllerAccessDropItem::InitializeImpl()::$_0, void ()>::destroy_deallocate()"
-e074a0,1160,verified,src/game/hub/object_controller_access_drop_item.c,game_hub_ObjectControllerAccessDropItem_InitializeImpl_lambda0_Invoke
+e074a0,1248,verified,src/game/hub/object_controller_access_drop_item.c,game_hub_ObjectControllerAccessDropItem_InitializeImpl_lambda0_Invoke
 e079b0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ObjectControllerAccessDropItem::InitializeImpl()::$_0, void ()>::target(std::type_info const&)"
 e079d0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ObjectControllerAccessDropItem::InitializeImpl()::$_0, void ()>::target_type()"
 e079e0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_e079e0v
@@ -42550,7 +42550,7 @@ e12530,184,verified,src/game/script/hub_talk_natives.cpp,_ZN4game6script3hub4tal
 e12600,920,verified,src/game/script/hub_talk_natives.cpp,_ZN4game6script3hub4talk16CreateTalkWindowERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
 e129c0,180,verified,src/game/script/hub_talk_natives.cpp,_ZN4game6script3hub4talk18IsActiveSelectMenuEv
 e12a80,180,verified,src/game/script/hub_talk_natives.cpp,_ZN4game6script3hub4talk19IsYesNoDialogResultEv
-e12b40,1780,verified,src/game/script/hub/talk/unplaced.c,game_script_hub_talk_e12b40
+e12b40,1940,verified,src/game/script/hub/talk/unplaced.c,game_script_hub_talk_e12b40
 e13380,400,verified,src/game/unnamed/b012_0.c,GameHr_e13380
 e13510,224,verified,src/game/script/hub_talk_natives.cpp,_ZN4game6script3hub4talk15ShowYesNoDialogERKN2as6stringES6_
 e135f0,224,verified,src/game/script/hub_talk_natives.cpp,_ZN4game6script3hub4talk18ShowYesNoDialogArgERKN2as6stringES6_
@@ -42985,7 +42985,7 @@ e35ad0,96,verified,src/game/combat/legion_stack_delay.c,LegionStackDelay_Unknown
 e35b30,16,verified,src/game/combat/legion_stack_delay.c,LegionStackDelay_Unknown5
 e35e80,436,verified,src/game/combat/legion_stack_approach.c,LegionStackApproach_Unknown2
 e36040,108,verified,src/game/combat/legion_stack_approach.c,LegionStackApproach_Unknown4
-e360c0,396,verified,src/game/combat/legion_stack_approach.c,LegionStackApproach_Unknown5
+e360c0,620,verified,src/game/combat/legion_stack_approach.c,LegionStackApproach_Unknown5
 e36330,332,verified,src/game/combat/legion_stack_move_to.c,LegionStackMoveTo_Unknown2
 e36480,156,verified,src/game/combat/legion_stack_move_to.c,LegionStackMoveTo_Unknown4
 e36520,24,verified,src/game/combat/legion_stack_move_to.c,LegionStackMoveTo_Unknown5
@@ -46790,7 +46790,7 @@ f41c50,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 f41c70,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatTransparent::Tick()::$_1, void (game::combat::CombatLegion*)>::target_type()"
 f41c80,580,verified,src/game/unnamed/e005_3.c,GameHr_f41c80
 f41f00,312,verified,src/game/unnamed/e005_3.c,GameHr_f41f00
-f42060,260,verified,src/game/unnamed/e005_3.c,GameHr_f42060
+f42060,272,verified,src/game/unnamed/e005_3.c,GameHr_f42060
 f421a0,104,verified,src/game/map/map_singletons.cpp,_ZN4game3map2zv11AreaBarrierD2Ev
 f42210,140,verified,src/game/map/map_singletons.cpp,_ZN4game3map2zv11AreaBarrierD0Ev
 f422a0,340,verified,src/game/unplaced_4.c,game_f422a0
@@ -56243,7 +56243,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1226760,352,verified,src/game/map/history/impl.c,Impl_1226760
 12268e0,188,verified,src/game/map/history/impl.c,Impl_Destructor_12268e0
 1226d70,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1226d70
-1226dc0,112,verified,src/game/map/history/anonymous/impl.c,game_map_history_anonymous_Impl_RegisterAll
+1226dc0,236,verified,src/game/map/history/anonymous/impl.c,game_map_history_anonymous_Impl_RegisterAll
 1226ec0,956,verified,src/game/unnamed/b017_0.c,GameHr_1226ec0
 12272a0,564,verified,src/game/unnamed/b017_0.c,GameHr_12272a0
 12274e0,436,verified,src/game/unnamed/b017_0.c,GameHr_12274e0
