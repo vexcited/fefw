@@ -93,6 +93,8 @@ NNMUSL_LIBM_HIDDEN double __math_invalid(double x);
 NNMUSL_LIBM_HIDDEN float __math_invalidf(float x);
 NNMUSL_LIBM_HIDDEN float __math_oflowf(uint32_t sign);
 NNMUSL_LIBM_HIDDEN float __math_uflowf(uint32_t sign);
+NNMUSL_LIBM_HIDDEN float __math_xflowf(uint32_t sign, float y);
+NNMUSL_LIBM_HIDDEN float __math_divzerof(uint32_t sign);
 
 double round(double x);
 double fma(double x, double y, double z);
@@ -133,6 +135,12 @@ static inline float eval_as_float(float x)
 
 // nnmusl barriers are empty asm statements, they never spill to the stack.
 static inline double fp_barrier(double x)
+{
+  __asm__ __volatile__("" : "+w"(x));
+  return x;
+}
+
+static inline float fp_barrierf(float x)
 {
   __asm__ __volatile__("" : "+w"(x));
   return x;

@@ -88732,7 +88732,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19fc500,136,verified,src/game/map/map_chip.cpp,_ZN4game3map7MapChipD0Ev
 19fc590,4,verified,src/game/map/map_chip.cpp,_ZN4game3map7MapChip5SetupERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEEi
 19fc5a0,20,verified,src/game/unnamed/b027_0.c,GameHr_19fc5a0
-19fc5c0,5272,verified,src/game/unnamed/b027_1.c,GameHr_19fc5c0
+19fc5c0,5696,verified,src/game/unnamed/b027_1.c,GameHr_19fc5c0
 1a006e0,1004,verified,src/game/unnamed/b027_1.c,GameHr_1a006e0
 1a00ae0,904,verified,src/game/unnamed/b027_1.c,GameHr_1a00ae0
 1a00e90,568,verified,src/game/map/unplaced_4.c,game_map_1a00e90
