@@ -83,7 +83,7 @@ f60,148,verified,src/game/unnamed/b000_0.c,GameHr_f60
 7aa0,892,verified,src/game/unnamed/e000_0.c,GameHr_7aa0
 7f00,80,verified,src/timeline/value.cpp,_ZN8timeline11InputStream3GetEv
 7f50,268,verified,src/timeline/value_impl.c,Value_7f50
-8060,1384,verified,src/timeline/unplaced_4.c,timeline_8060
+8060,1476,verified,src/timeline/unplaced_4.c,timeline_8060
 86a0,2604,verified,src/timeline/unplaced_2.c,timeline_86a0
 9220,1188,verified,src/game/unnamed/r000_0.c,GameHr_9220
 98c0,1428,verified,src/game/unnamed/b000_0.c,GameHr_98c0
@@ -17985,7 +17985,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 63b370,56,verified,src/fs/unplaced_10.c,fs_63b370
 63b420,740,verified,src/fs/unplaced_2.c,fs_63b420
 63b800,1524,verified,src/game/unnamed/b004_2.c,GameHr_63b800
-63be60,532,verified,src/fs/unplaced.c,fs_63be60
+63be60,580,verified,src/fs/unplaced.c,fs_63be60
 63c1a0,572,verified,src/game/unnamed/b004_2.c,GameHr_63c1a0
 63c3f0,24,verified,src/game/unnamed/b004_1.c,GameHr_63c3f0
 63c410,352,verified,src/fs/unplaced.c,fs_63c410
@@ -18115,7 +18115,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 64c1a0,12,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_64c1a0mm
 64c1b0,684,verified,src/gfx/anonymous/root_render_task.c,RootRenderTask_Unknown3
 64c460,1036,verified,src/game/unplaced_13.c,game_64c460
-64c980,1620,verified,src/game/unplaced_9.c,game_64c980
+64c980,1628,verified,src/game/unplaced_9.c,game_64c980
 64d0e0,1392,verified,src/game/unplaced_9.c,game_64d0e0
 64d6c0,404,verified,src/game/unnamed/b004_1.c,GameHr_64d6c0
 64d860,408,verified,src/game/unnamed/b004_1.c,GameHr_64d860
@@ -59229,7 +59229,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1311ce0,1456,verified,src/game/unnamed/r007_0.c,GameHr_1311ce0
 13122a0,2220,verified,src/game/playreport/manager.c,Manager_13122a0
 1312b50,780,verified,src/game/unnamed/r007_0.c,GameHr_1312b50
-1312e60,2744,verified,src/game/playreport/manager.c,Manager_1312e60
+1312e60,2884,verified,src/game/playreport/manager.c,Manager_1312e60
 1313aa0,4,verified,src/game/gmap/spot_mgr.cpp,_ZNSt3__110__function6__baseIFvPN4game4gmap4SpotEEED2Ev
 1313ab0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::playreport::(anonymous namespace)::GetReconstructionRate()::$_0, void (game::gmap::Spot*)>::deleting destructor"
 1313ae0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::playreport::(anonymous namespace)::GetReconstructionRate()::$_0, void (game::gmap::Spot*)>::__clone()"
@@ -77131,7 +77131,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 176e460,952,verified,src/game/telop/telop_subquest_result.c,game_telop_TelopSubquestResult_CreateBind
 176e820,232,verified,src/game/telop/unplaced_14.c,game_telop_176e820
 176e920,112,verified,src/game/telop/telop_results.cpp,_ZN4game5telop19TelopSubquestResult9Unknown56Ev
-176e9a0,1540,verified,src/game/telop/telop_subquest_result.c,TelopSubquestResult_Unknown57
+176e9a0,1544,verified,src/game/telop/telop_subquest_result.c,TelopSubquestResult_Unknown57
 176f020,1864,verified,src/game/telop/unplaced_14.c,game_telop_176f020
 176f810,112,verified,src/game/telop/telop_results.cpp,_ZN4game5telop20TelopSidestoryResult9Unknown56Ev
 176f880,812,verified,src/game/telop/telop_sidestory_result.c,TelopSidestoryResult_Unknown57
@@ -78906,7 +78906,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17cf2d0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 17cf2f0,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3map12MapSkillInfoELb0EED2Ev
 17cf330,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3map12MapSkillInfoELb0EED0Ev
-17cf3a0,508,verified,src/game/unnamed/b024_0.c,GameHr_17cf3a0
+17cf3a0,744,verified,src/game/unnamed/b024_0.c,GameHr_17cf3a0
 17cf6a0,1344,verified,src/game/unnamed/b024_1.c,GameHr_17cf6a0
 17cfc30,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x17cfc30
 17cfc80,156,verified,src/game/talk/proc_talk_log_menu.c,ProcTalkLogMenu_17cfc80
