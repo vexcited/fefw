@@ -8,7 +8,6 @@ _QWORD* GameRoutine_658c00(_QWORD* result);
 __int64* GameRoutine_64dfe0(__int64* result, __int64*);
 __int64 CharacterBuilder_1084780(__int64 result);
 __int64 Cursor_734a80(__int64, __int64*);
-__int64 GameRoutine_76de80(__int64);
 __int64 IRoute_751080(unsigned int*, __int64);
 __int64 IRoute_751300(unsigned int*, __int64);
 __int64 UnitActor_819f40(__int64);
@@ -19,6 +18,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __int64 snd_startSlotVolume_100b50(int*, __int64, float);
 double snd_getDefineValue(unsigned __int8*);
+extern _UNKNOWN* GameData_212cf50;
 extern _UNKNOWN* GameData_21d21b8;
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_map_anonymous_ProcUnitAction_vtable[])();
@@ -52,6 +52,9 @@ void Cursor_730ff0(__int64, __int128*);
 void GameRoutine_9a4ec0(__int64, __int64, long double*);
 void UnitActor_81d540(__int64, long double);
 void ProcUnitMove_Unknown2(__int64 a1);
+int ProcUnitMove_StepPath(__int64 a1);
+__int64 game_map_IRoute_TryGetEncountPos(__int64 a1, unsigned int* a2,
+                                         unsigned int* a3, __int64 a4);
 
 _QWORD* ProcUnitMove_Destructor(__int64 a1)
 {
@@ -112,7 +115,7 @@ _QWORD* ProcUnitMove_Destructor(__int64 a1)
   v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(__n128, "v0", "=w"));
   *(_QWORD*)a1 = game_map_anonymous_ProcUnitMove_vtable;
-  while ((unsigned int)GameRoutine_76de80(a1) == 1)
+  while ((unsigned int)ProcUnitMove_StepPath(a1) == 1)
     ;
   v2 = *(_QWORD*)(a1 + 152);
   v3 = IRoute_751080((unsigned int*)(a1 + 160), v2),
@@ -564,13 +567,13 @@ void ProcUnitMove_Unknown2(__int64 a1)
       v14 = 0;
     }
     else {
-      v14 = GameRoutine_76de80(a1),
+      v14 = ProcUnitMove_StepPath(a1),
       v49 = COERCE_AS(__typeof__(v49), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
     v15 = *(float*)(a1 + 468) - *(float*)(a1 + 464);
     if (v15 <= v13) {
       v13 = v13 - v15;
-      v14 = GameRoutine_76de80(a1),
+      v14 = ProcUnitMove_StepPath(a1),
       v49 = COERCE_AS(__typeof__(v49), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
     if (((v14 - 2) & 0xFFFFFFFD) != 0) {
@@ -787,6 +790,178 @@ LABEL_53:
     }
     *(_WORD*)(a1 + 136) |= 8u;
   }
+}
+
+// Steps the unit one cell along its route. It returns 1 while the unit moves
+// on, 2 when the next cell holds the encounter and 4 at the end of the route.
+int ProcUnitMove_StepPath(__int64 a1)
+{
+  unsigned __int8* dirs;
+  signed char* step;
+  float* prev;
+  float* pos;
+  float* a;
+  float* b;
+  float* c;
+  float* d;
+  __int64 view;
+  float height;
+  float floor_height;
+  float dx;
+  float dy;
+  float dz;
+  float length;
+  int index;
+  int count;
+  int found;
+  int x;
+  int y;
+  int ex;
+  int ey;
+  int n;
+  int i;
+  unsigned int dir;
+  unsigned int next_dir;
+
+  index = *(int*)(a1 + 352);
+  if (index >= *(int*)(a1 + 296)) {
+    return 4;
+  }
+  dirs = (unsigned __int8*)(a1 + 168);
+  found = -1;
+  if ((game_map_IRoute_TryGetEncountPos(a1 + 160, (unsigned int*)&ex,
+                                        (unsigned int*)&ey,
+                                        *(_QWORD*)(a1 + 152)) &
+       1) != 0) {
+    x = *(int*)(a1 + 308);
+    y = *(int*)(a1 + 312);
+    if (ex == x && ey == y) {
+      found = 0;
+    }
+    else {
+      step = (signed char*)GameData_212cf50;
+      count = *(int*)(a1 + 296);
+      for (i = 1; i <= count; i++) {
+        x += step[dirs[i - 1]];
+        y += step[dirs[i - 1] + 256];
+        if (ex == x && ey == y) {
+          found = i;
+          break;
+        }
+      }
+    }
+  }
+  // No encounter counts as cell -1, so an index of -2 stops here too.
+  if (found == index + 1) {
+    return 2;
+  }
+  step = (signed char*)GameData_212cf50;
+
+  // The view gets the cell after the step, the start plus the route so far.
+  view = *(_QWORD*)(a1 + 512);
+  if (view != 0) {
+    n = *(int*)(a1 + 352) + 1;
+    x = *(int*)(a1 + 308);
+    if (x >= 0) {
+      count = *(int*)(a1 + 296) < n ? *(int*)(a1 + 296) : n;
+      for (i = 0; i < count; i++) {
+        x += step[dirs[i]];
+      }
+    }
+    y = *(int*)(a1 + 312);
+    if (y >= 0) {
+      count = *(int*)(a1 + 296) < n ? *(int*)(a1 + 296) : n;
+      for (i = 0; i < count; i++) {
+        y += step[dirs[i] + 256];
+      }
+    }
+    ex = x;
+    ey = y;
+    (*(void (**)(__int64, int*, int*))(*(_QWORD*)view + 48LL))(view, &ex, &ey);
+  }
+
+  index = *(int*)(a1 + 352);
+  count = *(int*)(a1 + 296);
+  dir = index < count ? dirs[index] : 0;
+  next_dir = index + 1 < count ? dirs[index + 1] : 0;
+
+  // A cell is 5 units wide, the curve runs through a, b, c and d.
+  prev = (float*)(a1 + 368);
+  pos = (float*)(a1 + 384);
+  a = (float*)(a1 + 400);
+  b = (float*)(a1 + 416);
+  c = (float*)(a1 + 432);
+  d = (float*)(a1 + 448);
+  prev[0] = pos[0];
+  prev[1] = pos[1];
+  prev[2] = pos[2];
+  prev[3] = 0.0f;
+  pos[0] = (float)step[dir] * 5.0f + pos[0];
+  pos[2] = (float)step[dir + 256] * 5.0f + pos[2];
+  pos[3] = 0.0f;
+  height = Unit_6c7fa0(*(_QWORD*)(a1 + 152), (_OWORD*)pos);
+  if (dir >= 16) {
+    floor_height = Unit_6c7fa0(*(_QWORD*)(a1 + 152), (_OWORD*)prev) + 2.5f;
+    if (height < floor_height) {
+      height = floor_height;
+    }
+  }
+  pos[1] = height;
+  index = *(int*)(a1 + 352);
+  a[0] = b[0];
+  a[1] = b[1];
+  a[2] = b[2];
+  a[3] = 0.0f;
+  b[0] = c[0];
+  b[1] = c[1];
+  b[2] = c[2];
+  b[3] = 0.0f;
+  c[0] = d[0];
+  c[1] = d[1];
+  c[2] = d[2];
+  c[3] = 0.0f;
+  dx = pos[0] - prev[0];
+  dy = pos[1] - prev[1];
+  dz = pos[2] - prev[2];
+  if (index == 0) {
+    a[0] = prev[0] - dx;
+    a[1] = prev[1] - dy;
+    a[2] = prev[2] - dz;
+    a[3] = 0.0f;
+  }
+  if (next_dir != 0 && next_dir != dir) {
+    d[0] = (float)step[next_dir] * 5.0f + pos[0];
+    d[1] = pos[1];
+    d[2] = (float)step[next_dir + 256] * 5.0f + pos[2];
+    d[3] = 0.0f;
+    c[0] = (pos[0] + (prev[0] + d[0]) * 0.5f) * 0.5f;
+    c[1] = (pos[1] + (prev[1] + d[1]) * 0.5f) * 0.5f;
+    c[2] = (pos[2] + (prev[2] + d[2]) * 0.5f) * 0.5f;
+    c[3] = 0.0f;
+  }
+  else {
+    c[0] = pos[0];
+    c[1] = pos[1];
+    c[2] = pos[2];
+    c[3] = 0.0f;
+    d[0] = pos[0] + dx;
+    d[1] = pos[1] + dy;
+    d[2] = pos[2] + dz;
+    d[3] = 0.0f;
+  }
+  *(float*)(a1 + 464) = 0.0f;
+  length = 1.0f;
+  if (dir != 255) {
+    dx = c[0] - b[0];
+    dy = 0.25f * (c[1] - b[1]);
+    dz = c[2] - b[2];
+    length = sqrtf((float)(PSEUDO_UNFUSED(dx * dx)) +
+                   (float)(PSEUDO_UNFUSED(dz * dz)) +
+                   (float)(PSEUDO_UNFUSED(dy * dy)));
+  }
+  *(float*)(a1 + 468) = length;
+  *(int*)(a1 + 352) = index + 1;
+  return 1;
 }
 
 #pragma GCC visibility pop

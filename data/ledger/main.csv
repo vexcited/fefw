@@ -20943,6 +20943,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 76d770,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x76d770
 76d7c0,1292,verified,src/game/map/anonymous/proc_unit_move.c,ProcUnitMove_Unknown2
 76ddc0,176,verified,src/game/map/action.cpp,_ZN4game3map12_GLOBAL__N_114ProcUnitActionD0Ev
+76de80,1248,verified,src/game/map/anonymous/proc_unit_move.c,ProcUnitMove_StepPath
 76e390,24,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_76e390m
 76e3b0,184,verified,src/game/unnamed/b005_2.c,GameHr_76e3b0
 76e470,324,verified,src/game/map/anonymous/unplaced.c,game_map_anonymous_76e470
