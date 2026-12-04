@@ -32305,7 +32305,7 @@ adc1a0,44,verified,src/game/unnamed/b009_1.c,GameHr_adc1a0
 adc1d0,28,verified,src/game/game_trivial_calls.cpp,_Z15GameStub_adc1d0mm
 adc1f0,12,verified,src/game/game_trivial.cpp,_Z15GameStub_adc1f0v
 adc200,504,verified,src/game/unnamed/r003_2.c,GameHr_adc200
-adc400,3304,verified,src/game/unplaced_26.c,game_adc400
+adc400,3316,verified,src/game/unplaced_26.c,game_adc400
 add220,752,verified,src/gfx/shader/material.cpp,_ZN3gfx6shader8MaterialD2Ev
 add510,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xadd510
 add560,540,verified,src/gfx/shader/material.c,Material_add560
@@ -41310,7 +41310,7 @@ d9a9c0,568,verified,src/game/hub/unplaced_8.c,game_hub_d9a9c0
 d9ac20,564,verified,src/game/hub/unplaced_8.c,game_hub_d9ac20
 d9ae80,192,verified,src/as/manager.c,Manager_d9ae80
 d9af70,184,verified,src/as/unplaced_4.c,as_d9af70
-d9b060,844,verified,src/as/manager.c,Manager_d9b060
+d9b060,876,verified,src/as/manager.c,Manager_d9b060
 d9b420,964,verified,src/as/manager.c,Manager_d9b420
 d9b810,184,verified,src/as/manager.c,Manager_d9b810
 d9b900,260,verified,src/as/unplaced_4.c,as_d9b900
@@ -87471,7 +87471,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19a52b0,280,verified,src/fs/manager.c,fs_Manager_createFileAsync_fs_PropertyFile_closure_Invoke
 19a53d0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::PropertyFile* fs::Manager::createFileAsync<fs::PropertyFile>(fs::Manager::CreateFileArgsWithCallback const&)::'lambda'(char const*), fs::File* (char const*)>::target(std::type_info const&)"
 19a53f0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::PropertyFile* fs::Manager::createFileAsync<fs::PropertyFile>(fs::Manager::CreateFileArgsWithCallback const&)::'lambda'(char const*), fs::File* (char const*)>::target_type()"
-19a5400,1904,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_19a5400
+19a5400,1928,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_19a5400
 19a5be0,104,verified,src/game/unnamed/b026_2.c,GameHr_19a5be0
 19a5c60,728,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_19a5c60
 19a7490,288,verified,src/game/unnamed/b026_2.c,GameHr_19a7490
