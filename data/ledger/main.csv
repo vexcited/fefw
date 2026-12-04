@@ -88,7 +88,7 @@ f60,148,verified,src/game/unnamed/b000_0.c,GameHr_f60
 9220,1188,verified,src/game/unnamed/r000_0.c,GameHr_9220
 98c0,1428,verified,src/game/unnamed/b000_0.c,GameHr_98c0
 9ea0,1204,verified,src/game/unnamed/b000_0.c,GameHr_9ea0
-a3e0,3076,verified,src/timeline/unplaced_4.c,timeline_a3e0
+a3e0,3080,verified,src/timeline/unplaced_4.c,timeline_a3e0
 b210,124,verified,src/timeline/value_impl.c,Value_b210
 b290,144,verified,src/game/unnamed/b000_0.c,GameHr_b290
 b320,276,verified,src/timeline/value_impl.c,Value_b320
@@ -8894,7 +8894,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 299a60,944,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_299a60
 299e30,60,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_299e30
 299e80,600,verified,src/nn/atk/detail/driver/unplaced.c,nn_atk_detail_driver_299e80
-29a0e0,1368,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29a0e0
+29a0e0,1412,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29a0e0
 29a8e0,1536,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29a8e0
 29af00,972,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29af00
 29b2d0,56,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_Unknown7
@@ -35123,7 +35123,7 @@ ba01d0,584,verified,src/gfx/flow/task_pass_nodes_impl.c,TaskPassNodes_ba01d0
 ba0420,1396,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupPostProcessPass2
 ba09c0,1140,verified,src/gfx/flow/task_pass_nodes_impl.c,TaskPassNodes_ba09c0
 ba0e40,1924,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupPostProcessPass4
-ba1640,412,verified,src/gfxa/unplaced_7.c,gfxa_ba1640
+ba1640,1352,verified,src/gfxa/unplaced_7.c,gfxa_ba1640
 ba2a10,1132,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupPreDoFPass
 ba2e90,576,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupDLSSPass
 ba30e0,536,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupDepthUpscalePass
@@ -69270,14 +69270,14 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15e1310,56,verified,src/game/gameui/unplaced_10.c,game_gameui_15e1310
 15e1350,552,verified,src/game/unnamed/b021_0.c,GameHr_15e1350
 15e1580,1480,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,game_gameui_anonymous_ProcGameUIFade_In
-15e1b80,692,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_15e1b80
-15e1e60,1416,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_15e1e60
+15e1b80,716,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_15e1b80
+15e1e60,1516,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_15e1e60
 15e2a60,596,verified,src/game/gameui/anonymous/unplaced_4.c,game_gameui_anonymous_15e2a60
 15e2cc0,112,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_Destructor
 15e2d30,156,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_DeletingDestructor
 15e2de0,568,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUiFade_15e2de0
-15e3040,560,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUiFade_15e3040
-15e32a0,1272,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_15e32a0
+15e3040,568,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUiFade_15e3040
+15e32a0,1440,verified,src/game/gameui/anonymous/proc_game_ui_fade.c,ProcGameUIFade_15e32a0
 15e3a40,924,verified,src/game/unnamed/f001_1.c,GameHr_15e3a40
 15e3df0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 15e3e20,428,verified,src/game/unnamed/b021_0.c,GameHr_15e3e20
@@ -73283,7 +73283,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16b56e0,264,verified,src/game/unnamed/b022_1.c,GameHr_16b56e0
 16b57f0,1436,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_Unknown88
 16b5db0,448,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_16b5db0
-16b5f70,1516,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_Unknown100
+16b5f70,1556,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_Unknown100
 16b6620,80,verified,src/game/facility/class_change_job_menu.cpp,_ZN4game8facility18ClassChangeJobMenu10Unknown101Ev
 16b6670,56,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_16b6670
 16b66b0,24,verified,src/game/facility/class_change_job_menu.cpp,_ZN4game8facility18ClassChangeJobMenu10Unknown131Ev
@@ -84792,7 +84792,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18d9660,828,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_18d9660
 18d9aa0,396,verified,src/fs/section.c,Section_18d9aa0
 18d9d20,2356,verified,src/fs/unplaced_6.c,fs_18d9d20
-18dabe0,1656,verified,src/fs/section.c,Section_18dabe0
+18dabe0,1660,verified,src/fs/section.c,Section_18dabe0
 18db340,336,verified,src/game/unnamed/b025_2.c,GameHr_18db340
 18db490,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x18db490
 18db4e0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_18db4e0v
