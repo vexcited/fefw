@@ -20335,13 +20335,13 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 73bd40,356,verified,src/game/unnamed/b005_1.c,GameHr_73bd40
 73bf60,344,verified,src/game/unnamed/b005_1.c,GameHr_73bf60
 73c0e0,572,verified,src/game/map/dispos.c,game_map_Dispos_GetSortiePos
-73c460,404,verified,src/game/unnamed/b005_1.c,GameHr_73c460
+73c460,416,verified,src/game/unnamed/b005_1.c,GameHr_73c460
 73c610,424,verified,src/game/unnamed/e001_1.c,GameHr_73c610
 73c7c0,672,verified,src/game/map/unplaced.c,game_map_73c7c0
 73ca80,1524,verified,src/game/unnamed/e001_1.c,GameHr_73ca80
-73d420,836,verified,src/game/unnamed/b005_1.c,GameHr_73d420
+73d420,992,verified,src/game/unnamed/b005_1.c,GameHr_73d420
 73d860,972,verified,src/game/unnamed/b005_2.c,GameHr_73d860
-73dc80,1276,verified,src/game/unnamed/b005_1.c,GameHr_73dc80
+73dc80,1504,verified,src/game/unnamed/b005_1.c,GameHr_73dc80
 73e2a0,4712,verified,src/game/map/anonymous/unplaced.c,game_map_anonymous_73e2a0
 73f640,140,verified,src/game/unnamed/b005_1.c,GameHr_73f640
 73f960,96,verified,src/game/unnamed/b005_1.c,GameHr_73f960
@@ -20488,7 +20488,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7479b0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x7479b0
 747a00,260,verified,src/game/unnamed/b005_1.c,GameHr_747a00
 747b10,720,verified,src/game/map/unplaced_4.c,game_map_747b10
-747df0,684,verified,src/game/unnamed/b005_1.c,GameHr_747df0
+747df0,732,verified,src/game/unnamed/b005_1.c,GameHr_747df0
 7480e0,1004,verified,src/game/map/i_deploy.c,IDeploy_7480e0
 7484f0,120,verified,src/game/unnamed/b005_1.c,GameHr_7484f0
 748580,1012,verified,src/game/map/unplaced_4.c,game_map_748580
@@ -20741,7 +20741,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 75e7e0,140,verified,src/game/unnamed/b005_1.c,GameHr_75e7e0
 75e870,96,verified,src/game/unnamed/b005_1.c,GameHr_75e870
 75e8e0,248,verified,src/game/unnamed/b005_2.c,GameHr_75e8e0
-75e9e0,324,verified,src/game/unnamed/b005_1.c,GameHr_75e9e0
+75e9e0,340,verified,src/game/unnamed/b005_1.c,GameHr_75e9e0
 75eb40,524,verified,src/game/map/unplaced_7.c,game_map_75eb40
 75eec0,732,verified,src/game/map/map_util.c,MapUtil_75eec0
 75f1a0,16,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_75f1a0v
