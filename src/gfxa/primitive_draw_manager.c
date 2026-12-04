@@ -3103,6 +3103,9 @@ __int64 PrimitiveDrawManager_1995760(__int64 a1, _QWORD* a2, int a3)
 {
 
 #pragma clang fp contract(off)
+  int* target_size;
+  float scale_x;
+  float scale_y;
   __int64 v3;
   _QWORD* v5;
   __int64 v6;
@@ -3277,6 +3280,13 @@ __int64 PrimitiveDrawManager_1995760(__int64 a1, _QWORD* a2, int a3)
   v5 = a2;
   v6 = a1;
   v7 = (int*)(a1 + 19224);
+  // The render target size, read before the flush, scales the scissors.
+  target_size = *(int**)(*(_QWORD*)(a1 + 8) + 16616);
+  if (target_size == nullptr) {
+    target_size = *(int**)(*(_QWORD*)(a1 + 8) + 16632);
+  }
+  scale_x = (float)target_size[0] / 0x1.e000000000000p+10f;
+  scale_y = (float)target_size[1] / 0x1.0e00000000000p+10f;
   PrimitiveDrawManager_1996700(a1),
       v16 = COERCE_AS(__typeof__(v16),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -3561,11 +3571,19 @@ __int64 PrimitiveDrawManager_1995760(__int64 a1, _QWORD* a2, int a3)
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v31 = COERCE_AS(__typeof__(v31),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      (*(void (**)(void*))(*(_QWORD*)*v5 + 88LL))((void*)*v5),
-          v16 = COERCE_AS(__typeof__(v16),
-                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-          v31 = COERCE_AS(__typeof__(v31),
-                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+      // The scissor of the primitive is a part of a 1920 by 1080 screen,
+      // scaled to the target, and the whole target when it has none.
+      if (*(_DWORD*)(v32 + 128) != 0) {
+        (*(void (**)(_QWORD, int, int, int, int))(*(_QWORD*)*v5 + 88LL))(
+            *v5, (int)(scale_x * *(float*)(v32 + 112)),
+            (int)(scale_y * *(float*)(v32 + 116)),
+            (int)(scale_x * *(float*)(v32 + 120)),
+            (int)(scale_y * *(float*)(v32 + 124)));
+      }
+      else {
+        (*(void (**)(_QWORD, int, int, int, int))(*(_QWORD*)*v5 + 88LL))(
+            *v5, 0, 0, (int)v34, (int)v14);
+      }
       v51 = *(int**)(v32 + 72);
       v162 = v32;
       for (i = *(int**)(v32 + 80); v51 != i; v51 += 10) {

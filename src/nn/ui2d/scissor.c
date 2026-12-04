@@ -76,9 +76,13 @@ __int64 Scissor_Unknown27(__int64 result, __int64 a2, __int64 a3)
     __int64 v58;
     __int64 v59;
   } v56_;
-  __int64 v60;
-  __int128 v61;
-  __int64 v62;
+  // The rectangle and the scissor saved after it are one 32 byte object,
+  // DrawInfo_5fdf40 reads x, y, width and height from &v60.
+  struct __attribute__((packed)) {
+    __int64 v60;
+    __int128 v61;
+    __int64 v62;
+  } v60_;
 
   if ((*(_BYTE*)(result + 88) & 1) == 0 || *(_BYTE*)(result + 90) == 0) {
     return Pane_58f460(result, a2, a3);
@@ -154,67 +158,68 @@ __int64 Scissor_Unknown27(__int64 result, __int64 a2, __int64 a3)
                         (float)(v12 * 0x1.0000000000000p-1f)) *
                 v30);
   v35 = v30 * v28;
-  if (v32 >= v9) {
-    v36 = v32;
-  }
-  else {
+  // The clamps test less than and greater than, so a NaN keeps the left one.
+  if (v32 < v9) {
     v36 = *(float*)(a2 + 256);
   }
-  if (v32 >= v9) {
-    v37 = v33;
+  else {
+    v36 = v32;
+  }
+  if (v32 < v9) {
+    v37 = v33 - (float)(v9 - v32);
   }
   else {
-    v37 = v33 - (float)(v9 - v32);
+    v37 = v33;
   }
   v38 = v7 + v9;
   v39 = (float)(v7 + v9) - v36;
-  if ((float)(v36 + v37) <= v38) {
-    v40 = v37;
+  if ((float)(v36 + v37) > v38) {
+    v40 = v39;
   }
   else {
-    v40 = v39;
+    v40 = v37;
   }
   v41 = v34 < v10;
   v42 = v35 - (float)(v10 - v34);
-  if (v34 >= v10) {
-    v43 = v34;
+  if (v41) {
+    v43 = *(float*)(a2 + 260);
   }
   else {
-    v43 = *(float*)(a2 + 260);
+    v43 = v34;
   }
   v44 = v8 + v10;
   if (!v41) {
     v42 = v35;
   }
-  v45 = v44 - v43;
-  if ((float)(v43 + v42) <= v44) {
-    v45 = v42;
+  v45 = v42;
+  if ((float)(v43 + v42) > v44) {
+    v45 = v44 - v43;
   }
   v46 = v43 < v44 && v36 < v38;
   if (v46 && v40 > 0x0.0p+0f && v45 > 0x0.0p+0f) {
     v47 = result;
-    DWORD3(v61) = 0;
-    v62 = 0;
-    LODWORD(v60) = (int)(float)(v36 + 0x1.0000000000000p-1f);
-    HIDWORD(v60) = (int)(float)(v43 + 0x1.0000000000000p-1f);
-    LODWORD(v61) =
-        (int)(float)((float)(v36 + v40) + 0x1.0000000000000p-1f) - v60;
-    *(_QWORD*)((char*)&v61 + 4) =
+    DWORD3(v60_.v61) = 0;
+    v60_.v62 = 0;
+    LODWORD(v60_.v60) = (int)(float)(v36 + 0x1.0000000000000p-1f);
+    HIDWORD(v60_.v60) = (int)(float)(v43 + 0x1.0000000000000p-1f);
+    LODWORD(v60_.v61) =
+        (int)(float)((float)(v36 + v40) + 0x1.0000000000000p-1f) - v60_.v60;
+    *(_QWORD*)((char*)&v60_.v61 + 4) =
         (unsigned int)((int)(float)((float)(v43 + v45) +
                                     0x1.0000000000000p-1f) -
-                       HIDWORD(v60));
+                       HIDWORD(v60_.v60));
     v50 = *(_QWORD*)(a2 + 312);
     v56_.v56 = *(_QWORD*)(a2 + 304);
     v56_.v57 = v50;
     v51 = *(_QWORD*)(a2 + 328);
     v56_.v58 = *(_QWORD*)(a2 + 320);
     v56_.v59 = v51;
-    DrawInfo_5fdf40(a3, 0, 1, (__int64)&v60);
-    v52 = v61;
-    *(_QWORD*)(a2 + 304) = v60;
+    DrawInfo_5fdf40(a3, 0, 1, (__int64)&v60_.v60);
+    v52 = v60_.v61;
+    *(_QWORD*)(a2 + 304) = v60_.v60;
     *(_QWORD*)(a2 + 312) = v52;
-    v53 = v62;
-    *(_QWORD*)(a2 + 320) = *((_QWORD*)&v61 + 1);
+    v53 = v60_.v62;
+    *(_QWORD*)(a2 + 320) = *((_QWORD*)&v60_.v61 + 1);
     *(_QWORD*)(a2 + 328) = v53;
     Pane_58f460(v47, a2, a3);
     result = DrawInfo_5fdf40(a3, 0, 1, (__int64)&v56_.v56);
