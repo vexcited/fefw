@@ -6292,7 +6292,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 190d00,280,verified,src/game/unplaced_24.c,game_190d00
 190e30,240,verified,src/nn/atk/fx_pcm_player.c,FxPCMPlayer_Destructor
 190f20,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x190f20
-190f60,576,verified,src/nn/atk/fx_pcm_player.c,FxPCMPlayer_Unknown5
+190f60,596,verified,src/nn/atk/fx_pcm_player.c,FxPCMPlayer_Unknown5
 191740,432,verified,src/game/unnamed/b001_0.c,GameHr_191740
 191900,800,verified,src/game/unnamed/b001_0.c,GameHr_191900
 191c60,116,verified,src/game/unnamed/b001_0.c,GameHr_191c60
@@ -19137,7 +19137,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6d0b20,2044,verified,src/game/unit.c,Unit_6d0b20
 6d1400,268,verified,src/game/unit.c,game_Unit_EachEducateTargetSkill
 6d1530,448,verified,src/game/unit.c,Unit_6d1530
-6d1740,2932,verified,src/game/unit.c,game_Unit_AutoGrowMasteryLevel
+6d1740,2948,verified,src/game/unit.c,game_Unit_AutoGrowMasteryLevel
 6d2380,240,verified,src/game/unit/unit_job.cpp,_ZN4game4Unit13Unknown6d2380Ev
 6d2480,1692,verified,src/game/unit.c,Unit_6d2480
 6d2b90,252,verified,src/game/unit/unit_heroes_impl.c,UnitHeroes_6d2b90
@@ -44049,7 +44049,7 @@ e77060,864,verified,src/game/cmdbtl/cmd_btl_party.c,CmdBtlParty_e77060
 e773c0,216,verified,src/game/cmdbtl/cmd_btl_party.c,CmdBtlParty_e773c0
 e774a0,592,verified,src/game/cmdbtl/cmd_btl_party.c,CmdBtlParty_e774a0
 e77750,564,verified,src/game/cmdbtl/cmd_btl_party.c,CmdBtlParty_e77750
-e779a0,580,verified,src/game/cmdbtl/cmd_btl_party.c,game_cmdbtl_CmdBtlParty_GetLinkCause
+e779a0,608,verified,src/game/cmdbtl/cmd_btl_party.c,game_cmdbtl_CmdBtlParty_GetLinkCause
 e77d30,180,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e77d30
 e77df0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 e77e10,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -48505,7 +48505,7 @@ fbc110,28,verified,src/game/map/map_draw_util.c,game_map_MapDrawUtil_GetOnUnitIm
 fbc130,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawUtil::GetOnUnitImage(int, int, game::Unit const*)::$_1, bool (int, int)>::target(std::type_info const&)"
 fbc150,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawUtil::GetOnUnitImage(int, int, game::Unit const*)::$_1, bool (int, int)>::target_type()"
 fbc160,956,verified,src/game/unnamed/b014_0.c,GameHr_fbc160
-fbc550,328,verified,src/game/unnamed/b014_0.c,GameHr_fbc550
+fbc550,344,verified,src/game/unnamed/b014_0.c,GameHr_fbc550
 fbc6b0,912,verified,src/game/unplaced_4.c,game_fbc6b0
 fbca40,188,verified,src/game/unnamed/b014_0.c,GameHr_fbca40
 fbcb00,452,verified,src/game/unnamed/b014_0.c,GameHr_fbcb00
@@ -49375,7 +49375,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 100a0c0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<(anonymous namespace)::ProcObeliskClearStatusMenu::CreateBindClear(game::ProcInst*, game::GameRoute)::'lambda0'(game::ProcInst*), void (game::ProcInst*)>::__clone(__base*)"
 100a0e0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<(anonymous namespace)::ProcObeliskClearStatusMenu::CreateBindClear(game::ProcInst*, game::GameRoute)::'lambda0'(game::ProcInst*), void (game::ProcInst*)>::destroy()"
 100a0f0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<(anonymous namespace)::ProcObeliskClearStatusMenu::CreateBindClear(game::ProcInst*, game::GameRoute)::'lambda0'(game::ProcInst*), void (game::ProcInst*)>::destroy_deallocate()"
-100a100,288,verified,src/anonymous/proc_obelisk_clear_status_menu.c,anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke
+100a100,344,verified,src/anonymous/proc_obelisk_clear_status_menu.c,anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke
 100a2d0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<(anonymous namespace)::ProcObeliskClearStatusMenu::CreateBindClear(game::ProcInst*, game::GameRoute)::'lambda0'(game::ProcInst*), void (game::ProcInst*)>::target(std::type_info const&)"
 100a2f0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<(anonymous namespace)::ProcObeliskClearStatusMenu::CreateBindClear(game::ProcInst*, game::GameRoute)::'lambda0'(game::ProcInst*), void (game::ProcInst*)>::target_type()"
 100a300,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<(anonymous namespace)::ProcObeliskClearStatusMenu::CreateBindClear(game::ProcInst*, game::GameRoute)::'lambda1'(game::ProcInst*), void (game::ProcInst*)>::deleting destructor"
@@ -50617,7 +50617,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 106bae0,260,verified,src/game/combat/combat_universe.c,game_combat_CombatUniverse_Setup
 106bbf0,296,verified,src/game/combat/combat_universe.c,CombatUniverse_106bbf0
 106bd20,156,verified,src/game/combat/combat_universe.c,CombatUniverse_106bd20
-106bdc0,2012,verified,src/game/combat/combat_universe.c,CombatUniverse_Destructor
+106bdc0,2052,verified,src/game/combat/combat_universe.c,CombatUniverse_Destructor
 106c680,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x106c680
 106c6d0,336,verified,src/game/unnamed/b015_0.c,GameHr_106c6d0
 106c820,544,verified,src/game/combat/unplaced_3.c,game_combat_106c820
@@ -58624,7 +58624,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12e0680,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 12e06a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 12e06c0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-12e06e0,1160,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_4.c,llvm_libcxx_21_libcxx_include___vector_12e06e0
+12e06e0,1220,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_4.c,llvm_libcxx_21_libcxx_include___vector_12e06e0
 12e0c20,204,verified,src/game/game_calendar.c,GameCalendar_12e0c20
 12e0d40,92,verified,src/game/game_calendar.c,GameCalendar_12e0d40
 12e0da0,1980,verified,src/game/game_calendar.c,GameCalendar_12e0da0
@@ -79421,7 +79421,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17e57e0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x17e57e0
 17e5830,696,verified,src/game/menu/tutorial_info_impl.c,TutorialInfoImpl_17e5830
 17e5b40,468,verified,src/game/menu/tutorial_info_impl.c,TutorialInfoImpl_17e5b40
-17e5d20,2092,verified,src/game/menu/unplaced_11.c,game_menu_17e5d20
+17e5d20,2264,verified,src/game/menu/unplaced_11.c,game_menu_17e5d20
 17e6660,328,verified,src/game/menu/tutorial_info_impl.c,TutorialInfoImpl_17e6660
 17e67b0,312,verified,src/game/menu/tutorial_info_impl.c,TutorialInfoImpl_17e67b0
 17e68f0,308,verified,src/game/menu/tutorial_info_impl.c,TutorialInfoImpl_17e68f0

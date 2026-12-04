@@ -333,8 +333,10 @@ _QWORD* anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke(
   __int64* v16;
   __int64 v17;
   __int64 v18;
-  _QWORD v19[4];
-  _QWORD* v20;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
   __int64 v21;
 
   v3 = *a2;
@@ -350,13 +352,13 @@ _QWORD* anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke(
   *(_BYTE*)(v5 + 1184) = 1;
   ProcInst_657850(v5, GameData_212c730, "ProcObeliskClearStatusMenu", 1, v3);
   v7 = *(unsigned __int8*)(a1 + 8);
-  result = v19;
+  result = v19_.v19;
   v9 = *(_QWORD*)(game_GameModeData_instance_ + 176);
   *(_QWORD*)(v9 + 2424) = *(_QWORD*)(v9 + 2416);
   v10 = v9 + 216LL * v7;
-  v20 = v19;
-  v19[0] = GameData_212db10[0] + 16;
-  v19[1] = v9;
+  v19_.v20 = v19_.v19;
+  v19_.v19[0] = GameData_212db10[0] + 16;
+  v19_.v19[1] = v9;
   v11 = *(_QWORD*)(v10 + 256);
   v12 = *(_QWORD*)(v10 + 264);
   if (v11 == v12) {
@@ -364,19 +366,19 @@ _QWORD* anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke(
   }
   do {
     v21 = v11;
-    if (v20 == nullptr) {
+    if (v19_.v20 == nullptr) {
       GameRoutine_60a310(0, v6);
     }
-    (*(void (**)(_QWORD*, __int64*))(*v20 + 48LL))(v20, &v21);
+    (*(void (**)(_QWORD*, __int64*))(*v19_.v20 + 48LL))(v19_.v20, &v21);
     v11 += 2224;
   } while (v11 != v12);
-  result = v20;
-  if (v20 == v19) {
+  result = v19_.v20;
+  if (v19_.v20 == v19_.v19) {
   LABEL_7:
     v13 = 32;
   }
   else {
-    if (v20 == nullptr) {
+    if (v19_.v20 == nullptr) {
       goto LABEL_9;
     }
     v13 = 40;
