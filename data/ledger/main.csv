@@ -17837,7 +17837,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 62b060,2052,verified,src/as/manager.c,Manager_62b060
 62b880,1368,disputed,src/as/manager.c,Manager_62b880
 62bec0,800,verified,src/game/unnamed/b004_1.c,GameHr_62bec0
-62c360,408,verified,src/as/manager.c,Manager_62c360
+62c360,548,verified,src/as/manager.c,Manager_62c360
 62c6a0,392,verified,src/game/unnamed/b004_1.c,GameHr_62c6a0
 62c840,432,verified,src/game/unnamed/b004_0.c,GameHr_62c840
 62ca00,784,verified,src/game/unnamed/b004_2.c,GameHr_62ca00
@@ -39045,7 +39045,7 @@ ce8c50,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 ce8c60,28,verified,src/timeline/timeline.c,timeline_Timeline_SortKeyList_lambda0_Invoke
 ce8c80,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<timeline::Timeline::SortKeyList()::$_0, bool (std::__1::shared_ptr<timeline::IKey> const&, std::__1::shared_ptr<timeline::IKey> const&)>::target(std::type_info const&)"
 ce8ca0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<timeline::Timeline::SortKeyList()::$_0, bool (std::__1::shared_ptr<timeline::IKey> const&, std::__1::shared_ptr<timeline::IKey> const&)>::target_type()"
-ce8cc0,960,verified,src/game/unnamed/r004_0.c,GameHr_ce8cc0
+ce8cc0,1064,verified,src/game/unnamed/r004_0.c,GameHr_ce8cc0
 ce91a0,820,verified,src/game/unnamed/b011_0.c,GameHr_ce91a0
 ce9560,1472,verified,src/game/unnamed/b011_0.c,GameHr_ce9560
 ce9d00,2056,verified,src/game/zview/character.c,game_zview_Character_Character
@@ -71238,7 +71238,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1651990,660,verified,src/game/unnamed/b021_2.c,GameHr_1651990
 1651c40,872,verified,src/game/unnamed/b021_2.c,GameHr_1651c40
 1651fc0,196,verified,src/game/unnamed/b021_2.c,GameHr_1651fc0
-16520a0,580,verified,src/game/unnamed/b021_2.c,GameHr_16520a0
+16520a0,748,verified,src/game/unnamed/b021_2.c,GameHr_16520a0
 16523c0,3652,verified,src/game/gmap/gmap_ui_def.c,game_gmap_GmapUIDef_SetQuestIcon
 16537e0,860,verified,src/game/gmap/gmap_ui_def.c,GmapUIDef_16537e0
 1653b80,336,verified,src/game/gmap/gmap_ui_def.c,GmapUIDef_1653b80
