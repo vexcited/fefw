@@ -56064,9 +56064,9 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 121a250,212,verified,src/game/ai_think.c,AIThink_121a250
 121a340,1412,disputed,src/game/ai_think.c,AIThink_121a340
 121ae60,400,verified,src/game/ai_think.c,AIThink_121ae60
-121b000,1552,verified,src/game/unplaced_43.c,game_121b000
+121b000,2076,verified,src/game/unplaced_43.c,game_121b000
 121b950,336,verified,src/game/ai_think.c,AIThink_121b950
-121baa0,2072,verified,src/game/ai_think.c,AIThink_121baa0
+121baa0,2108,verified,src/game/ai_think.c,AIThink_121baa0
 121c350,400,verified,src/game/unplaced_43.c,game_121c350
 121c520,172,verified,src/game/unplaced_43.c,game_121c520
 121c5d0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::ActionMindTreasure(int, game::AIValue const&, game::AIValue const&)::$_0, void (game::map::TrickData*, int, int, int, int)>::deleting destructor"

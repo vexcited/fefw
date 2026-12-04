@@ -1139,21 +1139,22 @@ void wld_a5f660(__int64 a1, char a2)
     __int16 v277;
     __int64 v278;
   } v274_;
-  struct {
+  struct __attribute__((packed, aligned(16))) {
     _QWORD v279[4];
     int v280;
+    char gap24_[4];
+    void (***v281)(_QWORD);
+    char v282;
+    __int16 v283;
+    char v284;
   } v279_;
-  void (***v281)(_QWORD);
-  char v282;
-  __int16 v283;
-  char v284;
 
   v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v3", "=w")),
   v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v33 = COERCE_AS(__typeof__(v33),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-  v284 = 0;
+  v279_.v284 = 0;
   v2 = *(_QWORD*)(a1 + 8);
   v3 = a1;
   LODWORD(v279_.v279[0]) = 5;
@@ -1161,9 +1162,9 @@ void wld_a5f660(__int64 a1, char a2)
   v279_.v279[2] = 1065353216;
   v279_.v279[3] = 0;
   v279_.v280 = 1065353216;
-  v281 = nullptr;
-  v283 = 0;
-  v282 = 1;
+  v279_.v281 = nullptr;
+  v279_.v283 = 0;
+  v279_.v282 = 1;
   explicit = atomic_load_explicit((atomic_uchar* volatile)GameData_212df10,
                                   memory_order_acquire);
   v5 = GameData_212df08;
@@ -2139,7 +2140,7 @@ LABEL_8:
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     v213 = v212;
     if (v212 != 0) {
-      v281 = (void (***)(_QWORD))v212,
+      v279_.v281 = (void (***)(_QWORD))v212,
       v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v3", "=w")),
       v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -2337,7 +2338,7 @@ LABEL_8:
           v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v33 = COERCE_AS(__typeof__(v33),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-      (**v281)(v281);
+      (**v279_.v281)(v279_.v281);
       updateMassAndInertia(*(__int64**)(*(_QWORD*)(v242 + 24) + 16LL),
                            *(_QWORD*)(*(_QWORD*)(v242 + 24) + 48LL),
                            (*(_QWORD*)(*(_QWORD*)(v242 + 24) + 56LL) -

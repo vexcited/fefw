@@ -295,6 +295,7 @@ __int64 physx_source_geomutils_src_cooking_533ef0(
   struct {
     _BYTE v21[36];
     __int16 v22;
+    _BYTE gap26_[106];
   } v21_;
   _BYTE v23[216];
   struct {

@@ -4889,13 +4889,11 @@ void game_menu_1a06650(_QWORD* a1, __int64 a2, int a3)
     int v15;
     unsigned __int64 v16;
     __int64 v17;
-  } v15_;
-  struct {
+    char gap14_[4];
     __int64 v18;
     int v19;
-  } v18_;
-  _QWORD** v20;
-  struct {
+    char gap24_[4];
+    _QWORD** v20;
     _QWORD* v21;
     __int64 v22;
     __int64 v23;
@@ -4904,7 +4902,7 @@ void game_menu_1a06650(_QWORD* a1, __int64 a2, int a3)
     int v26;
     int v27;
     int v28;
-  } v21_;
+  } v15_;
 
   if (a2 != 0) {
     v5 = *(unsigned __int16*)(a2 + 16);
@@ -4951,48 +4949,48 @@ void game_menu_1a06650(_QWORD* a1, __int64 a2, int a3)
     v12 = 0;
   }
   v15_.v17 = v12;
-  WORD1(v18_.v18) = 0;
-  HIDWORD(v18_.v18) = 0;
-  v21_.v22 = 0;
-  v21_.v23 = 0;
-  v21_.v24 = 0;
-  v21_.v25 = nullptr;
-  v20 = &v21_.v21;
-  v21_.v21 = nullptr;
-  GameRoutine_930b90((__int64)&v18_.v18, (__int64)GameData_212c8b0[0]);
-  v21_.v26 = 0;
-  v21_.v27 = a3;
-  v21_.v28 = -1;
+  WORD1(v15_.v18) = 0;
+  HIDWORD(v15_.v18) = 0;
+  v15_.v22 = 0;
+  v15_.v23 = 0;
+  v15_.v24 = 0;
+  v15_.v25 = nullptr;
+  v15_.v20 = &v15_.v21;
+  v15_.v21 = nullptr;
+  GameRoutine_930b90((__int64)&v15_.v18, (__int64)GameData_212c8b0[0]);
+  v15_.v26 = 0;
+  v15_.v27 = a3;
+  v15_.v28 = -1;
   ObeliskDestinyMenuItem_1a06060(a1, &v15_.v15, 0);
-  v18_.v19 = 0;
-  v18_.v18 = 0;
-  if ((v21_.v23 & 1) != 0) {
-    *v21_.v25 = 0;
-    v21_.v24 = 0;
+  v15_.v19 = 0;
+  v15_.v18 = 0;
+  if ((v15_.v23 & 1) != 0) {
+    *v15_.v25 = 0;
+    v15_.v24 = 0;
   }
   else {
-    LOWORD(v21_.v23) = 0;
+    LOWORD(v15_.v23) = 0;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v20, v21_.v21);
-  v21_.v21 = nullptr;
-  v21_.v22 = 0;
-  v20 = &v21_.v21;
-  if ((v21_.v23 & 1) != 0) {
-    v13 = v21_.v25;
-    if (v21_.v25 != nullptr) {
+  GameRoutine_6e3b50_alt2((__int64)&v15_.v20, v15_.v21);
+  v15_.v21 = nullptr;
+  v15_.v22 = 0;
+  v15_.v20 = &v15_.v21;
+  if ((v15_.v23 & 1) != 0) {
+    v13 = v15_.v25;
+    if (v15_.v25 != nullptr) {
       v14 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v14 = 56;
       }
       nn_mem_StandardAllocator_Free_alt2(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v14, (__int64)v21_.v25);
-      v13 = v21_.v21;
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v14, (__int64)v15_.v25);
+      v13 = v15_.v21;
     }
   }
   else {
     v13 = nullptr;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v20, v13);
+  GameRoutine_6e3b50_alt2((__int64)&v15_.v20, v13);
 }
 
 void game_menu_1a06840(_QWORD* a1, __int64 a2, int a3, int a4)
@@ -5012,13 +5010,11 @@ void game_menu_1a06840(_QWORD* a1, __int64 a2, int a3, int a4)
     int v17;
     unsigned __int64 v18;
     __int64 v19;
-  } v17_;
-  struct {
+    char gap14_[4];
     __int64 v20;
     int v21;
-  } v20_;
-  _QWORD** v22;
-  struct {
+    char gap24_[4];
+    _QWORD** v22;
     _QWORD* v23;
     __int64 v24;
     __int64 v25;
@@ -5027,7 +5023,7 @@ void game_menu_1a06840(_QWORD* a1, __int64 a2, int a3, int a4)
     int v28;
     int v29;
     int v30;
-  } v23_;
+  } v17_;
 
   if (a2 != 0) {
     v7 = *(unsigned __int16*)(a2 + 16);
@@ -5074,48 +5070,48 @@ void game_menu_1a06840(_QWORD* a1, __int64 a2, int a3, int a4)
     v14 = 0;
   }
   v17_.v19 = v14;
-  WORD1(v20_.v20) = 0;
-  HIDWORD(v20_.v20) = 0;
-  v23_.v24 = 0;
-  v23_.v25 = 0;
-  v23_.v26 = 0;
-  v23_.v27 = nullptr;
-  v22 = &v23_.v23;
-  v23_.v23 = nullptr;
-  GameRoutine_930b90((__int64)&v20_.v20, (__int64)GameData_212c8b0[0]);
-  v23_.v28 = 0;
-  v23_.v29 = a3;
-  v23_.v30 = a4;
+  WORD1(v17_.v20) = 0;
+  HIDWORD(v17_.v20) = 0;
+  v17_.v24 = 0;
+  v17_.v25 = 0;
+  v17_.v26 = 0;
+  v17_.v27 = nullptr;
+  v17_.v22 = &v17_.v23;
+  v17_.v23 = nullptr;
+  GameRoutine_930b90((__int64)&v17_.v20, (__int64)GameData_212c8b0[0]);
+  v17_.v28 = 0;
+  v17_.v29 = a3;
+  v17_.v30 = a4;
   ObeliskDestinyMenuItem_1a06060(a1, &v17_.v17, 1);
-  v20_.v21 = 0;
-  v20_.v20 = 0;
-  if ((v23_.v25 & 1) != 0) {
-    *v23_.v27 = 0;
-    v23_.v26 = 0;
+  v17_.v21 = 0;
+  v17_.v20 = 0;
+  if ((v17_.v25 & 1) != 0) {
+    *v17_.v27 = 0;
+    v17_.v26 = 0;
   }
   else {
-    LOWORD(v23_.v25) = 0;
+    LOWORD(v17_.v25) = 0;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v22, v23_.v23);
-  v23_.v23 = nullptr;
-  v23_.v24 = 0;
-  v22 = &v23_.v23;
-  if ((v23_.v25 & 1) != 0) {
-    v15 = v23_.v27;
-    if (v23_.v27 != nullptr) {
+  GameRoutine_6e3b50_alt2((__int64)&v17_.v22, v17_.v23);
+  v17_.v23 = nullptr;
+  v17_.v24 = 0;
+  v17_.v22 = &v17_.v23;
+  if ((v17_.v25 & 1) != 0) {
+    v15 = v17_.v27;
+    if (v17_.v27 != nullptr) {
       v16 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v16 = 56;
       }
       nn_mem_StandardAllocator_Free_alt2(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v16, (__int64)v23_.v27);
-      v15 = v23_.v23;
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v16, (__int64)v17_.v27);
+      v15 = v17_.v23;
     }
   }
   else {
     v15 = nullptr;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v22, v15);
+  GameRoutine_6e3b50_alt2((__int64)&v17_.v22, v15);
 }
 
 #pragma GCC visibility pop
