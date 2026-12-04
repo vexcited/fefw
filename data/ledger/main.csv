@@ -8929,7 +8929,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 29be70,308,verified,src/game/unnamed/b001_3.c,GameHr_29be70
 29bfb0,188,verified,src/game/unnamed/b001_3.c,GameHr_29bfb0
 29c080,728,verified,src/game/unnamed/b001_3.c,GameHr_29c080
-29c380,764,verified,src/game/unnamed/b001_3.c,GameHr_29c380
+29c380,804,verified,src/game/unnamed/b001_3.c,GameHr_29c380
 29c6e0,392,disputed,src/game/unnamed/b001_3.c,GameHr_29c6e0
 29c870,272,verified,src/game/unnamed/unplaced.c,game_unnamed_29c870
 29c980,1692,verified,src/game/unnamed/r000_1.c,GameHr_29c980
@@ -62662,7 +62662,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 140d160,1120,verified,src/game/facility/unplaced_13.c,game_facility_140d160
 140d5c0,652,verified,src/game/facility/unplaced.c,game_facility_140d5c0
 140d860,652,verified,src/game/facility/unplaced.c,game_facility_140d860
-140daf0,2368,verified,src/game/facility/unplaced_7.c,game_facility_140daf0
+140daf0,2612,verified,src/game/facility/unplaced_7.c,game_facility_140daf0
 140e910,340,verified,src/game/facility/scene_character_appearance.c,SceneCharacterAppearance_140e910
 140ea90,280,verified,src/game/facility/scene_character_appearance.c,SceneCharacterAppearance_140ea90
 140ebb0,372,verified,src/game/facility/scene_character_appearance.c,SceneCharacterAppearance_140ebb0
