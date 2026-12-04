@@ -43131,7 +43131,7 @@ e40640,136,verified,src/game/game_trivial_owner_deletes.cpp,_Z15GameStub_e40640m
 e406e0,1208,verified,src/game/unnamed/b012_1.c,GameHr_e406e0
 e40be0,916,verified,src/game/unnamed/b012_1.c,GameHr_e40be0
 e40f80,776,verified,src/game/unnamed/b012_1.c,GameHr_e40f80
-e412a0,316,verified,src/game/unnamed/b012_1.c,GameHr_e412a0
+e412a0,492,verified,src/game/unnamed/b012_1.c,GameHr_e412a0
 e414c0,1608,verified,src/game/combat/unplaced_4.c,game_combat_e414c0
 e41bc0,248,verified,src/game/unnamed/b012_1.c,GameHr_e41bc0
 e41cc0,324,verified,src/game/unnamed/b012_1.c,GameHr_e41cc0
@@ -71792,7 +71792,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 166d220,12,verified,src/game/menu/proc_route_menu.cpp,_ZThn1056_N4game4menu12_GLOBAL__N_113ProcRouteMenu13ImplUnknown03Ev
 166d230,12,verified,src/game/menu/proc_route_menu.cpp,_ZThn1056_N4game4menu12_GLOBAL__N_113ProcRouteMenu13ImplUnknown05Ev
 166d240,152,verified,src/game/menu/route_menu_item.cpp,_ZN4game4menu12_GLOBAL__N_113RouteMenuItemD0Ev
-166d2e0,2988,verified,src/game/menu/unplaced_12.c,game_menu_166d2e0
+166d2e0,2992,verified,src/game/menu/unplaced_12.c,game_menu_166d2e0
 166df10,1064,verified,src/game/menu/anonymous/route_menu_item.c,RouteMenuItem_DrawText_166df10
 166e340,268,verified,src/game/menu/anonymous/route_menu_item.c,RouteMenuItem_166e340
 166e450,192,verified,src/game/menu/anonymous/route_menu_item.c,RouteMenuItem_166e450
@@ -85002,7 +85002,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18edb60,12,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::map::AllyChip, std::__1::allocator<game::map::AllyChip>>::__on_zero_shared()"
 18edb70,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::map::AllyChip, std::__1::allocator<game::map::AllyChip>>::__on_zero_shared_weak()"
 18edba0,2496,verified,src/game/unplaced_14.c,game_18edba0
-18ee640,996,verified,src/game/hub/mini_map.c,MiniMap_Destructor
+18ee640,1144,verified,src/game/hub/mini_map.c,MiniMap_Destructor
 18eeaf0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x18eeaf0
 18eeb40,10900,verified,src/game/unplaced_14.c,game_18eeb40
 18f26a0,2596,verified,src/game/unplaced_17.c,game_18f26a0
