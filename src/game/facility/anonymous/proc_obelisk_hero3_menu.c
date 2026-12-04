@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 GameRoutine_18d3900(__int64);
 __int64 GameRoutine_18d3a00(__int64);
@@ -10,7 +12,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_YieldThread(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 bool GameRoutine_185a200(unsigned int, unsigned int);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64 (**game_anonymous_MountBind_vtable_ptr)();
 extern __int64 (*game_facility_ObeliskHeroRetryMenuItem_vtable[])();
@@ -138,7 +140,9 @@ __int64 ProcObeliskHero3Menu_Unknown143(__int64 a1)
   __int64 v4;
   __int64 v5;
   const char* v6;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   GameRoutine_1662dc0(a1);
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
@@ -148,7 +152,7 @@ __int64 ProcObeliskHero3Menu_Unknown143(__int64 a1)
   else {
     v2 = "MID_Obelisk_3ISM_c01_Digest";
   }
-  v3 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v2, 0);
+  v3 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v2, 0, &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848),

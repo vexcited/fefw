@@ -45099,7 +45099,7 @@ eb90a0,108,verified,src/game/unnamed/b013_0.c,GameHr_eb90a0
 eb9120,272,verified,src/game/unnamed/b013_0.c,GameHr_eb9120
 eb9230,308,verified,src/game/unnamed/b013_0.c,GameHr_eb9230
 eb9380,1956,verified,src/game/unnamed/b013_0.c,GameHr_eb9380
-eb9b60,2676,verified,src/game/unnamed/b013_0.c,GameHr_eb9b60
+eb9b60,2748,verified,src/game/unnamed/b013_0.c,GameHr_eb9b60
 eba740,452,verified,src/game/unnamed/b013_0.c,GameHr_eba740
 eba910,252,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_eba910
 ebaa20,336,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_ebaa20
@@ -48611,7 +48611,7 @@ fc6e20,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vect
 fc6e40,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj40EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 fc6fa0,844,verified,src/game/unnamed/b014_0.c,GameHr_fc6fa0
 fc7360,816,verified,src/game/unnamed/b014_0.c,GameHr_fc7360
-fc76e0,1840,verified,src/game/unplaced_4.c,game_fc76e0
+fc76e0,1852,verified,src/game/unplaced_4.c,game_fc76e0
 fc7e80,1468,verified,src/game/unnamed/b014_0.c,GameHr_fc7e80
 fc8470,788,verified,src/game/unnamed/b014_0.c,GameHr_fc8470
 fc8790,2280,verified,src/game/unplaced_55.c,game_fc8790
@@ -64685,7 +64685,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1489520,1088,verified,src/game/unplaced_12.c,game_1489520
 1489970,120,verified,src/game/unplaced_30.c,game_1489970
 14899f0,332,verified,src/game/unnamed/b019_1.c,GameHr_14899f0
-1489b40,964,verified,src/game/unplaced_13.c,game_1489b40
+1489b40,1276,verified,src/game/unplaced_13.c,game_1489b40
 148a100,172,verified,src/game/unnamed/b019_1.c,GameHr_148a100
 148a220,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::talk::Facility::TickBefore()::$_0, void (game::facility::SceneCharacter*)>::deleting destructor"
 148a250,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::talk::Facility::TickBefore()::$_0, void (game::facility::SceneCharacter*)>::__clone()"
@@ -67502,7 +67502,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1581060,1248,verified,src/game/gameui/util.c,Util_1581060
 1581550,1612,verified,src/game/gameui/util.c,Util_1581550
 1581ba0,996,verified,src/game/gameui/util.c,game_gameui_Util_SetSkillExpBonus
-1581fc0,888,verified,src/game/gameui/unplaced_12.c,game_gameui_1581fc0
+1581fc0,948,verified,src/game/gameui/unplaced_12.c,game_gameui_1581fc0
 15823b0,1948,verified,src/game/gameui/util.c,Util_15823b0
 1582b50,684,verified,src/game/gameui/util.c,Util_1582b50
 1582e00,232,verified,src/game/gameui/unplaced_4.c,game_gameui_1582e00
@@ -76049,7 +76049,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1727e50,4,verified,src/game/facility/proc_obelisk_hero3_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcObeliskHero3Menu9Unknown88Ev
 1727e60,8,verified,src/game/facility/proc_obelisk_hero3_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcObeliskHero3Menu10Unknown103Ev
 1727e70,8,verified,src/game/facility/proc_obelisk_hero3_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcObeliskHero3Menu10Unknown105Ev
-1727e80,340,verified,src/game/facility/anonymous/proc_obelisk_hero3_menu.c,ProcObeliskHero3Menu_Unknown128
+1727e80,456,verified,src/game/facility/anonymous/proc_obelisk_hero3_menu.c,ProcObeliskHero3Menu_Unknown128
 1728070,300,verified,src/game/facility/anonymous/proc_obelisk_hero3_menu.c,ProcObeliskHero3Menu_Unknown143
 17281a0,152,verified,src/game/facility/start_menu_item.cpp,_ZN4game8facility12_GLOBAL__N_113StartMenuItemD0Ev
 1728240,328,verified,src/game/facility/anonymous/start_menu_item.c,game_facility_anonymous_StartMenuItem_CreateConfirmDialog
@@ -85409,7 +85409,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 190b4b0,232,verified,src/msg/tag_selector.c,TagSelector_Unknown2
 190b5a0,108,verified,src/cspine/face_model.c,FaceModel_Destructor
 190b610,144,verified,src/cspine/face_model.c,FaceModel_DeletingDestructor
-190b6a0,180,verified,src/game/unnamed/b026_0.c,GameHr_190b6a0
+190b6a0,340,verified,src/game/unnamed/b026_0.c,GameHr_190b6a0
 190b800,104,verified,src/spine/string.c,String_Destructor
 190b870,272,verified,src/spine/string.c,spine_190b870
 190b990,208,verified,src/spine/unplaced.c,spine_190b990
