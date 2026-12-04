@@ -11,7 +11,7 @@ __int64* GameRoutine_f8040(__int64* result, unsigned __int64);
 __int64* GameRoutine_f8e40(__int64* result, unsigned __int64);
 __int64 Crc32List_1163b0();
 __int64 Data_edfe0(__int64*, __int64);
-__int64 FileManager_10e2c0();
+__int64 FileManager_10e2c0(__int64, __int64, __int64, unsigned int);
 __int64 GameRoutine_118ff0(_QWORD);
 __int64 GameRoutine_190200(__int64, char*);
 __int64 GameRoutine_190240(__int64);
@@ -79,9 +79,17 @@ void __attribute__((noreturn)) GameRoutine_f8fc0();
 void __attribute__((noreturn)) snd_a36650();
 __int64 snd_data_ee200(__int64* a1, char* a2);
 __int64* snd_data_ee440(__int64* a1, char* a2);
+void snd_data_ee660(const char* path, char isDirectory);
+void __attribute__((noreturn)) GameRoutine_ee1b0();
+void __attribute__((noreturn)) GameRoutine_ef5b0();
+extern __int64* GameData_2134198[1];
+extern __int64* GameData_21341a0[1];
+extern __int64* GameData_21341a8[1];
+extern __int64* GameData_21341b0[1];
 __int64 snd_data_ef080(__int64 result, char a2);
 __int64 snd_data_f0230(__int64 a1, __int64 a2, char* a3);
 _QWORD* snd_data_f3c60_alt1(_QWORD* result) __asm__("snd_data_f3c60");
+void snd_data_f4080();
 void snd_data_f4400();
 void snd_data_f4860();
 void snd_data_f4c20();
@@ -345,6 +353,224 @@ LABEL_13:
   return (__int64*)v16;
 }
 
+static __int64 snd_data_newVector(__int64* memory)
+{
+  _QWORD* vector;
+
+  vector = (_QWORD*)(*(__int64 (**)(__int64, __int64, __int64))(
+      *(_QWORD*)*memory + 16LL))(*memory, 24, 32);
+  vector[0] = 0;
+  vector[1] = 0;
+  vector[2] = 0;
+  return (__int64)vector;
+}
+
+static void snd_data_free(__int64* memory, __int64 pointer)
+{
+  (*(void (**)(__int64, __int64))(*(_QWORD*)*memory + 24LL))(*memory, pointer);
+}
+
+static void snd_data_pushIndex(__int64* memory, __int64* vector, char value)
+{
+  char* begin;
+  char* end;
+  char* storage;
+  unsigned __int64 size;
+  unsigned __int64 capacity;
+  unsigned __int64 wanted;
+  unsigned __int64 i;
+
+  begin = (char*)vector[0];
+  end = (char*)vector[1];
+  if ((unsigned __int64)end < (unsigned __int64)vector[2]) {
+    *end = value;
+    vector[1] = (__int64)(end + 1);
+    return;
+  }
+  size = end - begin;
+  if ((__int64)(size + 1) < 0) {
+    GameRoutine_ee1b0();
+  }
+  capacity = vector[2] - (__int64)begin;
+  wanted = 2 * capacity > size + 1 ? 2 * capacity : size + 1;
+  if (capacity >= 0x3FFFFFFFFFFFFFFFLL) {
+    wanted = 0x7FFFFFFFFFFFFFFFLL;
+  }
+  storage = nullptr;
+  if (wanted != 0) {
+    storage = (char*)(*(__int64 (**)(__int64, __int64, __int64))(
+        *(_QWORD*)*memory + 16LL))(*memory, wanted, 32);
+  }
+  storage[size] = value;
+  for (i = 0; i < size; ++i) {
+    storage[i] = begin[i];
+  }
+  vector[0] = (__int64)storage;
+  vector[1] = (__int64)(storage + size + 1);
+  vector[2] = (__int64)(storage + wanted);
+  if (begin != nullptr) {
+    snd_data_free(memory, (__int64)begin);
+  }
+}
+
+static void snd_data_pushPointer(__int64* memory, __int64* vector,
+                                 __int64 value)
+{
+  __int64* begin;
+  __int64* end;
+  __int64* storage;
+  unsigned __int64 size;
+  unsigned __int64 capacity;
+  unsigned __int64 wanted;
+  unsigned __int64 i;
+
+  begin = (__int64*)vector[0];
+  end = (__int64*)vector[1];
+  if ((unsigned __int64)end < (unsigned __int64)vector[2]) {
+    *end = value;
+    vector[1] = (__int64)(end + 1);
+    return;
+  }
+  size = end - begin;
+  if ((size + 1) >> 61 != 0) {
+    GameRoutine_ef5b0();
+  }
+  capacity = vector[2] - (__int64)begin;
+  wanted = capacity >> 2 > size + 1 ? capacity >> 2 : size + 1;
+  if (capacity >= 0x7FFFFFFFFFFFFFF8LL) {
+    wanted = 0x1FFFFFFFFFFFFFFFLL;
+  }
+  storage = (__int64*)(*(__int64 (**)(__int64, __int64, __int64))(
+      *(_QWORD*)*memory + 16LL))(*memory, 8 * wanted, 32);
+  storage[size] = value;
+  for (i = 0; i < size; ++i) {
+    storage[i] = begin[i];
+  }
+  vector[0] = (__int64)storage;
+  vector[1] = (__int64)(storage + size + 1);
+  vector[2] = (__int64)(storage + wanted);
+  if (begin != nullptr) {
+    snd_data_free(memory, (__int64)begin);
+  }
+}
+
+// The original grows a list of names through 0xee200 for the empty literal
+// and through 0xee440 for a name it built.
+static void snd_data_pushName(__int64* memory, __int64* vector, char* text,
+                              bool built)
+{
+  __int64* end;
+  __int64 string[3];
+
+  end = (__int64*)vector[1];
+  if ((unsigned __int64)end >= (unsigned __int64)vector[2]) {
+    vector[1] = built ? (__int64)snd_data_ee440(vector, text)
+                      : snd_data_ee200(vector, text);
+    return;
+  }
+  GameRoutine_190020(string, text);
+  if ((string[0] & 1) != 0) {
+    GameRoutine_1905a40(end, string[2], string[1]);
+    snd_data_free(memory, string[2]);
+  }
+  else {
+    end[0] = string[0];
+    end[1] = string[1];
+    end[2] = string[2];
+  }
+  vector[1] = (__int64)(end + 3);
+}
+
+// Every entry of the environment list remembers the file it came from.
+static void snd_data_loadEnvFile(__int64* memory, const char* path)
+{
+  __int64* files;
+  __int64 object;
+  __int64 list;
+  __int64 i;
+  _BYTE handle[16];
+
+  files = (__int64*)*GameData_21341a0[0];
+  FileManager_10e040((void*)((__int64)handle),
+                     GameRoutine_118ff0(Crc32List_1163b0()), (__int64)path,
+                     0x40u);
+  Data_edfe0(files, (__int64)handle);
+  object = snd_fnd_WeakHandle_get(files[1] - 16);
+  (*(void (**)(__int64))(*(_QWORD*)object + 48LL))(object);
+  object = GameRoutine_ed4a0(files[1] - 16);
+  list = (*(__int64 (**)(__int64, const char*))(*(_QWORD*)object + 120LL))(
+      object, "snd::data::s_envDataList");
+  if (list == 0) {
+    return;
+  }
+  for (i = 0; i < *(int*)(list + 8); ++i) {
+    snd_data_pushIndex(memory, (__int64*)*GameData_21341b0[0],
+                       (char)(((unsigned int)(files[1] - files[0]) >> 4) - 1));
+    snd_data_pushPointer(memory, (__int64*)*GameData_2134198[0],
+                         *(_QWORD*)list + 24 * i);
+  }
+}
+
+// Loads the sound settings of the map environments, from one file or from
+// every data_sndDisposEnv<map>.zst of a directory. A file loaded from a
+// directory keeps the name of its map, one loaded alone keeps no name.
+void snd_data_ee660(const char* path, char isDirectory)
+{
+  __int64* memory;
+  __int64 buffer;
+  __int64 i;
+  int count;
+  const char* entry;
+  const char* name;
+  char* cut;
+  char* out;
+  char file[256];
+  char map[256];
+
+  if (*GameData_2134198[0] != 0) {
+    return;
+  }
+  memory = snd_g_memory_ptr[0];
+  *GameData_21341a0[0] = snd_data_newVector(memory);
+  *GameData_21341a8[0] = snd_data_newVector(memory);
+  *GameData_2134198[0] = snd_data_newVector(memory);
+  *GameData_21341b0[0] = snd_data_newVector(memory);
+  if ((isDirectory & 1) == 0) {
+    snd_data_loadEnvFile(memory, path);
+    snd_data_pushName(memory, (__int64*)*GameData_21341a8[0], "", false);
+    return;
+  }
+  buffer = (*(__int64 (**)(__int64, __int64, __int64))(
+      *(_QWORD*)*memory + 16LL))(*memory, 0x10000, 32);
+  count = (int)FileManager_10e2c0(GameRoutine_118ff0(Crc32List_1163b0()),
+                                  (__int64)path, buffer, 0x100u);
+  for (i = 0; i < count; ++i) {
+    entry = (const char*)(buffer + (i << 8));
+    if (strstr_alt1(entry, "data_sndDisposEnv") == 0) {
+      continue;
+    }
+    GameRoutine_a2af20_alt1((__int64)file, 256, (__int64)"%s/%s", path, entry);
+    cut = (char*)strstr_alt1(file, ".zst");
+    if (cut != nullptr) {
+      *cut = 0;
+    }
+    snd_data_loadEnvFile(memory, file);
+    name = (const char*)strstr_alt1(entry, "data_sndDisposEnv");
+    if (name == nullptr) {
+      snd_data_pushName(memory, (__int64*)*GameData_21341a8[0], "", false);
+      continue;
+    }
+    name += 17;
+    out = map;
+    while (*name != '.') {
+      *out++ = *name++;
+    }
+    *out = 0;
+    snd_data_pushName(memory, (__int64*)*GameData_21341a8[0], map, true);
+  }
+  snd_data_free(memory, buffer);
+}
+
 __int64 snd_data_ef080(__int64 result, char a2)
 {
   const char* v2;
@@ -433,9 +659,8 @@ __int64 snd_data_ef080(__int64 result, char a2)
       v9 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v4 + 16LL))(
           *v4, 0x4000, 32);
       v10 = Crc32List_1163b0();
-      GameRoutine_118ff0(v10);
       v64 = v9;
-      v11 = FileManager_10e2c0();
+      v11 = FileManager_10e2c0(GameRoutine_118ff0(v10), (__int64)v2, v9, 0x40u);
       if (v11 >= 1) {
         v12 = 0;
         v62 = v2;
@@ -508,7 +733,8 @@ __int64 snd_data_ef080(__int64 result, char a2)
                     *(_QWORD*)(v23 + 8) = v22;
                     *(_QWORD*)(v23 + 16) = v32 + 8 * v31;
                     if (v34 != nullptr) {
-                      (*(void (**)(__int64))(*(_QWORD*)*v8 + 24LL))(*v8);
+                      (*(void (**)(__int64, __int64))(*(_QWORD*)*v8 + 24LL))(
+                          *v8, (__int64)v34);
                     }
                   }
                   *(_QWORD*)(v23 + 8) = v22;
@@ -586,7 +812,8 @@ __int64 snd_data_ef080(__int64 result, char a2)
               *(_QWORD*)(v47 + 8) = v46;
               *(_QWORD*)(v47 + 16) = result + 8 * v55;
               if (v57 != nullptr) {
-                result = (*(__int64 (**)(__int64))(*(_QWORD*)*v4 + 24LL))(*v4);
+                result = (*(__int64 (**)(__int64, __int64))(
+                    *(_QWORD*)*v4 + 24LL))(*v4, (__int64)v57);
               }
             }
             *(_QWORD*)(v47 + 8) = v46;
@@ -856,8 +1083,7 @@ const char** snd_data_f3c60(const char** result)
       v4 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v2 + 16LL))(
           *v2, 0x10000, 32);
       v5 = Crc32List_1163b0();
-      GameRoutine_118ff0(v5);
-      v6 = FileManager_10e2c0();
+      v6 = FileManager_10e2c0(GameRoutine_118ff0(v5), (__int64)v1, v4, 0x100u);
       if (v6 >= 1) {
         v7 = v4 + 12;
         v8 = 0;
@@ -941,7 +1167,8 @@ const char** snd_data_f3c60(const char** result)
             v14[1] = (__int64)(v22 + 8);
             v14[2] = v34;
             if (v23 != nullptr) {
-              (*(void (**)(__int64))(*(_QWORD*)*v2 + 24LL))(*v2);
+              (*(void (**)(__int64, __int64))(*(_QWORD*)*v2 + 24LL))(
+                  *v2, (__int64)v23);
             }
           }
           ++v8;
@@ -1048,8 +1275,8 @@ const char** snd_data_f3c60(const char** result)
             *(_QWORD*)(v46 + 8) = v56 + 8;
             *(_QWORD*)(v46 + 16) = v71;
             if (v60 != nullptr) {
-              result = (const char**)(*(__int64 (**)(__int64))(*(_QWORD*)*v2 +
-                                                               24LL))(*v2);
+              result = (const char**)(*(__int64 (**)(__int64, __int64))(
+                  *(_QWORD*)*v2 + 24LL))(*v2, (__int64)v60);
             }
           }
           *(_QWORD*)(v46 + 8) = v42;
@@ -1059,6 +1286,104 @@ const char** snd_data_f3c60(const char** result)
     }
   }
   return result;
+}
+
+// The index of the entry whose id is the one given, among the 104 byte
+// entries first, then the 152 byte groups. Inlined twice in the original.
+static int* snd_data_f4080_index(int id)
+{
+  _QWORD* entries = (_QWORD*)GameData_2178dc8;
+  _QWORD* groups = (_QWORD*)GameData_2178dd8;
+  int count = *(int*)(GameData_2178dc0 + 28);
+
+  for (int i = 0; i < count; i++) {
+    if ((unsigned __int64)i >= (entries[1] - entries[0]) / 104) {
+      GameRoutine_f7ff0();
+    }
+
+    __int64 entry = entries[0] + 104LL * i;
+    __int64 data = *(_QWORD*)(entry + 24);
+
+    if (data != 0 && *(int*)(data + 96) == id) {
+      return (int*)(entry + 16);
+    }
+  }
+
+  count = *(int*)(GameData_2178dd0 + 28);
+
+  for (int i = 0; i < count; i++) {
+    if ((unsigned __int64)i >= (groups[1] - groups[0]) / 152) {
+      GameRoutine_f8010();
+    }
+
+    __int64 group = groups[0] + 152LL * i;
+    __int64 data = *(_QWORD*)(group + 72);
+
+    if (data != 0 && *(int*)(data + 112) == id) {
+      return (int*)(group + 40);
+    }
+  }
+
+  return nullptr;
+}
+
+static void snd_data_f4080_link(int* index, int id)
+{
+  if (id != 0) {
+    int* found = snd_data_f4080_index(id);
+
+    if (found != nullptr) {
+      *index = *found;
+    }
+  }
+}
+
+// Gives each entry, group and entry of a group the index of the one its id
+// names. The ledger does not know this function.
+void snd_data_f4080()
+{
+  _QWORD* entries = (_QWORD*)GameData_2178dc8;
+  _QWORD* groups = (_QWORD*)GameData_2178dd8;
+  int count = *(int*)(GameData_2178dc0 + 28);
+
+  for (int i = 0; i < count; i++) {
+    if ((unsigned __int64)i >= (entries[1] - entries[0]) / 104) {
+      GameRoutine_f7ff0();
+    }
+
+    __int64 entry = entries[0] + 104LL * i;
+    __int64 data = *(_QWORD*)(entry + 24);
+
+    if (data != 0) {
+      snd_data_f4080_link((int*)(entry + 16), *(int*)(data + 96));
+    }
+  }
+
+  count = *(int*)(GameData_2178dd0 + 28);
+
+  for (int i = 0; i < count; i++) {
+    if ((unsigned __int64)i >= (groups[1] - groups[0]) / 152) {
+      GameRoutine_f8010();
+    }
+
+    __int64 group = groups[0] + 152LL * i;
+
+    if (*(_QWORD*)(group + 72) == 0) {
+      continue;
+    }
+
+    // The entries of a group have their data, the original reads it with no
+    // check.
+    for (int k = 0; k < *(int*)(group + 24); k++) {
+      __int64 entry = *(_QWORD*)(group + 48) + 104LL * k;
+
+      snd_data_f4080_link((int*)(entry + 16),
+        *(int*)(*(_QWORD*)(entry + 24) + 96));
+    }
+
+    snd_data_f4080_link((int*)(group + 40),
+      *(int*)(*(_QWORD*)(group + 72) + 112));
+  }
 }
 
 void snd_data_f4400()
@@ -2908,7 +3233,8 @@ char** snd_data_f77e0(char** result, unsigned __int64 a2)
     result[1] = v21;
     result[2] = v22;
     if (v23 != nullptr) {
-      return (*(char** (**)(__int64))(*(_QWORD*)*v6 + 24LL))(*v6);
+      return (*(char** (**)(__int64, __int64))(*(_QWORD*)*v6 + 24LL))(
+          *v6, (__int64)v23);
     }
   }
   return result;

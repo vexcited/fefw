@@ -1840,7 +1840,7 @@ ee1b0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vecto
 ee1d0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 ee200,516,verified,src/snd/data/unplaced.c,snd_data_ee200
 ee420,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-ee440,516,verified,src/snd/data/unplaced.c,snd_data_ee440
+ee440,544,verified,src/snd/data/unplaced.c,snd_data_ee440
 ef080,1108,verified,src/snd/data/unplaced.c,snd_data_ef080
 ef500,68,verified,src/snd/data.cpp,_ZN3snd4data11findEnvDataEPKj
 ef560,68,verified,src/snd/data.cpp,_ZN3snd4data12findWindDataEPKj
@@ -1872,7 +1872,7 @@ f4400,220,verified,src/snd/data/unplaced.c,snd_data_f4400
 f4680,196,verified,src/snd/data/unplaced_3.c,snd_data_f4680
 f4760,136,verified,src/game/unnamed/b000_0.c,GameHr_f4760
 f47f0,112,verified,src/game/unnamed/b000_0.c,GameHr_f47f0
-f4860,576,verified,src/snd/data/unplaced.c,snd_data_f4860
+f4860,624,verified,src/snd/data/unplaced.c,snd_data_f4860
 f4ae0,100,verified,src/game/unnamed/b000_0.c,GameHr_f4ae0
 f4b50,100,verified,src/game/unnamed/b000_0.c,GameHr_f4b50
 f4bc0,68,verified,src/game/unnamed/b000_0.c,GameHr_f4bc0
@@ -1918,7 +1918,7 @@ f8290,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vecto
 f82b0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 f82d0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_out_of_range()
 f8300,240,verified,src/game/unnamed/b000_0.c,GameHr_f8300
-f8400,1172,verified,src/snd/data/unplaced.c,snd_data_f8400
+f8400,1740,verified,src/snd/data/unplaced.c,snd_data_f8400
 f8b90,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 f8bc0,608,verified,src/game/unnamed/r000_0.c,GameHr_f8bc0
 f8e40,332,verified,src/game/unnamed/r000_0.c,GameHr_f8e40
@@ -19949,7 +19949,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 722f60,248,verified,src/game/unnamed/b005_0.c,GameHr_722f60
 723060,76,verified,src/game/unnamed/b005_0.c,GameHr_723060
 7230b0,336,verified,src/game/unnamed/b005_0.c,GameHr_7230b0
-723200,3684,verified,src/game/unplaced.c,game_723200
+723200,3836,verified,src/game/unplaced.c,game_723200
 724110,24,verified,src/game/unnamed/b005_0.c,GameHr_724110
 724130,28,verified,src/game/unnamed/b005_0.c,GameHr_724130
 724150,68,verified,src/game/unnamed/b005_0.c,GameHr_724150
@@ -25220,7 +25220,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 8840d0,32,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8840d0
 884100,1360,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884100
 8846c0,536,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8846c0
-884920,1200,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884920
+884920,1244,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884920
 884e80,36,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884e80
 884eb0,68,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884eb0
 884f00,168,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884f00
@@ -37567,7 +37567,7 @@ c649f0,3112,verified,src/gfxa/unplaced_5.c,gfxa_c649f0
 c65820,916,verified,src/game/unnamed/b010_1.c,GameHr_c65820
 c65bf0,508,verified,src/gfxa/unplaced_5.c,gfxa_c65bf0
 c65df0,268,verified,src/game/unnamed/b010_1.c,GameHr_c65df0
-c65f00,9724,verified,src/gfxa/unplaced_6.c,gfxa_c65f00
+c65f00,9732,verified,src/gfxa/unplaced_6.c,gfxa_c65f00
 c686d0,200,verified,src/gfxa/unplaced_5.c,gfxa_c686d0
 c687a0,4472,verified,src/game/unnamed/e003_2.c,GameHr_c687a0
 c69950,592,verified,src/game/unnamed/b010_1.c,GameHr_c69950
