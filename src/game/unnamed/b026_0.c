@@ -5403,6 +5403,117 @@ LABEL_10:
   return result;
 }
 
+// libc++ __insertion_sort_incomplete over 16 byte entries, sorted by a float
+// key whose offset the comparator holds, largest first.
+typedef struct {
+  __int64 lo;
+  __int64 hi;
+} GameHr_1939ec0_entry;
+
+static inline __attribute__((always_inline)) float
+GameHr_1939ec0_key(GameHr_1939ec0_entry* e, __int64 comp)
+{
+  return *(float*)((char*)e + **(__int64**)(comp + 8));
+}
+
+static inline __attribute__((always_inline)) void
+GameHr_1939ec0_swap(GameHr_1939ec0_entry* a, GameHr_1939ec0_entry* b)
+{
+  __int64 lo = a->lo;
+  __int64 hi = a->hi;
+
+  *a = *b;
+  b->lo = lo;
+  b->hi = hi;
+}
+
+static inline __attribute__((always_inline)) void
+GameHr_1939ec0_sort3(GameHr_1939ec0_entry* x, GameHr_1939ec0_entry* y,
+                     GameHr_1939ec0_entry* z, __int64 comp)
+{
+  if (!(GameHr_1939ec0_key(y, comp) > GameHr_1939ec0_key(x, comp))) {
+    if (!(GameHr_1939ec0_key(z, comp) > GameHr_1939ec0_key(y, comp))) {
+      return;
+    }
+    GameHr_1939ec0_swap(y, z);
+    if (GameHr_1939ec0_key(y, comp) > GameHr_1939ec0_key(x, comp)) {
+      GameHr_1939ec0_swap(x, y);
+    }
+    return;
+  }
+  if (GameHr_1939ec0_key(z, comp) > GameHr_1939ec0_key(y, comp)) {
+    GameHr_1939ec0_swap(x, z);
+    return;
+  }
+  GameHr_1939ec0_swap(x, y);
+  if (GameHr_1939ec0_key(z, comp) > GameHr_1939ec0_key(y, comp)) {
+    GameHr_1939ec0_swap(y, z);
+  }
+}
+
+bool GameHr_1939ec0(__int64* a1, char* a2, __int64 a3)
+{
+  GameHr_1939ec0_entry* first = (GameHr_1939ec0_entry*)a1;
+  GameHr_1939ec0_entry* last = (GameHr_1939ec0_entry*)a2;
+  GameHr_1939ec0_entry* i;
+  GameHr_1939ec0_entry* j;
+  GameHr_1939ec0_entry* k;
+  // The original frame keeps the scratch entry under 0x20 more bytes of saved
+  // registers, and keys past the entry read them.
+  struct {
+    GameHr_1939ec0_entry t;
+    char gap10_[32];
+  } t_;
+  int count;
+
+  switch (last - first) {
+  case 0:
+  case 1:
+    return true;
+  case 2:
+    if (GameHr_1939ec0_key(last - 1, a3) > GameHr_1939ec0_key(first, a3)) {
+      GameHr_1939ec0_swap(first, last - 1);
+    }
+    return true;
+  case 3:
+    GameHr_1939ec0_sort3(first, first + 1, last - 1, a3);
+    return true;
+  case 4:
+    GameRoutine_1939d80(a1, a1 + 2, a1 + 4, (__int64*)(last - 1), a3);
+    return true;
+  case 5:
+    GameRoutine_1939d80(a1, a1 + 2, a1 + 4, a1 + 6, a3);
+    for (k = last - 1; k != first; k--) {
+      if (!(GameHr_1939ec0_key(k, a3) > GameHr_1939ec0_key(k - 1, a3))) {
+        break;
+      }
+      GameHr_1939ec0_swap(k - 1, k);
+    }
+    return true;
+  }
+  GameHr_1939ec0_sort3(first, first + 1, first + 2, a3);
+  count = 0;
+  j = first + 2;
+  for (i = first + 3; i != last; i++) {
+    if (GameHr_1939ec0_key(i, a3) > GameHr_1939ec0_key(j, a3)) {
+      t_.t = *i;
+      k = j;
+      j = i;
+      do {
+        *j = *k;
+        j = k;
+      } while (j != first &&
+               GameHr_1939ec0_key(&t_.t, a3) > GameHr_1939ec0_key(--k, a3));
+      *j = t_.t;
+      if (++count == 8) {
+        return i + 1 == last;
+      }
+    }
+    j = i;
+  }
+  return true;
+}
+
 void GameHr_193ab40(__int64 a1)
 {
   __int64 v2;
