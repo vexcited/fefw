@@ -288,6 +288,7 @@ __int64 gfx_render_b81e20(__int64 a1)
   struct {
     __int64* v11;
     __int64 v12;
+    char gap16_[8];
   } v11_;
 
   v2 = (_QWORD*)fw_memory_HeapManager_Allocate(

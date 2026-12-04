@@ -284,8 +284,10 @@ __int64 Troop_133e6e0(__int64 a1)
   int v7;
   __int16 v8;
   __int64 v9;
-  _QWORD v10[4];
-  _QWORD* v11;
+  struct {
+    _QWORD v10[4];
+    _QWORD* v11;
+  } v10_;
   __int64 v12;
 
   if ((*(_BYTE*)(*(_QWORD*)a1 + 113LL) & 1) != 0) {
@@ -325,19 +327,19 @@ __int64 Troop_133e6e0(__int64 a1)
     if ((result & 0x80000000) != 0) {
       return result;
     }
-    v10[0] = GameData_1fb0d30;
-    v10[1] = &v12;
-    v11 = v10;
-    game_CorpsManager_EachUnit_alt1(result, v10);
-    result = (__int64)v11;
-    if (v11 == v10) {
+    v10_.v10[0] = GameData_1fb0d30;
+    v10_.v10[1] = &v12;
+    v10_.v11 = v10_.v10;
+    game_CorpsManager_EachUnit_alt1(result, v10_.v10);
+    result = (__int64)v10_.v11;
+    if (v10_.v11 == v10_.v10) {
       v5 = 32;
       goto LABEL_21;
     }
-    if (v11 != nullptr) {
+    if (v10_.v11 != nullptr) {
       v5 = 40;
     LABEL_21:
-      result = (*(__int64 (**)(__int64))(*v11 + v5))((__int64)v11);
+      result = (*(__int64 (**)(__int64))(*v10_.v11 + v5))((__int64)v10_.v11);
     }
     v6 = v12;
     if (v12 != 0) {
@@ -358,10 +360,10 @@ __int64 Troop_133e6e0(__int64 a1)
             if (*(_QWORD*)((char*)((_UNKNOWN*)0x7A8LL) + v6) !=
                 *GameData_212cec0) {
               *(_QWORD*)((char*)((_UNKNOWN*)0x7A8LL) + v6) = v9;
-              LODWORD(v10[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x124LL) +
+              LODWORD(v10_.v10[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x124LL) +
                                            game_g_shared_system_skills_ptr) &
                                 0xFFF;
-              result = Unit_6cd120(v6, (v9 & 0xFFFF00000000LL) != 0, v10);
+              result = Unit_6cd120(v6, (v9 & 0xFFFF00000000LL) != 0, v10_.v10);
             }
           }
           goto LABEL_31;
@@ -578,8 +580,10 @@ __int64 Troop_133ec20(__int64 result)
   __int16 v6;
   __int64 v7;
   __int64 v8;
-  _QWORD v9[4];
-  _QWORD* v10;
+  struct {
+    _QWORD v9[4];
+    _QWORD* v10;
+  } v9_;
   __int64 v11;
 
   if ((*(_QWORD*)(result + 96) | *(_QWORD*)(result + 552)) != 0) {
@@ -597,19 +601,19 @@ __int64 Troop_133ec20(__int64 result)
     return result;
   }
   v2 = result;
-  v9[0] = GameData_1fb0d30;
-  v9[1] = &v11;
-  v10 = v9;
-  game_CorpsManager_EachUnit_alt1(v1, v9);
-  result = (__int64)v10;
-  if (v10 == v9) {
+  v9_.v9[0] = GameData_1fb0d30;
+  v9_.v9[1] = &v11;
+  v9_.v10 = v9_.v9;
+  game_CorpsManager_EachUnit_alt1(v1, v9_.v9);
+  result = (__int64)v9_.v10;
+  if (v9_.v10 == v9_.v9) {
     v3 = 32;
     goto LABEL_9;
   }
-  if (v10 != nullptr) {
+  if (v9_.v10 != nullptr) {
     v3 = 40;
   LABEL_9:
-    result = (*(__int64 (**)(__int64))(*v10 + v3))((__int64)v10);
+    result = (*(__int64 (**)(__int64))(*v9_.v10 + v3))((__int64)v9_.v10);
   }
   v4 = v11;
   if (v11 != 0) {
@@ -631,10 +635,10 @@ __int64 Troop_133ec20(__int64 result)
           if (*(_QWORD*)((char*)((_UNKNOWN*)0x7A8LL) + v4) !=
               *GameData_212cec0) {
             *(_QWORD*)((char*)((_UNKNOWN*)0x7A8LL) + v4) = v8;
-            LODWORD(v9[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x124LL) +
+            LODWORD(v9_.v9[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x124LL) +
                                         game_g_shared_system_skills_ptr) &
                              0xFFF;
-            result = Unit_6cd120(v4, (v8 & 0xFFFF00000000LL) != 0, v9);
+            result = Unit_6cd120(v4, (v8 & 0xFFFF00000000LL) != 0, v9_.v9);
             v7 = v2;
           }
         }
@@ -1736,8 +1740,10 @@ __int64 Troop_1342b80(__int64 a1)
   __int64 v8;
   __int64 v9;
   __int64 result;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
   __int64 v13;
 
   if ((*(_QWORD*)(a1 + 96) | *(_QWORD*)(a1 + 552)) != 0) {
@@ -1752,15 +1758,15 @@ __int64 Troop_1342b80(__int64 a1)
       v5 = 0;
       goto LABEL_13;
     }
-    v11[0] = GameData_1fb0d30;
-    v11[1] = &v13;
-    v12 = v11;
-    game_CorpsManager_EachUnit_alt1(v3, v11);
-    if (v12 == v11) {
+    v11_.v11[0] = GameData_1fb0d30;
+    v11_.v11[1] = &v13;
+    v11_.v12 = v11_.v11;
+    game_CorpsManager_EachUnit_alt1(v3, v11_.v11);
+    if (v11_.v12 == v11_.v11) {
       v4 = 32;
     }
     else {
-      if (v12 == nullptr) {
+      if (v11_.v12 == nullptr) {
       LABEL_11:
         v5 = v13;
         if ((*(_DWORD*)(a1 + 84) & 0x80000000) == 0 ||
@@ -1776,11 +1782,11 @@ __int64 Troop_1342b80(__int64 a1)
                 if (*(_QWORD*)(v5 + 1960) != *GameData_212cec0) {
                   *(_QWORD*)(v5 + 1960) = v7;
                   v8 = v5;
-                  LODWORD(v11[0]) =
+                  LODWORD(v11_.v11[0]) =
                       *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x124LL) +
                                  game_g_shared_system_skills_ptr) &
                       0xFFF;
-                  Unit_6cd120(v5, (v7 & 0xFFFF00000000LL) != 0, v11);
+                  Unit_6cd120(v5, (v7 & 0xFFFF00000000LL) != 0, v11_.v11);
                   v5 = v8;
                 }
               }
@@ -1792,15 +1798,15 @@ __int64 Troop_1342b80(__int64 a1)
         }
       LABEL_13:
         if (*(_DWORD*)(v2 + 60) == 3) {
-          v11[0] = *(_QWORD*)(v2 + 96);
+          v11_.v11[0] = *(_QWORD*)(v2 + 96);
           LODWORD(v13) = 241;
-          v5 = game_UnitPool_Find_6ead60_alt1(v11, &v13);
+          v5 = game_UnitPool_Find_6ead60_alt1(v11_.v11, &v13);
         }
         goto LABEL_15;
       }
       v4 = 40;
     }
-    (*(void (**)(__int64))(*v12 + v4))((__int64)v12);
+    (*(void (**)(__int64))(*v11_.v12 + v4))((__int64)v11_.v12);
     goto LABEL_11;
   }
 LABEL_21:
