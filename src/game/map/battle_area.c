@@ -2265,8 +2265,10 @@ void game_map_BattleArea_CreateBorder(__int64 a1)
   int v92;
   int v93;
   int v94;
-  __int64 (**v95)();
-  _BYTE v96[1024];
+  struct {
+    __int64 (**v95)();
+    _BYTE v96[1024];
+  } v95_;
   float32x4_t v97;
   float32x4_t v98[2];
 
@@ -2287,12 +2289,12 @@ void game_map_BattleArea_CreateBorder(__int64 a1)
     *(_BYTE*)(*(_QWORD*)(v3 + 8 * (v6 >> 12)) + (v6 & 0xFFF)) = 1;
     ++v2[6];
   }
-  v95 = GameData_1faa140;
+  v95_.v95 = GameData_1faa140;
   v93 = 100;
   v94 = 100;
   v91 = -100;
   v92 = -100;
-  memset_alt1((__int64)v96, 0, 0x400u);
+  memset_alt1((__int64)v95_.v96, 0, 0x400u);
   v7 = fw_memory_g_heap_manager_ptr;
   v8 = (__int64 (***)(void))fw_memory_HeapManager_Allocate_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
@@ -2303,7 +2305,7 @@ void game_map_BattleArea_CreateBorder(__int64 a1)
   v8[2] = (__int64 (**)(void))&v93;
   v8[3] = (__int64 (**)(void))&v92;
   v8[4] = (__int64 (**)(void))&v91;
-  v8[5] = (__int64 (**)(void))&v95;
+  v8[5] = (__int64 (**)(void))&v95_.v95;
   v11 = *(int**)(a1 + 8);
   if (v11[13] * v11[12] >= 1) {
     game_map_BattleArea_CreateBorder_lambda0_Invoke(v8, v11 + 8);
@@ -2334,14 +2336,14 @@ void game_map_BattleArea_CreateBorder(__int64 a1)
             if ((unsigned int)(v60 + v62) >= 0x400) {
               v64 = 0;
             }
-            if ((char)v96[v64] >= 1) {
+            if ((char)v95_.v96[v64] >= 1) {
               v65 = v60;
               while (1) {
                 v66 = v59 + v65;
                 if ((unsigned int)(v59 + v65) >= 0x400) {
                   v66 = 0;
                 }
-                if ((char)v96[v66] < 1) {
+                if ((char)v95_.v96[v66] < 1) {
                   break;
                 }
                 if (v17 + 1 == ++v65) {
@@ -2355,7 +2357,7 @@ void game_map_BattleArea_CreateBorder(__int64 a1)
                 v67 = v15;
                 while (1) {
                   v69 = v68 >= 0x400 ? 0 : v68;
-                  if ((char)v96[v69] < 1) {
+                  if ((char)v95_.v96[v69] < 1) {
                     break;
                   }
                   ++v67;
@@ -2397,7 +2399,7 @@ void game_map_BattleArea_CreateBorder(__int64 a1)
                       v80 = v78;
                     }
                     ++v78;
-                    v96[v80] = 0;
+                    v95_.v96[v80] = 0;
                   } while (v79 < v73 + v60);
                   ++v77;
                   v76 += 32;
