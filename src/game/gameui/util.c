@@ -7544,6 +7544,7 @@ void Util_157bd60(__int64 a1, __int64 a2, __int64 a3, int* a4)
     char gap40_[8];
     int* v36;
     int* v37;
+    char gap64_[8];
   } v33_;
   int v38;
 

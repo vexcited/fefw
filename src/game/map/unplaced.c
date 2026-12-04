@@ -15037,10 +15037,12 @@ __int64 game_map_792360(__int64 a1)
   _WORD* v542;
   __int64 v543;
   int v544;
-  unsigned int v545[40];
+  struct {
+    unsigned int v545[40];
+    int v547;
+    __int16 v548;
+  } v545_;
   unsigned int v546[40];
-  int v547;
-  __int16 v548;
   struct {
     __int64 v549;
     unsigned __int64 v550;
@@ -15068,15 +15070,15 @@ __int64 game_map_792360(__int64 a1)
     v11 = (unsigned int)(v9 - 1);
     if ((int)v11 < 0 != v10 || *(_BYTE*)(a1 + (v11 << 6) + 3068) != 23) {
       LOBYTE(v552_.v552[0]) = 4;
-      LOBYTE(v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
-      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545),
+      LOBYTE(v545_.v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
+      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545_.v545),
           v530 = COERCE_AS(__typeof__(v530),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     }
     v12 = *(_QWORD*)(a1 + 11264);
     LOBYTE(v552_.v552[0]) = *(_BYTE*)(a1 + 32);
-    LOBYTE(v545[0]) = *(_BYTE*)(v12 + 760LL * LOBYTE(v552_.v552[0]) + 33);
-    v13 = BattleScenes_7a7840(a1 + 3056, 2, v552_.v552, v545),
+    LOBYTE(v545_.v545[0]) = *(_BYTE*)(v12 + 760LL * LOBYTE(v552_.v552[0]) + 33);
+    v13 = BattleScenes_7a7840(a1 + 3056, 2, v552_.v552, v545_.v545),
     v530 = COERCE_AS(__typeof__(v530),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v14 = *(_QWORD*)(a1 + 72);
@@ -15089,8 +15091,8 @@ __int64 game_map_792360(__int64 a1)
     v16 = (unsigned int)(v15 - 1);
     if ((int)v16 < 0 != v10 || *(_BYTE*)(a1 + (v16 << 6) + 3068) != 23) {
       LOBYTE(v552_.v552[0]) = 4;
-      LOBYTE(v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
-      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545),
+      LOBYTE(v545_.v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
+      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545_.v545),
           v530 = COERCE_AS(__typeof__(v530),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     }
@@ -15114,8 +15116,8 @@ __int64 game_map_792360(__int64 a1)
     v19 = (unsigned int)(v18 - 1);
     if ((int)v19 < 0 != v10 || *(_BYTE*)(a1 + (v19 << 6) + 3068) != 23) {
       LOBYTE(v552_.v552[0]) = 4;
-      LOBYTE(v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
-      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545),
+      LOBYTE(v545_.v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
+      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545_.v545),
           v530 = COERCE_AS(__typeof__(v530),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     }
@@ -15125,14 +15127,14 @@ __int64 game_map_792360(__int64 a1)
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v21 = *(_QWORD*)(a1 + 11264);
     LOBYTE(v552_.v552[0]) = *(_BYTE*)(a1 + 32);
-    LOBYTE(v545[0]) = *(_BYTE*)(v21 + 760LL * LOBYTE(v552_.v552[0]) + 33);
+    LOBYTE(v545_.v545[0]) = *(_BYTE*)(v21 + 760LL * LOBYTE(v552_.v552[0]) + 33);
     if ((v20 & 1) != 0) {
       v22 = 4;
     }
     else {
       v22 = 3;
     }
-    v23 = BattleScenes_7a7840(a1 + 3056, v22, v552_.v552, v545),
+    v23 = BattleScenes_7a7840(a1 + 3056, v22, v552_.v552, v545_.v545),
     v530 = COERCE_AS(__typeof__(v530),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v24 = *(_QWORD*)(a1 + 72);
@@ -15147,8 +15149,8 @@ __int64 game_map_792360(__int64 a1)
                              PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v25 = *(_QWORD*)(a1 + 11264);
     LOBYTE(v552_.v552[0]) = *(_BYTE*)(a1 + 792);
-    LOBYTE(v545[0]) = *(_BYTE*)(v25 + 760LL * LOBYTE(v552_.v552[0]) + 33);
-    BattleScenes_7a7840(a1 + 3056, 22, v552_.v552, v545),
+    LOBYTE(v545_.v545[0]) = *(_BYTE*)(v25 + 760LL * LOBYTE(v552_.v552[0]) + 33);
+    BattleScenes_7a7840(a1 + 3056, 22, v552_.v552, v545_.v545),
         v530 = COERCE_AS(__typeof__(v530),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v26 = *(_DWORD*)(a1 + 11256);
@@ -15156,8 +15158,8 @@ __int64 game_map_792360(__int64 a1)
     v27 = (unsigned int)(v26 - 1);
     if ((int)v27 < 0 != v10 || *(_BYTE*)(a1 + (v27 << 6) + 3068) != 23) {
       LOBYTE(v552_.v552[0]) = 4;
-      LOBYTE(v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
-      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545),
+      LOBYTE(v545_.v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL);
+      BattleScenes_7a7840(a1 + 3056, 23, v552_.v552, v545_.v545),
           v530 = COERCE_AS(__typeof__(v530),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     }
@@ -15268,23 +15270,26 @@ __int64 game_map_792360(__int64 a1)
     return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
   }
   *(_DWORD*)(a1 + 11276) = v1 | 0x8000000;
-  v545[0] = 8;
-  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545),
+  v545_.v545[0] = 8;
+  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545_.v545),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v3 = *(_DWORD*)(a1 + 11276);
   v4 = (_QWORD*)(a1 + 16);
   v5 = (int*)game_g_shared_system_skills_ptr;
-  v545[0] = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x78LL) +
-                       game_g_shared_system_skills_ptr) &
-            0xFFF;
-  if ((BattleSide_7a16a0_alt1(a1 + 776, v545) & 1) == 0 &&
-      ((v545[0] = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x54LL) + (_QWORD)v5) & 0xFFF,
-        (BattleSide_7a16a0_alt1(a1 + 776, v545) & 1) != 0) ||
-       (v545[0] = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x78LL) + (_QWORD)v5) & 0xFFF,
-        (BattleSide_7a16a0_alt1(a1 + 16, v545) & 1) != 0) ||
-       (v545[0] = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x74LL) + (_QWORD)v5) & 0xFFF,
-        (BattleSide_7a16a0_alt1(a1 + 776, v545) & 1) != 0))) {
+  v545_.v545[0] = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x78LL) +
+                             game_g_shared_system_skills_ptr) &
+                  0xFFF;
+  if ((BattleSide_7a16a0_alt1(a1 + 776, v545_.v545) & 1) == 0 &&
+      ((v545_.v545[0] =
+            *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x54LL) + (_QWORD)v5) & 0xFFF,
+        (BattleSide_7a16a0_alt1(a1 + 776, v545_.v545) & 1) != 0) ||
+       (v545_.v545[0] =
+            *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x78LL) + (_QWORD)v5) & 0xFFF,
+        (BattleSide_7a16a0_alt1(a1 + 16, v545_.v545) & 1) != 0) ||
+       (v545_.v545[0] =
+            *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x74LL) + (_QWORD)v5) & 0xFFF,
+        (BattleSide_7a16a0_alt1(a1 + 776, v545_.v545) & 1) != 0))) {
     v6 = 2;
     v7 = *(_DWORD*)(a1 + 11276) | 0x200;
     v8 = 1;
@@ -15315,13 +15320,13 @@ __int64 game_map_792360(__int64 a1)
   *(_DWORD*)(v63 + 128) = v8;
   if (((*(_DWORD*)(a1 + 11276) ^ v3) & 0x200) != 0) {
     LOBYTE(v552_.v552[0]) = 1;
-    LOBYTE(v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 793LL);
-    BattleScenes_7a7840(a1 + 3056, 20, v552_.v552, v545),
+    LOBYTE(v545_.v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 793LL);
+    BattleScenes_7a7840(a1 + 3056, 20, v552_.v552, v545_.v545),
         v530 = COERCE_AS(__typeof__(v530),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
-  v545[0] = 16;
-  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545),
+  v545_.v545[0] = 16;
+  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545_.v545),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if ((*(_BYTE*)(a1 + 11276) & 0x40) == 0) {
@@ -15336,7 +15341,7 @@ __int64 game_map_792360(__int64 a1)
           v68 = v65[55];
           v69 = v68 != 0 ? *(_BYTE*)(v68 + 16) : 9;
           if (((1 << v69) & 6) == 0) {
-            LOBYTE(v545[0]) = 0;
+            LOBYTE(v545_.v545[0]) = 0;
             if ((int)game_Unit_GetParam(
                     (__int64)v65, (_QWORD) & (unsigned char){0}, 0) >= 1 &&
                 *(_BYTE*)(v64 + 275) != 0) {
@@ -15350,7 +15355,7 @@ __int64 game_map_792360(__int64 a1)
                   ((v473 = v470[55]) == 0 ? (v474 = 9)
                                           : (v474 = *(_BYTE*)(v473 + 16)),
                    ((1 << v474) & 6) != 0 ||
-                       (LOBYTE(v545[0]) = 0,
+                       (LOBYTE(v545_.v545[0]) = 0,
                         (v530 = game_Unit_GetParam(
                              (__int64)v470, (_QWORD) & (unsigned char){0}, 0)) <
                             1))) {
@@ -15364,10 +15369,10 @@ __int64 game_map_792360(__int64 a1)
               *(_DWORD*)(a1 + 136) = v520;
               v521 = *(_QWORD*)(a1 + 11264);
               LOBYTE(v552_.v552[0]) = *(_BYTE*)(a1 + 32);
-              LOBYTE(v545[0]) =
+              LOBYTE(v545_.v545[0]) =
                   *(_BYTE*)(v521 + 760LL * LOBYTE(v552_.v552[0]) + 33);
-              v522 =
-                  (char*)BattleScenes_7a7840(a1 + 3056, 21, v552_.v552, v545),
+              v522 = (char*)BattleScenes_7a7840(a1 + 3056, 21, v552_.v552,
+                                                v545_.v545),
               v530 = COERCE_AS(__typeof__(v530),
                                PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
               v523 = *(_QWORD*)(a1 + 40);
@@ -15453,8 +15458,8 @@ __int64 game_map_792360(__int64 a1)
           }
           v460 = *(_QWORD*)(a1 + 11264);
           LOBYTE(v552_.v552[0]) = 0;
-          LOBYTE(v545[0]) = *(_BYTE*)(v460 + 33);
-          v461 = BattleScenes_7a7840(a1 + 3056, 10, v552_.v552, v545),
+          LOBYTE(v545_.v545[0]) = *(_BYTE*)(v460 + 33);
+          v461 = BattleScenes_7a7840(a1 + 3056, 10, v552_.v552, v545_.v545),
           v530 = COERCE_AS(__typeof__(v530),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           v462 = *(_QWORD*)(a1 + 40);
@@ -15503,8 +15508,8 @@ __int64 game_map_792360(__int64 a1)
                 goto LABEL_704;
               }
               LOBYTE(v552_.v552[0]) = 1;
-              LOBYTE(v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 793LL);
-              v487 = BattleScenes_7a7840(a1 + 3056, 10, v552_.v552, v545),
+              LOBYTE(v545_.v545[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 793LL);
+              v487 = BattleScenes_7a7840(a1 + 3056, 10, v552_.v552, v545_.v545),
               v530 = COERCE_AS(__typeof__(v530),
                                PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
               v488 = *(_QWORD*)(a1 + 800);
@@ -15549,10 +15554,10 @@ __int64 game_map_792360(__int64 a1)
                           goto LABEL_731;
                         }
                         LOBYTE(v552_.v552[0]) = 2;
-                        LOBYTE(v545[0]) =
+                        LOBYTE(v545_.v545[0]) =
                             *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 1553LL);
                         v500 = BattleScenes_7a7840(a1 + 3056, 10, v552_.v552,
-                                                   v545),
+                                                   v545_.v545),
                         v530 = COERCE_AS(
                             __typeof__(v530),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -15601,10 +15606,10 @@ __int64 game_map_792360(__int64 a1)
                                     goto LABEL_82;
                                   }
                                   LOBYTE(v552_.v552[0]) = 3;
-                                  LOBYTE(v545[0]) = *(
+                                  LOBYTE(v545_.v545[0]) = *(
                                       _BYTE*)(*(_QWORD*)(a1 + 11264) + 2313LL);
-                                  v513 = BattleScenes_7a7840(a1 + 3056, 10,
-                                                             v552_.v552, v545),
+                                  v513 = BattleScenes_7a7840(
+                                      a1 + 3056, 10, v552_.v552, v545_.v545),
                                   v530 = COERCE_AS(
                                       __typeof__(v530),
                                       PSEUDO_REGISTER(unsigned long long, "x0",
@@ -15786,8 +15791,8 @@ LABEL_82:
   GameRoutine_7a3440_alt1((_QWORD*)(a1 + 2296)),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  v545[0] = 32;
-  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545),
+  v545_.v545[0] = 32;
+  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545_.v545),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21d41b0,
@@ -15895,8 +15900,8 @@ LABEL_82:
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v82 = *(_DWORD*)((char*)((_UNKNOWN*)0x74LL) + (_QWORD)v5);
-  v547 = 0;
-  v548 = 0;
+  v545_.v547 = 0;
+  v545_.v548 = 0;
   LODWORD(v552_.v552[0]) = v82 & 0xFFF;
   if ((BattleInfo_79c940_alt1(a1 + 16, (unsigned int*)v552_.v552) & 1) != 0) {
     goto LABEL_104;
@@ -15914,7 +15919,7 @@ LABEL_82:
        (BattleInfo_79c940_alt1(a1 + 776, (unsigned int*)&v549_.v549) & 1) !=
            0)) {
   LABEL_107:
-    GameRoutine_7980c0_alt1((__int64)v545, a1 + 776),
+    GameRoutine_7980c0_alt1((__int64)v545_.v545, a1 + 776),
         v530 = COERCE_AS(__typeof__(v530),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v83 = a1 + 16;
@@ -15932,7 +15937,7 @@ LABEL_82:
     v468 = a1 + 776;
     v469 = a1 + 16;
   LABEL_667:
-    GameRoutine_798350_alt1((__int64)v545, v468, v469),
+    GameRoutine_798350_alt1((__int64)v545_.v545, v468, v469),
         v530 = COERCE_AS(__typeof__(v530),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     goto LABEL_109;
@@ -15945,17 +15950,17 @@ LABEL_82:
     goto LABEL_667;
   }
 LABEL_104:
-  GameRoutine_7980c0_alt1((__int64)v545, a1 + 16),
+  GameRoutine_7980c0_alt1((__int64)v545_.v545, a1 + 16),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v83 = a1 + 776;
 LABEL_108:
-  GameRoutine_7980c0_alt1((__int64)v545, v83),
+  GameRoutine_7980c0_alt1((__int64)v545_.v545, v83),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
 LABEL_109:
-  v84 = v547;
-  if (v547 >= 1) {
+  v84 = v545_.v547;
+  if (v545_.v547 >= 1) {
     v85 = (_QWORD*)(a1 + 72);
     v531 = *(_QWORD*)(a1 + 72);
     v86 = *(_DWORD*)(a1 + 11256);
@@ -15965,12 +15970,12 @@ LABEL_109:
         (LOBYTE(v549_.v549) = 4,
          LOBYTE(v552_.v552[0]) = *(_BYTE*)(*(_QWORD*)(a1 + 11264) + 3073LL),
          BattleScenes_7a7840(a1 + 3056, 23, &v549_.v549, v552_.v552),
-         v84 = v547, v547 >= 1)) {
+         v84 = v545_.v547, v545_.v547 >= 1)) {
       v88 = 0;
       v552_.v556 = (_BYTE*)(a1 + 3068);
       v89 = v546;
       do {
-        v90 = &v545[2 * v88];
+        v90 = &v545_.v545[2 * v88];
         v91 = *(unsigned __int8*)v90;
         if (v91 == 4) {
           goto LABEL_508;
@@ -17625,14 +17630,14 @@ LABEL_109:
         if (v274 == 0) {
           break;
         }
-        v84 = v547;
+        v84 = v545_.v547;
       LABEL_508:
         if (v88 >= v84 - 1) {
           ++v88;
         }
         else {
-          v360 = &v545[2 * v88++];
-          if (v360[1] != v545[2 * v88 + 1] && *v85 != 0) {
+          v360 = &v545_.v545[2 * v88++];
+          if (v360[1] != v545_.v545[2 * v88 + 1] && *v85 != 0) {
             v363 = *(_QWORD*)(a1 + 152);
             v362 = *(_QWORD*)(a1 + 160);
             v364 = v362 - v363;
@@ -17781,15 +17786,15 @@ LABEL_109:
             v397 = BattleSide_7a13b0_alt1((__int64)v4, *(_DWORD*)(a1 + 108)),
             v530 = COERCE_AS(__typeof__(v530),
                              PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-            v84 = v547;
-            if ((v397 & 1) == 0 && v88 < v547) {
+            v84 = v545_.v547;
+            if ((v397 & 1) == 0 && v88 < v545_.v547) {
               v398 = *(unsigned __int8*)(a1 + 32);
               v399 = v89;
               v400 = v88;
               do {
                 if (*(unsigned __int8*)v399 == v398) {
                   *(_BYTE*)v399 = 4;
-                  v84 = v547;
+                  v84 = v545_.v547;
                 }
                 ++v400;
                 v399 += 2;
@@ -18040,17 +18045,17 @@ LABEL_109:
                                PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           v476 = *(_QWORD*)(a1 + 11264);
           LOBYTE(v552_.v552[0]) = *(_BYTE*)(a1 + 32);
-          LOBYTE(v545[0]) =
+          LOBYTE(v545_.v545[0]) =
               *(_BYTE*)(v476 + 760LL * LOBYTE(v552_.v552[0]) + 33);
-          BattleScenes_7a7840(a1 + 3056, 21, v552_.v552, v545),
+          BattleScenes_7a7840(a1 + 3056, 21, v552_.v552, v545_.v545),
               v530 = COERCE_AS(__typeof__(v530),
                                PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
         }
       }
     }
   }
-  v545[0] = 4096;
-  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545),
+  v545_.v545[0] = 4096;
+  game_map_795820_alt2((unsigned __int8*)a1, (__int64)v545_.v545),
       v530 = COERCE_AS(__typeof__(v530),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);

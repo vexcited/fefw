@@ -70120,7 +70120,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 160bc10,8,verified,src/game/menu/proc_unit_info_full.cpp,_ZThn1056_N4game4menu12_GLOBAL__N_116ProcUnitInfoFull13ImplUnknown10Ev
 160bc20,312,verified,src/ui/game/control_lookup.cpp,_ZN2ui14LayoutAccessor10GetControlINS_7control8MenuItemEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE
 160bd60,192,verified,src/ui/unplaced_2.c,ui_160bd60
-160be20,16092,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_160be20
+160be20,18128,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_160be20
 1611100,300,verified,src/ui/game/control_lookup.cpp,_ZN2ui6Layout10GetControlINS_7control8MenuItemEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE
 1611230,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::Unit const*), bool (game::Unit*)>::deleting destructor"
 1611260,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::Unit const*), bool (game::Unit*)>::__clone()"
