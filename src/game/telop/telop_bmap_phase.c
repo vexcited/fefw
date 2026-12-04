@@ -9,6 +9,8 @@ __int64 ControlCreator_13633c0(__int64);
 __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_155f760(_QWORD, _QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
+unsigned __int128 Manager_bc6460_alt1_pair(_QWORD*, __int64,
+                                           char) __asm__("Manager_bc6460");
 __int64 game_util_Format(const char*, ...);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -229,7 +231,13 @@ __int64 TelopBmapPhase_137b260(__int64 a1)
         v81_.v87 = v24;
         v81_.v83 = 9;
         v25 = eft_g_effectSystem_ptr[0];
-        v26 = Manager_bc6460(*eft_g_effectSystem_ptr[0], v81_.v81, 0);
+        {
+          unsigned __int128 pair_ = Manager_bc6460_alt1_pair(
+              (_QWORD*)(*eft_g_effectSystem_ptr[0]), (__int64)(v81_.v81), 0);
+
+          v26 = (__typeof__(v26))(unsigned long long)pair_;
+          v27 = (__typeof__(v27))(unsigned long long)(pair_ >> 64);
+        }
         GameRoutine_14a10d0(&v79_.v79, v26, v27, &GameData_1a9f09e);
         v28 = v79_.v79;
         v29 = v79_.v80;
@@ -365,7 +373,13 @@ __int64 TelopBmapPhase_137b260(__int64 a1)
         v81_.v86 = v52;
         v81_.v87 = v53;
         v81_.v83 = 9;
-        v55 = Manager_bc6460(v54, v81_.v81, 0);
+        {
+          unsigned __int128 pair_ =
+              Manager_bc6460_alt1_pair((_QWORD*)(v54), (__int64)(v81_.v81), 0);
+
+          v55 = (__typeof__(v55))(unsigned long long)pair_;
+          v56 = (__typeof__(v56))(unsigned long long)(pair_ >> 64);
+        }
         result = GameRoutine_14a10d0(&v79_.v79, v55, v56, &GameData_1a9f09e);
         v58 = v79_.v79;
         v59 = v79_.v80;

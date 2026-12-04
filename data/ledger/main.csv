@@ -60944,7 +60944,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 137ab20,884,verified,src/game/telop/unplaced_9.c,game_telop_137ab20
 137aea0,408,verified,src/game/unnamed/b018_0.c,GameHr_137aea0
 137b040,540,verified,src/game/unnamed/b018_0.c,GameHr_137b040
-137b260,264,verified,src/game/telop/telop_bmap_phase.c,TelopBmapPhase_137b260
+137b260,644,verified,src/game/telop/telop_bmap_phase.c,TelopBmapPhase_137b260
 137b8f0,488,verified,src/game/unnamed/b018_0.c,GameHr_137b8f0
 137bb90,1228,verified,src/game/telop/telop_bmap_phase.c,TelopBmapPhase_137bb90
 137c060,44,verified,src/game/telop/telop_bmap_phase.c,TelopBmapPhase_Unknown35
@@ -76747,7 +76747,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1744ec0,8,verified,src/game/telop/telop_battle_exp.c,TelopBattleExp_Unknown46
 1744ed0,276,verified,src/game/telop/telop_battle_exp.c,TelopBattleExp_Unknown47
 1745000,928,verified,src/game/telop/telop_battle_exp.c,TelopBattleExp_1745000
-17453e0,68,verified,src/game/telop/telop_battle_exp.c,TelopBattleExp_17453e0
+17453e0,240,verified,src/game/telop/telop_battle_exp.c,TelopBattleExp_17453e0
 1745620,740,verified,src/game/telop/telop_battle_exp.c,TelopBattleExp_Destructor
 1745910,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1745910
 1745960,376,verified,src/game/unnamed/b023_1.c,GameHr_1745960
@@ -76774,7 +76774,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1748da0,420,verified,src/game/telop/unplaced_3.c,game_telop_1748da0
 1749040,1940,verified,src/game/telop/unplaced_3.c,game_telop_1749040
 1749800,300,verified,src/game/unnamed/b023_1.c,GameHr_1749800
-1749970,2828,verified,src/game/telop/telop_level_up.c,TelopLevelUp_1749970
+1749970,3024,verified,src/game/telop/telop_level_up.c,TelopLevelUp_1749970
 174a910,356,verified,src/game/unnamed/b023_0.c,GameHr_174a910
 174aa80,520,verified,src/game/unnamed/b023_1.c,GameHr_174aa80
 174aca0,1948,verified,src/game/telop/telop_status_change.c,TelopStatusChange_174aca0

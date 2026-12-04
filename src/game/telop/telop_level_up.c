@@ -2393,7 +2393,14 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
           v69 = *((_QWORD*)GameData_212c548 + 1);
           v144_.v150 = *(_QWORD*)GameData_212c548;
           v144_.v151 = v69;
-          v70 = Manager_bc6460(*eft_g_effectSystem_ptr[0], &v144_.v144, 0);
+          {
+            unsigned __int128 pair_ =
+                Manager_bc6460_alt1_pair((_QWORD*)(*eft_g_effectSystem_ptr[0]),
+                                         (__int64)(&v144_.v144), 0);
+
+            v70 = (__typeof__(v70))(unsigned long long)pair_;
+            v71 = (__typeof__(v71))(unsigned long long)(pair_ >> 64);
+          }
           GameRoutine_14a10d0(&v142_.v142, v70, v71, &GameData_1a9f09e);
           v73 = v142_.v142;
           v74 = v142_.v143;

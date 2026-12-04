@@ -2683,7 +2683,13 @@ __n128 TelopBattleExp_17453e0(__int64 a1, __int64 a2)
   v28_.v32 = v10;
   v28_.v33 = v9;
   v28_.v28[2] = "UI_Deco_StatusUP";
-  v11 = Manager_bc6460(*eft_g_effectSystem_ptr[0], v28_.v28, 0);
+  {
+    unsigned __int128 pair_ = Manager_bc6460_alt1_pair(
+        (_QWORD*)(*eft_g_effectSystem_ptr[0]), (__int64)(v28_.v28), 0);
+
+    v11 = (__typeof__(v11))(unsigned long long)pair_;
+    v12 = (__typeof__(v12))(unsigned long long)(pair_ >> 64);
+  }
   GameRoutine_14a10d0(&v26_.v26, v11, v12, &GameData_1a9f09e);
   LODWORD(GameData_224b6d8) = GameData_224b6d8 - 1;
   v13 = v26_.v26;
