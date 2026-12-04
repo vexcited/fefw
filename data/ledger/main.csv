@@ -48566,7 +48566,7 @@ fc33c0,212,verified,src/game/hub/anonymous/proc_challenge_begin.c,game_hub_anony
 fc34c0,84,verified,src/game/hub/anonymous/proc_challenge_begin.c,ProcChallengeBegin_fc34c0
 fc3520,720,verified,src/game/hub/anonymous/proc_challenge_begin.c,ProcChallengeBegin_fc3520
 fc37f0,72,verified,src/game/hub/anonymous/proc_challenge_begin.c,ProcChallengeBegin_fc37f0
-fc3840,536,verified,src/game/hub/anonymous/proc_challenge_begin.c,ProcChallengeBegin_fc3840
+fc3840,544,verified,src/game/hub/anonymous/proc_challenge_begin.c,ProcChallengeBegin_fc3840
 fc3b20,568,verified,src/game/hub/anonymous/proc_challenge_begin.c,ProcChallengeBegin_fc3b20
 fc3d70,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::(anonymous namespace)::ProcChallengeBegin::Dialog()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::deleting destructor"
 fc3da0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::(anonymous namespace)::ProcChallengeBegin::Dialog()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::__clone()"
@@ -67192,7 +67192,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1556c60,564,verified,src/game/unplaced_7.c,game_1556c60
 1556f00,328,verified,src/game/unnamed/b020_0.c,GameHr_1556f00
 1557060,356,verified,src/game/unnamed/b020_0.c,GameHr_1557060
-15571e0,2100,verified,src/game/unplaced_7.c,game_15571e0
+15571e0,2256,verified,src/game/unplaced_7.c,game_15571e0
 1557b10,5492,verified,src/game/anonymous/key_map.c,KeyMap_1557b10
 1559180,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 15591a0,404,verified,src/game/unnamed/b020_0.c,GameHr_15591a0
@@ -87111,7 +87111,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1984f00,300,verified,src/g3d/instance_model/entry_memory.c,EntryMemory_Destructor
 1985030,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1985030
 1985080,52,verified,src/g3d/instance_model/entry_memory.c,EntryMemory_Unknown2
-19850c0,1904,verified,src/g3d/instance_model/unplaced.c,g3d_instance_model_19850c0
+19850c0,1920,verified,src/g3d/instance_model/unplaced.c,g3d_instance_model_19850c0
 19859a0,820,verified,src/g3d/instance_model.c,InstanceModel_19859a0
 1985d40,1248,verified,src/g3d/instance_model.c,InstanceModel_Destructor
 1986280,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1986280
