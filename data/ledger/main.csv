@@ -27166,7 +27166,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 912e00,3540,verified,src/game/unnamed/b007_2.c,GameHr_912e00
 913ca0,308,verified,src/game/unnamed/b007_2.c,GameHr_913ca0
 913e20,248,verified,src/game/unnamed/b007_2.c,GameHr_913e20
-913f40,924,verified,src/game/unnamed/e002_2.c,GameHr_913f40
+913f40,932,verified,src/game/unnamed/e002_2.c,GameHr_913f40
 914430,412,verified,src/game/unplaced_2.c,game_914430
 914600,204,verified,src/game/unnamed/b007_2.c,GameHr_914600
 9146d0,156,verified,src/game/unnamed/r002_1.c,GameHr_9146d0
@@ -31194,7 +31194,7 @@ a4b3c0,220,verified,src/fs/manager.c,Manager_a4b3c0
 a4b4a0,504,verified,src/game/unnamed/b008_2.c,GameHr_a4b4a0
 a4b6c0,1248,verified,src/fs/manager.c,Manager_a4b6c0
 a4c1e0,1488,verified,src/fs/unplaced_13.c,fs_a4c1e0
-a4c820,1596,verified,src/fs/unplaced_4.c,fs_a4c820
+a4c820,1836,verified,src/fs/unplaced_4.c,fs_a4c820
 a4cfa0,1020,verified,src/fs/manager.c,Manager_a4cfa0
 a4d420,216,verified,src/game/unnamed/r003_0.c,GameHr_a4d420
 a4d510,508,verified,src/task/registration_impl.c,Registration_a4d510
@@ -32021,7 +32021,7 @@ aa1690,708,verified,src/graphics/settings_impl.c,Settings_aa1690
 aa1a00,308,verified,src/gfxa/unplaced.c,gfxa_aa1a00
 aa1b50,628,verified,src/game/unnamed/r003_2.c,GameHr_aa1b50
 aa1dd0,304,verified,src/game/unnamed/b009_0.c,GameHr_aa1dd0
-aa1f20,240,verified,src/gfxa/unplaced.c,gfxa_aa1f20
+aa1f20,380,verified,src/gfxa/unplaced.c,gfxa_aa1f20
 aa2110,180,verified,src/gfxa/unplaced.c,gfxa_aa2110
 aa21d0,388,verified,src/game/unnamed/b009_0.c,GameHr_aa21d0
 aa2360,68480,verified,src/graphics/settings.cpp,fw::graphics::ReadSettings
@@ -80375,7 +80375,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18197a0,36,verified,src/game/unnamed/b024_1.c,GameHr_18197a0
 18197d0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<std::__1::__bind<game::cutscene::ConstrainInfo const* (game::cutscene::ActorList::*)(std::__1::basic_string_view<char, std::__1::char_traits<char>>), game::cutscene::ActorList*, std::__1::placeholders::__ph<1> const&>, game::cutscene::ConstrainInfo const* (std::__1::basic_string_view<char, std::__1::char_traits<char>>)>::target(std::type_info const&)"
 18197f0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<std::__1::__bind<game::cutscene::ConstrainInfo const* (game::cutscene::ActorList::*)(std::__1::basic_string_view<char, std::__1::char_traits<char>>), game::cutscene::ActorList*, std::__1::placeholders::__ph<1> const&>, game::cutscene::ConstrainInfo const* (std::__1::basic_string_view<char, std::__1::char_traits<char>>)>::target_type()"
-1819800,1864,verified,src/game/cutscene/unplaced_6.c,game_cutscene_1819800
+1819800,1880,verified,src/game/cutscene/unplaced_6.c,game_cutscene_1819800
 181a060,756,verified,src/game/cutscene/unplaced.c,game_cutscene_181a060
 181a480,780,verified,src/game/cutscene/unplaced_2.c,game_cutscene_181a480
 181a7e0,528,verified,src/game/cutscene/unplaced_2.c,game_cutscene_181a7e0
@@ -86016,7 +86016,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1932190,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDestinyMenu::ZLCall()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::__clone(__base*)"
 19321b0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDestinyMenu::ZLCall()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::destroy()"
 19321c0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDestinyMenu::ZLCall()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::destroy_deallocate()"
-19321e0,144,verified,src/game/facility/anonymous/proc_obelisk_destiny_menu.c,game_facility_anonymous_ProcObeliskDestinyMenu_ZLCall_closure_Invoke
+19321e0,236,verified,src/game/facility/anonymous/proc_obelisk_destiny_menu.c,game_facility_anonymous_ProcObeliskDestinyMenu_ZLCall_closure_Invoke
 1932370,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDestinyMenu::ZLCall()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::target(std::type_info const&)"
 1932390,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDestinyMenu::ZLCall()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::target_type()"
 19323a0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDestinyMenu::ZLCall()::'lambda0'(auto), int (game::menu::DialogMenuItem*)>::deleting destructor"
