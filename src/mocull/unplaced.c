@@ -110,19 +110,21 @@ __int64 mocull_19421e0(__int64 a1, _QWORD* a2, float32x4_t* a3)
   __int64 v95;
   _QWORD* v96;
   unsigned int v97;
-  __int64 v98;
-  char* v99;
-  unsigned __int64 v100;
-  signed __int32 v101;
-  struct {
-    __int64 v102;
-    int v103;
-    int v104;
-  } v102_;
-  struct {
-    float32x4_t v105[9];
-    int v106;
-  } v105_;
+  struct __attribute__((aligned(16))) {
+    __int64 v98;
+    char* v99;
+    unsigned __int64 v100;
+    signed __int32 v101;
+    struct __attribute__((packed)) {
+      __int64 v102;
+      int v103;
+      int v104;
+    } v102_;
+    struct {
+      float32x4_t v105[9];
+      int v106;
+    } v105_;
+  } r_;
 
   v3 = LANES128(*(a3)).n128_u64[0];
   if (*(_BYTE*)(LANES128(*(a3)).n128_u64[0] + 32) == 1) {
@@ -205,20 +207,20 @@ __int64 mocull_19421e0(__int64 a1, _QWORD* a2, float32x4_t* a3)
   v31 = LANES128(a3[7]).n128_i32[0];
   v32 = a3[3];
   v33 = a3[4];
-  v101 = v9;
+  r_.v101 = v9;
   v34 = LANES128(a3[2]).n128_i64[0];
-  v100 = v7;
-  v102_.v102 = 0;
-  v102_.v103 = 32 * v9;
-  v102_.v104 = v15;
-  v98 = v34;
-  v99 = v6;
-  v105_.v106 = v31;
-  v105_.v105[0] = v32;
-  v105_.v105[1] = v33;
+  r_.v100 = v7;
+  r_.v102_.v102 = 0;
+  r_.v102_.v103 = 32 * v9;
+  r_.v102_.v104 = v15;
+  r_.v98 = v34;
+  r_.v99 = v6;
+  r_.v105_.v106 = v31;
+  r_.v105_.v105[0] = v32;
+  r_.v105_.v105[1] = v33;
   v35 = a3[6];
-  v105_.v105[2] = a3[5];
-  v105_.v105[3] = v35;
+  r_.v105_.v105[2] = a3[5];
+  r_.v105_.v105[3] = v35;
   LANES128(v36).n128_f32[0] = 0x1.0000000000000p+0 - (float)(2.0 / (float)v14);
   LANES128(v35).n128_f32[0] = -LANES128(v36).n128_f32[0];
   LANES128(v36).n128_u32[1] = 0;
@@ -227,8 +229,8 @@ __int64 mocull_19421e0(__int64 a1, _QWORD* a2, float32x4_t* a3)
   LANES128(v35).n128_u32[2] = 0;
   LANES128(v36).n128_f32[3] = 0x1.0000000000000p+0;
   LANES128(v35).n128_f32[3] = 0x1.0000000000000p+0;
-  v105_.v105[4] = COERCE_AS(float32x4_t, GameData_1a82f00);
-  v105_.v105[5] = v36;
+  r_.v105_.v105[4] = COERCE_AS(float32x4_t, GameData_1a82f00);
+  r_.v105_.v105[5] = v36;
   LANES128(v32).n128_u32[0] = 0;
   LANES128(v36).n128_u32[0] = 0;
   LANES128(v32).n128_f32[1] = 0x1.0000000000000p+0 - (float)(2.0 / (float)v15);
@@ -236,9 +238,9 @@ __int64 mocull_19421e0(__int64 a1, _QWORD* a2, float32x4_t* a3)
   LANES128(v32).n128_u32[2] = 0;
   LANES128(v36).n128_u32[2] = 0;
   LANES128(v32).n128_f32[3] = 0x1.0000000000000p+0;
-  v105_.v105[6] = v35;
-  v105_.v105[7] = v32;
-  v105_.v105[8] = v36;
+  r_.v105_.v105[6] = v35;
+  r_.v105_.v105[7] = v32;
+  r_.v105_.v105[8] = v36;
   if (v7 != 0) {
     v37 = 3 * v7;
     v38 = 48 * v7 - 48;
@@ -295,13 +297,13 @@ __int64 mocull_19421e0(__int64 a1, _QWORD* a2, float32x4_t* a3)
   v44 = *(_DWORD*)(LANES128(a3[2]).n128_u64[0] + 12);
   v45 = v43 + 16 * LANES128(a3[1]).n128_u64[1];
   nn_os_WaitLightEvent(*a2 + 496LL);
-  memcpy(v42 + 512, &v98, 208);
+  memcpy(v42 + 512, &r_, 208);
   nn_os_ClearLightEvent(v42 + 496);
   nn_os_SignalLightEvent(v42 + 484);
   v46 = a2[1];
   v96 = a2;
   nn_os_WaitLightEvent(v46 + 496);
-  memcpy(v46 + 512, &v98, 208);
+  memcpy(v46 + 512, &r_, 208);
   nn_os_ClearLightEvent(v46 + 496);
   nn_os_SignalLightEvent(v46 + 484);
   v55 = v44;
@@ -370,8 +372,8 @@ LABEL_34:
                 *(_QWORD*)(v91 + 8), v47, v48, LANES128(v49).n128_f64[0], v50,
                 LANES128(v51).n128_f64[0], v52, v53, v54, *(_QWORD*)(v91 + 16),
                 *(unsigned int**)(v91 + 24), *(_QWORD*)(v91 + 32),
-                *(_QWORD*)(v91 + 48), *(_QWORD*)(v91 + 56), v105_.v105,
-                (__int64)&v102_.v102, *(_DWORD*)LANES128(a3[2]).n128_u64[0],
+                *(_QWORD*)(v91 + 48), *(_QWORD*)(v91 + 56), r_.v105_.v105,
+                (__int64)&r_.v102_.v102, *(_DWORD*)LANES128(a3[2]).n128_u64[0],
                 *(_DWORD*)(LANES128(a3[2]).n128_u64[0] + 4),
                 *(_DWORD*)(v91 + 40));
             atomic_store(
@@ -414,8 +416,8 @@ LABEL_34:
                         24LL * (unsigned int)(v80 + *(_DWORD*)(v85 + 8) * v86);
                     if (*(_DWORD*)(v89 + 4) != 0) {
                       v95 = v83;
-                      GameRoutine_193e500(v99, v47, v48, v49, v50, v51, v100,
-                                          v101, v89, v82);
+                      GameRoutine_193e500(r_.v99, v47, v48, v49, v50, v51,
+                                          r_.v100, r_.v101, v89, v82);
                       v83 = v95;
                       v55 = v97;
                     }
