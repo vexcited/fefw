@@ -53,21 +53,21 @@ __int64 SdkRoutine_76d3c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 SdkRoutine_76d580(_QWORD);
 
-__int64 SdkRoutine_7bc8c0(void);
+__int64 SdkRoutine_7bc8c0(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7bd280(void);
+__int64 SdkRoutine_7bd280(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7bd8c0(void);
+__int64 SdkRoutine_7bd8c0(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7be2c0(void);
+__int64 SdkRoutine_7be2c0(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7be960(void);
+__int64 SdkRoutine_7be960(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7bf000(void);
+__int64 SdkRoutine_7bf000(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7bf680(void);
+__int64 SdkRoutine_7bf680(__int64, __int64, __int64, __int64, char);
 
-__int64 SdkRoutine_7c15c0(void);
+__int64 SdkRoutine_7c15c0(__int64, __int64, __int64, __int64, char);
 
 __int64 SdkRoutine_7d63a0(_QWORD, _QWORD, _QWORD);
 
@@ -1344,66 +1344,81 @@ __int64 SdkHr_7bc480(__int64 a1, unsigned int a2)
   return a2;
 }
 
-__int64 SdkHr_7bc890(__int64 result, __int64 a2)
+// The depth limit and the leftmost flag go in x3 and w4.
+__int64 SdkHr_7bc890(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bc8c0();
+    return SdkRoutine_7bc8c0(
+        result, a2, a3, (2 * __clz((unsigned __int64)(a2 - result))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7bd250(__int64 result, __int64 a2)
+__int64 SdkHr_7bd250(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bd280();
+    return SdkRoutine_7bd280(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 2))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7bd890(__int64 result, __int64 a2)
+__int64 SdkHr_7bd890(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bd8c0();
+    return SdkRoutine_7bd8c0(
+        result, a2, a3, (2 * __clz((unsigned __int64)(a2 - result))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7be280(__int64 result, __int64 a2)
+__int64 SdkHr_7be280(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7be2c0();
+    return SdkRoutine_7be2c0(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 1))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7be930(__int64 result, __int64 a2)
+__int64 SdkHr_7be930(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7be960();
+    return SdkRoutine_7be960(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 1))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7befd0(__int64 result, __int64 a2)
+__int64 SdkHr_7befd0(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bf000();
+    return SdkRoutine_7bf000(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 2))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7bf640(__int64 result, __int64 a2)
+__int64 SdkHr_7bf640(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bf680();
+    return SdkRoutine_7bf680(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 SdkHr_7c1590(__int64 result, __int64 a2)
+__int64 SdkHr_7c1590(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c15c0();
+    return SdkRoutine_7c15c0(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
   return result;
 }

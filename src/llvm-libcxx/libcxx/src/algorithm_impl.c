@@ -5,10 +5,10 @@
 __int128* SdkRoutine_7cd000(__int128*, __int128*, __int128*);
 __int16* SdkRoutine_7c6240(char*, char*, __int16*);
 __int64* SdkRoutine_7c8d40(__int64*, __int64*, __int64*);
-__int64 SdkRoutine_7bfcc0(void);
-__int64 SdkRoutine_7c0300(void);
-__int64 SdkRoutine_7c0940(void);
-__int64 SdkRoutine_7c0f80(void);
+__int64 SdkRoutine_7bfcc0(__int64, __int64, __int64, __int64, char);
+__int64 SdkRoutine_7c0300(__int64, __int64, __int64, __int64, char);
+__int64 SdkRoutine_7c0940(__int64, __int64, __int64, __int64, char);
+__int64 SdkRoutine_7c0f80(__int64, __int64, __int64, __int64, char);
 __int64 __netf2();
 __int64 __netf2_alt1(long double, long double) __asm__("__netf2");
 __int64
@@ -18,7 +18,8 @@ __int64
 std___1___introsort_7bd280_alt1(__int64 result, unsigned int*, char, __int64,
                                 char) __asm__("std___1___introsort_7bd280");
 __int64
-std___1___introsort_7c1c00_alt1(void) __asm__("std___1___introsort_7c1c00");
+std___1___introsort_7c1c00_alt1(__int64, __int64, long double, __int64, __int64,
+                                char) __asm__("std___1___introsort_7c1c00");
 bool algorithm_7cca80_alt1(__int128*, __int128*) __asm__("algorithm_7cca80");
 __int64 algorithm_7cc460_alt1(double*, double*) __asm__("algorithm_7cc460");
 __int64 algorithm_7c3100_alt1(unsigned __int8*,
@@ -55,13 +56,13 @@ int* std___1___introsort_7bf000(int* result, int* a2, __int64 a3, __int64 a4,
 __int64 std___1___sort_7bf610(__int64 result, unsigned int* a2, char a3);
 __int64* std___1___introsort_7bf680(__int64* result, __int64* a2, __int64 a3,
                                     __int64 a4, char a5);
-__int64 std___1___sort_7bfc90(__int64 result, __int64 a2);
-__int64 std___1___sort_7c02d0(__int64 result, __int64 a2);
-__int64 std___1___sort_7c0910(__int64 result, __int64 a2);
-__int64 std___1___sort_7c0f50(__int64 result, __int64 a2);
+__int64 std___1___sort_7bfc90(__int64 result, __int64 a2, __int64 a3);
+__int64 std___1___sort_7c02d0(__int64 result, __int64 a2, __int64 a3);
+__int64 std___1___sort_7c0910(__int64 result, __int64 a2, __int64 a3);
+__int64 std___1___sort_7c0f50(__int64 result, __int64 a2, __int64 a3);
 double* std___1___introsort_7c15c0(double* result, double* a2, __int64 a3,
                                    __int64 a4, char a5);
-__int64 std___1___sort_7c1bd0(__int64 result, __int64 a2);
+__int64 std___1___sort_7c1bd0(__int64 result, __int64 a2, __int64 a3);
 long double std___1___introsort_7c1c00(__int128* a1, __int128* a2,
                                        long double result, __int64 a4,
                                        __int64 a5, char a6);
@@ -5508,34 +5509,43 @@ LABEL_3:
   return result;
 }
 
-__int64 std___1___sort_7bfc90(__int64 result, __int64 a2)
+// The depth limit and the leftmost flag go in x3 and w4.
+__int64 std___1___sort_7bfc90(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bfcc0();
+    return SdkRoutine_7bfcc0(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 std___1___sort_7c02d0(__int64 result, __int64 a2)
+__int64 std___1___sort_7c02d0(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c0300();
+    return SdkRoutine_7c0300(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 std___1___sort_7c0910(__int64 result, __int64 a2)
+__int64 std___1___sort_7c0910(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c0940();
+    return SdkRoutine_7c0940(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
   return result;
 }
 
-__int64 std___1___sort_7c0f50(__int64 result, __int64 a2)
+__int64 std___1___sort_7c0f50(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c0f80();
+    return SdkRoutine_7c0f80(
+        result, a2, a3,
+        (2 * __clz((unsigned __int64)((a2 - result) >> 2))) ^ 0x7E, 1);
   }
   return result;
 }
@@ -6225,10 +6235,12 @@ LABEL_3:
   return result;
 }
 
-__int64 std___1___sort_7c1bd0(__int64 result, __int64 a2)
+__int64 std___1___sort_7c1bd0(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return std___1___introsort_7c1c00_alt1();
+    return std___1___introsort_7c1c00_alt1(
+        result, a2, COERCE_AS(long double, PSEUDO_REGISTER(__n128, "v0", "=w")),
+        a3, (2 * __clz((unsigned __int64)((a2 - result) >> 4))) ^ 0x7E, 1);
   }
   return result;
 }
