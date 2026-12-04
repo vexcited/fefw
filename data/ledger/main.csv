@@ -32248,7 +32248,7 @@ ad7440,440,verified,src/game/unnamed/b009_0.c,GameHr_ad7440
 ad7640,140,verified,src/g3d/res_file.c,ResFile_ad7640
 ad8640,760,verified,src/game/unnamed/b009_0.c,GameHr_ad8640
 ad8980,424,verified,src/game/unnamed/e003_0.c,GameHr_ad8980
-ad8b40,4740,verified,src/g3d/res_file.c,ResFile_ad8b40
+ad8b40,4772,verified,src/g3d/res_file.c,ResFile_ad8b40
 ada070,508,verified,src/g3d/unplaced.c,g3d_ada070
 ada270,1752,verified,src/g3d/unplaced_5.c,g3d_ada270
 ada970,504,verified,src/g3d/unplaced.c,g3d_ada970
@@ -48396,7 +48396,7 @@ fb5a30,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub14
 fb5a40,332,verified,src/game/unnamed/e005_4.c,GameHr_fb5a40
 fb5ba0,264,verified,src/game/unnamed/b014_2.c,GameHr_fb5ba0
 fb5cb0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_fb5cb0v
-fb5cc0,184,verified,src/game/unnamed/e005_4.c,GameHr_fb5cc0
+fb5cc0,272,verified,src/game/unnamed/e005_4.c,GameHr_fb5cc0
 fb5ed0,204,verified,src/game/unnamed/r005_0.c,GameHr_fb5ed0
 fb5fa0,268,verified,src/game/unnamed/b014_0.c,GameHr_fb5fa0
 fb60d0,124,verified,src/game/hub/hub_procs.cpp,_ZN4game3hub23ProcHubSeqObeliskWarpInD0Ev
@@ -51106,7 +51106,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10953f0,424,verified,src/game/unnamed/e006_0.c,GameHr_10953f0
 10955a0,416,verified,src/game/character/character_sound.c,CharacterSound_Unknown7
 1095750,672,verified,src/game/character/character_sound.c,CharacterSound_1095750
-1095a00,932,verified,src/game/character/character_sound.c,CharacterSound_1095a00
+1095a00,1164,verified,src/game/character/character_sound.c,CharacterSound_1095a00
 1096020,236,verified,src/game/character/character_sound.c,CharacterSound_1096020
 1096110,436,verified,src/game/character/character_sound.c,CharacterSound_1096110
 10962d0,348,verified,src/game/character/character_sound.c,CharacterSound_10962d0
@@ -58262,7 +58262,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12b5cd0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_12b5cd0v
 12b5ce0,1108,verified,src/game/game_side_story_data.c,GameSideStoryData_Unknown8
 12b6140,8,verified,src/game/game_trivial.cpp,_Z16GameStub_12b6140m
-12b6160,2012,verified,src/game/game_side_story_data.c,GameSideStoryData_Unknown9
+12b6160,2328,verified,src/game/game_side_story_data.c,GameSideStoryData_Unknown9
 12b6af0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_12b6af0m
 12b6b00,320,verified,src/game/game_side_story_data.c,GameSideStoryData_Unknown10
 12b6c60,320,verified,src/game/game_side_story_data.c,GameSideStoryData_12b6c60
@@ -78797,7 +78797,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17c4cd0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_17c4cd0v
 17c4ce0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_17c4ce0v
 17c4d00,480,verified,src/game/unnamed/r009_1.c,GameHr_17c4d00
-17c4f00,912,verified,src/game/unnamed/b024_0.c,GameHr_17c4f00
+17c4f00,1016,verified,src/game/unnamed/b024_0.c,GameHr_17c4f00
 17c5510,52,verified,src/game/unnamed/b024_0.c,GameHr_17c5510
 17c5550,92,verified,src/game/unnamed/b024_0.c,GameHr_17c5550
 17c55b0,552,verified,src/game/unnamed/b024_0.c,GameHr_17c55b0
