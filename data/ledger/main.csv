@@ -36622,7 +36622,7 @@ be6480,1020,verified,src/wld/unplaced.c,wld_be6480
 be68a0,1912,verified,src/wld/unplaced_10.c,wld_be68a0
 be7090,152,verified,src/wld/material_anim_module.c,MaterialAnimModule_be7090
 be7140,2064,verified,src/game/unnamed/b028_0.c,GameHr_be7140
-be9640,1776,verified,src/wld/unplaced_10.c,wld_be9640
+be9640,1920,verified,src/wld/unplaced_10.c,wld_be9640
 be9e20,236,verified,src/wld/material_anim_module.c,MaterialAnimModule_be9e20
 be9f20,356,verified,src/wld/material_anim_module.c,MaterialAnimModule_be9f20
 bea090,12,verified,src/wld/modules.cpp,_ZNK3wld18MaterialAnimModule7GetNameEv
@@ -45255,7 +45255,7 @@ ec97e0,580,verified,src/game/script/unplaced_8.c,game_script_ec97e0
 ec9a60,576,verified,src/game/script/unplaced_8.c,game_script_ec9a60
 ec9ce0,648,verified,src/game/script/unplaced_8.c,game_script_ec9ce0
 ec9fc0,856,verified,src/game/script/unplaced_8.c,game_script_ec9fc0
-eca340,676,verified,src/game/script/unplaced_8.c,game_script_eca340
+eca340,872,verified,src/game/script/unplaced_8.c,game_script_eca340
 eca6e0,720,verified,src/game/script/hub_unique_natives_impl.c,HubUniqueNatives_eca6e0
 eca9c0,760,verified,src/game/script/hub_unique_natives_impl.c,HubUniqueNatives_eca9c0
 ecacc0,668,verified,src/game/script/hub_unique_natives_impl.c,hub_unique_GetPart2RouteClearedCount
@@ -52521,7 +52521,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10f0fa0,164,verified,src/game/unnamed/b015_1.c,GameHr_10f0fa0
 10f1120,716,verified,src/game/unnamed/e006_3.c,GameHr_10f1120
 10f15b0,248,verified,src/game/unnamed/b015_1.c,GameHr_10f15b0
-10f16c0,656,verified,src/game/unnamed/e006_3.c,GameHr_10f16c0
+10f16c0,776,verified,src/game/unnamed/e006_3.c,GameHr_10f16c0
 10f1a20,264,verified,src/game/unnamed/b015_1.c,GameHr_10f1a20
 10f1b40,576,verified,src/game/unplaced_11.c,game_10f1b40
 10f1e60,552,verified,src/game/unnamed/e006_2.c,GameHr_10f1e60
@@ -53535,7 +53535,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 113af00,32,verified,src/game/unplaced_13.c,game_113af00
 113af20,28,verified,src/game/unplaced_13.c,game_113af20
 113af40,264,verified,src/game/unplaced_6.c,game_113af40
-113b050,1460,verified,src/game/unplaced_21.c,game_113b050
+113b050,1836,verified,src/game/unplaced_21.c,game_113b050
 113b8c0,84,verified,src/game/unplaced_6.c,game_113b8c0
 113ba00,824,verified,src/game/unnamed/b016_0.c,GameHr_113ba00
 113be80,84,verified,src/game/unplaced_6.c,game_113be80
@@ -65002,7 +65002,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14a26e0,144,verified,src/game/unplaced_12.c,game_14a26e0
 14a2780,144,verified,src/game/unplaced_12.c,game_14a2780
 14a2820,2436,verified,src/game/unplaced_26.c,game_14a2820
-14a3260,852,verified,src/game/unplaced_45.c,game_14a3260
+14a3260,1040,verified,src/game/unplaced_45.c,game_14a3260
 14a36c0,492,verified,src/game/unnamed/b019_1.c,GameHr_14a36c0
 14a3900,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 14a3920,308,verified,src/game/unplaced_12.c,game_14a3920
