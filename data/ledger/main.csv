@@ -5647,7 +5647,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 174630,52,verified,src/game/unnamed/b001_0.c,GameHr_174630
 174670,4,verified,src/game/game_trivial.cpp,_Z15GameStub_174670v
 174680,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x174680
-1746c0,188,verified,src/nn/atk/fx_none.c,FxNone_Unknown5
+1746c0,356,verified,src/nn/atk/fx_none.c,FxNone_Unknown5
 1748d0,72,verified,src/snd/fx/fx.cpp,_ZN3snd2fx10FxSurroundC2EPNS_7ManagerEPKci
 174920,4,verified,src/snd/fx/fx.cpp,_ZN3snd2fx10FxSurround7destroyEv
 174930,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x174930
@@ -15722,7 +15722,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 575380,24,verified,src/nn/ui2d/multi_arc_resource_accessor.c,MultiArcResourceAccessor_Unknown10
 5753a0,24,verified,src/nn/ui2d/multi_arc_resource_accessor.c,MultiArcResourceAccessor_Unknown11
 5753c0,96,verified,src/nn/ui2d/runtime_type_info_root.cpp,_ZN2nn4ui2d16ResourceAccessor24GetRuntimeTypeInfoStaticEv
-575420,248,verified,src/nn/ui2d/unplaced.c,nn_ui2d_575420
+575420,532,verified,src/nn/ui2d/unplaced.c,nn_ui2d_575420
 575640,28,verified,src/game/unnamed/b002_3.c,GameHr_575640
 575670,112,verified,src/nn/ui2d/unplaced_3.c,nn_ui2d_575670
 5756e0,644,verified,src/nn/ui2d/unplaced.c,nn_ui2d_5756e0
@@ -32370,7 +32370,7 @@ ae14c0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_ae14c0v
 ae14d0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_ae14d0v
 ae14e0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_ae14e0v
 ae1500,328,verified,src/game/unnamed/b009_1.c,GameHr_ae1500
-ae1660,480,verified,src/game/unnamed/b009_1.c,GameHr_ae1660
+ae1660,684,verified,src/game/unnamed/b009_1.c,GameHr_ae1660
 ae1980,428,verified,src/game/unnamed/b009_1.c,GameHr_ae1980
 ae1b80,4,verified,src/game/game_trivial.cpp,_Z15GameStub_ae1b80v
 ae1b90,4,verified,src/game/game_trivial.cpp,_Z15GameStub_ae1b90v
@@ -69289,7 +69289,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15e4660,112,verified,src/game/unnamed/b021_0.c,GameHr_15e4660
 15e46d0,392,verified,src/game/gameui/anonymous/game_ui_fade.c,GameUIFade_Destructor
 15e4880,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x15e4880
-15e48e0,164,verified,src/game/gameui/anonymous/game_ui_fade.c,GameUIFade_Unknown2
+15e48e0,396,verified,src/game/gameui/anonymous/game_ui_fade.c,GameUIFade_Unknown2
 15e4aa0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::(anonymous namespace)::ProcGameUIFade::In(int, game::gameui::Fade::Color, game::gameui::Fade::Speed, game::gameui::Fade::CaptureIn, game::menu::BasicMenu*)::'lambda'(bool), void (bool)>::deleting destructor"
 15e4ad0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::(anonymous namespace)::ProcGameUIFade::In(int, game::gameui::Fade::Color, game::gameui::Fade::Speed, game::gameui::Fade::CaptureIn, game::menu::BasicMenu*)::'lambda'(bool), void (bool)>::__clone()"
 15e4b20,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::(anonymous namespace)::ProcGameUIFade::In(int, game::gameui::Fade::Color, game::gameui::Fade::Speed, game::gameui::Fade::CaptureIn, game::menu::BasicMenu*)::'lambda'(bool), void (bool)>::__clone(__base*)"
@@ -72148,7 +72148,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1684780,2280,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_1684780
 1685230,300,verified,src/ui/game/control_lookup.cpp,_ZN2ui6Layout10GetControlIN4game6gameui7control13GmapTroopInfoEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE
 1685360,824,verified,src/ui/layout.c,Layout_1685360
-1685800,792,verified,src/ui/unplaced_4.c,ui_1685800
+1685800,884,verified,src/ui/unplaced_4.c,ui_1685800
 1685c40,1212,verified,src/ui/unplaced_3.c,ui_1685c40
 1686120,672,verified,src/game/unnamed/b022_0.c,GameHr_1686120
 1686400,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -72514,7 +72514,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1698e20,88,verified,src/game/hub/anonymous/area_menu_item.c,AreaMenuItem_ACall
 1698e80,92,verified,src/game/hub/fast_travel_menu_item.cpp,_ZN4game3hub12_GLOBAL__N_112AreaMenuItem12PlayDecideSeEv
 1698ee0,1744,verified,src/game/hub/anonymous/area_menu_item.c,AreaMenuItem_DrawText
-16995e0,3376,verified,src/game/hub/anonymous/unplaced_9.c,game_hub_anonymous_16995e0
+16995e0,3412,verified,src/game/hub/anonymous/unplaced_9.c,game_hub_anonymous_16995e0
 169a430,592,verified,src/game/hub/anonymous/unplaced_11.c,game_hub_anonymous_169a430
 169a6a0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x169a6a0
 169a6d0,120,verified,src/game/hub/anonymous/fast_travel_menu_item.c,game_hub_anonymous_FastTravelMenuItem_JumpCall_closure_Clone
@@ -83739,7 +83739,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 189adc0,452,verified,src/game/gameui/control/async_load_thumb_image.c,AsyncLoadThumbImage_189adc0
 189afa0,288,verified,src/game/gameui/control/menu_item_skill.c,MenuItemSkill_189afa0
 189b0e0,508,verified,src/game/gameui/control/menu_item_skill.c,MenuItemSkill_189b0e0
-189b300,1560,verified,src/game/gameui/control/menu_item_skill.c,MenuItemSkill_189b300
+189b300,1580,verified,src/game/gameui/control/menu_item_skill.c,MenuItemSkill_189b300
 189bb00,272,verified,src/game/gameui/control/menu_item_skill.c,MenuItemSkill_189bb00
 189bc20,8,verified,src/game/game_trivial.cpp,_Z16GameStub_189bc20m
 189bc30,8,verified,src/game/game_trivial.cpp,_Z16GameStub_189bc30m
@@ -85333,7 +85333,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1907360,112,verified,src/ui/text/text_selector.c,TextSelector_Unknown4
 19073e0,1868,verified,src/ui/text/text_selector.c,TextSelector_19073e0
 1907d20,508,verified,src/ui/text/text_selector.c,TextSelector_1907d20
-1907f20,652,verified,src/ui/text/text_selector.c,TextSelector_1907f20
+1907f20,744,verified,src/ui/text/text_selector.c,TextSelector_1907f20
 1908340,140,verified,src/ui/text/text_selector.c,TextSelector_Unknown3
 19083e0,704,verified,src/ui/text/unplaced_5.c,ui_text_19083e0
 1908840,292,verified,src/ui/text/text_tag_processor.c,TextTagProcessor_DeletingDestructor
