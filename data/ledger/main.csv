@@ -28074,7 +28074,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9604c0,40,verified,src/game/unnamed/b008_0.c,GameHr_9604c0
 9604f0,56,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIPN4game11UnrecoveredILj17EEENS_9allocatorIS4_EEED2B8nn210108Ev
 960540,284,verified,src/game/unnamed/b008_0.c,GameHr_960540
-960700,484,verified,src/game/unnamed/b008_0.c,GameHr_960700
+960700,616,verified,src/game/unnamed/b008_0.c,GameHr_960700
 9609c0,428,verified,src/game/unnamed/b008_0.c,GameHr_9609c0
 960b80,392,verified,src/game/unnamed/b008_0.c,GameHr_960b80
 960d20,592,verified,src/game/unnamed/r002_1.c,GameHr_960d20
@@ -51111,7 +51111,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1095a00,1164,verified,src/game/character/character_sound.c,CharacterSound_1095a00
 1096020,236,verified,src/game/character/character_sound.c,CharacterSound_1096020
 1096110,436,verified,src/game/character/character_sound.c,CharacterSound_1096110
-10962d0,348,verified,src/game/character/character_sound.c,CharacterSound_10962d0
+10962d0,360,verified,src/game/character/character_sound.c,CharacterSound_10962d0
 1096470,212,verified,src/game/character/character_sound.c,CharacterSound_Destructor
 1096550,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1096550
 10965a0,12,verified,src/game/game_trivial.cpp,_Z16GameStub_10965a0v
@@ -75876,7 +75876,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 171f300,344,verified,src/game/menu/anonymous/proc_delivery_transport_menu.c,ProcDeliveryTransportMenu_Unknown85
 171f460,812,verified,src/game/menu/anonymous/proc_delivery_transport_menu.c,game_menu_anonymous_ProcDeliveryTransportMenu_ACall
 171f7d0,276,verified,src/game/menu/anonymous/proc_delivery_transport_menu.c,game_menu_anonymous_ProcDeliveryTransportMenu_BCall
-171f920,536,verified,src/game/menu/anonymous/unplaced_8.c,game_menu_anonymous_171f920
+171f920,556,verified,src/game/menu/anonymous/unplaced_8.c,game_menu_anonymous_171f920
 171fc00,208,verified,src/game/menu/transport_menu.cpp,_ZN4game4menu12_GLOBAL__N_125ProcDeliveryTransportMenu10Unknown137Ev
 171fcd0,32,verified,src/game/menu/anonymous/proc_delivery_transport_menu.c,ProcDeliveryTransportMenu_Unknown141
 171fcf0,32,verified,src/game/menu/anonymous/proc_delivery_transport_menu.c,ProcDeliveryTransportMenu_Unknown142
