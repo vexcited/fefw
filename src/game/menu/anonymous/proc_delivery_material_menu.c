@@ -390,13 +390,12 @@ __int64 game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog(_QWORD* a1)
   __int64 v36;
   _QWORD* v37;
   __int64 v38;
-  _BYTE v39[24];
-  struct {
+  // One frame record, a std::function then a Variables wrapper.
+  struct __attribute__((aligned(16))) {
+    _BYTE v39[24];
     __int64 v40;
     _BYTE* v41;
-  } v40_;
-  _QWORD** v42;
-  struct {
+    _QWORD** v42;
     _QWORD* v43;
     __int64 v44;
     __int64 v45;
@@ -404,7 +403,7 @@ __int64 game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog(_QWORD* a1)
     _BYTE* v47;
     __int64 v48;
     int v49;
-  } v43_;
+  } v39_;
   struct {
     _QWORD v50[2];
     int v51;
@@ -531,9 +530,9 @@ LABEL_37:
   v55_.v57 = v4;
   v50_.v51 = v9;
   v50_.v52 = v4;
-  *(_QWORD*)&v39[8] = v4 | (unsigned __int64)(v5 << 32);
-  *(_QWORD*)&v39[16] = a1;
-  v40_.v41 = v39;
+  *(_QWORD*)&v39_.v39[8] = v4 | (unsigned __int64)(v5 << 32);
+  *(_QWORD*)&v39_.v39[16] = a1;
+  v39_.v41 = v39_.v39;
   v60_.v60[0] = GameData_20cd570;
   v60_.v60[1] = a1;
   v50_.v54 = v50_.v50;
@@ -544,7 +543,7 @@ LABEL_37:
     v27 = v10;
   }
   v60_.v61 = v60_.v60;
-  *(_QWORD*)v39 = GameData_20cd4f0;
+  *(_QWORD*)v39_.v39 = GameData_20cd4f0;
   v55_.v55[0] = GameData_20cd6f0;
   v55_.v55[1] = a1;
   v55_.v59 = v55_.v55;
@@ -552,8 +551,8 @@ LABEL_37:
   v50_.v50[1] = a1;
   v28 = game_menu_ExchangeNumDialog_CreateBindExchange(
       (__int64)a1, v9, 0, v27, (__int64)"MID_DeliveryMenu_Select_Confirm",
-      &GameData_1a9f09e, (__int64)v39, (__int64)v60_.v60, (__int64)v55_.v55,
-      (__int64)v50_.v50);
+      &GameData_1a9f09e, (__int64)v39_.v39, (__int64)v60_.v60,
+      (__int64)v55_.v55, (__int64)v50_.v50);
   if (v50_.v54 == v50_.v50) {
     v29 = 32;
   }
@@ -587,14 +586,14 @@ LABEL_50:
   }
   (*(void (**)(__int64))(*v60_.v61 + v31))((__int64)v60_.v61);
 LABEL_55:
-  if (v40_.v41 == v39) {
+  if (v39_.v41 == v39_.v39) {
     v32 = 32;
     goto LABEL_59;
   }
-  if (v40_.v41 != nullptr) {
+  if (v39_.v41 != nullptr) {
     v32 = 40;
   LABEL_59:
-    (*(void (**)(__int64))(*(_QWORD*)v40_.v41 + v32))((__int64)v40_.v41);
+    (*(void (**)(__int64))(*(_QWORD*)v39_.v41 + v32))((__int64)v39_.v41);
   }
   v33 = *(int*)(v6 + 40);
   v34 = *(_QWORD*)(v6 + 88);
@@ -610,56 +609,56 @@ LABEL_55:
                              8LL) +
                   12LL * (int)v33 + 4);
   }
-  *(_DWORD*)v39 = 8;
-  *(_QWORD*)&v39[4] = *v35;
+  *(_DWORD*)v39_.v39 = 8;
+  *(_QWORD*)&v39_.v39[4] = *v35;
   if (*(_BYTE*)GameData_212ceb0 != 0) {
     v36 = *GameData_212ceb0;
   }
   else {
     v36 = 0;
   }
-  *(_QWORD*)&v39[12] = v36;
-  WORD1(v40_.v40) = 0;
-  HIDWORD(v40_.v40) = 0;
-  v43_.v44 = 0;
-  v43_.v45 = 0;
-  v43_.v46 = 0;
-  v43_.v47 = nullptr;
-  v42 = &v43_.v43;
-  v43_.v43 = nullptr;
-  GameRoutine_930b90((__int64)&v40_.v40, (__int64)GameData_212c8b0[0]);
-  v43_.v48 = 0x100000000LL;
-  v43_.v49 = -1;
-  ObeliskDestinyMenuItem_1a06060(v28 + 190, (int*)v39, 0);
-  LODWORD(v40_.v41) = 0;
-  v40_.v40 = 0;
-  if ((v43_.v45 & 1) != 0) {
-    *v43_.v47 = 0;
-    v43_.v46 = 0;
+  *(_QWORD*)&v39_.v39[12] = v36;
+  WORD1(v39_.v40) = 0;
+  HIDWORD(v39_.v40) = 0;
+  v39_.v44 = 0;
+  v39_.v45 = 0;
+  v39_.v46 = 0;
+  v39_.v47 = nullptr;
+  v39_.v42 = &v39_.v43;
+  v39_.v43 = nullptr;
+  GameRoutine_930b90((__int64)&v39_.v40, (__int64)GameData_212c8b0[0]);
+  v39_.v48 = 0x100000000LL;
+  v39_.v49 = -1;
+  ObeliskDestinyMenuItem_1a06060(v28 + 190, (int*)v39_.v39, 0);
+  LODWORD(v39_.v41) = 0;
+  v39_.v40 = 0;
+  if ((v39_.v45 & 1) != 0) {
+    *v39_.v47 = 0;
+    v39_.v46 = 0;
   }
   else {
-    LOWORD(v43_.v45) = 0;
+    LOWORD(v39_.v45) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v42, v43_.v43);
-  v43_.v43 = nullptr;
-  v43_.v44 = 0;
-  v42 = &v43_.v43;
-  if ((v43_.v45 & 1) != 0) {
-    v37 = v43_.v47;
-    if (v43_.v47 != nullptr) {
+  GameRoutine_6e3b50((__int64)&v39_.v42, v39_.v43);
+  v39_.v43 = nullptr;
+  v39_.v44 = 0;
+  v39_.v42 = &v39_.v43;
+  if ((v39_.v45 & 1) != 0) {
+    v37 = v39_.v47;
+    if (v39_.v47 != nullptr) {
       v38 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v38 = 56;
       }
       nn_mem_StandardAllocator_Free_alt1(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v38, (__int64)v43_.v47);
-      v37 = v43_.v43;
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v38, (__int64)v39_.v47);
+      v37 = v39_.v43;
     }
   }
   else {
     v37 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v42, v37);
+  GameRoutine_6e3b50((__int64)&v39_.v42, v37);
   return 12;
 }
 

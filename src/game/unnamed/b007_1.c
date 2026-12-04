@@ -6853,15 +6853,14 @@ void GameHr_8ed4b0(__int64 a1, unsigned __int8* a2)
   struct {
     __int64 v12;
     int v13;
-  } v12_;
-  _QWORD** v14;
-  struct {
+    char gapc_[4];
+    _QWORD** v14;
     _QWORD* v15;
     __int64 v16;
     __int64 v17;
     __int64 v18;
     _BYTE* v19;
-  } v15_;
+  } v12_;
 
   v2 = *(
       _QWORD*)(*(_QWORD*)(*(_QWORD*)GameData_212cd68_alt1[0] + 64LL) +
@@ -6879,12 +6878,12 @@ void GameHr_8ed4b0(__int64 a1, unsigned __int8* a2)
       v8 = *(_QWORD*)(a1 + 16);
       WORD1(v12_.v12) = 0;
       HIDWORD(v12_.v12) = 0;
-      v15_.v16 = 0;
-      v15_.v17 = 0;
-      v15_.v18 = 0;
-      v15_.v19 = nullptr;
-      v14 = &v15_.v15;
-      v15_.v15 = nullptr;
+      v12_.v16 = 0;
+      v12_.v17 = 0;
+      v12_.v18 = 0;
+      v12_.v19 = nullptr;
+      v12_.v14 = &v12_.v15;
+      v12_.v15 = nullptr;
       GameRoutine_930b90_alt1((__int64)&v12_.v12, (__int64)a2);
       v9 = *(_QWORD*)(v8 + 32);
       v12_.v13 = 0;
@@ -6895,33 +6894,33 @@ void GameHr_8ed4b0(__int64 a1, unsigned __int8* a2)
       (*(void (**)(__int64, __int64*))(*(_QWORD*)v9 + 48LL))(v9, &v12_.v12);
       v12_.v13 = 0;
       v12_.v12 = 0;
-      if ((v15_.v17 & 1) != 0) {
-        *v15_.v19 = 0;
-        v15_.v18 = 0;
+      if ((v12_.v17 & 1) != 0) {
+        *v12_.v19 = 0;
+        v12_.v18 = 0;
       }
       else {
-        LOWORD(v15_.v17) = 0;
+        LOWORD(v12_.v17) = 0;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v14, v15_.v15);
-      v15_.v15 = nullptr;
-      v15_.v16 = 0;
-      v14 = &v15_.v15;
-      if ((v15_.v17 & 1) != 0) {
-        v10 = v15_.v19;
-        if (v15_.v19 != nullptr) {
+      GameRoutine_6e3b50_alt1((__int64)&v12_.v14, v12_.v15);
+      v12_.v15 = nullptr;
+      v12_.v16 = 0;
+      v12_.v14 = &v12_.v15;
+      if ((v12_.v17 & 1) != 0) {
+        v10 = v12_.v19;
+        if (v12_.v19 != nullptr) {
           v11 = 128;
           if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
             v11 = 56;
           }
           nn_mem_StandardAllocator_Free_alt1(
-              *(_QWORD*)fw_memory_g_heap_manager_ptr + v11, (__int64)v15_.v19);
-          v10 = v15_.v15;
+              *(_QWORD*)fw_memory_g_heap_manager_ptr + v11, (__int64)v12_.v19);
+          v10 = v12_.v15;
         }
       }
       else {
         v10 = nullptr;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v14, v10);
+      GameRoutine_6e3b50_alt1((__int64)&v12_.v14, v10);
     }
   }
 }

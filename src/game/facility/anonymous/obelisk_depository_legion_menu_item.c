@@ -631,17 +631,15 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   _QWORD* v18;
   __int64 v19;
   // One record in the original frame.
-  struct __attribute__((packed, aligned(16))) {
+  struct __attribute__((packed, aligned(8))) {
     int v20;
     __int64 v21;
     __int64 v22;
-  } v20_;
-  struct {
+    char gap14_[4];
     __int64 v23;
     int v24;
-  } v23_;
-  _QWORD** v25;
-  struct {
+    char gap24_[4];
+    _QWORD** v25;
     _QWORD* v26;
     __int64 v27;
     __int64 v28;
@@ -650,7 +648,7 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
     int v31;
     int v32;
     int v33;
-  } v26_;
+  } v20_;
 
   v2 = *(unsigned int*)(a1 + 40);
   v5 = GameData_212cf80[0];
@@ -674,48 +672,48 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
     v10 = 0;
   }
   v20_.v22 = v10;
-  WORD1(v23_.v23) = 0;
-  HIDWORD(v23_.v23) = 0;
-  v26_.v27 = 0;
-  v26_.v28 = 0;
-  v26_.v29 = 0;
-  v26_.v30 = nullptr;
-  v25 = &v26_.v26;
-  v26_.v26 = nullptr;
-  GameRoutine_930b90((__int64)&v23_.v23, (__int64)GameData_212c8b0[0]);
-  v26_.v31 = 0;
-  v26_.v32 = v7;
-  v26_.v33 = 0;
+  WORD1(v20_.v23) = 0;
+  HIDWORD(v20_.v23) = 0;
+  v20_.v27 = 0;
+  v20_.v28 = 0;
+  v20_.v29 = 0;
+  v20_.v30 = nullptr;
+  v20_.v25 = &v20_.v26;
+  v20_.v26 = nullptr;
+  GameRoutine_930b90((__int64)&v20_.v23, (__int64)GameData_212c8b0[0]);
+  v20_.v31 = 0;
+  v20_.v32 = v7;
+  v20_.v33 = 0;
   ObeliskDestinyMenuItem_1a06060((_QWORD*)(a2 + 1520), &v20_.v20, 0);
-  v23_.v24 = 0;
-  v23_.v23 = 0;
-  if ((v26_.v28 & 1) != 0) {
-    *v26_.v30 = 0;
-    v26_.v29 = 0;
+  v20_.v24 = 0;
+  v20_.v23 = 0;
+  if ((v20_.v28 & 1) != 0) {
+    *v20_.v30 = 0;
+    v20_.v29 = 0;
   }
   else {
-    LOWORD(v26_.v28) = 0;
+    LOWORD(v20_.v28) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v25, v26_.v26);
-  v26_.v26 = nullptr;
-  v26_.v27 = 0;
-  v25 = &v26_.v26;
-  if ((v26_.v28 & 1) != 0) {
-    v11 = v26_.v30;
-    if (v26_.v30 != nullptr) {
+  GameRoutine_6e3b50((__int64)&v20_.v25, v20_.v26);
+  v20_.v26 = nullptr;
+  v20_.v27 = 0;
+  v20_.v25 = &v20_.v26;
+  if ((v20_.v28 & 1) != 0) {
+    v11 = v20_.v30;
+    if (v20_.v30 != nullptr) {
       v12 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v12 = 56;
       }
       nn_mem_StandardAllocator_Free(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v12, (__int64)v26_.v30);
-      v11 = v26_.v26;
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v12, (__int64)v20_.v30);
+      v11 = v20_.v26;
     }
   }
   else {
     v11 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v25, v11);
+  GameRoutine_6e3b50((__int64)&v20_.v25, v11);
   v13 = *(unsigned int*)(a1 + 40);
   if ((int)v13 >= 0) {
     v14 =
@@ -746,48 +744,48 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
     v17 = 0;
   }
   v20_.v22 = v17;
-  WORD1(v23_.v23) = 0;
-  HIDWORD(v23_.v23) = 0;
-  v26_.v27 = 0;
-  v26_.v28 = 0;
-  v26_.v29 = 0;
-  v26_.v30 = nullptr;
-  v25 = &v26_.v26;
-  v26_.v26 = nullptr;
-  GameRoutine_930b90((__int64)&v23_.v23, (__int64)GameData_212c8b0[0]);
-  v26_.v31 = 0;
-  v26_.v32 = v16;
-  v26_.v33 = 0;
+  WORD1(v20_.v23) = 0;
+  HIDWORD(v20_.v23) = 0;
+  v20_.v27 = 0;
+  v20_.v28 = 0;
+  v20_.v29 = 0;
+  v20_.v30 = nullptr;
+  v20_.v25 = &v20_.v26;
+  v20_.v26 = nullptr;
+  GameRoutine_930b90((__int64)&v20_.v23, (__int64)GameData_212c8b0[0]);
+  v20_.v31 = 0;
+  v20_.v32 = v16;
+  v20_.v33 = 0;
   ObeliskDestinyMenuItem_1a06060((_QWORD*)(a2 + 1544), &v20_.v20, 0);
-  v23_.v24 = 0;
-  v23_.v23 = 0;
-  if ((v26_.v28 & 1) != 0) {
-    *v26_.v30 = 0;
-    v26_.v29 = 0;
+  v20_.v24 = 0;
+  v20_.v23 = 0;
+  if ((v20_.v28 & 1) != 0) {
+    *v20_.v30 = 0;
+    v20_.v29 = 0;
   }
   else {
-    LOWORD(v26_.v28) = 0;
+    LOWORD(v20_.v28) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v25, v26_.v26);
-  v26_.v26 = nullptr;
-  v26_.v27 = 0;
-  v25 = &v26_.v26;
-  if ((v26_.v28 & 1) != 0) {
-    v18 = v26_.v30;
-    if (v26_.v30 != nullptr) {
+  GameRoutine_6e3b50((__int64)&v20_.v25, v20_.v26);
+  v20_.v26 = nullptr;
+  v20_.v27 = 0;
+  v20_.v25 = &v20_.v26;
+  if ((v20_.v28 & 1) != 0) {
+    v18 = v20_.v30;
+    if (v20_.v30 != nullptr) {
       v19 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v19 = 56;
       }
       nn_mem_StandardAllocator_Free(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v19, (__int64)v26_.v30);
-      v18 = v26_.v26;
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v19, (__int64)v20_.v30);
+      v18 = v20_.v26;
     }
   }
   else {
     v18 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v25, v18);
+  GameRoutine_6e3b50((__int64)&v20_.v25, v18);
 }
 
 __int64 ObeliskDepositoryLegionMenuItem_Unknown79(__int64 a1)

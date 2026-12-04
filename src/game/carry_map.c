@@ -526,15 +526,16 @@ void game_CarryMap_RideMap_Restore_closure_Invoke(__int64 a1, int* a2)
     int v23;
     char gap8_[8];
     _QWORD* v24;
+    _QWORD v25[5];
   } v21_;
-  _QWORD v25[5];
   struct {
     _BYTE v26[2];
     __int16 v27;
     int v28;
+    char gap8_[8];
+    _QWORD* v29;
+    _QWORD v30[5];
   } v26_;
-  _QWORD* v29;
-  _QWORD v30[5];
 
   v2 = *(_QWORD**)(a1 + 8);
   v3 = v2[1];
@@ -650,16 +651,16 @@ LABEL_25:
     LABEL_48:
       v26_.v27 = 0;
       v26_.v28 = 0;
-      v29 = v30;
-      memset(v30, 0, sizeof(v30));
+      v26_.v29 = v26_.v30;
+      memset(v26_.v30, 0, sizeof(v26_.v30));
       GameRoutine_930b90_alt1((__int64)v26_.v26, (__int64)v12);
-      if (&v29 != v13) {
-        GameRoutine_6e36c0_alt2((__int64)&v29, (_QWORD*)v9[4], v9 + 5);
+      if (&v26_.v29 != v13) {
+        GameRoutine_6e36c0_alt2((__int64)&v26_.v29, (_QWORD*)v9[4], v9 + 5);
       }
       v21_.v22 = 0;
       v21_.v23 = 0;
-      v21_.v24 = v25;
-      memset(v25, 0, sizeof(v25));
+      v21_.v24 = v21_.v25;
+      memset(v21_.v25, 0, sizeof(v21_.v25));
       GameRoutine_930b90_alt1((__int64)v21_.v21, (__int64)v12);
       UnitVariables_930e20_alt1((__int64)v26_.v26);
       RidePool_93c4f0_alt1(*(_QWORD*)(GameData_21f42d0 + 8), v5, v21_.v21);
