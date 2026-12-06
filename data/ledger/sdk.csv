@@ -9846,7 +9846,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2323c0,60,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo10InitializeEi
 232410,64,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio23SplitterDestinationData10InitializeEv
 232450,56,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager8AllocateEv
-2324a0,248,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager19AcquireSplitterInfoEiii
+2324a0,376,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager19AcquireSplitterInfoEiii
 232720,16,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo9SetInUsedEb
 232730,16,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo15SetChannelCountEi
 232740,16,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo13SetSampleRateEi
@@ -10516,9 +10516,9 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 24f6e0,8,verified,src/nn/audio/server/voice_context.cpp,_ZNK2nn5audio6server12VoiceContext8GetCountEv
 24f700,468,verified,src/nn/audio/server/voice_context.cpp,_ZN2nn5audio6server12VoiceContext8SortInfoEv
 24f8f0,24,verified,src/nn/audio/server/voice_context.cpp,_ZN2nn5audio6server12VoiceContext22UpdateStateByDspSharedEv
-24f920,3092,verified,src/nn/audio/server/voice_context.cpp,_ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZN2nn5audio6server12VoiceContext8SortInfoEvE3$_1NS4_12SpanIteratorIPNS4_9VoiceInfoEEELb0EEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEb
+24f920,3484,verified,src/nn/audio/server/voice_context.cpp,_ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZN2nn5audio6server12VoiceContext8SortInfoEvE3$_1NS4_12SpanIteratorIPNS4_9VoiceInfoEEELb0EEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEb
 250810,300,verified,src/nn/audio/server/voice_context.cpp,_ZNSt3__17__sort3B8nn210108INS_17_ClassicAlgPolicyERZN2nn5audio6server12VoiceContext8SortInfoEvE3$_1NS4_12SpanIteratorIPNS4_9VoiceInfoEEETnNS_9enable_ifIXnt21__use_branchless_sortIT0_T1_EEiE4typeELi0EEEbSE_SE_SE_SD_
-250940,272,verified,src/nn/audio/server/voice_context.cpp,_ZNSt3__17__sort5B8nn210108INS_17_ClassicAlgPolicyERZN2nn5audio6server12VoiceContext8SortInfoEvE3$_1NS4_12SpanIteratorIPNS4_9VoiceInfoEEETnNS_9enable_ifIXnt21__use_branchless_sortIT0_T1_EEiE4typeELi0EEEvSE_SE_SE_SE_SE_SD_
+250940,468,verified,src/nn/audio/server/voice_context.cpp,_ZNSt3__17__sort5B8nn210108INS_17_ClassicAlgPolicyERZN2nn5audio6server12VoiceContext8SortInfoEvE3$_1NS4_12SpanIteratorIPNS4_9VoiceInfoEEETnNS_9enable_ifIXnt21__use_branchless_sortIT0_T1_EEiE4typeELi0EEEvSE_SE_SE_SE_SE_SD_
 250b40,816,verified,src/nn/audio/server/voice_context.cpp,_ZNSt3__127__insertion_sort_incompleteB8nn210108INS_17_ClassicAlgPolicyERZN2nn5audio6server12VoiceContext8SortInfoEvE3$_1NS4_12SpanIteratorIPNS4_9VoiceInfoEEEEEbT1_SC_T0_
 250e80,12,verified,src/nn/audio/server/upsampler_manager.cpp,_ZN2nn5audio13UpsamplerInfoC2Ev
 250e90,16,verified,src/nn/audio/server/upsampler_manager.cpp,_ZN2nn5audio6server16UpsamplerManagerC2EiPNS0_13UpsamplerInfoEPa
@@ -12854,7 +12854,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 35e9a0,892,verified,src/fdk-aac/libAACdec/src/channel.cpp,_ZN2nn5codec26CChannel_CodebookTableInitEPNS0_22CAacDecoderChannelInfoE
 35ed40,1656,verified,src/fdk-aac/libAACdec/src/channel_impl.c,nn_codec_CChannelElement_Read
 35f4f0,188,disputed,src/fdk-aac/libAACdec/src/channelinfo.cpp,_ZN2nn5codec13IcsReadMaxSfbEPNS0_13FDK_BITSTREAMEPNS0_8CIcsInfoEPKNS0_16SamplingRateInfoE
-35f650,1128,verified,src/fdk-aac/libAACdec/src/unplaced_2.c,fdk_aac_libAACdec_src_35f650
+35f650,1324,verified,src/fdk-aac/libAACdec/src/unplaced_2.c,fdk_aac_libAACdec_src_35f650
 35fba0,156,verified,src/fdk-aac/libAACdec/src/channelinfo.cpp,_ZN2nn5codec19getSamplingRateInfoEPNS0_16SamplingRateInfoEjjj
 35fc40,324,verified,src/fdk-aac/libAACenc/src/channel_map_impl.c,nn_codec_FDKaacEnc_getChannelAssignment
 35fed0,212,verified,src/fdk-aac/libAACenc/src/channel_map.cpp,_ZN2nn5codec37FDKaacEnc_GetChannelModeConfigurationE12CHANNEL_MODE
@@ -13142,7 +13142,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 38f9a0,548,verified,src/nn/codec/quantization.cpp,_ZN2nn5codec35FDKaacEnc_calcSfbQuantEnergyAndDistEPiPsiiS1_S1_
 38fbd0,508,verified,src/fdk-aac/libAACdec/src/rvlc.cpp,_ZN2nn5codec17decodeRVLCodewordEPNS0_13FDK_BITSTREAMEPNS0_11CErRvlcInfoE
 38fe80,1576,verified,src/fdk-aac/libAACdec/src/rvlc_impl.c,nn_codec_CRvlc_Read
-390500,4632,verified,src/fdk-aac/libAACdec/src/rvlc_impl.c,nn_codec_CRvlc_Decode
+390500,4752,verified,src/fdk-aac/libAACdec/src/rvlc_impl.c,nn_codec_CRvlc_Decode
 391960,716,verified,src/fdk-aac/libAACdec/src/rvlc.cpp,_ZN2nn5codec18CRvlc_ElementCheckEPPNS0_22CAacDecoderChannelInfoEPPNS0_28CAacDecoderStaticChannelInfoEji
 391c60,540,verified,src/fdk-aac/libAACdec/src/rvlcbit_impl.c,nn_codec_rvlcReadBitFromBitstream
 391e80,2616,verified,src/fdk-aac/libAACdec/src/rvlcconceal.cpp,_ZN2nn5codec49BidirectionalEstimation_UseLowerScfOfCurrentFrameEPNS0_22CAacDecoderChannelInfoE
@@ -14197,12 +14197,12 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 40ef90,200,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail11ReadXValuesEPtS2_PPKht
 40f060,168,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail11SkipXValuesEPPKht
 40f110,64,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail27AddXValuesToOtfKerningTableEPiPNS0_15OtfKerningTableEtttt
-40f160,1172,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail10ReadClass2EPiPNS0_15OtfKerningTableEPKvttttt
-40f6e0,2276,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail10ReadClass1EPiPNS0_15OtfKerningTableEPKvtttttt
+40f160,1340,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail10ReadClass2EPiPNS0_15OtfKerningTableEPKvttttt
+40f6e0,2404,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail10ReadClass1EPiPNS0_15OtfKerningTableEPKvtttttt
 410180,1416,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail38PickKernXValuesFromGlyphPairAdjustmentEPiPNS0_15OtfKerningTableEPKvtPPKh
 410820,384,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail38PickKernXValuesFromClassPairAdjustmentEPiPNS0_15OtfKerningTableEPKvtPPKh
 410ac0,1076,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail15PickKernXValuesEPiPNS0_15OtfKerningTableEPKvttt
-411680,956,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail41PickPaltXValuesFromSinglePositioningValueEPiPNS0_15OtfKerningTableEPKvtPPKh
+411680,976,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail41PickPaltXValuesFromSinglePositioningValueEPiPNS0_15OtfKerningTableEPKvtPPKh
 411ac0,580,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail43PickPaltXValuesFromArrayOfPositioningValuesEPiPNS0_15OtfKerningTableEPKvtPPKh
 411d60,836,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail15PickPaltXValuesEPiPNS0_15OtfKerningTableEPKvttt
 4120f0,60,verified,src/nn/fontll/fontll_otf_kerning_table.cpp,_ZN2nn6fontll6detail18CompareKerningPairERKNS0_15OtfKerningTable11KerningPairES5_
@@ -15350,11 +15350,11 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 47bda0,904,verified,src/nn/gs/unplaced.c,nn_gs_47bda0
 47c140,1016,verified,src/nn/gs/unplaced.c,nn_gs_47c140
 47c6a0,396,verified,src/nn/gs/unplaced.c,nn_gs_47c6a0
-47ca40,396,verified,src/nn/gs/unplaced.c,nn_gs_47ca40
-47cde0,420,verified,src/nn/gs/unplaced.c,nn_gs_47cde0
+47ca40,496,verified,src/nn/gs/unplaced.c,nn_gs_47ca40
+47cde0,508,verified,src/nn/gs/unplaced.c,nn_gs_47cde0
 47d1a0,396,verified,src/nn/gs/unplaced.c,nn_gs_47d1a0
 47d540,420,verified,src/nn/gs/unplaced.c,nn_gs_47d540
-47d900,420,verified,src/nn/gs/unplaced.c,nn_gs_47d900
+47d900,508,verified,src/nn/gs/unplaced.c,nn_gs_47d900
 47dcc0,600,verified,src/nn/gs/unplaced.c,nn_gs_47dcc0
 47e3a0,600,verified,src/nn/gs/unplaced.c,nn_gs_47e3a0
 47e720,580,verified,src/nn/gs/unplaced.c,nn_gs_47e720
@@ -17467,7 +17467,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4e20c0,948,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_readBlock
 4e2540,452,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,MatroskaExtractor_4e2540
 4e2720,500,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_mp3FrameRead
-4e2fa0,1324,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_read
+4e2fa0,1340,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_read
 4e37a0,240,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaExtractor_CreateSeekTable
 4e38a0,8,verified,src/nandroid/extractors/mkv/MatroskaExtractor.cpp,_ZNK8nandroid17MatroskaExtractor15isLiveStreamingEv
 4e38b0,580,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaExtractor_MatroskaExtractor
@@ -27157,7 +27157,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 686330,60,verified,src/nn/unnamed/s004_1.c,SdkHr_686330
 686370,72,verified,src/nn/unnamed/s004_1.c,SdkHr_686370
 6863c0,2080,verified,src/nn/unnamed/a001_2.c,SdkHr_6863c0
-686c00,28,verified,src/nn/unnamed/s004_1.c,SdkHr_686c00
+686c00,400,verified,src/nn/unnamed/s004_1.c,SdkHr_686c00
 686d90,656,verified,src/nn/unnamed/t002_0.c,SdkHr_686d90
 687020,2352,verified,src/nn/unplaced_4.c,nn_687020
 687900,288,verified,src/nn/unnamed/s004_1.c,SdkHr_687900
@@ -32507,7 +32507,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7c1590,40,verified,src/nn/unnamed/s005_0.c,SdkHr_7c1590
 7c15c0,1504,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7c15c0
 7c1bd0,40,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___sort_7c1bd0
-7c1c00,1528,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7c1c00
+7c1c00,2784,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7c1c00
 7c28c0,2024,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c28c0
 7c3100,744,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c3100
 7c3400,936,verified,src/llvm-libcxx/libcxx/src/algorithm.cpp,_ZNSt3__119__partial_sort_implB8ne180100INS_17_ClassicAlgPolicyERNS_6ranges4lessEPcS5_EET1_S6_S6_T2_OT0_
