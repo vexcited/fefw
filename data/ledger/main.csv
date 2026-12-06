@@ -37140,7 +37140,7 @@ c26680,276,verified,src/game/unnamed/b010_0.c,GameHr_c26680
 c267a0,5036,verified,src/wld/unplaced.c,wld_c267a0
 c27c00,1740,verified,src/game/unnamed/b010_0.c,GameHr_c27c00
 c284a0,2108,verified,src/game/unnamed/b010_1.c,GameHr_c284a0
-c28e40,3404,verified,src/game/unnamed/b010_1.c,GameHr_c28e40
+c28e40,3408,verified,src/game/unnamed/b010_1.c,GameHr_c28e40
 c29c40,884,verified,src/game/unnamed/b010_1.c,GameHr_c29c40
 c29fe0,288,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIN4game16UnrecoveredValueILj4ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_
 c2a120,308,verified,src/game/unnamed/b010_0.c,GameHr_c2a120
@@ -52154,7 +52154,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10dce60,676,verified,src/game/script/unplaced_8.c,game_script_10dce60
 10dd170,160,verified,src/game/script/hub_ui_natives.cpp,_ZN4game6script3hub2ui16GetMessageDirectERKN2as6stringE
 10dd210,1060,verified,src/game/unplaced_11.c,game_10dd210
-10dd6a0,1048,verified,src/game/combat/combat_universe.c,game_combat_CombatUniverse_MakeLastSituationOnSkip
+10dd6a0,1080,verified,src/game/combat/combat_universe.c,game_combat_CombatUniverse_MakeLastSituationOnSkip
 10ddb30,564,verified,src/game/combat/combat_universe.c,CombatUniverse_10ddb30
 10de1a0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_10de1a0v
 10de1b0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatUniverse::MakeLastSituationOnSkip()::$_0, void (int, game::combat::CombatCharacter*)>::deleting destructor"
@@ -57846,7 +57846,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12968e0,1596,verified,src/game/unplaced_7.c,game_12968e0
 12975e0,2512,verified,src/game/unplaced_16.c,game_12975e0
 12982e0,220,verified,src/game/unplaced_7.c,game_12982e0
-1298700,1248,verified,src/game/unnamed/b017_3.c,GameHr_1298700
+1298700,1296,verified,src/game/unnamed/b017_3.c,GameHr_1298700
 1298cc0,648,verified,src/game/ai_think.c,game_AIThink_ActionSpecialAttack
 1299040,1852,verified,src/game/ai_think.c,AIThink_1299040
 12998a0,928,verified,src/game/ai_think.c,AIThink_12998a0
