@@ -41435,7 +41435,7 @@ da78a0,180,verified,src/game/hub/anonymous/proc_hub_seq_encounter_result.c,ProcH
 da7960,68,verified,src/game/game_trivial_singletons.cpp,_Z15GameStub_da7960m
 da79b0,132,verified,src/game/game_trivial_buffer_owners.cpp,_Z15GameStub_da79b0m
 da7a40,396,verified,src/game/unplaced_3.c,game_da7a40
-da7be0,1392,verified,src/game/unplaced_3.c,game_da7be0
+da7be0,1408,verified,src/game/unplaced_3.c,game_da7be0
 da8200,916,verified,src/game/unnamed/b011_2.c,GameHr_da8200
 da85a0,1008,verified,src/game/unnamed/b011_2.c,GameHr_da85a0
 da89a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -43031,7 +43031,7 @@ e37f80,636,verified,src/game/unnamed/b012_1.c,GameHr_e37f80
 e38280,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 e382a0,2580,verified,src/game/combat/unplaced_4.c,game_combat_e382a0
 e39fe0,280,verified,src/game/unnamed/b012_2.c,GameHr_e39fe0
-e3a100,2276,verified,src/game/combat/legion_state_battle_fighter.c,LegionStateBattleFighter_e3a100
+e3a100,2464,verified,src/game/combat/legion_state_battle_fighter.c,LegionStateBattleFighter_e3a100
 e3ae20,652,verified,src/game/combat/legion_state_battle_fighter.c,LegionStateBattleFighter_e3ae20
 e3b0b0,1056,verified,src/game/combat/legion_state_battle_fighter.c,LegionStateBattleFighter_e3b0b0
 e3b650,280,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_
@@ -52369,7 +52369,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10ed740,16,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::(anonymous namespace)::BMapZoomOut::Schedule()::'lambda'(float), void (float)>::__clone(__base*)"
 10ed750,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::(anonymous namespace)::BMapZoomOut::Schedule()::'lambda'(float), void (float)>::destroy()"
 10ed760,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::(anonymous namespace)::BMapZoomOut::Schedule()::'lambda'(float), void (float)>::destroy_deallocate()"
-10ed780,532,verified,src/game/combat/anonymous/b_map_zoom_out.c,game_combat_anonymous_BMapZoomOut_Schedule_closure_Invoke_10ed780
+10ed780,564,verified,src/game/combat/anonymous/b_map_zoom_out.c,game_combat_anonymous_BMapZoomOut_Schedule_closure_Invoke_10ed780
 10eda00,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::(anonymous namespace)::BMapZoomOut::Schedule()::'lambda'(float), void (float)>::target(std::type_info const&)"
 10eda20,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::(anonymous namespace)::BMapZoomOut::Schedule()::'lambda'(float), void (float)>::target_type()"
 10eda30,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::(anonymous namespace)::BMapZoomOut::Schedule()::'lambda'(float)::operator()(float) const::'lambda'(game::combat::CombatCharacter*), void (game::combat::CombatCharacter*)>::deleting destructor"
@@ -66777,7 +66777,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1530ef0,304,verified,src/game/gmap/gmap_sound.c,GmapSound_1530ef0
 1531020,156,verified,src/game/gmap/gmap_sound.c,GmapSound_1531020
 1531110,336,verified,src/game/gmap/gmap_sound.c,GmapSound_1531110
-1531270,224,verified,src/game/gmap/gmap_sound.c,GmapSound_1531270
+1531270,236,verified,src/game/gmap/gmap_sound.c,GmapSound_1531270
 1531360,92,verified,src/game/game_trivial_sounds.cpp,_Z16GameStub_1531360m
 15313c0,92,verified,src/game/game_trivial_sounds.cpp,_Z16GameStub_15313c0m
 1531420,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_4gmap9GmapSoundELb0EE10InitializeEv
