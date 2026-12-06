@@ -252,7 +252,7 @@ b400,576,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMat
 b640,444,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE1EE8ValidateEPKNS1_18EccCurveParametersILS3_1EE5PointE
 b800,220,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE2EE8ValidateEPKNS1_18EccCurveParametersILS3_2EE5PointE
 b8e0,280,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE2EE9JValidateEPKNS1_18EccCurveParametersILS3_2EE6JPointE
-ba00,1540,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE2EE3MulEPNS1_18EccCurveParametersILS3_2EE5PointEPKjiPKS7_
+ba00,2036,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE2EE3MulEPNS1_18EccCurveParametersILS3_2EE5PointEPKjiPKS7_
 c220,160,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE2EE10ToJacobianEPNS1_18EccCurveParametersILS3_2EE6JPointEPKNS6_5PointE
 c2c0,188,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZN2nn6crypto6detail8EccMathsILNS1_12EccCurveTypeE2EE8ToAffineEPNS1_18EccCurveParametersILS3_2EE5PointEPKNS6_6JPointE
 c380,28,verified,src/nn/crypto/detail/ecc_maths.cpp,_ZNK2nn6crypto6detail13EccOperationsILNS1_12EccCurveTypeE1EE13ValidatePointEPKNS1_18EccCurveParametersILS3_1EE5PointE
@@ -9287,7 +9287,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 220420,852,verified,src/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,ne10_fft_r2c_1d_int32_neon
 2207a0,844,verified,src/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,ne10_fft_c2r_1d_int32_neon
 220b00,3588,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_r2c_1d_float32_neon
-221aa0,3044,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2r_1d_float32_neon
+221aa0,3524,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2r_1d_float32_neon
 222880,36,verified,src/nn/audio/output_recorder.cpp,_ZN2nn5audio43IsVirtualCaptureDeviceStreamFormatSupportedERKNS0_15AudioDeviceNameERKNS0_12StreamFormatE
 2228b0,124,verified,src/nn/audio/output_recorder.cpp,_ZN2nn5audio18OpenOutputRecorderEPNS0_18OutputRecorderTypeEPvmRKNS0_15AudioDeviceNameERKNS0_12StreamFormatEi
 222930,148,verified,src/nn/audio/output_recorder.cpp,_ZN2nn5audio18OpenOutputRecorderEPNS0_18OutputRecorderTypeEPNS_2os11SystemEventEPvmRKNS0_15AudioDeviceNameERKNS0_12StreamFormatEii
@@ -12100,8 +12100,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 314b30,192,verified,src/opus/src/opus_encoder.c,hp_cutoff
 314c00,576,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_314c00
 314e50,244,verified,src/opus/src/opus_encoder.c,compute_silk_rate_for_hybrid
-314f80,824,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_314f80
-315380,1140,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_315380
+314f80,916,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_314f80
+315380,1260,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_315380
 315a00,692,verified,src/opus/src/opus_encoder.c,decide_dtx_mode
 315d00,172,verified,src/opus/src/opus_encoder.c,opus_encode_float
 315f50,152,verified,src/opus/src/opus_encoder.c,opus_encode
@@ -13157,7 +13157,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 399400,712,verified,src/fdk-aac/libAACdec/src/stereo.cpp,_ZN2nn5codec20CJointStereo_ApplyMSEPPNS0_22CAacDecoderChannelInfoEPKsPKhiii
 399760,1260,verified,src/fdk-aac/libAACdec/src/stereo.cpp,_ZN2nn5codec20CJointStereo_ApplyISEPPNS0_22CAacDecoderChannelInfoEPKsPKhiij
 399d20,788,verified,src/fdk-aac/libAACenc/src/tonality.cpp,_ZN2nn5codec31FDKaacEnc_CalculateFullTonalityEPiS1_S1_PsiPKii
-39a0c0,296,verified,src/fdk-aac/libAACenc/src/unplaced.c,fdk_aac_libAACenc_src_39a0c0
+39a0c0,1724,verified,src/fdk-aac/libAACenc/src/unplaced.c,fdk_aac_libAACenc_src_39a0c0
 39a7d0,20,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec16adtsRead_CrcInitEPNS0_11STRUCT_ADTSE
 39a7f0,24,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec20adtsRead_CrcStartRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
 39a810,20,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec18adtsRead_CrcEndRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
@@ -14373,7 +14373,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 427000,1120,verified,src/nn/fontll/itype/unplaced.c,soft_outline_graymap
 427480,6184,verified,src/nn/fontll/itype/unplaced.c,Soften
 429280,3652,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
-42a3e0,3220,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
+42a3e0,3356,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
 42b3e0,2264,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap8
 42bde0,1000,verified,src/nn/fontll/itype/unplaced.c,pixelbold_embedded_graymap
 42c1e0,76,verified,src/nn/fontll/itype/fs_file.c,FS_open
@@ -15034,7 +15034,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 462720,124,verified,src/nn/fs/fs_save_data_for_application.cpp,_ZN2nn2fs23CleanUpTemporaryStorageEv
 4627a0,184,verified,src/nn/fs/unplaced_3.c,nn_fs_EnsureApplicationBcatDeliveryCacheStorage
 462860,316,verified,src/nn/fs/unplaced_2.c,nn_fs_462860
-4629d0,1392,verified,src/nn/fs/unplaced_2.c,nn_fs_EnsureApplicationSaveData
+4629d0,2036,verified,src/nn/fs/unplaced_2.c,nn_fs_EnsureApplicationSaveData
 4631f0,92,verified,src/nn/fs/unplaced_2.c,nn_fs_4631f0
 463250,792,verified,src/nn/fs/unplaced_2.c,nn_fs_ExtendApplicationSaveData
 4635e0,256,verified,src/nn/fs/unplaced_2.c,nn_fs_4635e0
@@ -17466,7 +17466,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4e1fd0,224,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,MatroskaExtractor_4e1fd0
 4e20c0,948,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_readBlock
 4e2540,452,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,MatroskaExtractor_4e2540
-4e2720,384,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_mp3FrameRead
+4e2720,500,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_mp3FrameRead
 4e2fa0,1324,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaSource_read
 4e37a0,240,verified,src/nandroid/extractors/mkv/MatroskaExtractor_impl.c,nandroid_MatroskaExtractor_CreateSeekTable
 4e38a0,8,verified,src/nandroid/extractors/mkv/MatroskaExtractor.cpp,_ZNK8nandroid17MatroskaExtractor15isLiveStreamingEv
@@ -27316,7 +27316,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 69d9d0,12,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_69d9d0v
 69d9e0,328,verified,src/nn/unnamed/s004_1.c,SdkHr_69d9e0
 69db30,180,verified,src/nn/unnamed/s004_1.c,SdkHr_69db30
-69dc00,280,verified,src/nn/unnamed/a001_0.c,SdkHr_69dc00
+69dc00,408,verified,src/nn/unnamed/a001_0.c,SdkHr_69dc00
 69dfe0,20,verified,src/nn/unnamed/u000_2.c,SdkHr_69dfe0
 69e000,40,verified,src/nn/unnamed/s004_1.c,SdkHr_69e000
 69e030,212,verified,src/nn/unplaced_4.c,nn_69e030
@@ -27783,7 +27783,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6b4850,272,verified,src/nn/chat/chat_api_impl.c,chat_api_6b4850
 6b4990,8,verified,src/nn/chat/chat_api.cpp,_ZN2nn4chat33StartRemoteCameraStreamingForTestERKNS_7account23NetworkServiceAccountIdE
 6b49a0,8,verified,src/nn/chat/chat_api.cpp,_ZN2nn4chat25StopRemoteCameraStreamingERKNS_7account23NetworkServiceAccountIdE
-6b49b0,168,verified,src/nn/chat/chat_api_impl.c,chat_api_6b49b0
+6b49b0,296,verified,src/nn/chat/chat_api_impl.c,chat_api_6b49b0
 6b4ae0,8,verified,src/nn/chat/chat_api.cpp,_ZN2nn4chat32StopRemoteCameraStreamingForTestERKNS_7account23NetworkServiceAccountIdE
 6b4af0,224,verified,src/nn/chat/chat_api_impl.c,nn_chat_CalculateRemoteCameraVideoBufferSize
 6b4bd0,396,verified,src/nn/chat/chat_api_impl.c,nn_chat_InitializeRemoteCameraVideoStorage
@@ -33582,11 +33582,11 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 80a4c0,76,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE11__get_year4ERiRS4_S4_RjRKNS_5ctypeIwEE
 80a510,464,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE13__get_percentERS4_S4_RjRKNS_5ctypeIwEE
 80a740,764,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNSt3__120__get_up_to_n_digitsB8ne180100IwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEEEiRT0_S5_RjRKNS_5ctypeIT_EEi
-80aae0,168,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_80aae0
+80aae0,580,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_80aae0
 80ad90,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_80ad90
 80adc0,208,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_putIcNS_19ostreambuf_iteratorIcNS_11char_traitsIcEEEEE6do_putES4_RNS_8ios_baseEcPK2tmcc
 80ae90,112,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__110__time_put8__do_putEPcRS1_PK2tmcc
-80af00,168,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_80af00
+80af00,532,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_80af00
 80b1a4,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_80b1a4
 80b1c0,184,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_putIwNS_19ostreambuf_iteratorIwNS_11char_traitsIwEEEEE6do_putES4_RNS_8ios_baseEwPK2tmcc
 80b280,200,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__110__time_put8__do_putEPwRS1_PK2tmcc
@@ -33674,7 +33674,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 80e200,2288,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,std___1_money_get___do_get_80e200
 80f6c8,4,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_80f6c8
 80f6cc,4,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_80f6cc
-80f820,176,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_80f820
+80f820,524,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_80f820
 80fb50,616,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_80fb50
 80fdbc,44,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_80fdbc
 80fdf0,232,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNSt3__111__money_getIwE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_SJ_Ri
