@@ -85346,7 +85346,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1909440,48,verified,src/ui/text/text_tag_processor.c,TextTagProcessor_Unknown6
 1909470,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1909470v
 1909480,20,verified,src/ui/text/text_tag_processor.c,TextTagProcessor_Unknown4
-19094a0,428,verified,src/ui/text/text_tag_processor.c,TextTagProcessor_19094a0
+19094a0,760,verified,src/ui/text/text_tag_processor.c,TextTagProcessor_19094a0
 1909a30,20,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_1909a30mjm
 1909a50,172,verified,src/game/unnamed/b026_0.c,GameHr_1909a50
 1909b00,148,verified,src/game/unnamed/b026_0.c,GameHr_1909b00
@@ -87499,7 +87499,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19a87a0,700,verified,src/game/unplaced_17.c,game_19a87a0
 19a8a80,464,verified,src/game/gameui/control/job_icon.c,JobIcon_19a8a80
 19a8c50,304,verified,src/game/gameui/control/job_icon.c,JobIcon_19a8c50
-19a8d80,3496,verified,src/game/gameui/control/job_icon.c,JobIcon_19a8d80
+19a8d80,3512,verified,src/game/gameui/control/job_icon.c,JobIcon_19a8d80
 19a9be0,280,verified,src/game/gameui/control/job_icon.c,JobIcon_19a9be0
 19a9d00,72,verified,src/game/gameui/control/job_icon.c,JobIcon_19a9d00
 19a9d50,128,verified,src/game/gameui/control/job_icon.c,JobIcon_19a9d50

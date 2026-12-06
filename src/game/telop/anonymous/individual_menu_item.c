@@ -63,7 +63,8 @@ __int64 GaugeUtil_1750310(__int64, int);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 StatusClass_189d120(__int64*, _QWORD*, char, char, char, char, char);
-__int64 StatusClass_189dc40(__int64 result, float, __int64, int, unsigned int);
+__int64 StatusClass_189dc40(__int64 result, _QWORD* a2, int a3,
+                            unsigned int a4, char a5, float a6);
 __int64 StatusNum_1890220_alt1(__int64, unsigned int, unsigned int,
                                unsigned int, char, char,
                                int) __asm__("StatusNum_1890220");
@@ -635,9 +636,9 @@ LABEL_105:
   }
   if (v59 != 0 && v60 != nullptr) {
     StatusClass_189d120(v60, **(_QWORD***)(a1 + 408), 1, 0, 0, 0, 0);
-    StatusClass_189dc40((__int64)v60, *(float*)(a1 + 256),
-                        **(_QWORD**)(a1 + 408), *(_DWORD*)(a1 + 236),
-                        *(_DWORD*)(a1 + 352));
+    StatusClass_189dc40((__int64)v60, **(_QWORD***)(a1 + 408),
+                        *(_DWORD*)(a1 + 236), *(_DWORD*)(a1 + 352), 0,
+                        *(float*)(a1 + 256));
   }
   else if (v59 == 0) {
     goto LABEL_114;
@@ -824,9 +825,12 @@ void IndividualMenuItem_1758480(__int64 a1, int a2)
   __int64* v55;
   __int64* v56;
   _QWORD v57[2];
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64* v58;
     __int64 v59;
+    char gap16_[184];
+    char gapC8_[8];
   } v58_;
 
   v3 = *(_QWORD*)(a1 + 56);
