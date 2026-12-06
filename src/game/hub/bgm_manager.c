@@ -60,9 +60,11 @@ __int64 BgmManager_10c0870(__int64 result)
   __int64 v27;
   int v28;
   __int64* v29;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 v30[2];
     const char* v31;
+    char gap24_[176];
   } v30_;
   _BYTE v32[200];
   struct {
