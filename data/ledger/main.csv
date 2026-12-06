@@ -32055,7 +32055,7 @@ ab9be0,196,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings4BoolD0E
 ab9cb0,228,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIbE10ApplyMixedERNS0_17BaseParamInstanceERKS3_S6_fff
 ab9da0,140,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIbE5ApplyERNS0_17BaseParamInstanceERKS3_ff
 ab9e30,644,verified,src/gfx/settings/bool.c,Bool_ab9e30
-aba0c0,2060,verified,src/gfx/settings/bool.c,Bool_aba0c0
+aba0c0,2104,verified,src/gfx/settings/bool.c,Bool_aba0c0
 aba960,8,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIbE8HasValueEv
 aba970,16,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIbE7HasKeysEv
 aba980,16,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIbE5ResetEv
@@ -50556,7 +50556,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1066e10,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1066e10
 1066e60,540,verified,src/game/unnamed/b015_0.c,GameHr_1066e60
 1067080,300,verified,src/game/unnamed/b015_0.c,GameHr_1067080
-10671c0,264,verified,src/game/unnamed/b015_0.c,GameHr_10671c0
+10671c0,380,verified,src/game/unnamed/b015_0.c,GameHr_10671c0
 1067360,284,verified,src/game/unnamed/b015_0.c,GameHr_1067360
 1067490,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1067490v
 10674a0,28,verified,src/game/unnamed/e006_2.c,GameHr_10674a0
@@ -53440,7 +53440,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11359a0,856,verified,src/game/unnamed/b016_0.c,GameHr_11359a0
 1135d20,344,verified,src/game/talk/seq.c,Seq_1135d20
 1135e80,76,verified,src/game/unnamed/e006_0.c,GameHr_1135e80
-1135ee0,3768,verified,src/game/talk/unplaced_6.c,game_talk_1135ee0
+1135ee0,3816,verified,src/game/talk/unplaced_6.c,game_talk_1135ee0
 1136e90,4,verified,src/game/talk/unplaced.c,game_talk_1136e90
 1136ea0,336,verified,src/game/talk/unplaced.c,game_talk_1136ea0
 1136ff0,112,verified,src/game/talk/seq.c,Seq_1136ff0
@@ -67711,10 +67711,10 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15a5020,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setBattleStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, (anonymous namespace)::BattleStatusElements const&, (anonymous namespace)::BattleStatusElements const&, game::Unit const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::target(std::type_info const&)"
 15a5040,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setBattleStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, (anonymous namespace)::BattleStatusElements const&, (anonymous namespace)::BattleStatusElements const&, game::Unit const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::target_type()"
 15a5060,2960,verified,src/game/unnamed/b020_1.c,GameHr_15a5060
-15a5ce0,680,verified,src/game/unnamed/b020_1.c,GameHr_15a5ce0
+15a5ce0,880,verified,src/game/unnamed/b020_1.c,GameHr_15a5ce0
 15a6060,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 15a6080,2956,verified,src/game/unnamed/b020_1.c,GameHr_15a6080
-15a6d00,680,verified,src/game/unnamed/b020_1.c,GameHr_15a6d00
+15a6d00,880,verified,src/game/unnamed/b020_1.c,GameHr_15a6d00
 15a7080,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 15a70a0,276,verified,src/game/unnamed/b020_1.c,GameHr_15a70a0
 15a71f0,404,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_15a71f0
