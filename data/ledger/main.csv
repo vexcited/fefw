@@ -49862,7 +49862,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1031f40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::zv::CrowdCharacter::TryZviewBuild()::$_1, void (game::zview::Character*)>::target_type()"
 1031f60,228,verified,src/game/map/zv/crowd_manager.c,CrowdManager_Destructor
 1032060,244,verified,src/game/map/zv/crowd_manager.c,CrowdManager_DeletingDestructor
-1032160,1496,verified,src/game/unplaced_20.c,game_1032160
+1032160,1656,verified,src/game/unplaced_20.c,game_1032160
 10332b0,724,verified,src/game/unplaced_5.c,game_10332b0
 10335a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 10335c0,16,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::map::zv::CrowdCharacter, std::__1::allocator<game::map::zv::CrowdCharacter>>::destructor"
