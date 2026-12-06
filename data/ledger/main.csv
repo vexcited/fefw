@@ -4116,7 +4116,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 145090,812,verified,src/snd/voice.c,Voice_145090
 1453c0,808,verified,src/snd/voice.c,Voice_1453c0
 145700,532,verified,src/snd/voice.c,Voice_Destructor
-145920,328,verified,src/snd/voice.c,Voice_145920
+145920,408,verified,src/snd/voice.c,Voice_145920
 145ad0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_145ad0m
 145ae0,12,verified,src/game/game_trivial.cpp,_Z15GameStub_145ae0m
 145af0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x145af0
@@ -26260,7 +26260,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 8c6b10,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::UnitGrow::Clamp()::$_0, void (game::AttrKind)>::target_type()"
 8c6b20,612,verified,src/game/unplaced_2.c,game_8c6b20
 8c6dc0,584,verified,src/game/unnamed/b007_2.c,GameHr_8c6dc0
-8c7040,908,verified,src/game/unnamed/b007_1.c,GameHr_8c7040
+8c7040,912,verified,src/game/unnamed/b007_1.c,GameHr_8c7040
 8c73f0,56,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIPN4game11UnrecoveredILj14EEENS_9allocatorIS4_EEED2B8nn210108Ev
 8c7440,276,verified,src/game/unnamed/b007_1.c,GameHr_8c7440
 8c7580,172,verified,src/game/templates/hash_table.cpp,_ZNSt3__113unordered_mapImPN4game11UnrecoveredILj9EEENS_4hashImEENS_8equal_toImEENS_9allocatorINS_4pairIKmS4_EEEEED2B8nn210108Ev
@@ -44007,7 +44007,7 @@ e6f570,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 e6f590,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::(anonymous namespace)::ProcCmdBtlSeqMind::EndShowControlMind()::'lambda'(std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>), void (std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>)>::target_type()"
 e6f5a0,124,verified,src/game/proc/plain_procs.cpp,_ZN4game6cmdbtl12_GLOBAL__N_117ProcCmdBtlSeqMindD0Ev
 e6f620,624,verified,src/game/cmdbtl/anonymous/unplaced.c,game_cmdbtl_anonymous_e6f620
-e6f8d0,424,verified,src/game/cmdbtl/anonymous/unplaced.c,game_cmdbtl_anonymous_e6f8d0
+e6f8d0,588,verified,src/game/cmdbtl/anonymous/unplaced.c,game_cmdbtl_anonymous_e6f8d0
 e6fb70,292,verified,src/game/cmdbtl/anonymous/unplaced.c,game_cmdbtl_anonymous_e6fb70
 e6fcd0,28,verified,src/game/unnamed/r004_0.c,GameHr_e6fcd0
 e6fcf0,16,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_e6fcf0v
@@ -57256,7 +57256,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12686a0,1132,verified,src/game/unplaced_6.c,game_12686a0
 1268b60,628,verified,src/game/unnamed/b017_1.c,GameHr_1268b60
 1268e20,616,verified,src/game/unnamed/b017_1.c,GameHr_1268e20
-12690c0,992,verified,src/game/unnamed/b017_1.c,GameHr_12690c0
+12690c0,996,verified,src/game/unnamed/b017_1.c,GameHr_12690c0
 12694e0,360,verified,src/game/templates/algorithm.cpp,_ZNSt3__16rotateB8nn210108IPPN4game11UnrecoveredILj9EEEEET_S6_S6_S6_
 1269660,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::GameSubquestData::Entity::IsTalked() const::$_0, bool (bool, bool)>::deleting destructor"
 1269690,60,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::GameSubquestData::Entity::IsTalked() const::$_0, bool (bool, bool)>::__clone()"
