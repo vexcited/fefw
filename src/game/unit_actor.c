@@ -336,7 +336,8 @@ __int64 UnitActor_819160(__int64 a1)
     goto LABEL_8;
   }
   if (*(float*)(a1 + 120) > 0.0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112);
+    LODWORD(v2) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112));
     v5 = *(_QWORD*)(a1 + 112);
     v6 = a1 + 112;
     goto LABEL_6;
@@ -344,7 +345,8 @@ __int64 UnitActor_819160(__int64 a1)
   if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(a1 + 112) + 8LL))(
            a1 + 112, &v18, a1 + 144) &
        1) != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112);
+    LODWORD(v2) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112));
     v5 = *(_QWORD*)(a1 + 112);
     LODWORD(v3) = v18;
     v6 = a1 + 112;
@@ -365,7 +367,8 @@ LABEL_8:
     goto LABEL_14;
   }
   if (*(float*)(a1 + 160) > 0.0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+    LODWORD(v7) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152));
     v9 = *(_QWORD*)(a1 + 152);
     v10 = a1 + 152;
     goto LABEL_12;
@@ -373,7 +376,8 @@ LABEL_8:
   if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(a1 + 152) + 8LL))(
            a1 + 152, &v18, a1 + 184) &
        1) != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+    LODWORD(v7) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152));
     v9 = *(_QWORD*)(a1 + 152);
     LODWORD(v8) = v18;
     v10 = a1 + 152;
@@ -390,7 +394,8 @@ LABEL_14:
     goto LABEL_19;
   }
   if (*(float*)(a1 + 200) > 0.0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
+    LODWORD(v11) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
     v13 = *(_QWORD*)(a1 + 192);
     v14 = a1 + 192;
     goto LABEL_18;
@@ -398,7 +403,8 @@ LABEL_14:
   result = (*(__int64 (**)(__int64, int*, __int64))(
       *(_QWORD*)(a1 + 192) + 8LL))(a1 + 192, &v18, a1 + 224);
   if ((result & 1) != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
+    LODWORD(v11) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
     v13 = *(_QWORD*)(a1 + 192);
     LODWORD(v12) = v18;
     v14 = a1 + 192;
@@ -1472,6 +1478,7 @@ __int64 UnitActor_81ab40(__int64 a1, float a2, float a3)
   unsigned int v22;
   int v23;
   float v24;
+  float v25;
 
   v3 = *(_QWORD*)(a1 + 8);
   if (v3 != 0) {
@@ -1513,8 +1520,9 @@ __int64 UnitActor_81ab40(__int64 a1, float a2, float a3)
         ((*(__int64 (**)(__int64, float*, __int64))(
              *(_QWORD*)(a1 + 112) + 8LL))(a1 + 112, &v24, a1 + 144) &
          1) != 0) {
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112);
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 112) + 24LL))(a1 + 112);
+      v25 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112);
+      (*(void (**)(__int64, float, float))(*(_QWORD*)(a1 + 112) + 24LL))(
+          a1 + 112, v25, v24);
       *(float*)(a1 + 120) = a3;
       *(_DWORD*)(a1 + 124) = 0;
       *(_WORD*)(a1 + 136) = 256;
@@ -1543,7 +1551,7 @@ __int64 UnitActor_81ab40(__int64 a1, float a2, float a3)
     goto LABEL_23;
   }
 LABEL_18:
-  (*(void (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112);
+  v13 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112);
 LABEL_24:
   v14 = v13 - v12;
   if (!((float)(v14 * v14) > 0x1.c200000000000p+9f)) {
@@ -1588,16 +1596,17 @@ LABEL_24:
 __int64 UnitActor_81ae00(__int64 a1, float a2)
 {
   int v2;
-  __int64 v4;
+  float v4;
   __int64 result;
   float v6;
 
   v2 = *(unsigned __int8*)(a1 + 176);
   v6 = a2;
   if (v2 == 1) {
-    v4 = *(_QWORD*)(a1 + 152);
+    v4 = a2;
   LABEL_5:
-    result = (*(__int64 (**)(__int64))(v4 + 24))(a1 + 152);
+    result = (*(__int64 (**)(__int64, float, float))(*(_QWORD*)(a1 + 152) +
+                                                     24LL))(a1 + 152, v4, a2);
   LABEL_6:
     *(_QWORD*)(a1 + 160) = 0;
     *(_WORD*)(a1 + 176) = 256;
@@ -1605,15 +1614,15 @@ __int64 UnitActor_81ae00(__int64 a1, float a2)
     return result;
   }
   if (*(float*)(a1 + 160) > 0.0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
-    v4 = *(_QWORD*)(a1 + 152);
+    v4 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
     goto LABEL_5;
   }
   result = (*(__int64 (**)(__int64, float*, __int64))(
       *(_QWORD*)(a1 + 152) + 8LL))(a1 + 152, &v6, a1 + 184);
   if ((result & 1) != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
-    result = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 152) + 24LL))(a1 + 152);
+    v4 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+    result = (*(__int64 (**)(__int64, float, float))(*(_QWORD*)(a1 + 152) +
+                                                     24LL))(a1 + 152, v4, v6);
     goto LABEL_6;
   }
   return result;
@@ -1628,7 +1637,8 @@ __int64 UnitActor_81aee0(__int64 a1, float a2)
   float v7;
   bool v8;
   __int64 result;
-  __int64 v10;
+  float v12;
+  float v13;
   int v11;
 
   if (game_ProcGameSkipView_instance_ != 0 &&
@@ -1680,14 +1690,15 @@ __int64 UnitActor_81aee0(__int64 a1, float a2)
       if ((result & 1) == 0) {
         return result;
       }
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
-      v10 = *(_QWORD*)(a1 + 152);
+      v12 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+      v13 = *(float*)&v11;
     }
     else {
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
-      v10 = *(_QWORD*)(a1 + 152);
+      v12 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+      v13 = 1.0f;
     }
-    result = (*(__int64 (**)(__int64))(v10 + 24))(a1 + 152);
+    result = (*(__int64 (**)(__int64, float, float))(*(_QWORD*)(a1 + 152) +
+                                                     24LL))(a1 + 152, v12, v13);
     *(float*)(a1 + 160) = v7;
   }
   *(_DWORD*)(a1 + 164) = 0;
@@ -1706,7 +1717,8 @@ __int64 UnitActor_81b040(__int64 a1, float a2)
   bool v8;
   int v9;
   __int64 result;
-  __int64 v11;
+  float v13;
+  float v14;
   int v12;
 
   if (game_ProcGameSkipView_instance_ != 0 &&
@@ -1748,8 +1760,8 @@ __int64 UnitActor_81b040(__int64 a1, float a2)
   v9 = *(unsigned __int8*)(a1 + 176);
   v12 = 0;
   if (v9 == 1) {
-    result = (*(__int64 (**)(__int64, double, double))(
-        *(_QWORD*)(a1 + 152) + 24LL))(a1 + 152, 0.0, 0.0);
+    result = (*(__int64 (**)(__int64, float, float))(
+        *(_QWORD*)(a1 + 152) + 24LL))(a1 + 152, 0.0f, 0.0f);
     *(_DWORD*)(a1 + 160) = 0;
   }
   else {
@@ -1759,14 +1771,15 @@ __int64 UnitActor_81b040(__int64 a1, float a2)
       if ((result & 1) == 0) {
         return result;
       }
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
-      v11 = *(_QWORD*)(a1 + 152);
+      v13 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+      v14 = *(float*)&v12;
     }
     else {
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
-      v11 = *(_QWORD*)(a1 + 152);
+      v13 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152);
+      v14 = 0.0f;
     }
-    result = (*(__int64 (**)(__int64))(v11 + 24))(a1 + 152);
+    result = (*(__int64 (**)(__int64, float, float))(*(_QWORD*)(a1 + 152) +
+                                                     24LL))(a1 + 152, v13, v14);
     *(float*)(a1 + 160) = v7;
   }
   *(_DWORD*)(a1 + 164) = 0;
@@ -1784,7 +1797,8 @@ __int64 UnitActor_81b190(__int64 a1, float a2)
   float v7;
   bool v8;
   __int64 result;
-  __int64 v10;
+  float v12;
+  float v13;
   int v11;
 
   if (game_ProcGameSkipView_instance_ != 0 &&
@@ -1836,14 +1850,15 @@ __int64 UnitActor_81b190(__int64 a1, float a2)
       if ((result & 1) == 0) {
         return result;
       }
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
-      v10 = *(_QWORD*)(a1 + 192);
+      v12 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
+      v13 = *(float*)&v11;
     }
     else {
-      (*(void (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
-      v10 = *(_QWORD*)(a1 + 192);
+      v12 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
+      v13 = 2.0f;
     }
-    result = (*(__int64 (**)(__int64))(v10 + 24))(a1 + 192);
+    result = (*(__int64 (**)(__int64, float, float))(*(_QWORD*)(a1 + 192) +
+                                                     24LL))(a1 + 192, v12, v13);
     *(float*)(a1 + 200) = v7;
   }
   *(_DWORD*)(a1 + 204) = 0;
@@ -2758,7 +2773,8 @@ LABEL_17:
   LODWORD(v22_.v22) = 1065353216;
   v17 = *(_QWORD*)(v2 + 192);
   if (v15 == 1) {
-    result = (*(__int64 (**)(__int64))(v17 + 24))(v2 + 192),
+    result = (*(__int64 (**)(__int64, float, float))(v17 + 24))(v2 + 192, 1.0f,
+                                                                1.0f),
     v7 = COERCE_AS(__typeof__(v7),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v14 = 0x0.0p+0f;
@@ -4222,7 +4238,8 @@ __int64 UnitActor_81d880(__int64 a1, long double a2, long double a3)
     goto LABEL_26;
   }
   if (*(float*)(a1 + 200) > 0.0) {
-    (*(void (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
+    LODWORD(a2) = COERCE_UNSIGNED_INT(
+        (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
     v21 = *(_QWORD*)(a1 + 192);
     goto LABEL_25;
   }
@@ -4231,7 +4248,8 @@ __int64 UnitActor_81d880(__int64 a1, long double a2, long double a3)
   if ((result & 1) == 0) {
     return result;
   }
-  (*(void (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192);
+  LODWORD(v28) = COERCE_UNSIGNED_INT(
+      (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
   LODWORD(v27) = v37_.v37[0];
   (*(void (**)(__int64, long double, long double))(*(_QWORD*)(a1 + 192) +
                                                    24LL))(a1 + 192, v28, v27);
@@ -4870,6 +4888,7 @@ __int64 game_UnitActor_CreateMainCharacter_lambda0_Invoke(__int64 a1,
     char gap28_[20];
     __int64 (***v29)();
   } v27_;
+  float v30;
 
   v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s0", "=w"));
   v5 = *(_QWORD*)(a1 + 8);
@@ -4931,15 +4950,13 @@ __int64 game_UnitActor_CreateMainCharacter_lambda0_Invoke(__int64 a1,
         v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s0", "=w"));
   }
   v20 = *(_QWORD*)(v5 + 264);
-  (*(void (**)(__int64))(*(_QWORD*)(v5 + 152) + 16LL))(v5 + 152),
-      v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s0", "=w"));
+  v30 = (*(float (**)(__int64))(*(_QWORD*)(v5 + 152) + 16LL))(v5 + 152);
   if (v20 != 0) {
-    game_character_1084940(v20, 0),
-        v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s0", "=w"));
+    game_character_1084940_alt1(v20, 0, v30);
   }
   v22 = *(_QWORD**)(v5 + 264);
-  (*(void (**)(__int64))(*(_QWORD*)(v5 + 192) + 16LL))(v5 + 192),
-      v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s0", "=w"));
+  v23 = COERCE_AS(__typeof__(v23), (*(float (**)(__int64))(
+                                       *(_QWORD*)(v5 + 192) + 16LL))(v5 + 192));
   if (v22 != nullptr) {
     v27_.v28 = v23;
     v27_.v27 = GameData_2007658;
