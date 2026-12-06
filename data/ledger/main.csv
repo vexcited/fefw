@@ -7465,7 +7465,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2227e0,1640,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler15CompileInitListEP12asCExprValueP13asCScriptNodeP11asCByteCodei
 2231a0,68,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN12asCExprValue15GetConstantDataEv
 2231f0,1424,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler12DoAssignmentEP14asCExprContextS1_S1_P13asCScriptNodeS3_10eTokenTypeS3_
-223d20,1952,verified,src/angelscript/angelscript/source/as_compiler_impl.c,asCCompiler_CompileOverloadedDualOperator
+223d20,1960,verified,src/angelscript/angelscript/source/as_compiler_impl.c,asCCompiler_CompileOverloadedDualOperator
 2244e0,264,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler17MergeExprBytecodeEP14asCExprContextS1_
 224600,1664,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler22CompileInitListElementERP18asSListPatternNodeRP13asCScriptNodeisRjR11asCByteCodeRi
 225360,100,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN12asCExprValue8SetDummyEv
@@ -9114,7 +9114,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2a44e0,116,verified,src/game/unnamed/b002_1.c,GameHr_2a44e0
 2a4560,144,verified,src/game/unnamed/b002_0.c,GameHr_2a4560
 2a4600,220,verified,src/game/unnamed/b002_0.c,GameHr_2a4600
-2a4720,576,verified,src/game/unnamed/b002_1.c,GameHr_2a4720
+2a4720,604,verified,src/game/unnamed/b002_1.c,GameHr_2a4720
 2a49f0,16,verified,src/game/unnamed/v000_0.c,GameHr_2a49f0
 2a4a00,48,verified,src/game/unnamed/b002_0.c,GameHr_2a4a00
 2a4a30,24,verified,src/game/unnamed/b002_0.c,GameHr_2a4a30
@@ -22363,7 +22363,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7ce700,1720,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown92
 7cedc0,152,verified,src/game/map/trick.cpp,_ZNK4game3map12_GLOBAL__N_111TrickEntity7EachPosERKNSt3__18functionIFviiEEE
 7cee80,20,verified,src/game/map/trick.cpp,_ZN4game3map12_GLOBAL__N_111TrickEntity9Unknown94EPKNS_4UnitE
-7ceea0,1752,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown95
+7ceea0,1804,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown95
 7cf620,304,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown96
 7cfb20,180,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown97
 7cff70,20,verified,src/game/map/trick.cpp,_ZNK4game3map12_GLOBAL__N_111TrickEntity7HasFlagERKNS0_10TrickFlagsE
@@ -27745,7 +27745,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9464a0,508,verified,src/game/data/data_file.cpp,_ZNSt3__118__stable_sort_moveINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_12TrainingDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeE
 9466e0,1240,verified,src/game/data/data_file.cpp,_ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_12TrainingDataEEEEEEEvT1_SD_SD_OT0_NS_15iterator_traitsISD_E15difference_typeESI_PNSH_10value_typeEl
 946c20,520,verified,src/game/unnamed/e002_1.c,GameHr_946c20
-946ed0,152,verified,src/game/facility/volunteer_args.c,VolunteerArgs_946ed0
+946ed0,280,verified,src/game/facility/volunteer_args.c,VolunteerArgs_946ed0
 947000,176,verified,src/game/facility/volunteer_args.c,VolunteerArgs_947000
 9470c0,876,verified,src/game/unplaced_2.c,game_9470c0
 947460,144,verified,src/game/facility/facility_util.c,FacilityUtil_947460
@@ -70298,13 +70298,13 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 161afc0,12,verified,src/game/game_trivial.cpp,_Z16GameStub_161afc0v
 161afd0,152,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game6cmdbtl12_GLOBAL__N_114AttackMenuItemD0Ev
 161b070,12,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game6cmdbtl12_GLOBAL__N_114AttackMenuItem6GetMidEv
-161b080,448,verified,src/game/cmdbtl/anonymous/attack_menu_item.c,AttackMenuItem_Unknown6
+161b080,480,verified,src/game/cmdbtl/anonymous/attack_menu_item.c,AttackMenuItem_Unknown6
 161b330,76,verified,src/game/cmdbtl/anonymous/attack_menu_item.c,AttackMenuItem_161b330
 161b380,8,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game6cmdbtl12_GLOBAL__N_115CommandMenuItem5BCallEv
 161b390,80,verified,src/game/cmdbtl/anonymous/attack_menu_item.c,AttackMenuItem_161b390
 161b3e0,4,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game4menu19UnitCommandMenuItem9Unknown70EPNS0_14InfoDetailArgsE
 161b3f0,4,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game6cmdbtl12_GLOBAL__N_115CommandMenuItem9Unknown71Ev
-161b400,144,verified,src/game/cmdbtl/anonymous/attack_menu_item.c,AttackMenuItem_Unknown72
+161b400,180,verified,src/game/cmdbtl/anonymous/attack_menu_item.c,AttackMenuItem_Unknown72
 161b4e0,152,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game6cmdbtl12_GLOBAL__N_112LinkMenuItemD0Ev
 161b580,12,verified,src/game/cmdbtl/attack_menu_item.cpp,_ZN4game6cmdbtl12_GLOBAL__N_112LinkMenuItem6GetMidEv
 161b590,1556,verified,src/game/cmdbtl/anonymous/link_menu_item.c,LinkMenuItem_Unknown6

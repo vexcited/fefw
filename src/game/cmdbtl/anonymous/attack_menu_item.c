@@ -40,8 +40,11 @@ __int64 AttackMenuItem_Unknown6()
   __int64 v22;
   __int64 v23;
   char v24;
-  __int64 v26;
-  __int64 v27;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v26;
+    __int64 v27;
+  } v26_;
 
   v0 = GameData_2203490;
   v1 = *(_QWORD*)(GameData_2203490 + 640);
@@ -156,20 +159,20 @@ LABEL_18:
     v22 = *(_QWORD*)(v19 + 88);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v20 + 16), 1u,
                               memory_order_relaxed);
-    v26 = 0;
-    v27 = std___1___shared_weak_count_lock(v22);
-    if (v27 != 0) {
-      v26 = v21;
+    v26_.v26 = 0;
+    v26_.v27 = std___1___shared_weak_count_lock(v22);
+    if (v26_.v27 != 0) {
+      v26_.v26 = v21;
     }
     std___1___shared_weak_count___release_weak(v20);
   }
   else {
-    v26 = 0;
-    v27 = 0;
+    v26_.v26 = 0;
+    v26_.v27 = 0;
   }
-  v7 = GameRoutine_e76940(v13, &v26);
-  v23 = v27;
-  if (v27 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v27 + 8),
+  v7 = GameRoutine_e76940(v13, &v26_.v26);
+  v23 = v26_.v27;
+  if (v26_.v27 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v26_.v27 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     v24 = v7;
     (*(void (**)(__int64))(*(_QWORD*)v23 + 16LL))(v23);
