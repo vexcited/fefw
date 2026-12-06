@@ -683,7 +683,7 @@ ffe0,36,verified,src/nn/crypto/detail/sha3_impl.cpp,_ZNK2nn6crypto6detail8Sha3Im
 53b00,828,verified,src/libjpeg-turbo-nx/jquant1.c,_ZL18start_pass_1_quantP22jpeg_decompress_structi
 53ee0,4,verified,src/libjpeg-turbo/jquant1.c,finish_pass_1_quant
 53ef0,24,verified,src/libjpeg-turbo-nx/jquant1.c,_ZL21new_color_map_1_quantP22jpeg_decompress_struct
-53f20,320,verified,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_53f20
+53f20,1016,verified,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_53f20
 543a0,480,verified,src/libjpeg-turbo-nx/unplaced_3.c,libjpegturbonx_543a0
 545a0,588,verified,src/libjpeg-turbo-nx/unplaced_3.c,unplaced_3_545a0
 54820,624,verified,src/libjpeg-turbo-nx/unplaced_3.c,libjpegturbonx_54820
@@ -4664,7 +4664,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 140520,224,verified,src/nn/nlibsdk/nlib_string.cpp,nnmem_nlib_crc32
 140680,224,verified,src/nn/nlibsdk/nlib_string.cpp,nnmem_nlib_crc32c
 1407e0,164,verified,src/nn/nlibsdk/nlib_printf.cpp,nnmem_nlib_vsnprintf_fallback
-140890,3440,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk14FormatFallbackEPcmPKcSt9__va_list
+140890,3452,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk14FormatFallbackEPcmPKcSt9__va_list
 141960,216,verified,src/nn/nlibsdk/nlib_printf.cpp,nnmem_nlib_snprintf_fallback
 141a40,164,verified,src/nn/nlibsdk/nlib_printf.cpp,nnmem_nlib_vsnwprintf_fallback
 141af0,1060,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk14FormatFallbackEPwmPKwSt9__va_list
@@ -6391,9 +6391,9 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 18d5c0,552,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail4ReadEiPvm
 18d800,116,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail10SockAtMarkEi
 18d880,696,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail5IoctlEijPvm
-18db60,1400,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiPNS0_5FdSetES3_S3_PNS0_7TimeValE
+18db60,1408,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiPNS0_5FdSetES3_S3_PNS0_7TimeValE
 18e4a0,256,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail20ConvertToNativeFdSetEPNS1_15NativeSocketMapEPKNS0_5FdSetEPS4_
-18e5a0,1400,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiP6fd_setS3_S3_P7timeval
+18e5a0,1408,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiP6fd_setS3_S3_P7timeval
 18eed0,696,verified,src/nn/socket/detail/socket_api_client_impl.c,nn_socket_detail_Ioctl
 18f1a0,456,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_115GetIoctlBuffersEjPvmPS3_Pm
 18f3e0,480,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_119RestoreIoctlBuffersEjPPvPmi
@@ -9283,7 +9283,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 21d680,3312,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,nnaudiodetail_ne10_mixed_radix_fft_forward_int32_scaled_neon
 21e3c0,3308,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,nnaudiodetail_ne10_mixed_radix_fft_backward_int32_unscaled_neon
 21f100,3312,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,nnaudiodetail_ne10_mixed_radix_fft_backward_int32_scaled_neon
-21fe30,488,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2c_1d_int32_neon
+21fe30,1160,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2c_1d_int32_neon
 220420,852,verified,src/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,ne10_fft_r2c_1d_int32_neon
 2207a0,844,verified,src/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,ne10_fft_c2r_1d_int32_neon
 220b00,3588,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_r2c_1d_float32_neon
@@ -12060,7 +12060,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 30c6a0,796,verified,src/opus/silk/fixed/process_gains_FIX.c,silk_process_gains_FIX
 30c9c0,628,verified,src/opus/silk/fixed/residual_energy_FIX.c,silk_residual_energy_FIX
 30cc40,1004,verified,src/opus/silk/fixed/schur64_FIX.c,silk_schur64
-30d080,636,verified,src/opus/silk/fixed/schur_FIX.c,silk_schur
+30d080,1172,verified,src/opus/silk/fixed/schur_FIX.c,silk_schur
 30d5e0,244,verified,src/opus/silk/fixed/unplaced.c,opus_silk_fixed_30d5e0
 30d6e0,4,verified,src/opus/silk/fixed/vector_ops_FIX.c,silk_inner_prod_aligned
 30d700,236,verified,src/opus/unplaced.c,opus_30d700
@@ -13627,7 +13627,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3f5280,552,verified,src/nn/ec/unplaced.c,nn_ec_EndConsumeRightData_3f5280
 3f54e0,632,verified,src/nn/ec/unplaced.c,nn_ec_EndConsumeRightData_3f54e0
 3f5790,8,verified,src/nn/sdk_trivial_forwarders.cpp,_Z14SdkStub_3f5790m
-3f57a0,4024,verified,src/nn/ec/unplaced.c,nn_ec_3f57a0
+3f57a0,4044,verified,src/nn/ec/unplaced.c,nn_ec_3f57a0
 3f6d60,1044,verified,src/nn/ec/unplaced.c,nn_ec_3f6d60
 3f71a0,464,verified,src/nn/ec/unplaced.c,nn_ec_3f71a0
 3f7370,460,verified,src/nn/ec/unplaced.c,nn_ec_3f7370
@@ -14365,7 +14365,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 422040,1128,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_422040
 4225a0,736,verified,src/nn/fontll/itype/unplaced.c,map_font
 4228c0,828,verified,src/nn/fontll/itype/unplaced.c,map_char
-422c20,800,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_422c20
+422c20,808,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_422c20
 423c00,1396,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_423c00
 4241c0,112,verified,src/nn/fontll/itype/unplaced.c,engrave_graymap
 424820,200,verified,src/nn/fontll/itype/unplaced.c,emboss_graymap
@@ -14619,7 +14619,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 44d600,380,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44d600
 44d780,232,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44d780
 44d880,688,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44d880
-44dba0,868,verified,src/nn/fontll/itype/unplaced_7.c,nn_fontll_itype_44dba0
+44dba0,1116,verified,src/nn/fontll/itype/unplaced_7.c,nn_fontll_itype_44dba0
 44e2c0,1732,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44e2c0
 44e9e0,292,disputed,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44e9e0
 44eb20,300,verified,src/nn/unnamed/h000_0.c,SdkHr_44eb20
@@ -19112,7 +19112,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 55c250,300,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_GetFirstTime
 55c380,332,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_GetLastTime
 55c4e0,148,verified,src/libwebm/mkvparser/mkvparser.cc,_ZNK9mkvparser7Cluster7GetLastERPKNS_10BlockEntryE
-55c5a0,712,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_CreateBlockGroup
+55c5a0,752,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_CreateBlockGroup
 55cd00,196,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_CreateSimpleBlock
 55cdd0,92,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser10BlockGroup5ParseEv
 55ce30,12,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser11SimpleBlock5ParseEv
@@ -30824,7 +30824,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 74dc40,3644,verified,src/nerd_gillette_internal/otete/unplaced_3.c,nerd_gillette_internal_otete_74dc40
 74ead0,44,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_74ead0
 74eb00,2808,verified,src/nerd_gillette_internal/otete/unplaced_3.c,nerd_gillette_internal_otete_74eb00
-74f640,2144,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_EncodeInPlace
+74f640,2240,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_EncodeInPlace
 7501b0,368,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_EncodeInPlaceOnlyQuints
 750320,1096,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_EncodeWithQuints
 750780,3412,verified,src/nerd_gillette_internal/otete/unplaced_3.c,nerd_gillette_internal_otete_750780
