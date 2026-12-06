@@ -10415,7 +10415,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 249b60,92,verified,src/nn/audio/server/mix_context.cpp,_ZN2nn5audio6server10MixContext19CalcMixBufferOffsetEv
 249bc0,932,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEPNSF_10value_typeEl
 249fe0,1292,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__118__stable_sort_moveINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEPNSF_10value_typeE
-24a680,1156,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_SC_OT0_NS_15iterator_traitsISC_E15difference_typeESH_PNSG_10value_typeEl
+24a680,1472,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_SC_OT0_NS_15iterator_traitsISC_E15difference_typeESH_PNSG_10value_typeEl
 24ae00,204,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEN2nn5audio6server12SpanIteratorIPNS4_7MixInfoEEES8_EENS_4pairIT0_SA_EESA_SA_T1_
 24b200,452,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__112__rotate_gcdB8nn210108INS_17_ClassicAlgPolicyEN2nn5audio6server12SpanIteratorIPNS4_7MixInfoEEEEET0_S9_S9_S9_
 24b620,36,verified,src/nn/audio/server/sink_info.cpp,_ZN2nn5audio6server12SinkInfoBaseC2Ev
@@ -11870,7 +11870,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2c9960,1224,verified,src/opus/celt/bands.c,spreading_decision
 2c9e60,600,verified,src/opus/celt/bands_impl.c,bands_2c9e60
 2ca0c0,1892,verified,src/opus/celt/bands.c,quant_all_bands
-2cb1e0,3876,verified,src/opus/celt/bands_impl.c,bands_2cb1e0
+2cb1e0,4348,verified,src/opus/celt/bands_impl.c,bands_2cb1e0
 2cc360,1356,verified,src/opus/celt/bands.c,quant_band_stereo
 2ccb40,696,verified,src/opus/celt/bands.c,deinterleave_hadamard
 2cce20,1724,verified,src/opus/celt/bands.c,quant_partition
@@ -31887,7 +31887,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 79a820,128,verified,src/musl/src/locale/iconv.c,uni_to_jis
 79a8b0,36,verified,src/musl/src/locale/iconv_close.c,iconv_close
 79a8e0,204,verified,src/musl/src/locale/langinfo_impl.c,__nl_langinfo_l
-79aa80,228,verified,src/musl/src/locale/langinfo_impl.c,nl_langinfo
+79aa80,268,verified,src/musl/src/locale/langinfo_impl.c,nl_langinfo
 79ac60,12,verified,src/musl/src/locale/localeconv.c,localeconv
 79ac70,56,verified,src/musl/src/locale/newlocale_impl.c,__loc_is_allocated
 79acb0,920,verified,src/musl/src/locale/newlocale_impl.c,newlocale
@@ -32485,7 +32485,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7bd250,40,verified,src/nn/unnamed/s005_0.c,SdkHr_7bd250
 7bd280,1508,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7bd280
 7bd890,36,verified,src/nn/unnamed/s005_0.c,SdkHr_7bd890
-7bd8c0,2068,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7bd8c0
+7bd8c0,2080,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7bd8c0
 7be250,36,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___sort_7be250
 7be280,40,verified,src/nn/unnamed/s005_0.c,SdkHr_7be280
 7be2c0,1496,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,std___1___introsort_7be2c0
@@ -33488,12 +33488,12 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 800da0,4,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__17num_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE6do_getES4_S4_RNS_8ios_baseERjRe
 8013c0,452,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__17num_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE6do_getES4_S4_RNS_8ios_baseERjRPv
 801970,368,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNSt3__19__num_getIwE17__stage2_int_loopEwiPcRS2_RjwRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPjRSD_Pw
-801b80,144,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_801b80
+801b80,372,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_801b80
 801cfc,44,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_801cfc
 801d30,508,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,std___1___num_get___stage2_float_loop_801d30
 801f90,140,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_801f90
 8020f4,44,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_8020f4
-802120,144,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_802120
+802120,340,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_802120
 80229c,44,verified,src/llvm-libcxx/libcxx/src/unplaced_2.c,llvmlibcxx_libcxx_80229c
 8022d0,508,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,std___1___num_get___stage2_float_loop_8022d0
 802520,140,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_802520
@@ -34320,7 +34320,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 833200,24,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,cxa_demangle_833200
 833220,24,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,cxa_demangle_833220
 833240,124,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle.cpp,_ZN12_GLOBAL__N_116itanium_demangle22AbstractManglingParserINS0_14ManglingParserINS_16DefaultAllocatorEEES3_E9consumeIfENSt3__117basic_string_viewIcNS6_11char_traitsIcEEEE
-8332c0,2008,verified,src/nn/unnamed/s006_1.c,SdkHr_8332c0
+8332c0,2268,verified,src/nn/unnamed/s006_1.c,SdkHr_8332c0
 833d40,128,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle.cpp,_ZN12_GLOBAL__N_116itanium_demangle22AbstractManglingParserINS0_14ManglingParserINS_16DefaultAllocatorEEES3_E11parseNumberEb
 833dc0,172,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_AbstractManglingParser_make_833dc0
 833e70,5776,verified,src/llvm-libcxx/libcxxabi/src/unplaced_3.c,llvm_libcxx_libcxxabi_src_833e70
