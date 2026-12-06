@@ -41360,7 +41360,7 @@ da0320,144,verified,src/game/hub/schedule_manager.c,ScheduleManager_da0320
 da03b0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xda03b0
 da03e0,1064,verified,src/game/hub/schedule_manager.c,ScheduleManager_da03e0
 da0880,820,verified,src/game/hub/schedule_manager.c,ScheduleManager_da0880
-da0c00,1560,verified,src/game/hub/schedule_manager.c,ScheduleManager_da0c00
+da0c00,1592,verified,src/game/hub/schedule_manager.c,ScheduleManager_da0c00
 da12e0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ScheduleManager::SetDateChangeEvent()::$_0, void ()>::deleting destructor"
 da1310,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ScheduleManager::SetDateChangeEvent()::$_0, void ()>::__clone()"
 da1360,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::ScheduleManager::SetDateChangeEvent()::$_0, void ()>::__clone(__base*)"
@@ -49792,7 +49792,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 102f080,380,verified,src/game/unnamed/b014_1.c,GameHr_102f080
 102f250,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 102f270,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-102f2a0,156,verified,src/game/unnamed/r006_0.c,GameHr_102f2a0
+102f2a0,184,verified,src/game/unnamed/r006_0.c,GameHr_102f2a0
 102f3c0,308,verified,src/game/unnamed/r006_0.c,GameHr_102f3c0
 102f560,604,verified,src/game/unnamed/b014_1.c,GameHr_102f560
 102f7e0,580,verified,src/game/unnamed/b014_1.c,GameHr_102f7e0
