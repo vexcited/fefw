@@ -6,8 +6,8 @@ __int64* fw_compression_AdvanceOptimalLongDistanceMatch(__int64* result, int,
                                                         unsigned int);
 __int64 EncodeHuffman1X(unsigned __int64*, unsigned __int64, __int64, __int64,
                         __int64*);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 compression_InitializeFastHuffman(_QWORD*, __int64, __int64,
                                           unsigned __int16*, unsigned __int64,
                                           int*);
@@ -76,7 +76,7 @@ __int64 compression_66420(__int64 a1, unsigned int* a2, unsigned int* a3,
   v8 = 4LL * (*a2 + 1);
   if (a4 != 0) {
     v10 = (unsigned int*)((char*)a3 + a4);
-    GameRoutine_1a0ba50(a6, 0, 0x1000u);
+    memset_plt(a6, 0, 0x1000u);
     v14 = a3;
     v15 = a3;
     if (v6 >= 20) {
@@ -187,11 +187,11 @@ __int64 compression_66420(__int64 a1, unsigned int* a2, unsigned int* a3,
     }
     else {
       *a2 = v40;
-      GameRoutine_1a0b940(a1, a6, v8);
+      memmove_plt(a1, a6, v8);
     }
   }
   else {
-    GameRoutine_1a0ba50(a1, 0, v8);
+    memset_plt(a1, 0, v8);
     *a2 = 0;
   }
   return v6;
