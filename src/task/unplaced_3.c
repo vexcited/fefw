@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void task_17d8560(PSEUDO_X8, int, __int64, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 CScriptArray_At_1971f0(__int64, unsigned int);
 __int64 CScriptArray_GetSize(__int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 nn_oe_GetOperationMode(void);
 __int64 nn_oe_GetPerformanceMode(void);
 __int64 nn_os_InitializeLightEvent(_QWORD, _QWORD, _QWORD);
@@ -49,9 +49,9 @@ extern int GameData_21759e8;
 extern int GameData_2265aa8;
 extern int GameData_2266110;
 extern int GameData_2266118;
-float GameRoutine_61c140(float, float, float);
-float GameRoutine_61c280(float, float, float);
-float GameRoutine_61c620(float, float, float);
+float GameHr_61c140(float, float, float);
+float GameHr_61c280(float, float, float);
+float GameHr_61c620(float, float, float);
 float math_61c010(float, float, float);
 float math_61c090(float, float, float);
 float math_61c1a0(float, float, float);
@@ -70,10 +70,10 @@ float math_61d120(float, float, float);
 float math_61d200(float, float, float);
 float math_61d2d0(float, float, float);
 float math_61d4b0(float, float, float, float);
-void GameRoutine_17d8e00(__int64, int, char, int, unsigned __int16,
+void task_17d8e00(__int64, int, char, int, unsigned __int16,
                          unsigned __int16);
-float GameRoutine_61c7b0(float, float, float);
-float GameRoutine_61ce90(float, float, float);
+float GameHr_61c7b0(float, float, float);
+float GameHr_61ce90(float, float, float);
 float math_61c4e0(float, float, float);
 float32x4_t task_618040(float32x4_t*** a1);
 __attribute__((swiftcall)) void task_618220(PSEUDO_X8 x8_, float* a1, float a3);
@@ -1533,7 +1533,7 @@ float task_619100(__int64 a1, float a2, float a3)
                     (float)(v11 - v6));
       }
       else {
-        v14 = GameRoutine_61c140(v12, v6, v11);
+        v14 = GameHr_61c140(v12, v6, v11);
       }
       return v14 / v8;
     case 4:
@@ -1558,7 +1558,7 @@ float task_619100(__int64 a1, float a2, float a3)
         v14 = math_61c460(v17, v6, v11, v68, v69, v70, *v71);
       }
       else {
-        v14 = GameRoutine_61c280(v12, v6, v11);
+        v14 = GameHr_61c280(v12, v6, v11);
       }
       return v14 / v8;
     case 5:
@@ -1631,7 +1631,7 @@ float task_619100(__int64 a1, float a2, float a3)
     case 6:
       v48 = *(_DWORD*)(a1 + 12);
       if (v48 == 3) {
-        v14 = GameRoutine_61c7b0(v12, v6, v11);
+        v14 = GameHr_61c7b0(v12, v6, v11);
       }
       else if (v48 == 2) {
         v14 = math_61c6f0(v12, v6, v11);
@@ -1644,7 +1644,7 @@ float task_619100(__int64 a1, float a2, float a3)
         v14 = math_61c920(v50, v6, v11, *v85);
       }
       else {
-        v14 = GameRoutine_61c620(v12, v6, v11);
+        v14 = GameHr_61c620(v12, v6, v11);
       }
       return v14 / v8;
     case 7:
@@ -1757,7 +1757,7 @@ float task_619100(__int64 a1, float a2, float a3)
     case 9:
       v19 = *(_DWORD*)(a1 + 12);
       if (v19 == 3) {
-        v14 = GameRoutine_61ce90(v12, v6, v11);
+        v14 = GameHr_61ce90(v12, v6, v11);
       }
       else if (v19 == 2) {
         v14 = math_61cdc0(v12, v6, v11);
@@ -2253,7 +2253,7 @@ LABEL_53:
       v35 = 0;
       v36 = 0;
     }
-    GameRoutine_17d8e00((__int64)&GameData_2265aa8, GameData_21759e8, v36 & 1,
+    task_17d8e00((__int64)&GameData_2265aa8, GameData_21759e8, v36 & 1,
                         v39, v38, v35);
   }
   GameData_226b001 = 0;
@@ -2264,13 +2264,13 @@ __int64 task_17e45e0()
   GameData_2265f00 = GameData_212d288[0] + 16;
   GameData_2265f08 = 0;
   nn_os_InitializeLightEvent(&GameData_22660d0, 0, 1);
-  GameRoutine_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660d0,
+  GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660d0,
                   (__int64)&GameData_1f50948);
   nn_os_InitializeLightEvent(&GameData_22660dc, 0, 1);
-  GameRoutine_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660dc,
+  GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660dc,
                   (__int64)&GameData_1f50948);
   nn_os_InitializeLightEvent(&GameData_22660e8, 0, 1);
-  return GameRoutine_2b0((__int64)GameRoutine_17e3cb0,
+  return GameHr_2b0((__int64)GameRoutine_17e3cb0,
                          (__int64)&GameData_22660e8,
                          (__int64)&GameData_1f50948);
 }
