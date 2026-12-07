@@ -16,7 +16,7 @@ extern __int64 fw_memory_g_heap_manager;
 __int64 BuildLeader_Unknown2_alt3(__int64 a1) __asm__("BuildLeader_Unknown2");
 __int64 BuildLeader_Unknown2_alt1(_QWORD) __asm__("BuildLeader_Unknown2");
 __int64 BuildWorker_Unknown2(_QWORD);
-__int64 GameRoutine_19421e0(_QWORD, _QWORD, _QWORD);
+__int64 mocull_19421e0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_world_InitializeWorker(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_ClearLightEvent(_QWORD);
@@ -253,7 +253,7 @@ __int64 BuildLeader_Unknown4(__int64 a1)
   v7 = nullptr;
   result = nn_os_ReceiveMessageQueue(&v7, a1 + 1168);
   for (i = v7; v7 != nullptr; i = v7) {
-    GameRoutine_19421e0(&v8_.v8, *(_QWORD*)(a1 + 488), i);
+    mocull_19421e0(&v8_.v8, *(_QWORD*)(a1 + 488), i);
     v8_.v8 = 0;
     v8_.v9 = 0;
     v6 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)i);

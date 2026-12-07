@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_193d0e0(__int64 result, double, double, double, double,
+__int64 mocull_193d0e0(__int64 result, double, double, double, double,
                             double, double, int64x2_t, int64x2_t, __int64,
                             unsigned int*, unsigned __int64, __int64, __int64,
                             float32x4_t*, __int64, unsigned int, unsigned int,
@@ -11,7 +11,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_ClearLightEvent(_QWORD);
 __int64 nn_os_SignalLightEvent(_QWORD);
 __int64 nn_os_WaitLightEvent(_QWORD);
-char* GameRoutine_193e500(char* result, double, double, int32x4_t, double,
+char* mocull_193e500(char* result, double, double, int32x4_t, double,
                           int32x4_t, __int64, signed __int32, __int64,
                           int32x2_t*);
 extern __int128 GameData_1a82f00;
@@ -368,7 +368,7 @@ LABEL_34:
               } while (v93 < *(unsigned int*)(v62 + 8));
             }
             atomic_store(v61, (unsigned int*)v91);
-            GameRoutine_193d0e0(
+            mocull_193d0e0(
                 *(_QWORD*)(v91 + 8), v47, v48, LANES128(v49).n128_f64[0], v50,
                 LANES128(v51).n128_f64[0], v52, v53, v54, *(_QWORD*)(v91 + 16),
                 *(unsigned int**)(v91 + 24), *(_QWORD*)(v91 + 32),
@@ -416,7 +416,7 @@ LABEL_34:
                         24LL * (unsigned int)(v80 + *(_DWORD*)(v85 + 8) * v86);
                     if (*(_DWORD*)(v89 + 4) != 0) {
                       v95 = v83;
-                      GameRoutine_193e500(r_.v99, v47, v48, v49, v50, v51,
+                      mocull_193e500(r_.v99, v47, v48, v49, v50, v51,
                                           r_.v100, r_.v101, v89, v82);
                       v83 = v95;
                       v55 = v97;

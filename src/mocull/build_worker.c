@@ -15,9 +15,9 @@ extern __int64 GameData_226b920;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 BuildWorker_Unknown2_alt1(__int64 a1) __asm__("BuildWorker_Unknown2");
 __int64 BuildWorker_Unknown4(__int64 result);
-__int64 GameRoutine_193d0e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 mocull_193d0e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD, _DWORD, _DWORD, _DWORD);
-__int64 GameRoutine_193e500(_QWORD, _QWORD, _QWORD, __int64, __int64);
+__int64 mocull_193e500(_QWORD, _QWORD, _QWORD, __int64, __int64);
 __int64 BuildWorker_1942920(__int64 a1, int a2, char* a3);
 __int64 Executor_19449a0(_QWORD*, __int64);
 __int64 nn_os_SignalLightEvent_alt1(__int64) __asm__("nn_os_SignalLightEvent");
@@ -217,7 +217,7 @@ __int64 BuildWorker_1942920(__int64 a1, int a2, char* a3)
       if (v17 != 0) {
         v45 = v17 + 24LL * (v11 + *((_DWORD*)v14 + 2) * (_DWORD)v15);
         if (*(_DWORD*)(v45 + 4) != 0) {
-          result = GameRoutine_193e500(*((_QWORD*)a3 + 1), *((_QWORD*)a3 + 2),
+          result = mocull_193e500(*((_QWORD*)a3 + 1), *((_QWORD*)a3 + 2),
                                        *((unsigned int*)a3 + 6), v45, v12);
         }
         v18 = (atomic_uint*)(v12 + 16);
@@ -292,7 +292,7 @@ __int64 BuildWorker_1942920(__int64 a1, int a2, char* a3)
     }
     v46 = v39 + 24LL * (unsigned int)(v32 + *(_DWORD*)(v36 + 8) * v37);
     if (*(_DWORD*)(v46 + 4) != 0) {
-      result = GameRoutine_193e500(*((_QWORD*)a3 + 1), *((_QWORD*)a3 + 2),
+      result = mocull_193e500(*((_QWORD*)a3 + 1), *((_QWORD*)a3 + 2),
                                    *((unsigned int*)a3 + 6), v46, v12);
     }
     v18 = (atomic_uint*)(v34 + 16);
@@ -323,7 +323,7 @@ __int64 BuildWorker_1942920(__int64 a1, int a2, char* a3)
         } while (v43 < *(unsigned int*)(v21 + 8));
       }
       atomic_store(v20, (unsigned int*)v41);
-      result = GameRoutine_193d0e0(
+      result = mocull_193d0e0(
           *(_QWORD*)(v41 + 8), *(_QWORD*)(v41 + 16), *(_QWORD*)(v41 + 24),
           *(_QWORD*)(v41 + 32), *(_QWORD*)(v41 + 48), *(_QWORD*)(v41 + 56),
           a3 + 48, v4, **(_DWORD**)a3, *(_DWORD*)(*(_QWORD*)a3 + 4LL),
