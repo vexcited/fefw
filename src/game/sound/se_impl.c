@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7a8220(_QWORD, _QWORD);
+__int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -51,7 +51,7 @@ __int64 Se_80e330(__int64 a1, __int64 a2)
 
 LABEL_10:
   v6[v5] = 0;
-  result = GameRoutine_7a8220(a1 + 344, v10);
+  result = GameHr_7a8220(a1 + 344, v10);
   if ((v10[0] & 1) != 0 && ((char*)v10[2]) != nullptr) {
     v9 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
