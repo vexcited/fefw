@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1563380(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
+__int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 __int64 SpineFace_Unknown2(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_190bad0(PSEUDO_X8, __int64*,
+__attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, __int64*,
                                                     __int64);
 __int64 AssetTableFile_7e9d00(__int64, __int64, __int64*);
-__int64 GameRoutine_1916dd0(__int64, int, __int64, float, __int64, char);
-__int64 GameRoutine_19170a0(__int64 result, __int64);
-__int64 GameRoutine_191c240(__int64 result, __int64*);
+__int64 GameHr_1916dd0(__int64, int, __int64, float, __int64, char);
+__int64 GameHr_19170a0(__int64 result, __int64);
+__int64 GameHr_191c240(__int64 result, __int64*);
 __int64 Pane_58f8a0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -34,7 +34,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void LayoutAccessor_1562680(__int64*, __int64, float);
 __n128 SpineFace_1027910_alt1(__int64 a1) __asm__("SpineFace_1027910");
 void SpineFace_1027c80(__int64 a1);
-__int64 GameRoutine_190bf00(__int64, _QWORD*);
+__int64 GameHr_190bf00(__int64, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 SpineFace_1027780(__int64 result);
@@ -72,7 +72,7 @@ __int64 SpineFace_1027780(__int64 result)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                                 memory_order_relaxed);
     }
-    result = GameRoutine_190bf00(v3, &v7_.v7);
+    result = GameHr_190bf00(v3, &v7_.v7);
     v5 = v7_.v8;
     if (v7_.v8 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v7_.v8 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -221,7 +221,7 @@ void SpineFace_1027910(__int64 a1)
   *(_QWORD*)(v6 + 24) = v9;
   v10 = v6 + 24;
   game_191f160(&v20_.v20, (unsigned __int8*)&v45_.v45);
-  GameRoutine_191c240(v10, (__int64*)&v20_.v20);
+  GameHr_191c240(v10, (__int64*)&v20_.v20);
   (*(void (**)(__int64, __int64))(*(_QWORD*)v10 + 64LL))(v10, v28_.v29);
   v20_.v21 = 0;
   v20_.v22 = 0;
@@ -253,7 +253,7 @@ void SpineFace_1027910(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
     std___1___shared_weak_count___release_weak_alt1(v8);
   }
-  GameRoutine_190bad0((void*)(&v18_.v18),
+  spine_190bad0((void*)(&v18_.v18),
                       (__int64*)*game_spine_g_resource_releaser_ptr,
                       (__int64)&v20_.v20);
   v13 = v18_.v18;
@@ -309,11 +309,11 @@ void SpineFace_1027c80(__int64 a1)
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v2 = *(_QWORD*)(a1 + 168);
   if (*(_BYTE*)(v2 + 1041) == 1) {
-    GameRoutine_1916dd0(v2, 0, (__int64)"Motion_Idle", 0x1.99999a0000000p-4f,
+    GameHr_1916dd0(v2, 0, (__int64)"Motion_Idle", 0x1.99999a0000000p-4f,
                         11, 1),
         v4 = COERCE_AS(__typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_19170a0(*(_QWORD*)(a1 + 168), (__int64)"AHoodOff"),
+    GameHr_19170a0(*(_QWORD*)(a1 + 168), (__int64)"AHoodOff"),
         v4 = COERCE_AS(__typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     *(_QWORD*)(a1 + 192) = -1;
@@ -342,7 +342,7 @@ void SpineFace_1027c80(__int64 a1)
                    v4 = COERCE_AS(
                        __typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-        GameRoutine_1916dd0(*(_QWORD*)(a1 + 168), 0, (__int64)"Motion_Idol",
+        GameHr_1916dd0(*(_QWORD*)(a1 + 168), 0, (__int64)"Motion_Idol",
                             0x1.0000000000000p-1f, 11, 0),
             v4 = COERCE_AS(__typeof__(v4),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -383,11 +383,11 @@ __int64 SpineFace_Unknown2(__int64 result)
 
   v1 = result;
   if (*(_BYTE*)(result + 221) == 1) {
-    result = GameRoutine_1563380(*(_QWORD*)(result + 160), "Face_Switch", 0);
+    result = LayoutAccessor_1563380(*(_QWORD*)(result + 160), "Face_Switch", 0);
     if ((result & 1) != 0) {
       v2 = *(_QWORD*)(v1 + 160);
       *(_BYTE*)(v1 + 221) = 0;
-      result = GameRoutine_1562680(v2, "Face_Wait", 1.0);
+      result = GameHr_1562680(v2, "Face_Wait", 1.0);
     }
   }
   if (*(_BYTE*)(v1 + 220) == 1) {
