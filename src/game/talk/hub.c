@@ -5,18 +5,18 @@
 __attribute__((swiftcall)) void GameRoutine_112d860(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_efca60(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__int64 GameRoutine_108c540(_QWORD);
-__int64 GameRoutine_108c760(_QWORD);
+__int64 GameHr_108c540(_QWORD);
+__int64 game_108c760(_QWORD);
 __int64 GameRoutine_10c0490(_QWORD, _QWORD);
 __int64 GameRoutine_112daa0(_QWORD);
 __int64 GameRoutine_112dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_113d7d0(__int64 result, double);
+__int64 GameHr_113d7d0(__int64 result, double);
 __int64 GameRoutine_119b4e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_cdeee0(_QWORD, _QWORD);
-__int64 GameRoutine_d196c0(_QWORD, _QWORD, float);
+__int64 memory_d196c0(_QWORD, _QWORD, float);
 __int64 GameRoutine_efaca0(_QWORD, _QWORD);
-__int64 GameRoutine_efc8c0(_QWORD, _QWORD);
+__int64 GameHr_efc8c0(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cee710(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    float);
 __int64 HubCharacterNatives_cee990(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -81,9 +81,9 @@ __attribute__((swiftcall)) void game_hub_cdf420(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void game_hub_efca60(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
 __int64 GameRoutine_119aab0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d8ce40(_QWORD);
-__int64 GameRoutine_d8cf60(_QWORD);
-__int64 GameRoutine_efb5b0(_QWORD, _QWORD, _QWORD, long double);
+__int64 GameHr_d8ce40(_QWORD);
+__int64 game_d8cf60(_QWORD);
+__int64 GameHr_efb5b0(_QWORD, _QWORD, _QWORD, long double);
 __int64 Hub_1199d20(_QWORD, _QWORD);
 __int64 Hub_119b730_alt1(_QWORD, _QWORD, _QWORD, _QWORD,
                          _QWORD) __asm__("Hub_119b730");
@@ -132,9 +132,9 @@ game_hub_efca60_alt1(PSEUDO_X8, __int64, _QWORD*,
                      signed __int64) __asm__("game_hub_efca60");
 __int64 GameRoutine_119aab0_alt1(__int64, __int64*, const char*,
                                  __int64) __asm__("GameRoutine_119aab0");
-__int64 GameRoutine_d8ce40_alt1(__int64 result) __asm__("GameRoutine_d8ce40");
+__int64 GameRoutine_d8ce40_alt1(__int64 result) __asm__("GameHr_d8ce40");
 __int64 GameRoutine_efb5b0_alt1(__int64, _QWORD*, __int64*,
-                                float) __asm__("GameRoutine_efb5b0");
+                                float) __asm__("GameHr_efb5b0");
 __int64 Hub_1199d20_alt1(__int64, __int64*) __asm__("Hub_1199d20");
 __int64 Hub_119b0e0_alt2(__int64 result, int, __int64*) __asm__("Hub_119b0e0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -165,8 +165,8 @@ __attribute__((swiftcall)) void Hub_119acc0(PSEUDO_X8 x8_, __int64 result,
                                             _QWORD* a2, signed __int64 a3);
 void game_talk_Hub_ChangeCamera_lambda0_Invoke(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_a51060(PSEUDO_X8, __int64, __int64);
-__int64 GameRoutine_10c0160(__int64 result, unsigned __int8*);
-__int64 GameRoutine_10c0240(__int64 result);
+__int64 GameHr_10c0160(__int64 result, unsigned __int8*);
+__int64 GameHr_10c0240(__int64 result);
 char* GameRoutine_60a020(char*, const char*);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_2015310[])();
@@ -186,7 +186,7 @@ __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 GameHr_1199d20(__int64, __int64*);
 __int64 GameRoutine_d196c0_alt1(__int64 result, __int64,
-                                float) __asm__("GameRoutine_d196c0");
+                                float) __asm__("memory_d196c0");
 __int64
 std___1___hash_memory_alt1(__int64,
                            unsigned __int64) __asm__("std___1___hash_memory");
@@ -1577,7 +1577,7 @@ __int64 Hub_1199260(__int64 a1, __int64* a2)
     LABEL_40:
       if (*(_BYTE*)(GameData_21f3d08 + 136) != 0) {
         *(_BYTE*)(GameData_21f3d08 + 136) = 0;
-        GameRoutine_d8cf60(GameData_21f3cb8);
+        game_d8cf60(GameData_21f3cb8);
       }
       *(float*)&v22_.v22 = v9;
       v20 = *(_QWORD*)GameData_212dc60[0];
@@ -1720,7 +1720,7 @@ __int64 Hub_1199600(__int64 a1, __int64* a2, char a3)
 __int64 Hub_1199720(double a1)
 {
   if (GameData_21ec7b8 != 0) {
-    GameRoutine_113d7d0(GameData_21ec7b8 + 216, a1);
+    GameHr_113d7d0(GameData_21ec7b8 + 216, a1);
   }
   return 1;
 }
@@ -3019,8 +3019,8 @@ __int64 game_talk_Hub_PlayFacialImpl(__int64 a1, __int64* a2, const char* a3,
       v25_.v28 = 0;
       v25_.v27 = 0;
       v18 = *(_QWORD*)(*(_QWORD*)(v16 + 8) + 352LL);
-      GameRoutine_10c0160(v18 + 16, (unsigned __int8*)v25_.v25);
-      GameRoutine_10c0240(v18);
+      GameHr_10c0160(v18 + 16, (unsigned __int8*)v25_.v25);
+      GameHr_10c0240(v18);
       if ((v25_.v25[0] & 1) != 0 && v25_.v26 != 0) {
         v19 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -3246,7 +3246,7 @@ __int64 game_talk_Hub_PlayMotionImpl(__int64 result, __int64* a2, _BYTE* a3,
                                     memory_order_relaxed);
           Hub_119b0e0_alt1(v9, 0, v27);
           std___1___shared_weak_count___release_weak(v12);
-          v14 = GameRoutine_108c760(v7);
+          v14 = game_108c760(v7);
           v15 = 0.0f;
           v16 = v14;
           v17 = *(_QWORD*)(v13 + 24);
@@ -3950,7 +3950,7 @@ __int64 game_talk_Hub_PlayMotionImpl_lambda0_Invoke(__int64 a1, __int64 a2)
         v6 = *(
             _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v4 + 24) + 8LL) + 344LL) +
                      360LL);
-        result = GameRoutine_108c540(v6);
+        result = GameHr_108c540(v6);
         if (v6 == 699171365) {
           v7 = 869686455;
         }
@@ -3982,7 +3982,7 @@ __int64 game_talk_Hub_PlayMotionImpl_lambda0_Invoke(__int64 a1, __int64 a2)
           }
         }
         if (v10 > 0.33f) {
-          result = GameRoutine_efc8c0(GameData_21f3d08, v8);
+          result = GameHr_efc8c0(GameData_21f3d08, v8);
           if ((_DWORD)result != 0) {
             result = HubCharacterNatives_cee990(
                 *(_QWORD*)(v4 + 24), (unsigned int)result, 1, 0, 0, 0, 1.0f);

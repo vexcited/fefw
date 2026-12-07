@@ -13,7 +13,7 @@ __int64 Seq_1131620(__int64, const char*, __int64);
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_2203490;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int8* GameRoutine_148a100(unsigned __int8* result, __int64);
+unsigned __int8* GameHr_148a100(unsigned __int8* result, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 unsigned __int8* game_talk_1134110(unsigned __int8* result);
 
@@ -144,7 +144,7 @@ unsigned __int8* game_talk_1134110(unsigned __int8* result)
     if (GameData_2203490 != 0) {
       *(_QWORD*)(v1 + 864) = v20;
     }
-    return GameRoutine_148a100((unsigned __int8*)(v1 + 944), v20);
+    return GameHr_148a100((unsigned __int8*)(v1 + 944), v20);
   }
   return result;
 }

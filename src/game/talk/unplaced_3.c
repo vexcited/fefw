@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_113b050(PSEUDO_X8, const char*);
+__attribute__((swiftcall)) void game_113b050(PSEUDO_X8, const char*);
 __int64 GameHr_156ca00(__int64, const char*);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -61,7 +61,7 @@ _QWORD* game_talk_112ff80(__int64 a1, const char* a2, const char* a3,
   v13 = a4;
   v14 = (__int64*)v11;
   GameHr_156ca00(v12 + 48, v13);
-  GameRoutine_113b050((void*)((__int64)v36), a2);
+  game_113b050((void*)((__int64)v36), a2);
   if ((*(_BYTE*)(v12 + 72) & 1) != 0) {
     v15 = *(_QWORD*)(v12 + 88);
     if (v15 != 0) {

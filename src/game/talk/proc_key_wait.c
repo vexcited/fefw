@@ -16,7 +16,7 @@ __int64 ProcKeyWait_Unknown5();
 _BYTE* ProcInst_657a50(__int64, char);
 _QWORD* ProcInst_657b80(_QWORD* result, int);
 __int64* game_8224a0(unsigned __int8);
-__int64 GameRoutine_810e50();
+__int64 GameHr_810e50();
 __int64 GameRoutine_820990();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -125,7 +125,7 @@ void ProcKeyWait_Unknown2(__int64 a1)
     v11 = game_GameVariableTable_Find(
         *(_QWORD**)(game_GameModeData_instance_ + 48), (unsigned __int64*)v10);
     if (v11 != 0 && *(_DWORD*)(v11 + 32) == 1 &&
-        (GameRoutine_810e50() & 1) == 0 &&
+        (GameHr_810e50() & 1) == 0 &&
         *(float*)(a1 + 156) >= *(float*)(a1 + 152)) {
       goto LABEL_47;
     }

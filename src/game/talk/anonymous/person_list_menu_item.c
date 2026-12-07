@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1570b30(_QWORD, _QWORD);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
+__int64 game_templates_1570b30(_QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -55,7 +55,7 @@ __int64 PersonListMenuItem_Unknown55(_QWORD* a1)
     std___1___shared_weak_count___release_weak(v5);
     v7 = v9;
     if (v9 != nullptr) {
-      return GameRoutine_1570b30(v7, v10);
+      return game_templates_1570b30(v7, v10);
     }
     goto LABEL_5;
   }
@@ -63,7 +63,7 @@ __int64 PersonListMenuItem_Unknown55(_QWORD* a1)
   LABEL_5:
     v7 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1570b30(v7, v10);
+  return game_templates_1570b30(v7, v10);
 }
 
 __int64 PersonListMenuItem_Unknown63(__int64 a1)
@@ -109,7 +109,7 @@ __int64 PersonListMenuItem_Unknown63(__int64 a1)
 LABEL_6:
   v5 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 552LL))(a1);
   v6 = game_util_Format("%sDefault", v5);
-  GameRoutine_1562680(v4, v6, 1.0);
+  GameHr_1562680(v4, v6, 1.0);
   v7 = *(_QWORD*)(a1 + 56);
   if (v7 == 0) {
     goto LABEL_10;
@@ -143,7 +143,7 @@ LABEL_11:
   else {
     v12 = "CursorNone";
   }
-  return GameRoutine_1562680(v11, v12, 1.0);
+  return GameHr_1562680(v11, v12, 1.0);
 }
 
 __int64 PersonListMenuItem_Unknown64(__int64 a1)
@@ -189,7 +189,7 @@ __int64 PersonListMenuItem_Unknown64(__int64 a1)
 LABEL_6:
   v5 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 552LL))(a1);
   v6 = game_util_Format("%sSelect", v5);
-  GameRoutine_1562680(v4, v6, 1.0);
+  GameHr_1562680(v4, v6, 1.0);
   v7 = *(_QWORD*)(a1 + 56);
   if (v7 == 0) {
     goto LABEL_10;
@@ -223,7 +223,7 @@ LABEL_11:
   else {
     v12 = "CursorSelect";
   }
-  return GameRoutine_1562680(v11, v12, 1.0);
+  return GameHr_1562680(v11, v12, 1.0);
 }
 
 __int64 PersonListMenuItem_Unknown65(_QWORD* a1)
@@ -268,7 +268,7 @@ __int64 PersonListMenuItem_Unknown65(_QWORD* a1)
 LABEL_6:
   v5 = (const char*)(*(__int64 (**)(_QWORD*))(*a1 + 552LL))(a1);
   v6 = game_util_Format("%sDefault", v5);
-  GameRoutine_1562680(v4, v6, 1.0);
+  GameHr_1562680(v4, v6, 1.0);
   v7 = a1[7];
   if (v7 == 0) {
     goto LABEL_10;
@@ -286,7 +286,7 @@ LABEL_6:
     std___1___shared_weak_count___release_weak(v9);
     v11 = v14;
     if (v14 != nullptr) {
-      return GameRoutine_1562680(v11, "CursorDecide", 1.0);
+      return GameHr_1562680(v11, "CursorDecide", 1.0);
     }
     goto LABEL_10;
   }
@@ -294,7 +294,7 @@ LABEL_6:
   LABEL_10:
     v11 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1562680(v11, "CursorDecide", 1.0);
+  return GameHr_1562680(v11, "CursorDecide", 1.0);
 }
 
 #pragma GCC visibility pop

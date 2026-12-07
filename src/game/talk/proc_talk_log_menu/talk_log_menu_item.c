@@ -8,7 +8,7 @@ typedef struct {
 } TalkLogMenuItem_vec3;
 
 TalkLogMenuItem_vec3 BasicMenuItem_16e5720(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenuItem_Update(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -99,7 +99,7 @@ LABEL_6:
   else {
     v7 = "Select";
   }
-  return GameRoutine_1562680(v6, v7, 1.0);
+  return GameHr_1562680(v6, v7, 1.0);
 }
 
 __int64 TalkLogMenuItem_PlayIdleAnimation(__int64 a1)
@@ -145,7 +145,7 @@ LABEL_6:
   else {
     v7 = "Default";
   }
-  return GameRoutine_1562680(v6, v7, 1.0);
+  return GameHr_1562680(v6, v7, 1.0);
 }
 
 __int64 TalkLogMenuItem_OnSelect(__int64 a1)
@@ -206,7 +206,7 @@ __int64 TalkLogMenuItem_OnSelect(__int64 a1)
     v6 = GameData_212d460[0];
     v7 = *GameData_212d460[0];
     if (*GameData_212d460[0] != 0) {
-      GameRoutine_1562680(game_talk_g_window_layout_ptr[0], "Select", 1.0);
+      GameHr_1562680(game_talk_g_window_layout_ptr[0], "Select", 1.0);
       *(_BYTE*)(v7 + 306) = 1;
       if (*v6 != 0) {
         v8 = game_talk_g_window_layout_ptr[0];
@@ -226,7 +226,7 @@ __int64 TalkLogMenuItem_OnSelect(__int64 a1)
           v10 = v9;
         }
       LABEL_25:
-        GameRoutine_1562680(v8, v10, 1.0);
+        GameHr_1562680(v8, v10, 1.0);
       }
     }
   }
@@ -296,7 +296,7 @@ __int64 TalkLogMenuItem_OnDeselect(__int64 a1)
     v6 = GameData_212d460[0];
     v7 = *GameData_212d460[0];
     if (*GameData_212d460[0] != 0) {
-      GameRoutine_1562680(game_talk_g_window_layout_ptr[0], "Default", 1.0);
+      GameHr_1562680(game_talk_g_window_layout_ptr[0], "Default", 1.0);
       v8 = *v6;
       *(_BYTE*)(v7 + 306) = 0;
       if (v8 != 0) {
@@ -317,7 +317,7 @@ __int64 TalkLogMenuItem_OnDeselect(__int64 a1)
           v11 = v10;
         }
       LABEL_25:
-        GameRoutine_1562680(v9, v11, 1.0);
+        GameHr_1562680(v9, v11, 1.0);
       }
     }
   }

@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _BYTE* ProcInst_657a50(__int64, char);
-__int64* GameRoutine_112f900(__int64* result, __int64, char);
+__int64* GameHr_112f900(__int64* result, __int64, char);
 __int64 LayoutAccessor_1563280(__int64*, __int64, char);
-__n128 GameRoutine_112f550(_QWORD*, __int64*, __n128 result);
+__n128 GameHr_112f550(_QWORD*, __int64*, __n128 result);
 extern __int64* GameData_212d460[6];
 extern __int64* game_talk_g_window_layout_ptr[5];
 extern __int64 GameData_21ca070;
@@ -72,7 +72,7 @@ void game_talk_1130560(__int64 a1, __n128 a2)
   __int64 v8;
 
   v3 = game_talk_g_window_layout_ptr[0];
-  GameRoutine_112f550((_QWORD*)(*(_QWORD*)(a1 + 152) + 96LL),
+  GameHr_112f550((_QWORD*)(*(_QWORD*)(a1 + 152) + 96LL),
                       game_talk_g_window_layout_ptr[0], a2);
   v4 = *(_QWORD*)(a1 + 152);
   LayoutAccessor_1562680(v3, (__int64)"FaceIn", 0x1.0000000000000p+0f);
@@ -89,7 +89,7 @@ void game_talk_1130560(__int64 a1, __n128 a2)
   if ((v7 & 0x80000000) == 0) {
     v8 = *(_QWORD*)(*(_QWORD*)(GameData_21ca070 + 64) + 8 * v7);
     if (v8 != 0) {
-      GameRoutine_112f900((__int64*)(*(_QWORD*)(a1 + 152) + 96LL), v8, 0);
+      GameHr_112f900((__int64*)(*(_QWORD*)(a1 + 152) + 96LL), v8, 0);
     }
   }
 }

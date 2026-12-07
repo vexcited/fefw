@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_140bb40(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_facility_140bb40(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_2043250[])();
 extern __int64 GameData_212dce8;
 __int64 game_talk_Facility_TickBefore(__int64 result);
@@ -63,7 +63,7 @@ __int64 game_talk_Facility_TickBefore(__int64 result)
     }
     v15_.v15[0] = GameData_2043250;
     v15_.v15[1] = v1 + 944;
-    GameRoutine_140bb40(v4, v7, v8, v15_.v15);
+    game_facility_140bb40(v4, v7, v8, v15_.v15);
     result = (__int64)v15_.v16;
     if (v15_.v16 == v15_.v15) {
       v9 = 32;
