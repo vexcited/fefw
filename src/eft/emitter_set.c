@@ -12,8 +12,8 @@ __int64 GameHr_5b4650(__int64);
 __int64 GameHr_5b46e0(__int64);
 __int64 GameHr_5b6760(__int64 result, __int64);
 __int64 game_5b9d90(__int64, __int64);
-__int64 game_5ba840(__int64, unsigned __int8*, int, char, char,
-                           unsigned __int8, float);
+__int64 game_5ba840(__int64, unsigned __int8*, int, char, char, unsigned __int8,
+                    float);
 __int64 GameHr_5d3880(__int64 result, __int64);
 int32x4_t game_5bbed0(float, float, __int64, float32x4_t*);
 void GameHr_5b9c80(__int64, __int64);
@@ -296,7 +296,7 @@ __int64 EmitterSet_5b5c70(__int64 a1, float32x4_t* a2, __int64 a3, char a4,
       game_5b9d90(LANES128(a2[9]).n128_i64[1], (__int64)a2);
       GameHr_5b9c80(LANES128(a2[9]).n128_i64[1], (__int64)a2);
       game_5bbed0(*(float*)(a1 + 76), *(float*)(a1 + 76),
-                         LANES128(a2[9]).n128_i64[1], a2);
+                  LANES128(a2[9]).n128_i64[1], a2);
     }
     GameHr_5b6760(a1 + 376, (__int64)a2);
     v12 = 0;
@@ -323,16 +323,15 @@ __int64 EmitterSet_5b5c70(__int64 a1, float32x4_t* a2, __int64 a3, char a4,
         game_5b9d90(LANES128(a2[9]).n128_i64[1], (__int64)a2);
         GameHr_5b9c80(LANES128(a2[9]).n128_i64[1], (__int64)a2);
         game_5bbed0(*(float*)(a1 + 76), *(float*)(a1 + 76),
-                           LANES128(a2[9]).n128_i64[1], a2);
+                    LANES128(a2[9]).n128_i64[1], a2);
       }
       GameHr_5b6760(a1 + 376, (__int64)a2);
       v12 = 0;
       ++*(_DWORD*)(a1 + 384);
     }
-    else if ((game_5ba840(
-                  LANES128(a2[9]).n128_i64[1], (unsigned __int8*)a2, a3,
-                  *(_BYTE*)(a1 + 9) != 0, *(_BYTE*)(a1 + 14) == 0, a4 & 1,
-                  *(float*)(a1 + 76)) &
+    else if ((game_5ba840(LANES128(a2[9]).n128_i64[1], (unsigned __int8*)a2, a3,
+                          *(_BYTE*)(a1 + 9) != 0, *(_BYTE*)(a1 + 14) == 0,
+                          a4 & 1, *(float*)(a1 + 76)) &
               1) != 0) {
       if (v8 != 0 && *(_BYTE*)(LANES128(a2[10]).n128_u64[0] + 1874) == 2 &&
           (LANES128(a2[2]).n128_i32[2] > 0 ||

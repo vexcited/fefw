@@ -15,7 +15,9 @@ __int64 asin_plt();
 __int64 MapOnMapInfo_16017e0(__int64 result, __int64);
 __int64 ProcDeliveryAnimalMenu_171e560(__int64);
 __int64 ProcDeliveryTransportMenu_171fd50(__int64);
-float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*, __int128*, float32x4_t*);
+float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*,
+                                                          __int128*,
+                                                          float32x4_t*);
 extern _UNKNOWN* GameData_212c2f0;
 extern _UNKNOWN* GameData_212c2f8;
 extern _UNKNOWN* GameData_212c560;
@@ -79,7 +81,8 @@ void llvm_libcxx_21_libcxx_include___functional_8096d0(__int64 a1, __int64* a2)
   v4 = *(_QWORD*)(a1 + 8);
   v21 = ((Matrix (*)(__int64))(*(_QWORD**)v4)[2])(v4);
   v20 = ((Matrix (*)(__int64))(*(_QWORD**)v4)[3])(v4);
-  v13 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v19, (__int128*)&v21, v20.row);
+  v13 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v19, (__int128*)&v21,
+                                                      v20.row);
   v14 = v13[2];
 
   if (v14 <= 0x0.0p+0f) {
@@ -448,11 +451,10 @@ void llvm_libcxx_21_libcxx_include___functional_10b8b50(__int64 a1, __int64 a2,
                   0x1.f400000000000p+9f;
             PSEUDO_LOW_LANE128(v18, n128_u64, 0);
             if (!(v31 <= 0x0.0p+0f)) {
-              PSEUDO_LOW_LANE128(
-                  v18, n128_f32,
-                  0x1.0000000000000p+0f -
-                      powf_plt(0x1.0000000000000p+0f - v30,
-                                          v31 * 0x1.df851e0000000p+4f)),
+              PSEUDO_LOW_LANE128(v18, n128_f32,
+                                 0x1.0000000000000p+0f -
+                                     powf_plt(0x1.0000000000000p+0f - v30,
+                                              v31 * 0x1.df851e0000000p+4f)),
                   v89 = COERCE_AS(__typeof__(v89),
                                   PSEUDO_REGISTER(double, "d0", "=w")),
                   v90 = COERCE_AS(__typeof__(v90),
@@ -568,11 +570,10 @@ void llvm_libcxx_21_libcxx_include___functional_10b8b50(__int64 a1, __int64 a2,
               0x1.f400000000000p+9f;
           PSEUDO_LOW_LANE128(v18, n128_u64, 0);
           if (!(v23 <= 0x0.0p+0f)) {
-            PSEUDO_LOW_LANE128(
-                v18, n128_f32,
-                0x1.0000000000000p+0f -
-                    powf_plt(0x1.0000000000000p+0f - v22,
-                                        v23 * 0x1.df851e0000000p+4f)),
+            PSEUDO_LOW_LANE128(v18, n128_f32,
+                               0x1.0000000000000p+0f -
+                                   powf_plt(0x1.0000000000000p+0f - v22,
+                                            v23 * 0x1.df851e0000000p+4f)),
                 v89 = COERCE_AS(__typeof__(v89),
                                 PSEUDO_REGISTER(double, "d0", "=w")),
                 v90 = COERCE_AS(__typeof__(v90),

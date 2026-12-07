@@ -9,9 +9,9 @@ __int64 GameHr_63c1a0(unsigned __int8*, __int64, __int64, __int64,
                       unsigned __int64, __int64 (*)(_QWORD));
 __int64 _ZNSt3__16localeaSERKS0__plt(__int64, __int64);
 __int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
-                           unsigned __int64, __int64);
-__int64 GameHr_63b800(__int64, __int64, unsigned __int8*, int,
-                           unsigned __int8*, char, __int64, unsigned __int64);
+                      unsigned __int64, __int64);
+__int64 GameHr_63b800(__int64, __int64, unsigned __int8*, int, unsigned __int8*,
+                      char, __int64, unsigned __int64);
 __int64 GameHr_63c3f0();
 __int64 fs_63e140(__int64, __int64, __int64, unsigned __int64, unsigned int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -174,8 +174,8 @@ LABEL_8:
       v30 = (*(__int64 (**)(__int64))(*(_QWORD*)v23 + 32LL))(v23);
       v31 = v29;
       a5 = v28;
-      result = (_QWORD*)GameHr_63b800(
-          v31, v13, v17, v21, (unsigned __int8*)v56_.v56, v30, a4, v28);
+      result = (_QWORD*)GameHr_63b800(v31, v13, v17, v21,
+                                      (unsigned __int8*)v56_.v56, v30, a4, v28);
       if ((v56_.v56[0] & 1) != 0 && v56_.v57 != 0) {
         v32 = result;
         v33 = 128;
@@ -280,9 +280,9 @@ LABEL_37:
                                   v50, (__int64 (*)(_QWORD))GameHr_63c3f0);
   }
   else {
-    return (_QWORD*)GameHr_639dc0(
-        (__int64)v17, v55 - (_QWORD)v17, v37,
-        v49 | (unsigned int)a4 & 0xFFFFFF00 | v47, v50, v55 - (_QWORD)v17);
+    return (_QWORD*)GameHr_639dc0((__int64)v17, v55 - (_QWORD)v17, v37,
+                                  v49 | (unsigned int)a4 & 0xFFFFFF00 | v47,
+                                  v50, v55 - (_QWORD)v17);
   }
 }
 

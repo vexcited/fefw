@@ -80,8 +80,7 @@ _QWORD* StatusNum_188fdc0(__int64 a1, int a2, int a3, int a4, int a5,
                           unsigned __int8 a6, int a7, char a8, int a9);
 __int64 Element_1884860_alt1(__int64, __int64, __int64,
                              __int64) __asm__("Element_1884860");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -91,8 +90,7 @@ char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_2100aa8[])();
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -918,8 +916,7 @@ __int64 StatusNum_1890ba0(__int64 a1, int* a2, char a3, char a4, char a5)
   v32_.v49 = 8;
   v32_.v35 = -65529;
   v32_.v36 = -65528;
-  percent =
-      (const char*)task_a4dbe0(v20, "MID_Sys_Percent", 0, v32_.v32);
+  percent = (const char*)task_a4dbe0(v20, "MID_Sys_Percent", 0, v32_.v32);
   game_156c910(v10, "%d%s", 2, v19, percent);
 LABEL_25:
   v23 = a2[4];

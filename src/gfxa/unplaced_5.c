@@ -5,7 +5,9 @@
 __attribute__((swiftcall)) void game_a8ed00(PSEUDO_X8, __int64 result, __int64,
                                             unsigned __int64);
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 LightingAnimModule_c6da10(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -4658,7 +4660,9 @@ void gfxa_c649f0(unsigned int* a1, unsigned int a2, _QWORD* a3)
   *((_QWORD*)a1 + 254) = 0;
   *((_QWORD*)a1 + 253) = 0;
   std___1_to_string_1a0a790((void*)(&v135_.v135), v5);
-  v6 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, ": ", 2u);
+  v6 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v135_.v135, ": ", 2u);
   v7 = *v6;
   v8 = v6[1];
   v9 = (char*)v6[2];
@@ -5104,7 +5108,9 @@ LABEL_125:
   memmove((__int64)v93, (__int64)v91, v90);
 LABEL_145:
   strcpy(&v93[v90], "_Situation");
-  v95 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "_Keyframe", 9u);
+  v95 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v135_.v135, "_Keyframe", 9u);
   v96 = *v95;
   v97 = v95[1];
   v98 = v95[2];
@@ -5178,7 +5184,9 @@ LABEL_145:
   memmove((__int64)v109, (__int64)v107, v106);
 LABEL_170:
   strcpy(&v109[v106], "_Situation");
-  v111 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "_Keyframe", 9u);
+  v111 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v135_.v135, "_Keyframe", 9u);
   v112 = *v111;
   v113 = v111[1];
   v114 = v111[2];
@@ -5252,8 +5260,9 @@ LABEL_170:
   memmove((__int64)v125, (__int64)v123, v122);
 LABEL_195:
   strcpy(&v125[v122], "Ex");
-  v127 =
-      (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "_Situation", 0xAu);
+  v127 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v135_.v135, "_Situation", 0xAu);
   v128 = *v127;
   v129 = v127[1];
   v130 = v127[2];

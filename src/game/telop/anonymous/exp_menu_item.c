@@ -95,7 +95,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1756170(__int64, __int64);
 __int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
-                            unsigned int);
+                          unsigned int);
 __int64 StatusLV_18a2ed0(__int64*, unsigned int, unsigned int, int, int, float,
                          float);
 __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
@@ -126,8 +126,7 @@ unsigned __int64 BlnPopup_19f25b0_alt1(__int64*) __asm__("BlnPopup_19f25b0");
 unsigned __int64 GameHr_1562680_alt1(unsigned __int64 result, char*,
                                      float) __asm__("GameHr_1562680");
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void StatusLV_18a30a0(__int64*, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

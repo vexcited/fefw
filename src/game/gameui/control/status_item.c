@@ -4,7 +4,7 @@
 
 __int64 AsyncLoadThumbImage_188f620(__int64);
 __int64 StatusNum_1890220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+                          _QWORD);
 __int64 GameHr_18a57c0(__int64);
 __int64 GameHr_18a82e0(__int64, unsigned int, __int64, char);
 __int64 game_gameui_control_18a8b50(__int64, int);
@@ -84,8 +84,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 StatusItem_188df50(__int64* a1, unsigned int* a2, __int64 a3,
                            __int64 a4);
 __int64 GameRoutine_188d7a0_alt1(_QWORD*) __asm__("ui_control_188d7a0");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -634,9 +633,8 @@ __int64 StatusItem_188e530(__int64 a1, __int64 a2)
         v17[0] = 1;
         v12 = (v10 / 5 + v11) & ~((v10 / 5 + v11) >> 31);
         v13 = game_Unit_GetParam(a2, v17, 0);
-        StatusNum_1890220(v8, v12,
-                            (v13 / 5) & (unsigned int)~((v13 / 5) >> 31),
-                            0xFFFFFFFFLL, 1, 0, 0xFFFFFFFFLL);
+        StatusNum_1890220(v8, v12, (v13 / 5) & (unsigned int)~((v13 / 5) >> 31),
+                          0xFFFFFFFFLL, 1, 0, 0xFFFFFFFFLL);
         result =
             (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v8 + 40LL))(v8, 1);
       }
@@ -758,12 +756,12 @@ __int64 StatusItem_188e890(__int64 a1, __int64* a2)
           }
           else if (*(_BYTE*)(a1 + 1145) == 1) {
             result = GameHr_18a8f40(result, *(_QWORD*)(a1 + 1136),
-                                         *(unsigned __int8*)(a1 + 1144));
+                                    *(unsigned __int8*)(a1 + 1144));
           }
           else {
             result = GameHr_18a82e0(result, *(_DWORD*)(a1 + 1128),
-                                         *(_QWORD*)(a1 + 1136),
-                                         *(unsigned __int8*)(a1 + 1144));
+                                    *(_QWORD*)(a1 + 1136),
+                                    *(unsigned __int8*)(a1 + 1144));
           }
         }
         else if (*(_DWORD*)(a1 + 1128) == 42) {

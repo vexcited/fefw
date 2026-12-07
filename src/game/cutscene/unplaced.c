@@ -8,8 +8,12 @@ game_cutscene_17ffa60_alt1(__attribute__((swift_indirect_result)) void*,
                            unsigned __int64) __asm__("game_cutscene_17ffa60");
 __int64 Config_bc72a0(_QWORD);
 __int64 GameHr_17fab10(_QWORD, long double);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a84710(_QWORD);
 __int64 GameRoutine_a86500(_QWORD);
@@ -77,12 +81,14 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 GameHr_a84710(__int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameRoutine_17fab10_alt1() __asm__("GameHr_17fab10");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
-__int64
-GameRoutine_1a0a680_alt1(__int64, unsigned __int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a0a680_alt1(
+    __int64, unsigned __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6insertEmPKcm_plt");
 __int64 Manager_18cf680_alt1(__int64) __asm__("Manager_18cf680");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -1131,7 +1137,7 @@ void game_cutscene_181aa10(__int64 a1, char a2)
     v5 = *(float*)(v3 + 104);
     GameHr_ce68a0(v3);
     game_cutscene_1811fa0(*(_QWORD*)(a1 + 56), v5,
-                        *(float*)(*(_QWORD*)(a1 + 48) + 104LL));
+                          *(float*)(*(_QWORD*)(a1 + 48) + 104LL));
     v6 = *(_QWORD*)(a1 + 48);
     if (*(float*)(v6 + 104) >= *(float*)(v6 + 24) &&
         (*(_BYTE*)(v6 + 28) & 1) == 0) {

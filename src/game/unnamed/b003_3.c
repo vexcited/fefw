@@ -13,8 +13,9 @@ extern _QWORD GameData_1b01508[4];
 extern __int64 (*GameData_1f8d848[4])();
 extern int* GameData_2136530;
 extern _UNKNOWN* GameData_2136548;
-__int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(long double, float, long double, long double,
-                            long double);
+__int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(long double, float,
+                                                   long double, long double,
+                                                   long double);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn4util11ReferSymbolEPKv_plt(_QWORD);
@@ -26,12 +27,12 @@ __int64 GameHr_579180(__int64);
 _BYTE* GameHr_58d200(_BYTE* result, _BYTE*);
 __int64 Pane_590fe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5cc370(__int64, _QWORD*, unsigned int, __int64, __int64,
-                           __int64);
+                      __int64);
 __int64 GameHr_5cc460(__int64, __int64, __int64, _DWORD*, __int64);
 __int64 GameHr_5cc670(__int64, __int64, __int64, unsigned int*, __int64);
 __int64 GameHr_5cd1a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_5d10a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
+__int64 GameHr_5d10a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                      _QWORD);
 __int64 GameHr_5d3e00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5df120(_QWORD, _QWORD);
 __int64 GameHr_5dfe30(_QWORD, _QWORD, _QWORD);
@@ -94,8 +95,7 @@ __int64 GameRoutine_5fccc0_alt1(__int64, unsigned int, unsigned int,
                                 unsigned int, unsigned int,
                                 unsigned int) __asm__("GameHr_5fccc0");
 __int64 GameRoutine_5fd120_alt1(__int64, __int64) __asm__("GameHr_5fd120");
-__int64 GameRoutine_5fd220_alt1(__int64,
-                                __int64*) __asm__("GameHr_5fd220");
+__int64 GameRoutine_5fd220_alt1(__int64, __int64*) __asm__("GameHr_5fd220");
 __int64 GameRoutine_5fd2e0_alt1(__int64, __int64) __asm__("GameHr_5fd2e0");
 __int64 RectDrawer_5fd3c0(__int64, __int64);
 __int64 RectDrawer_5fd5f0(__int64, unsigned int, _QWORD*, __int64, __int64);
@@ -889,7 +889,8 @@ __int64 GameHr_5e5f00(__int64 a1)
   __int64 RelocationTableEv;
 
   if ((_ZNK2nn4util16BinaryFileHeader11IsRelocatedEv_plt(a1) & 1) == 0) {
-    RelocationTableEv = _ZN2nn4util16BinaryFileHeader18GetRelocationTableEv_plt(a1);
+    RelocationTableEv =
+        _ZN2nn4util16BinaryFileHeader18GetRelocationTableEv_plt(a1);
     _ZN2nn4util15RelocationTable8RelocateEv_plt(RelocationTableEv);
   }
   _ZNK2nn4util16BinaryFileHeader15IsEndianReverseEv_plt(a1);
@@ -932,8 +933,8 @@ __int64 GameHr_5e5fe0(__int64 a1, __int64 a2)
   __int64 v7;
   __int64 v8;
 
-  result =
-      _ZN2nn4util11ReferSymbolEPKv_plt("SDK MW+Nintendo+NintendoWare_G3d-22_2_0-Release");
+  result = _ZN2nn4util11ReferSymbolEPKv_plt(
+      "SDK MW+Nintendo+NintendoWare_G3d-22_2_0-Release");
   v5 = *(_QWORD*)(a1 + 168);
   if (v5 != 0) {
     v6 = *(_QWORD*)(a1 + 176);
@@ -961,8 +962,8 @@ __int64 GameHr_5e60a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   __int64 v10;
   __int64 v11;
 
-  result =
-      _ZN2nn4util11ReferSymbolEPKv_plt("SDK MW+Nintendo+NintendoWare_G3d-22_2_0-Release");
+  result = _ZN2nn4util11ReferSymbolEPKv_plt(
+      "SDK MW+Nintendo+NintendoWare_G3d-22_2_0-Release");
   if (*(_QWORD*)(a1 + 168) != 0) {
     v9 = *(_QWORD*)(a1 + 176);
     if (v9 != 0) {
@@ -2893,8 +2894,7 @@ __int64 GameHr_5e8e40(__int64 result, __int64 a2, __int64 a3, __int64 a4)
         GameHr_5fc9e0(v12);
         v13 = *v11;
         v11[1] = 8;
-        game_5fca10(v12, a2, v11, a3, a4 + *(unsigned int*)(v10 + 32),
-                           v13);
+        game_5fca10(v12, a2, v11, a3, a4 + *(unsigned int*)(v10 + 32), v13);
         result = GameHr_5fcc00(v12, a2, "g3d_index");
         v8 += 56;
       } while (v9 != v8);

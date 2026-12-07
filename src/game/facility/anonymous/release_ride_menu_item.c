@@ -17,8 +17,7 @@ extern __int64* GameData_212e030[4];
 extern __int64* GameData_212e090[13];
 __int64
 game_facility_anonymous_ReleaseRideMenuItem_ACall_closure_Invoke(__int64 a1);
-_QWORD* GameHr_e92660(__int64, _BYTE**, __int64, __int64, __int64,
-                           __int64);
+_QWORD* GameHr_e92660(__int64, _BYTE**, __int64, __int64, __int64, __int64);
 _QWORD* ProcObeliskDepositoryRideMenu_9d0620(__int64, __int64, __int64, __int64,
                                              __int64);
 __int64* game_UnitPool_Get(_BYTE*);
@@ -123,7 +122,7 @@ __int64 game_facility_anonymous_ReleaseRideMenuItem_ACall(_QWORD* a1)
   v19_.v19[0] = GameData_20af7f8;
   v17_.v17[0] = GameData_20af7f8;
   v11 = GameHr_e92660(v7, (_BYTE**)&v23, (__int64)v8, (__int64)v21_.v21,
-                           (__int64)v19_.v19, (__int64)v17_.v17);
+                      (__int64)v19_.v19, (__int64)v17_.v17);
 LABEL_16:
   v12 = v11;
   if (v17_.v18 == v17_.v17) {

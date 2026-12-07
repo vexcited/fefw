@@ -97,13 +97,15 @@ __int64 ProcSubquestWatcher_Unknown3(__int64 result)
   }
   if ((v3 & 1) != 0) {
     v15 = (__int64*)v7[15];
-    for (i = (__int64*)v7[16]; v15 != i; result = GameSubquestData_1257620(v17, 0)) {
+    for (i = (__int64*)v7[16]; v15 != i;
+         result = GameSubquestData_1257620(v17, 0)) {
       v17 = *v15++;
     }
   }
   if (v5) {
     v18 = (__int64*)v7[18];
-    for (j = (__int64*)v7[19]; v18 != j; result = GameSubquestData_1257620(v20, 0)) {
+    for (j = (__int64*)v7[19]; v18 != j;
+         result = GameSubquestData_1257620(v20, 0)) {
       v20 = *v18++;
     }
   }

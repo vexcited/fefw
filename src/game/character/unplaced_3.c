@@ -10,8 +10,7 @@ __attribute__((swiftcall)) void math_Quat_FromEulerianAngle(PSEUDO_X8, float*);
 __int128* math_6225d0();
 __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, double);
 __int64 AnimLayerCtrlModule_ce3970(__int64, __int64, __int64, int, float);
-__int64 GameHr_ce3010(__int64, __int64, __int64, unsigned int,
-                           unsigned int);
+__int64 GameHr_ce3010(__int64, __int64, __int64, unsigned int, unsigned int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -283,8 +282,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
   v4 = a2[50];
   v6 = result;
   if (v4 == 0) {
-    result =
-        (__int64)GameHr_10ad920((_DWORD*)(v3 + 1432), GameData_1abbaec);
+    result = (__int64)GameHr_10ad920((_DWORD*)(v3 + 1432), GameData_1abbaec);
     v7 = result;
     if (result == 0) {
       return result;

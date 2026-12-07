@@ -264,8 +264,7 @@ unsigned __int64 EquipInfoItem_Item_IsActive(__int64 a1)
       v12 = HIDWORD(v4);
       if (v11 != 0 && (v4 & 0x3FF000000000LL) != 0) {
         v17 = v5;
-        v18 = game_996d60(v11, (((unsigned int)v12 >> 4) & 0x3FF) - 1,
-                                 1000);
+        v18 = game_996d60(v11, (((unsigned int)v12 >> 4) & 0x3FF) - 1, 1000);
         if (v18 != 0) {
           v19 = *(_QWORD*)(v18 + 40);
           v5 = v17;
@@ -291,8 +290,7 @@ LABEL_19:
     LOBYTE(v15) = v5 | v10;
   }
   else {
-    v15 = (unsigned __int64)GameHr_15748c0(*(_QWORD*)(a1 + 96), &v20, 0) >>
-          40;
+    v15 = (unsigned __int64)GameHr_15748c0(*(_QWORD*)(a1 + 96), &v20, 0) >> 40;
   }
   return v15 & 1;
 }

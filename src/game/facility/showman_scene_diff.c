@@ -16,8 +16,8 @@ __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1487fc0(PSEUDO_X8, __int64, unsigned __int8);
 __attribute__((swiftcall)) void
 game_facility_1950100(PSEUDO_X8, __int64, int8x16_t*, __int64, unsigned int);
-__attribute__((swiftcall)) void game_facility_1950740(PSEUDO_X8, __int64, __int64,
-                                                    unsigned int);
+__attribute__((swiftcall)) void game_facility_1950740(PSEUDO_X8, __int64,
+                                                      __int64, unsigned int);
 __attribute__((swiftcall)) void ProcShowmanScene_147ab40(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);

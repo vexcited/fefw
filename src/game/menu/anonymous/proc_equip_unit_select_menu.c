@@ -135,8 +135,8 @@ __int64 CorpsManager_9726e0_alt1(__int64) __asm__("CorpsManager_9726e0");
 __int64 GameRoutine_15b59e0(__int64);
 __int64 GameRoutine_15b5f20(__int64);
 __int64 GameRoutine_15b7370_alt1() __asm__("ui_game_15b7370");
-__int64 GameHr_17b1d00(__int64, __int64, __int64*, __int64, __int64, char,
-                            char, char);
+__int64 GameHr_17b1d00(__int64, __int64, __int64*, __int64, __int64, char, char,
+                       char);
 __int64 game_menu_anonymous_17b0590(int);
 bool GameHr_822320(unsigned int);
 extern __int64 (*GameData_20c5940[])();
@@ -2270,7 +2270,7 @@ bool ProcEquipUnitSelectMenu_17ae020(__int64 a1, __int64 a2, char a3)
             v19_.v19[0] = GameData_20d23a8;
             v19_.v19[1] = a1;
             GameHr_17b1d00(a1, v27, &v21_.v21, (__int64)v24_.v24,
-                                (__int64)v19_.v19, v26, v15, a3 & 1);
+                           (__int64)v19_.v19, v26, v15, a3 & 1);
             if (v19_.v20 == v19_.v19) {
               v16 = 32;
             LABEL_21:

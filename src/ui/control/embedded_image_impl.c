@@ -28,8 +28,7 @@ __int64 EmbeddedImage_1889fc0_alt1(__int64 a1,
 __int64* EmbeddedImage_188a0a0(__int64 a1, __int64 a2);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
-__int64 GameRoutine_1841c80_alt1(__int64,
-                                 __int64) __asm__("GameHr_1841c80");
+__int64 GameRoutine_1841c80_alt1(__int64, __int64) __asm__("GameHr_1841c80");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64
 std___1___hash_memory_alt1(__int64,

@@ -115,7 +115,8 @@ __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 strcmp_plt(_QWORD, _QWORD);
 __int64 _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD,
+                                                          _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator8FinalizeEv_plt(_QWORD);
 __int64 _ZN2nn4diag6detail9AbortImplEv_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -211,8 +212,8 @@ extern __int64* snd_g_memory_ptr[2];
 extern __int64 snd_g_proxy;
 float spine_MathUtil_clamp(float, float, float);
 int strcmp(const char*, const char*);
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 void* SoundVoiceNX_14e360();
 void Voice_143d90(__int64, __int64);
 void spine_MeshAttachment_MeshAttachment(__int64, __int64);
@@ -1115,8 +1116,8 @@ bool GameHr_109c60(__int64* a1, __int64* a2, __int64 a3)
     if (v20 != v22) {
       break;
     }
-    if ((strcmp_plt(*(_QWORD*)(v14 + 16), *(_QWORD*)(v21 + 16)) &
-         0x80000000) == 0) {
+    if ((strcmp_plt(*(_QWORD*)(v14 + 16), *(_QWORD*)(v21 + 16)) & 0x80000000) ==
+        0) {
       goto LABEL_26;
     }
   LABEL_23:
@@ -1793,7 +1794,7 @@ __int64 GameHr_13df80(__int64 result)
     v11 = v10 + v8;
     v12 = v10 + v8 + v4 - *(_QWORD*)(v3 + 16);
     result = GameHr_13ee20(v3 + 24, (__int64*)v4, *(__int64**)(v3 + 16),
-                                (_QWORD*)v12);
+                           (_QWORD*)v12);
     v10 = *(_QWORD*)(v3 + 8);
     *(_QWORD*)(v3 + 8) = v12;
     *(_QWORD*)(v3 + 16) = v11;

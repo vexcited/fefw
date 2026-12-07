@@ -487,8 +487,7 @@ LABEL_32:
   game_map_76c260(v1, v10);
   result = MapBattleHUD_18c6200(*(_QWORD*)(v1 + 152), v8, v15, 0);
   if ((*(_BYTE*)(v1 + 164) & 1) == 0) {
-    result =
-        GameHr_961420(v1,
+    result = GameHr_961420(v1,
                            *(_QWORD*)(*(_QWORD*)(*v4 + 64) +
                                       8LL * (*(_DWORD*)(v1 + 160) & 0xFFF)) +
                                784LL,

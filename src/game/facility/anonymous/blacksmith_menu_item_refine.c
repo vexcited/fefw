@@ -338,9 +338,9 @@ __int64 BlacksmithMenuItem_Refine_Unknown81(__int64 a1)
                                        8LL) +
                             12LL * (int)v9 + 4);
   }
-  game_telop_177c650(
-      v7, *(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) + 8 * v5),
-      *(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) + 8LL * *v10), 1);
+  game_telop_177c650(v7, *(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) + 8 * v5),
+                     *(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) + 8LL * *v10),
+                     1);
   v11 = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 96) + 80LL))(a1 + 96);
   if (v11 != 0) {
     v12 = v11;
@@ -359,8 +359,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown82(__int64 a1, __int64 a2, __int64 a3)
   if (v3 != 0) {
     v3 = __dynamic_cast(v3, GameData_212e030[0], GameData_212e000[0], 0);
   }
-  return GameHr_16d88b0(v3, "MID_RefineMenu_Confirm",
-                             "MID_Shop_Consumption", a2, a3, a3);
+  return GameHr_16d88b0(v3, "MID_RefineMenu_Confirm", "MID_Shop_Consumption",
+                        a2, a3, a3);
 }
 
 __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
@@ -744,8 +744,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown5(__int64 a1, __int64 a2, __int64 a3)
   if (v3 != 0) {
     v3 = __dynamic_cast(v3, GameData_212e030[0], GameData_212e000[0], 0);
   }
-  return GameHr_16d88b0(v3, "MID_RefineMenu_Confirm",
-                             "MID_Shop_Consumption", a2, a3, a3);
+  return GameHr_16d88b0(v3, "MID_RefineMenu_Confirm", "MID_Shop_Consumption",
+                        a2, a3, a3);
 }
 
 #pragma GCC visibility pop

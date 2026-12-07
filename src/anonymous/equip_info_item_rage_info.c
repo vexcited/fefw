@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                    _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern _UNKNOWN* GameData_212c8a8;
@@ -15,8 +15,8 @@ __attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
 __attribute__((swiftcall)) void GameRoutine_16d5d10(PSEUDO_X8, __int64,
                                                     __int64);
 __attribute__((swiftcall)) void game_16d5e40(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void game_16d5fc0(PSEUDO_X8, __int64,
-                                                    _QWORD**, _QWORD*, __int64);
+__attribute__((swiftcall)) void game_16d5fc0(PSEUDO_X8, __int64, _QWORD**,
+                                             _QWORD*, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();

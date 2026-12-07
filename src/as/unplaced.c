@@ -61,10 +61,9 @@ extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-__attribute__((swiftcall)) void as_62a940(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD,
-                                                   _DWORD, _QWORD);
+__attribute__((swiftcall)) void as_62a940(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
+                                          _QWORD, _QWORD, _QWORD, _QWORD,
+                                          _QWORD, _DWORD, _QWORD);
 __attribute__((swiftcall)) void Manager_629620(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void Manager_62b060(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
@@ -338,12 +337,12 @@ __int64 as_607560(__int64 a1)
              0x80000000) != 0) {
           goto LABEL_67;
         }
-        ((void (*)(_QWORD*, const char*))angelscript_add_on_scriptbuilder_1a1460)(f_.v79,
-                                                             "AS_SCRIPT"),
+        ((void (*)(_QWORD*, const char*))
+             angelscript_add_on_scriptbuilder_1a1460)(f_.v79, "AS_SCRIPT"),
             v67 =
                 COERCE_AS(__typeof__(v67), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        ((void (*)(_QWORD*, const char*))angelscript_add_on_scriptbuilder_1a1460)(f_.v79,
-                                                             "_MSC_VER"),
+        ((void (*)(_QWORD*, const char*))
+             angelscript_add_on_scriptbuilder_1a1460)(f_.v79, "_MSC_VER"),
             v67 =
                 COERCE_AS(__typeof__(v67), PSEUDO_REGISTER(__n128, "v0", "=w"));
         v31 = (unsigned __int8*)(*(__int64 (**)(_QWORD))(
@@ -1107,8 +1106,8 @@ as_c7a950(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
                                as_g_thread_info) +
                      4384);
     v74 = (*(__int64 (**)(__int64))(*(_QWORD*)v73 + 472LL))(v73);
-    as_62a940((void*)(&v157_.v157), v66, v65 + 56, &v160, v67, v68,
-                       v69, v159, (unsigned int)v70, *(_DWORD*)(v74 + 2116), 2);
+    as_62a940((void*)(&v157_.v157), v66, v65 + 56, &v160, v67, v68, v69, v159,
+              (unsigned int)v70, *(_DWORD*)(v74 + 2116), 2);
     v55 = v157_.v157;
     v56 = v157_.v158;
     *(_QWORD*)a3 = v157_.v157;

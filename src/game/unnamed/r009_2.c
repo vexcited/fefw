@@ -280,24 +280,24 @@ LABEL_21:
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v25 = 56;
     }
-    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v25,
-                                 (_QWORD)(v28_.v30));
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)GameData_212bf68 + v25, (_QWORD)(v28_.v30));
   }
   if ((v31_.v31 & 1) != 0 && v31_.v32 != 0) {
     v26 = 128;
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v26 = 56;
     }
-    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v26,
-                                 (_QWORD)(v31_.v32));
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)GameData_212bf68 + v26, (_QWORD)(v31_.v32));
   }
   if ((v33_.v33[0] & 1) != 0 && v33_.v34 != 0) {
     v27 = 128;
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v27 = 56;
     }
-    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v27,
-                               (_QWORD)(v33_.v34));
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)GameData_212bf68 + v27, (_QWORD)(v33_.v34));
   }
   return result;
 }

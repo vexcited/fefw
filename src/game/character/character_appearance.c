@@ -42,7 +42,8 @@ __int64 game_character_CharacterAppearance_Setup_lambda0_Invoke_alt1(
         a2) __asm__("game_character_CharacterAppearance_Setup_lambda0_Invoke");
 __attribute__((swiftcall)) void GameRoutine_1076700(PSEUDO_X8, unsigned __int8*,
                                                     unsigned __int64);
-__attribute__((swiftcall)) void game_character_1076d60(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1076d60(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 CharacterAppearance_1075a00_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "CharacterAppearance_1075a00");
 __int64 CharacterModel_1070d60(__int64, _QWORD*, __int64, __int64, __int64,

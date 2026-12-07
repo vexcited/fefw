@@ -33,10 +33,10 @@ __int64 ThirdLeaderChip_SetIcon(__int64 result, __int64 a2)
     v4 = a2;
     if (a2 != 0) {
       Manager_136a920(ui_Manager_instance_ + 1264, a2, 0, 8,
-                          "Battle_MiniMap_Unit2x2_ThirdLeader");
+                      "Battle_MiniMap_Unit2x2_ThirdLeader");
     }
     result = GameHr_136ac50(ui_Manager_instance_ + 1264, 8,
-                                 "Battle_MiniMap_Unit2x2_ThirdLeader");
+                            "Battle_MiniMap_Unit2x2_ThirdLeader");
     v5 = *(_QWORD*)(v2 + 40);
     *(_QWORD*)(v2 + 48) = result;
     a2 = v4;

@@ -167,9 +167,8 @@ __int64 ui_control_8b76c0()
   GameData_21f1cc0 = 0;
   GameData_21f1cf8 = v3 + 12;
   GameData_21f1d00 = v3 + 12;
-  return GameHr_2b0((__int64)GameHr_8b4780,
-                         (__int64)&GameData_21f1c48,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_8b4780, (__int64)&GameData_21f1c48,
+                    (__int64)&GameData_1f50948);
 }
 
 void ui_control_1885260(__int64 a1, __int64 a2)

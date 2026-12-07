@@ -8,7 +8,8 @@ bool DeliveryRideExecutor_Unknown2(__int64 a1, __int64 a2, int a3);
 bool DeliveryRideExecutor_Unknown3(__int64 a1, __int64 a2, int a3);
 __int64 game_anonymous_12625e0(unsigned __int64, int*);
 extern __int64 GameData_21c99a8;
-unsigned __int64 game_anonymous_1262820(unsigned __int64 result, int*, int*, int*);
+unsigned __int64 game_anonymous_1262820(unsigned __int64 result, int*, int*,
+                                        int*);
 __int64 DeliveryRideExecutor_1264480(_QWORD* a1, unsigned __int8* a2);
 __int64 RidePool_93d820(_QWORD);
 __int64 UnitHeroes_6d2b90(_QWORD, _QWORD);

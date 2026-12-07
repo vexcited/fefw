@@ -290,7 +290,8 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_2253680 = 0;
     GameData_2253690 = 0;
     GameData_22536a0 = 0;
-    GameData_22536a8 = (__int64)game_gmap_ProcFinishReconstruction_SetCursorAtPlayer;
+    GameData_22536a8 =
+        (__int64)game_gmap_ProcFinishReconstruction_SetCursorAtPlayer;
     GameData_22536b0 = 0;
     GameData_22536b8 = 0;
     GameData_22536c0 = 0;
@@ -347,8 +348,8 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
   game_ProcInst_Register(v4);
   *(_QWORD*)(v4 + 152) = v2;
   *(_QWORD*)v4 = game_gmap_ProcFinishReconstruction_vtable;
-  return ProcInst_657850(v4, &GameData_2253458, "ProcFinishReconstruction",
-                            1, a2);
+  return ProcInst_657850(v4, &GameData_2253458, "ProcFinishReconstruction", 1,
+                         a2);
 }
 
 __int64 SpotAttachmentReconstruction_Unknown18(__int64 a1)
@@ -501,17 +502,17 @@ __int64 SpotAttachmentReconstruction_Unknown36(__int64 a1, __int64 a2)
   *(_DWORD*)(a2 + 20) = v6 + 1;
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v6) = 9;
   GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 22) << 24) +
-                             ((__int64)*(__int16*)(a1 + 20) << 32) +
-                             ((__int64)*(__int16*)(a1 + 24) << 18) +
-                             ((__int64)*(__int16*)(a1 + 26) << 12) +
-                             ((__int64)*(__int16*)(a1 + 28) << 6) +
-                             *(__int16*)(a1 + 30));
+                        ((__int64)*(__int16*)(a1 + 20) << 32) +
+                        ((__int64)*(__int16*)(a1 + 24) << 18) +
+                        ((__int64)*(__int16*)(a1 + 26) << 12) +
+                        ((__int64)*(__int16*)(a1 + 28) << 6) +
+                        *(__int16*)(a1 + 30));
   result = GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 10) << 24) +
-                                      ((__int64)*(__int16*)(a1 + 8) << 32) +
-                                      ((__int64)*(__int16*)(a1 + 12) << 18) +
-                                      ((__int64)*(__int16*)(a1 + 14) << 12) +
-                                      ((__int64)*(__int16*)(a1 + 16) << 6) +
-                                      *(__int16*)(a1 + 18));
+                                 ((__int64)*(__int16*)(a1 + 8) << 32) +
+                                 ((__int64)*(__int16*)(a1 + 12) << 18) +
+                                 ((__int64)*(__int16*)(a1 + 14) << 12) +
+                                 ((__int64)*(__int16*)(a1 + 16) << 6) +
+                                 *(__int16*)(a1 + 18));
   v8 = *(int*)(a2 + 20);
   v9 = *(_BYTE*)(a1 + 41);
   *(_DWORD*)(a2 + 20) = v8 + 1;

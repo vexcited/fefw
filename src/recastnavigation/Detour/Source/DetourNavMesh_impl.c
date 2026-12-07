@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_2678e0(float*, __int64, int);
-float recastnavigation_Detour_Source_2663e0(_QWORD*, __int64, __int64, float*, char);
+float recastnavigation_Detour_Source_2663e0(_QWORD*, __int64, __int64, float*,
+                                            char);
 float dtClosestHeightPointTriangle(float*, float*, float*, float*, float*);
 __int64 dtNavMesh_getPolyHeight(__int64 a1, _QWORD* a2, __int64 a3, float* a4,
                                 float* a5);

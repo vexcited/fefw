@@ -11,8 +11,8 @@ const char* GmapSpotInfoSetterForList_Unknown8(__int64 a1, char a2);
 __int64 GmapSpotInfoSetterForList_DeletingDestructor(_QWORD* a1);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char,
-                            float, float);
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
+                       float);
 __int64 game_gmap_165aa40(__int64 result, int, long double);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64, long double);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64, long double);

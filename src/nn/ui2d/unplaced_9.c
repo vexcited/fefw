@@ -243,9 +243,8 @@ __int64 nn_ui2d_593c30(__int64* a1, __int64 a2, unsigned int a3)
       v41 = v39;
       v42 = *(float*)&v54_.v54 * 0x1.1df46a0000000p-6f;
       *(float*)&v58_.v58 =
-          v38 - (float)(cosf_plt(*(float*)&v54_.v54 *
-                                            0x1.1df46a0000000p-6f) *
-                        v40);
+          v38 -
+          (float)(cosf_plt(*(float*)&v54_.v54 * 0x1.1df46a0000000p-6f) * v40);
       v38 = v41 - (float)(sinf_plt(v42) * v40);
       *((float*)&v58_.v58 + 1) = v38;
     }

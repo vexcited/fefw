@@ -130,8 +130,7 @@ LABEL_4:
         }
       }
       v27 = 0;
-      GameHr_2775e0((float*)&v27 + 1, &v27, a3, (__int64)v19, (__int64)a4,
-                         v26);
+      GameHr_2775e0((float*)&v27 + 1, &v27, a3, (__int64)v19, (__int64)a4, v26);
       if ((v15 & 1 & (unsigned __int8)v17) != 0) {
         v20 = a2[8];
         if (*((float*)&v27 + 1) >= v20) {

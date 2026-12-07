@@ -620,7 +620,7 @@ __int64 ProcJobIntroCombat_a0d700(__int64 a1)
     GameRoutine_a0d980_alt1();
   }
   return game_telop_175ceb0(a1, *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 56LL),
-                             *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 40LL));
+                            *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 40LL));
 }
 
 __int64 ProcJobIntroCombat_Unknown3()

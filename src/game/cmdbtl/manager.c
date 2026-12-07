@@ -49,8 +49,7 @@ __int64 CmdBtlUnit_e7e180(_QWORD);
 __int64 CmdbtlPartyNatives_e9ba00(__int64, __int64, unsigned int,
                                   unsigned __int8, __int64*, float);
 __int64 GameRoutine_1012f40(_QWORD);
-__int64 GameHr_16249f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 GameHr_16249f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1624b10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CmdBtlWindow_17c8240(_QWORD);
 __int64 GameRoutine_7555e0(void);
@@ -1701,7 +1700,7 @@ void Manager_e9b830(__int64 a1, int a2)
       v13 = (unsigned int)v12;
     }
     GameHr_1624b10(v11, v10, *(unsigned int*)(v2 + 812),
-                        *(unsigned int*)(v2 + 812), v13);
+                   *(unsigned int*)(v2 + 812), v13);
   }
 }
 
@@ -1870,22 +1869,26 @@ __int64 Manager_e9bf00(__int64 result)
 
   v1 = *(__int64**)(result + 712);
   v2 = *(__int64**)(result + 720);
-  for (i = (_QWORD*)result; v1 != v2; result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v4)) {
+  for (i = (_QWORD*)result; v1 != v2;
+       result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v4)) {
     v4 = *v1;
     v1 += 2;
   }
   v5 = (__int64*)i[105];
-  for (j = (__int64*)i[106]; v5 != j; result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v7)) {
+  for (j = (__int64*)i[106]; v5 != j;
+       result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v7)) {
     v7 = *v5;
     v5 += 2;
   }
   v8 = (__int64*)i[121];
-  for (k = (__int64*)i[122]; v8 != k; result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v10)) {
+  for (k = (__int64*)i[122]; v8 != k;
+       result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v10)) {
     v10 = *v8;
     v8 += 2;
   }
   v11 = (__int64*)i[137];
-  for (m = (__int64*)i[138]; v11 != m; result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v13)) {
+  for (m = (__int64*)i[138]; v11 != m;
+       result = game_cmdbtl_CmdBtlUnit_CreateCharacter(v13)) {
     v13 = *v11;
     v11 += 2;
   }

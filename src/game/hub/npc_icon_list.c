@@ -26,8 +26,7 @@ extern __int64 GameData_212dc38[7];
 float fmodf(float, float);
 void NpcIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
                           __int64 a5);
-_QWORD* GameRoutine_1038880_alt1(__int64*,
-                                 _QWORD*) __asm__("game_1038880");
+_QWORD* GameRoutine_1038880_alt1(__int64*, _QWORD*) __asm__("game_1038880");
 _QWORD* LayoutAccessor_1560520(__int64*, __int64, __int64, _BYTE*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);

@@ -19,9 +19,8 @@ __int64 game_facility_TrainingKindMenu_SetTrainingMastery_lambda0_Invoke_alt1(
     __int64 result,
     unsigned __int8* a2) __asm__("game_facility_TrainingKindMenu_"
                                  "SetTrainingMastery_lambda0_Invoke");
-__int64
-GameRoutine_1841190_alt1(__int64,
-                         unsigned __int8) __asm__("GameHr_1841190");
+__int64 GameRoutine_1841190_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1841190");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

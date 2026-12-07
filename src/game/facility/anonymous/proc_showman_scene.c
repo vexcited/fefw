@@ -22,7 +22,9 @@ __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1487fc0(PSEUDO_X8, __int64, unsigned __int8);
 __attribute__((swiftcall)) void ShowmanSceneDiff_147baa0(PSEUDO_X8, __int64);
 __int64* GameRoutine_92b0a0(_QWORD*, unsigned __int8*);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     _QWORD, _QWORD, _QWORD, _QWORD) __asm__("fw_memory_HeapManager_Allocate");
@@ -42,11 +44,11 @@ void ProcShowmanScene_147a7c0(__int64 a1, unsigned __int8* a2);
 __attribute__((swiftcall)) void ProcShowmanScene_147ab40(PSEUDO_X8 x8_,
                                                          __int64 a1);
 __n128 ProcShowmanScene_StartFade_alt1() __asm__("ProcShowmanScene_StartFade");
-__int64 GameRoutine_1487cc0_alt1(__int64,
-                                 __int64) __asm__("GameHr_1487cc0");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1487cc0_alt1(__int64, __int64) __asm__("GameHr_1487cc0");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -344,7 +346,8 @@ __attribute__((swiftcall)) void ProcShowmanScene_147ab40(PSEUDO_X8 x8_,
     v10 = v9 >> 1;
   }
   if (v10 != 0) {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, &GameData_1ac690d, 1);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a2, &GameData_1ac690d, 1);
     if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
       v11 = *(_QWORD*)(a1 + 48);
     }
@@ -353,7 +356,8 @@ __attribute__((swiftcall)) void ProcShowmanScene_147ab40(PSEUDO_X8 x8_,
     }
     v12 = strlen(v11);
     {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, v11, v12);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a2, v11, v12);
       return;
     }
   }

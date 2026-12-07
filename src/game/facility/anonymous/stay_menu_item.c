@@ -143,8 +143,8 @@ __int64 game_facility_anonymous_StayMenuItem_ACall(unsigned __int64 a1)
   v38_.v38[1] = a1;
   v36_.v36[0] = GameData_2061c98;
   v36_.v36[1] = a1;
-  v7 = GameHr_13fa790(v6, (__int64)&v40, (__int64)&v43_.v43,
-                           (__int64)v38_.v38, (__int64)v36_.v36);
+  v7 = GameHr_13fa790(v6, (__int64)&v40, (__int64)&v43_.v43, (__int64)v38_.v38,
+                      (__int64)v36_.v36);
   if (v36_.v37 == v36_.v36) {
     v8 = 32;
   }
@@ -264,8 +264,8 @@ LABEL_18:
               v43_.v46 = 0xFFFF0006FFFF0005LL;
               v43_.v60 = 8;
               v43_.v47 = (__int64**)0xFFFF0008FFFF0007LL;
-              v29 = task_a4dbe0(
-                  v28, "MID_HotelMenu_Stay_Part3_Annotation", 0, &v43_.v43);
+              v29 = task_a4dbe0(v28, "MID_HotelMenu_Stay_Part3_Annotation", 0,
+                                &v43_.v43);
               v30 = 1;
               v31 = v29;
               v32 = (__int64)v7;

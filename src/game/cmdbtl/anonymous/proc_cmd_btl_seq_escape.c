@@ -14,8 +14,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcCmdBtlSeqEscape_Destructor(__int64 a1);
 __int64 ProcCmdBtlSeqEscape_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcCmdBtlSeqEscape_DeletingDestructor");
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64 CmdBtlUnit_e7c3f0(__int64, int, __int16, float);
@@ -528,8 +528,7 @@ __int64 ProcCmdBtlSeqEscape_f8f900()
       HIDWORD(v87_.v88) = 1112014848;
       v83 = *v49 + 16;
       *(float*)&v87_.v89 = v54 + 0x1.e000000000000p+7f;
-      result =
-          GameHr_e80c40(v83, (__int64)&v87_.v87, 0x1.8000000000000p+1f);
+      result = GameHr_e80c40(v83, (__int64)&v87_.v87, 0x1.8000000000000p+1f);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v52 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {

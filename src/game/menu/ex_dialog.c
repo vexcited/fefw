@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
-__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                   _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -140,7 +141,8 @@ __int64 ExDialog_1669470(__int64 result, int a2, char a3)
             v23 = game_gameui_MenuAnimator_instance_;
             if (game_gameui_MenuAnimator_instance_ != 0) {
               sprintf(v30, "%s%s", "Alpha", "In");
-              result = ProcTransitionAnim_156af20(v23, 4, 0, v7 + 848, "T_Text", v30);
+              result = ProcTransitionAnim_156af20(v23, 4, 0, v7 + 848, "T_Text",
+                                                  v30);
             }
             else {
               result = -1;

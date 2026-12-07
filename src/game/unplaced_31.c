@@ -25,7 +25,9 @@ __int64* GameHr_e07e20(unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 BattleInfo_790680(__int64 result, __int64);
 __int64 sprintf_plt(__int64, const char*, ...);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_631820(__int64);
 __int64 GameHr_632cd0(__int64, __int64);
 __int64 GameHr_790080(__int64);
@@ -442,11 +444,13 @@ LABEL_27:
       else {
         v33 = v31 >> 1;
       }
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&f_.v45, v32, v33);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          &f_.v45, v32, v33);
       v27 = *(_QWORD*)(a2 + 224);
       v34 = 0xAAAAAAAAAAAAAAABLL * ((*(_QWORD*)(a2 + 232) - v27) >> 3);
       if (v29 != v34 - 1) {
-        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&f_.v45, ",", 1);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            &f_.v45, ",", 1);
         v27 = *(_QWORD*)(a2 + 224);
         v34 = 0xAAAAAAAAAAAAAAABLL * ((*(_QWORD*)(a2 + 232) - v27) >> 3);
       }
@@ -1432,13 +1436,12 @@ void game_1046180(_QWORD* a1)
         LABEL_18:
           if (*(_BYTE*)(GameData_21f3d08 + 96) == 1 &&
               &f_.v32 != (__int64*)(GameData_21f3d08 + 72)) {
-            GameHr_6b7aa0(
-                (__int64)&f_.v32, *(__int64**)(GameData_21f3d08 + 72),
-                *(__int64**)(GameData_21f3d08 + 80),
-                0xAAAAAAAAAAAAAAABLL *
-                    ((__int64)(*(_QWORD*)(GameData_21f3d08 + 80) -
-                               *(_QWORD*)(GameData_21f3d08 + 72)) >>
-                     3));
+            GameHr_6b7aa0((__int64)&f_.v32, *(__int64**)(GameData_21f3d08 + 72),
+                          *(__int64**)(GameData_21f3d08 + 80),
+                          0xAAAAAAAAAAAAAAABLL *
+                              ((__int64)(*(_QWORD*)(GameData_21f3d08 + 80) -
+                                         *(_QWORD*)(GameData_21f3d08 + 72)) >>
+                               3));
           }
           if (&f_.v25 != a1 + 21) {
             GameRoutine_68bdf0(&f_.v25, a1[21], a1[22],

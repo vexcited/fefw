@@ -199,8 +199,7 @@ bool IconLegion_19abe40_alt1(__int64, __int64) __asm__("IconLegion_19abe40");
 extern int GameData_1b47d74;
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameHr_15730d0(__int64, _QWORD*);
-void GameRoutine_18c9b10_alt1(__int64*, __int64,
-                              int) __asm__("game_18c9b10");
+void GameRoutine_18c9b10_alt1(__int64*, __int64, int) __asm__("game_18c9b10");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -285,9 +284,8 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 const char* ui_15623e0(__int64*, unsigned int*);
-unsigned __int128
-GameRoutine_15623e0_pair(__int64*,
-                         unsigned int*) __asm__("ui_15623e0");
+unsigned __int128 GameRoutine_15623e0_pair(__int64*,
+                                           unsigned int*) __asm__("ui_15623e0");
 extern __int64 GameData_2130ec0[2];
 extern __int64 game_g_frame_clock;
 unsigned int** AnimTransformBasic_570de0(unsigned int** result, unsigned int*);
@@ -2689,7 +2687,7 @@ __int64 LayoutAccessor_1571860(__int64* a1, __int64 a2, char a3, char a4,
                   v85_.v91 = -65529;
                   v85_.v92 = -65528;
                   v74 = task_a4dbe0(v73, "MID_Menu_Cause_DeadAlive", 0,
-                                           &v85_.v87);
+                                    &v85_.v87);
                   if (v74 != 0) {
                     v75 = v74;
                     v76 = ui_LayoutAccessor_FindTextBox(v70, "T_TxtState");
@@ -2705,7 +2703,7 @@ __int64 LayoutAccessor_1571860(__int64* a1, __int64 a2, char a3, char a4,
                     v79 = ui_LayoutAccessor_FindTextBox(v70, "T_TxtState");
                     if (v79 != 0) {
                       ui_text_190a0c0(&v85_.v87, &v85_.v85, v106, v79,
-                                          *(_QWORD*)(v79 + 216));
+                                      *(_QWORD*)(v79 + 216));
                       v80 = v85_.v85;
                     }
                     else {

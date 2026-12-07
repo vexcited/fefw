@@ -92,7 +92,7 @@ __int64 BlacksmithMenuItemBefore_1878850(__int64 a1, int* a2)
       GameData_21ca328 = 0;
       GameData_21ca318 = 0;
       GameHr_2b0(GameRoutine_6ed500, (__int64)&GameData_21ca318,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release(&GameData_21ca350);
       v10 = v17;
       v8 = v18;

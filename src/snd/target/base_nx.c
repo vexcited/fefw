@@ -255,8 +255,8 @@ bool FsSoundArchive_276120_alt1(__int64,
                                 const char*) __asm__("FsSoundArchive_276120");
 float powf_alt1(float, float) __asm__("powf");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) snd_a36650();
 __int64 BaseNX_15ad00(__int64 a1, __int64 a2);
@@ -3202,8 +3202,8 @@ LABEL_116:
   }
   GameRoutine_190020_alt1(v131, v59);
   GameHr_164e30((__int64)&v132_.v132, (__int64)&v147);
-  v69 = (__int64)GameHr_1674e0((__int64**)(a1 + 261536),
-                                    (unsigned __int8*)v131, v131);
+  v69 = (__int64)GameHr_1674e0((__int64**)(a1 + 261536), (unsigned __int8*)v131,
+                               v131);
   if ((v132_.v145 & 1) == 0) {
     if ((v132_.v143 & 1) == 0) {
       goto LABEL_124;
@@ -4809,7 +4809,7 @@ __int64 BaseNX_updateVoice(__int64 a1, __int64 a2)
                                    *(_QWORD*)(a2 + 16))) &
        1) != 0) {
     v6 = GameHr_27cb30(a1 + 4088LL * *(int*)(a2 + 8) + 2392, a2 + 32,
-                            *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16), 0);
+                       *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16), 0);
     v7 = v6;
   }
   else {
@@ -4839,7 +4839,7 @@ __int64 BaseNX_stopVoice(__int64 a1, __int64 a2)
                                    *(_QWORD*)(a2 + 16))) &
        1) != 0) {
     v6 = GameHr_27cb90(a1 + 4088LL * *(int*)(a2 + 8) + 2392, a2 + 32,
-                            *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16), 0);
+                       *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16), 0);
     v7 = v6;
   }
   else {
@@ -4869,8 +4869,7 @@ __int64 BaseNX_startVoice(__int64 a1, __int64 a2, __int64 a3)
                                    *(_QWORD*)(a2 + 16))) &
        1) != 0) {
     v8 = GameHr_27cc40(a1 + 4088LL * *(int*)(a2 + 8) + 2392, a2 + 32,
-                            *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16),
-                            a3 + 8);
+                       *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16), a3 + 8);
     v9 = v8;
   }
   else {
@@ -5058,8 +5057,7 @@ __attribute__((swiftcall)) void BaseNX_getInfo(PSEUDO_X8 x8_, __int64 a1)
         GameRoutine_190020_alt1(&v14_.v14, result);
         v9 = *(__int64**)(a2 + 8);
         if ((unsigned __int64)v9 >= *(_QWORD*)(a2 + 16)) {
-          result =
-              (const char*)GameHr_165260((__int64*)a2, (__int64)&v14_.v14);
+          result = (const char*)GameHr_165260((__int64*)a2, (__int64)&v14_.v14);
           v12 = v14_.v14;
           *(_QWORD*)(a2 + 8) = result;
           if ((v12 & 1) != 0) {

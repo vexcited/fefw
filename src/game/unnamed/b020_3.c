@@ -369,7 +369,7 @@ LABEL_86:
           v54 = GameRoutine_155f480(v9, "IconNum");
           if (v54 != 0) {
             v54 = __dynamic_cast_plt(v54, GameData_212d670[0],
-                                      GameData_212d678[0], 0);
+                                     GameData_212d678[0], 0);
           }
           GameHr_18422d0(
               v54,
@@ -448,7 +448,7 @@ LABEL_18:
     if ((a4 & 1) != 0) {
       if (v18 != 0) {
         v19 = __dynamic_cast_plt(v18, GameData_212d670[0], GameData_212d678[0],
-                                  0);
+                                 0);
       }
       else {
         v19 = 0;
@@ -459,7 +459,7 @@ LABEL_18:
     else {
       if (v18 != 0) {
         v20 = __dynamic_cast_plt(v18, GameData_212d670[0], GameData_212d678[0],
-                                  0);
+                                 0);
       }
       else {
         v20 = 0;
@@ -472,7 +472,7 @@ LABEL_18:
             (Manager_136afb0(GameData_22416f0 + 1264, 5, (char*)v26) & 1) !=
                 0) {
           v24 = Manager_136a920(GameData_22416f0 + 1264, v20, 0, 5,
-                                    *(_QWORD*)(v25 + 48));
+                                *(_QWORD*)(v25 + 48));
         }
         else {
           v24 = 0;
@@ -483,8 +483,8 @@ LABEL_18:
   }
   result = GameRoutine_155f480(v9, "Face");
   if (result != 0) {
-    result = __dynamic_cast_plt(result, GameData_212d670[0],
-                                 GameData_212d678[0], 0);
+    result =
+        __dynamic_cast_plt(result, GameData_212d670[0], GameData_212d678[0], 0);
     if (result != 0) {
       return GameHr_1840740(result, 0, v13, 6, 1);
     }

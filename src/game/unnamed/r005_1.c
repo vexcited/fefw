@@ -437,9 +437,8 @@ LABEL_19:
   }
 LABEL_33:
   if ((v16 & 1) != 0) {
-    result =
-        game_1373e60(*(_QWORD*)(*(_QWORD*)(v9 + 16) + 392LL),
-                            *(_QWORD*)(*(_QWORD*)(v12 + 16) + 392LL), 0, 1, 0);
+    result = game_1373e60(*(_QWORD*)(*(_QWORD*)(v9 + 16) + 392LL),
+                          *(_QWORD*)(*(_QWORD*)(v12 + 16) + 392LL), 0, 1, 0);
   }
 LABEL_35:
   if (v13 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),

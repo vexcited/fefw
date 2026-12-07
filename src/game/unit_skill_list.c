@@ -2539,8 +2539,8 @@ __int64 game_UnitSkillList_UpdateCommand_lambda0_Invoke(__int64 result,
     }
   }
   if ((*a2 & 0xFFF) != 0) {
-    result = GameHr_6fc650(
-        *(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
+    result =
+        GameHr_6fc650(*(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00_alt1(v4, a2, 1);
     }
@@ -2638,8 +2638,8 @@ __int64 game_UnitSkillList_UpdateCommand_lambda1_Invoke(__int64 result,
     }
   }
   if ((*a2 & 0xFFF) != 0) {
-    result = GameHr_6fc650(
-        *(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
+    result =
+        GameHr_6fc650(*(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00_alt1(v4, a2, 1);
     }
@@ -2737,8 +2737,8 @@ __int64 game_UnitSkillList_UpdateCommand_lambda2_Invoke(__int64 result,
     }
   }
   if ((*a2 & 0xFFF) != 0) {
-    result = GameHr_6fc650(
-        *(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
+    result =
+        GameHr_6fc650(*(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00_alt1(v4, a2, 1);
     }
@@ -2836,8 +2836,8 @@ __int64 game_UnitSkillList_UpdateCommand_lambda3_Invoke(__int64 result,
     }
   }
   if ((*a2 & 0xFFF) != 0) {
-    result = GameHr_6fc650(
-        *(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
+    result =
+        GameHr_6fc650(*(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00_alt1(v4, a2, 1);
     }
@@ -3064,8 +3064,8 @@ __int64 game_UnitSkillList_UpdateCommand_lambda4_Invoke(__int64 result,
     }
   }
   if ((*a2 & 0xFFF) != 0) {
-    result = GameHr_6fc650(
-        *(_QWORD*)(*(_QWORD*)(*v4 + 64) + 8LL * (*a2 & 0xFFF)));
+    result =
+        GameHr_6fc650(*(_QWORD*)(*(_QWORD*)(*v4 + 64) + 8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00(v2, a2, 1);
     }

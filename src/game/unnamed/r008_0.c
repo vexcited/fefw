@@ -80,8 +80,10 @@ __int64 GameRoutine_1562b50(_QWORD, _QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 GameRoutine_159a5c0(__int64 result, char);
 __int64 llvm_libcxx_21_libcxx_include___vector_15a94c0(_QWORD, _QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___vector_15a9750(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___vector_15a9910(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_15a9750(_QWORD, _QWORD, _QWORD,
+                                                       _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_15a9910(_QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_15a9b60(_QWORD, _QWORD);
 __int64 GameRoutine_15b7370(void);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
@@ -137,8 +139,7 @@ unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 GameRoutine_1317f10_alt1(float32x4_t*,
                                  float32x4_t*) __asm__("game_gmap_1317f10");
-__int64 GameRoutine_2b0_alt1(__int64, __int64,
-                             __int64) __asm__("GameHr_2b0");
+__int64 GameRoutine_2b0_alt1(__int64, __int64, __int64) __asm__("GameHr_2b0");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 game_14a1b00(__int64*, float);
@@ -182,18 +183,20 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_gmap_SpotMgr_EachSpotAttachment(char, __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 wmemchr(__int64, unsigned int, unsigned __int64);
-bool GameRoutine_15a9b60_alt1(_QWORD*, char*) __asm__("llvm_libcxx_21_libcxx_include___vector_15a9b60");
+bool GameRoutine_15a9b60_alt1(_QWORD*, char*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_15a9b60");
 char* TroopMgr_1353fb0(__int64*, __int64, char*);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gmap_GmapClock_instance_;
 void GameRoutine_1545000_alt1(__int64) __asm__("GameHr_1545000");
-void GameRoutine_15a94c0_alt1(_QWORD*, __int64*,
-                              __int64*) __asm__("llvm_libcxx_21_libcxx_include___vector_15a94c0");
-void GameRoutine_15a9750_alt1(__int64*, __int64*, __int64*,
-                              __int64*) __asm__("llvm_libcxx_21_libcxx_include___vector_15a9750");
-void GameRoutine_15a9910_alt1(_QWORD*, _QWORD*, _QWORD*, _QWORD*,
-                              _QWORD*) __asm__("llvm_libcxx_21_libcxx_include___vector_15a9910");
+void GameRoutine_15a94c0_alt1(_QWORD*, __int64*, __int64*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_15a94c0");
+void GameRoutine_15a9750_alt1(__int64*, __int64*, __int64*, __int64*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_15a9750");
+void GameRoutine_15a9910_alt1(
+    _QWORD*, _QWORD*, _QWORD*, _QWORD*,
+    _QWORD*) __asm__("llvm_libcxx_21_libcxx_include___vector_15a9910");
 void ProcShowmanScene_147a7c0(__int64, unsigned __int8*);
 void TroopMgr_134a4a0(__int64);
 void game_gameui_159a5c0(__int64*, char);

@@ -7,7 +7,8 @@
 __int64 GameRoutine_a70a20(__int64, __int64, __int64, __int64, __int64,
                            __int64);
 __int64 GameRoutine_a70ec0(__int64 result, unsigned __int64);
-__int64 llvm_libcxx_21_libcxx_include___vector_b362c0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_b362c0(_QWORD, _QWORD, _QWORD,
+                                                      _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_b36540(_QWORD, _QWORD);
 __int64 GameHr_b36980(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -31,8 +32,9 @@ __int64 DecalModule_a933b0(__int64 a1);
 extern _UNKNOWN* GameData_212c2a0;
 _QWORD* DecalModule_Unknown6(_QWORD* result);
 void DecalModule_Unknown7(_QWORD* a1);
-__int64 GameRoutine_b362c0_alt1(_QWORD*, __int64, __int64,
-                                unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_b362c0");
+__int64 GameRoutine_b362c0_alt1(
+    _QWORD*, __int64, __int64,
+    unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_b362c0");
 __int64 GameRoutine_b36980_alt1(_QWORD*, __int64) __asm__("GameHr_b36980");
 __int64 Scene_a70a20(_QWORD*, __int64);
 __int64 Scene_a70ec0(__int64 result, unsigned __int64);
@@ -44,7 +46,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void DecalModule_a92840_alt1(__int64*, _QWORD*) __asm__("DecalModule_a92840");
-void GameRoutine_b36540_alt1(_QWORD*, __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_b36540");
+void GameRoutine_b36540_alt1(_QWORD*, __int64) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_b36540");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void DecalModule_a929a0(_QWORD* a1);

@@ -442,8 +442,7 @@ __int64 UnitMakeCamera_179ba60(__int64 result)
     if (v6 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 8), 1u,
                                 memory_order_relaxed);
-      result =
-          game_1797af0(v4, v7, *(_BYTE*)(GameData_225d4e8 + 276) == 1);
+      result = game_1797af0(v4, v7, *(_BYTE*)(GameData_225d4e8 + 276) == 1);
       *(_QWORD*)(v3 + 176) = result;
       if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -452,8 +451,7 @@ __int64 UnitMakeCamera_179ba60(__int64 result)
       }
     }
     else {
-      result = game_1797af0(v4, v7,
-                                   *(_BYTE*)(*GameData_2131a88[0] + 276) == 1);
+      result = game_1797af0(v4, v7, *(_BYTE*)(*GameData_2131a88[0] + 276) == 1);
       *(_QWORD*)(v3 + 176) = result;
     }
   }

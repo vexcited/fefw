@@ -284,12 +284,12 @@ __int64 game_anonymous_TimelineCaller_RunImpl(__int64 result, __int64 a2,
   v20 = *(unsigned __int8*)(v6 + 33);
   switch (*(_BYTE*)(v6 + 33)) {
   case 5:
-    result = GameHr_893a70(*(unsigned __int16*)(v6 + 40),
-                                *(_QWORD*)(v6 + 48), a2);
+    result =
+        GameHr_893a70(*(unsigned __int16*)(v6 + 40), *(_QWORD*)(v6 + 48), a2);
     goto LABEL_165;
   case 6:
-    result = GameHr_893970(*(unsigned __int16*)(v6 + 40),
-                                *(_QWORD*)(v6 + 48), a2);
+    result =
+        GameHr_893970(*(unsigned __int16*)(v6 + 40), *(_QWORD*)(v6 + 48), a2);
     goto LABEL_165;
   case 7:
     if (a2 != 0) {
@@ -334,7 +334,8 @@ __int64 game_anonymous_TimelineCaller_RunImpl(__int64 result, __int64 a2,
     v80_.v80[0] = v43;
     v44 = *(_QWORD*)(v6 + 24);
     v80_.v81 = v80_.v80;
-    game_anonymous_892b40(*(_QWORD*)(v44 + 256), *(_QWORD*)(v44 + 264), v80_.v80);
+    game_anonymous_892b40(*(_QWORD*)(v44 + 256), *(_QWORD*)(v44 + 264),
+                          v80_.v80);
     result = (__int64)v80_.v81;
     if (v80_.v81 == v80_.v80) {
       v45 = 32;
@@ -562,8 +563,8 @@ __int64 game_anonymous_TimelineCaller_RunImpl(__int64 result, __int64 a2,
     result = GameHr_893780(a2);
     goto LABEL_165;
   case 0x3C:
-    result = GameHr_893d00(*(unsigned __int16*)(v6 + 40),
-                                *(_QWORD*)(v6 + 48), a2);
+    result =
+        GameHr_893d00(*(unsigned __int16*)(v6 + 40), *(_QWORD*)(v6 + 48), a2);
     goto LABEL_165;
   case 0x3D:
     if (a2 == 0) {
@@ -670,8 +671,7 @@ __int64 game_anonymous_TimelineCaller_RunImpl(__int64 result, __int64 a2,
     result = GameHr_8ab230(5);
     goto LABEL_165;
   case 0x57:
-    result =
-        GameHr_8939f0(*(unsigned __int16*)(v6 + 40), *(_QWORD*)(v6 + 48));
+    result = GameHr_8939f0(*(unsigned __int16*)(v6 + 40), *(_QWORD*)(v6 + 48));
     goto LABEL_165;
   case 0x58:
     if (a2 == 0) {

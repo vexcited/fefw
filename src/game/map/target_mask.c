@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(_QWORD, _QWORD,
+                                                           _QWORD);
 __int64 GameRoutine_60eb40(_QWORD, _QWORD);
 __int64 game_map_7c05a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7d6200(_QWORD, _QWORD);
@@ -470,7 +471,7 @@ LABEL_51:
     LABEL_115:
       v149 = (a1[4] - a1[3]) >> 2;
       v37 = GameConverge_8ef040((float*)a1 + 34, (unsigned int*)&v143, &v143,
-                               &v149);
+                                &v149);
       v55 = v144;
       v54 = v145;
       v57 = a1[4];
@@ -657,7 +658,7 @@ LABEL_51:
 LABEL_166:
   if (a1[3] != a1[4]) {
     GameHr_a16aa0(a1[3], (char*)a1[4],
-                       (2 * __clz((__int64)(a1[4] - a1[3]) >> 2)) ^ 0x7E, 1);
+                  (2 * __clz((__int64)(a1[4] - a1[3]) >> 2)) ^ 0x7E, 1);
   }
   if (a1[20] != 0) {
     v95 = (_QWORD*)a1[19];
@@ -902,7 +903,7 @@ __int64 game_map_TargetMask_GetNextIndex_lambda0_Invoke(__int64 a1, int* a2)
 
   v2 = (char*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL) + 4LL * *a2);
   return game_map_7c05a0(*(_QWORD*)(a1 + 16), (unsigned int)*v2,
-                            (unsigned int)v2[1], *(unsigned __int8*)(a1 + 24));
+                         (unsigned int)v2[1], *(unsigned __int8*)(a1 + 24));
 }
 
 unsigned __int64

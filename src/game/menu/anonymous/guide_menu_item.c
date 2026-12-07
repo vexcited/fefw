@@ -134,11 +134,10 @@ __int64 GuideMenuItem_1716850(__int64 a1, __int64 a2)
           v8 = *(_BYTE**)(result + 48);
           if (v8 != nullptr && *v8 != 0) {
             v9 = result;
-            result =
-                Manager_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v8);
+            result = Manager_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v8);
             if ((result & 1) != 0) {
               return Manager_136a920(ui_Manager_instance_ + 1264, v5, 0, 5,
-                                         *(_QWORD*)(v9 + 48));
+                                     *(_QWORD*)(v9 + 48));
             }
           }
         }

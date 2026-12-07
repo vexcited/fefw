@@ -18,7 +18,7 @@ __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_map_f54910(__int64);
 char** GameHr_f155c0(char** result, char*, char*, unsigned __int64,
-                          long double);
+                     long double);
 extern _UNKNOWN* GameData_212c958;
 extern _UNKNOWN GameData_21a60e8;
 extern __int64 (*game_map_OutlineGridMeshData_vtable[])();
@@ -47,9 +47,8 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapDrawOutlineGrid_Unknown4(_QWORD* a1);
 __int64* GameHr_f9f5c0(__int64**, __int64*);
-__int64*
-GameRoutine_f155c0_alt1(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameHr_f155c0");
+__int64* GameRoutine_f155c0_alt1(__int64* result, char*, char*,
+                                 unsigned __int64) __asm__("GameHr_f155c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_f9f480_alt1(_QWORD*) __asm__("GameRoutine_f9f480");
 void MeshData_f555a0_alt1(float32x4_t*, float32x4_t*, unsigned __int64*,

@@ -77,7 +77,7 @@ __int64* NoticeFile_9ca9c0()
     *v1 = GameData_21f8170;
     v1[1] = v2;
     GameHr_2b0((__int64)GameRoutine_762680, (__int64)&GameData_21f8188,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release(&GameData_21f81a0);
   }
   return &GameData_21f8188;

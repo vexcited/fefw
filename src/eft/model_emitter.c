@@ -98,8 +98,7 @@ __int64 ModelEmitter_14a5a10(__int64 a1, long double a2)
                     24LL);
     (*(void (**)(__int64, __int64))(*(_QWORD*)v6 + 56LL))(v6,
                                                           *(_QWORD*)a1 + 136LL);
-    GameHr_a6df00(
-        *(_QWORD*)(*(_QWORD*)(a1 + 40) + 8LL * *(int*)(a1 + 36)));
+    GameHr_a6df00(*(_QWORD*)(*(_QWORD*)(a1 + 40) + 8LL * *(int*)(a1 + 36)));
     v7 = *(_QWORD**)(*(_QWORD*)(a1 + 40) + 8LL * *(int*)(a1 + 36));
     v8 = v7[1];
     v9 = (_QWORD*)v7[4];

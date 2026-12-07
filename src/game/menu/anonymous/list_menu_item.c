@@ -400,7 +400,8 @@ __int64 ListMenuItem_16738e0(__int64 a1)
     v6 = *(_QWORD*)(a1 + 128);
     if (v6 == 0 || (v7 = std___1___shared_weak_count_lock(v6)) == 0) {
     LABEL_14:
-      game_menu_anonymous_1673c10(a1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 336LL) == a1);
+      game_menu_anonymous_1673c10(a1,
+                                  *(_QWORD*)(*(_QWORD*)(a1 + 8) + 336LL) == a1);
       goto LABEL_15;
     }
     v8 = v7;

@@ -17,7 +17,9 @@ extern __int64 GameData_22127a8;
 __int64 memchr_plt(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
@@ -454,8 +456,8 @@ LABEL_65:
             }
             if (*(_DWORD*)v111 == 1598310736) {
               if (v111 != v109 && v111 - v108 != -1) {
-                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(a1 + 112, v111 - v108, 4, &GameData_1a9f09e,
-                                    0);
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+                    a1 + 112, v111 - v108, 4, &GameData_1a9f09e, 0);
                 v112 = *(unsigned __int8*)(a1 + 112);
                 v113 = (v112 & 1) == 0;
                 v49 = v112 >> 1;

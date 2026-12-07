@@ -529,14 +529,13 @@ game_cutscene_17fd670(PSEUDO_X8 x8_, __int64* a1, unsigned int a2,
     v58 =
         vmuls_lane_f32(LANES128(f_.v98).n128_f32[1],
                        COERCE_AS(float32x2_t, LANES128(f_.v98).n128_u64[0]), 1);
-    v59 = atan2_plt(
-        (float)(v57 + (float)(LANES128(f_.v98).n128_f32[0] *
-                              LANES128(f_.v98).n128_f32[3])) +
-            (float)(v57 + (float)(LANES128(f_.v98).n128_f32[0] *
-                                  LANES128(f_.v98).n128_f32[3])),
-        (LANES128_OF(vmulq_f32(f_.v98, f_.v98)).n128_f32[0] + v58) *
-                -0x1.0000000000000p+1 +
-            0x1.0000000000000p+0);
+    v59 = atan2_plt((float)(v57 + (float)(LANES128(f_.v98).n128_f32[0] *
+                                          LANES128(f_.v98).n128_f32[3])) +
+                        (float)(v57 + (float)(LANES128(f_.v98).n128_f32[0] *
+                                              LANES128(f_.v98).n128_f32[3])),
+                    (LANES128_OF(vmulq_f32(f_.v98, f_.v98)).n128_f32[0] + v58) *
+                            -0x1.0000000000000p+1 +
+                        0x1.0000000000000p+0);
     *(float*)&v59 = *(double*)&v59;
     f_.v93 = LODWORD(v59);
     *((_QWORD*)&v62 + 1) = LANES128(f_.v98).n128_u64[1];

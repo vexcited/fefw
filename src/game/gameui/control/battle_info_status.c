@@ -56,8 +56,7 @@ BattleInfoStatus_19ad260(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
 __int64* BattleInfoStatus_19ad4e0(__int64 a1);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
                                  __int64) __asm__("GameHr_18b26a0");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -290,8 +289,7 @@ __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4)
         v15_.v30 = 8;
         v15_.v16 = -65529;
         v15_.v17 = -65528;
-        percent = (const char*)task_a4dbe0(v11, "MID_Sys_Percent", 0,
-                                                  v15_.v15);
+        percent = (const char*)task_a4dbe0(v11, "MID_Sys_Percent", 0, v15_.v15);
         result = (__int64*)game_156c910(v9, "%d%s", 2, a3, percent);
       }
     }
@@ -398,7 +396,7 @@ __int64 BattleInfoStatus_19ad9c0(__int64 result, __int64* a2)
         result = *a2;
         if (*a2 != 0) {
           result = GameHr_18a82e0(*a2, *(_BYTE*)(v4 + 1092) != 0 ? 13 : 10,
-                                       *(_QWORD*)(v4 + 1080), 0);
+                                  *(_QWORD*)(v4 + 1080), 0);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

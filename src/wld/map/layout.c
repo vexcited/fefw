@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___memory_a97000(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    llvm_libcxx_21_libcxx_include___memory_a97000(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_ad69c0(_QWORD);
 __int64 GameHr_ad7390(_QWORD);
 __int64 GameRoutine_c19a20(_QWORD, _QWORD);
@@ -36,7 +37,9 @@ __int64* GameRoutine_c18dc0(_QWORD*, unsigned __int8*);
 __int64* GameRoutine_c18f60(_QWORD*, _QWORD*);
 __int64* GameRoutine_c19120(__int64* result, unsigned __int64);
 __int64* Registration_64a850(_QWORD*, __int64*);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_c1a430(_QWORD, _QWORD);
 __int64 GameHr_c1bb50(__int64 result);
 __int64 GameHr_c1cbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -117,7 +120,9 @@ extern __int64* GameData_212e918[4];
 void __attribute__((noreturn)) GameRoutine_b31b50(_QWORD);
 __int64 Layout_c1bc40_alt1(__int64 result) __asm__("Layout_c1bc40");
 __int64 Layout_c1d3e0_alt2(__int64 result, _QWORD* a2) __asm__("Layout_c1d3e0");
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_c1fbe0(__int64, __int64);
 __int64 Layout_c1ba40_alt1(__int64, __int64) __asm__("Layout_c1ba40");
 __int64 __cxa_guard_acquire(_QWORD);
@@ -129,8 +134,9 @@ __int64 Layout_c1b8c0(_QWORD* a1);
 __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8 x8_, __int64 result,
                                               unsigned __int64 a2, __int64 a3,
                                               unsigned __int64 a4);
-__attribute__((swiftcall)) void
-GameRoutine_a97000_alt1(PSEUDO_X8, _QWORD*, int) __asm__("llvm_libcxx_21_libcxx_include___memory_a97000");
+__attribute__((swiftcall)) void GameRoutine_a97000_alt1(
+    PSEUDO_X8, _QWORD*,
+    int) __asm__("llvm_libcxx_21_libcxx_include___memory_a97000");
 __int64 ResFile_5e5f00_alt1(__int64) __asm__("ResFile_5e5f00");
 bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 void GameRoutine_c19a20_alt2(__int64,
@@ -142,9 +148,8 @@ void wld_map_Layout_Internal_LoadMapModelFile_lambda0_Invoke(__int64 a1,
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void Layout_c19a20(__int64 a1, unsigned __int64 a2);
 _QWORD* wld_map_c193c0(float*, unsigned __int8*, __int64**);
-__int64*
-GameRoutine_b31990_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameHr_b31990");
+__int64* GameRoutine_b31990_alt1(__int64* result, __int64, __int64,
+                                 unsigned __int64) __asm__("GameHr_b31990");
 __int64* GameRoutine_c18f60_alt1(_QWORD*,
                                  __int64*) __asm__("GameRoutine_c18f60");
 __int64* Registration_64a850_alt1(__int64*,
@@ -154,8 +159,7 @@ __int64 GameRoutine_1fa0_alt1(__int64, int) __asm__("GameHr_1fa0");
 __int64 GameRoutine_1fd0_alt1(__int64, __int64) __asm__("GameHr_1fd0");
 __int64 GameRoutine_5fc1f0_alt1(__int64) __asm__("GameHr_5fc1f0");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
-__int64 GameRoutine_b31800_alt1(__int64 result,
-                                char) __asm__("GameHr_b31800");
+__int64 GameRoutine_b31800_alt1(__int64 result, char) __asm__("GameHr_b31800");
 __int64 GameRoutine_b86ad0_alt1(__int64) __asm__("GameHr_b86ad0");
 __int64 GameRoutine_c1e830_alt1(__int64 result, _QWORD*,
                                 char) __asm__("GameHr_c1e830");
@@ -1298,7 +1302,9 @@ __attribute__((swiftcall)) void Layout_c14760(PSEUDO_X8 x8_, __int64 a1,
   else {
     v9 = v5;
   }
-  result = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v8, v9);
+  result = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a1, v8, v9);
   v11 = *result;
   v12 = result[1];
   *result = 0;
@@ -2009,8 +2015,8 @@ _QWORD* wld_map_Layout_Internal_LoadDirectModelFile_lambda0_Invoke(__int64 a1,
     v22 = 0;
     v23 = fw_memory_g_heap_manager_ptr;
     do {
-      result = X8CALL_X0(
-          _QWORD*, llvm_libcxx_21_libcxx_include___memory_a97000((void*)&v28_.v28, a2, (unsigned int)v22));
+      result = X8CALL_X0(_QWORD*, llvm_libcxx_21_libcxx_include___memory_a97000(
+                                      (void*)&v28_.v28, a2, (unsigned int)v22));
       v24 = (_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL) + v21);
       if (*v24 != 0) {
         v24[1] = *v24;
@@ -2120,7 +2126,7 @@ __int64 Layout_c1b8c0(_QWORD* a1)
   if (*(_QWORD*)(v8 + 512) == v12 || *(_QWORD*)(v12 + 8) == 0) {
   LABEL_14:
     GameHr_c1fbe0(v8, (__int64)"Contents:/Graphics/Settings/Preset/"
-                                    "LightAnim/Default.lightanim");
+                               "LightAnim/Default.lightanim");
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -2390,7 +2396,9 @@ __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8 x8_, __int64 result,
     }
     memmove(v10, v9, a2);
     v10[a2] = 0;
-    v12 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(&v30_.v30, 0, "__", 2);
+    v12 = (__int64*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+            &v30_.v30, 0, "__", 2);
     v14 = v12[1];
     v13 = (char*)v12[2];
     v33_.v33 = *v12;
@@ -2411,7 +2419,9 @@ __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8 x8_, __int64 result,
     else {
       v16 = (unsigned __int64)(unsigned __int8)v33_.v33 >> 1;
     }
-    result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a5, v15, v16);
+    result =
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            a5, v15, v16);
     if ((v33_.v33 & 1) != 0 && v33_.v35 != nullptr) {
       v18 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -2458,7 +2468,9 @@ __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8 x8_, __int64 result,
   }
   memmove(v20, a3, a4);
   v20[a4] = 0;
-  v22 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(&v30_.v30, 0, ".", 1);
+  v22 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+          &v30_.v30, 0, ".", 1);
   v24 = v22[1];
   v23 = (char*)v22[2];
   v33_.v33 = *v22;
@@ -2479,7 +2491,9 @@ __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8 x8_, __int64 result,
   else {
     v26 = (unsigned __int64)(unsigned __int8)v33_.v33 >> 1;
   }
-  result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a5, v25, v26);
+  result =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a5, v25, v26);
   if ((v33_.v33 & 1) != 0 && v33_.v35 != nullptr) {
     v28 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

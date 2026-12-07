@@ -303,24 +303,15 @@ __int64 GameRoutine_11dd880_alt1(__int64) __asm__("GameHr_11dd880");
 __int64 GameRoutine_11dd9c0_alt1(__int64) __asm__("GameHr_11dd9c0");
 __int64 GameRoutine_11ddb00_alt1(__int64) __asm__("GameHr_11ddb00");
 __int64 GameRoutine_11e0030_alt1() __asm__("GameHr_11e0030");
-__int64
-GameRoutine_11e0090_alt1(unsigned __int8*) __asm__("GameHr_11e0090");
-__int64
-GameRoutine_11e01d0_alt1(unsigned __int8*) __asm__("GameHr_11e01d0");
-__int64
-GameRoutine_11e0320_alt1(unsigned __int8*) __asm__("game_11e0320");
-__int64
-GameRoutine_11e05b0_alt1(unsigned __int8*) __asm__("GameHr_11e05b0");
-__int64
-GameRoutine_11e07a0_alt1(unsigned __int8*) __asm__("GameHr_11e07a0");
-__int64
-GameRoutine_11e09f0_alt1(unsigned __int8*) __asm__("GameHr_11e09f0");
-__int64
-GameRoutine_11e0ce0_alt1(unsigned __int8*) __asm__("GameHr_11e0ce0");
-__int64
-GameRoutine_11e0ed0_alt1(unsigned __int8*) __asm__("GameHr_11e0ed0");
-__int64
-GameRoutine_11e1010_alt1(unsigned __int8*) __asm__("GameHr_11e1010");
+__int64 GameRoutine_11e0090_alt1(unsigned __int8*) __asm__("GameHr_11e0090");
+__int64 GameRoutine_11e01d0_alt1(unsigned __int8*) __asm__("GameHr_11e01d0");
+__int64 GameRoutine_11e0320_alt1(unsigned __int8*) __asm__("game_11e0320");
+__int64 GameRoutine_11e05b0_alt1(unsigned __int8*) __asm__("GameHr_11e05b0");
+__int64 GameRoutine_11e07a0_alt1(unsigned __int8*) __asm__("GameHr_11e07a0");
+__int64 GameRoutine_11e09f0_alt1(unsigned __int8*) __asm__("GameHr_11e09f0");
+__int64 GameRoutine_11e0ce0_alt1(unsigned __int8*) __asm__("GameHr_11e0ce0");
+__int64 GameRoutine_11e0ed0_alt1(unsigned __int8*) __asm__("GameHr_11e0ed0");
+__int64 GameRoutine_11e1010_alt1(unsigned __int8*) __asm__("GameHr_11e1010");
 __int64 GameRoutine_11e1910_alt1() __asm__("GameHr_11e1910");
 __int64 game_11de320(const char*);
 __int64 game_11e1260(unsigned __int8*);

@@ -86,7 +86,7 @@ __int64 gfxa_TaskGaussianBlur_Impl_Impl(__int64 a1, __int64 a2)
   }
   v5 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 152, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v19);
+              (__int64)v19);
   *(_QWORD*)(a1 + 272) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 152);
   if (v16_.v18 == &v16_.v16) {
     v6 = 4;

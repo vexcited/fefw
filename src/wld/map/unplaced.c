@@ -17,7 +17,9 @@ __int64* GameRoutine_c22420(_QWORD*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 Components_a870e0(__int64*, char);
 __int64 GameRoutine_14a1390(__int64*, char);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a867a0(__int64 result);
 __int64 GameHr_a8c380(__int64, _QWORD*);
 __int64 wld_c10300(__int64, unsigned __int8*, __int64*, _QWORD*, int);
@@ -91,9 +93,10 @@ __int64* wld_map_c21f20_alt2(__int64* result, _QWORD* a2, char* a3, char* a4,
                              __int64 a5) __asm__("wld_map_c21f20");
 __attribute__((swiftcall)) void wld_map_c24020(PSEUDO_X8 x8_, __int64 a1,
                                                unsigned __int64 a2);
-__int64
-GameRoutine_1a0a680_alt1(__int64, unsigned __int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt");
+__int64 GameRoutine_1a0a680_alt1(
+    __int64, unsigned __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6insertEmPKcm_plt");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

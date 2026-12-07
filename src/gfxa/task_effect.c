@@ -44,10 +44,8 @@ gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
 __int64 Config_bc4f00(__int64, unsigned int, unsigned int);
 __int64 Config_bc52e0(_QWORD*, int, unsigned int, int);
 __int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameHr_5fc230");
-__int64 GameHr_5fe120(__int64, unsigned int, unsigned int, _QWORD*,
-                           __int64);
-__int64 GameHr_5fe1a0(__int64, unsigned int, unsigned int, _QWORD*,
-                           __int64);
+__int64 GameHr_5fe120(__int64, unsigned int, unsigned int, _QWORD*, __int64);
+__int64 GameHr_5fe1a0(__int64, unsigned int, unsigned int, _QWORD*, __int64);
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
                                 __int64) __asm__("game_604060");
 __int64 GameRoutine_615760_alt1(__int64, __int64) __asm__("GameRoutine_615760");
@@ -3266,9 +3264,8 @@ __int64 TaskEffect_b5e3a0(__int64 a1, __int64* a2, _QWORD* a3, _QWORD* a4,
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           }
         }
-        ((void (*)(_QWORD, _QWORD, __int64, __int64,
-                   _QWORD*))nn_vfx_5d3420)(*(_QWORD*)(v128 + 96), 0, v130,
-                                                1, v179_.v179),
+        ((void (*)(_QWORD, _QWORD, __int64, __int64, _QWORD*))nn_vfx_5d3420)(
+            *(_QWORD*)(v128 + 96), 0, v130, 1, v179_.v179),
             v103 = COERCE_AS(__typeof__(v103),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v106 = COERCE_AS(__typeof__(v106),

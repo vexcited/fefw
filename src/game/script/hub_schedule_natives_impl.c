@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 GameData_212dbd0[6];
@@ -331,8 +333,9 @@ LABEL_9:
     v16_.v16[1] = 0;
     v16_.v17 = 0;
     v16_.v16[0] = 0;
-    result =
-        (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v16_.v16, "Insert - ProgressDate", 21);
+    result = (_QWORD*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            v16_.v16, "Insert - ProgressDate", 21);
     if ((v16_.v16[0] & 1) != 0 && v16_.v17 != 0) {
       v15 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

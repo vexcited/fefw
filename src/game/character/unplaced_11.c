@@ -5,7 +5,9 @@
 __attribute__((swiftcall)) void game_character_1076700(PSEUDO_X8, const char*,
                                                        unsigned __int64);
 __int64 strncpy_plt(__int64, const char*, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 strchr_plt(const char*, int);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -199,7 +201,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   f_.v124[v9] = 0;
   LOBYTE(f_.v118[0]) = 26;
   strcpy((char*)f_.v118 + 1, "Animation/AW/");
-  v10 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)f_.v118, f_.v124, v9);
+  v10 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)f_.v118, f_.v124, v9);
   v12 = v10[1];
   v11 = v10[2];
   f_.v120 = *v10;
@@ -334,7 +338,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   else {
     v37 = (unsigned __int64)f_.v123 >> 1;
   }
-  v38 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v112, v36, v37);
+  v38 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v112, v36, v37);
   v40 = v38[1];
   v39 = v38[2];
   f_.v115 = *v38;
@@ -343,7 +349,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   v38[1] = 0;
   v38[2] = 0;
   *v38 = 0;
-  v41 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v115, "_Idle", 5u);
+  v41 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v115, "_Idle", 5u);
   v43 = v41[1];
   v42 = v41[2];
   f_.v118[0] = *v41;
@@ -442,7 +450,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   else {
     v57 = (unsigned __int64)f_.v123 >> 1;
   }
-  v58 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v112, v56, v57);
+  v58 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v112, v56, v57);
   v60 = v58[1];
   v59 = v58[2];
   f_.v115 = *v58;
@@ -451,7 +461,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   v58[1] = 0;
   v58[2] = 0;
   *v58 = 0;
-  v61 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v115, "_Start", 6u);
+  v61 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v115, "_Start", 6u);
   v63 = v61[1];
   v62 = v61[2];
   f_.v118[0] = *v61;
@@ -550,7 +562,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   else {
     v77 = (unsigned __int64)f_.v123 >> 1;
   }
-  v78 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v112, v76, v77);
+  v78 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v112, v76, v77);
   v80 = v78[1];
   v79 = v78[2];
   f_.v115 = *v78;
@@ -559,7 +573,9 @@ __int64 game_character_1073980(__int64 a1, unsigned __int8* a2)
   v78[1] = 0;
   v78[2] = 0;
   *v78 = 0;
-  v81 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v115, "_End", 4u);
+  v81 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v115, "_End", 4u);
   v83 = v81[1];
   v82 = v81[2];
   f_.v118[0] = *v81;
@@ -660,7 +676,9 @@ LABEL_191:
   else {
     v97 = (unsigned __int64)f_.v123 >> 1;
   }
-  v98 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v112, v96, v97);
+  v98 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v112, v96, v97);
   v100 = v98[1];
   v99 = v98[2];
   f_.v115 = *v98;
@@ -669,7 +687,9 @@ LABEL_191:
   v98[1] = 0;
   v98[2] = 0;
   *v98 = 0;
-  v101 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v115, "_Act1", 5u);
+  v101 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v115, "_Act1", 5u);
   v103 = v101[1];
   v102 = v101[2];
   f_.v118[0] = *v101;
@@ -1124,7 +1144,9 @@ LABEL_78:
     *v65 = 40;
     memmove_plt((__int64)v66, (__int64)v61, v59);
     v66[v59] = 0;
-    v67 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v76, ")", 1u);
+    v67 = (__int64*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            (__int64)&f_.v76, ")", 1u);
     v69 = v67[1];
     v68 = v67[2];
     f_.v79 = *v67;
@@ -1145,7 +1167,8 @@ LABEL_78:
     else {
       v71 = (unsigned __int64)(unsigned __int8)f_.v79 >> 1;
     }
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)a3, v70, v71);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        (__int64)a3, v70, v71);
     if ((f_.v79 & 1) != 0 && f_.v81 != nullptr) {
       v72 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

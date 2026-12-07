@@ -37,10 +37,13 @@ __int64 GameHr_17b7d20(_QWORD);
 
 __int64 memchr_plt(__int64, int, unsigned __int64);
 
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(__int64, unsigned __int64, unsigned __int64,
-                            const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+    __int64, unsigned __int64, unsigned __int64, const char*, unsigned __int64);
 
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 
@@ -516,8 +519,9 @@ void memory_1011ca0(unsigned __int64 a1)
             }
             if (*(_DWORD*)v23 == 1818585414 && *(_WORD*)(v23 + 4) == 24420) {
               if ((char*)v23 != v21 && v23 - (_QWORD)v20 != -1) {
-                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)&v177_.v177, v23 - (_QWORD)v20, 6u,
-                                    &GameData_1a9f09e, 0);
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+                    (__int64)&v177_.v177, v23 - (_QWORD)v20, 6u,
+                    &GameData_1a9f09e, 0);
                 v10 = LANES128(v177_.v177).n128_u8[0];
                 v12 = LANES128(v177_.v177).n128_i64[1];
                 v11 = (__int64)v177_.v178;
@@ -1167,7 +1171,9 @@ void memory_1011ca0(unsigned __int64 a1)
             else {
               v38 = (unsigned __int64)(unsigned __int8)v197_.v197 >> 1;
             }
-            v39 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v177_.v177, v37, v38);
+            v39 = (_QWORD*)
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                    (__int64)&v177_.v177, v37, v38);
             v41 = v39[1];
             v40 = v39[2];
             v195_.v195[0] = *v39;
@@ -1331,7 +1337,7 @@ void memory_1011ca0(unsigned __int64 a1)
                       (__int64)v197_.v200);
                 LABEL_154:
                   GameHr_a85120(*(_QWORD*)GameData_212c638,
-                                     (unsigned __int8*)&v177_.v177);
+                                (unsigned __int8*)&v177_.v177);
                   GameHr_a853b0((__int64)&v177_.v177);
                   if ((v194[0] & 1) != 0 && v194[2] != 0) {
                     v62 = 128;

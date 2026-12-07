@@ -256,7 +256,7 @@ void game_combat_GambitMoveTo_Run_lambda0_Invoke(__int64 a1, __int64* a2,
   v30_.v31 = v14;
   atomic_fetch_add_explicit(v13, 1u, memory_order_relaxed);
   GameHr_e37f80((signed __int64*)(v17 + 136), *(char**)(v17 + 136),
-                     (char*)&v30_.v30),
+                (char*)&v30_.v30),
       v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v19 = v30_.v31;
@@ -306,7 +306,7 @@ void game_combat_GambitMoveTo_Run_lambda0_Invoke(__int64 a1, __int64* a2,
   v30_.v31 = v22;
   atomic_fetch_add_explicit(v21, 1u, memory_order_relaxed);
   GameHr_e37f80((signed __int64*)(v25 + 136), *(char**)(v25 + 136),
-                     (char*)&v30_.v30),
+                (char*)&v30_.v30),
       v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v27 = v30_.v31;

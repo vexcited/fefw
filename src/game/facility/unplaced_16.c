@@ -152,7 +152,7 @@ LABEL_19:
   f_.v36[0] = GameData_20e20c8;
   f_.v34[0] = GameData_20e20c8;
   v11 = GameHr_13fa790(v3, &v38, (__int64)&f_.v39, (__int64)f_.v36,
-                            (__int64)f_.v34);
+                       (__int64)f_.v34);
   if (f_.v35 == f_.v34) {
     v12 = 32;
   }

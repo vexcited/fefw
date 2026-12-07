@@ -151,8 +151,8 @@ __int64 DivinationVisitorMenuItem_Unknown73(__int64 a1)
   else {
     v4 = v1 + 848;
   }
-  v5 = GameHr_16ee370(v11_.v11, v4,
-                           "MID_DivinationMenu_DivinationVisiter_Help");
+  v5 =
+      GameHr_16ee370(v11_.v11, v4, "MID_DivinationMenu_DivinationVisiter_Help");
   v6 = GameHr_94bdc0(v5);
   v7 = v6;
   v10[4] = 0;

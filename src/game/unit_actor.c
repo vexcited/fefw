@@ -92,7 +92,7 @@ float CharacterAnimator_107a200(_QWORD);
 float GameHr_966340(_QWORD, _QWORD);
 long double GameRoutine_81ba20(__int64, long double result);
 struct PseudoSret game_108e3e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                      long double);
+                               long double);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_81e590(_QWORD);
@@ -255,8 +255,7 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 strstr_alt1(const char*, const char*) __asm__("strstr");
-float GameRoutine_966340_alt1(const char*,
-                              __int64) __asm__("GameHr_966340");
+float GameRoutine_966340_alt1(const char*, __int64) __asm__("GameHr_966340");
 float Unit_6c7fa0_alt1(__int64, __int64) __asm__("Unit_6c7fa0");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 long double UnitActor_81ba20_alt2(__int64) __asm__("UnitActor_81ba20");

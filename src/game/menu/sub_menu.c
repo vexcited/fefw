@@ -22,8 +22,7 @@ __int64 BasicMenu_16dd280(_QWORD*);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 __int64 GameRoutine_156bee0_alt1(__int64 result, __int64, __int64, __int64,
-                                 char, float,
-                                 float) __asm__("GameHr_156bee0");
+                                 char, float, float) __asm__("GameHr_156bee0");
 __int64 game_IsVibrationEnabled(_BYTE*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -36,8 +35,8 @@ __int64 ui_LayoutAccessor_FindPane_alt2(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_SetPriority(__int64 result, int);
 __n64 BasicMenuItem_16e54e0(__int64);
-const char* GameHr_156bee0(const char* result, __int64, __int64, __int64,
-                                char, float, float);
+const char* GameHr_156bee0(const char* result, __int64, __int64, __int64, char,
+                           float, float);
 const char* Pane_58fac0(__int64, const char*);
 extern _UNKNOWN GameData_1ac6c8b;
 extern __int64 (*GameData_209ef38[])();

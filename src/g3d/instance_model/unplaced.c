@@ -433,10 +433,10 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
       v75 = v74;
       if ((_DWORD)v16 != 0) {
         memset_plt(v74, 0,
-                            112 * ((((112 * v72 - 112) >> 4) *
-                                    (unsigned __int128)0x2492492492492493uLL) >>
-                                   64) +
-                                112);
+                   112 * ((((112 * v72 - 112) >> 4) *
+                           (unsigned __int128)0x2492492492492493uLL) >>
+                          64) +
+                       112);
       }
       v76 = v3[59];
       v3[59] = v75;
@@ -543,7 +543,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
                   v97 = (v86 + v96 - 1) & -v96;
                   v98 = GameHr_5ec100(v94, v108 + 568);
                   GameHr_5ecce0((__int64)v94, v108 + 568, v107 + 12880,
-                                     v97 + v106, v98);
+                                v97 + v106, v98);
                   v84 = *((_DWORD*)v93 + 34);
                   v86 = v97 + v98;
                   ++v87;

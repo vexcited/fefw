@@ -55,8 +55,7 @@ __int64 GameRoutine_121d8a0_alt1(_QWORD*, __int64,
                                  char) __asm__("game_121d8a0");
 __int64 GameRoutine_12aa9b0_alt1(__int64, __int64,
                                  char) __asm__("GameHr_12aa9b0");
-__int64 GameRoutine_12aab80_alt1(__int64,
-                                 __int64) __asm__("GameHr_12aab80");
+__int64 GameRoutine_12aab80_alt1(__int64, __int64) __asm__("GameHr_12aab80");
 __int64 IDeploy_748f80_alt1(__int64, __int64, unsigned int, unsigned int, int,
                             unsigned int*) __asm__("IDeploy_748f80");
 __int64 IRoute_750a00_alt1(__int64, int, int) __asm__("IRoute_750a00");

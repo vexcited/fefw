@@ -116,14 +116,11 @@ __int64* game_821090(int);
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16e8d70(__int64*);
-__int64
-GameRoutine_10140c0_alt1(__int64*, __int64, int, _QWORD*,
-                         unsigned __int8*) __asm__("game_10140c0");
-__int64 GameRoutine_15b75f0_alt1(__int64,
-                                 __int64) __asm__("ui_game_15b75f0");
+__int64 GameRoutine_10140c0_alt1(__int64*, __int64, int, _QWORD*,
+                                 unsigned __int8*) __asm__("game_10140c0");
+__int64 GameRoutine_15b75f0_alt1(__int64, __int64) __asm__("ui_game_15b75f0");
 __int64 GameRoutine_8ca200_alt1(_QWORD*) __asm__("GameHr_8ca200");
-__int64 GameRoutine_9d5920_alt1(__int64,
-                                __int64**) __asm__("GameHr_9d5920");
+__int64 GameRoutine_9d5920_alt1(__int64, __int64**) __asm__("GameHr_9d5920");
 bool GameRoutine_9e60d0_alt1(unsigned int*) __asm__("GameHr_9e60d0");
 __int64 GameVariable_828700_alt1(__int64, unsigned __int64*,
                                  int) __asm__("GameVariable_828700");

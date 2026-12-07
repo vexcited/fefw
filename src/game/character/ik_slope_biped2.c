@@ -7,8 +7,8 @@ __int64 strlen(_QWORD);
 __int64 strncmp(_QWORD, _QWORD, _QWORD);
 extern __int64 (*eft_ClampCurve_ptr)();
 bool IKSlopeBiped2_112c3b0(_BOOL8 result, double a2);
-__attribute__((swiftcall)) void
-game_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
+__attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
+                                             float32x4_t*, int8x16_t result);
 __int64 GameRoutine_d2b5f0_alt1(_QWORD) __asm__("GameHr_d2b5f0");
 __int64 IKSlopeBiped2_112c3b0_alt1(_QWORD) __asm__("IKSlopeBiped2_112c3b0");
 extern __int64 GameData_21d8778;

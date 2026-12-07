@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 __int64 _ZNK2nn5audio6server11AddressInfo12GetReferenceEb_plt();
 __int64 _ZNK2nn5audio6server11AddressInfo18InvalidateDspCacheEv_plt();
-__int64 _ZN2nn5audio6server10PoolMapper15TryAttachBufferEPNS0_6common17BehaviorParameter9ErrorInfoEPNS1_11AddressInfoENS0_7CpuAddrEm_plt();
+__int64
+_ZN2nn5audio6server10PoolMapper15TryAttachBufferEPNS0_6common17BehaviorParameter9ErrorInfoEPNS1_11AddressInfoENS0_7CpuAddrEm_plt();
 
 __int64 nn_audio_server_AddressInfo_GetReference_plt(_QWORD, _QWORD);
 __int64 nn_audio_server_PoolMapper_TryAttachBuffer_plt(_QWORD, _QWORD, _QWORD,
@@ -149,8 +150,9 @@ __int64 info_updater_2457e0(__int64 result, __int64 a2, __int64 a3, __int64 a4)
           *(_BYTE*)(result + 180) = 0;
           v17 = result;
           *(_BYTE*)(result + 46) = 1;
-          result = _ZN2nn5audio6server10PoolMapper15TryAttachBufferEPNS0_6common17BehaviorParameter9ErrorInfoEPNS1_11AddressInfoENS0_7CpuAddrEm_plt(a4, a2, result + 64, *(_QWORD*)(a3 + 8),
-                                      *(_QWORD*)(a3 + 16));
+          result =
+              _ZN2nn5audio6server10PoolMapper15TryAttachBufferEPNS0_6common17BehaviorParameter9ErrorInfoEPNS1_11AddressInfoENS0_7CpuAddrEm_plt(
+                  a4, a2, result + 64, *(_QWORD*)(a3 + 8), *(_QWORD*)(a3 + 16));
           *(_BYTE*)(v17 + 45) = (result & 1) == 0;
           return result;
         }

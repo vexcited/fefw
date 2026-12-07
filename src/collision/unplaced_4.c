@@ -66,7 +66,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
       __cxa_guard_acquire((__int64)&GameData_21fde98) != 0) {
     GameHr_a5aca0((__int64)GameData_21fdd90);
     GameHr_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)&GameData_21fde98);
   }
   nn_os_LockMutex((__int64)GameData_21fdd90);
@@ -88,7 +88,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
         (_UNKNOWN*)1065353216;
     game_14a0820(v16);
     GameHr_2b0((__int64)GameData_212c848[0], (__int64)v16,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)GameData_212c840);
   }
   v17 = *v16;
@@ -110,7 +110,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
         (_UNKNOWN*)1065353216;
     game_14a0820(v16);
     GameHr_2b0((__int64)GameData_212c848[0], (__int64)v16,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)GameData_212c840);
   }
   v32[0] = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v16);
@@ -158,7 +158,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
       __cxa_guard_acquire((__int64)&GameData_21fde98) != 0) {
     GameHr_a5aca0((__int64)GameData_21fdd90);
     GameHr_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)&GameData_21fde98);
   }
   Shape_f64270((__int64*)(GameData_21fddd0 - 24), a4);

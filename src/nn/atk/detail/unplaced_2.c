@@ -2,8 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result,
-                                                   __int64);
+__attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result, __int64);
 __int64 BaseNx_2a7620(__int64 result);
 __int64 BaseNx_2a76e0(__int64 result);
 __int64 BaseNx_2a8220(__int64 result, float);

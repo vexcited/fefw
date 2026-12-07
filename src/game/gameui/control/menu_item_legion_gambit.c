@@ -9,8 +9,8 @@ __int64 MenuItemSkill_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 MenuItemLegionGambit_1897250(__int64 a1);
-__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                    _QWORD, _QWORD);
 extern _UNKNOWN GameData_1b47d74;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212c998[148];

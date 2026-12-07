@@ -13,8 +13,8 @@ __int64 UnitInfoMenuItem_16061b0(__int64 a1, __int64 a2);
 __int64 UnitInfoMenuItem_1606c80(__int64 result, __int64 a2, __int16 a3);
 __int64 game_gameui_control_18a73c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18a7690(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                    _QWORD, _QWORD);
 __int64 GameRoutine_18a80b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18ab7b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
@@ -28,9 +28,8 @@ UnitInfoMenuItem_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2);
 __int64 GameHr_18a7690(__int64, _WORD*, __int64, char);
 __int64 GameHr_18a80b0(__int64, _DWORD*);
 __int64 GameHr_18ab7b0(__int64, _DWORD*, __int64, __int64, char);
-__int64
-GameRoutine_18a73c0_alt1(__int64,
-                         unsigned __int16*) __asm__("game_gameui_control_18a73c0");
+__int64 GameRoutine_18a73c0_alt1(__int64, unsigned __int16*) __asm__(
+    "game_gameui_control_18a73c0");
 __int64 GameRoutine_18a7ae0_alt1(__int64, unsigned int*, __int64, char, int,
                                  const char*,
                                  char) __asm__("game_gameui_control_18a7ae0");

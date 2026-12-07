@@ -261,8 +261,7 @@ game_ae0900_alt1(PSEUDO_X8, __int64) __asm__("game_ae0900");
 __int64* game_821090_alt1(int) __asm__("game_821090");
 __int64 BanquetManager_96a680_alt1(__int64, __int64,
                                    __int64*) __asm__("BanquetManager_96a680");
-__int64 GameRoutine_14cd330_alt1(__int64,
-                                 __int64) __asm__("GameHr_14cd330");
+__int64 GameRoutine_14cd330_alt1(__int64, __int64) __asm__("GameHr_14cd330");
 __int64 GameRoutine_89aac0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_89aac0");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 SpotMgr_13388c0_alt1(__int64*, __int64, __int64*, __int64*,
@@ -2472,8 +2471,8 @@ LABEL_31:
   v25 = game_gmap_SpotMgr_CountSpotAttachment(0);
   v26 = game_gmap_SpotAttachmentAnimal_GetData();
   if (*(_WORD*)(v26 + 88) != 0 &&
-      (v27 = v26, v28 = GameHr_715440(),
-       v29 = *(unsigned __int16*)(v27 + 72), *(_WORD*)(v27 + 72) != 0) &&
+      (v27 = v26, v28 = GameHr_715440(), v29 = *(unsigned __int16*)(v27 + 72),
+       *(_WORD*)(v27 + 72) != 0) &&
       (v30 = *(unsigned __int8**)(v27 + 80), v28 >= *v30)) {
     v60 = v29 - 1;
     v61 = 1;
@@ -3599,8 +3598,7 @@ LABEL_11:
     v1 |= 0x4020u;
     goto LABEL_37;
   }
-  if ((GameHr_15190c0(v14) & 1) == 0 &&
-      (GameHr_1518fe0(v14) & 1) == 0) {
+  if ((GameHr_15190c0(v14) & 1) == 0 && (GameHr_1518fe0(v14) & 1) == 0) {
     v17 = GameHr_15191b0(v14);
   LABEL_35:
     if ((v17 & 1) == 0) {

@@ -25,8 +25,7 @@ __int64 DungeonMenuItem_Info_Troop_ACall(__int64 a1)
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       544, 16, 0);
   game_menu_178e950(v4, a1 + 144);
-  ProcInst_657850(v4, GameData_21319e0, "CmdBtlInfoUnitTroopSequence", 1,
-                     v3);
+  ProcInst_657850(v4, GameData_21319e0, "CmdBtlInfoUnitTroopSequence", 1, v3);
   return 9;
 }
 

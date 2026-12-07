@@ -6,7 +6,9 @@ _QWORD* GameRoutine_a934d0(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8, __int64 result,
                                               unsigned __int64, __int64,
                                               unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_2020(unsigned __int16*, _WORD*);
 __int64 GameRoutine_21c0(unsigned int*, unsigned int*);
 __int64 GameHr_634d80(__int64, __int64);
@@ -671,7 +673,9 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   else {
     v13 = (unsigned __int64)(unsigned __int8)v31_.v31 >> 1;
   }
-  v14 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v34_.v34, v12, v13);
+  v14 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          v34_.v34, v12, v13);
   v16 = v14[1];
   v15 = v14[2];
   v36_.v36[0] = *v14;
@@ -692,7 +696,9 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   else {
     v18 = (unsigned __int64)(unsigned __int8)v40_.v40 >> 1;
   }
-  v19 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v36_.v36, v17, v18);
+  v19 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          v36_.v36, v17, v18);
   v21 = v19[1];
   v20 = v19[2];
   v38_.v38[0] = *v19;
@@ -701,7 +707,9 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   v19[1] = 0;
   v19[2] = 0;
   *v19 = 0;
-  result = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v38_.v38, ".wind", 5);
+  result = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          v38_.v38, ".wind", 5);
   v23 = *result;
   v24 = result[1];
   *result = 0;

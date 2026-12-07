@@ -264,8 +264,8 @@ LABEL_16:
   if (v23 != 0 && v24 != nullptr) {
     LayoutAccessor_155e830((__int64)v24, 1);
     Util_157f4e0(v24, *(_QWORD*)(a1 + 1064),
-                        *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                                   8LL * (v11 & 0xFFF)));
+                 *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                            8LL * (v11 & 0xFFF)));
   }
   else if (v23 == 0) {
   LABEL_44:

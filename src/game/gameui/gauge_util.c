@@ -90,12 +90,10 @@ __int64 GameRoutine_174dd80_alt1(__int64 result, __int64*, int,
                                  int) __asm__("GameRoutine_174dd80");
 __int64 GameRoutine_174dd80_alt2(__int64 result, __int64, int,
                                  int) __asm__("GameRoutine_174dd80");
-__int64
-GameRoutine_1841190_alt1(__int64,
-                         unsigned __int8) __asm__("GameHr_1841190");
-__int64
-GameRoutine_1841470_alt1(__int64,
-                         unsigned __int8) __asm__("GameHr_1841470");
+__int64 GameRoutine_1841190_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1841190");
+__int64 GameRoutine_1841470_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1841470");
 __int64 GameRoutine_1841fc0_alt1(__int64, int) __asm__("game_1841fc0");
 __int64 ProcPopup_1736c50_alt1(__int64 result, __int64*, __int64,
                                int*) __asm__("ProcPopup_1736c50");
@@ -153,8 +151,7 @@ __int64* Util_1580bf0_alt1(__int64* result, __int64, unsigned int, char, char,
                            char, char, char) __asm__("Util_1580bf0");
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_174dd80(__int64 result, __int64, int, int);
-__int64 GameRoutine_90c6c0_alt1(__int64 result,
-                                int) __asm__("GameHr_90c6c0");
+__int64 GameRoutine_90c6c0_alt1(__int64 result, int) __asm__("GameHr_90c6c0");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64 StatusNum_1890220_alt1(__int64, unsigned int, unsigned int,

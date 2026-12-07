@@ -184,8 +184,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
       }
       v28 = a1;
       v29 = 0x1.0000000000000p+0f -
-            powf_plt(0x1.0000000000000p+0f - v27,
-                                v16 * 0x1.df851e0000000p+4f),
+            powf_plt(0x1.0000000000000p+0f - v27, v16 * 0x1.df851e0000000p+4f),
       v36 = COERCE_AS(__typeof__(v36),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       if (v29 > 0x0.0p+0f) {
@@ -249,7 +248,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
                 v53 = v38;
                 v41 = 0x1.0000000000000p+0f -
                       powf_plt(0x1.0000000000000p+0f - v39,
-                                          v40 * 0x1.df851e0000000p+4f),
+                               v40 * 0x1.df851e0000000p+4f),
                 v36 =
                     COERCE_AS(__typeof__(v36),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -338,8 +337,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
     if (v3 < 0x1.0000000000000p+0f) {
       v7 = a1;
       v6 = 0x1.0000000000000p+0f -
-           powf_plt(0x1.0000000000000p+0f - v3,
-                               v1 * 0x1.df851e0000000p+4f),
+           powf_plt(0x1.0000000000000p+0f - v3, v1 * 0x1.df851e0000000p+4f),
       v36 = COERCE_AS(__typeof__(v36),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       v2 = LANES128(v7[4]).n128_f32[0];

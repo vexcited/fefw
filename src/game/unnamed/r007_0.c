@@ -209,16 +209,14 @@ __int64 AIThink_12a0160(__int64 result, _QWORD*, unsigned __int64, __int64*,
 __int64 CharacterAppearance_10735d0(__int64);
 __int64 GameHr_10784f0(__int64, int, __int64);
 __int64 GameRoutine_1195900_alt1(__int64, __int64, __int64, unsigned __int64,
-                                 __int64*,
-                                 __int64) __asm__("game_1195900");
+                                 __int64*, __int64) __asm__("game_1195900");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
                                  __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 GameRoutine_747a00_alt1(__int64, __int64, __int64, __int64,
                                 char) __asm__("GameHr_747a00");
 __int64 GameRoutine_747df0_alt1(__int64, int, int,
                                 unsigned __int8) __asm__("GameHr_747df0");
-__int64 GameRoutine_eaec10_alt1(__int64*,
-                                __int64) __asm__("GameHr_eaec10");
+__int64 GameRoutine_eaec10_alt1(__int64*, __int64) __asm__("GameHr_eaec10");
 __int64 Unit_6c8a80(__int64 result, int, int, __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_11f5940(__int64 result, int, int, unsigned __int8, bool*);
@@ -254,9 +252,8 @@ void GameHr_11c37e0(__int64 a1, const char* a2, const char* a3,
 void GameHr_11c6900(__int64 a1, __int64* a2);
 __int64 GameHr_1292980(__int64* a1, __int64 a2);
 __int64 GameHr_137f950(__int64, __int64, int, int);
-__int64
-GameRoutine_90dc20_alt1(__int64,
-                        unsigned __int64*) __asm__("GameHr_90dc20");
+__int64 GameRoutine_90dc20_alt1(__int64,
+                                unsigned __int64*) __asm__("GameHr_90dc20");
 __int64 GameHr_1373cd0(__int64 a1, __int64 a2);
 
 void GameHr_1195200(__int64 a1)
@@ -2869,7 +2866,8 @@ __int64 GameHr_1311810(__int64 result)
     v2 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "ClearedDungeonCount", v2);
+    result =
+        _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "ClearedDungeonCount", v2);
   }
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2240f98,
                             memory_order_acquire) &
@@ -2890,7 +2888,8 @@ __int64 GameHr_1311810(__int64 result)
     v3 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "CmdBattleVictoryCount", v3);
+    result =
+        _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "CmdBattleVictoryCount", v3);
   }
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2240fb0,
                             memory_order_acquire) &
@@ -2911,7 +2910,8 @@ __int64 GameHr_1311810(__int64 result)
     v4 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "CmdBattlePlusSkipCount", v4);
+    result =
+        _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "CmdBattlePlusSkipCount", v4);
   }
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2240fc8,
                             memory_order_acquire) &
@@ -2932,7 +2932,8 @@ __int64 GameHr_1311810(__int64 result)
     v5 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "CmdBattleBattleSkipCount", v5);
+    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(
+        v1, "CmdBattleBattleSkipCount", v5);
   }
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2240fe0,
                             memory_order_acquire) &
@@ -3145,7 +3146,8 @@ __int64 GameHr_1311ce0(__int64 result)
     v12 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "ExploreRareGetCount", v12);
+    result =
+        _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "ExploreRareGetCount", v12);
   }
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22410a0,
                             memory_order_acquire) &
@@ -3208,7 +3210,8 @@ __int64 GameHr_1311ce0(__int64 result)
     v15 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    result = _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "GmapVisitHubCount", v15);
+    result =
+        _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "GmapVisitHubCount", v15);
   }
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22410e8,
                             memory_order_acquire) &
@@ -3250,7 +3253,8 @@ __int64 GameHr_1311ce0(__int64 result)
     v17 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    return _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "KillBonusMummyCount", v17);
+    return _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "KillBonusMummyCount",
+                                                 v17);
   }
   return result;
 }
@@ -3368,7 +3372,8 @@ __int64 GameHr_1312b50(__int64 result)
     v6 = 0;
   }
   if (*(_BYTE*)(v1 + 88) == 1) {
-    return _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "ShowUnitTroopMenuCount", v6);
+    return _ZN2nn5prepo10PlayReport3AddEPKcl_plt(v1, "ShowUnitTroopMenuCount",
+                                                 v6);
   }
   return result;
 }
@@ -3674,7 +3679,7 @@ __int64 GameHr_1329ff0(__int64 a1)
   }
   if (GameData_21caab0 != 0) {
     v3 = GameSubquestData_125b8e0(GameData_21c9718, v2,
-                             *(unsigned __int8*)(GameData_21caab0 + 15));
+                                  *(unsigned __int8*)(GameData_21caab0 + 15));
     if (v3 == 0) {
       return 0;
     }
@@ -3762,8 +3767,7 @@ __int64 GameHr_135bfa0()
   *v0 = "OFF";
   v0[1] = "ON";
   GameData_2241440 = (__int64)v0;
-  return GameHr_2b0(GameRoutine_762680, &GameData_2241440,
-                         &GameData_1f50948);
+  return GameHr_2b0(GameRoutine_762680, &GameData_2241440, &GameData_1f50948);
 }
 
 __int64 GameHr_1373cd0(__int64 a1, __int64 a2)

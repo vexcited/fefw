@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
-                            char);
+__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int,
+                                    __int64, char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 bool IconSkill_18b49e0(_QWORD* a1);

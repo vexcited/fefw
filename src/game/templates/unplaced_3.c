@@ -57,8 +57,8 @@ extern __int64 GameData_2258dc0;
 extern __int64 GameData_2258dc8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_1b5d74c[36];
-float game_templates_a56600(float32x2_t*, float*, float32x4_t*, float32x4_t, float,
-                         float);
+float game_templates_a56600(float32x2_t*, float*, float32x4_t*, float32x4_t,
+                            float, float);
 float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
@@ -630,14 +630,14 @@ void game_templates_a55a00(__int64 a1, __int64* a2, unsigned __int8 a3, char a4,
       if (v80 == 1) {
         v162 = v81;
         game_templates_a56600((float32x2_t*)&v174, (float*)&v176, v177, v79,
-                           LANES128(v12[8]).n128_f32[1],
-                           LANES128(v12[8]).n128_f32[2]);
+                              LANES128(v12[8]).n128_f32[1],
+                              LANES128(v12[8]).n128_f32[2]);
         v81 = v162;
       }
       if (LANES128(v12[8]).n128_u8[12] == 1) {
         game_templates_a56600((float32x2_t*)&v175, (float*)&v176, v177, v81,
-                           LANES128(v12[9]).n128_f32[0],
-                           LANES128(v12[9]).n128_f32[1]);
+                              LANES128(v12[9]).n128_f32[0],
+                              LANES128(v12[9]).n128_f32[1]);
       }
       v73 = v177[0];
     }
@@ -2637,7 +2637,7 @@ void game_templates_156e100(__int64* a1)
       do {
         v20 = (_DWORD*)(v4 + v5);
         v8 = game_templates_15704e0((__int64)v16_.v16, (int*)(v4 + v5),
-                                 (__int64)v7, &v20);
+                                    (__int64)v7, &v20);
         v4 = GameData_2258dc0;
         v9 = GameData_2258dc8;
         *(_QWORD*)(v8 + 24) = v6++;

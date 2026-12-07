@@ -2,8 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_286270(__int64, unsigned int, __int64, unsigned int,
-                           __int64);
+__int64 GameHr_286270(__int64, unsigned int, __int64, unsigned int, __int64);
 __int64 GameHr_288010(_QWORD*, unsigned int);
 __int64 GameHr_2a5520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PlayerHeapDataManager_2915a0(_QWORD, _QWORD);

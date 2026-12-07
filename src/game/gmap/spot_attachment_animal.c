@@ -14,7 +14,9 @@ __int64 game_gmap_14d3f10();
 __int64 GameRoutine_14d3f50();
 __int64 GameRoutine_14d3ff0();
 __int64 GameRoutine_14d40f0();
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_65f240(_QWORD, _QWORD);
 __int64 TroopMgr_13485a0(_QWORD*);
@@ -253,9 +255,10 @@ extern __int64 (*GameData_202c698[])();
 __int64 SpotAttachmentAnimal_14d28c0();
 __int64 GameRoutine_14b4cf0_alt1(__int64, int,
                                  __int64) __asm__("GameHr_14b4cf0");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 TroopMgr_134e390(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -1026,17 +1029,17 @@ __int64 SpotAttachmentAnimal_Unknown36(__int64 a1, __int64 a2)
   *(_DWORD*)(a2 + 20) = v6 + 1;
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v6) = 9;
   GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 22) << 24) +
-                             ((__int64)*(__int16*)(a1 + 20) << 32) +
-                             ((__int64)*(__int16*)(a1 + 24) << 18) +
-                             ((__int64)*(__int16*)(a1 + 26) << 12) +
-                             ((__int64)*(__int16*)(a1 + 28) << 6) +
-                             *(__int16*)(a1 + 30));
+                        ((__int64)*(__int16*)(a1 + 20) << 32) +
+                        ((__int64)*(__int16*)(a1 + 24) << 18) +
+                        ((__int64)*(__int16*)(a1 + 26) << 12) +
+                        ((__int64)*(__int16*)(a1 + 28) << 6) +
+                        *(__int16*)(a1 + 30));
   result = GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 10) << 24) +
-                                      ((__int64)*(__int16*)(a1 + 8) << 32) +
-                                      ((__int64)*(__int16*)(a1 + 12) << 18) +
-                                      ((__int64)*(__int16*)(a1 + 14) << 12) +
-                                      ((__int64)*(__int16*)(a1 + 16) << 6) +
-                                      *(__int16*)(a1 + 18));
+                                 ((__int64)*(__int16*)(a1 + 8) << 32) +
+                                 ((__int64)*(__int16*)(a1 + 12) << 18) +
+                                 ((__int64)*(__int16*)(a1 + 14) << 12) +
+                                 ((__int64)*(__int16*)(a1 + 16) << 6) +
+                                 *(__int16*)(a1 + 18));
   v8 = *(int*)(a2 + 20);
   v9 = *(_BYTE*)(a1 + 41);
   *(_DWORD*)(a2 + 20) = v8 + 1;

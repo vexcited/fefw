@@ -6,8 +6,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_1745960(__int64*, __int64);
-__int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8,
-                            char);
+__int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_9a58b0(_QWORD*);
 __int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,

@@ -120,8 +120,7 @@ MenuItemAnimalRage_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
               }
             LABEL_14:
               if ((*v15 & 0xFFF) != 0) {
-                result = GameHr_18ab7b0(v5, ((unsigned int*)(v15)), v10,
-                                             0, 0);
+                result = GameHr_18ab7b0(v5, ((unsigned int*)(v15)), v10, 0, 0);
                 a3 = v8;
               }
             }

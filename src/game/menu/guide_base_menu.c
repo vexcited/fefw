@@ -129,8 +129,8 @@ __int64 GuideBaseMenu_17129d0(__int64 a1, char a2)
         if (v7 < (*(_QWORD*)(v5 + 1096) - v6) >> 2) {
           v7 = *(int*)(v6 + 4 * v7);
         }
-        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(v5,
-                            *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
+        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(
+            v5, *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
         return 2;
       }
       else {
@@ -165,8 +165,8 @@ __int64 GuideBaseMenu_1712a70(__int64 a1, char a2)
         if (v7 < (*(_QWORD*)(v5 + 1096) - v6) >> 2) {
           v7 = *(int*)(v6 + 4 * v7);
         }
-        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(v5,
-                            *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
+        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(
+            v5, *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
         return 2;
       }
       else {

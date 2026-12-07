@@ -15,7 +15,8 @@ __int64 ProcUpdate_Unknown2(__int64 a1)
   bool v5;
   int v6;
 
-  result = llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
+  result = llvm_libcxx_21_libcxx_include___functional_7d5160(
+      *(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
   if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
       (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
     *(_DWORD*)(GameData_22400f8 + 12) |= 0x402u;

@@ -87,9 +87,8 @@ __int64 gfxa_TaskSkyCloud_Updater_Updater(__int64* a1, __int64 a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v12_.v14)[6])(v12_.v14, v15);
   }
   v9 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 3),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v15);
+  game_604060((__int64)(a1 + 3), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v15);
   a1[18] = game_615760(*(_QWORD*)(*v9 + 552), (__int64)(a1 + 3));
   if (v12_.v14 == &v12_.v12) {
     v10 = 4;

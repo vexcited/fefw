@@ -147,8 +147,9 @@ __int64 math_625020()
                                   v14_.v15);
   }
   GameHr_2b0(GameData_212c308, (__int64)&GameData_21a5688,
-                  (__int64)&GameData_1f50948);
-  LODWORD(result) = _ZNSt3__113random_deviceclEv_plt((__int64)&GameData_21a5688);
+             (__int64)&GameData_1f50948);
+  LODWORD(result) =
+      _ZNSt3__113random_deviceclEv_plt((__int64)&GameData_21a5688);
   v2 = -623;
   v3 = 1;
   GameData_21a5690 = result;

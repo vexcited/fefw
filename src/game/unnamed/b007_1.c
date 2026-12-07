@@ -328,8 +328,7 @@ __int64 GameRoutine_6c2b50(_QWORD);
 __int64 GameHr_6c3980(_QWORD, _QWORD);
 __int64 GameRoutine_6d5d00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Unit_6d86a0(__int64, __int64, int);
-__int64 GameRoutine_6d86a0_alt1(__int64, __int64,
-                                int) __asm__("Unit_6d86a0");
+__int64 GameRoutine_6d86a0_alt1(__int64, __int64, int) __asm__("Unit_6d86a0");
 __int64 Unit_6db740(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6dd190(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6dd7a0(_QWORD, _QWORD);
@@ -4562,23 +4561,23 @@ __int64 GameHr_8cf660(__int64 result)
 __int64 GameHr_8e0460()
 {
   GameHr_2b0(GameRoutine_8c73f0, (__int64)&GameData_21f2288,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameHr_2b0(GameRoutine_67eb40, (__int64)&GameData_21f22a0,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_21f22b8 = 0;
   GameData_21f22c0 = 0;
   GameData_21f22c8 = 0;
   GameData_21f22d0 = 0;
   GameData_21f22d8 = 1065353216;
   GameHr_2b0(GameRoutine_8c7440, (__int64)&GameData_21f22b8,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_21f2300 = 1065353216;
   GameData_21f22e0 = 0;
   GameData_21f22e8 = 0;
   GameData_21f22f0 = 0;
   GameData_21f22f8 = 0;
   return GameHr_2b0(GameRoutine_8c7580, (__int64)&GameData_21f22e0,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 int* GameHr_8e33a0(int* result, int* a2, __int64 a3, unsigned __int64 a4,
@@ -7658,7 +7657,8 @@ LABEL_25:
     v17 = GameRoutine_8eeb00(result);
     v18 = ((v5[1] - *v5) >> 3) - 1;
     v21 = &v19;
-    result = game_map_anonymous_818500(v5 + 3, &v19, GameData_212c028, &v21, &v20);
+    result =
+        game_map_anonymous_818500(v5 + 3, &v19, GameData_212c028, &v21, &v20);
     *(_DWORD*)(result + 20) = v18;
     *(_DWORD*)v17 = *a2;
     *(_BYTE*)(v17 + 4) = *((_BYTE*)a2 + 4);
@@ -8688,9 +8688,9 @@ __int64 GameHr_9061f0()
   GameData_21f2520 = 0;
   GameData_21f2538 = 1065353216;
   GameHr_2b0(GameRoutine_900fa0, (__int64)&GameData_21f2518,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   return GameHr_2b0(GameRoutine_67eb40, (__int64)&GameData_21f2540,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 void GameHr_907760()

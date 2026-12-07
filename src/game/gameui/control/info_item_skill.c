@@ -9,8 +9,8 @@ extern __int64* GameData_2132080[6];
 __int64 InfoItemSkill_DeletingDestructor_alt1(__int64 a1) __asm__(
     "InfoItemSkill_DeletingDestructor");
 __int64 Element_1888840(__int64);
-__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
-                            char);
+__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int,
+                                    __int64, char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 bool InfoItemSkill_18b3800(_QWORD* a1);

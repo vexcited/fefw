@@ -227,8 +227,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
     v122 = v3;
     v123 = v2;
     v14 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v13 + 24) + 72LL) +
-                     104LL *
-                         (int)GameHr_d2b5f0(*(_QWORD*)(v13 + 32) + 72LL) +
+                     104LL * (int)GameHr_d2b5f0(*(_QWORD*)(v13 + 32) + 72LL) +
                      16);
     v16 = *(_QWORD**)(v14 + 80);
     v15 = *(_QWORD**)(v14 + 88);
@@ -298,8 +297,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
   LABEL_33:
     v28 = *(_QWORD*)(v10 + 96);
     v29 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v28 + 24) + 72LL) +
-                     104LL *
-                         (int)GameHr_d2b5f0(*(_QWORD*)(v28 + 32) + 72LL) +
+                     104LL * (int)GameHr_d2b5f0(*(_QWORD*)(v28 + 32) + 72LL) +
                      16);
     v30 = *(_QWORD**)(v29 + 80);
     v31 = *(_QWORD**)(v29 + 88);

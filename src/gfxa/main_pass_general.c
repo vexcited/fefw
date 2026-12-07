@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_b509c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_b97a20(_QWORD, _QWORD);
 __int64 ResourceBuilder_b53170(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -2125,7 +2127,9 @@ __int64 gfxa_MainPassGeneral_SetupPrePass_lambda0_Invoke(__int64 a1, __int64 a2,
       v64_.v65 = v38;
       v64_.v66 = v38;
       std___1_to_string_1a0a790((void*)v59_.v59, v37);
-      v39 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(v59_.v59, 0, "PointShadowMap", 14);
+      v39 = (__int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+              v59_.v59, 0, "PointShadowMap", 14);
       v41 = v39[1];
       v40 = v39[2];
       v61_.v61 = *v39;
@@ -2181,7 +2185,9 @@ __int64 gfxa_MainPassGeneral_SetupPrePass_lambda0_Invoke(__int64 a1, __int64 a2,
       v64_.v65 = v50;
       v64_.v66 = v50;
       std___1_to_string_1a0a790((void*)v59_.v59, v51);
-      v52 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(v59_.v59, 0, "SpotShadowMap", 13);
+      v52 = (__int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+              v59_.v59, 0, "SpotShadowMap", 13);
       v54 = v52[1];
       v53 = v52[2];
       v61_.v61 = *v52;

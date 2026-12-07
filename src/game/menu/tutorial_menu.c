@@ -3,7 +3,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 TutorialInfoImpl_17e5830(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TutorialInfoImpl_17e68f0(_QWORD, _QWORD);
 __int64 GameHr_579160(_QWORD, _QWORD);

@@ -171,8 +171,7 @@ __int64 gfxa_TaskContactShadow_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
     std___1___shared_weak_count___release_weak_alt1(v16);
   }
-  GameHr_ad5000((_QWORD*)a1[5], (__int64)"grass_caster_disabled", 0x15u,
-                     1);
+  GameHr_ad5000((_QWORD*)a1[5], (__int64)"grass_caster_disabled", 0x15u, 1);
   GameHr_ad5280((_QWORD*)a1[5]);
   gfx_shader_Archive_CreateShader((void*)(&v25_.v25),
                                   *(__int64**)(*a1 + 13408LL),
@@ -210,9 +209,8 @@ __int64 gfxa_TaskContactShadow_Impl_Impl(_QWORD* a1, __int64 a2)
                                                              v28_.v28);
   }
   v21 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 26),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v28_.v28);
+  game_604060((__int64)(a1 + 26), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v28_.v28);
   a1[41] = game_615760(*(_QWORD*)(*v21 + 552), (__int64)(a1 + 26));
   if (v25_.v27 == &v25_.v25) {
     v22 = 4;
@@ -236,8 +234,7 @@ LABEL_32:
     ((void (*)(__int64 (***)(void), _QWORD*))(*v25_.v27)[6])(v25_.v27,
                                                              v28_.v28);
   }
-  game_604060((__int64)(a1 + 42), (__int64*)(*v21 + 568),
-                     (__int64)v28_.v28);
+  game_604060((__int64)(a1 + 42), (__int64*)(*v21 + 568), (__int64)v28_.v28);
   a1[57] = game_615760(*(_QWORD*)(*v21 + 552), (__int64)(a1 + 42));
   if (v25_.v27 == &v25_.v25) {
     v23 = 4;

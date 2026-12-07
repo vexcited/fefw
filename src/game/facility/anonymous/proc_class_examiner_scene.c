@@ -4016,7 +4016,7 @@ game_facility_anonymous_ProcClassExaminerScene_SetJobSelectCharacterCameraMotion
         }
       }
       return GameHr_148cdb0(*(_QWORD*)(*(_QWORD*)(result + 8) + 296LL), v1,
-                                 (__int64)&GameData_1adf9ca);
+                            (__int64)&GameData_1adf9ca);
     }
   }
   return result;

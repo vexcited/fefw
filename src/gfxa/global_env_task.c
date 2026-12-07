@@ -13,9 +13,10 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
 _QWORD* GlobalEnvTask_Destructor(_QWORD* result);
 _QWORD* CloudSetting_Destructor(_QWORD* result);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __int64* GameHr_b3f6c0(_QWORD*, __int64);
 __int64* GameHr_b3f800(_QWORD*, __int64);
 __int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
@@ -273,10 +274,10 @@ void GlobalEnvTask_b37340(__int64 a1, __int64 a2, _QWORD* a3)
     }
     nn_mem_StandardAllocator_Free_alt2(*v6 + v31, (__int64)v27);
   }
-  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v62_.v62),
-                     *(_QWORD**)(*(_QWORD*)(a1 + 8) + 13424LL),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Cmn_Default_LSPV_BC", 0x13u, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v62_.v62), *(_QWORD**)(*(_QWORD*)(a1 + 8) + 13424LL),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"Cmn_Default_LSPV_BC", 0x13u, 0);
   v32 = *v6;
   v33 = *(_QWORD**)(a1 + 8);
   v58_.v61 = 32;
@@ -5113,9 +5114,9 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
                   v271 = *(_QWORD*)(v3 + 16);
                   v374_.v593 = v38 + 16;
                   v600 = v270;
-                  v272 = GameHr_b3f6c0(
-                      (_QWORD*)(*(_QWORD*)(v271 + 288) + 592LL),
-                      (__int64)"Sun"),
+                  v272 =
+                      GameHr_b3f6c0((_QWORD*)(*(_QWORD*)(v271 + 288) + 592LL),
+                                    (__int64)"Sun"),
                   v306 = COERCE_AS(
                       __typeof__(v306),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

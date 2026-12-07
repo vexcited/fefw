@@ -81,13 +81,14 @@ __int64 game_menu_BasicMenu_Unknown96_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown96");
 bool GameRoutine_17b6720_alt1(_QWORD*, __int64,
                               char) __asm__("GameRoutine_17b6720");
-void GameRoutine_17b1f70_alt1(__int64, __int64) __asm__("llvm_libcxx_21_libcxx_include___functional_17b1f70");
+void GameRoutine_17b1f70_alt1(__int64, __int64) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_17b1f70");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 _QWORD* InventoryUnitTroopListMenu_17b5ac0(_QWORD* a1);
 unsigned __int8 InventoryUnitTroopListMenu_17b5f20_alt2(_QWORD* a1);
-__int64 GameHr_17b1d00(__int64, __int64, __int64*, __int64, __int64, char,
-                            char, char);
+__int64 GameHr_17b1d00(__int64, __int64, __int64*, __int64, __int64, char, char,
+                       char);
 __int64 memmove(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_20d7540[])();
 extern __int64 (*GameData_20d75c0[])();
@@ -980,7 +981,7 @@ bool InventoryUnitTroopListMenu_17b6720(_QWORD* a1, __int64 a2, char a3)
             v21_.v21[1] = a1;
             v21_.v22 = v21_.v21;
             GameHr_17b1d00(v17, v29, &v23_.v23, (__int64)v26_.v26,
-                                (__int64)v21_.v21, v28, 0, a3 & 1);
+                           (__int64)v21_.v21, v28, 0, a3 & 1);
             if (v21_.v22 == v21_.v21) {
               v18 = 32;
             LABEL_24:

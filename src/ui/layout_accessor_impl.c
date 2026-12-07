@@ -146,15 +146,13 @@ bool GameRoutine_fb1e50_alt1(__int64,
                              const char*) __asm__("GameRoutine_fb1e50");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
-const char*
-GameRoutine_15623e0_alt1(__int64*, const char*) __asm__("ui_15623e0");
+const char* GameRoutine_15623e0_alt1(__int64*,
+                                     const char*) __asm__("ui_15623e0");
 unsigned __int128
-GameRoutine_15623e0_alt1_pair(__int64*,
-                              const char*) __asm__("ui_15623e0");
+GameRoutine_15623e0_alt1_pair(__int64*, const char*) __asm__("ui_15623e0");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __attribute__((noreturn)) String_60a230_alt1() __asm__("String_60a230");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -3324,8 +3322,8 @@ __int64 LayoutAccessor_1564d00()
   GameData_22587f0 = (__int64)&GameData_22587f8;
   GameData_2258828 = 1065353216;
   return GameHr_2b0((__int64)ui_LayoutAccessor_Destroy_LayoutAccessor,
-                         (__int64)&ui_LayoutAccessor_empty_,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&ui_LayoutAccessor_empty_,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

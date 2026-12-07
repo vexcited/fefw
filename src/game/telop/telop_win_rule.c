@@ -26,8 +26,8 @@ extern __int64 (*GameData_20329e0[])();
 extern __int64 (*GameData_2032a60[])();
 extern __int64 GameData_21ca2f8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*,
-                                  _QWORD*, __int64);
+unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*, _QWORD*,
+                              __int64);
 void game_telop_137ab20(__int64, __int64, __int64);
 void game_156c5d0(__int64, __int64, char);
 __n128 game_telop_TelopWinRule_OnBuild_alt1(__int64 a1) __asm__(

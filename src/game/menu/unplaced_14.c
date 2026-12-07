@@ -117,8 +117,7 @@ void game_menu_166c220(__int64 a1, unsigned __int64* a2)
   *(_QWORD*)(v3 + 1056) = game_menu_GameMenuImpl_ImplUnknown00_ptr_207c5b0;
   GameHr_717660();
   ProcInst_657850(v3, (__int64)GameData_212c730, "ProcRouteMenu", 1, a1);
-  v4 = (char**)GameHr_8ea9a0(*(_QWORD*)(game_GameModeData_instance_ + 176),
-                                  a2);
+  v4 = (char**)GameHr_8ea9a0(*(_QWORD*)(game_GameModeData_instance_ + 176), a2);
   v5 = *v4;
   v6 = v4[1];
   if (*v4 != v6) {

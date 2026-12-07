@@ -290,10 +290,10 @@ __int64 ProcGrowSeq_7faa40(__int64 result)
         v16 = *(_DWORD**)(v15 + 800);
         for (i = *(_DWORD**)(v15 + 808); v16 != i; ++v16) {
           if ((*v16 & 0xFFF) != 0) {
-            result = GameHr_6fcb20(
-                *(_QWORD*)(*(_QWORD*)(GameData_21c99b0 + 64) +
-                           8LL * (*v16 & 0xFFF)),
-                v1 + 230);
+            result =
+                GameHr_6fcb20(*(_QWORD*)(*(_QWORD*)(GameData_21c99b0 + 64) +
+                                         8LL * (*v16 & 0xFFF)),
+                              v1 + 230);
             if ((result & 1) != 0) {
               v18 = *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(GameData_21c99b0 +
                                                               64) +

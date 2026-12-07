@@ -959,8 +959,7 @@ void game_talk_1135ee0(__int64 a1)
                                     Seq_1132580((__int64*)(a1 + 1344),
                                                 &v172_.v172);
                                   }
-                                  GameHr_1374080(v30, v71, v29,
-                                                      v75 == (0));
+                                  GameHr_1374080(v30, v71, v29, v75 == (0));
                                   v78 = *(
                                       __int64**)(*(_QWORD*)GameData_212c7b8[0] +
                                                  16LL);

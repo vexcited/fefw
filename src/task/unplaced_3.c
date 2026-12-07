@@ -70,8 +70,7 @@ float math_61d120(float, float, float);
 float math_61d200(float, float, float);
 float math_61d2d0(float, float, float);
 float math_61d4b0(float, float, float, float);
-void task_17d8e00(__int64, int, char, int, unsigned __int16,
-                         unsigned __int16);
+void task_17d8e00(__int64, int, char, int, unsigned __int16, unsigned __int16);
 float GameHr_61c7b0(float, float, float);
 float GameHr_61ce90(float, float, float);
 float math_61c4e0(float, float, float);
@@ -2253,8 +2252,8 @@ LABEL_53:
       v35 = 0;
       v36 = 0;
     }
-    task_17d8e00((__int64)&GameData_2265aa8, GameData_21759e8, v36 & 1,
-                        v39, v38, v35);
+    task_17d8e00((__int64)&GameData_2265aa8, GameData_21759e8, v36 & 1, v39,
+                 v38, v35);
   }
   GameData_226b001 = 0;
 }
@@ -2265,14 +2264,13 @@ __int64 task_17e45e0()
   GameData_2265f08 = 0;
   nn_os_InitializeLightEvent(&GameData_22660d0, 0, 1);
   GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660d0,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   nn_os_InitializeLightEvent(&GameData_22660dc, 0, 1);
   GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660dc,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   nn_os_InitializeLightEvent(&GameData_22660e8, 0, 1);
-  return GameHr_2b0((__int64)GameRoutine_17e3cb0,
-                         (__int64)&GameData_22660e8,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660e8,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

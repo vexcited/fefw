@@ -177,8 +177,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
                       v35[1988] = v43;
                       gxc_NvnStateCache_Reset(v44);
                       gxc_NvnStateCache_CopyLocks(v35[1987], v3[1]);
-                      if ((gfx_194dbd0((_QWORD*)(*v4 + 15952),
-                                               (__int64)v3) &
+                      if ((gfx_194dbd0((_QWORD*)(*v4 + 15952), (__int64)v3) &
                            1) != 0) {
                         v45 = *v4;
                         v46 = *v4 + 13456;

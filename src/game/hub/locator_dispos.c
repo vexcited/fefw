@@ -75,15 +75,16 @@ __attribute__((swiftcall)) void Manager_d9bf20(PSEUDO_X8, __int64,
                                                unsigned __int64, __int64*);
 __attribute__((swiftcall)) void game_eecb60(PSEUDO_X8, unsigned __int64 result,
                                             __int64);
-__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*,
-                            unsigned __int64);
+__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*, unsigned __int64);
 __int64* GameHr_e07e20(unsigned __int8*);
 __int64* GameHr_e08050(__int64*, __int64);
 __int64* HubNatives_ccba40_alt1(__int64* result,
                                 __int64) __asm__("HubNatives_ccba40");
 __int64* LocatorDispos_db5ce0_alt1(__int64*,
                                    __int64*) __asm__("LocatorDispos_db5ce0");
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameRoutine_c9c320(__int64 result);
 __int64 GameHr_d90ae0(__int64 result, __int64*);
@@ -216,9 +217,10 @@ void game_hub_LocatorDispos_Rebuild_lambda0_Invoke(__int64 a1, __int64 a2,
 __int64 Character_cb01a0_alt1(__int64 result, unsigned __int8*, signed __int64,
                               const char*,
                               unsigned __int64) __asm__("Character_cb01a0");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 memchr_alt1(__int64, int, unsigned __int64) __asm__("memchr");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 int memcmp_alt2(__int64, __int64, unsigned __int64) __asm__("memcmp");
@@ -2864,8 +2866,7 @@ __attribute__((swiftcall)) void LocatorDispos_db4610(PSEUDO_X8 x8_, _QWORD* a1,
     v15 = (char*)f_.v91_.v91 + 1;
   }
   sprintf_plt((__int64)f_.v93_.v93, "%s::%s", "PushGroup", v15);
-  sprintf_plt((__int64)f_.v95_.v95, "%s=%s", v14,
-                      (const char*)f_.v93_.v93);
+  sprintf_plt((__int64)f_.v95_.v95, "%s=%s", v14, (const char*)f_.v93_.v93);
   GameRoutine_60a020_alt2((char*)f_.v46_.v46, (const char*)f_.v95_.v95);
   v16 = *v13;
   v17 = strlen_plt(a3);

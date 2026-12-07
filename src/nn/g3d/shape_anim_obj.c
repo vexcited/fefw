@@ -47,8 +47,7 @@ void ShapeAnimObj_5e9180(__int64 a1, float* a2, unsigned __int8* a3,
         vc[0] = 0x7F800000;
         vc[1] = 0;
         vc[2] = 0;
-        *a2 = GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9, (__int64)vc,
-                                 a4);
+        *a2 = GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9, (__int64)vc, a4);
       }
       ++a2;
       --v4;
@@ -73,8 +72,8 @@ void ShapeAnimObj_5e9260(__int64 a1, float* a2, unsigned __int8* a3, __int64 a5,
       v10 = *a3++;
       if (v10 != 255 && *v9 != -1) {
         LODWORD(a4) = v5;
-        *a2 = GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9,
-                                 a5 + 12LL * *v9, a4);
+        *a2 =
+            GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9, a5 + 12LL * *v9, a4);
       }
       ++a2;
       --v4;

@@ -10,8 +10,7 @@ extern __int64 (*game_telop_TelopGetItemResult_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
-void GameHr_1761b30(__int64, int, char, _QWORD*, __int64, _QWORD*,
-                         _QWORD*);
+void GameHr_1761b30(__int64, int, char, _QWORD*, __int64, _QWORD*, _QWORD*);
 void TelopShowResult_Unknown56(__int64 a1);
 __int64 TelopShowResult_Unknown57(_QWORD* a1);
 __int64 TelopShowResult_DeletingDestructor(_QWORD* a1);

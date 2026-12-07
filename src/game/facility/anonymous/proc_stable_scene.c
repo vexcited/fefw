@@ -31,7 +31,9 @@ __int64 ProcStableScene_Destructor_1955bd0_alt1(__int64 a1) __asm__(
 __int64 ProcStableScene_DeletingDestructor_1955d80_alt1(__int64 a1) __asm__(
     "ProcStableScene_DeletingDestructor_1955d80");
 __int64 llvm_libcxx_21_libcxx_include___vector_112e1e0(__int64, __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -112,7 +114,8 @@ unsigned __int64 ProcStableScene_19550a0(__int64 a1)
               LABEL_26:
                 v13 = v10[3];
                 if (v13 != 0) {
-                  return llvm_libcxx_21_libcxx_include___vector_112e1e0(a1, *(_QWORD*)(v13 + 32));
+                  return llvm_libcxx_21_libcxx_include___vector_112e1e0(
+                      a1, *(_QWORD*)(v13 + 32));
                 }
                 return result;
               }
@@ -187,7 +190,8 @@ __attribute__((swiftcall)) void ProcStableScene_1955550(PSEUDO_X8 x8_,
     v10 = v9 >> 1;
   }
   if (v10 != 0) {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, &GameData_1ac690d, 1);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a2, &GameData_1ac690d, 1);
     if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
       v11 = *(_QWORD*)(a1 + 48);
     }
@@ -196,7 +200,8 @@ __attribute__((swiftcall)) void ProcStableScene_1955550(PSEUDO_X8 x8_,
     }
     v12 = strlen(v11);
     {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, v11, v12);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a2, v11, v12);
       return;
     }
   }

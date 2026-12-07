@@ -70,8 +70,7 @@ unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
     int v56;
   } v55_;
 
-  game_edf510((void*)((__int64)v54),
-                     *(_QWORD*)GameData_212dc38[0] + 16LL);
+  game_edf510((void*)((__int64)v54), *(_QWORD*)GameData_212dc38[0] + 16LL);
   v10 = *a2;
   v11 = a2[1];
   if (*a2 == v11) {

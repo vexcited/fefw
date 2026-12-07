@@ -8,8 +8,8 @@ _QWORD* EventManagerBase_Unknown2(_QWORD* result);
 _QWORD* GameHr_e5d5a0(__int64*, _QWORD*);
 _QWORD* GameHr_d58c00(__int64, __int64*);
 _QWORD* game_17cdea0(__int64);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, _QWORD*);
 __attribute__((swiftcall)) void Shape_f643c0(PSEUDO_X8, __int64, __int64, int,
                                              float, float, float);
@@ -2799,11 +2799,10 @@ void game_5c2180(float a1, float a2, __int64 a3, float32x4_t* a4, __int64 a5,
           v19 = a4;
           v20 = a7;
           v21 = a5;
-          v22 =
-              fmodf_plt(
-                  a2 + (float)((float)(*a7 * (float)LODWORD(a1)) * (float)v15),
-                  (float)v15) /
-              (float)v15;
+          v22 = fmodf_plt(a2 + (float)((float)(*a7 * (float)LODWORD(a1)) *
+                                       (float)v15),
+                          (float)v15) /
+                (float)v15;
           a2 = v18;
           a5 = v21;
           a7 = v20;
@@ -6146,8 +6145,8 @@ __attribute__((swiftcall)) void game_cfe0c0(PSEUDO_X8 x8_, __int64 a1,
     LANES128(v21).n128_u64[1] = *((_QWORD*)&v22 + 1);
     v34 = v21;
     result = (float32x4_t*)X8CALL_X0(
-        void*,
-        game_character_1085a10((void*)(v23_.v23), v10 + 160, v35_.v35, &v34, 0));
+        void*, game_character_1085a10((void*)(v23_.v23), v10 + 160, v35_.v35,
+                                      &v34, 0));
     v20 = HIDWORD(v23_.v23[0]);
     if (*((float*)v23_.v23 + 1) != -0x1.9000000000000p+6f) {
       *(_BYTE*)a4 = 1;
@@ -8694,7 +8693,7 @@ __int64 game_109e190(float32x4_t* a1, int8x16_t* a2)
     if (v14 != 0) {
       GameHr_a5aca0((__int64)GameData_21fdd90);
       GameHr_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release((__int64)&GameData_21fde98);
       a2 = v13;
     }

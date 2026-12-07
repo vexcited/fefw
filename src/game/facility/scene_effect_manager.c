@@ -56,8 +56,7 @@ _QWORD** GameRoutine_1951cc0_alt1(_QWORD** result, __int64,
                                   _QWORD*) __asm__("GameRoutine_1951cc0");
 __int64 GameHr_14a1390(__int64*, char);
 __int64 GameHr_98ed40(__int64);
-__int64 GameRoutine_bd16c0_alt1(_QWORD*,
-                                __int64**) __asm__("wld_bd16c0");
+__int64 GameRoutine_bd16c0_alt1(_QWORD*, __int64**) __asm__("wld_bd16c0");
 bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 __attribute__((swiftcall)) void SceneEffectManager_1950ce0(PSEUDO_X8 x8_,

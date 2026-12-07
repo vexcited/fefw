@@ -32,8 +32,7 @@ __int64 GameHr_1515420();
 __int64 GameRoutine_1515490();
 __int64 GameRoutine_15154a0();
 __int64 GameHr_15154c0();
-__int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8,
-                            char);
+__int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
 __int64 GameHr_1944880(__int64, __int64);
 __int64 memchr_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
@@ -851,7 +850,7 @@ __int64 game_unnamed_d59fd0(__int64 a1)
               v17 = GameData_212ebb0[0];
               v18 = (__int64*)GameData_212dbb8[0];
               v19 = GameHr_f71d40(*GameData_212ebb0[0], (__int64)&v9[3],
-                                       *(_QWORD*)GameData_212dbb8[0] + 64LL);
+                                  *(_QWORD*)GameData_212dbb8[0] + 64LL);
               v20 = LANES128(v9[4]).n128_u8[0];
               LANES128(v9[13]).n128_u32[1] = v19;
               if ((v20 & 1) == 0) {

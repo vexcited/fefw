@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_53b660(__int64, __int64, float*, unsigned int,
-                           unsigned int*, float*);
+__int64 GameHr_53b660(__int64, __int64, float*, unsigned int, unsigned int*,
+                      float*);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 local_QuickHull_buildHull(__int64);
 __int64 local_QuickHull_doPostAdjacentMerge(__int64, float*, float);

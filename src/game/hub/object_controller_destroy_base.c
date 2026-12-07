@@ -15,7 +15,7 @@ void game_hub_Object_EnableHitAttack(__int64, __int64);
 __int64 game_hub_ObjectControllerDestroyBase_InitializeImpl(__int64 a1);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_hub_e00100(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, float);
+                                                _QWORD, float);
 __attribute__((swiftcall)) void game_hub_e01240(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
@@ -433,9 +433,8 @@ LABEL_26:
       math_Quat_Rotate((void*)(&v57), v58, (int8x16_t*)&v56),
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-      game_hub_e00100(
-          (void*)(&v56), v32, &v49_.v49, &v57,
-          fminf(vcvts_n_f32_u32(v21, 3u), 0x1.0000000000000p-1f)),
+      game_hub_e00100((void*)(&v56), v32, &v49_.v49, &v57,
+                      fminf(vcvts_n_f32_u32(v21, 3u), 0x1.0000000000000p-1f)),
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       if (v49_.v51 == 1) {

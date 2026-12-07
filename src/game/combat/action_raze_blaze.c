@@ -136,7 +136,8 @@ void ActionRazeBlaze_Unknown6(__int64 a1)
   int v2;
   int v4;
 
-  if ((CharacterAnimator_1079e10(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL)) & 1) != 0) {
+  if ((CharacterAnimator_1079e10(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL)) & 1) !=
+      0) {
     v2 = *(_DWORD*)(a1 + 16);
     if (v2 != 1 && v2 != 3) {
       if (v2 == 2) {

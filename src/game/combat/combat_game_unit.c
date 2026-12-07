@@ -41,8 +41,8 @@ game_combat_CombatGameUnit_CreateInvisibleMan_lambda0_Invoke(__int64 a1,
                                                              _QWORD* a2);
 __int64 game_combat_CombatGameUnit_CreateIshPhantom_lambda0_Invoke(__int64 a1,
                                                                    _QWORD* a2);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 GameHr_1083840(__int64 result);
 __int64 GameHr_a7c6a0(__int64 result, __int64);
@@ -354,8 +354,8 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
   *((_QWORD*)&v5 + 1) = *((_QWORD*)&v6 + 1);
   v28 = v5;
   v29 = v6;
-  result = X8CALL_X0(
-      void*, game_character_1085a10((void*)(&v30_.v30), a1 + 160, &v29, &v28, 0));
+  result = X8CALL_X0(void*, game_character_1085a10((void*)(&v30_.v30), a1 + 160,
+                                                   &v29, &v28, 0));
   v9 = LANES128(v30_.v30).n128_u32[2];
   v10 = vsubq_f32(v3[19], v30_.v30);
   v11 = vmulq_f32(v10, v10);

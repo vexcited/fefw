@@ -47,23 +47,23 @@ __int64 nn_vfx_5c8fa0(__int64 a1)
   *(_QWORD*)v3 = -1;
   GameHr_5ded20((_DWORD*)v3, v2, (__int64)"sysViewUniformBlock");
   GameHr_5ded20((_DWORD*)(a1 + 300), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysEmitterStaticUniformBlock");
+                (__int64)"sysEmitterStaticUniformBlock");
   GameHr_5ded20((_DWORD*)(a1 + 308), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysEmitterDynamicUniformBlock");
+                (__int64)"sysEmitterDynamicUniformBlock");
   GameHr_5ded20((_DWORD*)(a1 + 316), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysEmitterFieldUniformBlock");
+                (__int64)"sysEmitterFieldUniformBlock");
   GameHr_5ded20((_DWORD*)(a1 + 324), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysEmitterPluginUniformBlock");
+                (__int64)"sysEmitterPluginUniformBlock");
   GameHr_5ded20((_DWORD*)(a1 + 332), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysCustomShaderReservedUniformBlockParam");
+                (__int64)"sysCustomShaderReservedUniformBlockParam");
   GameHr_5ded20((_DWORD*)(a1 + 340), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysCustomShaderUniformBlock0");
+                (__int64)"sysCustomShaderUniformBlock0");
   GameHr_5ded20((_DWORD*)(a1 + 348), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysCustomShaderUniformBlock1");
+                (__int64)"sysCustomShaderUniformBlock1");
   GameHr_5ded20((_DWORD*)(a1 + 356), *(_QWORD*)(a1 + 8),
-                     (__int64)"sysCustomShaderUniformBlock2");
+                (__int64)"sysCustomShaderUniformBlock2");
   result = GameHr_5ded20((_DWORD*)(a1 + 364), *(_QWORD*)(a1 + 8),
-                              (__int64)"sysCustomShaderUniformBlock3");
+                         (__int64)"sysCustomShaderUniformBlock3");
   if (*(_DWORD*)(a1 + 292) != -1) {
     *(_DWORD*)(a1 + 16) |= 1u;
   }
@@ -421,7 +421,7 @@ LABEL_19:
     v14 = 0;
   }
   GameHr_5d23a0(v12, *(_QWORD*)(a1 + 88),
-                     *(_QWORD*)(*(_QWORD*)(a2 + 40) + 592LL), v2, 1, v14);
+                *(_QWORD*)(*(_QWORD*)(a2 + 40) + 592LL), v2, 1, v14);
   return CalculateAllocatedSizeHeap_5c7020(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 96) + 152LL) + 8 * v2),
       (__int64 (*)(__int64*, _QWORD, __int64))GameHr_bc3cf0, 0);

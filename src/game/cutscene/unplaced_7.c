@@ -4,10 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void game_cutscene_17fd670(PSEUDO_X8, _QWORD*,
-                                                    unsigned int, unsigned int,
-                                                    float32x2_t*, float32x4_t*,
-                                                    char);
+__attribute__((swiftcall)) void
+game_cutscene_17fd670(PSEUDO_X8, _QWORD*, unsigned int, unsigned int,
+                      float32x2_t*, float32x4_t*, char);
 __int64 game_14a3920(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -600,7 +599,8 @@ void game_cutscene_1808f40(__int64 a1, float a2)
       v34 = LANES64(v7[15]).n64_u64[0];
       LANES128(v170).n128_u64[0] = LANES64(v7[14]).n64_u64[0];
       LANES128(v170).n128_u64[1] = v34;
-      game_cutscene_17fd670((void*)(&v159_.v159), v8, v30, v32, v171, &v170, v33);
+      game_cutscene_17fd670((void*)(&v159_.v159), v8, v30, v32, v171, &v170,
+                            v33);
       v6 = v31;
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),

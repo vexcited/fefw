@@ -4,8 +4,8 @@
 
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void Manager_d9b060(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD);
+                                               _QWORD, _QWORD, _QWORD, _QWORD,
+                                               _QWORD);
 __attribute__((swiftcall)) void Manager_d9b420(PSEUDO_X8, _QWORD*,
                                                unsigned __int8*);
 __attribute__((swiftcall)) void Manager_d9ba20(PSEUDO_X8, __int64,

@@ -27,8 +27,7 @@ __attribute__((swiftcall)) void
 GameRoutine_66fe60_alt1(PSEUDO_X8, _QWORD*) __asm__("game_66fe60");
 __attribute__((swiftcall)) void game_670240(PSEUDO_X8, __int64 result, __int64,
                                             unsigned __int64);
-__int64 GameRoutine_17d4db0_alt1(__int64,
-                                 __int64) __asm__("GameHr_17d4db0");
+__int64 GameRoutine_17d4db0_alt1(__int64, __int64) __asm__("GameHr_17d4db0");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

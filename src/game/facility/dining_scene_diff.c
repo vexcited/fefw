@@ -17,7 +17,9 @@ __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_19513c0(_QWORD);
 __int64 game_195ab40(_QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
@@ -70,9 +72,10 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140f320_alt1(
     PSEUDO_X8, __int64*, __int64) __asm__("SceneCharacterAppearance_140f320");
 __attribute__((swiftcall)) void
 game_92b240_alt1(PSEUDO_X8, __int64) __asm__("game_92b240");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 SceneManager_138a920_alt1(__int64,

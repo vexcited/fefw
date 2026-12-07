@@ -902,8 +902,7 @@ LABEL_19:
               }
               v72 = v60[2];
               if (v72 != 0) {
-                v73 =
-                    (int32x4_t*)ui_155f760((__int64)v60, v72, "T_Txt"),
+                v73 = (int32x4_t*)ui_155f760((__int64)v60, v72, "T_Txt"),
                 v78 =
                     COERCE_AS(__typeof__(v78),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

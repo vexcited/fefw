@@ -220,9 +220,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 strchr_alt1(const char*, int) __asm__("strchr");
 float game_gmap_135bbf0(float32x4_t*, float32x4_t*, float32x4_t*);
-unsigned __int64
-GameRoutine_1325100_alt1(__int64, __int64*,
-                         _DWORD*) __asm__("GameHr_1325100");
+unsigned __int64 GameRoutine_1325100_alt1(__int64, __int64*,
+                                          _DWORD*) __asm__("GameHr_1325100");
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt2() __asm__(
@@ -251,9 +250,8 @@ void SpotMgr_1336ec0();
 void game_gmap_SpotMgr_TryPlayAppearAnimal_lambda0_Invoke(__int64 a1,
                                                           __int64* a2);
 void SpotMgr_13338e0();
-__int64*
-GameRoutine_1326c00_alt2(__int64* result,
-                         unsigned __int8) __asm__("GameHr_1326c00");
+__int64* GameRoutine_1326c00_alt2(__int64* result,
+                                  unsigned __int8) __asm__("GameHr_1326c00");
 __int64*
 GameRoutine_888970_alt1(__int64* result, __int64, __int64,
                         unsigned __int64) __asm__("GameRoutine_888970");

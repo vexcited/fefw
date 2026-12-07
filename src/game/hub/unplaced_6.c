@@ -4,7 +4,9 @@
 
 __attribute__((swiftcall)) void
 HubScript_d99940(__attribute__((swift_indirect_result)) void*, __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -280,7 +282,9 @@ LABEL_24:
     LABEL_67:
       v30[v27] = 0;
       v33 = v14 + 1;
-      v34 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v57_.v57, &GameData_1ac690d, 1);
+      v34 = (_QWORD*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              &v57_.v57, &GameData_1ac690d, 1);
       v36 = v34[1];
       v35 = v34[2];
       v60_.v60[0] = *v34;
@@ -304,7 +308,9 @@ LABEL_24:
       else {
         v41 = *(_QWORD*)(v33 + 7);
       }
-      v42 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v60_.v60, v40, v41);
+      v42 = (__int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              v60_.v60, v40, v41);
       v44 = v42[1];
       v43 = (_BYTE*)v42[2];
       v62_.v62 = *v42;

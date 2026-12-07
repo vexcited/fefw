@@ -11,8 +11,11 @@ __int64 HubDisposFileReader_c983c0_alt1(__int64 result) __asm__(
     "HubDisposFileReader_c983c0");
 __attribute__((swiftcall)) void GameRoutine_c98880(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(_QWORD, _QWORD,
+                                                           _QWORD);
 __int64 GameRoutine_c97f50(_QWORD, _QWORD);
 __int64 GameHr_c9b1a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_c9c440(_QWORD, _QWORD);
@@ -3296,7 +3299,8 @@ LABEL_713:
   }
   v369 = v358;
 LABEL_739:
-  result = _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(v369, v333, &v420_.v420);
+  result = _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(v369, v333,
+                                                              &v420_.v420);
   v379 = v403[3];
   v378 = v403[4];
   if (v379 != v378) {
@@ -3329,7 +3333,9 @@ LABEL_739:
       result = *(unsigned int*)v385;
       if ((int)result >= 1) {
         std___1_to_string_1a0a790((void*)v417_.v417, result);
-        v387 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(v417_.v417, 0, "A", 1);
+        v387 = (__int64*)
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+                v417_.v417, 0, "A", 1);
         v389 = v387[1];
         v388 = (char*)v387[2];
         v420_.v420 = *v387;

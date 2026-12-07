@@ -294,8 +294,7 @@ char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
                               void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_13739e0(__int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
                               __int64) __asm__("ui_text_190a0c0");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");

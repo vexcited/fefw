@@ -120,8 +120,7 @@ char* game_util_Format_alt2(const char*, ...) __asm__("game_util_Format");
 const char* Pane_58fac0_alt1(__int64, const char*) __asm__("Pane_58fac0");
 float32x4_t*
 GameRoutine_156c240_alt1(float32x4_t* result) __asm__("game_156c240");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
                               __int64) __asm__("ui_text_190a0c0");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
@@ -447,8 +446,7 @@ void game_gameui_1594340(__int64* a1, __int64 a2)
       v25 = __dynamic_cast(v24, GameData_212d670[0], GameData_212d690, 0);
       if (v25 != 0) {
         game_156c910(v25, "%d", 1,
-                            (unsigned int)((unsigned __int64)(v22 - v23) >> 3) -
-                                v12);
+                     (unsigned int)((unsigned __int64)(v22 - v23) >> 3) - v12);
       }
     }
     ui_LayoutAccessor_SetPaneVisible_alt1((__int64)a1, (__int64)"T_GuestUnit",

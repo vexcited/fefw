@@ -174,8 +174,7 @@ __int64 omovie_MovieVideoRenderer_Initialize(__int64 a1, __int64 a2,
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  game_604060(a1 + 536, (__int64*)(game_g_frame_clock + 568),
-                     (float*)v23),
+  game_604060(a1 + 536, (__int64*)(game_g_frame_clock + 568), (float*)v23),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   *(_QWORD*)(a1 +

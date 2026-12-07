@@ -68,7 +68,7 @@ __int64 gfxa_TaskSharpness_Impl_Impl(__int64 a1, __int64 a2)
   }
   v3 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 24, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v13);
+              (__int64)v13);
   *(_QWORD*)(a1 + 144) = game_615760(*(_QWORD*)(*v3 + 552), a1 + 24);
   if (v10_.v12 == &v10_.v10) {
     v4 = 4;

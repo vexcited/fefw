@@ -243,8 +243,8 @@ __int64 nn_vfx_5c65e0(__int64 result, __int64 a2)
       v27 += v28;
     } while ((_DWORD)v28 != -1);
   }
-  if ((GameHr_5ded80(v3 + 672, *(__int64**)(v3 + 16), v3 + 1104, 4, v24) &
-       1) != 0) {
+  if ((GameHr_5ded80(v3 + 672, *(__int64**)(v3 + 16), v3 + 1104, 4, v24) & 1) !=
+      0) {
     RectDrawer_5fcbc0(v3 + 672, (__int64*)(v3 + 1072));
   }
   *(_QWORD*)(v3 + 1088) = 0;
@@ -252,8 +252,8 @@ __int64 nn_vfx_5c65e0(__int64 result, __int64 a2)
   if (v20 != nullptr) {
     v29 = 0;
     v30 = 0;
-    if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120), v3 + 672, (__int64)v20) &
-         1) == 0) {
+    if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120), v3 + 672, (__int64)v20) & 1) ==
+        0) {
       goto LABEL_28;
     }
     while (1) {
@@ -266,8 +266,7 @@ __int64 nn_vfx_5c65e0(__int64 result, __int64 a2)
         v20 = (_DWORD*)((char*)v20 + v31);
         ++v30;
         v29 += 152;
-        if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120) + v29, v3 + 672,
-                                (__int64)v20) &
+        if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120) + v29, v3 + 672, (__int64)v20) &
              1) != 0) {
           break;
         }

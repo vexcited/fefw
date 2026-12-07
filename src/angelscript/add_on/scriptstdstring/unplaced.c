@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void _ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv_plt(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    _ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv_plt(
+        PSEUDO_X8, _QWORD);
 __int64 _ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev_plt(_QWORD);
 __int64 _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEf_plt(_QWORD, float);
 __int64 _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED2Ev_plt(_QWORD, _QWORD);
@@ -109,7 +111,8 @@ angelscript_add_on_scriptstdstring_1a7f40(PSEUDO_X8 x8_, unsigned __int8* a1,
   f_.v37_.v42 = 16;
   GameHr_c30250(&f_.v36);
   _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEf_plt(&f_.v35, a3);
-  _ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv_plt((void*)(v31_.v31), &f_.v36);
+  _ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv_plt(
+      (void*)(v31_.v31), &f_.v36);
   if ((v31_.v31[0] & 1) != 0) {
     v13 = (char*)v31_.v32;
   }

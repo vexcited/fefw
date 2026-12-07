@@ -57,8 +57,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
                               void*) __asm__("task_a4dbe0");
 unsigned __int64 GameHr_1562680(unsigned __int64 result, char*, float);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 
 __int64 ListResultMenuBase_1753b90(__int64 a1, __int64* a2)
 {
@@ -77,7 +76,7 @@ __int64 ListResultMenuBase_1753b90(__int64 a1, __int64* a2)
   v6[0] = "Out";
   v6[1] = 3;
   v3 = GameHr_173f310(a1, v8_.v8, 0, (__int64)v7, (__int64)v6,
-                           -0x1.0000000000000p+0f);
+                      -0x1.0000000000000p+0f);
   v4 = v8_.v8[1];
   *(_QWORD*)(a1 + 1064) = v3;
   if (v4 != 0) {

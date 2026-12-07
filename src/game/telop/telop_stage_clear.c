@@ -24,9 +24,8 @@ extern __int64* GameData_212d678[2];
 __int64 TelopStageClear_Unknown33(__int64 a1);
 __int64 TelopStageClear_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "TelopStageClear_DeletingDestructor");
-__int64
-GameRoutine_10140c0_alt1(__int64*, __int64, int, _QWORD*,
-                         unsigned __int8*) __asm__("game_10140c0");
+__int64 GameRoutine_10140c0_alt1(__int64*, __int64, int, _QWORD*,
+                                 unsigned __int8*) __asm__("game_10140c0");
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
@@ -36,8 +35,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

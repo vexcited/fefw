@@ -966,7 +966,8 @@ unsigned __int128 Manager_bc6460(float* a1, __int64 a2, char a3)
   v122_.v140 = LANES128(v4[4]).n128_u64[0];
   v122_.v141 = v101;
   v122_.v142 = *((_QWORD*)v86 + 15);
-  v102 = llvm_libcxx_21_libcxx_include___functional_18e4e00((__int64)v149, (__int64*)&v122_.v122);
+  v102 = llvm_libcxx_21_libcxx_include___functional_18e4e00(
+      (__int64)v149, (__int64*)&v122_.v122);
   v83 = nullptr;
   v150 = 0;
   if (v94 != nullptr && v102 != 0) {

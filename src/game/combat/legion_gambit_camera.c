@@ -5,7 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1096780(_QWORD, _QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d35d20(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -65,9 +67,10 @@ void __attribute__((noreturn)) String_60a1d0();
 __attribute__((swiftcall)) void
 LegionGambitCamera_e59fd0(PSEUDO_X8 x8_, __int64 unused_int0, unsigned int a1,
                           int a2, unsigned int a3);
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 game_1096780(__int64, unsigned __int8*, char);
 extern const char GameData_1aa9224_alt1[] __asm__("GameData_1aa9224");
 __int64 GameRoutine_1a09ce0_alt2(__int64, const char*, unsigned __int64);
@@ -403,8 +406,7 @@ void LegionGambitCamera_e5a1c0(float32x4_t* a1)
           v18 = (float)(PSEUDO_UNFUSED(v7 * v18)) +
                 (float)(v6 * (float)(0x1.0000000000000p+0f - v7));
         }
-        LANES128(v19).n128_f32[0] =
-            powf_plt(v18, LANES128(a1[10]).n128_f32[1]);
+        LANES128(v19).n128_f32[0] = powf_plt(v18, LANES128(a1[10]).n128_f32[1]);
         if ((LANES128(a1[8]).n128_u8[0] & 1) == 0) {
           GameRoutine_8123d0_alt1();
         }
@@ -630,8 +632,8 @@ void LegionGambitCamera_e5a5e0(float32x4_t* result, unsigned __int8* a2,
     }
     if (a2 != (unsigned __int8*)&LANES128(result[10]).n128_i8[8]) {
       GameRoutine_d35d20_alt1((__int64)&LANES128(result[10]).n128_i64[1], a2);
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&LANES128(result[10]).n128_i8[8], &GameData_1aa9224,
-                          14);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          &LANES128(result[10]).n128_i8[8], &GameData_1aa9224, 14);
       v14 = &LANES128(result[10]).n128_u8[9];
       if ((LANES128(result[10]).n128_u8[8] & 1) != 0) {
         v14 = (unsigned __int8*)LANES128(result[11]).n128_u64[1];
@@ -660,7 +662,7 @@ void LegionGambitCamera_e5a5e0(float32x4_t* result, unsigned __int8* a2,
       LANES128(result[15]).n128_f32[3] = -LANES128(result[15]).n128_f32[3];
     }
     GameHr_10bfee0(LANES128(*(result)).n128_i64[1],
-                        (__int64)&LANES128(result[10]).n128_i64[1], 0);
+                   (__int64)&LANES128(result[10]).n128_i64[1], 0);
     if (LANES128(result[9]).n128_f32[3] == 0x0.0p+0f) {
       v20 = LANES128(*(result)).n128_u64[0];
       v21 = LANES128(result[9]).n128_i8[5];

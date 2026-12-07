@@ -15,8 +15,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 __int64 SystemMenuItem_Assist_Hub_Unknown25_alt1(__int64 a1) __asm__(
     "SystemMenuItem_Assist_Hub_Unknown25");
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameHr_16eb960");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

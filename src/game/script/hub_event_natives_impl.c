@@ -1506,7 +1506,7 @@ _QWORD* hub_event_SetMid(__int64 a1, unsigned __int8* a2)
       v19 = *(_QWORD*)GameData_212dbb8[0];
       v20 = GameData_212ebb0[0];
       if ((GameHr_f72090(*GameData_212ebb0[0],
-                              *(_QWORD*)GameData_212dbb8[0] + 64LL) &
+                         *(_QWORD*)GameData_212dbb8[0] + 64LL) &
            1) != 0) {
         if (*(_BYTE*)(v18 + 80) == 1) {
           v22 = *(_QWORD*)(v18 + 72);

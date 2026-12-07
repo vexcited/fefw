@@ -42,8 +42,8 @@ void __attribute__((noreturn)) GameRoutine_64aa00(long double, long double,
 __int64 GameHr_64be60();
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6b7aa0(_QWORD);
-__int64 GameRoutine_6b7aa0_alt1(_QWORD, _QWORD, _QWORD, _QWORD) __asm__(
-    "GameHr_6b7aa0");
+__int64 GameRoutine_6b7aa0_alt1(_QWORD, _QWORD, _QWORD,
+                                _QWORD) __asm__("GameHr_6b7aa0");
 __int64 GameRoutine_1a0a4e0_alt1(_QWORD, _QWORD) __asm__(
     "_ZN2nn3mem17StandardAllocator4FreeEPv_plt");
 __int64 GameRoutine_a7bee0(__int64, __int64);
@@ -52,8 +52,7 @@ __int64 GameRoutine_ad6000(_QWORD, _QWORD);
 __int64 GameRoutine_ade2c0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_bda1f0(void);
 __int64 GameRoutine_bda220(void);
-__int64* GameRoutine_6380e0_alt1(__int64,
-                                 __int64**) __asm__("GameHr_6380e0");
+__int64* GameRoutine_6380e0_alt1(__int64, __int64**) __asm__("GameHr_6380e0");
 __int64 CharacterBuilder_1083780(__int64, _BYTE*);
 __int64 GameHr_ad6000(__int64, unsigned __int64);
 __int64 GameHr_bda220(__int64, __int64*);

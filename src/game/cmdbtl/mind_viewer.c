@@ -973,7 +973,7 @@ LABEL_58:
         LODWORD(v76_.v76) = v63;
         if (result >= v64) {
           result = GameHr_10d6d40((__int64*)(a2 + 192), (int*)v73_.v73,
-                                       (int*)&v76_.v76),
+                                  (int*)&v76_.v76),
           v42 = COERCE_AS(__typeof__(v42),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v43 = COERCE_AS(__typeof__(v43),
@@ -1004,7 +1004,7 @@ LABEL_58:
         LODWORD(v76_.v76) = v66;
         if (result >= v67) {
           result = GameHr_10d6d40((__int64*)(a2 + 192), (int*)v73_.v73,
-                                       (int*)&v76_.v76),
+                                  (int*)&v76_.v76),
           v42 = COERCE_AS(__typeof__(v42),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v43 = COERCE_AS(__typeof__(v43),

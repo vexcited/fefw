@@ -7,8 +7,8 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* Image_72b6c0(_QWORD*);
 _WORD* GameHr_6d7b80(__int64);
 __attribute__((swiftcall)) void GameRoutine_1140e80(PSEUDO_X8, _DWORD*);
-__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8,
-                                                    __int64(__fastcall*)());
+__attribute__((swiftcall)) void
+game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, __int64(__fastcall*)());
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void Layout_c147c0(PSEUDO_X8, unsigned __int8*,
@@ -150,8 +150,8 @@ float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 int __cxa_guard_acquire(__int64);
 int snprintf(__int64, unsigned __int64, const char*, ...);
 int sscanf(const char*, const char*, ...);
-long double llvm_libcxx_21_libcxx_include___functional_a5cfa0(__int64, __int128*, float32x4_t*, float32x4_t*,
-                               __int64);
+long double llvm_libcxx_21_libcxx_include___functional_a5cfa0(
+    __int64, __int128*, float32x4_t*, float32x4_t*, __int64);
 unsigned __int64 GameHr_11e94c0(__int64, __int64, __int64);
 unsigned __int64 GameHr_11e96a0(__int64, __int64);
 unsigned __int64 strlen(const char*);
@@ -483,7 +483,8 @@ LABEL_43:
   game_map_anonymous_73e2a0((_QWORD*)GameData_21ca240,
                             (_QWORD*)GameData_21ca248, 0, -1, -1,
                             (__int64)v119_.v119);
-  game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v111_.v111), (__int64 (*)())v22);
+  game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v111_.v111),
+                                         (__int64 (*)())v22);
   v25 = v111_.v111;
   v26 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v111_.v112 != v111_.v111) {
@@ -614,7 +615,8 @@ LABEL_43:
           else {
             v62 = ((__int64)v50 - v48) >> 3;
             while (1) {
-              v63 = (__int64*)_ZnwmRKSt9nothrow_t_plt(8 * v62, GameData_212c060);
+              v63 =
+                  (__int64*)_ZnwmRKSt9nothrow_t_plt(8 * v62, GameData_212c060);
               if (v63 != nullptr) {
                 break;
               }
@@ -646,7 +648,8 @@ LABEL_43:
           else {
             v71 = ((__int64)v116_.v117 - (__int64)v116_.v116) >> 3;
             while (1) {
-              v72 = (__int64*)_ZnwmRKSt9nothrow_t_plt(8 * v71, GameData_212c060);
+              v72 =
+                  (__int64*)_ZnwmRKSt9nothrow_t_plt(8 * v71, GameData_212c060);
               if (v72 != nullptr) {
                 break;
               }
@@ -1603,8 +1606,8 @@ void game_map_965220(__int64 a1, unsigned int a2, unsigned int a3,
                 v56 =
                     COERCE_AS(__typeof__(v56),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-                llvm_libcxx_21_libcxx_include___functional_a5cfa0((__int64)v112, (__int128*)&v135_.v135, &v134,
-                                   &v133, 3),
+                llvm_libcxx_21_libcxx_include___functional_a5cfa0(
+                    (__int64)v112, (__int128*)&v135_.v135, &v134, &v133, 3),
                     v114 = COERCE_AS(
                         __typeof__(v114),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1629,7 +1632,7 @@ void game_map_965220(__int64 a1, unsigned int a2, unsigned int a3,
                   (LANES64(v116).n64_u8[4] & 1) != 0) {
                 v131 = v110;
                 GameHr_14a17c0(&LANES128(*(v104)).n128_i64[1],
-                                    *(long double*)&v110),
+                               *(long double*)&v110),
                     v114 = COERCE_AS(
                         __typeof__(v114),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1824,7 +1827,7 @@ LABEL_28:
           v56 = COERCE_AS(__typeof__(v56),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                      (__int64)&GameData_1f50948),
+                 (__int64)&GameData_1f50948),
           v114 = COERCE_AS(__typeof__(v114),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v56 = COERCE_AS(__typeof__(v56),
@@ -2066,7 +2069,7 @@ LABEL_28:
           v56 = COERCE_AS(__typeof__(v56),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                      (__int64)&GameData_1f50948),
+                 (__int64)&GameData_1f50948),
           v114 = COERCE_AS(__typeof__(v114),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v56 = COERCE_AS(__typeof__(v56),
@@ -2810,8 +2813,8 @@ __int64 game_map_fb01c0(__int64 a1)
                   v58 = *(_QWORD*)(v54 + 168);
                   LODWORD(v63_.v63) = 2;
                   if ((*GameHr_6d7b80(v58) & 0xFFF) != 0) {
-                    v59 = GameHr_6d7b80(
-                        *(_QWORD*)(*(_QWORD*)(a1 + 240) + 168LL));
+                    v59 =
+                        GameHr_6d7b80(*(_QWORD*)(*(_QWORD*)(a1 + 240) + 168LL));
                     if ((*(_DWORD*)v59 & 0xFFF) != 0) {
                       v60 = *(
                           _QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] +

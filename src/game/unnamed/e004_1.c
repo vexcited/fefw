@@ -37,7 +37,9 @@ extern __int64 GameData_2265ee0;
 extern __int64 GameData_2265ef8;
 __int64 GameHr_1007270(_QWORD);
 __int64 CmdBtlWindow_17c8500(__int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
@@ -96,8 +98,7 @@ extern __int64 game_sound_g_game_sound;
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 __int64 GameHr_da51e0();
-__int64 GameRoutine_d783a0_alt1(__int64 result,
-                                float) __asm__("GameHr_d783a0");
+__int64 GameRoutine_d783a0_alt1(__int64 result, float) __asm__("GameHr_d783a0");
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float GameHr_d78a40(__int64*);
 void game_hub_d799f0(__int64);
@@ -520,7 +521,9 @@ LABEL_35:
   else {
     v25 = (unsigned __int64)(unsigned __int8)v129_.v129 >> 1;
   }
-  v26 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v126_.v126, v24, v25);
+  v26 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          &v126_.v126, v24, v25);
   v28 = v26[1];
   v27 = v26[2];
   v123_.v123 = *v26;

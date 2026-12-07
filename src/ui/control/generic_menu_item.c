@@ -26,8 +26,7 @@ extern char* GameData_20ffc70;
 extern char* GameData_20ffc80;
 __attribute__((swiftcall)) void
 GenericMenuItem_188ce90(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
-__int64 GameRoutine_5766a0_alt1(__int64,
-                                const char*) __asm__("GameHr_5766a0");
+__int64 GameRoutine_5766a0_alt1(__int64, const char*) __asm__("GameHr_5766a0");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

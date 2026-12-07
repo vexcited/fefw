@@ -590,8 +590,8 @@ bool sweepBox_ConvexGeom_414880(__int64 a1, __int64 a2, int8x16_t* a3,
           .n64_u32[0];
   v255_.v261 = v37;
   v40 = *(float32x4_t*)(LANES128(v10[10]).n128_u64[0] +
-                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v10,
-                                                                &v255_.v261));
+                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
+                                   (__int64)v10, &v255_.v261));
   v41 = (const float*)(*(_QWORD*)(a2 + 8) + 24LL);
   v42 = vmulq_n_f32(v10[3], LANES128(v40).n128_f32[0]);
   v43 = vmulq_lane_f32(v10[4],
@@ -775,9 +775,10 @@ bool sweepBox_ConvexGeom_414880(__int64 a1, __int64 a2, int8x16_t* a3,
                              COERCE_AS(float32x2_t, LANES128(v82).n128_u64[0])))
             .n64_u32[0];
     v255_.v267[0] = v83;
-    v85 = *(float32x4_t*)(LANES128(v66[10]).n128_u64[0] +
-                          12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v66,
-                                                                  v255_.v267));
+    v85 =
+        *(float32x4_t*)(LANES128(v66[10]).n128_u64[0] +
+                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
+                                   (__int64)v66, v255_.v267));
     v86 = v252;
     v87 = vmulq_n_f32(v66[3], LANES128(v85).n128_f32[0]);
     v88 = vmulq_lane_f32(v66[4],
@@ -869,9 +870,11 @@ bool sweepBox_ConvexGeom_414880(__int64 a1, __int64 a2, int8x16_t* a3,
                 .n64_u32[0];
         v255_.v267[0] = v110;
         PSEUDO_LOW_LANE64(v54, n64_u64, LANES64(v57).n64_u64[0]);
-        v112 = *(float32x4_t*)(LANES128(v104[10]).n128_u64[0] +
-                               12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
-                                          (__int64)v104, v255_.v267));
+        v112 =
+            *(float32x4_t*)(LANES128(v104[10]).n128_u64[0] +
+                            12LL *
+                                (unsigned int)physx_source_geomutils_src_3edfc0(
+                                    (__int64)v104, v255_.v267));
         v113 = vmulq_n_f32(v104[3], LANES128(v112).n128_f32[0]);
         v114 = vmulq_lane_f32(
             v104[4], COERCE_AS(float32x2_t, LANES128(v112).n128_u64[0]), 1);
@@ -1956,8 +1959,8 @@ bool physx_Gu_gjkRaycast(float32x4_t* a1, __int64 a2, int8x16_t* a3,
   v268_.v274 = v43;
   PSEUDO_LOW_LANE64(v46, n64_u64, 0);
   v47 = *(float32x4_t*)(LANES128(v10[10]).n128_u64[0] +
-                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v10,
-                                                                &v268_.v274));
+                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
+                                   (__int64)v10, &v268_.v274));
   v48 = (const float*)(LANES128(*(a1)).n128_u64[1] + 24);
   v49 = vmulq_n_f32(v10[3], LANES128(v47).n128_f32[0]);
   v50 = vmulq_lane_f32(v10[4],
@@ -2149,9 +2152,10 @@ bool physx_Gu_gjkRaycast(float32x4_t* a1, __int64 a2, int8x16_t* a3,
                              COERCE_AS(float32x2_t, LANES128(v95).n128_u64[0])))
             .n64_u32[0];
     v268_.v280[0] = v96;
-    v98 = *(float32x4_t*)(LANES128(v72[10]).n128_u64[0] +
-                          12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v72,
-                                                                  v268_.v280));
+    v98 =
+        *(float32x4_t*)(LANES128(v72[10]).n128_u64[0] +
+                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
+                                   (__int64)v72, v268_.v280));
     v99 = v265;
     v100 = vmulq_n_f32(v72[3], LANES128(v98).n128_f32[0]);
     v101 = vmulq_lane_f32(v72[4],
@@ -2245,9 +2249,11 @@ bool physx_Gu_gjkRaycast(float32x4_t* a1, __int64 a2, int8x16_t* a3,
                 .n64_u32[0];
         v268_.v280[0] = v123;
         PSEUDO_LOW_LANE64(v60, n64_u64, LANES64(v63).n64_u64[0]);
-        v125 = *(float32x4_t*)(LANES128(v117[10]).n128_u64[0] +
-                               12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
-                                          (__int64)v117, v268_.v280));
+        v125 =
+            *(float32x4_t*)(LANES128(v117[10]).n128_u64[0] +
+                            12LL *
+                                (unsigned int)physx_source_geomutils_src_3edfc0(
+                                    (__int64)v117, v268_.v280));
         v126 = vmulq_n_f32(v117[3], LANES128(v125).n128_f32[0]);
         v127 = vmulq_lane_f32(
             v117[4], COERCE_AS(float32x2_t, LANES128(v125).n128_u64[0]), 1);

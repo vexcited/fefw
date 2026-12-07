@@ -33,8 +33,8 @@ __int64 CharacterBuilder_107e140(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_10e8690(_QWORD);
 __int64 game_120f4c0(_QWORD, _QWORD);
 __int64 game_menu_162c2a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+                          _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                          _QWORD);
 __int64 GameHr_179c0a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ecb40(void);
 __int64 ProcRegistry_65a640(_QWORD);
@@ -645,7 +645,7 @@ __int64 game_anonymous_ProcCharaMakeSeq_CreateMenu(__int64 a1)
     }
   }
   game_menu_162c2a0(a1, &v30_.v30, a1 + 152, v1, v28_.v28, v26_.v26, v24_.v24,
-                      a1 + 192, v2, v22_.v22, v20_.v20, v18_.v18, &v16_.v16);
+                    a1 + 192, v2, v22_.v22, v20_.v20, v18_.v18, &v16_.v16);
   v7 = v16_.v17;
   if (v16_.v17 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v16_.v17 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -773,8 +773,8 @@ __int64
 game_anonymous_ProcCharaMakeSeq_CreateCharacter_closure_Invoke(__int64 a1,
                                                                __int64 a2)
 {
-  return CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)a2 + 72LL), 3240246578LL,
-                             -1.0, -1.0, 1.0);
+  return CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)a2 + 72LL),
+                                   3240246578LL, -1.0, -1.0, 1.0);
 }
 
 __int64
@@ -782,8 +782,8 @@ __int64
 game_anonymous_ProcCharaMakeSeq_CreateCharacter_closure0_Invoke(__int64 a1,
                                                                 __int64 a2)
 {
-  return CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)a2 + 72LL), 3240246578LL,
-                             -1.0, -1.0, 1.0);
+  return CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)a2 + 72LL),
+                                   3240246578LL, -1.0, -1.0, 1.0);
 }
 
 __int64 game_anonymous_ProcCharaMakeSeq_CreateMenu_closure_Invoke(__int64 a1)

@@ -61,8 +61,7 @@ __int64 nn_g3d_5ea2c0(__int64 a1, __int64 a2)
   v2 = *(_WORD*)(a1 + 96);
   *(_QWORD*)(a1 + 104) = a2;
   *(_WORD*)(a1 + 96) = v2 & 0xFFFE;
-  result =
-      GameHr_5dfff0(a1, *(_DWORD*)(a2 + 64), (*(_WORD*)(a2 + 4) & 4) != 0);
+  result = GameHr_5dfff0(a1, *(_DWORD*)(a2 + 64), (*(_WORD*)(a2 + 4) & 4) != 0);
   *(_WORD*)(a1 + 100) = *(_WORD*)(a2 + 74);
   v6 = *(unsigned __int16*)(a2 + 78);
   *(_DWORD*)(a1 + 60) = v6;

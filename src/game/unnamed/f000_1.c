@@ -95,8 +95,7 @@ void GameHr_7bd3a0(__int64 a1);
 void GameHr_7bd590(__int64 a1);
 _QWORD* HubCharacterNatives_cac250(__int64);
 _QWORD* HubCharacterNatives_ceca80(_QWORD* result, __int64, char);
-__int64 GameRoutine_d783a0_alt1(__int64 result,
-                                float) __asm__("GameHr_d783a0");
+__int64 GameRoutine_d783a0_alt1(__int64 result, float) __asm__("GameHr_d783a0");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);

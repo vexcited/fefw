@@ -721,7 +721,7 @@ LABEL_87:
   if ((_BYTE*)v49 != v50) {
     v61 = (unsigned __int64)&v50[-v49];
     Unit_933800(v49, v50, &v85_.v85,
-                       (2 * __clz((unsigned __int64)&v50[-v49])) ^ 0x7E, 1);
+                (2 * __clz((unsigned __int64)&v50[-v49])) ^ 0x7E, 1);
     if (v50 - 1 == (_BYTE*)v49) {
       v62 = 0;
     }

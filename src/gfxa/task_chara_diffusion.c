@@ -112,9 +112,8 @@ __int64 gfxa_TaskCharaDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
                                                              v36_.v36);
   }
   v3 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 1),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v36_.v36);
+  game_604060((__int64)(a1 + 1), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v36_.v36);
   a1[16] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1));
   if (v33_.v35 == &v33_.v33) {
     v4 = 4;
@@ -138,8 +137,7 @@ LABEL_8:
     ((void (*)(__int64 (***)(void), _QWORD*))(*v33_.v35)[6])(v33_.v35,
                                                              v36_.v36);
   }
-  game_604060((__int64)(a1 + 17), (__int64*)(*v3 + 568),
-                     (__int64)v36_.v36);
+  game_604060((__int64)(a1 + 17), (__int64*)(*v3 + 568), (__int64)v36_.v36);
   a1[32] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 17));
   if (v33_.v35 == &v33_.v33) {
     v5 = 4;

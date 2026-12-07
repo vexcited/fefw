@@ -27,8 +27,7 @@ unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result,
                                              __int64 a2);
 __int64 game_facility_BlacksmithMenuUtil_EachItem_lambda0_Invoke(__int64 a1,
                                                                  int* a2);
-__int64 GameRoutine_2b0_alt1(__int64, __int64,
-                             __int64) __asm__("GameHr_2b0");
+__int64 GameRoutine_2b0_alt1(__int64, __int64, __int64) __asm__("GameHr_2b0");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");

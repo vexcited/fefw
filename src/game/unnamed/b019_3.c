@@ -63,8 +63,8 @@ __int64 GameRoutine_175b880_alt1(__int64) __asm__("GameHr_175b880");
 __int64 game_14a1cc0(__int64*, float);
 __int64 game_gmap_SpotAttachmentFarm_GetGrowthData();
 __int64 std___1___shared_weak_count___release_weak(__int64);
-__n64 GameRoutine_a6c440_alt1(float32x4_t*, __int128*,
-                              float32x4_t*) __asm__("llvm_libcxx_21_libcxx_include___vector_a6c440");
+__n64 GameRoutine_a6c440_alt1(float32x4_t*, __int128*, float32x4_t*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_a6c440");
 extern __int64 (*game_gmap_SpotAttachmentFarm_vtable[])();
 extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64 game_GameModeData_instance_;

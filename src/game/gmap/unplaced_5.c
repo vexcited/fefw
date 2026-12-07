@@ -47,7 +47,9 @@ __int64 GameHr_16512e0(__int64*, __int64);
 __int64 GameHr_1651740(_QWORD*);
 __int64 GameHr_16962f0();
 __int64 game_telop_176a400(__int64, _QWORD*, int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 _ZnwmRKSt9nothrow_t_plt(unsigned __int64, __int64);
 __int64 fs_609140(__int64, __int64, ...);
 __int64 GameRoutine_60a020(__int64, const char*);
@@ -989,7 +991,8 @@ __int64 game_gmap_133e160(__int64 a1, _QWORD* a2)
       v19 = 1;
     }
     if (v19 >= v17) {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v32, GameData_1acc6e2, 4u);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v32, GameData_1acc6e2, 4u);
     }
     if ((*(_WORD*)(a1 + 544) & 8) == 0) {
       if ((*(_WORD*)(a1 + 544) & 0x800) != 0) {
@@ -1000,7 +1003,8 @@ __int64 game_gmap_133e160(__int64 a1, _QWORD* a2)
         v25 = (const char*)&GameData_1aad991;
         v26 = 10;
       }
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v32, v25, v26);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v32, v25, v26);
     }
     if ((v32[0] & 1) != 0) {
       v27 = *(const char**)&v32[16];
@@ -2504,7 +2508,8 @@ void game_gmap_151e060(__int64 a1, __int64 a2, int a3)
     }
   LABEL_12:
     v12[v11] = 0;
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v27_.v27, v8, 0xBu);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        (__int64)v27_.v27, v8, 0xBu);
     if ((v27_.v27[0] & 1) != 0) {
       v21 = v27_.v28;
     }
@@ -2533,11 +2538,10 @@ void game_gmap_151e060(__int64 a1, __int64 a2, int a3)
       }
     }
     else {
-      fs_609140(v22, (__int64)"%f,%f,%f,%f",
-                         COERCE_FLOAT(*(_OWORD*)(v3 + v7)),
-                         COERCE_FLOAT(HIDWORD(*(_QWORD*)(v3 + v7))),
-                         COERCE_FLOAT(*(_QWORD*)(v3 + v7 + 8)),
-                         COERCE_FLOAT(DWORD3(*(_OWORD*)(v3 + v7))));
+      fs_609140(v22, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(v3 + v7)),
+                COERCE_FLOAT(HIDWORD(*(_QWORD*)(v3 + v7))),
+                COERCE_FLOAT(*(_QWORD*)(v3 + v7 + 8)),
+                COERCE_FLOAT(DWORD3(*(_OWORD*)(v3 + v7))));
       if ((v27_.v27[0] & 1) == 0) {
         goto LABEL_2;
       }
@@ -2598,7 +2602,8 @@ void game_gmap_151e8b0(float* a1, __int64 a2, char a3)
 
   v6 = a1 + 84;
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "MIN_SIZE", 8u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "MIN_SIZE", 8u);
   if ((v41[0] & 1) != 0) {
     v7 = (const char*)v41[2];
   }
@@ -2642,7 +2647,8 @@ void game_gmap_151e8b0(float* a1, __int64 a2, char a3)
   }
 LABEL_19:
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "MID_SIZE", 8u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "MID_SIZE", 8u);
   if ((v41[0] & 1) != 0) {
     v11 = (const char*)v41[2];
   }
@@ -2687,7 +2693,8 @@ LABEL_19:
   }
 LABEL_37:
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "MAX_SIZE", 8u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "MAX_SIZE", 8u);
   if ((v41[0] & 1) != 0) {
     v16 = (const char*)v41[2];
   }
@@ -2732,7 +2739,8 @@ LABEL_37:
   }
 LABEL_55:
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "PERIOD", 6u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "PERIOD", 6u);
   if ((v41[0] & 1) != 0) {
     v21 = (const char*)v41[2];
   }
@@ -2777,7 +2785,8 @@ LABEL_55:
   }
 LABEL_73:
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "MIN_SIZE_SMALL", 0xEu);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "MIN_SIZE_SMALL", 0xEu);
   if ((v41[0] & 1) != 0) {
     v26 = (const char*)v41[2];
   }
@@ -2822,7 +2831,8 @@ LABEL_73:
   }
 LABEL_91:
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "MID_SIZE_SMALL", 0xEu);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "MID_SIZE_SMALL", 0xEu);
   if ((v41[0] & 1) != 0) {
     v31 = (const char*)v41[2];
   }
@@ -2867,7 +2877,8 @@ LABEL_91:
   }
 LABEL_109:
   strcpy((char*)v41, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v41, "MAX_SIZE_SMALL", 0xEu);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v41, "MAX_SIZE_SMALL", 0xEu);
   if ((v41[0] & 1) != 0) {
     v36 = (const char*)v41[2];
   }
@@ -2938,7 +2949,8 @@ void game_gmap_151efe0(float* a1, __int64 a2, char a3)
 
   v6 = a1 + 91;
   strcpy((char*)v26, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, "NONE", 4u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v26, "NONE", 4u);
   if ((v26[0] & 1) != 0) {
     v7 = (const char*)v26[2];
   }
@@ -2982,7 +2994,8 @@ void game_gmap_151efe0(float* a1, __int64 a2, char a3)
   }
 LABEL_19:
   strcpy((char*)v26, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, "SMALL", 5u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v26, "SMALL", 5u);
   if ((v26[0] & 1) != 0) {
     v11 = (const char*)v26[2];
   }
@@ -3027,7 +3040,8 @@ LABEL_19:
   }
 LABEL_37:
   strcpy((char*)v26, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, "NORMAL", 6u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v26, "NORMAL", 6u);
   if ((v26[0] & 1) != 0) {
     v16 = (const char*)v26[2];
   }
@@ -3072,7 +3086,8 @@ LABEL_37:
   }
 LABEL_55:
   strcpy((char*)v26, "(CursorSpotAnimation_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, "LARGE", 5u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v26, "LARGE", 5u);
   if ((v26[0] & 1) != 0) {
     v21 = (const char*)v26[2];
   }
@@ -3173,7 +3188,8 @@ void game_gmap_151f430(__int64 a1, __int64 a2, char a3)
   v6 = (float*)(a1 + 380);
   LOBYTE(v51[0]) = 22;
   strcpy((char*)v51 + 1, "RouteBlink_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "PERIOD", 6u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "PERIOD", 6u);
   if ((v51[0] & 1) != 0) {
     v7 = (const char*)v51[2];
   }
@@ -3218,7 +3234,8 @@ void game_gmap_151f430(__int64 a1, __int64 a2, char a3)
 LABEL_19:
   LOBYTE(v51[0]) = 22;
   strcpy((char*)v51 + 1, "RouteBlink_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "MIN_SIZE", 8u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "MIN_SIZE", 8u);
   if ((v51[0] & 1) != 0) {
     v11 = (const char*)v51[2];
   }
@@ -3264,7 +3281,8 @@ LABEL_19:
 LABEL_37:
   LOBYTE(v51[0]) = 22;
   strcpy((char*)v51 + 1, "RouteBlink_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "MAX_SIZE", 8u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "MAX_SIZE", 8u);
   if ((v51[0] & 1) != 0) {
     v16 = (const char*)v51[2];
   }
@@ -3309,7 +3327,8 @@ LABEL_37:
   }
 LABEL_55:
   strcpy((char*)v51, " RouteBlinkColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "RANGE_MIN", 9u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "RANGE_MIN", 9u);
   if ((v51[0] & 1) != 0) {
     v21 = (const char*)v51[2];
   }
@@ -3337,11 +3356,10 @@ LABEL_55:
     }
   }
   else {
-    fs_609140(v22, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 400)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 400))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 408)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 400))));
+    fs_609140(v22, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 400)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 400))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 408)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 400))));
     if ((v51[0] & 1) == 0) {
       goto LABEL_69;
     }
@@ -3356,7 +3374,8 @@ LABEL_55:
   }
 LABEL_69:
   strcpy((char*)v51, " RouteBlinkColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "RANGE_MAX", 9u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "RANGE_MAX", 9u);
   if ((v51[0] & 1) != 0) {
     v26 = (const char*)v51[2];
   }
@@ -3384,11 +3403,10 @@ LABEL_69:
     }
   }
   else {
-    fs_609140(v27, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 416)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 416))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 424)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 416))));
+    fs_609140(v27, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 416)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 416))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 424)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 416))));
     if ((v51[0] & 1) == 0) {
       goto LABEL_83;
     }
@@ -3403,7 +3421,8 @@ LABEL_69:
   }
 LABEL_83:
   strcpy((char*)v51, " RouteBlinkColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "ROUTE_MIN", 9u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "ROUTE_MIN", 9u);
   if ((v51[0] & 1) != 0) {
     v31 = (const char*)v51[2];
   }
@@ -3431,11 +3450,10 @@ LABEL_83:
     }
   }
   else {
-    fs_609140(v32, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 432)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 432))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 440)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 432))));
+    fs_609140(v32, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 432)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 432))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 440)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 432))));
     if ((v51[0] & 1) == 0) {
       goto LABEL_97;
     }
@@ -3450,7 +3468,8 @@ LABEL_83:
   }
 LABEL_97:
   strcpy((char*)v51, " RouteBlinkColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "ROUTE_MAX", 9u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "ROUTE_MAX", 9u);
   if ((v51[0] & 1) != 0) {
     v36 = (const char*)v51[2];
   }
@@ -3478,11 +3497,10 @@ LABEL_97:
     }
   }
   else {
-    fs_609140(v37, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 448)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 448))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 456)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 448))));
+    fs_609140(v37, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 448)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 448))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 456)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 448))));
     if ((v51[0] & 1) == 0) {
       goto LABEL_111;
     }
@@ -3497,7 +3515,8 @@ LABEL_97:
   }
 LABEL_111:
   strcpy((char*)v51, " RouteBlinkColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "DESTINATION_MIN", 0xFu);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "DESTINATION_MIN", 0xFu);
   if ((v51[0] & 1) != 0) {
     v41 = (const char*)v51[2];
   }
@@ -3525,11 +3544,10 @@ LABEL_111:
     }
   }
   else {
-    fs_609140(v42, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 464)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 464))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 472)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 464))));
+    fs_609140(v42, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 464)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 464))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 472)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 464))));
     if ((v51[0] & 1) == 0) {
       goto LABEL_125;
     }
@@ -3544,7 +3562,8 @@ LABEL_111:
   }
 LABEL_125:
   strcpy((char*)v51, " RouteBlinkColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, "DESTINATION_MAX", 0xFu);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v51, "DESTINATION_MAX", 0xFu);
   if ((v51[0] & 1) != 0) {
     v46 = (const char*)v51[2];
   }
@@ -3572,11 +3591,10 @@ LABEL_125:
     }
   }
   else {
-    fs_609140(v47, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 480)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 480))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 488)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 480))));
+    fs_609140(v47, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 480)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 480))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 488)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 480))));
     if ((v51[0] & 1) == 0) {
       return;
     }
@@ -3629,7 +3647,8 @@ void game_gmap_1520420(__int64 a1, __int64 a2, char a3)
   v6 = (float*)(a1 + 596);
   LOBYTE(v31[0]) = 22;
   strcpy((char*)v31 + 1, "TargetLine_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v31, "UV_SPEED", 8u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v31, "UV_SPEED", 8u);
   if ((v31[0] & 1) != 0) {
     v7 = (const char*)v31[2];
   }
@@ -3674,7 +3693,8 @@ void game_gmap_1520420(__int64 a1, __int64 a2, char a3)
 LABEL_19:
   LOBYTE(v31[0]) = 22;
   strcpy((char*)v31 + 1, "TargetLine_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v31, "WIDTH", 5u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v31, "WIDTH", 5u);
   if ((v31[0] & 1) != 0) {
     v11 = (const char*)v31[2];
   }
@@ -3720,7 +3740,8 @@ LABEL_19:
 LABEL_37:
   LOBYTE(v31[0]) = 22;
   strcpy((char*)v31 + 1, "TargetLine_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v31, "OFFSET", 6u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v31, "OFFSET", 6u);
   if ((v31[0] & 1) != 0) {
     v16 = (const char*)v31[2];
   }
@@ -3765,7 +3786,8 @@ LABEL_37:
   }
 LABEL_55:
   strcpy((char*)v31, " TargetLineColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v31, "ALPHA", 5u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v31, "ALPHA", 5u);
   if ((v31[0] & 1) != 0) {
     v21 = (const char*)v31[2];
   }
@@ -3789,11 +3811,10 @@ LABEL_55:
     }
   }
   else {
-    fs_609140(v22, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 608)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 608))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 616)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 608))));
+    fs_609140(v22, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 608)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 608))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 616)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 608))));
     if ((v31[0] & 1) == 0) {
       goto LABEL_69;
     }
@@ -3808,7 +3829,8 @@ LABEL_55:
   }
 LABEL_69:
   strcpy((char*)v31, " TargetLineColor_");
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v31, "ADD", 3u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v31, "ADD", 3u);
   if ((v31[0] & 1) != 0) {
     v26 = (const char*)v31[2];
   }
@@ -3832,11 +3854,10 @@ LABEL_69:
     }
   }
   else {
-    fs_609140(v27, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 624)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 624))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 632)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 624))));
+    fs_609140(v27, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 624)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 624))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 632)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 624))));
     if ((v31[0] & 1) == 0) {
       return;
     }
@@ -5062,7 +5083,7 @@ LABEL_8:
                                                     "=r"));
                                 if (v76 != 0) {
                                   game_156c910(v76, "%d", 1,
-                                                      (unsigned int)v330),
+                                               (unsigned int)v330),
                                       v126 = COERCE_AS(
                                           __typeof__(v126),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -5343,8 +5364,7 @@ LABEL_8:
         v341_.v359 = 8;
         v341_.v345 = -65529;
         v341_.v346 = -65528;
-        v151 = task_a4dbe0(v150, "MID_Gmap_SpotInfo_Explore", 0,
-                                  &v341_.v341),
+        v151 = task_a4dbe0(v150, "MID_Gmap_SpotInfo_Explore", 0, &v341_.v341),
         v126 = COERCE_AS(__typeof__(v126),
                          PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
         if (v151 != nullptr) {
@@ -5565,7 +5585,7 @@ LABEL_8:
                 v341_.v345 = -65529;
                 v341_.v346 = -65528;
                 v234 = task_a4dbe0(v233, "MID_Gmap_SpotInfo_Animal", 0,
-                                          &v341_.v341),
+                                   &v341_.v341),
                 v126 =
                     COERCE_AS(__typeof__(v126),
                               PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
@@ -5721,9 +5741,9 @@ LABEL_8:
         v341_.v359 = 8;
         v341_.v345 = -65529;
         v341_.v346 = -65528;
-        v210 = task_a4dbe0(
-            v209, "MID_Gmap_SpotInfo_Dungeon_Traverse_CanTraverse", 0,
-            &v341_.v341),
+        v210 =
+            task_a4dbe0(v209, "MID_Gmap_SpotInfo_Dungeon_Traverse_CanTraverse",
+                        0, &v341_.v341),
         v126 = COERCE_AS(__typeof__(v126),
                          PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
         if (v210 != nullptr) {
@@ -6466,9 +6486,9 @@ LABEL_8:
                 v341_.v359 = 8;
                 v341_.v345 = -65529;
                 v341_.v346 = -65528;
-                v115 = task_a4dbe0(
-                    v114, "MID_Gmap_SpotInfo_Recruit_OtherLegions", 0,
-                    &v341_.v341),
+                v115 =
+                    task_a4dbe0(v114, "MID_Gmap_SpotInfo_Recruit_OtherLegions",
+                                0, &v341_.v341),
                 v126 =
                     COERCE_AS(__typeof__(v126),
                               PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
@@ -6885,8 +6905,8 @@ LABEL_8:
                       v341_.v359 = 8;
                       v341_.v345 = -65529;
                       v341_.v346 = -65528;
-                      v133 = task_a4dbe0(v132, "MID_Sys_Unknown", 0,
-                                                &v341_.v341),
+                      v133 =
+                          task_a4dbe0(v132, "MID_Sys_Unknown", 0, &v341_.v341),
                       v126 = COERCE_AS(
                           __typeof__(v126),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
@@ -7004,7 +7024,7 @@ LABEL_8:
               v341_.v345 = -65529;
               v341_.v346 = -65528;
               v246 = task_a4dbe0(v245, "MID_Gmap_SpotInfo_Explore", 0,
-                                        &v341_.v341),
+                                 &v341_.v341),
               v126 = COERCE_AS(__typeof__(v126),
                                PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
               if (v246 != nullptr) {
@@ -7812,8 +7832,8 @@ void game_gmap_1659b80(__int64** a1)
   v147_.v164 = 8;
   v147_.v150 = -65529;
   v147_.v151 = -65528;
-  v108 = task_a4dbe0(v142, "MID_Gmap_SpotInfo_HellGate_Predicted", 0,
-                            &v147_.v147);
+  v108 =
+      task_a4dbe0(v142, "MID_Gmap_SpotInfo_HellGate_Predicted", 0, &v147_.v147);
   if ((GameHr_133f1d0((__int64)v19) & 1) == 0 && (v19[68] & 8) != 0) {
     v143 = GameHr_133f0c0((__int64)v19);
     v114 = "IconState_Miasma";
@@ -7911,8 +7931,9 @@ LABEL_70:
   memmove((__int64)v64, (__int64)v61, v63);
 LABEL_140:
   v64[v63] = 0;
-  v110 =
-      (unsigned __int8*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v145_.v145, "_Gate", 5u);
+  v110 = (unsigned __int8*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v145_.v145, "_Gate", 5u);
   if (&v147_.v147 != (__int128*)v110) {
     v111 = *v110;
     if ((v147_.v147 & 1) != 0) {
@@ -8075,21 +8096,17 @@ LABEL_84:
         GameHr_165af40((__int64)&v147_.v147, 1u);
         return;
       }
-      GameHr_165ad90((__int64)&v145_.v145, 0x11u,
-                          (__int64)&GameData_1bebb60);
+      GameHr_165ad90((__int64)&v145_.v145, 0x11u, (__int64)&GameData_1bebb60);
       GameHr_165ad90((__int64)&v145_.v145, 6u, (__int64)&GameData_1bebb60);
       GameHr_165ad90((__int64)&v145_.v145, 4u, (__int64)&GameData_1bebb60);
-      GameHr_165ad90((__int64)&v145_.v145, 0xCu,
-                          (__int64)GameData_1ab8d4c);
+      GameHr_165ad90((__int64)&v145_.v145, 0xCu, (__int64)GameData_1ab8d4c);
       GameHr_165ad90((__int64)&v145_.v145, 0, (__int64)GameData_1af8f56);
       GameHr_165ad90((__int64)&v145_.v145, 9u, (__int64)&GameData_1bebb60);
       GameHr_165ad90((__int64)&v145_.v145, 5u, (__int64)&GameData_1bebb60);
       GameHr_165ad90((__int64)&v145_.v145, 7u, (__int64)&GameData_1bebb60);
       GameHr_165ad90((__int64)&v145_.v145, 3u, (__int64)&GameData_1bebb60);
-      GameHr_165ad90((__int64)&v145_.v145, 0xAu,
-                          (__int64)&GameData_1bebb60);
-      GameHr_165ad90((__int64)&v145_.v145, 0xBu,
-                          (__int64)&GameData_1bebb60);
+      GameHr_165ad90((__int64)&v145_.v145, 0xAu, (__int64)&GameData_1bebb60);
+      GameHr_165ad90((__int64)&v145_.v145, 0xBu, (__int64)&GameData_1bebb60);
       v102 = 8;
       v101 = &GameData_1bebb60;
     }
@@ -8106,7 +8123,7 @@ LABEL_84:
       v100 = 0;
       do {
         GameHr_165ad90((__int64)&v145_.v145, 0,
-                            *(_QWORD*)(*(_QWORD*)(v98 + 40) + v100));
+                       *(_QWORD*)(*(_QWORD*)(v98 + 40) + v100));
         v100 += 8;
       } while (v99 != v100);
     }

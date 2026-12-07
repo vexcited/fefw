@@ -6,10 +6,8 @@ __int64 GameHr_126000(_QWORD);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameRoutine_a1efd0(__int64);
 __int64 GameRoutine_e0b20(__int64, __int64, __int64, __int64);
-__int64 Env_e1c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
-__int64 Wind_e59d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64 Env_e1c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Wind_e59d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -38,8 +36,8 @@ float snd_fnd_calcDistanceTo_alt1(float*,
 __int64 GameRoutine_126000_alt1(__int64) __asm__("GameHr_126000");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 void nn_diag_detail_AbortImpl_1a0a590_alt1() __asm__(
     "nn_diag_detail_AbortImpl_1a0a590");
 float snd_fnd_calcDistanceTo_alt2(float*, float*);

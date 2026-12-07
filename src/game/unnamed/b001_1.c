@@ -59,9 +59,11 @@ __int64 strncat_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD,
+                                                          _QWORD);
 __int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(
+    _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os13FinalizeEventEPNS0_9EventTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11SignalEventEPNS0_9EventTypeE_plt(_QWORD);
 float powf_plt(float, float);
@@ -4189,7 +4191,8 @@ __int64 GameHr_280190(__int64 result)
 __int64 GameHr_2828d0(__int64 a1)
 {
   *(_QWORD*)a1 = GameData_2135250 + 2;
-  _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(a1 + 8, 0, 0);
+  _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(a1 + 8,
+                                                                        0, 0);
   *(_QWORD*)(a1 + 48) = 0;
   *(_DWORD*)(a1 + 64) = 0;
   *(_BYTE*)(a1 + 68) = 0;

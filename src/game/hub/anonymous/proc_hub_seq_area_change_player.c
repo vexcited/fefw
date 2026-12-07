@@ -1249,7 +1249,8 @@ __int64 ProcHubSeqAreaChangePlayer_Destructor(__int64 a1)
   v2 = *(_QWORD*)(a1 + 168);
   if (v2 != 0) {
     HubCharacterNatives_ceca80(*(_QWORD*)(v2 + 24), 0x20000, 0);
-    HubCharacterNatives_ceca80(*(_QWORD*)(*(_QWORD*)(a1 + 168) + 24LL), 4096, 0);
+    HubCharacterNatives_ceca80(*(_QWORD*)(*(_QWORD*)(a1 + 168) + 24LL), 4096,
+                               0);
   }
   game_d8cf60(GameData_21f3cb8);
   v3 = *(_QWORD*)(a1 + 152);

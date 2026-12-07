@@ -206,8 +206,7 @@ __int64 Impl_Unknown7_1337600(__int64 result, __int64 a2)
   *(_DWORD*)(a2 + 20) = v6 + 1;
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v6) = v5 >> 11;
   v7 = *(__int64**)(result + 48);
-  for (i = *(__int64**)(result + 56); v7 != i;
-       result = Spot_132b230(v10, a2)) {
+  for (i = *(__int64**)(result + 56); v7 != i; result = Spot_132b230(v10, a2)) {
     v9 = *(int*)(a2 + 20);
     v10 = *v7++;
     v11 = *(_DWORD*)(v10 + 96);

@@ -10,7 +10,8 @@ extern __int64 game_GameModeData_instance_;
 __int64 ProcHotelMenu_Unknown141(__int64 a1);
 __int64 ProcHotelMenu_Unknown8(__int64 a1);
 void game_facility_anonymous_ProcHotelMenu_CreateBind_closure_Invoke();
-__int64 GameRoutine_15f3480_alt1(_QWORD) __asm__("game_facility_anonymous_15f3480");
+__int64
+    GameRoutine_15f3480_alt1(_QWORD) __asm__("game_facility_anonymous_15f3480");
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 __int64 game_menu_BasicMenu_Unknown96(__int64);
 __int64 ProcHotelMenu_Unknown96(_QWORD* a1);

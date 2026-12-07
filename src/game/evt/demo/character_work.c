@@ -25,7 +25,8 @@ __int64 game_evt_demo_CharacterWork_CharacterWork_lambda0_DeletingDestructor(
 _QWORD* game_evt_demo_CharacterWork_CharacterWork_lambda0_Clone(__int64 a1);
 _QWORD* game_evt_demo_CharacterWork_Equip_lambda0_CloneInto(_QWORD* result,
                                                             _QWORD* a2);
-__int64 llvm_libcxx_21_libcxx_include___vector_a59220(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_a59220(_QWORD, _QWORD, _QWORD,
+                                                      _QWORD);
 __int64 strlen(_QWORD);
 extern _UNKNOWN* GameData_212ec88;
 extern int* GameData_212ec80;

@@ -712,8 +712,7 @@ _QWORD* hub_ui_GainGoldFund(unsigned int a1)
         } while (v11 != 0);
         v25 = v22_.v22;
         *(_DWORD*)(GameHr_d8bae0(v10 + 424, v22_.v22,
-                                      std___1_piecewise_construct_ptr, &v25,
-                                      &v24) +
+                                 std___1_piecewise_construct_ptr, &v25, &v24) +
                    56) = v12;
       }
     }

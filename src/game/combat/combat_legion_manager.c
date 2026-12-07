@@ -1147,8 +1147,8 @@ __int64 CombatLegionManager_e2c0e0(__int64 result)
           else {
             v6 = 0;
           }
-          result = game_map_17cece0(*(_QWORD*)(GameData_21ed090 + v5), v3,
-                                       v6, 1, 0);
+          result =
+              game_map_17cece0(*(_QWORD*)(GameData_21ed090 + v5), v3, v6, 1, 0);
         }
       }
     }
@@ -1830,8 +1830,7 @@ __int64 CombatLegionManager_e2cca0()
           if ((GameData_21d92e0 & 0xFFFFFFFE) != 2) {
             result = *(_QWORD*)(*(_QWORD*)(v0 + 40) + 112LL);
             if (result != 0) {
-              result =
-                  GameHr_e5ccc0((*(_QWORD*)(*(_QWORD*)(v0 + 40) + 112LL)));
+              result = GameHr_e5ccc0((*(_QWORD*)(*(_QWORD*)(v0 + 40) + 112LL)));
             }
           }
           v4 = *(_QWORD*)(v0 + 16);
@@ -2029,8 +2028,7 @@ __int64 CombatLegionManager_e2cfa0(__int64 result, __int64 a2)
       *(_DWORD*)(a2 + 116) = v8;
       *(_DWORD*)(a2 + 120) = (_DWORD)v6;
       v16 = *(__int64**)(a2 + 88);
-      for (i = *(__int64**)(a2 + 96); v16 != i;
-           result = GameHr_e404c0(v18)) {
+      for (i = *(__int64**)(a2 + 96); v16 != i; result = GameHr_e404c0(v18)) {
         v18 = *v16++;
       }
     }
@@ -5260,13 +5258,11 @@ __int64 game_combat_CombatLegionManager_SetDieCamera_lambda0_Invoke(__int64 a1,
   v2 = *(_QWORD*)(*(_QWORD*)a2 + 136LL);
   v3 = *(_QWORD*)(*(_QWORD*)a2 + 144LL);
   if (v3 == 0) {
-    return game_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0,
-                              64);
+    return game_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0, 64);
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
                             memory_order_relaxed);
-  result =
-      game_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0, 64);
+  result = game_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0, 64);
   if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);

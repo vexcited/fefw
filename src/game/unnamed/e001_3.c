@@ -16,8 +16,7 @@ __attribute__((swiftcall)) void game_127cec0(PSEUDO_X8, _QWORD, _QWORD);
 
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 
-__int64 GameHr_6c3050(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
+__int64 GameHr_6c3050(__int64, __int64, __int64, __int64, __int64, __int64);
 
 __int64 game_6c51e0(__int64 result);
 

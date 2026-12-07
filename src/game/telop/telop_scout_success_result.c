@@ -56,8 +56,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_ProcInst_Register_alt1(__int64) __asm__("game_ProcInst_Register");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void GameRoutine_1374b10_alt1(__int64, int) __asm__("GameHr_1374b10");
-void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameHr_1378190");
+void GameRoutine_1378190_alt1(__int64, const char*) __asm__("GameHr_1378190");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void game_telop_TelopScoutSuccessResult_CreateBind_lambda0_Invoke(__int64 a1,
                                                                   __int64* a2);
@@ -189,11 +188,10 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
       if (v14 != 0) {
         v18 = (_BYTE*)v17[6];
         if (v18 != nullptr && *v18 != 0) {
-          result =
-              Manager_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v18);
+          result = Manager_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v18);
           if ((result & 1) != 0) {
             return Manager_136a920(ui_Manager_instance_ + 1264, v14, 0, 5,
-                                       v17[6]);
+                                   v17[6]);
           }
         }
       }

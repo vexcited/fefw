@@ -194,8 +194,8 @@ LABEL_25:
   }
   v11 = Dialog_16499c0(v6);
   if ((game_templates_156e270(v11) & 1) == 0) {
-    Dialog_1649e50(
-        v6, "MID_Restart_ReturnObelisk_Part3_Chapter1_Annotation", 1, 0);
+    Dialog_1649e50(v6, "MID_Restart_ReturnObelisk_Part3_Chapter1_Annotation", 1,
+                   0);
   }
   return 12;
 }

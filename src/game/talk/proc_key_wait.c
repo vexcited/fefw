@@ -124,8 +124,7 @@ void ProcKeyWait_Unknown2(__int64 a1)
   if (game_GameModeData_instance_ != 0) {
     v11 = game_GameVariableTable_Find(
         *(_QWORD**)(game_GameModeData_instance_ + 48), (unsigned __int64*)v10);
-    if (v11 != 0 && *(_DWORD*)(v11 + 32) == 1 &&
-        (GameHr_810e50() & 1) == 0 &&
+    if (v11 != 0 && *(_DWORD*)(v11 + 32) == 1 && (GameHr_810e50() & 1) == 0 &&
         *(float*)(a1 + 156) >= *(float*)(a1 + 152)) {
       goto LABEL_47;
     }

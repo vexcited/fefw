@@ -32,8 +32,7 @@ extern int GameData_2265730;
 extern int GameData_2265734;
 __int64 GmapUI_17bc0a0_alt1(_QWORD* a1) __asm__("GmapUI_17bc0a0");
 __int64 GameHr_1369e30(__int64, unsigned int);
-__int64 GameRoutine_1366260_alt1(const char*,
-                                 char) __asm__("game_1366260");
+__int64 GameRoutine_1366260_alt1(const char*, char) __asm__("game_1366260");
 __int64 GameRoutine_17be300_alt1(__int64) __asm__("game_17be300");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

@@ -108,7 +108,7 @@ __int64 gfxa_TaskGradationFilter_Impl_Impl(__int64 a1, __int64 a2)
   }
   v4 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 200, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v36);
+              (__int64)v36);
   *(_QWORD*)(a1 + 320) = game_615760(*(_QWORD*)(*v4 + 552), a1 + 200);
   if (v33_.v35 == &v33_.v33) {
     v5 = 4;

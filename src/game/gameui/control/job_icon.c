@@ -93,7 +93,7 @@ typedef __int64 GameAlign_1aec02e __attribute__((aligned(2)));
 extern GameAlign_1aec02e GameData_1aec02e;
 unsigned __int64 strlen(const char*);
 unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
-                                    unsigned __int64);
+                               unsigned __int64);
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -1278,8 +1278,8 @@ __int64 JobIcon_19a9fc0(__int64 result, __int64* a2)
         result = *a2;
         if (*a2 != 0) {
           result = game_gameui_control_18a6760(*a2, *(_QWORD**)(v2 + 1096),
-                                       *(_QWORD**)(v2 + 1088), 1,
-                                       *(_BYTE*)(v2 + 1109) == 2);
+                                               *(_QWORD**)(v2 + 1088), 1,
+                                               *(_BYTE*)(v2 + 1109) == 2);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

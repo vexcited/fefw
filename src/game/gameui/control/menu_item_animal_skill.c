@@ -10,8 +10,8 @@ __int64 MenuItemSkill_189a700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 MenuItemAnimalSkill_1893870(_QWORD* a1);
-__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                    _QWORD, _QWORD);
 __int64 GameHr_932360(_QWORD, _QWORD);
 __int64 GameHr_932460(_QWORD, _QWORD);
 extern __int64 GameData_21f1e08;

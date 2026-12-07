@@ -4,8 +4,8 @@
 
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
-__int64 game_zview_d24440(float, __int64, __int64, float32x4_t*,
-                           float32x4_t*, __int64);
+__int64 game_zview_d24440(float, __int64, __int64, float32x4_t*, float32x4_t*,
+                          __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_cf38d0();

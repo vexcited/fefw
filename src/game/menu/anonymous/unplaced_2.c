@@ -4,8 +4,7 @@
 
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_87dcb0(_QWORD* result, _QWORD*);
-__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*,
-                            unsigned __int64);
+__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*, unsigned __int64);
 __int64 GameHr_e98d00();
 __int64 GameHr_e98e00();
 __int64 GameRoutine_e98e40();

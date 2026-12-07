@@ -1354,8 +1354,7 @@ LABEL_24:
       *(float*)&v21 = -0x1.0000000000000p+0f;
     }
     if ((v124 & 1) != 0 && fabsf(*(float*)&v21) < 0x1.0000000000000p-23f) {
-      *(float*)&v21 =
-          sinf_plt(*(float*)(*(_QWORD*)(a1 + 8) + 480LL)),
+      *(float*)&v21 = sinf_plt(*(float*)(*(_QWORD*)(a1 + 8) + 480LL)),
       v321 = COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
     }
     v92 = *(_QWORD*)(a1 + 8);
@@ -1547,9 +1546,9 @@ LABEL_209:
       v154 = v154 - v158;
       if (!(v154 < v159)) {
       LABEL_230:
-        *(float*)&v21 = fmodf_plt(v154 + 0x1.921fb60000000p+1f,
-                                            0x1.921fb60000000p+2f) +
-                        -0x1.921fb60000000p+1f,
+        *(float*)&v21 =
+            fmodf_plt(v154 + 0x1.921fb60000000p+1f, 0x1.921fb60000000p+2f) +
+            -0x1.921fb60000000p+1f,
         v321 = COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
         if (!(*(float*)&v21 < -0x1.921fb60000000p+1f)) {
           v154 = *(float*)&v21;
@@ -2388,8 +2387,7 @@ LABEL_468:
       goto LABEL_690;
     }
   LABEL_691:
-    v512 = fmodf_plt(v508 + 0x1.921fb60000000p+1f,
-                               0x1.921fb60000000p+2f) +
+    v512 = fmodf_plt(v508 + 0x1.921fb60000000p+1f, 0x1.921fb60000000p+2f) +
            -0x1.921fb60000000p+1f,
     v321 = COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
     if (!(v512 < -0x1.921fb60000000p+1f)) {
@@ -2487,17 +2485,15 @@ LABEL_468:
         v487 = v487 / v485;
       }
       v484 = v524;
-      v488 =
-          (float)(fminf(
-                      fmaxf(powf_plt(
-                                0x1.0000000000000p+0f -
-                                    fabsf((float)(PSEUDO_UNFUSED(v521 * v487)) +
-                                          (float)(v520 * v486)),
-                                0x1.0000000000000p-1f),
-                            0x0.0p+0f),
-                      0x1.0000000000000p+0f) *
-                  0x1.0000000000000p-1f) +
-          0x1.0000000000000p-1f,
+      v488 = (float)(fminf(fmaxf(powf_plt(0x1.0000000000000p+0f -
+                                              fabsf((float)(PSEUDO_UNFUSED(
+                                                        v521 * v487)) +
+                                                    (float)(v520 * v486)),
+                                          0x1.0000000000000p-1f),
+                                 0x0.0p+0f),
+                           0x1.0000000000000p+0f) *
+                     0x1.0000000000000p-1f) +
+             0x1.0000000000000p-1f,
       v321 = COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
     }
     LANES128(v226).n128_f32[0] = v332 * v519;
@@ -3167,8 +3163,7 @@ LABEL_440:
             v439 = 0x0.0p+0f;
           }
           if (v438 != 0) {
-            v437 = fmodf_plt(**(float**)(v436 + 144),
-                                       0x1.99999a0000000p-3f),
+            v437 = fmodf_plt(**(float**)(v436 + 144), 0x1.99999a0000000p-3f),
             v321 =
                 COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
           }
@@ -3308,7 +3303,7 @@ LABEL_440:
       }
       v390 = v473 * (float)(v475 * 0x1.921fb60000000p+1f);
       v476 = fmodf_plt(*(float*)(*(_QWORD*)(a1 + 488) + 36LL) - v393,
-                                 0x1.921fb60000000p+2f),
+                       0x1.921fb60000000p+2f),
       v321 = COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
       if (!(v476 < 0x0.0p+0f)) {
         v477 = v476 + 0x0.0p+0f;

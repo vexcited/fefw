@@ -168,8 +168,7 @@ __int64 BasicMenu_16df7a0(__int64 result);
 __int64
 EventMemoryMenu_19e5e70_alt1(__int64*,
                              __int64) __asm__("EventMemoryMenu_19e5e70");
-__int64 GameRoutine_1840e20_alt1(__int64,
-                                 __int64) __asm__("GameHr_1840e20");
+__int64 GameRoutine_1840e20_alt1(__int64, __int64) __asm__("GameHr_1840e20");
 __int64 LayoutAccessor_1562ea0(__int64*, char*);
 bool LayoutAccessor_1563380(__int64*, __int64, char);
 int memcmp(__int64, __int64, unsigned __int64);
@@ -3178,8 +3177,7 @@ void game_facility_anonymous_EventMemoryMenu_ACall_closure0_Invoke()
       v4_.v4[1] = 2;
       v3[0] = "Out";
       v3[1] = 3;
-      *(_QWORD*)(v0 + 168) =
-          GameHr_173f310(v0, &v4_.v5, 1, v4_.v4, v3, -1.0);
+      *(_QWORD*)(v0 + 168) = GameHr_173f310(v0, &v4_.v5, 1, v4_.v4, v3, -1.0);
       if (v4_.v6 != 0) {
         std___1___shared_weak_count___release_weak(v4_.v6);
       }

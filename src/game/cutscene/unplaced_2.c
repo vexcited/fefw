@@ -1253,8 +1253,7 @@ LABEL_44:
   LABEL_48:
     (*(void (**)(__int64))(*f.v27 + v25))((__int64)f.v27);
   }
-  GameHr_634d80(*(_QWORD*)(*(_QWORD*)(a1 + 88) + 8LL),
-                     *(_QWORD*)(a1 + 88));
+  GameHr_634d80(*(_QWORD*)(*(_QWORD*)(a1 + 88) + 8LL), *(_QWORD*)(a1 + 88));
 LABEL_50:
   if (*(int*)(a1 + 4) <= 2) {
     v23 = 2;
@@ -1293,7 +1292,7 @@ __int64 game_cutscene_181a7e0(__int64 a1, char a2)
 
   if ((a2 & 1) != 0) {
     game_cutscene_180db80(*(__int64**)(a1 + 56), *(_QWORD*)(a1 + 48),
-                        *(_QWORD*)(a1 + 32));
+                          *(_QWORD*)(a1 + 32));
     v3 = *(_QWORD*)(a1 + 48);
     v21_.v21[0] = GameData_1fd7c18;
     v21_.v22 = v21_.v21;

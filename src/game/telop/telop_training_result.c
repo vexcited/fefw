@@ -590,8 +590,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
         *((_QWORD*)&v207 + 1) = 0xFFFF0006FFFF0005LL;
         v221 = 8;
         v208 = 0xFFFF0008FFFF0007LL;
-        v102 = task_a4dbe0(v101, "MID_Sys_Result_Msg_Skill_EXP_Up", 0,
-                                  &tag_);
+        v102 = task_a4dbe0(v101, "MID_Sys_Result_Msg_Skill_EXP_Up", 0, &tag_);
         if (v102 != nullptr) {
           v103 = (__int64)v102;
           v104 = ui_LayoutAccessor_FindTextBox(v198, (__int64)"T_Txt");

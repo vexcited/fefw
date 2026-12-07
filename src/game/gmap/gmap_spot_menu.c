@@ -1501,8 +1501,8 @@ __int64 GmapSpotMenu_Unknown133(__int64 a1)
         v3 = *(_QWORD*)(*GameData_212d728[0] + 8);
         GameRoutine_155e830(*(_QWORD*)(v3 + 16), 0);
         if (*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] != 0) {
-          GameHr_17b8f40(
-              *(_QWORD*)game_hub_ProgressEventView_instance__ptr[0], 1);
+          GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
+                         1);
         }
         result = game_gameui_Footer_instance_;
         v4 = *(_DWORD*)(v3 + 5856) & 0xFFFEFFFF;

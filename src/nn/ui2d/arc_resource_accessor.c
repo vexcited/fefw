@@ -373,8 +373,7 @@ __int64 nn_ui2d_573860(__int64 a1, _BYTE* a2, int a3,
     v9 = 0;
     do {
       v10 = strlen_plt((const char*)v44_.v44);
-      if (strncmp_plt((const char*)v13_.v13, (const char*)v44_.v44,
-                              v10) == 0) {
+      if (strncmp_plt((const char*)v13_.v13, (const char*)v44_.v44, v10) == 0) {
         v12 = 0;
         v11 = nn_ui2d_575670(a1 + 8, (unsigned int*)&v12, v9);
         a4(v11, SDWORDn(v12, sizeof(v12) / 4 - 1), v13_.v13, a5);

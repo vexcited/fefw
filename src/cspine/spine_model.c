@@ -1165,8 +1165,9 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
             v17[1] = 0;
           } while (v11 < a2[1]);
         }
-        v6 = ((__int64 (*)(__int64, __int64, _QWORD, _QWORD,
-                           __int64))RegionAttachment_1bc10)(v7, v5, a2[3], 0, 8);
+        v6 =
+            ((__int64 (*)(__int64, __int64, _QWORD, _QWORD,
+                          __int64))RegionAttachment_1bc10)(v7, v5, a2[3], 0, 8);
       }
       else {
         v18 = (*(__int64 (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);

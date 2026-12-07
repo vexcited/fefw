@@ -72,8 +72,7 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcGmapCycleExp_152f200(__int64 a1);
 __int64 BonusExpList_7ffb30_alt1(__int64) __asm__("BonusExpList_7ffb30");
-__int64 GameRoutine_7dbc20_alt1(unsigned __int64,
-                                int) __asm__("GameHr_7dbc20");
+__int64 GameRoutine_7dbc20_alt1(unsigned __int64, int) __asm__("GameHr_7dbc20");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -479,7 +478,7 @@ __int64 ProcGmapCycleExp_152f5f0(__int64 a1)
     game_gmap_1317f10(*(_QWORD*)(GameData_21f1658 + 16), v1 + 32);
   }
   return Camera_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
-                             *(_QWORD*)(GameData_21f1658 + 16) + 80LL, 0);
+                        *(_QWORD*)(GameData_21f1658 + 16) + 80LL, 0);
 }
 
 __int64 ProcGmapCycleExp_152f660(__int64 result)
@@ -492,7 +491,7 @@ __int64 ProcGmapCycleExp_152f660(__int64 result)
     v2 = GameData_212d708;
     game_gmap_1317f10(*(_QWORD*)(*GameData_212d708 + 16), v1 + 32);
     return Camera_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
-                               *(_QWORD*)(*v2 + 16) + 80LL, 0);
+                          *(_QWORD*)(*v2 + 16) + 80LL, 0);
   }
   return result;
 }

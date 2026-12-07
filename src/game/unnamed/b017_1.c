@@ -117,7 +117,8 @@ __int64 GameHr_1236b40(__int64);
 __int64 GameHr_1236ca0(__int64 result, __int64, _QWORD*);
 __int64 GameHr_1237500(__int64);
 __int64 GameHr_1237690(__int64);
-__int64 game_map_history_anonymous_1241280(__int64 result, unsigned __int64, int, int);
+__int64 game_map_history_anonymous_1241280(__int64 result, unsigned __int64,
+                                           int, int);
 _QWORD* GameRoutine_12418c0(_QWORD* result, unsigned __int64, int);
 __int64 GameHr_1241ea0(_QWORD, _QWORD);
 __int64 GameSubquestData_1258420(_QWORD);
@@ -125,9 +126,8 @@ void __attribute__((noreturn)) GameRoutine_1262a60(void);
 void __attribute__((noreturn)) GameRoutine_12653b0(void);
 void __attribute__((noreturn)) GameRoutine_1265540(void);
 __int64 GameRoutine_1266380(_QWORD, _QWORD, _QWORD);
-unsigned __int64* game_1268280(unsigned __int64* result,
-                                      unsigned __int64*, unsigned __int64,
-                                      __int64*, signed __int64);
+unsigned __int64* game_1268280(unsigned __int64* result, unsigned __int64*,
+                               unsigned __int64, __int64*, signed __int64);
 __int64 GameRoutine_1268b60(__int64 result, __int64*, int*, unsigned __int64,
                             __int64*, signed __int64);
 __int64 GameRoutine_1268e20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -2370,7 +2370,8 @@ LABEL_70:
   else if (a3 == 0) {
     result += 16;
   }
-  return (_QWORD*)game_map_history_anonymous_1241280((__int64)result, a2, a3, 1);
+  return (_QWORD*)game_map_history_anonymous_1241280((__int64)result, a2, a3,
+                                                     1);
 }
 
 _QWORD* GameHr_1241b60(_QWORD* result, unsigned __int8* a2)
@@ -2608,7 +2609,8 @@ __int64 GameHr_1253f20(__int64 result)
       if (*(_QWORD*)(*(_QWORD*)v6 + 200LL) == 0) {
         v9 = 56;
       }
-      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v6 + v9, (_QWORD)(v5));
+      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v6 + v9,
+                                                         (_QWORD)(v5));
       v2 = *(char**)(v3 + 152);
       v1 = *(char**)(v3 + 160);
     }
@@ -2664,7 +2666,8 @@ __int64 GameHr_1253f20(__int64 result)
           if (*(_QWORD*)(GameData_2265ee0 + 200) == 0) {
             v24 = 56;
           }
-          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(GameData_2265ee0 + v24, (_QWORD)(v14));
+          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+              GameData_2265ee0 + v24, (_QWORD)(v14));
         }
       }
       *(_QWORD*)(v3 + 184) = v10;
@@ -4348,7 +4351,7 @@ __int64 GameHr_126d590(__int64 result)
   }
   if ((*(_BYTE*)(result + 166) & 1) == 0) {
     return Cursor_730b20(GameData_21cd130, *(unsigned int*)(result + 152),
-                              *(unsigned int*)(result + 156));
+                         *(unsigned int*)(result + 156));
   }
   return result;
 }
@@ -4522,8 +4525,7 @@ LABEL_31:
           (unsigned int)(unsigned __int8)(*((_BYTE*)a2 + 8) -
                                           *(_BYTE*)(*GameData_212ce98[0] +
                                                     25))) {
-    result =
-        Cursor_730b20(*GameData_212cfc0[0], (unsigned int)*((char*)a2 + 7),
+    result = Cursor_730b20(*GameData_212cfc0[0], (unsigned int)*((char*)a2 + 7),
                            (unsigned int)*((char*)a2 + 8));
     goto LABEL_36;
   }
@@ -9245,8 +9247,7 @@ __int64 GameHr_12aa9b0(__int64 a1, __int64 a2, char a3)
   *(_BYTE*)(v15 + 2816) = 0;
   *(_DWORD*)(a1 + 2248) |= 0x20000u;
   GameHr_12a4d40(v14, a2);
-  if ((a3 & 1) == 0 ||
-      (unsigned int)AIThink_12a9e00((__int64 (**)())a1) == 0) {
+  if ((a3 & 1) == 0 || (unsigned int)AIThink_12a9e00((__int64 (**)())a1) == 0) {
     v16 = GameData_21cd108;
     *(_DWORD*)(GameData_21cd108 + 12) = *(char*)(*(_QWORD*)(a1 + 8) + 584LL);
     *(_DWORD*)(v16 + 16) = *(char*)(*(_QWORD*)(a1 + 8) + 585LL);
@@ -9464,10 +9465,9 @@ __int64 GameHr_12aad60(__int64 a1)
       }
       v28 = v27 + v26;
       v29 = v28 != 0 && v28 <= v3;
-      if (!v29 ||
-          (GameHr_747a00(*(_QWORD*)(*(_QWORD*)v20 + 8LL),
-                              (unsigned int)v21, (unsigned int)v12, v22, 0) &
-           1) == 0) {
+      if (!v29 || (GameHr_747a00(*(_QWORD*)(*(_QWORD*)v20 + 8LL),
+                                 (unsigned int)v21, (unsigned int)v12, v22, 0) &
+                   1) == 0) {
       LABEL_22:
         v19 = v23;
         v18 = v24;

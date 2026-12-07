@@ -281,8 +281,7 @@ __int64 GameHr_a2af90(void);
 __int64 game_fcfcc0(__int64, unsigned int, int, unsigned int, char);
 __int64 GameHr_897c00_alt1(__int64 result, __int64, unsigned __int64,
                            __int64*) __asm__("GameHr_897c00");
-__int64
-GameRoutine_11dec70_alt1(unsigned __int8*) __asm__("GameHr_11dec70");
+__int64 GameRoutine_11dec70_alt1(unsigned __int8*) __asm__("GameHr_11dec70");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 GameRoutine_896900_alt1(__int64 result, __int64, unsigned __int64,
                                 __int64*) __asm__("GameRoutine_896900");
@@ -2417,7 +2416,7 @@ __int64 GameHr_87f520(__int64 result, char a2)
   *(_BYTE*)(result + 311) = a2 & 1;
   if ((game_gmap_1536e70(5) & 1) != 0) {
     BladeResonance_14b8380(*(_QWORD*)(*(_QWORD*)GameData_212d748[0] + 8LL),
-                        a2 & 1);
+                           a2 & 1);
   }
   result = *(_QWORD*)(GameData_21f1628 + 16);
   if ((a2 & 1) != 0) {
@@ -3867,8 +3866,8 @@ __int64 GameHr_893dc0(__int64 result)
           else {
             v21 = 56;
           }
-          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v20 + v21,
-                                       (_QWORD)(*(_QWORD*)(v17 + 8 * v19)));
+          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+              *(_QWORD*)v20 + v21, (_QWORD)(*(_QWORD*)(v17 + 8 * v19)));
           v17 = v16[1];
           v18 = v16[2];
         }
@@ -6569,7 +6568,7 @@ __int64 GameHr_8a1ab0()
   GameData_21f1788 = 0;
   GameData_21f1790 = 0;
   return GameHr_2b0(GameRoutine_89a8a0, (__int64)&GameData_21f1788,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 GameHr_8a1ae0(__int64 result)
@@ -7988,8 +7987,8 @@ __int64 GameHr_8ae490(unsigned __int16* a1, __int64 a2, char a3)
         (unsigned int)*(unsigned __int8*)(v7 + 72) - 5 >= 2) {
       v14 = *(_DWORD*)(v7 + 336);
       if ((v14 & 1) == 0) {
-        if ((v14 & 2) == 0 || (v16 = *(_QWORD*)a1,
-                               (unsigned int)GameHr_1212820(&v16) != 1)) {
+        if ((v14 & 2) == 0 ||
+            (v16 = *(_QWORD*)a1, (unsigned int)GameHr_1212820(&v16) != 1)) {
           v4 |= 0x10u;
         }
       }

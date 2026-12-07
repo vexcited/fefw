@@ -61,11 +61,9 @@ __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16ef100(_QWORD*, const char*);
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameHr_16eb960");
-__int64
-GameRoutine_90dc20_alt1(__int64,
-                        unsigned __int64*) __asm__("GameHr_90dc20");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
+__int64 GameRoutine_90dc20_alt1(__int64,
+                                unsigned __int64*) __asm__("GameHr_90dc20");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

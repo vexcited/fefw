@@ -492,8 +492,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
           v49 = ((unsigned __int8)v209_.v214 & 1) != 0 ? (char*)v209_.v216
                                                        : (char*)&v209_.v214 + 1;
           v50 = (v47 & 1) != 0 ? v1[394] : (__int64 (**)())((char*)v1 + 3137);
-          if ((((unsigned int)memcmp_plt(v49, v50, v46) != 0) |
-               v37 & 1) == 0) {
+          if ((((unsigned int)memcmp_plt(v49, v50, v46) != 0) | v37 & 1) == 0) {
             goto LABEL_185;
           }
         }

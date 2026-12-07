@@ -8,7 +8,7 @@ __int64 GameHr_634d80(__int64, __int64);
 __int64 GameHr_a85710(__int64 result);
 __int64 GameHr_c380b0(__int64);
 __int64 GameHr_c4e8c0(_QWORD*, __int64, __int64, __int64, __int64, __int64,
-                           __int64, __int64, __int64, __int64, char);
+                      __int64, __int64, __int64, __int64, char);
 __int64 GameHr_c55ca0(_QWORD*);
 __int64 ObjectBuildCreate_c1b700(__int64, __int64, __int64, __int64, __int64,
                                  __int64, __int64, __int64, __int64);
@@ -444,8 +444,7 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
   else {
     v68 = v29[15];
   }
-  result =
-      GameHr_c4e8c0(v49, v59, v57, v64, v62, v67, v68, v50, a13, a14, 1),
+  result = GameHr_c4e8c0(v49, v59, v57, v64, v62, v67, v68, v50, a13, a14, 1),
   v40 = COERCE_AS(__typeof__(v40),
                   PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
   v50 = COERCE_AS(__typeof__(v50),

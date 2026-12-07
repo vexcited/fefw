@@ -60,8 +60,7 @@ __int64 ProcTheaterCastingUnitMenu_1929880(__int64 a1)
   v5_.v20 = 8;
   v5_.v6 = -65529;
   v5_.v7 = -65528;
-  return task_a4dbe0(v3, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
-                            v5_.v5);
+  return task_a4dbe0(v3, "MID_Menu_PlayerFacility_UnitSelect_Help", 0, v5_.v5);
 }
 
 #pragma GCC visibility pop

@@ -162,7 +162,7 @@ __int64 CombatSequenceImpl_10d4560(__int64 result, int* a2, float a3,
         *(float*)&a4 = *(float*)&a4 + 0x1.3333340000000p-2f;
       }
       v9 = GameHr_10a00a0(*(float*)(GameData_21d8778 + 72), a4,
-                               *(float*)(GameData_21d8778 + 76));
+                          *(float*)(GameData_21d8778 + 76));
       result = v8;
       v10 = a3 * (float)((float)(PSEUDO_UNFUSED((float)*(int*)(v6 + 80) *
                                                 0x1.1111120000000p-6f)) +

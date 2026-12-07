@@ -294,7 +294,7 @@ __int64 AnimLayerCtrlModule_ce3970(__int64 a1, __int64 a2, __int64 a3, int a4,
   __int64 v11;
 
   v6 = GameHr_d2a940(*(_QWORD*)(a1 + 32) + 72LL * a4, (__int64*)a2,
-                          (__int64*)a3, a5);
+                     (__int64*)a3, a5);
   v7 = *(_QWORD*)(a1 + 32) + 72LL * a4;
   if (*(_BYTE*)(v7 + 52) != 1) {
   LABEL_12:

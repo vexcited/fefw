@@ -206,7 +206,8 @@ __int64 GameHr_914cc0()
             else {
               v8 = 56;
             }
-            result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v5 + v8, v7);
+            result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+                *(_QWORD*)v5 + v8, v7);
           }
         }
         v2 = v4;

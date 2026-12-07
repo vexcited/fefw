@@ -35,7 +35,8 @@ __int64 FileStreamImpl_2b3740_alt1(_QWORD, _QWORD, _QWORD,
                                    _QWORD) __asm__("FileStreamImpl_2b3740");
 __int64 FileStreamImpl_2b37d0_alt1(_QWORD, _QWORD, _QWORD,
                                    _QWORD) __asm__("FileStreamImpl_2b37d0");
-__int64 nn_atk_detail_fnd_2b3fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_atk_detail_fnd_2b3fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                 _QWORD);
 __int64 GameHr_2b4480(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 FileStreamImpl_Unknown4(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 FileStreamImpl_Unknown5(__int64 a1, __int64 a2, __int64 a3, __int64 a4);

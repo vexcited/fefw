@@ -36,8 +36,8 @@ __int64 WaveReader_Unknown18();
 __int64 WaveReader_Unknown20(__int64 a1);
 __int64 GameRoutine_190260_alt1(unsigned __int8*, unsigned __int8*,
                                 unsigned __int64) __asm__("GameHr_190260");
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 
 __int64 WaveReader_Destructor(__int64 a1)
 {

@@ -23,10 +23,9 @@ __int64 DisposFile_6bbce0(__int64 result, __int64 a2);
 __int64 DisposFile_Unknown5_alt1() __asm__("DisposFile_Unknown5");
 __int64 DisposFile_6bc0a0();
 _QWORD* DisposFile_6bc220(__int64 a1);
-__int64 GameHr_6be180(__int64 result, __int64*, unsigned __int64,
-                           __int64*);
+__int64 GameHr_6be180(__int64 result, __int64*, unsigned __int64, __int64*);
 char* GameHr_6be500(char* result, char*, char*, __int64, __int64, __int64,
-                         __int64);
+                    __int64);
 char* DisposFile_6bde00(char* result, char* a2, unsigned __int64 a3,
                         __int64* a4, __int64 a5);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -1230,11 +1229,10 @@ char* DisposFile_6bde00(char* result, char* a2, unsigned __int64 a3,
       if ((__int64)a3 <= a5) {
         v32 = result;
         v34 = a4;
-        GameHr_6be180((__int64)result, (__int64*)&result[8 * v26], a3 >> 1,
-                           a4);
+        GameHr_6be180((__int64)result, (__int64*)&result[8 * v26], a3 >> 1, a4);
         v35 = &v34[v26];
-        result = (char*)GameHr_6be180((__int64)&v32[8 * v26], (__int64*)a2,
-                                           v28, v35);
+        result = (char*)GameHr_6be180((__int64)&v32[8 * v26], (__int64*)a2, v28,
+                                      v35);
         v36 = &v34[a3];
         v37 = v35;
         while (v37 != v36) {
@@ -1302,8 +1300,7 @@ char* DisposFile_6bde00(char* result, char* a2, unsigned __int64 a3,
         v29 = result;
         DisposFile_6bde00(result, (__int64*)&result[8 * v26], a3 >> 1, a4, a5);
         DisposFile_6bde00(&v29[8 * v26], (__int64*)a2, v28, a4, a5);
-        return GameHr_6be500(v29, &v29[8 * v26], a2, v26, v28, (__int64)a4,
-                                  a5);
+        return GameHr_6be500(v29, &v29[8 * v26], a2, v26, v28, (__int64)a4, a5);
       }
     }
     else if (result != a2) {

@@ -445,10 +445,10 @@ LABEL_26:
     }
     v15 = *(_QWORD*)(v14 + 8LL * a2);
     if (v15 != 0) {
-      return GameHr_6b94d0(
-          v15, game_GameModeData_instance_ != 0
-                   ? *(_BYTE*)(game_GameModeData_instance_ + 13)
-                   : 0);
+      return GameHr_6b94d0(v15,
+                           game_GameModeData_instance_ != 0
+                               ? *(_BYTE*)(game_GameModeData_instance_ + 13)
+                               : 0);
     }
   }
   return 0;

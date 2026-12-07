@@ -66,9 +66,8 @@ __int64 SoundActorNX_Unknown5(__int64 a1, __int64 a2, __int64 a3)
                                    *(unsigned int*)(a2 + 8),
                                    *(_QWORD*)(a2 + 16))) &
        1) != 0) {
-    v9 = GameHr_27cc40(*(_QWORD*)(a1 + 48), a2 + 32,
-                            *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16),
-                            a3 + 8);
+    v9 = GameHr_27cc40(*(_QWORD*)(a1 + 48), a2 + 32, *(unsigned int*)(a2 + 24),
+                       *(_QWORD*)(a2 + 16), a3 + 8);
     v10 = v9;
   }
   else {

@@ -111,8 +111,7 @@ void UnitTroopListMenu_17932c0(__int64* result, __int64* a2, __int64 a3,
 __int64* UnitTroopListMenu_1793f10(__int64* result, __int64* a2, __int64* a3,
                                    __int64* a4);
 bool UnitTroopListMenu_17940a0(__int64 a1, __int64* a2);
-__int64 GameRoutine_15b75f0_alt1(__int64,
-                                 __int64) __asm__("ui_game_15b75f0");
+__int64 GameRoutine_15b75f0_alt1(__int64, __int64) __asm__("ui_game_15b75f0");
 __int64 GameRoutine_682660_alt1(unsigned __int8) __asm__("GameHr_682660");
 __int64
 UnitTroopListMenu_17932c0_alt1(__int64 result, _QWORD*, __int64,

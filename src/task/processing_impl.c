@@ -24,9 +24,9 @@ _QWORD* Processing_1998de0_alt1(_QWORD* result) __asm__("Processing_1998de0");
 __int64 Processing_199a300(__int64 a1);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_19910e0_alt1(__int64) __asm__("gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects");
-__int64 GameRoutine_1999d60_alt1(__int64,
-                                 __int64) __asm__("gfxa_1999d60");
+__int64 GameRoutine_19910e0_alt1(__int64) __asm__(
+    "gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects");
+__int64 GameRoutine_1999d60_alt1(__int64, __int64) __asm__("gfxa_1999d60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

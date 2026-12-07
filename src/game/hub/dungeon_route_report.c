@@ -797,14 +797,14 @@ void game_hub_DungeonRouteReport_Update_lambda1_Invoke(__int64 a1, __int64 a2,
                 v21[2] = v83;
                 LANES128(v21[3]).n128_f32[0] =
                     (float)(atan2f_plt(*(long double*)&v79,
-                                                LANES128(v79).n128_f32[2]) *
+                                       LANES128(v79).n128_f32[2]) *
                             0x1.ca5dc20000000p+5f) +
                     0x1.6800000000000p+7f;
                 LODWORD(v84) = LANES128(f_.v90).n128_u32[1];
-                v85 = atan2f_plt(
-                          v84, sqrtf(vmuls_lane_f32(v81, f_.v90, 2) +
-                                     (float)(LANES128(f_.v90).n128_f32[0] *
-                                             LANES128(f_.v90).n128_f32[0]))) *
+                v85 = atan2f_plt(v84,
+                                 sqrtf(vmuls_lane_f32(v81, f_.v90, 2) +
+                                       (float)(LANES128(f_.v90).n128_f32[0] *
+                                               LANES128(f_.v90).n128_f32[0]))) *
                       0x1.ca5dc20000000p+5f;
                 v14 = 0x1.8000000000000p-1f;
                 v30 = 0x1.0000000000000p+0f;

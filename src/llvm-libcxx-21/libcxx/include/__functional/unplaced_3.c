@@ -3311,8 +3311,8 @@ __int64 llvm_libcxx_21_libcxx_include___functional_b99ae0(__int64 a1,
   v19 = vsubq_f32(COERCE_AS(float32x4_t, 0), v18[25]);
   v75_.v82 = vsubq_f32(COERCE_AS(float32x4_t, 0), v17[3]);
   v75_.v83 = v19;
-  v20 = (float32x4_t*)GameHr_b3f6c0(
-      (float32x4_t*)LANES128(v18[37]).n128_u64, "Sun"),
+  v20 = (float32x4_t*)GameHr_b3f6c0((float32x4_t*)LANES128(v18[37]).n128_u64,
+                                    "Sun"),
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v13 = COERCE_AS(__typeof__(v13),
@@ -4261,8 +4261,7 @@ void llvm_libcxx_21_libcxx_include___functional_e93140(__int64 a1)
                       else {
                         v213 = (char*)&GameData_221b408 + 1;
                       }
-                      if (memcmp_plt((__int64)v213, (__int64)v209,
-                                              v212) == 0) {
+                      if (memcmp_plt((__int64)v213, (__int64)v209, v212) == 0) {
                         v207 = *v208;
                       }
                     }
@@ -6325,8 +6324,7 @@ bool llvm_libcxx_21_libcxx_include___functional_120b2e0(__int64 a1, _DWORD* a2,
         }
         v94 =
             *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)v78 + 12880LL) + v83 + 64);
-        if ((GameHr_747a00(v84, v80, v96, v103, 0) & 1) != 0 &&
-            v94 <= v77) {
+        if ((GameHr_747a00(v84, v80, v96, v103, 0) & 1) != 0 && v94 <= v77) {
           v85 = v103;
           v86 = v95;
           v87 = v96;

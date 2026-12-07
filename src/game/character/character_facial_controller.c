@@ -191,11 +191,9 @@ void game_character_CharacterFacialController_Startup(__int64 a1)
                       : (v11 = v10 >> 1),
                   v11 != 0)) {
     v12 = *(_QWORD*)(v5 + 1384);
-    if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 &&
-        GameHr_ad7390((_QWORD*)v12)) {
+    if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 && GameHr_ad7390((_QWORD*)v12)) {
       v13 = *(_QWORD*)(v5 + 1384);
-      if (*(_BYTE*)(v13 + 165) == 1 &&
-          GameHr_ad7390(*(_QWORD**)(v5 + 1384))) {
+      if (*(_BYTE*)(v13 + 165) == 1 && GameHr_ad7390(*(_QWORD**)(v5 + 1384))) {
         v14 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v13 + 8) + 592LL));
         if (v14 != 0) {
           v15 = *(_QWORD*)(a1 + 32);
@@ -972,8 +970,7 @@ void CharacterFacialController_Unknown5(__int64 a1)
     v7 = 0x1.0000000000000p+0f;
     if (!(v4 >= 0x1.0000000000000p+0f)) {
       v7 = 0x1.0000000000000p+0f -
-           powf_plt(0x1.0000000000000p+0f - v4,
-                               v2 * 0x1.df851e0000000p+4f);
+           powf_plt(0x1.0000000000000p+0f - v4, v2 * 0x1.df851e0000000p+4f);
       v3 = *(float*)(a1 + 104);
     }
   }
@@ -1045,8 +1042,8 @@ LABEL_37:
     v17 = 0x0.0p+0f;
     if ((v16 & 1) != 0) {
       v18 = GameHr_a1b580(a1 + 272,
-                               *(float*)(*(_QWORD*)GameData_212d270 + 360LL) *
-                                   0x1.1111120000000p-6f);
+                          *(float*)(*(_QWORD*)GameData_212d270 + 360LL) *
+                              0x1.1111120000000p-6f);
       v17 = 0x0.0p+0f;
       if (v18 != nullptr) {
         v17 = v18[1] * 0x1.8000000000000p+2f;
@@ -1146,8 +1143,7 @@ LABEL_37:
         goto LABEL_80;
       }
       v45 = 0x1.0000000000000p+0f -
-            powf_plt(0x1.0000000000000p+0f - v44,
-                                v15 * 0x1.df851e0000000p+4f);
+            powf_plt(0x1.0000000000000p+0f - v44, v15 * 0x1.df851e0000000p+4f);
       if (v45 <= 0x0.0p+0f) {
         goto LABEL_80;
       }

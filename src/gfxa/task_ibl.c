@@ -136,9 +136,8 @@ __int64 (***gfxa_TaskIBL_Worker_Worker(_QWORD* a1, __int64 a2, int a3))()
     ((void (*)(__int64 (***)(void), _QWORD*))(*v23_.v25)[6])(v23_.v25, v26);
   }
   v20 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 7),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v26);
+  game_604060((__int64)(a1 + 7), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v26);
   a1[22] = game_615760(*(_QWORD*)(*v20 + 552), (__int64)(a1 + 7));
   result = v23_.v25;
   if (v23_.v25 == &v23_.v23) {

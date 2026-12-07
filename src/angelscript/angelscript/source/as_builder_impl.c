@@ -180,8 +180,8 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
       if (*(_DWORD*)(a1 + 256) != 0) {
         v68 = 0;
         while (
-            !GameHr_2606c0(
-                *(_QWORD*)(*(_QWORD*)(a1 + 248) + 8 * v68) + 16LL, a2) ||
+            !GameHr_2606c0(*(_QWORD*)(*(_QWORD*)(a1 + 248) + 8 * v68) + 16LL,
+                           a2) ||
             *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 248) + 8 * v68) +
                                   48LL) +
                        32LL) != a5) {
@@ -211,8 +211,8 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
       if (*(_DWORD*)(a1 + 320) != 0) {
         v75 = 0;
         while (
-            !GameHr_2606c0(
-                *(_QWORD*)(*(_QWORD*)(a1 + 312) + 8 * v75) + 16LL, a2) ||
+            !GameHr_2606c0(*(_QWORD*)(*(_QWORD*)(a1 + 312) + 8 * v75) + 16LL,
+                           a2) ||
             *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 312) + 8 * v75) +
                                   48LL) +
                        32LL) != a5) {
@@ -242,8 +242,8 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
       if (*(_DWORD*)(a1 + 352) != 0) {
         v82 = 0;
         while (
-            !GameHr_2606c0(
-                *(_QWORD*)(*(_QWORD*)(a1 + 344) + 8 * v82) + 16LL, a2) ||
+            !GameHr_2606c0(*(_QWORD*)(*(_QWORD*)(a1 + 344) + 8 * v82) + 16LL,
+                           a2) ||
             *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 24) + 600LL) +
                                   8LL *
                                       *(unsigned int*)(*(_QWORD*)(*(_QWORD*)(a1 +
@@ -418,8 +418,8 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
     if (*(_DWORD*)(v59 + 1504) != 0) {
       v60 = 0;
       while (1) {
-        v61 = GameHr_2606c0(
-            *(_QWORD*)(*(_QWORD*)(v59 + 1472) + 8 * v60) + 72LL, a2);
+        v61 = GameHr_2606c0(*(_QWORD*)(*(_QWORD*)(v59 + 1472) + 8 * v60) + 72LL,
+                            a2);
         v59 = *(_QWORD*)(a1 + 16);
         if (v61 && *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v59 + 1472) + 8 * v60) +
                               288LL) == a5) {

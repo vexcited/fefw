@@ -144,9 +144,9 @@ __int64 GameRoutine_1839880_alt1(__int64) __asm__("GameHr_1839880");
 __int64 GameRoutine_1839980_alt1(__int64, char) __asm__("ui_1839980");
 __int64 GameRoutine_18af980_alt1(__int64,
                                  __int64*) __asm__("FloatingHelp_18af980");
-__int64 GameRoutine_18b5800_alt1(__int64) __asm__("game_gameui_control_18b5800");
-__int64 GameRoutine_18ca1f0_alt1(__int64 result,
-                                 float) __asm__("game_18ca1f0");
+__int64
+GameRoutine_18b5800_alt1(__int64) __asm__("game_gameui_control_18b5800");
+__int64 GameRoutine_18ca1f0_alt1(__int64 result, float) __asm__("game_18ca1f0");
 __int64 Pane_58f8a0_alt1(__int64) __asm__("Pane_58f8a0");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __int64
@@ -173,16 +173,14 @@ char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameHr_1837020(__int64*, unsigned __int8);
 void GameHr_18af120(_QWORD*, __int64*);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_159da00_alt1(__int64*, unsigned int,
                               unsigned int) __asm__("game_159da00");
-void GameRoutine_1835ac0_alt1(__int64*,
-                              unsigned __int8) __asm__("game_map_BattleInfoWindowBase_SetSkillIcons");
+void GameRoutine_1835ac0_alt1(__int64*, unsigned __int8) __asm__(
+    "game_map_BattleInfoWindowBase_SetSkillIcons");
 void GameRoutine_1836b00_alt1(__int64*,
                               unsigned __int8) __asm__("GameHr_1836b00");
-void GameRoutine_1836ca0_alt1(__int64*,
-                              unsigned __int8) __asm__("ui_1836ca0");
+void GameRoutine_1836ca0_alt1(__int64*, unsigned __int8) __asm__("ui_1836ca0");
 void GameRoutine_183faa0_alt1(__int64*,
                               unsigned int) __asm__("GameRoutine_183faa0");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
@@ -2825,8 +2823,8 @@ __int64 (***BattleInfoWindow_183faa0(__int64* a1, unsigned int a2))(_QWORD)
         result = (__int64 (***)(_QWORD))__dynamic_cast(
             result, GameData_212d670[0], GameData_212d690, 0);
         if (result != nullptr) {
-          return (__int64 (***)(_QWORD))game_156c910((__int64)result,
-                                                            "%d", 1, v17);
+          return (__int64 (***)(_QWORD))game_156c910((__int64)result, "%d", 1,
+                                                     v17);
         }
       }
     }

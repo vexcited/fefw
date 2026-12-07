@@ -154,7 +154,7 @@ void* SoundVoiceNX_14e360()
   if ((unsigned int)__cxa_guard_acquire(GameData_21346d8) != 0) {
     GameHr_2892d0(GameData_21346e0);
     GameHr_2b0((__int64)GameData_21346e8, (__int64)(GameData_21346e0),
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release(GameData_21346d8);
   }
   return GameData_21346e0;

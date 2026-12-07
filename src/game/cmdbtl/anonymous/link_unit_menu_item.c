@@ -56,8 +56,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(

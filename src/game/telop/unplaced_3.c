@@ -32,8 +32,8 @@ __int64 EmbeddedImage_1889fc0(__int64, _BYTE*);
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameHr_1748c20(_QWORD*, _QWORD*, __int64*, __int64, __int64,
-                            __int64, __int64, __int64);
+__int64 GameHr_1748c20(_QWORD*, _QWORD*, __int64*, __int64, __int64, __int64,
+                       __int64, __int64);
 __int64 GameHr_1841190(__int64, unsigned __int8);
 __int64 GameHr_1841470(__int64, unsigned __int8);
 __int64 GameRoutine_60a020(__int64, const char*);
@@ -354,8 +354,8 @@ LABEL_13:
   v28[1] = v24;
   *(_QWORD*)((char*)&v28[1] + 6) = *(_QWORD*)((char*)a6 + 14);
   v25 = game_Unit_GetJob((__int64)a2);
-  GameHr_1748c20((_QWORD*)a1, a2, a3, a5, (__int64)v29_.v29, (__int64)v28,
-                      a4, v25);
+  GameHr_1748c20((_QWORD*)a1, a2, a3, a5, (__int64)v29_.v29, (__int64)v28, a4,
+                 v25);
   if (v31_.v31 != nullptr) {
     v31_.v32 = (__int64)v31_.v31;
     v26 = 128;

@@ -285,8 +285,7 @@ __int64 VolumeVoiceMenuItem_PlayPageSe(__int64 a1)
   v2 = game_sound_PlayGaugeRightSe();
   GameHr_1678440(v2);
   result = *(unsigned int*)(a1 + 140);
-  if ((_DWORD)result == 0 ||
-      (int)(result = GameHr_181b920(result, 0)) < 10) {
+  if ((_DWORD)result == 0 || (int)(result = GameHr_181b920(result, 0)) < 10) {
     v4 = 1;
     goto LABEL_21;
   }

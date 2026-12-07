@@ -95,7 +95,7 @@ __int64 gfxa_TaskCharaSilhouette_Impl_Impl(__int64 a1, __int64 a2)
   }
   v5 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 160, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v19),
+              (__int64)v19),
       result = COERCE_AS(__typeof__(result),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   *(_QWORD*)(a1 + 280) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 160),
@@ -168,7 +168,7 @@ __int64 gfxa_TaskCharaSilhouette_Impl_Impl(__int64 a1, __int64 a2)
     v9 = *(_QWORD**)v3;
     v3 += 16;
     v10 = GameHr_ad5000(v9, (__int64)"silhouette_mode", 0xFu,
-                             (unsigned int)i >> 1),
+                        (unsigned int)i >> 1),
     result = COERCE_AS(__typeof__(result),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     result = GameHr_ad5280(v10);

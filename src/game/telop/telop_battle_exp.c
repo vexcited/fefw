@@ -182,8 +182,7 @@ float LayoutAccessor_15637c0_alt1(__int64*, __int64,
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned __int8* Unit_931120_alt1(unsigned __int8*) __asm__("Unit_931120");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 void GameRoutine_174d800_alt1(__int64*, float,

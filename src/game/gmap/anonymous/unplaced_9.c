@@ -16,7 +16,9 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                unsigned int, int, float, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*, __int128*, float32x4_t*);
+float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*,
+                                                          __int128*,
+                                                          float32x4_t*);
 char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64 GameData_21c6978;
@@ -188,7 +190,8 @@ __int64 game_gmap_anonymous_1542880(__int64 a1)
     v28[2] = v16;
     v28[3] = v17;
     v18 = COERCE_AS(__typeof__(v18),
-                    llvm_libcxx_21_libcxx_include___vector_a6c440(&v26, (__int128*)v29_.v29, v28)),
+                    llvm_libcxx_21_libcxx_include___vector_a6c440(
+                        &v26, (__int128*)v29_.v29, v28)),
     v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(__n128, "v0", "=w")),
     v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v2", "=w")),

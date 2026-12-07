@@ -56,7 +56,8 @@ game_gmap_anonymous_ProcGmapShopGuideMenu_CreateBindMenuImpl_closure_Invoke_1903
     __int64 result, __int64 a2);
 __int64 EmptyShopMenuItem_Buy_186b4c0(__int64, __int64, __int64, char, __int64);
 __int64 ui_155f760(_QWORD, _QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___functional_16fdbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_16fdbe0(_QWORD, _QWORD,
+                                                           _QWORD, _QWORD);
 __int64 game_facility_1700e60(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_8a29c0(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -1301,7 +1302,8 @@ LABEL_19:
     v35_.v35[0] = GameData_210f200;
     v35_.v35[1] = a1;
     v35_.v36 = v35_.v35;
-    v24 = (_DWORD*)llvm_libcxx_21_libcxx_include___functional_16fdbe0(a1, v18, 1, v35_.v35);
+    v24 = (_DWORD*)llvm_libcxx_21_libcxx_include___functional_16fdbe0(
+        a1, v18, 1, v35_.v35);
     v25 = v35_.v36;
     if (v35_.v36 != v35_.v35) {
       goto LABEL_32;

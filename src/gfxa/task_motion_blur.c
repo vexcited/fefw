@@ -72,7 +72,7 @@ __int64 gfxa_TaskMotionBlur_Impl_Impl(__int64 a1, __int64 a2)
   }
   v5 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 80, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v15);
+              (__int64)v15);
   *(_QWORD*)(a1 + 200) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 80);
   if (v12_.v14 == &v12_.v12) {
     v6 = 4;

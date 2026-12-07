@@ -8,8 +8,8 @@ __attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
 __attribute__((swiftcall)) void GameRoutine_16c9570(PSEUDO_X8, __int64,
                                                     __int64);
 __attribute__((swiftcall)) void game_16c96a0(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void game_16c9820(PSEUDO_X8, __int64,
-                                                    _QWORD**, _QWORD*, __int64);
+__attribute__((swiftcall)) void game_16c9820(PSEUDO_X8, __int64, _QWORD**,
+                                             _QWORD*, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();

@@ -36,8 +36,8 @@ __int64 nn_os_LockMutex_alt1(__int64);
 __int64 nn_os_UnlockMutex_alt1(__int64);
 __int64 nn_atk_2b8e00(__int64 a1, __int64* a2);
 __int64 strlen_plt(_QWORD);
-unsigned int strcmp_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD);
+unsigned int strcmp_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                        _QWORD);
 
 float32x4_t nn_atk_277c50(float32x4_t* a1, float32x4_t* a2)
 {

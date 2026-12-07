@@ -13,7 +13,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 bool GameHr_1613a00(__int64, __int64, __int64);
 __int64 GameHr_1613dd0(__int64*, __int64*, __int64*, __int64*, __int64*);
 __int64 GameHr_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*,
-                            __int64*);
+                       __int64*);
 bool game_menu_anonymous_1614020(__int64*, __int64*, __int64*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* GameData_212c958;
@@ -567,8 +567,9 @@ LABEL_2:
       }
       v10 = v63 + 1;
       v64 = game_menu_anonymous_1614020(v9, v63, a3);
-      result = ((__int64 (*)(__int64*, __int64*, __int64*))game_menu_anonymous_1614020)(
-          v63 + 1, a2, a3);
+      result =
+          ((__int64 (*)(__int64*, __int64*,
+                        __int64*))game_menu_anonymous_1614020)(v63 + 1, a2, a3);
       if ((result & 1) != 0) {
         a2 = v63;
         if (!v64) {

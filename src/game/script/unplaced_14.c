@@ -4,8 +4,7 @@
 
 _QWORD* GameRoutine_cb4e70(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_cb5190(_QWORD* result, _QWORD*);
-__int64* GameHr_eabe20(__int64* result, __int64, __int64,
-                            unsigned __int64);
+__int64* GameHr_eabe20(__int64* result, __int64, __int64, unsigned __int64);
 __int64* HubCharacterNatives_cb40c0(__int64*, __int64*);
 __int64* HubCharacterNatives_cb4210(__int64*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);

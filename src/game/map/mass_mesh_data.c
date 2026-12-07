@@ -82,9 +82,8 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MassMeshData_f45180(_QWORD* a1);
-__int64*
-GameRoutine_f155c0_alt1(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameHr_f155c0");
+__int64* GameRoutine_f155c0_alt1(__int64* result, char*, char*,
+                                 unsigned __int64) __asm__("GameHr_f155c0");
 __int64 CharacterController_d42d20_alt1(
     __int64 result, char*, char*,
     unsigned __int64) __asm__("CharacterController_d42d20");

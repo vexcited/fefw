@@ -44,8 +44,7 @@ __int64 DrawInfo_5768f0(_QWORD);
 __int64 DrawInfo_5769c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5a0070(_QWORD, _QWORD, long double, float);
 __int64 GameHr_5fd650(_QWORD, _QWORD);
-__int64 GameHr_5fd940(_QWORD, _QWORD, _QWORD, long double, float, float,
-                           float);
+__int64 GameHr_5fd940(_QWORD, _QWORD, _QWORD, long double, float, float, float);
 __int64 Pane_58e2e0(_QWORD);
 __int64 Pane_58f580(_QWORD, _QWORD, _QWORD);
 void GameRoutine_5816b0();
@@ -473,9 +472,9 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
         a3, a4, v9, v10);
     v18 = *(_QWORD*)(a1 + 32) + 64LL;
     GameHr_5fd940(a4, v18, 0, *(long double*)(a1 + 80),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 80))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 88)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 80))));
+                  COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 80))),
+                  COERCE_FLOAT(*(_QWORD*)(a1 + 88)),
+                  COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 80))));
     if ((*(_WORD*)(a1 + 104) & 1) != 0) {
       CaptureTexture_581e00_alt1(a1, a3, a4);
     }
@@ -787,8 +786,7 @@ __int64 CaptureTexture_581e00(_QWORD* a1, __int64 a2, __int64 a3)
       HIDWORD(v74_.v74[0]) = v31 & v47;
       HIDWORD(v74_.v74[1]) = v35;
       LODWORD(v74_.v75) = v37;
-      return GameHr_5fd760(a3, v57, (int*)v74_.v74, v55,
-                                (__int64)&v78_.v78, 0);
+      return GameHr_5fd760(a3, v57, (int*)v74_.v74, v55, (__int64)&v78_.v78, 0);
     }
     else {
       v58 = (*(__int64 (**)(_QWORD))GameData_2136288[0])(*(_QWORD*)(v55 + 8));
@@ -900,8 +898,7 @@ __int64 CaptureTexture_582150(_QWORD* a1, __int64 a2, __int64 a3)
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
         *(_QWORD*)v13 + 32LL))((void*)(var4), (__int64)v13);
     LODWORD(v14_.v16) = WORD1(var4[0]);
-    return GameHr_5fd760(a3, v9, (int*)v19_.v19, v10, (__int64)&v14_.v14,
-                              0);
+    return GameHr_5fd760(a3, v9, (int*)v19_.v19, v10, (__int64)&v14_.v14, 0);
   }
   return result;
 }

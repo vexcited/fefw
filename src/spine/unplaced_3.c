@@ -76,7 +76,7 @@ __int64 spine_1917400(__int64 result, char* a2, unsigned __int64 a3,
                                                 "include\\spine/SpineString.h",
                                        68);
             memcpy_plt(v25_.v27, *(_QWORD*)(v17 + 16),
-                                *(_QWORD*)(v17 + 8) + 1LL);
+                       *(_QWORD*)(v17 + 8) + 1LL);
             v15 = v25_.v26;
             v19 = v25_.v27;
             if (v25_.v26 >= a3) {

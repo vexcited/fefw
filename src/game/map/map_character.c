@@ -25,7 +25,8 @@ __int64 CharacterAppearance_10735d0(__int64);
 __int64 CharacterBuilder_1083840(__int64 result);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 GameHr_10784f0(__int64, int, __int64);
-__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64, __int64, float);
+__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64,
+                                                           __int64, float);
 __int64 GameHr_a7c6a0(__int64 result, __int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -656,8 +657,8 @@ LABEL_30:
     v51_.v51[2] = v40;
     v51_.v51[3] = v41;
     v51_.v52 = v51_.v51;
-    llvm_libcxx_21_libcxx_include___functional_10aa280(0, (__int64)v51_.v51, (__int64)v49_.v49,
-                        0x1.0000000000000p-1f);
+    llvm_libcxx_21_libcxx_include___functional_10aa280(
+        0, (__int64)v51_.v51, (__int64)v49_.v49, 0x1.0000000000000p-1f);
     if (v49_.v50 == v49_.v49) {
       v42 = 32;
     LABEL_48:

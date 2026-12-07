@@ -21,7 +21,9 @@ __attribute__((swiftcall)) void game_ae0900(PSEUDO_X8, __int64 result);
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __int64* GameRoutine_7f3400(__int64* result, _QWORD*);
 __int64* game_FlagConditionList_Assign(__int64*, unsigned __int16*);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameRoutine_693d40(__int64*, __int64*);
 __int64 GameHr_892760(_QWORD, _QWORD);
@@ -3591,11 +3593,14 @@ __int64 RuntimeBuffer_8920a0(__int64* a1, __int64 a2, __int64 a3, char a4)
     memcpy(v10, a2, v9);
   }
   v10[v9] = 0;
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, &GameData_1ac690d, 1);
   v12 = (__int64)*(&GameData_1fa7060 + *(unsigned __int8*)(a3 + 33));
   v13 = strlen(v12);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v12, v13);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, v12, v13);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, &GameData_1ac690d, 1);
   if ((a4 & 1) != 0) {
     v14 = *(_BYTE*)(a3 + 88);
     v15 = *(unsigned __int8*)a1;
@@ -3675,7 +3680,8 @@ __int64 RuntimeBuffer_8920a0(__int64* a1, __int64 a2, __int64 a3, char a4)
   else {
     v20 = (unsigned __int64)(unsigned __int8)v41_.v41 >> 1;
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v19, v20);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, v19, v20);
   if ((v41_.v41 & 1) != 0 && v41_.v43 != nullptr) {
     v21 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -3685,7 +3691,8 @@ __int64 RuntimeBuffer_8920a0(__int64* a1, __int64 a2, __int64 a3, char a4)
                                   v41_.v43);
   }
 LABEL_44:
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, &GameData_1ac690d, 1);
   std___1_to_string_1a0a790((void*)(&v41_.v41),
                             (unsigned int)*(char*)(a3 + 89));
   if ((v41_.v41 & 1) != 0) {
@@ -3700,7 +3707,8 @@ LABEL_44:
   else {
     v32 = (unsigned __int64)(unsigned __int8)v41_.v41 >> 1;
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v31, v32);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, v31, v32);
   if ((v41_.v41 & 1) != 0 && v41_.v43 != nullptr) {
     v33 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -3709,7 +3717,8 @@ LABEL_44:
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v33,
                                   v41_.v43);
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a1, &GameData_1ac690d, 1);
   v34 = *(unsigned __int8*)(a3 + 33);
   v35 = *(unsigned __int8*)(a3 + 89);
   v36 = 0;
@@ -3740,7 +3749,9 @@ LABEL_44:
   else {
     v38 = (unsigned __int64)(unsigned __int8)v41_.v41 >> 1;
   }
-  result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v37, v38);
+  result =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a1, v37, v38);
   if ((v41_.v41 & 1) != 0 && v41_.v43 != nullptr) {
     v40 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

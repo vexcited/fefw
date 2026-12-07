@@ -125,8 +125,8 @@ LABEL_7:
         }
         (void)*(volatile __int64*)(*(_QWORD*)(v13 + 8) + 8);
       WK_SKIP:
-        result = GameHr_159d0c0(
-            *(_QWORD*)(*(_QWORD*)(v13 + 16) + 24LL) + 32LL, 0, 1);
+        result = GameHr_159d0c0(*(_QWORD*)(*(_QWORD*)(v13 + 16) + 24LL) + 32LL,
+                                0, 1);
       }
       else if (v12 == 0) {
         return result;

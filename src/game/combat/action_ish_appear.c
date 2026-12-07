@@ -218,9 +218,8 @@ __int64 ActionIshAppear_Unknown6(__int64 result)
              1) == 0 &&
             __cxa_guard_acquire_alt1((__int64)&GameData_21fde98) != 0) {
           GameHr_a5aca0((__int64)GameData_21fdd90_alt1);
-          GameHr_2b0((__int64)GameData_212e358[0],
-                          (__int64)&GameData_21fdd90,
-                          (__int64)&GameData_1f50948);
+          GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
+                     (__int64)&GameData_1f50948);
           __cxa_guard_release_alt1((__int64)&GameData_21fde98);
         }
         collision_670c60((void*)((__int64)v66_.v66), &v65, &v64, 3);

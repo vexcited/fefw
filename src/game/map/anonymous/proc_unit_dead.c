@@ -10,8 +10,7 @@ __int64 GameRoutine_757430(__int64 result);
 __int64 GameHr_7c9660(_QWORD, _QWORD, _QWORD, __int64);
 __int64 UnitActor_81a990(_QWORD);
 __int64 GameRoutine_97ec90(_QWORD, _QWORD);
-__int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Image_72a260(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 Image_72b4a0(__int64, __int64, __int64, __int64, __int64, __int64);
 extern __int64 GameData_21ca300;
@@ -42,7 +41,7 @@ __int64 GameHr_961420(__int64, const char**, __int64);
 __int64 GameHr_11f2730(__int64 result, __int64, int);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 GameHr_76b550(__int64, __int64, const char*, char, long double,
-                           long double);
+                      long double);
 __int64 UnitActor_81b040(__int64, float);
 __int64 game_15ff1c0(__int64, __int64, int);
 __int64 game_6c51e0(__int64 result);
@@ -145,8 +144,7 @@ __int64 game_map_anonymous_ProcUnitDead_DeadDrop(__int64 result)
         v6 = 9;
       }
       v8 = 17;
-      return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL,
-                                0xFFFFFFFFLL);
+      return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL, 0xFFFFFFFFLL);
     }
   }
   else if (!v3) {
@@ -159,8 +157,7 @@ __int64 game_map_anonymous_ProcUnitDead_DeadDrop(__int64 result)
       v6 = 9;
     }
     v8 = 14;
-    return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL,
-                              0xFFFFFFFFLL);
+    return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL, 0xFFFFFFFFLL);
   }
   return result;
 }
@@ -546,8 +543,7 @@ __int64 ProcUnitDead_76f540(__int64 result)
         v6 = 9;
       }
       v8 = 18;
-      return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL,
-                                0xFFFFFFFFLL);
+      return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL, 0xFFFFFFFFLL);
     }
   }
   else if (!v3) {
@@ -560,8 +556,7 @@ __int64 ProcUnitDead_76f540(__int64 result)
       v6 = 9;
     }
     v8 = 15;
-    return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL,
-                              0xFFFFFFFFLL);
+    return GameHr_c8b5a0(result, v8, v1, v4, v6, 0xFFFFFFFFLL, 0xFFFFFFFFLL);
   }
   return result;
 }

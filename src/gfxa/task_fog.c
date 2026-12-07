@@ -121,7 +121,7 @@ __int64 gfxa_TaskFog_Impl_Impl(__int64 a1, __int64 a2)
   }
   v5 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 184, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v34_.v34);
+              (__int64)v34_.v34);
   *(_QWORD*)(a1 + 304) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 184);
   if (v31_.v33 == &v31_.v31) {
     v6 = 4;

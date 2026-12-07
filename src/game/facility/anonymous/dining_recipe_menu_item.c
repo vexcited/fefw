@@ -3,8 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 GameHr_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_94a700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -65,7 +64,7 @@ __int64 DiningRecipeMenuItem_Unknown55(__int64 result)
           }
           v11 = (*(__int64 (**)(_QWORD*))(*v1 + 560LL))(v1);
           result = GameHr_16eb610(v1, 0, "L_Gold", "Icon", "T_Num", v10,
-                                       (v11 & 0x10) != 0);
+                                  (v11 & 0x10) != 0);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

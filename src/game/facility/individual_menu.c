@@ -285,8 +285,7 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
   v58_.v61 = 0xFFFF0006FFFF0005LL;
   v58_.v75 = 8;
   v58_.v62 = (__int64 (***)(void))0xFFFF0008FFFF0007LL;
-  v23 = task_a4dbe0(v21, "MID_IndividualMenu_Reminder_Confirm", 0,
-                           &v58_.v58);
+  v23 = task_a4dbe0(v21, "MID_IndividualMenu_Reminder_Confirm", 0, &v58_.v58);
   if (((__int64)v54_.v54[0] & 1) != 0 && v54_.v55 != nullptr) {
     v24 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -324,8 +323,7 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     v58_.v61 = 0xFFFF0006FFFF0005LL;
     v58_.v75 = 8;
     v58_.v62 = (__int64 (***)(void))0xFFFF0008FFFF0007LL;
-    v27 = task_a4dbe0(v26, "MID_IndividualMenu_Reminder_Yes", 0,
-                             &v58_.v58);
+    v27 = task_a4dbe0(v26, "MID_IndividualMenu_Reminder_Yes", 0, &v58_.v58);
     v28 = *v16;
     v50 = v27;
     GameHr_a51e10(v28 + 14704, 0, a2, 0);
@@ -348,8 +346,8 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     v58_.v61 = 0xFFFF0006FFFF0005LL;
     v58_.v75 = 8;
     v58_.v62 = (__int64 (***)(void))0xFFFF0008FFFF0007LL;
-    v49 = task_a4dbe0(v29, "MID_IndividualMenu_Reminder_Yes_Fixed", 0,
-                             &v58_.v58);
+    v49 =
+        task_a4dbe0(v29, "MID_IndividualMenu_Reminder_Yes_Fixed", 0, &v58_.v58);
     v30 = *v16;
     v58_.v63 = -1;
     v58_.v64 = -1;
@@ -369,8 +367,7 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     v58_.v61 = 0xFFFF0006FFFF0005LL;
     v58_.v75 = 8;
     v58_.v62 = (__int64 (***)(void))0xFFFF0008FFFF0007LL;
-    v48 =
-        task_a4dbe0(v30, "MID_IndividualMenu_Reminder_No", 0, &v58_.v58);
+    v48 = task_a4dbe0(v30, "MID_IndividualMenu_Reminder_No", 0, &v58_.v58);
     v58_.v62 = &v58_.v58;
     v58_.v58 = GameData_2118128;
     v51_.v53 = nullptr;
@@ -452,11 +449,11 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     v36 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 192, 16, 0);
     GameHr_16477d0(v36, "MID_IndividualMenu_Reminder_Yes", a3,
-                        (__int64)v51_.v51);
+                   (__int64)v51_.v51);
     BasicMenuCursor_16e0c00(v34, v36);
     v37 = fw_memory_HeapManager_Allocate_alt1(*v35, 192, 16, 0);
-    GameHr_16477d0(v37, "MID_IndividualMenu_Reminder_No",
-                        (__int64)&v58_.v58, (__int64)v51_.v51);
+    GameHr_16477d0(v37, "MID_IndividualMenu_Reminder_No", (__int64)&v58_.v58,
+                   (__int64)v51_.v51);
     BasicMenuCursor_16e0c00(v34, v37);
   }
   result = v58_.v62;
@@ -1236,8 +1233,7 @@ void game_facility_IndividualMenu_Run_lambda1_Invoke(__int64 a1, __int64 a2,
     v10 = LayoutAccessor_155fbe0((__int64*)(v8 + 168), "L_Clock");
     GameHr_17c03b0((__int64)v10, (__int16*)&v12_.v12);
     v11 = LayoutAccessor_155fbe0((__int64*)(v8 + 168), "L_Task");
-    GameHr_17c0750((__int64)v11, (__int16*)&v12_.v12,
-                        (__int16*)(v8 + 280));
+    GameHr_17c0750((__int64)v11, (__int16*)&v12_.v12, (__int16*)(v8 + 280));
   }
 }
 

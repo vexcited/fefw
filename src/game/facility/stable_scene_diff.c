@@ -890,8 +890,8 @@ LABEL_27:
   v19 = *(_QWORD*)(v1 + 96);
   if (*(_QWORD*)(v19 + 96) != 0) {
     if (GameHr_92b980(*(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) +
-                                      8LL * *(unsigned __int8*)(v19 + 24)),
-                           *(_BYTE*)(v19 + 25)) == *(_QWORD*)(v19 + 96)) {
+                                 8LL * *(unsigned __int8*)(v19 + 24)),
+                      *(_BYTE*)(v19 + 25)) == *(_QWORD*)(v19 + 96)) {
       v21 = (__int64*)fw_memory_g_heap_manager_ptr;
       v22 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 40, 16, 0);

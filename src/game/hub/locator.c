@@ -56,8 +56,7 @@ HubCharacterNatives_cb3e60_alt1(__int64*,
                                 __int64) __asm__("HubCharacterNatives_cb3e60");
 bool Manager_d9af70(__int64, __int64, __int64, __int64, unsigned int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_d9bc80_alt1(__int64, __int64,
-                             __int64*) __asm__("as_d9bc80");
+void GameRoutine_d9bc80_alt1(__int64, __int64, __int64*) __asm__("as_d9bc80");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Locator_df7860(_QWORD* a1, unsigned __int8* a2, __int64* a3);

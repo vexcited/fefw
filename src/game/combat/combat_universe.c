@@ -74,8 +74,7 @@ extern __int64 (*GameData_200bd20[])();
 extern __int64* GameData_21320e8;
 extern __int64 GameData_2235e30;
 float32x4_t
-GameRoutine_1102cc0_alt1(__int64,
-                         float32x4_t result) __asm__("game_1102cc0");
+GameRoutine_1102cc0_alt1(__int64, float32x4_t result) __asm__("game_1102cc0");
 void GameHr_106dcd0(_QWORD*, char, char);
 void GameRoutine_14a4d00_alt1(__int64**) __asm__("GameRoutine_14a4d00");
 void __attribute__((noreturn))

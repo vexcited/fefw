@@ -25,7 +25,9 @@ __int64 ControlCreator_1362940(__int64);
 __int64 ControlCreator_1362b00();
 __int64 DrawInfo_5769c0(__int64 result, __int64, int, int);
 __int64 GameHr_1366e60(__int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 _ZnwmRKSt9nothrow_t_plt(unsigned __int64, __int64);
 __int64 GameHr_55d9a0(__int64, __int64, __int64);
 __int64 GameRoutine_574470(__int64, __int64, __int64);
@@ -1901,7 +1903,8 @@ void memory_1361b40(unsigned __int64 a1, char* a2, char* a3, unsigned int* a4)
 LABEL_172:
   Manager_136b340((_QWORD*)(ui_Manager_instance_ + 1264), a1 + 80);
   GameRoutine_60a020((__int64)v198_.v198, v186);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v198_.v198, ".bflyt", 6u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v198_.v198, ".bflyt", 6u);
   LANES128(v192_.v192).n128_u8[0] = 0;
   LANES128(v192_.v193).n128_u64[1] = 0;
   *((_QWORD*)&v192_.v194 + 1) = 0;
@@ -1962,7 +1965,7 @@ LABEL_172:
   *(_QWORD*)&v192_.v194 = v145;
   v146 = game_g_frame_clock_ptr[0];
   GameHr_55d9a0(a1 + 1760, *game_g_frame_clock_ptr[0] + 568,
-                     (__int64)&v192_.v192);
+                (__int64)&v192_.v192);
   if (2 * v143 != 0) {
     v147 = *(_QWORD*)(a1 + 1968);
     LANES128(v192_.v192).n128_u64[1] = v143;

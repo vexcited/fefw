@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* game_map_MapBattleHUD_DamagePopupFactory(_QWORD* result, __int64, int, int);
+_QWORD* game_map_MapBattleHUD_DamagePopupFactory(_QWORD* result, __int64, int,
+                                                 int);
 _QWORD* game_map_18c5140(_QWORD* result, int, int);
 _QWORD* Manager_66cc20(__int64*, _QWORD*);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
@@ -779,9 +780,9 @@ void game_anonymous_8b17e0(__int64 a1, long double a2)
               v37 = *((_BYTE*)v9 + 3);
               UnitActor_81d430((void*)(&v42), v35);
               if (*GameData_212d570[0] != 0) {
-                game_map_MapBattleHUD_DamagePopupFactory(*(_QWORD**)GameData_212d570[0],
-                                    (__int64)&v42, -(v36 >> ((v37 & 8) != 0)),
-                                    0);
+                game_map_MapBattleHUD_DamagePopupFactory(
+                    *(_QWORD**)GameData_212d570[0], (__int64)&v42,
+                    -(v36 >> ((v37 & 8) != 0)), 0);
               }
             }
             if (game_ProcGameSkipView_instance_ == 0 ||

@@ -187,8 +187,7 @@ void TelopFacilityOpen_Unknown33(__int64* a1)
             (unsigned int)((unsigned __int64)(v73_.v74 - v73_.v73) >> 4));
     v9 = LayoutAccessor_155fbe0_alt1(a1 + 21, v8);
     v10 = v5 + 16;
-    GameHr_1595700(v9, (unsigned int*)&v64_.v64,
-                        (unsigned __int8*)(v5 + 16));
+    GameHr_1595700(v9, (unsigned int*)&v64_.v64, (unsigned __int8*)(v5 + 16));
     v11 = v73_.v74;
     if ((unsigned __int64)v73_.v74 < v73_.v75) {
       *(_DWORD*)v73_.v74 = v64_.v64;

@@ -24,7 +24,9 @@ __int64 gfxa_MainPass2D_SetupPrimivePass_alt1(__int64 a1, __int64* a2) __asm__(
 __int64 gfxa_MainPass2D_SetupSpinePass_alt1(__int64 a1, __int64* a2) __asm__(
     "gfxa_MainPass2D_SetupSpinePass");
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_b48f90(__int64, __int64);
 __int64 GameRoutine_b494f0(__int64, __int64, __int64*);
 __int64 GameRoutine_b50c60(__int64, __int64, __int64*);
@@ -36,9 +38,10 @@ __int64 gfxa_MainPass2D_SetupEffectPass_lambda0_Invoke(__int64 a1, __int64 a2,
 __int64 gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke_alt1(
     __int64 a1, __int64** a2,
     __int64* a3) __asm__("gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_b53d40_alt1(__int64*, const char*,
                                 __int64) __asm__("GameRoutine_b53d40");
 __int64 fw_memory_HeapManager_Allocate_alt1(

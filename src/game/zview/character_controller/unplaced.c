@@ -432,8 +432,7 @@ float game_zview_character_controller_d40ea0(__int64 a1)
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-          v87 = fmodf_plt(*(float*)(v85 + 36) - v86,
-                                    0x1.921fb60000000p+2f),
+          v87 = fmodf_plt(*(float*)(v85 + 36) - v86, 0x1.921fb60000000p+2f),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),

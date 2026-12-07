@@ -377,8 +377,7 @@ void GmapRegionDrawer_Unknown4(__int64 a1)
   v103 = *(_QWORD*)(a1 + 8);
   if ((*(float (**)(__int64))(*(_QWORD*)(v103 + 8) + 16LL))(v103 + 8) >
       0x0.0p+0f) {
-    gfxa_1993840(
-        **(_QWORD**)game_map_MapColorPalette_g_texture_archives);
+    gfxa_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives);
     v1 = **(__int64*************)game_map_MapColorPalette_g_texture_archives;
     *((_DWORD*)v1 + 4328) = 0;
     v2 = *v1;

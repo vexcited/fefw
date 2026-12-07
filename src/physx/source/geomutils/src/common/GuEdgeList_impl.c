@@ -493,10 +493,10 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                       (float)(v96 * v100) - (float)(PSEUDO_UNFUSED(v98 * v99));
                   v111 =
                       (float)(v98 * v97) - (float)(PSEUDO_UNFUSED(v95 * v100));
-                  v112 = sqrtf_plt(
-                      (float)((float)(PSEUDO_UNFUSED(v110 * v110)) +
-                              (float)(v109 * v109)) +
-                      (float)(v111 * v111));
+                  v112 =
+                      sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v110 * v110)) +
+                                        (float)(v109 * v109)) +
+                                (float)(v111 * v111));
                   if (v112 > 0x0.0p+0f) {
                     v113 = 0x1.0000000000000p+0f / v112;
                     v109 = v109 * v113;
@@ -513,10 +513,10 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                   v119 = (float)((float)(v328 - v106) * v116) -
                          (float)(PSEUDO_UNFUSED(v114 * (float)(v315 - v106)));
                   v120 = v118 + (float)(v114 * v115);
-                  v121 = sqrtf_plt(
-                      (float)((float)(PSEUDO_UNFUSED(v119 * v119)) +
-                              (float)(v117 * v117)) +
-                      (float)(v120 * v120));
+                  v121 =
+                      sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v119 * v119)) +
+                                        (float)(v117 * v117)) +
+                                (float)(v120 * v120));
                   if (v121 > 0x0.0p+0f) {
                     v122 = 0x1.0000000000000p+0f / v121;
                     v117 = v117 * v122;
@@ -570,10 +570,9 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
             v70 = (float)(v64 * v68) - (float)(PSEUDO_UNFUSED(v65 * v67));
             v71 = (float)(v65 * v69) - (float)(PSEUDO_UNFUSED(v66 * v68));
             v72 = (float)(v66 * v67) - (float)(PSEUDO_UNFUSED(v64 * v69));
-            v73 =
-                sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v71 * v71)) +
-                                            (float)(v70 * v70)) +
-                                    (float)(v72 * v72));
+            v73 = sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v71 * v71)) +
+                                    (float)(v70 * v70)) +
+                            (float)(v72 * v72));
             if (v73 > 0x0.0p+0f) {
               v74 = 0x1.0000000000000p+0f / v73;
               v70 = v70 * v74;
@@ -590,10 +589,9 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
             v80 = (float)((float)(v327 - v59) * v77) -
                   (float)(PSEUDO_UNFUSED(v75 * (float)(v314 - v59)));
             v81 = v79 + (float)(v75 * v76);
-            v82 =
-                sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v80 * v80)) +
-                                            (float)(v78 * v78)) +
-                                    (float)(v81 * v81));
+            v82 = sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v80 * v80)) +
+                                    (float)(v78 * v78)) +
+                            (float)(v81 * v81));
             if (v82 > 0x0.0p+0f) {
               v83 = 0x1.0000000000000p+0f / v82;
               v78 = v78 * v83;
@@ -673,10 +671,9 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                     (float)(v204 * v208) - (float)(PSEUDO_UNFUSED(v206 * v207));
                 v211 =
                     (float)(v206 * v205) - (float)(PSEUDO_UNFUSED(v203 * v208));
-                v212 = sqrtf_plt(
-                    (float)((float)(PSEUDO_UNFUSED(v210 * v210)) +
-                            (float)(v209 * v209)) +
-                    (float)(v211 * v211));
+                v212 = sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v210 * v210)) +
+                                         (float)(v209 * v209)) +
+                                 (float)(v211 * v211));
                 v6 = v311;
                 v15 = v308;
                 if (v212 > 0x0.0p+0f) {
@@ -695,10 +692,9 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                 v218 = (float)((float)(v330 - v186) * (float)(v325 - v181)) -
                        (float)(PSEUDO_UNFUSED(v214 * (float)(v191 - v186)));
                 v219 = v217 + (float)(v214 * v215);
-                v220 = sqrtf_plt(
-                    (float)((float)(PSEUDO_UNFUSED(v218 * v218)) +
-                            (float)(v216 * v216)) +
-                    (float)(v219 * v219));
+                v220 = sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v218 * v218)) +
+                                         (float)(v216 * v216)) +
+                                 (float)(v219 * v219));
                 if (v220 > 0x0.0p+0f) {
                   v221 = 0x1.0000000000000p+0f / v220;
                   v216 = v216 * v221;
@@ -810,10 +806,10 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                            (float)(PSEUDO_UNFUSED(v260 * v261));
                     v265 = (float)(v260 * v259) -
                            (float)(PSEUDO_UNFUSED(v257 * v262));
-                    v266 = sqrtf_plt(
-                        (float)((float)(PSEUDO_UNFUSED(v264 * v264)) +
-                                (float)(v263 * v263)) +
-                        (float)(v265 * v265));
+                    v266 =
+                        sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v264 * v264)) +
+                                          (float)(v263 * v263)) +
+                                  (float)(v265 * v265));
                     v6 = v311;
                     if (v266 > 0x0.0p+0f) {
                       v267 = 0x1.0000000000000p+0f / v266;
@@ -833,10 +829,10 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                         (float)((float)(v335 - v234) * (float)(v331 - v230)) -
                         (float)(PSEUDO_UNFUSED(v268 * (float)(v321 - v234)));
                     v273 = v271 + (float)(v268 * v269);
-                    v274 = sqrtf_plt(
-                        (float)((float)(PSEUDO_UNFUSED(v272 * v272)) +
-                                (float)(v270 * v270)) +
-                        (float)(v273 * v273));
+                    v274 =
+                        sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v272 * v272)) +
+                                          (float)(v270 * v270)) +
+                                  (float)(v273 * v273));
                     LODWORD(v8) = v310;
                     if (v274 > 0x0.0p+0f) {
                       v275 = 0x1.0000000000000p+0f / v274;
@@ -854,10 +850,10 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                     v225 = (float)(v264 * v273) -
                            (float)(PSEUDO_UNFUSED(v265 * v272));
                   LABEL_150:
-                    v276 = sqrtf_plt(
-                        (float)((float)(PSEUDO_UNFUSED(v222 * v222)) +
-                                (float)(v225 * v225)) +
-                        (float)(v223 * v223));
+                    v276 =
+                        sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v222 * v222)) +
+                                          (float)(v225 * v225)) +
+                                  (float)(v223 * v223));
                     v277 = atan2f_plt(v276, v224);
                     v18 = fabsf_plt(v277) > a2;
                   LABEL_115:
@@ -1056,10 +1052,9 @@ __int64 physx_Gu_EdgeList_computeActiveEdges(unsigned int* a1, float a2,
                           (float)(PSEUDO_UNFUSED(v161 * v165))) *
                   (float)((float)(v160 * v166) -
                           (float)(PSEUDO_UNFUSED(v161 * v165)))));
-      v171 = atan2f_plt(
-          v170,
-          (float)((float)(PSEUDO_UNFUSED(v161 * v166)) + (float)(v160 * v165)) +
-              (float)(v162 * v167));
+      v171 = atan2f_plt(v170, (float)((float)(PSEUDO_UNFUSED(v161 * v166)) +
+                                      (float)(v160 * v165)) +
+                                  (float)(v162 * v167));
       v18 = fabsf_plt(v171) > a2;
       goto LABEL_115;
     }

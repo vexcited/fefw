@@ -40,7 +40,7 @@ __int64 EntrustKindMenuItem_ACall(__int64 a1, __int64 a2)
   v3[0] = game_HashString(&GameData_1ab7db8, a2);
   if (game_GameModeData_instance_ != 0) {
     GameVariable_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48),
-                       (__int64)v3, 1);
+                        (__int64)v3, 1);
   }
   return 7;
 }

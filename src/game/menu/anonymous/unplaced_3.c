@@ -6,8 +6,7 @@
 
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
-__attribute__((swiftcall)) void game_156cb80(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void game_156cb80(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -22,8 +21,8 @@ __int64 GameHr_17afac0(__int64*, __int64*, __int64*, __int64*,
                        __int64 (**)(__int64*, __int64*));
 __int64 GameHr_17afc10(__int64*, __int64*, __int64*, __int64*, __int64*,
                        __int64 (**)(__int64*, __int64*));
-__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char,
-                            float, float);
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
+                       float);
 __int64 GameRoutine_15b59e0(__int64);
 __int64 GameRoutine_15b5f20(__int64);
 __int64 GameHr_181b920(int, char);
@@ -681,7 +680,7 @@ void game_menu_anonymous_16758d0(__int64 a1, __int64 a2)
             v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w"));
             if (v29 != nullptr) {
               ui_text_190a0c0((float*)&v51_.v51, (__int64)&v49, &v53, v29,
-                                  v29[27]),
+                              v29[27]),
                   v37 = COERCE_AS(__typeof__(v37),
                                   PSEUDO_REGISTER(float, "s1", "=w")),
                   v38 = COERCE_AS(__typeof__(v38),
@@ -897,8 +896,7 @@ float game_menu_anonymous_1676100(__int64 a1)
           v11 = v10;
           v12 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v5, "T_Txt2");
           if (v12 != nullptr) {
-            ui_text_190a0c0((float*)&v22, (__int64)&v21, &v20, v12,
-                                v12[27]);
+            ui_text_190a0c0((float*)&v22, (__int64)&v21, &v20, v12, v12[27]);
             v13 = v21;
           }
           else {
@@ -1312,7 +1310,7 @@ void game_menu_anonymous_16762b0(__int64 a1, char a2, const char* a3)
           v47_.v66 = 0;
           v47_.v52 = 3;
           v19 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], a3, 0,
-                                   &v47_.v47),
+                            &v47_.v47),
           v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(float, "s1", "=w")),
           v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s2", "=w")),
           v33 = COERCE_AS(__typeof__(v33), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -1378,8 +1376,8 @@ void game_menu_anonymous_16762b0(__int64 a1, char a2, const char* a3)
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
                 if (v26 != nullptr) {
-                  ui_text_190a0c0((float*)&v47_.v47, (__int64)&v68, &v67,
-                                      v26, v26[27]),
+                  ui_text_190a0c0((float*)&v47_.v47, (__int64)&v68, &v67, v26,
+                                  v26[27]),
                       v15 = COERCE_AS(__typeof__(v15),
                                       PSEUDO_REGISTER(float, "s1", "=w")),
                       v16 = COERCE_AS(__typeof__(v16),

@@ -739,8 +739,8 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
             v66 = *(_QWORD*)(a1 + 48);
             if (v66 > v100) {
               if (*(_DWORD*)(a1 + 72) == 2) {
-                v67 =
-                    _ZnamRKSt9nothrow_t_plt(*(_QWORD*)(a1 + 48), GameData_212c060);
+                v67 = _ZnamRKSt9nothrow_t_plt(*(_QWORD*)(a1 + 48),
+                                              GameData_212c060);
                 if (v67 != 0) {
                   v68 = v67;
                   v69 = Value_b320((_QWORD**)v3, v67, v66, v94_.v95, v94_.v96,
@@ -801,8 +801,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
             }
             v70 = v100 - v94_.v96;
             if (v100 <= v94_.v96 ||
-                (v44 = GameHr_b290((__int64*)*v3, v100 - v94_.v96)) ==
-                    v70) {
+                (v44 = GameHr_b290((__int64*)*v3, v100 - v94_.v96)) == v70) {
               **(_BYTE**)(a3 + 8) = 0;
               *(_QWORD*)(a3 + 16) = 0;
               *(_BYTE*)(a3 + 24) = 1;

@@ -16,9 +16,8 @@ extern _UNKNOWN* GameData_219d0a0;
 extern _UNKNOWN GameData_21a3768;
 extern _UNKNOWN GameData_21a3788;
 __int64 GameHr_1050();
-__attribute__((swiftcall)) void snd_11c560(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD,
-                                                   float, float, float);
+__attribute__((swiftcall)) void snd_11c560(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
+                                           _QWORD, _QWORD, float, float, float);
 __int64 _ZN2nn2os11FreeTlsSlotENS0_7TlsSlotE_plt(_QWORD);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(__int64);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(__int64);
@@ -83,8 +82,8 @@ __attribute__((swiftcall)) void GameHr_11d8b0(PSEUDO_X8 x8_, __int64 a1,
                                               __int64 a2, __int64 a3,
                                               __int64 a4, float* a5, __int64 a6)
 {
-  snd_11c560((void*)PSEUDO_X8_VALUE(x8_), a1, a2, a3, a4, a6, a5[2],
-                     a5[3], a5[4]);
+  snd_11c560((void*)PSEUDO_X8_VALUE(x8_), a1, a2, a3, a4, a6, a5[2], a5[3],
+             a5[4]);
 }
 
 __int64 GameHr_190240(__int64 a1)
@@ -632,11 +631,20 @@ __int64 GameHr_55b710(atomic_uint* a1, unsigned int a2)
 
 // The destructor, lock and unlock of physx::PxMutexImpl, each a branch to
 // its nn::os import.
-__int64 GameHr_55b730(__int64 a1) { return _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(a1); }
+__int64 GameHr_55b730(__int64 a1)
+{
+  return _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(a1);
+}
 
-__int64 GameHr_55b740(__int64 a1) { return _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1); }
+__int64 GameHr_55b740(__int64 a1)
+{
+  return _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1);
+}
 
-__int64 GameHr_55b750(__int64 a1) { return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1); }
+__int64 GameHr_55b750(__int64 a1)
+{
+  return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1);
+}
 
 // physx::PxReadWriteLock::lockReader of FdSwitchMutex.cpp. IDA keeps no
 // function here, the lock holds its mutex first and the count of readers
@@ -671,9 +679,15 @@ __int64 GameHr_55be40(__int64 result)
 // function for.
 void GameHr_55bed0() { __builtin_arm_yield(); }
 
-__int64 GameHr_55bfa0(unsigned int a1) { return _ZN2nn2os11FreeTlsSlotENS0_7TlsSlotE_plt(a1); }
+__int64 GameHr_55bfa0(unsigned int a1)
+{
+  return _ZN2nn2os11FreeTlsSlotENS0_7TlsSlotE_plt(a1);
+}
 
-__int64 GameHr_55bfb0(unsigned int a1) { return _ZN2nn2os11GetTlsValueENS0_7TlsSlotE_plt(a1); }
+__int64 GameHr_55bfb0(unsigned int a1)
+{
+  return _ZN2nn2os11GetTlsValueENS0_7TlsSlotE_plt(a1);
+}
 
 __int64 GameHr_55bfe0(__int64 result)
 {

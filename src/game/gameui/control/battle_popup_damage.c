@@ -57,8 +57,7 @@ BattlePopupDamage_18bf160(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
   *((_DWORD*)v10 + 77) = 1123024896;
   if (a2 != 0) {
     result = Pane_58fac0(*(_QWORD*)(a2 + 24), "InfoTextMargin");
-    if (result != 0 ||
-        (result = GameHr_576740(a1, "InfoTextMargin")) != 0) {
+    if (result != 0 || (result = GameHr_576740(a1, "InfoTextMargin")) != 0) {
       *((_DWORD*)v10 + 77) = *(_DWORD*)(result + *(unsigned int*)(result + 4));
     }
   }

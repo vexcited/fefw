@@ -53,8 +53,7 @@ __int64 ProcVolunteerUnitMenu_1927f60()
   v3_.v18 = 8;
   v3_.v4 = -65529;
   v3_.v5 = -65528;
-  return task_a4dbe0(v1, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
-                            v3_.v3);
+  return task_a4dbe0(v1, "MID_Menu_PlayerFacility_UnitSelect_Help", 0, v3_.v3);
 }
 
 #pragma GCC visibility pop

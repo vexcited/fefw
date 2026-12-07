@@ -144,9 +144,8 @@ char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
                               void*) __asm__("task_a4dbe0");
 const char*
 game_HashString32_alt2(const char* result) __asm__("game_HashString32");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 void GameRoutine_1967f30_alt1(__int64) __asm__("GameRoutine_1967f30");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

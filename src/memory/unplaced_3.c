@@ -83,7 +83,7 @@ void memory_a6eb40(int* a1, __int64 a2, int* a3)
     GameData_226b8f8 = (__int64)&GameData_1c20018;
     GameData_226b900 = 0;
     GameHr_2b0((__int64)GameData_21323b0, (__int64)&GameData_226b8f8,
-                    (__int64)&GameData_1f50948),
+               (__int64)&GameData_1f50948),
         v30 = COERCE_AS(__typeof__(v30),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     __cxa_guard_release((__int64)&GameData_226b918),

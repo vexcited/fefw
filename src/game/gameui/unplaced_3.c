@@ -16,8 +16,7 @@ __attribute__((swiftcall)) void GameRoutine_1572840(PSEUDO_X8, __int64*,
                                                     const char**);
 __attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, __int64*,
                                                     const char**);
-__attribute__((swiftcall)) void task_17d8560(PSEUDO_X8, int, __int64,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void task_17d8560(PSEUDO_X8, int, __int64, _QWORD*);
 __attribute__((swiftcall)) void GameRoutine_9d52c0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_eb5ba0(PSEUDO_X8, int);
 __attribute__((swiftcall)) void GameRoutine_fa73c0(PSEUDO_X8, __int64*,
@@ -125,8 +124,7 @@ float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 int __cxa_guard_acquire(__int64);
 unsigned __int64 strlen(const char*);
 void BlnPopup_19f1f60(__int64);
-__attribute__((swiftcall)) void GameHr_1366ac0(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void GameHr_1366ac0(PSEUDO_X8, __int64, __int64);
 void GameRoutine_1563f90(__int64, __int64);
 void GameRoutine_1564060(__int64*);
 void game_156c5d0(__int64, __int64, char);
@@ -1741,7 +1739,7 @@ __int64 game_gameui_17aa8e0(__int64 a1)
     }
   }
   GameHr_1366ac0((void*)(&v11_.v12), (__int64)"Layout/Common.arc",
-                      (__int64)"Common_System_MouseCursor");
+                 (__int64)"Common_System_MouseCursor");
   v5 = v11_.v12;
   v6 = v11_.v13;
   v7 = *(_QWORD*)(a1 + 16);
@@ -2530,7 +2528,7 @@ __int64 game_gameui_19aeaf0(__int64 a1)
     }
   }
   GameHr_1366ac0((void*)(&v11_.v12), (__int64)"Layout/Common.arc",
-                      (__int64)"Common_IconSave");
+                 (__int64)"Common_IconSave");
   v5 = v11_.v12;
   v6 = v11_.v13;
   v7 = *(_QWORD*)(a1 + 16);

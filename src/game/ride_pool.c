@@ -55,8 +55,8 @@ extern __int64* GameData_212c8b0[11];
 extern __int64* GameData_212d6d0;
 extern char GameData_21f42c0;
 extern int GameData_21f42c4;
-__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
+                                            _QWORD);
 unsigned __int8* GameHr_932ec0(unsigned __int8* result, __int64);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 __int64 RidePool_93bb80_alt1(__int64 a1) __asm__("RidePool_93bb80");

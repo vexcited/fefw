@@ -22,7 +22,7 @@ __int64 WaitRelease_Unknown4(__int64 a1)
   __int64 v3;
 
   result = game_zview_cf26c0(*GameData_212eba8[0],
-                              *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL));
+                             *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL));
   if ((result & 1) != 0) {
     result = CharacterModel_cf4780(*(_QWORD*)(a1 + 8));
     v3 = *(_QWORD*)(a1 + 8);

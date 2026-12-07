@@ -16,12 +16,14 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_zview_CharacterRotate_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __attribute__((swiftcall)) void game_zview_d56a60(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, float);
+                                                  _QWORD, float);
 __int64 CharacterRotate_Destructor(_QWORD* a1);
 __attribute__((swiftcall)) void
 CharacterModel_cf8040(PSEUDO_X8, unsigned __int64 result, __int64);
 __attribute__((swiftcall)) void game_zview_d33900(PSEUDO_X8, __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d52000(_QWORD);
 __int64 Model_a661a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fmodf(float, float);
@@ -51,9 +53,10 @@ void CharacterRotate_d521c0(__int64 a1);
 __attribute__((swiftcall)) void
 CharacterModel_cf8040_alt1(PSEUDO_X8, __int64,
                            const char*) __asm__("CharacterModel_cf8040");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 Model_a661a0_alt1(__int64, int, __int64, int) __asm__("Model_a661a0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -98,7 +101,7 @@ __int64 CharacterRotate_Destructor(_QWORD* a1)
         *(_QWORD*)(v3 - 5592) + 248LL))(v3 - 5592, v17, 0, 0.0);
     snd_Fade_Destroy_Fade(v17);
     game_zview_d56a60((void*)(v17), v2, "SE_FS_Add_Orhel_Sprint_StepNoise_End",
-                       36, 1.0);
+                      36, 1.0);
   }
   v4 = a1[43];
   v5 = fw_memory_g_heap_manager_ptr;

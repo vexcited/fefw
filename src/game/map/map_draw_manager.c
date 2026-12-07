@@ -69,7 +69,9 @@ __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 Components_a870e0(_QWORD, _QWORD);
 __int64 GameRoutine_101c1b0(_QWORD);
 __int64 GameRoutine_1046e40(_QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ad69c0(_QWORD);
 __int64 GameHr_f097d0(_QWORD);
@@ -197,12 +199,12 @@ __int64 GameHr_1046e40(__int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameHr_f067f0(__int64 result);
 __int64 GameRoutine_1551d30_alt1() __asm__("GameHr_1551d30");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_f06b60_alt1(__int64) __asm__("GameHr_f06b60");
-__int64 GameRoutine_f0af90_alt1(__int64*,
-                                _QWORD*) __asm__("GameHr_f0af90");
+__int64 GameRoutine_f0af90_alt1(__int64*, _QWORD*) __asm__("GameHr_f0af90");
 __int64 GameRoutine_f1cdd0_alt1(__int64) __asm__("GameHr_f1cdd0");
 __int64 ProcManager_659d40_alt1(__int64 result) __asm__("ProcManager_659d40");
 __int64 fw_memory_HeapManager_Allocate_alt1(

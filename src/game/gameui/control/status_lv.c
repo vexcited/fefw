@@ -56,15 +56,13 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_174d800_alt1(__int64*, float,
-                              float) __asm__("game_174d800");
+void GameRoutine_174d800_alt1(__int64*, float, float) __asm__("game_174d800");
 __int64 StatusLV_18a2ed0(__int64* a1, unsigned int a2, unsigned int a3, int a4,
                          int a5, float a6, float a7);
 __int64 StatusLV_18a34f0(__int64* a1);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
                                  __int64) __asm__("GameHr_18b26a0");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

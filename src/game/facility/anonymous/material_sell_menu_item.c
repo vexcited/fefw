@@ -55,8 +55,7 @@ game_facility_anonymous_MaterialSellMenuItem_CreateDialog_closure_Invoke_alt1(
                      "CreateDialog_closure_Invoke");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-_QWORD* GameHr_9d1500(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
+_QWORD* GameHr_9d1500(__int64, __int64, __int64, __int64, __int64, __int64);
 _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
 __attribute__((swiftcall)) void TransporterConst_89cb30(PSEUDO_X8,
@@ -66,8 +65,9 @@ __int64 GameRoutine_6e3b50_alt1(__int64 result,
 __int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
 __int64 UnitUtil_1212520(unsigned __int16*);
 __int64 game_facility_1704ae0(__int64 result, __int64);
-char* game_menu_ExchangeNumDialog_CreateBindExchange(__int64, int, int, int, char*, __int64, __int64,
-                          __int64, __int64, __int64);
+char* game_menu_ExchangeNumDialog_CreateBindExchange(__int64, int, int, int,
+                                                     char*, __int64, __int64,
+                                                     __int64, __int64, __int64);
 extern __int64 (*GameData_20a91a8[])();
 extern __int64 (*GameData_20a9228[])();
 extern __int64* GameData_212e000[10];
@@ -248,7 +248,7 @@ LABEL_24:
         *(_DWORD*)(v29 + 12) = v28;
       }
       return Manager_136a920(ui_Manager_instance_ + 1264, v26, 0, 7,
-                                 "IconStock_Gold");
+                             "IconStock_Gold");
     }
   }
   return result;
@@ -752,8 +752,8 @@ char* game_facility_anonymous_MaterialSellMenuItem_CreateDialog(_QWORD* a1,
   v21_.v21[0] = GameData_20a9228;
   v21_.v21[1] = a1;
   v21_.v22 = v21_.v21;
-  v19 = game_menu_ExchangeNumDialog_CreateBindExchange(v16, 1, 1, v14, v17, v18, (__int64)v21_.v21, a2, a3,
-                            a3);
+  v19 = game_menu_ExchangeNumDialog_CreateBindExchange(
+      v16, 1, 1, v14, v17, v18, (__int64)v21_.v21, a2, a3, a3);
   if (v21_.v22 == v21_.v21) {
     v20 = 32;
     goto LABEL_12;

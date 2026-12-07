@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                   _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenu_Unknown135(_QWORD, _QWORD);
 __int64 game_menu_GameMenu_Unknown136(_QWORD, _QWORD);

@@ -109,8 +109,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_18eeb40_alt1(__int64) __asm__("game_18eeb40");
 void LayoutAccessor_1562060(__int64*, __int64, __int64);
 void __attribute__((noreturn)) String_60a1d0();
@@ -1169,7 +1168,7 @@ __int64 ProcFastTravelMenu_Unknown128(_QWORD* a1)
     v60[0] = 0;
     v60[1] = v59;
     if ((unsigned __int8)GameSituation_906440(game_GameModeData_instance_ + 136,
-                                            v60) != 3) {
+                                              v60) != 3) {
       *v52 = 0;
     LABEL_112:
       v60[0] = 0;
@@ -1182,7 +1181,7 @@ __int64 ProcFastTravelMenu_Unknown128(_QWORD* a1)
       }
       else {
         v55 = GameConverge_8f0c60(*(_QWORD*)(game_GameModeData_instance_ + 176),
-                                 v53);
+                                  v53);
         if (v55 != 0) {
           v60[0] = *(_QWORD*)(v55 + 392);
           LODWORD(v59) = 241;

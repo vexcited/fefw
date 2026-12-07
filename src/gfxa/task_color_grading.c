@@ -40,8 +40,8 @@ struct GameRoutine_652770_xy {
   float x;
   float y;
 };
-struct GameRoutine_652770_xy GameRoutine_652770_alt1(float, float) __asm__(
-    "scene_652770");
+struct GameRoutine_652770_xy
+GameRoutine_652770_alt1(float, float) __asm__("scene_652770");
 float exp2f(float);
 float powf(float, float);
 __int64 gfxa_TaskColorGrading_Impl_Impl(__int64 a1, __int64 a2);
@@ -171,11 +171,9 @@ __int64 gfxa_TaskColorGrading_Impl_Impl(__int64 a1, __int64 a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v57_.v59)[6])(v57_.v59, v60);
   }
   v7 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(v2 + 16),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v60);
-  *(_QWORD*)(a1 + 456) =
-      game_615760(*(_QWORD*)(*v7 + 552), (__int64)(v2 + 16));
+  game_604060((__int64)(v2 + 16), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v60);
+  *(_QWORD*)(a1 + 456) = game_615760(*(_QWORD*)(*v7 + 552), (__int64)(v2 + 16));
   if (v57_.v59 == &v57_.v57) {
     v8 = 4;
   }

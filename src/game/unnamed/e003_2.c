@@ -31,7 +31,9 @@ __int64 GameRoutine_10cb00(_QWORD, _QWORD);
 __n128 GameRoutine_10cff0(_QWORD);
 __int64 GameHr_143d560(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD);
 __int64 _ZNSt3__112__next_primeEm_plt(_QWORD);
 __int64 strcmp_plt(_QWORD, _QWORD);
@@ -116,9 +118,10 @@ void __attribute__((noreturn)) fs_60a230();
 __int64 GameHr_cc4040(__int64 a1, __int64 a2);
 bool GameHr_cc42c0(__int64 a1);
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_a8ee40_alt1(__int64 result, __int64,
                                 unsigned __int64) __asm__("GameHr_a8ee40");
 __int64 LightingAnimModule_c69950(__int64 result);

@@ -483,7 +483,7 @@ __int64
 game_anonymous_ProcClassTrialSeq_ConfirmChange_closure_Invoke(__int64 a1)
 {
   GameHr_95f930(1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 152LL),
-                     *(_QWORD*)(*(_QWORD*)(a1 + 8) + 160LL));
+                *(_QWORD*)(*(_QWORD*)(a1 + 8) + 160LL));
   return 2;
 }
 

@@ -399,8 +399,7 @@ void InstancedObjectCtrlModule_193bb40(__int64 a1)
               else {
                 v25 = 72;
               }
-              GameHr_193b020((__int64*)(v24 + 40), *(_QWORD*)(v13 + v25),
-                                  v23);
+              GameHr_193b020((__int64*)(v24 + 40), *(_QWORD*)(v13 + v25), v23);
             }
             ++v23;
             v22 += 24;

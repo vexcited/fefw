@@ -182,7 +182,8 @@ unsigned __int64** GameSubquestData_Unknown11(unsigned __int64** result,
                                               __int64 a2, int a3);
 __int64 game_anonymous_1260fa0(__int64 result, __int64*, _BYTE*);
 __int64 GameRoutine_12694e0(_QWORD, __int64, __int64);
-__int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(_QWORD, _QWORD,
+                                                         _QWORD);
 __int64 game_82dd50(_QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_1256ec0(_QWORD*, char);
 __int64
@@ -296,8 +297,7 @@ GameSubquestData_1264da0_alt1(PSEUDO_X8,
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 GameHr_12658e0(__int64**, __int64);
 __int64 GameHr_12667e0(__int64**, __int64);
-__int64 GameRoutine_8b03f0_alt1(__int64, int,
-                                char) __asm__("GameHr_8b03f0");
+__int64 GameRoutine_8b03f0_alt1(__int64, int, char) __asm__("GameHr_8b03f0");
 __int64 GameSubquestData_125b8e0_alt2(
     _QWORD*, const char*, unsigned __int8) __asm__("GameSubquestData_125b8e0");
 __int64 GameSubquestData_1260d00(__int64, __int64);
@@ -1660,8 +1660,7 @@ bool GameSubquestData_1258420(__int64 a1)
     v7 = *(_BYTE*)(*(_QWORD*)v2 + 112LL) == 7 &&
          *(_BYTE*)(*(_QWORD*)v2 + 113LL) == 3;
     if (v7 &&
-        (int)GameHr_715440(a1) >=
-            *(unsigned __int8*)(*(_QWORD*)v2 + 424LL) &&
+        (int)GameHr_715440(a1) >= *(unsigned __int8*)(*(_QWORD*)v2 + 424LL) &&
         (*(_BYTE*)(*(_QWORD*)v2 + 368LL) == 0 ||
          (GameRoutine_1257a20((__int64)v2) & 1) != 0)) {
       v2[9] = 3;
@@ -1806,8 +1805,8 @@ _BYTE* GameSubquestData_1258640(__int64* a1)
     result = (_BYTE*)game_HashString(result);
     v13_.v13 = (__int64)result;
     if (game_GameModeData_instance_ != 0) {
-      return (_BYTE*)game_82dd50(game_GameModeData_instance_ + 40,
-                                        &v13_.v13, 1);
+      return (_BYTE*)game_82dd50(game_GameModeData_instance_ + 40, &v13_.v13,
+                                 1);
     }
   }
   return result;

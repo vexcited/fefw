@@ -40,8 +40,7 @@ __attribute__((swiftcall)) void UnitName_19ab100(PSEUDO_X8 x8_, __int64 a1,
                                                  __int64 a2, __int64 a3);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
                                  __int64) __asm__("GameHr_18b26a0");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

@@ -30,8 +30,7 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill_lambda0_Invoke(
     __int64 result, __int16* a2);
 _WORD* game_UnitItemList_EachItem(_WORD* result, __int64);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-__int64 GameRoutine_1049fa0_alt1(__int64*,
-                                 __int64) __asm__("GameHr_1049fa0");
+__int64 GameRoutine_1049fa0_alt1(__int64*, __int64) __asm__("GameHr_1049fa0");
 __int64 ITarget_773420(__int64*, __int64);
 __int64 game_UnitItemList_Find_70f780_alt1(unsigned __int16*, __int64) __asm__(
     "game_UnitItemList_Find_70f780");
@@ -459,7 +458,7 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill_lambda0_Invoke(
     v5 = **(_DWORD**)(result + 24);
     v8 = 0;
     GameHr_842b40(&v8, *(_QWORD*)(*(_QWORD*)(GameData_21c99b0 + 64) +
-                                       8LL * (v5 & 0xFFF)));
+                                  8LL * (v5 & 0xFFF)));
     result = Unit_6c9ab0(v4, &v8, a2);
     if ((result & 1) == 0) {
       v6 = *(_QWORD*)(v3 + 8);

@@ -91,8 +91,7 @@ LayoutAccessor_155fbe0_alt1(__int64*,
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16e8d70(__int64*);
-__int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("ui_1567590");
+__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
 __int64 GameRoutine_1593d90_alt1(__int64*,
                                  __int64) __asm__("game_gameui_1593d90");
 __int64

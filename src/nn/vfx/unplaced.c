@@ -678,12 +678,11 @@ __int64 nn_vfx_5c97d0(__int64 a1, int a2)
     v7 = *(_QWORD*)(v5 + GameData_2149468);
     v8 = *(_QWORD*)(v5 + GameData_2149470);
     if (v6 != 0) {
-      v9 = game_604160(*(_QWORD*)(v6 + 104), *(__int64**)(a1 + 24),
-                              (char*)v6);
+      v9 = game_604160(*(_QWORD*)(v6 + 104), *(__int64**)(a1 + 24), (char*)v6);
       if (v7 != 0 && v9 != 0) {
       LABEL_17:
-        v14 = game_604160(*(_QWORD*)(v7 + 104), *(__int64**)(a1 + 24),
-                                 (char*)v7);
+        v14 =
+            game_604160(*(_QWORD*)(v7 + 104), *(__int64**)(a1 + 24), (char*)v7);
         v11 = 1;
         if (v8 == 0 || v14 == 0) {
           goto LABEL_22;
@@ -700,8 +699,7 @@ __int64 nn_vfx_5c97d0(__int64 a1, int a2)
     v11 = 0;
     if (v8 != 0 && v9 != 0) {
     LABEL_21:
-      game_604160(*(_QWORD*)(v8 + 104), *(__int64**)(a1 + 24),
-                         (char*)v8);
+      game_604160(*(_QWORD*)(v8 + 104), *(__int64**)(a1 + 24), (char*)v8);
       v11 = 2;
     }
   LABEL_22:
@@ -807,9 +805,9 @@ __int64 nn_vfx_5c9940(__int64 a1, __int64* a2, __int64 a3, __int64 a4)
         game_604160(*(_QWORD*)(v20 + 104), a2, (char*)v20);
         v23 = 2;
       LABEL_10:
-        result = GameHr_5c8ac0(
-            *(_QWORD*)(a1 + 24) + v13,
-            *(_QWORD*)(*(_QWORD*)(v17 + v15[v23] + v13) + 104LL));
+        result =
+            GameHr_5c8ac0(*(_QWORD*)(a1 + 24) + v13,
+                          *(_QWORD*)(*(_QWORD*)(v17 + v15[v23] + v13) + 104LL));
         v16 = *(int*)(a1 + 40);
         ++v14;
         v13 += 64;
@@ -1469,8 +1467,8 @@ LABEL_3:
     }
     if (v11 == 1) {
       if ((float*)v10 != a2) {
-        return (__int64)nn_vfx_5d7e00((__int64*)v10, (__int64*)a2,
-                                           (__int64*)a2, a3);
+        return (__int64)nn_vfx_5d7e00((__int64*)v10, (__int64*)a2, (__int64*)a2,
+                                      a3);
       }
       return result;
     }
@@ -1707,8 +1705,8 @@ LABEL_3:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v10 = (__int64)(v59 + 1);
     v63 = v62;
-    result = ((__int64 (*)(_QWORD*, float*, __int64))nn_vfx_5d79a0)(
-        v59 + 1, a2, a3),
+    result =
+        ((__int64 (*)(_QWORD*, float*, __int64))nn_vfx_5d79a0)(v59 + 1, a2, a3),
     v60 = COERCE_AS(__typeof__(v60), PSEUDO_REGISTER(__n128, "v0", "=w")),
     v61 = COERCE_AS(__typeof__(v61),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -1737,14 +1735,12 @@ LABEL_3:
   if (v13 != 3) {
     if (v13 == 4) {
       return (__int64)nn_vfx_5d7520((__int64*)v10, (__int64*)(v10 + 8),
-                                         (__int64*)(v10 + 16),
-                                         (__int64*)a2 - 1);
+                                    (__int64*)(v10 + 16), (__int64*)a2 - 1);
     }
     if (v13 == 5) {
       v65 = (float*)(v10 + 16);
       v66 = (_QWORD*)(v10 + 24);
-      result =
-          (__int64)nn_vfx_5d7520((__int64*)v9, (__int64*)(v9 + 8),
+      result = (__int64)nn_vfx_5d7520((__int64*)v9, (__int64*)(v9 + 8),
                                       (__int64*)(v9 + 16), (__int64*)(v9 + 24)),
       v60 = COERCE_AS(__typeof__(v60), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v61 = COERCE_AS(__typeof__(v61),

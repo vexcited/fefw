@@ -22,8 +22,7 @@ __int64 game_190c10()
   *(_QWORD*)((char*)((__int128*)0x10LL) + v0) = 0;
   *(_DWORD*)((char*)((__int128*)0x10LL) + v0 + 8) = 0;
   nn_os_InitializeMutex(v0, true, 0);
-  return GameHr_2b0((__int64)GameData_2134100, v0,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameData_2134100, v0, (__int64)&GameData_1f50948);
 }
 
 __int64 game_190d00(__int64 a1)

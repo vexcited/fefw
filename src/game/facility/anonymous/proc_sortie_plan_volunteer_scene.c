@@ -24,7 +24,8 @@ extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_facility_FacilitySceneBase_vtable[])();
 extern __int64 GameData_21f4000;
 extern int GameData_2241730;
-void GameRoutine_1958ed0_alt1(__int64, __int64) __asm__("FacilitySceneBase_1958ed0");
+void GameRoutine_1958ed0_alt1(__int64,
+                              __int64) __asm__("FacilitySceneBase_1958ed0");
 __n128 ProcSortiePlanVolunteerScene_Destructor_1467650(__int64 a1);
 __int64 game_telop_1773410(__int64, __int64);
 __int64 game_facility_anonymous_1467620(__int64 a1);

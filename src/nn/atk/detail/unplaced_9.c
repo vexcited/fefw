@@ -79,11 +79,10 @@ char* nn_atk_detail_2b9870(char* result, __int64 a2, int a3)
         nn_codec_GetOpusDecoderWorkBufferSize(48000, 2);
     if ((GameData_21a3598 & 1) == 0) {
       v6 = *(_QWORD*)GameData_2135528[0] + OpusDecoderWorkBufferSizeEii + 4096;
-      GameHr_2a4b00((char**)&GameData_21a3548, v3, (char*)(152LL * a3),
-                         152);
+      GameHr_2a4b00((char**)&GameData_21a3548, v3, (char*)(152LL * a3), 152);
       GameData_21a3590 = v6;
-      GameHr_2b9620(GameData_21a3560, (__int64)&v3[152LL * a3], v6 * a3,
-                         v6, a3, 4);
+      GameHr_2b9620(GameData_21a3560, (__int64)&v3[152LL * a3], v6 * a3, v6, a3,
+                    4);
       GameData_21a359c = 0x100000001LL;
       GameData_21a3598 = 1;
     }

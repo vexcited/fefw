@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameHr_194cb90(__int64* result, __int64*, __int64*, __int64*,
-                             __int64*, __int64);
+__int64* GameHr_194cb90(__int64* result, __int64*, __int64*, __int64*, __int64*,
+                        __int64);
 bool gfx_194cd60(__int64* a1, __int64* a2, __int64 a3);
 
 bool gfx_194cd60(__int64* a1, __int64* a2, __int64 a3)

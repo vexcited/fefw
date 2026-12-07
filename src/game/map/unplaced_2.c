@@ -159,8 +159,7 @@ __int64 CharacterLoadCostCalculator_170f460_alt1(__int64 result) __asm__(
 __int64 GameHr_facea0(__int64 result, unsigned __int64, __int64, char);
 __int64 GameRoutine_cec4a0_alt1(__int64 result,
                                 unsigned int) __asm__("GameHr_cec4a0");
-__int64 GameRoutine_f0af90_alt1(__int64*,
-                                _QWORD*) __asm__("GameHr_f0af90");
+__int64 GameRoutine_f0af90_alt1(__int64*, _QWORD*) __asm__("GameHr_f0af90");
 __int64 game_zview_CharacterLoadCostCalculator_collectCharaPolygon_alt1(
     __int64 result, __int64) __asm__("game_zview_CharacterLoadCostCalculator_"
                                      "collectCharaPolygon");
@@ -594,8 +593,7 @@ LABEL_6:
       }
       else {
         v15 = result;
-        game_map_f55a00((__int64)&LANES128(result[7]).n128_i64[1],
-                           v12 - v14);
+        game_map_f55a00((__int64)&LANES128(result[7]).n128_i64[1], v12 - v14);
         result = v15;
       }
     }
@@ -1576,7 +1574,7 @@ LABEL_27:
       v20 = LANES128(a1[7]).n128_i32[1];
     }
     game_fba950((__int64)&a1[10], &LANES128(a1[5]).n128_i8[2], v20,
-                       (__int64)&a1[8]);
+                (__int64)&a1[8]);
     if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
                               memory_order_acquire) &
          1) == 0 &&

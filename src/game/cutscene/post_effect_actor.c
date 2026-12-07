@@ -29,15 +29,13 @@ _OWORD* PostEffectActor_17fca10(_OWORD* result, float a2, float a3, float a4,
                                 float a5, float a6, float a7);
 _OWORD* PostEffectActor_17fcb90(_OWORD* result, float a2, float a3, float a4,
                                 float a5, float a6, float a7);
-__attribute__((swiftcall)) void game_cutscene_17fd670(PSEUDO_X8, _QWORD*,
-                                                    unsigned int, unsigned int,
-                                                    float32x2_t*, float32x4_t*,
-                                                    char);
+__attribute__((swiftcall)) void
+game_cutscene_17fd670(PSEUDO_X8, _QWORD*, unsigned int, unsigned int,
+                      float32x2_t*, float32x4_t*, char);
 __int64 PostEffectActor_17fb700_alt1(_QWORD,
                                      _QWORD) __asm__("PostEffectActor_17fb700");
 extern __int64 GameData_21c6978;
-float GameRoutine_618640_alt1(_QWORD, double,
-                              double) __asm__("task_618640");
+float GameRoutine_618640_alt1(_QWORD, double, double) __asm__("task_618640");
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 PostEffectActor_Unknown5(__int64 result, float a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -10081,7 +10079,7 @@ __int64 PostEffectActor_Unknown5(__int64 result, float a2)
             LANES128(v67).n128_u64[0] = LANES64(v26[14]).n64_u64[0];
             LANES128(v67).n128_u64[1] = v33;
             game_cutscene_17fd670((void*)(&v51_.v51), v28, v30, v31, v68, &v67,
-                                v32),
+                                  v32),
                 v39 = COERCE_AS(__typeof__(v39),
                                 PSEUDO_REGISTER(__n128, "v0", "=w")),
                 v40 = COERCE_AS(__typeof__(v40),

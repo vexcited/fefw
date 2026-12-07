@@ -195,8 +195,7 @@ __int64 GameHr_11f2880(__int64, __int64, __int64*);
 __int64 GameHr_11f3f30(__int64);
 __int64 GameHr_12a2160(__int64 result, __int64);
 __int64 GameHr_65c660(_QWORD*, unsigned __int64*);
-__int64 GameHr_6c3980(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
+__int64 GameHr_6c3980(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 GameHr_747a00(__int64, __int64, __int64, __int64, char);
 __int64 UnitItemList_70f9f0(unsigned __int16*, unsigned __int8);
 __int64 game_11f3220(__int64, __int64, char);
@@ -294,14 +293,13 @@ void game_e5d3b0(__int64 a1, __int64 a2, int8x16_t* a3, __int64 a4)
   v10 =
       vmuls_lane_f32(LANES128(v26_.v26).n128_f32[1],
                      COERCE_AS(float32x2_t, LANES128(v26_.v26).n128_u64[0]), 1);
-  v11 = atan2_plt(
-      (float)(v9 + (float)(LANES128(v26_.v26).n128_f32[0] *
-                           LANES128(v26_.v26).n128_f32[3])) +
-          (float)(v9 + (float)(LANES128(v26_.v26).n128_f32[0] *
-                               LANES128(v26_.v26).n128_f32[3])),
-      (LANES128_OF(vmulq_f32(v26_.v26, v26_.v26)).n128_f32[0] + v10) *
-              -0x1.0000000000000p+1 +
-          0x1.0000000000000p+0);
+  v11 = atan2_plt((float)(v9 + (float)(LANES128(v26_.v26).n128_f32[0] *
+                                       LANES128(v26_.v26).n128_f32[3])) +
+                      (float)(v9 + (float)(LANES128(v26_.v26).n128_f32[0] *
+                                           LANES128(v26_.v26).n128_f32[3])),
+                  (LANES128_OF(vmulq_f32(v26_.v26, v26_.v26)).n128_f32[0] +
+                   v10) * -0x1.0000000000000p+1 +
+                      0x1.0000000000000p+0);
   v12 = *(double*)&v11;
   *((_QWORD*)&v15 + 1) = LANES128(v26_.v26).n128_u64[1];
   v13 =
@@ -5071,7 +5069,7 @@ LABEL_55:
     v142 = v53;
     do {
       if ((GameHr_747a00(*(_QWORD*)(*(_QWORD*)v141 + 8LL), v142, v54,
-                              *(_QWORD*)(v8 + 8), 0) &
+                         *(_QWORD*)(v8 + 8), 0) &
            1) == 0) {
         goto LABEL_293;
       }
@@ -5910,9 +5908,9 @@ LABEL_145:
               }
               v270 = game_GameModeData_instance_;
               if (game_GameModeData_instance_ != 0) {
-                LOBYTE(v250) = GameHr_65c660(
-                    *(_QWORD**)(game_GameModeData_instance_ + 48),
-                    (unsigned __int64*)GameData_21306a8[0]);
+                LOBYTE(v250) =
+                    GameHr_65c660(*(_QWORD**)(game_GameModeData_instance_ + 48),
+                                  (unsigned __int64*)GameData_21306a8[0]);
                 v265 = *(_QWORD*)(v8 + 8);
               }
               if (((v270 != 0) & (unsigned __int8)v250) != 0) {

@@ -37,7 +37,9 @@ __attribute__((swiftcall)) void game_character_d35280(PSEUDO_X8, __int64*,
                                                       long double, long double);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 CharacterTrailModule_d3d630(_QWORD*, __int64*, __int64, int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_bd3bc0(__int64, __int64*);
@@ -713,7 +715,8 @@ LABEL_51:
   f_.v121 = 0;
   f_.v122 = nullptr;
   f_.v120 = nullptr;
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v120, "Trail:", 6u),
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)&f_.v120, "Trail:", 6u),
       v56 = COERCE_AS(__typeof__(v56), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v57 = COERCE_AS(__typeof__(v57), PSEUDO_REGISTER(__n128, "v1", "=w"));
   v89 = *(unsigned __int8*)(a1 + 200);
@@ -731,7 +734,8 @@ LABEL_51:
   else {
     v93 = *(_QWORD*)(a1 + 208);
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v120, v92, v93),
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)&f_.v120, v92, v93),
       v56 = COERCE_AS(__typeof__(v56), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v57 = COERCE_AS(__typeof__(v57), PSEUDO_REGISTER(__n128, "v1", "=w"));
   v94 = *(_QWORD*)(a1 + 8);

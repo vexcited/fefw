@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameHr_194cb90(__int64* result, __int64*, __int64*, __int64*,
-                             __int64*, __int64);
+__int64* GameHr_194cb90(__int64* result, __int64*, __int64*, __int64*, __int64*,
+                        __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 bool GameHr_6fc510(__int64);
 __int64 GameHr_975940(__int64);
@@ -2346,8 +2346,8 @@ LABEL_2:
       return result;
     }
     if (v12 == 5) {
-      return (__int64)GameHr_194cb90(v11, v11 + 1, v11 + 2, v11 + 3,
-                                          a2 - 1, a3);
+      return (__int64)GameHr_194cb90(v11, v11 + 1, v11 + 2, v11 + 3, a2 - 1,
+                                     a3);
     }
   LABEL_10:
     if (v12 <= 23) {

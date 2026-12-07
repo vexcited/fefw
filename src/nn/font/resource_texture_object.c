@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_55d690(__int64, __int64, __int16, __int16, __int16, __int16,
-                           char);
+                      char);
 extern __int64* GameData_2135fb8[3];
 void GameRoutine_651250(void*, unsigned __int64);
 void ResourceTextureObject_DeletingDestructor(_QWORD* a1);

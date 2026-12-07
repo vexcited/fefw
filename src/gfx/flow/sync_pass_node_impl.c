@@ -17,8 +17,7 @@ __int64 SyncPassNode_b48e10()
   GameData_2203130 = 0;
   GameHr_2b0(GameRoutine_b485e0, &GameData_2203110, &GameData_1f50948);
   GameData_2203160 = 0;
-  return GameHr_2b0(GameRoutine_b48610, &GameData_2203140,
-                         &GameData_1f50948);
+  return GameHr_2b0(GameRoutine_b48610, &GameData_2203140, &GameData_1f50948);
 }
 
 #pragma GCC visibility pop

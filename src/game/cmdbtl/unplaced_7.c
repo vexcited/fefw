@@ -573,8 +573,7 @@ LABEL_2:
       }
       v8 = v61 + 1;
       v62 = GameHr_163ab40(v7, v61);
-      result =
-          ((__int64 (*)(__int64*, __int64*))GameHr_163ab40)(v61 + 1, a2);
+      result = ((__int64 (*)(__int64*, __int64*))GameHr_163ab40)(v61 + 1, a2);
       if ((result & 1) != 0) {
         a2 = v61;
         if (!v62) {

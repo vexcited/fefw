@@ -87,8 +87,7 @@ void* BaseNx_2a18e0_alt1() __asm__("BaseNx_2a18e0");
 _DWORD* GameRoutine_2b4a20_alt1(_DWORD* result) __asm__("GameHr_2b4a20");
 __int64 GameHr_289a90(__int64, unsigned int);
 __int64 GameHr_28b440(__int64, int);
-__int64 GameRoutine_289a60_alt1(__int64,
-                                unsigned int) __asm__("GameHr_289a60");
+__int64 GameRoutine_289a60_alt1(__int64, unsigned int) __asm__("GameHr_289a60");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_audio_GetSinkNodeId_1a0c520_alt1(__int64) __asm__(
     "nn_audio_GetSinkNodeId_1a0c520");

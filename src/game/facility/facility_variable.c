@@ -189,13 +189,12 @@ __int64* FacilityVariable_1472240()
     GameData_2249400 = 0;
     GameData_2249440 = 0;
     GameHr_2b0((__int64)GameData_212dfa0, (__int64)&GameData_2249350,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release(&GameData_2249450);
   }
   if (GameData_2249350 == 0) {
     v1[4] = 0;
-    GameHr_682cd0((__int64)&GameData_2249350, GameData_2249270,
-                       (__int64)v1);
+    GameHr_682cd0((__int64)&GameData_2249350, GameData_2249270, (__int64)v1);
   }
   return &GameData_2249350;
 }

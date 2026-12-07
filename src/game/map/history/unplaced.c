@@ -152,8 +152,7 @@ extern int* game_map_history_g_record_alloc_retries_ptr[39];
 float Unit_6c7fa0(__int64, __int64);
 long double UnitActor_81ba20(__int64);
 unsigned int** GameHr_1234e60(unsigned int** result, unsigned int**,
-                                   unsigned int**, unsigned int**,
-                                   unsigned int**);
+                              unsigned int**, unsigned int**, unsigned int**);
 void __attribute__((noreturn)) GameRoutine_122f7a0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_122fad0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
@@ -180,8 +179,7 @@ _DWORD* GameManager_a35190_alt1(_DWORD* result,
                                 __int64) __asm__("GameManager_a35190");
 __int64 (***game_map_8129a0_alt1(int, int))() __asm__("game_map_8129a0");
 __int64 (***game_map_812b00_alt1(const char*))() __asm__("game_map_812b00");
-__int64**
-GameRoutine_122c900_alt1(__int64** result) __asm__("GameHr_122c900");
+__int64** GameRoutine_122c900_alt1(__int64** result) __asm__("GameHr_122c900");
 __int64* GameRoutine_6eaec0_alt1(_BYTE*) __asm__("GameHr_6eaec0");
 __int64 GameHr_1225d20(_QWORD*, __int64*);
 __int64 GameHr_122cae0(__int64 result, unsigned int);
@@ -241,14 +239,12 @@ __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_mem_StandardAllocator_Allocate_1a0ad50_alt1(
     __int64,
     unsigned __int64) __asm__("nn_mem_StandardAllocator_Allocate_1a0ad50");
-char* GameRoutine_762f30_alt1(char* result,
-                              __int64) __asm__("GameHr_762f30");
+char* GameRoutine_762f30_alt1(char* result, __int64) __asm__("GameHr_762f30");
 char* RecordSerializer_123d170_alt1(__int64) __asm__(
     "RecordSerializer_123d170");
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
-int* GameRoutine_74df60_alt1(int* result,
-                             __int64) __asm__("GameHr_74df60");
+int* GameRoutine_74df60_alt1(int* result, __int64) __asm__("GameHr_74df60");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameHr_122e840(__int64*, __int64, char*, char*);
 void GameHr_1241020(__int64);

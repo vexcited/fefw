@@ -167,8 +167,7 @@ float GameRoutine_d48540(__int64);
 float atan2f_alt2(long double, float) __asm__("atan2f");
 float fmodf(float, float);
 unsigned __int64 game_zview_d12690(__int64);
-unsigned __int128
-GameRoutine_d12690_pair(__int64) __asm__("game_zview_d12690");
+unsigned __int128 GameRoutine_d12690_pair(__int64) __asm__("game_zview_d12690");
 void CharacterController_d449c0_alt1(__int64, long double) __asm__(
     "CharacterController_d449c0");
 void CharacterRotate_d519c0(int8x16_t*);
@@ -269,7 +268,8 @@ void game_zview_d56e60_alt1(__int64, char,
                             unsigned __int8*) __asm__("game_zview_d56e60");
 void CharacterController_d45840(__int64 a1, float32x2_t* a2);
 void CharacterController_StateDamage_Unknown3(__int64 a1);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___memory_d2caa0(PSEUDO_X8, __int64 result);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___memory_d2caa0(PSEUDO_X8, __int64 result);
 __int64 game_zview_d198c0(float32x2_t*, float32x2_t*, char, char);
 bool llvm_libcxx_21_libcxx_include___memory_d2d4e0(__int64);
 extern __int64 (*eft_ClampCurve_ptr)();
@@ -2643,7 +2643,7 @@ void CharacterController_StateActionRoot_Unknown4(__int64 a1)
 
   LODWORD(f_.v93) = 1038;
   GameHr_daa180(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 32LL),
-                     (int*)&f_.v93);
+                (int*)&f_.v93);
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *(_QWORD*)(*(_QWORD*)(v2 + 8) + 32LL);
   v4 = *(_QWORD*)(v3 + 16);
@@ -7179,8 +7179,8 @@ void CharacterController_d48660(__int64 a1, unsigned __int32 a2, int* a3)
                   344LL);
   if (*(_QWORD*)(v6 + 352) == *(_QWORD*)(a1 + 24)) {
     if ((*(_BYTE*)(v6 + 368) & 1) == 0 && (v7 = *(_QWORD*)(v6 + 168)) != 0 &&
-        ((v8 = GameHr_d2b5f0(*(_QWORD*)(v7 + 32) + 72LL)) &
-         0x100000000LL) != 0 &&
+        ((v8 = GameHr_d2b5f0(*(_QWORD*)(v7 + 32) + 72LL)) & 0x100000000LL) !=
+            0 &&
         (v9 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v7 + 24) + 72LL) +
                          104LL * (int)v8)) != 0 &&
         (v10 = *(_QWORD*)(v9 + 16)) != 0 &&
@@ -7197,7 +7197,8 @@ void CharacterController_d48660(__int64 a1, unsigned __int32 a2, int* a3)
         v13 = *(_QWORD*)(v12 + 468);
       }
       if ((v13 & 0x100000000LL) == 0) {
-        if (llvm_libcxx_21_libcxx_include___memory_d2d4e0(*(_DWORD*)(*(_QWORD*)(v11 + 344) + 360LL))) {
+        if (llvm_libcxx_21_libcxx_include___memory_d2d4e0(
+                *(_DWORD*)(*(_QWORD*)(v11 + 344) + 360LL))) {
           LODWORD(v13) = 1257611790;
         }
         else if ((*(_BYTE*)(*(_QWORD*)(v11 + 16) + 384LL) & 0x10) != 0) {

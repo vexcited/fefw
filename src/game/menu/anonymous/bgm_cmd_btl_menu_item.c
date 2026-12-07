@@ -78,7 +78,8 @@ float ui_LayoutAccessor_SetPaneTranslate_alt1(
 unsigned __int8* snd_fnd_calcCrc32_alt1(unsigned __int8* result,
                                         int) __asm__("snd_fnd_calcCrc32");
 void* snd_data_getMuseumData_alt1(int) __asm__("snd_data_getMuseumData");
-void GameRoutine_1673c10_alt1(__int64*, char) __asm__("game_menu_anonymous_1673c10");
+void GameRoutine_1673c10_alt1(__int64*,
+                              char) __asm__("game_menu_anonymous_1673c10");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");

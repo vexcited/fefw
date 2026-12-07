@@ -719,10 +719,9 @@ bool physx_source_geomutils_src_pcm_4dce40(
                                         LANES64(v159).n64_f32[0]))))) +
                         (float)(LANES64(v150).n64_f32[0] * v155)) +
                 (float)(LANES64(v143).n64_f32[0] * v162));
-    v172 = fabsf_plt(
-        v166 *
-        (float)((float)(0x1.0000000000000p+0f - LANES64(v152).n64_f32[1]) -
-                LANES64(v150).n64_f32[1]));
+    v172 = fabsf_plt(v166 * (float)((float)(0x1.0000000000000p+0f -
+                                            LANES64(v152).n64_f32[1]) -
+                                    LANES64(v150).n64_f32[1]));
     v173 = v172 + fabsf_plt(v167);
     v174 = v173 + fabsf_plt(v169);
     v175 = fabsf_plt(v171);

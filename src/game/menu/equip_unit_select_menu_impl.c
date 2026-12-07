@@ -52,8 +52,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 bool GameRoutine_822320_alt1(unsigned __int8) __asm__("GameHr_822320");
-void GameRoutine_16ce360_alt1(__int64, __int64,
-                              char) __asm__("game_menu_EquipUnitSelectMenu_UpdateEquipList");
+void GameRoutine_16ce360_alt1(__int64, __int64, char) __asm__(
+    "game_menu_EquipUnitSelectMenu_UpdateEquipList");
 void GameRoutine_16d0b10_alt1(__int64*, _DWORD*) __asm__("GameRoutine_16d0b10");
 __int64 EquipUnitSelectMenu_16cdee0(_QWORD* a1);
 

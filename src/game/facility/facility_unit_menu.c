@@ -595,8 +595,7 @@ __int64 FacilityUnitMenu_15e8f40(__int64* a1, _BYTE* a2)
   if (v18 != 0) {
     v19 = __dynamic_cast(v18, GameData_212d670[0], GameData_212d690, 0);
     if (v19 != 0) {
-      game_156c910(v19, "%d", 1,
-                          *((_DWORD*)a1 + 302) + (int)(extra & 1));
+      game_156c910(v19, "%d", 1, *((_DWORD*)a1 + 302) + (int)(extra & 1));
     }
   }
   return 1;

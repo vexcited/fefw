@@ -1199,8 +1199,7 @@ void MultiJointAOVModule_Unknown7(__int64 a1)
         ++v8;
       } while (v6 != v7);
       if ((float*)v9 != v10) {
-        GameHr_c35c00(v9, v10,
-                           (2 * __clz(((__int64)v10 - v9) >> 3)) ^ 0x7E, 1),
+        GameHr_c35c00(v9, v10, (2 * __clz(((__int64)v10 - v9) >> 3)) ^ 0x7E, 1),
             v17 =
                 COERCE_AS(__typeof__(v17), PSEUDO_REGISTER(__n128, "v1", "=w"));
         v27 = (float*)(v9 + 4);

@@ -95,8 +95,8 @@ __int64* TelopSequence_1375790(__int64* result);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 ui_155f760(__int64, __int64, const char*);
-__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char,
-                            float, float);
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
+                       float);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
@@ -386,8 +386,7 @@ __int64 TelopSequence_1374ee0(__int64* a1, const char* a2)
         v10 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v2, (__int64)"T_Key"),
         v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s1", "=w"));
         if (v10 != nullptr) {
-          ui_text_190a0c0((float*)&v51_.v51, (__int64)&v54, &v53, v10,
-                              v10[27]),
+          ui_text_190a0c0((float*)&v51_.v51, (__int64)&v54, &v53, v10, v10[27]),
               v20 = COERCE_AS(__typeof__(v20),
                               PSEUDO_REGISTER(float, "s1", "=w"));
           v11 = v54;
@@ -406,8 +405,7 @@ __int64 TelopSequence_1374ee0(__int64* a1, const char* a2)
         v14 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v2, (__int64)"T_Txt"),
         v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s1", "=w"));
         if (v14 != nullptr) {
-          ui_text_190a0c0((float*)&v51_.v51, (__int64)&v54, &v53, v14,
-                              v14[27]),
+          ui_text_190a0c0((float*)&v51_.v51, (__int64)&v54, &v53, v14, v14[27]),
               v20 = COERCE_AS(__typeof__(v20),
                               PSEUDO_REGISTER(float, "s1", "=w"));
           v15 = v54;

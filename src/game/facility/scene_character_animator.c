@@ -109,8 +109,7 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 void SceneCharacterAnimator_1411f80(__int64 a1);
 void SceneCharacterAnimator_1412540(__int64 a1, int a2, unsigned __int8* a3);
 __int64 GameHr_1412f00(__int64, const char*, __int64);
-__int64 GameRoutine_112ea40_alt1(__int64,
-                                 _BYTE*) __asm__("GameHr_112ea40");
+__int64 GameRoutine_112ea40_alt1(__int64, _BYTE*) __asm__("GameHr_112ea40");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 void GameHr_14127e0(__int64, unsigned __int8*);
 void game_facility_1952140(__int64);
@@ -1175,8 +1174,8 @@ LABEL_14:
     }
     v21 = *(_QWORD*)(*(_QWORD*)(a1 + 80) + 96LL);
     if (v21 == 0 ||
-        ((v22 = GameHr_d2b5f0(*(_QWORD*)(v21 + 32) + 72LL)) &
-         0x100000000LL) == 0 ||
+        ((v22 = GameHr_d2b5f0(*(_QWORD*)(v21 + 32) + 72LL)) & 0x100000000LL) ==
+            0 ||
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v21 + 24) + 72LL) +
                    104LL * (int)v22) == 0 ||
         (CharacterAnimator_1079e10(*(_QWORD*)(a1 + 80)) & 1) != 0 ||

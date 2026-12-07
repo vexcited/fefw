@@ -353,8 +353,8 @@ __int64 CmdBtlSystemTroopMenu_Unknown109(__int64 a1)
     if (v4 == 0) {
       v4 = a1;
     }
-    GameHr_18fdde0(*(_QWORD*)(v4 + 32), (int*)(a1 + 1184),
-                        *(_BYTE*)(a1 + 1216), *(_QWORD*)(result + 88));
+    GameHr_18fdde0(*(_QWORD*)(v4 + 32), (int*)(a1 + 1184), *(_BYTE*)(a1 + 1216),
+                   *(_QWORD*)(result + 88));
     return 8;
   }
   return result;

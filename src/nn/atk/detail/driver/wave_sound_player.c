@@ -53,10 +53,8 @@ __int64 BaseNx_2a9de0(__int64);
 __int64 WaveSoundPlayer_2ad6b0(__int64 a1, char a2);
 _DWORD* BaseNx_288cb0_alt1(__int64, __int64, char) __asm__("BaseNx_288cb0");
 __int64 BaseNx_288da0_alt1(_QWORD*, __int64) __asm__("BaseNx_288da0");
-__int64 GameRoutine_2a3470_alt1(__int64 result,
-                                int) __asm__("GameHr_2a3470");
-__int64 GameRoutine_2a6920_alt1(__int64 result,
-                                int) __asm__("GameHr_2a6920");
+__int64 GameRoutine_2a3470_alt1(__int64 result, int) __asm__("GameHr_2a3470");
+__int64 GameRoutine_2a6920_alt1(__int64 result, int) __asm__("GameHr_2a6920");
 __int64 GameRoutine_2a6930_alt1(__int64, __int64,
                                 __int64) __asm__("GameHr_2a6930");
 __int64 GameRoutine_2a6b30_alt1(unsigned int, unsigned int, __int64,
@@ -695,7 +693,7 @@ __int64 WaveSoundPlayer_2ad8b0(__int64 a1)
       GameRoutine_2a6920_alt1(v10, *(_DWORD*)(a1 + 368));
       GameRoutine_2a6930_alt1(v10, *(_QWORD*)(a1 + 48), *(_QWORD*)(a1 + 56));
       GameHr_2a6520(v10, (unsigned int*)&v18_.v18, -1, v6,
-                         *(unsigned __int8*)(a1 + 300));
+                    *(unsigned __int8*)(a1 + 300));
       *(_QWORD*)(a1 + 360) = v10;
       *(_BYTE*)(a1 + 248) = 1;
       return 1;

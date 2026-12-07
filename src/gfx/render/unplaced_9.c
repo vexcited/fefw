@@ -432,13 +432,12 @@ void gfx_render_18ddc20(__int64* a1)
               v40 = v123;
               LANES128(v22).n128_u32[0] = LANES128(v125).n128_u32[0];
             }
-            v42 =
-                atan2f_plt(-(float)((float)(LANES128(v22).n128_f32[0] *
-                                                     0x1.0000000000000p+1f) +
-                                             -0x1.0000000000000p+0f),
-                                    (float)(v40 * 0x1.0000000000000p+1f) +
-                                        -0x1.0000000000000p+0f) *
-                0x1.ca5dc00000000p+5f,
+            v42 = atan2f_plt(-(float)((float)(LANES128(v22).n128_f32[0] *
+                                              0x1.0000000000000p+1f) +
+                                      -0x1.0000000000000p+0f),
+                             (float)(v40 * 0x1.0000000000000p+1f) +
+                                 -0x1.0000000000000p+0f) *
+                  0x1.ca5dc00000000p+5f,
             v14 =
                 COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v1", "=w")),
             v15 =

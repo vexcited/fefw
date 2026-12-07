@@ -219,11 +219,11 @@ __int64 GroundModule_c0f340(__int64 result, __int64 a2)
         LABEL_5:
           Material_addbe0(v5, "co_blend_ground", 15, 1);
           GameHr_adf1e0(*v2, "BakeBaseColor", 13, *(_QWORD*)(v4 + 24),
-                             *(_QWORD*)(v4 + 32));
+                        *(_QWORD*)(v4 + 32));
           GameHr_adf1e0(*v2, "BakeNormal", 10, *(_QWORD*)(v4 + 40),
-                             *(_QWORD*)(v4 + 48));
+                        *(_QWORD*)(v4 + 48));
           GameHr_adf1e0(*v2, "Height", 6, *(_QWORD*)(v4 + 56),
-                             *(_QWORD*)(v4 + 64));
+                        *(_QWORD*)(v4 + 64));
           (*(void (**)(_QWORD, const char*, __int64, float))(
               *(_QWORD*)*v2 + 16LL))(*v2, "GroundBlendDistanceRatio", 24,
                                      1.0 / *(float*)(v4 + 96));

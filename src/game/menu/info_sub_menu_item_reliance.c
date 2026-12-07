@@ -58,8 +58,8 @@ __int64 InfoSubMenuItem_Reliance_Unknown25_18556c0(__int64 a1)
     }
     return 1;
   }
-  if (!game_menu_anonymous_184ef30(*(_DWORD*)(game_GameModeData_instance_ + 92) & 1 ^
-                           3)) {
+  if (!game_menu_anonymous_184ef30(
+          *(_DWORD*)(game_GameModeData_instance_ + 92) & 1 ^ 3)) {
     return 1;
   }
 

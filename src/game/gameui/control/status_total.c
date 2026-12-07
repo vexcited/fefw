@@ -41,8 +41,7 @@ __int64 StatusTotal_19ac9e0(__int64 a1, int a2, int a3, int a4,
                             unsigned __int8 a5, int a6);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
                                  __int64) __asm__("GameHr_18b26a0");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

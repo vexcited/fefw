@@ -628,8 +628,7 @@ __int64 VectorGraphicsShapePathStar_Unknown13(__int64* a1, __int64 a2, int* a3,
           root = sqrtf_plt(v50 / v41);
         }
         v76_.v78 = ceilf(root);
-        GameHr_59fe80(&v76_.v78, 0x1.0000000000000p+0f,
-                           0x1.0000000000000p+10f);
+        GameHr_59fe80(&v76_.v78, 0x1.0000000000000p+0f, 0x1.0000000000000p+10f);
         v51 = 1 << -__clz((unsigned int)((int)v76_.v78 - 1));
       }
       v55 = *(float32x2_t**)a2;

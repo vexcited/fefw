@@ -21,7 +21,9 @@ _QWORD* game_156d210(__int64, int, __int16);
 __int64 GameHr_1916be0(__int64, int, const char*, __int64, char);
 __int64 GameHr_190b6a0(__int64, __int64, unsigned __int64);
 __int64 spine_190b870(__int64, unsigned int, int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 Pane_58f8a0(__int64);
 __int64 SpineBuildCallbackForTalk_Unknown2(__int64 result, int, __int64, char);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -322,7 +324,8 @@ void SpineBuildCallbackForIconFace_Unknown2(__int64 a1, int a2, __int64 a3,
                   COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s0", "=w"));
         }
       LABEL_64:
-        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v64_.v64, v9 + 3, v16 - 3),
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            (__int64)v64_.v64, v9 + 3, v16 - 3),
             v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s0", "=w"));
         if ((v64_.v64[0] & 1) != 0) {
           v38 = v64_.v65;
@@ -428,7 +431,7 @@ void SpineBuildCallbackForIconFace_Unknown2(__int64 a1, int a2, __int64 a3,
                                PSEUDO_REGISTER(float, "s0", "=w"));
           }
           spine_190b870(a3, *(unsigned __int8*)(v54 + 56),
-                              *(unsigned __int8*)(v54 + 57)),
+                        *(unsigned __int8*)(v54 + 57)),
               v7 =
                   COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s0", "=w"));
           v57 = *(_QWORD*)(a3 + 1456);

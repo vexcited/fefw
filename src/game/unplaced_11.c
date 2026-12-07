@@ -8,7 +8,7 @@ _BYTE* ProcInst_657a50(__int64, char);
 _QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
 _QWORD* TelopParts_17cdaa0(_QWORD* result, __int64*);
 __attribute__((swiftcall)) void math_622450(PSEUDO_X8, float32x4_t*,
-                                                   float32x4_t*, int8x16_t*);
+                                            float32x4_t*, int8x16_t*);
 __attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);
 __attribute__((swiftcall)) void game_eb5ba0(PSEUDO_X8, int);
 __attribute__((swiftcall)) void MapSimulator_102b410(PSEUDO_X8, __int64,
@@ -201,8 +201,8 @@ __int64 strcmp(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 __int64 wld_Crc32_alt1(_QWORD, _QWORD, _QWORD) __asm__("wld_Crc32");
-__n128 game_109ded0(__int128*, int8x16_t*, __int64, long double,
-                           long double, long double, long double, double);
+__n128 game_109ded0(__int128*, int8x16_t*, __int64, long double, long double,
+                    long double, long double, double);
 __n128 game_script_10db040(int);
 __n128 game_script_10db5c0(int);
 __n128 game_script_10dbe60(__int64);
@@ -2047,8 +2047,7 @@ __int64 game_eb6a20(__int64 a1, __int64 a2)
       v38 = v37 || v33 == a2;
       v39 = v38 || v34 == a2;
       v40 = v39 || v35 == a2;
-      if (v40 &&
-          (GameHr_120ccf0(v5, v46, (__int64)v25, v2, 1) & 1) != 0 &&
+      if (v40 && (GameHr_120ccf0(v5, v46, (__int64)v25, v2, 1) & 1) != 0 &&
           (GameHr_eb6f10(&v48, &v49) & 1) != 0) {
         break;
       }
@@ -4008,7 +4007,7 @@ void game_f92170(__int64 a1)
         }
         v51 = v22;
         v23 = game_hub_d70270(*v19, (__int64)v2, v21,
-                                 (__int64)"Loc_Perch_Bird_001");
+                              (__int64)"Loc_Perch_Bird_001");
         math_Quat_FromYawPitchRoll((void*)(v53_.v53),
                                    v23 * 0x1.1df46a0000000p-6f, 0x0.0p+0f,
                                    0x0.0p+0f);
@@ -4753,9 +4752,8 @@ __int64 game_100ff50()
   GameData_2233728 = 25;
   GameData_2233730 = (__int64)v2;
   strcpy(v2, "UI/3DUI/3DUI_Cursor_Color");
-  return GameHr_2b0((__int64)GameHr_100ba20,
-                         (__int64)&GameData_22336f0,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_100ba20, (__int64)&GameData_22336f0,
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 game_1034e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
@@ -8361,8 +8359,8 @@ LABEL_31:
     }
   LABEL_60:
     v39 = nullptr;
-    return game_1096780(
-        result, v39, (*(_DWORD*)(*(_QWORD*)(v20 + 8) + 116LL) & 0x800) != 0);
+    return game_1096780(result, v39,
+                        (*(_DWORD*)(*(_QWORD*)(v20 + 8) + 116LL) & 0x800) != 0);
   }
   return result;
 }
@@ -8622,9 +8620,9 @@ __int64 game_113fc70()
   v0[2] = v4;
   v0[3] = v5;
   GameHr_2b0((__int64)GameRoutine_86ea70, (__int64)&GameData_22367d8,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameHr_2b0((__int64)GameRoutine_9b8480, (__int64)&GameData_22367f0,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_2236820 = 0;
   game_talk_g_window_layout = 0;
   GameData_2236808 = 0;
@@ -8639,7 +8637,7 @@ __int64 game_113fc70()
   GameData_2236858 = 0;
   GameData_2236860 = 0;
   return GameHr_2b0((__int64)GameData_212d888, (__int64)&GameData_2236800,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 game_1189190(__int64 result, char a2, char a3)

@@ -43,8 +43,8 @@ __int64 map_obj_PlayState_1167f50(__int64 a1, unsigned int a2, char a3)
         if ((result & 1) != 0 ||
             (result = game_script_map_obj_g_object_records,
              game_script_map_obj_g_object_records != 0) &&
-                ((result = GameHr_12a5400(
-                      game_script_map_obj_g_object_records, v10)) &
+                ((result = GameHr_12a5400(game_script_map_obj_g_object_records,
+                                          v10)) &
                  1) != 0) {
           *(_DWORD*)(v9 + 12) |= 0x2000u;
         }
@@ -73,9 +73,9 @@ __int64 map_obj_PlayState_1168020(__int64 a1, __int64 a2, unsigned int a3,
       result = (*(__int64 (**)(__int64))(*(_QWORD*)v11 + 40LL))(v11);
       if ((result & 1) != 0) {
         result = GameHr_12a5f20((unsigned int)a1, (unsigned int)a2);
-        if ((result & 1) != 0 || ((result = GameHr_12a5840(
-                                       (unsigned int)a1, (unsigned int)a2)) &
-                                  1) != 0) {
+        if ((result & 1) != 0 ||
+            ((result = GameHr_12a5840((unsigned int)a1, (unsigned int)a2)) &
+             1) != 0) {
           *(_DWORD*)(v10 + 12) |= 0x2000u;
         }
       }

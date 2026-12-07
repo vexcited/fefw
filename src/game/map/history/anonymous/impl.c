@@ -23,7 +23,8 @@ __int64 GameHr_12274e0(__int64 result, __int64*);
 __int64 GameHr_1235300(_QWORD);
 __int64 GameHr_123e8c0(_QWORD);
 __int64 GameHr_123eae0(void);
-__int64 game_map_history_anonymous_1241280(__int64 result, unsigned __int64, int, int);
+__int64 game_map_history_anonymous_1241280(__int64 result, unsigned __int64,
+                                           int, int);
 __int64 GameHr_1242460(_QWORD*, unsigned __int64);
 __int64 GameHr_1285760(_QWORD, _QWORD);
 __int64 GameHr_12a5400(_QWORD*, __int64);
@@ -89,9 +90,8 @@ void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Impl_12a6fa0(__int64* a1, const char* a2, char a3, char a4, int a5);
-__int64
-GameRoutine_12274e0_alt1(__int64 result,
-                         unsigned __int64*) __asm__("GameHr_12274e0");
+__int64 GameRoutine_12274e0_alt1(__int64 result,
+                                 unsigned __int64*) __asm__("GameHr_12274e0");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");

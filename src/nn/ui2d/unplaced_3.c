@@ -376,8 +376,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
                 *(_QWORD*)((char*)&f_.v40[1] + 5) == 0x68736E622E7265LL) {
               strcpy_plt((__int64)f_.v40, v57);
               v37 = strlen_plt((const char*)f_.v40);
-              strncat_plt((__int64)f_.v40, "__ArchiveShader.bushvt",
-                                  127 - v37);
+              strncat_plt((__int64)f_.v40, "__ArchiveShader.bushvt", 127 - v37);
               v38 = nn_ui2d_5756e0((__int64)(a1 + 1), (const char*)f_.v40);
               if ((v38 & 0x80000000) != 0) {
                 v6 = 0;

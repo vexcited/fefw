@@ -38,8 +38,7 @@ __int64 GameRoutine_66f9a0(void);
 __int64 GameRoutine_80bf20(_QWORD);
 __int64 GameManager_a201c0();
 __int64 snd_a2af20(__int64, __int64, __int64, ...);
-__int64 snd_debug_a46f30(unsigned __int8*, __int64, __int64, __int64,
-                           __int64);
+__int64 snd_debug_a46f30(unsigned __int8*, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_a483a0(__int64*, __int64, __int64, _QWORD*);
 __int64 GameRoutine_a49810();
 __int64 GameRoutine_a49830();

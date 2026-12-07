@@ -7,8 +7,8 @@ __int64 BattleInfo_7905d0(__int64, __int64, int);
 __int64 Element_1885f00(__int64 result, __int64);
 __int64 FloatingHelp_18acc00(__int64, _QWORD*);
 __int64 FloatingHelp_18aed20(__int64 result, __int64);
-__int64 GameHr_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
-                            char, __int64, char, char, char);
+__int64 GameHr_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char, char,
+                       __int64, char, char, char);
 __int64 GameHr_790080(__int64);
 __int64 GameHr_7992e0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -227,8 +227,7 @@ void game_gameui_158e7e0(__int64 a1, unsigned int* a2, __int64 a3, char a4)
   v37[5] = &f_.v56;
   v37[6] = a2;
   v37[7] = &v57;
-  GameHr_1586d80(a1, v33, v33 + 6, (__int64)f_.v39, 0, 0, 0, 0, 0, v35,
-                      v36);
+  GameHr_1586d80(a1, v33, v33 + 6, (__int64)f_.v39, 0, 0, 0, 0, 0, v35, v36);
   (*(void (**)(_QWORD*))(*v37 + 40LL))(v37);
   v38 = 128;
   if (*(_QWORD*)(*v30 + 200) == 0) {

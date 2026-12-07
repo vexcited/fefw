@@ -8,9 +8,11 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char,
-                            float, float);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
+                       float);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameRoutine_930b90(__int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -1967,7 +1969,8 @@ LABEL_46:
   else {
     v44 = (unsigned __int64)(unsigned __int8)v51_.v51 >> 1;
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v54_.v54, v43, v44);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)&v54_.v54, v43, v44);
   if ((*(_BYTE*)v16 & 1) != 0) {
     v45 = *(_QWORD*)(v20 + 176);
     if (v45 != 0) {

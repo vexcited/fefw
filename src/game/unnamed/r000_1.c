@@ -48,12 +48,11 @@ __int64 GameHr_2a83d0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b8d00(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_2b8e00(_QWORD, _QWORD);
 __int64 GameHr_2b97b0(_QWORD);
-__int64 GameHr_55d1b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, _QWORD, _DWORD, _DWORD,
-                           _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, _QWORD);
-__int64 GameHr_55d400(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, _DWORD, _DWORD);
+__int64 GameHr_55d1b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                      _QWORD, float, _QWORD, _DWORD, _DWORD, _QWORD, _QWORD,
+                      _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_55d400(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                      _QWORD, float, _DWORD, _DWORD);
 __int64 GameHr_56e670(_QWORD);
 __int64 GameRoutine_57d040(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_58d5b0(_QWORD, _QWORD);
@@ -163,8 +162,7 @@ __int64 GameHr_f3a40(__int64 result)
       if (i >= v7 >> 6) {
         GameRoutine_f82d0(result);
       }
-      snd_a2af20(v23, 256, "%s/data_sound_%s.elf", v1,
-                         (const char*)(v6 + v3));
+      snd_a2af20(v23, 256, "%s/data_sound_%s.elf", v1, (const char*)(v6 + v3));
       v18_.v18 = 0;
       v18_.v19 = 0x2000;
       v8 = GameHr_190020(&v18_.v20, &GameData_1a9f09e);
@@ -1936,8 +1934,8 @@ __int64 GameHr_582640(__int64 result, float a2)
     }
     else {
       v5 = result;
-      if (!(v4 >= (float)(unsigned __int16)((
-                      __int64 (*)(void))GameHr_56e670)())) {
+      if (!(v4 >=
+            (float)(unsigned __int16)((__int64 (*)(void))GameHr_56e670)())) {
         result = v5;
       LABEL_5:
         *(float*)(result + 32) = v4;

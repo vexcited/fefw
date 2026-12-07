@@ -93,8 +93,7 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_171e560_alt1(__int64) __asm__("GameRoutine_171e560");
-__int64 GameRoutine_1862240_alt1(__int64,
-                                 __int64) __asm__("game_menu_1862240");
+__int64 GameRoutine_1862240_alt1(__int64, __int64) __asm__("game_menu_1862240");
 __int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
@@ -115,8 +114,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 bool GameRoutine_19efcc0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19efcc0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_157a1e0_alt1(__int64*, unsigned int*, unsigned __int8, char,
                               char, char, char) __asm__("game_gameui_157a1e0");
 void GameRoutine_171e690_alt1(__int64*, _QWORD*) __asm__("GameRoutine_171e690");

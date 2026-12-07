@@ -1407,8 +1407,7 @@ LABEL_20:
   v44_.v46 = v20;
   v32_.v32 = GameData_207bb70;
   v32_.v34 = &v32_.v32;
-  GameHr_16477d0(v17, "MID_Sys_Yes", (__int64)&v44_.v44,
-                      (__int64)&v32_.v32);
+  GameHr_16477d0(v17, "MID_Sys_Yes", (__int64)&v44_.v44, (__int64)&v32_.v32);
   BasicMenuCursor_16e0c00_alt1(v9, v17);
   if (v32_.v34 == &v32_.v32) {
     v21 = 4;
@@ -1438,8 +1437,7 @@ LABEL_45:
   v32_.v32 = GameData_207bb70;
   v44_.v46 = &v44_.v44;
   v32_.v34 = &v32_.v32;
-  GameHr_16477d0(v23, "MID_Sys_No", (__int64)&v44_.v44,
-                      (__int64)&v32_.v32);
+  GameHr_16477d0(v23, "MID_Sys_No", (__int64)&v44_.v44, (__int64)&v32_.v32);
   BasicMenuCursor_16e0c00_alt1(v9, v23);
   if (v32_.v34 == &v32_.v32) {
     v24 = 4;
@@ -3192,7 +3190,7 @@ LABEL_17:
     v7 = GameData_2259500 - (_QWORD)(v3 + 1);
     if ((_QWORD*)GameData_2259500 != v3 + 1) {
       memmove_plt((__int64)v3, (__int64)(v3 + 1),
-                          GameData_2259500 - (_QWORD)(v3 + 1));
+                  GameData_2259500 - (_QWORD)(v3 + 1));
     }
     GameData_2259500 = (__int64)v3 + v7;
   }
@@ -3294,7 +3292,7 @@ LABEL_17:
     v7 = GameData_2259500 - (_QWORD)(v3 + 1);
     if ((_QWORD*)GameData_2259500 != v3 + 1) {
       memmove_plt((__int64)v3, (__int64)(v3 + 1),
-                          GameData_2259500 - (_QWORD)(v3 + 1));
+                  GameData_2259500 - (_QWORD)(v3 + 1));
     }
     GameData_2259500 = (__int64)v3 + v7;
   }
@@ -3409,7 +3407,7 @@ LABEL_21:
     v9 = GameData_2259500 - (_QWORD)(v5 + 1);
     if ((_QWORD*)GameData_2259500 != v5 + 1) {
       memmove_plt((__int64)v5, (__int64)(v5 + 1),
-                          GameData_2259500 - (_QWORD)(v5 + 1));
+                  GameData_2259500 - (_QWORD)(v5 + 1));
     }
     GameData_2259500 = (__int64)v5 + v9;
   }
@@ -3520,7 +3518,7 @@ LABEL_21:
     v11 = GameData_2259500 - (_QWORD)(v7 + 1);
     if ((_QWORD*)GameData_2259500 != v7 + 1) {
       memmove_plt((__int64)v7, (__int64)(v7 + 1),
-                          GameData_2259500 - (_QWORD)(v7 + 1));
+                  GameData_2259500 - (_QWORD)(v7 + 1));
     }
     GameData_2259500 = (__int64)v7 + v11;
   }

@@ -1013,8 +1013,7 @@ LABEL_25:
         v30 = v32;
       }
     }
-    v34 = (float)(fminf(fmaxf(powf_plt(v30, 0x1.3333340000000p+0f),
-                              0x0.0p+0f),
+    v34 = (float)(fminf(fmaxf(powf_plt(v30, 0x1.3333340000000p+0f), 0x0.0p+0f),
                         0x1.0000000000000p+0f) *
                   0x1.cccccc0000000p-1f) +
           0x1.99999a0000000p-4f;
@@ -1316,9 +1315,8 @@ LABEL_100:
       __asm__ volatile("" ::"w"(v68));
     }
     if (v68 > 0x0.0p+0f) {
-      v67 = v67 *
-            powf_plt(*(float*)(*(_QWORD*)(v47 + 928) + 92LL) / v68,
-                                0x1.8000000000000p+0f);
+      v67 = v67 * powf_plt(*(float*)(*(_QWORD*)(v47 + 928) + 92LL) / v68,
+                           0x1.8000000000000p+0f);
     }
     if (!(v66 > 0x1.0000000000000p+0f)) {
       v69 = v66;

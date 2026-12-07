@@ -2,10 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void Manager_d9b060(PSEUDO_X8, _QWORD*,
-                                                   const char*, __int64,
-                                                   __int64, __int64, __int64*,
-                                                   int);
+__attribute__((swiftcall)) void Manager_d9b060(PSEUDO_X8, _QWORD*, const char*,
+                                               __int64, __int64, __int64,
+                                               __int64*, int);
 __attribute__((swiftcall)) void Manager_d9b420(PSEUDO_X8, _QWORD*,
                                                unsigned __int8*);
 __attribute__((swiftcall)) void game_hub_d99f80(PSEUDO_X8, __int64);

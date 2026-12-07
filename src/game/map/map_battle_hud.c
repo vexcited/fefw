@@ -38,7 +38,7 @@ __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, _QWORD);
 __int64 game_map_18c5620(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_18c57d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_18c5980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+                         _QWORD);
 __int64 game_map_18c5f30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18c5f30_alt1(__int64, __int64, char, int, int,
                                  char) __asm__("game_map_18c5f30");
@@ -1354,8 +1354,7 @@ float MapBattleHUD_18c5bc0(__int64 a1, char a2)
         v23 = game_HasSkill(a1 + 1744, &v26) & 1;
       }
     }
-    game_map_18c5f30(v21, v25, v23, *(unsigned __int8*)(a1 + 499), 0,
-                        a2 & 1);
+    game_map_18c5f30(v21, v25, v23, *(unsigned __int8*)(a1 + 499), 0, a2 & 1);
   }
   return v2;
 }

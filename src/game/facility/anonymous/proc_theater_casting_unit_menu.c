@@ -447,7 +447,7 @@ __int64 ProcTheaterCastingUnitMenu_Unknown84(__int64 a1)
 LABEL_39:
   LayoutAccessor_1562060(a1 + 848, "L_Cast02/T_Txt", v32);
   LayoutAccessor_1562060(a1 + 848, "T_Txt",
-                      *(_QWORD*)(*(_QWORD*)(a1 + 1216) + 48LL));
+                         *(_QWORD*)(*(_QWORD*)(a1 + 1216) + 48LL));
   v33 = *(unsigned __int8*)(*(_QWORD*)(a1 + 1216) + 72LL);
   if (v33 == 4) {
     v34 = nullptr;
@@ -877,8 +877,7 @@ __int64 ProcTheaterCastingUnitMenu_Unknown160(__int64 a1)
   v5_.v20 = 8;
   v5_.v6 = -65529;
   v5_.v7 = -65528;
-  return task_a4dbe0(v3, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
-                            v5_.v5);
+  return task_a4dbe0(v3, "MID_Menu_PlayerFacility_UnitSelect_Help", 0, v5_.v5);
 }
 
 __int64

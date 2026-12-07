@@ -164,8 +164,7 @@ void game_hub_ObjectControllerDngBanquet_InitializeImpl(__int64* a1)
       }
     }
   }
-  v10 = GameHr_dbc1e0(*(_QWORD**)GameData_212c6a0[0],
-                           *(_QWORD*)(a1[1] + 72));
+  v10 = GameHr_dbc1e0(*(_QWORD**)GameData_212c6a0[0], *(_QWORD*)(a1[1] + 72));
   if (v10 != nullptr && *((_DWORD*)v10 + 3) != 0) {
     game_hub_dfc000(a1[1]);
     return;

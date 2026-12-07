@@ -188,8 +188,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c6e0;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          game_109d2e0(v5, v14, (__int64)"Jnt_C_Hip", (__int64)v23_.v23,
-                              0);
+          game_109d2e0(v5, v14, (__int64)"Jnt_C_Hip", (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v17 = 32;
           }
@@ -204,8 +203,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c760;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          game_109d2e0(v6, v15, (__int64)"Jnt_C_Hip", (__int64)v23_.v23,
-                              0);
+          game_109d2e0(v6, v15, (__int64)"Jnt_C_Hip", (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v18 = 32;
           }
@@ -220,8 +218,8 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c7e0;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          game_109d2e0(v4, v15, (__int64)"Loc_LH_C_Trans",
-                              (__int64)v23_.v23, 0);
+          game_109d2e0(v4, v15, (__int64)"Loc_LH_C_Trans", (__int64)v23_.v23,
+                       0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v19 = 32;
           }
@@ -236,8 +234,8 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c860;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          game_109d2e0(v7, v15, (__int64)"Loc_RH_C_Trans",
-                              (__int64)v23_.v23, 0);
+          game_109d2e0(v7, v15, (__int64)"Loc_RH_C_Trans", (__int64)v23_.v23,
+                       0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v20 = 32;
           }
@@ -252,8 +250,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c8e0;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          game_109d2e0(v8, v15, (__int64)"Jnt_L_Wheel",
-                              (__int64)v23_.v23, 0);
+          game_109d2e0(v8, v15, (__int64)"Jnt_L_Wheel", (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v21 = 32;
           }
@@ -268,8 +265,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c960;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          game_109d2e0(v9, v15, (__int64)"Jnt_R_Wheel",
-                              (__int64)v23_.v23, 0);
+          game_109d2e0(v9, v15, (__int64)"Jnt_R_Wheel", (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v22 = 32;
           }
@@ -1713,7 +1709,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
                                  -0x1.0000000000000p+0f) *
                          v31);
           v51 = powf_plt(0x1.0000000000000p+0f - v48,
-                                    v50 * 0x1.df851e0000000p+4f);
+                         v50 * 0x1.df851e0000000p+4f);
           v52 = a1 + 4LL * a3;
           v53 = 0x1.0000000000000p+0f - v51;
           v54 = (float*)(v52 + 264);

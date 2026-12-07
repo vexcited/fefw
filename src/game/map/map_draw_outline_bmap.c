@@ -1212,9 +1212,8 @@ __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2)
     *(_QWORD*)(v9 + 136) = *(_QWORD*)(a2 + 88);
     *(_QWORD*)(v9 + 128) = *(_QWORD*)(a2 + 80);
     if (v9 + 48 != a2) {
-      GameHr_f155c0(
-          v9 + 144, *(char**)(a2 + 96), *(char**)(a2 + 104),
-          (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
+      GameHr_f155c0(v9 + 144, *(char**)(a2 + 96), *(char**)(a2 + 104),
+                    (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
       CharacterController_d42d20(
           v10 + 168, *(_QWORD*)(a2 + 120), *(_QWORD*)(a2 + 128),
           (__int64)(*(_QWORD*)(a2 + 128) - *(_QWORD*)(a2 + 120)) >> 4);

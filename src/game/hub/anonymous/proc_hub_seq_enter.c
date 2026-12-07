@@ -99,10 +99,14 @@ __attribute__((swiftcall)) void GameRoutine_e1bfe0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 Dir_70d7a0(_QWORD);
 __int64 GameHr_17b8dd0(__int64);
 __int64 GameHr_17b95c0(_QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
 __int64 GameRoutine_717fc0(_QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___functional_8319e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_8319e0(_QWORD, _QWORD,
+                                                          _QWORD, _QWORD,
+                                                          _QWORD);
 __int64 GameHr_86b4e0(_QWORD);
 __int64 GameHr_88d160(_QWORD);
 __int64 GameRoutine_913ca0(__int64, __int64*);
@@ -207,8 +211,9 @@ __attribute__((swiftcall)) void game_hub_e1b4d0(PSEUDO_X8, _QWORD, int);
 __attribute__((swiftcall)) void game_hub_e1bfe0(PSEUDO_X8, __int64, __int64,
                                                 __int64*);
 __int64 GameHr_717fc0(unsigned __int64*, int);
-__int64 GameRoutine_8319e0_alt1(__int64 result, char*, __int64, __int64,
-                                char) __asm__("llvm_libcxx_21_libcxx_include___functional_8319e0");
+__int64 GameRoutine_8319e0_alt1(
+    __int64 result, char*, __int64, __int64,
+    char) __asm__("llvm_libcxx_21_libcxx_include___functional_8319e0");
 __int64 GameRoutine_86b4e0_alt1(__int64*) __asm__("GameHr_86b4e0");
 __int64 LocatorDispos_db2560(__int64, unsigned __int8*);
 __int64 ProcList_9bd480_alt1(__int64) __asm__("ProcList_9bd480");
@@ -244,9 +249,10 @@ void game_hub_anonymous_ProcHubSeqEnter_RunRecallData(__int64 a1);
 extern __int64 game_ProcFadeView_instance_;
 __int64 ProcHubSeqEnter_916320(__int64 a1);
 __int64 GameHr_918ce0(__int64*, __int64);
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 void GameHr_913ca0(__int64, __int64);
 void ProcHubSeqEnter_915440(__int64 a1);
@@ -1198,7 +1204,8 @@ _QWORD* ProcHubSeqEnter_9161e0(__int64 a1)
   __int64 v8;
   __int64 v9;
 
-  result = (_QWORD*)game_hub_EventManager_TryRunHitEvent(*(_QWORD*)GameData_212dc68, 1);
+  result = (_QWORD*)game_hub_EventManager_TryRunHitEvent(
+      *(_QWORD*)GameData_212dc68, 1);
   if (game_hub_ProcHubSeqView_instance_ != 0 &&
       *(_DWORD*)(game_hub_ProcHubSeqView_instance_ + 152) != 0) {
     return result;
@@ -2730,8 +2737,7 @@ game_hub_anonymous_ProcHubSeqEnter_RunNextTimeline_closure_Invoke(__int64 a1)
   v2 = GameHr_e2a8a0(*(_QWORD*)GameData_212dbd8[0]);
   if (game_GameModeData_instance_ != 0 &&
       *(_QWORD*)(game_GameModeData_instance_ + 24) != 0 &&
-      (GameHr_88d160(*(_QWORD*)(game_GameModeData_instance_ + 24)) & 1) !=
-          0) {
+      (GameHr_88d160(*(_QWORD*)(game_GameModeData_instance_ + 24)) & 1) != 0) {
     if (game_gmap_GmapClock_instance_ != 0) {
       v3 = game_gmap_GmapClock_instance_ + 8;
     }
@@ -2980,7 +2986,7 @@ game_hub_anonymous_ProcHubSeqEnter_RunLocalWarp_closure_Invoke(int32x2_t* a1)
   Manager_d54c90_alt1(*(_QWORD*)GameData_212dbb8[0]);
   if (*(int*)(GameData_21f3d08 + 16) <= 0) {
     ((void (*)(__int64, __int64))game_hub_efa7e0)(GameData_21f3d08,
-                                                     0x100000000LL);
+                                                  0x100000000LL);
   }
   game_dbdff0(*(_QWORD*)GameData_212dbf8, a1 + 4);
   HubCharacterNatives_cb9240((_QWORD*)GameData_21ec7c0);

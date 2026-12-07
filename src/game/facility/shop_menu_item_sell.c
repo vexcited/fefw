@@ -7,7 +7,7 @@ __int64 Util_1581060(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_15de9d0(_QWORD, _QWORD);
 __int64 GameHr_15dea90(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_16eb610(_QWORD*, unsigned int, _BYTE*, __int64, __int64,
-                            unsigned int, int);
+                       unsigned int, int);
 __int64 game_facility_1704ae0(_QWORD, _QWORD);
 __int64 game_facility_1704d80(_QWORD);
 __int64 game_facility_1873150(_QWORD*);
@@ -284,8 +284,7 @@ LABEL_6:
       v9 = v13;
     }
   }
-  GameHr_16eb610(a1, 0, "L_CostGold", (__int64)"Icon", (__int64)"T_Num",
-                      v9, 0);
+  GameHr_16eb610(a1, 0, "L_CostGold", (__int64)"Icon", (__int64)"T_Num", v9, 0);
   v16 = a1[7];
   if (v16 == 0) {
     goto LABEL_16;

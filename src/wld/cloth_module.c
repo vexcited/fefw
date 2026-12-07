@@ -23,8 +23,11 @@ __int64 Model_a66980(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fbfd68[])();
 extern __int64 as_g_base_frame_counter;
 unsigned __int64 CharacterBuilder_a585e0(unsigned __int64 result, __int64);
-void llvm_libcxx_21_libcxx_include___vector_a58fe0(__int64, __int64, float32x4_t*, char, float32x4_t _Q0,
-                        double, double, double, double, long double);
+void llvm_libcxx_21_libcxx_include___vector_a58fe0(__int64, __int64,
+                                                   float32x4_t*, char,
+                                                   float32x4_t _Q0, double,
+                                                   double, double, double,
+                                                   long double);
 _QWORD* wld_ClothModule_ClothModule_alt1(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     __int64 a6) __asm__("wld_ClothModule_ClothModule");
@@ -233,8 +236,9 @@ void wld_ClothModule_ClothModule_lambda0_Invoke(__int64 a1, float32x4_t a2,
     // The ldr into s0 clears the upper lanes.
     a2 = vreinterpretq_f32_u32(
         (uint32x4_t){*(_DWORD*)(as_g_base_frame_counter + 156)});
-    llvm_libcxx_21_libcxx_include___vector_a58fe0(v7 + 24, *(_QWORD*)(v7 + 72), *(float32x4_t**)(v7 + 80),
-                       *(_BYTE*)(v7 + 96), a2, a3, a4, a5, a6, a7);
+    llvm_libcxx_21_libcxx_include___vector_a58fe0(
+        v7 + 24, *(_QWORD*)(v7 + 72), *(float32x4_t**)(v7 + 80),
+        *(_BYTE*)(v7 + 96), a2, a3, a4, a5, a6, a7);
   }
 }
 

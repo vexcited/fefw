@@ -145,8 +145,7 @@ __int64 CmdBtlRecord_ebc930(__int64 a1)
   *(_QWORD*)(v2 + 8) = 0;
   game_ProcInst_Register(v2);
   *(_QWORD*)v2 = game_cmdbtl_anonymous_ProcCmdBtlSeqRecord_vtable;
-  return ProcInst_657850(v2, &GameData_221d478, "ProcCmdBtlSeqRecord", 1,
-                            a1);
+  return ProcInst_657850(v2, &GameData_221d478, "ProcCmdBtlSeqRecord", 1, a1);
 }
 
 __int64 CmdBtlRecord_ebccc0(__int64 a1, int a2, int a3, char a4)

@@ -553,7 +553,7 @@ void EventMemoryMenuItem_DrawText(__int64 a1)
             LABEL_7:
               if (v2 == 2) {
                 v6 = task_a4dbe0(*msg_MessageManager_instance__ptr[0],
-                                        "MID_Sys_ValueEmptyLong", 0, &tag_);
+                                 "MID_Sys_ValueEmptyLong", 0, &tag_);
                 if (v6 != nullptr) {
                   v7 = v6;
                   v8 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Chapter");

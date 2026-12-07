@@ -330,10 +330,8 @@ void game_telop_1766040(__int64 a1, int* a2, _BYTE* a3)
               v34 = 0;
             }
             GameHr_1841470(v34, v33);
-            game_telop_1763490(v13, (__int64)"L_Skill00",
-                                *(_QWORD*)(v10 + 48));
-            game_telop_1763490(v13, (__int64)"L_Skill01",
-                                *(_QWORD*)(v18 + 48));
+            game_telop_1763490(v13, (__int64)"L_Skill00", *(_QWORD*)(v10 + 48));
+            game_telop_1763490(v13, (__int64)"L_Skill01", *(_QWORD*)(v18 + 48));
             v36 = *(_QWORD*)(a1 + 1176);
             v37 = *(_QWORD*)(a1 + 1184);
             v38 = v36 + 8LL * v9;
@@ -386,8 +384,7 @@ void game_telop_1766040(__int64 a1, int* a2, _BYTE* a3)
               v21 = *(unsigned __int8*)(v10 + 34);
             }
             GameHr_1841470(v20, v21);
-            game_telop_1763490(v13, (__int64)"L_Skill00",
-                                *(_QWORD*)(v10 + 48));
+            game_telop_1763490(v13, (__int64)"L_Skill00", *(_QWORD*)(v10 + 48));
             v25 = *(_QWORD*)(a1 + 1176) + 8LL * v9;
             v26 = *(_QWORD*)(a1 + 1184);
             v27 = v26 - (v25 + 8);

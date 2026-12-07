@@ -1539,7 +1539,7 @@ void game_113de80(_QWORD* a1, __int64 a2, __int64** a3)
         v196_.v196[0] = 0;
         *(_WORD*)v198_.v198 = 10498;
         GameHr_112cc60((__int64)&v205_.v205, v198_.v198,
-                            (unsigned __int8*)v196_.v196);
+                       (unsigned __int8*)v196_.v196);
         if ((v196_.v196[0] & 1) != 0 && v196_.v197 != 0) {
           v64 = 128;
           if (*(_QWORD*)(*v4 + 200) == 0) {
@@ -2901,7 +2901,7 @@ __int64 game_1206ca0(__int64 a1)
       v48 = v47 != 0 & v47 <= v6;
       if (v48 &&
           (GameHr_747a00(*(_QWORD*)(*(_QWORD*)v7 + 8LL), (unsigned int)v15,
-                              (unsigned int)v16, *(_QWORD*)(v2 + 8), 0) &
+                         (unsigned int)v16, *(_QWORD*)(v2 + 8), 0) &
            1) != 0) {
         v49 = *(_QWORD*)(GameData_21cd158 + 16);
         if ((unsigned int)(v15 + v70) >= 0x400) {

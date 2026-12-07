@@ -139,8 +139,7 @@ __int64 GameHr_19170a0(__int64 result, const char*);
 __int64 GameRoutine_1631660_alt1(__int64 result, char,
                                  char) __asm__("GameRoutine_1631660");
 __int64 GameRoutine_1917400_alt1(__int64 result, const char*, unsigned __int64,
-                                 __int64, char,
-                                 char) __asm__("spine_1917400");
+                                 __int64, char, char) __asm__("spine_1917400");
 __int64 LayoutAccessor_1567000_alt1(__int64,
                                     char) __asm__("LayoutAccessor_1567000");
 __int64 UnitMakeCamera_179bd40_alt1(__int64) __asm__("UnitMakeCamera_179bd40");
@@ -163,9 +162,8 @@ char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 const char*
 game_HashString32_alt2(const char* result) __asm__("game_HashString32");
 extern char GameData_1ba4138_alt1[96] __asm__("GameData_1ba4138");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 void TrickEntity_7d1480(__int64);
 void UnitMake_1630d20_alt2(__int64, char) __asm__("UnitMake_1630d20");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -2985,8 +2983,7 @@ __int64 UnitMake_16337a0(__int64 a1)
   }
   v11 = 0;
 LABEL_15:
-  v12 =
-      task_618640(4, v6, v5, *(float*)(a1 + 164), 0x1.9000000000000p+6f);
+  v12 = task_618640(4, v6, v5, *(float*)(a1 + 164), 0x1.9000000000000p+6f);
   result = game_character_1084940(v11, 0, v12);
   if (*(float*)(a1 + 164) >= 0x1.9000000000000p+6f) {
     v14 = *(unsigned __int8**)(a1 + 16);

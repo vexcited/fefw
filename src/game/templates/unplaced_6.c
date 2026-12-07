@@ -1106,8 +1106,7 @@ void game_templates_668d80()
     GameHr_9b15a0(
         *(_QWORD*)((char*)((__int128*)0x10LL) + (_QWORD)GameData_212c628));
     GameHr_809990(*(_QWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v119));
-    GameHr_867800(
-        *(_UNKNOWN**)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v119));
+    GameHr_867800(*(_UNKNOWN**)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v119));
     GameSubquestData_1259670(
         *v44, *(_QWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v119));
     GameSideStoryData_12b4d50(

@@ -66,8 +66,7 @@ __int64 MapObj_Destructor(__int64 a1, __int64 a2)
           v13 = game_map_812b00(v21);
         }
         else {
-          v13 =
-              game_map_8129a0((unsigned int)*(v12 - 1), (unsigned int)*v12);
+          v13 = game_map_8129a0((unsigned int)*(v12 - 1), (unsigned int)*v12);
         }
         v14 = v13;
         v15 = (*(__int64 (**)(__int64))(*(_QWORD*)v13 + 64LL))(v13);

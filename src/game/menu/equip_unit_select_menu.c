@@ -1521,7 +1521,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
                 if ((v56 & 0xFFF) != 0 ||
                     (v200_.v200 = *(_QWORD*)(v54 + 392), v200_.v201 = v54,
                      ((v56 = *GameHr_932460((unsigned __int8*)(v54 + 1880),
-                                                 &v200_.v200)) &
+                                            &v200_.v200)) &
                       0xFFF) != 0)) {
                   v58 = v208++;
                   v205 = game_util_Format("L_Skill%02d", v58);

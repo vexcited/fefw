@@ -47,8 +47,8 @@ extern __int64* GameData_212fc70[2];
 extern __int64 GameData_212d690;
 extern char GameData_1a9f09e;
 float32x4_t* game_156c240(float32x4_t* result);
-unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*,
-                                  _QWORD*, __int64);
+unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*, _QWORD*,
+                              __int64);
 void game_156c910(__int64, __int64, int, ...);
 void LayoutAccessor_1562680_alt1(__int64*, __int64,
                                  float) __asm__("LayoutAccessor_1562680");
@@ -794,8 +794,8 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
           v33 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v14, (__int64)"T_Txt"),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
           if (v33 != nullptr) {
-            ui_text_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57,
-                                v33, v33[27]),
+            ui_text_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57, v33,
+                            v33[27]),
                 v12 = COERCE_AS(__typeof__(v12),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
             v34 = v58[0];
@@ -817,8 +817,8 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
           v39 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v14, (__int64)"T_NumLv"),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
           if (v39 != nullptr) {
-            ui_text_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57,
-                                v39, v39[27]),
+            ui_text_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57, v39,
+                            v39[27]),
                 v12 = COERCE_AS(__typeof__(v12),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
             v40 = v58[0];

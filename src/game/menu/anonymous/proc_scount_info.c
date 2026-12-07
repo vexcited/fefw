@@ -913,8 +913,7 @@ LABEL_216:
     v101 = GameData_212ceb0;
   }
   if (*v101 == *GameData_212ceb0) {
-    v102 =
-        (unsigned __int8*)GameHr_6d36d0(a1[133], *(long double*)&result);
+    v102 = (unsigned __int8*)GameHr_6d36d0(a1[133], *(long double*)&result);
     v103 = GameData_212c8b0[0];
     if (*v102 == *(unsigned __int8*)GameData_212c8b0[0] &&
         v102[1] == *((unsigned __int8*)GameData_212c8b0[0] + 1) &&

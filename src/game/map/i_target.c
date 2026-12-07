@@ -76,7 +76,7 @@ __int64 game_map_ITarget_EachTarget_lambda1_Invoke_782210(__int64 a1,
                                                           __int64 a4);
 __int64* game_UnitPool_Get_alt2(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameHr_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
-                           __int64);
+                      __int64);
 __int64 MapUtil_753570_alt1(_QWORD, _QWORD) __asm__("MapUtil_753570");
 __int64 MapUtil_753920(_QWORD, _QWORD, _QWORD);
 __int64 MapUtil_753bb0(__int64 result);

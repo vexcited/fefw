@@ -5,8 +5,8 @@
 _QWORD* GameHr_152dfa0(_QWORD*, __int64*);
 _QWORD* Situation_767300(_QWORD*, _QWORD*);
 _QWORD* Troop_133e4e0(__int64);
-__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8,
-                                                    __int64(__fastcall*)());
+__attribute__((swiftcall)) void
+game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, __int64(__fastcall*)());
 __attribute__((swiftcall)) void HonorFile_9c7620(PSEUDO_X8, unsigned __int16*);
 __attribute__((swiftcall)) void TroopMgr_134b820(PSEUDO_X8, _QWORD*);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
@@ -214,9 +214,8 @@ float LayoutAccessor_15637c0_alt1(__int64*, const char*,
                                   char) __asm__("LayoutAccessor_15637c0");
 float LayoutAccessor_15638b0_alt1(__int64*, const char*,
                                   char) __asm__("LayoutAccessor_15638b0");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 game_gmap_1656640(__int64 result, float a2);
@@ -830,12 +829,12 @@ void game_gmap_152cc00(__int64 a1)
   LABEL_26:
     if (*(_BYTE*)(v6 + 165) != 0) {
       if ((v74_.v74 = (__int64*)v6,
-           (v17 = GameHr_152dfa0((_QWORD*)(a1 + 208),
-                                      (__int64*)&v74_.v74)) != nullptr) &&
+           (v17 = GameHr_152dfa0((_QWORD*)(a1 + 208), (__int64*)&v74_.v74)) !=
+               nullptr) &&
               v17[4] != v17[3] ||
           ((v74_.v74 = (__int64*)v6, v14 == 0) || *(_DWORD*)(v14 + 60) != 3) &&
               (v18 = GameHr_152dfa0((_QWORD*)(a1 + 248),
-                                         (__int64*)&v74_.v74)) != nullptr &&
+                                    (__int64*)&v74_.v74)) != nullptr &&
               v18[4] != v18[3]) {
         if ((unsigned __int64)v4 < v5) {
           *v4++ = v6;

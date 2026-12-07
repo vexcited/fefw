@@ -2386,7 +2386,7 @@ float32x4_t game_bcfba0(float32x4_t* a1)
 __int64 game_17d2720()
 {
   GameHr_2b0((__int64)GameRoutine_9b8480, (__int64)&GameData_2265a08,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_2265a38 = 0;
   GameData_2265a18 = 0;
   GameData_2265a20 = 0;
@@ -2401,7 +2401,7 @@ __int64 game_17d2720()
   GameData_2265a70 = 0;
   GameData_2265a78 = 0;
   return GameHr_2b0((__int64)GameData_212d888, (__int64)&GameData_2265a18,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 game_17d4c00(unsigned int a1)

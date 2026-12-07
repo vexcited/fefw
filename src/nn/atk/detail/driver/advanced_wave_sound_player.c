@@ -37,8 +37,7 @@ __int64 BaseNx_288da0(_QWORD*, __int64);
 __int64 GameRoutine_2a6460_alt1(__int64) __asm__("GameHr_2a6460");
 __int64 GameRoutine_2a6520_alt1(__int64, unsigned int*, int, __int64,
                                 unsigned int) __asm__("GameHr_2a6520");
-__int64 GameRoutine_2a6920_alt1(__int64 result,
-                                int) __asm__("GameHr_2a6920");
+__int64 GameRoutine_2a6920_alt1(__int64 result, int) __asm__("GameHr_2a6920");
 __int64 GameRoutine_2a6b30_alt1(unsigned int, unsigned int, __int64,
                                 __int64) __asm__("GameHr_2a6b30");
 

@@ -40,10 +40,10 @@ __int64* Layout_1363bc0_alt1(__int64* result,
 __int64 ui_Layout_Draw_lambda0_Invoke(__int64 a1, _QWORD* a2, __int64 a3,
                                       __int64 a4, _QWORD* a5);
 __attribute__((swiftcall)) void game_13678f0(PSEUDO_X8, __int64 result,
-                                                    const char**, __int64,
-                                                    __int64, __int64);
+                                             const char**, __int64, __int64,
+                                             __int64);
 __int64 game_beefc0(char**, __int64, __int64, __int64, unsigned int,
-                           unsigned int, __int64);
+                    unsigned int, __int64);
 __int64 LayoutEx_579180(_QWORD);
 __int64 LayoutEx_57b150(_QWORD* a1, __int64 a2, _QWORD* a3, __int64 a4,
                         __int64 a5);
@@ -97,8 +97,8 @@ Layout_1685360(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
 __int64 TextBox_59d3c0(__int64 result, __int64);
 extern __int64 game_g_frame_clock;
 float TextBox_59d550(__int64, __int64);
-unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*,
-                                  _QWORD*, __int64);
+unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*, _QWORD*,
+                              __int64);
 void Layout_1363800(_QWORD* a1, __int64* a2, __int64 a3, __int64 a4);
 _QWORD* Layout_1363800_alt1(_QWORD* result, __int64*, __int64,
                             __int64) __asm__("Layout_1363800");
@@ -116,9 +116,9 @@ struct layout_float_pair {
   float x;
   float y;
 };
-struct layout_float_pair GameRoutine_190a0c0_alt1(float*, __int64, float*,
-                                                  _QWORD*, __int64)
-    __asm__("ui_text_190a0c0");
+struct layout_float_pair
+GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
+                         __int64) __asm__("ui_text_190a0c0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64* Layout_1363220(__int64* result);
 void Layout_1364020(_QWORD* a1, __int64 a2, __int64 a3);
@@ -294,8 +294,8 @@ __int64 Layout_13636c0(__int64 result)
   v4 = *(char***)(*game_g_frame_clock_ptr[0] + 16664);
   v12_.v12[0] = GameData_2109ae8;
   v10_.v10[0] = GameData_2109b78;
-  game_beefc0(v4, (__int64)v8_.v8, (__int64)v12_.v12, (__int64)v10_.v10,
-                     1u, v3, 0);
+  game_beefc0(v4, (__int64)v8_.v8, (__int64)v12_.v12, (__int64)v10_.v10, 1u, v3,
+              0);
   if (v10_.v11 == v10_.v10) {
     v5 = 32;
   }
@@ -933,9 +933,9 @@ __int64 Layout_ControlCreator_Unknown2(__int64 a1, __int64 a2, __int64 a3,
 
   v18[0] = *a4;
   v18[1] = (const char*)strlen_alt1(v18[0]);
-  result = X8CALL_X0(
-      __int64, game_13678f0((void*)(&v16_.v16), ui_Manager_instance_,
-                                   v18, (__int64)a4, a3, *(_QWORD*)(a1 + 8)));
+  result = X8CALL_X0(__int64,
+                     game_13678f0((void*)(&v16_.v16), ui_Manager_instance_, v18,
+                                  (__int64)a4, a3, *(_QWORD*)(a1 + 8)));
   v8 = v16_.v16;
   if (v16_.v16 != 0) {
     v9 = *(_QWORD**)(a1 + 8);

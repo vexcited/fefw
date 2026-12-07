@@ -26,8 +26,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameHr_157af40(__int64*, unsigned int);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void DeliveryMaterialMenuItem_DrawText(__int64 a1);
 
 void DeliveryMaterialMenuItem_DrawText(__int64 a1)

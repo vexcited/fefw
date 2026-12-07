@@ -36,8 +36,7 @@ __n128
 VibrationGroup_13e9d0_alt1(__int64 a1,
                            const char* a2) __asm__("VibrationGroup_13e9d0");
 __int64* VibrationGroup_13eb00_alt1(__int64*) __asm__("VibrationGroup_13eb00");
-__int64 GameRoutine_13f240_alt1(__int64*,
-                                __int64) __asm__("GameHr_13f240");
+__int64 GameRoutine_13f240_alt1(__int64*, __int64) __asm__("GameHr_13f240");
 __int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
                                 ...) __asm__("snd_a2af20");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");

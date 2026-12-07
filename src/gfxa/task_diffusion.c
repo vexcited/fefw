@@ -99,9 +99,8 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v32_.v34)[6])(v32_.v34, v35);
   }
   v3 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 1),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v35);
+  game_604060((__int64)(a1 + 1), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v35);
   a1[16] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1));
   if (v32_.v34 == &v32_.v32) {
     v4 = 4;

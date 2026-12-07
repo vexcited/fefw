@@ -67,14 +67,12 @@ __int64 GameRoutine_65f240_alt1(__int64 result,
                                 __int64) __asm__("GameHr_65f240");
 __int64 GmapSituation_14dc560_alt1(__int64 result,
                                    __int64) __asm__("GmapSituation_14dc560");
-unsigned __int64
-GameRoutine_65f300_alt1(unsigned __int64 result,
-                        const char*) __asm__("GameHr_65f300");
+unsigned __int64 GameRoutine_65f300_alt1(unsigned __int64 result,
+                                         const char*) __asm__("GameHr_65f300");
 unsigned __int64 GameGmapData_Unknown8(__int64 a1, unsigned __int64 a2);
 __int64 GameHr_876a40(_QWORD*, _QWORD*);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_ffa3e0_alt1(_QWORD*, _QWORD*,
-                             _DWORD*) __asm__("game_ffa3e0");
+void GameRoutine_ffa3e0_alt1(_QWORD*, _QWORD*, _DWORD*) __asm__("game_ffa3e0");
 void HubDisposSimulation_Destructor(_QWORD*);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -738,8 +736,7 @@ __int64 GameGmapData_Unknown9(__int64 result, __int64 a2, unsigned int a3)
       }
       result = GmapSituation_14dc720(*GameData_2130e70, a2);
       if (a3 < 8 ||
-          (result = GameHr_1521120(*(_QWORD*)GameData_2130e20, a2),
-           a3 == 8) ||
+          (result = GameHr_1521120(*(_QWORD*)GameData_2130e20, a2), a3 == 8) ||
           (result = BladeResonance_14b6fc0(
                *(_QWORD*)(*(_QWORD*)GameData_212d748[0] + 8LL), a2),
            a3 < 0xB)) {
@@ -748,8 +745,8 @@ __int64 GameGmapData_Unknown9(__int64 result, __int64 a2, unsigned int a3)
         return result;
       }
     LABEL_15:
-      result = GameHr_15453a0(
-          *(_QWORD*)(*(_QWORD*)GameData_212d740[0] + 8LL), a2);
+      result =
+          GameHr_15453a0(*(_QWORD*)(*(_QWORD*)GameData_212d740[0] + 8LL), a2);
       goto LABEL_22;
     }
   }

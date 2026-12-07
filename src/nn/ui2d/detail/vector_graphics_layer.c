@@ -4,7 +4,7 @@
 
 __int64 GameHr_59f870(__int64, unsigned int, __int64);
 __int64 GameHr_5a71e0(__int64 result, __int64, __int64, int, int,
-                           unsigned __int16*);
+                      unsigned __int16*);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;

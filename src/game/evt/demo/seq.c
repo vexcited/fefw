@@ -185,8 +185,7 @@ __int64 GameHr_f41c80();
 __int64 GameRoutine_14a1390_alt2(__int64*, char) __asm__("GameRoutine_14a1390");
 __int64 GameRoutine_60a020_alt2(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_b86fb0_alt1(__int64, int,
-                                float) __asm__("GameHr_b86fb0");
+__int64 GameRoutine_b86fb0_alt1(__int64, int, float) __asm__("GameHr_b86fb0");
 __int64 ScheduleNatives_869280(__int64 result, __int16*);
 __int64 Seq_a85ad0(__int64 result, float);
 __int64 WindLoader_c72b30_alt1(__int64 result,
@@ -224,9 +223,9 @@ void GameRoutine_110b3e0_alt1(_QWORD*) __asm__("GameHr_110b3e0");
 void GameRoutine_11c4460_alt1(__int64) __asm__("GameHr_11c4460");
 void GameRoutine_11c71e0_alt1(__int64*) __asm__("GameHr_11c71e0");
 void GameRoutine_11caf60_alt1(__int64) __asm__("GameHr_11caf60");
-void GameRoutine_1937a70_alt1(__int64) __asm__("llvm_libcxx_21_libcxx_include___functional_1937a70");
-void GameRoutine_716420_alt1(__int64,
-                             unsigned __int8) __asm__("GameHr_716420");
+void GameRoutine_1937a70_alt1(__int64) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_1937a70");
+void GameRoutine_716420_alt1(__int64, unsigned __int8) __asm__("GameHr_716420");
 void SceneObjectWork_11ca3a0(__int64);
 void Seq_a85600_alt1(__int64) __asm__("Seq_a85600");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");

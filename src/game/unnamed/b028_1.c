@@ -2651,7 +2651,8 @@ __int64 GameHr_14acef0(__int64 a1, int a2)
     GameData_224bd70 = 13;
     GameData_224bd88 = 0;
     GameData_224c0c0 = (__int64)GameHr_14af760;
-    GameData_224c200 = (__int64)game_gmap_anonymous_ProcGmapCommandSeq_EndDestroyHellGate;
+    GameData_224c200 =
+        (__int64)game_gmap_anonymous_ProcGmapCommandSeq_EndDestroyHellGate;
     GameData_224bd90 = 0;
     GameData_224bd98 = 0;
     GameData_224bda0 = 0;
@@ -2838,7 +2839,8 @@ __int64 GameHr_14acef0(__int64 a1, int a2)
     GameData_224c490 = 1;
     GameData_224c4a0 = 2000;
     GameData_224c4c0 = (__int64)ProcGmapCommandSeq_14b0740;
-    GameData_224c400 = (__int64)game_gmap_anonymous_ProcGmapCommandSeq_ExecuteStay;
+    GameData_224c400 =
+        (__int64)game_gmap_anonymous_ProcGmapCommandSeq_ExecuteStay;
     GameData_224c580 = (__int64)GameRoutine_14b07a0;
     GameData_224c3c0 = (__int64)GameData_212c720;
     GameData_224c3d0 = 0;
@@ -3446,7 +3448,8 @@ __int64 GameHr_14acef0(__int64 a1, int a2)
     GameData_224d8a0 = 0;
     GameData_224d8a8 = 0;
     GameData_224d810 = 22;
-    GameData_224d000 = (__int64)game_gmap_anonymous_ProcGmapCommandSeq_AfterChangeCorps;
+    GameData_224d000 =
+        (__int64)game_gmap_anonymous_ProcGmapCommandSeq_AfterChangeCorps;
     GameData_224d818 = 0;
     GameData_224d820 = 0;
     GameData_224d828 = 0;
@@ -3478,7 +3481,8 @@ __int64 GameHr_14acef0(__int64 a1, int a2)
     GameData_224d728 = 0;
     GameData_224d738 = 0;
     GameData_224d740 = (__int64)ProcGmapCommandSeq_14b15c0;
-    GameData_224cf40 = (__int64)game_gmap_anonymous_ProcGmapCommandSeq_AfterCreateCorps;
+    GameData_224cf40 =
+        (__int64)game_gmap_anonymous_ProcGmapCommandSeq_AfterCreateCorps;
     GameData_224d748 = 0;
     GameData_224d750 = 0;
     GameData_224d758 = 0;

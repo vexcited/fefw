@@ -1145,8 +1145,7 @@ LABEL_44:
       v246 = COERCE_AS(__typeof__(v246), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
-      GameHr_16832b0(&v277_.v277, v136, (__int64)v134, (__int64)"N_Pin",
-                          v137),
+      GameHr_16832b0(&v277_.v277, v136, (__int64)v134, (__int64)"N_Pin", v137),
           v246 =
               COERCE_AS(__typeof__(v246), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -1333,7 +1332,7 @@ LABEL_44:
                     if (v165 != 0) {
                     LABEL_225:
                       GameHr_1683390(v132, v277_.v277, v277_.v278,
-                                          (__int64*)&v280_.v280),
+                                     (__int64*)&v280_.v280),
                           v246 = COERCE_AS(__typeof__(v246),
                                            PSEUDO_REGISTER(__n128, "v0", "=w")),
                           v7 = COERCE_AS(__typeof__(v7),
@@ -1865,7 +1864,7 @@ LABEL_244:
       v206 = (char*)&v284_.v284 + 1;
     }
     GameHr_16832b0(&v282_.v282, v284_.v287, (__int64)"L_Status",
-                        (__int64)"N_Status", v206),
+                   (__int64)"N_Status", v206),
         v246 = COERCE_AS(__typeof__(v246), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
@@ -2108,7 +2107,7 @@ LABEL_358:
         v244 = (char*)&v284_.v284 + 1;
       }
       GameHr_16832b0(&v282_.v282, v284_.v287, (__int64)"L_Impassable",
-                          (__int64)"N_Impassable", v244),
+                     (__int64)"N_Impassable", v244),
           v246 =
               COERCE_AS(__typeof__(v246), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),

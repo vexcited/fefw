@@ -1785,8 +1785,8 @@ void game_map_78a0a0(__int64 a1)
             v313 = COERCE_AS(__typeof__(v313),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v259 = GameHr_845840((_QWORD*)(v60 + v71),
-                                  *(_DWORD*)(*(_QWORD*)(v88 + 48) + 8LL),
-                                  *(_DWORD*)(*(_QWORD*)(v88 + 48) + 12LL)),
+                             *(_DWORD*)(*(_QWORD*)(v88 + 48) + 8LL),
+                             *(_DWORD*)(*(_QWORD*)(v88 + 48) + 12LL)),
         v308 = COERCE_AS(__typeof__(v308),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v313 = COERCE_AS(__typeof__(v313),
@@ -2195,8 +2195,7 @@ void game_map_78a0a0(__int64 a1)
                           (__int64)(unsigned long long)r_;
                         });
                         v309 = v308;
-                        game_map_1832df0(*(_QWORD*)GameData_212d220[0], 0,
-                                            0),
+                        game_map_1832df0(*(_QWORD*)GameData_212d220[0], 0, 0),
                             v308 = COERCE_AS(__typeof__(v308),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x1", "=r")),
@@ -2232,8 +2231,7 @@ void game_map_78a0a0(__int64 a1)
                             (__int64)(unsigned long long)r_;
                           });
                           v314 = v313;
-                          game_map_1832df0(*(_QWORD*)GameData_212d220[0], 0,
-                                              1),
+                          game_map_1832df0(*(_QWORD*)GameData_212d220[0], 0, 1),
                               v308 =
                                   COERCE_AS(__typeof__(v308),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -2482,7 +2480,7 @@ void game_map_78a0a0(__int64 a1)
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
                 if (v191[1] < 0 || v191[2] < 0) {
                   v268 = GameHr_a15720((__int64*)(a1 + 23096), (char)v330,
-                                            SBYTE1(v330)),
+                                       SBYTE1(v330)),
                   v308 = COERCE_AS(
                       __typeof__(v308),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -3716,9 +3714,8 @@ LABEL_20:
   *(_QWORD*)(v10 + 136) = *(_QWORD*)(a2 + 88);
   *(_QWORD*)(v10 + 128) = *(_QWORD*)(a2 + 80);
   if (v10 + 48 != a2) {
-    GameHr_f155c0(
-        (char**)(v10 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
-        (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
+    GameHr_f155c0((char**)(v10 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
+                  (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
     CharacterController_d42d20(
         v10 + 168, *(char**)(a2 + 120), *(char**)(a2 + 128),
         (__int64)(*(_QWORD*)(a2 + 128) - *(_QWORD*)(a2 + 120)) >> 4);

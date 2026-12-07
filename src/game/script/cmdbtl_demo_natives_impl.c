@@ -13,9 +13,9 @@ __int64 GameHr_1627bf0(_QWORD);
 __int64 game_telop_177ba70(_QWORD, _QWORD, _QWORD);
 __int64 CmdBtlCombatWindow_17c1f00(__int64);
 __int64 CmdBtlCombatWindow_17c2410(__int64 result, unsigned __int64 a2,
-                            unsigned int a3);
-__int64 CmdBtlCombatWindow_17c2620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD);
+                                   unsigned int a3);
+__int64 CmdBtlCombatWindow_17c2620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                   _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_17c89c0(_QWORD);
 __int64 GameRoutine_e734e0(_QWORD);
 __int64 GameRoutine_e9cd90(_QWORD);

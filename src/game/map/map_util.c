@@ -830,8 +830,7 @@ bool MapUtil_7536a0(_BOOL8 result)
                                                               8)) +
                           216LL) &
                 8) == 0 &&
-               (*(_BYTE*)(GameHr_7ca4a0(*GameData_212cfb8[0], v16, v17) +
-                          216) &
+               (*(_BYTE*)(GameHr_7ca4a0(*GameData_212cfb8[0], v16, v17) + 216) &
                 8) == 0;
       }
     }
@@ -1304,7 +1303,7 @@ LABEL_8:
             }
             if (*(unsigned __int8*)(v44 + v45 + 64) != 255 &&
                 (unsigned int)GameHr_747df0(v44, v42, v25,
-                                                 *(_BYTE*)(v44 + 5)) != 255) {
+                                            *(_BYTE*)(v44 + 5)) != 255) {
               v46 = *(_QWORD*)(GameData_21ca2f0 + 8);
               v47 = *(unsigned __int8*)(v46 + v45 + 64);
               if (v71 >= v47 &&
@@ -1542,7 +1541,7 @@ _QWORD* MapUtil_7555e0()
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
     Registration_a5aca0((__int64)&GameData_21fdd90);
     GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
   if (GameData_21fdde0 != GameData_21fdde8 ||

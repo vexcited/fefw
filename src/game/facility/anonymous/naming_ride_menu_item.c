@@ -119,8 +119,7 @@ __int64 NamingRideMenuItem_Unknown25(__int64 a1)
   v37_.v38 = (unsigned __int64*)0xFFFF0004FFFF0002LL;
   v37_.v39 = 0xFFFF0006FFFF0005LL;
   v37_.v40 = 0xFFFF0008FFFF0007LL;
-  v27_.v28 =
-      task_a4dbe0(v3, "MID_CharaMaking_Swkbd_Header", 0, v37_.v37);
+  v27_.v28 = task_a4dbe0(v3, "MID_CharaMaking_Swkbd_Header", 0, v37_.v37);
   v27_.v29 = strlen(v27_.v28);
   v4 = GameData_212cf88[0];
   v27_.v27[0] = GameHr_9312c0(

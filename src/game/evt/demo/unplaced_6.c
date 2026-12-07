@@ -20,7 +20,9 @@ __int64 GameHr_1151d00();
 __int64 GameHr_1151d50();
 __int64 GameHr_11520a0();
 __int64 GameHr_1152170();
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameVariable_82e3a0(int);
 __int64 ObjectBuildCreate_c21360(__int64, __int64, unsigned __int64);
@@ -1288,8 +1290,10 @@ bool game_evt_demo_114af80(__int64 a1, __int64 a2, __int16* a3, char a4)
             else {
               v53 = &v311_.v311;
             }
-            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v53, "\n", 1u);
-            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v53, "Bg_Obelisk_A009_005", 0x13u);
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                (__int64)v53, "\n", 1u);
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                (__int64)v53, "Bg_Obelisk_A009_005", 0x13u);
           }
         }
         v272 = Seq_114ab50(a1, (_QWORD*)a2);
@@ -2786,10 +2790,8 @@ void game_evt_demo_11c5ae0(__int64 a1)
   if (*(_BYTE*)(a1 + 192) == 1) {
     v75 = v3;
     v74 = *(int8x16_t*)(a1 + 176);
-    v5 = cos_plt((float)(v4 * 0x1.1df46a0000000p-6f) *
-                             0x1.0000000000000p-1);
-    v6 = sin_plt((float)(v4 * 0x1.1df46a0000000p-6f) *
-                             0x1.0000000000000p-1);
+    v5 = cos_plt((float)(v4 * 0x1.1df46a0000000p-6f) * 0x1.0000000000000p-1);
+    v6 = sin_plt((float)(v4 * 0x1.1df46a0000000p-6f) * 0x1.0000000000000p-1);
     v7 = *(float32x4_t**)(a1 + 152);
     if (v7 != nullptr) {
       LANES128(v8).n128_u64[0] = LANES128(v74).n128_u64[0];
@@ -3034,8 +3036,7 @@ LABEL_31:
                            *(_BYTE*)(v70 + 288) == 1 &&
                            (*(_BYTE*)(v70 + 300) & 0xFD) != 1);
                 }
-                if ((GameHr_10f3440((float32x4_t*)(a1 + 240), v69,
-                                         v70 == 0) &
+                if ((GameHr_10f3440((float32x4_t*)(a1 + 240), v69, v70 == 0) &
                      1) != 0) {
                   *(_QWORD*)(v61 + 156) = 0x3F8000003F800000LL;
                   *(_DWORD*)(v61 + 164) = 1065353216;

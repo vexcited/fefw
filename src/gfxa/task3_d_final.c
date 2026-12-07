@@ -75,7 +75,7 @@ __int64 gfxa_Task3DFinal_Impl_Impl(__int64 a1, __int64 a2)
   }
   v3 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 8, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v25);
+              (__int64)v25);
   *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v3 + 552), a1 + 8);
   if (v22_.v24 == &v22_.v22) {
     v4 = 4;

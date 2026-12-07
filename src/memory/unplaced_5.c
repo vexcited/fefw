@@ -164,7 +164,9 @@ __attribute__((swiftcall)) void CmdBtlCameraCutBase_e82a10(PSEUDO_X8, _QWORD,
                                                            _QWORD, _QWORD);
 __attribute__((swiftcall)) void FileManager_10df70(PSEUDO_X8, __int64, __int64,
                                                    unsigned int);
-__attribute__((swiftcall)) void _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void MagicInst_10a4bf0(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void fs_639720(PSEUDO_X8, __int64, const char*);
 __attribute__((swiftcall)) void game_character_10b49e0(PSEUDO_X8,
@@ -192,7 +194,9 @@ __int64 GameRoutine_118fd0(_QWORD);
 __int64 GameRoutine_118ff0(_QWORD);
 __int64 GameHr_190240(__int64);
 __int64 memchr_plt(__int64, int, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 strstr_plt(const char*, const char*);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -254,8 +258,8 @@ float CmdBtlCameraCutBase_e82b40(__int64, _QWORD*);
 float CmdBtlUnit_e7d750(_QWORD*);
 float powf_plt(float, float);
 float atan2f_plt(float, float);
-float game_5eaef0(__int64, float32x4_t*, float, float, float, float,
-                         double, double);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
+                  double);
 float game_10a2940(__int64);
 float32x4_t* MagicInst_10a3950(float32x4_t* result, float32x4_t*, float32x4_t*);
 unsigned __int64 strlen_plt(const char*);
@@ -1414,8 +1418,7 @@ LABEL_19:
         else {
           v36 = v35 - v30;
         }
-        if (strstr_plt(v20, "V_JP/") != 0 ||
-            strstr_plt(v20, "V_EN/") != 0) {
+        if (strstr_plt(v20, "V_JP/") != 0 || strstr_plt(v20, "V_EN/") != 0) {
           v37 = v31 - (v36 + 1);
           if (v31 >= v36 + 1) {
             if (v37 >= 1) {
@@ -1629,8 +1632,9 @@ LABEL_19:
                   memmove_plt((__int64)v66, (__int64)v58, v59);
                 }
                 v66[v59] = 0;
-                v67 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v210_.v210,
-                                                   "_fix.lips", 9u);
+                v67 = (_QWORD*)
+                    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                        (__int64)&v210_.v210, "_fix.lips", 9u);
                 {
                   v69 = v67[1];
                   __asm__ volatile("" ::"r"(v69));
@@ -1712,8 +1716,9 @@ LABEL_19:
                       if (v59 == 0) {
                       LABEL_158:
                         v76[v59] = 0;
-                        v80 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v213_.v213,
-                                                           "_fix.lips", 9u);
+                        v80 = (_QWORD*)
+                            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                                (__int64)&v213_.v213, "_fix.lips", 9u);
                         {
                           v82 = v80[1];
                           __asm__ volatile("" ::"r"(v82));
@@ -1823,8 +1828,9 @@ LABEL_19:
                   if (v59 == 0) {
                   LABEL_169:
                     v77[v59] = 0;
-                    v89 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v213_.v213,
-                                                       ".lips", 5u);
+                    v89 = (_QWORD*)
+                        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                            (__int64)&v213_.v213, ".lips", 5u);
                     {
                       v91 = v89[1];
                       __asm__ volatile("" ::"r"(v91));
@@ -2006,7 +2012,9 @@ LABEL_25:
           }
         LABEL_221:
           v107[v102] = 0;
-          v109 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v144_.v144, "/", 1u);
+          v109 = (__int64*)
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  (__int64)v144_.v144, "/", 1u);
           {
             v111 = v109[1];
             __asm__ volatile("" ::"r"(v111));
@@ -2033,7 +2041,8 @@ LABEL_25:
           else {
             v113 = (unsigned __int64)(unsigned __int8)v146_.v146 >> 1;
           }
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v152_.v152, v112, v113);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              (__int64)v152_.v152, v112, v113);
           if ((v146_.v146 & 1) != 0 && v146_.v148 != nullptr) {
             v114 = 128;
             if (*(_QWORD*)(*v101 + 200) == 0) {
@@ -2124,8 +2133,8 @@ LABEL_25:
         v124 = *snd_g_fileIndex_ptr[0];
         __asm__ volatile("" ::"r"(v124));
       }
-      _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt((void*)(v142_.v142), "Contents:/Sound/lipsync/",
-                          v152_.v152);
+      _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(
+          (void*)(v142_.v142), "Contents:/Sound/lipsync/", v152_.v152);
       snd_a1b510((void*)(v144_.v144), (__int64)v142_.v142,
                  (unsigned __int8*)&v210_.v210);
       fs_639720((void*)(&v146_.v146), (__int64)v144_.v144, "_fix.lips");
@@ -2161,7 +2170,8 @@ LABEL_25:
             *(_QWORD*)fw_memory_g_heap_manager_ptr + v129, v142_.v143);
       }
       if ((v126 & 1) != 0) {
-        _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt((void*)(v144_.v144), "lipsync/", v152_.v152);
+        _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(
+            (void*)(v144_.v144), "lipsync/", v152_.v152);
         snd_a1b510((void*)(&v146_.v146), (__int64)v144_.v144,
                    (unsigned __int8*)&v210_.v210);
         fs_639720((void*)(v140_.v140), (__int64)&v146_.v146, "_fix.lips");
@@ -2175,7 +2185,8 @@ LABEL_25:
         }
       }
       else {
-        _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt((void*)(v144_.v144), "lipsync/", v152_.v152);
+        _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(
+            (void*)(v144_.v144), "lipsync/", v152_.v152);
         snd_a1b510((void*)(&v146_.v146), (__int64)v144_.v144,
                    (unsigned __int8*)&v210_.v210);
         fs_639720((void*)(v138_.v138), (__int64)&v146_.v146, ".lips");
@@ -4621,8 +4632,7 @@ void memory_e82ea0(__int64 a1)
   }
   v9 = GameData_212ea58;
   v10 = *(float*)(*(_QWORD*)game_script_hub_g_frame_counter_ptr[0] + 160LL);
-  v11 = powf_plt(*(float*)(*GameData_212ea58 + 560),
-                            0x1.8000000000000p+1f);
+  v11 = powf_plt(*(float*)(*GameData_212ea58 + 560), 0x1.8000000000000p+1f);
   v12 = 0x1.0000000000000p+0f;
   v181 = v11;
   v13 = (float)(0x1.0000000000000p+0f - *(float*)(*v9 + 564)) *
@@ -5186,7 +5196,7 @@ LABEL_145:
                   vmulq_f32(v117, vrsqrtsq_f32(v117, vmulq_f32(v114, v117)))),
         vceqzq_f32(v114));
     v115 = (float)(atan2f_plt(LANES128(v118).n128_f32[0],
-                                       LANES128(v118).n128_f32[2]) *
+                              LANES128(v118).n128_f32[2]) *
                    0x1.ca5dc20000000p+5f) *
            0x1.1df46a0000000p-6f;
   }
@@ -5342,8 +5352,7 @@ LABEL_145:
         vmulq_f32(v151,
                   vmulq_f32(v155, vrsqrtsq_f32(v155, vmulq_f32(v153, v155)))),
         vceqzq_f32(v153));
-    v157 = atan2f_plt(LANES128(v156).n128_f32[0],
-                               LANES128(v156).n128_f32[2]);
+    v157 = atan2f_plt(LANES128(v156).n128_f32[0], LANES128(v156).n128_f32[2]);
     v150 = v182;
     v152 = v157 * 0x1.ca5dc20000000p+5f;
   }
@@ -5382,8 +5391,7 @@ LABEL_145:
         vmulq_f32(v159,
                   vmulq_f32(v162, vrsqrtsq_f32(v162, vmulq_f32(v160, v162)))),
         vceqzq_f32(v160));
-    v149 = atan2f_plt(LANES128(v163).n128_f32[0],
-                               LANES128(v163).n128_f32[2]) *
+    v149 = atan2f_plt(LANES128(v163).n128_f32[0], LANES128(v163).n128_f32[2]) *
            0x1.ca5dc20000000p+5f;
   }
   *((float*)&v187_.v188 + 1) = v149;

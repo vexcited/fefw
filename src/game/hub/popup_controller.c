@@ -745,9 +745,8 @@ float32x4_t* game_hub_PopupController_TryScreenRaycast(float32x4_t* result)
           v11 = LANES128(v6[4]).n128_u8[0];
           v24 = v10;
           if ((v11 & 1) == 0) {
-            GameHr_8123d0(),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(float, "s0", "=w"));
+            GameHr_8123d0(), v8 = COERCE_AS(__typeof__(v8),
+                                            PSEUDO_REGISTER(float, "s0", "=w"));
           }
           result = v6;
           v12 = *(_QWORD*)(GameData_21f3d10 + 72);
@@ -3987,8 +3986,7 @@ void PopupController_d7f820(__int64 a1, __int64 a2, __int64* a3, __int64 a4,
         goto LABEL_84;
       }
     }
-    for (; v50 != a6;
-         v49 = (__int64*)(GameHr_d7ff80((__int64)v49, v50) - 80)) {
+    for (; v50 != a6; v49 = (__int64*)(GameHr_d7ff80((__int64)v49, v50) - 80)) {
       v50 -= 10;
     }
     goto LABEL_84;

@@ -99,9 +99,8 @@ _QWORD* game_script_WaitProc_alt1() __asm__("game_script_WaitProc");
 __int64* game_8aef60(__int64, unsigned __int16*);
 __int64* game_9a28e0(int);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-__int64
-GameRoutine_12274e0_alt1(__int64 result,
-                         unsigned __int64*) __asm__("GameHr_12274e0");
+__int64 GameRoutine_12274e0_alt1(__int64 result,
+                                 unsigned __int64*) __asm__("GameHr_12274e0");
 __int64 GameRoutine_867df0_alt1() __asm__("GameHr_867df0");
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 ProcProgress_86b660_alt1(__int16*, int,
@@ -210,8 +209,7 @@ __int64 ScheduleNatives_869ba0(__int64 result, char a2)
       *(_BYTE*)(*(_QWORD*)(v2 + 48) + 3932768LL) &= ~8u;
     }
     else {
-      GameHr_82d270(game_GameModeData_instance_ + 40,
-                         (__int16*)(result + 8));
+      GameHr_82d270(game_GameModeData_instance_ + 40, (__int16*)(result + 8));
     }
     v4 = game_9a28e0(17);
     v5 = v3[10];

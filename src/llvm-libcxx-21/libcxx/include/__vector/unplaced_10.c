@@ -11,7 +11,9 @@ llvm_libcxx_21_libcxx_include___vector_ad1560(PSEUDO_X8, __int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 ElfFile_631220(__int64*, const char*);
 __int64 memchr_plt(__int64, int, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_5fbb80(__int64 result, __int64, __int64);
@@ -1066,8 +1068,7 @@ void llvm_libcxx_21_libcxx_include___vector_a59220(__int64* a1, __int64 a2,
                     __asm__ volatile("" ::"r"(v29));
                   }
                   if (v24 == v29) {
-                    if (v27[3] == v22 &&
-                        memcmp_plt(v27[2], v21, v22) == 0) {
+                    if (v27[3] == v22 && memcmp_plt(v27[2], v21, v22) == 0) {
                       goto LABEL_18;
                     }
                   }
@@ -1086,8 +1087,7 @@ void llvm_libcxx_21_libcxx_include___vector_a59220(__int64* a1, __int64 a2,
                   __asm__ volatile("" ::"r"(v28));
                 }
                 if (v24 == v28) {
-                  if (v27[3] == v22 &&
-                      memcmp_plt(v27[2], v21, v22) == 0) {
+                  if (v27[3] == v22 && memcmp_plt(v27[2], v21, v22) == 0) {
                   LABEL_18:
                     *(_BYTE*)(v12 + 133) = f_.v36;
                     break;
@@ -2727,7 +2727,9 @@ __attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34600(
 LABEL_10:
   v20 = (unsigned __int64)a9;
   v18[a3] = 0;
-  v21 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v171, ".elf", 4u);
+  v21 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v171, ".elf", 4u);
   v23 = v21[1];
   v22 = v21[2];
   f_.v174 = *v21;
@@ -2967,7 +2969,9 @@ LABEL_10:
           memmove_plt((__int64)v97, (__int64)v94, v96);
         LABEL_176:
           v97[v96] = 0;
-          v99 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v171, ".bntx", 5u);
+          v99 = (__int64*)
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  (__int64)&f_.v171, ".bntx", 5u);
           v101 = *v99;
           v100 = v99[1];
           v34 = v99[2];
@@ -3828,8 +3832,7 @@ __attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b35580(
           v73 = v72 + 16 * v71;
         }
         v78 = *(unsigned __int16**)(v73 + 8);
-        if (a4 == *v78 &&
-            memcmp_plt((__int64)(v78 + 1), a3, a4) == 0 &&
+        if (a4 == *v78 && memcmp_plt((__int64)(v78 + 1), a3, a4) == 0 &&
             (~(v79 = v73 - v70 - 24) & 0xFFFFFFFF0LL) != 0) {
           v84 = *(_QWORD*)(*(_QWORD*)(v69 + 40) + 8LL * (int)(v79 >> 4));
           v81 = *(_DWORD*)(v84 + 144);

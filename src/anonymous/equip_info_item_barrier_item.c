@@ -16,9 +16,8 @@ extern __int64* GameData_212c878[6];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 __n128 EquipInfoItem_BarrierItem_Unknown70_alt1(__int64 a1, _QWORD* a2) __asm__(
     "EquipInfoItem_BarrierItem_Unknown70");
-__int64
-GameRoutine_18a73c0_alt1(__int64,
-                         unsigned __int16*) __asm__("game_gameui_control_18a73c0");
+__int64 GameRoutine_18a73c0_alt1(__int64, unsigned __int16*) __asm__(
+    "game_gameui_control_18a73c0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

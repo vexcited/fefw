@@ -294,8 +294,7 @@ physx_source_geomutils_src_407240(PSEUDO_X8 x8_, float* a1, float* a2)
 
   v4 = *a2;
   v3 = a2[1];
-  v7 = v3 /
-       sqrtf_plt((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
+  v7 = v3 / sqrtf_plt((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
   v8 = 0x0.0p+0f;
   v9 = 0x0.0p+0f;
   v10 = 0x0.0p+0f;
@@ -840,8 +839,7 @@ physx_source_geomutils_src_40a110(PSEUDO_X8 x8_, float* a1, float* a2)
 
   v4 = *a2;
   v3 = a2[1];
-  v7 = v3 /
-       sqrtf_plt((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
+  v7 = v3 / sqrtf_plt((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
   v8 = 0x0.0p+0f;
   v9 = 0x0.0p+0f;
   v10 = 0x0.0p+0f;

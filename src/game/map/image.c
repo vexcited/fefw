@@ -1817,8 +1817,7 @@ _QWORD* Image_72b6c0(_QWORD* a1)
         v9 = 0;
       }
       else {
-        v8 = GameHr_7a83a0(
-            v8, (int)(*(_QWORD*)(v4 + 1688) - v8) & 0xFFFFFFFC);
+        v8 = GameHr_7a83a0(v8, (int)(*(_QWORD*)(v4 + 1688) - v8) & 0xFFFFFFFC);
         v9 = v8;
       }
       v10 = a1[130];
@@ -3258,7 +3257,8 @@ game_map_Image_UnitMap_UpdateSupportSkill_lambda2_Invoke_72fa00(__int64 a1,
   v9 = *(unsigned __int8*)(v8 + 278);
   v10 = *(unsigned __int8*)(v8 + 279);
   if ((*a2 & 0xFFF) != 0) {
-    v11 = game_UnitSkillList_GetRangeAddImpl(v2 + 1744, *(_QWORD*)(v8 + 24) + 224LL);
+    v11 = game_UnitSkillList_GetRangeAddImpl(v2 + 1744,
+                                             *(_QWORD*)(v8 + 24) + 224LL);
     v7 = *(_QWORD*)(*v6 + 64);
     v12 = *a2 & 0xFFF;
   }

@@ -277,7 +277,7 @@ __int64 game_map_748f80(__int64 a1, __int64 a2, int a3, int a4, int a5,
               }
               if (*(unsigned __int8*)(v39 + 64 + v54) != 255 &&
                   (unsigned int)GameHr_747df0(v39, v53, v41,
-                                                   *(_BYTE*)(v39 + 5)) != 255) {
+                                              *(_BYTE*)(v39 + 5)) != 255) {
                 *(_DWORD*)(v39 + 2504 + 4LL * ((v52 + v53) >> 5)) |= 1 << v53;
               }
               ++v53;
@@ -300,8 +300,8 @@ __int64 game_map_748f80(__int64 a1, __int64 a2, int a3, int a4, int a5,
             v47 = 0;
           }
           if (*(unsigned __int8*)(v39 + 64 + v47) != 255 &&
-              (unsigned int)GameHr_747df0(v39, v44, v41,
-                                               *(_BYTE*)(v39 + 5)) != 255) {
+              (unsigned int)GameHr_747df0(v39, v44, v41, *(_BYTE*)(v39 + 5)) !=
+                  255) {
             v48 = *(char**)(v39 + 2640);
             v49 = *(char**)(v39 + 2648);
             v50 = f_.v69;

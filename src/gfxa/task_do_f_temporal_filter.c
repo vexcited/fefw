@@ -108,9 +108,8 @@ __int64 gfxa_TaskDoFTemporalFilter_Impl_Impl(__int64* a1, __int64 a2)
                                                               &v30_.v30);
   }
   v5 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 11),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)&v30_.v30);
+  game_604060((__int64)(a1 + 11), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)&v30_.v30);
   a1[26] = game_615760(*(_QWORD*)(*v5 + 552), (__int64)(a1 + 11));
   if (v24_.v28 == &v24_.v24) {
     v6 = 4;
@@ -134,8 +133,7 @@ LABEL_8:
     ((void (*)(__int64 (***)(void), __int64*))(*v24_.v28)[6])(v24_.v28,
                                                               &v30_.v30);
   }
-  game_604060((__int64)(a1 + 27), (__int64*)(*v5 + 568),
-                     (__int64)&v30_.v30);
+  game_604060((__int64)(a1 + 27), (__int64*)(*v5 + 568), (__int64)&v30_.v30);
   a1[42] = game_615760(*(_QWORD*)(*v5 + 552), (__int64)(a1 + 27));
   if (v24_.v28 == &v24_.v24) {
     v7 = 4;

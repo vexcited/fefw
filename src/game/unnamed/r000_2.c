@@ -14,8 +14,7 @@ __int64 nn_atk_detail_2a7b20(__int64 result);
 float BaseNx_28b580(__int64);
 void* SoundVoiceNX_14e360();
 void GameHr_2a7e40(__int64 a1);
-__int64 GameRoutine_577d40_alt1(__int64,
-                                unsigned int) __asm__("GameHr_577d40");
+__int64 GameRoutine_577d40_alt1(__int64, unsigned int) __asm__("GameHr_577d40");
 __int64 GameRoutine_578920_alt1(__int64, int, int, int,
                                 int) __asm__("GameHr_578920");
 __int64 GameRoutine_5a0010_alt1(__int64, __int64, __int64,
@@ -499,13 +498,11 @@ __int64 GameHr_3acc80(__int64 result)
           *(_DWORD*)(v1 + 384) = v8;
           *(_DWORD*)(v1 + 400) = v8;
           if ((_DWORD)v10 != 0) {
-            result = memcpy_plt(*(_QWORD*)(v1 + 392) + 8LL * v5,
-                                         v6 + 608, v10);
+            result = memcpy_plt(*(_QWORD*)(v1 + 392) + 8LL * v5, v6 + 608, v10);
           }
           v11 = (unsigned int)(4 * v7);
           if ((_DWORD)v11 != 0) {
-            result = memcpy_plt(*(_QWORD*)(v1 + 376) + 4LL * v5,
-                                         v6 + 92, v11);
+            result = memcpy_plt(*(_QWORD*)(v1 + 376) + 4LL * v5, v6 + 92, v11);
           }
           v5 += v7;
         }

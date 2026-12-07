@@ -583,7 +583,7 @@ LABEL_81:
           v70 = COERCE_AS(__typeof__(v70),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           GameHr_14a10d0(&f_.v93, (__int64)v42, v43,
-                              (__int64)&GameData_1a9f09e),
+                         (__int64)&GameData_1a9f09e),
               v43 = COERCE_AS(__typeof__(v43),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v70 = COERCE_AS(__typeof__(v70),

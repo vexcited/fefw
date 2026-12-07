@@ -32,8 +32,8 @@ __int64 GameHr_16ae120(__int64*, __int64);
 __int64 game_16dbb80(__int64*);
 __int64 game_16dc3e0(__int64);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 spine_1917400(__int64 result, __int64, unsigned __int64,
-                            int8x16_t*, char, char);
+__int64 spine_1917400(__int64 result, __int64, unsigned __int64, int8x16_t*,
+                      char, char);
 __int64 GameHr_191d070(_QWORD);
 __int64 GameHr_191d220(_QWORD);
 __int64 GameRoutine_19805e0(_QWORD, _QWORD);
@@ -420,8 +420,8 @@ extern char GameData_1bf68f2;
 extern int GameData_1bf6fb0[];
 float cosf(float);
 float sinf(float);
-long double spine_1917380(__int64, __int64, _BYTE*, char, char, float,
-                                double, float, float, float);
+long double spine_1917380(__int64, __int64, _BYTE*, char, char, float, double,
+                          float, float, float);
 long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 long double spine_MathUtil_clamp(float, double, float);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
@@ -476,8 +476,7 @@ game_195ba40_alt2(PSEUDO_X8 x8_, __int64 result) __asm__("game_195ba40");
 __int64 game_195c040_alt1(__int64 a1) __asm__("game_195c040");
 __attribute__((swiftcall)) void game_196dfe0(PSEUDO_X8 x8_, __int64 a1, int a2);
 void game_199d2e0_alt1(__int64 a1, __int64* a2) __asm__("game_199d2e0");
-__int64 GameHr_19a1960(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            long double);
+__int64 GameHr_19a1960(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, long double);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_1656640(_QWORD, float);
 __int64 game_gmap_GmapTroopInfo_Setup(_QWORD);
@@ -501,8 +500,7 @@ __int64 GameHr_1651170(__int64);
 __int64 GameHr_165f140(__int64, __int64*);
 __int64 GameRoutine_1650a00_alt1(__int64 result, __int64*,
                                  __int64) __asm__("GameHr_1650a00");
-__int64 GameRoutine_16512e0_alt1(__int64*,
-                                 __int64) __asm__("GameHr_16512e0");
+__int64 GameRoutine_16512e0_alt1(__int64*, __int64) __asm__("GameHr_16512e0");
 __int64 GameRoutine_191d220_alt1(__int64) __asm__("GameHr_191d220");
 __int64 GmapUIDef_1654a80_alt1(__int64) __asm__("GmapUIDef_1654a80");
 __int64 Impl_1328460_alt1(__int64) __asm__("Impl_1328460");
@@ -668,8 +666,7 @@ __int64* game_165dd80(__int64* result, __int64* a2, unsigned __int64 a3,
         v23 = a4;
         GameHr_165e040((__int64)result, &result[2 * v6], a3 >> 1, a4);
         v24 = &v23[2 * v6];
-        result =
-            (__int64*)GameHr_165e040((__int64)&v21[2 * v6], a2, v8, v24);
+        result = (__int64*)GameHr_165e040((__int64)&v21[2 * v6], a2, v8, v24);
         v25 = &v23[2 * a3];
         v26 = v24;
         while (v26 != v25) {

@@ -10,19 +10,19 @@ extern __int64* GameData_21344b8;
 extern __int64* snd_g_memory_ptr[2];
 __int64 Archive_104120(__int64 result, __int64 a2);
 _QWORD* GameHr_109aa0(_QWORD*, _QWORD*, __int64);
-__int64 GameHr_109540(__int64*, __int64*, __int64*, __int64, __int64,
-                           __int64, __int64, __int64);
-__int64 GameHr_109690(__int64*, __int64*, __int64*, __int64*, __int64,
-                           __int64, __int64, __int64);
+__int64 GameHr_109540(__int64*, __int64*, __int64*, __int64, __int64, __int64,
+                      __int64, __int64);
+__int64 GameHr_109690(__int64*, __int64*, __int64*, __int64*, __int64, __int64,
+                      __int64, __int64);
 __int64 GameHr_109790(__int64*, __int64*, __int64*, __int64*, __int64*,
-                           __int64);
+                      __int64);
 __int64 GameHr_109ea0(__int64 result, __int64, __int64, __int64*, __int64,
-                           __int64, __int64, __int64);
+                      __int64, __int64, __int64);
 __int64 GameHr_10a040(__int64 result, __int64, __int64, __int64, __int64,
-                           __int64, __int64, __int64);
+                      __int64, __int64, __int64);
 __int64 strcmp(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 bool GameHr_109c60(__int64*, __int64*, __int64, __int64, __int64, __int64,
-                        __int64, __int64);
+                   __int64, __int64);
 unsigned __int64 GameHr_1098c0(__int64*, __int64*, __int64);
 unsigned __int8 Archive_109080(__int64 result, __int64* a2, __int64 a3,
                                __int64 a4, __int64 a5, __int64 a6, __int64 a7,
@@ -455,8 +455,7 @@ LABEL_3:
       case 3uLL:
         return GameHr_109540(v12, v12 + 1, a2 - 1, a3, a5, a6, a7, a8);
       case 4uLL:
-        return GameHr_109690(v12, v12 + 1, v12 + 2, a2 - 1, a3, a6, a7,
-                                  a8);
+        return GameHr_109690(v12, v12 + 1, v12 + 2, a2 - 1, a3, a6, a7, a8);
       case 5uLL:
         return GameHr_109790(v12, v12 + 1, v12 + 2, v12 + 3, a2 - 1, a3);
       default:
@@ -607,8 +606,8 @@ LABEL_3:
           --v71;
         } while (v70 != 0);
         do {
-          result = GameHr_10a040((__int64)v12, (__int64)a2--, a3, v15, a5,
-                                      a6, a7, a8),
+          result = GameHr_10a040((__int64)v12, (__int64)a2--, a3, v15, a5, a6,
+                                 a7, a8),
           v17 = COERCE_AS(__typeof__(v17),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v18 = COERCE_AS(__typeof__(v18),
@@ -884,8 +883,7 @@ LABEL_3:
                           PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
           v48 = COERCE_AS(__typeof__(v48),
                           PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-      GameHr_109540(v16 - 1, &v11[v15 >> 1], v16 + 1, a3, v25, v26, v27,
-                         v28),
+      GameHr_109540(v16 - 1, &v11[v15 >> 1], v16 + 1, a3, v25, v26, v27, v28),
           v17 = COERCE_AS(__typeof__(v17),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v18 = COERCE_AS(__typeof__(v18),

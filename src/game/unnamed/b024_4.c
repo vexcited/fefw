@@ -147,7 +147,8 @@ __int64 GameHr_18537d0(_QWORD* a1, char a2, __int64 a3, __int64 a4)
                                          *(_QWORD*)(v11 + 24) + 40LL),
                 v11 = v12, v13 != 0) &&
                *(_DWORD*)(v13 + 32) != 0 ||
-           (unsigned __int16)game_anonymous_RuntimeTalk_GetCondition(v11) != 0)) {
+           (unsigned __int16)game_anonymous_RuntimeTalk_GetCondition(v11) !=
+               0)) {
     v14 = 0x7FFFFFFF;
   }
   else if (GameHr_18515e0((__int64*)(a3 + 104))) {

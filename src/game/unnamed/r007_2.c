@@ -1317,7 +1317,8 @@ __int64 GameHr_1354d40(__int64 a1, __int64* a2)
       if (*(_QWORD*)(*(_QWORD*)v14 + 200LL) == 0) {
         v19 = 56;
       }
-      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v14 + v19, (_QWORD)(v10));
+      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v14 + v19,
+                                                         (_QWORD)(v10));
     }
   }
   else {

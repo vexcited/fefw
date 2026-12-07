@@ -512,7 +512,7 @@ LABEL_27:
       }
       if (((v23 == nullptr) | v12 & 1) == 0) {
         GameHr_18f30f0(*(_QWORD*)(a1 + 88),
-                            *(float*)(a1 + 12) / 0x1.fe00000000000p+7f);
+                       *(float*)(a1 + 12) / 0x1.fe00000000000p+7f);
         v39 = *(_QWORD*)(a1 + 88);
         v40 = *(_QWORD*)(v39 + 24);
         if (v40 != 0) {

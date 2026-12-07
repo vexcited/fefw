@@ -4,8 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-void physx_source_lowleveldynamics_src_327da0(__int64, __int64, unsigned int, float*, float32x4_t*,
-                        __int64, float*, float*);
+void physx_source_lowleveldynamics_src_327da0(__int64, __int64, unsigned int,
+                                              float*, float32x4_t*, __int64,
+                                              float*, float*);
 __attribute__((swiftcall)) void
 physx_Dy_FeatherstoneArticulation_pxcFsGetVelocity(PSEUDO_X8 x8_, __int64 a1,
                                                    unsigned int a2, __int64 a3);
@@ -13,10 +14,10 @@ float physx_Dy_setupComplexLimit_alt1(
     __int64 a1, __int64 a2, unsigned int a3, float* a4, __int64 a5, __int64 a6,
     float a7, float a8, float a9,
     float a10) __asm__("physx_Dy_setupComplexLimit");
-unsigned __int64 GameRoutine_327da0_alt1(unsigned __int64 result, __int64,
-                                         unsigned int, float*, float32x4_t*,
-                                         unsigned int, float*,
-                                         float*) __asm__("physx_source_lowleveldynamics_src_327da0");
+unsigned __int64 GameRoutine_327da0_alt1(
+    unsigned __int64 result, __int64, unsigned int, float*, float32x4_t*,
+    unsigned int, float*,
+    float*) __asm__("physx_source_lowleveldynamics_src_327da0");
 float physx_Dy_setupComplexLimit(unsigned __int64 a1, __int64 a2,
                                  unsigned int a3, float* a4, __int64 a5,
                                  __int64 a6, float a7, float a8, float a9,

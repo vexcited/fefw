@@ -578,7 +578,8 @@ LABEL_85:
     v80 = *(float*)(v1 + 740);
     if (!(v79 < v80)) {
       v81 = *(float*)(v1 + 736);
-      llvm_libcxx_21_libcxx_include___functional_106a7f0(*(float*)(v1 + 740), *(float*)(v1 + 740)),
+      llvm_libcxx_21_libcxx_include___functional_106a7f0(*(float*)(v1 + 740),
+                                                         *(float*)(v1 + 740)),
           v82 = COERCE_AS(__typeof__(v82), PSEUDO_REGISTER(float, "s0", "=w"));
       v79 = v80 + (float)((float)(v78 - v82) / v81);
     }

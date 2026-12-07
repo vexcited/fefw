@@ -36,8 +36,7 @@ __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 void GameHr_8679c0();
-void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameHr_1378190");
+void GameRoutine_1378190_alt1(__int64, const char*) __asm__("GameHr_1378190");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

@@ -82,7 +82,7 @@ __int64 game_hub_cac090(_QWORD* a1)
     v11 = GameData_212ebb0[0];
     v12 = (__int64*)GameData_212dbb8[0];
     v13 = GameHr_f71d40(*GameData_212ebb0[0], (__int64)&v4[3],
-                             *(_QWORD*)GameData_212dbb8[0] + 64LL);
+                        *(_QWORD*)GameData_212dbb8[0] + 64LL);
     v14 = LANES128(v4[4]).n128_u8[0];
     LANES128(v4[13]).n128_u32[1] = v13;
     if ((v14 & 1) == 0) {

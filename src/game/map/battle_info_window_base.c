@@ -533,9 +533,8 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
           v47 = v163_.v163;
           v46 = (int*)v163_.v164;
           if (v163_.v163 != v163_.v164) {
-            game_183a3e0(
-                (__int64)v163_.v163, (int*)v163_.v164,
-                (2 * __clz((v163_.v164 - v163_.v163) >> 2)) ^ 0x7E, 1);
+            game_183a3e0((__int64)v163_.v163, (int*)v163_.v164,
+                         (2 * __clz((v163_.v164 - v163_.v163) >> 2)) ^ 0x7E, 1);
             v47 = v163_.v163;
             v46 = (int*)v163_.v164;
           }

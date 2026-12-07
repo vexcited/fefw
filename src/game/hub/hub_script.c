@@ -5,7 +5,9 @@
 _QWORD* GameHr_7a8220(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_eec580(PSEUDO_X8, _QWORD, _QWORD,
                                             long double);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_d9d640(__int64 result);
 __int64 Manager_d9d980(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -37,9 +39,10 @@ void HubScript_d98960_alt1(_QWORD* a1, __int64 a2,
 __attribute__((swiftcall)) void HubScript_d99940(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void game_eec580_alt1(PSEUDO_X8, _QWORD,
                                                  _QWORD) __asm__("game_eec580");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_629ac0_alt1(__int64 result,
                                 __int64) __asm__("GameHr_629ac0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");

@@ -21,10 +21,12 @@ __int64 Data_f6cc0(_QWORD);
 __int64 GameRoutine_10d050(__int64, __int64);
 __int64 GameRoutine_112180(__int64, __int64);
 __int64 GameRoutine_112180_alt1(_QWORD, _QWORD) __asm__("GameRoutine_112180");
-__int64 snd_11cdf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           float, float, float);
+__int64 snd_11cdf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float, float,
+                   float);
 __int64 GameHr_13ed60(_QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 math_624e60(__int64, __int64, _DWORD*);
 __int64 GameHr_f57c0(_QWORD);
@@ -818,7 +820,9 @@ __attribute__((swiftcall)) void snd_a1b510(PSEUDO_X8 x8_, __int64 a1,
   else {
     v9 = v5;
   }
-  result = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v8, v9);
+  result = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a1, v8, v9);
   v11 = *result;
   v12 = result[1];
   *result = 0;

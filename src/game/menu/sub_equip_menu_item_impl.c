@@ -42,8 +42,7 @@ __int64 SubEquipMenuItem_15cd3a0(__int64 a1, _QWORD* a2)
 
   v3 = *(_QWORD*)(a1 + 8);
   if (((*(__int64 (**)(_QWORD))(*(_QWORD*)*a2 + 464LL))(*a2) & 1) == 0 ||
-      (game_15de420(*(_QWORD*)(v3 + 88), *(unsigned int*)(v3 + 40)) &
-       1) == 0) {
+      (game_15de420(*(_QWORD*)(v3 + 88), *(unsigned int*)(v3 + 40)) & 1) == 0) {
     return 1;
   }
   if (*(_WORD*)(*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3) == 0) {

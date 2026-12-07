@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 game_gameui_15d2910(_QWORD, _QWORD);
 __int64 BasicInfo_15e5fa0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -245,8 +246,8 @@ void game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList(_QWORD* a1)
   *(_QWORD*)(v5 + 8) = a1;
   a1[43] = v5;
   v7 = GameHr_92b980(*(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) +
-                                     8LL * (unsigned __int8)v25_.v25),
-                          BYTE1(v25_.v25));
+                                8LL * (unsigned __int8)v25_.v25),
+                     BYTE1(v25_.v25));
   v23_.v23[0] = 0;
   if (v7 != 0) {
     v8 = *(unsigned __int16*)(v7 + 16);

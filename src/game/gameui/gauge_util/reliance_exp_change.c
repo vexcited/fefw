@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GaugeUtil_174e040(__int64 result, __int64*, __int64, __int64,
-                            unsigned int);
+                          unsigned int);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);

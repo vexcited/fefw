@@ -64,7 +64,7 @@ int snprintf(__int64, unsigned __int64, const char*, ...);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 unsigned __int64 strlen(const char*);
 unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
-                                    unsigned __int64);
+                               unsigned __int64);
 unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
 unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
@@ -2611,7 +2611,7 @@ LABEL_85:
     }
     v104 = GameData_212e998;
     GameHr_bca520(v8, v100, &v174_.v174, (__int64)"Eff_ErrorDummy",
-                       GameData_212e998);
+                  GameData_212e998);
     if (v174_.v175 != 0) {
       std___1___shared_weak_count___release_weak(v174_.v175);
     }
@@ -4778,7 +4778,7 @@ LABEL_176:
       v250_.v253 = 16;
       v250_.v254 = 2;
       GameHr_6b4ef0((__int64*)&v223_.v223, (__int64)&v235_.v235,
-                         (__int64)&v250_.v250),
+                    (__int64)&v250_.v250),
           v104 = COERCE_AS(__typeof__(v104),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v163 = COERCE_AS(__typeof__(v163),

@@ -161,8 +161,7 @@ LABEL_13:
 LABEL_18:
   v14 = v41_.v44;
   v15 = HIDWORD(v41_.v44);
-  result = ((__int64 (*)(__int64, __int64, __int64))task_617b80)(
-      v12, v13, v11);
+  result = ((__int64 (*)(__int64, __int64, __int64))task_617b80)(v12, v13, v11);
   v16 = *a2 | v8 & 1 | v8 & 6 | v8 & 8 | ((_WORD)v8 << 6) & 0x1000 |
         ((_WORD)v8 << 6) & 0x2000 | (4 * (_WORD)v8) & 0x400 |
         (4 * (_WORD)v8) & 0x800;

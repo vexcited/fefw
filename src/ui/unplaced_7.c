@@ -409,7 +409,7 @@ void ui_1566440(__int64 a1, char a2)
             v52 = GameData_2258a48 - (_QWORD)(v49 + 1);
             if ((__int64*)GameData_2258a48 != v49 + 1) {
               memmove_plt((__int64)v49, (__int64)(v49 + 1),
-                                  GameData_2258a48 - (_QWORD)(v49 + 1));
+                          GameData_2258a48 - (_QWORD)(v49 + 1));
             }
             GameData_2258a48 = (__int64)v49 + v52;
           } while (v49 != (__int64*)((char*)v49 + v52));

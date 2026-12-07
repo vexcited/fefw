@@ -119,8 +119,7 @@ GameRoutine_8875e0_alt1() __asm__("GameRoutine_8875e0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 Troop_1343c40(__int64 a1, __int64 a2);
-__int64 GameRoutine_9011a0_alt1(_QWORD*,
-                                __int16*) __asm__("GameHr_9011a0");
+__int64 GameRoutine_9011a0_alt1(_QWORD*, __int16*) __asm__("GameHr_9011a0");
 void GameRoutine_932c10_alt1(__int64*, _QWORD*) __asm__("GameRoutine_932c10");
 void GameSideStoryData_12b50c0_alt1(__int64, __int64*) __asm__(
     "GameSideStoryData_12b50c0");

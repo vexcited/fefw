@@ -44,8 +44,7 @@ extern __int64* GameData_2134670[2];
 extern __int64* snd_g_memory_ptr[2];
 extern __int64* snd_s_target_ptr;
 long double Crc32List_11ec20(_QWORD, _QWORD, _QWORD);
-struct PseudoSret snd_130790(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD);
+struct PseudoSret snd_130790(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 void GameRoutine_651250(void*, unsigned __int64);
 void __attribute__((noreturn)) GameRoutine_a36650(_QWORD, _QWORD);
 __int64 SeqVoice_Destructor(__int64 a1);
@@ -163,8 +162,8 @@ const char*
 snd_fnd_calcCrc32Reverse_alt1(const char* result,
                               int) __asm__("snd_fnd_calcCrc32Reverse");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 unsigned __int64 GameRoutine_f7640_alt1(__int64) __asm__("GameHr_f7640");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) snd_a36650();

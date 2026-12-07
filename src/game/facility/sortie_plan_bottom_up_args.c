@@ -38,8 +38,7 @@ extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 SortiePlanBottomUpArgs_Unknown5_1427d10();
 __int64 SortiePlanBottomUpArgs_Unknown4_1427da0();
-__int64 GameRoutine_940640_alt1(_QWORD*,
-                                __int64**) __asm__("GameHr_940640");
+__int64 GameRoutine_940640_alt1(_QWORD*, __int64**) __asm__("GameHr_940640");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void __attribute__((noreturn))

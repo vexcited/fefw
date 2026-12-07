@@ -381,8 +381,7 @@ __int64 game_map_123f980(__int64 result)
     do {
       v13 = *(int*)(v2 + 20);
       *(_DWORD*)(v2 + 20) = v13 + 1;
-      v14 = GameHr_12adb70(v7,
-                                *(unsigned __int8*)(*(_QWORD*)(v2 + 8) + v13));
+      v14 = GameHr_12adb70(v7, *(unsigned __int8*)(*(_QWORD*)(v2 + 8) + v13));
       if (v14 <= 0xBu) {
         GameHr_1242b60(v11 + 32LL * v14, v2, v7, (__int64)f_.v36);
       }

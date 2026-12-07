@@ -9,8 +9,8 @@ __attribute__((swiftcall)) void
 CharacterTrailVertex_d35500(PSEUDO_X8, float32x4_t**, float32x4_t result);
 __attribute__((swiftcall)) void
 CharacterTrailVertex_d35680(PSEUDO_X8, int8x16_t*, _QWORD*, float32x4_t*);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_character_1116460(PSEUDO_X8, __int128*,
                                                        __int64, float*, _DWORD*,
                                                        unsigned __int64, int,
@@ -22,9 +22,11 @@ __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int);
 __int64 CharacterTrailModule_d3c310(__int64);
 __int64 GameHr_10bc1a0(__int64);
 __int64 GameHr_10fec60(__int64 result, float);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameHr_adf1e0(__int64, unsigned __int8*, unsigned __int64, __int64,
-                           int);
+                      int);
 __int64 ProcManager_10ff3b0(__int64);
 __int64 TumbleHorse_10bc820(__int64, unsigned int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -157,7 +159,9 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
         }
         memmove((__int64)v7, a2, a3);
         v7[a3] = 0;
-        v14 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v56_.v56, "_Mask", 5u);
+        v14 = (__int64*)
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                (__int64)&v56_.v56, "_Mask", 5u);
         v16 = v14[1];
         v15 = v14[2];
         v59_.v59 = *v14;
@@ -193,7 +197,9 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
         }
         memmove((__int64)v18, a2, a3);
         v18[a3] = 0;
-        v29 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v53_.v53, "_NM", 3u);
+        v29 = (__int64*)
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                (__int64)&v53_.v53, "_NM", 3u);
         v31 = v29[1];
         v30 = v29[2];
         v56_.v56 = *v29;

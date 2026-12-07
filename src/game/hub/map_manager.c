@@ -703,8 +703,7 @@ __int64 MapManager_d6ef90(__int64 result)
         }
         goto LABEL_22;
       }
-      result =
-          GameHr_f722c0(GameData_220b6c8, *(_DWORD*)(v3 + 92),
+      result = GameHr_f722c0(GameData_220b6c8, *(_DWORD*)(v3 + 92),
                              *(_QWORD*)(*(_QWORD*)(v2 + 24) + 16LL) + 560LL,
                              GameData_21f3d10 + 64);
       if ((_DWORD)result == 0 || *(_DWORD*)(v3 + 96) == (_DWORD)result) {

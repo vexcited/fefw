@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___functional_1847710(__int64, int, __int64);
+__int64 llvm_libcxx_21_libcxx_include___functional_1847710(__int64, int,
+                                                           __int64);
 __int64 GameSubquestData_125abc0(_QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125c0c0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

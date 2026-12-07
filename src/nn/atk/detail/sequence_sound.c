@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicSound_Unknown4(__int64 result);
-__int64 BasicSound_Unknown3(__int64, unsigned __int64, __int64, __int64, __int64,
-                           __int64);
+__int64 BasicSound_Unknown3(__int64, unsigned __int64, __int64, __int64,
+                            __int64, __int64);
 __int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a0e80(_QWORD, _QWORD);
 __int64 GameHr_2a1860(_QWORD, _QWORD);

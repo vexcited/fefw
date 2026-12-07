@@ -220,7 +220,7 @@ LABEL_14:
       }
       v23 = GameData_212ebb0[0];
       v24 = GameHr_f71d40(*GameData_212ebb0[0], (__int64)&v16[3],
-                               GameData_21f3d10 + 64);
+                          GameData_21f3d10 + 64);
       v25 = LANES128(v16[4]).n128_u8[0];
       LANES128(v16[13]).n128_u32[1] = v24;
       if ((v25 & 1) == 0) {

@@ -14,8 +14,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, __int64);
 __int64 GameHr_16ee520(__int64);
 __int64 GameHr_16ef100(_QWORD*, __int64);
 __int64 game_17bed50(__int64*, __int16*);
-__int64 GameRoutine_efdf40_alt1(__int64,
-                                __int16*) __asm__("GameHr_efdf40");
+__int64 GameRoutine_efdf40_alt1(__int64, __int16*) __asm__("GameHr_efdf40");
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 Pane_58f8a0(__int64);
 __int64 WatchingArenaFile_efe560(__int64, __int16*);
@@ -319,8 +318,7 @@ LABEL_19:
   v54_.v56 = 0xFFFF0006FFFF0005LL;
   v54_.v70 = 8;
   v54_.v57 = 0xFFFF0008FFFF0007LL;
-  v42 =
-      task_a4dbe0(v41, "MID_ArenaMenu_Watching_Period", 0, &v54_.v54[0]);
+  v42 = task_a4dbe0(v41, "MID_ArenaMenu_Watching_Period", 0, &v54_.v54[0]);
   if (v42 != nullptr) {
     v43 = (__int64)v42;
     v44 = ui_LayoutAccessor_FindTextBox(v31, (__int64)"T_Txt");

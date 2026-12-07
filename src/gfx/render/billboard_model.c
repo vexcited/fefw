@@ -28,7 +28,7 @@ __int64 GameRoutine_a67640(_QWORD, _QWORD);
 __int64 GameRoutine_a677e0(_QWORD, _QWORD);
 __int64 GameHr_a67980(_QWORD, _QWORD);
 __int64 GameHr_adc200(__int64, __int64, __int64, __int64, unsigned __int64,
-                           __int64, unsigned __int64, __int64);
+                      __int64, unsigned __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fd17c0[])();
 extern __int64 (*GameData_1fd1810[])();
@@ -49,8 +49,7 @@ __int64* GameRoutine_a67640_alt1(_QWORD*,
                                  __int64*) __asm__("GameRoutine_a67640");
 __int64* GameRoutine_a677e0_alt1(_QWORD*,
                                  __int64*) __asm__("GameRoutine_a677e0");
-__int64* GameRoutine_a67980_alt1(_QWORD*,
-                                 const char*) __asm__("GameHr_a67980");
+__int64* GameRoutine_a67980_alt1(_QWORD*, const char*) __asm__("GameHr_a67980");
 __int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameHr_5fc230");
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
                                 __int64) __asm__("game_604060");
@@ -178,8 +177,8 @@ __int64 gfx_render_BillboardModel_BillboardModel(__int64 a1, __int64 a2,
     v24[1] = 0;
     v24[2] = 0;
     *v24 = GameData_1fd17c0;
-    GameHr_adc200((__int64)(v24 + 3), (__int64)(v23 + 5), 0, a2, a3, v25,
-                       v26, v21);
+    GameHr_adc200((__int64)(v24 + 3), (__int64)(v23 + 5), 0, a2, a3, v25, v26,
+                  v21);
   }
   else {
     v27 = nullptr;

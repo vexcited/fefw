@@ -44,8 +44,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_ProcInst_Register_alt1(__int64) __asm__("game_ProcInst_Register");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void GameHr_8679c0();
-void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameHr_1378190");
+void GameRoutine_1378190_alt1(__int64, const char*) __asm__("GameHr_1378190");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -288,7 +287,7 @@ __int64 TelopRelianceLvUp_Unknown33(__int64 a1)
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   GameHr_1735a70((__int64*)(a1 + 168), (__int64)"T_Title",
-                      (__int64)"MID_Sys_LevelUp"),
+                 (__int64)"MID_Sys_LevelUp"),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   v2 =
@@ -439,8 +438,8 @@ LABEL_19:
   v54_.v56 = (__int64*)0xFFFF0006FFFF0005LL;
   v54_.v70 = 8;
   v54_.v57 = (__int64*)0xFFFF0008FFFF0007LL;
-  v27 = task_a4dbe0(v26, "MID_Sys_Reliance_Notification_LvUp_Units", 0,
-                           v54_.v54),
+  v27 =
+      task_a4dbe0(v26, "MID_Sys_Reliance_Notification_LvUp_Units", 0, v54_.v54),
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   if (v27 != nullptr) {

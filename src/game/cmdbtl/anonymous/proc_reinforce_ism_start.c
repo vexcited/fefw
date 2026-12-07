@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 int8x16_t* CmdBtlUnit_e7bed0(int8x16_t* result, char);
 int8x16_t*
@@ -496,7 +496,8 @@ LABEL_46:
             LANES128(v54).n128_u64[1] = *((_QWORD*)&v57 + 1);
             v92 = v54;
             v93 = v57;
-            game_character_1085a10((void*)(&v88_.v88), v42 + 160, &v93, &v92, 0);
+            game_character_1085a10((void*)(&v88_.v88), v42 + 160, &v93, &v92,
+                                   0);
             v56 = v80;
             LANES128(v56).n128_u32[1] = HIDWORD(v88_.v88);
           }
@@ -608,7 +609,8 @@ LABEL_46:
             LANES128(v74).n128_u64[1] = *((_QWORD*)&v77 + 1);
             v92 = v74;
             v93 = v77;
-            game_character_1085a10((void*)(&v88_.v88), v61 + 160, &v93, &v92, 0);
+            game_character_1085a10((void*)(&v88_.v88), v61 + 160, &v93, &v92,
+                                   0);
             v76 = v81;
             LANES128(v76).n128_u32[1] = HIDWORD(v88_.v88);
           }

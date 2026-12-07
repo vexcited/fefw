@@ -50,8 +50,7 @@ __attribute__((swiftcall)) void game_cmdbtl_ed9ba0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 BattleInfo_7902e0(__int64, unsigned __int8, __int64, int);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 GameHr_7992e0(__int64);
-__int64 GameHr_7a39e0(__int64 result, __int64*, __int64*,
-                           unsigned __int64);
+__int64 GameHr_7a39e0(__int64 result, __int64*, __int64*, unsigned __int64);
 __int64 game_6c51e0(__int64 result);
 __int64 game_6c6ec0(__int64);
 __int64 game_UnitItemList_Find_70f780(unsigned __int16*, __int64);
@@ -794,7 +793,7 @@ LABEL_48:
   v34 = v62_.v62;
   if ((__int64**)(a2 + 752) != &v62_.v62) {
     GameHr_7a39e0(a2 + 752, v62_.v62, v62_.v63,
-                       ((char*)v62_.v63 - (char*)v62_.v62) >> 5),
+                  ((char*)v62_.v63 - (char*)v62_.v62) >> 5),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
@@ -897,7 +896,7 @@ LABEL_48:
   v46 = v62_.v62;
   if ((__int64**)(a2 + 1512) != &v62_.v62) {
     GameHr_7a39e0(a2 + 1512, v62_.v62, v62_.v63,
-                       ((char*)v62_.v63 - (char*)v62_.v62) >> 5),
+                  ((char*)v62_.v63 - (char*)v62_.v62) >> 5),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),

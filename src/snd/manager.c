@@ -5667,7 +5667,7 @@ __int64 Manager_125eb0()
   nn_os_InitializeMutex((char*)((char*)0x20LL) + (_QWORD)v3, 1, 0);
   *((_BYTE*)((char*)0x40LL) + (_QWORD)v0) = 0;
   GameHr_2b0((__int64)GameData_2134568, (__int64)v0,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   v4 = GameData_2134648[0];
   *GameData_2134648[0] = 0;
   *(_QWORD*)((char*)((_UNKNOWN*)0x4LL) + (_QWORD)v4) = 0;
@@ -5675,7 +5675,7 @@ __int64 Manager_125eb0()
   *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v4 + 8) = 0;
   nn_os_InitializeMutex(v4, 1, 0);
   GameHr_2b0((__int64)GameData_2134100, (__int64)v4,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   v5 = GameData_2134650[0];
   *GameData_2134650[0] = 0;
   *(_QWORD*)((char*)((_UNKNOWN*)0x4LL) + (_QWORD)v5) = 0;
@@ -5683,7 +5683,7 @@ __int64 Manager_125eb0()
   *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v5 + 8) = 0;
   nn_os_InitializeMutex(v5, 1, 0);
   GameHr_2b0((__int64)(GameData_2134100), (__int64)v5,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   v6 = GameData_2134658[0];
   *GameData_2134658[0] = 0;
   *(_QWORD*)((char*)((_UNKNOWN*)0x4LL) + (_QWORD)v6) = 0;
@@ -5691,7 +5691,7 @@ __int64 Manager_125eb0()
   *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v6 + 8) = 0;
   nn_os_InitializeMutex(v6, 1, 0);
   return GameHr_2b0((__int64)(GameData_2134100), (__int64)v6,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

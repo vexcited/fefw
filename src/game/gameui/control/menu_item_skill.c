@@ -12,8 +12,8 @@ __int64 Element_1886290(_QWORD, _QWORD);
 __int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameRoutine_188ca50(_QWORD*, __int64);
 __int64 GameRoutine_1898940(__int64);
-__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                    _QWORD, _QWORD);
 __int64 GameRoutine_18ae4d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 GameHr_5766a0(_QWORD, _QWORD);
@@ -157,10 +157,8 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 MenuItemSkill_189a700(__int64 a1);
 void MenuItemSkill_189b300(__int64 a1);
 _QWORD* MenuItemSkill_189bdc0(__int64 a1);
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
-__int64 GameRoutine_5766a0_alt1(__int64,
-                                const char*) __asm__("GameHr_5766a0");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_5766a0_alt1(__int64, const char*) __asm__("GameHr_5766a0");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -977,8 +975,7 @@ __int64 MenuItemSkill_189a700(__int64 a1)
       if (v33_.v34 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v33_.v34);
       }
-      return GameHr_157ac20((__int64*)(a1 + 88), (__int64)"IconEquip", 0,
-                                 1);
+      return GameHr_157ac20((__int64*)(a1 + 88), (__int64)"IconEquip", 0, 1);
     }
   }
   v33_.v33 = "Icon";
@@ -1830,8 +1827,8 @@ __attribute__((swiftcall)) void MenuItemSkill_189bb00(PSEUDO_X8 x8_, __int64 a1,
               if ((*(_BYTE*)(a1 + 1080) & 1) == 0) {
                 GameHr_8123d0(v8);
               }
-              game_gameui_control_18a7ae0(v7, a1 + 1076, *(_QWORD*)(a1 + 1096), 0, 0, 0,
-                                  0);
+              game_gameui_control_18a7ae0(v7, a1 + 1076, *(_QWORD*)(a1 + 1096),
+                                          0, 0, 0, 0);
             }
             if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
                                  0xFFFFFFFFFFFFFFFFLL) == 0) {

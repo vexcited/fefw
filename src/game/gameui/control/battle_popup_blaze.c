@@ -236,8 +236,7 @@ BattlePopupBlaze_18c10b0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
   *((_BYTE*)v10 + 380) = 0;
   if (a2 != 0) {
     result = Pane_58fac0(*(_QWORD*)(a2 + 24), "InfoTextMargin");
-    if (result != 0 ||
-        (result = GameHr_576740(a1, "InfoTextMargin")) != 0) {
+    if (result != 0 || (result = GameHr_576740(a1, "InfoTextMargin")) != 0) {
       *((_DWORD*)v10 + 93) = *(_DWORD*)(result + *(unsigned int*)(result + 4));
     }
   }
@@ -1702,9 +1701,9 @@ __int64 BattlePopupBlaze_18c2620(__int64 a1, long double a2)
       }
     }
     else {
-      game_18c9f10(
-          v4, *(unsigned __int8*)(a1 + 280), *(unsigned int*)(a1 + 328),
-          *(unsigned int*)(a1 + 332), *(unsigned __int8*)(a1 + 345));
+      game_18c9f10(v4, *(unsigned __int8*)(a1 + 280),
+                   *(unsigned int*)(a1 + 328), *(unsigned int*)(a1 + 332),
+                   *(unsigned __int8*)(a1 + 345));
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {

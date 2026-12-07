@@ -33,7 +33,9 @@ __int64 GameHr_10b5e70(__int64 result, int);
 __int64 GameHr_14a1390(__int64*, char);
 __int64 GameHr_14a1520(__int64*, char);
 __int64 memchr_plt(__int64, int, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 nn_os_ConvertToTimeSpan(_QWORD);
@@ -712,7 +714,8 @@ void game_combat_10a51c0(float32x4_t* a1, float a2)
                             v171 = "_Parry";
                             v172 = 6;
                           LABEL_313:
-                            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v204, v171, v172);
+                            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                                (__int64)&f_.v204, v171, v172);
                             goto LABEL_314;
                           }
                           v171 = "_H";
@@ -1703,8 +1706,7 @@ void game_combat_10a51c0(float32x4_t* a1, float a2)
               }
               if ((v88 & 0x2000) == 0) {
                 (void)*(volatile __int64*)(*(_QWORD*)(v3 + 176) + 8);
-                GameHr_10b5e70(*(_QWORD*)(*(_QWORD*)(v3 + 184) + 144LL),
-                                    2);
+                GameHr_10b5e70(*(_QWORD*)(*(_QWORD*)(v3 + 184) + 144LL), 2);
               }
               v9 = v201;
               if (*(_DWORD*)(v3 + 160) != 1 ||

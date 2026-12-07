@@ -1042,8 +1042,7 @@ extern __int64 GameData_212c9a0_alt1[147] __asm__("GameData_212c9a0");
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 void GameHr_8679c0();
-void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameHr_1378190");
+void GameRoutine_1378190_alt1(__int64, const char*) __asm__("GameHr_1378190");
 void Se_80e330(__int64, const char*);
 void __attribute__((noreturn))
 GameRoutine_13e0e50_alt1() __asm__("GameRoutine_13e0e50");
@@ -1057,8 +1056,7 @@ _QWORD* GameRoutine_14514d0_alt1(_QWORD* result,
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
                                 unsigned __int64) __asm__("GameRoutine_64df20");
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_112ea40_alt1(__int64,
-                                 _BYTE*) __asm__("GameHr_112ea40");
+__int64 GameRoutine_112ea40_alt1(__int64, _BYTE*) __asm__("GameHr_112ea40");
 __int64 GameRoutine_1952d00_alt1(__int64, __int64,
                                  __int64) __asm__("GameHr_1952d00");
 __int64 GameRoutine_928a20_alt1(__int64, unsigned __int8,

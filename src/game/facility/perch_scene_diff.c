@@ -9,7 +9,9 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* SceneManager_138a920(__int64, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameRoutine_7a88a0(__int64*);
 __int64 MapObjectModule_a7d120(__int64 result);
@@ -76,9 +78,10 @@ __n128 game_facility_PerchSceneDiff_Initialize_lambda3_Invoke_alt1(
 void game_facility_PerchSceneDiff_Initialize_lambda4_Invoke(__int64 a1);
 __int64 GameRoutine_1400780_alt1(_QWORD*, __int64,
                                  float) __asm__("GameRoutine_1400780");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 SceneCharacterMovement_1417e70_alt1(__int64 result, char) __asm__(
@@ -647,7 +650,8 @@ __attribute__((swiftcall)) void PerchSceneDiff_14224a0(PSEUDO_X8 x8_,
     v10 = v9 >> 1;
   }
   if (v10 != 0) {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, &GameData_1ac690d, 1);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a2, &GameData_1ac690d, 1);
     if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
       v11 = *(_QWORD*)(a1 + 48);
     }
@@ -656,7 +660,8 @@ __attribute__((swiftcall)) void PerchSceneDiff_14224a0(PSEUDO_X8 x8_,
     }
     v12 = strlen(v11);
     {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, v11, v12);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a2, v11, v12);
       return;
     }
   }

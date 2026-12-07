@@ -536,19 +536,19 @@ __int64 game_facility_1668700(__int64 a1)
           v42_.v44 = 0xFFFF0006FFFF0005LL;
           v42_.v58 = 8;
           v42_.v45 = (const char**)0xFFFF0008FFFF0007LL;
-          v42_.v42[0] = task_a4dbe0(v25, "MID_DownDifficulty_Confirm", 0,
-                                           v42_.v42);
+          v42_.v42[0] =
+              task_a4dbe0(v25, "MID_DownDifficulty_Confirm", 0, v42_.v42);
           v26 = (_QWORD*)HubTalkNatives_e14270(v6, v42_.v42);
           if (v26 != nullptr) {
             v27 = (__int64*)fw_memory_g_heap_manager_ptr;
             v28 = fw_memory_HeapManager_Allocate(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 192, 16, 0);
             GameHr_16477d0(v28, "MID_Sys_Yes", (__int64)v40_.v40,
-                                (__int64)v36_.v36);
+                           (__int64)v36_.v36);
             BasicMenuCursor_16e0c00(v26, v28);
             v29 = fw_memory_HeapManager_Allocate(*v27, 192, 16, 0);
             GameHr_16477d0(v29, "MID_Sys_No", (__int64)v38_.v38,
-                                (__int64)v36_.v36);
+                           (__int64)v36_.v36);
             BasicMenuCursor_16e0c00(v26, v29);
           }
           if (v36_.v37 == v36_.v36) {

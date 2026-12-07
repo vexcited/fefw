@@ -850,9 +850,8 @@ LABEL_22:
     *(_OWORD*)(v38 + 96) = v47;
     *(_OWORD*)(v38 + 112) = v48;
     if ((float32x4_t*)(v38 + 48) != &v115_.v115) {
-      GameHr_f155c0((__int64*)(v38 + 144), (char*)v115_.v122,
-                         (char*)v115_.v123,
-                         ((char*)v115_.v123 - (char*)v115_.v122) >> 6);
+      GameHr_f155c0((__int64*)(v38 + 144), (char*)v115_.v122, (char*)v115_.v123,
+                    ((char*)v115_.v123 - (char*)v115_.v122) >> 6);
       CharacterController_d42d20(v38 + 168, v115_.v124, v115_.v125,
                                  (v115_.v125 - v115_.v124) >> 4);
     }

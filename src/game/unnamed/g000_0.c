@@ -112,9 +112,15 @@ __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(void);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn5codec36GetHardwareOpusDecoderWorkBufferSizeEiii_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn5audio15ReleaseFinalMixEPNS0_19AudioRendererConfigEPNS0_12FinalMixTypeE_plt(_QWORD, _QWORD);
-__int64 _ZN2nn5audio13ReleaseSubMixEPNS0_19AudioRendererConfigEPNS0_10SubMixTypeE_plt(_QWORD, _QWORD);
+__int64 _ZN2nn5codec36GetHardwareOpusDecoderWorkBufferSizeEiii_plt(_QWORD,
+                                                                   _QWORD,
+                                                                   _QWORD);
+__int64
+    _ZN2nn5audio15ReleaseFinalMixEPNS0_19AudioRendererConfigEPNS0_12FinalMixTypeE_plt(
+        _QWORD, _QWORD);
+__int64
+    _ZN2nn5audio13ReleaseSubMixEPNS0_19AudioRendererConfigEPNS0_10SubMixTypeE_plt(
+        _QWORD, _QWORD);
 __int64 GameHr_283ea0(void);
 __int64 GameHr_2845c0(__int64, unsigned int);
 __int64 GameHr_284990(_QWORD, unsigned int);
@@ -182,8 +188,7 @@ __int64 MapAnimModule_c086a0(__int64, __int64, __int64, unsigned int);
 __int64 MapAnimModule_c08940(_QWORD, _QWORD, _QWORD, float);
 bool GameHr_ec1530(_QWORD);
 __attribute__((swiftcall)) void
-GameRoutine_111d920_alt1(PSEUDO_X8, __int64,
-                         __int64) __asm__("game_111d920");
+GameRoutine_111d920_alt1(PSEUDO_X8, __int64, __int64) __asm__("game_111d920");
 __attribute__((swiftcall)) void game_111df40(PSEUDO_X8, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -201,10 +206,8 @@ __int64 GameHr_28b300(__int64, __int64*);
 __int64 GameManager_a2cab0(__int64 result, __int64, _BYTE*);
 __int64 GameRoutine_55b6c0_alt1(atomic_uint*) __asm__("GameHr_55b6c0");
 __int64 GameRoutine_55bbf0_alt1() __asm__("GameRoutine_55bbf0");
-__int64 GameRoutine_55bfc0_alt1(unsigned int,
-                                _QWORD) __asm__("GameHr_55bfc0");
-__int64 GameRoutine_561000_alt1(__int64, int,
-                                float*) __asm__("GameHr_561000");
+__int64 GameRoutine_55bfc0_alt1(unsigned int, _QWORD) __asm__("GameHr_55bfc0");
+__int64 GameRoutine_561000_alt1(__int64, int, float*) __asm__("GameHr_561000");
 __int64 GameRoutine_89b540_alt1(__int64) __asm__("GameRoutine_89b540");
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 TextBox_566340(__int64 result);
@@ -819,7 +822,8 @@ __int64 GameHr_2abff0(__int64 a1, int a2, __int64* a3)
 
 __int64 GameHr_2b4d20(__int64 a1, __int64 a2)
 {
-  _ZN2nn5audio15ReleaseFinalMixEPNS0_19AudioRendererConfigEPNS0_12FinalMixTypeE_plt(a2, a1 + 72);
+  _ZN2nn5audio15ReleaseFinalMixEPNS0_19AudioRendererConfigEPNS0_12FinalMixTypeE_plt(
+      a2, a1 + 72);
   *(_BYTE*)(a1 + 96) = 0;
   *(_BYTE*)(a1 + 64) = 0;
   *(_QWORD*)(a1 + 48) = 0;
@@ -880,14 +884,15 @@ _UNKNOWN** GameHr_2b8f70(_UNKNOWN** result, __int64 a2, unsigned int a3)
 
   if ((GameData_21a3508 & 1) == 0) {
     v5 = result;
-    HardwareOpusDecoderWorkBufferSizeEiii = _ZN2nn5codec36GetHardwareOpusDecoderWorkBufferSizeEiii_plt(48000, 2, 0);
+    HardwareOpusDecoderWorkBufferSizeEiii =
+        _ZN2nn5codec36GetHardwareOpusDecoderWorkBufferSizeEiii_plt(48000, 2, 0);
     if ((GameData_21a3508 & 1) == 0) {
       v8 = *(_QWORD*)GameData_2135528[0] +
            HardwareOpusDecoderWorkBufferSizeEiii + 0x2000;
       GameHr_2a4b00(&GameData_21a34b8, v5, 168LL * (int)a3, 168);
       GameData_21a3500 = v8;
-      GameHr_2b9620(&GameData_21a34d0, &v5[21 * (int)a3], v8 * (int)a3, v8,
-                         a3, 4);
+      GameHr_2b9620(&GameData_21a34d0, &v5[21 * (int)a3], v8 * (int)a3, v8, a3,
+                    4);
       GameData_21a350c = 0x200000001LL;
       GameData_21a3508 = 1;
     }
@@ -3566,9 +3571,8 @@ __int64 GameHr_1006bf0(__int64 result)
         goto LABEL_23;
       }
       if ((v2 = result, v3 = (_BYTE*)*GameData_212f4e0[0],
-           v4 = GameData_212dec0[0],
-           v5 = GameHr_ec1530(*GameData_212dec0[0]), result = v2,
-           (v5 & 1) != 0) ||
+           v4 = GameData_212dec0[0], v5 = GameHr_ec1530(*GameData_212dec0[0]),
+           result = v2, (v5 & 1) != 0) ||
           v3[168] != 1 ||
           (v3[9] != 0 ? (v6 = v3[10] == 0) : (v6 = true),
            !v6 ? (v7 = v3[11] == 0) : (v7 = true), v7 || (v3[12] & 1) == 0)) {

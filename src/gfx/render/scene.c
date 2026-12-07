@@ -439,8 +439,8 @@ __int64 gfx_render_Scene_Update(__int64 result)
                   }
                   if (LANES128(v43).n128_f32[0] >= *(float*)&GameData_2167538) {
                   LABEL_26:
-                    result =
-                        llvm_libcxx_21_libcxx_include___vector_19433b0((_QWORD*)(v24[2] + 32 * v26), v41);
+                    result = llvm_libcxx_21_libcxx_include___vector_19433b0(
+                        (_QWORD*)(v24[2] + 32 * v26), v41);
                   }
                 }
               }
@@ -641,8 +641,8 @@ LABEL_102:
   for (*(_DWORD*)(v2 + 232) = 3; v86 != v87; v86 += 20) {
     if (*(_BYTE*)(v86 + 8) != 1 || (*(_BYTE*)(v86 + 16) & 1) != 0) {
       if (*(_BYTE*)(v86 + 16) != 0) {
-        result = (__int64)GameHr_a9ae60(
-            *(_QWORD**)(v2 + 296), *(_DWORD*)(v86 + 12), *(_DWORD*)v86);
+        result = (__int64)GameHr_a9ae60(*(_QWORD**)(v2 + 296),
+                                        *(_DWORD*)(v86 + 12), *(_DWORD*)v86);
       }
     }
     else {
@@ -679,7 +679,8 @@ LABEL_102:
       v95 = 0;
       v96 = 0x6DB6DB6DB6DB6DB7LL * (v94 >> 5);
       do {
-        result = (__int64)llvm_libcxx_21_libcxx_include___vector_a9afa0(v93, v95++);
+        result =
+            (__int64)llvm_libcxx_21_libcxx_include___vector_a9afa0(v93, v95++);
       } while (v96 != v95);
     }
     v2 = v153;
@@ -1773,9 +1774,8 @@ _QWORD* gfx_render_Scene_BuildRenderer(__int64 a1, __int64 (**a2)(), int* a3)
             GameData_226b910 = 0;
             GameData_226b8f8 = (__int64)&GameData_1c20018;
             GameData_226b900 = 0;
-            GameHr_2b0((__int64)(GameData_21323b0),
-                            (__int64)&GameData_226b8f8,
-                            (__int64)&GameData_1f50948);
+            GameHr_2b0((__int64)(GameData_21323b0), (__int64)&GameData_226b8f8,
+                       (__int64)&GameData_1f50948);
             __cxa_guard_release_alt1((__int64)&GameData_226b918);
           }
           v37 = *(_QWORD*)(v38 + v36);
@@ -2039,7 +2039,7 @@ _QWORD* gfx_render_Scene_BuildRenderer_lambda0_Invoke(_QWORD* result,
                   GameData_226b8f8 = (__int64)&GameData_1c20018;
                   GameData_226b900 = 0;
                   GameHr_2b0(GameData_21323b0, &GameData_226b8f8,
-                                  &GameData_1f50948);
+                             &GameData_1f50948);
                   __cxa_guard_release(&GameData_226b918);
                 }
                 if ((v44_.v45 & 0x80000000) == 0) {

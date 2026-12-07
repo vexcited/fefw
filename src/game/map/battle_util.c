@@ -2147,7 +2147,7 @@ LABEL_75:
   }
   if (result != v136) {
     return (int*)GameHr_8517e0((__int64)result, v136,
-                                    (2 * __clz(v138 >> 2)) ^ 0x7E, 1);
+                               (2 * __clz(v138 >> 2)) ^ 0x7E, 1);
   }
   return result;
 }

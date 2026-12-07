@@ -256,8 +256,7 @@ LABEL_36:
     v17 = "L";
   }
   if ((v12 & v15) == 1 && *(_BYTE*)(v2 + 416) == 1) {
-    sprintf_plt((__int64)v20, "SE_ACT_<LD/MB>_WingFlap%s_%s_%s", v13,
-                        v14, v17);
+    sprintf_plt((__int64)v20, "SE_ACT_<LD/MB>_WingFlap%s_%s_%s", v13, v14, v17);
     {
       __typeof__(v18) z_ = (__typeof__(v18)){0};
       LODWORD(z_) = v3[10];

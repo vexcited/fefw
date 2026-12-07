@@ -723,7 +723,7 @@ __attribute__((swiftcall)) void timeline_c3e0(PSEUDO_X8 x8_, _BYTE* a1,
       *v38++ = 47;
       if ((*(_BYTE*)*v41 & 0x7F) == 7) {
         GameHr_ca80((__int64)&v60, (__int64)v61, (__int64)"%u",
-                         *((_DWORD*)v41 + 2));
+                    *((_DWORD*)v41 + 2));
         if (&v38[v60] > v35) {
           *(_QWORD*)(v6 + 8) = 0;
           *(_QWORD*)(v6 + 16) = 0;

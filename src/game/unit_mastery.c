@@ -2887,9 +2887,8 @@ __int64 UnitMastery_7febc0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       }
     }
   }
-  return GameHr_2b0((__int64)GameRoutine_7fe8d0,
-                         (__int64)&GameData_21da2e8,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameRoutine_7fe8d0, (__int64)&GameData_21da2e8,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

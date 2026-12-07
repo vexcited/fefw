@@ -11,8 +11,8 @@ extern _UNKNOWN GameData_21fde98;
 int __cxa_guard_acquire_plt(__int64);
 void __cxa_guard_release_plt(__int64);
 __int64 GameHr_2b0();
-__attribute__((swiftcall)) void
-collision_670c60(PSEUDO_X8, float32x4_t* result, float32x4_t*, __int64);
+__attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
+                                                 float32x4_t*, __int64);
 void GameHr_a5aca0(__int64);
 
 _QWORD* Image_72c060(__int64, __int64, unsigned int, unsigned int, __int64);
@@ -40,7 +40,9 @@ __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_84cf20(__int64, __int64, char);
 __int64 GameHr_11fe0c0(__int64, __int64);
 __int64 ui_155f760(__int64, __int64, const char*);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameHr_6c6da0(__int64);
@@ -3303,7 +3305,8 @@ __attribute__((swiftcall)) void game_113b050(PSEUDO_X8 x8_, const char* a1)
             if (v38) {
               v43 = (const char*)&GameData_1adf2f5;
             LABEL_116:
-              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v70_.v70, v43, 2u);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  (__int64)&v70_.v70, v43, 2u);
               goto LABEL_117;
             }
             goto LABEL_117;
@@ -4499,8 +4502,7 @@ bool game_1216b80(__int64 a1, __int64 a2, __int64 a3)
     v94 = 32 * v5;
     while (2) {
       v107 = v19;
-      v22 =
-          GameHr_747a00(*(_QWORD*)(*(_QWORD*)v16 + 8LL), v19, v5, v108, 0);
+      v22 = GameHr_747a00(*(_QWORD*)(*(_QWORD*)v16 + 8LL), v19, v5, v108, 0);
       v21 = v107;
       if ((v22 & 1) == 0) {
         goto LABEL_20;
@@ -5496,8 +5498,7 @@ LABEL_21:
           }
           v20 = v12[2];
           if (v20 != 0) {
-            v21 = (int32x4_t*)ui_155f760((__int64)v12, v20,
-                                                  "L_SpotDispatch"),
+            v21 = (int32x4_t*)ui_155f760((__int64)v12, v20, "L_SpotDispatch"),
             v28 = COERCE_AS(__typeof__(v28),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             if (v21 != nullptr) {
@@ -5874,8 +5875,7 @@ LABEL_2:
       return (unsigned __int64)GameHr_183b190(v9, v9 + 1, v9 + 2, a2 - 1);
     }
     if (v10 == 5) {
-      result =
-          (unsigned __int64)GameHr_183b190(v9, v9 + 1, v9 + 2, v9 + 3);
+      result = (unsigned __int64)GameHr_183b190(v9, v9 + 1, v9 + 2, v9 + 3);
       v88 = *(a2 - 1);
       v89 = v9[3];
       if (*(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*v8 + 64) +

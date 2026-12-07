@@ -13,7 +13,9 @@ __attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);
 __int64 ElfFile_631220(__int64*, const char*);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                       __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 MapDrawConst_fcbcc0(long double, __int64, int, unsigned __int8,
                             unsigned __int8, __int64, char);
 __int64 MapDrawConst_fcc4f0(__int64, __int64, int, float32x4_t*, __int64,
@@ -448,7 +450,8 @@ void llvm_libcxx_21_libcxx_include___functional_a5b320(_QWORD* a1, __int64 a2,
     memmove((__int64)v6, a2, a3);
   }
   v6[a3] = 0;
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v62_.v62, ".mf0", 4u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v62_.v62, ".mf0", 4u);
   if ((v62_.v62[0] & 1) != 0) {
     v8 = v62_.v63;
   }
@@ -740,7 +743,8 @@ void llvm_libcxx_21_libcxx_include___functional_a5b760(_QWORD* a1, __int64 a2,
     memmove((__int64)v14, a4, a5);
   }
   v14[a5] = 0;
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v80_.v80, ".mf0", 4u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v80_.v80, ".mf0", 4u);
   if ((v80_.v80[0] & 1) != 0) {
     v16 = v80_.v81;
   }
@@ -2111,7 +2115,8 @@ void llvm_libcxx_21_libcxx_include___functional_c0e160(__int64 a1, __int64 a2)
       }
     LABEL_13:
       v10[v9] = 0;
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v92_.v92, ".bntx", 5u);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v92_.v92, ".bntx", 5u);
       if ((v92_.v92 & 1) != 0) {
         v12 = v92_.v94;
       }
@@ -3535,14 +3540,10 @@ void llvm_libcxx_21_libcxx_include___functional_1665d40(__int64 a1)
       else {
         v33 = (char*)&v58_.v58 + 1;
       }
-      if (strcmp_plt(v33, "Kai") != 0 &&
-          strcmp_plt(v33, "Dit") != 0 &&
-          strcmp_plt(v33, "Seo") != 0 &&
-          strcmp_plt(v33, "Led") != 0 &&
-          strcmp_plt(v33, "Bel") != 0 &&
-          strcmp_plt(v33, "Tal") != 0 &&
-          strcmp_plt(v33, "Orh") != 0 &&
-          strcmp_plt(v33, "Anh") != 0) {
+      if (strcmp_plt(v33, "Kai") != 0 && strcmp_plt(v33, "Dit") != 0 &&
+          strcmp_plt(v33, "Seo") != 0 && strcmp_plt(v33, "Led") != 0 &&
+          strcmp_plt(v33, "Bel") != 0 && strcmp_plt(v33, "Tal") != 0 &&
+          strcmp_plt(v33, "Orh") != 0 && strcmp_plt(v33, "Anh") != 0) {
         v34 = (_QWORD*)GameHr_8ea9a0(
             *(_QWORD*)(game_GameModeData_instance_ + 176), *v63);
         v35 = v34[1];

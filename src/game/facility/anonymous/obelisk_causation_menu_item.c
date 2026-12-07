@@ -50,8 +50,7 @@ extern __int64 GameData_21f84b8;
 __int64 ObeliskCausationMenuItem_PlayChangeSe(__int64 a1);
 __int64 game_facility_anonymous_ObeliskCausationMenuItem_ACall_closure_Invoke(
     __int64 a1);
-__int64* GameRoutine_9db8a0_alt1(unsigned __int8,
-                                 int) __asm__("GameHr_9db8a0");
+__int64* GameRoutine_9db8a0_alt1(unsigned __int8, int) __asm__("GameHr_9db8a0");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 game_19307a0(__int64, char);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(

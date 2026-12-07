@@ -737,10 +737,9 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         --v72;
         *(float*)(v59 + 4 * v75) =
             (float)(PSEUDO_UNFUSED(
-                v70 *
-                sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v78 * v78)) +
-                                            (float)(v77 * v77)) +
-                                    (float)(v79 * v79)))) +
+                v70 * sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v78 * v78)) +
+                                        (float)(v77 * v77)) +
+                                (float)(v79 * v79)))) +
             (float)(v63 + *(float*)(*(_QWORD*)(v74 + 16) + 28LL));
       } while (v72 != 0);
       v58 = v115;
@@ -795,10 +794,9 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         v71 += 4;
         *(float*)(v59 + 4 * v105) =
             (float)(PSEUDO_UNFUSED(
-                v70 * sqrtf_plt(
-                          (float)((float)(PSEUDO_UNFUSED(v108 * v108)) +
-                                  (float)(v107 * v107)) +
-                          (float)(v109 * v109)))) +
+                v70 * sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v108 * v108)) +
+                                        (float)(v107 * v107)) +
+                                (float)(v109 * v109)))) +
             (float)(v63 + *(float*)(*(_QWORD*)(v104 + 16) + 28LL));
       } while (v73 != 0);
       goto LABEL_72;

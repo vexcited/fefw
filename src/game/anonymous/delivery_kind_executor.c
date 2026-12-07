@@ -14,7 +14,7 @@ __int64 DeliveryKindExecutor_12638e0_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "DeliveryKindExecutor_12638e0");
 __int64 game_anonymous_1263ac0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_anonymous_1263ea0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD);
+                               _QWORD, _QWORD);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_8f7120(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -89,8 +89,8 @@ __int64 DeliveryKindExecutor_DeletingDestructor(__int64 a1, __int64 a2, int a3)
 {
   _QWORD* v6;
 
-  v6 = (_QWORD*)GameHr_1262240(
-      (_QWORD*)(a1 + 16), (unsigned __int16*)(a2 + 8LL * a3 + 828), 1);
+  v6 = (_QWORD*)GameHr_1262240((_QWORD*)(a1 + 16),
+                               (unsigned __int16*)(a2 + 8LL * a3 + 828), 1);
   GameHr_12623a0(v6, a2, a3);
   ++*(_DWORD*)(a1 + 96);
   return 0;

@@ -1054,8 +1054,8 @@ game_gameui_Help_SetAnimal_lambda0_Invoke(PSEUDO_X8 x8_, __int64 a1, int* a2)
       if (*(_BYTE*)(v12 + 1880) != 0) {
         v15 = (__int64*)(v12 + 1880);
       LABEL_15:
-        result = GameHr_1595040((unsigned __int8*)v15,
-                                     ***(_QWORD***)(a1 + 16), v7);
+        result =
+            GameHr_1595040((unsigned __int8*)v15, ***(_QWORD***)(a1 + 16), v7);
       }
     }
   }

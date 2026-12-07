@@ -6,8 +6,10 @@
 
 __int64 GameRoutine_14e360(_QWORD, _QWORD);
 __int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(_QWORD);
-__int64 _ZN2nn2os16SendMessageQueueEPNS0_16MessageQueueTypeEm_plt(_QWORD, _QWORD);
-__int64 _ZN2nn2os19TrySendMessageQueueEPNS0_16MessageQueueTypeEm_plt(_QWORD, _QWORD);
+__int64 _ZN2nn2os16SendMessageQueueEPNS0_16MessageQueueTypeEm_plt(_QWORD,
+                                                                  _QWORD);
+__int64 _ZN2nn2os19TrySendMessageQueueEPNS0_16MessageQueueTypeEm_plt(_QWORD,
+                                                                     _QWORD);
 unsigned __int128 GameHr_27dc10();
 __int64 GameRoutine_27f6e0(__int64, __int64);
 __int64 BasicSound_282480(_QWORD*, __int64, __int64);
@@ -27,7 +29,7 @@ __int64 GameHr_283d10(_QWORD, float);
 __int64 GameRoutine_283d50(_QWORD);
 __int64 GameHr_283d80(_QWORD, _QWORD);
 __int64 GameHr_28b6d0(__int64, int, int, int, long double, long double,
-                           long double);
+                      long double);
 __int64 GameRoutine_28e2a0(_QWORD*, _QWORD*);
 __int64 GameRoutine_28e3c0(__int64, int);
 float GameRoutine_28e540(__int64, int, int);
@@ -212,9 +214,8 @@ __int64 GameHr_29e4f0(__int64 a1, _QWORD* a2, __int64 a3)
   }
   else {
     v5 = *(_BYTE*)a1 != 1 || *(_QWORD*)(a1 + 8) == 0;
-    if (v5 ||
-        (v6 = a1, v7 = GameHr_29e040(a1, *(_DWORD*)(a1 + 24), a2, a3),
-         a1 = v6, !v7)) {
+    if (v5 || (v6 = a1, v7 = GameHr_29e040(a1, *(_DWORD*)(a1 + 24), a2, a3),
+               a1 = v6, !v7)) {
       *(_QWORD*)(a1 + 40) = *(_QWORD*)(a1 + 56);
       return 0;
     }
@@ -543,7 +544,9 @@ __int64 GameHr_2a0cc0(__int64 a1, char a2)
     v8 = *(_QWORD*)(a1 + 200);
     v9 = a1 + 24;
     atomic_fetch_add((atomic_uint* volatile)(a1 + 216), 1u);
-    if ((_ZN2nn2os19TrySendMessageQueueEPNS0_16MessageQueueTypeEm_plt(a1 + 24, v8) & 1) == 0) {
+    if ((_ZN2nn2os19TrySendMessageQueueEPNS0_16MessageQueueTypeEm_plt(a1 + 24,
+                                                                      v8) &
+         1) == 0) {
       if ((a2 & 1) == 0) {
         return 0;
       }
@@ -568,7 +571,9 @@ __int64 GameHr_2a0cc0(__int64 a1, char a2)
     v2 = *(_QWORD*)(a1 + 200);
     v9 = a1 + 24;
     atomic_fetch_add((atomic_uint* volatile)(a1 + 216), 1u);
-    if ((_ZN2nn2os19TrySendMessageQueueEPNS0_16MessageQueueTypeEm_plt(a1 + 24, v2) & 1) == 0) {
+    if ((_ZN2nn2os19TrySendMessageQueueEPNS0_16MessageQueueTypeEm_plt(a1 + 24,
+                                                                      v2) &
+         1) == 0) {
     LABEL_11:
       v12 = *(void (**)(void))(a1 + 16);
       if (v12 != nullptr) {

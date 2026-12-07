@@ -11,9 +11,12 @@ __attribute__((swiftcall)) void game_103b760(PSEUDO_X8, unsigned __int8*,
                                              unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 memchr_plt(__int64, int, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(__int64, unsigned __int64, unsigned __int64,
-                            const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+    __int64, unsigned __int64, unsigned __int64, const char*, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_6298c0(__int64, __int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -147,7 +150,9 @@ void game_hub_d99480(_QWORD* a1, char* a2, char a3)
     memmove_plt((__int64)v14, (__int64)a2, v8);
   }
   v14[v8] = 0;
-  v15 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v53, ".bin", 4u);
+  v15 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&f_.v53, ".bin", 4u);
   v17 = v15[1];
   v16 = (char*)v15[2];
   f_.v56 = *v15;
@@ -824,8 +829,8 @@ LABEL_50:
           }
           if (*(_DWORD*)v65 == 1600613956) {
             if (v65 != v63 && v65 - v62 != -1) {
-              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)&f_.v147, v65 - v62, 4u,
-                                  &GameData_1a9f09e, 0);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+                  (__int64)&f_.v147, v65 - v62, 4u, &GameData_1a9f09e, 0);
               v52 = (unsigned __int8)f_.v147;
               v53 = f_.v148;
               if ((f_.v147 & 1) != 0) {
@@ -870,8 +875,8 @@ LABEL_50:
           }
           if (*(_DWORD*)v69 == 1600288072) {
             if (v69 != v67 && v69 - v66 != -1) {
-              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)&f_.v147, v69 - v66, 4u,
-                                  &GameData_1a9f09e, 0);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+                  (__int64)&f_.v147, v69 - v66, 4u, &GameData_1a9f09e, 0);
               v56 = (unsigned __int64)(unsigned __int8)f_.v147 >> 1;
               if ((f_.v147 & 1) != 0) {
                 v66 = f_.v149;
@@ -945,7 +950,9 @@ LABEL_50:
         if (v58 == 0) {
         LABEL_159:
           v61[v58] = 0;
-          v72 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v152, "/", 1u);
+          v72 = (__int64*)
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  (__int64)&f_.v152, "/", 1u);
           v74 = v72[1];
           v73 = v72[2];
           f_.v142 = *v72;
@@ -1144,7 +1151,9 @@ LABEL_185:
         memmove_plt((__int64)v90, (__int64)v84, v85);
       }
       v90[v85] = 0;
-      v95 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v152, "/", 1u);
+      v95 = (__int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              (__int64)&f_.v152, "/", 1u);
       v97 = v95[1];
       v96 = v95[2];
       f_.v142 = *v95;
@@ -1171,7 +1180,9 @@ LABEL_185:
       else {
         v101 = v77;
       }
-      v102 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v142, v100, v101);
+      v102 = (__int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              (__int64)&f_.v142, v100, v101);
       v103 = *v102;
       v104 = v102[1];
       v105 = v102[2];

@@ -17,9 +17,10 @@ struct TaskSkyComp_xy {
 
 _QWORD* GameHr_604020(_QWORD* result);
 _QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
@@ -95,8 +96,7 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v21_.v23)[6])(v21_.v23, v24);
   }
   v4 = game_g_frame_clock_ptr[0];
-  game_604060(v2, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v24);
+  game_604060(v2, (__int64*)(*game_g_frame_clock_ptr[0] + 568), (__int64)v24);
   *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v4 + 552), v2);
   if (v21_.v23 == &v21_.v21) {
     v5 = 4;
@@ -150,8 +150,8 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
     std___1___shared_weak_count___release_weak(v13);
   }
-  v14 = GameHr_ad5000(*(_QWORD**)(a1 + 152), (__int64)"constant_color",
-                           0xEu, 1);
+  v14 =
+      GameHr_ad5000(*(_QWORD**)(a1 + 152), (__int64)"constant_color", 0xEu, 1);
   GameHr_ad5280(v14);
   gfx_shader_Archive_CreateShader(
       (void*)(&v21_.v21), *(__int64**)(*(_QWORD*)a1 + 13408LL),
@@ -178,8 +178,8 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
   GameHr_ad5280(v19);
   DecalObject_a91100((__int64*)(a1 + 200), *(_QWORD*)(*(_QWORD*)a1 + 312LL),
                      *(_QWORD*)(*(_QWORD*)(*(_QWORD*)a1 + 552LL) + 16LL), 248);
-  result = X8CALL_X0(
-      _QWORD*, llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v21_.v21),
+  result = X8CALL_X0(_QWORD*, llvm_libcxx_21_libcxx_include___vector_b34420(
+                                  (void*)((__int64)&v21_.v21),
                                   *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
                                   (__int64)"Graphics/Textures/common_default",
                                   0x20u, (__int64)"Sky_Moon_000_BC", 0xFu, 0));

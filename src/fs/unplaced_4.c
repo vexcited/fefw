@@ -17,7 +17,7 @@ __int64 _ZNSt3__16localeaSERKS0__plt(__int64, __int64);
 __int64 GameHr_634d80(__int64, __int64);
 __int64 GameHr_635680(__int64 result, __int64*, __int64);
 __int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
-                           unsigned __int64, __int64);
+                      unsigned __int64, __int64);
 __int64 GameHr_63c3f0();
 __int64 Manager_643620(__int64 result, __int64*, __int64, char);
 __int64 Manager_644a20(__int64 result, __int64*, __int64, char);
@@ -552,9 +552,9 @@ LABEL_38:
                                   v49, (__int64 (*)(_QWORD))GameHr_63c3f0);
   }
   else {
-    return (_QWORD*)GameHr_639dc0(
-        (__int64)v16, v54 - (_QWORD)v16, v36,
-        v48 | (unsigned int)a3 & 0xFFFFFF00 | v46, v49, v54 - (_QWORD)v16);
+    return (_QWORD*)GameHr_639dc0((__int64)v16, v54 - (_QWORD)v16, v36,
+                                  v48 | (unsigned int)a3 & 0xFFFFFF00 | v46,
+                                  v49, v54 - (_QWORD)v16);
   }
 }
 

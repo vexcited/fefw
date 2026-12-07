@@ -24,7 +24,7 @@ __int64 Image_72b4a0(_QWORD);
 __int64 Image_72b6c0(_QWORD);
 __int64 GameRoutine_738de0(void);
 __int64 GameHr_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
-                           __int64);
+                      __int64);
 __int64 GameRoutine_7a8520(_QWORD);
 __int64 GameRoutine_7c6120(_QWORD);
 __int64 GameRoutine_828a00(_QWORD, _QWORD);

@@ -1296,8 +1296,8 @@ __int64 game_facility_anonymous_19293e0(__int64 a1)
   v33_.v34 = v33_.v33;
   v33_.v33[0] = (__int64 (*)())GameData_2113998;
   v31_.v31[0] = GameData_2113998;
-  v6 = GameHr_13fa790(a1, (__int64)&v35, (__int64)v36_.v36,
-                           (__int64)v33_.v33, (__int64)v31_.v31);
+  v6 = GameHr_13fa790(a1, (__int64)&v35, (__int64)v36_.v36, (__int64)v33_.v33,
+                      (__int64)v31_.v31);
   if (v31_.v32 == v31_.v31) {
     v7 = 32;
   }
@@ -2166,8 +2166,8 @@ LABEL_105:
       v109_.v127 = 8;
       v109_.v113 = -65529;
       v109_.v114 = -65528;
-      v106 = task_a4dbe0(v105, "MID_CausationMenu_NotCondition", 0,
-                                &v109_.v109);
+      v106 =
+          task_a4dbe0(v105, "MID_CausationMenu_NotCondition", 0, &v109_.v109);
       if (v106 != nullptr) {
         v107 = (__int64)v106;
         v108 = ui_LayoutAccessor_FindTextBox(v3, (__int64)"T_Annotation");

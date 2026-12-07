@@ -1552,8 +1552,7 @@ LABEL_74:
   if (*(_BYTE*)(v2 + 97) == 1) {
     v52 = __dynamic_cast(*(_QWORD*)(v2 + 8), GameData_212e030[0],
                          &GameData_20d9a00, 0);
-    result =
-        GameHr_17d3040((_QWORD*)(v52 + 120LL * *(int*)(v2 + 88) + 1208));
+    result = GameHr_17d3040((_QWORD*)(v52 + 120LL * *(int*)(v2 + 88) + 1208));
     if ((result & 1) != 0) {
       *(_BYTE*)(v2 + 97) = 0;
     }
@@ -1776,8 +1775,7 @@ LABEL_33:
     else {
       v41 = v28 + 1;
     }
-    fs_a50740((void*)(&v56_.v56), *msg_MessageManager_instance__ptr[0],
-                       v41);
+    fs_a50740((void*)(&v56_.v56), *msg_MessageManager_instance__ptr[0], v41);
     if ((*(_BYTE*)v28 & 1) != 0) {
       v42 = *(_QWORD*)(v28 + 16);
     }

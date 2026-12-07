@@ -11,7 +11,8 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 MapOnMapInfo_1600a80(__int64);
-__int64 game_map_MapBattleHUD_DamagePopupFactory(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_MapBattleHUD_DamagePopupFactory(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 game_map_18c63a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_18c6550(_QWORD, _QWORD, _QWORD);
 __int64 gfxa_1993840(_QWORD);
@@ -427,7 +428,8 @@ LABEL_10:
   if ((v5 & 1) == 0) {
     UnitActor_81d430((void*)(v12), a2);
     if (GameData_21ed098 != 0) {
-      game_map_MapBattleHUD_DamagePopupFactory(GameData_21ed098, v12, (unsigned int)-a3, 0);
+      game_map_MapBattleHUD_DamagePopupFactory(GameData_21ed098, v12,
+                                               (unsigned int)-a3, 0);
     }
     if (a1 != 0) {
       if (game_ProcGameSkipView_instance_ == 0 ||
@@ -925,8 +927,7 @@ __int64 (***game_map_MapDrawer_DrawMap_lambda0_Invoke(__int64 a1, __int64* a2,
   v117_.v117 = GameData_1f91568;
   v117_.v118 = &v117_.v120;
   v116 = v4;
-  Unit_6c8a80(v3, *(char*)(v3 + 584), *(char*)(v3 + 585),
-                     (__int64)&v117_.v117);
+  Unit_6c8a80(v3, *(char*)(v3 + 584), *(char*)(v3 + 585), (__int64)&v117_.v117);
   result = v117_.v119;
   if (v117_.v119 == &v117_.v117) {
     v7 = 4;

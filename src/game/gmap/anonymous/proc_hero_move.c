@@ -91,7 +91,7 @@ __int64 ProcHeroMove_Unknown2(__int64 a1)
         *((_QWORD*)&v20 + 1) = LANES128(v19).n128_u32[2];
         *((_OWORD*)v18 + 4) = v20;
         game_gmap_13412c0(*(_QWORD*)(a1 + 152), **(_QWORD**)(a1 + 152) + 32LL,
-                            0x1.0000000000000p+0);
+                          0x1.0000000000000p+0);
         result = UnitActor_81a540(*(_QWORD*)(a1 + 152) + 112LL, 119788728,
                                   GameData_212ceb8);
         v21 = *(_QWORD*)(*(_QWORD*)(a1 + 152) + 376LL);

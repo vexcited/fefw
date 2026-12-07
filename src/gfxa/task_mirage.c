@@ -80,7 +80,7 @@ __int64 gfxa_TaskMirage_Impl_Impl(__int64 a1, __int64 a2)
   }
   v4 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 96, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v20);
+              (__int64)v20);
   *(_QWORD*)(a1 + 216) = game_615760(*(_QWORD*)(*v4 + 552), a1 + 96);
   if (v17_.v19 == &v17_.v17) {
     v5 = 4;
@@ -137,8 +137,7 @@ __int64 gfxa_TaskMirage_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v14 + 16LL))(v14);
     std___1___shared_weak_count___release_weak(v14);
   }
-  v15 =
-      GameHr_ad5000(*(_QWORD**)(a1 + 24), (__int64)"debug_mode", 0xAu, 1);
+  v15 = GameHr_ad5000(*(_QWORD**)(a1 + 24), (__int64)"debug_mode", 0xAu, 1);
   return GameHr_ad5280(v15);
 }
 

@@ -12,8 +12,7 @@ __int64 GameRoutine_cdeee0(_QWORD, _QWORD);
 __int64 GameRoutine_cee580(_QWORD*);
 __int64 GameRoutine_d1fb60(_QWORD, _QWORD);
 __int64 GameHr_d783a0(_QWORD, float);
-__int64 GameRoutine_d783a0_alt1(__int64 result,
-                                float) __asm__("GameHr_d783a0");
+__int64 GameRoutine_d783a0_alt1(__int64 result, float) __asm__("GameHr_d783a0");
 __int64 HubCharacterNatives_cabfc0(__int64 result, char);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -861,7 +860,7 @@ __n128 game_hub_anonymous_f8cb20(__int64 a1)
     v22_.v23 = v14;
     v22_.v24 = BYTE4(v14);
     game_hub_fb48a0((void*)(&v25_.v25), *(_QWORD*)GameData_212dc50[0],
-                       &v22_.v22),
+                    &v22_.v22),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v17 = v25_.v26;
@@ -995,7 +994,7 @@ __n128 game_hub_anonymous_f8d660(__int64 a1)
     v22_.v23 = v14;
     v22_.v24 = BYTE4(v14);
     game_hub_fb48a0((void*)(&v25_.v25), *(_QWORD*)GameData_212dc50[0],
-                       &v22_.v22),
+                    &v22_.v22),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v17 = v25_.v26;
@@ -1129,7 +1128,7 @@ __n128 game_hub_anonymous_f8d8a0(__int64 a1)
     v22_.v23 = v14;
     v22_.v24 = BYTE4(v14);
     game_hub_fb48a0((void*)(&v25_.v25), *(_QWORD*)GameData_212dc50[0],
-                       &v22_.v22),
+                    &v22_.v22),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v17 = v25_.v26;

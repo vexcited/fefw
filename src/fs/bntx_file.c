@@ -6,8 +6,7 @@ __int64 GameHr_5fc1f0(__int64);
 __int64 GameHr_5fc450(__int64 result);
 __int64 GameHr_5fe310(__int64, _QWORD*, __int64);
 __int64 GameHr_5fe3b0(__int64);
-__int64 game_6063a0(__int64, __int64*, __int64, _QWORD*, __int64,
-                           __int64);
+__int64 game_6063a0(__int64, __int64*, __int64, _QWORD*, __int64, __int64);
 __int64 GameHr_6064a0(__int64);
 __int64 game_606510(__int64, __int64, unsigned __int8*);
 __int64 GameHr_606650(_QWORD, _QWORD);
@@ -131,13 +130,12 @@ __int64 BntxFile_Unknown2(__int64 result)
         v13 = 0;
         do {
           v14 = *(_QWORD*)(v3[5] + v13);
-          game_6063a0(*(_QWORD*)(v14 + 128), (__int64*)(v6 + 568),
-                             v14 + 16,
-                             *(_QWORD**)(*(_QWORD*)(v14 + 104) + 40LL),
-                             *(_QWORD*)(*(_QWORD*)(v14 + 104) + 48LL) -
-                                 *(_QWORD*)(*(_QWORD*)(v14 + 104) + 16LL) +
-                                 **(_QWORD**)(v14 + 112) - 16LL,
-                             *(unsigned int*)(v14 + 80));
+          game_6063a0(*(_QWORD*)(v14 + 128), (__int64*)(v6 + 568), v14 + 16,
+                      *(_QWORD**)(*(_QWORD*)(v14 + 104) + 40LL),
+                      *(_QWORD*)(*(_QWORD*)(v14 + 104) + 48LL) -
+                          *(_QWORD*)(*(_QWORD*)(v14 + 104) + 16LL) +
+                          **(_QWORD**)(v14 + 112) - 16LL,
+                      *(unsigned int*)(v14 + 80));
           v18_.v24 = 0;
           v18_.v25 = 0;
           v18_.v22 = 0;

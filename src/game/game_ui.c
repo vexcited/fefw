@@ -752,7 +752,7 @@ void GameUI_8b5650()
     v16[1] = 10;
     game_1366fa0(v0, (__int64)v16, (__int64)game_18c9a10_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "MenuItem",
-                        "Common_Equip_MenuItem_Info");
+                 "Common_Equip_MenuItem_Info");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
@@ -773,14 +773,13 @@ void GameUI_8b5650()
         v0, (__int64)v16,
         (__int64)game_gameui_control_MenuItemAnimal_CreateControl_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "MenuItem",
-                        "Common_DragonInfo");
+                 "Common_DragonInfo");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
         v0, (__int64)&v14_.v14,
         (__int64)game_gameui_control_MenuItemMorph_CreateControl_ptr[0]);
-    snprintf_plt((__int64)v16, 0x100u, "%s/%s", "MenuItem",
-                        "Common_MorphInfo");
+    snprintf_plt((__int64)v16, 0x100u, "%s/%s", "MenuItem", "Common_MorphInfo");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
@@ -798,14 +797,14 @@ void GameUI_8b5650()
     *(char**)v2 = GameData_1fa9738[0];
     *(_QWORD*)(v2 + 8) = v3;
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Common_IconSkill");
+                 "Common_IconSkill");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     v4 = game_gameui_control_18b4660_ptr[0];
     game_1366fa0(v0, (__int64)&v14_.v14,
                  (__int64)game_gameui_control_18b4660_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        *(const char**)(v2 + 8));
+                 *(const char**)(v2 + 8));
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14, (__int64)v4);
@@ -817,7 +816,7 @@ void GameUI_8b5650()
     }
     nn_mem_StandardAllocator_Free_alt2(*v1 + v5, v2);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Battle_IconGimmick");
+                 "Battle_IconGimmick");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14,
@@ -826,12 +825,12 @@ void GameUI_8b5650()
     v16[1] = 10;
     game_1366fa0(v0, (__int64)v16, (__int64)IconLegion_19abb70_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Common_SkillinfoItem");
+                 "Common_SkillinfoItem");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14, (__int64)ui_game_18b35a0_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpGroup",
-                        "Battle_BattleInfoSkillList");
+                 "Battle_BattleInfoSkillList");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14,
@@ -841,7 +840,7 @@ void GameUI_8b5650()
     *(char**)v6 = GameData_1fa9748[0];
     *(_QWORD*)(v6 + 8) = v7;
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Battle_BattleInfoEquip");
+                 "Battle_BattleInfoEquip");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     v8 = game_gameui_control_BattleInfoEquip_CreateControl_ptr[0];
@@ -849,7 +848,7 @@ void GameUI_8b5650()
         v0, (__int64)&v14_.v14,
         (__int64)game_gameui_control_BattleInfoEquip_CreateControl_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        *(const char**)(v6 + 8));
+                 *(const char**)(v6 + 8));
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14, (__int64)v8);
@@ -861,7 +860,7 @@ void GameUI_8b5650()
     }
     nn_mem_StandardAllocator_Free_alt2(*v1 + v9, v6);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Battle_BattleInfoReliance");
+                 "Battle_BattleInfoReliance");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
@@ -871,14 +870,14 @@ void GameUI_8b5650()
     v16[1] = 16;
     game_1366fa0(v0, (__int64)v16, (__int64)BattleInfoStatus_19ad260_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Common_UnitInfoClan");
+                 "Common_UnitInfoClan");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
         v0, (__int64)&v14_.v14,
         (__int64)game_gameui_control_UnitInfoClan_CreateControl_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "HelpableElement",
-                        "Common_MasteryInfoItem");
+                 "Common_MasteryInfoItem");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14,
@@ -891,7 +890,7 @@ void GameUI_8b5650()
     game_1366fa0(v0, (__int64)v16,
                  (__int64)game_gameui_control_InfoDetails_CreateControl_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoDetails",
-                        "Common_Help32x02InfoDetail");
+                 "Common_Help32x02InfoDetail");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
@@ -902,7 +901,7 @@ void GameUI_8b5650()
     *(char**)v10 = GameData_1fa9758[0];
     *(_QWORD*)(v10 + 8) = v11;
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoDetails",
-                        "Common_ItemInfoDetail");
+                 "Common_ItemInfoDetail");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     v12 = game_gameui_control_InfoDetailsItem_CreateControl_ptr[0];
@@ -910,7 +909,7 @@ void GameUI_8b5650()
         v0, (__int64)&v14_.v14,
         (__int64)game_gameui_control_InfoDetailsItem_CreateControl_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoDetails",
-                        *(const char**)(v10 + 8));
+                 *(const char**)(v10 + 8));
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14, (__int64)v12);
@@ -922,14 +921,14 @@ void GameUI_8b5650()
     }
     nn_mem_StandardAllocator_Free_alt2(*v1 + v13, v10);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoDetails",
-                        "Common_AnimalInfoDetail");
+                 "Common_AnimalInfoDetail");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
         v0, (__int64)&v14_.v14,
         (__int64)game_gameui_control_InfoDetailsAnimal_CreateControl_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoDetails",
-                        "Common_LegionInfoDetail");
+                 "Common_LegionInfoDetail");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(
@@ -941,14 +940,13 @@ void GameUI_8b5650()
     v16[0] = "HelpGroup";
     v16[1] = 9;
     game_1366fa0(v0, (__int64)v16, (__int64)HelpGroup_18b3f00_ptr[0]);
-    snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoItem",
-                        "Battle_HitInfo");
+    snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoItem", "Battle_HitInfo");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14,
                  (__int64)BattlePopupDamage_18bf160_ptr[0]);
     snprintf_plt((__int64)v16, 0x100u, "%s/%s", "InfoItem",
-                        "Battle_BlazeGaugeInfo");
+                 "Battle_BlazeGaugeInfo");
     v14_.v14 = v16;
     v14_.v15 = strlen_plt((const char*)v16);
     game_1366fa0(v0, (__int64)&v14_.v14,

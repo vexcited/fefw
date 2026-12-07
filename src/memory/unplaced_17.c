@@ -479,7 +479,7 @@ LABEL_119:
       LANES128(a1[1]).n128_u64[0], "N_Command", (v70 & 8) != 0);
   if ((v70 & 8) != 0) {
     game_unnamed_a07d60(&LANES128(a1[358]).n128_i8[8],
-                       (char*)&LANES128(a1[366]).n128_f64[1] + 4, v71);
+                        (char*)&LANES128(a1[366]).n128_f64[1] + 4, v71);
   }
   v72 = LANES128(a1[366]).n128_u32[0];
   v73 = ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0],

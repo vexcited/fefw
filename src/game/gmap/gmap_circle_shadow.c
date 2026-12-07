@@ -2,8 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* gfxa_1993840(__int64, __int64, __int64, __int64, __int64,
-                            __int64);
+_QWORD* gfxa_1993840(__int64, __int64, __int64, __int64, __int64, __int64);
 _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 _QWORD* PrimitiveDrawManager_1994180(_QWORD* result);
 extern __int128 GameData_1a82dd0;
@@ -71,8 +70,8 @@ _QWORD* GmapCircleShadow_Unknown4(__int64 a1, __int64 a2, __int64 a3,
   __int64 v60;
   __int64 v61;
 
-  gfxa_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives,
-                      a2, a3, a4, a5, a6);
+  gfxa_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives, a2, a3,
+               a4, a5, a6);
   v6 = **(__int64*****)game_map_MapColorPalette_g_texture_archives;
   *((_DWORD*)v6 + 4330) = 0;
   v7 = *v6;

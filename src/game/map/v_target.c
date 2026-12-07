@@ -556,7 +556,7 @@ LABEL_6:
           if (((v8 >> *(_DWORD*)(a1 + 28)) & 1) != 0) {
             *(_DWORD*)(a1 + 37080) |= v8;
             v9 = game_8450e0(a1 + 24744, (unsigned int)*(char*)(v7 + 1),
-                                    (unsigned int)*(char*)(v7 + 2));
+                             (unsigned int)*(char*)(v7 + 2));
             GameHr_844950(v9, v7);
           }
           --v6;
@@ -2893,9 +2893,9 @@ float game_map_VTarget_GetDataNextSelect_lambda0_Invoke(__int64 a1, int* a2)
   __int64 v2;
 
   v2 = *(_QWORD*)(a1 + 8) + 12LL * *a2;
-  return game_map_7c05a0(
-      *(_QWORD*)(a1 + 16), (unsigned int)*(char*)(v2 + 61),
-      (unsigned int)*(char*)(v2 + 62), *(unsigned __int8*)(a1 + 24));
+  return game_map_7c05a0(*(_QWORD*)(a1 + 16), (unsigned int)*(char*)(v2 + 61),
+                         (unsigned int)*(char*)(v2 + 62),
+                         *(unsigned __int8*)(a1 + 24));
 }
 
 float game_map_VTarget_GetSubDataNextSelect_lambda0_Invoke(__int64 a1, int* a2)
@@ -2917,7 +2917,7 @@ __int64 game_map_VTarget_EnumerateSubTarget_lambda0_Invoke_787a80(__int64 a1,
   v2 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(v2 + 24736) |= *(_DWORD*)(a2 + 8);
   v4 = game_8450e0(v2 + 12400, (unsigned int)*(char*)(a2 + 1),
-                          (unsigned int)*(char*)(a2 + 2));
+                   (unsigned int)*(char*)(a2 + 2));
   return GameHr_844950(v4, a2);
 }
 
@@ -2930,7 +2930,7 @@ __int64 game_map_VTarget_EnumerateSubTarget_lambda0_Invoke_787bd0(__int64 a1,
   v2 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(v2 + 24736) |= *(_DWORD*)(a2 + 8);
   v4 = game_8450e0(v2 + 12400, (unsigned int)*(char*)(a2 + 1),
-                          (unsigned int)*(char*)(a2 + 2));
+                   (unsigned int)*(char*)(a2 + 2));
   return GameHr_844950(v4, a2);
 }
 

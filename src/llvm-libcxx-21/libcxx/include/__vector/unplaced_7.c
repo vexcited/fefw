@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
@@ -347,7 +349,8 @@ unsigned __int64 llvm_libcxx_21_libcxx_include___vector_6f0e10(__int64 a1,
         }
         v17 = (const char*)&GameData_1af4f07;
       }
-      return _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v17, 8u);
+      return _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a1, v17, 8u);
     case 0x16:
       *(_BYTE*)a1 = 30;
       v18 = &GameData_1aafc90;

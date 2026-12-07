@@ -68,7 +68,8 @@ __n128 ProcObeliskResumeMenu_17276f0_alt2(
     __int64 a1, unsigned __int8 a2,
     char a3) __asm__("ProcObeliskResumeMenu_17276f0");
 __int64 game_159e7c0(_QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___vector_17265a0(_QWORD, _QWORD, long double);
+__int64 llvm_libcxx_21_libcxx_include___vector_17265a0(_QWORD, _QWORD,
+                                                       long double);
 __int64 ProcObeliskResumeMenu_1727070_alt1(_QWORD, long double) __asm__(
     "ProcObeliskResumeMenu_1727070");
 __int64 ProcObeliskResumeMenu_Unknown142(__int64 a1, int a2, char a3);
@@ -119,11 +120,10 @@ __attribute__((swiftcall)) void GameRoutine_1612a90(PSEUDO_X8, __int64,
                                                     __int64);
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_15744f0(__int64*, char, char);
-__int64
-GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameHr_158a7c0");
-__int64 GameRoutine_17265a0_alt1(__int64, int) __asm__("llvm_libcxx_21_libcxx_include___vector_17265a0");
-__int64 GameRoutine_1840e20_alt1(__int64,
-                                 __int64) __asm__("GameHr_1840e20");
+__int64 GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameHr_158a7c0");
+__int64 GameRoutine_17265a0_alt1(__int64, int) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_17265a0");
+__int64 GameRoutine_1840e20_alt1(__int64, __int64) __asm__("GameHr_1840e20");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64

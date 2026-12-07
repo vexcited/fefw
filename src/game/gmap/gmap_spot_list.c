@@ -160,8 +160,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 void GameHr_1679140(__int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_16824c0_alt1(__int64) __asm__("game_templates_16824c0");
 void GameRoutine_1683020_alt1(__int64*) __asm__("GameHr_1683020");
 void __attribute__((noreturn))
@@ -176,8 +175,7 @@ __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 memmove(__int64, __int64, unsigned __int64);
 bool game_gmap_GmapSpotList_SortAndFilter_lambda1_Invoke(__int64 a1, __int64 a2,
                                                          __int64 a3);
-__int64 GameRoutine_159dda0_alt1(__int64, char,
-                                 char) __asm__("GameHr_159dda0");
+__int64 GameRoutine_159dda0_alt1(__int64, char, char) __asm__("GameHr_159dda0");
 __int64 game_menu_BasicMenu_Unknown31_alt1(__int64*, unsigned int) __asm__(
     "game_menu_BasicMenu_Unknown31");
 void game_gameui_159b580(__int64, _BYTE*, __int64, _DWORD*);
@@ -193,7 +191,8 @@ extern __int64* GameData_212d670[3];
 extern __int64 GameData_212d690;
 void GameHr_1651c40(__int64, __int64);
 void game_156c910(__int64 result, const char*, int, ...);
-void GameRoutine_167fe20_alt1(__int64, __int64) __asm__("game_templates_167fe20");
+void GameRoutine_167fe20_alt1(__int64,
+                              __int64) __asm__("game_templates_167fe20");
 void GmapSpotInfoSetterForGmap_1657240(__int64*);
 void ui_1567760(const char*, unsigned int, char);
 void GmapSpotList_167c2c0(_QWORD* a1);
@@ -1340,7 +1339,7 @@ __int64 GmapSpotList_Unknown100(__int64 a1)
     return 1;
   }
   game_gmap_1317f10(*(_QWORD*)(*GameData_212d708 + 16),
-                      *(_QWORD*)(v3 + 88) + 32LL);
+                    *(_QWORD*)(v3 + 88) + 32LL);
   return 4;
 }
 

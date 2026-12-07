@@ -4,8 +4,7 @@
 
 __int64* GameRoutine_7fb7c0(__int64* result, __int64, __int64,
                             unsigned __int64);
-__int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8,
-                            char);
+__int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_67ed20(_QWORD*);
 __int64 UnitSkillList_84d980(__int64*, unsigned int*);

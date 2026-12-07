@@ -45,8 +45,8 @@ __int64 ProxySnd_Unknown70(__int64 a1, void (***a2)(_QWORD));
 __attribute__((swiftcall)) void snd_BGM_getFirstHandle(PSEUDO_X8, __int64);
 __int64 Archive_106500(__int64, const char*, unsigned __int8*);
 __int64 GameRoutine_118fd0(_QWORD);
-__attribute__((swiftcall)) void game_templates_18d7c60(PSEUDO_X8, __int64, __int64,
-                                                    unsigned __int64);
+__attribute__((swiftcall)) void
+game_templates_18d7c60(PSEUDO_X8, __int64, __int64, unsigned __int64);
 __int64 GameHr_190240(__int64);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -1486,7 +1486,7 @@ __int64 ProxySnd_a1f040()
   nn_os_InitializeMutex(&GameData_21fa828, 1, 0);
   GameData_21fa848 = 0;
   GameHr_2b0((__int64)GameRoutine_a1b7a0, (__int64)&GameData_21fa800,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_21fa878 = 0;
   GameData_21fa850 = (__int64)GameData_1fbda48;
   GameData_21fa858 = (__int64)GameData_1fbda78;
@@ -1499,7 +1499,7 @@ __int64 ProxySnd_a1f040()
   nn_os_InitializeMutex(&GameData_21fa878, 1, 0);
   GameData_21fa898 = 0;
   GameHr_2b0((__int64)GameRoutine_a1b880, (__int64)&GameData_21fa850,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_21fa8c8 = 0;
   GameData_21fa8a0 = (__int64)GameData_1fbdaa8;
   GameData_21fa8a8 = (__int64)GameData_1fbdad8;
@@ -1511,8 +1511,7 @@ __int64 ProxySnd_a1f040()
   GameData_21fa8c0 = 0;
   nn_os_InitializeMutex(&GameData_21fa8c8, 1, 0);
   GameData_21fa8e8 = 0;
-  result =
-      GameHr_2b0((__int64)GameRoutine_a1b960, (__int64)&GameData_21fa8a0,
+  result = GameHr_2b0((__int64)GameRoutine_a1b960, (__int64)&GameData_21fa8a0,
                       (__int64)&GameData_1f50948);
   GameData_21fa8f0 = 0;
   GameData_21fa8f8 = 0;

@@ -1929,9 +1929,8 @@ __int64 game_facility_142de10(__int64 a1, __int64 a2)
 
 __int64 game_facility_1461c14()
 {
-  return GameHr_2b0((__int64)GameRoutine_145c260,
-                         (__int64)&GameData_2246c98,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameRoutine_145c260, (__int64)&GameData_2246c98,
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 game_facility_14683e0(__int64 a1)

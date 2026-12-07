@@ -27,8 +27,7 @@ __int64 GameHr_d8b5b0();
 __int64 GameHr_d8b680();
 __int64 GameHr_d8b6c0();
 __int64 GameRoutine_d8b700();
-__attribute__((swiftcall)) void GameHr_d95720(PSEUDO_X8, __int64,
-                                                   long double);
+__attribute__((swiftcall)) void GameHr_d95720(PSEUDO_X8, __int64, long double);
 __int64 GameHr_efbda0(_QWORD*);
 __int64 GameHr_f71d40(__int64, __int64, __int64);
 __int64 GameHr_f72090(__int64, __int64);
@@ -135,8 +134,8 @@ void CharacterRotate_d519c0(int8x16_t*);
 void GameHr_cacc00(__int64);
 void GameHr_cdeee0(__int64, __int64);
 void GameHr_d7fde0(__int64*, __int64);
-void GameHr_6b7aa0(__int64, __int64*, __int64*, unsigned __int64,
-                        long double, long double, long double, long double);
+void GameHr_6b7aa0(__int64, __int64*, __int64*, unsigned __int64, long double,
+                   long double, long double, long double);
 void GameHr_d57390(__int64, __int64);
 void GameHr_d80140(unsigned __int64*, __int64);
 void GameHr_d98e20(__int64);
@@ -218,8 +217,7 @@ void game_hub_caeae0(__int64 a1, __int64* a2, int a3)
       v12 = v7;
       if (v11 != 0) {
         v31 = *(float32x4_t*)(*(_QWORD*)(*(_QWORD*)(a1 + 24) + 16LL) + 560LL);
-        GameHr_cae2c0((__int64)v32, (__int64*)(v11 + 120),
-                           *(long double*)&v31);
+        GameHr_cae2c0((__int64)v32, (__int64*)(v11 + 120), *(long double*)&v31);
         v32[37] = LANES128(v31).n128_f32[2];
         v13 = *(_QWORD*)(a1 + 24);
         *(_QWORD*)&v32[35] = LANES128(v31).n128_u64[0];
@@ -249,7 +247,7 @@ void game_hub_caeae0(__int64 a1, __int64* a2, int a3)
         v19 = *(_QWORD*)GameData_212dbb8[0];
         v20 = GameData_212ebb0[0];
         if ((GameHr_f72090(*GameData_212ebb0[0],
-                                *(_QWORD*)GameData_212dbb8[0] + 64LL) &
+                           *(_QWORD*)GameData_212dbb8[0] + 64LL) &
              1) != 0) {
           if (*(_BYTE*)(v11 + 80) == 1) {
             v22 = *(_QWORD*)(v11 + 72);
@@ -430,8 +428,8 @@ void game_hub_d5c4a0(__int64* a1, __int64* a2, __int64* a3, long double a4,
         *a2 = v11;
       LABEL_31:
         GameHr_6b7aa0((__int64)(a2 + 3), (__int64*)a3[3], (__int64*)a3[4],
-                           0xAAAAAAAAAAAAAAABLL * ((a3[4] - a3[3]) >> 3), a4,
-                           a5, a6, a7);
+                      0xAAAAAAAAAAAAAAABLL * ((a3[4] - a3[3]) >> 3), a4, a5, a6,
+                      a7);
         return;
       }
       v25 = a2;

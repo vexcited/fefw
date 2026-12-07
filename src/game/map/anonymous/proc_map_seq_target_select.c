@@ -664,7 +664,8 @@ __int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2)
     else {
       v14 = *v3 + 12LL * (unsigned int)v12 + 68;
     }
-    game_map_anonymous_78f220(a1, v14, *(_QWORD*)(a1 + 23000), *(_QWORD*)(a1 + 23008));
+    game_map_anonymous_78f220(a1, v14, *(_QWORD*)(a1 + 23000),
+                              *(_QWORD*)(a1 + 23008));
     v15 = GameData_21d3f58;
     *(_QWORD*)(GameData_21d3f58 + 176) = v11;
     *(_QWORD*)(v15 + 184) = v13;

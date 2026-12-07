@@ -714,7 +714,7 @@ __int64 game_gmap_anonymous_CorpsPoolMenu_OnInit_closure_Invoke(__int64 result,
   }
   if (v3 != 0) {
     return Manager_136a920(ui_Manager_instance_ + 1264, *a2, 0, 7,
-                               "IconPageTab_GmapHub");
+                           "IconPageTab_GmapHub");
   }
   return result;
 }
@@ -909,14 +909,14 @@ __int64 CorpsPoolMenu_1730c70(_QWORD* a1, __int64 a2, unsigned int* a3)
     v11 = (*(__int64 (**)(unsigned int*))(*(_QWORD*)a3 + 560LL))(a3);
     if (v11 != 0) {
       v12 = v11;
+      GameHr_19ef790(&v15_.v15, *(unsigned __int8*)(v11 + 498) ^ 0x7FFFFFFFLL,
+                     32);
       GameHr_19ef790(&v15_.v15,
-                          *(unsigned __int8*)(v11 + 498) ^ 0x7FFFFFFFLL, 32);
-      GameHr_19ef790(
-          &v15_.v15, (unsigned int)*(__int16*)(v12 + 492) ^ 0x7FFFFFFFLL, 32);
+                     (unsigned int)*(__int16*)(v12 + 492) ^ 0x7FFFFFFFLL, 32);
       GameHr_19ef790(&v15_.v15,
-                          *(unsigned __int16*)(*(_QWORD*)(v12 + 392) + 16LL) |
-                              0x80000000LL,
-                          32);
+                     *(unsigned __int16*)(*(_QWORD*)(v12 + 392) + 16LL) |
+                         0x80000000LL,
+                     32);
     }
   }
   result = GameHr_19ef790(&v15_.v15, a3[28] ^ 0x80000000LL, 32);

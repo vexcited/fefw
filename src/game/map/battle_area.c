@@ -1072,7 +1072,7 @@ LABEL_102:
       __cxa_guard_acquire_alt1((__int64)&GameData_21fde98) != 0) {
     Registration_a5aca0_alt1((__int64)&GameData_21fdd90);
     GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release_alt1((__int64)&GameData_21fde98);
   }
   v69 = *(unsigned __int8*)(*GameData_212ce98[0] + 29);
@@ -1676,7 +1676,7 @@ LABEL_238:
         }
         if (*(unsigned __int8*)(v258 + v259 + 64) != 255 &&
             (unsigned int)GameHr_747df0(v258, v256, v179,
-                                             *(_BYTE*)(v258 + 5)) != 255) {
+                                        *(_BYTE*)(v258 + 5)) != 255) {
           if (v181 < v254) {
             *(_BYTE*)v181 = v256;
             *(_BYTE*)(v181 + 1) = v179;
@@ -2025,7 +2025,7 @@ LABEL_406:
         __cxa_guard_acquire_alt1((__int64)&GameData_21fde98) != 0) {
       Registration_a5aca0_alt1((__int64)&GameData_21fdd90);
       GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release_alt1((__int64)&GameData_21fde98);
     }
     v273 = *(_DWORD*)(v9 + 36);

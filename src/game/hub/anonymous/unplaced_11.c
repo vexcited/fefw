@@ -12,10 +12,9 @@ __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_143d720(unsigned int*, __int16*);
 __int64 GameHr_143e1c0(unsigned int*);
-__int64 GameHr_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
-                            char, __int64, char, char, char);
-__int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8,
-                            char);
+__int64 GameHr_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char, char,
+                       __int64, char, char, char);
+__int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_96de20(__int64);
 __int64 GameHr_975940(__int64);
@@ -686,8 +685,7 @@ void game_hub_anonymous_169b9e0(__int64 a1, __int64* a2)
     else {
       v62 = (__int16*)game_gmap_GmapClock_kDefaultTime_ptr;
     }
-    v63 =
-        GameHr_143d720((unsigned int*)(*(_QWORD*)(a1 + 112) + 32LL), v62);
+    v63 = GameHr_143d720((unsigned int*)(*(_QWORD*)(a1 + 112) + 32LL), v62);
     if ((v47 & 1) != 0) {
       v64 = v30;
       v65 = v63;
@@ -862,8 +860,7 @@ LABEL_65:
   v117 = (__int64*)GameData_225e7a8;
   if ((__int64*)(GameData_225e7a8 + 728) != &f_.v129) {
     GameHr_18f3d00((__int64*)(GameData_225e7a8 + 728), f_.v129, f_.v130,
-                        0xCCCCCCCCCCCCCCCDLL *
-                            ((__int64)(f_.v130 - f_.v129) >> 4));
+                   0xCCCCCCCCCCCCCCCDLL * ((__int64)(f_.v130 - f_.v129) >> 4));
   }
   ProcFastTravelMenu_18f4120(v117 + 94, 0, 0, 0);
   ProcFastTravelMenu_18f4120(v117 + 24, v117[94], v117[95],
@@ -1047,7 +1044,7 @@ void game_hub_anonymous_169d700(_QWORD* a1, __int64* a2)
     f_.v76 = GameData_204e798;
     f_.v77 = (char*)&f_.v75;
     GameHr_1586d80((__int64)a2, (_DWORD*)v10, (_DWORD*)(v10 + 16),
-                        (__int64)&f_.v76, 1, 0, 0, v9, 0, 0, 0);
+                   (__int64)&f_.v76, 1, 0, 0, v9, 0, 0, 0);
     if (f_.v80 == (__int64*)&f_.v76) {
       v11 = 32;
     }
@@ -1097,8 +1094,7 @@ void game_hub_anonymous_169d700(_QWORD* a1, __int64* a2)
         f_.v79 = 0xFFFF0006FFFF0005LL;
         f_.v93 = 8;
         f_.v80 = (__int64*)0xFFFF0008FFFF0007LL;
-        v48 = task_a4dbe0(v47, "MID_FastTravelMenu_ScoutCondition", 0,
-                                 &f_.v76);
+        v48 = task_a4dbe0(v47, "MID_FastTravelMenu_ScoutCondition", 0, &f_.v76);
         if (v48 != nullptr) {
           v49 = (__int64)v48;
           v50 = ui_LayoutAccessor_FindTextBox(a2, (__int64)"L_Info/T_Title");

@@ -5,7 +5,8 @@
 __int64 GameHr_143f2e0(_QWORD);
 __int64 game_menu_16ed000(_QWORD*);
 __int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
-__int64 game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(_QWORD, _QWORD);
+__int64 game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(_QWORD,
+                                                                       _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1aa0a21;
 extern __int64 (*GameData_1faf778[])();
@@ -88,7 +89,8 @@ __int64 DiningMenuItem_Unknown55(__int64 a1)
     goto LABEL_18;
   }
   v15 = v5;
-  v11 = game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(v13_.v13, &v15);
+  v11 = game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(v13_.v13,
+                                                                       &v15);
   v2 = v13_.v14;
   if (v13_.v14 == v13_.v13) {
     v10 = 32;

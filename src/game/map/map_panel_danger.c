@@ -88,9 +88,8 @@ __attribute__((swiftcall)) void
 GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
                                  __int64*) __asm__("GameHr_64dfe0");
-__int64*
-GameRoutine_f155c0_alt2(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameHr_f155c0");
+__int64* GameRoutine_f155c0_alt2(__int64* result, char*, char*,
+                                 unsigned __int64) __asm__("GameHr_f155c0");
 __int64 GameHr_fcabb0(long double, __int64, __int64, int, char, char, __int64,
                       __int64);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,

@@ -28,8 +28,7 @@ __int64 TextTagProcessor_Unknown4_alt1(
 __int64 nn_util_PickOutCharacterFromUtf8String(_QWORD, _QWORD);
 __int64 TextTagProcessor_561320(__int64 a1, _BYTE* a2, __int64 a3);
 _QWORD* TextTagProcessor_1909b00(_QWORD* result, __int64, _DWORD**, __int64);
-__int64 GameRoutine_561000_alt1(__int64, int,
-                                float*) __asm__("GameHr_561000");
+__int64 GameRoutine_561000_alt1(__int64, int, float*) __asm__("GameHr_561000");
 __int64 GameRoutine_561100_alt1(__int64, float*, float*,
                                 int) __asm__("GameHr_561100");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

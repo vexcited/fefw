@@ -4,9 +4,10 @@
 
 _QWORD* GameHr_604020(_QWORD* result);
 _QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
@@ -140,7 +141,7 @@ void gfxa_TaskDeferredLit_Impl_Impl(__int64 a1, __int64 a2)
   }
   v4 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 8, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v39_.v39);
+              (__int64)v39_.v39);
   *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v4 + 552), a1 + 8);
   if (v35_.v38 == &v35_.v35) {
     v5 = 4;
@@ -233,8 +234,7 @@ LABEL_15:
   LABEL_23:
     GameHr_ad5000(*v3, (__int64)"co_discard_chara_mask", 0x15u, i & 1);
     GameHr_ad5000(*v3, (__int64)"co_shadow_cascade", 0x11u, (i & 2) != 0);
-    GameHr_ad5000(*v3, (__int64)"co_use_shadow_cascade_fade", 0x1Au,
-                       i > 3);
+    GameHr_ad5000(*v3, (__int64)"co_use_shadow_cascade_fade", 0x1Au, i > 3);
     GameHr_ad5000(*v3, (__int64)"co_localshadow_poisson", 0x16u, 0);
     v9 = *v3;
     v3 += 6;
@@ -274,10 +274,8 @@ LABEL_15:
       }
     }
     GameHr_ad5000(*v14, (__int64)"co_discard_chara_mask", 0x15u, v15 & 1);
-    GameHr_ad5000(*v14, (__int64)"co_shadow_cascade", 0x11u,
-                       (v15 & 2) != 0);
-    GameHr_ad5000(*v14, (__int64)"co_use_shadow_cascade_fade", 0x1Au,
-                       v15 > 3);
+    GameHr_ad5000(*v14, (__int64)"co_shadow_cascade", 0x11u, (v15 & 2) != 0);
+    GameHr_ad5000(*v14, (__int64)"co_use_shadow_cascade_fade", 0x1Au, v15 > 3);
     GameHr_ad5000(*v14, (__int64)"co_localshadow_poisson", 0x16u, 1);
     v16 = *v14;
     v14 += 6;
@@ -321,10 +319,8 @@ LABEL_15:
       }
     }
     GameHr_ad5000(*v21, (__int64)"co_discard_chara_mask", 0x15u, v22 & 1);
-    GameHr_ad5000(*v21, (__int64)"co_shadow_cascade", 0x11u,
-                       (v22 & 2) != 0);
-    GameHr_ad5000(*v21, (__int64)"co_use_shadow_cascade_fade", 0x1Au,
-                       v22 > 3);
+    GameHr_ad5000(*v21, (__int64)"co_shadow_cascade", 0x11u, (v22 & 2) != 0);
+    GameHr_ad5000(*v21, (__int64)"co_use_shadow_cascade_fade", 0x1Au, v22 > 3);
     GameHr_ad5000(*v21, (__int64)"co_localshadow_poisson", 0x16u, 2);
     v23 = *v21;
     v21 += 6;
@@ -361,9 +357,10 @@ LABEL_15:
                      *(_QWORD*)(*(_QWORD*)(*(_QWORD*)a1 + 552LL) + 16LL), 128);
   DecalObject_a91100((__int64*)(a1 + 872), *(_QWORD*)(*(_QWORD*)a1 + 312LL),
                      *(_QWORD*)(*(_QWORD*)(*(_QWORD*)a1 + 552LL) + 16LL), 208);
-  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v35_.v35), *(_QWORD**)(*v32 + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Cmn_Default_BC", 0xEu, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v35_.v35), *(_QWORD**)(*v32 + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"Cmn_Default_BC", 0xEu, 0);
   v33 = v35_.v36;
   *(_QWORD*)(a1 + 776) = v35_.v35;
   v34 = v35_.v37;
@@ -700,8 +697,8 @@ __int64 TaskDeferredLit_b57f50(unsigned int* a1, _QWORD* a2, __int64 a3)
       }
       else {
         v58 = v31;
-        *(long double*)&v59 = scene_652ba0(&v131, 0x1.0000000000000p+0,
-                                                 0x1.0000000000000p+0);
+        *(long double*)&v59 =
+            scene_652ba0(&v131, 0x1.0000000000000p+0, 0x1.0000000000000p+0);
         v54 = *(float32x4_t**)(a3 + 96);
         v57 = v59;
         v31 = v58;
@@ -756,8 +753,7 @@ __int64 TaskDeferredLit_b57f50(unsigned int* a1, _QWORD* a2, __int64 a3)
       else {
         v70 = v31;
         v130 = v57;
-        v60 = scene_652ba0(&v131, 0x1.0000000000000p+0,
-                                 0x1.0000000000000p+0);
+        v60 = scene_652ba0(&v131, 0x1.0000000000000p+0, 0x1.0000000000000p+0);
         v57 = v130;
         v54 = *(float32x4_t**)(a3 + 96);
         v31 = v70;

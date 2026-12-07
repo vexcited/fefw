@@ -104,7 +104,7 @@ LABEL_7:
                    v27, 0, 65537, 0, 0.0f, 1.0f);
     snd_Fade_Destroy_Fade(v27);
     GameHr_15deb50(*(unsigned __int8*)(*(_QWORD*)(a1 + 96) + 376LL),
-                        *(_QWORD*)(*(_QWORD*)(a1 + 96) + 360LL), a1 + 108);
+                   *(_QWORD*)(*(_QWORD*)(a1 + 96) + 360LL), a1 + 108);
     goto LABEL_16;
   }
   if (v1 == nullptr ||

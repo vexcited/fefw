@@ -17,8 +17,7 @@ __int64 eft_5e0240(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 120) = *(_QWORD*)(a2 + 40);
   *(_DWORD*)(a1 + 116) = *(unsigned __int16*)(a2 + 90);
   *(_WORD*)(a1 + 96) &= ~1u;
-  result =
-      GameHr_5dfff0(a1, *(_DWORD*)(a2 + 80), (*(_WORD*)(a2 + 4) & 4) != 0);
+  result = GameHr_5dfff0(a1, *(_DWORD*)(a2 + 80), (*(_WORD*)(a2 + 4) & 4) != 0);
   *(_WORD*)(a1 + 100) = *(_WORD*)(a2 + 88);
   v5 = *(unsigned __int16*)(a2 + 90);
   *(_DWORD*)(a1 + 60) = v5;

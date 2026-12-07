@@ -16,8 +16,10 @@ extern __int64* game_g_empty_item_ptr;
 __int64 game_facility_ItemShopMenuItem_CreateDialog_lambda0_Invoke_alt1(
     __int64 a1, __int64 a2, int* a3) __asm__("game_facility_ItemShopMenuItem_"
                                              "CreateDialog_lambda0_Invoke");
-__int64 game_menu_ExchangeNumDialog_CreateBindExchange(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_ExchangeNumDialog_CreateBindExchange(_QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD,
+                                                       _QWORD);
 __int64 GameHr_8a1dc0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_TransporterConst_List_Impl_EachData(_QWORD, _QWORD, _QWORD);
@@ -426,8 +428,8 @@ LABEL_88:
   v86_.v86[0] = v30;
   v86_.v86[1] = a1;
   v86_.v87 = v86_.v86;
-  result =
-      game_menu_ExchangeNumDialog_CreateBindExchange(v32, 1, 1, v33, v34, v31, v86_.v86, v35, v82, v83);
+  result = game_menu_ExchangeNumDialog_CreateBindExchange(
+      v32, 1, 1, v33, v34, v31, v86_.v86, v35, v82, v83);
   if (v86_.v87 == v86_.v86) {
     v81 = result;
     v80 = 32;

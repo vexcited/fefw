@@ -507,9 +507,8 @@ __int64 game_facility_1410d30()
   GameData_2242748 = 0xB8B8E59A80E90CLL;
   GameData_2242768 = GameData_2242104;
   GameData_2242774 = WORD2(GameData_224210c);
-  return GameHr_2b0((__int64)GameHr_1410770,
-                         (__int64)&GameData_2242748,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_1410770, (__int64)&GameData_2242748,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

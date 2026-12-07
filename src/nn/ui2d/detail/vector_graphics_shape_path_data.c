@@ -305,8 +305,7 @@ void VectorGraphicsShapePathData_Unknown5(__int64 a1, float a2)
       *(float*)(*(_QWORD*)(a1 + 40) + v6) = nn_ui2d_5a3700(v8 - 40, a2);
       *(float*)(*(_QWORD*)(a1 + 40) + v6 + 4) = nn_ui2d_5a3700(v8 - 32, a2);
       *(float*)(*(_QWORD*)(a1 + 40) + v6 + 8) = nn_ui2d_5a3700(v8 - 24, a2);
-      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 12) =
-          nn_ui2d_5a3700(v8 - 16, a2);
+      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 12) = nn_ui2d_5a3700(v8 - 16, a2);
       *(float*)(*(_QWORD*)(a1 + 40) + v6 + 16) = nn_ui2d_5a3700(v8 - 8, a2);
       v9 = nn_ui2d_5a3700(v8, a2);
       ++v7;

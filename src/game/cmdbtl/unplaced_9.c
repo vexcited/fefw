@@ -11,9 +11,12 @@ __int64* game_8224a0(unsigned __int8);
 __int64 BattleInfo_797e40(__int64, unsigned __int8*);
 __int64 BattleScenes_7a7a20(__int64, unsigned __int8*, __int64);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(__int64, unsigned __int64, unsigned __int64,
-                            const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+    __int64, unsigned __int64, unsigned __int64, const char*, unsigned __int64);
 __int64 GameHr_9db9e0(unsigned int, unsigned int);
 __int64 JobFile_6763c0(__int64, unsigned __int8*, __int64);
 __int64 MapBattleHUD_18c53e0(__int64 result, char);
@@ -194,8 +197,8 @@ void game_cmdbtl_f33800(__int64 a1)
       }
       if (*(_DWORD*)v27 == 1885433154 && *(_BYTE*)(v27 + 4) == 95) {
         if ((_BYTE*)v27 != v23 && v27 - (_QWORD)v24 != -1) {
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)v64, v27 - (_QWORD)v24, 5u,
-                              &GameData_1a9f09e, 0),
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+              (__int64)v64, v27 - (_QWORD)v24, 5u, &GameData_1a9f09e, 0),
               v42 = COERCE_AS(__typeof__(v42),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v25 = (unsigned __int64)v64[0] >> 1;
@@ -266,8 +269,8 @@ void game_cmdbtl_f33800(__int64 a1)
       }
       if (*(_DWORD*)v18 == 1885433154 && *(_BYTE*)(v18 + 4) == 95) {
         if ((_BYTE*)v18 != v13 && v18 - (_QWORD)v14 != -1) {
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)v64, v18 - (_QWORD)v14, 5u,
-                              &GameData_1a9f09e, 0),
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+              (__int64)v64, v18 - (_QWORD)v14, 5u, &GameData_1a9f09e, 0),
               v42 = COERCE_AS(__typeof__(v42),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v12 = (unsigned __int64)v64[0] >> 1;
@@ -291,7 +294,8 @@ void game_cmdbtl_f33800(__int64 a1)
       v12 = (signed __int64)&v13[-v17];
     } while ((__int64)&v13[-v17] >= 5);
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v64, "_CommandBattle", 0xEu),
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)v64, "_CommandBattle", 0xEu),
       v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s0", "=w"));
 LABEL_56:
   v29 = v64[0] & 1;
@@ -641,8 +645,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                 if ((BattleInfo_797e40(v13, (unsigned __int8*)&v72) & 1) != 0 &&
                     v12[51] == 0) {
                   v32 = *(_QWORD*)(*(_QWORD*)(v12[50] + 24LL) + 1104LL);
-                  if (v32 != 0 &&
-                      !GameHr_7fcd20((__int64)(v12 + 64), v32)) {
+                  if (v32 != 0 && !GameHr_7fcd20((__int64)(v12 + 64), v32)) {
                     v33 = GameHr_9db9e0(2u, 1u);
                     *(_DWORD*)(v9 + 36) = v33 & ~(v33 >> 31);
                   }

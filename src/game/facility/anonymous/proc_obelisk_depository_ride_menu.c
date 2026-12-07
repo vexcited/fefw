@@ -66,8 +66,7 @@ game_facility_anonymous_ProcObeliskDepositoryRideMenu_OnAddItemList_closure_Invo
     __int64 a1, int* a2);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 AnimalPoolMenu_1862830(__int64);
-__int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("ui_1567590");
+__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
 __int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
 __int64 GameRoutine_930b90(__int64, __int64);
 __int64 GameHr_930ee0(_QWORD*, _QWORD*);
@@ -80,14 +79,12 @@ extern __int64* GameData_212cd68[26];
 bool ProcObeliskDepositoryRideMenu_Unknown150(__int64 a1, _DWORD* a2,
                                               _DWORD* a3);
 __int64 ProcObeliskDepositoryRideMenu_Unknown152(__int64 a1);
-__int64 GameRoutine_1862240_alt1(__int64,
-                                 __int64) __asm__("game_menu_1862240");
+__int64 GameRoutine_1862240_alt1(__int64, __int64) __asm__("game_menu_1862240");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void LayoutAccessor_1562060(__int64*, __int64, _BYTE*);
 void ProcObeliskDepositoryRideMenu_Unknown85(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -712,9 +709,8 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown152(__int64 a1)
            *((_DWORD*)v3 + 2) ==
                *(_DWORD*)((char*)GameData_212c8b0[0] +
                           (unsigned __int64)((_UNKNOWN**)0x8LL)) &&
-           (v5 = v3,
-            (GameHr_930ee0((_QWORD*)v3 + 2, GameData_212c8b0[0] + 2) &
-             1) != 0) &&
+           (v5 = v3, (GameHr_930ee0((_QWORD*)v3 + 2, GameData_212c8b0[0] + 2) &
+                      1) != 0) &&
            GameHr_930fd0(v5 + 40, (unsigned __int8*)v4 + 40);
       return GameRoutine_1567590_alt1((__int64)"Release", v6);
     }

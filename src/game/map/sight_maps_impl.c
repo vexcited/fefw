@@ -693,7 +693,7 @@ __int64 SightMapsImpl_Unknown5(__int64 result)
       }
       v25 = v22;
       result = GameHr_6c7cb0(result, (unsigned int)*(char*)(result + 584),
-                                  (unsigned int)*(char*)(result + 585));
+                             (unsigned int)*(char*)(result + 585));
       if (v25 != 0) {
         result = v25;
         do {
@@ -722,7 +722,7 @@ __int64 SightMapsImpl_Unknown5(__int64 result)
             }
           }
           GameHr_6c7cb0(result, (unsigned int)*(char*)(result + 584),
-                             (unsigned int)*(char*)(result + 585));
+                        (unsigned int)*(char*)(result + 585));
           result = v26;
         } while (v26 != 0);
       }

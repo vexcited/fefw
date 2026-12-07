@@ -547,7 +547,7 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
     }
     v53 = game_g_frame_clock_ptr[0];
     game_604060(v36 + 264, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                       (__int64)&v109_.v109),
+                (__int64)&v109_.v109),
         v44 = COERCE_AS(__typeof__(v44),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     *(_QWORD*)(v36 +
@@ -717,8 +717,8 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
   LABEL_68:
-    v81 = GameHr_ad5000(*(_QWORD**)(v76 + 56),
-                             (__int64)"use_texture_array", 0x11u, 0),
+    v81 = GameHr_ad5000(*(_QWORD**)(v76 + 56), (__int64)"use_texture_array",
+                        0x11u, 0),
     v44 = COERCE_AS(__typeof__(v44),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     GameHr_ad5280(v81),
@@ -753,7 +753,7 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
     }
     v82 = game_g_frame_clock_ptr[0];
     game_604060(v76 + 72, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                       (__int64)&v109_.v109),
+                (__int64)&v109_.v109),
         v44 = COERCE_AS(__typeof__(v44),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     *(_QWORD*)(v76 +
@@ -856,9 +856,8 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
   v99 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 36),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)&v109_.v109),
+  game_604060((__int64)(a1 + 36), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)&v109_.v109),
       v44 = COERCE_AS(__typeof__(v44),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   a1[51] = game_615760(*(_QWORD*)(*v99 + 552), (__int64)(a1 + 36)),
@@ -890,8 +889,7 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
         v44 = COERCE_AS(__typeof__(v44),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  game_604060((__int64)(a1 + 52), (__int64*)(*v99 + 568),
-                     (__int64)&v109_.v109),
+  game_604060((__int64)(a1 + 52), (__int64*)(*v99 + 568), (__int64)&v109_.v109),
       v44 = COERCE_AS(__typeof__(v44),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   a1[67] = game_615760(*(_QWORD*)(*v99 + 552), (__int64)(a1 + 52)),

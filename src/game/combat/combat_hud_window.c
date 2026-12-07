@@ -11,8 +11,8 @@ __int64 GameRoutine_15636c0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_1832b70(__int64, unsigned int, char);
-__int64 BattleInfoWindow_18334c0(__int64 result, char, unsigned __int8, int, int,
-                            int);
+__int64 BattleInfoWindow_18334c0(__int64 result, char, unsigned __int8, int,
+                                 int, int);
 __int64 BattleInfoWindow_18337f0(__int64, char, int, int, char);
 __int64 ui_1837780(_QWORD, _QWORD);
 __int64 GameHr_79d030(_QWORD);

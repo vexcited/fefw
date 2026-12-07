@@ -5,9 +5,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_c56f20(__int64*, _QWORD*);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, __int64, __int64,
-                                                   unsigned __int64, __int64,
-                                                   __int64, __int64);
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(
+    PSEUDO_X8, __int64, __int64, unsigned __int64, __int64, __int64, __int64);
 __attribute__((swiftcall)) void wld_c52150(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void wld_c525f0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void wld_c52ad0(PSEUDO_X8, __int64);
@@ -23,14 +22,15 @@ __int64* GameRoutine_c3b000(__int64* result, __int64, __int64,
 __int64 ElfFile_631220(__int64*, const char*);
 __int64 GameHr_bd3bc0(__int64, __int64*);
 __int64 GameHr_bfebc0(__int64, _QWORD*, int, int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(__int64, unsigned __int64, const char*,
-                            unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+    __int64, unsigned __int64, const char*, unsigned __int64);
 __int64 GameHr_1fa0(__int64, int);
 __int64 GameHr_1fd0(__int64, __int64);
 __int64 GameHr_634d80(__int64, __int64);
 __int64 GameHr_b87160(__int64 result, char, unsigned int);
 __int64 GameHr_c131a0(__int64, __int64, __int64, __int64, __int64, __int64,
-                           __int64);
+                      __int64);
 __int64 GameHr_c51cf0(__int64 result, _BYTE*);
 __int64 InstanceObject_bffc20(__int64*, __int64);
 __int64 Layout_c1b8c0(_QWORD*);
@@ -3725,14 +3725,16 @@ LABEL_9:
   else {
     v31 = *(_QWORD*)(*game_g_frame_clock_ptr[0] + 13424);
     v32 = strlen(v26);
-    llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v189_.v189), v31,
-                       (__int64)"Graphics/Textures/common_default", 0x20u,
-                       (__int64)v26, v32, 0);
+    llvm_libcxx_21_libcxx_include___vector_b34420(
+        (void*)((__int64)&v189_.v189), v31,
+        (__int64)"Graphics/Textures/common_default", 0x20u, (__int64)v26, v32,
+        0);
     v30 = v189_.v189;
     if (v189_.v189 == 0 || (_DWORD)v189_.v190 == -1) {
-      llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v186_.v186), v31,
-                         (__int64)"Graphics/Textures/common_default", 0x20u,
-                         (__int64)"Cmn_Default_BC", 14, 0);
+      llvm_libcxx_21_libcxx_include___vector_b34420(
+          (void*)((__int64)&v186_.v186), v31,
+          (__int64)"Graphics/Textures/common_default", 0x20u,
+          (__int64)"Cmn_Default_BC", 14, 0);
       v30 = v186_.v186;
       v189_.v189 = v186_.v186;
       v189_.v190 = (_QWORD*)v186_.v187;
@@ -3750,14 +3752,16 @@ LABEL_9:
   else {
     v38 = *(_QWORD*)(*game_g_frame_clock_ptr[0] + 13424);
     v39 = strlen(v33);
-    llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v189_.v189), v38,
-                       (__int64)"Graphics/Textures/common_default", 0x20u,
-                       (__int64)v33, v39, 0);
+    llvm_libcxx_21_libcxx_include___vector_b34420(
+        (void*)((__int64)&v189_.v189), v38,
+        (__int64)"Graphics/Textures/common_default", 0x20u, (__int64)v33, v39,
+        0);
     v37 = v189_.v189;
     if (v189_.v189 == 0 || (_DWORD)v189_.v190 == -1) {
-      llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v186_.v186), v38,
-                         (__int64)"Graphics/Textures/common_default", 0x20u,
-                         (__int64)"Cmn_Default_BC", 14, 0);
+      llvm_libcxx_21_libcxx_include___vector_b34420(
+          (void*)((__int64)&v186_.v186), v38,
+          (__int64)"Graphics/Textures/common_default", 0x20u,
+          (__int64)"Cmn_Default_BC", 14, 0);
       v37 = v186_.v186;
       v189_.v189 = v186_.v186;
       v189_.v190 = (_QWORD*)v186_.v187;
@@ -4707,8 +4711,8 @@ void wld_c11000(__int64 a1)
           if (v4 != nullptr) {
             while (1) {
               v10 = v4[6];
-              if (v10 != 0 && (*(_BYTE*)(v10 + 165) != 1 ||
-                               !GameHr_ad7390((_QWORD*)v10))) {
+              if (v10 != 0 &&
+                  (*(_BYTE*)(v10 + 165) != 1 || !GameHr_ad7390((_QWORD*)v10))) {
                 break;
               }
               v4 = (_QWORD*)*v4;
@@ -6265,15 +6269,15 @@ void wld_c11000(__int64 a1)
       if (v93 == 1) {
         for (m = *(_QWORD**)(a1 + 472); m != nullptr; m = (_QWORD*)*m) {
           v121 = m[6];
-          if (v121 != 0 && (*(_BYTE*)(v121 + 165) != 1 ||
-                            !GameHr_ad7390((_QWORD*)v121))) {
+          if (v121 != 0 &&
+              (*(_BYTE*)(v121 + 165) != 1 || !GameHr_ad7390((_QWORD*)v121))) {
             return;
           }
         }
         for (n = *(_QWORD**)(a1 + 392); n != nullptr; n = (_QWORD*)*n) {
           v122 = n[6];
-          if (v122 != 0 && (*(_BYTE*)(v122 + 165) != 1 ||
-                            !GameHr_ad7390((_QWORD*)v122))) {
+          if (v122 != 0 &&
+              (*(_BYTE*)(v122 + 165) != 1 || !GameHr_ad7390((_QWORD*)v122))) {
             return;
           }
         }
@@ -6919,7 +6923,9 @@ void wld_c37860(__int64 a1, __int64 a2, unsigned __int64 a3, __int64 a4,
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
     v20[a10] = 0;
-    v24 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)&v82_.v82, 0, "MapLight_", 9u),
+    v24 = (_QWORD*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+            (__int64)&v82_.v82, 0, "MapLight_", 9u),
     v17 = COERCE_AS(__typeof__(v17),
                     PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
     v26 = v24[1];
@@ -7792,8 +7798,9 @@ __int64 wld_c38f00(__int64 result)
     while (1) {
       v284[0] = 0;
       std___1_to_string_1a0ab70((void*)(v281_.v281), v35 - 1);
-      v37 = (unsigned __int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v281_.v281, 0,
-                                                   "LightType", 9u);
+      v37 = (unsigned __int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+              (__int64)v281_.v281, 0, "LightType", 9u);
       v38 = *v37;
       v39 = v37[1];
       v40 = v37[2];
@@ -7809,8 +7816,9 @@ __int64 wld_c38f00(__int64 result)
             *(_QWORD*)fw_memory_g_heap_manager_ptr + v41, v281_.v281[2]);
       }
       std___1_to_string_1a0ab70((void*)(v281_.v281), v35 - 1);
-      v42 = (unsigned __int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v281_.v281, 0,
-                                                   "Light", 5u);
+      v42 = (unsigned __int64*)
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+              (__int64)v281_.v281, 0, "Light", 5u);
       v43 = *v42;
       v44 = v42[1];
       v1 = v42[2];

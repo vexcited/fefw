@@ -8,7 +8,8 @@ __attribute__((swiftcall)) void CharacterModel_d1a2a0(PSEUDO_X8, _QWORD* result,
                                                       int);
 __attribute__((swiftcall)) void
 CharacterSound_1095750(PSEUDO_X8, __int64, const char*, __int64, float);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___memory_d2be90(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___memory_d2be90(PSEUDO_X8, int, __int64);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __attribute__((swiftcall)) void game_108d920(PSEUDO_X8, _QWORD*, __int64,
@@ -18,7 +19,8 @@ __attribute__((swiftcall)) void game_zview_d95c70(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_zview_d95da0(PSEUDO_X8, _QWORD, _QWORD,
                                                   _QWORD);
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
-__int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(__int64, __int64, __int64);
+__int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(__int64, __int64,
+                                                           __int64);
 __int64 GameHr_634d80(__int64, __int64);
 __int64 as_6544c0(__int64, __int64);
 __int64 GameHr_d1b2a0(__int64 result, int, float);
@@ -847,7 +849,8 @@ LABEL_30:
   *(_QWORD*)(a1 + 144) = *(_QWORD*)(a1 + 136);
   *(_QWORD*)(a1 + 208) = *(_QWORD*)(a1 + 200);
   *(_QWORD*)(a1 + 232) = *(_QWORD*)(a1 + 224);
-  llvm_libcxx_21_libcxx_include___memory_d2be90((void*)((__int64*)&v38_.v38), a2, v14);
+  llvm_libcxx_21_libcxx_include___memory_d2be90((void*)((__int64*)&v38_.v38),
+                                                a2, v14);
   if (v38_.v39 == v38_.v38) {
     v30_.v30 = a1;
     v30_.v31 = v17;
@@ -2065,7 +2068,8 @@ LABEL_29:
   v85 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        (__int64)v49 - v48, 16, 0);
   memcpy(v85, v48, (unsigned __int64)v49 - v48);
-  _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(v85, v85 + v83, (__int64)v147_.v147);
+  _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(v85, v85 + v83,
+                                                     (__int64)v147_.v147);
   v86 = v83 >> 2;
   if (((v83 >> 2) & 0x80000001) == 1) {
     v87 = *(float*)(v85 + 4LL * ((unsigned int)(v86 - 1) >> 1));

@@ -109,8 +109,7 @@ __int64* EntityObject_817440(__int64 a1);
 __int64* EntityObject_817560(__int64 a1);
 void EntityObject_ProcState_Unknown2(__int64 a1);
 __int64 GameRoutine_f09600_alt1(__int64) __asm__("GameHr_f09600");
-int* GameRoutine_74df60_alt1(int* result,
-                             __int64) __asm__("GameHr_74df60");
+int* GameRoutine_74df60_alt1(int* result, __int64) __asm__("GameHr_74df60");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -691,8 +690,7 @@ __int64 EntityObject_816d70(__int64 a1)
   } v11_;
 
   v1 = *(_QWORD*)(a1 + 152);
-  game_989ea0(*(_QWORD*)(v1 + 56), *(_DWORD*)(v1 + 96),
-                     *(_QWORD*)(v1 + 64));
+  game_989ea0(*(_QWORD*)(v1 + 56), *(_DWORD*)(v1 + 96), *(_QWORD*)(v1 + 64));
   v2 = *(_DWORD*)(v1 + 96);
   v3 = *(_QWORD*)(v1 + 64);
   v11_.v11 = GameData_1f9de40;

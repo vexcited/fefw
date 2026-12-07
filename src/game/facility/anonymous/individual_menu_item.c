@@ -671,8 +671,8 @@ void IndividualMenuItem_DrawText(__int64 a1)
           if (v19 != 0) {
             Alignment_56b600(v19);
           }
-          game_facility_anonymous_1936870((__int64*)a1,
-                              *(_QWORD*)(*(_QWORD*)(a1 + 8) + 336LL) == a1);
+          game_facility_anonymous_1936870(
+              (__int64*)a1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 336LL) == a1);
           if ((v21[0] & 1) != 0 && v21[2] != 0) {
             v20 = 128;
             if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) ==

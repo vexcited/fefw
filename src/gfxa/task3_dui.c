@@ -22,8 +22,7 @@ extern int GameData_21fdf14;
 __int64 gfxa_Task3DUI_Impl_draw_alt1(
     __int64 a1, _QWORD* a2, _QWORD* a3, _QWORD* a4,
     unsigned int* a5) __asm__("gfxa_Task3DUI_Impl_draw");
-__int64 GameRoutine_a738c0_alt1(__int64, __int64,
-                                int) __asm__("GameHr_a738c0");
+__int64 GameRoutine_a738c0_alt1(__int64, __int64, int) __asm__("GameHr_a738c0");
 __int64 GameRoutine_a73d40_alt1(__int64 result,
                                 __int64) __asm__("GameHr_a73d40");
 __int64 GameRoutine_a73e50_alt1(__int64 result,

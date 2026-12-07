@@ -227,7 +227,7 @@ __int64 Material_add7a0(__int64 result, _QWORD* a2, unsigned __int8 a3)
                   GameHr_ad5500(result, "co_alpha_clip", 13, v22);
                   v25 = (_QWORD*)*v23;
                   v26 = GameHr_5fba80(*(_QWORD*)(*v23 + 120),
-                                           *(_QWORD*)(*v23 + 200));
+                                      *(_QWORD*)(*v23 + 200));
                   v27 = v25[15];
                   if ((v26 & 0x80000000) != 0) {
                     v26 = *(_DWORD*)(v27 + 224) & ~(*(int*)(v27 + 224) >> 31);
@@ -253,10 +253,10 @@ __int64 Material_add7a0(__int64 result, _QWORD* a2, unsigned __int8 a3)
                 result = *v16;
                 if (*v16 != 0) {
                   GameHr_ad5500(result, "co_2sided_normal", 16,
-                                     (unsigned int)v9);
+                                (unsigned int)v9);
                   v18 = (_QWORD*)*v16;
                   v19 = GameHr_5fba80(*(_QWORD*)(*v16 + 120),
-                                           *(_QWORD*)(*v16 + 200));
+                                      *(_QWORD*)(*v16 + 200));
                   v20 = v18[15];
                   if ((v19 & 0x80000000) != 0) {
                     v19 = *(_DWORD*)(v20 + 224) & ~(*(int*)(v20 + 224) >> 31);
@@ -346,7 +346,7 @@ _QWORD* Material_addb00(_QWORD* result, __int64 a2, __int64 a3, unsigned int a4)
         GameHr_ad5500(result, a2, a3, a4);
         v9 = *(_QWORD**)v4;
         v10 = GameHr_5fba80(*(_QWORD*)(*(_QWORD*)v4 + 120LL),
-                                 *(_QWORD*)(*(_QWORD*)v4 + 200LL));
+                            *(_QWORD*)(*(_QWORD*)v4 + 200LL));
         v11 = v9[15];
         if ((v10 & 0x80000000) != 0) {
           v10 = *(_DWORD*)(v11 + 224) & ~(*(int*)(v11 + 224) >> 31);
@@ -377,7 +377,7 @@ _QWORD* Material_addbe0(_QWORD* result, __int64 a2, __int64 a3, char a4)
         GameHr_ad5500(result, a2, a3, a4 & 1);
         v9 = *(_QWORD**)v4;
         v10 = GameHr_5fba80(*(_QWORD*)(*(_QWORD*)v4 + 120LL),
-                                 *(_QWORD*)(*(_QWORD*)v4 + 200LL));
+                            *(_QWORD*)(*(_QWORD*)v4 + 200LL));
         v11 = v9[15];
         if ((v10 & 0x80000000) != 0) {
           v10 = *(_DWORD*)(v11 + 224) & ~(*(int*)(v11 + 224) >> 31);
@@ -651,7 +651,7 @@ _QWORD* Material_ade0e0(_QWORD* result, _QWORD* a2, __int64 a3, __int64 a4,
           GameRoutine_ad5500_alt1(result, a3, a4, a5);
           v12 = *(_QWORD**)v5;
           v13 = GameHr_5fba80(*(_QWORD*)(*(_QWORD*)v5 + 120LL),
-                                   *(_QWORD*)(*(_QWORD*)v5 + 200LL));
+                              *(_QWORD*)(*(_QWORD*)v5 + 200LL));
           v14 = v12[15];
           if ((v13 & 0x80000000) != 0) {
             v13 = *(_DWORD*)(v14 + 224) & ~(*(int*)(v14 + 224) >> 31);

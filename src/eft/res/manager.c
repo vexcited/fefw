@@ -1018,8 +1018,7 @@ __int64 eft_res_Manager_Manager_lambda0_Invoke(__int64 a1, __int64 a2,
     CalculateAllocatedSizeHeap_5c7360(
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*v4 + 96) + 152LL) + 8 * v7),
         GameData_212e940[0], 0);
-    GameHr_5d2320(*(_QWORD*)(v6 + 96), *(_QWORD*)(v6 + 88),
-                       (unsigned int)v7);
+    GameHr_5d2320(*(_QWORD*)(v6 + 96), *(_QWORD*)(v6 + 88), (unsigned int)v7);
   }
   v4[(*(int*)(v3 + 32) >> 6) + 5] &= ~(1LL << *(_DWORD*)(v3 + 32));
   if ((__int64*)(v3 + 16) != v4 + 1) {

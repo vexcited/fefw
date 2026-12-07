@@ -1362,9 +1362,8 @@ __int64 LegionPool_937fe0(__int64 a1, __int64 a2)
         if (v13 != 0) {
           *(_BYTE*)(v14 + v11) = 1;
           GameHr_65f240(a2, *(_QWORD*)(v12 + v8));
-          GameHr_65f3d0(a2,
-                             *(_QWORD*)(*(_QWORD*)(*v10 + 64) +
-                                        8LL * *(unsigned __int8*)(v12 + v8)));
+          GameHr_65f3d0(a2, *(_QWORD*)(*(_QWORD*)(*v10 + 64) +
+                                       8LL * *(unsigned __int8*)(v12 + v8)));
         }
         else {
           *(_BYTE*)(v14 + v11) = 0;

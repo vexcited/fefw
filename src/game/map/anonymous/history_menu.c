@@ -27,8 +27,8 @@ __int64
 HistoryMenu_Destructor_alt1(__int64 a1) __asm__("HistoryMenu_Destructor");
 __int64 HistoryMenu_Unknown2(__int64 a1);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void game_map_history_1237860(PSEUDO_X8, unsigned __int8*,
-                                                    int, char);
+__attribute__((swiftcall)) void
+game_map_history_1237860(PSEUDO_X8, unsigned __int8*, int, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_1272780(__int64, unsigned int);
 __int64 game_map_history_12297e0(__int64, int);

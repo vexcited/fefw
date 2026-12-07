@@ -3,9 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_604020(_QWORD* result);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __int64 GameHr_5fc230(__int64 result);
 __int64 game_604060(__int64, __int64*, __int64);
 __int64 game_615760(__int64, __int64);
@@ -47,7 +48,7 @@ _QWORD* gfxa_TaskCharaShadow_Impl_Impl(__int64 a1, __int64 a2)
   }
   v3 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 8, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v9);
+              (__int64)v9);
   *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v3 + 552), a1 + 8);
   if (v6_.v8 == &v6_.v6) {
     v4 = 4;
@@ -58,9 +59,9 @@ _QWORD* gfxa_TaskCharaShadow_Impl_Impl(__int64 a1, __int64 a2)
   LABEL_7:
     ((__int64 (*)(__int64))(*v6_.v8)[v4])((__int64)v6_.v8);
   }
-  result = X8CALL_X0(
-      _QWORD*,
-      llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v6_.v6),
+  result = X8CALL_X0(_QWORD*,
+                     llvm_libcxx_21_libcxx_include___vector_b34420(
+                         (void*)((__int64)&v6_.v6),
                          *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
                          (__int64)"Graphics/Textures/character_default", 0x23u,
                          (__int64)"CMN_Character_Dissolve_Noise", 0x1Cu, 0));

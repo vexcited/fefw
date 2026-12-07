@@ -112,7 +112,7 @@ __int64 gfxa_TaskDoF_Impl_Impl(__int64 a1, __int64 a2)
   }
   v4 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 176, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v42);
+              (__int64)v42);
   *(_QWORD*)(a1 + 296) = game_615760(*(_QWORD*)(*v4 + 552), a1 + 176);
   if (v39_.v41 == &v39_.v39) {
     v5 = 4;
@@ -168,8 +168,7 @@ __int64 gfxa_TaskDoF_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
     std___1___shared_weak_count___release_weak(v13);
   }
-  v14 =
-      GameHr_ad5000(*(_QWORD**)(a1 + 24), (__int64)"first_step", 0xAu, 1);
+  v14 = GameHr_ad5000(*(_QWORD**)(a1 + 24), (__int64)"first_step", 0xAu, 1);
   GameHr_ad5280(v14);
   gfx_shader_Archive_CreateShader(
       (void*)(&v39_.v39), *(__int64**)(*(_QWORD*)a1 + 13408LL),
@@ -192,8 +191,7 @@ __int64 gfxa_TaskDoF_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
     std___1___shared_weak_count___release_weak(v18);
   }
-  v19 =
-      GameHr_ad5000(*(_QWORD**)(a1 + 40), (__int64)"first_step", 0xAu, 0);
+  v19 = GameHr_ad5000(*(_QWORD**)(a1 + 40), (__int64)"first_step", 0xAu, 0);
   GameHr_ad5280(v19);
   gfx_shader_Archive_CreateShader(
       (void*)(&v39_.v39), *(__int64**)(*(_QWORD*)a1 + 13408LL),
@@ -216,8 +214,8 @@ __int64 gfxa_TaskDoF_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v23 + 16LL))(v23);
     std___1___shared_weak_count___release_weak(v23);
   }
-  v24 = GameHr_ad5000(*(_QWORD**)(a1 + 56), (__int64)"enable_near_coc",
-                           0xFu, 1);
+  v24 =
+      GameHr_ad5000(*(_QWORD**)(a1 + 56), (__int64)"enable_near_coc", 0xFu, 1);
   GameHr_ad5280(v24);
   gfx_shader_Archive_CreateShader(
       (void*)(&v39_.v39), *(__int64**)(*(_QWORD*)a1 + 13408LL),
@@ -240,8 +238,8 @@ __int64 gfxa_TaskDoF_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v28 + 16LL))(v28);
     std___1___shared_weak_count___release_weak(v28);
   }
-  v29 = GameHr_ad5000(*(_QWORD**)(a1 + 72), (__int64)"enable_near_coc",
-                           0xFu, 0);
+  v29 =
+      GameHr_ad5000(*(_QWORD**)(a1 + 72), (__int64)"enable_near_coc", 0xFu, 0);
   GameHr_ad5280(v29);
   gfx_shader_Archive_CreateShader(
       (void*)(&v39_.v39), *(__int64**)(*(_QWORD*)a1 + 13408LL),

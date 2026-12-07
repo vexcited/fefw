@@ -28,8 +28,7 @@ __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 GameHr_64dfe0(_QWORD, _QWORD);
 __int64 GameHr_f155c0(_QWORD);
 __int64 game_map_f54fe0(_QWORD);
-__int64 GameHr_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 GameHr_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapDrawConst_fcbcc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

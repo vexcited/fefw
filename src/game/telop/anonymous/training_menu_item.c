@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_155ca60(_QWORD);
 __int64 GameRoutine_1745960(__int64*, __int64);
 __int64 GaugeUtil_1750020(_QWORD*, __int64*, __int64, char, signed int,
-                            unsigned int);
+                          unsigned int);
 __int64 GameRoutine_1750310(__int64, int);
 __int64 GameRoutine_6704c0(_QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);

@@ -33,7 +33,8 @@ float EvaporatorImpl_Unknown3(__int64 a1, double a2, long double a3);
 void game_character_EvaporatorImpl_Start_closure_Invoke(__int64 a1);
 _QWORD* kaneko_disposable_10aa900(__int64*, __int64*);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64, __int64, float);
+__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64,
+                                                           __int64, float);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern __int64 (*GameData_200d9b8[])();

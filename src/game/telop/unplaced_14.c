@@ -928,7 +928,7 @@ __int64 game_telop_1772480(__int64 a1, __int64 a2)
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 48LL))(a2);
   v5 = game_GameModeData_instance_;
   v6 = GameHr_90dc20(game_GameModeData_instance_ + 152,
-                          *(unsigned __int64**)(v4 + 112));
+                     *(unsigned __int64**)(v4 + 112));
   if ((v6 & 0x80000000) != 0 || a1 == 0) {
     return 0;
   }
@@ -1219,7 +1219,7 @@ __int64 game_telop_1773410(__int64 a1, __int64 a2)
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 48LL))(a2);
   v5 = game_GameModeData_instance_;
   v6 = GameHr_90dc20(game_GameModeData_instance_ + 152,
-                          *(unsigned __int64**)(v4 + 112));
+                     *(unsigned __int64**)(v4 + 112));
   if ((v6 & 0x80000000) != 0 || a1 == 0) {
     return 0;
   }

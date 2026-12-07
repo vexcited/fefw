@@ -63,7 +63,7 @@ __int64 SystemMenuItem_Map_Gmap_Unknown25(__int64 a1)
     v2 = *(_QWORD*)(a1 + 8);
   }
   GmapSpotList_167b840(v2, *(_QWORD*)(*(_QWORD*)(GameData_21f1658 + 16) + 96LL),
-                      1);
+                       1);
   return 9;
 }
 

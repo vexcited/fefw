@@ -89,9 +89,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcImpression_1431480(__int64 a1, int a2);
@@ -1082,10 +1081,7 @@ __int64 ProcImpression_14323b0(__int64 a1)
   return result;
 }
 
-__int64 ProcImpression_14324c0()
-{
-  return GameHr_14877f0(0, 0x13F000000LL);
-}
+__int64 ProcImpression_14324c0() { return GameHr_14877f0(0, 0x13F000000LL); }
 
 __n128 ProcImpression_Destructor(_QWORD* a1)
 {
@@ -1183,10 +1179,7 @@ LABEL_12:
       *(_QWORD*)fw_memory_g_heap_manager_ptr + v8, v2);
 }
 
-__int64 ProcImpression_1432780()
-{
-  return GameHr_14877f0(0, 0x13F000000LL);
-}
+__int64 ProcImpression_1432780() { return GameHr_14877f0(0, 0x13F000000LL); }
 
 void ProcImpression_14327f0(__int64 a1)
 {

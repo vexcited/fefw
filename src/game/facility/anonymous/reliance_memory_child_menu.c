@@ -102,9 +102,8 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             __int64) __asm__("LayoutAccessor_1560070");
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64
-GameRoutine_10140c0_alt1(__int64*, __int64, int, _QWORD*,
-                         unsigned __int8*) __asm__("game_10140c0");
+__int64 GameRoutine_10140c0_alt1(__int64*, __int64, int, _QWORD*,
+                                 unsigned __int8*) __asm__("game_10140c0");
 __int64 GameRoutine_1593d90_alt1(__int64*,
                                  __int64) __asm__("game_gameui_1593d90");
 __int64 LayoutAccessor_1562f00(__int64 result, __int64, float);
@@ -123,8 +122,7 @@ _QWORD* GameRoutine_654050_alt1(_QWORD* result,
                                 _QWORD*) __asm__("GameRoutine_654050");
 _QWORD* GameRoutine_87dcb0_alt1(_QWORD* result,
                                 _QWORD*) __asm__("GameRoutine_87dcb0");
-__int64 GameRoutine_19577f0_alt1(__int64,
-                                 __int64) __asm__("GameHr_19577f0");
+__int64 GameRoutine_19577f0_alt1(__int64, __int64) __asm__("GameHr_19577f0");
 __int64 Registration_a4da40(__int64, __int64);
 __int64 TimelineFile_890160_alt1(const char*) __asm__("TimelineFile_890160");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
@@ -1637,8 +1635,7 @@ void game_facility_anonymous_RelianceMemoryChildMenu_ACall_closure0_Invoke()
       v4_.v4[1] = 2;
       v3[0] = "Out";
       v3[1] = 3;
-      *(_QWORD*)(v0 + 168) =
-          GameHr_173f310(v0, &v4_.v5, 1, v4_.v4, v3, -1.0);
+      *(_QWORD*)(v0 + 168) = GameHr_173f310(v0, &v4_.v5, 1, v4_.v4, v3, -1.0);
       if (v4_.v6 != 0) {
         std___1___shared_weak_count___release_weak(v4_.v6);
       }

@@ -162,9 +162,9 @@ __int64 TelopHonorLvUP_Unknown33(__int64 a1)
   } v50_;
 
   GameHr_1735a70((__int64*)(a1 + 168), (__int64)"T_Title_00",
-                      "MID_Sys_LevelUp");
+                 "MID_Sys_LevelUp");
   GameHr_1735a70((__int64*)(a1 + 168), (__int64)"T_Title_01",
-                      "MID_Sys_LevelUp");
+                 "MID_Sys_LevelUp");
   v2 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 168),
                                   (__int64)"N_HonorOffset");
   if (v2 != 0) {
@@ -178,7 +178,7 @@ __int64 TelopHonorLvUP_Unknown33(__int64 a1)
                                                   (__int64)"T_Title_00");
       if (v7 != nullptr) {
         ui_text_190a0c0((float*)&v50_.v50, (__int64)&v49_.v49, &v48, v7,
-                            v7[27]);
+                        v7[27]);
         v8 = v49_.v49;
       }
       else {

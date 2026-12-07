@@ -352,8 +352,8 @@ _QWORD* game_cmdbtl_anonymous_16268a0(_QWORD* result)
       v45_.v63 = 8;
       v45_.v49 = -65529;
       v45_.v50 = -65528;
-      v12 = task_a4dbe0(
-          v11, "MID_Gmap_SpotInfo_Dungeon_Traverse_CanTraverse", 0, &v45_.v45);
+      v12 = task_a4dbe0(v11, "MID_Gmap_SpotInfo_Dungeon_Traverse_CanTraverse",
+                        0, &v45_.v45);
       if (v12 != nullptr) {
         v13 = (__int64)v12;
         v14 = ui_LayoutAccessor_FindTextBox(v10, "T_Txt");
@@ -366,8 +366,7 @@ _QWORD* game_cmdbtl_anonymous_16268a0(_QWORD* result)
         v16 = v15;
         v17 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v10, "T_Txt");
         if (v17 != nullptr) {
-          ui_text_190a0c0((float*)&v45_.v45, (__int64)v65, &v64, v17,
-                              v17[27]);
+          ui_text_190a0c0((float*)&v45_.v45, (__int64)v65, &v64, v17, v17[27]);
           v18 = v65[0];
         }
         else {
@@ -403,8 +402,7 @@ LABEL_32:
         v23 = v22;
         v24 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v21, "T_Remaining");
         if (v24 != nullptr) {
-          ui_text_190a0c0((float*)&v45_.v45, (__int64)v65, &v64, v24,
-                              v24[27]);
+          ui_text_190a0c0((float*)&v45_.v45, (__int64)v65, &v64, v24, v24[27]);
           v25 = v65[0];
         }
         else {
@@ -419,8 +417,7 @@ LABEL_32:
         v28 = v27;
         v29 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v21, "T_Complete");
         if (v29 != nullptr) {
-          ui_text_190a0c0((float*)&v45_.v45, (__int64)v65, &v64, v29,
-                              v29[27]);
+          ui_text_190a0c0((float*)&v45_.v45, (__int64)v65, &v64, v29, v29[27]);
           v30 = v65[0];
         }
         else {

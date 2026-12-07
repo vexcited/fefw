@@ -958,8 +958,7 @@ LABEL_11:
                    48LL),
       0);
   v12 = *(_QWORD*)(v8 + 56);
-  if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 &&
-      GameHr_ad7390((_QWORD*)v12)) {
+  if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 && GameHr_ad7390((_QWORD*)v12)) {
     v13 = *(_QWORD*)(v8 + 64);
     LANES128(f_.v251[0]).n128_u64[0] = *(_QWORD*)(v8 + 56);
     LANES128(f_.v251[0]).n128_u64[1] = v13;

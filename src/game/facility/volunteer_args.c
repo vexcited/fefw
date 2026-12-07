@@ -129,8 +129,7 @@ __int64* Registration_a4da40_alt1(__int64,
                                   const char*) __asm__("Registration_a4da40");
 __int64* game_821090(int);
 __int64 Dir_70e760(__int16*, __int16*);
-__int64 GameRoutine_143d0a0_alt1(__int64,
-                                 __int16*) __asm__("GameHr_143d0a0");
+__int64 GameRoutine_143d0a0_alt1(__int64, __int16*) __asm__("GameHr_143d0a0");
 __int64 GameRoutine_86b4e0_alt1(__int64*) __asm__("GameHr_86b4e0");
 __int64 Manager_a51640_alt1(__int64, const char*,
                             _DWORD*) __asm__("Manager_a51640");
@@ -1787,8 +1786,8 @@ __int64 VolunteerArgs_Unknown12(__int64 a1)
   result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 72LL))(a1);
   if (v1 != 0) {
     v4 = result;
-    result = GameHr_90dc20(game_GameModeData_instance_ + 152,
-                                *(_QWORD*)(v1 + 112));
+    result =
+        GameHr_90dc20(game_GameModeData_instance_ + 152, *(_QWORD*)(v1 + 112));
     if ((result & 0x80000000) == 0) {
       v5 = *(_QWORD*)(*(_QWORD*)(game_GameModeData_instance_ + 160) + 8LL);
       if (v5 != 0) {

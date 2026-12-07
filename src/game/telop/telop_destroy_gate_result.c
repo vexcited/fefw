@@ -14,8 +14,7 @@ extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
 extern int GameData_21f8110;
 extern int GameData_21f8130;
-void GameHr_1761b30(__int64, int, char, _QWORD*, __int64, _QWORD*,
-                         _QWORD*);
+void GameHr_1761b30(__int64, int, char, _QWORD*, __int64, _QWORD*, _QWORD*);
 void TelopDestroyGateResult_Unknown56(__int64 a1);
 __int64 TelopDestroyGateResult_Unknown57(__int64 a1);
 __int64 TelopDestroyGateResult_DeletingDestructor(_QWORD* a1);

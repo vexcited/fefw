@@ -1035,9 +1035,9 @@ void game_gameui_157e3a0(__int64* a1, unsigned int* a2, unsigned __int8 a3,
     }
     if (v8 != 0 && v9 != nullptr) {
       GameHr_157ecd0(v9,
-                          *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                                     8LL * (*a2 & 0xFFF)),
-                          0);
+                     *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                                8LL * (*a2 & 0xFFF)),
+                     0);
       goto LABEL_15;
     }
   LABEL_14:
@@ -4547,8 +4547,7 @@ LABEL_86:
           v368_.v369_.v369 = 0xFFFF0006FFFF0005LL;
           v368_.v376_.v381 = 8;
           v368_.v369_.v370 = (_BYTE*)0xFFFF0008FFFF0007LL;
-          v62 = task_a4dbe0(v61, "MID_QuestMenu_Failed", 0,
-                                   &v368_.v368[0]);
+          v62 = task_a4dbe0(v61, "MID_QuestMenu_Failed", 0, &v368_.v368[0]);
           if (v62 != nullptr) {
             v63 = (__int64)v62;
             v64 = ui_LayoutAccessor_FindTextBox(v56, (__int64)"T_Title");
@@ -4586,8 +4585,7 @@ LABEL_86:
           v368_.v369_.v369 = 0xFFFF0006FFFF0005LL;
           v368_.v376_.v381 = 8;
           v368_.v369_.v370 = (_BYTE*)0xFFFF0008FFFF0007LL;
-          v69 = task_a4dbe0(v68, "MID_Sys_FreeAction_Limit", 0,
-                                   &v368_.v368[0]);
+          v69 = task_a4dbe0(v68, "MID_Sys_FreeAction_Limit", 0, &v368_.v368[0]);
           if (v69 != nullptr) {
             v70 = (__int64)v69;
             v71 = ui_LayoutAccessor_FindTextBox(v56, (__int64)"T_Title");

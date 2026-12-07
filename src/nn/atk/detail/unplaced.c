@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 __int64 nn_atk_detail_278b50(__int64 a1, unsigned int a2, __int64 a3);
-__int64 _ZN2nn5audio32InitializeAudioRendererParameterEPNS0_22AudioRendererParameterE_plt(_QWORD);
+__int64
+    _ZN2nn5audio32InitializeAudioRendererParameterEPNS0_22AudioRendererParameterE_plt(
+        _QWORD);
 __int64 GameHr_285c20(__int64, unsigned int, __int64);
 void GameRoutine_2894d0();
 
@@ -108,8 +110,7 @@ __int64 nn_atk_detail_2a5060_alt1(__int64 a1, __int64 a2,
 __int64 nn_atk_detail_2a64a0(__int64 result, int a2);
 void nn_atk_detail_2a78c0(__int64 a1);
 _QWORD* nn_atk_detail_2aae00(_QWORD* result, unsigned __int64 a2, int a3);
-__attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result,
-                                                   __int64);
+__attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result, __int64);
 __int64 BaseNx_2891a0(_QWORD);
 __int64 BaseNx_2891c0(_QWORD);
 __int64 BaseNx_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -2097,8 +2098,7 @@ __int64 nn_atk_detail_2a7b20(__int64 result)
               v33_.v36 = 0x3F8000003F800000LL;
               v33_.v37 = 0x3F8000003F800000LL;
               if (v13 != 0) {
-                game_283950((void*)(v33_.v33), *(_QWORD*)(v2 + 352),
-                                   v13);
+                game_283950((void*)(v33_.v33), *(_QWORD*)(v2 + 352), v13);
               }
               else {
                 v16 = *(_QWORD*)(v1 + 56);
@@ -2417,7 +2417,9 @@ __int64 nn_atk_detail_2894d0(__int64 a1, __int64 a2, __int64 a3)
   int v9;
   int v10;
 
-  result = _ZN2nn5audio32InitializeAudioRendererParameterEPNS0_22AudioRendererParameterE_plt(a2);
+  result =
+      _ZN2nn5audio32InitializeAudioRendererParameterEPNS0_22AudioRendererParameterE_plt(
+          a2);
   v6 = 5 * *(int*)a3 / 0x3E8u;
   *(_DWORD*)a2 = *(_DWORD*)a3;
   *(_DWORD*)(a2 + 4) = v6;

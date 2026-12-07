@@ -41,7 +41,7 @@ __int64 ObjectControllerDone_Unknown6(__int64 a1)
 
   v2 = (_QWORD*)GameData_212c6a0[0];
   v3 = GameHr_dbc1e0(*(_QWORD*)GameData_212c6a0[0],
-                          *(_QWORD*)(*(_QWORD*)(a1 + 8) + 72LL));
+                     *(_QWORD*)(*(_QWORD*)(a1 + 8) + 72LL));
   v4 = *(_QWORD**)(a1 + 8);
   v5 = *(_DWORD*)(v3 + 12);
   v6 = v4[100];
@@ -216,7 +216,7 @@ __int64 ObjectControllerDone_ec05a0(__int64 a1)
 
   v2 = (_QWORD*)GameData_212c6a0[0];
   result = GameHr_dbc1e0(*(_QWORD*)GameData_212c6a0[0],
-                              *(_QWORD*)(*(_QWORD*)(a1 + 8) + 72LL));
+                         *(_QWORD*)(*(_QWORD*)(a1 + 8) + 72LL));
   if (*(_DWORD*)(result + 12) != 1) {
     v4 = *(_QWORD*)(a1 + 8);
     if (*(_QWORD*)(v4 + 816) != 0) {

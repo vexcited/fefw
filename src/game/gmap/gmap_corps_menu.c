@@ -77,8 +77,7 @@ bool game_gmap_GmapCorpsMenu_SelectedCurrentPool_lambda1_Invoke(__int64 a1,
 bool game_gmap_GmapCorpsMenu_SelectedUser_lambda0_Invoke(__int64 a1,
                                                          _QWORD* a2);
 __int64 CorpsManager_972290(__int64 result);
-__int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("ui_1567590");
+__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
 __int64 MultiMenuSequence_17871c0(__int64 result, unsigned int, int);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
     __int64 result, char, unsigned __int8,

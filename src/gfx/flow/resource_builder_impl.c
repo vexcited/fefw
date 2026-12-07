@@ -11,7 +11,7 @@ __int64 GameRoutine_1995760(_QWORD, _QWORD);
 __int64 GameRoutine_1996450(_QWORD, _QWORD);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 EmitterSet_5b6250(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
+                          _QWORD, _QWORD);
 __int64 GameHr_5d3770(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fc230(_QWORD);
 __int64 GameHr_604020(_QWORD);
@@ -348,8 +348,7 @@ __int64 GameRoutine_5d3770_alt1(__int64 result, int, int,
 __int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameHr_5fc230");
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
                                 __int64) __asm__("game_604060");
-__int64 GameRoutine_a738c0_alt1(__int64, __int64,
-                                int) __asm__("GameHr_a738c0");
+__int64 GameRoutine_a738c0_alt1(__int64, __int64, int) __asm__("GameHr_a738c0");
 __int64 GameRoutine_a73d40_alt1(__int64 result,
                                 __int64) __asm__("GameHr_a73d40");
 __int64 GameRoutine_a73e50_alt1(__int64 result,
@@ -3573,8 +3572,8 @@ __int64 ResourceBuilder_b57de0(_QWORD* a1)
   __int64 v9;
 
   v2 = game_g_frame_clock_ptr[0];
-  llvm_libcxx_21_libcxx_include___vector_b36540(*(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
-                     (__int64)(a1 + 97));
+  llvm_libcxx_21_libcxx_include___vector_b36540(
+      *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424), (__int64)(a1 + 97));
   GameHr_6040f0(a1 + 33, *v2 + 568);
   GameHr_6040f0(a1 + 17, *v2 + 568);
   GameHr_6040f0(a1 + 1, *v2 + 568);
@@ -4544,7 +4543,7 @@ __int64 ResourceBuilder_b5fb80(__int64 a1, __int64 a2)
   ((void (*)(__int64, __int64))*v12)(a1 + 160, 1);
   (*v13)(a1 + 160, 1);
   GameHr_5d3770(*(_QWORD*)(*eft_g_effectSystem_ptr[0] + 96), 4, 458752,
-                     gfxa_b5ff30);
+                gfxa_b5ff30);
   return GameRoutine_a91100(v3, *(_QWORD*)(*(_QWORD*)a1 + 312LL),
                             *(_QWORD*)(*(_QWORD*)(*(_QWORD*)a1 + 552LL) + 16LL),
                             48);
@@ -4660,9 +4659,9 @@ LABEL_12:
 
 __int64 ResourceBuilder_b60c20(__int64 a1, __int64 a2)
 {
-  return EmitterSet_5b6250(
-      *(_QWORD*)(a1 + 16), *(_QWORD*)(a2 + 16), *(unsigned int*)(a1 + 24),
-      *(unsigned int*)(a1 + 32), 0, *(_QWORD*)(a1 + 8), 0, 0);
+  return EmitterSet_5b6250(*(_QWORD*)(a1 + 16), *(_QWORD*)(a2 + 16),
+                           *(unsigned int*)(a1 + 24), *(unsigned int*)(a1 + 32),
+                           0, *(_QWORD*)(a1 + 8), 0, 0);
 }
 
 __int64 ResourceBuilder_b60c80(__int64* a1, __int64 a2, int* a3)

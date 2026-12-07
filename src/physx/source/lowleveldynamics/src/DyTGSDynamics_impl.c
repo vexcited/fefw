@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_3328d0(__int64, unsigned int, unsigned int, unsigned int,
-                           float, float, float, float);
+__int64 GameHr_3328d0(__int64, unsigned int, unsigned int, unsigned int, float,
+                      float, float, float);
 __int64 GameRoutine_3b87a0(__int64 result, unsigned int);
 __int64
 physx_Dy_FeatherstoneArticulation_concludeInternalConstraints(__int64 result,
@@ -142,7 +142,7 @@ void physx_Dy_DynamicsTGSContext_iterativeSolveIsland(__int64 a1, __int64 a2,
               physx_Dy_FeatherstoneArticulation_applyTgsSubstepForces(
                   v40, *(float**)(v11 + 1016), a8);
               GameHr_3328d0(*v40, 0, 1u, *(unsigned __int8*)(a1 + 312), a8,
-                                 0x1.0000000000000p+0f / a8, v41, a10);
+                            0x1.0000000000000p+0f / a8, v41, a10);
               physx_Dy_FeatherstoneArticulation_recordDeltaMotion(
                   v40, *(_QWORD*)(v11 + 1032), a8);
               v41 = v41 + a8;
@@ -152,7 +152,7 @@ void physx_Dy_DynamicsTGSContext_iterativeSolveIsland(__int64 a1, __int64 a2,
             v41 = 0x0.0p+0f;
             for (j = v13; j != 0; --j) {
               GameHr_3328d0(*v40, 0, 1u, *(unsigned __int8*)(a1 + 312), a8,
-                                 0x1.0000000000000p+0f / a8, v41, a10);
+                            0x1.0000000000000p+0f / a8, v41, a10);
               physx_Dy_FeatherstoneArticulation_recordDeltaMotion(
                   v40, *(_QWORD*)(v11 + 1032), a8);
               v41 = v41 + a8;
@@ -166,7 +166,7 @@ void physx_Dy_DynamicsTGSContext_iterativeSolveIsland(__int64 a1, __int64 a2,
         physx_Dy_FeatherstoneArticulation_concludeInternalConstraints(*v40, 1);
         for (k = a6; k != 0; --k) {
           GameHr_3328d0(*v40, 1u, 1u, *(unsigned __int8*)(a1 + 312), a8,
-                             0x1.0000000000000p+0f / a8, v41, a10);
+                        0x1.0000000000000p+0f / a8, v41, a10);
         }
         physx_Dy_FeatherstoneArticulation_writebackInternalConstraints(*v40, 1);
         ++v39;
@@ -288,8 +288,8 @@ void physx_Dy_DynamicsTGSContext_iterativeSolveIsland(__int64 a1, __int64 a2,
         v35 = 0;
         do {
           GameHr_3328d0(*(_QWORD*)(*(_QWORD*)(v11 + 1096) + v34), 0, 1u,
-                             *(unsigned __int8*)(a1 + 312), a8,
-                             0x1.0000000000000p+0f / a8, v20, a10);
+                        *(unsigned __int8*)(a1 + 312), a8,
+                        0x1.0000000000000p+0f / a8, v20, a10);
           v36 = (unsigned int)a3[1];
           ++v35;
           v34 += 72;
@@ -359,9 +359,8 @@ LABEL_54:
     v63 = 0;
     do {
       v64 = *(_QWORD*)(v11 + 1096);
-      GameHr_3328d0(*(_QWORD*)(v64 + v62), 0, 1u,
-                         *(unsigned __int8*)(a1 + 312), a8,
-                         0x1.0000000000000p+0f / a8, v20, a10);
+      GameHr_3328d0(*(_QWORD*)(v64 + v62), 0, 1u, *(unsigned __int8*)(a1 + 312),
+                    a8, 0x1.0000000000000p+0f / a8, v20, a10);
       physx_Dy_FeatherstoneArticulation_concludeInternalConstraints(
           *(_QWORD*)(v64 + v62), 1);
       v61 = (unsigned int)a3[1];
@@ -439,8 +438,8 @@ LABEL_54:
         v84 = 0;
         do {
           GameHr_3328d0(*(_QWORD*)(*(_QWORD*)(v11 + 1096) + v83), 1u, 1u,
-                             *(unsigned __int8*)(a1 + 312), a8,
-                             0x1.0000000000000p+0f / a8, v77, a10);
+                        *(unsigned __int8*)(a1 + 312), a8,
+                        0x1.0000000000000p+0f / a8, v77, a10);
           v61 = (unsigned int)a3[1];
           ++v84;
           v83 += 72;

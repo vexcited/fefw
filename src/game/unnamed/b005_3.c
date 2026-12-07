@@ -50,7 +50,7 @@ __int64 MapUtil_753920(__int64 result, unsigned __int16*, __int64);
 __int64 GameRoutine_753bb0(__int64 result);
 __int64 GameRoutine_755f40(__int64, __int64, char, char, char*);
 __int64 GameHr_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
-                           __int64);
+                      __int64);
 __int64 VTarget_779940(_DWORD*, __int64);
 __int64 game_map_VTarget_EnumerateSubTarget(__int64, unsigned int);
 __int64 GameRoutine_77c150(__int64 result, __int64*, int, int);
@@ -905,7 +905,7 @@ __int64 GameHr_77d760(__int64 a1, int* a2, int a3, int a4, __int64 a5, int a6,
                      v64, v67) &
                  1) != 0 &&
                     GameHr_6fc380(*(_QWORD*)(*(_QWORD*)(*v40 + 64) +
-                                                  8LL * (*v129 & 0xFFF))) ||
+                                             8LL * (*v129 & 0xFFF))) ||
                 ((*(__int64 (**)(__int64, int*))(*(_QWORD*)v64 + 296LL))(v64,
                                                                          v129) &
                  1) != 0) {
@@ -1177,8 +1177,8 @@ __int64 GameHr_7992e0(__int64 a1)
     v13 = *(_QWORD*)(a1 + 136);
     v16 = *(_QWORD*)(a1 + 168) + *(_QWORD*)(a1 + 160);
   }
-  memcpy_plt(*(_QWORD*)(v13 + 8 * (v16 >> 4)) + 244 * (v16 & 0xF),
-                      v18_.v18, 244);
+  memcpy_plt(*(_QWORD*)(v13 + 8 * (v16 >> 4)) + 244 * (v16 & 0xF), v18_.v18,
+             244);
   ++*(_QWORD*)(a1 + 168);
   *(_QWORD*)(a1 + 720) = *(_QWORD*)(a1 + 712);
   return a1;
@@ -2407,7 +2407,8 @@ _QWORD* GameHr_7a8220(_QWORD* result, _QWORD* a2)
       if (*(_QWORD*)(*(_QWORD*)v10 + 200LL) == 0) {
         v23 = 56;
       }
-      result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v10 + v23, v20);
+      result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+          *(_QWORD*)v10 + v23, v20);
     }
   }
   else {

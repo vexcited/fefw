@@ -7,8 +7,8 @@ __int64 ClothWindModule_Unknown5(__int64 a1);
 
 __int64 ClothWindModule_Unknown5(__int64 a1)
 {
-  return game_a61180(
-      a1 + 32, *(float*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 496LL) + 16LL));
+  return game_a61180(a1 + 32,
+                     *(float*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 496LL) + 16LL));
 }
 
 #pragma GCC visibility pop

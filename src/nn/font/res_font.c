@@ -2,10 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_55f130(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
-__int64 GameHr_55f150(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 GameHr_55f130(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_55f150(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_55fc60(_QWORD, _QWORD);
 __int64 GameHr_55feb0(_QWORD, _QWORD);
 __int64 GameHr_55ffe0(_QWORD*, __int64);

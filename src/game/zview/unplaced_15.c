@@ -467,8 +467,7 @@ LABEL_78:
               if ((v64 & 0x200) == 0 && (v64 & 2) != 0 &&
                   !(*(float*)(v62 + 828) > 0x0.0p+0f) &&
                   !((unsigned int)(*(int*)(v63 + 376) - 1) > 2) &&
-                  (GameHr_d23e60(v57, *(__int64**)(*v55 + 632)) & 1) !=
-                      0) {
+                  (GameHr_d23e60(v57, *(__int64**)(*v55 + 632)) & 1) != 0) {
                 v65 = *v55;
                 v66 = *(float*)(**(_QWORD**)(*v55 + 632) + 528LL);
                 if ((atomic_load_explicit(

@@ -100,8 +100,7 @@ LABEL_20:
   }
   result =
       *(_BYTE*)(v12 + 104) == 2 && (*(_DWORD*)a2 & 0xFFF) != 0 &&
-      (GameHr_6fc510(*(_QWORD*)(*(_QWORD*)(*v5 + 64) + 8 * v11)) & 1) ==
-          0 &&
+      (GameHr_6fc510(*(_QWORD*)(*(_QWORD*)(*v5 + 64) + 8 * v11)) & 1) == 0 &&
       (*(_BYTE*)(v12 + 273) == 0 ||
        ((v13 = *(_QWORD*)(*(_QWORD*)(*v5 + 64) + 8 * (*(_DWORD*)a2 & 0xFFFLL)),
          v14 = *(unsigned __int8*)(v13 + 104),

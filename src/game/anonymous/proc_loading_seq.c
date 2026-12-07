@@ -34,8 +34,7 @@ __attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64* result,
                                                   int);
 __attribute__((swiftcall)) void TutorialFile_97fb60(PSEUDO_X8, __int64);
-__int64* GameHr_112cc60(__int64* result, unsigned __int8*,
-                             unsigned __int8*);
+__int64* GameHr_112cc60(__int64* result, unsigned __int8*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 EmbeddedImage_1889d00(__int64, __int64);
 __int64 GameRoutine_1841930(__int64, __int64, __int64);
@@ -179,9 +178,8 @@ TextBoxEx_188aa00_alt1(PSEUDO_X8, __int64, int) __asm__("TextBoxEx_188aa00");
 __attribute__((swiftcall)) void TutorialFile_97f5e0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
                                              __int64);
-__int64
-GameRoutine_112cc60_alt1(__int64 result, unsigned __int8*,
-                         unsigned __int8*) __asm__("GameHr_112cc60");
+__int64 GameRoutine_112cc60_alt1(__int64 result, unsigned __int8*,
+                                 unsigned __int8*) __asm__("GameHr_112cc60");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 game_1841930(__int64, __int64);
@@ -1318,7 +1316,7 @@ __int64 ProcLoadingSeq_9b9b60()
   GameData_21f7f78 = 0;
   GameData_21f7f68 = 0;
   GameHr_2b0((__int64)GameRoutine_9b8480, (__int64)&GameData_21f7fa0,
-                  (__int64)&GameData_1f50948);
+             (__int64)&GameData_1f50948);
   GameData_21f7fd0 = 0;
   GameData_21f7fb0 = 0;
   GameData_21f7fb8 = 0;
@@ -1333,7 +1331,7 @@ __int64 ProcLoadingSeq_9b9b60()
   GameData_21f8008 = 0;
   GameData_21f8010 = 0;
   return GameHr_2b0((__int64)GameData_212d888, (__int64)&GameData_21f7fb0,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

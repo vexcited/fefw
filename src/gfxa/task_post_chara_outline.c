@@ -96,9 +96,8 @@ __int64 gfxa_TaskPostCharaOutline_Impl_Impl(__int64* a1, __int64 a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v15_.v17)[6])(v15_.v17, v18);
   }
   v8 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 5),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v18);
+  game_604060((__int64)(a1 + 5), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v18);
   a1[20] = game_615760(*(_QWORD*)(*v8 + 552), (__int64)(a1 + 5));
   if (v15_.v17 == &v15_.v15) {
     v9 = 4;

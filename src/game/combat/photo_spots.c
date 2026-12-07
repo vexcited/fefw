@@ -30,8 +30,7 @@ _QWORD* PhotoSpots_Destructor(_QWORD* result);
 __int64 game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke_alt1(
     __int64 a1,
     __int64 a2) __asm__("game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke");
-__int64 GameRoutine_111ef70_alt1(__int64, __int64,
-                                 ...) __asm__("game_111ef70");
+__int64 GameRoutine_111ef70_alt1(__int64, __int64, ...) __asm__("game_111ef70");
 __int64 GameRoutine_111f130_alt1(__int64, const char*, int*,
                                  unsigned int) __asm__("GameHr_111f130");
 __int64 GameRoutine_65f7a0_alt1(_QWORD*, unsigned int*,

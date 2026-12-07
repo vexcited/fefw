@@ -803,8 +803,7 @@ __int64 UnitItem_6e91b0(__int64 a1, __int64 a2)
           }
           goto LABEL_66;
         }
-        v14 = GameHr_6ed540(*(_QWORD*)(*(_QWORD*)(*v2 + 64) + 8LL * *v5),
-                                 16);
+        v14 = GameHr_6ed540(*(_QWORD*)(*(_QWORD*)(*v2 + 64) + 8LL * *v5), 16);
         v15 = GameHr_6ed560(v10, 11);
         if (v15 != 11) {
           v28[0] = v15;

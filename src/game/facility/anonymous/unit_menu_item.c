@@ -33,8 +33,7 @@ __n128 UnitMenuItem_DrawText_alt1(__int64 a1) __asm__("UnitMenuItem_DrawText");
 __int64* GameVariable_82e7c0_alt1(unsigned __int8,
                                   int) __asm__("GameVariable_82e7c0");
 __int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
-__int64
-GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameHr_158a7c0");
+__int64 GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameHr_158a7c0");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");

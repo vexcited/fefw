@@ -695,16 +695,15 @@ float MaterialAnimObj_Unknown3(__int64 a1)
           v12 = *(unsigned __int16*)(v9 + v7 + 40);
           if (v12 != 0xFFFF) {
             GameHr_5e7480(v9 + v7, *(_QWORD*)(a1 + 72) + 4 * v12,
-                               *(_QWORD*)(a1 + 136) + 2LL * v8, 0,
-                               **(float**)(a1 + 8));
+                          *(_QWORD*)(a1 + 136) + 2LL * v8, 0,
+                          **(float**)(a1 + 8));
           }
           v13 = *(unsigned __int16*)(v10 + 42);
           if (v13 != 0xFFFF) {
-            GameHr_5e76a0(
-                v9 + v7, *(_QWORD*)(a1 + 72) + 4 * v13,
-                *(_QWORD*)(a1 + 136) +
-                    2LL * (v8 + *(unsigned __int16*)(v9 + v7 + 50)),
-                0, v11);
+            GameHr_5e76a0(v9 + v7, *(_QWORD*)(a1 + 72) + 4 * v13,
+                          *(_QWORD*)(a1 + 136) +
+                              2LL * (v8 + *(unsigned __int16*)(v9 + v7 + 50)),
+                          0, v11);
           }
           v14 = v9 + v7;
           if (*(__int16*)(v14 + 46) != -1) {
@@ -734,11 +733,10 @@ void MaterialAnimObj_5e1980(__int64 a1, __int64 a2, int a3, long double a4)
 
   v7 = **(float**)(a1 + 8);
   if (*(unsigned __int16*)(a2 + 40) != 0xFFFF) {
-    GameHr_5e7340(
-        a2, *(_QWORD*)(a1 + 72) + 4LL * *(unsigned __int16*)(a2 + 40),
-        *(_QWORD*)(a1 + 136) + 2LL * a3,
-        *(_QWORD*)(a1 + 48) + 12LL * *(unsigned __int16*)(a2 + 40),
-        **(float**)(a1 + 8));
+    GameHr_5e7340(a2, *(_QWORD*)(a1 + 72) + 4LL * *(unsigned __int16*)(a2 + 40),
+                  *(_QWORD*)(a1 + 136) + 2LL * a3,
+                  *(_QWORD*)(a1 + 48) + 12LL * *(unsigned __int16*)(a2 + 40),
+                  **(float**)(a1 + 8));
   }
   v8 = *(unsigned __int16*)(a2 + 42);
   if (v8 != 0xFFFF) {

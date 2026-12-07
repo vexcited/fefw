@@ -37,8 +37,8 @@ __int64 WarpMenuItem_Unknown70(_BYTE* a1, __int64 a2)
   result = (*(__int64 (**)(_BYTE*))(*(_QWORD*)a1 + 568LL))(a1);
   if (result != 0) {
     result = game_map_7ca370(*GameData_212cfb8[0],
-                                (unsigned int)*(char*)(result + 584),
-                                (unsigned int)*(char*)(result + 585), result);
+                             (unsigned int)*(char*)(result + 584),
+                             (unsigned int)*(char*)(result + 585), result);
     if (result != 0) {
       result = (*(__int64 (**)(__int64))(*(_QWORD*)result + 224LL))(result);
       if (result != 0) {

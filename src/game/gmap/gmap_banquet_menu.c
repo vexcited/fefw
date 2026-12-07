@@ -107,8 +107,7 @@ extern __int64 GameData_21f4960;
 extern __int64 GameData_21f4968;
 float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 GmapBanquetMenu_Unknown39(__int64 a1);
 __int64 GmapBanquetMenu_1642910(__int64 a1, const char* a2, int a3);
@@ -1315,7 +1314,7 @@ __int64 GmapBanquetMenu_16416e0(__int64 a1)
                               0)) != 0) {
       *(_BYTE*)(v24 + 88) |= 1u;
       Manager_136a920(ui_Manager_instance_ + 1264, v24, 0, 2,
-                          &GameData_1a98a5c);
+                      &GameData_1a98a5c);
       v25 = 1;
       if (v19 != v10) {
         goto LABEL_39;
@@ -1334,7 +1333,7 @@ __int64 GmapBanquetMenu_16416e0(__int64 a1)
       if (v28 != 0) {
         *(_BYTE*)(v28 + 88) |= 1u;
         Manager_136a920(ui_Manager_instance_ + 1264, v28, 0, 2,
-                            &GameData_1a90b83);
+                        &GameData_1a90b83);
         ++v25;
       }
     }
@@ -1347,7 +1346,7 @@ __int64 GmapBanquetMenu_16416e0(__int64 a1)
         if (v31 != 0) {
           *(_BYTE*)(v31 + 88) |= 1u;
           Manager_136a920(ui_Manager_instance_ + 1264, v31, 0, 2,
-                              &GameData_1acaa67);
+                          &GameData_1acaa67);
           if (v25 >= 2) {
             goto LABEL_49;
           }

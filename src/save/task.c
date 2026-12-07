@@ -1132,8 +1132,7 @@ __int64 save_Task_Open_lambda0_Invoke(__int64 a1)
   else {
     v2 = a1 + 17;
   }
-  result =
-      GameHr_656f20(*(_QWORD*)(v1 + 792), v2, *(unsigned int*)(a1 + 40));
+  result = GameHr_656f20(*(_QWORD*)(v1 + 792), v2, *(unsigned int*)(a1 + 40));
   *(_DWORD*)(v1 + 800) = result;
   *(_QWORD*)(v1 + 808) = 0;
   return result;

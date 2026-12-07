@@ -16,7 +16,9 @@ float CharacterAnimator_1079580(__int64, int, float, float, float);
 float game_combat_110ac10(__int64 a1, float result);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 _ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev_plt(__int64);
 __int64 _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEf_plt(__int64, float);
 __int64 _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED2Ev_plt(_QWORD, _QWORD);
@@ -94,16 +96,21 @@ __attribute__((swiftcall)) void game_combat_e36910(PSEUDO_X8 x8_, __int64 a1)
 
   *a2 = 0;
   LOWORD(v29_.v29) = 0;
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)a2, (const char*)&v29_.v29 + 1, 0);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)a2, " / ", 3u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)a2, (const char*)&v29_.v29 + 1, 0);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)a2, " / ", 3u);
   v4 = game_script_108c3c0(*(_DWORD*)(a1 + 52));
   v5 = strlen_plt(v4);
-  result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)a2, v4, v5);
+  result =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)a2, v4, v5);
   if (*(_BYTE*)(a1 + 88) != 1) {
     result;
     return;
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)a2, " / ", 3u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)a2, " / ", 3u);
   v29_.v42[6] = 0;
   v7 = GameData_212f3b0;
   v8 = (__int64*)GameData_212f3b8;
@@ -144,7 +151,8 @@ __attribute__((swiftcall)) void game_combat_e36910(PSEUDO_X8 x8_, __int64 a1)
   if ((*(_BYTE*)(a1 + 88) & 1) == 0) {
     GameHr_8123d0();
   }
-  _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEf_plt((__int64)&v29_.v29, *(float*)(a1 + 84));
+  _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEf_plt((__int64)&v29_.v29,
+                                                          *(float*)(a1 + 84));
   if ((v29_.v41 & 0x10) != 0) {
     v17 = v29_.v40;
     if (v29_.v40 < v29_.v35) {
@@ -203,7 +211,8 @@ LABEL_19:
   else {
     v22 = (unsigned __int64)(unsigned __int8)v26_.v26 >> 1;
   }
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)a2, v21, v22);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)a2, v21, v22);
   if ((v26_.v26 & 1) != 0 && v26_.v28 != nullptr) {
     v23 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

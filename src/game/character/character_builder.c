@@ -197,12 +197,11 @@ int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 _QWORD* GameRoutine_a6b620_alt1(_QWORD* result,
                                 _QWORD*) __asm__("GameRoutine_a6b620");
-_QWORD* GameRoutine_a993a0_alt1(__int64, __int64*,
-                                __int64*) __asm__("llvm_libcxx_21_libcxx_include___vector_a993a0");
+_QWORD* GameRoutine_a993a0_alt1(__int64, __int64*, __int64*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_a993a0");
 __int64 GameRoutine_10965c0_alt1(__int64 result,
                                  __int64) __asm__("GameHr_10965c0");
-__int64 GameRoutine_10cbfe0_alt1(__int64,
-                                 __int64) __asm__("game_10cbfe0");
+__int64 GameRoutine_10cbfe0_alt1(__int64, __int64) __asm__("game_10cbfe0");
 __int64 GameRoutine_193adc0_alt1(_QWORD*, __int64,
                                  char) __asm__("GameHr_193adc0");
 __int64 GameRoutine_ce3010_alt1(__int64, __int64, __int64, unsigned int,
@@ -245,8 +244,8 @@ __int64 GameHr_10e8690(_QWORD*);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameHr_d31080(__int64 result);
 __int64 CharacterBuilder_Unknown5(__int64 a1);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void
 game_character_CharacterBuilder_PickGroundWide_lambda0_Invoke(PSEUDO_X8 x8_,
                                                               __int64 a1,

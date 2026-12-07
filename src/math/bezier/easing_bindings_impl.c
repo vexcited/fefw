@@ -106,8 +106,7 @@ float EasingBindings_619bc0(__int64 a1, float a2, float a3)
   LABEL_22:
     v26 = CScriptArray_At_1971f0_alt1(a1, v17);
     *(float*)&v27 = -(float)(v5 - (float)(v11 * v15));
-    return (float)(v16 + (float)(task_619100(v26, v27, v21) * v21)) /
-           v11;
+    return (float)(v16 + (float)(task_619100(v26, v27, v21) * v21)) / v11;
   }
   return v4;
 }

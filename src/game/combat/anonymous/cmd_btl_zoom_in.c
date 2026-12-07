@@ -102,7 +102,7 @@ _QWORD* CmdBtlZoomIn_Unknown18(__int64* a1, __int64 a2)
     v13 = (_QWORD*)a1[20];
     if ((unsigned __int64)v13 >= a1[21]) {
       v14 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v35, (float*)&v34,
-                                         (__int64)v32_.v32);
+                                    (__int64)v32_.v32);
     }
     else {
       v13[2] = GameData_200cff8;
@@ -131,7 +131,7 @@ _QWORD* CmdBtlZoomIn_Unknown18(__int64* a1, __int64 a2)
     v34 = -1082130432;
     if ((unsigned __int64)v14 >= a1[21]) {
       v17 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v35, (float*)&v34,
-                                         (__int64)v32_.v32);
+                                    (__int64)v32_.v32);
     }
     else {
       v14[2] = GameData_200d078;
@@ -200,7 +200,7 @@ _QWORD* CmdBtlZoomIn_Unknown18(__int64* a1, __int64 a2)
     v5 = (_QWORD*)a1[20];
     if ((unsigned __int64)v5 >= a1[21]) {
       v6 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v35, (float*)&v34,
-                                        (__int64)v32_.v32);
+                                   (__int64)v32_.v32);
     }
     else {
       v5[2] = GameData_200d1f8;
@@ -257,7 +257,7 @@ LABEL_8:
     v24 = (_QWORD*)a1[20];
     if ((unsigned __int64)v24 >= a1[21]) {
       v17 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v35, (float*)&v34,
-                                         (__int64)v32_.v32);
+                                    (__int64)v32_.v32);
     }
     else {
       v24[2] = GameData_200d2f8;
@@ -280,8 +280,7 @@ LABEL_8:
         v34 = 1065353216;
         v35 = 0.0f;
         if ((unsigned __int64)v17 >= a1[21]) {
-          v23 = GameHr_10a0720(a1 + 19, &v35, (float*)&v34,
-                                    (__int64)v32_.v32);
+          v23 = GameHr_10a0720(a1 + 19, &v35, (float*)&v34, (__int64)v32_.v32);
           goto LABEL_68;
         }
         v17[2] = GameData_200d378;
@@ -370,8 +369,7 @@ game_combat_anonymous_CmdBtlZoomIn_Schedule_closure_Invoke(long double a1)
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
     LODWORD(a1) = 1045220557;
-    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
-                              a1);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, a1);
   }
   return result;
 }

@@ -278,8 +278,8 @@ LABEL_9:
   v27_.v28 = v27_.v27;
   v27_.v27[0] = GameData_2093750;
   v25_.v25[0] = GameData_2093750;
-  v19 = GameHr_9d0620(v18, (__int64)&v31, (__int64)v29_.v29,
-                           (__int64)v27_.v27, (__int64)v25_.v25);
+  v19 = GameHr_9d0620(v18, (__int64)&v31, (__int64)v29_.v29, (__int64)v27_.v27,
+                      (__int64)v25_.v25);
   if (v25_.v26 == v25_.v25) {
     v20 = 32;
   }
@@ -322,9 +322,9 @@ LABEL_36:
                    12LL * v23 + 4);
   }
   game_menu_1a06650((__int64)(v19 + 187),
-                      *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
-                                 8LL * *(unsigned __int16*)v24),
-                      1);
+                    *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
+                               8LL * *(unsigned __int16*)v24),
+                    1);
   return 12;
 }
 

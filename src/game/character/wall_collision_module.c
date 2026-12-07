@@ -790,7 +790,7 @@ void WallCollisionModule_1106aa0(float* a1, float a2, float a3, float a4)
             *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v24) = 0;
             game_14a0820(v24);
             GameHr_2b0((__int64)GameData_212c848[0], (__int64)v24,
-                            (__int64)&GameData_1f50948);
+                       (__int64)&GameData_1f50948);
             __cxa_guard_release_alt1((__int64)GameData_212c840);
           }
           v15 = *(_QWORD**)(*GameData_212c838 + 32);

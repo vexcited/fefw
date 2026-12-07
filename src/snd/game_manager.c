@@ -211,7 +211,7 @@ extern __int64 as_g_base_frame_counter;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64* GameData_212e248[2];
 __attribute__((swiftcall)) void Manager_120380(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD);
+                                               _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD, _QWORD,
                                              _QWORD);
@@ -7470,10 +7470,9 @@ __int64 GameManager_setupFields(__int64 a1)
   if ((result & 1) == 0) {
     LODWORD(v14[0]) = snd_fnd_calcCrc32("MultiBridge_FinalMix", 0);
     v3 = snd_data_findEffectData(v14);
-    Manager_120380((void*)(v14), *GameData_212e248[0],
-                       "FxMultiBridgeFinalMix",
-                       *(unsigned int*)(*(_QWORD*)(v3 + 8) + 16LL),
-                       *(unsigned int*)(*(_QWORD*)(v3 + 8) + 20LL), 3);
+    Manager_120380((void*)(v14), *GameData_212e248[0], "FxMultiBridgeFinalMix",
+                   *(unsigned int*)(*(_QWORD*)(v3 + 8) + 16LL),
+                   *(unsigned int*)(*(_QWORD*)(v3 + 8) + 20LL), 3);
     GameRoutine_112180(a1 + 528, v14);
     snd_setListenerSurround_100920("DEFAULT_FIELD");
     LODWORD(v14[0]) = snd_fnd_calcCrc32("DEFAULT_FIELD", 0);

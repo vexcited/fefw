@@ -63,7 +63,7 @@ __int64 SubExchangeMenuItem_Unknown25_185f7e0(__int64 a1)
   v3 = *(_QWORD*)(a1 + 152);
   if ((v2 & 1) != 0) {
     LegionPool_9377a0(*(_QWORD*)(*(_QWORD*)GameData_212cf80[0] + 8LL), v3,
-                       *(unsigned int*)(a1 + 40));
+                      *(unsigned int*)(a1 + 40));
     (*(void (**)(_QWORD))(**(_QWORD**)(a1 + 144) + 1112LL))(
         *(_QWORD*)(a1 + 144));
     return 2;

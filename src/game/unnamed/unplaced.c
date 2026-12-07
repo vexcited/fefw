@@ -30,8 +30,7 @@ __int64 GameHr_1515420();
 __int64 GameRoutine_1515490();
 __int64 GameRoutine_15154a0();
 __int64 GameHr_15154c0();
-__int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8,
-                            char);
+__int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
 __int64 GameHr_18e4620(__int64 result, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameHr_d55fd0(__int64, __int64);

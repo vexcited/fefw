@@ -27,7 +27,9 @@ extern __int64 fw_memory_g_heap_manager;
 unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 __int64 fs_Manager_a51b80(__int64 a1, __int64 a2);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 extern _UNKNOWN GameData_21fdd68;
 extern __int64 GameData_21fdd58;
@@ -57,8 +59,8 @@ char* fs_Manager_a51530(__int64 a1, char* a2)
       v7 = __cxa_guard_acquire((__int64)&GameData_21fdd68);
       result = a2;
       if (v7 != 0) {
-        GameHr_2b0((__int64)GameData_212dd70[0],
-                        (__int64)&GameData_21fdd50, (__int64)&GameData_1f50948);
+        GameHr_2b0((__int64)GameData_212dd70[0], (__int64)&GameData_21fdd50,
+                   (__int64)&GameData_1f50948);
         __cxa_guard_release((__int64)&GameData_21fdd68);
         result = a2;
       }
@@ -74,7 +76,8 @@ char* fs_Manager_a51530(__int64 a1, char* a2)
     v4 = result;
     *v3 = 7;
     v5 = strlen_plt(result);
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&GameData_21fdd50, v4, v5);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        (__int64)&GameData_21fdd50, v4, v5);
     if ((GameData_21fdd50 & 1) != 0) {
       return (const char*)GameData_21fdd60;
     }

@@ -14,7 +14,9 @@ __int64 DynamicRenderingTexture_576260(char*, __int64, _DWORD*, _DWORD*, int,
 __int64 GameHr_10f4050(__int64, unsigned __int8*);
 __int64 GameRoutine_112180(__int64, __int64);
 __int64 GameHr_14a1240(_QWORD*, __int64, __int64, __int64);
-__attribute__((swiftcall)) void _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(
+        PSEUDO_X8, _QWORD, _QWORD);
 extern const char GameData_1ac690d[];
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -284,7 +286,7 @@ __int64 game_592160(__int64 result, _QWORD* a2, __int64 a3)
         v21 = z_;
       }
       GameHr_5a0070((__int64)&v70_.v70, (__int64)&v76_.v76, (float)v20,
-                         (float)v21);
+                    (float)v21);
       v22 = v70_.v72;
       v23 = v70_.v74;
       v24 = v70_.v75;
@@ -363,7 +365,7 @@ __int64 game_592160(__int64 result, _QWORD* a2, __int64 a3)
         v36 = z_;
       }
       GameHr_5a0070((__int64)&v70_.v70, (__int64)&v76_.v76, (float)v35,
-                         (float)v36);
+                    (float)v36);
       v37 = v70_.v72;
       v38 = v70_.v74;
       v39 = v70_.v75;
@@ -447,7 +449,7 @@ __int64 game_592160(__int64 result, _QWORD* a2, __int64 a3)
       v50 = z_;
     }
     GameHr_5a0070((__int64)&v70_.v70, (__int64)&v76_.v76, (float)v49,
-                       (float)v50);
+                  (float)v50);
     v51 = v70_.v72;
     v52 = v70_.v74;
     v53 = v70_.v75;
@@ -899,7 +901,7 @@ __int64 game_604160(__int64 a1, __int64* a2, __int64 a3)
          1) == 0 &&
         __cxa_guard_acquire((__int64)&GameData_21a5408) != 0) {
       GameHr_2b0((__int64)GameRoutine_617d00, (__int64)&GameData_2166720,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release((__int64)&GameData_21a5408);
     }
     nn_os_LockMutex((__int64)&GameData_2166720);
@@ -1116,8 +1118,7 @@ __int64 game_604160(__int64 a1, __int64* a2, __int64 a3)
         v103 = 0;
         do {
           v104 = *(_QWORD*)&v178_.v179[2 * v103 + 13];
-          memcpy_plt(v101, *(_QWORD*)&v178_.v179[2 * v103++ + 1],
-                              v104);
+          memcpy_plt(v101, *(_QWORD*)&v178_.v179[2 * v103++ + 1], v104);
           v101 = (v101 + v104 + 255) & 0xFFFFFFFFFFFFFF00LL;
         } while (v103 < *(int*)(v80 + 376));
       }
@@ -1520,8 +1521,7 @@ __int64 game_606510(__int64 a1, __int64 a2, unsigned __int8* a3)
         *(_QWORD*)(a1 + 16), *((unsigned int*)a3 + 8),
         *((unsigned int*)a3 + 9));
   }
-  GameRoutine_6068b0(*(_QWORD*)(a1 + 16),
-                     GameHr_6034e0(*((_DWORD*)a3 + 1)),
+  GameRoutine_6068b0(*(_QWORD*)(a1 + 16), GameHr_6034e0(*((_DWORD*)a3 + 1)),
                      *(_QWORD*)(a1 + 8));
   ((void (*)(__int64, __int64, __int64, __int64, __int64))GameData_21a4420)(
       *(_QWORD*)(a1 + 16), GameData_1b331b8[a3[8]], GameData_1b331b8[a3[9]],
@@ -1740,15 +1740,13 @@ void game_14a20b0(__int64* a1)
                                     PSEUDO_REGISTER(float, "s0", "=w")),
                     v38 = COERCE_AS(__typeof__(v38),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
-                _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt((void*)(v42_.v42),
-                                    (__int64)GameData_1ac690d,
-                                    v10 + 64),
+                _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9__plt(
+                    (void*)(v42_.v42), (__int64)GameData_1ac690d, v10 + 64),
                     v29 = COERCE_AS(__typeof__(v29),
                                     PSEUDO_REGISTER(float, "s0", "=w")),
                     v38 = COERCE_AS(__typeof__(v38),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
-                GameHr_10f4050((__int64)(a1 + 7),
-                                    (unsigned __int8*)v42_.v42),
+                GameHr_10f4050((__int64)(a1 + 7), (unsigned __int8*)v42_.v42),
                     v29 = COERCE_AS(__typeof__(v29),
                                     PSEUDO_REGISTER(float, "s0", "=w")),
                     v38 = COERCE_AS(__typeof__(v38),

@@ -554,7 +554,7 @@ LABEL_64:
         *(_QWORD*)(v44 + 272) = 7;
         v45 = (__int64*)GameData_212d020[0];
         GameHr_a8c380(*(_QWORD*)(v42 + 40),
-                           *(_QWORD**)(*(_QWORD*)GameData_212d020[0] + 224LL)),
+                      *(_QWORD**)(*(_QWORD*)GameData_212d020[0] + 224LL)),
             v86 =
                 COERCE_AS(__typeof__(v86), PSEUDO_REGISTER(float, "s0", "=w"));
         v46 = *v45;

@@ -319,8 +319,7 @@ __int64 game_evt_demo_1156900(__int64 a1)
       }
       if (*(_BYTE*)(v27 + 129) == 1) {
         if (v20 <= 0x0.0p+0f) {
-          GameHr_11c4fc0(v26[5], (__int64)&v81_.v81, (__int64)&v84_.v84,
-                              v14);
+          GameHr_11c4fc0(v26[5], (__int64)&v81_.v81, (__int64)&v84_.v84, v14);
         }
         else {
           if ((v87_.v87 & 1) != 0) {

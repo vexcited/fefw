@@ -8,9 +8,8 @@ __attribute__((swiftcall)) void GambitCameraShakePower_Unknown3(PSEUDO_X8 x8_);
 
 __int64 GambitCameraShakePower_Dispatch(__int64 a1)
 {
-  return game_edea70(
-      *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 48) + 96LL) + 40LL),
-      *(float*)(a1 + 56), 0.1f);
+  return game_edea70(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 48) + 96LL) + 40LL),
+                     *(float*)(a1 + 56), 0.1f);
 }
 
 __attribute__((swiftcall)) void GambitCameraShakePower_Unknown3(PSEUDO_X8 x8_)

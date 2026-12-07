@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 llvm_libcxx_21_libcxx_include___functional_16fdbe0(__int64, __int64, char, __int64);
+__int64 llvm_libcxx_21_libcxx_include___functional_16fdbe0(__int64, __int64,
+                                                           char, __int64);
 extern _UNKNOWN GameData_1aac088;
 extern _UNKNOWN GameData_1ab8d4c;
 void* TradeShopTopMenuItem_Unknown4(__int64 a1);
@@ -55,7 +56,8 @@ __int64 TradeShopTopMenuItem_Unknown25(_QWORD* a1)
   else {
     v4 = v2;
   }
-  llvm_libcxx_21_libcxx_include___functional_16fdbe0(v4, v3, 0, (__int64)v7_.v7);
+  llvm_libcxx_21_libcxx_include___functional_16fdbe0(v4, v3, 0,
+                                                     (__int64)v7_.v7);
   if (v7_.v8 == v7_.v7) {
     v5 = 32;
     goto LABEL_10;

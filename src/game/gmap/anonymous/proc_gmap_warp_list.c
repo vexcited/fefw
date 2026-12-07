@@ -730,8 +730,7 @@ __int64* ProcGmapWarpList_168cf20(__int64* result)
                            *(_QWORD*)(game_GameModeData_instance_ + 48),
                            v56)) != 0 &&
                       *(int*)(v29 + 32) >= 1 &&
-                      (v30 = GameHr_9573e0(*v20, (*((__int64*)(v10))))) !=
-                          0) {
+                      (v30 = GameHr_9573e0(*v20, (*((__int64*)(v10))))) != 0) {
                     v31 = v30;
                     if ((unsigned __int64)v22 >= v52_.v54) {
                       v32 = v52_.v52;

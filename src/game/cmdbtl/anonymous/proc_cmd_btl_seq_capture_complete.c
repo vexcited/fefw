@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_character_1084940(_QWORD, _QWORD, float, long double, long double,
-                            long double);
+                               long double);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64
 game_cmdbtl_anonymous_ProcCmdBtlSeqCaptureComplete_SuccessPerformance1_closure_Invoke(
     __int64 result, __int64* a2, double a3, long double a4, long double a5,
     long double a6);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64 CmdBtlUnit_e7c3f0(__int64, int, __int16, float);
@@ -345,7 +345,8 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqCaptureComplete_SuccessPerformance1()
           DWORD1(v25) = -1027080192;
           *((_QWORD*)&v25 + 1) = *((_QWORD*)&v28 + 1);
           v115 = v25;
-          game_character_1085a10((void*)(&v112_.v112), v24 + 160, v116, &v115, 0),
+          game_character_1085a10((void*)(&v112_.v112), v24 + 160, v116, &v115,
+                                 0),
               v62 = COERCE_AS(__typeof__(v62),
                               PSEUDO_REGISTER(float, "s0", "=w")),
               v67 = COERCE_AS(__typeof__(v67),
@@ -758,8 +759,8 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqCaptureComplete_SuccessPerformance1()
               *((_QWORD*)&v89 + 1) = *((_QWORD*)&v92 + 1);
               v115 = v89;
               *(_OWORD*)v116 = v92;
-              game_character_1085a10((void*)(&v112_.v112), v72 + 160, v116, &v115,
-                                  0),
+              game_character_1085a10((void*)(&v112_.v112), v72 + 160, v116,
+                                     &v115, 0),
                   v62 = COERCE_AS(__typeof__(v62),
                                   PSEUDO_REGISTER(float, "s0", "=w")),
                   v67 = COERCE_AS(__typeof__(v67),

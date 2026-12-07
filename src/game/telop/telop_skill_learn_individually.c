@@ -79,12 +79,10 @@ GameRoutine_1780160_alt1(__int64* result, __int64, __int64,
                          unsigned __int64) __asm__("GameRoutine_1780160");
 __int64 GameRoutine_17644e0_alt1(__int64*, __int64, __int64,
                                  __int64) __asm__("game_telop_17644e0");
-__int64
-GameRoutine_1841190_alt1(__int64,
-                         unsigned __int8) __asm__("GameHr_1841190");
-__int64
-GameRoutine_1841470_alt1(__int64,
-                         unsigned __int8) __asm__("GameHr_1841470");
+__int64 GameRoutine_1841190_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1841190");
+__int64 GameRoutine_1841470_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1841470");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -101,9 +99,9 @@ __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 void GameRoutine_1374b10_alt1(__int64, int) __asm__("GameHr_1374b10");
-void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameHr_1378190");
-void GameRoutine_1765aa0_alt1(__int64*, __int64) __asm__("TelopSkillLearn_1765aa0");
+void GameRoutine_1378190_alt1(__int64, const char*) __asm__("GameHr_1378190");
+void GameRoutine_1765aa0_alt1(__int64*,
+                              __int64) __asm__("TelopSkillLearn_1765aa0");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void TelopSkillLearn_1765940_alt1(_QWORD*,
                                   __int64) __asm__("TelopSkillLearn_1765940");

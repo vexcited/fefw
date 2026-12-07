@@ -494,8 +494,7 @@ LABEL_40:
     v99_.v117 = 8;
     v99_.v103 = -65529;
     v99_.v104 = -65528;
-    v48 = task_a4dbe0(v47, "MID_Menu_Cause_ShortagePersonArg", 0,
-                             &v99_.v99);
+    v48 = task_a4dbe0(v47, "MID_Menu_Cause_ShortagePersonArg", 0, &v99_.v99);
     if (v48 != nullptr) {
       v49 = (__int64)v48;
       v50 = ui_LayoutAccessor_FindTextBox(v42, v45);

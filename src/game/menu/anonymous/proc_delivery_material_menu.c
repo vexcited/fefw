@@ -106,8 +106,7 @@ extern __int64* GameData_212ceb0;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20cde78[16];
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_6e3b50(__int64, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_1267e70();
 void __attribute__((noreturn)) GameRoutine_60a210();

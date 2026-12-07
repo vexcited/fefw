@@ -431,8 +431,7 @@ __int64 llvm_libcxx_21_libcxx_include___functional_87bf20(__int64 result,
       }
       v12 = v10 != 0 ? v11 : &GameData_1a9f09e;
       strcpy_plt((__int64)v31_.v31, v12);
-      strcpy((char*)v31_.v31 + strlen_plt((const char*)v31_.v31),
-             ":/");
+      strcpy((char*)v31_.v31 + strlen_plt((const char*)v31_.v31), ":/");
       strcat_plt((__int64)v31_.v31, v4);
       result = nn_fs_GetEntryType((__int64)&v30, (const char*)v31_.v31);
       if ((_DWORD)result == 0) {
@@ -544,16 +543,14 @@ __int64 llvm_libcxx_21_libcxx_include___functional_87bf20(__int64 result,
               LOBYTE(v31_.v36) = 0;
               *(_QWORD*)&v31_.v32 = 0;
               *(_QWORD*)((char*)&v31_.v32 + 7) = 0;
-              result =
-                  ((__int64 (*)(unsigned __int8*, __int64))GameHr_876070)(
-                      (unsigned __int8*)v31_.v31, v23 + 208);
+              result = ((__int64 (*)(unsigned __int8*, __int64))GameHr_876070)(
+                  (unsigned __int8*)v31_.v31, v23 + 208);
               if ((result & 1) != 0) {
                 v24 = *(_DWORD*)(v6 + 8);
                 if (((unsigned int)v31_.v32 & v24) == 0) {
                   LODWORD(v31_.v32) = v31_.v32 | v24;
                   GameHr_8759f0((unsigned __int8*)v31_.v31, v23 + 208);
-                  result =
-                      GameHr_6570d0(v2, *(_QWORD*)(v23 + 216), 0, 256);
+                  result = GameHr_6570d0(v2, *(_QWORD*)(v23 + 216), 0, 256);
                 }
               }
             }

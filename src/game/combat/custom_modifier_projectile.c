@@ -593,8 +593,7 @@ float game_combat_110daa0(__int64 a1, int8x16_t* a2, __int64 a3,
         LANES128(v30).n128_f32[2] = vmuls_lane_f32(v23, v25, 2) -
                                     (float)(v22 * LANES128(v25).n128_f32[0]);
         v52 = v30;
-        v10 = fmodf_plt(v10 + 0x1.3332200000000p+1f,
-                                  0x1.921fb60000000p+2f);
+        v10 = fmodf_plt(v10 + 0x1.3332200000000p+1f, 0x1.921fb60000000p+2f);
         ++v21;
         v9 = vaddq_f32(v49, v52);
         LANES128(v9).n128_f32[1] =

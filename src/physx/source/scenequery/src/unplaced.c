@@ -192,9 +192,8 @@ __int64 physx_source_scenequery_src_308470(__int64 a1, unsigned int a2)
   v51 = v21 * (float)((float)(0x1.0000000000000p+0f - v34) - v36);
   v66 = v22 * (float)((float)(0x1.0000000000000p+0f - v34) - v30);
   v67 = v4[11] + v37;
-  v52 =
-      fabsf_plt(LANES128(v13).n128_f32[0] *
-                          (float)((float)(0x1.0000000000000p+0f - v30) - v36));
+  v52 = fabsf_plt(LANES128(v13).n128_f32[0] *
+                  (float)((float)(0x1.0000000000000p+0f - v30) - v36));
   v53 = v52 + fabsf_plt(v49);
   v54 = v53 + fabsf_plt(v48);
   v55 = fabsf_plt(v50);

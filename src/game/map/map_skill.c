@@ -90,7 +90,7 @@ void game_map_MapSkill_TryPutTerrain_lambda0_Invoke_9129a0(__int64 a1, int* a2,
   v21 = *GameData_212cfb8[0];
   do {
     v22 = game_map_7c91c0(*(_QWORD*)(v21 + 16), v4, v6, v7,
-                             *(_QWORD*)(*(_QWORD*)(v17 + 664) + v19));
+                          *(_QWORD*)(*(_QWORD*)(v17 + 664) + v19));
     --v18;
     v19 += 16;
     v20 |= v22;
@@ -175,7 +175,7 @@ void game_map_MapSkill_TryPutTerrain_lambda0_Invoke_912c40(__int64 a1,
   v20 = *GameData_212cfb8[0];
   do {
     v21 = game_map_7c91c0(*(_QWORD*)(v20 + 16), v3, v5, v6,
-                             *(_QWORD*)(*(_QWORD*)(v16 + 664) + v18));
+                          *(_QWORD*)(*(_QWORD*)(v16 + 664) + v18));
     --v17;
     v18 += 16;
     v19 |= v21;

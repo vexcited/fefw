@@ -26,8 +26,7 @@ __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure_Invoke_alt1(
 __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure0_Invoke(
     __int64 result);
 __int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameHr_1953c40");
-__int64 GameRoutine_1954030_alt1(__int64,
-                                 __int64) __asm__("GameHr_1954030");
+__int64 GameRoutine_1954030_alt1(__int64, __int64) __asm__("GameHr_1954030");
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

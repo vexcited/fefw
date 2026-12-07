@@ -120,7 +120,9 @@ __int64 game_cutscene_181acc0(__int64 result);
 __int64 game_gameui_19adee0(_QWORD);
 __int64 GameHr_19ae080(_QWORD);
 __int64 GameHr_19ae900(__int64 result, int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 fs_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_867df0(_QWORD);
@@ -964,8 +966,9 @@ __int64 Seq_11cc900(__int64 result)
                         v33 =
                             (unsigned __int64)(unsigned __int8)v116_.v116 >> 1;
                       }
-                      v34 =
-                          (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v113_.v113, v32, v33);
+                      v34 = (__int64*)
+                          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                              &v113_.v113, v32, v33);
                       v35 = *v34;
                       v36 = v34[1];
                       v37 = (char*)v34[2];
@@ -1087,8 +1090,9 @@ __int64 Seq_11cc900(__int64 result)
                           else {
                             v73 = *(_QWORD*)(v2 + 704);
                           }
-                          v34 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v100_.v100, v72,
-                                                              v73);
+                          v34 = (__int64*)
+                              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                                  &v100_.v100, v72, v73);
                           if ((*(_BYTE*)(v2 + 720) & 1) != 0 &&
                               *(_QWORD*)(v2 + 736) != 0) {
                             v74 = 128;
@@ -1121,8 +1125,7 @@ __int64 Seq_11cc900(__int64 result)
                           GameData_21d92e0 = 7;
                           game_GameView_Update(v34);
                         }
-                        GameHr_11d1190(
-                            *(_QWORD*)(*(_QWORD*)(v2 + 656) + 8LL));
+                        GameHr_11d1190(*(_QWORD*)(*(_QWORD*)(v2 + 656) + 8LL));
                         v79 = GameHr_11d1340(
                             *(_QWORD*)(*(_QWORD*)(v2 + 656) + 8LL));
                         v81 = game_ProcFadeView_instance_;
@@ -1167,8 +1170,8 @@ __int64 Seq_11cc900(__int64 result)
                               2u;
                         }
                         GameHr_1366ac0((void*)(&v100_.v100),
-                                            "Layout/Common.arc",
-                                            "Common_MovieCaption");
+                                       "Layout/Common.arc",
+                                       "Common_MovieCaption");
                         v85 = v100_.v100;
                         v86 = *(_QWORD*)(v2 + 160);
                         *(_OWORD*)&v100_.v100 =
@@ -1301,8 +1304,9 @@ __int64 Seq_11cc900(__int64 result)
                       else {
                         v50 = v104_.v105;
                       }
-                      v34 =
-                          (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v100_.v100, v49, v50);
+                      v34 = (__int64*)
+                          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                              &v100_.v100, v49, v50);
                       if (*(_DWORD*)(v2 + 664) != 0 ||
                           ((LOBYTE(v100_.v100) & 1) == 0
                                ? (v52 = (char*)&v100_.v100 + 1)
@@ -1310,10 +1314,8 @@ __int64 Seq_11cc900(__int64 result)
                            v52 != nullptr &&
                                (v53 = *snd_g_fileIndex_ptr[0],
                                 v54 = strlen(v52),
-                                ((unsigned __int8)(v34 = (__int64*)
-                                                       fs_6360e0(
-                                                           v53, v52, v54, 0,
-                                                           0)) &
+                                ((unsigned __int8)(v34 = (__int64*)fs_6360e0(
+                                                       v53, v52, v54, 0, 0)) &
                                  1) != 0))) {
                         v34 = (__int64*)(v2 + 696);
                         if ((__int64*)(v2 + 696) != &v104_.v104) {

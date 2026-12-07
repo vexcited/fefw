@@ -5,8 +5,7 @@
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 __int64 SpineFace_Unknown2(__int64 result);
-__attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, __int64*,
-                                                    __int64);
+__attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, __int64*, __int64);
 __int64 AssetTableFile_7e9d00(__int64, __int64, __int64*);
 __int64 GameHr_1916dd0(__int64, int, __int64, float, __int64, char);
 __int64 GameHr_19170a0(__int64 result, __int64);
@@ -254,8 +253,8 @@ void SpineFace_1027910(__int64 a1)
     std___1___shared_weak_count___release_weak_alt1(v8);
   }
   spine_190bad0((void*)(&v18_.v18),
-                      (__int64*)*game_spine_g_resource_releaser_ptr,
-                      (__int64)&v20_.v20);
+                (__int64*)*game_spine_g_resource_releaser_ptr,
+                (__int64)&v20_.v20);
   v13 = v18_.v18;
   v14 = v18_.v19;
   v15 = *(_QWORD*)(a1 + 176);
@@ -309,8 +308,7 @@ void SpineFace_1027c80(__int64 a1)
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v2 = *(_QWORD*)(a1 + 168);
   if (*(_BYTE*)(v2 + 1041) == 1) {
-    GameHr_1916dd0(v2, 0, (__int64)"Motion_Idle", 0x1.99999a0000000p-4f,
-                        11, 1),
+    GameHr_1916dd0(v2, 0, (__int64)"Motion_Idle", 0x1.99999a0000000p-4f, 11, 1),
         v4 = COERCE_AS(__typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     GameHr_19170a0(*(_QWORD*)(a1 + 168), (__int64)"AHoodOff"),
@@ -343,7 +341,7 @@ void SpineFace_1027c80(__int64 a1)
                        __typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         GameHr_1916dd0(*(_QWORD*)(a1 + 168), 0, (__int64)"Motion_Idol",
-                            0x1.0000000000000p-1f, 11, 0),
+                       0x1.0000000000000p-1f, 11, 0),
             v4 = COERCE_AS(__typeof__(v4),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v8 = Pane_58f8a0(v7),

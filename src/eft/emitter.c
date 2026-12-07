@@ -14,8 +14,7 @@ extern __int64 (*gfx_light_Actor_vtable[])();
 extern __int64 eft_g_effectSystem;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 Emitter_Destructor(__int64 a1);
-__int64 GameRoutine_c53460_alt1(__int64**,
-                                _QWORD*) __asm__("GameHr_c53460");
+__int64 GameRoutine_c53460_alt1(__int64**, _QWORD*) __asm__("GameHr_c53460");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

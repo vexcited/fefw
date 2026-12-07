@@ -21,8 +21,7 @@ __int64 RouteNavMesh_fe6b60_alt1(_QWORD* a1, __int64 a2,
                                  __n128 a3) __asm__("RouteNavMesh_fe6b60");
 __int64 GameRoutine_268800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_634d80(__int64, __int64);
-__int64 GameRoutine_fe7900_alt1(__int64 result,
-                                float) __asm__("GameHr_fe7900");
+__int64 GameRoutine_fe7900_alt1(__int64 result, float) __asm__("GameHr_fe7900");
 __int64 GameHr_fe7ea0(_QWORD);
 __int64 game_zview_fe7fa0(_QWORD, _QWORD, _QWORD);
 __int64 dtFreeNavMesh(__int64 result);
@@ -48,8 +47,7 @@ extern __int64 (*fs_Memory_vtable_ptr)();
 extern __int64* snd_g_fileIndex_ptr[2];
 extern __int64 GameData_220f8b0;
 extern __int64 game_script_hub_g_frame_counter;
-unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char,
-                                    int);
+unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_fe74e0(void);
 __int64 RouteNavMesh_Destructor(__int64 a1);
@@ -762,8 +760,8 @@ void RouteNavMesh_fe7820(_QWORD* a1, __int64 a2)
     a1[3] = 0;
   }
   v8 = snd_g_fileIndex_ptr[0];
-  if ((fs_6360e0(*snd_g_fileIndex_ptr[0], *(_QWORD*)a2,
-                          *(_QWORD*)(a2 + 8), 0, 0) &
+  if ((fs_6360e0(*snd_g_fileIndex_ptr[0], *(_QWORD*)a2, *(_QWORD*)(a2 + 8), 0,
+                 0) &
        1) != 0) {
     v9 = *(_QWORD*)a2;
     v10 = *(_QWORD*)(a2 + 8);

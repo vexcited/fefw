@@ -5,7 +5,7 @@
 __int64 ElementRenderer_a75e00_alt1(_QWORD, _QWORD,
                                     _QWORD) __asm__("ElementRenderer_a75e00");
 __int64 gfx_render_a72660(__int64 result, int, __int64, __int64, __int64,
-                           __int64);
+                          __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(

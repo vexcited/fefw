@@ -26,7 +26,8 @@ __int64 ProcRouteMenu_Unknown88(_QWORD* a1);
 __attribute__((swiftcall)) void
 GameRoutine_1572980_alt1(PSEUDO_X8, __int64*,
                          __int64*) __asm__("GameRoutine_1572980");
-__int64 GameRoutine_16cd870_alt1(_DWORD*) __asm__("EquipUnitSelectMenu_16cd870");
+__int64
+GameRoutine_16cd870_alt1(_DWORD*) __asm__("EquipUnitSelectMenu_16cd870");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Manager_136afb0(__int64, unsigned int, _BYTE*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

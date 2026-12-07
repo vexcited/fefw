@@ -39,8 +39,8 @@ __int64 GameRoutine_190200_alt1(__int64, char*) __asm__("GameHr_190200");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) snd_a36650();
 __int64 GroupCtrl_111080(__int64 a1, char* a2);
@@ -102,8 +102,7 @@ __int64 GroupCtrl_ec280(__int64 a1, __int64 a2, __int64 a3)
       v19 = GameRoutine_119020(v18);
       VibrationGroup_13e780(v19, a2);
       GameHr_190200(*(_QWORD*)(a1 + 56) + 48LL * *(int*)(a1 + 80), a2);
-      GameHr_190200(*(_QWORD*)(a1 + 56) + 48LL * *(int*)(a1 + 80) + 24,
-                         a3);
+      GameHr_190200(*(_QWORD*)(a1 + 56) + 48LL * *(int*)(a1 + 80) + 24, a3);
       LODWORD(v33_.v33) = snd_fnd_calcCrc32(a3, 0);
       v20 = snd_data_findFieldData(&v33_.v33);
       if (v20 != 0) {

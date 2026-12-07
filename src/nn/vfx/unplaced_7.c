@@ -1235,8 +1235,7 @@ LABEL_145:
     v226 = *(_QWORD*)(a1 + 56);
     result = GameHr_5fcb50(*(_QWORD*)(a1 + 32));
     if (result != 0) {
-      memcpy_plt(result + v226, *(_QWORD*)(a1 + 768),
-                          *(_QWORD*)(a1 + 776));
+      memcpy_plt(result + v226, *(_QWORD*)(a1 + 768), *(_QWORD*)(a1 + 776));
       v227 = *(_QWORD*)(a1 + 32);
       GameHr_5fcb80(v227, *(_QWORD*)(a1 + 56), *(_QWORD*)(a1 + 776));
       result = GameRoutine_5fcb70(v227);

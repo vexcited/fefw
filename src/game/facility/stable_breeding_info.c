@@ -130,8 +130,7 @@ extern _UNKNOWN* GameData_2090160;
 extern char GameData_1a9f09e;
 unsigned __int8* Unit_931120_alt1(unsigned __int8*) __asm__("Unit_931120");
 void GameHr_1585490(__int64*, unsigned __int16*, char);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
@@ -664,8 +663,8 @@ __int64 StableBreedingInfo_16bede0(__int64 a1, __int64 a2, __int64 a3)
   *(_QWORD*)(v6 + 152) = a2;
   *(_QWORD*)(v6 + 160) = a3;
   *(_QWORD*)v6 = game_facility_anonymous_ProcStableBreedingResult_vtable;
-  return ProcInst_657850(v6, &GameData_22627e8, "ProcStableBreedingResult",
-                            1, a1);
+  return ProcInst_657850(v6, &GameData_22627e8, "ProcStableBreedingResult", 1,
+                         a1);
 }
 
 __int64 StableBreedingInfo_Destructor(__int64 a1)

@@ -8,10 +8,10 @@ __int64* GameRoutine_6430c0(__int64* result, unsigned __int64);
 __int64 _ZNSt3__16localeaSERKS0__plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameRoutine_639910(char*, _QWORD*);
-__int64 GameHr_639a90(unsigned int, __int64, unsigned __int64,
-                           unsigned __int64, char);
+__int64 GameHr_639a90(unsigned int, __int64, unsigned __int64, unsigned __int64,
+                      char);
 __int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
-                           unsigned __int64, __int64);
+                      unsigned __int64, __int64);
 __int64 GameRoutine_63b800(__int64, __int64, unsigned __int8*, __int64,
                            unsigned __int8*, __int64, __int64,
                            unsigned __int64);
@@ -67,8 +67,9 @@ __int64 GameHr_63b800(__int64, __int64, unsigned __int8*, int, unsigned __int8*,
                       char, __int64, unsigned __int64);
 __int64 GameHr_63c1a0(unsigned __int8*, __int64, __int64, __int64,
                       unsigned __int64, __int64 (*)(_QWORD));
-__int64 GameRoutine_1a0a240_alt1(__int64,
-                                 __int64) __asm__("_ZNSt3__16localeaSERKS0__plt");
+__int64
+GameRoutine_1a0a240_alt1(__int64,
+                         __int64) __asm__("_ZNSt3__16localeaSERKS0__plt");
 __int64 fs_63b1a0_alt1(__int64, unsigned __int64, int) __asm__("fs_63b1a0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
@@ -1130,8 +1131,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
         return (unsigned __int64)++result;
       }
       if (v4 <= 0xFFFFFFF5) {
-        GameHr_638240(
-            "The argument index starts with an invalid character");
+        GameHr_638240("The argument index starts with an invalid character");
       }
       if (a2 - result <= 9) {
         v8 = a2;
@@ -1189,7 +1189,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
             }
           LABEL_34:
             GameHr_638240("Using manual argument numbering in automatic "
-                               "argument numbering mode");
+                          "argument numbering mode");
           }
         }
         result = v9;
@@ -1205,7 +1205,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
   if (v7 != 0) {
     if (v7 == 1) {
       GameHr_638240("Using automatic argument numbering in manual "
-                         "argument numbering mode");
+                    "argument numbering mode");
     }
   }
   else {
@@ -1266,7 +1266,7 @@ __int64 fs_638a60(__int64 a1, char a2)
   }
   v16 = GameHr_639910_pair((char*)&v11_.v11, v6);
   result = GameHr_639a90(a2 & 1, (__int64)v6, (unsigned __int64)v16,
-                              (unsigned __int64)(v16 >> 64), 0);
+                         (unsigned __int64)(v16 >> 64), 0);
 LABEL_7:
   *v6 = result;
   return result;
@@ -1633,9 +1633,9 @@ LABEL_38:
                                   v49, (__int64 (*)(_QWORD))GameHr_63c3f0);
   }
   else {
-    return (_QWORD*)GameHr_639dc0(
-        (__int64)v16, v54 - (_QWORD)v16, v36,
-        v48 | (unsigned int)a3 & 0xFFFFFF00 | v46, v49, v54 - (_QWORD)v16);
+    return (_QWORD*)GameHr_639dc0((__int64)v16, v54 - (_QWORD)v16, v36,
+                                  v48 | (unsigned int)a3 & 0xFFFFFF00 | v46,
+                                  v49, v54 - (_QWORD)v16);
   }
 }
 

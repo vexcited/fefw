@@ -371,11 +371,10 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
                     (float)(v39 * v21)) -
             (float)(v40 * v22);
       v45 = 0x1.0000000000000p+0f /
-            sqrtf_plt(
-                (float)((float)((float)(PSEUDO_UNFUSED(v42 * v42)) +
-                                (float)(v41 * v41)) +
-                        (float)(v43 * v43)) +
-                (float)(v44 * v44));
+            sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v42 * v42)) +
+                                      (float)(v41 * v41)) +
+                              (float)(v43 * v43)) +
+                      (float)(v44 * v44));
       v13 = v45 * v41;
       v14 = v45 * v42;
       v15 = v45 * v43;
@@ -518,8 +517,8 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
         v157 = v96;
         v111 = 0x1.0000000000000p+0f /
                sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v97 * v97)) +
-                                           (float)(v96 * v96)) +
-                                   (float)(v98 * v98));
+                                 (float)(v96 * v96)) +
+                         (float)(v98 * v98));
         v105 = v98 * v111;
         v155 = v154 * v111;
         v158 = v157 * v111;
@@ -671,12 +670,11 @@ LABEL_48:
                          (float)(v129 * v22)) +
                  (float)(v128 * v14)) +
          (float)(v130 * v15);
-  v135 =
-      0x1.0000000000000p+0f /
-      sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v132 * v132)) +
-                                          (float)(v131 * v131)) +
-                                  (float)(v133 * v133)) +
-                          (float)(v134 * v134));
+  v135 = 0x1.0000000000000p+0f /
+         sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v132 * v132)) +
+                                   (float)(v131 * v131)) +
+                           (float)(v133 * v133)) +
+                   (float)(v134 * v134));
   v136 = v169_.v171 + v169_.v171;
   v137 = v169_.v170 + v169_.v170;
   v138 = v131 * v135;

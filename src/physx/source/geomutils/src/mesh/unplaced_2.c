@@ -378,9 +378,8 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
   }
   v48 = fabsf_plt(v37);
   v49 = *(float*)(a1 + 448);
-  v50 =
-      (float)(PSEUDO_UNFUSED(fabsf_plt(v38) * *(float*)(a1 + 452))) +
-      (float)(v48 * v49);
+  v50 = (float)(PSEUDO_UNFUSED(fabsf_plt(v38) * *(float*)(a1 + 452))) +
+        (float)(v48 * v49);
   v51 = v50 + (float)(fabsf_plt(v39) * *(float*)(a1 + 456));
   v52 = v51 - v46;
   v53 = (float)-v51 - v47;
@@ -628,8 +627,7 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
         }
         v117 = fabsf_plt(0x0.0p+0f);
         v118 = *(float*)(a1 + 448);
-        v119 = (float)(PSEUDO_UNFUSED(fabsf_plt(-v110) *
-                                      *(float*)(a1 + 452))) +
+        v119 = (float)(PSEUDO_UNFUSED(fabsf_plt(-v110) * *(float*)(a1 + 452))) +
                (float)(v117 * v118);
         v120 = v119 + (float)(fabsf_plt(v109) * *(float*)(a1 + 456));
         v121 = (float)-v120 - v116;
@@ -710,8 +708,7 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
           v134 = (float)(PSEUDO_UNFUSED(fabsf_plt(0x0.0p+0f) *
                                         *(float*)(a1 + 452))) +
                  (float)(v132 * v133);
-          v135 =
-              v134 + (float)(fabsf_plt(-v125) * *(float*)(a1 + 456));
+          v135 = v134 + (float)(fabsf_plt(-v125) * *(float*)(a1 + 456));
           v136 = (float)-v135 - v131;
           v137 = v135 - v130;
           v138 = (float)(v135 - v130) >= 0x0.0p+0f & v136 <= 0x0.0p+0f;
@@ -821,11 +818,9 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
         }
         v158 = fabsf_plt(-v109);
         v159 = *(float*)(a1 + 448);
-        v160 = (float)(PSEUDO_UNFUSED(fabsf_plt(v125) *
-                                      *(float*)(a1 + 452))) +
+        v160 = (float)(PSEUDO_UNFUSED(fabsf_plt(v125) * *(float*)(a1 + 452))) +
                (float)(v158 * v159);
-        v161 = v160 +
-               (float)(fabsf_plt(0x0.0p+0f) * *(float*)(a1 + 456));
+        v161 = v160 + (float)(fabsf_plt(0x0.0p+0f) * *(float*)(a1 + 456));
         v162 = (float)-v161 - v157;
         v163 = v161 - v156;
         v164 = (float)(v161 - v156) >= 0x0.0p+0f & v162 <= 0x0.0p+0f;

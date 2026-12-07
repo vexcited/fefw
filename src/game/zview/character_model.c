@@ -183,12 +183,11 @@ __int64
 HubCharacterNatives_ceebc0_alt1(__int64) __asm__("HubCharacterNatives_ceebc0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-bool GameRoutine_d2d740_alt1(signed int,
-                             signed int) __asm__("GameHr_d2d740");
+bool GameRoutine_d2d740_alt1(signed int, signed int) __asm__("GameHr_d2d740");
 bool nn_g3d_5eb5c0_alt1(__int64, float32x4_t*) __asm__("nn_g3d_5eb5c0");
 double GameHr_d1cbc0(__int64, int);
-float GameRoutine_d2d9c0_alt1(__int64, __int64,
-                              float) __asm__("llvm_libcxx_21_libcxx_include___memory_d2d9c0");
+float GameRoutine_d2d9c0_alt1(__int64, __int64, float) __asm__(
+    "llvm_libcxx_21_libcxx_include___memory_d2d9c0");
 int __cxa_guard_acquire_alt2(__int64) __asm__("__cxa_guard_acquire");
 void CharacterModel_d1a690_alt1(__int64, unsigned int, __int64, __int64,
                                 int) __asm__("CharacterModel_d1a690");

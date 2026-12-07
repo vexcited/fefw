@@ -30,8 +30,8 @@ __int64 BlacksmithMenuItem_Item_Unknown25(__int64 a1)
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1) & 1) == 0) {
     return 1;
   }
-  GameHr_1875d20(*(_QWORD*)(a1 + 8), *(_QWORD*)(a1 + 112),
-                      *(_DWORD*)(a1 + 40), (_QWORD*)(a1 + 96));
+  GameHr_1875d20(*(_QWORD*)(a1 + 8), *(_QWORD*)(a1 + 112), *(_DWORD*)(a1 + 40),
+                 (_QWORD*)(a1 + 96));
   return 9;
 }
 

@@ -805,7 +805,8 @@ __int64 GameHr_19e85e0(__int64 a1)
           if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
             v23 = 56;
           }
-          _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v23, (_QWORD)(v13));
+          _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+              *(_QWORD*)GameData_212bf68 + v23, (_QWORD)(v13));
         }
         v13 = (char*)v22;
         if (v15 == nullptr) {
@@ -854,8 +855,7 @@ __int64 GameHr_19e85e0(__int64 a1)
                         }
                       }
                       v50 = 0;
-                      GameHr_149e6e0(*(_QWORD*)GameData_2131520, v29,
-                                          &v50);
+                      GameHr_149e6e0(*(_QWORD*)GameData_2131520, v29, &v50);
                     }
                   }
                   break;
@@ -871,8 +871,8 @@ __int64 GameHr_19e85e0(__int64 a1)
             if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
               v43 = 56;
             }
-            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v43,
-                                (_QWORD)(v13));
+            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+                *(_QWORD*)GameData_212bf68 + v43, (_QWORD)(v13));
           }
           goto LABEL_69;
         }
@@ -2209,7 +2209,7 @@ __int64 GameHr_19f0a40(__int64 a1)
   *(_QWORD*)(v4 + 1056) = GameData_2125b28;
   BasicMenuCursor_16de1f0(v4, 1, 0);
   ProcInst_657850(v4, GameData_212c730, "ProcDeleteAnimalMenu", 1,
-                     *(_QWORD*)(a1 + 16));
+                  *(_QWORD*)(a1 + 16));
   v9 = *(_QWORD**)(v4 + 256);
   v8 = *(_QWORD**)(v4 + 264);
   *(_QWORD*)(v4 + 336) = 0;
@@ -3470,8 +3470,8 @@ __int64 GameHr_1a071f0(__int64 a1, char* a2, __int64 a3)
     else {
       v7 = 1;
     }
-    GameHr_a51e10(*GameData_212c738[0] + 14704, 0,
-                       *(unsigned int*)(a3 + 60), v7);
+    GameHr_a51e10(*GameData_212c738[0] + 14704, 0, *(unsigned int*)(a3 + 60),
+                  v7);
     v8 = *v6;
     v9 = *(_QWORD*)(a3 + 32);
     v13_.v16 = -1;

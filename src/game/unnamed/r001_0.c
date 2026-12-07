@@ -36,8 +36,9 @@ __int64 _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(_QWORD);
 __int64 _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 strncpy_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(long double, float, long double, long double,
-                            long double);
+__int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(long double, float,
+                                                   long double, long double,
+                                                   long double);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_59ed60(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -1157,7 +1158,8 @@ __int64 GameHr_635680(__int64 result, __int64* a2, __int64 a3)
       v8 = *v4;
       _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(*v4 + 696LL);
       v9 = *(_DWORD*)(v8 + 656);
-      result = _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(v8 + 696);
+      result =
+          _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(v8 + 696);
       if ((v9 & 2) != 0) {
         break;
       }
@@ -1169,7 +1171,8 @@ __int64 GameHr_635680(__int64 result, __int64* a2, __int64 a3)
       v10 = *v3;
       _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(*v3 + 696LL);
       v11 = *(_DWORD*)(v10 + 656);
-      result = _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(v10 + 696);
+      result = _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(v10 +
+                                                                           696);
       if ((v11 & 2) == 0) {
         v12 = *v4;
         *v4++ = *v3;
@@ -2936,7 +2939,8 @@ __int64 GameHr_7394a0(__int64 a1, long double a2)
     goto LABEL_32;
   }
   v11 = (unsigned int*)*GameData_212cfd8[0];
-  result = game_map_IRoute_TryGetEncountPos(*GameData_212cfd8[0] + 24, &v23, &v22, result);
+  result = game_map_IRoute_TryGetEncountPos(*GameData_212cfd8[0] + 24, &v23,
+                                            &v22, result);
   if ((result & 1) == 0) {
     goto LABEL_32;
   }

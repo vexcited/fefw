@@ -66,8 +66,8 @@ __int64 ProcCmdBtlSeq_e663e0(__int64 result);
 __int64 ProcCmdBtlSeq_e66ca0_alt1() __asm__("ProcCmdBtlSeq_e66ca0");
 __int64 game_cmdbtl_anonymous_ProcCmdBtlSeq_CheckOverTurn_closure_Invoke();
 __int64 ProcCmdBtlSeq_Unknown8_alt1() __asm__("ProcCmdBtlSeq_Unknown8");
-__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8,
-                                                    __int64(__fastcall*)());
+__attribute__((swiftcall)) void
+game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, __int64(__fastcall*)());
 __int64 CmdBtlDispos_f35040_alt1(__int64 result) __asm__("CmdBtlDispos_f35040");
 __int64
 CmdBtlSkipInput_1006910_alt1(__int64 result) __asm__("CmdBtlSkipInput_1006910");
@@ -387,8 +387,8 @@ __int64 ProcCmdBtlSeq_e640e0()
 __int64 ProcCmdBtlSeq_e64240(__int64 result)
 {
   if (GameData_21d3f90 != 0) {
-    return GameHr_eacc20(
-        result, 3, *(unsigned int*)(*GameData_212ea58 + 612), 0xFFFFFFFFLL);
+    return GameHr_eacc20(result, 3, *(unsigned int*)(*GameData_212ea58 + 612),
+                         0xFFFFFFFFLL);
   }
   return result;
 }
@@ -442,8 +442,8 @@ LABEL_9:
 __int64 ProcCmdBtlSeq_e64340(__int64 result)
 {
   if (GameData_21d3f90 != 0) {
-    return GameHr_eacc20(
-        result, 4, *(unsigned int*)(*GameData_212ea58 + 612), 0xFFFFFFFFLL);
+    return GameHr_eacc20(result, 4, *(unsigned int*)(*GameData_212ea58 + 612),
+                         0xFFFFFFFFLL);
   }
   return result;
 }
@@ -624,8 +624,8 @@ LABEL_18:
 __int64 ProcCmdBtlSeq_e64680(__int64 result)
 {
   if (GameData_21d3f90 != 0) {
-    return GameHr_eacc20(
-        result, 5, *(unsigned int*)(*GameData_212ea58 + 612), 0xFFFFFFFFLL);
+    return GameHr_eacc20(result, 5, *(unsigned int*)(*GameData_212ea58 + 612),
+                         0xFFFFFFFFLL);
   }
   return result;
 }
@@ -1406,8 +1406,7 @@ unsigned __int64 ProcCmdBtlSeq_e65320(unsigned __int64 result)
     GameHr_9b11a0(GameData_21f61c0, (unsigned __int64*)&v9_.v9, v8);
     v9_.v10 = &GameData_1aa16de;
     v9_.v9 = game_HashString_alt1((__int64)&GameData_1aa16de);
-    result =
-        GameHr_9b11a0(GameData_21f61c0, (unsigned __int64*)&v9_.v9, 1u);
+    result = GameHr_9b11a0(GameData_21f61c0, (unsigned __int64*)&v9_.v9, 1u);
     if (*(_BYTE*)(v1 + 219) == 1) {
       v9_.v10 = &GameData_1a95a42;
       result = game_HashString_alt1((__int64)&GameData_1a95a42);
@@ -2046,7 +2045,8 @@ void ProcCmdBtlSeq_e65e00(__int64 a1)
         }
       LABEL_26:
         v10 = a1;
-        game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v37_.v37), (__int64 (*)())v9);
+        game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v37_.v37),
+                                               (__int64 (*)())v9);
         if (v37_.v37 == v37_.v38) {
           v11 = 0;
         }

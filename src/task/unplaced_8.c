@@ -341,8 +341,7 @@ __int64 task_a4dbe0(__int64 a1, char* a2, char a3, void* a4)
     return (__int64)msg_MessageManager_empty_text_;
   }
   i_.i = (unsigned __int64*)a2;
-  if (GameHr_a542c0((_QWORD*)(a1 + 14648), (const char**)&i_.i) ==
-      nullptr) {
+  if (GameHr_a542c0((_QWORD*)(a1 + 14648), (const char**)&i_.i) == nullptr) {
     return (__int64)msg_MessageManager_empty_text_;
   }
   v8 = Registration_a50100((__int64*)(a1 + 15176), a2, (__int64)"Section");
@@ -1240,8 +1239,7 @@ LABEL_53:
           v135 = (char*)v19 + 9;
         }
         *(_QWORD*)v251_.v251 = v135;
-        v136 = GameHr_a542c0((_QWORD*)(v134 + 14648),
-                                  (const char**)v251_.v251);
+        v136 = GameHr_a542c0((_QWORD*)(v134 + 14648), (const char**)v251_.v251);
         if (v136 != nullptr && (v137 = v136[5]) != 0) {
           v138 = Registration_a50100((__int64*)(v134 + 15176), v135,
                                      (__int64)"Section");
@@ -2057,8 +2055,7 @@ __attribute__((swiftcall)) void task_17d7840(PSEUDO_X8 x8_, signed int a1,
     else {
       v13 = 32;
     }
-    memset_plt((__int64)&v46[v10], v13,
-                        (unsigned int)(~(int)v10 + v9) + 1LL);
+    memset_plt((__int64)&v46[v10], v13, (unsigned int)(~(int)v10 + v9) + 1LL);
     v14 = v9;
   }
   v16 = v14;

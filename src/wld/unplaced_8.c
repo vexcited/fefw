@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameHr_a81a70(__int64, unsigned __int64);
 __int64 GameHr_c74bc0(__int64, _QWORD*, _QWORD*, int);
 __int64 GrassObject_c75f90(_QWORD*, long double*, __int64, __int64);
@@ -1463,8 +1465,7 @@ LABEL_170:
                   if (*(_BYTE*)(v244 + 20) == 2 && *(int*)(v244 + 16) >= 1) {
                     v245 = **(_QWORD**)(v244 + 8);
                     v246 = strlen((const char*)(v245 + 2));
-                    if ((unsigned int)GameHr_a81a70(v245 + 2, v246) ==
-                        v435) {
+                    if ((unsigned int)GameHr_a81a70(v245 + 2, v246) == v435) {
                       break;
                     }
                   }
@@ -1706,14 +1707,14 @@ LABEL_170:
     *(_DWORD*)((char*)&v462_.v462 + 1) = 1935766087;
     strcpy((char*)&v462_.v462 + 4, "ss: ");
     v297 = (*a3)[2 * v446];
-    if (*(_BYTE*)(v297 + 165) == 1 &&
-        GameHr_ad7390((_QWORD*)(*a3)[2 * v446]) &&
+    if (*(_BYTE*)(v297 + 165) == 1 && GameHr_ad7390((_QWORD*)(*a3)[2 * v446]) &&
         ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v297 + 8) + 592LL)) != 0) {
       v298 = (_QWORD*)(*a3)[2 * v446];
       GameHr_ad7390(v298);
       v299 = *(_QWORD*)(ResFile_5e5f00(*(_QWORD*)(v298[1] + 592LL)) + 32);
       v300 = strlen((const char*)(v299 + 2));
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v462_.v462, (const char*)(v299 + 2), v300);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v462_.v462, (const char*)(v299 + 2), v300);
     }
     if ((v462_.v462 & 1) != 0) {
       v301 = *((_QWORD*)&v462_.v462 + 1);

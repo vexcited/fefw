@@ -52,9 +52,8 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
     LODWORD(v6) = HIDWORD(*(_QWORD*)(a1 + 48));
   }
   else {
-    v5 =
-        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
-                           *(float*)(a1 + 32), *(float*)&v3, v1, v2);
+    v5 = Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+                       *(float*)(a1 + 32), *(float*)&v3, v1, v2);
     v6 = *(float*)(a1 + 52);
     v2 = *(float*)(a1 + 8);
     v1 = *(float*)(a1 + 12);
@@ -62,9 +61,8 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   }
   v15 = v3;
   if (v1 < v2) {
-    v7 =
-        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
-                           *(float*)(a1 + 36), v6, v1, v2);
+    v7 = Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+                       *(float*)(a1 + 36), v6, v1, v2);
     v2 = *(float*)(a1 + 8);
     v1 = *(float*)(a1 + 12);
     v6 = v7;
@@ -72,9 +70,8 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   v8 = *(float*)(a1 + 56);
   v14 = v6;
   if (v1 < v2) {
-    v9 =
-        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
-                           *(float*)(a1 + 40), v8, v1, v2);
+    v9 = Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+                       *(float*)(a1 + 40), v8, v1, v2);
     v2 = *(float*)(a1 + 8);
     v1 = *(float*)(a1 + 12);
     v8 = v9;
@@ -82,9 +79,8 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   v10 = *(float*)(a1 + 60);
   if (v1 < v2) {
     v13 = v8;
-    v11 =
-        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
-                           *(float*)(a1 + 44), v10, v1, v2);
+    v11 = Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+                        *(float*)(a1 + 44), v10, v1, v2);
     v8 = v13;
     v10 = v11;
   }

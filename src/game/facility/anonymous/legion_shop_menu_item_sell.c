@@ -134,7 +134,7 @@ LABEL_6:
   v13 = *(_QWORD*)(*(_QWORD*)(*GameData_212c998[0] + 64) +
                    8LL * *(unsigned __int8*)v11);
   Util_157d280(v7, 4, *(unsigned __int16*)(v13 + 52), 0, 0,
-                      *(unsigned __int16*)(v13 + 152) != 0);
+               *(unsigned __int16*)(v13 + 152) != 0);
   v14 = *(_QWORD*)(a1 + 56);
   if (v14 == 0) {
     goto LABEL_13;
@@ -214,12 +214,11 @@ LABEL_25:
   else {
     v28 = v10;
   }
-  return Util_15823b0(
-      v26, v28, 1,
-      *(_WORD*)(*(_QWORD*)(*(_QWORD*)(*v12 + 64) +
-                           8LL * *(unsigned __int8*)v28) +
-                152LL) != 0,
-      0);
+  return Util_15823b0(v26, v28, 1,
+                      *(_WORD*)(*(_QWORD*)(*(_QWORD*)(*v12 + 64) +
+                                           8LL * *(unsigned __int8*)v28) +
+                                152LL) != 0,
+                      0);
 }
 
 bool LegionShopMenuItem_Sell_Unknown58(__int64 a1)

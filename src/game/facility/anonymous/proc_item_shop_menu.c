@@ -137,8 +137,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19ef8e0");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void ItemShopSelectMenu_1874560(_BYTE*, __int64*, char);
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
@@ -894,8 +893,7 @@ __int64 ProcItemShopMenu_Unknown141(_QWORD* a1)
   if (result != 0) {
     result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
     if (result != 0) {
-      return game_156c910(result, "%d", 1,
-                                 (int)((a1[142] - a1[141]) >> 3));
+      return game_156c910(result, "%d", 1, (int)((a1[142] - a1[141]) >> 3));
     }
   }
   return result;

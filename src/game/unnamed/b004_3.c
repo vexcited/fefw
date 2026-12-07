@@ -29,10 +29,9 @@ __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_662560(_QWORD);
-__int64* GameHr_674b80(__int64* result, __int64*, __int64*, __int64*,
-                            __int64*);
+__int64* GameHr_674b80(__int64* result, __int64*, __int64*, __int64*, __int64*);
 __int64* DisposFile_6bde00(__int64* result, __int64*, unsigned __int64,
-                            __int64*, signed __int64);
+                           __int64*, signed __int64);
 __int64 GameRoutine_6c1f80(__int64 result, __int64*, __int64, unsigned __int64,
                            __int64*, signed __int64);
 __int64 GameRoutine_6c3050(__int64, __int64, __int64, __int64, __int64,
@@ -67,9 +66,8 @@ __int64 GameHr_6c2240(__int64 result, __int64* a2, __int64 a3,
                       unsigned __int64 a4, __int64* a5);
 _QWORD* LegionPool_936cf0(_QWORD* result, __int64);
 _QWORD* UnitItemList_712a40(_QWORD* result);
-__int64
-GameRoutine_1210350_alt1(__int64 result,
-                         unsigned __int8) __asm__("GameHr_1210350");
+__int64 GameRoutine_1210350_alt1(__int64 result,
+                                 unsigned __int8) __asm__("GameHr_1210350");
 __int64 RidePool_93c2e0(__int64 result, __int64);
 __int64 UnitActor_819160(__int64);
 __int64 UnitActor_819400(__int64);
@@ -112,8 +110,7 @@ bool GameHr_6390c0(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
     v6 = v4 + 1;
     *a2 = v4 + 1;
     if (v4 + 1 == a3) {
-      GameHr_638240(
-          "End of input while parsing format specifier precision"),
+      GameHr_638240("End of input while parsing format specifier precision"),
           v12 = COERCE_AS(__typeof__(v12),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -145,7 +142,7 @@ bool GameHr_6390c0(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
     else {
       if ((unsigned int)(v7 - 58) <= 0xFFFFFFF5) {
         GameHr_638240("The precision option does not contain a value or "
-                           "an argument index"),
+                      "an argument index"),
             v12 = COERCE_AS(__typeof__(v12),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -273,7 +270,8 @@ __int64 GameHr_66ae00(__int64 result)
         v5 = _ZNSt3__119__shared_weak_count4lockEv_plt(v1);
         v6 = v2[1];
         v7 = v5 != 0 ? v4 : 0LL;
-        if (v6 != 0 && (v8 = _ZNSt3__119__shared_weak_count4lockEv_plt(v6)) != 0) {
+        if (v6 != 0 &&
+            (v8 = _ZNSt3__119__shared_weak_count4lockEv_plt(v6)) != 0) {
           v9 = v7 == *v2;
           add = atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
                                  0xFFFFFFFFFFFFFFFFLL);
@@ -406,7 +404,8 @@ __int64 GameHr_66b160(__int64 result)
         v5 = _ZNSt3__119__shared_weak_count4lockEv_plt(v1);
         v6 = v2[1];
         v7 = v5 != 0 ? v4 : 0LL;
-        if (v6 != 0 && (v8 = _ZNSt3__119__shared_weak_count4lockEv_plt(v6)) != 0) {
+        if (v6 != 0 &&
+            (v8 = _ZNSt3__119__shared_weak_count4lockEv_plt(v6)) != 0) {
           v9 = v7 == *v2;
           add = atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
                                  0xFFFFFFFFFFFFFFFFLL);
@@ -1263,9 +1262,9 @@ __int64 GameHr_6c3980(__int64 result, __int64 a2, __int64 a3, __int64 a4,
     *(_BYTE*)(v7 + 587) = *(_BYTE*)(a2 + 587);
     *(_DWORD*)(v7 + 592) = *(_DWORD*)(a2 + 592);
     if (v7 != a2) {
-      GameHr_74e220(
-          v7 + 600, *(int**)(a2 + 600), *(char**)(a2 + 608),
-          (__int64)(*(_QWORD*)(a2 + 608) - *(_QWORD*)(a2 + 600)) >> 2);
+      GameHr_74e220(v7 + 600, *(int**)(a2 + 600), *(char**)(a2 + 608),
+                    (__int64)(*(_QWORD*)(a2 + 608) - *(_QWORD*)(a2 + 600)) >>
+                        2);
     }
     *(_BYTE*)(v7 + 624) = *(_BYTE*)(a2 + 624);
     v10 = *(_QWORD*)(a2 + 626);

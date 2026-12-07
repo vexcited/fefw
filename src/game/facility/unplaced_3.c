@@ -330,8 +330,8 @@ _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3)
   if (a2 != 0) {
     v4 = result;
     if ((a2 & 1) != 0) {
-      return (_QWORD*)GameHr_16ef100(
-          result, (__int64)game_menu_g_mid_cause_invalid[0]);
+      return (_QWORD*)GameHr_16ef100(result,
+                                     (__int64)game_menu_g_mid_cause_invalid[0]);
     }
     if ((a2 & 0x70000) != 0) {
       v6 = "MID_Menu_Cause_UsedDay";

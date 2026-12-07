@@ -212,7 +212,7 @@ __int64 SuperStripeSystem_5ce190(__int64 a1, __int64 a2, float32x4_t* a3)
   v31 = LANES128(a3[8]).n128_f32[2];
   LANES128(a3[8]).n128_u32[2] = *(_DWORD*)(a2 + 24);
   v24 = nn_vfx_5ce320(v32, a2, (__int64)a3, (float*)v7,
-                           v30 == 0.0f || floorf(v30) > floorf(v31)),
+                      v30 == 0.0f || floorf(v30) > floorf(v31)),
   v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));
   // The original multiplies the counts in 32 bits and sign extends them.
   v25 = v8 + 80LL * (int)(*(_DWORD*)(v6 + 32) * LANES128(a3[7]).n128_u32[3]);

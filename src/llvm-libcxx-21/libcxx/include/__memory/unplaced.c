@@ -16,7 +16,9 @@ __int64 ElfFile_631220(__int64*, const char*);
 __int64 GameHr_1070320(_QWORD, _QWORD);
 __int64 GameHr_198b6c0(__int64*);
 __int64 game_script_108c3c0(_QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameRoutine_c0b3c0(__int64, unsigned __int8*);
 __int64 GameHr_d2db60(_QWORD, _QWORD, _QWORD);
@@ -2019,7 +2021,8 @@ void llvm_libcxx_21_libcxx_include___memory_1989b20(__int64 a1, __int64 a2,
           GameRoutine_60a020(v47 - 144, *v223);
           v194 = v193;
           v16 = v240;
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v194, "_combine", 8u);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              v194, "_combine", 8u);
           v68 = v233;
           v47 = v236;
           v10 = v192;
@@ -2276,10 +2279,9 @@ void llvm_libcxx_21_libcxx_include___memory_1989b20(__int64 a1, __int64 a2,
         v99 = (unsigned int)(v99 + 1);
       }
     }
-    if (v57 ||
-        (v123 = v10, v124 = (_QWORD*)(*(_QWORD*)v29 + 496LL), v241[0] = v232,
-         v241[1] = v37, v125 = GameHr_c1a2c0(v124, v241), v10 = v123,
-         v125 == nullptr)) {
+    if (v57 || (v123 = v10, v124 = (_QWORD*)(*(_QWORD*)v29 + 496LL),
+                v241[0] = v232, v241[1] = v37, v125 = GameHr_c1a2c0(v124, v241),
+                v10 = v123, v125 == nullptr)) {
       v32 = (unsigned int*)v230;
       v127 = 3;
       if ((unsigned __int64)(((__int64)v64 - v230) >> 2) < 4) {
@@ -2333,7 +2335,8 @@ void llvm_libcxx_21_libcxx_include___memory_1989b20(__int64 a1, __int64 a2,
     }
     *(_QWORD*)(a1 + 40) = v131;
     GameRoutine_60a020(v131 - 144, *(const char**)v33);
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v131 - 144, "_auto_inst", 0xAu);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        v131 - 144, "_auto_inst", 0xAu);
     *(_QWORD*)(v131 - 168) = 0;
     *(_DWORD*)(v131 - 160) = v127;
     *(_DWORD*)(v131 - 120) = v31;

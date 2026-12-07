@@ -37,7 +37,8 @@ __int64 GameRoutine_7a2a60(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_81a990(__int64);
 __int64 GameRoutine_84aec0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_9107e0(_QWORD, _QWORD);
-__int64 llvm_libcxx_21_libcxx_include___vector_919f50(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_919f50(_QWORD, _QWORD, _QWORD,
+                                                      _QWORD);
 __int64 GameHr_961c00(_QWORD, _QWORD, _QWORD);
 __int64 Image_72a260(_QWORD);
 __int64 Image_72b4a0(_QWORD);
@@ -2136,9 +2137,9 @@ __int64 ProcMapSeqPhase_849360(__int64 result)
   if (*(_QWORD*)(*(_QWORD*)(result + 152) + 176LL * *(int*)(result + 176)) !=
       0) {
     if ((v1 = result,
-         result = game_map_76a2e0(
-             result, (*(_QWORD*)(*(_QWORD*)(result + 152) +
-                                 176LL * *(int*)(result + 176)))),
+         result = game_map_76a2e0(result,
+                                  (*(_QWORD*)(*(_QWORD*)(result + 152) +
+                                              176LL * *(int*)(result + 176)))),
          game_ProcGameSkipView_instance_ == 0) ||
         *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) != 3 ||
         (((v2 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156)) & 8) != 0
@@ -3870,8 +3871,7 @@ game_map_anonymous_ProcMapSeqPhase_TargetData_TryBurstHeal_closure_Invoke(
 __int64 game_map_anonymous_ProcMapSeqPhase_TargetData_TryWaste_closure_Invoke(
     __int64 a1, _QWORD* a2)
 {
-  return GameHr_961c00(*a2, *(_QWORD*)(a1 + 8) + 8LL,
-                            **(_QWORD**)(a1 + 16));
+  return GameHr_961c00(*a2, *(_QWORD*)(a1 + 8) + 8LL, **(_QWORD**)(a1 + 16));
 }
 
 __int64 game_map_anonymous_ProcMapSeqPhase_TargetData_TryWaste_closure0_Invoke(
@@ -3968,9 +3968,9 @@ __int64 game_map_anonymous_ProcMapSeqPhase_TargetData_TryGive_closure_Invoke(
   float v6;
 
   v2 = *a2;
-  result = game_9107e0(**(_QWORD**)(a1 + 8),
-                              *(_QWORD*)(*(_QWORD*)(a1 + 8) + 128LL) +
-                                  4LL * *(int*)(a1 + 16));
+  result =
+      game_9107e0(**(_QWORD**)(a1 + 8), *(_QWORD*)(*(_QWORD*)(a1 + 8) + 128LL) +
+                                            4LL * *(int*)(a1 + 16));
   if ((result & 1) != 0) {
     if (game_ProcGameSkipView_instance_ == 0 ||
         *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) != 3 ||

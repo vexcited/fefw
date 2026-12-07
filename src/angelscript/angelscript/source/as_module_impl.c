@@ -285,8 +285,7 @@ __int64 asCModule_1dceb0(__int64 a1, unsigned int a2, char a3)
   GameRoutine_25fba0(v8 + 32, v13);
   asCString_Destroy_asCString((__int64)v13);
   GameRoutine_25fd90((unsigned int*)(v8 + 32), " ");
-  if ((a3 & 1) != 0 &&
-      GameHr_2606f0(*(_QWORD*)(v5 + 56), &GameData_1a9f09e)) {
+  if ((a3 & 1) != 0 && GameHr_2606f0(*(_QWORD*)(v5 + 56), &GameData_1a9f09e)) {
     GameRoutine_260a40((void*)(v13), *(_QWORD*)(v5 + 56), "::");
     GameRoutine_25fee0((unsigned int*)(v8 + 32), v13);
     asCString_Destroy_asCString((__int64)v13);

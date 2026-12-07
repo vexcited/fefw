@@ -243,8 +243,7 @@ void TelopLevelUp_Unknown33(__int64 a1)
     char gap16_[6];
   } v98_;
 
-  GameHr_1735a70((__int64*)(a1 + 168), (__int64)"T_Title",
-                      "MID_Sys_LevelUp");
+  GameHr_1735a70((__int64*)(a1 + 168), (__int64)"T_Title", "MID_Sys_LevelUp");
   v3 = *(_DWORD*)(a1 + 832);
   v4 = ui_LayoutAccessor_FindPane_alt1((__int64*)(a1 + 168),
                                        (__int64)"T_NumAfter");
@@ -2559,7 +2558,7 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
                                       GameData_212d690, 0);
                 if (v102 != 0) {
                   game_156c910(v102, "%d", 1,
-                                      v53 - v51 < 0 ? v51 - v53 : v53 - v51);
+                               v53 - v51 < 0 ? v51 - v53 : v53 - v51);
                 }
               }
               v142_.v142 = "L_NumStatus";

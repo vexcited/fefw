@@ -14,7 +14,7 @@ __attribute__((swiftcall)) void game_1603b10(PSEUDO_X8,
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 EmitterSet_5b66c0(_QWORD, _QWORD);
 __int64 GameHr_10bc1a0(__int64, long double, long double, long double,
-                            long double, double);
+                       long double, double);
 __int64 GameRoutine_14a5020(_QWORD, _QWORD);
 __int64 GameHr_156ddc0(unsigned int, __int64);
 __int64 strlen_plt(_QWORD);
@@ -649,7 +649,7 @@ _QWORD* game_10bce10(__int64 a1, long double a2, long double a3, long double a4,
       Registration_a5aca0((__int64)&GameData_21fdd90);
       v26 = v24 + 19;
       GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release(&GameData_21fde98);
     }
     result =

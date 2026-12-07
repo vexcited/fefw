@@ -62,8 +62,8 @@ __int64 SortiePlanVolunteerArgs_Unknown12(__int64 a1)
   result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 72LL))(a1);
   if (v1 != 0) {
     v4 = result;
-    result = GameHr_90dc20(game_GameModeData_instance_ + 152,
-                                *(_QWORD*)(v1 + 112));
+    result =
+        GameHr_90dc20(game_GameModeData_instance_ + 152, *(_QWORD*)(v1 + 112));
     if ((result & 0x80000000) == 0) {
       v5 = *(_QWORD*)(*(_QWORD*)(game_GameModeData_instance_ + 160) + 8LL);
       if (v5 != 0) {

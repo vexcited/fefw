@@ -73,8 +73,7 @@ __int64* AnimCtrlModule_a78ac0_alt1(
 __int64 GameRoutine_5e0030_alt1(__int64 result, int,
                                 int) __asm__("GameHr_5e0030");
 __int64 GameRoutine_ce5d20_alt1(__int64, __int64, __int64, __int64,
-                                unsigned __int64,
-                                char) __asm__("game_ce5d20");
+                                unsigned __int64, char) __asm__("game_ce5d20");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -789,7 +788,7 @@ LABEL_7:
               v45 = v1[9];
             }
             result = (_QWORD*)GameHr_5f60c0(v1 + 46, v52,
-                                                 v49 * *(float*)(v45 + v50));
+                                            v49 * *(float*)(v45 + v50));
             v45 = v1[9];
             v46 = v1[10];
             ++v47;
@@ -845,8 +844,8 @@ LABEL_7:
               GameHr_5f6650(v1 + 46, *((_DWORD*)v1 + 78) | 1u);
               v45 = v1[9];
             }
-            result = (_QWORD*)nn_g3d_5f6180(v1 + 46, v58, v62,
-                                                 *(float*)(v45 + v55));
+            result =
+                (_QWORD*)nn_g3d_5f6180(v1 + 46, v58, v62, *(float*)(v45 + v55));
             v45 = v1[9];
             v46 = v1[10];
             v53 = v61 + 1;

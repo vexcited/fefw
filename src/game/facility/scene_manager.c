@@ -186,13 +186,12 @@ __int64 game_facility_SceneManager_SceneManager_lambda0_Invoke(__int64 a1,
 __attribute__((swiftcall)) void
 GameRoutine_1390f60_alt1(PSEUDO_X8, _QWORD* result,
                          _QWORD*) __asm__("GameRoutine_1390f60");
-__int64*
-GameRoutine_1488aa0_alt1(__int64* result) __asm__("GameHr_1488aa0");
+__int64* GameRoutine_1488aa0_alt1(__int64* result) __asm__("GameHr_1488aa0");
 __int64* GameRoutine_e1d240_alt1(__int64, __int64*,
                                  __int64*) __asm__("GameHr_e1d240");
-__int64 GameRoutine_1951980_alt1(__int64,
-                                 __int64) __asm__("GameHr_1951980");
-__int64 GameRoutine_1953500_alt1(__int64 result) __asm__("game_facility_1953500");
+__int64 GameRoutine_1951980_alt1(__int64, __int64) __asm__("GameHr_1951980");
+__int64
+GameRoutine_1953500_alt1(__int64 result) __asm__("game_facility_1953500");
 __int64 SceneCharacter_13ff850_alt1(__int64) __asm__("SceneCharacter_13ff850");
 __int64 game_facility_144e320(__int64);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(

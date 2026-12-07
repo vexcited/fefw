@@ -30,7 +30,9 @@ __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
 __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
-__int64 game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(_QWORD*, __int64, float);
+__int64 game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(_QWORD*,
+                                                                  __int64,
+                                                                  float);
 __int64 GameRoutine_19513c0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a020_alt1(__int64, __int64) __asm__("GameRoutine_60a020");
@@ -898,7 +900,8 @@ void game_facility_TheaterSceneDiff_Initialize_lambda1_Invoke(__int64 a1)
       LABEL_14:
         v10[v9] = 0;
         game_facility_140d160((void*)(&v17_.v17), (__int64)v15_.v15);
-        game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(v6, (__int64)&v17_.v17, 0x0.0p+0f);
+        game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(
+            v6, (__int64)&v17_.v17, 0x0.0p+0f);
         if ((v17_.v18 & 1) != 0 && v17_.v19 != 0) {
           v12 = 128;
           if (*(_QWORD*)(*v4 + 200) == 0) {

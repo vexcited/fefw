@@ -1636,7 +1636,7 @@ __int64 game_AITarget_EnumerateAssist_lambda0_Invoke(__int64 result, __int64 a2)
     v3 = *(_QWORD*)(result + 8);
     *(_DWORD*)(v3 + 12400) |= v2;
     v5 = game_8450e0(v3 + 64, (unsigned int)*(char*)(a2 + 1),
-                            (unsigned int)*(char*)(a2 + 2));
+                     (unsigned int)*(char*)(a2 + 2));
     return GameHr_844950(v5, a2);
   }
   return result;
@@ -1650,7 +1650,7 @@ __int64 game_AITarget_EnumerateSub_lambda0_Invoke(__int64 a1, __int64 a2)
   v2 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(v2 + 24744) |= *(_DWORD*)(a2 + 8);
   v4 = game_8450e0(v2 + 12408, (unsigned int)*(char*)(a2 + 1),
-                          (unsigned int)*(char*)(a2 + 2));
+                   (unsigned int)*(char*)(a2 + 2));
   return GameHr_844950(v4, a2);
 }
 

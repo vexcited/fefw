@@ -41,7 +41,7 @@ __int64 RigidBodyModule_Destructor(_QWORD* a1)
       *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v6) = 0;
       game_14a0820(v6);
       GameHr_2b0((__int64)GameData_212c848[0], (__int64)v6,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release(GameData_212c840);
     }
     GameHr_14a0c60(GameData_212c838, a1[3]);

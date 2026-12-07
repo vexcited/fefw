@@ -4,8 +4,8 @@
 
 _QWORD* MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 
-__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8,
-                                                    __int64(__fastcall*)());
+__attribute__((swiftcall)) void
+game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, __int64(__fastcall*)());
 
 __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, char**, char,
                                                 char**);
@@ -1974,7 +1974,8 @@ LABEL_26:
     if ((*(_BYTE*)(game_GameModeData_instance_ + 92) & 0x10) != 0) {
       if (*(_BYTE*)(*(_QWORD*)(GameData_21c96f8 + 16) + 129LL) == 1) {
         v17 = TroopMgr_134c680(v14);
-        game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v26_.v26), (__int64 (*)())v17);
+        game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v26_.v26),
+                                               (__int64 (*)())v17);
         v18 = v26_.v26;
         v19 = v26_.v27;
         if (v26_.v26 != v26_.v27) {

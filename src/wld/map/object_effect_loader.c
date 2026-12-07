@@ -33,8 +33,7 @@ _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 ElfFile_631220_alt1(__int64*, const char*) __asm__("ElfFile_631220");
-__int64 GameRoutine_198e190_alt1(__int64,
-                                 __int64*) __asm__("GameHr_198e190");
+__int64 GameRoutine_198e190_alt1(__int64, __int64*) __asm__("GameHr_198e190");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 GameRoutine_a81a70_alt1(__int64,

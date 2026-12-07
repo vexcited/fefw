@@ -368,7 +368,7 @@ __int64 game_facility_anonymous_ProcVolunteerUnitMenu_OnUnitDecide(__int64 a1)
   v28_.v28[0] = (__int64 (*)())GameData_2112de0;
   v26_.v26[0] = GameData_2112de0;
   v6 = (char*)GameHr_13fa790(a1, (__int64)&v30, (__int64)v31_.v31,
-                                  (__int64)v28_.v28, (__int64)v26_.v26);
+                             (__int64)v28_.v28, (__int64)v26_.v26);
   if (v26_.v27 == v26_.v26) {
     v7 = 32;
   }
@@ -528,8 +528,7 @@ __int64 ProcVolunteerUnitMenu_Unknown160()
   v3_.v18 = 8;
   v3_.v4 = -65529;
   v3_.v5 = -65528;
-  return task_a4dbe0(v1, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
-                            v3_.v3);
+  return task_a4dbe0(v1, "MID_Menu_PlayerFacility_UnitSelect_Help", 0, v3_.v3);
 }
 
 __int64

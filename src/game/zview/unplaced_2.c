@@ -906,14 +906,14 @@ LABEL_2:
       v30 = LANES128(v76_.v76).n128_u64[0];
       v78[0] = &v74_.v74;
       if (LANES128(v76_.v76).n128_u64[0] != LANES128(v76_.v76).n128_u64[1]) {
-        GameHr_d17480(
-            LANES128(v76_.v76).n128_u64[0], LANES128(v76_.v76).n128_u64[1], v78,
-            (2 * __clz(0xCCCCCCCCCCCCCCCDLL *
-                       ((__int64)(LANES128(v76_.v76).n128_u64[1] -
-                                  LANES128(v76_.v76).n128_u64[0]) >>
-                        3))) ^
-                0x7E,
-            1);
+        GameHr_d17480(LANES128(v76_.v76).n128_u64[0],
+                      LANES128(v76_.v76).n128_u64[1], v78,
+                      (2 * __clz(0xCCCCCCCCCCCCCCCDLL *
+                                 ((__int64)(LANES128(v76_.v76).n128_u64[1] -
+                                            LANES128(v76_.v76).n128_u64[0]) >>
+                                  3))) ^
+                          0x7E,
+                      1);
         v31 = LANES128(v76_.v76).n128_u64[1];
         v30 = LANES128(v76_.v76).n128_u64[0];
       }
@@ -954,15 +954,14 @@ LABEL_2:
         v37 = LANES128(v76_.v76).n128_u64[0];
         v78[0] = &v74_.v74;
         if (LANES128(v76_.v76).n128_u64[0] != LANES128(v76_.v76).n128_u64[1]) {
-          GameHr_d17480(
-              LANES128(v76_.v76).n128_u64[0], LANES128(v76_.v76).n128_u64[1],
-              v78,
-              (2 * __clz(0xCCCCCCCCCCCCCCCDLL *
-                         ((__int64)(LANES128(v76_.v76).n128_u64[1] -
-                                    LANES128(v76_.v76).n128_u64[0]) >>
-                          3))) ^
-                  0x7E,
-              1);
+          GameHr_d17480(LANES128(v76_.v76).n128_u64[0],
+                        LANES128(v76_.v76).n128_u64[1], v78,
+                        (2 * __clz(0xCCCCCCCCCCCCCCCDLL *
+                                   ((__int64)(LANES128(v76_.v76).n128_u64[1] -
+                                              LANES128(v76_.v76).n128_u64[0]) >>
+                                    3))) ^
+                            0x7E,
+                        1);
           v38 = LANES128(v76_.v76).n128_u64[1];
           v37 = LANES128(v76_.v76).n128_u64[0];
         }
@@ -1240,9 +1239,8 @@ __int64 game_zview_dad0a0()
   *(_QWORD*)(v0 + 480) = 0x5F6D756964654D12LL;
   *(_QWORD*)(v0 + 488) = 13132;
   *(_QWORD*)(v0 + 576) = 0x61727541676E440ELL;
-  return GameHr_2b0((__int64)GameHr_dacdc0,
-                         (__int64)&GameData_22137b8,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_dacdc0, (__int64)&GameData_22137b8,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

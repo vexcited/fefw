@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 RectDrawer_5fcdc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
+                          _QWORD, _QWORD);
 __int64 Primitive_Unknown10(__int64 a1, unsigned int a2);
 __int64 Primitive_Unknown11(__int64 a1, __int64 a2, unsigned int a3);
 __int64 Primitive_Unknown12(__int64 a1, __int64 a2, unsigned int a3,

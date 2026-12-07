@@ -412,7 +412,7 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
           strstr(v11 + (v14 << 8), "data_sndDispos") != 0) {
         v125 = v3;
         snd_a2af20((__int64)&v129_.v129, 256, "%s/%s", v3,
-                           (const char*)(v11 + (v14 << 8)));
+                   (const char*)(v11 + (v14 << 8)));
         v66 = (_BYTE*)strstr(&v129_.v129, ".zst");
         if (v66 != nullptr) {
           *v66 = 0;

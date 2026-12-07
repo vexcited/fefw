@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                   _QWORD);
 __int64 TitleMenuItem_169e7d0(_QWORD*);
 __int64 GameHr_173f310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_173fc80(_QWORD, _QWORD);

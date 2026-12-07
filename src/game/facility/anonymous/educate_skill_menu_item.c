@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
@@ -107,9 +108,9 @@ __int64 EducateSkillMenuItem_Unknown55(_DWORD* a1)
       }
       v9 = GameData_212c880[0];
       game_1841930(v8,
-                          *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                                     8LL * (a1[24] & 0xFFF)),
-                          0);
+                   *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                              8LL * (a1[24] & 0xFFF)),
+                   0);
       if ((a1[24] & 0xFFF) != 0) {
         v10 = (char*)HistoryLogInfo_6fb810(
             *(_QWORD*)(*(_QWORD*)(*v9 + 64) + 8LL * (a1[24] & 0xFFF)));
@@ -160,7 +161,7 @@ __int64 EducateSkillMenuItem_Unknown55(_DWORD* a1)
                 *(_DWORD*)(v21 + 12) = v20;
               }
               Manager_136a920(ui_Manager_instance_ + 1264, v16, 0, 7,
-                                  "IconStock_Reinforce");
+                              "IconStock_Reinforce");
             }
             v22 = ui_LayoutAccessor_FindPane(v14, "T_Num");
             if (v22 != 0) {

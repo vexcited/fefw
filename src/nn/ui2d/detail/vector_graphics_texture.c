@@ -7,8 +7,8 @@ __int64 DrawInfo_576aa0(_QWORD, _QWORD);
 __int64 GameRoutine_575d70(_QWORD);
 __int64 GameHr_5791a0(__int64);
 __int64 GameHr_5ace30(__int64);
-__int64 GameHr_5ace60(__int64, _QWORD*, __int64, __int64, __int64*,
-                           __int64, int, int);
+__int64 GameHr_5ace60(__int64, _QWORD*, __int64, __int64, __int64*, __int64,
+                      int, int);
 __int64 GameHr_5ad720(__int64, __int64, __int64);
 __int64 GameRoutine_5adfc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fc260(_QWORD);
@@ -40,8 +40,7 @@ __int64 VectorGraphicsTexture_Unknown7(__int64 result, __int64 a2, __int64* a3,
 _QWORD* GameHr_5fc3e0(_QWORD* result);
 __int64 DrawInfo_576aa0_alt1(__int64, __int64) __asm__("DrawInfo_576aa0");
 __int64 GameHr_5fc3f0(_QWORD);
-__int64 GameHr_5fd940(__int64, __int64, __int64, float, float, float,
-                           float);
+__int64 GameHr_5fd940(__int64, __int64, __int64, float, float, float, float);
 __int64 VectorGraphicsTexture_5adfc0(__int64 a1, _QWORD* a2, __int64 a3);
 __int64 GameRoutine_5fc260_alt1(__int64 result) __asm__("GameHr_5fc260");
 __int64 GameRoutine_5fc280_alt1(__int64 result) __asm__("GameHr_5fc280");
@@ -304,8 +303,8 @@ __int64 VectorGraphicsTexture_Unknown7(__int64 result, __int64 a2, __int64* a3,
       DrawInfo_576aa0(a3, a4);
       v13 = *(_QWORD*)(v5 + 448);
       if (v13 != 0) {
-        GameHr_5fdc90(a4, *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL), 0, 0,
-                           v13 + 64, 0);
+        GameHr_5fdc90(a4, *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL), 0, 0, v13 + 64,
+                      0);
       }
       return (*(__int64 (**)(__int64*, __int64))(*a3 + 24))(a3, a4);
     }

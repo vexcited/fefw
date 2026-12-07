@@ -1111,13 +1111,11 @@ LABEL_44:
         }
       }
       v39 =
-          v24 +
-          (float)(PSEUDO_UNFUSED(GameHr_10773c0(*(_DWORD*)(v35 + 11784)) *
-                                 *(float*)(v35 + 32)));
+          v24 + (float)(PSEUDO_UNFUSED(GameHr_10773c0(*(_DWORD*)(v35 + 11784)) *
+                                       *(float*)(v35 + 32)));
       v41 =
-          v39 +
-          (float)(PSEUDO_UNFUSED(GameHr_10773c0(*(_DWORD*)(v38 + 11784)) *
-                                 *(float*)(v38 + 32)));
+          v39 + (float)(PSEUDO_UNFUSED(GameHr_10773c0(*(_DWORD*)(v38 + 11784)) *
+                                       *(float*)(v38 + 32)));
       if (v23 != 0) {
         v42 = *(_QWORD*)(v2 + 8);
         LODWORD(v40) = *(_DWORD*)(v42 + 40);

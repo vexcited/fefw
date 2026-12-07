@@ -40,7 +40,7 @@ __int64 GameRoutine_155f480(_QWORD, _QWORD);
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 game_menu_16dcd30(__int64, __int64, _QWORD*, __int64);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
-                            unsigned __int8);
+                          unsigned __int8);
 _QWORD* GameRoutine_16e0c00(_QWORD* result, __int64);
 __int64 GameRoutine_1990fb0(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
@@ -51,7 +51,9 @@ __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -870,7 +872,8 @@ __int64 GameHr_170f8c0(__int64 a1, char a2)
               else {
                 v43 = 0;
               }
-              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(&v89_.v89, v43, v37, "Menu", 4);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+                  &v89_.v89, v43, v37, "Menu", 4);
               v44 = (_QWORD*)GameData_212bf68;
               v45 = (__int64**)GameRoutine_651b90(*(_QWORD*)GameData_212bf68,
                                                   112, 16, 0);
@@ -972,7 +975,8 @@ __int64 GameHr_170f8c0(__int64 a1, char a2)
                     if (*(_QWORD*)(*v4 + 200LL) == 0) {
                       v57 = 56;
                     }
-                    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*v4 + v57, v89_.v91);
+                    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*v4 + v57,
+                                                              v89_.v91);
                   }
                   if ((v92 & 1) != 0 && v95 != nullptr) {
                     v58 = 128;

@@ -2044,8 +2044,8 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                   v130 = (unsigned int)v130;
                 }
                 if (*(unsigned __int8*)(v129 + v130 + 64) != 255 &&
-                    (unsigned int)GameHr_747df0(
-                        v129, v128, v123, *(_BYTE*)(v129 + 5)) != 255) {
+                    (unsigned int)GameHr_747df0(v129, v128, v123,
+                                                *(_BYTE*)(v129 + 5)) != 255) {
                   v131 = *(char**)(a2 + 600);
                   for (i = *(char**)(a2 + 608); v131 != i;
                        LANES128(v286_.v286)

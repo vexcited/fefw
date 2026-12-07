@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void
-game_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
+__attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
+                                             float32x4_t*, int8x16_t result);
 __attribute__((swiftcall)) void GameRoutine_1612480(PSEUDO_X8, __int64*,
                                                     _QWORD*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -13,8 +13,8 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_bf85a0(__int64 result, _QWORD*, __int64);
 __int64 GameHr_bf8700(__int64*, __int64*);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __int64 GameHr_10aa3c0(_QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_1fa0(__int64, int);
 __int64 GameHr_1fd0(__int64, __int64);
@@ -2975,7 +2975,7 @@ float llvm_libcxx_21_libcxx_include___functional_10a92a0(float32x4_t* a1,
   LANES128(v21).n128_u64[1] = LODWORD(v20);
   v89 = v21;
   game_character_1085a10((void*)(&v86_), v11 + 160, &v90, &v89,
-                      v12 & 0xFFFFFFFFFFFFFFFDLL);
+                         v12 & 0xFFFFFFFFFFFFFFFDLL);
   v23 = vsubq_f32(v79, vmulq_n_f32(v82, v81));
   v24 = LANES128(a1[8]).n128_f32[1];
   if (!((float)((float)(PSEUDO_UNFUSED(
@@ -3003,7 +3003,7 @@ float llvm_libcxx_21_libcxx_include___functional_10a92a0(float32x4_t* a1,
   LANES128(v23).n128_u64[1] = LODWORD(v24);
   v89 = v23;
   game_character_1085a10((void*)(&v83_), v11 + 160, &v90, &v89,
-                      v12 & 0xFFFFFFFFFFFFFFFDLL);
+                         v12 & 0xFFFFFFFFFFFFFFFDLL);
   v26 = v86_.v87;
   v27 = v83_.v84;
   v28 = &v86_.v88;
@@ -3053,8 +3053,7 @@ float llvm_libcxx_21_libcxx_include___functional_10a92a0(float32x4_t* a1,
                          0x1.0000000000000p+0f - *(float*)(v38 + 280));
       v39 = X8CALL_V0(int8x16_t,
                       game_109da60((void*)(&v91),
-                                          (float32x4_t*)&GameData_21a6180, &v92,
-                                          v37));
+                                   (float32x4_t*)&GameData_21a6180, &v92, v37));
     }
     else {
       v39 = *(int8x16_t*)(*(_QWORD*)(v34 + 408) + 448LL);
@@ -3893,98 +3892,94 @@ __n128 llvm_libcxx_21_libcxx_include___functional_19a4910(__int64 a1,
     }
   }
   else {
-    fs_609140(v6, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 144)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 144))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 152)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 144)))),
+    fs_609140(v6, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 144)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 144))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 152)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 144)))),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v14 = fs_609260(a2 + 800, "GmapMapInfo_RouteColorAll", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    fs_609140(v14, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 176)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 176))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 184)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 176)))),
+    fs_609140(v14, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 176)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 176))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 184)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 176)))),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v15 = fs_609260(a2 + 800, "GmapMapInfo_RouteColor", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    fs_609140(v15, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 192)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 192))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 200)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 192)))),
+    fs_609140(v15, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 192)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 192))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 200)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 192)))),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v16 = fs_609260(a2 + 800, "GmapMapInfo_FuchiSize", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v16, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 160),
-                       *(float*)(a1 + 160)),
+              *(float*)(a1 + 160)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v17 = fs_609260(a2 + 800, "GmapMapInfo_SpotFuchiSize", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v17, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 164),
-                       *(float*)(a1 + 164)),
+              *(float*)(a1 + 164)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v18 = fs_609260(a2 + 800, "GmapMapInfo_RouteSize", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v18, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 224),
-                       *(float*)(a1 + 224)),
+              *(float*)(a1 + 224)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v19 = fs_609260(a2 + 800, "GmapMapInfo_SpotSize", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v19, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 228),
-                       *(float*)(a1 + 228)),
+              *(float*)(a1 + 228)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v20 = fs_609260(a2 + 800, "GmapMapInfo_SpotTargetSize", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v20, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 232),
-                       *(float*)(a1 + 232)),
+              *(float*)(a1 + 232)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v21 = fs_609260(a2 + 800, "GmapMapInfo_StatusOffsetX", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v21, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 236),
-                       *(float*)(a1 + 236)),
+              *(float*)(a1 + 236)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v22 = fs_609260(a2 + 800, "GmapMapInfo_StatusOffsetY", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v22, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 240),
-                       *(float*)(a1 + 240)),
+              *(float*)(a1 + 240)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v23 = fs_609260(a2 + 800, "GmapMapInfo_StatusLegionScale", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v23, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 244),
-                       *(float*)(a1 + 244)),
+              *(float*)(a1 + 244)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v24 = fs_609260(a2 + 800, "GmapMapInfo_SpotOffsetY", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v24, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 248),
-                       *(float*)(a1 + 248)),
+              *(float*)(a1 + 248)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v25 = fs_609260(a2 + 800, "GmapMapInfo_SpotScale", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     fs_609140(v25, (__int64)"0x%x (%f)", *(_DWORD*)(a1 + 252),
-                       *(float*)(a1 + 252)),
+              *(float*)(a1 + 252)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v26 = fs_609260(a2 + 800, "GmapMapInfo_RouteCarriage", 1),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    fs_609140(v26, (__int64)"%f,%f,%f,%f",
-                       COERCE_FLOAT(*(_OWORD*)(a1 + 208)),
-                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 208))),
-                       COERCE_FLOAT(*(_QWORD*)(a1 + 216)),
-                       COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 208)))),
+    fs_609140(v26, (__int64)"%f,%f,%f,%f", COERCE_FLOAT(*(_OWORD*)(a1 + 208)),
+              COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 208))),
+              COERCE_FLOAT(*(_QWORD*)(a1 + 216)),
+              COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 208)))),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }

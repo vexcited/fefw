@@ -9,8 +9,7 @@ __int64 GameRoutine_74db00(_QWORD);
 __int64 GameHr_844950(_QWORD, _QWORD);
 __int64 GameHr_844ee0(_QWORD);
 __int64 game_8450e0(void);
-__int64 GameRoutine_8450e0_alt1(_QWORD, _QWORD,
-                                _QWORD) __asm__("game_8450e0");
+__int64 GameRoutine_8450e0_alt1(_QWORD, _QWORD, _QWORD) __asm__("game_8450e0");
 __int64 GameHr_845b40(_QWORD, _QWORD);
 __int64 GameHr_f24160(void);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -4085,7 +4084,7 @@ LABEL_181:
       v368 = 0;
     LABEL_710:
       GameHr_74e220(v459 + 15926, v370, v368,
-                         (__int64)(v368 - (_QWORD)v370) >> 2);
+                    (__int64)(v368 - (_QWORD)v370) >> 2);
       if (v370 != nullptr) {
         v389 = 128;
         if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {

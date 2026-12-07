@@ -7,7 +7,9 @@ extern __int64 GameData_21cd158;
 extern __int64* GameData_212ce90[3];
 bool MapSystemMap_Unknown8(__int64 a1, int a2, int a3);
 __int64 MapSystemMap_Unknown6(__int64 a1, int a2, int a3);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void MapSystemMap_1a01880(PSEUDO_X8 x8_,
                                                      __int64 unused_int0,
                                                      unsigned __int8 a1,
@@ -100,7 +102,9 @@ __attribute__((swiftcall)) void MapSystemMap_1a01880(PSEUDO_X8 x8_,
   const char* v15;
 
   strcpy(a5, "&Battle_MiniMapLarge");
-  result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a5, "_Unit", 5);
+  result =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a5, "_Unit", 5);
   if (a4 == 2) {
     v11 = "2x2";
   }
@@ -110,7 +114,9 @@ __attribute__((swiftcall)) void MapSystemMap_1a01880(PSEUDO_X8 x8_,
     }
     v11 = "3x3";
   }
-  result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a5, v11, 3);
+  result =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a5, v11, 3);
 LABEL_6:
   if (a1 <= 1u) {
     if (a1 != 0) {
@@ -139,19 +145,23 @@ LABEL_6:
     v13 = 5;
     v14 = a5;
   LABEL_16:
-    result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v14, v12, v13);
+    result =
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            v14, v12, v13);
   }
   if (a3 == 1) {
     v15 = "Strong";
     {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a5, v15, 6);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a5, v15, 6);
       return;
     }
   }
   if (a3 == 2) {
     v15 = "Leader";
     {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a5, v15, 6);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a5, v15, 6);
       return;
     }
   }
@@ -634,7 +644,7 @@ LABEL_6:
           v49 = (char*)&v175_.v175 + 1;
         }
         GameHr_1a01a00(v30, v29, *(float*)(a1 + 212) * (float)v27, a1,
-                            (__int64)v162, v49);
+                       (__int64)v162, v49);
         if (v157 != 0) {
           std___1___shared_weak_count___release_weak(v157);
         }
@@ -738,7 +748,7 @@ LABEL_6:
           v77 = (char*)&v172_.v172 + 1;
         }
         GameHr_1a01a00(v30, v29, *(float*)(a1 + 212) * (float)v27, a1,
-                            (__int64)v168, v77);
+                       (__int64)v168, v77);
         if (v157 != 0) {
           std___1___shared_weak_count___release_weak(v157);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v157 + 16), 1u,
@@ -810,7 +820,7 @@ LABEL_6:
               v72 = (char*)&v172_.v172 + 1;
             }
             GameHr_1a01a00(v30, v29, *(float*)(a1 + 212) * (float)v27, a1,
-                                (__int64)v171, v72);
+                           (__int64)v171, v72);
             if (v157 != 0) {
               std___1___shared_weak_count___release_weak(v157);
               atomic_fetch_add_explicit((atomic_ullong* volatile)(v157 + 16),
@@ -1046,7 +1056,7 @@ LABEL_6:
           v82 = (char*)&v172_.v172 + 1;
         }
         GameHr_1a01a00(v30, v29, *(float*)(a1 + 212) * (float)v27, a1,
-                            (__int64)v165, v82);
+                       (__int64)v165, v82);
         if (v157 != 0) {
           std___1___shared_weak_count___release_weak(v157);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v157 + 16), 1u,

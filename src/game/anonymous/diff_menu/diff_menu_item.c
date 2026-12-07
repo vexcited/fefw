@@ -18,8 +18,8 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_1fbcb80[3];
-void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD, _QWORD,
+                                             _QWORD);
 __int64 DiffMenuItem_Unknown55(_QWORD* a1);
 char* DiffMenuItem_Unknown70(__int64 a1);
 

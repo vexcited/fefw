@@ -31,7 +31,9 @@ __attribute__((swiftcall)) void
 CharacterSound_1096020_alt1(PSEUDO_X8, _QWORD, _QWORD,
                             float) __asm__("CharacterSound_1096020");
 __int64 game_109e190(_QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD);
 __int64 GameHr_a539c0(_QWORD, _QWORD, _QWORD);
 __int64 GroundAttributeFile_60b080(_QWORD);
@@ -75,9 +77,10 @@ __int64 Crc32List_11ec20_alt1(__int64, __int64,
                               unsigned int) __asm__("Crc32List_11ec20");
 __int64 GameRoutine_109e190_alt1(float32x4_t*,
                                  int8x16_t*) __asm__("game_109e190");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64

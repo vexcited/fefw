@@ -17,7 +17,7 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 nn_atk_2b8e00_alt1(__int64, __int64*) __asm__("nn_atk_2b8e00");
 __int64 nn_os_GetSystemTick_alt1() __asm__("nn_os_GetSystemTick");
 __int64 game_unnamed_29c870(__int64 result, __int64, unsigned int, __int64,
-                           __int64, __int64);
+                            __int64, __int64);
 __int64 StreamSoundLoader_StreamDataLoadTask_Unknown2(__int64 a1, __int64 a2);
 
 __int64 StreamSoundLoader_29d180(__int64 a1, __int64 a2, __int64 a3, int a4,
@@ -389,8 +389,8 @@ LABEL_29:
     v52_.v54 = v46;
     v52_.v55 = v48;
   LABEL_74:
-    GameHr_2b8d40((__int64)&v62_.v62, &SystemTickEv, &v59,
-                       (__int64)v56_.v56, &v52_.v52);
+    GameHr_2b8d40((__int64)&v62_.v62, &SystemTickEv, &v59, (__int64)v56_.v56,
+                  &v52_.v52);
     nn_atk_2b8e00_alt1(v50, &v61);
     return 1;
   }
@@ -399,8 +399,9 @@ LABEL_29:
 
 __int64 StreamSoundLoader_StreamDataLoadTask_Unknown2(__int64 a1, __int64 a2)
 {
-  return game_unnamed_29c870(*(_QWORD*)(a1 + 224), a1 + 72, *(_DWORD*)(a1 + 200),
-                            *(_QWORD*)(a1 + 208), *(_QWORD*)(a1 + 216), a2);
+  return game_unnamed_29c870(*(_QWORD*)(a1 + 224), a1 + 72,
+                             *(_DWORD*)(a1 + 200), *(_QWORD*)(a1 + 208),
+                             *(_QWORD*)(a1 + 216), a2);
 }
 
 #pragma GCC visibility pop

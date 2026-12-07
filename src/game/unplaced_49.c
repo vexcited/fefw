@@ -5,8 +5,9 @@
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* GameHr_e07e20(unsigned __int8*);
 __int64 memchr_plt(__int64, int, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(__int64, unsigned __int64, unsigned __int64,
-                            const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+    __int64, unsigned __int64, unsigned __int64, const char*, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -153,8 +154,8 @@ LABEL_8:
       }
       if (*(_DWORD*)v21 == 1598310736) {
         if (v21 != v19 && v21 - v18 != -1) {
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)&v41_.v41, v21 - v18, 4u,
-                              &GameData_1a9f09e, 0);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+              (__int64)&v41_.v41, v21 - v18, 4u, &GameData_1a9f09e, 0);
           v10 = v41_.v41;
           v12 = v41_.v42;
           v11 = (__int64)v41_.v43;

@@ -101,8 +101,7 @@ ItemCandidatesForAll_12eff40_alt1() __asm__("ItemCandidatesForAll_12eff40");
 __int64 ItemCandidatesForAll_12f1580(__int64 a1, unsigned int* a2);
 __int64 ItemCandidatesForAll_12f25c0(__int64 a1, __int64 a2);
 void ItemCandidatesForAll_12f3c30(__int64 result, unsigned int a2);
-_QWORD* GameRoutine_12f61a0_alt1(_QWORD*,
-                                 __int64*) __asm__("GameHr_12f61a0");
+_QWORD* GameRoutine_12f61a0_alt1(_QWORD*, __int64*) __asm__("GameHr_12f61a0");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 extern __int64 GameData_212cd90_alt1[21] __asm__("GameData_212cd90");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -740,8 +739,8 @@ LABEL_118:
   v228_.v229 = v228_.v228;
   v226_.v226[0] = GameData_20245b8;
   v226_.v226[1] = &v232;
-  game_12f2800((__int64)&v234_.v234, (__int64)v230_.v230,
-                      (__int64)v228_.v228, (__int64)v226_.v226);
+  game_12f2800((__int64)&v234_.v234, (__int64)v230_.v230, (__int64)v228_.v228,
+               (__int64)v226_.v226);
   if (v226_.v227 == v226_.v226) {
     v59 = 32;
   }
@@ -897,8 +896,8 @@ LABEL_138:
   v228_.v229 = v228_.v228;
   v226_.v226[0] = GameData_20247b8;
   v226_.v226[1] = &v211_.v211;
-  game_12f2800((__int64)&v234_.v234, (__int64)v230_.v230,
-                      (__int64)v228_.v228, (__int64)v226_.v226);
+  game_12f2800((__int64)&v234_.v234, (__int64)v230_.v230, (__int64)v228_.v228,
+               (__int64)v226_.v226);
   if (v226_.v227 == v226_.v226) {
     v87 = 32;
   }

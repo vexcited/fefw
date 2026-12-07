@@ -964,9 +964,8 @@ __int64 llvm_libcxx_21_libcxx_include___functional_faaf00()
     v58 = 40;
     goto LABEL_213;
   }
-  return GameHr_2b0((__int64)game_fa7fe0,
-                         (__int64)&GameData_2229d78,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)game_fa7fe0, (__int64)&GameData_2229d78,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

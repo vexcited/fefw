@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void math_620890(PSEUDO_X8, float32x4_t*,
-                                                   float32x4_t*, float);
+                                            float32x4_t*, float);
 __attribute__((swiftcall)) void math_620ce0(PSEUDO_X8, float32x4_t* result,
                                             float32x4_t*, float);
 __attribute__((swiftcall)) void math_620ea0(PSEUDO_X8, float32x4_t*,

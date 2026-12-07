@@ -71,7 +71,8 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure3_Invoke(__int64 a1,
 __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure4_Invoke();
 _QWORD* GameRoutine_658c00(_QWORD* result);
 _QWORD* RouteMenuItem_166e450(__int64, char**, __int64, __int64, __int64);
-__int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(__int64, signed int, __int64, __int64))();
+__int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
+    __int64, signed int, __int64, __int64))();
 __int64 GameHr_145c3e0();
 __int64 GameHr_946c20(int);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -930,7 +931,8 @@ game_menu_anonymous_ProcNextSeq_CheckFree_closure0_Invoke_16b14d0(__int64 a1,
   v12_.v12[0] = GameData_208ad80;
   v12_.v12[1] = v2;
   v12_.v13 = v12_.v12;
-  game_facility_IndividualMenu_CreateFirstReminderDialog(v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
+  game_facility_IndividualMenu_CreateFirstReminderDialog(
+      v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
   }
@@ -1014,7 +1016,8 @@ game_menu_anonymous_ProcNextSeq_CheckFree_closure_Invoke_16b19c0(__int64 a1,
   v12_.v12[0] = GameData_208ad80;
   v12_.v12[1] = v2;
   v12_.v13 = v12_.v12;
-  game_facility_IndividualMenu_CreateFirstReminderDialog(v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
+  game_facility_IndividualMenu_CreateFirstReminderDialog(
+      v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
   }

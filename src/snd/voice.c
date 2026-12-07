@@ -65,8 +65,7 @@ __int64 GameRoutine_118fd0(_QWORD);
 __int64 GameRoutine_119010(_QWORD);
 __int64 GameRoutine_190200_alt1(__int64, char*) __asm__("GameHr_190200");
 __int64 GameHr_190240(__int64);
-__int64 GameHr_190260(unsigned __int8*, unsigned __int8*,
-                           unsigned __int64);
+__int64 GameHr_190260(unsigned __int8*, unsigned __int8*, unsigned __int64);
 __int64
 GameRoutine_1905a40_alt1(__int64*, __int64,
                          unsigned __int64) __asm__("GameRoutine_1905a40");
@@ -112,8 +111,8 @@ __int64
 snd_fnd_WeakHandle_reset_alt1(__int64) __asm__("snd_fnd_WeakHandle_reset");
 __int64 snd_fnd_WeakHandle_set_alt1(__int64,
                                     __int64) __asm__("snd_fnd_WeakHandle_set");
-unsigned __int64
-GameRoutine_190020_alt2(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt2(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 void snd_Fade_Fade_10c910_alt1(__int64, int) __asm__("snd_Fade_Fade_10c910");
 _BYTE* Voice_144910(_BYTE* result);
 __int64 Voice_1460e0(__int64 result);
@@ -2473,8 +2472,8 @@ LABEL_6:
     (*(void (**)(_QWORD, __int64))(**(_QWORD**)(a1 + 5760) + 24LL))(
         *(_QWORD*)(a1 + 5760), 2);
     v6 = *(_QWORD*)(a1 + 5760);
-    v7 = (unsigned __int8*)GameHr_f4760(
-        (_DWORD*)(*(_QWORD*)(a1 + 5648) + 76LL));
+    v7 =
+        (unsigned __int8*)GameHr_f4760((_DWORD*)(*(_QWORD*)(a1 + 5648) + 76LL));
     v21[0] = (unsigned int)snd_fnd_calcCrc32(v7, 0);
     v21[1] = (unsigned int)snd_fnd_calcCrc32Reverse_alt1((const char*)v7, 0);
     (*(void (**)(__int64, _DWORD*))(*(_QWORD*)v6 + 64LL))(v6, v21);

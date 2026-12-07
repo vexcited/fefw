@@ -2283,7 +2283,7 @@ bool EffectConst_964040(__int64 a1)
           v17 = (_QWORD*)GameData_224b6a0;
           if (GameData_224b6a0 >= (unsigned __int64)GameData_224b6a8) {
             v20 = GameHr_14a36c0(&GameData_224b698, (__int64*)(a1 + 8),
-                                      (int*)&v25);
+                                 (int*)&v25);
           }
           else {
             v18 = *(_QWORD*)(a1 + 8);

@@ -213,9 +213,8 @@ void GameRoutine_7188e0_alt1(__int64*) __asm__("GameRoutine_7188e0");
 void List_93b820_alt1(__int64*) __asm__("List_93b820");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64
-GameRoutine_12274e0_alt1(__int64 result,
-                         unsigned __int64*) __asm__("GameHr_12274e0");
+__int64 GameRoutine_12274e0_alt1(__int64 result,
+                                 unsigned __int64*) __asm__("GameHr_12274e0");
 __int64 GameRoutine_6c47b0_alt1(__int64, _BYTE*, char,
                                 char) __asm__("GameHr_6c47b0");
 __int64 GameRoutine_6e9fa0_alt1(__int64) __asm__("GameHr_6e9fa0");
@@ -235,8 +234,7 @@ __int64 GameHr_716760(__int64);
 __int64 GameHr_71e3e0(__int64, __int64*);
 __int64 GameHr_71e760(__int64);
 __int64 GameHr_974180(__int64, __int64*);
-__int64 GameRoutine_8eb7a0_alt2(__int64,
-                                __int64*) __asm__("GameHr_8eb7a0");
+__int64 GameRoutine_8eb7a0_alt2(__int64, __int64*) __asm__("GameHr_8eb7a0");
 __int64 game_973a90(_QWORD*);
 __int64 nn_oe_GetProgramTotalActiveTime_alt1() __asm__(
     "nn_oe_GetProgramTotalActiveTime");

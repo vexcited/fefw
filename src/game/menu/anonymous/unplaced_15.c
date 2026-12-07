@@ -30,8 +30,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 bool GameHr_1613a00(__int64, __int64, __int64);
 bool GameHr_1613dd0(__int64*, __int64*, __int64*, __int64*, __int64*);
-bool GameHr_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*,
-                         __int64*);
+bool GameHr_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*, __int64*);
 bool ProcEquipUnitSelectMenu_17ae020(__int64, __int64, char);
 char* game_util_Format(const char*, ...);
 double snd_Fade_Fade_10c830(__int64, float);

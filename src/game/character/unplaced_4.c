@@ -7,8 +7,8 @@ extern __int64 (*GameData_20100f0[])();
 extern _UNKNOWN* GameData_212c2f0;
 __n128 game_109ded0(__int128*, int8x16_t*, __int64);
 
-__int64 game_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*,
-                            float32x4_t*, _DWORD*);
+__int64 game_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*, float32x4_t*,
+                     _DWORD*);
 __int64 GameHr_11188c0(__int64 result, int*, __int64**, __int64, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern _UNKNOWN* GameData_212c188;
@@ -1989,7 +1989,7 @@ LABEL_228:
     v368[1] = v384_.v404;
     v384_.v384 = (__int64)v368;
     result = GameHr_11188c0((__int64)&v369, (int*)&v377_.v377,
-                                 (__int64**)&v384_.v384, 8, 1);
+                            (__int64**)&v384_.v384, 8, 1);
     v384_.v386 = v371;
     LODWORD(v384_.v387) = v372;
     v384_.v384 = v369;

@@ -296,7 +296,8 @@ __int64* unplaced_5e5930(__int64* result, __int64 a2)
     _ZN2nn4diag6detail9AbortImplEv_plt();
   }
   if (*(_BYTE*)(a2 + 48) == 1) {
-    result = (__int64*)_ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt(a2);
+    result =
+        (__int64*)_ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt(a2);
     *(_BYTE*)(a2 + 48) = 0;
   }
   atomic_store(0, (unsigned __int8*)(v2 + 552));

@@ -448,9 +448,8 @@ char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
@@ -5669,23 +5668,21 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
     v14 = v13[2];
     v15 = v13[3];
     task_17d8b50((void*)((__int64*)v45_.v45), v13[1],
-                        (__int64)&GameData_21759e0);
+                 (__int64)&GameData_21759e0);
     if (((__int64)v45_.v45[0] & 1) != 0) {
       v16 = v45_.v46;
     }
     else {
       v16 = (char*)v45_.v45 + 1;
     }
-    task_17d8c30((void*)((__int64*)v43_.v43), v14,
-                        (__int64)&GameData_21759e0);
+    task_17d8c30((void*)((__int64*)v43_.v43), v14, (__int64)&GameData_21759e0);
     if (((__int64)v43_.v43[0] & 1) != 0) {
       v17 = v43_.v44;
     }
     else {
       v17 = (char*)v43_.v43 + 1;
     }
-    task_17d8d20((void*)((__int64*)v41_.v41), v15,
-                        (__int64)&GameData_21759e0);
+    task_17d8d20((void*)((__int64*)v41_.v41), v15, (__int64)&GameData_21759e0);
     v18 = msg_MessageManager_instance__ptr[0];
     if (((__int64)v41_.v41[0] & 1) != 0) {
       v19 = v41_.v42;

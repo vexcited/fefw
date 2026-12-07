@@ -5,7 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 Value_b60(unsigned __int64*, __int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -530,7 +532,9 @@ __attribute__((swiftcall)) void wld_c52f90(PSEUDO_X8 x8_, __int64 a1)
   else {
     v9 = (unsigned __int64)LOBYTE(f_.v43[0]) >> 1;
   }
-  v10 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)f_.v45, v8, v9);
+  v10 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)f_.v45, v8, v9);
   v11 = *v10;
   v12 = v10[1];
   *v10 = 0;

@@ -21,7 +21,7 @@ __int64 ProcHubSeqFieldKill_Destructor(__int64 a1);
 __int64 ProcHubSeqFieldKill_DeletingDestructor(__int64 a1);
 void ProcHubSeqFieldKill_Unknown3(__int64 a1);
 __attribute__((swiftcall)) void game_hub_e00100(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, float);
+                                                _QWORD, float);
 __attribute__((swiftcall)) void GameRoutine_e1b4d0(PSEUDO_X8);
 __attribute__((swiftcall)) void game_eb5940(PSEUDO_X8);
 __attribute__((swiftcall)) void GameRoutine_eb68e0(PSEUDO_X8, int);
@@ -100,8 +100,7 @@ GameRoutine_d5ffa0_alt1(__int64* result, __int64, __int64,
                         unsigned __int64) __asm__("GameRoutine_d5ffa0");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_d783a0_alt1(__int64 result,
-                                float) __asm__("GameHr_d783a0");
+__int64 GameRoutine_d783a0_alt1(__int64 result, float) __asm__("GameHr_d783a0");
 __int64
 HubCharacterNatives_cee710_alt1(__int64, int, __int64, __int64, __int64,
                                 float) __asm__("HubCharacterNatives_cee710");
@@ -829,7 +828,7 @@ void ProcHubSeqFieldKill_da4660(__int64 a1)
           v12 = COERCE_AS(__typeof__(v12),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       game_hub_e00100((void*)(&v22), v12, &v17_.v19, &v23,
-                         fminf(vcvts_n_f32_u32(v3, 3u), 0x1.0000000000000p+0f)),
+                      fminf(vcvts_n_f32_u32(v3, 3u), 0x1.0000000000000p+0f)),
           v12 = COERCE_AS(__typeof__(v12),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       if (v17_.v21 == 1) {

@@ -128,7 +128,7 @@ __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 game_gameui_1582e00(__int64, int);
 __int64 JobIcon_19a8d80(__int64, __int64, char, unsigned int*, __int64, int,
-                            char, char, __int16);
+                        char, char, __int16);
 __int64 Impl_13261c0(__int64);
 __int64 JobIcon_19a9d00(__int64);
 __int64 LayoutAccessor_15635a0_alt2(__int64*, __int64,
@@ -2000,9 +2000,9 @@ void GmapUIDef_1653f50(_DWORD* a1, __int64 a2)
             LayoutAccessor_155e830_alt1((__int64)v6, 1);
             GameHr_1562680_alt1((__int64)v6, (unsigned int*)"TypeEnemy",
                                 0x1.0000000000000p+0f);
-            v18 = (unsigned int*)(GameHr_1342060(*((_QWORD*)a1 + 1))
-                                      ? "Btl"
-                                      : "CmdBtl");
+            v18 =
+                (unsigned int*)(GameHr_1342060(*((_QWORD*)a1 + 1)) ? "Btl"
+                                                                   : "CmdBtl");
             GameHr_1562680_alt1((__int64)v6, v18, 0x1.0000000000000p+0f);
             v19 = *(_BYTE*)(*((_QWORD*)a1 + 1) + 546LL);
             v28[0] = "L_Class";
@@ -2042,9 +2042,8 @@ void GmapUIDef_1653f50(_DWORD* a1, __int64 a2)
                       LODWORD(v29_.v29) =
                           *(_DWORD*)((char*)((_UNKNOWN*)0x98LL) +
                                      (_QWORD)GameData_212da30);
-                      JobIcon_19a8d80(v21, v24, v26,
-                                          (unsigned int*)&v29_.v29, 0, -1, 0, 0,
-                                          0);
+                      JobIcon_19a8d80(v21, v24, v26, (unsigned int*)&v29_.v29,
+                                      0, -1, 0, 0, 0);
                     }
                   }
                 }

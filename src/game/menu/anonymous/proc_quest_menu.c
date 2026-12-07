@@ -7,7 +7,8 @@ __attribute__((swiftcall)) void GameRoutine_8903a0(PSEUDO_X8, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_1845b60(_QWORD);
 __int64 GameRoutine_1846260(_QWORD);
-__int64 llvm_libcxx_21_libcxx_include___functional_1847710(_QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_1847710(_QWORD, _QWORD,
+                                                           _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSideStoryData_12b51c0(_QWORD, _QWORD);
 __int64 GameSubquestData_125a300(_QWORD, _QWORD, _QWORD);
@@ -1007,7 +1008,7 @@ LABEL_30:
       v26 = (_QWORD*)fw_memory_g_heap_manager_ptr;
       if (*(_QWORD*)GameData_212efa8[0] != 0) {
         QuestSupport_1030ce0((void*)&v65_.v65, *(_QWORD*)GameData_212efa8[0],
-                            *(_QWORD*)(v42 + 152));
+                             *(_QWORD*)(v42 + 152));
         v53 = *(_QWORD*)(v42 + 112);
         *(_DWORD*)(v42 + 96) = (_DWORD)v65_.v65;
         v54 = v65_.v66;

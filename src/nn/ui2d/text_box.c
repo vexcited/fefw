@@ -86,8 +86,7 @@ __int64 TextBox_55c6e0(_QWORD);
 __int64 TextBox_Unknown39(__int64 result, __int64 a2, unsigned __int16 a3,
                           unsigned __int16 a4);
 extern _UNKNOWN* GameData_2135448;
-float GameRoutine_55c190_alt1(__int64, float,
-                              float) __asm__("GameHr_55c190");
+float GameRoutine_55c190_alt1(__int64, float, float) __asm__("GameHr_55c190");
 float Pane_58e030(__int64);
 float fmodf(float, float);
 float nn_ui2d_59f160(float*, int, float);

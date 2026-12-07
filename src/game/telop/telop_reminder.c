@@ -89,7 +89,7 @@ __int64 TelopReminder_Unknown33(__int64 a1)
       v17_.v20 = -65529;
       v17_.v21 = -65528;
       v4 = task_a4dbe0(v3, "MID_Sys_FreeAction_BattlePrepare_Start", 0,
-                              &v17_.v17[0]);
+                       &v17_.v17[0]);
       if (v4 != nullptr) {
         v5 = (__int64)v4;
         v6 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168),

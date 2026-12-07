@@ -42,8 +42,7 @@ __int64 ProcPartSelect_Unknown96(_QWORD* a1);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_173e750_alt1(__int64, __int64, __int64, char,
                                  char) __asm__("game_gameui_173e750");
-__int64
-GameRoutine_185a020_alt1(unsigned __int8) __asm__("GameHr_185a020");
+__int64 GameRoutine_185a020_alt1(unsigned __int8) __asm__("GameHr_185a020");
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 UnitUtil_15e0120(__int64);
 __int64 UnitUtil_15e0200(__int64);
@@ -59,8 +58,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
 char* GameHr_67ed20(_QWORD*);
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void LayoutAccessor_1562060(__int64*, const char*, const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

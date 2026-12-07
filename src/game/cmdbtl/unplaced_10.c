@@ -155,8 +155,7 @@ void game_cmdbtl_10118b0(__int64 a1)
           *(_DWORD*)(v5 + 32) != 0 ||
       (game_HashString((__int64)&GameData_1a9c715),
        *(_BYTE*)((v6 = *(_QWORD*)(a1 + 48)) + 188) == 0) ||
-      !GameHr_1013eb0(*(_QWORD*)(a1 + 56), v3,
-                           *(unsigned __int8*)(v6 + 188))) {
+      !GameHr_1013eb0(*(_QWORD*)(a1 + 56), v3, *(unsigned __int8*)(v6 + 188))) {
     v8 = game_820d50(18);
     if (game_GameModeData_instance_ == 0 ||
         (v9 = game_GameVariableTable_Find(
@@ -167,7 +166,7 @@ void game_cmdbtl_10118b0(__int64 a1)
       v10 = *(_QWORD*)(a1 + 48);
       if (*(_BYTE*)(v10 + 189) != 0 &&
           GameHr_1013eb0(*(_QWORD*)(a1 + 56), v3,
-                              *(unsigned __int8*)(v10 + 189))) {
+                         *(unsigned __int8*)(v10 + 189))) {
         game_1013d60_alt1(*(_QWORD*)(a1 + 56), 1);
       }
     }

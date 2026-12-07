@@ -202,60 +202,94 @@ __int64 strcmp_plt(_QWORD, _QWORD);
 __int64 _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD,
+                                                          _QWORD);
 __int64 _ZN2nn4diag6detail9AbortImplEPKNS_6ResultE_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn2fs7UnmountEPKc_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(
+    _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os13FinalizeEventEPNS0_9EventTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11SignalEventEPNS0_9EventTypeE_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 _ZN2nn7account10InitializeEv_plt(void);
 __int64 _ZN2nn7account22TryOpenPreselectedUserEPNS0_10UserHandleE_plt(_QWORD);
 __int64 _ZN2nn4diag6detail9AbortImplEv_plt(_QWORD);
-__int64 _ZN2nn7account9GetUserIdEPNS0_3UidERKNS0_10UserHandleE_plt(_QWORD, _QWORD);
+__int64 _ZN2nn7account9GetUserIdEPNS0_3UidERKNS0_10UserHandleE_plt(_QWORD,
+                                                                   _QWORD);
 __int64 _ZN2nn7account9CloseUserERKNS0_10UserHandleE_plt(_QWORD);
 __int64 _ZN2nn2fs13MountSaveDataEPKcRKNS_7account3UidE_plt(_QWORD, _QWORD);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2oe25GetProgramTotalActiveTimeEv_plt(_QWORD);
-__int64 _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os18FinalizeLightEventEPNS0_14LightEventTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11StartThreadEPNS0_10ThreadTypeE_plt(_QWORD);
 __int64 _ZN2nn2os10WaitThreadEPNS0_10ThreadTypeE_plt(_QWORD);
 __int64 _ZN2nn2os13DestroyThreadEPNS0_10ThreadTypeE_plt(_QWORD);
 __int64 _ZN2nn2os19InitializeMultiWaitEPNS0_13MultiWaitTypeE_plt(__int64);
 __int64 _ZN2nn2os21UnlinkMultiWaitHolderEPNS0_19MultiWaitHolderTypeE_plt(void);
-__int64 _ZN2nn2os23FinalizeMultiWaitHolderEPNS0_19MultiWaitHolderTypeE_plt(_QWORD);
+__int64
+    _ZN2nn2os23FinalizeMultiWaitHolderEPNS0_19MultiWaitHolderTypeE_plt(_QWORD);
 __int64 _ZN2nn2os17FinalizeMultiWaitEPNS0_13MultiWaitTypeE_plt(_QWORD);
-__int64 _Z30nvnNativeImageBuilderSetDeviceP21NVNnativeImageBuilderP9NVNdevice_plt(_QWORD, __int64);
-__int64 _Z32nvnNativeImageBuilderSetDefaultsP21NVNnativeImageBuilder_plt(_QWORD);
-__int64 _Z41nvnNativeImageBuilderSetNativeImageHandleP21NVNnativeImageBuilderN2nn2gs17NativeImageHandleE_plt(_QWORD, _QWORD);
-__int64 _Z40nvnNativeImageBuilderSetMemoryPermissionP21NVNnativeImageBuilder30NVNnativeImageMemoryPermission_plt(_QWORD, _QWORD);
-__int64 _Z30nvnNativeImageBuilderSetFormatP21NVNnativeImageBuilder9NVNformat_plt(_QWORD, _QWORD);
-__int64 _Z24nvnNativeImageInitializeP14NVNnativeImagePK21NVNnativeImageBuilder_plt(_QWORD, _QWORD);
-__int64 _Z35nvnTextureInitializeFromNativeImageP10NVNtextureP14NVNnativeImage_plt(_QWORD, _QWORD);
+__int64
+_Z30nvnNativeImageBuilderSetDeviceP21NVNnativeImageBuilderP9NVNdevice_plt(
+    _QWORD, __int64);
+__int64
+    _Z32nvnNativeImageBuilderSetDefaultsP21NVNnativeImageBuilder_plt(_QWORD);
+__int64
+    _Z41nvnNativeImageBuilderSetNativeImageHandleP21NVNnativeImageBuilderN2nn2gs17NativeImageHandleE_plt(
+        _QWORD, _QWORD);
+__int64
+    _Z40nvnNativeImageBuilderSetMemoryPermissionP21NVNnativeImageBuilder30NVNnativeImageMemoryPermission_plt(
+        _QWORD, _QWORD);
+__int64
+    _Z30nvnNativeImageBuilderSetFormatP21NVNnativeImageBuilder9NVNformat_plt(
+        _QWORD, _QWORD);
+__int64
+    _Z24nvnNativeImageInitializeP14NVNnativeImagePK21NVNnativeImageBuilder_plt(
+        _QWORD, _QWORD);
+__int64
+    _Z35nvnTextureInitializeFromNativeImageP10NVNtextureP14NVNnativeImage_plt(
+        _QWORD, _QWORD);
 __int64 _Z22nvnNativeImageFinalizeP14NVNnativeImage_plt(_QWORD);
-__int64 _ZN2nn2os22InitializeMessageQueueEPNS0_16MessageQueueTypeEPmm_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn2os16SendMessageQueueEPNS0_16MessageQueueTypeEm_plt(_QWORD, _QWORD);
+__int64 _ZN2nn2os22InitializeMessageQueueEPNS0_16MessageQueueTypeEPmm_plt(
+    _QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os16SendMessageQueueEPNS0_16MessageQueueTypeEm_plt(_QWORD,
+                                                                  _QWORD);
 __int64 _ZN2nn2os20FinalizeMessageQueueEPNS0_16MessageQueueTypeE_plt(_QWORD);
-__int64 _ZNK2nn5movie6Buffer9GetBufferEPPvPmS4__plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZNK2nn5movie6Buffer9GetBufferEPPvPmS4__plt(_QWORD, _QWORD, _QWORD,
+                                                    _QWORD);
 __int64 _ZN5movie10VideoFrame19SetEndOfStreamStateEb_plt(_QWORD, _QWORD);
-__int64 _ZN5movie12VideoDecoder17ReleaseVideoFrameEPNS_10VideoFrameE_plt(_QWORD, _QWORD);
-__int64 _ZN2nn5movie6Buffer14SetBufferFlagsENS0_11BufferFlagsE_plt(_QWORD, _QWORD);
-__int64 _ZN2nn2os19ReceiveMessageQueueEPmPNS0_16MessageQueueTypeE_plt(_QWORD, _QWORD);
-__int64 _ZN2nn5movie14MediaExtractor19GetSampleBufferSizeEPmi_plt(_QWORD, _QWORD);
+__int64
+    _ZN5movie12VideoDecoder17ReleaseVideoFrameEPNS_10VideoFrameE_plt(_QWORD,
+                                                                     _QWORD);
+__int64 _ZN2nn5movie6Buffer14SetBufferFlagsENS0_11BufferFlagsE_plt(_QWORD,
+                                                                   _QWORD);
+__int64 _ZN2nn2os19ReceiveMessageQueueEPmPNS0_16MessageQueueTypeE_plt(_QWORD,
+                                                                      _QWORD);
+__int64 _ZN2nn5movie14MediaExtractor19GetSampleBufferSizeEPmi_plt(_QWORD,
+                                                                  _QWORD);
 __int64 _ZN2nn5movie13MediaPropertyC1Ev_plt(_QWORD);
-__int64 _ZN5movie12VideoDecoder25GetVideoFrameRequirementsEPN2nn5movie13MediaPropertyE_plt(_QWORD, _QWORD);
+__int64
+    _ZN5movie12VideoDecoder25GetVideoFrameRequirementsEPN2nn5movie13MediaPropertyE_plt(
+        _QWORD, _QWORD);
 __int64 _ZNK2nn5movie13MediaProperty7GetSizeEPmPKc_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn5movie6BufferC1Ev_plt(_QWORD);
 __int64 _ZN2nn5movie6Buffer9SetBufferEPvmm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN5movie12VideoDecoder5StartEv_plt(_QWORD);
 __int64 _ZN5movie12VideoDecoder4StopEv_plt(_QWORD);
-__int64 _ZN5movie12VideoDecoder11DecodeAsyncEPKN2nn5movie6BufferE_plt(_QWORD, _QWORD);
-__int64 _ZN5movie12VideoDecoder17AcquireVideoFrameEPPNS_10VideoFrameE_plt(_QWORD, _QWORD);
+__int64 _ZN5movie12VideoDecoder11DecodeAsyncEPKN2nn5movie6BufferE_plt(_QWORD,
+                                                                      _QWORD);
+__int64
+    _ZN5movie12VideoDecoder17AcquireVideoFrameEPPNS_10VideoFrameE_plt(_QWORD,
+                                                                      _QWORD);
 __int64 _ZN5movie10VideoFrame19GetEndOfStreamStateEPb_plt(_QWORD, _QWORD);
 __int64 _ZN5movie10VideoFrame12GetTimeStampEPN2nn8TimeSpanE_plt(_QWORD, _QWORD);
-__int64 _ZN2nn5movie14MediaExtractor11ReadSamplesEPNS0_6BufferEi_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn5movie14MediaExtractor11ReadSamplesEPNS0_6BufferEi_plt(_QWORD,
+                                                                     _QWORD,
+                                                                     _QWORD);
 __int64 _ZN5movie12VideoDecoderC1Ev_plt(_QWORD);
 __int64 _ZN5movie10VideoFrameC1Ev_plt(_QWORD);
 __int64 _ZN2nn5movie14MediaExtractorC1Ev_plt(_QWORD);
@@ -264,7 +298,9 @@ __int64 _ZN2nn5movie8FinalizeEv_plt(void);
 __int64 _ZN2nn5movie14MediaExtractorD1Ev_plt(_QWORD);
 __int64 _ZN5movie12VideoDecoderD1Ev_plt(_QWORD);
 __int64 _ZN2nn5movie14MediaExtractor8FinalizeEv_plt(_QWORD);
-__int64 _ZN2nn2os27InitializeLightMessageQueueEPNS0_21LightMessageQueueTypeEPmm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZN2nn2os27InitializeLightMessageQueueEPNS0_21LightMessageQueueTypeEPmm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -332,10 +368,8 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 as_g_base_frame_counter;
 extern __int64 game_g_game_setting;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
-void GameRoutine_174d800_alt1(__int64*, float,
-                              float) __asm__("game_174d800");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
+void GameRoutine_174d800_alt1(__int64*, float, float) __asm__("game_174d800");
 void GameRoutine_18a5bc0_alt1(__int64) __asm__("game_gameui_control_18a5bc0");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
                               __int64) __asm__("ui_text_190a0c0");
@@ -1319,7 +1353,8 @@ __int64 GameHr_18cb7c0(__int64 a1)
     _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 632);
     return 22;
   }
-  _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(a1 + 544, 0, 1);
+  _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(
+      a1 + 544, 0, 1);
   if (*(_QWORD*)(a1 + 664) == 0) {
     v3 = *(_DWORD*)(a1 + 672);
     *(_QWORD*)(a1 + 664) = a1 + 544;
@@ -1465,13 +1500,21 @@ __int64 GameHr_18cc4c0(__int64 a1, __int64 a2, unsigned int a3)
 {
   _BYTE v7[256];
 
-  _Z30nvnNativeImageBuilderSetDeviceP21NVNnativeImageBuilderP9NVNdevice_plt(v7, a2);
+  _Z30nvnNativeImageBuilderSetDeviceP21NVNnativeImageBuilderP9NVNdevice_plt(v7,
+                                                                            a2);
   _Z32nvnNativeImageBuilderSetDefaultsP21NVNnativeImageBuilder_plt(v7);
-  _Z41nvnNativeImageBuilderSetNativeImageHandleP21NVNnativeImageBuilderN2nn2gs17NativeImageHandleE_plt(v7, a3);
-  _Z40nvnNativeImageBuilderSetMemoryPermissionP21NVNnativeImageBuilder30NVNnativeImageMemoryPermission_plt(v7, 1);
-  _Z30nvnNativeImageBuilderSetFormatP21NVNnativeImageBuilder9NVNformat_plt(v7, 56);
-  if ((unsigned __int8)_Z24nvnNativeImageInitializeP14NVNnativeImagePK21NVNnativeImageBuilder_plt(a1 + 24, v7) != 0) {
-    if ((unsigned __int8)_Z35nvnTextureInitializeFromNativeImageP10NVNtextureP14NVNnativeImage_plt(a1 + 536, a1 + 24) != 0) {
+  _Z41nvnNativeImageBuilderSetNativeImageHandleP21NVNnativeImageBuilderN2nn2gs17NativeImageHandleE_plt(
+      v7, a3);
+  _Z40nvnNativeImageBuilderSetMemoryPermissionP21NVNnativeImageBuilder30NVNnativeImageMemoryPermission_plt(
+      v7, 1);
+  _Z30nvnNativeImageBuilderSetFormatP21NVNnativeImageBuilder9NVNformat_plt(v7,
+                                                                           56);
+  if ((unsigned __int8)
+          _Z24nvnNativeImageInitializeP14NVNnativeImagePK21NVNnativeImageBuilder_plt(
+              a1 + 24, v7) != 0) {
+    if ((unsigned __int8)
+            _Z35nvnTextureInitializeFromNativeImageP10NVNtextureP14NVNnativeImage_plt(
+                a1 + 536, a1 + 24) != 0) {
       *(_DWORD*)(a1 + 16) = a3;
       (*(void (**)(__int64, __int64))GameData_21320f0[0])(a1 + 664, a2);
       return 1;
@@ -1627,7 +1670,8 @@ __int64 GameHr_18cc7c0(__int64 a1, __int64 a2, __int64 a3, int a4, int a5,
   if (v13 == 0) {
     return 17;
   }
-  _ZN2nn2os22InitializeMessageQueueEPNS0_16MessageQueueTypeEPmm_plt(a1 + 488, v13, 256);
+  _ZN2nn2os22InitializeMessageQueueEPNS0_16MessageQueueTypeEPmm_plt(a1 + 488,
+                                                                    v13, 256);
   v14 = GameRoutine_651b90(*v12, 0x10000, 4096, 0);
   *(_QWORD*)a1 = v14;
   if (v14 == 0) {
@@ -2703,7 +2747,8 @@ __int64 GameHr_18d1060(__int64 a1)
   *(_QWORD*)(a1 + 664) = 0;
   *(_DWORD*)(a1 + 672) = 0;
   *(_WORD*)(a1 + 680) = 256;
-  _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(a1 + 684, 0, 0);
+  _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(
+      a1 + 684, 0, 0);
   *(_WORD*)(a1 + 736) = 0;
   *(_QWORD*)(a1 + 752) = 0;
   *(_DWORD*)(a1 + 760) = 0;
@@ -3524,11 +3569,13 @@ _QWORD* GameHr_18db340(_QWORD* result)
       if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
         v6 = 56;
       }
-      result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6, (_QWORD)(v1));
+      result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+          *(_QWORD*)v3 + v6, (_QWORD)(v1));
     }
   }
   for (i = (_QWORD*)v2[3]; i != nullptr;
-       result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v8, (_QWORD)(v9))) {
+       result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+           *(_QWORD*)v3 + v8, (_QWORD)(v9))) {
     v9 = i;
     i = (_QWORD*)*i;
     if ((v9[2] & 1) != 0 && v9[4] != 0) {
@@ -3538,7 +3585,8 @@ _QWORD* GameHr_18db340(_QWORD* result)
       else {
         v10 = 56;
       }
-      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v10, (_QWORD)(v9[4]));
+      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v10,
+                                                (_QWORD)(v9[4]));
     }
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) != 0) {
       v8 = 128;
@@ -3554,7 +3602,8 @@ _QWORD* GameHr_18db340(_QWORD* result)
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v12 = 56;
     }
-    return (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v12, (_QWORD)(v11));
+    return (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)v3 + v12, (_QWORD)(v11));
   }
   return result;
 }
@@ -3806,7 +3855,7 @@ __int64 GameHr_18defc0()
   GameData_226b688 = (__int64)v0;
   strcpy(v0, "Field_LensFlare_Sunstreak");
   return GameHr_2b0(GameData_212dd70, (__int64)&GameData_226b678,
-                         (__int64)&GameData_1f50948);
+                    (__int64)&GameData_1f50948);
 }
 
 char* GameHr_18df040(char* result)
@@ -5233,8 +5282,8 @@ __int64 GameHr_18e4620(__int64 result, __int64 a2)
           else {
             v16 = 56;
           }
-          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v10 + v16,
-                                       (_QWORD)(*(_QWORD*)(v2 + 56)));
+          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+              *(_QWORD*)v10 + v16, (_QWORD)(*(_QWORD*)(v2 + 56)));
         }
         v11 = v6[5];
         v12 = v6[7];
@@ -5259,8 +5308,8 @@ LABEL_11:
         else {
           v9 = 56;
         }
-        result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(GameData_2265ee0 + v9,
-                                     (_QWORD)(*(_QWORD*)(v8 - 16)));
+        result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+            GameData_2265ee0 + v9, (_QWORD)(*(_QWORD*)(v8 - 16)));
       }
       v8 -= 72;
     } while (v8 != v2);
@@ -5987,7 +6036,8 @@ __int64* GameHr_18f4120(__int64* result, __int64 a2, __int64 a3,
             else {
               v12 = 56;
             }
-            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v11 + v12, (_QWORD)(*(v10 - 6)));
+            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v11 + v12,
+                                                      (_QWORD)(*(v10 - 6)));
           }
           if ((*(_BYTE*)(v10 - 11) & 1) != 0 && *(v10 - 9) != 0) {
             if (*(_QWORD*)(*(_QWORD*)v11 + 200LL) != 0) {
@@ -5996,7 +6046,8 @@ __int64* GameHr_18f4120(__int64* result, __int64 a2, __int64 a3,
             else {
               v13 = 56;
             }
-            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v11 + v13, (_QWORD)(*(v10 - 9)));
+            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v11 + v13,
+                                                      (_QWORD)(*(v10 - 9)));
           }
         }
         v10 -= 16;
@@ -6009,7 +6060,8 @@ __int64* GameHr_18f4120(__int64* result, __int64 a2, __int64 a3,
         if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
           v33 = 56;
         }
-        _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v33, (_QWORD)(v5));
+        _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+            *(_QWORD*)GameData_212bf68 + v33, (_QWORD)(v5));
       }
       v4 = 0;
       v9[1] = 0;
@@ -6118,8 +6170,8 @@ __int64* GameHr_18f4120(__int64* result, __int64 a2, __int64 a3,
             else {
               v30 = 56;
             }
-            result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v29 + v30,
-                                                   (_QWORD)(*(v14 - 6)));
+            result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+                *(_QWORD*)v29 + v30, (_QWORD)(*(v14 - 6)));
           }
           if ((*(_BYTE*)(v14 - 11) & 1) != 0 && *(v14 - 9) != 0) {
             if (*(_QWORD*)(*(_QWORD*)v29 + 200LL) != 0) {
@@ -6128,8 +6180,8 @@ __int64* GameHr_18f4120(__int64* result, __int64 a2, __int64 a3,
             else {
               v31 = 56;
             }
-            result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v29 + v31,
-                                                   (_QWORD)(*(v14 - 9)));
+            result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+                *(_QWORD*)v29 + v31, (_QWORD)(*(v14 - 9)));
           }
         }
         v14 -= 16;
@@ -6498,7 +6550,8 @@ __int64 GameHr_18f8920(_QWORD* a1)
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v6 = 56;
   }
-  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6, (_QWORD)(a1));
+  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6,
+                                                   (_QWORD)(a1));
 }
 
 void GameHr_18f89d0(__int64* a1, __int64* a2)
@@ -7562,7 +7615,8 @@ __int64 GameHr_18faa00(_QWORD* a1)
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v6 = 56;
   }
-  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6, (_QWORD)(a1));
+  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6,
+                                                   (_QWORD)(a1));
 }
 
 __int64 GameHr_18faab0(_QWORD* a1)
@@ -7583,7 +7637,8 @@ __int64 GameHr_18faab0(_QWORD* a1)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v3 = 56;
     }
-    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v3, (_QWORD)(v1));
+    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v3,
+                                              (_QWORD)(v1));
     a1 = v2;
   }
   return GameRoutine_16dd440(a1);
@@ -7617,7 +7672,8 @@ __int64 GameHr_18fab40(_QWORD* a1)
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v6 = 56;
   }
-  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6, (_QWORD)(a1));
+  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6,
+                                                   (_QWORD)(a1));
 }
 
 __int64 GameHr_18fdde0(__int64 a1, int* a2, char a3, __int64 a4)
@@ -7698,8 +7754,8 @@ __int64 GameHr_18fdde0(__int64 a1, int* a2, char a3, __int64 a4)
     memcpy_plt(v15, v13, v14);
     *(_QWORD*)(v9 + 1448) = v16;
   }
-  v17 = ProcInst_657850(v9, GameData_212c730, "ProcSystemUnitSelectMenu", 1,
-                           a1);
+  v17 =
+      ProcInst_657850(v9, GameData_212c730, "ProcSystemUnitSelectMenu", 1, a1);
   result = CmdBtlUnitSelectMenu_1638100(v17, a2);
   if (a4 != 0) {
     v20 = *(_QWORD**)(v9 + 232);
@@ -7814,8 +7870,8 @@ __int64 GameHr_18fe2f0(__int64 a1)
   game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce(a1);
   result = *(_QWORD*)(a1 + 336);
   if (result != 0) {
-    result = __dynamic_cast_plt(result, GameData_212e008[0],
-                                 GameData_212e0c8[0], 0);
+    result =
+        __dynamic_cast_plt(result, GameData_212e008[0], GameData_212e0c8[0], 0);
     if (result != 0) {
       v4 = *(_QWORD*)(a1 + 152);
       v5 = *(_QWORD*)(result + 88);
@@ -7908,8 +7964,7 @@ __int64 GameHr_18fe2f0(__int64 a1)
         *(_QWORD*)(v9 + 520) = v17;
       }
       *(_BYTE*)(v9 + 536) = v6;
-      ProcInst_657850(v9, GameData_21319e0, "CmdBtlSystemTroopSequence", 1,
-                         v7);
+      ProcInst_657850(v9, GameData_21319e0, "CmdBtlSystemTroopSequence", 1, v7);
       return 8;
     }
   }

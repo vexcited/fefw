@@ -15,7 +15,7 @@ __int64 ui_1567590(_QWORD, _QWORD);
 __int64 GameRoutine_16abc40(_QWORD);
 __int64 BasicMenu_16df7a0(_QWORD);
 __int64 GameHr_16e3a80(__int64 result, __int64* a2, __int64 a3, __int64 a4,
-                            char a5);
+                       char a5);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameHr_811a70(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -64,8 +64,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 ControlCreator_13633c0(_QWORD);
 __int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("ui_1567590");
+__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_811b80();
 __int64 GameHr_811c50();
@@ -1062,9 +1061,8 @@ __int64 ProcObeliskMemorySoundMenu_Unknown129(__int64 a1)
       v4 = v10_.v10;
     }
     else {
-      GameHr_16e3a80(
-          v1, (__int64*)v2, (__int64)v10_.v10,
-          (2 * __clz((unsigned __int64)((v2 - v1) >> 3))) ^ 0x7E, 1);
+      GameHr_16e3a80(v1, (__int64*)v2, (__int64)v10_.v10,
+                     (2 * __clz((unsigned __int64)((v2 - v1) >> 3))) ^ 0x7E, 1);
       v4 = v10_.v11;
       if (v10_.v11 == v10_.v10) {
         v5 = 32;
@@ -1656,7 +1654,7 @@ __int64 ProcObeliskMemorySoundMenu_16ac260(__int64 a1, char a2, char a3)
           v9 = COERCE_AS(__typeof__(v9),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v14 = task_a4dbe0(*msg_MessageManager_instance__ptr[0],
-                               "MID_MemorySoundMenu_BattleOff", 0, &tag_),
+                        "MID_MemorySoundMenu_BattleOff", 0, &tag_),
       v9 = COERCE_AS(__typeof__(v9),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       if (v14 != nullptr) {

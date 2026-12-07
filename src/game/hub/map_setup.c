@@ -84,8 +84,7 @@ __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
 char* GameRoutine_60a020(char*, const char*);
-char* GameHr_f88b70(__int64, const char*, unsigned __int64, __int64,
-                         __int64);
+char* GameHr_f88b70(__int64, const char*, unsigned __int64, __int64, __int64);
 extern _UNKNOWN GameData_1af2366;
 extern _UNKNOWN GameData_1afd9c8;
 extern __int64 (*GameData_2001f18[])();
@@ -98,8 +97,8 @@ extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
 long double GameHr_104bbc0(__int64, __int64, __int64, const char*);
 void GameHr_101b8e0(__int64, unsigned __int8*, __int64);
-void GameHr_104b280(_QWORD*, __int64, unsigned __int64, const char*,
-                         __int64, __int64);
+void GameHr_104b280(_QWORD*, __int64, unsigned __int64, const char*, __int64,
+                    __int64);
 void MapSetup_f88dc0_alt2(_QWORD*, unsigned __int8**);
 void __attribute__((noreturn)) GameRoutine_101bc10();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
@@ -1039,7 +1038,7 @@ void MapSetup_101a050(_QWORD* a1)
     }
   }
   v33 = GameHr_f88b70((__int64)a1, "Obelisk_KAI", 0xBu,
-                           (__int64)"Bg_Obelisk_A000", 15),
+                      (__int64)"Bg_Obelisk_A000", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -1105,7 +1104,7 @@ void MapSetup_101a050(_QWORD* a1)
   {
     long double
         r_ = GameHr_104bbc0((__int64)v33, (__int64)"EmissionColor", 13,
-                                 "Mat_Stn_Crystal_000"),
+                            "Mat_Stn_Crystal_000"),
         v102 = COERCE_AS(__typeof__(v102),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v104 = COERCE_AS(__typeof__(v104),
@@ -1168,8 +1167,8 @@ void MapSetup_101a050(_QWORD* a1)
   v265_.v265 = (__int64)GameData_2001f18;
   v269_.v269[0] = &v265_.v265;
   LODWORD(v265_.v266) = v220;
-  GameHr_104b280(v35, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v265_.v265),
+  GameHr_104b280(v35, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000", 19,
+                 (__int64)&v265_.v265),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -1553,7 +1552,7 @@ LABEL_70:
   *(_QWORD*)(v49 + 8) = v35;
 LABEL_76:
   v50 = GameHr_f88b70((__int64)a1, "Obelisk_DIETRICH", 0x10u,
-                           (__int64)"Bg_Obelisk_A001", 15),
+                      (__int64)"Bg_Obelisk_A001", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -1617,8 +1616,8 @@ LABEL_76:
   v262_.v262 = GameData_2001f18;
   v262_.v263 = v43;
   v262_.v264 = &v262_.v262;
-  GameHr_104b280(v50, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v262_.v262),
+  GameHr_104b280(v50, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000", 19,
+                 (__int64)&v262_.v262),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -1999,7 +1998,7 @@ LABEL_87:
   *(_QWORD*)(v59 + 16) = v51;
 LABEL_93:
   v60 = GameHr_f88b70((__int64)a1, "Obelisk_THEODORA", 0x10u,
-                           (__int64)"Bg_Obelisk_A002", 15),
+                      (__int64)"Bg_Obelisk_A002", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -2063,8 +2062,8 @@ LABEL_93:
   v257_.v257 = GameData_2001f18;
   v257_.v258 = v43;
   v257_.v259 = &v257_.v257;
-  GameHr_104b280(v60, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v257_.v257),
+  GameHr_104b280(v60, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000", 19,
+                 (__int64)&v257_.v257),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -2445,7 +2444,7 @@ LABEL_104:
   *(_QWORD*)(v69 + 24) = v61;
 LABEL_110:
   v70 = GameHr_f88b70((__int64)a1, "Obelisk_LEDA", 0xCu,
-                           (__int64)"Bg_Obelisk_A003", 15),
+                      (__int64)"Bg_Obelisk_A003", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -2509,8 +2508,8 @@ LABEL_110:
   v252_.v252 = GameData_2001f18;
   v252_.v253 = v43;
   v252_.v254 = &v252_.v252;
-  GameHr_104b280(v70, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v252_.v252),
+  GameHr_104b280(v70, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000", 19,
+                 (__int64)&v252_.v252),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -2891,7 +2890,7 @@ LABEL_121:
   *(_QWORD*)(v79 + 32) = v71;
 LABEL_127:
   v80 = GameHr_f88b70((__int64)a1, "Obelisk_BERTRAND", 0x10u,
-                           (__int64)"Bg_Obelisk_A004", 15),
+                      (__int64)"Bg_Obelisk_A004", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -2955,8 +2954,8 @@ LABEL_127:
   v247_.v247 = GameData_2001f18;
   v247_.v248 = v43;
   v247_.v249 = &v247_.v247;
-  GameHr_104b280(v80, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v247_.v247),
+  GameHr_104b280(v80, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000", 19,
+                 (__int64)&v247_.v247),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -3337,7 +3336,7 @@ LABEL_138:
   *(_QWORD*)(v89 + 40) = v81;
 LABEL_144:
   v90 = GameHr_f88b70((__int64)a1, "Obelisk_TALIMOON", 0x10u,
-                           (__int64)"Bg_Obelisk_A005", 15),
+                      (__int64)"Bg_Obelisk_A005", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -3401,8 +3400,8 @@ LABEL_144:
   v242_.v242 = GameData_2001f18;
   v242_.v243 = v43;
   v242_.v244 = &v242_.v242;
-  GameHr_104b280(v90, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v242_.v242),
+  GameHr_104b280(v90, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000", 19,
+                 (__int64)&v242_.v242),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -3783,7 +3782,7 @@ LABEL_155:
   *(_QWORD*)(v99 + 48) = v91;
 LABEL_161:
   v100 = GameHr_f88b70((__int64)a1, "Obelisk_ORGEL", 0xDu,
-                            (__int64)"Bg_Obelisk_A006", 15),
+                       (__int64)"Bg_Obelisk_A006", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -3847,8 +3846,8 @@ LABEL_161:
   v237_.v237 = GameData_2001f18;
   v237_.v238 = v43;
   v237_.v239 = &v237_.v237;
-  GameHr_104b280(v100, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v237_.v237),
+  GameHr_104b280(v100, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000",
+                 19, (__int64)&v237_.v237),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -4231,7 +4230,7 @@ LABEL_172:
   *(_QWORD*)(v109 + 56) = v101;
 LABEL_178:
   v110 = GameHr_f88b70((__int64)a1, "Obelisk_ANATOLIA", 0x10u,
-                            (__int64)"Bg_Obelisk_A007", 15),
+                       (__int64)"Bg_Obelisk_A007", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -4295,8 +4294,8 @@ LABEL_178:
   v232_.v232 = GameData_2001f18;
   v232_.v233 = v43;
   v232_.v234 = &v232_.v232;
-  GameHr_104b280(v110, (__int64)"EmissionColor", 0xDu,
-                      "Mat_Stn_Crystal_000", 19, (__int64)&v232_.v232),
+  GameHr_104b280(v110, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000",
+                 19, (__int64)&v232_.v232),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -4679,7 +4678,7 @@ LABEL_189:
   *(_QWORD*)(v119 + 64) = v111;
 LABEL_195:
   v120 = GameHr_f88b70((__int64)a1, "Obelisk_Part2", 0xDu,
-                            (__int64)"Bg_Obelisk_A009", 15),
+                       (__int64)"Bg_Obelisk_A009", 15),
   v102 = COERCE_AS(__typeof__(v102),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v104 = COERCE_AS(__typeof__(v104),
@@ -4741,8 +4740,8 @@ LABEL_195:
     v227_.v227 = GameData_2001f18;
     v227_.v228 = v43;
     v227_.v229 = &v227_.v227;
-    GameHr_104b280(v120, (__int64)"EmissionColor", 0xDu,
-                        "Mat_Stn_Crystal_000", 19, (__int64)&v227_.v227),
+    GameHr_104b280(v120, (__int64)"EmissionColor", 0xDu, "Mat_Stn_Crystal_000",
+                   19, (__int64)&v227_.v227),
         v102 = COERCE_AS(__typeof__(v102),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v104 = COERCE_AS(__typeof__(v104),
@@ -5306,7 +5305,7 @@ LABEL_214:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (v130 != 0 && *(_DWORD*)(v130 + 32) != 0) {
       v131 = GameHr_f88b70((__int64)a1, "Emblem_SOT", 0xAu,
-                                (__int64)"Bg_Obelisk_A008_001", 19),
+                           (__int64)"Bg_Obelisk_A008_001", 19),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -5502,7 +5501,7 @@ LABEL_214:
   }
   if ((GameHr_ffd760(16, (__int64)&GameData_1a9f09e, 0, 1) & 1) != 0) {
     v131 = GameHr_f88b70((__int64)a1, "Emblem_FOT", 0xAu,
-                              (__int64)"Bg_Obelisk_A008_001", 19),
+                         (__int64)"Bg_Obelisk_A008_001", 19),
     v102 = COERCE_AS(__typeof__(v102),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v104 = COERCE_AS(__typeof__(v104),
@@ -5653,7 +5652,7 @@ LABEL_230:
   *(_QWORD*)v147 = 0xE95FB982E7A08BE6LL;
   *(_QWORD*)(v147 + 8) = 0x82E35F81B0E58B96LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -5907,7 +5906,7 @@ LABEL_230:
   *(_QWORD*)(v151 + 16) = 0xE3AB82E3BB83E3B6LL;
   *(_QWORD*)(v151 + 24) = 0x8683E39F83E3A983LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -6160,7 +6159,7 @@ LABEL_230:
   *(_QWORD*)(v155 + 16) = 0xE39683E3BB83E3B6LL;
   *(_QWORD*)(v155 + 24) = 0x8983E3A482E3AC83LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -6414,7 +6413,7 @@ LABEL_230:
   *(_QWORD*)v159 = 0xE95FB982E7A08BE6LL;
   *(_QWORD*)(v159 + 8) = 0x82E35F81B0E58B96LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -6668,7 +6667,7 @@ LABEL_230:
   *(_QWORD*)v163 = 0xE95FB982E7A08BE6LL;
   *(_QWORD*)(v163 + 8) = 0x82E35F81B0E58B96LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -6922,7 +6921,7 @@ LABEL_230:
   *(_QWORD*)v167 = 0xE95FB982E7A08BE6LL;
   *(_QWORD*)(v167 + 8) = 0x82E35F81B0E58B96LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -7176,7 +7175,7 @@ LABEL_230:
   *(_QWORD*)(v171 + 16) = 0xE3A882E3BB83E3B8LL;
   *(_QWORD*)(v171 + 24) = 0x8A83E3BC83E3BF82LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),
@@ -7430,7 +7429,7 @@ LABEL_230:
   *(_QWORD*)(v175 + 16) = 0xE3A282E3BB83E3B8LL;
   *(_QWORD*)(v175 + 24) = 0xA983E3B582E39783LL;
   GameHr_101b8e0((__int64)a1, (unsigned __int8*)&v265_.v265,
-                      (__int64)&v271_.v271),
+                 (__int64)&v271_.v271),
       v102 = COERCE_AS(__typeof__(v102),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v104 = COERCE_AS(__typeof__(v104),

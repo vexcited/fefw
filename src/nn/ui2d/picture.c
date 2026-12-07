@@ -62,7 +62,7 @@ float sinf_alt1(float) __asm__("sinf");
 long double cosf(float);
 void DynamicRenderingTexture_576270();
 void nn_ui2d_596660(__int64, __int64, char, char, int, float*, int, char,
-                        long double, float, float, float);
+                    long double, float, float, float);
 unsigned __int8 Picture_Unknown8(__int64 a1, int a2);
 __int64 Picture_595fe0(__int64 a1, __int64 a2);
 float Picture_5962f0(__int64 a1, float* a2, __int64 a3);
@@ -71,8 +71,7 @@ void Picture_596a90(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 DynamicRenderingTexture_576440_alt1(__int64, __int64, __int64) __asm__(
     "DynamicRenderingTexture_576440");
 __int64 GameRoutine_5764b0_alt1(__int64, __int64) __asm__("GameRoutine_5764b0");
-__int64 GameRoutine_577d40_alt1(__int64,
-                                unsigned int) __asm__("GameHr_577d40");
+__int64 GameRoutine_577d40_alt1(__int64, unsigned int) __asm__("GameHr_577d40");
 __int64 GameRoutine_5fe120_alt1(__int64, unsigned int, unsigned int, _QWORD*,
                                 __int64) __asm__("GameHr_5fe120");
 __int64 Window_5892c0_alt1(__int64, __int64) __asm__("Window_5892c0");

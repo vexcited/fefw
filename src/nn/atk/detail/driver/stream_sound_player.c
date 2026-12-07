@@ -106,8 +106,7 @@ __int64 StreamSoundPlayer_299620(int* a1, char a2, __int64 a3,
 __int64 StreamSoundPlayer_299e30(__int64 result, __int64 a2, __int64 a3);
 __int64 StreamSoundPlayer_Unknown3_29b740(__int64 result);
 __int64 StreamSoundPlayer_Unknown4_29b760(__int64 a1);
-__attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result,
-                                                   __int64);
+__attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result, __int64);
 __int64 BaseNx_2a8220(__int64 result, float);
 __int64 BaseNx_2a8250(__int64 result, float);
 __int64 BaseNx_2a8270(__int64 result, int);
@@ -148,8 +147,7 @@ bool StreamSoundPrefetchFileReader_29e9c0(__int64, _QWORD*, __int64,
 extern __int64 (*StreamSoundPlayer_299e30_ptr)();
 void* BaseNx_2aa100_alt1() __asm__("BaseNx_2aa100");
 __attribute__((swiftcall)) void
-GameRoutine_283950_alt1(PSEUDO_X8, __int64 result,
-                        int) __asm__("game_283950");
+GameRoutine_283950_alt1(PSEUDO_X8, __int64 result, int) __asm__("game_283950");
 __int64 BaseNx_2a9930_alt1(__int64, int, __int64) __asm__("BaseNx_2a9930");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void nn_detail_UnexpectedDefaultImpl_alt1() __asm__(

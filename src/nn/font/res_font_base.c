@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_55d690(__int64 result, __int64, __int16, __int16, __int16,
-                           __int16, char);
+                      __int16, char);
 __int64 Font_Destructor(_QWORD);
 extern __int64 (*nn_font_TextureObject_vtable)();
 extern __int64* GameData_2135fb0[4];

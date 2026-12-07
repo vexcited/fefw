@@ -147,8 +147,8 @@ __int64 cmdbtl_party_AddTemporaryUnit_alt1(__int64 a1) __asm__(
 __int64 cmdbtl_party_AddTemporaryGuest_alt1(__int64 a1) __asm__(
     "cmdbtl_party_AddTemporaryGuest");
 __attribute__((swiftcall)) void CmdBtlUnit_e7de70(PSEUDO_X8, __int64, __int64);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_25ec90(_QWORD, _QWORD);
 __int64 GameRoutine_25eca0(_QWORD, _QWORD);
 __int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
@@ -184,8 +184,7 @@ __n128 cmdbtl_party_PlayVoiceDirectLabel_alt1(int a1, __int64 a2) __asm__(
 _QWORD* CmdbtlPartyNatives_eb7a80_alt1(_QWORD* result) __asm__(
     "CmdbtlPartyNatives_eb7a80");
 __int64 GameRoutine_ebabe0_alt1(__int64 result, _QWORD*, unsigned __int64,
-                                __int64,
-                                signed __int64) __asm__("game_ebabe0");
+                                __int64, signed __int64) __asm__("game_ebabe0");
 _QWORD* Manager_66cc20_alt1(__int64*, _QWORD*) __asm__("Manager_66cc20");
 __attribute__((swiftcall)) void CmdBtlUnit_e7dd50(PSEUDO_X8, __int64, __int64);
 __int64
@@ -1555,22 +1554,26 @@ __int64 CmdbtlPartyNatives_e9cce0(__int64 result)
 
   v1 = *(__int64**)(result + 712);
   v2 = *(__int64**)(result + 720);
-  for (i = (_QWORD*)result; v1 != v2; result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v4)) {
+  for (i = (_QWORD*)result; v1 != v2;
+       result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v4)) {
     v4 = *v1;
     v1 += 2;
   }
   v5 = (__int64*)i[105];
-  for (j = (__int64*)i[106]; v5 != j; result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v7)) {
+  for (j = (__int64*)i[106]; v5 != j;
+       result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v7)) {
     v7 = *v5;
     v5 += 2;
   }
   v8 = (__int64*)i[121];
-  for (k = (__int64*)i[122]; v8 != k; result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v10)) {
+  for (k = (__int64*)i[122]; v8 != k;
+       result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v10)) {
     v10 = *v8;
     v8 += 2;
   }
   v11 = (__int64*)i[137];
-  for (m = (__int64*)i[138]; v11 != m; result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v13)) {
+  for (m = (__int64*)i[138]; v11 != m;
+       result = game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(v13)) {
     v13 = *v11;
     v11 += 2;
   }

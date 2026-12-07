@@ -14,10 +14,15 @@ __int64* SpineModel_190e620(__int64* result, _QWORD*, __int64*, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_19e10();
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(__int64, unsigned __int64, const char*,
-                            unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(__int64, unsigned __int64, char);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+    __int64, unsigned __int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(
+    __int64, unsigned __int64, char);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -1146,7 +1151,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
                       __typeof__(v292),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             LABEL_133:
-              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(a1 + 40, 0, "Contents:/UI/Face/", 0x12u),
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+                  a1 + 40, 0, "Contents:/UI/Face/", 0x12u),
                   v227 = COERCE_AS(
                       __typeof__(v227),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1165,8 +1171,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
                   v292 = COERCE_AS(
                       __typeof__(v292),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v107, 0, "Contents:/UI/Face/",
-                                  0x12u),
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+                  (__int64)v107, 0, "Contents:/UI/Face/", 0x12u),
                   v227 = COERCE_AS(
                       __typeof__(v227),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1243,7 +1249,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
           v170[v86] = 0;
         }
         else {
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(a1 + 40, v86 - v85, 0),
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(
+              a1 + 40, v86 - v85, 0),
               v227 = COERCE_AS(__typeof__(v227),
                                PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v238 = COERCE_AS(__typeof__(v238),
@@ -1294,7 +1301,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
           }
           else {
             v107 = (char*)v474;
-            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt((__int64)v474, v180 - v179, 0),
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(
+                (__int64)v474, v180 - v179, 0),
                 v227 =
                     COERCE_AS(__typeof__(v227),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1558,8 +1566,9 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
       v483_.v484 = 0;
       v485_.v485 = nullptr;
       v483_.v483 = 0;
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v483_.v483, (const char*)v476_.v478,
-                          *((unsigned __int64*)&v476_.v478 + 1)),
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v483_.v483, (const char*)v476_.v478,
+          *((unsigned __int64*)&v476_.v478 + 1)),
           v227 = COERCE_AS(__typeof__(v227),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v238 = COERCE_AS(__typeof__(v238),
@@ -1578,7 +1587,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
       v494_.v496 = 0;
       v494_.v494 = nullptr;
       if (v97 != 0) {
-        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt((__int64)&v494_.v494, v97, 0),
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(
+            (__int64)&v494_.v494, v97, 0),
             v227 = COERCE_AS(__typeof__(v227),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v238 = COERCE_AS(__typeof__(v238),
@@ -2152,7 +2162,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
       *(_QWORD*)&v476_.v478 = 0;
       v476_.v477 = 0;
       v476_.v476 = nullptr;
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v476_.v476, v487_.v487, v487_.v488),
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v476_.v476, v487_.v487, v487_.v488),
           v227 = COERCE_AS(__typeof__(v227),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v238 = COERCE_AS(__typeof__(v238),
@@ -4947,7 +4958,7 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
       }
       v395 = game_g_frame_clock_ptr[0];
       game_604060(a2 + 424, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                         (float*)&v494_.v494),
+                  (float*)&v494_.v494),
           v227 = COERCE_AS(__typeof__(v227),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v238 = COERCE_AS(__typeof__(v238),
@@ -5038,8 +5049,7 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
             v292 = COERCE_AS(__typeof__(v292),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      game_604060(a2 + 552, (__int64*)(*v395 + 568),
-                         (float*)&v494_.v494),
+      game_604060(a2 + 552, (__int64*)(*v395 + 568), (float*)&v494_.v494),
           v227 = COERCE_AS(__typeof__(v227),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v238 = COERCE_AS(__typeof__(v238),
@@ -5130,8 +5140,7 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
             v292 = COERCE_AS(__typeof__(v292),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      game_604060(a2 + 680, (__int64*)(*v395 + 568),
-                         (float*)&v494_.v494),
+      game_604060(a2 + 680, (__int64*)(*v395 + 568), (float*)&v494_.v494),
           v227 = COERCE_AS(__typeof__(v227),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v238 = COERCE_AS(__typeof__(v238),

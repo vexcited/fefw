@@ -697,8 +697,7 @@ __int64 as_c788e0(__int64 a1, __int64* a2, __int64* a3, __int64* a4,
       ConstructString_25ee20(&GameData_2204738);
       ConstructString_25ee20(&GameData_2204750);
       ConstructString_25ee20(&GameData_2204768);
-      GameHr_2b0((__int64)as_c790c0, 0,
-                      (__int64)&GameData_1f50948);
+      GameHr_2b0((__int64)as_c790c0, 0, (__int64)&GameData_1f50948);
       __cxa_guard_release((__int64)&GameData_2204780);
       a2 = v88;
     }

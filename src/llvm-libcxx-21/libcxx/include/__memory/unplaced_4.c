@@ -7,9 +7,12 @@
 extern _UNKNOWN* GameData_1f50948;
 extern _UNKNOWN GameData_21fdf18;
 __int64 GameHr_a95e90();
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(__int64, unsigned __int64, const char*,
-                            unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+    __int64, unsigned __int64, const char*, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -39,9 +42,8 @@ __int64 llvm_libcxx_21_libcxx_include___memory_a96fe4();
 
 __int64 llvm_libcxx_21_libcxx_include___memory_a96fe4()
 {
-  return GameHr_2b0((__int64)GameHr_a95e90,
-                         (__int64)&GameData_21fdf18,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_a95e90, (__int64)&GameData_21fdf18,
+                    (__int64)&GameData_1f50948);
 }
 
 void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
@@ -202,7 +204,9 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
     }
     memmove_plt((__int64)v12, a3, a4);
     v12[a4] = 0;
-    v16 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v90_.v90, 0, "[", 1u);
+    v16 = (__int64*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+            (__int64)v90_.v90, 0, "[", 1u);
     v18 = v16[1];
     v17 = v16[2];
     v92_.v92 = *v16;
@@ -211,7 +215,9 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
     v16[1] = 0;
     v16[2] = 0;
     *v16 = 0;
-    v19 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v92_.v92, "]", 1u);
+    v19 = (__int64*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            (__int64)&v92_.v92, "]", 1u);
     v20 = *v19;
     v21 = v19[1];
     v22 = (_QWORD*)v19[2];

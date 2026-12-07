@@ -15,8 +15,7 @@ __int64 GameHr_58d880(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5945c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_594610(_QWORD, _QWORD);
 __int64 GameHr_594840(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_599f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 GameHr_599f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5ae340(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Pane_58dee0(_QWORD, _QWORD);
 __int64 Scissor_597560(_QWORD, _QWORD, _QWORD);

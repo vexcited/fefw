@@ -220,7 +220,7 @@ void gfxa_Probe2UpdateTask_initializeCommon(__int64 a1, __int64 a2, __int64* a3)
   }
   v13 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 80, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v47_.v47);
+              (__int64)v47_.v47);
   *(_QWORD*)(a1 + 200) = game_615760(*(_QWORD*)(*v13 + 552), a1 + 80);
   if (v44_.v46 == &v44_.v44) {
     v14 = 4;

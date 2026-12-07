@@ -53,7 +53,10 @@ __int64 SdkRoutine_1e1060();
 __int64 SdkRoutine_597fe0();
 __int64 oe_api_596ee4() { return nn_applet_SetWirelessPriorityMode_plt(1); }
 
-void __attribute__((noreturn)) oe_api_596eec() { _ZN2nn4diag6detail9AbortImplEv_plt(); }
+void __attribute__((noreturn)) oe_api_596eec()
+{
+  _ZN2nn4diag6detail9AbortImplEv_plt();
+}
 
 __int64 nn_oe_GetOperationMode(void* this_)
 {

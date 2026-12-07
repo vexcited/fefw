@@ -19,7 +19,7 @@ __int64 gfxa_18df280(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___functional_1990c40(_QWORD);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_55d690(__int64 result, __int64, __int16, __int16, __int16,
-                           __int16, char);
+                      __int16, char);
 __int64 GameHr_55d6c0(__int64 result);
 __int64 nn_font_565ba0(__int64, __int64, unsigned __int64);
 __int64 GameRoutine_59d3b0(_QWORD);
@@ -344,7 +344,8 @@ __int64 Registration_626c40(__int64 a1);
 __attribute__((swiftcall)) void
 GameRoutine_53c20_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53c20");
 __int64 GameHr_617680(_QWORD*, _QWORD*);
-__int64 GameRoutine_1990c40_alt1(__int64 result) __asm__("llvm_libcxx_21_libcxx_include___functional_1990c40");
+__int64 GameRoutine_1990c40_alt1(__int64 result) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_1990c40");
 __int64 GameRoutine_2b0_alt1() __asm__("GameHr_2b0");
 __int64 GameRoutine_5fe3f0_alt1(_QWORD*) __asm__("GameHr_5fe3f0");
 __int64 GameRoutine_60a020_alt1(__int64,
@@ -1574,10 +1575,10 @@ __int64 Registration_565b40(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
 {
   __int64 result;
 
-  result = nn_font_565ba0(
-      (__int64)a1, *a1,
-      ((unsigned __int64)a3 << 48) |
-          ((unsigned __int64)(unsigned __int16)a4 << 32) | (unsigned int)a2);
+  result = nn_font_565ba0((__int64)a1, *a1,
+                          ((unsigned __int64)a3 << 48) |
+                              ((unsigned __int64)(unsigned __int16)a4 << 32) |
+                              (unsigned int)a2);
   *a1 = result;
   if (result != 0) {
     *(_BYTE*)(result + 57) = 0;
@@ -2036,8 +2037,7 @@ void Registration_617d10()
 __int64 Registration_617e00()
 {
   GameHr_2b0(Registration_617c90, &GameData_21a5520, &GameData_1f50948);
-  return GameHr_2b0(GameData_212c138, &GameData_2166748,
-                         &GameData_1f50948);
+  return GameHr_2b0(GameData_212c138, &GameData_2166748, &GameData_1f50948);
 }
 
 __int64 Registration_6260e0(__int64 result)
@@ -3318,7 +3318,7 @@ LABEL_22:
        1) == 0 &&
       __cxa_guard_acquire_alt1((__int64)&GameData_22030f0) != 0) {
     GameHr_2b0((_QWORD)GameData_212e730, (_QWORD)&GameData_2203088,
-                    (_QWORD)&GameData_1f50948);
+               (_QWORD)&GameData_1f50948);
     __cxa_guard_release_alt1((__int64)&GameData_22030f0);
   }
   v13 = GameData_22030a0;

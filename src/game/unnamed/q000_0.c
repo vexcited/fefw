@@ -25,9 +25,9 @@ __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
-__int64 strcmp_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 strcmp_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                   _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                   _QWORD, _QWORD, _QWORD, _QWORD);
 float exp2f_plt(_QWORD, float);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a7520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -36,8 +36,8 @@ __int64 GameHr_2a76e0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a36650(void);
 __int64 GameRoutine_a3a260(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a3a3a0(_QWORD, _QWORD, _QWORD);
-__attribute__((swiftcall)) void timeline_c3e0(PSEUDO_X8, _QWORD, _QWORD,
-                                                 _BYTE*, _QWORD);
+__attribute__((swiftcall)) void timeline_c3e0(PSEUDO_X8, _QWORD, _QWORD, _BYTE*,
+                                              _QWORD);
 _QWORD* GameRoutine_a3a3a0_alt1(_QWORD*, __int64,
                                 unsigned __int64) __asm__("GameRoutine_a3a3a0");
 __attribute__((swiftcall)) void snd_190340(PSEUDO_X8, unsigned __int8*,
@@ -48,8 +48,8 @@ GameRoutine_a3a260_alt1(__int64*, __int64,
 __int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
 extern __int64* snd_g_memory_ptr[2];
 int strcmp(const char*, const char*);
-unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
+unsigned __int64 GameRoutine_190020_alt1(__int64*,
+                                         const char*) __asm__("GameHr_190020");
 __int64 GameHr_1078a0(__int64 a1, unsigned int a2, unsigned int* a3,
                       const char* a4, int a5);
 __attribute__((swiftcall)) void FileManager_10df70(PSEUDO_X8, __int64, __int64,
@@ -656,8 +656,8 @@ _QWORD* GameHr_2aa3e0(_QWORD* a1, int a2, unsigned int a3, __int64 a4,
           } while (v37 < a2);
           if (v37 != 0) {
             v12 = v5 - 50;
-            if ((GameHr_2a7520(v5 - 50, (unsigned int)a2, a3, v44, v46) &
-                 1) != 0) {
+            if ((GameHr_2a7520(v5 - 50, (unsigned int)a2, a3, v44, v46) & 1) !=
+                0) {
               break;
             }
           }

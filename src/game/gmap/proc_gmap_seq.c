@@ -307,8 +307,8 @@ _QWORD* CmdbtlPartyNatives_eba910(_QWORD*, __int64*);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
                                 unsigned __int64) __asm__("GameRoutine_64df20");
 _QWORD* Troop_133e4e0(__int64);
-__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8,
-                                                    __int64(__fastcall*)());
+__attribute__((swiftcall)) void
+game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, __int64(__fastcall*)());
 __attribute__((swiftcall)) void game_eb5940(PSEUDO_X8);
 __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
@@ -333,14 +333,16 @@ __int64 game_gmap_1340130(float32x4_t*);
 __int64 GameRoutine_14a3920(__int64 result);
 __int64 GameHr_1545120(_QWORD, _QWORD);
 __int64 GameHr_18fa160(__int64, __int64, int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_667c80(__int64 result);
 __int64 GameRoutine_718280_alt1() __asm__("GameHr_718280");
 __int64 GameHr_889be0(__int64);
 __int64 GameHr_a84f30(__int64, __int64, unsigned __int64, __int64,
-                           unsigned __int64, int, __int64, int);
+                      unsigned __int64, int, __int64, int);
 __int64 GmapDrawer_1538c80(__int64*, __int64);
 __int64 GmapSituation_14db4a0();
 __int64 GmapSound_1530270(__int64);
@@ -466,9 +468,8 @@ __int64 GameRoutine_14ccc60_alt1(__int64) __asm__("GameHr_14ccc60");
 __int64 GameRoutine_15255d0_alt1(__int64) __asm__("GameHr_15255d0");
 __int64 GameRoutine_152c1d0_alt1(__int64) __asm__("GameHr_152c1d0");
 __int64 GameRoutine_1538620_alt1(__int64) __asm__("GmapDrawer_Unknown2");
-__int64
-GameRoutine_1545120_alt1(unsigned __int8**,
-                         unsigned __int8*) __asm__("GameHr_1545120");
+__int64 GameRoutine_1545120_alt1(unsigned __int8**,
+                                 unsigned __int8*) __asm__("GameHr_1545120");
 __int64 GameRoutine_1553130_alt1(__int64 result) __asm__("GameHr_1553130");
 __int64 GameRoutine_175b880_alt1(__int64) __asm__("GameHr_175b880");
 __int64 GameRoutine_175bde0_alt1(__int64) __asm__("game_telop_175bde0");
@@ -1231,7 +1232,7 @@ void game_gmap_ProcGmapSeq_LoadMap(__int64 a1, __int64 a2)
     v9 = game_GameModeData_instance_ != 0 &&
          *(unsigned __int8*)(game_GameModeData_instance_ + 15) == 9;
     GameHr_a84f30(v8, (__int64)"Map/Gmp/Gmp_000/Gmp_000", 0x17u,
-                       (__int64)&GameData_1a9f09e, 0, 1, (__int64)v19_.v19, v9);
+                  (__int64)&GameData_1a9f09e, 0, 1, (__int64)v19_.v19, v9);
     if (v19_.v20 == v19_.v19) {
       v10 = 32;
     }
@@ -4309,8 +4310,9 @@ _QWORD* ProcGmapSeq_8836c0(__int64 a1)
   } v17_;
 
   v2 = TroopMgr_134c680_alt1(a1);
-  result = (_QWORD*)X8CALL_X0(
-      __int64, game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v17_.v17), (__int64 (*)())v2));
+  result =
+      (_QWORD*)X8CALL_X0(__int64, game_gmap_TroopMgr_GetEncountEnemyList(
+                                      (void*)(&v17_.v17), (__int64 (*)())v2));
   if (v17_.v18 != v17_.v17) {
     v4 = *(_QWORD*)v17_.v17;
     v5 = *(_QWORD*)(*(_QWORD*)v17_.v17 + 96LL);
@@ -4527,7 +4529,8 @@ __int64 ProcGmapSeq_8838a0(__int64 a1)
   } v100_;
 
   v1 = TroopMgr_134c680_alt1(a1);
-  game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v100_.v100), (__int64 (*)())v1);
+  game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v100_.v100),
+                                         (__int64 (*)())v1);
   v85_.v99 = 0;
   v85_.v91 = nullptr;
   v85_.v92 = nullptr;
@@ -4555,10 +4558,12 @@ __int64 ProcGmapSeq_8838a0(__int64 a1)
   LOWORD(v64_.v64) = 0;
   v75_.v84 = 0x500000005LL;
   if (v3 != 0) {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v64_.v64, "Field_", 6);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        &v64_.v64, "Field_", 6);
     v4 = *(_QWORD*)(v3 + 8);
     v5 = strlen(v4);
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(&v64_.v64, v4, v5);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        &v64_.v64, v4, v5);
     v6 = (unsigned __int8)v64_.v64;
     v2 = v64_.v65;
   }

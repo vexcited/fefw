@@ -906,8 +906,8 @@ LABEL_173:
               GameData_21ca328 = 0;
               GameData_21ca318 = 0;
               GameHr_2b0((__int64)GameRoutine_6ed500,
-                              (__int64)&GameData_21ca318,
-                              (__int64)&GameData_1f50948);
+                         (__int64)&GameData_21ca318,
+                         (__int64)&GameData_1f50948);
               __cxa_guard_release_alt1((__int64)&GameData_21ca350);
               v3 = v203;
             }

@@ -25,7 +25,9 @@ __int64 ProcCmdBtlSeqBattle_Unknown19();
 __int64 ProcCmdBtlSeqBattle_Unknown20();
 __int64 CmdBtlSeqActionSkill_1041940(_QWORD, __int64);
 __int64 CmdbtlPartyNatives_e73d00(_QWORD, __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
 __int64 BattleSide_7a2480(_QWORD);
 __int64 game_map_BattleSide_EachMaskSkill(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -133,11 +135,11 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void BattleSide_Destructor_alt1(_QWORD*) __asm__("BattleSide_Destructor");
 void ProcCmdBtlSeqBattle_e6b8f0_alt2(__int64 a1, unsigned __int8 a2,
                                      __int64 a3);
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_f32c80_alt1(__int64,
-                                __int64*) __asm__("GameHr_f32c80");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_f32c80_alt1(__int64, __int64*) __asm__("GameHr_f32c80");
 __int64 Unit_6cf1c0_alt1(__int64 a1, __int64 a2) __asm__("Unit_6cf1c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

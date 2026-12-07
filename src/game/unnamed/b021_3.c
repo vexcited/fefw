@@ -164,9 +164,11 @@ __int64 game_821090(_QWORD);
 
 __int64 GameRoutine_8224a0(_QWORD);
 
-__attribute__((swiftcall)) void snd_GameManager_GetListCurrentEncountBattleBGM(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    snd_GameManager_GetListCurrentEncountBattleBGM(PSEUDO_X8, _QWORD);
 
-__attribute__((swiftcall)) void snd_GameManager_GetListCurrentCommandBattleBGM(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    snd_GameManager_GetListCurrentCommandBattleBGM(PSEUDO_X8, _QWORD);
 
 __int64 GameRoutine_ffbe0(_QWORD, _QWORD);
 
@@ -230,8 +232,7 @@ extern __int64 ui_Manager_instance_;
 
 void GameRoutine_156c240_alt1(__int64*) __asm__("game_156c240");
 
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
@@ -844,7 +845,8 @@ __int64 GameHr_1651740(_QWORD* a1)
       goto LABEL_34;
     }
     v12 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v11);
-    if (v12 == 0 || *(int*)(v12 + 32) < 1 || (GmapSituation_14daf80() & 1) == 0) {
+    if (v12 == 0 || *(int*)(v12 + 32) < 1 ||
+        (GmapSituation_14daf80() & 1) == 0) {
       goto LABEL_34;
     }
     v13 = (unsigned __int8)GameHr_13261c0(a1);
@@ -935,7 +937,8 @@ __int64 GameHr_166e8c0(_QWORD* a1)
   if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
     v1 = 56;
   }
-  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v1, a1);
+  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+      *(_QWORD*)GameData_212bf68 + v1, a1);
 }
 
 __int64 GameHr_166eba0()
@@ -974,7 +977,8 @@ __int64 GameHr_166eba0()
             else {
               v10 = 56;
             }
-            result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v10, v9);
+            result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+                *(_QWORD*)v1 + v10, v9);
           }
         }
         v6 = v7;
@@ -990,7 +994,8 @@ __int64 GameHr_166eba0()
         else {
           v4 = 56;
         }
-        result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v4, v3);
+        result =
+            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v4, v3);
       }
     }
     v0 -= 28;
@@ -1034,7 +1039,8 @@ __int64 GameHr_166ec90()
             else {
               v10 = 56;
             }
-            result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v10, v9);
+            result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+                *(_QWORD*)v1 + v10, v9);
           }
         }
         v6 = v7;
@@ -1050,7 +1056,8 @@ __int64 GameHr_166ec90()
         else {
           v4 = 56;
         }
-        result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v4, v3);
+        result =
+            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v4, v3);
       }
     }
     v0 -= 56;
@@ -1756,7 +1763,8 @@ __int64 GameHr_16716e0(__int64 result)
               *v11 = (__int64*)GameData_207e158;
               v90 = GameData_212d468[0];
               *((_BYTE*)v11 + 176) = 0;
-              snd_GameManager_GetListCurrentEncountBattleBGM((void*)&v106_.v106, *v90);
+              snd_GameManager_GetListCurrentEncountBattleBGM((void*)&v106_.v106,
+                                                             *v90);
               v91 = v11[19];
               if (v91 != nullptr) {
                 v92 = v11[20];
@@ -1878,7 +1886,8 @@ __int64 GameHr_16716e0(__int64 result)
             *v11 = (__int64*)GameData_207e3e8;
             v73 = GameData_212d468[0];
             *((_BYTE*)v11 + 194) = 0;
-            snd_GameManager_GetListCurrentCommandBattleBGM((void*)&v106_.v106, *v73);
+            snd_GameManager_GetListCurrentCommandBattleBGM((void*)&v106_.v106,
+                                                           *v73);
             v74 = v11[19];
             v4 = GameData_212d630[0];
             if (v74 != nullptr) {

@@ -486,7 +486,7 @@ void MapPanelTargetSelect_Unknown4(__int64 a1)
   v10_.v11 = v7;
   v10_.v12 = v6;
   game_map_f172c0(0x1.0000000000000p+0f, a1, (_QWORD*)(a1 + 16),
-                     (__int64)v10_.v10);
+                  (__int64)v10_.v10);
   if ((v10_.v10[0] & 1) != 0 && v10_.v10[2] != 0) {
     v9 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -621,9 +621,8 @@ LABEL_20:
   *(_QWORD*)(v10 + 136) = *(_QWORD*)(a2 + 88);
   *(_QWORD*)(v10 + 128) = *(_QWORD*)(a2 + 80);
   if (v10 + 48 != a2) {
-    GameHr_f155c0(
-        (char**)(v10 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
-        (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
+    GameHr_f155c0((char**)(v10 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
+                  (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
     CharacterController_d42d20(
         v10 + 168, *(char**)(a2 + 120), *(char**)(a2 + 128),
         (__int64)(*(_QWORD*)(a2 + 128) - *(_QWORD*)(a2 + 120)) >> 4);

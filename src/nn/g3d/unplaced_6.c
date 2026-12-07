@@ -327,8 +327,7 @@ void nn_g3d_5f2340(__int64* a1, __int64 a2, long double a3, double a4,
             *(float*)&v23 =
                 powf_plt(LANES128(*(v9)).n128_f32[2], *(float*)&v28);
             v26 = v23;
-            v24 =
-                powf_plt(LANES128(*(v9)).n128_f32[3], *(float*)&v28);
+            v24 = powf_plt(LANES128(*(v9)).n128_f32[3], *(float*)&v28);
             {
               __typeof__(v14) z_ = (__typeof__(v14)){0};
               LODWORD(z_) = LANES128(v19[4]).n128_u32[1];

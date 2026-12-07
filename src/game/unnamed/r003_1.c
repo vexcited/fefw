@@ -20,7 +20,8 @@ __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 
-__int64 as_Manager_executeContext_d9d220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 as_Manager_executeContext_d9d220(_QWORD, _QWORD, _QWORD, _QWORD,
+                                         _QWORD);
 
 bool GameHr_cc1180(int a1, int a2)
 {

@@ -35,8 +35,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 float powf_plt(float, float);
 float fmodf_plt(float, float);
 float acosf_plt(float);
-float game_5eaef0(__int64, float32x4_t*, float, float, float, float,
-                         double, double);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
+                  double);
 float32x4_t game_10d95c0(__int64);
 int __cxa_guard_acquire(__int64);
 long double game_10d9a00(__int64);
@@ -2059,8 +2059,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
     v5 = v3 + 6;
   }
   if (*((float*)v5 + 1) > 0x0.0p+0f) {
-    v4 =
-        GameHr_b3f800((_QWORD*)(*(_QWORD*)(a2 + 288) + 592LL), "Moon") + 6,
+    v4 = GameHr_b3f800((_QWORD*)(*(_QWORD*)(a2 + 288) + 592LL), "Moon") + 6,
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
     v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v2", "=w")),
     v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -2251,8 +2250,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
   v797_.v800 = vbicq_s8(v47, v49);
   v797_.v801 = vbicq_s8(v48, v49);
   game_5eaef0((__int64)v797_.v852, &v797_.v798, v18, v19, v20, v21,
-                     LANES128(v797_.v798).n128_f64[0],
-                     LANES128(v33).n128_f64[0]),
+              LANES128(v797_.v798).n128_f64[0], LANES128(v33).n128_f64[0]),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -2587,8 +2585,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
     v776 = *((_OWORD*)v124 + 4);
     LODWORD(v125) = HIDWORD(v124[8]);
     LODWORD(v780) = v124[9];
-    v126 = *(float*)&v776 -
-           fmodf_plt(*(float*)&v776, 0x1.0624de0000000p-10f),
+    v126 = *(float*)&v776 - fmodf_plt(*(float*)&v776, 0x1.0624de0000000p-10f),
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
     v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v2", "=w")),
     v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -2622,8 +2619,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
     v781 = *((_OWORD*)v124 + 5);
     LODWORD(v129) = v124[11];
     LODWORD(v130) = HIDWORD(v124[10]);
-    v131 = *(float*)&v781 -
-           fmodf_plt(*(float*)&v781, 0x1.0624de0000000p-10f),
+    v131 = *(float*)&v781 - fmodf_plt(*(float*)&v781, 0x1.0624de0000000p-10f),
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
     v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v2", "=w")),
     v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -3629,7 +3625,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
               else {
                 if (v797_.v850 != v797_.v849) {
                   memmove_plt((__int64)v797_.v849, *v225,
-                                      (char*)v797_.v850 - (char*)v797_.v849),
+                              (char*)v797_.v850 - (char*)v797_.v849),
                       v12 = COERCE_AS(__typeof__(v12),
                                       PSEUDO_REGISTER(__n128, "v1", "=w")),
                       v14 = COERCE_AS(__typeof__(v14),
@@ -5035,7 +5031,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
         v794 = v489;
         if (v797_.v847 != &v797_.v846[2]) {
           memmove_plt((__int64)v797_.v846, (__int64)&v797_.v846[2],
-                              (char*)v797_.v847 - (char*)&v797_.v846[2]),
+                      (char*)v797_.v847 - (char*)&v797_.v846[2]),
               v12 = COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(__n128, "v1", "=w")),
               v14 = COERCE_AS(__typeof__(v14),
@@ -5106,9 +5102,8 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
           LANES128(v797_.v879).n128_u64[0] = v513;
           LANES128(v797_.v879).n128_u64[1] = v512;
           if (v493 != v514 + 32) {
-            memmove_plt((__int64)v797_.v846 +
-                                    ((v497 * 16) & 0x1FFFFFFFE0LL),
-                                (__int64)(v514 + 32), v493 - (v514 + 32)),
+            memmove_plt((__int64)v797_.v846 + ((v497 * 16) & 0x1FFFFFFFE0LL),
+                        (__int64)(v514 + 32), v493 - (v514 + 32)),
                 v12 = COERCE_AS(__typeof__(v12),
                                 PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v14 = COERCE_AS(__typeof__(v14),
@@ -5502,9 +5497,9 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
               LANES128(v797_.v879).n128_u64[0] = v590;
               LANES128(v797_.v879).n128_u64[1] = v589;
               if (v569 != (float32x4_t*)(v591 + 32)) {
-                memmove_plt(
-                    v568 + (v574 & 0x1FFFFFFFE0LL), v591 + 32,
-                    (unsigned __int64)LANES128(v569[-2]).n128_u64 - v591),
+                memmove_plt(v568 + (v574 & 0x1FFFFFFFE0LL), v591 + 32,
+                            (unsigned __int64)LANES128(v569[-2]).n128_u64 -
+                                v591),
                     v12 = COERCE_AS(__typeof__(v12),
                                     PSEUDO_REGISTER(__n128, "v1", "=w")),
                     v14 = COERCE_AS(__typeof__(v14),
@@ -6598,8 +6593,8 @@ void llvm_libcxx_21_libcxx_include___functional_10a98e0(__int64 a1, float a2,
                       (float)(*(float*)(a1 + 96) * *(float*)(a1 + 100)));
           v11 = a3;
           v12 = a4;
-          v13 = powf_plt(0x1.0000000000000p+0f - v9,
-                                    a2 * 0x1.df851e0000000p+4f);
+          v13 =
+              powf_plt(0x1.0000000000000p+0f - v9, a2 * 0x1.df851e0000000p+4f);
           v6 = v82;
           a3 = v11;
           a4 = v12;
@@ -6641,8 +6636,7 @@ void llvm_libcxx_21_libcxx_include___functional_10a98e0(__int64 a1, float a2,
       v16 = 0x0.0p+0f;
       if (!(a2 <= 0x0.0p+0f)) {
         v83 = v6;
-        v18 = powf_plt(0x1.0000000000000p+0f - v17,
-                                  a2 * 0x1.df851e0000000p+4f);
+        v18 = powf_plt(0x1.0000000000000p+0f - v17, a2 * 0x1.df851e0000000p+4f);
         v6 = v83;
         v16 = 0x1.0000000000000p+0f - v18;
       }

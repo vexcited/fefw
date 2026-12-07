@@ -46,7 +46,7 @@ __int64 GameRoutine_74cd60(_QWORD);
 __int64 IRoute_74f280(_QWORD, _QWORD);
 __int64 GameHr_76a120(_QWORD, _QWORD);
 __int64 GameHr_76b550(__int64, __int64, __int64, char, long double,
-                           long double);
+                      long double);
 __int64 GameHr_76bfe0(__int64, __int64);
 __int64 GameHr_7992e0(_QWORD);
 __int64 GameRoutine_7fb7c0(_QWORD);
@@ -57,7 +57,7 @@ __int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, __int64);
 __int64 GameHr_9b1850(__int64 result);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
 __int64 GameHr_c8b5a0(__int64, unsigned int, __int64, unsigned int,
-                           unsigned int, unsigned int, unsigned int);
+                      unsigned int, unsigned int, unsigned int);
 __int64 GameVariable_828dc0(__int64, unsigned __int64*, int);
 __int64 IDeploy_7480e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 IRoute_750a00(_QWORD, _QWORD, _QWORD);
@@ -238,8 +238,7 @@ __int64 GameRoutine_73a560_alt1(__int64*) __asm__("GameHr_73a560");
 __int64 GameRoutine_73a7a0_alt1(__int64 result) __asm__("GameHr_73a7a0");
 __int64 GameRoutine_747a00_alt1(__int64, __int64, __int64, __int64,
                                 char) __asm__("GameHr_747a00");
-__int64 GameRoutine_74f280_alt1(__int64 result,
-                                int) __asm__("IRoute_74f280");
+__int64 GameRoutine_74f280_alt1(__int64 result, int) __asm__("IRoute_74f280");
 __int64 GameRoutine_7992e0_alt1(__int64) __asm__("GameHr_7992e0");
 __int64 IDeploy_7480e0_alt1(__int64, int, int, int*) __asm__("IDeploy_7480e0");
 __int64 IRoute_750a00_alt1(__int64, unsigned int,
@@ -1775,8 +1774,8 @@ void game_map_anonymous_76ea20(__int64 a1)
            LODWORD(v2) = DWORD3(v2),
            *((float*)&v2 + 3) != 0x1.0000000000000p+0f)) {
       LABEL_16:
-        GameHr_76b550(a1, v4, *(_QWORD*)(*(_QWORD*)(v4 + 392) + 672LL), 1,
-                           v2, v3),
+        GameHr_76b550(a1, v4, *(_QWORD*)(*(_QWORD*)(v4 + 392) + 672LL), 1, v2,
+                      v3),
             v11 =
                 COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -3383,8 +3382,7 @@ LABEL_18:
     else {
       if (v87_.v90 == nullptr) {
       LABEL_54:
-        GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v85_.v85,
-                           v91),
+        GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v85_.v85, v91),
             v24 = COERCE_AS(__typeof__(v24),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v25 = COERCE_AS(__typeof__(v25),
@@ -3456,8 +3454,7 @@ LABEL_18:
         else {
           if (v87_.v90 == nullptr) {
           LABEL_66:
-            GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v85_.v85,
-                               v91),
+            GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v85_.v85, v91),
                 v24 =
                     COERCE_AS(__typeof__(v24),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

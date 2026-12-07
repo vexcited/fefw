@@ -15,7 +15,7 @@ __int64 ProcPerchSceneGaze_14381a0();
 void ProcPerchSceneGaze_14381d0();
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void game_facility_1451020(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD);
+                                                      _QWORD);
 __int64 GameHr_14877f0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -423,7 +423,7 @@ void ProcPerchSceneGaze_Destructor(__int64 a1)
       v3 = v12;
       if (v13 != 0) {
         GameHr_2b0((__int64)GameHr_19518a0, (__int64)GameData_2132430,
-                        (__int64)&GameData_1f50948);
+                   (__int64)&GameData_1f50948);
         __cxa_guard_release_alt1((__int64)GameData_2132438);
         v3 = v12;
       }
@@ -3152,8 +3152,7 @@ __int64 ProcPerchSceneGaze_143cd70()
   v3 = GameData_203d968;
   *v0 = GameData_203d960;
   v0[1] = v3;
-  result =
-      GameHr_2b0((__int64)GameRoutine_9604f0, (__int64)&GameData_2246328,
+  result = GameHr_2b0((__int64)GameRoutine_9604f0, (__int64)&GameData_2246328,
                       (__int64)&GameData_1f50948);
   v5 = *(_QWORD*)(GameData_2246328 + 8);
   GameData_2246340 = *(_QWORD*)GameData_2246328;

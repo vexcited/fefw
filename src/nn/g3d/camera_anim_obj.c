@@ -1101,7 +1101,7 @@ float CameraAnimObj_Unknown3(__int64 a1, long double a2)
     v2 = *(_DWORD*)(a1 + 60);
     if (v2 >= 1 && v2 <= *(int*)(a1 + 56)) {
       GameHr_5e8060(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72),
-                         *(_QWORD*)(a1 + 48), a2);
+                    *(_QWORD*)(a1 + 48), a2);
     }
     else {
       GameHr_5e7fc0(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72), a2);

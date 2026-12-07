@@ -4,7 +4,8 @@
 
 extern int GameData_222e468;
 __int64 GameHr_1479fc0(__int64);
-__int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(_QWORD, _QWORD,
+                                                         _QWORD);
 __int64 GameRoutine_187d880(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_efb6f0(_QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125af60(_QWORD, _QWORD);

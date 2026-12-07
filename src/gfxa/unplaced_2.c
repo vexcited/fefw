@@ -3019,8 +3019,8 @@ LABEL_36:
         }
       }
       result = ((__int64 (*)(_QWORD, _QWORD, __int64, __int64,
-                             __int64))nn_vfx_5d3420)(*(_QWORD*)(v88 + 96),
-                                                          0, v90, 1, a1),
+                             __int64))nn_vfx_5d3420)(*(_QWORD*)(v88 + 96), 0,
+                                                     v90, 1, a1),
       v47 = COERCE_AS(__typeof__(v47),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v56 = COERCE_AS(__typeof__(v56),

@@ -25,8 +25,7 @@ extern __int64* GameData_2134b60;
 __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 GameRoutine_112320(_QWORD);
 __int64 GameRoutine_126150(void);
-__int64 GameHr_1261b0(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
+__int64 GameHr_1261b0(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 BaseNX_15d7e0(__int64 result);
 __int64 GameRoutine_1678f0(__int64, __int64, __int64, int, int);
 __int64 FxEQ_16a8a0(_QWORD*);
@@ -38,11 +37,16 @@ __int64 FxVib_172c30(_QWORD*);
 __int64 GameRoutine_1905a40(_QWORD, _QWORD, _QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD,
+                                                          _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt(_QWORD);
-__int64 _ZN2nn5audio6detail32GetFftWorkBufferSizeInternalImplENS1_14FftElementTypeEmNS0_14FftProcessTypeEij_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn5audio6detail25FftInitializeInternalImplERNS1_13FftWorkBufferEj_plt(_QWORD, _QWORD);
+__int64
+    _ZN2nn5audio6detail32GetFftWorkBufferSizeInternalImplENS1_14FftElementTypeEmNS0_14FftProcessTypeEij_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN2nn5audio6detail25FftInitializeInternalImplERNS1_13FftWorkBufferEj_plt(
+        _QWORD, _QWORD);
 __int64 GameHr_2af320(__int64);
 __int64 GameRoutine_60abc0(_QWORD, _QWORD);
 __int64 GameRoutine_2af320_alt1(__int64 result) __asm__("GameHr_2af320");

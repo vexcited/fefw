@@ -186,7 +186,7 @@ __int64 ProcCmdBtlEquipUnitSelectMenu_Unknown155(__int64 a1)
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 544, 16, 0);
       GameHr_17b5050(v6, a1 + 1400, v4);
       return ProcInst_657850(v6, GameData_21319e0,
-                                "CmdBtlInventoryUnitTroopSequence", 1, v5);
+                             "CmdBtlInventoryUnitTroopSequence", 1, v5);
     }
   }
   return result;

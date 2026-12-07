@@ -353,7 +353,7 @@ LABEL_48:
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
     Registration_a5aca0((__int64)&GameData_21fdd90);
     GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
   result = (__int64)X8CALL_X0(

@@ -12,7 +12,7 @@ __int64 GameRoutine_a677e0(_QWORD, _QWORD);
 __int64 GameHr_a67980(_QWORD, _QWORD);
 __int64 GameHr_a69c80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 gfx_render_b3cae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, _QWORD, _QWORD);
+                          _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 gxc_GpuMemory_Destroy_GpuMemory(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -5699,12 +5699,12 @@ __int64 g3d_Model_CollectElements_lambda0_Invoke(__int64 a1, __int64 a2)
   else {
     v6 = *(_DWORD*)(a1 + 28);
   }
-  g3d_a6bec0(*(_QWORD*)(*(_QWORD*)(v2 + 576) + 8LL * *(int*)(a1 + 16)),
-                     a2, v6, *(unsigned int*)(a1 + 20));
-  result = GameHr_a6bfc0(
-      *(_QWORD*)(*(_QWORD*)(v2 + 576) + 8LL * *(int*)(a1 + 16)), a2, v6,
-      *(unsigned int*)(v2 + 600), *(unsigned int*)(v2 + 604),
-      *(unsigned int*)(a1 + 20));
+  g3d_a6bec0(*(_QWORD*)(*(_QWORD*)(v2 + 576) + 8LL * *(int*)(a1 + 16)), a2, v6,
+             *(unsigned int*)(a1 + 20));
+  result =
+      GameHr_a6bfc0(*(_QWORD*)(*(_QWORD*)(v2 + 576) + 8LL * *(int*)(a1 + 16)),
+                    a2, v6, *(unsigned int*)(v2 + 600),
+                    *(unsigned int*)(v2 + 604), *(unsigned int*)(a1 + 20));
   v9 = *(_DWORD*)(a1 + 24);
   v8 = *(_DWORD*)(a1 + 28);
   if (v9 == v8) {

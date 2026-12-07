@@ -86,8 +86,8 @@ void CorpsSelectDialog_Unknown88(__int64 a1);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-const char* GameHr_156bee0(const char* result, __int64, __int64, __int64,
-                                char, float, float);
+const char* GameHr_156bee0(const char* result, __int64, __int64, __int64, char,
+                           float, float);
 const char* Pane_58fac0(__int64, const char*);
 extern __int64* GameData_212fc70[2];
 extern __int64* GameData_21318d0[2];

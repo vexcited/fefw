@@ -42,14 +42,19 @@ __int64 wld_GfxLoader_loadFogTexture_lambda0_Invoke(__int64 result,
 _QWORD* wld_GfxLoader_loadFile_lambda0_Clone(__int64 a1);
 __int64 wld_GfxLoader_loadFile_lambda0_Invoke(__int64 a1, __int64* a2);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __int64* GameRoutine_6b87d0(__int64* result, unsigned __int64);
 __int64* GameRoutine_c4a480(__int64* result, __int64*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_2020(unsigned __int16*, _WORD*);
 __int64 GameRoutine_21c0(unsigned int*, unsigned int*);
 __int64 GameRoutine_2360(unsigned __int64*, unsigned __int64*);
@@ -154,16 +159,18 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 __int64 GfxLoader_c46500(__int64* a1, __int64 a2);
 void GfxLoader_c46f00(__int64* a1, unsigned __int64 a2);
 void wld_GfxLoader_loadSunPrecomputeData_lambda0_Invoke(__int64 a1, __int64 a2);
-__attribute__((swiftcall)) void
-GameRoutine_b34420_alt1(PSEUDO_X8, __int64, __int64, unsigned __int64, __int64,
-                        __int64, __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_b34420");
+__attribute__((swiftcall)) void GameRoutine_b34420_alt1(
+    PSEUDO_X8, __int64, __int64, unsigned __int64, __int64, __int64,
+    __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_b34420");
 __int64* GameHr_c4a480(__int64* result, __int64*);
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
-__int64
-GameRoutine_1a0a680_alt1(__int64, unsigned __int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a0a680_alt1(
+    __int64, unsigned __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6insertEmPKcm_plt");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -489,10 +496,11 @@ __int64 GfxLoader_c3f900(__int64 a1, __int64 a2)
   memset_alt1(a1 + 536, 0, 456);
   *(_DWORD*)(a1 + 1000) = 0;
   *(_DWORD*)(a1 + 992) = -1;
-  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)v14_.v14),
-                     *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Fog_Ramp", 8u, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)v14_.v14),
+      *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u, (__int64)"Fog_Ramp",
+      8u, 0);
   v10 = v14_.v14[1];
   v11 = *(_BYTE**)(a1 + 128);
   *(_QWORD*)(a1 + 984) = v14_.v14[0];
@@ -516,8 +524,8 @@ __int64 GfxLoader_c3f900(__int64 a1, __int64 a2)
   wld_GfxLoader_loadFogTexture_alt1(a1, (__int64)&GameData_1a9f09e, 0,
                                     (__int64)&GameData_1a9f09e, 0, 0);
   *(_BYTE*)(*(_QWORD*)(a1 + 128) + 1632LL) = 0;
-  return GameHr_b87160(
-      *(_QWORD*)a1, (*(_BYTE*)(*(_QWORD*)(a1 + 128) + 1632LL) & 1) == 0, 1u);
+  return GameHr_b87160(*(_QWORD*)a1,
+                       (*(_BYTE*)(*(_QWORD*)(a1 + 128) + 1632LL) & 1) == 0, 1u);
 }
 
 void wld_GfxLoader_loadFogTexture(__int64 a1, __int64 a2, __int64 a3,
@@ -3063,8 +3071,9 @@ __int64* GfxLoader_c45e30(_QWORD* a1, __int64 a2, unsigned __int64 a3,
     memmove(v9, a2, a3);
   }
   v9[a3] = 0;
-  v13 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(v30_.v30, 0,
-                                     "Contents:/Graphics/Settings/Preset/", 35);
+  v13 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+          v30_.v30, 0, "Contents:/Graphics/Settings/Preset/", 35);
   v15 = v13[1];
   v14 = v13[2];
   v32_.v32[0] = *v13;
@@ -3109,7 +3118,9 @@ __int64* GfxLoader_c45e30(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   else {
     v19 = (unsigned __int64)(unsigned __int8)v27_.v27 >> 1;
   }
-  result = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v32_.v32, v18, v19);
+  result = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          v32_.v32, v18, v19);
   v21 = *result;
   v22 = result[1];
   *result = 0;
@@ -3957,8 +3968,8 @@ __int64 GfxLoader_c48320(__int64 result, __int64* a2)
     }
     if ((*(_BYTE*)v10 & 0x7F) == 8 &&
         ((v22_.v22 & 1) == 0 ? (v12 = (char*)&v22_.v22 + 1) : (v12 = v22_.v24),
-         v13 = strlen_plt(v12), v14 = *(unsigned int**)(v10 + 1),
-         v25[0] = v12, v25[1] = v13,
+         v13 = strlen_plt(v12), v14 = *(unsigned int**)(v10 + 1), v25[0] = v12,
+         v25[1] = v13,
          result = ({
            unsigned __int128 r_ = game_6b7f00_pair(v14, 0, v14, v14[1], v25);
            v15 = COERCE_AS(__typeof__(v15), (unsigned long long)(r_ >> 64));
@@ -4563,11 +4574,11 @@ __int64 wld_GfxLoader_loadDomeLightTexture_lambda0_Invoke(__int64 a1,
            : (v9 = true),
        v9)) {
     result = (__int64)X8CALL_X0(
-        _QWORD*,
-        llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v15_.v15),
-                           *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
-                           (__int64)"Graphics/Textures/common_default", 0x20u,
-                           (__int64)"Cmn_Default_LSPV_BC", 0x13u, 0));
+        _QWORD*, llvm_libcxx_21_libcxx_include___vector_b34420(
+                     (void*)((__int64)&v15_.v15),
+                     *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
+                     (__int64)"Graphics/Textures/common_default", 0x20u,
+                     (__int64)"Cmn_Default_LSPV_BC", 0x13u, 0));
     v8 = v15_.v15;
     v7 = v15_.v16;
   }
@@ -5480,9 +5491,9 @@ _QWORD* GfxLoader_c4a6e0(__int64 a1, _QWORD* a2, _QWORD* a3)
   *(_QWORD*)(a1 + 200) = 0;
   *(_DWORD*)(a1 + 56) = 0;
   *(_DWORD*)(a1 + 60) = 6;
-  result = X8CALL_X0(
-      _QWORD*,
-      llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v12_.v12), *(_QWORD**)(v7 + 13424),
+  result = X8CALL_X0(_QWORD*,
+                     llvm_libcxx_21_libcxx_include___vector_b34420(
+                         (void*)((__int64)&v12_.v12), *(_QWORD**)(v7 + 13424),
                          (__int64)"Graphics/Textures/common_default", 0x20u,
                          (__int64)"MoonGlow_Ramp", 0xDu, 0));
   v9 = v12_.v12;

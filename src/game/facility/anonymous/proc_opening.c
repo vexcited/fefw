@@ -26,7 +26,8 @@ __int64 ProcOpening_DeletingDestructor(__int64* a1);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
                                                       _QWORD);
 __int64 GameRoutine_1488900();
-__int64 llvm_libcxx_21_libcxx_include___functional_1795980(__int64, int, __int64);
+__int64 llvm_libcxx_21_libcxx_include___functional_1795980(__int64, int,
+                                                           __int64);
 __int64 GameHr_1952d00(__int64, __int64, __int64);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD, float);
 __int64 SceneCameraWorkUpdater_14559c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -682,7 +683,8 @@ __int64 game_facility_anonymous_ProcOpening_PlaySpecialTelop(__int64 result)
   v1 = *(_QWORD*)(result + 8);
   v2 = *(_QWORD*)(*(_QWORD*)(v1 + 184) + 32LL);
   if (*(_BYTE*)(v2 + 72) == 3) {
-    llvm_libcxx_21_libcxx_include___functional_1795980(*(_QWORD*)(result + 8), 1, *(_QWORD*)(v2 + 48));
+    llvm_libcxx_21_libcxx_include___functional_1795980(*(_QWORD*)(result + 8),
+                                                       1, *(_QWORD*)(v2 + 48));
     v3 = *(_QWORD*)(v1 + 192);
     v5_.v5[0] = GameData_203bc48;
     v5_.v6 = v5_.v5;

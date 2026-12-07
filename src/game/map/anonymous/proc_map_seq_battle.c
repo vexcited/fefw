@@ -82,8 +82,8 @@ __int64 GameHr_7992e0(_QWORD);
 __int64 GameRoutine_799aa0(_QWORD, _QWORD);
 __int64 GameRoutine_799b90(_QWORD, _QWORD);
 __int64 game_map_BattleSide_EachMaskSkill(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_7aa840(__int64 result, __int64, double, double, double,
-                           double, double, long double);
+__int64 GameHr_7aa840(__int64 result, __int64, double, double, double, double,
+                      double, long double);
 __int64 GameRoutine_7b8280(__int64 result, unsigned __int8, unsigned int,
                            unsigned int, int);
 __int64 GameRoutine_7c0130(_QWORD, _QWORD);
@@ -1212,8 +1212,8 @@ game_map_anonymous_ProcMapSeqBattle_RequestToREcordHistoryForTrick_closure_Invok
       if ((result & 1) != 0 ||
           (result = game_script_map_obj_g_object_records,
            game_script_map_obj_g_object_records != 0) &&
-              ((result = GameHr_12a5400(
-                    game_script_map_obj_g_object_records, v4)) &
+              ((result =
+                    GameHr_12a5400(game_script_map_obj_g_object_records, v4)) &
                1) != 0) {
         *(_DWORD*)(v3 + 12) |= 0x2000u;
       }
@@ -1656,7 +1656,7 @@ __int64 ProcMapSeqBattle_7b6ce0(__int64 result, __int64 a2, unsigned __int64 a3,
     v18 = result;
     v19 = a2;
     GameHr_76bcd0(result, a2, a3,
-                       *(float*)(*(_QWORD*)GameData_212d270 + 456LL));
+                  *(float*)(*(_QWORD*)GameData_212d270 + 456LL));
     result = v18;
     a2 = v19;
     v11 = *(_QWORD*)(*v9 + 64);
@@ -4181,7 +4181,7 @@ __int64 ProcMapSeqBattle_Unknown25(__int64 a1, __int64 a2)
   v2 = a1 + 20480;
   BattleInfo_796b00(a1 + 176);
   if ((BattleInfo_7971a0(a1 + 176, a2, *(_BYTE*)(v2 + 2552) == 0,
-                          *(unsigned __int8*)(v2 + 2505)) &
+                         *(unsigned __int8*)(v2 + 2505)) &
        1) == 0) {
     return 0;
   }
@@ -4258,7 +4258,7 @@ __int64 ProcMapSeqBattle_Unknown2(__int64 a1, __int64 a2)
   v2 = a1 + 20480;
   BattleInfo_796b00(a1 + 24);
   if ((BattleInfo_7971a0(a1 + 24, a2, *(_BYTE*)(v2 + 2400) == 0,
-                          *(unsigned __int8*)(v2 + 2353)) &
+                         *(unsigned __int8*)(v2 + 2353)) &
        1) == 0) {
     return 0;
   }

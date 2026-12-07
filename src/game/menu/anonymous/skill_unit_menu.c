@@ -400,8 +400,7 @@ __int64 SkillUnitMenu_Unknown128(__int64 a1)
       if (v20 != 0 && *(_BYTE*)(v20 + 1880) != 0) {
         v75_.v75[0] = *(_QWORD*)(v20 + 392);
         v75_.v75[1] = v20;
-        v19 = *(_DWORD*)GameHr_932360((unsigned __int8*)(v20 + 1880),
-                                           v75_.v75);
+        v19 = *(_DWORD*)GameHr_932360((unsigned __int8*)(v20 + 1880), v75_.v75);
         v77 = v19;
         if ((v19 & 0xFFF) == 0) {
           v75_.v75[0] = *(_QWORD*)(v20 + 392);

@@ -112,8 +112,7 @@ __attribute__((swiftcall)) void FacilityUnitList_145eea0(PSEUDO_X8, __int64,
 __attribute__((swiftcall)) void game_941ce0(PSEUDO_X8, __int64 result);
 __int64* game_821090(int);
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
-__int64 GameRoutine_143d0a0_alt1(__int64,
-                                 __int16*) __asm__("GameHr_143d0a0");
+__int64 GameRoutine_143d0a0_alt1(__int64, __int16*) __asm__("GameHr_143d0a0");
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 RuntimeBuffer_8924a0(__int64 result, __int64, unsigned __int64,
                              unsigned __int8);
@@ -866,7 +865,7 @@ __int64 FacilityUtil_948fc0(__int64 result, int a2, int a3)
   if (result != 0) {
     v5 = game_GameModeData_instance_;
     result = GameHr_90dc20(game_GameModeData_instance_ + 152,
-                                *(unsigned __int64**)(result + 112));
+                           *(unsigned __int64**)(result + 112));
     if ((result & 0x80000000) == 0) {
       v6 = *(_DWORD**)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v5 + 160) + 8LL) +
                                   32LL * (unsigned int)result + 16) +

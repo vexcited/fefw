@@ -5,8 +5,10 @@
 __int64 AssetTableFile_7e74e0(_QWORD);
 __int64 GameRoutine_19220e0(__int64 result, _BYTE*, char);
 __int64 GameHr_1922fe0(unsigned __int8, __int64, unsigned __int64, __int64,
-                            unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+                       unsigned __int64);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_67ec40(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -62,9 +64,10 @@ __int64 AssetTableFile_7e7620(__int64 result, __int64);
 __int64 AssetTableFile_7e7b20(__int64 result, unsigned __int64*);
 __int64 AssetTableFile_7e8000(__int64);
 __int64 AssetTableFile_7ea4e0(__int64 result);
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
 __int64 Unit_6c8300(_QWORD*, char);
 __int64 game_67ec40(__int64 result);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -1003,8 +1006,12 @@ __int64 SpineSlotChecker_1923b20(__int64 result, __int64 a2)
           else {
             v16 = (unsigned __int64)(unsigned __int8)v26_.v26 >> 1;
           }
-          v17 = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v3, v15, v16);
-          v18 = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v17, "/", 1);
+          v17 =
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  v3, v15, v16);
+          v18 =
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  v17, "/", 1);
           if ((v26_.v26 & 1) != 0) {
             v19 = v26_.v28;
           }
@@ -1017,8 +1024,11 @@ __int64 SpineSlotChecker_1923b20(__int64 result, __int64 a2)
           else {
             v20 = (unsigned __int64)(unsigned __int8)v26_.v26 >> 1;
           }
-          v21 = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v18, v19, v20);
-          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v21, ".spdb", 5);
+          v21 =
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                  v18, v19, v20);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+              v21, ".spdb", 5);
           if ((v26_.v26 & 1) != 0 && v26_.v28 != nullptr) {
             v22 = 128;
             if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) ==

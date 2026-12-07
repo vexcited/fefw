@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void GameRoutine_c9bf60(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 __attribute__((swiftcall)) void game_hub_cbbcc0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
+                                                _QWORD);
 __attribute__((swiftcall)) void GameRoutine_db2180(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_c9c320(_QWORD);
 __int64 GameHr_cae2c0(_QWORD, _QWORD);
@@ -74,8 +74,7 @@ __attribute__((swiftcall)) void HubDisposFileReader_c9bf60(PSEUDO_X8, __int64,
 __attribute__((swiftcall)) void
 LocatorDispos_db2180(PSEUDO_X8, unsigned __int8*, unsigned __int8*);
 __int64 GameHr_e152d0(_BYTE*);
-__int64 GameRoutine_cae2c0_alt1(__int64*,
-                                __int64) __asm__("GameHr_cae2c0");
+__int64 GameRoutine_cae2c0_alt1(__int64*, __int64) __asm__("GameHr_cae2c0");
 __int64 GameRoutine_f49100_alt1(__int64,
                                 const char*) __asm__("GameRoutine_f49100");
 __int64 game_hub_d6a700(unsigned __int64*, __int64);
@@ -91,8 +90,7 @@ void GameHr_cacc00(__int64);
 void GameRoutine_c9be50_alt1(__int64, unsigned int,
                              __int64*) __asm__("GameRoutine_c9be50");
 void GameRoutine_c9c320_alt2(__int64) __asm__("GameRoutine_c9c320");
-void GameRoutine_d58680_alt1(__int64, _QWORD*,
-                             __int64*) __asm__("game_d58680");
+void GameRoutine_d58680_alt1(__int64, _QWORD*, __int64*) __asm__("game_d58680");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void __attribute__((noreturn))

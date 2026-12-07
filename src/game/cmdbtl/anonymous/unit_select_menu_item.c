@@ -64,8 +64,7 @@ __int64 UnitSelectMenuItem_Unknown25(__int64 a1)
     if (v3 == 0) {
       v3 = v1;
     }
-    GameHr_18fdde0(v3, result + 1080, *(unsigned __int8*)(result + 1072),
-                        0);
+    GameHr_18fdde0(v3, result + 1080, *(unsigned __int8*)(result + 1072), 0);
     return 9;
   }
   return result;

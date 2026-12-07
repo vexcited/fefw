@@ -183,7 +183,7 @@ __int64 TraderMenuItem_Unknown24(_QWORD* a1)
     v29[0] = result;
     if (game_GameModeData_instance_ != 0) {
       result = GameVariable_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48),
-                                  v29, 1);
+                                   v29, 1);
     }
   }
 

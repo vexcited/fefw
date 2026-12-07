@@ -372,8 +372,7 @@ LABEL_31:
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   }
   v36 = GameData_212c638;
-  GameHr_a83fa0(*(_QWORD**)GameData_212c638, (__int64)"RealtimePlayer",
-                     0xEu),
+  GameHr_a83fa0(*(_QWORD**)GameData_212c638, (__int64)"RealtimePlayer", 0xEu),
       v24 = COERCE_AS(__typeof__(v24),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   v37 = (_DWORD*)GameData_212d168;

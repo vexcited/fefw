@@ -981,13 +981,12 @@ __attribute__((swiftcall)) void timeline_6530(PSEUDO_X8 x8_, __int64 a1,
   v9 = *(_QWORD*)a1;
   if (**(_DWORD**)(v9 + 16) == 1) {
     if ((*(_BYTE*)v9 & 1) != 0) {
-      if ((unsigned int)timeline_8060((_QWORD*)v9, v7, a1 + 16, a3, a4,
-                                         a5) == 18) {
+      if ((unsigned int)timeline_8060((_QWORD*)v9, v7, a1 + 16, a3, a4, a5) ==
+          18) {
         goto LABEL_8;
       }
     }
-    else if ((unsigned int)timeline_86a0(v9, v7, (_BYTE*)(a1 + 16), a3) ==
-             18) {
+    else if ((unsigned int)timeline_86a0(v9, v7, (_BYTE*)(a1 + 16), a3) == 18) {
       goto LABEL_8;
     }
   LABEL_2:

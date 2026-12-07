@@ -1742,7 +1742,7 @@ LABEL_116:
     *(_OWORD*)(v115 + 112) = v125;
     if ((__int128*)(v115 + 48) != &v238_.v238) {
       GameHr_f155c0((__int64*)(v115 + 144), v238_.v245, v238_.v246,
-                         (v238_.v246 - v238_.v245) >> 6),
+                    (v238_.v246 - v238_.v245) >> 6),
           v104 =
               COERCE_AS(__typeof__(v104), PSEUDO_REGISTER(float, "s0", "=w")),
           v64 = COERCE_AS(__typeof__(v64), PSEUDO_REGISTER(float, "s0", "=w"));

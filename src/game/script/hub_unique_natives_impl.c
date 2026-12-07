@@ -106,9 +106,8 @@ __int64* GameRoutine_d8bae0_alt1(__int64**, unsigned __int8*, __int64,
 __int64 GameRoutine_17b8e80_alt1(__int64, char) __asm__("GameHr_17b8e80");
 __int64 GameRoutine_17b95c0_alt1(__int64 result,
                                  __int16*) __asm__("GameHr_17b95c0");
-__int64
-GameRoutine_65c660_alt1(_QWORD*,
-                        unsigned __int64*) __asm__("GameHr_65c660");
+__int64 GameRoutine_65c660_alt1(_QWORD*,
+                                unsigned __int64*) __asm__("GameHr_65c660");
 __int64 GameRoutine_714b20_alt1(_QWORD*) __asm__("GameHr_714b20");
 __int64 GameRoutine_d8b9c0_alt1(__int64,
                                 unsigned __int8*) __asm__("GameRoutine_d8b9c0");
@@ -825,8 +824,7 @@ LABEL_19:
   }
   if ((v6 & 1) == 0 &&
       *(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] != 0) {
-    GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
-                        1);
+    GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0], 1);
   }
 }
 

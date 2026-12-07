@@ -127,7 +127,7 @@ void game_combat_1065370(int** a1, double a2, long double a3)
                               (float)(PSEUDO_UNFUSED((float)*(int*)(v38 + 80) *
                                                      0x1.1111120000000p-6f))) *
                       GameHr_10a00a0(*(float*)(GameData_21d8778 + 72), a3,
-                                          *(float*)(GameData_21d8778 + 76)));
+                                     *(float*)(GameData_21d8778 + 76)));
         }
         if (v39 > 0x0.0p+0f) {
           *(_DWORD*)(v32 + 160) = 0;
@@ -243,7 +243,8 @@ void game_combat_1065370(int** a1, double a2, long double a3)
             }
           }
         LABEL_75:
-          CombatSequenceImpl_10d4560(GameData_21ec7b0 + 136, *a1, *(float*)&v5, a3);
+          CombatSequenceImpl_10d4560(GameData_21ec7b0 + 136, *a1, *(float*)&v5,
+                                     a3);
           return;
         }
       }

@@ -114,12 +114,12 @@ __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
 __int64 GameRoutine_15745c0_alt1(unsigned __int16*,
                                  char) __asm__("GameHr_15745c0");
-__int64 GameRoutine_157ef40_alt1(__int64 result,
-                                 __int64) __asm__("game_gameui_Util_SetSkillInfo");
+__int64
+GameRoutine_157ef40_alt1(__int64 result,
+                         __int64) __asm__("game_gameui_Util_SetSkillInfo");
 __int64 GameRoutine_182e580_alt1(unsigned __int64*,
                                  int) __asm__("GameRoutine_182e580");
-__int64 GameRoutine_1841930_alt1(__int64,
-                                 __int64) __asm__("game_1841930");
+__int64 GameRoutine_1841930_alt1(__int64, __int64) __asm__("game_1841930");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
                                  __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameHr_6fc510");

@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_2b3fb0(_QWORD);
-__int64 nn_atk_detail_fnd_2b3fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_atk_detail_fnd_2b3fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                 _QWORD);
 __int64 ExternalReadOnlyStream_Unknown12(__int64 a1);
 __int64 ExternalReadOnlyStream_Unknown2(__int64 a1);
 __int64 ExternalReadOnlyStream_Unknown4(_QWORD* a1, __int64 a2, __int64 a3,

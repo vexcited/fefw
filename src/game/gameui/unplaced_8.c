@@ -554,9 +554,8 @@ LABEL_17:
           v149_.v165 = 8;
           v149_.v151 = -65529;
           v149_.v152 = -65528;
-          v36 = task_a4dbe0(v35,
-                                   "MID_ScoutInfo_NegotiationConditions_Clear",
-                                   0, &v149_.v149[0]),
+          v36 = task_a4dbe0(v35, "MID_ScoutInfo_NegotiationConditions_Clear", 0,
+                            &v149_.v149[0]),
           v50 = COERCE_AS(__typeof__(v50),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
           if (v36 != nullptr) {

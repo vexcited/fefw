@@ -216,8 +216,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v24 + 16LL))(v24);
     std___1___shared_weak_count___release_weak_alt1(v24);
   }
-  v25 = GameHr_ad5000((_QWORD*)a1[7], (__int64)"deinterleave_pass", 0x11u,
-                           0);
+  v25 = GameHr_ad5000((_QWORD*)a1[7], (__int64)"deinterleave_pass", 0x11u, 0);
   GameHr_ad5280(v25);
   gfx_shader_Archive_CreateShader(
       (void*)(&v35_.v35), *(__int64**)(*a1 + 13408LL), (__int64)"Lighting", 8u,
@@ -240,8 +239,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v29 + 16LL))(v29);
     std___1___shared_weak_count___release_weak_alt1(v29);
   }
-  v30 = GameHr_ad5000((_QWORD*)a1[9], (__int64)"deinterleave_pass", 0x11u,
-                           1);
+  v30 = GameHr_ad5000((_QWORD*)a1[9], (__int64)"deinterleave_pass", 0x11u, 1);
   GameHr_ad5280(v30);
   DecalObject_a91100(v3, *(_QWORD*)(*a1 + 312LL),
                      *(_QWORD*)(*(_QWORD*)(*a1 + 552LL) + 16LL), 740);
@@ -259,9 +257,8 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
                                                              v38_.v38);
   }
   v31 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 25),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v38_.v38);
+  game_604060((__int64)(a1 + 25), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v38_.v38);
   a1[40] = game_615760(*(_QWORD*)(*v31 + 552), (__int64)(a1 + 25));
   if (v35_.v37 == &v35_.v35) {
     v32 = 4;
@@ -285,8 +282,7 @@ LABEL_38:
     ((void (*)(__int64 (***)(void), _QWORD*))(*v35_.v37)[6])(v35_.v37,
                                                              v38_.v38);
   }
-  game_604060((__int64)(a1 + 41), (__int64*)(*v31 + 568),
-                     (__int64)v38_.v38);
+  game_604060((__int64)(a1 + 41), (__int64*)(*v31 + 568), (__int64)v38_.v38);
   a1[56] = game_615760(*(_QWORD*)(*v31 + 552), (__int64)(a1 + 41));
   result = (__int64)v35_.v37;
   if (v35_.v37 == &v35_.v35) {

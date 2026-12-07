@@ -103,8 +103,8 @@ __int64 game_14a1b00(__int64*, float);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__n128 GameRoutine_a6c440_alt1(float32x4_t*, __int128*,
-                               float32x4_t*) __asm__("llvm_libcxx_21_libcxx_include___vector_a6c440");
+__n128 GameRoutine_a6c440_alt1(float32x4_t*, __int128*, float32x4_t*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_a6c440");
 __n64 game_gmap_1540e50_alt1(__int64**, __int128*, __int64*, __int128*, float,
                              float, float) __asm__("game_gmap_1540e50");
 char* game_util_Format_alt1(__int64, ...) __asm__("game_util_Format");
@@ -4633,7 +4633,8 @@ LABEL_8:
                                         (_QWORD*)(*(_QWORD*)v33 + 16LL))(v33);
     *(struct GmapDrawer_mtx44*)v1582 = ((struct GmapDrawer_mtx44 (*)(__int64)) *
                                         (_QWORD*)(*(_QWORD*)v33 + 24LL))(v33);
-    v43 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1545[2], v1577, v1582);
+    v43 =
+        llvm_libcxx_21_libcxx_include___vector_a6c440(&v1545[2], v1577, v1582);
     if (v32 != nullptr &&
       atomic_fetch_add(
         (atomic_ullong* volatile)(v32 + 1), 0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5248,7 +5249,8 @@ LABEL_8:
               *(struct GmapDrawer_mtx44*)v1582 =
                 ((struct GmapDrawer_mtx44 (*)(__int64)) *
                   (_QWORD*)(*(_QWORD*)v105 + 24LL))(v105);
-              v112 = llvm_libcxx_21_libcxx_include___vector_a6c440(v102, v1577, v1582);
+              v112 = llvm_libcxx_21_libcxx_include___vector_a6c440(v102, v1577,
+                                                                   v1582);
               if (v104 != 0 &&
                 atomic_fetch_add((atomic_ullong* volatile)(v104 + 8),
                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5618,7 +5620,8 @@ LABEL_8:
                 *(struct GmapDrawer_mtx44*)v1582 =
                   ((struct GmapDrawer_mtx44 (*)(__int64)) *
                     (_QWORD*)(*(_QWORD*)v229 + 24LL))(v229);
-                v236 = llvm_libcxx_21_libcxx_include___vector_a6c440(v223, v1577, v1582);
+                v236 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                    v223, v1577, v1582);
                 if (v228 != nullptr &&
                   atomic_fetch_add((atomic_ullong* volatile)(v228 + 1),
                     0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5908,7 +5911,8 @@ LABEL_8:
             *(struct GmapDrawer_mtx44*)v1582 =
               ((struct GmapDrawer_mtx44 (*)(__int64)) *
                 (_QWORD*)(*(_QWORD*)v322 + 24LL))(v322);
-            v329 = llvm_libcxx_21_libcxx_include___vector_a6c440(v1548, v1577, v1582);
+            v329 = llvm_libcxx_21_libcxx_include___vector_a6c440(v1548, v1577,
+                                                                 v1582);
             if (v321 != 0 &&
               atomic_fetch_add((atomic_ullong* volatile)(v321 + 8),
                 0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5936,7 +5940,8 @@ LABEL_8:
               *(struct GmapDrawer_mtx44*)v1582 =
                 ((struct GmapDrawer_mtx44 (*)(__int64)) *
                   (_QWORD*)(*(_QWORD*)v332 + 24LL))(v332);
-              v339 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1549, v1577, v1582);
+              v339 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                  &v1549, v1577, v1582);
               if (v331 != 0 &&
                 atomic_fetch_add((atomic_ullong* volatile)(v331 + 8),
                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5964,7 +5969,8 @@ LABEL_8:
                 *(struct GmapDrawer_mtx44*)v1582 =
                   ((struct GmapDrawer_mtx44 (*)(__int64)) *
                     (_QWORD*)(*(_QWORD*)v342 + 24LL))(v342);
-                v349 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1550_.v1550, v1577, v1582);
+                v349 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                    &v1550_.v1550, v1577, v1582);
                 if (v341 != 0 &&
                   atomic_fetch_add((atomic_ullong* volatile)(v341 + 8),
                     0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5994,7 +6000,8 @@ LABEL_8:
                   *(struct GmapDrawer_mtx44*)v1582 =
                     ((struct GmapDrawer_mtx44 (*)(__int64)) *
                       (_QWORD*)(*(_QWORD*)v352 + 24LL))(v352);
-                  v359 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1551_.v1551, v1577, v1582);
+                  v359 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                      &v1551_.v1551, v1577, v1582);
                   if (v351 != 0 &&
                     atomic_fetch_add((atomic_ullong* volatile)(v351 + 8),
                       0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6024,7 +6031,8 @@ LABEL_8:
                     *(struct GmapDrawer_mtx44*)v1582 =
                       ((struct GmapDrawer_mtx44 (*)(__int64)) *
                         (_QWORD*)(*(_QWORD*)v362 + 24LL))(v362);
-                    v369 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1552_.v1552, v1577, v1582);
+                    v369 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                        &v1552_.v1552, v1577, v1582);
                     if (v361 != 0 &&
                       atomic_fetch_add((atomic_ullong* volatile)(v361 + 8),
                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6054,7 +6062,8 @@ LABEL_8:
                       *(struct GmapDrawer_mtx44*)v1582 =
                         ((struct GmapDrawer_mtx44 (*)(__int64)) *
                           (_QWORD*)(*(_QWORD*)v372 + 24LL))(v372);
-                      v379 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1553_.v1553, v1577, v1582);
+                      v379 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                          &v1553_.v1553, v1577, v1582);
                       if (v371 != 0 &&
                         atomic_fetch_add((atomic_ullong* volatile)(v371 + 8),
                           0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6085,7 +6094,8 @@ LABEL_8:
                         *(struct GmapDrawer_mtx44*)v1582 =
                           ((struct GmapDrawer_mtx44 (*)(__int64)) *
                             (_QWORD*)(*(_QWORD*)v382 + 24LL))(v382);
-                        v389 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1554_.v1554, v1577, v1582);
+                        v389 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                            &v1554_.v1554, v1577, v1582);
                         if (v381 != 0 &&
                           atomic_fetch_add((atomic_ullong* volatile)(v381 + 8),
                             0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6116,8 +6126,8 @@ LABEL_8:
                           *(struct GmapDrawer_mtx44*)v1582 =
                             ((struct GmapDrawer_mtx44 (*)(__int64)) *
                               (_QWORD*)(*(_QWORD*)v392 + 24LL))(v392);
-                          v399 =
-                              llvm_libcxx_21_libcxx_include___vector_a6c440(&v1555_.v1555, v1577, v1582);
+                          v399 = llvm_libcxx_21_libcxx_include___vector_a6c440(
+                              &v1555_.v1555, v1577, v1582);
                           if (v391 != 0 &&
                             atomic_fetch_add(
                               (atomic_ullong* volatile)(v391 + 8),
@@ -6153,7 +6163,8 @@ LABEL_8:
                               ((struct GmapDrawer_mtx44 (*)(__int64)) *
                                 (_QWORD*)(*(_QWORD*)v402 + 24LL))(v402);
                             v409 =
-                                llvm_libcxx_21_libcxx_include___vector_a6c440(&v1556_.v1556, v1577, v1582);
+                                llvm_libcxx_21_libcxx_include___vector_a6c440(
+                                    &v1556_.v1556, v1577, v1582);
                             if (v401 != 0 &&
                               atomic_fetch_add(
                                 (atomic_ullong* volatile)(v401 + 8),
@@ -6188,8 +6199,9 @@ LABEL_8:
                               *(struct GmapDrawer_mtx44*)v1582 =
                                 ((struct GmapDrawer_mtx44 (*)(__int64)) *
                                   (_QWORD*)(*(_QWORD*)v412 + 24LL))(v412);
-                              v419 = llvm_libcxx_21_libcxx_include___vector_a6c440(&v1557_.v1557, v1577,
-                                                        v1582);
+                              v419 =
+                                  llvm_libcxx_21_libcxx_include___vector_a6c440(
+                                      &v1557_.v1557, v1577, v1582);
                               if (v411 != 0 &&
                                 atomic_fetch_add(
                                   (atomic_ullong* volatile)(v411 + 8),
@@ -6212,40 +6224,40 @@ LABEL_8:
                                   LANES128(v419).n128_f32[1] >
                                     0x1.0e00000000000p+10)) {
                                 if ((game_gmap_135bd70(&v1558_.v1558, 0.0,
-                                                         v420) &
+                                                       v420) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1559_.v1559, 0.0,
-                                                         v421) &
+                                                       v421) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1560_.v1560, 0.0,
-                                                         v422) &
+                                                       v422) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1561_.v1561, 0.0,
-                                                         v423) &
+                                                       v423) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1562_.v1562, 0.0,
-                                                         v424) &
+                                                       v424) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1563_.v1563, 0.0,
-                                                         v425) &
+                                                       v425) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1564_.v1564, 0.0,
-                                                         v426) &
+                                                       v426) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1565_.v1565, 0.0,
-                                                         v427) &
+                                                       v427) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1566_.v1566, 0.0,
-                                                         v428) &
+                                                       v428) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1567_.v1567, 0.0,
-                                                         v429) &
+                                                       v429) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1568_.v1568, 0.0,
-                                                         v430) &
+                                                       v430) &
                                      1) == 0 &&
                                     (game_gmap_135bd70(&v1569_.v1569, 0.0,
-                                                         v431) &
+                                                       v431) &
                                      1) == 0) {
                                   goto LABEL_38;
                                 }
@@ -7977,7 +7989,8 @@ LABEL_8:
             *(struct GmapDrawer_mtx44*)v1581 =
               ((struct GmapDrawer_mtx44 (*)(__int64)) *
                 (_QWORD*)(*(_QWORD*)v472 + 24LL))(v472);
-            v479 = llvm_libcxx_21_libcxx_include___vector_a6c440(v468, v1582, v1581);
+            v479 = llvm_libcxx_21_libcxx_include___vector_a6c440(v468, v1582,
+                                                                 v1581);
             if (v471 != nullptr &&
               atomic_fetch_add((atomic_ullong* volatile)(v471 + 1),
                 0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -728,7 +728,7 @@ __int64 ProcDispos_7421a0(__int64 result)
           *(_BYTE*)(v7 + 584) = *((_DWORD*)v1 + 10);
           *(_BYTE*)(v7 + 585) = v8;
           GameHr_6c7cb0(v1[3], (unsigned int)*(char*)(v1[3] + 584),
-                             (unsigned int)*(char*)(v1[3] + 585));
+                        (unsigned int)*(char*)(v1[3] + 585));
           v9 = v1[3];
           v10 = *(_QWORD*)(v9 + 8);
           if (v10 != 0) {
@@ -804,7 +804,7 @@ __int64 ProcDispos_7421a0(__int64 result)
             *(_BYTE*)(v7 + 584) = *((_DWORD*)v1 + 10);
             *(_BYTE*)(v7 + 585) = v23;
             GameHr_6c7cb0(v1[3], (unsigned int)*(char*)(v1[3] + 584),
-                               (unsigned int)*(char*)(v1[3] + 585));
+                          (unsigned int)*(char*)(v1[3] + 585));
             v24 = v1[3];
             v25 = *(_QWORD*)(v24 + 8);
             if (v25 != 0) {

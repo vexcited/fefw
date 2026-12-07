@@ -14,9 +14,11 @@ __int64 GameRoutine_15636c0(_QWORD, _QWORD, _QWORD, float);
 float GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_17c34b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 BattleInfoWindow_18334c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BattleInfoWindow_18334c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                 _QWORD);
 __int64 GameRoutine_18337f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 BattleInfoWindow_1835440(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BattleInfoWindow_1835440(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                 _QWORD);
 __int64 ui_1837780(_QWORD, _QWORD);
 __int64 GameRoutine_e77060(_QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -2430,8 +2432,8 @@ __int64 CmdBtlCombatWindow_Unknown20(__int64 a1, __int64 a2, _QWORD* a3,
     }
     v18 = (v17 - v13 + v16) & (unsigned int)~((v17 - v13 + v16) >> 31);
   }
-  return BattleInfoWindow_1835440(a1, a2, v18, (unsigned int)(v18 - 1), (int)v18 > 0,
-                             "MID_Sys_Remaining");
+  return BattleInfoWindow_1835440(a1, a2, v18, (unsigned int)(v18 - 1),
+                                  (int)v18 > 0, "MID_Sys_Remaining");
 }
 
 __int64 CmdBtlCombatWindow_Unknown29(__int64 a1)

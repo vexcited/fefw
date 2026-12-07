@@ -67,11 +67,11 @@ __int64 game_menu_anonymous_ExtraSettingInsectPhobiaMenuItem_ACall(__int64 a1)
     v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         192, 16, 0);
     GameHr_16477d0(v5, (__int64)"MID_Config_Enable", (__int64)v18_.v18,
-                        (__int64)v14_.v14);
+                   (__int64)v14_.v14);
     BasicMenuCursor_16e0c00(v3, v5);
     v6 = fw_memory_HeapManager_Allocate(*v4, 192, 16, 0);
     GameHr_16477d0(v6, (__int64)"MID_Config_Disable", (__int64)v16_.v16,
-                        (__int64)v14_.v14);
+                   (__int64)v14_.v14);
     BasicMenuCursor_16e0c00(v3, v6);
   }
   if (v14_.v15 == v14_.v14) {

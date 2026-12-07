@@ -220,10 +220,9 @@ LABEL_39:
             if (((unsigned __int8)v1 & 1) != 0) {
             LABEL_59:
               LayoutAccessor_155e830((__int64)v26, 1);
-              Util_157f4e0(
-                  v26, a1[133],
-                  *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                             8LL * (*(_DWORD*)v8 & 0xFFF)));
+              Util_157f4e0(v26, a1[133],
+                           *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                                      8LL * (*(_DWORD*)v8 & 0xFFF)));
             }
           }
           else {

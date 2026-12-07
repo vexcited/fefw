@@ -89,8 +89,7 @@ __int64*
 GameRoutine_7fb7c0_alt1(__int64* result, __int64, __int64,
                         unsigned __int64) __asm__("GameRoutine_7fb7c0");
 __int64 GameHr_84cf20(__int64, __int64, char);
-__int64 GameRoutine_2b0_alt1(__int64, __int64,
-                             __int64) __asm__("GameHr_2b0");
+__int64 GameRoutine_2b0_alt1(__int64, __int64, __int64) __asm__("GameHr_2b0");
 __int64 GameRoutine_705700_alt1(__int64, __int64) __asm__("GameHr_705700");
 __int64 Resources_66bfc0_alt1(unsigned __int64*) __asm__("Resources_66bfc0");
 __int64 UnitSkillList_7c6d00_alt1() __asm__("UnitSkillList_7c6d00");
@@ -1815,8 +1814,7 @@ LABEL_131:
       __cxa_guard_acquire_alt1((__int64)&GameData_21ca490) != 0) {
     GameData_21ca460 = (__int64)GameData_1f92b40;
     GameData_21ca480 = (__int64)&GameData_21ca460;
-    GameRoutine_2b0_alt1((__int64)GameHr_703310,
-                         (__int64)&GameData_21ca460,
+    GameRoutine_2b0_alt1((__int64)GameHr_703310, (__int64)&GameData_21ca460,
                          (__int64)&GameData_1f50948);
     __cxa_guard_release_alt1((__int64)&GameData_21ca490);
   }

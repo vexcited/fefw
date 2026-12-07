@@ -947,9 +947,8 @@ LABEL_20:
   *(_QWORD*)(v11 + 136) = *(_QWORD*)(a2 + 88);
   *(_QWORD*)(v11 + 128) = *(_QWORD*)(a2 + 80);
   if (v11 + 48 != a2) {
-    GameHr_f155c0(
-        (char**)(v11 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
-        (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
+    GameHr_f155c0((char**)(v11 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
+                  (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
     CharacterController_d42d20(
         v11 + 168, *(char**)(a2 + 120), *(char**)(a2 + 128),
         (__int64)(*(_QWORD*)(a2 + 128) - *(_QWORD*)(a2 + 120)) >> 4);

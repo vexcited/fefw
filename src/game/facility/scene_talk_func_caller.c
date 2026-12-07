@@ -9,7 +9,8 @@ __int64 SceneTalkFuncCaller_Unknown4(__int64 a1);
 
 __int64 SceneTalkFuncCaller_Unknown4(__int64 a1)
 {
-  return game_facility_1498870(a1 + 8, &GameData_1ab56b0, game_facility_1498790);
+  return game_facility_1498870(a1 + 8, &GameData_1ab56b0,
+                               game_facility_1498790);
 }
 
 #pragma GCC visibility pop

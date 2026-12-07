@@ -9,8 +9,7 @@ __int64 GameHr_59f940(__int64, int);
 __int64 GameHr_59f9c0(__int64 result, __int64, __int64, int);
 __int64 GameHr_5fc450(__int64 result);
 __int64 game_604160(__int64, __int64*, char*);
-__int64 game_6063a0(__int64, __int64*, __int64, _QWORD*, __int64,
-                           __int64);
+__int64 game_6063a0(__int64, __int64*, __int64, _QWORD*, __int64, __int64);
 __int64 game_606510(__int64, __int64, unsigned __int8*);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -684,11 +683,11 @@ _BYTE* nn_ui2d_59ec90(__int64 a1, __int64* a2, __int64 a3)
   result = *(_BYTE**)(a3 + 128);
   if (result == nullptr || *result == 0) {
     game_6063a0((__int64)result, a2, a3 + 16,
-                       *(_QWORD**)(*(_QWORD*)(a3 + 104) + 40LL),
-                       *(_QWORD*)(*(_QWORD*)(a3 + 104) + 48LL) -
-                           *(_QWORD*)(*(_QWORD*)(a3 + 104) + 16LL) +
-                           **(_QWORD**)(a3 + 112) - 16LL,
-                       *(unsigned int*)(a3 + 80));
+                *(_QWORD**)(*(_QWORD*)(a3 + 104) + 40LL),
+                *(_QWORD*)(*(_QWORD*)(a3 + 104) + 48LL) -
+                    *(_QWORD*)(*(_QWORD*)(a3 + 104) + 16LL) +
+                    **(_QWORD**)(a3 + 112) - 16LL,
+                *(unsigned int*)(a3 + 80));
     v11_.v16 = 0;
     v11_.v17 = 0;
     v11_.v14 = 0;
@@ -707,8 +706,7 @@ _BYTE* nn_ui2d_59ec90(__int64 a1, __int64* a2, __int64 a3)
     v11_.v16 = *(_QWORD*)(a3 + 128);
     HIDWORD(v11_.v14) = *(_DWORD*)(a3 + 48);
     WORD1(v11_.v12) = *(_WORD*)(a3 + 22);
-    return (_BYTE*)game_606510(v10, (__int64)a2,
-                                      (unsigned __int8*)v11_.v11);
+    return (_BYTE*)game_606510(v10, (__int64)a2, (unsigned __int8*)v11_.v11);
   }
   return result;
 }

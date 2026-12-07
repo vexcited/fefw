@@ -1201,8 +1201,7 @@ LABEL_174:
     v176_.v194 = 8;
     v176_.v180 = -65529;
     v176_.v181 = -65528;
-    v145 =
-        task_a4dbe0(v144, "MID_FastTravelMenu_CanScout", 0, &v176_.v176),
+    v145 = task_a4dbe0(v144, "MID_FastTravelMenu_CanScout", 0, &v176_.v176),
     v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v145 != nullptr) {
       v146 = (__int64)v145;

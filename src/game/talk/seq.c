@@ -147,7 +147,8 @@ __int64 GameRoutine_67ed20(_QWORD);
 __int64 GameHr_714ee0(void);
 __int64 GameRoutine_a19f00(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a51280_alt1(__int64, _BYTE*) __asm__("MessageManager_a51280");
+__int64 GameRoutine_a51280_alt1(__int64,
+                                _BYTE*) __asm__("MessageManager_a51280");
 __int64 HubCharacterNatives_cf7940(__int64);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 Manager_a50ce0(_QWORD, _QWORD);
@@ -280,7 +281,8 @@ void* Registration_a4f800_alt1(__int64, __int64,
                                int) __asm__("Registration_a4f800");
 void GameHr_11de9c0();
 void GameHr_f86840(_QWORD*);
-void GameRoutine_1139a00_alt1(_QWORD*) __asm__("llvm_libcxx_21_libcxx_include___functional_1139a00");
+void GameRoutine_1139a00_alt1(_QWORD*) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_1139a00");
 void GameRoutine_1197100_alt1(_QWORD*) __asm__("game_1197100");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -306,10 +308,8 @@ __int64* Registration_a4f800_alt2(__int64, const char*,
                                   int) __asm__("Registration_a4f800");
 __attribute__((swiftcall)) void GameHr_113bfb0(PSEUDO_X8, __int64);
 __int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
-__int64 GameRoutine_112ea40_alt1(__int64,
-                                 _BYTE*) __asm__("GameHr_112ea40");
-__int64 GameRoutine_112f420_alt1(__int64*,
-                                 __int64*) __asm__("GameHr_112f420");
+__int64 GameRoutine_112ea40_alt1(__int64, _BYTE*) __asm__("GameHr_112ea40");
+__int64 GameRoutine_112f420_alt1(__int64*, __int64*) __asm__("GameHr_112f420");
 __int64 GameRoutine_a19f00_alt1(__int64 result,
                                 __int64) __asm__("GameRoutine_a19f00");
 __int64 GameRoutine_a32b10_alt1(__int64 result) __asm__("GameRoutine_a32b10");
@@ -354,7 +354,8 @@ TextSelector_19063a0(PSEUDO_X8, __int64*, __int64, __int64, __int64, int);
 __attribute__((swiftcall)) void fs_a501f0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void fs_a503b0(PSEUDO_X8, __int64, __int64);
 __int64 GameHr_112e3e0(__int64, _BYTE*, __int64**, _BYTE*);
-__int64 GameRoutine_a51280_alt3(__int64, __int64) __asm__("MessageManager_a51280");
+__int64 GameRoutine_a51280_alt3(__int64,
+                                __int64) __asm__("MessageManager_a51280");
 __int64 Seq_1131620_alt2(__int64, const char*, __int64) __asm__("Seq_1131620");
 __int64 Seq_1149f10(__int64, const char*);
 __int64 TextSelector_1907f20(_BYTE*);

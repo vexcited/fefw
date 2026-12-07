@@ -1450,8 +1450,7 @@ LABEL_26:
         if (*(_DWORD*)(v17 + 32) == 4) {
           *(_QWORD*)(v16 + 16) = v17;
           *(_WORD*)(v16 + 136) &= ~0x80u;
-          return ProcInst_657850(v6, GameData_212c730, "ProcGuideMenu", 1,
-                                    a1);
+          return ProcInst_657850(v6, GameData_212c730, "ProcGuideMenu", 1, a1);
         }
       }
       else if (*(_BYTE*)v17 == 0) {

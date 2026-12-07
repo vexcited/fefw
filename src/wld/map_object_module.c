@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___functional_a5cb20(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
+__attribute__((swiftcall)) void
+    llvm_libcxx_21_libcxx_include___functional_a5cb20(PSEUDO_X8, _QWORD, _QWORD,
+                                                      _QWORD);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a5aca0(_QWORD);
 __int64 MapObjectModule_a7d120(_QWORD);
@@ -31,19 +32,18 @@ MapObjectModule_a7dcc0_alt1(__int64 a1) __asm__("MapObjectModule_a7dcc0");
 __int64
 MapObjectModule_a7d120_alt1(__int64 result) __asm__("MapObjectModule_a7d120");
 __int64 MapObjectModule_Unknown5(__int64 result);
-__attribute__((swiftcall)) void
-    GameRoutine_a5cb20_alt1(PSEUDO_X8, _QWORD, _QWORD,
-                            _QWORD) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
+__attribute__((swiftcall)) void GameRoutine_a5cb20_alt1(
+    PSEUDO_X8, _QWORD, _QWORD,
+    _QWORD) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
 __int64 GameHr_66f720(__int64 result, int, char);
 __int64 Registration_a5aca0(_QWORD);
 __attribute__((swiftcall)) void MapObjectModule_a7d410(PSEUDO_X8 x8_,
                                                        __int64 result);
 __int64 MapObjectModule_a7d640(__int64 a1, __int64 a2, __int64 a3, char a4);
 __attribute__((swiftcall)) void
-GameRoutine_a5cb20_alt2(PSEUDO_X8, __int64, __int64,
-                        unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
-__int64 GameRoutine_2b0_alt2(__int64, __int64,
-                             __int64) __asm__("GameHr_2b0");
+GameRoutine_a5cb20_alt2(PSEUDO_X8, __int64, __int64, unsigned __int64) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_a5cb20");
+__int64 GameRoutine_2b0_alt2(__int64, __int64, __int64) __asm__("GameHr_2b0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

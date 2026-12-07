@@ -422,7 +422,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     std___1___shared_weak_count___release_weak_alt1(v53);
   }
   v54 = GameHr_ad5000((_QWORD*)a1[29], (__int64)"enable_contrast_control",
-                           0x17u, 1);
+                      0x17u, 1);
   GameHr_ad5280(v54);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"filter", 6u, (__int64)"blurDepth",
@@ -535,9 +535,8 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
   v78_.v79 = 0;
   GameHr_5fc230((__int64)&v78_.v78);
   v74 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 88),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)&v78_.v78);
+  game_604060((__int64)(a1 + 88), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)&v78_.v78);
   a1[103] = game_615760(*(_QWORD*)(*v74 + 552), (__int64)(a1 + 88));
   v78_.v82 = &v78_.v78;
   v83_.v84 = 0;
@@ -550,8 +549,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v78_.v82)[6])(v78_.v82,
                                                              v83_.v83);
   }
-  game_604060((__int64)(a1 + 104), (__int64*)(*v74 + 568),
-                     (__int64)v83_.v83);
+  game_604060((__int64)(a1 + 104), (__int64*)(*v74 + 568), (__int64)v83_.v83);
   a1[119] = game_615760(*(_QWORD*)(*v74 + 552), (__int64)(a1 + 104));
   if (v78_.v82 == &v78_.v78) {
     v75 = 4;
@@ -575,8 +573,7 @@ LABEL_92:
     ((void (*)(__int64 (***)(void), _QWORD*))(*v78_.v82)[6])(v78_.v82,
                                                              v83_.v83);
   }
-  game_604060((__int64)(a1 + 120), (__int64*)(*v74 + 568),
-                     (__int64)v83_.v83);
+  game_604060((__int64)(a1 + 120), (__int64*)(*v74 + 568), (__int64)v83_.v83);
   a1[135] = game_615760(*(_QWORD*)(*v74 + 552), (__int64)(a1 + 120));
   result = (__int64)v78_.v82;
   if (v78_.v82 == &v78_.v78) {

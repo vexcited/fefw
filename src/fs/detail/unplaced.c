@@ -1157,8 +1157,7 @@ LABEL_260:
     v163 = (const char*)(a1 + 256);
     if (v3 != 1) {
       strcpy_plt((__int64)f_.v184, v163);
-      strcpy((char*)f_.v184 + strlen_plt((const char*)f_.v184),
-             ".zst");
+      strcpy((char*)f_.v184 + strlen_plt((const char*)f_.v184), ".zst");
       if ((unsigned int)nn_fs_GetEntryType((__int64)&f_.v194,
                                            (const char*)f_.v184) != 0) {
         v110 = 0;

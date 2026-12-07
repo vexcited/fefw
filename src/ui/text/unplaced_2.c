@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void TextTagProcessor_19089c0(PSEUDO_X8, __int64,
-                                                    __int64);
+                                                         __int64);
 
 __attribute__((swiftcall)) void
 TextSelector_19063a0(PSEUDO_X8, __int64*, __int64, __int64, __int64, int);

@@ -51,11 +51,10 @@ __int64* LODModule_a991b0_alt2(__int64* result, unsigned __int64 a2, __int64 a3,
 __int64 strlen(_QWORD);
 extern _UNKNOWN* GameData_212c3d0;
 __int64 LODModule_a98ee0(_QWORD* a1, unsigned int a2);
-_QWORD* GameRoutine_a993a0_alt1(__int64, __int64*,
-                                __int64*) __asm__("llvm_libcxx_21_libcxx_include___vector_a993a0");
+_QWORD* GameRoutine_a993a0_alt1(__int64, __int64*, __int64*) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_a993a0");
 __attribute__((swiftcall)) void LODModule_a99c80(PSEUDO_X8, int*, __int64*);
-__int64 GameRoutine_193ac30_alt1(__int64,
-                                 __int64) __asm__("GameHr_193ac30");
+__int64 GameRoutine_193ac30_alt1(__int64, __int64) __asm__("GameHr_193ac30");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -95,7 +94,7 @@ __int64 LODModule_Destructor(__int64 a1)
   v4 = a1 + 48;
   if (*(_QWORD*)(a1 + 40) != 0 && *(_QWORD*)(a1 + 48) != v2) {
     GameHr_a9a7e0(*(_QWORD*)(a1 + 40), (__int64**)v4,
-                       (unsigned int**)(a1 + 72));
+                  (unsigned int**)(a1 + 72));
     *(_QWORD*)(a1 + 40) = 0;
     GameHr_193b240(v4, 0, 0, 0);
     GameHr_193b3e0(a1 + 72, 0, 0, 0);

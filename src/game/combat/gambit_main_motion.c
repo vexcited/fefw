@@ -63,7 +63,7 @@ __int64 GambitMainMotion_Dispatch(__int64 result)
           result = *(_QWORD*)(v11 + 72);
           if (result != 0) {
             return CharacterAnimator_1079580(result, *(unsigned int*)(v8 + 56),
-                                       *(float*)(v8 + 60), -1.0, 1.0);
+                                             *(float*)(v8 + 60), -1.0, 1.0);
           }
         }
       }

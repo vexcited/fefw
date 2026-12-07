@@ -112,8 +112,7 @@ __int64 Manager_a51e10(__int64, unsigned int, unsigned int, int);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 extern char** msg_MessageManager_empty_text__ptr;
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 ProcObeliskUnitMergeRouteSelectMenu_9d3e90(__int64 a1);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
 __attribute__((swiftcall)) void

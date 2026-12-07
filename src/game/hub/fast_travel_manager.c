@@ -2839,8 +2839,7 @@ __int64 FastTravelManager_ee24d0(__int64 a1, __int64 a2)
       *(unsigned int*)(*(_QWORD*)GameData_212dbc0[0] + 88LL), (unsigned int)v6,
       a1 + 16, 1),
       v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  if (v11_.v11 != 0 &&
-      (GameHr_dbf7e0(*(_QWORD*)(v11_.v11 + 8)) & 1) != 0) {
+  if (v11_.v11 != 0 && (GameHr_dbf7e0(*(_QWORD*)(v11_.v11 + 8)) & 1) != 0) {
     *(__n128*)&v7 = game_hub_FastTravelManager_RefreshTravelList_alt1(a1),
     v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w"));
     result = 1;

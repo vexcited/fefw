@@ -11,9 +11,9 @@ extern __int64 GameData_212bf68;
 extern _UNKNOWN* GameData_212c028;
 extern __int64 GameData_21f4000;
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, __int64,
-                                                    __int64);
-_QWORD* SceneCameraWorkUpdater_14559c0(__int64, unsigned __int64*, __int64, _QWORD**,
-                            __int64*);
+                                                      __int64);
+_QWORD* SceneCameraWorkUpdater_14559c0(__int64, unsigned __int64*, __int64,
+                                       _QWORD**, __int64*);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(__int64);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(__int64);
 void _ZN2nn3mem17StandardAllocator4FreeEPv_plt(__int64, __int64);
@@ -680,8 +680,8 @@ __int64 game_facility_anonymous_ProcReaction_StartCameraWork_closure1_Invoke()
       v11 = v10;
       result = v9;
       if (v11 != 0) {
-        GameHr_2b0((__int64)GameRoutine_1488900,
-                        (__int64)&GameData_224adf0, (__int64)&GameData_1f50948);
+        GameHr_2b0((__int64)GameRoutine_1488900, (__int64)&GameData_224adf0,
+                   (__int64)&GameData_1f50948);
         __cxa_guard_release_alt1((__int64)&GameData_224ae08);
         v4 = 0x1.0000000000000p-1f;
         result = v9;
@@ -859,7 +859,8 @@ void game_facility_anonymous_ProcReaction_142fb10(__int64 a1)
   v20 = &v13_.v13;
   v17_.v17 = &v19;
   SceneCameraWorkUpdater_14559c0((__int64)(v8 + 18), (unsigned __int64*)&v19,
-                      (__int64)GameData_212c028, &v17_.v17, (__int64*)&v20);
+                                 (__int64)GameData_212c028, &v17_.v17,
+                                 (__int64*)&v20);
   if (v13_.v16 == &v13_.v13) {
     v10 = 4;
   }
@@ -878,7 +879,8 @@ LABEL_18:
   v20 = &v13_.v13;
   v17_.v17 = &v19;
   SceneCameraWorkUpdater_14559c0((__int64)(v8 + 18), (unsigned __int64*)&v19,
-                      (__int64)GameData_212c028, &v17_.v17, (__int64*)&v20);
+                                 (__int64)GameData_212c028, &v17_.v17,
+                                 (__int64*)&v20);
   if (v13_.v16 == &v13_.v13) {
     v11 = 4;
     goto LABEL_22;
@@ -894,7 +896,8 @@ LABEL_18:
   v20 = &v13_.v13;
   v17_.v17 = &v19;
   SceneCameraWorkUpdater_14559c0((__int64)(v8 + 18), (unsigned __int64*)&v19,
-                      (__int64)GameData_212c028, &v17_.v17, (__int64*)&v20);
+                                 (__int64)GameData_212c028, &v17_.v17,
+                                 (__int64*)&v20);
   if (v13_.v16 == &v13_.v13) {
     v12 = 4;
   }

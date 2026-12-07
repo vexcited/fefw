@@ -268,7 +268,7 @@ __int64 gfxa_GrassInfluenceMapUpdateTask_initialize(__int64 a1, __int64 a2,
   }
   v13 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 104, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v31);
+              (__int64)v31);
   *(_QWORD*)(a1 + 224) = game_615760(*(_QWORD*)(*v13 + 552), a1 + 104);
   if (v28_.v30 == (__int64*)&v28_.v28) {
     v14 = 32;
@@ -386,8 +386,7 @@ __int64 gfxa_GrassInfluenceMapUpdateTask_initialize(__int64 a1, __int64 a2,
     (*(void (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25);
     std___1___shared_weak_count___release_weak(v25);
   }
-  v26 = GameHr_ad5000(*(_QWORD**)(a1 + 1200), (__int64)"shader_pass", 0xBu,
-                           1);
+  v26 = GameHr_ad5000(*(_QWORD**)(a1 + 1200), (__int64)"shader_pass", 0xBu, 1);
   return GameHr_ad5280(v26);
 }
 

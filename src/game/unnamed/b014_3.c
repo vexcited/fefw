@@ -776,7 +776,7 @@ __int64 GameHr_1020f60(__int64 a1)
   *(_QWORD*)(v2 + 16) = GameData_20023f0;
   game_facility_195a410(v2);
   return ProcInst_657850(v2 + 16, &GameData_2233798, "ProcProcurementSeq", 1,
-                            a1);
+                         a1);
 }
 
 __int64 GameHr_10289e0(__int64 a1)
@@ -838,8 +838,8 @@ __int64 GameHr_10289e0(__int64 a1)
   *(_QWORD*)(v2 + 8) = 0;
   GameRoutine_65a7c0(v2);
   *(_QWORD*)v2 = GameData_2002a88;
-  return ProcInst_657850(v2, &GameData_2234290,
-                            "ProcSimulationDungeonDispos", 1, a1);
+  return ProcInst_657850(v2, &GameData_2234290, "ProcSimulationDungeonDispos",
+                         1, a1);
 }
 
 __int64 GameHr_1033670(__int64 a1, int a2)

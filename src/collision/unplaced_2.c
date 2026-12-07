@@ -764,7 +764,7 @@ __attribute__((swiftcall)) void collision_6725f0(PSEUDO_X8 x8_,
         (_UNKNOWN*)1065353216;
     game_14a0820(v14);
     GameHr_2b0((__int64)GameData_212c848[0], (__int64)v14,
-                    (__int64)&GameData_1f50948);
+               (__int64)&GameData_1f50948);
     __cxa_guard_release_alt1((__int64)GameData_212c840);
   }
   v15 = *(_QWORD**)(*v14 + 32);
@@ -951,7 +951,7 @@ __int64 collision_672de0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
           (_UNKNOWN*)1065353216;
       game_14a0820(GameData_212c838);
       GameHr_2b0((__int64)GameData_212c848[0], (__int64)GameData_212c838,
-                      (__int64)&GameData_1f50948);
+                 (__int64)&GameData_1f50948);
       __cxa_guard_release_alt1((__int64)GameData_212c840);
       v13 = GameData_212c838;
     }

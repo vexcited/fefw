@@ -19,8 +19,7 @@ __int64 GameHr_747a00(__int64, __int64, __int64, __int64, char);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
 __int64 game_map_748f80(__int64, __int64, int, int, int, unsigned int*);
 __int64 GameRoutine_74cd60(_QWORD);
-__int64 game_map_7693e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 game_map_7693e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_769b20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_76a520(_QWORD, _QWORD);
 __int64 game_map_76ad80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -210,11 +209,10 @@ __int64 as_string_c_str_alt1(__int64) __asm__("as_string_c_str");
 __int64 game_6d3520(__int64 result, __int64, int, int, char);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 bool game_8ae640(__int64*, __int64, char);
-unsigned __int64
-GameRoutine_11e7860_alt1(unsigned __int64 result,
-                         __int64) __asm__("GameHr_11e7860");
-unsigned __int64
-GameRoutine_11e9bc0_alt1(__int64, int, __int64) __asm__("GameHr_11e9bc0");
+unsigned __int64 GameRoutine_11e7860_alt1(unsigned __int64 result,
+                                          __int64) __asm__("GameHr_11e7860");
+unsigned __int64 GameRoutine_11e9bc0_alt1(__int64, int,
+                                          __int64) __asm__("GameHr_11e9bc0");
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_682bc0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
@@ -595,7 +593,7 @@ bool UnitNatives_754280(unsigned int* a1, unsigned int* a2, __int64 a3, int a4,
             }
             if (*(unsigned __int8*)(v40 + v41 + 64) != 255 &&
                 (unsigned int)GameHr_747df0(v40, v39, v17,
-                                                 *(_BYTE*)(v40 + 5)) != 255) {
+                                            *(_BYTE*)(v40 + 5)) != 255) {
               v42 = *(_QWORD*)(*GameData_212ce88[0] + 8);
               v43 = (v17 - a7) * (v17 - a7) + (v39 - a6) * (v39 - a6) +
                     (((v17 - a5) * (v17 - a5) + (v36 + v39) * (v36 + v39))
@@ -825,7 +823,7 @@ __int64 UnitNatives_754f50(__int64 a1, __int64 a2)
   LODWORD(v34_.v34[0]) = 1048578;
   v8[1347] = v15 + 1;
   game_map_748f80(*v7, a1, *(char*)(a1 + 584), *(char*)(a1 + 585), -1,
-                     (unsigned int*)v34_.v34);
+                  (unsigned int*)v34_.v34);
   v16 = (unsigned int)*(char*)(a2 + 584);
   v17 = (unsigned int)*(char*)(a2 + 585);
   v34_.v35 = v34_.v34;
@@ -1339,8 +1337,8 @@ _QWORD* UnitNatives_117d000(int a1, unsigned int a2, unsigned int a3,
                 game_1189190(v18, HIDWORD(v38), (unsigned int)v38);
               }
               else {
-                v27 = game_map_7693e0(v24, v18, HIDWORD(v38),
-                                         (unsigned int)v38, a4, v19, v22);
+                v27 = game_map_7693e0(v24, v18, HIDWORD(v38), (unsigned int)v38,
+                                      a4, v19, v22);
                 GameHr_122f360(v18);
                 if (v27 != 0) {
                   v28 = game_script_StartWaitProc(v27);
@@ -2377,8 +2375,8 @@ _QWORD* unit_SetRageTarget(int a1, unsigned int a2, __int64 a3, char a4)
               v34 = game_script_GetCurrentProc(v24);
               v44 = *(_WORD*)(v33 + 16) & 0xFFF;
               v16 = ((__int64 (*)(__int64, __int64, int*, _QWORD,
-                                  _QWORD))game_90f160)(v34, v10, &v44,
-                                                              a2, a4 & 1);
+                                  _QWORD))game_90f160)(v34, v10, &v44, a2,
+                                                       a4 & 1);
             LABEL_9:
               v17 = v16;
               break;
@@ -2819,8 +2817,7 @@ __int64 unit_GetMoveToPos_117fa70(int a1, int a2, int a3)
     v22 = v20;
   }
   if (*(unsigned __int8*)(v19 + v22 + 64) == 255 ||
-      (unsigned int)GameHr_747df0(v19, v21, v13, *(_BYTE*)(v19 + 5)) ==
-          255) {
+      (unsigned int)GameHr_747df0(v19, v21, v13, *(_BYTE*)(v19 + 5)) == 255) {
     result = 0xFFFFFFFFLL;
   }
   else {
@@ -3004,8 +3001,7 @@ LABEL_23:
     v28 = v26;
   }
   if (*(unsigned __int8*)(v25 + v28 + 64) == 255 ||
-      (unsigned int)GameHr_747df0(v25, v27, v19, *(_BYTE*)(v25 + 5)) ==
-          255) {
+      (unsigned int)GameHr_747df0(v25, v27, v19, *(_BYTE*)(v25 + 5)) == 255) {
     result = 0xFFFFFFFFLL;
   }
   else {

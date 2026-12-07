@@ -16,9 +16,10 @@ __int64 wld_HadesMaskLoader_HadesMaskLoader(__int64 a1, __int64 a2, __int64 a3,
                                             float a9);
 _QWORD* HadesMaskLoader_c73b90(_QWORD* result);
 _DWORD* GameHr_b86ea0(_DWORD* result, _QWORD*);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __int64 GameHr_5fc1f0(__int64);
 __int64 gfxa_c6f0a0(__int64 result, char, float);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -262,18 +263,18 @@ __int64 wld_HadesMaskLoader_HadesMaskLoader_lambda0_Invoke(__int64 a1,
   }
   v6 = *(_QWORD*)(v5 + 592);
   if (v6 != 0 && GameHr_5fc1f0(v6) != 0) {
-    v7 = **(
-        _QWORD**)(GameHr_5fc1f0(*(_QWORD*)(*(_QWORD*)(v2 + 8) + 592LL)) +
-                  40);
+    v7 = **(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(*(_QWORD*)(v2 + 8) + 592LL)) +
+                      40);
     v8 = *(_DWORD*)(v7 + 144);
     v9 = *(_QWORD*)(*(_QWORD*)(v7 + 128) + 8LL);
     goto LABEL_9;
   }
 LABEL_8:
-  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v16_.v16),
-                     *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Cmn_Default_BC", 0xEu, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v16_.v16),
+      *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"Cmn_Default_BC", 0xEu, 0);
   v9 = v16_.v16;
   v8 = v16_.v17;
 LABEL_9:

@@ -3053,8 +3053,8 @@ __int64* Mind_747060(__int64 a1)
         (v9 = 0x100000000LL, (v6 = game_UnitSkillList_GetMaxValue(
                                   (_QWORD*)(v3 + 1744), &v9)) >= 1) &&
         (v7 = v6 & ~(v6 >> 31),
-         (GameHr_74b220(*(_QWORD**)GameData_212ce88[0], v3,
-                             *(char*)(v3 + 584), *(char*)(v3 + 585), v7) &
+         (GameHr_74b220(*(_QWORD**)GameData_212ce88[0], v3, *(char*)(v3 + 584),
+                        *(char*)(v3 + 585), v7) &
           1) != 0)) {
       *(_DWORD*)(a1 + 24) = *(char*)(v3 + 584);
       v8 = *(char*)(v3 + 585);

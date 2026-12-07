@@ -23,7 +23,8 @@ void game_combat_MagicInst_MagicInst_lambda0_Invoke_alt1(
     __int64 a1, long double a2,
     long double a3) __asm__("game_combat_MagicInst_MagicInst_lambda0_Invoke");
 _BYTE* game_character_1077790(_BYTE* result);
-_QWORD* game_map_MapBattleHUD_DamagePopupFactory(_QWORD* result, __int64, int, int);
+_QWORD* game_map_MapBattleHUD_DamagePopupFactory(_QWORD* result, __int64, int,
+                                                 int);
 _QWORD* Signal_d30dc0(__int64, __int64, __int64, int);
 __attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8, __int64 result);
 __attribute__((swiftcall)) void game_character_10b49e0(PSEUDO_X8,
@@ -633,8 +634,8 @@ LABEL_24:
   (void)*(volatile __int64*)(*(_QWORD*)(a1 + 176) + 8);
   v42 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 184) + 72LL) + 96LL);
   if (v42 != 0 &&
-      ((v43 = GameHr_d2b5f0(*(_QWORD*)(v42 + 32) + 72LL)) &
-       0x100000000LL) != 0 &&
+      ((v43 = GameHr_d2b5f0(*(_QWORD*)(v42 + 32) + 72LL)) & 0x100000000LL) !=
+          0 &&
       (v44 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v42 + 24) + 72LL) +
                         104LL * (int)v43 + 16)) != 0 &&
       (v45 = *(__int64**)(v44 + 80), v46 = *(__int64**)(v44 + 88),
@@ -1266,8 +1267,8 @@ LABEL_102:
           v195 = *(_QWORD*)(a1 + 936);
           v244_.v245 = v193;
           if ((unsigned __int64)v194 >= v195) {
-            v196 =
-                kaneko_disposable_10aa900((char**)(a1 + 920), (__int64*)&v244_.v244),
+            v196 = kaneko_disposable_10aa900((char**)(a1 + 920),
+                                             (__int64*)&v244_.v244),
             v190 = COERCE_AS(__typeof__(v190),
                              PSEUDO_REGISTER(__n128, "v0", "=w"));
             v197 = LANES128(v244_.v244).n128_u64[1];
@@ -2912,8 +2913,8 @@ LABEL_35:
     v18 = GameData_212d570[0];
     if ((v13 & 0xC00) != 0) {
       if (*GameData_212d570[0] != 0) {
-        game_map_MapBattleHUD_DamagePopupFactory(*(_QWORD**)GameData_212d570[0], (__int64)v21, 0,
-                            v13 & 0xC00);
+        game_map_MapBattleHUD_DamagePopupFactory(*(_QWORD**)GameData_212d570[0],
+                                                 (__int64)v21, 0, v13 & 0xC00);
       }
       v17 = v13 & 0xFFFFF3FF;
     }
@@ -3025,7 +3026,8 @@ __n128 MagicInst_10a4fe0(__int64 a1, int a2)
   if (GameData_21ec7b0 == 0 || (v21 = *(_QWORD*)(GameData_21ec7b0 + 8)) == 0 ||
       (*(_BYTE*)(v21 + 113) & 0x40) == 0) {
     if (GameData_21ed098 != 0) {
-      game_map_MapBattleHUD_DamagePopupFactory((_QWORD*)GameData_21ed098, (__int64)&v23, v13, 0),
+      game_map_MapBattleHUD_DamagePopupFactory((_QWORD*)GameData_21ed098,
+                                               (__int64)&v23, v13, 0),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(__n128, "v0", "=w"));
       v20 = GameData_21ec7b0;

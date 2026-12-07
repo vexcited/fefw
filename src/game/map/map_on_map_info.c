@@ -169,7 +169,9 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt2(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*, __int128*, float32x4_t*);
+float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*,
+                                                          __int128*,
+                                                          float32x4_t*);
 bool Situation_7652c0();
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -2427,7 +2429,8 @@ LABEL_72:
         v102[2] = v95;
         v102[3] = v96;
         {
-          float32x4_t r_ = llvm_libcxx_21_libcxx_include___vector_a6c440(&v101, (__int128*)v103, v102);
+          float32x4_t r_ = llvm_libcxx_21_libcxx_include___vector_a6c440(
+              &v101, (__int128*)v103, v102);
 
           LANES64(v97).n64_u64[0] = LANES64_OF(r_).n64_u64[0];
           v98 = vgetq_lane_f32(r_, 2);
@@ -3373,16 +3376,15 @@ __int64 game_map_MapOnMapInfo_Info_SetBattleFactor_lambda1_Invoke_1602730(
             v8 = *(unsigned __int16*)(result + 16);
             result = Manager_136ac50(ui_Manager_instance_ + 1264, 7, v7);
             if (result != 0) {
-              return (__int64)GameHr_15fba20((_QWORD*)(v5 + 16), v8,
-                                                  result);
+              return (__int64)GameHr_15fba20((_QWORD*)(v5 + 16), v8, result);
             }
           }
         }
         else if (*(_BYTE*)(result + 104) == 0 && *(_BYTE*)(result + 250) == 0) {
           v8 = *(unsigned __int16*)(result + 16);
-          result = GameHr_1842ce0(
-              (*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                          8LL * (*a2 & 0xFFF))));
+          result =
+              GameHr_1842ce0((*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                                         8LL * (*a2 & 0xFFF))));
           if (result != 0) {
             return (__int64)GameHr_15fba20((_QWORD*)(v5 + 16), v8, result);
           }
@@ -3476,16 +3478,15 @@ __int64 game_map_MapOnMapInfo_Info_SetBattleFactor_lambda2_Invoke_1602b10(
             v8 = *(unsigned __int16*)(result + 16);
             result = Manager_136ac50(ui_Manager_instance_ + 1264, 7, v7);
             if (result != 0) {
-              return (__int64)GameHr_15fba20((_QWORD*)(v5 + 16), v8,
-                                                  result);
+              return (__int64)GameHr_15fba20((_QWORD*)(v5 + 16), v8, result);
             }
           }
         }
         else if (*(_BYTE*)(result + 104) == 0 && *(_BYTE*)(result + 250) == 0) {
           v8 = *(unsigned __int16*)(result + 16);
-          result = GameHr_1842ce0(
-              (*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                          8LL * (*a2 & 0xFFF))));
+          result =
+              GameHr_1842ce0((*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                                         8LL * (*a2 & 0xFFF))));
           if (result != 0) {
             return (__int64)GameHr_15fba20((_QWORD*)(v5 + 16), v8, result);
           }

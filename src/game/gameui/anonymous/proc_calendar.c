@@ -167,10 +167,8 @@ __int64 GameCalendar_12da840_alt1(__int64*) __asm__("GameCalendar_12da840");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_ffd760(int, __int64, __int64, char);
-__int64
-GameRoutine_12da100_alt1(unsigned __int8*) __asm__("GameHr_12da100");
-__int64
-GameRoutine_12da200_alt1(unsigned __int8*) __asm__("GameHr_12da200");
+__int64 GameRoutine_12da100_alt1(unsigned __int8*) __asm__("GameHr_12da100");
+__int64 GameRoutine_12da200_alt1(unsigned __int8*) __asm__("GameHr_12da200");
 __int64 GameRoutine_12dd380_alt1(__int64, int, int, int,
                                  char) __asm__("GameHr_12dd380");
 __int64 GameRoutine_12dd4e0_alt1(__int64, int, int,
@@ -229,8 +227,7 @@ float LayoutAccessor_15638b0_alt1(__int64*, const char*,
                                   char) __asm__("LayoutAccessor_15638b0");
 void GameRoutine_1567760_alt2(const char*, unsigned int,
                               char) __asm__("ui_1567760");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 void GameRoutine_1595d90_alt1(__int64*, int, char,

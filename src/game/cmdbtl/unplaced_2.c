@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64* game_Tutorial_CreateBind(__int64, __int64*);
@@ -1375,11 +1375,11 @@ __attribute__((swiftcall)) void game_cmdbtl_f901d0(PSEUDO_X8 x8_, float a2,
   if (!(*(float*)&GameData_2228060 <= 0x0.0p+0f)) {
     v3 = a1;
     v6 = game_templates_a5e890(a2 * *(float*)&GameData_2228060,
-                            a3 + 0x1.0000000000000p+5f);
+                               a3 + 0x1.0000000000000p+5f);
     v7 = game_templates_a5e890(a2 * *(float*)&GameData_2228060,
-                            a3 + 0x1.0000000000000p+6f);
+                               a3 + 0x1.0000000000000p+6f);
     v8 = game_templates_a5e890(a2 * *(float*)&GameData_2228060,
-                            a3 + 0x1.0000000000000p+7f);
+                               a3 + 0x1.0000000000000p+7f);
     *(float*)&v9 = (float)(*(float*)&GameData_2228050 +
                            (float)(*((float*)&GameData_2228060 + 1) * v6)) *
                    0x1.99999a0000000p-4f;

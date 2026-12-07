@@ -754,7 +754,7 @@ __int64 Material_588cc0(__int64 a1, __int64 a2, _BYTE* a3)
           (*(_DWORD*)(a1 + 16) >> 6) & 8) +
          20 * ((*(_DWORD*)(a1 + 16) >> 2) & 3u);
     v8 = GameHr_577d50((unsigned __int8*)(*(_QWORD*)(a1 + 24) + v7),
-                            (unsigned __int8*)(*(_QWORD*)(a1 + 24) + v7 + v6));
+                       (unsigned __int8*)(*(_QWORD*)(a1 + 24) + v7 + v6));
     v14 = 328704;
     v15 = 328704;
     if (v8 == 10) {
@@ -763,7 +763,7 @@ __int64 Material_588cc0(__int64 a1, __int64 a2, _BYTE* a3)
   LABEL_9:
     GameHr_5782b0(v8, &v15, &v14);
     return GameHr_5779f0(a2, a3, (unsigned __int8*)&v15,
-                              (unsigned __int8*)&v14);
+                         (unsigned __int8*)&v14);
   }
   v8 = GameData_21a3838;
   v14 = 328704;
@@ -785,8 +785,7 @@ LABEL_5:
   }
   v15 = v11;
   v14 = *v10;
-  return GameHr_5779f0(a2, a3, (unsigned __int8*)&v15,
-                            (unsigned __int8*)&v14);
+  return GameHr_5779f0(a2, a3, (unsigned __int8*)&v15, (unsigned __int8*)&v14);
 }
 
 void Material_Unknown4(__int64 a1, __int64 a2, unsigned __int8 a3, int a4,

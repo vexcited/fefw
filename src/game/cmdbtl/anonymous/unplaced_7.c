@@ -15,16 +15,14 @@ extern __int64 GameData_22197e0;
 __int64 GameRoutine_e6c570();
 __int64 game_cmdbtl_anonymous_e68144()
 {
-  return GameHr_2b0((__int64)GameHr_e5fde0,
-                         (__int64)&GameData_2216780,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_e5fde0, (__int64)&GameData_2216780,
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 game_cmdbtl_anonymous_e6d954()
 {
-  return GameHr_2b0((__int64)GameRoutine_e6c570,
-                         (__int64)&GameData_22197e0,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameRoutine_e6c570, (__int64)&GameData_22197e0,
+                    (__int64)&GameData_1f50948);
 }
 
 __int64 game_cmdbtl_anonymous_ebf720(__int64 result)

@@ -8,7 +8,8 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212c730;
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* RelianceUnitSelectMenu_184f060(__int64 a1, unsigned int a2);
-__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 GameHr_149e3e0(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_15997d0(_QWORD, __int64, char);
 __int64 GameRoutine_906440(_QWORD, _QWORD);

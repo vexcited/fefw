@@ -542,8 +542,8 @@ __int64 ChoiceMenu_Unknown2_16e83f0(__int64 result)
 __int64 ChoiceMenu_Unknown57(__int64 a1, __int64* a2)
 {
   game_menu_BasicMenu_Unknown57(a1, a2);
-  return ui_1565800(
-      0, 0, 0, 2 * (unsigned int)*(unsigned __int8*)(a1 + 1056), 0);
+  return ui_1565800(0, 0, 0, 2 * (unsigned int)*(unsigned __int8*)(a1 + 1056),
+                    0);
 }
 
 #pragma GCC visibility pop

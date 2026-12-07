@@ -395,7 +395,7 @@ LABEL_25:
                 v131_.v131 = *(__int64**)(v35 + 392);
                 v131_.v132 = (__int64*)v35;
                 v37 = *(_DWORD*)GameHr_932360((unsigned __int8*)v29,
-                                                   (__int64*)&v131_.v131),
+                                              (__int64*)&v131_.v131),
                 v119 =
                     COERCE_AS(__typeof__(v119),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -406,7 +406,7 @@ LABEL_25:
                   v131_.v131 = *(__int64**)(v35 + 392);
                   v131_.v132 = (__int64*)v35;
                   v37 = *GameHr_932460((unsigned __int8*)v29,
-                                            (__int64*)&v131_.v131),
+                                       (__int64*)&v131_.v131),
                   v119 = COERCE_AS(
                       __typeof__(v119),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

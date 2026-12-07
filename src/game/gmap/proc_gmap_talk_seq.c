@@ -62,9 +62,8 @@ game_gmap_ProcGmapTalkSeq_SetCursorAtOpenSpot_closure_Invoke(__int64 a1,
 __int64 GameHr_ae3f80(__int64, int);
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -218,7 +217,7 @@ __int64 ProcGmapTalkSeq_14d11b0(__int64 a1)
 
   v2 = GameData_212d718;
   result = Camera_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
-                               *(_QWORD*)(*GameData_212d708 + 16) + 80LL, 0);
+                          *(_QWORD*)(*GameData_212d708 + 16) + 80LL, 0);
   if (*(float*)(*(_QWORD*)(*v2 + 16) + 796LL) ==
       *(float*)(*(_QWORD*)(*v2 + 16) + 792LL)) {
     v4 = *(unsigned __int8**)(a1 + 16);

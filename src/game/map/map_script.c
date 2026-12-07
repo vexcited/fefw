@@ -10,7 +10,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_220b694;
 __int64 MapScript_c8ccf0(__int64 a1);
 __int64 MapScript_c8cdc0_alt1(__int64 a1) __asm__("MapScript_c8cdc0");
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __attribute__((swiftcall)) void MapScript_Unknown4_c8ce40(PSEUDO_X8 x8_);
 __attribute__((swiftcall)) void MapScript_Unknown2(PSEUDO_X8 x8_);
@@ -82,9 +84,11 @@ __attribute__((swiftcall)) void MapScript_Unknown5(PSEUDO_X8 x8_, __int64 a1,
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)a1 + 32LL))((void*)(a3), (__int64)a1);
   v5 = strlen(a2);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, a2, v5);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a3, a2, v5);
   {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, ".bin", 4);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a3, ".bin", 4);
     return;
   }
 }
@@ -98,9 +102,11 @@ __attribute__((swiftcall)) void MapScript_Unknown3(PSEUDO_X8 x8_, __int64 a1,
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)(a1 - 8) + 32LL))((void*)(a3), a1 - 8);
   v5 = strlen(a2);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, a2, v5);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      a3, a2, v5);
   {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, ".bin", 4);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a3, ".bin", 4);
     return;
   }
 }
@@ -111,7 +117,8 @@ __attribute__((swiftcall)) void MapScript_Unknown6(PSEUDO_X8 x8_, __int64 a1)
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)a1 + 32LL))((void*)(a2), (__int64)a1);
   {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, "BmapEventTemplate.bin", 21);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a2, "BmapEventTemplate.bin", 21);
     return;
   }
 }
@@ -123,7 +130,8 @@ __attribute__((swiftcall)) void MapScript_Unknown4_c8cfb0(PSEUDO_X8 x8_,
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)(a1 - 8) + 32LL))((void*)(a2), a1 - 8);
   {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, "BmapEventTemplate.bin", 21);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        a2, "BmapEventTemplate.bin", 21);
     return;
   }
 }

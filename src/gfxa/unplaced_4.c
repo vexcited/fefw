@@ -5,7 +5,9 @@
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __int64* GameHr_b3f6c0(_QWORD*, const char*);
 __int64* GameHr_b3f800(_QWORD*, const char*);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 ResourceBuilder_b528e0(__int64*, unsigned __int8*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -1897,8 +1899,8 @@ __int64 gfxa_a9d8c0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     v204 = v202 + 6;
   }
   if (*((float*)v204 + 1) > 0x0.0p+0f) {
-    v203 = (float32x4_t*)(GameHr_b3f800(
-                              (_QWORD*)(*(_QWORD*)(a2 + 288) + 592LL), "Moon") +
+    v203 = (float32x4_t*)(GameHr_b3f800((_QWORD*)(*(_QWORD*)(a2 + 288) + 592LL),
+                                        "Moon") +
                           6),
     v119 = COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(double, "d0", "=w")),
     v121 = COERCE_AS(__typeof__(v121), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -1947,8 +1949,7 @@ __int64 gfxa_a9d8c0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
       if (*(_BYTE*)(v212 + 640) != 0) {
         v213 = 636;
       }
-      v210 =
-          exp2f_plt(*(float*)(v212 + v213) - *(float*)(v200 + 184)),
+      v210 = exp2f_plt(*(float*)(v212 + v213) - *(float*)(v200 + 184)),
       v119 = COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(double, "d0", "=w")),
       v121 = COERCE_AS(__typeof__(v121), PSEUDO_REGISTER(float, "s0", "=w")),
       v122 = COERCE_AS(__typeof__(v122), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -2195,8 +2196,7 @@ __int64 gfxa_a9d8c0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     v242 = 836;
   }
   *(float*)(v201 +
-            88) =
-      (float)(v238 * v239) * exp2f_plt(*(float*)&v207[v242]),
+            88) = (float)(v238 * v239) * exp2f_plt(*(float*)&v207[v242]),
             v119 = COERCE_AS(__typeof__(v119),
                              PSEUDO_REGISTER(double, "d0", "=w")),
             v121 =
@@ -2808,8 +2808,7 @@ __int64 gfxa_a9d8c0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
       v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(__n128, "v3", "=w"));
     }
     else {
-      v329 = exp2f_plt(v493 + -0x1.8000000000000p+1f) /
-             0x1.9000000000000p+6f,
+      v329 = exp2f_plt(v493 + -0x1.8000000000000p+1f) / 0x1.9000000000000p+6f,
       v119 = COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(double, "d0", "=w")),
       v121 = COERCE_AS(__typeof__(v121), PSEUDO_REGISTER(float, "s0", "=w")),
       v122 = COERCE_AS(__typeof__(v122), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -4373,9 +4372,9 @@ LABEL_260:
   *(float*)(v201 +
             92) =
       exp2f_plt((float)((float)(0x1.0000000000000p+0f -
-                                          LANES128(v509_.v509).n128_f32[v453]) *
-                                  0x1.0000000000000p+2f) +
-                          0x1.0000000000000p+0f),
+                                LANES128(v509_.v509).n128_f32[v453]) *
+                        0x1.0000000000000p+2f) +
+                0x1.0000000000000p+0f),
             v119 = COERCE_AS(__typeof__(v119),
                              PSEUDO_REGISTER(double, "d0", "=w")),
             v121 =
@@ -5489,7 +5488,9 @@ void gfxa_b52720(__int64 a1, __int64* a2, __int64 a3)
     else {
       v8 = (unsigned __int64)LOBYTE(v17_.v17[0]) >> 1;
     }
-    v9 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v19, v7, v8);
+    v9 = (_QWORD*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            (__int64)v19, v7, v8);
     v11 = v9[1];
     v10 = v9[2];
     v20_.v20[0] = *v9;

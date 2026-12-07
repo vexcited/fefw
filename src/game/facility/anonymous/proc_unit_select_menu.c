@@ -121,8 +121,7 @@ extern __int64 GameData_212db20;
 extern char* GameData_20b1da0[3];
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 LayoutAccessor_1562b50(__int64*, const char*);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -1138,7 +1137,8 @@ __int64 ProcUnitSelectMenu_Unknown102(__int64 a1)
       }
       if (*(_DWORD*)(result + 32) != 0) {
         GameData_2262bfc = *(_BYTE*)(v3 + 83);
-        anonymous_ProcObeliskClearStatusMenu_CreateBindClear(a1, GameData_2262bfc);
+        anonymous_ProcObeliskClearStatusMenu_CreateBindClear(a1,
+                                                             GameData_2262bfc);
         return 9;
       }
       else {

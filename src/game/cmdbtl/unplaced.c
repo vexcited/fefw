@@ -417,8 +417,7 @@ char* game_cmdbtl_e743f0(__int64 a1)
     if (v19 != 0 && (v21 = Unit_6c8300(*(_QWORD**)(v19 + 16), 0)) != 0) {
       v22 = *(unsigned __int8**)(v21 + 32);
       if (v22 != nullptr) {
-        v1 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], v22, 0,
-                                &tag_);
+        v1 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], v22, 0, &tag_);
         v23 = 0;
         if (v20 == 0) {
           goto LABEL_39;

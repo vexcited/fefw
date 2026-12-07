@@ -1770,7 +1770,7 @@ __int64 TargetEnumerator_77e300(__int64 a1, _DWORD* a2, __int64* a3)
       v48 = nullptr;
     }
     return GameHr_757ed0((__int64)v48, a2, *(_DWORD*)(a1 + 12),
-                              *(_DWORD*)(a1 + 16));
+                         *(_DWORD*)(a1 + 16));
   case 0x1E:
     if (*v7 != 0) {
       v44 = game_UnitPool_Get_alt1(v7);

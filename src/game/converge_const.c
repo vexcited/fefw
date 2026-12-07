@@ -14,8 +14,8 @@ extern __int64 game_TransporterConst_List_instance_;
 extern __int64* GameData_212c878[6];
 __attribute__((swiftcall)) void GameRoutine_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
+                                            _QWORD);
 struct PseudoSret GameRoutine_93e420(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 __int64 ConvergeConst_8e68e0_alt3(__int64 a1, __int64 a2,
@@ -101,8 +101,7 @@ RidePool_93c6a0(PSEUDO_X8, __int64, unsigned __int8*, __int64, char);
 __attribute__((swiftcall)) void RidePool_93e420(PSEUDO_X8, __int64 result,
                                                 unsigned int, __int64);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
-__int64 GameRoutine_8e7080_alt1(__int64,
-                                unsigned int) __asm__("GameHr_8e7080");
+__int64 GameRoutine_8e7080_alt1(__int64, unsigned int) __asm__("GameHr_8e7080");
 __int64 RidePool_93cd60_alt1(_QWORD*, __int64) __asm__("RidePool_93cd60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -124,7 +123,8 @@ __attribute__((swiftcall)) void game_UnitUtil_UniqueMap_Commit_89abc0_alt1(
     PSEUDO_X8, __int64, unsigned __int16*,
     int) __asm__("game_UnitUtil_UniqueMap_Commit_89abc0");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void GameRoutine_89d1e0_alt1(__int64) __asm__("game_TransporterConst_List_Impl_UpdateMerge");
+void GameRoutine_89d1e0_alt1(__int64) __asm__(
+    "game_TransporterConst_List_Impl_UpdateMerge");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 ConvergeConst_8e68e0(unsigned __int8 a1, __int64 a2, __int64 a3);
@@ -1066,10 +1066,9 @@ _QWORD* game_ConvergeConst_Depository_Clone_lambda2_Invoke(__int64 a1,
 {
   __int64 v3;
 
-  return X8CALL_X0(_QWORD*,
-                   game_93c6a0((void*)(&v3),
-                                      *(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL), a2,
-                                      0, 1));
+  return X8CALL_X0(_QWORD*, game_93c6a0((void*)(&v3),
+                                        *(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL),
+                                        a2, 0, 1));
 }
 
 void game_ConvergeConst_Depository_Merge_lambda0_Invoke(__int64 a1, __int64 a2)

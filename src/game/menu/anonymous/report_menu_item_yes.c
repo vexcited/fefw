@@ -42,8 +42,7 @@ __int64 ui_LayoutAccessor_FindAlignment_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* HelpQuestInfo_12568a0_alt1(__int64*) __asm__("HelpQuestInfo_12568a0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 _QWORD* ScoutBaseProc_f6c060(__int64, _BYTE**, const char*, __int64, __int64,
                              __int64);
 __attribute__((swiftcall)) void GameSubquestData_1256d00(PSEUDO_X8, __int64);

@@ -33,8 +33,7 @@ __int64 ResFile_Destructor(__int64 a1);
 __int64 ResFile_Unknown2_alt1(__int64 result) __asm__("ResFile_Unknown2");
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
-__int64 GameRoutine_630ca0_alt1(__int64 result,
-                                __int64) __asm__("game_630ca0");
+__int64 GameRoutine_630ca0_alt1(__int64 result, __int64) __asm__("game_630ca0");
 __int64 ResFile_5e5f00(__int64);
 __int64 ResFile_5e5fe0(__int64, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate_alt1(

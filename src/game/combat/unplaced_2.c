@@ -8,8 +8,8 @@ __attribute__((swiftcall)) void CharacterSound_1095750(PSEUDO_X8, __int64,
                                                        __int64, __int64, float);
 __attribute__((swiftcall)) void CombatCharacterSound_1091a50(PSEUDO_X8, _QWORD,
                                                              _QWORD, float);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_character_1085300(PSEUDO_X8, _QWORD,
                                                        _QWORD, long double);
 __int64* GameHr_108fa60(__int64);

@@ -76,11 +76,9 @@ __int64 gfxa_TaskCharaMask_Impl_Impl(__int64** a1, __int64* a2)
     ((void (*)(__int64 (***)(void), _QWORD*))(*v11_.v13)[6])(v11_.v13, v14);
   }
   v4 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 3),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v14);
-  a1[18] =
-      (__int64*)game_615760(*(_QWORD*)(*v4 + 552), (__int64)(a1 + 3));
+  game_604060((__int64)(a1 + 3), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v14);
+  a1[18] = (__int64*)game_615760(*(_QWORD*)(*v4 + 552), (__int64)(a1 + 3));
   if (v11_.v13 == &v11_.v11) {
     v5 = 4;
     goto LABEL_7;

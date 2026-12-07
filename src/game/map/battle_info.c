@@ -19,8 +19,7 @@ __int64 GameRoutine_8b9d00(_QWORD);
 __int64 GameHr_8e3d20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_97e390(_QWORD, _QWORD);
 __int64 snd_a28e10(_QWORD, _QWORD);
-__int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_eacc20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_ec0f80(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -2455,7 +2454,7 @@ __int64 game_map_BattleInfo_TryRelianceBind(__int64 a1, __int64 a2, __int64 a3)
   v52[3] = (__int64 (**)(void))&v62;
   if (v51 != 0) {
     GameHr_7570a0(v51, *(char*)(v51 + 584), *(char*)(v51 + 585),
-                       *(_DWORD*)(v51 + 592), (__int64)v58_.v58);
+                  *(_DWORD*)(v51 + 592), (__int64)v58_.v58);
     v53 = *v54;
   }
   ((void (*)(__int64 (***)(void)))v53[5])(v54);

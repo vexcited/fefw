@@ -119,7 +119,7 @@ __int64 nn_atk_detail_293bd0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
         v12 = v21_.v22;
       }
       result = GameHr_2a6b30(v12, *(_DWORD*)(a4 + 20), *(_QWORD*)(a4 + 24),
-                                  *(_QWORD*)(a4 + 32));
+                             *(_QWORD*)(a4 + 32));
       if (result != 0) {
         v14 = BYTE1(v41_.v43);
         v15 = BYTE4(v41_.v42);
@@ -152,8 +152,7 @@ __int64 nn_atk_detail_293bd0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
         *(float*)(v16 + 328) = v19;
         GameHr_2a6920(v16, *(_DWORD*)(a4 + 56));
         GameHr_2a6930(v16, *(_QWORD*)(a4 + 40), *(_QWORD*)(a4 + 48));
-        GameHr_2a6520(v16, (unsigned int*)&v21_.v21, *(_DWORD*)(a4 + 12),
-                           0, 0);
+        GameHr_2a6520(v16, (unsigned int*)&v21_.v21, *(_DWORD*)(a4 + 12), 0, 0);
         return v16;
       }
     }

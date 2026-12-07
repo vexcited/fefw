@@ -73,15 +73,14 @@ __int64 GameRoutine_716d80(_QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);
 __int64 MapInfo_825040(_QWORD, _QWORD);
 __int64 GameHr_834ea0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_8350c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
+__int64 GameHr_8350c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                      _QWORD);
 __int64 GameRoutine_84ebe0(_QWORD, _QWORD);
 __int64 game_anonymous_RuntimeTalk_GetCondition(_QWORD);
 __int64 GameRoutine_9a28e0(_QWORD);
 __int64 GameHr_a2d080(_QWORD);
 __int64 GameHr_a2f660(_QWORD);
-__int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
+__int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Zoom_d2f6f0(_QWORD);
 _QWORD* AssetTableFile_7e73c0(__int64);
 _QWORD* ConditionMap_7f2ec0(__int64*, __int64);

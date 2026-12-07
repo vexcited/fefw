@@ -35,7 +35,7 @@ __int64 ProcDivinePerformance_DeletingDestructor_alt1(__int64* a1) __asm__(
     "ProcDivinePerformance_DeletingDestructor");
 __attribute__((swiftcall)) void
 game_facility_1950740(__attribute__((swift_indirect_result)) void*, _QWORD*,
-                    __int64, unsigned int);
+                      __int64, unsigned int);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __n128

@@ -7,8 +7,8 @@ __int64 GameRoutine_5df110(_QWORD, long double, long double);
 void StripeSystem_5caa80(float, float, __int64, __int64, __int64, __int64);
 extern __int128 GameData_1a83610;
 float32x4_t game_5c05c0(float32x4_t*, float32x2_t*, float32x4_t*, float);
-void game_5c2180(float, float, __int64, float32x4_t*, __int64,
-                        float32x4_t*, float*);
+void game_5c2180(float, float, __int64, float32x4_t*, __int64, float32x4_t*,
+                 float*);
 void game_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
                  float*);
 void game_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
@@ -207,8 +207,7 @@ __int64 nn_vfx_detail_5caf20(__int64 a1, __int64 a2, int8x16_t* a3)
     v33 = *(float32x4_t**)(v19 + 48);
     v131 = *(long double*)(v28[62] + v29);
     v130 = *(float32x4_t*)(v30 + v29);
-    game_5c2180(*(float*)(a2 + 28), v27, v31, &v129, v32, &v130,
-                       (float*)&v131),
+    game_5c2180(*(float*)(a2 + 28), v27, v31, &v129, v32, &v130, (float*)&v131),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v35 = *(float32x4_t**)(a2 + 16);
@@ -279,8 +278,8 @@ __int64 nn_vfx_detail_5caf20(__int64 a1, __int64 a2, int8x16_t* a3)
     v52 = v48[71];
     v131 = *(long double*)(v48[62] + v50);
     v130 = *(float32x4_t*)(v49 + v50);
-    game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v51, &v129, v52,
-                       &v130, (float*)&v131),
+    game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v51, &v129, v52, &v130,
+                (float*)&v131),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v53 = *(_QWORD**)(a2 + 16);
@@ -302,8 +301,8 @@ __int64 nn_vfx_detail_5caf20(__int64 a1, __int64 a2, int8x16_t* a3)
   v64 = v60[71];
   v131 = *(long double*)(v60[62] + v62);
   v130 = *(float32x4_t*)(v61 + v62);
-  game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v63, &v129, v64,
-                     &v130, (float*)&v131),
+  game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v63, &v129, v64, &v130,
+              (float*)&v131),
       v34 = COERCE_AS(__typeof__(v34),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v65 = *(float32x4_t**)(a2 + 16);

@@ -116,8 +116,7 @@ __int64 game_anonymous_ConvergeImpl_TryRunConverge_closure4_Invoke(__int64 a1,
                                                                    __int64* a2);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* GameConverge_8f2280(__int64*, __int64*);
-__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*,
-                            unsigned __int64);
+__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameConst_7f97f0(__int64);
 __int64 ProcList_9bd480(__int64);
@@ -196,8 +195,7 @@ extern __int64 GameData_212cf80[5];
 extern __int64 GameData_212cf88[4];
 extern __int64 GameData_21ca060;
 unsigned __int64 strlen(const char*);
-void GameRoutine_1050140_alt1(__int64*,
-                              __int64*) __asm__("GameHr_1050140");
+void GameRoutine_1050140_alt1(__int64*, __int64*) __asm__("GameHr_1050140");
 void GameRoutine_6e3b50(__int64, _QWORD*);
 void GameHr_7a8220(__int64*, _QWORD*);
 void __attribute__((noreturn)) String_60a1d0();
@@ -1220,10 +1218,9 @@ void game_anonymous_ConvergeImpl_SetupConvergeResult_closure_Invoke(
   if ((v65[0] & 1) == 0) {
     game_ConvergeConst_Part3ItemAdjuster_CheckAndAdjustAfterCommit(&v66_.v66,
                                                                    v2);
-    v8 = GameHr_8f31e0(
-        (_QWORD*)(*(_QWORD*)(game_GameModeData_instance_ + 176) + 216LL * v2 +
-                  256),
-        v6);
+    v8 = GameHr_8f31e0((_QWORD*)(*(_QWORD*)(game_GameModeData_instance_ + 176) +
+                                 216LL * v2 + 256),
+                       v6);
     if (v8 != 0) {
       v9 = v8;
       v73_.v73 = v6;
@@ -2656,7 +2653,7 @@ game_anonymous_ConvergeImpl_RunAutoGrowthDialog_closure_Invoke(__int64 a1,
   }
   game_telop_177d0e0(*(_QWORD*)(v4 + 32), *(_QWORD*)(a1 + 16), v6[498]);
   game_8ea690(*(_QWORD*)(game_GameModeData_instance_ + 176),
-                     *(unsigned __int8*)(a1 + 8), *(_QWORD*)(a1 + 16), 4, 1);
+              *(unsigned __int8*)(a1 + 8), *(_QWORD*)(a1 + 16), 4, 1);
   if (GameData_225d6f8 != 0) {
     BasicInfo_15e5fa0(GameData_225d6f8);
   }
@@ -2832,7 +2829,7 @@ __int64
 game_anonymous_ConvergeImpl_RunAutoGrowthDialog_closure0_Invoke(__int64 a1)
 {
   game_8ea690(*(_QWORD*)(game_GameModeData_instance_ + 176),
-                     *(unsigned __int8*)(a1 + 8), *(_QWORD*)(a1 + 16), 4, 0);
+              *(unsigned __int8*)(a1 + 8), *(_QWORD*)(a1 + 16), 4, 0);
   if (GameData_225d6f8 != 0) {
     BasicInfo_15e5fa0(GameData_225d6f8);
   }

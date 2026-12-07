@@ -150,8 +150,7 @@ LABEL_21:
         *(_BYTE*)(GameData_21f3d10 + 11) = 1;
         v20_.v20 = nullptr;
         v20_.v21 = nullptr;
-        GameHr_efbb60(*(_QWORD*)GameData_212dbf0[0], (__int64*)&v20_.v20,
-                           0);
+        GameHr_efbb60(*(_QWORD*)GameData_212dbf0[0], (__int64*)&v20_.v20, 0);
         if (game_script_hub_talk_g_select_menu != 0) {
           *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 12;
         }

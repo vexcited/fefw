@@ -66,7 +66,7 @@ __int64 CharacterSelfShadow_Destructor(__int64 result)
     } while (v7 != v4);
     v8 = result;
     GameHr_bf8420(*(_QWORD*)(result + 40), *(_QWORD*)(result + 24),
-                       *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL));
+                  *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL));
     return GameHr_bf8240(*(_QWORD*)(v8 + 40), *(_QWORD*)(v8 + 24));
   }
   return result;

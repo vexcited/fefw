@@ -2221,7 +2221,7 @@ __int64 gfxa_MainPassEffect_SetupDecalPass_lambda1_Invoke(__int64 a1,
              v36 = COERCE_AS(__typeof__(v36),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   TaskEffectDecal_b61ab0((_DWORD*)v34, (__int64)v33, (__int64)v32,
-                     (__int64)v38_.v38),
+                         (__int64)v38_.v38),
       v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(__n128, "v3", "=w")),
       v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(__n128, "v1", "=w")),

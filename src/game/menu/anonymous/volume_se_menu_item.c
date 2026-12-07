@@ -149,8 +149,7 @@ __int64 VolumeSeMenuItem_PlayPageSe(__int64 a1)
   snd_stop_ffbe0("SE_SYS_VolCheck_SE", v5);
   snd_Fade_Destroy_Fade(v5);
   result = *(unsigned int*)(a1 + 140);
-  if ((_DWORD)result != 0 &&
-      (int)(result = GameHr_181b920(result, 0)) >= 10) {
+  if ((_DWORD)result != 0 && (int)(result = GameHr_181b920(result, 0)) >= 10) {
     snd_Fade_Fade_10c830(v5, 0.0f);
     snd_play_ff2d0((void*)(&v4_.v4), "SE_SYS_VolCheck_SE", "SE_SYS_VolCheck_SE",
                    v5, 0, 65537, 0, 0.0f, 1.0f);

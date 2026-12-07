@@ -18,8 +18,7 @@ __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 SpineCaptureProcessor_1921e00_alt1(__int64 result) __asm__(
     "SpineCaptureProcessor_1921e00");
 bool SpineCaptureProcessor_1922700(unsigned __int8* a1, unsigned __int8* a2);
-__attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, __int64*,
-                                                    __int64);
+__attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, __int64*, __int64);
 __int64 DGame_1920490_alt1(_QWORD) __asm__("DGame_1920490");
 __int64 GameHr_190bf00(_QWORD, _QWORD);
 __int64 GameHr_19170a0(_QWORD, _QWORD);
@@ -747,7 +746,7 @@ void SpineCaptureProcessor_1920da0(__int64 a1)
               }
               if (*(_BYTE*)(v25 + 195) != 0) {
                 game_191ab90(v42, (unsigned __int8*)(v25 + 16),
-                                    (_DWORD*)(v25 + 192));
+                             (_DWORD*)(v25 + 192));
               }
               goto LABEL_138;
             }
@@ -827,8 +826,8 @@ void SpineCaptureProcessor_1920da0(__int64 a1)
               std___1___shared_weak_count___release_weak_alt1(v65);
             }
             spine_190bad0((void*)(&v96_.v96),
-                                (__int64*)*game_spine_g_resource_releaser_ptr,
-                                (__int64)&v98_.v98);
+                          (__int64*)*game_spine_g_resource_releaser_ptr,
+                          (__int64)&v98_.v98);
             v71 = v96_.v96;
             v72 = v96_.v97;
             v73 = *(_QWORD*)(a1 + 176);

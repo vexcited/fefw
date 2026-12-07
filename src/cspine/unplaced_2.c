@@ -5,7 +5,9 @@
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_190e620(__int64* result, _QWORD*, __int64*, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -169,7 +171,8 @@ __int64 cspine_1911530(__int64* a1, __int64* a2, __int64 a3,
     v57_.v59 = 0;
     v57_.v57 = 0;
     if (v63_.v64 != 0) {
-      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v57_.v57, v63_.v63, v63_.v64);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v57_.v57, v63_.v63, v63_.v64);
       v23 = (unsigned __int8)v57_.v57;
       v24 = v57_.v58;
       v25 = v57_.v59;

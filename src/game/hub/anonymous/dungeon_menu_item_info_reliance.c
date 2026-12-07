@@ -25,8 +25,8 @@ __int64 DungeonMenuItem_Info_Reliance_ACall(__int64 a1)
     }
     return 1;
   }
-  if ((game_menu_anonymous_184ef30(*(_DWORD*)(game_GameModeData_instance_ + 92) & 1 ^
-                           3u) &
+  if ((game_menu_anonymous_184ef30(
+           *(_DWORD*)(game_GameModeData_instance_ + 92) & 1 ^ 3u) &
        1) == 0) {
     return 1;
   }

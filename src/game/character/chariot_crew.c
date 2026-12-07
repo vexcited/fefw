@@ -15,8 +15,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ChariotCrew_Destructor(__int64 a1);
 __int64 ChariotCrew_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ChariotCrew_DeletingDestructor");
-__attribute__((swiftcall)) void
-game_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
+__attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
+                                             float32x4_t*, int8x16_t result);
 __int64 GameRoutine_109f1e0(__int64, _BYTE*);
 __int64 game_character_1116460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -50,8 +50,8 @@ void ChariotCrew_DeletingDestructor(__int64 a1);
 long double
 game_character_ChariotCrew_ChariotCrew_closure_Invoke(__int64 a1, __int64 a2,
                                                       long double** a3);
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a837f0;
 __n128 game_character_ChariotCrew_ChariotCrew_closure0_Invoke(__int64 a1,

@@ -30,7 +30,9 @@ __int64 GameHr_a7d120(__int64 result);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameHr_c08540(__int64, __int64, __int64, unsigned int, float);
 __int64 GameHr_dbd8e0();
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 GameHr_2b0();
 __int64 GameHr_5c01e0(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
@@ -172,7 +174,7 @@ unsigned __int64 strlen(const char*);
 unsigned __int64 timeline_Value_ToInt(__int64);
 unsigned __int64 timeline_Value_ToUInt(__int64);
 unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
-                                    unsigned __int64);
+                               unsigned __int64);
 void GameHr_17ccc20(__int64, char, char);
 void GameHr_a5aca0(__int64);
 void GameHr_ad69c0(_QWORD*);
@@ -1299,8 +1301,8 @@ __int64 game_d5da40(__int64 a1, __int64 a2, __int64 a3)
     f_.v127 = f_.v143;
     f_.v128 = f_.v144;
     GameHr_d5f8e0(f_.v129, f_.v145, f_.v146,
-                       0xCCCCCCCCCCCCCCCDLL *
-                           (((char*)f_.v146 - (char*)f_.v145) >> 4));
+                  0xCCCCCCCCCCCCCCCDLL *
+                      (((char*)f_.v146 - (char*)f_.v145) >> 4));
     v23 = f_.v148;
     v22 = f_.v149;
     v24 = f_.v132;
@@ -1833,7 +1835,7 @@ LABEL_156:
   }
 LABEL_158:
   GameHr_f48ea0(a2, *(_QWORD*)(*(_QWORD*)GameData_212dbb8[0] + 216LL),
-                     0x1.0000000000000p-1f, 0x1.99999a0000000p-3f);
+                0x1.0000000000000p-1f, 0x1.99999a0000000p-3f);
   v111 = (__int64)f_.v156;
   if (f_.v156 != nullptr) {
     f_.v157 = (__int64)f_.v156;
@@ -2216,7 +2218,7 @@ LABEL_15:
   nn_mem_StandardAllocator_Free(*v10 + v30, (__int64)v21);
   v31 = GameData_212c6a0[0];
   GameHr_6b7aa0(*(_QWORD*)GameData_212c6a0[0] + 232LL, (__int64*)v25,
-                     (__int64*)(v25 + 72), 3u);
+                (__int64*)(v25 + 72), 3u);
   v32 = *(_QWORD*)(*(_QWORD*)v31 + 328LL);
   if ((v32 & 0x20) == 0) {
     *(_QWORD*)(*(_QWORD*)v31 + 328LL) = v32 | 0x20;
@@ -3903,7 +3905,8 @@ void game_1052fc0(_QWORD* a1, const char* a2, unsigned __int64 a3)
   if (v14 == 0) {
   LABEL_18:
     strcpy((char*)v51, "\"Effect/model/Btl/");
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v51, a2, a3);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        (__int64)v51, a2, a3);
     if ((v51[0] & 1) != 0) {
       v18 = (const char*)v51[2];
     }
@@ -4736,8 +4739,7 @@ __int64 game_11943c0(__int64 a1)
   if ((_DWORD)v2 != 0x2000) {
     v3 = &as_g_context_slots[2 * v2];
     if (v3[1] != 0 && *v3 == *(_QWORD*)(v1 + 16)) {
-      v5 = GameHr_62cf40(*as_g_script_manager_ptr, v1 + 16,
-                              (__int64)v9 + 1);
+      v5 = GameHr_62cf40(*as_g_script_manager_ptr, v1 + 16, (__int64)v9 + 1);
       if ((v9[0] & 1) != 0 && v9[2] != 0) {
         v6 = v5;
         v7 = 128;

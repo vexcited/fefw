@@ -8,8 +8,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_143d720(unsigned int*, __int16*);
-__int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8,
-                            char);
+__int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_1842580(__int64, unsigned int, __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_ee3920(__int64*, __int64);

@@ -917,8 +917,7 @@ __int64 gfxa_1994460(__int64 result)
         LANES128(v3[4]).n128_f32[0] == *(float*)(result + 17360) &&
         LANES128(v3[2]).n128_u32[0] == *(_DWORD*)(result + 17328) &&
         LANES128(v3[2]).n128_u32[1] == *(_DWORD*)(result + 17332)) {
-      result =
-          GameHr_1999be0((__int64)&f_.v122, (__int64*)(result + 17368));
+      result = GameHr_1999be0((__int64)&f_.v122, (__int64*)(result + 17368));
       if ((result & 1) != 0 &&
           LANES128(*(v3)).n128_u32[3] == LANES128(v1[57]).n128_u32[3] &&
           LANES128(v3[1]).n128_u32[1] == LANES128(v1[58]).n128_u32[1] &&

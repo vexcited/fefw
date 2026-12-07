@@ -184,9 +184,8 @@ __int64 gfxa_TaskCapsuleAO_Impl_Impl(_QWORD* a1, __int64 a2)
                                                              v23_.v23);
   }
   v16 = game_g_frame_clock_ptr[0];
-  game_604060((__int64)(a1 + 29),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v23_.v23);
+  game_604060((__int64)(a1 + 29), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)v23_.v23);
   a1[44] = game_615760(*(_QWORD*)(*v16 + 552), (__int64)(a1 + 29));
   if (v20_.v22 == &v20_.v20) {
     v17 = 4;
@@ -210,8 +209,7 @@ LABEL_20:
     ((void (*)(__int64 (***)(void), _QWORD*))(*v20_.v22)[6])(v20_.v22,
                                                              v23_.v23);
   }
-  game_604060((__int64)(a1 + 45), (__int64*)(*v16 + 568),
-                     (__int64)v23_.v23);
+  game_604060((__int64)(a1 + 45), (__int64*)(*v16 + 568), (__int64)v23_.v23);
   a1[60] = game_615760(*(_QWORD*)(*v16 + 552), (__int64)(a1 + 45));
   if (v20_.v22 == &v20_.v20) {
     v18 = 4;

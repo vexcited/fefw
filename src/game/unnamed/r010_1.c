@@ -42,14 +42,21 @@ __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 _ZN2nn5movie13MediaPropertyC1Ev_plt(_QWORD);
 __int64 _ZNK2nn5movie13MediaProperty7GetSizeEPmPKc_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn5movie14MediaExtractor10InitializeEPvmm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn5movie14MediaExtractor11SetUriMediaEPKci_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn5movie14MediaExtractor10InitializeEPvmm_plt(_QWORD, _QWORD,
+                                                          _QWORD, _QWORD);
+__int64 _ZN2nn5movie14MediaExtractor11SetUriMediaEPKci_plt(_QWORD, _QWORD,
+                                                           _QWORD);
 __int64 _ZN2nn5movie14MediaExtractor13GetTrackCountEPi_plt(_QWORD, _QWORD);
-__int64 _ZN2nn5movie14MediaExtractor18GetTrackPropertiesEPNS0_13MediaPropertyEi_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZNK2nn5movie13MediaProperty9GetStringEPciPKc_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN2nn5movie14MediaExtractor18GetTrackPropertiesEPNS0_13MediaPropertyEi_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64 _ZNK2nn5movie13MediaProperty9GetStringEPciPKc_plt(_QWORD, _QWORD,
+                                                          _QWORD, _QWORD);
 __int64 _ZNK2nn5movie13MediaProperty8GetInt32EPiPKc_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZNK2nn5movie13MediaProperty8GetInt64EPlPKc_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn5movie14MediaExtractor16GetTrackMimeTypeEPNS0_13MediaMimeTypeEi_plt(_QWORD, _QWORD);
+__int64
+    _ZN2nn5movie14MediaExtractor16GetTrackMimeTypeEPNS0_13MediaMimeTypeEi_plt(
+        _QWORD, _QWORD);
 __int64 _ZNSt13exception_ptrD1Ev_plt(_QWORD);
 __int64 _ZNSt3__118condition_variable10notify_allEv_plt(_QWORD);
 __int64 _ZNSt3__15mutex4lockEv_plt(_QWORD);

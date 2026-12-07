@@ -31,8 +31,9 @@ long double GameRoutine_5e3aa0(_QWORD, _QWORD);
 void Model_a64140(__int64, long double);
 void Model_a64b80(__int64, long double);
 void ModelModule_Unknown6(__int64 a1, long double a2);
-_QWORD* GameRoutine_19850c0_alt1(__int64*, __int64,
-                                 unsigned int*) __asm__("g3d_instance_model_19850c0");
+_QWORD*
+GameRoutine_19850c0_alt1(__int64*, __int64,
+                         unsigned int*) __asm__("g3d_instance_model_19850c0");
 __int64 Scene_a70a20_alt1(_QWORD*, __int64) __asm__("Scene_a70a20");
 __int64 Scene_a70ec0_alt1(__int64 result,
                           unsigned __int64) __asm__("Scene_a70ec0");

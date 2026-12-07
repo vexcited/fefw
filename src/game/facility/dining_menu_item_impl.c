@@ -172,8 +172,7 @@ __int64 DiningMenuItem_15f4610(__int64 a1)
   v1 = *(_QWORD*)(a1 + 8);
   v3 = (_QWORD*)game_hub_ProgressEventView_instance__ptr[0];
   if (*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] != 0) {
-    GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
-                        1);
+    GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0], 1);
     v4 = *(_BYTE*)(*(_QWORD*)(a1 + 16) + 83LL) != 1 || *v3 == 0;
     if (!v4 && game_hub_ProgressDisplayView_instance_ != 0) {
       *(_BYTE*)(game_hub_ProgressDisplayView_instance_ + 153) = 1;

@@ -12,8 +12,7 @@ __int64 LocatorModule_a7c180_alt1(_QWORD,
                                   _QWORD) __asm__("LocatorModule_a7c180");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-long double wld_a7b5b0(float32x4_t*, float32x4_t**, float32x4_t*,
-                               __int64);
+long double wld_a7b5b0(float32x4_t*, float32x4_t**, float32x4_t*, __int64);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a7c7a0(void);
 __int64 LocatorModule_a7c000(_QWORD* a1, int a2);

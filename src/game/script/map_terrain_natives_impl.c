@@ -590,7 +590,8 @@ LABEL_26:
       return result;
     }
   }
-  result = llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*v20 + 16), 1);
+  result = llvm_libcxx_21_libcxx_include___functional_7d5160(
+      *(_QWORD*)(*v20 + 16), 1);
   if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
       (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
     *(_DWORD*)(GameData_22400f8 + 12) |= 0x402u;
@@ -680,10 +681,11 @@ unsigned __int64 map_terrain_SetTrickItem(unsigned int a1, unsigned int a2,
               LABEL_26:
                 if (v12[3] != 0) {
                   v15 = GameData_212cfb8[0];
-                  result = GameHr_7c9660(
-                      *(_QWORD*)(*GameData_212cfb8[0] + 16), a1, a2, v12[3]);
+                  result = GameHr_7c9660(*(_QWORD*)(*GameData_212cfb8[0] + 16),
+                                         a1, a2, v12[3]);
                   if ((result & 1) != 0) {
-                    result = llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*v15 + 16), 1);
+                    result = llvm_libcxx_21_libcxx_include___functional_7d5160(
+                        *(_QWORD*)(*v15 + 16), 1);
                     if (GameData_22400f8 != 0 &&
                         *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
                         (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
@@ -729,8 +731,8 @@ __int64 map_terrain_DeleteTrick(unsigned int a1, unsigned int a2, __int64 a3)
 
   if ((StringIsEmpty_25eef0(a3) & 1) != 0) {
     v6 = GameData_212cfb8[0];
-    if ((GameHr_7c9850(*(_QWORD*)(*GameData_212cfb8[0] + 16), a1, a2) &
-         1) == 0) {
+    if ((GameHr_7c9850(*(_QWORD*)(*GameData_212cfb8[0] + 16), a1, a2) & 1) ==
+        0) {
       return 0;
     }
     goto LABEL_3;
@@ -867,7 +869,8 @@ LABEL_9:
   }
   result = game_map_anonymous_TrickEntity_TryBroken(v6, v5, v10);
   if ((result & 1) != 0) {
-    result = llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*v2 + 16), 1);
+    result = llvm_libcxx_21_libcxx_include___functional_7d5160(
+        *(_QWORD*)(*v2 + 16), 1);
     v12 = *GameData_21309c8[0];
     if (*GameData_21309c8[0] != 0 && *(_BYTE*)(v12 + 8) == 1 &&
         (*(_BYTE*)(v12 + 9) & 1) == 0) {
@@ -899,7 +902,8 @@ __int64 map_terrain_RepairTrick(int a1, int a2)
   }
   result = game_map_anonymous_TrickEntity_TryRepair(v2, 0, v6);
   if ((result & 1) != 0) {
-    result = llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(GameData_21cd158 + 16), 1);
+    result = llvm_libcxx_21_libcxx_include___functional_7d5160(
+        *(_QWORD*)(GameData_21cd158 + 16), 1);
     if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
         (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
       *(_DWORD*)(GameData_22400f8 + 12) |= 0x402u;

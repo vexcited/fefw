@@ -66,12 +66,12 @@ float GameRoutine_1676100_alt1(__int64) __asm__("game_menu_anonymous_1676100");
 float ui_LayoutAccessor_SetPaneTranslate_alt1(
     __int64*, const char*,
     __int64) __asm__("ui_LayoutAccessor_SetPaneTranslate");
-unsigned __int64
-GameRoutine_1674ba0_alt1(__int64) __asm__("GameHr_1674ba0");
+unsigned __int64 GameRoutine_1674ba0_alt1(__int64) __asm__("GameHr_1674ba0");
 unsigned __int8* snd_fnd_calcCrc32_alt1(unsigned __int8* result,
                                         int) __asm__("snd_fnd_calcCrc32");
 void* snd_data_getMuseumData_alt1(int) __asm__("snd_data_getMuseumData");
-void GameRoutine_1673c10_alt1(__int64*, char) __asm__("game_menu_anonymous_1673c10");
+void GameRoutine_1673c10_alt1(__int64*,
+                              char) __asm__("game_menu_anonymous_1673c10");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 __int64 game_159e7c0(_QWORD, _QWORD);

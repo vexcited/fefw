@@ -715,8 +715,7 @@ __int64* LayoutEx_57a320(__int64 a1, __int64 a2, __int64 a3)
     v11 = 0;
     v12 = 0;
     do {
-      result =
-          (__int64*)GameHr_5998c0(a2 + 160, *(_QWORD*)(a3 + 48) + v11);
+      result = (__int64*)GameHr_5998c0(a2 + 160, *(_QWORD*)(a3 + 48) + v11);
       ++v12;
       v11 += 72;
     } while (v12 < *(unsigned __int16*)(a3 + 66));
@@ -2094,8 +2093,7 @@ LABEL_2:
   v4 = *(_QWORD*)(v2 + 120);
   if (*(float*)(v4 + 60) == 0.0) {
     if (v4 == *(_QWORD*)(v2 + 112) &&
-        (v10 = *(float*)(v4 + 32),
-         result = GameHr_56e670(*(_QWORD*)(v2 + 120)),
+        (v10 = *(float*)(v4 + 32), result = GameHr_56e670(*(_QWORD*)(v2 + 120)),
          v10 == (float)(unsigned __int16)result)) {
       if (*(_DWORD*)(v2 + 128) == 3) {
         *(_DWORD*)(v2 + 128) = 0;

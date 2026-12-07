@@ -27,8 +27,8 @@ __n128 ProcCmdBtlSeqSupportAttack_f9e060_alt1(char a1, __n128 result) __asm__(
 __int64 ProcCmdBtlSeqSupportAttack_Destructor(__int64 a1);
 __n128 ProcCmdBtlSeqSupportAttack_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcCmdBtlSeqSupportAttack_DeletingDestructor");
-__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __int64 CmdBtlUnit_e7c6f0(__int64, char, float);
 __int64 CmdBtlUnit_e7df20(__int64 result, char, float);
 __int64 game_1373e60(__int64 result, __int64, unsigned int, char, char);
@@ -377,7 +377,8 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_CharaSetupPos()
             LANES128(v38).n128_u64[1] = *((_QWORD*)&v41 + 1);
             v71 = v38;
             v72 = v41;
-            game_character_1085a10((void*)(&v69_.v69), v26 + 160, &v72, &v71, 0);
+            game_character_1085a10((void*)(&v69_.v69), v26 + 160, &v72, &v71,
+                                   0);
             v40 = v63;
             LANES128(v40).n128_u32[1] = HIDWORD(v69_.v69);
           }
@@ -489,7 +490,8 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_CharaSetupPos()
             LANES128(v58).n128_u64[1] = *((_QWORD*)&v61 + 1);
             v71 = v58;
             v72 = v61;
-            game_character_1085a10((void*)(&v69_.v69), v45 + 160, &v72, &v71, 0);
+            game_character_1085a10((void*)(&v69_.v69), v45 + 160, &v72, &v71,
+                                   0);
             v60 = v64;
             LANES128(v60).n128_u32[1] = HIDWORD(v69_.v69);
           }

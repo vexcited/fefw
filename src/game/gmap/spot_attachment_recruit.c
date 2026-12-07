@@ -1081,9 +1081,8 @@ void SpotAttachmentRecruit_Unknown11(__int64 a1, __int64 a2)
     *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v49 + 12) = v53;
     v54 = v53 & 0x7FFFFFFF;
     nn_os_UnlockMutex_alt1((__int64)&game_g_random_mutex);
-    GameHr_1537230(
-        a2, *(_QWORD*)(a1 + 32),
-        *(_QWORD*)(v68_.v68 + 8LL * (unsigned int)(v54 % (int)v48)));
+    GameHr_1537230(a2, *(_QWORD*)(a1 + 32),
+                   *(_QWORD*)(v68_.v68 + 8LL * (unsigned int)(v54 % (int)v48)));
     v55 = v68_.v68;
     if (v68_.v68 != 0) {
       v68_.v69 = v68_.v68;
@@ -1409,17 +1408,17 @@ __int64 SpotAttachmentRecruit_Unknown36(__int64 a1, __int64 a2)
   *(_DWORD*)(a2 + 20) = v6 + 1;
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v6) = 9;
   GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 22) << 24) +
-                             ((__int64)*(__int16*)(a1 + 20) << 32) +
-                             ((__int64)*(__int16*)(a1 + 24) << 18) +
-                             ((__int64)*(__int16*)(a1 + 26) << 12) +
-                             ((__int64)*(__int16*)(a1 + 28) << 6) +
-                             *(__int16*)(a1 + 30));
+                        ((__int64)*(__int16*)(a1 + 20) << 32) +
+                        ((__int64)*(__int16*)(a1 + 24) << 18) +
+                        ((__int64)*(__int16*)(a1 + 26) << 12) +
+                        ((__int64)*(__int16*)(a1 + 28) << 6) +
+                        *(__int16*)(a1 + 30));
   result = GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 10) << 24) +
-                                      ((__int64)*(__int16*)(a1 + 8) << 32) +
-                                      ((__int64)*(__int16*)(a1 + 12) << 18) +
-                                      ((__int64)*(__int16*)(a1 + 14) << 12) +
-                                      ((__int64)*(__int16*)(a1 + 16) << 6) +
-                                      *(__int16*)(a1 + 18));
+                                 ((__int64)*(__int16*)(a1 + 8) << 32) +
+                                 ((__int64)*(__int16*)(a1 + 12) << 18) +
+                                 ((__int64)*(__int16*)(a1 + 14) << 12) +
+                                 ((__int64)*(__int16*)(a1 + 16) << 6) +
+                                 *(__int16*)(a1 + 18));
   v8 = *(int*)(a2 + 20);
   v9 = *(_BYTE*)(a1 + 41);
   *(_DWORD*)(a2 + 20) = v8 + 1;

@@ -31,9 +31,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 const char*
 game_HashString32_alt2(const char* result) __asm__("game_HashString32");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 
 __int64 ProcDefenseDagsionSeq_1521b80(__int64 a1)
 {

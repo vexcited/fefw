@@ -75,16 +75,14 @@ __int64 GameHr_f6dde0(void);
 __attribute__((swiftcall)) void LegionGambit_e4c790(PSEUDO_X8, _DWORD*, __int64,
                                                     char);
 __int64 CombatLegionGroup_e58ae0(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_10adb80_alt1(_DWORD*,
-                                 _BYTE*) __asm__("GameHr_10adb80");
+__int64 GameRoutine_10adb80_alt1(_DWORD*, _BYTE*) __asm__("GameHr_10adb80");
 __int64 GameRoutine_16477d0_alt1(__int64, const char*, __int64,
                                  __int64) __asm__("GameHr_16477d0");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 GameRoutine_e5ccc0_alt1(__int64 result) __asm__("GameHr_e5ccc0");
 __int64 GameRoutine_f6dc60_alt1(__int64, _QWORD*) __asm__("GameHr_f6dc60");
-__int64 GameRoutine_f6dde0_alt1(__int64,
-                                __int64*) __asm__("GameHr_f6dde0");
+__int64 GameRoutine_f6dde0_alt1(__int64, __int64*) __asm__("GameHr_f6dde0");
 __int64 LegionGambitCamera_e5a5e0(__int64 result, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_character_1084940(__int64 result, char, float);
@@ -160,8 +158,7 @@ char* GameHr_e39fe0(__int64 a1, int* a2)
   else {
     v7 = (char*)(*(_QWORD*)(v2 + 136) + 16LL * (unsigned int)(v6 - 1) + 16);
   }
-  result =
-      GameHr_e37f80((signed __int64*)(v2 + 136), v7, (char*)&v10_.v10);
+  result = GameHr_e37f80((signed __int64*)(v2 + 136), v7, (char*)&v10_.v10);
   v9 = v10_.v11;
   if (v10_.v11 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v10_.v11 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1038,7 +1035,8 @@ __int64 GameHr_e69130(__int64 result)
   __int64 v8;
 
   if ((*(_BYTE*)(GameData_21f4cc0 + 12) & 1) == 0) {
-    result = CmdBtlCombatWindow_17c4450(GameData_22197d8, *(_QWORD*)(result + 176));
+    result =
+        CmdBtlCombatWindow_17c4450(GameData_22197d8, *(_QWORD*)(result + 176));
     v1 = GameData_22190b8;
     if (GameData_22190b8 != 0) {
       v2 = *(_QWORD*)(GameData_22190b8 + 48);

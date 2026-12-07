@@ -19,7 +19,9 @@ extern __int64* GameData_212edb0[9];
 __attribute__((swiftcall)) void GameRoutine_d31ee0(PSEUDO_X8, _QWORD,
                                                    unsigned int);
 _QWORD* CameraStateCircleHub_Unknown2(__int64 a1);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -255,7 +257,8 @@ CameraStateCircleHub_d31ee0(PSEUDO_X8 x8_, __int64 a1, unsigned int a2)
   }
   GameRoutine_60a020(v40_.v40, v11);
   if (*(_DWORD*)(GameData_21d96b8 + 8) != 2) {
-    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v40_.v40, &GameData_1af5c1d, 14);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        v40_.v40, &GameData_1af5c1d, 14);
   }
   if ((v40_.v40[0] & 1) != 0) {
     v12 = v40_.v41;

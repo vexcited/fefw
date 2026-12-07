@@ -4,7 +4,8 @@
 
 _QWORD* GameHr_a90790(__int64);
 _QWORD* game_templates_a93d00(__int64, __int64, unsigned __int64, float);
-_QWORD* llvm_libcxx_21_libcxx_include___vector_ad0e40(float*, __int64, unsigned __int64);
+_QWORD* llvm_libcxx_21_libcxx_include___vector_ad0e40(float*, __int64,
+                                                      unsigned __int64);
 _QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 _QWORD* gfxa_TaskCharaDepth_Impl_Impl(__int64, __int64);
 __attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, __int64);
@@ -26,12 +27,10 @@ __int64 GameHr_6040f0(__int64);
 __int64 GameRoutine_647d00(_QWORD*, int, __int64, unsigned __int64, __int64,
                            int, __int64, char);
 __int64 scene_652ba0(_QWORD, float, float);
-__int64 game_a8e660(__int64, unsigned __int64**, __int64,
-                           unsigned __int64, __int64, unsigned __int64,
-                           long double);
-__int64 game_a8e9a0(__int64, unsigned __int64**, __int64,
-                           unsigned __int64, __int64, unsigned __int64,
-                           long double);
+__int64 game_a8e660(__int64, unsigned __int64**, __int64, unsigned __int64,
+                    __int64, unsigned __int64, long double);
+__int64 game_a8e9a0(__int64, unsigned __int64**, __int64, unsigned __int64,
+                    __int64, unsigned __int64, long double);
 __int64 GameHr_a96350();
 __int64 GameHr_aa21d0(__int64, int*);
 __int64 GameRoutine_ab4070(_QWORD);
@@ -175,10 +174,8 @@ void __attribute__((noreturn))
 GameRoutine_18e1100_alt1() __asm__("GameRoutine_18e1100");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64* GameRoutine_b3f6c0_alt1(_QWORD*,
-                                 const char*) __asm__("GameHr_b3f6c0");
-__int64* GameRoutine_b3f800_alt1(_QWORD*,
-                                 const char*) __asm__("GameHr_b3f800");
+__int64* GameRoutine_b3f6c0_alt1(_QWORD*, const char*) __asm__("GameHr_b3f6c0");
+__int64* GameRoutine_b3f800_alt1(_QWORD*, const char*) __asm__("GameHr_b3f800");
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64 GameHr_b44a80(__int64 result, float*, __int64, char);
@@ -194,11 +191,12 @@ float GameRoutine_652ba0_alt1(float32x4_t*, float,
                               float) __asm__("scene_652ba0");
 void GameHr_bda630(_QWORD*, __int64, unsigned __int64);
 void GameHr_bfae60(_QWORD*);
-void GameRoutine_19a5c60_alt1() __asm__("llvm_libcxx_21_libcxx_include___functional_19a5c60");
+void GameRoutine_19a5c60_alt1() __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_19a5c60");
 void GameRoutine_a93d00_alt1(__int64, __int64, unsigned __int64,
                              float) __asm__("game_templates_a93d00");
-void GameRoutine_ad0e40_alt1(float*, __int64,
-                             unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_ad0e40");
+void GameRoutine_ad0e40_alt1(float*, __int64, unsigned __int64) __asm__(
+    "llvm_libcxx_21_libcxx_include___vector_ad0e40");
 void Probe2UpdateTask_b47f40_alt1(_QWORD*) __asm__("Probe2UpdateTask_b47f40");
 void ResourceBuilder_b4f9e0_alt1(_QWORD*) __asm__("ResourceBuilder_b4f9e0");
 void __attribute__((noreturn))

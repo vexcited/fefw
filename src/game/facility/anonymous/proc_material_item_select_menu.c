@@ -669,7 +669,7 @@ game_facility_anonymous_ProcMaterialItemSelectMenu_AddItemList_closure_Invoke(
   v4 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 176, 16, 0);
   game_facility_1866680(v4, 0, *(_QWORD*)(v2 + 1064), a2,
-                      *(unsigned __int8*)(v2 + 1128));
+                        *(unsigned __int8*)(v2 + 1128));
   v5 = GameData_2131c70[0];
   v4[18] = 0;
   v4[19] = 0;

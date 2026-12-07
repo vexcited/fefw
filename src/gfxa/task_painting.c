@@ -3,9 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_604020(_QWORD* result);
-__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
-                                                   unsigned __int64, __int64,
-                                                   unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
+                                              unsigned __int64, __int64,
+                                              unsigned __int64, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
@@ -97,7 +98,7 @@ __int64 gfxa_TaskPainting_Impl_Impl(__int64 a1, __int64 a2)
   }
   v4 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 136, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)&v14_.v14);
+              (__int64)&v14_.v14);
   *(_QWORD*)(a1 + 256) = game_615760(*(_QWORD*)(*v4 + 552), a1 + 136);
   if (v11_.v13 == &v11_.v11) {
     v5 = 4;
@@ -132,16 +133,16 @@ __int64 gfxa_TaskPainting_Impl_Impl(__int64 a1, __int64 a2)
     std___1___shared_weak_count___release_weak(v9);
   }
   GameHr_ad5280(*(__int64**)(a1 + 8));
-  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v11_.v11),
-                     *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Cmn_PaintPeeling", 0x10u, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v11_.v11), *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"Cmn_PaintPeeling", 0x10u, 0);
   *(_QWORD*)(a1 + 264) = v11_.v11;
   *(_DWORD*)(a1 + 272) = v11_.v12;
-  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v14_.v14),
-                     *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Cmn_Painting_NM", 0xFu, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v14_.v14), *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"Cmn_Painting_NM", 0xFu, 0);
   *(_QWORD*)(a1 + 280) = v14_.v14;
   *(_DWORD*)(a1 + 288) = v14_.v15;
   return DecalObject_a91100(

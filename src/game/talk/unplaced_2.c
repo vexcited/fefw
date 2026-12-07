@@ -73,7 +73,7 @@ void game_talk_1130560(__int64 a1, __n128 a2)
 
   v3 = game_talk_g_window_layout_ptr[0];
   GameHr_112f550((_QWORD*)(*(_QWORD*)(a1 + 152) + 96LL),
-                      game_talk_g_window_layout_ptr[0], a2);
+                 game_talk_g_window_layout_ptr[0], a2);
   v4 = *(_QWORD*)(a1 + 152);
   LayoutAccessor_1562680(v3, (__int64)"FaceIn", 0x1.0000000000000p+0f);
   v5 = *(_QWORD*)(v4 + 176);

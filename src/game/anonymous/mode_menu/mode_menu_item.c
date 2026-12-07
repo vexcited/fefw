@@ -17,8 +17,8 @@ extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD, _QWORD,
+                                             _QWORD);
 __int64 ModeMenuItem_Unknown55(_QWORD* a1);
 const char* ModeMenuItem_Unknown70(__int64 a1);
 

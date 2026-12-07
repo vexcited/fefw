@@ -47,7 +47,7 @@ float game_e9f360(__int64 result);
 int __cxa_guard_acquire(__int64);
 long double asin_plt(long double);
 unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
-                                    unsigned __int64);
+                               unsigned __int64);
 void game_unnamed_ce6d60();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
@@ -1230,9 +1230,9 @@ LABEL_20:
                        COERCE_AS(float32x2_t, LANES128(v54).n128_u64[0]), 1);
   LANES128(v56).n128_f64[0] =
       atan2_plt(LANES128(v51).n128_f32[0] + LANES128(v51).n128_f32[0],
-                          (LANES128_OF(vmulq_f32(v54, v54)).n128_f32[0] + v55) *
-                                  -0x1.0000000000000p+1 +
-                              0x1.0000000000000p+0);
+                (LANES128_OF(vmulq_f32(v54, v54)).n128_f32[0] + v55) *
+                        -0x1.0000000000000p+1 +
+                    0x1.0000000000000p+0);
   PSEUDO_LOW_LANE128(v56, n128_f32, LANES128(v56).n128_f64[0]);
   v87 = v56;
   v59 = *(long double*)&a1[12];
@@ -1254,14 +1254,14 @@ LABEL_20:
   *(float*)&v60 =
       vmuls_lane_f32(LANES128(v61).n128_f32[0],
                      COERCE_AS(float32x2_t, LANES128(v61).n128_u64[0]), 1);
-  v62 = atan2_plt(
-      (float)(*(float*)&v60 +
-              (float)(LANES128(v61).n128_f32[2] * LANES128(v61).n128_f32[3])) +
-          (float)(*(float*)&v60 + (float)(LANES128(v61).n128_f32[2] *
-                                          LANES128(v61).n128_f32[3])),
-      (v55 + vmuls_lane_f32(LANES128(v61).n128_f32[2], v61, 2)) *
-              -0x1.0000000000000p+1 +
-          0x1.0000000000000p+0);
+  v62 =
+      atan2_plt((float)(*(float*)&v60 + (float)(LANES128(v61).n128_f32[2] *
+                                                LANES128(v61).n128_f32[3])) +
+                    (float)(*(float*)&v60 + (float)(LANES128(v61).n128_f32[2] *
+                                                    LANES128(v61).n128_f32[3])),
+                (v55 + vmuls_lane_f32(LANES128(v61).n128_f32[2], v61, 2)) *
+                        -0x1.0000000000000p+1 +
+                    0x1.0000000000000p+0);
   v63 = v87;
   *(float*)&v62 = v62;
   LANES128(v63).n128_u32[1] = v86;

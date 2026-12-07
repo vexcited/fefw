@@ -68,8 +68,7 @@ unsigned __int64
 RecallCategoryFile_Unknown4_alt1() __asm__("RecallCategoryFile_Unknown4");
 __int64
 RecallCategoryFile_Unknown5_alt1() __asm__("RecallCategoryFile_Unknown5");
-__int64 GameRoutine_65bed0_alt1(__int64*,
-                                const char*) __asm__("GameHr_65bed0");
+__int64 GameRoutine_65bed0_alt1(__int64*, const char*) __asm__("GameHr_65bed0");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64

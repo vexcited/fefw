@@ -1140,8 +1140,8 @@ __int64 game_map_78c350(__int64 a1, double a2, double a3, double a4,
       snd_Fade_Destroy_Fade(v36);
       v13 = *v12;
       v14 = GameData_212cff0[0];
-      result = GameHr_845bc0(*GameData_212cff0[0] + 12408,
-                                  *GameData_212cff0[0] + 8);
+      result =
+          GameHr_845bc0(*GameData_212cff0[0] + 12408, *GameData_212cff0[0] + 8);
       if ((result & 1) != 0) {
         v15 = *(_QWORD*)(*v14 + 24712);
         if (v15 != 0 && *(_QWORD*)(*v14 + 24728) != 0) {

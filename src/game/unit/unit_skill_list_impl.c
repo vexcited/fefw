@@ -1780,8 +1780,7 @@ __int64 UnitSkillList_843de0(_DWORD* a1, __int64 a2, __int64 a3)
   }
 
 LABEL_11:
-  if ((MapUtil_7536a0(a3) & 1) == 0 ||
-      (Unit_6c9cf0(a2, a3) & 1) == 0) {
+  if ((MapUtil_7536a0(a3) & 1) == 0 || (Unit_6c9cf0(a2, a3) & 1) == 0) {
     return 0;
   }
   v14 = *(
@@ -2810,8 +2809,8 @@ __int64 UnitSkillList_858e20(__int64 result, _DWORD* a2)
 
   if ((*a2 & 0xFFF) != 0) {
     v2 = *(__int64**)(result + 8);
-    result = GameHr_6fc650(*(
-        _QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (*a2 & 0xFFF)));
+    result = GameHr_6fc650(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
+                                      8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00(v2, a2, 1);
     }

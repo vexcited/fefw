@@ -11,8 +11,10 @@ __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD);
 __int64 GameRoutine_1581060(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 game_menu_ExchangeNumDialog_CreateBindExchange(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_ExchangeNumDialog_CreateBindExchange(_QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
 __int64 GameRoutine_1872d40(void);
@@ -142,8 +144,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
                               void*) __asm__("task_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void game_facility_DepositoryMenuItem_OnOpenDialog_lambda0_Invoke(__int64 a1,
                                                                   __int64* a2,
                                                                   int* a3);
@@ -728,7 +729,8 @@ LABEL_25:
   v41_.v41[1] = a1;
   v41_.v42 = v41_.v41;
   v38 = ((__int64 (*)(__int64, __int64, __int64, _QWORD, __int64, __int64,
-                      _QWORD*, __int64, __int64, __int64))game_menu_ExchangeNumDialog_CreateBindExchange)(
+                      _QWORD*, __int64, __int64,
+                      __int64))game_menu_ExchangeNumDialog_CreateBindExchange)(
       v35, 1, 1, v34, v36, v37, v41_.v41, a2, a3, a3);
   if (v41_.v42 == v41_.v41) {
     v40 = v38;

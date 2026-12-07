@@ -2536,8 +2536,8 @@ __int64 game_GameCalendar_ProcNotifyBirthday_Notify(__int64 a1, __int64 a2)
       v35_.v37 = 0xFFFF0006FFFF0005LL;
       v35_.v51 = 8;
       v35_.v38 = (_QWORD*)0xFFFF0008FFFF0007LL;
-      v35_.v35[0] = task_a4dbe0(v14, "MID_Reminder_BirthSend_Confirm", 0,
-                                       v35_.v35);
+      v35_.v35[0] =
+          task_a4dbe0(v14, "MID_Reminder_BirthSend_Confirm", 0, v35_.v35);
       v15 = game_12e1990(a1, v35_.v35);
       v16 = (_QWORD*)fw_memory_g_heap_manager_ptr;
       v17 = fw_memory_HeapManager_Allocate(
@@ -2613,8 +2613,8 @@ __int64 game_GameCalendar_ProcNotifyBirthday_Notify(__int64 a1, __int64 a2)
   v35_.v37 = 0xFFFF0006FFFF0005LL;
   v35_.v51 = 8;
   v35_.v38 = (_QWORD*)0xFFFF0008FFFF0007LL;
-  v35_.v35[0] = task_a4dbe0(
-      v23, "MID_Reminder_BirthSend_NotPresent_Message", 0, v35_.v35);
+  v35_.v35[0] = task_a4dbe0(v23, "MID_Reminder_BirthSend_NotPresent_Message", 0,
+                            v35_.v35);
   v15 = game_12e1990(a1, v35_.v35);
   v35_.v38 = nullptr;
   GameRoutine_6680e0(v35_.v35, v15 + 1248);

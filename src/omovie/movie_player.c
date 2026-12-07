@@ -72,8 +72,8 @@ void omovie_MoviePlayer_PrepareMovie_lambda0_Unknown1(__int64 a1);
 __int64* MovieVideoRenderer_18cf080(__int64, int, int, int);
 __int64 GameHr_18cd1a0(__int64);
 __int64 GameHr_18cddf0(__int64, _QWORD*, __int64*, __int64);
-__int64 GameHr_18cc7c0(__int64, __int64, __int64, int, int, __int64,
-                            __int64, __int64, int, int, int);
+__int64 GameHr_18cc7c0(__int64, __int64, __int64, int, int, __int64, __int64,
+                       __int64, int, int, int);
 __int64 MovieEventHandler_18cb930(_QWORD*, __int64, __int64);
 __int64 MovieEventHandler_18cbd60(_QWORD*, __int64, __int64);
 __int64 MovieEventHandler_18cc080(__int64);
@@ -533,8 +533,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
            1) == 0) {
         nn_diag_detail_AbortImpl_1a0a590();
       }
-      result =
-          GameHr_18cc7c0(a1 + 3096, a1 + 3968, a1 + 2400,
+      result = GameHr_18cc7c0(a1 + 3096, a1 + 3968, a1 + 2400,
                               *(_DWORD*)(a1 + 3928), *(_DWORD*)(a1 + 2388),
                               a1 + 4048, a1 + 4736, a1, SHIDWORD(v36), v36, 4);
       if ((_DWORD)result != 0) {

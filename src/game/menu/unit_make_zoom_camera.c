@@ -408,12 +408,9 @@ bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2)
                                       (float)(v50 * v50)) +
                               1.0f)) *
               v18);
-  v73 = task_618640(5, v72, v13, *(float*)(a1 + 172),
-                           0x1.4000000000000p+6f);
-  v52 = task_618640(5, v74, v75, *(float*)(a1 + 172),
-                           0x1.4000000000000p+6f);
-  v53 = task_618640(5, v78, v76, *(float*)(a1 + 172),
-                           0x1.4000000000000p+6f);
+  v73 = task_618640(5, v72, v13, *(float*)(a1 + 172), 0x1.4000000000000p+6f);
+  v52 = task_618640(5, v74, v75, *(float*)(a1 + 172), 0x1.4000000000000p+6f);
+  v53 = task_618640(5, v78, v76, *(float*)(a1 + 172), 0x1.4000000000000p+6f);
   v54 = (float)((float)(v17 + v52) * 0x1.1df46a0000000p-6f) +
         (float)(roundf((float)((float)(v17 + v52) * 0x1.1df46a0000000p-6f) *
                        0x1.45f3060000000p-3f) *
@@ -486,8 +483,7 @@ bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2)
                                       (float)(v59 * v59)) +
                               1.0f)) *
               v53);
-  v61 = task_618640(5, v84, v83, *(float*)(a1 + 172),
-                           0x1.4000000000000p+6f);
+  v61 = task_618640(5, v84, v83, *(float*)(a1 + 172), 0x1.4000000000000p+6f);
   *(_QWORD*)&v62 = __PAIR64__(LODWORD(v73), LODWORD(v82));
   *((_QWORD*)&v62 + 1) = LODWORD(v81);
   *(_OWORD*)(*(_QWORD*)(a1 + 152) + 32LL) = v62;

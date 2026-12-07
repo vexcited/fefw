@@ -80,7 +80,7 @@ game_menu_anonymous_EquipMenuItem_SkillEquip_ACall_closure0_Invoke(__int64 a1)
     return 1;
   }
   GameHr_15deb50(*(unsigned __int8*)(*(_QWORD*)(v1 + 96) + 376LL),
-                      *(_QWORD*)(*(_QWORD*)(v1 + 96) + 360LL), v1 + 108);
+                 *(_QWORD*)(*(_QWORD*)(v1 + 96) + 360LL), v1 + 108);
   v6 = *(_QWORD**)(v1 + 96);
   v7 = v6[38];
   if (v7 != 0) {

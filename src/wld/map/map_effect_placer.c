@@ -49,9 +49,8 @@ wld_c2c890_alt1(PSEUDO_X8, __int64, __int64,
                 unsigned __int64) __asm__("wld_c2c890");
 __int64** GameRoutine_14a1e70_alt1(__int64** result,
                                    float) __asm__("GameHr_14a1e70");
-__int64*
-GameRoutine_14a3a60_alt1(__int64*,
-                         unsigned __int8*) __asm__("GameHr_14a3a60");
+__int64* GameRoutine_14a3a60_alt1(__int64*,
+                                  unsigned __int8*) __asm__("GameHr_14a3a60");
 __int64* Manager_bc6460_alt1(float*, __int64, char) __asm__("Manager_bc6460");
 unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
                                            char) __asm__("Manager_bc6460");

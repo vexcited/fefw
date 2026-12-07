@@ -74,8 +74,7 @@ float Camera_1315570_alt1(__int64, double,
                           long double) __asm__("Camera_1315570");
 __attribute__((swiftcall)) void TroopActor_Unknown4(PSEUDO_X8 x8_, __int64 a1,
                                                     double a3, long double a4);
-__int64 GameRoutine_bd7f40_alt1(__int64 result,
-                                char) __asm__("GameHr_bd7f40");
+__int64 GameRoutine_bd7f40_alt1(__int64 result, char) __asm__("GameHr_bd7f40");
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
@@ -1343,8 +1342,9 @@ LABEL_182:
           }
           v160 = v98;
         }
-        InfoCursorBottomImpl_100e280(LANES128(a1[3]).n128_u64[0], v160 + 48,
-                            *(float*)(LANES128(a1[3]).n128_u64[0] + 192));
+        InfoCursorBottomImpl_100e280(
+            LANES128(a1[3]).n128_u64[0], v160 + 48,
+            *(float*)(LANES128(a1[3]).n128_u64[0] + 192));
       }
     }
     if (LANES128(a1[10]).n128_u8[10] != 1) {

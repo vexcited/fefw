@@ -427,8 +427,8 @@ __int64 Resource_5c65e0(__int64 result, __int64 a2)
       v27 += v28;
     } while ((_DWORD)v28 != -1);
   }
-  if ((GameHr_5ded80(v3 + 672, *(__int64**)(v3 + 16), v3 + 1104, 4, v24) &
-       1) != 0) {
+  if ((GameHr_5ded80(v3 + 672, *(__int64**)(v3 + 16), v3 + 1104, 4, v24) & 1) !=
+      0) {
     RectDrawer_5fcbc0(v3 + 672, (__int64*)(v3 + 1072));
   }
   *(_QWORD*)(v3 + 1088) = 0;
@@ -436,8 +436,8 @@ __int64 Resource_5c65e0(__int64 result, __int64 a2)
   if (v20 != nullptr) {
     v29 = 0;
     v30 = 0;
-    if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120), v3 + 672, (__int64)v20) &
-         1) == 0) {
+    if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120), v3 + 672, (__int64)v20) & 1) ==
+        0) {
       goto LABEL_28;
     }
     while (1) {
@@ -450,8 +450,7 @@ __int64 Resource_5c65e0(__int64 result, __int64 a2)
         v20 = (_DWORD*)((char*)v20 + v31);
         ++v30;
         v29 += 152;
-        if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120) + v29, v3 + 672,
-                                (__int64)v20) &
+        if ((GameHr_5c7ea0(*(_QWORD*)(v3 + 120) + v29, v3 + 672, (__int64)v20) &
              1) != 0) {
           break;
         }
@@ -499,62 +498,50 @@ __int64 Resource_5c8cd0(__int64 a1)
   GameHr_5de750(a1 + 268, *(_QWORD*)(a1 + 8), "sysFrameBufferTexture");
   GameHr_5de750(a1 + 276, *(_QWORD*)(a1 + 8), "sysDepthBufferTexture");
   GameHr_5de750(a1 + 284, *(_QWORD*)(a1 + 8), "sysCurlNoiseTextureArray");
-  GameHr_5de750(a1 + 20, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureSampler0");
-  GameHr_5de750(a1 + 28, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureSampler1");
-  GameHr_5de750(a1 + 36, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureSampler2");
-  GameHr_5de750(a1 + 44, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureSampler3");
+  GameHr_5de750(a1 + 20, *(_QWORD*)(a1 + 8), "sysCustomShaderTextureSampler0");
+  GameHr_5de750(a1 + 28, *(_QWORD*)(a1 + 8), "sysCustomShaderTextureSampler1");
+  GameHr_5de750(a1 + 36, *(_QWORD*)(a1 + 8), "sysCustomShaderTextureSampler2");
+  GameHr_5de750(a1 + 44, *(_QWORD*)(a1 + 8), "sysCustomShaderTextureSampler3");
   GameHr_5de750(a1 + 52, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureArraySampler0");
+                "sysCustomShaderTextureArraySampler0");
   GameHr_5de750(a1 + 60, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureArraySampler1");
+                "sysCustomShaderTextureArraySampler1");
   GameHr_5de750(a1 + 68, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureArraySampler2");
+                "sysCustomShaderTextureArraySampler2");
   GameHr_5de750(a1 + 76, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTextureArraySampler3");
+                "sysCustomShaderTextureArraySampler3");
   GameHr_5de750(a1 + 84, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTexture3DSampler0");
+                "sysCustomShaderTexture3DSampler0");
   GameHr_5de750(a1 + 92, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTexture3DSampler1");
+                "sysCustomShaderTexture3DSampler1");
   GameHr_5de750(a1 + 100, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTexture3DSampler2");
+                "sysCustomShaderTexture3DSampler2");
   GameHr_5de750(a1 + 108, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderTexture3DSampler3");
-  GameHr_5de750(a1 + 116, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeSampler0");
-  GameHr_5de750(a1 + 124, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeSampler1");
-  GameHr_5de750(a1 + 132, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeSampler2");
-  GameHr_5de750(a1 + 140, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeSampler3");
+                "sysCustomShaderTexture3DSampler3");
+  GameHr_5de750(a1 + 116, *(_QWORD*)(a1 + 8), "sysCustomShaderCubeSampler0");
+  GameHr_5de750(a1 + 124, *(_QWORD*)(a1 + 8), "sysCustomShaderCubeSampler1");
+  GameHr_5de750(a1 + 132, *(_QWORD*)(a1 + 8), "sysCustomShaderCubeSampler2");
+  GameHr_5de750(a1 + 140, *(_QWORD*)(a1 + 8), "sysCustomShaderCubeSampler3");
   GameHr_5de750(a1 + 148, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeArraySampler0");
+                "sysCustomShaderCubeArraySampler0");
   GameHr_5de750(a1 + 156, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeArraySampler1");
+                "sysCustomShaderCubeArraySampler1");
   GameHr_5de750(a1 + 164, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeArraySampler2");
+                "sysCustomShaderCubeArraySampler2");
   GameHr_5de750(a1 + 172, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderCubeArraySampler3");
-  GameHr_5de750(a1 + 180, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowSampler0");
-  GameHr_5de750(a1 + 188, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowSampler1");
-  GameHr_5de750(a1 + 196, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowSampler2");
-  GameHr_5de750(a1 + 204, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowSampler3");
+                "sysCustomShaderCubeArraySampler3");
+  GameHr_5de750(a1 + 180, *(_QWORD*)(a1 + 8), "sysCustomShaderShadowSampler0");
+  GameHr_5de750(a1 + 188, *(_QWORD*)(a1 + 8), "sysCustomShaderShadowSampler1");
+  GameHr_5de750(a1 + 196, *(_QWORD*)(a1 + 8), "sysCustomShaderShadowSampler2");
+  GameHr_5de750(a1 + 204, *(_QWORD*)(a1 + 8), "sysCustomShaderShadowSampler3");
   GameHr_5de750(a1 + 212, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowArraySampler0");
+                "sysCustomShaderShadowArraySampler0");
   GameHr_5de750(a1 + 220, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowArraySampler1");
+                "sysCustomShaderShadowArraySampler1");
   GameHr_5de750(a1 + 228, *(_QWORD*)(a1 + 8),
-                     "sysCustomShaderShadowArraySampler2");
+                "sysCustomShaderShadowArraySampler2");
   return GameHr_5de750(a1 + 236, *(_QWORD*)(a1 + 8),
-                            "sysCustomShaderShadowArraySampler3");
+                       "sysCustomShaderShadowArraySampler3");
 }
 
 bool Resource_5c92d0(__int64 a1, __int64 a2, unsigned int a3, __int64 a4,

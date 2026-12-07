@@ -74,9 +74,9 @@ void SkillMenuItem_OnSelect(__int64 a1)
   }
   (*(void (**)(__int64))(*(_QWORD*)a1 + v2))((__int64)a1);
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 568LL))(a1) & 1) != 0 &&
-      (game_map_VTarget_EnumerateSubTarget_77aca0(GameData_21cd0e8 + 8,
-                          *(_DWORD*)(GameData_21cd108 + 12),
-                          *(_DWORD*)(GameData_21cd108 + 16)),
+      (game_map_VTarget_EnumerateSubTarget_77aca0(
+           GameData_21cd0e8 + 8, *(_DWORD*)(GameData_21cd108 + 12),
+           *(_DWORD*)(GameData_21cd108 + 16)),
        v3 = VTarget_779120(GameData_21cd0e8 + 8),
        *(_BYTE*)(GameData_21cd0e8 + 16) != 0)) {
     v4 = game_UnitPool_Get((_BYTE*)(GameData_21cd0e8 + 16));

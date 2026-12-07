@@ -9743,8 +9743,7 @@ __int64 GameHr_19fc5c0(__int64 a1, __int64 a2, float a3)
     v355 = *(_QWORD*)(v3 + 192);
     if (0xAAAAAAAAAAAAAAABLL * ((v355 - (__int64)v350) >> 4) >= v354) {
       memset_plt(*(_QWORD*)(v3 + 184), 0,
-                          7632 - v352 -
-                              (unsigned __int16)(7632 - v352) % 0x30u + 48),
+                 7632 - v352 - (unsigned __int16)(7632 - v352) % 0x30u + 48),
           v115 = COERCE_AS(__typeof__(v115),
                            PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
           v137 = COERCE_AS(__typeof__(v137),
@@ -17229,8 +17228,8 @@ __int64* GameHr_1a010e0(__int64* result, __int64 a2)
       if (*(_QWORD*)(GameData_2265ee0 + 200) == 0) {
         v17 = 56;
       }
-      return (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(GameData_2265ee0 + v17,
-                                           (_QWORD)(v3));
+      return (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+          GameData_2265ee0 + v17, (_QWORD)(v3));
     }
   }
   return result;

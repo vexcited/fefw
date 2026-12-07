@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 bool GameHr_2606c0(__int64, __int64, __int64, __int64, __int64, __int64,
-                        __int64, __int64);
+                   __int64, __int64);
 void GameRoutine_1cf860();
 __int64 asCScriptEngine_1d1000(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                                __int64* a5, __int64 a6, __int64 a7, __int64 a8);
@@ -94,7 +94,7 @@ __int64 asCScriptEngine_1d1000(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                              8LL * *(unsigned int*)(*(_QWORD*)(a3 + 160) +
                                                     4 * v14));
             if (GameHr_2606c0(v16 + 72, (__int64)"opImplCast", a3, a4,
-                                   (__int64)a5, a6, a7, a8)) {
+                              (__int64)a5, a6, a7, a8)) {
               v15 = v16;
               if (*(_QWORD*)(v16 + 104) == a4) {
                 break;
@@ -124,9 +124,9 @@ __int64 asCScriptEngine_1d1000(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                              8LL * *(unsigned int*)(*(_QWORD*)(a3 + 160) +
                                                     4 * v14));
             if (GameHr_2606c0(v16 + 72, (__int64)"opImplCast", a3, a4,
-                                   (__int64)a5, a6, a7, a8) ||
-                GameHr_2606c0(v16 + 72, (__int64)"opCast", a3, a4,
-                                   (__int64)a5, a6, a7, a8)) {
+                              (__int64)a5, a6, a7, a8) ||
+                GameHr_2606c0(v16 + 72, (__int64)"opCast", a3, a4, (__int64)a5,
+                              a6, a7, a8)) {
               v15 = v16;
               if (*(_QWORD*)(v16 + 104) == a4) {
                 break;

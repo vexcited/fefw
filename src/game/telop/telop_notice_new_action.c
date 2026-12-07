@@ -224,8 +224,7 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
         v32 = v31;
         v33 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v12, "L_Txt/T_Txt");
         if (v33 != nullptr) {
-          ui_text_190a0c0((float*)&v38_.v38, (__int64)v37, v58, v33,
-                              v33[27]);
+          ui_text_190a0c0((float*)&v38_.v38, (__int64)v37, v58, v33, v33[27]);
           v34 = v37[0];
         }
         else {

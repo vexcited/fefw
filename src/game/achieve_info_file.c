@@ -15,8 +15,8 @@ extern _UNKNOWN GameData_1a94dae;
 extern __int64 GameData_21c9c20;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD, _QWORD,
+                                             _QWORD);
 __int64 AchieveInfoFile_Unknown4();
 __int64 GameRoutine_66cf00(_QWORD);
 __int64 GameRoutine_66d660(_QWORD);
@@ -649,11 +649,10 @@ char* AchieveInfoFile_994860(char* result, char* a2, unsigned __int64 a3,
       if ((__int64)a3 <= a5) {
         v20 = result;
         v22 = a4;
-        GameHr_994a80((__int64)result, (__int64)&result[8 * v14], a3 >> 1,
-                           a4);
+        GameHr_994a80((__int64)result, (__int64)&result[8 * v14], a3 >> 1, a4);
         v23 = &v22[v14];
-        result = (char*)GameHr_994a80((__int64)&v20[8 * v14], (__int64)a2,
-                                           v16, v23);
+        result =
+            (char*)GameHr_994a80((__int64)&v20[8 * v14], (__int64)a2, v16, v23);
         v24 = &v22[a3];
         v25 = v23;
         while (v25 != v24) {

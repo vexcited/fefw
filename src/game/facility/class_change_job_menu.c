@@ -148,8 +148,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
 char* GameHr_67ed20(_QWORD*);
 void* game_97b2f0_alt1(__int64) __asm__("game_97b2f0");
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("game_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void StatusLV_18a30a0(__int64*, __int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -2182,8 +2181,8 @@ __int64 ClassChangeJobMenu_16b6c30(__int64 a1)
     v3 = 0;
   }
   v7[1] = v3;
-  if ((unsigned int)GameSituation_906c90(game_GameModeData_instance_ + 136, v7) !=
-      0) {
+  if ((unsigned int)GameSituation_906c90(game_GameModeData_instance_ + 136,
+                                         v7) != 0) {
     return 1;
   }
   v5 = *(_QWORD*)(v1 + 392);

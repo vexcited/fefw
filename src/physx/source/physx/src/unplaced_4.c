@@ -27,8 +27,9 @@ __int64 physx_source_simulationcontroller_src_3103f0(__int64*, __int64);
 __int64 GameRoutine_310400(__int64*, __int64);
 __int64 GameRoutine_310410(__int64*, __int64, __int64, __int64);
 __int64 physx_source_simulationcontroller_src_3104d0(_QWORD*);
-__int64 physx_source_simulationcontroller_src_38df50(__int64 result, unsigned __int8, unsigned __int8,
-                           _BYTE*);
+__int64 physx_source_simulationcontroller_src_38df50(__int64 result,
+                                                     unsigned __int8,
+                                                     unsigned __int8, _BYTE*);
 __int64 physx_source_simulationcontroller_src_3d7b70(__int64);
 __int64 physx_source_simulationcontroller_src_3d7b90(__int64);
 __int64 physx_source_simulationcontroller_src_3d7ba0(__int64 result, float);
@@ -260,9 +261,9 @@ __int64 physx_source_physx_src_2d9ca0(__int64 a1, __int64 a2)
                                            *(_DWORD*)(a2 + 80), a2);
   }
   else {
-    return physx_source_physx_src_2d8df0(0x248u,
-                              (__int64)"PxScene::addActors(): Provided pruning "
-                                       "structure is not valid.");
+    return physx_source_physx_src_2d8df0(
+        0x248u, (__int64)"PxScene::addActors(): Provided pruning "
+                         "structure is not valid.");
   }
 }
 
@@ -521,9 +522,9 @@ __int64 physx_source_physx_src_2de510(__int64 a1, int a2, float a3)
       return 1;
     }
     else {
-      return physx_source_physx_src_2d8df0(0xC8Au,
-                                (__int64)"setVisualizationParameter: value "
-                                         "must be larger or equal to 0.");
+      return physx_source_physx_src_2d8df0(
+          0xC8Au, (__int64)"setVisualizationParameter: value "
+                           "must be larger or equal to 0.");
     }
   }
   else {
@@ -1381,7 +1382,8 @@ __int64 physx_source_physx_src_2f42a0(__int64 a1, __int64 a2)
 
   v2 = *(_QWORD*)(a1 + 24);
   if (v2 == 0 || *(_BYTE*)(v2 + 1002) != 1) {
-    return physx_source_simulationcontroller_src_3103a0((__int64*)(a1 + 40), a2, 0);
+    return physx_source_simulationcontroller_src_3103a0((__int64*)(a1 + 40), a2,
+                                                        0);
   }
   v3 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -1402,7 +1404,8 @@ __int64 physx_source_physx_src_2f4300(__int64 a1, __int64 a2)
 
   v2 = *(_QWORD*)(a1 + 24);
   if (v2 == 0 || *(_BYTE*)(v2 + 1002) != 1) {
-    return physx_source_simulationcontroller_src_3103a0((__int64*)(a1 + 40), a2, 1);
+    return physx_source_simulationcontroller_src_3103a0((__int64*)(a1 + 40), a2,
+                                                        1);
   }
   v3 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -1485,7 +1488,8 @@ __int64 physx_source_physx_src_2f4480(__int64 a1, __int64 a2)
 
   v1 = *(_QWORD*)(a1 + 24);
   if (v1 == 0 || *(_BYTE*)(v1 + 1002) != 1) {
-    return physx_source_simulationcontroller_src_3103f0((__int64*)(a1 + 40), a2);
+    return physx_source_simulationcontroller_src_3103f0((__int64*)(a1 + 40),
+                                                        a2);
   }
   v2 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -1653,11 +1657,10 @@ __int64 physx_source_physx_src_2fa5a0(__int64 a1, float* a2, char a3)
     }
   }
   v10 = 0x1.0000000000000p+0f /
-        sqrtf_plt(
-            (float)((float)((float)(PSEUDO_UNFUSED(a2[1] * a2[1])) +
-                            (float)(*a2 * *a2)) +
-                    (float)(a2[2] * a2[2])) +
-            (float)(a2[3] * a2[3]));
+        sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(a2[1] * a2[1])) +
+                                  (float)(*a2 * *a2)) +
+                          (float)(a2[2] * a2[2])) +
+                  (float)(a2[3] * a2[3]));
   v11 = *(float*)(a1 + 148) + *(float*)(a1 + 148);
   v12 = *(float*)(a1 + 152) + *(float*)(a1 + 152);
   v13 = *(float*)(a1 + 144) + *(float*)(a1 + 144);

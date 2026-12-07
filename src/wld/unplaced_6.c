@@ -5,7 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -620,8 +622,7 @@ void wld_c4a9a0(__int64* a1, _DWORD* a2)
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    *(float*)&f_.v306 =
-        -(float)(v93 * cosf_plt(v87 * 0x1.1df46a0000000p-6f)),
+    *(float*)&f_.v306 = -(float)(v93 * cosf_plt(v87 * 0x1.1df46a0000000p-6f)),
     v262 = COERCE_AS(__typeof__(v262),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
@@ -1655,8 +1656,8 @@ LABEL_208:
       a1[10] = f_.v346;
       *((_DWORD*)a1 + 22) = f_.v347;
       if ((*((_BYTE*)a1 + 169) & 1) == 0) {
-        memcpy_plt(*(_QWORD*)(v253 + 288) + 192LL,
-                            *(_QWORD*)(v253 + 288) + 8LL, 0xB8u),
+        memcpy_plt(*(_QWORD*)(v253 + 288) + 192LL, *(_QWORD*)(v253 + 288) + 8LL,
+                   0xB8u),
             v262 = COERCE_AS(__typeof__(v262),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v270 = COERCE_AS(__typeof__(v270),
@@ -2144,7 +2145,9 @@ __attribute__((swiftcall)) void wld_c52150(PSEUDO_X8 x8_, __int64 a1)
   else {
     v11 = (unsigned __int64)LOBYTE(f_.v45[0]) >> 1;
   }
-  v12 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)f_.v47, v10, v11);
+  v12 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)f_.v47, v10, v11);
   v13 = *v12;
   v14 = v12[1];
   *v12 = 0;
@@ -2465,7 +2468,9 @@ __attribute__((swiftcall)) void wld_c525f0(PSEUDO_X8 x8_, __int64 a1)
   else {
     v11 = (unsigned __int64)LOBYTE(v45_.v45[0]) >> 1;
   }
-  v12 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v48_.v47, v10, v11);
+  v12 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v48_.v47, v10, v11);
   v13 = *v12;
   v14 = v12[1];
   *v12 = 0;
@@ -2755,7 +2760,9 @@ __attribute__((swiftcall)) void wld_c52ad0(PSEUDO_X8 x8_, __int64 a1)
   else {
     v12 = (unsigned __int64)LOBYTE(f_.v46[0]) >> 1;
   }
-  v13 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)f_.v48, v11, v12);
+  v13 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)f_.v48, v11, v12);
   v14 = *v13;
   v15 = v13[1];
   *v13 = 0;

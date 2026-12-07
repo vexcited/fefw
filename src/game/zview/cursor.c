@@ -700,8 +700,7 @@ __int64 Cursor_f57960(__int64 a1)
         v8 = COERCE_AS(__typeof__(v8), (unsigned long long)(r_ >> 64));
         (__int64*)(unsigned long long)r_;
       });
-      GameHr_14a10d0(&v22_.v22, (__int64)v7, v8,
-                          (__int64)&GameData_1a9f09e),
+      GameHr_14a10d0(&v22_.v22, (__int64)v7, v8, (__int64)&GameData_1a9f09e),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v11 = LANES128(v22_.v22).n128_u64[1];

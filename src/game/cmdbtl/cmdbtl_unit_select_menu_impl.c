@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 game_gameui_1593d90(_QWORD, _QWORD);
 __int64 GameHr_15940f0(_QWORD, _QWORD, _QWORD);
 void game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo(_QWORD);

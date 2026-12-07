@@ -1526,8 +1526,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
         v129_.v132 = &v129_.v129;
         LANES128(v129_.v129).n128_u64[0] = (unsigned __int64)GameData_1fc5a20;
         LANES128(v129_.v129).n128_u64[1] = v97;
-        v96 = v115 +
-              (unsigned int)GameHr_a738c0(v82, (__int64)&v129_.v129, 2),
+        v96 = v115 + (unsigned int)GameHr_a738c0(v82, (__int64)&v129_.v129, 2),
         v100 = COERCE_AS(__typeof__(v100),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v104 = COERCE_AS(__typeof__(v104),

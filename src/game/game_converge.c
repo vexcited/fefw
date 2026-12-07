@@ -68,9 +68,9 @@ extern __int64* GameData_212c780;
 extern char GameData_1a9f09e;
 extern int GameData_21d8810;
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
-__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD);
+                                                  _QWORD);
+__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
+                                            _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_64aa00(_QWORD);
@@ -4473,10 +4473,9 @@ game_GameConverge_Impl_RouteInfo_ResetReceived_closure_Invoke_8f1450(__int64 a1,
 {
   __int64 v3;
 
-  return X8CALL_X0(_QWORD*,
-                   game_93c6a0((void*)(&v3),
-                                      *(_QWORD*)(*(_QWORD*)(a1 + 8) + 96LL), a2,
-                                      0, 1));
+  return X8CALL_X0(_QWORD*, game_93c6a0((void*)(&v3),
+                                        *(_QWORD*)(*(_QWORD*)(a1 + 8) + 96LL),
+                                        a2, 0, 1));
 }
 
 _QWORD*

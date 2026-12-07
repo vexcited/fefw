@@ -80,7 +80,9 @@ __int64 GameHr_17b8e80(__int64, char);
 
 __int64 GameHr_17b8f40(__int64, char);
 
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 
 __int64 GameRoutine_60a020(__int64, const char*);
 
@@ -2940,7 +2942,7 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
       v52 = *(_QWORD*)GameData_212dbb8[0];
       v53 = GameData_212ebb0[0];
       if ((GameHr_f72090(*GameData_212ebb0[0],
-                              *(_QWORD*)GameData_212dbb8[0] + 64LL) &
+                         *(_QWORD*)GameData_212dbb8[0] + 64LL) &
            1) != 0) {
         LANES128(v55).n128_u64[0] = *(_QWORD*)&v258_.v258[35];
         LODWORD(v54) = v258_.v259;
@@ -3192,9 +3194,9 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
               v215 = v99;
               v225 = v68;
               if ((game_hub_d6b220((__int64)&v253_.v253, &v235_.v235,
-                                      LANES128(v102).n128_f64[0],
-                                      LANES128(v103).n128_f64[0],
-                                      LANES128(v100).n128_f64[0]) &
+                                   LANES128(v102).n128_f64[0],
+                                   LANES128(v103).n128_f64[0],
+                                   LANES128(v100).n128_f64[0]) &
                    1) == 0) {
                 goto LABEL_76;
               }
@@ -4791,7 +4793,8 @@ game_hub_fb48a0(PSEUDO_X8 x8_, __int64 unused_int0, unsigned __int8* a1)
   *(_DWORD*)&v51_.v51[3] = 1602988005;
   v13 = (const char*)*(&GameData_1f9caf8 + *a1);
   v14 = strlen(v13);
-  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v51_.v50, v13, v14);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+      (__int64)&v51_.v50, v13, v14);
   if ((v51_.v50 & 1) != 0) {
     v15 = v51_.v53;
   }

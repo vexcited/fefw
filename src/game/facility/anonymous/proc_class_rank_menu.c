@@ -714,15 +714,14 @@ LABEL_33:
   v58_.v60 = 0;
   v58_.v58 = nullptr;
   LODWORD(v55_.v55) = 0;
-  v17 = GameHr_16bc360(
-      (__int64*)&v58_.v58, (__int64)"L_UnitInfo/L_HPGroup", (__int64)&v55_.v55);
+  v17 = GameHr_16bc360((__int64*)&v58_.v58, (__int64)"L_UnitInfo/L_HPGroup",
+                       (__int64)&v55_.v55);
   v18 = v58_.v60;
   v58_.v59 = (__int64*)v17;
   LODWORD(v55_.v55) = 0;
   if (v17 >= v58_.v60) {
-    v20 = GameHr_16bc360((__int64*)&v58_.v58,
-                              (__int64)"L_UnitInfo/L_LvGroup",
-                              (__int64)&v55_.v55);
+    v20 = GameHr_16bc360((__int64*)&v58_.v58, (__int64)"L_UnitInfo/L_LvGroup",
+                         (__int64)&v55_.v55);
     v18 = v58_.v60;
     v19 = v20;
   }

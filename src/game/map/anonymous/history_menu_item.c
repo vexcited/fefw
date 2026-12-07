@@ -836,10 +836,10 @@ __int64 HistoryMenuItem_OnSelect(__int64 a1)
   }
 
 LABEL_8:
-  GameHr_1593b00(
-      v7, *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) +
-                                         8LL * *(int*)(a1 + 84) + 1784) +
-                              12LL));
+  GameHr_1593b00(v7,
+                 *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) +
+                                                8LL * *(int*)(a1 + 84) + 1784) +
+                                     12LL));
   v8 = *(_QWORD*)(a1 + 56);
   if (v8 == 0) {
     goto LABEL_12;

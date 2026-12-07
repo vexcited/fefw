@@ -79,7 +79,7 @@ __int64 gfxa_TaskPostCharaRimlight_Impl_Impl(__int64 a1, __int64 a2)
   }
   v3 = game_g_frame_clock_ptr[0];
   game_604060(a1 + 8, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)v14_.v14);
+              (__int64)v14_.v14);
   *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v3 + 552), a1 + 8);
   if (v11_.v13 == &v11_.v11) {
     v4 = 4;

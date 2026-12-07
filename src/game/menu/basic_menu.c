@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_16e3a80(__int64 result, __int64* a2, __int64 a3,
-                            __int64 a4, char a5);
+__int64 GameHr_16e3a80(__int64 result, __int64* a2, __int64 a3, __int64 a4,
+                       char a5);
 __int64 GameRoutine_6e5a40(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8,
@@ -1188,9 +1188,9 @@ __int64 BasicMenu_16df7a0(__int64 result)
               result = (*(__int64 (**)(__int64))(*(_QWORD*)v1 + 192LL))(v1);
               if ((unsigned int)result > 0x18 ||
                   ((1 << result) & 0x1800060) == 0) {
-                result = GameHr_19eda70(
-                    v1 + 176,
-                    (*(_DWORD*)(*(_QWORD*)v6 + 952LL) & 0x1000000) != 0);
+                result =
+                    GameHr_19eda70(v1 + 176, (*(_DWORD*)(*(_QWORD*)v6 + 952LL) &
+                                              0x1000000) != 0);
               }
             }
             goto LABEL_150;
@@ -1715,8 +1715,7 @@ __int64 BasicMenu_16e1e50(__int64 a1, __int64 a2)
   if (v5 != v4) {
   LABEL_5:
     GameHr_16e3a80(v5, (__int64*)v4, (__int64)v7_.v7,
-                        (2 * __clz((unsigned __int64)((v4 - v5) >> 3))) ^ 0x7E,
-                        1);
+                   (2 * __clz((unsigned __int64)((v4 - v5) >> 3))) ^ 0x7E, 1);
   }
 LABEL_6:
   result = (__int64)v7_.v8;

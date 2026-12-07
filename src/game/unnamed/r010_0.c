@@ -59,8 +59,7 @@ unsigned __int64 strlen(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_1839f80(__int64 a1, _DWORD* a2, int a3);
 __attribute__((swiftcall)) void
-GameRoutine_190bad0_alt1(PSEUDO_X8, __int64*,
-                         __int64) __asm__("spine_190bad0");
+GameRoutine_190bad0_alt1(PSEUDO_X8, __int64*, __int64) __asm__("spine_190bad0");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*game_SpineBuildArgument_vtable[])();
 extern __int64 (*game_SpineBuildCallbackForTalk_vtable[])();

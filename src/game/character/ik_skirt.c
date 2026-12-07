@@ -39,8 +39,9 @@ extern __int128 GameData_1a82b00;
 extern __int128 GameData_1a83800;
 extern __int128 GameData_21a5670;
 extern __int128 GameData_21a6120;
-float32x4_t GameRoutine_fc6740_alt1(_QWORD*, int,
-                                    int8x16_t*) __asm__("game_character_fc6740");
+float32x4_t
+GameRoutine_fc6740_alt1(_QWORD*, int,
+                        int8x16_t*) __asm__("game_character_fc6740");
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __attribute__((swiftcall)) void IKSkirt_fc5ce0(PSEUDO_X8 x8_, __int64 a1,

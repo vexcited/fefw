@@ -773,7 +773,7 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
       if (*(_DWORD*)v30 == 895435843 & *(_WORD*)(v30 + 4) == 13874) {
         LANES128(v82).n128_u32[0] = 603384300;
         if (!GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(a1[30] + 8LL) + 344LL),
-                                0x23F6E9ECu)) {
+                           0x23F6E9ECu)) {
           goto LABEL_60;
         }
         v40 = (int*)&v82;
@@ -794,13 +794,13 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
   v81 = 989295306;
   LANES128(v82).n128_u32[0] = 989295305;
   if (GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(a1[30] + 8LL) + 344LL),
-                         0x3AF772C9u)) {
+                    0x3AF772C9u)) {
     goto LABEL_54;
   }
   v81 = 603384301;
   LANES128(v82).n128_u32[0] = 603384300;
   if (GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(a1[30] + 8LL) + 344LL),
-                         0x23F6E9ECu)) {
+                    0x23F6E9ECu)) {
     GameRoutine_fb16c0_alt1(a1 + 31, &v82),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
         v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -812,8 +812,7 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
   v41 = 603384487;
   v81 = 603384487;
   LANES128(v82).n128_u32[0] = 603384486;
-  if (GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(v75 + 8) + 344LL),
-                         0x23F6EAA6u)) {
+  if (GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(v75 + 8) + 344LL), 0x23F6EAA6u)) {
   LABEL_54:
     GameRoutine_fb16c0_alt1(a1 + 31, &v82),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),

@@ -10,7 +10,7 @@ __int64 ActionPlay_Unknown6(__int64 a1);
 float ActionPlay_Unknown5(__int64 a1)
 {
   return CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL),
-                             *(_DWORD*)(a1 + 24), -1.0, -1.0, 1.0);
+                                   *(_DWORD*)(a1 + 24), -1.0, -1.0, 1.0);
 }
 
 __int64 ActionPlay_Unknown6(__int64 a1)

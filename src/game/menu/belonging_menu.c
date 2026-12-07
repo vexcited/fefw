@@ -189,7 +189,8 @@ __int64 BelongingMenu_16ca500(__int64 a1)
       v3 = *(unsigned int*)(v4 + 4LL * (int)v3);
     }
     v5 = (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a1 + 1136LL))(a1, v3);
-    return LayoutAccessor_1562060(a1 + 952, "L_MenuItem_InfoHeader/T_Title", v5);
+    return LayoutAccessor_1562060(a1 + 952, "L_MenuItem_InfoHeader/T_Title",
+                                  v5);
   }
   return result;
 }

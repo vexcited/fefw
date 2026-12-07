@@ -10,7 +10,8 @@ __int64 SkeletalBlendCallback_Unknown2(__int64 result, __int64 a2);
 __int64* SkeletalBlendCallback_ce5120(__int64* result, _QWORD* a2);
 __attribute__((swiftcall)) void GameRoutine_d2b700(PSEUDO_X8, _QWORD);
 __int64 AnimCtrlModule_a78450(_QWORD, _QWORD);
-__int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(_QWORD, _QWORD,
+                                                           _QWORD);
 __int64 GameRoutine_c3b000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 AnimLayerCtrlModule_ce4320(_QWORD, _QWORD, _QWORD);
 __int64 AnimLayerCtrlModule_ce5320(_QWORD, _QWORD);
@@ -1025,7 +1026,8 @@ LABEL_10:
         if (v15 < 0xC) {
         LABEL_31:
           AnimCtrlModule_a78450(v14, &v18);
-          return _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(*v14, v14[1], &v19);
+          return _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(
+              *v14, v14[1], &v19);
         }
         v13 += 2;
         while (1) {

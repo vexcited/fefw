@@ -724,8 +724,8 @@ __int64 ProcMapSeqMind_Unknown18()
   else {
     v1 = 0;
   }
-  v2 = game_80e6f0(
-      *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v0), v1);
+  v2 = game_80e6f0(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v0),
+                   v1);
   return GameHr_80e800(v2);
 }
 
@@ -746,8 +746,8 @@ __int64 ProcMapSeqMind_Unknown5()
   else {
     v1 = 0;
   }
-  v2 = game_80e6f0(
-      *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v0), v1);
+  v2 = game_80e6f0(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v0),
+                   v1);
   return GameHr_80e800(v2);
 }
 

@@ -25,8 +25,7 @@ _QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
 __int64* game_820d50(int);
 __int64 GameRoutine_930b90(__int64, __int64);
-__int64 GameHr_9d1500(__int64, __int64, const char*, __int64, __int64,
-                           __int64);
+__int64 GameHr_9d1500(__int64, __int64, const char*, __int64, __int64, __int64);
 __int64 RidePool_93cd60(_QWORD*, __int64);
 __int64 RidePool_93e660(_QWORD*, _BYTE*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -178,8 +177,8 @@ __int64 game_facility_anonymous_ObeliskDepositoryRideMenuItem_ACall(_QWORD* a1)
     v51_.v51[0] = GameData_1fb7c68;
     v49_.v49[0] = GameData_1fb7c68;
     v23 = GameHr_9d1500(v6, (__int64)"MID_DepositoryMenu_Confirm",
-                             "MID_Shop_Consumption", (__int64)v38_.v38,
-                             (__int64)v51_.v51, (__int64)v49_.v49);
+                        "MID_Shop_Consumption", (__int64)v38_.v38,
+                        (__int64)v51_.v51, (__int64)v49_.v49);
     if (v49_.v50 == v49_.v49) {
       v24 = 32;
     }

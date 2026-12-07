@@ -62,8 +62,7 @@ __int64 BMapZoomOut_Unknown18(__int64* a1)
   v12 = 0.5;
   v2 = (_QWORD*)a1[20];
   if ((unsigned __int64)v2 >= a1[21]) {
-    v3 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v12, (float*)&v11,
-                                      (__int64)v9_.v9);
+    v3 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
   }
   else {
     v2[2] = GameData_200cdb0;

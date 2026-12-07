@@ -65,8 +65,7 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
 __int64 Element_1884860_alt1(__int64, __int64, __int64,
                              __int64) __asm__("Element_1884860");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -209,10 +208,8 @@ __int64 FloatingHelp_18a4560(__int64 a1, int a2)
         v19_.v37 = 8;
         v19_.v23 = -65529;
         v19_.v24 = -65528;
-        v16 =
-            (const char*)task_a4dbe0(v15, "MID_Sys_Plus", 0, &v19_.v19);
-        result = game_156c910(v14, "%s", 1,
-                                     game_util_Format("%s%d", v16, a2));
+        v16 = (const char*)task_a4dbe0(v15, "MID_Sys_Plus", 0, &v19_.v19);
+        result = game_156c910(v14, "%s", 1, game_util_Format("%s%d", v16, a2));
         if (v14 == 0) {
         LABEL_19:
           if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
@@ -922,9 +919,8 @@ void FloatingHelp_18a55a0(__int64 a1, float a2)
           v9 = 0x1.0000000000000p+2f;
         }
         if ((v8 & 1) == 0 || (*(_BYTE*)(a1 + 1092) & 1) == 0) {
-          GameHr_8123d0(),
-              v5 = COERCE_AS(__typeof__(v5),
-                             PSEUDO_REGISTER(__n128, "v0", "=w"));
+          GameHr_8123d0(), v5 = COERCE_AS(__typeof__(v5),
+                                          PSEUDO_REGISTER(__n128, "v0", "=w"));
         }
         v10_.v10 = __PAIR64__(
             COERCE_UNSIGNED_INT((float)(*(float*)(a1 + 1068) +

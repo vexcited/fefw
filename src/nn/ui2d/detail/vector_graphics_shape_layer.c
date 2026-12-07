@@ -48,15 +48,15 @@ extern __int128 GameData_1a83610;
 float nn_ui2d_5a3700(unsigned __int16*, float);
 float32x4_t nn_ui2d_detail_5a8380(float, __int64, float32x4_t*,
                                   unsigned __int16*);
-unsigned __int64* GameHr_5a3a90(unsigned __int64* result, __int64, int,
-                                     int, int, int, int);
+unsigned __int64* GameHr_5a3a90(unsigned __int64* result, __int64, int, int,
+                                int, int, int);
 void GameRoutine_5a99c0(__int64, __int64, float32x2_t*, int, __int64, float);
 void GameRoutine_5aa110(__int64, _QWORD**, _DWORD**, __int64, float32x2_t*,
                         char, int, float);
 void GameRoutine_5aa5a0(__int64, __int64, _DWORD**, __int64, __int64*,
                         float32x2_t*, char);
 void nn_ui2d_detail_5aa800(__int64, __int64, _DWORD**, _QWORD*, float32x2_t*,
-                        int8x8_t*, int8x8_t*, char);
+                           int8x8_t*, int8x8_t*, char);
 void VectorGraphicsLayer_Unknown6(__int64, __int64, float32x4_t*, float);
 void nn_ui2d_5a3500(__int64, float);
 __int64 VectorGraphicsShapeLayer_Unknown2_alt1(
@@ -81,13 +81,11 @@ __int64 VectorGraphicsShapeLayer_5aa5a0_alt1(__int64 a1, __int64 a2,
                                              _DWORD** a3, __int64 a4,
                                              __int64* a5, float32x2_t* a6,
                                              char a7);
-__int64 GameRoutine_577d40_alt1(__int64,
-                                unsigned int) __asm__("GameHr_577d40");
+__int64 GameRoutine_577d40_alt1(__int64, unsigned int) __asm__("GameHr_577d40");
 __int64 GameRoutine_5fcd30_alt1(__int64, unsigned int, unsigned int, _QWORD*,
                                 unsigned int,
                                 unsigned int) __asm__("GameHr_5fcd30");
-__int64 GameRoutine_5fd220_alt1(__int64,
-                                __int64*) __asm__("GameHr_5fd220");
+__int64 GameRoutine_5fd220_alt1(__int64, __int64*) __asm__("GameHr_5fd220");
 __int64 GameRoutine_5fd2e0_alt1(__int64, __int64) __asm__("GameHr_5fd2e0");
 __int64 GameRoutine_5fe120_alt1(__int64, unsigned int, unsigned int, _QWORD*,
                                 __int64) __asm__("GameHr_5fe120");
@@ -1598,7 +1596,8 @@ void VectorGraphicsShapeLayer_5aaae0(__int64 a1, __int64* a2, _QWORD** a3,
             v152[0] = v107;
             LANES64(v140).n64_u64[0] =
                 *(unsigned __int64*)(v20 + 8LL * (unsigned int)(v19 - 1));
-            nn_ui2d_detail_5aa800(a1, (__int64)a3, a4, a5, &v140, &v151, v152, 0),
+            nn_ui2d_detail_5aa800(a1, (__int64)a3, a4, a5, &v140, &v151, v152,
+                                  0),
                 v26 = COERCE_AS(__typeof__(v26),
                                 PSEUDO_REGISTER(float, "s1", "=w")),
                 v60 = COERCE_AS(__typeof__(v60),
@@ -1963,8 +1962,7 @@ void VectorGraphicsShapeLayer_5ab720(__int64 a1, __int64 a2, float32x2_t* a3,
       v91 = COERCE_AS(__typeof__(v91), PSEUDO_REGISTER(float, "s0", "=w"));
   if ((HIDWORD(v117) | v116[1]) != 0) {
     v114_.v115 = 0;
-    GameHr_5a3a90(v111_.v111, a2, SHIDWORD(v117), v117, v116[1], v116[0],
-                       v8),
+    GameHr_5a3a90(v111_.v111, a2, SHIDWORD(v117), v117, v116[1], v116[0], v8),
         v60 = COERCE_AS(__typeof__(v60), PSEUDO_REGISTER(float, "s0", "=w")),
         v74 = COERCE_AS(__typeof__(v74), PSEUDO_REGISTER(float, "s0", "=w")),
         v91 = COERCE_AS(__typeof__(v91), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -2829,7 +2827,7 @@ __int64* VectorGraphicsShapeLayer_5ac6c0(__int64 a1, _QWORD* a2, __int64 a3,
 
   v8 = *(_DWORD*)(a3 + 208) & ~(*(int*)(a3 + 208) >> 31);
   GameHr_5a0010((__int64)a2, a4, *(_QWORD*)(a3 + 64),
-                     *(_DWORD*)(a3 + 24LL * v8 + 88));
+                *(_DWORD*)(a3 + 24LL * v8 + 88));
   result = (__int64*)GameHr_578940(a2[23], 0);
   v10 = *(unsigned int*)(a3 + 208);
   v36 = *result;

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void game_facility_1950100(PSEUDO_X8, __int64, __int64,
-                                                    __int64, unsigned int);
+__attribute__((swiftcall)) void
+game_facility_1950100(PSEUDO_X8, __int64, __int64, __int64, unsigned int);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void game_facility_19532e0(PSEUDO_X8, _QWORD*,
@@ -663,8 +663,8 @@ __int64 game_facility_anonymous_14368c0(__int64 a1, char a2)
   LOBYTE(v46_.v47) = 0;
   v51[0] = 0;
   v51[4] = 0;
-  game_facility_1950100((void*)(&v44_.v44), (__int64)&v48_.v48, (__int64)v46_.v46,
-                      (__int64)v51, 1u);
+  game_facility_1950100((void*)(&v44_.v44), (__int64)&v48_.v48,
+                        (__int64)v46_.v46, (__int64)v51, 1u);
   if ((v48_.v48 & 1) != 0 && v48_.v50 != 0) {
     v16 = 128;
     if (*(_QWORD*)(*v5 + 200) == 0) {
@@ -1981,9 +1981,8 @@ __int64 game_facility_anonymous_19e7820()
     v127 = 56;
   }
   nn_mem_StandardAllocator_Free(*v1 + v127, (__int64)v146);
-  return GameHr_2b0((__int64)GameHr_19e20c0,
-                         (__int64)&GameData_22736a8,
-                         (__int64)&GameData_1f50948);
+  return GameHr_2b0((__int64)GameHr_19e20c0, (__int64)&GameData_22736a8,
+                    (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop

@@ -843,9 +843,8 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
       v3 = v10;
     }
     v13 = 2LL * (unsigned int)v3;
-    v14 = GameHr_68e750(
-        *(_QWORD*)(*(_QWORD*)(*GameData_212c930 + 64) +
-                   8LL * *(unsigned __int16*)(v11 + v13 + 8))),
+    v14 = GameHr_68e750(*(_QWORD*)(*(_QWORD*)(*GameData_212c930 + 64) +
+                                   8LL * *(unsigned __int16*)(v11 + v13 + 8))),
     v342 = COERCE_AS(__typeof__(v342), PSEUDO_REGISTER(float, "s1", "=w")),
     v343 = COERCE_AS(__typeof__(v343), PSEUDO_REGISTER(float, "s2", "=w")),
     v345 = COERCE_AS(__typeof__(v345), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -2059,8 +2058,8 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
         goto LABEL_251;
       }
     }
-    else if (v206 == (unsigned int)GameHr_7a83a0(v207, (v208 - v207) &
-                                                                0xFFFFFFFC)) {
+    else if (v206 ==
+             (unsigned int)GameHr_7a83a0(v207, (v208 - v207) & 0xFFFFFFFC)) {
     LABEL_251:
       v94 = 0;
       goto LABEL_282;
@@ -4170,8 +4169,8 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
                                      PSEUDO_REGISTER(float, "s1", "=w"));
                 goto LABEL_468;
               }
-              if (strcmp_plt(*(const char**)(v437 + 8),
-                                      GameData_1af737a) != 0) {
+              if (strcmp_plt(*(const char**)(v437 + 8), GameData_1af737a) !=
+                  0) {
                 v299 = "MID_Sys_NoWalkingEntry";
               }
               else {

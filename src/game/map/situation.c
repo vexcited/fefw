@@ -2,14 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameHr_718280();
 __int64 GameRoutine_7657c0(_QWORD);
 __int64 GameHr_767580(_QWORD, _QWORD);
 __int64 GameRoutine_820d50(_QWORD);
-__int64 GameHr_826e40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
+__int64 GameHr_826e40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                      _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_b86fb0(_QWORD, _QWORD, float);
@@ -154,9 +155,9 @@ _QWORD* GameVariable_826e40(__int64, unsigned int, unsigned __int64*, int, int,
                             int, int, char);
 _QWORD* GameVariable_827070(__int64, unsigned int, unsigned __int64*, __int64*,
                             int, char);
-__attribute__((swiftcall)) void
-GameRoutine_134b980_alt1(PSEUDO_X8,
-                         __int64(__fastcall*)()) __asm__("game_gmap_TroopMgr_GetEncountEnemyList");
+__attribute__((swiftcall)) void GameRoutine_134b980_alt1(
+    PSEUDO_X8,
+    __int64(__fastcall*)()) __asm__("game_gmap_TroopMgr_GetEncountEnemyList");
 __attribute__((swiftcall)) void game_gmap_13288f0(PSEUDO_X8, __int64, __int16*);
 __int64* game_820d50(int);
 __int64 GameHr_1327400(_QWORD*);

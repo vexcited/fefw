@@ -279,8 +279,8 @@ __int64 game_menu_ScoutJoinProc_RunAutoGrowthDialog_closure_Invoke(__int64 a1,
     v4 = *(_QWORD*)(v4 + 152);
   }
   game_telop_177d0e0(*(_QWORD*)(v4 + 32),
-                      *(_QWORD*)(*(_QWORD*)(a1 + 8) + 392LL),
-                      *(unsigned __int8*)(*(_QWORD*)(a1 + 8) + 498LL));
+                     *(_QWORD*)(*(_QWORD*)(a1 + 8) + 392LL),
+                     *(unsigned __int8*)(*(_QWORD*)(a1 + 8) + 498LL));
   v5 = *(_QWORD*)(a1 + 16);
   v14[0] = 9;
   v6 = game_GameModeData_instance_;

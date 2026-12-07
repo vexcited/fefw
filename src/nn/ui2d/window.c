@@ -347,8 +347,8 @@ __int64 Window_Unknown26(__int64 a1, _QWORD* a2, __int64 a3, char a4)
             v11 = 8;
             v12 = 0;
             do {
-              result = GameHr_5892c0(
-                  *(_QWORD*)(*(_QWORD*)(a1 + 272) + v11), a2);
+              result =
+                  GameHr_5892c0(*(_QWORD*)(*(_QWORD*)(a1 + 272) + v11), a2);
               v13 = v38_.v39;
               v14 = v38_.v40;
               v15 = v38_.v41;

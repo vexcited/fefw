@@ -247,7 +247,8 @@ __int64 GmapTalkMenu_Unknown85(__int64 a1)
       v3 = *(unsigned int*)(v4 + 4LL * (int)v3);
     }
     v5 = (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a1 + 1136LL))(a1, v3);
-    result = LayoutAccessor_1562060(a1 + 952, "L_MenuItem_InfoHeader/T_Title", v5);
+    result =
+        LayoutAccessor_1562060(a1 + 952, "L_MenuItem_InfoHeader/T_Title", v5);
   }
   *(_DWORD*)(*(_QWORD*)(GameData_21f1668 + 8) + 5856LL) &= ~0x40u;
   return result;

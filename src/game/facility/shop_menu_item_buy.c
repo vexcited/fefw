@@ -2,8 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 GameHr_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_1866c80(__int64);
 __int64 GameRoutine_18674a0(__int64*, __int64, __int64);
 __int64 GameRoutine_1867b40(__int64, __int64);

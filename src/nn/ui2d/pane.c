@@ -2563,8 +2563,7 @@ __int64 Pane_590fe0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
         v67 = 1;
         v63 = GameRoutine_57d040(a5, a4, 1263747405, 1, (__int64)&v67);
         *(_QWORD*)(a1 + 536) = v63;
-        v41 = GameHr_59ed60(*(int**)(v63 + 56), 1263747405, 1,
-                                 (__int64)&v67);
+        v41 = GameHr_59ed60(*(int**)(v63 + 56), 1263747405, 1, (__int64)&v67);
         *(_DWORD*)(a1 + 544) = v41;
         goto LABEL_54;
       }

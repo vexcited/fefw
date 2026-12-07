@@ -13,9 +13,8 @@ __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1);
 __int64
 game_gmap_GmapShopGuideTopMenu_HasShopGuide_lambda0_Invoke(__int64 result,
                                                            __int64 a2);
-__int64
-GameRoutine_1902180_alt1(__int64,
-                         unsigned __int8) __asm__("GameHr_1902180");
+__int64 GameRoutine_1902180_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1902180");
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 Impl_13262e0_alt1(__int64) __asm__("Impl_13262e0");

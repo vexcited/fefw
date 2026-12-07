@@ -21,10 +21,9 @@ __int64 LightActor_Destructor(_QWORD* a1);
 __int64 LightActor_180c220(__int64 result, _QWORD* a2, char a3);
 __int64 LightActor_Unknown7(_QWORD* a1);
 __int64 LightActor_Unknown8(__int64 result, __int64 a2);
-__attribute__((swiftcall)) void game_cutscene_17fd670(PSEUDO_X8, _QWORD*,
-                                                    unsigned int, unsigned int,
-                                                    float32x2_t*, float32x4_t*,
-                                                    char);
+__attribute__((swiftcall)) void
+game_cutscene_17fd670(PSEUDO_X8, _QWORD*, unsigned int, unsigned int,
+                      float32x2_t*, float32x4_t*, char);
 __int64 game_cutscene_17fb660(__int64 result, _OWORD*, float, float);
 __int64 GameHr_17fdec0(_QWORD, _QWORD, float);
 __int64 GameHr_17fe060(_QWORD, _QWORD);
@@ -40,10 +39,8 @@ float task_618640(int a1, float result, float a3, float a4, float a5);
 float PostEffectActor_17fb700(_QWORD, _QWORD);
 __int64 LightActor_Unknown4(float32x4_t* a1, double a2, float a3);
 __int64 LightActor_Unknown5(__int64 result, float a2);
-__int64 GameRoutine_17fe060_alt1(__int64,
-                                 _QWORD*) __asm__("GameHr_17fe060");
-__int64 GameRoutine_17fe700_alt1(__int64,
-                                 _QWORD*) __asm__("GameHr_17fe700");
+__int64 GameRoutine_17fe060_alt1(__int64, _QWORD*) __asm__("GameHr_17fe060");
+__int64 GameRoutine_17fe700_alt1(__int64, _QWORD*) __asm__("GameHr_17fe700");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -1450,7 +1447,7 @@ LABEL_11:
                 v158 = v32_.val[1];
                 v160 = v32_.val[0];
                 game_cutscene_17fb660((__int64)&v163_.v163, (_OWORD*)(v29 + 64),
-                                    *(float*)(v29 + 8), a3);
+                                      *(float*)(v29 + 8), a3);
                 a1[2] = vaddq_f32(v160, vmulq_n_f32(vsubq_f32(v158, v160),
                                                     *(float*)&v163_.v166));
               }
@@ -1514,8 +1511,7 @@ LABEL_11:
                       v39 = GameData_1c0b528[v36 - 1];
                     }
                     LODWORD(v34) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v35 = task_618640(v39, 0.0, 1.0, v37,
-                                             *((float*)&v34 + 1));
+                    v35 = task_618640(v39, 0.0, 1.0, v37, *((float*)&v34 + 1));
                     v26 = v159;
                     v23 = v161;
                     v21 = v38;
@@ -1573,8 +1569,7 @@ LABEL_11:
                       v53 = GameData_1c0b528[v52];
                     }
                     LODWORD(v48) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v49 = task_618640(v53, 0.0, 1.0, v51,
-                                             *((float*)&v48 + 1));
+                    v49 = task_618640(v53, 0.0, 1.0, v51, *((float*)&v48 + 1));
                   }
                 }
               }
@@ -1628,8 +1623,7 @@ LABEL_11:
                       v67 = GameData_1c0b528[v66];
                     }
                     LODWORD(v62) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v63 = task_618640(v67, 0.0, 1.0, v65,
-                                             *((float*)&v62 + 1));
+                    v63 = task_618640(v67, 0.0, 1.0, v65, *((float*)&v62 + 1));
                   }
                 }
               }
@@ -1685,8 +1679,7 @@ LABEL_11:
                       v82 = GameData_1c0b528[v81];
                     }
                     LODWORD(v77) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v78 = task_618640(v82, 0.0, 1.0, v80,
-                                             *((float*)&v77 + 1));
+                    v78 = task_618640(v82, 0.0, 1.0, v80, *((float*)&v77 + 1));
                   }
                 }
               }
@@ -1742,8 +1735,7 @@ LABEL_11:
                       v96 = GameData_1c0b528[v95];
                     }
                     LODWORD(v91) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v92 = task_618640(v96, 0.0, 1.0, v94,
-                                             *((float*)&v91 + 1));
+                    v92 = task_618640(v96, 0.0, 1.0, v94, *((float*)&v91 + 1));
                   }
                 }
               }
@@ -1797,8 +1789,8 @@ LABEL_11:
                       v110 = GameData_1c0b528[v109];
                     }
                     LODWORD(v105) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v106 = task_618640(v110, 0.0, 1.0, v108,
-                                              *((float*)&v105 + 1));
+                    v106 =
+                        task_618640(v110, 0.0, 1.0, v108, *((float*)&v105 + 1));
                   }
                 }
               }
@@ -1881,8 +1873,8 @@ LABEL_11:
                       v131 = GameData_1c0b528[v130];
                     }
                     LODWORD(v126) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v127 = task_618640(v131, 0.0, 1.0, v129,
-                                              *((float*)&v126 + 1));
+                    v127 =
+                        task_618640(v131, 0.0, 1.0, v129, *((float*)&v126 + 1));
                   }
                 }
               }
@@ -1936,8 +1928,8 @@ LABEL_11:
                       v145 = GameData_1c0b528[v144];
                     }
                     LODWORD(v140) = COERCE_UNSIGNED_INT((float)(1.0));
-                    v141 = task_618640(v145, 0.0, 1.0, v143,
-                                              *((float*)&v140 + 1));
+                    v141 =
+                        task_618640(v145, 0.0, 1.0, v143, *((float*)&v140 + 1));
                   }
                 }
               }
@@ -2104,7 +2096,7 @@ __int64 LightActor_Unknown5(__int64 result, float a2)
               LANES128(v42).n128_u64[0] = LANES64(v8[14]).n64_u64[0];
               LANES128(v42).n128_u64[1] = v16;
               game_cutscene_17fd670((void*)(&v29_.v29), v9, v12, v14, v43, &v42,
-                                  v15);
+                                    v15);
               v7 = v13;
             }
             if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),

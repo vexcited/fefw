@@ -25,8 +25,8 @@ __int64 GameRoutine_15621a0(_QWORD, _QWORD);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 GameRoutine_1567590(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 game_gmap_anonymous_168c0a0(__int64 result, _QWORD*, unsigned __int64, __int64,
-                            signed __int64);
+__int64 game_gmap_anonymous_168c0a0(__int64 result, _QWORD*, unsigned __int64,
+                                    __int64, signed __int64);
 __int64 game_gmap_anonymous_1690120(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 game_menu_16e4480(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -47,10 +47,12 @@ void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
 __int64 GameHr_6ed030(_QWORD);
 __int64 GameRoutine_7a7dc0(const char*, ...);
 __int64 GameRoutine_7fb7c0(_QWORD);
-bool GameRoutine_1690120_alt1(_DWORD*, int*) __asm__("game_gmap_anonymous_1690120");
+bool GameRoutine_1690120_alt1(_DWORD*,
+                              int*) __asm__("game_gmap_anonymous_1690120");
 __int64 GameHr_168f760(__int64 result, int* a2, __int64 a3, char a4);
-__int64 GameRoutine_168c0a0_alt1(__int64 result, _QWORD*, __int64, __int64,
-                                 __int64) __asm__("game_gmap_anonymous_168c0a0");
+__int64
+GameRoutine_168c0a0_alt1(__int64 result, _QWORD*, __int64, __int64,
+                         __int64) __asm__("game_gmap_anonymous_168c0a0");
 __int64 GameHr_168c360(__int64 result, _QWORD* a2, unsigned __int64 a3,
                        _QWORD* a4);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -1420,8 +1422,7 @@ LABEL_2:
       game_menu_16e4480(v9, &v9[(unsigned __int64)v11 >> 1], v94, a3);
       game_menu_16e4480(v9 + 1, v12 - 1, v92, a3);
       game_menu_16e4480(v9 + 2, v12 + 1, v91, a3);
-      game_menu_16e4480(v12 - 1, &v9[(unsigned __int64)v11 >> 1], v12 + 1,
-                          a3);
+      game_menu_16e4480(v12 - 1, &v9[(unsigned __int64)v11 >> 1], v12 + 1, a3);
       v13 = *v9;
       *v9 = *v12;
       *v12 = v13;
@@ -1696,8 +1697,7 @@ __int64 GameHr_1756900(__int64 a1, __int64* a2)
   GameHr_1753970(v5, 5);
   *v5 = GameData_20baba8;
   v5[22] = GameData_20bb018;
-  result =
-      ProcInst_657850(v5, GameData_212c730, "IndividualResultMenu", 1, a1);
+  result = ProcInst_657850(v5, GameData_212c730, "IndividualResultMenu", 1, a1);
   v8 = *a2;
   v7 = a2[1];
   if (v8 != v7) {

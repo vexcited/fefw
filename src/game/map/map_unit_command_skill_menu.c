@@ -98,7 +98,8 @@ _QWORD* ui_LayoutAccessor_Setup_155dea0_alt1(_QWORD*, _QWORD*, __int64) __asm__(
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 __int64 BelongingMenu_16ca580_alt1(__int64) __asm__("BelongingMenu_16ca580");
-__int64 GameRoutine_16ca2e0_alt1(__int64*) __asm__("game_menu_BelongingMenu_OnInit");
+__int64
+GameRoutine_16ca2e0_alt1(__int64*) __asm__("game_menu_BelongingMenu_OnInit");
 __int64 LayoutAccessor_155e140_alt1(__int64*) __asm__("LayoutAccessor_155e140");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
@@ -440,7 +441,9 @@ __int64 MapUnitCommandSkillMenu_Unknown114(__int64 a1)
        (*(_BYTE*)(*(_QWORD*)GameData_212d8b0[0] + 256LL) & 1) == 0) &&
       (GameData_21cd128 == 0 || *(_QWORD*)(GameData_21cd128 + 96) ==
                                     *(_QWORD*)(GameData_21cd128 + 88)) &&
-      (v3[0] = 0, v3[1] = 0, (game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(a1, v3) & 1) != 0)) {
+      (v3[0] = 0, v3[1] = 0,
+       (game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(a1, v3) & 1) !=
+           0)) {
     return 13;
   }
   else {

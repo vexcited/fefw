@@ -125,23 +125,33 @@ __int64 _ZN2nn2os17ConvertToTimeSpanENS0_4TickE_plt(_QWORD);
 __int64 memchr_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 strcmp_plt(_QWORD, _QWORD);
-__int64 _ZN2nn2os20InitializeTimerEventEPNS0_14TimerEventTypeENS0_14EventClearModeE_plt(_QWORD, _QWORD);
+__int64
+    _ZN2nn2os20InitializeTimerEventEPNS0_14TimerEventTypeENS0_14EventClearModeE_plt(
+        _QWORD, _QWORD);
 __int64 _ZN2nn2os18FinalizeTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
 __int64 _ZN2nn2os14WaitTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
 __int64 _ZN2nn2os13FinalizeMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
-__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN2nn2os22StartOneShotTimerEventEPNS0_14TimerEventTypeENS_8TimeSpanE_plt(_QWORD, _QWORD);
-__int64 _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(_QWORD, _QWORD,
+                                                          _QWORD);
+__int64
+    _ZN2nn2os22StartOneShotTimerEventEPNS0_14TimerEventTypeENS_8TimeSpanE_plt(
+        _QWORD, _QWORD);
+__int64
+    _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os14WaitLightEventEPNS0_14LightEventTypeE_plt(_QWORD);
 __int64 _ZN2nn2os16SignalLightEventEPNS0_14LightEventTypeE_plt(_QWORD);
-__int64 _ZN2nn2os12CreateThreadEPNS0_10ThreadTypeEPFvPvES3_S3_mii_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os12CreateThreadEPNS0_10ThreadTypeEPFvPvES3_S3_mii_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+    _QWORD);
 __int64 _ZN2nn2os13SetThreadNameEPNS0_10ThreadTypeEPKc_plt(_QWORD, _QWORD);
 __int64 _ZN2nn2os11StartThreadEPNS0_10ThreadTypeE_plt(_QWORD);
 __int64 _ZN2nn2os15ClearLightEventEPNS0_14LightEventTypeE_plt(_QWORD);
-__int64 _ZN2nn2os19InitializeSemaphoreEPNS0_13SemaphoreTypeEii_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn2os19InitializeSemaphoreEPNS0_13SemaphoreTypeEii_plt(_QWORD,
+                                                                   _QWORD,
+                                                                   _QWORD);
 __int64 _ZN2nn2os16AcquireSemaphoreEPNS0_13SemaphoreTypeE_plt(_QWORD);
 __int64 _ZN2nn2os17FinalizeSemaphoreEPNS0_13SemaphoreTypeE_plt(_QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
@@ -170,7 +180,8 @@ __int64 GameRoutine_1c1430(_QWORD);
 __int64 GameRoutine_1c43e0(_QWORD, _QWORD);
 __int64 GameRoutine_1cb640(_QWORD, _QWORD);
 __int64 GameRoutine_1ccb60(_QWORD, _QWORD, _QWORD);
-__int64 angelscript_fork_angelscript_source_1cf860(__int64, __int64, unsigned int);
+__int64 angelscript_fork_angelscript_source_1cf860(__int64, __int64,
+                                                   unsigned int);
 __int64 GameRoutine_1d23e0(_QWORD, _QWORD);
 __int64 GameRoutine_1d63f0(_QWORD, _QWORD);
 __int64 GameRoutine_1d6760(_QWORD, _QWORD, _QWORD);
@@ -806,7 +817,9 @@ __int64 GameHr_17a590(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 232) = 0;
   *(_QWORD*)a1 = v3 + 2;
   *(_QWORD*)(a1 + 8) = a2;
-  result = _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(a1 + 240, 0, 0);
+  result =
+      _ZN2nn2os20InitializeLightEventEPNS0_14LightEventTypeEbNS0_14EventClearModeE_plt(
+          a1 + 240, 0, 0);
   *(_QWORD*)(a1 + 256) = 0;
   *(_DWORD*)(a1 + 264) = 0x2000;
   *(_QWORD*)(a1 + 272) = 0;
@@ -917,7 +930,9 @@ __int64 GameHr_17a9c0(__int64 a1)
   unsigned __int64 v14;
   _BYTE v15[64];
 
-  v2 = _ZN2nn2os20InitializeTimerEventEPNS0_14TimerEventTypeENS0_14EventClearModeE_plt(v15, 1);
+  v2 =
+      _ZN2nn2os20InitializeTimerEventEPNS0_14TimerEventTypeENS0_14EventClearModeE_plt(
+          v15, 1);
   SystemTickEv = _ZN2nn2os13GetSystemTickEv_plt(v2);
   if ((*(_BYTE*)(a1 + 192) & 1) == 0) {
     v5 = SystemTickEv;
@@ -955,7 +970,8 @@ __int64 GameHr_17a9c0(__int64 a1)
           v6 += 5000;
         } while (v14 >> 4 > 0x270);
       }
-      _ZN2nn2os22StartOneShotTimerEventEPNS0_14TimerEventTypeENS_8TimeSpanE_plt(v15, 2500000);
+      _ZN2nn2os22StartOneShotTimerEventEPNS0_14TimerEventTypeENS_8TimeSpanE_plt(
+          v15, 2500000);
       SystemTickEv = _ZN2nn2os14WaitTimerEventEPNS0_14TimerEventTypeE_plt(v15);
     } while (*(_BYTE*)(a1 + 192) != 1);
   }
@@ -977,8 +993,11 @@ __int64 GameHr_17ab20(__int64 a1)
   result = _ZN2nn2fs26SetPriorityOnCurrentThreadENS0_8PriorityE_plt(0);
   if ((*(_BYTE*)(a1 + 216) & 1) == 0) {
     _ZN2nn2os14WaitLightEventEPNS0_14LightEventTypeE_plt(a1 + 240);
-    for (result = _ZN2nn2os15ClearLightEventEPNS0_14LightEventTypeE_plt(a1 + 240); (*(_BYTE*)(a1 + 216) & 1) == 0;
-         result = _ZN2nn2os15ClearLightEventEPNS0_14LightEventTypeE_plt(a1 + 240)) {
+    for (result =
+             _ZN2nn2os15ClearLightEventEPNS0_14LightEventTypeE_plt(a1 + 240);
+         (*(_BYTE*)(a1 + 216) & 1) == 0;
+         result =
+             _ZN2nn2os15ClearLightEventEPNS0_14LightEventTypeE_plt(a1 + 240)) {
       if (*(_BYTE*)(a1 + 16) == 1) {
         _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(&GameData_2199bb0);
         v4 = *(_QWORD*)(a1 + 32);
@@ -1285,7 +1304,7 @@ __int64 GameHr_17afe0(__int64 result, float a2)
           }
           v16 = (int)(float)((float)(a2 * (float)v14) / 1000.0);
           if ((MixBuffer_17d940(*(_QWORD*)(v3 + 24), v16, 6,
-                                  *(unsigned int*)(v3 + 20)) &
+                                *(unsigned int*)(v3 + 20)) &
                1) != 0) {
             v18 = *(_QWORD*)(v3 + 32);
             v17 = *(_QWORD*)(v3 + 40);
@@ -1295,7 +1314,7 @@ __int64 GameHr_17afe0(__int64 result, float a2)
                 v20 = *(_QWORD*)(v18 + 8 * v19);
                 if (v20 != 0) {
                   MixBuffer_17da60(*(_QWORD*)(v3 + 24), v20, v16, 6,
-                                     *(unsigned int*)(v3 + 20));
+                                   *(unsigned int*)(v3 + 20));
                   v18 = *(_QWORD*)(v3 + 32);
                   v17 = *(_QWORD*)(v3 + 40);
                 }
@@ -1306,14 +1325,14 @@ __int64 GameHr_17afe0(__int64 result, float a2)
           }
           MixBuffer_17e320(*(_QWORD*)(v3 + 24), 6);
           MixBuffer_17e680(*(_QWORD*)(v3 + 24), v6, 0, v16,
-                             *(unsigned int*)(v3 + 96));
+                           *(unsigned int*)(v3 + 96));
           v21 = GameRoutine_17b320(v3 + 128);
           if (v21 != 0) {
             v22 = v21;
             if (((*(__int64 (**)(__int64))(*(_QWORD*)v21 + 160LL))(v21) & 1) ==
                 0) {
               MixBuffer_17e680(*(_QWORD*)(v3 + 24), v22, 1, v16,
-                                 *(unsigned int*)(v3 + 120));
+                               *(unsigned int*)(v3 + 120));
             }
           }
           v23 = GameRoutine_17b320(v3 + 152);
@@ -1322,7 +1341,7 @@ __int64 GameHr_17afe0(__int64 result, float a2)
             if (((*(__int64 (**)(__int64))(*(_QWORD*)v23 + 160LL))(v23) & 1) ==
                 0) {
               MixBuffer_17e680(*(_QWORD*)(v3 + 24), v24, 2, v16,
-                                 *(unsigned int*)(v3 + 144));
+                               *(unsigned int*)(v3 + 144));
             }
           }
           v25 = GameRoutine_17b320(v3 + 176);
@@ -1331,7 +1350,7 @@ __int64 GameHr_17afe0(__int64 result, float a2)
             if (((*(__int64 (**)(__int64))(*(_QWORD*)v25 + 160LL))(v25) & 1) ==
                 0) {
               MixBuffer_17e680(*(_QWORD*)(v3 + 24), v26, 3, v16,
-                                 *(unsigned int*)(v3 + 168));
+                               *(unsigned int*)(v3 + 168));
             }
           }
           v7 = (*(__int64 (**)(__int64))(*(_QWORD*)v6 + 208LL))(v6);
@@ -3946,7 +3965,8 @@ __int64 GameHr_2617a0(__int64 a1)
   *(_QWORD*)(a1 + 16) = 0;
   *(_DWORD*)(a1 + 24) = 0;
   _ZN2nn2os15InitializeMutexEPNS0_9MutexTypeEbi_plt(a1, 0, 0);
-  return _ZN2nn2os19InitializeSemaphoreEPNS0_13SemaphoreTypeEii_plt(a1 + 32, 10, 10);
+  return _ZN2nn2os19InitializeSemaphoreEPNS0_13SemaphoreTypeEii_plt(a1 + 32, 10,
+                                                                    10);
 }
 
 __int64 GameHr_2617f0(__int64 a1)

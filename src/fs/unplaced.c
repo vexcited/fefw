@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _WORD* GameHr_63c850(_WORD*, unsigned int);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 _ZNSt3__16localeaSERKS0__plt(_QWORD, _QWORD);
 __int64 GameHr_608f60(__int64, _BYTE*, __int64, char);
 __int64 GameRoutine_631ae0(__int64, __int64, __int64, __int64);
@@ -14,19 +16,18 @@ __int64 fs_637ec0(__int64, __int64, __int64);
 __int64 GameRoutine_638520(__int64**, _QWORD*);
 __int64 GameRoutine_639590(__int64 result, char, __int64, int);
 __int64 GameRoutine_639910(char*, _QWORD*);
-__int64 GameHr_639a90(unsigned int, __int64, unsigned __int64,
-                           unsigned __int64, char);
+__int64 GameHr_639a90(unsigned int, __int64, unsigned __int64, unsigned __int64,
+                      char);
 __int64 GameRoutine_639be0(char*, unsigned __int64, __int64, __int64,
                            unsigned __int64);
 __int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
-                           unsigned __int64, __int64);
+                      unsigned __int64, __int64);
 __int64 GameHr_63aac0(__int64, unsigned int, unsigned __int8);
 __int64 GameHr_63ae50(__int64, unsigned int, unsigned __int8);
 __int64 GameHr_63c7e0(unsigned int, unsigned int);
 __int64 GameHr_63d030(__int64, __int64, __int64, __int64, __int64);
 __int64 GameHr_63da40(unsigned __int64, unsigned int);
-__int64 GameHr_63dc10(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
+__int64 GameHr_63dc10(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_9b3b00(__int64*);
 __int64 Manager_643620(__int64 result, __int64*, __int64, char);
 __int64 Manager_644a20(__int64 result, __int64*, __int64, char);
@@ -91,7 +92,7 @@ extern char GameData_1b35a24[905];
 extern unsigned int GameData_1b359fc[10];
 unsigned __int64 game_unnamed_18d7a10(__int64, __int64, int);
 unsigned __int64 GameHr_631dd0(unsigned __int64, unsigned __int64,
-                                    unsigned __int64, unsigned __int64);
+                               unsigned __int64, unsigned __int64);
 unsigned __int64 Manager_6326c0(__int64*, __int64);
 unsigned __int8* GameRoutine_638380(unsigned __int8* result, unsigned __int8*,
                                     __int64);
@@ -1028,8 +1029,7 @@ bool fs_636840(_BYTE** a1)
       v51_.v51[1] = a1;
       v51_.v51[2] = a1 + 2;
       if ((v26 & 1) == 0 ||
-          (fs_637ec0((__int64)v51_.v51, (__int64)"Contents", 8) & 1) ==
-              0) {
+          (fs_637ec0((__int64)v51_.v51, (__int64)"Contents", 8) & 1) == 0) {
         v27 = *((_QWORD*)v1 + 594);
         v28 = *(_QWORD**)(v27 + 64);
         v29 = *(_QWORD**)(v27 + 72);
@@ -1788,7 +1788,9 @@ __attribute__((swiftcall)) void fs_639720(PSEUDO_X8 x8_, __int64 a1, __int64 a2)
   __int64 v10;
 
   v6 = strlen(a2);
-  result = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, a2, v6);
+  result = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          a1, a2, v6);
   v8 = *result;
   v9 = result[1];
   *result = 0;
@@ -3235,8 +3237,8 @@ __int64 fs_63cee0(__int64 a1, __int64 a2)
     else {
       v12 = -a2;
     }
-    result = GameHr_63d030(v12, (__int64)v7, v9, v8,
-                                (unsigned __int64)a2 >> 63),
+    result =
+        GameHr_63d030(v12, (__int64)v7, v9, v8, (unsigned __int64)a2 >> 63),
     v8 = COERCE_AS(__typeof__(v8),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }

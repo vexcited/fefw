@@ -17,8 +17,8 @@ _QWORD* nn_ui2d_58a150(_QWORD* result, __int64, float32x4_t*, float*, __int64,
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 Material_58a8a0(__int64 result, __int64, __int64, signed int);
 __int64 nn_ui2d_589ac0(__int64 result, __int64 a2, float32x4_t* a3, float* a4);
-float GameHr_58ac80(__int64, __int64, float, float, float, double, float,
-                         float, float);
+float GameHr_58ac80(__int64, __int64, float, float, float, double, float, float,
+                    float);
 float nn_ui2d_589760(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
                      _DWORD* a5, _DWORD* a6, float a7, float a8, float a9,
                      double a10, float a11, float a12, float a13);
@@ -593,7 +593,7 @@ __int64 nn_ui2d_589ac0(__int64 result, __int64 a2, float32x4_t* a3, float* a4)
       v76 = (v6 >> 4) & 3;
     }
     result = memset_plt((__int64)&v78_.v78 + 4 * v76, 0,
-                                 (unsigned int)(4 * (2 - v13) + 4));
+                        (unsigned int)(4 * (2 - v13) + 4));
   LABEL_43:
     v77 = *(_QWORD*)(*(_QWORD*)(a2 + 200) + 56LL) + *(unsigned int*)(v11 + 48);
     *(_QWORD*)(v77 + 544) = v78_.v78;

@@ -496,7 +496,7 @@ __int64 game_anonymous_8b7c60(__int64* a1)
     a1 = v1;
   }
   return GameHr_174aa80((__int64)a1, a1[21], a1[22], a1 + 23,
-                             (__int64*)((char*)a1 + 206));
+                        (__int64*)((char*)a1 + 206));
 }
 
 __int64 game_anonymous_8b7df0(__int64 a1) { return game_facility_14686c0(a1); }

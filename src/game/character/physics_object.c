@@ -12,10 +12,9 @@ __n128
 PhysicsObject_Destructor_alt1(_QWORD* a1) __asm__("PhysicsObject_Destructor");
 __int64 PhysicsObject_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "PhysicsObject_DeletingDestructor");
-__attribute__((swiftcall)) void CharacterSound_1096110(PSEUDO_X8, __int64 result,
-                                                    unsigned __int8*,
-                                                    const char*, __int64,
-                                                    long double);
+__attribute__((swiftcall)) void
+CharacterSound_1096110(PSEUDO_X8, __int64 result, unsigned __int8*, const char*,
+                       __int64, long double);
 __int64 GameHr_10fa840(_QWORD);
 __int64 game_14a0820(_QWORD);
 __int64 GameHr_2b0(_QWORD, __int64, __int64);
@@ -52,8 +51,7 @@ void game_character_PhysicsObject_PhysicsObject_lambda0_Invoke_alt1(
 __attribute__((swiftcall)) void
 GameRoutine_1096110_alt1(PSEUDO_X8, __int64, const char*, const char*,
                          int8x16_t*, float) __asm__("CharacterSound_1096110");
-__int64
-GameRoutine_10fa840_alt1(unsigned __int64*) __asm__("GameHr_10fa840");
+__int64 GameRoutine_10fa840_alt1(unsigned __int64*) __asm__("GameHr_10fa840");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -127,7 +125,7 @@ __int64 PhysicsObject_10f9fe0(__int64 result, _OWORD* a2)
                   (_UNKNOWN*)1065353216;
               game_14a0820(GameData_212c838);
               GameHr_2b0(GameData_212c848[0], (__int64)GameData_212c838,
-                              (__int64)&GameData_1f50948);
+                         (__int64)&GameData_1f50948);
               __cxa_guard_release(GameData_212c840);
               v9 = GameData_212c838;
             }
@@ -210,7 +208,7 @@ __int64 PhysicsObject_10fa1a0(__int64 result, _OWORD* a2)
                   (_UNKNOWN*)1065353216;
               game_14a0820(GameData_212c838);
               GameHr_2b0(GameData_212c848[0], (__int64)GameData_212c838,
-                              (__int64)&GameData_1f50948);
+                         (__int64)&GameData_1f50948);
               __cxa_guard_release(GameData_212c840);
               v9 = GameData_212c838;
             }
@@ -414,7 +412,7 @@ _QWORD* PhysicsObject_10fa360(_QWORD* result, float32x4_t* a2)
                   (_UNKNOWN*)1065353216;
               game_14a0820(GameData_212c838);
               GameHr_2b0(GameData_212c848[0], (__int64)GameData_212c838,
-                              (__int64)&GameData_1f50948);
+                         (__int64)&GameData_1f50948);
               __cxa_guard_release(GameData_212c840);
               v27 = v57;
               v35 = GameData_212c838;

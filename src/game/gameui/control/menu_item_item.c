@@ -115,8 +115,7 @@ extern __int64* GameData_212d890[2];
 void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
 __int64 MenuItemItem_189f990(__int64 result);
 _QWORD* MenuItemItem_189fcb0(__int64 a1);
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameHr_576600");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

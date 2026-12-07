@@ -256,7 +256,7 @@ __int64 ProcChallengeBegin_fc3520(_QWORD* a1)
   nn_mem_StandardAllocator_Free_alt1(*v2 + v9, v3);
   v10 = GameData_212c6a0[0];
   GameHr_6b7aa0(*(_QWORD*)GameData_212c6a0[0] + 232LL, (__int64*)v5,
-                     (__int64*)(v5 + 48), 2u);
+                (__int64*)(v5 + 48), 2u);
   if ((*(_BYTE*)(v5 + 24) & 1) != 0) {
     v11 = *(_QWORD*)(v5 + 40);
     if (v11 != 0) {

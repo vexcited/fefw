@@ -59,9 +59,8 @@ _BYTE* MapPanelRage_f1a700_alt1(__int64*,
                                 __int64) __asm__("MapPanelRage_f1a700");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
                                  __int64*) __asm__("GameHr_64dfe0");
-__int64*
-GameRoutine_f155c0_alt1(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameHr_f155c0");
+__int64* GameRoutine_f155c0_alt1(__int64* result, char*, char*,
+                                 unsigned __int64) __asm__("GameHr_f155c0");
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");

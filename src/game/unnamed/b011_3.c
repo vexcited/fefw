@@ -198,7 +198,8 @@ __int64 GameHr_da7580(__int64 a1)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v6 = 56;
     }
-    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v6, v1);
+    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v6,
+                                              v1);
   }
   v7 = *(_QWORD*)(GameData_21c9608 + 328);
   if ((v7 & 0x10) != 0) {

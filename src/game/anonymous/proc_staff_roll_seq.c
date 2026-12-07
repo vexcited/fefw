@@ -59,8 +59,7 @@ __int64 ProcStaffRollSeq_19c14a0(__int64* a1, __int64 a2, const char* a3,
                                  float a4);
 __int64 ProcStaffRollSeq_19c16a0(__int64 a1, __int64 a2, const char* a3,
                                  const char* a4, const char* a5, float a6);
-__int64* GameRoutine_6380e0_alt1(__int64,
-                                 __int64**) __asm__("GameHr_6380e0");
+__int64* GameRoutine_6380e0_alt1(__int64, __int64**) __asm__("GameHr_6380e0");
 __int64 GameHr_a360a0(__int64 result, __int64);
 __int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameHr_1553220");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");

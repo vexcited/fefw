@@ -30,12 +30,10 @@ void __attribute__((noreturn)) GameRoutine_1098c40(void);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 __int64 CombatCamera_10988a0_alt1(__int64* a1, int* a2, __int64* a3, __int64 a4,
                                   __n128 a5) __asm__("CombatCamera_10988a0");
-__attribute__((swiftcall)) void game_109da60(PSEUDO_X8, _QWORD, _QWORD,
-                                                    float);
+__attribute__((swiftcall)) void game_109da60(PSEUDO_X8, _QWORD, _QWORD, float);
 __int64 CharacterSelfie_10a6b90(void);
 __int64 CombatCamera_1097e40_alt1(_QWORD) __asm__("CombatCamera_1097e40");
-__int64 GameRoutine_1096780_alt1(__int64, float*,
-                                 char) __asm__("game_1096780");
+__int64 GameRoutine_1096780_alt1(__int64, float*, char) __asm__("game_1096780");
 __int64 kaneko_disposable_10ac700(_QWORD, _QWORD, float);
 __int64 game_10be5c0(_QWORD);
 __int64 game_10bfbf0(_QWORD);

@@ -26,10 +26,8 @@ __int64 WarpChip_1126c40_alt1(_QWORD, _QWORD,
 __int64 WarpChip_1126960(__int64 result, __int64* a2, int a3, int a4);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64* GameRoutine_1126110_alt1(__int64,
-                                  __int64**) __asm__("GameHr_1126110");
-__int64* GameRoutine_1126210_alt1(__int64,
-                                  __int64**) __asm__("GameHr_1126210");
+__int64* GameRoutine_1126110_alt1(__int64, __int64**) __asm__("GameHr_1126110");
+__int64* GameRoutine_1126210_alt1(__int64, __int64**) __asm__("GameHr_1126210");
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 WarpArrow_Update(float32x2_t*, __int64*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

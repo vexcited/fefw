@@ -336,8 +336,7 @@ __int64 AnimatorEx_Unknown3(__int64 result, float a2)
       result = v5;
       if (v6 == 2) {
         v12 = (float)(unsigned __int16)GameHr_56e670(v5);
-        v4 =
-            (float)((float)(unsigned __int16)GameHr_56e670(v5) - v4) + v12;
+        v4 = (float)((float)(unsigned __int16)GameHr_56e670(v5) - v4) + v12;
         *(float*)(v5 + 60) = -v2;
       }
       else {

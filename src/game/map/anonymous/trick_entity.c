@@ -296,7 +296,8 @@ __int64 game_map_anonymous_TrickEntity_TryRepair(__int64 a1, __int64 a2,
   (*(void (**)(__int64))(*v11_.v12 + v10))((__int64)v11_.v12);
 LABEL_10:
   if (GameData_21d9958 == 0) {
-    llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
+    llvm_libcxx_21_libcxx_include___functional_7d5160(
+        *(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
     if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
         (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
       *(_DWORD*)(GameData_22400f8 + 12) |= 0x402u;
@@ -4067,7 +4068,8 @@ _QWORD* game_map_anonymous_TrickEntity_TryCancel(_QWORD* result, int a2,
     (*(void (**)(void*))(*(_QWORD*)v47[4] + v30))((void*)v47[4]);
   LABEL_35:
     if (GameData_21d9958 == 0) {
-      llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*v7 + 16), 1);
+      llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*v7 + 16),
+                                                        1);
       v31 = *GameData_21309c8[0];
       if (*GameData_21309c8[0] != 0 && *(_BYTE*)(v31 + 8) == 1 &&
           (*(_BYTE*)(v31 + 9) & 1) == 0) {

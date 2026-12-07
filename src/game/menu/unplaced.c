@@ -225,8 +225,7 @@ _QWORD* LayoutAccessor_1560520_alt1(__int64*, const char*, const char*,
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt2(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
-__int64 GameRoutine_2b0_alt1(__int64, __int64,
-                             __int64) __asm__("GameHr_2b0");
+__int64 GameRoutine_2b0_alt1(__int64, __int64, __int64) __asm__("GameHr_2b0");
 __int64 LayoutAccessor_155e830_alt2(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64
@@ -260,9 +259,8 @@ char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-unsigned __int64
-GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameHr_1130770");
+unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
+                                          __int64*) __asm__("GameHr_1130770");
 void GameRoutine_6e3b50_alt2(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
@@ -4536,8 +4534,7 @@ __int64 game_menu_1820a00()
     v127 = 40;
     goto LABEL_509;
   }
-  return GameRoutine_2b0_alt1((__int64)game_181b800,
-                              (__int64)&GameData_226b218,
+  return GameRoutine_2b0_alt1((__int64)game_181b800, (__int64)&GameData_226b218,
                               (__int64)&GameData_1f50948);
 #undef v129
 #undef v130

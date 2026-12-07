@@ -4,7 +4,9 @@
 
 __attribute__((swiftcall)) void
 Layout_c1d100(PSEUDO_X8, __int64, unsigned __int64, __int64, unsigned __int64);
-__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -206,7 +208,9 @@ __int64 wld_map_c1ea10(__int64 a1, unsigned __int64 a2, __int64 a3,
   else {
     v20 = (unsigned __int64)(unsigned __int8)v135_.v135 >> 1;
   }
-  v21 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v138_.v138, v19, v20);
+  v21 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v138_.v138, v19, v20);
   v23 = v21[1];
   v22 = v21[2];
   v140_.v140 = *v21;
@@ -215,7 +219,9 @@ __int64 wld_map_c1ea10(__int64 a1, unsigned __int64 a2, __int64 a3,
   v21[1] = 0;
   v21[2] = 0;
   *v21 = 0;
-  v24 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v140_.v140, "/Lighting", 9u);
+  v24 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v140_.v140, "/Lighting", 9u);
   v25 = *v24;
   v26 = v24[1];
   *v24 = 0;
@@ -332,7 +338,9 @@ __int64 wld_map_c1ea10(__int64 a1, unsigned __int64 a2, __int64 a3,
   else {
     v42 = (unsigned __int64)(unsigned __int8)v129_.v129 >> 1;
   }
-  v43 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v132_.v132, v41, v42);
+  v43 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v132_.v132, v41, v42);
   v45 = v43[1];
   v44 = v43[2];
   v135_.v135 = *v43;
@@ -353,7 +361,9 @@ __int64 wld_map_c1ea10(__int64 a1, unsigned __int64 a2, __int64 a3,
   else {
     v47 = (unsigned __int64)(unsigned __int8)v140_.v140 >> 1;
   }
-  v48 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, v46, v47);
+  v48 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v135_.v135, v46, v47);
   v50 = v48[1];
   v49 = v48[2];
   v138_.v138[0] = *v48;
@@ -362,7 +372,9 @@ __int64 wld_map_c1ea10(__int64 a1, unsigned __int64 a2, __int64 a3,
   v48[1] = 0;
   v48[2] = 0;
   *v48 = 0;
-  v51 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v138_.v138, ".probe", 6u);
+  v51 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v138_.v138, ".probe", 6u);
   v53 = v51[1];
   v52 = v51[2];
   v126_.v126 = *v51;
@@ -525,7 +537,9 @@ LABEL_122:
   else {
     v73 = (unsigned __int64)(unsigned __int8)v135_.v135 >> 1;
   }
-  v74 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v138_.v138, v72, v73);
+  v74 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v138_.v138, v72, v73);
   v76 = v74[1];
   v75 = v74[2];
   v140_.v140 = *v74;
@@ -534,7 +548,9 @@ LABEL_122:
   v74[1] = 0;
   v74[2] = 0;
   *v74 = 0;
-  v77 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v140_.v140, "/Lighting", 9u);
+  v77 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v140_.v140, "/Lighting", 9u);
   v78 = *v77;
   v79 = v77[1];
   *v77 = 0;
@@ -644,7 +660,9 @@ LABEL_175:
   else {
     v93 = (unsigned __int64)(unsigned __int8)v129_.v129 >> 1;
   }
-  v94 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v132_.v132, v92, v93);
+  v94 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v132_.v132, v92, v93);
   v96 = v94[1];
   v95 = v94[2];
   v135_.v135 = *v94;
@@ -665,7 +683,9 @@ LABEL_175:
   else {
     v98 = (unsigned __int64)(unsigned __int8)v140_.v140 >> 1;
   }
-  v99 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, v97, v98);
+  v99 = (_QWORD*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)&v135_.v135, v97, v98);
   v101 = v99[1];
   v100 = v99[2];
   v138_.v138[0] = *v99;
@@ -674,7 +694,9 @@ LABEL_175:
   v99[1] = 0;
   v99[2] = 0;
   *v99 = 0;
-  v102 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v138_.v138, "_LSPV.bntx", 0xAu);
+  v102 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v138_.v138, "_LSPV.bntx", 0xAu);
   v104 = v102[1];
   v103 = v102[2];
   v126_.v126 = *v102;

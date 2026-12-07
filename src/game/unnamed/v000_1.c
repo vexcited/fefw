@@ -679,7 +679,7 @@ __int64 GameHr_8b9540(__int64 result)
 {
   if (*(_QWORD*)(result + 168) != 0) {
     return ProcClassTrialSeq_8b7e00(result, *(_QWORD*)(result + 152),
-                              *(_QWORD*)(result + 168));
+                                    *(_QWORD*)(result + 168));
   }
   return result;
 }

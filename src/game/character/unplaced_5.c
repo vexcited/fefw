@@ -12,8 +12,7 @@ __attribute__((swiftcall)) void collision_672120(PSEUDO_X8, __int128*, __int64,
 __attribute__((swiftcall)) void memory_a6ea10(PSEUDO_X8, __int64, int);
 __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, float);
 __int64 GameHr_2b0(__int64, __int64, __int64);
-__int64 GameHr_ce3010(__int64, __int64, __int64, unsigned int,
-                           unsigned int);
+__int64 GameHr_ce3010(__int64, __int64, __int64, unsigned int, unsigned int);
 __int64 ResFile_5e5f00(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -499,8 +498,7 @@ __int64 game_character_10b5460(__int64 result)
               }
               v56 = v13[164];
               if (*(_BYTE*)(v56 + 165) == 1 &&
-                  (v57 = GameHr_ad7390((_QWORD*)v13[164]), result = v54,
-                   v57) &&
+                  (v57 = GameHr_ad7390((_QWORD*)v13[164]), result = v54, v57) &&
                   (v58 =
                        ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v56 + 8) + 592LL)),
                    result = v54, v58 != 0)) {
@@ -921,8 +919,8 @@ void game_character_11182e0(__int128* a1)
            1) == 0 &&
           __cxa_guard_acquire((__int64)&GameData_21fde98) != 0) {
         GameHr_a5aca0((__int64)GameData_21fdd90);
-        GameHr_2b0((__int64)GameData_212e358[0],
-                        (__int64)&GameData_21fdd90, (__int64)&GameData_1f50948);
+        GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
+                   (__int64)&GameData_1f50948);
         __cxa_guard_release((__int64)&GameData_21fde98);
       }
       collision_670c60((void*)((__int64)&v36_.v36), &v35, &v31, 1);

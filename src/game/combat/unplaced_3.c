@@ -926,7 +926,8 @@ LABEL_24:
   *(_QWORD*)(a1 + 856) = 0;
   *(_DWORD*)(a1 + 864) = 0;
   *(_QWORD*)(a1 + 800) = v41 + 16;
-  game_combat_CombatCharacterSound_CombatCharacterSound((_QWORD*)(a1 + 872), (_QWORD*)a1);
+  game_combat_CombatCharacterSound_CombatCharacterSound((_QWORD*)(a1 + 872),
+                                                        (_QWORD*)a1);
   v42 = *(_QWORD**)(a1 + 88);
   (void)*(volatile __int64*)(*(_QWORD*)(a1 + 80) + 8);
   v56_.v57 = v56_.v56;
@@ -1544,7 +1545,8 @@ float game_combat_106aaf0(__int64 a1, float result)
       else {
         v36 = *(float*)(a1 + 132);
       }
-      llvm_libcxx_21_libcxx_include___functional_106a7f0(v36, *(float*)(a1 + 132), *(float*)(a1 + 128)),
+      llvm_libcxx_21_libcxx_include___functional_106a7f0(
+          v36, *(float*)(a1 + 132), *(float*)(a1 + 128)),
           v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s0", "=w")),
           v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s0", "=w")),
           v37 = COERCE_AS(__typeof__(v37), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -2261,7 +2263,7 @@ LABEL_35:
             v40 = COERCE_AS(__typeof__(v40),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             GameHr_111fb80(v48 + 384, (unsigned __int64*)(v45 + 152),
-                                (float*)&v96_.v96),
+                           (float*)&v96_.v96),
                 v40 =
                     COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -2317,7 +2319,7 @@ LABEL_35:
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
               GameHr_111fb80(v59 + 384, (unsigned __int64*)v61,
-                                  (float*)&v96_.v96),
+                             (float*)&v96_.v96),
                   v40 = COERCE_AS(
                       __typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -2368,7 +2370,7 @@ LABEL_35:
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           GameHr_111fb80(v69 + 384, (unsigned __int64*)(v69 + 40),
-                              (float*)(v69 + 48)),
+                         (float*)(v69 + 48)),
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           v71 = *(_QWORD*)(a1 + 128);
@@ -2402,7 +2404,7 @@ LABEL_35:
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           GameHr_111fb80(v74 + 384, (unsigned __int64*)(v74 + 40),
-                              (float*)(v74 + 48)),
+                         (float*)(v74 + 48)),
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           v76 = *(_QWORD*)(a1 + 128);

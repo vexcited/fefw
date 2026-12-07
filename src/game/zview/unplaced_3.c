@@ -411,7 +411,7 @@ float* game_zview_d148e0(float32x4_t* a1, char a2)
                                    228LL)));
   a1[3] = v7;
   v8 = game_templates_a5eaa0(LANES128(v7).n128_f32[0], LANES128(v7).n128_f32[1],
-                          LANES128(v7).n128_f32[2]);
+                             LANES128(v7).n128_f32[2]);
   v9 = LANES128(a1[3]).n128_f32[0];
   v10 = (float)(v8 + 0x1.0000000000000p+0f) * 0x1.0000000000000p-1f;
   if (v10 <= 0x1.0000000000000p+0f) {
@@ -428,7 +428,7 @@ float* game_zview_d148e0(float32x4_t* a1, char a2)
   }
   LANES128(a1[4]).n128_f32[0] = v12;
   v13 = (float)(game_templates_a5eaa0(LANES128(a1[3]).n128_f32[1],
-                                   LANES128(a1[3]).n128_f32[2], v9) +
+                                      LANES128(a1[3]).n128_f32[2], v9) +
                 0x1.0000000000000p+0f) *
         0x1.0000000000000p-1f;
   if (v13 <= 0x1.0000000000000p+0f) {
@@ -446,8 +446,8 @@ float* game_zview_d148e0(float32x4_t* a1, char a2)
   v16 = a1[3];
   LANES128(a1[4]).n128_f32[1] = v15;
   v17 = (float)(game_templates_a5eaa0(LANES128(a1[3]).n128_f32[2],
-                                   LANES128(v16).n128_f32[0],
-                                   LANES128(v16).n128_f32[1]) +
+                                      LANES128(v16).n128_f32[0],
+                                      LANES128(v16).n128_f32[1]) +
                 0x1.0000000000000p+0f) *
         0x1.0000000000000p-1f;
   if (v17 <= 0x1.0000000000000p+0f) {

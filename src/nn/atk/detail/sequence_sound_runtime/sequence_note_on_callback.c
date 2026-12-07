@@ -801,7 +801,7 @@ _QWORD* SequenceNoteOnCallback_Unknown2(__int64 a1, __int64 a2,
       v9[0] = 0;
       GameRoutine_293bb0(v9);
       v8 = nn_atk_detail_293bd0(v9, a2 + 24LL * a3 + 688, a2 + 32LL * a3 + 560,
-                              a4);
+                                a4);
       GameRoutine_293bc0(v9);
       return (_QWORD*)v8;
     }

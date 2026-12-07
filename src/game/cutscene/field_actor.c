@@ -2015,8 +2015,7 @@ LABEL_13:
       if (result == 0) {
         return result;
       }
-      if (*(_BYTE*)(result + 165) != 1 ||
-          (GameHr_ad7390(result) & 1) == 0) {
+      if (*(_BYTE*)(result + 165) != 1 || (GameHr_ad7390(result) & 1) == 0) {
         return 0;
       }
     }

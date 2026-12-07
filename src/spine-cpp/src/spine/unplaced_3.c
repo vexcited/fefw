@@ -1026,10 +1026,9 @@ float* spine_cpp_src_spine_3ecc0(__int64 a1, __int64 a2)
       spine_SpineObject_Destroy_SpineObject_4e8a0(&f_.v761),
           v328 = COERCE_AS(__typeof__(v328),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      snprintf_plt(
-          (__int64)&f_.v761, 0xFFu,
-          "Skeleton version %s does not match runtime version %s",
-          *((const char**)v10 + 42), "4.1"),
+      snprintf_plt((__int64)&f_.v761, 0xFFu,
+                   "Skeleton version %s does not match runtime version %s",
+                   *((const char**)v10 + 42), "4.1"),
           v328 = COERCE_AS(__typeof__(v328),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       f_.v757 = v30;
@@ -1796,8 +1795,7 @@ LABEL_83:
       if (v141 < 2 ||
           (LOBYTE(f_.v757) = *(_BYTE*)v139,
            *(_WORD*)((char*)&f_.v757 + 1) = *(unsigned __int8*)(v139 + 1),
-           v144 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761,
-                                      16),
+           v144 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
            v143 = -0x1.0000000000000p+0f, *(_BYTE*)f_.v761 != 0)) {
         *(float*)(v140 + 8) = v143;
         if (strlen_plt((const char*)v139) >= 4) {
@@ -1811,8 +1809,7 @@ LABEL_83:
           v145 = *(_WORD*)(v139 + 2);
           BYTE2(f_.v757) = 0;
           LOWORD(f_.v757) = v145;
-          v146 =
-              strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
+          v146 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
           v328 = COERCE_AS(__typeof__(v328),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           if (*(_BYTE*)f_.v761 == 0) {
@@ -1826,8 +1823,7 @@ LABEL_83:
         v148 = *(_WORD*)(v139 + 4);
         BYTE2(f_.v757) = 0;
         LOWORD(f_.v757) = v148;
-        v149 =
-            strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
+        v149 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
         v328 = COERCE_AS(__typeof__(v328),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         if (*(_BYTE*)f_.v761 == 0) {
@@ -1931,8 +1927,7 @@ LABEL_83:
     if (v125 < 2 ||
         (LOBYTE(f_.v757) = *(_BYTE*)v123,
          *(_WORD*)((char*)&f_.v757 + 1) = *(unsigned __int8*)(v123 + 1),
-         v128 =
-             strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
+         v128 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
          v127 = -0x1.0000000000000p+0f, *(_BYTE*)f_.v761 != 0)) {
       *(float*)(v124 + 8) = v127;
       if (strlen_plt((const char*)v123) < 4) {
@@ -1963,8 +1958,7 @@ LABEL_83:
     v133 = -0x1.0000000000000p+0f;
     if (v131 < 6 ||
         (v134 = *(_WORD*)(v123 + 4), BYTE2(f_.v757) = 0, LOWORD(f_.v757) = v134,
-         v135 =
-             strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
+         v135 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
          v133 = -0x1.0000000000000p+0f, *(_BYTE*)f_.v761 != 0)) {
       *(float*)(v124 + 16) = v133;
       if (strlen_plt((const char*)v123) >= 8) {
@@ -1978,8 +1972,7 @@ LABEL_83:
         v136 = *(_WORD*)(v123 + 6);
         BYTE2(f_.v757) = 0;
         LOWORD(f_.v757) = v136;
-        v137 =
-            strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
+        v137 = strtoul_plt((const char*)&f_.v757, (__int64)&f_.v761, 16),
         v328 = COERCE_AS(__typeof__(v328),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         if (*(_BYTE*)f_.v761 == 0) {
@@ -2284,8 +2277,7 @@ LABEL_146:
                     v328 = COERCE_AS(
                         __typeof__(v328),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-                    memcpy_plt((__int64)f_.v763, (__int64)v242,
-                                        f_.v762 + 1),
+                    memcpy_plt((__int64)f_.v763, (__int64)v242, f_.v762 + 1),
                         v328 = COERCE_AS(
                             __typeof__(v328),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -2467,8 +2459,7 @@ LABEL_146:
                 v328 =
                     COERCE_AS(__typeof__(v328),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-                memcpy_plt((__int64)f_.v763, (__int64)v199,
-                                    f_.v762 + 1),
+                memcpy_plt((__int64)f_.v763, (__int64)v199, f_.v762 + 1),
                     v328 = COERCE_AS(
                         __typeof__(v328),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -2855,7 +2846,7 @@ LABEL_146:
                               __typeof__(v328),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
                           memcpy_plt((__int64)f_.v763, (__int64)v294,
-                                              f_.v762 + 1),
+                                     f_.v762 + 1),
                               v328 =
                                   COERCE_AS(__typeof__(v328),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -3005,8 +2996,7 @@ LABEL_146:
                       v328 = COERCE_AS(
                           __typeof__(v328),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-                      memcpy_plt((__int64)f_.v763, (__int64)v302,
-                                          f_.v762 + 1),
+                      memcpy_plt((__int64)f_.v763, (__int64)v302, f_.v762 + 1),
                           v328 = COERCE_AS(
                               __typeof__(v328),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3283,8 +3273,7 @@ LABEL_146:
                         f_.v760 = 1;
                         v719 = *(_QWORD*)(v616 + 72);
                         if (v719 != 0) {
-                          v720 =
-                              strlen_plt(*(const char**)(v616 + 72)),
+                          v720 = strlen_plt(*(const char**)(v616 + 72)),
                           v328 = COERCE_AS(
                               __typeof__(v328),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3447,8 +3436,7 @@ LABEL_146:
                       v328 = COERCE_AS(
                           __typeof__(v328),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-                      memcpy_plt((__int64)f_.v763, (__int64)v683,
-                                          f_.v762 + 1),
+                      memcpy_plt((__int64)f_.v763, (__int64)v683, f_.v762 + 1),
                           v328 = COERCE_AS(
                               __typeof__(v328),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3733,8 +3721,7 @@ LABEL_146:
                             v328 = COERCE_AS(__typeof__(v328),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x1", "=r"));
-                            memcpy_plt((__int64)f_.v763, v341,
-                                                f_.v762 + 1),
+                            memcpy_plt((__int64)f_.v763, v341, f_.v762 + 1),
                                 v328 = COERCE_AS(
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
@@ -3808,9 +3795,8 @@ LABEL_146:
                                       __typeof__(v328),
                                       PSEUDO_REGISTER(unsigned long long, "x1",
                                                       "=r"));
-                                  memcpy_plt((__int64)f_.v763,
-                                                      (__int64)v349,
-                                                      f_.v762 + 1),
+                                  memcpy_plt((__int64)f_.v763, (__int64)v349,
+                                             f_.v762 + 1),
                                       v328 = COERCE_AS(
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -3991,9 +3977,8 @@ LABEL_146:
                                       __typeof__(v328),
                                       PSEUDO_REGISTER(unsigned long long, "x1",
                                                       "=r"));
-                                  memcpy_plt((__int64)f_.v763,
-                                                      (__int64)v385,
-                                                      f_.v762 + 1),
+                                  memcpy_plt((__int64)f_.v763, (__int64)v385,
+                                             f_.v762 + 1),
                                       v328 = COERCE_AS(
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -4150,8 +4135,7 @@ LABEL_146:
                                     PSEUDO_REGISTER(unsigned long long, "x1",
                                                     "=r"));
                                 f_.v759 = v670;
-                                memcpy_plt(v670, (__int64)v734,
-                                                    v735 + 1),
+                                memcpy_plt(v670, (__int64)v734, v735 + 1),
                                     v328 = COERCE_AS(
                                         __typeof__(v328),
                                         PSEUDO_REGISTER(unsigned long long,
@@ -4275,9 +4259,8 @@ LABEL_146:
                                       __typeof__(v328),
                                       PSEUDO_REGISTER(unsigned long long, "x1",
                                                       "=r"));
-                                  memcpy_plt((__int64)f_.v763,
-                                                      (__int64)v403,
-                                                      f_.v762 + 1),
+                                  memcpy_plt((__int64)f_.v763, (__int64)v403,
+                                             f_.v762 + 1),
                                       v328 = COERCE_AS(
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -4465,9 +4448,8 @@ LABEL_146:
                                       __typeof__(v328),
                                       PSEUDO_REGISTER(unsigned long long, "x1",
                                                       "=r"));
-                                  memcpy_plt((__int64)f_.v763,
-                                                      (__int64)v422,
-                                                      f_.v762 + 1),
+                                  memcpy_plt((__int64)f_.v763, (__int64)v422,
+                                             f_.v762 + 1),
                                       v328 = COERCE_AS(
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -4544,10 +4526,8 @@ LABEL_146:
                                                     "=r"));
                                 if (strcmp_plt(v432, "region") != 0) {
                                   if (strcmp_plt(v432, "mesh") != 0 &&
-                                      strcmp_plt(v432, "linkedmesh") !=
-                                          0) {
-                                    if (strcmp_plt(
-                                            v432, "boundingbox") == 0) {
+                                      strcmp_plt(v432, "linkedmesh") != 0) {
+                                    if (strcmp_plt(v432, "boundingbox") == 0) {
                                       v477 = *(_QWORD*)(f_.v754 + 8);
                                       f_.v761 = v273 + 2;
                                       f_.v764 = 1;
@@ -4576,8 +4556,7 @@ LABEL_146:
                                             PSEUDO_REGISTER(unsigned long long,
                                                             "x1", "=r"));
                                         memcpy_plt((__int64)f_.v763,
-                                                            (__int64)v430,
-                                                            f_.v762 + 1),
+                                                   (__int64)v430, f_.v762 + 1),
                                             v328 = COERCE_AS(
                                                 __typeof__(v328),
                                                 PSEUDO_REGISTER(
@@ -4659,12 +4638,9 @@ LABEL_146:
                                       }
                                       goto LABEL_566;
                                     }
-                                    if (strcmp_plt(v432, "path") !=
-                                        0) {
-                                      if (strcmp_plt(
-                                              v432, "clipping") != 0) {
-                                        if (strcmp_plt(v432,
-                                                                "point") != 0) {
+                                    if (strcmp_plt(v432, "path") != 0) {
+                                      if (strcmp_plt(v432, "clipping") != 0) {
+                                        if (strcmp_plt(v432, "point") != 0) {
                                           if (f_.v765 != nullptr) {
                                             (*(void (**)(__int64))(
                                                 *(_QWORD*)f_.v765 + 8LL))(
@@ -4729,8 +4705,8 @@ LABEL_146:
                                                             unsigned long long,
                                                             "x1", "=r"));
                                           f_.v759 = v742;
-                                          memcpy_plt(
-                                              v742, (__int64)v432, v740 + 1),
+                                          memcpy_plt(v742, (__int64)v432,
+                                                     v740 + 1),
                                               v328 = COERCE_AS(
                                                   __typeof__(v328),
                                                   PSEUDO_REGISTER(
@@ -4808,8 +4784,8 @@ LABEL_146:
                                                             unsigned long long,
                                                             "x1", "=r"));
                                           memcpy_plt((__int64)f_.v763,
-                                                              (__int64)v430,
-                                                              f_.v762 + 1),
+                                                     (__int64)v430,
+                                                     f_.v762 + 1),
                                               v328 = COERCE_AS(
                                                   __typeof__(v328),
                                                   PSEUDO_REGISTER(
@@ -4953,8 +4929,8 @@ LABEL_146:
                                                             unsigned long long,
                                                             "x1", "=r"));
                                           memcpy_plt((__int64)f_.v763,
-                                                              (__int64)v429,
-                                                              f_.v762 + 1),
+                                                     (__int64)v429,
+                                                     f_.v762 + 1),
                                               v328 = COERCE_AS(
                                                   __typeof__(v328),
                                                   PSEUDO_REGISTER(
@@ -5038,8 +5014,7 @@ LABEL_146:
                                             PSEUDO_REGISTER(unsigned long long,
                                                             "x1", "=r"));
                                         memcpy_plt((__int64)f_.v763,
-                                                            (__int64)v430,
-                                                            f_.v762 + 1),
+                                                   (__int64)v430, f_.v762 + 1),
                                             v328 = COERCE_AS(
                                                 __typeof__(v328),
                                                 PSEUDO_REGISTER(
@@ -5122,8 +5097,8 @@ LABEL_146:
                                             __typeof__(v328),
                                             PSEUDO_REGISTER(unsigned long long,
                                                             "x1", "=r"));
-                                        memcpy_plt((__int64)f_.v763,
-                                                            v601, f_.v762 + 1),
+                                        memcpy_plt((__int64)f_.v763, v601,
+                                                   f_.v762 + 1),
                                             v328 = COERCE_AS(
                                                 __typeof__(v328),
                                                 PSEUDO_REGISTER(
@@ -5236,8 +5211,7 @@ LABEL_146:
                                           PSEUDO_REGISTER(unsigned long long,
                                                           "x1", "=r"));
                                       memcpy_plt((__int64)f_.v763,
-                                                          (__int64)v430,
-                                                          f_.v762 + 1),
+                                                 (__int64)v430, f_.v762 + 1),
                                           v328 =
                                               COERCE_AS(__typeof__(v328),
                                                         PSEUDO_REGISTER(
@@ -5506,9 +5480,8 @@ LABEL_146:
                                         __typeof__(v328),
                                         PSEUDO_REGISTER(unsigned long long,
                                                         "x1", "=r"));
-                                    memcpy_plt((__int64)f_.v763,
-                                                        (__int64)v430,
-                                                        f_.v762 + 1),
+                                    memcpy_plt((__int64)f_.v763, (__int64)v430,
+                                               f_.v762 + 1),
                                         v328 = COERCE_AS(
                                             __typeof__(v328),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -5554,7 +5527,7 @@ LABEL_146:
                                         PSEUDO_REGISTER(unsigned long long,
                                                         "x1", "=r"));
                                     memcpy_plt(f_.v759, (__int64)v431,
-                                                        f_.v758 + 1),
+                                               f_.v758 + 1),
                                         v328 = COERCE_AS(
                                             __typeof__(v328),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -5675,8 +5648,7 @@ LABEL_146:
                                                           "x1", "=r"));
                                       v460 = *(_QWORD*)(v451 + 280);
                                       *(_QWORD*)(v451 + 288) = v459;
-                                      memcpy_plt(v459, (__int64)v431,
-                                                          v460 + 1),
+                                      memcpy_plt(v459, (__int64)v431, v460 + 1),
                                           v328 =
                                               COERCE_AS(__typeof__(v328),
                                                         PSEUDO_REGISTER(
@@ -5788,8 +5760,8 @@ LABEL_146:
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
                                                           "x1", "=r"));
-                                      memcpy_plt((__int64)f_.v763,
-                                                          v490, f_.v762 + 1),
+                                      memcpy_plt((__int64)f_.v763, v490,
+                                                 f_.v762 + 1),
                                           v328 =
                                               COERCE_AS(__typeof__(v328),
                                                         PSEUDO_REGISTER(
@@ -5835,8 +5807,8 @@ LABEL_146:
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
                                                           "x1", "=r"));
-                                      memcpy_plt(
-                                          f_.v759, (__int64)v535, f_.v758 + 1),
+                                      memcpy_plt(f_.v759, (__int64)v535,
+                                                 f_.v758 + 1),
                                           v328 =
                                               COERCE_AS(__typeof__(v328),
                                                         PSEUDO_REGISTER(
@@ -6349,8 +6321,8 @@ LABEL_146:
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
                                                     "=r"));
-                                memcpy_plt((__int64)f_.v763,
-                                                    (__int64)v430, f_.v762 + 1),
+                                memcpy_plt((__int64)f_.v763, (__int64)v430,
+                                           f_.v762 + 1),
                                     v328 = COERCE_AS(
                                         __typeof__(v328),
                                         PSEUDO_REGISTER(unsigned long long,
@@ -6395,8 +6367,7 @@ LABEL_146:
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
                                                     "=r"));
-                                memcpy_plt(f_.v759, (__int64)v431,
-                                                    f_.v758 + 1),
+                                memcpy_plt(f_.v759, (__int64)v431, f_.v758 + 1),
                                     v328 = COERCE_AS(
                                         __typeof__(v328),
                                         PSEUDO_REGISTER(unsigned long long,
@@ -6520,8 +6491,7 @@ LABEL_146:
                                       PSEUDO_REGISTER(unsigned long long, "x1",
                                                       "=r"));
                                   f_.v759 = v670;
-                                  memcpy_plt(v670, (__int64)v429,
-                                                      v729 + 1),
+                                  memcpy_plt(v670, (__int64)v429, v729 + 1),
                                       v328 = COERCE_AS(
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -6598,8 +6568,7 @@ LABEL_146:
                                                       "=r"));
                                   v476 = *(_QWORD*)(v451 + 144);
                                   *(_QWORD*)(v451 + 152) = v475;
-                                  memcpy_plt(v475, (__int64)v431,
-                                                      v476 + 1),
+                                  memcpy_plt(v475, (__int64)v431, v476 + 1),
                                       v328 = COERCE_AS(
                                           __typeof__(v328),
                                           PSEUDO_REGISTER(unsigned long long,
@@ -6737,7 +6706,7 @@ LABEL_146:
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x1", "=r"));
                             memcpy_plt((__int64)f_.v763, (__int64)v367,
-                                                f_.v762 + 1),
+                                       f_.v762 + 1),
                                 v328 = COERCE_AS(
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",

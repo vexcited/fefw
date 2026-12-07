@@ -208,7 +208,7 @@ __int64 ProcRegistry_65a470(__int64 result)
           }
         }
         result = ProcInst_657850(v6, (__int64)&GameData_21c67a8,
-                                    (__int64)"ProcWaitRelease", 1, v3);
+                                 (__int64)"ProcWaitRelease", 1, v3);
         v2 = *v1;
       }
       atomic_fetch_add((atomic_ullong* volatile)(v2 + 4704), 1u);

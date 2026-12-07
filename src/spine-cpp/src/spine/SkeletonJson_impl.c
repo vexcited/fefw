@@ -27312,7 +27312,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   v176 = v167;
                   if (*(_DWORD*)(v167 + 24) == v7 &&
                       (unsigned int)strcmp_plt(*(_QWORD*)(v167 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped(v156, v161),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -28414,7 +28414,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     }
                   LABEL_102:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v176 + 32),
-                                                          "stepped") != 0) {
+                                                 "stepped") != 0) {
                       goto LABEL_106;
                     }
                     spine_CurveTimeline_setStepped(v156, v161),
@@ -29518,7 +29518,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     }
                   LABEL_107:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v176 + 32),
-                                                          "stepped") != 0) {
+                                                 "stepped") != 0) {
                       goto LABEL_108;
                     }
                     spine_CurveTimeline_setStepped(v156, v161),
@@ -30622,7 +30622,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     }
                   LABEL_109:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v176 + 32),
-                                                          "stepped") != 0) {
+                                                 "stepped") != 0) {
                       goto LABEL_96;
                     }
                     spine_CurveTimeline_setStepped(v156, v161),
@@ -50482,8 +50482,8 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     LOBYTE(v1110_.v1110) = *(_BYTE*)v322;
                     *(_WORD*)((char*)&v1110_.v1110 + 1) =
                         *(unsigned __int8*)(v322 + 1);
-                    v329 = (float)(int)strtoul_plt(&v1110_.v1110,
-                                                           &v1134_.v1134, 16) /
+                    v329 = (float)(int)strtoul_plt(&v1110_.v1110, &v1134_.v1134,
+                                                   16) /
                            0x1.fe00000000000p+7f,
                     v100 = COERCE_AS(
                         __typeof__(v100),
@@ -51587,8 +51587,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                       v324 = *(_WORD*)(v322 + 2);
                       BYTE2(v1110_.v1110) = 0;
                       LOWORD(v1110_.v1110) = v324;
-                      v325 =
-                          strtoul_plt(&v1110_.v1110, &v1134_.v1134, 16),
+                      v325 = strtoul_plt(&v1110_.v1110, &v1134_.v1134, 16),
                       v100 = COERCE_AS(
                           __typeof__(v100),
                           PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -52711,8 +52710,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     v330 = *(_WORD*)(v322 + 4);
                     BYTE2(v1110_.v1110) = 0;
                     LOWORD(v1110_.v1110) = v330;
-                    v331 =
-                        strtoul_plt(&v1110_.v1110, &v1134_.v1134, 16),
+                    v331 = strtoul_plt(&v1110_.v1110, &v1134_.v1134, 16),
                     v100 = COERCE_AS(
                         __typeof__(v100),
                         PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -56014,7 +56012,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   v341 = v332;
                   if (*(_DWORD*)(v332 + 24) == v7 &&
                       (unsigned int)strcmp_plt(*(_QWORD*)(v332 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped(v156, v317),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -59324,7 +59322,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     }
                   }
                   if ((unsigned int)strcmp_plt(*(_QWORD*)(v341 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped(v156, v317),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -62632,7 +62630,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   if (*(_DWORD*)(v341 + 24) == v7) {
                   LABEL_199:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v341 + 32),
-                                                          "stepped") == 0) {
+                                                 "stepped") == 0) {
                       spine_CurveTimeline_setStepped(v156, v317),
                           v100 = COERCE_AS(
                               __typeof__(v100),
@@ -89080,8 +89078,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   if ((unsigned __int64)strlen_plt(v86) < 4 ||
                       (v90 = *(_WORD*)(v86 + 2), BYTE2(v1110_.v1110) = 0,
                        LOWORD(v1110_.v1110) = v90,
-                       v91 = strtoul_plt(&v1110_.v1110, &v1134_.v1134,
-                                                 16),
+                       v91 = strtoul_plt(&v1110_.v1110, &v1134_.v1134, 16),
                        *(_BYTE*)v1134_.v1134 != 0)) {
                     HIDWORD(v1118_.v1119) =
                         COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
@@ -91299,7 +91296,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   v102 = v95;
                   if (*(_DWORD*)(v95 + 24) == v7 &&
                       (unsigned int)strcmp_plt(*(_QWORD*)(v95 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped((__int64)v60, v65),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -94609,7 +94606,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                     }
                   }
                   if ((unsigned int)strcmp_plt(*(_QWORD*)(v102 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped((__int64)v60, v65),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -97913,7 +97910,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   if (*(_DWORD*)(v102 + 24) == v7) {
                   LABEL_65:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v102 + 32),
-                                                          "stepped") == 0) {
+                                                 "stepped") == 0) {
                       spine_CurveTimeline_setStepped((__int64)v60, v65),
                           v100 = COERCE_AS(
                               __typeof__(v100),
@@ -101218,7 +101215,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   if (*(_DWORD*)(v102 + 24) == v7) {
                   LABEL_67:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v102 + 32),
-                                                          "stepped") == 0) {
+                                                 "stepped") == 0) {
                       spine_CurveTimeline_setStepped((__int64)v60, v65),
                           v100 = COERCE_AS(
                               __typeof__(v100),
@@ -104523,7 +104520,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   if (*(_DWORD*)(v102 + 24) == v7) {
                   LABEL_72:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v102 + 32),
-                                                          "stepped") == 0) {
+                                                 "stepped") == 0) {
                       spine_CurveTimeline_setStepped((__int64)v60, v65),
                           v100 = COERCE_AS(
                               __typeof__(v100),
@@ -110039,7 +110036,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   }
                 LABEL_74:
                   if ((unsigned int)strcmp_plt(*(_QWORD*)(v102 + 32),
-                                                        "stepped") != 0) {
+                                               "stepped") != 0) {
                     goto LABEL_30;
                   }
                   spine_CurveTimeline_setStepped((__int64)v60, v65),
@@ -126186,8 +126183,8 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   LOBYTE(v1110_.v1110) = *(_BYTE*)v237;
                   *(_WORD*)((char*)&v1110_.v1110 + 1) =
                       *(unsigned __int8*)(v237 + 1);
-                  v239 = (float)(int)strtoul_plt(&v1110_.v1110,
-                                                         &v1134_.v1134, 16) /
+                  v239 = (float)(int)strtoul_plt(&v1110_.v1110, &v1134_.v1134,
+                                                 16) /
                          0x1.fe00000000000p+7f,
                   v100 = COERCE_AS(
                       __typeof__(v100),
@@ -131694,7 +131691,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 v257 = v1121_.v1122;
                 if (*(_DWORD*)(v247 + 24) == v7 &&
                     (unsigned int)strcmp_plt(*(_QWORD*)(v247 + 32),
-                                                      "stepped") == 0) {
+                                             "stepped") == 0) {
                   spine_CurveTimeline_setStepped((__int64)v60, v227),
                       v100 = COERCE_AS(
                           __typeof__(v100),
@@ -135001,7 +134998,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                   }
                 }
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v255 + 32),
-                                                      "stepped") == 0) {
+                                             "stepped") == 0) {
                   spine_CurveTimeline_setStepped((__int64)v60, v227),
                       v100 = COERCE_AS(
                           __typeof__(v100),
@@ -138314,7 +138311,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 if (*(_DWORD*)(v255 + 24) == v7) {
                 LABEL_145:
                   if ((unsigned int)strcmp_plt(*(_QWORD*)(v255 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped((__int64)v60, v227),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -141621,7 +141618,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 if (*(_DWORD*)(v255 + 24) == v7) {
                 LABEL_147:
                   if ((unsigned int)strcmp_plt(*(_QWORD*)(v255 + 32),
-                                                        "stepped") == 0) {
+                                               "stepped") == 0) {
                     spine_CurveTimeline_setStepped((__int64)v60, v227),
                         v100 = COERCE_AS(
                             __typeof__(v100),
@@ -144928,7 +144925,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 }
               LABEL_152:
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v255 + 32),
-                                                      "stepped") != 0) {
+                                             "stepped") != 0) {
                 LABEL_153:
                   v292 = spine_Json_getItem_4bb60(v255, 16),
                   v100 = COERCE_AS(
@@ -150438,7 +150435,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 }
               LABEL_154:
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v255 + 32),
-                                                      "stepped") != 0) {
+                                             "stepped") != 0) {
                   goto LABEL_158;
                 }
                 spine_CurveTimeline_setStepped((__int64)v60, v227),
@@ -151540,7 +151537,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 }
               LABEL_159:
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v255 + 32),
-                                                      "stepped") != 0) {
+                                             "stepped") != 0) {
                 LABEL_124:
                   v229 = spine_Json_getItem_4bb60(v255, 24),
                   v100 = COERCE_AS(
@@ -196099,8 +196096,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                 }
                 if ((unsigned int)strcmp_plt(v381, "shear") != 0) {
                   if ((unsigned int)strcmp_plt(v381, "shearx") != 0) {
-                    if ((unsigned int)strcmp_plt(v381, "sheary") !=
-                        0) {
+                    if ((unsigned int)strcmp_plt(v381, "sheary") != 0) {
                       v1033 = v1130_.v1131;
                       if ((int)v1130_.v1131 >= 1) {
                         v366 = v1130_.v1131 & 0x7FFFFFFF;
@@ -242659,8 +242655,7 @@ LABEL_257:
       if (v475 != 0) {
         v482 = v475;
         if (*(_DWORD*)(v475 + 24) == v449 &&
-            (unsigned int)strcmp_plt(*(_QWORD*)(v475 + 32),
-                                              "stepped") == 0) {
+            (unsigned int)strcmp_plt(*(_QWORD*)(v475 + 32), "stepped") == 0) {
           spine_CurveTimeline_setStepped(v459, v462),
               v100 = COERCE_AS(__typeof__(v100),
                                PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -246732,8 +246727,7 @@ LABEL_257:
             goto LABEL_276;
           }
         }
-        if ((unsigned int)strcmp_plt(*(_QWORD*)(v482 + 32),
-                                              "stepped") != 0) {
+        if ((unsigned int)strcmp_plt(*(_QWORD*)(v482 + 32), "stepped") != 0) {
           goto LABEL_276;
         }
         spine_CurveTimeline_setStepped(v459, v462),
@@ -268871,8 +268865,8 @@ LABEL_295:
               }
               v530 = v523;
               if (*(_DWORD*)(v523 + 24) == v498 &&
-                  (unsigned int)strcmp_plt(*(_QWORD*)(v523 + 32),
-                                                    "stepped") == 0) {
+                  (unsigned int)strcmp_plt(*(_QWORD*)(v523 + 32), "stepped") ==
+                      0) {
                 spine_CurveTimeline_setStepped(v508, v517),
                     v100 = COERCE_AS(
                         __typeof__(v100),
@@ -272176,8 +272170,8 @@ LABEL_295:
                   goto LABEL_325;
                 }
               }
-              if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32),
-                                                    "stepped") == 0) {
+              if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32), "stepped") ==
+                  0) {
                 spine_CurveTimeline_setStepped(v508, v517),
                     v100 = COERCE_AS(
                         __typeof__(v100),
@@ -275127,7 +275121,7 @@ LABEL_295:
               if (*(_DWORD*)(v530 + 24) == v498) {
               LABEL_326:
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32),
-                                                      "stepped") == 0) {
+                                             "stepped") == 0) {
                   spine_CurveTimeline_setStepped(v508, v517),
                       v100 = COERCE_AS(
                           __typeof__(v100),
@@ -278073,7 +278067,7 @@ LABEL_295:
               if (*(_DWORD*)(v530 + 24) == v498) {
               LABEL_328:
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32),
-                                                      "stepped") == 0) {
+                                             "stepped") == 0) {
                   spine_CurveTimeline_setStepped(v508, v517),
                       v100 = COERCE_AS(
                           __typeof__(v100),
@@ -281020,8 +281014,8 @@ LABEL_295:
                 goto LABEL_334;
               }
             LABEL_333:
-              if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32),
-                                                    "stepped") != 0) {
+              if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32), "stepped") !=
+                  0) {
               LABEL_334:
                 v561 = spine_Json_getItem_4bb60(v530, 16),
                 v100 =
@@ -284325,7 +284319,7 @@ LABEL_295:
               if (*(_DWORD*)(v530 + 24) == v498) {
               LABEL_335:
                 if ((unsigned int)strcmp_plt(*(_QWORD*)(v530 + 32),
-                                                      "stepped") == 0) {
+                                             "stepped") == 0) {
                   spine_CurveTimeline_setStepped(v508, v517),
                       v100 = COERCE_AS(
                           __typeof__(v100),
@@ -298348,7 +298342,7 @@ LABEL_295:
         v99 = COERCE_AS(__typeof__(v99),
                         PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
         memcpy_plt(v1134_.v1136,
-                            "Path constraint not found: ", v1134_.v1135 + 1),
+                   "Path constraint not found: ", v1134_.v1135 + 1),
             v100 = COERCE_AS(__typeof__(v100),
                              PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
             v101 = COERCE_AS(__typeof__(v101),
@@ -324872,7 +324866,7 @@ LABEL_295:
                 v633 = v626;
                 if (*(_DWORD*)(v626 + 24) == (_DWORD)v366 &&
                     (unsigned int)strcmp_plt(*(_QWORD*)(v626 + 32),
-                                                      "stepped") == 0) {
+                                             "stepped") == 0) {
                   spine_CurveTimeline_setStepped(v612, v618),
                       v100 = COERCE_AS(
                           __typeof__(v100),
@@ -325972,7 +325966,7 @@ LABEL_295:
                   }
                 LABEL_378:
                   if ((unsigned int)strcmp_plt(*(_QWORD*)(v633 + 32),
-                                                        "stepped") != 0) {
+                                               "stepped") != 0) {
                     goto LABEL_382;
                   }
                   spine_CurveTimeline_setStepped(v612, v618),
@@ -327072,7 +327066,7 @@ LABEL_295:
                   if (*(_DWORD*)(v633 + 24) == (_DWORD)v366) {
                   LABEL_383:
                     if ((unsigned int)strcmp_plt(*(_QWORD*)(v633 + 32),
-                                                          "stepped") == 0) {
+                                                 "stepped") == 0) {
                       spine_CurveTimeline_setStepped(v612, v618),
                           v100 = COERCE_AS(
                               __typeof__(v100),
@@ -367583,8 +367577,7 @@ LABEL_425:
                     if (v1134_.v1135 == v1110_.v1111) {
                       v712 = false;
                       if (v1134_.v1136 != 0 && v1110_.v1112 != 0) {
-                        v712 = strcmp_plt(v1134_.v1136,
-                                                   v1110_.v1112) == 0,
+                        v712 = strcmp_plt(v1134_.v1136, v1110_.v1112) == 0,
                         v100 = COERCE_AS(
                             __typeof__(v100),
                             PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -390387,8 +390380,8 @@ LABEL_425:
                         if (v746 != 0) {
                           if (*(_DWORD*)(v746 + 24) == v1071 &&
                               (v753 = v746,
-                               v754 = strcmp_plt(*(_QWORD*)(v746 + 32),
-                                                          "stepped"),
+                               v754 =
+                                   strcmp_plt(*(_QWORD*)(v746 + 32), "stepped"),
                                v746 = v753, v754 == 0)) {
                             spine_CurveTimeline_setStepped((__int64)v723, v726),
                                 v100 = COERCE_AS(
@@ -402153,8 +402146,7 @@ LABEL_425:
                     v99 = COERCE_AS(
                         __typeof__(v99),
                         PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
-                    memcpy_plt(v1110_.v1112, "sequence",
-                                        v1110_.v1111 + 1),
+                    memcpy_plt(v1110_.v1112, "sequence", v1110_.v1111 + 1),
                         v100 = COERCE_AS(
                             __typeof__(v100),
                             PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -403253,8 +403245,7 @@ LABEL_425:
                       if (v1134_.v1135 == v1110_.v1111) {
                         v772 = false;
                         if (v1134_.v1136 != 0 && v1110_.v1112 != 0) {
-                          v772 = strcmp_plt(v1134_.v1136,
-                                                     v1110_.v1112) == 0,
+                          v772 = strcmp_plt(v1134_.v1136, v1110_.v1112) == 0,
                           v100 = COERCE_AS(
                               __typeof__(v100),
                               PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -416416,8 +416407,7 @@ LABEL_425:
                           v99 = COERCE_AS(
                               __typeof__(v99),
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
-                          memcpy_plt(v1110_.v1112, v792,
-                                              v1110_.v1111 + 1),
+                          memcpy_plt(v1110_.v1112, v792, v1110_.v1111 + 1),
                               v100 =
                                   COERCE_AS(__typeof__(v100),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -421176,8 +421166,7 @@ LABEL_425:
                         v99 = COERCE_AS(
                             __typeof__(v99),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
-                        memcpy_plt(v1102_.v1104, "once",
-                                            v1102_.v1103 + 1),
+                        memcpy_plt(v1102_.v1104, "once", v1102_.v1103 + 1),
                             v100 = COERCE_AS(__typeof__(v100),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x6", "=r")),
@@ -422282,8 +422271,8 @@ LABEL_425:
                           if (v1110_.v1111 == v1102_.v1103) {
                             v795 = 0;
                             if (v1110_.v1112 != 0 && v1102_.v1104 != 0) {
-                              v795 = strcmp_plt(v1110_.v1112,
-                                                         v1102_.v1104) == 0,
+                              v795 =
+                                  strcmp_plt(v1110_.v1112, v1102_.v1104) == 0,
                               v100 =
                                   COERCE_AS(__typeof__(v100),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -429613,8 +429602,7 @@ LABEL_425:
                         v99 = COERCE_AS(
                             __typeof__(v99),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
-                        memcpy_plt(v1102_.v1104, "loop",
-                                            v1102_.v1103 + 1),
+                        memcpy_plt(v1102_.v1104, "loop", v1102_.v1103 + 1),
                             v100 = COERCE_AS(__typeof__(v100),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x6", "=r")),
@@ -430720,8 +430708,8 @@ LABEL_425:
                         }
                         else if (v1110_.v1111 == v1102_.v1103 &&
                                  v1110_.v1112 != 0 && v1102_.v1104 != 0 &&
-                                 (unsigned int)strcmp_plt(
-                                     v1110_.v1112, v1102_.v1104) == 0) {
+                                 (unsigned int)strcmp_plt(v1110_.v1112,
+                                                          v1102_.v1104) == 0) {
                           v795 = 2;
                         }
                         v1102_.v1102 = v676 + 2;
@@ -436586,8 +436574,7 @@ LABEL_425:
                         v99 = COERCE_AS(
                             __typeof__(v99),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
-                        memcpy_plt(v1102_.v1104, "pingpong",
-                                            v1102_.v1103 + 1),
+                        memcpy_plt(v1102_.v1104, "pingpong", v1102_.v1103 + 1),
                             v100 = COERCE_AS(__typeof__(v100),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x6", "=r")),
@@ -437693,8 +437680,8 @@ LABEL_425:
                         }
                         else if (v1110_.v1111 == v1102_.v1103 &&
                                  v1110_.v1112 != 0 && v1102_.v1104 != 0 &&
-                                 (unsigned int)strcmp_plt(
-                                     v1110_.v1112, v1102_.v1104) == 0) {
+                                 (unsigned int)strcmp_plt(v1110_.v1112,
+                                                          v1102_.v1104) == 0) {
                           v795 = 3;
                         }
                         v1102_.v1102 = v676 + 2;
@@ -443560,7 +443547,7 @@ LABEL_425:
                             __typeof__(v99),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
                         memcpy_plt(v1102_.v1104, "onceReverse",
-                                            v1102_.v1103 + 1),
+                                   v1102_.v1103 + 1),
                             v100 = COERCE_AS(__typeof__(v100),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x6", "=r")),
@@ -444666,8 +444653,8 @@ LABEL_425:
                         }
                         else if (v1110_.v1111 == v1102_.v1103 &&
                                  v1110_.v1112 != 0 && v1102_.v1104 != 0 &&
-                                 (unsigned int)strcmp_plt(
-                                     v1110_.v1112, v1102_.v1104) == 0) {
+                                 (unsigned int)strcmp_plt(v1110_.v1112,
+                                                          v1102_.v1104) == 0) {
                           v795 = 4;
                         }
                         v1102_.v1102 = v676 + 2;
@@ -450533,7 +450520,7 @@ LABEL_425:
                             __typeof__(v99),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
                         memcpy_plt(v1102_.v1104, "loopReverse",
-                                            v1102_.v1103 + 1),
+                                   v1102_.v1103 + 1),
                             v100 = COERCE_AS(__typeof__(v100),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x6", "=r")),
@@ -451639,8 +451626,8 @@ LABEL_425:
                         }
                         else if (v1110_.v1111 == v1102_.v1103 &&
                                  v1110_.v1112 != 0 && v1102_.v1104 != 0 &&
-                                 (unsigned int)strcmp_plt(
-                                     v1110_.v1112, v1102_.v1104) == 0) {
+                                 (unsigned int)strcmp_plt(v1110_.v1112,
+                                                          v1102_.v1104) == 0) {
                           v795 = 5;
                         }
                         v1102_.v1102 = v676 + 2;
@@ -457506,7 +457493,7 @@ LABEL_425:
                             __typeof__(v99),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
                         memcpy_plt(v1102_.v1104, "pingpongReverse",
-                                            v1102_.v1103 + 1),
+                                   v1102_.v1103 + 1),
                             v100 = COERCE_AS(__typeof__(v100),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x6", "=r")),
@@ -458612,8 +458599,8 @@ LABEL_425:
                         }
                         else if (v1110_.v1111 == v1102_.v1103 &&
                                  v1110_.v1112 != 0 && v1102_.v1104 != 0 &&
-                                 (unsigned int)strcmp_plt(
-                                     v1110_.v1112, v1102_.v1104) == 0) {
+                                 (unsigned int)strcmp_plt(v1110_.v1112,
+                                                          v1102_.v1104) == 0) {
                           v795 = 6;
                         }
                         v1102_.v1102 = v676 + 2;
@@ -477362,8 +477349,7 @@ LABEL_425:
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v99 = COERCE_AS(__typeof__(v99),
                           PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
-          memcpy_plt(v1110_.v1112,
-                              "Attachment not found: ", v1110_.v1111 + 1),
+          memcpy_plt(v1110_.v1112, "Attachment not found: ", v1110_.v1111 + 1),
               v100 = COERCE_AS(__typeof__(v100),
                                PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
               v101 = COERCE_AS(__typeof__(v101),

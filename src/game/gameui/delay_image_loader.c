@@ -129,8 +129,7 @@ __int64 DelayImageLoader_19a37d0(__int64 a1, __int64 a2, unsigned int a3)
       if (v13 != 0) {
         v14 = *(int*)(a1 + 56);
         *(_QWORD*)(a1 + 32) =
-            *(_QWORD*)(**(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(v13 + 592)) +
-                                    40) +
+            *(_QWORD*)(**(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(v13 + 592)) + 40) +
                        144LL);
         v15 = Pane_58f8a0(v12);
         if (v15 != 0) {
@@ -369,8 +368,7 @@ __int64 DelayImageLoader_19a3bf0(__int64 result)
       if (v5 != 0 && v6 != 0) {
         v8 = *(int*)(v4 + 56);
         *(_QWORD*)(v4 + 32) =
-            *(_QWORD*)(**(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(v5 + 592)) +
-                                    40) +
+            *(_QWORD*)(**(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(v5 + 592)) + 40) +
                        144LL);
         result = Pane_58f8a0(v6);
         if (result != 0) {

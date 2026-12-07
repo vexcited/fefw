@@ -66,8 +66,8 @@ __int64
 
 game_hub_anonymous_FastTravelMenuItem_JumpCall_closure_Invoke(__int64 a1)
 {
-  game_hub_ee2760(*GameData_212ec18[0],
-                     *(_QWORD*)(*(_QWORD*)(a1 + 16) + 88LL), a1 + 32);
+  game_hub_ee2760(*GameData_212ec18[0], *(_QWORD*)(*(_QWORD*)(a1 + 16) + 88LL),
+                  a1 + 32);
   return 4;
 }
 

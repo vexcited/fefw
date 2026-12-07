@@ -85,8 +85,8 @@ void llvm_libcxx_21_libcxx_include___functional_feb630(__int64 a1)
   v16 = *GameData_212f878;
   v17 = *(float*)(*GameData_212f878 + 1492);
   if ((float)(v17 + v17) != 0x0.0p+0f) {
-    v18 = fmodf_plt(*(float*)(*(_QWORD*)GameData_212d020[0] + 160LL),
-                              v17 + v17);
+    v18 =
+        fmodf_plt(*(float*)(*(_QWORD*)GameData_212d020[0] + 160LL), v17 + v17);
     if (!(v18 < 0x0.0p+0f)) {
       v15 = v18 + 0x0.0p+0f;
     } else {

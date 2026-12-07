@@ -40,13 +40,12 @@ __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
 void __attribute__((noreturn)) GameRoutine_919020(_QWORD);
-__attribute__((swiftcall)) void game_a8ed00(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
+__attribute__((swiftcall)) void game_a8ed00(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a908c0(_QWORD, _QWORD);
 bool Layout_c13be0(__int64, __int64, __int64, __int64, char);
 __int64 gfxa_c702b0(__int64, int, __int64, unsigned __int64);
 __int64 gfxa_c71600(__int64, int, __int64, unsigned __int64, __int64,
-                           unsigned __int64);
+                    unsigned __int64);
 _QWORD* HubCharacterNatives_ca8f80(_QWORD*);
 __int64 Character_caaee0(__int64 result, int, char);
 __int64 game_script_cab670(__int64 result);
@@ -1332,7 +1331,8 @@ __int64 GameHr_cb9240(_QWORD* a1)
           }
           result = *(_QWORD*)(i - 24);
           if (result != 0) {
-            result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(result);
+            result =
+                _ZNSt3__119__shared_weak_count14__release_weakEv_plt(result);
           }
         }
         *(_QWORD*)(v14 + 408) = v15;

@@ -4,7 +4,8 @@
 
 __attribute__((swiftcall)) void
 CombatCharacterSound_1091ac0(PSEUDO_X8, __int64 result, __int64, float);
-__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64, __int64, float);
+__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64,
+                                                           __int64, float);
 __int64 game_10f1b40();
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_2005f10[])();
@@ -122,8 +123,8 @@ LABEL_30:
   v20_.v21 = nullptr;
   v22_.v23 = v17;
   v22_.v24 = &v22_.v22;
-  llvm_libcxx_21_libcxx_include___functional_10aa280(0, (__int64)&v22_.v22, (__int64)v20_.v20,
-                      0x1.0000000000000p+0f);
+  llvm_libcxx_21_libcxx_include___functional_10aa280(
+      0, (__int64)&v22_.v22, (__int64)v20_.v20, 0x1.0000000000000p+0f);
   if (v20_.v21 == v20_.v20) {
     v18 = 32;
     goto LABEL_34;

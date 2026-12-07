@@ -67,8 +67,7 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
                                                           __int64* a2);
 _QWORD* EffectModule_bd3360_alt1(_QWORD* result,
                                  __int64*) __asm__("EffectModule_bd3360");
-__int64 GameRoutine_bd3660_alt1(__int64 result,
-                                __int64*) __asm__("wld_bd3660");
+__int64 GameRoutine_bd3660_alt1(__int64 result, __int64*) __asm__("wld_bd3660");
 __int64 GameHr_98ed40(__int64);
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
@@ -388,7 +387,7 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
           (__int64*)(unsigned long long)r_;
         });
         GameHr_14a10d0(&v62_.v62, (__int64)v15, v16,
-                            (__int64)&GameData_1a9f09e),
+                       (__int64)&GameData_1a9f09e),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         if (*v62_.v62 == 0 ||

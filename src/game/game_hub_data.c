@@ -80,8 +80,7 @@ _QWORD* Manager_66cc20_alt1(__int64*, _QWORD*) __asm__("Manager_66cc20");
 __attribute__((swiftcall)) void
 LocatorDispos_db1e20_alt1(PSEUDO_X8,
                           __int64* result) __asm__("LocatorDispos_db1e20");
-__int64* GameRoutine_dbd1a0_alt1(__int64*,
-                                 __int64*) __asm__("game_dbd1a0");
+__int64* GameRoutine_dbd1a0_alt1(__int64*, __int64*) __asm__("game_dbd1a0");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 GameHr_876a40(_QWORD*, _QWORD*);

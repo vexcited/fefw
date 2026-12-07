@@ -68,7 +68,8 @@ __int64 GameRoutine_b54ca0(__int64, __int64, __int64*);
 __int64 GameRoutine_b5a5d0(__int64, __int64, __int64*);
 __int64 GameRoutine_b5acb0(__int64, __int64, __int64*);
 __int64 TaskDoF_b5b7e0(__int64, _QWORD*, _QWORD*, _QWORD*, __int64);
-__int64 ResourceBuilder_b6b560(__int64, _QWORD*, _QWORD*, __int64*, float32x4_t*);
+__int64 ResourceBuilder_b6b560(__int64, _QWORD*, _QWORD*, __int64*,
+                               float32x4_t*);
 __int64 TaskMotionBlur_b6ef60(__int64, _QWORD*, _QWORD*, __int64*,
                               unsigned int*);
 __int64 nn_os_ConvertToTimeSpan(_QWORD);
