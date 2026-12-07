@@ -4,7 +4,7 @@
 
 __int64 BasicMenuCursor_16de1f0(_QWORD, _QWORD, _QWORD);
 __int64 BasicMenu_16dd8b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_717660(_QWORD);
+__int64 GameHr_717660(_QWORD);
 __int64 GameRoutine_7209e0(_QWORD);
 __int64 Impl_717b40(_QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -83,7 +83,7 @@ __int64 game_data_9cf4a0(__int64 a1)
   *(_QWORD*)v2 = game_facility_anonymous_ProcObeliskDepositoryRideMenu_vtable;
   *(_QWORD*)(v2 + 176) = game_menu_MenuInput_InputUnknown00_ptr_1fb7600;
   *(_QWORD*)(v2 + 1056) = game_menu_GameMenuImpl_ImplUnknown00_ptr_1fb76d0;
-  GameRoutine_717660(v6);
+  GameHr_717660(v6);
   v7 = GameData_212cfa0;
   v8 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + GameData_212cfa0);
   v9 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + GameData_212cfa0 + 8);
