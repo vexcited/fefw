@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8234c0(void);
+__int64 GameHr_8234c0(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fdae50[])();
@@ -36,7 +36,7 @@ __int64 Camera_Destructor_d1dca0(__int64 a1)
 
   *(_QWORD*)a1 = game_zview_Camera_vtable;
   if (*(_BYTE*)(a1 + 920) == 1) {
-    GameRoutine_8234c0();
+    GameHr_8234c0();
     *(_BYTE*)(a1 + 920) = 0;
   }
   v2 = *(_QWORD*)(a1 + 1176);

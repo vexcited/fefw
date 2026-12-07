@@ -13,7 +13,7 @@ extern __int64 GameData_220f870;
 extern int GameData_22230f8;
 __int64 Cursor_Destructor_f565b0(_QWORD* a1);
 __int64 GameRoutine_14a1390(_QWORD, _QWORD);
-__int64 GameRoutine_d740c0(_QWORD, _QWORD);
+__int64 GameHr_d740c0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -39,9 +39,9 @@ Cursor_Impl_Destructor_alt1(__int64 a1) __asm__("Cursor_Impl_Destructor");
 __int64* Manager_bc6460(float*, float32x4_t*, char);
 unsigned __int128 Manager_bc6460_pair(float*, float32x4_t*,
                                       char) __asm__("Manager_bc6460");
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
+__int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameRoutine_14a1390");
-__int64 GameRoutine_14a3920(__int64 result);
+__int64 game_14a3920(__int64 result);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern _UNKNOWN* GameData_212c540;
@@ -72,7 +72,7 @@ float game_d26b60(__int64);
 void game_cfc7c0(__int64, float*, char, float);
 void Cursor_f56980(int8x16_t* a1);
 __attribute__((swiftcall)) void game_d75140(PSEUDO_X8, __int64, int, __int64);
-__int64 GameRoutine_d740c0_alt1(__int64, int*) __asm__("GameRoutine_d740c0");
+__int64 GameRoutine_d740c0_alt1(__int64, int*) __asm__("GameHr_d740c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -700,7 +700,7 @@ __int64 Cursor_f57960(__int64 a1)
         v8 = COERCE_AS(__typeof__(v8), (unsigned long long)(r_ >> 64));
         (__int64*)(unsigned long long)r_;
       });
-      GameRoutine_14a10d0(&v22_.v22, (__int64)v7, v8,
+      GameHr_14a10d0(&v22_.v22, (__int64)v7, v8,
                           (__int64)&GameData_1a9f09e),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -781,7 +781,7 @@ __int64 Cursor_f57960(__int64 a1)
       } while (v17 < v16);
     }
   }
-  return GameRoutine_14a3920(v14);
+  return game_14a3920(v14);
 }
 
 __int64 Cursor_f57c50(__int64 a1)

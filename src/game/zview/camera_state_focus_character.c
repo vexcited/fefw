@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-_QWORD* GameRoutine_d20f00(_QWORD* result);
+_QWORD* GameHr_d20f00(_QWORD* result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_zview_CameraStateFocusCharacter_vtable[])();
@@ -26,12 +26,12 @@ extern __int64* GameData_212eba8[8];
 extern __int64* GameData_212eda8[10];
 struct PseudoSret __cxa_guard_acquire(_QWORD);
 __int64 CameraStateFocusCharacter_Unknown2(__int64 a1);
-bool GameRoutine_d27d30(__int64);
+bool game_d27d30(__int64);
 extern __int64* GameData_212ed08[13];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_1016910(__int64, float);
+float GameHr_1016910(__int64, float);
 float GameRoutine_1016b40(float32x4_t*, float);
-float GameRoutine_d21160(__int64);
+float game_zview_d21160(__int64);
 void CameraStateFocusCharacter_Unknown3(__int64 a1);
 __int64
 HubCharacterNatives_cf7940_alt1(__int64) __asm__("HubCharacterNatives_cf7940");
@@ -144,7 +144,7 @@ _QWORD* CameraStateFocusCharacter_Destructor(__int64 a1)
   if (v14 != 0) {
     std___1___shared_weak_count___release_weak(v14);
   }
-  return GameRoutine_d20f00((_QWORD*)a1);
+  return GameHr_d20f00((_QWORD*)a1);
 }
 
 __int64 CameraStateFocusCharacter_Unknown2(__int64 a1)
@@ -508,7 +508,7 @@ LABEL_24:
   *(_QWORD*)(a1 + 1200) = v11;
   *(float*)(a1 + 1208) = v13;
   *(float*)(a1 + 1304) = v13;
-  v18 = GameRoutine_d27d30(*GameData_212ed08[0]);
+  v18 = game_d27d30(*GameData_212ed08[0]);
   v19 = *(float*)(a1 + 1308);
   v20 = *(float*)(a1 + 1304);
   *(_BYTE*)(a1 + 1060) = v18;
@@ -530,7 +530,7 @@ LABEL_24:
   }
 LABEL_36:
   *(float*)(a1 + 1308) = v19;
-  GameRoutine_1016910(a1 + 992, v12);
+  GameHr_1016910(a1 + 992, v12);
   GameRoutine_1016b40((float32x4_t*)(a1 + 992), v12);
   v22 = *(_QWORD*)(a1 + 880);
   v23 = *(_QWORD*)(a1 + 888);
@@ -648,7 +648,7 @@ LABEL_44:
 LABEL_69:
   *(_DWORD*)(a1 + 836) = *(_DWORD*)(a1 + 996);
   *(_DWORD*)(a1 + 832) = *(_DWORD*)(a1 + 1000);
-  GameRoutine_d21160(a1);
+  game_zview_d21160(a1);
   *(_BYTE*)(a1 + 1313) = 1;
 }
 

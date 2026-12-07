@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_1553220(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1fdb1a8[])();
 extern __int64 (*game_zview_Input_vtable[])();
@@ -46,7 +46,7 @@ __int64 Input_Destructor(__int64 result)
   v1 = result;
   *(_QWORD*)result = game_zview_Input_vtable;
   if (*(_BYTE*)(result + 273) == 1) {
-    result = GameRoutine_1553220(15);
+    result = GameHr_1553220(15);
     *(_BYTE*)(v1 + 273) = 0;
   }
   if (*(_BYTE*)(v1 + 272) == 1) {
@@ -55,7 +55,7 @@ __int64 Input_Destructor(__int64 result)
          v2 == 2)) {
       v3 = 13;
     }
-    result = GameRoutine_1553220(v3);
+    result = GameHr_1553220(v3);
     *(_BYTE*)(v1 + 272) = 0;
   }
   v4 = *(_QWORD*)(v1 + 184);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_edf510(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_edf510(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void Quat_622ac0(PSEUDO_X8, float32x2_t*);
 __int64 CharacterModel_cf4c10(__int64);
 __int64 CharacterModel_cf5a50(__int64);
@@ -10,7 +10,7 @@ __int64 CharacterModel_cf5c00(__int64);
 __int64 CharacterModel_cf67d0(__int64 result);
 __int64 CharacterModel_cf6940(__int64, long double, double);
 __int64 GameHr_cf6d00(__int64);
-__int64 GameRoutine_d60750(__int64 result);
+__int64 GameHr_d60750(__int64 result);
 __int64 HubCharacterNatives_cf7940(__int64);
 __int64 UnitActor_819f40(__int64);
 __int64 UnitActor_81a540(__int64, unsigned int, __int64);
@@ -27,7 +27,7 @@ extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_script_hub_g_frame_counter;
 extern int GameData_21d92e0;
 void CharacterCollisionShape_fff0a0(__int64, long double);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void game_cfc7c0(__int64, float*, char, float);
 void game_zview_ceb260(__int64 a1, char a2);
 void game_zview_ceba80(__int64 a1, long double a2);
@@ -268,7 +268,7 @@ void game_zview_ceba80(__int64 a1, long double a2)
   v5 = *(_QWORD*)(a1 + 8);
   if (*(_BYTE*)(v5 + 145) == 1) {
     v6 = *(_QWORD*)(v5 + 328);
-    GameRoutine_d60750(v6),
+    GameHr_d60750(v6),
         v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
     if (*(float*)(v6 + 376) > 0x0.0p+0f || *(_DWORD*)(a1 + 512) == 2) {
       return;
@@ -704,7 +704,7 @@ LABEL_82:
                   .n128_f32[3] != 0x1.0000000000000p+0f) {
       LABEL_96:
         if (*(_BYTE*)(a1 + 540) == 1) {
-          GameRoutine_edf510((void*)((__int64)v62), GameData_21f3cb0 + 16);
+          game_edf510((void*)((__int64)v62), GameData_21f3cb0 + 16);
           LANES128(v49).n128_u32[0] = 0;
           LANES128(v49).n128_u64[1] = 0;
           if ((*(_BYTE*)(a1 + 568) & 2) != 0 ||
@@ -717,7 +717,7 @@ LABEL_82:
             v51 = v50[3];
           }
           if ((*(_BYTE*)(a1 + 540) & 1) == 0) {
-            GameRoutine_8123d0();
+            GameHr_8123d0();
           }
           v52 = *(_DWORD*)(a1 + 536);
           v63_.v63 = v51;

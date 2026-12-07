@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_e2ddb0(__int64, __int64, __int64);
 __int64 GameRoutine_e326e0(_QWORD, _QWORD);
-__int64 GameRoutine_ea0220(_QWORD, _QWORD, _QWORD, _QWORD, long double);
+__int64 JostleManager_ea0220(_QWORD, _QWORD, _QWORD, _QWORD, long double);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -14,9 +14,9 @@ extern __int64 GameData_22162a8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f338[15];
 float GameRoutine_e2d770(__int64, float*, float*, float*, float*);
-float GameRoutine_e9f200(_QWORD);
+float game_e9f200(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_e334b0(void);
 void StateMachines_e31cc0(__int64 a1);
 _QWORD* StateMachines_e320e0(_QWORD* result);
@@ -582,7 +582,7 @@ __int64 StateMachines_e32f40(__int64 a1, float* a2, __int64 a3)
       v9 = *(_QWORD*)(v3 + 136);
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
                                 memory_order_relaxed);
-      *(float*)&v10 = fmaxf(GameRoutine_e9f200(v9), 0.6f);
+      *(float*)&v10 = fmaxf(game_e9f200(v9), 0.6f);
       v11 = *(float*)(v8 + 88);
       v12 = (*(_BYTE*)(v8 + 92) & (v11 < *(float*)&v10)) == 0;
       add = atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
@@ -598,7 +598,7 @@ __int64 StateMachines_e32f40(__int64 a1, float* a2, __int64 a3)
       }
     }
     else {
-      *(float*)&v10 = fmaxf(GameRoutine_e9f200(*(_QWORD*)(v3 + 136)), 0.6f);
+      *(float*)&v10 = fmaxf(game_e9f200(*(_QWORD*)(v3 + 136)), 0.6f);
       if ((*(_BYTE*)(v8 + 92) & (*(float*)(v8 + 88) < *(float*)&v10)) != 0) {
         LODWORD(v10) = *(_DWORD*)(v8 + 88);
       }
@@ -610,7 +610,7 @@ __int64 StateMachines_e32f40(__int64 a1, float* a2, __int64 a3)
     if (v18 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v18 + 8), 1u,
                                 memory_order_relaxed);
-      v19 = GameRoutine_ea0220(v15, v17, a2, a3, v10);
+      v19 = JostleManager_ea0220(v15, v17, a2, a3, v10);
       if (atomic_fetch_add((atomic_ullong* volatile)(v18 + 8),
                            0xFFFFFFFFFFFFFFFFLL) != 0) {
         if ((v19 & 1) != 0) {
@@ -625,7 +625,7 @@ __int64 StateMachines_e32f40(__int64 a1, float* a2, __int64 a3)
         }
       }
     }
-    else if ((GameRoutine_ea0220(v15, v17, a2, a3, v10) & 1) != 0) {
+    else if ((JostleManager_ea0220(v15, v17, a2, a3, v10) & 1) != 0) {
       return 1;
     }
   }
@@ -657,7 +657,7 @@ __int64 StateMachines_e335a0(__int64 result)
          v3 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v5 + 8 * v4) + 16LL))(
              *(_QWORD*)(v5 + 8 * v4)),
          (*(_BYTE*)(v1 + 12) & 1) == 0)) {
-      GameRoutine_8123d0(v3);
+      GameHr_8123d0(v3);
     }
     v6 = *(_QWORD*)(*(_QWORD*)(v1 + 24) + 8LL * *(int*)(v1 + 8));
     result = (*(__int64 (**)(__int64))(*(_QWORD*)v6 + 24LL))(v6);

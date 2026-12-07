@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cf7940(__int64);
-__int64 GameRoutine_cfa2a0(_QWORD);
+__int64 HubCharacterNatives_cf7940(__int64);
+__int64 WaitRelease_cfa2a0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
@@ -95,7 +95,7 @@ _QWORD* InitSetup_Unknown4(_QWORD* result)
         return result;
       }
       v11 = result;
-      result = (_QWORD*)GameRoutine_cf7940(v1);
+      result = (_QWORD*)HubCharacterNatives_cf7940(v1);
       if (result != nullptr) {
         v12 = v11;
         if ((atomic_load_explicit((atomic_uchar* volatile)GameData_212deb8,
@@ -127,7 +127,7 @@ _QWORD* InitSetup_Unknown4(_QWORD* result)
                 }
                 if ((*(_BYTE*)(v17 + 128) & 1) == 0 &&
                     (*(_BYTE*)(v17 + 129) & 1) != 0) {
-                  return (_QWORD*)GameRoutine_cfa2a0(v17 + 32);
+                  return (_QWORD*)WaitRelease_cfa2a0(v17 + 32);
                 }
               }
             }

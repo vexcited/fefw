@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*GameData_1fe3568[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -15,7 +15,7 @@ extern _UNKNOWN GameData_220f8e0;
 __int64 GameRoutine_d43a10();
 __int64 game_zview_d43b74()
 {
-  return GameRoutine_2b0((__int64)GameRoutine_d43a10,
+  return GameHr_2b0((__int64)GameRoutine_d43a10,
                          (__int64)&GameData_220f8e0,
                          (__int64)&GameData_1f50948);
 }
@@ -48,7 +48,7 @@ _QWORD* game_zview_e20380(__int64 a1)
     v8 = v7 + v6;
     v3[1] = v7;
     v3[3] = v7 + v6;
-    GameRoutine_1a0b950(v7, v5, v6);
+    memcpy_plt(v7, v5, v6);
     v3[2] = v8;
   }
   return v3;

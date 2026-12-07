@@ -26,7 +26,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_cef860(__int64*, __int64);
+__int64 GameHr_cef860(__int64*, __int64);
 __int64 HubCharacterNatives_cea6b0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_zview_ffe870(_QWORD*);
@@ -43,7 +43,7 @@ extern __int64* GameData_212fc08[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void CharacterCollisionShape_fff0a0(__int64);
-void GameRoutine_cf3c40(__int64, __int64);
+void GameHr_cf3c40(__int64, __int64);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void game_zview_CharacterController_CharacterController(__int64, __int64);
@@ -268,7 +268,7 @@ __int64 game_zview_Character_Character(__int64 a1)
   v10 = fw_memory_HeapManager_Allocate(*v6, 416, 16, 0),
   v33 = COERCE_AS(__typeof__(v33),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_cf3c40(v10, a1),
+  GameHr_cf3c40(v10, a1),
       v33 = COERCE_AS(__typeof__(v33),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v11 = *(_QWORD*)(a1 + 8);
@@ -400,7 +400,7 @@ __int64 game_zview_Character_Character(__int64 a1)
   v110_.v111 = v110_.v110;
   v32 = *(_QWORD*)(a1 + 408);
   if (v32 >= *(_QWORD*)(a1 + 416)) {
-    v34 = GameRoutine_cef860((__int64*)(a1 + 400), (__int64)v110_.v110),
+    v34 = GameHr_cef860((__int64*)(a1 + 400), (__int64)v110_.v110),
     v33 = COERCE_AS(__typeof__(v33),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }

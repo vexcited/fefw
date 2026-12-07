@@ -6,7 +6,7 @@
 
 __attribute__((swiftcall)) void RouteNavMesh_fe7000(PSEUDO_X8, _QWORD*,
                                                     __int128*, float, float);
-__int64 GameRoutine_d13780(__int64 result, __int64*, int);
+__int64 GameHr_d13780(__int64 result, __int64*, int);
 __int64 StateAttack_d45e00(__int64, _QWORD*);
 __int64 WaitRelease_cfa2a0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -17,7 +17,7 @@ __int64 game_zview_d17160(float, __int64, __int64, float32x4_t*, float32x4_t*);
 __int64 game_zview_ffe9d0_alt1(_QWORD*) __asm__("game_zview_ffe9d0");
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-bool GameRoutine_d4eca0(__int64*, __int64);
+bool GameHr_d4eca0(__int64*, __int64);
 bool game_zview_d0bdc0(__int64, int, __int64);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -36,7 +36,7 @@ extern __int64 GameData_22110c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
-float GameRoutine_a5eaa0(float, float, float);
+float game_templates_a5eaa0(float, float, float);
 float fmodf(float, float);
 int __cxa_guard_acquire(__int64);
 unsigned int* RouteNavMesh_fe6c60(_QWORD*, unsigned int**);
@@ -410,7 +410,7 @@ float* game_zview_d148e0(float32x4_t* a1, char a2)
                          *(float*)(*(_QWORD*)(LANES128(*(a1)).n128_u64[0] + 8) +
                                    228LL)));
   a1[3] = v7;
-  v8 = GameRoutine_a5eaa0(LANES128(v7).n128_f32[0], LANES128(v7).n128_f32[1],
+  v8 = game_templates_a5eaa0(LANES128(v7).n128_f32[0], LANES128(v7).n128_f32[1],
                           LANES128(v7).n128_f32[2]);
   v9 = LANES128(a1[3]).n128_f32[0];
   v10 = (float)(v8 + 0x1.0000000000000p+0f) * 0x1.0000000000000p-1f;
@@ -427,7 +427,7 @@ float* game_zview_d148e0(float32x4_t* a1, char a2)
     v12 = 0x0.0p+0f;
   }
   LANES128(a1[4]).n128_f32[0] = v12;
-  v13 = (float)(GameRoutine_a5eaa0(LANES128(a1[3]).n128_f32[1],
+  v13 = (float)(game_templates_a5eaa0(LANES128(a1[3]).n128_f32[1],
                                    LANES128(a1[3]).n128_f32[2], v9) +
                 0x1.0000000000000p+0f) *
         0x1.0000000000000p-1f;
@@ -445,7 +445,7 @@ float* game_zview_d148e0(float32x4_t* a1, char a2)
   }
   v16 = a1[3];
   LANES128(a1[4]).n128_f32[1] = v15;
-  v17 = (float)(GameRoutine_a5eaa0(LANES128(a1[3]).n128_f32[2],
+  v17 = (float)(game_templates_a5eaa0(LANES128(a1[3]).n128_f32[2],
                                    LANES128(v16).n128_f32[0],
                                    LANES128(v16).n128_f32[1]) +
                 0x1.0000000000000p+0f) *
@@ -1390,7 +1390,7 @@ __int64 game_zview_dab2c0(_QWORD* a1, __int64* a2, int a3)
   if (v5 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 8), 1u,
                               memory_order_relaxed);
-    result = GameRoutine_d13780(v4, v18, a3);
+    result = GameHr_d13780(v4, v18, a3);
     if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
@@ -1442,7 +1442,7 @@ __int64 game_zview_dab2c0(_QWORD* a1, __int64* a2, int a3)
     }
   }
   else {
-    result = GameRoutine_d13780(v4, v18, a3);
+    result = GameHr_d13780(v4, v18, a3);
     v9 = *a2;
     v8 = a2[1];
     if (v8 != 0) {
@@ -1644,20 +1644,20 @@ void game_zview_dab870(__int64 a1, __int64** a2, char a3)
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 16), 1u,
                                     memory_order_relaxed);
         }
-        if (GameRoutine_d4eca0(v37, (__int64)&v40_.v40)) {
+        if (GameHr_d4eca0(v37, (__int64)&v40_.v40)) {
           v36[0] = v18;
           v36[1] = v17;
           if (v17 != 0) {
             atomic_fetch_add_explicit((atomic_ullong* volatile)(v17 + 16), 1u,
                                       memory_order_relaxed);
-            v28 = GameRoutine_d4eca0(v36, (__int64)&v38_.v38);
+            v28 = GameHr_d4eca0(v36, (__int64)&v38_.v38);
             std___1___shared_weak_count___release_weak(v17);
             if (v7 == 0) {
               goto LABEL_40;
             }
           }
           else {
-            v28 = GameRoutine_d4eca0(v36, (__int64)&v38_.v38);
+            v28 = GameHr_d4eca0(v36, (__int64)&v38_.v38);
             if (v7 == 0) {
               goto LABEL_40;
             }

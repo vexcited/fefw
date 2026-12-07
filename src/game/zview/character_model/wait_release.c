@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterModel_cf4780(__int64);
-__int64 GameRoutine_cf26c0(__int64, __int64);
+__int64 game_zview_cf26c0(__int64, __int64);
 __int64 GameRoutine_cfa2a0(_QWORD);
 extern __int64* GameData_212eba8[8];
 __int64 WaitRelease_Unknown4(__int64 a1);
 __int64 HubCharacterNatives_cf7940(__int64);
 __int64 WaitRelease_cfa2a0(__int64 result, long double);
 char* GameRoutine_cf5da0(__int64);
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD, long double);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);
 __int64 WaitRelease_cfa2a0(__int64 result, long double a2);
 __int64 WaitRelease_cfb010(__int64 a1, __int64* a2);
 __int64 WaitRelease_cfa2a0_alt1(__int64 result) __asm__("WaitRelease_cfa2a0");
@@ -21,7 +21,7 @@ __int64 WaitRelease_Unknown4(__int64 a1)
   __int64 result;
   __int64 v3;
 
-  result = GameRoutine_cf26c0(*GameData_212eba8[0],
+  result = game_zview_cf26c0(*GameData_212eba8[0],
                               *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL));
   if ((result & 1) != 0) {
     result = CharacterModel_cf4780(*(_QWORD*)(a1 + 8));
@@ -62,7 +62,7 @@ __int64 WaitRelease_cfa2a0(__int64 result, long double a2)
          v4 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v6 + 8 * v5) + 16LL))(
              *(_QWORD*)(v6 + 8 * v5)),
          (*(_BYTE*)(v2 + 12) & 1) == 0)) {
-      GameRoutine_8123d0(v4, a2);
+      GameHr_8123d0(v4, a2);
     }
     v7 = *(_QWORD*)(*(_QWORD*)(v2 + 24) + 8LL * *(int*)(v2 + 8));
     result = (*(__int64 (**)(__int64))(*(_QWORD*)v7 + 24LL))(v7);

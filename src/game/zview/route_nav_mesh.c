@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_fe6920(void);
-__int64 GameRoutine_fe7660(_QWORD);
+__int64 GameHr_fe7660(_QWORD);
 __int64 GameRoutine_fe7820(_QWORD, _QWORD);
-__int64 GameRoutine_fe7900(float);
+__int64 GameHr_fe7900(float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __n128 GameRoutine_fe6920_alt1(_QWORD*,
@@ -20,11 +20,11 @@ __n128 RouteNavMesh_Unknown5_alt1(_QWORD* a1) __asm__("RouteNavMesh_Unknown5");
 __int64 RouteNavMesh_fe6b60_alt1(_QWORD* a1, __int64 a2,
                                  __n128 a3) __asm__("RouteNavMesh_fe6b60");
 __int64 GameRoutine_268800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(__int64, __int64);
+__int64 GameHr_634d80(__int64, __int64);
 __int64 GameRoutine_fe7900_alt1(__int64 result,
-                                float) __asm__("GameRoutine_fe7900");
-__int64 GameRoutine_fe7ea0(_QWORD);
-__int64 GameRoutine_fe7fa0(_QWORD, _QWORD, _QWORD);
+                                float) __asm__("GameHr_fe7900");
+__int64 GameHr_fe7ea0(_QWORD);
+__int64 game_zview_fe7fa0(_QWORD, _QWORD, _QWORD);
 __int64 dtFreeNavMesh(__int64 result);
 __int64 dtFreeNavMeshQuery(__int64 result);
 __int64 dtFreeTileCache(__int64 result);
@@ -48,7 +48,7 @@ extern __int64 (*fs_Memory_vtable_ptr)();
 extern __int64* snd_g_fileIndex_ptr[2];
 extern __int64 GameData_220f8b0;
 extern __int64 game_script_hub_g_frame_counter;
-unsigned __int64 GameRoutine_6360e0(__int64, __int64, unsigned __int64, char,
+unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char,
                                     int);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_fe74e0(void);
@@ -64,7 +64,7 @@ void RouteNavMesh_fe7820(_QWORD* a1, __int64 a2);
 __attribute__((swiftcall)) void
 RouteNavMesh_fe7b50(PSEUDO_X8 x8_, _QWORD* result, __int128* a2, __int128* a3);
 __int64*** GameRoutine_fe7fa0_alt1(__int64*** result, __int64**,
-                                   __int64*) __asm__("GameRoutine_fe7fa0");
+                                   __int64*) __asm__("game_zview_fe7fa0");
 __int64 GameHr_268800(__int64*, __int64, __int64, __int64, _DWORD*, __int64);
 __int64 dtNavMeshQuery_findPath_alt1(_QWORD*, unsigned int, unsigned int,
                                      float*, float*, __int64, unsigned int*,
@@ -80,10 +80,10 @@ __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void GameRoutine_fe7ea0_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_fe7ea0");
+                             unsigned __int64) __asm__("GameHr_fe7ea0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_fe7660_alt1(__int64) __asm__("GameRoutine_fe7660");
+__int64 GameRoutine_fe7660_alt1(__int64) __asm__("GameHr_fe7660");
 __int64 RouteNavMesh_fe6c60_alt1(_QWORD*,
                                  unsigned int**) __asm__("RouteNavMesh_fe6c60");
 __int64 RouteNavMesh_fe7820_alt1(_QWORD*,
@@ -205,7 +205,7 @@ _QWORD* RouteNavMesh_fe6920(_QWORD* result)
     }
     v6 = v2[39];
     if (v6 != 0) {
-      GameRoutine_634d80(*(_QWORD*)(v6 + 8), v6);
+      GameHr_634d80(*(_QWORD*)(v6 + 8), v6);
       v2[39] = 0;
     }
     v7 = v2[5];
@@ -686,7 +686,7 @@ __int64 RouteNavMesh_fe7760(__int64* a1)
 
   v1 = a1[39];
   if (v1 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
     a1[39] = 0;
   }
   v3 = a1[5];
@@ -743,7 +743,7 @@ void RouteNavMesh_fe7820(_QWORD* a1, __int64 a2)
 
   v3 = a1[39];
   if (v3 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v3 + 8), v3);
+    GameHr_634d80(*(_QWORD*)(v3 + 8), v3);
     a1[39] = 0;
   }
   v5 = a1[5];
@@ -762,7 +762,7 @@ void RouteNavMesh_fe7820(_QWORD* a1, __int64 a2)
     a1[3] = 0;
   }
   v8 = snd_g_fileIndex_ptr[0];
-  if ((GameRoutine_6360e0(*snd_g_fileIndex_ptr[0], *(_QWORD*)a2,
+  if ((fs_6360e0(*snd_g_fileIndex_ptr[0], *(_QWORD*)a2,
                           *(_QWORD*)(a2 + 8), 0, 0) &
        1) != 0) {
     v9 = *(_QWORD*)a2;

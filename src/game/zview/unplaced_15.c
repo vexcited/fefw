@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* fw_world_SwapCallables(_QWORD* result, _QWORD*);
-__int64 GameRoutine_d23e60(_BYTE*, __int64*);
+__int64 GameHr_d23e60(_BYTE*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_world_JobContext_Drain(unsigned int*);
 __int64 fw_world_JobContext_Wait(__int64 result, unsigned int);
@@ -23,8 +23,8 @@ extern __int64 GameData_21323e8[4];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_cf12a0(_QWORD*);
-void GameRoutine_d23f80(__int64);
+void GameHr_cf12a0(_QWORD*);
+void GameHr_d23f80(__int64);
 void __attribute__((noreturn)) GameRoutine_cf3740();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -336,7 +336,7 @@ LABEL_78:
     }
   LABEL_90:
     *(_QWORD*)(a1 + 56) = 0;
-    GameRoutine_cf12a0((_QWORD*)a1);
+    GameHr_cf12a0((_QWORD*)a1);
     v35 = *(_QWORD*)(a1 + 56);
     if (v35 != 0) {
     LABEL_84:
@@ -449,9 +449,9 @@ LABEL_78:
       }
     LABEL_127:
       if (v50 != v46 - v47) {
-        GameRoutine_cf12a0((_QWORD*)a1);
+        GameHr_cf12a0((_QWORD*)a1);
       }
-      GameRoutine_d23f80(*(_QWORD*)(a1 + 72));
+      GameHr_d23f80(*(_QWORD*)(a1 + 72));
       v54 = *(_QWORD*)(a1 + 56);
       if (v54 != 0) {
         v55 = *(__int64**)(a1 + 32);
@@ -467,7 +467,7 @@ LABEL_78:
               if ((v64 & 0x200) == 0 && (v64 & 2) != 0 &&
                   !(*(float*)(v62 + 828) > 0x0.0p+0f) &&
                   !((unsigned int)(*(int*)(v63 + 376) - 1) > 2) &&
-                  (GameRoutine_d23e60(v57, *(__int64**)(*v55 + 632)) & 1) !=
+                  (GameHr_d23e60(v57, *(__int64**)(*v55 + 632)) & 1) !=
                       0) {
                 v65 = *v55;
                 v66 = *(float*)(**(_QWORD**)(*v55 + 632) + 528LL);

@@ -19,9 +19,9 @@ extern __int64 GameData_220f8b0;
 extern __int64 GameData_22110c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 float CharacterRotate_d52080(__int64);
-float GameRoutine_1a0a550(float, float);
-float GameRoutine_1a0a6a0(float, float);
-float GameRoutine_1a0ab40(float, float);
+float powf_plt(float, float);
+float fmodf_plt(float, float);
+float atan2f_plt(float, float);
 // A pair of floats comes back in s0 and s1.
 typedef struct {
   float x, y;
@@ -432,7 +432,7 @@ float game_zview_character_controller_d40ea0(__int64 a1)
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-          v87 = GameRoutine_1a0a6a0(*(float*)(v85 + 36) - v86,
+          v87 = fmodf_plt(*(float*)(v85 + 36) - v86,
                                     0x1.921fb60000000p+2f),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -468,13 +468,13 @@ float game_zview_character_controller_d40ea0(__int64 a1)
               v72 = v72 / v76;
               v73 = v73 / v76;
             }
-            v75 = GameRoutine_1a0ab40(v72, v73),
+            v75 = atan2f_plt(v72, v73),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(float, "s0", "=w")),
             v0 = COERCE_AS(__typeof__(v0),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           }
-          v77 = GameRoutine_1a0a6a0(
+          v77 = fmodf_plt(
               *(float*)(*(_QWORD*)(*(_QWORD*)(v13 + 8) + 488LL) + 36LL) - v75,
               0x1.921fb60000000p+2f),
           result =
@@ -518,7 +518,7 @@ float game_zview_character_controller_d40ea0(__int64 a1)
                   v58 = v58 / v64;
                   v57 = v57 / v64;
                 }
-                v83 = GameRoutine_1a0ab40(v58, v57),
+                v83 = atan2f_plt(v58, v57),
                 result = COERCE_AS(__typeof__(result),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                 v0 = COERCE_AS(__typeof__(v0),
@@ -689,7 +689,7 @@ float game_zview_character_controller_d40ea0(__int64 a1)
             else {
               v111 = 0x0.0p+0f;
             }
-            v112 = GameRoutine_1a0a550(v111, 0x1.8000000000000p+0f),
+            v112 = powf_plt(v111, 0x1.8000000000000p+0f),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(float, "s0", "=w")),
             v0 = COERCE_AS(__typeof__(v0),
@@ -865,7 +865,7 @@ float game_zview_character_controller_d40ea0(__int64 a1)
                           *(float*)(v139 + 584) = *(float*)(v139 + 584) * v161;
                           *(float*)(v139 + 588) = v161 * *(float*)(v139 + 588);
                         LABEL_191:
-                          v162 = GameRoutine_1a0a6a0(
+                          v162 = fmodf_plt(
                               *(float*)(*(_QWORD*)(*(_QWORD*)(v13 + 8) +
                                                    488LL) +
                                         36LL) -

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cfa2a0(__int64 result, long double);
-__int64 GameRoutine_daa180(_QWORD, _QWORD);
+__int64 WaitRelease_cfa2a0(__int64 result, long double);
+__int64 GameHr_daa180(_QWORD, _QWORD);
 __int64 StateActionBase_d48970(__int64, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -54,7 +54,7 @@ void StateDamage_Unknown4(__int64 a1, long double a2)
   LODWORD(v3) = *(_DWORD*)(a1 + 80);
   if (*(float*)&v3 >= *(float*)(*(_QWORD*)(a1 + 96) + 136LL)) {
     v7 = 8;
-    if ((GameRoutine_daa180(
+    if ((GameHr_daa180(
              *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 32LL), &v7) &
          1) != 0) {
       return;
@@ -70,7 +70,7 @@ void StateDamage_Unknown4(__int64 a1, long double a2)
         *(_BYTE*)(v4 + 36) = 1;
       }
       if ((*(_BYTE*)(v4 + 112) & 1) == 0 && (*(_BYTE*)(v4 + 113) & 1) != 0) {
-        GameRoutine_cfa2a0(v4 + 16, v3);
+        WaitRelease_cfa2a0(v4 + 16, v3);
       }
     }
   }

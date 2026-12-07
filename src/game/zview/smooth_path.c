@@ -45,8 +45,8 @@ void SmoothPath_Destructor(_QWORD* a1);
 __int64 SmoothPath_d92360(__int64* a1, int a2);
 _QWORD* SmoothPath_d928a0(__int64 a1);
 float** SmoothPath_d92a40_alt2(float** result) __asm__("SmoothPath_d92a40");
-_QWORD* GameRoutine_6b4ef0(__int64*, _QWORD*, int8x16_t*);
-__int64 GameRoutine_6b50a0(_QWORD*);
+_QWORD* GameHr_6b4ef0(__int64*, _QWORD*, int8x16_t*);
+__int64 GameHr_6b50a0(_QWORD*);
 __int64 GameRoutine_6b71e0(__int64*);
 __int64 GfxLoader_c48320(__int64 result, __int64*);
 __int64 WayPointBase_d964b0(__int64);
@@ -60,7 +60,7 @@ unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
 unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
                                    unsigned int*, __int64,
                                    _QWORD*) __asm__("game_6b7f00");
-void GameRoutine_c47a00(_QWORD*, __int64*);
+void world_c47a00(_QWORD*, __int64*);
 __int64 SmoothPath_Unknown5_alt1(__int64 a1,
                                  __int64 a2) __asm__("SmoothPath_Unknown5");
 __int64 memset_alt2(__int64, int, unsigned __int64) __asm__("memset");
@@ -75,19 +75,19 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned int* game_6b7f00_alt1(unsigned int*, unsigned __int64, unsigned int*,
                                __int64, __int64*) __asm__("game_6b7f00");
-void GameRoutine_6b4ef0_alt1(__int64*, __int64) __asm__("GameRoutine_6b4ef0");
-void GameRoutine_6b50a0_alt1(__int64*) __asm__("GameRoutine_6b50a0");
+void GameRoutine_6b4ef0_alt1(__int64*, __int64) __asm__("GameHr_6b4ef0");
+void GameRoutine_6b50a0_alt1(__int64*) __asm__("GameHr_6b50a0");
 void GameRoutine_6b71e0_alt1(__int64*) __asm__("GameRoutine_6b71e0");
 void GfxLoader_c48320_alt1(_QWORD*, __int64*) __asm__("GfxLoader_c48320");
 void game_zview_d95860_alt1(__int64*) __asm__("game_zview_d95860");
 void SmoothPath_d92a40(__int64 a1);
 void SmoothPath_Unknown5(__int64 a1, __int64 a2);
 void GameRoutine_6b4ef0_alt2(__int64*, _QWORD*,
-                             int8x16_t*) __asm__("GameRoutine_6b4ef0");
-void GameRoutine_6b50a0_alt2(_QWORD*) __asm__("GameRoutine_6b50a0");
+                             int8x16_t*) __asm__("GameHr_6b4ef0");
+void GameRoutine_6b50a0_alt2(_QWORD*) __asm__("GameHr_6b50a0");
 void SmoothPath_d93540_alt3(float** a1, float** a2, float** a3,
                             unsigned int a4);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 void __attribute__((noreturn)) GameRoutine_d95570_alt2();
@@ -1740,7 +1740,7 @@ float SmoothPath_d93540()
       v3 = COERCE_AS(__typeof__(v3),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
       v34 = 24 * ((24 * (unsigned __int64)v30 - 24) / 0x18) + 24;
-      GameRoutine_1a0ba50((__int64)v33, 0, v34),
+      memset_plt((__int64)v33, 0, v34),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
@@ -1762,7 +1762,7 @@ float SmoothPath_d93540()
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v3 = COERCE_AS(__typeof__(v3),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-      GameRoutine_1a0ba50(v35, 0, v34),
+      memset_plt(v35, 0, v34),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
@@ -1784,7 +1784,7 @@ float SmoothPath_d93540()
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v3 = COERCE_AS(__typeof__(v3),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-      GameRoutine_1a0ba50((__int64)v36, 0, v34),
+      memset_plt((__int64)v36, 0, v34),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
@@ -1806,7 +1806,7 @@ float SmoothPath_d93540()
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v3 = COERCE_AS(__typeof__(v3),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-      GameRoutine_1a0ba50((__int64)v37, 0, v34),
+      memset_plt((__int64)v37, 0, v34),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
@@ -2657,7 +2657,7 @@ LABEL_42:
             LOWORD(f_.v150) = 0;
             f_.v153 = v59;
             ++f_.v140;
-            GameRoutine_c47a00(f_.v135, &f_.v150),
+            world_c47a00(f_.v135, &f_.v150),
                 v10 =
                     COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

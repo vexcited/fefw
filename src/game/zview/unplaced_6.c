@@ -4,12 +4,12 @@
 
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
-__int64* GameRoutine_cf32c0(__int64* result, __int64*, __int64*);
+__int64* GameHr_cf32c0(__int64* result, __int64*, __int64*);
 extern __int128 GameData_1a829d0;
 extern __int128 GameData_1a82a80;
 extern __int128 GameData_1a83800;
 extern __int64 GameData_220b6f0;
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 __int64* game_zview_cf33a0(__int64* a1, __int64* a2, __int64* a3, __int64* a4);
 __attribute__((swiftcall)) void game_zview_d33ac0(PSEUDO_X8 x8_, _QWORD* result,
                                                   unsigned int a2, _QWORD* a3,
@@ -27,7 +27,7 @@ __int64* game_zview_cf33a0(__int64* a1, __int64* a2, __int64* a3, __int64* a4)
   __int64 v13;
   __int64 v14;
 
-  result = GameRoutine_cf32c0(a1, a2, a3);
+  result = GameHr_cf32c0(a1, a2, a3);
   v9 = *a4;
   if ((*(_BYTE*)(*a4 + 456) & 1) != 0) {
     v10 = *a3;
@@ -61,7 +61,7 @@ __int64* game_zview_cf33a0(__int64* a1, __int64* a2, __int64* a3, __int64* a4)
       }
     }
   }
-  GameRoutine_8123d0();
+  GameHr_8123d0();
 }
 
 __attribute__((swiftcall)) void game_zview_d33ac0(PSEUDO_X8 x8_, _QWORD* result,

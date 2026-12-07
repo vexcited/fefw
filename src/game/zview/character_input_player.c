@@ -15,9 +15,9 @@ __int64 CharacterInputPlayer_da9a80(__int64 result, __int64 a2);
 _QWORD* CharacterInputPlayer_da9c00(_QWORD* result, __int64 a2);
 _QWORD* CharacterInputPlayer_da9d60(_QWORD* result, __int64 a2);
 _QWORD* CharacterInputPlayer_da9ec0(_QWORD* result, __int64 a2);
-__int64 GameRoutine_dabe80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dac0a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dac2c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_dabe80(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_dac0a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_dac2c0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fdc498[])();
 extern __int64 (*GameData_1fdc4e8[])();
@@ -35,33 +35,33 @@ __int64 game_zview_CharacterInputPlayer_CharacterInputPlayer_lambda2_Invoke(
     __int64 a1, int* a2, _QWORD* a3);
 __int64 CharacterInputPlayer_da9a80_alt1(_QWORD, _QWORD) __asm__(
     "CharacterInputPlayer_da9a80");
-__int64 GameRoutine_d1f5e0(_QWORD, _QWORD);
-__int64 GameRoutine_d27e60(_QWORD, _QWORD);
+__int64 GameHr_d1f5e0(_QWORD, _QWORD);
+__int64 GameHr_d27e60(_QWORD, _QWORD);
 bool GameRoutine_d26f50(__int64, int);
 extern __int64 GameData_212d310;
 extern __int64 GameData_212dc38[7];
 extern __int64 GameData_220b6f0;
 extern __int64 game_script_hub_g_frame_counter;
 float CharacterInputPlayer_d4f350(__int64, __int64);
-float GameRoutine_d26b60(__int64);
+float game_d26b60(__int64);
 float GameRoutine_e1f180(_QWORD, _QWORD, _QWORD);
 __int64 CharacterInputPlayer_d4f230(__int64 a1);
 __int64
 game_zview_CharacterInputPlayer_CharacterInputPlayer_lambda0_Invoke(__int64 a1,
                                                                     _DWORD* a2);
 __int64 GameRoutine_dabe80_alt1(__int64*, _QWORD*,
-                                __int64) __asm__("GameRoutine_dabe80");
+                                __int64) __asm__("GameHr_dabe80");
 __int64 GameRoutine_dac0a0_alt1(__int64*, _QWORD*,
-                                __int64) __asm__("GameRoutine_dac0a0");
+                                __int64) __asm__("GameHr_dac0a0");
 __int64 GameRoutine_dac2c0_alt1(__int64*, _QWORD*,
-                                __int64) __asm__("GameRoutine_dac2c0");
+                                __int64) __asm__("GameHr_dac2c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__int64 GameRoutine_d1f5e0_alt1(__int64, __int64) __asm__("GameRoutine_d1f5e0");
-__int64 GameRoutine_d27e60_alt1(__int64, int) __asm__("GameRoutine_d27e60");
+__int64 GameRoutine_d1f5e0_alt1(__int64, __int64) __asm__("GameHr_d1f5e0");
+__int64 GameRoutine_d27e60_alt1(__int64, int) __asm__("GameHr_d27e60");
 bool game_d26f50(__int64, int);
 float GameRoutine_e1f180_alt1(__int64, float*,
                               int8x16_t**) __asm__("GameRoutine_e1f180");
@@ -355,7 +355,7 @@ __int64 CharacterInputPlayer_d4f230(__int64 a1)
   v19_.v28 = v8;
   v19_.v29 = v9;
   v10 = GameData_212ed08[0];
-  v11 = GameRoutine_d26b60(*GameData_212ed08[0]),
+  v11 = game_d26b60(*GameData_212ed08[0]),
   v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(float, "s1", "=w"));
   v12 = *v10;
   v13 = v11;

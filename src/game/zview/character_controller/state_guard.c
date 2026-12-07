@@ -10,7 +10,7 @@ __attribute__((swiftcall)) void GameRoutine_d57000(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_cfa2a0(long double);
 __int64 GameRoutine_d47980(_QWORD, _QWORD);
-__int64 GameRoutine_d4eca0(_QWORD, _QWORD);
+__int64 GameHr_d4eca0(_QWORD, _QWORD);
 __int64 GameRoutine_edea70(__int64, float, float);
 __int64 GameRoutine_edede0(__int64, float, float, float);
 __int64 StateActionBase_Unknown5(__int64);
@@ -51,7 +51,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_edede0(__int64, float, float, float);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-bool GameRoutine_d4eca0_alt1(__int64*, __int64) __asm__("GameRoutine_d4eca0");
+bool GameRoutine_d4eca0_alt1(__int64*, __int64) __asm__("GameHr_d4eca0");
 float atan2f_alt1(float, float) __asm__("atan2f");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");

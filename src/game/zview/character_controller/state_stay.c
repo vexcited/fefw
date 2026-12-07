@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cf4c10(__int64);
+__int64 CharacterModel_cf4c10(__int64);
 __int64 GameRoutine_cfa2a0(__int64 result, long double);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -348,7 +348,7 @@ __int64 StateStay_Unknown4(__int64 a1)
   }
   *(_QWORD*)(*(_QWORD*)(a1 + 8) + 584LL) = GameData_22110ac;
   *(_DWORD*)(*(_QWORD*)(a1 + 8) + 600LL) = 0;
-  return GameRoutine_cf4c10(*(_QWORD*)(a1 + 24));
+  return CharacterModel_cf4c10(*(_QWORD*)(a1 + 24));
 }
 
 __int64 StateStay_DeletingDestructor(_QWORD* a1)

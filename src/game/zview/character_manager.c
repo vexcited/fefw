@@ -12,7 +12,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_220f814;
 __int64 CharacterManager_Destructor(_QWORD* a1);
 extern __int64 GameData_21323e8[4];
-float GameRoutine_ceb570(__int64, float result);
+float game_zview_ceb570(__int64, float result);
 void game_zview_CharacterManager_PersistentImpl_lambda0_Invoke(__int64 a1,
                                                                float a2,
                                                                __int64 a3,
@@ -23,7 +23,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern _DWORD* GameData_212d168;
 extern __int64 GameData_21d96b8;
 extern __int64 fw_memory_g_heap_manager;
-void GameRoutine_ceb260(__int64, char);
+void game_zview_ceb260(__int64, char);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_cefa90(void);
 void CharacterManager_cf02a0(_QWORD* a1);
@@ -322,7 +322,7 @@ LABEL_20:
       v41 = *(unsigned __int8*)(v40 + 44);
       v42 = *(_DWORD*)(v40 + 40);
       if (v41 == 1 && v42 == 3) {
-        GameRoutine_ceb260((__int64)a1, 1);
+        game_zview_ceb260((__int64)a1, 1);
       }
       v38 += 16;
     }
@@ -450,7 +450,7 @@ LABEL_20:
         }
         while (v30 != v9) {
           v31 = *v30++;
-          GameRoutine_ceb260(v31, 1);
+          game_zview_ceb260(v31, 1);
         }
         break;
       }
@@ -461,7 +461,7 @@ LABEL_20:
   while (v32 != v33) {
     v34 = *v32;
     v32 += 2;
-    GameRoutine_ceb260(v34, 0);
+    game_zview_ceb260(v34, 0);
   }
   if (*((int*)v3 + 46) > 0 && v3[15] != v3[14]) {
     v35 = 1;
@@ -520,7 +520,7 @@ void game_zview_CharacterManager_PersistentImpl_lambda0_Invoke(__int64 a1,
         }
         v12 = v9;
         do {
-          a2 = GameRoutine_ceb570(*(_QWORD*)(*(_QWORD*)(a1 + 8) + v11), a2);
+          a2 = game_zview_ceb570(*(_QWORD*)(*(_QWORD*)(a1 + 8) + v11), a2);
           ++v10;
           v11 += 16;
         } while (v10 < v12);

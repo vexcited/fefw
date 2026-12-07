@@ -5,7 +5,7 @@
 extern __int64 GameData_220b6f0;
 bool game_zview_CharacterActionCorrection_SerchHitbox_Target_lambda0_Invoke(
     __int64 a1, __int64* a2);
-__attribute__((swiftcall)) void GameRoutine_edf510(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_edf510(PSEUDO_X8, __int64);
 bool nn_g3d_5eb5c0(__int64, float32x4_t*);
 extern __int64 GameData_212dc38[7];
 float atan2f(long double, float);
@@ -70,7 +70,7 @@ unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
     int v56;
   } v55_;
 
-  GameRoutine_edf510((void*)((__int64)v54),
+  game_edf510((void*)((__int64)v54),
                      *(_QWORD*)GameData_212dc38[0] + 16LL);
   v10 = *a2;
   v11 = a2[1];

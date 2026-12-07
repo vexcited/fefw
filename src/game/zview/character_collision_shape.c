@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_fffa20(_QWORD);
+__int64 GameHr_fffa20(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_zview_CharacterCollisionShape_vtable[])();
@@ -28,10 +28,10 @@ extern __int64 (*GameData_2000268[])();
 extern __int64* GameData_212eba8[8];
 extern __int64 GameData_212d310;
 extern __int64 fw_memory_g_heap_manager;
-void GameRoutine_fffa20_alt1(__int64) __asm__("GameRoutine_fffa20");
+void GameRoutine_fffa20_alt1(__int64) __asm__("GameHr_fffa20");
 void CharacterCollisionShape_fff0a0(__int64 a1);
 void CharacterCollisionShape_fff7f0(_QWORD* a1);
-__int64 GameRoutine_fffa20_alt2(__int64 result) __asm__("GameRoutine_fffa20");
+__int64 GameRoutine_fffa20_alt2(__int64 result) __asm__("GameHr_fffa20");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 _QWORD* CharacterCollisionShape_Destructor(_QWORD* result);
@@ -372,7 +372,7 @@ LABEL_51:
         goto LABEL_64;
       }
     }
-    GameRoutine_fffa20(a1);
+    GameHr_fffa20(a1);
     v45 = *(_QWORD*)(a1 + 24);
     *(_QWORD*)(a1 + 16) = 0;
     *(_QWORD*)(a1 + 24) = 0;
@@ -388,7 +388,7 @@ LABEL_51:
       if (*(_BYTE*)(*(_QWORD*)GameData_212d310 + 52LL) != 1 ||
           (*(_BYTE*)((v46 = *(_QWORD*)(a1 + 8)) + 390) & 0x10) != 0 ||
           *(float*)(a1 + 36) > 0.0) {
-        GameRoutine_fffa20(a1);
+        GameHr_fffa20(a1);
         return;
       }
       if (LANES128(v38[2]).n128_u64[1] == LANES128(v38[2]).n128_u64[0]) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a7fda0(_QWORD, _QWORD);
+__int64 wld_a7fda0(_QWORD, _QWORD);
 extern __int64 GameData_212dc38[7];
 float CameraStateJump_Unknown2(__int64 a1);
 
@@ -13,7 +13,7 @@ float CameraStateJump_Unknown2(__int64 a1)
   __int128 v4;
   float result;
 
-  GameRoutine_a7fda0(a1 + 80, *(_QWORD*)GameData_212dc38[0] + 16LL);
+  wld_a7fda0(a1 + 80, *(_QWORD*)GameData_212dc38[0] + 16LL);
   v2 = *(_QWORD*)(a1 + 912);
   v3 = *(_OWORD*)(*(_QWORD*)(v2 + 8) + 112LL);
   *(_QWORD*)(v2 + 16) = v3;

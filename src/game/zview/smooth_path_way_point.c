@@ -33,7 +33,7 @@ extern __int128 GameData_1a83610;
 extern __int128 GameData_1a83800;
 extern __int128 GameData_21a5670;
 extern __int128 GameData_21a6120;
-float GameRoutine_1a0a6a0(float, float);
+float fmodf_plt(float, float);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __attribute__((swiftcall)) void game_zview_d91670(PSEUDO_X8 x8_, __int64 a1,
@@ -229,7 +229,7 @@ __attribute__((swiftcall)) void game_zview_d91670(PSEUDO_X8 x8_, __int64 a1,
     goto LABEL_42;
   }
   v9 = v6;
-  v10 = GameRoutine_1a0a6a0(a3, 0x1.0000000000000p+0f);
+  v10 = fmodf_plt(a3, 0x1.0000000000000p+0f);
   v11 = (int)a3;
   v12 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
   if (*(_BYTE*)(a1 + 12) == 1) {
@@ -795,7 +795,7 @@ __attribute__((swiftcall)) void game_zview_d91e00(PSEUDO_X8 x8_, __int64 a1,
     goto LABEL_29;
   }
   v12 = v6;
-  v13 = GameRoutine_1a0a6a0(a3, 0x1.0000000000000p+0f);
+  v13 = fmodf_plt(a3, 0x1.0000000000000p+0f);
   v14 = (int)a3;
   v15 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
   if (*(_BYTE*)(a1 + 12) == 1) {

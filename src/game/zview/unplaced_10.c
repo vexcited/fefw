@@ -31,13 +31,13 @@ unsigned __int64 strlen(const char*);
 unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
 
-void GameRoutine_6b4ef0(__int64*, __int64);
+void GameHr_6b4ef0(__int64*, __int64);
 
-void GameRoutine_6b50a0(__int64*);
+void GameHr_6b50a0(__int64*);
 
 void GameRoutine_6b71e0(__int64*);
 
-void GameRoutine_c47a00(_QWORD*, __int64*);
+void world_c47a00(_QWORD*, __int64*);
 
 void GfxLoader_c48320(_QWORD*, __int64*);
 

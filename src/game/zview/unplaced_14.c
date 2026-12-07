@@ -16,7 +16,7 @@ extern __int64 GameData_220b6f0;
 extern __int64 GameData_2258178;
 extern __int64 game_g_game_setting;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 float game_zview_d21160(__int64);
 float game_zview_d31780(__int64 a1);
 
@@ -325,7 +325,7 @@ LABEL_59:
   if (v29 < 0x1.0000000000000p+0f) {
     v39 = 0x1.0000000000000p+0f;
   }
-  v41 = GameRoutine_1a0a550(v40, v39);
+  v41 = powf_plt(v40, v39);
   v42 = -0x1.0000000000000p+0f;
   v43 = *(float*)(a1 + 1008);
   v44 = *(float*)(a1 + 1064);
@@ -458,7 +458,7 @@ LABEL_80:
   if (v82 < 0x1.0000000000000p+0f) {
     v88 = 0x1.0000000000000p+0f;
   }
-  v90 = GameRoutine_1a0a550(fabsf(v89), v88);
+  v90 = powf_plt(fabsf(v89), v88);
   v91 = *(_DWORD*)(a1 + 992);
   v92 = *(_QWORD*)(a1 + 928);
   v93 = -0x1.0000000000000p+0f;

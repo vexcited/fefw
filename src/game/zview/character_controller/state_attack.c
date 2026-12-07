@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cfa2a0(__int64 result, long double);
-__int64 GameRoutine_d477c0(_QWORD, _QWORD);
+__int64 WaitRelease_cfa2a0(__int64 result, long double);
+__int64 StateActionBase_d477c0(_QWORD, _QWORD);
 __int64 GameRoutine_d4e840(_QWORD, _QWORD);
 __int64 GameRoutine_edea70(_QWORD, float, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -291,7 +291,7 @@ _QWORD* StateAttack_d45080(_QWORD* result)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 8), 1u,
                                 memory_order_relaxed);
     }
-    result = (_QWORD*)GameRoutine_d477c0(v3 + 8, &v13_.v13);
+    result = (_QWORD*)StateActionBase_d477c0(v3 + 8, &v13_.v13);
     v4 = v13_.v14;
     if (v13_.v14 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v13_.v14 + 8),
@@ -317,7 +317,7 @@ _QWORD* StateAttack_d45080(_QWORD* result)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 8), 1u,
                                 memory_order_relaxed);
     }
-    result = (_QWORD*)GameRoutine_d477c0(v7 + 8, &v11_.v11);
+    result = (_QWORD*)StateActionBase_d477c0(v7 + 8, &v11_.v11);
     v8 = v11_.v12;
     if (v11_.v12 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v11_.v12 + 8),
@@ -376,7 +376,7 @@ __int64 StateAttack_d45200(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
     *(_DWORD*)(v10 + 32) = 4;
     *(_BYTE*)(v10 + 36) = 1;
     if ((*(_BYTE*)(v10 + 112) & 1) == 0 && (*(_BYTE*)(v10 + 113) & 1) != 0) {
-      return GameRoutine_cfa2a0(v10 + 16, v11);
+      return WaitRelease_cfa2a0(v10 + 16, v11);
     }
   }
   return result;

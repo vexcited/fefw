@@ -6,8 +6,8 @@
 
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
-__int64 GameRoutine_108c540(int);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_108c540(int);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD, long double, long double, long double,
                             long double, double);
 __int64 __cxa_guard_release(_QWORD);
@@ -24,11 +24,11 @@ extern __int64 GameData_220f888;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 float CharacterRotate_d52080(__int64, long double);
-float GameRoutine_1a0ab30(float);
-float GameRoutine_1a0ab40(long double, float);
-long double GameRoutine_1a0a6a0(float);
+float asinf_plt(float);
+float atan2f_plt(long double, float);
+long double fmodf_plt(float);
 void AnimCtrlModule_a78450(__int64*, _DWORD*);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void game_zview_10cae60(__int64 a1, char a2, double a3, long double a4,
                         long double a5, long double a6, double a7);
 
@@ -288,7 +288,7 @@ void game_zview_10cae60(__int64 a1, char a2, double a3, long double a4,
   v26 = 0x1.0000000000000p+0f;
   v197 = *(float32x4_t*)&v24;
   if (*(_BYTE*)(a1 + 92) == 1) {
-    v27 = GameRoutine_1a0a6a0(v25 - *(float*)(a1 + 88));
+    v27 = fmodf_plt(v25 - *(float*)(a1 + 88));
     v28 = 0x0.0p+0f;
     if (!(*(float*)&v27 < 0x0.0p+0f)) {
       v29 = *(float*)&v27 + 0x0.0p+0f;
@@ -306,7 +306,7 @@ void game_zview_10cae60(__int64 a1, char a2, double a3, long double a4,
       v32 = v31 - 4;
       do {
         if (v31 != v30 + 4) {
-          GameRoutine_1a0b940(v30, v30 + 4, v32 - v30);
+          memmove_plt(v30, v30 + 4, v32 - v30);
           v30 = *(_QWORD*)(a1 + 96);
         }
         v31 = v32;
@@ -447,7 +447,7 @@ void game_zview_10cae60(__int64 a1, char a2, double a3, long double a4,
     v60 = GameData_220f880 + 4;
     do {
       v61 = *(_DWORD*)(*(_QWORD*)(*(_QWORD*)(v59 + 8) + 344LL) + 360LL);
-      v62 = GameRoutine_108c540(v61);
+      v62 = GameHr_108c540(v61);
       v63 = *(_DWORD*)(v60 - 4);
       if (v61 == 699171365) {
         v64 = 869686455;
@@ -496,7 +496,7 @@ void game_zview_10cae60(__int64 a1, char a2, double a3, long double a4,
   else {
     while (1) {
       v69 = *(_DWORD*)(*(_QWORD*)(*(_QWORD*)(v59 + 8) + 344LL) + 360LL);
-      v70 = GameRoutine_108c540(v69);
+      v70 = GameHr_108c540(v69);
       v72 = *v58++;
       v71 = v72;
       *(_QWORD*)&v24 = 0;
@@ -541,7 +541,7 @@ void game_zview_10cae60(__int64 a1, char a2, double a3, long double a4,
   v77 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL) + 16LL) +
                    488LL);
   v78 = CharacterRotate_d52080(v77, v24);
-  v79 = GameRoutine_1a0a6a0(*(float*)(v77 + 36) - v78);
+  v79 = fmodf_plt(*(float*)(v77 + 36) - v78);
   if (!(*(float*)&v79 < 0x0.0p+0f)) {
     v80 = *(float*)&v79 + 0x0.0p+0f;
   }
@@ -629,7 +629,7 @@ LABEL_129:
       v97 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL);
       do {
         v98 = *(_DWORD*)(*(_QWORD*)(*(_QWORD*)(v97 + 8) + 344LL) + 360LL);
-        v99 = GameRoutine_108c540(v98);
+        v99 = GameHr_108c540(v98);
         v100 = *(_DWORD*)(v96 - 4);
         if (v98 == 699171365) {
           v101 = 869686455;
@@ -721,11 +721,11 @@ LABEL_165:
         vmulq_f32(v109,
                   vmulq_f32(v112, vrsqrtsq_f32(v112, vmulq_f32(v110, v112)))),
         vceqzq_f32(v110)));
-    v113 = GameRoutine_1a0ab40(v195, *((float*)&v195 + 2)) - v25;
-    v114 = GameRoutine_1a0ab30(-*((float*)&v195 + 1));
+    v113 = atan2f_plt(v195, *((float*)&v195 + 2)) - v25;
+    v114 = asinf_plt(-*((float*)&v195 + 1));
     v115 = v113 + 0x1.921fb60000000p+1f;
   }
-  v120 = GameRoutine_1a0a6a0(v115);
+  v120 = fmodf_plt(v115);
   *(float*)&v120 = *(float*)&v120 + -0x1.921fb60000000p+1f;
   if (*(float*)&v120 < -0x1.921fb60000000p+1f) {
     *(float*)&v120 = *(float*)&v120 + 0x1.921fb60000000p+2f;
@@ -929,7 +929,7 @@ LABEL_193:
     v157 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL);
     while (1) {
       v158 = *(_DWORD*)(*(_QWORD*)(*(_QWORD*)(v157 + 8) + 344LL) + 360LL);
-      v159 = GameRoutine_108c540(v158);
+      v159 = GameHr_108c540(v158);
       v161 = *v150++;
       v160 = v161;
       if (v158 == 699171365) {
@@ -1074,7 +1074,7 @@ LABEL_234:
     *((_QWORD*)&v183 + 1) = LANES128(v182).n128_u32[2];
     *(_OWORD*)(v167 + 128) = v183;
     if ((*(_BYTE*)(a1 + 124) & 1) == 0) {
-      GameRoutine_8123d0();
+      GameHr_8123d0();
     }
     if (!(*v106 > 0x0.0p+0f)) {
       *(_BYTE*)(a1 + 124) = 0;

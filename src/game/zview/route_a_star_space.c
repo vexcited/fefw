@@ -26,7 +26,7 @@ __attribute__((swiftcall)) void game_zview_d16620(PSEUDO_X8, _QWORD*,
                                                   long double*, long double*,
                                                   __int64, float);
 __int64 GameRoutine_d71020(__int64, __int64, int);
-__int64 GameRoutine_d740c0(_QWORD, float);
+__int64 GameHr_d740c0(_QWORD, float);
 __int64 RouteAStarSpace_d72de0_alt1(_QWORD) __asm__("RouteAStarSpace_d72de0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -61,7 +61,7 @@ _QWORD* fw_world_SwapCallables_alt1(_QWORD* result,
 __attribute__((swiftcall)) void
 game_zview_d16620_alt1(PSEUDO_X8, _QWORD*, float32x4_t*, float32x4_t*, __int64,
                        float) __asm__("game_zview_d16620");
-__int64 GameRoutine_d740c0_alt1(__int64, int*) __asm__("GameRoutine_d740c0");
+__int64 GameRoutine_d740c0_alt1(__int64, int*) __asm__("GameHr_d740c0");
 __int64 fw_world_JobContext_Drain_alt1(unsigned int*) __asm__(
     "fw_world_JobContext_Drain");
 __int64

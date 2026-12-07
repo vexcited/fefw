@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_d20f00(_QWORD* result);
-__int64 GameRoutine_a7fda0(_QWORD, _QWORD);
+_QWORD* GameHr_d20f00(_QWORD* result);
+__int64 wld_a7fda0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_zview_CameraStateFirstPerson_vtable[])();
@@ -19,7 +19,7 @@ __int64 CameraStateFirstPerson_Unknown2(__int64 a1);
 extern __int64 GameData_212d310;
 extern __int64 GameData_220f848;
 extern __int64 game_ProcFadeView_instance_;
-float GameRoutine_d21160(__int64);
+float game_zview_d21160(__int64);
 void game_zview_d1f7d0(__int64, __int64);
 float CameraStateFirstPerson_Unknown3(__int64 a1);
 
@@ -30,21 +30,21 @@ _QWORD* CameraStateFirstPerson_Destructor(__int64 a1)
 
   *(_QWORD*)a1 = game_zview_CameraStateFirstPerson_vtable;
   if (*(_BYTE*)(a1 + 992) == 0) {
-    return GameRoutine_d20f00((_QWORD*)a1);
+    return GameHr_d20f00((_QWORD*)a1);
   }
   *(_BYTE*)(a1 + 992) = 0;
   if (*(_BYTE*)(GameData_21f3cb0 + 1144) == 0) {
-    return GameRoutine_d20f00((_QWORD*)a1);
+    return GameHr_d20f00((_QWORD*)a1);
   }
   *(_BYTE*)(GameData_21f3cb0 + 1144) = 0;
   v1 = GameData_21d96b8;
   v2 = *(_DWORD*)(GameData_21d96b8 + 24) - 1;
   *(_DWORD*)(GameData_21d96b8 + 24) = v2;
   if (v2 != 0) {
-    return GameRoutine_d20f00((_QWORD*)a1);
+    return GameHr_d20f00((_QWORD*)a1);
   }
   (*(void (**)(__int64))(*(_QWORD*)(v1 + 16) + 8LL))(v1 + 16);
-  return GameRoutine_d20f00((_QWORD*)a1);
+  return GameHr_d20f00((_QWORD*)a1);
 }
 
 __int64 CameraStateFirstPerson_DeletingDestructor(__int64 a1)
@@ -66,7 +66,7 @@ __int64 CameraStateFirstPerson_DeletingDestructor(__int64 a1)
       }
     }
   }
-  GameRoutine_d20f00((_QWORD*)a1);
+  GameHr_d20f00((_QWORD*)a1);
   v4 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v4 = 56;
@@ -100,7 +100,7 @@ __int64 CameraStateFirstPerson_Unknown2(__int64 a1)
   int v22;
 
   v2 = (__int64*)GameData_212dc38[0];
-  result = GameRoutine_a7fda0(a1 + 80, *(_QWORD*)GameData_212dc38[0] + 16LL);
+  result = wld_a7fda0(a1 + 80, *(_QWORD*)GameData_212dc38[0] + 16LL);
   v4 = *(_QWORD*)(a1 + 912);
   v5 = *(_OWORD*)(*(_QWORD*)(v4 + 8) + 112LL);
   *(_QWORD*)(v4 + 16) = v5;
@@ -354,7 +354,7 @@ float CameraStateFirstPerson_Unknown3(__int64 a1)
       }
     }
   }
-  return GameRoutine_d21160(a1);
+  return game_zview_d21160(a1);
 }
 
 #pragma GCC visibility pop
