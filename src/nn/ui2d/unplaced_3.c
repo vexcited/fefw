@@ -9,7 +9,7 @@ typedef struct {
   float32x4_t m[3];
 } nn_ui2d_mtx34;
 
-__int64 GameRoutine_597b70(__int64, _BYTE*, char);
+__int64 GameHr_597b70(__int64, _BYTE*, char);
 __int64 GameRoutine_59ed50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD, _QWORD);
 __int64 nn_ui2d_575670_alt1(__int64, unsigned int*,
@@ -56,11 +56,11 @@ typedef int GameAlign_21a3853 __attribute__((aligned(1)));
 extern GameAlign_21a3853 GameData_21a3853_alt1;
 typedef int GameAlign_21a3877 __attribute__((aligned(1)));
 extern GameAlign_21a3877 GameData_21a3877_alt1;
-__int64 GameRoutine_1a09be0(__int64, const char*);
-__int64 GameRoutine_1a09c80(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_1a0a060(const char*, const char*);
+__int64 strcpy_plt(__int64, const char*);
+__int64 strncat_plt(__int64, const char*, unsigned __int64);
+__int64 strstr_plt(const char*, const char*);
 __int64 nn_ui2d_575670_alt2(__int64, unsigned int*, unsigned int);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2);
 
 nn_ui2d_mtx34 nn_ui2d_56d270(float32x4_t* a1)
@@ -230,9 +230,9 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
   if ((_DWORD)result != 0) {
     v5 = (const char**)GameData_2136130[0];
     do {
-      v9 = GameRoutine_1a0a060((const char*)f_.v55, v57);
+      v9 = strstr_plt((const char*)f_.v55, v57);
       if (v9 != 0) {
-        v10 = (_BYTE*)(v9 + GameRoutine_1a09c70(v57));
+        v10 = (_BYTE*)(v9 + strlen_plt(v57));
         v11 = f_.v40;
         v12 = 0;
         v13 = v10;
@@ -244,7 +244,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (v13[1] == 0) {
               v20 = *v5;
               *((_BYTE*)v15 + 1) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -254,7 +254,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (v13[2] == 0) {
               v20 = *v5;
               BYTE2(f_.v40[v12]) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -265,7 +265,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (v13[3] == 0) {
               v20 = *v5;
               *((_BYTE*)v16 + 3) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -275,7 +275,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (v13[4] == 0) {
               v20 = *v5;
               BYTE4(f_.v40[v12]) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -286,7 +286,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (v13[5] == 0) {
               v20 = *v5;
               *((_BYTE*)v17 + 5) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -296,7 +296,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (v13[6] == 0) {
               v20 = *v5;
               BYTE6(f_.v40[v12]) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -307,7 +307,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if ((_DWORD)(v12 * 8) == 120) {
               v20 = *v5;
               *((_BYTE*)v18 + 7) = 0;
-              v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+              v21 = strstr_plt((const char*)f_.v40, v20);
               if (v21 != 0) {
                 goto LABEL_33;
               }
@@ -327,13 +327,13 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
           }
           v20 = *v5;
           *((_BYTE*)v11 + 7) = 0;
-          v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+          v21 = strstr_plt((const char*)f_.v40, v20);
           if (v21 == 0) {
             goto LABEL_4;
           }
         LABEL_33:
-          v22 = (const char*)(v21 + GameRoutine_1a09c70(v20));
-          v23 = GameRoutine_1a0a060(v22, *GameData_2136138);
+          v22 = (const char*)(v21 + strlen_plt(v20));
+          v23 = strstr_plt(v22, *GameData_2136138);
           if (v23 != 0) {
             f_.v39 = 0;
             if (f_.v40[0] == 0x7669686372415F5FLL &&
@@ -374,9 +374,9 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             if (f_.v40[0] == 0x7669686372415F5FLL &&
                 f_.v40[1] == 0x2E72656461685365LL &&
                 *(_QWORD*)((char*)&f_.v40[1] + 5) == 0x68736E622E7265LL) {
-              GameRoutine_1a09be0((__int64)f_.v40, v57);
-              v37 = GameRoutine_1a09c70((const char*)f_.v40);
-              GameRoutine_1a09c80((__int64)f_.v40, "__ArchiveShader.bushvt",
+              strcpy_plt((__int64)f_.v40, v57);
+              v37 = strlen_plt((const char*)f_.v40);
+              strncat_plt((__int64)f_.v40, "__ArchiveShader.bushvt",
                                   127 - v37);
               v38 = nn_ui2d_5756e0((__int64)(a1 + 1), (const char*)f_.v40);
               if ((v38 & 0x80000000) != 0) {
@@ -391,7 +391,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
               v6 = 0;
               v7 = (char*)&f_.v39;
             }
-            v8 = GameRoutine_597b70((__int64)(a1 + 20), v7, 1);
+            v8 = GameHr_597b70((__int64)(a1 + 20), v7, 1);
             GameRoutine_59ed50(v8, a2, v33, v6, a1[26], v33 - v34 + a1[27],
                                a1[28], 3, f_.v39);
           }
@@ -400,7 +400,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
       LABEL_16:
         v20 = *v5;
         LOBYTE(f_.v40[v12]) = 0;
-        v21 = GameRoutine_1a0a060((const char*)f_.v40, v20);
+        v21 = strstr_plt((const char*)f_.v40, v20);
         if (v21 != 0) {
           goto LABEL_33;
         }

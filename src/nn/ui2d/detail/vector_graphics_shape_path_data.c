@@ -10,7 +10,7 @@ typedef struct {
 } nn_ui2d_vec2;
 
 __int64 memset(_QWORD, _QWORD, _QWORD);
-float GameRoutine_5a3700(unsigned __int16*, float);
+float nn_ui2d_5a3700(unsigned __int16*, float);
 __int64 VectorGraphicsShapePathData_Unknown2_alt1(
     __int64 result, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     __int64 a6) __asm__("VectorGraphicsShapePathData_Unknown2");
@@ -302,13 +302,13 @@ void VectorGraphicsShapePathData_Unknown5(__int64 a1, float a2)
     v7 = 0;
     do {
       v8 = (unsigned __int16*)(*(_QWORD*)(v2 + 32) + v5);
-      *(float*)(*(_QWORD*)(a1 + 40) + v6) = GameRoutine_5a3700(v8 - 40, a2);
-      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 4) = GameRoutine_5a3700(v8 - 32, a2);
-      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 8) = GameRoutine_5a3700(v8 - 24, a2);
+      *(float*)(*(_QWORD*)(a1 + 40) + v6) = nn_ui2d_5a3700(v8 - 40, a2);
+      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 4) = nn_ui2d_5a3700(v8 - 32, a2);
+      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 8) = nn_ui2d_5a3700(v8 - 24, a2);
       *(float*)(*(_QWORD*)(a1 + 40) + v6 + 12) =
-          GameRoutine_5a3700(v8 - 16, a2);
-      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 16) = GameRoutine_5a3700(v8 - 8, a2);
-      v9 = GameRoutine_5a3700(v8, a2);
+          nn_ui2d_5a3700(v8 - 16, a2);
+      *(float*)(*(_QWORD*)(a1 + 40) + v6 + 16) = nn_ui2d_5a3700(v8 - 8, a2);
+      v9 = nn_ui2d_5a3700(v8, a2);
       ++v7;
       v5 += 96;
       v10 = *(_QWORD*)(a1 + 40) + v6;

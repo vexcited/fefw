@@ -22,7 +22,7 @@ __int64 nn_os_UnlockMutex(_QWORD);
 extern unsigned int GameData_1a83730[4];
 __int64 EffectDelay_Unknown2_alt1(__int64 a1,
                                   __int64 a2) __asm__("EffectDelay_Unknown2");
-__int64 GameRoutine_2afd90(__int64, __int64);
+__int64 GameHr_2afd90(__int64, __int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern _QWORD GameData_1b01548[4];
 __int64 EffectDelay_2b0320(__int64 a1, __int64 a2);
@@ -224,7 +224,7 @@ __int64 EffectDelay_2b0320(__int64 a1, __int64 a2)
     HIDWORD(v6[2]) = 3;
     LODWORD(v6[1]) = 4;
     *(_QWORD*)((char*)&v6[1] + 4) = 0x200000005LL;
-    v4 = GameRoutine_2afd90(3, a2);
+    v4 = GameHr_2afd90(3, a2);
     if ((*(_BYTE*)(a1 + 24) & 1) != 0) {
       return 0;
     }
@@ -234,7 +234,7 @@ __int64 EffectDelay_2b0320(__int64 a1, __int64 a2)
     }
   }
   else {
-    v4 = GameRoutine_2afd90((unsigned int)a2, a2);
+    v4 = GameHr_2afd90((unsigned int)a2, a2);
     if (v2 > 3 || (*(_BYTE*)(a1 + 24) & 1) != 0) {
       return 0;
     }

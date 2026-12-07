@@ -5,8 +5,8 @@
 __int64 BasicSound_282750(_QWORD, _QWORD);
 __int64 GameRoutine_276ce0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_277230(_QWORD, _QWORD);
-__int64 GameRoutine_278790(_QWORD, _QWORD);
-__int64 GameRoutine_278ce0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_278790(_QWORD, _QWORD);
+__int64 GameHr_278ce0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_27a290(__int64);
 __int64 Sound3DManager_278080(_QWORD);
 __int64 SoundActor_278380(_QWORD);
@@ -23,7 +23,7 @@ __int64 Sound3DActor_Unknown5_alt1(__int64 a1, __int64* a2, unsigned int a3,
 __int64 Sound3DActor_2771d0(__int64 result, __int64 a2);
 __int64 Sound3DActor_Unknown2(__int64 result, __int64 a2);
 __int64* SoundArchivePlayer_27bd30(__int64* result);
-__int64 GameRoutine_27bd80(_QWORD*, __int64);
+__int64 GameHr_27bd80(_QWORD*, __int64);
 __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3);
 float32x4_t* Sound3DActor_277160(float32x4_t* result, float32x4_t* a2);
 __int64 BaseNx_278790(__int64, unsigned int);
@@ -101,7 +101,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
     if (v7 != v6) {
       do {
         v28 = 0;
-        GameRoutine_27bd80(&v28, *v7 - 528LL);
+        GameHr_27bd80(&v28, *v7 - 528LL);
         if (v28 != 0) {
           if (*(_QWORD*)(v28 + 40) == a2) {
             *(_QWORD*)(v28 + 72) = 0;
@@ -115,7 +115,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
     v9 = (_QWORD*)(v8 + 8);
     while (v9 != *(_QWORD**)(v8 + 16)) {
       v28 = 0;
-      GameRoutine_27bd80(&v28, *v9 - 528LL);
+      GameHr_27bd80(&v28, *v9 - 528LL);
       if (v28 != 0) {
         if (*(_QWORD*)(v28 + 40) == a2) {
           *(_QWORD*)(v28 + 72) = 0;
@@ -128,7 +128,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
     v25 = (_QWORD*)(v24 + 8);
     while (v25 != *(_QWORD**)(v24 + 16)) {
       v28 = 0;
-      GameRoutine_27bd80(&v28, *v25 - 528LL);
+      GameHr_27bd80(&v28, *v25 - 528LL);
       if (v28 != 0) {
         if (*(_QWORD*)(v28 + 40) == a2) {
           *(_QWORD*)(v28 + 72) = 0;
@@ -141,7 +141,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
     v27 = (_QWORD*)(v26 + 8);
     while (v27 != *(_QWORD**)(v26 + 16)) {
       v28 = 0;
-      GameRoutine_27bd80(&v28, *v27 - 528LL);
+      GameHr_27bd80(&v28, *v27 - 528LL);
       if (v28 != 0) {
         if (*(_QWORD*)(v28 + 40) == a2) {
           *(_QWORD*)(v28 + 72) = 0;
@@ -156,7 +156,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
       v20 = (__int64)(v6 - 66);
       v6 = (_QWORD*)v6[1];
       v28 = 0;
-      GameRoutine_27bd80(&v28, v20);
+      GameHr_27bd80(&v28, v20);
       if (v28 != 0 &&
           *(__int64*)((char*)(*(__int64 (*)[2])0x28LL) + v28) == a2) {
         *(_QWORD*)((char*)((_UNKNOWN*)0x48LL) + v28) = 0;
@@ -170,7 +170,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
       v21 = v11 - 528;
       v11 = *(_QWORD*)(v11 + 8);
       v28 = 0;
-      GameRoutine_27bd80(&v28, v21);
+      GameHr_27bd80(&v28, v21);
       if (v28 != 0 &&
           *(__int64*)((char*)(*(__int64 (*)[2])0x28LL) + v28) == a2) {
         *(_QWORD*)((char*)((_UNKNOWN*)0x48LL) + v28) = 0;
@@ -184,7 +184,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
       v22 = v14 - 528;
       v14 = *(_QWORD*)(v14 + 8);
       v28 = 0;
-      GameRoutine_27bd80(&v28, v22);
+      GameHr_27bd80(&v28, v22);
       if (v28 != 0 &&
           *(__int64*)((char*)(*(__int64 (*)[2])0x28LL) + v28) == a2) {
         *(_QWORD*)((char*)((_UNKNOWN*)0x48LL) + v28) = 0;
@@ -198,7 +198,7 @@ __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
       v23 = v17 - 528;
       v17 = *(_QWORD*)(v17 + 8);
       v28 = 0;
-      GameRoutine_27bd80(&v28, v23);
+      GameHr_27bd80(&v28, v23);
       if (v28 != 0 &&
           *(__int64*)((char*)(*(__int64 (*)[2])0x28LL) + v28) == a2) {
         *(_QWORD*)((char*)((_UNKNOWN*)0x48LL) + v28) = 0;

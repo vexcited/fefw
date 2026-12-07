@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5a88a0(__int64, __int64);
+__int64 GameHr_5a88a0(__int64, __int64);
 __int64 nn_util_BinaryBlockHeader_GetNextBlock(_QWORD);
 __int64 nn_util_BinaryFileHeader_GetFirstBlock_1a0c2d0(_QWORD);
 extern _UNKNOWN* GameData_2135448;
 extern __int128 GameData_1a83090;
 float nn_ui2d_5a3700(unsigned __int16*, float);
-unsigned __int64* GameRoutine_5a3a90(unsigned __int64* result, __int64, int,
+unsigned __int64* GameHr_5a3a90(unsigned __int64* result, __int64, int,
                                      int, int, int, int);
 unsigned __int8 nn_ui2d_detail_5a7540_alt1(__int64 result, __int64 a2,
                                            float32x4_t* a3, float32x4_t* a4,
@@ -17,11 +17,11 @@ float32x4_t nn_ui2d_detail_5a8380_alt1(float a1, __int64 a2, float32x4_t* a3,
                                        unsigned __int16* a4);
 __int64 nn_ui2d_detail_5ad040(__int64 a1, __int64 a2);
 __int64 DrawInfo_576aa0(__int64, __int64);
-__int64 GameRoutine_5a7ca0(__int64, _QWORD*, __int64, __int64, unsigned int);
-__int64 GameRoutine_5fd940(__int64, __int64, __int64, float, float, float,
+__int64 GameHr_5a7ca0(__int64, _QWORD*, __int64, __int64, unsigned int);
+__int64 GameHr_5fd940(__int64, __int64, __int64, float, float, float,
                            float);
-__int64 GameRoutine_5fdcb0(__int64 result, int);
-__int64 GameRoutine_5fdce0(__int64 result, unsigned int);
+__int64 GameHr_5fdcb0(__int64 result, int);
+__int64 GameHr_5fdce0(__int64 result, unsigned int);
 __int64 nn_ui2d_detail_5a86e0(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4);
 float nn_ui2d_5a3700_alt1(unsigned __int16*, long double);
 __int64 nn_ui2d_detail_5a7540(__int64 result, __int64 a2, float32x4_t* a3,
@@ -123,7 +123,7 @@ __int64 nn_ui2d_detail_5a7540(__int64 result, __int64 a2, float32x4_t* a3,
       } while (v16 < *(int*)(v13 + 16));
       if (v17 != 0) {
         v62_.v63[6] = 0;
-        result = (__int64)GameRoutine_5a3a90(v62_.v62, a2, v17, v18, 0, 0, 0);
+        result = (__int64)GameHr_5a3a90(v62_.v62, a2, v17, v18, 0, 0, 0);
         v21 = v62_.v62[1];
         v22 = v62_.v63[1];
         *(_QWORD*)(v13 + 40) = 0;
@@ -503,14 +503,14 @@ __int64 nn_ui2d_detail_5a86e0(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4)
     (*(void (**)(_QWORD*, __int64))(*a2 + 32LL))(a2, a4);
     v8 = a2[31];
     v9 = *(_QWORD*)(a1 + 64) + 64LL;
-    GameRoutine_5fd940(a4, v9, 0, 0x0.0p+0f, 0x0.0p+0f, 0x0.0p+0f, 0x0.0p+0f);
+    GameHr_5fd940(a4, v9, 0, 0x0.0p+0f, 0x0.0p+0f, 0x0.0p+0f, 0x0.0p+0f);
     a2[31] = v9;
     DrawInfo_576aa0((__int64)a2, a4);
     (*(void (**)(_QWORD*, __int64))(*a2 + 24LL))(a2, a4);
-    GameRoutine_5a7ca0(a1 + 64, a2, a3, a4, 2u);
+    GameHr_5a7ca0(a1 + 64, a2, a3, a4, 2u);
     (*(void (**)(_QWORD*, __int64))(*a2 + 32LL))(a2, a4);
-    GameRoutine_5fdcb0(a4, 128);
-    GameRoutine_5fdce0(a4, 0x20u);
+    GameHr_5fdcb0(a4, 128);
+    GameHr_5fdce0(a4, 0x20u);
     a2[31] = v8;
     DrawInfo_576aa0((__int64)a2, a4);
     (*(void (**)(_QWORD*, __int64))(*a2 + 24LL))(a2, a4);
@@ -593,7 +593,7 @@ __int64 nn_ui2d_detail_5ad040(__int64 a1, __int64 a2)
       if (*(int*)v7 > 3) {
         if (v8 == 4) {
           v5 +=
-              GameRoutine_5a88a0(*(_QWORD*)(*(_QWORD*)(a2 + 24) + 8 * v4), v6) +
+              GameHr_5a88a0(*(_QWORD*)(*(_QWORD*)(a2 + 24) + 8 * v4), v6) +
               256;
           goto LABEL_4;
         }

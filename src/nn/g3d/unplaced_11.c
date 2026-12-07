@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 extern __int128 GameData_1a837f0;
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 float nn_g3d_5f7910(int8x16_t* result, unsigned int, float32x4_t, float);
 void nn_g3d_5f2520(__int64* a1, __int64 a2, float a3);
 
@@ -51,9 +51,9 @@ void nn_g3d_5f2520(__int64* a1, __int64 a2, float a3)
           v18 = (float32x4_t*)(v5 + 80LL * v16);
           nn_g3d_5f7910(v18, *(_DWORD*)(v4 + v9 + 40), v11, v3);
           if ((*((_BYTE*)a1 + 12) & 1) != 0) {
-            v26 = GameRoutine_1a0a550(*(float*)(v17 + 4), a3);
-            v25 = GameRoutine_1a0a550(*(float*)(v17 + 8), a3);
-            v22 = GameRoutine_1a0a550(*(float*)(v17 + 12), a3);
+            v26 = powf_plt(*(float*)(v17 + 4), a3);
+            v25 = powf_plt(*(float*)(v17 + 8), a3);
+            v22 = powf_plt(*(float*)(v17 + 12), a3);
             v23 = LANES128(v18[4]).n128_f32[1];
             v24 = COERCE_AS(float32x4_t, GameData_1a837f0);
             if (fabsf(v23) >= 0x1.0624de0000000p-10f) {

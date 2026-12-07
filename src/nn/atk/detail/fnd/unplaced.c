@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2b43c0(__int64 result);
+__int64 GameHr_2b43c0(__int64 result);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 nn_atk_detail_fnd_2b3fd0(__int64 a1, __int64 a2, unsigned __int64 a3,
                                  unsigned int* a4, __int64 a5, __int64 a6);
@@ -192,7 +192,7 @@ __int64 nn_atk_detail_fnd_2b3fd0(__int64 a1, __int64 a2, unsigned __int64 a3,
             return a3;
           }
         }
-        GameRoutine_2b43c0(a1);
+        GameHr_2b43c0(a1);
         return v25;
       }
       if (((*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 88LL))(

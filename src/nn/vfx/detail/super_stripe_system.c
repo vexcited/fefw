@@ -6,9 +6,9 @@
 
 extern __int64 GameData_21364a8;
 __int64 SuperStripeSystem_Destructor(__int64 a1);
-__int64 GameRoutine_5df100(__int64, unsigned int);
+__int64 GameHr_5df100(__int64, unsigned int);
 __int64 GameRoutine_5df110(_QWORD, long double);
-__n128 GameRoutine_5c02d0(__int64, char);
+__n128 GameHr_5c02d0(__int64, char);
 extern __int64* GameData_21364f0[4];
 float GameRoutine_5d0cd0(_OWORD*, float32x4_t*, __int64, int, int, float);
 long double SuperStripeSystem_5cfd20(long double result, __int64, __int64,
@@ -21,8 +21,8 @@ __int64 SuperStripeSystem_5cd920(__int64 a1, double a2, long double a3);
 void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
                               __int64 a5, __int64 a6);
 void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2);
-__int64 GameRoutine_5ce320(__int64, __int64, __int64, float*, char);
-__int64 GameRoutine_5df100_alt1(_QWORD, _QWORD) __asm__("GameRoutine_5df100");
+__int64 nn_vfx_5ce320(__int64, __int64, __int64, float*, char);
+__int64 GameRoutine_5df100_alt1(_QWORD, _QWORD) __asm__("GameHr_5df100");
 __int64
 SuperStripeSystem_5d0320_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                               double) __asm__("SuperStripeSystem_5d0320");
@@ -211,7 +211,7 @@ __int64 SuperStripeSystem_5ce190(__int64 a1, __int64 a2, float32x4_t* a3)
   v30 = LANES128(a3[8]).n128_f32[0];
   v31 = LANES128(a3[8]).n128_f32[2];
   LANES128(a3[8]).n128_u32[2] = *(_DWORD*)(a2 + 24);
-  v24 = GameRoutine_5ce320(v32, a2, (__int64)a3, (float*)v7,
+  v24 = nn_vfx_5ce320(v32, a2, (__int64)a3, (float*)v7,
                            v30 == 0.0f || floorf(v30) > floorf(v31)),
   v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));
   // The original multiplies the counts in 32 bits and sign extends them.
@@ -775,7 +775,7 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
   if (v3 != 0 && *(_BYTE*)(v2 + 16) != 0) {
     v5 = *(_QWORD*)(*(_QWORD*)(a2 + 568) + 824LL);
     v30 = *(float*)(a2 + 76);
-    v6 = GameRoutine_5df100(a2 + 1960, *(_DWORD*)(v2 + 56));
+    v6 = GameHr_5df100(a2 + 1960, *(_DWORD*)(v2 + 56));
     v8 = v30;
     v9 = v6;
     v10 = 0;
@@ -858,7 +858,7 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
       --*(_DWORD*)(a2 + 2104);
       *(_QWORD*)(a2 + 2096) -=
           (112LL * (unsigned int)v29 + 255) & 0xFFFFFFFF00LL;
-      *(__n128*)&v7 = GameRoutine_5c02d0(v27, 1);
+      *(__n128*)&v7 = GameHr_5c02d0(v27, 1);
       *(_QWORD*)(v15 + 80) = 0;
       *(_BYTE*)(v15 + 144) = 0;
       --*(_DWORD*)(v28 + 44);

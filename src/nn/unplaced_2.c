@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5b2ba0(__int64);
+__int64 GameHr_5b2ba0(__int64);
 __int64 GameRoutine_5c02b0(_QWORD, _QWORD);
 __int64 GameRoutine_5c02c0(_QWORD);
-__int64 GameRoutine_5c55e0(__int64 result, int);
+__int64 GameHr_5c55e0(__int64 result, int);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;
@@ -124,7 +124,7 @@ __int64 nn_5b2f80(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5,
     v15[2] = v19;
     v15[3] = v21;
   }
-  GameRoutine_5c55e0(a1 + 168, v21),
+  GameHr_5c55e0(a1 + 168, v21),
       v22 = COERCE_AS(__typeof__(v22),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
 LABEL_15:
@@ -141,7 +141,7 @@ LABEL_15:
     *(_OWORD*)(a1 + 1056) = v24;
     *(_OWORD*)(a1 + 1072) = v24;
     *(_DWORD*)(a1 + 24) = v23;
-    return GameRoutine_5b2ba0((__int64)&v26) & 1;
+    return GameHr_5b2ba0((__int64)&v26) & 1;
   }
 LABEL_20:
   *(_BYTE*)(a1 + 6) = 1;

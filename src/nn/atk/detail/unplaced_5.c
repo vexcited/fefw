@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BaseNx_283db0(_QWORD);
-__int64 GameRoutine_283dc0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_288600(_QWORD);
+__int64 GameHr_283dc0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_288600(_QWORD);
 __int64* nn_atk_detail_283380(__int64* result, __int64 a2, __int64 a3, int* a4,
                               char a5);
 
@@ -242,7 +242,7 @@ LABEL_31:
   v30 = a2 + 216;
   *(_QWORD*)(a2 + 200) = 0;
   v31 = BaseNx_283db0((unsigned int)a4[2]);
-  result = (__int64*)GameRoutine_283dc0(v6[4], v30, v31, (unsigned int)a4[2]);
+  result = (__int64*)GameHr_283dc0(v6[4], v30, v31, (unsigned int)a4[2]);
   a2 = v30 + v31;
   if (*((_BYTE*)a4 + 5) == 1) {
   LABEL_23:
@@ -252,7 +252,7 @@ LABEL_31:
     *(_DWORD*)(a2 + 8) = 0;
     *(_BYTE*)(a2 + 16) = 0;
     *(_DWORD*)(a2 + 20) = 1065353216;
-    GameRoutine_288600((unsigned int)a4[2]);
+    GameHr_288600((unsigned int)a4[2]);
     v25 = v6[5];
     v26 = a4[2];
     *(_QWORD*)v25 = v24 + 24;

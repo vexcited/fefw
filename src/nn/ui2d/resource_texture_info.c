@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6064a0(_QWORD);
-__int64 GameRoutine_606650(_QWORD, _QWORD);
+__int64 GameHr_6064a0(_QWORD);
+__int64 GameHr_606650(_QWORD, _QWORD);
 __int64 ResourceTextureInfo_Unknown3(__int64 result, __int64 a2);
 __attribute__((swiftcall)) void ResourceTextureInfo_Unknown4(PSEUDO_X8 x8_,
                                                              __int64 result);
@@ -20,8 +20,8 @@ __int64 ResourceTextureInfo_Unknown3(__int64 result, __int64 a2)
     v3 = *(_BYTE**)(v2 + 128);
     if (v3 != nullptr && *v3 != 0) {
       v4 = result;
-      GameRoutine_6064a0(*(_QWORD*)(v2 + 128));
-      result = GameRoutine_606650(*(_QWORD*)(v2 + 136), a2);
+      GameHr_6064a0(*(_QWORD*)(v2 + 128));
+      result = GameHr_606650(*(_QWORD*)(v2 + 136), a2);
       *(_QWORD*)(v4 + 16) = 0;
     }
   }

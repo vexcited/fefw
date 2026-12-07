@@ -8,17 +8,17 @@ _QWORD* GameRoutine_561430(_QWORD* result);
 __attribute__((swiftcall)) void Font_55d700(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void Font_55d7a0(PSEUDO_X8, __int64);
 __int64 GameRoutine_561450(_QWORD);
-__int64 GameRoutine_561490(__int64, int, float*);
-__int64 GameRoutine_561590(__int64, __int64, float*, int);
-__int64 GameRoutine_565fe0(__int64);
+__int64 GameHr_561490(__int64, int, float*);
+__int64 GameHr_561590(__int64, __int64, float*, int);
+__int64 GameHr_565fe0(__int64);
 __int64 GameRoutine_5662e0(_QWORD, long double);
 __int64 GameRoutine_567cd0(_QWORD, long double);
 __int64 TextBox_567d30(__int64 result);
 double TextBox_567d60(_QWORD*, unsigned __int64, int);
 extern __int64* GameData_2135f38[2];
-float GameRoutine_55c200(__int64);
+float GameHr_55c200(__int64);
 float GameRoutine_55c300(__int64, __int64, float, double);
-float GameRoutine_5691c0(__int64, float*, float*, unsigned __int64, int);
+float GameHr_5691c0(__int64, float*, float*, unsigned __int64, int);
 float TextBox_5677c0(__int64, float*, float*, unsigned __int64, int);
 float TextBox_568750(__int64, unsigned __int64, int);
 float TextTagProcessor_55c240(__int64);
@@ -105,9 +105,9 @@ __attribute__((noinline)) __int64 nn_font_569bc0(__int64 a1, int a2, float* a3,
 
   if ((unsigned int)(a2 - 16) <= 0xFFFFFFFD) {
     if (a4 != 0) {
-      return GameRoutine_561590(a1, a4, a3, a2);
+      return GameHr_561590(a1, a4, a3, a2);
     }
-    return GameRoutine_561490(a1, a2, a3);
+    return GameHr_561490(a1, a2, a3);
   }
   v7 = *((_WORD**)a3 + 1);
   v8 = v7 - 1;
@@ -167,7 +167,7 @@ __attribute__((noinline)) __int64 nn_font_569bc0(__int64 a1, int a2, float* a3,
   LODWORD(v48_.v58) = 768;
   v27 = (unsigned __int16)v8[5] >> 1;
   TextBox_567d30((__int64)&v48_.v48);
-  v28 = GameRoutine_55c200(*(_QWORD*)a3) * 0x1.99999a0000000p-2f;
+  v28 = GameHr_55c200(*(_QWORD*)a3) * 0x1.99999a0000000p-2f;
   v29 = (*(__int64 (**)(__int64))(*(_QWORD*)v48_.v53 + 32LL))(v48_.v53);
   v30 = *(_QWORD*)a3;
   v65 = nullptr;
@@ -375,7 +375,7 @@ LABEL_24:
       v21 = a1;
       v19 = 0;
     }
-    *(_QWORD*)(v19 + 40) = GameRoutine_565fe0(*(_QWORD*)(v4 + 40));
+    *(_QWORD*)(v19 + 40) = GameHr_565fe0(*(_QWORD*)(v4 + 40));
     *(_QWORD*)(v19 + 32) = *(_QWORD*)(v4 + 32);
     *(_BYTE*)(v19 + 57) = *(_BYTE*)(v4 + 57);
     *(_QWORD*)v4 = *(_QWORD*)(v21 + 8);

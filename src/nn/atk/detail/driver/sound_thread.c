@@ -5,7 +5,7 @@
 __int64 GameRoutine_289fa0(__int64);
 __int64 GameRoutine_2b4940(_QWORD);
 __int64 GameRoutine_2b4a10(_QWORD);
-__int64 GameRoutine_2b4a20(_QWORD);
+__int64 GameHr_2b4a20(_QWORD);
 __int64 SoundVoiceNX_14e360(_QWORD, _QWORD);
 __int64 nn_os_FinalizeMessageQueue(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
@@ -34,7 +34,7 @@ __int64 GameRoutine_289fe0(_QWORD);
 __int64 GameRoutine_28b220(_QWORD, _QWORD);
 __int64 GameRoutine_2a0ec0(_QWORD);
 __int64 GameRoutine_2a2020(__int64, int);
-__int64 GameRoutine_2ab960(_QWORD, _QWORD);
+__int64 GameHr_2ab960(_QWORD, _QWORD);
 __int64 SoundArchivePlayer_289d60(_QWORD);
 __int64 SoundVoiceNX_14e360_alt1(_QWORD) __asm__("SoundVoiceNX_14e360");
 __int64 SoundVoiceNx_2abaa0(_QWORD, _QWORD);
@@ -44,10 +44,10 @@ __int64 nn_os_SleepThread(_QWORD);
 __int64 nn_os_TryReceiveMessageQueue(_QWORD, _QWORD);
 __int64 SoundThread_Unknown2(__int64 LockEPNS0_20ReaderWriterLockTypeE);
 __int64 BaseNx_28b440(__int64, int);
-__int64 GameRoutine_289a60(__int64, __int64);
-__int64 GameRoutine_2b4910(__int64 result);
-__int64 GameRoutine_2b4950(__int64, __int64);
-__int64 GameRoutine_2b8cb0(__int64, __int64);
+__int64 GameHr_289a60(__int64, __int64);
+__int64 GameHr_2b4910(__int64 result);
+__int64 GameHr_2b4950(__int64, __int64);
+__int64 GameHr_2b8cb0(__int64, __int64);
 __int64 memset(_QWORD, _QWORD, _QWORD);
 __int64 nn_audio_GetSinkNodeId_1a0c520(_QWORD);
 __int64 nn_audio_GetSinkNodeId_1a0c530(_QWORD);
@@ -60,7 +60,7 @@ __int64 nn_audio_PerformanceInfo_IsRenderingTimeLimitExceeded(_QWORD);
 __int64 nn_os_ConvertToTick(_QWORD);
 __int64 nn_os_SendMessageQueue(_QWORD, _QWORD);
 void* SoundVoiceNX_14e360_alt2() __asm__("SoundVoiceNX_14e360");
-void GameRoutine_28b540();
+void game_unnamed_28b540();
 void SoundVoiceNx_289a90(_BYTE*, __int64);
 __int64 SoundThread_2a0ec0(__int64 a1);
 __int64 SoundThread_2a1c90(__int64 a1, int a2, __int64 a3, __int64 a4,
@@ -68,7 +68,7 @@ __int64 SoundThread_2a1c90(__int64 a1, int a2, __int64 a3, __int64 a4,
 __int64 SoundThread_2a2320(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                            int a5);
 __int64 BaseNx_28b1a0_alt1(__int64 result) __asm__("BaseNx_28b1a0");
-__int64 GameRoutine_2ab960_alt1(__int64 result) __asm__("GameRoutine_2ab960");
+__int64 GameRoutine_2ab960_alt1(__int64 result) __asm__("GameHr_2ab960");
 __int64
 SoundArchivePlayer_289d60_alt1(__int64) __asm__("SoundArchivePlayer_289d60");
 __int64 SoundVoiceNx_2abaa0_alt1(__int64 result,
@@ -84,11 +84,11 @@ __int64 nn_os_TryReceiveMessageQueue_alt1(__int64, __int64) __asm__(
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void* BaseNx_2a1860_alt1() __asm__("BaseNx_2a1860");
 void* BaseNx_2a18e0_alt1() __asm__("BaseNx_2a18e0");
-_DWORD* GameRoutine_2b4a20_alt1(_DWORD* result) __asm__("GameRoutine_2b4a20");
+_DWORD* GameRoutine_2b4a20_alt1(_DWORD* result) __asm__("GameHr_2b4a20");
 __int64 GameHr_289a90(__int64, unsigned int);
 __int64 GameHr_28b440(__int64, int);
 __int64 GameRoutine_289a60_alt1(__int64,
-                                unsigned int) __asm__("GameRoutine_289a60");
+                                unsigned int) __asm__("GameHr_289a60");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_audio_GetSinkNodeId_1a0c520_alt1(__int64) __asm__(
     "nn_audio_GetSinkNodeId_1a0c520");
@@ -115,8 +115,8 @@ __int64 BaseNx_2aa780(__int64 result);
 __int64 BaseNx_2aa800(__int64 result);
 __int64 GameHr_2899c0(__int64 result);
 __int64 GameHr_28b020(__int64, unsigned int);
-__int64 GameRoutine_2a54e0();
-__int64 GameRoutine_2b82d0(__int64 result, __int64, unsigned __int64, __int64);
+__int64 GameHr_2a54e0();
+__int64 GameHr_2b82d0(__int64 result, __int64, unsigned __int64, __int64);
 __int64 nn_audio_PerformanceInfo_Destroy_PerformanceInfo(__int64);
 __int64 nn_audio_PerformanceInfo_MoveToNextFrame(__int64);
 __int64 nn_audio_PerformanceInfo_PerformanceInfo(__int64);
@@ -199,7 +199,7 @@ __int64 SoundThread_2a1c90(__int64 a1, int a2, __int64 a3, __int64 a4,
   v13_.v14 = 0;
   v13_.v15 = 0;
   v13_.v13 = nullptr;
-  GameRoutine_2b4910((__int64)&v13_.v13);
+  GameHr_2b4910((__int64)&v13_.v13);
   v13_.v15 = a4;
   v13_.v16 = __PAIR64__(a6, a5);
   LODWORD(v13_.v17) = a2;
@@ -207,7 +207,7 @@ __int64 SoundThread_2a1c90(__int64 a1, int a2, __int64 a3, __int64 a4,
   v13_.v19 = a1;
   v13_.v13 = "nn::atk::detail::driver::SoundThread";
   v13_.v14 = a3;
-  result = GameRoutine_2b4950(a1 + 8, (__int64)&v13_.v13) & 1;
+  result = GameHr_2b4950(a1 + 8, (__int64)&v13_.v13) & 1;
   *(_BYTE*)(a1 + 1052) = result;
   return result;
 }
@@ -459,7 +459,7 @@ LABEL_26:
   nn_os_UnlockMutex_alt1(a1 + 872);
   v27 = SoundVoiceNX_14e360_alt2();
   GameHr_28b020((__int64)v27, v20);
-  GameRoutine_2a54e0();
+  GameHr_2a54e0();
   nn_os_LockMutex_alt1(a1 + 872);
   v28 = *(_QWORD*)(a1 + 912);
   if (v28 != v13) {
@@ -494,7 +494,7 @@ LABEL_26:
     nn_os_AcquireReadLock_alt1(a1 + 1152);
     v34 = *(_QWORD*)(a1 + 1144);
     if (v34 != 0) {
-      GameRoutine_2b82d0(v34, v7, *(_QWORD*)(a1 + 1096), SystemTickEv);
+      GameHr_2b82d0(v34, v7, *(_QWORD*)(a1 + 1096), SystemTickEv);
     }
     nn_os_ReleaseReadLock_alt1(a1 + 1152);
     result = nn_audio_PerformanceInfo_Destroy_PerformanceInfo((__int64)v35);
@@ -656,7 +656,7 @@ __int64 SoundThread_2a2320(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
               FrameIndexEv_.v45 = v21;
               goto LABEL_5;
             }
-            if ((int)((__int64 (*)(__int64))GameRoutine_28b540)(v24) >= 2) {
+            if ((int)((__int64 (*)(__int64))game_unnamed_28b540)(v24) >= 2) {
             LABEL_25:
               v33 = GameHr_28b440(v24, 1);
               if ((unsigned int)nn_audio_GetSubMixNodeId_alt1(v33 + 88) ==
@@ -691,7 +691,7 @@ __int64 SoundThread_2a2320(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     FrameIndexEv_.v61 = a4 - a3;
     nn_os_AcquireReadLock_alt1(v39 + 1152);
     for (i = *(_QWORD*)(v39 + 1136); i != v11; i = *(_QWORD*)(i + 8)) {
-      GameRoutine_2b8cb0(i, (__int64)&FrameIndexEv_.FrameIndexEv);
+      GameHr_2b8cb0(i, (__int64)&FrameIndexEv_.FrameIndexEv);
     }
     return nn_os_ReleaseReadLock_alt1(v39 + 1152);
   }

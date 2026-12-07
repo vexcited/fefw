@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_55f130(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 GameHr_55f130(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
-__int64 GameRoutine_55f150(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 GameHr_55f150(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
-__int64 GameRoutine_55fc60(_QWORD, _QWORD);
-__int64 GameRoutine_55feb0(_QWORD, _QWORD);
-__int64 GameRoutine_55ffe0(_QWORD*, __int64);
+__int64 GameHr_55fc60(_QWORD, _QWORD);
+__int64 GameHr_55feb0(_QWORD, _QWORD);
+__int64 GameHr_55ffe0(_QWORD*, __int64);
 __int64 ResFontBase_DeletingDestructor(__int64);
 __int64 nn_util_SNPrintf(_QWORD, _QWORD, const char*, ...);
 extern __int64 (*nn_font_ResFont_vtable[])();
@@ -30,7 +30,7 @@ _QWORD* ResFont_Unknown3(_QWORD* result, __int64 a2)
 
   if (result[2] != 0) {
     v1 = result;
-    GameRoutine_55ffe0(result, a2);
+    GameHr_55ffe0(result, a2);
     v2 = v1[2];
     v1[2] = 0;
     v1[4] = 0;
@@ -108,9 +108,9 @@ __int64 ResFont_55eae0(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
             *(_QWORD*)(a1 + 24) = a3;
             if (v12 != nullptr) {
               v19 = a2;
-              v25 = GameRoutine_55fc60(a3, 1196315211);
+              v25 = GameHr_55fc60(a3, 1196315211);
               v26 = a1;
-              GameRoutine_55f150(a1, a3, v12, v25, a4, a5, a6);
+              GameHr_55f150(a1, a3, v12, v25, a4, a5, a6);
               goto LABEL_59;
             }
             return 0;
@@ -175,12 +175,12 @@ LABEL_57:
     return 0;
   }
   v19 = a2;
-  v38 = GameRoutine_55fc60(a3, 1196315211);
+  v38 = GameHr_55fc60(a3, 1196315211);
   v26 = a1;
-  GameRoutine_55f130(a1, a3, v27, v38, a4, a5, a6);
+  GameHr_55f130(a1, a3, v27, v38, a4, a5, a6);
 
 LABEL_59:
-  GameRoutine_55feb0(v26, v19);
+  GameHr_55feb0(v26, v19);
   return 1;
 }
 

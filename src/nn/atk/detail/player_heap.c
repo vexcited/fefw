@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a0cc0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a0e80(_QWORD, _QWORD);
-__int64 GameRoutine_2a18e0(_QWORD);
+__int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a0cc0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a0e80(_QWORD, _QWORD);
+__int64 GameHr_2a18e0(_QWORD);
 __int64 GameRoutine_2a5790(_QWORD, _QWORD);
 bool PlayerHeap_284190(_QWORD* a1, __int64 a2, __int64 a3);
 __int64 PlayerHeap_284200(_QWORD* a1);
@@ -41,14 +41,14 @@ __int64 PlayerHeap_284200(_QWORD* a1)
   __int64* v9;
   __int64 v10;
 
-  v2 = GameRoutine_2a18e0(a1);
-  v3 = GameRoutine_2a0820(v2, 40, 8, 0);
+  v2 = GameHr_2a18e0(a1);
+  v3 = GameHr_2a0820(v2, 40, 8, 0);
   *(_DWORD*)(v3 + 8) = 67;
   v4 = a1[2];
   *(_QWORD*)(v3 + 24) = v4;
   *(_QWORD*)(v3 + 32) = a1[4] - v4;
-  GameRoutine_2a0e80(v2, v3);
-  result = GameRoutine_2a0cc0(v2, 0, 0);
+  GameHr_2a0e80(v2, v3);
+  result = GameHr_2a0cc0(v2, 0, 0);
   v6 = (__int64*)a1[9];
   v7 = a1 + 8;
   a1[4] = a1[2];

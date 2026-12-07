@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_55dc90(__int64 result);
-__int64 GameRoutine_5fd120(__int64, __int64);
-__int64 GameRoutine_5fd2e0(__int64, __int64);
+__int64 GameHr_5fd120(__int64, __int64);
+__int64 GameHr_5fd2e0(__int64, __int64);
 __int64 GameRoutine_5fdd40(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5fdf40(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -24,7 +24,7 @@ __int64 DrawInfo_576aa0(__int64 a1, __int64 a2);
 long double DrawInfo_576b20(__int64 a1, __int64 a2);
 long double DrawInfo_576b40(__int64 a1, __int64 a2);
 __int64* DrawInfo_Destructor();
-__int64 GameRoutine_5fcb50(_QWORD);
+__int64 GameHr_5fcb50(_QWORD);
 __int64 GameRoutine_5fcb70(_QWORD);
 extern _UNKNOWN** GameData_2136818[3];
 extern _UNKNOWN** GameData_2136820[2];
@@ -34,7 +34,7 @@ __int64 DrawInfo_55dc90(__int64 result);
 __int64 DrawInfo_5fdd40(__int64 a1, unsigned int a2, unsigned int a3,
                         __int64 a4);
 __int64 DrawInfo_5fdf40(__int64 a1, __int64 a2, int a3, __int64 a4);
-__int64 GameRoutine_578310(__int64, __int64);
+__int64 GameHr_578310(__int64, __int64);
 __int64 DrawInfo_576a20(__int64 result, __int64 a2);
 
 void DrawInfo_55dc00(__int64 a1, int a2)
@@ -48,7 +48,7 @@ void DrawInfo_55dc00(__int64 a1, int a2)
     *(_DWORD*)(a1 + 44) = a2;
     if (v2 != 0) {
       v3 = a1;
-      v4 = GameRoutine_5fcb50(v2 + 72LL * a2);
+      v4 = GameHr_5fcb50(v2 + 72LL * a2);
       a1 = v3;
       *(_QWORD*)(v3 + 56) = v4;
     }
@@ -190,7 +190,7 @@ __int64 DrawInfo_576a20(__int64 result, __int64 a2)
 {
   if ((*(_BYTE*)(result + 404) & 0x40) != 0) {
     *(_BYTE*)(result + 404) &= ~0x40u;
-    return GameRoutine_578310(*(_QWORD*)(result + 184), a2);
+    return GameHr_578310(*(_QWORD*)(result + 184), a2);
   }
   return result;
 }
@@ -216,10 +216,10 @@ __int64 DrawInfo_576aa0(__int64 a1, __int64 a2)
   GameRoutine_5fdf40(a2, 0, 1, a1 + 304);
   result = GameRoutine_5fdd40(a2, 0, 1, a1 + 256);
   if (*(_QWORD*)(a1 + 344) != 0) {
-    result = GameRoutine_5fd2e0(a2, *(_QWORD*)(a1 + 344));
+    result = GameHr_5fd2e0(a2, *(_QWORD*)(a1 + 344));
   }
   if (*(_QWORD*)(a1 + 352) != 0) {
-    return GameRoutine_5fd120(a2, *(_QWORD*)(a1 + 352));
+    return GameHr_5fd120(a2, *(_QWORD*)(a1 + 352));
   }
   return result;
 }

@@ -11,7 +11,7 @@ extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83610;
 extern __int128 GameData_1a836a0;
 float32x4_t game_5c05c0(float32x4_t*, float32x2_t*, float32x4_t*, float);
-void GameRoutine_5c2180(float, float, __int64, float32x4_t*, __int64,
+void game_5c2180(float, float, __int64, float32x4_t*, __int64,
                         float32x4_t*, float*);
 void game_5c26c0(long double, float, long double, __int64, float32x4_t*,
                  __int64, float*, float*, float*);
@@ -489,7 +489,7 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
     }
     v375 = *(long double*)(v37[62] + v38);
     v374 = *(long double*)(v39 + v38);
-    GameRoutine_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v40, &v371, v41,
+    game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v40, &v371, v41,
                        (float32x4_t*)&v374, (float*)&v375);
     {
       v43 = *(float32x4_t**)(a2 + 16);
@@ -906,7 +906,7 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
         }
         v375 = *(long double*)(v131[62] + v133);
         v374 = *(long double*)(v132 + v133);
-        GameRoutine_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v134, &v371,
+        game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v134, &v371,
                            v135, (float32x4_t*)&v374, (float*)&v375);
         *(float*)(v26 + 80) =
             LANES128(v371).n128_f32[0] *
@@ -1818,7 +1818,7 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
   }
   v375 = *(long double*)(v53[62] + v54);
   v374 = *(long double*)(v55 + v54);
-  GameRoutine_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v56, &v371, v57,
+  game_5c2180(*(float*)(a2 + 28), *(float*)(a2 + 24), v56, &v371, v57,
                      (float32x4_t*)&v374, (float*)&v375);
   {
     v58 = *(float32x4_t**)(a2 + 16);

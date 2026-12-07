@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_27dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_286270(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_288010(_QWORD, _QWORD);
-__int64 GameRoutine_288260(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a5660(__int64, unsigned int, __int64, __int64);
+__int64 GameHr_286270(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_288010(_QWORD, _QWORD);
+__int64 nn_atk_detail_288260(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a5660(__int64, unsigned int, __int64, __int64);
 __int64 PlayerHeapDataManager_2915a0(_QWORD, _QWORD);
 __int64 DataLoadTask_Unknown2_2ae190(__int64 a1);
 extern __int64 (*GameData_219d0a0)(_QWORD, __int64);
@@ -36,7 +36,7 @@ __int64 DataLoadTask_Unknown2_2ae190(__int64 a1)
       v2 = 0;
     }
     else {
-      if ((GameRoutine_286270(*(_QWORD*)(a1 + 144) + 24LL, v4,
+      if ((GameHr_286270(*(_QWORD*)(a1 + 144) + 24LL, v4,
                               *(_QWORD*)(a1 + 136), 2, 0) &
            1) == 0) {
         v6 = v4;
@@ -45,11 +45,11 @@ __int64 DataLoadTask_Unknown2_2ae190(__int64 a1)
         *(_BYTE*)(a1 + 152) = 0;
         return result;
       }
-      v2 = GameRoutine_288010(*(_QWORD*)(a1 + 144) + 24LL, v4);
+      v2 = GameHr_288010(*(_QWORD*)(a1 + 144) + 24LL, v4);
       *(_QWORD*)(a1 + 104) = v2;
     }
   }
-  result = GameRoutine_2a5660(v2, *(_DWORD*)(a1 + 112), *(_QWORD*)(a1 + 72),
+  result = GameHr_2a5660(v2, *(_DWORD*)(a1 + 112), *(_QWORD*)(a1 + 72),
                               *(_QWORD*)(a1 + 80) + 24LL);
   if (result != 0) {
   LABEL_5:
@@ -59,11 +59,11 @@ __int64 DataLoadTask_Unknown2_2ae190(__int64 a1)
     *(_BYTE*)(a1 + 152) = 1;
     return result;
   }
-  if ((GameRoutine_288260(*(_QWORD*)(a1 + 144) + 24LL, *(_QWORD*)(a1 + 104),
+  if ((nn_atk_detail_288260(*(_QWORD*)(a1 + 144) + 24LL, *(_QWORD*)(a1 + 104),
                           *(unsigned int*)(a1 + 112), *(_QWORD*)(a1 + 136)) &
        1) != 0) {
     result =
-        GameRoutine_2a5660(*(_QWORD*)(a1 + 104), *(_DWORD*)(a1 + 112),
+        GameHr_2a5660(*(_QWORD*)(a1 + 104), *(_DWORD*)(a1 + 112),
                            *(_QWORD*)(a1 + 72), *(_QWORD*)(a1 + 144) + 24LL);
     goto LABEL_5;
   }

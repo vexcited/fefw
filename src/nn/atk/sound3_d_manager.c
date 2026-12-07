@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2a4dc0(__int64, __int64);
+__int64 GameHr_2a4dc0(__int64, __int64);
 __int64 Sound3DManager_Unknown2(__int64 a1, __int64 a2, unsigned int a3,
                                 __int64 a4);
 __int64 Sound3DManager_Unknown3(__int64 a1, __int64 a2, unsigned int a3);
@@ -45,7 +45,7 @@ __int64 Sound3DManager_Unknown3(__int64 a1, __int64 a2, unsigned int a3)
 __int64 Sound3DManager_Unknown5(__int64 result, __int64 a2)
 {
   if (a2 != 0) {
-    return GameRoutine_2a4dc0(result + 16, a2);
+    return GameHr_2a4dc0(result + 16, a2);
   }
   return result;
 }
@@ -53,7 +53,7 @@ __int64 Sound3DManager_Unknown5(__int64 result, __int64 a2)
 __int64 Sound3DManager_278060(__int64 result, __int64 a2)
 {
   if (a2 != 0) {
-    return GameRoutine_2a4dc0(result + 8, a2);
+    return GameHr_2a4dc0(result + 8, a2);
   }
   return result;
 }

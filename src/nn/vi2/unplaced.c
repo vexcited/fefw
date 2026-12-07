@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 __int64 GameRoutine_5e5e40();
 __int64 GameRoutine_5e66a0();
-__int64 GameRoutine_856170();
-__int64 GameRoutine_85be70();
+__int64 _ZN2nn4diag6detail9AbortImplEv_plt();
+__int64 _ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt();
 
 __int64 SdkRoutine_5e5930();
 __int64 nn_detail_UnexpectedDefaultImpl_plt_857150(_QWORD);
@@ -290,13 +290,13 @@ __int64* unplaced_5e5930(__int64* result, __int64 a2)
 
   v2 = *result;
   if (a2 != *result + 560) {
-    GameRoutine_856170();
+    _ZN2nn4diag6detail9AbortImplEv_plt();
   }
   if ((*(_BYTE*)(v2 + 552) & 1) == 0) {
-    GameRoutine_856170();
+    _ZN2nn4diag6detail9AbortImplEv_plt();
   }
   if (*(_BYTE*)(a2 + 48) == 1) {
-    result = (__int64*)GameRoutine_85be70(a2);
+    result = (__int64*)_ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt(a2);
     *(_BYTE*)(a2 + 48) = 0;
   }
   atomic_store(0, (unsigned __int8*)(v2 + 552));

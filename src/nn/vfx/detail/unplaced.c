@@ -7,9 +7,9 @@ __int64 CalculateAllocatedSizeHeap_5b7620(_QWORD*, __int64);
 __int64 GameRoutine_5b4770(_QWORD, _QWORD);
 __int64 GameRoutine_5c02b0(_QWORD, _QWORD);
 __int64 GameRoutine_5c02c0(const char*, ...);
-__int64 GameRoutine_5d24a0(_QWORD);
-__int64 GameRoutine_5d2520(_QWORD, _QWORD);
-__int64 GameRoutine_5d2530(_QWORD, _QWORD);
+__int64 GameHr_5d24a0(_QWORD);
+__int64 GameHr_5d2520(_QWORD, _QWORD);
+__int64 GameHr_5d2530(_QWORD, _QWORD);
 __int64 nn_5b2f80(__int64, __int64, __int64, __int64, int, __int64, __int64);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
@@ -307,7 +307,7 @@ unsigned __int8* nn_vfx_detail_5b5430(_QWORD* a1, __int64 a2, int a3,
   __int64 v28;
   int v29;
 
-  v10 = GameRoutine_5d24a0(a1[4]);
+  v10 = GameHr_5d24a0(a1[4]);
   v11 = (unsigned __int8*)v10;
   if (v10 == 0) {
     return v11;
@@ -365,7 +365,7 @@ unsigned __int8* nn_vfx_detail_5b5430(_QWORD* a1, __int64 a2, int a3,
 LABEL_18:
   if ((nn_5b2f80((__int64)v11, *a1, (__int64)a1, a2, a3, a1[60], a4) & 1) !=
       0) {
-    GameRoutine_5d2520(a1[4], v11);
+    GameHr_5d2520(a1[4], v11);
     GameRoutine_5b4770(v11, *(unsigned int*)(*(_QWORD*)(a2 + 16) + 1892LL));
     v23 = *v11;
     *((_DWORD*)v11 + 8) = a5;
@@ -425,7 +425,7 @@ LABEL_18:
     GameRoutine_5c02c0("Emitter Initialize Failed.\n");
   }
   BufferAllocator_5b4450(v11, *a1, v27 == 0);
-  GameRoutine_5d2530(a1[4], v11);
+  GameHr_5d2530(a1[4], v11);
   return nullptr;
 }
 

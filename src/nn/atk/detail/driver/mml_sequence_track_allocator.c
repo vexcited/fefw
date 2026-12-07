@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_293b30(_QWORD*);
-__int64 GameRoutine_2a4da0(_QWORD);
-__int64 GameRoutine_2a4dc0(_QWORD, _QWORD);
+__int64 GameHr_293b30(_QWORD*);
+__int64 GameHr_2a4da0(_QWORD);
+__int64 GameHr_2a4dc0(_QWORD, _QWORD);
 __int64 MmlSequenceTrackAllocator_Unknown2(__int64 a1, __int64 a2);
 __int64 MmlSequenceTrackAllocator_Unknown3(__int64 a1, __int64 a2);
 __int64 MmlSequenceTrackAllocator_Unknown4(__int64 result);
@@ -14,10 +14,10 @@ __int64 MmlSequenceTrackAllocator_Unknown2(__int64 a1, __int64 a2)
   __int64 result;
   __int64 v5;
 
-  result = GameRoutine_2a4da0(a1 + 16);
+  result = GameHr_2a4da0(a1 + 16);
   if (result != 0) {
     v5 = result;
-    GameRoutine_293b30((_QWORD*)v5);
+    GameHr_293b30((_QWORD*)v5);
     *(_QWORD*)(v5 + 600) = a2;
     *(_QWORD*)(v5 + 616) = *(_QWORD*)(a1 + 8);
     return v5;
@@ -32,7 +32,7 @@ __int64 MmlSequenceTrackAllocator_Unknown3(__int64 a1, __int64 a2)
   v2 = *(void (***)(__int64))a2;
   *(_QWORD*)(a2 + 600) = 0;
   (*v2)(a2);
-  return GameRoutine_2a4dc0(a1 + 16, a2);
+  return GameHr_2a4dc0(a1 + 16, a2);
 }
 
 __int64 MmlSequenceTrackAllocator_Unknown4(__int64 result)

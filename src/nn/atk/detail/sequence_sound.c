@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicSound_Unknown4(__int64 result);
-__int64 GameRoutine_280260(__int64, unsigned __int64, __int64, __int64, __int64,
+__int64 BasicSound_Unknown3(__int64, unsigned __int64, __int64, __int64, __int64,
                            __int64);
-__int64 GameRoutine_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a0e80(_QWORD, _QWORD);
-__int64 GameRoutine_2a1860(_QWORD, _QWORD);
+__int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a0e80(_QWORD, _QWORD);
+__int64 GameHr_2a1860(_QWORD, _QWORD);
 __int64 SequenceSoundPlayer_Destructor(_QWORD);
 extern __int64 (*nn_atk_detail_BasicSound_vtable[])(void);
 extern __int64* GameData_2135320[3];
@@ -33,7 +33,7 @@ __int64 SequenceSound_Unknown3(__int64 a1, unsigned __int64 a2, __int64 a3,
 {
   char v7;
 
-  v7 = GameRoutine_280260(a1, a2, a3, a4, a5, a6);
+  v7 = BasicSound_Unknown3(a1, a2, a3, a4, a5, a6);
   if ((v7 & 1) != 0) {
     *(_QWORD*)(a1 + 560) = 0;
     *(_BYTE*)(a1 + 578) = 0;
@@ -86,8 +86,8 @@ __int64 SequenceSound_28d5b0(__int64 a1, __int64 a2, int a3, __int64 a4,
   __int64 v16;
   __int64 v17;
 
-  v16 = GameRoutine_2a1860(a1, a2);
-  v17 = GameRoutine_2a0820(v16, 80, 8, 1);
+  v16 = GameHr_2a1860(a1, a2);
+  v17 = GameHr_2a0820(v16, 80, 8, 1);
   *(_DWORD*)(v17 + 40) = a3;
   *(_DWORD*)(v17 + 44) = 0;
   *(_QWORD*)(v17 + 48) = a4;
@@ -98,7 +98,7 @@ __int64 SequenceSound_28d5b0(__int64 a1, __int64 a2, int a3, __int64 a4,
   *(_DWORD*)(v17 + 8) = 20;
   *(_QWORD*)(v17 + 24) = a1 + 584;
   *(_QWORD*)(v17 + 32) = a2;
-  return GameRoutine_2a0e80(v16, v17);
+  return GameHr_2a0e80(v16, v17);
 }
 
 __int64 SequenceSound_28d660(__int64 a1, __int64* a2, int* a3)
@@ -175,12 +175,12 @@ __int64 SequenceSound_28d790(__int64 a1, __int64 a2)
   __int64 v5;
 
   v2 = a2;
-  v4 = GameRoutine_2a1860(a1, a2);
-  v5 = GameRoutine_2a0820(v4, 40, 8, 1);
+  v4 = GameHr_2a1860(a1, a2);
+  v5 = GameHr_2a0820(v4, 40, 8, 1);
   *(_BYTE*)(v5 + 32) = v2;
   *(_DWORD*)(v5 + 8) = 25;
   *(_QWORD*)(v5 + 24) = a1 + 584;
-  return GameRoutine_2a0e80(v4, v5);
+  return GameHr_2a0e80(v4, v5);
 }
 
 __int64 SequenceSound_Unknown9(__int64 result)
@@ -246,8 +246,8 @@ __int64 SequenceSound_28d8e0(__int64 a1, _QWORD* a2, _QWORD* a3)
   _QWORD* v14;
   __int64 v15;
 
-  v6 = GameRoutine_2a1860(a1, a2);
-  v7 = GameRoutine_2a0820(v6, 160, 8, 1);
+  v6 = GameHr_2a1860(a1, a2);
+  v7 = GameHr_2a0820(v6, 160, 8, 1);
   *(_DWORD*)(v7 + 8) = 21;
   *(_QWORD*)(v7 + 24) = a1 + 584;
   v9 = a3[1];
@@ -274,7 +274,7 @@ __int64 SequenceSound_28d8e0(__int64 a1, _QWORD* a2, _QWORD* a3)
   v15 = v14[1];
   *(_QWORD*)(v7 + 144) = *v14;
   *(_QWORD*)(v7 + 152) = v15;
-  return GameRoutine_2a0e80(v6, v7);
+  return GameHr_2a0e80(v6, v7);
 }
 
 __int64 SequenceSound_DeletingDestructor(__int64 a1)

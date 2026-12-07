@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_59f870(__int64, unsigned int, __int64);
-__int64 GameRoutine_5a71e0(__int64 result, __int64, __int64, int, int,
+__int64 GameHr_59f870(__int64, unsigned int, __int64);
+__int64 GameHr_5a71e0(__int64 result, __int64, __int64, int, int,
                            unsigned __int16*);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
@@ -43,8 +43,8 @@ __int64 VectorGraphicsLayer_Unknown8(__int64 a1, __int64 a2)
   v4 = 0;
   v5 = 0;
   do {
-    v6 = GameRoutine_59f870(a2, 0x10u, 64) + v5;
-    v5 = v6 + GameRoutine_59f870(a2, 0x10u, 16);
+    v6 = GameHr_59f870(a2, 0x10u, 64) + v5;
+    v5 = v6 + GameHr_59f870(a2, 0x10u, 16);
     ++v4;
   } while (v4 < *(int*)(a1 + 80));
   return v5;
@@ -69,7 +69,7 @@ _QWORD* VectorGraphicsLayer_Unknown2(_QWORD* result, __int64 a2, __int64 a3,
   if (v7 != 0) {
     v8 = result[5];
     if ((*(_BYTE*)(v8 + 145) & 2) != 0) {
-      return (_QWORD*)GameRoutine_5a71e0(
+      return (_QWORD*)GameHr_5a71e0(
           (__int64)(result + 8), a2, a3, a4, a5,
           (unsigned __int16*)(*(_QWORD*)(v7 + 160) +
                               16LL * *(unsigned __int16*)(v8 + 146)));

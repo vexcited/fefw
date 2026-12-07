@@ -2,25 +2,25 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2a0c40(_QWORD);
-__int64 GameRoutine_2a18e0(_QWORD);
-__int64 GameRoutine_2a2fa0(__int64);
-__int64 GameRoutine_2a3070(__int64);
+__int64 GameHr_2a0c40(_QWORD);
+__int64 GameHr_2a18e0(_QWORD);
+__int64 GameHr_2a2fa0(__int64);
+__int64 GameHr_2a3070(__int64);
 __int64 GameRoutine_2b4940(_QWORD);
 __int64 GameRoutine_2b4a10(_QWORD);
-__int64 GameRoutine_2b4a20(_QWORD);
+__int64 GameHr_2b4a20(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
-__int64* GameRoutine_2a2da0(__int64*);
+__int64* GameHr_2a2da0(__int64*);
 extern __int64 GameData_2135428;
-void* GameRoutine_2a2ae0();
+void* GameHr_2a2ae0();
 __int64 TaskThread_Destructor(__int64 a1);
 __int64 TaskThread_2a3180(__int64 result);
 __int64 TaskThread_Unknown2(__int64 a1);
-_DWORD* GameRoutine_2b4a20_alt1(_DWORD* result) __asm__("GameRoutine_2b4a20");
-__int64 GameRoutine_2b4910(__int64 result);
-__int64 GameRoutine_2b4950(__int64, __int64);
+_DWORD* GameRoutine_2b4a20_alt1(_DWORD* result) __asm__("GameHr_2b4a20");
+__int64 GameHr_2b4910(__int64 result);
+__int64 GameHr_2b4950(__int64, __int64);
 __int64 TaskThread_2a3070(__int64);
 void* TaskThread_2a2ae0();
 __int64 TaskThread_2a3210(__int64 a1, unsigned int a2, __int64 a3, __int64 a4,
@@ -33,10 +33,10 @@ __int64 TaskThread_Destructor(__int64 a1)
   *(_QWORD*)a1 = GameData_2135428 + 16;
   if (*(_BYTE*)(a1 + 537) == 1) {
     atomic_store(1u, (unsigned __int8*)(a1 + 536));
-    v2 = GameRoutine_2a2ae0();
-    GameRoutine_2a3070((__int64)v2);
+    v2 = GameHr_2a2ae0();
+    GameHr_2a3070((__int64)v2);
     GameRoutine_2b4a10(a1 + 8);
-    GameRoutine_2b4a20(a1 + 8);
+    GameHr_2b4a20(a1 + 8);
     *(_BYTE*)(a1 + 537) = 0;
   }
   nn_os_FinalizeMutex(a1 + 504);
@@ -51,10 +51,10 @@ __int64 TaskThread_2a3180(__int64 result)
   if (*(_BYTE*)(result + 537) == 1) {
     v1 = result;
     atomic_store(1u, (unsigned __int8*)(result + 536));
-    v2 = GameRoutine_2a2ae0();
-    GameRoutine_2a3070((__int64)v2);
+    v2 = GameHr_2a2ae0();
+    GameHr_2a3070((__int64)v2);
     GameRoutine_2b4a10(v1 + 8);
-    result = GameRoutine_2b4a20(v1 + 8);
+    result = GameHr_2b4a20(v1 + 8);
     *(_BYTE*)(v1 + 537) = 0;
   }
   return result;
@@ -91,7 +91,7 @@ __int64 TaskThread_2a3210(__int64 a1, unsigned int a2, __int64 a3, __int64 a4,
   v18_.v19 = 0;
   v18_.v20 = 0;
   v18_.v18 = nullptr;
-  GameRoutine_2b4910((__int64)&v18_.v18);
+  GameHr_2b4910((__int64)&v18_.v18);
   v18_.v20 = a4;
   v18_.v21 = __PAIR64__(a6, a5);
   v18_.v22 = __PAIR64__(a7, a2);
@@ -99,7 +99,7 @@ __int64 TaskThread_2a3210(__int64 a1, unsigned int a2, __int64 a3, __int64 a4,
   v18_.v24 = a1;
   v18_.v18 = "nn::atk::detail::TaskThread";
   v18_.v19 = a3;
-  v16 = GameRoutine_2b4950(a1 + 8, (__int64)&v18_.v18);
+  v16 = GameHr_2b4950(a1 + 8, (__int64)&v18_.v18);
   if ((v16 & 1) != 0) {
     *(_DWORD*)(a1 + 540) = a7;
     *(_BYTE*)(a1 + 537) = 1;
@@ -120,18 +120,18 @@ __int64 TaskThread_Unknown2(__int64 a1)
   v1 = atomic_load((unsigned __int8*)(a1 + 536));
   if ((v1 & 1) == 0) {
     do {
-      v3 = GameRoutine_2a2ae0();
-      GameRoutine_2a2fa0((__int64)v3);
+      v3 = GameHr_2a2ae0();
+      GameHr_2a2fa0((__int64)v3);
       v4 = atomic_load((unsigned __int8*)(a1 + 536));
       if ((v4 & 1) != 0) {
         break;
       }
       nn_os_LockMutex(a1 + 504);
-      v5 = (__int64*)GameRoutine_2a2ae0();
-      GameRoutine_2a2da0(v5);
+      v5 = (__int64*)GameHr_2a2ae0();
+      GameHr_2a2da0(v5);
       v6 = nn_os_UnlockMutex(a1 + 504);
-      v7 = GameRoutine_2a18e0(v6);
-      GameRoutine_2a0c40(v7);
+      v7 = GameHr_2a18e0(v6);
+      GameHr_2a0c40(v7);
       v8 = atomic_load((unsigned __int8*)(a1 + 536));
     } while (v8 != 1);
   }

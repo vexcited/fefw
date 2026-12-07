@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a0a820(double);
+__int64 acosf_plt(double);
 
 extern _UNKNOWN* GameData_2135448;
 

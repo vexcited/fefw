@@ -7,13 +7,13 @@ __int64 CalculateAllocatedSizeHeap_5c7020(
 __int64 GameRoutine_5c02c0(const char*, ...);
 __int64 GameRoutine_5d5380(__int64 result, float*, __int64, __int64, char,
                            long double);
-__int64 GameRoutine_5ded20(_DWORD*, __int64, __int64);
-__int64 GameRoutine_bc3cf0();
+__int64 GameHr_5ded20(_DWORD*, __int64, __int64);
+__int64 GameHr_bc3cf0();
 __int64 nn_vfx_5d6ac0(__int64 result, float*, __int64, __int64, char,
                       long double);
 __int64 nn_vfx_5d8200(__int64 result, float*, __int64, __int64, char);
 __int64 nn_vfx_5d9c60(__int64 result, float*, __int64, __int64, char);
-bool GameRoutine_5d23a0(__int64, __int64, __int64, unsigned int, char, __int64);
+bool GameHr_5d23a0(__int64, __int64, __int64, unsigned int, char, __int64);
 extern __int64* eft_g_effectSystem_ptr[3];
 extern char GameData_1af96e6;
 extern char GameData_1af96e7;
@@ -45,24 +45,24 @@ __int64 nn_vfx_5c8fa0(__int64 a1)
   *(_QWORD*)(v3 + 8) = -1;
   *(_QWORD*)(v3 + 16) = -1;
   *(_QWORD*)v3 = -1;
-  GameRoutine_5ded20((_DWORD*)v3, v2, (__int64)"sysViewUniformBlock");
-  GameRoutine_5ded20((_DWORD*)(a1 + 300), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)v3, v2, (__int64)"sysViewUniformBlock");
+  GameHr_5ded20((_DWORD*)(a1 + 300), *(_QWORD*)(a1 + 8),
                      (__int64)"sysEmitterStaticUniformBlock");
-  GameRoutine_5ded20((_DWORD*)(a1 + 308), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 308), *(_QWORD*)(a1 + 8),
                      (__int64)"sysEmitterDynamicUniformBlock");
-  GameRoutine_5ded20((_DWORD*)(a1 + 316), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 316), *(_QWORD*)(a1 + 8),
                      (__int64)"sysEmitterFieldUniformBlock");
-  GameRoutine_5ded20((_DWORD*)(a1 + 324), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 324), *(_QWORD*)(a1 + 8),
                      (__int64)"sysEmitterPluginUniformBlock");
-  GameRoutine_5ded20((_DWORD*)(a1 + 332), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 332), *(_QWORD*)(a1 + 8),
                      (__int64)"sysCustomShaderReservedUniformBlockParam");
-  GameRoutine_5ded20((_DWORD*)(a1 + 340), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 340), *(_QWORD*)(a1 + 8),
                      (__int64)"sysCustomShaderUniformBlock0");
-  GameRoutine_5ded20((_DWORD*)(a1 + 348), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 348), *(_QWORD*)(a1 + 8),
                      (__int64)"sysCustomShaderUniformBlock1");
-  GameRoutine_5ded20((_DWORD*)(a1 + 356), *(_QWORD*)(a1 + 8),
+  GameHr_5ded20((_DWORD*)(a1 + 356), *(_QWORD*)(a1 + 8),
                      (__int64)"sysCustomShaderUniformBlock2");
-  result = GameRoutine_5ded20((_DWORD*)(a1 + 364), *(_QWORD*)(a1 + 8),
+  result = GameHr_5ded20((_DWORD*)(a1 + 364), *(_QWORD*)(a1 + 8),
                               (__int64)"sysCustomShaderUniformBlock3");
   if (*(_DWORD*)(a1 + 292) != -1) {
     *(_DWORD*)(a1 + 16) |= 1u;
@@ -420,11 +420,11 @@ LABEL_19:
   else {
     v14 = 0;
   }
-  GameRoutine_5d23a0(v12, *(_QWORD*)(a1 + 88),
+  GameHr_5d23a0(v12, *(_QWORD*)(a1 + 88),
                      *(_QWORD*)(*(_QWORD*)(a2 + 40) + 592LL), v2, 1, v14);
   return CalculateAllocatedSizeHeap_5c7020(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 96) + 152LL) + 8 * v2),
-      (__int64 (*)(__int64*, _QWORD, __int64))GameRoutine_bc3cf0, 0);
+      (__int64 (*)(__int64*, _QWORD, __int64))GameHr_bc3cf0, 0);
 }
 
 #pragma GCC visibility pop

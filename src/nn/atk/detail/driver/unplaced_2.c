@@ -3,19 +3,19 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result, int);
-__int64 GameRoutine_283930(__int64);
+__int64 GameHr_283930(__int64);
 __int64 GameRoutine_283ab0(_QWORD);
 __int64 GameRoutine_283c30(_QWORD);
-__int64 GameRoutine_2a6940(__int64 result, char, float);
-__int64 GameRoutine_2a6950(__int64, __int64, _QWORD*);
-__int64 GameRoutine_2a69b0(__int64, __int64);
+__int64 GameHr_2a6940(__int64 result, char, float);
+__int64 GameHr_2a6950(__int64, __int64, _QWORD*);
+__int64 GameHr_2a69b0(__int64, __int64);
 __attribute__((swiftcall)) void
 MmlSequenceTrack_294a80(PSEUDO_X8 x8_, __int64 unused_int0, __int64* a1,
                         float* a2, __int64 a3, int a4, float a6, float a7,
                         float a8);
 __int64 nn_atk_detail_2a69c0(__int64, __int64);
 __int64 rcContext_doStopTimer_283cf0(_QWORD);
-float GameRoutine_2a69d0(__int64, __int64);
+float GameHr_2a69d0(__int64, __int64);
 void nn_detail_UnexpectedDefaultImpl();
 __int64 nn_atk_detail_driver_294440(__int64 result, double a2, double a3,
                                     float a4, long double a5, long double a6);
@@ -333,7 +333,7 @@ LABEL_8:
     *(float*)(v6 + 200) = f_.v100;
     *(float*)(v6 + 204) = f_.v98;
     *(float*)(v6 + 312) = f_.v99;
-    result = GameRoutine_2a6940(v6, v37, v46);
+    result = GameHr_2a6940(v6, v37, v46);
     v59 = f_.v124;
     v58 = f_.v125;
     *(_DWORD*)(v6 + 216) = f_.v101;
@@ -373,11 +373,11 @@ LABEL_8:
     v71 = *(_QWORD*)(v7 + 600);
     v72 = *(_QWORD*)(v71 + 184);
     if (v72 != 0) {
-      GameRoutine_2a69b0(v6, GameRoutine_283ab0(v72));
+      GameHr_2a69b0(v6, GameRoutine_283ab0(v72));
       nn_atk_detail_2a69c0(v6, GameRoutine_283c30(v72));
       v73 = rcContext_doStopTimer_283cf0(v72);
-      GameRoutine_2a69d0(v6, v73);
-      result = GameRoutine_283930(v72);
+      GameHr_2a69d0(v6, v73);
+      result = GameHr_283930(v72);
       if ((int)result >= 1) {
         v74 = 1;
         do {
@@ -445,8 +445,8 @@ LABEL_8:
           *(float*)&f_.v121 = v53 + (float)(v95 + *(float*)&f_.v111);
           *((float*)&f_.v121 + 1) =
               v54 + (float)(v96 + *((float*)&f_.v111 + 1));
-          GameRoutine_2a6950(v6, (unsigned int)v74, &f_.v112);
-          result = GameRoutine_283930(v72);
+          GameHr_2a6950(v6, (unsigned int)v74, &f_.v112);
+          result = GameHr_283930(v72);
         } while (v74++ < (int)result);
       }
     }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_29e630(__int64 result);
+__int64 GameHr_29e630(__int64 result);
 
 __int64 SoundArchivePlayer_29f420(__int64*);
 

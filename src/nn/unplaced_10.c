@@ -5,12 +5,12 @@
 __int64 BufferAllocator_5b2c60(__int64 result);
 __int64 BufferAllocator_5b4b20(__int64, __int64, __int64);
 __int64 BufferAllocator_5b4d20(__int64 result, __int64, char);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
-__int64 GameRoutine_5c0280(__int64, __int64, __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
+__int64 GameHr_5c0280(__int64, __int64, __int64);
 __int64 GameRoutine_5c02b0(_QWORD, _QWORD);
-__int64 GameRoutine_5c02d0(__int64, char);
+__int64 GameHr_5c02d0(__int64, char);
 __int64 GameRoutine_5fc180(_QWORD);
-__int64 GameRoutine_5fc7e0(__int64*, __int64);
+__int64 GameHr_5fc7e0(__int64*, __int64);
 __int64 nn_5b3d80(__int64, __int64);
 long double nn_5b4190(__int64);
 bool nn_5b3210(unsigned __int8* a1, __int64* a2, __int64 a3);
@@ -167,7 +167,7 @@ LABEL_3:
   v8 = *((_QWORD*)a1 + 69);
   if (v8 != 0) {
     --*((_DWORD*)a1 + 526);
-    GameRoutine_5c02d0(v8, 1);
+    GameHr_5c02d0(v8, 1);
     *((_QWORD*)a1 + 69) = 0;
   }
   v9 = *((_QWORD*)a1 + 220);
@@ -194,7 +194,7 @@ LABEL_3:
   }
   GameRoutine_5fc180(v113);
   HIDWORD(v113[0]) = 68;
-  v15 = GameRoutine_5fc7e0(a2, (__int64)v113);
+  v15 = GameHr_5fc7e0(a2, (__int64)v113);
   v16 = 16LL * v14;
   v17 = v16 - 1;
   v18 = (v15 + v16 - 1) & -v15;
@@ -583,7 +583,7 @@ LABEL_3:
           }
         }
         v88 = v86 + v84 + v85 * v16;
-        v89 = GameRoutine_5c0280(v88, 32, 256);
+        v89 = GameHr_5c0280(v88, 32, 256);
         if (v89 == 0) {
           *((_QWORD*)a1 + 69) = 0;
           return 0;
@@ -594,7 +594,7 @@ LABEL_3:
         *((_QWORD*)a1 + 22) = v89;
         *((_QWORD*)a1 + 262) = v90 + ((v88 + 255) & 0xFFFFFFFFFFFFFF00LL);
         ++*((_DWORD*)a1 + 526);
-        GameRoutine_1a0ba50(v89, 0, 32 * v47);
+        memset_plt(v89, 0, 32 * v47);
         if (v11 != 0) {
           v92 = *((_QWORD*)a1 + 26);
           *((_QWORD*)a1 + 58) = *((_QWORD*)a1 + 25);
@@ -640,7 +640,7 @@ LABEL_3:
       LABEL_144:
         if (*(_DWORD*)(*((_QWORD*)a1 + 71) + 136LL) != 0) {
           *((_QWORD*)a1 + 23) = v91 + v84;
-          GameRoutine_1a0ba50(v91 + v84, 0, v86);
+          memset_plt(v91 + v84, 0, v86);
         }
         else {
           *((_QWORD*)a1 + 23) = 0;

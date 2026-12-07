@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5e53f0(_QWORD, _QWORD, float);
+__int64 GameHr_5e53f0(_QWORD, _QWORD, float);
 __int64 MaterialAnimObj_5dfe60(_QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -19,7 +19,7 @@ MaterialAnimObj_5dfe60_alt1(__int64 result,
 __int64 MaterialAnimObj_5dff40(__int64 result, __int64);
 __int64 BoneVisibilityAnimObj_Unknown6(__int64 a1, __int64 a2);
 __int64 GameRoutine_5e53f0_alt1(__int64, __int64,
-                                long double) __asm__("GameRoutine_5e53f0");
+                                long double) __asm__("GameHr_5e53f0");
 __int64 BoneVisibilityAnimObj_Unknown3(__int64 result, long double a2);
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");

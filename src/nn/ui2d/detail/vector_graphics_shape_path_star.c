@@ -20,8 +20,8 @@ __int64 VectorGraphicsShapePathData_5a3ca0(float*, float32x2_t*, unsigned int*,
                                            __int64, _DWORD*);
 __int64 nn_ui2d_5a3850(float32x2_t*, float32x2_t*, unsigned __int64*, __int64,
                        __int64, unsigned int, float);
-float GameRoutine_1a0a010(float);
-float* GameRoutine_59fe80(float* result, float, float);
+float sqrtf_plt(float);
+float* GameHr_59fe80(float* result, float, float);
 __int64 VectorGraphicsShapePathStar_Unknown13(__int64* a1, __int64 a2, int* a3,
                                               _DWORD** a4, _DWORD* a5,
                                               __int64 a6);
@@ -616,7 +616,7 @@ __int64 VectorGraphicsShapePathStar_Unknown13(__int64* a1, __int64 a2, int* a3,
       }
       v50 = sqrtf(v47);
       if (v50 != v50) {
-        v50 = GameRoutine_1a0a010(v47);
+        v50 = sqrtf_plt(v47);
       }
       if (v50 <= v41) {
         v51 = 1;
@@ -625,10 +625,10 @@ __int64 VectorGraphicsShapePathStar_Unknown13(__int64* a1, __int64 a2, int* a3,
         float root = sqrtf(v50 / v41);
 
         if (root != root) {
-          root = GameRoutine_1a0a010(v50 / v41);
+          root = sqrtf_plt(v50 / v41);
         }
         v76_.v78 = ceilf(root);
-        GameRoutine_59fe80(&v76_.v78, 0x1.0000000000000p+0f,
+        GameHr_59fe80(&v76_.v78, 0x1.0000000000000p+0f,
                            0x1.0000000000000p+10f);
         v51 = 1 << -__clz((unsigned int)((int)v76_.v78 - 1));
       }

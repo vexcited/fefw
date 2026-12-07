@@ -5,11 +5,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 DynamicRenderingTexture_Unknown3(_QWORD, __int64);
-__int64 GameRoutine_5791a0(__int64);
+__int64 GameHr_5791a0(__int64);
 __int64 GameRoutine_59e760(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5fc380(_QWORD);
-__int64 GameRoutine_5fc390(_QWORD);
-__int64 GameRoutine_5fc420(_QWORD);
+__int64 GameHr_5fc380(_QWORD);
+__int64 GameHr_5fc390(_QWORD);
+__int64 GameHr_5fc420(_QWORD);
 __int64 Pane_58e560(void);
 __int64 Pane_58e6c0(__int64, __int64);
 float GameRoutine_59fbe0(_QWORD);
@@ -22,18 +22,18 @@ __int64 CaptureTexture_Unknown9(__int64 result);
 __int64 GameRoutine_575d70(__int64);
 extern __int64 (*nn_ui2d_CaptureTexture_vtable[])();
 __int64 CaptureTexture_DeletingDestructor(_QWORD* a1);
-__int64 GameRoutine_5fc4d0(__int64 result);
-__int64 GameRoutine_5fd760(__int64, __int64, int*, __int64, __int64, char);
+__int64 GameHr_5fc4d0(__int64 result);
+__int64 GameHr_5fd760(__int64, __int64, int*, __int64, __int64, char);
 __int64 CaptureTexture_582150(_QWORD* a1, __int64 a2, __int64 a3);
-__int64 GameRoutine_5fc4c0(__int64 result);
+__int64 GameHr_5fc4c0(__int64 result);
 extern _UNKNOWN** GameData_2132128[6];
 extern _UNKNOWN** GameData_2132140[3];
 extern _UNKNOWN** GameData_2136288[2];
 extern _UNKNOWN** GameData_2136290;
 __int64 CaptureTexture_581e00(_QWORD* a1, __int64 a2, __int64 a3);
 __int64 GameHr_59e760(__int64, __int64, __int64, __int64, unsigned int);
-__int64 GameRoutine_5fc390_alt1(__int64 result) __asm__("GameRoutine_5fc390");
-__int64 GameRoutine_5fc420_alt1(__int64 result) __asm__("GameRoutine_5fc420");
+__int64 GameRoutine_5fc390_alt1(__int64 result) __asm__("GameHr_5fc390");
+__int64 GameRoutine_5fc420_alt1(__int64 result) __asm__("GameHr_5fc420");
 __int64 Pane_58e560_alt1(__int64 result, __int64,
                          __int64) __asm__("Pane_58e560");
 __int64 CaptureTexture_581e00_alt1(_QWORD, _QWORD,
@@ -42,9 +42,9 @@ __int64 CaptureTexture_582150_alt1(_QWORD, _QWORD,
                                    _QWORD) __asm__("CaptureTexture_582150");
 __int64 DrawInfo_5768f0(_QWORD);
 __int64 DrawInfo_5769c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5a0070(_QWORD, _QWORD, long double, float);
-__int64 GameRoutine_5fd650(_QWORD, _QWORD);
-__int64 GameRoutine_5fd940(_QWORD, _QWORD, _QWORD, long double, float, float,
+__int64 GameHr_5a0070(_QWORD, _QWORD, long double, float);
+__int64 GameHr_5fd650(_QWORD, _QWORD);
+__int64 GameHr_5fd940(_QWORD, _QWORD, _QWORD, long double, float, float,
                            float);
 __int64 Pane_58e2e0(_QWORD);
 __int64 Pane_58f580(_QWORD, _QWORD, _QWORD);
@@ -260,7 +260,7 @@ __int64 CaptureTexture_Unknown3(__int64 a1, __int64 a2)
     v3 = *(_QWORD*)(a1 + 32);
     if (v3 != 0) {
       (*(void (**)(_QWORD))(*(_QWORD*)v3 + 8LL))(*(_QWORD*)(a1 + 32));
-      GameRoutine_5791a0(v3);
+      GameHr_5791a0(v3);
     }
     *(_QWORD*)(a1 + 32) = 0;
   }
@@ -295,7 +295,7 @@ __int64 CaptureTexture_Unknown4(__int64 a1, __int64 a2, __int64* a3)
   v15[2] = a3[2];
   v15[4] = v7;
   GameRoutine_5fc390_alt1((__int64)&v11_.v11);
-  GameRoutine_5fc380(v10);
+  GameHr_5fc380(v10);
   v8 = *(_BYTE**)(a1 + 56);
   v11_.v12 = v10;
   v15[3] = &v11_.v11;
@@ -472,14 +472,14 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
     (*(void (**)(__int64*, __int64, long double, long double))(*a3 + 32))(
         a3, a4, v9, v10);
     v18 = *(_QWORD*)(a1 + 32) + 64LL;
-    GameRoutine_5fd940(a4, v18, 0, *(long double*)(a1 + 80),
+    GameHr_5fd940(a4, v18, 0, *(long double*)(a1 + 80),
                        COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 80))),
                        COERCE_FLOAT(*(_QWORD*)(a1 + 88)),
                        COERCE_FLOAT(DWORD3(*(_OWORD*)(a1 + 80))));
     if ((*(_WORD*)(a1 + 104) & 1) != 0) {
       CaptureTexture_581e00_alt1(a1, a3, a4);
     }
-    GameRoutine_5fd650(a4, *(_QWORD*)(a1 + 32) + 136LL);
+    GameHr_5fd650(a4, *(_QWORD*)(a1 + 32) + 136LL);
     v19 = a3[39];
     v20 = a3[40];
     v22 = a3[37];
@@ -533,7 +533,7 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
       v35 = (int)*(float*)&v33;
     }
     *(float*)&v33 = (float)v34;
-    GameRoutine_5a0070(&v59_.v59, &v65_.v65, v33, (float)v35);
+    GameHr_5a0070(&v59_.v59, &v65_.v65, v33, (float)v35);
     DrawInfo_5769c0(a3, *(_QWORD*)(*(_QWORD*)(a1 + 32) + 24LL), v34, v35);
     v36 = v59_.v61;
     v37 = v59_.v63;
@@ -689,7 +689,7 @@ __int64 CaptureTexture_581e00(_QWORD* a1, __int64 a2, __int64 a3)
   v4 = *(_DWORD*)(a2 + 224);
   v3 = *(_DWORD*)(a2 + 228);
   v83 = 0;
-  GameRoutine_5fc4c0((__int64)&v83);
+  GameHr_5fc4c0((__int64)&v83);
   v78_.v82 = 0;
   v78_.v80 = 0;
   v78_.v81 = 0;
@@ -700,8 +700,8 @@ __int64 CaptureTexture_581e00(_QWORD* a1, __int64 a2, __int64 a3)
   v74_.v76 = 0;
   v74_.v74[0] = 0;
   v74_.v74[1] = 0;
-  GameRoutine_5fc4d0((__int64)&v78_.v78);
-  result = GameRoutine_5fc4d0((__int64)v74_.v74);
+  GameHr_5fc4d0((__int64)&v78_.v78);
+  result = GameHr_5fc4d0((__int64)v74_.v74);
   v9 = (float32x2_t*)a1[7];
   LANES64(v10).n64_u64[0] = a1[12];
   v11 = LANES64(v9[10]).n64_f32[0];
@@ -787,7 +787,7 @@ __int64 CaptureTexture_581e00(_QWORD* a1, __int64 a2, __int64 a3)
       HIDWORD(v74_.v74[0]) = v31 & v47;
       HIDWORD(v74_.v74[1]) = v35;
       LODWORD(v74_.v75) = v37;
-      return GameRoutine_5fd760(a3, v57, (int*)v74_.v74, v55,
+      return GameHr_5fd760(a3, v57, (int*)v74_.v74, v55,
                                 (__int64)&v78_.v78, 0);
     }
     else {
@@ -876,7 +876,7 @@ __int64 CaptureTexture_582150(_QWORD* a1, __int64 a2, __int64 a3)
     v19_.v22 = 0;
     v19_.v20 = 0;
     v19_.v21 = 0;
-    GameRoutine_5fc4d0((__int64)v19_.v19);
+    GameHr_5fc4d0((__int64)v19_.v19);
     v19_.v19[0] = 0;
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD*))(*v4 + 32LL))(
         (void*)(&v14_.v14), v4);
@@ -890,7 +890,7 @@ __int64 CaptureTexture_582150(_QWORD* a1, __int64 a2, __int64 a3)
     v14_.v14 = 0;
     v14_.v15 = 0;
     LODWORD(v19_.v20) = v11;
-    GameRoutine_5fc4d0((__int64)&v14_.v14);
+    GameHr_5fc4d0((__int64)&v14_.v14);
     v12 = a1[4];
     v14_.v14 = 0;
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
@@ -900,7 +900,7 @@ __int64 CaptureTexture_582150(_QWORD* a1, __int64 a2, __int64 a3)
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
         *(_QWORD*)v13 + 32LL))((void*)(var4), (__int64)v13);
     LODWORD(v14_.v16) = WORD1(var4[0]);
-    return GameRoutine_5fd760(a3, v9, (int*)v19_.v19, v10, (__int64)&v14_.v14,
+    return GameHr_5fd760(a3, v9, (int*)v19_.v19, v10, (__int64)&v14_.v14,
                               0);
   }
   return result;

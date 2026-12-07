@@ -22,7 +22,7 @@ __int64 nn_g3d_5f4340(__int64 result, float32x4_t* a2);
 float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t* a2, float a3,
                            double a4, double a5, double a6, double a7,
                            double a8);
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 
 float nn_g3d_5e4080(__int64 a1, __int64 a2, float a3)
 {
@@ -322,13 +322,13 @@ void nn_g3d_5f2340(__int64* a1, __int64 a2, long double a3, double a4,
                         *(double*)&a6, a7, a8);
           if ((*((_BYTE*)a1 + 12) & 1) != 0) {
             *(float*)&v22 =
-                GameRoutine_1a0a550(LANES128(*(v9)).n128_f32[1], *(float*)&v28);
+                powf_plt(LANES128(*(v9)).n128_f32[1], *(float*)&v28);
             v27 = v22;
             *(float*)&v23 =
-                GameRoutine_1a0a550(LANES128(*(v9)).n128_f32[2], *(float*)&v28);
+                powf_plt(LANES128(*(v9)).n128_f32[2], *(float*)&v28);
             v26 = v23;
             v24 =
-                GameRoutine_1a0a550(LANES128(*(v9)).n128_f32[3], *(float*)&v28);
+                powf_plt(LANES128(*(v9)).n128_f32[3], *(float*)&v28);
             {
               __typeof__(v14) z_ = (__typeof__(v14)){0};
               LODWORD(z_) = LANES128(v19[4]).n128_u32[1];

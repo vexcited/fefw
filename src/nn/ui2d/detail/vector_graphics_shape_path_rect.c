@@ -9,7 +9,7 @@ typedef struct {
   float x, y;
 } nn_ui2d_vec2;
 
-float GameRoutine_5a3700(unsigned __int16*, float);
+float nn_ui2d_5a3700(unsigned __int16*, float);
 float acosf(float);
 void VectorGraphicsShapePathRect_Unknown5(__int64 a1, float a2);
 __int64 VectorGraphicsShapePathRect_Unknown7(__int64 a1);
@@ -39,19 +39,19 @@ void VectorGraphicsShapePathRect_Unknown5(__int64 a1, float a2)
   float v12;
   int v13;
 
-  v4 = GameRoutine_5a3700((unsigned __int16*)(*(_QWORD*)(a1 + 32) + 56LL), a2);
+  v4 = nn_ui2d_5a3700((unsigned __int16*)(*(_QWORD*)(a1 + 32) + 56LL), a2);
   v5 = *(_QWORD*)(a1 + 32);
   *(float*)(a1 + 48) = v4;
-  v6 = GameRoutine_5a3700((unsigned __int16*)(v5 + 72), a2);
+  v6 = nn_ui2d_5a3700((unsigned __int16*)(v5 + 72), a2);
   v7 = *(_QWORD*)(a1 + 32);
   *(float*)(a1 + 52) = v6;
-  v8 = GameRoutine_5a3700((unsigned __int16*)(v7 + 24), a2);
+  v8 = nn_ui2d_5a3700((unsigned __int16*)(v7 + 24), a2);
   v9 = *(_QWORD*)(a1 + 32);
   *(float*)(a1 + 40) = v8;
-  v10 = GameRoutine_5a3700((unsigned __int16*)(v9 + 40), a2);
+  v10 = nn_ui2d_5a3700((unsigned __int16*)(v9 + 40), a2);
   v11 = *(_QWORD*)(a1 + 32);
   *(float*)(a1 + 44) = v10;
-  v12 = GameRoutine_5a3700((unsigned __int16*)(v11 + 88), a2);
+  v12 = nn_ui2d_5a3700((unsigned __int16*)(v11 + 88), a2);
   v13 = *(unsigned __int8*)(a1 + 20);
   *(float*)(a1 + 56) = v12;
   if (v13 == 1) {

@@ -4,10 +4,10 @@
 
 __int64 DrawInfo_576a40(_QWORD, _QWORD, _QWORD);
 __int64 DrawInfo_576b40(_QWORD, _QWORD);
-__int64 GameRoutine_576a20(_QWORD, _QWORD);
-__int64 GameRoutine_579180(_QWORD);
-__int64 GameRoutine_5791a0(_QWORD);
-__int64 GameRoutine_58c1e0(_QWORD, _QWORD, _QWORD);
+__int64 DrawInfo_576a20(_QWORD, _QWORD);
+__int64 GameHr_579180(_QWORD);
+__int64 GameHr_5791a0(_QWORD);
+__int64 GameHr_58c1e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_58c810(_QWORD, _QWORD);
 __int64 DynamicRenderingTexture_Unknown3(__int64 a1, __int64 a2);
 __int64 DynamicRenderingTexture_575e30(__int64 result);
@@ -39,7 +39,7 @@ __int64 DynamicRenderingTexture_Unknown3(__int64 a1, __int64 a2)
 
   v3 = *(_QWORD*)(a1 + 16);
   if (v3 != 0) {
-    GameRoutine_5791a0(v3);
+    GameHr_5791a0(v3);
     *(_QWORD*)(a1 + 16) = 0;
   }
   result = *(_QWORD*)(a1 + 8);
@@ -49,7 +49,7 @@ __int64 DynamicRenderingTexture_Unknown3(__int64 a1, __int64 a2)
     v6 = *(_QWORD*)(a1 + 8);
     if (v6 != 0) {
       (*(void (**)(_QWORD))(*(_QWORD*)v6 + 8LL))(*(_QWORD*)(a1 + 8));
-      result = GameRoutine_5791a0(v6);
+      result = GameHr_5791a0(v6);
     }
     *(_QWORD*)(a1 + 8) = 0;
   }
@@ -69,7 +69,7 @@ __int64 DynamicRenderingTexture_575e40(__int64 a1)
 
   result = *(_QWORD*)(a1 + 8);
   if (result != 0) {
-    result = GameRoutine_5791a0(result);
+    result = GameHr_5791a0(result);
     *(_QWORD*)(a1 + 8) = 0;
     *(_WORD*)a1 = 0;
   }
@@ -85,11 +85,11 @@ _QWORD* DynamicRenderingTexture_575e80(_QWORD* result, int a2)
     v2 = result;
     v3 = result[1];
     if (v3 != 0) {
-      GameRoutine_5791a0(v3);
+      GameHr_5791a0(v3);
       v2[1] = 0;
       *(_WORD*)v2 = 0;
     }
-    result = (_QWORD*)GameRoutine_579180(32LL * (unsigned int)a2);
+    result = (_QWORD*)GameHr_579180(32LL * (unsigned int)a2);
     *result = 0;
     v2[1] = result;
     *(_BYTE*)v2 = a2;
@@ -413,8 +413,8 @@ __int64 DynamicRenderingTexture_576440(__int64 a1, __int64 a2, __int64 a3)
        1) != 0) {
     GameRoutine_58c810(a3, a1);
   }
-  GameRoutine_576a20(a2, a1);
-  return GameRoutine_58c1e0(a3, a1, a2);
+  DrawInfo_576a20(a2, a1);
+  return GameHr_58c1e0(a3, a1, a2);
 }
 
 #pragma GCC visibility pop

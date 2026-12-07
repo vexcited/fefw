@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_290a60(_QWORD* result, __int64, __int64, __int64, __int64,
+_QWORD* GameHr_290a60(_QWORD* result, __int64, __int64, __int64, __int64,
                            __int64);
 __int64 BaseNx_2789b0(__int64, __int64, unsigned int);
 __int64 SequenceNoteOnCallback_292d90(__int64, __int64, __int64, unsigned int*,
@@ -180,7 +180,7 @@ __int64 nn_atk_detail_sequence_sound_runtime_292970(__int64* a1, _QWORD* a2,
         f_.v27 = 0;
         f_.v25[0] = 0;
         f_.v25[1] = 0;
-        GameRoutine_290a60(f_.v25, v22, v23, (__int64)f_.v41, (__int64)&f_.v42,
+        GameHr_290a60(f_.v25, v22, v23, (__int64)f_.v41, (__int64)&f_.v42,
                            v24);
         SequenceSound_28d8e0(a4, f_.v25, &v34_.v34);
       }

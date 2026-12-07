@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_5fca00(_QWORD);
-__int64 GameRoutine_5fcb10(_QWORD, _QWORD);
+__int64 RectDrawer_5fcb10(_QWORD, _QWORD);
 __int64 GameRoutine_5fe300(_QWORD);
-__int64 GameRoutine_5fe3b0(_QWORD, _QWORD);
+__int64 GameHr_5fe3b0(_QWORD, _QWORD);
 extern __int64* GameData_21363f0;
 void GameRoutine_651250(void*, unsigned __int64);
 __int64 BufferAllocator_Unknown2(__int64 a1, __int64 a2);
@@ -15,7 +15,7 @@ __int64 BufferAllocator_Destructor(_QWORD* a1);
 void BufferAllocator_DeletingDestructor(_QWORD* a1);
 __int64 BufferAllocator_5b4450(__int64, __int64, char);
 __int64 BufferAllocator_5b56a0(__int64, __int64);
-__int64 GameRoutine_5d2530(_QWORD, _QWORD);
+__int64 GameHr_5d2530(_QWORD, _QWORD);
 __int64 BufferAllocator_5b2c60(__int64 result);
 __int64 BufferAllocator_5b2ef0(__int64 result);
 __int64 BufferAllocator_5b56a0(__int64 a1, __int64 a2);
@@ -258,8 +258,8 @@ __int64 BufferAllocator_Unknown2(__int64 a1, __int64 a2)
     *(_QWORD*)(v6 + 8) = i;
     *i = v6;
   }
-  GameRoutine_5fcb10(a1 + 8, a2);
-  return GameRoutine_5fe3b0(a1 + 80, a2);
+  RectDrawer_5fcb10(a1 + 8, a2);
+  return GameHr_5fe3b0(a1 + 80, a2);
 }
 
 __int64 BufferAllocator_5b4b20(__int64 a1, __int64 a2, __int64 a3)
@@ -535,12 +535,12 @@ __int64 BufferAllocator_5b56a0(__int64 a1, __int64 a2)
             if (*(_DWORD*)(v7 + 24) == *(_DWORD*)(a1 + 44) &&
                 *(_QWORD*)(v7 + 152) != 0) {
               BufferAllocator_5b4450(v7, *(_QWORD*)a1, 1);
-              GameRoutine_5d2530(*(_QWORD*)(a1 + 32), v7);
+              GameHr_5d2530(*(_QWORD*)(a1 + 32), v7);
             }
           }
         }
         BufferAllocator_5b4450(v4, *(_QWORD*)a1, 1);
-        GameRoutine_5d2530(*(_QWORD*)(a1 + 32), v4);
+        GameHr_5d2530(*(_QWORD*)(a1 + 32), v4);
       }
     } while (v2 != 0);
   }

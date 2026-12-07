@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_2abdc0(_QWORD* result);
+_QWORD* GameHr_2abdc0(_QWORD* result);
 extern _UNKNOWN GameData_219d128;
 extern __int64 GameData_219d130;
 void* SequenceSoundPlayer_2910d0();
@@ -70,7 +70,7 @@ __int64 nn_atk_detail_2abbc0(__int64 a1)
       else {
         v9 = (_QWORD*)(v6 + v4);
       }
-      GameRoutine_2abdc0(v9);
+      GameHr_2abdc0(v9);
       v3 = *(_QWORD*)(v2 + 80);
       ++v5;
       v4 += 104;

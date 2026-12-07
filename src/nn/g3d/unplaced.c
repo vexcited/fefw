@@ -5,13 +5,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64* Model_5e1fe0(__int64* result);
-__int64 GameRoutine_5dfff0(__int64 result, int, char);
-__int64 GameRoutine_5e8370(__int64 result, __int64);
-__int64 GameRoutine_5eb740(int*);
-__int64 GameRoutine_5f8490(_OWORD*, float*);
-__int64 GameRoutine_5fcb50(_QWORD);
+__int64 GameHr_5dfff0(__int64 result, int, char);
+__int64 GameHr_5e8370(__int64 result, __int64);
+__int64 nn_g3d_5eb740(int*);
+__int64 nn_g3d_5f8490(_OWORD*, float*);
+__int64 GameHr_5fcb50(_QWORD);
 __int64 GameRoutine_5fcb70(_QWORD);
-__int64 GameRoutine_5fcb80(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_5fcb80(_QWORD, _QWORD, _QWORD);
 __int64 Model_5fa4a0(__int64 result);
 extern _UNKNOWN* GameData_2135448;
 extern _UNKNOWN* GameData_21365f8;
@@ -57,7 +57,7 @@ extern __int64 (*nn_g3d_5f3f20_ptr[4])();
 float powf_alt1(float, float) __asm__("powf");
 int8x16_t* SkeletalAnimObj_5f7910(int8x16_t* result, unsigned int, float32x4_t,
                                   float);
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float, double);
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int, float32x4_t, float);
 float GameRoutine_1a0a550_alt1(float, float);
@@ -236,7 +236,7 @@ __int64 nn_g3d_5e2c00(__int64 result)
         v39_.v40 = (v9 & 0x70000) != 0;
         BYTE1(v39_.v40) = *(_BYTE*)(v2 + 48);
         v39_.v41 = *(_QWORD*)(v2 + 40);
-        result = GameRoutine_5eb740((int*)v39_.v39);
+        result = nn_g3d_5eb740((int*)v39_.v39);
         v6 += 96;
         v7 += (v39_.v42 + 15) & 0xFFFFFFFFFFFFFFF0LL;
       } while (v8 != v6);
@@ -504,7 +504,7 @@ _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2)
     v3 = result;
     v5 = *(__int16**)(*result + 24LL);
     v6 = *(float32x4_t**)(*result + 32LL);
-    v7 = GameRoutine_5fcb50(result[8] + 72LL * a2);
+    v7 = GameHr_5fcb50(result[8] + 72LL * a2);
     v8 = *(unsigned __int16*)(*v3 + 58LL);
     if (*(_WORD*)(*v3 + 58LL) != 0) {
       v9 = (int32x4_t*)(v7 + 16);
@@ -566,7 +566,7 @@ _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2)
       if ((unsigned int)v27 <= (unsigned int)v8) {
       LABEL_14:
         v59 = 9 * v28;
-        GameRoutine_5fcb80(v3[8] + 72 * v28, 0, v3[9]);
+        GameHr_5fcb80(v3[8] + 72 * v28, 0, v3[9]);
         return (_QWORD*)GameRoutine_5fcb70(v3[8] + 8 * v59);
       }
     }
@@ -695,7 +695,7 @@ __int64 nn_g3d_5e9f40(__int64 a1, __int64 a2)
   __int64 v7;
 
   *(_QWORD*)(a1 + 96) = a2;
-  GameRoutine_5dfff0(a1, *(_DWORD*)(a2 + 56), (*(_WORD*)(a2 + 4) & 4) != 0);
+  GameHr_5dfff0(a1, *(_DWORD*)(a2 + 56), (*(_WORD*)(a2 + 4) & 4) != 0);
   v4 = *(unsigned __int8*)(a2 + 66);
   *(_DWORD*)(a1 + 60) = v4;
   v5 = v4 == 0 || *(int*)(a1 + 56) < v4;
@@ -709,7 +709,7 @@ __int64 nn_g3d_5e9f40(__int64 a1, __int64 a2)
       v6 += 12;
     } while (v7 < *(int*)(a1 + 60));
   }
-  return GameRoutine_5e8370(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72));
+  return GameHr_5e8370(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72));
 }
 
 bool nn_g3d_5eb5c0(__int64 a1, float32x4_t* a2)
@@ -2661,17 +2661,17 @@ void nn_g3d_5f31a0(__int64* a1, __int64 a2, float a3)
         v28 = v4 + v9;
         if ((*((_BYTE*)a1 + 12) & 1) != 0) {
         LABEL_12:
-          f_.v38 = GameRoutine_1a0a550(*(float*)(v28 + 4), f_.v39),
+          f_.v38 = powf_plt(*(float*)(v28 + 4), f_.v39),
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v33 = COERCE_AS(__typeof__(v33),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-          f_.v37 = GameRoutine_1a0a550(*(float*)(v28 + 8), f_.v39),
+          f_.v37 = powf_plt(*(float*)(v28 + 8), f_.v39),
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v33 = COERCE_AS(__typeof__(v33),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-          v34 = GameRoutine_1a0a550(*(float*)(v28 + 12), f_.v39),
+          v34 = powf_plt(*(float*)(v28 + 12), f_.v39),
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v33 = COERCE_AS(__typeof__(v33),
@@ -3309,7 +3309,7 @@ float32x2_t nn_g3d_5f5ac0(__int64 a1, __int64 a2, __int64 a3, double a4,
   else {
     v22 = (__typeof__(v22)){0};
     v10 = (int8x16_t*)&v22;
-    GameRoutine_5f8490(&v22, (float*)a2);
+    nn_g3d_5f8490(&v22, (float*)a2);
   }
   v11 = *(float32x4_t*)(a3 + 32);
   v12 = vmulq_f32(v11, COERCE_AS(float32x4_t, GameData_1a829d0));

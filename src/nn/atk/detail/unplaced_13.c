@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_29e630(__int64 result);
+__int64 GameHr_29e630(__int64 result);
 __int64 SoundArchivePlayer_29f420(__int64*);
 __int64 SoundThread_2a1f40(__int64, __int64);
 __int64 StreamSoundPlayer_29b900(_QWORD*);
@@ -19,7 +19,7 @@ __int64 nn_atk_detail_29f320(__int64* a1)
   __int64 v6;
   void* v7;
 
-  GameRoutine_29e630((__int64)(a1 + 17));
+  GameHr_29e630((__int64)(a1 + 17));
   SoundArchivePlayer_29f420(a1);
   while ((__int64*)a1[16] != a1 + 15) {
     nn_os_SleepThread(5000000);

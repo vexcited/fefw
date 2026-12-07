@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5e9560(_QWORD, _QWORD, _QWORD);
+__int64 CameraAnimObj_5e9560(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5e9680(_QWORD, _QWORD, float);
 __int64 GameRoutine_5e9780(_QWORD, _QWORD, _QWORD, float);
 __int64 GameRoutine_5f33e0(__int64 a1, __int64 a2, __int64 a3, int a4,
@@ -328,7 +328,7 @@ __int64 ModelAnimObj_Unknown9(__int64 result, __int64 a2)
   do {
     v9 = (_DWORD*)(v4 + 48 * v6);
     if ((*(_DWORD*)(*(_QWORD*)(v3 + 88) + 4 * v6) & 0x7FFF) != 0x7FFF) {
-      result = GameRoutine_5e9560(
+      result = CameraAnimObj_5e9560(
           *(_QWORD*)(v3 + 112) + 56 * v6, v4 + 48 * v6,
           *(_QWORD*)(a2 + 16) +
               96LL * (*(_DWORD*)(*(_QWORD*)(v3 + 88) + 4 * v6) & 0x7FFF));
@@ -394,7 +394,7 @@ __int64 ModelAnimObj_Unknown13(__int64 result, __int64 a2)
       v14 = *(__int16*)(*(_QWORD*)(*(_QWORD*)(v2 + 136) + 48LL) + 2 * v11);
       v15 = *(_QWORD*)(a2 + 16);
       if (v14 < 0) {
-        result = GameRoutine_5e9560(
+        result = CameraAnimObj_5e9560(
             v13, v3, v15 + 96LL * (*(_DWORD*)(v10 + v6) & 0x7FFF));
         v9 = v3;
       }
@@ -402,7 +402,7 @@ __int64 ModelAnimObj_Unknown13(__int64 result, __int64 a2)
         v16 = v15 + 96LL * *(__int16*)(*(_QWORD*)(*(_QWORD*)(v2 + 136) + 48LL) +
                                        2 * v11);
         v9 = &v20[12 * ((*(_DWORD*)(v10 + 4 * v14) >> 15) & 0x7FFF)];
-        result = GameRoutine_5e9560(v13, v9, v16);
+        result = CameraAnimObj_5e9560(v13, v9, v16);
         v17 = *(_DWORD*)(v12 + v5) & 0xE020;
         if ((*(_DWORD*)(v12 + v5) & 0x1E10) == 0x10) {
           v18 = *(_DWORD*)(v16 + 52);

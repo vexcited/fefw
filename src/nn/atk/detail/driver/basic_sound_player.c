@@ -7,10 +7,10 @@ extern __int64 (*nn_atk_detail_driver_BasicSoundPlayer_vtable)();
 __int64 BasicSoundPlayer_Unknown2(__int64 result, __int64 a2, __int64 a3);
 __int64 BasicSoundPlayer_Destructor(_QWORD* a1);
 __int64 BasicSoundPlayer_282aa0(__int64 result, char a2, float a3);
-__int64 GameRoutine_28b4e0(__int64, __int64);
+__int64 GameHr_28b4e0(__int64, __int64);
 __int64 nn_os_SignalEvent(_QWORD);
 void* SoundVoiceNX_14e360();
-void __attribute__((noreturn)) GameRoutine_1196920();
+void __attribute__((noreturn)) GameHr_1196920();
 __int64 BasicSoundPlayer_Unknown3(__int64 a1);
 
 __int64 BasicSoundPlayer_Unknown2(__int64 result, __int64 a2, __int64 a3)
@@ -52,7 +52,7 @@ __int64 BasicSoundPlayer_Unknown3(__int64 a1)
         v6 = __clz(__rbit32(v4));
         if ((((unsigned int)v4 >> v6) & 1) != 0) {
           v7 = SoundVoiceNX_14e360();
-          v8 = GameRoutine_28b4e0((__int64)v7, v6);
+          v8 = GameHr_28b4e0((__int64)v7, v6);
           (*(void (**)(__int64, __int64))(*(_QWORD*)v8 + 24LL))(v8,
                                                                 0xFFFFFFFFLL);
         }
@@ -67,7 +67,7 @@ __int64 BasicSoundPlayer_Unknown3(__int64 a1)
     goto LABEL_10;
   }
   if (v1 != 1) {
-    GameRoutine_1196920();
+    GameHr_1196920();
   }
   v3 = *(_QWORD*)(a1 + 48);
   if (v3 != 0) {

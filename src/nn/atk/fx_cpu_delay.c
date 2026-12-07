@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_168ad0(_QWORD);
+__int64 GameHr_168ad0(_QWORD);
 __int64 nn_audio_ProcessAuxDelay(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);

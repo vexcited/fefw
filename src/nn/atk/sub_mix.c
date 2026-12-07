@@ -5,7 +5,7 @@
 __int64 FinalMix_Unknown13(_QWORD*, _QWORD*, unsigned int, __int64, __int64);
 __int64 FinalMix_Unknown14(__int64, _QWORD*, unsigned int, __int64, __int64);
 __int64 GameRoutine_2af700(__int64 result, __int64);
-__int64 GameRoutine_2b72e0(__int64, int, int, unsigned int, unsigned int);
+__int64 GameHr_2b72e0(__int64, int, int, unsigned int, unsigned int);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
@@ -630,7 +630,7 @@ LABEL_113:
         if ((int)result >= 1) {
           v80 = result;
           for (j = 0; j != v80; ++j) {
-            result = GameRoutine_2b72e0(a1, a4, v78, v79, j);
+            result = GameHr_2b72e0(a1, a4, v78, v79, j);
           }
         }
         ++v79;

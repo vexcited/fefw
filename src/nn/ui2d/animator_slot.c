@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64* nn_ui2d_Layout_GetRuntimeTypeInfoStatic();
-__int64 GameRoutine_582390(__int64);
+__int64 GameHr_582390(__int64);
 __int64 LayoutEx_579180(__int64);
 __int64 LayoutEx_584780(__int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -68,7 +68,7 @@ __int64 AnimatorSlot_Destructor(__int64 a1)
     result = LayoutEx_579180(80);
     if (result != 0) {
       v9 = (_QWORD*)result;
-      GameRoutine_582390(result);
+      GameHr_582390(result);
       v10 = GameData_21360e0[0];
       v9[9] = 0;
       *v9 = v10 + 2;

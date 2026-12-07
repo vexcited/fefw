@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_58d5b0(__int64, int);
+__int64 GameHr_58d5b0(__int64, int);
 __int64 LayoutEx_57a480(__int64, __int64, float);
 __int64 LayoutEx_57cf40(__int64, __int64);
 __int64 strcmp(_QWORD, _QWORD);
@@ -122,7 +122,7 @@ __int64 StateMachineEventHandler_Unknown4(__int64 result, double a2, float a3)
       result = v3;
       if (v8 == 0 ||
           (result = LayoutEx_57cf40(*(_QWORD*)v3, v7 - 32)) != 0 &&
-              (result = GameRoutine_58d5b0(
+              (result = GameHr_58d5b0(
                    *(_QWORD*)(*(_QWORD*)(result + 232) + 24LL), 19)) != 0 &&
               (result = *(_QWORD*)(result + 8)) != 0) {
         result = LayoutEx_57a480(result, v7, a3);

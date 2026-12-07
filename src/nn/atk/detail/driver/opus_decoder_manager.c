@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_2a4da0(_QWORD**);
-__int64 GameRoutine_2a4dc0(_QWORD, _QWORD);
-__int64 GameRoutine_2b97b0(_QWORD);
-__int64 GameRoutine_2b9a20(_QWORD);
+_QWORD* GameHr_2a4da0(_QWORD**);
+__int64 GameHr_2a4dc0(_QWORD, _QWORD);
+__int64 GameHr_2b97b0(_QWORD);
+__int64 nn_atk_detail_2b9a20(_QWORD);
 __int64 OpusDecoderImpl_2b9fa0(_QWORD);
 __int64 OpusDecoderImpl_2ba030(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 UnitHeap_Unknown3(__int64 result, _DWORD*);
@@ -25,14 +25,14 @@ __int64 OpusDecoderManager_Destructor(_QWORD* a1)
   *a1 = nn_atk_detail_driver_OpusDecoderManager_vtable;
   a1[3] = GameData_1f80af0;
   a1[9] = nn_atk_detail_fnd_UnitHeap_vtable;
-  return GameRoutine_2b97b0(a1 + 9);
+  return GameHr_2b97b0(a1 + 9);
 }
 
 __int64 OpusDecoderManager_2b9bc0(_QWORD* a1)
 {
   *a1 = GameData_1f80af0;
   a1[6] = nn_atk_detail_fnd_UnitHeap_vtable;
-  return GameRoutine_2b97b0(a1 + 6);
+  return GameHr_2b97b0(a1 + 6);
 }
 
 _QWORD* OpusDecoderManager_Unknown2(__int64 a1)
@@ -42,12 +42,12 @@ _QWORD* OpusDecoderManager_Unknown2(__int64 a1)
   int* v4;
   __int64 v5;
 
-  v2 = GameRoutine_2a4da0((_QWORD**)(a1 + 48));
+  v2 = GameHr_2a4da0((_QWORD**)(a1 + 48));
   v3 = v2;
   if (v2 == nullptr) {
     return v3;
   }
-  GameRoutine_2b9a20(v2);
+  nn_atk_detail_2b9a20(v2);
   v4 = UnitHeap_Unknown2(a1 + 72, 0);
   if (v4 != nullptr) {
     v5 = *(_QWORD*)(a1 + 120);
@@ -56,7 +56,7 @@ _QWORD* OpusDecoderManager_Unknown2(__int64 a1)
     return v3;
   }
   (*(void (**)(_QWORD*))*v3)(v3);
-  GameRoutine_2a4dc0(a1 + 48, v3);
+  GameHr_2a4dc0(a1 + 48, v3);
   return nullptr;
 }
 
@@ -67,12 +67,12 @@ _QWORD* OpusDecoderManager_2b9cc0(__int64 a1)
   int* v4;
   __int64 v5;
 
-  v2 = GameRoutine_2a4da0((_QWORD**)(a1 + 24));
+  v2 = GameHr_2a4da0((_QWORD**)(a1 + 24));
   v3 = v2;
   if (v2 == nullptr) {
     return v3;
   }
-  GameRoutine_2b9a20(v2);
+  nn_atk_detail_2b9a20(v2);
   v4 = UnitHeap_Unknown2(a1 + 48, 0);
   if (v4 != nullptr) {
     v5 = *(_QWORD*)(a1 + 96);
@@ -81,7 +81,7 @@ _QWORD* OpusDecoderManager_2b9cc0(__int64 a1)
     return v3;
   }
   (*(void (**)(_QWORD*))*v3)(v3);
-  GameRoutine_2a4dc0(a1 + 24, v3);
+  GameHr_2a4dc0(a1 + 24, v3);
   return nullptr;
 }
 
@@ -94,7 +94,7 @@ __int64 OpusDecoderManager_Unknown3(__int64 a1, __int64 a2)
   *(_QWORD*)(a2 + 8) = 0;
   UnitHeap_Unknown3(a1 + 72, v4);
   (**(void (***)(__int64))a2)(a2);
-  return GameRoutine_2a4dc0(a1 + 48, a2);
+  return GameHr_2a4dc0(a1 + 48, a2);
 }
 
 __int64 OpusDecoderManager_2b9dc0(__int64 a1, __int64 a2)
@@ -106,7 +106,7 @@ __int64 OpusDecoderManager_2b9dc0(__int64 a1, __int64 a2)
   *(_QWORD*)(a2 + 8) = 0;
   UnitHeap_Unknown3(a1 + 48, v4);
   (**(void (***)(__int64))a2)(a2);
-  return GameRoutine_2a4dc0(a1 + 24, a2);
+  return GameHr_2a4dc0(a1 + 24, a2);
 }
 
 #pragma GCC visibility pop

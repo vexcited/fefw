@@ -14,7 +14,7 @@ __int64 nn_ui2d_5a3850(float32x2_t*, float32x2_t*, unsigned __int64*, __int64,
 
 extern _UNKNOWN* GameData_2135448;
 
-float* GameRoutine_59fe80(float* result, float, float);
+float* GameHr_59fe80(float* result, float, float);
 
 float acosf_alt1(float) __asm__("acosf");
 
@@ -249,7 +249,7 @@ __int64 nn_ui2d_detail_5a4560(float* a1, float32x2_t** a2, int* a3, _DWORD** a4,
       }
       else {
         v88 = ceilf(sqrtf(v56 / v35));
-        GameRoutine_59fe80(&v88, 0x1.0000000000000p+0f, 0x1.0000000000000p+10f);
+        GameHr_59fe80(&v88, 0x1.0000000000000p+0f, 0x1.0000000000000p+10f);
         v57 = 1 << (-__clz((int)v88 - 1) & 31);
       }
       v61 = *a2;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5dfe60(__int64 result, unsigned __int16);
+__int64 GameHr_5dfe60(__int64 result, unsigned __int16);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 float GameRoutine_5e9320(__int64, _DWORD*);
@@ -15,7 +15,7 @@ void ShapeAnimObj_Unknown2(__int64 a1);
 __int64 ShapeAnimObj_Unknown5(__int64 a1, _QWORD* a2);
 void ShapeAnimObj_Unknown3(__int64 a1, long double a2);
 __int64 ShapeAnimObj_Unknown7(__int64 result, __int64 a2);
-float GameRoutine_5e52c0(__int64, __int64, long double);
+float GameHr_5e52c0(__int64, __int64, long double);
 void ShapeAnimObj_5e9180(__int64 a1, float* a2, unsigned __int8* a3,
                          long double a4);
 void ShapeAnimObj_5e9260(__int64 a1, float* a2, unsigned __int8* a3, __int64 a5,
@@ -47,7 +47,7 @@ void ShapeAnimObj_5e9180(__int64 a1, float* a2, unsigned __int8* a3,
         vc[0] = 0x7F800000;
         vc[1] = 0;
         vc[2] = 0;
-        *a2 = GameRoutine_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9, (__int64)vc,
+        *a2 = GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9, (__int64)vc,
                                  a4);
       }
       ++a2;
@@ -73,7 +73,7 @@ void ShapeAnimObj_5e9260(__int64 a1, float* a2, unsigned __int8* a3, __int64 a5,
       v10 = *a3++;
       if (v10 != 255 && *v9 != -1) {
         LODWORD(a4) = v5;
-        *a2 = GameRoutine_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9,
+        *a2 = GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9,
                                  a5 + 12LL * *v9, a4);
       }
       ++a2;

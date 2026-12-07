@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5714e0(_QWORD, _QWORD);
-__int64 GameRoutine_571930(_QWORD, _QWORD);
-void GameRoutine_571cd0(__int64, int, int);
-__int64 GameRoutine_579180(_QWORD);
-__int64 GameRoutine_5791a0(__int64);
+__int64 GameHr_5714e0(_QWORD, _QWORD);
+__int64 GameHr_571930(_QWORD, _QWORD);
+void GameHr_571cd0(__int64, int, int);
+__int64 GameHr_579180(_QWORD);
+__int64 GameHr_5791a0(__int64);
 float GameRoutine_59f2e0(_QWORD, float, float);
 __int64 LayoutEx_57b5c0(_QWORD);
 __int64 Pane_58fa40(_QWORD);
@@ -120,11 +120,11 @@ __int64 AnimTransformBasic_DeletingDestructor(_QWORD* a1)
 
   *a1 = GameData_2136068 + 2;
   if (a1[6] != 0) {
-    GameRoutine_5791a0(a1[6]);
+    GameHr_5791a0(a1[6]);
   }
   result = a1[5];
   if (result != 0) {
-    return GameRoutine_5791a0(result);
+    return GameHr_5791a0(result);
   }
   return result;
 }
@@ -142,12 +142,12 @@ __int64 AnimTransformBasic_56e7b0(_QWORD* a1)
 
   a1[3] = 0;
   if (a1[6] != 0) {
-    GameRoutine_5791a0(a1[6]);
+    GameHr_5791a0(a1[6]);
   }
   result = a1[5];
   a1[6] = 0;
   if (result != 0) {
-    result = GameRoutine_5791a0(result);
+    result = GameHr_5791a0(result);
   }
   a1[5] = 0;
   return result;
@@ -518,7 +518,7 @@ __int64 AnimTransformBasic_56ee80(__int64 result, __int64 a2)
           v11 = *(_QWORD*)(a2 + 32);
           if (v11 != v3) {
             while (1) {
-              result = GameRoutine_5714e0(v8, *(_QWORD*)(v11 + 16) + 176LL);
+              result = GameHr_5714e0(v8, *(_QWORD*)(v11 + 16) + 176LL);
               if ((result & 1) != 0) {
                 break;
               }
@@ -567,7 +567,7 @@ __int64 AnimTransformBasic_56ee80(__int64 result, __int64 a2)
           v10 = *(_QWORD*)(a2 + 32);
           if (v10 != v3) {
             while (1) {
-              result = GameRoutine_5714e0(v8, *(_QWORD*)(v10 + 16) + 176LL);
+              result = GameHr_5714e0(v8, *(_QWORD*)(v10 + 16) + 176LL);
               if ((result & 1) != 0) {
                 break;
               }
@@ -2092,7 +2092,7 @@ void AnimTransformBasic_570120(__int64 a1, __int64 a2, __int64 a3)
         v68 = v8 + *(unsigned int*)(v10 + 4 * v66);
         v69 = *(unsigned int*)(v68 + 8);
         if (*(_BYTE*)(v68 + 2) == 3) {
-          v70 = GameRoutine_571930(a2, *(unsigned __int8*)(v68 + 1));
+          v70 = GameHr_571930(a2, *(unsigned __int8*)(v68 + 1));
           v71 = GameRoutine_59f2e0(v68 + v69, v67, (float)v70);
           v72 = *(unsigned __int8*)(v68 + 1);
           v73 = v72 - 28;
@@ -2136,7 +2136,7 @@ void AnimTransformBasic_570120(__int64 a1, __int64 a2, __int64 a3)
         if (v71 > 255.0f) {
           v71 = 255.0f;
         }
-        GameRoutine_571cd0(a2, v72, (int)v71);
+        GameHr_571cd0(a2, v72, (int)v71);
       LABEL_81:
         if (++v66 >= (unsigned __int64)*(unsigned __int8*)(v8 + 4)) {
           goto LABEL_10;

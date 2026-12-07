@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_OWORD* GameRoutine_59fb40(_OWORD* result, __int64);
+_OWORD* GameHr_59fb40(_OWORD* result, __int64);
 __int64 Pane_58e3b0(__int64);
 __n128 TextBox_59bde0(__int64, __int64, float, float, float, double, float,
                       float, double, float);
@@ -13,7 +13,7 @@ extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
 extern __int128 GameData_1a833d0;
 extern __int128 GameData_1a83610;
-float* GameRoutine_59fe80(float* result, float, float);
+float* GameHr_59fe80(float* result, float, float);
 float Pane_58e030(__int64);
 float cosf(float);
 float sinf(float);
@@ -33,8 +33,8 @@ extern _UNKNOWN* GameData_212c190;
 extern _UNKNOWN GameData_1b13cdc;
 extern __int128 GameData_1a82940;
 extern __int128 GameData_1a83510;
-float GameRoutine_1a09fb0(float);
-float GameRoutine_1a09fc0(float);
+float sinf_plt(float);
+float cosf_plt(float);
 float Pane_592dd0(__int64*, float*);
 unsigned __int64 LayoutEx_593fa0(unsigned __int64 result, __int64,
                                  unsigned int);
@@ -214,7 +214,7 @@ __int64 nn_ui2d_593c30(__int64* a1, __int64 a2, unsigned int a3)
         -(float)((float)(v49_.v50 + (float)(v49_.v50 - v51_.v52)) * v30);
     v44 = v28;
     v45 = v32;
-    GameRoutine_59fb40(&v58_.v58, a2);
+    GameHr_59fb40(&v58_.v58, a2);
     *v27 = v45;
     v27[1] = v44;
     v27[2] = GameData_1a833d0;
@@ -243,10 +243,10 @@ __int64 nn_ui2d_593c30(__int64* a1, __int64 a2, unsigned int a3)
       v41 = v39;
       v42 = *(float*)&v54_.v54 * 0x1.1df46a0000000p-6f;
       *(float*)&v58_.v58 =
-          v38 - (float)(GameRoutine_1a09fc0(*(float*)&v54_.v54 *
+          v38 - (float)(cosf_plt(*(float*)&v54_.v54 *
                                             0x1.1df46a0000000p-6f) *
                         v40);
-      v38 = v41 - (float)(GameRoutine_1a09fb0(v42) * v40);
+      v38 = v41 - (float)(sinf_plt(v42) * v40);
       *((float*)&v58_.v58 + 1) = v38;
     }
     {
@@ -561,11 +561,11 @@ void nn_ui2d_596660(__int64 a1, __int64 a2, char a3, char a4, int a5, float* a6,
   v30_.v30 = a12;
   v30_.v31 = a10;
   if ((a3 & 1) != 0) {
-    GameRoutine_59fe80(&v30_.v31, 0x0.0p+0f, 0x1.9000000000000p+6f);
+    GameHr_59fe80(&v30_.v31, 0x0.0p+0f, 0x1.9000000000000p+6f);
     v21 = v30_.v31;
     *(_DWORD*)(a2 + 84) = a5;
     *(float*)(a2 + 128) = (float)(v21 / a9) + 0x1.4f8b580000000p-17f;
-    GameRoutine_59fe80(&v30_.v30, 0x0.0p+0f, 0x1.9000000000000p+6f);
+    GameHr_59fe80(&v30_.v30, 0x0.0p+0f, 0x1.9000000000000p+6f);
     v22 = a11 * 0x1.1df46a0000000p-6f;
     v23 = cosf(v22);
     *(float*)(a2 + 132) =
@@ -701,7 +701,7 @@ void nn_ui2d_59bff0(__int64 a1, __int64 a2, char a3)
   HIDWORD(v54_.v63) = 1065353216;
   LODWORD(v54_.v65) = 1065353216;
   if ((v6 & 2) != 0) {
-    GameRoutine_59fb40(&v51_.v51, a2),
+    GameHr_59fb40(&v51_.v51, a2),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s1", "=w"));
     v10 = *(float*)(a1 + 80) * -0x1.0000000000000p-1f;
     v11 = *(float*)(a1 + 84) * 0x1.0000000000000p-1f;

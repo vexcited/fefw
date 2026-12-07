@@ -1,7 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_856170();
+__int64 _ZN2nn4diag6detail9AbortImplEv_plt();
 
 __int64 nn_wsi_5edba0(unsigned __int8* a1);
 
@@ -59,7 +59,7 @@ LABEL_6:
     v4 = 79;
   }
   if (v3 != v4) {
-    GameRoutine_856170();
+    _ZN2nn4diag6detail9AbortImplEv_plt();
   }
   return 1;
 }

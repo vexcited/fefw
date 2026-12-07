@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BaseNx_2ae880(__int64*);
-__int64 GameRoutine_2adfb0(__int64);
+__int64 GameHr_2adfb0(__int64);
 __int64 SoundThread_2a1f40(__int64, __int64);
 __int64 nn_os_SleepThread(_QWORD);
 void* BaseNx_2a1b90();
@@ -26,7 +26,7 @@ __int64 nn_atk_2ae7a0(__int64* a1)
   if ((int)v2 >= 1) {
     v3 = a1[11];
     do {
-      GameRoutine_2adfb0(v3);
+      GameHr_2adfb0(v3);
       v3 += 1024;
       LODWORD(v2) = v2 - 1;
     } while ((_DWORD)v2 != 0);

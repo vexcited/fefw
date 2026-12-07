@@ -12,8 +12,8 @@ __int64 GameRoutine_5b24b0(_QWORD);
 __int64 GameRoutine_5b24c0(_QWORD);
 __int64 GameRoutine_5b24e0(_QWORD, _QWORD);
 __int64 GameRoutine_5b24f0(_QWORD, _QWORD);
-__int64 GameRoutine_5b2500(_QWORD, _QWORD);
-__int64 GameRoutine_5b2540(_QWORD, _QWORD);
+__int64 GameHr_5b2500(_QWORD, _QWORD);
+__int64 GameHr_5b2540(_QWORD, _QWORD);
 __int64 LayoutEx_579180(__int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_detail_UnexpectedDefaultImpl(long double, float, long double,
@@ -43,9 +43,9 @@ __int64 RoundRectShape_5a1f80(_DWORD* a1, _DWORD* a2)
   a1[17] = a2[17];
   a1[18] = a2[18];
   v4 = GameRoutine_5b24b0(a2);
-  GameRoutine_5b2500(a1, v4);
+  GameHr_5b2500(a1, v4);
   v5 = GameRoutine_5b24c0(a2);
-  GameRoutine_5b2540(a1, v5);
+  GameHr_5b2540(a1, v5);
   v6 = GameRoutine_5b2470(a2);
   v7 = LayoutEx_579180(v6);
   v8 = GameRoutine_5b2430(a2);

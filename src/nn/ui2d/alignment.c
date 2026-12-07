@@ -6,10 +6,10 @@
 
 __int64 GameRoutine_56ba40(_QWORD, _QWORD);
 bool Alignment_56c520(float32x4_t* a1, __int64 a2);
-__int64 GameRoutine_58c830(__int64);
-__int64 GameRoutine_58c910(__int64, __int64, __int64);
-__int64 GameRoutine_58d880(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_58e740(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_58c830(__int64);
+__int64 GameHr_58c910(__int64, __int64, __int64);
+__int64 GameHr_58d880(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Pane_58e740(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Pane_58f7c0(_QWORD, _QWORD, _QWORD);
 __int64 Pane_590310(_QWORD);
 extern __int64 (*nn_ui2d_Alignment_vtable[])();
@@ -64,7 +64,7 @@ float Alignment_56b590(__int64 a1, __int64 a2, __int64 a3)
   float result;
   char v5;
 
-  GameRoutine_58c910(a1, a2, a3);
+  GameHr_58c910(a1, a2, a3);
   *(_QWORD*)a1 = GameData_2136058[0] + 2;
   *(_DWORD*)(a1 + 212) = *(_DWORD*)(a2 + 84);
   result = *(float*)(a2 + 88);
@@ -86,11 +86,11 @@ float Alignment_56b610(__int64 a1, __int64 a2)
 {
   float result;
 
-  GameRoutine_58c830(a1);
+  GameHr_58c830(a1);
   *(_QWORD*)a1 = GameData_2136060[0] + 2;
   *(_QWORD*)(a1 + 32) = a1 + 32;
   *(_QWORD*)(a1 + 40) = a1 + 32;
-  GameRoutine_58d880(a1, a2, 0, 0, 0);
+  GameHr_58d880(a1, a2, 0, 0, 0);
   *(_QWORD*)a1 = nn_ui2d_Alignment_vtable;
   *(_DWORD*)(a1 + 212) = *(_DWORD*)(a2 + 212);
   result = *(float*)(a2 + 216);
@@ -126,7 +126,7 @@ __int64 Alignment_Unknown26(__int64 a1, __int64 a2, __int64 a3, char a4)
     }
     a3 = v7;
   }
-  GameRoutine_58e740(a1, a2, a3, a4 & 1);
+  Pane_58e740(a1, a2, a3, a4 & 1);
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a1 + 248LL))(a1, a2);
 }
 

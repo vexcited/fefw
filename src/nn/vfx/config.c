@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18e4620(_QWORD, _QWORD);
-__int64 GameRoutine_18e5e60(_QWORD);
-__int64 GameRoutine_9a58b0(_QWORD);
-__int64 GameRoutine_bcb8e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_18e4620(_QWORD, _QWORD);
+__int64 GameHr_18e5e60(_QWORD);
+__int64 GameHr_9a58b0(_QWORD);
+__int64 GameHr_bcb8e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_bcb9e0(_QWORD);
 __int64 GameRoutine_bcc1a0(_QWORD, _QWORD);
-__int64 GameRoutine_bcd5c0(_QWORD);
+__int64 Manager_bcd5c0(_QWORD);
 __int64 eft_EmitterSetHandle_Get_5b6700(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_world_JobContext_Wait(_QWORD, __int64);
@@ -26,7 +26,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* eft_g_effectSystem_ptr[3];
 extern char** GameData_212e998;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a250(_QWORD);
+void __attribute__((noreturn)) String_60a250(_QWORD);
 void __attribute__((noreturn)) GameRoutine_bc84c0(_QWORD);
 __int64 Config_bc4f00(__int64 a1, unsigned int a2, unsigned int a3);
 __int64 Config_bc5290(__int64 result);
@@ -45,7 +45,7 @@ __int64 Config_bc79a0(__int64 result, int a2);
 unsigned __int64 Config_bc7c20(__int64 a1);
 __int64 eft_EmitterSetHandle_Get_5b6700_alt1(_DWORD*) __asm__(
     "eft_EmitterSetHandle_Get_5b6700");
-__int64 GameRoutine_18e5e60_alt1(__int64) __asm__("GameRoutine_18e5e60");
+__int64 GameRoutine_18e5e60_alt1(__int64) __asm__("GameHr_18e5e60");
 __int64 Stack_bcc1a0(__int64 result, int);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -165,7 +165,7 @@ __int64 Config_bc4f00(__int64 a1, unsigned int a2, unsigned int a3)
           if (v15 != 0) {
           LABEL_65:
             (*(void (**)(__int64))(*(_QWORD*)v15 + 96LL))(v15);
-            GameRoutine_60a250("bitset test argument out of range");
+            String_60a250("bitset test argument out of range");
           }
           if (atomic_fetch_add((atomic_ullong* volatile)(v24 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -309,7 +309,7 @@ __int64 Config_bc5620(__int64 a1, __int64 a2)
     *(_QWORD*)(v4 + 8) = a2 + 136;
     *(_QWORD*)(a2 + 136) = v4;
   }
-  GameRoutine_18e4620(*(_QWORD*)(a1 + 440), a2);
+  GameHr_18e4620(*(_QWORD*)(a1 + 440), a2);
   return (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 8LL))(a2);
 }
 
@@ -770,7 +770,7 @@ __int64 Config_bc7520(__int64 a1, _BYTE* a2)
     }
   }
   if (v4[1] != nullptr || v4[3] == nullptr) {
-    v14 = GameRoutine_9a58b0(v4);
+    v14 = GameHr_9a58b0(v4);
     v15 = *(_QWORD*)(*v2 + 104);
     v16 = v15 + 8;
     v17 = *(_QWORD*)(v15 + 16);
@@ -786,7 +786,7 @@ __int64 Config_bc7520(__int64 a1, _BYTE* a2)
       }
     }
   }
-  else if (GameRoutine_bcd5c0(*(_QWORD*)(v3 + 104)) != 0) {
+  else if (Manager_bcd5c0(*(_QWORD*)(v3 + 104)) != 0) {
     return 1;
   }
   return 0;
@@ -855,7 +855,7 @@ __int64 Config_bc7660(__int64 a1, __int64 a2)
               *(_QWORD*)(v18 + 8) = v15 + 136;
               *(_QWORD*)(v15 + 136) = v18;
             }
-            GameRoutine_18e4620(*(_QWORD*)(v16 + 440), v15);
+            GameHr_18e4620(*(_QWORD*)(v16 + 440), v15);
             (*(void (**)(__int64))(*(_QWORD*)v15 + 8LL))(v15);
             *(_QWORD*)(v4 + 8 * v13) = 0;
             v7 = *(unsigned int*)(a2 + 36);
@@ -921,7 +921,7 @@ __int64 Config_bc7840(__int64 a1, __int64 a2)
             *(_QWORD*)(v11 + 8) = v8 + 136;
             *(_QWORD*)(v8 + 136) = v11;
           }
-          GameRoutine_18e4620(*(_QWORD*)(v9 + 440), v8);
+          GameHr_18e4620(*(_QWORD*)(v9 + 440), v8);
           (*(void (**)(__int64))(*(_QWORD*)v8 + 8LL))(v8);
           *(_QWORD*)(v5 + 8 * v6) = 0;
           v4 = *(unsigned int*)(a2 + 36);
@@ -996,7 +996,7 @@ __int64 Config_bc79a0(__int64 result, int a2)
             *v10 = v13;
           }
           v9 = v10 - 17;
-          GameRoutine_18e4620(*(_QWORD*)(v11 + 440), v10 - 17);
+          GameHr_18e4620(*(_QWORD*)(v11 + 440), v10 - 17);
           result = ((__int64 (*)(__int64**))(*v9)[1])(v9);
         }
       }

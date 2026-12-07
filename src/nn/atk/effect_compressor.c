@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2afd90(_QWORD);
+__int64 GameHr_2afd90(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 bool EffectCompressor_17a0d0(__int64 a1, unsigned int a2);
 __int64 EffectCompressor_17a160(__int64 a1, __int64 a2);
@@ -16,7 +16,7 @@ bool EffectCompressor_17a0d0(__int64 a1, unsigned int a2)
   v7[0] = 0x100000000LL;
   v7[1] = 0x300000002LL;
   v7[2] = 0x500000004LL;
-  v4 = GameRoutine_2afd90(a2);
+  v4 = GameHr_2afd90(a2);
   v5 = (a2 > 3) | *(_BYTE*)(a1 + 24);
   if (((a2 > 3) | *(_BYTE*)(a1 + 24) & 1) == 0) {
     *(_DWORD*)(a1 + 96) = a2;
@@ -40,7 +40,7 @@ __int64 EffectCompressor_17a160(__int64 a1, __int64 a2)
   int* v12;
   int v13;
 
-  result = GameRoutine_2afd90(*(unsigned int*)(a1 + 96));
+  result = GameHr_2afd90(*(unsigned int*)(a1 + 96));
   if ((int)result >= 1) {
     v5 = result & 7;
     if ((unsigned int)result < 8) {

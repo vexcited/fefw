@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_28b750(_QWORD, _QWORD);
-__int64 GameRoutine_29e4f0(__int64, __int64, __int64);
+__int64 GameHr_29e4f0(__int64, __int64, __int64);
 __int64 GameRoutine_29e590(_QWORD, _QWORD);
-__int64 GameRoutine_29e5a0(__int64 result, __int64);
-__int64 GameRoutine_2b8d40(__int64 result, _QWORD*, _QWORD*, __int64, _QWORD*);
+__int64 GameHr_29e5a0(__int64 result, __int64);
+__int64 GameHr_2b8d40(__int64 result, _QWORD*, _QWORD*, __int64, _QWORD*);
 __int64 StreamHeaderLoadTask_29db80(__int64 result, __int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_GetSystemTick(_QWORD);
@@ -16,7 +16,7 @@ __int64 StreamSoundLoader_29d180(__int64 a1, __int64 a2, __int64 a3, int a4,
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 nn_atk_2b8e00_alt1(__int64, __int64*) __asm__("nn_atk_2b8e00");
 __int64 nn_os_GetSystemTick_alt1() __asm__("nn_os_GetSystemTick");
-__int64 GameRoutine_29c870(__int64 result, __int64, unsigned int, __int64,
+__int64 game_unnamed_29c870(__int64 result, __int64, unsigned int, __int64,
                            __int64, __int64);
 __int64 StreamSoundLoader_StreamDataLoadTask_Unknown2(__int64 a1, __int64 a2);
 
@@ -189,7 +189,7 @@ LABEL_16:
   v20 = *(_QWORD*)(a1 + 952);
   if (v19 + a5 >= v20) {
     v21 = 0;
-    while ((GameRoutine_29e4f0(a1 + 896, a1, *(_QWORD*)(a1 + 48)) & 1) != 0) {
+    while ((GameHr_29e4f0(a1 + 896, a1, *(_QWORD*)(a1 + 48)) & 1) != 0) {
       v22 = v19 - v20;
       v19 = *(_QWORD*)(a1 + 936);
       v20 = *(_QWORD*)(a1 + 952);
@@ -205,7 +205,7 @@ LABEL_16:
   }
   v21 = 0;
 LABEL_21:
-  GameRoutine_29e5a0(a1 + 896, a5);
+  GameHr_29e5a0(a1 + 896, a5);
   StreamHeaderLoadTask_29db80(a1, a3);
   v23 = *(_QWORD*)(a1 + 936) -
         *(_QWORD*)(*(_QWORD*)(a1 + 48) + 56LL) * *(unsigned int*)(a1 + 792);
@@ -290,7 +290,7 @@ LABEL_29:
       }
     }
   }
-  GameRoutine_29e5a0(a1 + 896, v35);
+  GameHr_29e5a0(a1 + 896, v35);
   v39 = *(_DWORD*)(a1 + 792);
   v40 = *(_DWORD*)(a1 + 796);
   *(_BYTE*)(a1 + 832) = 0;
@@ -389,7 +389,7 @@ LABEL_29:
     v52_.v54 = v46;
     v52_.v55 = v48;
   LABEL_74:
-    GameRoutine_2b8d40((__int64)&v62_.v62, &SystemTickEv, &v59,
+    GameHr_2b8d40((__int64)&v62_.v62, &SystemTickEv, &v59,
                        (__int64)v56_.v56, &v52_.v52);
     nn_atk_2b8e00_alt1(v50, &v61);
     return 1;
@@ -399,7 +399,7 @@ LABEL_29:
 
 __int64 StreamSoundLoader_StreamDataLoadTask_Unknown2(__int64 a1, __int64 a2)
 {
-  return GameRoutine_29c870(*(_QWORD*)(a1 + 224), a1 + 72, *(_DWORD*)(a1 + 200),
+  return game_unnamed_29c870(*(_QWORD*)(a1 + 224), a1 + 72, *(_DWORD*)(a1 + 200),
                             *(_QWORD*)(a1 + 208), *(_QWORD*)(a1 + 216), a2);
 }
 

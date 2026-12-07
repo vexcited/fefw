@@ -5,10 +5,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CameraAnimObj_5e9560(__int64 result, __int64, __int64);
-__int64 GameRoutine_5f8490(_OWORD*, float*);
-__int64 GameRoutine_5fcb50(__int64);
+__int64 nn_g3d_5f8490(_OWORD*, float*);
+__int64 GameHr_5fcb50(__int64);
 __int64 GameRoutine_5fcb70(_QWORD);
-__int64 GameRoutine_5fcb80(__int64 result);
+__int64 GameHr_5fcb80(__int64 result);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int128 GameData_1a829d0;
 extern __int128 GameData_1a82dc0;
@@ -79,7 +79,7 @@ __int64 nn_g3d_5ed6f0(__int64 result, int a2, int32x4_t* a3, int a4)
     else {
       v6 = 0;
     }
-    v9 = (int32x4_t*)GameRoutine_5fcb50(v6);
+    v9 = (int32x4_t*)GameHr_5fcb50(v6);
     v10 = a3[1];
     v11 = a3[2];
     v12 = a3[3];
@@ -92,7 +92,7 @@ __int64 nn_g3d_5ed6f0(__int64 result, int a2, int32x4_t* a3, int a4)
     v9[2] = vzip1q_s32(v14, vzip2q_s32(v10, v12));
     memcpy_alt1((__int64)&v9[4], v5[10],
                 (v5[11] << 30 >> 30) & 0xFFFFFFFFFFFFFFFCLL);
-    GameRoutine_5fcb80(v6);
+    GameHr_5fcb80(v6);
     return GameRoutine_5fcb70(v6);
   }
   return result;
@@ -1999,7 +1999,7 @@ float32x2_t nn_g3d_5f5400(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
     v23 = (__typeof__(v23)){0};
     v11 = (float32x4_t*)&v23;
     v22 = v10;
-    GameRoutine_5f8490(&v23, (float*)a3);
+    nn_g3d_5f8490(&v23, (float*)a3);
     v10 = v22;
   }
   v12 = vmulq_f32(*v11, COERCE_AS(float32x4_t, GameData_1a829d0));
@@ -2100,7 +2100,7 @@ float32x2_t nn_g3d_5f55c0(__int64 a1, __int64 a2, __int64 a3, double a4,
   v12 = vmulq_f32(*(float32x4_t*)&a5, v11);
   *(_QWORD*)(a1 + 4) = LANES128(v12).n128_u64[0];
   *(_DWORD*)(a1 + 12) = LANES128(v12).n128_u32[2];
-  GameRoutine_5f8490(&v24, (float*)a2);
+  nn_g3d_5f8490(&v24, (float*)a2);
   v13 = *(float32x4_t*)(a3 + 32);
   v14 = vmulq_f32(v13, COERCE_AS(float32x4_t, GameData_1a829d0));
   v15 = vmulq_f32(v13, v13);
@@ -2202,8 +2202,8 @@ float32x2_t nn_g3d_5f5760(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   v12 = vmulq_f32(*(float32x4_t*)&a5, v11);
   *(_QWORD*)(a1 + 4) = LANES128(v12).n128_u64[0];
   *(_DWORD*)(a1 + 12) = LANES128(v12).n128_u32[2];
-  GameRoutine_5f8490(&v24, (float*)a2);
-  GameRoutine_5f8490(&v23, (float*)a3);
+  nn_g3d_5f8490(&v24, (float*)a2);
+  nn_g3d_5f8490(&v23, (float*)a3);
   v13 = vmulq_f32(v23, COERCE_AS(float32x4_t, GameData_1a829d0));
   v14 = vmulq_f32(v23, v23);
   LANES128(v14).n128_u64[0] =
@@ -2304,13 +2304,13 @@ float32x2_t nn_g3d_5f5900(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   v12 = vmulq_f32(*(float32x4_t*)&a5, v11);
   *(_QWORD*)(a1 + 4) = LANES128(v12).n128_u64[0];
   *(_DWORD*)(a1 + 12) = LANES128(v12).n128_u32[2];
-  GameRoutine_5f8490(&v25, (float*)a2);
+  nn_g3d_5f8490(&v25, (float*)a2);
   if ((LANES64(*(a3)).n64_u8[2] & 0x30) != 0) {
     v13 = (float32x4_t*)&a3[4];
   }
   else {
     v13 = (float32x4_t*)&v24;
-    GameRoutine_5f8490(&v24, (float*)a3);
+    nn_g3d_5f8490(&v24, (float*)a3);
   }
   v14 = vmulq_f32(*v13, COERCE_AS(float32x4_t, GameData_1a829d0));
   v15 = vmulq_f32(*v13, *v13);
@@ -2415,9 +2415,9 @@ float32x2_t nn_g3d_5f5c70(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
     v24 = *(int8x16_t*)(a2 + 32);
   }
   else {
-    GameRoutine_5f8490(&v24, (float*)a2);
+    nn_g3d_5f8490(&v24, (float*)a2);
   }
-  GameRoutine_5f8490(&v23, (float*)a3);
+  nn_g3d_5f8490(&v23, (float*)a3);
   v13 = vmulq_f32(v23, COERCE_AS(float32x4_t, GameData_1a829d0));
   v14 = vmulq_f32(v23, v23);
   LANES128(v14).n128_u64[0] =
@@ -2519,13 +2519,13 @@ float32x2_t nn_g3d_5f5e30(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   *(_QWORD*)(a1 + 4) = LANES128(v12).n128_u64[0];
   *(_DWORD*)(a1 + 12) = LANES128(v12).n128_u32[2];
   if ((*(_BYTE*)(a2 + 2) & 0x30) == 0) {
-    GameRoutine_5f8490(&v25, (float*)a2);
+    nn_g3d_5f8490(&v25, (float*)a2);
     if ((LANES64(*(a3)).n64_u8[2] & 0x30) != 0) {
       goto LABEL_3;
     }
   LABEL_5:
     v13 = (float32x4_t*)&v24;
-    GameRoutine_5f8490(&v24, (float*)a3);
+    nn_g3d_5f8490(&v24, (float*)a3);
     goto LABEL_6;
   }
   v25 = *(int8x16_t*)(a2 + 32);

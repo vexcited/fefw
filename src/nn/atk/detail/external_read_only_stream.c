@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2b3fb0(_QWORD);
-__int64 GameRoutine_2b3fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2b3fb0(_QWORD);
+__int64 nn_atk_detail_fnd_2b3fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ExternalReadOnlyStream_Unknown12(__int64 a1);
 __int64 ExternalReadOnlyStream_Unknown2(__int64 a1);
 __int64 ExternalReadOnlyStream_Unknown4(_QWORD* a1, __int64 a2, __int64 a3,
@@ -12,7 +12,7 @@ __int64 ExternalReadOnlyStream_Unknown14(__int64 a1, __int64 a2, __int64 a3);
 bool ExternalReadOnlyStream_Unknown16(_QWORD* a1);
 __int64 ExternalReadOnlyStream_Unknown20(_QWORD* a1);
 __int64 ExternalReadOnlyStream_Unknown21(_QWORD* a1);
-__int64 GameRoutine_2b47f0(__int64, __int64, int);
+__int64 nn_atk_detail_fnd_2b47f0(__int64, __int64, int);
 __int64 ExternalReadOnlyStream_Unknown6(__int64 a1, __int64 a2, int a3);
 __int64 ExternalReadOnlyStream_DirectStream_Unknown6(__int64 a1, __int64 a2,
                                                      int a3);
@@ -55,7 +55,7 @@ __int64 ExternalReadOnlyStream_Unknown4(_QWORD* a1, __int64 a2, __int64 a3,
   __int64 v11;
 
   if (((*(__int64 (**)(_QWORD*))(*a1 + 128LL))(a1) & 1) != 0) {
-    return GameRoutine_2b3fd0(a1 + 3, a2, a3, a4, 0, a1);
+    return nn_atk_detail_fnd_2b3fd0(a1 + 3, a2, a3, a4, 0, a1);
   }
   (*(void (**)(_QWORD*))(*a1 + 136LL))(a1);
   v9 = a1[13];
@@ -87,7 +87,7 @@ __int64 ExternalReadOnlyStream_Unknown6(__int64 a1, __int64 a2, int a3)
   __int64 v10;
 
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 128LL))(a1) & 1) != 0) {
-    return GameRoutine_2b47f0(a1 + 24, a2, a3);
+    return nn_atk_detail_fnd_2b47f0(a1 + 24, a2, a3);
   }
   v7 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 64LL))(a1);
   if (a3 != 2) {
@@ -138,7 +138,7 @@ __int64 ExternalReadOnlyStream_Unknown14(__int64 a1, __int64 a2, __int64 a3)
 
   if (*(_QWORD*)(a1 + 32) != 0 && *(_QWORD*)(a1 + 48) != 0 &&
       *(_QWORD*)(a1 + 56) != 0) {
-    GameRoutine_2b3fb0(a1 + 24);
+    GameHr_2b3fb0(a1 + 24);
   }
   v8 = (*(int (**)(__int64))(*(_QWORD*)a1 + 136LL))(a1);
   v10 = (a2 + v8 - 1) & -v8;

@@ -5,21 +5,21 @@
 __int64 DrawInfo_5768f0(_QWORD);
 __int64 DrawInfo_576aa0(_QWORD, _QWORD);
 __int64 GameRoutine_575d70(_QWORD);
-__int64 GameRoutine_5791a0(__int64);
-__int64 GameRoutine_5ace30(__int64);
-__int64 GameRoutine_5ace60(__int64, _QWORD*, __int64, __int64, __int64*,
+__int64 GameHr_5791a0(__int64);
+__int64 GameHr_5ace30(__int64);
+__int64 GameHr_5ace60(__int64, _QWORD*, __int64, __int64, __int64*,
                            __int64, int, int);
-__int64 GameRoutine_5ad720(__int64, __int64, __int64);
+__int64 GameHr_5ad720(__int64, __int64, __int64);
 __int64 GameRoutine_5adfc0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5fc260(_QWORD);
-__int64 GameRoutine_5fc280(_QWORD);
-__int64 GameRoutine_5fc380(_QWORD);
-__int64 GameRoutine_5fc390(_QWORD);
-__int64 GameRoutine_5fdc90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_5fc260(_QWORD);
+__int64 GameHr_5fc280(_QWORD);
+__int64 GameHr_5fc380(_QWORD);
+__int64 GameHr_5fc390(_QWORD);
+__int64 GameHr_5fdc90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6054b0(_QWORD);
-__int64 GameRoutine_605680(_QWORD, _QWORD);
+__int64 GameHr_605680(_QWORD, _QWORD);
 __int64 GameRoutine_6067a0(_QWORD);
-__int64 GameRoutine_606870(_QWORD);
+__int64 GameHr_606870(_QWORD);
 __int64 nn_util_SNPrintf(_QWORD, _QWORD, const char*, ...);
 extern _DWORD GameData_1b14098[3];
 extern _UNKNOWN** GameData_2130ef8;
@@ -37,21 +37,21 @@ __int64 VectorGraphicsTexture_Unknown5(__int64 a1, __int64 a2);
 __int64 VectorGraphicsTexture_Unknown6(__int64 result, __int64 a2);
 __int64 VectorGraphicsTexture_Unknown7(__int64 result, __int64 a2, __int64* a3,
                                        __int64 a4);
-_QWORD* GameRoutine_5fc3e0(_QWORD* result);
+_QWORD* GameHr_5fc3e0(_QWORD* result);
 __int64 DrawInfo_576aa0_alt1(__int64, __int64) __asm__("DrawInfo_576aa0");
-__int64 GameRoutine_5fc3f0(_QWORD);
-__int64 GameRoutine_5fd940(__int64, __int64, __int64, float, float, float,
+__int64 GameHr_5fc3f0(_QWORD);
+__int64 GameHr_5fd940(__int64, __int64, __int64, float, float, float,
                            float);
 __int64 VectorGraphicsTexture_5adfc0(__int64 a1, _QWORD* a2, __int64 a3);
-__int64 GameRoutine_5fc260_alt1(__int64 result) __asm__("GameRoutine_5fc260");
-__int64 GameRoutine_5fc280_alt1(__int64 result) __asm__("GameRoutine_5fc280");
-__int64 GameRoutine_5fc390_alt1(__int64 result) __asm__("GameRoutine_5fc390");
+__int64 GameRoutine_5fc260_alt1(__int64 result) __asm__("GameHr_5fc260");
+__int64 GameRoutine_5fc280_alt1(__int64 result) __asm__("GameHr_5fc280");
+__int64 GameRoutine_5fc390_alt1(__int64 result) __asm__("GameHr_5fc390");
 
 __int64 VectorGraphicsTexture_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_2136390 + 2;
   GameRoutine_6067a0(a1 + 47);
-  GameRoutine_5ace30((__int64)(a1 + 4));
+  GameHr_5ace30((__int64)(a1 + 4));
   return GameRoutine_575d70(a1);
 }
 
@@ -73,8 +73,8 @@ __int64 VectorGraphicsTexture_5ada40(__int64 a1, _QWORD* a2, __int64 a3,
     v16 = GameData_1b14098[(unsigned __int16)(*(_WORD*)(a6 + 10) - 1)];
   }
   *(_DWORD*)(a1 + 340) = v16;
-  GameRoutine_5ace60(a1 + 32, a2, a3, a5, a4, a8, 0, 0);
-  GameRoutine_5ad720(a1, a3, a5);
+  GameHr_5ace60(a1 + 32, a2, a3, a5, a4, a8, 0, 0);
+  GameHr_5ad720(a1, a3, a5);
   return 1;
 }
 
@@ -85,7 +85,7 @@ __int64 VectorGraphicsTexture_5adbb0(_QWORD* a1, __int64 a2)
   __int64 result;
   __int64 v7;
 
-  GameRoutine_606870(a1 + 47);
+  GameHr_606870(a1 + 47);
   ((void (*)(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD))*GameData_2130ef8)(
       a1[44], a1[45], a1[46], 0, *GameData_2130f00[0], 0);
   v4 = a1[57];
@@ -93,11 +93,11 @@ __int64 VectorGraphicsTexture_5adbb0(_QWORD* a1, __int64 a2)
   a1[46] = 0;
   a1[44] = 0;
   if (v4 != 0) {
-    GameRoutine_605680(v4, a2);
+    GameHr_605680(v4, a2);
     v5 = a1[57];
     if (v5 != 0) {
       GameRoutine_6054b0(a1[57]);
-      GameRoutine_5791a0(v5);
+      GameHr_5791a0(v5);
     }
     a1[57] = 0;
   }
@@ -108,7 +108,7 @@ __int64 VectorGraphicsTexture_5adbb0(_QWORD* a1, __int64 a2)
     v7 = a1[56];
     if (v7 != 0) {
       (*(void (**)(_QWORD))(*(_QWORD*)v7 + 8LL))(a1[56]);
-      result = GameRoutine_5791a0(v7);
+      result = GameHr_5791a0(v7);
     }
     a1[56] = 0;
   }
@@ -162,7 +162,7 @@ __int64 VectorGraphicsTexture_Unknown4(__int64 a1, __int64 a2, __int64* a3)
   v10_.v11 = nullptr;
   memset(v9, 0, sizeof(v9));
   GameRoutine_5fc390_alt1((__int64)&v10_.v10);
-  GameRoutine_5fc380(v9);
+  GameHr_5fc380(v9);
   result = *(_QWORD*)(a1 + 40);
   v10_.v11 = v9;
   v16_.v17 = &v10_.v10;
@@ -304,7 +304,7 @@ __int64 VectorGraphicsTexture_Unknown7(__int64 result, __int64 a2, __int64* a3,
       DrawInfo_576aa0(a3, a4);
       v13 = *(_QWORD*)(v5 + 448);
       if (v13 != 0) {
-        GameRoutine_5fdc90(a4, *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL), 0, 0,
+        GameHr_5fdc90(a4, *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL), 0, 0,
                            v13 + 64, 0);
       }
       return (*(__int64 (**)(__int64*, __int64))(*a3 + 24))(a3, a4);
@@ -366,7 +366,7 @@ __int64 VectorGraphicsTexture_5adfc0(__int64 a1, _QWORD* a2, __int64 a3)
   }
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)v8 + 32LL))((void*)(&v24_.v24), v8);
-  GameRoutine_5fc3e0(&v28_.v28);
+  GameHr_5fc3e0(&v28_.v28);
   LOWORD(v10) = WORD1(v24_.v24);
   LOWORD(v9) = v24_.v24;
   v24_.v27 = 0;
@@ -378,7 +378,7 @@ __int64 VectorGraphicsTexture_5adfc0(__int64 a1, _QWORD* a2, __int64 a3)
   *((float*)&v28_.v29 + 1) = (float)v10;
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)v8 + 32LL))((void*)(&var4), v8);
-  GameRoutine_5fc3f0(&v24_.v24);
+  GameHr_5fc3f0(&v24_.v24);
   v11 = *(float*)(a1 + 320);
   v12 = *(float*)(a1 + 324);
   v13 = *(float*)(a1 + 328);
@@ -386,7 +386,7 @@ __int64 VectorGraphicsTexture_5adfc0(__int64 a1, _QWORD* a2, __int64 a3)
   v24_.v24 = 0;
   LODWORD(v24_.v25) = (unsigned __int16)var4;
   HIDWORD(v24_.v25) = WORD1(var4);
-  GameRoutine_5fd940(a3, v8 + 64, 0, v11, v12, v13, v14);
+  GameHr_5fd940(a3, v8 + 64, 0, v11, v12, v13, v14);
   v15 = v28_.v30;
   v16 = v28_.v32;
   v17 = v28_.v33;

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5c02d0(_QWORD, _QWORD);
-__int64 GameRoutine_5df100(_QWORD, _QWORD);
+__int64 GameHr_5c02d0(_QWORD, _QWORD);
+__int64 GameHr_5df100(_QWORD, _QWORD);
 __int64 GameRoutine_5df110(_QWORD, long double, long double);
 __int64 SuperStripeSystem_5d0320(float, __int64, __int64, __int64, __int64,
                                  __int64);
@@ -50,7 +50,7 @@ void nn_vfx_5d0a40(__int64 a1, __int64 a2)
   if (v3 != 0 && *(_BYTE*)(v2 + 16) != 0) {
     v5 = *(_QWORD*)(*(_QWORD*)(a2 + 568) + 824LL);
     v30 = *(float*)(a2 + 76);
-    v6 = GameRoutine_5df100(a2 + 1960, *(unsigned int*)(v2 + 56));
+    v6 = GameHr_5df100(a2 + 1960, *(unsigned int*)(v2 + 56));
     v8 = v30;
     v9 = v6;
     v10 = 0;
@@ -135,7 +135,7 @@ void nn_vfx_5d0a40(__int64 a1, __int64 a2)
       --*(_DWORD*)(a2 + 2104);
       *(_QWORD*)(a2 + 2096) -=
           (112LL * (unsigned int)v29 + 255) & 0xFFFFFFFF00LL;
-      v6 = GameRoutine_5c02d0(v27, 1);
+      v6 = GameHr_5c02d0(v27, 1);
       *(_QWORD*)(v15 + 80) = 0;
       *(_BYTE*)(v15 + 144) = 0;
       --*(_DWORD*)(v28 + 44);

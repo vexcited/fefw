@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2a6df0(_QWORD);
-__int64 GameRoutine_2a70d0(_QWORD, _QWORD);
-__int64 GameRoutine_2a7620(_QWORD);
-__int64 GameRoutine_2a76e0(__int64);
+__int64 GameHr_2a6df0(_QWORD);
+__int64 GameHr_2a70d0(_QWORD, _QWORD);
+__int64 GameHr_2a7620(_QWORD);
+__int64 GameHr_2a76e0(__int64);
 __int64 GameRoutine_2a9e00(_QWORD);
-unsigned __int64 GameRoutine_2a5720(unsigned __int64 result, int);
+unsigned __int64 GameHr_2a5720(unsigned __int64 result, int);
 unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
                                    unsigned __int64 a3);
 unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
@@ -47,7 +47,7 @@ unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
           v12 = *(_QWORD*)(v11 - 116);
           v13 = *(_QWORD*)(v11 - 100);
           v14 = GameRoutine_2a9e00(*(_QWORD*)(v10 + 400));
-          result = GameRoutine_2a5720(v13, v14);
+          result = GameHr_2a5720(v13, v14);
           if (a2 <= v12 + result && a3 >= *(_QWORD*)(v11 - 116)) {
             goto LABEL_4;
           }
@@ -58,7 +58,7 @@ unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
           v17 = *(_QWORD*)(v16 - 52);
           v18 = *(_QWORD*)(v16 - 36);
           v19 = GameRoutine_2a9e00(*(_QWORD*)(v15 + 400));
-          result = GameRoutine_2a5720(v18, v19);
+          result = GameHr_2a5720(v18, v19);
           if (a2 <= v17 + result && a3 >= *(_QWORD*)(v16 - 52)) {
           LABEL_4:
             v9 = 1;
@@ -78,14 +78,14 @@ unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
         }
         v22 = *(_QWORD*)(v20 + 400);
         if (v22 != 0) {
-          GameRoutine_2a76e0(v22);
-          v22 = GameRoutine_2a7620(*(_QWORD*)(v20 + 400));
+          GameHr_2a76e0(v22);
+          v22 = GameHr_2a7620(*(_QWORD*)(v20 + 400));
           *(_QWORD*)(v20 + 400) = 0;
           *(_WORD*)(v20 + 192) = 0;
           v20 = *(_QWORD*)(v8 + 24);
         }
-        v23 = GameRoutine_2a6df0(v22);
-        return GameRoutine_2a70d0(v23, v20);
+        v23 = GameHr_2a6df0(v22);
+        return GameHr_2a70d0(v23, v20);
       }
     }
   }

@@ -7,14 +7,14 @@ __int64 CalculateAllocatedSizeHeap_5c7400(__int64, __int64, __int64*);
 __int64 GameHr_5ded80(__int64, __int64*, __int64, int, __int64);
 __int64 GameHr_5fc7e0(__int64*, __int64);
 __int64 GameHr_bc84e0(__int64*, __int64);
-__int64 GameRoutine_18e5d80(__int64);
+__int64 GameHr_18e5d80(__int64);
 __int64 GameRoutine_5c02c0(const char*, ...);
-__int64 GameRoutine_5c7e20(__int64);
-__int64 GameRoutine_5c7ea0(__int64, __int64, __int64);
+__int64 GameHr_5c7e20(__int64);
+__int64 GameHr_5c7ea0(__int64, __int64, __int64);
 __int64 GameRoutine_5fc180(_QWORD);
-__int64 GameRoutine_5fcb50(__int64);
+__int64 GameHr_5fcb50(__int64);
 __int64 GameRoutine_5fcb70(_QWORD);
-__int64 GameRoutine_5fcb80(__int64 result);
+__int64 GameHr_5fcb80(__int64 result);
 __int64 RectDrawer_5fcbc0(__int64, __int64*);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memset(_QWORD, _QWORD, _QWORD);
@@ -463,7 +463,7 @@ void nn_vfx_bc6f60(__int64 a1, __int64 a2)
   } v10_;
 
   Manager_bccce0((void*)((__int64)&v10_.v10), *(_QWORD**)(a1 + 104), a2);
-  GameRoutine_18e5d80((__int64)&v10_.v10);
+  GameHr_18e5d80((__int64)&v10_.v10);
   v3 = *(_QWORD*)(a1 + 296);
   v4 = *(_QWORD*)(v3 - 40);
   if (v4 >= *(_QWORD*)(v3 - 32)) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_2a4d20(_QWORD* result);
+_QWORD* GameHr_2a4d20(_QWORD* result);
 _QWORD* HardwareOpusDecoderManager_2b97b0(_QWORD* result);
 __int64 StreamSoundPlayer_29baf0(__int64 result);
 extern _QWORD GameData_21a34b8[3];
@@ -27,7 +27,7 @@ __int64 nn_atk_2b9060()
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       GameData_21a3500 = 0;
-      result = (__int64)GameRoutine_2a4d20(GameData_21a34b8);
+      result = (__int64)GameHr_2a4d20(GameData_21a34b8);
       GameData_21a3508 = 0;
       GameData_21a350c = 0xFFFFFFFF00000000LL;
     }

@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5dfff0(__int64 result, int, char);
-__int64 GameRoutine_5e80f0(__int64 result, __int64);
+__int64 GameHr_5dfff0(__int64 result, int, char);
+__int64 GameHr_5e80f0(__int64 result, __int64);
 extern __int128 GameData_1a837f0;
 extern int* GameData_2136530;
 float powf(float, float);
@@ -18,7 +18,7 @@ __int64 nn_g3d_5ea2c0(__int64 a1, __int64 a2);
 void nn_g3d_5f3ac0(__int64 a1, __int64 a2, __int64 a3, int a4, float32x4_t a5);
 void nn_g3d_5f3c30(__int64 a1, __int64 a2, float32x4_t* a3, int a4, float a5,
                    double a6, double a7, double a8, double a9, double a10);
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float, double,
                            double, double, double, double);
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int, float32x4_t, float);
@@ -33,7 +33,7 @@ __int64 nn_g3d_5e9ce0(__int64 a1, __int64 a2)
   __int64 v7;
 
   *(_QWORD*)(a1 + 96) = a2;
-  GameRoutine_5dfff0(a1, *(_DWORD*)(a2 + 72), (*(_WORD*)(a2 + 4) & 4) != 0);
+  GameHr_5dfff0(a1, *(_DWORD*)(a2 + 72), (*(_WORD*)(a2 + 4) & 4) != 0);
   v4 = *(unsigned __int8*)(a2 + 82);
   *(_DWORD*)(a1 + 60) = v4;
   v5 = v4 == 0 || (signed __int32)*(_DWORD*)(a1 + 56) < v4;
@@ -47,7 +47,7 @@ __int64 nn_g3d_5e9ce0(__int64 a1, __int64 a2)
       v6 += 12;
     } while (v7 < *(int*)(a1 + 60));
   }
-  return GameRoutine_5e80f0(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72));
+  return GameHr_5e80f0(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72));
 }
 
 __int64 nn_g3d_5ea2c0(__int64 a1, __int64 a2)
@@ -62,7 +62,7 @@ __int64 nn_g3d_5ea2c0(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 104) = a2;
   *(_WORD*)(a1 + 96) = v2 & 0xFFFE;
   result =
-      GameRoutine_5dfff0(a1, *(_DWORD*)(a2 + 64), (*(_WORD*)(a2 + 4) & 4) != 0);
+      GameHr_5dfff0(a1, *(_DWORD*)(a2 + 64), (*(_WORD*)(a2 + 4) & 4) != 0);
   *(_WORD*)(a1 + 100) = *(_WORD*)(a2 + 74);
   v6 = *(unsigned __int16*)(a2 + 78);
   *(_DWORD*)(a1 + 60) = v6;
@@ -264,9 +264,9 @@ void nn_g3d_5f3d90(__int64 a1, __int64 a2, float32x4_t* a3, int a4, __n128 a5,
       goto LABEL_3;
     }
   }
-  v25 = GameRoutine_1a0a550(LANES128(*(a3)).n128_f32[1], v26);
-  v24 = GameRoutine_1a0a550(LANES128(*(a3)).n128_f32[2], v26);
-  v18 = GameRoutine_1a0a550(LANES128(*(a3)).n128_f32[3], v26);
+  v25 = powf_plt(LANES128(*(a3)).n128_f32[1], v26);
+  v24 = powf_plt(LANES128(*(a3)).n128_f32[2], v26);
+  v18 = powf_plt(LANES128(*(a3)).n128_f32[3], v26);
   v19 = LANES128(v12[4]).n128_f32[1];
   if (fabsf(v19) >= 0x1.0624de0000000p-10f) {
     v20 = *v12;

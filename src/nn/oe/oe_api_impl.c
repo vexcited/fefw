@@ -1,7 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_856170();
+__int64 _ZN2nn4diag6detail9AbortImplEv_plt();
 
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
@@ -53,7 +53,7 @@ __int64 SdkRoutine_1e1060();
 __int64 SdkRoutine_597fe0();
 __int64 oe_api_596ee4() { return nn_applet_SetWirelessPriorityMode_plt(1); }
 
-void __attribute__((noreturn)) oe_api_596eec() { GameRoutine_856170(); }
+void __attribute__((noreturn)) oe_api_596eec() { _ZN2nn4diag6detail9AbortImplEv_plt(); }
 
 __int64 nn_oe_GetOperationMode(void* this_)
 {

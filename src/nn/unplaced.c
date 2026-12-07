@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5b4b20(__int64, __int64, __int64);
+__int64 BufferAllocator_5b4b20(__int64, __int64, __int64);
 extern _UNKNOWN* GameData_2135448;
 __int64 nn_5b2640(__int64 a1);
 __int64 nn_5b3d10(__int64 a1, int a2, __int64 a3);
@@ -116,7 +116,7 @@ __int64 nn_5b3d10(__int64 a1, int a2, __int64 a3)
   v4 = *(_QWORD*)(a1 + 1792);
   v3[228] = a3;
   v3[227] = v4;
-  v3[225] = GameRoutine_5b4b20(v4, a3, *(_QWORD*)(v4 + 456));
+  v3[225] = BufferAllocator_5b4b20(v4, a3, *(_QWORD*)(v4 + 456));
   return 1;
 }
 

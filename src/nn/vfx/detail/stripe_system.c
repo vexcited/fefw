@@ -7,27 +7,27 @@ __int64 StripeSystem_Destructor(__int64 a1);
 __int64 GameRoutine_5b3d60(__int64, unsigned int, __int64);
 __int64 GameRoutine_5c02b0(_QWORD, _QWORD);
 __int64 GameRoutine_5c02c0(const char*, ...);
-__int64 GameRoutine_5df100(__int64, unsigned int);
+__int64 GameHr_5df100(__int64, unsigned int);
 __int64 GameRoutine_5df110(_QWORD, long double, long double);
-__int64 GameRoutine_5fcc40(__int64, int, int, int);
-__int64 GameRoutine_5fdcb0(__int64 result, int);
-__int64 GameRoutine_5fdce0(__int64 result, unsigned int);
-__int64 GameRoutine_5fe0a0(__int64, unsigned int, unsigned int, unsigned int*,
+__int64 GameHr_5fcc40(__int64, int, int, int);
+__int64 GameHr_5fdcb0(__int64 result, int);
+__int64 GameHr_5fdce0(__int64 result, unsigned int);
+__int64 GameHr_5fe0a0(__int64, unsigned int, unsigned int, unsigned int*,
                            unsigned int*);
-__int64 GameRoutine_5fe120(__int64, unsigned int, unsigned int, _QWORD*,
+__int64 GameHr_5fe120(__int64, unsigned int, unsigned int, _QWORD*,
                            __int64);
-__int64 GameRoutine_5fe1a0(__int64, unsigned int, unsigned int, _QWORD*,
+__int64 GameHr_5fe1a0(__int64, unsigned int, unsigned int, _QWORD*,
                            __int64);
 __int64 RectDrawer_5fd420(__int64, __int64, unsigned int);
 __int64 nn_5b3d10(__int64, int, __int64);
-__n128 GameRoutine_5c02d0(__int64, char);
+__n128 GameHr_5c02d0(__int64, char);
 extern __int64 GameData_2136480[2];
 extern __int64 GameData_21a3a20;
 float GameRoutine_5cacd0(_OWORD*, float32x4_t*, __int64, int, int, float);
 void* GameRoutine_5dfd10();
-void GameRoutine_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
+void game_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
                         float*);
-void GameRoutine_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
+void game_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
                         float*);
 __int64 StripeSystem_5c9d00(__int64* a1);
 bool StripeSystem_5ca220(__int64 a1, double a2, long double a3);
@@ -425,10 +425,10 @@ bool StripeSystem_5ca220(__int64 a1, double a2, long double a3)
       v11 = v25;
       LODWORD(a3) = *(_DWORD*)(a1 + 24);
       LODWORD(v11) = *(_DWORD*)(a1 + 28);
-      GameRoutine_5c2d00(v11, a3, v12, v10, v8, (float*)&v25);
+      game_5c2d00(v11, a3, v12, v10, v8, (float*)&v25);
       LODWORD(v14) = *(_DWORD*)(a1 + 24);
       LODWORD(v13) = *(_DWORD*)(a1 + 28);
-      GameRoutine_5c38e0(v13, v14, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 152LL),
+      game_5c38e0(v13, v14, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 152LL),
                          v7 + 1, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 568LL),
                          (float*)&v25);
       v15 = *v7;
@@ -849,7 +849,7 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
   v3 = *(_QWORD*)(v2 + 24);
   if (v3 != 0 && *(_BYTE*)(v2 + 16) != 0) {
     v5 = *(_QWORD*)(*(_QWORD*)(a2 + 568) + 824LL);
-    v6 = GameRoutine_5df100(a2 + 1960, *(_DWORD*)(v2 + 56)),
+    v6 = GameHr_5df100(a2 + 1960, *(_DWORD*)(v2 + 56)),
     v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
     v9 = v6;
     v10 = 0;
@@ -878,7 +878,7 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
         --*(_DWORD*)(a2 + 2104);
         *(_QWORD*)(a2 + 2096) -=
             (((unsigned __int64)(unsigned int)v14 << 6) + 255) & 0x7FFFFFFF00LL;
-        *(__n128*)&v7 = GameRoutine_5c02d0(v12, 1),
+        *(__n128*)&v7 = GameHr_5c02d0(v12, 1),
         v6 = PSEUDO_REGISTER(__int64, "x0", "=r"),
         v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
         *(_QWORD*)(v15 + 80) = 0;
@@ -1296,7 +1296,7 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
            v15[50];
   v57[1] = v17;
   if (v16 != -1) {
-    GameRoutine_5fe120(a2, v16, 5u, v57, 192);
+    GameHr_5fe120(a2, v16, 5u, v57, 192);
   }
   v18 = *(_QWORD**)(a3 + 568);
   v19 = *(_DWORD*)(a4 + 16);
@@ -1305,7 +1305,7 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v57[0] = *(_QWORD*)(v20 + 400) + v18[5];
   v57[1] = v21;
   if (v19 != -1) {
-    GameRoutine_5fe120(a2, v19, 5u, v57, 1872);
+    GameHr_5fe120(a2, v19, 5u, v57, 1872);
     v18 = *(_QWORD**)(a3 + 568);
     v20 = v18[4];
   }
@@ -1314,12 +1314,12 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v57[0] = *(_QWORD*)(v20 + 400) + v18[8];
   v57[1] = v22;
   if (v23 != -1) {
-    GameRoutine_5fe120(a2, v23, 5u, v57, 288);
+    GameHr_5fe120(a2, v23, 5u, v57, 288);
   }
   v24 = *(_DWORD*)(a4 + 24);
   v25 = (unsigned int*)GameRoutine_5dfd10();
   if (v24 != -1) {
-    GameRoutine_5fe0a0(a2, v24, 5u, v25 + 152,
+    GameHr_5fe0a0(a2, v24, 5u, v25 + 152,
                        (unsigned int*)(*(_QWORD*)(a1 + 8) + 40LL));
   }
   v26 = *(_QWORD**)(a3 + 1776);
@@ -1328,26 +1328,26 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v29 = v26[60];
   v57[0] = **(_QWORD**)(a3 + 192) - v26[46] + v26[59];
   v57[1] = v29;
-  GameRoutine_5fe1a0(a2, v27, 5u, v57, v28);
+  GameHr_5fe1a0(a2, v27, 5u, v57, v28);
   v30 = *(_QWORD**)(a3 + 1776);
   v31 = *(_DWORD*)(a4 + 32);
   v32 = v30[60];
   v57[0] = *(_QWORD*)(*(_QWORD*)(a3 + 192) + 8LL) - v30[46] + v30[59];
   v57[1] = v32;
-  GameRoutine_5fe1a0(a2, v31, 5u, v57, v28);
+  GameHr_5fe1a0(a2, v31, 5u, v57, v28);
   v33 = *(_QWORD**)(a3 + 1776);
   v34 = *(_DWORD*)(a4 + 36);
   v35 = v33[60];
   v57[0] = *(_QWORD*)(*(_QWORD*)(a3 + 192) + 16LL) - v33[46] + v33[59];
   v57[1] = v35;
-  GameRoutine_5fe1a0(a2, v34, 5u, v57, v28);
+  GameHr_5fe1a0(a2, v34, 5u, v57, v28);
   v36 = *(_DWORD*)(a4 + 40);
   if (v36 != -1) {
     v37 = *(_QWORD**)(a3 + 1776);
     v38 = v37[60];
     v57[0] = *(_QWORD*)(*(_QWORD*)(a3 + 192) + 24LL) - v37[46] + v37[59];
     v57[1] = v38;
-    GameRoutine_5fe1a0(a2, v36, 5u, v57, v28);
+    GameHr_5fe1a0(a2, v36, 5u, v57, v28);
   }
   v39 = *(_DWORD*)(a4 + 44);
   if (v39 != -1) {
@@ -1355,7 +1355,7 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     v41 = v40[60];
     v57[0] = *(_QWORD*)(*(_QWORD*)(a3 + 192) + 32LL) - v40[46] + v40[59];
     v57[1] = v41;
-    GameRoutine_5fe1a0(a2, v39, 5u, v57, v28);
+    GameHr_5fe1a0(a2, v39, 5u, v57, v28);
   }
   v42 = *(_DWORD*)(a4 + 48);
   if (v42 != -1) {
@@ -1368,7 +1368,7 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     v46 = v45[60];
     v57[0] = v44 - v45[46] + v45[59];
     v57[1] = v46;
-    GameRoutine_5fe1a0(a2, v42, 5u, v57, v28);
+    GameHr_5fe1a0(a2, v42, 5u, v57, v28);
   }
   v47 = *(_DWORD*)(a4 + 52);
   if (v47 != -1) {
@@ -1381,7 +1381,7 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     v51 = v50[60];
     v57[0] = v49 - v50[46] + v50[59];
     v57[1] = v51;
-    GameRoutine_5fe1a0(a2, v47, 5u, v57, v28);
+    GameHr_5fe1a0(a2, v47, 5u, v57, v28);
   }
   v52 = *(_DWORD*)(a4 + 56);
   if (v52 != -1) {
@@ -1394,13 +1394,13 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     v56 = v55[60];
     v57[0] = v54 - v55[46] + v55[59];
     v57[1] = v56;
-    GameRoutine_5fe1a0(a2, v52, 5u, v57, v28);
+    GameHr_5fe1a0(a2, v52, 5u, v57, v28);
   }
-  GameRoutine_5fdce0(a2, 0x40u);
-  GameRoutine_5fcc40(
+  GameHr_5fdce0(a2, 0x40u);
+  GameHr_5fcc40(
       a2, (int)ceilf((float)*(int*)(a3 + 40) * 0x1.0000000000000p-5f), 1, 1);
   if ((a8 & 1) != 0) {
-    GameRoutine_5fdcb0(a2, 64);
+    GameHr_5fdcb0(a2, 64);
   }
   *(_DWORD*)(a3 + 52) = a5;
   *(_BYTE*)(a3 + 10) = 1;

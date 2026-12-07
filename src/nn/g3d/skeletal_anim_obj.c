@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5e9560(_QWORD, _QWORD, _QWORD);
+__int64 CameraAnimObj_5e9560(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5f1520(__int64, __int64);
 __int64 GameRoutine_5f1900(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_21365e0;
@@ -21,7 +21,7 @@ __int64 SkeletalAnimObj_5f1520(__int64 a1, __int64 a2);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 float GameRoutine_5f6ef0(float, float, float, float);
-float GameRoutine_1a0a010(float);
+float sqrtf_plt(float);
 float SkeletalAnimObj_5f6770(__int64 a1, int a2, float result);
 float SkeletalAnimObj_5f6870(__int64 a1, int a2, float result);
 float SkeletalAnimObj_5f6950(__int64 a1, int a2, float result);
@@ -40,8 +40,8 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 extern _UNKNOWN* GameData_2135448;
 extern __int128 GameData_1a82dc0;
 __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3);
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+int memcmp_plt(__int64, __int64, unsigned __int64);
+unsigned __int64 strlen_plt(const char*);
 
 __int64 SkeletalAnimObj_5f1520(__int64 a1, __int64 a2)
 {
@@ -276,7 +276,7 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3)
       }
       v10 = (const char*)(*(_QWORD*)(*(_QWORD*)(a1 + 112) + 56 * v6) + 2LL);
       v11 = *(_DWORD*)(*(_QWORD*)(a1 + 88) + 4 * v6);
-      v12 = GameRoutine_1a09c70(v10);
+      v12 = strlen_plt(v10);
       v13 = v9 + 8;
       v14 = *(unsigned __int16*)(v9 + 12);
       v15 = v9 + 8 + 16 * v14;
@@ -298,7 +298,7 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3)
       }
       v20 = *(unsigned __int16**)(v15 + 8);
       if (v12 != *v20 ||
-          GameRoutine_1a09cf0((__int64)(v20 + 1), (__int64)v10, v12) != 0 ||
+          memcmp_plt((__int64)(v20 + 1), (__int64)v10, v12) != 0 ||
           (v11 & 0x7FFF) == 0x7FFF ||
           ((v21 = v15 - v9 - 24) & 0x800000000LL) != 0) {
       LABEL_13:
@@ -320,7 +320,7 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3)
         if (v26 != 0x0.0p+0f) {
           v27 = sqrtf(v26);
           if (v27 != v27) {
-            v27 = GameRoutine_1a0a010(v26);
+            v27 = sqrtf_plt(v26);
           }
           v28 = *(_QWORD*)(a2 + 16) + 96LL * (v11 & 0x7FFF);
           LANES128(v29).n128_u64[0] = *(_QWORD*)(v28 + 84);
@@ -340,7 +340,7 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3)
             float len = sqrtf(LANES128(v31).n128_f32[0]);
 
             if (len != len) {
-              len = GameRoutine_1a0a010(LANES128(v31).n128_f32[0]);
+              len = sqrtf_plt(LANES128(v31).n128_f32[0]);
             }
             v32 = 0x1.0000000000000p+0f / v27;
             float scale = (float)(0x1.0000000000000p+0f / v27) *
@@ -348,7 +348,7 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3)
 
             v33 = sqrtf(scale);
             if (v33 != v33) {
-              v33 = GameRoutine_1a0a010(scale);
+              v33 = sqrtf_plt(scale);
             }
             LANES128(v31).n128_u64[1] = LANES128(v31).n128_u64[0];
             v34 = vrsqrteq_f32(v31);
@@ -377,7 +377,7 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3)
               float root = sqrtf(v39);
 
               if (root != root) {
-                root = GameRoutine_1a0a010(v39);
+                root = sqrtf_plt(v39);
               }
               v48 = 0x1.0000000000000p+0f / root;
               LANES128(v49).n128_u64[0] =
@@ -542,7 +542,7 @@ __int64 SkeletalAnimObj_Unknown2(__int64 result)
     v3 = 0;
     v4 = 56LL * *(unsigned __int16*)(result + 100);
     do {
-      result = GameRoutine_5e9560(*(_QWORD*)(v2 + 112) + v3, v1, 0);
+      result = CameraAnimObj_5e9560(*(_QWORD*)(v2 + 112) + v3, v1, 0);
       v1 += 48;
       v3 += 56;
     } while (v4 != v3);

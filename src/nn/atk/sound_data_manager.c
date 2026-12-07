@@ -4,17 +4,17 @@
 
 __int64 GameRoutine_278670(_QWORD);
 __int64 GameRoutine_278680(_QWORD);
-__int64 GameRoutine_278e00(__int64, unsigned int, __int64);
+__int64 GameHr_278e00(__int64, unsigned int, __int64);
 __int64 GameRoutine_286260(_QWORD, _QWORD);
 __int64 GameRoutine_287ff0(_QWORD, _QWORD);
-__int64 GameRoutine_2888d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_288b50(_QWORD, _QWORD);
-__int64 GameRoutine_288c50(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a0de0(_QWORD, _QWORD);
-__int64 GameRoutine_2a0e80(_QWORD, _QWORD);
+__int64 GameHr_2888d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_288b50(_QWORD, _QWORD);
+__int64 GameHr_288c50(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a0de0(_QWORD, _QWORD);
+__int64 GameHr_2a0e80(_QWORD, _QWORD);
 __int64 GameRoutine_2a0eb0(_QWORD, _QWORD);
-__int64 GameRoutine_2a1860(_QWORD, _QWORD);
+__int64 GameHr_2a1860(_QWORD, _QWORD);
 __int64 SoundDataManager_27b710(__int64 a1, __int64 a2);
 bool SoundDataManager_27b740(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 SoundDataManager_27b820(__int64 a1, __int64 a2);
@@ -81,13 +81,13 @@ __int64 SoundDataManager_27b820(__int64 a1, __int64 a2)
   unsigned int v5;
   __int64 result;
 
-  v3 = GameRoutine_2a1860(a1, a2);
-  v4 = GameRoutine_2a0820(v3, 32, 8, 1);
+  v3 = GameHr_2a1860(a1, a2);
+  v4 = GameHr_2a0820(v3, 32, 8, 1);
   *(_QWORD*)(v4 + 24) = a1;
   *(_DWORD*)(v4 + 8) = 69;
-  GameRoutine_2a0e80(v3, v4);
+  GameHr_2a0e80(v3, v4);
   v5 = GameRoutine_2a0eb0(v3, 1);
-  result = GameRoutine_2a0de0(v3, v5);
+  result = GameHr_2a0de0(v3, v5);
   *(_QWORD*)(a1 + 568) = 0;
   *(_QWORD*)(a1 + 560) = 0;
   return result;
@@ -137,19 +137,19 @@ unsigned __int64 SoundDataManager_Unknown2(unsigned __int64 result,
       for (j = 0; j != v13; ++j) {
         v19_.v20 = 0;
         v19_.v19 = -1;
-        result = GameRoutine_278e00(v12, j | 0x5000000u, (__int64)&v19_.v19);
+        result = GameHr_278e00(v12, j | 0x5000000u, (__int64)&v19_.v19);
         if ((result & 1) != 0 && (v19_.v20 & 0x100000000LL) != 0) {
           result = (*(__int64 (**)(unsigned __int64, _QWORD))(
               *(_QWORD*)v6 + 32LL))(v6, v19_.v19);
           if (result != 0) {
             memset(v18, 0, sizeof(v18));
-            result = GameRoutine_2888d0(v18, result, 1);
+            result = GameHr_2888d0(v18, result, 1);
             if ((_DWORD)v19_.v20 != 0) {
               v15 = 0;
               do {
-                result = GameRoutine_288b50(v18, v15);
+                result = GameHr_288b50(v18, v15);
                 if (result <= a3 && result != 0 && a2 <= result) {
-                  result = GameRoutine_288c50(v18, v15, 0);
+                  result = GameHr_288c50(v18, v15, 0);
                 }
                 ++v15;
               } while (v15 < (unsigned int)v19_.v20);

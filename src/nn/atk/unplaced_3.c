@@ -4,7 +4,7 @@
 
 __int64 BaseNx_2ae880(__int64*);
 
-__int64 GameRoutine_2adfb0(__int64);
+__int64 GameHr_2adfb0(__int64);
 
 __int64 SoundThread_2a1f40(__int64, __int64);
 

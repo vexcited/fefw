@@ -11,8 +11,8 @@ __int64 Sound3DEngine_277550(__int64* a1, __int64 a2, __int64 a3,
 __int64 Sound3DEngine_2776b0_alt1(__int64, __int64, __int64, float32x4_t*,
                                   float32x2_t*,
                                   float*) __asm__("Sound3DEngine_2776b0");
-float* GameRoutine_277830(float* result, float, __int64, float*);
-float GameRoutine_2775e0(float*, _DWORD*, __int64, __int64, __int64, float);
+float* GameHr_277830(float* result, float, __int64, float*);
+float GameHr_2775e0(float*, _DWORD*, __int64, __int64, __int64, float);
 float atan2f(void);
 float cosf(float);
 void Sound3DEngine_Unknown4(__int64 a1, float* a2, __int64 a3, float32x4_t* a4,
@@ -130,7 +130,7 @@ LABEL_4:
         }
       }
       v27 = 0;
-      GameRoutine_2775e0((float*)&v27 + 1, &v27, a3, (__int64)v19, (__int64)a4,
+      GameHr_2775e0((float*)&v27 + 1, &v27, a3, (__int64)v19, (__int64)a4,
                          v26);
       if ((v15 & 1 & (unsigned __int8)v17) != 0) {
         v20 = a2[8];
@@ -168,7 +168,7 @@ LABEL_4:
         if ((v15 & 0x10) != 0) {
         LABEL_43:
           HIDWORD(v27) = 0;
-          GameRoutine_277830((float*)&v27 + 1, v26, a3, (float*)v19);
+          GameHr_277830((float*)&v27 + 1, v26, a3, (float*)v19);
           v23 = a2[3];
           v24 = *((float*)&v27 + 1);
           a2[4] = *(float*)(a3 + 76);

@@ -5,13 +5,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
-__int64 GameRoutine_59f940(__int64, int);
-__int64 GameRoutine_59f9c0(__int64 result, __int64, __int64, int);
-__int64 GameRoutine_5fc450(__int64 result);
-__int64 GameRoutine_604160(__int64, __int64*, char*);
-__int64 GameRoutine_6063a0(__int64, __int64*, __int64, _QWORD*, __int64,
+__int64 GameHr_59f940(__int64, int);
+__int64 GameHr_59f9c0(__int64 result, __int64, __int64, int);
+__int64 GameHr_5fc450(__int64 result);
+__int64 game_604160(__int64, __int64*, char*);
+__int64 game_6063a0(__int64, __int64*, __int64, _QWORD*, __int64,
                            __int64);
-__int64 GameRoutine_606510(__int64, __int64, unsigned __int8*);
+__int64 game_606510(__int64, __int64, unsigned __int8*);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD);
@@ -22,7 +22,7 @@ __int64 strcmp(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 strncmp(_QWORD, _QWORD);
 __int64 strstr(_QWORD, _QWORD);
-bool GameRoutine_59ee50(__int64, float32x2_t*);
+bool nn_ui2d_59ee50(__int64, float32x2_t*);
 extern _UNKNOWN* GameData_2132060;
 extern __int64 (**nn_ui2d_LayoutPaneFactory_vtable_ptr)();
 extern __int64* GameData_2132058;
@@ -652,10 +652,10 @@ __int64 nn_ui2d_597360(__int64 a1, __int64 a2, __int64 a3, __int64 a4, char a5,
     v10 = a1;
     v11 = a2;
     v12 = a3;
-    v14 = GameRoutine_59f940(a4, v9);
+    v14 = GameHr_59f940(a4, v9);
     v15 = (char*)__builtin_alloca((v14 + 15) & 0xFFFFFFFFFFFFFFF0LL);
     memset(v15, 0, v14);
-    GameRoutine_59f9c0((__int64)v15, v14, a4, v9);
+    GameHr_59f9c0((__int64)v15, v14, a4, v9);
     a1 = v10;
     a2 = v11;
     a3 = v12;
@@ -683,7 +683,7 @@ _BYTE* nn_ui2d_59ec90(__int64 a1, __int64* a2, __int64 a3)
   *(_QWORD*)(a1 + 16) = a3;
   result = *(_BYTE**)(a3 + 128);
   if (result == nullptr || *result == 0) {
-    GameRoutine_6063a0((__int64)result, a2, a3 + 16,
+    game_6063a0((__int64)result, a2, a3 + 16,
                        *(_QWORD**)(*(_QWORD*)(a3 + 104) + 40LL),
                        *(_QWORD*)(*(_QWORD*)(a3 + 104) + 48LL) -
                            *(_QWORD*)(*(_QWORD*)(a3 + 104) + 16LL) +
@@ -697,7 +697,7 @@ _BYTE* nn_ui2d_59ec90(__int64 a1, __int64* a2, __int64 a3)
     v11_.v13 = 0;
     v11_.v11[0] = 0;
     v11_.v11[1] = 0;
-    GameRoutine_5fc450((__int64)v11_.v11);
+    GameHr_5fc450((__int64)v11_.v11);
     v8 = *(_DWORD*)(a3 + 28);
     LOBYTE(v11_.v11[0]) = *(_BYTE*)(a3 + 92);
     v9 = *(_DWORD*)(a3 + 88);
@@ -707,7 +707,7 @@ _BYTE* nn_ui2d_59ec90(__int64 a1, __int64* a2, __int64 a3)
     v11_.v16 = *(_QWORD*)(a3 + 128);
     HIDWORD(v11_.v14) = *(_DWORD*)(a3 + 48);
     WORD1(v11_.v12) = *(_WORD*)(a3 + 22);
-    return (_BYTE*)GameRoutine_606510(v10, (__int64)a2,
+    return (_BYTE*)game_606510(v10, (__int64)a2,
                                       (unsigned __int8*)v11_.v11);
   }
   return result;
@@ -748,7 +748,7 @@ _QWORD* nn_ui2d_59f020(__int64 a1, float32x2_t* a2)
     } while (v8 != v7 && v8 != nullptr);
     if (v8 != nullptr) {
     LABEL_13:
-      if (GameRoutine_59ee50((__int64)v4, a2)) {
+      if (nn_ui2d_59ee50((__int64)v4, a2)) {
         return v4;
       }
     }
@@ -875,7 +875,7 @@ __int64 nn_ui2d_59fa50(__int64* a1, __int64 a2)
     return 0;
   }
   v7 = a2;
-  result = GameRoutine_604160((__int64)v5, a1, (char*)v4);
+  result = game_604160((__int64)v5, a1, (char*)v4);
   a2 = v7;
   if ((_DWORD)result != 0) {
   LABEL_6:
@@ -886,7 +886,7 @@ __int64 nn_ui2d_59fa50(__int64* a1, __int64 a2)
         return 1;
       }
       v10 = a2;
-      v11 = GameRoutine_604160((__int64)v9, a1, (char*)v8);
+      v11 = game_604160((__int64)v9, a1, (char*)v8);
       a2 = v10;
       if (v11 == 0) {
         return 1;
@@ -902,7 +902,7 @@ __int64 nn_ui2d_59fa50(__int64* a1, __int64 a2)
     else {
       v13 = (_BYTE*)(*(_QWORD*)0x68LL);
     }
-    GameRoutine_604160((__int64)v13, a1, (char*)v12);
+    game_604160((__int64)v13, a1, (char*)v12);
     return 2;
   }
   return result;
