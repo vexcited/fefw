@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15df1f0(_QWORD, _QWORD);
-__int64 GameRoutine_9377a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_938560(_QWORD);
+__int64 GameHr_15df1f0(_QWORD, _QWORD);
+__int64 LegionPool_9377a0(_QWORD, _QWORD, _QWORD);
+__int64 LegionPool_938560(_QWORD);
 extern __int64 GameData_212cf80[5];
 extern __int64 GameData_212cf88[4];
 extern __int64* GameData_212c8a0;
@@ -31,8 +31,8 @@ __int64 SubReceiveMenuItem_Unknown25_185f5f0(__int64 a1)
   }
   v2 = *(_DWORD*)(a1 + 40);
   v3 = *(_QWORD*)(a1 + 152);
-  GameRoutine_938560(v2);
-  GameRoutine_9377a0(*(_QWORD*)(*(_QWORD*)GameData_212cf80[0] + 8LL), v3, v2);
+  LegionPool_938560(v2);
+  LegionPool_9377a0(*(_QWORD*)(*(_QWORD*)GameData_212cf80[0] + 8LL), v3, v2);
   (*(void (**)(_QWORD))(**(_QWORD**)(a1 + 144) + 1112LL))(*(_QWORD*)(a1 + 144));
   return 2;
 }
@@ -123,7 +123,7 @@ __int64 SubReceiveMenuItem_Unknown25_1863820(__int64 a1)
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1) & 1) == 0) {
     return 1;
   }
-  GameRoutine_15df1f0(*(_QWORD*)(a1 + 152), *(unsigned int*)(a1 + 40));
+  GameHr_15df1f0(*(_QWORD*)(a1 + 152), *(unsigned int*)(a1 + 40));
   (*(void (**)(_QWORD))(**(_QWORD**)(a1 + 144) + 1112LL))(*(_QWORD*)(a1 + 144));
   return 2;
 }

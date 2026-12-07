@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-bool GameRoutine_118a5a0(_BOOL8 result);
+bool GameHr_118a5a0(_BOOL8 result);
 bool MotionProc_118a440(_BOOL8 result);
 extern __int64 game_ProcGameSkipView_instance_;
 __int64 MotionWaitProc_Unknown2(__int64 result);
@@ -27,7 +27,7 @@ __int64 MotionWaitProc_Unknown2(__int64 result)
       ((result = ((__int64 (*)(_BOOL8 result))MotionProc_118a440)(
             *(_QWORD*)(result + 152))) &
        1) == 0 ||
-      ((result = ((__int64 (*)(_BOOL8 result))GameRoutine_118a5a0)(
+      ((result = ((__int64 (*)(_BOOL8 result))GameHr_118a5a0)(
             *(_QWORD*)(v1 + 152))) &
        1) != 0) {
     v4 = *(unsigned __int8**)(v1 + 16);

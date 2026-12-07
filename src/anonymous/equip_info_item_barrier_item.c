@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16d4820(_QWORD*, __int64, _QWORD*);
+__int64 anonymous_16d4820(_QWORD*, __int64, _QWORD*);
 __int64 game_util_Format(const char*, ...);
 __int64 strlen(_QWORD);
 __int64 EquipInfoItem_BarrierItem_Unknown16(__int64 a1);
-__int64 GameRoutine_18a73c0(void);
+__int64 game_gameui_control_18a73c0(void);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -18,7 +18,7 @@ __n128 EquipInfoItem_BarrierItem_Unknown70_alt1(__int64 a1, _QWORD* a2) __asm__(
     "EquipInfoItem_BarrierItem_Unknown70");
 __int64
 GameRoutine_18a73c0_alt1(__int64,
-                         unsigned __int16*) __asm__("GameRoutine_18a73c0");
+                         unsigned __int16*) __asm__("game_gameui_control_18a73c0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -48,7 +48,7 @@ __int64 EquipInfoItem_BarrierItem_Unknown16(__int64 a1)
   v5[1] = 15;
   v4[0] = game_util_Format("BarrierItem%02d", v1);
   v4[1] = strlen(v4[0]);
-  return GameRoutine_16d4820((_QWORD*)a1, (__int64)v5, v4);
+  return anonymous_16d4820((_QWORD*)a1, (__int64)v5, v4);
 }
 
 __int64* EquipInfoItem_BarrierItem_Unknown17(_QWORD* a1)

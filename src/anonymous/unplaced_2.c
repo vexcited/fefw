@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void
 EquipInfoItem_DustItem_16d4e60(PSEUDO_X8, __int64, _QWORD**, _BYTE**, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-void GameRoutine_18855c0(_QWORD*, _QWORD*);
+void ui_control_18855c0(_QWORD*, _QWORD*);
 __attribute__((swiftcall)) void anonymous_16d4cf0(PSEUDO_X8 x8_, _QWORD* a1,
                                                   _QWORD** a2, _BYTE** a3,
                                                   __int64 a4);
@@ -45,7 +45,7 @@ __attribute__((swiftcall)) void anonymous_16d4cf0(PSEUDO_X8 x8_, _QWORD* a1,
     v13_.v14 = v10;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v10 + 8), 1u,
                               memory_order_relaxed);
-    GameRoutine_18855c0(a1, &v13_.v13);
+    ui_control_18855c0(a1, &v13_.v13);
     v12 = v13_.v14;
     if (v13_.v14 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v13_.v14 + 8),

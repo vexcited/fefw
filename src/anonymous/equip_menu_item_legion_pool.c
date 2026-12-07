@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, __int64);
+__int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Util_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, __int64);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -142,7 +142,7 @@ LABEL_6:
   }
   v11 = v10 == *(_QWORD*)(a1 + 96);
   v12 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);
-  GameRoutine_157ac20(v4, "IconEquip", v11, v12 & 1);
+  GameHr_157ac20(v4, "IconEquip", v11, v12 & 1);
   v13 = *(unsigned int*)(a1 + 40);
   v14 = GameData_212ceb0;
   if ((int)v13 >= 0) {
@@ -199,7 +199,7 @@ LABEL_21:
                                          8LL * *(unsigned __int8*)v24) +
                               50LL) <=
               (unsigned int)*(unsigned __int8*)(v25 + 552);
-  return GameRoutine_15823b0(v22, v24, 1, v26, v25);
+  return Util_15823b0(v22, v24, 1, v26, v25);
 }
 
 bool EquipMenuItem_LegionPool_Unknown58(__int64 a1)

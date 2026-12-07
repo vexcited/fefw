@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
-__int64 GameRoutine_159d0c0(__int64 result, char, char);
+__int64 GameHr_159d0c0(__int64 result, char, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -217,7 +217,7 @@ __int64 anonymous_185c1a0(__int64 result)
       if (v42) {
         (void)*(volatile __int64*)(v37[1] + 8);
       }
-      return GameRoutine_159d0c0(*(_QWORD*)(v37[2] + 24) + 32LL, 0, 1);
+      return GameHr_159d0c0(*(_QWORD*)(v37[2] + 24) + 32LL, 0, 1);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v21 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -16,7 +16,7 @@ __int64 MotionProc_Destructor_alt1(__int64 a1) __asm__("MotionProc_Destructor");
 __int64 MotionProc_DeletingDestructor_alt1(__int64 a1) __asm__(
     "MotionProc_DeletingDestructor");
 __int64 MotionProc_Unknown2(__int64 result);
-__int64 GameRoutine_d2b5f0(_QWORD);
+__int64 GameHr_d2b5f0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
@@ -198,7 +198,7 @@ bool MotionProc_118a440(_BOOL8 result)
       if (v8 == 0) {
         return 0;
       }
-      v9 = GameRoutine_d2b5f0(*(_QWORD*)(v8 + 32) + 72LL);
+      v9 = GameHr_d2b5f0(*(_QWORD*)(v8 + 32) + 72LL);
       if ((v9 & 0x100000000LL) == 0) {
         return 0;
       }

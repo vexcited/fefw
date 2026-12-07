@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16d4820(_QWORD, _QWORD, _QWORD);
+__int64 anonymous_16d4820(_QWORD, _QWORD, _QWORD);
 __int64 EquipInfoItem_DustItem_Unknown16(__int64 a1);
-__int64 GameRoutine_18a73c0(void);
+__int64 game_gameui_control_18a73c0(void);
 __int64 LayoutEx_579180(_QWORD);
 __int64 LayoutEx_5791a0(_QWORD);
 __int64 LayoutEx_57b150(_QWORD* a1, __int64 a2, _QWORD* a3, __int64 a4,
@@ -41,7 +41,7 @@ EquipInfoItem_DustItem_16d4e60(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
                                _QWORD* a3, _QWORD* a4, __n128 result);
 __int64
 GameRoutine_18a73c0_alt1(__int64,
-                         unsigned __int16*) __asm__("GameRoutine_18a73c0");
+                         unsigned __int16*) __asm__("game_gameui_control_18a73c0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -68,7 +68,7 @@ __int64 EquipInfoItem_DustItem_Unknown16(__int64 a1)
   v3[1] = 15;
   v2[0] = "DustItem";
   v2[1] = 8;
-  return GameRoutine_16d4820(a1, v3, v2);
+  return anonymous_16d4820(a1, v3, v2);
 }
 
 __int64* EquipInfoItem_DustItem_Unknown17(__int64 a1)

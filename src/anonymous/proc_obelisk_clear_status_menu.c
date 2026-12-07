@@ -8,7 +8,7 @@ struct PseudoSret {
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskClearStatusMenu_Unknown85(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1789cf0(_QWORD, _QWORD);
+__int64 game_menu_1789cf0(_QWORD, _QWORD);
 __int64 Impl_717e30(_QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00(_QWORD, _QWORD, _QWORD);
@@ -344,7 +344,7 @@ _QWORD* anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke(
   v4 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1200, 16, 0);
-  GameRoutine_1789cf0(v5, "ObeliskClearStatusMenu");
+  game_menu_1789cf0(v5, "ObeliskClearStatusMenu");
   *(_QWORD*)v5 = anonymous_ProcObeliskClearStatusMenu_vtable;
   *(_QWORD*)(v5 + 1056) =
       (__int64)((char*)&anonymous_ProcObeliskClearStatusMenu_vtable + 1440);

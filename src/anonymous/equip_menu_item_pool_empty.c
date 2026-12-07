@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1583180(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Util_1583180(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15d32c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1860650(_QWORD*);
+__int64 GameHr_1860650(_QWORD*);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -139,7 +139,7 @@ LABEL_6:
   }
   v10 = v9 == *(_QWORD*)(a1 + 96);
   v11 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);
-  return GameRoutine_157ac20(v4, "IconEquip", v10, v11 & 1);
+  return GameHr_157ac20(v4, "IconEquip", v10, v11 & 1);
 }
 
 __int64 EquipMenuItem_PoolEmpty_Unknown55_1863f90(__int64 a1)
@@ -153,7 +153,7 @@ __int64 EquipMenuItem_PoolEmpty_Unknown55_1863f90(__int64 a1)
   __int64* v8;
   __int64* v10;
 
-  GameRoutine_1860650((_QWORD*)a1);
+  GameHr_1860650((_QWORD*)a1);
   v2 = *(_QWORD*)(a1 + 56);
   if (v2 == 0) {
     goto LABEL_5;
@@ -189,7 +189,7 @@ LABEL_6:
     v8 = (__int64*)(*(_QWORD*)(*(_QWORD*)(GameData_21f42d0 + 8) + 120LL) +
                     (v7 << 6));
   }
-  return GameRoutine_1583180(v6, v8, 0);
+  return Util_1583180(v6, v8, 0);
 }
 
 #pragma GCC visibility pop

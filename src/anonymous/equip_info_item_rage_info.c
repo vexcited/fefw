@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -14,8 +14,8 @@ __attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
                                                     __int64);
 __attribute__((swiftcall)) void GameRoutine_16d5d10(PSEUDO_X8, __int64,
                                                     __int64);
-__attribute__((swiftcall)) void GameRoutine_16d5e40(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void GameRoutine_16d5fc0(PSEUDO_X8, __int64,
+__attribute__((swiftcall)) void game_16d5e40(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_16d5fc0(PSEUDO_X8, __int64,
                                                     _QWORD**, _QWORD*, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -309,7 +309,7 @@ LABEL_6:
           v39 = std___1___shared_weak_count_lock_alt1(v38);
           std___1___shared_weak_count___release_weak_alt1(v36);
           if (v39 != 0 && v37 != 0) {
-            GameRoutine_16d5e40((void*)(&v62_.v62), v37);
+            game_16d5e40((void*)(&v62_.v62), v37);
             v40 = v62_.v63;
             v64_.v64 = nullptr;
             v64_.v65 = 0;
@@ -353,7 +353,7 @@ LABEL_6:
         else {
           v39 = 0;
         }
-        GameRoutine_16d5fc0((void*)(&v62_.v62), v13, &v66_.v66, v61, v15);
+        game_16d5fc0((void*)(&v62_.v62), v13, &v66_.v66, v61, v15);
         v56 = v62_.v63;
         v64_.v64 = nullptr;
         v64_.v65 = 0;
@@ -619,7 +619,7 @@ __int64 EquipInfoItem_RageInfo_Unknown70(__int64 a1, __int64* a2)
           }
         }
       LABEL_11:
-        result = GameRoutine_18a7ae0(result, v11, v6, 0, 0, 0, 0);
+        result = game_gameui_control_18a7ae0(result, v11, v6, 0, 0, 0, 0);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
