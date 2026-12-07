@@ -7,7 +7,7 @@
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_111d7a0(__int64, int);
+void game_111d7a0(__int64, int);
 void game_character_11182e0(__int128*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void game_111df40(PSEUDO_X8 x8_, __int64 a1,
@@ -141,7 +141,7 @@ __attribute__((swiftcall)) void game_111df40(PSEUDO_X8 x8_, __int64 a1,
     if (v22 != 1) {
       goto LABEL_2;
     }
-    GameRoutine_111d7a0(a2, v8),
+    game_111d7a0(a2, v8),
         v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s0", "=w"));
     v26 = *v20;
     v27 = v20[1];

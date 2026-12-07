@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_19170a0(_QWORD, _QWORD);
 __int64 GameRoutine_191ab90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_191c750();
+__int64 GameHr_191c750();
 __int64 GameRoutine_191d030();
 __int64 GameRoutine_191d050();
 __int64 GameRoutine_1922310(_QWORD, _QWORD, _QWORD);
@@ -306,7 +306,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
       goto LABEL_172;
     case 3u:
       v85_.v85[0] = GameData_21107b0;
-      v85_.v85[1] = GameRoutine_191c750;
+      v85_.v85[1] = GameHr_191c750;
       v18 = *(unsigned __int8*)(a3 + 1041);
       v14 = v85_.v85;
       v85_.v86 = v85_.v85;
@@ -338,7 +338,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
     }
   LABEL_73:
     v85_.v85[0] = GameData_21107b0;
-    v85_.v85[1] = GameRoutine_191c750;
+    v85_.v85[1] = GameHr_191c750;
     v33 = *(unsigned __int8*)(a3 + 1041);
     v14 = v85_.v85;
     v85_.v86 = v85_.v85;
@@ -411,7 +411,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
       else {
       LABEL_112:
         v85_.v85[0] = GameData_21107b0;
-        v85_.v85[1] = GameRoutine_191c750;
+        v85_.v85[1] = GameHr_191c750;
         v51 = *(unsigned __int8*)(a3 + 1041);
         v14 = v85_.v85;
         v85_.v86 = v85_.v85;
@@ -441,7 +441,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
     }
     if (v10 == 7) {
       v85_.v85[0] = GameData_21107b0;
-      v85_.v85[1] = GameRoutine_191c750;
+      v85_.v85[1] = GameHr_191c750;
       v22 = *(unsigned __int8*)(a3 + 1041);
       v14 = v85_.v85;
       v85_.v86 = v85_.v85;
@@ -472,7 +472,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
   }
   if (v10 == 4) {
     v85_.v85[0] = GameData_21107b0;
-    v85_.v85[1] = GameRoutine_191c750;
+    v85_.v85[1] = GameHr_191c750;
     v37 = *(unsigned __int8*)(a3 + 1041);
     v14 = v85_.v85;
     v85_.v86 = v85_.v85;
@@ -518,7 +518,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
   if ((unsigned int)*v12 - 51 > 1) {
   LABEL_120:
     v85_.v85[0] = GameData_21107b0;
-    v85_.v85[1] = GameRoutine_191c750;
+    v85_.v85[1] = GameHr_191c750;
     v55 = *(unsigned __int8*)(a3 + 1041);
     v14 = v85_.v85;
     v85_.v86 = v85_.v85;

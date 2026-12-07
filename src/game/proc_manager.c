@@ -42,8 +42,8 @@ __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64 Camera_7c04c0(__int64, __int128*);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 GameRoutine_1100a50(_QWORD);
-__int64 GameRoutine_126df50();
-__int64 GameRoutine_90c9e0(_QWORD);
+__int64 GameHr_126df50();
+__int64 GameHr_90c9e0(_QWORD);
 __int64 Impl_1229960(__int64);
 __int64 LayoutEx_579180(_QWORD);
 __int64 LayoutEx_5791a0(_QWORD);
@@ -83,10 +83,10 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strchr(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
-__n128 GameRoutine_14a1390(_QWORD*, char);
-__n128 GameRoutine_14a1520(_QWORD*, char);
+__n128 GameHr_14a1390(_QWORD*, char);
+__n128 GameHr_14a1520(_QWORD*, char);
 __n128 GameRoutine_7bb6c0(__int64*);
-__n128 GameRoutine_90dac0(_QWORD, _QWORD);
+__n128 GameHr_90dac0(_QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 snd_Fade_Fade_10c830_alt1(_QWORD,
@@ -764,8 +764,8 @@ __int64* Manager_bc6460_alt1(float*, __int64, char) __asm__("Manager_bc6460");
 unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
                                            char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameRoutine_14a1390");
-__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameRoutine_14a1520");
+__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameHr_14a1390");
+__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameHr_14a1520");
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 const char*
@@ -2197,7 +2197,7 @@ LABEL_54:
          1) == 0 &&
         __cxa_guard_acquire_alt1((__int64)&GameData_2240770) != 0) {
       GameData_2240678 = 0;
-      GameData_2240680 = (__int64)GameRoutine_126df50;
+      GameData_2240680 = (__int64)GameHr_126df50;
       GameData_2240670 = 13;
       GameData_22406f0 = 13;
       GameData_2240688 = 0;
@@ -2532,7 +2532,7 @@ __int64 ProcManager_126d3c0(__int64 a1, __int64 a2)
   v5 = *(_QWORD*)(v4 + 8);
   v6 = *(_QWORD*)(v4 + 16);
   if (v5 != v6) {
-    while ((GameRoutine_90c9e0(v5) & 1) == 0) {
+    while ((GameHr_90c9e0(v5) & 1) == 0) {
       v5 += 32;
       if (v5 == v6) {
         v5 = *(_QWORD*)(v4 + 8);
@@ -2541,7 +2541,7 @@ __int64 ProcManager_126d3c0(__int64 a1, __int64 a2)
     }
   }
   *((_QWORD*)&v7 + 1) =
-      LANES128_OF(GameRoutine_90dac0(*(_QWORD*)(v3 + 8), v5)).n128_u64[1];
+      LANES128_OF(GameHr_90dac0(*(_QWORD*)(v3 + 8), v5)).n128_u64[1];
   *(_QWORD*)&v7 = 0;
   snd_Fade_Fade_10c830_alt1(v10, v7);
   snd_play_ff2d0((void*)(&v9_.v9), "SE_SYS_TurnbackTime_Decide",

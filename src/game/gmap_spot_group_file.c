@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_b03e20(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_b03e20(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 GameData_21c9e28;
 extern __int64 GameData_21fe008;
@@ -84,7 +84,7 @@ __int64 GmapSpotGroupFile_Unknown4()
     v12 = *(_QWORD*)(*v10 + 56);
     v13 = *v10;
     if (v12 != 0) {
-      result = GameRoutine_b03e20(&GameData_21fe008, v12, &v13);
+      result = GameHr_b03e20(&GameData_21fe008, v12, &v13);
     }
   }
   return result;
@@ -161,7 +161,7 @@ __int64 GmapSpotGroupFile_ae1060()
     v12 = *(_QWORD*)(*v10 + 56);
     v13 = *v10;
     if (v12 != 0) {
-      result = GameRoutine_b03e20(&GameData_21fe008, v12, &v13);
+      result = GameHr_b03e20(&GameData_21fe008, v12, &v13);
     }
   }
   return result;

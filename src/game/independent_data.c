@@ -22,8 +22,8 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void game_IndependentData_Calculate_lambda0_Invoke(__int64 a1,
                                                    unsigned __int8* a2);
 __int64 BonusExpList_7ffb30(__int64);
-__int64 GameRoutine_70ccb0(__int64);
-__int64 GameRoutine_7dbc20(unsigned __int64, int);
+__int64 GameHr_70ccb0(__int64);
+__int64 GameHr_7dbc20(unsigned __int64, int);
 __int64 game_996d60(__int64, int, int);
 __int64 game_Unit_GetParam(__int64, __int64, __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -319,7 +319,7 @@ game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
           v19 = 100;
         }
         v38 = 2 * v19;
-        v39 = GameRoutine_7dbc20(GameData_21d99e8, v37 - v22);
+        v39 = GameHr_7dbc20(GameData_21d99e8, v37 - v22);
         if (v39 >= 0x1F4) {
           v40 = 500;
         }
@@ -337,7 +337,7 @@ game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
           v41 = 99;
         }
         v43 = v42 | (v41 << 15) | 1u;
-        v44 = GameRoutine_7dbc20(GameData_21d99f8, v22);
+        v44 = GameHr_7dbc20(GameData_21d99f8, v22);
         if (v44 >= 0x1F4) {
           v45 = 500;
         }
@@ -363,7 +363,7 @@ game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
         v87_.v87[1] = a2;
         v87_.v88 = v87_.v87;
         v87_.v87[2] = &v89_.v89;
-        GameRoutine_70ccb0((__int64)v87_.v87);
+        GameHr_70ccb0((__int64)v87_.v87);
         if (v87_.v88 == v87_.v87) {
           v46 = 32;
         }

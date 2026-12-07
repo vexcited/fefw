@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c6da0(_QWORD);
+__int64 GameHr_6c6da0(_QWORD);
 __int64 GameRoutine_6c6ec0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_UnitEquipScope_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 UnitEquipScope_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "UnitEquipScope_DeletingDestructor");
-__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameRoutine_6c6da0");
+__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 game_6c51e0(__int64 result);
 __int64 game_6c6ec0(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

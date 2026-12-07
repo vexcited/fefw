@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_6315e0(_QWORD*);
-_QWORD* GameRoutine_65c380(_QWORD* result, unsigned __int64*, __int64);
-__int64 GameRoutine_65c4a0(_QWORD, _QWORD);
+_QWORD* fs_6315e0(_QWORD*);
+_QWORD* GameHr_65c380(_QWORD* result, unsigned __int64*, __int64);
+__int64 game_65c4a0(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 extern __int64 (*game_ArchiveFile_vtable[])();
 _QWORD* ArchiveFile_Destructor(_QWORD* a1);
@@ -39,7 +39,7 @@ _QWORD* ArchiveFile_Destructor(_QWORD* a1)
           v6 -= 2;
           v11 = *(_QWORD*)(v1 + 40 + 8 * ((unsigned __int64)v7 >> 3));
           v10 = game_HashString(v11);
-          GameRoutine_65c4a0(v4, &v10);
+          game_65c4a0(v4, &v10);
           --v5;
         } while (v5 != 0);
       }
@@ -52,7 +52,7 @@ _QWORD* ArchiveFile_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v8 + 8LL))(v8);
     a1[101] = 0;
   }
-  return GameRoutine_6315e0(a1);
+  return fs_6315e0(a1);
 }
 
 _QWORD* ArchiveFile_Unknown2(_QWORD* result)
@@ -150,7 +150,7 @@ LABEL_18:
           }
         }
         *v19 = (unsigned __int64)v17;
-        result = GameRoutine_65c380(v2, v19, (__int64)v19);
+        result = GameHr_65c380(v2, v19, (__int64)v19);
         ++v16;
       } while (v16 < *(unsigned int*)(v1 + 12));
     }

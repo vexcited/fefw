@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_13741b0(__int64 result);
-__int64 GameRoutine_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
+__int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -29,7 +29,7 @@ extern int GameData_21f61c8;
 void ProcAchieve_Unknown2();
 __int64 GameHr_13741b0(__int64 result);
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
+                                int) __asm__("GameHr_9b11a0");
 extern __int64 GameData_21f61c0_alt1 __asm__("GameData_21f61c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");

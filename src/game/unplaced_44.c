@@ -6,8 +6,8 @@
 
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
-__int64 GameRoutine_2b0();
+__int64 memset_plt(__int64, int, unsigned __int64);
+__int64 GameHr_2b0();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___next_prime(unsigned __int64);
 extern _UNKNOWN* GameData_212c188;
@@ -176,7 +176,7 @@ void game_82eee0(__int64 a1)
   v7 = v6 + 262136;
   *(_QWORD*)(v1 + 3992) = v6;
   *(_QWORD*)(v1 + 4008) = v6 + 262136;
-  GameRoutine_1a0ba50(v6, 0, 0x3FFF8u);
+  memset_plt(v6, 0, 0x3FFF8u);
   *(_QWORD*)(v1 + 4000) = v7;
   v8 = (_QWORD*)(v1 + 4016);
   *(_QWORD*)(v1 + 4016) = 0;
@@ -460,7 +460,7 @@ __attribute__((swiftcall)) void game_a3aba0(PSEUDO_X8 x8_, __int64 unused_int0,
        1) == 0 &&
       __cxa_guard_acquire((__int64)&GameData_21fde98) != 0) {
     Registration_a5aca0((__int64)&GameData_21fdd90);
-    GameRoutine_2b0();
+    GameHr_2b0();
     __cxa_guard_release((__int64)&GameData_21fde98);
   }
   v8 = a1[2];

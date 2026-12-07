@@ -7,8 +7,8 @@ struct PseudoSret {
 };
 __int64 EffectModule_bd3360(_QWORD, _QWORD, long double);
 __int64 GameRoutine_98ed40(_QWORD);
-__int64 GameRoutine_98f2b0(_QWORD);
-__int64 GameRoutine_bd3660(_QWORD, _QWORD, long double);
+__int64 GameHr_98f2b0(_QWORD);
+__int64 wld_bd3660(_QWORD, _QWORD, long double);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -38,13 +38,13 @@ unsigned __int64
 game_ObjectInfoConst_CreateEffect_lambda1_Invoke(unsigned __int64 result,
                                                  __int64* a2);
 __attribute__((swiftcall)) void wld_bd3a40(PSEUDO_X8, __int64, __int64*);
-__int64** GameRoutine_14a1e70(__int64** result, float);
+__int64** GameHr_14a1e70(__int64** result, float);
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 unsigned __int128 Manager_bc6460_pair(_QWORD*, float32x4_t*,
                                       char) __asm__("Manager_bc6460");
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_bd16c0(_QWORD*, __int64**);
+__int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
+__int64 wld_bd16c0(_QWORD*, __int64**);
 __int64 __cxa_guard_release_alt1(_QWORD) __asm__("__cxa_guard_release");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -68,12 +68,12 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
 _QWORD* EffectModule_bd3360_alt1(_QWORD* result,
                                  __int64*) __asm__("EffectModule_bd3360");
 __int64 GameRoutine_bd3660_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_bd3660");
+                                __int64*) __asm__("wld_bd3660");
 __int64 GameHr_98ed40(__int64);
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_98f2b0_alt1(__int64) __asm__("GameRoutine_98f2b0");
+void GameRoutine_98f2b0_alt1(__int64) __asm__("GameHr_98f2b0");
 void __cxa_guard_release_alt2(__int64) __asm__("__cxa_guard_release");
 void game_ObjectInfoConst_CreateEffect(__int64 a1, int a2, __int64 a3);
 
@@ -387,7 +387,7 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
           v16 = COERCE_AS(__typeof__(v16), (unsigned long long)(r_ >> 64));
           (__int64*)(unsigned long long)r_;
         });
-        GameRoutine_14a10d0(&v62_.v62, (__int64)v15, v16,
+        GameHr_14a10d0(&v62_.v62, (__int64)v15, v16,
                             (__int64)&GameData_1a9f09e),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -432,7 +432,7 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
         LABEL_39:
           v21 = 0x0.0p+0f;
         }
-        GameRoutine_14a1e70(&v62_.v62, v21),
+        GameHr_14a1e70(&v62_.v62, v21),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v22 = fw_memory_HeapManager_Allocate_alt1(
@@ -537,7 +537,7 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
           v64_.v66 = v9;
           *(_QWORD*)&v64_.v67 = v26;
         }
-        GameRoutine_bd16c0(v7, (__int64**)&v64_.v64),
+        wld_bd16c0(v7, (__int64**)&v64_.v64),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v27 = LANES128(v64_.v64).n128_u64[1];

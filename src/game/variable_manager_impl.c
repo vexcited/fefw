@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_127be60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_95f930(_QWORD, _QWORD, __int64);
-__int64 GameRoutine_9a28e0(_QWORD);
+__int64 game_GrowthListFile_GetJob(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_95f930(_QWORD, _QWORD, __int64);
+__int64 game_9a28e0(_QWORD);
 __int64 ProcEquipUnitSelectMenu_12f1a00(_QWORD);
 __int64 game_GetHero(_QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -69,9 +69,9 @@ __int64 VariableManager_7150e0()
           v9 = *((unsigned __int8*)v7 + 32);
           v10 = v9 == 1;
           v11 = v9 != 1 && v9 == 2;
-          v12 = GameRoutine_9a28e0(7);
+          v12 = game_9a28e0(7);
           game_VariableManager_SetFlag(v12, v10);
-          v13 = GameRoutine_9a28e0(8);
+          v13 = game_9a28e0(8);
           game_VariableManager_SetFlag(v13, v11);
           goto LABEL_18;
         }
@@ -120,7 +120,7 @@ LABEL_18:
     }
   LABEL_35:
     v23 = v19;
-    result = GameRoutine_127be60(&v23, v18, 6);
+    result = game_GrowthListFile_GetJob(&v23, v18, 6);
     v20 = result;
     if (result != 0) {
       goto LABEL_39;
@@ -153,7 +153,7 @@ LABEL_36:
 
 LABEL_39:
   if (v14 != v20) {
-    result = GameRoutine_95f930(1, v1, v20);
+    result = GameHr_95f930(1, v1, v20);
     if ((result & 1) != 0) {
       return ProcEquipUnitSelectMenu_12f1a00(v1);
     }

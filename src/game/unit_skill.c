@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6fc510(_QWORD);
+__int64 GameHr_6fc510(_QWORD);
 __int64 game_UnitItemList_EachItem(_QWORD, _QWORD);
 __int64 game_Unit_SkillList_CountActive(_QWORD, _QWORD);
 extern __int64 (*GameData_1fa0500[])();
@@ -12,7 +12,7 @@ __int64 game_UnitSkill_GetEquipSortKey(_DWORD* a1, __int64 a2);
 _WORD*
 game_UnitItemList_EachItem_alt1(_WORD* result,
                                 __int64) __asm__("game_UnitItemList_EachItem");
-__int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameRoutine_6fc510");
+__int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameHr_6fc510");
 __int64 game_Unit_SkillList_CountActive_alt1(__int64, _QWORD*) __asm__(
     "game_Unit_SkillList_CountActive");
 void __attribute__((noreturn))

@@ -14,7 +14,7 @@ __int64 EntrustEquipFile_Unknown5_alt1(__int64 result) __asm__(
     "EntrustEquipFile_Unknown5");
 __int64 EntrustEquipFile_Unknown6_alt1(__int64 result) __asm__(
     "EntrustEquipFile_Unknown6");
-_QWORD* GameRoutine_12f61a0(_QWORD*, __int64*);
+_QWORD* GameHr_12f61a0(_QWORD*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 std___1___hash_memory(_QWORD, _QWORD);
@@ -401,7 +401,7 @@ _QWORD* EntrustEquipFile_12f5ac0(_QWORD* result, __int64 a2, int a3)
   if (a2 != 0) {
     v5 = result;
     v49 = a2;
-    result = GameRoutine_12f61a0(result + 1, &v49);
+    result = GameHr_12f61a0(result + 1, &v49);
     if (result == nullptr) {
       v7 = (__int64*)*v5;
       v9 = *(_QWORD*)(*v5 + 8LL);

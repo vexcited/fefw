@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_7d16a0(_QWORD* result);
+_QWORD* TrickEntity_7d16a0(_QWORD* result);
 __int64 AssetTableFile_7e8000(_QWORD);
 __int64 AssetTableFile_7eae80(_QWORD, _QWORD);
 __int64 AssetTableFile_7eb500(_QWORD);
 __int64 GameRoutine_688220(_QWORD);
-__int64 GameRoutine_6d36d0(_QWORD);
+__int64 GameHr_6d36d0(_QWORD);
 __int64 GameRoutine_7d6200(_QWORD, _QWORD);
 __int64 GameRoutine_7ea0c0(_QWORD);
 __int64 GameRoutine_7ea800(_QWORD);
@@ -18,7 +18,7 @@ __int64 GameRoutine_7f2ec0_alt2(__int64*,
                                 __int64) __asm__("GameRoutine_7f2ec0");
 __int64 GameRoutine_7f2ec0_alt1(__int64*,
                                 __int64) __asm__("GameRoutine_7f2ec0");
-__int64 GameRoutine_96de20(void);
+__int64 GameHr_96de20(void);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_FlagCondition_Append(_QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
@@ -149,12 +149,12 @@ _QWORD* game_FlagCondition_Append_alt1(_QWORD*, unsigned __int16*) __asm__(
 _WORD*
 game_UnitItemList_EachItem_alt1(_WORD* result,
                                 __int64) __asm__("game_UnitItemList_EachItem");
-__int64* GameRoutine_6d36d0_alt1(_QWORD*) __asm__("GameRoutine_6d36d0");
+__int64* GameRoutine_6d36d0_alt1(_QWORD*) __asm__("GameHr_6d36d0");
 __int64 AssetTableFile_7e8000_alt1(__int64) __asm__("AssetTableFile_7e8000");
 __int64 ConditionMap_7ea0c0_alt1(__int64 result) __asm__("ConditionMap_7ea0c0");
 __int64 GameRoutine_693d40_alt1(__int64*,
                                 __int64*) __asm__("GameRoutine_693d40");
-__int64 GameRoutine_96de20_alt1(__int64) __asm__("GameRoutine_96de20");
+__int64 GameRoutine_96de20_alt1(__int64) __asm__("GameHr_96de20");
 __int64 game_GetHero_alt1(unsigned __int8) __asm__("game_GetHero");
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -3466,8 +3466,8 @@ _QWORD* AssetTableFile_7eca40(__int64 a1)
   *(_QWORD*)a1 = 0;
   *(_QWORD*)(a1 + 128) = 0;
   *(_QWORD*)(a1 + 112) = v1;
-  GameRoutine_7d16a0((_QWORD*)(a1 + 136));
-  result = GameRoutine_7d16a0((_QWORD*)(a1 + 160));
+  TrickEntity_7d16a0((_QWORD*)(a1 + 136));
+  result = TrickEntity_7d16a0((_QWORD*)(a1 + 160));
   *(_QWORD*)(a1 + 184) = 0;
   *(_QWORD*)(a1 + 200) = 0;
   *(_QWORD*)(a1 + 336) = 0;

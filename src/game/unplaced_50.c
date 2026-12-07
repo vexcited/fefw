@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameManager_a34a90(__int64, const char*, _DWORD*);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 GameRoutine_5c02b0(_QWORD, _QWORD);
 __int64 GameRoutine_5c02c0(const char*, ...);
 __int64 snd_a33060(__int64, int, int, unsigned __int8, const char*,
@@ -178,7 +178,7 @@ __int64 game_fb99e0(__int64 result)
 LABEL_10:
   v5 = v1 - (v2 + 4);
   if (v1 != v2 + 4) {
-    result = GameRoutine_1a0b940((__int64)v2, (__int64)(v2 + 4), v1 - (v2 + 4));
+    result = memmove_plt((__int64)v2, (__int64)(v2 + 4), v1 - (v2 + 4));
   }
   *(_QWORD*)(v4 + 200) = &v2[v5];
   return result;

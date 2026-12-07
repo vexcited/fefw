@@ -23,7 +23,7 @@ __int64 game_UnitSupplyPart2_End_lambda0_Invoke();
 __int64 game_UnitSupplyPart2_End_lambda1_Invoke_alt1(
     __int64 a1, __int64* a2) __asm__("game_UnitSupplyPart2_End_lambda1_Invoke");
 __int64 game_UnitSupplyPart2_End_lambda2_Invoke();
-_QWORD* GameRoutine_70f550(_QWORD* result, _QWORD*);
+_QWORD* GameHr_70f550(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, __int64 result,
                                                   unsigned __int8*, __int64);
 __attribute__((swiftcall)) void
@@ -270,7 +270,7 @@ void game_UnitSupplyPart2_Start()
         v11[28] = 0;
         v11[29] = 0;
         v11[30] = 0;
-        GameRoutine_70f550(v11 + 1, (_QWORD*)(v2 + 828));
+        GameHr_70f550(v11 + 1, (_QWORD*)(v2 + 828));
         if ((__int64*)v6 != v5) {
           v13 = (__int64*)v6;
           v14 = v12;
@@ -388,7 +388,7 @@ void game_UnitSupplyPart2_Start()
         v5[28] = 0;
         v5[29] = 0;
         v5[30] = 0;
-        GameRoutine_70f550(v5 + 1, (_QWORD*)(v2 + 828));
+        GameHr_70f550(v5 + 1, (_QWORD*)(v2 + 828));
         v5 += 31;
         if (v7 == 0) {
           goto LABEL_34;
@@ -507,7 +507,7 @@ LABEL_34:
       do {
         v50 = *v49;
         v49 += 31;
-        GameRoutine_70f550((_QWORD*)(v50 + 828), v47 + 1);
+        GameHr_70f550((_QWORD*)(v50 + 828), v47 + 1);
         v47 = v49;
       } while (v49 != v48);
     }
@@ -527,7 +527,7 @@ LABEL_34:
     do {
       v53 = *v52;
       v52 += 31;
-      GameRoutine_70f550((_QWORD*)(v53 + 828), v51 + 1);
+      GameHr_70f550((_QWORD*)(v53 + 828), v51 + 1);
       v51 = v52;
     } while (v52 != v5);
   }

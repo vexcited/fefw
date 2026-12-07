@@ -11,7 +11,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 CostumeFile_Unknown5_alt1() __asm__("CostumeFile_Unknown5");
 __int64 CostumeFile_9ffa20_alt1() __asm__("CostumeFile_9ffa20");
 __int64 AssetTableFile_7e9960(__int64, __int64, __int64*);
-__int64 GameRoutine_6c2b50(__int64);
+__int64 GameHr_6c2b50(__int64);
 __int64 TrickEntity_7d1480(__int64 result);
 __int64 Unit_6dcb40(__int64, __int64, __int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -108,7 +108,7 @@ __attribute__((swiftcall)) void CostumeFile_9fea70(PSEUDO_X8 x8_,
     result;
     return;
   }
-  GameRoutine_6c2b50((__int64)v43_.v43);
+  GameHr_6c2b50((__int64)v43_.v43);
   Unit_6dcb40((__int64)v43_.v43, (__int64)v5, a2, 0);
   v7 = GameData_212d590[0];
   v8 = *(_QWORD*)(v3 + 1392);

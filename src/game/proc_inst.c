@@ -63,9 +63,9 @@ __int64 ProcInst_657df0(__int64 a1);
 __int64 ProcInst_6588e0(__int64 a1);
 __int64 ProcInst_658a60(__int64 a1);
 __int64 GameRoutine_658d60_alt1(__int64*) __asm__("GameRoutine_658d60");
-__int64 GameRoutine_7435e0();
-__int64 GameRoutine_9b86d0(__int64, char);
-__int64 GameRoutine_a84710(__int64);
+__int64 GameHr_7435e0();
+__int64 GameHr_9b86d0(__int64, char);
+__int64 GameHr_a84710(__int64);
 __int64 ProcRegistry_65a470(__int64 result);
 extern _QWORD as_g_context_slots[16384];
 extern __int64 GameData_21c6960;
@@ -609,7 +609,7 @@ LABEL_11:
             *(float*)(a1 + 144) = v77;
             goto LABEL_221;
           }
-          result = GameRoutine_7435e0();
+          result = GameHr_7435e0();
           if ((result & 1) != 0) {
             v74 = v74 + v74;
           }
@@ -1134,10 +1134,10 @@ LABEL_11:
       *(_QWORD*)(a1 + 16) = v12 + 64;
       goto LABEL_213;
     case 0x1Du:
-      result = GameRoutine_9b86d0(a1, 1);
+      result = GameHr_9b86d0(a1, 1);
       goto LABEL_235;
     case 0x1Eu:
-      result = GameRoutine_9b86d0(a1, 0);
+      result = GameHr_9b86d0(a1, 0);
       goto LABEL_235;
     case 0x1Fu:
       result = GameData_21f8018;
@@ -1561,7 +1561,7 @@ __int64 ProcInst_659c60()
   v4 = (__int64*)GameData_212c638;
   if (*(_QWORD*)GameData_212c638 != 0 && GameData_21c68c8 >= 1) {
     do {
-      result = GameRoutine_a84710(*v4);
+      result = GameHr_a84710(*v4);
       v6 = __OFSUB__(GameData_21c68c8--, 1);
     } while (!((GameData_21c68c8 < 0) ^ v6 | (GameData_21c68c8 == 0)));
   }

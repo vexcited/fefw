@@ -6,7 +6,7 @@ _QWORD* Manager_66cc20(__int64*, _QWORD*);
 __int64* game_8aef60(__int64, unsigned __int16*);
 __int64 Dir_70df40(__int16*, __int16*);
 __int64 GameHr_fbcd00(unsigned int);
-__int64 GameRoutine_715440();
+__int64 GameHr_715440();
 __int64 Message_16f9b50(__int64, __int64*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -65,17 +65,17 @@ void game_fbdd20(__int64 a1);
 void game_1254c80(__int64 a1);
 void __attribute__((noreturn)) game_17e3de0();
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_9750e0(__int64, __int64);
-__int64 GameRoutine_975520(__int64, __int64);
-__int64 GameRoutine_975940(__int64);
+__int64 GameHr_9750e0(__int64, __int64);
+__int64 GameHr_975520(__int64, __int64);
+__int64 GameHr_975940(__int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
-bool GameRoutine_1008d20(__int64);
+bool GameHr_1008d20(__int64);
 extern _UNKNOWN GameData_1ab4cc9;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern int GameData_2167728;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void Se_80e330(__int64, const char*);
 __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1);
 __int64 __cxa_guard_acquire_alt1(_QWORD, long double, long double, long double,
@@ -142,7 +142,7 @@ __attribute__((swiftcall)) void game_950ec0(PSEUDO_X8 x8_, __int16* a1)
         __cxa_guard_release((__int64)v5);
       }
       v10 = Dir_70df40((__int16*)&GameData_21f430c, a1);
-      if ((int)GameRoutine_715440() >= *(unsigned __int8*)(v9 + 48)) {
+      if ((int)GameHr_715440() >= *(unsigned __int8*)(v9 + 48)) {
         v11 = *(_BYTE**)(v9 + 56);
         if (v11 == nullptr || *v11 == 0) {
         LABEL_40:
@@ -1219,7 +1219,7 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
   if (v4 == 0) {
     goto LABEL_47;
   }
-  v5 = GameRoutine_975940(v4);
+  v5 = GameHr_975940(v4);
   if (v5 == 0) {
     goto LABEL_47;
   }
@@ -1267,7 +1267,7 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
       }
     } while (--v11 != 0);
   }
-  v14 = GameRoutine_9750e0(v5, v6);
+  v14 = GameHr_9750e0(v5, v6);
   if (v14 > 0) {
   LABEL_48:
     GameRoutine_60a020((__int64)v34_.v34, "SE_SYS_Telop_Reliance_Excellent");
@@ -1283,13 +1283,13 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
   }
   if (v14 == 0) {
   LABEL_47:
-    if (GameRoutine_1008d20(*(_QWORD*)(v3 + 208))) {
+    if (GameHr_1008d20(*(_QWORD*)(v3 + 208))) {
       goto LABEL_48;
     }
     v21 = *(_QWORD*)(v3 + 208);
     if (v21 != 0 && (v22 = *(_QWORD*)(v21 + 288)) != 0 &&
-        (v23 = GameRoutine_975940(v22)) != 0) {
-      v24 = GameRoutine_975520(
+        (v23 = GameHr_975940(v22)) != 0) {
+      v24 = GameHr_975520(
           v23,
           *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                      8LL *
@@ -1374,7 +1374,7 @@ LABEL_24:
       a1 = (char*)&v31_.v31 + 1;
     }
     v36[0] = (__int64)a1;
-    v36[1] = GameRoutine_1a09c70(a1);
+    v36[1] = strlen_plt(a1);
     v37[0] = (__int64)&GameData_1a9f09e;
     v37[1] = 0;
     v16 = Message_16f9b50(v3, v36, v37);

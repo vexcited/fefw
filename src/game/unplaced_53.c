@@ -6,7 +6,7 @@
 
 __int16* game_8697c0(__int16* result, char, float);
 __int64 Dir_70df40(__int16*, __int16*);
-__int64 GameRoutine_603a60(__int64, float*);
+__int64 GameHr_603a60(__int64, float*);
 extern _UNKNOWN* GameData_212c0a0[19];
 extern _UNKNOWN* GameData_212c128[2];
 extern _UNKNOWN* GameData_2135448;
@@ -815,7 +815,7 @@ __int64 game_604060(__int64 a1, __int64* a2, float* a3)
   v3 = *a2;
   memset(v7, 0, sizeof(v7));
   (*(void (**)(__int64, __int64))GameData_212c0a0[0])((__int64)v7, v3);
-  GameRoutine_603a60((__int64)v7, a3);
+  GameHr_603a60((__int64)v7, a3);
   *(_QWORD*)(a1 + 8) = a1 + 16;
   result = (*(__int64 (**)(__int64, __int64))GameData_212c128[0])(a1 + 16,
                                                                   (__int64)v7);

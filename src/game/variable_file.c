@@ -17,9 +17,9 @@ extern __int64 GameData_21ed5a0;
 extern __int64 GameData_21ed5a8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 VariableFile_Unknown5();
-__int64 GameRoutine_83a180(__int64 result, __int64);
-__int64 GameRoutine_83cf20(__int64 result, __int64, unsigned __int64, __int64*);
-__int64 GameRoutine_83d520(__int64*, unsigned __int64*, __int64*);
+__int64 GameHr_83a180(__int64 result, __int64);
+__int64 GameHr_83cf20(__int64 result, __int64, unsigned __int64, __int64*);
+__int64 GameHr_83d520(__int64*, unsigned __int64*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString(__int64 result);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
@@ -27,7 +27,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 __int64 strlen(_QWORD);
-char* GameRoutine_83d160(char* result, char*, char*, __int64, __int64, __int64,
+char* GameHr_83d160(char* result, char*, char*, __int64, __int64, __int64,
                          __int64);
 extern __int64 GameData_212ca08[134];
 extern __int64 GameData_21ed570;
@@ -407,7 +407,7 @@ void VariableFile_Unknown4()
     v41 = *(_QWORD**)(GameData_21ed538 + 8 * v40);
     if (v41 == nullptr || (v42 = (_QWORD*)*v41) == nullptr) {
     LABEL_89:
-      GameRoutine_83d520(&GameData_21ed538, v36, (__int64*)&v149_.v149);
+      GameHr_83d520(&GameData_21ed538, v36, (__int64*)&v149_.v149);
       v45 = GameData_21ed568;
       if (GameData_21ed568 < (unsigned __int64)GameData_21ed570) {
         *(_QWORD*)GameData_21ed568 = v0;
@@ -507,7 +507,7 @@ void VariableFile_Unknown4()
       goto LABEL_79;
     }
   LABEL_106:
-    GameRoutine_83a180(*(_QWORD*)(v42[3] + 24LL) + 16LL, v0);
+    GameHr_83a180(*(_QWORD*)(v42[3] + 24LL) + 16LL, v0);
     v57 = *(_QWORD**)(v0 + 24);
     v58 = v57[2];
     v59 = v57[3];
@@ -1243,10 +1243,10 @@ char* VariableFile_83cd00(char* result, char* a2, unsigned __int64 a3,
       if ((__int64)a3 <= a5) {
         v20 = result;
         v22 = a4;
-        GameRoutine_83cf20((__int64)result, (__int64)&result[8 * v14], a3 >> 1,
+        GameHr_83cf20((__int64)result, (__int64)&result[8 * v14], a3 >> 1,
                            a4);
         v23 = &v22[v14];
-        result = (char*)GameRoutine_83cf20((__int64)&v20[8 * v14], (__int64)a2,
+        result = (char*)GameHr_83cf20((__int64)&v20[8 * v14], (__int64)a2,
                                            v16, v23);
         v24 = &v22[a3];
         v25 = v23;
@@ -1290,7 +1290,7 @@ char* VariableFile_83cd00(char* result, char* a2, unsigned __int64 a3,
         v17 = result;
         VariableFile_83cd00(result, &result[8 * v14], a3 >> 1, a4, a5);
         VariableFile_83cd00(&v17[8 * v14], a2, v16, a4, a5);
-        return GameRoutine_83d160(v17, &v17[8 * v14], a2, v14, v16, (__int64)a4,
+        return GameHr_83d160(v17, &v17[8 * v14], a2, v14, v16, (__int64)a4,
                                   a5);
       }
     }

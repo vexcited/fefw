@@ -5,7 +5,7 @@
 __int64 GameRoutine_9ddae0(_QWORD, _QWORD);
 __int64 GameRoutine_9ddee0(_QWORD);
 __int64 GameRoutine_9de4c0(_QWORD);
-__int64 GameRoutine_9e1220(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_9e1220(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_PrefixedLabel_Set(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern _UNKNOWN GameData_1ab3d3e;
@@ -88,7 +88,7 @@ extern char GameData_1af1597_alt1[] __asm__("GameData_1af1597");
 void GameRoutine_9ddee0_alt1(_QWORD*) __asm__("GameRoutine_9ddee0");
 void GameRoutine_9de4c0_alt1(_QWORD*) __asm__("GameRoutine_9de4c0");
 void GameRoutine_9e1220_alt1(__int64, unsigned __int8*, char*,
-                             _QWORD*) __asm__("GameRoutine_9e1220");
+                             _QWORD*) __asm__("game_9e1220");
 void game_9ddae0(__int64*, unsigned __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

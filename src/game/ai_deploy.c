@@ -11,9 +11,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_22407a0;
 __int64 AIDeploy_Destructor_alt1(_QWORD* a1) __asm__("AIDeploy_Destructor");
 __int64 AiDeploy_1274c20_alt1(__int64 a1) __asm__("AiDeploy_1274c20");
-__int64 GameRoutine_748f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_748f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_749500(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_74b3c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_74b3c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_74cd60(_QWORD);
 __int64 AIDeploy_1274c80_alt1(__int64 result, __int64 a2, unsigned int a3,
                               _DWORD* a4) __asm__("AIDeploy_1274c80");
@@ -30,7 +30,7 @@ __int64 IDeploy_748f80(__int64, __int64, unsigned int, unsigned int, int,
 void Deploy_747800(_QWORD*);
 void GameHr_749500(__int64, __int64, int*);
 void GameRoutine_74b3c0_alt1(_QWORD*, __int64,
-                             _DWORD*) __asm__("GameRoutine_74b3c0");
+                             _DWORD*) __asm__("GameHr_74b3c0");
 void GameRoutine_74c480_alt1(__int64*) __asm__("GameRoutine_74c480");
 void GameRoutine_74cd60_alt1(__int64*) __asm__("GameRoutine_74cd60");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

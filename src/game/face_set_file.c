@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_109ea80(PSEUDO_X8, __int64 result,
+__attribute__((swiftcall)) void game_109ea80(PSEUDO_X8, __int64 result,
                                                     __int64);
-__int64 GameRoutine_1a0a8e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
@@ -264,7 +264,7 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                   f_.v121 = v26;
                   f_.v122 = strlen(v26);
                   result = X8CALL_X0(
-                      __int64, GameRoutine_109ea80((void*)v129s,
+                      __int64, game_109ea80((void*)v129s,
                                                    (__int64)&f_.v119, 2));
                   f_.v129 = v129s[0];
                   f_.v130 = v129s[1];
@@ -346,7 +346,7 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                     }
                     if (*v42 == 32) {
                       if (v42 != v40 && v42 - v39 != -1) {
-                        GameRoutine_1a0a8e0(&f_.v119, v42 - v39, 1,
+                        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(&f_.v119, v42 - v39, 1,
                                             &GameData_1a9f09e, 0);
                         v35 = (unsigned __int8)f_.v119;
                         v36 = f_.v120;
@@ -831,7 +831,7 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                 f_.v120 = v84;
                 f_.v121 = v85;
                 f_.v122 = strlen(v85);
-                GameRoutine_109ea80((void*)v129s, (__int64)&f_.v119, 2);
+                game_109ea80((void*)v129s, (__int64)&f_.v119, 2);
                 f_.v129 = v129s[0];
                 f_.v130 = v129s[1];
                 f_.v131 = (_BYTE*)v129s[2];
@@ -898,7 +898,7 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                   f_.v121 = v103;
                   f_.v122 = strlen(v103);
                   result = X8CALL_X0(
-                      __int64, GameRoutine_109ea80((void*)v129s,
+                      __int64, game_109ea80((void*)v129s,
                                                    (__int64)&f_.v119, 2));
                   f_.v129 = v129s[0];
                   f_.v130 = v129s[1];
@@ -929,7 +929,7 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                   f_.v121 = v106;
                   f_.v122 = strlen(v106);
                   result = X8CALL_X0(
-                      __int64, GameRoutine_109ea80((void*)v129s,
+                      __int64, game_109ea80((void*)v129s,
                                                    (__int64)&f_.v119, 2));
                   f_.v129 = v129s[0];
                   f_.v130 = v129s[1];
@@ -960,7 +960,7 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                   f_.v121 = v109;
                   f_.v122 = strlen(v109);
                   result = X8CALL_X0(
-                      __int64, GameRoutine_109ea80((void*)v129s,
+                      __int64, game_109ea80((void*)v129s,
                                                    (__int64)&f_.v119, 2));
                   f_.v129 = v129s[0];
                   f_.v130 = v129s[1];

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
+__int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -18,7 +18,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64* GameData_212cc78[56];
 extern char GameData_1a8e1a1[];
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void WatchingArenaFile_Unknown4();
 __int64 WatchingArenaFile_efe560(__int64 a1, __int16* a2);
 __int64 WatchingArenaFile_efeb20(__int64 a1, __int16* a2);
@@ -58,7 +58,7 @@ void WatchingArenaFile_Unknown4()
       sprintf(v18, GameData_1a8e1a1, *(_QWORD*)(v4 + 8));
       v5 = strlen(v18);
       if (v5 >= 0xFFFFFFFFFFFFFFF7LL) {
-        GameRoutine_60a1d0(v5);
+        String_60a1d0(v5);
       }
       v6 = v5;
       if (v5 >= 0x17) {
@@ -88,7 +88,7 @@ void WatchingArenaFile_Unknown4()
         else {
           v13 = (unsigned __int64)(unsigned __int8)v15_.v15 >> 1;
         }
-        GameRoutine_64dde0(v9, v12, v13);
+        SpineModel_64dde0(v9, v12, v13);
       LABEL_25:
         if ((v15_.v15 & 1) != 0) {
           goto LABEL_26;

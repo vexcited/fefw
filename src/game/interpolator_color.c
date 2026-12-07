@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-float GameRoutine_734120(_QWORD, _QWORD, float, float, float, float);
+float Cursor_734120(_QWORD, _QWORD, float, float, float, float);
 __n128 InterpolatorColor_Unknown2(__int64 a1);
 __int64 InterpolatorColor_Unknown3(__int64 result, long double a2,
                                    long double a3);
@@ -53,7 +53,7 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   }
   else {
     v5 =
-        GameRoutine_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
                            *(float*)(a1 + 32), *(float*)&v3, v1, v2);
     v6 = *(float*)(a1 + 52);
     v2 = *(float*)(a1 + 8);
@@ -63,7 +63,7 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   v15 = v3;
   if (v1 < v2) {
     v7 =
-        GameRoutine_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
                            *(float*)(a1 + 36), v6, v1, v2);
     v2 = *(float*)(a1 + 8);
     v1 = *(float*)(a1 + 12);
@@ -73,7 +73,7 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   v14 = v6;
   if (v1 < v2) {
     v9 =
-        GameRoutine_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
                            *(float*)(a1 + 40), v8, v1, v2);
     v2 = *(float*)(a1 + 8);
     v1 = *(float*)(a1 + 12);
@@ -83,7 +83,7 @@ __n128 InterpolatorColor_Unknown2(__int64 a1)
   if (v1 < v2) {
     v13 = v8;
     v11 =
-        GameRoutine_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
+        Cursor_734120(*(unsigned int*)(a1 + 16), *(unsigned int*)(a1 + 20),
                            *(float*)(a1 + 44), v10, v1, v2);
     v8 = v13;
     v10 = v11;

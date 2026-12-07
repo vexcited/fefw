@@ -9,13 +9,13 @@ __attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
 __int64* game_8224a0(unsigned __int8);
 __int64 GameHr_7e74e0(__int64);
 __int64 GameHr_7e94a0(__int64);
-__int64 GameRoutine_868450(__int64);
+__int64 game_868450(__int64);
 __int64 GameRoutine_90f1e0(__int64, __int64, _DWORD*, char, __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 strchr(const char*, int);
-bool GameRoutine_97dc00(__int64, const char*, const char*, unsigned int);
+bool game_anonymous_97dc00(__int64, const char*, const char*, unsigned int);
 bool game_97e640(unsigned __int8*, const char*, const char*, const char*,
                  unsigned int, char);
 char* game_90f590(__int64, _DWORD*, unsigned int, unsigned int, unsigned int);
@@ -29,9 +29,9 @@ extern __int64 GameData_2233740;
 extern __int64 GameData_2233750;
 extern __int64 GameData_2233760;
 extern __int64 game_GameModeData_instance_;
-long double GameRoutine_bceb90(__int64);
-void GameRoutine_1013ad0(__int64);
-void GameRoutine_1758ae0(__int64, __int64, unsigned int);
+long double game_bceb90(__int64);
+void Field_1013ad0(__int64);
+void game_telop_anonymous_1758ae0(__int64, __int64, unsigned int);
 __int64 game_846d80(__int64 a1);
 __int64 game_90f440(__int64 a1, __int64 a2, unsigned int a3, unsigned int a4,
                     char a5);
@@ -47,7 +47,7 @@ void game_1013d60(__int64 a1, char a2, __int64 a3, __int64 a4, __int64 a5,
 __int64 game_108cfd0(int a1);
 float32x4_t game_1102cc0(__int64 a1, float32x4_t result);
 long double game_14a1af0(__int64 a1);
-__int64 GameRoutine_75d120(__int64, char);
+__int64 GameHr_75d120(__int64, char);
 __int64 Mind_743fc0(__int64, char*);
 __int64 Unit_6cd120(__int64, char, _DWORD*);
 extern _QWORD game_g_shared_system_skills_ptr;
@@ -70,7 +70,7 @@ __int64 game_846d80(__int64 a1)
     if (result != 0 && *(_DWORD*)(result + 32) == 1 &&
         *(_BYTE*)(GameData_21ca2f8 +
                   *(unsigned __int8*)(GameData_21ca2f8 + 24) + 16) != 1) {
-      return GameRoutine_868450(a1);
+      return game_868450(a1);
     }
   }
   return result;
@@ -150,7 +150,7 @@ __int64 game_90f1e0(__int64 a1, __int64 a2, _DWORD* a3, char a4, __int64 a5)
     *(_BYTE*)(v13 + 316) = *(_BYTE*)(a5 + 4);
     *(_BYTE*)(v13 + 20) = 9;
     if ((a4 & 1) == 0) {
-      return GameRoutine_75d120(a1, 1);
+      return GameHr_75d120(a1, 1);
     }
     v20 = v17 & 0xFFF;
     if (v20 != 0) {
@@ -168,7 +168,7 @@ __int64 game_90f1e0(__int64 a1, __int64 a2, _DWORD* a3, char a4, __int64 a5)
           *(unsigned __int8*)(v13 + 12);
     if (v22 == v23) {
       if (WORD2(v22) == 0) {
-        return GameRoutine_75d120(a1, 1);
+        return GameHr_75d120(a1, 1);
       }
     }
     else {
@@ -179,7 +179,7 @@ __int64 game_90f1e0(__int64 a1, __int64 a2, _DWORD* a3, char a4, __int64 a5)
       Unit_6cd120(a2, (_DWORD)v21 != 0, &v29_.v29);
       v13 = *v11;
       if (*(_WORD*)(a2 + 1964) == 0) {
-        return GameRoutine_75d120(a1, 1);
+        return GameHr_75d120(a1, 1);
       }
     }
     v24 = Mind_743fc0(v13, (char*)a2);
@@ -214,7 +214,7 @@ __int64 game_90f1e0(__int64 a1, __int64 a2, _DWORD* a3, char a4, __int64 a5)
         Unit_6cd120(a2, (v28 & 0xFFFF00000000LL) != 0, &v29_.v30);
       }
     }
-    return GameRoutine_75d120(a1, 1);
+    return GameHr_75d120(a1, 1);
   }
   return result;
 }
@@ -361,11 +361,11 @@ bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)
           }
         }
       }
-      return GameRoutine_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
+      return game_anonymous_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
     }
   LABEL_15:
     v12 = *(const char**)(v10 + 32);
-    return GameRoutine_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
+    return game_anonymous_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
   }
   v10 = GameHr_7e74e0(*a2);
   if (v10 != 0) {
@@ -375,10 +375,10 @@ bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)
   if (v11 == 0) {
   LABEL_18:
     v12 = nullptr;
-    return GameRoutine_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
+    return game_anonymous_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
   }
   v12 = *(const char**)(v11 + 40);
-  return GameRoutine_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
+  return game_anonymous_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
 }
 
 bool game_97e2c0(__int64 a1, __int64* a2, unsigned int a3)
@@ -399,11 +399,11 @@ bool game_97e2c0(__int64 a1, __int64* a2, unsigned int a3)
       v7 = *(_QWORD*)(v3 + 392);
       if (v7 != 0) {
         v8 = *(const char**)(v7 + 40);
-        return GameRoutine_97dc00(a1, "MID_SV_ClassChange", v8, a3);
+        return game_anonymous_97dc00(a1, "MID_SV_ClassChange", v8, a3);
       }
     LABEL_8:
       v8 = nullptr;
-      return GameRoutine_97dc00(a1, "MID_SV_ClassChange", v8, a3);
+      return game_anonymous_97dc00(a1, "MID_SV_ClassChange", v8, a3);
     }
     goto LABEL_7;
   }
@@ -415,7 +415,7 @@ bool game_97e2c0(__int64 a1, __int64* a2, unsigned int a3)
   if (v6 != 0) {
   LABEL_7:
     v8 = *(const char**)(v6 + 32);
-    return GameRoutine_97dc00(a1, "MID_SV_ClassChange", v8, a3);
+    return game_anonymous_97dc00(a1, "MID_SV_ClassChange", v8, a3);
   }
   v8 = *(const char**)(v9 + 8);
   if (v8 != nullptr) {
@@ -437,7 +437,7 @@ bool game_97e2c0(__int64 a1, __int64* a2, unsigned int a3)
       }
     }
   }
-  return GameRoutine_97dc00(a1, "MID_SV_ClassChange", v8, a3);
+  return game_anonymous_97dc00(a1, "MID_SV_ClassChange", v8, a3);
 }
 
 float game_e9f200(__int64 result)
@@ -522,7 +522,7 @@ LABEL_18:
 
 void game_1000c00(__int64 a1)
 {
-  GameRoutine_1758ae0(
+  game_telop_anonymous_1758ae0(
       a1, *(_QWORD*)(*(_QWORD*)GameData_212c7a0[0] + 16LL) + 16LL, 4u);
 }
 
@@ -546,7 +546,7 @@ void game_1013d60(__int64 a1, char a2, __int64 a3, __int64 a4, __int64 a5,
                                (*(_DWORD*)(a1 + 8) & 4) != 0);
   game_VariableManager_SetFlag((__int64)&GameData_2233750,
                                (*(_DWORD*)(a1 + 8) & 2) != 0);
-  GameRoutine_1013ad0(a1);
+  Field_1013ad0(a1);
 }
 
 __int64 game_108cfd0(int a1)
@@ -1047,7 +1047,7 @@ LABEL_42:
 
 long double game_14a1af0(__int64 a1)
 {
-  return GameRoutine_bceb90(*(_QWORD*)(**(_QWORD**)a1 + 40LL));
+  return game_bceb90(*(_QWORD*)(**(_QWORD**)a1 + 40LL));
 }
 
 #pragma GCC visibility pop

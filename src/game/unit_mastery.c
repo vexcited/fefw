@@ -25,7 +25,7 @@ __int64 game_UnitMastery_GetMaxJobRank_lambda0_Invoke(__int64 result,
 _QWORD* GameRoutine_7fe910_alt1(_QWORD* result, unsigned __int64, __int64,
                                 __int64, __int64,
                                 __int64) __asm__("GameRoutine_7fe910");
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 memset_alt1(_QWORD, _QWORD, _QWORD) __asm__("memset");
 extern _UNALIGNED_INT64 GameData_21da2ea;
 extern _UNALIGNED_INT64 GameData_21da2f2;
@@ -2887,7 +2887,7 @@ __int64 UnitMastery_7febc0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       }
     }
   }
-  return GameRoutine_2b0((__int64)GameRoutine_7fe8d0,
+  return GameHr_2b0((__int64)GameRoutine_7fe8d0,
                          (__int64)&GameData_21da2e8,
                          (__int64)&GameData_1f50948);
 }

@@ -9,7 +9,7 @@ __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_c05690(_QWORD, _QWORD);
 __int64 GameRoutine_c05d90(void);
 __int64 GameRoutine_c05fb0(_QWORD, _QWORD);
-__int64 GameRoutine_c3b780(void);
+__int64 wld_c3b780(void);
 __int64 GameRoutine_c3d0b0(void);
 __int64 GameRoutine_c3d2d0(_QWORD, _QWORD);
 __int64 GameRoutine_c3da20(void);
@@ -62,7 +62,7 @@ bool GameRoutine_c3dd90_alt1(__int64**, __int64) __asm__("GameRoutine_c3dd90");
 bool GameRoutine_c3e190_alt1(__int64**, __int64) __asm__("GameRoutine_c3e190");
 float GameStringReads_c3cd70_alt2(unsigned int**,
                                   char*) __asm__("GameStringReads_c3cd70");
-void GameRoutine_c3b780_alt1(__int64, __int64**) __asm__("GameRoutine_c3b780");
+void GameRoutine_c3b780_alt1(__int64, __int64**) __asm__("wld_c3b780");
 void GameRoutine_c3dfb0_alt1(__int64*,
                              unsigned __int64) __asm__("GameRoutine_c3dfb0");
 void GameStringReads_c3cf10_alt2(_QWORD*,

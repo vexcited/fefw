@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
-__int64 GameRoutine_97ef20(_QWORD);
-__int64 GameRoutine_97f0c0(_QWORD);
-__int64 GameRoutine_97f300(_QWORD);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
+__int64 GameHr_97ef20(_QWORD);
+__int64 GameHr_97f0c0(_QWORD);
+__int64 GameHr_97f300(_QWORD);
 __int64 ProcList_9bd480(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -25,7 +25,7 @@ void __attribute__((noreturn)) GameRoutine_9829b0(void);
 __int64* game_Tutorial_CreateBind(__int64 a1, __int64* a2);
 __int64 Tutorial_f9a740(__int64 a1, __int64 a2);
 __int64 game_Tutorial_CreateBind_lambda0_Invoke(__int64 a1, __int64* a2);
-__int64 GameRoutine_97f1e0(__int64 result);
+__int64 GameHr_97f1e0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -43,7 +43,7 @@ void __attribute__((noreturn)) GameRoutine_64aa00();
 void __attribute__((noreturn)) String_60a1d0();
 __int64* Tutorial_f9a8c0_alt1(__int64 a1,
                               unsigned __int8 a2) __asm__("Tutorial_f9a8c0");
-__int64 GameRoutine_97f0c0_alt1(__int64 result) __asm__("GameRoutine_97f0c0");
+__int64 GameRoutine_97f0c0_alt1(__int64 result) __asm__("GameHr_97f0c0");
 __int64 ProcList_9bd480_alt1(__int64) __asm__("ProcList_9bd480");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64
@@ -394,14 +394,14 @@ LABEL_26:
   if (v13 == 0) {
     return 0;
   }
-  if ((GameRoutine_97f0c0(v9[3]) & 1) == 0) {
-    if ((GameRoutine_97f300(v13) & 1) != 0) {
-      GameRoutine_97ef20(v13);
+  if ((GameHr_97f0c0(v9[3]) & 1) == 0) {
+    if ((GameHr_97f300(v13) & 1) != 0) {
+      GameHr_97ef20(v13);
     }
     return 0;
   }
   v15 = v13;
-  return GameRoutine_162aea0(a1, &v15);
+  return GameHr_162aea0(a1, &v15);
 }
 
 void Tutorial_f9a8c0(__int64 a1, unsigned __int8 a2)
@@ -476,7 +476,7 @@ void Tutorial_f9a8c0(__int64 a1, unsigned __int8 a2)
   v6 = (__int64*)fw_memory_g_heap_manager_ptr;
   do {
     v8 = *v3;
-    v9 = GameRoutine_97f1e0(*v3);
+    v9 = GameHr_97f1e0(*v3);
     if ((v9 & 1) != 0) {
       v10 = *(const char**)(v8 + 8);
       v11 = strlen_alt1(v10);
@@ -668,7 +668,7 @@ __int64 game_Tutorial_CreateBind_lambda0_Invoke(__int64 a1, __int64* a2)
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *a2;
   v5 = v2;
-  return GameRoutine_162aea0(v3, &v5);
+  return GameHr_162aea0(v3, &v5);
 }
 
 #pragma GCC visibility pop

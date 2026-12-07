@@ -9,7 +9,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 RecommendFile_Unknown4_alt1(__int64 a1) __asm__("RecommendFile_Unknown4");
 __int64 GameRoutine_1306ac0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -22,7 +22,7 @@ RecommendFile_1302360_alt1(PSEUDO_X8 x8_, unsigned __int64 result, int a2,
                            int a3, __int64 a4) __asm__("RecommendFile_1302360");
 __int64 GameHr_1306ac0(__int64 result, _QWORD*, __int64, __int64*, __int64);
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 Resources_66bfc0(unsigned __int64*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

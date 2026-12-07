@@ -9,10 +9,10 @@ __int64 GameReliance_Destructor(_QWORD* a1);
 __int64 GameReliance_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "GameReliance_DeletingDestructor");
 _QWORD* GameRoutine_89d820(float*, unsigned __int64*, __int64, __int64**);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
-__int64 GameRoutine_1a0a680(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_68c910(_QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_68c910(_QWORD, _QWORD);
 __int64 GameRoutine_6e5900(_QWORD, _QWORD);
 __int64 GameRoutine_818500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_8e33a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -104,12 +104,12 @@ __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64
 GameRoutine_1a0a680_alt1(__int64, unsigned __int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a0a680");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -117,7 +117,7 @@ __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 game_map_anonymous_818500(float*, unsigned int*, __int64, _DWORD**);
 int* GameHr_8e33a0(int* result, int*, __int64, __int64, int*, __int64);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_68c910_alt1(__int64, _QWORD*) __asm__("GameRoutine_68c910");
+void GameRoutine_68c910_alt1(__int64, _QWORD*) __asm__("GameHr_68c910");
 void GameRoutine_6e5900_alt1(__int64*, _DWORD*) __asm__("GameRoutine_6e5900");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");

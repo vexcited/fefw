@@ -9,8 +9,8 @@ __int64 GameRecord_Destructor(_QWORD* a1);
 __int64 GameRecord_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "GameRecord_DeletingDestructor");
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_99c720(char*, __int64);
-__int64 GameRoutine_99d110(char*, __int64);
+__int64 GameHr_99c720(char*, __int64);
+__int64 GameHr_99d110(char*, __int64);
 __int64 GameRoutine_9a0e40(_QWORD, _QWORD);
 __int64 GameRoutine_9a10e0(_QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
@@ -28,7 +28,7 @@ __int64 GameRoutine_6e5c80(_QWORD);
 __int64 GameRoutine_6e5dc0(_QWORD);
 __int64 GameRoutine_71de40(_QWORD);
 __int64 GameRoutine_8f57c0(_QWORD);
-__int64 GameRoutine_97b9e0(_QWORD, _QWORD);
+__int64 GameHr_97b9e0(_QWORD, _QWORD);
 __int64 GameRoutine_99cb20(_QWORD);
 __int64 GameRoutine_99cc60(_QWORD);
 __int64 GameRoutine_99cda0(_QWORD);
@@ -52,7 +52,7 @@ __int64* GameRoutine_99fdc0(__int64* result, int, _QWORD*);
 __int64* GameVariable_82e5c0(unsigned __int8);
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_9a10e0_alt2(__int64*,
                                 __int64) __asm__("GameRoutine_9a10e0");
 __int64 GameRoutine_9a1400(__int64 result, __int64, __int64, __int64*, __int64);
@@ -88,7 +88,7 @@ __int64 GameRoutine_6e5dc0_alt1(__int64) __asm__("GameRoutine_6e5dc0");
 __int64 GameRoutine_71de40_alt1(__int64) __asm__("GameRoutine_71de40");
 __int64 GameRoutine_8f57c0_alt1(__int64) __asm__("GameRoutine_8f57c0");
 __int64 GameRoutine_97b9e0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_97b9e0");
+                                __int64) __asm__("GameHr_97b9e0");
 __int64 GameRoutine_99cb20_alt1(__int64) __asm__("GameRoutine_99cb20");
 __int64 GameRoutine_99cc60_alt1(__int64) __asm__("GameRoutine_99cc60");
 __int64 GameRoutine_99cda0_alt1(__int64) __asm__("GameRoutine_99cda0");
@@ -102,7 +102,7 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 GameHr_9a1400(__int64 result, __int64, __int64, __int64*, __int64);
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void GameHr_99fdc0(_QWORD*, int, _QWORD*);
 void GameRecord_DeletingDestructor(_QWORD* a1);
@@ -1199,7 +1199,7 @@ __int64 GameRecord_99e460(__int64 a1, __int64 a2)
     *(_BYTE*)(*(_QWORD*)(a2 + 8) + v11) = BYTE1(v9);
     v12 = *(char**)(a1 + 16);
     for (i = *(char**)(a1 + 24); v12 != i; v12 += 96) {
-      GameRoutine_99c720(v12, a2);
+      GameHr_99c720(v12, a2);
     }
     v14 = *(int*)(a2 + 20);
     v15 = *(_QWORD*)(a1 + 64);
@@ -1209,7 +1209,7 @@ __int64 GameRecord_99e460(__int64 a1, __int64 a2)
     *(_DWORD*)(a2 + 20) = v16 + 1;
     *(_BYTE*)(*(_QWORD*)(a2 + 8) + v16) = BYTE1(v15);
     for (j = *(char**)(a1 + 56); j != nullptr; j = *(char**)j) {
-      GameRoutine_99d110(j + 24, a2);
+      GameHr_99d110(j + 24, a2);
     }
   }
   return (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a2 + 8LL))(a2, 0);

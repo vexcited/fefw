@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_65d6c0(_QWORD);
+__int64 GameHr_65d6c0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1fa6750[])();
 extern __int64 (*game_GameSaveData_vtable[])();
@@ -28,10 +28,10 @@ _QWORD* GameSaveData_Destructor(_QWORD* result)
   if (GameData_21eea58 == 0) {
     goto LABEL_15;
   }
-  GameRoutine_65d6c0(GameData_21eea58 + 592);
-  GameRoutine_65d6c0(v2 + 464);
-  GameRoutine_65d6c0(v2 + 336);
-  GameRoutine_65d6c0(v2 + 208);
+  GameHr_65d6c0(GameData_21eea58 + 592);
+  GameHr_65d6c0(v2 + 464);
+  GameHr_65d6c0(v2 + 336);
+  GameHr_65d6c0(v2 + 208);
   v3 = *(_QWORD**)(v2 + 80);
   if (v3 == (_QWORD*)(v2 + 48)) {
     v4 = 32;

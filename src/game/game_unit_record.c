@@ -8,7 +8,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 GameUnitRecord_Destructor(_QWORD* a1);
 __int64 GameUnitRecord_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "GameUnitRecord_DeletingDestructor");
-__int64 GameRoutine_130ab20(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_130ab20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_130c5c0(_QWORD, _QWORD);
 __int64 GameRoutine_130c860(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6e5c80(_QWORD);
@@ -38,7 +38,7 @@ _QWORD*
 game_UnitPool_Find_6ead60_alt1(__int64*,
                                int*) __asm__("game_UnitPool_Find_6ead60");
 __int64 GameRoutine_130ab20_alt1(__int64*, __int64,
-                                 __int64*) __asm__("GameRoutine_130ab20");
+                                 __int64*) __asm__("GameHr_130ab20");
 float* GameUnitRecord_130c860_alt1(float* result, unsigned __int64*, __int64*,
                                    __int64*) __asm__("GameUnitRecord_130c860");
 void __attribute__((noreturn))

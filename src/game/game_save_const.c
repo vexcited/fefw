@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameConst_7f97f0(_QWORD);
-__int64 GameRoutine_82e5c0(_QWORD);
+__int64 GameVariable_82e5c0(_QWORD);
 __int64 GameRoutine_9a28e0(_QWORD);
 __int64 SideStoryFile_12ae4c0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -292,7 +292,7 @@ __int64 game_GameSaveConst_Header_Commit_lambda0_Invoke(__int64 a1,
 
   v2 = *a2;
   v3 = *(_QWORD*)(a1 + 8);
-  v4 = (_QWORD*)GameRoutine_82e5c0(*a2);
+  v4 = (_QWORD*)GameVariable_82e5c0(*a2);
   if (*v4 != 0 && game_GameModeData_instance_ != 0) {
     v5 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v4);

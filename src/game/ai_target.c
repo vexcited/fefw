@@ -10,8 +10,8 @@ extern int GameData_2240790;
 __int64 AITarget_Destructor_alt1(__int64 result) __asm__("AITarget_Destructor");
 __int64 AITarget_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "AITarget_DeletingDestructor");
-__int64 GameRoutine_844950(_QWORD, _QWORD);
-__int64 GameRoutine_8450e0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_844950(_QWORD, _QWORD);
+__int64 game_8450e0(_QWORD, _QWORD, _QWORD);
 __int64 AITarget_Destructor_1274380_alt1(__int64 result) __asm__(
     "AITarget_Destructor_1274380");
 __int64 game_AITarget_EnumerateAssist_lambda0_Invoke(__int64 result,
@@ -45,7 +45,7 @@ void AITarget_Destructor(_QWORD* a1);
 void AITarget_DeletingDestructor(_QWORD* a1);
 void AITarget_Destructor_1274380(_QWORD* a1);
 __int64* GameHr_845560(__int64* result);
-__int64 GameRoutine_845bc0(__int64, __int64);
+__int64 GameHr_845bc0(__int64, __int64);
 __int64 ITarget_775580(__int64 (**)(), char*, _QWORD*);
 extern __int64 (*GameData_201f3f8[])();
 extern __int64* GameData_212c878[6];
@@ -1527,7 +1527,7 @@ LABEL_44:
     }
     if (v33 == nullptr) {
     LABEL_65:
-      v35 = GameRoutine_845bc0(a1 + 12408, a1);
+      v35 = GameHr_845bc0(a1 + 12408, a1);
       if (v31 == 0) {
         return v35 & 1;
       }
@@ -1635,9 +1635,9 @@ __int64 game_AITarget_EnumerateAssist_lambda0_Invoke(__int64 result, __int64 a2)
   if (((v2 >> *(_DWORD*)(result + 16)) & 1) != 0) {
     v3 = *(_QWORD*)(result + 8);
     *(_DWORD*)(v3 + 12400) |= v2;
-    v5 = GameRoutine_8450e0(v3 + 64, (unsigned int)*(char*)(a2 + 1),
+    v5 = game_8450e0(v3 + 64, (unsigned int)*(char*)(a2 + 1),
                             (unsigned int)*(char*)(a2 + 2));
-    return GameRoutine_844950(v5, a2);
+    return GameHr_844950(v5, a2);
   }
   return result;
 }
@@ -1649,9 +1649,9 @@ __int64 game_AITarget_EnumerateSub_lambda0_Invoke(__int64 a1, __int64 a2)
 
   v2 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(v2 + 24744) |= *(_DWORD*)(a2 + 8);
-  v4 = GameRoutine_8450e0(v2 + 12408, (unsigned int)*(char*)(a2 + 1),
+  v4 = game_8450e0(v2 + 12408, (unsigned int)*(char*)(a2 + 1),
                           (unsigned int)*(char*)(a2 + 2));
-  return GameRoutine_844950(v4, a2);
+  return GameHr_844950(v4, a2);
 }
 
 #pragma GCC visibility pop

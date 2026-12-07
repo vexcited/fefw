@@ -11,7 +11,7 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 GameData_212d270;
 extern int* GameData_212deb0;
 extern int GameData_21f4cb0;
-float GameRoutine_5eaef0(__int64, float32x4_t*, float, float, float, float);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __attribute__((swiftcall)) void game_edf510(PSEUDO_X8 x8_, __int64 a1);
@@ -99,7 +99,7 @@ __attribute__((swiftcall)) void game_edf510(PSEUDO_X8 x8_, __int64 a1)
   v18[1] = vreinterpretq_f32_u32(vbicq_u32(vreinterpretq_u32_f32(v10), v17));
   v18[2] = vreinterpretq_f32_u32(vbicq_u32(vreinterpretq_u32_f32(v11), v17));
   v18[3] = vreinterpretq_f32_u32(vbicq_u32(vreinterpretq_u32_f32(v16), v17));
-  GameRoutine_5eaef0(v1, v18, v2, v3, v4, v5);
+  game_5eaef0(v1, v18, v2, v3, v4, v5);
 }
 
 float game_111d7a0()

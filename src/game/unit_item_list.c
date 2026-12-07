@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_65f240(_QWORD, _QWORD);
-__int64 GameRoutine_65f570(_QWORD, _QWORD);
+__int64 GameHr_65f240(_QWORD, _QWORD);
+__int64 GameHr_65f570(_QWORD, _QWORD);
 __int64 GameRoutine_713120(_WORD*, __int64, __int64, char);
 __int64 game_HasActiveSkill_843420(_QWORD, __int64);
 __int64 game_UnitItem_Deserialize(_QWORD, _QWORD);
@@ -526,14 +526,14 @@ __int64 UnitItemList_713600(unsigned __int16* a1, __int64 a2)
         v24 = *(_QWORD*)(a2 + 8);
         if (v22 == v23) {
           *(_BYTE*)(v24 + v21) = 65;
-          GameRoutine_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
+          GameHr_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
                                             8LL * *(unsigned __int16*)v19));
         }
         else {
           *(_BYTE*)(v24 + v21) = 97;
-          GameRoutine_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
+          GameHr_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
                                             8LL * *(unsigned __int16*)v19));
-          GameRoutine_65f240(a2, *v19);
+          GameHr_65f240(a2, *v19);
         }
       }
       else {
@@ -556,14 +556,14 @@ __int64 UnitItemList_713600(unsigned __int16* a1, __int64 a2)
         v30 = *(_QWORD*)(a2 + 8);
         if (v28 == v29) {
           *(_BYTE*)(v30 + v27) = 65;
-          GameRoutine_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
+          GameHr_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
                                             8LL * *(unsigned __int16*)v25));
         }
         else {
           *(_BYTE*)(v30 + v27) = 97;
-          GameRoutine_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
+          GameHr_65f570(a2, *(_QWORD*)(*(_QWORD*)(*v18 + 64) +
                                             8LL * *(unsigned __int16*)v25));
-          GameRoutine_65f240(a2, *v25);
+          GameHr_65f240(a2, *v25);
         }
       }
       else {

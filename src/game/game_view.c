@@ -3,12 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Components_a88b20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7c50c0();
+__int64 GameHr_7c50c0();
 __int64 GameRoutine_81d880(_QWORD);
 __int64 GameRoutine_a292c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a95ff0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a961a0(_QWORD, _QWORD);
-__int64 GameRoutine_b87160(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a95ff0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_a961a0(_QWORD, _QWORD);
+__int64 GameHr_b87160(_QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
@@ -56,11 +56,11 @@ _QWORD* Components_a88b20_alt1(_QWORD* result, int, char,
                                __int64) __asm__("Components_a88b20");
 _QWORD* snd_a292c0(__int64, unsigned int, char);
 __int64 GameRoutine_a95ff0_alt1(__int64 result, unsigned __int64, char, __int64,
-                                char) __asm__("GameRoutine_a95ff0");
+                                char) __asm__("GameHr_a95ff0");
 __int64 GameRoutine_a961a0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_a961a0");
+                                __int64) __asm__("GameHr_a961a0");
 __int64 GameRoutine_b87160_alt1(__int64 result, char,
-                                unsigned int) __asm__("GameRoutine_b87160");
+                                unsigned int) __asm__("GameHr_b87160");
 __int64 UnitActor_81d880(__int64);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -467,7 +467,7 @@ LABEL_80:
     }
   }
   else {
-    GameRoutine_7c50c0();
+    GameHr_7c50c0();
   }
   v50 = GameData_21d92e0;
   v52 = GameData_21d92e0 == 1 || GameData_21d92e0 == 6;

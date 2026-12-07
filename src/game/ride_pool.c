@@ -12,7 +12,7 @@ __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_7d6200(_QWORD, _QWORD);
 __int64 GameRoutine_876a40(_QWORD*, _QWORD*);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
-__int64 GameRoutine_9331a0(__int64, __int64);
+__int64 Unit_9331a0(__int64, __int64);
 __int64 GameRoutine_93ce60(_QWORD, _QWORD);
 __int64 GameRoutine_93ce60_alt1(__int64*, __int64,
                                 unsigned int) __asm__("GameRoutine_93ce60");
@@ -55,9 +55,9 @@ extern __int64* GameData_212c8b0[11];
 extern __int64* GameData_212d6d0;
 extern char GameData_21f42c0;
 extern int GameData_21f42c4;
-__attribute__((swiftcall)) void GameRoutine_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
-unsigned __int8* GameRoutine_932ec0(unsigned __int8* result, __int64);
+unsigned __int8* GameHr_932ec0(unsigned __int8* result, __int64);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 __int64 RidePool_93bb80_alt1(__int64 a1) __asm__("RidePool_93bb80");
 __int64 RidePool_93bf20_alt1(__int64* a1) __asm__("RidePool_93bf20");
@@ -670,7 +670,7 @@ LABEL_36:
     return UnitHeroes_6d2b90(a2, *(_QWORD*)(v3 + 120) + (v18 << 6));
   }
 LABEL_38:
-  GameRoutine_93c6a0((void*)(&v19), v3, a2 + 1880, 0, 1);
+  game_93c6a0((void*)(&v19), v3, a2 + 1880, 0, 1);
   if (v19 < 0) {
     return UnitHeroes_6d2b90(a2, GameData_212c8b0[0]);
   }
@@ -1386,7 +1386,7 @@ __int64 RidePool_93d360(__int64 a1, __int64 a2)
       *(_DWORD*)(a2 + 20) = v10 + 1;
       *(_BYTE*)(*(_QWORD*)(a2 + 8) + v10) = 0;
       do {
-        GameRoutine_932ec0((unsigned __int8*)(*(_QWORD*)(a1 + 120) + v9), a2);
+        GameHr_932ec0((unsigned __int8*)(*(_QWORD*)(a1 + 120) + v9), a2);
         --v8;
         v9 += 64;
       } while (v8 != 0);
@@ -1436,7 +1436,7 @@ __int64 RidePool_93d4a0(__int64* a1, __int64 a2)
         v9 = v7;
       }
       do {
-        GameRoutine_9331a0(a1[15] + v8, a2);
+        Unit_9331a0(a1[15] + v8, a2);
         --v9;
         v8 += 64;
       } while (v9 != 0);

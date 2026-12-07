@@ -22,7 +22,7 @@ extern __int64 GameData_21c9b60;
 extern __int64 GameData_21c9b70;
 extern __int64 GameData_21c9bd0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_68c910(__int64, _QWORD*);
+void GameHr_68c910(__int64, _QWORD*);
 void GameRoutine_696f40(__int64, unsigned int, __int64);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_693e60();
@@ -805,7 +805,7 @@ LABEL_99:
       v49 = v126 + 1;
     } while (v126 + 1 != v125);
   }
-  GameRoutine_68c910((__int64)&GameData_21c9b60, GameData_21c9b68);
+  GameHr_68c910((__int64)&GameData_21c9b60, GameData_21c9b68);
   GameData_21c9b70 = 0;
   GameData_21c9b60 = (__int64)&GameData_21c9b68;
   GameData_21c9b68 = nullptr;

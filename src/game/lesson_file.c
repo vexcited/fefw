@@ -14,7 +14,7 @@ __int64 game_HashString(_QWORD);
 extern __int64 game_GameModeData_instance_;
 unsigned __int64 game_LessonFile_GetCompleteCount_lambda0_Invoke(__int64 a1,
                                                                  __int64 a2);
-_QWORD* GameRoutine_145bec0(_QWORD*, __int64*);
+_QWORD* GameHr_145bec0(_QWORD*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 std___1___hash_memory(_QWORD, _QWORD);
@@ -206,7 +206,7 @@ LABEL_25:
         goto LABEL_29;
       }
       v79 = *(_QWORD*)(v19 + 8);
-      v20 = GameRoutine_145bec0(v15, &v79);
+      v20 = GameHr_145bec0(v15, &v79);
       if (v20 != nullptr) {
         goto LABEL_128;
       }

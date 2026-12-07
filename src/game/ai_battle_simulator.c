@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_11fbb20(_QWORD);
+__int64 GameHr_11fbb20(_QWORD);
 __int64 GameRoutine_11fbe50(_QWORD, _QWORD);
 __int64 GameRoutine_11fc090(_QWORD, _QWORD);
 __int64 GameRoutine_11fc220(_QWORD);
-__int64 GameRoutine_128df90(_QWORD, _QWORD);
-__int64 GameRoutine_128e230(_QWORD, _QWORD);
+__int64 game_128df90(_QWORD, _QWORD);
+__int64 AiInterferenceSimulator_128e230(_QWORD, _QWORD);
 __int64 AIBattleSimulator_Destructor(__int64 a1, __int64 a2);
-__int64 GameRoutine_11fc720(_QWORD, _QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_7a3220(_QWORD);
+__int64 game_11fc720(_QWORD, _QWORD, _QWORD, _QWORD, float);
+__int64 GameHr_7a3220(_QWORD);
 extern _QWORD GameData_1b016c8[4];
 float AiBattleSimulator_11fc090(__int64 a1, unsigned int a2);
 __int64 BattleInfo_79c520(__int64);
@@ -30,9 +30,9 @@ __int64 AIBattleSimulator_11fd3e0(__int64 a1, int a2, __int64 a3, __int64 a4);
 
 __int64 AIBattleSimulator_Destructor(__int64 a1, __int64 a2)
 {
-  GameRoutine_128df90(a1, a2);
-  GameRoutine_128e230(a1, a2);
-  GameRoutine_11fbb20(a1);
+  game_128df90(a1, a2);
+  AiInterferenceSimulator_128e230(a1, a2);
+  GameHr_11fbb20(a1);
   GameRoutine_11fbe50(a1, 0);
   GameRoutine_11fbe50(a1, 1);
   GameRoutine_11fc090(a1, 0);
@@ -218,9 +218,9 @@ float AiBattleSimulator_11fc090(__int64 a1, unsigned int a2)
   v7[2047] = 0;
   v7[2046] = 0;
   v7[2045] = 0;
-  if ((int)GameRoutine_7a3220(v5) >= 1 &&
+  if ((int)GameHr_7a3220(v5) >= 1 &&
       (*(_BYTE*)(a1 + 24LL * (int)a2 + 16292) & 1) == 0) {
-    GameRoutine_11fc720(a1, a2, 0, *(unsigned int*)(v4 + v6), 1.0);
+    game_11fc720(a1, a2, 0, *(unsigned int*)(v4 + v6), 1.0);
     v9 = (float*)(a1 + 16360 + 80LL * (int)a2);
     v10 = *v9 + v9[1];
     v11 = v10 + v9[2];

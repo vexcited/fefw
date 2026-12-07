@@ -27,8 +27,8 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* GameRoutine_9f1800(__int64* result, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* game_9e68c0(unsigned __int8);
-__int64 GameRoutine_65bed0(__int64*, __int64);
-__int64 GameRoutine_9f9420(unsigned __int8*, _BYTE**);
+__int64 GameHr_65bed0(__int64*, __int64);
+__int64 game_9f9420(unsigned __int8*, _BYTE**);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_HashString(__int64 result);
@@ -69,7 +69,7 @@ RecallCategoryFile_Unknown4_alt1() __asm__("RecallCategoryFile_Unknown4");
 __int64
 RecallCategoryFile_Unknown5_alt1() __asm__("RecallCategoryFile_Unknown5");
 __int64 GameRoutine_65bed0_alt1(__int64*,
-                                const char*) __asm__("GameRoutine_65bed0");
+                                const char*) __asm__("GameHr_65bed0");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64
@@ -658,7 +658,7 @@ void RecallCategoryFile_Unknown4()
                 LABEL_83:
                   v265[0] = *((_BYTE*)v54 + 24);
                   v271_.v271 = v265;
-                  v41 = GameRoutine_9f9420(v265, &v271_.v271);
+                  v41 = game_9f9420(v265, &v271_.v271);
                   *(_QWORD*)(v41 + 32) = *(_QWORD*)(v41 + 24);
                   goto LABEL_84;
                 }
@@ -689,7 +689,7 @@ void RecallCategoryFile_Unknown4()
       goto LABEL_84;
     }
     v271_.v271 = v265;
-    v48 = (_QWORD*)GameRoutine_9f9420(v265, &v271_.v271);
+    v48 = (_QWORD*)game_9f9420(v265, &v271_.v271);
     v50 = (unsigned __int64**)v48[4];
     v49 = v48[5];
     v51 = v48;

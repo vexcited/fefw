@@ -8,7 +8,7 @@ __int64 AIOrder_11eeb10(__int64 a1);
 __int64 AIOrder_11eeb40(__int64 a1);
 __int64 AIOrder_11eeb70(__int64 a1);
 __int64 AIDeploy_1274f90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_11ed500(void);
+__int64 GameHr_11ed500(void);
 __int64 game_11f30c0(__int64, unsigned __int16*, char);
 __int64 game_11f5140(_QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -1393,7 +1393,7 @@ __int64 AIOrder_11edea0(__int64 a1)
   int v74;
   int v75;
 
-  result = GameRoutine_11ed500();
+  result = GameHr_11ed500();
   v3 = GameData_212ce90[0];
   v4 = *(_QWORD*)(*(_QWORD*)(GameData_21ca310 + 56) +
                   24LL * *(unsigned __int8*)(*GameData_212ce90[0] + 24) +

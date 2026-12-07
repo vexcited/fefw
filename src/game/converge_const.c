@@ -14,7 +14,7 @@ extern __int64 game_TransporterConst_List_instance_;
 extern __int64* GameData_212c878[6];
 __attribute__((swiftcall)) void GameRoutine_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__attribute__((swiftcall)) void GameRoutine_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
 struct PseudoSret GameRoutine_93e420(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
@@ -32,10 +32,10 @@ __int64 game_ConvergeConst_Part3ItemAdjuster_CheckBeforeCommit_lambda1_Invoke(
 __int64 ConvergeConst_8e68e0_alt1(_QWORD, _QWORD,
                                   _QWORD) __asm__("ConvergeConst_8e68e0");
 __int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c6da0(_QWORD);
+__int64 GameHr_6c6da0(_QWORD);
 __int64 GameRoutine_6c6ec0(_QWORD);
-__int64 GameRoutine_89b900(_QWORD);
-__int64 GameRoutine_8e7080(_QWORD);
+__int64 GameHr_89b900(_QWORD);
+__int64 GameHr_8e7080(_QWORD);
 __int64 GameRoutine_8f7120(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
@@ -76,12 +76,12 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8, __int64 result,
                                       unsigned __int16*, __int64);
 __int64 ConvergeConst_8e68e0_alt2(unsigned __int8, __int64,
                                   __int64) __asm__("ConvergeConst_8e68e0");
-__int64 GameRoutine_89aac0(_QWORD*, _QWORD*);
+__int64 GameHr_89aac0(_QWORD*, _QWORD*);
 __int64 LegionPool_938ca0(__int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_GetHero_alt1(unsigned __int8) __asm__("game_GetHero");
 __int64 game_HashString(__int64 result);
-char* GameRoutine_89d1e0(unsigned __int64);
+char* game_TransporterConst_List_Impl_UpdateMerge(unsigned __int64);
 extern _QWORD GameData_1f9cbe8[10];
 extern __int64 (*GameData_1fac7c0[])();
 extern __int64 (*GameData_1fac850[])();
@@ -100,9 +100,9 @@ __attribute__((swiftcall)) void
 RidePool_93c6a0(PSEUDO_X8, __int64, unsigned __int8*, __int64, char);
 __attribute__((swiftcall)) void RidePool_93e420(PSEUDO_X8, __int64 result,
                                                 unsigned int, __int64);
-__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameRoutine_6c6da0");
+__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 GameRoutine_8e7080_alt1(__int64,
-                                unsigned int) __asm__("GameRoutine_8e7080");
+                                unsigned int) __asm__("GameHr_8e7080");
 __int64 RidePool_93cd60_alt1(_QWORD*, __int64) __asm__("RidePool_93cd60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -113,7 +113,7 @@ __int64 game_UnitItemList_Sort_alt1(__int64, unsigned int,
                                     int) __asm__("game_UnitItemList_Sort");
 __int64
 game_Unit_EquipFirstWeapon_alt1(__int64) __asm__("game_Unit_EquipFirstWeapon");
-void GameRoutine_89b900_alt1(__int64) __asm__("GameRoutine_89b900");
+void GameRoutine_89b900_alt1(__int64) __asm__("GameHr_89b900");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_ConvergeConst_Part3ItemAdjuster_CheckAndAdjustAfterCommit(
@@ -124,7 +124,7 @@ __attribute__((swiftcall)) void game_UnitUtil_UniqueMap_Commit_89abc0_alt1(
     PSEUDO_X8, __int64, unsigned __int16*,
     int) __asm__("game_UnitUtil_UniqueMap_Commit_89abc0");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void GameRoutine_89d1e0_alt1(__int64) __asm__("GameRoutine_89d1e0");
+void GameRoutine_89d1e0_alt1(__int64) __asm__("game_TransporterConst_List_Impl_UpdateMerge");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 ConvergeConst_8e68e0(unsigned __int8 a1, __int64 a2, __int64 a3);
@@ -1067,7 +1067,7 @@ _QWORD* game_ConvergeConst_Depository_Clone_lambda2_Invoke(__int64 a1,
   __int64 v3;
 
   return X8CALL_X0(_QWORD*,
-                   GameRoutine_93c6a0((void*)(&v3),
+                   game_93c6a0((void*)(&v3),
                                       *(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL), a2,
                                       0, 1));
 }
@@ -1095,7 +1095,7 @@ void game_ConvergeConst_Depository_Merge_lambda0_Invoke(__int64 a1, __int64 a2)
        0x34) == 0) {
     v5 = v2;
     v6 = *(_QWORD**)(*(_QWORD*)(a1 + 8) + 8LL);
-    v7 = GameRoutine_89aac0(v6, v2);
+    v7 = GameHr_89aac0(v6, v2);
     if (v7 == -1 || *(_WORD*)(v6[1] + 12LL * v7 + 2) == 0) {
       game_UnitUtil_UniqueMap_Commit_89abc0_alt1((void*)((__int64)v8_.v8),
                                                  (__int64)v6, v5, 1);

@@ -9,7 +9,7 @@ unsigned __int128 GameRoutine_a12920(float*, unsigned __int64*, __int64*,
 _QWORD* GameRoutine_a12ee0(__int64, unsigned __int64, __int64*);
 __attribute__((swiftcall)) void Manager_66c4e0(PSEUDO_X8, unsigned __int8*);
 __int64* GameRoutine_60e940(__int64, unsigned __int64, int*);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_60f380(float*, int*, int*, _QWORD*);
 __int64 GameRoutine_a130e0(__int64 result, __int64*, __int64, __int64*,
                            __int64);
@@ -33,7 +33,7 @@ void __attribute__((noreturn)) String_60a1d0();
 bool ReplacementFile_a11400_alt1(__int64 a1, __int64 a2, __int64 a3,
                                  int a4) __asm__("ReplacementFile_a11400");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64
 hub_AcquireTableResource_alt1(_QWORD*,
                               const char*) __asm__("hub_AcquireTableResource");

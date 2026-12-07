@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6ed500();
 __int64 GameRoutine_6f1340(void);
 __int64 GameRoutine_6f2440(_QWORD, _QWORD);
@@ -905,7 +905,7 @@ LABEL_173:
               GameData_21ca320 = 0;
               GameData_21ca328 = 0;
               GameData_21ca318 = 0;
-              GameRoutine_2b0((__int64)GameRoutine_6ed500,
+              GameHr_2b0((__int64)GameRoutine_6ed500,
                               (__int64)&GameData_21ca318,
                               (__int64)&GameData_1f50948);
               __cxa_guard_release_alt1((__int64)&GameData_21ca350);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_715440(_QWORD);
+__int64 GameHr_715440(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -12,7 +12,7 @@ void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_925790(void);
 __int64 CookingFile_9249e0_alt1(__int64 result,
                                 char a2) __asm__("CookingFile_9249e0");
-__int64 GameRoutine_715440_alt1() __asm__("GameRoutine_715440");
+__int64 GameRoutine_715440_alt1() __asm__("GameHr_715440");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

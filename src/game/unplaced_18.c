@@ -6,9 +6,9 @@
 
 _QWORD* GameRoutine_17db4d0(__int64*, _QWORD*);
 __attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, int*);
-__int64 GameRoutine_1b0(unsigned __int64);
+__int64 game_1b0(unsigned __int64);
 __int64 GameRoutine_20(void);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameRoutine_55b720(__int64);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 __nnmusl_init_dso(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -79,7 +79,7 @@ extern int GameData_2266110;
 extern int GameData_2266118;
 void __attribute__((noreturn)) GameRoutine_1918370();
 void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_65c760();
+void __attribute__((noreturn)) GameHr_65c760();
 void nn_detail_UnexpectedDefaultImpl();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_40();
@@ -122,7 +122,7 @@ __int64 game_40()
     if (GameData_1f50000 < (__int64 (**)(void))&GameData_1f50948) {
       v1 = GameData_1f50000;
       do {
-        result = GameRoutine_1b0((unsigned __int64)v1++);
+        result = game_1b0((unsigned __int64)v1++);
       } while (v1 < (__int64 (**)(void))&GameData_1f50948);
     }
   }
@@ -2385,7 +2385,7 @@ float32x4_t game_bcfba0(float32x4_t* a1)
 
 __int64 game_17d2720()
 {
-  GameRoutine_2b0((__int64)GameRoutine_9b8480, (__int64)&GameData_2265a08,
+  GameHr_2b0((__int64)GameRoutine_9b8480, (__int64)&GameData_2265a08,
                   (__int64)&GameData_1f50948);
   GameData_2265a38 = 0;
   GameData_2265a18 = 0;
@@ -2400,7 +2400,7 @@ __int64 game_17d2720()
   GameData_2265a68 = 1065353216;
   GameData_2265a70 = 0;
   GameData_2265a78 = 0;
-  return GameRoutine_2b0((__int64)GameData_212d888, (__int64)&GameData_2265a18,
+  return GameHr_2b0((__int64)GameData_212d888, (__int64)&GameData_2265a18,
                          (__int64)&GameData_1f50948);
 }
 
@@ -2670,7 +2670,7 @@ void game_1917b30(_QWORD* a1, __int64 a2)
   v25 = ((__int64)v21 - v23) >> 3;
   v26 = v25 + 1;
   if ((unsigned __int64)(v25 + 1) >> 61 != 0) {
-    GameRoutine_65c760();
+    GameHr_65c760();
   }
   v27 = v20 - v23;
   if (v27 >> 2 > v26) {
@@ -2829,7 +2829,7 @@ void game_1917d70(_QWORD* a1, __int64 a2)
   v25 = ((__int64)v21 - v23) >> 3;
   v26 = v25 + 1;
   if ((unsigned __int64)(v25 + 1) >> 61 != 0) {
-    GameRoutine_65c760();
+    GameHr_65c760();
   }
   v27 = v20 - v23;
   if (v27 >> 2 > v26) {

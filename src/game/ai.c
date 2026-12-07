@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_11ef240(_QWORD);
+__int64 GameHr_11ef240(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_2017b38[])();
 extern __int64 GameData_21d9188;
@@ -15,11 +15,11 @@ __int64 AIThink_121cc50(_QWORD, _QWORD);
 __int64 AIThink_1220420(_QWORD, _QWORD, _QWORD);
 __int64 AIThink_12205f0(_QWORD, _QWORD);
 __int64 AIThink_12a9b20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_11f04d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_11f1960(_QWORD, _QWORD);
-__int64 GameRoutine_121d8a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_12aa9b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_12aab80(_QWORD, _QWORD);
+__int64 GameHr_11f04d0(_QWORD, _QWORD, _QWORD);
+__int64 game_11f1960(_QWORD, _QWORD);
+__int64 game_121d8a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_12aa9b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_12aab80(_QWORD, _QWORD);
 __int64 IDeploy_748f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 IRoute_750a00(_QWORD);
 __int64 Mind_743dc0(_QWORD);
@@ -48,15 +48,15 @@ __int64 AIThink_1220420_alt1(__int64, __int64, char) __asm__("AIThink_1220420");
 __int64 AIThink_12205f0_alt1(__int64, __int64) __asm__("AIThink_12205f0");
 __int64 AIThink_12a9b20_alt1(__int64, __int64, char) __asm__("AIThink_12a9b20");
 __int64 GameRoutine_11f04d0_alt1(__int64, __int64,
-                                 char) __asm__("GameRoutine_11f04d0");
+                                 char) __asm__("GameHr_11f04d0");
 __int64 GameRoutine_11f1960_alt1(__int64 result,
-                                 __int64) __asm__("GameRoutine_11f1960");
+                                 __int64) __asm__("game_11f1960");
 __int64 GameRoutine_121d8a0_alt1(_QWORD*, __int64,
-                                 char) __asm__("GameRoutine_121d8a0");
+                                 char) __asm__("game_121d8a0");
 __int64 GameRoutine_12aa9b0_alt1(__int64, __int64,
-                                 char) __asm__("GameRoutine_12aa9b0");
+                                 char) __asm__("GameHr_12aa9b0");
 __int64 GameRoutine_12aab80_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_12aab80");
+                                 __int64) __asm__("GameHr_12aab80");
 __int64 IDeploy_748f80_alt1(__int64, __int64, unsigned int, unsigned int, int,
                             unsigned int*) __asm__("IDeploy_748f80");
 __int64 IRoute_750a00_alt1(__int64, int, int) __asm__("IRoute_750a00");
@@ -79,7 +79,7 @@ __int64 AI_Destructor(__int64 result)
   v2 = (_QWORD*)result;
   v3 = fw_memory_g_heap_manager_ptr;
   if (v1 != 0) {
-    GameRoutine_11ef240(v1);
+    GameHr_11ef240(v1);
     v4 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v4 = 56;
@@ -116,7 +116,7 @@ __int64 AI_DeletingDestructor(_QWORD* a1)
   a1[2] = 0;
   v3 = fw_memory_g_heap_manager_ptr;
   if (v1 != 0) {
-    GameRoutine_11ef240(v1);
+    GameHr_11ef240(v1);
     v4 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v4 = 56;

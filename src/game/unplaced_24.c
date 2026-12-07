@@ -4,7 +4,7 @@
 
 extern __int64 GameData_2134100;
 extern _UNKNOWN* GameData_1f50948;
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 nn_os_InitializeMutex(__int64, bool, int);
 extern _WORD* GameData_2134cb8;
 __int64 game_190c10();
@@ -22,7 +22,7 @@ __int64 game_190c10()
   *(_QWORD*)((char*)((__int128*)0x10LL) + v0) = 0;
   *(_DWORD*)((char*)((__int128*)0x10LL) + v0 + 8) = 0;
   nn_os_InitializeMutex(v0, true, 0);
-  return GameRoutine_2b0((__int64)GameData_2134100, v0,
+  return GameHr_2b0((__int64)GameData_2134100, v0,
                          (__int64)&GameData_1f50948);
 }
 

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_6bde00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -23,9 +23,9 @@ __int64 DisposFile_6bbce0(__int64 result, __int64 a2);
 __int64 DisposFile_Unknown5_alt1() __asm__("DisposFile_Unknown5");
 __int64 DisposFile_6bc0a0();
 _QWORD* DisposFile_6bc220(__int64 a1);
-__int64 GameRoutine_6be180(__int64 result, __int64*, unsigned __int64,
+__int64 GameHr_6be180(__int64 result, __int64*, unsigned __int64,
                            __int64*);
-char* GameRoutine_6be500(char* result, char*, char*, __int64, __int64, __int64,
+char* GameHr_6be500(char* result, char*, char*, __int64, __int64, __int64,
                          __int64);
 char* DisposFile_6bde00(char* result, char* a2, unsigned __int64 a3,
                         __int64* a4, __int64 a5);
@@ -48,7 +48,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void DisposFile_Unknown5();
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_212ce38;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
@@ -138,7 +138,7 @@ void DisposFile_6b81a0(_QWORD* a1, __int64 a2)
     if ((*(_BYTE*)v10 & 0x7F) == 8 &&
         ((v23_.v23 & 1) == 0 ? (v12 = (char*)&v23_.v23 + 1) : (v12 = v23_.v25),
          v13 = ({
-           __auto_type t_ = GameRoutine_1a09c70(v12);
+           __auto_type t_ = strlen_plt(v12);
            v16 = COERCE_AS(__typeof__(v16),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
            t_;
@@ -893,7 +893,7 @@ __int64 DisposFile_6bbce0(__int64 result, __int64 a2)
       v22 = v20 >> 3;
       v23 = GameData_212c060;
       while (1) {
-        v24 = GameRoutine_1a09d20(8 * v22, v23);
+        v24 = _ZnwmRKSt9nothrow_t_plt(8 * v22, v23);
         if (v24 != 0) {
           break;
         }
@@ -1230,10 +1230,10 @@ char* DisposFile_6bde00(char* result, char* a2, unsigned __int64 a3,
       if ((__int64)a3 <= a5) {
         v32 = result;
         v34 = a4;
-        GameRoutine_6be180((__int64)result, (__int64*)&result[8 * v26], a3 >> 1,
+        GameHr_6be180((__int64)result, (__int64*)&result[8 * v26], a3 >> 1,
                            a4);
         v35 = &v34[v26];
-        result = (char*)GameRoutine_6be180((__int64)&v32[8 * v26], (__int64*)a2,
+        result = (char*)GameHr_6be180((__int64)&v32[8 * v26], (__int64*)a2,
                                            v28, v35);
         v36 = &v34[a3];
         v37 = v35;
@@ -1302,7 +1302,7 @@ char* DisposFile_6bde00(char* result, char* a2, unsigned __int64 a3,
         v29 = result;
         DisposFile_6bde00(result, (__int64*)&result[8 * v26], a3 >> 1, a4, a5);
         DisposFile_6bde00(&v29[8 * v26], (__int64*)a2, v28, a4, a5);
-        return GameRoutine_6be500(v29, &v29[8 * v26], a2, v26, v28, (__int64)a4,
+        return GameHr_6be500(v29, &v29[8 * v26], a2, v26, v28, (__int64)a4,
                                   a5);
       }
     }

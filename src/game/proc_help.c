@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_1553220(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -15,8 +15,8 @@ __int64 ProcHelp_DeletingDestructor_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_1553130(_QWORD);
-__int64 GameRoutine_18a56f0(_QWORD);
+__int64 GameHr_1553130(_QWORD);
+__int64 GameHr_18a56f0(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -32,7 +32,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 extern __int64* GameData_212d890[2];
 _QWORD* ProcHelp_Unknown5(_QWORD* a1);
-__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameRoutine_1553220");
+__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameHr_1553220");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
@@ -45,7 +45,7 @@ __int64 ProcHelp_Destructor(__int64 a1)
   __int64 v2;
 
   if (*(_BYTE*)(a1 + 196) == 1) {
-    GameRoutine_1553220(*(unsigned int*)(a1 + 192));
+    GameHr_1553220(*(unsigned int*)(a1 + 192));
     if (*(_BYTE*)(a1 + 196) == 1) {
       *(_BYTE*)(a1 + 196) = 0;
     }
@@ -159,7 +159,7 @@ __int64 ProcHelp_18b0790(__int64 a1)
       v4 = *(_QWORD*)(a1 + 160);
       v5 = v3;
       if (v4 != 0) {
-        GameRoutine_18a56f0(*(_QWORD*)(a1 + 160));
+        GameHr_18a56f0(*(_QWORD*)(a1 + 160));
         if (*(_BYTE*)(game_g_game_setting + 807) == 1 &&
                 ((*(_BYTE*)(game_g_game_setting + 804) & 1) != 0 ||
                  *(_BYTE*)(game_g_game_setting + 940) == 1 &&
@@ -192,7 +192,7 @@ __int64 ProcHelp_18b0790(__int64 a1)
                  0, 65537, 0, 0.0f, 1.0f);
   result = snd_Fade_Destroy_Fade(v10);
   if ((*(_BYTE*)(a1 + 196) & 1) == 0) {
-    result = GameRoutine_1553130(10);
+    result = GameHr_1553130(10);
     *(_DWORD*)(a1 + 192) = 10;
     *(_BYTE*)(a1 + 196) = 1;
   }
@@ -241,7 +241,7 @@ __int64 ProcHelp_18b0bd0(__int64 a1)
                  0, 65537, 0, 0.0f, 1.0f);
   result = snd_Fade_Destroy_Fade(v8);
   if (*(_BYTE*)(a1 + 196) == 1) {
-    result = GameRoutine_1553220(*(unsigned int*)(a1 + 192));
+    result = GameHr_1553220(*(unsigned int*)(a1 + 192));
     if (*(_BYTE*)(a1 + 196) == 1) {
       *(_BYTE*)(a1 + 196) = 0;
     }

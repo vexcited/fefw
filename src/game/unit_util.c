@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_65c660(_QWORD, _QWORD);
-__int64 GameRoutine_8305a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_65c660(_QWORD, _QWORD);
+__int64 GameVariable_8305a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_TransporterConst_List_Impl_EachData(_QWORD, _QWORD, _QWORD);
@@ -50,12 +50,12 @@ __int64 game_UnitUtil_UniqueMap_Commit_lambda0_Invoke_1216570(__int64 result,
 __int64 game_UnitUtil_UniqueMap_Commit_lambda1_Invoke(__int64 result,
                                                       unsigned __int16* a2);
 __int64 game_UnitUtil_EachFlagUnit_lambda0_Invoke(__int64 result, __int64* a2);
-_QWORD* GameRoutine_89b900(_QWORD* result);
+_QWORD* GameHr_89b900(_QWORD* result);
 _WORD*
 game_UnitItemList_EachItem_alt1(_WORD* result,
                                 __int64) __asm__("game_UnitItemList_EachItem");
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_89aac0(_QWORD*, _QWORD*);
+__int64 GameHr_89aac0(_QWORD*, _QWORD*);
 __int64 GameSituation_906910(__int64, __int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_1373e60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -253,7 +253,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
             *((_BYTE*)v15 - 1) = v16 & 0xF8;
             *((_WORD*)v15 - 3) = 1;
             *v15 = v18;
-            result = (__int64)GameRoutine_89b900((_QWORD*)v12);
+            result = (__int64)GameHr_89b900((_QWORD*)v12);
             a3 = (unsigned int)(v17 - 1);
             v5 = GameData_212c878[0];
             if (v17 == 1) {
@@ -459,7 +459,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
             *(_BYTE*)(v72 + 7) = v73 & 0xF8;
             *(_WORD*)(v72 + 2) = 1;
             *(_DWORD*)(v72 + 8) = v74;
-            result = (__int64)GameRoutine_89b900((_QWORD*)v12);
+            result = (__int64)GameHr_89b900((_QWORD*)v12);
             v13 = v83 - 1;
             v5 = GameData_212c878[0];
             if (v83 == 1) {
@@ -589,7 +589,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
           goto LABEL_102;
         }
         v75 = a3;
-        result = GameRoutine_89aac0((_QWORD*)result, a2);
+        result = GameHr_89aac0((_QWORD*)result, a2);
         if ((result & 0x80000000) == 0) {
           LODWORD(v9) = result;
           v76 = *(_QWORD*)(v12 + 8) + 12LL * (unsigned int)result;
@@ -616,7 +616,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
             v80 = 0;
           }
           *(_WORD*)(v76 + 2) = v80;
-          result = (__int64)GameRoutine_89b900((_QWORD*)v12);
+          result = (__int64)GameHr_89b900((_QWORD*)v12);
         LABEL_132:
           v10 = &GameData_1b5724e;
           goto LABEL_9;
@@ -1023,7 +1023,7 @@ LABEL_32:
   v13 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ != 0) {
     LOBYTE(a1) =
-        GameRoutine_65c660(*(_QWORD*)(game_GameModeData_instance_ + 48),
+        GameHr_65c660(*(_QWORD*)(game_GameModeData_instance_ + 48),
                            *(_QWORD*)(*(_QWORD*)v2 + 24LL) + 1512LL);
   }
   return (v13 != 0) & (unsigned __int8)a1;
@@ -2240,7 +2240,7 @@ __int64 game_UnitUtil_UniqueMap_Commit_lambda0_Invoke_1216570(__int64 result,
         v9 = *(unsigned __int16*)(a2 + 2);
         v10 = *v8;
         v12 = &v10;
-        result = GameRoutine_8305a0(v6, &v10, std___1_piecewise_construct_ptr,
+        result = GameVariable_8305a0(v6, &v10, std___1_piecewise_construct_ptr,
                                     &v12, &v11);
         *(_DWORD*)(result + 24) += v9;
       }
@@ -2283,7 +2283,7 @@ __int64 game_UnitUtil_UniqueMap_Commit_lambda1_Invoke(__int64 result,
         if (v7 != nullptr) {
           v8 = *v7;
           v10 = &v8;
-          result = GameRoutine_8305a0(v5, &v8, std___1_piecewise_construct_ptr,
+          result = GameVariable_8305a0(v5, &v8, std___1_piecewise_construct_ptr,
                                       &v10, &v9);
           ++*(_DWORD*)(result + 24);
         }

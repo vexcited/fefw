@@ -47,8 +47,8 @@ __int64* GameRoutine_68cdc0(__int64* result, unsigned __int64);
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
 __int64 GameConst_7f97f0(__int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_6886c0(__int64 result, __int64*, __int64, char);
-__int64 GameRoutine_68c910(__int64 result, _QWORD*);
+__int64 GameHr_6886c0(__int64 result, __int64*, __int64, char);
+__int64 GameHr_68c910(__int64 result, _QWORD*);
 __int64 Resources_66bfc0(unsigned __int64*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -2074,7 +2074,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
     ++v45;
   }
   if (GameData_21c9a90 != GameData_21c9a98) {
-    GameRoutine_6886c0(
+    GameHr_6886c0(
         GameData_21c9a90, (__int64*)GameData_21c9a98,
         (2 * __clz((GameData_21c9a98 - GameData_21c9a90) >> 3)) ^ 0x7E, 1);
   }
@@ -2155,8 +2155,8 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
   }
   (*(void (**)(__int64))(*v325_.v328 + v316))((__int64)v325_.v328);
 LABEL_605:
-  GameRoutine_68c910((__int64)&v329, v330_.v330);
-  result = GameRoutine_68c910((__int64)&v332, v333_.v333[0]);
+  GameHr_68c910((__int64)&v329, v330_.v330);
+  result = GameHr_68c910((__int64)&v332, v333_.v333[0]);
   v318 = v336_.v336;
   if (v336_.v336 != nullptr) {
     do {

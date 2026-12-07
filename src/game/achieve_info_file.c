@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_9afc60(void);
+__int64 game_9afc60(void);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_PrefixedLabel_Set(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -15,7 +15,7 @@ extern _UNKNOWN GameData_1a94dae;
 extern __int64 GameData_21c9c20;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD, _QWORD, _QWORD,
+void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD,
                                                   _QWORD, _QWORD);
 __int64 AchieveInfoFile_Unknown4();
 __int64 GameRoutine_66cf00(_QWORD);
@@ -40,7 +40,7 @@ extern __int64 GameData_21c97e8;
 extern char GameData_1a9f09e;
 __int64
 AchieveInfoFile_991460_alt1(__int64 result) __asm__("AchieveInfoFile_991460");
-__int64 GameRoutine_994a80(__int64 result, __int64, unsigned __int64, __int64*);
+__int64 GameHr_994a80(__int64 result, __int64, unsigned __int64, __int64*);
 char* AchieveInfoFile_994cc0(char* result, char*, char*, __int64, __int64,
                              __int64, __int64);
 char* AchieveInfoFile_994860(char* result, char* a2, unsigned __int64 a3,
@@ -149,7 +149,7 @@ __int64 AchieveInfoFile_Unknown4()
       v9 = strlen(v7);
       if (v9 > 0xFFFFFFFFFFFFFFF6LL) {
       LABEL_96:
-        GameRoutine_60a1d0(v9, v10, v11, v12, v13);
+        String_60a1d0(v9, v10, v11, v12, v13);
       }
       v14 = v9;
       if (v9 >= 0x17) {
@@ -342,7 +342,7 @@ __int64 AchieveInfoFile_Unknown4()
     LABEL_11:
       v0 = v48 + 1;
       if (v48 + 1 == v47) {
-        return GameRoutine_9afc60();
+        return game_9afc60();
       }
     }
     if ((v9 | 7) == 0x17) {
@@ -360,7 +360,7 @@ __int64 AchieveInfoFile_Unknown4()
     memmove(v15, v7, v14);
     goto LABEL_22;
   }
-  return GameRoutine_9afc60();
+  return game_9afc60();
 }
 
 void AchieveInfoFile_991460(__int64 a1)
@@ -649,10 +649,10 @@ char* AchieveInfoFile_994860(char* result, char* a2, unsigned __int64 a3,
       if ((__int64)a3 <= a5) {
         v20 = result;
         v22 = a4;
-        GameRoutine_994a80((__int64)result, (__int64)&result[8 * v14], a3 >> 1,
+        GameHr_994a80((__int64)result, (__int64)&result[8 * v14], a3 >> 1,
                            a4);
         v23 = &v22[v14];
-        result = (char*)GameRoutine_994a80((__int64)&v20[8 * v14], (__int64)a2,
+        result = (char*)GameHr_994a80((__int64)&v20[8 * v14], (__int64)a2,
                                            v16, v23);
         v24 = &v22[a3];
         v25 = v23;
