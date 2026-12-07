@@ -9208,7 +9208,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 207e70,40,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.c,nnaudiodetail_ne10_radix2_c2r_c
 207ea0,40,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.c,nnaudiodetail_ne10_fft_sizeof_r2c_float32
 207ee0,1428,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.c,nnaudiodetail_ne10_fft_init_r2c_float32
-2084a0,3200,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.c,nnaudiodetail_ne10_fft_r2c_1d_float32_c
+2084a0,3624,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.c,nnaudiodetail_ne10_fft_r2c_1d_float32_c
 209320,796,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.c,nnaudiodetail_ne10_fft_c2r_1d_float32_c
 209660,1420,verified,src/ne10/modules/dsp/NE10_rfft_float32.c,ne10_radix4_c2r_with_twiddles_c
 209c00,368,verified,src/nn/audio/audio_fft_work_buffer.cpp,_ZN2nn5audio6detail20GetFftWorkBufferSizeENS1_14FftElementTypeEmNS0_14FftProcessTypeEi
@@ -10127,7 +10127,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 23cec0,328,verified,src/nn/audio/server/command_generator.cpp,_ZN2nn5audio6server12_GLOBAL__N_112DetailAspectC2ERKNS2_15AspectParameterE
 23d010,428,verified,src/nn/audio/server/command_generator.cpp,_ZN2nn5audio6server13CommandBuffer8GenerateINS1_33MultiTapBiquadFilterAndMixCommandEJRPKNS0_22TBiquadFilterParameterIfEEPhRmRiSC_RA2_bRfSF_bRbEEEPT_jDpOT0_
 23d1c0,228,verified,src/nn/audio/server/command_generator.cpp,_ZN2nn5audio6server12_GLOBAL__N_112DetailAspectD2Ev
-23d2b0,1532,verified,src/nn/audio/server/command_generator_impl.c,nn_audio_server_CommandGenerator_GenerateBiquadFilterCommandForVoice
+23d2b0,1764,verified,src/nn/audio/server/command_generator_impl.c,nn_audio_server_CommandGenerator_GenerateBiquadFilterCommandForVoice
 23daa0,12,verified,src/nn/audio/server/command_generator.cpp,_ZNK2nn5audio6server16CommandGenerator33UseMultiTapBiquadFilterProcessingEv
 23dab0,12,verified,src/nn/audio/server/command_generator.cpp,_ZNK2nn5audio6server16CommandGenerator30UseBiquadFilterFloatProcessingEv
 23dac0,1444,verified,src/nn/audio/server/command_generator_impl.c,nn_audio_server_CommandGenerator_GenerateVoiceCommand
@@ -14346,7 +14346,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 41e040,224,verified,src/nn/fontll/itype/fs_cff_args_impl.c,resetCIDdicts
 41e120,248,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e120
 41e2c0,1036,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e2c0
-41e840,68,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e840
+41e840,320,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e840
 41e9a0,684,verified,src/nn/fontll/itype/fs_cff_args_impl.c,loadGlyph
 41efe0,5540,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_41efe0
 420a50,492,verified,src/nn/fontll/itype/fs_cff_args_impl.c,cff_GridFit
@@ -14369,7 +14369,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 423c00,1396,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_423c00
 4241c0,112,verified,src/nn/fontll/itype/unplaced.c,engrave_graymap
 424820,200,verified,src/nn/fontll/itype/unplaced.c,emboss_graymap
-424e80,6760,verified,src/nn/fontll/itype/unplaced.c,outline_graymap
+424e80,7468,verified,src/nn/fontll/itype/unplaced.c,outline_graymap
 427000,1120,verified,src/nn/fontll/itype/unplaced.c,soft_outline_graymap
 427480,6184,verified,src/nn/fontll/itype/unplaced.c,Soften
 429280,3652,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
@@ -15357,7 +15357,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 47d900,508,verified,src/nn/gs/unplaced.c,nn_gs_47d900
 47dcc0,600,verified,src/nn/gs/unplaced.c,nn_gs_47dcc0
 47e3a0,600,verified,src/nn/gs/unplaced.c,nn_gs_47e3a0
-47e720,580,verified,src/nn/gs/unplaced.c,nn_gs_47e720
+47e720,592,verified,src/nn/gs/unplaced.c,nn_gs_47e720
 47eaa0,600,verified,src/nn/gs/unplaced.c,nn_gs_47eaa0
 47f180,256,verified,src/nn/gs/unplaced_3.c,nn_gs_47f180
 47f460,800,verified,src/nn/gs/unplaced_8.c,nn_gs_47f460
@@ -21703,7 +21703,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5b8d30,164,verified,src/nn/settings/detail/settings_system_server.cpp,_ZN2nn8settings6detail41BindChatTranscriptionSettingsChangedEventEPNS_2os15SystemEventTypeENS2_14EventClearModeE
 5b8de0,104,verified,src/nn/settings/detail/settings_chat_transcription.cpp,_ZN2nn8settings6detail27GetTextToSpeechLanguageCodeEPNS0_12LanguageCodeEPNS0_6system27ChatTranscriptionSettingsExEiRKNS_7account3UidE
 5b8e60,168,verified,src/nn/settings/detail/settings_chat_transcription.cpp,_ZN2nn8settings6detail27SetTextToSpeechLanguageCodeEPNS0_6system27ChatTranscriptionSettingsExEiRKNS_7account3UidERKNS0_12LanguageCodeE
-5b8f20,440,verified,src/nn/settings/detail/settings_chat_transcription_impl.c,settings_chat_transcription_5b8f20
+5b8f20,488,verified,src/nn/settings/detail/settings_chat_transcription_impl.c,settings_chat_transcription_5b8f20
 5b9200,104,verified,src/nn/settings/detail/settings_chat_transcription.cpp,_ZN2nn8settings6detail27GetSpeechToTextLanguageCodeEPNS0_12LanguageCodeEPNS0_6system27ChatTranscriptionSettingsExEiRKNS_7account3UidE
 5b9280,168,verified,src/nn/settings/detail/settings_chat_transcription.cpp,_ZN2nn8settings6detail27SetSpeechToTextLanguageCodeEPNS0_6system27ChatTranscriptionSettingsExEiRKNS_7account3UidERKNS0_12LanguageCodeE
 5b9340,164,verified,src/nn/settings/detail/settings_system_server.cpp,_ZN2nn8settings6detail57BindChatTranscriptionSettingsChangedEventForSettingAppletEPNS_2os15SystemEventTypeENS2_14EventClearModeE
@@ -27662,7 +27662,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6afce0,8,verified,src/nvn/nvn_native_image_builder.cpp,nvnExternalMemoryPoolBuilderGetDevice
 6afcf0,8,verified,src/nvn/nvn_native_image_builder.cpp,nvnExternalMemoryPoolBuilderGetNativeMemoryHandle
 6b0240,380,verified,src/nvn/unplaced.c,nvn_6b0240
-6b03c0,92,verified,src/nvn/unplaced.c,nvn_6b03c0
+6b03c0,368,verified,src/nvn/unplaced.c,nvn_6b03c0
 6b0530,40,verified,src/nvn/nvn_native_image_cpp.cpp,_ZN3nvn18NativeImageBuilder9SetDeviceEPNS_6DeviceE
 6b0560,40,verified,src/nvn/nvn_native_image_cpp.cpp,_ZN3nvn18NativeImageBuilder11SetDefaultsEv
 6b0590,40,verified,src/nvn/nvn_native_image_cpp_impl.c,nvn_NativeImageBuilder_SetNativeImageHandle
@@ -34314,7 +34314,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 832a60,28,verified,src/llvm-libcxx/libcxxabi/src/cxa_default_handlers_impl.c,std_set_unexpected
 832a80,28,verified,src/llvm-libcxx/libcxxabi/src/cxa_default_handlers.cpp,_ZSt13set_terminatePFvvE
 832aa0,16,verified,src/libcxx/new_handler.cpp,_ZSt15set_new_handlerPFvvE
-832ac0,1292,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,__cxa_demangle
+832ac0,1488,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,__cxa_demangle
 833120,196,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle.cpp,_ZN12_GLOBAL__N_116itanium_demangle22AbstractManglingParserINS0_14ManglingParserINS_16DefaultAllocatorEEES3_ED2Ev
 8331f0,8,verified,src/nn/sdk_trivial_forwarders.cpp,_Z14SdkStub_8331f0m
 833200,24,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,cxa_demangle_833200
