@@ -35,7 +35,7 @@ float GameRoutine_652ba0(float32x4_t*, float, float);
 float exp2f(float);
 float tanf(float);
 void TranslucencySetting_Destructor(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a9fd80();
 void __attribute__((noreturn)) GameRoutine_aa0e00();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -5234,7 +5234,7 @@ LABEL_24:
     }
     v38 = fw_memory_g_heap_manager_ptr;
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v39 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          8 * primeEm, 16, 0);

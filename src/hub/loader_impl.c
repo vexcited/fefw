@@ -2,10 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ca0480(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ca2520(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ca45c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ca6660(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj3EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_prepareB8nn210108EmRSA_(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_prepareB8nn210108EmRSA_(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_prepareB8nn210108EmRSA_(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_prepareB8nn210108EmRSA_(
+        _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -17,14 +25,30 @@ _QWORD* Loader_ca3ca0_alt1(_QWORD* result, unsigned __int64* a2,
                            __int64 a3) __asm__("Loader_ca3ca0");
 _QWORD* Loader_ca5d40_alt1(_QWORD* result, unsigned __int64* a2,
                            __int64 a3) __asm__("Loader_ca5d40");
-_QWORD* GameRoutine_ca0480_alt1(__int64, unsigned __int64,
-                                __int64*) __asm__("GameRoutine_ca0480");
-_QWORD* GameRoutine_ca2520_alt1(__int64, unsigned __int64,
-                                __int64*) __asm__("GameRoutine_ca2520");
-_QWORD* GameRoutine_ca45c0_alt1(__int64, unsigned __int64,
-                                __int64*) __asm__("GameRoutine_ca45c0");
-_QWORD* GameRoutine_ca6660_alt1(__int64, unsigned __int64,
-                                __int64*) __asm__("GameRoutine_ca6660");
+_QWORD* GameRoutine_ca0480_alt1(__int64, unsigned __int64, __int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_"
+    "typeImPN4game11UnrecoveredILj3EEEEENS_22__unordered_map_hasherImNS_"
+    "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
+    "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_"
+    "prepareB8nn210108EmRSA_");
+_QWORD* GameRoutine_ca2520_alt1(__int64, unsigned __int64, __int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_"
+    "typeImPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherImNS_"
+    "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
+    "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_"
+    "prepareB8nn210108EmRSA_");
+_QWORD* GameRoutine_ca45c0_alt1(__int64, unsigned __int64, __int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_"
+    "typeImPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherImNS_"
+    "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
+    "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_"
+    "prepareB8nn210108EmRSA_");
+_QWORD* GameRoutine_ca6660_alt1(__int64, unsigned __int64, __int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_"
+    "typeImPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherImNS_"
+    "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
+    "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_"
+    "prepareB8nn210108EmRSA_");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

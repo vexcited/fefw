@@ -49,7 +49,7 @@ extern __int64 GameData_226b688;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 extern unsigned int GameData_1c1b0b0[5];
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6e5a20();
 void __attribute__((noreturn)) GameRoutine_adf500();
 void __attribute__((noreturn)) GameRoutine_b44a40();
@@ -119,7 +119,7 @@ void gfxa_b447c0(__int64 a1, unsigned __int64 a2)
     }
     if (v11 != 0) {
       if (v11 > 0x492492492492492LL) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v12 = a2;
       v13 = fw_memory_HeapManager_Allocate(
@@ -1078,7 +1078,7 @@ void gfxa_18df280(__int64 a1, __int64* a2)
         }
         if (v37 != 0) {
           if (v37 >> 60 != 0) {
-            GameRoutine_60a210(),
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                 v28 =
                     COERCE_AS(__typeof__(v28),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

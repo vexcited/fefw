@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_5d610(_QWORD* result, _QWORD*);
+_QWORD* _ZN3gxc9GpuMemoryaSEOS0_(_QWORD* result, _QWORD*);
 _QWORD* gxc_DeviceChild_DeviceChild(_QWORD* result);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0(_QWORD* result);
 __int64 GameHr_5d210(int);
-__int64 GameRoutine_651190(__int64);
+__int64 _Znwm(__int64);
 __int64 gxc_DeviceChild_GetDevice();
 __int64 gxc_NvnDescriptorPool_AllocateTextureDescriptor(__int64);
 unsigned __int128 gxc_NvnDescriptorPool_AllocateTextureDescriptor_pair(
@@ -35,12 +35,12 @@ extern _UNKNOWN* GameData_2132c78[4];
 extern _UNKNOWN* GameData_2132c80[3];
 extern __int64* GameData_2132d88[2];
 void GameHr_575c0(__int64, unsigned __int64);
-void GameRoutine_651250(void*);
+void _ZdlPvm(void*);
 void gxc_54ea0(_QWORD*, unsigned __int64);
 void gxc_56ce0(__int64 a1, unsigned int* a2);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_5e750();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_adf500();
 void gxc_5e560(_QWORD* a1, unsigned __int64 a2, _QWORD* a3);
 
@@ -135,10 +135,10 @@ void gxc_54ea0(_QWORD* a1, unsigned __int64 a2)
     }
     if (v8 != 0) {
       if (v8 >> 60 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v9 = a2;
-      v10 = GameRoutine_651190(16 * v8);
+      v10 = _Znwm(16 * v8);
       a2 = v9;
     }
     else {
@@ -199,7 +199,7 @@ void gxc_54ea0(_QWORD* a1, unsigned __int64 a2)
     a1[1] = v17;
     a1[2] = v20;
     if (v21 != nullptr) {
-      GameRoutine_651250(v21);
+      _ZdlPvm(v21);
     }
   }
 }
@@ -352,7 +352,7 @@ void gxc_56ce0(__int64 a1, unsigned int* a2)
       **((_QWORD**)a2 + 3) + 48LL))((void*)(v66), *((_QWORD*)a2 + 3), v11, v12),
       v62 = COERCE_AS(__typeof__(v62),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_5d610((_QWORD*)(a1 + 16), v66),
+  _ZN3gxc9GpuMemoryaSEOS0_((_QWORD*)(a1 + 16), v66),
       v62 = COERCE_AS(__typeof__(v62),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   gxc_GpuMemory_Destroy_GpuMemory(v66),
@@ -362,13 +362,13 @@ void gxc_56ce0(__int64 a1, unsigned int* a2)
       v67, *(_QWORD*)(a1 + 24), *(_QWORD*)(a1 + 32)),
       v62 = COERCE_AS(__typeof__(v62),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v13 = GameRoutine_651190(128),
+  v13 = _Znwm(128),
   v62 = COERCE_AS(__typeof__(v62),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v14 = *(void**)(a1 + 40);
   *(_QWORD*)(a1 + 40) = v13;
   if (v14 != nullptr) {
-    GameRoutine_651250(v14),
+    _ZdlPvm(v14),
         v62 = COERCE_AS(__typeof__(v62),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v13 = *v64;
@@ -444,7 +444,7 @@ LABEL_32:
       v37 = 1;
       do {
         *(_QWORD*)(v30 + 16 * v31) = *(_QWORD*)(a1 + 40);
-        v38 = GameRoutine_651190(16),
+        v38 = _Znwm(16),
         v62 = COERCE_AS(__typeof__(v62),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         *(_QWORD*)(*(_QWORD*)(a1 + 64) + 16 * v31 + 8) = v38;
@@ -480,7 +480,7 @@ LABEL_32:
       v53 = 1;
       do {
         *(_QWORD*)(v30 + 16 * v47) = *v64;
-        v55 = GameRoutine_651190(16),
+        v55 = _Znwm(16),
         v62 = COERCE_AS(__typeof__(v62),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         *(_QWORD*)(*v63 + 16 * v47 + 8) = v55;
@@ -644,11 +644,11 @@ void gxc_5e560(_QWORD* a1, unsigned __int64 a2, _QWORD* a3)
     }
     if (v9 != 0) {
       if (v9 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v10 = a2;
       v11 = a3;
-      v12 = GameRoutine_651190(8 * v9);
+      v12 = _Znwm(8 * v9);
       a3 = v11;
       a2 = v10;
     }
@@ -692,7 +692,7 @@ void gxc_5e560(_QWORD* a1, unsigned __int64 a2, _QWORD* a3)
     a1[1] = v21;
     a1[2] = v24;
     if (v25 != nullptr) {
-      GameRoutine_651250(v25);
+      _ZdlPvm(v25);
     }
   }
 }

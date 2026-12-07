@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_5d610(_QWORD* result, _QWORD*);
+_QWORD* _ZN3gxc9GpuMemoryaSEOS0_(_QWORD* result, _QWORD*);
 _QWORD* gxc_DeviceChild_DeviceChild(_QWORD* result);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0(_QWORD* result);
 __int64 GameHr_5d210(int);
-__int64 GameRoutine_651190(__int64);
+__int64 _Znwm(__int64);
 __int64 gxc_DeviceChild_GetDevice();
 __int64 gxc_NvnDescriptorPool_AllocateTexture(__int64);
 __int64 gxc_NvnDescriptorPool_AllocateTextureDescriptor(__int64);
@@ -42,7 +42,7 @@ extern _UNKNOWN* GameData_2132c88[2];
 extern __int64* GameData_2132bd8;
 void GameHr_54d60(__int64, unsigned __int64);
 void GameHr_55100(__int64, unsigned __int64);
-void GameRoutine_651250(void*);
+void _ZdlPvm(void*);
 void gxc_54ea0(_QWORD*, unsigned __int64);
 void DeviceChild_53d60(_QWORD* a1, unsigned int* a2);
 
@@ -253,7 +253,7 @@ LABEL_8:
       **((_QWORD**)a2 + 4) + 48LL))((void*)(v95), *((_QWORD*)a2 + 4), v12, v13),
       v51 = COERCE_AS(__typeof__(v51),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_5d610(v3 + 2, v95),
+  _ZN3gxc9GpuMemoryaSEOS0_(v3 + 2, v95),
       v51 = COERCE_AS(__typeof__(v51),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   gxc_GpuMemory_Destroy_GpuMemory(v95),
@@ -262,13 +262,13 @@ LABEL_8:
   (*(void (**)(_QWORD*, _QWORD, _QWORD))GameData_2132c48[0])(v96, v3[3], v3[4]),
       v51 = COERCE_AS(__typeof__(v51),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v14 = GameRoutine_651190(128),
+  v14 = _Znwm(128),
   v51 = COERCE_AS(__typeof__(v51),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v15 = (void*)v3[5];
   v3[5] = v14;
   if (v15 != nullptr) {
-    GameRoutine_651250(v15),
+    _ZdlPvm(v15),
         v51 = COERCE_AS(__typeof__(v51),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v14 = *v4;
@@ -398,7 +398,7 @@ LABEL_42:
   v41 = *((_DWORD*)v3 + 16);
   if (v41 == 1 && (_DWORD)v40 == 1) {
     *(_QWORD*)*v5 = *v4;
-    v42 = GameRoutine_651190(16),
+    v42 = _Znwm(16),
     v51 = COERCE_AS(__typeof__(v51),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     *(_QWORD*)(*v5 + 8LL) = v42;
@@ -451,7 +451,7 @@ LABEL_42:
           v75 = v66 - 1;
           v76 = 16LL * (v66 + v66 * (int)v40);
           *(_QWORD*)(v74 + v76) = v73;
-          v77 = GameRoutine_651190(16),
+          v77 = _Znwm(16),
           v51 = COERCE_AS(__typeof__(v51),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           *(_QWORD*)(v72[9] + v76 + 8) = v77;
@@ -483,7 +483,7 @@ LABEL_42:
             do {
               v80 = 16 * (v79 + v66 + v66 * (int)v40) + 16;
               *(_QWORD*)(v72[9] + v80) = v72[5];
-              v81 = GameRoutine_651190(16),
+              v81 = _Znwm(16),
               v51 = COERCE_AS(__typeof__(v51),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
               *(_QWORD*)(v72[9] + v80 + 8) = v81;
@@ -519,7 +519,7 @@ LABEL_42:
         }
         else {
           *(_QWORD*)v3[9] = v3[5];
-          v84 = GameRoutine_651190(16),
+          v84 = _Znwm(16),
           v51 = COERCE_AS(__typeof__(v51),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           *(_QWORD*)(v3[9] + 8LL) = v84;
@@ -541,7 +541,7 @@ LABEL_42:
           v87 = 0;
           do {
             *(_QWORD*)(v3[9] + v86 + 16) = v3[5];
-            v88 = GameRoutine_651190(16),
+            v88 = _Znwm(16),
             v51 = COERCE_AS(__typeof__(v51),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             *(_QWORD*)(v3[9] + v86 + 24) = v88;
@@ -572,7 +572,7 @@ LABEL_42:
   }
   if ((v41 & 0x80000000) == 0) {
     *(_QWORD*)v3[9] = v3[5];
-    v55 = GameRoutine_651190(16),
+    v55 = _Znwm(16),
     v51 = COERCE_AS(__typeof__(v51),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     *(_QWORD*)(v3[9] + 8LL) = v55;
@@ -612,7 +612,7 @@ LABEL_42:
       v63 = 0;
       do {
         *(_QWORD*)(v3[9] + v62 + 16) = v3[5];
-        v64 = GameRoutine_651190(16),
+        v64 = _Znwm(16),
         v51 = COERCE_AS(__typeof__(v51),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         *(_QWORD*)(v3[9] + v62 + 24) = v64;

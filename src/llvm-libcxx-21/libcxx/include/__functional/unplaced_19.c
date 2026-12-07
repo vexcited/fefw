@@ -40,7 +40,7 @@ float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
 float32x4_t game_10d95c0(__int64);
 int __cxa_guard_acquire(__int64);
 long double game_10d9a00(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void __attribute__((noreturn)) GameRoutine_bc84a0();
 void __attribute__((noreturn)) GameRoutine_bf89e0();
@@ -627,7 +627,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf3cc0(__int64 a1, __int64 a2)
                 if (v58 != 0) {
                   v127 = v41;
                   if (v58 >> 60 != 0) {
-                    GameRoutine_60a210(),
+                    _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                         v115 = COERCE_AS(__typeof__(v115),
                                          PSEUDO_REGISTER(__n128, "v1", "=w")),
                         v116 = COERCE_AS(__typeof__(v116),
@@ -5369,7 +5369,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
             if (v561 != 0) {
               if (v561 >> 60 != 0) {
               LABEL_734:
-                GameRoutine_60a210(),
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                     v12 = COERCE_AS(__typeof__(v12),
                                     PSEUDO_REGISTER(__n128, "v1", "=w")),
                     v14 = COERCE_AS(__typeof__(v14),

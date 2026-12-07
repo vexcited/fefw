@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_5d610(_QWORD* result, _QWORD*);
+_QWORD* _ZN3gxc9GpuMemoryaSEOS0_(_QWORD* result, _QWORD*);
 _QWORD* gxc_DeviceChild_DeviceChild(_QWORD* result);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0(_QWORD* result);
-__int64 GameRoutine_651190(__int64);
+__int64 _Znwm(__int64);
 __int64 gxc_DeviceChild_GetDevice();
 __int64 gxc_NvnDevice_GetInteger(__int64, __int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -15,7 +15,7 @@ __int64 nn_os_InitializeMutex(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN** GameData_2132d98[6];
 extern _UNKNOWN** GameData_2132da0[5];
 extern __int64* GameData_2132d90;
-void GameRoutine_651250(void*);
+void _ZdlPvm(void*);
 void __attribute__((noreturn)) GameRoutine_9337e0();
 __int64 NvnDescriptorPool_57720(__int64 a1, int* a2);
 
@@ -85,7 +85,7 @@ __int64 NvnDescriptorPool_57720(__int64 a1, int* a2)
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD, __int64, _QWORD))(
       **((_QWORD**)a2 + 1) + 48LL))((void*)(v47), *((_QWORD*)a2 + 1),
                                     *a2*(__int64)v6, v6);
-  GameRoutine_5d610((_QWORD*)(a1 + 72), v47);
+  _ZN3gxc9GpuMemoryaSEOS0_((_QWORD*)(a1 + 72), v47);
   gxc_GpuMemory_Destroy_GpuMemory(v47);
   (*(void (**)(__int64, _QWORD, _QWORD, _QWORD))GameData_2132d98[0])(
       a1 + 8, *(_QWORD*)(a1 + 80), *(_QWORD*)(a1 + 88), (unsigned int)*a2);
@@ -120,14 +120,14 @@ __int64 NvnDescriptorPool_57720(__int64 a1, int* a2)
       else {
         v18 = v17;
       }
-      v19 = GameRoutine_651190(v18);
+      v19 = _Znwm(v18);
       memset(v19 + v12, 0, v15);
       memcpy(v19, v11, v12);
       *(_QWORD*)(a1 + 168) = v19;
       *(_QWORD*)(a1 + 176) = v19 + v14;
       *(_QWORD*)(a1 + 184) = v19 + v18;
       if (v11 != nullptr) {
-        GameRoutine_651250(v11);
+        _ZdlPvm(v11);
       }
     }
   }
@@ -148,7 +148,7 @@ __int64 NvnDescriptorPool_57720(__int64 a1, int* a2)
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD, __int64, _QWORD))(
       **((_QWORD**)a2 + 1) + 48LL))((void*)(v47), *((_QWORD*)a2 + 1),
                                     a2[1] * (__int64)v26, v26);
-  GameRoutine_5d610((_QWORD*)(a1 + 96), v47);
+  _ZN3gxc9GpuMemoryaSEOS0_((_QWORD*)(a1 + 96), v47);
   gxc_GpuMemory_Destroy_GpuMemory(v47);
   (*(void (**)(__int64, _QWORD, _QWORD, _QWORD))GameData_2132da0[0])(
       a1 + 40, *(_QWORD*)(a1 + 104), *(_QWORD*)(a1 + 112), (unsigned int)a2[1]);
@@ -176,14 +176,14 @@ __int64 NvnDescriptorPool_57720(__int64 a1, int* a2)
       else {
         v38 = v37;
       }
-      v39 = GameRoutine_651190(v38);
+      v39 = _Znwm(v38);
       memset(v39 + v32, 0, v35);
       memcpy(v39, v31, v32);
       *(_QWORD*)(a1 + 192) = v39;
       *(_QWORD*)(a1 + 200) = v39 + v34;
       *(_QWORD*)(a1 + 208) = v39 + v38;
       if (v31 != nullptr) {
-        GameRoutine_651250(v31);
+        _ZdlPvm(v31);
       }
       goto LABEL_33;
     }

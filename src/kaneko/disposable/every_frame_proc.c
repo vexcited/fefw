@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -47,7 +49,8 @@ extern int GameData_21c6808;
 extern int GameData_21c6818;
 extern int GameData_21c6848;
 extern int GameData_21c6858;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 EveryFrameProc_10aa5e0(__int64 a1, __int64 a2, float a3);
 
 __int64 EveryFrameProc_10aa5e0(__int64 a1, __int64 a2, float a3)
@@ -68,7 +71,7 @@ __int64 EveryFrameProc_10aa5e0(__int64 a1, __int64 a2, float a3)
   if (a3 <= 0.0f) {
     v11 = *(_QWORD*)(a2 + 32);
     if (v11 == 0) {
-      GameRoutine_60a310(0);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
     }
     (*(void (**)(__int64))(*(_QWORD*)v11 + 48LL))(v11);
     v12 = (_QWORD*)fw_memory_g_heap_manager_ptr;
@@ -294,7 +297,8 @@ LABEL_16:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 EveryFrameProc_Unknown3(__int64 a1)

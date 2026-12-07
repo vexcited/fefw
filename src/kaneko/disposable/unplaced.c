@@ -6,7 +6,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_10aaaa0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* kaneko_disposable_10aa900(__int64* a1, __int64* a2);
 
@@ -48,7 +48,7 @@ _QWORD* kaneko_disposable_10aa900(__int64* a1, __int64* a2)
     v5 = v3;
   }
   if (v5 > 0xAAAAAAAAAAAAAAALL) {
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v6 = 3 * v5;
   v8 = fw_memory_g_heap_manager_ptr;

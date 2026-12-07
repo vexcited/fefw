@@ -6,15 +6,19 @@ __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-__int64 GameRoutine_b54ca0(__int64, const char*, __int64*);
-__int64 GameRoutine_b67250(__int64*, const char*, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj108EEENS0_15UnrecoveredDescILj108EEEEEPT_PKcRKT0_(
+    __int64, const char*, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj120EEENS0_15UnrecoveredDescILj120EEEEEPT_PKcRKT0_(
+    __int64*, const char*, __int64);
 __int64 ResourceBuilder_b49f50(_QWORD*, __int64, unsigned __int64, __int64*);
 __int64 ResourceBuilder_b4bb60(__int64, unsigned __int8*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_b32f50();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfxa_b743b0(__int64* a1, __int64* a2, int* a3);
@@ -216,7 +220,9 @@ void gfxa_b743b0(__int64* a1, __int64* a2, int* a3)
   v7 = a3[14];
   LODWORD(v148_.v148) = 0;
   HIDWORD(v148_.v148) = v7;
-  a1[1] = GameRoutine_b67250(a2, "DstColor_SkyBlur", (__int64)&v148_.v148);
+  a1[1] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj120EEENS0_15UnrecoveredDescILj120EEEEEPT_PKcRKT0_(
+          a2, "DstColor_SkyBlur", (__int64)&v148_.v148);
   v8 = (_QWORD*)*a2;
   v9 = v3[1] / 2;
   v148_.v149 = *v3 / 2;
@@ -247,7 +253,7 @@ void gfxa_b743b0(__int64* a1, __int64* a2, int* a3)
     }
     if (v21 != 0) {
       if (v21 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v22 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v21, 16, 0);
@@ -784,7 +790,9 @@ void gfxa_b743b0(__int64* a1, __int64* a2, int* a3)
     v131 = v3[1];
     LODWORD(v139_.v140) = *v3;
     HIDWORD(v139_.v140) = v131;
-    a1[2] = GameRoutine_b54ca0((__int64)a2, "SkyBlurMeshMask", &v139_.v139);
+    a1[2] =
+        _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj108EEENS0_15UnrecoveredDescILj108EEEEEPT_PKcRKT0_(
+            (__int64)a2, "SkyBlurMeshMask", &v139_.v139);
   }
 }
 
