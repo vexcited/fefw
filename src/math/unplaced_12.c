@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-double GameRoutine_1a09f70(double);
-double GameRoutine_1a09f80(double);
+double sin_plt(double);
+double cos_plt(double);
 extern _UNKNOWN* GameData_212c2f0;
 float math_61c4e0(float a1, float a2, float a3);
 __attribute__((swiftcall)) void math_622ac0(PSEUDO_X8 x8_, float32x2_t* a1);
@@ -29,8 +29,8 @@ float math_61c4e0(float a1, float a2, float a3)
       c = 0x0.0p+0f;
       if (x != 0x1.0000000000000p+0f) {
         d = x * 0x1.921fb54442d18p+0;
-        s = (float)GameRoutine_1a09f70(d);
-        c = (float)GameRoutine_1a09f80(d);
+        s = (float)sin_plt(d);
+        c = (float)cos_plt(d);
       }
     }
     return ((float)(c + s) + -0x1.0000000000000p+0f) * (a2 - a2) +
@@ -45,8 +45,8 @@ float math_61c4e0(float a1, float a2, float a3)
     c = 0x0.0p+0f;
     if (x != 0x1.0000000000000p+0f) {
       d = x * 0x1.921fb54442d18p+0;
-      s = (float)GameRoutine_1a09f70(d);
-      c = (float)GameRoutine_1a09f80(d);
+      s = (float)sin_plt(d);
+      c = (float)cos_plt(d);
     }
   }
   return mid + (((float)(c + s) + -0x1.0000000000000p+0f) * (a3 - mid) +

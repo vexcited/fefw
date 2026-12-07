@@ -6,7 +6,7 @@ __int64 CScriptArray_GetSize(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 CScriptArray_At_1971f0(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-float GameRoutine_619100(__int64, long double, float);
+float task_619100(__int64, long double, float);
 float EasingBindings_619bc0(__int64 a1, float a2, float a3);
 __int64 EasingBindings_b2db40(__int64 result);
 __int64
@@ -106,7 +106,7 @@ float EasingBindings_619bc0(__int64 a1, float a2, float a3)
   LABEL_22:
     v26 = CScriptArray_At_1971f0_alt1(a1, v17);
     *(float*)&v27 = -(float)(v5 - (float)(v11 * v15));
-    return (float)(v16 + (float)(GameRoutine_619100(v26, v27, v21) * v21)) /
+    return (float)(v16 + (float)(task_619100(v26, v27, v21) * v21)) /
            v11;
   }
   return v4;

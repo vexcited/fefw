@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_620890(PSEUDO_X8, float32x4_t*,
+__attribute__((swiftcall)) void math_620890(PSEUDO_X8, float32x4_t*,
                                                    float32x4_t*, float);
 __attribute__((swiftcall)) void math_620ce0(PSEUDO_X8, float32x4_t* result,
                                             float32x4_t*, float);
@@ -1682,7 +1682,7 @@ __attribute__((swiftcall)) void math_61b040(PSEUDO_X8 x8_, __int64 a1, float a3,
       case 3:
         v155 = v10;
         v156 = v11;
-        GameRoutine_620890((void*)(&v203), &v156, &v155, v9 / a4);
+        math_620890((void*)(&v203), &v156, &v155, v9 / a4);
         goto LABEL_116;
       case 2:
         v157 = v10;
