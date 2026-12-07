@@ -45,7 +45,7 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* VariableAssign_62dbb0(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* VariableAssign_62da90(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_cb2f70(__int64*, __int64, unsigned __int64);
+__int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
 __int64 fw_text_String_CopyTerminated_alt1(__int64*, __int64, unsigned __int64);
 __int64* HandlePtr_cb3290(__int64* result, __int64* a2, __int64* a3);
 __int64* HandlePtr_cb3390(__int64* result, __int64* a2, __int64* a3);
@@ -290,7 +290,7 @@ __int64* HandlePtr_cb3390(__int64* result, __int64* a2, __int64* a3)
   if (v5 != 5) {
     v9 = result;
     if ((*(_BYTE*)a3 & 1) != 0) {
-      result = (__int64*)GameRoutine_cb2f70(&v16_.v16, a3[2], a3[1]);
+      result = (__int64*)GameHr_cb2f70(&v16_.v16, a3[2], a3[1]);
       v5 = *((_DWORD*)v9 + 6);
       if (v5 == -1) {
       LABEL_11:

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_176d060(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_telop_176d060(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_adf970(_QWORD, _QWORD);
+__int64 GameHr_adf970(_QWORD, _QWORD);
 __int64 Manager_d540c0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -86,8 +86,8 @@ __int64 game_hub_ProcRunFacility_SetupPreEvent_closure_Invoke(__int64 result)
       else {
         v8 = v7 + 1;
       }
-      v9 = GameRoutine_adf970(*(_QWORD*)(v4 + 40), 0);
-      return GameRoutine_176d060(v2, v8, "MID_NewAction_ExWarp", v9);
+      v9 = GameHr_adf970(*(_QWORD*)(v4 + 40), 0);
+      return game_telop_176d060(v2, v8, "MID_NewAction_ExWarp", v9);
     }
   }
   return result;

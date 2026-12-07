@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f2e8e0();
-__int64 GameRoutine_f2ed20();
-__int64 GameRoutine_f2ed40();
+__int64 game_hub_f2e8e0();
+__int64 GameHr_f2ed20();
+__int64 game_hub_f2ed40();
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -162,7 +162,7 @@ __int64 ItemSupport_f2e1b0(__int64 a1, __int64 a2)
       (unsigned int)__cxa_guard_acquire(&GameData_2220668) != 0) {
     GameData_2220568 = 13;
     GameData_2220570 = 0;
-    GameData_2220578 = (__int64)GameRoutine_f2e8e0;
+    GameData_2220578 = (__int64)game_hub_f2e8e0;
     GameData_22205a8 = 13;
     GameData_22205e8 = 13;
     GameData_2220580 = 0;
@@ -175,10 +175,10 @@ __int64 ItemSupport_f2e1b0(__int64 a1, __int64 a2)
     GameData_22205d0 = 0;
     GameData_22205d8 = 0;
     GameData_22205b0 = 0;
-    GameData_22205b8 = (__int64)GameRoutine_f2ed20;
+    GameData_22205b8 = (__int64)GameHr_f2ed20;
     GameData_22205e0 = 0;
     GameData_22205f0 = 0;
-    GameData_22205f8 = (__int64)GameRoutine_f2ed40;
+    GameData_22205f8 = (__int64)game_hub_f2ed40;
     GameData_2220600 = 0;
     GameData_2220608 = 0;
     GameData_2220610 = 0;

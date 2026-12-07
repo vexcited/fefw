@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7c51c0(_QWORD);
+__int64 game_GameView_Update(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern _DWORD GameData_21d925c[32];
 extern __int64 (*GameData_1fd4ea0[])();
@@ -24,7 +24,7 @@ __int64 CameraManager_Destructor(_QWORD* a1)
   *a1 = game_hub_CameraManager_vtable;
   v2 = --GameData_21d92dc;
   GameData_21d92e0 = GameData_21d925c[v2];
-  GameRoutine_7c51c0(a1);
+  game_GameView_Update(a1);
   (*(void (**)(__int64))(*(_QWORD*)GameData_21c96a8 + 24LL))(GameData_21c96a8);
   result = GameData_21c96a8;
   if (GameData_21c96a8 != 0) {

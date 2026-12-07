@@ -10,10 +10,10 @@ __int64 HubSystemMenu_Unknown143();
 __int64 HubSystemMenu_Unknown144();
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_158a7c0(unsigned int);
-__int64 GameRoutine_1592690(__int64, _BYTE*, _BYTE*, char*);
-__int64 GameRoutine_15939a0(__int64 result);
-__int64 GameRoutine_1840e20(__int64, __int64);
+__int64 GameHr_158a7c0(unsigned int);
+__int64 game_gameui_1592690(__int64, _BYTE*, _BYTE*, char*);
+__int64 GameHr_15939a0(__int64 result);
+__int64 GameHr_1840e20(__int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -22,7 +22,7 @@ extern __int64* GameData_212c790;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64 game_GameModeData_instance_;
-void GameRoutine_1593850(__int64*, __int64);
+void GameHr_1593850(__int64*, __int64);
 __int64 HubSystemMenu_cdffa0(__int64 a1);
 
 __int64 HubSystemMenu_Unknown143()
@@ -118,7 +118,7 @@ __int64 HubSystemMenu_cdffa0(__int64 a1)
       v9 = *(_QWORD*)(game_GameModeData_instance_ + 24);
       if (v9 != 0) {
         LOBYTE(v29_.v29) = *(_BYTE*)(*(_QWORD*)(v9 + 24) + 33LL);
-        GameRoutine_1592690((__int64)v7, &v29_.v29, (_BYTE*)(v9 + 88),
+        game_gameui_1592690((__int64)v7, &v29_.v29, (_BYTE*)(v9 + 88),
                             (char*)(v9 + 89));
       }
     }
@@ -141,8 +141,8 @@ __int64 HubSystemMenu_cdffa0(__int64 a1)
     }
     v13 = 0;
   LABEL_19:
-    v14 = GameRoutine_158a7c0(v13);
-    GameRoutine_1840e20(v11, v14);
+    v14 = GameHr_158a7c0(v13);
+    GameHr_1840e20(v11, v14);
     if (*GameData_212c790 != 0) {
       v21 = *(_QWORD*)(*GameData_212c790 + 8);
       v22 = *(_DWORD*)(v21 + 56);
@@ -175,12 +175,12 @@ __int64 HubSystemMenu_cdffa0(__int64 a1)
   LABEL_26:
     v27 = 0;
   LABEL_27:
-    GameRoutine_1593850(v7, v27);
+    GameHr_1593850(v7, v27);
     v28 = ui_LayoutAccessor_FindPane(v7, (__int64)"IconSpot");
     if (v28 != 0) {
       v28 = __dynamic_cast(v28, GameData_212d670[0], GameData_212d678[0], 0);
     }
-    result = GameRoutine_15939a0(v28);
+    result = GameHr_15939a0(v28);
   LABEL_30:
     if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {

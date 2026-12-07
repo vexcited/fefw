@@ -22,7 +22,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_1038880(char**, _QWORD*);
+char* game_1038880(char**, _QWORD*);
 void LayoutAccessor_1562680(__int64*, __int64, float);
 void CondTalkIconList_Unknown2(__int64 a1, __int64 a2);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -177,7 +177,7 @@ void CondTalkIconList_Unknown2(__int64 a1, __int64 a2)
                 v30_.v35 = nullptr;
                 v30_.v36 = nullptr;
                 if ((unsigned __int64)v25 >= v26) {
-                  v28 = GameRoutine_1038880((char**)(a1 + 24), &v30_.v30);
+                  v28 = game_1038880((char**)(a1 + 24), &v30_.v30);
                   v29 = v30_.v33;
                   *(_QWORD*)(a1 + 32) = v28;
                   if (v29 != 0) {

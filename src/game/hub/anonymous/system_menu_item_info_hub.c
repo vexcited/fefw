@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
-__int64 GameRoutine_1855a20(_QWORD, _QWORD);
-__int64 GameRoutine_820d50(_QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
+__int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(_QWORD, _QWORD);
+__int64 game_820d50(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -78,7 +78,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
     _QWORD v46[2];
   } v45_;
 
-  v2 = GameRoutine_820d50(11);
+  v2 = game_820d50(11);
   if (game_GameModeData_instance_ != 0 &&
       (v3 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v2)) != 0) {
@@ -103,7 +103,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
     else {
       v8 = v6;
     }
-    v9 = GameRoutine_16eb960(v8, &v45_.v45);
+    v9 = GameHr_16eb960(v8, &v45_.v45);
     v10 = *(_QWORD*)(a1 + 8);
     v11 = (_QWORD*)fw_memory_g_heap_manager_ptr;
     if (v10 == 0 ||
@@ -132,7 +132,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       *(_BYTE*)(v34 + 82) = 1;
       *(_QWORD*)v34 = GameData_212d6c0[0] + 2;
       *(_QWORD*)(v34 + 8) = 0;
-      GameRoutine_16e0c00(v9, v34);
+      BasicMenuCursor_16e0c00(v9, v34);
       v35 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
       *(_QWORD*)(v35 + 16) = 0;
       *(_QWORD*)(v35 + 24) = 0;
@@ -155,7 +155,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       *(_BYTE*)(v35 + 82) = 1;
       *(_QWORD*)v35 = GameData_212d648[0] + 2;
       *(_QWORD*)(v35 + 8) = 0;
-      GameRoutine_16e0c00(v9, v35);
+      BasicMenuCursor_16e0c00(v9, v35);
       v36 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
       *(_QWORD*)(v36 + 16) = 0;
       *(_QWORD*)(v36 + 24) = 0;
@@ -180,7 +180,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       *(_QWORD*)v36 = GameData_212d650[0] + 2;
       *(_QWORD*)(v36 + 8) = 0;
     LABEL_23:
-      GameRoutine_16e0c00(v9, v28);
+      BasicMenuCursor_16e0c00(v9, v28);
       v37 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
       v38 = *(_QWORD*)(a1 + 8);
       if (v38 != 0 && (v39 = __dynamic_cast(v38, GameData_212e030[0],
@@ -190,8 +190,8 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       else {
         v40 = 0;
       }
-      GameRoutine_1855a20(v37, v40);
-      GameRoutine_16e0c00(v9, v37);
+      game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(v37, v40);
+      BasicMenuCursor_16e0c00(v9, v37);
       v41 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
       *(_QWORD*)(v41 + 16) = 0;
       *(_QWORD*)(v41 + 24) = 0;
@@ -214,7 +214,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       *(_BYTE*)(v41 + 82) = 1;
       *(_QWORD*)v41 = GameData_212d658[0] + 2;
       *(_QWORD*)(v41 + 8) = 0;
-      GameRoutine_16e0c00(v9, v41);
+      BasicMenuCursor_16e0c00(v9, v41);
       v42 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
       *(_QWORD*)(v42 + 16) = 0;
       *(_QWORD*)(v42 + 24) = 0;
@@ -237,7 +237,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       *(_BYTE*)(v42 + 82) = 1;
       *(_QWORD*)v42 = GameData_212d6c8[0] + 2;
       *(_QWORD*)(v42 + 8) = 0;
-      GameRoutine_16e0c00(v9, v42);
+      BasicMenuCursor_16e0c00(v9, v42);
       v43 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
       *(_QWORD*)(v43 + 16) = 0;
       *(_QWORD*)(v43 + 24) = 0;
@@ -269,7 +269,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
           *(_BYTE*)(v43 + 81) = 0;
         }
       }
-      GameRoutine_16e0c00(v9, v43);
+      BasicMenuCursor_16e0c00(v9, v43);
       return 10;
     }
     v13 = fw_memory_HeapManager_Allocate(*v11, 176, 16, 0);
@@ -314,7 +314,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       memcpy(v19, v17, v18);
       v14[20] = v20;
     }
-    GameRoutine_16e0c00(v9, v14);
+    BasicMenuCursor_16e0c00(v9, v14);
     v13 = fw_memory_HeapManager_Allocate(*v11, 176, 16, 0);
     v21 = (_QWORD*)v13;
     *(_QWORD*)(v13 + 16) = 0;
@@ -357,7 +357,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       memcpy(v26, v24, v25);
       v21[20] = v27;
     }
-    GameRoutine_16e0c00(v9, v21);
+    BasicMenuCursor_16e0c00(v9, v21);
     v13 = fw_memory_HeapManager_Allocate(*v11, 176, 16, 0);
     *(_QWORD*)(v13 + 80) = 0;
     *(_QWORD*)(v13 + 88) = 0;

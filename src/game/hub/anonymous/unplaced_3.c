@@ -13,7 +13,7 @@ extern __int64 GameData_212ebf8[2];
 extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_hub_ProcHubSeqView_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-void GameRoutine_d799f0(__int64);
+void game_hub_d799f0(__int64);
 __int64 game_hub_anonymous_d8b3a0();
 
 __int64 game_hub_anonymous_d8b3a0()
@@ -50,7 +50,7 @@ __int64 game_hub_anonymous_d8b3a0()
       if (v3 == 0) {
         (**(void (***)(__int64))(v2 + 168))(v2 + 168);
       }
-      GameRoutine_d799f0(v2);
+      game_hub_d799f0(v2);
     }
     if ((*(_BYTE*)(v2 + 162) & 1) == 0) {
       *(_BYTE*)(v2 + 162) = 1;
@@ -59,7 +59,7 @@ __int64 game_hub_anonymous_d8b3a0()
       if (v4 == 0) {
         (**(void (***)(__int64))(v2 + 184))(v2 + 184);
       }
-      GameRoutine_d799f0(v2);
+      game_hub_d799f0(v2);
     }
   }
   result = *(_QWORD*)GameData_212dbf8;

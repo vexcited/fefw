@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_d9b060(PSEUDO_X8, _QWORD*,
+__attribute__((swiftcall)) void Manager_d9b060(PSEUDO_X8, _QWORD*,
                                                    const char*, __int64,
                                                    __int64, __int64, __int64*,
                                                    int);
@@ -34,7 +34,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void CharacterRotate_d519c0(int8x16_t*);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) String_60a1d0();
 __attribute__((swiftcall)) void as_d9b900(PSEUDO_X8, __int64, __int64, __int64,
                                           __int64, __int64, _QWORD*, __int64,
@@ -252,7 +252,7 @@ void game_hub_d9a500(_QWORD* a1, __int64 a2, __int64 a3)
   v22_.v23 = 0;
   v22_.v24 = 0;
   v22_.v22 = 0;
-  GameRoutine_d9b060((void*)(v25_.v25), a1, "void", 4, a2, a3, &v22_.v22, 0);
+  Manager_d9b060((void*)(v25_.v25), a1, "void", 4, a2, a3, &v22_.v22, 0);
   Manager_d9b420((void*)(&v19_.v19), a1, (unsigned __int8*)v25_.v25);
   v7 = v19_.v19;
   v6 = v19_.v20;
@@ -869,7 +869,7 @@ void game_hub_f8ad80(__int64 a1)
 
   if ((*(_BYTE*)(a1 + 168) & 1) == 0) {
     if ((*(_BYTE*)(GameData_2212268 + 24) & 1) == 0) {
-      GameRoutine_8123d0();
+      GameHr_8123d0();
     }
     v4 = *(_QWORD*)GameData_212dc50[0];
     v2 = *(unsigned __int8*)(GameData_2212268 + 12);

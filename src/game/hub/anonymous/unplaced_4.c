@@ -8,7 +8,7 @@ __int64 GameHr_10c0c60(__int64);
 __int64 GameHr_c08540(__int64, __int64, __int64, unsigned int, float);
 __int64 GameHr_d70540(__int64, const char*);
 __int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_e18130(__int64 result);
+__int64 GameHr_e18130(__int64 result);
 __int64 HubCharacterNatives_cee990(__int64, unsigned __int32, int, __int64,
                                    __int64, __int64, float);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -33,10 +33,10 @@ extern int* GameData_212d300;
 extern int* GameData_212df08;
 float atan2f(float, float);
 int __cxa_guard_acquire(__int64);
-long double GameRoutine_a7f140(__int64, __int64, const char*);
+long double wld_a7f140(__int64, __int64, const char*);
 void CharacterRotate_d519c0(int8x16_t*);
 void GameHr_da5c00(__int64*);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void __cxa_guard_release(__int64);
 void game_d523c0(__int64);
 void game_hub_d799f0(__int64);
@@ -101,7 +101,7 @@ void game_hub_anonymous_da6360(__int64 a1)
   } v51_;
 
   if ((*(_BYTE*)(GameData_220d630 + 64) & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v1 = *(_DWORD*)(GameData_220d630 + 16);
   v3 = *GameData_212ebc0[0];
@@ -161,7 +161,7 @@ void game_hub_anonymous_da6360(__int64 a1)
         *(_BYTE*)(v9 + 84) = 1;
       }
       if ((*(_BYTE*)(v9 + 160) & 1) == 0 && (*(_BYTE*)(v9 + 161) & 1) != 0) {
-        GameRoutine_e18130(v9 + 64);
+        GameHr_e18130(v9 + 64);
       }
     }
     v8 += 8;
@@ -505,7 +505,7 @@ void game_hub_anonymous_f8dc00(__int64 a1)
         if (*(_QWORD*)(v5 + 512) != v14) {
           v17 = *(_QWORD*)(v14 + 8);
           if (v17 != 0) {
-            GameRoutine_a7f140(v17, (__int64)v34, "Loc_Eff_Gmc_Gate"),
+            wld_a7f140(v17, (__int64)v34, "Loc_Eff_Gmc_Gate"),
                 v18 =
                     COERCE_AS(__typeof__(v18),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

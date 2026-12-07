@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ee2760(_QWORD, _QWORD, _QWORD);
+__int64 game_hub_ee2760(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_2083310[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -66,7 +66,7 @@ __int64
 
 game_hub_anonymous_FastTravelMenuItem_JumpCall_closure_Invoke(__int64 a1)
 {
-  GameRoutine_ee2760(*GameData_212ec18[0],
+  game_hub_ee2760(*GameData_212ec18[0],
                      *(_QWORD*)(*(_QWORD*)(a1 + 16) + 88LL), a1 + 32);
   return 4;
 }

@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_62bec0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_62bec0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ccbf80(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -18,8 +18,8 @@ extern __int64* util_g_handle_slots_ptr[2];
 __int64 Locator_Destructor_alt1(__int64 a1) __asm__("Locator_Destructor");
 __attribute__((swiftcall)) void GameRoutine_d9b810(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d9af70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d9bc80(_QWORD, _QWORD, _QWORD);
+__int64 as_d9af70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 as_d9bc80(_QWORD, _QWORD, _QWORD);
 __int64 HandlePtr_cb3600(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 HubCharacterNatives_cb3e60(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -57,13 +57,13 @@ HubCharacterNatives_cb3e60_alt1(__int64*,
 bool Manager_d9af70(__int64, __int64, __int64, __int64, unsigned int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_d9bc80_alt1(__int64, __int64,
-                             __int64*) __asm__("GameRoutine_d9bc80");
+                             __int64*) __asm__("as_d9bc80");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Locator_df7860(_QWORD* a1, unsigned __int8* a2, __int64* a3);
 __int64 GameHr_cb3e60(__int64*, __int64);
 __int64 GameRoutine_62bec0_alt1(__int64 result, __int64,
-                                unsigned __int8) __asm__("GameRoutine_62bec0");
+                                unsigned __int8) __asm__("GameHr_62bec0");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void HubNatives_ccbf80(__int64);

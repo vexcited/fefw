@@ -13,7 +13,7 @@ _QWORD* CharacterSituation_Destructor_alt1(_QWORD* result) __asm__(
     "CharacterSituation_Destructor");
 __attribute__((swiftcall)) void GameRoutine_112eec0(PSEUDO_X8, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6b7aa0(_QWORD);
+__int64 GameHr_6b7aa0(_QWORD);
 __int64 GameRoutine_f96ec0(__int64, _QWORD*, __int64, __int64, bool*);
 __int64 GameRoutine_f991e0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -132,7 +132,7 @@ __int64 game_hub_f96ec0(__int64, __int64, __int64, __int64*, bool*);
 extern __int64 GameData_212c6c8;
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_6b7aa0_alt1(__int64, __int64*, __int64*,
-                             unsigned __int64) __asm__("GameRoutine_6b7aa0");
+                             unsigned __int64) __asm__("GameHr_6b7aa0");
 void __attribute__((noreturn))
 GameRoutine_f9a220_alt1() __asm__("GameRoutine_f9a220");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -141,12 +141,12 @@ void game_hub_CharacterSituation_Rebuild_lambda0_Invoke(__int64 a1,
 __int64 CharacterSituation_f94550_alt2(long double);
 __int64 CharacterSituation_f98540_alt2(_QWORD, _QWORD);
 __int64 CharacterSituation_f99780_alt3(_QWORD);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a09cf0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt3(_QWORD);
-float GameRoutine_1a0a6a0(float, float);
+float fmodf_plt(float, float);
 _QWORD* GameRoutine_64df20_alt2(_QWORD*, __int64, unsigned __int64);
 __int64 game_hub_f960c0_alt1(__int64, __int64*);
 __int64 game_hub_f96ec0_alt1(__int64, __int64, __int64, __int64, bool*);

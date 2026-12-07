@@ -13,13 +13,13 @@ extern _UNALIGNED_INT64 GameData_22110ac;
 __int64 CharacterControllerPlayer_10c8e20(__int64 result);
 __int64 CharacterInputPlayer_da9a80(_QWORD, _QWORD);
 __int64 DungeonController_f5f760(void);
-__int64 GameRoutine_cecb70(_QWORD);
-__int64 GameRoutine_cecf30(_QWORD);
-__int64 GameRoutine_cf12a0(_QWORD);
-__int64 GameRoutine_da21c0(_QWORD, _QWORD);
+__int64 GameHr_cecb70(_QWORD);
+__int64 GameHr_cecf30(_QWORD);
+__int64 GameHr_cf12a0(_QWORD);
+__int64 GameHr_da21c0(_QWORD, _QWORD);
 __int64 GameRoutine_daa020(_QWORD, _QWORD);
 __int64 GameRoutine_dac8c0(_QWORD, _QWORD);
-__int64 GameRoutine_efbb60(_QWORD, _QWORD, _QWORD, long double);
+__int64 GameHr_efbb60(_QWORD, _QWORD, _QWORD, long double);
 __int64 HubCharacterNatives_caea10(_QWORD, _QWORD, _QWORD);
 __int64 HubCharacterNatives_cec780(_QWORD*);
 __int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
@@ -64,11 +64,11 @@ collision_670c60_alt1(PSEUDO_X8, float32x4_t* result, float32x4_t*,
                       __int64) __asm__("collision_670c60");
 __int64 EventManager_cbc520(_QWORD, _QWORD, _QWORD);
 __int64 FastTravelManager_ee24d0(_QWORD, _QWORD);
-__int64 GameRoutine_d34180(_QWORD, _QWORD, long double);
-__int64 GameRoutine_d6f4f0(_QWORD);
-__int64 GameRoutine_f71d40(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_d34180(_QWORD, _QWORD, long double);
+__int64 GameHr_d6f4f0(_QWORD);
+__int64 GameHr_f71d40(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_f71d40_alt1(__int64, __int64,
-                                __int64) __asm__("GameRoutine_f71d40");
+                                __int64) __asm__("GameHr_f71d40");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -90,7 +90,7 @@ extern __int64 GameData_212dc68;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 float powf(long double, float);
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 game_hub_CharacterControllerPlayer_UpdateAccessLookTo_alt1(
     __int64 a1,
     long double
@@ -112,8 +112,8 @@ __int64 CharacterInputPlayer_da9a80_alt1(__int64 result, __int64) __asm__(
 __int64
 FastTravelManager_ee24d0_alt1(__int64,
                               __int64) __asm__("FastTravelManager_ee24d0");
-__int64 GameRoutine_cecf30_alt1(__int64) __asm__("GameRoutine_cecf30");
-__int64 GameRoutine_d6f4f0_alt1(__int64) __asm__("GameRoutine_d6f4f0");
+__int64 GameRoutine_cecf30_alt1(__int64) __asm__("GameHr_cecf30");
+__int64 GameRoutine_d6f4f0_alt1(__int64) __asm__("GameHr_d6f4f0");
 __int64
 HubCharacterNatives_caea10_alt1(__int64 result, int,
                                 char) __asm__("HubCharacterNatives_caea10");
@@ -123,10 +123,10 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 float powf_alt1(float, float) __asm__("powf");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_cf12a0_alt1(_QWORD*) __asm__("GameRoutine_cf12a0");
-void GameRoutine_d34180_alt1(_QWORD*, __int64) __asm__("GameRoutine_d34180");
+void GameRoutine_cf12a0_alt1(_QWORD*) __asm__("GameHr_cf12a0");
+void GameRoutine_d34180_alt1(_QWORD*, __int64) __asm__("GameHr_d34180");
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 CharacterControllerPlayer_Destructor(__int64 a1);
 _QWORD* game_hub_CharacterControllerPlayer_UpdateAccessLookTo(__int64 a1,
@@ -137,9 +137,9 @@ extern __int64 GameData_212dc48[5];
 __attribute__((swiftcall)) void game_hub_e1b4d0(PSEUDO_X8, _QWORD, int);
 __attribute__((swiftcall)) void game_zview_d57000(PSEUDO_X8, _QWORD, _QWORD,
                                                   _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_da21c0_alt1(__int64, int*) __asm__("GameRoutine_da21c0");
+__int64 GameRoutine_da21c0_alt1(__int64, int*) __asm__("GameHr_da21c0");
 __int64 GameRoutine_efbb60_alt1(__int64, __int64*,
-                                char) __asm__("GameRoutine_efbb60");
+                                char) __asm__("GameHr_efbb60");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -184,10 +184,10 @@ __int64 game_hub_CharacterControllerPlayer_CharacterControllerPlayer(__int64 a1,
     }
     *(_QWORD*)(v4 + 56) = 0;
   }
-  GameRoutine_cf12a0(v4);
+  GameHr_cf12a0(v4);
   HubCharacterNatives_ceca80(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL),
                              0x8000000000000LL, 1);
-  GameRoutine_cecb70(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL));
+  GameHr_cecb70(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL));
   v5 = *(_QWORD*)(a1 + 8);
   v10_.v10[0] = GameData_200a4b8;
   v10_.v10[1] = a1;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d523c0(_QWORD);
+__int64 game_d523c0(_QWORD);
 __int64 StackEvasion_DeletingDestructor(__int64 result);
 __int64 StackEvasion_Unknown2(__int64 result);
 bool StackEvasion_Unknown4(__int64 a1);
@@ -29,7 +29,7 @@ __int64 StackEvasion_DeletingDestructor(__int64 result)
     *(_BYTE*)(v3 + 96) = 1;
     *(_DWORD*)(v3 + 32) = 1078530000;
     *(_BYTE*)(v3 + 37) = 1;
-    return GameRoutine_d523c0(*(_QWORD*)(*(_QWORD*)(v3 + 16) + 488LL));
+    return game_d523c0(*(_QWORD*)(*(_QWORD*)(v3 + 16) + 488LL));
   }
   return result;
 }

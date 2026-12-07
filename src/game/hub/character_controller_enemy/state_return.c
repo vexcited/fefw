@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cfa2a0(_QWORD);
+__int64 WaitRelease_cfa2a0(_QWORD);
 __int64 StateReturn_Unknown5(__int64 result);
 
 __int64 StateReturn_Unknown5(__int64 result)
@@ -25,7 +25,7 @@ __int64 StateReturn_Unknown5(__int64 result)
       *(_DWORD*)(v1 + 32) = v2;
       *(_BYTE*)(v1 + 36) = 1;
       if ((*(_BYTE*)(v1 + 112) & 1) == 0 && (*(_BYTE*)(v1 + 113) & 1) != 0) {
-        return GameRoutine_cfa2a0(v1 + 16);
+        return WaitRelease_cfa2a0(v1 + 16);
       }
     }
   }

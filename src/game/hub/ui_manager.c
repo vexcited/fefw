@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1567000(_QWORD, _QWORD);
+__int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fdd630[])();
@@ -84,7 +84,7 @@ __int64 UIManager_Destructor(_QWORD* a1)
   }
   result = game_gameui_Footer_instance_;
   if (game_gameui_Footer_instance_ != 0) {
-    result = GameRoutine_1567000(game_gameui_Footer_instance_, 1);
+    result = GameHr_1567000(game_gameui_Footer_instance_, 1);
   }
   v9 = a1[17];
   if (v9 != 0) {

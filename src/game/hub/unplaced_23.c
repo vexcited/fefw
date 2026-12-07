@@ -17,8 +17,8 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 GameData_21ec7c0;
 extern char GameData_1a9180c[28];
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+int memcmp_plt(__int64, __int64, unsigned __int64);
+unsigned __int64 strlen_plt(const char*);
 void CharacterRotate_d519c0(int8x16_t*);
 void Character_ca9280(__int64);
 __attribute__((swiftcall)) void game_hub_cb9480(PSEUDO_X8 x8_, __int64 a1,
@@ -157,9 +157,9 @@ __attribute__((swiftcall)) void game_hub_cb9480(PSEUDO_X8 x8_, __int64 a1,
           if (*v25 != 0) {
             v27 = *(_QWORD*)(v26 + 16);
             v28 = *(const char**)(v27 + 8);
-            v16 = GameRoutine_1a09c70(v28);
+            v16 = strlen_plt(v28);
             if (v23 == v16) {
-              v16 = GameRoutine_1a09cf0(v22, (__int64)v28, v23);
+              v16 = memcmp_plt(v22, (__int64)v28, v23);
               if ((_DWORD)v16 == 0) {
                 break;
               }
@@ -167,9 +167,9 @@ __attribute__((swiftcall)) void game_hub_cb9480(PSEUDO_X8 x8_, __int64 a1,
             v29 = *(_QWORD*)(*(_QWORD*)(v27 + 24) + 1784LL);
             if (v29 != 0) {
               v30 = *(const char**)(v29 + 8);
-              v16 = GameRoutine_1a09c70(v30);
+              v16 = strlen_plt(v30);
               if (v23 == v16) {
-                v16 = GameRoutine_1a09cf0(v22, (__int64)v30, v23);
+                v16 = memcmp_plt(v22, (__int64)v30, v23);
                 if ((_DWORD)v16 == 0) {
                   break;
                 }

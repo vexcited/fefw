@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_7a8220(_QWORD* result, _QWORD*);
+_QWORD* GameHr_7a8220(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_eec580(PSEUDO_X8, _QWORD, _QWORD,
                                             long double);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_d9d640(__int64 result);
 __int64 Manager_d9d980(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -13,7 +13,7 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_d99480(_QWORD*, __int64, char);
+__n128 game_hub_d99480(_QWORD*, __int64, char);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN** GameData_212f0f0;
 extern _UNKNOWN GameData_1ac690d;
@@ -28,7 +28,7 @@ extern __int64 game_GameModeData_instance_;
 extern int GameData_22127b8;
 extern int GameData_22127c8;
 extern int GameData_22127d8;
-void GameRoutine_629ac0(__int64, __int64, __n128);
+void GameHr_629ac0(__int64, __int64, __n128);
 void __attribute__((noreturn)) String_60a1d0();
 void HubScript_Destructor_alt1(__int64 a1,
                                __n128 a2) __asm__("HubScript_Destructor");
@@ -39,16 +39,16 @@ __attribute__((swiftcall)) void game_eec580_alt1(PSEUDO_X8, _QWORD,
                                                  _QWORD) __asm__("game_eec580");
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_629ac0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_629ac0");
+                                __int64) __asm__("GameHr_629ac0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameRoutine_7a8220");
+void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
 void GameRoutine_d99480_alt1(_QWORD*, const char*,
-                             char) __asm__("GameRoutine_d99480");
+                             char) __asm__("game_hub_d99480");
 void GameRoutine_d9d640_alt1(__int64*) __asm__("GameRoutine_d9d640");
 void Manager_d9d980_alt1(_QWORD*) __asm__("Manager_d9d980");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

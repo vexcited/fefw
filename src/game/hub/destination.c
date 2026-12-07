@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_f7dc20(__int64*, __int64);
-__int64 GameRoutine_f7de90(__int64, __int64*);
+__int64 GameHr_f7de90(__int64, __int64*);
 __int64 GameRoutine_f7e580(_QWORD);
 __int64 GameRoutine_f7e700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -410,7 +410,7 @@ __int64 game_hub_Destination_GetFindInfoPopupFlag_lambda0_Invoke(__int64 result,
       result = GameHr_f7dc20(v7, &v9_.v9);
     }
     else {
-      result = GameRoutine_f7de90(v8, &v9_.v9) + 160;
+      result = GameHr_f7de90(v8, &v9_.v9) + 160;
     }
     v7[1] = result;
   }

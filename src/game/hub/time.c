@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_1553220(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fe3428[])();
@@ -16,7 +16,7 @@ extern int GameData_2216250;
 __int64
 Time_Destructor_e1dfb0_alt1(__int64 result) __asm__("Time_Destructor_e1dfb0");
 __int64 Time_e1e170(__int64 a1);
-__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameRoutine_1553220");
+__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameHr_1553220");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

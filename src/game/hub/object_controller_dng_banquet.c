@@ -20,7 +20,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ObjectControllerDngBanquet_DeletingDestructor(_QWORD* a1);
-_QWORD* GameRoutine_dbc1e0(_QWORD*, __int64);
+_QWORD* GameHr_dbc1e0(_QWORD*, __int64);
 __attribute__((swiftcall)) void game_hub_e1bfe0(PSEUDO_X8, __int64, __int64,
                                                 __int64*);
 __int64 game_hub_Object_EnableAccess(__int64, __int64, unsigned int);
@@ -164,7 +164,7 @@ void game_hub_ObjectControllerDngBanquet_InitializeImpl(__int64* a1)
       }
     }
   }
-  v10 = GameRoutine_dbc1e0(*(_QWORD**)GameData_212c6a0[0],
+  v10 = GameHr_dbc1e0(*(_QWORD**)GameData_212c6a0[0],
                            *(_QWORD*)(a1[1] + 72));
   if (v10 != nullptr && *((_DWORD*)v10 + 3) != 0) {
     game_hub_dfc000(a1[1]);

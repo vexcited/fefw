@@ -8,9 +8,9 @@ __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 DungeonEnemyTrajectory_fa03f0(__int64 a1, char a2);
 __attribute__((swiftcall)) void DungeonController_f5f960(PSEUDO_X8);
-__int64** GameRoutine_14a1940(__int64** result, float);
+__int64** GameHr_14a1940(__int64** result, float);
 __int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_14a17c0(__int64*, float32x4_t);
+__int64 GameHr_14a17c0(__int64*, float32x4_t);
 __int64 GameRoutine_14a1b00(__int64*, float);
 __int64 GameRoutine_14a3920(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -694,8 +694,8 @@ LABEL_28:
                                         LANES128(v91).n128_f32[2]) *
                             0x1.ca5dc20000000p+5f) +
                     -0x1.6800000000000p+6f;
-              GameRoutine_14a17c0((__int64*)(a1 + 216), v157);
-              GameRoutine_14a1940((__int64**)(a1 + 216), v92);
+              GameHr_14a17c0((__int64*)(a1 + 216), v157);
+              GameHr_14a1940((__int64**)(a1 + 216), v92);
               v93 = *(_QWORD*)(a1 + 216);
               v94 = *(_QWORD*)v93;
               if (*(_QWORD*)v93 != 0 &&
@@ -718,8 +718,8 @@ LABEL_28:
                                           LANES128(v95).n128_f32[2]) *
                               0x1.ca5dc20000000p+5f) +
                       -0x1.6800000000000p+6f;
-                GameRoutine_14a17c0((__int64*)(a1 + 232), v157);
-                GameRoutine_14a1940((__int64**)(a1 + 232), v96);
+                GameHr_14a17c0((__int64*)(a1 + 232), v157);
+                GameHr_14a1940((__int64**)(a1 + 232), v96);
                 v97 = *(_QWORD*)(a1 + 232);
                 v98 = *(_QWORD*)v97;
                 if (*(_QWORD*)v97 != 0 &&
@@ -740,8 +740,8 @@ LABEL_28:
                                              LANES128(v99).n128_f32[2]) *
                                  0x1.ca5dc20000000p+5f) +
                          -0x1.6800000000000p+6f;
-                  GameRoutine_14a17c0((__int64*)(a1 + 248), v157);
-                  GameRoutine_14a1940((__int64**)(a1 + 248), v100);
+                  GameHr_14a17c0((__int64*)(a1 + 248), v157);
+                  GameHr_14a1940((__int64**)(a1 + 248), v100);
                   v101 = *(__int64**)(a1 + 248);
                   v102 = *v101;
                   if (*v101 != 0 &&

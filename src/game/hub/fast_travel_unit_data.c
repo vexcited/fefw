@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1212140(_QWORD);
+__int64 UnitUtil_1212140(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -35,10 +35,10 @@ __int64 FastTravelUnitData_Unknown2(__int64 a1)
     return 0;
   }
   v6 = *(_QWORD*)(a1 + 32);
-  GameRoutine_1212140(&v6);
+  UnitUtil_1212140(&v6);
   v3 = *(_QWORD*)(a1 + 32);
   v6 = v3;
-  v4 = GameRoutine_1212140(&v6);
+  v4 = UnitUtil_1212140(&v6);
   result = 0;
   if ((v4 & 1) != 0 && v3 != 0) {
     if (game_GameModeData_instance_ != 0) {

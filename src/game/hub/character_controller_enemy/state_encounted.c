@@ -12,7 +12,7 @@ __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN GameData_22110b8;
 typedef __int64 GameAlign_22110ac __attribute__((aligned(4)));
 extern GameAlign_22110ac GameData_22110ac;
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD, _QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD, _QWORD);
 __int64 StateEncounted_Unknown3(__int64 a1);
 __int64 StateEncounted_Unknown5(__int64 result);
 __int64 CharacterInputPlayer_da9a80(__int64 result, __int64);
@@ -22,7 +22,7 @@ __int64 WaitRelease_cfa2a0(__int64 result);
 __int64 game_d523c0(__int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 
 __int64 StateEncounted_Unknown3(__int64 a1)

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_17b8dd0(__int64);
+__int64 GameHr_17b8dd0(__int64);
 extern __int64 GameData_212c6a0[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_hub_ProgressEventView_instance_;
@@ -83,7 +83,7 @@ void game_hub_e2a980()
   }
   *(_QWORD*)(*(_QWORD*)v0 + 328LL) &= 0xFFFFFFFFFFFFFFF8LL;
   if (game_hub_ProgressEventView_instance_ != 0) {
-    GameRoutine_17b8dd0(game_hub_ProgressEventView_instance_);
+    GameHr_17b8dd0(game_hub_ProgressEventView_instance_);
   }
   if (game_script_hub_talk_g_select_menu != 0) {
     *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 12;

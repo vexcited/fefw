@@ -13,10 +13,10 @@ __int64 ProcHubSeqTalkSelect_Destructor(__int64 a1, long double a2);
 __int64 ProcHubSeqTalkSelect_DeletingDestructor_alt1(
     __int64 a1,
     long double a2) __asm__("ProcHubSeqTalkSelect_DeletingDestructor");
-__int64 GameRoutine_cb18f0(_QWORD, _QWORD);
-__int64 GameRoutine_d5da40(_QWORD, _QWORD);
-__int64 GameRoutine_efa9a0(_QWORD, _QWORD);
-__int64 GameRoutine_efc3b0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_cb18f0(_QWORD, _QWORD);
+__int64 game_d5da40(_QWORD, _QWORD);
+__int64 game_hub_efa9a0(_QWORD, _QWORD);
+__int64 game_hub_efc3b0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(void);
 extern __int64 GameData_212dbf0[2];
 extern __int64 GameData_21f3d10;
@@ -122,10 +122,10 @@ __int64 game_hub_anonymous_ProcHubSeqTalkSelect_MainSeq_closure_Invoke_10468d0(
       v5[1] = v2;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
                                 memory_order_relaxed);
-      GameRoutine_efc3b0(v3, v5, 1, 0);
+      game_hub_efc3b0(v3, v5, 1, 0);
       std___1___shared_weak_count___release_weak(v2);
     }
-    GameRoutine_efa9a0(v3, 1);
+    game_hub_efa9a0(v3, 1);
     return std___1___shared_weak_count___release_weak(v2);
   }
   else {
@@ -133,9 +133,9 @@ __int64 game_hub_anonymous_ProcHubSeqTalkSelect_MainSeq_closure_Invoke_10468d0(
     if (*(_DWORD*)(v3 + 68) != 1) {
       v5[0] = v1;
       v5[1] = 0;
-      GameRoutine_efc3b0(v3, v5, 1, 0);
+      game_hub_efc3b0(v3, v5, 1, 0);
     }
-    return GameRoutine_efa9a0(v3, 1);
+    return game_hub_efa9a0(v3, 1);
   }
 }
 

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_d8cf60(_QWORD);
+__int64 game_d8cf60(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -13,7 +13,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcTelopReminder_Destructor(__int64 a1);
 __int64 ProcTelopReminder_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcTelopReminder_DeletingDestructor");
-__int64 GameRoutine_d8cf60_alt1(__int64 result) __asm__("GameRoutine_d8cf60");
+__int64 GameRoutine_d8cf60_alt1(__int64 result) __asm__("game_d8cf60");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
@@ -25,7 +25,7 @@ __int64 ProcTelopReminder_Destructor(__int64 a1)
 {
   *(_QWORD*)a1 = game_hub_anonymous_ProcTelopReminder_vtable;
   if (*(_BYTE*)(a1 + 152) == 1) {
-    GameRoutine_d8cf60(GameData_21f3cb8);
+    game_d8cf60(GameData_21f3cb8);
     *(_BYTE*)(a1 + 152) = 0;
   }
   *(_QWORD*)a1 = game_ProcInst_vtable;

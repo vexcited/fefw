@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d523c0(_QWORD);
+__int64 game_d523c0(_QWORD);
 __int64 StateEscape_Unknown3(__int64 result);
 __int64 StateEscape_Unknown5(__int64 result);
 
@@ -28,7 +28,7 @@ __int64 StateEscape_Unknown3(__int64 result)
     *(_BYTE*)(v3 + 64) = 0;
     *(_QWORD*)(v3 + 80) = 0;
     *(_DWORD*)(v3 + 32) = 1086918619;
-    return GameRoutine_d523c0(*(_QWORD*)(v4 + 488));
+    return game_d523c0(*(_QWORD*)(v4 + 488));
   }
   return result;
 }

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_c43b70(_QWORD);
-__int64 GameRoutine_dfa7a0(_QWORD, float);
+__int64 GameHr_c43b70(_QWORD);
+__int64 game_hub_dfa7a0(_QWORD, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_hub_ObjectBuildMapObj_vtable[])();
 extern __int64 GameData_21c6978;
@@ -14,12 +14,12 @@ bool ObjectBuildMapObj_Unknown2();
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* CharacterTrailVertex_d35160(__int64* result, _DWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_f2d770(__int64*, _QWORD*);
+__int64 GameHr_f2d770(__int64*, _QWORD*);
 __int64 ObjectBuildCreate_c21360(__int64, __int64, __int64);
 __int64 game_hub_dfc1e0(__int64);
 __int64 strlen(_QWORD);
 extern __int64 GameData_212c638;
-void GameRoutine_dfa900(__int64);
+void game_hub_dfa900(__int64);
 __int64* ObjectBuildMapObj_Unknown6(__int64* a1);
 
 _QWORD* ObjectBuildMapObj_Destructor(_QWORD* result)
@@ -61,7 +61,7 @@ _QWORD* ObjectBuildMapObj_Destructor(_QWORD* result)
       v4 |= v7 & v6 & v8;
     } while (v2 != v3);
     if ((v4 & 1) != 0) {
-      result = (_QWORD*)GameRoutine_dfa7a0(result[7], 0.3f);
+      result = (_QWORD*)game_hub_dfa7a0(result[7], 0.3f);
     }
   }
   v9 = v1[1];
@@ -97,7 +97,7 @@ bool ObjectBuildMapObj_Unknown2()
   _BOOL8 result;
 
   v0 = *(_QWORD*)(*(_QWORD*)(GameData_21c6978 + 32) - 8LL);
-  if ((GameRoutine_c43b70(*(_QWORD*)(v0 + 56)) & 1) == 0) {
+  if ((GameHr_c43b70(*(_QWORD*)(v0 + 56)) & 1) == 0) {
     return false;
   }
   v1 = *(_QWORD*)(v0 + 64);
@@ -230,7 +230,7 @@ __int64* ObjectBuildMapObj_Unknown6(__int64* a1)
                       (LANES64(v25).n64_u8[4] & 1) != 0) {
                   LABEL_33:
                     a1[2] = a1[1];
-                    GameRoutine_f2d770(a1 + 1, &v39);
+                    GameHr_f2d770(a1 + 1, &v39);
                     result = (__int64*)game_hub_dfc1e0(a1[7]);
                     if (result != nullptr) {
                       v27 = result;
@@ -283,7 +283,7 @@ __int64* ObjectBuildMapObj_Unknown6(__int64* a1)
                   LANES128(*(v23)).n128_u64[0] = LANES128(v12[22]).n128_u64[0];
                   LANES128(v15[65]).n128_u8[0] = 1;
                 }
-                GameRoutine_dfa900((__int64)v15);
+                game_hub_dfa900((__int64)v15);
                 goto LABEL_33;
               }
               LANES128(v15[62]).n128_u64[0] = LANES128(v20).n128_u64[0];
@@ -295,7 +295,7 @@ __int64* ObjectBuildMapObj_Unknown6(__int64* a1)
               v15[62] = v20;
               LANES128(v15[63]).n128_u8[0] = 1;
             }
-            GameRoutine_dfa900((__int64)v15);
+            game_hub_dfa900((__int64)v15);
             v15 = (float32x4_t*)a1[7];
             goto LABEL_26;
           }
@@ -310,7 +310,7 @@ __int64* ObjectBuildMapObj_Unknown6(__int64* a1)
           LANES128(*(v16)).n128_u64[0] = LANES128(v12[19]).n128_u64[0];
           LANES128(v15[61]).n128_u8[0] = 1;
         }
-        GameRoutine_dfa900((__int64)v15);
+        game_hub_dfa900((__int64)v15);
         v15 = (float32x4_t*)a1[7];
         goto LABEL_19;
       }

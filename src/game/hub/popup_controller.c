@@ -12,7 +12,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 PopupController_Destructor(__int64 a1);
 __int64 EffectLine_fb6440(void);
 __int64 GameRoutine_d6d160(__int64, int, double, double);
-__int64 GameRoutine_fb71a0(_QWORD);
+__int64 GameHr_fb71a0(_QWORD);
 __int64 Popup2D_f7f870(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -61,8 +61,8 @@ __int64
 game_hub_PopupController_TryScreenRaycast_lambda0_Invoke(__int64 a1,
                                                          float32x4_t* a2);
 __int64 GameRoutine_d7fde0(__int64*, __int64);
-__int64 GameRoutine_d7ff80(__int64, __int64*);
-unsigned __int64* GameRoutine_d80140(unsigned __int64* result, __int64);
+__int64 GameHr_d7ff80(__int64, __int64*);
+unsigned __int64* GameHr_d80140(unsigned __int64* result, __int64);
 unsigned __int64* PopupController_d7f820_alt1(unsigned __int64* result,
                                               __int64 a2, __int64* a3,
                                               __int64 a4, __int64 a5,
@@ -86,13 +86,13 @@ extern __int64 GameData_212dc38[7];
 extern __int64 GameData_21ec7c0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 float32x4_t* game_hub_PopupController_TryScreenRaycast(float32x4_t* result);
 __int64 PopupController_d7cc30(float32x4_t* a1);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_db1400(PSEUDO_X8, __int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_d9cfa0(__int64, __int64, __int64, __int64, unsigned int);
+__int64 GameHr_d9cfa0(__int64, __int64, __int64, __int64, unsigned int);
 __int64 Registration_a4da40(__int64, __int64);
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
@@ -531,7 +531,7 @@ __int64 PopupController_d7c300(float32x4_t* a1)
                              PSEUDO_REGISTER(__n128, "v3", "=w"));
         }
         if ((LANES128(a1[4]).n128_u8[0] & 1) == 0) {
-          GameRoutine_8123d0(),
+          GameHr_8123d0(),
               v12 = COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(__n128, "v1", "=w")),
               v7 = COERCE_AS(__typeof__(v7),
@@ -745,7 +745,7 @@ float32x4_t* game_hub_PopupController_TryScreenRaycast(float32x4_t* result)
           v11 = LANES128(v6[4]).n128_u8[0];
           v24 = v10;
           if ((v11 & 1) == 0) {
-            GameRoutine_8123d0(),
+            GameHr_8123d0(),
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(float, "s0", "=w"));
           }
@@ -910,7 +910,7 @@ __int64 PopupController_d7c9e0(_QWORD* a1)
 
   v1 = a1[4];
   if (v1 != 0) {
-    return GameRoutine_fb71a0(*(_QWORD*)(v1 + 1232));
+    return GameHr_fb71a0(*(_QWORD*)(v1 + 1232));
   }
   v3 = a1[3];
   if (v3 == 0) {
@@ -926,7 +926,7 @@ __int64 PopupController_d7c9e0(_QWORD* a1)
     return 1;
   }
   if (v4 != 0) {
-    result = GameRoutine_fb71a0(*(_QWORD*)(v4 + 1688));
+    result = GameHr_fb71a0(*(_QWORD*)(v4 + 1688));
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1399,7 +1399,7 @@ __int64 PopupController_d7cc30(float32x4_t* a1)
       v92 = COERCE_AS(__typeof__(v92), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v95 = COERCE_AS(__typeof__(v95), PSEUDO_REGISTER(__n128, "v1", "=w"));
   if ((LANES128(a1[4]).n128_u8[0] & 1) == 0) {
-    GameRoutine_8123d0(),
+    GameHr_8123d0(),
         v113 = COERCE_AS(__typeof__(v113), PSEUDO_REGISTER(__n128, "v2", "=w")),
         v114 = COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v115 = COERCE_AS(__typeof__(v115), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -3436,7 +3436,7 @@ void PopupController_d7e220(__int64 a1)
       v48 = (__int64)(v9 + 33);
     }
     v8 = v61;
-    v49 = GameRoutine_d9cfa0(v46, v48, v47, (__int64)&v69_.v69, 0);
+    v49 = GameHr_d9cfa0(v46, v48, v47, (__int64)&v69_.v69, 0);
     if (v23 != 0) {
       if (v23 == v25) {
         v69_.v70 = v23;
@@ -3907,11 +3907,11 @@ void PopupController_d7f820(__int64 a1, __int64 a2, __int64* a3, __int64 a4,
         v62 = a3;
         if ((signed __int32)*(_DWORD*)(a2 + 24) >=
             (signed __int32)*(_DWORD*)(v61 + 24)) {
-          GameRoutine_d7ff80(a1, (__int64*)v61);
+          GameHr_d7ff80(a1, (__int64*)v61);
           v61 += 80;
         }
         else {
-          GameRoutine_d7ff80(a1, (__int64*)a2);
+          GameHr_d7ff80(a1, (__int64*)a2);
           a2 += 80;
         }
         a1 += 80;
@@ -3921,7 +3921,7 @@ void PopupController_d7f820(__int64 a1, __int64 a2, __int64* a3, __int64 a4,
         }
       }
       do {
-        GameRoutine_d7ff80(a1, (__int64*)v61);
+        GameHr_d7ff80(a1, (__int64*)v61);
         a1 += 80;
         v36 = v55 - 80 == v61;
         v61 += 80;
@@ -3982,13 +3982,13 @@ void PopupController_d7f820(__int64 a1, __int64 a2, __int64* a3, __int64 a4,
       else {
         a2 -= 80;
       }
-      v49 = (__int64*)(GameRoutine_d7ff80((__int64)v49, v53) - 80);
+      v49 = (__int64*)(GameHr_d7ff80((__int64)v49, v53) - 80);
       if (v50 == a6) {
         goto LABEL_84;
       }
     }
     for (; v50 != a6;
-         v49 = (__int64*)(GameRoutine_d7ff80((__int64)v49, v50) - 80)) {
+         v49 = (__int64*)(GameHr_d7ff80((__int64)v49, v50) - 80)) {
       v50 -= 10;
     }
     goto LABEL_84;

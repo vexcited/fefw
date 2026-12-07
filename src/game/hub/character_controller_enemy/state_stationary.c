@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10c5990(__int64, char);
-__int64 GameRoutine_d523c0(_QWORD);
-__int64 GameRoutine_e18130(_QWORD);
-float GameRoutine_10c6000(__int64);
+__int64 CharacterControllerEnemy_10c5990(__int64, char);
+__int64 game_d523c0(_QWORD);
+__int64 GameHr_e18130(_QWORD);
+float CharacterControllerEnemy_10c6000(__int64);
 void StateStationary_Unknown3(__int64 a1);
 __int64 StateStationary_Unknown4(__int64 a1);
 __int64 StateStationary_Unknown5(__int64 result);
@@ -18,7 +18,7 @@ void StateStationary_Unknown3(__int64 a1)
   __int64 v5;
   __int64 v6;
 
-  v2 = GameRoutine_10c6000(*(_QWORD*)(a1 + 8));
+  v2 = CharacterControllerEnemy_10c6000(*(_QWORD*)(a1 + 8));
   v3 = *(_QWORD*)(a1 + 8);
   *(float*)(a1 + 20) = v2;
   *(_BYTE*)(v3 + 36) = 1;
@@ -35,7 +35,7 @@ void StateStationary_Unknown3(__int64 a1)
     *(_BYTE*)(v5 + 64) = 0;
     *(_QWORD*)(v5 + 80) = 0;
     *(_DWORD*)(v5 + 32) = 1086918619;
-    GameRoutine_d523c0(*(_QWORD*)(v6 + 488));
+    game_d523c0(*(_QWORD*)(v6 + 488));
   }
 }
 
@@ -46,7 +46,7 @@ __int64 StateStationary_Unknown4(__int64 a1)
   float v4;
   float v5;
 
-  result = GameRoutine_10c5990(*(_QWORD*)(a1 + 8), 0);
+  result = CharacterControllerEnemy_10c5990(*(_QWORD*)(a1 + 8), 0);
   if ((int)result <= 1) {
     if ((_DWORD)result != 0) {
       *(_DWORD*)(a1 + 16) = 0;
@@ -75,7 +75,7 @@ LABEL_8:
     *(_BYTE*)(v3 + 84) = 1;
   }
   if ((*(_BYTE*)(v3 + 160) & 1) == 0 && (*(_BYTE*)(v3 + 161) & 1) != 0) {
-    return GameRoutine_e18130(v3 + 64);
+    return GameHr_e18130(v3 + 64);
   }
   return result;
 }

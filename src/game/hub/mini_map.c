@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18f4600(_QWORD);
+__int64 GameHr_18f4600(_QWORD);
 __int64 NpcIconList_Destructor(_QWORD);
 __int64 QuestIconList_Destructor(_QWORD);
 __int64 game_hub_AreaChangeIconList_Destroy_AreaChangeIconList(_QWORD);
@@ -12,7 +12,7 @@ extern __int64 (*game_hub_MapIconList_vtable)();
 extern __int64 (*game_hub_MiniMap_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MiniMap_Destructor(__int64 a1);
-__int64 GameRoutine_18f4600_alt1(__int64) __asm__("GameRoutine_18f4600");
+__int64 GameRoutine_18f4600_alt1(__int64) __asm__("GameHr_18f4600");
 __int64 NpcIconList_Destructor_alt1(_QWORD*) __asm__("NpcIconList_Destructor");
 __int64
 QuestIconList_Destructor_alt1(_QWORD*) __asm__("QuestIconList_Destructor");

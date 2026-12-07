@@ -5,7 +5,7 @@
 __int64 GameRoutine_da9a80(_QWORD, _QWORD);
 __int64 GameRoutine_e165f0(_QWORD);
 __int64 CharacterControllerAutonomy_Unknown2(__int64 a1);
-__int64 GameRoutine_e18130(_QWORD);
+__int64 GameHr_e18130(_QWORD);
 __int64 CharacterControllerAutonomy_e165f0(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -19,10 +19,10 @@ _QWORD* HubCharacterNatives_ceca80(_QWORD* result, __int64, char);
 __attribute__((swiftcall)) void Character_cb1ec0(PSEUDO_X8, __int64,
                                                  unsigned int);
 __int64* GameRoutine_ceecc0(__int64* result, _DWORD*);
-__int64 GameRoutine_cb2080(__int64 result, _QWORD*);
-__int64 GameRoutine_cecb70(__int64);
-__int64 GameRoutine_cecf30(__int64);
-__int64 GameRoutine_e18130_alt1(__int64 result) __asm__("GameRoutine_e18130");
+__int64 GameHr_cb2080(__int64 result, _QWORD*);
+__int64 GameHr_cecb70(__int64);
+__int64 GameHr_cecf30(__int64);
+__int64 GameRoutine_e18130_alt1(__int64 result) __asm__("GameHr_e18130");
 __int64 HubCharacterNatives_cea6b0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -162,7 +162,7 @@ game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy(__int64 a1,
   *(_WORD*)(a1 + 128) = 0;
   *(_QWORD*)(a1 + 32) = game_hub_StateMachine_vtable;
   v4 = a1 + 32;
-  GameRoutine_cecb70(*(_QWORD*)(a2 + 24));
+  GameHr_cecb70(*(_QWORD*)(a2 + 24));
   v5 = (__int64*)fw_memory_g_heap_manager_ptr;
   v6 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 16, 16, 0);
@@ -515,7 +515,7 @@ __int64 CharacterControllerAutonomy_Destructor(__int64 a1)
     *(_QWORD*)(v6 + 352) = v7 - 4;
   }
   HubCharacterNatives_cea6b0(v6);
-  GameRoutine_cecf30(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL));
+  GameHr_cecf30(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL));
   HubCharacterNatives_ceca80(*(_QWORD**)(*(_QWORD*)(a1 + 8) + 24LL), 0x40000,
                              0);
   HubCharacterNatives_ceca80(*(_QWORD**)(*(_QWORD*)(a1 + 8) + 24LL), 8, 0);
@@ -612,56 +612,56 @@ __int64 CharacterControllerAutonomy_e165f0(__int64 a1)
   __int64 v12;
 
   *(_BYTE*)(a1 + 96) = 1;
-  result = GameRoutine_e18130(a1);
+  result = GameHr_e18130(a1);
   if (*(_BYTE*)(a1 + 12) == 1) {
     v3 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
     result = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 32LL))(v3);
   }
   if (*(_BYTE*)(a1 + 20) == 1) {
-    result = GameRoutine_e18130(a1);
+    result = GameHr_e18130(a1);
     if (*(_BYTE*)(a1 + 12) == 1) {
       v4 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
       result = (*(__int64 (**)(__int64))(*(_QWORD*)v4 + 32LL))(v4);
     }
     if (*(_BYTE*)(a1 + 20) == 1) {
-      result = GameRoutine_e18130(a1);
+      result = GameHr_e18130(a1);
       if (*(_BYTE*)(a1 + 12) == 1) {
         v5 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
         result = (*(__int64 (**)(__int64))(*(_QWORD*)v5 + 32LL))(v5);
       }
       if (*(_BYTE*)(a1 + 20) == 1) {
-        result = GameRoutine_e18130(a1);
+        result = GameHr_e18130(a1);
         if (*(_BYTE*)(a1 + 12) == 1) {
           v6 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
           result = (*(__int64 (**)(__int64))(*(_QWORD*)v6 + 32LL))(v6);
         }
         if (*(_BYTE*)(a1 + 20) == 1) {
-          result = GameRoutine_e18130(a1);
+          result = GameHr_e18130(a1);
           if (*(_BYTE*)(a1 + 12) == 1) {
             v7 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
             result = (*(__int64 (**)(__int64))(*(_QWORD*)v7 + 32LL))(v7);
           }
           if (*(_BYTE*)(a1 + 20) == 1) {
-            result = GameRoutine_e18130(a1);
+            result = GameHr_e18130(a1);
             if (*(_BYTE*)(a1 + 12) == 1) {
               v8 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
               result = (*(__int64 (**)(__int64))(*(_QWORD*)v8 + 32LL))(v8);
             }
             if (*(_BYTE*)(a1 + 20) == 1) {
-              result = GameRoutine_e18130(a1);
+              result = GameHr_e18130(a1);
               if (*(_BYTE*)(a1 + 12) == 1) {
                 v9 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
                 result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 32LL))(v9);
               }
               if (*(_BYTE*)(a1 + 20) == 1) {
-                result = GameRoutine_e18130(a1);
+                result = GameHr_e18130(a1);
                 if (*(_BYTE*)(a1 + 12) == 1) {
                   v10 = *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
                   result =
                       (*(__int64 (**)(__int64))(*(_QWORD*)v10 + 32LL))(v10);
                 }
                 if (*(_BYTE*)(a1 + 20) == 1) {
-                  result = GameRoutine_e18130(a1);
+                  result = GameHr_e18130(a1);
                   if (*(_BYTE*)(a1 + 12) == 1) {
                     v11 =
                         *(_QWORD*)(*(_QWORD*)(a1 + 24) + 8LL * *(int*)(a1 + 8));
@@ -669,7 +669,7 @@ __int64 CharacterControllerAutonomy_e165f0(__int64 a1)
                         (*(__int64 (**)(__int64))(*(_QWORD*)v11 + 32LL))(v11);
                   }
                   if (*(_BYTE*)(a1 + 20) == 1) {
-                    result = GameRoutine_e18130(a1);
+                    result = GameHr_e18130(a1);
                     if (*(_BYTE*)(a1 + 12) == 1) {
                       v12 = *(_QWORD*)(*(_QWORD*)(a1 + 24) +
                                        8LL * *(int*)(a1 + 8));
@@ -783,7 +783,7 @@ __n128 CharacterControllerAutonomy_StateFollow_Unknown3(__int64 a1,
     v29_.v29 = v11;
     v29_.v30 = 0;
   LABEL_14:
-    GameRoutine_cb2080((__int64)v4, &v29_.v29);
+    GameHr_cb2080((__int64)v4, &v29_.v29);
     if (v29_.v30 != 0) {
       std___1___shared_weak_count___release_weak_alt1(v29_.v30);
     }

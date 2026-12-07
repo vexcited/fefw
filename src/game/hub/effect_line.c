@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
+__int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -14,7 +14,7 @@ extern __int64 (*GameData_1ffc7f8[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __n128 EffectLine_Destructor(_QWORD* a1);
 long double EffectLine_fb6440(_QWORD* a1);
-__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameRoutine_14a1390");
+__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameHr_14a1390");
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 
@@ -40,7 +40,7 @@ __n128 EffectLine_Destructor(_QWORD* a1)
   *a1 = GameData_1ffc7f8;
   if (v1 != v2) {
     do {
-      GameRoutine_14a1390(v1, 1);
+      GameHr_14a1390(v1, 1);
       v1 += 16;
     } while (v1 != v2);
     v1 = a1[1];

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10289e0(__int64);
-__int64 GameRoutine_e1e440(__int64 result, char);
+__int64 GameHr_10289e0(__int64);
+__int64 GameHr_e1e440(__int64 result, char);
 __int64 TelopParts_17cc5d0(__int64, __int64);
 __int64 TelopParts_17cc7d0(__int64, __int64, __int64, char, __int64, char);
 __int64 game_d8cf60(__int64 result);
@@ -26,7 +26,7 @@ __int64 game_hub_d894a0(__int64 result)
 
   if (*(_BYTE*)(result + 241) == 1) {
     v1 = result;
-    result = GameRoutine_10289e0(result);
+    result = GameHr_10289e0(result);
     *(_BYTE*)(v1 + 241) = 0;
   }
   return result;
@@ -82,7 +82,7 @@ __int64 game_hub_ef9470(__int64 result)
 
   if (*(_BYTE*)(result + 268) == 1) {
     v1 = result;
-    result = GameRoutine_e1e440(*(_QWORD*)GameData_212ebf8[0], 1);
+    result = GameHr_e1e440(*(_QWORD*)GameData_212ebf8[0], 1);
     *(_BYTE*)(v1 + 268) = 0;
   }
   return result;

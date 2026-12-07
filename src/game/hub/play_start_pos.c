@@ -10,9 +10,9 @@ extern __int64 GameData_220b6f8;
 extern int GameData_2229a68;
 void PlayStartPos_Destructor(_QWORD* a1);
 __attribute__((swiftcall)) void game_hub_d80c00(PSEUDO_X8, _QWORD*);
-__int64 GameRoutine_d80dc0(__int64 result, __int64*);
-__int64 GameRoutine_f71cb0(__int64, int);
-__int64 GameRoutine_f71d40(__int64, __int64, __int64);
+__int64 GameHr_d80dc0(__int64 result, __int64*);
+__int64 game_hub_f71cb0(__int64, int);
+__int64 GameHr_f71d40(__int64, __int64, __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 __int64 game_hub_f71fc0(__int64, __int64, __int64);
@@ -28,7 +28,7 @@ extern __int64 GameData_21c9608;
 extern __int64 GameData_21ec7c0;
 extern __int64 GameData_21f3d10;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 __int64 PlayStartPos_fa2110(__int64 a1);
 __int64 PlayStartPos_fa2260(__int64 result);
 __int64 PlayStartPos_fa25b0(__int64 a1);
@@ -71,7 +71,7 @@ __int64 PlayStartPos_fa2110(__int64 a1)
         v5_.v6 = v3;
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 16), 1u,
                                   memory_order_relaxed);
-        GameRoutine_d80dc0(v4, &v5_.v5);
+        GameHr_d80dc0(v4, &v5_.v5);
         if (v5_.v6 != 0) {
           std___1___shared_weak_count___release_weak_alt1(v5_.v6);
         }
@@ -219,17 +219,17 @@ LABEL_14:
         LANES128(v16[4]).n128_u8[0] = 1;
       }
       v23 = GameData_212ebb0[0];
-      v24 = GameRoutine_f71d40(*GameData_212ebb0[0], (__int64)&v16[3],
+      v24 = GameHr_f71d40(*GameData_212ebb0[0], (__int64)&v16[3],
                                GameData_21f3d10 + 64);
       v25 = LANES128(v16[4]).n128_u8[0];
       LANES128(v16[13]).n128_u32[1] = v24;
       if ((v25 & 1) == 0) {
-        GameRoutine_8123d0();
+        GameHr_8123d0();
       }
       v26 = GameData_21f3d10;
       v27 = *v23;
-      v28 = GameRoutine_f71d40(v27, (__int64)&v16[3], GameData_21f3d10 + 64);
-      v29 = (GameRoutine_f71cb0(v28, v28) & 1) != 0 &&
+      v28 = GameHr_f71d40(v27, (__int64)&v16[3], GameData_21f3d10 + 64);
+      v29 = (game_hub_f71cb0(v28, v28) & 1) != 0 &&
             ((unsigned int)game_hub_f71fc0(v27, (__int64)&v16[3], v26 + 64) ==
                  0 ||
              (*(_BYTE*)(v27 + 32) & 2) != 0);

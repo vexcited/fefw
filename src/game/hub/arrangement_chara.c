@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cb8b80(_QWORD, _QWORD);
+__int64 GameHr_cb8b80(_QWORD, _QWORD);
 __int64 GameRoutine_e241d0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -16,7 +16,7 @@ __int64 ArrangementChara_Destructor_alt1(_QWORD* a1) __asm__(
     "ArrangementChara_Destructor");
 __int64 ArrangementChara_e21d60(__int64 result);
 __int64 GameRoutine_cb8b80_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_cb8b80");
+                                __int64*) __asm__("GameHr_cb8b80");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void GameHr_e241d0(__int64, _QWORD*);

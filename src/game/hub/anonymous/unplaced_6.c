@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1028ee0(__int64 result, char);
-__int64 GameRoutine_efa7e0(__int64 result, __int64);
+__int64 GameHr_1028ee0(__int64 result, char);
+__int64 game_hub_efa7e0(__int64 result, __int64);
 __int64 game_1029080(__int64 result);
 extern __int64 GameData_21f3d08;
 extern __int64 GameData_21f3d10;
@@ -22,7 +22,7 @@ __int64 game_hub_anonymous_10295e0(__int64 a1)
   int v8;
   __int64 result;
 
-  GameRoutine_1028ee0(*(_QWORD*)(a1 + 152), 1);
+  GameHr_1028ee0(*(_QWORD*)(a1 + 152), 1);
   game_1029080(*(_QWORD*)(a1 + 152));
   v2 = GameData_21f3d10;
   v3 = *(int*)(GameData_21f3d10 + 184) - 1;
@@ -63,7 +63,7 @@ __int64 game_hub_anonymous_10295e0(__int64 a1)
 LABEL_13:
   result = GameData_21f3d08;
   if (*(int*)(GameData_21f3d08 + 16) <= 0) {
-    return GameRoutine_efa7e0(GameData_21f3d08, 0x100000000LL);
+    return game_hub_efa7e0(GameData_21f3d08, 0x100000000LL);
   }
   return result;
 }

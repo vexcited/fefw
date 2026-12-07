@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -60,7 +60,7 @@ LABEL_6:
 __int64 EmptyMenuItem_Unknown70(__int64 a1, __int64 a2)
 {
   ui_LayoutAccessor_SetPaneVisible(a2, "L_ReceptionTime", 0);
-  return GameRoutine_1562cf0(a2, "Empty");
+  return LayoutAccessor_1562cf0(a2, "Empty");
 }
 
 #pragma GCC visibility pop

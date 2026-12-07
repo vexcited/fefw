@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void Manager_d9b810(PSEUDO_X8, __int64, __int64,
                                                __int64, __int64, unsigned int);
-__int64 GameRoutine_989ea0(__int64 result, int, __int64);
+__int64 game_989ea0(__int64 result, int, __int64);
 __int64 GameRoutine_dbc2c0(_QWORD*, __int64);
 __int64 ProcHubSeqEnter_918ce0(__int64*, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -27,7 +27,7 @@ extern __int64 GameData_212ec00;
 extern __int64 GameData_212ef88[8];
 extern __int64 GameData_22127a8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_dfa900(__int64);
+void game_hub_dfa900(__int64);
 void game_d523c0(__int64);
 void game_hub_dfa520(__int64);
 void game_hub_dfc000(__int64);
@@ -241,7 +241,7 @@ void ObjectControllerAccessDropItem_e05790(unsigned __int64 a1)
             *((float*)&v16 + 1) = v13;
             *(_OWORD*)(v6 + 992) = v16;
           }
-          GameRoutine_dfa900(v6);
+          game_hub_dfa900(v6);
           v6 = *(_QWORD*)(a1 + 8);
         LABEL_27:
           *(_DWORD*)(v6 + 176) = v24;
@@ -266,7 +266,7 @@ void ObjectControllerAccessDropItem_e05790(unsigned __int64 a1)
         *((_QWORD*)&v12 + 1) = LODWORD(v8);
         *(_OWORD*)(v6 + 960) = v12;
       }
-      GameRoutine_dfa900(v6);
+      game_hub_dfa900(v6);
       v6 = *(_QWORD*)(a1 + 8);
       goto LABEL_17;
     }
@@ -481,7 +481,7 @@ void game_hub_ObjectControllerAccessDropItem_InitializeImpl_lambda0_Invoke(
           goto LABEL_9;
         }
       }
-      GameRoutine_989ea0(v5[102], 1, v8);
+      game_989ea0(v5[102], 1, v8);
       v5 = *(_QWORD**)(v1 + 8);
     }
   }

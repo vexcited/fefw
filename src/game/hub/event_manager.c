@@ -29,7 +29,7 @@ __int64 GameRoutine_cbd9c0(_QWORD, _QWORD);
 __int64 GameRoutine_cbdb20(_QWORD, _QWORD);
 __int64 GameRoutine_cbdc80(_QWORD, _QWORD);
 __int64 GameRoutine_cbdde0(_QWORD, _QWORD);
-__int64 GameRoutine_d5ad30(_QWORD, _QWORD);
+__int64 GameHr_d5ad30(_QWORD, _QWORD);
 __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -57,9 +57,9 @@ __int64 AreaEvent_d5a220(_QWORD, _QWORD, _QWORD);
 __int64 EventManager_cbb140_alt1(_QWORD) __asm__("EventManager_cbb140");
 __int64 EventManager_cbc720_alt1(_QWORD, _QWORD,
                                  _QWORD) __asm__("EventManager_cbc720");
-__int64 GameRoutine_10ca6e0(__int64 result);
-__int64 GameRoutine_d59fd0(__int64);
-__int64 GameRoutine_d827e0(__int64 result);
+__int64 game_10ca6e0(__int64 result);
+__int64 game_unnamed_d59fd0(__int64);
+__int64 GameHr_d827e0(__int64 result);
 __int64 memcmp_alt1(_QWORD, _QWORD) __asm__("memcmp");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -98,7 +98,7 @@ void __attribute__((noreturn))
 GameRoutine_60a310_alt2() __asm__("GameRoutine_60a310");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_d5ad30_alt1(__int64, __int64) __asm__("GameRoutine_d5ad30");
+__int64 GameRoutine_d5ad30_alt1(__int64, __int64) __asm__("GameHr_d5ad30");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -309,20 +309,20 @@ __int64 EventManager_cbaf20(__int64 a1)
 LABEL_20:
   v12 = *(_QWORD*)(a1 + 112);
   EventManager_cbb140(*(_QWORD*)GameData_212dc68);
-  GameRoutine_d827e0(v12);
+  GameHr_d827e0(v12);
   EventManager_d7ac20(*(_QWORD*)(a1 + 96));
-  result = GameRoutine_10ca6e0(*(_QWORD*)(a1 + 128));
+  result = game_10ca6e0(*(_QWORD*)(a1 + 128));
   v17 = *(_QWORD**)(a1 + 152);
   v18 = (_QWORD*)(a1 + 160);
   if (v17 != v18) {
     do {
       v19 = (__int64*)v17[7];
-      for (i = (__int64*)v17[8]; v19 != i; result = GameRoutine_d59fd0(v21)) {
+      for (i = (__int64*)v17[8]; v19 != i; result = game_unnamed_d59fd0(v21)) {
         v21 = *v19;
         v19 += 2;
       }
       v22 = (__int64*)v17[10];
-      for (j = (__int64*)v17[11]; v22 != j; result = GameRoutine_d59fd0(v24)) {
+      for (j = (__int64*)v17[11]; v22 != j; result = game_unnamed_d59fd0(v24)) {
         v24 = *v22;
         v22 += 2;
       }

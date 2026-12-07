@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d523c0(_QWORD);
+__int64 game_d523c0(_QWORD);
 __int64 game_HashString(_QWORD);
 extern _UNKNOWN GameData_1ad3c94;
 extern _UNKNOWN GameData_1af6365;
@@ -50,7 +50,7 @@ float StateDiscovery_Unknown3(__int64 a1)
     *(_BYTE*)(v4 + 64) = 0;
     *(_QWORD*)(v4 + 80) = 0;
     *(_DWORD*)(v4 + 32) = 1095307227;
-    GameRoutine_d523c0(*(_QWORD*)(v5 + 488));
+    game_d523c0(*(_QWORD*)(v5 + 488));
   }
   *(_BYTE*)(a1 + 33) = 0;
   v6 = game_HashString(&GameData_1af6365);

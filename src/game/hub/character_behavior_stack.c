@@ -76,7 +76,7 @@ __int64 CharacterController_d42d20(__int64 result, char*, char*,
 extern __int64 (*GameData_1fe19b8[])();
 extern __int64 (*game_hub_CharacterBehaviorStack_StackMoveLoop_vtable[])();
 void CharacterBehaviorStack_df5940(_QWORD* a1, char** a2, char a3, double a4);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
@@ -444,7 +444,7 @@ void CharacterBehaviorStack_df5940(_QWORD* a1, char** a2, char a3, double a4)
     v27 = v34 + v29 + 16;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v20 + 8), 1u,
                               memory_order_relaxed);
-    GameRoutine_1a0b950(v37, v28, v29);
+    memcpy_plt(v37, v28, v29);
     a1[3] = v37;
     a1[4] = v27;
     a1[5] = v36;

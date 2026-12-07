@@ -16,7 +16,7 @@ __int64 sprintf(_QWORD, const char*, ...);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-char* GameRoutine_1038880(char**, _QWORD*);
+char* game_1038880(char**, _QWORD*);
 void LayoutAccessor_1562680(__int64*, __int64, float);
 void AreaChangeIconList_Unknown2(__int64 a1, __int64 a2);
 __int64 fmodf_alt1(float, float) __asm__("fmodf");
@@ -186,7 +186,7 @@ void AreaChangeIconList_Unknown2(__int64 a1, __int64 a2)
                 v49_.v54 = nullptr;
                 v49_.v55 = nullptr;
                 if ((unsigned __int64)v25 >= v26) {
-                  v28 = GameRoutine_1038880((char**)(a1 + 24), &v49_.v49);
+                  v28 = game_1038880((char**)(a1 + 24), &v49_.v49);
                   v29 = v49_.v52;
                   *(_QWORD*)(a1 + 32) = v28;
                   if (v29 != 0) {
@@ -312,7 +312,7 @@ void AreaChangeIconList_Unknown2(__int64 a1, __int64 a2)
                 v49_.v54 = nullptr;
                 v49_.v55 = nullptr;
                 if ((unsigned __int64)v44 >= v45) {
-                  v47 = GameRoutine_1038880((char**)(a1 + 48), &v49_.v49);
+                  v47 = game_1038880((char**)(a1 + 48), &v49_.v49);
                   v48 = v49_.v52;
                   *(_QWORD*)(a1 + 56) = v47;
                   if (v48 != 0) {

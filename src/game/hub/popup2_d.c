@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_d7a520(_QWORD, _QWORD);
-__int64 GameRoutine_d7c8b0(_QWORD);
+__int64 PopupController_d7c8b0(_QWORD);
 __int64 GameRoutine_f7fa20(__int64);
 __int64 GameRoutine_f7fa70(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -28,8 +28,8 @@ extern __int64 game_hub_ProcHubSeqView_instance_;
 __int64 Popup2D_d7a520(__int64 result, __int64 a2);
 __int64 Popup2D_f7fa20(__int64 a1);
 __int64 Popup2D_f7fa70(__int64 a1);
-__int64 GameRoutine_d60750(__int64 result);
-__int64 GameRoutine_fb6e10(__int64);
+__int64 GameHr_d60750(__int64 result);
+__int64 GameHr_fb6e10(__int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
@@ -293,7 +293,7 @@ void Popup2D_Unknown2(__int64 a1)
     v7 = *(_QWORD*)(v4 + 32);
     if (v7 != 0) {
       v8 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v7 + 24) + 8LL) + 328LL);
-      GameRoutine_d60750(v8),
+      GameHr_d60750(v8),
           v47 = COERCE_AS(__typeof__(v47),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v54 = COERCE_AS(__typeof__(v54),
@@ -576,7 +576,7 @@ LABEL_12:
   HIDWORD(v93) = LANES128(v45).n128_u32[0];
   v46 = v44[4];
   if (v46 != 0) {
-    v47 = GameRoutine_fb6e10(*(_QWORD*)(v46 + 1232)),
+    v47 = GameHr_fb6e10(*(_QWORD*)(v46 + 1232)),
     v54 = COERCE_AS(__typeof__(v54),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     goto LABEL_66;
@@ -600,7 +600,7 @@ LABEL_12:
   v54 = COERCE_AS(__typeof__(v54),
                   PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if (v51 != 0 && v49 != 0) {
-    v47 = GameRoutine_fb6e10(*(_QWORD*)(v49 + 1688)),
+    v47 = GameHr_fb6e10(*(_QWORD*)(v49 + 1688)),
     v54 = COERCE_AS(__typeof__(v54),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
@@ -871,7 +871,7 @@ LABEL_32:
 
 bool Popup2D_Unknown8(__int64 a1)
 {
-  return (GameRoutine_d7c8b0(*(_QWORD*)(a1 + 48)) & 1) != 0 &&
+  return (PopupController_d7c8b0(*(_QWORD*)(a1 + 48)) & 1) != 0 &&
          *(_BYTE*)(*(_QWORD*)(a1 + 48) + 88LL) == 1 &&
          (unsigned int)Popup2D_f7f870(a1) != 0;
 }

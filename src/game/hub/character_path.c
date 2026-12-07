@@ -8,7 +8,7 @@ __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_hub_CharacterPath_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 CharacterPath_DeletingDestructor(_QWORD* a1, __n128 a2);
-__int64 GameRoutine_cfd8e0(__int64 result, char);
+__int64 GameHr_cfd8e0(__int64 result, char);
 __int64 HubCharacterNatives_cf7b40(__int64 result, char);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 game_hub_d96f00(__int64, __int64*);
@@ -79,7 +79,7 @@ __n128 CharacterPath_d97500(_QWORD* a1)
         }
         v9 = *(_QWORD*)(*(_QWORD*)(a1[1] + 24LL) + 16LL);
         *(_BYTE*)(v9 + 288) = 0;
-        GameRoutine_cfd8e0(v9 + 136, 0),
+        GameHr_cfd8e0(v9 + 136, 0),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
         HubCharacterNatives_cf7b40(*(_QWORD*)(*(_QWORD*)(a1[1] + 24LL) + 8LL),

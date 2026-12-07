@@ -14,7 +14,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void game_hub_Object_EnableHitAttack(__int64, __int64);
 __int64 game_hub_ObjectControllerDestroyBase_InitializeImpl(__int64 a1);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_e00100(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_hub_e00100(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, float);
 __attribute__((swiftcall)) void game_hub_e01240(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
@@ -23,8 +23,8 @@ __attribute__((swiftcall)) void math_Quat_Rotate(PSEUDO_X8, int8x16_t*,
                                                  int8x16_t*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_dbc2c0(_QWORD*, __int64);
-__int64 GameRoutine_14a1520(__int64*, char);
-__int64 GameRoutine_e02b70(__int64, __int64*);
+__int64 GameHr_14a1520(__int64*, char);
+__int64 GameHr_e02b70(__int64, __int64*);
 __int64 game_989ea0(__int64 result, int, __int64);
 __int64 game_hub_dfc000(__int64 result);
 __int64 nn_os_LockMutex(__int64);
@@ -41,7 +41,7 @@ extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 GameData_212c6a0[3];
 extern __int64 GameData_212dc68;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_e03080(__int64, __int64*);
+void GameHr_e03080(__int64, __int64*);
 void __cxa_guard_release(__int64);
 void game_10ca920(__int64*, __int64);
 void game_hub_e02d20(__int64, __int64*);
@@ -241,7 +241,7 @@ void game_hub_ObjectControllerDestroyBase_InitializeImpl_lambda0_Invoke(
   if (v2 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
                               memory_order_relaxed);
-    v5 = GameRoutine_e02b70(v4, v55),
+    v5 = GameHr_e02b70(v4, v55),
     v32 = COERCE_AS(__typeof__(v32),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     std___1___shared_weak_count___release_weak_alt1(v2),
@@ -260,7 +260,7 @@ void game_hub_ObjectControllerDestroyBase_InitializeImpl_lambda0_Invoke(
                               memory_order_relaxed);
   }
   else {
-    if ((GameRoutine_e02b70(v4, v55) & 1) == 0) {
+    if ((GameHr_e02b70(v4, v55) & 1) == 0) {
       return;
     }
     v53_.v53 = v3;
@@ -279,7 +279,7 @@ void game_hub_ObjectControllerDestroyBase_InitializeImpl_lambda0_Invoke(
   if (v2 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_e03080(v4, v52),
+    GameHr_e03080(v4, v52),
         v32 = COERCE_AS(__typeof__(v32),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     std___1___shared_weak_count___release_weak_alt1(v2),
@@ -287,13 +287,13 @@ void game_hub_ObjectControllerDestroyBase_InitializeImpl_lambda0_Invoke(
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
   else {
-    GameRoutine_e03080(v4, v52),
+    GameHr_e03080(v4, v52),
         v32 = COERCE_AS(__typeof__(v32),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
   v6 = *(_DWORD**)(v4 + 56);
   if (*(_QWORD*)v6 != 0 && *(_DWORD*)(*(_QWORD*)v6 + 16LL) == v6[2]) {
-    GameRoutine_14a1520((__int64*)(v4 + 56), 1),
+    GameHr_14a1520((__int64*)(v4 + 56), 1),
         v32 = COERCE_AS(__typeof__(v32),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
@@ -433,7 +433,7 @@ LABEL_26:
       math_Quat_Rotate((void*)(&v57), v58, (int8x16_t*)&v56),
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-      GameRoutine_e00100(
+      game_hub_e00100(
           (void*)(&v56), v32, &v49_.v49, &v57,
           fminf(vcvts_n_f32_u32(v21, 3u), 0x1.0000000000000p-1f)),
           v32 = COERCE_AS(__typeof__(v32),

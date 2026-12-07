@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_ceca80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d8cf60(_QWORD);
+__int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
+__int64 game_d8cf60(_QWORD);
 __int64 MapObjectModule_a7d120(_QWORD);
 __int64 MapObjectModule_a7d220(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
@@ -15,8 +15,8 @@ extern __int64 (*game_hub_anonymous_ProcHubSeqAreaChangePlayer_vtable[])();
 extern __int64 GameData_21f3cb8;
 extern __int64 GameData_2212260;
 __int64 ProcHubSeqAreaChangePlayer_Destructor(__int64 a1);
-__int64 GameRoutine_caaee0(__int64 result, int, char);
-__int64 GameRoutine_e18130(__int64 result);
+__int64 Character_caaee0(__int64 result, int, char);
+__int64 GameHr_e18130(__int64 result);
 __int64 GameRoutine_f6af20_alt1(_QWORD, _QWORD) __asm__("GameRoutine_f6af20");
 __int64 HubCharacterNatives_cabfc0(__int64 result, char);
 __int64 HubCharacterNatives_cac2c0(__int64 result, int);
@@ -30,7 +30,7 @@ __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 __n128 GameRoutine_f6af20(unsigned __int64*, unsigned int);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-bool GameRoutine_d6f600(__int64, int);
+bool game_hub_d6f600(__int64, int);
 extern _DWORD GameData_1a82b60[4];
 extern _DWORD GameData_1a83870[4];
 extern _UNKNOWN* GameData_212d308;
@@ -47,9 +47,9 @@ extern int* GameData_212d490;
 extern unsigned int GameData_1a82b60_alt1[4] __asm__("GameData_1a82b60");
 float atan2f(_QWORD, long double, float);
 long double DungeonRouteReport_f60e40(__int64);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1(_QWORD) __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1(_QWORD) __asm__("GameHr_8123d0");
 void game_zview_d12d30(__int64 result, int32x2_t*, char);
 __int64 ProcHubSeqAreaChangePlayer_f691e0(__int64 a1);
 __n128 ProcHubSeqAreaChangePlayer_f697f0(__int64 a1);
@@ -450,7 +450,7 @@ __int64 ProcHubSeqAreaChangePlayer_f694d0()
       }
     }
   }
-  GameRoutine_8123d0();
+  GameHr_8123d0();
 }
 
 __n128 ProcHubSeqAreaChangePlayer_f697f0(__int64 a1)
@@ -480,7 +480,7 @@ __n128 ProcHubSeqAreaChangePlayer_f697f0(__int64 a1)
   float32x4_t v24;
   float32x4_t v25;
 
-  GameRoutine_caaee0(*(_QWORD*)(a1 + 168), 2, 0);
+  Character_caaee0(*(_QWORD*)(a1 + 168), 2, 0);
   v2 = *(_QWORD*)(a1 + 168);
   v3 = *(_QWORD*)(v2 + 56);
   if (*(_DWORD*)(v2 + 1112) == 2 && v3 != 0) {
@@ -493,7 +493,7 @@ __n128 ProcHubSeqAreaChangePlayer_f697f0(__int64 a1)
              : (v6 = GameData_1a82b60[v5]),
          GameRoutine_f6af20(LANES128(v24).n128_u64, v6),
          (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
-      GameRoutine_8123d0();
+      GameHr_8123d0();
     }
     if (*(_DWORD*)(GameData_2212260 + 8) >= 2u) {
       v7 = 0x1.0000000000000p-1f;
@@ -513,7 +513,7 @@ __n128 ProcHubSeqAreaChangePlayer_f697f0(__int64 a1)
       v22 = v25;
       v23 = v7;
       v21 = v24;
-      GameRoutine_e18130(v3 + 32);
+      GameHr_e18130(v3 + 32);
       v10 = v21;
       v11 = v22;
       v7 = v23;
@@ -590,7 +590,7 @@ __int64 ProcHubSeqAreaChangePlayer_f69b00(__int64 a1)
                            560LL),
        game_f6af20(LANES128(v15).n128_u64, *(_DWORD*)(GameData_2212260 + 8)),
        (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v2 = *(unsigned int*)(GameData_2212260 + 8);
   if ((unsigned int)v2 > 3) {
@@ -641,7 +641,7 @@ bool ProcHubSeqAreaChangePlayer_f69c60()
   int v1;
 
   if ((*(_BYTE*)(GameData_2212260 + 12) & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v0 = *(unsigned int*)(GameData_2212260 + 8);
   if ((unsigned int)v0 > 3) {
@@ -650,7 +650,7 @@ bool ProcHubSeqAreaChangePlayer_f69c60()
   else {
     v1 = GameData_1a83870[v0];
   }
-  return GameRoutine_d6f600(GameData_21f3cc0, v1);
+  return game_hub_d6f600(GameData_21f3cc0, v1);
 }
 
 void ProcHubSeqAreaChangePlayer_f6a230(__int64 a1)
@@ -709,7 +709,7 @@ void ProcHubSeqAreaChangePlayer_f6a230(__int64 a1)
         (GameRoutine_f6af20(LANES128(v27).n128_u64,
                             *(_DWORD*)(GameData_2212260 + 8)),
          (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
-      GameRoutine_8123d0();
+      GameHr_8123d0();
     }
     v9 = *(unsigned int*)(GameData_2212260 + 8);
     if ((unsigned int)v9 > 3) {
@@ -730,7 +730,7 @@ void ProcHubSeqAreaChangePlayer_f6a230(__int64 a1)
     if ((*(_BYTE*)(v7 + 128) & 1) == 0 && (*(_BYTE*)(v7 + 129) & 1) != 0) {
       v24 = v26;
       v25 = v27;
-      GameRoutine_e18130(v7 + 32);
+      GameHr_e18130(v7 + 32);
       v13 = v24;
       v14 = v25;
     }
@@ -991,7 +991,7 @@ __int64 ProcHubSeqAreaChangePlayer_f6a440()
       }
     }
   }
-  GameRoutine_8123d0();
+  GameHr_8123d0();
 }
 
 void ProcHubSeqAreaChangePlayer_f6a760(__int64 a1)
@@ -1032,7 +1032,7 @@ void ProcHubSeqAreaChangePlayer_f6a760(__int64 a1)
            : (v3 = GameData_1a82b60[v2]),
        GameRoutine_f6af20(LANES128(v24).n128_u64, v3),
        (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v4 = 0x1.0000000000000p-1f;
   v5 = *(_QWORD*)(a1 + 168);
@@ -1236,7 +1236,7 @@ float ProcHubSeqAreaChangePlayer_f6ad50(_OWORD* a1)
       }
     }
   }
-  GameRoutine_8123d0();
+  GameHr_8123d0();
 }
 
 __int64 ProcHubSeqAreaChangePlayer_Destructor(__int64 a1)
@@ -1248,10 +1248,10 @@ __int64 ProcHubSeqAreaChangePlayer_Destructor(__int64 a1)
   *(_QWORD*)a1 = game_hub_anonymous_ProcHubSeqAreaChangePlayer_vtable;
   v2 = *(_QWORD*)(a1 + 168);
   if (v2 != 0) {
-    GameRoutine_ceca80(*(_QWORD*)(v2 + 24), 0x20000, 0);
-    GameRoutine_ceca80(*(_QWORD*)(*(_QWORD*)(a1 + 168) + 24LL), 4096, 0);
+    HubCharacterNatives_ceca80(*(_QWORD*)(v2 + 24), 0x20000, 0);
+    HubCharacterNatives_ceca80(*(_QWORD*)(*(_QWORD*)(a1 + 168) + 24LL), 4096, 0);
   }
-  GameRoutine_d8cf60(GameData_21f3cb8);
+  game_d8cf60(GameData_21f3cb8);
   v3 = *(_QWORD*)(a1 + 152);
   if (v3 != 0) {
     *(_BYTE*)(v3 + 156) = 0;

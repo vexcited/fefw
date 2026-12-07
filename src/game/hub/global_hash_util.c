@@ -10,7 +10,7 @@ extern __int64 GameData_21f3c98;
 extern __int64 GameData_220b6d0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_65c760(long double);
+void __attribute__((noreturn)) GameHr_65c760(long double);
 __int64 GlobalHashUtil_ff21e0(__int64 a1);
 __n128 game_hub_GlobalHashUtil_FindFacilityList_lambda0_Invoke_alt1(
     __int64 a1, _QWORD* a2,
@@ -53,7 +53,7 @@ GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void __attribute__((noreturn))
-GameRoutine_65c760_alt1() __asm__("GameRoutine_65c760");
+GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void

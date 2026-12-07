@@ -15,8 +15,8 @@ extern int GameData_2216298;
 __int64
 GlobalMapData_Destructor_alt1(_QWORD* a1) __asm__("GlobalMapData_Destructor");
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d70e70(_QWORD, _QWORD, long double);
-__int64 GameRoutine_d838e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_d70e70(_QWORD, _QWORD, long double);
+__int64 EventDispos_d838e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_e25200(_QWORD);
 __int64 GameRoutine_e26640(_QWORD);
 __int64 GlobalMapData_e25980_alt1(_QWORD) __asm__("GlobalMapData_e25980");
@@ -42,7 +42,7 @@ extern __int64* GameData_212ef18[2];
 extern char GameData_21676f8[6];
 extern char GameData_2216260;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_65c760(_QWORD);
+void __attribute__((noreturn)) GameHr_65c760(_QWORD);
 void __attribute__((noreturn)) GameRoutine_d716e0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_e29570(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
@@ -61,7 +61,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memchr(_QWORD, _QWORD, _QWORD);
-__n128 GameRoutine_e24730(__int64, __int64);
+__n128 GameHr_e24730(__int64, __int64);
 __n128 GlobalMapData_e24840(unsigned __int8*);
 __n128 GlobalMapData_e26b40(__int64, unsigned __int8*, __int64, char);
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD, _QWORD) __asm__(
@@ -74,13 +74,13 @@ void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn)) GameRoutine_60a310();
 void __attribute__((noreturn))
-GameRoutine_65c760_alt1() __asm__("GameRoutine_65c760");
+GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void GlobalMapData_e25200(__int64 a1);
 __n128 game_hub_GlobalMapData_SetupAreaChangeHashPoints_alt1(
     __int64 a1) __asm__("game_hub_GlobalMapData_SetupAreaChangeHashPoints");
 __int64 GameRoutine_d838e0_alt1(__int64 result, unsigned __int8*, __int64,
-                                __int64, __int64) __asm__("GameRoutine_d838e0");
+                                __int64, __int64) __asm__("EventDispos_d838e0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 int memcmp_alt2(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
@@ -93,7 +93,7 @@ __int64 fw_text_String_CopyTerminated_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-void GameRoutine_d70e70_alt1(__int64*, _QWORD*) __asm__("GameRoutine_d70e70");
+void GameRoutine_d70e70_alt1(__int64*, _QWORD*) __asm__("GameHr_d70e70");
 void __attribute__((noreturn))
 GameRoutine_d716e0_alt1() __asm__("GameRoutine_d716e0");
 void __attribute__((noreturn))
@@ -109,7 +109,7 @@ extern __int64* GameData_212ca10_alt1[133] __asm__("GameData_212ca10");
 void GameHr_e26b40(__int64, unsigned __int8*, __int64, char);
 void GameHr_e273d0(__int64);
 void GameHr_e298c0(__int64, __int64);
-void GameRoutine_e24730_alt1(__int64, __int64) __asm__("GameRoutine_e24730");
+void GameRoutine_e24730_alt1(__int64, __int64) __asm__("GameHr_e24730");
 void GlobalMapData_e24840_alt1(unsigned __int8*) __asm__(
     "GlobalMapData_e24840");
 void GlobalMapData_Destructor(_QWORD* a1);

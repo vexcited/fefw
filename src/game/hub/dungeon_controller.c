@@ -8,8 +8,8 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern char GameData_2167620;
 __int64 DungeonController_f5e870(__int64 a1);
 __int64 GameRoutine_158fb60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_821090(_QWORD);
-__int64 GameRoutine_822320(_QWORD);
+__int64 game_821090(_QWORD);
+__int64 GameHr_822320(_QWORD);
 __int64 GameRoutine_f5ec20();
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -28,7 +28,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212c890[3];
 extern __int64* GameData_212ea58;
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 DungeonController_f5f480();
 bool DungeonController_f5f760();
 __int64
@@ -72,7 +72,7 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __attribute__((noreturn))
 GameRoutine_da89a0_alt1() __asm__("GameRoutine_da89a0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -767,7 +767,7 @@ __int64 DungeonController_f5f480()
   int v23;
 
   if ((*(_BYTE*)(*(_QWORD*)GameData_212dbb8[0] + 232LL) & 8) == 0) {
-    v0 = GameRoutine_821090(17);
+    v0 = game_821090(17);
     if (game_GameModeData_instance_ != 0) {
       result = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), v0);
@@ -778,7 +778,7 @@ __int64 DungeonController_f5f480()
           ((*(_BYTE*)(*(_QWORD*)GameData_212c6a0[0] + 328LL) & 4) == 0 ||
            game_GameModeData_instance_ != 0 &&
                *(_BYTE*)(game_GameModeData_instance_ + 15) == 1) &&
-          (GameRoutine_822320(1) & 1) != 0) {
+          (GameHr_822320(1) & 1) != 0) {
         v23 = 16;
         result = game_UnitPool_GetFirst(&v23);
         if (result == 0) {

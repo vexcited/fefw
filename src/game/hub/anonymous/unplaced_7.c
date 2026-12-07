@@ -12,7 +12,7 @@ extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float powf(float, float);
 void BattleUtil_7a96a0(float);
 void GameHr_da5c00(__int64*);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_hub_anonymous_da7150(__int64 a1);
 
@@ -44,7 +44,7 @@ void game_hub_anonymous_da7150(__int64 a1)
     return;
   }
   if ((*(_BYTE*)(GameData_220d630 + 64) & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v1 = *(_DWORD*)(GameData_220d630 + 16);
   if (v1 == 1) {

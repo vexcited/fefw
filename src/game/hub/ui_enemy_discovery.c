@@ -7,11 +7,11 @@ extern __int64 (*game_hub_UIBase_vtable[])();
 extern __int64 (*game_hub_UIEnemyDiscovery_vtable[])();
 extern __int64 GameData_220b6e0;
 __int64 UIEnemyDiscovery_Destructor(_QWORD* a1);
-__int64 GameRoutine_14a3920(__int64 result);
+__int64 game_14a3920(__int64 result);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-bool GameRoutine_d2d4e0(__int64);
+bool llvm_libcxx_21_libcxx_include___memory_d2d4e0(__int64);
 extern __int128 GameData_1a82970;
 extern __int128 GameData_1a82fa0;
 extern __int64 GameData_212dc38[7];
@@ -151,7 +151,7 @@ __n128 UIEnemyDiscovery_Unknown2(__int64 a1)
       if (v5 != 0) {
         v7 = *(_QWORD*)(v5 + 24);
         v8 = *(float*)(v7 + 548);
-        v9 = GameRoutine_d2d4e0(
+        v9 = llvm_libcxx_21_libcxx_include___memory_d2d4e0(
             *(unsigned int*)(*(_QWORD*)(*(_QWORD*)(v7 + 8) + 344LL) + 360LL)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -228,7 +228,7 @@ __n128 UIEnemyDiscovery_Unknown2(__int64 a1)
           }
         }
         LANES64(v30).n64_u64[0] = v13;
-        GameRoutine_14a3920(v14),
+        game_14a3920(v14),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
         v24 = *(__int64**)(a1 + 64);

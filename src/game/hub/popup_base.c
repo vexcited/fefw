@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d60750(__int64 result);
-__int64 GameRoutine_da1870(_QWORD);
+__int64 GameHr_d60750(__int64 result);
+__int64 UIBase_da1870(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_hub_UIBase_vtable[])();
 extern __int64 GameData_220b6e0;
@@ -603,12 +603,12 @@ __int64 PopupBase_Unknown2(__int64 a1)
     v7 = *(_QWORD*)(v4 + 32);
     if (v7 != 0) {
       v8 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v7 + 24) + 8LL) + 328LL);
-      GameRoutine_d60750(v8);
+      GameHr_d60750(v8);
       v5 = *(float*)(v8 + 376);
     }
   }
   *(float*)(a1 + 24) = v5;
-  return GameRoutine_da1870(a1);
+  return UIBase_da1870(a1);
 }
 
 #pragma GCC visibility pop

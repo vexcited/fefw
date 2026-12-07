@@ -10,7 +10,7 @@ extern __int64 (*game_hub_DungeonRouteReport_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __n128
 DungeonRouteReport_f60360_alt1(_QWORD* a1) __asm__("DungeonRouteReport_f60360");
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
+__int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 Manager_d55430(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -60,8 +60,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void DungeonRouteReport_f60360(__int64* a1);
-float GameRoutine_1a0a550(float, float);
-float GameRoutine_1a0ab40(long double, float);
+float powf_plt(float, float);
+float atan2f_plt(long double, float);
 
 void DungeonRouteReport_f60360(__int64* a1)
 {
@@ -529,7 +529,7 @@ __int64 DungeonRouteReport_f62800(__int64 result)
   v1 = *(_DWORD**)(result + 32);
   if (*(_QWORD*)v1 != 0 && *(_DWORD*)(*(_QWORD*)v1 + 16LL) == v1[2]) {
     v2 = result;
-    GameRoutine_14a1390(result + 32, 1);
+    GameHr_14a1390(result + 32, 1);
     result = v2;
   }
   v3 = *(_QWORD*)(result + 40);
@@ -796,12 +796,12 @@ void game_hub_DungeonRouteReport_Update_lambda1_Invoke(__int64 a1, __int64 a2,
                 LANES128(v83).n128_u64[1] = LANES128(v82).n128_u32[2];
                 v21[2] = v83;
                 LANES128(v21[3]).n128_f32[0] =
-                    (float)(GameRoutine_1a0ab40(*(long double*)&v79,
+                    (float)(atan2f_plt(*(long double*)&v79,
                                                 LANES128(v79).n128_f32[2]) *
                             0x1.ca5dc20000000p+5f) +
                     0x1.6800000000000p+7f;
                 LODWORD(v84) = LANES128(f_.v90).n128_u32[1];
-                v85 = GameRoutine_1a0ab40(
+                v85 = atan2f_plt(
                           v84, sqrtf(vmuls_lane_f32(v81, f_.v90, 2) +
                                      (float)(LANES128(f_.v90).n128_f32[0] *
                                              LANES128(f_.v90).n128_f32[0]))) *
@@ -892,7 +892,7 @@ void game_hub_DungeonRouteReport_Update_lambda1_Invoke(__int64 a1, __int64 a2,
                             (float)(fminf(fmaxf(v41, 0x0.0p+0f),
                                           0x1.0000000000000p+0f) *
                                     (float)(0x1.0000000000000p+0f - v39[21])));
-        v37 = v50 * GameRoutine_1a0a550(v47, 0x1.0000000000000p-1f);
+        v37 = v50 * powf_plt(v47, 0x1.0000000000000p-1f);
       }
       LANES128(v21[3]).n128_f32[2] = v37;
       if (v37 <= 0x0.0p+0f) {

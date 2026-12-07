@@ -12,8 +12,8 @@ __int64 ProcHubSeqObeliskCleared_Destructor_alt1(__int64 a1) __asm__(
     "ProcHubSeqObeliskCleared_Destructor");
 __int64 ProcHubSeqObeliskCleared_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcHubSeqObeliskCleared_DeletingDestructor");
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
-__int64 GameRoutine_887920(_QWORD, _QWORD);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
 __int64 GameRoutine_cdeee0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -281,8 +281,8 @@ game_hub_anonymous_ProcHubSeqObeliskCleared_CallAchievementDialog_closure0_Invok
   } v4_;
 
   v2 = *a2;
-  GameRoutine_887920(&v4_.v4, &GameData_1abccc0);
-  return GameRoutine_162aea0(v2, &v4_.v4);
+  GameHr_887920(&v4_.v4, &GameData_1abccc0);
+  return GameHr_162aea0(v2, &v4_.v4);
 }
 
 void ProcHubSeqObeliskCleared_Destructor(__int64 a1)

@@ -11,7 +11,7 @@ struct PseudoSret {
 _QWORD* fw_world_SwapCallables(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_edf510(PSEUDO_X8, __int64);
 __int64 DungeonRouteReport_f608a0(__int64);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -31,7 +31,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-bool GameRoutine_d8d3a0(__int64, int);
+bool GameHr_d8d3a0(__int64, int);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_1adb75f;
@@ -48,8 +48,8 @@ extern __int64 GameData_21323e8[4];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_1a0a550(float, float);
-float GameRoutine_1a0a6a0(float, float);
+float powf_plt(float, float);
+float fmodf_plt(float, float);
 unsigned __int64 DungeonRouteReport_f61900(unsigned __int64 result, __int64*,
                                            __int64, char);
 void __attribute__((noreturn)) GameRoutine_f618c0();
@@ -179,7 +179,7 @@ void game_hub_f60f80(__int64 a1)
   game_edf510((void*)((__int64)&v103_.v103),
               *(_QWORD*)GameData_212dc38[0] + 16LL),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  GameRoutine_1a0b950(a1 + 112, &v103_.v103, 240),
+  memcpy_plt(a1 + 112, &v103_.v103, 240),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
                             memory_order_acquire) &
@@ -249,7 +249,7 @@ LABEL_17:
                 0x1.f400000000000p+9f);
   *(float*)(a1 + 104) = v13;
   if ((float)(v12 + v12) != 0x0.0p+0f) {
-    v14 = GameRoutine_1a0a6a0(v13, v12 + v12),
+    v14 = fmodf_plt(v13, v12 + v12),
     v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
     if (v14 >= 0x0.0p+0f) {
       v10 = v14 + 0x0.0p+0f;
@@ -258,9 +258,9 @@ LABEL_17:
       v10 = (float)(v12 + v12) + (float)(v14 + 0x0.0p+0f);
     }
   }
-  v15 = GameRoutine_1a0a6a0(v10, v12 + v12),
+  v15 = fmodf_plt(v10, v12 + v12),
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  v16 = GameRoutine_1a0a6a0(v10, v12),
+  v16 = fmodf_plt(v10, v12),
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (v15 >= v12) {
     v16 = v12 - v16;
@@ -311,7 +311,7 @@ LABEL_28:
                                          v20)) *
                       v20) +
               0x1.0000000000000p+0f);
-  v22 = GameRoutine_1a0a550(fabsf(v21), 0x1.0000000000000p-1f),
+  v22 = powf_plt(fabsf(v21), 0x1.0000000000000p-1f),
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v23 = -0x1.0000000000000p+0f;
   v24 = v22 * 0x1.0000000000000p-1f;
@@ -358,7 +358,7 @@ LABEL_28:
              (unsigned __int64*)&v103_.v103)) != 0 &&
         *(int*)(v35 + 32) > 0,
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  v37 = GameRoutine_d8d3a0(*(_QWORD*)GameData_212dbc8[0], 4),
+  v37 = GameHr_d8d3a0(*(_QWORD*)GameData_212dbc8[0], 4),
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v38 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v37) {
@@ -475,7 +475,7 @@ LABEL_28:
   }
   v66 = fw_memory_HeapManager_Allocate(*v38, v63 - v64, 16, 0),
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  GameRoutine_1a0b950(v66, v64, v65),
+  memcpy_plt(v66, v64, v65),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v67 = v65 >> 3;
   DungeonRouteReport_f61900(v66, (__int64*)(v66 + v65),

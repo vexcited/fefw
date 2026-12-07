@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_169a430(_QWORD, _QWORD);
+__int64 game_hub_anonymous_169a430(_QWORD, _QWORD);
 __int64 AreaMenuItem_ACall(__int64 a1);
 __int64 AreaMenuItem_Unknown3(__int64 a1);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameRoutine_143d720(unsigned int*, __int16*);
-__int64 GameRoutine_1842580(__int64, unsigned int, __int64);
+__int64 GameHr_143d720(unsigned int*, __int16*);
+__int64 GameHr_1842580(__int64, unsigned int, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -49,7 +49,7 @@ __int64 AreaMenuItem_ACall(__int64 a1)
   }
   v3[0] = 0;
   v3[16] = 0;
-  GameRoutine_169a430(a1, v3);
+  game_hub_anonymous_169a430(a1, v3);
   return 12;
 }
 
@@ -336,7 +336,7 @@ LABEL_23:
     else {
       v41 = v24 + 9;
     }
-    GameRoutine_1842580(v40, *(_DWORD*)v24, v41);
+    GameHr_1842580(v40, *(_DWORD*)v24, v41);
     LayoutAccessor_155e830((__int64)v39, 1);
     if (game_gmap_GmapClock_instance_ != 0) {
       v42 = (__int16*)(game_gmap_GmapClock_instance_ + 8);
@@ -344,7 +344,7 @@ LABEL_23:
     else {
       v42 = (__int16*)game_gmap_GmapClock_kDefaultTime_ptr;
     }
-    if ((GameRoutine_143d720((unsigned int*)v24, v42) & 1) != 0) {
+    if ((GameHr_143d720((unsigned int*)v24, v42) & 1) != 0) {
       v43 = "Status_Default";
     }
     else {

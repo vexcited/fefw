@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_d799f0(_QWORD);
+__int64 game_hub_d799f0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -17,7 +17,7 @@ __int64 ProcHubSeqFacilityOpen_DeletingDestructor_alt1(__int64 a1) __asm__(
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
-void GameRoutine_d799f0_alt1(__int64) __asm__("GameRoutine_d799f0");
+void GameRoutine_d799f0_alt1(__int64) __asm__("game_hub_d799f0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcHubSeqFacilityOpen_Destructor(__int64 a1);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ffe140(_QWORD, _QWORD);
+__int64 game_ffe140(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_hub_FastTravelBase_vtable)();
@@ -40,7 +40,7 @@ _BYTE* FastTravelFacilityData_Unknown2(__int64 a1)
   else {
     v7 = v5;
   }
-  result = (_BYTE*)GameRoutine_ffe140(v6, v7);
+  result = (_BYTE*)game_ffe140(v6, v7);
   if (result != nullptr) {
     return (_BYTE*)(*result != 0);
   }

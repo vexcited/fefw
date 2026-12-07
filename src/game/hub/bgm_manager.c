@@ -8,7 +8,7 @@ __attribute__((swiftcall)) void LocatorDispos_db1e20(PSEUDO_X8,
                                                      __int64* result);
 __attribute__((swiftcall)) void LocatorDispos_db1f30(PSEUDO_X8,
                                                      unsigned __int8*);
-__int64 GameRoutine_610540(const char*, const char*);
+__int64 GameHr_610540(const char*, const char*);
 __int64 snd_BGM_getFirstName(__int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __int64 snd_Fade_Fade_10cb00(__int64, __int64);
@@ -121,7 +121,7 @@ __int64 BgmManager_10c0870(__int64 result)
     else {
       v11 = (char*)v33_.v33 + 1;
     }
-    v12 = GameRoutine_610540(v7, v11);
+    v12 = GameHr_610540(v7, v11);
     v9 = v12 != 0 && (v13 = *(const char**)(v12 + 40)) != nullptr &&
          strcmp_alt1(v10, v13) == 0;
   }

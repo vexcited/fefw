@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ceca80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cfa2a0(_QWORD);
+__int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
+__int64 WaitRelease_cfa2a0(_QWORD);
 __int64 StateMoveTo_Unknown2_e17b90(__int64 result);
 __int64 StateMoveTo_Unknown5(__int64 a1);
 
@@ -34,11 +34,11 @@ __int64 StateMoveTo_Unknown5(__int64 a1)
     *(_BYTE*)(v1 + 36) = 1;
     if ((*(_BYTE*)(v1 + 112) & 1) == 0 && (*(_BYTE*)(v1 + 113) & 1) != 0) {
       v3 = a1;
-      GameRoutine_cfa2a0(v1 + 16);
+      WaitRelease_cfa2a0(v1 + 16);
       a1 = v3;
     }
   }
-  return GameRoutine_ceca80(
+  return HubCharacterNatives_ceca80(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 24LL), 128, 0);
 }
 

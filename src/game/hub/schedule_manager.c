@@ -5,7 +5,7 @@
 __int64 GameRoutine_d9eb80(_QWORD);
 __int64 GameRoutine_d9fe20(_QWORD);
 __int64 GameRoutine_d9fe20_alt1(_QWORD*) __asm__("GameRoutine_d9fe20");
-__int64 GameRoutine_f482e0(__int64);
+__int64 GameHr_f482e0(__int64);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
@@ -30,7 +30,7 @@ __int64 game_hub_ScheduleManager_SetDateChangeEvent_lambda0_Invoke(__int64 a1);
 __attribute__((swiftcall)) void Manager_d9ae80(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int);
 __int16* game_8697c0(__int16* result, char, float);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 ScheduleManager_da03e0_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                     _QWORD) __asm__("ScheduleManager_da03e0");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -101,7 +101,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*GameData_1fdefc0[])();
 __int64 game_hub_ScheduleManager_SetDateChangeEvent(_QWORD* a1);
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 ScheduleManager_da03e0_alt4(
     __int64 result, _QWORD*, __int64 (**)(__int64*, __int64), unsigned __int64,
     __int64*, signed __int64) __asm__("ScheduleManager_da03e0");
@@ -498,7 +498,7 @@ __int64 ScheduleManager_d9efa0(__int64 result)
     v4 = 2;
   }
   *(_DWORD*)(v3 + 232) = v4;
-  GameRoutine_f482e0(v3);
+  GameHr_f482e0(v3);
   result = GameRoutine_d9fe20(v1);
   if (*(_BYTE*)(v1 + 116) == 1) {
   LABEL_11:
@@ -2293,7 +2293,7 @@ __int64 game_hub_ScheduleManager_SetDateChangeEvent_lambda0_Invoke(__int64 a1)
     v3 = 2;
   }
   *(_DWORD*)(v2 + 232) = v3;
-  GameRoutine_f482e0(v2);
+  GameHr_f482e0(v2);
   return GameRoutine_d9fe20_alt1(v1);
 }
 

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d523c0(_QWORD);
-float GameRoutine_10c6000(__int64);
+__int64 game_d523c0(_QWORD);
+float CharacterControllerEnemy_10c6000(__int64);
 void StateTracking_Unknown3(__int64 a1);
 __int64 StateTracking_Unknown5(__int64 result);
 
@@ -29,9 +29,9 @@ void StateTracking_Unknown3(__int64 a1)
     *(_BYTE*)(v4 + 64) = 0;
     *(_QWORD*)(v4 + 80) = 0;
     *(_DWORD*)(v4 + 32) = 1086918619;
-    GameRoutine_d523c0(*(_QWORD*)(v5 + 488));
+    game_d523c0(*(_QWORD*)(v5 + 488));
   }
-  *(float*)(a1 + 20) = GameRoutine_10c6000(*(_QWORD*)(a1 + 8));
+  *(float*)(a1 + 20) = CharacterControllerEnemy_10c6000(*(_QWORD*)(a1 + 8));
 }
 
 __int64 StateTracking_Unknown5(__int64 result)

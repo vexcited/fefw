@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_hub_UIBase_vtable[])();
 extern __int64 (*game_hub_UIMiniMap_vtable[])();
@@ -12,7 +12,7 @@ _QWORD* ui_LayoutAccessor_Setup_155dda0(_QWORD*, _QWORD*);
 __attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
                                              __int64);
 __int64* game_8224a0(unsigned __int8);
-__int64 GameRoutine_18f30f0(__int64, float);
+__int64 GameHr_18f30f0(__int64, float);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155ea30(__int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -70,7 +70,7 @@ __int64 UIMiniMap_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
     std___1___shared_weak_count___release_weak(v4);
   }
-  GameRoutine_155e140(a1[9]);
+  LayoutAccessor_155e140(a1[9]);
   v5 = a1[10];
   a1[9] = 0;
   a1[10] = 0;
@@ -511,7 +511,7 @@ LABEL_27:
         std___1___shared_weak_count___release_weak_alt1(v24);
       }
       if (((v23 == nullptr) | v12 & 1) == 0) {
-        GameRoutine_18f30f0(*(_QWORD*)(a1 + 88),
+        GameHr_18f30f0(*(_QWORD*)(a1 + 88),
                             *(float*)(a1 + 12) / 0x1.fe00000000000p+7f);
         v39 = *(_QWORD*)(a1 + 88);
         v40 = *(_QWORD*)(v39 + 24);

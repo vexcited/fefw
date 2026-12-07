@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10c5990(__int64, char);
-__int64 GameRoutine_d60750(_QWORD);
-__int64 GameRoutine_e18130(_QWORD);
+__int64 CharacterControllerEnemy_10c5990(__int64, char);
+__int64 GameHr_d60750(_QWORD);
+__int64 GameHr_e18130(_QWORD);
 extern __int64 GameData_212dbb8[9];
 __int64 StateLostSight_Unknown2(__int64 result);
 __int64 StateLostSight_Unknown4(__int64 result);
@@ -28,9 +28,9 @@ __int64 StateLostSight_Unknown4(__int64 result)
       *(_BYTE*)(*(_QWORD*)GameData_212dbb8[0] + 10LL) == 1) {
     v3 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v1 + 8) + 24LL) + 8LL) +
                     328LL);
-    result = GameRoutine_d60750(v3);
+    result = GameHr_d60750(v3);
     if (!(*(float*)(v3 + 376) <= 0.0)) {
-      result = GameRoutine_10c5990(v1, 1);
+      result = CharacterControllerEnemy_10c5990(v1, 1);
       if ((unsigned int)(result - 1) <= 1) {
         if (*(_BYTE*)(v1 + 76) == 1 && *(_DWORD*)(v1 + 72) == 3) {
           goto LABEL_17;
@@ -56,7 +56,7 @@ __int64 StateLostSight_Unknown4(__int64 result)
 
 LABEL_17:
   if ((*(_BYTE*)(v1 + 160) & 1) == 0 && (*(_BYTE*)(v1 + 161) & 1) != 0) {
-    return GameRoutine_e18130(v1 + 64);
+    return GameHr_e18130(v1 + 64);
   }
   return result;
 }

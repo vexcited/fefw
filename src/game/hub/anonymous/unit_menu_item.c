@@ -9,7 +9,7 @@ extern __int64 (*game_hub_anonymous_UnitMenuItem_vtable[])();
 extern __int64 (*game_menu_BasicMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 UnitMenuItem_Destructor(__int64 a1);
-_QWORD* GameRoutine_169a430(__int64, char*);
+_QWORD* game_hub_anonymous_169a430(__int64, char*);
 __int64 UnitMenuItem_ACall(_QWORD* a1);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -22,7 +22,7 @@ void UnitMenuItem_Unknown17(__int64 a1);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_96de20(__int64);
+__int64 GameHr_96de20(__int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155ea30(__int64*);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
@@ -40,7 +40,7 @@ __int64 ui_LayoutAccessor_SetPaneSize(__int64 result, const char*, float,
                                       float);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 const char* Pane_58fac0(__int64, const char*);
 extern _DWORD* game_g_shared_system_skills_ptr;
@@ -52,7 +52,7 @@ extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern __int64 game_GameModeData_instance_;
 extern __int64 ui_Manager_instance_;
 unsigned __int64 strlen(const char*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) String_60a1d0();
 void game_gameui_15970e0(__int64, unsigned int, const char*, __int64, char);
 void game_menu_GameMenuItem_DrawText(_QWORD*);
@@ -214,7 +214,7 @@ __int64 UnitMenuItem_ACall(_QWORD* a1)
     v5 = *(_QWORD*)(v4 + 56);
     v7_.v7[0] = v6;
     v7_.v7[1] = v5;
-    GameRoutine_169a430((__int64)a1, (char*)v7_.v7);
+    game_hub_anonymous_169a430((__int64)a1, (char*)v7_.v7);
     return 12;
   }
   return result;
@@ -529,7 +529,7 @@ LABEL_18:
     v19 = ui_LayoutAccessor_FindTextBox(v16, (__int64)"T_Txt"),
     v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v19 != 0) {
-      GameRoutine_156c5d0(v19, v18, 0),
+      game_156c5d0(v19, v18, 0),
           v164 =
               COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
     }
@@ -680,7 +680,7 @@ LABEL_43:
     v43 = *(_QWORD*)(v40 + 336);
     if (v43 != 0) {
     LABEL_72:
-      v53 = GameRoutine_96de20(v43),
+      v53 = GameHr_96de20(v43),
       v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
       if (v39 != 0) {
         v54 = *(_BYTE**)(v53 + 48);
@@ -1202,14 +1202,14 @@ LABEL_174:
     v176_.v180 = -65529;
     v176_.v181 = -65528;
     v145 =
-        GameRoutine_a4dbe0(v144, "MID_FastTravelMenu_CanScout", 0, &v176_.v176),
+        task_a4dbe0(v144, "MID_FastTravelMenu_CanScout", 0, &v176_.v176),
     v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v145 != nullptr) {
       v146 = (__int64)v145;
       v147 = ui_LayoutAccessor_FindTextBox(v143, (__int64)"T_TxtState"),
       v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
       if (v147 != 0) {
-        GameRoutine_156c5d0(v147, v146, 0),
+        game_156c5d0(v147, v146, 0),
             v164 =
                 COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
       }
@@ -1265,14 +1265,14 @@ LABEL_224:
   v176_.v194 = 8;
   v176_.v180 = -65529;
   v176_.v181 = -65528;
-  v161 = GameRoutine_a4dbe0(v160, v153, 0, &v176_.v176),
+  v161 = task_a4dbe0(v160, v153, 0, &v176_.v176),
   v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
   if (v161 != nullptr) {
     v162 = (__int64)v161;
     v163 = ui_LayoutAccessor_FindTextBox(v143, (__int64)"T_TxtState"),
     v164 = COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v163 != 0) {
-      GameRoutine_156c5d0(v163, v162, 0),
+      game_156c5d0(v163, v162, 0),
           v164 =
               COERCE_AS(__typeof__(v164), PSEUDO_REGISTER(float, "s1", "=w"));
     }

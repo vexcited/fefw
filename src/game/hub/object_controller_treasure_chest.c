@@ -13,8 +13,8 @@ __int64 ObjectControllerTreasureChest_DeletingDestructor_alt1(
 __attribute__((swiftcall)) void GameRoutine_d9b810(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_13339e0(_QWORD);
-__int64 GameRoutine_989ea0(_QWORD, _QWORD);
-__int64 GameRoutine_9b11a0(_QWORD, _QWORD, _QWORD);
+__int64 game_989ea0(_QWORD, _QWORD);
+__int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_d523c0(_QWORD);
 __int64 GameRoutine_dbc2c0(_QWORD*, __int64);
 __int64 HubCharacterNatives_cba040(_QWORD, _QWORD);
@@ -48,9 +48,9 @@ HubCharacterNatives_cba040_alt1(__int64,
                                 __int64*) __asm__("HubCharacterNatives_cba040");
 __int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameRoutine_14a1520");
 __int64 GameRoutine_989ea0_alt1(__int64 result, int,
-                                __int64) __asm__("GameRoutine_989ea0");
+                                __int64) __asm__("game_989ea0");
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
+                                int) __asm__("GameHr_9b11a0");
 __int64 ProcHubSeqEnter_918ce0_alt1(__int64*,
                                     __int64) __asm__("ProcHubSeqEnter_918ce0");
 __int64 SpotMgr_13339e0();

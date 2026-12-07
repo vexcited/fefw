@@ -14,7 +14,7 @@ extern __int64 game_gmap_GmapClock_instance_;
 __int64 HubMenuItem_ExitGmap_IsDecidable(__int64 a1);
 bool HubMenuItem_ExitGmap_IsActive();
 bool HubMenuItemExitGmap_d9fc90();
-__int64 GameRoutine_efbb60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_efbb60(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212dbf0[2];
 extern __int64 GameData_21f3cc8;
 extern __int64 GameData_21f3d10;
@@ -180,7 +180,7 @@ __int64 game_hub_anonymous_HubMenuItem_ExitGmap_ACall_closure_Invoke()
     *(_BYTE*)(GameData_21f3d10 + 11) = 1;
     v2[0] = 0;
     v2[1] = 0;
-    GameRoutine_efbb60(*(_QWORD*)GameData_212dbf0[0], v2, 0);
+    GameHr_efbb60(*(_QWORD*)GameData_212dbf0[0], v2, 0);
     if (game_script_hub_talk_g_select_menu != 0) {
       *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 12;
     }
