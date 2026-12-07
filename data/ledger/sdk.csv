@@ -4600,7 +4600,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 139d60,372,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_memchr_gt_generic
 139ee0,292,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_memchr_mb_generic
 13a020,1548,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_memspn
-13a680,1432,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_memcspn
+13a680,1472,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_memcspn
 13ac80,224,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_strlen_generic
 13ad80,140,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_memccpy
 13ae20,376,verified,src/nn/nlibsdk/nlib_memory.cpp,nnmem_nlib_skipws_generic
@@ -14656,7 +14656,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 451c10,660,verified,src/nn/fontll/itype/fs_ttf_impl.c,get_os2
 451eb0,868,verified,src/nn/fontll/itype/fs_ttf_impl.c,load_ttf
 4529a0,444,verified,src/nn/fontll/itype/fs_ttf_impl.c,unload_ttf
-452b60,496,verified,src/nn/fontll/itype/fs_ttf_impl.c,fs_ttf_452b60
+452b60,560,verified,src/nn/fontll/itype/fs_ttf_impl.c,fs_ttf_452b60
 452da0,188,verified,src/nn/fontll/itype/fs_ttf.c,swap_ttc_header
 452e60,400,verified,src/nn/fontll/itype/fs_ttf.c,swap_ttf_header
 453000,124,verified,src/nn/fontll/itype/fs_ttf_impl.c,fs_ttf_453000
@@ -19952,7 +19952,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5869a0,1084,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter19CheckProfanityWordsEPjjPPKDsm
 586df0,12,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter19CheckProfanityWordsEPjjPPKtm
 586e00,512,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter24MaskProfanityWordsInTextEPiPcj
-5870c0,520,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter24MaskProfanityWordsInTextEPiPDsj
+5870c0,584,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter24MaskProfanityWordsInTextEPiPDsj
 5873f0,12,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter24MaskProfanityWordsInTextEPiPtj
 587400,8,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter11SetMaskModeENS1_8MaskModeE
 587410,8,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter15SkipAtSignCheckENS1_8SkipModeE
