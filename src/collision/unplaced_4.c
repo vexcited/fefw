@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void Quat_624bc0(PSEUDO_X8, __int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_14a0820(_QWORD*);
 __int64 nn_os_LockMutex(__int64);
@@ -65,7 +65,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
        1) == 0 &&
       __cxa_guard_acquire((__int64)&GameData_21fde98) != 0) {
     GameHr_a5aca0((__int64)GameData_21fdd90);
-    GameRoutine_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
+    GameHr_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)&GameData_21fde98);
   }
@@ -87,7 +87,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
     *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v16) =
         (_UNKNOWN*)1065353216;
     game_14a0820(v16);
-    GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v16,
+    GameHr_2b0((__int64)GameData_212c848[0], (__int64)v16,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)GameData_212c840);
   }
@@ -109,7 +109,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
     *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v16) =
         (_UNKNOWN*)1065353216;
     game_14a0820(v16);
-    GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v16,
+    GameHr_2b0((__int64)GameData_212c848[0], (__int64)v16,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)GameData_212c840);
   }
@@ -157,7 +157,7 @@ __attribute__((swiftcall)) void collision_f643c0(PSEUDO_X8 x8_, __int64 a1,
        1) == 0 &&
       __cxa_guard_acquire((__int64)&GameData_21fde98) != 0) {
     GameHr_a5aca0((__int64)GameData_21fdd90);
-    GameRoutine_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
+    GameHr_2b0((__int64)GameData_212e358[0], (__int64)GameData_21fdd90,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)&GameData_21fde98);
   }

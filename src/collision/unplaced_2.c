@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_675420(__int64* result, __int64);
-__int64 GameRoutine_14a0820(_QWORD*);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64* GameHr_675420(__int64* result, __int64);
+__int64 game_14a0820(_QWORD*);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -22,7 +22,7 @@ __attribute__((swiftcall)) void collision_6725f0(PSEUDO_X8 x8_,
 __int64 collision_672de0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                          _QWORD* a5, __int64 a6);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_675420_alt1(__int64*, __int64) __asm__("GameRoutine_675420");
+void GameRoutine_675420_alt1(__int64*, __int64) __asm__("GameHr_675420");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -762,8 +762,8 @@ __attribute__((swiftcall)) void collision_6725f0(PSEUDO_X8 x8_,
     *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v14) = 0;
     *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v14) =
         (_UNKNOWN*)1065353216;
-    GameRoutine_14a0820(v14);
-    GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v14,
+    game_14a0820(v14);
+    GameHr_2b0((__int64)GameData_212c848[0], (__int64)v14,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release_alt1((__int64)GameData_212c840);
   }
@@ -949,8 +949,8 @@ __int64 collision_672de0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v13) = 0;
       *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v13) =
           (_UNKNOWN*)1065353216;
-      GameRoutine_14a0820(GameData_212c838);
-      GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)GameData_212c838,
+      game_14a0820(GameData_212c838);
+      GameHr_2b0((__int64)GameData_212c848[0], (__int64)GameData_212c838,
                       (__int64)&GameData_1f50948);
       __cxa_guard_release_alt1((__int64)GameData_212c840);
       v13 = GameData_212c838;

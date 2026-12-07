@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_674160(__int64 result, __int64*, __int64, char);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_14a0820(_QWORD*);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -14,7 +14,7 @@ extern __int64 (*collision_anonymous_CastFilter_vtable[])();
 extern __int64* GameData_212c838;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_675420(__int64*, __int64);
+void GameHr_675420(__int64*, __int64);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_674140();
 void __attribute__((noreturn)) GameRoutine_674fd0();
@@ -863,7 +863,7 @@ __attribute__((swiftcall)) void collision_671400(PSEUDO_X8 x8_,
     *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v13) =
         (_UNKNOWN*)1065353216;
     game_14a0820(v13);
-    GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v13,
+    GameHr_2b0((__int64)GameData_212c848[0], (__int64)v13,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release((__int64)GameData_212c840);
   }
@@ -1961,7 +1961,7 @@ __attribute__((swiftcall)) void collision_673460(PSEUDO_X8 x8_, float32x4_t* a1,
       *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v13) =
           (_UNKNOWN*)1065353216;
       game_14a0820(v13);
-      GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v13,
+      GameHr_2b0((__int64)GameData_212c848[0], (__int64)v13,
                       (__int64)&GameData_1f50948);
       __cxa_guard_release((__int64)GameData_212c840);
       v15 = v83;
@@ -1986,7 +1986,7 @@ __attribute__((swiftcall)) void collision_673460(PSEUDO_X8 x8_, float32x4_t* a1,
     a4[24] = 0;
     return;
   }
-  GameRoutine_675420((__int64*)&v87_.v87, (__int64)&v92_.v92);
+  GameHr_675420((__int64*)&v87_.v87, (__int64)&v92_.v92);
   v17 = v87_.v87;
   v18 = v87_.v88;
   if (v87_.v87 == v87_.v88) {

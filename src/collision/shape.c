@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a5aca0(_QWORD);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a5aca0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -22,7 +22,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_9baea0(void);
 void Shape_f64270(__int64* a1, _QWORD* a2);
-__int64 GameRoutine_14a0820(_QWORD);
+__int64 game_14a0820(_QWORD);
 __int64 GameRoutine_80bdc0(_QWORD);
 __int64 Registration_a5aca0(_QWORD);
 __int64 Shape_f64270_alt1(_QWORD, _QWORD) __asm__("Shape_f64270");
@@ -71,8 +71,8 @@ __int64 Shape_DeletingDestructor(_QWORD* a1)
       *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v3) = 0;
       *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v3) =
           (_UNKNOWN*)1065353216;
-      GameRoutine_14a0820(GameData_212c838);
-      GameRoutine_2b0(GameData_212c848[0], GameData_212c838, &GameData_1f50948);
+      game_14a0820(GameData_212c838);
+      GameHr_2b0(GameData_212c848[0], GameData_212c838, &GameData_1f50948);
       __cxa_guard_release(GameData_212c840);
       v3 = GameData_212c838;
     }
@@ -113,7 +113,7 @@ __attribute__((swiftcall)) void Shape_f63ef0(PSEUDO_X8 x8_, __int128* a1,
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
     Registration_a5aca0(&GameData_21fdd90);
-    GameRoutine_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
+    GameHr_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
   nn_os_LockMutex(&GameData_21fdd90);
@@ -133,8 +133,8 @@ __attribute__((swiftcall)) void Shape_f63ef0(PSEUDO_X8 x8_, __int128* a1,
     *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v12) = 0;
     *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v12) =
         (_UNKNOWN*)1065353216;
-    GameRoutine_14a0820(v12);
-    GameRoutine_2b0(GameData_212c848[0], v12, &GameData_1f50948);
+    game_14a0820(v12);
+    GameHr_2b0(GameData_212c848[0], v12, &GameData_1f50948);
     __cxa_guard_release(GameData_212c840);
   }
   v13 = *v12;
@@ -153,8 +153,8 @@ __attribute__((swiftcall)) void Shape_f63ef0(PSEUDO_X8 x8_, __int128* a1,
     *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v12) = 0;
     *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v12) =
         (_UNKNOWN*)1065353216;
-    GameRoutine_14a0820(v12);
-    GameRoutine_2b0(GameData_212c848[0], v12, &GameData_1f50948);
+    game_14a0820(v12);
+    GameHr_2b0(GameData_212c848[0], v12, &GameData_1f50948);
     __cxa_guard_release(GameData_212c840);
   }
   v27[0] = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v12);
@@ -199,7 +199,7 @@ __attribute__((swiftcall)) void Shape_f63ef0(PSEUDO_X8 x8_, __int128* a1,
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
     Registration_a5aca0(&GameData_21fdd90);
-    GameRoutine_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
+    GameHr_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
   Shape_f64270_alt1(GameData_21fddd0 - 24, a4);
@@ -312,8 +312,8 @@ __int64 Shape_f64760(_QWORD* a1)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
-    GameRoutine_a5aca0(&GameData_21fdd90);
-    GameRoutine_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
+    GameHr_a5aca0(&GameData_21fdd90);
+    GameHr_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
   nn_os_LockMutex(&GameData_21fdd90);
@@ -321,8 +321,8 @@ __int64 Shape_f64760(_QWORD* a1)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
-    GameRoutine_a5aca0(&GameData_21fdd90);
-    GameRoutine_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
+    GameHr_a5aca0(&GameData_21fdd90);
+    GameHr_2b0(GameData_212e358[0], &GameData_21fdd90, &GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
   v2 = GameData_21fddd0;
