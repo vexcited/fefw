@@ -820,7 +820,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 86980,636,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_86980
 871c0,1272,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_871c0
 876c0,748,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_876c0
-87a00,1048,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_6.c,nvidia_dlss_rel_source_features_dlaa_87a00
+87a00,1256,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_6.c,nvidia_dlss_rel_source_features_dlaa_87a00
 88060,1016,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_88060
 88780,588,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_88780
 88a20,708,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_88a20
@@ -838,7 +838,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 8b860,568,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_8b860
 8bf40,504,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_8bf40
 8c160,612,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_13.c,nvidia_dlss_rel_source_features_dlaa_8c160
-8c4a0,1048,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_8c4a0
+8c4a0,1568,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_8c4a0
 8cb00,1016,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_8cb00
 8d220,608,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_8d220
 8d4c0,708,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_8d4c0
@@ -874,7 +874,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 94720,696,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_94720
 949e0,504,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_949e0
 94c00,748,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_14.c,nvidia_dlss_rel_source_features_dlaa_94c00
-94f40,1044,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_94f40
+94f40,1212,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_94f40
 955a0,980,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_955a0
 962e0,604,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_962e0
 96580,708,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_96580
