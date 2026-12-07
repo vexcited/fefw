@@ -3,8 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ExternalSoundPlayer_282c70(_QWORD, _QWORD);
-__int64 GameRoutine_27c5a0(__int64 result, __int64);
-__int64 GameRoutine_27c8a0(_QWORD, _QWORD);
 __int64 _Z15GameStub_283d50m(_QWORD);
 bool _Z15GameStub_283920m(_QWORD*);
 __int64 GameHr_283930(__int64);
@@ -418,7 +416,7 @@ __int64 BasicSound_2806e0(__int64 a1, int a2)
   *(_DWORD*)(a1 + 204) = (int)(float)(v5 * (float)(unsigned int)a2);
   if (*(_QWORD*)(a1 + 32) != 0) {
     v6 = a1;
-    GameRoutine_27c5a0(*(_QWORD*)(a1 + 32), a1);
+    BasicSound_27c5a0(*(_QWORD*)(a1 + 32), a1);
     a1 = v6;
   }
   v7 = a1;
@@ -437,7 +435,7 @@ __int64 BasicSound_2807c0(__int64 a1, char a2)
   *(_BYTE*)(a1 + 256) = a2;
   v3 = *(_QWORD*)(a1 + 32);
   if (v3 != 0) {
-    GameRoutine_27c5a0(v3, a1);
+    BasicSound_27c5a0(v3, a1);
   }
   return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 72LL))(a1);
 }

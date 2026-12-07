@@ -9,7 +9,6 @@ _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 _QWORD* PrimitiveDrawManager_1994180(_QWORD* result);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13412c0(_QWORD, _QWORD, float);
 __int64 GameHr_14d2480();
 __int64 GameHr_1523f30();
 __int64 GameHr_718280(void);
@@ -226,7 +225,7 @@ __int64 UnitActor_81a540_alt1(__int64, unsigned int,
 __int64 game_gmap_133f780(__int64 result, _DWORD* a2, char a3);
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
 __int64 GameRoutine_13412c0_alt1(float32x4_t*, float32x4_t*,
-                                 float) __asm__("GameRoutine_13412c0");
+                                 float) __asm__("game_gmap_13412c0");
 __int64 GameRoutine_718280_alt1() __asm__("GameHr_718280");
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 ProcInst_657850_alt1(__int64, __int64, __int64, char,

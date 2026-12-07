@@ -5,8 +5,7 @@
 #undef VFX_LESS
 #undef VFX_KEY_LESS
 _DWORD* nn_vfx_5d5fa0_alt1(float*, unsigned __int64) __asm__("nn_vfx_5d5fa0");
-__attribute__((swiftcall)) void GameRoutine_a6e580(PSEUDO_X8, _QWORD*,
-                                                   const char*);
+__attribute__((swiftcall)) void memory_a6e580(PSEUDO_X8, _QWORD*, const char*);
 __int64* nn_vfx_5d7520(__int64* result, __int64*, __int64*, __int64*);
 __int64* nn_vfx_5d6100(__int64, unsigned __int64);
 __int64 BufferAllocator_5b57b0(__int64);

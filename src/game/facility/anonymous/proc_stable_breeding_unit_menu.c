@@ -14,7 +14,6 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcStableBreedingUnitMenu_Unknown100(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1789cf0(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_IsUnlocked(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);

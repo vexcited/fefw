@@ -10,7 +10,8 @@ extern __int64 (*game_menu_BasicMenuItem_vtable[])();
 extern __int64 (*game_menu_anonymous_BaseQuestMenuItem_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 QuestBoardMenuItem_DeletingDestructor(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 GameHr_162aea0(_QWORD, _QWORD);
 __int64 game_templates_16824c0(_QWORD);
 __int64 GameHr_1683020(_QWORD);
@@ -66,7 +67,6 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 GameHr_173eee0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1849a70(_QWORD);
 __int64 GameHr_184a010(__int64);
 __int64 ProcList_9bd480(_QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
@@ -1042,7 +1042,7 @@ game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke(__int64 result,
         std___1___shared_weak_count___release_weak(v4);
       }
     }
-    GameRoutine_1849a70(v2);
+    QuestBoardMenuItem_1849a70(v2);
     snd_Fade_Fade_10c830(&v7_.v7, 0.0f);
     snd_play_ff2d0((void*)(v6), "SE_SYS_Stamp", "SE_SYS_Stamp", &v7_.v7, 0,
                    65537, 0, 0.0f, 1.0f);

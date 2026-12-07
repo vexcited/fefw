@@ -6,7 +6,6 @@ __int64 game_facility_140bb40(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_2043250[])();
 extern __int64 GameData_212dce8;
 __int64 game_talk_Facility_TickBefore(__int64 result);
-__int64 GameRoutine_14127e0(__int64, unsigned __int8*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak();
 extern __int64 fw_memory_g_heap_manager_ptr;

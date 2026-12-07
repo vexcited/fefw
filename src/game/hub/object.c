@@ -5,8 +5,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_62bec0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_df9ca0(_QWORD);
-__int64 GameRoutine_df9f60(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern _QWORD GameData_212c350;
@@ -48,7 +46,6 @@ __attribute__((swiftcall)) void game_hub_dfbc80(PSEUDO_X8, __int64, __int64,
                                                 __int64*, unsigned int);
 __int64* HandlePtr_Unknown24_d5bee0(__int64* result, __int64);
 __int64 CharacterModel_cf9f80(__int64*, __int64);
-__int64 GameRoutine_cf62e0(__int64);
 __int64 GameHr_d49ac0(__int64);
 __int64 HubCharacterNatives_cb3e60(__int64*, __int64);
 __int64 HubEventNatives_d5bb40(__int64*, __int64);

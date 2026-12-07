@@ -2,9 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2020(_QWORD, _QWORD);
-__int64 GameRoutine_21c0(_QWORD, _QWORD);
-__int64 GameRoutine_2360(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64
     _Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(

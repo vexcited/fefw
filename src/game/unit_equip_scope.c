@@ -2,9 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_UnitEquipScope_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

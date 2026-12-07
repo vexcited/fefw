@@ -55,12 +55,10 @@ __int64 game_script_cab8c0(__int64 result);
 __int64 GameHr_cac2c0(__int64 result, int);
 __int64 game_hub_cb12a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_cb40c0(__int64*, __int64);
-_QWORD* GameRoutine_cb4210(_QWORD*, __int64*);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
 __int64 GameHr_cba3a0(__int64, __int64*);
-__int64 GameRoutine_ce5c00(void);
 __int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_d6f4f0(_QWORD);
 __int64 MapManager_d6f8d0(_QWORD);

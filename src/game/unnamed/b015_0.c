@@ -437,7 +437,6 @@ __int64 GameHr_1000();
 __int64 game_cmdbtl_10422e0();
 __int64 GameHr_1042360();
 __int64 game_cmdbtl_1042560();
-__int64 GameRoutine_1042980();
 __int64 game_cmdbtl_1042a60();
 __int64 GameRoutine_1042bd0();
 __int64 game_10460c0();
@@ -632,7 +631,7 @@ __int64 GameHr_10420c0(__int64 result, __int64 a2, _DWORD* a3)
       GameData_22347d8 = 0;
       GameData_22347e0 = 0;
       GameData_2234778 = 0;
-      GameData_2234780 = (__int64)GameRoutine_1042980;
+      GameData_2234780 = (__int64)GameHr_1042980;
       GameData_22347e8 = 0;
       GameData_22347f8 = 0;
       GameData_2234800 = (__int64)GameRoutine_1042bd0;

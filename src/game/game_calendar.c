@@ -17,7 +17,6 @@ __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
 __int64 GameHr_67ed20(_QWORD);
-__int64 GameRoutine_876a40(_QWORD, _QWORD);
 __int64 GameHr_88cee0(__int64);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);

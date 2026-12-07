@@ -4,19 +4,12 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* EmptyShopMenuItem_Buy_186b2c0(__int64*);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 ui_1566440(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1571860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_186ad20(_QWORD*, _WORD*);
 __int64 GameRoutine_186d3c0(_QWORD);
-__int64 GameRoutine_186e010(_QWORD);
 __int64 GameHr_186e140(_QWORD);
 __int64 GameHr_1873720(void);
-__int64 GameRoutine_18738e0(void);
-__int64 GameRoutine_1873a40(void);
-__int64 GameRoutine_1873c90(void);
 __int64 ItemShopSelectMenu_1873eb0(__int64);
 __int64 GameHr_1874560(_QWORD);
 __int64 GameHr_19ef8e0(_QWORD, _QWORD);
@@ -120,7 +113,8 @@ __int64 ProcItemShopMenu_Unknown141(_QWORD* a1);
 __int64*
 LayoutAccessor_155fbe0_alt1(__int64*,
                             const char*) __asm__("LayoutAccessor_155fbe0");
-__int64 GameRoutine_186e010_alt1(__int64) __asm__("GameRoutine_186e010");
+__int64 GameRoutine_186e010_alt1(__int64) __asm__(
+    "game_facility_anonymous_ProcItemShopMenu_UpdateInfo");
 __int64 GameRoutine_8a1dc0_alt1(__int64**) __asm__("GameHr_8a1dc0");
 __int64 ItemShopSelectMenu_1873c90(__int64*);
 __int64

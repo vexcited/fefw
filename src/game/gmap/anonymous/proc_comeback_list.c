@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1657240(_QWORD);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -11,7 +10,6 @@ extern __int64* GameData_2131ac8[5];
 __int64 ProcComebackList_Destructor(_QWORD* a1);
 __int64 ProcComebackList_DeletingDestructor(_QWORD* a1);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_16f0e40(__int64, __int64);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_gmap_anonymous_ComebackMenuItem_vtable[])();
@@ -89,7 +87,7 @@ __int64 ProcComebackList_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v2 + 8LL))(v2);
   }
   if (a1[138] != 0) {
-    GameRoutine_1657240(a1 + 138);
+    GmapSpotInfoSetterForGmap_1657240(a1 + 138);
     v3 = a1[138];
     if (v3 != 0) {
       v4 = 128;
@@ -126,7 +124,7 @@ __int64 ProcComebackList_DeletingDestructor(_QWORD* a1)
   }
   v3 = fw_memory_g_heap_manager_ptr;
   if (a1[138] != 0) {
-    GameRoutine_1657240(a1 + 138);
+    GmapSpotInfoSetterForGmap_1657240(a1 + 138);
     v4 = a1[138];
     if (v4 != 0) {
       v5 = 128;

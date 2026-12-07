@@ -102,7 +102,6 @@ __int64 GameRoutine_136afb0_alt1(__int64, unsigned int,
 __int64 GameHr_155dbf0(_QWORD);
 __int64 LayoutAccessor_155ea30(_QWORD);
 __int64 _ZN2ui14LayoutAccessor8FindPaneEPKc(_QWORD, _QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
@@ -1160,7 +1159,7 @@ __int64 GameHr_182ae70(__int64 a1, char a2)
     return v3;
   }
   LOBYTE(v4) = a2;
-  v6 = GameRoutine_155fbe0(a1 + 48, "L_ArrowL");
+  v6 = LayoutAccessor_155fbe0(a1 + 48, "L_ArrowL");
   if ((v4 & 1) != 0) {
     v7 = -1;
   }
@@ -1221,7 +1220,7 @@ __int64 GameHr_182ae70(__int64 a1, char a2)
     }
   }
 LABEL_23:
-  v17 = GameRoutine_155fbe0(a1 + 48, "L_ArrowR");
+  v17 = LayoutAccessor_155fbe0(a1 + 48, "L_ArrowR");
   if (*(_QWORD*)(v17 + 16) == 0) {
     goto LABEL_41;
   }
@@ -1276,7 +1275,7 @@ LABEL_23:
     }
   }
 LABEL_41:
-  v27 = GameRoutine_155fbe0(a1 + 48, "L_Equip00_ArrowL");
+  v27 = LayoutAccessor_155fbe0(a1 + 48, "L_Equip00_ArrowL");
   if (*(_QWORD*)(v27 + 16) == 0) {
     goto LABEL_59;
   }
@@ -1331,7 +1330,7 @@ LABEL_41:
     }
   }
 LABEL_59:
-  v37 = GameRoutine_155fbe0(a1 + 48, "L_Equip00_ArrowR");
+  v37 = LayoutAccessor_155fbe0(a1 + 48, "L_Equip00_ArrowR");
   if (*(_QWORD*)(v37 + 16) == 0) {
     return v3;
   }
@@ -1815,11 +1814,11 @@ __int64 GameHr_1839880(__int64 a1)
   *(_DWORD*)(a1 + 200) = 0;
   LayoutAccessor_1563030(a1 + 24, "PlayerHP_Dead", 0);
   LayoutAccessor_1563030(a1 + 24, "TargetHP_Dead", 0);
-  v2 = GameRoutine_155fbe0(a1 + 24, "L_PlayerHP_Gauge");
+  v2 = LayoutAccessor_155fbe0(a1 + 24, "L_PlayerHP_Gauge");
   LayoutAccessor_1563030(v2, "GaugeChangeType_Damage_Wait", 0);
   LayoutAccessor_1563030(v2, "GaugeChangeType_Heal_Wait", 0);
   LayoutAccessor_1563030(v2, "GaugeCursor_Wait", 0);
-  v3 = GameRoutine_155fbe0(a1 + 24, "L_TargetHP_Gauge");
+  v3 = LayoutAccessor_155fbe0(a1 + 24, "L_TargetHP_Gauge");
   LayoutAccessor_1563030(v3, "GaugeChangeType_Damage_Wait", 0);
   LayoutAccessor_1563030(v3, "GaugeChangeType_Heal_Wait", 0);
   return LayoutAccessor_1563030(v3, "GaugeCursor_Wait", 0);

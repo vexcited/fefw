@@ -27,13 +27,11 @@ __int64 _Z15GameStub_5fe2f0m(_QWORD);
 __int64 GameHr_5fe3f0(_QWORD);
 __int64 _Z15GameStub_5fe410v(_QWORD);
 __int64 _Z15GameStub_606890m(_QWORD);
-__int64 GameRoutine_607d20(__int64);
 __int64 GameHr_607f20(__int64 result);
 _DWORD* task_617b80(_DWORD*, int, unsigned int);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 Manager_626d20(_QWORD, __int64);
 __int64 as_627e70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6478c0(__int64);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj1EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -50,9 +48,6 @@ __int64
 __int64 GameHr_a4a400(__int64, unsigned __int8*);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a542c0(_QWORD, _QWORD);
-__int64 GameRoutine_a6f7c0(void);
-__int64 GameRoutine_a939e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a93ea0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 NodeThread_Unknown2(__int64);
 __int64 Registration_17d5300(_QWORD);
 __int64 Registration_17d87e0(_QWORD, _QWORD, _QWORD, _QWORD);

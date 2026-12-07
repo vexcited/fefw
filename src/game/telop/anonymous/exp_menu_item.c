@@ -8,18 +8,7 @@ __attribute__((swiftcall)) void
 __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_1562f00(_QWORD, _QWORD);
-__int64 GameRoutine_1563030(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1756170(_QWORD, _QWORD);
-__int64 GameRoutine_1756280(void);
-__int64 GameRoutine_17565c0(void);
-__int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18a30a0(_QWORD, _QWORD);
-__int64 GameRoutine_67ed20(_QWORD);
-__int64 GameRoutine_97b2f0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -42,8 +31,8 @@ ExpMenuItem_Unknown72_alt1(__int64 result,
                            long double a2) __asm__("ExpMenuItem_Unknown72");
 bool ExpMenuItem_Unknown73(__int64 a1);
 __int64 ExpMenuItem_1756170(_QWORD, _QWORD);
-__int64 GameRoutine_1756280_alt1(_QWORD) __asm__("GameRoutine_1756280");
-__int64 GameRoutine_17565c0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_17565c0");
+__int64 GameRoutine_1756280_alt1(_QWORD) __asm__("ExpMenuItem_1756280");
+__int64 GameRoutine_17565c0_alt1(_QWORD, _QWORD) __asm__("ExpMenuItem_17565c0");
 __int64 ExpMenuItem_Unknown75(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_1114920_alt1(
     PSEUDO_X8, _QWORD,
@@ -54,11 +43,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 BlnPopup_19f25b0(_QWORD, long double);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a3920(long double);
 __int64 ui_155f760(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_174dbb0(__int64, int);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);

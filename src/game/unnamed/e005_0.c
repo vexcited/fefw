@@ -347,7 +347,7 @@ __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZNK2as6string5c_strEv(_QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
@@ -386,13 +386,9 @@ __attribute__((swiftcall)) void GameSituation_906320(PSEUDO_X8, _QWORD, _QWORD);
 __int64 BanquetManager_96bae0(_QWORD);
 __int64 GameHr_975520(_QWORD, _QWORD);
 __int64 GameHr_975940(__int64 a1);
-struct PseudoSret GameRoutine_9c7620(_QWORD);
 void __attribute__((noreturn)) GameRoutine_c8c1e0(void);
-__n128 GameRoutine_cdeee0(_QWORD, _QWORD);
 __int64 game_zview_ced840(_QWORD* a1);
-__int64 GameRoutine_d1fb60(_QWORD, _QWORD);
 __int64 game_hub_d6b220(_QWORD, _QWORD);
-__int64 GameRoutine_d97a00(_QWORD, double);
 __int64 EventFocusCharacter_e5f1b0(_QWORD);
 __int64 GameHr_e5fa20(_QWORD);
 __int64 CmdBtlParty_e73380(_QWORD);
@@ -400,7 +396,6 @@ __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
 __int64 GameHr_eabe20(char** result, __int64 a2, __int64 a3,
                       unsigned __int64 a4);
 __int64 GameHr_ec0cd0(_QWORD, _QWORD);
-__int64 GameRoutine_eda380(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_ef96d0(void);
 __int64 game_cmdbtl_f32fb0();
 __int64 GameHr_f330c0();
@@ -428,7 +423,6 @@ __attribute__((swiftcall)) void GameRoutine_f724a0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 __n128 ProcMapSeqZoomViewer_fb13e0(_QWORD, _QWORD);
 __int64 GameHr_fbc550(_QWORD);
-__int64 GameRoutine_fbc6b0(void);
 __int64 GameHr_fcabb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 struct PseudoSret _ZN3snd4playEPKcS1_RKNS_4FadeEiiiff(_QWORD, _QWORD, _QWORD,
                                                       _QWORD, _QWORD, _QWORD,

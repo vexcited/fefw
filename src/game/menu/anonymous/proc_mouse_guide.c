@@ -11,7 +11,6 @@ __int64 GameRoutine_17a7290(_QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_667ea0(_QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -35,7 +34,8 @@ __int64 ProcMouseGuide_Unknown112(__int64 a1);
 __int64 ProcMouseGuide_Unknown140_alt1(__int64 a1, __int64* a2) __asm__(
     "ProcMouseGuide_Unknown140");
 __int64 ProcMouseGuide_Unknown142(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 ui_1567590(_QWORD, _QWORD);
 __int64 GameHr_717fc0(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -55,7 +55,6 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 Alignment_56b600(_QWORD);
 __int64 game_gameui_1593d90(_QWORD, _QWORD);
-__int64 GameRoutine_16e8d70(_QWORD, long double);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);

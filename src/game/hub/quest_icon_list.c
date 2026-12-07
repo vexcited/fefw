@@ -27,12 +27,10 @@ extern __int64 GameData_21c9f40;
 extern __int64 GameData_21f3d10;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 __int64 QuestIconList_Unknown2(__int64 a1, __int64* a2);
 __int64 QuestIconList_1037620(unsigned __int8* a1, __int64 a2);
 __int64 QuestIconList_Destructor(_QWORD* a1);
-__int64* GameRoutine_f7cc80(__int64* result, __int64);
-__int64* GameRoutine_f7cdc0(__int64* result, __int64*);
 __int64 GameHr_1596800(__int64);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 LayoutAccessor_155ea30(__int64*);
@@ -47,7 +45,6 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
-__n128 GameRoutine_15964d0(__int64, __int64);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
@@ -65,9 +62,6 @@ extern char GameData_1a9f09e;
 float cosf(float);
 float fmodf(float, float);
 float sinf(float);
-void GameRoutine_1038a60(__int64, _QWORD*, unsigned __int64, __int64,
-                         signed __int64);
-void GameRoutine_1596140(__int64, const char*);
 void LayoutAccessor_155e830(__int64*, char);
 void __attribute__((noreturn)) GameRoutine_1038a40();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
@@ -75,8 +69,6 @@ __n128 QuestIconList_Unknown3_alt1(_QWORD* a1, __int64 a2,
                                    int* a3) __asm__("QuestIconList_Unknown3");
 void QuestIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
                             __int64 a5);
-__int64 GameRoutine_103a200(__int64 result, __int64);
-__n128 GameRoutine_1039020(__int64*, __int64*);
 void QuestIconList_1039b40(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                            __int64 a5, __int64 a6, __int64 a7);
 __int64 GameRoutine_18f4a00_alt1(__int64) __asm__("GameHr_18f4a00");
@@ -520,8 +512,8 @@ void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3)
                                      *(int8x16_t*)LANES64(*(v13)).n64_u64, 8u))
                             .n128_u64[0])))
                 .n64_u64[0];
-        GameRoutine_f7cc80(&v72_.v72, (__int64)&v13[12]);
-        GameRoutine_f7cdc0(&v77_.v77, (__int64*)&v13[17]);
+        GameHr_f7cc80(&v72_.v72, (__int64)&v13[12]);
+        GameHr_f7cdc0(&v77_.v77, (__int64*)&v13[17]);
         DWORDn(v71, sizeof(v71) / 4 - 1) = LANES64(v13[11]).n64_u32[0];
         v20 = (int32x2_t*)a1[7];
         v19 = a1[8];
@@ -743,8 +735,8 @@ void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3)
   if ((__int64)v4 - v60 < 1) {
     v64 = 0;
   LABEL_122:
-    GameRoutine_1038a60(
-        v60, v4, 0x2E8BA2E8BA2E8BA3LL * (((__int64)v4 - v60) >> 3), 0, v64);
+    GameHr_1038a60(v60, v4, 0x2E8BA2E8BA2E8BA3LL * (((__int64)v4 - v60) >> 3),
+                   0, v64);
   }
   else {
     v61 = 0x2E8BA2E8BA2E8BA3LL * (((__int64)v4 - v60) >> 3);
@@ -762,8 +754,8 @@ void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3)
       }
     }
     v66 = v63;
-    GameRoutine_1038a60(
-        v60, v4, 0x2E8BA2E8BA2E8BA3LL * (((__int64)v4 - v60) >> 3), v63, v61);
+    GameHr_1038a60(v60, v4, 0x2E8BA2E8BA2E8BA3LL * (((__int64)v4 - v60) >> 3),
+                   v63, v61);
     v67 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v67 = 56;

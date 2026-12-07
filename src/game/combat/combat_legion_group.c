@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a867a0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64 (*game_combat_CombatLegionGroup_vtable[])();
@@ -16,7 +15,6 @@ float CombatLegionGroup_e58940(__int64 a1, __int64 a2);
 __int64
 CombatLegionGroup_e58ae0_alt1(__int64 a1, __int64 a2,
                               __int64 a3) __asm__("CombatLegionGroup_e58ae0");
-__int64 GameRoutine_10784f0(_QWORD, _QWORD, _QWORD, long double);
 __int64 GameHr_e56ec0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);

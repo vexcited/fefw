@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_14ba0f0(__int64);
-__int64 GameRoutine_14b9400(__int64, __int64, __int64);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
@@ -877,7 +876,7 @@ void game_gmap_ProcGmapFixedEventSeq_LotteryUnit_closure_Invoke(__int64 a1,
   LABEL_17:
     v18 = *(unsigned int**)v16;
   LABEL_18:
-    if ((GameRoutine_14b9400(v11, (__int64)v18, v2) & 1) != 0) {
+    if ((game_GmapFixedTalkData_IsCondition(v11, (__int64)v18, v2) & 1) != 0) {
       v10 = *(char**)(*v9 + 8);
       v19 = *(char**)(*v9 + 16);
       if (v10 != v19) {

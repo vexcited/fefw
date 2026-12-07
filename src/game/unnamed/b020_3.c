@@ -17,7 +17,6 @@ extern __int64* GameData_212fc70[2];
 extern __int64 GameData_21ca310;
 extern __int64 GameData_21caab0;
 extern __int64 GameData_22416f0;
-__int64 GameRoutine_13633c0(_QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_136afb0(_QWORD, _QWORD, const char*);
 __int64 _ZN2ui14LayoutAccessor8FindPaneEPKc(_QWORD, _QWORD);
@@ -25,11 +24,9 @@ __int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2ui14LayoutAccessor11SetPaneSizeEPKcff(_QWORD, _QWORD, float, float);
 __int64 _ZN2ui14LayoutAccessor11FindTextBoxEPKc(_QWORD, _QWORD);
 __int64 _ZN2ui14LayoutAccessor13FindAlignmentEPKc(_QWORD, _QWORD);
-float GameRoutine_156c160(__int64, char);
 void game_156c240(__int64*);
 __int64 game_156c5d0(__int64, __int64, char);
 __int64 game_156c910(__int64 result, const char*, int, ...);
-__int64 GameRoutine_159d8d0(_QWORD*);
 __int64
     _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
         _QWORD);
@@ -45,7 +42,6 @@ __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_56b600(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD);
-__int64 GameRoutine_58fac0(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, const char*);
 extern char** msg_MessageManager_empty_text__ptr;
 char* GameHr_67ed20(_QWORD);
@@ -711,7 +707,7 @@ __int64 GameHr_159dcc0(__int64 result, __int64 a2)
       *(_DWORD*)(v6 + 84) = v9;
       *(_BYTE*)(v6 + 88) = v10 | 0x10;
     }
-    return GameRoutine_159d8d0(v2);
+    return GameHr_159d8d0(v2);
   }
   return result;
 }

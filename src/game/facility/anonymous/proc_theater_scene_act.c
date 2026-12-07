@@ -28,16 +28,15 @@ extern int GameData_224ade4;
 __int64 ProcTheaterSceneAct_Destructor_alt1(__int64 a1) __asm__(
     "ProcTheaterSceneAct_Destructor");
 __int64 ProcTheaterSceneAct_Unknown21(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_144f120(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
+                                                      _QWORD);
 __attribute__((swiftcall)) void game_facility_1950100(PSEUDO_X8, _QWORD, _QWORD,
                                                       _QWORD, _QWORD);
 __int64 GameHr_1113120(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcTheaterUI_1113400(_QWORD, _QWORD);
 __int64 game_13da730(__int64 result, __int64);
 __int64 GameHr_13e3560(_QWORD);
-__int64 GameRoutine_13e3e50(_QWORD, _QWORD);
 __int64 game_13e4860(_QWORD, _QWORD);
-__int64 GameRoutine_14107c0(_QWORD, _QWORD);
 __int64 GameHr_14127e0(_QWORD, _QWORD);
 __int64 GameHr_144ef80(_QWORD);
 __int64 game_149edd0(_QWORD);
@@ -135,7 +134,6 @@ __attribute__((swiftcall)) void game_facility_19532e0(PSEUDO_X8, _QWORD*,
 __int64*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
     _QWORD*, unsigned __int8*);
-__int64 GameRoutine_1112d80(__int64 result);
 __int64 GameHr_13da230(_QWORD, _QWORD);
 __int64 GameHr_13e4b20(_QWORD);
 __int64
@@ -217,7 +215,6 @@ extern __int64 GameData_224ae20;
 extern __int64 game_GameModeData_instance_;
 extern int* GameData_2131428;
 long double snd_getDefineValue(_QWORD);
-void GameRoutine_1400780(_QWORD*, __int64, float);
 void GameHr_1418aa0();
 void GameHr_1486f50();
 void ForceContinueBGMBinder_1488120();

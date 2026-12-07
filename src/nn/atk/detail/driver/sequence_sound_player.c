@@ -11,7 +11,6 @@ __int64 _Z15GameStub_28f1f0mf(__int64, float);
 __int64 _Z15GameStub_28f690mf(__int64, float);
 __int64 _Z15GameStub_28f770mf(__int64, float);
 __int64 _Z15GameStub_28f850mf(__int64, float);
-__int64 GameRoutine_28fcd0(__int64, unsigned int);
 __int64 _Z15GameStub_293dd0mh(__int64, unsigned int);
 __int64 GameHr_294020(__int64);
 __int64 GameHr_294a00(_QWORD, _QWORD);
@@ -1678,7 +1677,7 @@ float SequenceSoundPlayer_290500(__int64 a1, int a2)
 __int64 SequenceSoundPlayer_Unknown11(__int64 result, unsigned int a2)
 {
   if (*(_DWORD*)(result + 936) == 0) {
-    return GameRoutine_28fcd0(result, a2);
+    return SequenceSoundPlayer_28fcd0(result, a2);
   }
   return result;
 }
@@ -1686,7 +1685,7 @@ __int64 SequenceSoundPlayer_Unknown11(__int64 result, unsigned int a2)
 __int64 SequenceSoundPlayer_Unknown3_290ff0(__int64 result, unsigned int a2)
 {
   if (*(_DWORD*)(result + 712) == 0) {
-    return GameRoutine_28fcd0(result - 224, a2);
+    return SequenceSoundPlayer_28fcd0(result - 224, a2);
   }
   return result;
 }

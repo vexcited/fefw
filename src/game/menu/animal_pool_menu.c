@@ -46,7 +46,6 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 ui_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_1864080(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_682660(_QWORD);
 __int64 GameHr_930ee0(_QWORD, _QWORD);
 __int64 GameHr_930fd0(_QWORD, _QWORD);

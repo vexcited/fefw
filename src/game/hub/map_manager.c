@@ -16,7 +16,7 @@ _QWORD* GameHr_a853b0(__int64);
 _QWORD*
 _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj16EEEEE4swapB8nn210108ERS7_(
     _QWORD* result, _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_103a620(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_hub_103a620(PSEUDO_X8, __int64);
 __int16* ScheduleManager_d9edf0();
 __int64* GameHr_10c0c60(__int64);
 __int64* GameHr_f42060(__int64* result);

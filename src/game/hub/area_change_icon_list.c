@@ -4,7 +4,6 @@
 
 extern __int64 GameData_212dc38[7];
 float fmodf(_QWORD, float, float);
-void GameRoutine_1035650(__int64, __int64, __int64, float*);
 _QWORD* AreaChangeIconList_Unknown3(_QWORD* result, __int64 a2);
 void AreaChangeIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
                                  __int64 a5);

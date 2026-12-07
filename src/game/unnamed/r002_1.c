@@ -15,7 +15,6 @@ extern __int64 GameData_21caab0;
 extern __int64 GameData_21f3c98;
 extern __int64 GameData_21f3cd0;
 extern __int64 GameData_21f3d10;
-__int64 GameRoutine_120e900(void);
 __int64 strcmp_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);

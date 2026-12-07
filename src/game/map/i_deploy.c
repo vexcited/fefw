@@ -6,7 +6,6 @@ __int64 game_map_IDeploy_FillSkill_lambda0_Invoke(__int64 result, __int64 a2);
 __int64 game_map_IDeploy_FillSkill_lambda1_Invoke(__int64 result, __int64 a2);
 _QWORD* GameHr_74d660(__int64, int, char, char);
 __int64 GameHr_68e840(__int64, _QWORD*);
-__int64 GameRoutine_748580(__int64, unsigned __int8);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 char**
 _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(

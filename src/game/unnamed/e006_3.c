@@ -15,16 +15,12 @@ __n128 GameHr_106dcd0(_QWORD*, char, char);
 __int64 game_combat_106e320(_QWORD);
 __int64 GameHr_1070c00(_QWORD, _QWORD);
 __int64 game_1096780(__int64, unsigned __int8*, char);
-__int64 GameRoutine_1097e40(void);
 void GameHr_10a9ec0(__int64*);
 void GameHr_10ab1a0(__int64*, __int64*, unsigned __int64, __int64*,
                     signed __int64);
 __int64 GameHr_10d6f00(__int64 result, __n128);
 __int64 game_combat_CombatUniverse_MakeLastSituationOnSkip(_QWORD);
-__int64 GameRoutine_10f0680(__int64);
-__int64 GameRoutine_10f0920(__int64, __n128);
 __int64 GameHr_10f0fa0(_QWORD);
-__int64 GameRoutine_10f1120(__int64, char, __n128);
 __int64 GameHr_10f1a20(_QWORD, _QWORD);
 __n128 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 void __attribute__((noreturn))
@@ -32,7 +28,6 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 game_809ba0(__int64, float);
 void __attribute__((noreturn)) GameRoutine_d38e30(long double);
-__int64 GameRoutine_e5a880(_QWORD, _QWORD, _QWORD);
 __int64* CharacterModel_1070c00(__int64, __int64);
 __int64 CombatCamera_1097e40(__int64);
 __int64 GameRoutine_106dcd0_alt1(_QWORD*, char, char) __asm__("GameHr_106dcd0");

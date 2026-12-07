@@ -19,18 +19,14 @@ void game_character_CharacterAura_Fade_lambda0_Invoke_alt1(
 _QWORD* Situation_767300(_QWORD*, _QWORD*);
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 GameRoutine_109f1e0(__int64, _BYTE*);
 __int64 GameHr_10f5420(__int64, __int64);
 __int64 GameHr_10f8960(_BYTE*, __int64**);
 __int64 GameHr_10f8d80(__int64 result);
-__int64 GameRoutine_98ed40(__int64);
 __int64 wld_bd16c0(_QWORD*, __int64**);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
-__n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 __n128 GameRoutine_14a1390_alt1(_QWORD*, char) __asm__("GameHr_14a1390");
-bool GameRoutine_108e940(_BYTE*);
 extern _QWORD GameData_212d168;
 extern _UNKNOWN* GameData_212d4a8;
 extern _UNKNOWN GameData_22365e0;

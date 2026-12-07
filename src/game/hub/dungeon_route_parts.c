@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1b00(_QWORD, float);
 extern __int64 (*game_hub_DungeonRouteParts_vtable[])();
 __int64 DungeonRouteParts_Destructor(__int64 result);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
@@ -36,7 +35,7 @@ __int64 DungeonRouteParts_Destructor(__int64 result)
       }
       result = *(_QWORD*)(v1 + 8);
     }
-    result = GameRoutine_14a1b00(result, 0.0);
+    result = game_14a1b00(result, 0.0);
   LABEL_7:
     *(_QWORD*)(v2 + 80) = 0;
   }

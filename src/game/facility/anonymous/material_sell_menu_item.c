@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* game_facility_1704d80(__int64*);
-__int64 GameRoutine_1212520(_QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
@@ -162,7 +161,7 @@ __int64 MaterialSellMenuItem_Unknown55(_QWORD* a1)
 
 LABEL_6:
   v5 = (*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
-  stock = GameRoutine_1212520(v5);
+  stock = UnitUtil_1212520(v5);
   v6 = ui_LayoutAccessor_FindPane(v4, "T_StockNum");
   if (v6 != 0) {
     v7 = __dynamic_cast(v6, GameData_212d670[0], GameData_212d690, 0);

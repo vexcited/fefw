@@ -2,13 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_67ed20(_QWORD);
-__int64 GameRoutine_97b2f0(_QWORD);
-__int64 GameRoutine_e77060(_QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);

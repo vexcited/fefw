@@ -76,8 +76,6 @@ __int64 Alignment_56b600_alt1(_QWORD, _QWORD) __asm__("Alignment_56b600");
 
 __int64 ControlCreator_13633c0(__int64 result);
 
-__int64 GameRoutine_133f1d0(__int64, __int64, __int64, __int64, __int64,
-                            __int64, __int64, __int64);
 
 __int64 game_156c5d0(__int64, __int64, char);
 
@@ -154,7 +152,6 @@ __int64 GameRoutine_189d120(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_6c2b50(_QWORD);
 
 __int64 GameHr_6c3980(_QWORD, _QWORD);
 
@@ -180,9 +177,7 @@ __int64 GameHr_96de20(__int64);
 
 __int64 GameHr_ae0560();
 
-__int64 GameRoutine_ffc660(unsigned int, char*);
 
-__int64 GameRoutine_ffccc0(int, __int64);
 
 __int64 JobIcon_19a8c50(_QWORD, _QWORD);
 
@@ -340,9 +335,7 @@ __int64 ui_LayoutAccessor_SetPriority(_QWORD, _QWORD, long double);
 __int64 ui_LayoutAccessor_Setup_155dda0_alt1(_QWORD, _QWORD) __asm__(
     "ui_LayoutAccessor_Setup_155dda0");
 
-__n128 GameRoutine_15940f0(__int64, unsigned int, unsigned int);
 
-__n128 GameRoutine_174d580(__int64, __int64, __int64, __n128 result);
 
 __n128 Util_1580bf0_alt1(__int64*, __int64, unsigned int, char, char, char,
                          char, char, __n128 result) __asm__("Util_1580bf0");
@@ -705,7 +698,7 @@ __int64 GameRoutine_15a4580_alt1(__int64 result, __int64, unsigned __int16*,
                                  char) __asm__("GameHr_15a4580");
 
 __int64 GameRoutine_174d580_alt1(__int64, const char*, __int64,
-                                 float) __asm__("GameRoutine_174d580");
+                                 float) __asm__("GameHr_174d580");
 
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 
@@ -1963,7 +1956,7 @@ __int64 game_gameui_1589ce0(__int64 result, __int64 a2, __int64 a3, char a4,
             v65 = game_Unit_GetJob(v21);
             if (v65 != 0) {
               v66 = v65;
-              GameRoutine_6c2b50(&v102_.v102);
+              GameHr_6c2b50(&v102_.v102);
               if ((GameHr_95f500(1, &v102_.v102, v21, v66) & 1) != 0) {
                 game_Unit_GetParams((void*)(v85), &v102_.v102, 0);
                 game_Unit_Destroy_Unit(&v102_.v102);

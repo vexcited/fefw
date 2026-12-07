@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13fc760(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_facility_SceneObjectHolder_vtable)();
@@ -13,7 +12,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 SceneObject_Destructor_alt1(__int64 a1) __asm__("SceneObject_Destructor");
 _QWORD* GameHr_13fc020(__int64, __int64*);
-__int64 GameRoutine_13fd4a0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -94,7 +92,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern __int64 (
     *game_facility_SceneObject_LoadAssetImpl_lambda0_Destructor_ptr[])();
-float GameRoutine_13fd4a0_alt1(__int64, __int64) __asm__("GameRoutine_13fd4a0");
+float GameRoutine_13fd4a0_alt1(__int64, __int64) __asm__("SceneObject_13fd4a0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_13fc020_alt1(__int64, __int64*) __asm__("GameHr_13fc020");

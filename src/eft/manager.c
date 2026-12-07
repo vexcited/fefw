@@ -16,7 +16,6 @@ __int64 GameHr_bc7fc0(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEm(
         _QWORD, _QWORD);
-__int64 GameRoutine_bc8ac0(float*, unsigned __int8*, __int64**);
 __int64 GameRoutine_bcb9e0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);

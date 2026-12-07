@@ -66,8 +66,6 @@ __int64 GameHr_143d0a0(_QWORD, _QWORD);
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj30EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 GameHr_145bec0(_QWORD, _QWORD);
-__int64 GameRoutine_1471e20(void);
-__int64 GameRoutine_1472140(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
@@ -106,11 +104,9 @@ __int64 GameHr_90dc20(__int64, unsigned __int64*);
 void __attribute__((noreturn)) GameRoutine_9433f0(_QWORD);
 __int64 GameRoutine_94c660(__int64);
 __int64* GameRoutine_953180(__int64* result, __int64*, __int64*);
-__int64* GameRoutine_953450(__int64*, __int64*, __int64*, __int64*);
-__int64* GameRoutine_953640(__int64*, __int64*, __int64*, __int64*, __int64*);
 __int64 GameHr_1471e20();
 __int64 GameRoutine_953450_alt1(__int64*, __int64*, __int64*,
-                                __int64*) __asm__("GameRoutine_953450");
+                                __int64*) __asm__("GameHr_953450");
 __int64 game_HashString(__int64 result);
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
@@ -3142,10 +3138,10 @@ bool GameHr_9538c0(__int64* a1, __int64* a2)
     GameRoutine_953180(a1, a1 + 1, a2 - 1);
     return true;
   case 4LL:
-    GameRoutine_953450(a1, a1 + 1, a1 + 2, a2 - 1);
+    GameHr_953450(a1, a1 + 1, a1 + 2, a2 - 1);
     return true;
   case 5LL:
-    GameRoutine_953640(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1);
+    GameHr_953640(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1);
     return true;
   default:
     break;

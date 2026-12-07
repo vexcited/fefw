@@ -5,7 +5,6 @@
 extern _UNKNOWN* GameData_1f50948;
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj7EEENS_9allocatorIS4_EEED2B8nn210108Ev();
-__int64 GameRoutine_826320(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_GameVariable_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -18,16 +17,14 @@ _QWORD* GameVariable_826e40(__int64, unsigned int, _QWORD*, int, int, int, int,
 __int64 GameHr_12274e0(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_65c380(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65c4a0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
         _QWORD);
-__int64 GameRoutine_826320_alt1(_QWORD*) __asm__("GameRoutine_826320");
+__int64 GameRoutine_826320_alt1(_QWORD*) __asm__("GameVariable_826320");
 __int64 _Z15GameStub_827060m();
 __int64 GameHr_82ec20(_QWORD);
 __int64 GameHr_82ed20(_QWORD);
 __int64 GameRoutine_82f5a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_82f8a0(_QWORD, _QWORD);
 __int64
     _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj32EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
         _QWORD, _QWORD);
@@ -657,7 +654,7 @@ _QWORD* GameVariable_Destructor(_QWORD* result)
   *result = game_GameVariable_vtable;
   if (v1 != 0) {
     v2 = result;
-    GameRoutine_826320(v1);
+    GameVariable_826320(v1);
     v3 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v3 = 56;
@@ -2405,7 +2402,7 @@ char* GameVariable_827c00(char* result)
       }
     LABEL_5:
       v4 = *v3++;
-      result = (char*)GameRoutine_65c4a0(v103, v4);
+      result = (char*)game_65c4a0(v103, v4);
       if (v3 != v104) {
         continue;
       }

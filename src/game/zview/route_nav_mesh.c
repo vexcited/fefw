@@ -2,14 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_fe6920(void);
 __int64 GameHr_fe7660(_QWORD);
-__int64 GameRoutine_fe7820(_QWORD, _QWORD);
 __int64 GameHr_fe7900(float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __n128 GameRoutine_fe6920_alt1(_QWORD*,
-                               __n128 result) __asm__("GameRoutine_fe6920");
+                               __n128 result) __asm__("RouteNavMesh_fe6920");
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1ffe6f8[])();
@@ -19,7 +17,6 @@ extern __int64* GameData_212ee30[4];
 __n128 RouteNavMesh_Unknown5_alt1(_QWORD* a1) __asm__("RouteNavMesh_Unknown5");
 __int64 RouteNavMesh_fe6b60_alt1(_QWORD* a1, __int64 a2,
                                  __n128 a3) __asm__("RouteNavMesh_fe6b60");
-__int64 GameRoutine_268800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_634d80(__int64, __int64);
 __int64 GameRoutine_fe7900_alt1(__int64 result, float) __asm__("GameHr_fe7900");
 __int64 GameHr_fe7ea0(_QWORD);

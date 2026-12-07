@@ -15,7 +15,6 @@ extern __int64 GameData_21ca2f8;
 extern __int64 GameData_21ca300;
 extern __int64 GameData_21cd0e8;
 extern __int64 GameData_21cd128;
-__int64 GameRoutine_19f3aa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
@@ -26,10 +25,6 @@ __int64 GameRoutine_6e8e50_wide(unsigned __int16*,
                                 __int64) __asm__("UnitItem_6e8e50");
 __int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
 __int64 GameHr_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7545a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
-__int64 GameRoutine_779940(_QWORD, _QWORD);
-__int64 GameRoutine_77a2e0(_QWORD);
 __int64 ProcMapSeqTargetSelect_78e5d0(_QWORD);
 __int64 MapInfo_825040(_QWORD, _QWORD);
 __int64 MapInfo_825790(_QWORD*);

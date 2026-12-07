@@ -14,8 +14,6 @@ extern __int64 GameData_2265ee0;
 __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD);
 __int64 _ZNK3snd5Voice8hasSendsEv(_QWORD);
 struct PseudoSret task_17d8560(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_193ab40(_QWORD);
-__int64 GameRoutine_193ac30(_QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
 __int64
@@ -34,33 +32,26 @@ __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD, _QWORD, _QWORD, long double);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__n128 GameRoutine_a2c9c0(__int64, __int64, __n128 result);
 __int64 GameHr_a4a400(_QWORD, _QWORD);
 __int64 Registration_a4ac60(_QWORD, _QWORD);
 __int64 GameHr_a542c0(_QWORD, _QWORD);
-__int64 GameRoutine_a98560(_QWORD);
-__int64 GameRoutine_a991b0(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_a993a0(_QWORD, _QWORD, _QWORD);
 struct PseudoSret llvm_libcxx_21_libcxx_include___vector_a99c80(_QWORD, _QWORD);
 __int64 GameHr_ad6560(__int64 result, __int64 a2, __int64 a3, float a4,
                       float a5, float a6);
-__int64 GameRoutine_ad6bb0(_QWORD);
 __int64 GameHr_ad7440(_QWORD);
 void __attribute__((noreturn)) GameRoutine_adab70(_QWORD);
 __int64 GameHr_adac20(_QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_b362c0(_QWORD, _QWORD, _QWORD,
                                                       _QWORD);
 __int64 gfxa_TaskBloom2D_Impl_Impl(__int64*, __int64);
-__int64 GameRoutine_b528e0(_QWORD, _QWORD, _QWORD);
 __int64 ResourceBuilder_b5fb80(_QWORD, _QWORD);
 __int64 gfxa_b711f0(__int64, __int64);
 __int64 gfxa_b791d0(__int64, __int64);
 _QWORD* TaskPassNodes_ba3910(__int64, __int64);
 __int64 MainRenderTask_bb8af0(__int64, int*);
-__int64 GameRoutine_bf1600(_QWORD, _QWORD);
 __int64 gfxa_c686d0(_QWORD, _QWORD);
 __int64 GameHr_c69950(_QWORD);
-__int64 GameRoutine_c69ba0(_QWORD);
 __int64 GameHr_c6dc40(_QWORD, _QWORD);
 __int64 GameHr_c6ef90(_QWORD, float);
 float _ZNK3snd3BGM20getFirstPlayPositionEv(_QWORD);
@@ -71,7 +62,7 @@ GameRoutine_17d8560_alt1(PSEUDO_X8, int, __int64,
                          _QWORD*) __asm__("task_17d8560");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_ad6bb0_alt1(_QWORD*) __asm__("GameRoutine_ad6bb0");
+__int64 GameRoutine_ad6bb0_alt1(_QWORD*) __asm__("GameHr_ad6bb0");
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char* msg_MessageManager_empty_text_;
@@ -106,7 +97,7 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64 fw_memory_g_heap_manager;
 __int64 GameHr_b71cc0(__int64 result, __int64* a2, __int64 a3);
-_QWORD* GameRoutine_bf1600_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_bf1600");
+_QWORD* GameRoutine_bf1600_alt1(_QWORD*, _QWORD*) __asm__("GameHr_bf1600");
 __int64 GameHr_bf1300(_QWORD* a1, _QWORD* a2);
 int GameRoutine_1a09cf0_alt1(__int64, __int64, unsigned __int64);
 void GameHr_a2d1c0(__int64 result, __int64 a2, char a3);

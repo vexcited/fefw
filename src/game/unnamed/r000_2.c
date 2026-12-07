@@ -72,7 +72,6 @@ __int64 GameHr_3db190(__int64 result, _WORD* a2, unsigned __int16 a3);
 __int64 GameHr_3dcda0();
 __int64 GameHr_3f2da0(_QWORD* a1);
 __int64 GameHr_3f2f00(_QWORD* a1);
-__int64 GameRoutine_3f2da0(_QWORD*);
 extern _UNKNOWN* GameData_2135c20;
 __int64 GameHr_3f2d10(__int64 a1);
 
@@ -624,7 +623,7 @@ __int64 GameHr_3f2d10(__int64 a1)
       *(_QWORD*)(a1 + 408) = 0;
     }
   }
-  GameRoutine_3f2da0((_QWORD*)a1);
+  GameHr_3f2da0((_QWORD*)a1);
   v5 = PxGetBroadcastAllocator(nullptr);
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v5 + 24LL))(v5, a1);
 }

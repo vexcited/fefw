@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1096780(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
@@ -25,7 +24,6 @@ __attribute__((swiftcall)) void GameRoutine_e59fd0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
 __int64 game_10be5c0(_QWORD);
 __int64 GameHr_10bfee0(__int64, __int64, char);
-__int64 GameRoutine_b3aee0(_QWORD);
 __int64 GameRoutine_d35d20_alt1(__int64,
                                 unsigned __int8*) __asm__("GameHr_d35d20");
 __int64

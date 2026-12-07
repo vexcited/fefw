@@ -8,17 +8,12 @@ struct PseudoSret {
 __int64 CmdBtlUnit_e79df0(_QWORD);
 __int64 CmdbtlPartyNatives_e9cb40(_QWORD, _QWORD);
 __int64 CmdbtlPartyNatives_eb8a30(_QWORD, _QWORD);
-__int64 GameRoutine_1084940(_QWORD, _QWORD, double);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 game_script_e73e20(_QWORD);
 __int64 game_script_e74040(_QWORD, _QWORD);
 __int64 game_cmdbtl_e790e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e7c3f0(__int64, int, __int16, float);
 __int64 game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(_QWORD);
-__int64 GameRoutine_e80220(__int64, __int64*, _QWORD*, __int64, __int64, float);
 __int64 game_ebabe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ff7420(_QWORD, _QWORD);
-__int64 GameRoutine_ff7720(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -86,7 +81,6 @@ __int64
                                    _QWORD) __asm__("CmdbtlPartyNatives_e9a800");
 __int64
     CmdbtlPartyNatives_eb4500_alt1(_QWORD) __asm__("CmdbtlPartyNatives_eb4500");
-__int64 GameRoutine_6ddce0(_QWORD);
 __int64 GameHr_842b40(_QWORD, _QWORD);
 __int64 CmdBtlUnit_e7bed0(_QWORD, _QWORD);
 __int64 Manager_66cc20(_QWORD, _QWORD);
@@ -111,7 +105,6 @@ extern __int64 GameData_21c99b8;
 extern __int64 as_g_script_manager;
 extern __int64 as_g_thread_info;
 extern __int64* as_g_script_manager_ptr;
-struct PseudoSret GameRoutine_e7dd50(_QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
 __int64 cmdbtl_party_SetLeaderId(int a1, int a2);
 __int64 cmdbtl_party_SetLockTargetLeader(int a1, int a2);

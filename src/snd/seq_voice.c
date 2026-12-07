@@ -11,7 +11,6 @@ __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 _Z15GameStub_119000m(_QWORD);
 __int64 GameHr_127be0(__int64 result, long double);
 __int64 Voice_143b80(__int64 result, const char*);
-__int64 GameRoutine_145700(_QWORD, long double);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
 __int64
@@ -22,7 +21,6 @@ __int64
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_f05e0(_QWORD, _QWORD);
 __int64 GameHr_f1b80(__int64 result, unsigned __int8*);
-__int64 GameRoutine_f3540(void);
 __int64 GameHr_f7060(_QWORD);
 __int64 GameHr_f7640(_QWORD);
 __int64 WaveMultiVoice_182ed0(_QWORD, _QWORD);

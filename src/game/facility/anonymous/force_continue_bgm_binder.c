@@ -45,7 +45,6 @@ __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8,
                                                                __int64);
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
 __int64 GameRoutine_112180_alt1(__int64, __int64);
-__int64 GameRoutine_1488300(__int64, __int64*, unsigned __int8);
 __int64 memory_a19f00(__int64 result, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __int64 snd_fnd_WeakHandle_isValid_alt1(__int64*);
@@ -374,7 +373,7 @@ ForceContinueBGMBinder_1488120(PSEUDO_X8 x8_, __int64 result, _QWORD* a2,
   }
 LABEL_14:
   if (GameData_224ae20 != 0) {
-    GameRoutine_1488300(GameData_224ae20, (__int64*)a4, a3);
+    ForceContinueBGMBinder_1488300(GameData_224ae20, (__int64*)a4, a3);
   }
   result = snd_fnd_WeakHandle_isValid_alt1((__int64*)a4);
   if ((result & 1) != 0) {

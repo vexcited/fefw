@@ -5,7 +5,6 @@
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 ITarget_773420(__int64, __int64, long double);
 __int64 game_map_775580(__int64 (**)(), __int64, _QWORD*, long double);
-__int64 GameRoutine_77b1a0(_QWORD);
 __int64 game_map_7823c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_783fa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_785b80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);

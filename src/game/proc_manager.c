@@ -84,7 +84,6 @@ __int64 std___1___shared_weak_count___release_weak_alt2(_QWORD) __asm__(
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strchr(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 __n128 GameHr_14a1390(_QWORD*, char);
 __n128 GameHr_14a1520(_QWORD*, char);
 __n128

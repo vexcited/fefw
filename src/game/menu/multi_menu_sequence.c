@@ -25,7 +25,6 @@ extern __int64 game_g_game_setting;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e030[4];
 extern __int64* GameData_212e0c8[6];
-void GameRoutine_1786b20(_QWORD*);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
@@ -798,7 +797,7 @@ __int64 MultiMenuSequence_1787900(__int64 result)
       }
       else {
         LayoutAccessor_155e830(v3 + 200, 1);
-        GameRoutine_1786b20((_QWORD*)v3);
+        MultiMenuSequence_1786b20((_QWORD*)v3);
       }
       v4 = *(_QWORD*)(v3 + 8LL * *(unsigned int*)(v3 + 352) + 304);
       v6 = *(_QWORD*)(v4 + 8);

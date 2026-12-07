@@ -38,7 +38,6 @@ __int64
         _QWORD, _QWORD);
 extern __int64 GameData_21f4cc0;
 extern int GameData_22167c0;
-unsigned __int64 GameRoutine_f36300(__int64, __int64, int);
 void __attribute__((noreturn))
 GameRoutine_6c1f60_alt1(_QWORD) __asm__("GameRoutine_6c1f60");
 __int64 game_cmdbtl_CmdBtlDispos_CreatePlayer_lambda0_Invoke(__int64 result,
@@ -55,7 +54,6 @@ game_cmdbtl_CmdBtlDispos_CreateEnemyWave_lambda0_Invoke(unsigned __int64 result,
 unsigned __int64
 game_cmdbtl_CmdBtlDispos_CreateExpUnit_lambda0_Invoke(unsigned __int64 result,
                                                       __int64 a2);
-_QWORD* GameRoutine_1005820(_QWORD*, __int64, __int64);
 __attribute__((swiftcall)) void game_eb5940(PSEUDO_X8);
 __attribute__((swiftcall)) void game_ec1260(PSEUDO_X8, __int64 result);
 __int64 CmdBtlDispos_f35e20_alt1(_QWORD, _QWORD) __asm__("CmdBtlDispos_f35e20");
@@ -63,7 +61,6 @@ __int64 CmdBtlDispos_f36300_alt1(_QWORD, _QWORD,
                                  _QWORD) __asm__("CmdBtlDispos_f36300");
 __int64 CmdBtlUnit_e79df0(_QWORD);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
-__int64 GameRoutine_1005520(_QWORD, _QWORD);
 __int64 game_hub_1033a80(_QWORD, _QWORD);
 __int64 GameHr_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
@@ -2552,7 +2549,7 @@ __int64 game_cmdbtl_CmdBtlDispos_CreatePlayer_lambda0_Invoke(__int64 result,
         }
         if (**(int**)(result + 40) <= 5) {
           v9 = result;
-          result = GameRoutine_f36300(v3, a2, -1);
+          result = CmdBtlDispos_f36300(v3, a2, -1);
           if (result != 0) {
             v11 = result;
             ++**(_DWORD**)(v9 + 40);
@@ -2640,7 +2637,7 @@ game_cmdbtl_CmdBtlDispos_CreateAlly_lambda0_Invoke(unsigned __int64 result,
                                                    __int64 a2)
 {
   if (*(_DWORD*)(a2 + 64) == 2) {
-    return GameRoutine_f36300(*(_QWORD*)(result + 8), a2, -1);
+    return CmdBtlDispos_f36300(*(_QWORD*)(result + 8), a2, -1);
   }
   return result;
 }
@@ -2651,7 +2648,7 @@ game_cmdbtl_CmdBtlDispos_CreateTemporary_lambda0_Invoke(unsigned __int64 result,
                                                         __int64 a2)
 {
   if (*(_DWORD*)(a2 + 64) == 3) {
-    return GameRoutine_f36300(*(_QWORD*)(result + 8), a2, -1);
+    return CmdBtlDispos_f36300(*(_QWORD*)(result + 8), a2, -1);
   }
   return result;
 }
@@ -2666,8 +2663,8 @@ game_cmdbtl_CmdBtlDispos_CreateEnemyWave_lambda0_Invoke(unsigned __int64 result,
   if (*(_DWORD*)(a2 + 64) == **(_DWORD**)(result + 8) &&
       **(int**)(result + 16) <= 5) {
     v2 = result;
-    result = GameRoutine_f36300(*(_QWORD*)(result + 24), a2,
-                                *(_DWORD*)(*(_QWORD*)(result + 24) + 12LL));
+    result = CmdBtlDispos_f36300(*(_QWORD*)(result + 24), a2,
+                                 *(_DWORD*)(*(_QWORD*)(result + 24) + 12LL));
     if (result != 0) {
       ++**(_DWORD**)(v2 + 16);
     }
@@ -2681,7 +2678,7 @@ game_cmdbtl_CmdBtlDispos_CreateExpUnit_lambda0_Invoke(unsigned __int64 result,
                                                       __int64 a2)
 {
   if (*(_DWORD*)(a2 + 64) == 1) {
-    return GameRoutine_f36300(*(_QWORD*)(result + 8), a2, -1);
+    return CmdBtlDispos_f36300(*(_QWORD*)(result + 8), a2, -1);
   }
   return result;
 }
@@ -3308,7 +3305,7 @@ void CmdBtlDispos_1005280(__int64 a1)
                 v18 = v29;
                 v19 = v30;
                 while (v18 != v19) {
-                  v20 = GameRoutine_1005520(a1, *v18);
+                  v20 = GameHr_1005520(a1, *v18);
                   if (v20 != 0) {
                     *(_DWORD*)(v20 + 12) += vcvtps_s32_f32(
                         (float)(v11 * (float)*(int*)(v20 + 8)) / 5.0f);
@@ -3321,7 +3318,7 @@ void CmdBtlDispos_1005280(__int64 a1)
                 if (v21 != 0 &&
                     (v22 = std___1___shared_weak_count_lock(v21)) != 0) {
                   v23 = v22;
-                  v24 = GameRoutine_1005520(a1, *(_QWORD*)(*v8 + 16LL));
+                  v24 = GameHr_1005520(a1, *(_QWORD*)(*v8 + 16LL));
                   if (atomic_fetch_add((atomic_ullong* volatile)(v23 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
                     v25 = v24;
@@ -3331,7 +3328,7 @@ void CmdBtlDispos_1005280(__int64 a1)
                   }
                 }
                 else {
-                  v24 = GameRoutine_1005520(a1, 0);
+                  v24 = GameHr_1005520(a1, 0);
                 }
                 if (v24 != 0) {
                   v26 = *(_DWORD*)(v24 + 8);

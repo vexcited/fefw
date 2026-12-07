@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a867a0(_QWORD);
 __int64 ProcManager_659d40(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_world_JobContext_Drain(_QWORD);
@@ -68,13 +67,10 @@ __int64 game_map_MapDrawManager_GetHash_lambda6_Invoke(__int64 result,
                                                        unsigned int* a4);
 __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 Components_a870e0(_QWORD, _QWORD);
-__int64 GameRoutine_101c1b0(_QWORD);
-__int64 GameRoutine_1046e40(_QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad69c0(_QWORD);
 __int64 GameHr_f097d0(_QWORD);
 __int64 GameHr_f0a0d0(_QWORD, _QWORD);
 __int64 GameHr_f0af90(_QWORD, _QWORD);
@@ -160,7 +156,6 @@ MapDrawManager_f0a3f0_alt1(__int64 a1, unsigned int a2,
 __int64 GameHr_1551d30(_QWORD);
 __int64 GameHr_ad7390(void);
 __int64 GameHr_f06500(_QWORD, long double);
-__int64 GameRoutine_f067f0(_QWORD);
 __int64 GameHr_f06b60(_QWORD);
 __int64 GameHr_f2ffc0(_QWORD);
 __int64 game_map_f515e0(_QWORD);

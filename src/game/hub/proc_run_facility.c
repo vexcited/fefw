@@ -19,7 +19,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 game_hub_ProcRunFacility_SetupPreEvent_closure_Invoke(__int64 result);
 __int64 ProcRunFacility_Destructor_alt1(__int64 a1) __asm__(
     "ProcRunFacility_Destructor");
-_QWORD* GameRoutine_efb8b0(__int64, __int64, __int64*);
 __attribute__((swiftcall)) void game_db1620(PSEUDO_X8, unsigned __int64 result,
                                             __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);

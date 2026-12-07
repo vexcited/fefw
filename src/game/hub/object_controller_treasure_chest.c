@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1520(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_hub_ObjectControllerTreasureChest_vtable[])();
@@ -15,8 +14,6 @@ __attribute__((swiftcall)) void GameRoutine_d9b810(PSEUDO_X8, _QWORD, _QWORD,
 __int64 GameRoutine_13339e0(_QWORD);
 __int64 game_989ea0(_QWORD, _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d523c0(_QWORD);
-__int64 GameRoutine_dbc2c0(_QWORD*, __int64);
 __int64 HubCharacterNatives_cba040(_QWORD, _QWORD);
 __int64 HubObjectNatives_dfcc60(__int64, __int64, __int64);
 __int64 Object_df9f60(_QWORD*);
@@ -46,7 +43,7 @@ __attribute__((swiftcall)) void Manager_d9b810(PSEUDO_X8, __int64, __int64,
 __int64*
 HubCharacterNatives_cba040_alt1(__int64,
                                 __int64*) __asm__("HubCharacterNatives_cba040");
-__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameRoutine_14a1520");
+__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameHr_14a1520");
 __int64 GameRoutine_989ea0_alt1(__int64 result, int,
                                 __int64) __asm__("game_989ea0");
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
@@ -99,7 +96,7 @@ _QWORD* ObjectControllerTreasureChest_Destructor(_QWORD* result)
   v1 = (_DWORD*)result[3];
   if (*(_QWORD*)v1 != 0 && *(_DWORD*)(*(_QWORD*)v1 + 16LL) == v1[2]) {
     v2 = result;
-    GameRoutine_14a1520(result + 3, 1);
+    GameHr_14a1520(result + 3, 1);
     result = v2;
   }
   v3 = result[4];
@@ -438,7 +435,7 @@ void game_hub_ObjectControllerTreasureChest_InitializeImpl_lambda0_Invoke(
   char v57;
 
   v1 = *(_QWORD*)(a1 + 8);
-  v2 = GameRoutine_dbc2c0(*(_QWORD**)GameData_212c6a0[0], *(_QWORD*)(v1 + 8));
+  v2 = GameHr_dbc2c0(*(_QWORD**)GameData_212c6a0[0], *(_QWORD*)(v1 + 8));
   if (v2 == 0 || *(_DWORD*)(v2 + 12) != 0) {
     return;
   }

@@ -18,7 +18,6 @@ __int64 GameHr_58d5b0(__int64, int);
 __int64 GameHr_58d820(__int64, int);
 __int64 _Z15GameStub_5b2420m(_QWORD);
 __int64 _Z15GameStub_5b2430m(_QWORD);
-__int64 GameRoutine_5b2440(_QWORD);
 __int64 _Z15GameStub_5b2470m(_QWORD);
 __int64 _Z15GameStub_5b2480m(_QWORD);
 __int64 _Z15GameStub_5b24a0m(_QWORD);
@@ -1005,7 +1004,7 @@ __int64 Picture_Unknown28(__int64 result, __int64 a2, __int64 a3)
     v16 = *(_QWORD*)(v6 + 248);
     v17 = *(_QWORD*)(v16 + 24);
     v27_.v27 = v15 + *(_QWORD*)(v16 + 8);
-    v18 = GameRoutine_5b2440(v17);
+    v18 = Picture_5b2440(v17);
     v19 = _Z15GameStub_5b2470m(*(_QWORD*)(*(_QWORD*)(v6 + 248) + 24LL));
     RectDrawer_5fd5f0(a3, 0, &v27_.v27, v18, v19);
     *(_BYTE*)(a2 + 404) |= 0x40u;

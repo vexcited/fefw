@@ -14,7 +14,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ActionAttack_DeletingDestructor(_QWORD* a1);
 __int64 ActionAttack_Unknown2_alt1(_QWORD* a1) __asm__("ActionAttack_Unknown2");
 __int64 ActionAttack_Unknown7(__int64 result);
-__int64 GameRoutine_1061280(__int64 result, unsigned __int8, int, __int64);
 __int64
     _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj15EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_(
         _QWORD, _QWORD);
@@ -24,14 +23,12 @@ __int64
 __int64
     _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj41EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
         _QWORD, _QWORD);
-__int64 GameRoutine_10b64f0(_QWORD, _QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_2005ce0[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64* GameData_212d448[9];
-struct PseudoSret GameRoutine_10691b0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_1063f60(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
@@ -3239,7 +3236,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda4_Invoke(__int64 a1)
   v1 = *(_QWORD*)(a1 + 8);
   v3[0] = 0;
   v3[1] = 0;
-  return GameRoutine_1061280(v1, 0, 0, (__int64)v3);
+  return ActionAttack_1061280(v1, 0, 0, (__int64)v3);
 }
 
 #pragma GCC visibility pop

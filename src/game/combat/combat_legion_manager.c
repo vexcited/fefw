@@ -6,9 +6,6 @@
 
 __int64 GameRoutine_e2fd80(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_e2ff40(__int64, __int64);
-__int64 GameRoutine_e305a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e30760(__int64, __int64);
-__int64 GameRoutine_e4b940(_QWORD);
 __int64 JostleManager_ea1560(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -33,8 +30,6 @@ __int64 CombatLegionManager_e302c0_alt1(_QWORD, _QWORD, long double) __asm__(
     "CombatLegionManager_e302c0");
 __int64 game_map_17cece0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_ce68a0(_QWORD);
-__int64 GameRoutine_e2c540(_QWORD);
-__int64 GameRoutine_e2ca80(_QWORD);
 __int64 GameRoutine_e2d1a0(__int64, int);
 __int64 GameRoutine_e2e6a0(_QWORD);
 __int64 GameRoutine_e3f5f0(_QWORD);
@@ -44,7 +39,6 @@ __int64 GameHr_e42180(_QWORD);
 __int64 GameHr_e4bbd0(_QWORD);
 __int64 LegionGambit_e4bd20(_QWORD);
 __int64 GameHr_e4bf40(_QWORD);
-__int64 GameRoutine_e58720(_QWORD);
 __int64 GameHr_e5ccc0(__int64);
 __int64 GameHr_e5ce20(__int64);
 __int64 game_ea3620(_QWORD, _QWORD, _QWORD);
@@ -862,8 +856,8 @@ __int64 CombatLegionManager_Destructor(__int64 a1)
       v11 = *(char**)(v9 + 48);
     }
     if (0xCCCCCCCCCCCCCCCDLL * ((v11 - v10) >> 4) >= 0x40) {
-      v12 = GameRoutine_e30760((__int64)v10, (__int64)v11);
-      GameRoutine_e305a0(v9 + 40, v12, *(_QWORD*)(v9 + 48));
+      v12 = CombatLegionManager_e30760((__int64)v10, (__int64)v11);
+      CombatLegionManager_e305a0(v9 + 40, v12, *(_QWORD*)(v9 + 48));
     }
   }
   v13 = *(_QWORD*)(a1 + 16);
@@ -961,7 +955,7 @@ __int64 CombatLegionManager_Destructor(__int64 a1)
   v30 = *(_QWORD*)(a1 + 40);
   *(_QWORD*)(a1 + 40) = 0;
   if (v30 != 0) {
-    GameRoutine_e4b940(v30);
+    GameHr_e4b940(v30);
     v31 = 128;
     if (*(_QWORD*)(*(_QWORD*)v24 + 200LL) == 0) {
       v31 = 56;

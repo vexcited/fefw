@@ -42,7 +42,6 @@ extern __int64* GameData_212cff0[4];
 extern __int64* GameData_212d258[2];
 extern __int64* GameData_212da50[3];
 __int64 ProcMapSeqTargetSelect_Destructor(__int64 a1, long double a2);
-__int64 GameRoutine_78d280(__int64, __int64);
 __int64 GameRoutine_78e5d0(__int64, long double);
 __int64 game_map_anonymous_78f220(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapCombatPrediction_19f3aa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -66,7 +65,7 @@ float game_map_anonymous_ProcMapSeqTargetSelect_UpdateFocus_closure_Invoke(
 __int64 ProcMapSeqTargetSelect_78e3c0(__int64 a1, unsigned __int8 a2);
 __int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2);
 __int64 ProcMapSeqTargetSelect_78f500(__int64 a1);
-__int64 GameRoutine_78d280_alt1(__int64, _BYTE*) __asm__("GameRoutine_78d280");
+__int64 GameRoutine_78d280_alt1(__int64, _BYTE*) __asm__("game_map_78d280");
 float fmodf_alt1(float, float) __asm__("fmodf");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 BattleInfo_790b00(__int64, __int64);

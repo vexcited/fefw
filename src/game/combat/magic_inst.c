@@ -4,15 +4,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10a9ec0(_QWORD, long double);
-__int64 GameRoutine_10ea2a0(long double, long double);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_e5d5a0(_QWORD, _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-__n128 GameRoutine_1098db0(__int64);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_combat_MagicInst_vtable[])();

@@ -2,11 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_66bfc0(_QWORD);
-__int64 GameRoutine_92bcc0(_QWORD);
 __int64 _ZN4game8DataFileINS_8RideDataES1_E12AddShortHashEjPS1_(_QWORD, _QWORD,
                                                                 _QWORD);
-__int64 GameRoutine_930d50(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21f4018;
 extern __int64 GameData_21f4058;

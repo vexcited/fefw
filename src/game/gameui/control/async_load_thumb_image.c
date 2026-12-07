@@ -4,15 +4,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-_QWORD* GameRoutine_1886290(__int64, _QWORD*);
 __int64 Alignment_56b600(_QWORD);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_155e140(_QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1562b50(_QWORD, _QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -27,7 +21,6 @@ __int64 GameHr_157ecd0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_15853b0(_QWORD, _QWORD);
 __int64 GameHr_1841000(_QWORD, _QWORD);
 __int64 game_1841930(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18863e0(__int64, _QWORD*, char);
 __int64 GenericMenuItem_188d1f0(_QWORD*);
 __int64 GameHr_18a57c0(__int64);
 __int64 GameHr_18a59b0(__int64, char*);
@@ -38,7 +31,6 @@ __int64 GameHr_18a80b0(__int64, unsigned int*);
 __int64 GameHr_18a82e0(__int64, unsigned int, __int64, char);
 __int64 game_gameui_control_18aa420(__int64, __int64*, __int64);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_6ed030(_QWORD);
 __int64 HistoryLogInfo_6fb810(_QWORD);
 __int64 Registration_a4da40(_QWORD, __int64);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -553,7 +545,7 @@ __int64 AsyncLoadThumbImage_1891d60(__int64 result, __int64* a2)
 __int64 AsyncLoadThumbImage_1899450(__int64 a1)
 {
   if ((*(_BYTE*)(a1 + 292) & 4) != 0) {
-    return GameRoutine_1562cf0(a1 + 88, "FixedDefault");
+    return LayoutAccessor_1562cf0(a1 + 88, "FixedDefault");
   }
   else {
     return GenericMenuItem_188d1f0((_QWORD*)a1);
@@ -2167,7 +2159,7 @@ __int64 AsyncLoadThumbImage_18bf740(__int64 a1)
     }
   }
   (*(void (**)(__int64, const char*))(*(_QWORD*)a1 + 160LL))(a1, "T_Txt");
-  GameRoutine_1562cf0(a1 + 80, "Miss");
+  LayoutAccessor_1562cf0(a1 + 80, "Miss");
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
     v8 = *(_QWORD*)(a1 + 264);
   }
@@ -2246,7 +2238,7 @@ __int64 AsyncLoadThumbImage_18bf8c0(__int64 a1)
     }
   }
   (*(void (**)(__int64, const char*))(*(_QWORD*)a1 + 160LL))(a1, "T_Txt");
-  GameRoutine_1562cf0(a1 + 80, "NoDamage");
+  LayoutAccessor_1562cf0(a1 + 80, "NoDamage");
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
     v8 = *(_QWORD*)(a1 + 264);
   }
@@ -2334,7 +2326,7 @@ __int64 AsyncLoadThumbImage_18bfc30(__int64 a1, int a2)
       GameRoutine_156c910_alt1(v9, "%d", 1, a2);
     }
   }
-  GameRoutine_1562cf0(a1 + 80, "ChainAttack");
+  LayoutAccessor_1562cf0(a1 + 80, "ChainAttack");
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
     v10 = *(_QWORD*)(a1 + 264);
   }
@@ -2368,7 +2360,7 @@ __int64 AsyncLoadThumbImage_18bfe00(__int64 a1, int a2)
       GameRoutine_156c910_alt1(v4, "%d", 1, a2);
     }
   }
-  GameRoutine_1562cf0(a1 + 80, "IshAttack");
+  LayoutAccessor_1562cf0(a1 + 80, "IshAttack");
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
     v5 = *(_QWORD*)(a1 + 264);
   }
@@ -2447,7 +2439,7 @@ __int64 AsyncLoadThumbImage_18bfef0(__int64 a1)
     }
   }
   (*(void (**)(__int64, const char*))(*(_QWORD*)a1 + 160LL))(a1, "T_Txt");
-  GameRoutine_1562cf0(a1 + 80, "IshGuard");
+  LayoutAccessor_1562cf0(a1 + 80, "IshGuard");
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
     v8 = *(_QWORD*)(a1 + 264);
   }
@@ -2535,7 +2527,7 @@ __int64 AsyncLoadThumbImage_18c0070(__int64 result, unsigned __int8 a2)
       }
     }
     (*(void (**)(__int64, const char*))(*(_QWORD*)v5 + 160LL))(v5, "T_Txt");
-    GameRoutine_1562cf0(v5 + 80, *((_QWORD*)&GameData_2107810 + a2));
+    LayoutAccessor_1562cf0(v5 + 80, *((_QWORD*)&GameData_2107810 + a2));
     if ((*(_BYTE*)(v5 + 248) & 1) != 0) {
       v12 = *(_QWORD*)(v5 + 264);
     }
@@ -2585,7 +2577,7 @@ __int64 AsyncLoadThumbImage_18c0210(__int64 a1)
     v2 = (char*)(a1 + 249);
   }
   strcpy(v2, "Anim_Attack");
-  GameRoutine_1562cf0(a1 + 80, "Burst");
+  LayoutAccessor_1562cf0(a1 + 80, "Burst");
   v3 = msg_MessageManager_instance__ptr[0];
   Registration_a51f40(*msg_MessageManager_instance__ptr[0] + 14704);
   v4 = *v3;
@@ -2643,7 +2635,7 @@ __int64 AsyncLoadThumbImage_18c0390(__int64 a1, int a2)
     v2 = (char*)(a1 + 249);
   }
   strcpy(v2, "Anim_Attack");
-  GameRoutine_1562cf0(a1 + 80, "Debuff");
+  LayoutAccessor_1562cf0(a1 + 80, "Debuff");
   v3 = ui_LayoutAccessor_FindPane(a1 + 80, "T_Num");
   if (v3 != 0) {
     v4 = __dynamic_cast(v3, GameData_212d670[0], GameData_212d690, 0);
@@ -2680,7 +2672,7 @@ __int64 AsyncLoadThumbImage_18c0b70(__int64 result, __int64 a2, __int64 a3)
       v6 = (char*)(result + 249);
     }
     strcpy(v6, "Anim_Skill");
-    GameRoutine_1562cf0(result + 80, "Skill");
+    LayoutAccessor_1562cf0(result + 80, "Skill");
     v7 = ui_LayoutAccessor_FindPane(v5 + 80, "Skill_Icon");
     if (v7 != 0) {
       v7 = __dynamic_cast(v7, GameData_212d670[0], GameData_212d678[0], 0);
@@ -2741,7 +2733,7 @@ __int64 AsyncLoadThumbImage_18c0ca0(__int64 result, __int64 a2, __int64 a3)
 
 LABEL_8:
   strcpy(v8, "Anim_Skill");
-  GameRoutine_1562cf0(v4 + 80, "Skill");
+  LayoutAccessor_1562cf0(v4 + 80, "Skill");
   game_1841930(v7, a2, 0);
   Registration_a51f40(*msg_MessageManager_instance__ptr[0] + 14704);
   if (a3 != 0) {
@@ -2784,7 +2776,7 @@ __int64 AsyncLoadThumbImage_18c0e20(__int64 result, __int64 a2, __int64 a3)
       v6 = (char*)(result + 249);
     }
     strcpy(v6, "Anim_Skill");
-    GameRoutine_1562cf0(result + 80, "BadStatus");
+    LayoutAccessor_1562cf0(result + 80, "BadStatus");
     v7 = ui_LayoutAccessor_FindPane(v5 + 80, "Skill_Icon");
     if (v7 != 0) {
       v7 = __dynamic_cast(v7, GameData_212d670[0], GameData_212d678[0], 0);
@@ -2830,7 +2822,7 @@ __int64 AsyncLoadThumbImage_18c0f50(__int64 result, __int64 a2, __int64 a3)
       v6 = (char*)(result + 249);
     }
     strcpy(v6, "Anim_Skill");
-    GameRoutine_1562cf0(result + 80, "BadStatus");
+    LayoutAccessor_1562cf0(result + 80, "BadStatus");
     v7 = ui_LayoutAccessor_FindPane(v5 + 80, "Skill_Icon");
     if (v7 != 0) {
       v7 = __dynamic_cast(v7, GameData_212d670[0], GameData_212d678[0], 0);

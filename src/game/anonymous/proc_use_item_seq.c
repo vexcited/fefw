@@ -24,12 +24,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64** game_8aef60(__int64**, unsigned __int16*, __n128);
-__int64 GameRoutine_17673a0(_QWORD, _QWORD, _QWORD);
 __int64 game_telop_177a2e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_177af50(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_7fbaa0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_eb5e20(_QWORD, _QWORD);
-__int64 GameRoutine_eb62f0(_QWORD);
 __int64 UnitItem_6e91b0(_QWORD, _QWORD);
 __int64 UnitItem_8439c0(_QWORD, _QWORD);
 __int64 Unit_6ca760(_QWORD, _QWORD);

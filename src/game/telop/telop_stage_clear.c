@@ -3,12 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_10140c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1015560(_QWORD);
-__int64 GameRoutine_1386f80(_QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_67ed20(_QWORD);
-__int64 GameRoutine_97b2f0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);

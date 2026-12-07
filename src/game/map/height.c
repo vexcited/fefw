@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_7c41f0(__int64, int, int);
 float Height_7c4d10(__int64 a1, float a2, float a3);
 _QWORD* game_map_Height_UpdateImpl_lambda0_Invoke(__int64 a1, int* a2, int* a3);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
@@ -702,7 +701,7 @@ _QWORD* game_map_Height_UpdateImpl_lambda0_Invoke(__int64 a1, int* a2, int* a3)
 {
   _QWORD* result;
 
-  result = GameRoutine_7c41f0(*(_QWORD*)(a1 + 8), *a2, *a3);
+  result = Height_7c41f0(*(_QWORD*)(a1 + 8), *a2, *a3);
   **(_BYTE**)(a1 + 16) = 1;
   return result;
 }

@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64* GameHr_116c400(__int64* result, __int64);
-__n128 GameRoutine_113ff20(__int64, int, __int64*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*decltype_c81af0_ptr[6])();
 extern __int64 (*game_map_MapUnitUseActiveSkillEvent_vtable[])();

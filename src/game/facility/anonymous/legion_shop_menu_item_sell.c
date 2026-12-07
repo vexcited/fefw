@@ -8,9 +8,6 @@ __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 Util_157d280(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Util_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, __int64);
-__int64 GameRoutine_16f60e0(_QWORD, _QWORD);
-__int64 GameRoutine_16f64c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16f69a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(

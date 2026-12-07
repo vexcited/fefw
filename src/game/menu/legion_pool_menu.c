@@ -3,11 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_15d32c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_185c940(_QWORD*);
 __int64 game_gameui_18ae960(_QWORD, _QWORD);
 __int64 FloatingHelp_18aee60(_QWORD, _QWORD);
-__int64 GameRoutine_820d50(_QWORD);
 __int64 GameHr_822320(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -812,7 +809,7 @@ bool LegionPoolMenu_Unknown144(__int64 a1, _QWORD* a2)
   if (a2 == nullptr) {
     return false;
   }
-  v3 = GameRoutine_820d50(7);
+  v3 = game_820d50(7);
   if (game_GameModeData_instance_ != 0) {
     v4 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v3);

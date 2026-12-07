@@ -2,9 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_108e620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
-__int64 GameRoutine_1950380(_QWORD, _QWORD);
 __int64
     _ZNK3wld6search12ModuleFinderINS0_15CharacterEffectEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
@@ -25,7 +22,6 @@ __attribute__((swiftcall)) void SceneEffectManager_1950850_alt1(
     unsigned int a3) __asm__("SceneEffectManager_1950850");
 __int64 _ZNK3wld6search12ModuleFinderINS0_12EffectModuleEEclERKS3_PKNS0_4NodeE(
     _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_98ed40(_QWORD);
 __int64 GameHr_ad7390(_QWORD);
 __int64 wld_bd16c0(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -37,7 +33,7 @@ _QWORD** GameRoutine_1951b80_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
     "4NodeE");
 __int64 GameHr_108e620(__int64, __int64**, const char*, int, char);
 __int64 GameHr_1950380(__int64*, __int64);
-__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameRoutine_14a1390");
+__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameHr_14a1390");
 __int64 Impl_1951600_alt1(__int64, __int64**,
                           unsigned __int8) __asm__("Impl_1951600");
 __int64 SceneCharacter_13ff750_alt1(__int64) __asm__("SceneCharacter_13ff750");

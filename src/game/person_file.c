@@ -29,7 +29,6 @@ extern __int64 GameData_21c9ae8;
 extern __int64 GameData_21c9af0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 PersonFile_Unknown5();
-__int64 GameRoutine_68d9a0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -2544,7 +2543,7 @@ unsigned __int64 game_PersonFile_OnBuild_lambda1_Invoke(__int64 a1, char* a2)
                   }
                   GameData_21c9a68 = v14;
                   v26 = *v12;
-                  return GameRoutine_68d9a0(&v26, &v26, v27);
+                  return PersonFile_68d9a0(&v26, &v26, v27);
                 }
                 return result;
               }

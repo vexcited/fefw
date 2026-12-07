@@ -208,7 +208,6 @@ void BattleArea_8becc0(__int64, __int64, __int64, __int64, __int64, __int64,
                        __int64, __int64, __int64, __int64, __int64);
 void GameHr_15730d0(__int64, _QWORD*);
 void GameHr_757f60(__int64, _DWORD*, unsigned int, unsigned int, __int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
 void ITarget_776720(__int64, char, char, unsigned __int8, _DWORD*, __int64);
 void StatusLV_18a30a0(__int64*, __int64);
 void __attribute__((noreturn))
@@ -344,10 +343,6 @@ __attribute__((swiftcall)) void game_map_1140e80(PSEUDO_X8 x8_, _DWORD* a1);
 __int64* game_map_15c0d00(_QWORD* a1);
 __int64 game_map_1782a30(__int64 a1);
 __int64 game_map_19f5240(__int64 a1);
-__int64 GameRoutine_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
-                            char, __int64, char, char, char);
-__int64 GameRoutine_1840740(__int64, unsigned int, __int64, unsigned __int8,
-                            char);
 __int64 LayoutAccessor_1562680(__int64 result, const char*, float);
 __int64 ui_LayoutAccessor_FindAlignment_alt2(__int64*, const char*);
 extern _DWORD* game_g_shared_system_skills_ptr_alt2;
@@ -6217,7 +6212,7 @@ __int64 game_map_17cece0(__int64 a1, __int64 a2, char a3, char a4, __int64 a5)
     }
     v10 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 8), (__int64)"T_Txt");
     if (v10 != 0) {
-      GameRoutine_156c5d0(v10, (__int64)v7, 0);
+      game_156c5d0(v10, (__int64)v7, 0);
     }
     goto LABEL_14;
   }
@@ -6235,7 +6230,7 @@ __int64 game_map_17cece0(__int64 a1, __int64 a2, char a3, char a4, __int64 a5)
   LABEL_22:
     v14 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 8), (__int64)v8);
     if (v14 != 0) {
-      GameRoutine_156c5d0(v14, (__int64)v9, 0);
+      game_156c5d0(v14, (__int64)v9, 0);
     }
     goto LABEL_24;
   }
@@ -7104,8 +7099,7 @@ __int64 game_map_1829dc0(__int64 result)
       if (v12 != 0) {
         v13 = __dynamic_cast(v12, GameData_212d670[0], GameData_212d678[0], 0);
         if (v13 != 0) {
-          if ((GameRoutine_1840740(v13, 0, *(_QWORD*)(v4 + 160), 6u, 1) & 1) !=
-              0) {
+          if ((GameHr_1840740(v13, 0, *(_QWORD*)(v4 + 160), 6u, 1) & 1) != 0) {
             v14 = "Face_On";
           }
           else {

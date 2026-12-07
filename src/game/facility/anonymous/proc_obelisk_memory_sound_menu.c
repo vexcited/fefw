@@ -7,7 +7,6 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562f00(_QWORD, _QWORD);
 __int64 GameRoutine_1563030(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
@@ -1133,7 +1132,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown135(__int64 a1, __int64 a2)
   snd_Fade_Fade_10c910(v13, 250);
   snd_startSlotVolume_100ab0("SE_Master", v13, 0.0);
   snd_Fade_Destroy_Fade(v13);
-  GameRoutine_1562680(a1 + 848, "Info_Out", 1.0);
+  GameHr_1562680(a1 + 848, "Info_Out", 1.0);
   LayoutAccessor_15638b0(a1 + 848, "Info_Out", 0);
   LayoutAccessor_1562f00(a1 + 848, "Info_Out");
   GameRoutine_1563030(a1 + 848, "Info_Out", 0);

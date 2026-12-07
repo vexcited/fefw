@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_876a40(_QWORD*, _QWORD*);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_TransporterConst_List_vtable[])();
 extern __int64 GameData_21eea40;
@@ -29,7 +28,7 @@ __int64 Transporter_Impl_Destructor(_QWORD* a1)
   }
   *(a1 - 1) = GameData_212d6d0 + 2;
   v4 = a1 - 1;
-  return GameRoutine_876a40(&GameData_21eea40, &v4);
+  return GameHr_876a40(&GameData_21eea40, &v4);
 }
 
 void Transporter_Impl_DeletingDestructor(_QWORD* a1)

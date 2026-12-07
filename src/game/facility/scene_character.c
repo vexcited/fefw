@@ -18,7 +18,6 @@ GameRoutine_1412d00_alt1(__int64 a1, const char* a2,
 __int64 game_facility_SceneCharacterLookAt_ReserveSetStareCharacter(_QWORD,
                                                                     _QWORD,
                                                                     float);
-__int64 GameRoutine_1416c80(_QWORD, _QWORD);
 __int64 game_facility_142b1a0(_QWORD, _QWORD);
 __int64
     _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
@@ -170,8 +169,6 @@ unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_682bc0");
 void game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(_QWORD*, float*,
                                                                float);
-void GameRoutine_1984a30(__int64, float);
-void GameRoutine_1984bd0(__int64, float);
 void SceneCharacterLookAt_1400060(_QWORD*, float32x4_t*);
 void SceneCharacter_13ffb80_alt1(__int64) __asm__("SceneCharacter_13ffb80");
 void __attribute__((noreturn)) String_60a1d0();

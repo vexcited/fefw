@@ -9,7 +9,6 @@ extern __int64 (***GameData_212c3c8)();
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212cea0;
 extern __int64 GameData_2265ee0;
-__int64 GameRoutine_13381e0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_135bf80(long double, long double);
 void __attribute__((noreturn)) GameRoutine_14cfad0(long double);
 void __attribute__((noreturn)) GameRoutine_14cfaf0(void);

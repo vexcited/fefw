@@ -13,7 +13,6 @@ __int64
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_8679c0(void);
 __int64 LayoutAccessor_155ca60(_QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);

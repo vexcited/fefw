@@ -48,7 +48,6 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 BasicMenuCursor_16e0520(__int64);
 __int64 GameHr_149eb70(__int64 result);
-__int64 GameRoutine_16e0120(__int64 result, int);
 __int64 GameHr_19ed870(__int64, char);
 __int64 GameHr_19ed8f0(__int64, char);
 __int64 GameHr_19ed970(__int64, char);
@@ -1086,7 +1085,7 @@ __int64 BasicMenu_16df7a0(__int64 result)
           v22 = v55_.v56;
           if (v55_.v56 == 0) {
           LABEL_120:
-            result = GameRoutine_16e0120(v1, v10);
+            result = BasicMenu_16e0120(v1, v10);
           LABEL_121:
             game_sound_g_vibration_enabled = 0;
             return result;

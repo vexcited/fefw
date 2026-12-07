@@ -8,9 +8,6 @@ __attribute__((swiftcall)) void GameRoutine_158ac40(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void GameRoutine_158aec0(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_158b280(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_158b3c0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_158ca00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_158cac0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16e6880(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
@@ -18,7 +15,6 @@ __int64
 __int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_9d1500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_9d3d10(_QWORD, _QWORD);
-__int64 GameRoutine_9d3e90(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -46,8 +42,6 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_Unknown106(__int64 a1, char a2);
 __int64 Alignment_56b600(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                          _QWORD);
 __int64 game_156c5d0(__int64, __int64, char);
-__int64 GameRoutine_1589ce0(__int64 result, __int64, __int64, char, char,
-                            unsigned int);
 __int64 game_gameui_158b720(__int64, _QWORD*, _QWORD*);
 __int64 GameHr_6c2b50(_QWORD);
 __int64 GameHr_6c3980(_QWORD, _QWORD);
@@ -79,8 +73,6 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00(__int64* a1, __int64 a2,
                                                     unsigned int a3);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158cac0(_QWORD* a1, _QWORD* a2,
                                                     _QWORD* a3);
-__int64 GameRoutine_1384630(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9d3c00(_QWORD);
 __int64 UnitVariables_6e2ce0(_QWORD, _QWORD, _QWORD);
 __int64 UnitVariables_6e31a0(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fb8e38[])();
@@ -816,7 +808,7 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_Unknown104(__int64 a1, char a2)
           v6 = *(int*)(v5 + 4 * v6);
         }
         *(_DWORD*)(a1 + 1344) = *(_DWORD*)(*(_QWORD*)(a1 + 1184) + 8 * v6);
-        GameRoutine_9d3e90(a1);
+        ProcObeliskUnitMergeRouteSelectMenu_9d3e90(a1);
         return 13;
       }
       else {
@@ -845,7 +837,7 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_Unknown106(__int64 a1, char a2)
           v6 = *(int*)(v5 + 4 * v6);
         }
         *(_DWORD*)(a1 + 1344) = *(_DWORD*)(*(_QWORD*)(a1 + 1184) + 8 * v6);
-        GameRoutine_9d3e90(a1);
+        ProcObeliskUnitMergeRouteSelectMenu_9d3e90(a1);
         return 13;
       }
       else {
@@ -2562,11 +2554,11 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00(__int64* a1, __int64 a2,
   if (v3 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_1589ce0((__int64)v9, a2, a2, 1, 0, a3);
+    game_gameui_1589ce0((__int64)v9, a2, a2, 1, 0, a3);
     std___1___shared_weak_count___release_weak(v3);
   }
   else {
-    GameRoutine_1589ce0((__int64)v9, a2, a2, 1, 0, a3);
+    game_gameui_1589ce0((__int64)v9, a2, a2, 1, 0, a3);
   }
   v5 = *a1;
   v6 = a1[1];
@@ -2596,11 +2588,11 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_158cac0(_QWORD* a1, _QWORD* a2,
   if (v3 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_1589ce0((__int64)v11, (__int64)a2, (__int64)a3, 0, 1, 0);
+    game_gameui_1589ce0((__int64)v11, (__int64)a2, (__int64)a3, 0, 1, 0);
     std___1___shared_weak_count___release_weak(v3);
   }
   else {
-    GameRoutine_1589ce0((__int64)v11, (__int64)a2, (__int64)a3, 0, 1, 0);
+    game_gameui_1589ce0((__int64)v11, (__int64)a2, (__int64)a3, 0, 1, 0);
   }
   v7 = *a1;
   v8 = a1[1];

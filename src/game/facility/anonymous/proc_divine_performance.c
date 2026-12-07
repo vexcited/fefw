@@ -2,11 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(__int64 result, __int64);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_7a88a0(_QWORD);
 __int64 SceneCharacter_1400a90(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -736,7 +734,7 @@ __int64 ProcDivinePerformance_Destructor(__int64* a1)
   v4 = GameData_212dd18[0] + 192;
   *(a1 - 19) = GameData_212dd18[0] + 16;
   *a1 = v4;
-  GameRoutine_1958ed0((__int64)a1, v3);
+  FacilitySceneBase_1958ed0((__int64)a1, v3);
   *a1 = (__int64)(GameData_2132488 + 2);
   v5 = (_QWORD*)GameData_212dce8;
   v6 = *(_QWORD*)GameData_212dce8;

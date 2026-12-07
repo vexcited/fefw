@@ -30,10 +30,8 @@ __int64 CmdbtlPartyNatives_e73d00(_QWORD, __int64);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_67ed20(_QWORD);
 __int64 BattleSide_7a2480(_QWORD);
 __int64 game_map_BattleSide_EachMaskSkill(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_97b2f0(_QWORD);
 __int64 GameHr_f32c80(_QWORD, _QWORD);
 __int64 game_fa4f80(__int64, __int64);
 __int64 Unit_6cf1c0(_QWORD, _QWORD);

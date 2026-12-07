@@ -10,7 +10,6 @@ __int64 GameHr_11e9bc0(_QWORD, _QWORD, _QWORD);
 __int64 game_120f020(_QWORD, _QWORD);
 __int64 GameHr_12272a0(__int64 a1, __int64 a2);
 __int64 GameHr_122f360(_QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657c40(_QWORD);
 __int64 GameHr_682bc0(_QWORD, _QWORD);
 __int64 game_68e930(_QWORD, _QWORD);
@@ -26,8 +25,6 @@ __int64 game_map_769b20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_76a520(_QWORD, _QWORD);
 __int64 game_map_76ad80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_80a5b0(_QWORD);
-__int64 GameRoutine_8ae640(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8aef60(_QWORD, _QWORD);
 __int64 game_90f440(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_90f520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_90f760(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -4809,8 +4806,8 @@ LABEL_19:
           game_ProcInst_Register(v31);
           *(_QWORD*)(v31 + 152) = a1;
           *(_QWORD*)v31 = anonymous_MotionWaitProc_vtable;
-          v19 = GameRoutine_657850(v31, &GameData_223da50, "MotionWaitProc", 1,
-                                   v12);
+          v19 =
+              ProcInst_657850(v31, &GameData_223da50, "MotionWaitProc", 1, v12);
         }
         else {
           v19 = 0;

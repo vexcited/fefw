@@ -14,8 +14,6 @@ gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_5fc230(__int64 result);
 __int64 game_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);

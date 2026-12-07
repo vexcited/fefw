@@ -93,7 +93,6 @@ __int64 GameHr_b31d20(__int64*);
 
 __int64 GameHr_b45400(__int64 result, __int64, __int64);
 
-__int64 GameRoutine_b45570(__int64, __int64, __int64, int*, int*);
 
 int* GameHr_b46570(int* result, int*, int*, int*);
 
@@ -188,7 +187,7 @@ __int64 GameRoutine_1a09ce0_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_b869a0_alt1(__int64) __asm__("GameRoutine_b869a0");
+__int64 GameRoutine_b869a0_alt1(__int64) __asm__("GameHr_b869a0");
 void GameRoutine_193ab40_alt1(__int64) __asm__("GameHr_193ab40");
 __int64 GameRoutine_193ac30_alt1(__int64, __int64) __asm__("GameHr_193ac30");
 _QWORD* GameRoutine_a993a0_alt1(__int64, __int64*, __int64*) __asm__(
@@ -1156,8 +1155,7 @@ bool GameHr_b457c0(__int64 a1, __int64 a2)
       }
       return true;
     case 5LL:
-      GameRoutine_b45570(a1, a1 + 24, a1 + 48, (int*)(a1 + 72),
-                         (int*)(a2 - 24));
+      GameHr_b45570(a1, a1 + 24, a1 + 48, (int*)(a1 + 72), (int*)(a2 - 24));
       break;
     default:
       goto LABEL_11;

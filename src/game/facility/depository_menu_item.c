@@ -6,18 +6,11 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-_QWORD* GameRoutine_9c0b20(__int64*);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD);
-__int64 GameRoutine_1581060(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_ExchangeNumDialog_CreateBindExchange(_QWORD, _QWORD, _QWORD,
                                                        _QWORD, _QWORD, _QWORD,
                                                        _QWORD, _QWORD, _QWORD,
                                                        _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
-__int64 GameRoutine_1872d40(void);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
@@ -109,7 +102,6 @@ _ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_back_ca
 __int64
 GameRoutine_930b90_alt1(__int64,
                         __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
-__int64 GameRoutine_9c2e20(__int64 result, __int64*, __int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_facility_9c0c20(_DWORD*);
 __int64 game_menu_DeleteTransportMenu_CreateBind(__int64, __int64, __int64,
@@ -1786,7 +1778,7 @@ __int64 DepositoryMenuItem_Unknown26(__int64 a1)
   if (v4 == nullptr || (int)((unsigned __int64)(v4[2] - v4[1]) >> 3) < 1) {
     return 3;
   }
-  GameRoutine_9c0b20(v4);
+  game_facility_DepositoryController_Clear(v4);
   v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 640LL))(v3);
   (*(void (**)(__int64))(*(_QWORD*)v5 + 1128LL))(v5);
   (*(void (**)(__int64))(*(_QWORD*)v5 + 1136LL))(v5);

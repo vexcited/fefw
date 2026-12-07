@@ -2,11 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_133f780(__int64 result, _DWORD*, char);
 __int64 GameHr_65f3d0(_QWORD, _QWORD);
 __int64 GameHr_65f710(_QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_10PersonDataEEEPKT_v(_QWORD);
-__int64 GameRoutine_8680c0(void);
 __int64
     _ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
         _QWORD, _QWORD, _QWORD, _QWORD);
@@ -50,7 +48,6 @@ _QWORD* GameHr_9010a0(_QWORD* result);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 __attribute__((swiftcall)) void GameSituation_906320(PSEUDO_X8, __int64,
                                                      __int64*, __int64);
-__int64 GameRoutine_14a1520(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
@@ -1827,7 +1824,7 @@ LABEL_21:
     *(_DWORD*)(*(_QWORD*)(v9 + 304) + 12LL) = 1065353216;
   }
 LABEL_23:
-  result = GameRoutine_14a1520(a1 + 656, 1);
+  result = GameHr_14a1520(a1 + 656, 1);
   *(_BYTE*)(a1 + 652) = 0;
   return result;
 }
@@ -2060,7 +2057,7 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
           if (((*(__int64 (**)(__int64, int*, __int64))(
                    *(_QWORD*)(a1 + 264) + 8LL))(a1 + 264, &v17, a1 + 296) &
                1) == 0) {
-            return GameRoutine_14a1520(a1 + 656, 1);
+            return GameHr_14a1520(a1 + 656, 1);
           }
           (*(void (**)(__int64))(*(_QWORD*)(a1 + 264) + 16LL))(a1 + 264);
           LODWORD(a3) = v17;
@@ -2080,7 +2077,7 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
             if (((*(__int64 (**)(__int64, int*, __int64))(
                      *(_QWORD*)(a1 + 264) + 8LL))(a1 + 264, &v16, a1 + 296) &
                  1) == 0) {
-              return GameRoutine_14a1520(a1 + 656, 1);
+              return GameHr_14a1520(a1 + 656, 1);
             }
             (*(void (**)(__int64))(*(_QWORD*)(a1 + 264) + 16LL))(a1 + 264);
             LODWORD(a3) = v16;
@@ -2096,7 +2093,7 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
         *(_QWORD*)(a1 + 272) = 0;
         *(_WORD*)(a1 + 288) = 256;
         *(_WORD*)(a1 + 132) |= 8u;
-        return GameRoutine_14a1520(a1 + 656, 1);
+        return GameHr_14a1520(a1 + 656, 1);
       }
     }
     v9 = game_ProcFadeView_instance_;
@@ -2118,7 +2115,7 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
         LABEL_15:
           if (v9 == 0) {
             UnitActor_81b040(a1 + 112, 0.0);
-            return GameRoutine_14a1520(a1 + 656, 1);
+            return GameHr_14a1520(a1 + 656, 1);
           }
           goto LABEL_21;
         }
@@ -2135,11 +2132,11 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
   LABEL_18:
     if (v9 == 0) {
       UnitActor_81aee0(a1 + 112, 0.0);
-      return GameRoutine_14a1520(a1 + 656, 1);
+      return GameHr_14a1520(a1 + 656, 1);
     }
     goto LABEL_23;
   }
-  return GameRoutine_14a1520(a1 + 656, 1);
+  return GameHr_14a1520(a1 + 656, 1);
 }
 
 __int64 Troop_1343230(__int64 a1)

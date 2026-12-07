@@ -14,11 +14,6 @@ __int64
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
         _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a84710(_QWORD);
-__int64 GameRoutine_a86500(_QWORD);
-__int64 GameRoutine_a867a0(_QWORD, long double);
-__int64 GameRoutine_ce5aa0(_QWORD);
 __int64 GameHr_ce68a0(__int64);
 __int64 ObjectDissolveModule_f8e6c0(_QWORD);
 __int64 Manager_18cf680(_QWORD);

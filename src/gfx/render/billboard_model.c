@@ -23,7 +23,6 @@ __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_5fc230(_QWORD);
 __int64 GameHr_604020(_QWORD);
 __int64 game_604060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_615760(_QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj0EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
         _QWORD, _QWORD);

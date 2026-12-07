@@ -6,11 +6,6 @@ __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_facility_FacilityMenu_SetSelectedNotUsedItem(_QWORD);
-__int64 GameRoutine_18b7c20(_QWORD);
-__int64 GameRoutine_18b7f20(_QWORD, _QWORD);
-__int64 GameRoutine_18b83a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18b8e80(_QWORD, _QWORD);
-__int64 GameRoutine_18b90a0(_QWORD);
 __int64 GameRoutine_192c430(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -22,8 +17,6 @@ __int64 ProcThermaeThermaeMenu_Unknown84(__int64 a1);
 __int64 ProcThermaeThermaeMenu_Unknown88_alt1(__int64 a1) __asm__(
     "ProcThermaeThermaeMenu_Unknown88");
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_15758f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 extern __int64* GameData_212dcd0;
@@ -68,7 +61,6 @@ void InfoTitle_18b83a0(__int64, _BYTE*, char);
 void InfoTitle_18b8e80(__int64, _BYTE*);
 void InfoTitle_18b90a0(__int64);
 void ProcThermaeThermaeMenu_Unknown88(__int64 a1);
-char* GameRoutine_67ed20(_QWORD*);
 __int64 ProcThermaeThermaeMenu_Unknown100(__int64 a1);
 extern __int64 GameData_212cc58_alt1[60];
 void game_16ad210_alt1(__int64, __int64, char, const char*);

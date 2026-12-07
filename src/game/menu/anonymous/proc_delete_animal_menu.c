@@ -4,7 +4,6 @@
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 AnimalPoolMenu_1862a60(_QWORD);
-__int64 GameRoutine_1862ec0(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
         _QWORD, _QWORD);
@@ -15,7 +14,6 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_IsVibrationEnabled(_QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-bool GameRoutine_19efcc0(_QWORD*, _QWORD*);
 extern __int64 (*game_menu_anonymous_DeleteAnimalMenuItem_vtable[])();
 extern __int64 (*game_menu_anonymous_ReleaseAnimalMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

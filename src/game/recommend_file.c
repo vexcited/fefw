@@ -5,12 +5,10 @@
 __int64 _ZN4game8DataFileINS_13RecommendDataES1_E12AddShortHashEjPS1_(_QWORD,
                                                                       _QWORD,
                                                                       _QWORD);
-__int64 GameRoutine_66bfc0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 RecommendFile_Unknown4_alt1(__int64 a1) __asm__("RecommendFile_Unknown4");
-__int64 GameRoutine_1306ac0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);

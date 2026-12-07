@@ -11,10 +11,6 @@ struct PseudoSret {
 __attribute__((swiftcall)) void GameRoutine_e1b4d0(PSEUDO_X8);
 __attribute__((swiftcall)) void GameRoutine_e1bfe0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__int64 GameRoutine_14a1520(_QWORD, _QWORD);
-__int64 GameRoutine_db1bc0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dfca40(__int64, __int64, __int64, __int64, __int64, __int64,
-                           long double, long double);
 unsigned int __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -35,8 +31,6 @@ _QWORD* ObjectControllerDropItem_Destructor(_QWORD* result);
 __int64 ObjectControllerDropItem_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ObjectControllerDropItem_DeletingDestructor");
 __int64 ObjectControllerDropItem_Unknown6(__int64 a1);
-__int64 GameRoutine_dfc300(__int64, int, long double, long double, __int64,
-                           __int64, __int64, __int64);
 __int64 HandlePtr_Unknown24_d5bee0(_QWORD, _QWORD);
 __int64 HubEventNatives_d5bb40(_QWORD, _QWORD);
 __int64 ObjectControllerDropItem_db1980(__int64, __int64, _DWORD*,
@@ -50,7 +44,6 @@ __int64 ObjectControllerDropItem_db1bc0(char* a1, __int64 a2, int* a3);
 __int64 ObjectControllerDropItem_dfca40_alt1(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, __int64 a6,
     long double a7, long double a8) __asm__("ObjectControllerDropItem_dfca40");
-__int64 GameRoutine_14a3920(__int64 result);
 extern __int128 GameData_1a82cb0;
 extern __int64 GameData_21ec7c0;
 void ObjectControllerDropItem_ccc840(__int64 a1, __int64** a2);
@@ -122,7 +115,6 @@ extern __int64 GameData_22124d8;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float powf(float, float);
-void GameRoutine_dfa900(__int64);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_hub_ObjectControllerDropItem_PlayGetItem(__int64 a1);
 __attribute__((swiftcall)) void
@@ -187,7 +179,7 @@ void ObjectControllerDropItem_ccc840(__int64 a1, __int64** a2)
           } while (v11 < v10);
         }
       }
-      GameRoutine_14a3920((__int64)v8);
+      game_14a3920((__int64)v8);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -383,7 +375,7 @@ _QWORD* ObjectControllerDropItem_Destructor(_QWORD* result)
   v1 = (_DWORD*)result[11];
   if (*(_QWORD*)v1 != 0 && *(_DWORD*)(*(_QWORD*)v1 + 16LL) == v1[2]) {
     v2 = result;
-    GameRoutine_14a1520(result + 11, 1);
+    GameHr_14a1520(result + 11, 1);
     result = v2;
   }
   v3 = result[12];

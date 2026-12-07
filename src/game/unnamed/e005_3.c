@@ -423,8 +423,7 @@ void GameRoutine_658c00_alt1(__int64*) __asm__(
 void GameRoutine_6b7aa0_alt2(__int64, __int64*, __int64*,
                              unsigned __int64) __asm__("GameHr_6b7aa0");
 
-void GameRoutine_f486e0_alt1(__int64,
-                             unsigned int*) __asm__("GameRoutine_f486e0");
+void GameRoutine_f486e0_alt1(__int64, unsigned int*) __asm__("GameHr_f486e0");
 
 void GameRoutine_fd9090_alt1(__int64*, int**) __asm__("GameHr_fd9090");
 

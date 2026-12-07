@@ -17,15 +17,11 @@ __attribute__((swiftcall)) void gfxa_aa1540_alt1(PSEUDO_X8, __int64*, __int64,
                                                  unsigned __int64, __int64,
                                                  unsigned __int64,
                                                  int*) __asm__("gfxa_aa1540");
-__int64* GameRoutine_b447c0(__int64* result, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_18e1120(void);
 __int64 llvm_libcxx_21_libcxx_include___functional_19a5c60();
 __int64 GameHr_5de60(_QWORD*, __int64);
 __int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(__int64);
-__int64 GameRoutine_647d00(_QWORD*, int, __int64, unsigned __int64, __int64,
-                           int, __int64, char);
 __int64 scene_652ba0(_QWORD, float, float);
 __int64 game_a8e660(__int64, unsigned __int64**, __int64, unsigned __int64,
                     __int64, unsigned __int64, long double);
@@ -33,21 +29,14 @@ __int64 game_a8e9a0(__int64, unsigned __int64**, __int64, unsigned __int64,
                     __int64, unsigned __int64, long double);
 __int64 GameHr_a96350();
 __int64 GameHr_aa21d0(__int64, int*);
-__int64 GameRoutine_ab4070(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad5280(__int64*);
-__int64 GameRoutine_ad6000(__int64, unsigned __int64);
 __int64 GameHr_b3f6c0(_QWORD, _QWORD);
 __int64 GameHr_b3f800(_QWORD, _QWORD);
-__int64 GameRoutine_b44a80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_b45a60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_b469e0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_bda630(__int64 result, __int64, unsigned __int64);
 __int64 game_templates_be2400(float*, unsigned int*, int*);
 __int64 GameHr_bfaa20(__int64, __int64);
-__int64 GameRoutine_bfae60(_QWORD*);
 __int64 Probe2UpdateTask_b47f40(_QWORD);
 __int64 ResourceBuilder_b4f5e0(__int64, __int64);
 __int64 ResourceBuilder_b4f9e0(_QWORD*);
@@ -118,7 +107,6 @@ extern char* GameData_21323c0;
 float exp2f(float);
 float expf(float);
 float powf(float, float);
-long double GameRoutine_ab69a0(_QWORD);
 long double gfx_render_b3bca0(_QWORD, _QWORD);
 void game_unnamed_5b28f0();
 void __attribute__((noreturn)) GameRoutine_18e1100(void);

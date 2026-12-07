@@ -15,7 +15,6 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 int memcmp(__int64, __int64, unsigned __int64);
-void GameRoutine_be68a0(__int64);
 void MaterialAnimModule_bea360(__int64);
 void MaterialAnimModule_beaa40(__int64*, __int64, __int64, unsigned __int64);
 void MaterialAnimModule_beb520(__int64**);
@@ -1056,7 +1055,7 @@ void wld_be9640(__int64 a1, __int64 a2, unsigned __int64 a3,
         v66 = v64;
       }
       if (memcmp(a2, v65, v66) == 0 & a3 == v64) {
-        GameRoutine_be68a0(a1);
+        wld_be68a0(a1);
       }
     }
   }

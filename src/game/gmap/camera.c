@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_gmap_1317f10(_QWORD, _QWORD);
-__int64 GameRoutine_734a80(_QWORD, _QWORD);
 extern __int64 GameData_21f1628;
 extern __int64* GameData_212d708;
 extern __int64* GameData_212d718;
@@ -2715,7 +2714,7 @@ __int64 Camera_Unknown7(long double a1, long double a2, __int64 a3, __int64 a4)
     *((_QWORD*)&v24 + 1) =
         v17 | (v20 << 8) | (v21 << 16) | (*(unsigned __int8*)(v5 + v18) << 24);
     v33 = v24;
-    GameRoutine_734a80(v23 + 784, &v33);
+    Cursor_734a80(v23 + 784, &v33);
     v19 = *(_DWORD*)(a4 + 20);
     v23 = *(_QWORD*)(*v22 + 16);
     v5 = *(_QWORD*)(a4 + 8);

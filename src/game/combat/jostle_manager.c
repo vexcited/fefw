@@ -16,7 +16,6 @@ _QWORD* GameHr_e9f560(_QWORD* result);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
         _QWORD, _QWORD);
-__int64 GameRoutine_ea2250(_QWORD);
 __int64 GameRoutine_ea2430(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 _QWORD* JostleManager_ea0ec0(__int64 a1);

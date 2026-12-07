@@ -11,7 +11,6 @@ extern __int64 (*game_hub_PopupController_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 PopupController_Destructor(__int64 a1);
 __int64 EffectLine_fb6440(void);
-__int64 GameRoutine_d6d160(__int64, int, double, double);
 __int64 GameHr_fb71a0(_QWORD);
 __int64 Popup2D_f7f870(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -61,7 +60,6 @@ __int64 PopupController_d7d880(_QWORD* a1, __int64 a2);
 __int64
 game_hub_PopupController_TryScreenRaycast_lambda0_Invoke(__int64 a1,
                                                          float32x4_t* a2);
-__int64 GameRoutine_d7fde0(__int64*, __int64);
 __int64 GameHr_d7ff80(__int64, __int64*);
 unsigned __int64* GameHr_d80140(unsigned __int64* result, __int64);
 unsigned __int64* PopupController_d7f820_alt1(unsigned __int64* result,

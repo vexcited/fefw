@@ -14,7 +14,6 @@ __int64 Element_18863e0(__int64, _QWORD*, char);
 __int64 Element_1888840(__int64);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 ui_control_18855c0(__int64 result, _QWORD*);
-__int64 GameRoutine_18bc9c0(__int64, _DWORD*);
 __int64 GameHr_6ed030(_QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_Unit_GetJob(_QWORD);
@@ -23,7 +22,6 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindAlignment(_QWORD, _QWORD);
-__int64* GameRoutine_1899480(__int64, unsigned int, char, char);
 extern _UNKNOWN* GameData_212c8a8;
 extern __int64 (*GameData_2106f90[])();
 extern __int64 (*game_gameui_control_MenuItemMorph_vtable[])();
@@ -145,7 +143,7 @@ __int64 MenuItemMorph_18bc7d0(__int64 a1, __int64 a2)
       v19 = v16[1];
       v20 = v18;
       if (v19 != 0) {
-        GameRoutine_1899480(v16[1], 1u, 0, 0);
+        MenuItemSkill_1899480(v16[1], 1u, 0, 0);
         *(_QWORD*)(v19 + 1096) = v16[3];
         AsyncLoadThumbImage_189a3a0((_QWORD*)v19, v16[4]);
         v21 = GameHr_6ed030(v16[4]);
@@ -529,7 +527,7 @@ LABEL_36:
 LABEL_40:
   MenuItemMorph_18bc7d0(v26, v21);
 LABEL_41:
-  GameRoutine_18bc9c0(a1, v10);
+  MenuItemMorph_18bc9c0(a1, v10);
   result = ui_LayoutAccessor_FindAlignment(a1 + 88, "A_MenuItem");
   if (result != 0) {
     return Alignment_56b600(result);

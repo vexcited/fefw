@@ -8,10 +8,8 @@ struct PseudoSret {
 extern _UNKNOWN GameData_2140050;
 extern _UNKNOWN GameData_2140060;
 extern _UNKNOWN GameData_2140070;
-struct PseudoSret GameRoutine_10e040(_QWORD, _QWORD, _QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD, float);
-__int64 GameRoutine_1163b0(_QWORD);
 __int64 _Z15GameStub_118ff0m(_QWORD);
 __int64 snd_a2af20(_QWORD, _QWORD, const char*, ...);
 __attribute__((swiftcall)) void FileManager_10e040(PSEUDO_X8, __int64, __int64,

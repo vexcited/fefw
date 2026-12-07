@@ -4,8 +4,6 @@
 
 __int64 BauquetHPChange_1752390(_QWORD*, __int64*, __int64, unsigned int,
                                 unsigned int);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_1752580(__int64, int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock(_QWORD);

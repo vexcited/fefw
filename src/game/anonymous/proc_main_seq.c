@@ -32,9 +32,7 @@ __int64 ProcMainSeq_DeletingDestructor(__int64 a1);
 __int64 ProcMainSeq_Unknown6();
 __int64 ProcMainSeq_Unknown7();
 __int64 memory_130dae0(_QWORD, _QWORD);
-__int64 GameRoutine_133f780(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_667c80(_QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -44,10 +42,6 @@ __int64 GameHr_715780(_QWORD, _QWORD);
 __int64 GameHr_7160c0(_QWORD);
 __int64 GameHr_716420(__int64, unsigned __int8);
 __int64 GameHr_8679c0(void);
-__int64 GameRoutine_874970(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_874c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_874e20(_QWORD, _QWORD);
-__int64 GameRoutine_878d80(_QWORD);
 __int64 GameHr_8791a0(__int64);
 __int64 game_87de80(__int64, char***);
 __int64 GameHr_889be0(__int64);
@@ -1261,7 +1255,7 @@ __int64 ProcMainSeq_666760(__int64 result)
       v10 = game_gmap_SpotMgr_FindSpot(*(_QWORD*)(v2 + 120));
       result = v9;
       if (v10 != 0) {
-        GameRoutine_133f780(v7, v10, 1);
+        game_gmap_133f780(v7, v10, 1);
         result = v9;
       }
     }
@@ -1367,7 +1361,7 @@ __int64 ProcMainSeq_666860(__int64 result)
           result = game_gmap_SpotMgr_FindSpot(result);
           v8 = v3;
           if (result != 0) {
-            result = GameRoutine_133f780(v15, result, 1);
+            result = game_gmap_133f780(v15, result, 1);
             v8 = v3;
           }
         }

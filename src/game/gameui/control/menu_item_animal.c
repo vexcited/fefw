@@ -24,7 +24,6 @@ __attribute__((swiftcall)) void
         PSEUDO_X8, _QWORD, _QWORD);
 __int64 Element_1885bc0(_QWORD, _QWORD);
 __int64 ui_control_18855c0(__int64 result, _QWORD*);
-__int64 GameRoutine_18ae4d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MenuItem_188b880(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);

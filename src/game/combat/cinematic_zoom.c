@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_111eae0(_QWORD);
 __int64 GameHr_111ed70(_QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
@@ -18,15 +17,13 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212fff0[3];
 extern char GameData_1a9f09e;
 extern int GameData_2236510;
-long double GameRoutine_618640(_QWORD, long double, long double, long double,
-                               long double);
 __int64 game_combat_CinematicZoom_CinematicZoom(__int64 a1);
 __int64 CinematicZoom_10e0a60(__int64 result);
 _QWORD* CinematicZoom_Destructor_alt1(_QWORD* result) __asm__(
     "CinematicZoom_Destructor");
 __int64 CinematicZoom_10e0fc0(__int64 result);
 float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("GameRoutine_618640");
+                              float) __asm__("task_618640");
 float CinematicZoom_10e1030(int a1);
 __int64 game_111ef70(__int64, __int64, ...);
 __int64 GameHr_65f9a0(_QWORD*, unsigned int*, unsigned int);

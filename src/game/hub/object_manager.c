@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e02040(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fe21b0[])();
@@ -12,7 +11,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_2213fb0;
 __int64
 ObjectManager_Destructor_alt1(_QWORD* a1) __asm__("ObjectManager_Destructor");
-__int64 GameRoutine_d914a0(_QWORD);
 _QWORD*
 ObjectManager_e02040_alt1(_QWORD* result) __asm__("ObjectManager_e02040");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

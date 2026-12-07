@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d7a520(_QWORD, _QWORD);
 __int64 PopupController_d7c8b0(_QWORD);
 __int64 GameRoutine_f7fa20(__int64);
 __int64 GameRoutine_f7fa70(_QWORD);
@@ -40,18 +39,13 @@ extern __int128 GameData_21a6120;
 extern __int64 GameData_212dc38[7];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern char GameData_1a9f09e;
-void GameRoutine_16340d0(__int64);
-void GameRoutine_1634510(__int64);
-void GameRoutine_1634960(__int64);
-void GameRoutine_1634f50(__int64);
-void GameRoutine_1635160(__int64);
 void PopupController_d7c9e0(_QWORD*, long double);
 void UIBase_da1870(float*);
 void Popup2D_Unknown2_alt1(__int64 a1) __asm__("Popup2D_Unknown2");
-__int64 GameRoutine_1634510_alt1(__int64 result) __asm__("GameRoutine_1634510");
-__int64 GameRoutine_1634960_alt1(__int64 result) __asm__("GameRoutine_1634960");
-__int64 GameRoutine_1634f50_alt1(__int64 result) __asm__("GameRoutine_1634f50");
-__int64 GameRoutine_1635160_alt1(__int64 result) __asm__("GameRoutine_1635160");
+__int64 GameRoutine_1634510_alt1(__int64 result) __asm__("GameHr_1634510");
+__int64 GameRoutine_1634960_alt1(__int64 result) __asm__("GameHr_1634960");
+__int64 GameRoutine_1634f50_alt1(__int64 result) __asm__("GameHr_1634f50");
+__int64 GameRoutine_1635160_alt1(__int64 result) __asm__("GameHr_1635160");
 __int64 PopupController_d7c9e0_alt1(_QWORD*) __asm__("PopupController_d7c9e0");
 __int64 ProcHubUI_16340d0(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -149,7 +143,7 @@ LABEL_17:
 __int64 Popup2D_Destructor(_QWORD* a1)
 {
   *a1 = GameData_212f0b8[0] + 2;
-  return GameRoutine_d7a520(GameData_220b6e0, a1);
+  return Popup2D_d7a520(GameData_220b6e0, a1);
 }
 
 void Popup2D_DeletingDestructor(_QWORD* a1)

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a71220(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -14,7 +13,6 @@ __int64 MultiJointAovModule_a71220(__int64 result, _QWORD* a2);
 _QWORD*
 _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
     __int64*, _QWORD*);
-__int64 GameRoutine_19a7490(__int64);
 __int64 GameHr_c35c00(__int64 result, float*, __int64, char);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

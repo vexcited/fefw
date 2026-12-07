@@ -8,8 +8,6 @@ __int64
         _QWORD, _QWORD);
 __int64 GameHr_a73160(_QWORD);
 __int64 GameHr_a733a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a73480(_QWORD);
-__int64 GameRoutine_a9b980(void);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

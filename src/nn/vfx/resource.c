@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-_BYTE* GameRoutine_5b75e0(_BYTE* result, __int64);
 __int64 _Z15GameStub_5b6b00m(_QWORD, _QWORD);
 __int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameRoutine_5c96e0(_QWORD, _QWORD, _QWORD);
@@ -165,7 +164,7 @@ LABEL_4:
         do {
           v23 = *(_QWORD*)(v19 + v22 + 24);
           _Z15GameStub_5b6b00m(v23 + v20, *(_QWORD*)(a1 + 16));
-          GameRoutine_5b75e0((_BYTE*)(v23 + v20), *(_QWORD*)(a1 + 16));
+          Resource_5b75e0((_BYTE*)(v23 + v20), *(_QWORD*)(a1 + 16));
           v19 = *(_QWORD*)(a1 + 88);
           ++v21;
           v20 += 992;

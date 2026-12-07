@@ -17,7 +17,6 @@ __int64 game_map_18c63a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_18c6550(_QWORD, _QWORD, _QWORD);
 __int64 gfxa_1993840(_QWORD);
 __int64 gfxa_1994460(_QWORD);
-__int64 GameRoutine_6fb960(_QWORD, _QWORD);
 __int64 GameHr_965080(_QWORD);
 __int64 EffectConst_965ec0(_QWORD);
 __int64 GameHr_9acba0(_QWORD);

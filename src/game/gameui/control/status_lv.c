@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-_QWORD* GameRoutine_1890220(__int64, int, int, int, char, char, int);
 _QWORD* StatusNum_1890420(__int64, int, int, int, char);
 _QWORD* StatusNum_1890080(__int64);
 __int64 GameHr_174d670(_QWORD);
@@ -24,8 +23,6 @@ __int64 StatusLV_18a3070(__int64 result, char a2, unsigned __int8 a3);
 __int64 StatusLV_18a30a0(__int64 result, __int64 a2);
 _QWORD* StatusLV_18a3250(_QWORD* result, __int64 a2, int a3);
 _QWORD* StatusLV_18a34f0_alt1(_QWORD* a1) __asm__("StatusLV_18a34f0");
-__int64* GameRoutine_18a2880(_QWORD*);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
@@ -178,7 +175,7 @@ _QWORD* StatusLV_18a2d70(__int64 a1, int a2, int a3, int a4)
       v9 = result;
       result = *(_QWORD**)(a1 + 1080);
       if (result != nullptr) {
-        result = GameRoutine_1890220((__int64)result, a3, a2, a4, 1, 0, -1);
+        result = StatusNum_1890220((__int64)result, a3, a2, a4, 1, 0, -1);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 1),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -367,7 +364,7 @@ __int64 StatusLV_18a30a0(__int64 result, __int64 a2)
         v7 = v6;
         v8 = *(_QWORD*)(v2 + 1080);
         if (v8 != 0) {
-          GameRoutine_1890220(v8, v5, v5, 99, 1, 0, -1);
+          StatusNum_1890220(v8, v5, v5, 99, 1, 0, -1);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -522,7 +519,7 @@ _QWORD* StatusLV_18a3250(_QWORD* result, __int64 a2, int a3)
     v15 = result;
     result = (_QWORD*)v4[135];
     if (result != nullptr) {
-      result = GameRoutine_1890220((__int64)result, v14, v14, v10, 1, 0, -1);
+      result = StatusNum_1890220((__int64)result, v14, v14, v10, 1, 0, -1);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v15 + 1),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {

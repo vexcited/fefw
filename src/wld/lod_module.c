@@ -26,7 +26,6 @@ __int64 LODModule_Unknown8(__int64 result);
 __int64 LODModule_Unknown9(__int64 result);
 __int64 LODModule_a98560(__int64 result);
 __int64 GameHr_193ac30(_QWORD, _QWORD);
-__int64 GameRoutine_a991b0(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_a993a0(_QWORD, _QWORD, _QWORD);
 __int64 LODModule_a98560_alt1(_QWORD) __asm__("LODModule_a98560");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

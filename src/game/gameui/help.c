@@ -21,14 +21,11 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void Unit_932880(PSEUDO_X8, _QWORD);
 __int64* InfoTitle_18b7c20(__int64);
 __int64 GameHr_15837a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
-                            char, __int64, char, char, char);
 __int64 GameRoutine_1586d80_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  _QWORD, _QWORD, _DWORD, _BYTE,
-                                 _BYTE) __asm__("GameRoutine_1586d80");
+                                 _BYTE) __asm__("GameHr_1586d80");
 __int64 GameHr_1595040(unsigned __int8*, __int64, unsigned __int8);
 __int64 GameHr_15da6e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_92b880(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_92b980(_QWORD, _QWORD);
 __int64 InfoTitle_18b9dd0(__int64, _BYTE*);

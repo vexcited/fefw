@@ -17,7 +17,6 @@ __int64 TextBox_567d30(__int64 result);
 double TextBox_567d60(_QWORD*, unsigned __int64, int);
 extern __int64* GameData_2135f38[2];
 float GameHr_55c200(__int64);
-float GameRoutine_55c300(__int64, __int64, float, double);
 float GameHr_5691c0(__int64, float*, float*, unsigned __int64, int);
 float TextBox_5677c0(__int64, float*, float*, unsigned __int64, int);
 float TextBox_568750(__int64, unsigned __int64, int);
@@ -32,8 +31,7 @@ float nn_font_568880_alt1(__int64 a1, unsigned __int64 a2, int a3, int a4,
                           _DWORD* a5, __int64 a6);
 __int64 nn_font_5697e0(__int64 a1, int a2, float* a3);
 __int64 nn_font_569bc0(__int64 a1, int a2, float* a3, __int64 a4);
-float GameRoutine_55c300_alt1(__int64, __int64,
-                              float) __asm__("GameRoutine_55c300");
+float GameRoutine_55c300_alt1(__int64, __int64, float) __asm__("game_55c300");
 float game_55c300(__int64, __int64, float);
 __int64 GameRoutine_5662e0_alt1(_QWORD);
 __int64 GameRoutine_567cd0_alt1(_QWORD);

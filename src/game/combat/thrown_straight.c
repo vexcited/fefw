@@ -6,7 +6,6 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_combat_ThrownObject_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_10a9ec0(__int64*);
 __int64 ThrownStraight_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ThrownStraight_DeletingDestructor");
 __attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);

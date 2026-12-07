@@ -6,15 +6,12 @@
 
 __attribute__((swiftcall)) void GameRoutine_d56ba0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, float);
-__attribute__((swiftcall)) void GameRoutine_d57000(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cfa2a0(long double);
+__attribute__((swiftcall)) void game_zview_d57000(PSEUDO_X8, _QWORD, _QWORD,
+                                                  _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
         _QWORD, _QWORD);
 __int64 GameHr_d4eca0(_QWORD, _QWORD);
-__int64 GameRoutine_edea70(__int64, float, float);
-__int64 GameRoutine_edede0(__int64, float, float, float);
 __int64 StateActionBase_Unknown5(__int64);
 __int64 StateActionBase_d48970(_QWORD, float);
 __int64 __cxa_guard_acquire(_QWORD);

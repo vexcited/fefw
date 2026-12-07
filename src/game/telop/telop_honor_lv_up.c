@@ -2,9 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1386f80(__int64);
 __int64 GameHr_14a1520(_QWORD, _QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -24,8 +22,6 @@ TelopHonorLvUP_Destructor_alt1(_QWORD* a1) __asm__("TelopHonorLvUP_Destructor");
 __int64 TelopHonorLvUP_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "TelopHonorLvUP_DeletingDestructor");
 __int64 ControlCreator_13633c0(void);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a3920(long double);
 __int64 ui_155f760(_QWORD, _QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -686,7 +682,7 @@ __int64 TelopHonorLvUP_Unknown36(__int64 a1)
   *(_DWORD*)(a1 + 420) = 0;
   if (v4 == 1) {
     ui_LayoutAccessor_SetPaneVisible(a1 + 168, "L_Help", 1);
-    v5 = GameRoutine_155fbe0(a1 + 168, "L_Help");
+    v5 = LayoutAccessor_155fbe0(a1 + 168, "L_Help");
     return GameHr_1562680(v5, "HelpIn", 1.0);
   }
   return result;
@@ -697,7 +693,7 @@ __int64 TelopHonorLvUP_Unknown39(__int64 result)
   __int64 v1;
 
   if (*(_BYTE*)(result + 824) == 1) {
-    v1 = GameRoutine_155fbe0(result + 168, "L_Help");
+    v1 = LayoutAccessor_155fbe0(result + 168, "L_Help");
     return GameHr_1562680(v1, "HelpOut", 1.0);
   }
   return result;
@@ -733,7 +729,7 @@ __int64 TelopHonorLvUP_Unknown43(__int64 a1)
     v4 = 0;
   }
   else {
-    v7 = GameRoutine_155fbe0(a1 + 168, "L_Help");
+    v7 = LayoutAccessor_155fbe0(a1 + 168, "L_Help");
     v4 = LayoutAccessor_1563280(v7, "HelpIn", 0) ^ 1;
   }
   return v4 & 1;

@@ -10,10 +10,7 @@ __int64 MindBtlInfo_Unknown3(__int64 a1);
 __int64 MindBtlInfo_Unknown5(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_e9af40(PSEUDO_X8, _QWORD);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
-__int64 GameRoutine_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
-__int64 GameRoutine_84edc0(_QWORD, _QWORD);
 __int64 UnitSkillList_84cc00(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -1622,9 +1619,9 @@ __int64 game_cmdbtl_MindBtlInfo_ClearSupportSkill_lambda1_Invoke(__int64 a1,
     *(_DWORD*)(v4 + 416) = v5 & 0xDFFFFFFF;
     if ((v5 & 0x10000000) == 0) {
       *(_DWORD*)(v4 + 416) = v5 & 0xCFFFFFFF | 0x10000000;
-      GameRoutine_6c51e0(v4);
+      game_6c51e0(v4);
       GameHr_6c6da0(v4);
-      result = GameRoutine_6c6ec0(v4);
+      result = game_6c6ec0(v4);
       *(_DWORD*)(v4 + 416) &= ~0x10000000u;
     }
   }

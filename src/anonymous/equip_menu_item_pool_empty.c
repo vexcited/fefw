@@ -5,7 +5,6 @@
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Util_1583180(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d32c0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1860650(_QWORD*);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);

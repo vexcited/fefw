@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e273d0(_QWORD);
-__int64 GameRoutine_e298c0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 extern __int64 (*GameData_1fe3850[])();
@@ -19,7 +17,6 @@ __int64
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d70e70(_QWORD, _QWORD, long double);
 __int64 EventDispos_d838e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e25200(_QWORD);
 __int64 GameRoutine_e26640(_QWORD);
 __int64 GlobalMapData_e25980_alt1(_QWORD) __asm__("GlobalMapData_e25980");
 __int64 GlobalMapData_e262e0_alt1(_QWORD) __asm__("GlobalMapData_e262e0");
@@ -307,7 +304,7 @@ __int64 GlobalMapData_e25100(__int64 a1)
   __int64 v10;
 
   v1 = (_QWORD*)(a1 + 208);
-  GameRoutine_e298c0(a1 + 200, *(_QWORD*)(a1 + 208));
+  GameHr_e298c0(a1 + 200, *(_QWORD*)(a1 + 208));
   *v1 = 0;
   v1[1] = 0;
   *(v1 - 1) = v1;
@@ -342,7 +339,7 @@ __int64 GlobalMapData_e25100(__int64 a1)
     } while (v4 != v3);
   }
   *(_QWORD*)(a1 + 232) = v3;
-  GameRoutine_e25200(a1);
+  GlobalMapData_e25200(a1);
   v10 = GlobalMapData_e25980_alt1(a1);
   GlobalMapData_e262e0_alt1(v10);
   return GameRoutine_e26640(a1);

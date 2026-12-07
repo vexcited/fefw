@@ -37,11 +37,9 @@ extern _UNKNOWN GameData_22356b8;
 extern __int64 GameData_2235e30;
 void __attribute__((noreturn)) GameRoutine_1050cb0(void);
 void __attribute__((noreturn)) GameRoutine_1063f60(_QWORD);
-__int64 GameRoutine_107add0(_QWORD, _QWORD);
 _QWORD* CharacterBuilder_1083bf0(_QWORD* result);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
 __int64 game_108cfd0(int);
-__int64 GameRoutine_1090b20(__int64, __int64);
 bool GameHr_109ec70(__int64, __int64);
 void __attribute__((noreturn)) GameRoutine_10b4ed0(void);
 __int64 GameHr_10ba5c0(__int64 result, float*);
@@ -50,7 +48,6 @@ void __attribute__((noreturn)) GameRoutine_10d6ee0(void);
 __int64 GameHr_10d7a40(__int64, __int64*);
 void __attribute__((noreturn)) GameRoutine_10d7f20(void);
 void __attribute__((noreturn)) GameRoutine_10da100(void);
-__int64 GameRoutine_10de5e0(__int64*, __int64);
 void __attribute__((noreturn)) GameRoutine_10e34d0(void);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
@@ -66,7 +63,6 @@ __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GameHr_610540(_QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -93,7 +89,6 @@ __int64 GameHr_a8c0c0(_QWORD);
 __int64 GameHr_bd3bc0(_QWORD, _QWORD);
 __int64 GameHr_bd6740(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 wld_bf25c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c34a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d28880(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_d48080(void);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
@@ -2241,7 +2236,7 @@ LABEL_78:
       else {
         v49 = v45 >> 1;
       }
-      GameRoutine_64dde0(v44, v48, v49);
+      SpineModel_64dde0(v44, v48, v49);
     }
     else if ((v45 & 1) != 0) {
       _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(

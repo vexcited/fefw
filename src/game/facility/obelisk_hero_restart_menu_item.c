@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -20,7 +19,7 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20660e0[8];
 extern char** msg_MessageManager_empty_text__ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 __int64 ObeliskHeroRestartMenuItem_Unknown55(__int64 a1);
 __int64 game_hub_f8a870(_QWORD, _QWORD);
 extern __int64 GameData_212efc0;

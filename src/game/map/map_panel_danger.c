@@ -31,10 +31,6 @@ __int64 CharacterController_d42d20_alt1(
 __int64 DangerCursorMeshData_Unknown4(_QWORD);
 __int64 GameHr_f155c0(_QWORD);
 __int64 game_map_f54fe0(_QWORD);
-__int64 GameRoutine_fcabb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
-__int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
 __int64 MapDrawConst_fcbcc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapPanelDanger_f14660_alt1(_QWORD,
                                    _QWORD) __asm__("MapPanelDanger_f14660");

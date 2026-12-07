@@ -8,7 +8,6 @@ __int64 GameHr_65c660(_QWORD, _QWORD);
 __int64 GameHr_714b20(void);
 __int64 GameHr_842b40(_QWORD, _QWORD);
 __int64 GameHr_95f930(_QWORD, _QWORD, __int64);
-__int64 GameRoutine_d541e0(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
         _QWORD, _QWORD);
@@ -646,7 +645,7 @@ __int64 HubUniqueNatives_ec6360()
   LABEL_8:
     (*(void (**)(__int64))(*v3 + v4))((__int64)v3);
   }
-  result = GameRoutine_d541e0(GameData_21f3d10);
+  result = Manager_d541e0(GameData_21f3d10);
   if (result != 0) {
     v6 = *(_QWORD*)(*(_QWORD*)(result + 120) + 24LL);
     v7 = *(_QWORD*)(v6 + 72);
@@ -2379,7 +2378,7 @@ __int64 HubUniqueNatives_1028b30(unsigned int a1)
   __int64 v3;
   __int128 v4;
 
-  result = GameRoutine_d541e0(*(_QWORD*)GameData_212dbb8[0]);
+  result = Manager_d541e0(*(_QWORD*)GameData_212dbb8[0]);
   if ((a1 & 0x80000000) == 0 && result != 0) {
     v3 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(result + 120) + 24LL) + 72LL);
     if (a1 <

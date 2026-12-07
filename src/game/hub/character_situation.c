@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f99780(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1ff8b28[])();
 extern __int64 (*game_hub_CharacterSituation_vtable[])();
@@ -16,8 +15,6 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6b7aa0(_QWORD);
-__int64 GameRoutine_f96ec0(__int64, _QWORD*, __int64, __int64, bool*);
-__int64 GameRoutine_f991e0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

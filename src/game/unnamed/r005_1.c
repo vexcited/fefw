@@ -18,8 +18,6 @@ __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 CmdBtlParty_e77060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e7c6f0(float);
-__int64 GameRoutine_e80e80(_QWORD, _QWORD);
 __int64 GameHr_eb62f0(_QWORD);
 __int64 CmdBtlUnit_e7c6f0(__int64, char, float);
 __int64 GameHr_e80e80(__int64, float*);

@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_10690a0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_combat_10901b0(PSEUDO_X8, float32x4_t*,
                                                     float);
 __int64* CharacterAnimator_1079d90(__int64, __int64);

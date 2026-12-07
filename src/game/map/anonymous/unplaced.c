@@ -26,11 +26,9 @@ __int64 EffectConst_961520(__int64*, __int64, __int64*, int, char, float,
                            float);
 __int64 GameHr_120c280(__int64 result, char);
 __int64 GameHr_120f3d0(_QWORD);
-__int64 GameRoutine_1226ec0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_12272a0(_QWORD, _QWORD);
 __int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameHr_14a1520(_QWORD, _QWORD);
-__int64 GameRoutine_14a3920(_QWORD, _QWORD);
 __int64 game_map_17cece0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
 _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
@@ -43,8 +41,6 @@ __int64 GameHr_6c6da0(_QWORD);
 __int64 game_6d5fc0(__int64, int*);
 __int64 GameHr_73a560(_QWORD);
 __int64 GameHr_73a7a0(_QWORD);
-__int64 GameRoutine_73f640(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_73f960(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_747a00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(

@@ -178,8 +178,6 @@ __int64 _Z24RegisterScriptDictionaryP15asIScriptEngine(__int64*);
 __int64 _Z17RegisterStdStringP15asIScriptEngine(_QWORD);
 __int64 _Z22RegisterStdStringUtilsP15asIScriptEngine(_QWORD);
 __int64 _Z21RegisterScriptWeakRefP15asIScriptEngine(_QWORD);
-__int64 GameRoutine_1bf1b0(_QWORD, _QWORD);
-__int64 GameRoutine_1c33f0(_QWORD);
 __int64 _ZN2as9allocatorIcE10deallocateEPcm(_QWORD, _QWORD);
 __int64 GameHr_263990(_QWORD);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
@@ -187,17 +185,11 @@ __int64 GameHr_5dfe30(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5dffd0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5dfff0(__int64, int, char);
 __int64 GameHr_5e8ba0(_QWORD, _QWORD);
-__int64 GameRoutine_5ebf80(void);
-__int64 GameRoutine_5ec100(__int64*, __int64);
-unsigned __int8* GameRoutine_5ec260(unsigned __int8* result, __int64, __int64,
-                                    __int64);
-__int64 GameRoutine_5ec400(__int64 result, __int64, __int64, __int64);
 __int64 GameRoutine_5ec8c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD, float);
 __int64 GameRoutine_5ecad0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD, float);
 __int64 nn_g3d_5fa6a0(_WORD*);
-__int64 GameRoutine_5fabe0(__int64 result, __int64, __int64, __int64);
 __int64 nn_g3d_5fb140(__int64, __int64);
 __int64 nn_g3d_5fbf30();
 __int64 _Z15GameStub_5fc180m(_QWORD);
@@ -212,15 +204,11 @@ __int64 _Z15GameStub_5fcb70v(_QWORD);
 __int64 GameRoutine_5fcb80(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5fcba0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5fcc00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5fd970(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_5fe240v(_QWORD);
 __int64 _Z15GameStub_5fe250m(_QWORD);
 __int64 _Z15GameStub_5fe260m(_QWORD);
-__int64 GameRoutine_5fe270(__int64, __int64, __int64);
 __int64 GameRoutine_5fe290(__int64 result, _QWORD*, int);
 __int64 _Z15GameStub_5fe2d0v(_QWORD);
-__int64 GameRoutine_5fe310(__int64, _QWORD*, __int64);
-__int64 GameRoutine_5fe3b0(__int64);
 __int64 _Z15GameStub_6035b0j(_QWORD);
 __int64 _Z15GameStub_6035c0j(_QWORD);
 __int64 _Z15GameStub_6035d0j(_QWORD);
@@ -251,7 +239,6 @@ __int64 GameHr_6069d0(void);
 __int64 GameHr_6069e0(void);
 __int64 GameHr_6069f0(void);
 __int64 GameHr_606a00(void);
-__int64 GameRoutine_606c30(__int64 result);
 __int64 GameRoutine_608240(_QWORD, _QWORD);
 __int64 GameRoutine_6082d0(_QWORD);
 __int64 GameRoutine_608380(_QWORD, _QWORD);
@@ -264,15 +251,9 @@ __int64 GameRoutine_616580(_QWORD, _QWORD);
 __int64 GameRoutine_6166c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6171c0(void);
 __int64 GameRoutine_617680(_QWORD, _QWORD);
-__int64 GameRoutine_6263d0(void);
-__int64 GameRoutine_626c40();
 __int64 GameHr_629ac0(_QWORD, _QWORD);
-__int64 GameRoutine_62c6a0(__int64 result, __int64, char);
-__int64 GameRoutine_62d600(_QWORD);
-__int64 GameRoutine_6308c0(_QWORD);
 __int64 free(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_655300(_QWORD);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -280,7 +261,7 @@ __int64 GameHr_617680(_QWORD* a1, _QWORD* a2);
 _BYTE* GameRoutine_5fe250_alt1(_BYTE* result) __asm__("_Z15GameStub_5fe250m");
 _BYTE* GameRoutine_5fe260_alt1(_BYTE* result) __asm__("_Z15GameStub_5fe260m");
 _QWORD* GameRoutine_5ebf80_alt1(_QWORD* result, __int64,
-                                _QWORD*) __asm__("GameRoutine_5ebf80");
+                                _QWORD*) __asm__("GameHr_5ebf80");
 _QWORD* GameRoutine_616580_alt1(_QWORD*,
                                 __int64*) __asm__("GameRoutine_616580");
 _QWORD* game_6166c0(__int64, __int64*, __int64, _QWORD**);
@@ -991,20 +972,19 @@ bool GameHr_5ecce0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v11;
   _QWORD v13[2];
 
-  v10 = GameRoutine_5ec100((__int64*)a1, a2);
+  v10 = GameHr_5ec100((__int64*)a1, a2);
   if (v10 - 1 < a5) {
     *(_QWORD*)(a1 + 16) = a3;
     *(_QWORD*)(a1 + 24) = a4;
-    GameRoutine_5ec260((unsigned __int8*)a1, a2, a3, a4);
+    GameHr_5ec260((unsigned __int8*)a1, a2, a3, a4);
     v13[0] = 0;
     v13[1] = 0;
     _Z15GameStub_5fc180m(v13);
     v13[0] = 0x1000000100LL;
     v11 = GameRoutine_5fc7e0(a2, v13);
-    GameRoutine_5ec400(a1, a2, a3,
-                       a4 + ((v11 + 255) & -v11) *
-                                *(unsigned __int8*)(a1 + 14) *
-                                *(unsigned __int8*)(a1 + 15));
+    GameHr_5ec400(a1, a2, a3,
+                  a4 + ((v11 + 255) & -v11) * *(unsigned __int8*)(a1 + 14) *
+                           *(unsigned __int8*)(a1 + 15));
   }
   return v10 <= a5;
 }
@@ -1610,7 +1590,7 @@ bool GameHr_5fad20(unsigned __int8* a1, __int64 a2, __int64 a3, __int64 a4,
   if (v14 - 1 < a5) {
     *(_QWORD*)(v13 + 48) = a3;
     *(_QWORD*)(v13 + 56) = a4;
-    GameRoutine_5fabe0(v13, a2, a3, a4);
+    GameHr_5fabe0(v13, a2, a3, a4);
   }
   return v14 <= a5;
 }
@@ -3334,7 +3314,7 @@ __int64 GameHr_5fd940(__int64 a1, __int64 a2, __int64 a3, float a4, float a5,
   *(float*)&v8[1] = a5;
   *(float*)&v8[2] = a6;
   *(float*)&v8[3] = a7;
-  return GameRoutine_5fd970(a1, a2, v8, a3);
+  return GameHr_5fd970(a1, a2, v8, a3);
 }
 
 __int64 GameHr_5fd970(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4)
@@ -3837,7 +3817,7 @@ __int64 GameHr_603cd0(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4)
   }
   else {
     v16 = (_QWORD*)v4[4];
-    GameRoutine_5fe310((__int64)v16, a2, (__int64)v39_.v39);
+    GameHr_5fe310((__int64)v16, a2, (__int64)v39_.v39);
     v4[6] = (__int64)v16;
     result = GameData_21a4160(*v16);
     v14 = result;
@@ -3959,7 +3939,7 @@ __int64 GameHr_603fb0(__int64 a1)
   v1 = *(_QWORD*)(a1 + 40);
   result = *(_QWORD*)(v1 + 48);
   if (result == *(_QWORD*)(v1 + 32)) {
-    result = GameRoutine_5fe3b0(result);
+    result = GameHr_5fe3b0(result);
   }
   *(_QWORD*)(v1 + 48) = 0;
   return result;
@@ -5321,7 +5301,7 @@ LABEL_32:
   *(_DWORD*)(*(_QWORD*)(v2 + 16) + 5216LL) +=
       (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v21 + 40LL))(v21, v22 - v12);
   (void)*(volatile char*)(*(_QWORD*)(v2 + 16) + 4785);
-  GameRoutine_606c30(v10);
+  GameHr_606c30(v10);
   v23 = *(_QWORD*)(v2 + 16);
   (**(void (***)(__int64))v10)(v10);
   v24 = (v2 - *(_QWORD*)(v23 + 5000)) / 0x29E0uLL;
@@ -6108,7 +6088,7 @@ __int64 GameHr_615f60(__int64 a1, __int64 a2)
     GameRoutine_5fe250_alt1((_BYTE*)(a1 + 112)),
         v9 = COERCE_AS(__typeof__(v9),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_5fe270(a1 + 112, v10, v18),
+    GameHr_5fe270(a1 + 112, v10, v18),
         v9 = COERCE_AS(__typeof__(v9),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     GameRoutine_5fe260_alt1((_BYTE*)(a1 + 112)),
@@ -6194,7 +6174,7 @@ __int64 GameHr_616200(__int64 a1, __int64 a2)
           }
           _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*v7 + v20, v19);
         }
-        GameRoutine_5fe270(a1 + 112, v16, v23);
+        GameHr_5fe270(a1 + 112, v16, v23);
         v10 = a1 + 112;
         v25 = -1;
         v11 = v16;

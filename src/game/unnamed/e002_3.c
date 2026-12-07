@@ -7,14 +7,10 @@ extern __int64* GameData_212ce90[3];
 extern _QWORD GameData_212d330;
 extern __int64 GameData_21ca310;
 extern __int64 GameData_21caab0;
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game8UnitPool8GetFirstERKNS_9ForceMaskE(_QWORD);
-__int64 GameRoutine_764060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7645e0(void);
-__int64 GameRoutine_7e74e0(_QWORD);
 __int64 _ZN4game8HasSkillERKNS_4Unit9SkillListERKNS_8SkillKeyE(_QWORD, _QWORD);
 __int64 GameHr_975940(_QWORD, _QWORD);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(

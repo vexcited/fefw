@@ -137,7 +137,6 @@ __int64 game_11ebf80(_QWORD);
 __int64 game_120f710(_QWORD);
 __int64 GameHr_1235780(_QWORD, _QWORD, _QWORD);
 __int64 game_unnamed_17e6ef0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19449a0(_QWORD, _QWORD);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os17ConvertToTimeSpanENS0_4TickE_plt(_QWORD);
@@ -199,7 +198,6 @@ __int64 MapUtil_757430(__int64);
 __int64 GameHr_75d120(_QWORD, _QWORD);
 __int64 Situation_7659e0(_QWORD, _QWORD);
 __int64 game_map_769f40(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_76bcd0(float);
 __int64 ITarget_773180(__int64);
 __int64 ITarget_773300(_QWORD);
 __int64 BattleInfo_7905d0(_QWORD, _QWORD, _QWORD);
@@ -217,14 +215,9 @@ __int64
 _ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm16ELm8EEENS_9allocatorIS3_EEED2B8nn210108Ev();
 __int64 GameHr_7aac70(__int64, int);
 __int64 ProcMapSeqBattle_7b6760(__int64);
-__int64 GameRoutine_7b68c0(void);
 __int64 ProcMapSeqBattle_7b6b80(__int64);
-__int64 GameRoutine_7b6ce0(void);
 __int64 GameRoutine_7bc360();
 __int64 Camera_7c0260(_QWORD, _QWORD);
-__int64 GameRoutine_7cb980(_QWORD);
-__int64 GameRoutine_7d1920(_QWORD, _QWORD);
-__int64 GameRoutine_7d2180(_QWORD);
 __int64 _Z15GameStub_7d61c0m();
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(

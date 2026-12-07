@@ -5,14 +5,10 @@
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 GameHr_1015560(_QWORD);
 __int64 GameHr_133f1d0(_QWORD);
-__int64 GameRoutine_136a7b0(_QWORD, _QWORD);
-__int64 GameRoutine_155ea30(_QWORD);
 __int64 game_menu_16dcd30(__int64, __int64, _QWORD*, __int64);
 __int64 BasicMenuCursor_16ddaa0(__int64 result, int);
 __int64 GameRoutine_1713a00(_QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_657a50(_QWORD, _QWORD);
 __int64 GuideBaseMenu_Unknown139(__int64, __int64*);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8,
@@ -90,7 +86,6 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_1713820(_QWORD, _QWORD, long double);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 game_821090(_QWORD);
@@ -173,7 +168,6 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212d690;
 void game_156c5d0(__int64, __int64, char);
 void game_156c910(__int64 result, const char*, int, ...);
-void GameRoutine_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void LayoutAccessor_1562060_alt2(__int64*, const char*,
                                  const char*) __asm__("LayoutAccessor_1562060");
 void ui_LayoutAccessor_SetTextBoxString(__int64*, const char*, __int64);
@@ -1348,7 +1342,7 @@ __int64 ProcGuideMenu_Destructor(_QWORD* a1)
   v3 = a1[147];
   if (v3 != 0) {
     if ((*(_WORD*)(v3 + 136) & 1) == 0) {
-      GameRoutine_657a50(v3, 1);
+      ProcInst_657a50(v3, 1);
     }
     a1[147] = 0;
   }
@@ -1401,7 +1395,7 @@ __int64 ProcGuideMenu_DeletingDestructor(_QWORD* a1)
   v3 = a1[147];
   if (v3 != 0) {
     if ((*(_WORD*)(v3 + 136) & 1) == 0) {
-      GameRoutine_657a50(v3, 1);
+      ProcInst_657a50(v3, 1);
     }
     a1[147] = 0;
   }
@@ -1811,7 +1805,7 @@ __int64 ProcGuideMenu_Unknown88(__int64 result)
             v24 = v23;
             v25 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v5, "T_TurnNum_00");
             if (v25 != nullptr) {
-              GameRoutine_190a0c0(&v56_.v56, (__int64)v55, &v54, v25, v25[27]);
+              ui_text_190a0c0(&v56_.v56, (__int64)v55, &v54, v25, v25[27]);
               v26 = v55[0];
               v27 = v55[1];
             }
@@ -1829,7 +1823,7 @@ __int64 ProcGuideMenu_Unknown88(__int64 result)
             v30 = v29;
             v31 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v5, "T_TurnNum_01");
             if (v31 != nullptr) {
-              GameRoutine_190a0c0(&v56_.v56, (__int64)v55, &v54, v31, v31[27]);
+              ui_text_190a0c0(&v56_.v56, (__int64)v55, &v54, v31, v31[27]);
               v32 = v55[0];
               v33 = v55[1];
             }

@@ -8,7 +8,6 @@ __int64 Actor_101e80_alt1(_QWORD, _QWORD) __asm__("Actor_101e80");
 __int64 Actor_102150_alt1(_QWORD, _QWORD, _QWORD,
                           _QWORD) __asm__("Actor_102150");
 __int64 Crc32List_11e6a0(_QWORD, _QWORD);
-__int64 GameRoutine_101a70(__int64);
 __int64 _ZN3snd4FadeaSERKS0_(_QWORD, _QWORD);
 __int64 _Z15GameStub_119040v(_QWORD);
 __int64 _Z15GameStub_119060v(_QWORD, _QWORD, _QWORD);
@@ -151,7 +150,7 @@ __int64 Actor_Destructor_101a70(__int64 a1)
 
 void Actor_DeletingDestructor_101be0(__int64 a1)
 {
-  GameRoutine_101a70(a1 - 5592);
+  Actor_Destructor_101a70(a1 - 5592);
   _ZdlPvm((void*)(a1 - 5592), 0x1688u);
 }
 

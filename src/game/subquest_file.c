@@ -5,7 +5,6 @@
 __int64 _ZN4game8DataFileINS_12SubquestDataES1_E12AddShortHashEjPS1_(_QWORD,
                                                                      _QWORD,
                                                                      _QWORD);
-__int64 GameRoutine_66bfc0(_QWORD);
 __int64 game_HashString(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21ca048;

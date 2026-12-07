@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1b00(_QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 _QWORD* DungeonRouteReport_f604e0(_QWORD* result);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
@@ -35,8 +34,7 @@ long double DungeonRouteReport_f60e40(__int64 a1);
 __int64* DungeonRouteReport_f62340(__int64* result, __int64* a2, __int64* a3,
                                    __int64* a4, __int64* a5);
 __int64 DungeonRouteReport_f62800(__int64 result);
-__int64 GameRoutine_14a1b00_alt1(__int64*,
-                                 float) __asm__("GameRoutine_14a1b00");
+__int64 GameRoutine_14a1b00_alt1(__int64*, float) __asm__("game_14a1b00");
 bool nn_g3d_5eb5c0(__int64, float32x4_t*);
 extern __int128 GameData_1a83610;
 extern __int64* GameData_212d458[7];
@@ -172,7 +170,7 @@ _QWORD* DungeonRouteReport_f604e0(_QWORD* result)
         }
         result = *(_QWORD**)(v6 + 8);
       }
-      result = (_QWORD*)GameRoutine_14a1b00(result, 0.0);
+      result = (_QWORD*)game_14a1b00(result, 0.0);
     LABEL_5:
       *(_QWORD*)(v5 + 80) = 0;
       v2 = v3[1];

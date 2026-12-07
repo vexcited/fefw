@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_58c910(__int64, _BYTE*, __int64);
-__int64 GameRoutine_5fdf40(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Pane_58f460(__int64 result, __int64, __int64);
 extern __int64 (*nn_ui2d_Scissor_vtable[])();
 __int64 Scissor_597560(_QWORD* a1, _BYTE* a2, __int64 a3);

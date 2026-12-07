@@ -2,17 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_19089c0(PSEUDO_X8, __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_1908c60(PSEUDO_X8, __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_1908f00(PSEUDO_X8, __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_19091a0(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void TextTagProcessor_19089c0(PSEUDO_X8, __int64,
+                                                         __int64);
+__attribute__((swiftcall)) void TextTagProcessor_1908c60(PSEUDO_X8, __int64,
+                                                         __int64);
+__attribute__((swiftcall)) void TextTagProcessor_1908f00(PSEUDO_X8, __int64,
+                                                         __int64);
+__attribute__((swiftcall)) void TextTagProcessor_19091a0(PSEUDO_X8, __int64,
+                                                         __int64);
 __int64 _Z16GameStub_1905b00v();
 __int64 GameHr_1905b10();
-__int64 GameRoutine_1905b70();
 __int64 _Z16GameStub_1905b80v();
 __int64 ui_text_19083e0(__int64, unsigned __int64, unsigned __int64, __int64,
                         __int64, __int64);

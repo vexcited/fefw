@@ -19,7 +19,6 @@ extern __int64 GameData_22594f8;
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj35EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 extern __int64 GameData_2259528;
-__int64 GameRoutine_15e1310();
 __int64 game_gameui_15e12f4()
 {
   return GameHr_2b0(
@@ -47,7 +46,7 @@ void game_gameui_15e1310(__int64* a1)
 
 __int64 game_gameui_15e51c4()
 {
-  return GameHr_2b0((__int64)GameRoutine_15e1310, (__int64)&GameData_2259528,
+  return GameHr_2b0((__int64)game_gameui_15e1310, (__int64)&GameData_2259528,
                     (__int64)&GameData_1f50948);
 }
 

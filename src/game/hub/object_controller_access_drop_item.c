@@ -5,7 +5,6 @@
 __attribute__((swiftcall)) void Manager_d9b810(PSEUDO_X8, __int64, __int64,
                                                __int64, __int64, unsigned int);
 __int64 game_989ea0(__int64 result, int, __int64);
-__int64 GameRoutine_dbc2c0(_QWORD*, __int64);
 __int64 ProcHubSeqEnter_918ce0(__int64*, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

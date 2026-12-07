@@ -6,7 +6,6 @@ __int64 AssetTableFile_7e9d00(_QWORD, _QWORD, _QWORD);
 __int64 CharacterAppearance_10735d0(_QWORD);
 __int64 game_character_CharacterAppearance_Setup(unsigned __int64, char**);
 __int64 GameHr_10784f0(__int64, int, __int64);
-__int64 GameRoutine_108f600(_QWORD, _QWORD, _QWORD);
 __int64 TrickEntity_7d1480(_QWORD, long double);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
@@ -305,8 +304,9 @@ LABEL_12:
 __int64 game_combat_CombatGameUnit_CreateInvisibleMan_lambda0_Invoke(__int64 a1,
                                                                      _QWORD* a2)
 {
-  return GameRoutine_108f600(*a2, *(unsigned int*)(*(_QWORD*)(a1 + 8) + 84LL),
-                             *(unsigned int*)(*(_QWORD*)(a1 + 8) + 88LL));
+  return CombatGameUnit_108f600(*a2,
+                                *(unsigned int*)(*(_QWORD*)(a1 + 8) + 84LL),
+                                *(unsigned int*)(*(_QWORD*)(a1 + 8) + 88LL));
 }
 
 _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
@@ -475,8 +475,9 @@ LABEL_26:
 __int64 game_combat_CombatGameUnit_CreateIshPhantom_lambda0_Invoke(__int64 a1,
                                                                    _QWORD* a2)
 {
-  return GameRoutine_108f600(*a2, *(unsigned int*)(*(_QWORD*)(a1 + 8) + 84LL),
-                             *(unsigned int*)(*(_QWORD*)(a1 + 8) + 88LL));
+  return CombatGameUnit_108f600(*a2,
+                                *(unsigned int*)(*(_QWORD*)(a1 + 8) + 84LL),
+                                *(unsigned int*)(*(_QWORD*)(a1 + 8) + 88LL));
 }
 
 #pragma GCC visibility pop

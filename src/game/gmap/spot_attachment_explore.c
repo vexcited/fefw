@@ -3,9 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_13261c0(_QWORD);
-__int64 GameRoutine_135c2e0(void);
-__int64 GameRoutine_151a420();
-__int64 GameRoutine_8924a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 atoi(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -504,7 +501,7 @@ __int64 SpotAttachmentExplore_Unknown30(__int64 a1)
   int v11;
 
   v1 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 264LL))(a1);
-  v2 = GameRoutine_151a420();
+  v2 = SpotAttachmentExplore_151a420();
   v3 = *(unsigned __int8*)(v1 + 50);
   if (v3 >= 3) {
     if (v3 >= 5) {

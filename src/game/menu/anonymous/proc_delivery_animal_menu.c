@@ -5,14 +5,12 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_171e560(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
 __int64 game_menu_AnimalPoolMenu_OnInit(__int64*);
-__int64 GameRoutine_1862ec0(_QWORD, _QWORD);
 __int64 GameHr_19efcc0(_QWORD, _QWORD);
 __int64 GameHr_1a06b90(_QWORD, _QWORD, _QWORD);
 __int64
@@ -340,7 +338,7 @@ LABEL_39:
 __int64 ProcDeliveryAnimalMenu_Unknown84(__int64 a1)
 {
   game_menu_AnimalPoolMenu_OnInit((__int64*)a1);
-  return GameRoutine_1562cf0(a1 + 848, "Menu_Quest");
+  return LayoutAccessor_1562cf0(a1 + 848, "Menu_Quest");
 }
 
 __int64 ProcDeliveryAnimalMenu_Unknown85(__int64 a1)

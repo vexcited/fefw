@@ -13,15 +13,10 @@ __int64 GameHr_6d36d0(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_7ea0c0(_QWORD);
-__int64 GameRoutine_7ea800(_QWORD);
-__int64 GameRoutine_7ebae0(_QWORD);
-__int64 GameRoutine_7ec000(_QWORD);
-__int64 GameRoutine_7f26a0(_QWORD);
 __int64 GameRoutine_7f2ec0_alt2(__int64*,
-                                __int64) __asm__("GameRoutine_7f2ec0");
+                                __int64) __asm__("ConditionMap_7f2ec0");
 __int64 GameRoutine_7f2ec0_alt1(__int64*,
-                                __int64) __asm__("GameRoutine_7f2ec0");
+                                __int64) __asm__("ConditionMap_7f2ec0");
 __int64 GameHr_96de20(void);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_FlagCondition_Append(_QWORD, _QWORD);
@@ -2512,7 +2507,7 @@ LABEL_28:
       v35 = result;
       v41 = 0;
     LABEL_100:
-      GameRoutine_7ec000(v41);
+      ConditionMap_7ec000(v41);
       return v35;
     case 1598310730:
       v23 = *(_QWORD*)(GameData_21c99c0 + 96);
@@ -2575,7 +2570,7 @@ LABEL_28:
       v35 = result;
       v36 = 0;
     LABEL_82:
-      GameRoutine_7ea800(v36);
+      ConditionMap_7ea800(v36);
       return v35;
     case 1598310736:
       v14 = *(_QWORD*)(GameData_21c99c8 + 96);
@@ -2689,7 +2684,7 @@ __int64 AssetTableFile_7e95e0(__int64 a1, __int64 a2, unsigned int a3)
 
   if (a2 != 0) {
     AssetTableFile_7eae80(a2, a3);
-    GameRoutine_7ebae0(GameData_21c96d8);
+    game_anonymous_ConditionMap_Add_7ebae0(GameData_21c96d8);
     if (GameData_21d9be8 != 0) {
       v5 = *(_QWORD*)(GameData_21d9d00 + 8 * (GameData_21d9be8 & 0xFFF));
       if (v5 != 0) {

@@ -39,7 +39,6 @@ __int64 game_facility_IndividualMenu_CreateFirstReminderDialog_lambda1_Invoke(
 __int64 game_facility_IndividualMenu_Run_lambda0_Invoke_1937550(__int64 a1);
 __int64 game_facility_IndividualMenu_Run_lambda0_Invoke_19376d0(__int64 a1);
 __int64 game_facility_IndividualMenu_Run_lambda2_Invoke();
-__int64 GameRoutine_12dd710(_QWORD);
 __int64 GameHr_12dd7e0(void);
 __int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -60,7 +59,8 @@ void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void Dir_70ea50(PSEUDO_X8, __int16* result, __int64);
-__int64 (***GameRoutine_1933ba0(__int64, signed int, __int64, __int64))();
+__int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
+    __int64, signed int, __int64, __int64))();
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_946c20(int);
 __int64 GameRoutine_17b8f40_alt1(__int64, char) __asm__("GameHr_17b8f40");
@@ -1281,7 +1281,8 @@ __int64 game_facility_IndividualMenu_Run_lambda0_Invoke(__int64 a1, __int64 a2)
     v12_.v14 = &v12_.v12;
     v15_.v17 = &v15_.v15;
     v12_.v12 = GameData_2118398;
-    GameRoutine_1933ba0(v5, v6, (__int64)&v15_.v15, (__int64)&v12_.v12);
+    game_facility_IndividualMenu_CreateFirstReminderDialog(
+        v5, v6, (__int64)&v15_.v15, (__int64)&v12_.v12);
     if (v12_.v14 == &v12_.v12) {
       v10 = 4;
     }

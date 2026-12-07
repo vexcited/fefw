@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ffed80(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_zview_CharacterCollisionObstacle_vtable[])();
@@ -11,7 +10,7 @@ __n128 CharacterCollisionObstacle_Destructor_alt1(_QWORD* a1) __asm__(
     "CharacterCollisionObstacle_Destructor");
 __n128 CharacterCollisionObstacle_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "CharacterCollisionObstacle_DeletingDestructor");
-__int64 GameRoutine_ffed80_alt1(__int64) __asm__("GameRoutine_ffed80");
+__int64 GameRoutine_ffed80_alt1(__int64) __asm__("game_zview_ffed80");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 _QWORD* CharacterCollisionObstacle_Destructor(_QWORD* result);

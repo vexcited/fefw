@@ -18,8 +18,6 @@ __int64 game_facility_15e7650(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_16ee520(_QWORD);
 __int64 GameHr_16ef210(_QWORD, _QWORD);
-__int64 GameRoutine_1789cf0(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_94af40(_QWORD);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
 __int64

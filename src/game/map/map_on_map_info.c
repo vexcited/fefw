@@ -6,17 +6,13 @@
 
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 LayoutAccessor_155ea30(_QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
-__int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15fbc40(__int64, __int64);
 __int64 game_15fc820(_QWORD, _QWORD);
-__int64 GameRoutine_15ffb10(__int64);
 __int64 GameHr_16030a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 Pane_58dee0(_QWORD, _QWORD);
@@ -41,7 +37,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gameui_MenuAnimator_instance_;
 void __attribute__((noreturn)) GameRoutine_1601ed0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 MapOnMapInfo_Destructor(_QWORD* a1);
@@ -82,14 +78,13 @@ __int64 game_map_MapOnMapInfo_Info_SetBattleFactor_lambda2_Invoke_1602b10(
 _QWORD* game_map_MapOnMapInfo_Info_SetStatusIcon_lambda1_Invoke(__int64 a1,
                                                                 _DWORD* a2);
 _QWORD* ui_LayoutAccessor_Setup_155dda0(_QWORD*, _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_1366bd0(PSEUDO_X8, __int64, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
+                                             __int64);
 __int64 AssetTableFile_7e74e0(_QWORD);
 __int64 GameHr_15fc1d0(_QWORD, _QWORD);
 __int64 game_15fc3b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_15fc630(_QWORD);
 __int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6c2b50(__int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
@@ -2606,7 +2601,7 @@ __int64 MapOnMapInfo_16012a0(__int64 a1)
     v6 = game_util_Format("L_UnitInfo%03d", v2);
     v7 = strlen(v6);
     if (v7 >= 0xFFFFFFFFFFFFFFF7LL) {
-      GameRoutine_60a1d0();
+      String_60a1d0();
     }
     v8 = v7;
     if (v7 >= 0x17) {
@@ -2637,7 +2632,7 @@ __int64 MapOnMapInfo_16012a0(__int64 a1)
     else {
       v11 = (char*)v57 + 1;
     }
-    v12 = (__int64*)GameRoutine_155fbe0(a1 + 40, v11);
+    v12 = (__int64*)LayoutAccessor_155fbe0(a1 + 40, v11);
     if ((LayoutAccessor_155ea30(v12) & 1) == 0) {
       goto LABEL_36;
     }
@@ -2983,7 +2978,7 @@ __int64 MapOnMapInfo_16017e0(__int64 result, __int64 a2)
       if (v18 == 391680) {
         v27 = result;
         v28 = a2;
-        GameRoutine_15ffb10(result);
+        MapOnMapInfo_15ffb10(result);
         a2 = v28;
         v26 = v27;
         v13 = v2 + 2448LL * *(int*)(v27 + 391840) - 2448;
@@ -2993,7 +2988,7 @@ __int64 MapOnMapInfo_16017e0(__int64 result, __int64 a2)
     v26 = result;
     v13 = result - v15;
   LABEL_50:
-    GameRoutine_15fbc40(v13, a2);
+    MapOnMapInfo_15fbc40(v13, a2);
     result = v26;
     return game_15fc820(v13, result + 391856);
   }
@@ -3022,7 +3017,7 @@ __int64 MapOnMapInfo_Unknown4(__int64 result)
       LABEL_37:
         v13 = result;
         sprintf(v15, "%s%s", "Alpha", "Out");
-        v14 = GameRoutine_156af20(v3, 4, 1, v13 + 40, 0, v15);
+        v14 = ProcTransitionAnim_156af20(v3, 4, 1, v13 + 40, 0, v15);
         result = v13;
       LABEL_39:
         *(_QWORD*)(result + 152) = v14;
@@ -3074,7 +3069,7 @@ __int64 MapOnMapInfo_1601bf0(__int64 result)
       LABEL_37:
         v13 = result;
         sprintf(v15, "%s%s", "Alpha", "Out");
-        v14 = GameRoutine_156af20(v3, 4, 1, v13 + 40, 0, v15);
+        v14 = ProcTransitionAnim_156af20(v3, 4, 1, v13 + 40, 0, v15);
         result = v13;
       LABEL_39:
         *(_QWORD*)(result + 152) = v14;
@@ -3126,7 +3121,7 @@ __int64 MapOnMapInfo_1601d20(__int64 result)
       LABEL_37:
         v13 = result;
         sprintf(v15, "%s%s", "Alpha", "Out");
-        v14 = GameRoutine_156af20(v3, 4, 1, v13 + 32, 0, v15);
+        v14 = ProcTransitionAnim_156af20(v3, 4, 1, v13 + 32, 0, v15);
         result = v13;
       LABEL_39:
         *(_QWORD*)(result + 144) = v14;

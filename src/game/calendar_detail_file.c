@@ -2,12 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_12d65a0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_12c7260(unsigned __int64 result);
 unsigned __int64 CalendarDetailFile_Unknown4_alt1(__int64 a1) __asm__(
     "CalendarDetailFile_Unknown4");
 unsigned __int64 CalendarDetailFile_12c8890_alt1(__int64 a1) __asm__(

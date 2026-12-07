@@ -25,7 +25,6 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPartsLayout(_QWORD, _QWORD);
-bool GameRoutine_159e890(__int64, char, __int64);
 extern __int64 (*GameData_205ac78[])();
 extern __int64 (*GameData_205acf8[])();
 extern __int64 (*game_menu_ItemUnitMenu_vtable[])();

@@ -9,8 +9,6 @@ __int64 GameHr_5e80f0(__int64 result, __int64);
 extern __int128 GameData_1a837f0;
 extern int* GameData_2136530;
 float powf(float, float);
-float32x4_t* GameRoutine_5f80f0(float32x4_t* result, float32x4_t*, float,
-                                double, double, double, double, double);
 int8x16_t* SkeletalAnimObj_5f7910(int8x16_t* result, unsigned int, float32x4_t,
                                   float);
 __int64 nn_g3d_5e9ce0(__int64 a1, __int64 a2);
@@ -162,7 +160,7 @@ void nn_g3d_5f3c30(__int64 a1, __int64 a2, float32x4_t* a3, int a4, float a5,
   float v25;
 
   v12 = (float32x4_t*)(a2 + 80LL * a4);
-  GameRoutine_5f80f0(v12, a3, a5, a6, a7, a8, a9, a10);
+  nn_g3d_5f80f0(v12, a3, a5, a6, a7, a8, a9, a10);
   if ((*(_BYTE*)(a1 + 12) & 1) != 0) {
     v25 = powf(LANES128(*(a3)).n128_f32[1], a5);
     v24 = powf(LANES128(*(a3)).n128_f32[2], a5);

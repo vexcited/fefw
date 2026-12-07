@@ -7,7 +7,6 @@
 __int64 GameHr_e40be0(_QWORD, _QWORD);
 __int64 LegionStackMoveTo_Unknown4(__int64 a1);
 bool LegionStackMoveTo_Unknown5(__int64 a1);
-void GameRoutine_e3f8b0(_QWORD*, double, double, double, double);
 void LegionStackMoveTo_Unknown2(__int64 a1, double a2, double a3, double a4,
                                 double a5);
 void game_combat_e3f8b0(_QWORD*);

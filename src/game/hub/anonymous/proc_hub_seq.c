@@ -69,13 +69,11 @@ __int64 GameHr_d6de80(__int64);
 __int64 GameHr_d791f0(_QWORD*);
 __int64 game_hub_d799f0(__int64);
 __int64 _ZN4game9SingletonINS_3hub9UIManagerELb0EE10InitializeEv(void);
-__int64 GameRoutine_d88a40(__int64 result);
 __int64 GameHr_d8b300(_QWORD);
 __int64 _ZN4game9SingletonINS_3hub5InputELb0EE10InitializeEv(void);
 __int64 GameHr_d97ff0(_QWORD);
 __int64 game_hub_d98820(_QWORD, _QWORD);
 __int64 game_hub_d99d20(_QWORD);
-__int64 GameRoutine_db2560(_QWORD, _QWORD);
 __int64 _ZN4game9SingletonINS_3hub13LocatorDisposELb0EE10InitializeEv(void);
 __int64 GameHr_dbd780(_QWORD);
 __int64 _ZN4game9SingletonINS_3hub9ReadWriteELb0EE10InitializeEv(void);
@@ -278,9 +276,6 @@ __int64 GameHr_1366820(__int64 result);
 __int64 game_14a0820(_QWORD*);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 game_hub_cb7320(_QWORD*, __int64, __int64, __int64, __int64, __int64);
-__int64 GameRoutine_cded70(__int64);
-__int64 GameRoutine_d6ef90(__int64 result);
-__int64 GameRoutine_d85ce0(__int64);
 __int64 game_hub_anonymous_d8b3a0();
 __int64 GameHr_d96be0(__int64 result);
 __int64 game_hub_dfa040(_QWORD*);
@@ -1783,7 +1778,7 @@ __int64 ProcHubSeq_d87be0(__int64 a1)
                 v12 = DungeonController_f5ee40(v10), v4 = (_BYTE*)v11,
                 (v12 & 1) == 0) ||
            (v15_.v15 = 20, strcpy(v15_.v16, "HugeMemory"),
-            (GameRoutine_db2560(v4, &v15_.v15) & 1) != 0)) {
+            (LocatorDispos_db2560(v4, &v15_.v15) & 1) != 0)) {
     v13 = 1;
   }
   else {
@@ -2827,7 +2822,7 @@ __int64 ProcHubSeq_Destructor(__int64 a1)
 
   *(_QWORD*)a1 = game_hub_anonymous_ProcHubSeq_vtable;
   *(_QWORD*)(a1 + 208) = GameData_1fde1f0;
-  v2 = GameRoutine_d88a40(a1);
+  v2 = ProcHubSeq_d88a40(a1);
   GameHr_f2aa60(v2);
   if ((*(_BYTE*)(a1 + 456) & 1) != 0) {
     v3 = *(_QWORD*)(a1 + 472);

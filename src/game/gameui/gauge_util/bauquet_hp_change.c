@@ -4,12 +4,7 @@
 
 _DWORD* GameHr_174d4c0(__int64, __int64, int);
 _QWORD* RelianceExpChange_174e380(_QWORD*, _QWORD*, _QWORD*, _QWORD*);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_15636c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_1752580(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);

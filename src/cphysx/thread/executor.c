@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_14a06a0(__int64, float);
-__int64 GameRoutine_19449a0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_ClearThreadCache(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_ClearLightEvent(_QWORD);

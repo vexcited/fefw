@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -99,12 +98,12 @@ __int64 ProcModeSelect_Destructor(__int64 a1)
   __int64 v5;
 
   *(_QWORD*)a1 = game_anonymous_ProcModeSelect_vtable;
-  GameRoutine_155e140(a1 + 176);
+  LayoutAccessor_155e140(a1 + 176);
   v2 = *(_QWORD*)(a1 + 160);
   if (v2 != 0) {
     *(_BYTE*)(v2 + 2376) = 1;
   }
-  GameRoutine_155e140(a1 + 176);
+  LayoutAccessor_155e140(a1 + 176);
   v3 = *(_QWORD*)(a1 + 272);
   if (v3 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

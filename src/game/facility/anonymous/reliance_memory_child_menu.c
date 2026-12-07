@@ -6,18 +6,10 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 game_10140c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_1562f00(_QWORD, _QWORD);
-__int64 GameRoutine_1563030(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 ui_game_15740c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Util_157d6f0(_QWORD, _QWORD);
 __int64 game_gameui_1593d90(_QWORD, _QWORD);
-__int64 GameRoutine_15e0120(_QWORD);
-__int64 GameRoutine_15e0200(_QWORD);
-__int64 GameRoutine_15e04f0(_QWORD);
 __int64 GameHr_1789a00(_QWORD);
 __int64 GameHr_19577f0(_QWORD, _QWORD);
 __int64 GameHr_1957ca0(_QWORD, _QWORD);
@@ -30,7 +22,6 @@ __int64
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_a4da40(_QWORD, _QWORD);
 __int64 TimelineFile_890160(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -59,7 +50,6 @@ extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e030[4];
 extern __int64* msg_MessageManager_instance__ptr[2];
-struct PseudoSret GameRoutine_1560070(_QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 RelianceMemoryChildMenu_Unknown84(__int64 a1);
@@ -489,9 +479,9 @@ __int64 RelianceMemoryChildMenu_Unknown88(__int64 a1)
   }
   (*(void (**)(__int64))(*(_QWORD*)v3 + 440LL))(v3);
   v4 = *(_BYTE*)(v3 + 160);
-  GameRoutine_15e0120(v13);
+  UnitUtil_15e0120(v13);
   if ((v4 & 1) == 0) {
-    GameRoutine_15e0200(v13);
+    UnitUtil_15e0200(v13);
   }
   ui_LayoutAccessor_SetPaneVisible(a1 + 848, "Face01", 0);
   v5 = ui_LayoutAccessor_FindPane(a1 + 848, "Face01");
@@ -509,10 +499,10 @@ __int64 RelianceMemoryChildMenu_Unknown88(__int64 a1)
   v14[3] = *(_QWORD*)GameData_212fcd8;
   game_10140c0(v8, v6, 0, &v11_.v11, v14);
   LayoutAccessor_1562cf0(a1 + 848, "Face_Default");
-  v9 = GameRoutine_155fbe0(a1 + 848, "L_Reliance");
+  v9 = LayoutAccessor_155fbe0(a1 + 848, "L_Reliance");
   Util_157d6f0(v9, v3 + 104);
   GameRoutine_19eaf50(a1);
-  return GameRoutine_15e04f0(v13);
+  return UnitUtil_15e04f0(v13);
 }
 
 __int64 RelianceMemoryChildMenu_Unknown100(__int64 a1)

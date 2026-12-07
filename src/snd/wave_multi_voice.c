@@ -7,7 +7,6 @@ _QWORD* WaveMultiStreamPlayer_180ae0(_QWORD* result, int, unsigned int,
                                      unsigned int, __int64);
 __int64 Crc32List_11ec20(_QWORD, _QWORD, _QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
-__int64 GameRoutine_145700(_QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle4castINS_21WaveMultiStreamPlayerEEEPT_v(_QWORD);
 __int64 GameHr_f7060(_QWORD);
 __int64 WaveMultiStreamPlayer_1804a0(__int64);
@@ -30,7 +29,6 @@ __int64 snd_WaveMultiStreamPlayer_setVariable(_QWORD, _QWORD, _QWORD, float);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 snd_fnd_WeakHandle_reset(_QWORD);
-double GameRoutine_1809e0(__int64, int);
 extern __int64* GameData_2134c38[12];
 extern __int64* snd_s_target_ptr;
 extern char GameData_1a9f09e;
@@ -59,7 +57,6 @@ __int64 Crc32List_11ed40(__int64, int*);
 __int64
 GameRoutine_112180_alt1(__int64,
                         __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
-__int64 GameRoutine_180c80(_QWORD, _QWORD);
 __int64 Voice_1449c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 WavePlayer_187420_alt1(__int64 result, int,
                                int) __asm__("WavePlayer_187420");

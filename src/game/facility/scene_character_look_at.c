@@ -2,9 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1415980(_QWORD* result);
-__int64 GameRoutine_1416c80(_QWORD, _QWORD);
-__int64 GameRoutine_7a88a0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -33,7 +30,6 @@ __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8,
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, float32x4_t*);
 __attribute__((swiftcall)) void math_Mtx43_MakeRotation(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_1400780(_QWORD, _QWORD, float);
 __int64
     _ZNK3wld6search12ModuleFinderINS0_15CharacterLookAtEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
@@ -359,7 +355,7 @@ LABEL_63:
           LANES128(v61_.v61).n128_u64[0] = v33;
           LANES128(v61_.v61).n128_u64[1] = v35;
           v36 = game_HashString(v32);
-          if (v36 == GameRoutine_7a88a0(&v61_.v61)) {
+          if (v36 == GameHr_7a88a0(&v61_.v61)) {
             break;
           }
           if (v25 == v26) {
@@ -451,7 +447,8 @@ LABEL_63:
             ;
           LANES128(v61_.v62).n128_f32[0] = i;
           LANES128(v61_.v62).n128_u64[1] = 0;
-          GameRoutine_1400780(a1, &v61_.v61, 0.0f);
+          game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(
+              a1, &v61_.v61, 0.0f);
         }
       }
     }
@@ -464,7 +461,8 @@ LABEL_109:
   if ((LANES64(v53).n64_u8[0] & 1) == 0 || (LANES64(v53).n64_u8[2] & 1) == 0 ||
       (LANES64(v53).n64_u8[4] & 1) == 0 ||
       LANES128(a2[2]).n128_f32[0] != LANES128(v51[1]).n128_f32[0]) {
-    return GameRoutine_1400780(a1, v52, 0.0f);
+    return game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(a1, v52,
+                                                                     0.0f);
   }
   v54 = a2 + 1;
   v55 = (LANES128(a2[2]).n128_u8[8] & 1) != 0
@@ -477,7 +475,8 @@ LABEL_109:
   result = game_HashString(v56);
   v52 = v54;
   if (v57 != result) {
-    return GameRoutine_1400780(a1, v52, 0.0f);
+    return game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(a1, v52,
+                                                                     0.0f);
   }
   return result;
 }

@@ -18,7 +18,6 @@ typedef struct {
   long double min, max;
 } MapDrawConst_bounds;
 
-__int64 GameRoutine_10027c0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -70,8 +69,6 @@ extern __int128 GameData_21a6120;
 extern __int64 (*GameData_1ffd7a0[])();
 extern __int64* GameData_212f878;
 extern __int64 GameData_21a60e0;
-float32x4_t* GameRoutine_fcabb0(__int64, float32x4_t*, int, char, char,
-                                unsigned __int64*, unsigned __int64*);
 long double game_7a7da0(_QWORD, _QWORD);
 unsigned __int64 HeightCellMap_1002e20(unsigned __int64 result,
                                        unsigned __int8*, int);
@@ -1366,7 +1363,7 @@ __attribute__((swiftcall)) void MapDrawConst_fcb470(PSEUDO_X8 x8_,
     v39_.v39[0] = a1;
     v39_.v39[1] = w2_0;
     v39_.v40 = 0;
-    v14 = (float*)GameRoutine_10027c0((_QWORD*)(v8 + 72), v39_.v39);
+    v14 = (float*)game_10027c0((_QWORD*)(v8 + 72), v39_.v39);
     if (v14 != nullptr) {
       v13 = v14[14];
       v12 = v14[15];

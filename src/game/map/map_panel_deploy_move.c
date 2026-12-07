@@ -28,10 +28,6 @@ __int64 CharacterController_d42d20_alt1(
     unsigned __int64) __asm__("CharacterController_d42d20");
 __int64 GameHr_f155c0(_QWORD);
 __int64 game_map_f54fe0(_QWORD);
-__int64 GameRoutine_fcabb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
-__int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
 __int64 MapDrawConst_fcbcc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapDrawConst_fcc4f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);

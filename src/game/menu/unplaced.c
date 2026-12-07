@@ -6,8 +6,6 @@ struct PseudoSret {
   _QWORD words[3];
 };
 _QWORD* GameHr_16f63f0(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_16f6810(__int64, _BYTE**, __int64, __int64, __int64,
-                            __int64);
 _QWORD* LayoutAccessor_1560520(__int64*, __int64, __int64, _BYTE*);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -19,7 +17,6 @@ __int64* game_UnitPool_Get(_BYTE*);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_1597ab0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_anonymous_16a8a70(__int64, __int64);
-__int64 GameRoutine_178d120(_QWORD);
 __int64 GameHr_181b5b0();
 __int64 GameHr_181b650();
 __int64 GameHr_181b6b0();
@@ -72,8 +69,6 @@ __n128 std___1___shared_weak_count___release_weak();
 __n128 std___1___shared_weak_count___release_weak_alt2(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __n128 ui_LayoutAccessor_SetPaneSize(_QWORD, _QWORD, float, float);
-char* GameRoutine_67ed20(_QWORD*);
-char* GameRoutine_adf970(__int64, char);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern _UNKNOWN* GameData_1f50948;
 extern _UNKNOWN GameData_216de68;

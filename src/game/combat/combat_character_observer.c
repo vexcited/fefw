@@ -9,8 +9,6 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_212fe68;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 CombatCharacterObserver_DeletingDestructor(_QWORD* a1);
-__int64 GameRoutine_10f15b0();
-__n128 GameRoutine_106c820(_QWORD*, __int64, __n128 result);
 extern __int64 (*GameData_200ece8[])();
 extern __int64 GameData_21ec7b0;
 void CharacterSelfie_10a6ac0(__int64);
@@ -21,7 +19,7 @@ __int64
 CharacterSelfie_10a6ac0_alt1(__int64 result) __asm__("CharacterSelfie_10a6ac0");
 __int64 GameHr_10f15b0();
 __int64 GameRoutine_106c820_alt1(_QWORD*,
-                                 __int64) __asm__("GameRoutine_106c820");
+                                 __int64) __asm__("game_combat_106c820");
 __int64
 game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda1_Invoke(
     __int64 result);

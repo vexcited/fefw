@@ -99,9 +99,7 @@ extern __int64 GameData_2265ee0;
 __int64 GameHr_12274e0(_QWORD, _QWORD);
 __int64 GameSubquestData_125b8e0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_13261c0(__int64);
-__int64 GameRoutine_132ffa0(_QWORD);
 __int64 _ZN4game4gmap7SpotMgr8FindSpotEPKNS_12GmapSpotDataE(_QWORD);
-__int64 GameRoutine_13306e0(_QWORD, _QWORD, _QWORD);
 __int64 gfxa_18dd220(_QWORD);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
@@ -160,7 +158,6 @@ __int64 GameHr_a5d4a0(_QWORD);
 __int64 GameHr_a6e090(_QWORD*, __int64, __int64);
 __int64 GameHr_a6e180(_QWORD*, __int64, __int64);
 __int64 GameHr_a6e270(_QWORD*, __int64, __int64);
-__int64 GameRoutine_a72ad0(__int64, int*);
 __int64 GameHr_a72c00(__int64 result, unsigned __int64, __int64, __int64,
                       __int64, __int64);
 _QWORD* GameHr_a73000(_QWORD* result, unsigned __int64);
@@ -184,13 +181,10 @@ __int64 Object_a8ade0(_QWORD);
 __int64* GameHr_a8ce00(__int64* result, __int64*, unsigned __int64, __int64*,
                        signed __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-_QWORD* GameRoutine_ad4540(float*, unsigned __int64*, __int64, __int64**);
 void gfx_ad57c0(__int64*, unsigned __int64, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_ad5f30(void);
 __int64 GameRoutine_ad6000(__int64, unsigned __int64, __int64);
-__int64 GameRoutine_ad70e0(void);
 __int64 GameHr_ad7390(_QWORD);
-__int64 GameRoutine_ad7640(_QWORD);
 __int64 GameHr_ad8640(_QWORD);
 __int64 GameHr_ad8980(_QWORD);
 void __attribute__((noreturn)) GameRoutine_adf370(_QWORD);
@@ -221,7 +215,6 @@ __int64 GameHr_b45570(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_b457c0(_QWORD, _QWORD);
 __int64 GameRoutine_b46570(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_b466c0(_QWORD, _QWORD);
-__int64 GameRoutine_b47890(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_b47a60(_QWORD, _QWORD);
 __int64
     _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
@@ -236,7 +229,6 @@ __int64
     _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj5EEEEEPT_S6_(
         _QWORD, _QWORD);
 __int64 ResourceBuilder_b5a4b0(__int64, __int64);
-__int64 GameRoutine_b78dc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_b86660(_QWORD);
 __int64 Config_bc56a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_bc5980(__int64);
@@ -258,7 +250,7 @@ __int64 GameRoutine_5fba80_alt1(__int64,
                                 unsigned int*) __asm__("GameHr_5fba80");
 __int64 GameRoutine_ad8980_alt1(__int64 result) __asm__("GameHr_ad8980");
 __int64 GameRoutine_b47890_alt1(__int64 result, __int64, __int64,
-                                __int64) __asm__("GameRoutine_b47890");
+                                __int64) __asm__("GameHr_b47890");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -5311,7 +5303,7 @@ __int64 GameHr_ae39b0(__int64 a1)
       }
       v12[1] = v6;
       v12[0] = _ZN4game10HashStringEPKc(v6);
-      v8 = GameRoutine_132ffa0(v12);
+      v8 = SpotMgr_132ffa0(v12);
       if (v8 != 0) {
         v9 = v8;
         v10 = (unsigned __int8)GameHr_13261c0(v8) == 4 ? 0LL

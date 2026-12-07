@@ -46,7 +46,6 @@ __int64 GameHr_893d00(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_893dc0(_QWORD);
 __int64 GameHr_893f70(_QWORD, _QWORD);
 __int64 GameHr_894020(_QWORD);
-__int64 GameRoutine_8941e0(void);
 __int64 GameHr_894300(_QWORD, _QWORD);
 __int64 GameHr_894490(void);
 __int64 GameHr_8ab230(_QWORD);
@@ -591,7 +590,7 @@ __int64 game_anonymous_TimelineCaller_RunImpl(__int64 result, __int64 a2,
     result = GameHr_894300(a2, v69);
     goto LABEL_165;
   case 0x41:
-    result = GameRoutine_8941e0();
+    result = TimelineCaller_8941e0();
     goto LABEL_165;
   case 0x42:
     result = GameHr_894490();

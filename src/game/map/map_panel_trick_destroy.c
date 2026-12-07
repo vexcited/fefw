@@ -20,8 +20,6 @@ __int64 CharacterController_d42d20(_QWORD);
 __int64 GameHr_64dfe0(_QWORD, _QWORD);
 __int64 GameHr_f155c0(_QWORD);
 __int64 game_map_f54fe0(_QWORD);
-__int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD);
 __int64 MapDrawConst_fcbcc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapPanelRage_f1a700(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);

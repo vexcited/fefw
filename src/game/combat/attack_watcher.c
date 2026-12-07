@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_657a50(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_combat_AttackWatcher_vtable[])();
@@ -34,7 +33,7 @@ __int64 AttackWatcher_Destructor(_QWORD* a1)
       return std___1___shared_weak_count___release_weak(result);
     }
     (void)*(volatile __int64*)(result + 8);
-    GameRoutine_657a50(v3, 1);
+    ProcInst_657a50(v3, 1);
     result = a1[3];
     if (result != 0) {
       return std___1___shared_weak_count___release_weak(result);

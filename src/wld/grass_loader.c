@@ -13,7 +13,6 @@ extern __int64 game_g_frame_clock;
 extern __int64* GameData_212e340[2];
 __int64 wld_GrassLoader_GrassLoader(__int64 a1, __int64 a2, __int64 a3,
                                     __int64 a4);
-_QWORD* GameRoutine_ad69c0(_QWORD*);
 _QWORD*
 _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
     _QWORD* result, _QWORD*);

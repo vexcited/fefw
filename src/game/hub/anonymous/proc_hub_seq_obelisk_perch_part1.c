@@ -5,7 +5,6 @@
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_cf5c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);

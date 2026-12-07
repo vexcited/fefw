@@ -1,7 +1,6 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_84620();
 __int64 GameRoutine_84680();
 __int64 GameRoutine_66220();
 
@@ -38,7 +37,7 @@ __int64 repacketizer_6ed50(unsigned __int8* a1, unsigned __int8* a2, int a3)
   }
   else {
     *a1 = *a2;
-    *((_DWORD*)a1 + 122) = GameRoutine_84620(a2, 8000);
+    *((_DWORD*)a1 + 122) = opus_packet_get_samples_per_frame_plt(a2, 8000);
   }
   v9 = GameRoutine_84680(a2, (unsigned int)a3);
   if (v9 < 1) {

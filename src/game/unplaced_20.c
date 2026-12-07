@@ -9,7 +9,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_ali
     _QWORD*, __int64, unsigned __int64);
 _QWORD* GameHr_d5fc50(_QWORD*, __int64);
 _QWORD* Signal_d30dc0(__int64, const char*, __int64, int);
-__attribute__((swiftcall)) void GameRoutine_edf510(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_edf510(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void Quat_624bc0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);

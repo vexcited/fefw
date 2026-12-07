@@ -8,7 +8,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* MapDrawTargetSelectInfo_Destructor(_QWORD* result, long double a2);
 __int64 GameHr_1049fa0(_QWORD, _QWORD);
 __int64 Unit_6c9ab0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_773420(_QWORD, _QWORD);
 __int64 GameHr_842b40(_QWORD, _QWORD);
 __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 __int64 game_UnitItemList_Find_70f780(_QWORD, _QWORD);

@@ -9,16 +9,10 @@ _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj0EEEEENS_
     __int64* result, unsigned __int64);
 __int64 _ZNSt3__16localeaSERKS0__plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_639910(char*, _QWORD*);
 __int64 GameHr_639a90(unsigned int, __int64, unsigned __int64, unsigned __int64,
                       char);
 __int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
                       unsigned __int64, __int64);
-__int64 GameRoutine_63b800(__int64, __int64, unsigned __int8*, __int64,
-                           unsigned __int8*, __int64, __int64,
-                           unsigned __int64);
-__int64 GameRoutine_63c1a0(unsigned __int8*, __int64, __int64, __int64,
-                           unsigned __int64, __int64 (*)(_QWORD));
 __int64 GameHr_63c3f0();
 __int64 fs_639780(char, __int64*, __int64, unsigned __int64);
 __int64 fs_63b1a0(__int64, unsigned __int64, unsigned int);

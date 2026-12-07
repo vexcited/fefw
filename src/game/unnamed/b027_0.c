@@ -522,7 +522,6 @@ __int64 game_menu_1789cf0(_QWORD, _QWORD);
 
 __int64* GameRoutine_19ef790(__int64* result, __int64, unsigned int);
 
-__int64 GameRoutine_1a06cc0(__int64, char*, char*);
 
 __int64 GameRoutine_1a06de0(_QWORD, _QWORD, _QWORD);
 
@@ -616,17 +615,17 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 
 extern __int64 game_g_empty_item;
 
-void GameRoutine_19efa00_alt1(__int64*, unsigned __int16**) __asm__(
-    "GameRoutine_19efa00");
+void GameRoutine_19efa00_alt1(__int64*,
+                              unsigned __int16**) __asm__("GameHr_19efa00");
 
 void GameRoutine_19efde0_alt1(__int64*,
-                              unsigned __int8**) __asm__("GameRoutine_19efde0");
+                              unsigned __int8**) __asm__("GameHr_19efde0");
 
 void GameRoutine_19f00a0_alt1(__int64*,
-                              unsigned __int8**) __asm__("GameRoutine_19f00a0");
+                              unsigned __int8**) __asm__("GameHr_19f00a0");
 
 void GameRoutine_19f0410_alt1(__int64*, char, char, __int64,
-                              unsigned __int64) __asm__("GameRoutine_19f0410");
+                              unsigned __int64) __asm__("GameHr_19f0410");
 
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
@@ -3510,7 +3509,7 @@ __int64 GameHr_1a071f0(__int64 a1, char* a2, __int64 a3)
   else {
     v11 = nullptr;
   }
-  return GameRoutine_1a06cc0(a1, a2, v11);
+  return GameHr_1a06cc0(a1, a2, v11);
 }
 
 __int64 GameHr_1a08dd0(__int64 a1)

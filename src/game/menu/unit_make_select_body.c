@@ -18,8 +18,6 @@ __int64 UnitMakeSelectBody_Destructor_alt1(__int64 a1) __asm__(
 __int64 UnitMakeSelectBody_DeletingDestructor_alt1(__int64 a1) __asm__(
     "UnitMakeSelectBody_DeletingDestructor");
 __int64 game_menu_179ac50(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_179af60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_b3aee0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(

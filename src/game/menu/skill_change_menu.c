@@ -30,7 +30,6 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPartsLayout(_QWORD, _QWORD);
-bool GameRoutine_159e890(__int64, char, __int64);
 extern __int64 (*GameData_2051b50[])();
 extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr[])();
 extern __int64 (*game_menu_anonymous_SkillUnitMenu_vtable[])();

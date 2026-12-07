@@ -6,8 +6,6 @@ __int64 GameRoutine_118a440(_QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_819f40(_QWORD);
-__int64 GameRoutine_81a540(_QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*anonymous_MotionProc_vtable[])();

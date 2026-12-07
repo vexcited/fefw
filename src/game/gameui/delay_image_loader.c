@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_657a50(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_gameui_DelayImageLoader_vtable[])();
 extern __int64 (*game_gameui_ImageLoader_vtable[])();
@@ -57,7 +56,7 @@ __int64 DelayImageLoader_Destructor(_QWORD* a1)
   result = a1[8];
   if (result != 0) {
     if ((*(_WORD*)(result + 136) & 1) == 0) {
-      result = GameRoutine_657a50(result, 1);
+      result = ProcInst_657a50(result, 1);
     }
     a1[8] = 0;
   }

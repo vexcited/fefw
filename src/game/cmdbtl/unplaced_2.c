@@ -63,7 +63,6 @@ __int64 game_script_cmdbtl_event_EntryTurnEnd_ece640();
 __int64 game_script_cmdbtl_event_EntryTurnEnd_ece820();
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-bool GameRoutine_ec13d0();
 extern _QWORD GameData_1b9a550[3];
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_21a6130;

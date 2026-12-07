@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f392c0(__int64 result, __int64);
 extern __int64 GameData_212c7d8[6];
 __int64 ObjectTransparentModule_Unknown8(__int64 a1);
 __int64 ObjectTransparentModuleBase_febe40(__int64 result);

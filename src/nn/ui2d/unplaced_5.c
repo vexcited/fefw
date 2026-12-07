@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_58b5a0(__int64 result, float*, float);
 __int64 memset(__int64, int, unsigned __int64);
 void nn_ui2d_58b740(__int64, __int64, __int64, unsigned __int16);
 float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,

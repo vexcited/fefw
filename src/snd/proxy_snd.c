@@ -5,7 +5,6 @@
 __int64 GameHr_179780(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1798b0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_a1efd0v(__int16*);
-__int64 GameRoutine_a1efe0(_QWORD);
 __int64 GameHr_a3a490(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

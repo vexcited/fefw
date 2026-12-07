@@ -12,7 +12,6 @@ __int64 ui_15623e0(_QWORD*, __int64);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
-__int64 GameRoutine_1564440(_QWORD, _QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_1660ac0(_QWORD);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
@@ -22,7 +21,6 @@ __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameHr_56e670(_QWORD);
 __int64 GameHr_9bea80(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_fb1e50(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(__int64 result, __int64, float);
 __int64 LayoutAccessor_1567000(_QWORD, _QWORD);
 __int64 LayoutEx_57b830(_QWORD, _QWORD);
@@ -145,8 +143,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-bool GameRoutine_fb1e50_alt1(__int64,
-                             const char*) __asm__("GameRoutine_fb1e50");
+bool GameRoutine_fb1e50_alt1(__int64, const char*) __asm__("GameHr_fb1e50");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 const char* GameRoutine_15623e0_alt1(__int64*,

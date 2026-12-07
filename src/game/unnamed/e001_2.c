@@ -22,13 +22,9 @@ __int64 GameHr_71e5c0(_QWORD);
 __int64 Image_72a260(_QWORD);
 __int64 Image_72b4a0(_QWORD);
 __int64 Image_72b6c0(_QWORD);
-__int64 GameRoutine_738de0(void);
 __int64 GameHr_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
                       __int64);
 __int64 _ZN4game12HashString32EPKc(_QWORD);
-__int64 GameRoutine_7c6120(_QWORD);
-__int64 GameRoutine_828a00(_QWORD, _QWORD);
-__int64 GameRoutine_829bb0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_876070(_QWORD, _QWORD);
 __int64* ProcMapSeqHuman_738de0();
 __int64* game_UnitPool_Get(_BYTE*);

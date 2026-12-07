@@ -216,7 +216,6 @@ __attribute__((swiftcall)) void game_108dd30(PSEUDO_X8, __int64, const char*,
                                              __int64, long double);
 __int64* CharacterAnimatorSound_10f7300(__int64* result);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
-__int64 GameRoutine_109e190(float32x4_t*, int8x16_t*);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
@@ -2135,7 +2134,7 @@ void game_character_CharacterObservable_CharacterObservable_lambda3_Invoke(
             v56_.v56 = (__typeof__(v56_.v56)){0};
             v59_.v60 = 1;
             v59_.v59 = v14;
-            if ((GameRoutine_109e190(&v56_.v56, &v59_.v59) & 1) != 0) {
+            if ((game_109e190(&v56_.v56, &v59_.v59) & 1) != 0) {
               v54_.v53 = 14;
               strcpy(v54_.v54, "Eff_FS_");
               v15 = *(const char**)(GroundAttributeFile_60b080(v56_.v58) + 48);

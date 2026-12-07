@@ -12,7 +12,6 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 std___1___hash_memory(_QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
-__n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;
 extern __int64 (*GameData_20dc808[])();

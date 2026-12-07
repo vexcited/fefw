@@ -6,7 +6,6 @@ __int64 GameHr_286270(__int64, unsigned int, __int64, unsigned int, __int64);
 __int64 GameHr_288010(_QWORD*, unsigned int);
 __int64 GameHr_2a5520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PlayerHeapDataManager_2915a0(_QWORD, _QWORD);
-unsigned int* GameRoutine_288140(_QWORD*, __int64, __int64);
 __int64 DataLoadTask_Unknown2_290b20(__int64 a1);
 __int64 BaseNx_286270(__int64, unsigned int, __int64, unsigned int, __int64);
 __int64 PlayerHeapDataManager_2915a0_alt1(__int64 result, __int64) __asm__(

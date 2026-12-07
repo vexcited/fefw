@@ -98,13 +98,10 @@ __int64 Config_bc7520(__int64, _BYTE*);
 
 __int64 GameHr_1017b90(_QWORD, _QWORD);
 
-__int64 GameRoutine_10182e0(_QWORD, _QWORD);
 
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 
-__int64 GameRoutine_14a1b00(__int64*, float);
 
 __int64 game_14a3920(__int64 result);
 
@@ -153,7 +150,6 @@ __int64 GameHr_cb8b80(_QWORD, _QWORD);
 __int64 GameRoutine_cb8b80_alt1(__int64 result,
                                 __int64*) __asm__("GameHr_cb8b80");
 
-__int64 GameRoutine_cebf00(_QWORD, _QWORD);
 
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
@@ -169,11 +165,9 @@ __int64 PopupController_d7c300(__int64);
 
 __int64 GameHr_d80fa0(__int64 result, unsigned __int64, __int64, char);
 
-__int64 GameRoutine_d8d080(_QWORD);
 
 __int64 GameHr_d8d3a0(_QWORD, _QWORD);
 
-__int64 GameRoutine_d8d760(_QWORD);
 
 __int64 GameHr_d90ae0(__int64 result, __int64*);
 
@@ -3716,7 +3710,7 @@ __attribute__((swiftcall)) void game_hub_cdf140(PSEUDO_X8 x8_, __int64 a1,
     *(_DWORD*)(a1 + 64) = 1;
     if ((v13 & 1) == 0) {
       *(_BYTE*)(a1 + 68) = 1;
-      GameRoutine_d8d080(GameData_21f3cb8);
+      GameHr_d8d080(GameData_21f3cb8);
       v5 = *(_QWORD*)(a1 + 32);
     }
   }
@@ -3800,7 +3794,7 @@ __attribute__((swiftcall)) void game_hub_cdf140(PSEUDO_X8 x8_, __int64 a1,
   while (v30 != v31) {
     result = *(_QWORD*)(*(_QWORD*)v30 + 24LL);
     if (*(_BYTE*)(result + 504) == 1) {
-      result = GameRoutine_cebf00(result, *(unsigned int*)(result + 500));
+      result = game_zview_cebf00(result, *(unsigned int*)(result + 500));
     }
     v30 += 16;
   }
@@ -12085,7 +12079,7 @@ __attribute__((swiftcall)) void game_hub_e1c160(PSEUDO_X8 x8_, _QWORD* a1,
     v17 = COERCE_AS(__typeof__(v17), (unsigned long long)(r_ >> 64));
     (__int64*)(unsigned long long)r_;
   });
-  GameRoutine_14a10d0(a4, (__int64)v16, v17, (__int64)&GameData_1a9f09e),
+  GameHr_14a10d0(a4, (__int64)v16, v17, (__int64)&GameData_1a9f09e),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v18 = *a4;

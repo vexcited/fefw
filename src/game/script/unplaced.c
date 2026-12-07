@@ -5,7 +5,6 @@
 _QWORD* CmdbtlPartyNatives_e9a800(_QWORD*, __int64);
 _QWORD* game_script_e0ef40();
 _QWORD* hub_dbg_EndHub();
-__int64 GameRoutine_e0d060(unsigned __int64, __int64, __int64, __int64);
 __int64 HubCameraNatives_e11540();
 __int64 HubUniqueNatives_ec6360();
 __int64 HubUniqueNatives_ec6600();
@@ -2162,7 +2161,7 @@ void game_script_e0e560()
   GameData_2214860 = 0;
   GameData_2214870 = 2;
   GameData_2214848 = (__int64)"hub::object";
-  GameData_2214850 = (__int64)GameRoutine_e0d060;
+  GameData_2214850 = (__int64)game_script_e0d060;
   GameData_2214878 =
       (__int64)"void CreateSmoothPoint3(const as_u64 id, const math::Vec3& p0, "
                "const math::Vec3& p1, const math::Vec3& p2)";

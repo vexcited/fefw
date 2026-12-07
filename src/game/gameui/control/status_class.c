@@ -8,7 +8,6 @@ __int64 Alignment_56b600(_QWORD);
 __int64 ControlCreator_13633c0(void);
 __int64 Element_1888840(__int64);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_174d670(_QWORD);
 __int64 game_174d800(float, float);
 __int64 game_gameui_control_18a6760(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -57,7 +56,7 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_174d670_alt1(__int64 result) __asm__("GameRoutine_174d670");
+__int64 GameRoutine_174d670_alt1(__int64 result) __asm__("GameHr_174d670");
 __int64 StatusClass_189da80_alt1(__int64, __int64*, __int64, __int64, _QWORD*,
                                  int, char) __asm__("StatusClass_189da80");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

@@ -7,7 +7,6 @@ __int64 GameHr_18e5e60(_QWORD);
 __int64 GameHr_9a58b0(_QWORD);
 __int64 GameHr_bcb8e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_bcb9e0(_QWORD);
-__int64 GameRoutine_bcc1a0(_QWORD, _QWORD);
 __int64 Manager_bcd5c0(_QWORD);
 __int64 eft_EmitterSetHandle_Get_5b6700(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

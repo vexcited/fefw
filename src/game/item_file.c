@@ -5,7 +5,6 @@
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev();
-__int64 GameRoutine_6f1340(void);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj7EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);

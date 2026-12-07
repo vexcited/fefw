@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1386f80(_QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
@@ -88,7 +87,7 @@ __int64 EventDate_Destructor(__int64 a1)
   if (GameData_2263c28 == a1) {
     GameData_2263c28 = 0;
   }
-  return GameRoutine_1386f80(a1);
+  return TelopReliance_1386f80(a1);
 }
 
 __int64 EventDate_DeletingDestructor(__int64 a1)
@@ -116,7 +115,7 @@ __int64 EventDate_DeletingDestructor(__int64 a1)
   if (GameData_2263c28 == a1) {
     GameData_2263c28 = 0;
   }
-  GameRoutine_1386f80(a1);
+  TelopReliance_1386f80(a1);
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v5 = 56;

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void Cursor_7319a0(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void GameRoutine_1140e80(PSEUDO_X8, _DWORD*);
+__attribute__((swiftcall)) void game_map_1140e80(PSEUDO_X8, _DWORD*);
 __attribute__((swiftcall)) void game_edf510(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
@@ -13,7 +13,6 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64* game_map_InfoCursorBottomImpl_CreateModel(__int64*, unsigned int);
-__int64* GameRoutine_1140d20(__int64, int, __int64*);
 __int64* GameHr_1141380(__int64* result, __int64*);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 Camera_7bfc60(__int64, __int128*);
@@ -24,7 +23,6 @@ __int64 GameHr_cec4a0(_QWORD, _QWORD);
 __int64 GameHr_f066e0(_QWORD*);
 __int64 GameHr_f097d0(__int64);
 __int64 GameHr_f0af90(_QWORD*, _QWORD*);
-__int64 GameRoutine_facea0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_fba950(__int64, char*, int, __int64);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_136ac50(_QWORD, _QWORD, _QWORD, long double);
@@ -119,7 +117,6 @@ void game_map_f55a00(__int64, unsigned __int64);
 unsigned __int64* game_map_f0ee60(unsigned __int64* result, __int64);
 unsigned __int64 HeightCellMap_1003040(unsigned __int64 result,
                                        unsigned __int8*, int, int);
-void GameRoutine_ad69c0(_QWORD*);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(

@@ -3,12 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-__n128 GameRoutine_109d5e0(unsigned int*);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_combat_ThrownAxe_vtable[])();
 extern __int64 (*game_combat_ThrownObject_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_10a9ec0(__int64*);
 __n128 ThrownAxe_Destructor(__int64 a1);
 __int64 ThrownAxe_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ThrownAxe_DeletingDestructor");
@@ -89,13 +87,13 @@ __n128 ThrownAxe_Destructor(__int64 a1)
   __int64 v5;
 
   *(_QWORD*)a1 = game_combat_ThrownAxe_vtable;
-  GameRoutine_109d5e0((unsigned int*)(a1 + 160));
+  GameHr_109d5e0((unsigned int*)(a1 + 160));
   v2 = *(_QWORD*)(a1 + 184);
   if (v2 != 0) {
     std___1___shared_weak_count___release_weak(v2);
   }
   *(_QWORD*)a1 = &game_combat_ThrownObject_vtable;
-  GameRoutine_10a9ec0((__int64*)(a1 + 136));
+  GameHr_10a9ec0((__int64*)(a1 + 136));
   v4 = *(_QWORD*)(a1 + 56);
   if (v4 != 0) {
     result = std___1___shared_weak_count___release_weak(v4);

@@ -14,10 +14,6 @@ extern __int64* GameData_212f8b0[14];
 _QWORD* MapPanelRoute_f1cba0(_QWORD* result);
 __int64* GameHr_64dfe0(__int64* result, __int64*);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_f1c4a0(__int64**, __int64);
-__int64 GameRoutine_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
-__int64 GameRoutine_fcc820(__int64, float32x4_t*, float32x4_t*, __int128*,
-                           __int64, unsigned __int8);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_map_f54910(__int64);

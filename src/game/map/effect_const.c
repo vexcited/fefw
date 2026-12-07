@@ -13,11 +13,9 @@ __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64 EffectConst_961260_alt1(__int64, _BYTE**, __int64,
                                 __n128) __asm__("EffectConst_961260");
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_14a1240(_QWORD*, __int64, __int64, __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameHr_960f80(_QWORD);
-__int64 GameRoutine_962000(__int64, __int64);
 __int64 GameHr_962680(__int64, const char**);
 __int64 GameHr_966bd0(__int64);
 __int64 GameHr_9a48c0(__int64 result, __int64**);
@@ -90,9 +88,7 @@ void EffectConst_964320(char** a1, unsigned __int8** a2, char** a3,
 __attribute__((swiftcall)) void
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj1EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
     PSEUDO_X8, _QWORD* result, _QWORD*);
-__int64 GameRoutine_82f5a0(float*, unsigned __int16*, __int64, _WORD**);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-bool GameRoutine_964040(__int64);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_9692a0();

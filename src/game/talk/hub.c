@@ -3,21 +3,16 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_112d860(PSEUDO_X8, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_efca60(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
+__attribute__((swiftcall)) void game_hub_efca60(PSEUDO_X8, _QWORD, _QWORD,
+                                                _QWORD);
 __int64 GameHr_108c540(_QWORD);
 __int64 game_108c760(_QWORD);
-__int64 GameRoutine_10c0490(_QWORD, _QWORD);
-__int64 GameRoutine_112daa0(_QWORD);
-__int64 GameRoutine_112dfe0(_QWORD, _QWORD);
 __int64 GameHr_113d7d0(__int64 result, double);
 __int64 GameRoutine_119b4e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cdeee0(_QWORD, _QWORD);
 __int64 memory_d196c0(_QWORD, _QWORD, float);
-__int64 GameRoutine_efaca0(_QWORD, _QWORD);
 __int64 GameHr_efc8c0(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cee710(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    float);
@@ -83,7 +78,6 @@ __attribute__((swiftcall)) void game_hub_cdf420(PSEUDO_X8, _QWORD, _QWORD,
                                                 float, float, float);
 __attribute__((swiftcall)) void game_hub_efca60(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
-__int64 GameRoutine_119aab0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d8ce40(_QWORD);
 __int64 game_d8cf60(_QWORD);
 __int64 GameHr_efb5b0(_QWORD, _QWORD, _QWORD, long double);
@@ -134,8 +128,9 @@ game_hub_cdf420_alt1(PSEUDO_X8, __int64, __int64, float, float,
 __attribute__((swiftcall)) void
 game_hub_efca60_alt1(PSEUDO_X8, __int64, _QWORD*,
                      signed __int64) __asm__("game_hub_efca60");
-__int64 GameRoutine_119aab0_alt1(__int64, __int64*, const char*,
-                                 __int64) __asm__("GameRoutine_119aab0");
+__int64
+GameRoutine_119aab0_alt1(__int64, __int64*, const char*,
+                         __int64) __asm__("game_talk_Hub_PlayFacialImpl");
 __int64 GameRoutine_d8ce40_alt1(__int64 result) __asm__("GameHr_d8ce40");
 __int64 GameRoutine_efb5b0_alt1(__int64, _QWORD*, __int64*,
                                 float) __asm__("GameHr_efb5b0");
@@ -156,7 +151,7 @@ float CharacterRotate_d52080_alt1(__int64) __asm__("CharacterRotate_d52080");
 float game_hub_efc240_alt1(__int64, __int64*) __asm__("game_hub_efc240");
 float strtof_alt1(const char*, __int64) __asm__("strtof");
 void GameHr_cdeee0(__int64 result, __int64);
-void GameRoutine_efaca0_alt1(__int64, __int64*) __asm__("GameRoutine_efaca0");
+void GameRoutine_efaca0_alt1(__int64, __int64*) __asm__("GameHr_efaca0");
 void Hub_119b4e0(_QWORD*, int, __int64*, __int64);
 void __attribute__((noreturn))
 GameRoutine_119baf0_alt1() __asm__("GameRoutine_119baf0");
@@ -168,7 +163,7 @@ __int64 game_talk_Hub_DisableLookAt(_QWORD* a1, __int64 a2);
 __attribute__((swiftcall)) void Hub_119acc0(PSEUDO_X8 x8_, __int64 result,
                                             _QWORD* a2, signed __int64 a3);
 void game_talk_Hub_ChangeCamera_lambda0_Invoke(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_a51060(PSEUDO_X8, __int64, __int64);
+__attribute__((swiftcall)) void fs_a51060(PSEUDO_X8, __int64, __int64);
 __int64 GameHr_10c0160(__int64 result, unsigned __int8*);
 __int64 GameHr_10c0240(__int64 result);
 char* GameRoutine_60a020(char*, const char*);
@@ -1588,7 +1583,7 @@ __int64 Hub_1199260(__int64 a1, __int64* a2)
       v20 = *(_QWORD*)GameData_212dc60[0];
       v22_.v23 = 1065353216;
       WORD2(v22_.v22) = 257;
-      GameRoutine_cdeee0(v20, &v22_.v22);
+      GameHr_cdeee0(v20, &v22_.v22);
       return 1;
     }
   }

@@ -7,9 +7,6 @@
 _QWORD* wld_be6480(_QWORD* result, __int64, unsigned __int64, float);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_bea200(_QWORD);
-__int64 GameRoutine_bea360(_QWORD);
-__int64 GameRoutine_beb940(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -32,13 +29,10 @@ _QWORD* MaterialAnimModule_be9f20(_QWORD* result, __int64* a2);
 __int64 GameHr_430(void);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_634d80_alt1(_QWORD, _QWORD) __asm__("GameHr_634d80");
-__int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7910(_QWORD, _QWORD);
 __int64 wld_be9640(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_bea560(_QWORD, _QWORD);
 __int64 GameRoutine_bea820(_QWORD, _QWORD);
 __int64
     MaterialAnimModule_beb520_alt1(_QWORD) __asm__("MaterialAnimModule_beb520");
@@ -103,8 +97,6 @@ __int64 wld_MaterialAnimModule_LoadAnimAsync_lambda0_Invoke_alt1(
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
     "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
     "no_aliasILb1EEERS5_PKcm");
-_QWORD* GameRoutine_bebc00(float*, unsigned __int8*, __int64**);
-_QWORD* GameRoutine_bec240(float*, unsigned __int8*, __int64**);
 __attribute__((swiftcall)) void Model_a66f60(PSEUDO_X8, __int64 result, __int64,
                                              __int64);
 __int64*
@@ -185,8 +177,8 @@ unsigned __int64
 timeline_Value_ToInt_alt1(__int64) __asm__("timeline_Value_ToInt");
 void GameRoutine_be9640_alt1(__int64, __int64, unsigned __int64,
                              unsigned __int8*) __asm__("wld_be9640");
-void GameRoutine_bea560_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_bea560");
+void GameRoutine_bea560_alt1(__int64*, unsigned __int64) __asm__(
+    "MaterialAnimModule_bea560");
 void GameRoutine_bea820_alt1(__int64*,
                              unsigned __int64) __asm__("GameRoutine_bea820");
 void MaterialAnimModule_bea200_alt1(__int64, __int64) __asm__(

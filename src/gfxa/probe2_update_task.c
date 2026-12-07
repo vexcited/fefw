@@ -4,8 +4,6 @@
 
 __int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
-__int64 GameRoutine_b47f40(_QWORD);
-__int64 GameRoutine_b6adf0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*gfxa_Probe2UpdateTask_vtable[])();
@@ -17,12 +15,9 @@ _QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
-__int64* GameRoutine_b447c0(__int64* result, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_5fc230(__int64 result);
 __int64 game_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
 __int64 ResourceBuilder_b6adf0(_QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 gfxa_TaskIBL_Worker_Worker(__int64*, __int64, int);
@@ -452,7 +447,7 @@ __int64 Probe2UpdateTask_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
     std___1___shared_weak_count___release_weak(v11);
   }
-  GameRoutine_b47f40(a1[56]);
+  Probe2UpdateTask_b47f40(a1[56]);
   v12 = a1[53];
   if (v12 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -462,7 +457,7 @@ __int64 Probe2UpdateTask_Destructor(_QWORD* a1)
   v13 = a1[51];
   a1[51] = 0;
   if (v13 != 0) {
-    GameRoutine_b6adf0(v13);
+    ResourceBuilder_b6adf0(v13);
     v14 = 128;
     if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
       v14 = 56;
@@ -472,7 +467,7 @@ __int64 Probe2UpdateTask_Destructor(_QWORD* a1)
   v15 = a1[50];
   a1[50] = 0;
   if (v15 != 0) {
-    GameRoutine_b6adf0(v15);
+    ResourceBuilder_b6adf0(v15);
     v16 = 128;
     if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
       v16 = 56;
@@ -482,7 +477,7 @@ __int64 Probe2UpdateTask_Destructor(_QWORD* a1)
   v17 = a1[49];
   a1[49] = 0;
   if (v17 != 0) {
-    GameRoutine_b6adf0(v17);
+    ResourceBuilder_b6adf0(v17);
     v18 = 128;
     if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
       v18 = 56;

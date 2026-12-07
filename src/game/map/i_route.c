@@ -8,7 +8,6 @@ __int64 GameHr_747a00(__int64, __int64, __int64, __int64, char);
 __int64 GameRoutine_747a00_alt1(_QWORD, _QWORD, _QWORD, _QWORD,
                                 _QWORD) __asm__("GameHr_747a00");
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
-__int64 GameRoutine_74f280(__int64 result, int);
 __int64 GameRoutine_7502e0(_QWORD, _QWORD, _QWORD);
 __int64 MapUtil_7536a0(_QWORD);
 __int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
@@ -499,7 +498,7 @@ __int64 IRoute_74f480(__int64 result, int a2, unsigned int a3)
             goto LABEL_26;
           }
         }
-        GameRoutine_74f280(v6, v14);
+        IRoute_74f280(v6, v14);
       }
     }
   }

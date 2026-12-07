@@ -51,9 +51,6 @@ __int64 CharacterModel_1070d60(__int64, _QWORD*, __int64, __int64, __int64,
                                __int64);
 __int64 FaceSetFile_10acb20(_QWORD, _QWORD);
 __int64 game_character_1073980(_QWORD, _QWORD);
-__int64 GameRoutine_1077500(_QWORD, _QWORD);
-__int64 GameRoutine_1077fb0(_QWORD);
-__int64 GameRoutine_7f7720(_QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_10f8580(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);

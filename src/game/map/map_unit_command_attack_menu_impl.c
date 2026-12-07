@@ -3,8 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ui_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_15d2000(__int64, __int64, __int64);
-__int64 GameRoutine_15d2830(__int64, unsigned __int16*, __int64);
 __int64 GameHr_f09ca0(void);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);

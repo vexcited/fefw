@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d1f7d0(__int64, __int64);
 extern __int64 GameData_21f3cb0;
 extern __int64 as_g_thread_info;
 extern __int64* as_g_script_manager_ptr;

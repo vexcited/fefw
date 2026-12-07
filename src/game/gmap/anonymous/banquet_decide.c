@@ -4,7 +4,6 @@
 
 __int64 game_gmap_16425d0(__int64 (*)());
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1787b80(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(void);
@@ -407,7 +406,7 @@ __int64 BanquetDecide_Unknown157(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20702e8, 0);
-  return GameRoutine_1787b80(v1);
+  return MultiMenuSequence_1787b80(v1);
 }
 
 __int64 BanquetDecide_Unknown158(__int64 a1)

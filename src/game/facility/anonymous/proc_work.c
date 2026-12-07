@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(__int64 result, __int64);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -84,7 +83,7 @@ __int64 ProcWork_Destructor(__int64* a1)
   *(a1 - 19) = GameData_212dd18[0] + 16;
   v3 = a1 - 19;
   *a1 = v2;
-  GameRoutine_1958ed0((__int64)a1, (__int64)(a1 - 19));
+  FacilitySceneBase_1958ed0((__int64)a1, (__int64)(a1 - 19));
   *a1 = (__int64)(GameData_2132488 + 2);
   v4 = (_QWORD*)GameData_212dce8;
   v5 = *(_QWORD*)GameData_212dce8;

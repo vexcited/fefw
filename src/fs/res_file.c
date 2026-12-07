@@ -10,7 +10,6 @@ __int64 GameHr_5e61e0(_QWORD);
 __int64 GameHr_5fc1f0(__int64);
 __int64 game_630ca0(void);
 __int64 fs_6315e0(_QWORD);
-__int64 GameRoutine_a61680(_QWORD);
 __int64 game_a617e0(_QWORD);
 __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 fw_containers_DestroyStringTree(_QWORD);
@@ -28,7 +27,7 @@ extern __int64 (*fs_ResFile_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
-void __attribute__((noreturn)) GameRoutine_60a1d0();
+void __attribute__((noreturn)) String_60a1d0();
 __int64 ResFile_Destructor(__int64 a1);
 __int64 ResFile_Unknown2_alt1(__int64 result) __asm__("ResFile_Unknown2");
 __int64* fw_containers_BalanceAfterInsert_alt1(

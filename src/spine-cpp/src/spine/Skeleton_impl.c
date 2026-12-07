@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1d560(_QWORD*);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 spine_SkeletonData_findSkin(__int64, __int64);
 __int64 spine_Skin_attachAll(__int64, __int64, __int64);
@@ -475,7 +474,7 @@ __int64* spine_Skeleton_setSkin(__int64* result, __int64 a2)
       }
     }
     v6[30] = v5;
-    return (__int64*)GameRoutine_1d560(v6);
+    return (__int64*)spine_cpp_src_spine_1d560(v6);
   }
   return result;
 }

@@ -3,13 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* Image_72b6c0(_QWORD*);
-__int64 GameRoutine_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
-__int64 GameRoutine_757430(__int64 result);
 __int64 GameHr_7c9660(_QWORD, _QWORD, _QWORD, __int64);
 __int64 UnitActor_81a990(_QWORD);
-__int64 GameRoutine_97ec90(_QWORD, _QWORD);
 __int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Image_72a260(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 Image_72b4a0(__int64, __int64, __int64, __int64, __int64, __int64);
@@ -488,9 +484,9 @@ __int64 ProcUnitDead_76f480(__int64 a1)
   if ((v3 & 0x10000000) == 0) {
     v4 = v2;
     *(_DWORD*)(v2 + 416) = v3 | 0x10000000;
-    GameRoutine_6c51e0(v2);
+    game_6c51e0(v2);
     GameHr_6c6da0(v4);
-    GameRoutine_6c6ec0(v4);
+    game_6c6ec0(v4);
     *(_DWORD*)(v4 + 416) &= ~0x10000000u;
     v2 = *(_QWORD*)(a1 + 152);
   }

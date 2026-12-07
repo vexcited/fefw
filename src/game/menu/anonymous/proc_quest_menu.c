@@ -6,7 +6,6 @@ __attribute__((swiftcall)) void QuestSupport_1030ce0(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_8903a0(PSEUDO_X8, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_1845b60(_QWORD);
-__int64 GameRoutine_1846260(_QWORD);
 __int64 llvm_libcxx_21_libcxx_include___functional_1847710(_QWORD, _QWORD,
                                                            _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -40,7 +39,7 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
 extern char** msg_MessageManager_empty_text__ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
@@ -621,7 +620,7 @@ LABEL_5:
   result = game_gmap_SpotMgr_FindSpot(result);
   if (result != 0) {
     if (*(_BYTE*)(a1 + 1096) == 1) {
-      GameRoutine_1846260(a1);
+      GameHr_1846260(a1);
     }
     else {
       GameRoutine_1845b60(a1);
@@ -765,7 +764,7 @@ __int64 ProcQuestMenu_Unknown128(_QWORD* a1)
   v12 = strlen(v11);
   if (v12 >= 0xFFFFFFFFFFFFFFF7LL) {
   LABEL_70:
-    GameRoutine_60a1d0(v12);
+    String_60a1d0(v12);
   }
   v13 = v12;
   if (v12 >= 0x17) {

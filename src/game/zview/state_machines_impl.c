@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e2ddb0(__int64, __int64, __int64);
-__int64 GameRoutine_e326e0(_QWORD, _QWORD);
 __int64 JostleManager_ea0220(_QWORD, _QWORD, _QWORD, _QWORD, long double);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -13,7 +11,6 @@ extern __int64 (*GameData_1fe3df8[])();
 extern __int64 GameData_22162a8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f338[15];
-float GameRoutine_e2d770(__int64, float*, float*, float*, float*);
 float game_e9f200(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);

@@ -9,7 +9,6 @@ extern _UNKNOWN* GameData_212c540;
 extern __int128 GameData_21a6120;
 __int64 SceneCharacterBehaviorMove_Unknown7(__int64 result);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
-__int64 GameRoutine_14127e0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(

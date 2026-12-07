@@ -24,13 +24,11 @@ __int64
         _QWORD, _QWORD);
 __int64 _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
     _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1472720(_QWORD);
 __int64 GameHr_1486c20(float);
 __int64 GameRoutine_15f0540(_QWORD, _QWORD);
 __int64 game_170cac0(_QWORD);
 __int64 game_telop_1775750(_QWORD, _QWORD);
 __int64 game_telop_1775df0(_QWORD, _QWORD);
-__int64 GameRoutine_8696e0(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 SceneCharacter_1400a90(_QWORD, _QWORD);
 __int64 SceneManager_138e5e0(_QWORD, _QWORD);

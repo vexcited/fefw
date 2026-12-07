@@ -28,8 +28,6 @@ __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_70e880(_QWORD, _QWORD);
-__int64 GameRoutine_70ea50(_QWORD, _QWORD);
 __int64 GameRoutine_81a540(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
 __int64 game_gmap_BanquetManager_Exec(_QWORD, _QWORD);

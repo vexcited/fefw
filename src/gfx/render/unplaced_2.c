@@ -26,7 +26,6 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt
 __int64 GameHr_b7fb70(__int64*, _QWORD*, __int64*);
 __int64 gfx_render_b81e20(__int64);
 __int64 GameHr_b869a0(__int64 result);
-__int64 GameRoutine_bf3cc0(__int64, __int64);
 __int64 GameHr_c4a820(_QWORD*);
 __int64 GameHr_c4e670(__int64 result, _QWORD*, __int64);
 __int64 LightingAnimModule_c6da10(__int64 result);
@@ -78,7 +77,6 @@ extern char* GameData_1fc8058;
 extern char* GameData_1fc8068;
 extern char* GameData_1fc8078;
 extern char* GameData_21323d0;
-int8x16_t* GameRoutine_b7ea80(__int64, float32x4_t*);
 long double GameHr_b3ef70(__int64);
 void CharaSceneSetting_Destructor(__int64);
 void GameHr_1938c00(__int64);

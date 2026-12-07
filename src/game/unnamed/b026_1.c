@@ -2482,7 +2482,6 @@ __int64 game_12ddb80(_QWORD, _QWORD);
 __int64 _ZN4game4gmap7SpotMgr14GetCurrentSpotEv(void);
 __int64 _ZN4game4gmap7SpotMgr15OnProgressCycleEi(_QWORD);
 __int64 game_facility_SceneManager_SceneManager(__int64);
-__int64 GameRoutine_13f9040(_QWORD, _QWORD);
 __int64 GameHr_1418aa0(_QWORD);
 __int64 _ZN4game8facility13ReleaseGroupsEv(void);
 __int64 GameHr_145c3e0(void);
@@ -2504,7 +2503,6 @@ __int64 GameHr_1756900(_QWORD, _QWORD);
 __int64 game_menu_1789cf0(_QWORD, _QWORD);
 __int64 GameHr_1916ab0(__int64, char*, __int64, __int64*);
 _QWORD* GameHr_1944620(_QWORD* result);
-__int64 GameRoutine_1951760(__int64 result, unsigned __int8);
 __int64 GameRoutine_19518a0();
 __int64 game_facility_19548c0();
 __int64 GameHr_1954c90();
@@ -2533,7 +2531,6 @@ __int64 _Z16GameStub_19584d0v();
 __int64 game_facility_19584e0();
 __int64 _Z16GameStub_1958510v();
 __int64 _Z16GameStub_1958a10v(__int64);
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
 __int64 game_facility_195a410(_QWORD);
 __int64 GameRoutine_195a5c0(_QWORD);
 __int64 game_facility_anonymous_ProcDivinationSceneHost_PrepareScene();
@@ -5698,7 +5695,7 @@ __int64 GameHr_194f3d0(_QWORD* a1)
   *(a1 - 19) = GameData_2118c88;
   v2 = a1 - 19;
   *a1 = GameData_2118d38;
-  GameRoutine_1958ed0(a1, a1 - 19);
+  FacilitySceneBase_1958ed0(a1, a1 - 19);
   *a1 = GameData_2132488 + 2;
   v3 = (_QWORD*)GameData_212dce8;
   v4 = *(_QWORD*)GameData_212dce8;
@@ -8181,7 +8178,7 @@ __int64 GameHr_1959a90()
 
   result = GameData_226bb88;
   if (GameData_226bb88 != 0) {
-    return GameRoutine_1951760(GameData_226bb88, 1u);
+    return GameHr_1951760(GameData_226bb88, 1u);
   }
   return result;
 }

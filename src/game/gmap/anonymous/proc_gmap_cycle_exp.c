@@ -6,7 +6,6 @@ __int64 Camera_1314ec0(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_1317f10(_QWORD, _QWORD);
 __int64 GameHr_15255d0(__int64);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_7fa250(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_8c4be0(_QWORD);
 __int64 GmapSituation_14dbd80(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);

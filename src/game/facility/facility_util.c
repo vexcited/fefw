@@ -5,19 +5,14 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-_QWORD* GameRoutine_94f740(_QWORD* result, _QWORD*, unsigned __int64, __int64*,
-                           signed __int64);
 __int64 Dir_70d7a0(_QWORD);
 __int64 GameHr_143d0a0(_QWORD, _QWORD);
 __int64 GameHr_1464bd0(_QWORD, _QWORD);
-__int64 GameRoutine_1472420(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1472720(_QWORD);
 __int64 GameHr_159a4a0(void);
 __int64
     _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPPN4game11UnrecoveredILj2EEES6_EENS_4pairIT0_S8_EES8_S8_T1_(
         _QWORD);
 __int64 GameHr_717fc0(_QWORD, _QWORD);
-__int64 GameRoutine_821090(_QWORD);
 __int64 GameHr_86b4e0(_QWORD);
 __int64 GameHr_90dc20(__int64, unsigned __int64*);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
@@ -95,7 +90,6 @@ extern _UNKNOWN GameData_1acace2;
 extern __int64 GameData_212c6c0[2];
 extern __int64 GameData_2249308;
 extern __int64* GameData_212c880[5];
-struct PseudoSret GameRoutine_12dd620(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 FacilityUtil_948f10();
 __int64
 game_facility_FacilityUtil_CalcStableBreeding_lambda0_Invoke(__int64 result);
@@ -1581,7 +1575,7 @@ __int64 FacilityUtil_949cf0()
   __int64 v0;
   __int64 v1;
 
-  v0 = GameRoutine_821090(39);
+  v0 = game_821090(39);
   if (game_GameModeData_instance_ == 0) {
     return 0x400000;
   }

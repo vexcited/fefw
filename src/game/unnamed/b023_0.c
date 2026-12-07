@@ -288,7 +288,7 @@ __int64 GameHr_1741a40(__int64 result);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 
-__int64 GameRoutine_171b990_alt1(__int64 result) __asm__("GameRoutine_171b990");
+__int64 GameRoutine_171b990_alt1(__int64 result) __asm__("GameHr_171b990");
 
 __int64 GmapCorpsMenu_172b6e0(__int64);
 

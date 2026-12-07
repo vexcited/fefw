@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 game_gameui_15d2a40(_QWORD, _QWORD);
 __int64 game_facility_186ad20(_QWORD, _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
@@ -124,7 +123,7 @@ __int64 ProcMaterialItemSelectMenu_Unknown88(__int64 a1)
         __dynamic_cast(result, GameData_212e008[0], GameData_212e010[0], 0);
     if (result != 0) {
       v3 = result;
-      v4 = GameRoutine_155fbe0(a1 + 848, "L_InfoDetail");
+      v4 = LayoutAccessor_155fbe0(a1 + 848, "L_InfoDetail");
       v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3);
       return game_gameui_15d2a40(v4, v5);
     }

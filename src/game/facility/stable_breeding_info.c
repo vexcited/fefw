@@ -66,8 +66,6 @@ __int64 StableBreedingInfo_16c1180(__int64 result);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1585490(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1843470(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
         _QWORD, _QWORD);
@@ -104,9 +102,8 @@ __int64 StableBreedingInfo_Unknown28_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
-__int64
-GameRoutine_1843470_alt1(__int64,
-                         unsigned __int8) __asm__("GameRoutine_1843470");
+__int64 GameRoutine_1843470_alt1(__int64,
+                                 unsigned __int8) __asm__("game_1843470");
 __int64 GameRoutine_92b980_alt1(__int64,
                                 unsigned __int8) __asm__("GameHr_92b980");
 __int64

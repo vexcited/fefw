@@ -23,7 +23,6 @@ __int64 GameManager_a2f940(_QWORD, _QWORD, _QWORD, _QWORD, double);
 __int64 GameManager_a31720(_QWORD, _QWORD);
 __int64 GameManager_a31a20(_QWORD);
 __int64 ui_1572370(_QWORD, _QWORD);
-__int64 GameRoutine_159e7c0(_QWORD, _QWORD);
 __int64 game_menu_anonymous_1673c10(__int64*, char);
 __int64 GameHr_1674ba0(void);
 __int64 game_menu_anonymous_16762b0(_QWORD, _QWORD, _QWORD);

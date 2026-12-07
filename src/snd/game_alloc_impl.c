@@ -5,7 +5,6 @@
 __int64 GameHr_126000(_QWORD);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 _Z15GameStub_a1efd0v(__int64);
-__int64 GameRoutine_e0b20(__int64, __int64, __int64, __int64);
 __int64 Env_e1c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Wind_e59d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);

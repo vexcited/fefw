@@ -26,7 +26,6 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_
     __int64*, __int64, unsigned __int64);
 __int64 GameHr_190240(__int64);
 __int64 _Znwm(__int64);
-__int64 GameRoutine_a392e0(__int64, __int64, ...);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 snd_g_proxy_ptr[2];

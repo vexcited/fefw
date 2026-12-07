@@ -37,7 +37,6 @@ __int64 CombatCamera_1098000(__int64, unsigned int, char, long double);
 __int64 Cursor_734a80(_QWORD, _QWORD);
 __int64 game_1096780(__int64, unsigned __int8*, char);
 __int64 GameHr_109efe0(__int64);
-__int64 GameRoutine_10f1120(__int64, char, __n128);
 __int64 GameHr_10f9f00(__int64, __int64, long double);
 __int64 GameHr_111d240(__int64);
 __int64 GameHr_118e690();
@@ -50,7 +49,6 @@ __int64 GameHr_89aac0(_QWORD, _QWORD);
 __int64 LocatorModule_a7c540(__int64, __int64);
 __int64 GameHr_bd3bc0(__int64, __int64*);
 __int64 GameHr_eb6f10(_QWORD, _QWORD);
-__int64 GameRoutine_f9cf10();
 __int64 _Z15GameStub_f9d200v();
 __int64 _Z15GameStub_f9e050m();
 __int64 HubCharacterNatives_cabfc0(__int64 result, char);
@@ -1641,7 +1639,6 @@ void CharacterRotate_d519c0(int8x16_t*);
 void hub_ui_GainItem(__int64);
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj17EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
-void GameRoutine_f8eee0(__int64);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_d38e30();

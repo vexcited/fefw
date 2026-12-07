@@ -16,7 +16,6 @@ __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 Util_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                      _QWORD);
-__int64 GameRoutine_157ee20(_QWORD, _QWORD);
 __int64 Util_15823b0(__int64* a1, unsigned __int8* a2, char a3, char a4,
                      __int64 a5);
 __int64 GameHr_6ed1a0(_QWORD);
@@ -89,11 +88,9 @@ __int64* InfoTitle_18b9330(__int64 a1, unsigned __int16* a2);
 __int64 InfoTitle_18b9dd0(__int64 a1, _BYTE* a2);
 __int64* InfoTitle_18b9f60(__int64 a1, unsigned __int8* a2);
 __int64* InfoTitle_18ba0f0(__int64 a1, _BYTE* a2);
-__int64* GameRoutine_1889230(__int64, __int64, __int64);
 __int64 AsyncLoadThumbImage_18b72e0_alt1(_QWORD) __asm__(
     "AsyncLoadThumbImage_18b72e0");
 __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 GameHr_5766a0(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

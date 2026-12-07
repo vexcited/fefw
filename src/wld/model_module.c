@@ -5,7 +5,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_19887e0(_QWORD, _QWORD);
-__int64 GameRoutine_a70ec0(__int64 result, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -18,7 +17,6 @@ extern __int64* game_g_frame_clock_ptr[3];
 __int64 ModelModule_Destructor(__int64 a1);
 __int64 ModelModule_Unknown7(__int64 result, long double a2);
 __int64 g3d_instance_model_19850c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19862d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Scene_a70a20(_QWORD, _QWORD);
 __int64 Scene_a70ec0(_QWORD, _QWORD);
 __int64 ModelModule_a7f2a0_alt1(__int64 a1, __int64* a2, int a3,

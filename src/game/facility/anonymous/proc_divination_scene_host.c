@@ -4,10 +4,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_138a920(_QWORD, _QWORD);
 __int64 GameHr_14877f0(_QWORD, _QWORD);
-__int64 GameRoutine_1958ed0(__int64 result, __int64);
-__int64 GameRoutine_19688e0(_QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -28,17 +25,14 @@ extern __int64 GameData_212dd18[3];
 extern __int64 GameData_21f4010;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_2132488;
-unsigned __int64 GameRoutine_19513c0(unsigned __int64 result);
 __int64 ProcDivinationSceneHost_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcDivinationSceneHost_DeletingDestructor");
 __int64 ProcDivinationSceneHost_1968280();
 __int64 ProcDivinationSceneHost_Unknown22_alt1() __asm__(
     "ProcDivinationSceneHost_Unknown22");
 _QWORD* GameHr_1964940(_QWORD* result, __int64);
-__int64 GameRoutine_1450640(_QWORD);
 __int64 game_facility_anonymous_196abd0(__int64, char);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_7a88a0(_QWORD);
 __int64 GameHr_94b9a0(_QWORD);
 __int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneCharacter_1401850(float);
@@ -91,10 +85,8 @@ __attribute__((swiftcall)) void
 SceneEffectManager_1950850(__attribute__((swift_indirect_result)) void*,
                            _QWORD*, __int64, unsigned int);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1967f30(void);
 __int64 GameRoutine_60a020_alt1(_QWORD, _QWORD,
                                 long double) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_67ed20(_QWORD);
 __int64 ProcDivinationSceneHost_1967c00_alt1(void) __asm__(
     "ProcDivinationSceneHost_1967c00");
 __int64 ProcDivinationSceneHost_1967c00_alt2(_QWORD) __asm__(
@@ -148,7 +140,8 @@ const char*
 game_HashString32_alt2(const char* result) __asm__("game_HashString32");
 unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
                                           __int64*) __asm__("GameHr_1130770");
-void GameRoutine_1967f30_alt1(__int64) __asm__("GameRoutine_1967f30");
+void GameRoutine_1967f30_alt1(__int64) __asm__(
+    "ProcDivinationSceneHost_1967f30");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcDivinationSceneHost_19677c0(__int64 a1);

@@ -141,12 +141,8 @@ __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj46EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
 __int64 GameHr_1553220(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64* GameRoutine_15dc060(__int64* result, __int64*, __int64*, __int64*);
-__int64* GameRoutine_15dc4a0(__int64*, __int64*, __int64*, __int64*, __int64*);
-__int64* GameRoutine_15dc780(__int64*, __int64*, __int64*, __int64*, __int64*,
-                             __int64*);
 __int64 GameHr_15f4fa0(__int64, __int64);
 __int64 GameHr_15f7120(__int64, __int64);
 __int64 GameRoutine_16030a0(__int64 result, __int64*, unsigned __int64,
@@ -233,7 +229,7 @@ __int64 GameRoutine_1428370_alt1(__int64, __int64) __asm__("GameHr_1428370");
 __int64 GameRoutine_15ecd50_alt1(__int64,
                                  __int64*) __asm__("ProcPerchScene_15ecd50");
 __int64 GameRoutine_1618f20_alt1(__int64 result, __int64*,
-                                 float*) __asm__("GameRoutine_1618f20");
+                                 float*) __asm__("GameHr_1618f20");
 __int64 GameRoutine_1619240_alt1(__int64, __int64, __int64*,
                                  __int64*) __asm__("GameHr_1619240");
 __int64 GameRoutine_1619460_alt1(__int64*, __int64*, __int64*, __int64*,
@@ -1386,7 +1382,7 @@ __int64* GameHr_15dc780(__int64* a1, __int64* a2, __int64* a3, __int64* a4,
   __int64 v84;
   unsigned int v85;
 
-  result = GameRoutine_15dc4a0(a1, a2, a3, a4, a6);
+  result = GameHr_15dc4a0(a1, a2, a3, a4, a6);
   v13 = *a5;
   v14 = *a4;
   v15 = *a6;
@@ -1751,10 +1747,10 @@ bool GameHr_15dcb40(__int64* a1, __int64* a2, __int64* a3)
       GameRoutine_15dc060(a1, a1 + 1, a2 - 1, a3);
       return true;
     case 4LL:
-      GameRoutine_15dc4a0(a1, a1 + 1, a1 + 2, a2 - 1, a3);
+      GameHr_15dc4a0(a1, a1 + 1, a1 + 2, a2 - 1, a3);
       return true;
     case 5LL:
-      GameRoutine_15dc780(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1, a3);
+      GameHr_15dc780(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1, a3);
       return true;
     default:
       break;
@@ -3224,7 +3220,7 @@ __int64 GameHr_15e4660(__int64 a1)
     _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v2);
     a1 = v3;
   }
-  return GameRoutine_155e140(a1 + 168);
+  return LayoutAccessor_155e140(a1 + 168);
 }
 
 __int64 GameHr_15e5650(_QWORD* a1)

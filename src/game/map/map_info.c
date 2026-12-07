@@ -2,11 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_155ea30(_QWORD);
 __int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_1827b90(_QWORD);
-__int64 GameRoutine_182aaa0(__int64, char);
 __int64 game_map_MapUnitInfo_CloseSimple(__int64, char);
 __int64
     _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj31EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
@@ -612,9 +609,9 @@ __int64 MapInfo_824f10()
     game_map_MapUnitInfo_CloseSimple(GameData_21cf840, 0);
   }
   v2 = GameData_21ed0a0;
-  v3 = GameRoutine_155ea30(GameData_21ed0a0 + 40) & 1;
-  GameRoutine_155e830(v2 + 40, 0);
-  if (v3 != (GameRoutine_155ea30(v2 + 40) & 1)) {
+  v3 = LayoutAccessor_155ea30(GameData_21ed0a0 + 40) & 1;
+  LayoutAccessor_155e830(v2 + 40, 0);
+  if (v3 != (LayoutAccessor_155ea30(v2 + 40) & 1)) {
     game_map_1827b90(v2);
   }
   MapOnMapInfo_1601bf0(GameData_21ed080);
@@ -624,7 +621,7 @@ __int64 MapInfo_824f10()
   if (*(_BYTE*)(GameData_21cf838 + 20) == 1) {
     *(_BYTE*)(GameData_21cf838 + 20) = 0;
   }
-  return GameRoutine_155e830(*GameData_212d580[0] + 40, 0);
+  return LayoutAccessor_155e830(*GameData_212d580[0] + 40, 0);
 }
 
 __int64 MapInfo_825040(_QWORD* a1, int a2)
@@ -1295,9 +1292,9 @@ __int64 MapInfo_Unknown4()
     game_map_MapUnitInfo_CloseSimple(GameData_21cf840, 0);
   }
   v0 = GameData_21ed0a0;
-  v1 = GameRoutine_155ea30(GameData_21ed0a0 + 40) & 1;
-  GameRoutine_155e830(v0 + 40, 0);
-  if (v1 != (GameRoutine_155ea30(v0 + 40) & 1)) {
+  v1 = LayoutAccessor_155ea30(GameData_21ed0a0 + 40) & 1;
+  LayoutAccessor_155e830(v0 + 40, 0);
+  if (v1 != (LayoutAccessor_155ea30(v0 + 40) & 1)) {
     game_map_1827b90(v0);
   }
   MapOnMapInfo_1601bf0(GameData_21ed080);
@@ -1306,7 +1303,7 @@ __int64 MapInfo_Unknown4()
   if (*(_BYTE*)(GameData_21cf838 + 20) == 1) {
     *(_BYTE*)(GameData_21cf838 + 20) = 0;
   }
-  return GameRoutine_155e830(*GameData_212d580[0] + 40, 0);
+  return LayoutAccessor_155e830(*GameData_212d580[0] + 40, 0);
 }
 
 __int64 MapInfo_825b30()
@@ -1318,9 +1315,9 @@ __int64 MapInfo_825b30()
     game_map_MapUnitInfo_CloseSimple(GameData_21cf840, 0);
   }
   v0 = GameData_21ed0a0;
-  v1 = GameRoutine_155ea30(GameData_21ed0a0 + 40) & 1;
-  GameRoutine_155e830(v0 + 40, 0);
-  if (v1 != (GameRoutine_155ea30(v0 + 40) & 1)) {
+  v1 = LayoutAccessor_155ea30(GameData_21ed0a0 + 40) & 1;
+  LayoutAccessor_155e830(v0 + 40, 0);
+  if (v1 != (LayoutAccessor_155ea30(v0 + 40) & 1)) {
     game_map_1827b90(v0);
   }
   MapOnMapInfo_1601bf0(GameData_21ed080);
@@ -1329,7 +1326,7 @@ __int64 MapInfo_825b30()
   if (*(_BYTE*)(GameData_21cf838 + 20) == 1) {
     *(_BYTE*)(GameData_21cf838 + 20) = 0;
   }
-  return GameRoutine_155e830(*GameData_212d580[0] + 40, 0);
+  return LayoutAccessor_155e830(*GameData_212d580[0] + 40, 0);
 }
 
 __int64 MapInfo_Unknown5()
@@ -1349,15 +1346,15 @@ __int64 MapInfo_Unknown5()
     v0 = *(_QWORD*)(GameData_21cf840 + 160);
     if (v0 != 0 && (*(_BYTE*)(v0 + 417) & 0x1C) == 0 &&
         *(_BYTE*)(GameData_21cf840 + 152) == 0) {
-      GameRoutine_182aaa0(GameData_21cf840, 0);
+      MapUnitInfo_182aaa0(GameData_21cf840, 0);
     }
   }
   v2 = GameData_21ed0a0;
   if (*(_QWORD*)(GameData_21ed0a0 + 152) != 0 &&
       *(int*)(GameData_21ed0a0 + 16) <= 0) {
-    v3 = GameRoutine_155ea30(GameData_21ed0a0 + 40) & 1;
-    GameRoutine_155e830(v2 + 40, 1);
-    if (v3 != (GameRoutine_155ea30(v2 + 40) & 1)) {
+    v3 = LayoutAccessor_155ea30(GameData_21ed0a0 + 40) & 1;
+    LayoutAccessor_155e830(v2 + 40, 1);
+    if (v3 != (LayoutAccessor_155ea30(v2 + 40) & 1)) {
       *(_BYTE*)(v2 + 425) = 1;
     }
   }
@@ -1366,7 +1363,7 @@ __int64 MapInfo_Unknown5()
     if (*(_BYTE*)(GameData_21ed080 + 391878) == 1) {
       *(_BYTE*)(GameData_21ed080 + 391878) = 0;
     }
-    GameRoutine_155e830(v4 + 40, 1);
+    LayoutAccessor_155e830(v4 + 40, 1);
     v5 = game_gameui_MenuAnimator_instance_;
     if (game_gameui_MenuAnimator_instance_ != 0) {
       sprintf(v10, "%s%s", "Alpha", "In");
@@ -1388,13 +1385,13 @@ __int64 MapInfo_Unknown5()
   v9 = GameData_21ed088;
   if (GameData_21ed088 == 0 || *(int*)(GameData_21ed088 + 16) <= 0) {
     if (GameData_21ca2f8 == 0) {
-      return GameRoutine_155e830(v9 + 40, 1);
+      return LayoutAccessor_155e830(v9 + 40, 1);
     }
     if (game_GameModeData_instance_ != 0) {
       result = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), &GameData_21d1f10);
       if (result != 0 && *(_BYTE*)(result + 32) != 0) {
-        return GameRoutine_155e830(v9 + 40, 1);
+        return LayoutAccessor_155e830(v9 + 40, 1);
       }
     }
   }

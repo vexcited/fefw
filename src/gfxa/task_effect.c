@@ -10,8 +10,6 @@ __int64 GameHr_5d3770(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fc230(_QWORD);
 __int64 GameHr_604020(_QWORD);
 __int64 game_604060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_615760(_QWORD, _QWORD);
-__int64 GameRoutine_b5ce20();
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern _UNKNOWN* GameData_212c2b0;
@@ -48,7 +46,7 @@ __int64 GameHr_5fe120(__int64, unsigned int, unsigned int, _QWORD*, __int64);
 __int64 GameHr_5fe1a0(__int64, unsigned int, unsigned int, _QWORD*, __int64);
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
                                 __int64) __asm__("game_604060");
-__int64 GameRoutine_615760_alt1(__int64, __int64) __asm__("GameRoutine_615760");
+__int64 GameRoutine_615760_alt1(__int64, __int64) __asm__("game_615760");
 __int64 GameHr_ad5280(__int64*);
 __int64 Manager_bc5490(__int64, __int64, int32x4_t*, __int128*, float, float);
 __int64 ResourceBuilder_b5f0c0();

@@ -11,7 +11,6 @@ __int64 GameHr_5fba80(_QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_ad1740(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_ad4be0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad5280(_QWORD);
 __int64 GameHr_ad5500(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);

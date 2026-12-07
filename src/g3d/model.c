@@ -63,12 +63,10 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 void __attribute__((noreturn)) GameRoutine_a67bb0(_QWORD);
 __int64 Model_a66980(__int64 a1, __int64 a2, int a3);
-_QWORD* GameRoutine_a67360(_QWORD* result, unsigned __int64);
 __int64 ElementRenderer_a74470(__int64 result, __int64, __int64*);
 __int64 _ZN3gxc9GpuMemoryaSEOS0_(_QWORD, _QWORD);
 __int64 _Z15GameStub_5e3aa0m(_QWORD, _QWORD);
 __int64 GameHr_605c70(_QWORD);
-__int64 GameRoutine_a6b760(_QWORD);
 __int64 GameHr_a6bda0(_QWORD, _QWORD);
 __int64 Model_5e2fe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Model_5e3580(_QWORD, _QWORD);
@@ -129,7 +127,7 @@ _QWORD* gxc_GpuMemory_Destroy_GpuMemory_alt1(_QWORD* result) __asm__(
     "gxc_GpuMemory_Destroy_GpuMemory");
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0_alt1(_QWORD* result) __asm__(
     "gxc_GpuMemory_GpuMemory_5d4d0");
-__int64 GameRoutine_a6b760_alt1(__int64) __asm__("GameRoutine_a6b760");
+__int64 GameRoutine_a6b760_alt1(__int64) __asm__("GameHr_a6b760");
 __int64 GameRoutine_a6bda0_alt1(__int64 result,
                                 _QWORD*) __asm__("GameHr_a6bda0");
 __int64 Model_5e36a0_alt1(__int64, __int64) __asm__("Model_5e36a0");

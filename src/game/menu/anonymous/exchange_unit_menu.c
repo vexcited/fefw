@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ExchangeMenu_15c7680(__int64);
-__int64 GameRoutine_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);

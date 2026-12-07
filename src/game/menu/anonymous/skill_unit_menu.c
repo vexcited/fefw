@@ -72,7 +72,6 @@ extern __int64 GameData_22593a0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int* GameHr_932460(unsigned __int8*, __int64*);
-void GameRoutine_157e0f0(__int64*, __int64, _BYTE*);
 void __attribute__((noreturn)) GameRoutine_15baa10();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);

@@ -31,7 +31,6 @@ __int64 BlnPopup_19f2680(__int64 a1);
 __int64* BlnPopup_19f2740(__int64* result, char a2);
 __int64 BlnPopup_19f27a0(__int64 a1);
 __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

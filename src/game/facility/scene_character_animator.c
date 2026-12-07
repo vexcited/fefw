@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_112ea40(_QWORD, _QWORD);
-__int64 GameRoutine_1952140(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -28,11 +27,8 @@ __int64 CharacterAnimator_1079e10(__int64);
 __int64
     _ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14127e0(_QWORD, _QWORD);
-__int64
-GameRoutine_14127e0_alt1(__int64,
-                         unsigned __int8*) __asm__("GameRoutine_14127e0");
-__int64 GameRoutine_1412f00(__int64, __int64, __int64);
+__int64 GameRoutine_14127e0_alt1(__int64,
+                                 unsigned __int8*) __asm__("GameHr_14127e0");
 __int64
     _ZNK3wld6search12ModuleFinderINS0_17CharacterAnimatorEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
@@ -95,7 +91,7 @@ void SceneCharacterAnimator_1412d00_alt1(
     __int64 a3) __asm__("SceneCharacterAnimator_1412d00");
 _BYTE* GameHr_1070320(__int64, unsigned int);
 __int64 GameRoutine_1412f00_alt1(__int64, const char*,
-                                 __int64) __asm__("GameRoutine_1412f00");
+                                 __int64) __asm__("GameHr_1412f00");
 __int64
 game_facility_14187c0_alt1(__int64 result) __asm__("game_facility_14187c0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");

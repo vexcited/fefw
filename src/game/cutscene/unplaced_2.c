@@ -8,8 +8,6 @@ __attribute__((swiftcall)) void game_cutscene_17ffa60(PSEUDO_X8, __int64,
                                                       unsigned __int64);
 __int64 GameHr_17fd3a0(__int64 result, __int64, const char*, __int64);
 __int64 GameHr_634d80(__int64, __int64);
-__int64 GameRoutine_ce5d20(__int64, __int64, __int64, __int64, unsigned __int64,
-                           char);
 __int64 GameHr_ce6740(__int64, __int64);
 __int64 _Z14GameStub_ecb40v(void);
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
@@ -46,7 +44,6 @@ unsigned __int64 strlen(const char*);
 void game_cutscene_180db80(__int64*, __int64, __int64);
 void GameRoutine_1811e40();
 void nn_vfx_bc6f60(__int64, __int64);
-void GameRoutine_ce5c00(__int64);
 void __attribute__((noreturn)) GameRoutine_1800840();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __cxa_guard_release(__int64);

@@ -20,7 +20,6 @@ extern char GameData_2216858;
 extern __int64 GameData_2219068;
 extern __int64 GameData_2265ee0;
 __int64 GameHr_1070c00(_QWORD, _QWORD);
-__int64 GameRoutine_1084940(_QWORD, _QWORD, double);
 __int64 game_108cfd0(_QWORD);
 __n128 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
@@ -41,17 +40,11 @@ __int64 GameHr_667c80(_QWORD);
 __int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 GameHr_876a40(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_a78a90(_QWORD);
-__int64 GameRoutine_d71160(__int64**, __int64, __int64, int);
-__int64 GameRoutine_e273d0(_QWORD);
-__int64 GameRoutine_e28380(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e291a0(_QWORD, _QWORD);
 __int64 GameHr_e29460(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
         _QWORD, _QWORD);
 __int64 ProcCmdBtlSeq_e665e0(__int64 result);
-__int64 GameRoutine_e7da80(double);
-__int64 GameRoutine_ff7720(_QWORD, _QWORD);
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;

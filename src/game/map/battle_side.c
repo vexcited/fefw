@@ -29,7 +29,6 @@ __int64 game_map_MapUtil_EachTerrain(__int64 result, unsigned int, unsigned int,
                                      __int64);
 __int64 GameHr_799290(_QWORD*);
 __int64 GameRoutine_799290_alt1(_QWORD) __asm__("GameHr_799290");
-__int64 GameRoutine_79d190(__int64);
 __int64 GameRoutine_7a69c0(float*, int*, __int64, _DWORD**);
 __int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
 __int64 GameHr_8517e0(int*, int*, __int64, char);
@@ -3437,7 +3436,7 @@ __int64 BattleSide_7a13b0(__int64 a1, int a2)
   int v30;
   int v32;
 
-  if ((GameRoutine_79d190(a1) & 1) == 0) {
+  if ((game_map_79d190(a1) & 1) == 0) {
     return 0;
   }
   v4 = *(_QWORD*)(a1 + 24);

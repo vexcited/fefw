@@ -9,7 +9,6 @@ LayoutAccessor_1560070(__attribute__((swift_indirect_result)) void*, __int64*,
 __int64 Alignment_56b600(_QWORD, _QWORD);
 __int64 ControlCreator_13633c0(void);
 __int64 GameHr_1326a40(_QWORD);
-__int64 GameRoutine_155f760(__int64, __int64, __int64);
 __int64 game_156c5d0(__int64, __int64, char);
 __int64 game_156c910(__int64 result, const char*, int, ...);
 __int64 GameHr_174d580(_QWORD, _QWORD, _QWORD, long double);

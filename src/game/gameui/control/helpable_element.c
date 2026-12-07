@@ -13,7 +13,6 @@ __int64 HelpableElement_18b3070(__int64 a1, __int64* a2);
 __attribute__((swiftcall)) void Element_1885a60(PSEUDO_X8, _QWORD* result);
 __attribute__((swiftcall)) void Element_1886020(PSEUDO_X8, _QWORD* result,
                                                 __int64);
-__int64 GameRoutine_18ae4d0(__int64, _QWORD**, unsigned int);
 __attribute__((swiftcall)) void HelpableElement_18b2990(PSEUDO_X8 x8_,
                                                         _QWORD* a1, __int64 a2);
 __attribute__((swiftcall)) void HelpableElement_18b2a30(PSEUDO_X8 x8_,

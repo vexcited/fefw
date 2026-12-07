@@ -29,7 +29,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern char GameData_2216858;
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
-void GameRoutine_1013ad0(__int64);
 void __attribute__((noreturn)) GameHr_8123d0();
 void game_1013d60(__int64, char, __int64, __int64, __int64, __int64, __int64,
                   __int64, __int64, __int64, unsigned __int64, char*);
@@ -37,7 +36,6 @@ void game_cmdbtl_1011740_alt1(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                               __int64 a5, __int64 a6, __int64 a7, __int64 a8,
                               __int64 a9, __int64 a10, unsigned __int64 a11,
                               char* a12);
-__int64 GameRoutine_1013a50(__int64, char);
 void Field_1013ad0(__int64);
 void game_1013d60_alt1(__int64, char);
 void game_cmdbtl_10118b0(__int64 a1);
@@ -172,7 +170,7 @@ void game_cmdbtl_10118b0(__int64 a1)
     }
   }
   else {
-    GameRoutine_1013a50(*(_QWORD*)(a1 + 56), 1);
+    GameHr_1013a50(*(_QWORD*)(a1 + 56), 1);
   }
 }
 

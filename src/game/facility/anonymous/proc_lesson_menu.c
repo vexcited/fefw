@@ -15,10 +15,6 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 Alignment_56b600(__int64 result);
 __int64 game_gameui_157a1e0(__int64*, unsigned int*, __int64, __int64, __int64,
                             __int64, __int64);
-__int64 GameRoutine_189d120(__int64*, _QWORD*, char, char, char, char, char);
-__int64 GameRoutine_189ddb0(__int64*, unsigned __int8, char);
-__int64 GameRoutine_67ed20(_QWORD*);
-__int64 GameRoutine_6c2b50(__int64);
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64
 _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(

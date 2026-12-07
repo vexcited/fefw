@@ -49,41 +49,16 @@ __int64 _ZNK3snd3fnd10WeakHandle7isValidEv(_QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 _ZN3snd3fnd10WeakHandle3setEPNS_9HandlePtrE(_QWORD, _QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD);
-__int64 GameRoutine_116630(_QWORD);
 __int64 _Z15GameStub_117bb0m(_QWORD);
-__int64 GameRoutine_118d00(_QWORD, _QWORD);
 __int64 Crc32List_118df0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_118fd0m(_QWORD);
 __int64 _Z15GameStub_118ff0m(_QWORD);
 __int64 _Z15GameStub_119020m(_QWORD);
 __int64 _Z15GameStub_119030m(_QWORD);
-struct PseudoSret GameRoutine_11f360(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD);
-struct PseudoSret GameRoutine_11f980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD, _QWORD, _QWORD);
-struct PseudoSret GameRoutine_11fa50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD);
-struct PseudoSret GameRoutine_11fb10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD, _QWORD, _QWORD);
-struct PseudoSret GameRoutine_11fbe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD);
-struct PseudoSret GameRoutine_11fca0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD, _QWORD, _QWORD);
-struct PseudoSret GameRoutine_11fd70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD);
-struct PseudoSret GameRoutine_11fe30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD, _QWORD, _QWORD);
-struct PseudoSret GameRoutine_11ff00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD);
-struct PseudoSret GameRoutine_11ffc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                     _QWORD, _QWORD);
-__int64 GameRoutine_120360(_QWORD, _QWORD, _QWORD, float);
 __int64 snd_126f60(__int64, __int64);
 __int64 GameHr_128050(_QWORD);
 __n128 GameHr_13e440(__int64);
-__int64 GameRoutine_1449c0(void);
 __int64 _Z15GameStub_17be60v(_QWORD, _QWORD);
-__int64 GameRoutine_1901f0(_QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
@@ -118,9 +93,7 @@ __int64
     _ZN2nn6fontll18ScalableFontEngine25InitializeOtfKerningTableEPFPvmmS2_ES2_b_plt(
         _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn6fontll18ScalableFontEngine11SetAutoHintEb_plt(_QWORD, _QWORD);
-__int64 GameRoutine_2870(_QWORD);
 __int64 GameHr_28c0(_QWORD, _QWORD);
-__int64 GameRoutine_2a70(_QWORD);
 __int64 Value_2ad0(__int64*, __int64, __int64);
 __int64 _ZN5physx2Cm9FlushPool21allocateNotThreadSafeEjj(_QWORD, _QWORD,
                                                          _QWORD);
@@ -142,7 +115,6 @@ __int64 GameHr_3abee0(__int64, __int64, __int64, __int64, _QWORD*, __int64,
 __int64
     _ZN5physx7PxArrayIP23PxsCMDiscreteUpdateTaskNS_21PxReflectionAllocatorIS2_EEE15growAndPushBackERKS2_(
         _QWORD, _QWORD);
-__int64 GameRoutine_41e0(__int64, __int64, unsigned __int64);
 __int64 _ZN8timeline12OutputStream5WriteEPKvl(__int64, __int64, __int64);
 __int64 timeline_4720(__int64, __int64, unsigned __int64);
 __int64 GameHr_55b740(_QWORD);
@@ -164,8 +136,6 @@ __int64 _Znam(unsigned __int64);
 void _ZdlPvm(void*, unsigned __int64);
 void _ZdaPv(void*);
 __int64 wld_6a0(unsigned __int64*, __int64, unsigned __int64);
-__int64 GameRoutine_6b7180(_QWORD);
-__int64 GameRoutine_7910(__int64, int8x16_t*);
 __int64 _ZN8timeline11InputStream3GetEv(_QWORD);
 __int64 _Z15GameStub_a1efd0v(__int64);
 __int64 TargetFile_a392e0(_QWORD, const char*, ...);
@@ -177,7 +147,6 @@ __int64
         _QWORD, _QWORD, _QWORD);
 __int64 timeline_cf00(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_f05e0(_QWORD, _QWORD);
-__int64 GameRoutine_f2ce0(void);
 __int64 GameHr_f6360(_QWORD, _QWORD, long double);
 __int64 _ZN3snd3fnd9calcCrc32EPKcj(_QWORD, _QWORD);
 __n128 _ZN3snd3fnd16calcCrc32ReverseEPKcj(_QWORD, _QWORD);

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a867a0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_anonymous_CharacterHolder_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -45,7 +44,7 @@ __int64 CharacterHolder_Destructor(_QWORD* a1)
   result = (__int64)(a1 + 1);
   if (v2 != 0) {
     v3 = (_QWORD*)result;
-    result = GameRoutine_a867a0(result);
+    result = GameHr_a867a0(result);
     *v3 = 0;
   }
   return result;

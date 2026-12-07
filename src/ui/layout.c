@@ -5,8 +5,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 DrawInfo_5769c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1363800(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_579280(_QWORD, _QWORD);
 __int64 _Z15GameStub_57c640mmmm(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_59d3b0m(_QWORD);
 __int64 GameHr_5fc660(_QWORD, _QWORD);

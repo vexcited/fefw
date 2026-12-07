@@ -6,7 +6,6 @@ __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
 __int64 GameHr_75d120(_QWORD, _QWORD);
-__int64 GameRoutine_822180(void);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -27,7 +26,7 @@ void ProcEventBattle_822180();
 __int64 ProcEventBattle_Destructor(__int64 a1)
 {
   *(_QWORD*)a1 = game_map_ProcEventBattle_vtable;
-  GameRoutine_822180();
+  ProcEventBattle_822180();
   *(_QWORD*)a1 = game_ProcInst_vtable;
   if ((*(_WORD*)(a1 + 136) & 0x100) != 0) {
     *(_WORD*)(a1 + 136) &= ~0x100u;
@@ -42,7 +41,7 @@ __int64 ProcEventBattle_DeletingDestructor(__int64 a1)
   __int64 v2;
 
   *(_QWORD*)a1 = game_map_ProcEventBattle_vtable;
-  GameRoutine_822180();
+  ProcEventBattle_822180();
   *(_QWORD*)a1 = game_ProcInst_vtable;
   if ((*(_WORD*)(a1 + 136) & 0x100) != 0) {
     *(_WORD*)(a1 + 136) &= ~0x100u;

@@ -5,7 +5,6 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1091720(_QWORD, long double);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 memory_a19f00(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -20,7 +19,6 @@ extern __int64 GameData_212fe68;
 extern __int64 GameData_21ec7b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212d4e0;
-struct PseudoSret GameRoutine_1095750(_QWORD, _QWORD, _QWORD, float);
 __int64 CombatCharacterSound_1091900(_QWORD* a1);
 void CombatCharacterSound_1091c00_alt1(__int64 a1, int* a2) __asm__(
     "CombatCharacterSound_1091c00");

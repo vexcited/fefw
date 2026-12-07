@@ -12,9 +12,7 @@ __int64
 __int64 game_gameui_1594bd0(_QWORD, _QWORD, _QWORD);
 __int64 game_map_1829460(_QWORD, _QWORD);
 __int64 game_map_1829dc0(_QWORD);
-__int64 GameRoutine_182aaa0(__int64 a1, char a2);
 __int64 GameRoutine_182ac80(_QWORD, _QWORD);
-__int64 GameRoutine_657a50(_QWORD, _QWORD);
 __int64 GameHr_72add0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_72af70(_QWORD);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
@@ -133,7 +131,7 @@ __int64 MapUnitInfo_Destructor(__int64 a1)
   v2 = *(_QWORD*)(a1 + 376);
   if (v2 != 0) {
     if ((*(_WORD*)(v2 + 136) & 1) == 0) {
-      GameRoutine_657a50(v2, 1);
+      ProcInst_657a50(v2, 1);
     }
     *(_QWORD*)(a1 + 376) = 0;
   }
@@ -310,7 +308,7 @@ __int64 MapUnitInfo_1828ea0(__int64 result)
     v1 = *(_QWORD*)(result + 160);
     if (v1 != 0 && (*(_BYTE*)(v1 + 417) & 0x1C) == 0 &&
         *(_BYTE*)(result + 152) == 0) {
-      return GameRoutine_182aaa0(result, 0);
+      return MapUnitInfo_182aaa0(result, 0);
     }
   }
   return result;
@@ -639,7 +637,7 @@ __int64 MapUnitInfo_182aaa0(__int64 a1, char a2)
 
 LABEL_26:
   if ((*(_WORD*)(v3 + 136) & 1) == 0) {
-    GameRoutine_657a50(v3, 1);
+    ProcInst_657a50(v3, 1);
   }
   *(_QWORD*)(a1 + 376) = 0;
 

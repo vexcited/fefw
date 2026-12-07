@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_55dc90(__int64 result);
 __int64 GameHr_5fd120(__int64, __int64);
 __int64 GameHr_5fd2e0(__int64, __int64);
 __int64 GameRoutine_5fdd40(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -11,7 +10,6 @@ __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_21361e0;
 extern __int64* GameData_21361e8;
-void GameRoutine_55dc00(__int64, int);
 __int64 DrawInfo_5768c0(__int64 result, __int64 a2);
 __int64 DrawInfo_5768f0(__int64 result);
 void DrawInfo_576900(__int64 a1, int a2);
@@ -116,11 +114,11 @@ void DrawInfo_576900(__int64 a1, int a2)
 
   v3 = *(_QWORD*)(a1 + 200);
   if (v3 != 0) {
-    GameRoutine_55dc00(v3, a2);
+    DrawInfo_55dc00(v3, a2);
   }
   v5 = *(_QWORD*)(a1 + 208);
   if (v5 != 0) {
-    GameRoutine_55dc00(v5, a2);
+    DrawInfo_55dc00(v5, a2);
   }
 }
 
@@ -131,11 +129,11 @@ __int64 DrawInfo_576950(__int64 a1)
 
   v2 = *(_QWORD*)(a1 + 200);
   if (v2 != 0) {
-    GameRoutine_55dc90(v2);
+    DrawInfo_55dc90(v2);
   }
   result = *(_QWORD*)(a1 + 208);
   if (result != 0) {
-    return GameRoutine_55dc90(result);
+    return DrawInfo_55dc90(result);
   }
   return result;
 }

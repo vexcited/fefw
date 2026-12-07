@@ -6,7 +6,6 @@ __attribute__((swiftcall)) void
     llvm_libcxx_21_libcxx_include___functional_a5cb20(PSEUDO_X8, _QWORD, _QWORD,
                                                       _QWORD);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a5aca0(_QWORD);
 __int64 GameHr_c20ea0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

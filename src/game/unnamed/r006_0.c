@@ -64,7 +64,6 @@ __int64 GameHr_109fee0(_QWORD, float, float);
 
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 
-void GameRoutine_1134ae0(__int64, __int64);
 
 float GameRoutine_113c060(_QWORD);
 
@@ -72,7 +71,6 @@ __int64 GameHr_113c310(_QWORD);
 
 __int64 _ZN2ui14LayoutAccessor8FindPaneEPKc(_QWORD, _QWORD);
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 
@@ -570,7 +568,7 @@ __int64 GameHr_1035980(__int64 result, __int64 a2)
         v17 = v29;
         v16 = v34;
         if ((result & 1) == 0) {
-          result = GameRoutine_1562680(v24, "Select", 1.0);
+          result = GameHr_1562680(v24, "Select", 1.0);
         }
       }
       if (v23 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v23 + 8),
@@ -1932,7 +1930,7 @@ __int64 GameHr_1114a60(__int64 result, __int64 a2, const char* a3,
 
 __int64 GameHr_11302e0()
 {
-  return GameRoutine_1562680(GameData_2130258[0], "FaceOut", 1.0);
+  return GameHr_1562680(GameData_2130258[0], "FaceOut", 1.0);
 }
 
 void GameHr_1133b20(__int64 a1)
@@ -2238,7 +2236,7 @@ __int64 GameHr_113a660(__int64 a1, __int64 a2)
     v15 = *GameData_212d460[0];
     v23_.v24 = 0x2000;
     _ZN3snd3fnd10WeakHandleaSERKS1_(&v23_.v23, v25);
-    GameRoutine_1134ae0(v15, (__int64)&v23_.v23);
+    Seq_1134ae0(v15, (__int64)&v23_.v23);
   }
   if ((v19_.v19[0] & 1) != 0 && v19_.v20 != 0) {
     v16 = 128;
@@ -2270,13 +2268,13 @@ __int64 GameHr_113d7d0(__int64 result)
         (((v1 = *(_DWORD*)(GameData_21ee240 + 156)) & 8) != 0 ? (v2 = 2)
                                                               : (v2 = 3),
          (v2 & v1) == 0)) {
-      GameRoutine_1562680(&GameData_2236800, "Out", 1.0);
+      GameHr_1562680(&GameData_2236800, "Out", 1.0);
       LayoutAccessor_15638b0(&GameData_2236800, "Out", 0);
       LayoutAccessor_1562f00(&GameData_2236800, "Out");
       LayoutAccessor_1563030(&GameData_2236800, "Out", 0);
     }
     else {
-      GameRoutine_1562680(&GameData_2236800, "Out", 1.0);
+      GameHr_1562680(&GameData_2236800, "Out", 1.0);
     }
     result = GameData_2258ba8;
     if (GameData_2258ba8 != 0) {

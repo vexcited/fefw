@@ -7,7 +7,6 @@ __int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_15636c0(_QWORD, _QWORD, _QWORD, float);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_menu_anonymous_1716080(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1716850(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
@@ -83,7 +82,7 @@ __int64 GuideMenuItem_Unknown55(_QWORD* a1)
           std___1___shared_weak_count___release_weak(v4);
         }
         atomic_fetch_add_explicit(v13, 1u, memory_order_relaxed);
-        result = GameRoutine_1716850(v3, a1[11]);
+        result = GuideMenuItem_1716850(v3, a1[11]);
         if (atomic_fetch_add(v13, 0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
           result = std___1___shared_weak_count___release_weak(v4);

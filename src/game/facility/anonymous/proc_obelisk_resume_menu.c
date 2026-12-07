@@ -5,9 +5,6 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_1563280(_QWORD, _QWORD, _QWORD, long double);
 __int64 game_gameui_1593d90(_QWORD, _QWORD);
 extern __int16 GameData_21eea60;
 long double BasicMenu_16df7a0(void);

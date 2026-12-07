@@ -9,7 +9,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MapDrawOutlineGrid_Destructor(_QWORD* a1);
 __int64 MapDrawOutlineGrid_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "MapDrawOutlineGrid_DeletingDestructor");
-_QWORD* GameRoutine_f9f5c0(_QWORD*, _QWORD*);
 _QWORD* game_10027c0(_QWORD*, char*);
 __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);

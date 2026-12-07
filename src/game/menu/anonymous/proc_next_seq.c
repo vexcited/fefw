@@ -102,7 +102,6 @@ extern __int64 GameData_2132370[2];
 extern __int64 game_ProcGameSkipView_instance_;
 extern char* GameData_2131b68[4];
 extern int* GameData_2131b58[2];
-void GameRoutine_8679c0();
 __int64 game_menu_anonymous_ProcNextSeq_CheckNextFree(__int64 a1);
 __int64 ProcNextSeq_16b0370(__int64 a1);
 __int64

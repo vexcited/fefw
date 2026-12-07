@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_108e100(_QWORD, _QWORD, _QWORD, long double);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64 (*game_combat_GambitEffectMainChara_vtable[])();

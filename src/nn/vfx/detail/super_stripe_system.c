@@ -10,13 +10,8 @@ __int64 GameHr_5df100(__int64, unsigned int);
 __int64 _Z15GameStub_5df110v(_QWORD, long double);
 __n128 GameHr_5c02d0(__int64, char);
 extern __int64* GameData_21364f0[4];
-float GameRoutine_5d0cd0(_OWORD*, float32x4_t*, __int64, int, int, float);
 long double SuperStripeSystem_5cfd20(long double result, __int64, __int64,
                                      __int64, __int64, __int64);
-void GameRoutine_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
-                        float*);
-void GameRoutine_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
-                        float*);
 __int64 SuperStripeSystem_5cd920(__int64 a1, double a2, long double a3);
 void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
                               __int64 a5, __int64 a6);
@@ -83,11 +78,11 @@ __int64 SuperStripeSystem_5cd920(__int64 a1, double a2, long double a3)
   v9 = v23;
   LODWORD(a3) = *(_DWORD*)(a1 + 24);
   LODWORD(v9) = *(_DWORD*)(a1 + 28);
-  GameRoutine_5c2d00(v9, a3, v10, v6, v8, (float*)&v23);
+  game_5c2d00(v9, a3, v10, v6, v8, (float*)&v23);
   LODWORD(v12) = *(_DWORD*)(a1 + 24);
   LODWORD(v11) = *(_DWORD*)(a1 + 28);
-  GameRoutine_5c38e0(v11, v12, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 152LL), v4 + 1,
-                     *(_QWORD*)(*(_QWORD*)(a1 + 16) + 568LL), (float*)&v23);
+  game_5c38e0(v11, v12, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 152LL), v4 + 1,
+              *(_QWORD*)(*(_QWORD*)(a1 + 16) + 568LL), (float*)&v23);
   v13 = *v4;
   v14 = v4[1];
   v15 = *(float*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 16) + 568LL) + 24LL) +

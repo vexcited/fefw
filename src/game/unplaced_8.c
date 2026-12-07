@@ -15,19 +15,13 @@ game_195ba40_alt1(__attribute__((swift_indirect_result)) void*,
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64* GameRoutine_165e2a0(__int64* result, __int64*, __int64*, __int64,
-                             __int64, __int64*, __int64);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
-__int64 GameRoutine_1650120(_QWORD, _QWORD);
 __int64 GameHr_1650a00(_QWORD, _QWORD, _QWORD);
 __int64 game_1650cc0(__int64, __int64);
-__int64 GameRoutine_1651170(_QWORD);
 __int64 GameHr_16512e0(_QWORD, _QWORD);
 __int64 GameHr_1651740(_QWORD);
 __int64 GmapUIDef_1653f50(_DWORD*, __int64*);
 __int64 GameHr_165e040(__int64 result, _QWORD*, unsigned __int64, _QWORD*);
-__int64 GameRoutine_165f140(_QWORD, _QWORD);
-__int64 GameRoutine_1679140(__int64 result);
 __int64 GameHr_16ae120(__int64*, __int64);
 __int64 game_16dbb80(__int64*);
 __int64 game_16dc3e0(__int64);
@@ -36,7 +30,6 @@ __int64 spine_1917400(__int64 result, __int64, unsigned __int64, int8x16_t*,
                       char, char);
 __int64 GameHr_191d070(_QWORD);
 __int64 GameHr_191d220(_QWORD);
-__int64 GameRoutine_19805e0(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameHr_715440(_QWORD);
 __int64 GameHr_80cc80(_QWORD);

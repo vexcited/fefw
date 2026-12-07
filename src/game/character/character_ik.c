@@ -6,7 +6,6 @@ bool game_108cdc0(int);
 extern int GameData_21d87e8;
 __int64 game_character_CharacterIK_Startup_lambda0_Invoke(__int64 result);
 void game_character_CharacterIK_Startup_lambda1_Invoke(__int64 a1, int* a2);
-__n128 GameRoutine_109d900(unsigned int*);
 __n128 game_109ded0(__int128*, int8x16_t*, __int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);

@@ -41,13 +41,9 @@ __int64 CharacterBuilder_1084780(long double);
 __int64 Cursor_734a80(_QWORD, _QWORD);
 __int64 Dir_70df40(_QWORD, _QWORD);
 __int64 GameHr_162aea0(__int64, _QWORD*);
-__int64 GameRoutine_18d3900(__int64);
 __int64 save_18d3a00(__int64);
-__int64 GameRoutine_18d3d20(__int64);
 __int64 save_Task_SetSize(__int64, __int64);
-__int64 GameRoutine_18d4120(__int64, __int64);
 __int64 save_18d4220(__int64, __int64, __int64, __int64);
-__int64 GameRoutine_18d4350(__int64, __int64, __int64, __int64);
 __int64 GameHr_1a05260(int**, __int64, char, __int64, char*);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
@@ -57,8 +53,6 @@ __int64
         _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_657460(__int64*, __int64, char);
-__int64 GameRoutine_65d580(__int64 result, __int64);
 __int64 game_templates_66aae0();
 __int64 GameHr_6c6da0(__int64);
 __int64

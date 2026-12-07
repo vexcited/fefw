@@ -8,8 +8,6 @@ __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_145c3e0(void);
 __int64 GameHr_149e3e0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 BasicMenu_16dd8b0(_QWORD, _QWORD, _QWORD);
 __int64 BasicMenu_16df7a0(_QWORD);
@@ -65,7 +63,7 @@ extern __int64* GameData_2132210[3];
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
 extern char* GameData_2083b20[6];
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
@@ -76,7 +74,6 @@ __int64 ProcFastTravelMenu_Unknown88(__int64 a1);
 __int64 ProcFastTravelMenu_Unknown92(__int64 a1);
 __int64 ProcFastTravelMenu_Unknown128(_QWORD* a1);
 __int64 ProcFastTravelMenu_Unknown141(__int64 result, __int64* a2);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 ui_Manager_instance_;
 extern char* GameData_2083b38[3];
 __int64 game_hub_anonymous_ProcFastTravelMenu_OnInit_closure_Invoke(
@@ -595,13 +592,13 @@ __int64 ProcFastTravelMenu_Unknown88(__int64 a1)
                 else {
                   v18 = (char*)&v22_.v22 + 1;
                 }
-                GameRoutine_1562060(a1 + 848, "T_Txt", v18);
+                LayoutAccessor_1562060(a1 + 848, "T_Txt", v18);
                 v19 = "TxtOn";
               }
               else {
                 v19 = "TxtOff";
               }
-              GameRoutine_1562680(a1 + 848, v19, 1.0);
+              GameHr_1562680(a1 + 848, v19, 1.0);
               if ((v22_.v22 & 1) != 0 && v22_.v24 != nullptr) {
                 v20 = 128;
                 if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr +
@@ -615,7 +612,7 @@ __int64 ProcFastTravelMenu_Unknown88(__int64 a1)
             }
             v12 = strlen(v11);
             if (v12 >= 0xFFFFFFFFFFFFFFF7LL) {
-              GameRoutine_60a1d0();
+              String_60a1d0();
             }
             v13 = v12;
             if (v12 >= 0x17) {

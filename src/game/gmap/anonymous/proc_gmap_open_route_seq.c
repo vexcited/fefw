@@ -3,8 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_13289e0(_QWORD);
-__int64 GameRoutine_1329500(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1332f00(_QWORD);
 __int64 SpotMgr_1333c60(void);
 __int64 SpotMgr_1333de0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

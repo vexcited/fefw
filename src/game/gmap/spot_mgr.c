@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1325de0(__int64);
 __int64 GameHr_13261c0(__int64);
 __int64 GameHr_1326420(__int64);
 __int64 GameHr_1326c00(__int64 result, __int64);
@@ -43,8 +42,7 @@ extern __int64* GameData_212c780;
 extern __int64* GameData_212c790;
 extern __int64* GameData_212ca10[133];
 extern __int64* GameData_212ca70[121];
-void GameRoutine_1329500(__int64, char*, char, char);
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_60a230(_QWORD);
@@ -79,7 +77,6 @@ __int64 game_gmap_SpotMgr_CheckWrongAttachment_lambda0_Invoke(__int64 a1,
                                                               __int64* a2);
 __int64 game_gmap_SpotMgr_OnEnterGmap_lambda0_Invoke(__int64 a1, __int64* a2);
 __int64 Dir_70df40(_QWORD, _QWORD);
-__int64 GameRoutine_14b4b70(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64 GameData_21c96e8;
@@ -100,10 +97,8 @@ __attribute__((swiftcall)) void
 SpotMgr_13306e0_alt1(PSEUDO_X8, char**, char,
                      char**) __asm__("SpotMgr_13306e0");
 __int64 GameHr_1325100(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1325de0_alt1(_QWORD) __asm__("GameRoutine_1325de0");
+__int64 GameRoutine_1325de0_alt1(_QWORD) __asm__("GameHr_1325de0");
 __int64 GameRoutine_1326c00_alt1(_QWORD, _QWORD) __asm__("GameHr_1326c00");
-__int64 GameRoutine_14ce840(_QWORD, _QWORD);
-__int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
         _QWORD, _QWORD, _QWORD, _QWORD);
@@ -135,7 +130,6 @@ __int64 game_gmap_SpotMgr_GetCurrentSpot_alt1(void) __asm__(
 __int64 nn_os_LockMutex(_QWORD);
 __int64 std___1___hash_memory(_QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
-__n128 GameRoutine_14a1390(_QWORD*, char);
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 nn_os_UnlockMutex(_QWORD);
@@ -159,7 +153,6 @@ extern __int64 GameData_212c7a0[13];
 extern __int64 GameData_21eea40;
 extern __int64 GameData_21eea50;
 extern __int64 GameData_21f1658;
-float GameRoutine_135bbf0(_QWORD, _QWORD, _QWORD);
 void GameHr_13289e0(__int64);
 void GameRoutine_1328d60_alt1(__int64) __asm__("GameHr_1328d60");
 void __attribute__((noreturn)) GameRoutine_1338190(void);
@@ -230,7 +223,7 @@ unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt2() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
-void GameRoutine_1325de0_alt2(__int64) __asm__("GameRoutine_1325de0");
+void GameRoutine_1325de0_alt2(__int64) __asm__("GameHr_1325de0");
 void SpotMgr_1334560_alt1(__int64) __asm__("SpotMgr_1334560");
 void SpotMgr_13381e0_alt2(__int64*) __asm__("SpotMgr_13381e0");
 void SpotMgr_1338320_alt2(__int64, unsigned int*, int*,
@@ -4401,7 +4394,7 @@ void SpotMgr_1333b80()
       v4 = *(_QWORD*)(v3 + 120);
       *(_BYTE*)(v3 + 178) = 0;
       if (v4 != 0) {
-        GameRoutine_1329500((__int64)&v6, (char*)v3, 0, 1);
+        game_gmap_1329500((__int64)&v6, (char*)v3, 0, 1);
       }
       v5 = *(_QWORD*)(v3 + 280);
       if (v5 != 0) {

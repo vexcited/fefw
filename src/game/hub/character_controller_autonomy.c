@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_da9a80(_QWORD, _QWORD);
-__int64 GameRoutine_e165f0(_QWORD);
 __int64 CharacterControllerAutonomy_Unknown2(__int64 a1);
 __int64 GameHr_e18130(_QWORD);
 __int64 CharacterControllerAutonomy_e165f0(__int64 a1);

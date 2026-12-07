@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e5a4a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GambitCameraSpotIndex_Dispatch_alt1(__int64 a1) __asm__(
     "GambitCameraSpotIndex_Dispatch");
 __attribute__((swiftcall)) void GambitCameraSpotIndex_Unknown3(PSEUDO_X8 x8_);

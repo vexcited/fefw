@@ -6,7 +6,6 @@ extern __int64 GameData_212bf68;
 extern __int64 GameData_21f3d10;
 extern __int64 GameData_2265ee0;
 unsigned __int64 GameHr_18f34a0(__int64, unsigned __int8*);
-__int64 GameRoutine_18f3d00(_QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);

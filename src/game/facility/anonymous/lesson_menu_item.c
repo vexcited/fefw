@@ -4,7 +4,6 @@
 
 __int64 GameHr_1433810(void);
 __int64 GameRoutine_60a020(_QWORD);
-__int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125b8e0(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_1ffa390[])();
@@ -28,7 +27,6 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_156c910(__int64 result, const char*, int, ...);
 __int64 GameHr_715440();
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Pane_58f8a0(__int64);
@@ -37,7 +35,6 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
@@ -49,7 +46,6 @@ extern __int64 GameData_212d690;
 extern char GameData_1a9f09e;
 extern int GameData_1b9e940[];
 void GameHr_a51e10(__int64, unsigned int, int, int);
-void GameRoutine_156c5d0(__int64, __int64, char);
 void game_gameui_1595d90(char*, int, char, char);
 __int64 LessonMenuItem_DrawText(_QWORD* a1);
 __int64 game_156c910(__int64 result, const char*, int, ...);

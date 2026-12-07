@@ -6,8 +6,6 @@ __int64 BattleArea_8bc6c0_alt1(_QWORD) __asm__("BattleArea_8bc6c0");
 __int64 BattleArea_8bc800_alt1(_QWORD) __asm__("BattleArea_8bc800");
 __int64 BattleArea_8bf0e0_alt1(_QWORD, _QWORD, _QWORD, _QWORD,
                                _QWORD) __asm__("BattleArea_8bf0e0");
-__int64 GameRoutine_8bf520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj10ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
         _QWORD);
@@ -24,7 +22,6 @@ __int64 game_map_BattleArea_Impl_Expand_closure_Invoke_alt1(
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 char* BattleArea_8beda0_alt1(char* result, char*, __int64, __int64, char*,
                              __int64) __asm__("BattleArea_8beda0");
-char* GameRoutine_8bde20(char* result, char*, _DWORD*, __int64, char*, __int64);
 extern _UNKNOWN GameData_1a85672;
 extern _UNKNOWN GameData_1ab7e7c;
 extern _UNKNOWN GameData_1af8f85;
@@ -4584,9 +4581,8 @@ char* BattleArea_8be220(char* result, char* a2, _DWORD* a3, unsigned __int64 a4,
       v64 = result;
       v69 = &result[4 * (a4 >> 1)];
       v70 = 4 * (a4 >> 1);
-      GameRoutine_8bde20(result, v69, a3, v63, a5, v63);
-      result =
-          GameRoutine_8bde20(v69, a2, a3, a4 - v63, &a5[4 * v63], a4 - v63);
+      BattleArea_8bde20(result, v69, a3, v63, a5, v63);
+      result = BattleArea_8bde20(v69, a2, a3, a4 - v63, &a5[4 * v63], a4 - v63);
       if (v70 != 0) {
         v71 = v69;
         v72 = a5;

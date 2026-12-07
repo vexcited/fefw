@@ -28,15 +28,10 @@ bool game_facility_FacilityUnitList_GetInstructionPersonCount_lambda0_Invoke(
     __int64 a1, __int64 a2);
 __int64 FacilityUnitList_1460260(__int64 a1, __int64 a2);
 __int64 FacilityUnitList_1460e60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1461340(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
-__int64 GameRoutine_15b7370(_QWORD);
-__int64 GameRoutine_19f0540(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock(_QWORD);
-bool GameRoutine_145c270(__int64, __int64);
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
@@ -66,7 +61,6 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
-__n128 GameRoutine_145f010(__int64**, __int64);
 __n128 GameHr_145f4b0(_QWORD*, _QWORD*);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -117,7 +111,7 @@ __int64
 FacilityUnitList_1461340_alt1(__int64 result, __int64*, __int64*, __int64,
                               __int64, _QWORD*,
                               __int64) __asm__("FacilityUnitList_1461340");
-__int64 GameRoutine_15b7370_alt1() __asm__("GameRoutine_15b7370");
+__int64 GameRoutine_15b7370_alt1() __asm__("ui_game_15b7370");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 bool game_145c270(__int64, __int64);
@@ -2024,7 +2018,7 @@ void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
         return;
       }
       v14 = -a4;
-      for (i = 0; !GameRoutine_145c270(*a2, a1[i]); i += 2) {
+      for (i = 0; !game_145c270(*a2, a1[i]); i += 2) {
         if (__CFADD__(v14++, 1)) {
           return;
         }
@@ -2055,7 +2049,7 @@ void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
             v28 = &v19[2 * (v26 >> 1)];
             v30 = *v28;
             v29 = v28 + 2;
-            if (GameRoutine_145c270(v30, *v20)) {
+            if (game_145c270(v30, *v20)) {
               v19 = v29;
               v26 += ~(v26 >> 1);
             }
@@ -2081,7 +2075,7 @@ void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
             v22 = &v20[2 * (v21 >> 1)];
             v24 = *v22;
             v23 = v22 + 2;
-            if (GameRoutine_145c270(*v19, v24)) {
+            if (game_145c270(*v19, v24)) {
               v21 >>= 1;
             }
             else {
@@ -2224,7 +2218,7 @@ void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
           goto LABEL_92;
         }
         v54 = v52 - 2;
-        if (!GameRoutine_145c270(*(v52 - 2), *(a2 - 2))) {
+        if (!game_145c270(*(v52 - 2), *(a2 - 2))) {
           break;
         }
         v55 = *(a2 - 2);
@@ -2281,7 +2275,7 @@ void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
       } while (v61 != a2);
       v62 = a6;
       while (a2 != a3) {
-        if (GameRoutine_145c270(*a2, *v62)) {
+        if (game_145c270(*a2, *v62)) {
           v63 = *a2;
           v64 = a2[1];
           *a2 = 0;

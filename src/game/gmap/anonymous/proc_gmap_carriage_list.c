@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_167f810(__int64, int, __int64, __int64, int, __int64);
-__int64 GameRoutine_16dd280(void);
 extern __int64 (*GameData_20811e0[])();
 extern __int64 GameData_225e7a0;
 _QWORD* ProcGmapCarriageList_Unknown145(__int64 a1);

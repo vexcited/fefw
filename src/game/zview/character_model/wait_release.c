@@ -9,7 +9,6 @@ extern __int64* GameData_212eba8[8];
 __int64 WaitRelease_Unknown4(__int64 a1);
 __int64 HubCharacterNatives_cf7940(__int64);
 __int64 WaitRelease_cfa2a0(__int64 result, long double);
-char* GameRoutine_cf5da0(__int64);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);
 __int64 WaitRelease_cfa2a0(__int64 result, long double a2);
 __int64 WaitRelease_cfb010(__int64 a1, __int64* a2);

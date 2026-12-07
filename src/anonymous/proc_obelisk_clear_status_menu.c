@@ -31,7 +31,6 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e0c0[7];
 extern __int64* GameData_212e0c8[6];
 extern __int64* GameData_21319b0[6];
-struct PseudoSret GameRoutine_1560070(_QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __n128 ProcObeliskClearStatusMenu_DeletingDestructor_alt1(_QWORD* a1) __asm__(

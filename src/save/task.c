@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19449a0(_QWORD, _QWORD);
 __int64 _Z11GameStub_20v();
 __int64 nn_account_CloseUser(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);

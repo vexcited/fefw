@@ -5,8 +5,6 @@
 __int64 CalculateAllocatedSizeHeap_5c7020(
     __int64 result, __int64 (*)(__int64*, _QWORD, __int64), __int64);
 __int64 _Z15GameStub_5c02c0v(const char*, ...);
-__int64 GameRoutine_5d5380(__int64 result, float*, __int64, __int64, char,
-                           long double);
 __int64 GameHr_5ded20(_DWORD*, __int64, __int64);
 __int64 GameHr_bc3cf0();
 __int64 nn_vfx_5d6ac0(__int64 result, float*, __int64, __int64, char,

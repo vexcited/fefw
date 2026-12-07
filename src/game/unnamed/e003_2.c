@@ -48,30 +48,24 @@ struct PseudoSret _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5e5f00(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a230(_QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD, long double);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD, _QWORD, _QWORD, long double);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_913f40(_QWORD, _QWORD);
-void GameRoutine_a290c0(__int64, __int64, __int64, int, char, float);
-void GameRoutine_a2e0c0(__int64, __int64, long double);
 __int64 GameHr_a81a70(_QWORD, _QWORD);
 __int64 GameHr_a8ee40(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_ad7390(_QWORD);
-__int64 GameRoutine_c09f40(_QWORD, _QWORD);
 __int64 MapAnimModule_c0a320(_QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj35EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
 bool Layout_c13be0(__int64, __int64, __int64, __int64, char);
 __int64 GameHr_c69950(_QWORD);
-__int64 GameRoutine_c69ba0(_QWORD);
 __int64 game_hub_d6f600(__int64, int);
 __int64 MapManager_d6f8d0(_QWORD);
 __int64 game_hub_d85af0(_QWORD);
 __int64 GameHr_e1c860(_QWORD, _QWORD);
-__int64 GameRoutine_ffd760(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a81a70_alt1(__int64,
                                 unsigned __int64) __asm__("GameHr_a81a70");
 __int64 GameRoutine_c0a320_alt1(__int64,

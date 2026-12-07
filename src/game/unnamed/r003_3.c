@@ -19,7 +19,6 @@ extern char GameData_2167610;
 extern char GameData_2167620;
 extern __int64 GameData_21a6070;
 extern __int64 GameData_2265ee0;
-__int64 GameRoutine_1083780(_QWORD, _QWORD);
 __int64 _ZN12CScriptArray2AtEj(_QWORD, _QWORD);
 __int64 _ZNK12CScriptArray7GetSizeEv(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
@@ -47,12 +46,7 @@ __int64 GameRoutine_6b7aa0_alt1(_QWORD, _QWORD, _QWORD,
                                 _QWORD) __asm__("GameHr_6b7aa0");
 __int64 GameRoutine_1a0a4e0_alt1(_QWORD, _QWORD) __asm__(
     "_ZN2nn3mem17StandardAllocator4FreeEPv_plt");
-__int64 GameRoutine_a7bee0(__int64, __int64);
-__int64 GameRoutine_a7c000(_QWORD);
-__int64 GameRoutine_ad6000(_QWORD, _QWORD);
-__int64 GameRoutine_ade2c0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_bda1f0(void);
-__int64 GameRoutine_bda220(void);
 __int64* GameRoutine_6380e0_alt1(__int64, __int64**) __asm__("GameHr_6380e0");
 __int64 CharacterBuilder_1083780(__int64, _BYTE*);
 __int64 GameHr_ad6000(__int64, unsigned __int64);

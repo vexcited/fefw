@@ -4,11 +4,9 @@
 
 _QWORD* GameHr_74d660(__int64, int, char, char);
 __int64 game_40();
-__int64 GameRoutine_68e930(_QWORD, _QWORD);
 __int64 Unit_6c9c00(_QWORD, _QWORD);
 __int64 GameHr_747a00(__int64, __int64, __int64, __int64, char);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
-__int64 GameRoutine_7480e0(__int64, int, int, int*, __int64, __int64);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
         _QWORD);
@@ -26,7 +24,6 @@ __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_Unit_GetJob(_QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-bool GameRoutine_7536a0(_BOOL8 result);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64 GameData_212d210[7];
 extern __int64 GameData_212d218[6];
@@ -867,7 +864,7 @@ __int64 MapUtil_753920(__int64 result, unsigned __int16* a2, __int64 a3)
 
   if (result != 0) {
     v5 = result;
-    if (GameRoutine_7536a0(a3)) {
+    if (MapUtil_7536a0(a3)) {
       result = 0;
       v6 = GameData_212c878[0];
       v7 = *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * *a2);
@@ -2061,7 +2058,7 @@ LABEL_11:
     v23 = a1;
     v24 = v18 >= 0x400 ? 0LL : v18;
     v25 = GameData_212c930;
-    v26 = GameRoutine_68e930(
+    v26 = game_68e930(
         *(_QWORD*)(*(_QWORD*)(*GameData_212c930 + 64) +
                    8LL * *(unsigned __int16*)(*(_QWORD*)(v5 + 72) +
                                               2LL * (unsigned int)v24 + 8)),
@@ -2676,7 +2673,7 @@ __int64 MapUtil_756c20(__int64 a1, __int64 a2)
   char v14;
   __int64 v15;
 
-  if (a1 != a2 && a1 != 0 && a2 != 0 && GameRoutine_7536a0(a2)) {
+  if (a1 != a2 && a1 != 0 && a2 != 0 && MapUtil_7536a0(a2)) {
     v4 = *GameData_212d000[0];
     v5 = *(_QWORD*)(a1 + 440);
     if (v5 != 0) {

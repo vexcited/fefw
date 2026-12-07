@@ -187,7 +187,6 @@ __int64 GameHr_10215d0();
 __int64 GameHr_10217c0();
 __int64 _Z16GameStub_10297a0m();
 __int64 GameHr_1033840();
-__int64 GameRoutine_104bf20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_195a410(_QWORD);
 __int64 sprintf_plt(_QWORD, const char*, ...);
 __int64 strlen_plt(_QWORD);
@@ -205,8 +204,6 @@ __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 _ZN4game12HashString32EPKc(void);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameHr_efb6f0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f88b70(__int64, __int64, __int64, __int64, __int64);
-__int64 GameRoutine_fc3b20(__int64);
 __int64 GameRoutine_efb6f0_alt1(__int64, __int64,
                                 _QWORD*) __asm__("GameHr_efb6f0");
 __int64 ProcChallengeBegin_fc3b20(__int64);

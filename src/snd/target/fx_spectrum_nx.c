@@ -5,7 +5,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 FxSpectrum_Destructor_16f0e0(_QWORD);
-__int64 GameRoutine_16f2b0(void);
 __int64 FxSpectrum_16f2e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16f420(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);

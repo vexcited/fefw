@@ -4,8 +4,6 @@
 
 __int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
-__int64 GameRoutine_b6adf0(_QWORD);
-__int64 GameRoutine_b78b40(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*gfxa_GlobalEnvTask_vtable[])();
@@ -20,10 +18,6 @@ llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
 __int64* GameHr_b3f6c0(_QWORD*, __int64);
 __int64* GameHr_b3f800(_QWORD*, __int64);
 __int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
-__int64 GameRoutine_b3a120(__int64 result, __int64, __int64*, __int64, char,
-                           char);
-__int64 GameRoutine_b77550(__int64, _QWORD*, __int64);
-__int64 GameRoutine_b78660(__int64, __int64);
 __int64 ResourceBuilder_b6adf0(_QWORD*);
 __int64 ResourceBuilder_b78b40(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -415,7 +409,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
   *result = gfxa_GlobalEnvTask_vtable;
   v3 = fw_memory_g_heap_manager_ptr;
   if (v1 != 0) {
-    GameRoutine_b6adf0(v1);
+    ResourceBuilder_b6adf0(v1);
     v4 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v4 = 56;
@@ -464,7 +458,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
       (*(void (**)(__int64))(*(_QWORD*)v12 + 8LL))(v12);
     }
     _Z15GameStub_604050v(v10 + 200);
-    GameRoutine_b78b40(v10 + 8);
+    ResourceBuilder_b78b40(v10 + 8);
     v13 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v13 = 56;
@@ -486,7 +480,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
       (*(void (**)(__int64))(*(_QWORD*)v16 + 8LL))(v16);
     }
     _Z15GameStub_604050v(v14 + 200);
-    GameRoutine_b78b40(v14 + 8);
+    ResourceBuilder_b78b40(v14 + 8);
     v17 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v17 = 56;
@@ -508,7 +502,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
       (*(void (**)(__int64))(*(_QWORD*)v20 + 8LL))(v20);
     }
     _Z15GameStub_604050v(v18 + 200);
-    GameRoutine_b78b40(v18 + 8);
+    ResourceBuilder_b78b40(v18 + 8);
     v21 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v21 = 56;

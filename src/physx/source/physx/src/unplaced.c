@@ -4,7 +4,6 @@
 
 __int64 GameHr_2d8750(_QWORD, _QWORD);
 __int64 PxGetFoundation(_QWORD);
-void GameRoutine_2f3390();
 __int64 physx_source_physx_src_2dc9d0(__int64 a1, _DWORD* a2);
 __int64 physx_source_physx_src_2ec130(__int64 a1);
 __int64 physx_source_physx_src_2f32e0(__int64 a1, __int64 a2, __int64 a3,
@@ -133,7 +132,7 @@ physx_source_physx_src_2f3780(__attribute__((swift_indirect_result)) void* x8_,
         *(_QWORD*)(v2 + 1488));
     return;
   }
-  result = ((__int64 (*)(__int64, const char*))GameRoutine_2f3390)(
+  result = ((__int64 (*)(__int64, const char*))physx_source_physx_src_2f3390)(
       166, "PxDirectGPUAPI::getArticulationGPUAPIMaxCounts(): it is illegal to "
            "call this function if the scene is not c"
            "onfigured for direct-GPU access or the direct-GPU API has not been "

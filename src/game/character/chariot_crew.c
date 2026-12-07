@@ -7,7 +7,6 @@
 __int64 CharacterBuilder_1083bf0(_QWORD);
 __int64 GameHr_10bc1a0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-__n128 GameRoutine_109d5e0(unsigned int*);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterDie_Body_vtable)();
 extern __int64 (*game_character_ChariotCrew_vtable[])();
@@ -17,7 +16,6 @@ __int64 ChariotCrew_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ChariotCrew_DeletingDestructor");
 __attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
                                              float32x4_t*, int8x16_t result);
-__int64 GameRoutine_109f1e0(__int64, _BYTE*);
 __int64 game_character_1116460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -65,12 +63,12 @@ __int64 ChariotCrew_Destructor(__int64 a1)
   __int64 result;
 
   *(_QWORD*)a1 = game_character_ChariotCrew_vtable;
-  GameRoutine_109d5e0((unsigned int*)(a1 + 136));
+  GameHr_109d5e0((unsigned int*)(a1 + 136));
   v2 = *(_QWORD*)(a1 + 160);
   if (v2 != 0) {
     std___1___shared_weak_count___release_weak(v2);
   }
-  GameRoutine_109d5e0((unsigned int*)(a1 + 104));
+  GameHr_109d5e0((unsigned int*)(a1 + 104));
   v3 = *(_QWORD*)(a1 + 128);
   if (v3 != 0) {
     std___1___shared_weak_count___release_weak(v3);

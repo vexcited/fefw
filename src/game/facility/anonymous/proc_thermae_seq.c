@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_195a5c0();
 __int64 game_ProcInst_Unregister(__int64 result);
 __n128
 _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
@@ -37,7 +36,7 @@ __n128 ProcThermaeSeq_Destructor(__int64 a1)
 
   *(_QWORD*)a1 = game_facility_anonymous_ProcThermaeSeq_vtable;
   *(_QWORD*)(a1 + 208) = &GameData_20391b0;
-  GameRoutine_195a5c0();
+  GameHr_195a5c0();
   v2 = *(_QWORD**)(a1 + 192);
   *(_QWORD*)a1 = GameData_2039240;
   if (v2 == (_QWORD*)(a1 + 160)) {

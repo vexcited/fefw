@@ -19,7 +19,7 @@ extern __int64 GameData_2212260;
 __int64 ProcHubSeqAreaChangePlayer_Destructor(__int64 a1);
 __int64 Character_caaee0(__int64 result, int, char);
 __int64 GameHr_e18130(__int64 result);
-__int64 GameRoutine_f6af20_alt1(_QWORD, _QWORD) __asm__("GameRoutine_f6af20");
+__int64 GameRoutine_f6af20_alt1(_QWORD, _QWORD) __asm__("game_f6af20");
 __int64 HubCharacterNatives_cabfc0(__int64 result, char);
 __int64 HubCharacterNatives_cac2c0(__int64 result, int);
 __int64 HubCharacterNatives_caea10(__int64 result, int, char);
@@ -29,7 +29,6 @@ __int64 __cxa_guard_release(_QWORD);
 __int64 game_d523c0(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-__n128 GameRoutine_f6af20(unsigned __int64*, unsigned int);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 bool game_hub_d6f600(__int64, int);
@@ -288,21 +287,20 @@ __int64 ProcHubSeqAreaChangePlayer_f694d0()
   float32x4_t v43;
 
   if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
-    GameRoutine_f6af20((unsigned __int64*)v40_.v40,
-                       *(_DWORD*)(GameData_2212260 + 8));
+    game_f6af20((unsigned __int64*)v40_.v40, *(_DWORD*)(GameData_2212260 + 8));
     if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
       v0 = *(unsigned int*)(GameData_2212260 + 8);
       v1 = (unsigned int)v0 > 3 ? 3 : GameData_1a82b60[v0];
-      GameRoutine_f6af20(LANES128(v43).n128_u64, v1);
+      game_f6af20(LANES128(v43).n128_u64, v1);
       if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
         v35 = v43;
         v36 = *(float32x4_t*)v40_.v40;
-        GameRoutine_f6af20((unsigned __int64*)v40_.v40,
-                           *(_DWORD*)(GameData_2212260 + 8));
+        game_f6af20((unsigned __int64*)v40_.v40,
+                    *(_DWORD*)(GameData_2212260 + 8));
         if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
           v2 = *(unsigned int*)(GameData_2212260 + 8);
           v3 = (unsigned int)v2 > 3 ? 3 : GameData_1a82b60[v2];
-          GameRoutine_f6af20(LANES128(v43).n128_u64, v3);
+          game_f6af20(LANES128(v43).n128_u64, v3);
           if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
             v4 = *(_DWORD*)(GameData_2212260 + 8);
             v5 = 0x1.0000000000000p-1f;
@@ -312,11 +310,11 @@ __int64 ProcHubSeqAreaChangePlayer_f694d0()
             v33 = v5;
             v32 = v43;
             v34 = *(float32x4_t*)v40_.v40;
-            GameRoutine_f6af20((unsigned __int64*)v40_.v40, v4);
+            game_f6af20((unsigned __int64*)v40_.v40, v4);
             if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
               v6 = *(unsigned int*)(GameData_2212260 + 8);
               v7 = (unsigned int)v6 > 3 ? 3 : GameData_1a82b60[v6];
-              GameRoutine_f6af20(LANES128(v43).n128_u64, v7);
+              game_f6af20(LANES128(v43).n128_u64, v7);
               if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
                 v8 = vsubq_f32(v35, v36);
                 v9 = vsubq_f32(v32, v34);
@@ -487,13 +485,12 @@ __n128 ProcHubSeqAreaChangePlayer_f697f0(__int64 a1)
   v3 = *(_QWORD*)(v2 + 56);
   if (*(_DWORD*)(v2 + 1112) == 2 && v3 != 0) {
     if ((*(_BYTE*)(GameData_2212260 + 12) & 1) == 0 ||
-        (GameRoutine_f6af20(LANES128(v25).n128_u64,
-                            *(_DWORD*)(GameData_2212260 + 8)),
+        (game_f6af20(LANES128(v25).n128_u64, *(_DWORD*)(GameData_2212260 + 8)),
          (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0) ||
         ((unsigned int)(v5 = *(unsigned int*)(GameData_2212260 + 8)) > 3
              ? (v6 = 3)
              : (v6 = GameData_1a82b60[v5]),
-         GameRoutine_f6af20(LANES128(v24).n128_u64, v6),
+         game_f6af20(LANES128(v24).n128_u64, v6),
          (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
       GameHr_8123d0();
     }
@@ -708,8 +705,7 @@ void ProcHubSeqAreaChangePlayer_f6a230(__int64 a1)
   v7 = *(_QWORD*)(v6 + 56);
   if (*(_DWORD*)(v6 + 1112) == 2 && v7 != 0) {
     if ((*(_BYTE*)(GameData_2212260 + 12) & 1) == 0 ||
-        (GameRoutine_f6af20(LANES128(v27).n128_u64,
-                            *(_DWORD*)(GameData_2212260 + 8)),
+        (game_f6af20(LANES128(v27).n128_u64, *(_DWORD*)(GameData_2212260 + 8)),
          (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
       GameHr_8123d0();
     }
@@ -720,7 +716,7 @@ void ProcHubSeqAreaChangePlayer_f6a230(__int64 a1)
     else {
       v10 = GameData_1a82b60[v9];
     }
-    GameRoutine_f6af20(LANES128(v26).n128_u64, v10);
+    game_f6af20(LANES128(v26).n128_u64, v10);
     v11 = *(float*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 168) + 24LL) + 16LL) +
                     364LL);
     if (*(_BYTE*)(v7 + 44) != 1 || *(_DWORD*)(v7 + 40) != 3) {
@@ -830,21 +826,20 @@ __int64 ProcHubSeqAreaChangePlayer_f6a440()
   float32x4_t v44;
 
   if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
-    GameRoutine_f6af20((unsigned __int64*)v41_.v41,
-                       *(_DWORD*)(GameData_2212260 + 8));
+    game_f6af20((unsigned __int64*)v41_.v41, *(_DWORD*)(GameData_2212260 + 8));
     if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
       v0 = *(unsigned int*)(GameData_2212260 + 8);
       v1 = (unsigned int)v0 > 3 ? 3 : GameData_1a82b60[v0];
-      GameRoutine_f6af20(LANES128(v44).n128_u64, v1);
+      game_f6af20(LANES128(v44).n128_u64, v1);
       if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
         v34 = v44;
         v36 = *(float32x4_t*)v41_.v41;
-        GameRoutine_f6af20((unsigned __int64*)v41_.v41,
-                           *(_DWORD*)(GameData_2212260 + 8));
+        game_f6af20((unsigned __int64*)v41_.v41,
+                    *(_DWORD*)(GameData_2212260 + 8));
         if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
           v2 = *(unsigned int*)(GameData_2212260 + 8);
           v3 = (unsigned int)v2 > 3 ? 3 : GameData_1a82b60[v2];
-          GameRoutine_f6af20(LANES128(v44).n128_u64, v3);
+          game_f6af20(LANES128(v44).n128_u64, v3);
           if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
             v4 = *(_DWORD*)(GameData_2212260 + 8);
             v5 = 0x1.0000000000000p-1f;
@@ -854,7 +849,7 @@ __int64 ProcHubSeqAreaChangePlayer_f6a440()
             v33 = v5;
             v31 = v44;
             v32 = *(float32x4_t*)v41_.v41;
-            GameRoutine_f6af20((unsigned __int64*)v41_.v41, v4);
+            game_f6af20((unsigned __int64*)v41_.v41, v4);
             if ((*(_BYTE*)(GameData_2212260 + 12) & 1) != 0) {
               v6 = *(unsigned int*)(GameData_2212260 + 8);
               v7 = vsubq_f32(v34, v36);
@@ -940,7 +935,7 @@ __int64 ProcHubSeqAreaChangePlayer_f6a440()
                 v22 = GameData_1a82b60[v6];
               }
               v35 = vceqzq_f32(v19);
-              GameRoutine_f6af20(LANES128(v44).n128_u64, v22);
+              game_f6af20(LANES128(v44).n128_u64, v22);
               v23 = vsubq_f32(v44, *(float32x4_t*)v41_.v41);
               v24 = vmulq_f32(v23, v23);
               LANES128(v24).n128_u64[0] =
@@ -1026,13 +1021,12 @@ void ProcHubSeqAreaChangePlayer_f6a760(__int64 a1)
   float32x4_t v25;
 
   if ((*(_BYTE*)(GameData_2212260 + 12) & 1) == 0 ||
-      (GameRoutine_f6af20(LANES128(v25).n128_u64,
-                          *(_DWORD*)(GameData_2212260 + 8)),
+      (game_f6af20(LANES128(v25).n128_u64, *(_DWORD*)(GameData_2212260 + 8)),
        (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0) ||
       ((unsigned int)(v2 = *(unsigned int*)(GameData_2212260 + 8)) > 3
            ? (v3 = 3)
            : (v3 = GameData_1a82b60[v2]),
-       GameRoutine_f6af20(LANES128(v24).n128_u64, v3),
+       game_f6af20(LANES128(v24).n128_u64, v3),
        (*(_BYTE*)(GameData_2212260 + 12) & 1) == 0)) {
     GameHr_8123d0();
   }

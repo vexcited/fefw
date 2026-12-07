@@ -13,7 +13,6 @@ __int64 nn_os_StartThread(_QWORD);
 __int64 nn_os_WaitLightEvent(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-long double GameRoutine_a8d980(_QWORD);
 __int64 WorkerThread_194daa0(__int64 a1, unsigned int a2, __int64 a3,
                              __int64* a4);
 __int64 WorkerThread_Unknown4(__int64 result);

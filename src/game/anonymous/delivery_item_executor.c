@@ -8,7 +8,6 @@ __int64 GameHr_12623a0(_QWORD, _QWORD, _QWORD);
 __int64 game_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
 __int64 game_6c6ec0(_QWORD);
-__int64 GameRoutine_8f7120(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 __int64 DeliveryItemExecutor_Destructor(__int64 a1, unsigned __int16* a2);

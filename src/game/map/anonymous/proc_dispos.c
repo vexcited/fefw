@@ -15,11 +15,8 @@ __int64 ProcDispos_Destructor(__int64 a1);
 _QWORD* Image_72b6c0(_QWORD*);
 __int64 DisposFile_6bc220(_QWORD);
 __int64 GameHr_1919fb0(_QWORD, _QWORD);
-__int64 GameRoutine_73e2a0(__int64 result, _QWORD*, unsigned __int16, int, int,
-                           __int64);
 __int64 GameHr_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_74e080(_QWORD, _QWORD);
-__int64 GameRoutine_9903e0(_QWORD);
 __int64 Image_72a260(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 Image_72b4a0(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 UnitActor_8194d0(_QWORD);

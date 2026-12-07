@@ -4,7 +4,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 __int64 ProcTrainingUnitMenu_Unknown160_alt1() __asm__(

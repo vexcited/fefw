@@ -9,7 +9,6 @@ extern __int64* GameData_21319e8[10];
 __int64 SkillPoolMenu_Unknown85(__int64 a1);
 __int64 SkillPoolMenu_Unknown139(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_15df0e0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 bool game_gameui_157b780(_BOOL8 result, _DWORD*);
 extern __int64 (*game_menu_anonymous_EquipMenuItem_SkillPool_vtable[])();
@@ -368,7 +367,7 @@ game_menu_anonymous_SkillPoolMenu_AddItemList_closure_Invoke_15bccf0(__int64 a1,
   *(_QWORD*)(v4 + 88) = v7;
   *(_QWORD*)(v4 + 96) = v5;
   *(_DWORD*)(v4 + 108) = v8;
-  *(_DWORD*)(v4 + 112) = GameRoutine_15df0e0(v7, a2);
+  *(_DWORD*)(v4 + 112) = game_15df0e0(v7, a2);
   *(_QWORD*)v4 = game_menu_anonymous_EquipMenuItem_SkillPool_vtable;
   return BasicMenuCursor_16e0c00(v2, v4);
 }

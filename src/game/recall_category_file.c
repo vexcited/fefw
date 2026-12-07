@@ -66,8 +66,6 @@ extern __int64 GameData_21f9078;
 extern char GameData_1a9f09e;
 extern char GameData_1ae5b6b[];
 extern char GameData_1afcff3[];
-unsigned __int64 GameRoutine_9eb2c0(unsigned __int64 result, unsigned __int8,
-                                    __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_9f1790();
 void __attribute__((noreturn)) GameRoutine_9f17b0();
@@ -89,7 +87,7 @@ void GameRoutine_66d660_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 void GameRoutine_9eb2c0_alt1(unsigned __int8, unsigned __int8,
-                             __int64) __asm__("GameRoutine_9eb2c0");
+                             __int64) __asm__("RecallCategoryFile_9eb2c0");
 void GameRoutine_9f1800_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_"
     "typeImPN4game11UnrecoveredILj21EEEEENS_22__unordered_map_hasherImNS_"

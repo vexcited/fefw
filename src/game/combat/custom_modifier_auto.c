@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_110c660(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212d448[9];
 __int64 CustomModifier_Auto_Unknown3(__int64 a1);
@@ -152,7 +151,7 @@ __int64 CustomModifier_Auto_Unknown3(__int64 a1)
       }
     }
   }
-  return GameRoutine_110c660(a1);
+  return CustomModifier_Auto_110c660(a1);
 }
 
 __int64 CustomModifier_Auto_110c660(__int64 a1)

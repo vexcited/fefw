@@ -15,7 +15,6 @@ __int64 ProcGrowSeq_Destructor(__int64 a1);
 __int64 GameHr_1373b10(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1373bf0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_telop_17685e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_67ef00(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_6fcb20(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(

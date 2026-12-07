@@ -3,8 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* Element_1886290(__int64, _QWORD*);
-_QWORD* GameRoutine_188fdc0(__int64, int, int, int, int, unsigned __int8, int,
-                            char, int);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -28,12 +26,11 @@ __int64* StatusNum_1890ac0_alt1(__int64 a1,
                                 int a2) __asm__("StatusNum_1890ac0");
 __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Element_1886290_alt1(_QWORD, _QWORD) __asm__("Element_1886290");
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameRoutine_188fdc0_alt1(__int64, int, int, int, int, unsigned __int8,
-                                 int, char, int) __asm__("GameRoutine_188fdc0");
+                                 int, char, int) __asm__("StatusNum_188fdc0");
 __int64 GameRoutine_188fdc0_alt2(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  _QWORD, _QWORD,
-                                 _DWORD) __asm__("GameRoutine_188fdc0");
+                                 _DWORD) __asm__("StatusNum_188fdc0");
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_alt1(_QWORD) __asm__("__cxa_guard_acquire");

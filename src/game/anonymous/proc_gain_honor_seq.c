@@ -7,7 +7,6 @@ __int64 ItemSeq_8af940(__int64, __int64*, __int64, char**, char**, char);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-__int64** GameRoutine_8af240(__int64** result, __int64**);
 extern _UNKNOWN GameData_1abbb9c;
 extern __int64 (*GameData_1fa9000[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

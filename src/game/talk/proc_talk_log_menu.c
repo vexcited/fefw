@@ -7,7 +7,6 @@ __int64 GameHr_113da20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_1567590(_QWORD, _QWORD);
 __int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_159e540(_QWORD);
 __int64 BasicMenu_16dd280(_QWORD);
 __int64 BasicMenu_16df7a0(_QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -37,8 +36,6 @@ __int64 ProcTalkLogMenu_17d09c0(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_113b050(PSEUDO_X8, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 ControlCreator_13633c0(void);
-__int64 GameRoutine_1139a00(_QWORD);
-__int64 GameRoutine_8679c0(_QWORD);
 __int64 MessageManager_a51280(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16de2e0(_QWORD, _QWORD);
@@ -50,7 +47,7 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_21f1de8;
 extern __int64 game_ProcFadeView_instance_;
 __int64 ProcTalkLogMenu_Unknown84(__int64 a1);
-_QWORD* GameRoutine_159e540_alt1(__int64) __asm__("GameRoutine_159e540");
+_QWORD* GameRoutine_159e540_alt1(__int64) __asm__("game_159e540");
 __attribute__((swiftcall)) void
 GameRoutine_113b050_alt1(PSEUDO_X8, const char*) __asm__("GameRoutine_113b050");
 __int64
@@ -80,7 +77,8 @@ int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 void GameHr_8679c0();
-void GameRoutine_1139a00_alt1(_QWORD*) __asm__("GameRoutine_1139a00");
+void GameRoutine_1139a00_alt1(_QWORD*) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_1139a00");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 _QWORD* GameHr_17d3100(_QWORD* result, __int64, char);

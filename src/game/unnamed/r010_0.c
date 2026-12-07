@@ -24,13 +24,9 @@ __int64 _ZN6cspine10SpineModel13AsyncArgumentD2Ev(_QWORD);
 __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10StatusItemEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16dd8b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_18515e0(_QWORD);
-__int64 GameRoutine_18714a0(_QWORD, _QWORD, _QWORD);
 __int64 StatusItem_188df50(_QWORD, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_191a170(_QWORD, _QWORD);
 __int64 GameHr_191ae50(_QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
@@ -42,7 +38,6 @@ __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
 __int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
 __int64 _ZN4game4util6FormatEPKcz(const char*, ...);

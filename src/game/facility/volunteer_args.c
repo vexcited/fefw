@@ -41,11 +41,8 @@ __attribute__((swiftcall)) void game_95f260(PSEUDO_X8, _QWORD);
 __int64 Dir_70d7a0(_QWORD);
 __int64 GameHr_143d0a0(_QWORD, _QWORD);
 __int64 GameHr_143d340(_QWORD, _QWORD);
-__int64 GameRoutine_1741620(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_17b8bd0(_QWORD);
-__int64 GameRoutine_70e760(_QWORD);
 __int64 game_820d50(_QWORD);
-__int64 GameRoutine_821090(_QWORD);
 __int64 GameHr_822320(_QWORD);
 __int64 GameHr_86b4e0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -484,7 +481,7 @@ __int64 VolunteerArgs_947910(__int64 a1)
       v3 = a1;
       v6 = 7;
     }
-    v9 = GameRoutine_821090(v6);
+    v9 = game_821090(v6);
     if (game_GameModeData_instance_ != 0) {
       v10 = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), v9);

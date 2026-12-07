@@ -4,9 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d92a40(_QWORD);
-__int64 GameRoutine_d93540(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d95860(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -587,7 +584,7 @@ __int64 SmoothPath_Unknown4(__int64 a1)
   __int64 v5;
 
   if (*(_BYTE*)(a1 + 12) == 1) {
-    GameRoutine_d92a40(a1);
+    SmoothPath_d92a40(a1);
   }
   else {
     SmoothPath_d930a0_alt1(a1);
@@ -603,7 +600,7 @@ __int64 SmoothPath_Unknown4(__int64 a1)
       v2 = *(_QWORD*)(a1 + 56);
     } while (v4 < (*(_QWORD*)(a1 + 64) - v2) >> 4);
   }
-  return GameRoutine_d95860(a1);
+  return game_zview_d95860(a1);
 }
 
 void SmoothPath_d92a40(__int64 a1)

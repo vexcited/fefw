@@ -85,8 +85,6 @@ _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm4ELm4EEENS_9allocatorIS3_EEE9pus
 __int64 Cursor_730ff0(__int64, float*);
 __int64 ui_1566440(_QWORD, _QWORD);
 __int64 game_telop_175d500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cee580(_QWORD*);
-__int64 GameRoutine_e5fa20(_DWORD*);
 __int64 ProcMapSeqZoomViewer_fb13e0(__int64 result, char);
 __int64 Situation_7677a0(__int64*, float, float, float);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -132,8 +130,6 @@ float CharacterAnimator_1079580(__int64, int, long double, float, float);
 float Unit_6c7fa0(__int64, __int64);
 float fmodf(float, float);
 void CharacterRotate_d519c0(int8x16_t*);
-void GameRoutine_cfc7c0(__int64, float*, char, float);
-void GameRoutine_f56340(__int64, int);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void __attribute__((noreturn)) String_60a250(const char*);
@@ -563,7 +559,7 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
   v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
   v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
   v2 = GameData_212d028[0];
-  GameRoutine_e5fa20(*(_DWORD**)(*(_QWORD*)GameData_212d028[0] + 40LL)),
+  GameHr_e5fa20(*(_DWORD**)(*(_QWORD*)GameData_212d028[0] + 40LL)),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
       v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
   game_map_zv_f56340(*(_QWORD*)(*(_QWORD*)v2 + 80LL), 0),

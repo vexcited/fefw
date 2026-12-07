@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_198c1e0(_QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_c24fe0(_QWORD);
 __int64 GameHr_c25240(_QWORD, _QWORD);
 __int64 GameHr_c253a0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -15,11 +14,8 @@ __int64 wld_map_MapEffectPlacer_PlaceCommon(__int64 a1, __int64* a2, float a3);
 __int64 wld_map_MapEffectPlacer_PlaceCommon_lambda0_Invoke(__int64 result);
 __int64 wld_map_MapEffectPlacer_PlaceTagged_lambda0_Invoke(__int64 result);
 __attribute__((swiftcall)) void wld_c2c890(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_14a1e70(_QWORD, float);
-__int64 GameRoutine_14a3920(long double, long double);
 __int64 GameHr_14a3a60(_QWORD, _QWORD, long double);
-__int64 GameRoutine_98ed40(_QWORD);
 __int64 wld_bd16c0(_QWORD, _QWORD);
 __int64 GameHr_c26680(_QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
@@ -115,7 +111,7 @@ __int64 wld_map_MapEffectPlacer_PlaceCommon(__int64 a1, __int64* a2, float a3)
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v8 + 8), 1u,
                               memory_order_relaxed);
   }
-  GameRoutine_c24fe0(v9);
+  ObjectGroup_c24fe0(v9);
   result = GameHr_c25240(v9 + 200, (int)v6);
   v11 = (_DWORD*)a2[9];
   v12 = (_DWORD*)a2[10];

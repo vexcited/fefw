@@ -30,7 +30,6 @@ __attribute__((swiftcall)) void GameRoutine_aa1a00(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 bool GameHr_aa1b50(_QWORD, _QWORD);
 __int64 GameHr_aa1dd0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c702b0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_c70850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void gfxa_aa1540(PSEUDO_X8, __int64, __int64,
                                             __int64, __int64, __int64, int*);

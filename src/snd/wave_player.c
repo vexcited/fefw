@@ -33,7 +33,6 @@ float WavePlayer_Unknown201(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                             __int64 a5, __int64 a6);
 void WavePlayer_188660(__int64 a1, _WORD* a2, _WORD* a3);
 __int64 Crc32List_119b10(_QWORD);
-__int64 GameRoutine_1835b0(_QWORD*);
 __int64 Obj_1261b0(void);
 __int64 WavePlayer_184f70_alt1(_QWORD, _QWORD) __asm__("WavePlayer_184f70");
 __int64 nn_os_InitializeMutex(_QWORD, _QWORD, _QWORD);
@@ -74,8 +73,6 @@ float WavePlayer_184a90(__int64 a1, __int64 a2, int a3, float result,
 __int64 WavePlayer_186740(__int64 a1, int a2, int* a3, _DWORD* a4);
 __int64 BaseNx_278ad0(__int64, unsigned int, __int64);
 __int64 BaseNx_288c90(char);
-__int64 GameRoutine_14ba80(__int64, int, const char*);
-__int64 GameRoutine_188f70(__int64, __int64);
 __int64 StartInfoNX_14b920();
 __int64 StreamHeaderLoadTask_2967a0(__int64);
 __int64 StreamHeaderLoadTask_2967e0(__int64);

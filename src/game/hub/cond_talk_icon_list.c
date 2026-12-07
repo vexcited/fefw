@@ -8,7 +8,6 @@ extern __int64 (*game_hub_MapIconList_vtable)();
 extern __int64 GameData_212dc38[7];
 extern __int64 fw_memory_g_heap_manager_ptr;
 float fmodf(_QWORD, float, float);
-void GameRoutine_1035650(__int64, __int64, __int64, float*);
 __int64 CondTalkIconList_Unknown3(__int64 result, __int64 a2);
 void CondTalkIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
                                __int64 a5);

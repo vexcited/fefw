@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7f9b60(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -1099,7 +1098,7 @@ __int64 GameConst_7f9a10(unsigned __int64* a1, char* a2)
   *(_BYTE*)(v5 + 24) = v7;
   *(_QWORD*)v5 = 0;
   *(_QWORD*)(v5 + 8) = v6;
-  result = GameRoutine_7f9b60(v6, v5 + 16);
+  result = GameConst_7f9b60(v6, v5 + 16);
   if (result != 0) {
     v10 = 128;
     if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
@@ -1436,7 +1435,7 @@ _QWORD* game_GameConst_Initialize_lambda0_Invoke(__int64 a1,
   *(_BYTE*)(v5 + 24) = v2;
   *(_QWORD*)v5 = 0;
   *(_QWORD*)(v5 + 8) = v3;
-  result = GameRoutine_7f9b60(v3, (__int64*)(v5 + 16));
+  result = GameConst_7f9b60(v3, (__int64*)(v5 + 16));
   if (result != nullptr) {
     v8 = 128;
     if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {

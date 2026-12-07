@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5a2080(__int64);
 __int64 _Z15GameStub_5b2420m(_QWORD);
 __int64 _Z15GameStub_5b2430m(_QWORD);
 __int64 _Z15GameStub_5b2470m(_QWORD);
@@ -908,7 +907,7 @@ __int64 RoundRectShape_Unknown2(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   __int64 _18;
 
   _Z15GameStub_5b24e0mm(a1, a2);
-  GameRoutine_5a2080(a1);
+  RoundRectShape_5a2080(a1);
   _Z15GameStub_5b24f0mm(a1, a4);
   v6 = _Z15GameStub_5b24a0m(a1);
   if (v6 == 2) {

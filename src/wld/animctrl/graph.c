@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d29060(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*wld_animctrl_Graph_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

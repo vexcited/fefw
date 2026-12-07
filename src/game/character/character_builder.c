@@ -15,11 +15,9 @@ __int64 GameHr_1087f80(_QWORD, _QWORD);
 __int64 GameHr_10965c0(_QWORD, _QWORD);
 __int64 game_10a0100(_QWORD, _QWORD);
 __int64 game_10cbfe0(_QWORD, _QWORD);
-__int64 GameRoutine_112aaa0(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_a59e60(_QWORD, _QWORD);
 __int64 Model_a64140(_QWORD);
 __int64 GameHr_a8c0c0(_QWORD);
 __int64 GameHr_ce3010(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -179,10 +177,7 @@ __int64 CharacterAppearance_1074940(__int64);
 __int64 game_character_107ec40(__int64);
 __int64 GameHr_10adb80(_DWORD*, _BYTE*);
 __int64 GameHr_10e8800(__int64*, __int64);
-__int64 GameRoutine_a867a0(__int64 result);
-__int64 GameRoutine_d31080(__int64 result);
 __int64 Model_a661a0(__int64, int, __int64, int);
-__n128 GameRoutine_10e8690(_QWORD*);
 bool CharacterAnimator_107aaa0(__int64, int);
 bool GameHr_108cb20(int);
 extern _QWORD GameData_212d168;

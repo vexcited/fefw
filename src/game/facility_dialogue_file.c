@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_196e540(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_975940(__int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);

@@ -16,8 +16,6 @@ __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void
 game_facility_1451020(PSEUDO_X8, unsigned __int64, __int64, __int64);
 __int64 AnimCtrlModule_a78450(_QWORD, _QWORD);
-__int64 GameRoutine_1456360(_QWORD);
-__int64 GameRoutine_b3aee0(_QWORD);
 __int64 SceneCameraWorkUpdater_14531a0_alt1(_QWORD, _QWORD) __asm__(
     "SceneCameraWorkUpdater_14531a0");
 __int64 SceneCameraWorkUpdater_1453690_alt1(
@@ -100,7 +98,7 @@ float game_facility_144f680_alt1(float32x4_t*,
                                  __int64) __asm__("game_facility_144f680");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_b3aee0_alt1(float32x4_t*) __asm__("GameRoutine_b3aee0");
+void GameRoutine_b3aee0_alt1(float32x4_t*) __asm__("gfx_render_b3aee0");
 void SceneCameraWorkUpdater_14531a0_alt2(__int64, __int64) __asm__(
     "SceneCameraWorkUpdater_14531a0");
 void SceneCameraWorkUpdater_1453690_alt2(
@@ -2730,7 +2728,7 @@ game_facility_SceneCameraWorkUpdater_StateTickSpline_Tick_lambda0_Invoke(
   v16 += 32;
   *a2 = v16;
   {
-    GameRoutine_b3aee0(v16);
+    gfx_render_b3aee0(v16);
     return;
   }
 }

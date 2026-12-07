@@ -11,8 +11,6 @@ __int64 game_combat_110b040(_QWORD, _QWORD, _QWORD);
 __int64 game_cutscene_AnimPlayer_LoadMaterialAnim(__int64, __int64, _QWORD*);
 __int64 GameRoutine_17fe9d0(__int64, __int64*, unsigned __int8*, char);
 __int64 GameRoutine_17fede0(__int64, __int64*, unsigned __int8*, char, char);
-__int64 GameRoutine_17ff8a0(__int64 result);
-__int64 GameRoutine_1805160(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
@@ -82,9 +80,6 @@ __int64 CharacterActor_17fede0(__int64 a1, __int64* a2, unsigned __int8* a3,
 __int64 CharacterActor_17ff8a0(__int64 result);
 __attribute__((swiftcall)) void game_cutscene_17fd5a0(PSEUDO_X8, _DWORD*);
 __int64 CharacterBuilder_1083e90(_QWORD, _QWORD);
-__int64 GameRoutine_17fd1a0(__int64*);
-__int64 GameRoutine_17ffec0(__int64 result, __int64);
-__int64 GameRoutine_f8e6c0(_QWORD);
 __int64 PostEffectActor_17fb700(_QWORD, _QWORD);
 __int64 game_cutscene_AnimPlayer_PlayMaterialAnim(__int64 result, __int64,
                                                   _QWORD*, long double);
@@ -101,7 +96,6 @@ extern __int64 (*GameData_20ddd68[])();
 extern __int64 (*GameData_20dde68[])();
 extern int* GameData_2131fb0;
 extern unsigned int GameData_1c0b528[3];
-float GameRoutine_618640(_QWORD, double, double);
 float32x4_t* game_cutscene_17fd220(float32x4_t**, float32x4_t*);
 void CharacterActor_Unknown4(__int64 a1, long double a2, float a3);
 __int64 GameRoutine_ce3010_alt1(__int64, __int64, __int64, unsigned int,
@@ -2166,8 +2160,8 @@ __int64 CharacterActor_Unknown2(__int64 result)
         }
       }
     LABEL_55:
-      GameRoutine_17ff8a0(*(_QWORD*)(v2 + 272));
-      result = GameRoutine_17ff8a0(*(_QWORD*)(v2 + 280));
+      CharacterActor_17ff8a0(*(_QWORD*)(v2 + 272));
+      result = CharacterActor_17ff8a0(*(_QWORD*)(v2 + 280));
       v40 = *(_QWORD*)(v2 + 264);
       if (v40 != 0) {
         result = std___1___shared_weak_count_lock(*(_QWORD*)(v2 + 16));
@@ -2384,7 +2378,7 @@ __int64 CharacterActor_Unknown2(__int64 result)
           return result;
         }
         if (*(_QWORD*)(v2 + 216) != *(_QWORD*)(v2 + 224)) {
-          result = GameRoutine_1805160(*(_QWORD*)(v2 + 264));
+          result = CharacterActor_1805160(*(_QWORD*)(v2 + 264));
         }
         v19 = 2;
         goto LABEL_91;

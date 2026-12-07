@@ -10,7 +10,6 @@ struct PseudoSret {
 __int64
     _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj21EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
         _QWORD, _QWORD);
-__int64 GameRoutine_7bfc60(_QWORD, _QWORD);
 __int64 game_singleton_fe96c0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -162,7 +161,7 @@ void Cursor_730b20(__int64 a1, int a2, int a3)
       v15 = *(_QWORD*)(GameData_21cd140 + 432);
       v18[0] = *(_QWORD*)(v8 + 16);
       v18[1] = v14;
-      GameRoutine_7bfc60(v15, v18);
+      Camera_7bfc60(v15, v18);
     }
   }
 }
@@ -236,7 +235,7 @@ void Cursor_730cb0(__int64 a1, char* a2)
       v15 = *(_QWORD*)(GameData_21cd140 + 432);
       v18[0] = *(_QWORD*)(v8 + 16);
       v18[1] = v14;
-      GameRoutine_7bfc60(v15, v18);
+      Camera_7bfc60(v15, v18);
     }
   }
 }
@@ -900,7 +899,7 @@ void Cursor_7317c0(__int64 a1)
         v14 = *(_QWORD*)(GameData_21cd140 + 432);
         v25[0] = *(_QWORD*)(v7 + 16);
         v25[1] = v13;
-        GameRoutine_7bfc60(v14, v25);
+        Camera_7bfc60(v14, v25);
       }
     }
     v16 = *(_QWORD*)(a1 + 200);

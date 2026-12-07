@@ -140,7 +140,6 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 __int64 wld_Crc32_alt2(int, unsigned __int8*, unsigned __int64);
 int __cxa_guard_acquire_alt2(__int64);
 void __cxa_guard_release_alt2(__int64);
-unsigned __int64 GameRoutine_11c4280(__int64, __int64);
 void CharacterBuilder_107e140_alt1(__int64, _QWORD*, __int64);
 void game_evt_demo_CharacterWork_Equip(__int64 a1, char* a2, __int128* a3,
                                        __int128* a4, __int128* a5,
@@ -229,7 +228,7 @@ void game_evt_demo_CharacterWork_Equip(__int64 a1, char* a2, __int128* a3,
   GameData_21d9cf0 = GameData_21d9ce8;
   GameData_21d9d50 = GameData_21d9d48;
   GameData_21d9d78 = 8;
-  GameRoutine_11c4280(a1, (__int64)f_.v37);
+  GameHr_11c4280(a1, (__int64)f_.v37);
   v14 = (__int64*)fw_memory_g_heap_manager_ptr;
   v15 = (_QWORD*)fw_memory_HeapManager_Allocate_alt2(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 11832, 16, 0);

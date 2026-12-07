@@ -56,7 +56,6 @@ __int64 Manager_13114c0(__int64 result);
 __int64 game_playreport_Manager_ReportBmap_lambda0_Invoke(__int64 result,
                                                           __int64* a2,
                                                           unsigned int* a3);
-__int64 GameRoutine_130f910(__int64, __int64, ...);
 __int64 GameHr_715440();
 __int64 GameSideStoryData_12b56c0(_QWORD*, unsigned __int64**);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -1565,7 +1564,7 @@ __int64 Manager_130f220(__int64 a1)
             *v17 == 0) {
           v17 = "undefined";
         }
-        GameRoutine_130f910((__int64)v59_.v59, v14, v17),
+        Manager_130f910((__int64)v59_.v59, v14, v17),
             v14 = COERCE_AS(__typeof__(v14),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         if (*(_BYTE*)(a1 + 88) == 1) {

@@ -5,10 +5,6 @@
 __int64 GameHr_5dfe60(__int64 result, unsigned __int16);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
-float GameRoutine_5e9320(__int64, _DWORD*);
-void GameRoutine_5e9180(__int64, float*, unsigned __int8*, long double);
-void GameRoutine_5e9260(__int64, float*, unsigned __int8*, __int64,
-                        long double);
 __int64 ShapeAnimObj_Unknown4(__int64 a1, __int64 a2);
 __int64 ShapeAnimObj_5ea620(__int64 a1, __int64 a2, __int64 a3);
 void ShapeAnimObj_Unknown2(__int64 a1);
@@ -356,7 +352,7 @@ void ShapeAnimObj_Unknown2(__int64 a1)
     v3 = 48LL * *(unsigned __int16*)(a1 + 100);
     do {
       v4 = *(_QWORD*)(*(_QWORD*)(a1 + 104) + 40LL) + v2;
-      GameRoutine_5e9320(
+      ShapeAnimObj_5e9320(
           v4, (_DWORD*)(*(_QWORD*)(a1 + 72) + 4LL * *(int*)(v4 + 40)));
       v2 += 48;
     } while (v3 != v2);
@@ -590,7 +586,7 @@ void ShapeAnimObj_Unknown3(__int64 a1, long double a2)
           if ((*(_BYTE*)(*(_QWORD*)(a1 + 88) + v14 + 3) & 0x40) == 0) {
             *(float*)&a2 = v2;
             v15 = *(_QWORD*)(*(_QWORD*)(a1 + 104) + 40LL) + v13;
-            GameRoutine_5e9260(
+            ShapeAnimObj_5e9260(
                 v15 - 36, (float*)(v6 + 4LL * *(int*)(v15 + 4)),
                 (unsigned __int8*)(*(_QWORD*)(a1 + 128) + *(int*)(v15 + 4)),
                 *(_QWORD*)(a1 + 48) + 12LL * *(int*)v15, a2);
@@ -608,9 +604,9 @@ void ShapeAnimObj_Unknown3(__int64 a1, long double a2)
         if ((*(_BYTE*)(*(_QWORD*)(a1 + 88) + v10 + 3) & 0x40) == 0) {
           *(float*)&a2 = v2;
           v11 = (int*)(*(_QWORD*)(*(_QWORD*)(a1 + 104) + 40LL) + v9);
-          GameRoutine_5e9180((__int64)(v11 - 10), (float*)(v6 + 4LL * *v11),
-                             (unsigned __int8*)(*(_QWORD*)(a1 + 128) + *v11),
-                             a2);
+          ShapeAnimObj_5e9180((__int64)(v11 - 10), (float*)(v6 + 4LL * *v11),
+                              (unsigned __int8*)(*(_QWORD*)(a1 + 128) + *v11),
+                              a2);
         }
         v10 += 4;
         v9 += 48;

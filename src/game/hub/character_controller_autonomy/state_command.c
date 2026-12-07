@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_da9a80(_QWORD, _QWORD);
 __int64 StateCommand_Unknown4(__int64 a1);
 __int64 CharacterInputPlayer_da9a80(__int64 result, __int64);
 

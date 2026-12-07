@@ -2,11 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cf66e0(_QWORD);
-__int64 GameRoutine_cfa2a0(_QWORD);
-__int64 GameRoutine_d4e240(_QWORD, _QWORD);
-__int64 GameRoutine_d523c0(_QWORD);
-__int64 GameRoutine_da9a80(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN GameData_22110b8;

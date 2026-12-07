@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19449a0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_DestroyThread(_QWORD);
 __int64 nn_os_FinalizeLightEvent(_QWORD);

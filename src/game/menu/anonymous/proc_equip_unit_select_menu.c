@@ -6,8 +6,6 @@ __int64 GameHr_12f1a00(__int64);
 __int64 GameHr_12f2150(__int64);
 __int64 GameHr_12f21e0(__int64);
 __int64 GameHr_12f2270(__int64);
-__int64 GameRoutine_16cd2a0(_QWORD, _QWORD);
-__int64 GameRoutine_16cdaa0(_QWORD, _QWORD);
 __int64 GameRoutine_17ae020(_QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -82,7 +80,6 @@ game_menu_anonymous_ProcEquipUnitSelectMenu_BCall_closure0_Invoke(__int64 a1,
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 CorpsManager_9726e0(_QWORD);
 __int64 ui_game_15b7370(void);
-__int64 GameRoutine_17aed00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 game_Unit_IsUnlocked(_QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
@@ -565,7 +562,7 @@ __int64 ProcEquipUnitSelectMenu_Unknown112(__int64* a1)
     if (v15 == 7 || v15 == 8) {
       GameHr_12f2270(v17);
     LABEL_32:
-      v18 = GameRoutine_16cd2a0(a1, *((unsigned int*)a1 + 338));
+      v18 = EquipUnitSelectMenu_16cd2a0(a1, *((unsigned int*)a1 + 338));
       v19 = *a1;
       *((_DWORD*)a1 + 338) = v18;
       (*(void (**)(__int64*))(v19 + 704))(a1);

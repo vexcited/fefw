@@ -60,7 +60,6 @@ extern __int64 GameData_212c608[2];
 extern __int64 GameData_21316c8;
 extern __int64 GameData_21c96e8;
 extern __int64 game_GameModeData_instance_;
-long double GameRoutine_752d30(_QWORD, _QWORD);
 void game_gmap_13412c0(float32x4_t*, __int64, float);
 void __attribute__((noreturn)) GameRoutine_14b6540(void);
 void __attribute__((noreturn))

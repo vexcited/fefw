@@ -14,8 +14,6 @@ __int64 GameHr_e98e00();
 __int64
 _ZN4game21ProcJumpableSingletonINS_4menu12_GLOBAL__N_117TalkSelectSeqProcENS1_13TalkSelectSeq5LabelEE9ApplyJumpEv();
 __int64 GameHr_e99120();
-__int64 GameRoutine_e99170();
-__int64 GameRoutine_e991a0();
 __int64 _Z15GameStub_e991d0m();
 __int64 _Z15GameStub_e991f0m();
 __int64 _Z15GameStub_e99200v();

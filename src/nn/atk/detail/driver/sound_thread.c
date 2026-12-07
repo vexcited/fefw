@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_289fa0(__int64);
 __int64 _Z15GameStub_2b4940v(_QWORD);
 __int64 _Z15GameStub_2b4a10v(_QWORD);
 __int64 GameHr_2b4a20(_QWORD);
@@ -32,8 +31,6 @@ __int64 BaseNx_2a1860(void);
 __int64 BaseNx_2a18e0(_QWORD);
 __int64 _Z15GameStub_289fe0m(_QWORD);
 __int64 _Z15GameStub_28b220m(_QWORD, _QWORD);
-__int64 GameRoutine_2a0ec0(_QWORD);
-__int64 GameRoutine_2a2020(__int64, int);
 __int64 GameHr_2ab960(_QWORD, _QWORD);
 __int64 SoundArchivePlayer_289d60(_QWORD);
 __int64 SoundVoiceNX_14e360_alt1(_QWORD) __asm__("SoundVoiceNX_14e360");
@@ -865,7 +862,7 @@ __int64 SoundThread_Unknown2(__int64 a1)
     GameRoutine_2ab960_alt1((__int64)v11 + 1328);
     (*(void (**)(__int64))(a1 + 1112))(a1 + 1288);
     (*(void (**)(__int64))(a1 + 1112))(a1 + 1360);
-    GameRoutine_2a2020(a1, 0);
+    SoundThread_2a2020(a1, 0);
     (*(void (**)(__int64))(a1 + 1112))(a1 + 1368);
     (*(void (**)(__int64))(a1 + 1112))(a1 + 1296);
     v12 = *((_DWORD*)SoundVoiceNX_14e360_alt2() + 56);

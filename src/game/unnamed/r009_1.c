@@ -5,9 +5,7 @@
 extern int* GameData_212deb0;
 extern _UNKNOWN* GameData_212deb8;
 extern __int64 GameData_2131da0[6];
-__int64 GameRoutine_1084940(_QWORD, _QWORD, float);
 __int64 _ZN2ui14LayoutAccessor11SetPriorityEi(_QWORD, _QWORD);
-__int64 GameRoutine_17c4f00(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);

@@ -3,10 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_gmap_132a900(_QWORD, _QWORD);
-__int64 GameRoutine_134efc0(_QWORD, _QWORD);
-__int64 GameRoutine_14a1390(__int64*, char);
-__int64 GameRoutine_14b7a80(_QWORD);
-__int64 GameRoutine_14b8500(__int64);
 __int64 GameHr_14b8ca0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -45,7 +41,6 @@ __int64 BladeResonance_14b8270(__int64 a1);
 __int64 BladeResonance_14b8500(_QWORD);
 __int64 game_gmap_133dba0(_QWORD, _QWORD);
 __int64 game_gmap_1347b30(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1536e70(_QWORD);
 __int64 SpotMgr_1334160(_QWORD, _QWORD);
 __int64 TelopParts_17cc7d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TroopMgr_13485a0(__int64);
@@ -73,8 +68,7 @@ __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 std___1___shared_weak_count___release_weak_alt2(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-__n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
-__n128 GameRoutine_14a1390_alt1(_QWORD*, char) __asm__("GameRoutine_14a1390");
+__n128 GameRoutine_14a1390_alt1(_QWORD*, char) __asm__("GameHr_14a1390");
 __n128 GameHr_14a1520(_QWORD*, char);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
@@ -599,7 +593,7 @@ LABEL_28:
       }
     }
     *(_QWORD*)(v24 + 8) = v29;
-    return GameRoutine_14b8500(v24);
+    return GameHr_14b8500(v24);
   }
   return result;
 }

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_947cc0(_QWORD);
 bool StayMenuItem_Unknown58(__int64 a1);
 _QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
 __int64 GameHr_16ee520(__int64);
@@ -347,7 +346,7 @@ LABEL_70:
 
 bool StayMenuItem_Unknown58(__int64 a1)
 {
-  return (unsigned int)GameRoutine_947cc0(*(unsigned int*)(a1 + 88)) == 0;
+  return (unsigned int)VolunteerArgs_947cc0(*(unsigned int*)(a1 + 88)) == 0;
 }
 
 __int64 game_facility_anonymous_StayMenuItem_UpdateHelp(__int64 a1)

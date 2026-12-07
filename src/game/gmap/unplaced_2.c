@@ -18,10 +18,9 @@ snd_playAt_ff5f0_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 __int64** game_8af240(__int64** result, __int64**);
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64* game_821090(int);
-__int64 GameRoutine_1010220(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14a10d0_alt1(_QWORD, _QWORD, _QWORD,
-                                 _QWORD) __asm__("GameRoutine_14a10d0");
+                                 _QWORD) __asm__("GameHr_14a10d0");
 __int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameHr_1656a50(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_1656a90(_QWORD);
@@ -69,7 +68,6 @@ __int64 std___1___next_prime(_QWORD);
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 __n128 GameHr_17b8f40(__int64, char);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 nn_os_UnlockMutex_alt1(_QWORD) __asm__("nn_os_UnlockMutex");

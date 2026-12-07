@@ -4,8 +4,6 @@
 
 __int64 EffectAux_2af6c0(_QWORD, _QWORD);
 __int64 EffectAux_2af740(_QWORD, _QWORD);
-__int64 GameRoutine_16ee40(void);
-__int64 GameRoutine_16f740(void);
 __int64 nn_atk_EffectAux_GetRequiredMemSize_27dd70(_QWORD);
 __int64 nn_atk_EffectAux_SetEnabled(_QWORD, _QWORD);
 __int64 nn_audio_detail_FftInitializeInternalImpl(_QWORD, _QWORD);

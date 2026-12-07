@@ -14,7 +14,6 @@ __int64 Pane_58f8a0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
-__n128 GameRoutine_191f160(__int64, unsigned __int8*);
 __n128 SpineBuildArgument_Unknown16(__int64, __int64);
 __n128 TrickEntity_7d1480(__int64);
 __n128 cspine_SpineModel_AsyncArgument_Destroy_AsyncArgument(__int64);

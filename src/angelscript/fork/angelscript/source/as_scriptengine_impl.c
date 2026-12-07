@@ -4,7 +4,6 @@
 
 bool GameHr_2606c0(__int64, __int64, __int64, __int64, __int64, __int64,
                    __int64, __int64);
-void GameRoutine_1cf860();
 __int64 asCScriptEngine_1d1000(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                                __int64* a5, __int64 a6, __int64 a7, __int64 a8);
 _QWORD* asCGeneric_asCGeneric(_QWORD* result, __int64, __int64, __int64,
@@ -137,7 +136,8 @@ __int64 asCScriptEngine_1d1000(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
             }
           }
         }
-        v17 = ((__int64 (*)(_QWORD*, __int64, _QWORD))GameRoutine_1cf860)(
+        v17 = ((__int64 (*)(_QWORD*, __int64,
+                            _QWORD))angelscript_fork_angelscript_source_1cf860)(
             a1, a2, *(unsigned int*)(v16 + 272));
         *a5 = v17;
         if (*(_BYTE*)(*(_QWORD*)(v16 + 344) + 64LL) == 1) {

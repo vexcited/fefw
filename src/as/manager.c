@@ -41,8 +41,6 @@ __int64 GameHr_606c30(_QWORD);
 __int64 GameRoutine_627e70_alt1(__int64, __int64, char, __int64,
                                 char) __asm__("GameRoutine_627e70");
 __int64 GameHr_62ddc0(_QWORD, _QWORD);
-__int64 GameRoutine_62ec90(__int64, __int64);
-__int64 GameRoutine_652cd0(__int64, __int64, __int64, int);
 __int64 as_d9db40(_QWORD, _QWORD, _QWORD);
 __int64 Registration_629740(_QWORD, _QWORD);
 __int64 Registration_629e60(_QWORD);
@@ -149,7 +147,7 @@ void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
 __int64 Manager_d9c8c0(__int64 a1, unsigned __int64* a2);
 __int64 GameHr_62ec90(__int64, __int64);
 __int64 GameRoutine_652cd0_alt1(__int64, const char*, __int64,
-                                int) __asm__("GameRoutine_652cd0");
+                                int) __asm__("scene_652cd0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt2(__int64) __asm__("nn_os_UnlockMutex");
 __int64 strcpy_alt1(__int64, const char*) __asm__("strcpy");
@@ -1866,7 +1864,7 @@ LABEL_21:
   *(_DWORD*)(v38 + 4 * v39) = -1;
   nn_os_UnlockMutex(a1 + 5096);
   v41 = *(_QWORD*)(a1 + 5072) + 2272LL * v40;
-  GameRoutine_62ec90(v41, a1);
+  GameHr_62ec90(v41, a1);
   v46 = *(unsigned int*)(v41 + 8);
   if ((_DWORD)v46 != 0x2000 &&
       (v47 = &as_g_context_slots_alt1[2LL * v46])[1] == v41) {
@@ -2168,7 +2166,7 @@ __attribute__((swiftcall)) void Manager_62b880(PSEUDO_X8 x8_, __int64 a1,
   *(_DWORD*)(v16 + 4 * v17) = -1;
   nn_os_UnlockMutex_alt4(a1 + 5096);
   v19 = *(_QWORD*)(a1 + 5072) + 2272LL * v18;
-  GameRoutine_62ec90(v19, a1);
+  GameHr_62ec90(v19, a1);
   v20 = *(unsigned int*)(v19 + 8);
   if ((_DWORD)v20 != 0x2000 &&
       (v21 = &as_g_context_slots_alt2[2LL * v20])[1] == v19) {

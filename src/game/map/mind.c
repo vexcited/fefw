@@ -7,11 +7,9 @@ struct PseudoSret {
 };
 _QWORD* GameHr_70f550(_QWORD* result, _QWORD*);
 __int64 GameHr_1307480(_QWORD, __int64, char);
-__int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c51e0_alt1(__int64 result) __asm__("GameRoutine_6c51e0");
+__int64 GameRoutine_6c51e0_alt1(__int64 result) __asm__("game_6c51e0");
 __int64 GameHr_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
-__int64 GameRoutine_6c6ec0_alt1(__int64) __asm__("GameRoutine_6c6ec0");
+__int64 GameRoutine_6c6ec0_alt1(__int64) __asm__("game_6c6ec0");
 __int64 Unit_6cc0a0(_QWORD);
 __int64 GameHr_6fcce0(__int64);
 __int64* ProcDispos_744860(__int64);
@@ -105,7 +103,6 @@ CharacterBuilder_1084780_alt1(__int64) __asm__("CharacterBuilder_1084780");
 __int64 Cursor_734a80(__int64, __int64*);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 GameHr_74b220(_QWORD*, __int64, unsigned int, unsigned int, int);
-__int64 GameRoutine_7aac70(__int64, int);
 __int64 MapUnitInfo_1828ef0_alt1(__int64 result,
                                  __int64) __asm__("MapUnitInfo_1828ef0");
 __int64 Mind_744b00_alt1(_QWORD) __asm__("Mind_744b00");

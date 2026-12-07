@@ -7,15 +7,10 @@ __attribute__((swiftcall)) void GameRoutine_c9bf60(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void game_hub_cbbcc0(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
 __attribute__((swiftcall)) void GameRoutine_db2180(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_c9c320(_QWORD);
 __int64 GameHr_cae2c0(_QWORD, _QWORD);
 __int64 game_d58680(__int64, _QWORD*, __int64*);
-__int64 GameRoutine_d6a700(unsigned __int64*, __int64);
 __int64 GameHr_d6aa20(__int64);
-__int64 GameRoutine_d82e50(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
 __int64 game_e149a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e152d0(_QWORD);
 __int64 HubDisposFileReader_Destructor(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -23,7 +18,6 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-bool GameRoutine_d5b4e0(__int64);
 extern __int64 (*GameData_1fddb00[])();
 extern __int64 (*GameData_1fddb90[])();
 extern __int64 (*GameData_1fddbe0[])();
@@ -42,13 +36,10 @@ __attribute__((swiftcall)) void LocatorDispos_db1e20(PSEUDO_X8,
                                                      __int64* result);
 __attribute__((swiftcall)) void LocatorDispos_db1f30(PSEUDO_X8,
                                                      unsigned __int8*);
-__int64 GameRoutine_c9be50(__int64, unsigned int, __int64*);
-__int64 GameRoutine_c9c320_alt1(__int64 result) __asm__("GameRoutine_c9c320");
-__int64 GameRoutine_cacc00(__int64 result);
-__int64 GameRoutine_d82e50_alt1(__int64, __int64) __asm__("GameRoutine_d82e50");
+__int64 GameRoutine_c9c320_alt1(__int64 result) __asm__("GameHr_c9c320");
+__int64 GameRoutine_d82e50_alt1(__int64, __int64) __asm__("GameHr_d82e50");
 __int64 GameRoutine_e149a0_alt1(__int64, __int64,
                                 unsigned __int64) __asm__("game_e149a0");
-__int64 GameRoutine_f49100(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -77,8 +68,7 @@ __attribute__((swiftcall)) void
 LocatorDispos_db2180(PSEUDO_X8, unsigned __int8*, unsigned __int8*);
 __int64 GameHr_e152d0(_BYTE*);
 __int64 GameRoutine_cae2c0_alt1(__int64*, __int64) __asm__("GameHr_cae2c0");
-__int64 GameRoutine_f49100_alt1(__int64,
-                                const char*) __asm__("GameRoutine_f49100");
+__int64 GameRoutine_f49100_alt1(__int64, const char*) __asm__("GameHr_f49100");
 __int64 game_hub_d6a700(unsigned __int64*, __int64);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -90,8 +80,8 @@ int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_cacc00(__int64);
 void GameRoutine_c9be50_alt1(__int64, unsigned int,
-                             __int64*) __asm__("GameRoutine_c9be50");
-void GameRoutine_c9c320_alt2(__int64) __asm__("GameRoutine_c9c320");
+                             __int64*) __asm__("GameHr_c9be50");
+void GameRoutine_c9c320_alt2(__int64) __asm__("GameHr_c9c320");
 void GameRoutine_d58680_alt1(__int64, _QWORD*, __int64*) __asm__("game_d58680");
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");

@@ -14,11 +14,9 @@ extern __int64 (*GameData_1fbf780[])();
 extern __int64 (*GameData_1fc2618[])();
 extern __int64 (*GameData_1fc2698[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_ad7640(_QWORD*);
 _QWORD* g3d_ResFile_prepareAsyncLoading(_QWORD* result, _QWORD* a2);
 __int64 g3d_ResFile_prepareAsyncLoading_lambda0_Invoke(__int64 result);
 __int64 g3d_ResFile_prepareAsyncLoading_lambda1_Invoke(__int64 a1);
-_QWORD* GameRoutine_adb3c0(float*, unsigned __int8*, char*);
 __int64*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj27EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64* result, unsigned __int64);
@@ -2691,7 +2689,7 @@ __int64 g3d_ResFile_prepareAsyncLoading_lambda0_Invoke(__int64 result)
     result = GameHr_ad7390(*(_QWORD*)(result + 8));
     if ((result & 1) != 0) {
       if (*(_QWORD*)(v1 + 16) != 0) {
-        GameRoutine_ad7640((_QWORD*)v1);
+        ResFile_ad7640((_QWORD*)v1);
         result = GameHr_ad8640(v1);
       }
       *(_BYTE*)(v1 + 164) = 1;

@@ -16,7 +16,6 @@ extern __int64 game_g_frame_clock;
 __int64 ProcInOutAnim_Unknown2(__int64 result);
 __int64
 ProcInOutAnim_Destructor_alt1(__int64 a1) __asm__("ProcInOutAnim_Destructor");
-__int64 GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 LayoutAccessor_15636c0(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);

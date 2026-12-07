@@ -18,7 +18,6 @@ extern __int64* GameData_212d1e8;
 extern __int64* GameData_2131560[2];
 extern __int64 GameData_212dce8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_1090da0(__int64);
 void GameHr_10eb860(__int64, __int64);
 __n128 ProcReinforceCombat_Unknown23_alt1(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, __int64 a6,

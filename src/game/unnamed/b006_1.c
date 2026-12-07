@@ -522,13 +522,11 @@ __int64 _ZN4game10HashStringEPKc(_QWORD, _QWORD);
 __int64 ProcMapSeqBattle_7b6760(_QWORD, _QWORD);
 __int64 ProcMapSeqBattle_7b68c0(__int64 a1, char a2, char a3);
 __int64 ProcMapSeqBattle_7b6ce0(_QWORD, _QWORD, _QWORD);
-float GameRoutine_7c2010(float);
 __int64 GameHr_7c6310();
 __int64 GameHr_7c63c0();
 __int64 game_map_anonymous_7c6520();
 __int64 GameHr_7c68c0();
 __int64 GameHr_7dbc20(unsigned __int64, int);
-__int64 GameRoutine_7dc290(__int64);
 __int64 GameRoutine_7f7720(__int64 a1, __int64 a2);
 __int64 GameRoutine_7f7810(_QWORD);
 __int64 GameRoutine_7f7930(_QWORD);
@@ -541,8 +539,6 @@ __int64 UnitMastery_7fe910(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_7fea70(void);
 __int64 game_801020(__int64 result, __int64, __int64, int, int, unsigned __int8,
                     __int64);
-char* GameRoutine_803060(char* result, char*, unsigned __int64, char*,
-                         signed __int64);
 __int64 GameRoutine_803320(char* result, char* a2, __int64 a3, char* a4);
 __int64 game_803620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_809ba0(__int64, float);
@@ -553,7 +549,6 @@ __int64
 __int64 EntityObject_8164a0(_QWORD, _QWORD, _QWORD);
 __int64 UnitActor_819400(__int64);
 __int64 UnitActor_81c000(_QWORD, char*);
-_QWORD* GameRoutine_820460(_QWORD* result);
 __int64 game_8224a0(_QWORD);
 __int64 MapInfo_825790(_QWORD*);
 __int64 GameVariable_827050();
@@ -3425,7 +3420,7 @@ __int64 GameHr_7fec70(__int64 a1, __int64 a2)
     }
     *(_QWORD*)a1 =
         *(_QWORD*)a1 & 0xFFFFFFFFFFFF80FFLL | (unsigned int)((_DWORD)v4 << 8);
-    v10 = GameRoutine_7dc290(result);
+    v10 = GameHr_7dc290(result);
     if (v10 >= 0x1F4) {
       v11 = 500;
     }
@@ -3837,8 +3832,8 @@ char* GameHr_803320(char* result, char* a2, __int64 a3, char* a4)
       v24 = result;
       v28 = 3 * ((unsigned __int64)a3 >> 1);
       v29 = &result[v28];
-      GameRoutine_803060(result, &result[v28], v23, a4, v23);
-      result = GameRoutine_803060(v29, a2, a3 - v23, &a4[v28], a3 - v23);
+      GameHr_803060(result, &result[v28], v23, a4, v23);
+      result = GameHr_803060(v29, a2, a3 - v23, &a4[v28], a3 - v23);
       if (v28 != 0) {
         v30 = v29;
         v31 = a4;
@@ -6118,7 +6113,7 @@ __int64 GameHr_822e60()
   GameData_21ec9c0 = 0;
   GameData_21ec9a8 = 0;
   GameData_21ec9b0 = 0;
-  return GameHr_2b0(GameRoutine_820460, (__int64)&GameData_21ec9a8,
+  return GameHr_2b0(GameHr_820460, (__int64)&GameData_21ec9a8,
                     (__int64)&GameData_1f50948);
 }
 

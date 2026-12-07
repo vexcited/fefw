@@ -47,12 +47,7 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
 __int64 ui_155e4a0(__int64, __int64, __int64);
 __int64 ui_155f760(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1571860(__int64*, __int64, char, char, char, char);
 __int64 GameRoutine_15735c0(_QWORD);
-__int64 GameRoutine_1586d80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _DWORD, _DWORD, _DWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_188df50(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_18c9b10(_QWORD, _QWORD, _QWORD);
 __int64 IconLegion_19abf80(_QWORD, _QWORD);
 __int64 IconLegion_19abe40(_QWORD, _QWORD);
@@ -204,7 +199,7 @@ __int64 GameHr_1586d80(__int64*, _DWORD*, _DWORD*, __int64, char, char, char,
 __int64 GameRoutine_15735c0_alt1(__int64*, int,
                                  int*) __asm__("GameRoutine_15735c0");
 __int64 GameRoutine_188df50_alt1(__int64*, unsigned int*, char,
-                                 char) __asm__("GameRoutine_188df50");
+                                 char) __asm__("StatusItem_188df50");
 __int64 StatusItem_188e530_alt1(__int64, __int64) __asm__("StatusItem_188e530");
 __int64 UnitParams_6dd470_alt1(__int64, _BYTE*, __int64,
                                char) __asm__("UnitParams_6dd470");

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1386f80(__int64);
 __int64 game_Unit_Destroy_Unit(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_telop_TelopCausationMerge_vtable[])();

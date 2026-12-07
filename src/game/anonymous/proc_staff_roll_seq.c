@@ -9,7 +9,6 @@ __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(__int64);
 
 __int64 GameManager_a360a0(_QWORD, _QWORD);
 __int64 GameHr_1553220(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);

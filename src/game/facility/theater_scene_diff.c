@@ -24,8 +24,6 @@ unsigned __int64
 game_facility_TheaterSceneDiff_LoadMob_Watch_lambda0_Invoke_alt1(
     __int64 a1, char** a2) __asm__("game_facility_TheaterSceneDiff_LoadMob_"
                                    "Watch_lambda0_Invoke");
-_QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
-                            __int64*);
 _QWORD* SceneManager_138a920_alt1(__int64,
                                   __int64) __asm__("SceneManager_138a920");
 __attribute__((swiftcall)) void
@@ -35,7 +33,6 @@ __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
 __int64 game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(_QWORD*,
                                                                   __int64,
                                                                   float);
-__int64 GameRoutine_19513c0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a020_alt1(__int64, __int64) __asm__("GameRoutine_60a020");
 __int64 GameHr_682bc0(_QWORD, _QWORD);
@@ -75,7 +72,7 @@ extern __int64 (*game_facility_SceneManager_FacilityMapArgs_vtable[])();
 extern __int64 (*game_facility_SceneManager_IMapArgs_vtable)();
 extern char GameData_1a8ecf2[];
 extern char GameData_1aa5e95[];
-void GameRoutine_19513c0_alt1(unsigned __int8*) __asm__("GameRoutine_19513c0");
+void GameRoutine_19513c0_alt1(unsigned __int8*) __asm__("GameHr_19513c0");
 void TheaterSceneDiff_1424140_alt1(_QWORD*, __int64*, __int64*) __asm__(
     "TheaterSceneDiff_1424140");
 void __attribute__((noreturn)) GameRoutine_13eb280(_QWORD, _QWORD);

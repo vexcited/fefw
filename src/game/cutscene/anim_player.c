@@ -12,7 +12,6 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a539c0(_QWORD);
 __int64 GameHr_ad7390(_QWORD);
 __int64 MaterialAnimModule_be6340(_QWORD);

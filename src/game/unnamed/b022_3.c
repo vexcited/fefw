@@ -246,7 +246,6 @@ __int64 _ZN4game4menu9BasicMenu9Unknown96Ev(_QWORD);
 
 __int64 game_170d120();
 
-__int64 GameRoutine_170d2b0();
 
 __int64 GameRoutine_170d4d0();
 
@@ -980,7 +979,7 @@ __int64 GameHr_170bd10(__int64 result)
       GameData_2262948 = 0;
       GameData_2262950 = 0;
       GameData_2262960 = 0;
-      GameData_2262968 = (__int64)GameRoutine_170d2b0;
+      GameData_2262968 = (__int64)GameHr_170d2b0;
       GameData_2262970 = 0;
       GameData_2262978 = 0;
       GameData_2262980 = 0;

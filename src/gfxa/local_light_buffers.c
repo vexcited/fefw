@@ -8,7 +8,6 @@ void gfxa_LocalLightBuffers_LocalLightBuffers_lambda1_Invoke(__int64 a1,
                                                              __int64 a2);
 _QWORD* GameHr_604020(_QWORD* result);
 _QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
-_QWORD* GameRoutine_c5d5e0(__int64);
 __attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
@@ -17,8 +16,6 @@ __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_5de60(_QWORD*, __int64);
 __int64 GameHr_5fc230(__int64 result);
 __int64 game_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
 __int64 Model_a636e0(__int64*, __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);

@@ -17,7 +17,6 @@ _QWORD* game_ThermaeData_GetLearnSkillList_lambda0_Invoke_alt1(
 __int64
 _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
     _QWORD, _QWORD, long double);
-__int64 GameRoutine_952000(void);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");

@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_667c80(_QWORD);
 __int64 GameHr_e61c90(__int64, __int64);
 __int64 GameHr_eb9b60(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -18,12 +17,10 @@ __int64 CmdbtlPartyNatives_eb9b60(_QWORD);
 __int64 Field_1012ce0(_QWORD);
 __int64 GameManager_a2c820(void);
 __int64 GameHr_65a020(void);
-__int64 GameRoutine_a2c9c0(_QWORD, _QWORD);
 __int64 GameHr_e618a0();
 __int64 GameHr_eab520(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_eacc20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_ec0ae0(_QWORD);
-__int64 GameRoutine_f82cf0(_QWORD);
 __int64 Manager_e9a420(_QWORD);
 __int64 ProcCmdBtlSeq_e61c90(__int64, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -152,7 +149,6 @@ void CmdBtlUnit_e7ada0(__int64);
 void CmdbtlPartyNatives_e9c620(_QWORD*, char);
 void GameHr_1626450();
 void GameHr_716420(__int64, unsigned __int8);
-void GameRoutine_e80e80(__int64, float*);
 void MapBattleHUD_Destructor(_QWORD*);
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) GameRoutine_e66f60();

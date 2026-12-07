@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_10691b0(PSEUDO_X8, __int64 result);
+__attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8, __int64 result);
 __int64 CharacterAnimator_1079e10(__int64);
 __n128 std___1___shared_weak_count___release_weak();
 extern _QWORD GameData_1bb1dd8[3];

@@ -54,7 +54,6 @@ float _ZNK3snd4Fade7getTimeEv(_QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle7isValidEv(_QWORD);
 __int64 Crc32List_120360(_QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_137cd90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14e360(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 float sqrtf_plt(float);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);

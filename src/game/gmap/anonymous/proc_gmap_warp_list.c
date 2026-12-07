@@ -5,14 +5,9 @@
 __int64 GameHr_13261c0(_QWORD);
 __int64 GameHr_1328300(_QWORD);
 __int64 GameHr_1328460(_QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_167f810(__int64, int, __int64, __int64, int, __int64);
-__int64 GameRoutine_168f230(_QWORD);
 __int64 GameRoutine_168f3a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16dd280(void);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -20,8 +15,6 @@ __int64 GameHr_6b7aa0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_ae0560(void);
 __int64 GameHr_d5d770(_QWORD, _QWORD);
 __int64 game_dbced0(_QWORD, _QWORD);
-__int64 GameRoutine_f2a8c0(_QWORD, _QWORD);
-__int64 GameRoutine_f2a950(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -44,7 +37,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_hub_ProgressEventView_instance_;
 extern unsigned int GameData_1bee99c[15];
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 __int64 ProcGmapWarpList_Unknown100(_QWORD* a1);
 bool ProcGmapWarpList_Unknown143(__int64 a1);
 __int64 ProcGmapWarpList_Unknown144(__int64 a1);
@@ -70,7 +63,6 @@ __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj15ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
 __int64 GameHr_168d500(_QWORD, _QWORD);
-__int64 GameRoutine_168f760(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);

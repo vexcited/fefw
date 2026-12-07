@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8ee700(_QWORD);
 __int64 List_93b820(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern _UNKNOWN GameData_1fab9a8;

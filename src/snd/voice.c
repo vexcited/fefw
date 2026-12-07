@@ -130,7 +130,6 @@ Manager_11ea40(PSEUDO_X8, __int64 result, __int64, unsigned int, unsigned int);
 __int64 Archive_106680(__int64, unsigned __int8*);
 __int64 Crc32List_1212c0(__int64, unsigned __int8*);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
-__int64 GameRoutine_145cc0(__int64, __int64);
 __int64 GameHr_f1b80(__int64 result, unsigned __int8*);
 __int64 GameHr_f5740(int*, _QWORD*);
 __int64 Voice_144910_alt2(__int64 result) __asm__("Voice_144910");
@@ -2323,7 +2322,7 @@ LABEL_49:
       *(_QWORD*)snd_g_proxy_ptr[0], a1);
   if (v8 != 0 &&
       *(float*)(*(_QWORD*)(a1 + 5648) + 152LL) != 0x1.0000000000000p+0f) {
-    GameRoutine_145cc0(a1, v8 - 5592);
+    Voice_145cc0(a1, v8 - 5592);
   }
   (*(void (**)(_QWORD, __int64, _QWORD, _QWORD))(
       *(_QWORD*)*snd_s_target_ptr + 592LL))(*snd_s_target_ptr, a1,

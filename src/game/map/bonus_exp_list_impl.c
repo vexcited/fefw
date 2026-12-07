@@ -4,7 +4,6 @@
 
 __int64 GameHr_7dbc20(unsigned __int64, int);
 __int64 GameHr_7dbdd0(__int64);
-__int64 GameRoutine_9a28e0(_QWORD);
 __int64 Situation_764060(void);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

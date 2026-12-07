@@ -9,7 +9,6 @@ extern __int64 (*game_combat_LegionStack_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 LegionStackLose_Destructor_alt1(__int64 result) __asm__(
     "LegionStackLose_Destructor");
-__int64 GameRoutine_e40f80(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;

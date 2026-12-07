@@ -5,10 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* CharacterIshAppear_1108d00(_QWORD*, float32x4_t*);
-__attribute__((swiftcall)) void GameRoutine_10690a0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64 GameRoutine_11085c0(__int64);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

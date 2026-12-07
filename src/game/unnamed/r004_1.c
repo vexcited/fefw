@@ -39,7 +39,6 @@ __int64 game_d58e20(__int64 result, int, __int64*, int);
 __int64 game_hub_d799f0(__int64);
 __int64 GameHr_d8ce40(_QWORD);
 __int64 game_d8cf60(__int64 result);
-__int64 GameRoutine_da4bc0(__int64 result, long double);
 __int64 GameHr_da51e0(__int64, long double);
 __int64 game_e803d0(__int64, __int64);
 __int64 GameHr_e80e80(_QWORD, _QWORD);

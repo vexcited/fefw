@@ -6,7 +6,6 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 EffectModule_bd3360(_QWORD, _QWORD, long double);
-__int64 GameRoutine_98ed40(_QWORD);
 __int64 GameHr_98f2b0(_QWORD);
 __int64 wld_bd3660(_QWORD, _QWORD, long double);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -29,7 +28,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 extern int* GameData_212d4a0;
-struct PseudoSret GameRoutine_bd3a40(_QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 game_ObjectInfoConst_CreateEffect_alt1(
     __int64 result, int a2,

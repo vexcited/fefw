@@ -3,9 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_11912b0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_67ed20(_QWORD);
 __int64 LegionPool_9377a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_97b2f0(_QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 extern __int64 GameData_212cf80[5];
 extern __int64* GameData_212c998[148];
@@ -94,10 +92,10 @@ __int64 SubExchangeMenuItem_Unknown25_185f7e0(__int64 a1)
         v10 = *(_QWORD*)(a1 + 8);
         v15 = "MID_DeployMenu_NotTactics_Message";
         if (*(_BYTE*)(v9 + 2136) != 0) {
-          v11 = GameRoutine_97b2f0(v9 + 2104);
+          v11 = game_97b2f0(v9 + 2104);
         }
         else {
-          v11 = GameRoutine_67ed20(*(_QWORD*)(v9 + 392));
+          v11 = GameHr_67ed20(*(_QWORD*)(v9 + 392));
         }
         v13_.v14 = nullptr;
         game_11912b0(v10, &v15, v11, v13_.v13);

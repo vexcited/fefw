@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_151b000();
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_gmap_SpotAttachmentDispatch_vtable)();
@@ -449,7 +448,7 @@ __int64 SpotAttachmentDungeon_Unknown30(__int64 a1)
   int v11;
 
   v1 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 264LL))(a1);
-  v2 = GameRoutine_151b000();
+  v2 = SpotAttachmentDungeon_151b000();
   v3 = *(unsigned __int8*)(v1 + 50);
   if (v3 >= 3) {
     if (v3 >= 5) {

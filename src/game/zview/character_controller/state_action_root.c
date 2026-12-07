@@ -14,7 +14,6 @@ __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Fade_Fade_10c910(_QWORD, _QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
-struct PseudoSret GameRoutine_d56a60(_QWORD, _QWORD, _QWORD, float);
 __int64 StateActionRoot_d3e100(__int64 result, char a2);
 __attribute__((swiftcall)) void game_zview_d56a60(PSEUDO_X8, __int64, __int64,
                                                   float);

@@ -14,7 +14,6 @@ __int64 game_HashString(_QWORD);
 __int64 nn_ui2d_Pane_GetRuntimeTypeInfoStatic(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__int64* GameRoutine_19ad4e0(__int64);
 extern _UNKNOWN GameData_1a8b170;
 extern _UNKNOWN GameData_2259520;
 extern _UNKNOWN* GameData_2130ea8;
@@ -28,7 +27,6 @@ __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4);
 bool BattleInfoStatus_19ad8a0(_QWORD* a1);
 __int64 BattleInfoStatus_19ad9c0(__int64 result, __int64* a2);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
@@ -321,7 +319,7 @@ __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4)
     }
   }
   else {
-    result = GameRoutine_19ad4e0(a1);
+    result = BattleInfoStatus_19ad4e0(a1);
   }
   *(_QWORD*)(a1 + 1080) = a2;
   *(_DWORD*)(a1 + 1088) = a3;

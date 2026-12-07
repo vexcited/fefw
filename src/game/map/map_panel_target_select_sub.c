@@ -12,9 +12,6 @@ _QWORD* MapPanelTargetSelect_f17c00(_QWORD*, _QWORD*);
 _QWORD* game_map_DeployData_TargetEnumerateSubTarget(__int64, __int64*, int);
 __int64 DeployData_f25050(__int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_f176c0(__int64***, __int64);
-__int64 GameRoutine_fcacb0(__int64, __int64, __int64, __int64, __int64,
-                           __int16);
 __int64 MapDrawConst_fcbcc0(__int64, int, unsigned __int8, unsigned __int8,
                             __int64, char);
 __int64 __cxa_guard_acquire(_QWORD);

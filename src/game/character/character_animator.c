@@ -17,7 +17,6 @@ extern __int64 GameData_22356f8;
 extern __int64 GameData_2235708;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
-void* GameRoutine_1070860(__int64, int);
 __int64 CharacterAnimator_Unknown8(__int64 a1);
 __int64 CharacterAnimator_1079d90(__int64 a1, __int64 a2);
 __int64 CharacterAnimator_1079e10(__int64 a1);
@@ -774,7 +773,7 @@ LABEL_23:
 LABEL_26:
   v17 = *(_QWORD*)(a1 + 104);
   if (v17 != 0) {
-    v18 = GameRoutine_1070860(v5, *(_DWORD*)(a1 + 120));
+    v18 = game_1070860(v5, *(_DWORD*)(a1 + 120));
     if (v18 != nullptr) {
       AnimLayerCtrlModule_ce3880(v17, v18, 1, 0.0f);
       SkeletalBlendCallback_ce4b70(v17, 1, v8);

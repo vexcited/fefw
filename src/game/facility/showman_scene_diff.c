@@ -6,8 +6,6 @@ __int64 game_util_Format(const char*, ...);
 extern __int64 GameData_21f3ff8;
 extern const char GameData_1ad066d[];
 __int64 ShowmanSceneDiff_Unknown4();
-_QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
-                            __int64*);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);

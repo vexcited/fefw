@@ -6,16 +6,11 @@ __attribute__((swiftcall)) void
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj11EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
         PSEUDO_X8, _QWORD);
 __int64 GameHr_13fc020(_QWORD, _QWORD);
-__int64 GameRoutine_13fc4d0(_QWORD);
 __int64 game_facility_13fcbc0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13fed60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_144e320(_QWORD);
 __int64 GameHr_1488aa0(_QWORD);
 __int64 GameHr_1951980(_QWORD, _QWORD);
 __int64 game_facility_1953500(_QWORD);
 __int64 GameHr_66ae00(_QWORD);
-__int64 GameRoutine_7a88a0(_QWORD);
-__int64 GameRoutine_9a4300(_QWORD);
 __int64 GameHr_e1d240(_QWORD, _QWORD, _QWORD);
 __int64 SceneCharacter_13ff850(_QWORD);
 __int64 SceneManager_1389860(__int64 result);
@@ -103,9 +98,8 @@ bool game_facility_SceneManager_CloneObject_lambda0_Invoke(__int64 a1);
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140ed50(PSEUDO_X8, __int64*, _BYTE*);
 __attribute__((swiftcall)) void game_13f84c0(PSEUDO_X8, _BYTE*);
-__int64 GameRoutine_14127e0(__int64, unsigned __int8*);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_7a88a0_alt1(__int64*) __asm__("GameRoutine_7a88a0");
+__int64 GameRoutine_7a88a0_alt1(__int64*) __asm__("GameHr_7a88a0");
 __int64 GameHr_ad7390(_QWORD*);
 __int64 _Z14GameStub_ecb40v(void);
 __int64 SceneCharacter_13ff750(_QWORD);
@@ -1448,7 +1442,7 @@ _QWORD* SceneManager_138bf00(_QWORD* result, unsigned __int8* a2)
       v15[0] = v9;
       v15[1] = v11;
       v12 = game_HashString(v7);
-      result = (_QWORD*)GameRoutine_7a88a0(v15);
+      result = (_QWORD*)GameHr_7a88a0(v15);
       if ((_QWORD*)v12 == result) {
         break;
       }
@@ -2012,7 +2006,7 @@ _QWORD* SceneManager_138c7e0(_QWORD* result, unsigned __int8* a2)
       v15[0] = v9;
       v15[1] = v11;
       v12 = game_HashString(v7);
-      result = (_QWORD*)GameRoutine_7a88a0(v15);
+      result = (_QWORD*)GameHr_7a88a0(v15);
       if ((_QWORD*)v12 == result) {
         break;
       }
@@ -2722,7 +2716,7 @@ __int64 SceneManager_138dac0(__int64 a1, unsigned __int8* a2, __int64 a3,
       v22[0] = v15;
       v22[1] = v17;
       v18 = game_HashString(v13);
-      if (v18 == GameRoutine_7a88a0(v22)) {
+      if (v18 == GameHr_7a88a0(v22)) {
         break;
       }
       if (v4 == v5) {
@@ -3179,7 +3173,7 @@ __int64 SceneManager_138e200(__int64 a1, unsigned __int8* a2)
     v17[0] = v12;
     v17[1] = v14;
     v15 = game_HashString(v11);
-    if (v15 == GameRoutine_7a88a0(v17)) {
+    if (v15 == GameHr_7a88a0(v17)) {
       break;
     }
     if (v2 == v3) {
@@ -3243,7 +3237,7 @@ _QWORD* SceneManager_138e2c0(__int64 a1, unsigned __int8* a2)
       v28[0] = v10;
       v28[1] = v12;
       v13 = game_HashString(v9);
-      if (v13 != GameRoutine_7a88a0(v28)) {
+      if (v13 != GameHr_7a88a0(v28)) {
         goto LABEL_4;
       }
       if (v6 == nullptr) {
@@ -3554,7 +3548,7 @@ __attribute__((swiftcall)) void SceneManager_138e780(PSEUDO_X8 x8_, __int64 a1,
       v23[0] = v19;
       v23[1] = v21;
       v22 = game_HashString(v17);
-      result = GameRoutine_7a88a0(v23);
+      result = GameHr_7a88a0(v23);
       if (v22 == result) {
         break;
       }

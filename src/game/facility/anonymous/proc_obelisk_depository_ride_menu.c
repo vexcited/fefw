@@ -3,13 +3,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
 __int64 ui_1567590(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 UnitUtil_15e0120(_QWORD);
 __int64 UnitUtil_15e0200(_QWORD);
 __int64 UnitUtil_15e04f0(_QWORD);
-__int64 GameRoutine_185c7a0(void);
 __int64 game_menu_1862240(_QWORD, _QWORD);
 __int64 GameHr_1a06b90(_QWORD, _QWORD, _QWORD);
 __int64 RidePool_93cc20(_QWORD, _QWORD);
@@ -74,7 +72,6 @@ _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEEN
 __int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 GameHr_930ee0(_QWORD*, _QWORD*);
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
-bool GameRoutine_19efcc0(_QWORD*, _QWORD*);
 bool GameHr_930fd0(unsigned __int8*, unsigned __int8*);
 extern __int64* GameData_212c8a0;
 extern __int64* GameData_212c8b0[11];

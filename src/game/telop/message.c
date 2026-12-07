@@ -54,8 +54,6 @@ __int64 game_telop_Message_SetCommon_lambda0_Invoke(__int64 a1, __int64* a2);
 __int64 game_telop_Message_SetCommon_lambda2_Invoke(__int64 a1, __int64* a2);
 __int64 game_telop_Message_SetCommon_lambda3_Invoke(__int64 a1, __int64* a2);
 __int64 EmbeddedImage_1889d00(_QWORD, _QWORD, long double);
-__int64 GameRoutine_17356e0(_QWORD, _QWORD);
-__int64 GameRoutine_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 TextBoxEx_188ab20(_QWORD, _QWORD, long double);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);

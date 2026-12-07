@@ -4,7 +4,6 @@
 
 __int64 GameRoutine_773420(__int64, __int64, long double);
 __int64 game_map_775580(__int64 (**)(), __int64, _QWORD*, long double);
-__int64 GameRoutine_777700(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_anonymous_7807a0(__int64, _WORD*, int, int, __int64);
 __int64 GameHr_844d10(_QWORD, _QWORD, _QWORD);
 __int64 MapUtil_753570(int, int);
@@ -18,7 +17,6 @@ __int64 game_UnitPool_Get_alt1(_QWORD,
 __int64 game_Unit_GetJob(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-bool GameRoutine_7536a0(_BOOL8 result);
 extern _UNKNOWN* GameData_212cf50;
 extern __int64 (*GameData_1f97a90[])();
 extern __int64 (*GameData_1f97b10[])();

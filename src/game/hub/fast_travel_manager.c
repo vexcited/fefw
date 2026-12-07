@@ -24,8 +24,6 @@ LocatorDispos_db2180(PSEUDO_X8, unsigned __int8*, unsigned __int8*);
 __attribute__((swiftcall)) void game_hub_e28d20(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_dbf7e0(__int64);
 __int64 GameHr_ee23a0(__int64);
-__int64 GameRoutine_ee34c0(__int64*, __int64);
-__int64 GameRoutine_ee3920(__int64*, __int64);
 __int64 game_hub_f71cb0(__int64, int);
 __int64 GameHr_f71d40(__int64, __int64, __int64);
 __int64 GlobalMapData_e27700(__int64, __int64, __int64, __int64, __int64,
@@ -72,7 +70,6 @@ extern __int64 game_GameModeData_instance_;
 float GameHr_d90d90(__int64, __int64);
 unsigned __int64 game_hub_e286a0(__int64, __int64*);
 void GameHr_d90ea0(__int64, __int64);
-void GameRoutine_ee3be0(char*, char*, __int64, char);
 void GameHr_ee6e80(char*, char*, __int64, char);
 void GameHr_ee85a0(char*, char*, __int64, char, __n128);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();

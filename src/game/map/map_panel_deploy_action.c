@@ -10,10 +10,6 @@ __int64 GameHr_f097d0(__int64);
 __int64 MassMeshGroup_f16a70(_QWORD);
 __int64 GameHr_f25920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MassMeshData_Destructor(_QWORD);
-__int64 GameRoutine_f445e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
-__int64 GameRoutine_f44f60(_QWORD);
-__int64 GameRoutine_fbb8a0(_QWORD, _QWORD, _QWORD);
 __int64 MapDrawTargetSelectInfo_Destructor(_QWORD);
 __int64 MassMeshData_f44c80(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

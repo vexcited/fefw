@@ -5,9 +5,6 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1560520(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, double);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 sprintf(_QWORD, const char*, ...);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);

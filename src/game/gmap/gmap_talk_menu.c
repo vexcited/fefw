@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BelongingMenu_16ca580(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);

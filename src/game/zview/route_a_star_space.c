@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d72de0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 extern __int64 (*game_zview_RouteAStarSpace_vtable[])();
@@ -20,12 +19,10 @@ extern __int64 (*GameData_1fdd530[])();
 extern __int64 GameData_212e368[4];
 extern __int64 GameData_21323e8[4];
 __int64 RouteAStarSpace_d72de0(__int64 a1);
-_QWORD* GameRoutine_d737a0(_QWORD* result, char*, char*);
 _QWORD* StateMoveTo_d42860(_QWORD* result, __int64*);
 __attribute__((swiftcall)) void game_zview_d16620(PSEUDO_X8, _QWORD*,
                                                   long double*, long double*,
                                                   __int64, float);
-__int64 GameRoutine_d71020(__int64, __int64, int);
 __int64 GameHr_d740c0(_QWORD, float);
 __int64 RouteAStarSpace_d72de0_alt1(_QWORD) __asm__("RouteAStarSpace_d72de0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -548,7 +545,7 @@ __int64 RouteAStarSpace_Unknown2(__int64 result)
     *(_WORD*)(result + 124) = 257;
     *(_DWORD*)(result + 128) = 1;
     *(_BYTE*)(result + 132) = 1;
-    return GameRoutine_d72de0(result);
+    return RouteAStarSpace_d72de0(result);
   }
   return result;
 }
@@ -1083,15 +1080,15 @@ __int64 RouteAStarSpace_Unknown3(__int64 a1, float32x4_t* a2, _QWORD* a3)
               goto LABEL_3;
             }
             game_d71160((float***)(a1 + 8), (__int64)v10, (float*)v11, 0);
-            GameRoutine_d737a0(a3, (char*)*a3, (char*)&a2[1]);
-            GameRoutine_d737a0(a3, (char*)*a3, (char*)&v11[4]);
+            RouteAStarSpace_d737a0(a3, (char*)*a3, (char*)&a2[1]);
+            RouteAStarSpace_d737a0(a3, (char*)*a3, (char*)&v11[4]);
             v12 = LANES128(*(v11)).n128_u64[1];
             if (v12 != 0) {
               do {
-                GameRoutine_d737a0(a3, (char*)*a3, (char*)(v12 + 64));
+                RouteAStarSpace_d737a0(a3, (char*)*a3, (char*)(v12 + 64));
                 v12 = *(_QWORD*)(v12 + 8);
               } while (v12 != 0);
-              GameRoutine_d737a0(a3, (char*)*a3, (char*)a2);
+              RouteAStarSpace_d737a0(a3, (char*)*a3, (char*)a2);
               v13 = *a3;
               if (a3[1] - *a3 >= 0x21u) {
                 v14 = 2;
@@ -1135,7 +1132,7 @@ __int64 RouteAStarSpace_Unknown3(__int64 a1, float32x4_t* a2, _QWORD* a3)
               }
               goto LABEL_4;
             }
-            GameRoutine_d737a0(a3, (char*)*a3, (char*)a2);
+            RouteAStarSpace_d737a0(a3, (char*)*a3, (char*)a2);
           }
         }
       }

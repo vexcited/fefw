@@ -32,7 +32,6 @@ __int64 game_hub_Character_RebuildAppearance(__int64 a1);
 bool game_hub_Character_BuildSubquestCommand_lambda1_Invoke(__int64 a1);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
-struct PseudoSret GameRoutine_e99570(_QWORD);
 bool game_hub_Character_BuildSideStoryCommand_lambda1_Invoke_alt1(
     __int64 a1,
     long double
@@ -42,8 +41,8 @@ _QWORD* HubCharacterNatives_ca8f80(_QWORD*);
 _QWORD* HubCharacterNatives_ceca80(_QWORD* result, __int64, char);
 __attribute__((swiftcall)) void Character_caf150(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_script_cac400(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_cb1a30(PSEUDO_X8, __int64,
-                                                   unsigned int);
+__attribute__((swiftcall)) void Character_cb1a30(PSEUDO_X8, __int64,
+                                                 unsigned int);
 __attribute__((swiftcall)) void Manager_d9ae80(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int);
 __attribute__((swiftcall)) void Manager_d9b810(PSEUDO_X8, __int64, __int64,
@@ -73,12 +72,9 @@ __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_67f200(__int64);
-__int64 GameRoutine_67f360(__int64);
 __int64 GameHr_6c6da0(__int64);
 __int64 memory_a19f00(_QWORD, _QWORD);
 __int64 GameHr_a8c0c0(__int64);
-__int64 GameRoutine_cee4a0(__int64);
 __int64 GameHr_cef860(__int64*, __int64);
 __int64 GameHr_cf16c0(__int64, __int64, __int64);
 __int64 GameHr_cfd8e0(__int64 result, char);
@@ -177,7 +173,6 @@ extern int GameData_21d9d7c;
 extern int GameData_220b6b4;
 unsigned __int64
 Character_cafb80_alt1(unsigned __int64 result) __asm__("Character_cafb80");
-unsigned __int64 GameRoutine_cadc90(__int64);
 void CharacterRotate_d519c0(int8x16_t*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_98f290();

@@ -4,11 +4,8 @@
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_155ca60(_QWORD);
-__int64 GameRoutine_1745960(__int64*, __int64);
 __int64 GaugeUtil_1750020(_QWORD*, __int64*, __int64, char, signed int,
                           unsigned int);
-__int64 GameRoutine_1750310(__int64, int);
-__int64 GameRoutine_6704c0(_QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -31,7 +28,6 @@ __int64 TrainingMenuItem_Unknown75(__int64 result);
 __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13InfoItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_18b3670(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 __int64 game_telop_anonymous_TrainingMenuItem_OnUpdateContent_closure_Invoke(
@@ -602,7 +598,7 @@ __int64 TrainingMenuItem_Unknown75(__int64 result)
     v3 = 0;
     v4 = 0;
     do {
-      result = GameRoutine_1750310(v1 + v3, 2);
+      result = GaugeUtil_1750310(v1 + v3, 2);
       v1 = *(_QWORD*)(v2 + 136);
       ++v4;
       v3 += 160;

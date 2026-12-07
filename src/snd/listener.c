@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Actor_101e80(__int64, __int64);
-__int64 GameRoutine_112c20(__int64, int*);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 Param_Destructor(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -368,7 +367,7 @@ __int64 Listener_112d70(__int64 a1, __int64 a2)
   GameHr_190200(a1 + 5640, a2);
   v6 = snd_fnd_calcCrc32(a2, 0);
   v4 = (int*)snd_data_findSurroundData(&v6);
-  return GameRoutine_112c20(a1, v4);
+  return Listener_112c20(a1, v4);
 }
 
 __int64 Listener_Unknown8()

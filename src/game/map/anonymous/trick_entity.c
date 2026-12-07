@@ -2,16 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_10PersonDataEEEPKT_v(_QWORD);
 __int64 _ZN4game6Stream13ReadShortDataINS_8ItemDataEEEPKT_v(_QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_8ItemDataEEEPKT_v(_QWORD);
-__int64 GameRoutine_6ed580(_QWORD, _QWORD);
-__int64 GameRoutine_6ed690(_QWORD, _QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_11TerrainDataEEEPKT_v(_QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_9SkillDataEEEPKT_v(_QWORD);
-__int64 GameRoutine_7cb980(__int64 result, int, int, int, int);
-__int64 GameRoutine_7cbc00(__int64 result, __int64);
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 game_UnitPool_GetNext(_QWORD, _QWORD);

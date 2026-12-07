@@ -4,12 +4,10 @@
 
 __attribute__((swiftcall)) void
     llvm_libcxx_21_libcxx_include___memory_a97000(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_ad69c0(_QWORD);
 __int64 GameHr_ad7390(_QWORD);
-__int64 GameRoutine_c19a20(_QWORD, _QWORD);
 __int64 GameRoutine_c19a20_alt1(__int64 result, unsigned __int64, __int64,
                                 __int64, __int64,
-                                __int64) __asm__("GameRoutine_c19a20");
+                                __int64) __asm__("Layout_c19a20");
 __int64 ResFile_5e5f00(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -25,8 +23,7 @@ _QWORD* wld_map_Layout_Internal_LoadMapModelFile_lambda0_Invoke_alt1(
 _QWORD* wld_map_Layout_Internal_LoadDirectModelFile_lambda0_Invoke(__int64 a1,
                                                                    __int64 a2);
 _QWORD** Layout_c14980_alt1(_QWORD** result) __asm__("Layout_c14980");
-_QWORD* GameRoutine_ad69c0_alt1(_QWORD*) __asm__("GameRoutine_ad69c0");
-_QWORD* GameRoutine_c193c0(float*, unsigned __int8*, __int64**);
+_QWORD* GameRoutine_ad69c0_alt1(_QWORD*) __asm__("GameHr_ad69c0");
 _QWORD* GameHr_c1a2c0(_QWORD*, _QWORD*);
 _QWORD* GameHr_c32560(_QWORD* result);
 __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, __int64, unsigned __int64,
@@ -73,8 +70,6 @@ extern __int64 fw_memory_g_heap_manager;
 extern char GameData_1a9f09e;
 unsigned __int64 Layout_c11000(unsigned __int64 result);
 unsigned __int64 Manager_6326c0(__int64*, __int64);
-void GameRoutine_c13ab0();
-void GameRoutine_c38500(_QWORD*, __int64*);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
@@ -102,11 +97,8 @@ __int64 wld_map_Layout_Internal_LoadDirectModelFile(_QWORD* a1, __int64 a2,
 void Layout_c1ba40(__int64 a1, __int64 a2);
 __int64 GameHr_1fa0(void);
 __int64 GameHr_1fd0(_QWORD, _QWORD);
-__int64 GameRoutine_21c0(_QWORD, _QWORD);
-__int64 GameRoutine_2360(_QWORD, _QWORD);
 __int64 GameHr_5fc1f0(_QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_b310e0(_QWORD, _QWORD);
 __int64 GameHr_b31800(_QWORD, _QWORD);
 __int64 GameHr_b31990(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 gfx_render_b81e20(__int64);
@@ -147,7 +139,7 @@ __attribute__((swiftcall)) void GameRoutine_a97000_alt1(
 __int64 ResFile_5e5f00_alt1(__int64) __asm__("ResFile_5e5f00");
 bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 void GameRoutine_c19a20_alt2(__int64,
-                             unsigned __int64) __asm__("GameRoutine_c19a20");
+                             unsigned __int64) __asm__("Layout_c19a20");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void wld_map_Layout_Internal_LoadMapModelFile_lambda0_Invoke(__int64 a1,
@@ -575,8 +567,7 @@ bool Layout_c13be0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, char a5)
       return (*(_DWORD*)(a1 + 244) & 0xFFFFFFFD) == 0;
     }
   }
-  if ((((__int64 (*)(__int64, __int64, __int64))GameRoutine_c13ab0)(a1, a2,
-                                                                    a3) &
+  if ((((__int64 (*)(__int64, __int64, __int64))Layout_c13ab0)(a1, a2, a3) &
        1) == 0) {
     return true;
   }
@@ -1073,7 +1064,7 @@ _QWORD* wld_map_Layout_Internal_LoadMapModelFile(__int64 a1, __int64 a2,
       memmove(v25, a2, a3);
       v25[a3] = 0;
       v106_.v106 = &v96_.v96;
-      v27 = GameRoutine_c193c0(v23, (unsigned __int8*)&v96_.v96, &v106_.v106);
+      v27 = wld_map_c193c0(v23, (unsigned __int8*)&v96_.v96, &v106_.v106);
       if ((v96_.v96 & 1) != 0 && v96_.v98 != nullptr) {
         v28 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -2197,7 +2188,7 @@ void Layout_c1ba40(__int64 a1, __int64 a2)
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                               memory_order_relaxed);
   }
-  GameRoutine_c38500((_QWORD*)a2, &v8_.v8);
+  GameHr_c38500((_QWORD*)a2, &v8_.v8);
   v7 = v8_.v9;
   if (v8_.v9 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v8_.v9 + 8),
                                       0xFFFFFFFFFFFFFFFFLL) == 0) {

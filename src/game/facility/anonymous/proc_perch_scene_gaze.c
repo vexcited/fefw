@@ -48,11 +48,10 @@ void ProcPerchSceneGaze_143a390();
 __int64 ProcPerchSceneGaze_143c080(__int64);
 __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1487fc0(PSEUDO_X8, __int64, unsigned __int8);
-__int64* GameRoutine_1439a20(__int64* result);
-__int64 GameRoutine_14127e0(__int64, unsigned __int8*);
 __int64 GameHr_1553220(__int64 result);
 __int64 GameRoutine_1553220_alt1(_QWORD) __asm__("GameHr_1553220");
-__int64 GameRoutine_1958ed0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_1958ed0");
+__int64 GameRoutine_1958ed0_alt1(_QWORD,
+                                 _QWORD) __asm__("FacilitySceneBase_1958ed0");
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 ProcTransitionAnim_156af20(__int64, int, int, __int64*, __int64,
@@ -72,8 +71,6 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int,
                                                unsigned int, int, float, float);
 __int64 sprintf(_QWORD, const char*, ...);
-__n128 GameRoutine_1439890(_QWORD*, __int64, __n128 result);
-__n128 GameRoutine_14a1520(_QWORD*, char);
 __n128
 _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
     _QWORD*);
@@ -127,9 +124,7 @@ extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_gameui_MenuAnimator_instance_;
 extern int GameData_2241730;
 float game_facility_14107c0(__int64, __int64);
-void GameRoutine_1405080(__int64);
 void GameHr_143a500(__int64*);
-void GameRoutine_1958ed0(__int64, __int64);
 void _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
     __int64*);
 void LayoutAccessor_1567000(__int64, char);
@@ -679,7 +674,7 @@ __n128 ProcPerchSceneGaze_1438490(__int64 a1)
   *(_QWORD*)a1 = GameData_203dbf0;
   *(_QWORD*)(a1 + 208) = GameData_203dca0;
   v2 = (_QWORD*)(a1 + 208);
-  GameRoutine_1958ed0(a1 + 208, a1);
+  FacilitySceneBase_1958ed0(a1 + 208, a1);
   *v2 = game_facility_FacilitySceneBase_vtable;
   if (GameData_21f4000 != 0 && GameData_2241730-- <= 1) {
     (*(void (**)(__int64))(*(_QWORD*)GameData_21f4000 + 24LL))(
@@ -821,7 +816,7 @@ __n128 ProcPerchSceneGaze_14387f0(_QWORD* a1)
   *(a1 - 26) = GameData_203dbf0;
   v2 = (__int64)(a1 - 26);
   *a1 = GameData_203dca0;
-  GameRoutine_1958ed0((__int64)a1, (__int64)(a1 - 26));
+  FacilitySceneBase_1958ed0((__int64)a1, (__int64)(a1 - 26));
   *a1 = GameData_2132488 + 2;
   v3 = (_QWORD*)GameData_212dce8;
   v4 = *(_QWORD*)GameData_212dce8;

@@ -9,7 +9,6 @@ __int64 game_1917fb0(_QWORD, _QWORD);
 __int64 GameHr_604020(_QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
 __int64 GameHr_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad5280(_QWORD);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN* GameData_212c960;

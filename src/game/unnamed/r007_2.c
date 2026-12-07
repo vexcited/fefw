@@ -11,7 +11,6 @@ extern __int128 GameData_21a6120;
 extern _UNKNOWN GameData_21a6130;
 extern __int64 GameData_22408e8;
 extern __int64 GameData_2265ee0;
-__int64 GameRoutine_12337e0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_12343d0(void);
 void __attribute__((noreturn)) GameRoutine_12343f0(void);
 __int64 GameHr_1234420(void);
@@ -40,7 +39,6 @@ __attribute__((swiftcall)) void GameRoutine_c21740(PSEUDO_X8, _QWORD, _QWORD,
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj8EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
         _QWORD, _QWORD);
-__int64 GameRoutine_c22d40(_QWORD, _QWORD);
 __attribute__((swiftcall)) void wld_map_c21740(PSEUDO_X8, __int64 result,
                                                __int64, unsigned __int64);
 __int64* GameRoutine_c22ba0_alt1(_QWORD*, __int64*) __asm__(

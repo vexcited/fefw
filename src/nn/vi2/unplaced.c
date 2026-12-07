@@ -1,7 +1,6 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_5e5e40();
 __int64 GameRoutine_5e66a0();
 __int64 _ZN2nn4diag6detail9AbortImplEv_plt();
 __int64 _ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt();
@@ -531,7 +530,7 @@ __int64 unplaced_5e5ce0(_QWORD* a1, _QWORD* a2, __int64 a3)
     }
   }
   v13 = v11 | (32 * v8);
-  GameRoutine_5e5e40((__int64)a1, v13);
+  nn_vi2_5e5e40((__int64)a1, v13);
   result = (*(__int64 (**)(_QWORD, __int64, _QWORD))(*a1 + 184LL))(
       *(_QWORD*)(*a1 + 24LL), a3, v13);
   if ((_DWORD)result != 0) {

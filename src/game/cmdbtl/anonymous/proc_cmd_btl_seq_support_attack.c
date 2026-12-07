@@ -6,7 +6,6 @@ __int64 CmdBtlUnit_e7c280(_QWORD, long double);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_e80e80(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
@@ -828,7 +827,7 @@ __n128 ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1, __n128 result)
       v14_.v23 = 1105199104;
       v12 = *v2 + 16;
       v14_.v21 = 0x3E99999A00000000uLL;
-      GameRoutine_e80e80(v12, &v14_.v14);
+      GameHr_e80e80(v12, &v14_.v14);
       if (v14_.v15 != 0) {
         result = std___1___shared_weak_count___release_weak(v14_.v15);
       }

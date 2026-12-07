@@ -5,7 +5,6 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_1374ee0(_QWORD, _QWORD);
 __int64 GameHr_173fe30(__int64);
 __int64 LayoutAccessor_155cda0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155d940(_QWORD);
@@ -27,7 +26,6 @@ __attribute__((swiftcall)) void
     LayoutAccessor_1560070_alt1(PSEUDO_X8,
                                 _QWORD) __asm__("LayoutAccessor_1560070");
 __int64 GameHr_1553220(__int64 result);
-__int64 GameRoutine_173f310(__int64, __int64*, char, __int64, __int64, float);
 __int64 LayoutAccessor_155c910(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
@@ -40,14 +38,11 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(_QWORD, _QWORD) __asm__(
     "ui_LayoutAccessor_SetPaneVisible");
 __int64 ui_LayoutAccessor_SetPriority(_QWORD, _QWORD, long double);
 __int64 ui_LayoutAccessor_Setup_155dda0(_QWORD, _QWORD);
-__n128 GameRoutine_173ff00(__int64, __int64);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");
 extern __int64 GameData_2259540;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
-void GameRoutine_15e1b80(__int64, unsigned int, unsigned int, unsigned int,
-                         __int64);
 void LayoutAccessor_1562680(__int64*, __int64, float);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64
@@ -85,7 +80,7 @@ const char*
 TelopSequence_1374e00_alt3(__int64) __asm__("TelopSequence_1374e00");
 float LayoutAccessor_155d940_alt1(__int64*) __asm__("LayoutAccessor_155d940");
 void GameRoutine_1374ee0_alt1(__int64*,
-                              const char*) __asm__("GameRoutine_1374ee0");
+                              const char*) __asm__("TelopSequence_1374ee0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 TelopSequence_1374cc0(__int64 a1, char a2);

@@ -21,7 +21,6 @@ __int64 StatusItem_188e720(_QWORD* a1);
 __int64 StatusItem_188e7e0(__int64 a1);
 __int64 StatusItem_188e890(__int64 a1, __int64* a2);
 __int64 Element_18850d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

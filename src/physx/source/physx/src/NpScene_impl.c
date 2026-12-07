@@ -54,7 +54,6 @@ __int64 GameHr_2f32c0(_QWORD, _QWORD);
 __int64 PxGetBroadcastAllocator_alt1(_QWORD) __asm__("PxGetBroadcastAllocator");
 __int64 physx_NpScene_applyParticleBufferData(__int64 a1);
 _DWORD* physx_PxTempAllocator_allocate(__int64, __int64, __int64, unsigned int);
-__int64 GameRoutine_2d8df0(unsigned int, __int64);
 __int64
 _ZN5physx20NpRigidActorTemplateINS_14PxRigidDynamicEE15resetFiltering_ERNS_7NpActorERNS_2Sc9RigidCoreEPKPNS_7PxShapeEj(
     __int64, __int64, __int64, __int64, unsigned int);
@@ -608,9 +607,9 @@ __int64 physx_NpScene_resetFiltering_2dd1c0(__int64 a1, __int64 a2)
     } while (v23 != 0);
     goto LABEL_25;
   default:
-    return GameRoutine_2d8df0(0xA2Fu,
-                              (__int64)"PxScene::resetFiltering(): only "
-                                       "PxRigidActor supports this operation!");
+    return physx_source_physx_src_2d8df0(
+        0xA2Fu, (__int64)"PxScene::resetFiltering(): only "
+                         "PxRigidActor supports this operation!");
   }
 }
 

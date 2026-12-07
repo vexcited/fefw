@@ -235,10 +235,8 @@ __int64 GameHr_a1ba40();
 
 __int64 GameHr_a1f1a0(__int64);
 
-__int64 GameRoutine_a290c0(__int64 result, __int64, __int64, int, char, float);
-
 __int64 GameRoutine_a290c0_alt1(__int64 result, __int64, __int64, unsigned int,
-                                char, float) __asm__("GameRoutine_a290c0");
+                                char, float) __asm__("snd_a290c0");
 
 __int64 TargetFile_a392e0(__int64, __int64, ...);
 
@@ -5582,7 +5580,7 @@ bool snd_a28e10(__int64 a1, char a2)
     v14 = a1 + 2457;
   }
   snd_Fade_Fade_10c830((__int64)v17, 0x0.0p+0f);
-  GameRoutine_a290c0(a1, v14, (__int64)v17, 0, 0, 0x0.0p+0f);
+  snd_a290c0(a1, v14, (__int64)v17, 0, 0, 0x0.0p+0f);
   snd_Fade_Destroy_Fade(v17);
 LABEL_21:
   snd_BGM_getFirstHandle((void*)((__int64)v18), *(_QWORD*)(a1 + 8));

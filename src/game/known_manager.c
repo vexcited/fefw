@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6c47b0(__int64, _BYTE*, char, char);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern _DWORD* GameData_2131518;

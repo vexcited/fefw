@@ -43,17 +43,15 @@ __int64 PropActor_1807a80(__int64 a1);
 __int64 PropActor_1807b60_alt2(__int64 a1,
                                _QWORD* a2) __asm__("PropActor_1807b60");
 bool PropActor_Unknown3(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_c24a80(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
+__attribute__((swiftcall)) void wld_map_c24a80(PSEUDO_X8, _QWORD, _QWORD,
+                                               _QWORD);
 __int64 CharacterActor_17ff8a0(_QWORD);
 __int64 CharacterActor_18055a0(_QWORD);
 __int64 Components_a870e0(_QWORD, _QWORD);
-__int64 GameRoutine_17fc340(__int64, __int64, _QWORD*);
 __int64 GameHr_ad7390(_QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj11EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
         _QWORD, _QWORD);
-__int64 GameRoutine_d3d1c0(void);
 __int64 PropActor_1807a80_alt1(_QWORD) __asm__("PropActor_1807a80");
 __int64 PropActor_1807b60_alt1(_QWORD, _QWORD) __asm__("PropActor_1807b60");
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -71,7 +69,6 @@ __int64 PropActor_Unknown2_alt1(__int64 result) __asm__("PropActor_Unknown2");
 __int64 CharacterBuilder_1082900(_QWORD);
 __int64 CharacterBuilder_1082ce0(_QWORD);
 __int64 CharacterBuilder_10873c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1800440(_QWORD);
 __int64 wld_map_c15dc0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_facility_13fe840(_QWORD);

@@ -8,8 +8,8 @@ struct PseudoSret {
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_628be0(PSEUDO_X8, __int64, __int64,
-                                                   char, char);
+__attribute__((swiftcall)) void as_628be0(PSEUDO_X8, __int64, __int64, char,
+                                          char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 CScriptAny_GetTypeId(_QWORD);
 __int64 CScriptBuilder_AddSectionFromMemory(_QWORD*, __int64, __int64,

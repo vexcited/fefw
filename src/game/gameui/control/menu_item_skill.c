@@ -7,14 +7,9 @@ struct PseudoSret {
 };
 __attribute__((swiftcall)) void Element_1885a60(PSEUDO_X8, _QWORD* result);
 __attribute__((swiftcall)) void MenuItem_188b680(PSEUDO_X8, _QWORD*, __int64);
-__int64* GameRoutine_1889230(__int64, __int64, __int64);
 __int64 Element_1886290(_QWORD, _QWORD);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
-__int64 GameRoutine_188ca50(_QWORD*, __int64);
-__int64 GameRoutine_1898940(__int64);
 __int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                     _QWORD, _QWORD);
-__int64 GameRoutine_18ae4d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 GameHr_5766a0(_QWORD, _QWORD);
 __int64 GameHr_576740(_QWORD, _QWORD);
@@ -390,7 +385,7 @@ __attribute__((swiftcall)) void MenuItemSkill_1899140(PSEUDO_X8 x8_, __int64 a1,
   *(_QWORD*)((char*)v8 + 1135) = 0;
   *(_QWORD*)((char*)v8 + 1143) = 0;
   *(_WORD*)((char*)v8 + 1151) = 0;
-  result = GameRoutine_1898940(v7);
+  result = game_gameui_control_1898940(v7);
   *a3 = v7;
   a3[1] = (__int64)v8;
   v8[3] = game_gameui_control_MenuItemSkill_Destroy_MenuItemSkill_189c380_ptr;

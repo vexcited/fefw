@@ -7,8 +7,6 @@ __int64 GameHr_2a0de0(_QWORD, _QWORD);
 __int64 GameHr_2a0e80(_QWORD, _QWORD);
 __int64 _Z15GameStub_2a0eb0mm(_QWORD, _QWORD);
 __int64 GameHr_2a1860(void);
-__int64 GameRoutine_2af400(__int64, __int64, __int64, __int64 (***)(_QWORD));
-__int64 GameRoutine_2af520(__int64, __int64);
 __int64 GameHr_2af880(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2af890(__int64 result);
 __int64 GameHr_2afc50(__int64 result);

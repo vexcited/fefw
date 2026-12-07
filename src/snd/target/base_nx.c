@@ -16,11 +16,8 @@ __int64 _Z15GameStub_117bb0m(_QWORD);
 __int64 _Z15GameStub_118fd0m(_QWORD);
 __int64 _Z15GameStub_119020m(_QWORD);
 __int64 _Z15GameStub_13e770m(_QWORD);
-__int64 GameRoutine_149b20(__int64, _QWORD*);
 __int64 GameHr_157010(void);
 __int64 GameHr_1574a0(_QWORD, _QWORD);
-__int64 GameRoutine_15a740(__int64*, __int64, __int64);
-__int64 GameRoutine_164fe0(_QWORD, _QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
 __int64 _Z15GameStub_2766e0v(_QWORD);
@@ -32,8 +29,6 @@ __int64 GameHr_278690(_QWORD, _QWORD);
 __int64 GameHr_278770(_QWORD, _QWORD);
 __int64 GameHr_278890(_QWORD, _QWORD);
 __int64 GameHr_278f90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2798a0(_QWORD);
-__int64 GameRoutine_27b0d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_27b680m(_QWORD);
 __int64 GameHr_27cb30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_27cb90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -48,7 +43,6 @@ __int64 nn_atk_2b9060(void);
 __int64 nn_atk_detail_2b9950(void);
 __int64 _Znam(unsigned __int64);
 __int64 snd_a2af20(_QWORD, _QWORD, const char*, ...);
-__int64 GameRoutine_a392e0(_QWORD, const char*, ...);
 __int64 SoundArchivePlayer_Destructor(_QWORD);
 __int64 SoundDataManager_27b820(_QWORD);
 __int64 SoundHeap_27bfd0(_QWORD, _QWORD, _QWORD);
@@ -244,7 +238,7 @@ __int64 GameRoutine_2b9950_alt1() __asm__("nn_atk_detail_2b9950");
 __int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
                                 ...) __asm__("snd_a2af20");
 __int64 GameRoutine_a392e0_alt1(__int64, __int64,
-                                ...) __asm__("GameRoutine_a392e0");
+                                ...) __asm__("TargetFile_a392e0");
 __int64 SoundArchivePlayer_2798a0(__int64 result);
 __int64 SoundArchivePlayer_27b0d0(__int64, __int64, unsigned int*, int,
                                   unsigned int);
@@ -280,7 +274,7 @@ __int64 GameHr_27d9e0(__int64 result);
 __int64 GameHr_28aca0(__int64 result, int, unsigned int);
 __int64 GameRoutine_6511d0_alt1(__int64) __asm__("_Znam");
 __int64 GameRoutine_a392e0_alt2(__int64, const char*,
-                                ...) __asm__("GameRoutine_a392e0");
+                                ...) __asm__("TargetFile_a392e0");
 __int64 memset_alt2(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_fs_OpenDirectory_alt1(__int64, const char*,
                                  int) __asm__("nn_fs_OpenDirectory");

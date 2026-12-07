@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_155e140(_QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
@@ -480,7 +479,7 @@ __int64 MapScoreInfo_Unknown5(__int64 result)
 
   if (GameData_21ed088 == 0 || *(int*)(GameData_21ed088 + 16) <= 0) {
     if (GameData_21ca2f8 == 0) {
-      return GameRoutine_155e830(result + 40, 1);
+      return LayoutAccessor_155e830(result + 40, 1);
     }
     if (game_GameModeData_instance_ != 0) {
       v1 = result;
@@ -490,7 +489,7 @@ __int64 MapScoreInfo_Unknown5(__int64 result)
         v2 = *(unsigned __int8*)(result + 32);
         result = v1;
         if (v2 != 0) {
-          return GameRoutine_155e830(result + 40, 1);
+          return LayoutAccessor_155e830(result + 40, 1);
         }
       }
     }

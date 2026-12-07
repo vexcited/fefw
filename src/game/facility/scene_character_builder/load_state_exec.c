@@ -6,7 +6,6 @@ __int64
     _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1952d00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1984a30(_QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64 (*game_facility_SceneCharacterBuilder_LoadStateHide_vtable[])();

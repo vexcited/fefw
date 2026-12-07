@@ -3,7 +3,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1750310(__int64, int);
 __int64 game_telop_TelopResult_Destroy_TelopResult(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_telop_TelopTrainingResult_vtable[])();

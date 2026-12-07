@@ -36,7 +36,8 @@ _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210
 __attribute__((swiftcall)) void TheaterWatchArgs_13db060(PSEUDO_X8, __int64,
                                                          int);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1958ed0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_1958ed0");
+__int64 GameRoutine_1958ed0_alt1(_QWORD,
+                                 _QWORD) __asm__("FacilitySceneBase_1958ed0");
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 ProcOpening_142ea60(__int64);
 __int64 game_809dc0(_QWORD, _QWORD, long double);
@@ -69,7 +70,6 @@ extern __int64 GameData_212c608[2];
 extern __int64 GameData_21ec7b8;
 extern __int64 game_ProcFadeView_instance_;
 extern int GameData_2241730;
-void GameRoutine_1958ed0(__int64, __int64);
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 (***game_facility_anonymous_ProcImpression_PlayMobMotion(__int64 a1))();
@@ -943,7 +943,7 @@ __n128 ProcImpression_14320f0(__int64 a1)
   *(_QWORD*)a1 = GameData_203c600;
   *(_QWORD*)(a1 + 208) = GameData_203c6b0;
   v2 = (_QWORD*)(a1 + 208);
-  GameRoutine_1958ed0(a1 + 208, a1);
+  FacilitySceneBase_1958ed0(a1 + 208, a1);
   *v2 = game_facility_FacilitySceneBase_vtable;
   if (GameData_21f4000 != 0 && GameData_2241730-- <= 1) {
     (*(void (**)(__int64))(*(_QWORD*)GameData_21f4000 + 24LL))(
@@ -1103,7 +1103,7 @@ __n128 ProcImpression_Destructor(_QWORD* a1)
   *(a1 - 26) = GameData_203c600;
   v2 = (__int64)(a1 - 26);
   *a1 = GameData_203c6b0;
-  GameRoutine_1958ed0((__int64)a1, (__int64)(a1 - 26));
+  FacilitySceneBase_1958ed0((__int64)a1, (__int64)(a1 - 26));
   *a1 = GameData_2132488 + 2;
   v3 = (_QWORD*)GameData_212dce8;
   v4 = *(_QWORD*)GameData_212dce8;
@@ -1251,7 +1251,7 @@ __n128 ProcImpression_1432930(_QWORD* a1)
   *(a1 - 26) = GameData_203c600;
   v2 = (__int64)(a1 - 26);
   *a1 = GameData_203c6b0;
-  GameRoutine_1958ed0((__int64)a1, (__int64)(a1 - 26));
+  FacilitySceneBase_1958ed0((__int64)a1, (__int64)(a1 - 26));
   *a1 = GameData_2132488 + 2;
   v3 = (_QWORD*)GameData_212dce8;
   v4 = *(_QWORD*)GameData_212dce8;

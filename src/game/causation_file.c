@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_9ddae0(_QWORD, _QWORD);
 __int64 _ZN4game8DataFileINS_13CausationDataES1_E6UnloadEv(_QWORD);
 __int64 _ZN4game8DataFileINS_13CausationDataES1_ED2Ev(_QWORD);
 __int64 game_9e1220(_QWORD, _QWORD, _QWORD, _QWORD);

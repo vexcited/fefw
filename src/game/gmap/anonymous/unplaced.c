@@ -12,8 +12,6 @@ __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 BladeResonance_14b8270(_QWORD);
 __int64 Camera_1314ec0(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_1317f10(float32x4_t*, float32x4_t*);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a3920(__int64 result);
 __int64 game_telop_176aa90(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_17bcf90(_QWORD);
 __int64 Impl_14def00(_QWORD);

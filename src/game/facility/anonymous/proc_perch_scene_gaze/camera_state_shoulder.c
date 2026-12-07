@@ -2,9 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_138e5e0(_QWORD, _QWORD);
-__int64 GameRoutine_1405080(_QWORD);
-__int64 GameRoutine_143b060();
 __int64 SceneCharacter_1401ce0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -15,7 +12,6 @@ extern __int64 GameData_212dce8;
 extern __int64 GameData_2242748;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_22469e0;
-void GameRoutine_143a390();
 _QWORD* CameraStateShoulder_Unknown5();
 __int64
 CameraStateShoulder_Unknown8_alt1() __asm__("CameraStateShoulder_Unknown8");

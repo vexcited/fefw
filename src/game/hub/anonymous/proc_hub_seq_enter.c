@@ -107,14 +107,11 @@ __int64
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_717fc0(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___functional_8319e0(_QWORD, _QWORD,
                                                           _QWORD, _QWORD,
                                                           _QWORD);
 __int64 GameHr_86b4e0(_QWORD);
 __int64 GameHr_88d160(_QWORD);
-__int64 GameRoutine_913ca0(__int64, __int64*);
-__int64 GameRoutine_db2560(_QWORD, _QWORD);
 __int64 GameHr_e2a8a0(_QWORD);
 __int64 GameHr_efbb60(_QWORD, _QWORD, _QWORD);
 __int64 Manager_d54c90(_QWORD);

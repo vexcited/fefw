@@ -16,7 +16,6 @@ __attribute__((swiftcall)) void GameRoutine_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 __attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
                                             _QWORD);
-struct PseudoSret GameRoutine_93e420(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ConvergeConst_8e68e0_alt3(__int64 a1, __int64 a2,
@@ -32,12 +31,9 @@ __int64 game_ConvergeConst_Part3ItemAdjuster_CheckBeforeCommit_lambda1_Invoke(
     __int64 result);
 __int64 ConvergeConst_8e68e0_alt1(_QWORD, _QWORD,
                                   _QWORD) __asm__("ConvergeConst_8e68e0");
-__int64 GameRoutine_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
 __int64 GameHr_89b900(_QWORD);
 __int64 GameHr_8e7080(_QWORD);
-__int64 GameRoutine_8f7120(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_EquipFirstWeapon(_QWORD);

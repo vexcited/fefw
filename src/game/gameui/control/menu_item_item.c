@@ -4,7 +4,6 @@
 
 _QWORD* Element_1886290(__int64, _QWORD*);
 __int64 Element_1888840(__int64);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -43,11 +42,8 @@ bool MenuItemItem_189fb80(__int64 a1);
 __int64 MenuItemItem_18a0260_alt1(__int64* a1) __asm__("MenuItemItem_18a0260");
 __attribute__((swiftcall)) void Element_1885a60(PSEUDO_X8, _QWORD* result);
 __attribute__((swiftcall)) void MenuItem_188b680(PSEUDO_X8, _QWORD*, __int64);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
-__int64 GameRoutine_188ca50(_QWORD*, __int64);
 __int64 GameRoutine_189e9c0(_QWORD);
 __int64 GameHr_18a78d0(_QWORD, _QWORD);
-__int64 GameRoutine_18ae4d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

@@ -32,7 +32,6 @@ __int64 BattleInfo_7a3000(_QWORD);
 __int64 BattleInfo_ec0e30(_QWORD, _QWORD);
 __int64 BattleInfo_ec1080(__int64, __int64);
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_113ba00(_QWORD, _QWORD);
 __int64 GameHr_1147d80(_QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj15EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
@@ -44,12 +43,10 @@ __int64 GameHr_11f3d60();
 __int64 GameHr_11f3d90();
 __int64 GameHr_120f3d0(_QWORD);
 __int64 GameHr_1210350(void);
-__int64 GameRoutine_1210c00(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1210f00(_QWORD);
 __int64 game_1214620(_QWORD, _QWORD);
 __int64 GameHr_12148e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_126c140(__int64);
-__int64 GameRoutine_1a05260(int**, __int64, char, __int64, char*);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64
@@ -67,15 +64,12 @@ _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEEN
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_717fc0(_QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj12EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
-__int64 GameRoutine_8ef040(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_90d990(__int64 result);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
-__int64 GameRoutine_d8cf60(__int64 result);
 __int64 GameSituation_906b70(_QWORD, _QWORD);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a062a0(__int64, int);

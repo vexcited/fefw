@@ -20,7 +20,6 @@ __int64 CharacterModel_cfb780_alt1(_QWORD,
                                    _QWORD) __asm__("CharacterModel_cfb780");
 __int64 CharacterBuilder_107e140(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_cf5da0(_QWORD);
-__int64 GameRoutine_dac700(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cf7940(__int64);
 __int64 WaitRelease_cfa2a0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -150,7 +149,6 @@ extern float GameData_1b847b8[5];
 extern float GameData_1b847cc[5];
 extern int* GameData_212deb0;
 extern int* GameData_212ec68;
-float GameRoutine_d1cbc0(_QWORD, _QWORD);
 float llvm_libcxx_21_libcxx_include___memory_d2d9c0(_QWORD, _QWORD, float);
 void game_zview_10cae60(__int64, char);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);

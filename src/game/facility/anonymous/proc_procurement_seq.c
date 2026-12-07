@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_195a5c0(void);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -16,7 +15,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcProcurementSeq_DeletingDestructor_10217e0(__int64 a1);
 __n128 ProcProcurementSeq_Unknown2_alt1(__int64 a1) __asm__(
     "ProcProcurementSeq_Unknown2");
-__int64 GameRoutine_195a5c0_alt1(_QWORD) __asm__("GameRoutine_195a5c0");
+__int64 GameRoutine_195a5c0_alt1(_QWORD) __asm__("GameHr_195a5c0");
 __int64 ProcProcurementSeq_Destructor(__int64 a1);
 __n128 ProcProcurementSeq_DeletingDestructor_1021a00_alt1(__int64 a1) __asm__(
     "ProcProcurementSeq_DeletingDestructor_1021a00");
@@ -51,7 +50,7 @@ __int64 ProcProcurementSeq_DeletingDestructor_10217e0(__int64 a1)
   *(_QWORD*)a1 = game_facility_anonymous_ProcProcurementSeq_vtable;
   *(_QWORD*)(a1 + 16) = GameData_20023f0;
   v2 = (_QWORD*)(a1 + 16);
-  GameRoutine_195a5c0();
+  GameHr_195a5c0();
   v3 = *(_QWORD**)(a1 + 208);
   *v2 = GameData_2002510;
   if (v3 == (_QWORD*)(a1 + 176)) {

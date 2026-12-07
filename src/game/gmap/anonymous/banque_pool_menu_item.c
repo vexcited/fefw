@@ -14,8 +14,6 @@ __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 extern __int64 game_g_game_setting;
 __int64 BanquePoolMenuItem_ACall(__int64 a1);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_157af40(_QWORD, _QWORD);
-__int64 GameRoutine_1644d80(__int64);
 __int64 Pane_58f8a0(void);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);

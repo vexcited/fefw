@@ -8,7 +8,6 @@ __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_21ec7b0;
 float CharacterAnimator_1079580(__int64, int, float, float, float);
-void GameRoutine_106a860(__int64, float*);
 float ActionCoGuard_Unknown5(__int64 a1);
 void GameHr_106a860(__int64, float*);
 

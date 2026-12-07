@@ -3,10 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_65d6c0(_QWORD);
-__int64 GameRoutine_713600(_QWORD, _QWORD);
-__int64 GameRoutine_876a40(_QWORD, _QWORD);
-__int64 GameRoutine_db89d0(_QWORD, _QWORD);
-__int64 GameRoutine_dbd8e0(void);
 __int64 game_HashString(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -52,7 +48,6 @@ __attribute__((swiftcall)) void LocatorDispos_db1e20(PSEUDO_X8, char* result);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_eb63d0();
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");

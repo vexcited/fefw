@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1750310(__int64, int);
 __int64 GameRoutine_1758480(_QWORD, _QWORD);
 __int64 game_telop_1758970(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -26,8 +25,6 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 BlnPopup_19f25b0(_QWORD, long double);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_174d800(__int64, float, float);
-__int64 GameRoutine_174dbb0(__int64, int);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 StatusNum_1890220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD);
@@ -770,7 +767,7 @@ __int64 IndividualMenuItem_Unknown75(__int64 result)
   }
   v3 = *(_QWORD*)(v1 + 360);
   for (i = *(_QWORD*)(v1 + 368); v3 != i; v3 += 160) {
-    result = GameRoutine_1750310(v3, 2);
+    result = GaugeUtil_1750310(v3, 2);
   }
   return result;
 }

@@ -77,7 +77,6 @@ __int64 GameHr_8350c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                       _QWORD);
 __int64 _ZNK4game4Unit9SkillList11CountActiveERKS1_(_QWORD, _QWORD);
 __int64 game_anonymous_RuntimeTalk_GetCondition(_QWORD);
-__int64 GameRoutine_9a28e0(_QWORD);
 __int64 GameHr_a2d080(_QWORD);
 __int64 GameHr_a2f660(_QWORD);
 __int64 GameHr_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -1763,7 +1762,7 @@ __int64 GameHr_8c9b80()
       ++v0;
     } while (v0 != (__int64*)v1);
   }
-  v8 = GameRoutine_9a28e0(14);
+  v8 = game_9a28e0(14);
   v9 = GameData_21caab0;
   if (GameData_21caab0 != 0) {
     v10 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
@@ -1782,7 +1781,7 @@ __int64 GameHr_8c9b80()
     goto LABEL_20;
   }
 LABEL_18:
-  v11 = GameRoutine_9a28e0(14);
+  v11 = game_9a28e0(14);
   _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(v11,
                                                           (unsigned int)v2);
   return v3 & 1;

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -165,7 +164,7 @@ __int64 ProcSortiePlanButtomUpScene_DeletingDestructor(__int64 a1)
   v10 = GameData_212dd18[0] + 192;
   *(_QWORD*)a1 = GameData_212dd18[0] + 16;
   *(_QWORD*)(a1 + 152) = v10;
-  GameRoutine_1958ed0(v2, a1);
+  FacilitySceneBase_1958ed0(v2, a1);
   *(_QWORD*)(a1 + 152) = GameData_2132488 + 2;
   v11 = (_QWORD*)GameData_212dce8;
   v12 = *(_QWORD*)GameData_212dce8;
@@ -245,7 +244,7 @@ __int64 ProcSortiePlanButtomUpScene_Destructor_1466a40(__int64* a1)
   v10 = GameData_212dd18[0] + 192;
   *(a1 - 19) = GameData_212dd18[0] + 16;
   *a1 = v10;
-  GameRoutine_1958ed0(a1, v2);
+  FacilitySceneBase_1958ed0(a1, v2);
   *a1 = (__int64)(GameData_2132488 + 2);
   v11 = (_QWORD*)GameData_212dce8;
   v12 = *(_QWORD*)GameData_212dce8;
@@ -321,7 +320,7 @@ __int64 ProcSortiePlanButtomUpScene_DeletingDestructor_1466c00(__int64* a1)
   v10 = GameData_212dd18[0] + 192;
   *(a1 - 19) = GameData_212dd18[0] + 16;
   *a1 = v10;
-  GameRoutine_1958ed0(a1, v2);
+  FacilitySceneBase_1958ed0(a1, v2);
   *a1 = (__int64)(GameData_2132488 + 2);
   v11 = (_QWORD*)GameData_212dce8;
   v12 = *(_QWORD*)GameData_212dce8;

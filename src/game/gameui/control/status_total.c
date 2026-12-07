@@ -9,8 +9,6 @@ __int64 StatusTotal_19acc40(_QWORD* a1);
 __int64 StatusTotal_19acd60(__int64 a1, __int64* a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);

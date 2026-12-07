@@ -11,7 +11,6 @@ __int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_930ee0(_QWORD, _QWORD);
 __int64 GameHr_930fd0(_QWORD, _QWORD);
 __int64 GameHr_975940(void);
-__int64 GameRoutine_97b2f0(void);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
 __int64 game_HashString(_QWORD);

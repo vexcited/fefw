@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_151b980();
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_2049fb0[])();
@@ -34,7 +33,6 @@ __int64 game_gmap_SpotAttachmentFort_OnEndPhase_lambda0_Invoke(__int64 a1,
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
                                                  _QWORD, double, float);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -170,7 +168,7 @@ __int64 SpotAttachmentFort_Unknown30(__int64 a1)
   int v11;
 
   v1 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 264LL))(a1);
-  v2 = GameRoutine_151b980();
+  v2 = SpotAttachmentFort_151b980();
   v3 = *(unsigned __int8*)(v1 + 50);
   if (v3 >= 3) {
     if (v3 >= 5) {

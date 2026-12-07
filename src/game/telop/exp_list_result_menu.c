@@ -3,10 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 _DWORD* ListResultMenuBase_1754800(__int64);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_16dd280(_QWORD);
-__int64 GameRoutine_7fa250(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8c4ae0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_20bab80;
 extern __int64 GameData_2259540;

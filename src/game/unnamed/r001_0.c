@@ -53,9 +53,6 @@ __int64 _ZN4game8UnitPool4FindERKPKNS_10PersonDataERKNS_9ForceMaskE(_QWORD,
                                                                     _QWORD);
 __int64 game_6f1f10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_6f20e0(_QWORD, _QWORD);
-__int64 GameRoutine_72a260(_QWORD);
-__int64 GameRoutine_72b4a0(_QWORD);
-__int64 GameRoutine_72b6c0(_QWORD);
 __int64 game_map_IRoute_TryGetEncountPos(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 UnitMastery_7fe910(_QWORD, _QWORD);
 __int64 GameHr_97b680(_QWORD);
@@ -2934,9 +2931,9 @@ __int64 GameHr_7394a0(__int64 a1, long double a2)
   }
   v7 = GameData_21ca300;
   v8 = *(_QWORD*)(GameData_21ca300 + 96);
-  GameRoutine_72b4a0(v8);
-  GameRoutine_72b6c0(v8);
-  GameRoutine_72a260(*(_QWORD*)(v7 + 152));
+  Image_72b4a0(v8);
+  Image_72b6c0(v8);
+  Image_72a260(*(_QWORD*)(v7 + 152));
   result = *v3 + 8;
   if (*(_BYTE*)result == 0) {
     goto LABEL_32;

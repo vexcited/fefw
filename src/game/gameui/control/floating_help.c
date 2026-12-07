@@ -10,7 +10,6 @@ __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Element_1886290(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

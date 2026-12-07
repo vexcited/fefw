@@ -2,9 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14d2660(_QWORD, _QWORD);
 __int64 GameHr_1515810(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1517ac0(_QWORD, _QWORD);
 __int64 GameHr_65f240(_QWORD, _QWORD);
 __int64 GameHr_65f710(_QWORD);
 __attribute__((swiftcall)) void GameRoutine_70e880(PSEUDO_X8, _QWORD, _QWORD);
@@ -53,8 +51,6 @@ __int64 GameRoutine_132c1c0_alt1(_QWORD, _QWORD) __asm__(
     "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
     "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm");
 __int64 GameHr_14b92e0(_QWORD, _QWORD);
-__int64 GameRoutine_adfd80(_QWORD, _QWORD);
-__int64 GameRoutine_ae0060(__int64 result, __int64);
 __int64 Impl_13261c0_alt1(_QWORD) __asm__("Impl_13261c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

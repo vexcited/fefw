@@ -27,7 +27,6 @@ __int64 _ZN3snd9HandlePtr14registerHandleEv(_QWORD);
 __int64 _ZN3snd3ObjC2EPNS_7ManagerEPKc(void);
 __int64 GameHr_1261b0(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 BaseNX_15d7e0(__int64 result);
-__int64 GameRoutine_1678f0(__int64, __int64, __int64, int, int);
 __int64 FxEQ_16a8a0(_QWORD*);
 __int64 _ZN3snd4coef10BiQuadCoef7setTypeEj(_QWORD, _QWORD);
 __int64 _ZN3snd4coef3Bpf12setFrequencyEt(_QWORD, _QWORD);
@@ -722,7 +721,7 @@ __int64 GameHr_169240(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5,
   __int64* v8;
   __int64 result;
 
-  GameRoutine_1678f0(a1, a2, a3, a5, a6);
+  GameHr_1678f0(a1, a2, a3, a5, a6);
   v8 = GameData_21342e8;
   *(_QWORD*)(a1 + 5680) = 0;
   *(_DWORD*)(a1 + 5688) = 0x2000;
@@ -740,7 +739,7 @@ __int64 GameHr_1692c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 {
   __int64* v10;
 
-  GameRoutine_1678f0(a1, a2, a3, a6, a7);
+  GameHr_1678f0(a1, a2, a3, a6, a7);
   v10 = GameData_21342e8;
   *(_QWORD*)(a1 + 5680) = 0;
   *(_DWORD*)(a1 + 5688) = 0x2000;
@@ -927,7 +926,7 @@ __int64 GameHr_16da80(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5,
 {
   __int64* v8;
 
-  GameRoutine_1678f0(a1, a2, a3, a5, a6);
+  GameHr_1678f0(a1, a2, a3, a5, a6);
   v8 = GameData_2134378;
   *(_QWORD*)(a1 + 5680) = 0;
   *(_QWORD*)a1 = v8 + 2;

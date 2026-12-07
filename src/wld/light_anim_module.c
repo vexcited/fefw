@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_c51a60(_QWORD, _QWORD, float);
 __int64 GameRoutine_c5f0c0(unsigned __int64, __int64*);
 __int64 GameRoutine_c60200(_QWORD);
 __int64 fmodf(float, float);

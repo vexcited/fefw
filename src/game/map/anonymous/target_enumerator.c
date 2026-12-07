@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6c9540(_QWORD, _QWORD);
-__int64 GameRoutine_6c9ab0(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
 __int64 ITarget_776720(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapUtil_753570(int, int);
@@ -47,7 +45,6 @@ extern __int64* GameData_212cfb8[11];
 extern __int64* GameData_212d000[2];
 extern __int64* game_g_empty_item_ptr;
 extern unsigned __int8 GameData_1b41abf[17];
-int* GameRoutine_74db00(unsigned int, __int64);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
                                                  _QWORD);

@@ -5,7 +5,6 @@
 __int64 Unit_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Unit_6c9cf0(_QWORD, _QWORD);
 __int64 GameHr_752850(void);
-__int64 GameRoutine_788a40(void);
 __int64 GameHr_f0a0d0(__int64, int);
 __int64 _Z21GameMapDestroy_f235c0m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -2642,7 +2641,7 @@ bool MapDrawTargetLine_Unknown6(__int64 a1)
     return false;
   }
   return *(_DWORD*)(*(_QWORD*)v2 + 4368LL) != 7 ||
-         (GameRoutine_788a40() & 1) != 0 &&
+         (GameHr_788a40() & 1) != 0 &&
              *(_BYTE*)(*(_QWORD*)(GameData_21cd130 + 48) + 240LL) == 1;
 }
 

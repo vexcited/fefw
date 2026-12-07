@@ -7,10 +7,6 @@ __int64 BattleSide_Destructor(_QWORD);
 __int64 CmdBtlCombatWindow_17c3f40(_QWORD, _QWORD);
 __int64 ControlCreator_13633c0(void);
 __int64 LayoutAccessor_155e140(_QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_15636c0(_QWORD, _QWORD, _QWORD, float);
 float GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_17c34b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -20,7 +16,6 @@ __int64 GameRoutine_18337f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BattleInfoWindow_1835440(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  _QWORD);
 __int64 ui_1837780(_QWORD, _QWORD);
-__int64 GameRoutine_e77060(_QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -1932,8 +1927,8 @@ __int64 CmdBtlCombatWindow_17c3aa0(__int64 result, unsigned int a2)
         *(_DWORD*)(v3 + 316) = v10;
         *(_DWORD*)(v3 + 320) = v6;
       }
-      v15 = GameRoutine_155fbe0(v3 + 24, v13);
-      GameRoutine_1562680(v15, "GaugeSize", 0.0);
+      v15 = LayoutAccessor_155fbe0(v3 + 24, v13);
+      GameHr_1562680(v15, "GaugeSize", 0.0);
       v19 = GameRoutine_15638b0(v15, "GaugeSize", 0);
       if (v6 >= 320) {
         v20 = 320;
@@ -1945,9 +1940,9 @@ __int64 CmdBtlCombatWindow_17c3aa0(__int64 result, unsigned int a2)
       if (v6 < 40) {
         v21 = 0;
       }
-      GameRoutine_15636c0(v15, "GaugeSize", 0,
-                          v19 *
-                              (float)((float)(int)v21 / 0x1.1800000000000p+8f));
+      LayoutAccessor_15636c0(
+          v15, "GaugeSize", 0,
+          v19 * (float)((float)(int)v21 / 0x1.1800000000000p+8f));
       v16 = ui_LayoutAccessor_FindPane(v3 + 24, v14);
       if (v16 != 0) {
         v17 = __dynamic_cast(v16, GameData_212d670[0], GameData_212d690, 0);
@@ -2082,7 +2077,7 @@ __int64 CmdBtlCombatWindow_17c4450(_QWORD* a1, __int64 a2)
   (*(void (**)(_QWORD*, __int64))(*a1 + 120LL))(a1, 1);
   CmdBtlCombatWindow_17c4570_alt1(a1, 1);
   ui_1837780(a1, 1);
-  GameRoutine_1562cf0(a1 + 3, "Info_Combat_CmdBtl");
+  LayoutAccessor_1562cf0(a1 + 3, "Info_Combat_CmdBtl");
   ui_LayoutAccessor_SetPaneVisible(a1 + 3, "N_KeyA", 0);
   ui_LayoutAccessor_SetPaneVisible(a1 + 3, "IconForcesSymbol_Player", 0);
   return ui_LayoutAccessor_SetPaneVisible(a1 + 3, "IconForcesSymbol_Target", 0);

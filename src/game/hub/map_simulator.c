@@ -2,14 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_102e240(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_102e7c0(_QWORD);
 __int64 GameHr_102f560(_QWORD, _QWORD);
 __int64 GameHr_102f7e0(_QWORD, _QWORD);
 __int64 GameHr_d8fca0(_QWORD);
 __int64 game_hub_f71cb0(__int64, int);
 __int64 GameHr_f71d40(__int64, __int64, __int64);
-__int64 GameRoutine_f71fc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_fb6c60(_QWORD);
 __int64 GameHr_fb6e10(__int64);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);

@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 game_facility_15e8430(__int64);
 __int64 GameHr_178a2c0(void);
 __int64 GameHr_18422d0(_QWORD, _QWORD, _QWORD);
@@ -32,10 +31,6 @@ __int64 ProcTheaterCastingUnitMenu_Unknown139_alt1(
     __int64 a1, __int64* a2) __asm__("ProcTheaterCastingUnitMenu_Unknown139");
 __int64 ProcTheaterCastingUnitMenu_Unknown160(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_192ae90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_192b110(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_192b2c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_192b500(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1c1e81c;
 extern __int64 (*game_facility_anonymous_CastingUnitMenuItem_vtable[])();
 extern __int64 GameData_22420c8;
@@ -90,19 +85,23 @@ __int64 game_facility_anonymous_ProcTheaterCastingUnitMenu_PlusCall_alt1(
 __int64
 FacilityUnitMenu_15e8f40_alt1(__int64*,
                               _BYTE*) __asm__("FacilityUnitMenu_15e8f40");
-__int64 GameRoutine_192ae90_alt1(_QWORD*, _QWORD*,
-                                 _QWORD*) __asm__("GameRoutine_192ae90");
-__int64 GameRoutine_192b110_alt1(_QWORD*, _QWORD*, _QWORD*,
-                                 _QWORD*) __asm__("GameRoutine_192b110");
-__int64 GameRoutine_192b2c0_alt1(_QWORD*, _QWORD*, _QWORD*, _QWORD*,
-                                 _QWORD*) __asm__("GameRoutine_192b2c0");
+__int64
+GameRoutine_192ae90_alt1(_QWORD*, _QWORD*,
+                         _QWORD*) __asm__("ProcTheaterCastingUnitMenu_192ae90");
+__int64
+GameRoutine_192b110_alt1(_QWORD*, _QWORD*, _QWORD*,
+                         _QWORD*) __asm__("ProcTheaterCastingUnitMenu_192b110");
+__int64
+GameRoutine_192b2c0_alt1(_QWORD*, _QWORD*, _QWORD*, _QWORD*,
+                         _QWORD*) __asm__("ProcTheaterCastingUnitMenu_192b2c0");
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
     __int64 result, char, unsigned __int8,
     unsigned __int8) __asm__("_ZN4game4menu9BasicMenu13Unknown16dea40Ebbb");
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-bool GameRoutine_192b500_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_192b500");
+bool GameRoutine_192b500_alt1(_QWORD*, _QWORD*) __asm__(
+    "ProcTheaterCastingUnitMenu_192b500");
 extern _DWORD GameData_1c1e81c_alt1[6] __asm__("GameData_1c1e81c");
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
@@ -350,7 +349,7 @@ __int64 ProcTheaterCastingUnitMenu_Unknown84(__int64 a1)
   }
   GameHr_18422d0(v11, 5, 0);
   if (*(_BYTE*)(*(_QWORD*)(a1 + 1216) + 72LL) == 3) {
-    v12 = GameRoutine_1562680(a1 + 848, "CastsNum5", 1.0);
+    v12 = GameHr_1562680(a1 + 848, "CastsNum5", 1.0);
     v13 = **(_QWORD**)(*(_QWORD*)(*(_QWORD*)(a1 + 1216) + 40LL) + 40LL);
     v14 =
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 1216) + 40LL) + 40LL) +
@@ -393,7 +392,7 @@ __int64 ProcTheaterCastingUnitMenu_Unknown84(__int64 a1)
     v12 = LayoutAccessor_1562060(a1 + 848, "L_Cast04/T_Txt", v20);
   }
   else {
-    v12 = GameRoutine_1562680(a1 + 848, "CastsNum3", 1.0);
+    v12 = GameHr_1562680(a1 + 848, "CastsNum3", 1.0);
   }
   v21 = **(char***)(*(_QWORD*)(*(_QWORD*)(a1 + 1216) + 40LL) + 40LL);
   v22 = *(char**)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 1216) + 40LL) + 40LL) +

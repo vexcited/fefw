@@ -37,7 +37,6 @@ __int64 CharacterInputPlayer_da9a80_alt1(_QWORD, _QWORD) __asm__(
     "CharacterInputPlayer_da9a80");
 __int64 GameHr_d1f5e0(_QWORD, _QWORD);
 __int64 GameHr_d27e60(_QWORD, _QWORD);
-bool GameRoutine_d26f50(__int64, int);
 extern __int64 GameData_212d310;
 extern __int64 GameData_212dc38[7];
 extern __int64 GameData_220b6f0;
@@ -360,7 +359,7 @@ __int64 CharacterInputPlayer_d4f230(__int64 a1)
   v12 = *v10;
   v13 = v11;
   v15 = v14;
-  if (GameRoutine_d26f50(v12, 2) &&
+  if (game_d26f50(v12, 2) &&
       (v16 = *(_QWORD*)(v12 + 40), *(_QWORD*)(v12 + 48) != v16) &&
       (*(_BYTE*)(v16 + 8) & 1) != 0) {
     v17 = 0x100000001LL;

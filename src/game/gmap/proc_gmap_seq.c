@@ -30,26 +30,16 @@ __int64 GameGmapData_13601b0(_QWORD);
 __int64 GameManager_a2c820(_QWORD, _QWORD);
 __int64 GameManager_a2d080(_QWORD);
 __int64 GameManager_a2f660(_QWORD);
-__int64 GameRoutine_100c050(_QWORD);
 __int64 game_120dd60(void);
 __int64 game_120e900(void);
-__int64 GameRoutine_1314240(void);
 __int64 GameRoutine_1314ec0(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_1317f10(_QWORD, _QWORD);
-__int64 GameRoutine_133e6e0(_QWORD);
 __int64 GameHr_133f1d0(_QWORD, _QWORD);
-__int64 GameRoutine_133f780(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_133fe00(_QWORD, _QWORD, float);
 __int64 game_gmap_1340560(_QWORD, _QWORD);
-__int64 GameRoutine_1347e20(void);
 __int64 TroopMgr_134be40(__int64);
-__int64 GameRoutine_134c680(_QWORD);
-__int64 GameRoutine_134d2e0(_QWORD);
 __int64 GameRoutine_134fb00(_QWORD);
-__int64 GameRoutine_13602c0(_QWORD);
 __int64 GameHr_14ccc60(_QWORD);
-__int64 GameRoutine_14db160(_QWORD);
-__int64 GameRoutine_1522160(_QWORD);
 __int64 game_gmap_1522300(_QWORD, _QWORD);
 __int64 game_gmap_1522780(_QWORD);
 __int64 GameHr_15255d0(void);
@@ -59,18 +49,14 @@ __int64 GmapSound_15317a0(_QWORD);
 __int64 _ZN4game9SingletonINS_4gmap15GmapHadesLoaderELb0EE10InitializeEv(void);
 __int64 GmapDrawer_Unknown2(void);
 __int64 GameHr_1553130(_QWORD);
-__int64 GameRoutine_15e1e60(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_anonymous_1738620(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_17bc0a0(void);
 __int64 GameHr_17bcf90(void);
 __int64 game_gmap_17bd0e0(_QWORD);
 __int64 GameHr_65a020(__int64);
 __int64 GameHr_718280(void);
-__int64 GameRoutine_8679c0(void);
 __int64 GameHr_877400(__int64);
-__int64 GameRoutine_887600(void);
 __int64
     _ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
         _QWORD, _QWORD, _QWORD, _QWORD);
@@ -214,33 +200,19 @@ __int64 game_gmap_ProcGmapSeq_LimitOver_closure1_Invoke(__int64 result,
 void ProcGmapSeq_Unknown7(__int64 a1, __int64 a2);
 void ProcGmapSeq_Unknown8(__int64 a1, __int64* a2, int a3);
 __attribute__((swiftcall)) void GameRoutine_134bbe0(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_104f0e0(_QWORD, _QWORD);
 __int64 GameRoutine_1337000(void);
-__int64 GameRoutine_13402f0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1342b80(_QWORD);
-__int64 GameRoutine_134c680_alt1(void) __asm__("GameRoutine_134c680");
+__int64 GameRoutine_134c680_alt1(void) __asm__("TroopMgr_134c680");
 __int64 game_telop_1377920(_QWORD);
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
-__int64 GameRoutine_14a1520(_QWORD, _QWORD);
-__int64 GameRoutine_14b7400(_QWORD);
 __int64 GameHr_1553220(_QWORD);
 __int64 game_gameui_anonymous_15e2a60(_QWORD, _QWORD);
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
 __int64 GameHr_175b880(_QWORD);
 __int64 game_telop_175bde0(_QWORD);
-__int64 GameRoutine_17bc360(_QWORD);
 __int64 GameHr_17bce50(_QWORD);
 __int64 GameHr_17bcef0(_QWORD);
 __int64 GameRoutine_17bcf90_alt1(_QWORD) __asm__("GameHr_17bcf90");
-__int64 GameRoutine_19a0e60(_QWORD);
 __int64 GameHr_200();
-__int64 GameRoutine_718130(_QWORD, _QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
-__int64 GameRoutine_887a40(_QWORD);
-__int64 GameRoutine_888560();
 __int64 GameHr_8885e0();
-__int64 GameRoutine_8924a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_995200(_QWORD);
 __int64 GameHr_9d5430(_QWORD);
 __int64 GameSubquestData_125a1a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GmapSituation_14dbd80(void);
@@ -320,9 +292,10 @@ __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
 __attribute__((swiftcall)) void TroopMgr_134bbe0(PSEUDO_X8, __int64);
 __int16* game_8697c0(__int16* result, char, float);
-__int64 (**GameRoutine_1318480(float32x4_t*, long double, double, long double,
-                               long double, long double, long double,
-                               long double))();
+__int64 (**game_gmap_TroopActor_SetIsSilhouette(float32x4_t*, long double,
+                                                double, long double,
+                                                long double, long double,
+                                                long double, long double))();
 __int64* GameManager_a2c820_alt1(__int64, __int64,
                                  char) __asm__("GameManager_a2c820");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
@@ -336,7 +309,6 @@ __int64 GameRoutine_1317f10_alt1(float32x4_t*,
                                  float32x4_t*) __asm__("game_gmap_1317f10");
 __int64 GameHr_133e110(void);
 __int64 game_gmap_1340130(float32x4_t*);
-__int64 GameRoutine_14a3920(__int64 result);
 __int64 GameHr_1545120(_QWORD, _QWORD);
 __int64 GameHr_18fa160(__int64, __int64, int);
 __int64
@@ -655,7 +627,6 @@ void game_gmap_ProcGmapSeq_PreExeCommand_alt4(__int64 a1, int32x4_t a2);
 __int64* GameRoutine_888970_alt3(__int64* result, __int64, __int64,
                                  unsigned __int64);
 __int64 GameRoutine_17b8f40_alt2(__int64, char);
-__int64 GameRoutine_8ab560(int);
 __int64 LayoutAccessor_155e830_alt2(__int64 result, char);
 __int64 LayoutAccessor_1567000_alt2(__int64, char);
 __int64 game_GameVariableTable_Find_alt2(_QWORD*, unsigned __int64*);
@@ -3880,7 +3851,7 @@ __int64 ProcGmapSeq_882f10(__int64 result)
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v1 = result;
-    result = GameRoutine_134c680(result);
+    result = TroopMgr_134c680(result);
     if (result == 0) {
       return game_gmap_1522780(v1);
     }
@@ -4198,7 +4169,7 @@ __int64 ProcGmapSeq_883400()
         game_GameModeData_instance_ == 0 ||
         *(_DWORD*)(game_GameModeData_instance_ + 60) != 3 ||
         (*(_DWORD*)(result + 84) & 0x80000000) == 0) {
-      result = GameRoutine_133f780(result, *(_QWORD*)result, 1);
+      result = game_gmap_133f780(result, *(_QWORD*)result, 1);
     }
   }
   return result;
@@ -6063,7 +6034,7 @@ __int64 (***game_gmap_ProcGmapSeq_LimitOver(__int64 a1))()
           *(_QWORD**)(game_GameModeData_instance_ + 48),
           (unsigned __int64*)&v27_.v27);
       if (result != nullptr && *((_DWORD*)result + 8) != 0) {
-        GameRoutine_8ab560(4);
+        GameHr_8ab560(4);
         v30 = "MID_Gmap_Expired_Message";
         result =
             (__int64 (***)(void))game_menu_Dialog__CreateBind_game_menu_Dialog(

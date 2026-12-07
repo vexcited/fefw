@@ -2,18 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_167f810(__int64, int, __int64, __int64, int, __int64);
-__int64 GameRoutine_16dd280(void);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d5d770(_QWORD, _QWORD);
 __int64 game_dbced0(_QWORD, _QWORD);
-__int64 GameRoutine_f2a950(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -31,7 +26,7 @@ extern __int64 game_hub_ProgressEventView_instance__ptr[6];
 extern __int64* GameData_212c790;
 extern __int64* GameData_212d728[2];
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 __int64 ProcGmapExWarpList_Unknown100(__int64 a1);
 _QWORD* ProcGmapExWarpList_Unknown145(__int64 a1);
 _QWORD* GmapSpotList_167b0c0(__int64, __int64, char);

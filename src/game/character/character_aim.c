@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_109d5e0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterAim_vtable[])();
@@ -42,7 +41,6 @@ extern __int128 GameData_21a5670;
 extern __int128 GameData_21a61a0;
 extern __int64* GameData_212d448[9];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_618640(int, float result, float, float, float);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 float32x4_t*
@@ -66,9 +64,9 @@ __n128 CharacterAim_Destructor(__int64 a1)
   __int64 v4;
 
   *(_QWORD*)a1 = game_character_CharacterAim_vtable;
-  GameRoutine_109d5e0(a1 + 56);
+  GameHr_109d5e0(a1 + 56);
   *(_DWORD*)(a1 + 160) = -1082130432;
-  GameRoutine_109d5e0(a1 + 56);
+  GameHr_109d5e0(a1 + 56);
   v3 = *(_QWORD*)(a1 + 80);
   if (v3 != 0) {
     result = std___1___shared_weak_count___release_weak(v3);
@@ -1133,7 +1131,7 @@ game_character_CharacterAim_Start_lambda1_Invoke(float32x4_t* result,
         v52 = LANES128(v3[9]).n128_f32[2];
         v56 = LANES128(v3[8]).n128_i32[3];
       }
-      v51 = GameRoutine_618640(v56, v54, v55, v50, v52);
+      v51 = task_618640(v56, v54, v55, v50, v52);
       goto LABEL_52;
     }
   }
@@ -1516,7 +1514,7 @@ game_character_CharacterAim_Start_lambda2_Invoke(float32x4_t* result,
         v48 = *(float*)(v3 + 152);
         v52 = *(_DWORD*)(v3 + 140);
       }
-      v46 = GameRoutine_618640(v52, v50, v51, v45, v48);
+      v46 = task_618640(v52, v50, v51, v45, v48);
       goto LABEL_53;
     }
   }

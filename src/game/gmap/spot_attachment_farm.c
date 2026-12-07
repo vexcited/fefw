@@ -6,7 +6,6 @@ __int64 GameHr_13261c0(_QWORD);
 __int64 SpotAttachmentBase_14d4a20(__int64, __int64);
 __int64 SpotAttachmentBase_14d4c90(__int64, __int64, int);
 __int64 game_gmap_1536e70(_QWORD);
-__int64 GameRoutine_70d7a0(_QWORD);
 __int64 GameVariable_828800(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -533,7 +532,7 @@ __int64 SpotAttachmentFarm_Unknown11(__int64 result)
     *(_DWORD*)(v1 + 28) = 0;
     *(_QWORD*)(v1 + 20) = v6;
     *(_WORD*)(v1 + 26) += 6;
-    v7 = (_QWORD*)GameRoutine_70d7a0(v1 + 20);
+    v7 = (_QWORD*)Dir_70d7a0(v1 + 20);
     v8 = *(_DWORD*)(v1 + 28);
     *(_QWORD*)(v1 + 8) = *v7;
     v9 = *(_QWORD*)v1;
@@ -552,7 +551,7 @@ __int64 SpotAttachmentFarm_Unknown11(__int64 result)
       }
       *(_WORD*)(v1 + 14) = v10;
       *(_DWORD*)(v1 + 16) = 0;
-      result = GameRoutine_70d7a0(v1 + 8);
+      result = Dir_70d7a0(v1 + 8);
     }
     *(_BYTE*)(v1 + 42) = 0;
     *(_BYTE*)(v1 + 88) = 0;

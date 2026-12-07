@@ -17,7 +17,6 @@ __int64 GameHr_165f3c0(_QWORD);
 __int64 GameHr_17b8e80(__int64, char);
 __int64 GameHr_17b8f40(__int64, char);
 __int64 game_gmap_17bd0e0(__int64);
-__int64 GameRoutine_199f1d0(__int64 result, __int64, __int64);
 __int64 GmapSpotNameManager_17be200(_QWORD);
 __int64 LayoutAccessor_1567000(_QWORD, _QWORD);
 extern __int64 (*GameData_211eaf8[])();
@@ -40,7 +39,6 @@ __int64 game_gmap_GmapSpotNameManager_Update_lambda0_Invoke(__int64 a1,
 __int64 game_gmap_GmapSpotNameManager_PersistentTick_lambda0_Invoke(__int64 a1,
                                                                     __int64 a2);
 __int64 GameHr_165f4c0(_QWORD, _QWORD);
-__int64 GameRoutine_199de80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 __n128 memset(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_211e8e8[])();
@@ -2564,7 +2562,7 @@ __int64 GmapSpotNameManager_199f590(__int64 a1, __int64 a2, __int64 a3,
     int v41;
   } v27_;
 
-  result = GameRoutine_199f1d0(a1, a2, a3);
+  result = GmapSpotNameManager_199f1d0(a1, a2, a3);
   if (*(float*)(a4 + 96) < *(float*)(a3 + 96)) {
     v9 = *(_QWORD*)(a3 + 8);
     v27_.v27[0] = *(_QWORD*)a3;
@@ -3016,7 +3014,7 @@ bool GmapSpotNameManager_199fb60(__int64 a1, __int64 a2)
   }
   switch (v4) {
   case 3LL:
-    GameRoutine_199f1d0(a1, a1 + 120, a2 - 120);
+    GmapSpotNameManager_199f1d0(a1, a1 + 120, a2 - 120);
     return true;
   case 4LL:
     GmapSpotNameManager_199f590(a1, a1 + 120, a1 + 240, a2 - 120);
@@ -3029,7 +3027,7 @@ bool GmapSpotNameManager_199fb60(__int64 a1, __int64 a2)
   }
 LABEL_19:
   v12 = a1 + 240;
-  GameRoutine_199f1d0(a1, a1 + 120, a1 + 240);
+  GmapSpotNameManager_199f1d0(a1, a1 + 120, a1 + 240);
   v13 = a1 + 360;
   if (a1 + 360 == a2) {
     return true;

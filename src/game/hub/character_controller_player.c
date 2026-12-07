@@ -5,7 +5,6 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_da9a80(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN GameData_22110b8;
@@ -17,7 +16,6 @@ __int64 GameHr_cecb70(_QWORD);
 __int64 GameHr_cecf30(_QWORD);
 __int64 GameHr_cf12a0(_QWORD);
 __int64 GameHr_da21c0(_QWORD, _QWORD);
-__int64 GameRoutine_daa020(_QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj23EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -45,8 +43,6 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_hub_ProcHubSeqView_instance_;
 extern __int64 game_script_hub_talk_g_select_menu;
 extern __int64* GameData_212eba8[8];
-struct PseudoSret GameRoutine_d57000(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-struct PseudoSret GameRoutine_e1b4d0(void);
 __int64
 game_hub_CharacterControllerPlayer_CharacterControllerPlayer(__int64 a1,
                                                              __int64 a2);

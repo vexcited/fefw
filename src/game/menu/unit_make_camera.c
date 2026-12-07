@@ -14,9 +14,6 @@ extern __int64 GameData_225d4f0;
 extern __int64 GameData_2264528;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_2131a88[7];
-void GameRoutine_1798e70(__int64, __int64, __int64, __int64*, char);
-void GameRoutine_17992d0(__int64, __int64, __int64, __int64*, char);
-void GameRoutine_1799d90(__int64, __int64, __int64, __int64*, char);
 void UnitMakeCamera_179bc80_alt1(_QWORD* a1) __asm__("UnitMakeCamera_179bc80");
 void UnitMakeCamera_179bd40_alt1(__int64 a1) __asm__("UnitMakeCamera_179bd40");
 void UnitMakeCamera_179be60_alt1(__int64 a1) __asm__("UnitMakeCamera_179be60");
@@ -27,7 +24,6 @@ __int64 UnitMakeCamera_DeletingDestructor_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_1797850(__int64, __int64*, char);
 __int64 game_1797af0(__int64, __int64*, char);
 __int64 gfx_render_b3aee0(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);

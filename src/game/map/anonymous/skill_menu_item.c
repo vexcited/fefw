@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_gameui_157e3a0(__int64*, unsigned int*, unsigned int, __int64);
-__int64 GameRoutine_159d390(__int64, _DWORD*, char);
 __int64 MapUnitCommandSkillMenu_15bdea0();
 __int64 Pane_58f8a0(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);

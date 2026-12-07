@@ -11,7 +11,6 @@ _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj3EEEEEPT_S6_(
 __int64
 _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_PKcRKT0_(
     __int64, __int64, __int64*);
-__int64 GameRoutine_b5d610(_DWORD*, __int64, __int64);
 __int64
 _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_PKcRKT0_(
     __int64*, __int64, __int64);

@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cf66e0(_QWORD);
-__int64 GameRoutine_d4e240(_QWORD, _QWORD);
 __int64 GameHr_e18130(_QWORD);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD, _QWORD);
 __int64 StateRepelled_Unknown3(__int64 result);

@@ -12,7 +12,6 @@ _QWORD* AIEntrustImage_Destructor_alt1(_QWORD* result) __asm__(
     "AIEntrustImage_Destructor");
 __int64 AIDeploy_Destructor(_QWORD);
 __int64 AIHistory_Destructor(_QWORD);
-__int64 GameRoutine_1273d20(void);
 extern _DWORD* GameData_21309a0;
 extern _DWORD* GameData_2130b68;
 extern _DWORD* GameData_2130b88;

@@ -27,7 +27,6 @@ __int64 game_gmap_ProcGmapTalkSeq_SetCursorAtOpenSpot_closure_Invoke_alt1(
                                     "SetCursorAtOpenSpot_closure_Invoke");
 __attribute__((swiftcall)) void game_112eec0(PSEUDO_X8, __int64 result,
                                              unsigned int, unsigned int);
-__int64 GameRoutine_ae3f80(__int64, int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString32(__int64 result);
 __int64 game_ProcInst_Register(__int64);

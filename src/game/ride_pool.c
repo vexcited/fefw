@@ -20,13 +20,11 @@ __int64
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_876a40(_QWORD*, _QWORD*);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 Unit_9331a0(__int64, __int64);
 __int64 GameRoutine_93ce60(_QWORD, _QWORD);
 __int64 GameRoutine_93ce60_alt1(__int64*, __int64,
                                 unsigned int) __asm__("GameRoutine_93ce60");
-__int64 GameRoutine_93e020(_QWORD, _QWORD, _QWORD);
 __int64 LegionPool_93a920(_QWORD*, unsigned __int8*);
 __int64 List_93b820(__int64 result);
 __int64 RidePool_93c2e0_alt1(_QWORD, _QWORD) __asm__("RidePool_93c2e0");
@@ -100,9 +98,8 @@ _QWORD* GameRoutine_6e36c0_alt1(_QWORD* result, _QWORD*, _QWORD*) __asm__(
     "tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_");
 __attribute__((swiftcall)) void
 RidePool_93c6a0(PSEUDO_X8, __int64 result, unsigned __int8*, __int64, char);
-__int64**
-GameRoutine_93e020_alt1(__int64, unsigned __int64,
-                        unsigned __int8*) __asm__("GameRoutine_93e020");
+__int64** GameRoutine_93e020_alt1(__int64, unsigned __int64,
+                                  unsigned __int8*) __asm__("RidePool_93e020");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
@@ -1916,7 +1913,7 @@ unsigned __int64 RidePool_93d9e0(unsigned __int64 result)
       *(_DWORD*)(v29 + 20) = v23;
       *(_QWORD*)v29 = 0;
       *(_QWORD*)(v29 + 8) = v25;
-      result = GameRoutine_93e020(v1 + 80, v25, v29 + 16);
+      result = RidePool_93e020(v1 + 80, v25, v29 + 16);
       if (result == 0) {
         v34 = *(_QWORD*)(v1 + 88);
         v35 = v34 - 1;

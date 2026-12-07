@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157b5c0(__int64 result, unsigned __int16*);
 extern __int64 GameData_21c99b8;
 extern __int64 game_TransporterConst_List_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
@@ -32,7 +31,6 @@ _QWORD* GameRoutine_166a010(__int64, __int64, __int64, int, __int64);
 _QWORD* game_menu_166a500(__int64, char*, int, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_157ada0(__int64*, __int64, unsigned __int16*, char);
 __int64 game_15de540(__int64, __int64, __int64, __int64);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
@@ -668,7 +666,7 @@ __int64 EquipMenuItem_Transporter_Unknown58(__int64 a1)
           v11 = *(_QWORD*)(a1 + 104);
         LABEL_16:
           v13 = (unsigned __int16*)(v1 + 8 * v2 + 828);
-          return GameRoutine_157b5c0(v11, v13);
+          return GameHr_157b5c0(v11, v13);
         }
       }
       else {
@@ -700,7 +698,7 @@ __int64 EquipMenuItem_Transporter_Unknown58(__int64 a1)
                          8LL);
       LABEL_20:
         v13 = (unsigned __int16*)(v12 + 12LL * (int)v2 + 4);
-        return GameRoutine_157b5c0(v11, v13);
+        return GameHr_157b5c0(v11, v13);
       }
     }
   }

@@ -63,11 +63,7 @@ __int64 CombatCamera_1098000(__int64, unsigned int, char, long double);
 __int64 Components_a870e0(__int64*, char);
 __int64 Components_a878a0(__int64 result, __int64);
 __int64 CrowdCharacter_10315c0(__int64 result);
-__int64 GameRoutine_1010220(__int64, __int64, char);
-__int64 GameRoutine_1025a10(_QWORD, _QWORD);
-__int64 GameRoutine_1025be0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1025e20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1029b30();
 __int64 GameHr_1029ba0();
 __int64 _Z16GameStub_1029c20m();
 __int64 GameHr_104b900(_QWORD, _QWORD);
@@ -78,13 +74,11 @@ __int64 game_104e980();
 __int64 GameHr_106b140(__int64 result, float*, float);
 __int64 GameHr_10761d0(__int64);
 __int64 game_1096780(__int64, unsigned __int8*, char);
-__int64 GameRoutine_109ecc0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_10f8960(_BYTE*, __int64**);
 __int64 GameHr_10f8ba0(__int64 result, __int64);
 __int64 game_111ef70(__int64, __int64, ...);
 __int64 GameHr_111f040(__int64, __int64, int*, unsigned int);
 __int64 GameHr_111f130(__int64, __int64, int*, unsigned int);
-__int64 GameRoutine_112e3e0(__int64, _BYTE*, __int64**, _BYTE*);
 __int64 game_14a0820(_QWORD);
 __int64 game_14a3920(__int64 result);
 __int64
@@ -97,12 +91,10 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_65f9a0(_QWORD*, unsigned int*, unsigned int);
-__int64 GameRoutine_6616e0(float*, unsigned int*);
 __int64 GameHr_6b7aa0(__int64, __int64, __int64, __int64);
 __int64 GameHr_790080(_QWORD);
 __int64 GameHr_7992e0(_QWORD);
 __int64 GameHr_940640(_QWORD*, __int64**);
-__int64 GameRoutine_960f80(_QWORD);
 __int64 game_9a3bc0(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a539c0_alt1(_QWORD, _QWORD,
@@ -178,9 +170,6 @@ __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 __int64 wld_a7fda0(_QWORD);
 __n128 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
-__n128 GameRoutine_14a1390(_QWORD*, char);
-__n128 GameRoutine_14a1520(_QWORD*, char);
-__n128 GameRoutine_7f7720(__int64, __int64);
 __n128 game_map_100bdf0(__int64, __int64, __int64);
 __n128 memset_alt1(_QWORD, _QWORD, _QWORD) __asm__("memset");
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
@@ -434,7 +423,6 @@ unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
                                unsigned __int64);
 void CharacterTrailVertex_d35160(__int64*, _DWORD*);
 void Components_a87260(__int64, __int64, int);
-void GameRoutine_1017900(__int64**, __int64*);
 void GameHr_10d93e0(_QWORD*, int);
 float GameHr_111e780(__int64, unsigned int);
 void GameHr_111f220(__int64, __int64, float*, float);
@@ -568,11 +556,9 @@ __attribute__((swiftcall)) void game_combat_10de490(PSEUDO_X8, __int64 result,
 __int64 BattleInfo_796bc0(__int64);
 __int64 BattleInfo_797c80(__int64);
 __int64 GameHr_10d7a40(__int64, __int64*);
-__int64 GameRoutine_10de5e0(__int64*, __int64);
 __int64 GameHr_5fc420(__int64 result);
 __int64 GameHr_606220(__int64*, __int64);
 __int64 GameHr_c8bc00(__int64, __int64);
-__int64 GameRoutine_d28740(__int64 result, int, __int64);
 extern _DWORD GameData_1a835a0[4];
 extern _DWORD GameData_1b01888[8];
 extern _UNKNOWN GameData_1fc16a0;
@@ -582,7 +568,6 @@ extern __int64 (*GameData_2177d68)(__int64);
 extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 GameData_21c99b8;
 extern __int64 GameData_220b680;
-float GameRoutine_10b9f40(int32x2_t*, _QWORD*, __int64, char);
 void GameHr_d28880(__int64**, __int64*);
 void GameHr_d28a00(__int64, __int64, unsigned __int64);
 void game_10ea6e0(__int64 a1, __int64 a2);
@@ -845,12 +830,12 @@ __int64* game_100f680(_QWORD* a1)
   v23 = COERCE_AS(__typeof__(v23),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if ((a1[5] & 1) == 0) {
-    GameRoutine_14a1390(a1 + 1, 1),
+    GameHr_14a1390(a1 + 1, 1),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v23 = COERCE_AS(__typeof__(v23),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_14a1390(a1 + 3, 1),
+    GameHr_14a1390(a1 + 3, 1),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v23 = COERCE_AS(__typeof__(v23),
@@ -865,7 +850,7 @@ __int64* game_100f680(_QWORD* a1)
     v3 = GameData_1b01468[v2];
   }
   if (*((_BYTE*)a1 + 41) == 1) {
-    GameRoutine_14a1390(a1 + 3, 1),
+    GameHr_14a1390(a1 + 3, 1),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v23 = COERCE_AS(__typeof__(v23),
@@ -940,7 +925,7 @@ __int64* game_100f680(_QWORD* a1)
     }
   }
   else {
-    GameRoutine_14a1390(a1 + 1, 1),
+    GameHr_14a1390(a1 + 1, 1),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v23 = COERCE_AS(__typeof__(v23),

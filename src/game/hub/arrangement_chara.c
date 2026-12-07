@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_cb8b80(_QWORD, _QWORD);
-__int64 GameRoutine_e241d0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fe37b0[])();

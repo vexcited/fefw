@@ -12,9 +12,6 @@ extern __int64 (*game_zview_CameraStateFocusCharacter_vtable[])();
 extern __int64 GameData_220b6f0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* CameraStateFocusCharacter_Destructor(__int64 a1);
-__int64 GameRoutine_1016400(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, long double);
-__int64 GameRoutine_a7fda0(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cf7940(_QWORD);
 __int64 __cxa_guard_release(_QWORD, float);
 __int64 game_Unit_GetJob(void);

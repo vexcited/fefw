@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1605f00(__int64);
-__int64 GameRoutine_1606250(_QWORD);
 __int64 game_gameui_Util_GetMorphRage(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -12,11 +11,8 @@ extern __int64* GameData_212c880[5];
 __int64 UnitInfoMenuItem_16061b0(__int64 a1, __int64 a2);
 __int64 UnitInfoMenuItem_1606c80(__int64 result, __int64 a2, __int16 a3);
 __int64 game_gameui_control_18a73c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18a7690(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                     _QWORD, _QWORD);
-__int64 GameRoutine_18a80b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18ab7b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     UnitInfoMenuItem_1606c80_alt1(_QWORD, _QWORD,
                                   _QWORD) __asm__("UnitInfoMenuItem_1606c80");
@@ -89,7 +85,7 @@ __int64 UnitInfoMenuItem_16061b0(__int64 a1, __int64 a2)
   v8 = strlen(a2);
   *(_QWORD*)(a1 + 40) = a2;
   *(_QWORD*)(a1 + 48) = v8;
-  return GameRoutine_1606250(a1);
+  return UnitInfoMenuItem_1606250(a1);
 }
 
 _QWORD* UnitInfoMenuItem_1606250(_QWORD* result)

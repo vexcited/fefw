@@ -33,13 +33,11 @@ __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_157c220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev(_QWORD);
-__int64 GameRoutine_174dd80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1841190(_QWORD, _QWORD);
 __int64 GameHr_1841470(_QWORD, _QWORD);
 __int64 game_1841fc0(_QWORD, _QWORD);
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_90c6c0(_QWORD, _QWORD);
-__int64 GameRoutine_90c8d0(_QWORD, long double);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 StatusNum_1890220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD);
@@ -94,9 +92,9 @@ __int64 GameRoutine_157c220_alt1(__int64*, int, int, char,
 __int64 GameRoutine_1627860_alt1(__int64 result) __asm__(
     "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev");
 __int64 GameRoutine_174dd80_alt1(__int64 result, __int64*, int,
-                                 int) __asm__("GameRoutine_174dd80");
+                                 int) __asm__("GameHr_174dd80");
 __int64 GameRoutine_174dd80_alt2(__int64 result, __int64, int,
-                                 int) __asm__("GameRoutine_174dd80");
+                                 int) __asm__("GameHr_174dd80");
 __int64 GameRoutine_1841190_alt1(__int64,
                                  unsigned __int8) __asm__("GameHr_1841190");
 __int64 GameRoutine_1841470_alt1(__int64,

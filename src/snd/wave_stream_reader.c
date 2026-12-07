@@ -6,7 +6,6 @@ __int64 GameHr_10e800(_QWORD);
 __int64 GameHr_10eb50(_QWORD, _QWORD);
 __int64 _Z15GameStub_17ca30v(_QWORD);
 __int64 _Z15GameStub_1889a0v(void);
-__int64 GameRoutine_18b5b0(_QWORD);
 __int64 GameRoutine_18c820(_QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 WaveReader_188ee0(__int64);
@@ -182,7 +181,7 @@ __int64 WaveStreamReader_Unknown5(__int64 a1)
     v3 = WaveStreamReader_18b6d0(a1);
     break;
   case 4:
-    GameRoutine_18b5b0(a1);
+    WaveStreamReader_18b5b0(a1);
   LABEL_10:
     v3 = 1;
     break;

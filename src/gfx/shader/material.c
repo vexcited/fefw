@@ -17,7 +17,7 @@ extern __int64 g3d_g_passKinds;
 extern __int64* game_g_frame_clock_ptr[3];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a250(_QWORD);
+void __attribute__((noreturn)) String_60a250(_QWORD);
 void __attribute__((noreturn)) GameRoutine_adf350(void);
 void __attribute__((noreturn)) GameRoutine_adf370(_QWORD);
 void __attribute__((noreturn)) GameRoutine_adf6b0(void);
@@ -833,7 +833,7 @@ __int64 Material_ade2c0(__int64 result)
         v4[37] = v12;
         v30 = *(v12 - 1);
         if (v30 >= 6) {
-          GameRoutine_60a250("bitset set argument out of range");
+          String_60a250("bitset set argument out of range");
         }
         v4[39] |= 1LL << v30;
       }

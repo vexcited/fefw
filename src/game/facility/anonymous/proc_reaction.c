@@ -22,8 +22,6 @@ __int64 _ZN4game10HashStringEPKc(__int64 result);
 
 __attribute__((swiftcall)) void GameRoutine_1950850(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD);
-__int64 GameRoutine_14107c0(_QWORD, _QWORD);
-__int64 GameRoutine_14127e0(_QWORD, _QWORD);
 __int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(

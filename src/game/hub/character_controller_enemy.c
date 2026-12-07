@@ -62,8 +62,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212d458[7];
 extern __int64* GameData_212ec10[3];
 extern __int64* GameData_212f250[3];
-struct PseudoSret GameRoutine_e1b4d0(void);
-struct PseudoSret GameRoutine_e1bfe0(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_e17ef0(_QWORD, _QWORD);

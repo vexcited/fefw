@@ -13,7 +13,6 @@ __int64
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
-__int64 GameRoutine_18ac620(__int64, __int64);
 __int64 _Z15GameStub_59f140m(_QWORD, _QWORD);
 __int64 game_c8b000(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
@@ -68,9 +67,8 @@ game_gameui_FloatingHelp_UpdateTargetElements_lambda1_Invoke(__int64 a1,
                                                              _QWORD* a2);
 _QWORD* GameRoutine_18ae160(unsigned int, __int64, _QWORD*, _QWORD*, __int64*,
                             long double);
-__int64 GameRoutine_18ac620_alt1(_QWORD, _QWORD) __asm__("GameRoutine_18ac620");
-__int64 GameRoutine_18b0920();
-__int64 GameRoutine_18b0d00();
+__int64 GameRoutine_18ac620_alt1(_QWORD,
+                                 _QWORD) __asm__("FloatingHelp_18ac620");
 __int64 ProcHelp_18b0790();
 __int64 ProcHelp_18b0bd0();
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -599,7 +597,7 @@ FloatingHelp_Unknown4(PSEUDO_X8 x8_, __int64 result, __int64 a2)
         GameData_226b538 = 0;
         GameData_226b540 = 0;
         GameData_226b4a0 = 0;
-        GameData_226b4a8 = (__int64)GameRoutine_18b0920;
+        GameData_226b4a8 = (__int64)GameHr_18b0920;
         GameData_226b548 = 0;
         GameData_226b550 = 0;
         GameData_226b558 = 0;

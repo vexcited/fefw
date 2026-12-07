@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_66bfc0(_QWORD);
 __int64 _ZN4game8DataFileINS_12GmapSpotDataES1_E12AddShortHashEjPS1_(_QWORD,
                                                                      _QWORD,
                                                                      _QWORD);

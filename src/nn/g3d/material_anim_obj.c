@@ -11,7 +11,6 @@ float MaterialAnimObj_Unknown3(__int64 a1);
 __int64 MaterialAnimObj_Unknown7(__int64 result, _QWORD* a2);
 __int64 MaterialAnimObj_5e1be0(__int64 result, __int64 a2, __int64 a3,
                                __int64 a4);
-__int64 GameRoutine_5e1080(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MaterialAnimObj_5dfe60(_QWORD, _QWORD);
 __int64
 MaterialAnimObj_5dfe60_alt1(__int64 result,

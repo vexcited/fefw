@@ -13,7 +13,6 @@ extern __int64 (*GameData_200f0b0[])();
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
 extern __int64 (*game_character_CharacterIshAppear_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-struct PseudoSret GameRoutine_108d740(_QWORD, _QWORD);
 __int64 CharacterIshAppear_Unknown5(__int64 result);
 _QWORD* game_character_CharacterIshAppear_Disappear(_QWORD* a1);
 __n128 CharacterIshAppear_Destructor_alt1(_QWORD* a1) __asm__(

@@ -16,22 +16,13 @@ extern __int64 GameData_21ca310;
 extern __int64 GameData_21d9988;
 extern __int64 GameData_21d9990;
 extern __int64 GameData_2265ee0;
-__int64 GameRoutine_11f44e0(_QWORD, _QWORD);
-__int64 GameRoutine_121d220(__int64 result, __int64, int, __int64, __int64,
-                            __int64);
-__int64 GameRoutine_1226120(__int64 result, __int64);
 _QWORD* game_1244680(float*, unsigned __int64*, __int64*);
-__int64 GameRoutine_1274f90(_QWORD*, __int64, unsigned int, _DWORD*);
 __int64 AiInterferenceSimulator_128e990(__int64 result, _DWORD*);
 __int64 GameHr_128f580(__int64);
-__int64 GameRoutine_128f6c0(_QWORD, _QWORD);
 __int64 GameHr_1290c20(__int64, __int64, int);
-__int64 GameRoutine_1292980(_QWORD, _QWORD);
-__int64 GameRoutine_12a1580(_QWORD);
 void __attribute__((noreturn)) GameRoutine_12b6e10(_QWORD);
 __int64 GameHr_12b7f80(__int64 result, _QWORD*, unsigned __int64, __int64*,
                        signed __int64);
-__int64 GameRoutine_12c45b0(_QWORD*, __int64, char);
 __int64 GameHr_12c4780(_QWORD*, __int64, __int64);
 __int64 GameHr_12eaba0(__int64 result, _QWORD*, unsigned __int64, __int64*,
                        signed __int64);
@@ -52,8 +43,7 @@ __int64 _ZN4game8HasSkillERKNS_4Unit9SkillListERKNS_8SkillKeyE(_QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj17EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
-__int64 GameRoutine_1292980_alt1(__int64*,
-                                 __int64) __asm__("GameRoutine_1292980");
+__int64 GameRoutine_1292980_alt1(__int64*, __int64) __asm__("GameHr_1292980");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GetHero(unsigned __int8);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
@@ -64,8 +54,8 @@ extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void AIDeploy_1274f90(_QWORD*, __int64, unsigned int, _DWORD*);
 void AIThink_121d220(__int64, __int64, int);
-void GameRoutine_1226120_alt1(__int64, __int64) __asm__("GameRoutine_1226120");
-void GameRoutine_12a1580_alt1(__int64) __asm__("GameRoutine_12a1580");
+void GameRoutine_1226120_alt1(__int64, __int64) __asm__("GameHr_1226120");
+void GameRoutine_12a1580_alt1(__int64) __asm__("GameHr_12a1580");
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free(__int64, __int64);

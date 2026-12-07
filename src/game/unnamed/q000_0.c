@@ -11,16 +11,12 @@ extern __int64* GameData_2134428;
 extern __int16* GameData_21344c0[16];
 __int64 snd_1056a0(__int64, __int64, __int64, ...);
 __int64 snd_106040(void);
-struct PseudoSret GameRoutine_10df70(_QWORD, _QWORD, _QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD, float);
-__int64 GameRoutine_118df0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_118ff0m(_QWORD);
-__int64 GameRoutine_1678f0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
-struct PseudoSret GameRoutine_190340(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
@@ -33,7 +29,7 @@ __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a7520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a7620(_QWORD);
 __int64 GameHr_2a76e0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a36650(void);
+void __attribute__((noreturn)) snd_a36650(void);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
         _QWORD, _QWORD, _QWORD);

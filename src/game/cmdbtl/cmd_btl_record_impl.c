@@ -4,8 +4,6 @@
 
 __int64 CmdBtlRecord_ebcaa0();
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e9c780(_QWORD, _QWORD);
-__int64 GameRoutine_e9c990(_QWORD, _QWORD);
 __int64 game_cmdbtl_ea9100(__int64 result, _QWORD*, _QWORD*, unsigned __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

@@ -64,7 +64,6 @@ extern int GameData_21ec940;
 __int64 EntityObject_Unknown24(__int64 a1, __int64 a2);
 _QWORD* Height_7c41f0(__int64, int, int);
 __int64 GameHr_74df60(_QWORD, _QWORD);
-__int64 GameRoutine_816820(_QWORD, _QWORD);
 __int64 GameHr_f09600(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);

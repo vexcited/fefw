@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_157af40(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 UnitUtil_1212520(_QWORD);
 __int64 game_util_Format(const char*, ...);

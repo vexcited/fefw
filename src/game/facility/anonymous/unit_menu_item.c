@@ -3,14 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_82e7c0(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 game_GameModeData_instance_;
 __int64 UnitMenuItem_PlayCursorAnimation(__int64 a1);
 __int64 GameHr_158a7c0(_QWORD);
-__int64 GameRoutine_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameVariable_82e7c0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -277,7 +275,7 @@ __int64 UnitMenuItem_PlayCursorAnimation(__int64 a1)
       v3 = *(_QWORD*)(a1 + 48);
       v4 = result;
       if (v3 != 0) {
-        v5 = (__int64*)GameRoutine_82e7c0(*(unsigned __int8*)(a1 + 83), 2);
+        v5 = (__int64*)GameVariable_82e7c0(*(unsigned __int8*)(a1 + 83), 2);
         v8 = *v5;
         if (*v5 != 0) {
           v6 = game_GameModeData_instance_;

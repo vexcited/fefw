@@ -12,7 +12,6 @@ __int64 GameHr_130ab20(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj47EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
-__int64 GameRoutine_130c860(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game6Stream13ReadShortDataINS_10PersonDataEEEPKT_v(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(_QWORD);

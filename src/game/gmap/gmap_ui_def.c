@@ -4,7 +4,6 @@
 
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_136ad70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1596b00(_QWORD);
 __int64 GameHr_174d580(_QWORD, _QWORD, _QWORD, float);
 __int64 GameSideStoryData_12b50c0(_QWORD, _QWORD);
 __int64 GameSubquestData_1256ec0(void);

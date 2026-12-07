@@ -10,14 +10,11 @@ __int64 TelopPerchPerfect_Unknown43(__int64 a1);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 ControlCreator_13633c0(_QWORD);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a3920(long double);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
-__n128 GameRoutine_1764a60(__int64, __int64);
 __n128 std___1___shared_weak_count___release_weak();
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;

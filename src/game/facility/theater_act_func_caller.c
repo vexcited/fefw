@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_facility_14992c0();
-__int64 GameRoutine_14993d0();
 __int64 game_facility_1499450();
 __int64 game_facility_14994e0(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_2131238;
@@ -19,7 +18,7 @@ __int64 TheaterActFuncCaller_14993d0(__int64* a1, __int64 a2);
 __int64 TheaterActFuncCaller_Unknown4(__int64 a1)
 {
   game_facility_14994e0(a1 + 8, GameData_2131238, game_facility_14992c0);
-  game_facility_14994e0(a1 + 8, GameData_2131240, GameRoutine_14993d0);
+  game_facility_14994e0(a1 + 8, GameData_2131240, TheaterActFuncCaller_14993d0);
   return game_facility_14994e0(a1 + 8, GameData_2131248, game_facility_1499450);
 }
 

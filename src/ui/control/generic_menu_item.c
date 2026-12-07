@@ -4,7 +4,6 @@
 
 __int64 Element_18863e0(__int64, _QWORD*, char);
 __int64 GenericMenuItem_188d1f0(_QWORD* a1);
-__int64* GameRoutine_1889230(__int64, __int64, __int64);
 __int64 GameHr_5766a0(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 MenuItem_188afa0(_QWORD, _QWORD, _QWORD, _QWORD);

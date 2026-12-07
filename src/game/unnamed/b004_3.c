@@ -24,8 +24,6 @@ __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 void __attribute__((noreturn)) GameHr_638240(const char*);
-unsigned __int8* GameRoutine_638380(unsigned __int8* result, unsigned __int8*,
-                                    __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
@@ -35,31 +33,22 @@ __int64 GameHr_662560(_QWORD);
 __int64* GameHr_674b80(__int64* result, __int64*, __int64*, __int64*, __int64*);
 __int64* DisposFile_6bde00(__int64* result, __int64*, unsigned __int64,
                            __int64*, signed __int64);
-__int64 GameRoutine_6c1f80(__int64 result, __int64*, __int64, unsigned __int64,
-                           __int64*, signed __int64);
 __int64 GameRoutine_6c3050(__int64, __int64, __int64, __int64, __int64,
                            __int64);
 __int64 _ZN4game4Unit13Unknown6c4610Ev(_QWORD);
-__int64 GameRoutine_6c4d60(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_(
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_70f550(_QWORD, _QWORD);
-__int64 GameRoutine_712a40(_QWORD);
-__int64 GameRoutine_713480(_QWORD);
 __int64 GameHr_74e220(_QWORD, int*, char*, unsigned __int64);
 __int64
 _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
     __int64, __int64, __int64, __int64);
 __int64 GameHr_7fc5c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_819160(_QWORD);
-__int64 GameRoutine_819400(_QWORD);
 __int64 _ZN4game14HasActiveSkillERKNS_8SkillKeyERKNS_4Unit9SkillListE(_QWORD,
                                                                       _QWORD);
 __int64 GameHr_84cf20(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_936cf0(_QWORD, _QWORD);
-__int64 GameRoutine_93c2e0(_QWORD, _QWORD);
-__int64 GameRoutine_960280(_QWORD);
 __int64 GameHr_a82380(_QWORD);
 __int64 GameHr_6c1f80(__int64 result, __int64*, __int64, unsigned __int64,
                       __int64*, __int64);

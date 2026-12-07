@@ -753,7 +753,6 @@ unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void CookingFile_9249e0(__int64*, char);
 void GameHr_12d8f40(__int64*, const char**, unsigned __int16*);
-void GameRoutine_14a20b0(__int64);
 void game_14a3260(__int64*, char);
 void GameHr_1647b80(__int64, const char**);
 void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(

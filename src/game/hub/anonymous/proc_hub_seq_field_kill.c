@@ -5,7 +5,6 @@
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_7a96a0(float);
 __int64 GameHr_d783a0(_QWORD, float);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -17,7 +16,6 @@ extern __int64 GameData_220d638;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern __int64* GameData_212ec50[3];
-float GameRoutine_d78a40(_QWORD);
 float powf(float, float);
 __int64 ProcHubSeqFieldKill_Destructor(__int64 a1);
 __int64 ProcHubSeqFieldKill_DeletingDestructor(__int64 a1);
@@ -26,7 +24,7 @@ __attribute__((swiftcall)) void game_hub_e00100(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD, float);
 __attribute__((swiftcall)) void GameRoutine_e1b4d0(PSEUDO_X8);
 __attribute__((swiftcall)) void game_eb5940(PSEUDO_X8);
-__attribute__((swiftcall)) void GameRoutine_eb68e0(PSEUDO_X8, int);
+__attribute__((swiftcall)) void game_eb68e0(PSEUDO_X8, int);
 __attribute__((swiftcall)) void game_hub_e01240(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void game_hub_e1bfe0(PSEUDO_X8, __int64, __int64,
                                                 __int64*);
@@ -81,7 +79,6 @@ extern __int64 game_GameModeData_instance_;
 extern char GameData_2216858;
 float atan2f(long double, float);
 void CharacterRotate_d519c0(int8x16_t*);
-void GameRoutine_da5c00(__int64*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) GameHr_8123d0();

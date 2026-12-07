@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_164aaf0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
@@ -289,7 +288,7 @@ __int64 ProcDialogList_Unknown2(__int64 result)
       v19 = nullptr;
     }
     v28 = v19;
-    GameRoutine_164aaf0(v3, &v28, v26_.v26);
+    ProcDialogList_164aaf0(v3, &v28, v26_.v26);
     result = (__int64)v26_.v27;
     if (v26_.v27 == v26_.v26) {
       v20 = 32;

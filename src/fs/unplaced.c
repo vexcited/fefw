@@ -13,9 +13,6 @@ __int64 GameRoutine_631ae0_alt1(_QWORD, _QWORD, _QWORD,
                                 _QWORD) __asm__("_Z15GameStub_631ae0mmmm");
 __int64 GameHr_635680(__int64 result, __int64*, __int64);
 __int64 fs_637ec0(__int64, __int64, __int64);
-__int64 GameRoutine_638520(__int64**, _QWORD*);
-__int64 GameRoutine_639590(__int64 result, char, __int64, int);
-__int64 GameRoutine_639910(char*, _QWORD*);
 __int64 GameHr_639a90(unsigned int, __int64, unsigned __int64, unsigned __int64,
                       char);
 __int64 GameRoutine_639be0(char*, unsigned __int64, __int64, __int64,
@@ -96,8 +93,6 @@ unsigned __int64 game_unnamed_18d7a10(__int64, __int64, int);
 unsigned __int64 GameHr_631dd0(unsigned __int64, unsigned __int64,
                                unsigned __int64, unsigned __int64);
 unsigned __int64 Manager_6326c0(__int64*, __int64);
-unsigned __int8* GameRoutine_638380(unsigned __int8* result, unsigned __int8*,
-                                    __int64);
 unsigned __int8* GameHr_638b90(char*, unsigned __int8**, __int16);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);

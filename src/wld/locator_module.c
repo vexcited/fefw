@@ -7,7 +7,6 @@ __int64* Model_a66700(__int64* result, int);
 extern __int64 (*wld_LocatorModule_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* LocatorModule_Destructor(_QWORD* result);
-__int64 GameRoutine_a7ab80(__int64, __int64);
 __int64 LocatorModule_a7c180_alt1(_QWORD,
                                   _QWORD) __asm__("LocatorModule_a7c180");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

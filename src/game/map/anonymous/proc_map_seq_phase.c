@@ -6,7 +6,6 @@ __int64 BattleSide_Destructor(_QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_849e70(__int64 result);
 __int64 GameHr_84b0e0(__int64*, __int64, int, char**);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -36,9 +35,6 @@ __int64 GameRoutine_7536a0(_QWORD);
 __int64 GameRoutine_758d40(_QWORD);
 __int64 GameHr_75d120(_QWORD, _QWORD);
 __int64 game_map_76a2e0(__int64, __int64);
-__int64 GameRoutine_790ba0(_QWORD);
-__int64 GameRoutine_7a2a60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_81a990(__int64);
 __int64 GameRoutine_84aec0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_9107e0(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_919f50(_QWORD, _QWORD, _QWORD,
@@ -2095,7 +2091,7 @@ __int64 ProcMapSeqPhase_849200(__int64 result)
   if (0x2E8BA2E8BA2E8BA3LL * ((*(_QWORD*)(result + 160) - v1) >> 4) > v2) {
     result = *(_QWORD*)(v1 + 176LL * (int)v2);
     if (result != 0 && *(_QWORD*)(result + 392) != 0) {
-      result = GameRoutine_81a990(result);
+      result = UnitActor_81a990(result);
     }
   }
   v4 = *(unsigned int**)(v3 + 11496);

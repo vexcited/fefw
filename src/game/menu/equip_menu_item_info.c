@@ -8,7 +8,6 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 std___1___shared_weak_count___release_weak();
 extern __int64 ui_LayoutAccessor_empty_;
-void GameRoutine_157e0f0(__int64*, __int64, _BYTE*);
 void LayoutAccessor_155e830(__int64*, char);
 void EquipMenuItem_Info_Unknown17(__int64 a1);
 _QWORD* LayoutAccessor_1560520_alt1(__int64*, const char*, const char*,

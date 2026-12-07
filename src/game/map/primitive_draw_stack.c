@@ -4,12 +4,11 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_f533a0_alt1(_QWORD* result, _QWORD*, unsigned __int64,
-                                __int64,
-                                signed __int64) __asm__("GameRoutine_f533a0");
+_QWORD*
+GameRoutine_f533a0_alt1(_QWORD* result, _QWORD*, unsigned __int64, __int64,
+                        signed __int64) __asm__("PrimitiveDrawStack_f533a0");
 __int64 gfxa_1994460(_QWORD);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
-__int64 GameRoutine_f533a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PrimitiveDrawManager_19935e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);

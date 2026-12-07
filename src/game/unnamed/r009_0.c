@@ -19,11 +19,8 @@ extern __int64 GameData_2131ce0[30];
 extern __int64 GameData_2131ce8[29];
 extern __int64 GameData_22416f0;
 extern int GameData_2263c38;
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2ui14LayoutAccessor8FindPaneEPKc(_QWORD, _QWORD);
 __int64 _ZN2ui14LayoutAccessor11FindTextBoxEPKc(_QWORD, _QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_anonymous_168c0a0(__int64 result, _QWORD*, unsigned __int64,
                                     __int64, signed __int64);
@@ -39,8 +36,6 @@ __int64
 __int64 GameHr_16e4860(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu7PageTab4MoveEib(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1753970(_QWORD, _QWORD);
-__int64 GameRoutine_1760e40(_QWORD, _QWORD);
-void GameRoutine_17644e0(_QWORD*, __int64, __int64, __int64);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -2044,7 +2039,7 @@ __int64 GameHr_178bdb0(__int64 a1, __int64 a2, char a3)
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v9 + 1288LL))(
       v9, (unsigned int)GameData_2263c38);
   v10 = _ZN4game4util6FormatEPKcz("Page%02d", GameData_2263c38);
-  GameRoutine_1562cf0(a1 + 200, v10);
+  LayoutAccessor_1562cf0(a1 + 200, v10);
   return 13;
 }
 

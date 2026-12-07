@@ -444,7 +444,6 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18b4540(__int64 a1,
                                                            _QWORD* a2);
 __int64 llvm_libcxx_21_libcxx_include___functional_19a43d0(__int64 a1,
                                                            __int64 a2, char a3);
-__int64 GameRoutine_7a88a0(__int64*);
 __int64 BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
 extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr_1feadb0[])();
 extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr_1fec3a0[])();
@@ -6874,7 +6873,7 @@ void llvm_libcxx_21_libcxx_include___functional_138f6a0(__int64* result)
               LANES128(v94).n128_u64[0] = (unsigned __int64)v75;
               LANES128(v94).n128_u64[1] = v76;
               v77 = game_HashString(v74);
-              v78 = v77 == GameRoutine_7a88a0((__int64*)&v94);
+              v78 = v77 == GameHr_7a88a0((__int64*)&v94);
               v79 = v78 || v69 == v68;
               v69 += 8LL;
             } while (!v79);

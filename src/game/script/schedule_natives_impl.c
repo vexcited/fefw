@@ -7,14 +7,10 @@ struct PseudoSret {
 };
 __int64 Dir_70dd80(_QWORD, _QWORD);
 __int64 GameHr_12274e0(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_682bc0(_QWORD, _QWORD);
-__int64 GameRoutine_82cfe0(__int64, __int16*);
 __int64 GameHr_82d270(__int64 result, __int16*);
 __int64 GameHr_867df0(__int64);
 __int64 game_86ad40(__int64, __int16*);
-__int64 GameRoutine_8aef60(_QWORD, _QWORD);
-__int64 GameRoutine_9a28e0(_QWORD);
 __int64 ProcProgress_86b660(_QWORD, _QWORD);
 __int64 SendUnitItemMenu_8af6e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 StringIsEmpty_25eef0(_QWORD);
@@ -79,7 +75,6 @@ extern int GameData_21c6818;
 extern int GameData_21c6848;
 extern int GameData_21c6858;
 extern int GameData_21caa04;
-struct PseudoSret GameRoutine_70ea50(_QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);

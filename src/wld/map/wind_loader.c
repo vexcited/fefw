@@ -11,8 +11,6 @@ __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8, __int64 result,
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2020(unsigned __int16*, _WORD*);
-__int64 GameRoutine_21c0(unsigned int*, unsigned int*);
 __int64 GameHr_634d80(__int64, __int64);
 __int64 Value_2500(__int64*, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -47,8 +45,8 @@ __int64 WindLoader_c734b0_alt3(__int64** a1,
                                __int64* a2) __asm__("WindLoader_c734b0");
 __int64 GameHr_1fa0(void);
 __int64 GameHr_1fd0(_QWORD, _QWORD);
-__int64 GameRoutine_2020_alt1(_QWORD, _QWORD) __asm__("GameRoutine_2020");
-__int64 GameRoutine_21c0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_21c0");
+__int64 GameRoutine_2020_alt1(_QWORD, _QWORD) __asm__("timeline_2020");
+__int64 GameRoutine_21c0_alt1(_QWORD, _QWORD) __asm__("timeline_21c0");
 __int64 GameRoutine_60a060_alt1(_QWORD, _QWORD,
                                 _QWORD) __asm__("GameRoutine_60a060");
 __int64 GameRoutine_c05690_alt1(_QWORD, _QWORD) __asm__(

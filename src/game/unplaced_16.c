@@ -19,7 +19,6 @@ _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);
 _QWORD* GameHr_a90460(__int64*, __int64*);
-_QWORD* GameRoutine_be2ec0(__int64, unsigned __int8*, __int64**);
 _QWORD* GameVariable_826e40(__int64, unsigned int, unsigned __int64*, int, int,
                             int, int, char);
 _QWORD* Image_72c060(__int64, __int64, unsigned int, unsigned int, __int64);
@@ -33,14 +32,13 @@ __attribute__((swiftcall)) void game_108e3e0(PSEUDO_X8, __int64, const char*,
                                              char*, unsigned int, char, float);
 __attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8, __int64*, __int64);
 __attribute__((swiftcall)) void spine_190bd20(PSEUDO_X8, __int64*, __int64);
-__attribute__((swiftcall)) void GameRoutine_622ac0(PSEUDO_X8, float32x2_t*);
+__attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);
 __attribute__((swiftcall)) void memory_a6ea10(PSEUDO_X8, __int64, int);
-__attribute__((swiftcall)) void GameRoutine_b34420(PSEUDO_X8, __int64, __int64,
-                                                   unsigned __int64, __int64,
-                                                   __int64, __int64);
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(
+    PSEUDO_X8, __int64, __int64, unsigned __int64, __int64, __int64, __int64);
 __attribute__((swiftcall)) void game_cfe0c0(PSEUDO_X8, __int64, float32x4_t*,
                                             float32x4_t*);
-__attribute__((swiftcall)) void GameRoutine_d33900(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_zview_d33900(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void LocatorDispos_db1ce0(PSEUDO_X8,
                                                      unsigned __int8* result);
 __attribute__((swiftcall)) void Manager_628460(PSEUDO_X8, __int64, const char*,
@@ -645,7 +643,6 @@ int strncmp(const char*, const char*, unsigned __int64);
 long double asin(long double);
 long double atan2(double, double);
 unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
-unsigned __int64 GameRoutine_be34a0(float*, unsigned __int8*, char*);
 unsigned __int64 Manager_6326c0(__int64*, const char*);
 unsigned __int64 strlen(const char*);
 unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,

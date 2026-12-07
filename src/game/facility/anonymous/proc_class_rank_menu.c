@@ -5,11 +5,8 @@
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 FacilityUnitList_145e5c0(_QWORD, _QWORD, _QWORD);
 __int64 FacilityUnitList_145e820(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1575e70(_QWORD, _QWORD);
-__int64 GameRoutine_16bb880(_QWORD, _QWORD);
 __int64 GameRoutine_16bb9c0(_QWORD);
 __int64 game_gameui_18ae960(_QWORD, _QWORD);
-__int64 GameRoutine_18aee60(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16de4d0(_QWORD);
@@ -34,7 +31,6 @@ __int64 ProcClassRankMenu_Unknown103(__int64 a1);
 __int64 ProcClassRankMenu_Unknown105(__int64 a1);
 const char* ProcClassRankMenu_Unknown130(__int64 a1);
 __int64 ProcClassRankMenu_Unknown142(__int64 a1, __int64* a2);
-__int64 GameRoutine_1467a30(_QWORD);
 __int64 _ZN4game4menu8GameMenu12Unknown16e9cd0Ev(_QWORD, _QWORD);
 extern __int64 (*GameData_208d828[])();
 void __attribute__((noreturn))
@@ -312,7 +308,7 @@ __int64 ProcClassRankMenu_Unknown103(__int64 a1)
       return 0;
     }
     else {
-      GameRoutine_16bb880(a1, v3);
+      ProcClassRankMenu_16bb880(a1, v3);
       game_menu_BasicMenu_Unknown16de4d0(a1);
       return 13;
     }
@@ -332,7 +328,7 @@ __int64 ProcClassRankMenu_Unknown105(__int64 a1)
       return 0;
     }
     else {
-      GameRoutine_16bb880(a1, v3);
+      ProcClassRankMenu_16bb880(a1, v3);
       game_menu_BasicMenu_Unknown16de4d0(a1);
       return 13;
     }

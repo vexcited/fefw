@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_747800(_QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -14,7 +13,6 @@ extern int GameData_22407a0;
 __int64 AIDeploy_Destructor_alt1(_QWORD* a1) __asm__("AIDeploy_Destructor");
 __int64 AiDeploy_1274c20_alt1(__int64 a1) __asm__("AiDeploy_1274c20");
 __int64 game_map_748f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_749500(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_74b3c0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(

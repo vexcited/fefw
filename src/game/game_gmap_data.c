@@ -9,8 +9,6 @@ __int64 GameHr_1521120(_QWORD, _QWORD);
 __int64 GameHr_15453a0(_QWORD, _QWORD);
 __int64 GameHr_65f240(_QWORD, _QWORD);
 __int64 GameHr_65f300(_QWORD, _QWORD);
-__int64 GameRoutine_876a40(_QWORD, _QWORD);
-__int64 GameRoutine_ffa240(_QWORD);
 __int64 GmapSituation_14dc560(_QWORD, _QWORD);
 __int64 GmapSituation_14dc720(_QWORD, _QWORD);
 __int64 MiasmaManager_14aa1a0(_QWORD);

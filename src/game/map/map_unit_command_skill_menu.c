@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(__int64*);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -13,8 +12,6 @@ __int64 GameHr_15bd960(__int64, char, __int64);
 __int64 game_gameui_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_15d2e20(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_84f8a0(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -850,7 +847,7 @@ LABEL_9:
   v17 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        1200, 16, 0);
   GameHr_15bd960(v17, a2, *(_QWORD*)(v12 + 16));
-  GameRoutine_657850(v17, GameData_212c730, "MapUnitCommandSkillMenu", 1, a1);
+  ProcInst_657850(v17, GameData_212c730, "MapUnitCommandSkillMenu", 1, a1);
   v18 = *(_QWORD*)(v12 + 16);
   v35 = (_QWORD*)v17;
   v36 = 0;
@@ -860,7 +857,7 @@ LABEL_9:
   v32_.v32[1] = &v37;
   v32_.v32[2] = &v36;
   v32_.v32[3] = &v35;
-  GameRoutine_84f8a0(v18 + 1456, &v34, v32_.v32);
+  game_UnitSkillList_EachIndirectSkill(v18 + 1456, &v34, v32_.v32);
   if (v32_.v33 == v32_.v32) {
     v19 = 32;
   }
@@ -961,7 +958,7 @@ __int64 MapUnitCommandSkillMenu_DeletingDestructor(_QWORD* a1)
   *a1 = GameData_21319f8[0] + 2;
   a1[22] = v2 + 149;
   a1[132] = v2 + 175;
-  GameRoutine_155e140(a1 + 133);
+  LayoutAccessor_155e140(a1 + 133);
   v3 = a1[145];
   if (v3 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

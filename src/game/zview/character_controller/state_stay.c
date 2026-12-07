@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterModel_cf4c10(__int64);
-__int64 GameRoutine_cfa2a0(__int64 result, long double);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

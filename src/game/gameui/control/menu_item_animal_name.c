@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18863e0(__int64, _QWORD*, char);
 __int64 MenuItem_188bf10(__int64, __int64);
 __int64 GameRoutine_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MenuItemSkill_189a700(_QWORD);
@@ -148,7 +147,7 @@ __int64 MenuItemAnimalName_1892e90(__int64 a1)
         }
         v6[0] = "NumNone";
         v6[1] = 7;
-        GameRoutine_18863e0(v3, v6, 1);
+        Element_18863e0(v3, v6, 1);
         result = ui_LayoutAccessor_SetPaneVisible(v3 + 88, "L_AnimalLv", 0);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),

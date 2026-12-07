@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_9ecb80(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21c9a78;
 extern __int64 GameData_21c9a80;
@@ -18,7 +17,7 @@ __int64 RecallUpdateFile_Unknown4_alt1() __asm__("RecallUpdateFile_Unknown4");
 __int64 RecallUpdateFile_Unknown5_alt1() __asm__("RecallUpdateFile_Unknown5");
 __int64 RecallUpdateFile_Unknown6_alt1() __asm__("RecallUpdateFile_Unknown6");
 __int64* GameRoutine_9ecb80_alt1(__int64* result,
-                                 char) __asm__("GameRoutine_9ecb80");
+                                 char) __asm__("RecallUpdateFile_9ecb80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void RecallUpdateFile_Unknown4();

@@ -15,8 +15,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 LightingAnimModule_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "LightingAnimModule_DeletingDestructor");
 __int64 LightingAnimModule_c74700(__int64 a1, __int64 a2, __int64 a3, float a4);
-__int64 GameRoutine_b86d00(__int64, float, __int64, int);
-__int64 GameRoutine_c749a0(__int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memmove(_QWORD, _QWORD, _QWORD);

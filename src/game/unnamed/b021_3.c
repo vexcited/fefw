@@ -116,7 +116,6 @@ float _ZN2ui14LayoutAccessor11GetPaneSizeEPKc(_QWORD, _QWORD);
 
 __int64 _ZN2ui14LayoutAccessor8SetAlphaEh(_QWORD, _QWORD);
 
-__int64 GameRoutine_1674ba0(_QWORD);
 
 __int64 GameRoutine_1676880(_QWORD);
 
@@ -165,7 +164,6 @@ __int64 _ZN4game10HashStringEPKc(_QWORD, _QWORD);
 
 __int64 game_821090(_QWORD);
 
-__int64 GameRoutine_8224a0(_QWORD);
 
 __attribute__((swiftcall)) void
     snd_GameManager_GetListCurrentEncountBattleBGM(PSEUDO_X8, _QWORD);
@@ -1822,7 +1820,7 @@ __int64 GameHr_16716e0(__int64 result)
               v11[19] = (__int64*)v106_.v106;
               v11[20] = v104;
               v11[21] = v106_.v108;
-              GameRoutine_1674ba0(v11);
+              GameHr_1674ba0(v11);
               goto LABEL_6;
             }
           }
@@ -2391,7 +2389,7 @@ __int64 GameHr_1676880(__int64 a1)
   if (*(_BYTE*)(a1 + 184) == 1) {
     *(_BYTE*)(a1 + 184) = 0;
   }
-  result = GameRoutine_8224a0(22);
+  result = game_8224a0(22);
   if (GameData_21caab0 != 0) {
     result = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
         *(_QWORD*)(GameData_21caab0 + 48), result);

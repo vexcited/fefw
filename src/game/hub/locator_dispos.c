@@ -91,12 +91,10 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_c9c320(__int64 result);
 __int64 GameHr_d90ae0(__int64 result, __int64*);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj9EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
         _QWORD, _QWORD);
-__int64 GameRoutine_f49100(__int64, __int64);
 __int64 HubNatives_ccbf80_alt1(__int64 result) __asm__("HubNatives_ccbf80");
 __int64
 LocatorDispos_db7380_alt1(__int64, __int64,
@@ -142,7 +140,6 @@ extern __int64 GameData_22127a8;
 extern __int64 game_GameModeData_instance_;
 unsigned __int8* Character_cb01a0(unsigned __int8* result, unsigned __int8*,
                                   __int64, __int64, __int64);
-void GameRoutine_e08260(__int64, __int64*, unsigned __int16*);
 void LocatorDispos_db3c00_alt1(unsigned __int8*, __int64, __int64, __int64,
                                __int64) __asm__("LocatorDispos_db3c00");
 void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(

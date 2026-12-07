@@ -4,8 +4,6 @@
 
 __attribute__((swiftcall)) void GameRoutine_ada070(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad69c0(_QWORD);
 __int64 GameHr_ad6bb0(void);
 __int64 GameHr_ad7390(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);

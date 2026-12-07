@@ -2,12 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_155ea30(_QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_947000(void);
 extern __int64 (*GameData_2119b98[])();
 extern __int64 GameData_21f1668;
 extern __int64 GameData_226d110;
@@ -44,7 +41,7 @@ __int64 UIVisibleBinder_Unknown4(__int64 result)
   v1 = result;
   v2 = (__int64*)game_hub_ProgressEventView_instance__ptr[0];
   if (*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] != 0) {
-    result = GameRoutine_155ea30(
+    result = LayoutAccessor_155ea30(
         *(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] + 168LL);
     if ((result & 1) != 0) {
       result = *v2;
@@ -56,11 +53,11 @@ __int64 UIVisibleBinder_Unknown4(__int64 result)
   }
   if (game_GameModeData_instance_ != 0 &&
       *(_BYTE*)(game_GameModeData_instance_ + 56) == 4) {
-    result = GameRoutine_155ea30(
+    result = LayoutAccessor_155ea30(
         *(_QWORD*)(*(_QWORD*)(GameData_21f1668 + 8) + 16LL));
     if ((result & 1) != 0) {
       v3 = *(_QWORD*)(GameData_21f1668 + 8);
-      GameRoutine_155e830(*(_QWORD*)(v3 + 16), 0);
+      LayoutAccessor_155e830(*(_QWORD*)(v3 + 16), 0);
       if (*v2 != 0) {
         GameHr_17b8f40(*v2, 1);
       }
@@ -86,14 +83,14 @@ __int64 UIVisibleBinder_Unknown5(__int64 result)
   v1 = result;
   if ((*(_BYTE*)(result + 20) & 2) != 0) {
     *(_BYTE*)(result + 20) &= ~2u;
-    result = GameRoutine_947000();
+    result = VolunteerArgs_947000();
   }
   if (game_GameModeData_instance_ != 0 &&
       *(_BYTE*)(game_GameModeData_instance_ + 56) == 4 &&
       (*(_BYTE*)(v1 + 20) & 4) != 0) {
     *(_BYTE*)(v1 + 20) &= ~4u;
     v2 = *(_QWORD*)(GameData_21f1668 + 8);
-    GameRoutine_155e830(*(_QWORD*)(v2 + 16), 1);
+    LayoutAccessor_155e830(*(_QWORD*)(v2 + 16), 1);
     result = game_hub_ProgressEventView_instance_;
     if (game_hub_ProgressEventView_instance_ != 0) {
       result = GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);

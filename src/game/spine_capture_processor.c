@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1921e00(_QWORD);
-__int64 GameRoutine_1922700(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_SpineCaptureProcessor_vtable[])();
@@ -26,7 +24,6 @@ __int64 game_191ab90(__int64, unsigned __int8*, _DWORD*);
 __int64 GameHr_191bab0(_QWORD, _QWORD, _QWORD);
 __int64 game_191bd10(__int64 result, __int64);
 __int64 GameHr_191c250(_QWORD, _QWORD);
-__int64 GameRoutine_191d680(__int64 result, char);
 __int64 GameHr_191eea0(_QWORD, _QWORD);
 __int64 GameHr_5fc1f0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
@@ -1047,7 +1044,7 @@ _QWORD* SpineCaptureProcessor_Unknown2(__int64 a1, __int64 a2)
         v8 = v5;
       }
       else {
-        while ((GameRoutine_1922700(a2, v7 + 2) & 1) == 0) {
+        while ((SpineCaptureProcessor_1922700(a2, v7 + 2) & 1) == 0) {
           v7 = (_QWORD*)v7[1];
           if (v7 == v2 + 4) {
             goto LABEL_7;

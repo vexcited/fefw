@@ -26,8 +26,6 @@ float32x4_t* GameRoutine_5f80f0(float32x4_t* result, float32x4_t*, float);
 float32x4_t* GameRoutine_5f80f0_alt1(float32x4_t*, float32x4_t*, float, double,
                                      double, double, double,
                                      double) __asm__("GameRoutine_5f80f0");
-int8x16_t* GameRoutine_5f7910(int8x16_t* result, unsigned int, float32x4_t,
-                              float);
 __int64 nn_g3d_5e2c00(__int64 result);
 _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2);
 float nn_g3d_5e3d00(__int64* a1, __int64 a2, float a3);
@@ -2163,8 +2161,8 @@ void nn_g3d_5f2710(__int64* a1, __int64 a2, double a3, double a4,
       else {
         LANES128(v15).n128_u64[0] = LANES128(v21[2]).n128_u64[0];
         LANES128(v15).n128_u64[1] = 0;
-        v23 = GameRoutine_5f7910((int8x16_t*)v22, LANES128(v21[2]).n128_u32[2],
-                                 v15, *(float*)&a3),
+        v23 = nn_g3d_5f7910((int8x16_t*)v22, LANES128(v21[2]).n128_u32[2], v15,
+                            *(float*)&a3),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v30 = COERCE_AS(__typeof__(v30),

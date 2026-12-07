@@ -4,7 +4,6 @@
 
 __int64 GameHr_15748c0(__int64, unsigned __int16*, char);
 __int64 GameHr_157b5c0(__int64 result, unsigned __int16*);
-__int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
 extern __int64 game_g_empty_item;
 extern __int64* GameData_212c878[6];
 __int64 EquipMenuItem_UnitItem_Unknown58(_QWORD* a1);
@@ -266,7 +265,7 @@ __int64 EquipMenuItem_UnitItem_Unknown58(_QWORD* a1)
           2) {
     v9 = a1[11];
     v10 = (*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
-    if ((GameRoutine_6e8bc0(v10, v9) & 1) == 0) {
+    if ((UnitItem_6e8bc0(v10, v9) & 1) == 0) {
       return 0;
     }
   }

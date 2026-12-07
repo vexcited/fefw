@@ -2048,13 +2048,9 @@ __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD);
 __int64 game_120f1e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_120f3d0(__int64);
 __int64 GameSubquestData_1257620(_QWORD, _QWORD);
-__int64 GameRoutine_149e9e0(_QWORD);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a1b00(_QWORD, float);
 __int64 LayoutAccessor_155ea30(_QWORD);
 __int64 GameHr_16247c0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
 __int64 GameHr_16f42a0(_QWORD, _QWORD);
 __int64 GameHr_187d070(_QWORD, __int64);
 __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(__int64, __int64,
@@ -2072,7 +2068,6 @@ __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_60abc0(_QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -2083,14 +2078,11 @@ __int64 ProcRegistry_65a2e0(_QWORD, _QWORD);
 __int64 GameHr_65a640(_QWORD, _QWORD);
 __int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
 __int64 GameHr_6b7aa0(__int64*, __int64*, __int64*, unsigned __int64);
-__int64 GameRoutine_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
 __int64 _ZNK4game4Unit15GetJobUnknown30Ev(_QWORD);
 __int64 _ZNK4game4Unit8GetParamERKhi(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game8UnitPool4FindERKPKNS_10PersonDataERKNS_9ForceMaskE(_QWORD,
                                                                     _QWORD);
-__int64 GameRoutine_70d7a0(_QWORD);
 __int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
 __int64 game_map_748f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game12HashString32EPKc(_QWORD);
@@ -2099,18 +2091,12 @@ __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
-__int64 GameRoutine_81d740(_QWORD);
-__int64 GameRoutine_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_86b4e0(_QWORD);
-__int64 GameRoutine_879610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_8ea690(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_972680(void);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a7d120(_QWORD);
 __int64 MapObjectModule_a7d220(_QWORD);
-__int64 GameRoutine_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 HubCharacterNatives_caea10(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cdeee0(void);
 __int64 game_zview_cebf00(_QWORD, _QWORD);
 __int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
 float GameHr_d1fae0(_QWORD);
@@ -2123,29 +2109,21 @@ __int64 GameHr_d86670(_QWORD);
 __int64 GameHr_d8ce40(_QWORD);
 __int64 game_d8cf60(__int64);
 __attribute__((swiftcall)) void GameRoutine_db2180(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_db22e0(_QWORD);
-__int64 GameRoutine_dbc060(_QWORD);
 __int64 game_dbced0(_QWORD, _QWORD);
 __int64 _ZN4game8DataFileINS_15HubDivisionDataES1_E4LoadEPKcS4_b(_QWORD, _QWORD,
                                                                  _QWORD,
                                                                  _QWORD);
 __int64 ArrangementChara_e21d60(_QWORD);
 __int64 CmdBtlUnit_e7c3f0(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_e7c6f0(_QWORD, _QWORD, double);
-__int64 GameRoutine_e7cc50(_QWORD);
-__int64 GameRoutine_e80e80(_QWORD, _QWORD);
 __int64 GameHr_e81140(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
 __int64 Manager_e9b830(_QWORD, _QWORD);
 __int64 GameHr_eacc20(__int64, unsigned int, unsigned int, unsigned int);
 __int64 GameHr_ec1080(__int64, __int64);
 __int64 GameRoutine_ec1530(unsigned __int64);
-__int64 GameRoutine_ed8240(__int64*, int);
-__int64 GameRoutine_ed9d60(_QWORD, _QWORD);
 __int64 GameHr_efb460(__int64, __int64*);
 __int64 game_hub_efc3b0(__int64, __int64*, char, __int64);
 __int64 game_map_f0da60(__int64);
-__int64 GameRoutine_f2bf20(void);
 __int64 Target_f476f0(_QWORD, _QWORD);
 __int64 GameHr_f482e0(__int64);
 __int64 GameRoutine_f49720();
@@ -2172,7 +2150,6 @@ __int64 GameRoutine_f5b8a0();
 __int64 GameRoutine_f5baa0();
 __int64 game_f5bb00();
 __int64 GameRoutine_f5bf10();
-__int64 GameRoutine_f5c190();
 __int64 _Z15GameStub_f5c3e0m();
 __int64 GameHr_f5ce20();
 __int64 GameHr_f5cec0();
@@ -5751,7 +5728,7 @@ __int64 GameHr_f59fa0(__int64 a1)
     GameData_22237b0 = 0;
     GameData_22237b8 = 0;
     GameData_22237c8 = 0;
-    GameData_22237d0 = (__int64)GameRoutine_f5c190;
+    GameData_22237d0 = (__int64)GameHr_f5c190;
     GameData_22237d8 = 0;
     GameData_22237e0 = 0;
     GameData_22237e8 = 0;
@@ -10450,7 +10427,7 @@ __int64 GameHr_f7bb20(__int64 a1, __int64 a2)
         else {
           v11 = *(_QWORD*)(a2 + 32);
         }
-        GameRoutine_64dde0(v4, v10, v11);
+        SpineModel_64dde0(v4, v10, v11);
       }
       else if ((v5 & 1) != 0) {
         _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(

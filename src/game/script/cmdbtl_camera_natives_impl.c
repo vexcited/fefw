@@ -11,7 +11,6 @@ extern __int64 as_g_thread_info;
 extern __int64* as_g_script_manager_ptr;
 __int64 CmdbtlCameraNatives_ed68d0(char a1, float a2);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
-__int64 GameRoutine_e80e80(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN GameData_21a6130;

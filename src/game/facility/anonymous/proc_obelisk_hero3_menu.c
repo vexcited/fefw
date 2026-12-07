@@ -5,7 +5,6 @@
 
 extern __int64 (*GameData_210fe18[])();
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_18d3900(__int64);
 __int64 save_18d3a00(__int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);

@@ -11,7 +11,7 @@ __int64 ActionCoBrain_Unknown7(__int64 a1);
 char* ActionCoBrain_Destructor(__int64 a1);
 _QWORD* ActionCoBrain_DeletingDestructor(_QWORD* result);
 __int64 ActionCoBrain_Unknown2(_QWORD* a1);
-__attribute__((swiftcall)) void GameRoutine_10690a0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void GameRoutine_10692c0(PSEUDO_X8, int32x2_t*);
 __int64 CharacterModel_106cdd0(_QWORD*);
 __n128 game_1109640(__int64*, __n128 result);

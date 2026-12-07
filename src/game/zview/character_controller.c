@@ -9,9 +9,6 @@ __int64 CharacterController_d0d7c0_alt1(_QWORD) __asm__(
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_d24980(__int64, __int64, float32x4_t*, float32x4_t*,
-                           _DWORD*);
-__int64 GameRoutine_d48b40(_QWORD, _QWORD, float, float, float);
 __int64 GameHr_d744b0(_QWORD, _QWORD);
 __int64 WaitRelease_cfa2a0(long double);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -23,7 +20,6 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __n128 StateActionBase_Unknown3(void);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-bool GameRoutine_d42740(_QWORD*, float32x4_t**, int*);
 extern _UNKNOWN GameData_21a6130;
 extern _UNKNOWN GameData_22110b8;
 extern _UNKNOWN* GameData_212c540;
@@ -58,7 +54,6 @@ extern __int64* GameData_212ed60[2];
 extern __int64* GameData_212ed68;
 extern __int64* GameData_212eea8[2];
 extern __int64* GameData_212f0e8;
-float GameRoutine_d1cbc0(_QWORD, _QWORD);
 float atan2f(float, float);
 float atan2f_alt1(long double, float) __asm__("atan2f");
 void __attribute__((noreturn))
@@ -117,13 +112,9 @@ __int64 CharacterModel_cf4c10(__int64);
 __int64 CharacterModel_d198c0(float32x2_t*, float32x2_t*, char, char);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_d12f00(_QWORD);
-__int64 GameRoutine_d13aa0(_QWORD*, __int64);
-__int64 GameRoutine_d1cf60(__int64, int);
 __int64 GameHr_d2cec0(_QWORD);
 __int64 GameHr_d33890(__int64, int*, char, float);
 __int64 GameHr_d49ac0(__int64);
-__int64 GameRoutine_d49fe0(__int64 result, __int64, unsigned __int64, __int64);
-__int64 GameRoutine_d4e630(__int64, __int64);
 __int64 GameHr_daa180(__int64, int*);
 __int64 HubCharacterNatives_cf66e0(__int64);
 __int64 HubCharacterNatives_cf7b40(__int64 result, char);
@@ -148,8 +139,8 @@ __n128 nn_os_LockMutex(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt2(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 double GameRoutine_d1cbc0_alt1(__int64, int,
-                               long double) __asm__("GameRoutine_d1cbc0");
-double GameRoutine_d1cbc0_alt2(__int64, int) __asm__("GameRoutine_d1cbc0");
+                               long double) __asm__("GameHr_d1cbc0");
+double GameRoutine_d1cbc0_alt2(__int64, int) __asm__("GameHr_d1cbc0");
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern _UNKNOWN GameData_21a60e8;
@@ -8398,7 +8389,7 @@ void CharacterController_StateGuard_DamageN_Unknown4(__int64 a1)
   int v16;
 
   v1 = *(_QWORD*)(a1 + 8);
-  v3 = GameRoutine_d1cf60(
+  v3 = GameHr_d1cf60(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v1 + 8) + 8LL) + 8LL) +
                  344LL),
       *(_DWORD*)(v1 + 36));
@@ -8635,7 +8626,7 @@ void CharacterController_StateRepelled_Unknown3(__int64 a1)
     goto LABEL_42;
   }
 LABEL_13:
-  v17 = GameRoutine_d1cf60(
+  v17 = GameHr_d1cf60(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 8LL) +
                  344LL),
       *(_DWORD*)(a1 + 36));

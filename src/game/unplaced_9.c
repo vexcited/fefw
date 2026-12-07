@@ -83,8 +83,6 @@ __int64 _Z15GameStub_739d00v();
 __int64 GameHr_739d10();
 __int64 GameHr_d55fd0(__int64, __int64);
 __int64 GameHr_d56220(__int64);
-__int64 GameRoutine_e5e8c0(__int64*);
-__int64 GameRoutine_f55b70(__int64);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 ProcMapSeqHuman_736ac0();
 __int64 ProcMapSeqHuman_738230();
@@ -1482,8 +1480,6 @@ long double game_5c4020(_OWORD*, float32x4_t*);
 unsigned __int64* GameHr_64da00(unsigned __int64* result, __int64);
 unsigned __int8* nn_vfx_detail_5b5430(_QWORD*, __int64, int, __int64, int);
 void Cursor_730b20(__int64, int, int);
-void GameRoutine_5c11f0(float, __int64, float32x2_t*, float32x2_t*, float*,
-                        int32x4_t*, _QWORD*, int, __int64);
 void game_5c2180(float, float, __int64, float32x4_t*, __int64, float32x4_t*,
                  float*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();

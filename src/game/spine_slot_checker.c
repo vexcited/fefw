@@ -3,13 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 AssetTableFile_7e74e0(_QWORD);
-__int64 GameRoutine_19220e0(__int64 result, _BYTE*, char);
 __int64 GameHr_1922fe0(unsigned __int8, __int64, unsigned __int64, __int64,
                        unsigned __int64);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_67ec40(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
@@ -29,7 +27,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 extern char* GameData_2110a78;
 extern char* GameData_2110bc0;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a230(_QWORD);
 __int64 SpineSlotChecker_Unknown3(__int64 a1, __int64 a2, unsigned __int64 a3);
 __int64 SpineSlotChecker_Unknown4(__int64 result, int* a2);
@@ -41,7 +39,6 @@ __int64 SpineSlotChecker_19248c0(__int64 a1);
 __int64 SpineSlotChecker_1924b40(_QWORD* a1);
 __int64 SpineSlotChecker_Unknown2(__int64 result);
 __int64 spine_1917900(__int64 result, _QWORD*);
-__int64 GameRoutine_1922c00(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 extern char* GameData_2110a28[7];
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
@@ -1088,7 +1085,7 @@ __int64 SpineSlotChecker_1923b20(__int64 result, __int64 a2)
           goto LABEL_35;
         }
       LABEL_63:
-        GameRoutine_60a1d0(v4);
+        String_60a1d0(v4);
       }
     }
     memmove(v6, v2, v5);

@@ -82,16 +82,11 @@ extern _UNKNOWN GameData_221b2d8;
 extern __int64 GameData_221b2e0;
 extern __int64 GameData_225ca88;
 __int64 memory_10042c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1020d80(_QWORD, _QWORD);
 __int64 GameHr_1090da0(_QWORD);
 __int64 game_10d4da0(_QWORD, _QWORD, _QWORD);
 __int64 game_10ea6e0(_QWORD, __int64);
 __int64 GameHr_10eb860(_QWORD, __int64);
-__int64 GameRoutine_120faa0(_QWORD);
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_17c2620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD);
 __int64 GameRoutine_17c8620(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
@@ -112,19 +107,11 @@ __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 _ZN4game4Unit9EquipItemEi(_QWORD, _QWORD);
-__int64 GameRoutine_6e8bc0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_7674c0(void);
 __int64 GameHr_790080(_QWORD);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
-__int64 GameRoutine_819400(_QWORD);
-__int64 GameRoutine_819f40(_QWORD);
-__int64 GameRoutine_81a540(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a867a0(_QWORD);
 __int64 GameHr_bfe5c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cec780(_QWORD);
-__int64 GameRoutine_ceccf0(_QWORD);
-__int64 GameRoutine_ced840(_QWORD);
 __int64 GameHr_cf12a0(_QWORD);
 __int64* GameHr_e1d240(__int64, __int64*, __int64*);
 void __attribute__((noreturn)) GameRoutine_e58e80(_QWORD);
@@ -134,28 +121,12 @@ __int64 ProcCmdBtlSeqBattle_e6b430(_QWORD);
 __int64 game_cmdbtl_anonymous_e70790();
 __int64 game_cmdbtl_anonymous_e70e60();
 void __attribute__((noreturn)) GameRoutine_e72e60(void);
-__int64 GameRoutine_e734e0(_QWORD);
-__int64 GameRoutine_e738c0(_QWORD, _QWORD);
 __int64 CmdbtlPartyNatives_e73d00(_QWORD);
-__int64 GameRoutine_e76e80(__int64, __int64*, __int64*, unsigned int);
 void __attribute__((noreturn)) GameRoutine_e78ee0(_QWORD, _QWORD, _QWORD,
                                                   _QWORD);
-__int64 GameRoutine_e79c10(void);
-__int64 GameRoutine_e7fc40(__int64 result, char);
-__int64 GameRoutine_e7fde0(_QWORD, _QWORD, _QWORD, _QWORD, double, double);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj5EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
         _QWORD, _QWORD);
-__int64 GameRoutine_e81600(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e822b0(_QWORD);
-__int64 GameRoutine_e82510(_QWORD, _QWORD);
-__int64 GameRoutine_e84050(_QWORD, _QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_e84360(_QWORD, _QWORD);
-__int64 GameRoutine_e9a300(_QWORD);
-__int64 GameRoutine_e9bfc0(_QWORD);
-__int64 GameRoutine_e9cb40(_QWORD, _QWORD);
-__int64 GameRoutine_e9cd90(void);
-__int64 GameRoutine_ea1560(_QWORD, _QWORD);
 __int64 GameHr_eacc20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_eb7330(_QWORD);
 __int64 GameHr_ec13d0(_QWORD);
@@ -164,11 +135,6 @@ __int64 GameHr_ed90e0(_QWORD);
 __int64 GameHr_ed95c0(_QWORD, _QWORD, _QWORD);
 __int64 game_cmdbtl_MindViewer_CalcCmdBtlViewer(_QWORD, _QWORD);
 __int64 game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_edfe30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           float, float, float);
-__int64 GameRoutine_f43960(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f82a70(_QWORD);
-__int64 GameRoutine_ff7420(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -4496,7 +4462,7 @@ void GameHr_e80e80(__int64 a1, float* a2)
     std___1___shared_weak_count___release_weak(v19);
   }
   if (a2[13] <= 0x0.0p+0f) {
-    GameRoutine_e7fc40(a1, 1);
+    GameHr_e7fc40(a1, 1);
   }
   if (atomic_fetch_add(v12, 0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);

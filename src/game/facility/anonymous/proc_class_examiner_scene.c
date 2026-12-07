@@ -2,13 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_120e680(_QWORD);
 __int64 GameHr_1487cc0(_QWORD, _QWORD);
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_9a28e0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
 __int64 game_facility_ReleaseGroups(_QWORD);
@@ -39,15 +36,9 @@ __int64 ProcClassExaminerScene_Unknown18_alt1() __asm__(
 _QWORD* ProcClassExaminerScene_Unknown20(_QWORD* result, char a2);
 __attribute__((swiftcall)) void GameRoutine_140ea90(PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_facility_1400c40(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1400f80(_QWORD, _QWORD);
-__int64 GameRoutine_1405080(_QWORD);
-__int64 GameRoutine_140f750(_QWORD, _QWORD);
-__int64 GameRoutine_1412540(_QWORD, _QWORD, _QWORD);
 __int64 _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
     _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_146df70(__int64 result, __int64);
 __int64 GameHr_148cdb0(_QWORD, __int64, __int64);
-__int64 GameRoutine_7a88a0(_QWORD);
 __int64 ProcClassTrialSeq_8b8140(void);
 __int64 SceneCharacter_14020c0(_QWORD);
 __int64 SceneManager_138c7e0(_QWORD, _QWORD);
@@ -127,7 +118,6 @@ SceneCharacterAppearance_140f8e0(PSEUDO_X8, _QWORD*, __int64*);
 __attribute__((swiftcall)) void
 SceneEffectManager_1950850(PSEUDO_X8, __int64, __int64, unsigned int);
 __attribute__((swiftcall)) void game_95e2c0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_146e1c0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1952d00(__int64, __int64, __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameHr_928a20(__int64, unsigned __int8, __int64);
@@ -187,8 +177,8 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_kVariableHubFacilityForced;
 extern int GameData_2241730;
-void GameRoutine_19513c0(unsigned __int8*);
-void GameRoutine_1958ed0_alt1(__int64, __int64) __asm__("GameRoutine_1958ed0");
+void GameRoutine_1958ed0_alt1(__int64,
+                              __int64) __asm__("FacilitySceneBase_1958ed0");
 void __attribute__((noreturn)) String_60a1d0();
 void game_facility_SceneManager_CreateMob(_QWORD*, __int64);
 void ProcClassExaminerScene_146b330();
@@ -242,9 +232,9 @@ __int64 std___1___shared_weak_count___release_weak_alt3(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern char GameData_1adf9ca_alt1[] __asm__("GameData_1adf9ca");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_1405080_alt1(__int64) __asm__("GameRoutine_1405080");
-void GameRoutine_146e1c0_alt1(__int64*, __int64,
-                              const char*) __asm__("GameRoutine_146e1c0");
+void GameRoutine_1405080_alt1(__int64) __asm__("GameHr_1405080");
+void GameRoutine_146e1c0_alt1(__int64*, __int64, const char*) __asm__(
+    "ProcClassExaminerScene_146e1c0");
 void GameRoutine_1487cc0_alt1(__int64, __int64) __asm__("GameHr_1487cc0");
 void SceneCharacter_1401750_alt1(__int64, unsigned int, char,
                                  __int64*) __asm__("SceneCharacter_1401750");

@@ -4,7 +4,6 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
-__int64 GameRoutine_179c320(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 TrickEntity_7d1480(_QWORD);

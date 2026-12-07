@@ -3,10 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_138a920(_QWORD, _QWORD);
-__int64 GameRoutine_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1958ed0(__int64 result, __int64);
-__int64 GameRoutine_19688e0(__int64);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
@@ -35,13 +31,11 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_2132488;
-unsigned __int64 GameRoutine_19513c0(unsigned __int64 result);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 ProcDivinationSceneVisitor_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcDivinationSceneVisitor_DeletingDestructor");
 __int64 ProcDivinationSceneVisitor_Unknown22_alt1() __asm__(
     "ProcDivinationSceneVisitor_Unknown22");
-__int64 GameRoutine_1450640(_QWORD);
 __int64
 game_facility_anonymous_ProcDivinationSceneVisitor_PrepareScene_closure_Invoke_alt1() __asm__(
     "game_facility_anonymous_ProcDivinationSceneVisitor_PrepareScene_closure_"

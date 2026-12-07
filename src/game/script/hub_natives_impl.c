@@ -20,10 +20,7 @@ __int64 GameHr_89aac0(_QWORD, _QWORD);
 __int64 GameHr_d6f4f0(_QWORD);
 __int64 MapManager_d6f8d0(_QWORD);
 __int64 game_hub_d85af0(void);
-__int64 GameRoutine_d85ce0(_QWORD);
 __int64 as_Manager_executeContext(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dbca90(_QWORD);
-__int64 GameRoutine_ee2600(_QWORD, _QWORD);
 __int64 GameHr_efbb60(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_f979a0(_QWORD*, __int64);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
@@ -38,7 +35,6 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Fade_10cb00(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_a2c9c0(__int64, __int64, __n128 result);
 __n128 snd_Fade_Destroy_Fade(_QWORD);
 bool Layout_c13be0(__int64, __int64, __int64, __int64, char);
 extern __int64 (*GameData_1fd4b98[7])();
@@ -121,7 +117,6 @@ __attribute__((swiftcall)) void game_hub_e1a260(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void game_hub_e1bfe0(PSEUDO_X8, __int64, __int64,
                                                 __int64*);
 __int16* Dir_70dd80(__int16* result, __int16*);
-__int64* GameRoutine_12b3240(__int64* result, __int64*);
 __int64* GameHr_d8bae0(__int64**, unsigned __int8*, __int64, __int64**);
 __int64 GameHr_143d560(__int64, __int64, __int64, __int16*);
 __int64 GameRoutine_89aac0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_89aac0");
@@ -133,7 +128,6 @@ _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9al
     __int64, unsigned __int8*);
 __int64 GameHr_e1c3a0(__int64, __int64*, __int64*);
 __int64 game_ffc660(unsigned int, char*);
-__int64 GameRoutine_ffd760(int, __int64, __int64, char);
 __int64 GameSideStoryData_12b56c0(_QWORD*, unsigned __int64**);
 __int64 GameSituation_906440(__int64, __int64*);
 __int64 GameSubquestData_1256ec0(_QWORD*, char);

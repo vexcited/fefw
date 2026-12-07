@@ -8,8 +8,6 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 game_gmap_1317f10(_QWORD, _QWORD);
-__int64 GameRoutine_167f810(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16dd280(void);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -31,13 +29,8 @@ _QWORD* GmapSpotList_Unknown145(_QWORD* a1);
 __int64 GmapSpotList_167c6c0(_QWORD* a1);
 __int64 GmapSpotList_Unknown100(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1520a70(void);
-__int64 GameRoutine_1520ea0(_QWORD);
-__int64 GameRoutine_1567760(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_16516a0(void);
 __int64 game_1678f00(__int64, __int64);
-__int64 GameRoutine_1679140(_QWORD);
 __int64 GameRoutine_167e820(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_templates_167fe20(_QWORD, _QWORD, long double);
 __int64 game_templates_16824c0(_QWORD);
@@ -132,7 +125,7 @@ ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_167f810(__int64, int, __int64, __int64, int, __int64);
 __int64 GameRoutine_1567760_alt1(__int64 result, unsigned int,
-                                 char) __asm__("GameRoutine_1567760");
+                                 char) __asm__("ui_1567760");
 __int64 GameRoutine_16516a0_alt2(int) __asm__("GameHr_16516a0");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,

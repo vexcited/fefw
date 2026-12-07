@@ -21,7 +21,6 @@ __int64 StreamSoundPrefetchFileReader_29e900(_QWORD);
 __int64 StreamSoundPrefetchFileReader_29e920(_QWORD);
 __int64 StreamSoundPrefetchFileReader_29e940(_QWORD);
 __int64 StreamSoundPrefetchFileReader_29e960(_QWORD, _QWORD);
-__int64 GameRoutine_29e9c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 StreamSoundPrefetchFileReader_29ea40(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a0600(_QWORD, _QWORD, char);
 __int64 GameHr_2a1b90(_QWORD);

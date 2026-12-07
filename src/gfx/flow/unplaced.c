@@ -6,7 +6,6 @@ __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_ad5280(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int128 GameData_1a82dc0;
 extern __int128 GameData_1a82ea0;

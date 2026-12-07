@@ -5,7 +5,6 @@
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_7a96a0(float);
 __int64 game_ProcInst_Unregister(_QWORD);
 extern __int64 (*game_ProcChangeCut_vtable[])();
 extern __int64 (*game_ProcInst_vtable[])();
@@ -28,7 +27,7 @@ __int64 ProcChangeCut_Destructor(__int64 a1)
   v1 = *(float*)(a1 + 160);
   *(_QWORD*)a1 = game_ProcChangeCut_vtable;
   if (v1 > 0.0f) {
-    GameRoutine_7a96a0(1.0f);
+    BattleUtil_7a96a0(1.0f);
   }
   v3 = *(_QWORD**)(a1 + 208);
   if (v3 == (_QWORD*)(a1 + 176)) {
@@ -62,7 +61,7 @@ __n128 ProcChangeCut_DeletingDestructor(__int64 a1)
   v1 = *(float*)(a1 + 160);
   *(_QWORD*)a1 = game_ProcChangeCut_vtable;
   if (v1 > 0.0f) {
-    GameRoutine_7a96a0(1.0f);
+    BattleUtil_7a96a0(1.0f);
   }
   v3 = *(_QWORD**)(a1 + 208);
   if (v3 == (_QWORD*)(a1 + 176)) {

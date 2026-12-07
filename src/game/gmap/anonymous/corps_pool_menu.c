@@ -2,12 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_133ed80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_1730dc0(__int64, int, char);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenu_1788420(__int64, char);
-__int64 GameRoutine_9726e0(_QWORD);
 __int64 GmapCorpsMenu_172a860(__int64, unsigned int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -37,7 +34,6 @@ __int64 CorpsPoolMenu_Unknown146(__int64 a1);
 bool CorpsPoolMenu_Unknown147(__int64 a1);
 __int64 CorpsPoolMenu_Unknown161(__int64 a1);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1788690(_QWORD, _QWORD);
 __int64 GameHr_18422d0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_19ef790(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,

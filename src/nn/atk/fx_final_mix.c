@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_173a50(_QWORD);
 __int64 _Z15GameStub_2af380v(_QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);

@@ -4,7 +4,6 @@
 
 __int64 FinalMix_Unknown13(_QWORD*, _QWORD*, unsigned int, __int64, __int64);
 __int64 FinalMix_Unknown14(__int64, _QWORD*, unsigned int, __int64, __int64);
-__int64 GameRoutine_2af700(__int64 result, __int64);
 __int64 GameHr_2b72e0(__int64, int, int, unsigned int, unsigned int);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -673,7 +672,7 @@ __int64 SubMix_Unknown14(__int64 a1, _QWORD* a2, unsigned int a3, __int64 a4,
     v9[0] = 0x600000006LL;
     v9[1] = 0x600000006LL;
     v9[2] = 0x600000006LL;
-    GameRoutine_2af700((__int64)a2, (__int64)v9);
+    SubMix_2af700((__int64)a2, (__int64)v9);
     return SubMix_2b79e0(a1, (__int64)v9, 6, a3);
   }
   return result;

@@ -9,16 +9,12 @@ _DWORD* GameHr_b86ea0(_DWORD* result, _QWORD*);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);
-_QWORD* GameRoutine_66f7e0(_QWORD* result, int, unsigned __int64);
 _QWORD* GameHr_a853b0(__int64);
 _QWORD* llvm_libcxx_21_libcxx_include___vector_b36540(_QWORD* result, __int64);
 _QWORD*
 _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEm(
     _QWORD* result, unsigned __int64, __int64, __int64);
-_QWORD* GameRoutine_bebc00(float*, unsigned __int8*, __int64**);
-_QWORD* GameRoutine_bec240(float*, unsigned __int8*, __int64**);
 _QWORD* wld_c00fc0(__int64, __int64, __int64**, int*);
-_QWORD* GameRoutine_c24db0(__int64, __int64, unsigned __int64);
 _QWORD* ObjectBuildCreate_c29c40(_QWORD* result);
 __attribute__((swiftcall)) void GameRoutine_a5cb20(PSEUDO_X8, __int64, __int64,
                                                    __int64);
@@ -63,7 +59,6 @@ __int64 ElfFile_631220_alt1(_QWORD, _QWORD) __asm__("ElfFile_631220");
 __int64 game_14a0820(_QWORD*);
 __int64 GameHr_14a0af0(_QWORD*, __int64);
 __int64 GameHr_1988ea0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1989b20(__int64 result, __int64, __int64, _QWORD*);
 __int64 llvm_libcxx_21_libcxx_include___memory_198ad80(_QWORD, _QWORD, __int64,
                                                        __int64);
 __int64
@@ -88,12 +83,10 @@ __int64 GameHr_634d80(__int64, __int64);
 __int64 GameRoutine_64df20_alt1(_QWORD, _QWORD, _QWORD, long double) __asm__(
     "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
     "no_aliasILb1EEERS5_PKcm");
-__int64 GameRoutine_66f720(__int64 result, int, char);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_a81a70(__int64, unsigned __int64);
-__int64 GameRoutine_a81a70_alt1(_QWORD, _QWORD) __asm__("GameRoutine_a81a70");
+__int64 GameRoutine_a81a70_alt1(_QWORD, _QWORD) __asm__("GameHr_a81a70");
 __int64 GameHr_a85710(__int64 result);
 __int64 GameHr_a8c0c0(_QWORD);
 __int64 GameHr_a8c380(_QWORD, _QWORD);
@@ -115,7 +108,6 @@ __int64 GameRoutine_c15dc0_alt1(__int64, __int64, __int64,
 __int64 GameHr_c16a20(__int64 a1, __int64 a2, int* a3);
 __int64 wld_map_c17680(__int64, __int64*, int, float32x4_t*, __int64, __int64,
                        __int64);
-__int64 GameRoutine_c1a5a0(__int64);
 __int64 GameHr_c24eb0(_QWORD, _QWORD);
 __int64 GameHr_c28e40(__int64, char);
 __int64 GameHr_c2c4c0(__int64 result);
@@ -272,14 +264,6 @@ extern int GameData_21ec978;
 extern int GameData_21f4d44;
 extern int GameData_2203198;
 long double wld_a7ad80(float32x4_t*, float32x4_t*, __int64);
-unsigned __int64 GameRoutine_6360e0(__int64, __int64, unsigned __int64, char,
-                                    int);
-unsigned __int64 GameRoutine_a5b320(_QWORD*, __int64, unsigned __int64);
-unsigned __int64 GameRoutine_a5b760(_QWORD*, __int64, unsigned __int64, __int64,
-                                    unsigned __int64, char*, char);
-unsigned __int64 GameRoutine_c15010(__int64, unsigned __int8*, __int64,
-                                    unsigned __int64);
-unsigned int* GameRoutine_1989130(unsigned int* result, __int64);
 void gfx_render_b3aee0(float32x4_t*);
 void wld_be68a0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
@@ -336,7 +320,6 @@ __int64 wld_d28c30(__int64 result, char a2);
 _QWORD* gfx_render_19387a0(_QWORD* result, unsigned __int64, _QWORD*);
 _QWORD* gfx_render_b7fd60(__int64*, __int64, int, __int64*);
 _QWORD* GameHr_b82060(__int64);
-__int64** GameRoutine_a86500(__int64** result);
 __int64 GfxLoader_c3f900(__int64, __int64);
 extern __int128 GameData_1a82d30;
 extern __int64 (*GameData_1fc0cd8[])();
@@ -395,9 +378,9 @@ void GameHr_a5aca0(__int64);
 void GameHr_a86500(__int64*);
 void GameRoutine_19387a0_alt1(__int64*, unsigned __int64,
                               _QWORD*) __asm__("gfx_render_19387a0");
-void GameRoutine_a5b760_alt1(_QWORD*, __int64, unsigned __int64, __int64,
-                             unsigned __int64, char*,
-                             char) __asm__("GameRoutine_a5b760");
+void GameRoutine_a5b760_alt1(
+    _QWORD*, __int64, unsigned __int64, __int64, unsigned __int64, char*,
+    char) __asm__("llvm_libcxx_21_libcxx_include___functional_a5b760");
 void GameRoutine_b82060_alt1(__int64) __asm__("GameHr_b82060");
 void GameRoutine_bdff40_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
@@ -459,8 +442,8 @@ void GameHr_c32110(__int64);
 void GameRoutine_1989340_alt1(
     __int64, _QWORD*, __int64,
     unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___memory_1989340");
-void GameRoutine_1989b20_alt1(__int64, __int64, __int64,
-                              _QWORD*) __asm__("GameRoutine_1989b20");
+void GameRoutine_1989b20_alt1(__int64, __int64, __int64, _QWORD*) __asm__(
+    "llvm_libcxx_21_libcxx_include___memory_1989b20");
 void GameRoutine_a853b0_alt1(__int64) __asm__("GameHr_a853b0");
 void GameRoutine_b36540_alt1(_QWORD*, __int64) __asm__(
     "llvm_libcxx_21_libcxx_include___vector_b36540");
@@ -7748,8 +7731,7 @@ float32x4_t* wld_c2c0c0(float32x4_t* result)
                     wld_c0cd20((__int64)v35, v38, &v56_.v56);
                     v40 = *(const char**)v38;
                     v41 = strlen_alt1(*(const char**)v38);
-                    result =
-                        (float32x4_t*)GameRoutine_a81a70((__int64)v40, v41);
+                    result = (float32x4_t*)GameHr_a81a70((__int64)v40, v41);
                     LANES128(v35[17]).n128_u32[3] = (unsigned int)result;
                   }
                   v11 = v53;
@@ -11472,7 +11454,7 @@ __int64 wld_c2faa0(__int64 a1, unsigned __int64 a2)
       else {
         v49 = (unsigned __int64)(unsigned __int8)f_.v58 >> 1;
       }
-      v50 = GameRoutine_a81a70((__int64)v48, v49);
+      v50 = GameHr_a81a70((__int64)v48, v49);
       if (v50 >= 0xA) {
         String_60a250("bitset set argument out of range");
       }

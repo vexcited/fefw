@@ -19,7 +19,6 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 __int64* UnitName_19ab340(__int64 a1);
 __int64* UnitName_19ab4a0(__int64 a1, __int64 a2);
 __int64* UnitName_19ab5c0(__int64 a1, __int64 a2);
-__int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

@@ -7,7 +7,6 @@ __int64 GameHr_182ae70(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_739f00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1f94888[])();
@@ -35,14 +34,10 @@ __int64* Mind_746f00(__int64);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 CharacterBuilder_1084780(void);
 __int64 Cursor_734a80(__int64, __int64*);
-__int64 GameRoutine_1567590(__int64 result, char);
-__int64 GameRoutine_159e7c0(__int64, char);
 __int64 MapTerrainInfo_1824f40(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_182bc80(__int64);
-__int64 GameRoutine_18aff60(__int64 result, __int64);
 __int64 GameHr_747a00(__int64, unsigned int, unsigned int, __int64, char);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
-__int64 GameRoutine_7484f0(__int64, __int64);
 __int64 GameHr_777be0(__int64);
 __int64 GameHr_845840(_QWORD*, __int16, __int16);
 __int64 IDeploy_748f80(__int64, __int64, unsigned int, unsigned int, int,
@@ -1263,7 +1258,9 @@ LABEL_99:
               *(_QWORD*)(*GameData_212cff8[0] + 96) !=
                   *(_QWORD*)(*GameData_212cff8[0] + 88) ||
           (v74[0] = 0, v74[1] = 0,
-           (GameRoutine_18aff60(a1, (__int64)v74) & 1) == 0)) {
+           (game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(
+                a1, (__int64)v74) &
+            1) == 0)) {
         if (*(_BYTE*)(*GameData_212cfd0[0] + 8) != 0) {
           v23 = game_UnitPool_Get((_BYTE*)(*GameData_212cfd0[0] + 8));
           if (v23 != nullptr) {
@@ -1770,7 +1767,7 @@ __int64 ProcMapSeqHuman_Destructor(__int64 a1)
   __int64 v5;
 
   *(_QWORD*)a1 = game_map_anonymous_ProcMapSeqHuman_vtable;
-  GameRoutine_739f00(a1);
+  ProcMapSeqHuman_739f00(a1);
   v2 = *(_QWORD*)(a1 + 208);
   if (v2 != 0) {
     *(_QWORD*)(a1 + 216) = v2;

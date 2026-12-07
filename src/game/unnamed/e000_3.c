@@ -21,54 +21,21 @@ extern __int16 GameData_2199008;
 extern __int64 GameData_2199048;
 __n128 _ZN3snd4FadeC2Ef(_QWORD, double);
 __n128 _ZN3snd4FadeD2Ev(_QWORD);
-__int64 GameRoutine_10e120(__int64, __int64, float);
 __int64 _ZN3snd3fnd10WeakHandle5resetEv(_QWORD, long double);
 __int64 _ZNK3snd3fnd10WeakHandle7isValidEv(_QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD, float);
 __int64 _Z15GameStub_118ff0m(_QWORD);
-__int64 GameRoutine_11cbe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           float, float, float);
-__int64 GameRoutine_11cce0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, float, float, float);
-__int64 GameRoutine_11d450(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, float, float, float);
-__int64 GameRoutine_11d560(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, float, float, float);
-__int64 GameRoutine_11d670(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, float, float);
 __int64 GameHr_11d8b0(_QWORD);
 __int64 GameRoutine_1213f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_128310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, float, float, float);
-__int64 GameRoutine_1285c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, float, float);
-__int64 GameRoutine_13e580(_QWORD);
 __int64 GameHr_13f3a0(_QWORD, _QWORD);
-__int64 GameRoutine_140690(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, float, float);
-__int64 GameRoutine_140a70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, float, float);
-__int64 GameRoutine_140fe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, float, float, _QWORD);
-__int64 GameRoutine_145090(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, float, float, float);
-__int64 GameRoutine_1453c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, float, float, float);
 __int64 _ZNK3snd5Voice14getBufferLabelEv(_QWORD);
-__int64 GameRoutine_14e360(_QWORD);
 __int64 _ZN3snd4coef10BiQuadCoef7setTypeEj(_QWORD, _QWORD);
 __int64 _ZN3snd4coef9PeakingEQ12setFrequencyEt(_QWORD, _QWORD);
 __int64 _ZN3snd4coef9PeakingEQ4setQEf(_QWORD, float);
 __int64 _ZN3snd4coef9PeakingEQ7setGainEf(_QWORD, float);
 __int64 _ZNK3snd3fnd10WeakHandle4castINS_16WaveStreamPlayerEEEPT_v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_180bd0(_QWORD);
-__int64 GameRoutine_181620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, long double, _QWORD);
-__int64 GameRoutine_1818d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, long double, _QWORD);
-__int64 GameRoutine_1843e0(_QWORD);
-__int64 GameRoutine_184430(_QWORD, long double);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
@@ -1917,12 +1884,12 @@ __int64 GameHr_167eb0(__int64 a1)
   __int64 RequiredBufferSizeForAuxReverbEii;
   __int64 v4;
 
-  v2 = GameRoutine_14e360(a1);
+  v2 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v2 + 1720);
   RequiredBufferSizeForAuxReverbEii =
       _ZN2nn5audio33GetRequiredBufferSizeForAuxReverbEii_plt(
           *(unsigned int*)(a1 + 196), *(unsigned int*)(a1 + 192));
-  v4 = GameRoutine_14e360(RequiredBufferSizeForAuxReverbEii);
+  v4 = SoundVoiceNX_14e360(RequiredBufferSizeForAuxReverbEii);
   _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v4 + 1720);
   return RequiredBufferSizeForAuxReverbEii;
 }
@@ -1939,7 +1906,7 @@ __n128 GameHr_167f00(__int64 a1, __int64 a2, __int64 a3)
   *(_QWORD*)(a1 + 176) = a2;
   *(_QWORD*)(a1 + 184) = a3;
   *(_WORD*)(a1 + 168) = 1284;
-  v4 = GameRoutine_14e360(a1);
+  v4 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v4 + 1720);
   _ZN2nn5audio19InitializeAuxReverbEPNS0_13AuxReverbTypeEPvmii_plt(
       v3 - 60, *(_QWORD*)(v3 + 12), *(_QWORD*)(v3 + 20),
@@ -1949,7 +1916,7 @@ __n128 GameHr_167f00(__int64 a1, __int64 a2, __int64 a3)
   v5 =
       _ZN2nn5audio22SetAuxReverbParametersEPNS0_13AuxReverbTypeEPKNS0_18ReverbParameterSetE_plt(
           v3 - 60, v3 - 44);
-  v6 = GameRoutine_14e360(v5);
+  v6 = SoundVoiceNX_14e360(v5);
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v6 + 1720);
 }
 
@@ -1959,12 +1926,12 @@ __int64 GameHr_1684b0(__int64 a1)
   __int64 RequiredBufferSizeForAuxI3dl2ReverbEii;
   __int64 v4;
 
-  v2 = GameRoutine_14e360(a1);
+  v2 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v2 + 1720);
   RequiredBufferSizeForAuxI3dl2ReverbEii =
       _ZN2nn5audio38GetRequiredBufferSizeForAuxI3dl2ReverbEii_plt(
           *(unsigned int*)(a1 + 196), *(unsigned int*)(a1 + 192));
-  v4 = GameRoutine_14e360(RequiredBufferSizeForAuxI3dl2ReverbEii);
+  v4 = SoundVoiceNX_14e360(RequiredBufferSizeForAuxI3dl2ReverbEii);
   _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v4 + 1720);
   return RequiredBufferSizeForAuxI3dl2ReverbEii;
 }
@@ -1982,7 +1949,7 @@ __n128 GameHr_168500(__int64 a1, __int64 a2, __int64 a3)
   *(_QWORD*)(a1 + 176) = a2;
   *(_QWORD*)(a1 + 184) = a3;
   *(_WORD*)(a1 + 172) = 1284;
-  v4 = GameRoutine_14e360(a1);
+  v4 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v4 + 1720);
   v5 = v3 - 64;
   _ZN2nn5audio24InitializeAuxI3dl2ReverbEPNS0_18AuxI3dl2ReverbTypeEPvmii_plt(
@@ -1996,7 +1963,7 @@ __n128 GameHr_168500(__int64 a1, __int64 a2, __int64 a3)
   v6 =
       _ZN2nn5audio27SetAuxI3dl2ReverbParametersEPNS0_18AuxI3dl2ReverbTypeEPKNS0_23I3dl2ReverbParameterSetE_plt(
           v5, v3);
-  v7 = GameRoutine_14e360(v6);
+  v7 = SoundVoiceNX_14e360(v6);
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v7 + 1720);
 }
 
@@ -2007,11 +1974,11 @@ __int64 GameHr_168ad0(unsigned int* a1, unsigned int a2)
   __int64 v5;
 
   a1[46] = a2;
-  v3 = GameRoutine_14e360(a1);
+  v3 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v3 + 1720);
   v4 = _ZN2nn5audio32GetRequiredBufferSizeForAuxDelayENS_8TimeSpanEii_plt(
       1000000LL * (int)a1[46], a1[45], a1[44]);
-  v5 = GameRoutine_14e360(v4);
+  v5 = SoundVoiceNX_14e360(v4);
   _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v5 + 1720);
   return v4;
 }
@@ -2028,7 +1995,7 @@ __n128 GameHr_168b30(__int64 a1, __int64 a2, __int64 a3)
   *(_QWORD*)(a1 + 160) = a2;
   *(_QWORD*)(a1 + 168) = a3;
   *(_WORD*)(a1 + 156) = 1284;
-  v4 = GameRoutine_14e360(a1);
+  v4 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v4 + 1720);
   _ZN2nn5audio18InitializeAuxDelayEPNS0_12AuxDelayTypeEPvmNS_8TimeSpanEii_plt(
       v3 - 48, *(_QWORD*)(v3 + 8), *(_QWORD*)(v3 + 16),
@@ -2039,7 +2006,7 @@ __n128 GameHr_168b30(__int64 a1, __int64 a2, __int64 a3)
   v5 =
       _ZN2nn5audio21SetAuxDelayParametersEPNS0_12AuxDelayTypeEPKNS0_17DelayParameterSetE_plt(
           v3 - 48, v3 - 32);
-  v6 = GameRoutine_14e360(v5);
+  v6 = SoundVoiceNX_14e360(v5);
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v6 + 1720);
 }
 
@@ -2050,12 +2017,12 @@ __int64 GameHr_1690f0(unsigned int* a1, unsigned int a2)
   __int64 v5;
 
   a1[48] = a2;
-  v3 = GameRoutine_14e360(a1);
+  v3 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v3 + 1720);
   v4 =
       _ZN2nn5audio39GetRequiredBufferSizeForAuxLightLimiterENS_8TimeSpanEii_plt(
           1000000LL * (int)a1[48], a1[47], a1[46]);
-  v5 = GameRoutine_14e360(v4);
+  v5 = SoundVoiceNX_14e360(v4);
   _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v5 + 1720);
   return v4;
 }
@@ -2072,7 +2039,7 @@ __n128 GameHr_169150(__int64 a1, __int64 a2, __int64 a3)
   *(_QWORD*)(a1 + 168) = a2;
   *(_QWORD*)(a1 + 176) = a3;
   *(_WORD*)(a1 + 164) = 1284;
-  v4 = GameRoutine_14e360(a1);
+  v4 = SoundVoiceNX_14e360(a1);
   _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v4 + 1720);
   _ZN2nn5audio25InitializeAuxLightLimiterEPNS0_19AuxLightLimiterTypeEPvmNS_8TimeSpanEii_plt(
       v3 - 56, *(_QWORD*)(v3 + 8), *(_QWORD*)(v3 + 16),
@@ -2083,7 +2050,7 @@ __n128 GameHr_169150(__int64 a1, __int64 a2, __int64 a3)
   v5 =
       _ZN2nn5audio28SetAuxLightLimiterParametersEPNS0_19AuxLightLimiterTypeEPKNS0_24LightLimiterParameterSetE_plt(
           v3 - 56, v3 - 40);
-  v6 = GameRoutine_14e360(v5);
+  v6 = SoundVoiceNX_14e360(v5);
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v6 + 1720);
 }
 

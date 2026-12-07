@@ -11,7 +11,6 @@ __int64 strlen_plt(_QWORD);
 __int64 sscanf_plt(_QWORD, const char*, ...);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_609260(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_91c600(_QWORD);

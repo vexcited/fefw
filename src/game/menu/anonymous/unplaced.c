@@ -36,19 +36,16 @@ __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 
 __int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_1583b80(_QWORD, _QWORD);
 
 __int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 
 __int64 GameRoutine_60a020(__int64, __int64);
 
-__int64 GameRoutine_717fc0(unsigned __int64*, int);
 
 __int64 GameHr_91bc00(__int64);
 
 __int64 GameHr_91bea0(__int64);
 
-__int64 GameRoutine_94c220(_QWORD);
 
 __int64 GameHr_94cab0(_QWORD);
 

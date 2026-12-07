@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 GameHr_1593b00(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -782,7 +781,7 @@ __int64 HistoryMenuItem_Unknown17(__int64 a1)
   }
 
 LABEL_6:
-  result = GameRoutine_1562cf0(v6, "TypeNone");
+  result = LayoutAccessor_1562cf0(v6, "TypeNone");
   *(_BYTE*)(a1 + 78) = 1;
   return result;
 }
@@ -904,7 +903,7 @@ __int64 HistoryMenuItem_OnDeselect(__int64 a1)
     std___1___shared_weak_count___release_weak(v5);
     v7 = v9;
     if (v9 != nullptr) {
-      return GameRoutine_1562cf0(v7, "TypeNone");
+      return LayoutAccessor_1562cf0(v7, "TypeNone");
     }
     goto LABEL_7;
   }
@@ -912,7 +911,7 @@ __int64 HistoryMenuItem_OnDeselect(__int64 a1)
   LABEL_7:
     v7 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1562cf0(v7, "TypeNone");
+  return LayoutAccessor_1562cf0(v7, "TypeNone");
 }
 
 __int64 game_map_anonymous_HistoryMenuItem_ACall(__int64 a1)

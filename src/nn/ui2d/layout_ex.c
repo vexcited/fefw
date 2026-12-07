@@ -25,8 +25,6 @@ __int64 _Z15GameStub_5768e0m(_QWORD);
 __int64 GameHr_578d60(__int64, __int64);
 __int64 GameHr_579180(__int64);
 __int64 GameHr_57d260(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_57d420(void);
-__int64 GameRoutine_57dd20(_QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_57dd40v(_QWORD);
 __int64 GameHr_57de00(_QWORD, _QWORD, __int64);
 __int64 GameHr_57e010(_QWORD, _QWORD);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 extern __int64 GameData_2265ee0;
-void __attribute__((noreturn)) GameRoutine_60a1d0();
+void __attribute__((noreturn)) String_60a1d0();
 __int64 GameRoutine_651b90(__int64, __int64, __int64, unsigned int);
 
 __int64* GameHr_a542c0(_QWORD*, const char**);
@@ -2284,7 +2284,7 @@ __attribute__((swiftcall)) void task_17d75e0(PSEUDO_X8 x8_, unsigned int a1,
 LABEL_25:
   result = strlen_plt(v32_.v32);
   if (result >= 0xFFFFFFFFFFFFFFF7LL) {
-    GameRoutine_60a1d0();
+    String_60a1d0();
   }
   v28 = result;
   if (result >= 0x17) {

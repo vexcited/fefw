@@ -3,11 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1212820(_QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
-__int64 GameRoutine_6e91b0(_QWORD, _QWORD);
-__int64 GameRoutine_820d50(_QWORD);
-__int64 GameRoutine_996d60(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 (*GameData_2055be0[])();
@@ -72,11 +68,11 @@ __int64 CmdBtlItemMenuItem_IsActive(__int64 a1)
   }
   v8 = *(int*)(a1 + 40);
   if ((_DWORD)v8 == -1) {
-    return GameRoutine_6e91b0(v4, *(_QWORD*)(a1 + 88));
+    return UnitItem_6e91b0(v4, *(_QWORD*)(a1 + 88));
   }
   else {
-    return GameRoutine_6e91b0(*(_QWORD*)(a1 + 88) + 8 * v8 + 828,
-                              *(_QWORD*)(a1 + 88));
+    return UnitItem_6e91b0(*(_QWORD*)(a1 + 88) + 8 * v8 + 828,
+                           *(_QWORD*)(a1 + 88));
   }
 }
 
@@ -550,7 +546,7 @@ bool CmdBtlItemMenuItem_Unknown71(__int64 a1)
     goto LABEL_13;
   }
   v9 = v2;
-  v10 = GameRoutine_996d60(v7, ((v8 >> 4) & 0x3FF) - 1, 1000);
+  v10 = game_996d60(v7, ((v8 >> 4) & 0x3FF) - 1, 1000);
   if (v10 != 0) {
     v11 = *(_QWORD*)(v10 + 40);
     v2 = v9;
@@ -565,7 +561,7 @@ bool CmdBtlItemMenuItem_Unknown71(__int64 a1)
   v2 = v9;
 
 LABEL_14:
-  GameRoutine_6e91b0(v2, v39);
+  UnitItem_6e91b0(v2, v39);
   v12 = *(_QWORD*)(a1 + 88);
   v13 = v12 + 8LL * *(int*)(a1 + 40);
   v18 = (*(_BYTE*)(v13 + 831) & 0x20) == 0 &&
@@ -608,7 +604,7 @@ LABEL_14:
         v25 = *(_DWORD*)(v19 + 8LL * *(int*)(a1 + 40) + 832);
         if ((v25 & 0x3FF0) != 0) {
           v26 = (unsigned __int16*)(v19 + 8LL * *(int*)(a1 + 40) + 828);
-          v27 = GameRoutine_996d60(v24, ((v25 >> 4) & 0x3FF) - 1, 1000);
+          v27 = game_996d60(v24, ((v25 >> 4) & 0x3FF) - 1, 1000);
           if (v27 == 0) {
             v23 = false;
             v20 = v26;
@@ -630,7 +626,7 @@ LABEL_14:
   }
 
 LABEL_36:
-  GameRoutine_6e91b0(v20, v19);
+  UnitItem_6e91b0(v20, v19);
   v29 = *(_QWORD*)(a1 + 88) + 8LL * *(int*)(a1 + 40);
   v30 = *(unsigned __int16*)(v29 + 828);
   if (*(_WORD*)(v29 + 828) == 0 ||
@@ -643,7 +639,7 @@ LABEL_36:
     v34 = false;
   }
   else {
-    v36 = GameRoutine_820d50(15);
+    v36 = game_820d50(15);
     v34 = game_GameModeData_instance_ == 0 ||
           (v37 = game_GameVariableTable_Find(
                *(_QWORD*)(game_GameModeData_instance_ + 48), v36)) == 0 ||

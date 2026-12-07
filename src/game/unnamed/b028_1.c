@@ -1431,7 +1431,6 @@ __int64 nn_g3d_5ea2c0(_QWORD, _QWORD);
 __int64 GameHr_5f1260(_QWORD);
 __int64 GameHr_5f1350(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5f1460(_QWORD, _QWORD);
-__int64 GameRoutine_5f1840(_QWORD, _QWORD);
 void __attribute__((noreturn)) _ZNSt3__125__throw_bad_function_callB8nn210108Ev(
     long double, long double, long double, long double, long double,
     long double, long double, long double);
@@ -1440,9 +1439,6 @@ __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
-__int64 GameRoutine_a6e090(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a6e180(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a6e270(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_a6e090(_QWORD*, __int64, __int64);
 __int64 GameHr_a6e180(_QWORD*, __int64, __int64);
 __int64 GameHr_a6e270(_QWORD*, __int64, __int64);

@@ -31,7 +31,6 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_RelianceCheck_unknown_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern char GameData_2166cf2;
-unsigned int GameRoutine_195b260(__int64, unsigned __int8, int);
 __int64 ProcDivinationSeq_1964870(__int64 a1);
 __int64 ProcDivinationSeq_1964a60(__int64 a1, char a2);
 __int64 ProcDivinationSeq_1964e60(__int64 a1);

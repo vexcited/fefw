@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_9baec0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_map_anonymous_Impl_vtable[])();
@@ -24,7 +23,6 @@ _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_trai
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameHr_8151a0(__int64*, __int64, unsigned int);
-__int64 GameRoutine_818500(float*, unsigned int*, __int64, _DWORD**);
 __int64 ObjectBuildCreate_c21540(__int64, int, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

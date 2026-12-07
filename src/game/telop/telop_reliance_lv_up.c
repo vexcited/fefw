@@ -4,7 +4,6 @@
 
 __int64 GameHr_1378190(__int64, __int64);
 __int64 GameHr_162aea0(_QWORD, _QWORD);
-__int64 GameRoutine_8679c0(_QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);

@@ -4,7 +4,6 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_1a006e0(__int64, __int64, __int64*, __int64*, float);
 __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock();
 extern __int64 game_script_hub_g_frame_counter;

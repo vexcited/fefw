@@ -98,8 +98,6 @@ extern __int64 ui_Manager_instance_;
 float fmodf_plt(float, float);
 int sprintf_plt(__int64, const char*, ...);
 unsigned __int64 strlen_plt(const char*);
-void GameRoutine_1a006e0(__int64, __int64, __int64*, __int64*, float);
-void GameRoutine_1a00ae0(__int64, __int64, int);
 void GameRoutine_1a010e0(__int64*);
 void GameRoutine_1a01280(__int64*);
 void __attribute__((noreturn)) GameRoutine_60a210_alt2();
@@ -16434,8 +16432,8 @@ LABEL_558:
         if (v566 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v566 + 16), 1u,
                                     memory_order_relaxed);
-          GameRoutine_1a006e0(v3, (__int64)v591, (__int64*)(v3 + 176),
-                              (__int64*)(v3 + 152), *(float*)(v3 + 208)),
+          GameHr_1a006e0(v3, (__int64)v591, (__int64*)(v3 + 176),
+                         (__int64*)(v3 + 152), *(float*)(v3 + 208)),
               v115 = COERCE_AS(__typeof__(v115),
                                PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
               v137 = COERCE_AS(__typeof__(v137),
@@ -16503,8 +16501,8 @@ LABEL_558:
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
         }
         else {
-          GameRoutine_1a006e0(v3, (__int64)v591, (__int64*)(v3 + 176),
-                              (__int64*)(v3 + 152), *(float*)(v3 + 208)),
+          GameHr_1a006e0(v3, (__int64)v591, (__int64*)(v3 + 176),
+                         (__int64*)(v3 + 152), *(float*)(v3 + 208)),
               v115 = COERCE_AS(__typeof__(v115),
                                PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
               v137 = COERCE_AS(__typeof__(v137),
@@ -16544,7 +16542,7 @@ LABEL_558:
         if (v567 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v567 + 16), 1u,
                                     memory_order_relaxed);
-          GameRoutine_1a00ae0(v3, (__int64)v590, 0),
+          GameHr_1a00ae0(v3, (__int64)v590, 0),
               v115 = COERCE_AS(__typeof__(v115),
                                PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
               v137 = COERCE_AS(__typeof__(v137),
@@ -16612,7 +16610,7 @@ LABEL_558:
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
         }
         else {
-          GameRoutine_1a00ae0(v3, (__int64)v590, 0),
+          GameHr_1a00ae0(v3, (__int64)v590, 0),
               v115 = COERCE_AS(__typeof__(v115),
                                PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
               v137 = COERCE_AS(__typeof__(v137),

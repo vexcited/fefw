@@ -38,7 +38,6 @@ extern __int128 GameData_1a83090;
 extern __int64* GameData_2130ea0;
 extern __int64* GameData_21318e8;
 extern __int64* GameData_21318f8;
-float32x4_t GameRoutine_56d270(float32x4_t*);
 __int64* Alignment_56ce20(__int64 a1, float32x4_t* a2, float a3, float a4,
                           float a5, float a6, float a7, float a8);
 void Alignment_56d3e0(float32x4_t* a1, float* a2, float* a3, float32x4_t* a4);
@@ -3026,7 +3025,7 @@ void Alignment_56dd00(float32x4_t* a1, float* a2, float* a3, float32x4_t* a4)
               v108 = v110 * 0x1.0000000000000p-1f;
             }
           }
-          v112 = GameRoutine_56d270(a1),
+          v112 = nn_ui2d_56d270(a1),
           v118 =
               COERCE_AS(__typeof__(v118), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v119 =
@@ -3191,7 +3190,7 @@ void Alignment_56dd00(float32x4_t* a1, float* a2, float* a3, float32x4_t* a4)
           }
         }
       LABEL_19:
-        v18 = GameRoutine_56d270(a1),
+        v18 = nn_ui2d_56d270(a1),
         v118 = COERCE_AS(__typeof__(v118), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v119 = COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(__n128, "v2", "=w")),
         v154 = COERCE_AS(__typeof__(v154), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -3385,7 +3384,7 @@ void Alignment_56dd00(float32x4_t* a1, float* a2, float* a3, float32x4_t* a4)
             v60 = (v57 >> 2) & 3;
             if (v60 == 1) {
             LABEL_45:
-              v61 = GameRoutine_56d270(a1),
+              v61 = nn_ui2d_56d270(a1),
               v118 = COERCE_AS(__typeof__(v118),
                                PSEUDO_REGISTER(__n128, "v1", "=w")),
               v119 = COERCE_AS(__typeof__(v119),
@@ -3586,7 +3585,7 @@ void Alignment_56dd00(float32x4_t* a1, float* a2, float* a3, float32x4_t* a4)
     goto LABEL_17;
   }
 LABEL_116:
-  v146 = GameRoutine_56d270(a1),
+  v146 = nn_ui2d_56d270(a1),
   v118 = COERCE_AS(__typeof__(v118), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v119 = COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v154 = COERCE_AS(__typeof__(v154), PSEUDO_REGISTER(__n128, "v1", "=w")),

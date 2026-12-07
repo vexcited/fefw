@@ -31,7 +31,6 @@ extern __int64 (*gfxa_TranslucencySetting_vtable[])();
 extern __int64* GameData_212e548[27];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-float GameRoutine_652ba0(float32x4_t*, float, float);
 float exp2f(float);
 float tanf(float);
 void TranslucencySetting_Destructor(__int64);

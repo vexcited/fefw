@@ -5,8 +5,6 @@
 _QWORD**
 _ZNK3wld6search12ModuleFinderINS0_15MapObjectModuleEEclERKS3_PKNS0_4NodeE(
     _QWORD** result, __int64, _QWORD*);
-_QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
-                            __int64*);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);
@@ -17,7 +15,6 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_7a88a0(__int64*);
 __int64 MapObjectModule_a7d120(__int64 result);
 __int64 SceneManager_138c000(_QWORD*, __int64*, __int64, __int64*);
 __int64 SceneManager_138c360(_QWORD*, __int64*, __int64*, __int64*);
@@ -56,7 +53,6 @@ extern __int64 GameData_212e1c0;
 extern __int64 GameData_2131338[2];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_1400780(_QWORD*, float*, float);
 void GameHr_19513c0(unsigned __int8*);
 void game_195ab40(__int64, __int64);
 void SceneCharacterMovement_1417e70(__int64, char, __n128);
@@ -80,8 +76,8 @@ __n128 game_facility_PerchSceneDiff_Initialize_lambda3_Invoke_alt1(
     __int64
         a8) __asm__("game_facility_PerchSceneDiff_Initialize_lambda3_Invoke");
 void game_facility_PerchSceneDiff_Initialize_lambda4_Invoke(__int64 a1);
-__int64 GameRoutine_1400780_alt1(_QWORD*, __int64,
-                                 float) __asm__("GameRoutine_1400780");
+__int64 GameRoutine_1400780_alt1(_QWORD*, __int64, float) __asm__(
+    "game_facility_SceneCharacterLookAt_ReserveResetOnRelocate");
 __int64 GameRoutine_1a09ce0_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"

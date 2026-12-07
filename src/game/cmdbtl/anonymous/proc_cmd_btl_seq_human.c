@@ -2,9 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_657a50(_QWORD, _QWORD);
-__int64 GameRoutine_e9b830(_QWORD, _QWORD);
-__int64 GameRoutine_f82bc0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern _QWORD GameData_1b01768[4];

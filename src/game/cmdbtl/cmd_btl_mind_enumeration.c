@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_edb440(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_cmdbtl_CmdBtlMindEnumeration_vtable[])();
@@ -49,7 +48,6 @@ __int64 CmdBtlParty_e774a0(__int64, __int64*);
 __int64 GameHr_790080(__int64);
 __int64 GameRoutine_ea60e0_alt1(__int64*, __int64,
                                 long double) __asm__("GameHr_ea60e0");
-__int64 GameRoutine_ea6580(__int64 result, int*, __int64, char, __n128);
 __int64 GameHr_ed7c40(__int64, __int64*);
 __int64 MindBtlInfo_Destructor_alt1(_QWORD*) __asm__("MindBtlInfo_Destructor");
 __int64 Unit_6cbdc0(__int64, _DWORD*, unsigned __int16*, int);

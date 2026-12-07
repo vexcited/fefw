@@ -2,8 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17fca10(_QWORD, float, float, float, float, float, float);
-__int64 GameRoutine_17fcb90(_QWORD, float, float, float, float, float, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -13,7 +11,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
 extern __int64* game_g_frame_clock_ptr[3];
 extern unsigned int GameData_1c0b528[3];
-float GameRoutine_17fb700(_QWORD, _QWORD);
 float task_618640(_QWORD, double, float);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);

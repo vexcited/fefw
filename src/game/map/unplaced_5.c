@@ -8,7 +8,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_ali
     _QWORD*, __int64, unsigned __int64);
 _QWORD* Image_72b6c0(_QWORD*);
 _WORD* GameHr_6d7b80(__int64);
-__attribute__((swiftcall)) void GameRoutine_1140e80(PSEUDO_X8, _DWORD*);
+__attribute__((swiftcall)) void game_map_1140e80(PSEUDO_X8, _DWORD*);
 __attribute__((swiftcall)) void
 game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8, __int64(__fastcall*)());
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1520(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_hub_ObjectControllerDngBanquet_vtable[])();
@@ -46,7 +45,7 @@ _QWORD* ObjectControllerDngBanquet_Destructor(_QWORD* result)
   v1 = (_DWORD*)result[3];
   if (*(_QWORD*)v1 != 0 && *(_DWORD*)(*(_QWORD*)v1 + 16LL) == v1[2]) {
     v2 = result;
-    GameRoutine_14a1520(result + 3, 1);
+    GameHr_14a1520(result + 3, 1);
     result = v2;
   }
   v3 = result[4];

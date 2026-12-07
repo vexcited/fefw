@@ -5,7 +5,6 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-_QWORD* GameRoutine_e95140(_QWORD*);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 __int64 game_menu_BasicMenu_Unknown96(_QWORD);
@@ -65,7 +64,7 @@ void TalkCommandMenu_DeletingDestructor_e98020(__int64 a1);
 _QWORD* TalkCommandMenu_Destructor(__int64 a1)
 {
   game_menu_BasicMenu_Destroy_BasicMenu(a1);
-  return GameRoutine_e95140((_QWORD*)(a1 + 1072));
+  return GmapTalkCommandMenu_e95140((_QWORD*)(a1 + 1072));
 }
 
 void TalkCommandMenu_DeletingDestructor(__int64 a1)

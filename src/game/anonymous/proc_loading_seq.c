@@ -30,9 +30,9 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_ali
 _QWORD* TutorialFile_97ffe0(__int64);
 _QWORD* TutorialFile_980100(__int64);
 _QWORD* ui_LayoutAccessor_Setup_155dda0(__int64*, __int64*);
-__attribute__((swiftcall)) void GameRoutine_1366bd0(PSEUDO_X8, __int64, __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_97f5e0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
+                                             __int64);
+__attribute__((swiftcall)) void TutorialFile_97f5e0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
     PSEUDO_X8, __int64*, _QWORD*);
@@ -42,10 +42,8 @@ __attribute__((swiftcall)) void TutorialFile_97fb60(PSEUDO_X8, __int64);
 __int64* GameHr_112cc60(__int64* result, unsigned __int8*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 EmbeddedImage_1889d00(__int64, __int64);
-__int64 GameRoutine_1841930(__int64, __int64, __int64);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_9b80e0(__int64 result);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -1297,7 +1295,7 @@ __int64 ProcLoadingSeq_9b9b60()
   GameData_21f7e80 = 0;
   GameData_21f7e98 = 0;
   GameData_21f7ea8 = 0;
-  GameData_21f7eb0 = (__int64)GameRoutine_9b80e0;
+  GameData_21f7eb0 = (__int64)ProcLoadingSeq_9b80e0;
   GameData_21f7eb8 = 0;
   GameData_21f7ec0 = 0;
   GameData_21f7ea0 = 14;

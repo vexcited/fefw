@@ -50,7 +50,6 @@ __int64 GameHr_6b50a0(_QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
         _QWORD);
-__int64 GameRoutine_6b7f00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj4ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
@@ -66,24 +65,15 @@ __int64
         _QWORD, _QWORD);
 __int64 GameStringReads_c3d730(_QWORD, _QWORD);
 __int64 GameHr_c43a90(_QWORD);
-__int64 GameRoutine_c46bf0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEm(
         _QWORD, _QWORD);
-__int64 GameRoutine_c47290(_QWORD);
 void __attribute__((noreturn)) GameRoutine_c47570(_QWORD);
-__int64 GameRoutine_c475a0(_QWORD, _QWORD);
-__int64 GameRoutine_c477c0(_QWORD);
 __int64 world_c47a00(_QWORD, _QWORD);
-__int64 GameRoutine_c47c80(_QWORD, _QWORD);
-__int64 GameRoutine_c47f40(_QWORD, _QWORD);
-__int64 GameRoutine_c48320(_QWORD, _QWORD);
-__int64 GameRoutine_c48550(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_c601e0(_QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj37EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
-__int64 GameRoutine_caed40(_QWORD*, __int64);
 __attribute__((swiftcall)) void
 _ZN3snd4playEPKcS1_RKNS_4FadeEiiiff(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD,
                                     _QWORD, _QWORD, double, float);

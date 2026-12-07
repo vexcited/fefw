@@ -8,7 +8,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 GameReliance_Destructor(_QWORD* a1);
 __int64 GameReliance_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "GameReliance_DeletingDestructor");
-_QWORD* GameRoutine_89d820(float*, unsigned __int64*, __int64, __int64**);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
@@ -20,8 +19,6 @@ __int64 GameHr_68c910(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_818500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8e33a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);

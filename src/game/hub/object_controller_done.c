@@ -2,15 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_80a5b0(_QWORD, _QWORD);
 __int64 game_989ea0(_QWORD, _QWORD, __int64);
 __int64 GameRoutine_a7d640(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_dbc1e0(_QWORD, _QWORD);
-__int64 GameRoutine_dbc2c0(_QWORD, _QWORD);
-__int64 GameRoutine_dfc1e0(_QWORD);
 __int64 HubObjectNatives_dfcc60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dfcd80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dfd100(_QWORD, _QWORD);
 __int64 GameHr_e1be10(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1a8a12f;
 extern __int64 GameData_212c6a0[3];
@@ -74,9 +69,9 @@ __int64 ObjectControllerDone_Unknown6(__int64 a1)
   }
   if (v5 != 0) {
   LABEL_13:
-    *(_DWORD*)(GameRoutine_dbc2c0(*v2, *(_QWORD*)(a1 + 8)) + 12) = 1;
-    GameRoutine_dfcd80(*(_QWORD*)(a1 + 8), "Done", 4);
-    result = GameRoutine_dfc1e0(*(_QWORD*)(a1 + 8));
+    *(_DWORD*)(GameHr_dbc2c0(*v2, *(_QWORD*)(a1 + 8)) + 12) = 1;
+    Object_dfcd80(*(_QWORD*)(a1 + 8), "Done", 4);
+    result = game_hub_dfc1e0(*(_QWORD*)(a1 + 8));
     if (result != 0) {
       result = GameRoutine_a7d640(result, &GameData_1a8a12f, 3, 0);
     }
@@ -85,9 +80,9 @@ __int64 ObjectControllerDone_Unknown6(__int64 a1)
   }
 
 LABEL_16:
-  *(_DWORD*)(GameRoutine_dbc2c0(*v2, *(_QWORD*)(a1 + 8)) + 12) = 0;
-  GameRoutine_dfcd80(*(_QWORD*)(a1 + 8), "Idle", 4);
-  result = GameRoutine_dfc1e0(*(_QWORD*)(a1 + 8));
+  *(_DWORD*)(GameHr_dbc2c0(*v2, *(_QWORD*)(a1 + 8)) + 12) = 0;
+  Object_dfcd80(*(_QWORD*)(a1 + 8), "Idle", 4);
+  result = game_hub_dfc1e0(*(_QWORD*)(a1 + 8));
   if (result != 0) {
     result = GameRoutine_a7d640(result, &GameData_1a8a12f, 3, 1);
   }
@@ -179,11 +174,11 @@ __int64 ObjectControllerDone_ec04c0(__int64 a1)
     if (v4 == v5) {
     LABEL_6:
       if (*(_BYTE*)(a1 + 17) != 0) {
-        *(_DWORD*)(GameRoutine_dbc2c0(*(_QWORD*)GameData_212c6a0[0],
-                                      *(_QWORD*)(a1 + 8)) +
+        *(_DWORD*)(GameHr_dbc2c0(*(_QWORD*)GameData_212c6a0[0],
+                                 *(_QWORD*)(a1 + 8)) +
                    12) = 0;
-        GameRoutine_dfcd80(*(_QWORD*)(a1 + 8), "Idle", 4);
-        result = GameRoutine_dfc1e0(*(_QWORD*)(a1 + 8));
+        Object_dfcd80(*(_QWORD*)(a1 + 8), "Idle", 4);
+        result = game_hub_dfc1e0(*(_QWORD*)(a1 + 8));
         if (result != 0) {
           result = GameRoutine_a7d640(result, &GameData_1a8a12f, 3, 1);
         }
@@ -235,7 +230,7 @@ __int64 ObjectControllerDone_ec05a0(__int64 a1)
     }
   LABEL_8:
     HubObjectNatives_dfcc60(v4, "Done", 4);
-    result = GameRoutine_dbc2c0(*v2, *(_QWORD*)(a1 + 8));
+    result = GameHr_dbc2c0(*v2, *(_QWORD*)(a1 + 8));
     *(_DWORD*)(result + 12) = 1;
   }
   return result;

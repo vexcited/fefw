@@ -57,8 +57,6 @@ __int64* FloatingHelp_18af120(_QWORD*, __int64*);
 __int64 Dir_70df40(_QWORD, _QWORD);
 __int64 Dir_70e760(_QWORD, _QWORD);
 __int64 GameCalendar_12da840(_QWORD);
-__int64 GameRoutine_12d9500(_QWORD);
-__int64 GameRoutine_12d9a60(_QWORD);
 __int64 GameHr_12da100(_QWORD, long double);
 __int64 GameHr_12da200(_QWORD, long double);
 __int64 GameHr_12da4a0(_QWORD, long double);
@@ -73,15 +71,10 @@ __int64 GameHr_156d580(_QWORD);
 __int64 game_gameui_1585290(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_1595d90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_171ab70(_QWORD);
-__int64 GameRoutine_171b290(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 FloatingHelp_18af980(__int64, __int64*);
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_197cfe0(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_67ed20(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ffd760(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155e830_alt1(_QWORD,
                                     _QWORD) __asm__("LayoutAccessor_155e830");
@@ -181,9 +174,10 @@ __int64 GameRoutine_1585290_alt1(__int64*, __int64,
                                  __int64) __asm__("game_gameui_1585290");
 __int64 GameRoutine_171ab70_alt1(__int64) __asm__("game_gameui_171ab70");
 __int64 GameRoutine_171b290_alt1(_DWORD*, __int64, char*, const char*, char,
-                                 char) __asm__("GameRoutine_171b290");
-__int64 GameRoutine_197cfe0_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_197cfe0");
+                                 char) __asm__("game_gameui_anonymous_171b290");
+__int64
+GameRoutine_197cfe0_alt1(__int64,
+                         __int64) __asm__("game_facility_anonymous_197cfe0");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");

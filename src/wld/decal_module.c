@@ -4,9 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a70a20(__int64, __int64, __int64, __int64, __int64,
-                           __int64);
-__int64 GameRoutine_a70ec0(__int64 result, unsigned __int64);
 __int64 llvm_libcxx_21_libcxx_include___vector_b362c0(_QWORD, _QWORD, _QWORD,
                                                       _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_b36540(_QWORD, _QWORD);

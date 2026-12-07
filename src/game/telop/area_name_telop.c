@@ -5,8 +5,6 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1386f80(_QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPriority(_QWORD, _QWORD);
 extern __int64 (*GameData_20c2a50[])();
@@ -65,7 +63,7 @@ bool AreaNameTelop_1782140(__int64 a1)
 __int64 AreaNameTelop_Unknown33(__int64 a1)
 {
   ui_LayoutAccessor_SetPriority(a1 + 168, 80);
-  return GameRoutine_155e830(a1 + 168, 0);
+  return LayoutAccessor_155e830(a1 + 168, 0);
 }
 
 __int64 AreaNameTelop_Destructor(__int64 a1)
@@ -91,7 +89,7 @@ __int64 AreaNameTelop_Destructor(__int64 a1)
   if (GameData_2263c30 == a1) {
     GameData_2263c30 = 0;
   }
-  return GameRoutine_1386f80(a1);
+  return TelopReliance_1386f80(a1);
 }
 
 __int64 AreaNameTelop_DeletingDestructor(__int64 a1)
@@ -117,7 +115,7 @@ __int64 AreaNameTelop_DeletingDestructor(__int64 a1)
   if (GameData_2263c30 == a1) {
     GameData_2263c30 = 0;
   }
-  GameRoutine_1386f80(a1);
+  TelopReliance_1386f80(a1);
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v5 = 56;

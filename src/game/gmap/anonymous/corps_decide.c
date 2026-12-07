@@ -4,7 +4,6 @@
 
 __int64 game_gmap_GmapCorpsMenu_SetPoolTab(__int64 result, char, char);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1787b80(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
@@ -461,7 +460,7 @@ __int64 CorpsDecide_Unknown157(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20b3420, 0);
-  return GameRoutine_1787b80(v1);
+  return MultiMenuSequence_1787b80(v1);
 }
 
 __int64 CorpsDecide_Unknown158(__int64 a1)

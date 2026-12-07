@@ -3,8 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 WaitRelease_cfa2a0(_QWORD);
-__int64 GameRoutine_d42740(void);
-__int64 GameRoutine_df6260(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_hub_CharacterBehaviorStack_StackMove_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

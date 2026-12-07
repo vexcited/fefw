@@ -8,10 +8,7 @@ __attribute__((swiftcall)) void
         PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_telop_1760e40(__int64, unsigned int);
 __int64 game_telop_1762890(__int64, unsigned int);
-__int64 GameRoutine_1889ae0(_QWORD, _QWORD);
-__int64 GameRoutine_188ab20(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_6ed030(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64* msg_MessageManager_instance__ptr[2];

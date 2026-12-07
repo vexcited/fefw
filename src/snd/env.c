@@ -30,7 +30,6 @@ extern __int64* snd_g_memory_ptr[2];
 extern __int64 GameData_212e2d8;
 float snd_fnd_calcDistanceTo(float*, float*);
 float snd_fnd_calcDistance_fec30(float, float, float, float, float, float);
-void GameRoutine_de920(__int64, __int64);
 void __attribute__((noreturn)) snd_a36650();
 void snd_Fade_Fade_10c830(__int64, float);
 void Env_de340(__int64 a1, __int64 a2);
@@ -428,7 +427,7 @@ void Env_de340(__int64 a1, __int64 a2)
         *(float*)(a1 + 380) = v53;
         *(float*)(a1 + 384) = v50;
         *(_BYTE*)(a2 + 57) = 0;
-        GameRoutine_de920(a1, a2);
+        Env_de920(a1, a2);
       }
     }
   }

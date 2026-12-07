@@ -9,8 +9,6 @@ extern __int64 (*gfx_render_Object_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* InstanceObject_Destructor_alt1(_QWORD* result) __asm__(
     "InstanceObject_Destructor");
-__int64 GameRoutine_c00420(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
 __int64 InstanceObject_c00180_alt1(_QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD) __asm__("InstanceObject_c00180");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);

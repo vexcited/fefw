@@ -17,7 +17,6 @@ void gfx_render_b3aee0(float32x4_t*);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_a867a0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -28,11 +27,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcCharaMakeSeq_Destructor_alt1(__int64 a1) __asm__(
     "ProcCharaMakeSeq_Destructor");
 __int64 CharacterAppearance_10735d0(_QWORD);
-__int64 GameRoutine_1072580(_QWORD, _QWORD);
 __int64 GameHr_10784f0(_QWORD, _QWORD, _QWORD);
 __int64 CharacterAnimator_1079580(_QWORD, _QWORD, float, float, float);
 __int64 CharacterBuilder_107e140(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_10e8690(_QWORD);
 __int64 game_120f4c0(_QWORD, _QWORD);
 __int64 game_menu_162c2a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -349,7 +346,7 @@ __int64 game_anonymous_ProcCharaMakeSeq_CreateCharacter(__int64 a1)
   CharacterAppearance_10735d0(v9 + 3);
   v22_.v22 = v10;
   v22_.v23 = v11;
-  GameRoutine_1072580(v10, v21);
+  game_character_CharacterAppearance_Setup(v10, v21);
   v12 = GameHr_10784f0(&v22_.v22, 0, v19_.v19);
   v13 = v22_.v23;
   *(_QWORD*)(a1 + 240) = v12;
@@ -391,7 +388,7 @@ LABEL_4:
   CharacterAppearance_10735d0(v14 + 3);
   v22_.v22 = v15;
   v22_.v23 = v16;
-  GameRoutine_1072580(v15, v21);
+  game_character_CharacterAppearance_Setup(v15, v21);
   v17 = GameHr_10784f0(&v22_.v22, 0, v19_.v19);
   v18 = v22_.v23;
   *(_QWORD*)(a1 + 256) = v17;
@@ -740,11 +737,11 @@ __int64 ProcCharaMakeSeq_97c900(__int64 result)
   v1 = (_QWORD*)(result + 240);
   v2 = result;
   if (*(_QWORD*)(result + 240) != 0) {
-    result = GameRoutine_a867a0(result + 240);
+    result = GameHr_a867a0(result + 240);
     *v1 = 0;
   }
   if (*(_QWORD*)(v2 + 256) != 0) {
-    result = GameRoutine_a867a0(v2 + 256);
+    result = GameHr_a867a0(v2 + 256);
     *(_QWORD*)(v2 + 256) = 0;
   }
   return result;

@@ -59,7 +59,6 @@ unsigned __int64 HubEventNatives_d67180(__int64 a1, __int64 a2);
 _QWORD* HubEventNatives_d675c0(__int64 a1);
 _QWORD* HubEventNatives_d67df0(__int64 a1, __int64 a2);
 __int64 GameHr_e224c0(_QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_e24420(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_66cc20(_QWORD, _QWORD);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 GameData_220fd08;
@@ -83,8 +82,6 @@ __int64* HandlePtr_d5bf40_alt1(__int64* result, __int64,
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_cacc00(__int64 result);
 __int64 GameHr_cae2c0(__int64, __int64*);
-__int64 GameRoutine_dbec20(__int64, __int64, __int64, char);
-__int64 GameRoutine_e22300(__int64, __int64, __int64*);
 __int64 GameHr_f71d40(__int64, __int64, __int64);
 __int64 GameHr_f72090(__int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);

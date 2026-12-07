@@ -12,7 +12,6 @@ __int64 spine_MathUtil_sinDeg(float);
 __int64 spine_Skeleton_getScaleY(__int64);
 extern int* GameData_21327b0[2];
 extern int* GameData_21327b8;
-float GameRoutine_19f40(float);
 float spine_MathUtil_abs(float result);
 float spine_MathUtil_atan2(_QWORD, float, float);
 float spine_Skeleton_getScaleX(_QWORD);

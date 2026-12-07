@@ -137,7 +137,6 @@ void game_113de80(_QWORD* a1, __int64 a2, __int64** a3);
 __int64 game_1204820(__int64 a1, int a2, __int64 a3, __int64 a4);
 __int64 game_13602c0(__int64 a1);
 __int64 Trick_7d5160(__int64, char);
-void GameRoutine_7aa840(_BYTE*, __int64);
 __int64 GameHr_747a00(__int64, __int64, __int64, __int64, char);
 __int64 game_11f51f0(__int64, int, int);
 __int64 game_Unit_GetParam(__int64, __int64, __int64);
@@ -473,7 +472,7 @@ LABEL_43:
     v46 = *(_BYTE**)(v44 + 856);
     __asm__ volatile("" ::"r"(v46));
   }
-  GameRoutine_7aa840(v46, v35);
+  GameHr_7aa840(v46, v35);
   result = v36;
   {
     v47 = *GameData_21309c8[0];

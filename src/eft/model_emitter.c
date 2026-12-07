@@ -3,12 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void memory_a6e580(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_14a5a10(_QWORD*, __int64);
-__int64 GameRoutine_14a5be0(__int64*);
 __int64 GameHr_5e5f00(_QWORD);
-__int64 GameRoutine_a61a80(_QWORD, _QWORD);
-__int64 GameRoutine_a6ca80(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a70a20(_QWORD, _QWORD);
 __int64 GameHr_ad7390(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);

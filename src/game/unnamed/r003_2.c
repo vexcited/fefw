@@ -29,10 +29,6 @@ __int64 game_adc400(_QWORD, unsigned long long, unsigned long long,
                     unsigned long long, unsigned long long, __int64, __int64*,
                     __int64);
 __int64 GameHr_c43a90(_QWORD);
-__int64 GameRoutine_c45e30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c46080(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c477c0(_QWORD);
-__int64 GameRoutine_c4c940(_QWORD, _QWORD);
 __int64 GameHr_d6fa80(_QWORD, _QWORD);
 __int64 GameHr_d859a0(_QWORD);
 __int64

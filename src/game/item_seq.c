@@ -20,7 +20,6 @@ __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 strlen(_QWORD);
-__int64** GameRoutine_8aef60(__int64, unsigned __int16*);
 bool game_8ae640(__int64*, __int64, char);
 extern _UNKNOWN GameData_21f18e8;
 extern __int64 (*GameData_1fa8d20[])();
@@ -663,7 +662,7 @@ __int64** game_ItemSeq_GainBind_lambda0_Invoke_8b3c90(__int64** result,
       (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * *a2) +
                  337LL) &
        2) != 0) {
-    return GameRoutine_8aef60((__int64)result[1], a2);
+    return game_8aef60((__int64)result[1], a2);
   }
   return result;
 }

@@ -89,7 +89,6 @@ __int64 game_menu_UnitTroopListMenu_UpdatePage_lambda0_Invoke(__int64 a1,
                                                               __int64 a2);
 bool game_menu_UnitTroopListMenu_ApplyChangeUnit_lambda0_Invoke(__int64 a1,
                                                                 __int64 a2);
-__int64 GameRoutine_17932c0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_682660(_QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");

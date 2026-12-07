@@ -20,10 +20,7 @@ _DWORD** game_map_MapPanelSortie_UpdateSortie_lambda1_Invoke(_DWORD** result,
 _QWORD* MapPanelSortie_fa4540_alt1(_QWORD* a1,
                                    _QWORD* a2) __asm__("MapPanelSortie_fa4540");
 __attribute__((swiftcall)) void game_fcb000(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_73bb40(__int64);
-__int64 GameRoutine_fa3d40(__int64**, __int64);
-__int64 GameRoutine_fa3d40_alt1(__int64***,
-                                __int64) __asm__("GameRoutine_fa3d40");
+__int64 GameRoutine_fa3d40_alt1(__int64***, __int64) __asm__("game_map_fa3d40");
 __int64 PrimitiveDrawStack_f51430(__int64 result, __int64);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -46,8 +43,6 @@ extern __int64 GameData_212d020[5];
 extern __int64 GameData_21ca310;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float32x4_t* game_map_f54fe0(float32x4_t* result);
-float32x4_t* GameRoutine_fcabb0(__int64, float32x4_t*, int, char, char,
-                                unsigned __int64*, unsigned __int64*);
 float32x4_t* game_fcb290(__int64, float32x4_t*, int, int, int, int,
                          unsigned __int64*, unsigned __int64*);
 void game_map_MapDrawConst_AddCellPlaneMask(__int64, float32x4_t*, int, int,

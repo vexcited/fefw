@@ -11,8 +11,6 @@ __attribute__((swiftcall)) void DungeonController_f5f960(PSEUDO_X8);
 __int64** GameHr_14a1940(__int64** result, float);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_14a17c0(__int64*, float32x4_t);
-__int64 GameRoutine_14a1b00(__int64*, float);
-__int64 GameRoutine_14a3920(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_hub_fa1b40(float*, float);
 __int64 memmove(_QWORD, _QWORD, _QWORD);

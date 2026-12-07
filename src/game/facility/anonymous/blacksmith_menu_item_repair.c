@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_120d470(_QWORD);
-__int64 GameRoutine_120d600(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 Util_1581060(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_1873410(_QWORD*);
@@ -12,7 +11,6 @@ __int64 GameHr_1a06cc0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
         _QWORD, _QWORD);
-__int64 GameRoutine_80e330(_QWORD, _QWORD);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 game_Unit_Unknown6c4610(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);

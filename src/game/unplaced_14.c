@@ -107,14 +107,12 @@ __int64 GameHr_17b8bd0(__int64 result);
 __int64 GameHr_7e74e0(__int64);
 __int64 GameHr_1035980(__int64 result, __int64);
 __int64 game_111c720(unsigned __int8*);
-__int64 GameRoutine_14a1520(__int64*, char);
 __int64 GameHr_1553130(__int64 result);
 __int64 ui_155f760(__int64, __int64, const char*);
 __int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
                        float);
 __int64 game_gameui_158ebe0(__int64*, _DWORD*, __int64, __int64);
 __int64 game_gameui_1593d90(__int64*, __int64);
-__int64 GameRoutine_1597ab0(__int64, unsigned int, const char*, __int64, char);
 __int64 GameRoutine_1679910(__int64);
 __int64 _Z16GameStub_1691750v();
 __int64 GameHr_1691760();
@@ -241,7 +239,6 @@ __int64 _Z16GameStub_1696010v();
 __int64 game_17358f0(__int64*, float);
 __int64 GameHr_1797a90();
 __int64 GameHr_1797d30();
-__int64 GameRoutine_179fd30(__int64);
 __int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj67EEEED2B8nn210108Ev(
     __int64 result);
 __int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj68EEEED2B8nn210108Ev(
@@ -340,8 +337,6 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameHr_576600(__int64, const char*);
 __int64 GameHr_88cee0(__int64);
-__int64 GameRoutine_ffc660(unsigned int, const char*);
-__int64 GameRoutine_ffccc0(int, __int64);
 __int64 GmapUIDef_1653cd0(__int64, __int64, char);
 __int64 Impl_13261c0(__int64);
 __int64 Impl_1326420(__int64);
@@ -420,7 +415,6 @@ __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 bool GameHr_6fc380(__int64);
 bool game_1864e60_alt1(__int64, __int64) __asm__("game_1864e60");
 bool game_gmap_GmapUIDef_SetQuestIcon(__int64, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* GameHr_adf880(__int64, char);
 char* Manager_a4aea0(__int64);
 char* SpineSlotChecker_19220e0(char* result, const char*, char);
@@ -1237,7 +1231,6 @@ extern int GameData_2263d30;
 extern int GameData_2263d40;
 extern int GameData_2265a00;
 extern unsigned int GameData_1c0dec0[7];
-float GameRoutine_1035060(float*, unsigned __int16*, __int64, float*);
 float LayoutAccessor_15637c0(__int64*, __int64, char);
 float LayoutAccessor_15638b0(__int64*, char*, char);
 float LayoutAccessor_15638b0_alt1(__int64*, const char*,
@@ -1269,10 +1262,8 @@ void _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEEN
     __int64, __int64);
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
     __int64*);
-void GameRoutine_156c5d0(__int64, __int64, char);
 void game_156c910(__int64 result, const char*, int, ...);
 void game_gameui_1597960();
-void GameRoutine_18f3b60(__int64, char, __int64*);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void GameHr_191e700(__int64);
 void game_191f9e0(__int64, __int64*, __int64*, __int64*);
@@ -1388,7 +1379,6 @@ __int64 game_gameui_1597ab0(__int64, unsigned int, const char*, __int64, char);
 __int64 game_menu_179fd30(__int64);
 float GameHr_1035060(float*, unsigned __int16*, __int64, float*);
 void GameHr_18f3b60(__int64, char, __int64*);
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 char* task_a4dbe0(__int64, const char*, char, void*);
 void game_156c5d0(__int64, __int64, char);
 __int64 game_170cac0(__int64 result);
@@ -2519,12 +2509,12 @@ __int64 game_1650cc0(__int64 a1, __int64 a2)
           v53_.v52 = 0xFFFF0006FFFF0005LL;
           v53_.v66 = 8;
           v53_.v53 = 0xFFFF0008FFFF0007LL;
-          v20 = GameRoutine_a4dbe0(v19, v18, 0, &tag_);
+          v20 = task_a4dbe0(v19, v18, 0, &tag_);
           if (v20 != nullptr) {
             v21 = (__int64)v20;
             v22 = ui_LayoutAccessor_FindTextBox(v6, "T_Txt");
             if (v22 != 0) {
-              GameRoutine_156c5d0(v22, v21, 0);
+              game_156c5d0(v22, v21, 0);
             }
           }
           goto LABEL_30;
@@ -4942,7 +4932,7 @@ void game_16f03e0(__int64* a1)
           v18 = ui_LayoutAccessor_FindTextBox(v16, "T_FlavorTxt"),
           v56 = COERCE_AS(__typeof__(v56), PSEUDO_REGISTER(float, "s1", "=w"));
           if (v18 != 0) {
-            GameRoutine_156c5d0(v18, (__int64)v17, 0),
+            game_156c5d0(v18, (__int64)v17, 0),
                 v56 = COERCE_AS(__typeof__(v56),
                                 PSEUDO_REGISTER(float, "s1", "=w"));
           }
@@ -5001,7 +4991,7 @@ void game_16f03e0(__int64* a1)
           v32 = ui_LayoutAccessor_FindTextBox(v30, "T_Annotation"),
           v56 = COERCE_AS(__typeof__(v56), PSEUDO_REGISTER(float, "s1", "=w"));
           if (v32 != 0) {
-            GameRoutine_156c5d0(v32, (__int64)v31, 0),
+            game_156c5d0(v32, (__int64)v31, 0),
                 v56 = COERCE_AS(__typeof__(v56),
                                 PSEUDO_REGISTER(float, "s1", "=w"));
           }
@@ -5383,7 +5373,7 @@ __int64 game_170cac0(__int64 result)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v26 = COERCE_AS(__typeof__(v26),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  result = GameRoutine_14a1520((__int64*)(v1 + 272), 1),
+  result = GameHr_14a1520((__int64*)(v1 + 272), 1),
   v19 = COERCE_AS(__typeof__(v19),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v26 = COERCE_AS(__typeof__(v26),
@@ -5410,8 +5400,7 @@ __int64 game_170cac0(__int64 result)
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v26 = COERCE_AS(__typeof__(v26),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_14a10d0(&v38_.v38, (__int64)v18, v19,
-                        (__int64)&GameData_1a9f09e),
+    GameHr_14a10d0(&v38_.v38, (__int64)v18, v19, (__int64)&GameData_1a9f09e),
         v19 = COERCE_AS(__typeof__(v19),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v26 = COERCE_AS(__typeof__(v26),
@@ -5464,8 +5453,7 @@ __int64 game_170cac0(__int64 result)
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v26 = COERCE_AS(__typeof__(v26),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_14a10d0(&v40_.v40, (__int64)v25, v26,
-                        (__int64)&GameData_1a9f09e),
+    GameHr_14a10d0(&v40_.v40, (__int64)v25, v26, (__int64)&GameData_1a9f09e),
         v19 = COERCE_AS(__typeof__(v19),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v26 = COERCE_AS(__typeof__(v26),
@@ -7377,7 +7365,7 @@ void game_17bed50(__int64* a1, __int16* a2)
     v5 = ui_LayoutAccessor_FindTextBox(a1, "T_Date"),
     v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v5 != 0) {
-      GameRoutine_156c5d0(v5, (__int64)v4, 0),
+      game_156c5d0(v5, (__int64)v4, 0),
           v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(float, "s1", "=w"));
     }
   }
@@ -7520,7 +7508,7 @@ void game_17bf070(__int64* a1, __int16* a2)
     v6 = ui_LayoutAccessor_FindTextBox(a1, "T_Date"),
     v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v6 != 0) {
-      GameRoutine_156c5d0(v6, (__int64)v5, 0),
+      game_156c5d0(v6, (__int64)v5, 0),
           v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w"));
       v4 = v29_.v29[0] & 1;
     }
@@ -7720,7 +7708,7 @@ void game_17bf390(__int64* a1, __int16* a2)
       v12 = ui_LayoutAccessor_FindTextBox(a1, "T_Num00"),
       v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
       if (v12 != 0) {
-        GameRoutine_156c5d0(v12, (__int64)v11, 0),
+        game_156c5d0(v12, (__int64)v11, 0),
             v43 =
                 COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
         v10 = v49_.v49[0] & 1;
@@ -7748,7 +7736,7 @@ void game_17bf390(__int64* a1, __int16* a2)
       v16 = ui_LayoutAccessor_FindTextBox(a1, "T_Num01"),
       v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
       if (v16 != 0) {
-        GameRoutine_156c5d0(v16, (__int64)v15, 0),
+        game_156c5d0(v16, (__int64)v15, 0),
             v43 =
                 COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
         v14 = v49_.v49[0] & 1;
@@ -7779,7 +7767,7 @@ void game_17bf390(__int64* a1, __int16* a2)
     v22 = ui_LayoutAccessor_FindTextBox(a1, "T_Num00"),
     v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v22 != 0) {
-      GameRoutine_156c5d0(v22, (__int64)v21, 0),
+      game_156c5d0(v22, (__int64)v21, 0),
           v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
       v20 = v49_.v49[0] & 1;
     }
@@ -7806,7 +7794,7 @@ void game_17bf390(__int64* a1, __int16* a2)
     v26 = ui_LayoutAccessor_FindTextBox(a1, "T_Num01"),
     v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v26 != 0) {
-      GameRoutine_156c5d0(v26, (__int64)v25, 0),
+      game_156c5d0(v26, (__int64)v25, 0),
           v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s1", "=w"));
       v24 = v49_.v49[0] & 1;
     }
@@ -7948,7 +7936,7 @@ void game_17bf980(__int64* a1, __int16* a2)
     v5 = ui_LayoutAccessor_FindTextBox(a1, "T_Date"),
     v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v5 != 0) {
-      GameRoutine_156c5d0(v5, (__int64)v4, 0),
+      game_156c5d0(v5, (__int64)v4, 0),
           v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s1", "=w"));
     }
   }
@@ -8059,7 +8047,7 @@ __int64 game_17bfc90(__int64* a1, __int16* a2)
   if (v5 != nullptr) {
     v6 = ui_LayoutAccessor_FindTextBox(a1, "T_Time");
     if (v6 != 0) {
-      GameRoutine_156c5d0(v6, (__int64)v5, 0);
+      game_156c5d0(v6, (__int64)v5, 0);
       v4 = v9_.v9[0] & 1;
     }
   }
@@ -8196,7 +8184,7 @@ LABEL_26:
   if (v19 != nullptr) {
     v20 = ui_LayoutAccessor_FindTextBox(v4, "T_Year");
     if (v20 != 0) {
-      GameRoutine_156c5d0(v20, (__int64)v19, 0);
+      game_156c5d0(v20, (__int64)v19, 0);
       v18 = v26_.v26[0] & 1;
     }
   }
@@ -8227,7 +8215,7 @@ LABEL_26:
     if (v23 != nullptr) {
       v24 = ui_LayoutAccessor_FindTextBox(v4, "T_Time");
       if (v24 != 0) {
-        GameRoutine_156c5d0(v24, (__int64)v23, 0);
+        game_156c5d0(v24, (__int64)v23, 0);
         v22 = v26_.v26[0] & 1;
       }
     }
@@ -8410,7 +8398,7 @@ LABEL_30:
   if (v25 != nullptr) {
     v26 = ui_LayoutAccessor_FindTextBox(v4, "T_Year");
     if (v26 != 0) {
-      GameRoutine_156c5d0(v26, (__int64)v25, 0);
+      game_156c5d0(v26, (__int64)v25, 0);
       v24 = v32_.v32[0] & 1;
     }
   }
@@ -8434,7 +8422,7 @@ LABEL_30:
   if (v29 != nullptr) {
     v30 = ui_LayoutAccessor_FindTextBox(v4, "T_Time");
     if (v30 != 0) {
-      GameRoutine_156c5d0(v30, (__int64)v29, 0);
+      game_156c5d0(v30, (__int64)v29, 0);
       v28 = v32_.v32[0] & 1;
     }
   }
@@ -8661,7 +8649,7 @@ LABEL_16:
       v14 = ui_LayoutAccessor_FindTextBox(a1, "T_Date"),
       v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s1", "=w"));
       if (v14 != 0) {
-        GameRoutine_156c5d0(v14, (__int64)v13, 0),
+        game_156c5d0(v14, (__int64)v13, 0),
             v31 =
                 COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s1", "=w"));
         v12 = v56[0] & 1;
@@ -8784,7 +8772,7 @@ LABEL_16:
       v40 = ui_LayoutAccessor_FindTextBox(a1, "T_Time"),
       v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s1", "=w"));
       if (v40 != 0) {
-        GameRoutine_156c5d0(v40, (__int64)v39, 0),
+        game_156c5d0(v40, (__int64)v39, 0),
             v31 =
                 COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s1", "=w"));
         v38 = v56[0] & 1;

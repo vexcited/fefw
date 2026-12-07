@@ -10,7 +10,6 @@ __int64 GameHr_5ace30(__int64);
 __int64 GameHr_5ace60(__int64, _QWORD*, __int64, __int64, __int64*, __int64,
                       int, int);
 __int64 GameHr_5ad720(__int64, __int64, __int64);
-__int64 GameRoutine_5adfc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fc260(_QWORD);
 __int64 GameHr_5fc280(_QWORD);
 __int64 GameHr_5fc380(_QWORD);
@@ -276,7 +275,7 @@ __int64 VectorGraphicsTexture_Unknown7(__int64 result, __int64 a2, __int64* a3,
       v19 = a3[37];
       v14 = a3[32];
       v15 = a3[33];
-      GameRoutine_5adfc0(result, a3, a4);
+      VectorGraphicsTexture_5adfc0(result, a3, a4);
       v11 = *(_QWORD*)(v5 + 40);
       if (v11 != 0) {
         *(_DWORD*)(v5 + 272) = 0;

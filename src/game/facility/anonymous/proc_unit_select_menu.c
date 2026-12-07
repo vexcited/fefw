@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 anonymous_ProcObeliskClearStatusMenu_CreateBindClear(_QWORD, char);
-__int64 GameRoutine_82e7c0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16de2e0(__int64, __int64);
@@ -15,7 +14,6 @@ __int64 ProcUnitSelectMenu_Unknown93(__int64 result);
 __int64 ProcUnitSelectMenu_Unknown102(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 ProcInOutAnim_173fac0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -44,8 +42,6 @@ game_facility_anonymous_ProcUnitSelectMenu_AddItemList_closure_Invoke_alt1(
 __int64 GameConst_7f97f0(__int64);
 __int64 GameConst_7f97f0_alt1(__int64, __int64,
                               __int64) __asm__("GameConst_7f97f0");
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a3920(long double);
 __int64 GameVariable_82e3a0(_QWORD, long double);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
@@ -1128,7 +1124,7 @@ __int64 ProcUnitSelectMenu_Unknown102(__int64 a1)
     result = __dynamic_cast(result, GameData_212e008[0], &GameData_20b1428, 0);
     if (result != 0) {
       v3 = result;
-      v4 = (_QWORD*)GameRoutine_82e7c0(*(unsigned __int8*)(result + 83), 2);
+      v4 = (_QWORD*)GameVariable_82e7c0(*(unsigned __int8*)(result + 83), 2);
       if (*v4 == 0 || game_GameModeData_instance_ == 0) {
         return 0;
       }

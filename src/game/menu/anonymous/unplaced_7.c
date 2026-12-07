@@ -4,7 +4,6 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1993840(__int64);
 __int64 PrimitiveDrawManager_1993480(__int64*);
 __int64 PrimitiveDrawManager_1994180(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -23,7 +22,6 @@ extern int GameData_22594dc;
 extern int GameData_22594e0;
 extern int GameData_22594e4;
 float ui_LayoutAccessor_GetScale(__int64*);
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
 __int64 game_menu_anonymous_1612ec0(__int64 result, __int64* a2, __int64* a3,
                                     __int64 a4, char a5);
 __int64 game_menu_anonymous_17a4cc0(int* a1, __int64 a2, float* a3);

@@ -9,7 +9,6 @@ struct PseudoSret {
 };
 
 _BYTE* GameHr_7aa770(_BYTE* result, __int128*);
-_QWORD* GameRoutine_18c4dd0(_QWORD* result, __int64, int, int);
 _QWORD* ui_LayoutAccessor_Setup_155dda0(_QWORD*, _QWORD*);
 __attribute__((swiftcall)) void BattleUtil_7aa190(PSEUDO_X8, __int64,
                                                   unsigned int, unsigned int);
@@ -145,8 +144,9 @@ float BattleUtil_7aa490(__int64, unsigned int, unsigned int);
 float Height_7c4d10(__int64, float, float);
 float math_Vec3_Angle(float32x4_t*, float32x4_t*);
 float ui_LayoutAccessor_GetPaneSize(__int64*, const char*);
-float32x4_t* GameRoutine_18c4dd0_alt1(float32x4_t* result, float32x4_t*, int,
-                                      int) __asm__("GameRoutine_18c4dd0");
+float32x4_t* GameRoutine_18c4dd0_alt1(
+    float32x4_t* result, float32x4_t*, int,
+    int) __asm__("game_map_MapBattleHUD_DamagePopupFactory");
 int __cxa_guard_acquire(__int64);
 void Camera_7c0130(__int64, char);
 void Camera_7c0260(__int64, char);
@@ -190,7 +190,6 @@ _QWORD* game_map_MapBattleHUD_DamagePopupFactory(_QWORD* result, __int64, int,
 __attribute__((swiftcall)) void game_map_79ca50(PSEUDO_X8, __int64,
                                                 float32x4_t result);
 void game_map_7aa980_alt1(_BYTE*, __int64, float32x4_t);
-void GameRoutine_757f60(__int64, _DWORD*, unsigned int, unsigned int, __int64);
 
 __int64 game_map_727040()
 {
@@ -1873,7 +1872,7 @@ __int64 game_map_78d280(__int64 a1, __int64 a2)
         LANES128(v48[1]).n128_u64[1] = (unsigned __int64)&v164_.v164;
         LANES128(v48[2]).n128_u64[0] = (unsigned __int64)&v162_.v163;
         LANES128(v48[2]).n128_u64[1] = (unsigned __int64)&v162_.v162;
-        GameRoutine_757f60(v34, &v168, v29, v30, (__int64)&v166_.v166),
+        GameHr_757f60(v34, &v168, v29, v30, (__int64)&v166_.v166),
             v146 =
                 COERCE_AS(__typeof__(v146), PSEUDO_REGISTER(float, "s0", "=w"));
         if (v166_.v167 == (float32x4_t*)&v166_.v166) {

@@ -30,7 +30,7 @@ __int64 GameHr_2a8b00(__int64, __int64, __int64);
 __int64 GameHr_2aaa90(__int64 a1, int a2);
 __int64 nn_atk_detail_2aae00(__int64, __int64, int);
 __int64 FinalMix_2b51f0(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_4c20(__int64);
+void __attribute__((noreturn)) GameHr_4c20(__int64);
 __int64 GameHr_d5b0(int, int, int, unsigned __int64);
 __int64 GameHr_f30();
 void __attribute__((noreturn)) GameHr_4c20(__int64);
@@ -42,9 +42,9 @@ __int64 GameHr_10c0() { return at_quick_exit_plt(GameHr_1050); }
 void __attribute__((noreturn)) GameHr_d5ac(__int64 a1) { GameHr_4c20(a1); }
 
 // Landing pads that only terminate, the next function is not a call.
-void __attribute__((noreturn)) GameHr_d67c(__int64 a1) { GameRoutine_4c20(a1); }
+void __attribute__((noreturn)) GameHr_d67c(__int64 a1) { GameHr_4c20(a1); }
 
-void __attribute__((noreturn)) GameHr_db0c(__int64 a1) { GameRoutine_4c20(a1); }
+void __attribute__((noreturn)) GameHr_db0c(__int64 a1) { GameHr_4c20(a1); }
 
 void __attribute__((noreturn)) GameHr_18160() { __udf(0x8002u); }
 

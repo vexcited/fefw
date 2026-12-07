@@ -8,7 +8,6 @@ __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(void);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_173eee0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_187f3c0(__int64);
 __int64 HelpQuestInfo_12568a0(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -392,7 +391,7 @@ __int64
 
 game_menu_anonymous_ReportMenuItem_Yes_ACall_closure_Invoke_187f620(__int64 a1)
 {
-  GameRoutine_187f3c0(*(_QWORD*)(a1 + 8));
+  ReportMenuItem_Yes_187f3c0(*(_QWORD*)(a1 + 8));
   return 2;
 }
 

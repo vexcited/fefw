@@ -3,11 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_10ecb60(long double);
-__int64 GameRoutine_809ba0(float);
 __int64 game_809dc0(_QWORD, _QWORD, long double);
 __int64 game_GameView_Update(_QWORD);
 __n128 CombatLegionManager_e2cca0(_QWORD);
-__n128 GameRoutine_106e1a0(__int64);
 extern _UNKNOWN* GameData_212c960;
 extern __int64 GameData_21cd0d0;
 extern __int64 GameData_21ec7b0;

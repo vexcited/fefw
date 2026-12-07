@@ -34,13 +34,7 @@ __int64 FloatingHelp_Destructor(_QWORD*);
 __int64 GameHr_112e290(_QWORD);
 __int64 GameHr_1366820(__int64 result);
 __int64 GameHr_15e1350(_QWORD);
-__int64 GameRoutine_1735b60(_QWORD);
-__int64 GameRoutine_173df20(_QWORD);
-__int64 GameRoutine_17aa8e0(void);
 __int64 GameHr_17b7d20(_QWORD);
-__int64 GameRoutine_18a2660(void);
-__int64 GameRoutine_19aeaf0(void);
-__int64 GameRoutine_19ef080(_QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);

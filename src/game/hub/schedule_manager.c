@@ -2,9 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d9eb80(_QWORD);
-__int64 GameRoutine_d9fe20(_QWORD);
-__int64 GameRoutine_d9fe20_alt1(_QWORD*) __asm__("GameRoutine_d9fe20");
+__int64 GameRoutine_d9fe20_alt1(_QWORD*) __asm__(
+    "game_hub_ScheduleManager_SetDateChangeEvent");
 __int64 GameHr_f482e0(__int64);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -502,7 +501,7 @@ __int64 ScheduleManager_d9efa0(__int64 result)
   }
   *(_DWORD*)(v3 + 232) = v4;
   GameHr_f482e0(v3);
-  result = GameRoutine_d9fe20(v1);
+  result = game_hub_ScheduleManager_SetDateChangeEvent(v1);
   if (*(_BYTE*)(v1 + 116) == 1) {
   LABEL_11:
     v5 = *(_QWORD*)v2;

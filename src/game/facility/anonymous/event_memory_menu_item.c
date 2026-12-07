@@ -6,14 +6,12 @@
 extern __int64* GameData_212e348;
 const char* EventMemoryMenuItem_Unknown3(_QWORD* a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1859ec0(_QWORD, _QWORD);
 __int64 game_185a4f0(_QWORD, _QWORD, _QWORD);
 __int64 TimelineFile_890160(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-__int64* GameRoutine_19e2a20(unsigned __int8);
 extern _UNKNOWN GameData_1aabf6c;
 extern _UNKNOWN GameData_1abf89f;
 extern _UNKNOWN GameData_1ad653b;

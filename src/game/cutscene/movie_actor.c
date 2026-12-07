@@ -6,7 +6,6 @@ __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj23EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
         _QWORD, _QWORD);
 __int64 MoviePlayer_18d1b90(_QWORD);
-__int64 GameRoutine_b86660(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_cutscene_MovieActor_vtable[])();
 extern __int64 GameData_21c6978;
@@ -36,7 +35,7 @@ __int64 MovieActor_Destructor(__int64 result)
   v1 = result;
   *(_QWORD*)result = game_cutscene_MovieActor_vtable;
   if (*(_BYTE*)(result + 40) == 1) {
-    result = GameRoutine_b86660(
+    result = GameHr_b86660(
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(GameData_21c6978 + 32) - 8LL) + 40LL));
   }
   if ((*(_BYTE*)(v1 + 16) & 1) != 0) {
@@ -62,7 +61,7 @@ __int64 MovieActor_DeletingDestructor(__int64 a1)
 
   *(_QWORD*)a1 = game_cutscene_MovieActor_vtable;
   if (*(_BYTE*)(a1 + 40) == 1) {
-    GameRoutine_b86660(
+    GameHr_b86660(
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(GameData_21c6978 + 32) - 8LL) + 40LL));
   }
   v2 = fw_memory_g_heap_manager_ptr;

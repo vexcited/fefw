@@ -25,18 +25,12 @@ float powf_plt(float, float);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD, long double);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD, _QWORD, _QWORD, long double);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6b7f00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_templates_6b8990(_QWORD, _QWORD);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
-__int64 GameRoutine_827070(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a2adb0(_QWORD, _QWORD, long double);
-__int64 GameRoutine_a2fe30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
 __int64 GameHr_a5aca0(_QWORD);
 __int64 game_a690c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_a691e0(_QWORD, _QWORD);
@@ -45,19 +39,15 @@ __int64 GameHr_a6a320(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Model_a6aa00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a6b310(_QWORD, _QWORD);
 __int64 GameHr_ad7390(_QWORD);
-__int64 GameRoutine_ae1bc0(void);
-__int64 GameRoutine_ae1d00(_QWORD);
 __int64
     _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj3EEEEEPT_S6_(
         _QWORD, _QWORD);
 __int64
     _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_b538b0(__int64, __int64, __int64, _QWORD*, __int64);
 __int64
     _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj110EEENS0_15UnrecoveredDescILj110EEEEEPT_PKcRKT0_(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_b91200(_QWORD, _QWORD, _QWORD);
 __int64 wld_c32fa0(_QWORD, _QWORD);
 __int64 game_unnamed_c4e300(_QWORD, _QWORD);
 __int64 _ZN3snd4data13findFieldDataEPKj(_QWORD);

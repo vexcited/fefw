@@ -49,7 +49,6 @@ __int64 _ZNK3snd3fnd10WeakHandle7isValidEv(_QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD);
 __int64 GameHr_1696100(_QWORD);
-__int64 GameRoutine_1712520(void);
 __int64 game_menu_anonymous_17a5a00(void);
 __n128 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
@@ -64,11 +63,10 @@ __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -118,7 +116,6 @@ void __attribute__((noreturn)) GameRoutine_dac070(void);
 void __attribute__((noreturn)) GameRoutine_dac290(void);
 void __attribute__((noreturn)) GameRoutine_dac4b0(void);
 void __attribute__((noreturn)) GameRoutine_dac6d0(void);
-__int64 GameRoutine_deb450(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_deb620(_QWORD, _QWORD);
 __int64 MapSetup_Destructor(_QWORD);
 struct PseudoSret _ZN3snd4playEPKcS1_RKNS_4FadeEiiiff(_QWORD, _QWORD, _QWORD,
@@ -284,7 +281,7 @@ LABEL_9:
   v14 = strlen_plt(v13);
   if (v14 >= 0xFFFFFFFFFFFFFFF7LL) {
   LABEL_72:
-    GameRoutine_60a1d0();
+    String_60a1d0();
   }
   v15 = v14;
   v16 = (_QWORD*)GameData_212bf68;
@@ -1963,7 +1960,7 @@ _QWORD* GameHr_d30dc0(__int64 a1, __int64 a2, __int64 a3, int a4)
 
   v7 = strlen_plt(a2);
   if (v7 >= 0xFFFFFFFFFFFFFFF7LL) {
-    GameRoutine_60a1d0();
+    String_60a1d0();
   }
   v8 = v7;
   if (v7 >= 0x17) {
@@ -3481,7 +3478,7 @@ _QWORD* GameHr_d69330(_QWORD* a1, _QWORD* a2)
     else {
       v10 = a2[1];
     }
-    GameRoutine_64dde0(a1, v9, v10);
+    SpineModel_64dde0(a1, v9, v10);
   LABEL_13:
     v6 = (_QWORD*)a2[8];
     if (v6 != nullptr) {

@@ -19,8 +19,6 @@ __int64 CmdBtlCombatWindow_17c2620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 __int64
     _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
         _QWORD);
-__int64 GameRoutine_e734e0(_QWORD);
-__int64 GameRoutine_e9cd90(_QWORD);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -127,7 +125,7 @@ __int64 CmdbtlDemoNatives_f636a0(__int64 result)
   if (*(_QWORD*)v2 == 0 || v9 == nullptr) {
     return result;
   }
-  GameRoutine_e9cd90(*GameData_212ea58);
+  Manager_e9cd90(*GameData_212ea58);
   if (*(_QWORD*)v2 != 0) {
     *(_WORD*)(*(_QWORD*)v2 + 348LL) = 257;
   }

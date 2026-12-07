@@ -4,7 +4,6 @@
 
 _BYTE* ControlCreator_1363080(_BYTE* result, unsigned int);
 __int64 ControlCreator_1362b40(__int64 result);
-__int64 GameRoutine_13636c0(__int64 result);
 __int64 GameHr_1369840(_QWORD);
 __int64 _Z15GameStub_606390v(_QWORD);
 __int64 _Z15GameStub_606500v(_QWORD);

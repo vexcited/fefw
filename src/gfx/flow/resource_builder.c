@@ -9,7 +9,6 @@ gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad5280(_QWORD);
 __int64 Model_a636e0(__int64*, __int64, __int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 ResourceBuilder_b6b150(__int64 a1, __int64 a2);

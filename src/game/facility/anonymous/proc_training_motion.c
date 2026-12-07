@@ -15,7 +15,6 @@ __int64 ProcTrainingMotion_Destructor_alt1(_QWORD* a1) __asm__(
     "ProcTrainingMotion_Destructor");
 __int64 ProcTrainingMotion_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ProcTrainingMotion_DeletingDestructor");
-__int64 GameRoutine_197af90(__int64, __int64);
 __int64 ProcTrainingMotion_Destructor_197bc00(_QWORD* a1);
 __int64 ProcTrainingMotion_DeletingDestructor_197bc90_alt1(_QWORD* a1) __asm__(
     "ProcTrainingMotion_DeletingDestructor_197bc90");
@@ -1101,7 +1100,7 @@ void ProcTrainingMotion_DeletingDestructor_197bc90(_QWORD* a1)
 
 __int64 ProcTrainingMotion_Destructor_197bd40(__int64 a1, __int64 a2)
 {
-  GameRoutine_197af90(a1 - 184, a2);
+  ProcTrainingMotion_Unknown20(a1 - 184, a2);
   return 1;
 }
 

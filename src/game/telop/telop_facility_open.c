@@ -4,7 +4,6 @@
 
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_173fe30(__int64);
-__int64 GameRoutine_18eeb40(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 extern __int64 game_g_game_setting;
 extern __int64* game_g_frame_clock_ptr[3];
@@ -20,12 +19,10 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
 __int64 GameHr_1595700(__int64*, unsigned int*, unsigned __int8*);
-__int64 GameRoutine_ee3920(__int64*, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__n128 GameRoutine_18edba0(__int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak();
 char* game_util_Format(__int64, __int64, __int64, __int64, __int64, __int64,
@@ -37,8 +34,7 @@ extern __int64* GameData_212fd90[5];
 extern __int64* GameData_2132210[3];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_18eeb40_alt1(__int64) __asm__("GameRoutine_18eeb40");
-void GameRoutine_18f3890(__int64, _QWORD*, long double);
+void GameRoutine_18eeb40_alt1(__int64) __asm__("game_18eeb40");
 void LayoutAccessor_1562680(__int64*, __int64, float);
 void TextBoxEx_188ab20(__int64, _BYTE*);
 __n128 TelopFacilityOpen_Unknown33_alt1(
@@ -597,7 +593,7 @@ __int64 TelopFacilityOpen_Unknown37(_QWORD* a1)
   __int64 v2;
   char v3;
 
-  GameRoutine_18eeb40(a1[103]);
+  game_18eeb40(a1[103]);
   v2 = (*(__int64 (**)(_QWORD*))(*a1 + 208LL))(a1);
   if (a1[99] != 0 && (GameHr_173fe30(a1[99]) & 1) != 0 ||
       (LayoutAccessor_1563280(a1 + 21, v2, 0) & 1) != 0) {
@@ -617,7 +613,7 @@ __int64 TelopFacilityOpen_Unknown43(__int64 a1)
   float v5;
   float v6;
 
-  GameRoutine_18eeb40(*(_QWORD*)(a1 + 824));
+  game_18eeb40(*(_QWORD*)(a1 + 824));
   v2 = *(float*)(a1 + 328);
   v3 = *(float*)(a1 + 420);
   if (v3 < v2) {

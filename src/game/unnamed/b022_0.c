@@ -1161,7 +1161,6 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 
@@ -2371,7 +2370,7 @@ __int64 GameHr_168d500(__int64 a1, __int64** a2)
   v5[156] = 0;
   v5[155] = 0;
   v5[154] = 0;
-  GameRoutine_657850(v5, GameData_212c730, "ProcGmapWarpList", 1, a1);
+  ProcInst_657850(v5, GameData_212c730, "ProcGmapWarpList", 1, a1);
   v13 = (_QWORD*)GameRoutine_651b90(*v4, 288, 16, 0);
   game_1678f00(v13, 0);
   result = v5[43];
@@ -4339,7 +4338,7 @@ __int64 GameHr_16babb0(__int64 a1, __int64 a2, char a3)
   *(_QWORD*)v7 = GameData_208d208;
   *(_QWORD*)(v7 + 176) = GameData_208d690;
   *(_QWORD*)(v7 + 1056) = GameData_208d760;
-  result = GameRoutine_657850(v7, GameData_212c730, "ProcClassRankMenu", 1, a1);
+  result = ProcInst_657850(v7, GameData_212c730, "ProcClassRankMenu", 1, a1);
   if (a3 != 0) {
     if (a3 != 1) {
       return result;

@@ -5,7 +5,6 @@
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(__int64);
 __int64 ControlCreator_13633c0(__int64);
-__int64 GameRoutine_1574c20(_QWORD);
 __int64 Util_1574d80(_QWORD, _QWORD);
 __int64 game_gameui_1593d90(_QWORD, _QWORD);
 __int64 game_menu_EquipUnitSelectMenu_UpdateEquipList(_QWORD, _QWORD, _QWORD);
@@ -15,7 +14,6 @@ __int64
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj12ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_820d50(_QWORD);
 __int64 GameHr_822320(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);

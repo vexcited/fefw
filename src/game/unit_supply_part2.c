@@ -8,7 +8,6 @@ __int64
         _QWORD, _QWORD);
 __int64 GameRoutine_7172c0(void);
 __int64 GameRoutine_7173a0(_QWORD);
-__int64 GameRoutine_8af240(_QWORD, _QWORD);
 __int64 ItemSeq_8af940(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LegionPool_937de0(_QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
@@ -55,9 +54,6 @@ extern __int64 GameData_2240f00;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern char GameData_1bc4110[2];
-void GameRoutine_716e40();
-void GameRoutine_89b540(__int64);
-void GameRoutine_89b900(__int64);
 void __attribute__((noreturn)) GameRoutine_1309e60();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))

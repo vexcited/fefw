@@ -5,8 +5,6 @@
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 WaitRelease_cfa2a0(__int64 result, long double);
 __int64 StateActionBase_d477c0(_QWORD, _QWORD);
-__int64 GameRoutine_d4e840(_QWORD, _QWORD);
-__int64 GameRoutine_edea70(_QWORD, float, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);

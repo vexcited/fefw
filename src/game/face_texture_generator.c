@@ -4,7 +4,6 @@
 
 __int64 GameHr_1920490(_QWORD);
 __int64 GameHr_1920be0(_QWORD);
-__int64 GameRoutine_1921e00(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;

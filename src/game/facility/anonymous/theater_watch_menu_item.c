@@ -8,7 +8,6 @@ __int64 game_facility_FacilityUtil_GetSpecialDramaOnCalendar(_QWORD);
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 TheaterWatchMenuItem_Unknown55(__int64 a1);
-_QWORD* GameRoutine_15e7650(_QWORD* result, int, __int64);
 _QWORD* GameHr_16ef210(_QWORD* result, _QWORD*);
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
 __int64 GameHr_143dc40(__int64);
@@ -27,7 +26,6 @@ extern __int64 GameData_212ddf8[2];
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_UnitListSet_instance_;
 extern char* GameData_1fafca8[4];
-unsigned __int64 GameRoutine_16ee370(__int64, __int64, _BYTE*);
 void LayoutAccessor_1562060(__int64*, __int64, _BYTE*);
 __int64 TheaterWatchMenuItem_Unknown73_alt1(__int64 a1) __asm__(
     "TheaterWatchMenuItem_Unknown73");

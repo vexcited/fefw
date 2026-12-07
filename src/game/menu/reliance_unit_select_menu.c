@@ -12,7 +12,6 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 GameHr_149e3e0(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_15997d0(_QWORD, __int64, char);
-__int64 GameRoutine_906440(_QWORD, _QWORD);
 __int64 UnitUtil_12122d0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);

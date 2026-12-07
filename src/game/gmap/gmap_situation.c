@@ -2,12 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_134ad70(void);
 __int64 GameHr_15446c0(_QWORD, _QWORD);
 __int64 GameHr_1544c00(_QWORD, _QWORD);
-__int64 GameRoutine_827070(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameVariable_82e5c0(unsigned __int8);
-__int64 GameRoutine_9724a0(void);
 __int64 GameHr_ae3e80(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -62,7 +59,6 @@ __int64 GmapSituation_14dc560(__int64 result, __int64 a2);
 __int64 GmapSituation_14dc720_alt1(__int64 result,
                                    __int64 a2) __asm__("GmapSituation_14dc720");
 __int64 GmapSituation_14dbeb0(__int64 result);
-__int64 GameRoutine_995200(_QWORD);
 extern __int64 GameData_21c99b0;
 extern __int64 GameData_21c99b8;
 extern __int64 GameData_21f1618;

@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 game_telop_1760e40(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -648,7 +647,7 @@ void TelopSkillLearnIndividually_Unknown63(_QWORD* a1, int* a2, char* a3)
         if (*(_QWORD*)(v13 + 552) == 0 && *(_BYTE*)(v13 + 104) != 3 &&
             *(_BYTE*)(v13 + 250) != 46) {
           v16 = (_QWORD*)game_telop_1760e40(a1, 19);
-          GameRoutine_1562cf0(v16, "UnitSkill");
+          LayoutAccessor_1562cf0(v16, "UnitSkill");
           v17 = ui_LayoutAccessor_FindPane(v16, "T_NumLv");
           if (v17 != 0) {
             v18 = __dynamic_cast(v17, GameData_212d670[0], GameData_212d690, 0);

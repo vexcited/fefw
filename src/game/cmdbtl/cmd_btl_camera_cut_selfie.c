@@ -9,7 +9,6 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*game_cmdbtl_CmdBtlCameraCutBase_vtable)();
 extern __int64 (*game_cmdbtl_CmdBtlCameraCutSelfie_vtable[])();
-float GameRoutine_e7d750(_QWORD);
 __int64 CmdBtlCameraCutSelfie_Destructor(__int64 a1);
 __int64 CmdBtlCameraCutSelfie_Unknown2(__int64 a1);
 __int64 GameHr_ff7420(_QWORD, _QWORD);
@@ -141,7 +140,7 @@ __int64 CmdBtlCameraCutSelfie_Unknown2(__int64 a1)
         }
         else {
           v10 = v7;
-          v11 = GameRoutine_e7d750(*(_QWORD*)(a1 + 40));
+          v11 = CmdBtlUnit_e7d750(*(_QWORD*)(a1 + 40));
           LODWORD(v9) = 0;
           DWORD2(v9) = 0;
           v7 = v10;

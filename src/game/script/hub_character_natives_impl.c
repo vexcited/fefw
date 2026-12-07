@@ -8,7 +8,6 @@ __attribute__((swiftcall)) void game_hub_d80c00(PSEUDO_X8, _QWORD);
 __int64 CScriptArray_At_1971f0(_QWORD, _QWORD);
 __int64 CScriptArray_GetSize(_QWORD);
 __int64 EventManager_cbbb40(_QWORD);
-__int64 GameRoutine_10778e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_62bec0(_QWORD, _QWORD, _QWORD);
 __int64
@@ -16,15 +15,12 @@ __int64
         _QWORD, _QWORD, _QWORD);
 __int64 GameHr_67ee90(_QWORD*);
 __int64 GameHr_6b7aa0(_QWORD, __int64*, __int64*, unsigned __int64);
-__int64 GameRoutine_7d1480(_QWORD);
 __int64 game_hub_Character_BuildZviewChara(_QWORD);
 __int64 Character_caaee0(_QWORD, _QWORD, _QWORD);
 __int64 game_script_cab670(_QWORD);
 __int64 game_script_cab8c0(_QWORD);
 __int64 game_hub_cac090(_QWORD*);
 __int64 game_hub_caeae0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_caed40(_QWORD*, __int64);
-__int64 GameRoutine_cb0480(_QWORD, _QWORD);
 __int64 GameHr_cb27c0(_QWORD, unsigned __int8*);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj1EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
@@ -190,7 +186,6 @@ __int64 HubCharacterNatives_df5c00(__int64 a1);
 __int64 HubCharacterNatives_108c2a0(_BYTE* a1);
 __int64 GameHr_10c0160(_QWORD, _QWORD);
 __int64 GameHr_10c0240(_QWORD);
-__int64 GameRoutine_cad680(_QWORD, _QWORD, _QWORD);
 __int64 Character_cafb80(_QWORD);
 __int64 GameHr_d859a0(_QWORD);
 __int64 GameHr_da21c0(_QWORD, _QWORD);

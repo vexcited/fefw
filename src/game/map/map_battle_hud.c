@@ -15,7 +15,6 @@ UnitActor_81d430_alt1(PSEUDO_X8, __int64) __asm__("UnitActor_81d430");
 __int64* game_820d50_alt1(int) __asm__("game_820d50");
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 
-__int64 GameRoutine_155e140(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -47,7 +46,6 @@ __int64 game_map_18c5980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 __int64 game_map_18c5f30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18c5f30_alt1(__int64, __int64, char, int, int,
                                  char) __asm__("game_map_18c5f30");
-__int64 GameRoutine_18c8580(void);
 __int64 Pane_58dee0(_QWORD, _QWORD);
 __int64 Pane_58df60(_QWORD, _QWORD);
 __int64 Unit_6cb640(_QWORD);

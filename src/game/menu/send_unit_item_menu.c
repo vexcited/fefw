@@ -5,7 +5,6 @@
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 game_120c6c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d2540(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_15de9d0(_QWORD, _QWORD);
 __int64 GameHr_15dea90(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_8ae490(_QWORD, __int64, char);

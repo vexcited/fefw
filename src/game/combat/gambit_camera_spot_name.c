@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e5a5e0(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_combat_GambitCameraSpotName_vtable[])();
 extern __int64 (*game_combat_IGambitKey_vtable)();

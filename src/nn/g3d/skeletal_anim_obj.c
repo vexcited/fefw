@@ -6,7 +6,6 @@
 
 __int64 CameraAnimObj_5e9560(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5f1520(__int64, __int64);
-__int64 GameRoutine_5f1900(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_21365e0;
 extern __int64 (**GameData_21365d8)();
 __int64 SkeletalAnimObj_Unknown4(__int64 a1, __int64 a2);
@@ -200,7 +199,7 @@ __int64 SkeletalAnimObj_5f1840(__int64 a1, __int64 a2)
   }
   else {
     *(_DWORD*)(a1 + 124) = v7 | 1;
-    v8 = GameRoutine_5f1900(a1, v2, v3);
+    v8 = SkeletalAnimObj_5f1900(a1, v2, v3);
     v9 = *(_DWORD*)(a1 + 124);
     v6 = v8;
   }

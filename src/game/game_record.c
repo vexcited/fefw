@@ -16,7 +16,6 @@ __int64 GameHr_99d110(char*, __int64);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj20EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
-__int64 GameRoutine_9a10e0(_QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -36,7 +35,7 @@ __int64 GameHr_97b9e0(_QWORD, _QWORD);
 __int64 _ZN4game6Stream13ReadShortDataINS_15BattleFieldDataEEEPKT_v(_QWORD);
 __int64 _ZN4game6Stream13ReadShortDataINS_11ProfileDataEEEPKT_v(_QWORD);
 __int64 _ZN4game6Stream13ReadShortDataINS_12ExteriorDataEEEPKT_v(_QWORD);
-__int64 GameRoutine_9a10e0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_9a10e0");
+__int64 GameRoutine_9a10e0_alt1(_QWORD, _QWORD) __asm__("GameHr_9a10e0");
 __int64 fw_text_String_CopyTerminated_alt1(_QWORD) __asm__(
     "fw_text_String_CopyTerminated");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
@@ -48,20 +47,16 @@ __int64 GameRecord_99e5e0(__int64 a1, __int64* a2);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
     "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
     "no_aliasILb1EEERS5_PKcm");
-_QWORD* GameRoutine_9a0b20(float*, unsigned __int64*, __int64*, __int64*);
 __attribute__((swiftcall)) void
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
     PSEUDO_X8, _QWORD* result, _QWORD*);
 __int64* GameRecord_99d840_alt1(__int64* result,
                                 unsigned __int8*) __asm__("GameRecord_99d840");
-__int64* GameRoutine_99fdc0(__int64* result, int, _QWORD*);
 __int64* GameVariable_82e5c0(unsigned __int8);
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
-__int64 GameRoutine_9a10e0_alt2(__int64*,
-                                __int64) __asm__("GameRoutine_9a10e0");
-__int64 GameRoutine_9a1400(__int64 result, __int64, __int64, __int64*, __int64);
+__int64 GameRoutine_9a10e0_alt2(__int64*, __int64) __asm__("GameHr_9a10e0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -416,7 +411,7 @@ _QWORD* GameRecord_99d840(_QWORD* result, unsigned __int8* a2)
   LABEL_13:
     if (v4 >= result[4]) {
       v21 = result;
-      result = (_QWORD*)GameRoutine_9a10e0(result + 2, (__int64)a2);
+      result = (_QWORD*)GameHr_9a10e0(result + 2, (__int64)a2);
       v21[3] = result;
     }
     else {

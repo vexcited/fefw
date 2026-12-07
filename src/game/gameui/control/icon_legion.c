@@ -18,7 +18,6 @@ extern __int64* GameData_212d678[2];
 bool IconLegion_19abe40(__int64 a1, __int64 a2);
 bool IconLegion_19ac160(__int64 a1);
 __int64 IconLegion_19ac290(__int64 result, __int64* a2);
-__int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);

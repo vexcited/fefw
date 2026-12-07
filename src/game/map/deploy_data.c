@@ -5,7 +5,6 @@
 __int64 DeployData_f25050_alt1(_QWORD) __asm__("DeployData_f25050");
 __int64 GameRoutine_6fcce0_alt1(__int64) __asm__("GameHr_6fcce0");
 __int64 GameHr_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_74db00(_QWORD);
 __int64 GameHr_844950(_QWORD, _QWORD);
 __int64 GameHr_844ee0(_QWORD);
 __int64 game_8450e0(void);

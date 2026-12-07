@@ -13,7 +13,6 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcNotice_Destructor_alt1(__int64 a1) __asm__("ProcNotice_Destructor");
 __int64 ProcNotice_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcNotice_DeletingDestructor");
-__int64 GameRoutine_162aea0(void);
 __int64 GameHr_1904520(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(

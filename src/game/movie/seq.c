@@ -21,7 +21,6 @@ __int64 MoviePlayer_18d1b90(_QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 game_809ba0(__int64, float);
 __int64 snd_a30c60(_QWORD);
-__int64 GameRoutine_a312c0(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_TryWaitLightEvent(_QWORD);
 __int64 snd_BGM_checkFinished(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -45,7 +44,6 @@ __int64 Seq_11cf400(__int64 a1);
 __int64 Seq_Unknown12_11cf4a0(__int64 result);
 _QWORD* GameManager_a2e490(__int64, __int64, char);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_11d0a10(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -56,7 +54,6 @@ __int64 game_1843a40(void);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8224a0(_QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -124,7 +121,6 @@ __int64 GameHr_11d1340(_QWORD);
 __int64 GameHr_1553130(_QWORD);
 __int64 GameHr_1553220(__int64 result);
 __int64 GameRoutine_1553220_alt1(_QWORD) __asm__("GameHr_1553220");
-__int64 GameRoutine_15e1b80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_telop_175ef80(__int64, __int16*);
 __int64 game_cutscene_1819800(_QWORD, _QWORD);
 __int64 game_cutscene_181ab60(__int64 result);
@@ -139,7 +135,6 @@ __int64 GameRoutine_60a020(__int64, __int64);
 __int64 fs_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_867df0(_QWORD);
 __int64 GameHr_9e6800(_QWORD, _QWORD);
-__int64 GameRoutine_b86660(_QWORD);
 __int64 GameVariable_828800(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563280(__int64*, __int64, char);
@@ -258,7 +253,7 @@ float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 void ui_1566440(__int64);
 void game_156c5d0(__int64, __int64, char);
 void GameRoutine_15e1b80_alt1(__int64, unsigned int, unsigned int, unsigned int,
-                              __int64) __asm__("GameRoutine_15e1b80");
+                              __int64) __asm__("ProcGameUIFade_15e1b80");
 void game_gameui_19ae1e0(__int64);
 void GameHr_716420(__int64, unsigned __int8);
 void LayoutAccessor_155e830_alt1(__int64*,
@@ -1827,7 +1822,7 @@ __int64 Seq_11cd9a0(__int64 a1)
             continue;
           }
           snd_Fade_Fade_10c910(v10, v11);
-          GameRoutine_a312c0(game_sound_g_game_sound, v9, v10);
+          snd_a312c0(game_sound_g_game_sound, v9, v10);
         }
         else {
           switch (v7) {

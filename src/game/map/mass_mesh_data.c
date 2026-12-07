@@ -7,7 +7,6 @@
 __int64 MassMeshData_f44c80(__int64 result);
 __int64 GameHr_64dfe0(_QWORD, _QWORD);
 __int64 GameHr_f2f3e0(_QWORD);
-__int64 GameRoutine_f45440(_QWORD, _QWORD, _QWORD);
 __int64 game_map_f54fe0(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -16,7 +15,6 @@ extern __int64 (*game_map_MassMeshData_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern __int64* GameData_212f8b0[14];
-long double GameRoutine_fcc280(_QWORD, _QWORD);
 __n128
 MassMeshData_Destructor_alt2(_QWORD* a1) __asm__("MassMeshData_Destructor");
 void MassMeshData_f44f60_alt1(float** a1) __asm__("MassMeshData_f44f60");
@@ -47,7 +45,6 @@ __attribute__((swiftcall)) void MapDrawConst_fcb470(PSEUDO_X8, __int64, int,
                                                     int, int);
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_f155c0(_QWORD);
-__int64 GameRoutine_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 MassMeshData_f45860_alt1(_QWORD, _QWORD,
                                  _QWORD) __asm__("MassMeshData_f45860");
 extern _UNKNOWN* GameData_212c540;

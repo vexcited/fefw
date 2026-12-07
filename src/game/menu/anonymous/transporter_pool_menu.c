@@ -8,7 +8,6 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 ui_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_15d2540(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenu_1788420(_QWORD, _QWORD);
 __int64 MultiMenu_1788690(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -343,7 +342,7 @@ __int64 TransporterPoolMenu_Unknown88(__int64 a1)
       if (v13 != 0) {
         v14 = v13;
         if (v18[0] != 0) {
-          GameRoutine_15d2540(v18[0], v8, v12);
+          game_gameui_anonymous_15d2540(v18[0], v8, v12);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

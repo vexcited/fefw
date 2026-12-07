@@ -13,7 +13,6 @@ __int64
         _QWORD, _QWORD);
 __int64 GameHr_65f7a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_65f9a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6616e0(_QWORD, _QWORD);
 __int64 GameHr_d35bc0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(_QWORD);

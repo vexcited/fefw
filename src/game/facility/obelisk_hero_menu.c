@@ -3,18 +3,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a3920(_QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
+                                                       _QWORD);
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 __int64 ui_1566440(_QWORD, _QWORD);
 __int64 game_159e2c0(_QWORD, _QWORD);
 __int64 game_159e7c0(_QWORD, _QWORD);
 __int64 BasicMenu_16df7a0(_QWORD);
-__int64 GameRoutine_811f20(_QWORD);
-__int64 GameRoutine_812030(_QWORD, _QWORD);
-__int64 GameRoutine_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16defa0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -550,8 +545,8 @@ __int64 ObeliskHeroMenu_1662140(unsigned __int8* a1)
         a1[1064] = v7;
         a1[1076] = 1;
         game_menu_BasicMenu_Unknown16defa0(a1);
-        GameRoutine_1562680(a1 + 848, "ChangeIn", 1.0);
-        GameRoutine_811f20(a1[1064]);
+        GameHr_1562680(a1 + 848, "ChangeIn", 1.0);
+        game_811f20(a1[1064]);
         game_159e7c0(a1 + 848, 1);
         return 13;
       }
@@ -589,8 +584,8 @@ __int64 ObeliskHeroMenu_1662240(unsigned __int8* a1)
         a1[1064] = v7;
         a1[1076] = 1;
         game_menu_BasicMenu_Unknown16defa0(a1);
-        GameRoutine_1562680(a1 + 848, "ChangeIn", 1.0);
-        GameRoutine_811f20(a1[1064]);
+        GameHr_1562680(a1 + 848, "ChangeIn", 1.0);
+        game_811f20(a1[1064]);
         game_159e7c0(a1 + 848, 0);
         return 13;
       }
@@ -603,7 +598,7 @@ __int64 ObeliskHeroMenu_1662320(__int64 a1)
 {
   __int64 result;
 
-  GameRoutine_811f20(0);
+  game_811f20(0);
   result = *(_QWORD*)(a1 + 336);
   if (result != 0) {
     return (*(__int64 (**)(__int64))(*(_QWORD*)result + 208LL))(result);
@@ -619,9 +614,8 @@ __int64 ObeliskHeroMenu_1662640(__int64 a1)
   if (*(_BYTE*)(a1 + 1076) == 1) {
     result = LayoutAccessor_1563380(a1 + 848, "ChangeIn", 1);
     if ((result & 1) != 0) {
-      GameRoutine_812030(*(unsigned __int8*)(a1 + 1064),
-                         *(_DWORD*)(a1 + 1068) == 2);
-      result = GameRoutine_1562680(a1 + 848, "Wait", 1.0);
+      game_812030(*(unsigned __int8*)(a1 + 1064), *(_DWORD*)(a1 + 1068) == 2);
+      result = GameHr_1562680(a1 + 848, "Wait", 1.0);
       *(_BYTE*)(a1 + 1076) = 0;
     }
   }

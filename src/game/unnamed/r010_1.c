@@ -28,13 +28,9 @@ __int64 game_gameui_18ae960(_QWORD*, char);
 void __attribute__((noreturn)) GameRoutine_18d2c80(_QWORD);
 __attribute__((swiftcall)) void GameRoutine_18d7c60(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD);
-__int64 GameRoutine_19551d0(_QWORD, _QWORD);
 __int64 GameHr_1965ec0(__int64);
 __int64 GameHr_196ee00(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_197feb0(_QWORD);
-__int64 GameRoutine_1997280(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1997540(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD);
 __int64 _ZN2nn2os11SleepThreadENS_8TimeSpanE_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
@@ -70,8 +66,6 @@ void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -79,7 +73,6 @@ __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
 __attribute__((swiftcall)) void GameRoutine_70ea50(PSEUDO_X8, _QWORD, _QWORD);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
-__int64 GameRoutine_92aca0(_QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_9a6660(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
@@ -87,7 +80,6 @@ __int64 _ZN2nn4ui2d4Pane24GetRuntimeTypeInfoStaticEv(void);
 __int64 GameHr_a539c0(_QWORD);
 __int64 GameHr_b86bc0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_c6a240(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c8b000(_QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_16d1510_alt1(
     PSEUDO_X8, __int64,
     __int64) __asm__("_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__"

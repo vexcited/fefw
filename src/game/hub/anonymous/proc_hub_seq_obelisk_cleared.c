@@ -16,7 +16,6 @@ __int64 ProcHubSeqObeliskCleared_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcHubSeqObeliskCleared_DeletingDestructor");
 __int64 GameHr_162aea0(_QWORD, _QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
-__int64 GameRoutine_cdeee0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);

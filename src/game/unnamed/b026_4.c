@@ -17,8 +17,6 @@ extern __int64 GameData_21caab0;
 extern _UNKNOWN GameData_21f8620;
 __int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
 bool GameHr_19e22c0(__int64, char);
-__int64* GameRoutine_19e2a20(unsigned __int8);
-__int64 GameRoutine_19e2c00(_QWORD);
 void __attribute__((noreturn)) GameRoutine_19e5e50(void);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
@@ -30,7 +28,6 @@ __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(_QWORD);
 __int64 GameHr_717660(_QWORD);
-__int64 GameRoutine_890160(_QWORD);
 __int64* EventMemoryMenu_19e2a20(unsigned __int8);
 __int64 TimelineFile_890160(const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -219,7 +216,7 @@ __int64 GameHr_19e25c0(__int64 a1, char a2)
   }
   *(_DWORD*)(v3 + 1072) = ~*(_DWORD*)(v3 + 1328) + *(_DWORD*)(v3 + 1336);
   *(_QWORD*)(v3 + 1076) = 0;
-  GameRoutine_19e2c00(v3);
+  GameHr_19e2c00(v3);
   ProcInst_657850(v3, GameData_212c730, "EventMemoryMenu", 1, a1);
   v26 = *(_QWORD**)(v3 + 256);
   v25 = *(_QWORD**)(v3 + 264);

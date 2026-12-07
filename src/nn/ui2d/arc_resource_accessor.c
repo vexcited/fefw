@@ -4,8 +4,6 @@
 
 __int64 ArchiveHandle_Destructor(_QWORD);
 __int64 nn_ui2d_575420(__int64, __int64);
-__int64 GameRoutine_575670(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_575980(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_576c10v(_QWORD);
 __int64 GameHr_576c20(__int64, __int64);
 __int64 GameHr_576ce0(_QWORD, _QWORD);
@@ -47,7 +45,7 @@ __int64 ArcResourceAccessor_Unknown4(__int64 a1, __int64 a2, __int64 a3);
 __int64 ArcResourceAccessor_Unknown10(__int64 a1, unsigned int a2, __int64 a3);
 __int64 ArcResourceAccessor_Unknown11(__int64 a1, unsigned int a2, __int64 a3);
 __int64 GameRoutine_575670_alt1(__int64, unsigned int*,
-                                unsigned int) __asm__("GameRoutine_575670");
+                                unsigned int) __asm__("nn_ui2d_575670");
 __int64 nn_ui2d_575980(__int64, int*, __int64, int);
 int strncmp_alt1(const char*, const char*, unsigned __int64) __asm__("strncmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");

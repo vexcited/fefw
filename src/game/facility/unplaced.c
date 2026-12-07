@@ -15,9 +15,8 @@ __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1487fc0(PSEUDO_X8, __int64, unsigned __int8);
 __attribute__((swiftcall)) void
 game_facility_1450840(PSEUDO_X8, unsigned __int64 result, __int64, __int64);
-__attribute__((swiftcall)) void GameRoutine_148a410(PSEUDO_X8, float*,
-                                                    float32x2_t*, float32x2_t*,
-                                                    float32x4_t*);
+__attribute__((swiftcall)) void game_148a410(PSEUDO_X8, float*, float32x2_t*,
+                                             float32x2_t*, float32x4_t*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
@@ -74,7 +73,6 @@ __int64 game_facility_187c5b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1952d00(__int64, __int64, __int64);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_8c7640(_QWORD);
-__int64 GameRoutine_924620(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_940be0(__int64, __int64, __int64);
 __int64 GameHr_94a700(__int16*);
 __int64 GameHr_9db9e0(unsigned int, unsigned int);

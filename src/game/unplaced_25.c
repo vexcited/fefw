@@ -10,7 +10,6 @@ __int64* game_8224a0(unsigned __int8);
 __int64 GameHr_7e74e0(__int64);
 __int64 GameHr_7e94a0(__int64);
 __int64 game_868450(__int64);
-__int64 GameRoutine_90f1e0(__int64, __int64, _DWORD*, char, __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -252,7 +251,7 @@ __int64 game_90f440(__int64 a1, __int64 a2, unsigned int a3, unsigned int a4,
   }
 LABEL_8:
   v13 = game_90f590(a2, v12, a3, a4, 0);
-  return GameRoutine_90f1e0(a1, a2, v12, a5 & 1, (__int64)v13);
+  return game_90f1e0(a1, a2, v12, a5 & 1, (__int64)v13);
 }
 
 __int64 game_90f520(__int64 a1, __int64 a2, _DWORD* a3, unsigned int a4,
@@ -261,7 +260,7 @@ __int64 game_90f520(__int64 a1, __int64 a2, _DWORD* a3, unsigned int a4,
   char* v10;
 
   v10 = game_90f590(a2, a3, a4, a5, 0);
-  return GameRoutine_90f1e0(a1, a2, a3, a6, (__int64)v10);
+  return game_90f1e0(a1, a2, a3, a6, (__int64)v10);
 }
 
 bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)

@@ -9,7 +9,6 @@ __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_e91980(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
@@ -21,7 +20,6 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_TransporterConst_List_instance_;
 extern int GameData_222e468;
 extern int game_script_hub_talk_g_choice_menu_result;
-struct PseudoSret GameRoutine_febfc0(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 SpecialSeqProcs_fdf8e0(__int64 a1);

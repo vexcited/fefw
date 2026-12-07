@@ -6,7 +6,6 @@
 
 __int64 DynamicRenderingTexture_Unknown3(_QWORD, __int64);
 __int64 GameHr_5791a0(__int64);
-__int64 GameRoutine_59e760(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fc380(_QWORD);
 __int64 GameHr_5fc390(_QWORD);
 __int64 GameHr_5fc420(_QWORD);

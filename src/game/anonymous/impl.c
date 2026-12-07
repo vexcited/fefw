@@ -17,11 +17,8 @@ __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
 __int64 GameRoutine_71bd40(_QWORD, _QWORD);
-__int64 GameRoutine_71d2c0(_QWORD, _QWORD);
 __int64 GameHr_71e140(_QWORD, _QWORD);
-__int64 GameRoutine_71e3e0(_QWORD, _QWORD);
 __int64 game_821570(_QWORD);
-__int64 GameRoutine_826320(_QWORD);
 __int64 GameHr_82d390(_QWORD, _QWORD);
 __int64 GameHr_82d4a0(_QWORD, __int64);
 __int64
@@ -29,8 +26,6 @@ __int64
         _QWORD);
 __int64 GameHr_876a40(_QWORD, _QWORD);
 __int64 GameHr_8aa110(_QWORD);
-__int64 GameRoutine_8e2280(_QWORD, _QWORD);
-__int64 GameRoutine_8e24a0(_QWORD, _QWORD);
 __int64 GameHr_8eb020(_QWORD, _QWORD);
 __int64 GameHr_8eb7a0(_QWORD, _QWORD);
 __int64 game_9a28e0(_QWORD);
@@ -126,7 +121,6 @@ __int64 GameHr_682a20(__int64);
 __int64 GameHr_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6e9fa0(_QWORD);
 __int64 GameHr_6ec020(_QWORD);
-__int64 GameRoutine_716760(__int64);
 __int64 GameRoutine_71bd40_alt1(unsigned __int8*,
                                 __int64) __asm__("GameRoutine_71bd40");
 __int64 _ZN4game6Stream8ReadDataINS_15BattleFieldDataEEEPKT_v(__int64);
@@ -141,9 +135,7 @@ __int64 GameRoutine_8eb020_alt1(__int64, __int64) __asm__("GameHr_8eb020");
 __int64 GameRoutine_8eb7a0_alt1(__int64, __int64) __asm__("GameHr_8eb7a0");
 __int64 GameHr_90dd20(_DWORD*, unsigned __int64);
 __int64 GameHr_90dea0(__int64, __int64*);
-__int64 GameRoutine_973a90(_QWORD*);
 __int64 GameHr_973f40(__int64, unsigned __int64);
-__int64 GameRoutine_974180(__int64, __int64*);
 __int64 GameVariable_829aa0(__int64, __int64);
 __int64 Impl_71e140(__int64, __int64*);
 __int64 Impl_71e3e0(__int64, __int64*);
@@ -3610,10 +3602,10 @@ __int64 Impl_Unknown9_71b700(__int64 a1, __int64 a2)
     *(_BYTE*)(v5 + 148) = *(_BYTE*)(v4 + 2140);
   }
   GameHr_82d390(a1 + 40, a2);
-  GameRoutine_8e2280(*(_QWORD*)(a1 + 128), a2);
+  GameReliance_8e2280(*(_QWORD*)(a1 + 128), a2);
   GameHr_8eb020(*(_QWORD*)(a1 + 176), a2);
   GameRoutine_71bd40(a1 + 328, a2);
-  GameRoutine_71d2c0(a1 + 404, a2);
+  Impl_71d2c0(a1 + 404, a2);
   v14 = game_HashString32("GameMode");
   v15 = *(_QWORD*)(a2 + 120);
   v30 = __PAIR64__(*(_DWORD*)(a2 + 20), v14);
@@ -3688,10 +3680,10 @@ __int64 Impl_Unknown10_71ba20(__int64 a1, __int64 a2)
   __int64 v29;
 
   GameHr_82d4a0(a1 + 40, (__int64)a2);
-  GameRoutine_8e24a0(*(_QWORD*)(a1 + 128), a2);
+  GameReliance_8e24a0(*(_QWORD*)(a1 + 128), a2);
   GameHr_8eb7a0(*(_QWORD*)(a1 + 176), a2);
   GameHr_71e140(a1 + 328, a2);
-  GameRoutine_71e3e0(a1 + 404, a2);
+  GameHr_71e3e0(a1 + 404, a2);
   LODWORD(v29) = game_HashString32("GameMode");
   GameHr_660280(a2, &v29, a1 + 12, 1);
   LODWORD(v29) = game_HashString32("Difficulty");

@@ -22,7 +22,6 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern char GameData_1a9f09e;
 extern char* GameData_20808f0[4];
-long double GameRoutine_1689c20(_QWORD, _QWORD, _QWORD);
 __int64
 game_gmap_anonymous_ProcGmapMap_UpdatePinIconImpl_closure_Invoke(__int64 a1,
                                                                  _QWORD* a2);

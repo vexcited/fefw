@@ -2,7 +2,6 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -25,7 +24,6 @@ __int64 ProcConversation_DeletingDestructor_1496750_alt1(__int64 a1) __asm__(
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_21f4000;
 extern __int64 GameData_22420e0;
-float GameRoutine_144f360(__int64);
 void ProcConversation_1496480();
 void game_facility_anonymous_ProcConversation_PlaySpecialTelop_closure_Invoke();
 __int64 ProcConversation_Destructor_14968a0_alt1(__int64* a1) __asm__(

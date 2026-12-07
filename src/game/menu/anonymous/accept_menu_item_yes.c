@@ -3,7 +3,6 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_821090(_QWORD);
-__int64 GameRoutine_9bd480(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 extern __int64 (*GameData_20fba30[])();

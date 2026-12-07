@@ -56,7 +56,6 @@ extern __int64 GameData_2265ee0;
 __n128 _ZN3snd4FadeC2Ef(_QWORD, double);
 __int64 _ZN3snd4FadeD2Ev(_QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
-__int64 GameRoutine_12b3d60(_QWORD);
 __int64 GameUnitRecord_130b980(_QWORD, _QWORD);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 Troop_133ed80(_QWORD, _QWORD);
@@ -122,16 +121,11 @@ __int64 _ZN4game10HashStringEPKc(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-__int64 GameRoutine_7eb740(_QWORD);
-__int64 GameRoutine_7ebae0(__int64 result, __int64);
-__int64 GameRoutine_7ec520(_QWORD);
-__int64 GameRoutine_7f2ec0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_7fb7a0(void);
 __int64 GameHr_7fc5c0(_QWORD, _QWORD, _QWORD);
 _QWORD* UnitMastery_7fe910(_QWORD* result, unsigned __int64, __int64, __int64,
                            __int64, __int64);
 __int64 game_map_anonymous_818500(float*, unsigned int*, __int64, _DWORD**);
-__int64 GameRoutine_828dc0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj11EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
@@ -139,9 +133,7 @@ __int64 GameHr_85a3c0(_QWORD, _QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_12GmapSpotDataEEEPKT_v(_QWORD);
 __int64 GameHr_89bb10(_QWORD, _QWORD);
 __int64 TransporterConst_89c760(__int64, __int64);
-__int64 GameRoutine_8ab360(_QWORD);
 __int64 GameHr_8ad520(_QWORD, _QWORD);
-__int64 GameRoutine_8e17a0(_QWORD);
 __int64 GameHr_8eab40(__int64*);
 __int64 GameHr_8eeb00(_QWORD);
 __int64 GameConverge_8ef040(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -155,12 +147,7 @@ __int64 GameHr_90dea0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_90e4a0(void);
 void __attribute__((noreturn)) GameRoutine_919f30(void);
 __int64 LegionPool_938160(_QWORD, _QWORD);
-__int64 GameRoutine_93a150(unsigned __int8*, unsigned __int8*, unsigned __int8*,
-                           unsigned __int8*);
-__int64 GameRoutine_93cc20(_QWORD, _QWORD);
 __int64 RidePool_93d4a0(_QWORD, _QWORD);
-__int64 GameRoutine_96a680(__int64, __int64, __int64*);
-__int64 GameRoutine_96bae0(void);
 __int64 GameHr_97b9e0(_QWORD, _QWORD);
 __int64 DepositoryMenuItem_9c12a0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_9c2e00(void);
