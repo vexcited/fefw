@@ -386,31 +386,27 @@ void ReleaseDecoderOutputBuffer(VideoDecoderTypes* decoder, uint32_t index,
   }
 }
 
-void GetDecoderOutputBufferProperties(uint16_t* pOutWidth,
+nn::Result GetDecoderOutputBufferProperties(uint16_t* pOutWidth,
   uint16_t* pOutHeight, uint16_t* pOutStride, uint16_t* pOutAlignedHeight,
   nn::TimeSpan* pOutTimeStamp, bool* pOutIsEndOfStream,
   VideoDecoderTypes* decoder, uint32_t index) {
   switch (decoder->type) {
     case VideoDecoderType_H264:
-      nn::codec::GetH264DecoderOutputBufferProperties(pOutWidth, pOutHeight,
-        pOutStride, pOutAlignedHeight, pOutTimeStamp, pOutIsEndOfStream,
-        decoder->Get<H264DecoderType>(), index);
-      return;
+      return nn::codec::GetH264DecoderOutputBufferProperties(pOutWidth,
+        pOutHeight, pOutStride, pOutAlignedHeight, pOutTimeStamp,
+        pOutIsEndOfStream, decoder->Get<H264DecoderType>(), index);
     case VideoDecoderType_Vp9:
-      nn::codec::GetVp9DecoderOutputBufferProperties(pOutWidth, pOutHeight,
-        pOutStride, pOutAlignedHeight, pOutTimeStamp, pOutIsEndOfStream,
-        decoder->Get<Vp9DecoderType>(), index);
-      return;
+      return nn::codec::GetVp9DecoderOutputBufferProperties(pOutWidth,
+        pOutHeight, pOutStride, pOutAlignedHeight, pOutTimeStamp,
+        pOutIsEndOfStream, decoder->Get<Vp9DecoderType>(), index);
     case VideoDecoderType_Av1:
-      nn::codec::GetAv1DecoderOutputBufferProperties(pOutWidth, pOutHeight,
-        pOutStride, pOutAlignedHeight, pOutTimeStamp, pOutIsEndOfStream,
-        decoder->Get<Av1DecoderType>(), index);
-      return;
+      return nn::codec::GetAv1DecoderOutputBufferProperties(pOutWidth,
+        pOutHeight, pOutStride, pOutAlignedHeight, pOutTimeStamp,
+        pOutIsEndOfStream, decoder->Get<Av1DecoderType>(), index);
     case VideoDecoderType_Vp8:
-      nn::codec::GetVp8DecoderOutputBufferProperties(pOutWidth, pOutHeight,
-        pOutStride, pOutAlignedHeight, pOutTimeStamp, pOutIsEndOfStream,
-        decoder->Get<Vp8DecoderType>(), index);
-      return;
+      return nn::codec::GetVp8DecoderOutputBufferProperties(pOutWidth,
+        pOutHeight, pOutStride, pOutAlignedHeight, pOutTimeStamp,
+        pOutIsEndOfStream, decoder->Get<Vp8DecoderType>(), index);
     default:
       nn::detail::UnexpectedDefaultImpl();
   }
