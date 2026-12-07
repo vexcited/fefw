@@ -53098,7 +53098,6 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1116400,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x1116400
 1116430,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1116430v
 1116440,12,verified,src/game/game_trivial.cpp,_Z16GameStub_1116440v
-1116460,2116,verified,src/game/character/unplaced_4.c,game_character_1116460
 1117fb0,548,verified,src/game/character/unplaced_4.c,game_character_1117fb0
 11182e0,1048,verified,src/game/character/unplaced_5.c,game_character_11182e0
 1118720,392,verified,src/game/unnamed/b016_1.c,GameHr_1118720
