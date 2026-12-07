@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_633980(_QWORD* result, __int64*);
+_QWORD* GameHr_633980(_QWORD* result, __int64*);
 __attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
                                                    unsigned int);
-__int64 GameRoutine_631820(__int64);
-__int64 GameRoutine_632cd0(__int64, __int64);
+__int64 GameHr_631820(__int64);
+__int64 GameHr_632cd0(__int64, __int64);
 __int64 fs_635a60(__int64, __int64*, char, char, __int64, __int64);
 __int64 nn_os_AcquireWriteLock(__int64);
 __int64 nn_os_LockMutex(__int64);
@@ -165,7 +165,7 @@ LABEL_6:
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  GameRoutine_633980((_QWORD*)v8, (__int64*)&f_.v28),
+  GameHr_633980((_QWORD*)v8, (__int64*)&f_.v28),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
@@ -187,7 +187,7 @@ LABEL_6:
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  GameRoutine_632cd0(v3, v8),
+  GameHr_632cd0(v3, v8),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
@@ -198,7 +198,7 @@ LABEL_6:
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  GameRoutine_631820(v8),
+  GameHr_631820(v8),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
