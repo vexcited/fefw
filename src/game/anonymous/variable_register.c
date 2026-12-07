@@ -6,7 +6,7 @@ _QWORD* GameVariable_826e40(__int64, unsigned int, _QWORD*, int, int, int, int,
                             char);
 _QWORD* GameVariable_827070(__int64, unsigned int, __int64*, __int64*, int,
                             char);
-__int64 GameRoutine_7a8220(_QWORD, _QWORD);
+__int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -52,7 +52,7 @@ __int64 VariableRegister_833860(__int64 result, __int64 a2, __int64 a3,
 _QWORD*
 game_anonymous_VariableRegister_RegisterAsset_closure_Invoke(__int64 a1,
                                                              _QWORD* a2);
-__int64 GameRoutine_717fc0(_QWORD, _QWORD);
+__int64 GameHr_717fc0(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 game_GameModeData_instance_;
 _QWORD*
@@ -73,7 +73,7 @@ unsigned __int64 game_anonymous_VariableRegister_RegisterKeyMap_closure_Invoke(
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
+int memcmp_plt(__int64, __int64, unsigned __int64);
 void VariableRegister_832460(__int64 result, unsigned __int8* a2);
 void VariableRegister_832620(__int64 result, _QWORD* a2);
 
@@ -228,7 +228,7 @@ __int64 game_anonymous_VariableRegister_RegisterRead_closure_Invoke(__int64 a1,
   memcpy(v6, v2, v5);
 LABEL_10:
   v6[v5] = 0;
-  result = GameRoutine_7a8220(v3, v10);
+  result = GameHr_7a8220(v3, v10);
   if ((v10[0] & 1) != 0 && ((char*)v10[2]) != nullptr) {
     v9 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -1156,7 +1156,7 @@ void VariableRegister_832460(__int64 result, unsigned __int8* a2)
         else {
           v20 = v19;
         }
-        result = GameRoutine_1a09cf0(v16, v18, v20);
+        result = memcmp_plt(v16, v18, v20);
         if ((_DWORD)result != 0) {
           if ((result & 0x80000000) != 0) {
             goto LABEL_26;
@@ -1223,7 +1223,7 @@ void VariableRegister_832460(__int64 result, unsigned __int8* a2)
             else {
               v40 = v38;
             }
-            result = GameRoutine_1a09cf0((__int64)v24, v39, v40);
+            result = memcmp_plt((__int64)v24, v39, v40);
             if ((_DWORD)result == 0) {
               if (v25 >= v38) {
               LABEL_4:
@@ -1337,7 +1337,7 @@ void VariableRegister_832620(__int64 result, _QWORD* a2)
       else {
         v20 = v18;
       }
-      result = GameRoutine_1a09cf0(v15, v19, v20);
+      result = memcmp_plt(v15, v19, v20);
       if ((_DWORD)result != 0) {
         if ((result & 0x80000000) != 0) {
           goto LABEL_25;
@@ -1399,7 +1399,7 @@ void VariableRegister_832620(__int64 result, _QWORD* a2)
           else {
             v37 = v35;
           }
-          result = GameRoutine_1a09cf0((__int64)v24, v36, v37);
+          result = memcmp_plt((__int64)v24, v36, v37);
           if ((_DWORD)result == 0) {
             if (v25 >= v35) {
             LABEL_4:
@@ -3160,7 +3160,7 @@ game_anonymous_VariableRegister_RegisterAchieve_closure0_Invoke(__int64 result)
     v3 = v1[14];
     v4 = v1[15];
     if (v4 == v3) {
-      return GameRoutine_717fc0(v2, 1);
+      return GameHr_717fc0(v2, 1);
     }
     else {
       while (1) {
@@ -3188,7 +3188,7 @@ game_anonymous_VariableRegister_RegisterAchieve_closure0_Invoke(__int64 result)
         }
         v3 += 24;
         if (v3 == v4) {
-          return GameRoutine_717fc0(v2, 1);
+          return GameHr_717fc0(v2, 1);
         }
       }
     }

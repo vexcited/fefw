@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _BYTE* ProcInst_657a50(__int64, char);
-__int64 GameRoutine_657460(__int64*, const char*, char);
-__int64 GameRoutine_878850(__int64);
-__int64 GameRoutine_8a9eb0(__int64 result);
+__int64 GameHr_657460(__int64*, const char*, char);
+__int64 GameHr_878850(__int64);
+__int64 GameHr_8a9eb0(__int64 result);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562680(__int64 result, const char*, float);
 __int64 Stream_Unknown2(__int64, unsigned int*);
@@ -70,10 +70,10 @@ __int64 game_anonymous_87b0a0(__int64 result);
 void game_anonymous_87b0e0(__int64 a1);
 __int64 game_anonymous_87b3e0(__int64 result);
 __int64 game_anonymous_9ac060(__int64 result);
-__int64 GameRoutine_174aa80(__int64, __int64, __int64, __int64*, _QWORD*);
+__int64 GameHr_174aa80(__int64, __int64, __int64, __int64*, _QWORD*);
 __int64 game_facility_14683e0(__int64);
 extern __int64 game_facility_FacilityView_instance_;
-void GameRoutine_146b6c0();
+void GameHr_146b6c0();
 __int64 game_anonymous_8b7c50(__int64 a1);
 __int64 game_anonymous_8b7c60(__int64* a1);
 __int64 game_facility_14686c0(__int64);
@@ -342,7 +342,7 @@ void game_anonymous_87b0e0(__int64 a1)
         } while (v24 != 0);
       }
     }
-    v10 = GameRoutine_657460(*v9, v6, 0);
+    v10 = GameHr_657460(*v9, v6, 0);
     if (v10 == 0) {
       v11 = *v9;
       v44 = 0;
@@ -432,7 +432,7 @@ void game_anonymous_87b0e0(__int64 a1)
       v34 = GameData_21eea58;
       LODWORD(v44) = 0;
       Stream_Unknown2(GameData_21eea58 + 464, (unsigned int*)&v44);
-      GameRoutine_8a9eb0(v34 + 464);
+      GameHr_8a9eb0(v34 + 464);
       Stream_Unknown3(v34 + 464, 0);
     }
   }
@@ -479,7 +479,7 @@ __int64 game_anonymous_87b3e0(__int64 result)
     }
     v12[0] = v6;
     v12[1] = v7;
-    return GameRoutine_878850((__int64)v12);
+    return GameHr_878850((__int64)v12);
   }
   return result;
 }
@@ -492,10 +492,10 @@ __int64 game_anonymous_8b7c60(__int64* a1)
 
   if (game_facility_FacilityView_instance_ != 0) {
     v1 = a1;
-    GameRoutine_146b6c0();
+    GameHr_146b6c0();
     a1 = v1;
   }
-  return GameRoutine_174aa80((__int64)a1, a1[21], a1[22], a1 + 23,
+  return GameHr_174aa80((__int64)a1, a1[21], a1[22], a1 + 23,
                              (__int64*)((char*)a1 + 206));
 }
 

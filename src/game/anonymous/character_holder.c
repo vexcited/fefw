@@ -15,8 +15,8 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void CharacterHolder_DeletingDestructor(_QWORD* a1);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_136bd80(unsigned __int64*);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 GameHr_136bd80(unsigned __int64*);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_HashString(__int64 result);
@@ -130,7 +130,7 @@ bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4)
   if (game_97e640((unsigned __int8*)a1, a2, a3, nullptr, 0, 0) &&
       ((*(_BYTE*)a1 & 1) == 0 ? (v8 = a1 + 1) : (v8 = *(_QWORD*)(a1 + 16)),
        v53_.v54 = v8, v53_.v53 = game_HashString(v8),
-       (GameRoutine_136bd80((unsigned __int64*)&v53_.v53) & 1) == 0)) {
+       (GameHr_136bd80((unsigned __int64*)&v53_.v53) & 1) == 0)) {
     v17 = (__int64*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 24,
                                                    16, 0);
     v10 = v17 + 3;
@@ -153,7 +153,7 @@ bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4)
   if (game_97e640((unsigned __int8*)a1, a2, a3, nullptr, 1u, 0) &&
       ((*(_BYTE*)a1 & 1) == 0 ? (v11 = a1 + 1) : (v11 = *(_QWORD*)(a1 + 16)),
        v53_.v54 = v11, v53_.v53 = game_HashString(v11),
-       (GameRoutine_136bd80((unsigned __int64*)&v53_.v53) & 1) == 0)) {
+       (GameHr_136bd80((unsigned __int64*)&v53_.v53) & 1) == 0)) {
     v19 = (unsigned __int64)v10 - v9;
     v20 = 0xAAAAAAAAAAAAAAABLL * (((__int64)v10 - v9) >> 3);
     v21 = v20 + 1;
@@ -193,7 +193,7 @@ bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4)
     }
     v10 = v27 + 3;
     v12 = (__int64)v27 - v19;
-    GameRoutine_1a0b950(v12, v9, v19);
+    memcpy_plt(v12, v9, v19);
     if (v9 != 0) {
       v29 = 128;
       if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {
@@ -212,7 +212,7 @@ bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4)
   v14 = (*(_BYTE*)a1 & 1) != 0 ? *(_QWORD*)(a1 + 16) : a1 + 1;
   v53_.v54 = v14;
   v53_.v53 = game_HashString(v14);
-  if ((GameRoutine_136bd80((unsigned __int64*)&v53_.v53) & 1) != 0) {
+  if ((GameHr_136bd80((unsigned __int64*)&v53_.v53) & 1) != 0) {
     goto LABEL_62;
   }
   if (v10 < v13) {
@@ -267,7 +267,7 @@ LABEL_54:
   }
   v10 = v30 + 3;
   v32 = (__int64)v30 - v24;
-  GameRoutine_1a0b950(v32, v12, v24);
+  memcpy_plt(v32, v12, v24);
   if (v12 != 0) {
     v33 = 128;
     if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {

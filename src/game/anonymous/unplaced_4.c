@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameSubquestData_1256b40(PSEUDO_X8, __int64*);
 __attribute__((swiftcall)) void GameSubquestData_1256d00(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void GameSubquestData_1264da0(PSEUDO_X8, __int64*);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_1261500(__int64*, __int64, __int64);
+__int64 GameHr_1261500(__int64*, __int64, __int64);
 __int64 ProcList_9bd480(__int64);
 __int64 RidePool_93d820(__int64 result);
 __int64 RidePool_93d8e0(__int64);
@@ -254,7 +254,7 @@ void game_anonymous_1260fa0(__int64* a1, __int64* a2, _BYTE* a3)
     v59_.v67 = 0;
     v59_.v70 = 1065353216;
     v58 = game_anonymous_DeliveryItemExecutor_vtable;
-    GameRoutine_1261500(v18, v19, (__int64)&v58);
+    GameHr_1261500(v18, v19, (__int64)&v58);
     GameHr_1261760(&v58);
     if (v18 != nullptr) {
       v23 = 128;
@@ -298,7 +298,7 @@ void game_anonymous_1260fa0(__int64* a1, __int64* a2, _BYTE* a3)
     v59_.v70 = 1065353216;
     v59_.v71 = 0;
     v58 = game_anonymous_DeliveryKindExecutor_vtable;
-    GameRoutine_1261500(v27, v28, (__int64)&v58);
+    GameHr_1261500(v27, v28, (__int64)&v58);
     GameHr_1261760(&v58);
     if (v27 != nullptr) {
       v32 = 128;

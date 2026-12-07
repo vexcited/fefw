@@ -3,16 +3,16 @@
 #include "decomp/pseudo_float.h"
 
 #pragma GCC visibility push(hidden)
-void GameRoutine_1560940(__int64*, const char*);
-__int64 GameRoutine_1a09c50(__int64);
-__int64 GameRoutine_1a0a0c0(__int64);
+void LayoutAccessor_1560940(__int64*, const char*);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(__int64);
+__int64 _ZNSt3__119__shared_weak_count4lockEv_plt(__int64);
 
 __int64 GameManager_a360a0(_QWORD, _QWORD);
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_1553220(_QWORD);
 __int64 GameRoutine_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -36,8 +36,8 @@ __int64 ProcStaffRollSeq_19c0d70(__int64 result);
 _QWORD* ProcStaffRollSeq_19c0de0(_QWORD* a1, _QWORD* a2, unsigned __int64 a3);
 __int64 ProcStaffRollSeq_19c2710_alt1(__int64 result) __asm__(
     "ProcStaffRollSeq_19c2710");
-__int64 GameRoutine_6380e0(_QWORD, _QWORD);
-__int64 GameRoutine_64be60();
+__int64 GameHr_6380e0(_QWORD, _QWORD);
+__int64 GameHr_64be60();
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 std___1_locale_Destroy_locale(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
@@ -60,10 +60,10 @@ __int64 ProcStaffRollSeq_19c14a0(__int64* a1, __int64 a2, const char* a3,
 __int64 ProcStaffRollSeq_19c16a0(__int64 a1, __int64 a2, const char* a3,
                                  const char* a4, const char* a5, float a6);
 __int64* GameRoutine_6380e0_alt1(__int64,
-                                 __int64**) __asm__("GameRoutine_6380e0");
+                                 __int64**) __asm__("GameHr_6380e0");
 __int64 GameHr_a360a0(__int64 result, __int64);
-__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameRoutine_1553220");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameHr_1553220");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 LayoutAccessor_155e140(__int64*);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
@@ -85,7 +85,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_19c29e0(const char*);
-__int64 GameRoutine_5fc1f0(__int64);
+__int64 GameHr_5fc1f0(__int64);
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 Pane_58f8a0(__int64);
@@ -111,8 +111,8 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_g_game_setting_ptr;
 float ui_LayoutAccessor_SetPaneTranslate(__int64*, const char*, __int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_19bf2f0(__int64*);
+void game_156c5d0(__int64, __int64, char);
+void GameHr_19bf2f0(__int64*);
 void __attribute__((noreturn)) GameRoutine_19c29b0();
 void __attribute__((noreturn)) GameRoutine_60a210();
 void snd_Fade_Fade_10c910(__int64, int);
@@ -122,7 +122,7 @@ __int64 ProcStaffRollSeq_BigDrawObj_Unknown6(__int64 a1);
 __int64 ProcStaffRollSeq_MiddleDrawObj_Unknown6(__int64 a1);
 __int64 ProcStaffRollSeq_ActorDrawObj_Unknown6(__int64 a1);
 _QWORD* LayoutAccessor_1560520(__int64*, const char*, const char*, const char*);
-__int64 GameRoutine_155f760(__int64, __int64, const char*);
+__int64 ui_155f760(__int64, __int64, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 float ui_LayoutAccessor_GetPaneSize(__int64*, const char*);
 __int64 ProcStaffRollSeq_19c1aa0(__int64 a1);
@@ -1015,7 +1015,7 @@ void ProcStaffRollSeq_Unknown2(__int64 a1)
           v122 = *(_DWORD*)(v120 + 656);
           nn_os_ReleaseReadLock(v120 + 696);
           if ((v122 & 8) != 0) {
-            v123 = *(_QWORD*)(GameRoutine_5fc1f0(
+            v123 = *(_QWORD*)(GameHr_5fc1f0(
                                   *(_QWORD*)(*(_QWORD*)(v114 + 16) + 592LL)) +
                               40);
             v124 = *(__int64**)(v114 + 8);
@@ -1061,7 +1061,7 @@ void ProcStaffRollSeq_Unknown2(__int64 a1)
         }
         *(_QWORD*)(a1 + 248) = v134;
         if (v184 != v134) {
-          GameRoutine_19bf2f0(*(__int64**)(v134 + 16));
+          GameHr_19bf2f0(*(__int64**)(v134 + 16));
         }
       }
     }
@@ -1491,7 +1491,7 @@ __int64 ProcStaffRollSeq_19c0d70(__int64 result)
   v1 = *(_QWORD*)(result + 40);
   if (v1 != 0) {
     v2 = result;
-    result = GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    result = GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
     *(_QWORD*)(v2 + 40) = 0;
   }
   return result;
@@ -2109,7 +2109,7 @@ __attribute__((swiftcall)) void ProcStaffRollSeq_19c1860(PSEUDO_X8 x8_,
     v27_.v27[0] = 0;
     v27_.v28 = 0;
     v20_.v21 = 0;
-    v20_.v22 = GameRoutine_64be60;
+    v20_.v22 = GameHr_64be60;
     v29_.v29[0] = "{}_{}";
     v29_.v29[1] = (__typeof__(v29_.v29[1]))((const char*)v29_.v29[0] + 5);
     v29_.v31 = 0;
@@ -2300,7 +2300,7 @@ LABEL_20:
   LABEL_25:
     v21 = v9[2];
     if (v21 != 0) {
-      v22 = (int32x4_t*)GameRoutine_155f760((__int64)v9, v21, v13),
+      v22 = (int32x4_t*)ui_155f760((__int64)v9, v21, v13),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s1", "=w"));
       v12 = 0;
       if (v22 != nullptr) {
@@ -2447,7 +2447,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
         v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
         v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(float, "s2", "=w"));
         if (v20 != 0) {
-          GameRoutine_156c5d0(v20, v19, 0),
+          game_156c5d0(v20, v19, 0),
               v30 = COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(float, "s1", "=w")),
               v31 = COERCE_AS(__typeof__(v31),
@@ -2471,7 +2471,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
         v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
         v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(float, "s2", "=w"));
         if (v22 != 0) {
-          GameRoutine_156c5d0(v22, v21, 0),
+          game_156c5d0(v22, v21, 0),
               v30 = COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(float, "s1", "=w")),
               v31 = COERCE_AS(__typeof__(v31),
@@ -2540,7 +2540,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
           v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
           v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(float, "s2", "=w"));
           if (v39 != 0) {
-            GameRoutine_156c5d0(v39, v38, 0),
+            game_156c5d0(v39, v38, 0),
                 v30 = COERCE_AS(__typeof__(v30),
                                 PSEUDO_REGISTER(float, "s1", "=w")),
                 v31 = COERCE_AS(__typeof__(v31),
@@ -2573,7 +2573,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
           v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
           v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(float, "s2", "=w"));
           if (v41 != 0) {
-            GameRoutine_156c5d0(v41, v40, 0),
+            game_156c5d0(v41, v40, 0),
                 v30 = COERCE_AS(__typeof__(v30),
                                 PSEUDO_REGISTER(float, "s1", "=w")),
                 v31 = COERCE_AS(__typeof__(v31),
@@ -2608,7 +2608,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
         v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
         v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(float, "s2", "=w"));
         if (v15 != 0) {
-          GameRoutine_156c5d0(v15, v14, 0),
+          game_156c5d0(v15, v14, 0),
               v30 = COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(float, "s1", "=w")),
               v31 = COERCE_AS(__typeof__(v31),
@@ -2651,7 +2651,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
       v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
       v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(float, "s2", "=w"));
       if (v42 != 0) {
-        GameRoutine_156c5d0(v42, (__int64)&GameData_1a9f09e, 0),
+        game_156c5d0(v42, (__int64)&GameData_1a9f09e, 0),
             v30 =
                 COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s1", "=w")),
             v31 =
@@ -2690,7 +2690,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
           }
           v25 = &GameData_1a9f09e;
         LABEL_76:
-          GameRoutine_156c5d0(v24, (__int64)v25, 0),
+          game_156c5d0(v24, (__int64)v25, 0),
               v30 = COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(float, "s1", "=w")),
               v31 = COERCE_AS(__typeof__(v31),
@@ -2708,7 +2708,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
         }
         v27 = &GameData_1a9f09e;
       LABEL_73:
-        GameRoutine_156c5d0(v26, (__int64)v27, 0),
+        game_156c5d0(v26, (__int64)v27, 0),
             v30 =
                 COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s1", "=w")),
             v31 =
@@ -2721,7 +2721,7 @@ __int64 ProcStaffRollSeq_StaffDrawObj_Unknown6(__int64 a1)
       }
       v13 = &GameData_1a9f09e;
     LABEL_48:
-      GameRoutine_156c5d0(v12, (__int64)v13, 0),
+      game_156c5d0(v12, (__int64)v13, 0),
           v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s1", "=w")),
           v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s2", "=w")),
           v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -2795,7 +2795,7 @@ __int64 ProcStaffRollSeq_BigDrawObj_Unknown6(__int64 a1)
     if (v10 != 0) {
       v11 = ui_LayoutAccessor_FindTextBox(v8, (__int64)"T_Txt");
       if (v11 != 0) {
-        GameRoutine_156c5d0(v11, v10, 0);
+        game_156c5d0(v11, v10, 0);
       }
     }
     result = v12_.v13;
@@ -2850,7 +2850,7 @@ __int64 ProcStaffRollSeq_MiddleDrawObj_Unknown6(__int64 a1)
     if (v10 != 0) {
       v11 = ui_LayoutAccessor_FindTextBox(v8, (__int64)"T_Txt");
       if (v11 != 0) {
-        GameRoutine_156c5d0(v11, v10, 0);
+        game_156c5d0(v11, v10, 0);
       }
     }
     result = v12_.v13;
@@ -2970,14 +2970,14 @@ __int64 ProcStaffRollSeq_ActorDrawObj_Unknown6(__int64 a1)
     if (v10 != 0) {
       v11 = ui_LayoutAccessor_FindTextBox(v8, (__int64)"T_Character");
       if (v11 != 0) {
-        GameRoutine_156c5d0(v11, v10, 0);
+        game_156c5d0(v11, v10, 0);
       }
     }
     v12 = (*(_BYTE*)(a1 + 40) & 1) != 0 ? *(_QWORD*)(a1 + 56) : a1 + 41;
     if (v12 != 0) {
       v13 = ui_LayoutAccessor_FindTextBox(v8, (__int64)"T_Actor");
       if (v13 != 0) {
-        GameRoutine_156c5d0(v13, v12, 0);
+        game_156c5d0(v13, v12, 0);
       }
     }
     result = v14_.v15;
@@ -3027,7 +3027,7 @@ void ProcStaffRollSeq_19c2030(__int64 a1, float a2, long double a3)
         else {
           v13 = (const char*)(a1 + 121);
         }
-        GameRoutine_1560940(*(__int64**)(a1 + 112), v13);
+        LayoutAccessor_1560940(*(__int64**)(a1 + 112), v13);
         *(_BYTE*)(a1 + 8) = 1;
       }
       else {
@@ -3041,7 +3041,7 @@ void ProcStaffRollSeq_19c2030(__int64 a1, float a2, long double a3)
         if (v6[2] != 0 && v6[1] != 0) {
           v21 = *(unsigned int*)(a1 + 88);
           v22 = a3;
-          v8 = GameRoutine_1a0a0c0(v6[1]);
+          v8 = _ZNSt3__119__shared_weak_count4lockEv_plt(v6[1]);
           if (v8 == 0) {
             goto LABEL_25;
           }
@@ -3061,7 +3061,7 @@ void ProcStaffRollSeq_19c2030(__int64 a1, float a2, long double a3)
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             v14 = v8;
             (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
-            GameRoutine_1a09c50(v14);
+            _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v14);
           }
           if (!v11) {
             if ((v3 & 1) == 0) {
@@ -3077,7 +3077,7 @@ void ProcStaffRollSeq_19c2030(__int64 a1, float a2, long double a3)
           }
           v16 = v6[2];
           if (v16 != 0) {
-            v17 = GameRoutine_155f760((__int64)v6, v16, v7);
+            v17 = ui_155f760((__int64)v6, v16, v7);
             LANES128(v18).n128_u64[1] = 0;
             if (v17 != 0) {
               v19 = *(int32x2_t**)(v17 + 24);

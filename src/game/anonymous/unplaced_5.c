@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameHr_1366ac0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
                                              __int64);
 __int64 GameHr_1369920(__int64 result, char);
-__int64 GameRoutine_1033670(__int64, int);
+__int64 GameHr_1033670(__int64, int);
 __int64 Manager_a4b3c0(__int64);
 __int64 game_1366260(const char*, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -55,7 +55,7 @@ __int64 game_anonymous_19b6940(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
     std___1___shared_weak_count___release_weak(v5);
   }
-  return GameRoutine_1033670(a1, 0);
+  return GameHr_1033670(a1, 0);
 }
 
 void game_anonymous_19bef40(__int64 a1)

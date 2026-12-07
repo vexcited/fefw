@@ -29,8 +29,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_g_game_setting;
 extern __int64 game_sound_g_game_sound;
-void GameRoutine_810ef0();
-void GameRoutine_9a44a0();
+void GameHr_810ef0();
+void GameHr_9a44a0();
 void ProcGameSkip_Unknown2(__int64 a1, long double a2);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
@@ -296,7 +296,7 @@ LABEL_27:
       }
       v19 = a1;
       *(_BYTE*)(a1 + 152) = 3;
-      GameRoutine_9a44a0();
+      GameHr_9a44a0();
       v12 = *(unsigned __int8*)(v19 + 152);
       v15 = *(_DWORD*)(v19 + 156);
       if (v12 != 3) {
@@ -378,7 +378,7 @@ LABEL_78:
       snd_Fade_Destroy_Fade(v33);
     }
   }
-  GameRoutine_810ef0();
+  GameHr_810ef0();
   if (game_ProcFadeView_instance_ != 0) {
     *(_BYTE*)(game_ProcFadeView_instance_ + 480) = v11;
   }

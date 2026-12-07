@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_138a5a0(_QWORD);
-__int64 GameRoutine_14869b0(_QWORD);
+__int64 SceneManager_138a5a0(_QWORD);
+__int64 GameHr_14869b0(_QWORD);
 __int64 GameRoutine_1487e00(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
@@ -137,8 +137,8 @@ __int64 ProcJobIntroScene_a0eec0()
 {
   __int64 v0;
 
-  v0 = GameRoutine_138a5a0(GameData_21f4000);
-  return GameRoutine_14869b0(v0);
+  v0 = SceneManager_138a5a0(GameData_21f4000);
+  return GameHr_14869b0(v0);
 }
 
 void ProcJobIntroScene_a0eef0()

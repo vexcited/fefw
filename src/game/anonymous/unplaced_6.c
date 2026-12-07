@@ -12,13 +12,13 @@ __int64 game_anonymous_19b9520(_QWORD*);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 bool DeliveryKindExecutor_12638e0(_QWORD*, int, int);
-bool GameRoutine_19bc360(__int64);
+bool GameHr_19bc360(__int64);
 char* GameRoutine_6e7840(char*, char*, char*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 int strcmp(const char*, const char*);
 __int64 strcmp_alt1(const char*, const char*) __asm__("strcmp");
-unsigned __int64 GameRoutine_682bc0(_QWORD*, __int64);
+unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 unsigned __int64 ProcAfterEpisodeSeq_19bac40(unsigned __int64 result);
 void __attribute__((noreturn)) String_60a250(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -594,7 +594,7 @@ __int64 game_anonymous_19bc420(__int64 a1, unsigned __int64 a2, const char* a3)
     __int64 v51;
   } v49_;
 
-  result = ((__int64 (*)(__int64))GameRoutine_19bc360)(a2);
+  result = ((__int64 (*)(__int64))GameHr_19bc360)(a2);
   if ((result & 1) == 0) {
     v7 = *(unsigned __int64***)(a1 + 168);
     v8 = (unsigned __int64**)(a1 + 160);
@@ -603,7 +603,7 @@ __int64 game_anonymous_19bc420(__int64 a1, unsigned __int64 a2, const char* a3)
         v9 = v7[2];
         if (*v9 != 0) {
           v10 = game_GameModeData_instance_;
-          GameRoutine_682bc0(&v49_.v49, *(_QWORD*)(*v9 + 32));
+          GameHr_682bc0(&v49_.v49, *(_QWORD*)(*v9 + 32));
           result = GameConverge_8e7ca0(*(_QWORD*)(v10 + 176), v49_.v49);
           if (((result & 1) == 0 || v9[2] != 0) && *(_OWORD*)(v9 + 1) != 0) {
             result = strcmp_alt1(*(const char**)(*v9 + 32), a3);
@@ -624,7 +624,7 @@ __int64 game_anonymous_19bc420(__int64 a1, unsigned __int64 a2, const char* a3)
                                   memory_order_relaxed);
       }
       if (v12 != 0) {
-        result = ((__int64 (*)(__int64))GameRoutine_19bc360)(v12);
+        result = ((__int64 (*)(__int64))GameHr_19bc360)(v12);
         if ((result & 1) == 0) {
           v14 = *(_QWORD*)(v12 + 8);
           v13 = *(_QWORD*)(v12 + 16);

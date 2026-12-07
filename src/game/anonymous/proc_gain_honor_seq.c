@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
 __int64 ItemSeq_8af940(__int64, __int64*, __int64, char**, char**, char);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -13,7 +13,7 @@ extern __int64 (*GameData_1fa9000[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* game_vstring_kEmpty_ptr[2];
-unsigned __int64 GameRoutine_887920(_QWORD*, __int64);
+unsigned __int64 GameHr_887920(_QWORD*, __int64);
 void __attribute__((noreturn)) GameRoutine_6e5c60(void);
 __int64 ProcGainHonorSeq_8b2d70(__int64 result);
 _QWORD* game_anonymous_ProcGainHonorSeq_Lv_closure0_Clone(__int64 a1);
@@ -24,7 +24,7 @@ __int64 game_anonymous_ProcGainHonorSeq_Lv_closure0_Invoke_alt1(
     __int64* a2) __asm__("game_anonymous_ProcGainHonorSeq_Lv_closure0_Invoke");
 __attribute__((swiftcall)) void game_9c5fd0(PSEUDO_X8, __int64 result, int);
 __int64 GameHr_1382760(__int64, int, int);
-__int64 GameRoutine_715440();
+__int64 GameHr_715440();
 __int64 ProcList_9bd480(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -82,7 +82,7 @@ void game_anonymous_ProcGainHonorSeq_Lv(__int64 a1)
     __int64 v29;
   } v24_;
 
-  v2 = GameRoutine_715440();
+  v2 = GameHr_715440();
   if (v2 <= (signed __int32)*(_DWORD*)(a1 + 152)) {
     return;
   }
@@ -219,8 +219,8 @@ __int64 ProcGainHonorSeq_8b2d70(__int64 result)
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v1 = result;
-    GameRoutine_887920(&v2, (__int64)&GameData_1abbb9c);
-    return GameRoutine_162aea0(v1, &v2);
+    GameHr_887920(&v2, (__int64)&GameData_1abbb9c);
+    return GameHr_162aea0(v1, &v2);
   }
   return result;
 }

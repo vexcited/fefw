@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_65d6c0(_QWORD);
+__int64 GameHr_65d6c0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -20,8 +20,8 @@ __int64 ProcSaveRestore_Destructor(__int64 a1)
   __int64 v5;
 
   *(_QWORD*)a1 = game_anonymous_ProcSaveRestore_vtable;
-  GameRoutine_65d6c0(a1 + 352);
-  GameRoutine_65d6c0(a1 + 224);
+  GameHr_65d6c0(a1 + 352);
+  GameHr_65d6c0(a1 + 224);
   v2 = *(_QWORD**)(a1 + 208);
   if (v2 == (_QWORD*)(a1 + 176)) {
     v3 = 32;
@@ -61,8 +61,8 @@ __int64 ProcSaveRestore_DeletingDestructor(__int64 a1)
   __int64 v7;
 
   *(_QWORD*)a1 = game_anonymous_ProcSaveRestore_vtable;
-  GameRoutine_65d6c0(a1 + 352);
-  GameRoutine_65d6c0(a1 + 224);
+  GameHr_65d6c0(a1 + 352);
+  GameHr_65d6c0(a1 + 224);
   v2 = *(_QWORD**)(a1 + 208);
   if (v2 == (_QWORD*)(a1 + 176)) {
     v3 = 32;

@@ -12,7 +12,7 @@ __int64 ProcNotice_Destructor_alt1(__int64 a1) __asm__("ProcNotice_Destructor");
 __int64 ProcNotice_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcNotice_DeletingDestructor");
 __int64 GameRoutine_162aea0(void);
-__int64 GameRoutine_1904520(_QWORD, _QWORD);
+__int64 GameHr_1904520(_QWORD, _QWORD);
 __int64 GameRoutine_9caac0(_QWORD, _QWORD);
 __int64 ProcList_9bd480(__int64);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
@@ -352,7 +352,7 @@ __int64 ProcNotice_9d6340(__int64 result)
 __int64 ProcNotice_9d63a0(__int64 result)
 {
   if (*(_QWORD*)(result + 184) != *(_QWORD*)(result + 176)) {
-    return GameRoutine_1904520(result, result + 176);
+    return GameHr_1904520(result, result + 176);
   }
   return result;
 }

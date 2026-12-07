@@ -10,13 +10,13 @@ extern __int64 (*game_anonymous_ProcGrowSeq_vtable[])();
 extern __int64 GameData_21ca2f8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcGrowSeq_Destructor(__int64 a1);
-__int64 GameRoutine_1373b10(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1373bf0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17685e0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1373b10(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1373bf0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_telop_17685e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_67ef00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6fcb20(_QWORD, _QWORD);
+__int64 GameHr_6fcb20(_QWORD, _QWORD);
 __int64 GameRoutine_7fb7c0(_QWORD);
-__int64 GameRoutine_932360(_QWORD, _QWORD);
+__int64 GameHr_932360(_QWORD, _QWORD);
 __int64 UnitSkillList_84d980(_QWORD, _QWORD);
 __int64 Unit_6cc580(_QWORD, _QWORD, _QWORD);
 __int64 Unit_6cc9e0(_QWORD, _QWORD, _QWORD);
@@ -38,7 +38,7 @@ __int64 game_anonymous_ProcGrowSeq_LevelUp_closure_Invoke(__int64 result);
 __int64 game_anonymous_ProcGrowSeq_UpdateLearn_closure_Invoke(__int64 result,
                                                               __int64* a2);
 __int64* AchieveMap_9b19a0(__int64* result, unsigned __int8, unsigned __int8);
-__int64 GameRoutine_9b11a0(_QWORD*, unsigned __int64*, __int64);
+__int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, __int64);
 __int64 game_HashString(__int64 result);
 __int64 game_HashString32(__int64 result);
 __int64 game_telop_1745d80(__int64, __int64, int, char, __int64);
@@ -67,7 +67,7 @@ __int64 game_67ef00(__int64 result, __int64, __int64);
 __int64
 game_Unit_Unknown6c4610_alt1(__int64) __asm__("game_Unit_Unknown6c4610");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-bool GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameRoutine_6fcb20");
+bool GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameHr_6fcb20");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -212,7 +212,7 @@ __int64* ProcGrowSeq_7fa8f0(__int64* result)
           v5 = &GameData_1a8d262;
         }
         v7_.v7 = game_HashString((__int64)v5);
-        GameRoutine_9b11a0(GameData_21f61c0, (unsigned __int64*)&v7_.v7, 1);
+        GameHr_9b11a0(GameData_21f61c0, (unsigned __int64*)&v7_.v7, 1);
       LABEL_4:
         v7_.v7 = *(_QWORD*)(v2[19] + 392);
         result = AchieveMap_9b19a0(&v7_.v7, v3, v6);
@@ -290,7 +290,7 @@ __int64 ProcGrowSeq_7faa40(__int64 result)
         v16 = *(_DWORD**)(v15 + 800);
         for (i = *(_DWORD**)(v15 + 808); v16 != i; ++v16) {
           if ((*v16 & 0xFFF) != 0) {
-            result = GameRoutine_6fcb20(
+            result = GameHr_6fcb20(
                 *(_QWORD*)(*(_QWORD*)(GameData_21c99b0 + 64) +
                            8LL * (*v16 & 0xFFF)),
                 v1 + 230);
@@ -575,12 +575,12 @@ __int64 ProcGrowSeq_7fafb0(__int64 result)
       v2 = result;
       v4[0] = *(_QWORD*)(v1 + 392);
       v4[1] = v1;
-      result = GameRoutine_932360(v1 + 1880, v4);
+      result = GameHr_932360(v1 + 1880, v4);
       v3 = *(_DWORD*)result;
       if ((*(_DWORD*)result & 0xFFF) != 0) {
         result = v2;
         if (((*(_DWORD*)(v2 + 432) ^ v3) & 0xFFF) != 0) {
-          return GameRoutine_17685e0(v2, *(_QWORD*)(v2 + 152), v1 + 1880);
+          return game_telop_17685e0(v2, *(_QWORD*)(v2 + 152), v1 + 1880);
         }
       }
     }
@@ -599,10 +599,10 @@ __int64 ProcGrowSeq_7fb040(__int64 result)
     v2 = *(_QWORD*)(result + 440);
     v3 = result + 448;
     if (*(_BYTE*)(result + 472) == 1) {
-      return GameRoutine_1373b10(result, v1, v3, v2);
+      return GameHr_1373b10(result, v1, v3, v2);
     }
     else {
-      return GameRoutine_1373bf0(result, v1, v3, v2);
+      return GameHr_1373bf0(result, v1, v3, v2);
     }
   }
   return result;

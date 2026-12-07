@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15591a0(_QWORD);
-__int64 GameRoutine_1559c80(_QWORD);
-__int64 GameRoutine_155aec0(_QWORD, _QWORD);
-__int64 GameRoutine_155bd20(_QWORD);
+__int64 GameHr_15591a0(_QWORD);
+__int64 GameHr_1559c80(_QWORD);
+__int64 GameHr_155aec0(_QWORD, _QWORD);
+__int64 GameHr_155bd20(_QWORD);
 __int64 KeyMap_1559360_alt1(_QWORD, _QWORD, _QWORD) __asm__("KeyMap_1559360");
 __int64 KeyMap_15596e0_alt1(_QWORD, _QWORD) __asm__("KeyMap_15596e0");
 __int64 KeyMap_15596e0_alt2(__int64 result, int*) __asm__("KeyMap_15596e0");
@@ -70,10 +70,10 @@ _QWORD* KeyMap_155be20(_QWORD* a1);
 _QWORD* KeyMap_155c000(_QWORD* a1);
 _QWORD* KeyMap_155c1e0(_QWORD* result);
 _QWORD* KeyMap_155c3c0(_QWORD* result);
-__int64 GameRoutine_15591a0_alt1(_QWORD*) __asm__("GameRoutine_15591a0");
-void GameRoutine_1559c80_alt1(_QWORD*) __asm__("GameRoutine_1559c80");
-void GameRoutine_155aec0_alt1(_QWORD*, __int64) __asm__("GameRoutine_155aec0");
-void GameRoutine_155bd20_alt1(_QWORD*) __asm__("GameRoutine_155bd20");
+__int64 GameRoutine_15591a0_alt1(_QWORD*) __asm__("GameHr_15591a0");
+void GameRoutine_1559c80_alt1(_QWORD*) __asm__("GameHr_1559c80");
+void GameRoutine_155aec0_alt1(_QWORD*, __int64) __asm__("GameHr_155aec0");
+void GameRoutine_155bd20_alt1(_QWORD*) __asm__("GameHr_155bd20");
 void KeyMap_1559360_alt2(_QWORD*, int, int) __asm__("KeyMap_1559360");
 void KeyMap_1559e20_alt2(_QWORD*, unsigned int, int,
                          int) __asm__("KeyMap_1559e20");

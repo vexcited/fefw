@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1262240(_QWORD*, unsigned __int16*, int);
-__int64 GameRoutine_12623a0(_QWORD*, __int64, int);
+__int64 GameHr_1262240(_QWORD*, unsigned __int16*, int);
+__int64 GameHr_12623a0(_QWORD*, __int64, int);
 __int64 DeliveryKindExecutor_Destructor(__int64 a1, unsigned __int16* a2);
 __int64 DeliveryKindExecutor_DeletingDestructor(__int64 a1, __int64 a2, int a3);
 __attribute__((swiftcall)) void TransporterConst_89cb30(PSEUDO_X8);
@@ -12,10 +12,10 @@ __int64 DeliveryKindExecutor_12634c0_alt1(
     _QWORD) __asm__("DeliveryKindExecutor_12634c0");
 __int64 DeliveryKindExecutor_12638e0_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "DeliveryKindExecutor_12638e0");
-__int64 GameRoutine_1263ac0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1263ea0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_anonymous_1263ac0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_anonymous_1263ea0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_8f7120(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -39,7 +39,7 @@ __attribute__((swiftcall)) void
 TransporterConst_89cb30_alt1(PSEUDO_X8, __int64 result,
                              int) __asm__("TransporterConst_89cb30");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -79,8 +79,8 @@ __int64 DeliveryKindExecutor_Destructor(__int64 a1, unsigned __int16* a2)
   else {
     v11 = v2;
   }
-  v12 = (_QWORD*)GameRoutine_1262240(v7, v8, v11);
-  GameRoutine_12623a0(v12, 0, *a2);
+  v12 = (_QWORD*)GameHr_1262240(v7, v8, v11);
+  GameHr_12623a0(v12, 0, *a2);
   *(_DWORD*)(a1 + 96) += v11;
   return 0;
 }
@@ -89,9 +89,9 @@ __int64 DeliveryKindExecutor_DeletingDestructor(__int64 a1, __int64 a2, int a3)
 {
   _QWORD* v6;
 
-  v6 = (_QWORD*)GameRoutine_1262240(
+  v6 = (_QWORD*)GameHr_1262240(
       (_QWORD*)(a1 + 16), (unsigned __int16*)(a2 + 8LL * a3 + 828), 1);
-  GameRoutine_12623a0(v6, a2, a3);
+  GameHr_12623a0(v6, a2, a3);
   ++*(_DWORD*)(a1 + 96);
   return 0;
 }
@@ -685,9 +685,9 @@ __int64 DeliveryKindExecutor_12634c0(__int64 result, unsigned int* a2,
       v34 = a5;
       v35 = a4 - (a4 >> 1);
       if ((__int64)a4 <= a6) {
-        GameRoutine_1263ac0(result, result + 4 * v33, a3, a4 >> 1, a5);
+        game_anonymous_1263ac0(result, result + 4 * v33, a3, a4 >> 1, a5);
         v38 = &v34[v33];
-        result = GameRoutine_1263ac0(&v8[v33], a2, a3, v35, v38);
+        result = game_anonymous_1263ac0(&v8[v33], a2, a3, v35, v38);
         v39 = &v34[a4];
         v40 = v38;
         while (v40 != v39) {
@@ -731,7 +731,7 @@ __int64 DeliveryKindExecutor_12634c0(__int64 result, unsigned int* a2,
         DeliveryKindExecutor_12634c0(result, result + 4 * v33, a3, a4 >> 1, a5,
                                      a6);
         DeliveryKindExecutor_12634c0(&v8[v33], a2, a3, v35, v34, a6);
-        return GameRoutine_1263ea0(v8, &v8[v33], a2, a3, v33, v35, v34, a6);
+        return game_anonymous_1263ea0(v8, &v8[v33], a2, a3, v33, v35, v34, a6);
       }
     }
     else if ((unsigned int*)result != a2) {

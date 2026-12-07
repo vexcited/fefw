@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_89cb30(PSEUDO_X8);
-__int64 GameRoutine_1262240(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_12623a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
+__int64 GameHr_1262240(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_12623a0(_QWORD, _QWORD, _QWORD);
+__int64 game_6c51e0(_QWORD);
+__int64 GameHr_6c6da0(_QWORD);
+__int64 game_6c6ec0(_QWORD);
 __int64 GameRoutine_8f7120(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
 extern __int64 game_TransporterConst_List_instance__ptr[6];
@@ -25,8 +25,8 @@ __int64 DeliveryItemExecutor_Destructor(__int64 a1, unsigned __int16* a2)
 {
   __int64 v3;
 
-  v3 = GameRoutine_1262240(a1 + 16, a2 + 2, a2[1]);
-  GameRoutine_12623a0(v3, 0, *a2);
+  v3 = GameHr_1262240(a1 + 16, a2 + 2, a2[1]);
+  GameHr_12623a0(v3, 0, *a2);
   return 0;
 }
 
@@ -35,8 +35,8 @@ __int64 DeliveryItemExecutor_DeletingDestructor(__int64 a1, __int64 a2,
 {
   __int64 v5;
 
-  v5 = GameRoutine_1262240(a1 + 16, a2 + 8LL * (int)a3 + 828, 1);
-  GameRoutine_12623a0(v5, a2, a3);
+  v5 = GameHr_1262240(a1 + 16, a2 + 8LL * (int)a3 + 828, 1);
+  GameHr_12623a0(v5, a2, a3);
   return 0;
 }
 
@@ -68,9 +68,9 @@ __int64 DeliveryItemExecutor_1261a00(_QWORD* a1)
       v6 = *(_DWORD*)(v4 + 416);
       if ((v6 & 0x10000000) == 0) {
         *(_DWORD*)(v4 + 416) = v6 | 0x10000000;
-        GameRoutine_6c51e0(v4);
-        GameRoutine_6c6da0(v4);
-        result = GameRoutine_6c6ec0(v4);
+        game_6c51e0(v4);
+        GameHr_6c6da0(v4);
+        result = game_6c6ec0(v4);
         *(_DWORD*)(v4 + 416) &= ~0x10000000u;
       }
     }

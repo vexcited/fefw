@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10d49d0(_QWORD);
-__int64 GameRoutine_1495240(void);
+__int64 GameHr_10d49d0(_QWORD);
+__int64 game_facility_IProcFacilitySceneCombat_CopyCombatCameraProperty(void);
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_21fa488;
 extern __int64 game_ProcGameSkipView_instance_;
@@ -15,9 +15,9 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140ff30(PSEUDO_X8,
 __attribute__((swiftcall)) void
     SceneCharacterAppearance_14100c0(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_175ceb0(__int64, __int64, __int64);
-__int64 GameRoutine_682bc0(_QWORD, _QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 game_telop_175ceb0(__int64, __int64, __int64);
+__int64 GameHr_682bc0(_QWORD, _QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 JobFile_6774a0(_QWORD, _QWORD);
 __int64 SceneManager_138c360(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 SceneManager_138c7e0(_QWORD, _QWORD);
@@ -461,7 +461,7 @@ LABEL_35:
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v48,
                                   v76[2]);
   }
-  GameRoutine_a0d9a0(v77_.v77);
+  GameHr_a0d9a0(v77_.v77);
   *(_QWORD*)v92 = GameData_212d590[0] + 2;
   game_VariableManager_SetFlag(&v92[8], v93);
   *(_QWORD*)&v77_.v77[17] = 0x335FAC9CE6BA9FE5LL;
@@ -471,7 +471,7 @@ LABEL_35:
   v77_.v90 = 0;
   v77_.v91 = 0;
   strcpy(v77_.v78, "_D");
-  GameRoutine_682bc0(v76, &GameData_1acefbe);
+  GameHr_682bc0(v76, &GameData_1acefbe);
   JobFile_6774a0(&v73_.v73, &GameData_1aac336);
   v50 = game_HashString(&GameData_1ab3d9f, v49);
   v51 = 0;
@@ -603,7 +603,7 @@ LABEL_107:
     }
     nn_mem_StandardAllocator_Free(*(_QWORD*)v54 + v71, *(_QWORD*)&v92[16]);
   }
-  GameRoutine_a0d9a0(v77_.v77);
+  GameHr_a0d9a0(v77_.v77);
   return game_GameVariable_Impl_Pop(
       *(_QWORD*)(game_GameModeData_instance_ + 48));
 }
@@ -619,7 +619,7 @@ __int64 ProcJobIntroCombat_a0d700(__int64 a1)
       3) {
     GameRoutine_a0d980_alt1();
   }
-  return GameRoutine_175ceb0(a1, *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 56LL),
+  return game_telop_175ceb0(a1, *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 56LL),
                              *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 40LL));
 }
 
@@ -639,18 +639,18 @@ __int64 ProcJobIntroCombat_Unknown3()
            ? (v1 = 2)
            : (v1 = 3),
        (v1 & v0) != 0)) {
-    if ((((__int64 (*)(void))GameRoutine_10d49d0)() & 1) != 0 &&
+    if ((((__int64 (*)(void))GameHr_10d49d0)() & 1) != 0 &&
         GameData_21fa488 != 0) {
       *(_BYTE*)(GameData_21fa488 + 204) = 1;
     }
   }
-  result = GameRoutine_1495240();
+  result = game_facility_IProcFacilitySceneCombat_CopyCombatCameraProperty();
   if (GameData_21ec7b0 != 0) {
     v3 = *(_QWORD*)(GameData_21ec7b0 + 8);
     if (v3 != 0 && (*(_BYTE*)(v3 + 113) & 8) != 0 &&
         game_ProcGameSkipView_instance_ != 0 &&
         (*(_BYTE*)(game_ProcGameSkipView_instance_ + 156) & 1) == 0) {
-      result = GameRoutine_10d49d0(result);
+      result = GameHr_10d49d0(result);
       if ((result & 1) != 0) {
         v4 = game_ProcGameSkipView_instance_;
         if (game_ProcGameSkipView_instance_ != 0 &&

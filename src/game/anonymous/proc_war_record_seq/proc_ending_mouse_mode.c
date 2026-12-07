@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_1553220(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -13,7 +13,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcEndingMouseMode_Destructor(__int64 a1);
 __int64 ProcEndingMouseMode_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcEndingMouseMode_DeletingDestructor");
-__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameRoutine_1553220");
+__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameHr_1553220");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
@@ -24,7 +24,7 @@ void ProcEndingMouseMode_DeletingDestructor(__int64 a1);
 __int64 ProcEndingMouseMode_Destructor(__int64 a1)
 {
   *(_QWORD*)a1 = game_anonymous_ProcWarRecordSeq_ProcEndingMouseMode_vtable;
-  GameRoutine_1553220(21);
+  GameHr_1553220(21);
   *(_QWORD*)a1 = game_ProcInst_vtable;
   if ((*(_WORD*)(a1 + 136) & 0x100) != 0) {
     *(_WORD*)(a1 + 136) &= ~0x100u;

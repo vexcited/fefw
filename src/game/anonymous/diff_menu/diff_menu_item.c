@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -18,7 +18,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_1fbcb80[3];
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD, _QWORD, _QWORD,
+void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD,
                                                   _QWORD, _QWORD);
 __int64 DiffMenuItem_Unknown55(_QWORD* a1);
 char* DiffMenuItem_Unknown70(__int64 a1);
@@ -81,7 +81,7 @@ __int64 DiffMenuItem_Unknown55(_QWORD* a1)
       v5 = (*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
       v6 = strlen(v5);
       if (v6 >= 0xFFFFFFFFFFFFFFF7LL) {
-        GameRoutine_60a1d0(v6, v7, v8, v9, v10);
+        String_60a1d0(v6, v7, v8, v9, v10);
       }
       v11 = v6;
       if (v6 >= 0x17) {
@@ -113,7 +113,7 @@ __int64 DiffMenuItem_Unknown55(_QWORD* a1)
       else {
         v14 = (char*)v20 + 1;
       }
-      GameRoutine_1562060(v3, "T_Name", v14);
+      LayoutAccessor_1562060(v3, "T_Name", v14);
       if ((v20[0] & 1) != 0) {
         v15 = ((char*)v20[2]);
       }
@@ -141,12 +141,12 @@ __int64 DiffMenuItem_Unknown55(_QWORD* a1)
       v22_.v37 = 8;
       v22_.v23 = -65529;
       v22_.v24 = -65528;
-      result = GameRoutine_a4dbe0(v17, v16, 0, v22_.v22);
+      result = task_a4dbe0(v17, v16, 0, v22_.v22);
       if (result != 0) {
         v18 = result;
         result = ui_LayoutAccessor_FindTextBox(v3, "T_Help");
         if (result != 0) {
-          result = GameRoutine_156c5d0(result, v18, 0);
+          result = game_156c5d0(result, v18, 0);
         }
       }
       if ((v20[0] & 1) != 0 && ((char*)v20[2]) != nullptr) {

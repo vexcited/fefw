@@ -5,8 +5,8 @@
 __int64 GameRoutine_1265f00(_QWORD, _QWORD, _QWORD);
 __int64 DeliveryItemChecker_Destructor(__int64 a1, __int64 a2);
 __int64 DeliveryItemChecker_DeletingDestructor(__int64 a1, __int64 a2, int a3);
-__int64 GameRoutine_1266080(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7a69c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_anonymous_1266080(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BattleSide_7a69c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 GameData_21c99b8;
 __int64 DeliveryItemChecker_1265f00(_QWORD* a1, unsigned __int16* a2, int a3);
@@ -283,11 +283,11 @@ __int64 DeliveryItemChecker_1265f00(_QWORD* a1, unsigned __int16* a2, int a3)
               }
             }
             else if ((v11 & v6) != v7) {
-              return GameRoutine_1266080(a1 + 2, &v14, &v14, &v15);
+              return game_anonymous_1266080(a1 + 2, &v14, &v14, &v15);
             }
             v9 = (__int64*)*v9;
             if (v9 == nullptr) {
-              return GameRoutine_1266080(a1 + 2, &v14, &v14, &v15);
+              return game_anonymous_1266080(a1 + 2, &v14, &v14, &v15);
             }
           }
         }
@@ -297,7 +297,7 @@ __int64 DeliveryItemChecker_1265f00(_QWORD* a1, unsigned __int16* a2, int a3)
             if (*((_DWORD*)v9 + 4) == (_DWORD)v5) {
             LABEL_26:
               v17 = &v14;
-              result = GameRoutine_7a69c0(
+              result = BattleSide_7a69c0(
                   a1 + 2, &v14, std___1_piecewise_construct_ptr, &v17, &v16);
               *(_DWORD*)(result + 20) += a3;
               return result;
@@ -308,7 +308,7 @@ __int64 DeliveryItemChecker_1265f00(_QWORD* a1, unsigned __int16* a2, int a3)
               v10 %= v3;
             }
             if (v10 != v7) {
-              return GameRoutine_1266080(a1 + 2, &v14, &v14, &v15);
+              return game_anonymous_1266080(a1 + 2, &v14, &v14, &v15);
             }
           }
           v9 = (__int64*)*v9;
@@ -316,7 +316,7 @@ __int64 DeliveryItemChecker_1265f00(_QWORD* a1, unsigned __int16* a2, int a3)
       }
     }
   }
-  return GameRoutine_1266080(a1 + 2, &v14, &v14, &v15);
+  return game_anonymous_1266080(a1 + 2, &v14, &v14, &v15);
 }
 
 #pragma GCC visibility pop
