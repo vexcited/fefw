@@ -136,13 +136,13 @@ void nvidia_627100(__int64, __int64*, _DWORD*);
 
 __int64 nvidia_5ef040(char* a1, __int64 a2, const char* a3);
 
-__int64 nvidia_5f7750(__int64 a1, __int64 a2);
+__int64 NvOsAllocAlign_0(__int64 a1, __int64 a2);
 
-__int64 nvidia_5f7770(__int64 a1);
+__int64 NvOsAlloc_0(__int64 a1);
 
-__int64 nvidia_5f7790(__int64 a1, __int64 a2);
+__int64 NvOsRealloc_0(__int64 a1, __int64 a2);
 
-__int64 nvidia_5f77b0(__int64 a1);
+__int64 NvOsFree_0(__int64 a1);
 
 __int64 nvidia_5f7940(unsigned __int64 a1, unsigned __int64 a2);
 

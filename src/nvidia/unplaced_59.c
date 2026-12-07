@@ -10,10 +10,10 @@ extern void (*SdkData_ea42b8_alt1)(_QWORD, __int64, _QWORD);
 extern void (*SdkData_ea42c0)(_QWORD, __int64, __int64);
 extern void (*SdkData_ea42c8)(_QWORD, __int64, __int64);
 extern void (*SdkData_ea42d0)(_QWORD, __int64, _QWORD);
-void __attribute__((noreturn)) NvOsAllocAlign_0(__int64 a1, __int64 a2);
-void __attribute__((noreturn)) NvOsAlloc_0(__int64 a1);
-void __attribute__((noreturn)) NvOsRealloc_0(__int64 a1, __int64 a2);
-void __attribute__((noreturn)) NvOsFree_0(__int64 a1);
+__int64 NvOsAllocAlign_0(__int64 a1, __int64 a2);
+__int64 NvOsAlloc_0(__int64 a1);
+__int64 NvOsRealloc_0(__int64 a1, __int64 a2);
+__int64 NvOsFree_0(__int64 a1);
 __int64 nvidia_64fd30(__int64 result, char a2);
 __int64 nvidia_64fdc0(__int64 result, int a2, __int64 a3);
 __int64 NvOsAtomicCompareExchange32_plt(__int64, unsigned int, unsigned int);
@@ -30,12 +30,8 @@ extern void (*SdkData_ea4340)(_QWORD, __int64, __int64);
 extern void (*SdkData_ea4350)(_QWORD, unsigned __int64, __int64);
 int strcmp_plt(const char*, const char*);
 __int64 nvidia_5ef040(char* a1, __int64 a2, unsigned int a3);
-void __attribute__((noreturn)) nvidia_5f7750(__int64 a1, __int64 a2);
-void __attribute__((noreturn)) nvidia_5f7770(__int64 a1);
-void __attribute__((noreturn)) nvidia_5f7790(__int64 a1, __int64 a2);
-void __attribute__((noreturn)) nvidia_5f77b0(__int64 a1);
-void __attribute__((noreturn)) nvidia_5f7940(unsigned __int64 a1, __int64 a2,
-                                             __int64 a3);
+__int64 nvidia_5f7940(unsigned __int64 a1, unsigned __int64 a2);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 
 __int64 nvidia_5ef040(char* a1, __int64 a2, unsigned int a3)
 {
@@ -81,13 +77,13 @@ __int64 nvidia_5ef040(char* a1, __int64 a2, unsigned int a3)
           }
           else {
             if ((_DWORD)v15_.v16 == 1) {
-              nvidia_5f7770(v15_.v15 + 1);
+              NvOsAlloc_0(v15_.v15 + 1);
             }
             v6 = 8;
             v8 = SdkData_f71e60[0];
             if (SdkData_f71e60[0] != 0) {
             LABEL_13:
-              nvidia_5f77b0(v8);
+              NvOsFree_0(v8);
             }
           }
           if (v18 != 0) {
@@ -132,54 +128,24 @@ __int64 nvidia_5ef040(char* a1, __int64 a2, unsigned int a3)
   return v5;
 }
 
-void __attribute__((noreturn)) NvOsAllocAlign_0(__int64 a1, __int64 a2)
+__int64 nvidia_5f7940(unsigned __int64 a1, unsigned __int64 a2)
 {
-  SdkData_ea42c0(&SdkData_ea42b8, a1, a2);
-}
+  __int64 v2;
+  unsigned __int64 v3;
 
-void __attribute__((noreturn)) nvidia_5f7750(__int64 a1, __int64 a2)
-{
-  SdkData_ea42c0(&SdkData_ea42b8, a1, a2);
-}
-
-void __attribute__((noreturn)) NvOsAlloc_0(__int64 a1)
-{
-  SdkData_ea42b8_alt1(&SdkData_ea42b8_alt1, a1, SdkData_ea42b8_alt1);
-}
-
-void __attribute__((noreturn)) nvidia_5f7770(__int64 a1)
-{
-  SdkData_ea42b8_alt1(&SdkData_ea42b8_alt1, a1, SdkData_ea42b8_alt1);
-}
-
-void __attribute__((noreturn)) NvOsRealloc_0(__int64 a1, __int64 a2)
-{
-  SdkData_ea42c8(&SdkData_ea42b8, a1, a2);
-}
-
-void __attribute__((noreturn)) nvidia_5f7790(__int64 a1, __int64 a2)
-{
-  SdkData_ea42c8(&SdkData_ea42b8, a1, a2);
-}
-
-void __attribute__((noreturn)) NvOsFree_0(__int64 a1)
-{
-  SdkData_ea42d0(&SdkData_ea42b8, a1, SdkData_ea42d0);
-}
-
-void __attribute__((noreturn)) nvidia_5f77b0(__int64 a1)
-{
-  SdkData_ea42d0(&SdkData_ea42b8, a1, SdkData_ea42d0);
-}
-
-void __attribute__((noreturn)) nvidia_5f7940(unsigned __int64 a1, __int64 a2,
-                                             __int64 a3)
-{
-  if (a1 != 0 && a1 >= (unsigned __int64)&SdkData_f72ea4 &
-                     a1 < (unsigned __int64)&SdkData_f76ea4) {
-    SdkData_ea4340(&SdkData_ea4340, a2, a3);
+  if (a1 == 0 || a1 < (unsigned __int64)&SdkData_f72ea4 ||
+      a1 >= (unsigned __int64)&SdkData_f76ea4) {
+    return ((__int64 (*)(_QWORD, unsigned __int64,
+                         unsigned __int64))SdkData_ea4350)(&SdkData_ea4340, a1,
+                                                           a2);
   }
-  SdkData_ea4350(&SdkData_ea4340, a1, a2);
+  v2 = ((__int64 (*)(_QWORD, unsigned __int64))SdkData_ea4340)(&SdkData_ea4340,
+                                                               a2);
+  if (v2 == 0) {
+    return 0;
+  }
+  v3 = (unsigned __int64)&SdkData_f76ea4 - a1;
+  return memcpy_plt(v2, a1, v3 < a2 ? v3 : a2);
 }
 
 __int64 nvidia_64fd30(__int64 result, char a2)
