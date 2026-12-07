@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN* GameData_212e3b0[2];
@@ -20,14 +20,14 @@ __int64 BillboardModel_Unknown11(__int64 a1, __int64* a2);
 __int64 BillboardModel_Unknown12(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4,
                                  unsigned int a5, unsigned int a6);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(_QWORD);
-__int64 GameRoutine_604020(_QWORD);
-__int64 GameRoutine_604060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_5fc230(_QWORD);
+__int64 GameHr_604020(_QWORD);
+__int64 game_604060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_615760(_QWORD, _QWORD);
 __int64 GameRoutine_a67640(_QWORD, _QWORD);
 __int64 GameRoutine_a677e0(_QWORD, _QWORD);
-__int64 GameRoutine_a67980(_QWORD, _QWORD);
-__int64 GameRoutine_adc200(__int64, __int64, __int64, __int64, unsigned __int64,
+__int64 GameHr_a67980(_QWORD, _QWORD);
+__int64 GameHr_adc200(__int64, __int64, __int64, __int64, unsigned __int64,
                            __int64, unsigned __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fd17c0[])();
@@ -44,23 +44,23 @@ __int64 Material_add560(__int64 result);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern _UNKNOWN* GameData_212c2a0;
 __int64 BillboardModel_Unknown2(__int64 a1);
-_QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameRoutine_604020");
+_QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
 __int64* GameRoutine_a67640_alt1(_QWORD*,
                                  __int64*) __asm__("GameRoutine_a67640");
 __int64* GameRoutine_a677e0_alt1(_QWORD*,
                                  __int64*) __asm__("GameRoutine_a677e0");
 __int64* GameRoutine_a67980_alt1(_QWORD*,
-                                 const char*) __asm__("GameRoutine_a67980");
-__int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameRoutine_5fc230");
+                                 const char*) __asm__("GameHr_a67980");
+__int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameHr_5fc230");
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
-                                __int64) __asm__("GameRoutine_604060");
+                                __int64) __asm__("game_604060");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_615760(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameRoutine_6040f0");
+__int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void BillboardModel_Destructor(__int64 a1);
@@ -178,7 +178,7 @@ __int64 gfx_render_BillboardModel_BillboardModel(__int64 a1, __int64 a2,
     v24[1] = 0;
     v24[2] = 0;
     *v24 = GameData_1fd17c0;
-    GameRoutine_adc200((__int64)(v24 + 3), (__int64)(v23 + 5), 0, a2, a3, v25,
+    GameHr_adc200((__int64)(v24 + 3), (__int64)(v23 + 5), 0, a2, a3, v25,
                        v26, v21);
   }
   else {

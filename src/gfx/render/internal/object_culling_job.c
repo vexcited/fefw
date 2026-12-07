@@ -13,12 +13,12 @@ __int64 ObjectCullingJob_Unknown3_alt1(__int64 result) __asm__(
 __int64 Scene_a70560(_QWORD, _QWORD, _QWORD, long double);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern int GameData_2167538;
-void GameRoutine_19433b0(_QWORD*, int, __int64, __int64, __int64, __int64);
+void llvm_libcxx_21_libcxx_include___vector_19433b0(_QWORD*, int, __int64, __int64, __int64, __int64);
 void ObjectCullingJob_Unknown2(__int64 a1, int a2);
 __int64 Scene_a70560_alt1(_QWORD*, unsigned int,
                           __int64*) __asm__("Scene_a70560");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void GameRoutine_19433b0_alt1(_QWORD*, int) __asm__("GameRoutine_19433b0");
+void GameRoutine_19433b0_alt1(_QWORD*, int) __asm__("llvm_libcxx_21_libcxx_include___vector_19433b0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 __int64 fw_memory_HeapManager_Allocate_alt1(

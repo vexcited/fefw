@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 bool ViewVolumeCulling_Unknown4(float32x4_t* a1, float32x4_t* a2);
-__int64 GameRoutine_5eaef0(_QWORD, _QWORD, float, float, float, float);
+__int64 game_5eaef0(_QWORD, _QWORD, float, float, float, float);
 __int64 ViewVolumeCulling_Unknown2(__int64 a1, __int64 a2);
 float GameRoutine_5eaef0_alt1(__int64, float32x4_t*, float, float, float,
-                              float) __asm__("GameRoutine_5eaef0");
+                              float) __asm__("game_5eaef0");
 
 __int64 ViewVolumeCulling_Unknown2(__int64 a1, __int64 a2)
 {

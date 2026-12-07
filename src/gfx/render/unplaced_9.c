@@ -4,15 +4,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_b3f6c0(_QWORD*, const char*);
-__int64* GameRoutine_b3f800(_QWORD*, const char*);
+__int64* GameHr_b3f6c0(_QWORD*, const char*);
+__int64* GameHr_b3f800(_QWORD*, const char*);
 __int64 game_14a1b00(__int64*, float);
 __int64 game_14a3920(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int128 GameData_1a82c50;
 extern __int64* game_g_frame_clock_ptr[3];
-float GameRoutine_1a0ab40(float, float);
+float atan2f_plt(float, float);
 float32x4_t g3d_a6c520(float32x4_t*, __int64, int32x4_t*, char);
 void gfx_render_18ddc20(__int64* a1);
 void gfx_render_18de700(__int64* a1, float a2);
@@ -188,7 +188,7 @@ void gfx_render_18ddc20(__int64* a1)
     v3 = 0;
     v4 = 0;
   }
-  v5 = GameRoutine_b3f6c0((_QWORD*)(*(_QWORD*)(v4 + 288) + 592LL), "Sun"),
+  v5 = GameHr_b3f6c0((_QWORD*)(*(_QWORD*)(v4 + 288) + 592LL), "Sun"),
   v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(__n128, "v3", "=w")),
@@ -433,7 +433,7 @@ void gfx_render_18ddc20(__int64* a1)
               LANES128(v22).n128_u32[0] = LANES128(v125).n128_u32[0];
             }
             v42 =
-                GameRoutine_1a0ab40(-(float)((float)(LANES128(v22).n128_f32[0] *
+                atan2f_plt(-(float)((float)(LANES128(v22).n128_f32[0] *
                                                      0x1.0000000000000p+1f) +
                                              -0x1.0000000000000p+0f),
                                     (float)(v40 * 0x1.0000000000000p+1f) +
@@ -1095,7 +1095,7 @@ void gfx_render_18de700(__int64* a1, float a2)
     v5 = 0;
     v6 = 0;
   }
-  v7 = GameRoutine_b3f800((_QWORD*)(*(_QWORD*)(v6 + 288) + 592LL), "Moon"),
+  v7 = GameHr_b3f800((_QWORD*)(*(_QWORD*)(v6 + 288) + 592LL), "Moon"),
   v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v17 = COERCE_AS(__typeof__(v17), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v3", "=w")),
@@ -1387,7 +1387,7 @@ LABEL_54:
         v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v2", "=w"));
     v60 = v58 / 0x1.0e00000000000p+10f;
   }
-  *(float*)&v25 = GameRoutine_1a0ab40(
+  *(float*)&v25 = atan2f_plt(
       -(float)((float)(v60 * 0x1.0000000000000p+1f) + -0x1.0000000000000p+0f),
       (float)(v103 * 0x1.0000000000000p+1f) + -0x1.0000000000000p+0f),
   v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(__n128, "v1", "=w")),

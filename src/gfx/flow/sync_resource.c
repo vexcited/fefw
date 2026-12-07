@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_b33800(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -20,9 +20,9 @@ __int64 SyncResource_Unknown4(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 fw_memory_g_heap_manager_ptr;
-struct PseudoSret GameRoutine_53ae0(_QWORD, _QWORD);
-struct PseudoSret GameRoutine_53c20(_QWORD);
-struct PseudoSret GameRoutine_53c70(_QWORD);
+struct PseudoSret spine_cpp_src_spine_53ae0(_QWORD, _QWORD);
+struct PseudoSret spine_cpp_src_spine_53c20(_QWORD);
+struct PseudoSret spine_cpp_src_spine_53c70(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_b340b0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_b340d0(_QWORD);
@@ -31,11 +31,11 @@ __int64 SyncResource_b33240(__int64* a1, __int64* a2);
 __int64 SyncResource_b33520(__int64* a1, __int64* a2);
 __int64 SyncResource_b33800(_QWORD* a1, int a2);
 __attribute__((swiftcall)) void
-GameRoutine_53ae0_alt1(PSEUDO_X8, __int64) __asm__("GameRoutine_53ae0");
+GameRoutine_53ae0_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53ae0");
 __attribute__((swiftcall)) void
-GameRoutine_53c20_alt1(PSEUDO_X8, __int64) __asm__("GameRoutine_53c20");
+GameRoutine_53c20_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53c20");
 __attribute__((swiftcall)) void
-GameRoutine_53c70_alt1(PSEUDO_X8, __int64) __asm__("GameRoutine_53c70");
+GameRoutine_53c70_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53c70");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -67,7 +67,7 @@ __int64 SyncResource_Unknown3(__int64 a1)
     v4 = __cxa_guard_acquire(&GameData_22030f0);
     v1 = v5;
     if (v4 != 0) {
-      GameRoutine_2b0(GameData_212e730, &GameData_2203088, &GameData_1f50948);
+      GameHr_2b0(GameData_212e730, &GameData_2203088, &GameData_1f50948);
       __cxa_guard_release(&GameData_22030f0);
       v1 = v5;
     }
@@ -91,7 +91,7 @@ __int64 SyncResource_Unknown4(__int64 result)
     result = __cxa_guard_acquire(&GameData_22030f0);
     v1 = v3;
     if ((_DWORD)result != 0) {
-      GameRoutine_2b0(GameData_212e730, &GameData_2203088, &GameData_1f50948);
+      GameHr_2b0(GameData_212e730, &GameData_2203088, &GameData_1f50948);
       result = __cxa_guard_release(&GameData_22030f0);
       v1 = v3;
     }

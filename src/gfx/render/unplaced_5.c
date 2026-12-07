@@ -6,7 +6,7 @@
 
 bool OcclusionCulling_1938520(__int64, int32x2_t*);
 bool gfx_render_1938080(float32x4_t* a1, float32x4_t* a2);
-__int64 GameRoutine_a73160(__int64 result);
+__int64 GameHr_a73160(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 gfx_render_a717a0(_QWORD* a1, __int64 a2, int a3, _OWORD* a4);
 
@@ -52,7 +52,7 @@ __int64 gfx_render_a717a0(_QWORD* a1, __int64 a2, int a3, _OWORD* a4)
   *(_DWORD*)(v11 + 32) = DWORDn(v10, sizeof(v10) / 4 - 1);
   DWORDn(v10, sizeof(v10) / 4 - 1) = 0;
   *(_OWORD*)(v11 + 16) = v10;
-  result = GameRoutine_a73160(a2);
+  result = GameHr_a73160(a2);
   v19_.v20 = 0;
   v19_.v19[0] = a2;
   v19_.v19[1] = 0xFFFFFFFFLL;

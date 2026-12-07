@@ -4,7 +4,7 @@
 
 __int64 ElementRenderer_a75e00_alt1(_QWORD, _QWORD,
                                     _QWORD) __asm__("ElementRenderer_a75e00");
-__int64 GameRoutine_a72660(__int64 result, int, __int64, __int64, __int64,
+__int64 gfx_render_a72660(__int64 result, int, __int64, __int64, __int64,
                            __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -28,7 +28,7 @@ __int64 gfx_render_ElementRenderer_RenderMultithread_lambda0_Invoke(__int64 a1,
 __int64 ElementRenderer_a75980_alt1(
     _QWORD*, _QWORD*, _QWORD*, _QWORD*,
     __int64 (**)(_QWORD)) __asm__("ElementRenderer_a75980");
-bool GameRoutine_a75ae0(_QWORD*, _QWORD*, __int64 (**)(__int64));
+bool gfx_render_a75ae0(_QWORD*, _QWORD*, __int64 (**)(__int64));
 __int64 ElementRenderer_a74e00(__int64 result, __int64* a2,
                                __int64 (**a3)(__int64, __int64), __int64 a4,
                                char a5);
@@ -66,7 +66,7 @@ __int64 ElementRenderer_a74470(__int64 result, __int64 a2, __int64 a3,
     *(_DWORD*)(*(_QWORD*)v7 + 28LL) = v18 + 1;
     if ((int)v18 >= v17) {
       v19 = a2;
-      GameRoutine_a72660((__int64)v16, v18 + 1, a3, a4, a5, a6);
+      gfx_render_a72660((__int64)v16, v18 + 1, a3, a4, a5, a6);
       a2 = v19;
     }
     v20 = *v16 + 24 * (v18 >> 8);
@@ -107,7 +107,7 @@ __int64 ElementRenderer_a74470(__int64 result, __int64 a2, __int64 a3,
     *(_DWORD*)(v9 + 28) = v11 + 1;
     if ((int)v11 >= v10) {
       v12 = a2;
-      result = GameRoutine_a72660(v9, (int)v11 + 1, a3, a4, a5, a6);
+      result = gfx_render_a72660(v9, (int)v11 + 1, a3, a4, a5, a6);
       a2 = v12;
     }
     v13 = *(_QWORD*)v9 + 24 * (v11 >> 8);
@@ -884,9 +884,9 @@ LABEL_2:
         goto LABEL_78;
       }
       v10 = v62 + 1;
-      v63 = GameRoutine_a75ae0(v9, v62, (__int64 (**)(__int64))a3);
+      v63 = gfx_render_a75ae0(v9, v62, (__int64 (**)(__int64))a3);
       result = ((__int64 (*)(_QWORD*, _QWORD*, __int64 (**)(__int64)))
-                    GameRoutine_a75ae0)(v62 + 1, a2, (__int64 (**)(__int64))a3);
+                    gfx_render_a75ae0)(v62 + 1, a2, (__int64 (**)(__int64))a3);
       if ((result & 1) != 0) {
         a2 = v62;
         if (!v63) {

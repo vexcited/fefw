@@ -8,7 +8,7 @@ __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ad5280(_QWORD);
 __int64 Model_a636e0(__int64*, __int64, __int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -30,7 +30,7 @@ extern int GameData_21fdf14;
 __int64 ResourceBuilder_b6b560(__int64 a1, _QWORD* a2, _QWORD* a3, __int64* a4,
                                float32x4_t* a5);
 _QWORD* GameRoutine_ad5000_alt1(_QWORD*, __int64, unsigned __int64,
-                                int) __asm__("GameRoutine_ad5000");
+                                int) __asm__("GameHr_ad5000");
 __attribute__((swiftcall)) void gfx_shader_Archive_CreateShader_alt1(
     PSEUDO_X8, __int64*, __int64, unsigned __int64, __int64,
     unsigned __int64) __asm__("gfx_shader_Archive_CreateShader");

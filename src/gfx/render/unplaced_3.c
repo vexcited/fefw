@@ -18,7 +18,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
 extern char GameData_1ac00b9[11];
 unsigned __int64 strlen(const char*);
-void GameRoutine_7a8220(__int64*, _QWORD*);
+void GameHr_7a8220(__int64*, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_1938be0();
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) String_60a1d0();
@@ -220,7 +220,7 @@ char* gfx_render_b3cae0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                 }
               LABEL_42:
                 v45[v44] = 0;
-                GameRoutine_7a8220((__int64*)(a1 + 424), v56_.v56);
+                GameHr_7a8220((__int64*)(a1 + 424), v56_.v56);
                 if ((v56_.v56[0] & 1) != 0 && v56_.v57 != 0) {
                   v53 = 128;
                   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr +

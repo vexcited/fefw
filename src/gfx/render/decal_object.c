@@ -8,30 +8,30 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*gfx_render_DecalObject_vtable[])();
 extern __int64 (*gfx_render_Object_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 DecalObject_Destructor(__int64 a1);
-__int64 GameRoutine_5de60(_QWORD, _QWORD);
+__int64 GameHr_5de60(_QWORD, _QWORD);
 extern _UNKNOWN* GameData_212e3b0[2];
 extern _UNKNOWN** GameData_212e4d8[2];
 extern _UNKNOWN** GameData_212e4e0;
-struct PseudoSret GameRoutine_53bd0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+struct PseudoSret spine_cpp_src_spine_53bd0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 DecalObject_a91100(__int64* a1, __int64 a2, __int64 a3, __int64 a4);
 void gfx_render_DecalObject_DecalObject_lambda0_Invoke(__int64 a1, _WORD* a2);
 __int64 gfx_render_DecalObject_CollectElements_lambda0_Invoke(__int64 a1,
                                                               _QWORD* a2);
 __int64 DecalObject_Unknown2(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("GameRoutine_53bd0");
-__int64 GameRoutine_5de60_alt1(_QWORD*, __int64) __asm__("GameRoutine_5de60");
-_QWORD* GameRoutine_604020(_QWORD* result);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53bd0");
+__int64 GameRoutine_5de60_alt1(_QWORD*, __int64) __asm__("GameHr_5de60");
+_QWORD* GameHr_604020(_QWORD* result);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 game_615760(__int64, __int64);
 extern _UNKNOWN* GameData_212c2a0;
 extern __int128 GameData_1a82fb0;
@@ -108,7 +108,7 @@ __int64 gfx_render_DecalObject_DecalObject(__int64 a1)
   *(_QWORD*)(a1 + 216) = v9;
   *(_QWORD*)(a1 + 240) = 0xFFFFFFFF00000000LL;
   *(_OWORD*)(a1 + 272) = GameData_1a82fb0;
-  GameRoutine_604020((_QWORD*)(a1 + 288));
+  GameHr_604020((_QWORD*)(a1 + 288));
   *(_BYTE*)(a1 + 420) = 1;
   *(_DWORD*)(a1 + 424) = 0;
   *(_QWORD*)(a1 + 408) = -1;
@@ -120,11 +120,11 @@ __int64 gfx_render_DecalObject_DecalObject(__int64 a1)
   memset(v17, 0, sizeof(v17));
   v15_.v15[0] = GameData_1fc0e68;
   v15_.v16 = v15_.v15;
-  GameRoutine_5fc230((__int64)v17);
+  GameHr_5fc230((__int64)v17);
   if (v15_.v16 != nullptr) {
     (*(void (**)(_QWORD*, _QWORD*))(*v15_.v16 + 48LL))(v15_.v16, v17);
   }
-  GameRoutine_604060(a1 + 288, (__int64*)(*v12 + 568), (__int64)v17);
+  game_604060(a1 + 288, (__int64*)(*v12 + 568), (__int64)v17);
   *(_QWORD*)(a1 + 408) = game_615760(*(_QWORD*)(*v12 + 552), a1 + 288);
   result = (__int64)v15_.v16;
   if (v15_.v16 == v15_.v15) {
@@ -246,7 +246,7 @@ __int64 DecalObject_Destructor(__int64 a1)
   __int64 v7;
 
   *(_QWORD*)a1 = gfx_render_DecalObject_vtable;
-  GameRoutine_6040f0(a1 + 288, *game_g_frame_clock_ptr[0] + 568);
+  GameHr_6040f0(a1 + 288, *game_g_frame_clock_ptr[0] + 568);
   GameRoutine_604050(a1 + 288);
   v2 = *(_QWORD*)(a1 + 120);
   *(_QWORD*)(a1 + 120) = 0;
@@ -610,7 +610,7 @@ __int64 gfx_render_DecalObject_CollectElements_lambda0_Invoke(__int64 a1,
       *a2 + 8LL, 0, 2, v6, v7);
   v9 = (*v8)(v3 + 8, 1, 2, v6, v7);
   if ((*(_BYTE*)(v2 + 264) & 1) == 0) {
-    GameRoutine_8123d0(v9);
+    GameHr_8123d0(v9);
   }
   v10 = *a2;
   v11 = (*(__int64 (**)(__int64, _QWORD, _QWORD))GameData_212e4d8[0])(

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 GameRoutine_b48e70(__int64, __int64);
 __int64 GameRoutine_b4ba10(__int64*, const char*, __int64);
 __int64 ResourceBuilder_b4bb60(__int64*, unsigned __int8*, __int64);
@@ -199,7 +199,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v16 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v17 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v15, v16);
+  v17 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v15, v16);
   v19 = v17[1];
   v18 = v17[2];
   v112_.v112 = *v17;
@@ -256,7 +256,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v27 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v28 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v26, v27);
+  v28 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v26, v27);
   v30 = v28[1];
   v29 = v28[2];
   v112_.v112 = *v28;
@@ -311,7 +311,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v38 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v39 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v37, v38);
+  v39 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v37, v38);
   v41 = v39[1];
   v40 = v39[2];
   v112_.v112 = *v39;
@@ -370,7 +370,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v50 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v51 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v49, v50);
+  v51 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v49, v50);
   v53 = v51[1];
   v52 = v51[2];
   v112_.v112 = *v51;
@@ -424,7 +424,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v60 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v61 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v59, v60);
+  v61 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v59, v60);
   v63 = v61[1];
   v62 = v61[2];
   v112_.v112 = *v61;
@@ -479,7 +479,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v70 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v71 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v69, v70);
+  v71 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v69, v70);
   v73 = v71[1];
   v72 = v71[2];
   v112_.v112 = *v71;
@@ -534,7 +534,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v80 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v81 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v79, v80);
+  v81 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v79, v80);
   v83 = v81[1];
   v82 = v81[2];
   v112_.v112 = *v81;
@@ -589,7 +589,7 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   else {
     v90 = (unsigned __int64)(unsigned __int8)v107_.v107 >> 1;
   }
-  v91 = (__int64*)GameRoutine_1a09ce0((__int64)&v110_.v110, v89, v90);
+  v91 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v110_.v110, v89, v90);
   v93 = v91[1];
   v92 = v91[2];
   v112_.v112 = *v91;

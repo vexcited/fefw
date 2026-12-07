@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ad5d90(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_ad5d90(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __attribute__((swiftcall)) void gfx_ad5600(PSEUDO_X8 x8_,
                                            unsigned __int64 result);
@@ -72,12 +72,12 @@ __attribute__((swiftcall)) void gfx_ad5600(PSEUDO_X8 x8_,
           v12 = *(_QWORD*)(*(_QWORD*)(v5 + 8) + v8) + 2LL;
           v19 = v12;
           if ((*(_BYTE*)(v11 + 4) & 1) == 0) {
-            GameRoutine_8123d0(result);
+            GameHr_8123d0(result);
           }
           if (v9 < a2[2]) {
             break;
           }
-          result = GameRoutine_ad5d90(a2, &v19, v11);
+          result = GameHr_ad5d90(a2, &v19, v11);
           v9 = result;
         LABEL_5:
           v5 = *(_QWORD*)(v6 + 120);

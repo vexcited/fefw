@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a71f30(_QWORD, _QWORD);
-__int64 GameRoutine_a73160(_QWORD);
-__int64 GameRoutine_a733a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a73160(_QWORD);
+__int64 GameHr_a733a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a73480(_QWORD);
 __int64 GameRoutine_a9b980(void);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -50,11 +50,11 @@ __int64 gfx_render_Scene_Update_lambda0_Invoke(__int64 result, __int64 a2,
 __int64 Scene_a72100(__int64 a1);
 _QWORD* gfx_render_Scene_BuildRenderer_lambda0_Invoke(_QWORD* result,
                                                       atomic_uint** a2);
-_QWORD* GameRoutine_a9ae60(_QWORD* result, unsigned int, unsigned int);
-_QWORD* GameRoutine_a9afa0(_QWORD* result, __int64);
+_QWORD* GameHr_a9ae60(_QWORD* result, unsigned int, unsigned int);
+_QWORD* llvm_libcxx_21_libcxx_include___vector_a9afa0(_QWORD* result, __int64);
 _QWORD* fw_world_SwapCallables(_QWORD* result, _QWORD*);
-__int64 GameRoutine_19433b0(_QWORD*, int);
-__int64 GameRoutine_a9ac50(_QWORD*, __int64, int);
+__int64 llvm_libcxx_21_libcxx_include___vector_19433b0(_QWORD*, int);
+__int64 llvm_libcxx_21_libcxx_include___vector_a9ac50(_QWORD*, __int64, int);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -78,9 +78,9 @@ GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn)) GameRoutine_a71b60();
 __int64 gfx_render_Scene_Update(__int64 result);
 _QWORD* GameHr_a73480(_QWORD* result);
-__int64 GameRoutine_a73160_alt1(__int64 result) __asm__("GameRoutine_a73160");
+__int64 GameRoutine_a73160_alt1(__int64 result) __asm__("GameHr_a73160");
 __int64 GameRoutine_a733a0_alt1(_QWORD*, int,
-                                unsigned __int64) __asm__("GameRoutine_a733a0");
+                                unsigned __int64) __asm__("GameHr_a733a0");
 __int64 fw_world_JobContext_Drain_alt1(unsigned int*) __asm__(
     "fw_world_JobContext_Drain");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
@@ -440,7 +440,7 @@ __int64 gfx_render_Scene_Update(__int64 result)
                   if (LANES128(v43).n128_f32[0] >= *(float*)&GameData_2167538) {
                   LABEL_26:
                     result =
-                        GameRoutine_19433b0((_QWORD*)(v24[2] + 32 * v26), v41);
+                        llvm_libcxx_21_libcxx_include___vector_19433b0((_QWORD*)(v24[2] + 32 * v26), v41);
                   }
                 }
               }
@@ -641,7 +641,7 @@ LABEL_102:
   for (*(_DWORD*)(v2 + 232) = 3; v86 != v87; v86 += 20) {
     if (*(_BYTE*)(v86 + 8) != 1 || (*(_BYTE*)(v86 + 16) & 1) != 0) {
       if (*(_BYTE*)(v86 + 16) != 0) {
-        result = (__int64)GameRoutine_a9ae60(
+        result = (__int64)GameHr_a9ae60(
             *(_QWORD**)(v2 + 296), *(_DWORD*)(v86 + 12), *(_DWORD*)v86);
       }
     }
@@ -655,7 +655,7 @@ LABEL_102:
         if (v92 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v92 + 8), 1u,
                                     memory_order_relaxed);
-          result = GameRoutine_a9ac50(v91, v89, v90);
+          result = llvm_libcxx_21_libcxx_include___vector_a9ac50(v91, v89, v90);
           v2 = v153;
           if (atomic_fetch_add((atomic_ullong* volatile)(v92 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -664,7 +664,7 @@ LABEL_102:
           }
         }
         else {
-          result = GameRoutine_a9ac50(v91, v89, v90);
+          result = llvm_libcxx_21_libcxx_include___vector_a9ac50(v91, v89, v90);
         }
       }
     }
@@ -679,7 +679,7 @@ LABEL_102:
       v95 = 0;
       v96 = 0x6DB6DB6DB6DB6DB7LL * (v94 >> 5);
       do {
-        result = (__int64)GameRoutine_a9afa0(v93, v95++);
+        result = (__int64)llvm_libcxx_21_libcxx_include___vector_a9afa0(v93, v95++);
       } while (v96 != v95);
     }
     v2 = v153;
@@ -1773,7 +1773,7 @@ _QWORD* gfx_render_Scene_BuildRenderer(__int64 a1, __int64 (**a2)(), int* a3)
             GameData_226b910 = 0;
             GameData_226b8f8 = (__int64)&GameData_1c20018;
             GameData_226b900 = 0;
-            GameRoutine_2b0((__int64)(GameData_21323b0),
+            GameHr_2b0((__int64)(GameData_21323b0),
                             (__int64)&GameData_226b8f8,
                             (__int64)&GameData_1f50948);
             __cxa_guard_release_alt1((__int64)&GameData_226b918);
@@ -2038,7 +2038,7 @@ _QWORD* gfx_render_Scene_BuildRenderer_lambda0_Invoke(_QWORD* result,
                   GameData_226b910 = 0;
                   GameData_226b8f8 = (__int64)&GameData_1c20018;
                   GameData_226b900 = 0;
-                  GameRoutine_2b0(GameData_21323b0, &GameData_226b8f8,
+                  GameHr_2b0(GameData_21323b0, &GameData_226b8f8,
                                   &GameData_1f50948);
                   __cxa_guard_release(&GameData_226b918);
                 }

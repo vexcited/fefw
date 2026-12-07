@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_194cb90(__int64* result, __int64*, __int64*, __int64*,
+__int64* GameHr_194cb90(__int64* result, __int64*, __int64*, __int64*,
                              __int64*, __int64);
 bool gfx_194cd60(__int64* a1, __int64* a2, __int64 a3);
 
@@ -159,7 +159,7 @@ bool gfx_194cd60(__int64* a1, __int64* a2, __int64 a3)
     if (v3 != 5) {
       goto LABEL_13;
     }
-    GameRoutine_194cb90(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1, a3);
+    GameHr_194cb90(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1, a3);
     return true;
   }
   if ((unsigned __int64)v3 < 2) {

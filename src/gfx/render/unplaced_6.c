@@ -6,8 +6,8 @@ _QWORD* GameRoutine_a762f0(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void WorkerThread_194dc70(PSEUDO_X8, _QWORD*);
 __int64 ElementRenderer_a75980(_QWORD*, _QWORD*, _QWORD*, _QWORD*,
                                __int64 (**)(_QWORD));
-__int64 GameRoutine_194dbd0(_QWORD*, __int64);
-__int64 GameRoutine_a73d40(__int64 result, __int64);
+__int64 gfx_194dbd0(_QWORD*, __int64);
+__int64 GameHr_a73d40(__int64 result, __int64);
 __int64 gxc_NvnStateCache_CopyLocks(__int64 result, __int64);
 __int64 gxc_NvnStateCache_Reset(__int64 result);
 __int64 nn_os_ClearLightEvent(__int64);
@@ -177,7 +177,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
                       v35[1988] = v43;
                       gxc_NvnStateCache_Reset(v44);
                       gxc_NvnStateCache_CopyLocks(v35[1987], v3[1]);
-                      if ((GameRoutine_194dbd0((_QWORD*)(*v4 + 15952),
+                      if ((gfx_194dbd0((_QWORD*)(*v4 + 15952),
                                                (__int64)v3) &
                            1) != 0) {
                         v45 = *v4;
@@ -329,7 +329,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
       result = v2;
       a2 = (__int64)v3;
     }
-    return GameRoutine_a73d40(result, a2);
+    return GameHr_a73d40(result, a2);
   }
   if (*(_DWORD*)(result + 72) != 0) {
     goto LABEL_5;
