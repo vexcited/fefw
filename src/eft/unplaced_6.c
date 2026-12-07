@@ -6,7 +6,7 @@ __int64 Config_bc7840(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 eft_g_effectSystem;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_18e4620(__int64, __int64);
+void GameHr_18e4620(__int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 eft_bcb9e0(_QWORD* a1);
 
@@ -43,7 +43,7 @@ __int64 eft_bcb9e0(_QWORD* a1)
       *j = v8;
     }
     v5 = j - 17;
-    GameRoutine_18e4620(*(_QWORD*)(v6 + 440), (__int64)(j - 17));
+    GameHr_18e4620(*(_QWORD*)(v6 + 440), (__int64)(j - 17));
     (*(void (**)(__int64*))(*v5 + 8))(v5);
   }
   v9 = a1[11];

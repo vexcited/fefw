@@ -6,8 +6,8 @@ __attribute__((swiftcall)) void GameRoutine_ada070(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 __int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ad69c0(_QWORD);
-__int64 GameRoutine_ad6bb0(void);
-__int64 GameRoutine_ad7390(_QWORD);
+__int64 GameHr_ad6bb0(void);
+__int64 GameHr_ad7390(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 snprintf(_QWORD, _QWORD, const char*, ...);
 __int64 strlen(_QWORD);
@@ -27,8 +27,8 @@ _QWORD**
 ModelResource_bce590_alt1(_QWORD** result) __asm__("ModelResource_bce590");
 __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, __int64, __int64,
                                            __int64);
-__int64 GameRoutine_ad6bb0_alt1(_QWORD*) __asm__("GameRoutine_ad6bb0");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+__int64 GameRoutine_ad6bb0_alt1(_QWORD*) __asm__("GameHr_ad6bb0");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 int snprintf_alt1(__int64, unsigned __int64, const char*,
                   ...) __asm__("snprintf");
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);

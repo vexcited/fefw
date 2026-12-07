@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_a6e580(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void memory_a6e580(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_14a5a10(_QWORD*, __int64);
 __int64 GameRoutine_14a5be0(__int64*);
-__int64 GameRoutine_5e5f00(_QWORD);
+__int64 GameHr_5e5f00(_QWORD);
 __int64 GameRoutine_a61a80(_QWORD, _QWORD);
 __int64 GameRoutine_a6ca80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a70a20(_QWORD, _QWORD);
-__int64 GameRoutine_ad7390(_QWORD);
+__int64 GameHr_ad7390(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -23,16 +23,16 @@ void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 __int64
 ModelEmitter_Unknown2_alt1(__int64 a1,
                            __int64* a2) __asm__("ModelEmitter_Unknown2");
-_QWORD* GameRoutine_a6df00(__int64);
+_QWORD* GameHr_a6df00(__int64);
 __int64 Model_a64140(__int64 result, long double);
 extern __int64 (*eft_ClampCurve_ptr)();
 __int64 ModelEmitter_14a5a10(__int64 a1, long double a2);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
-float32x4_t GameRoutine_bcfba0(float32x4_t*);
+float32x4_t game_bcfba0(float32x4_t*);
 __int64 ModelEmitter_Unknown3(float32x4_t* a1, long double a2);
 __attribute__((swiftcall)) void
 GameRoutine_a6e580_alt1(PSEUDO_X8, _QWORD*,
-                        const char*) __asm__("GameRoutine_a6e580");
+                        const char*) __asm__("memory_a6e580");
 __int64 ModelEmitter_14a5a10_alt1(_QWORD*,
                                   __int64) __asm__("ModelEmitter_14a5a10");
 __int64 ModelEmitter_14a5be0(__int64*);
@@ -47,7 +47,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_a6ca80(__int64, __int64, __int64, _QWORD*);
@@ -98,7 +98,7 @@ __int64 ModelEmitter_14a5a10(__int64 a1, long double a2)
                     24LL);
     (*(void (**)(__int64, __int64))(*(_QWORD*)v6 + 56LL))(v6,
                                                           *(_QWORD*)a1 + 136LL);
-    GameRoutine_a6df00(
+    GameHr_a6df00(
         *(_QWORD*)(*(_QWORD*)(a1 + 40) + 8LL * *(int*)(a1 + 36)));
     v7 = *(_QWORD**)(*(_QWORD*)(a1 + 40) + 8LL * *(int*)(a1 + 36));
     v8 = v7[1];
@@ -649,7 +649,7 @@ __int64 ModelEmitter_Unknown3(float32x4_t* a1, long double a2)
   } while (v8 != v9);
   if ((LANES128(a1[29]).n128_u8[2] & 1) == 0) {
   LABEL_33:
-    *(float32x4_t*)&a2 = GameRoutine_bcfba0(a1),
+    *(float32x4_t*)&a2 = game_bcfba0(a1),
     v11 = COERCE_AS(__typeof__(v11),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v12 = v11;

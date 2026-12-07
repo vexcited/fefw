@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a61a80(__int64, _QWORD*);
+__int64 Model_a61a80(__int64, _QWORD*);
 __int64 GameRoutine_a64140(__int64 result, long double);
-__int64 GameRoutine_ad7390(_QWORD);
-__int64 GameRoutine_bf1790(_QWORD);
+__int64 GameHr_ad7390(_QWORD);
+__int64 GameHr_bf1790(_QWORD);
 __int64 ResFile_5e5f00(_QWORD);
 __int64 Scene_a70a20(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -18,7 +18,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
-float32x4_t GameRoutine_bcfba0(float32x4_t*);
+float32x4_t game_bcfba0(float32x4_t*);
 void Model_a64140(__int64, long double);
 __int64 VATModelEmitter_Unknown3(__int64 a1);
 
@@ -75,7 +75,7 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
   if ((*(_BYTE*)(a1 + 466) & 1) != 0) {
     return 1;
   }
-  v5 = GameRoutine_bcfba0((float32x4_t*)a1),
+  v5 = game_bcfba0((float32x4_t*)a1),
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if ((v6 & 1) != 0) {
@@ -309,7 +309,7 @@ unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2)
   *(_QWORD*)(v6 + 56) = 0;
   *(_QWORD*)(v6 + 44) = 0x3F8000003F800000LL;
   *(_DWORD*)(v6 + 52) = 0x10000;
-  GameRoutine_ad7390(v12);
+  GameHr_ad7390(v12);
   v15 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v12 + 8) + 592LL));
   v16 = *(_QWORD*)(v15 + 48);
   if (v16 == 0) {
@@ -359,7 +359,7 @@ unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2)
 LABEL_19:
   v53[0] = v27;
   if (*(_BYTE*)(v12 + 165) == 1) {
-    v28 = GameRoutine_ad7390(v12);
+    v28 = GameHr_ad7390(v12);
     v29 = v12 + 32;
     if ((v28 & 1) == 0) {
       v29 = 0;
@@ -372,7 +372,7 @@ LABEL_19:
   v30 = *v5;
   v53[2] = *(_QWORD*)(*(_QWORD*)(v12 + 8) + 800LL);
   v31 = fw_memory_HeapManager_Allocate(v30, 816, 16, 0);
-  GameRoutine_a61a80(v31, v53);
+  Model_a61a80(v31, v53);
   *(_QWORD*)v9 = v31;
   *(_DWORD*)(v31 + 36) = v52;
   if (v13 != 0) {
@@ -449,7 +449,7 @@ LABEL_19:
   v48 = *(_QWORD*)(a1 + 472);
   *(_QWORD*)(a1 + 472) = v9;
   if (v48 != 0) {
-    GameRoutine_bf1790(v48);
+    GameHr_bf1790(v48);
     v50 = 128;
     if (*(_QWORD*)(*v5 + 200) == 0) {
       v50 = 56;

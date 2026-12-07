@@ -6,8 +6,8 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 CalculateAllocatedSizeHeap_5c7360(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5d2320(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad7390(_QWORD);
+__int64 GameHr_5d2320(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_ad7390(_QWORD);
 __int64 GameRoutine_bcd900(_QWORD, _QWORD);
 __int64 ResFile_5e5f00(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -29,8 +29,8 @@ __int64 Manager_bcd4e0(__int64 result, __int64 a2);
 __int64 Manager_bcd5c0_alt1(__int64 a1, __int64 a2) __asm__("Manager_bcd5c0");
 __int64 eft_res_Manager_Manager_lambda0_Invoke(__int64 a1, __int64 a2,
                                                __int64* a3);
-__int64 GameRoutine_18e5d80(_QWORD);
-__int64 GameRoutine_bc7ac0(__int64, __int64);
+__int64 GameHr_18e5d80(_QWORD);
+__int64 nn_vfx_bc7ac0(__int64, __int64);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, void*) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64 eft_g_effectSystem;
@@ -70,7 +70,7 @@ __attribute__((swiftcall)) void Manager_bccf60(PSEUDO_X8 x8_, _QWORD* a1,
                                                int a2, const char* a3,
                                                const char* a4);
 __int64 ResFile_5e5f00_alt1(__int64) __asm__("ResFile_5e5f00");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 __int64 Manager_bcd5c0(__int64 a1, const char* a2);
 
@@ -289,7 +289,7 @@ __int64 Manager_bcc860(__int64 result)
     i = 0xFFFFFFFFLL;
   LABEL_21:
     GameRoutine_bccce0((void*)(v38_.v38), result, i);
-    result = GameRoutine_18e5d80(v38_.v38);
+    result = GameHr_18e5d80(v38_.v38);
     if ((v38_.v39 & 1) != 0 && v38_.v40 != 0) {
       v11 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -311,7 +311,7 @@ __int64 Manager_bcc860(__int64 result)
             1LL << *((_DWORD*)v12 + 4);
         v17 = v12[3];
         if (v17 != 0 && *(_QWORD*)(v17 + 592) != 0) {
-          result = GameRoutine_bc7ac0(*(_QWORD*)v1, (__int64)(v12 - 2));
+          result = nn_vfx_bc7ac0(*(_QWORD*)v1, (__int64)(v12 - 2));
         }
         v14 = (__int64*)v12[1];
         v15 = *v14;
@@ -1018,7 +1018,7 @@ __int64 eft_res_Manager_Manager_lambda0_Invoke(__int64 a1, __int64 a2,
     CalculateAllocatedSizeHeap_5c7360(
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*v4 + 96) + 152LL) + 8 * v7),
         GameData_212e940[0], 0);
-    GameRoutine_5d2320(*(_QWORD*)(v6 + 96), *(_QWORD*)(v6 + 88),
+    GameHr_5d2320(*(_QWORD*)(v6 + 96), *(_QWORD*)(v6 + 88),
                        (unsigned int)v7);
   }
   v4[(*(int*)(v3 + 32) >> 6) + 5] &= ~(1LL << *(_DWORD*)(v3 + 32));

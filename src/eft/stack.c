@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Config_bc7840(__int64, __int64);
-__int64 GameRoutine_18e4620(_QWORD, _QWORD);
+__int64 GameHr_18e4620(_QWORD, _QWORD);
 __int64 eft_EmitterSetHandle_Get_5b6700(_QWORD);
 __int64 eft_EmitterSet_Release(__int64, __int64);
 extern __int64 eft_g_effectSystem;
@@ -12,7 +12,7 @@ _QWORD* Stack_bcc040(_QWORD* result);
 __int64 Stack_bcc1a0(__int64 result, int a2);
 _QWORD* fw_world_SwapCallables(_QWORD* result, _QWORD*);
 __int64 GameRoutine_18e4620_alt1(__int64 result,
-                                 __int64) __asm__("GameRoutine_18e4620");
+                                 __int64) __asm__("GameHr_18e4620");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_world_JobContext_Drain(unsigned int*);
 __int64 fw_world_JobContext_Wait(__int64 result, unsigned int);
@@ -26,7 +26,7 @@ extern __int64 GameData_21323e8[4];
 extern __int64 GameData_226b928;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 eft_Stack_calcEmitter(__int64 result);
-void GameRoutine_18e4620_alt2(__int64, __int64) __asm__("GameRoutine_18e4620");
+void GameRoutine_18e4620_alt2(__int64, __int64) __asm__("GameHr_18e4620");
 __int64 eft_Stack_calcEmitter_lambda0_Invoke(__int64 result, __int64 a2,
                                              atomic_uint* a3);
 
@@ -433,7 +433,7 @@ __int64 Stack_bcc1a0(__int64 result, int a2)
             *(_QWORD*)v2 = v13;
           }
           v7 = v2 - 136;
-          GameRoutine_18e4620(*(_QWORD*)(v11 + 440), v7);
+          GameHr_18e4620(*(_QWORD*)(v11 + 440), v7);
           result = (*(__int64 (**)(__int64))(*(_QWORD*)v7 + 8LL))(v7);
         }
       }

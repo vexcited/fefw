@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_c52150(PSEUDO_X8, __int64*);
+__attribute__((swiftcall)) void wld_c52150(PSEUDO_X8, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -20,7 +20,7 @@ __attribute__((swiftcall)) void eft_bc9d40(PSEUDO_X8 x8_, __int64 result,
                                            __int64 a2);
 __attribute__((swiftcall)) void eft_bc9e40(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_c52150_alt1(PSEUDO_X8, __int64) __asm__("GameRoutine_c52150");
+GameRoutine_c52150_alt1(PSEUDO_X8, __int64) __asm__("wld_c52150");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(

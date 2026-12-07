@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5d35c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5d3790(_QWORD, _QWORD);
+__int64 GameHr_5d35c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_5d3790(_QWORD, _QWORD);
 __int64 EmitterSet_5b5ec0(__int64 result, __int64 a2, char a3, __int64 a4,
                           int a5, char a6, __int64 a7, __int64 a8,
                           __int64 (*a9)(_QWORD*), __int64 (*a10)(_QWORD*));
@@ -14,8 +14,8 @@ EmitterSet_5b60e0_alt1(__int64 a1, __int64 a2, __int64 a3, int a4, char a5,
 __int64 EmitterSet_5b6440(__int64 result, __int64 a2);
 __int64 EmitterSet_5b66c0(__int64 a1, int a2);
 _BYTE* GameRoutine_5d35c0_alt1(_BYTE* result, __int64, _QWORD*, __int64,
-                               __int64, __int64) __asm__("GameRoutine_5d35c0");
-__int64 GameRoutine_5d3790_alt1(__int64, __int64) __asm__("GameRoutine_5d3790");
+                               __int64, __int64) __asm__("GameHr_5d35c0");
+__int64 GameRoutine_5d3790_alt1(__int64, __int64) __asm__("GameHr_5d3790");
 _BYTE* EmitterSet_5b60e0(__int64 a1, __int64 a2, __int64 a3, int a4, char a5,
                          __int64 a6, __int64 a7, __int64 (*a8)(_QWORD*),
                          __int64 (*a9)(_QWORD*));

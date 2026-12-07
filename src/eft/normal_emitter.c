@@ -15,9 +15,9 @@ extern __int64 GameData_212e408[7];
 extern __int64 GameData_2203170;
 extern __int64 GameData_2203178;
 float32x4_t EmitterSet_5b6560(__int64, float32x4_t*);
-float32x4_t GameRoutine_b3bca0(float*, float32x4_t*);
-float32x4_t GameRoutine_bcfba0(float32x4_t*);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+float32x4_t gfx_render_b3bca0(float*, float32x4_t*);
+float32x4_t game_bcfba0(float32x4_t*);
+void __attribute__((noreturn)) GameHr_8123d0();
 __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2);
 
 __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2)
@@ -145,7 +145,7 @@ __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2)
       *(float32x4_t*)(v11 + 320) = vmulq_f32(*(float32x4_t*)(v11 + 288), v13);
       LANES128(a1[29]).n128_u8[0] = 0;
     }
-    GameRoutine_bcfba0(a1),
+    game_bcfba0(a1),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v1", "=w"));
@@ -178,7 +178,7 @@ __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2)
                        COERCE_AS(float32x2_t, LANES128(v17).n128_u64[0])))
                  .n64_f32[0] > 0x1.0000000000000p-23f)) {
       if ((LANES128(a1[20]).n128_u8[0] & 1) != 0) {
-        v18 = GameRoutine_b3bca0((float*)&a1[18], a1 + 4),
+        v18 = gfx_render_b3bca0((float*)&a1[18], a1 + 4),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v1", "=w"));
@@ -467,7 +467,7 @@ __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2)
       }
       goto LABEL_36;
     }
-    GameRoutine_8123d0(),
+    GameHr_8123d0(),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v1", "=w"));

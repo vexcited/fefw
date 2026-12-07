@@ -6,13 +6,13 @@ __attribute__((swiftcall)) void Manager_bccce0(PSEUDO_X8, _QWORD* result, int);
 __attribute__((swiftcall)) void Manager_bccf60(PSEUDO_X8,
                                                unsigned __int64 result, int,
                                                const char*, const char*);
-__int64* GameRoutine_bc8980(_QWORD*, _QWORD*);
+__int64* GameHr_bc8980(_QWORD*, _QWORD*);
 __int64 Config_bc5b80(__int64 result, __int64*, unsigned int);
-__int64 GameRoutine_18e4e00(__int64, __int64*);
-__int64 GameRoutine_5d2fc0(__int64, int, __int64);
+__int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64, __int64*);
+__int64 GameHr_5d2fc0(__int64, int, __int64);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9a58b0(_QWORD*);
-__int64 GameRoutine_bc7fc0(_QWORD);
+__int64 GameHr_9a58b0(_QWORD*);
+__int64 GameHr_bc7fc0(_QWORD);
 __int64 GameRoutine_bc81b0(_QWORD, _QWORD);
 __int64 GameRoutine_bc8ac0(float*, unsigned __int8*, __int64**);
 __int64 GameRoutine_bcb9e0(_QWORD);
@@ -51,8 +51,8 @@ __attribute__((swiftcall)) void
 Manager_bccf60_alt1(PSEUDO_X8, _QWORD*, int, const char*,
                     const char*) __asm__("Manager_bccf60");
 __int64* GameRoutine_bc8980_alt1(_QWORD*,
-                                 const char**) __asm__("GameRoutine_bc8980");
-__int64 GameRoutine_bc7fc0_alt1(__int64*) __asm__("GameRoutine_bc7fc0");
+                                 const char**) __asm__("GameHr_bc8980");
+__int64 GameRoutine_bc7fc0_alt1(__int64*) __asm__("GameHr_bc7fc0");
 __int64 eft_bcb9e0(_QWORD*);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
@@ -205,7 +205,7 @@ __int64 Manager_bc5490(__int64 a1, __int64 a2, int32x4_t* a3, __int128* a4,
   v28_.v48 = DWORD2(v26);
   v28_.v53 = a6 - a5;
   v28_.v52 = a5 * a6;
-  return GameRoutine_5d2fc0(v15, 0, (__int64)v28_.v28);
+  return GameHr_5d2fc0(v15, 0, (__int64)v28_.v28);
 }
 
 char* Manager_bc57c0(__int64* a1, __int64 a2, unsigned __int64 a3)
@@ -898,7 +898,7 @@ unsigned __int128 Manager_bc6460(float* a1, __int64 a2, char a3)
   v87 = v9[1];
   v88 = v9[3];
   v89 = *(_QWORD**)(v6 + 104);
-  v90 = GameRoutine_9a58b0(v9);
+  v90 = GameHr_9a58b0(v9);
   if (v87 != nullptr || v88 == nullptr) {
     Manager_bccce0((void*)((__int64)&v143_.v143), v89, v90);
   }
@@ -966,7 +966,7 @@ unsigned __int128 Manager_bc6460(float* a1, __int64 a2, char a3)
   v122_.v140 = LANES128(v4[4]).n128_u64[0];
   v122_.v141 = v101;
   v122_.v142 = *((_QWORD*)v86 + 15);
-  v102 = GameRoutine_18e4e00((__int64)v149, (__int64*)&v122_.v122);
+  v102 = llvm_libcxx_21_libcxx_include___functional_18e4e00((__int64)v149, (__int64*)&v122_.v122);
   v83 = nullptr;
   v150 = 0;
   if (v94 != nullptr && v102 != 0) {
