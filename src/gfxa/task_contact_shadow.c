@@ -3,21 +3,21 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 TaskContactShadow_18e3ac0(_QWORD* a1);
 void gfxa_TaskContactShadow_Impl_Impl_lambda0_Invoke(__int64 a1, _WORD* a2);
 void gfxa_TaskContactShadow_Impl_Impl_lambda1_Invoke(__int64 a1, _WORD* a2);
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_ad5280(_QWORD*);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 game_615760(__int64, __int64);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -100,9 +100,9 @@ __int64 gfxa_TaskContactShadow_Impl_Impl(_QWORD* a1, __int64 a2)
   *((_DWORD*)a1 + 32) = 1;
   a1[9] = 0;
   v3 = a1 + 9;
-  GameRoutine_604020(a1 + 26);
+  GameHr_604020(a1 + 26);
   a1[41] = -1;
-  GameRoutine_604020(a1 + 42);
+  GameHr_604020(a1 + 42);
   v4 = *a1;
   a1[57] = -1;
   gfx_shader_Archive_CreateShader((void*)(&v25_.v25), *(__int64**)(v4 + 13408),
@@ -148,7 +148,7 @@ __int64 gfxa_TaskContactShadow_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
     std___1___shared_weak_count___release_weak_alt1(v12);
   }
-  GameRoutine_ad5000((_QWORD*)a1[3], (__int64)"experimental", 0xCu, 1);
+  GameHr_ad5000((_QWORD*)a1[3], (__int64)"experimental", 0xCu, 1);
   GameHr_ad5280((_QWORD*)a1[3]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v25_.v25), *(__int64**)(*a1 + 13408LL), (__int64)"Lighting", 8u,
@@ -171,7 +171,7 @@ __int64 gfxa_TaskContactShadow_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
     std___1___shared_weak_count___release_weak_alt1(v16);
   }
-  GameRoutine_ad5000((_QWORD*)a1[5], (__int64)"grass_caster_disabled", 0x15u,
+  GameHr_ad5000((_QWORD*)a1[5], (__int64)"grass_caster_disabled", 0x15u,
                      1);
   GameHr_ad5280((_QWORD*)a1[5]);
   gfx_shader_Archive_CreateShader((void*)(&v25_.v25),
@@ -204,13 +204,13 @@ __int64 gfxa_TaskContactShadow_Impl_Impl(_QWORD* a1, __int64 a2)
   v28_.v28[1] = 0;
   v25_.v25 = GameData_2109d48;
   v25_.v27 = &v25_.v25;
-  GameRoutine_5fc230((__int64)v28_.v28);
+  GameHr_5fc230((__int64)v28_.v28);
   if (v25_.v27 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v25_.v27)[6])(v25_.v27,
                                                              v28_.v28);
   }
   v21 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 26),
+  game_604060((__int64)(a1 + 26),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v28_.v28);
   a1[41] = game_615760(*(_QWORD*)(*v21 + 552), (__int64)(a1 + 26));
@@ -231,12 +231,12 @@ LABEL_32:
   v28_.v28[1] = 0;
   v25_.v25 = GameData_2109dc8;
   v25_.v27 = &v25_.v25;
-  GameRoutine_5fc230((__int64)v28_.v28);
+  GameHr_5fc230((__int64)v28_.v28);
   if (v25_.v27 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v25_.v27)[6])(v25_.v27,
                                                              v28_.v28);
   }
-  GameRoutine_604060((__int64)(a1 + 42), (__int64*)(*v21 + 568),
+  game_604060((__int64)(a1 + 42), (__int64*)(*v21 + 568),
                      (__int64)v28_.v28);
   a1[57] = game_615760(*(_QWORD*)(*v21 + 552), (__int64)(a1 + 42));
   if (v25_.v27 == &v25_.v25) {
@@ -269,8 +269,8 @@ __int64 TaskContactShadow_18e3ac0(_QWORD* a1)
   __int64 v8;
 
   v2 = game_g_frame_clock_ptr[0];
-  GameRoutine_6040f0(a1 + 26, *game_g_frame_clock_ptr[0] + 568);
-  GameRoutine_6040f0(a1 + 42, *v2 + 568);
+  GameHr_6040f0(a1 + 26, *game_g_frame_clock_ptr[0] + 568);
+  GameHr_6040f0(a1 + 42, *v2 + 568);
   GameRoutine_604050(a1 + 42);
   GameRoutine_604050(a1 + 26);
   v3 = a1[10];

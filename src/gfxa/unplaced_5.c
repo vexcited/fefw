@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void game_a8ed00(PSEUDO_X8, __int64 result, __int64,
                                             unsigned __int64);
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 LightingAnimModule_c6da10(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -17,7 +17,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
 void GameHr_c6f7e0(__int64, __int64);
 void GameHr_c71860(__int64, int, unsigned int);
-void GameRoutine_c6a500(__int64, __int64);
+void GameHr_c6a500(__int64, __int64);
 void LightingAnimModule_c6ef90(__int64, float);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -4658,7 +4658,7 @@ void gfxa_c649f0(unsigned int* a1, unsigned int a2, _QWORD* a3)
   *((_QWORD*)a1 + 254) = 0;
   *((_QWORD*)a1 + 253) = 0;
   std___1_to_string_1a0a790((void*)(&v135_.v135), v5);
-  v6 = (__int64*)GameRoutine_1a09ce0((__int64)&v135_.v135, ": ", 2u);
+  v6 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, ": ", 2u);
   v7 = *v6;
   v8 = v6[1];
   v9 = (char*)v6[2];
@@ -5104,7 +5104,7 @@ LABEL_125:
   memmove((__int64)v93, (__int64)v91, v90);
 LABEL_145:
   strcpy(&v93[v90], "_Situation");
-  v95 = (__int64*)GameRoutine_1a09ce0((__int64)&v135_.v135, "_Keyframe", 9u);
+  v95 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "_Keyframe", 9u);
   v96 = *v95;
   v97 = v95[1];
   v98 = v95[2];
@@ -5178,7 +5178,7 @@ LABEL_145:
   memmove((__int64)v109, (__int64)v107, v106);
 LABEL_170:
   strcpy(&v109[v106], "_Situation");
-  v111 = (__int64*)GameRoutine_1a09ce0((__int64)&v135_.v135, "_Keyframe", 9u);
+  v111 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "_Keyframe", 9u);
   v112 = *v111;
   v113 = v111[1];
   v114 = v111[2];
@@ -5253,7 +5253,7 @@ LABEL_170:
 LABEL_195:
   strcpy(&v125[v122], "Ex");
   v127 =
-      (__int64*)GameRoutine_1a09ce0((__int64)&v135_.v135, "_Situation", 0xAu);
+      (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "_Situation", 0xAu);
   v128 = *v127;
   v129 = v127[1];
   v130 = v127[2];
@@ -5408,7 +5408,7 @@ void gfxa_c686d0(__int64 a1, __int64 a2)
   unsigned int v7;
 
   GameHr_c6f7e0(a1, a2);
-  GameRoutine_c6a500(a1, a2);
+  GameHr_c6a500(a1, a2);
   *(_BYTE*)(a1 + 24) = 1;
   if (*(_BYTE*)(a2 + 224) == 1) {
     v4 = *(float*)(a2 + 232);

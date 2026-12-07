@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a738c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a73d40(_QWORD, _QWORD);
-__int64 GameRoutine_a73e50(__int64 result, _QWORD*);
+__int64 GameHr_a738c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a73d40(_QWORD, _QWORD);
+__int64 gfx_render_a73e50(__int64 result, _QWORD*);
 __int64 gxc_NvnStateCache_BindBlendState(_QWORD, _QWORD);
 __int64 gxc_NvnStateCache_BindDepthStencilState(_QWORD, _QWORD);
 __int64 gxc_NvnStateCache_BindMultisampleState(_QWORD, _QWORD);
@@ -23,11 +23,11 @@ __int64 gfxa_Task3DUI_Impl_draw_alt1(
     __int64 a1, _QWORD* a2, _QWORD* a3, _QWORD* a4,
     unsigned int* a5) __asm__("gfxa_Task3DUI_Impl_draw");
 __int64 GameRoutine_a738c0_alt1(__int64, __int64,
-                                int) __asm__("GameRoutine_a738c0");
+                                int) __asm__("GameHr_a738c0");
 __int64 GameRoutine_a73d40_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_a73d40");
+                                __int64) __asm__("GameHr_a73d40");
 __int64 GameRoutine_a73e50_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_a73e50");
+                                __int64) __asm__("gfx_render_a73e50");
 __int64 gxc_NvnStateCache_BindBlendState_alt1(__int64 result, int) __asm__(
     "gxc_NvnStateCache_BindBlendState");
 __int64 gxc_NvnStateCache_BindDepthStencilState_alt1(

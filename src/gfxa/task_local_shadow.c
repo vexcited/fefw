@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a717a0(_QWORD*, __int64, int, _OWORD*);
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73d40(__int64 result, __int64);
+__int64 gfx_render_a717a0(_QWORD*, __int64, int, _OWORD*);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 GameHr_a73d40(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 gxc_NvnStateCache_BindBlendState(_QWORD, _QWORD);
 __int64 gxc_NvnStateCache_BindDepthStencilState(_QWORD, _QWORD);
@@ -205,7 +205,7 @@ __int64 gfxa_TaskLocalShadow_Execute(__int64 a1, __int64 a2, __int64* a3,
       v20 = *(_QWORD**)a4;
       v21 = *(_QWORD*)(v10 + 136);
       *(_OWORD*)v43_.v43 = *(_OWORD*)(*(_QWORD*)(v10 + 8) + 16LL);
-      GameRoutine_a717a0(v20, v21, 0, v43_.v43),
+      gfx_render_a717a0(v20, v21, 0, v43_.v43),
           v15 = COERCE_AS(__typeof__(v15),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v32 = COERCE_AS(__typeof__(v32),
@@ -224,7 +224,7 @@ __int64 gfxa_TaskLocalShadow_Execute(__int64 a1, __int64 a2, __int64* a3,
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v43_.v44 = v23;
-      v24 = GameRoutine_a738c0(v22, (__int64)v43_.v43, 2),
+      v24 = GameHr_a738c0(v22, (__int64)v43_.v43, 2),
       v15 = COERCE_AS(__typeof__(v15),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v32 = COERCE_AS(__typeof__(v32),
@@ -245,7 +245,7 @@ __int64 gfxa_TaskLocalShadow_Execute(__int64 a1, __int64 a2, __int64* a3,
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     LABEL_5:
       v8 += v24;
-      GameRoutine_a73d40(*(_QWORD*)(v10 + 136), (__int64)a3),
+      GameHr_a73d40(*(_QWORD*)(v10 + 136), (__int64)a3),
           v15 = COERCE_AS(__typeof__(v15),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v32 = COERCE_AS(__typeof__(v32),
@@ -351,7 +351,7 @@ LABEL_12:
       v37 = *(_QWORD**)a4;
       v38 = *(_QWORD*)(v27 + 200);
       *(_OWORD*)v43_.v43 = *(_OWORD*)(*(_QWORD*)(v27 + 72) + 16LL);
-      GameRoutine_a717a0(v37, v38, 0, v43_.v43),
+      gfx_render_a717a0(v37, v38, 0, v43_.v43),
           v15 = COERCE_AS(__typeof__(v15),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v32 = COERCE_AS(__typeof__(v32),
@@ -370,7 +370,7 @@ LABEL_12:
           v32 = COERCE_AS(__typeof__(v32),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v43_.v44 = v40;
-      v41 = GameRoutine_a738c0(v39, (__int64)v43_.v43, 2),
+      v41 = GameHr_a738c0(v39, (__int64)v43_.v43, 2),
       v15 = COERCE_AS(__typeof__(v15),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v32 = COERCE_AS(__typeof__(v32),
@@ -391,7 +391,7 @@ LABEL_12:
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     LABEL_16:
       v8 += v41;
-      GameRoutine_a73d40(*(_QWORD*)(v27 + 200), (__int64)a3),
+      GameHr_a73d40(*(_QWORD*)(v27 + 200), (__int64)a3),
           v15 = COERCE_AS(__typeof__(v15),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v32 = COERCE_AS(__typeof__(v32),

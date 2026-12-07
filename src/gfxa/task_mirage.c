@@ -4,16 +4,16 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -69,19 +69,19 @@ __int64 gfxa_TaskMirage_Impl_Impl(__int64 a1, __int64 a2)
   *(_DWORD*)(a1 + 56) = 0;
   *(_QWORD*)(a1 + 40) = 0;
   v3 = (__int64*)(a1 + 40);
-  GameRoutine_604020((_QWORD*)(a1 + 96));
+  GameHr_604020((_QWORD*)(a1 + 96));
   memset(v20, 0, sizeof(v20));
   *(_QWORD*)(a1 + 216) = -1;
   v17_.v19 = &v17_.v17;
   v17_.v17 = GameData_1fc7090;
-  GameRoutine_5fc230((__int64)v20);
+  GameHr_5fc230((__int64)v20);
   if (v17_.v19 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v17_.v19)[6])(v17_.v19, v20);
   }
   v4 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 96, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 96, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v20);
-  *(_QWORD*)(a1 + 216) = GameRoutine_615760(*(_QWORD*)(*v4 + 552), a1 + 96);
+  *(_QWORD*)(a1 + 216) = game_615760(*(_QWORD*)(*v4 + 552), a1 + 96);
   if (v17_.v19 == &v17_.v17) {
     v5 = 4;
     goto LABEL_7;
@@ -114,8 +114,8 @@ __int64 gfxa_TaskMirage_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak(v9);
   }
-  v10 = GameRoutine_ad5000(*(_QWORD**)(a1 + 8), (__int64)"debug_mode", 0xAu, 0);
-  GameRoutine_ad5280(v10);
+  v10 = GameHr_ad5000(*(_QWORD**)(a1 + 8), (__int64)"debug_mode", 0xAu, 0);
+  GameHr_ad5280(v10);
   gfx_shader_Archive_CreateShader(
       (void*)(&v17_.v17), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Mirage", 6u);
@@ -138,8 +138,8 @@ __int64 gfxa_TaskMirage_Impl_Impl(__int64 a1, __int64 a2)
     std___1___shared_weak_count___release_weak(v14);
   }
   v15 =
-      GameRoutine_ad5000(*(_QWORD**)(a1 + 24), (__int64)"debug_mode", 0xAu, 1);
-  return GameRoutine_ad5280(v15);
+      GameHr_ad5000(*(_QWORD**)(a1 + 24), (__int64)"debug_mode", 0xAu, 1);
+  return GameHr_ad5280(v15);
 }
 
 __int64 TaskMirage_b6dbe0(__int64 a1, _QWORD* a2, _QWORD* a3, _QWORD* a4,

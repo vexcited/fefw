@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*gfxa_GrassInfluenceMapUpdateTask_vtable[])();
 extern __int64 game_g_frame_clock;
@@ -13,17 +13,17 @@ __int64 GrassInfluenceMapUpdateTask_Destructor(_QWORD* a1);
 __int64 GrassInfluenceMapUpdateTask_c61c90(__int64 a1);
 void gfxa_GrassInfluenceMapUpdateTask_initialize_lambda0_Invoke(__int64 a1,
                                                                 __int64 a2);
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
-__attribute__((swiftcall)) void GameRoutine_53c20(PSEUDO_X8, __int64);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
+__attribute__((swiftcall)) void spine_cpp_src_spine_53c20(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern _UNKNOWN** GameData_212e490[11];
 extern _UNKNOWN** GameData_212e4a0[9];
@@ -132,7 +132,7 @@ __int64 gfxa_GrassInfluenceMapUpdateTask_initialize(__int64 a1, __int64 a2,
   *v12 = GameData_1fd2b50;
   v12[4] = 0;
   *(_QWORD*)(a1 + 64) = v12 + 4;
-  GameRoutine_604020((_QWORD*)(a1 + 104));
+  GameHr_604020((_QWORD*)(a1 + 104));
   *(_QWORD*)(a1 + 232) = 0;
   v28_.v30 = (__int64*)&v28_.v28;
   memset(v31, 0, sizeof(v31));
@@ -262,14 +262,14 @@ __int64 gfxa_GrassInfluenceMapUpdateTask_initialize(__int64 a1, __int64 a2,
   *(_QWORD*)(a1 + 1160) = 0;
   *(_QWORD*)(a1 + 1152) = 0;
   v28_.v28 = GameData_1fd2ba0;
-  GameRoutine_5fc230((__int64)v31);
+  GameHr_5fc230((__int64)v31);
   if (v28_.v30 != nullptr) {
     (*(void (**)(__int64*, _QWORD*))(*v28_.v30 + 48))(v28_.v30, v31);
   }
   v13 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 104, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 104, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v31);
-  *(_QWORD*)(a1 + 224) = GameRoutine_615760(*(_QWORD*)(*v13 + 552), a1 + 104);
+  *(_QWORD*)(a1 + 224) = game_615760(*(_QWORD*)(*v13 + 552), a1 + 104);
   if (v28_.v30 == (__int64*)&v28_.v28) {
     v14 = 32;
     goto LABEL_11;
@@ -364,7 +364,7 @@ __int64 gfxa_GrassInfluenceMapUpdateTask_initialize(__int64 a1, __int64 a2,
     (*(void (**)(__int64))(*(_QWORD*)v21 + 16LL))(v21);
     std___1___shared_weak_count___release_weak(v21);
   }
-  GameRoutine_ad5280(*(__int64**)(a1 + 1184));
+  GameHr_ad5280(*(__int64**)(a1 + 1184));
   gfx_shader_Archive_CreateShader(
       (void*)(&v28_.v28), *(__int64**)(*(_QWORD*)(a1 + 8) + 13408LL),
       (__int64)"map", 3u, (__int64)"MapGrass_influence", 0x12u);
@@ -386,9 +386,9 @@ __int64 gfxa_GrassInfluenceMapUpdateTask_initialize(__int64 a1, __int64 a2,
     (*(void (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25);
     std___1___shared_weak_count___release_weak(v25);
   }
-  v26 = GameRoutine_ad5000(*(_QWORD**)(a1 + 1200), (__int64)"shader_pass", 0xBu,
+  v26 = GameHr_ad5000(*(_QWORD**)(a1 + 1200), (__int64)"shader_pass", 0xBu,
                            1);
-  return GameRoutine_ad5280(v26);
+  return GameHr_ad5280(v26);
 }
 
 __int64 GrassInfluenceMapUpdateTask_Destructor(_QWORD* a1)
@@ -436,7 +436,7 @@ __int64 GrassInfluenceMapUpdateTask_Destructor(_QWORD* a1)
   __int64 v42;
 
   *a1 = gfxa_GrassInfluenceMapUpdateTask_vtable;
-  GameRoutine_6040f0(a1 + 13, game_g_frame_clock + 568);
+  GameHr_6040f0(a1 + 13, game_g_frame_clock + 568);
   v2 = a1[151];
   if (v2 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1273,7 +1273,7 @@ __int64 GrassInfluenceMapUpdateTask_c61ec0(__int64 a1, __int64 a2, __int64* a3)
   HIDWORD(v10_.v10[0]) = v3;
   v10_.v15 = *(_QWORD*)(a2 + 360);
   v10_.v16 = *(_QWORD*)(*(_QWORD*)(a2 + 552) + 16LL);
-  GameRoutine_53c20((void*)(&v17), (__int64)v10_.v10);
+  spine_cpp_src_spine_53c20((void*)(&v17), (__int64)v10_.v10);
   v5 = v17;
   v6 = *(_QWORD*)(a1 + 8);
   v17 = 0;
@@ -1286,7 +1286,7 @@ __int64 GrassInfluenceMapUpdateTask_c61ec0(__int64 a1, __int64 a2, __int64* a3)
       (*(void (**)(__int64))(*(_QWORD*)v7 + 8LL))(v7);
     }
   }
-  GameRoutine_53c20((void*)(&v17), (__int64)v10_.v10);
+  spine_cpp_src_spine_53c20((void*)(&v17), (__int64)v10_.v10);
   v8 = v17;
   result = *(_QWORD*)(a1 + 16);
   v17 = 0;

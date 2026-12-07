@@ -2,16 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -104,9 +104,9 @@ __int64 gfxa_TaskFog_Impl_Impl(__int64 a1, __int64 a2)
   v3 = (__int64*)(a1 + 72);
   *(_QWORD*)(a1 + 128) = 0;
   v4 = (__int64*)(a1 + 128);
-  GameRoutine_604020((_QWORD*)(a1 + 184));
+  GameHr_604020((_QWORD*)(a1 + 184));
   *(_QWORD*)(a1 + 304) = -1;
-  GameRoutine_604020((_QWORD*)(a1 + 312));
+  GameHr_604020((_QWORD*)(a1 + 312));
   *(_QWORD*)(a1 + 432) = -1;
   v34_.v35 = 0;
   v34_.v36 = 0;
@@ -114,15 +114,15 @@ __int64 gfxa_TaskFog_Impl_Impl(__int64 a1, __int64 a2)
   v34_.v34[1] = 0;
   v31_.v31 = GameData_1fc6950;
   v31_.v33 = &v31_.v31;
-  GameRoutine_5fc230((__int64)v34_.v34);
+  GameHr_5fc230((__int64)v34_.v34);
   if (v31_.v33 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v31_.v33)[6])(v31_.v33,
                                                              v34_.v34);
   }
   v5 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 184, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 184, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v34_.v34);
-  *(_QWORD*)(a1 + 304) = GameRoutine_615760(*(_QWORD*)(*v5 + 552), a1 + 184);
+  *(_QWORD*)(a1 + 304) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 184);
   if (v31_.v33 == &v31_.v31) {
     v6 = 4;
   }
@@ -140,13 +140,13 @@ LABEL_8:
   v34_.v34[1] = 0;
   v31_.v31 = GameData_1fc69d0;
   v31_.v33 = &v31_.v31;
-  GameRoutine_5fc230((__int64)v34_.v34);
+  GameHr_5fc230((__int64)v34_.v34);
   if (v31_.v33 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v31_.v33)[6])(v31_.v33,
                                                              v34_.v34);
   }
-  GameRoutine_604060(a1 + 312, (__int64*)(*v5 + 568), (__int64)v34_.v34);
-  *(_QWORD*)(a1 + 432) = GameRoutine_615760(*(_QWORD*)(*v5 + 552), a1 + 312);
+  game_604060(a1 + 312, (__int64*)(*v5 + 568), (__int64)v34_.v34);
+  *(_QWORD*)(a1 + 432) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 312);
   if (v31_.v33 == &v31_.v31) {
     v7 = 4;
     goto LABEL_14;
@@ -181,8 +181,8 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
     std___1___shared_weak_count___release_weak(v11);
   }
-  v12 = GameRoutine_ad5000(*(_QWORD**)(a1 + 8), (__int64)"fog_type", 8u, 0);
-  GameRoutine_ad5280(v12);
+  v12 = GameHr_ad5000(*(_QWORD**)(a1 + 8), (__int64)"fog_type", 8u, 0);
+  GameHr_ad5280(v12);
   gfx_shader_Archive_CreateShader(
       (void*)(&v31_.v31), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Fog", 3u);
@@ -204,9 +204,9 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
     std___1___shared_weak_count___release_weak(v16);
   }
-  v17 = GameRoutine_ad5000(*(_QWORD**)(a1 + 40), (__int64)"fog_type", 8u, 0);
-  v18 = GameRoutine_ad5000(v17, (__int64)"use_interior_fog", 0x10u, 1);
-  GameRoutine_ad5280(v18);
+  v17 = GameHr_ad5000(*(_QWORD**)(a1 + 40), (__int64)"fog_type", 8u, 0);
+  v18 = GameHr_ad5000(v17, (__int64)"use_interior_fog", 0x10u, 1);
+  GameHr_ad5280(v18);
   gfx_shader_Archive_CreateShader(
       (void*)(&v31_.v31), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Fog", 3u);
@@ -228,8 +228,8 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v22 + 16LL))(v22);
     std___1___shared_weak_count___release_weak(v22);
   }
-  v23 = GameRoutine_ad5000(*(_QWORD**)(a1 + 24), (__int64)"fog_type", 8u, 1);
-  GameRoutine_ad5280(v23);
+  v23 = GameHr_ad5000(*(_QWORD**)(a1 + 24), (__int64)"fog_type", 8u, 1);
+  GameHr_ad5280(v23);
   gfx_shader_Archive_CreateShader(
       (void*)(&v31_.v31), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Fog", 3u);
@@ -251,9 +251,9 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v27 + 16LL))(v27);
     std___1___shared_weak_count___release_weak(v27);
   }
-  v28 = GameRoutine_ad5000(*(_QWORD**)(a1 + 56), (__int64)"fog_type", 8u, 1);
-  v29 = GameRoutine_ad5000(v28, (__int64)"use_interior_fog", 0x10u, 1);
-  return GameRoutine_ad5280(v29);
+  v28 = GameHr_ad5000(*(_QWORD**)(a1 + 56), (__int64)"fog_type", 8u, 1);
+  v29 = GameHr_ad5000(v28, (__int64)"use_interior_fog", 0x10u, 1);
+  return GameHr_ad5280(v29);
 }
 
 __int64 TaskFog_b65790(_DWORD* a1, __int64 a2, float* a3)

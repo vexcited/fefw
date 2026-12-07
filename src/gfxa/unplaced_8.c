@@ -4,18 +4,18 @@
 
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1999be0(__int64, __int64*);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 GameHr_1999be0(__int64, __int64*);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 PrimitiveDrawManager_1995020(__int64 result, _DWORD*);
 __int64 PrimitiveDrawManager_19953e0(__int64*, __int64);
 __int64 PrimitiveDrawManager_1999ce0(float32x4_t*, float32x4_t*);
-bool GameRoutine_930fd0(unsigned __int8*, unsigned __int8*);
+bool GameHr_930fd0(unsigned __int8*, unsigned __int8*);
 extern _UNKNOWN* GameData_212c2a0;
 extern _UNKNOWN* GameData_212c960;
 extern __int128 GameData_1a83190;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_1999780(__int64*, __int64, __int64, unsigned __int64);
+void GameHr_1999780(__int64*, __int64, __int64, unsigned __int64);
 void __attribute__((noreturn)) GameRoutine_1995140();
 void __attribute__((noreturn)) GameRoutine_60a210();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -321,7 +321,7 @@ void gfxa_1993840(__int64 a1)
   LOWORD(f_.v184) = 0;
   f_.v180 = v26;
   f_.v181 = v25;
-  GameRoutine_1a0ba50((__int64)f_.v187, 0, 0x405u);
+  memset_plt((__int64)f_.v187, 0, 0x405u);
   v27 = *(_QWORD*)(a1 + 18744);
   v28 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)GameData_212c2a0);
   v29 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)GameData_212c2a0 + 8);
@@ -423,7 +423,7 @@ void gfxa_1993840(__int64 a1)
     v59 = f_.v186;
     *(_QWORD*)(v27 + 232) = v58;
     *(_QWORD*)(v27 + 240) = v59;
-    GameRoutine_1a0b950(v27 + 256, (__int64)f_.v187, 0x49Bu);
+    memcpy_plt(v27 + 256, (__int64)f_.v187, 0x49Bu);
     *(_QWORD*)(a1 + 18744) = v27 + 1440;
   }
   v63 = f_.v167;
@@ -503,7 +503,7 @@ void gfxa_1993840(__int64 a1)
     *(_QWORD*)(v72 + 192) = v86;
   }
   else {
-    GameRoutine_1999780(
+    GameHr_1999780(
         (__int64*)(v72 + 72), *(_QWORD*)(v71 + 72), *(_QWORD*)(v71 + 80),
         0xCCCCCCCCCCCCCCCDLL *
             ((__int64)(*(_QWORD*)(v71 + 80) - *(_QWORD*)(v71 + 72)) >> 3));
@@ -643,7 +643,7 @@ void gfxa_1993840(__int64 a1)
     *(_QWORD*)(a1 + 17488) = v148;
   }
   else {
-    GameRoutine_1999780(
+    GameHr_1999780(
         (__int64*)(a1 + 17368), *(_QWORD*)(v123 + 72), *(_QWORD*)(v123 + 80),
         0xCCCCCCCCCCCCCCCDLL *
             ((__int64)(*(_QWORD*)(v123 + 80) - *(_QWORD*)(v123 + 72)) >> 3));
@@ -918,7 +918,7 @@ __int64 gfxa_1994460(__int64 result)
         LANES128(v3[2]).n128_u32[0] == *(_DWORD*)(result + 17328) &&
         LANES128(v3[2]).n128_u32[1] == *(_DWORD*)(result + 17332)) {
       result =
-          GameRoutine_1999be0((__int64)&f_.v122, (__int64*)(result + 17368));
+          GameHr_1999be0((__int64)&f_.v122, (__int64*)(result + 17368));
       if ((result & 1) != 0 &&
           LANES128(*(v3)).n128_u32[3] == LANES128(v1[57]).n128_u32[3] &&
           LANES128(v3[1]).n128_u32[1] == LANES128(v1[58]).n128_u32[1] &&
@@ -951,7 +951,7 @@ __int64 gfxa_1994460(__int64 result)
                 LANES128(v3[13]).n128_u8[8] == LANES128(v1[70]).n128_u8[8] &&
                 LANES128(v3[13]).n128_u32[3] == LANES128(v1[70]).n128_u32[3]) {
               result = ((__int64 (*)(unsigned __int8*,
-                                     unsigned __int8*))GameRoutine_930fd0)(
+                                     unsigned __int8*))GameHr_930fd0)(
                   (unsigned __int8*)&v3[14], (unsigned __int8*)&v2[1095]);
               if ((result & 1) != 0) {
                 LANES64(v9).n64_u64[0] =
@@ -1051,7 +1051,7 @@ __int64 gfxa_1994460(__int64 result)
     v19 = *((_QWORD*)GameData_212c960 + 1);
     f_.v139 = *(_QWORD*)GameData_212c960;
     f_.v140 = v19;
-    GameRoutine_1a0ba50((__int64)f_.v146, 0, 0x405u);
+    memset_plt((__int64)f_.v146, 0, 0x405u);
     v20 = LANES128(v2[1171]).n128_u64[1];
     v21 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)GameData_212c2a0);
     v22 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)GameData_212c2a0 + 8);
@@ -1153,7 +1153,7 @@ __int64 gfxa_1994460(__int64 result)
       v52 = f_.v145;
       *(_QWORD*)(v20 + 232) = v51;
       *(_QWORD*)(v20 + 240) = v52;
-      GameRoutine_1a0b950(v20 + 256, (__int64)f_.v146, 0x49Bu);
+      memcpy_plt(v20 + 256, (__int64)f_.v146, 0x49Bu);
       LANES128(v2[1171]).n128_u64[1] = v20 + 1440;
     }
     v79 = f_.v126;
@@ -1235,7 +1235,7 @@ __int64 gfxa_1994460(__int64 result)
     LANES128(v3[3]).n128_u64[1] = v100;
     LANES128(v3[2]).n128_u64[1] = v98;
     if (v3 != v17) {
-      GameRoutine_1999780(
+      GameHr_1999780(
           &LANES128(v3[4]).n128_i64[1], LANES128(v2[1085]).n128_i64[1],
           LANES128(v2[1086]).n128_i64[0],
           0xCCCCCCCCCCCCCCCDLL * ((__int64)(LANES128(v2[1086]).n128_u64[0] -
@@ -1317,7 +1317,7 @@ __int64 gfxa_1994460(__int64 result)
     LANES128(v3[3]).n128_u64[1] = v66;
     LANES128(v3[2]).n128_u64[1] = v64;
     if (v3 != v17) {
-      GameRoutine_1999780(
+      GameHr_1999780(
           &LANES128(v3[4]).n128_i64[1], LANES128(v2[1085]).n128_i64[1],
           LANES128(v2[1086]).n128_i64[0],
           0xCCCCCCCCCCCCCCCDLL * ((__int64)(LANES128(v2[1086]).n128_u64[0] -

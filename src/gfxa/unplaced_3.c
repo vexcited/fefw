@@ -8,8 +8,8 @@ __int64* Manager_bc6460(_QWORD*, __int64, char);
 unsigned __int128 Manager_bc6460_pair(_QWORD*, __int64,
                                       char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_1a0a680(__int64, unsigned __int64, const char*,
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(__int64, unsigned __int64, const char*,
                             unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 gxc_Allocate_5f420(__int64, __int64);
@@ -296,7 +296,7 @@ __int64 gfxa_18dd220(__int64* a1)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v63 = COERCE_AS(__typeof__(v63),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    v5 = (__int64*)GameRoutine_1a0a680((__int64)v74_.v74, 0, "Field_LensFlare_",
+    v5 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v74_.v74, 0, "Field_LensFlare_",
                                        0x10u),
     v22 = COERCE_AS(__typeof__(v22),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -331,7 +331,7 @@ __int64 gfxa_18dd220(__int64* a1)
     else {
       v9 = (unsigned __int64)(unsigned __int8)v71_.v71 >> 1;
     }
-    v10 = (__int64*)GameRoutine_1a09ce0((__int64)&v79_.v79, v8, v9),
+    v10 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v79_.v79, v8, v9),
     v22 = COERCE_AS(__typeof__(v22),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v49 = COERCE_AS(__typeof__(v49),
@@ -523,7 +523,7 @@ __int64 gfxa_18dd220(__int64* a1)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v63 = COERCE_AS(__typeof__(v63),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    v32 = (__int64*)GameRoutine_1a0a680((__int64)v74_.v74, 0,
+    v32 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v74_.v74, 0,
                                         "Field_Moon_LensFlare_", 0x15u),
     v22 = COERCE_AS(__typeof__(v22),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -558,7 +558,7 @@ __int64 gfxa_18dd220(__int64* a1)
     else {
       v36 = (unsigned __int64)(unsigned __int8)v71_.v71 >> 1;
     }
-    v37 = (__int64*)GameRoutine_1a09ce0((__int64)&v79_.v79, v35, v36),
+    v37 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v79_.v79, v35, v36),
     v22 = COERCE_AS(__typeof__(v22),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v49 = COERCE_AS(__typeof__(v49),

@@ -7,7 +7,7 @@ __int64 GameRoutine_b4a510(__int64, __int64);
 __int64 GameRoutine_b5a5d0(__int64, __int64, __int64*);
 __int64 GameRoutine_b5d610(_DWORD*, __int64, __int64);
 __int64 GameRoutine_b60f30(__int64*, __int64, __int64);
-__int64 GameRoutine_b61ab0(_DWORD*, __int64, __int64, __int64);
+__int64 TaskEffectDecal_b61ab0(_DWORD*, __int64, __int64, __int64);
 __int64 ResourceBuilder_b61dc0(__int64, __int64, _QWORD**, __int64*);
 __int64 TaskEffectDecal_b620c0(__int64, __int64, _QWORD*, _QWORD*, _QWORD*);
 __int64 TaskEffect_b5e3a0(__int64, __int64*, _QWORD*, _QWORD*, _QWORD*);
@@ -77,7 +77,7 @@ __int64 gfxa_MainPassEffect_SetupCursorUIPass(__int64 a1, __int64 a2,
 __int64 gfxa_MainPassEffect_SetupOffscreenPass(__int64 a1, __int64 a2,
                                                __int64 a3);
 __int64 gfx_flow_b5d610(_DWORD*, __int64, __int64);
-float GameRoutine_1a0a8d0(float);
+float exp2f_plt(float);
 
 __int64 gfxa_MainPassEffect_SetupLightingPass(__int64 a1, __int64 a2,
                                               __int64 a3)
@@ -1767,7 +1767,7 @@ LABEL_47:
     v74 = 1388;
   }
   v75 = v73 + 0x1.0000000000000p+0f;
-  v76 = GameRoutine_1a0a8d0(*(float*)(v25 + v74)),
+  v76 = exp2f_plt(*(float*)(v25 + v74)),
   v49 = COERCE_AS(__typeof__(v49),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v77 = 1504;
@@ -2220,7 +2220,7 @@ __int64 gfxa_MainPassEffect_SetupDecalPass_lambda1_Invoke(__int64 a1,
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
              v36 = COERCE_AS(__typeof__(v36),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_b61ab0((_DWORD*)v34, (__int64)v33, (__int64)v32,
+  TaskEffectDecal_b61ab0((_DWORD*)v34, (__int64)v33, (__int64)v32,
                      (__int64)v38_.v38),
       v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(__n128, "v3", "=w")),

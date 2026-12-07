@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
+_QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 GameRoutine_615760(__int64, __int64);
 __int64 GameRoutine_ad5280(__int64*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -44,7 +44,7 @@ __int64 gfxa_TaskSkyCloud_Updater_Updater(__int64* a1, __int64 a2)
   a1[2] = 0;
   a1[1] = 0;
   v3 = a1 + 1;
-  GameRoutine_604020(a1 + 3);
+  GameHr_604020(a1 + 3);
   a1[19] = 0;
   a1[20] = 0;
   *((_DWORD*)a1 + 42) = 0;
@@ -82,12 +82,12 @@ __int64 gfxa_TaskSkyCloud_Updater_Updater(__int64* a1, __int64 a2)
   memset(v15, 0, sizeof(v15));
   v12_.v12 = GameData_1fc7990;
   v12_.v14 = &v12_.v12;
-  GameRoutine_5fc230((__int64)v15);
+  GameHr_5fc230((__int64)v15);
   if (v12_.v14 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v12_.v14)[6])(v12_.v14, v15);
   }
   v9 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 3),
+  game_604060((__int64)(a1 + 3),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v15);
   a1[18] = game_615760(*(_QWORD*)(*v9 + 552), (__int64)(a1 + 3));

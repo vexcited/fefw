@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 GameRoutine_615760(__int64, __int64);
 __int64 GameRoutine_ad5280(__int64*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -57,7 +57,7 @@ __int64 (***gfxa_TaskIBL_Worker_Worker(_QWORD* a1, __int64 a2, int a3))()
   a1[4] = 0;
   a1[5] = 0;
   a1[6] = 0;
-  GameRoutine_604020(a1 + 7);
+  GameHr_604020(a1 + 7);
   v5 = *a1;
   a1[22] = -1;
   gfx_shader_Archive_CreateShader((void*)(&v23_.v23), *(__int64**)(v5 + 13408),
@@ -81,7 +81,7 @@ __int64 (***gfxa_TaskIBL_Worker_Worker(_QWORD* a1, __int64 a2, int a3))()
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak_alt1(v9);
   }
-  v10 = GameRoutine_ad5000((_QWORD*)a1[1], (__int64)"quality", 7u, a3);
+  v10 = GameHr_ad5000((_QWORD*)a1[1], (__int64)"quality", 7u, a3);
   GameHr_ad5280(v10);
   gfx_shader_Archive_CreateShader(
       (void*)(&v23_.v23), *(__int64**)(*a1 + 13408LL), (__int64)"Lighting", 8u,
@@ -104,7 +104,7 @@ __int64 (***gfxa_TaskIBL_Worker_Worker(_QWORD* a1, __int64 a2, int a3))()
     (*(void (**)(__int64))(*(_QWORD*)v14 + 16LL))(v14);
     std___1___shared_weak_count___release_weak_alt1(v14);
   }
-  v15 = GameRoutine_ad5000((_QWORD*)a1[3], (__int64)"quality", 7u, a3);
+  v15 = GameHr_ad5000((_QWORD*)a1[3], (__int64)"quality", 7u, a3);
   GameHr_ad5280(v15);
   gfx_shader_Archive_CreateShader(
       (void*)(&v23_.v23), *(__int64**)(*a1 + 13408LL), (__int64)"Lighting", 8u,
@@ -131,12 +131,12 @@ __int64 (***gfxa_TaskIBL_Worker_Worker(_QWORD* a1, __int64 a2, int a3))()
   memset(v26, 0, sizeof(v26));
   v23_.v23 = GameData_1fc6e10;
   v23_.v25 = &v23_.v23;
-  GameRoutine_5fc230((__int64)v26);
+  GameHr_5fc230((__int64)v26);
   if (v23_.v25 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v23_.v25)[6])(v23_.v25, v26);
   }
   v20 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 7),
+  game_604060((__int64)(a1 + 7),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v26);
   a1[22] = game_615760(*(_QWORD*)(*v20 + 552), (__int64)(a1 + 7));

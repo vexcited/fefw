@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73e50(__int64 result, __int64);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 gfx_render_a73e50(__int64 result, __int64);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -500,7 +500,7 @@ __int64 gfxa_TaskGBuffer_Execute(_QWORD* a1, _QWORD* a2, __int64* a3,
   v44_.v44[0] = GameData_1fc6c10;
   v44_.v44[1] = a4;
   v44_.v45 = v44_.v44;
-  v41 = GameRoutine_a738c0(v39, (__int64)v44_.v44, v40),
+  v41 = GameHr_a738c0(v39, (__int64)v44_.v44, v40),
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v13 = COERCE_AS(__typeof__(v13),
@@ -534,7 +534,7 @@ __int64 gfxa_TaskGBuffer_Execute(_QWORD* a1, _QWORD* a2, __int64* a3,
         v21 = COERCE_AS(__typeof__(v21),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_a73e50(*(_QWORD*)(a4 + 8), (__int64)a3),
+  gfx_render_a73e50(*(_QWORD*)(a4 + 8), (__int64)a3),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v13 = COERCE_AS(__typeof__(v13),

@@ -2,16 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -71,7 +71,7 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
   _QWORD v35[4];
 
   *a1 = a2;
-  GameRoutine_604020(a1 + 1);
+  GameHr_604020(a1 + 1);
   a1[28] = 0;
   a1[29] = 0;
   a1[30] = 0;
@@ -94,15 +94,15 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
   v35[0] = 0;
   v35[1] = 0;
   v32_.v32 = GameData_1fc62c0;
-  GameRoutine_5fc230((__int64)v35);
+  GameHr_5fc230((__int64)v35);
   if (v32_.v34 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v32_.v34)[6])(v32_.v34, v35);
   }
   v3 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 1),
+  game_604060((__int64)(a1 + 1),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v35);
-  a1[16] = GameRoutine_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1));
+  a1[16] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1));
   if (v32_.v34 == &v32_.v32) {
     v4 = 4;
     goto LABEL_7;
@@ -133,8 +133,8 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
     std___1___shared_weak_count___release_weak(v8);
   }
-  GameRoutine_ad5000((_QWORD*)a1[17], (__int64)"phase", 5u, 0);
-  GameRoutine_ad5280((__int64*)a1[17]);
+  GameHr_ad5000((_QWORD*)a1[17], (__int64)"phase", 5u, 0);
+  GameHr_ad5280((__int64*)a1[17]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v32_.v32), *(__int64**)(*a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Diffusion", 9u);
@@ -156,8 +156,8 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
     std___1___shared_weak_count___release_weak(v12);
   }
-  GameRoutine_ad5000((_QWORD*)a1[19], (__int64)"phase", 5u, 1);
-  GameRoutine_ad5280((__int64*)a1[19]);
+  GameHr_ad5000((_QWORD*)a1[19], (__int64)"phase", 5u, 1);
+  GameHr_ad5280((__int64*)a1[19]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v32_.v32), *(__int64**)(*a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Diffusion", 9u);
@@ -179,8 +179,8 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
     std___1___shared_weak_count___release_weak(v16);
   }
-  GameRoutine_ad5000((_QWORD*)a1[21], (__int64)"phase", 5u, 2);
-  GameRoutine_ad5280((__int64*)a1[21]);
+  GameHr_ad5000((_QWORD*)a1[21], (__int64)"phase", 5u, 2);
+  GameHr_ad5280((__int64*)a1[21]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v32_.v32), *(__int64**)(*a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"Diffusion", 9u);
@@ -202,8 +202,8 @@ __int64 gfxa_TaskDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v20 + 16LL))(v20);
     std___1___shared_weak_count___release_weak(v20);
   }
-  GameRoutine_ad5000((_QWORD*)a1[23], (__int64)"phase", 5u, 3);
-  GameRoutine_ad5280((__int64*)a1[23]);
+  GameHr_ad5000((_QWORD*)a1[23], (__int64)"phase", 5u, 3);
+  GameHr_ad5280((__int64*)a1[23]);
   DecalObject_a91100(a1 + 25, *(_QWORD*)(*a1 + 312LL),
                      *(_QWORD*)(*(_QWORD*)(*a1 + 552LL) + 16LL), 24);
   v21 = a1[25];

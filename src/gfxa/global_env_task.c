@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 GameRoutine_b6adf0(_QWORD);
 __int64 GameRoutine_b78b40(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -13,12 +13,12 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
 _QWORD* GlobalEnvTask_Destructor(_QWORD* result);
 _QWORD* CloudSetting_Destructor(_QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_b34420(PSEUDO_X8, _QWORD*, __int64,
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
                                                    unsigned __int64, __int64,
                                                    unsigned __int64, __int64);
-__int64* GameRoutine_b3f6c0(_QWORD*, __int64);
-__int64* GameRoutine_b3f800(_QWORD*, __int64);
-__int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameRoutine_6040f0");
+__int64* GameHr_b3f6c0(_QWORD*, __int64);
+__int64* GameHr_b3f800(_QWORD*, __int64);
+__int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
 __int64 GameRoutine_b3a120(__int64 result, __int64, __int64*, __int64, char,
                            char);
 __int64 GameRoutine_b77550(__int64, _QWORD*, __int64);
@@ -273,7 +273,7 @@ void GlobalEnvTask_b37340(__int64 a1, __int64 a2, _QWORD* a3)
     }
     nn_mem_StandardAllocator_Free_alt2(*v6 + v31, (__int64)v27);
   }
-  GameRoutine_b34420((void*)((__int64)&v62_.v62),
+  llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v62_.v62),
                      *(_QWORD**)(*(_QWORD*)(a1 + 8) + 13424LL),
                      (__int64)"Graphics/Textures/common_default", 0x20u,
                      (__int64)"Cmn_Default_LSPV_BC", 0x13u, 0);
@@ -424,7 +424,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
   v5 = (_QWORD*)v2[15];
   v2[15] = 0;
   if (v5 != nullptr) {
-    GameRoutine_6040f0(v5 + 3, game_g_frame_clock + 568);
+    GameHr_6040f0(v5 + 3, game_g_frame_clock + 568);
     v6 = v5[20];
     v5[20] = 0;
     if (v6 != 0) {
@@ -451,7 +451,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
   v10 = v2[14];
   v2[14] = 0;
   if (v10 != 0) {
-    GameRoutine_6040f0(v10 + 200, game_g_frame_clock + 568);
+    GameHr_6040f0(v10 + 200, game_g_frame_clock + 568);
     v11 = *(_QWORD*)(v10 + 336);
     *(_QWORD*)(v10 + 336) = 0;
     if (v11 != 0) {
@@ -473,7 +473,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
   v14 = v2[13];
   v2[13] = 0;
   if (v14 != 0) {
-    GameRoutine_6040f0(v14 + 200, game_g_frame_clock + 568);
+    GameHr_6040f0(v14 + 200, game_g_frame_clock + 568);
     v15 = *(_QWORD*)(v14 + 336);
     *(_QWORD*)(v14 + 336) = 0;
     if (v15 != 0) {
@@ -495,7 +495,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
   v18 = v2[12];
   v2[12] = 0;
   if (v18 != 0) {
-    GameRoutine_6040f0(v18 + 200, game_g_frame_clock + 568);
+    GameHr_6040f0(v18 + 200, game_g_frame_clock + 568);
     v19 = *(_QWORD*)(v18 + 336);
     *(_QWORD*)(v18 + 336) = 0;
     if (v19 != 0) {
@@ -5113,7 +5113,7 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
                   v271 = *(_QWORD*)(v3 + 16);
                   v374_.v593 = v38 + 16;
                   v600 = v270;
-                  v272 = GameRoutine_b3f6c0(
+                  v272 = GameHr_b3f6c0(
                       (_QWORD*)(*(_QWORD*)(v271 + 288) + 592LL),
                       (__int64)"Sun"),
                   v306 = COERCE_AS(
@@ -5144,7 +5144,7 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
                   if (!(LANES128_OF(vbslq_s8(vdupq_n_s32(v274),
                                              *((int8x16_t*)v272 + 6), v273))
                             .n128_f32[1] <= 0x0.0p+0f)) {
-                    v273 = *((int8x16_t*)GameRoutine_b3f800(
+                    v273 = *((int8x16_t*)GameHr_b3f800(
                                  (_QWORD*)(*(_QWORD*)(v271 + 288) + 592LL),
                                  (__int64)"Moon") +
                              3),

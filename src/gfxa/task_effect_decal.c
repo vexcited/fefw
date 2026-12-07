@@ -17,7 +17,7 @@ extern _UNKNOWN** GameData_212e888[3];
 extern _UNKNOWN** GameData_212e890[2];
 extern _UNKNOWN** GameData_212e898;
 extern __int64 eft_g_effectSystem;
-void GameRoutine_5b28f0();
+void game_unnamed_5b28f0();
 bool TaskEffectDecal_b617c0(__int64* a1);
 __int64 TaskEffectDecal_b620c0(__int64 a1, __int64 a2, _QWORD* a3, _QWORD* a4,
                                _QWORD* a5);
@@ -135,21 +135,21 @@ bool TaskEffectDecal_b617c0(__int64* a1)
   v26 = v24 + 16LL * *(int*)(v24 + 720);
   v27 = *(_QWORD*)(v26 + 736);
   v38_.v38 = *(_QWORD*)(v26 + 728);
-  v28 = ((__int64 (*)(__int64*))GameRoutine_5b28f0)(a1);
+  v28 = ((__int64 (*)(__int64*))game_unnamed_5b28f0)(a1);
   Resource_5c92d0(v28, v25, 0, &v38_.v38, v27);
   v29 = *(int*)(v24 + 776);
   v38_.v39 = 0;
   v30 = v24 + 16 * v29;
   v31 = *(_QWORD*)(v30 + 792);
   v38_.v38 = *(_QWORD*)(v30 + 784);
-  v32 = ((__int64 (*)(__int64*))GameRoutine_5b28f0)(a1);
+  v32 = ((__int64 (*)(__int64*))game_unnamed_5b28f0)(a1);
   Resource_5c92d0(v32, v25, 1u, &v38_.v38, v31);
   v33 = *(_QWORD*)(v24 + 816);
   v38_.v39 = 0;
   v34 = v33 + 16LL * *(int*)(v33 + 16);
   v35 = *(_QWORD*)(v34 + 32);
   v38_.v38 = *(_QWORD*)(v34 + 24);
-  v36 = ((__int64 (*)(__int64*))GameRoutine_5b28f0)(a1);
+  v36 = ((__int64 (*)(__int64*))game_unnamed_5b28f0)(a1);
   return Resource_5c92d0(v36, v25, 2u, &v38_.v38, v35);
 }
 

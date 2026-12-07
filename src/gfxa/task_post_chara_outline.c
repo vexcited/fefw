@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
+_QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -55,7 +55,7 @@ __int64 gfxa_TaskPostCharaOutline_Impl_Impl(__int64* a1, __int64 a2)
   *a1 = a2;
   a1[4] = 1065353216;
   *((_OWORD*)a1 + 1) = GameData_1a83550;
-  GameRoutine_604020(a1 + 5);
+  GameHr_604020(a1 + 5);
   a1[33] = 0;
   a1[34] = 0;
   a1[35] = 0;
@@ -91,15 +91,15 @@ __int64 gfxa_TaskPostCharaOutline_Impl_Impl(__int64* a1, __int64 a2)
   memset(v18, 0, sizeof(v18));
   v15_.v15 = GameData_1fc7410;
   v15_.v17 = &v15_.v15;
-  GameRoutine_5fc230((__int64)v18);
+  GameHr_5fc230((__int64)v18);
   if (v15_.v17 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v15_.v17)[6])(v15_.v17, v18);
   }
   v8 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 5),
+  game_604060((__int64)(a1 + 5),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v18);
-  a1[20] = GameRoutine_615760(*(_QWORD*)(*v8 + 552), (__int64)(a1 + 5));
+  a1[20] = game_615760(*(_QWORD*)(*v8 + 552), (__int64)(a1 + 5));
   if (v15_.v17 == &v15_.v15) {
     v9 = 4;
     goto LABEL_7;
@@ -130,7 +130,7 @@ __int64 gfxa_TaskPostCharaOutline_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
     std___1___shared_weak_count___release_weak(v13);
   }
-  GameRoutine_ad5280((__int64*)a1[21]);
+  GameHr_ad5280((__int64*)a1[21]);
   return DecalObject_a91100(a1 + 23, *(_QWORD*)(*a1 + 312),
                             *(_QWORD*)(*(_QWORD*)(*a1 + 552) + 16LL), 32);
 }

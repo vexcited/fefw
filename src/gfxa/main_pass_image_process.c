@@ -56,8 +56,8 @@ __int64 gfxa_MainPassImageProcess_SetupDLSSPass_lambda1_Invoke(__int64 a1,
                                                                __int64* a3);
 __int64 gfxa_MainPassImageProcess_SetupDepthUpscalePass_lambda0_Invoke(
     __int64 a1, __int64** a2, __int64 a3);
-__int64* GameRoutine_b3f6c0(_QWORD*, __int64);
-__int64* GameRoutine_b3f800(_QWORD*, __int64);
+__int64* GameHr_b3f6c0(_QWORD*, __int64);
+__int64* GameHr_b3f800(_QWORD*, __int64);
 __int64 GameRoutine_b48f90(__int64, __int64);
 __int64 GameRoutine_b494f0(__int64, __int64, __int64*);
 __int64 GameRoutine_b4a3f0(__int64, __int64);
@@ -67,8 +67,8 @@ __int64 GameRoutine_b53d40(__int64, __int64, __int64*);
 __int64 GameRoutine_b54ca0(__int64, __int64, __int64*);
 __int64 GameRoutine_b5a5d0(__int64, __int64, __int64*);
 __int64 GameRoutine_b5acb0(__int64, __int64, __int64*);
-__int64 GameRoutine_b5b7e0(__int64, _QWORD*, _QWORD*, _QWORD*, __int64);
-__int64 GameRoutine_b6b560(__int64, _QWORD*, _QWORD*, __int64*, float32x4_t*);
+__int64 TaskDoF_b5b7e0(__int64, _QWORD*, _QWORD*, _QWORD*, __int64);
+__int64 ResourceBuilder_b6b560(__int64, _QWORD*, _QWORD*, __int64*, float32x4_t*);
 __int64 TaskMotionBlur_b6ef60(__int64, _QWORD*, _QWORD*, __int64*,
                               unsigned int*);
 __int64 nn_os_ConvertToTimeSpan(_QWORD);
@@ -6308,7 +6308,7 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass4_lambda1_Invoke(
     v9 = (__int64*)(*(_QWORD*)(*v3 + 16672LL) + 24LL);
   }
   v12_.v13 = *v9;
-  return GameRoutine_b5b7e0(v5, v10, v8, a3, (__int64)v12_.v12);
+  return TaskDoF_b5b7e0(v5, v10, v8, a3, (__int64)v12_.v12);
 }
 
 __int64 gfxa_MainPassImageProcess_SetupPostProcessPass4_lambda4_Invoke(
@@ -6610,14 +6610,14 @@ __int64 gfxa_MainPassImageProcess_SetupLensFlareSystemPass_lambda1_Invoke(
   v15_.v16 = COERCE_AS(float32x4_t, GameData_1a83610);
   LANES128(v15_.v15).n128_u64[0] = v3[3];
   if (v4 == 2) {
-    v8 = (float32x4_t*)GameRoutine_b3f800(
+    v8 = (float32x4_t*)GameHr_b3f800(
         (_QWORD*)(*(_QWORD*)(v3[1] + 288LL) + 592LL), (__int64)"Moon");
   }
   else {
     if (v4 != 1) {
       goto LABEL_6;
     }
-    v8 = (float32x4_t*)GameRoutine_b3f6c0(
+    v8 = (float32x4_t*)GameHr_b3f6c0(
         (_QWORD*)(*(_QWORD*)(v3[1] + 288LL) + 592LL), (__int64)"Sun");
   }
   v15_.v16 = vsubq_f32(COERCE_AS(float32x4_t, 0), v8[3]);
@@ -6633,7 +6633,7 @@ LABEL_6:
     v13 = 92;
   }
   v15_.v17 = *(_DWORD*)(v12 + v13);
-  return GameRoutine_b6b560(v9, v10, v11, a3, &v15_.v15);
+  return ResourceBuilder_b6b560(v9, v10, v11, a3, &v15_.v15);
 }
 
 #pragma GCC visibility pop

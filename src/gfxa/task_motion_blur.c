@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
+_QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -60,20 +60,20 @@ __int64 gfxa_TaskMotionBlur_Impl_Impl(__int64 a1, __int64 a2)
   v3 = (__int64**)(a1 + 8);
   *(_QWORD*)(a1 + 24) = 0;
   v4 = (__int64*)(a1 + 24);
-  GameRoutine_604020((_QWORD*)(a1 + 80));
+  GameHr_604020((_QWORD*)(a1 + 80));
   *(_WORD*)(a1 + 208) = 0;
   memset(v15, 0, sizeof(v15));
   *(_QWORD*)(a1 + 200) = -1;
   v12_.v14 = &v12_.v12;
   v12_.v12 = GameData_1fc7290;
-  GameRoutine_5fc230((__int64)v15);
+  GameHr_5fc230((__int64)v15);
   if (v12_.v14 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v12_.v14)[6])(v12_.v14, v15);
   }
   v5 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 80, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 80, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v15);
-  *(_QWORD*)(a1 + 200) = GameRoutine_615760(*(_QWORD*)(*v5 + 552), a1 + 80);
+  *(_QWORD*)(a1 + 200) = game_615760(*(_QWORD*)(*v5 + 552), a1 + 80);
   if (v12_.v14 == &v12_.v12) {
     v6 = 4;
     goto LABEL_7;
@@ -106,7 +106,7 @@ __int64 gfxa_TaskMotionBlur_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
     std___1___shared_weak_count___release_weak(v10);
   }
-  return GameRoutine_ad5280(*v3);
+  return GameHr_ad5280(*v3);
 }
 
 __int64 TaskMotionBlur_b6ef60(__int64 a1, _QWORD* a2, _QWORD* a3, __int64* a4,

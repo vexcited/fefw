@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_c761a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -63,7 +63,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void GrassObject_Destructor(__int64 a1);
 __int64 GrassObject_c75f90(_QWORD* a1, __int128* a2, __int64 a3, __int64 a4);
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64, __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GrassObject_c761a0_alt1(__int64 result, __int64, _QWORD**, __int64,
                                 __int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
@@ -432,7 +432,7 @@ __int64 GrassObject_Unknown2(__int64 result)
             v25 = v22 + v17 - 16 * v18;
             *(_QWORD*)v23 = v9;
             v15 = v22 + v17 + 16;
-            GameRoutine_1a0b950(v25, v16, v17);
+            memcpy_plt(v25, v16, v17);
             *(_QWORD*)(v2 + 176) = v25;
             *(_QWORD*)(v2 + 184) = v15;
             *(_QWORD*)(v2 + 192) = v24;
@@ -494,7 +494,7 @@ __int64 GrassObject_Unknown2(__int64 result)
               v38 = v35 + v30 - 16 * v31;
               *(_QWORD*)v36 = v9;
               v10 = v35 + v30 + 16;
-              GameRoutine_1a0b950(v38, v29, v30);
+              memcpy_plt(v38, v29, v30);
               *(_QWORD*)(v2 + 176) = v38;
               *(_QWORD*)(v2 + 184) = v10;
               *(_QWORD*)(v2 + 192) = v37;

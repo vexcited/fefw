@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a738c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a73e50(__int64 result, _QWORD*);
+__int64 GameHr_a738c0(_QWORD, _QWORD, _QWORD);
+__int64 gfx_render_a73e50(__int64 result, _QWORD*);
 __int64 gxc_NvnStateCache_BindBlendState(_QWORD, _QWORD);
 __int64 gxc_NvnStateCache_BindDepthStencilState(_QWORD, _QWORD);
 __int64 gxc_NvnStateCache_BindMultisampleState(_QWORD, _QWORD);
@@ -22,20 +22,20 @@ __int64 gfxa_TaskCharaDepth_Impl_Execute_alt1(
     unsigned int* a5) __asm__("gfxa_TaskCharaDepth_Impl_Execute");
 void gfxa_TaskCharaDepth_Impl_Impl_lambda0_Invoke(__int64 a1, _WORD* a2);
 bool gfxa_TaskCharaDepth_Impl_Execute_lambda0_Invoke(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_604020(_QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_b34420(PSEUDO_X8, _QWORD*, __int64,
+_QWORD* GameHr_604020(_QWORD* result);
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
                                                    unsigned __int64, __int64,
                                                    unsigned __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
 extern __int64 (*GameData_1fd2f68[])();
 extern __int64* game_g_frame_clock_ptr[3];
 _QWORD* gfxa_TaskCharaDepth_Impl_Impl(__int64 a1, __int64 a2);
 __int64 GameRoutine_a738c0_alt1(__int64, __int64,
-                                int) __asm__("GameRoutine_a738c0");
+                                int) __asm__("GameHr_a738c0");
 __int64 GameRoutine_a73e50_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_a73e50");
+                                __int64) __asm__("gfx_render_a73e50");
 __int64 gxc_NvnStateCache_BindBlendState_alt1(__int64 result, int) __asm__(
     "gxc_NvnStateCache_BindBlendState");
 __int64 gxc_NvnStateCache_BindDepthStencilState_alt1(
@@ -65,21 +65,21 @@ _QWORD* gfxa_TaskCharaDepth_Impl_Impl(__int64 a1, __int64 a2)
 
   *(_QWORD*)a1 = a2;
   v2 = a1 + 8;
-  GameRoutine_604020((_QWORD*)(a1 + 8));
+  GameHr_604020((_QWORD*)(a1 + 8));
   *(_QWORD*)(a1 + 136) = 0;
   memset(v10, 0, sizeof(v10));
   *(_QWORD*)(a1 + 128) = -1;
   v7_.v9 = &v7_.v7;
   *(_DWORD*)(a1 + 144) = -1;
   v7_.v7 = GameData_1fd2f68;
-  GameRoutine_5fc230((__int64)v10);
+  GameHr_5fc230((__int64)v10);
   if (v7_.v9 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v7_.v9)[6])(v7_.v9, v10);
   }
   v4 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(v2, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(v2, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v10);
-  *(_QWORD*)(a1 + 128) = GameRoutine_615760(*(_QWORD*)(*v4 + 552), v2);
+  *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v4 + 552), v2);
   if (v7_.v9 == &v7_.v7) {
     v5 = 4;
     goto LABEL_7;
@@ -91,7 +91,7 @@ _QWORD* gfxa_TaskCharaDepth_Impl_Impl(__int64 a1, __int64 a2)
   }
   result = X8CALL_X0(
       _QWORD*,
-      GameRoutine_b34420((void*)((__int64)&v7_.v7),
+      llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v7_.v7),
                          *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
                          (__int64)"Graphics/Textures/character_default", 0x23u,
                          (__int64)"CMN_Character_Dissolve_Noise", 0x1Cu, 0));

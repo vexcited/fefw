@@ -3,15 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 void gfxa_TaskTimeSlip_Impl_Impl_lambda0_Invoke(__int64 a1, _WORD* a2);
-_QWORD* GameRoutine_604020(_QWORD* result);
+_QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -54,7 +54,7 @@ __int64 gfxa_TaskTimeSlip_Impl_Impl(__int64 a1, __int64 a2)
   _QWORD v13[4];
 
   *(_QWORD*)a1 = a2;
-  GameRoutine_604020((_QWORD*)(a1 + 8));
+  GameHr_604020((_QWORD*)(a1 + 8));
   *(_QWORD*)(a1 + 176) = 0;
   *(_QWORD*)(a1 + 184) = 0;
   *(_QWORD*)(a1 + 192) = 0;
@@ -68,14 +68,14 @@ __int64 gfxa_TaskTimeSlip_Impl_Impl(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 136) = 0;
   v10_.v12 = &v10_.v10;
   v10_.v10 = GameData_1fc7f20;
-  GameRoutine_5fc230((__int64)v13);
+  GameHr_5fc230((__int64)v13);
   if (v10_.v12 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v10_.v12)[6])(v10_.v12, v13);
   }
   v3 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 8, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 8, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v13);
-  *(_QWORD*)(a1 + 128) = GameRoutine_615760(*(_QWORD*)(*v3 + 552), a1 + 8);
+  *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v3 + 552), a1 + 8);
   if (v10_.v12 == &v10_.v10) {
     v4 = 4;
     goto LABEL_7;
@@ -106,7 +106,7 @@ __int64 gfxa_TaskTimeSlip_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
     std___1___shared_weak_count___release_weak(v8);
   }
-  GameRoutine_ad5280(*(__int64**)(a1 + 136));
+  GameHr_ad5280(*(__int64**)(a1 + 136));
   return DecalObject_a91100(
       (__int64*)(a1 + 152), *(_QWORD*)(*(_QWORD*)a1 + 312LL),
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)a1 + 552LL) + 16LL), 76);

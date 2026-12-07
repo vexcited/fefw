@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73d40(__int64 result, __int64);
-__int64 GameRoutine_a73e50(__int64 result, __int64);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 GameHr_a73d40(__int64 result, __int64);
+__int64 gfx_render_a73e50(__int64 result, __int64);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -255,7 +255,7 @@ __int64 gfxa_TaskDecal_Impl_draw(__int64 a1, _QWORD* a2, _QWORD* a3,
   v40_.v40[0] = GameData_1fc5fc0;
   v40_.v40[1] = a1;
   v40_.v41 = v40_.v40;
-  v33 = GameRoutine_a738c0(v31, (__int64)v40_.v40, v32),
+  v33 = GameHr_a738c0(v31, (__int64)v40_.v40, v32),
   v12 = COERCE_AS(__typeof__(v12),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v16 = COERCE_AS(__typeof__(v16),
@@ -298,7 +298,7 @@ LABEL_6:
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v30 = COERCE_AS(__typeof__(v30),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_a73e50(*((_QWORD*)a5 + 1), (__int64)a4),
+    gfx_render_a73e50(*((_QWORD*)a5 + 1), (__int64)a4),
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v16 = COERCE_AS(__typeof__(v16),
@@ -318,7 +318,7 @@ LABEL_6:
   v40_.v40[0] = GameData_1fc6040;
   v40_.v40[1] = a1;
   v40_.v41 = v40_.v40;
-  v37 = GameRoutine_a738c0(v35, (__int64)v40_.v40, v36),
+  v37 = GameHr_a738c0(v35, (__int64)v40_.v40, v36),
   v12 = COERCE_AS(__typeof__(v12),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v16 = COERCE_AS(__typeof__(v16),
@@ -373,7 +373,7 @@ LABEL_14:
         v30 = COERCE_AS(__typeof__(v30),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v33 += v37;
-    GameRoutine_a73d40(*((_QWORD*)a5 + 1), (__int64)a4),
+    GameHr_a73d40(*((_QWORD*)a5 + 1), (__int64)a4),
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v16 = COERCE_AS(__typeof__(v16),

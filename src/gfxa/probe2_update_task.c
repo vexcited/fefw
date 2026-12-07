@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 GameRoutine_b47f40(_QWORD);
 __int64 GameRoutine_b6adf0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -13,14 +13,14 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 Probe2UpdateTask_Destructor(_QWORD* a1);
 _QWORD* Probe2UpdateTask_b47f40(_QWORD* result);
-_QWORD* GameRoutine_604020(_QWORD* result);
+_QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64* GameRoutine_b447c0(__int64* result, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 GameRoutine_615760(__int64, __int64);
 __int64 GameRoutine_ad5280(__int64*);
 __int64 ResourceBuilder_b6adf0(_QWORD*);
@@ -167,9 +167,9 @@ void gfxa_Probe2UpdateTask_initializeCommon(__int64 a1, __int64 a2, __int64* a3)
   *(_QWORD*)(v10 + 240) = 0;
   *(_QWORD*)(a1 + 72) = v10;
   *(_QWORD*)v10 = gfx_render_ViewVolumeCulling_vtable;
-  GameRoutine_604020((_QWORD*)(a1 + 80));
+  GameHr_604020((_QWORD*)(a1 + 80));
   *(_QWORD*)(a1 + 200) = -1;
-  GameRoutine_604020((_QWORD*)(a1 + 208));
+  GameHr_604020((_QWORD*)(a1 + 208));
   v11 = *v9;
   *(_QWORD*)(a1 + 328) = -1;
   *(_QWORD*)(a1 + 336) = 0;
@@ -213,13 +213,13 @@ void gfxa_Probe2UpdateTask_initializeCommon(__int64 a1, __int64 a2, __int64* a3)
   *(_DWORD*)(a1 + 512) = 1065353216;
   *(_QWORD*)(a1 + 533) = 0;
   v44_.v44 = GameData_1fc5278;
-  GameRoutine_5fc230((__int64)v47_.v47);
+  GameHr_5fc230((__int64)v47_.v47);
   if (v44_.v46 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v44_.v46)[6])(v44_.v46,
                                                              v47_.v47);
   }
   v13 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 80, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 80, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v47_.v47);
   *(_QWORD*)(a1 + 200) = game_615760(*(_QWORD*)(*v13 + 552), a1 + 80);
   if (v44_.v46 == &v44_.v44) {
@@ -239,12 +239,12 @@ LABEL_15:
   v47_.v47[1] = 0;
   v44_.v44 = GameData_1fc52f8;
   v44_.v46 = &v44_.v44;
-  GameRoutine_5fc230((__int64)v47_.v47);
+  GameHr_5fc230((__int64)v47_.v47);
   if (v44_.v46 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v44_.v46)[6])(v44_.v46,
                                                              v47_.v47);
   }
-  GameRoutine_604060(a1 + 208, (__int64*)(*v13 + 568), (__int64)v47_.v47);
+  game_604060(a1 + 208, (__int64*)(*v13 + 568), (__int64)v47_.v47);
   *(_QWORD*)(a1 + 328) = game_615760(*(_QWORD*)(*v13 + 552), a1 + 208);
   if (v44_.v46 == &v44_.v44) {
     v15 = 4;
@@ -414,8 +414,8 @@ __int64 Probe2UpdateTask_Destructor(_QWORD* a1)
 
   *a1 = gfxa_Probe2UpdateTask_vtable;
   v2 = game_g_frame_clock_ptr[0];
-  GameRoutine_6040f0(a1 + 26, *game_g_frame_clock_ptr[0] + 568);
-  GameRoutine_6040f0(a1 + 10, *v2 + 568);
+  GameHr_6040f0(a1 + 26, *game_g_frame_clock_ptr[0] + 568);
+  GameHr_6040f0(a1 + 10, *v2 + 568);
   v3 = (_QWORD*)a1[62];
   v4 = fw_memory_g_heap_manager_ptr;
   while (v3 != nullptr) {

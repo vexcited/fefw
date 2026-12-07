@@ -21,15 +21,15 @@ __int64 FinalCompositeTask_Unknown3_alt1(__int64 a1, _QWORD* a2) __asm__(
     "FinalCompositeTask_Unknown3");
 void gfxa_FinalCompositeTask_FinalCompositeTask_lambda0_Invoke(__int64 a1,
                                                                _WORD* a2);
-_QWORD* GameRoutine_604020(_QWORD* result);
+_QWORD* GameHr_604020(_QWORD* result);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fd2188[])();
 extern __int64 (*gfxa_FinalCompositeTask_vtable[])();
@@ -66,7 +66,7 @@ __int64 gfxa_FinalCompositeTask_FinalCompositeTask(__int64 a1, __int64 a2)
 
   *(_QWORD*)a1 = gfxa_FinalCompositeTask_vtable;
   *(_QWORD*)(a1 + 8) = a2;
-  GameRoutine_604020((_QWORD*)(a1 + 16));
+  GameHr_604020((_QWORD*)(a1 + 16));
   *(_QWORD*)(a1 + 184) = 0;
   *(_QWORD*)(a1 + 192) = 0;
   *(_QWORD*)(a1 + 200) = 0;
@@ -80,14 +80,14 @@ __int64 gfxa_FinalCompositeTask_FinalCompositeTask(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 144) = 0;
   v10_.v12 = &v10_.v10;
   v10_.v10 = GameData_1fd2188;
-  GameRoutine_5fc230((__int64)v13);
+  GameHr_5fc230((__int64)v13);
   if (v10_.v12 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v10_.v12)[6])(v10_.v12, v13);
   }
   v3 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(a1 + 16, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(a1 + 16, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v13);
-  *(_QWORD*)(a1 + 136) = GameRoutine_615760(*(_QWORD*)(*v3 + 552), a1 + 16);
+  *(_QWORD*)(a1 + 136) = game_615760(*(_QWORD*)(*v3 + 552), a1 + 16);
   if (v10_.v12 == &v10_.v10) {
     v4 = 4;
     goto LABEL_7;
@@ -118,7 +118,7 @@ __int64 gfxa_FinalCompositeTask_FinalCompositeTask(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
     std___1___shared_weak_count___release_weak(v8);
   }
-  GameRoutine_ad5280(*(__int64**)(a1 + 144));
+  GameHr_ad5280(*(__int64**)(a1 + 144));
   return DecalObject_a91100(
       (__int64*)(a1 + 160), *(_QWORD*)(*(_QWORD*)(a1 + 8) + 312LL),
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 552LL) + 16LL), 48);

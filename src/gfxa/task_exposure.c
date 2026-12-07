@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 GameRoutine_615760(__int64, __int64);
 __int64 GameRoutine_ad5280(__int64*);
 __int64 Model_a636e0(__int64*, __int64, __int64, __int64);
@@ -184,11 +184,11 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
   a1[79] = 0;
   a1[78] = 0;
   a1[77] = 0;
-  GameRoutine_604020(a1 + 88);
+  GameHr_604020(a1 + 88);
   a1[103] = -1;
-  GameRoutine_604020(a1 + 104);
+  GameHr_604020(a1 + 104);
   a1[119] = -1;
-  GameRoutine_604020(a1 + 120);
+  GameHr_604020(a1 + 120);
   v3 = *a1;
   a1[135] = -1;
   *((_WORD*)a1 + 544) = 0;
@@ -235,7 +235,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
     std___1___shared_weak_count___release_weak_alt1(v11);
   }
-  v12 = GameRoutine_ad5000((_QWORD*)a1[3], (__int64)"clear_ev", 8u, 1);
+  v12 = GameHr_ad5000((_QWORD*)a1[3], (__int64)"clear_ev", 8u, 1);
   GameHr_ad5280(v12);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -258,8 +258,8 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
     std___1___shared_weak_count___release_weak_alt1(v16);
   }
-  v17 = GameRoutine_ad5000((_QWORD*)a1[5], (__int64)"comp_ev", 7u, 0);
-  v18 = GameRoutine_ad5000(v17, (__int64)"comp_ev_ch1", 0xBu, 0);
+  v17 = GameHr_ad5000((_QWORD*)a1[5], (__int64)"comp_ev", 7u, 0);
+  v18 = GameHr_ad5000(v17, (__int64)"comp_ev_ch1", 0xBu, 0);
   GameHr_ad5280(v18);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -282,8 +282,8 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v22 + 16LL))(v22);
     std___1___shared_weak_count___release_weak_alt1(v22);
   }
-  v23 = GameRoutine_ad5000((_QWORD*)a1[7], (__int64)"comp_ev", 7u, 1);
-  v24 = GameRoutine_ad5000(v23, (__int64)"comp_ev_ch1", 0xBu, 0);
+  v23 = GameHr_ad5000((_QWORD*)a1[7], (__int64)"comp_ev", 7u, 1);
+  v24 = GameHr_ad5000(v23, (__int64)"comp_ev_ch1", 0xBu, 0);
   GameHr_ad5280(v24);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -306,8 +306,8 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v28 + 16LL))(v28);
     std___1___shared_weak_count___release_weak_alt1(v28);
   }
-  v29 = GameRoutine_ad5000((_QWORD*)a1[9], (__int64)"comp_ev", 7u, 0);
-  v30 = GameRoutine_ad5000(v29, (__int64)"comp_ev_ch1", 0xBu, 1);
+  v29 = GameHr_ad5000((_QWORD*)a1[9], (__int64)"comp_ev", 7u, 0);
+  v30 = GameHr_ad5000(v29, (__int64)"comp_ev_ch1", 0xBu, 1);
   GameHr_ad5280(v30);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -330,8 +330,8 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v34 + 16LL))(v34);
     std___1___shared_weak_count___release_weak_alt1(v34);
   }
-  v35 = GameRoutine_ad5000((_QWORD*)a1[11], (__int64)"comp_ev", 7u, 1);
-  v36 = GameRoutine_ad5000(v35, (__int64)"comp_ev_ch1", 0xBu, 1);
+  v35 = GameHr_ad5000((_QWORD*)a1[11], (__int64)"comp_ev", 7u, 1);
+  v36 = GameHr_ad5000(v35, (__int64)"comp_ev_ch1", 0xBu, 1);
   GameHr_ad5280(v36);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -376,7 +376,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v44 + 16LL))(v44);
     std___1___shared_weak_count___release_weak_alt1(v44);
   }
-  v45 = GameRoutine_ad5000((_QWORD*)a1[25], (__int64)"co_fix_mode", 0xBu, 1);
+  v45 = GameHr_ad5000((_QWORD*)a1[25], (__int64)"co_fix_mode", 0xBu, 1);
   GameHr_ad5280(v45);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"ImageProcessing", 0xFu,
@@ -421,7 +421,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v53 + 16LL))(v53);
     std___1___shared_weak_count___release_weak_alt1(v53);
   }
-  v54 = GameRoutine_ad5000((_QWORD*)a1[29], (__int64)"enable_contrast_control",
+  v54 = GameHr_ad5000((_QWORD*)a1[29], (__int64)"enable_contrast_control",
                            0x17u, 1);
   GameHr_ad5280(v54);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
@@ -445,7 +445,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v58 + 16LL))(v58);
     std___1___shared_weak_count___release_weak_alt1(v58);
   }
-  v59 = GameRoutine_ad5000((_QWORD*)a1[31], (__int64)"kernel_type", 0xBu, 1);
+  v59 = GameHr_ad5000((_QWORD*)a1[31], (__int64)"kernel_type", 0xBu, 1);
   GameHr_ad5280(v59);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -490,7 +490,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v67 + 16LL))(v67);
     std___1___shared_weak_count___release_weak_alt1(v67);
   }
-  v68 = GameRoutine_ad5000((_QWORD*)a1[35], (__int64)"mode", 4u, 1);
+  v68 = GameHr_ad5000((_QWORD*)a1[35], (__int64)"mode", 4u, 1);
   GameHr_ad5280(v68);
   gfx_shader_Archive_CreateShader((void*)(&v78_.v78), *(__int64**)(*a1 + 13408),
                                   (__int64)"Lighting", 8u,
@@ -513,7 +513,7 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v72 + 16LL))(v72);
     std___1___shared_weak_count___release_weak_alt1(v72);
   }
-  v73 = GameRoutine_ad5000((_QWORD*)a1[37], (__int64)"mode", 4u, 2);
+  v73 = GameHr_ad5000((_QWORD*)a1[37], (__int64)"mode", 4u, 2);
   GameHr_ad5280(v73);
   DecalObject_a91100(a1 + 46, *(_QWORD*)(*a1 + 312),
                      *(_QWORD*)(*(_QWORD*)(*a1 + 552) + 16LL), 76);
@@ -533,9 +533,9 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
   v78_.v81 = 0;
   v78_.v78 = nullptr;
   v78_.v79 = 0;
-  GameRoutine_5fc230((__int64)&v78_.v78);
+  GameHr_5fc230((__int64)&v78_.v78);
   v74 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 88),
+  game_604060((__int64)(a1 + 88),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)&v78_.v78);
   a1[103] = game_615760(*(_QWORD*)(*v74 + 552), (__int64)(a1 + 88));
@@ -545,12 +545,12 @@ __int64 gfxa_TaskExposure_Impl_Impl(__int64* a1, __int64 a2)
   v83_.v83[0] = 0;
   v83_.v83[1] = 0;
   v78_.v78 = GameData_1fc6850;
-  GameRoutine_5fc230((__int64)v83_.v83);
+  GameHr_5fc230((__int64)v83_.v83);
   if (v78_.v82 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v78_.v82)[6])(v78_.v82,
                                                              v83_.v83);
   }
-  GameRoutine_604060((__int64)(a1 + 104), (__int64*)(*v74 + 568),
+  game_604060((__int64)(a1 + 104), (__int64*)(*v74 + 568),
                      (__int64)v83_.v83);
   a1[119] = game_615760(*(_QWORD*)(*v74 + 552), (__int64)(a1 + 104));
   if (v78_.v82 == &v78_.v78) {
@@ -570,12 +570,12 @@ LABEL_92:
   v83_.v83[1] = 0;
   v78_.v78 = GameData_1fc68d0;
   v78_.v82 = &v78_.v78;
-  GameRoutine_5fc230((__int64)v83_.v83);
+  GameHr_5fc230((__int64)v83_.v83);
   if (v78_.v82 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v78_.v82)[6])(v78_.v82,
                                                              v83_.v83);
   }
-  GameRoutine_604060((__int64)(a1 + 120), (__int64*)(*v74 + 568),
+  game_604060((__int64)(a1 + 120), (__int64*)(*v74 + 568),
                      (__int64)v83_.v83);
   a1[135] = game_615760(*(_QWORD*)(*v74 + 552), (__int64)(a1 + 120));
   result = (__int64)v78_.v82;

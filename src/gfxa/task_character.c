@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73e50(__int64 result, __int64);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 gfx_render_a73e50(__int64 result, __int64);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -24,7 +24,7 @@ extern int GameData_21fdeb8[];
 extern int GameData_21fdee0;
 extern int GameData_21fdf10;
 extern int GameData_21fdf14;
-float GameRoutine_652ba0(float32x4_t*, float, float);
+float scene_652ba0(float32x4_t*, float, float);
 __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
                                      __int64* a4, __int64 a5);
 
@@ -274,7 +274,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
       LANES128(v25).n128_u64[1] = v29;
     }
     else {
-      LANES128(v25).n128_f32[0] = GameRoutine_652ba0(
+      LANES128(v25).n128_f32[0] = scene_652ba0(
           &v129_.v129, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
       v100 = COERCE_AS(__typeof__(v100),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -369,7 +369,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
       LANES128(v40).n128_u64[1] = v44;
     }
     else {
-      LANES128(v40).n128_f32[0] = GameRoutine_652ba0(
+      LANES128(v40).n128_f32[0] = scene_652ba0(
           &v129_.v129, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
       v100 = COERCE_AS(__typeof__(v100),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1044,7 +1044,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
     v129_.v132 = &v129_.v129;
     LANES128(v129_.v129).n128_u64[0] = (unsigned __int64)GameData_1fc5920;
     LANES128(v129_.v129).n128_u64[1] = (unsigned __int64)a1;
-    v94 = GameRoutine_a738c0(v82, (__int64)&v129_.v129, 1),
+    v94 = GameHr_a738c0(v82, (__int64)&v129_.v129, 1),
     v100 = COERCE_AS(__typeof__(v100),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v104 = COERCE_AS(__typeof__(v104),
@@ -1066,7 +1066,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
       if (v129_.v132 == nullptr) {
       LABEL_40:
         (*v88)(v83 + 8, (__int64)(a1 + 20));
-        GameRoutine_a73e50(v82, (__int64)a4),
+        gfx_render_a73e50(v82, (__int64)a4),
             v100 = COERCE_AS(__typeof__(v100),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v104 = COERCE_AS(__typeof__(v104),
@@ -1289,7 +1289,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
         v129_.v132 = &v129_.v129;
         LANES128(v129_.v129).n128_u64[0] = (unsigned __int64)GameData_1fc59a0;
         LANES128(v129_.v129).n128_u64[1] = v97;
-        v115 = GameRoutine_a738c0(v82, (__int64)&v129_.v129, 2) + v125,
+        v115 = GameHr_a738c0(v82, (__int64)&v129_.v129, 2) + v125,
         v100 = COERCE_AS(__typeof__(v100),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v104 = COERCE_AS(__typeof__(v104),
@@ -1426,7 +1426,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v92 = COERCE_AS(__typeof__(v92),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-        GameRoutine_a73e50(v82, (__int64)a4),
+        gfx_render_a73e50(v82, (__int64)a4),
             v100 = COERCE_AS(__typeof__(v100),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v104 = COERCE_AS(__typeof__(v104),
@@ -1527,7 +1527,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
         LANES128(v129_.v129).n128_u64[0] = (unsigned __int64)GameData_1fc5a20;
         LANES128(v129_.v129).n128_u64[1] = v97;
         v96 = v115 +
-              (unsigned int)GameRoutine_a738c0(v82, (__int64)&v129_.v129, 2),
+              (unsigned int)GameHr_a738c0(v82, (__int64)&v129_.v129, 2),
         v100 = COERCE_AS(__typeof__(v100),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v104 = COERCE_AS(__typeof__(v104),
@@ -1551,7 +1551,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
           if (v129_.v132 == nullptr) {
           LABEL_53:
             (*v117)(v122 + 8, v97 + 88);
-            GameRoutine_a73e50(v82, (__int64)a4),
+            gfx_render_a73e50(v82, (__int64)a4),
                 v100 =
                     COERCE_AS(__typeof__(v100),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 GameRoutine_615760(__int64, __int64);
 __int64 GameRoutine_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
@@ -84,9 +84,9 @@ __int64 gfxa_TaskCharaDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
   } v36_;
 
   *a1 = a2;
-  GameRoutine_604020(a1 + 1);
+  GameHr_604020(a1 + 1);
   a1[16] = -1;
-  GameRoutine_604020(a1 + 17);
+  GameHr_604020(a1 + 17);
   a1[32] = -1;
   a1[75] = 0;
   a1[76] = 0;
@@ -106,13 +106,13 @@ __int64 gfxa_TaskCharaDiffusion_Impl_Impl(_QWORD* a1, __int64 a2)
   v33_.v35 = &v33_.v33;
   v36_.v36[0] = 0;
   v36_.v36[1] = 0;
-  GameRoutine_5fc230((__int64)v36_.v36);
+  GameHr_5fc230((__int64)v36_.v36);
   if (v33_.v35 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v33_.v35)[6])(v33_.v35,
                                                              v36_.v36);
   }
   v3 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 1),
+  game_604060((__int64)(a1 + 1),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v36_.v36);
   a1[16] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1));
@@ -133,12 +133,12 @@ LABEL_8:
   v36_.v36[1] = 0;
   v33_.v33 = GameData_1fc5b20;
   v33_.v35 = &v33_.v33;
-  GameRoutine_5fc230((__int64)v36_.v36);
+  GameHr_5fc230((__int64)v36_.v36);
   if (v33_.v35 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v33_.v35)[6])(v33_.v35,
                                                              v36_.v36);
   }
-  GameRoutine_604060((__int64)(a1 + 17), (__int64*)(*v3 + 568),
+  game_604060((__int64)(a1 + 17), (__int64*)(*v3 + 568),
                      (__int64)v36_.v36);
   a1[32] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 17));
   if (v33_.v35 == &v33_.v33) {
@@ -171,7 +171,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak_alt1(v9);
   }
-  GameRoutine_ad5000((_QWORD*)a1[33], (__int64)"phase", 5u, 0);
+  GameHr_ad5000((_QWORD*)a1[33], (__int64)"phase", 5u, 0);
   GameHr_ad5280((_QWORD*)a1[33]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v33_.v33), *(__int64**)(*a1 + 13408LL),
@@ -194,7 +194,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
     std___1___shared_weak_count___release_weak_alt1(v13);
   }
-  GameRoutine_ad5000((_QWORD*)a1[35], (__int64)"phase", 5u, 1);
+  GameHr_ad5000((_QWORD*)a1[35], (__int64)"phase", 5u, 1);
   GameHr_ad5280((_QWORD*)a1[35]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v33_.v33), *(__int64**)(*a1 + 13408LL),
@@ -217,7 +217,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v17 + 16LL))(v17);
     std___1___shared_weak_count___release_weak_alt1(v17);
   }
-  GameRoutine_ad5000((_QWORD*)a1[37], (__int64)"phase", 5u, 2);
+  GameHr_ad5000((_QWORD*)a1[37], (__int64)"phase", 5u, 2);
   GameHr_ad5280((_QWORD*)a1[37]);
   gfx_shader_Archive_CreateShader(
       (void*)(&v33_.v33), *(__int64**)(*a1 + 13408LL),
@@ -240,7 +240,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v21 + 16LL))(v21);
     std___1___shared_weak_count___release_weak_alt1(v21);
   }
-  GameRoutine_ad5000((_QWORD*)a1[39], (__int64)"phase", 5u, 3);
+  GameHr_ad5000((_QWORD*)a1[39], (__int64)"phase", 5u, 3);
   GameHr_ad5280((_QWORD*)a1[39]);
   DecalObject_a91100(a1 + 65, *(_QWORD*)(*a1 + 312LL),
                      *(_QWORD*)(*(_QWORD*)(*a1 + 552LL) + 16LL), 24);

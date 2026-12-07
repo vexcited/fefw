@@ -6,26 +6,26 @@ __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(_QWORD);
-__int64 GameRoutine_604020(_QWORD);
-__int64 GameRoutine_604060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_5fc230(_QWORD);
+__int64 GameHr_604020(_QWORD);
+__int64 game_604060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ad5280(_QWORD);
 __int64 game_615760(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fc7a90[])();
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 gfxa_TaskSkyHDRI_Updater_Updater(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameRoutine_604020");
+_QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
 _QWORD* GameRoutine_ad5000_alt1(_QWORD*, __int64, unsigned __int64,
-                                int) __asm__("GameRoutine_ad5000");
+                                int) __asm__("GameHr_ad5000");
 __attribute__((swiftcall)) void gfx_shader_Archive_CreateShader_alt1(
     PSEUDO_X8, __int64*, __int64, unsigned __int64, __int64,
     unsigned __int64) __asm__("gfx_shader_Archive_CreateShader");
 __int64 GameHr_ad5280(_QWORD*);
-__int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameRoutine_5fc230");
+__int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameHr_5fc230");
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
-                                __int64) __asm__("GameRoutine_604060");
+                                __int64) __asm__("game_604060");
 __int64 game_615760_alt1(__int64, __int64) __asm__("game_615760");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");

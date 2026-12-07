@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73d40(__int64 result, __int64);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 GameHr_a73d40(__int64 result, __int64);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_ClearCommandList(_QWORD);
 __int64 gxc_NvnStateCache_LockBlendState(__int64 result);
@@ -619,7 +619,7 @@ __int64 gfxa_TaskMeshFog_Impl_Execute(_DWORD* a1, _QWORD* a2, _QWORD* a3,
   v102_.v103 = v102_.v102;
   v102_.v102[0] = GameData_1fc7010;
   v102_.v102[1] = a2;
-  v99 = GameRoutine_a738c0(v97, (__int64)v102_.v102, v98),
+  v99 = GameHr_a738c0(v97, (__int64)v102_.v102, v98),
   v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v3", "=w")),
@@ -647,7 +647,7 @@ __int64 gfxa_TaskMeshFog_Impl_Execute(_DWORD* a1, _QWORD* a2, _QWORD* a3,
         v96 = COERCE_AS(__typeof__(v96),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_a73d40(*((_QWORD*)a5 + 3), (__int64)a4),
+  GameHr_a73d40(*((_QWORD*)a5 + 3), (__int64)a4),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v3", "=w")),

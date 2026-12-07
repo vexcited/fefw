@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_a71900(_QWORD* result, __int64, __int64**, int*);
-__int64 GameRoutine_a73160(__int64 result);
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73d40(__int64 result, __int64);
+__int64 GameHr_a73160(__int64 result);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 GameHr_a73d40(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
@@ -524,7 +524,7 @@ __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
     *(_DWORD*)(v46 + 104) = v52;
     *(_DWORD*)(v46 + 108) = v53;
     v12 = v61;
-    GameRoutine_a73160(*(_QWORD*)(v62 + 24)),
+    GameHr_a73160(*(_QWORD*)(v62 + 24)),
         v43 = COERCE_AS(__typeof__(v43),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v48 = COERCE_AS(__typeof__(v48), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -548,7 +548,7 @@ __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
     v65_.v65[0] = GameData_1fc5d40;
     v65_.v65[1] = v62;
     v65_.v66 = v65_.v65;
-    v56 = GameRoutine_a738c0(v55, (__int64)v65_.v65, 1),
+    v56 = GameHr_a738c0(v55, (__int64)v65_.v65, 1),
     v43 = COERCE_AS(__typeof__(v43),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v48 = COERCE_AS(__typeof__(v48), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -573,7 +573,7 @@ __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
       goto LABEL_6;
     }
     v16 = v56 + v60;
-    GameRoutine_a73d40(*(_QWORD*)(v62 + 24), (__int64)a4),
+    GameHr_a73d40(*(_QWORD*)(v62 + 24), (__int64)a4),
         v43 = COERCE_AS(__typeof__(v43),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v48 = COERCE_AS(__typeof__(v48), PSEUDO_REGISTER(__n128, "v1", "=w")),

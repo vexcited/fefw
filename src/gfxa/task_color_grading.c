@@ -4,16 +4,16 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -35,13 +35,13 @@ extern int GameData_21fdeb8[];
 extern int GameData_21fdee0;
 extern int GameData_21fdf08;
 extern int GameData_21fdf14;
-float GameRoutine_652770(float, float);
+float scene_652770(float, float);
 struct GameRoutine_652770_xy {
   float x;
   float y;
 };
 struct GameRoutine_652770_xy GameRoutine_652770_alt1(float, float) __asm__(
-    "GameRoutine_652770");
+    "scene_652770");
 float exp2f(float);
 float powf(float, float);
 __int64 gfxa_TaskColorGrading_Impl_Impl(__int64 a1, __int64 a2);
@@ -161,21 +161,21 @@ __int64 gfxa_TaskColorGrading_Impl_Impl(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 168) = 0;
   *(_QWORD*)(a1 + 144) = 0;
   *(_QWORD*)(a1 + 152) = 0;
-  GameRoutine_604020((_QWORD*)(a1 + 336));
+  GameHr_604020((_QWORD*)(a1 + 336));
   memset(v60, 0, sizeof(v60));
   v2[31] = (__int64 (**)(void))-1LL;
   v57_.v59 = &v57_.v57;
   v57_.v57 = GameData_1fc5f40;
-  GameRoutine_5fc230((__int64)v60);
+  GameHr_5fc230((__int64)v60);
   if (v57_.v59 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v57_.v59)[6])(v57_.v59, v60);
   }
   v7 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(v2 + 16),
+  game_604060((__int64)(v2 + 16),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v60);
   *(_QWORD*)(a1 + 456) =
-      GameRoutine_615760(*(_QWORD*)(*v7 + 552), (__int64)(v2 + 16));
+      game_615760(*(_QWORD*)(*v7 + 552), (__int64)(v2 + 16));
   if (v57_.v59 == &v57_.v57) {
     v8 = 4;
   }
@@ -254,7 +254,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v20 + 16LL))(v20);
     std___1___shared_weak_count___release_weak(v20);
   }
-  GameRoutine_ad5280(*(__int64**)(a1 + 176));
+  GameHr_ad5280(*(__int64**)(a1 + 176));
   gfx_shader_Archive_CreateShader(
       (void*)(&v57_.v57), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"ImageProcessing", 0xFu, (__int64)"LutbuilderCS", 0xCu);
@@ -276,7 +276,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v24 + 16LL))(v24);
     std___1___shared_weak_count___release_weak(v24);
   }
-  GameRoutine_ad5280(*(__int64**)(a1 + 192));
+  GameHr_ad5280(*(__int64**)(a1 + 192));
   v25 = 1;
   v26 = 0;
   do {
@@ -312,12 +312,12 @@ LABEL_8:
       std___1___shared_weak_count___release_weak(v35);
     }
   LABEL_28:
-    v36 = GameRoutine_ad5000(*v2, (__int64)"apply_colorgrading", 0x12u, v26);
-    GameRoutine_ad5280(v36);
-    v37 = GameRoutine_ad5000(*v2, (__int64)"apply_sepia", 0xBu, 0);
-    GameRoutine_ad5280(v37);
-    v38 = GameRoutine_ad5000(*v2, (__int64)"use_volume_texture", 0x12u, 0);
-    GameRoutine_ad5280(v38);
+    v36 = GameHr_ad5000(*v2, (__int64)"apply_colorgrading", 0x12u, v26);
+    GameHr_ad5280(v36);
+    v37 = GameHr_ad5000(*v2, (__int64)"apply_sepia", 0xBu, 0);
+    GameHr_ad5280(v37);
+    v38 = GameHr_ad5000(*v2, (__int64)"use_volume_texture", 0x12u, 0);
+    GameHr_ad5280(v38);
     gfx_shader_Archive_CreateShader(
         (void*)(&v57_.v57), *(__int64**)(*(_QWORD*)a1 + 13408LL),
         (__int64)"ImageProcessing", 0xFu, (__int64)"ColorGradingApply", 0x11u);
@@ -349,12 +349,12 @@ LABEL_8:
       std___1___shared_weak_count___release_weak(v42);
     }
   LABEL_34:
-    v43 = GameRoutine_ad5000(v2[2], (__int64)"apply_colorgrading", 0x12u, v26);
-    GameRoutine_ad5280(v43);
-    v44 = GameRoutine_ad5000(v2[2], (__int64)"apply_sepia", 0xBu, 0);
-    GameRoutine_ad5280(v44);
-    v45 = GameRoutine_ad5000(v2[2], (__int64)"use_volume_texture", 0x12u, 1);
-    GameRoutine_ad5280(v45);
+    v43 = GameHr_ad5000(v2[2], (__int64)"apply_colorgrading", 0x12u, v26);
+    GameHr_ad5280(v43);
+    v44 = GameHr_ad5000(v2[2], (__int64)"apply_sepia", 0xBu, 0);
+    GameHr_ad5280(v44);
+    v45 = GameHr_ad5000(v2[2], (__int64)"use_volume_texture", 0x12u, 1);
+    GameHr_ad5280(v45);
     gfx_shader_Archive_CreateShader(
         (void*)(&v57_.v57), *(__int64**)(*(_QWORD*)a1 + 13408LL),
         (__int64)"ImageProcessing", 0xFu, (__int64)"ColorGradingApply", 0x11u);
@@ -386,12 +386,12 @@ LABEL_8:
       std___1___shared_weak_count___release_weak(v49);
     }
   LABEL_40:
-    v50 = GameRoutine_ad5000(v2[4], (__int64)"apply_colorgrading", 0x12u, v26);
-    GameRoutine_ad5280(v50);
-    v51 = GameRoutine_ad5000(v2[4], (__int64)"apply_sepia", 0xBu, 1);
-    GameRoutine_ad5280(v51);
-    v52 = GameRoutine_ad5000(v2[4], (__int64)"use_volume_texture", 0x12u, 0);
-    GameRoutine_ad5280(v52);
+    v50 = GameHr_ad5000(v2[4], (__int64)"apply_colorgrading", 0x12u, v26);
+    GameHr_ad5280(v50);
+    v51 = GameHr_ad5000(v2[4], (__int64)"apply_sepia", 0xBu, 1);
+    GameHr_ad5280(v51);
+    v52 = GameHr_ad5000(v2[4], (__int64)"use_volume_texture", 0x12u, 0);
+    GameHr_ad5280(v52);
     gfx_shader_Archive_CreateShader(
         (void*)(&v57_.v57), *(__int64**)(*(_QWORD*)a1 + 13408LL),
         (__int64)"ImageProcessing", 0xFu, (__int64)"ColorGradingApply", 0x11u);
@@ -423,13 +423,13 @@ LABEL_8:
       std___1___shared_weak_count___release_weak(v56);
     }
   LABEL_21:
-    v27 = GameRoutine_ad5000(v2[6], (__int64)"apply_colorgrading", 0x12u, v26);
-    GameRoutine_ad5280(v27);
+    v27 = GameHr_ad5000(v2[6], (__int64)"apply_colorgrading", 0x12u, v26);
+    GameHr_ad5280(v27);
     v26 = 1;
-    v28 = GameRoutine_ad5000(v2[6], (__int64)"apply_sepia", 0xBu, 1);
-    GameRoutine_ad5280(v28);
-    v29 = GameRoutine_ad5000(v2[6], (__int64)"use_volume_texture", 0x12u, 1);
-    result = GameRoutine_ad5280(v29);
+    v28 = GameHr_ad5000(v2[6], (__int64)"apply_sepia", 0xBu, 1);
+    GameHr_ad5280(v28);
+    v29 = GameHr_ad5000(v2[6], (__int64)"use_volume_texture", 0x12u, 1);
+    result = GameHr_ad5280(v29);
     v2 += 8;
     v25 = 0;
   } while ((v31 & 1) != 0);

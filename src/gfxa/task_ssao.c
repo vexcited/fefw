@@ -3,18 +3,18 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 TaskSSAO_b79df0(_QWORD* a1);
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 GameRoutine_615760(__int64, __int64);
 __int64 GameRoutine_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
@@ -45,9 +45,9 @@ __int64 GameHr_ad5280(_QWORD*);
 __int64 game_615760(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-float GameRoutine_1a09fb0(float);
-float GameRoutine_1a09fc0(float);
-float GameRoutine_1a0a8c0(float);
+float sinf_plt(float);
+float cosf_plt(float);
+float tanf_plt(float);
 
 __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
 {
@@ -122,9 +122,9 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
   v3 = a1 + 11;
   a1[18] = 0;
   v4 = a1 + 18;
-  GameRoutine_604020(a1 + 25);
+  GameHr_604020(a1 + 25);
   a1[40] = -1;
-  GameRoutine_604020(a1 + 41);
+  GameHr_604020(a1 + 41);
   v5 = *a1;
   a1[56] = -1;
   gfx_shader_Archive_CreateShader((void*)(&v35_.v35), *(__int64**)(v5 + 13408),
@@ -147,7 +147,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak_alt1(v9);
   }
-  v10 = GameRoutine_ad5000((_QWORD*)a1[1], (__int64)"pass", 4u, 0);
+  v10 = GameHr_ad5000((_QWORD*)a1[1], (__int64)"pass", 4u, 0);
   GameHr_ad5280(v10);
   gfx_shader_Archive_CreateShader((void*)(&v35_.v35),
                                   *(__int64**)(*a1 + 13408LL),
@@ -170,7 +170,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v14 + 16LL))(v14);
     std___1___shared_weak_count___release_weak_alt1(v14);
   }
-  v15 = GameRoutine_ad5000((_QWORD*)a1[3], (__int64)"pass", 4u, 1);
+  v15 = GameHr_ad5000((_QWORD*)a1[3], (__int64)"pass", 4u, 1);
   GameHr_ad5280(v15);
   gfx_shader_Archive_CreateShader((void*)(&v35_.v35),
                                   *(__int64**)(*a1 + 13408LL),
@@ -193,7 +193,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v19 + 16LL))(v19);
     std___1___shared_weak_count___release_weak_alt1(v19);
   }
-  v20 = GameRoutine_ad5000((_QWORD*)a1[5], (__int64)"pass", 4u, 2);
+  v20 = GameHr_ad5000((_QWORD*)a1[5], (__int64)"pass", 4u, 2);
   GameHr_ad5280(v20);
   gfx_shader_Archive_CreateShader(
       (void*)(&v35_.v35), *(__int64**)(*a1 + 13408LL), (__int64)"Lighting", 8u,
@@ -216,7 +216,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v24 + 16LL))(v24);
     std___1___shared_weak_count___release_weak_alt1(v24);
   }
-  v25 = GameRoutine_ad5000((_QWORD*)a1[7], (__int64)"deinterleave_pass", 0x11u,
+  v25 = GameHr_ad5000((_QWORD*)a1[7], (__int64)"deinterleave_pass", 0x11u,
                            0);
   GameHr_ad5280(v25);
   gfx_shader_Archive_CreateShader(
@@ -240,7 +240,7 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v29 + 16LL))(v29);
     std___1___shared_weak_count___release_weak_alt1(v29);
   }
-  v30 = GameRoutine_ad5000((_QWORD*)a1[9], (__int64)"deinterleave_pass", 0x11u,
+  v30 = GameHr_ad5000((_QWORD*)a1[9], (__int64)"deinterleave_pass", 0x11u,
                            1);
   GameHr_ad5280(v30);
   DecalObject_a91100(v3, *(_QWORD*)(*a1 + 312LL),
@@ -253,13 +253,13 @@ __int64 gfxa_TaskSSAO_Impl_Impl(_QWORD* a1, __int64 a2)
   v38_.v38[1] = 0;
   v35_.v35 = GameData_1fc7ba0;
   v35_.v37 = &v35_.v35;
-  GameRoutine_5fc230((__int64)v38_.v38);
+  GameHr_5fc230((__int64)v38_.v38);
   if (v35_.v37 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v35_.v37)[6])(v35_.v37,
                                                              v38_.v38);
   }
   v31 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 25),
+  game_604060((__int64)(a1 + 25),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v38_.v38);
   a1[40] = game_615760(*(_QWORD*)(*v31 + 552), (__int64)(a1 + 25));
@@ -280,12 +280,12 @@ LABEL_38:
   v38_.v38[1] = 0;
   v35_.v35 = GameData_1fc7c20;
   v35_.v37 = &v35_.v35;
-  GameRoutine_5fc230((__int64)v38_.v38);
+  GameHr_5fc230((__int64)v38_.v38);
   if (v35_.v37 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v35_.v37)[6])(v35_.v37,
                                                              v38_.v38);
   }
-  GameRoutine_604060((__int64)(a1 + 41), (__int64*)(*v31 + 568),
+  game_604060((__int64)(a1 + 41), (__int64*)(*v31 + 568),
                      (__int64)v38_.v38);
   a1[56] = game_615760(*(_QWORD*)(*v31 + 552), (__int64)(a1 + 41));
   result = (__int64)v35_.v37;
@@ -315,8 +315,8 @@ __int64 TaskSSAO_b79df0(_QWORD* a1)
   __int64 v11;
 
   v2 = game_g_frame_clock_ptr[0];
-  GameRoutine_6040f0(a1 + 25, *game_g_frame_clock_ptr[0] + 568);
-  GameRoutine_6040f0(a1 + 41, *v2 + 568);
+  GameHr_6040f0(a1 + 25, *game_g_frame_clock_ptr[0] + 568);
+  GameHr_6040f0(a1 + 41, *v2 + 568);
   GameRoutine_604050(a1 + 41);
   GameRoutine_604050(a1 + 25);
   v3 = a1[19];
@@ -779,44 +779,44 @@ __int64 TaskSSAO_b79fc0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4)
       v92 = v69 + 620;
       v90 = 0;
       do {
-        v93 = GameRoutine_1a09fc0(v89 * (float)(unsigned int)v90),
+        v93 = cosf_plt(v89 * (float)(unsigned int)v90),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-        v94 = GameRoutine_1a09fb0(v89 * (float)(unsigned int)v90),
+        v94 = sinf_plt(v89 * (float)(unsigned int)v90),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
         *(float*)(v92 - 60) = v93;
         *(float*)(v92 - 56) = v94;
         *(_QWORD*)(v92 - 52) = 0;
-        v95 = GameRoutine_1a09fc0(v89 * (float)(unsigned int)(v90 + 1)),
+        v95 = cosf_plt(v89 * (float)(unsigned int)(v90 + 1)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-        v96 = GameRoutine_1a09fb0(v89 * (float)(unsigned int)(v90 + 1)),
+        v96 = sinf_plt(v89 * (float)(unsigned int)(v90 + 1)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
         *(float*)(v92 - 44) = v95;
         *(float*)(v92 - 40) = v96;
         *(_QWORD*)(v92 - 36) = 0;
-        v97 = GameRoutine_1a09fc0(v89 * (float)(unsigned int)(v90 + 2)),
+        v97 = cosf_plt(v89 * (float)(unsigned int)(v90 + 2)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-        v98 = GameRoutine_1a09fb0(v89 * (float)(unsigned int)(v90 + 2)),
+        v98 = sinf_plt(v89 * (float)(unsigned int)(v90 + 2)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
         *(float*)(v92 - 28) = v97;
         *(float*)(v92 - 24) = v98;
         *(_QWORD*)(v92 - 20) = 0;
-        v99 = GameRoutine_1a09fc0(v89 * (float)(unsigned int)(v90 + 3)),
+        v99 = cosf_plt(v89 * (float)(unsigned int)(v90 + 3)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-        v100 = GameRoutine_1a09fb0(v89 * (float)(unsigned int)(v90 + 3)),
+        v100 = sinf_plt(v89 * (float)(unsigned int)(v90 + 3)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
@@ -833,11 +833,11 @@ __int64 TaskSSAO_b79fc0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4)
     if (v88 != 0) {
       v101 = v69 + 16 * v90 + 572;
       do {
-        v102 = GameRoutine_1a09fc0(v89 * (float)(unsigned int)v90),
+        v102 = cosf_plt(v89 * (float)(unsigned int)v90),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-        v103 = GameRoutine_1a09fb0(v89 * (float)(unsigned int)v90),
+        v103 = sinf_plt(v89 * (float)(unsigned int)v90),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
         v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
@@ -903,11 +903,11 @@ __int64 TaskSSAO_b79fc0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4)
                                (((v125 << 15) & 0xEFC60000 ^ v125) >> 18),
                            0x20u) +
            0x0.0p+0f;
-    *(float*)v104 = GameRoutine_1a09fc0(v119 / v87),
+    *(float*)v104 = cosf_plt(v119 / v87),
     v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
     v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-    *(float*)(v104 + 4) = GameRoutine_1a09fb0(v123),
+    *(float*)(v104 + 4) = sinf_plt(v123),
                      v11 = COERCE_AS(__typeof__(v11),
                                      PSEUDO_REGISTER(__n128, "v1", "=w")),
                      v12 = COERCE_AS(__typeof__(v12),
@@ -935,7 +935,7 @@ __int64 TaskSSAO_b79fc0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4)
   v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
   v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));
-  v132 = GameRoutine_1a0a8c0(v131 * 0x1.0000000000000p-1f),
+  v132 = tanf_plt(v131 * 0x1.0000000000000p-1f),
   v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v3", "=w")),
   v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v2", "=w"));

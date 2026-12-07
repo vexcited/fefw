@@ -15,19 +15,19 @@ struct TaskSkyComp_xy {
   float y;
 };
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
-__attribute__((swiftcall)) void GameRoutine_b34420(PSEUDO_X8, _QWORD*, __int64,
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
                                                    unsigned __int64, __int64,
                                                    unsigned __int64, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -70,7 +70,7 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
 
   *(_QWORD*)a1 = a2;
   v2 = a1 + 8;
-  GameRoutine_604020((_QWORD*)(a1 + 8));
+  GameHr_604020((_QWORD*)(a1 + 8));
   *(_QWORD*)(a1 + 200) = 0;
   memset(v24, 0, sizeof(v24));
   *(_QWORD*)(a1 + 128) = -1;
@@ -90,14 +90,14 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
   v21_.v23 = &v21_.v21;
   *(_DWORD*)(a1 + 192) = -1;
   v21_.v21 = GameData_1fc7a10;
-  GameRoutine_5fc230((__int64)v24);
+  GameHr_5fc230((__int64)v24);
   if (v21_.v23 != nullptr) {
     ((void (*)(__int64 (***)(void), _QWORD*))(*v21_.v23)[6])(v21_.v23, v24);
   }
   v4 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060(v2, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+  game_604060(v2, (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v24);
-  *(_QWORD*)(a1 + 128) = GameRoutine_615760(*(_QWORD*)(*v4 + 552), v2);
+  *(_QWORD*)(a1 + 128) = game_615760(*(_QWORD*)(*v4 + 552), v2);
   if (v21_.v23 == &v21_.v21) {
     v5 = 4;
     goto LABEL_7;
@@ -128,7 +128,7 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak(v9);
   }
-  GameRoutine_ad5280(*(__int64**)(a1 + 136));
+  GameHr_ad5280(*(__int64**)(a1 + 136));
   gfx_shader_Archive_CreateShader(
       (void*)(&v21_.v21), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"Lighting", 8u, (__int64)"SkyComp", 7u);
@@ -150,9 +150,9 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
     std___1___shared_weak_count___release_weak(v13);
   }
-  v14 = GameRoutine_ad5000(*(_QWORD**)(a1 + 152), (__int64)"constant_color",
+  v14 = GameHr_ad5000(*(_QWORD**)(a1 + 152), (__int64)"constant_color",
                            0xEu, 1);
-  GameRoutine_ad5280(v14);
+  GameHr_ad5280(v14);
   gfx_shader_Archive_CreateShader(
       (void*)(&v21_.v21), *(__int64**)(*(_QWORD*)a1 + 13408LL),
       (__int64)"Lighting", 8u, (__int64)"SkyComp", 7u);
@@ -174,12 +174,12 @@ _QWORD* gfxa_TaskSkyComp_Impl_Impl(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
     std___1___shared_weak_count___release_weak(v18);
   }
-  v19 = GameRoutine_ad5000(*(_QWORD**)(a1 + 168), (__int64)"use_cloud", 9u, 1);
-  GameRoutine_ad5280(v19);
+  v19 = GameHr_ad5000(*(_QWORD**)(a1 + 168), (__int64)"use_cloud", 9u, 1);
+  GameHr_ad5280(v19);
   DecalObject_a91100((__int64*)(a1 + 200), *(_QWORD*)(*(_QWORD*)a1 + 312LL),
                      *(_QWORD*)(*(_QWORD*)(*(_QWORD*)a1 + 552LL) + 16LL), 248);
   result = X8CALL_X0(
-      _QWORD*, GameRoutine_b34420((void*)((__int64)&v21_.v21),
+      _QWORD*, llvm_libcxx_21_libcxx_include___vector_b34420((void*)((__int64)&v21_.v21),
                                   *(_QWORD**)(*(_QWORD*)a1 + 13424LL),
                                   (__int64)"Graphics/Textures/common_default",
                                   0x20u, (__int64)"Sky_Moon_000_BC", 0xFu, 0));

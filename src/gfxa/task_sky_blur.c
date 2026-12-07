@@ -4,21 +4,21 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_604020(_QWORD* result);
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
-__attribute__((swiftcall)) void GameRoutine_53bd0(PSEUDO_X8, __int64);
+_QWORD* GameHr_604020(_QWORD* result);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
+__attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5de60(_QWORD*, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_a738c0(__int64, __int64, int);
-__int64 GameRoutine_a73d40(__int64 result, __int64);
-__int64 GameRoutine_ad5280(__int64*);
-__int64 GameRoutine_ad6000(__int64, unsigned __int64);
+__int64 GameHr_5de60(_QWORD*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_a738c0(__int64, __int64, int);
+__int64 GameHr_a73d40(__int64 result, __int64);
+__int64 GameHr_ad5280(__int64*);
+__int64 GameHr_ad6000(__int64, unsigned __int64);
 __int64 ResourceBuilder_b76e40(__int64, _QWORD*, _QWORD*, unsigned int);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
@@ -48,8 +48,8 @@ __int64 gfxa_TaskSkyBlur_Impl_drawMask(__int64 a1, __int64 a2, __int64 a3,
                                        _QWORD* a4, __int64 a5);
 __int64 TaskSkyBlur_b764b0(__int64 a1, _QWORD* a2, _QWORD* a3, __int64* a4,
                            __int64 a5);
-float GameRoutine_1a09fb0(float);
-float GameRoutine_1a0a8d0(_QWORD);
+float sinf_plt(float);
+float exp2f_plt(_QWORD);
 
 __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
 {
@@ -136,7 +136,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
   v57 = COERCE_AS(__typeof__(v57),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   *a1 = a2;
-  GameRoutine_604020(a1 + 1),
+  GameHr_604020(a1 + 1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -243,7 +243,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
   v68_.v68 = GameData_1fc7890;
   v68_.v71 = &v68_.v68;
   memset(v72, 0, sizeof(v72));
-  GameRoutine_5fc230((__int64)v72),
+  GameHr_5fc230((__int64)v72),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -264,7 +264,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
   v3 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 1),
+  game_604060((__int64)(a1 + 1),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)v72),
       v40 = COERCE_AS(__typeof__(v40),
@@ -275,7 +275,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  a1[16] = GameRoutine_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1)),
+  a1[16] = game_615760(*(_QWORD*)(*v3 + 552), (__int64)(a1 + 1)),
   v40 = COERCE_AS(__typeof__(v40),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v43 = COERCE_AS(__typeof__(v43),
@@ -362,7 +362,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[17], (__int64)"enable_mask", 0xBu, 0),
+  GameHr_ad5000((_QWORD*)a1[17], (__int64)"enable_mask", 0xBu, 0),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -371,7 +371,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5000((_QWORD*)a1[17], (__int64)"enable_contrast_control", 0x17u,
+  GameHr_ad5000((_QWORD*)a1[17], (__int64)"enable_contrast_control", 0x17u,
                      0),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -381,7 +381,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[17]),
+  GameHr_ad5280((__int64*)a1[17]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -451,7 +451,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[19], (__int64)"enable_mask", 0xBu, 1),
+  GameHr_ad5000((_QWORD*)a1[19], (__int64)"enable_mask", 0xBu, 1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -460,7 +460,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5000((_QWORD*)a1[19], (__int64)"enable_contrast_control", 0x17u,
+  GameHr_ad5000((_QWORD*)a1[19], (__int64)"enable_contrast_control", 0x17u,
                      0),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -470,7 +470,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[19]),
+  GameHr_ad5280((__int64*)a1[19]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -540,7 +540,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[21], (__int64)"enable_mask", 0xBu, 0),
+  GameHr_ad5000((_QWORD*)a1[21], (__int64)"enable_mask", 0xBu, 0),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -549,7 +549,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5000((_QWORD*)a1[21], (__int64)"enable_contrast_control", 0x17u,
+  GameHr_ad5000((_QWORD*)a1[21], (__int64)"enable_contrast_control", 0x17u,
                      1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -559,7 +559,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[21]),
+  GameHr_ad5280((__int64*)a1[21]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -629,7 +629,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[23], (__int64)"enable_mask", 0xBu, 1),
+  GameHr_ad5000((_QWORD*)a1[23], (__int64)"enable_mask", 0xBu, 1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -638,7 +638,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5000((_QWORD*)a1[23], (__int64)"enable_contrast_control", 0x17u,
+  GameHr_ad5000((_QWORD*)a1[23], (__int64)"enable_contrast_control", 0x17u,
                      1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -648,7 +648,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[23]),
+  GameHr_ad5280((__int64*)a1[23]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -718,7 +718,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[29], (__int64)"phase", 5u, 0),
+  GameHr_ad5000((_QWORD*)a1[29], (__int64)"phase", 5u, 0),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -727,7 +727,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[29]),
+  GameHr_ad5280((__int64*)a1[29]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -797,7 +797,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[31], (__int64)"phase", 5u, 1),
+  GameHr_ad5000((_QWORD*)a1[31], (__int64)"phase", 5u, 1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -806,7 +806,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[31]),
+  GameHr_ad5280((__int64*)a1[31]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -876,7 +876,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[25], (__int64)"phase", 5u, 2),
+  GameHr_ad5000((_QWORD*)a1[25], (__int64)"phase", 5u, 2),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -885,7 +885,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5000((_QWORD*)a1[25], (__int64)"enable_mask", 0xBu, 0),
+  GameHr_ad5000((_QWORD*)a1[25], (__int64)"enable_mask", 0xBu, 0),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -894,7 +894,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[25]),
+  GameHr_ad5280((__int64*)a1[25]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -964,7 +964,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000((_QWORD*)a1[27], (__int64)"phase", 5u, 2),
+  GameHr_ad5000((_QWORD*)a1[27], (__int64)"phase", 5u, 2),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -973,7 +973,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5000((_QWORD*)a1[27], (__int64)"enable_mask", 0xBu, 1),
+  GameHr_ad5000((_QWORD*)a1[27], (__int64)"enable_mask", 0xBu, 1),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -982,7 +982,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v57 = COERCE_AS(__typeof__(v57),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_ad5280((__int64*)a1[27]),
+  GameHr_ad5280((__int64*)a1[27]),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -1029,7 +1029,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
     v48 = *(_QWORD*)(*(_QWORD*)(v45 + 552) + 16LL);
     v68_.v69 = 8;
     v68_.v70 = v47;
-    GameRoutine_53bd0((void*)(v72), (__int64)&v68_.v68),
+    spine_cpp_src_spine_53bd0((void*)(v72), (__int64)&v68_.v68),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1066,7 +1066,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
     }
-    GameRoutine_53bd0((void*)(v72), (__int64)&v68_.v68),
+    spine_cpp_src_spine_53bd0((void*)(v72), (__int64)&v68_.v68),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1114,7 +1114,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
     v57 = COERCE_AS(__typeof__(v57),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v55[58] = v56;
-    GameRoutine_5de60(&a1[i + 57], v46[54]),
+    GameHr_5de60(&a1[i + 57], v46[54]),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1133,7 +1133,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
     v57 = COERCE_AS(__typeof__(v57),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v55[60] = v57;
-    GameRoutine_5de60(&a1[i + 59], v46[55]),
+    GameHr_5de60(&a1[i + 59], v46[55]),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1148,7 +1148,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
     v60 = *(_QWORD*)(*(_QWORD*)(v58 + 552) + 16LL);
     v68_.v69 = 8;
     v68_.v70 = v59;
-    GameRoutine_53bd0((void*)(v72), (__int64)&v68_.v68),
+    spine_cpp_src_spine_53bd0((void*)(v72), (__int64)&v68_.v68),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1185,7 +1185,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
     }
-    GameRoutine_53bd0((void*)(v72), (__int64)&v68_.v68),
+    spine_cpp_src_spine_53bd0((void*)(v72), (__int64)&v68_.v68),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1235,7 +1235,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
     v38[65] = v40;
     v41 = v55[61];
     v38[64] = v39;
-    GameRoutine_5de60(&a1[i + 64], v41),
+    GameHr_5de60(&a1[i + 64], v41),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1256,7 +1256,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
     v38[67] = v43;
     v44 = v55[62];
     v38[66] = v42;
-    GameRoutine_5de60(&a1[i + 66], v44),
+    GameHr_5de60(&a1[i + 66], v44),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -1266,7 +1266,7 @@ __int64 gfxa_TaskSkyBlur_Impl_Impl(__int64* a1, __int64 a2)
         v57 = COERCE_AS(__typeof__(v57),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  result = GameRoutine_ad6000((__int64)"SkyBlurMask", 0xBu),
+  result = GameHr_ad6000((__int64)"SkyBlurMask", 0xBu),
   v40 = COERCE_AS(__typeof__(v40),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v43 = COERCE_AS(__typeof__(v43),
@@ -1419,7 +1419,7 @@ __int64 TaskSkyBlur_b75c60(_DWORD* a1, __int64 a2, __int64 a3)
   }
   LANES128(v13).n128_u32[0] = *(_DWORD*)(*(_QWORD*)a3 + v20);
   *(float*)(v9 +
-            16) = GameRoutine_1a0a8d0(v9),
+            16) = exp2f_plt(v9),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
             v30 =
@@ -1597,7 +1597,7 @@ __int64 TaskSkyBlur_b75c60(_DWORD* a1, __int64 a2, __int64 a3)
   *(_DWORD*)(v29 + 72) = *(_DWORD*)(a3 + 32);
   *(float*)(v29 + 76) = *(float*)(a3 + 36) + 0x1.0000000000000p+0f;
   v48 =
-      GameRoutine_1a09fb0((float)(0x1.6800000000000p+6f - *(float*)(a3 + 48)) *
+      sinf_plt((float)(0x1.6800000000000p+6f - *(float*)(a3 + 48)) *
                           0x1.1df46a0000000p-6f),
   result = COERCE_AS(__typeof__(result),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1607,7 +1607,7 @@ __int64 TaskSkyBlur_b75c60(_DWORD* a1, __int64 a2, __int64 a3)
   v33 = COERCE_AS(__typeof__(v33), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v37 = COERCE_AS(__typeof__(v37), PSEUDO_REGISTER(float, "s1", "=w"));
-  v49 = GameRoutine_1a09fb0(*(float*)(a3 + 52) * 0x1.1df46a0000000p-6f),
+  v49 = sinf_plt(*(float*)(a3 + 52) * 0x1.1df46a0000000p-6f),
   result = COERCE_AS(__typeof__(result),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
   v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -1781,7 +1781,7 @@ __int64 gfxa_TaskSkyBlur_Impl_drawMask(__int64 a1, __int64 a2, __int64 a3,
   v27_.v27[0] = GameData_1fc7910;
   v27_.v27[1] = a1;
   v27_.v28 = v27_.v27;
-  v10 = GameRoutine_a738c0(v5, (__int64)v27_.v27, 0),
+  v10 = GameHr_a738c0(v5, (__int64)v27_.v27, 0),
   v20 = COERCE_AS(__typeof__(v20),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v24 = COERCE_AS(__typeof__(v24),
@@ -1906,7 +1906,7 @@ LABEL_6:
   v24 = COERCE_AS(__typeof__(v24),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v10 >= 1) {
-    return GameRoutine_a73d40(*(_QWORD*)(a5 + 64), (__int64)a4);
+    return GameHr_a73d40(*(_QWORD*)(a5 + 64), (__int64)a4);
   }
   return result;
 }

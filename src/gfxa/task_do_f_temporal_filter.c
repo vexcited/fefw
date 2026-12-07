@@ -3,20 +3,20 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 TaskDoFTemporalFilter_b7d840(_QWORD* a1);
-_QWORD* GameRoutine_604020(_QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_53c20(PSEUDO_X8, __int64);
+_QWORD* GameHr_604020(_QWORD* result);
+__attribute__((swiftcall)) void spine_cpp_src_spine_53c20(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
-__int64 GameRoutine_615760(__int64, __int64);
-__int64 GameRoutine_ad5280(__int64*);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
+__int64 game_615760(__int64, __int64);
+__int64 GameHr_ad5280(__int64*);
 __int64 gxc_NvnStateCache_BindBlendState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindDepthStencilState(__int64 result, int);
 __int64 gxc_NvnStateCache_BindMultisampleState(__int64 result, int);
@@ -91,9 +91,9 @@ __int64 gfxa_TaskDoFTemporalFilter_Impl_Impl(__int64* a1, __int64 a2)
   v3 = a1 + 1;
   a1[4] = 0;
   v4 = a1 + 4;
-  GameRoutine_604020(a1 + 11);
+  GameHr_604020(a1 + 11);
   a1[26] = -1;
-  GameRoutine_604020(a1 + 27);
+  GameHr_604020(a1 + 27);
   a1[42] = -1;
   v30_.v32 = 0;
   v30_.v33 = 0;
@@ -102,16 +102,16 @@ __int64 gfxa_TaskDoFTemporalFilter_Impl_Impl(__int64* a1, __int64 a2)
   *((_BYTE*)a1 + 344) = 1;
   v24_.v28 = &v24_.v24;
   v24_.v24 = GameData_1fc7e20;
-  GameRoutine_5fc230((__int64)&v30_.v30);
+  GameHr_5fc230((__int64)&v30_.v30);
   if (v24_.v28 != nullptr) {
     ((void (*)(__int64 (***)(void), __int64*))(*v24_.v28)[6])(v24_.v28,
                                                               &v30_.v30);
   }
   v5 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 11),
+  game_604060((__int64)(a1 + 11),
                      (__int64*)(*game_g_frame_clock_ptr[0] + 568),
                      (__int64)&v30_.v30);
-  a1[26] = GameRoutine_615760(*(_QWORD*)(*v5 + 552), (__int64)(a1 + 11));
+  a1[26] = game_615760(*(_QWORD*)(*v5 + 552), (__int64)(a1 + 11));
   if (v24_.v28 == &v24_.v24) {
     v6 = 4;
   }
@@ -129,14 +129,14 @@ LABEL_8:
   v30_.v31 = 0;
   v24_.v24 = GameData_1fc7ea0;
   v24_.v28 = &v24_.v24;
-  GameRoutine_5fc230((__int64)&v30_.v30);
+  GameHr_5fc230((__int64)&v30_.v30);
   if (v24_.v28 != nullptr) {
     ((void (*)(__int64 (***)(void), __int64*))(*v24_.v28)[6])(v24_.v28,
                                                               &v30_.v30);
   }
-  GameRoutine_604060((__int64)(a1 + 27), (__int64*)(*v5 + 568),
+  game_604060((__int64)(a1 + 27), (__int64*)(*v5 + 568),
                      (__int64)&v30_.v30);
-  a1[42] = GameRoutine_615760(*(_QWORD*)(*v5 + 552), (__int64)(a1 + 27));
+  a1[42] = game_615760(*(_QWORD*)(*v5 + 552), (__int64)(a1 + 27));
   if (v24_.v28 == &v24_.v24) {
     v7 = 4;
     goto LABEL_14;
@@ -183,7 +183,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v15 + 16LL))(v15);
     std___1___shared_weak_count___release_weak(v15);
   }
-  GameRoutine_ad5280((__int64*)a1[2]);
+  GameHr_ad5280((__int64*)a1[2]);
   v16 = *a1;
   if ((*(_BYTE*)(*a1 + 16700) & 1) != 0) {
     v17 = *(_QWORD*)(v16 + 16672);
@@ -204,7 +204,7 @@ LABEL_8:
   v24_.v27[4] = 1;
   v24_.v28 = v20;
   v24_.v29 = *(_QWORD*)(v21 + 16);
-  GameRoutine_53c20((void*)(&v30_.v30), (__int64)&v24_.v24);
+  spine_cpp_src_spine_53c20((void*)(&v30_.v30), (__int64)&v24_.v24);
   v22 = v30_.v30;
   result = *v3;
   v30_.v30 = 0;
@@ -230,8 +230,8 @@ __int64 TaskDoFTemporalFilter_b7d840(_QWORD* a1)
   __int64 result;
 
   v2 = game_g_frame_clock_ptr[0];
-  GameRoutine_6040f0(a1 + 11, *game_g_frame_clock_ptr[0] + 568);
-  GameRoutine_6040f0(a1 + 27, *v2 + 568);
+  GameHr_6040f0(a1 + 11, *game_g_frame_clock_ptr[0] + 568);
+  GameHr_6040f0(a1 + 27, *v2 + 568);
   GameRoutine_604050(a1 + 27);
   GameRoutine_604050(a1 + 11);
   v3 = a1[5];
