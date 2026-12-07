@@ -7,12 +7,12 @@ __attribute__((swiftcall)) void Manager_a4fd20(PSEUDO_X8, __int64, __int64,
 __attribute__((swiftcall)) void fs_63be60(PSEUDO_X8, __int64, unsigned __int8*);
 __int64 GameHr_63c1a0(unsigned __int8*, __int64, __int64, __int64,
                       unsigned __int64, __int64 (*)(_QWORD));
-__int64 GameRoutine_1a0a240(__int64, __int64);
-__int64 GameRoutine_639dc0(__int64, unsigned __int64, __int64, __int64,
+__int64 _ZNSt3__16localeaSERKS0__plt(__int64, __int64);
+__int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
                            unsigned __int64, __int64);
-__int64 GameRoutine_63b800(__int64, __int64, unsigned __int8*, int,
+__int64 GameHr_63b800(__int64, __int64, unsigned __int8*, int,
                            unsigned __int8*, char, __int64, unsigned __int64);
-__int64 GameRoutine_63c3f0();
+__int64 GameHr_63c3f0();
 __int64 fs_63e140(__int64, __int64, __int64, unsigned __int64, unsigned int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -140,7 +140,7 @@ LABEL_8:
       std___1_locale_locale_1a0a220((__int64)v58_.v58);
       v22 = a3 + 32;
       if (*(_BYTE*)(a3 + 40) == 1) {
-        GameRoutine_1a0a240(v22, (__int64)v58_.v58);
+        _ZNSt3__16localeaSERKS0__plt(v22, (__int64)v58_.v58);
       }
       else {
         std___1_locale_locale_1a0a230(v22, (__int64)v58_.v58);
@@ -174,7 +174,7 @@ LABEL_8:
       v30 = (*(__int64 (**)(__int64))(*(_QWORD*)v23 + 32LL))(v23);
       v31 = v29;
       a5 = v28;
-      result = (_QWORD*)GameRoutine_63b800(
+      result = (_QWORD*)GameHr_63b800(
           v31, v13, v17, v21, (unsigned __int8*)v56_.v56, v30, a4, v28);
       if ((v56_.v56[0] & 1) != 0 && v56_.v57 != 0) {
         v32 = result;
@@ -277,10 +277,10 @@ LABEL_37:
   if ((a4 & 0xFF00) == 0x700) {
     return (_QWORD*)GameHr_63c1a0(v17, v55, v37,
                                   (unsigned int)a4 & 0xFFFF0700 | v49 | v47,
-                                  v50, (__int64 (*)(_QWORD))GameRoutine_63c3f0);
+                                  v50, (__int64 (*)(_QWORD))GameHr_63c3f0);
   }
   else {
-    return (_QWORD*)GameRoutine_639dc0(
+    return (_QWORD*)GameHr_639dc0(
         (__int64)v17, v55 - (_QWORD)v17, v37,
         v49 | (unsigned int)a4 & 0xFFFFFF00 | v47, v50, v55 - (_QWORD)v17);
   }

@@ -18,7 +18,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 unsigned __int64 strlen(const char*);
-void GameRoutine_635810(__int64*, char*, char*);
+void GameHr_635810(__int64*, char*, char*);
 void __attribute__((noreturn)) GameRoutine_60a310();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -439,7 +439,7 @@ LABEL_47:
       }
     } while (v55 != 0);
   }
-  GameRoutine_635810((__int64*)(a1 + 4328), v54, v92);
+  GameHr_635810((__int64*)(a1 + 4328), v54, v92);
   if ((a3 & 1) != 0) {
     nn_os_AcquireWriteLock(v48 + 696);
     *(_DWORD*)(v48 + 656) |= 0x100u;

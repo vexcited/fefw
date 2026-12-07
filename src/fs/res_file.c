@@ -2,16 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5e5f00(_QWORD);
-__int64 GameRoutine_5e5f40(_QWORD);
-__int64 GameRoutine_5e5fe0(_QWORD, _QWORD);
-__int64 GameRoutine_5e6140(_QWORD, _QWORD);
-__int64 GameRoutine_5e61e0(_QWORD);
-__int64 GameRoutine_5fc1f0(__int64);
-__int64 GameRoutine_630ca0(void);
-__int64 GameRoutine_6315e0(_QWORD);
+__int64 GameHr_5e5f00(_QWORD);
+__int64 GameHr_5e5f40(_QWORD);
+__int64 GameHr_5e5fe0(_QWORD, _QWORD);
+__int64 GameHr_5e6140(_QWORD, _QWORD);
+__int64 GameHr_5e61e0(_QWORD);
+__int64 GameHr_5fc1f0(__int64);
+__int64 game_630ca0(void);
+__int64 fs_6315e0(_QWORD);
 __int64 GameRoutine_a61680(_QWORD);
-__int64 GameRoutine_a617e0(_QWORD);
+__int64 game_a617e0(_QWORD);
 __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 fw_containers_DestroyStringTree(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -34,7 +34,7 @@ __int64 ResFile_Unknown2_alt1(__int64 result) __asm__("ResFile_Unknown2");
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64 GameRoutine_630ca0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_630ca0");
+                                __int64) __asm__("game_630ca0");
 __int64 ResFile_5e5f00(__int64);
 __int64 ResFile_5e5fe0(__int64, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -75,14 +75,14 @@ __int64 ResFile_Destructor(__int64 a1)
     v2 = *(_DWORD*)(a1 + 656);
     nn_os_ReleaseReadLock(a1 + 696);
     if ((v2 & 0x20) != 0) {
-      v3 = GameRoutine_5e5f00(*(_QWORD*)(a1 + 592));
-      GameRoutine_a617e0(v3);
-      v4 = GameRoutine_5e5f00(*(_QWORD*)(a1 + 592));
-      GameRoutine_5e5f40(v4);
-      v5 = GameRoutine_5e5f00(*(_QWORD*)(a1 + 592));
-      GameRoutine_5e6140(v5, game_g_frame_clock + 568);
-      v6 = GameRoutine_5e5f00(*(_QWORD*)(a1 + 592));
-      GameRoutine_5e61e0(v6);
+      v3 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
+      game_a617e0(v3);
+      v4 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
+      GameHr_5e5f40(v4);
+      v5 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
+      GameHr_5e6140(v5, game_g_frame_clock + 568);
+      v6 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
+      GameHr_5e61e0(v6);
       nn_os_AcquireWriteLock(a1 + 696);
       *(_DWORD*)(a1 + 656) &= ~0x20u;
       nn_os_ReleaseWriteLock(a1 + 696);
@@ -125,7 +125,7 @@ __int64 ResFile_Destructor(__int64 a1)
     }
   }
   fw_containers_DestroyStringTree(*(_QWORD*)(a1 + 816));
-  return GameRoutine_6315e0(a1);
+  return fs_6315e0(a1);
 }
 
 void ResFile_Unknown2(__int64 a1)
@@ -263,7 +263,7 @@ void ResFile_Unknown2(__int64 a1)
             v21 = *(_QWORD*)(v10 + 184);
             if (v21 != 0) {
               *(_QWORD*)(a1 + 800) =
-                  GameRoutine_5fc1f0(*(_QWORD*)(v21 + 16LL * (int)(v20 >> 4)));
+                  GameHr_5fc1f0(*(_QWORD*)(v21 + 16LL * (int)(v20 >> 4)));
             }
           }
         }

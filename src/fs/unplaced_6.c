@@ -8,9 +8,9 @@ __attribute__((swiftcall)) void Section_18d9aa0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void timeline_6530(PSEUDO_X8, _DWORD*, _BYTE*);
 __int64 GameHr_11de730(unsigned __int8*, int);
 unsigned int GameHr_7aa0(int**, _QWORD*);
-__int64 GameRoutine_634d80(__int64, __int64);
-__int64 GameRoutine_6544c0(__int64, __int64);
-__int64 GameRoutine_dbf0(unsigned __int8);
+__int64 GameHr_634d80(__int64, __int64);
+__int64 as_6544c0(__int64, __int64);
+__int64 GameHr_dbf0(unsigned __int8);
 __int64 Registration_a50100(__int64*, __int64, __int64);
 __int64 Value_7f50(__int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -36,7 +36,7 @@ unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
 unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
                                    unsigned int*, __int64,
                                    __int64*) __asm__("game_6b7f00");
-void GameRoutine_6b55a0(__int64, unsigned __int8);
+void GameHr_6b55a0(__int64, unsigned __int8);
 void Section_18dabe0(__int64, __int64);
 void Section_18db560(__int64*);
 void Section_18db600(__int64*);
@@ -508,7 +508,7 @@ __int64 fs_18d9d20(__int64 a1, __int64 a2, __int64 a3)
   v159_.v160 = a3;
   v159_.v161 = &fs_Memory_vtable_ptr;
   LODWORD(v159_.v162) = 1;
-  result = GameRoutine_6544c0(snd_g_fileIndex, (__int64)&v159_.v159),
+  result = as_6544c0(snd_g_fileIndex, (__int64)&v159_.v159),
   v107 = COERCE_AS(__typeof__(v107),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v15 = COERCE_AS(__typeof__(v15),
@@ -1406,7 +1406,7 @@ LABEL_7:
     else {
       v65 = (unsigned __int8*)(*((_QWORD*)v58 + 1) + v61);
     }
-    v68 = GameRoutine_dbf0(*v65),
+    v68 = GameHr_dbf0(*v65),
     v107 = COERCE_AS(__typeof__(v107),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v15 = COERCE_AS(__typeof__(v15),
@@ -1570,7 +1570,7 @@ LABEL_149:
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v76 = COERCE_AS(__typeof__(v76),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_634d80(*(_QWORD*)(v8 + 8), v8),
+  GameHr_634d80(*(_QWORD*)(v8 + 8), v8),
       v107 = COERCE_AS(__typeof__(v107),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v15 = COERCE_AS(__typeof__(v15),
@@ -1588,7 +1588,7 @@ LABEL_149:
   if (v133 != nullptr) {
     v134 = *v133;
     if ((unsigned int)(v134 - 6) <= 4) {
-      GameRoutine_6b55a0((__int64)v133, v134),
+      GameHr_6b55a0((__int64)v133, v134),
           v107 = COERCE_AS(__typeof__(v107),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v15 = COERCE_AS(__typeof__(v15),

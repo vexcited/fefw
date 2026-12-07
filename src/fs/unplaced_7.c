@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void Manager_a4fd20(PSEUDO_X8, __int64, const char*,
                                                __int64, char);
-__int64* GameRoutine_a542c0(_QWORD*, const char**);
+__int64* GameHr_a542c0(_QWORD*, const char**);
 __int64 Registration_18d7720(__int64, int, int);
 __int64 Registration_a50100(__int64*, const char*, __int64);
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -67,7 +67,7 @@ __attribute__((swiftcall)) void fs_a50740(PSEUDO_X8 x8_, __int64 a1,
     v9 = (char*)v18_.v18 + 1;
   }
   v23 = v9;
-  if (GameRoutine_a542c0((_QWORD*)(v8 + 14648), &v23) == nullptr) {
+  if (GameHr_a542c0((_QWORD*)(v8 + 14648), &v23) == nullptr) {
     goto LABEL_24;
   }
   v10 = Registration_a50100((__int64*)(v8 + 15176), v9, (__int64)"Section");
@@ -185,7 +185,7 @@ __attribute__((swiftcall)) void fs_a51060(PSEUDO_X8 x8_, __int64 a1,
     v9 = (char*)v18_.v18 + 1;
   }
   v23 = v9;
-  if (GameRoutine_a542c0((_QWORD*)(v8 + 14648), &v23) == nullptr) {
+  if (GameHr_a542c0((_QWORD*)(v8 + 14648), &v23) == nullptr) {
     goto LABEL_24;
   }
   v10 = Registration_a50100((__int64*)(v8 + 15176), v9, (__int64)"Section");

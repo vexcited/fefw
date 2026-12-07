@@ -39,8 +39,8 @@ void Section_18db600(__int64* a1);
 void Section_18db740(__int64* a1);
 __attribute__((swiftcall)) void timeline_6530(PSEUDO_X8, int*, _BYTE*);
 __int64 GameHr_7aa0(int**, _QWORD*);
-__int64 GameRoutine_634d80(__int64, __int64);
-__int64 GameRoutine_6544c0(__int64, __int64);
+__int64 GameHr_634d80(__int64, __int64);
+__int64 as_6544c0(__int64, __int64);
 __int64 Value_7f50(__int64*);
 __int64 game_6b8c20(unsigned __int8*, __int64);
 __int64 timeline_7910(__int64, int8x16_t*);
@@ -53,7 +53,7 @@ unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
 unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
                                    unsigned int*, __int64,
                                    __int64*) __asm__("game_6b7f00");
-void GameRoutine_6b55a0(__int64, unsigned __int8);
+void GameHr_6b55a0(__int64, unsigned __int8);
 void Value_77d0(_QWORD*);
 __int64 Section_18db840(__int64 a1, __int64* a2, __int64 a3);
 
@@ -1010,7 +1010,7 @@ __int64 Section_18db840(__int64 a1, __int64* a2, __int64 a3)
   v96_.v97 = a3;
   v96_.v98 = GameData_212c3c8;
   LODWORD(v96_.v99) = 1;
-  result = GameRoutine_6544c0(v11, (__int64)&v96_.v96),
+  result = as_6544c0(v11, (__int64)&v96_.v96),
   v21 = COERCE_AS(__typeof__(v21),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v31 = COERCE_AS(__typeof__(v31),
@@ -1538,7 +1538,7 @@ LABEL_7:
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v74 = COERCE_AS(__typeof__(v74),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_634d80(*(_QWORD*)(v14 + 8), v14),
+  GameHr_634d80(*(_QWORD*)(v14 + 8), v14),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
@@ -1560,7 +1560,7 @@ LABEL_7:
   if (v79 != nullptr) {
     v80 = *v79;
     if ((unsigned int)(v80 - 6) <= 4) {
-      GameRoutine_6b55a0((__int64)v79, v80),
+      GameHr_6b55a0((__int64)v79, v80),
           v21 = COERCE_AS(__typeof__(v21),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v31 = COERCE_AS(__typeof__(v31),

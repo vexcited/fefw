@@ -5,19 +5,19 @@
 __attribute__((swiftcall)) void fs_63be60(PSEUDO_X8, __int64 result,
                                           unsigned __int8*);
 __int64* GameRoutine_6430c0(__int64* result, unsigned __int64);
-__int64 GameRoutine_1a0a240(_QWORD, _QWORD);
+__int64 _ZNSt3__16localeaSERKS0__plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameRoutine_639910(char*, _QWORD*);
-__int64 GameRoutine_639a90(unsigned int, __int64, unsigned __int64,
+__int64 GameHr_639a90(unsigned int, __int64, unsigned __int64,
                            unsigned __int64, char);
-__int64 GameRoutine_639dc0(__int64, unsigned __int64, __int64, __int64,
+__int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
                            unsigned __int64, __int64);
 __int64 GameRoutine_63b800(__int64, __int64, unsigned __int8*, __int64,
                            unsigned __int8*, __int64, __int64,
                            unsigned __int64);
 __int64 GameRoutine_63c1a0(unsigned __int8*, __int64, __int64, __int64,
                            unsigned __int64, __int64 (*)(_QWORD));
-__int64 GameRoutine_63c3f0();
+__int64 GameHr_63c3f0();
 __int64 fs_639780(char, __int64*, __int64, unsigned __int64);
 __int64 fs_63b1a0(__int64, unsigned __int64, unsigned int);
 __int64 fs_63c410(__int64, __int64, unsigned int, unsigned int);
@@ -41,9 +41,9 @@ __int64 strlen(_QWORD);
 bool fs_636840(_QWORD*);
 extern __int64 GameData_212c3d8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int8* GameRoutine_638b90(char*, unsigned __int8**, __int16);
+unsigned __int8* GameHr_638b90(char*, unsigned __int8**, __int16);
 void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_638240(const char*);
+void __attribute__((noreturn)) GameHr_638240(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_639520(__int64);
 void __attribute__((noreturn)) fs_639690(__int64, __int64);
@@ -68,7 +68,7 @@ __int64 GameHr_63b800(__int64, __int64, unsigned __int8*, int, unsigned __int8*,
 __int64 GameHr_63c1a0(unsigned __int8*, __int64, __int64, __int64,
                       unsigned __int64, __int64 (*)(_QWORD));
 __int64 GameRoutine_1a0a240_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1a0a240");
+                                 __int64) __asm__("_ZNSt3__16localeaSERKS0__plt");
 __int64 fs_63b1a0_alt1(__int64, unsigned __int64, int) __asm__("fs_63b1a0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
@@ -1130,7 +1130,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
         return (unsigned __int64)++result;
       }
       if (v4 <= 0xFFFFFFF5) {
-        GameRoutine_638240(
+        GameHr_638240(
             "The argument index starts with an invalid character");
       }
       if (a2 - result <= 9) {
@@ -1157,7 +1157,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
         }
         if ((v11 + 10 * (unsigned __int64)v5 - 48) >> 31 != 0 ||
             (result += 2, result != a2) && (unsigned int)*result - 48 <= 9) {
-          GameRoutine_638240(
+          GameHr_638240(
               "The numeric value of the format specifier is too large");
         }
         v5 = v11 + 10 * v5 - 48;
@@ -1188,7 +1188,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
               return (unsigned __int64)result | (unsigned __int128)v5 << 64;
             }
           LABEL_34:
-            GameRoutine_638240("Using manual argument numbering in automatic "
+            GameHr_638240("Using manual argument numbering in automatic "
                                "argument numbering mode");
           }
         }
@@ -1204,7 +1204,7 @@ unsigned __int128 fs_638380(unsigned __int8* result, unsigned __int8* a2,
   v7 = *(_DWORD*)(a3 + 16);
   if (v7 != 0) {
     if (v7 == 1) {
-      GameRoutine_638240("Using automatic argument numbering in manual "
+      GameHr_638240("Using automatic argument numbering in manual "
                          "argument numbering mode");
     }
   }
@@ -1247,7 +1247,7 @@ __int64 fs_638a60(__int64 a1, char a2)
     goto LABEL_7;
   }
   v4 = *(unsigned __int8***)a1;
-  v5 = GameRoutine_638b90((char*)&v11_.v11, *(unsigned __int8***)a1, 311);
+  v5 = GameHr_638b90((char*)&v11_.v11, *(unsigned __int8***)a1, 311);
   if ((unsigned int)BYTE1(v11_.v11) - 2 >= 6) {
     if (BYTE1(v11_.v11) > 1u) {
       fs_639520((__int64)"a bool");
@@ -1265,7 +1265,7 @@ __int64 fs_638a60(__int64 a1, char a2)
     goto LABEL_6;
   }
   v16 = GameHr_639910_pair((char*)&v11_.v11, v6);
-  result = GameRoutine_639a90(a2 & 1, (__int64)v6, (unsigned __int64)v16,
+  result = GameHr_639a90(a2 & 1, (__int64)v6, (unsigned __int64)v16,
                               (unsigned __int64)(v16 >> 64), 0);
 LABEL_7:
   *v6 = result;
@@ -1291,7 +1291,7 @@ __int64 fs_638f40(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
   if (v7 == 123) {
     *a2 = v4 + 1;
     if (v4 + 1 == a3) {
-      GameRoutine_638240("End of input while parsing an argument index"),
+      GameHr_638240("End of input while parsing an argument index"),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -1301,7 +1301,7 @@ __int64 fs_638f40(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
       (unsigned __int8*)(unsigned long long)r_;
     });
     if (a3 == v11 || *v11 != 125) {
-      GameRoutine_638240("The argument index is invalid"),
+      GameHr_638240("The argument index is invalid"),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -1311,7 +1311,7 @@ __int64 fs_638f40(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
   else {
     LODWORD(v8) = v7 - 48;
     if (v7 == 48) {
-      GameRoutine_638240("The width option should not have a leading zero"),
+      GameHr_638240("The width option should not have a leading zero"),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -1334,7 +1334,7 @@ __int64 fs_638f40(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
           v8 = v15 + 10LL * (unsigned int)v8 - 48;
           if (v8 >> 31 != 0 ||
               (v12 = v4 + 2, v4 + 2 != a3) && (unsigned int)*v12 - 48 <= 9) {
-            GameRoutine_638240(
+            GameHr_638240(
                 "The numeric value of the format specifier is too large"),
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -1392,7 +1392,7 @@ __int64 fs_639590(__int64 result, char a2, __int64 a3, int a4)
     fs_639520(a3);
   }
   if (v4 >= 0x20) {
-    GameRoutine_638240("The type does not fit in the mask");
+    GameHr_638240("The type does not fit in the mask");
   }
   if (((1 << v4) & a4) == 0) {
     goto LABEL_16;
@@ -1630,10 +1630,10 @@ LABEL_38:
   if ((a3 & 0xFF00) == 0x700) {
     return (_QWORD*)GameHr_63c1a0(v16, v54, v36,
                                   (unsigned int)a3 & 0xFFFF0700 | v48 | v46,
-                                  v49, (__int64 (*)(_QWORD))GameRoutine_63c3f0);
+                                  v49, (__int64 (*)(_QWORD))GameHr_63c3f0);
   }
   else {
-    return (_QWORD*)GameRoutine_639dc0(
+    return (_QWORD*)GameHr_639dc0(
         (__int64)v16, v54 - (_QWORD)v16, v36,
         v48 | (unsigned int)a3 & 0xFFFFFF00 | v46, v49, v54 - (_QWORD)v16);
   }

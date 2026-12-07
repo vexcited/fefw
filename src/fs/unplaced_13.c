@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_633980(_QWORD* result, __int64*);
+_QWORD* GameHr_633980(_QWORD* result, __int64*);
 __attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
                                                    unsigned int);
-__int64 GameRoutine_17d4db0(__int64, __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_631500(__int64 result, _QWORD*);
-__int64 GameRoutine_631820(__int64);
-__int64 GameRoutine_632cd0(__int64, __int64);
+__int64 GameHr_17d4db0(__int64, __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_631500(__int64 result, _QWORD*);
+__int64 GameHr_631820(__int64);
+__int64 GameHr_632cd0(__int64, __int64);
 __int64 fs_635a60(__int64, __int64*, char, char, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -28,11 +28,11 @@ extern __int64 (*GameData_1fbfad0[])();
 extern __int64* snd_g_fileIndex_ptr[2];
 extern __int64 GameData_21759e0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-int GameRoutine_1a09d30(const char*, const char*);
-int GameRoutine_1a0a6b0(__int64, unsigned __int64, const char*, ...);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+int strcmp_plt(const char*, const char*);
+int snprintf_plt(__int64, unsigned __int64, const char*, ...);
+unsigned __int64 strlen_plt(const char*);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
-void GameRoutine_a51b80();
+void fs_Manager_a51b80();
 void __attribute__((noreturn)) GameRoutine_60a310();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -130,14 +130,14 @@ void fs_a4c1e0(_QWORD* a1, char* a2, char a3)
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v31 = COERCE_AS(__typeof__(v31),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_1a0a6b0((__int64)v67, 0x100u, "Msg/%s/%s.msbt", v6, a2),
+  snprintf_plt((__int64)v67, 0x100u, "Msg/%s/%s.msbt", v6, a2),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v7 = snd_g_fileIndex_ptr[0];
   v8 = *snd_g_fileIndex_ptr[0];
-  v9 = GameRoutine_1a09c70(v67),
+  v9 = strlen_plt(v67),
   v28 = COERCE_AS(__typeof__(v28),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v31 = COERCE_AS(__typeof__(v31),
@@ -185,7 +185,7 @@ void fs_a4c1e0(_QWORD* a1, char* a2, char a3)
     else {
       v18 = v17;
     }
-    v19 = GameRoutine_1a09d30(v18, a2),
+    v19 = strcmp_plt(v18, a2),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v31 = COERCE_AS(__typeof__(v31),
@@ -214,7 +214,7 @@ void fs_a4c1e0(_QWORD* a1, char* a2, char a3)
   v23 = GameData_212c3c8;
   if ((a3 & 1) != 0) {
     f_.v61 = v67;
-    v24 = GameRoutine_1a09c70(v67),
+    v24 = strlen_plt(v67),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v31 = COERCE_AS(__typeof__(v31),
@@ -289,7 +289,7 @@ void fs_a4c1e0(_QWORD* a1, char* a2, char a3)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       *(_QWORD*)v35 = v27;
       *(_DWORD*)(v35 + 8) = v34;
-      GameRoutine_17d4db0(v22 + 3536, v35),
+      GameHr_17d4db0(v22 + 3536, v35),
           v28 = COERCE_AS(__typeof__(v28),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v31 = COERCE_AS(__typeof__(v31),
@@ -321,7 +321,7 @@ void fs_a4c1e0(_QWORD* a1, char* a2, char a3)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         atomic_fetch_add_explicit((atomic_ullong* volatile)(f_.v69 + 16), 1u,
                                   memory_order_relaxed);
-        GameRoutine_631500(v27, &f_.v71),
+        GameHr_631500(v27, &f_.v71),
             v28 = COERCE_AS(__typeof__(v28),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v31 = COERCE_AS(__typeof__(v31),
@@ -345,7 +345,7 @@ void fs_a4c1e0(_QWORD* a1, char* a2, char a3)
     goto LABEL_39;
   }
   f_.v61 = v67;
-  f_.v62 = GameRoutine_1a09c70(v67),
+  f_.v62 = strlen_plt(v67),
   v28 = COERCE_AS(__typeof__(v28),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v31 = COERCE_AS(__typeof__(v31),
@@ -406,7 +406,7 @@ LABEL_43:
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_633980((_QWORD*)v27, (__int64*)&f_.v71),
+  GameHr_633980((_QWORD*)v27, (__int64*)&f_.v71),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
@@ -416,12 +416,12 @@ LABEL_43:
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_632cd0(v22, v27),
+  GameHr_632cd0(v22, v27),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_631820(v27),
+  GameHr_631820(v27),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
@@ -539,7 +539,7 @@ LABEL_43:
 LABEL_71:
   v27 = v36;
 LABEL_72:
-  ((void (*)(_QWORD*, __int64))GameRoutine_a51b80)(a1, v27),
+  ((void (*)(_QWORD*, __int64))fs_Manager_a51b80)(a1, v27),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
@@ -552,7 +552,7 @@ LABEL_73:
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   *v48 = 0;
   v48[1] = 0;
-  v49 = GameRoutine_1a09c70(a2),
+  v49 = strlen_plt(a2),
   v28 = COERCE_AS(__typeof__(v28),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v31 = COERCE_AS(__typeof__(v31),
@@ -586,7 +586,7 @@ LABEL_73:
   *((_BYTE*)v48 + 16) = 2 * v49;
   if (v49 != 0) {
   LABEL_81:
-    GameRoutine_1a0b950(v51, (__int64)a2, v50),
+    memcpy_plt(v51, (__int64)a2, v50),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v31 = COERCE_AS(__typeof__(v31),
@@ -721,16 +721,16 @@ LABEL_6:
   GameRoutine_632da0((void*)((__int64*)&f_.v22), v5, *(_DWORD*)(a2 + 24)),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_633980((_QWORD*)v5, (__int64*)&f_.v22),
+  GameHr_633980((_QWORD*)v5, (__int64*)&f_.v22),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_632cd0(a1, v5),
+  GameHr_632cd0(a1, v5),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_631820(v5),
+  GameHr_631820(v5),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   nn_os_AcquireWriteLock(v5 + 696),
