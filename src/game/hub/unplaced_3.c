@@ -33,7 +33,8 @@ __int64 GameRoutine_d608d0();
 __int64 GameRoutine_d60900();
 __int64 GameRoutine_d661b0(__int64 result);
 __int64 GameRoutine_d661c0(__int64 result);
-__int64 GameRoutine_d95720(__int64, long double);
+__attribute__((swiftcall)) void GameRoutine_d95720(PSEUDO_X8, __int64,
+                                                   long double);
 __int64 HubCharacterNatives_ccee40();
 __int64 HubCharacterNatives_cd1120();
 __int64 HubCharacterNatives_cd3a50();
@@ -3726,15 +3727,20 @@ __int64 game_hub_d97c00(_QWORD* a1, char a2)
     float32x2_t v58;
     unsigned __int64 v59;
   } v58_;
-  unsigned __int64 v60;
-  int v61;
-  unsigned __int64 v62;
-  __int64 v63;
-  int v64;
-  unsigned __int64 v65;
-  unsigned __int64 v66;
-  unsigned __int64 v67;
-  unsigned __int64 v68;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    unsigned __int64 v60;
+    int v61;
+    unsigned __int64 v62;
+    __int64 v63;
+    int v64;
+  } v60_;
+  struct {
+    unsigned __int64 v65;
+    unsigned __int64 v66;
+    unsigned __int64 v67;
+    unsigned __int64 v68;
+  } v65_;
 
   result = a1[3];
   if (result != 0) {
@@ -3744,27 +3750,27 @@ __int64 game_hub_d97c00(_QWORD* a1, char a2)
       v8 = result;
       if (v7 != 0) {
         LODWORD(v5) = *(_DWORD*)(v7 + 32);
-        GameRoutine_d95720(*(_QWORD*)v7, v5);
+        GameRoutine_d95720((void*)&v65_, *(_QWORD*)v7, v5);
         v9 = a1[1];
-        v63 = 0;
-        v62 = 0;
-        v64 = 1109393408;
-        v61 = v66;
-        v60 = v65;
-        LANES64(v58_.v58).n64_u64[0] = v67;
-        v58_.v59 = v68;
+        v60_.v63 = 0;
+        v60_.v62 = 0;
+        v60_.v64 = 1109393408;
+        v60_.v61 = v65_.v66;
+        v60_.v60 = v65_.v65;
+        LANES64(v58_.v58).n64_u64[0] = v65_.v67;
+        v58_.v59 = v65_.v68;
         if (v9 != 0) {
           v10 = std___1___shared_weak_count_lock(v9);
           if (v10 != 0) {
             v11 = v10;
             if (*a1 != 0) {
-              LANES128(v12).n128_u64[1] = v66;
+              LANES128(v12).n128_u64[1] = v65_.v66;
               v13 = *(_QWORD*)(*a1 + 24LL);
               LODWORD(v16) = 0;
-              LANES128(v14).n128_u64[0] = v60;
+              LANES128(v14).n128_u64[0] = v60_.v60;
               v15 = *(_QWORD*)(v13 + 16);
               HIDWORD(v16) = *(_DWORD*)(v13 + 560);
-              v17 = (unsigned int)v66;
+              v17 = (unsigned int)v65_.v66;
               v19 = LANES64(vld2_f32((const float*)(v15 + 560)).val[0])
                         .n64_u64[0];
               v18 = HIDWORD(v19);
@@ -3927,10 +3933,10 @@ __int64 game_hub_d97c00(_QWORD* a1, char a2)
         }
         GameRoutine_622ac0((void*)(&v54_.v54), &v58_.v58);
         v54_.v54 = vmulq_f32(v54_.v54, vdupq_n_s32(0x42652EE1u));
-        v62 = LANES128(v54_.v54).n128_u64[0];
-        LODWORD(v63) = LANES128(v54_.v54).n128_u32[2];
+        v60_.v62 = LANES128(v54_.v54).n128_u64[0];
+        LODWORD(v60_.v63) = LANES128(v54_.v54).n128_u32[2];
         game_hub_cdf140((void*)(&v51_.v51), *(_QWORD*)GameData_212dc60[0],
-                        (__int64)&v60, a2 & 1);
+                        (__int64)&v60_.v60, a2 & 1);
         result = v51_.v52;
         if (v51_.v52 != 0) {
           result = std___1___shared_weak_count___release_weak(v51_.v52);

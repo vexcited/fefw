@@ -36,8 +36,10 @@ _QWORD* game_facility_anonymous_ProcEducateUnitMenu_CreateBind(__int64 a1)
   __int64* v9;
   _BOOL4 v10;
   __int64 v11;
-  _QWORD v12[4];
-  _QWORD* v13;
+  struct {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
   __int64 v14;
 
   v2 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -68,10 +70,10 @@ _QWORD* game_facility_anonymous_ProcEducateUnitMenu_CreateBind(__int64 a1)
                 1472);
   *(_QWORD*)(*GameData_212dcd0 + 56) = *(_QWORD*)(*GameData_212dcd0 + 48);
   ProcInst_657850(v2, GameData_212c730, "ProcEducateUnitMenu", 1, a1);
-  result = v12;
-  v12[0] = GameData_209c368;
-  v12[1] = v2;
-  v13 = v12;
+  result = v12_.v12;
+  v12_.v12[0] = GameData_209c368;
+  v12_.v12[1] = v2;
+  v12_.v13 = v12_.v12;
   v5 = *(__int64****)(game_UnitListSet_instance_ + 40);
   v6 = *v5;
   v7 = v5[1];
@@ -110,17 +112,17 @@ _QWORD* game_facility_anonymous_ProcEducateUnitMenu_CreateBind(__int64 a1)
     if (v10) {
     LABEL_12:
       v14 = **v6;
-      if (v13 == nullptr) {
+      if (v12_.v13 == nullptr) {
         GameRoutine_60a310(0, v3);
       }
-      (*(void (**)(_QWORD*, __int64*))(*v13 + 48LL))(v13, &v14);
+      (*(void (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13, &v14);
     }
   LABEL_3:
     v6 += 2;
   } while (v6 != v7);
-  result = v13;
-  if (v13 != v12) {
-    if (v13 != nullptr) {
+  result = v12_.v13;
+  if (v12_.v13 != v12_.v12) {
+    if (v12_.v13 != nullptr) {
       v11 = 40;
       return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v11))(result,
                                                                          v3);

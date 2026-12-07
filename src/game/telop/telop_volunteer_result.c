@@ -68,8 +68,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
@@ -95,8 +95,8 @@ __int64 ui_LayoutAccessor_FindPane_alt2(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_FindTextBox_alt2(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt2(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_1763e20(__int64*, _QWORD*, __int64, __int64, const char*);
 void GameHr_a51e10_alt1(__int64, unsigned int, int,
                         int) __asm__("GameHr_a51e10");
@@ -296,7 +296,7 @@ void TelopVolunteerResult_1772a20(__int64 a1)
     v99_.v100 = (void*)0xFFFF0001FFFF0000LL;
     v99_.v101 = (_BYTE*)0xFFFF0004FFFF0002LL;
     v99_.v102 = 0xFFFF0006FFFF0005LL;
-    v18 = GameRoutine_a4dbe0_alt2(v17, v16, 0);
+    v18 = GameRoutine_a4dbe0_alt2(v17, v16, 0, &v99_.v99);
     if (v18 != nullptr) {
       v19 = v18;
     }
@@ -325,7 +325,7 @@ void TelopVolunteerResult_1772a20(__int64 a1)
     v99_.v103 = -65529;
     v99_.v104 = -65528;
     v21 = GameRoutine_a4dbe0_alt2(
-        v20, "MID_Sys_Result_Msg_Temple_Contribution_Up", 0);
+        v20, "MID_Sys_Result_Msg_Temple_Contribution_Up", 0, &v99_.v99);
     if (v21 != nullptr) {
       v22 = (__int64)v21;
       v23 = ui_LayoutAccessor_FindTextBox_alt2(v14, "T_Txt");
@@ -419,7 +419,7 @@ void TelopVolunteerResult_1772a20(__int64 a1)
     v99_.v117 = 8;
     v99_.v103 = -65529;
     v99_.v104 = -65528;
-    v42 = GameRoutine_a4dbe0_alt2(v41, v40, 0);
+    v42 = GameRoutine_a4dbe0_alt2(v41, v40, 0, &v99_.v99);
     if (v42 != nullptr) {
       v43 = (__int64)v42;
       v44 = ui_LayoutAccessor_FindTextBox_alt2(v31, "T_Txt");

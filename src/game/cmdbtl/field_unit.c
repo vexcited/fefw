@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterAppearance_10735d0(_QWORD);
-__int64 GameRoutine_1015950(void);
+__int64 GameRoutine_1015950(__int64);
 __int64 GameRoutine_1072580(_QWORD, _QWORD);
 __int64 GameRoutine_10784f0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a867a0(_QWORD);
@@ -87,8 +87,10 @@ __int64 game_cmdbtl_FieldUnit_Build(_QWORD* a1, __int64 a2)
   __int64 v8;
   __int64 result;
   __int64 v10;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
 
   v4 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 11832, 16, 0);
@@ -109,21 +111,21 @@ __int64 game_cmdbtl_FieldUnit_Build(_QWORD* a1, __int64 a2)
     std___1___shared_weak_count___release_weak(v8);
     v7 = a1 + 1;
   }
-  v11[0] = GameData_2001e18;
-  v11[1] = a1;
-  v12 = v11;
-  a1[3] = GameRoutine_10784f0(v7, 0, v11);
-  result = (__int64)v12;
-  if (v12 == v11) {
+  v11_.v11[0] = GameData_2001e18;
+  v11_.v11[1] = a1;
+  v11_.v12 = v11_.v11;
+  a1[3] = GameRoutine_10784f0(v7, 0, v11_.v11);
+  result = (__int64)v11_.v12;
+  if (v11_.v12 == v11_.v11) {
     v10 = 32;
   }
   else {
-    if (v12 == nullptr) {
+    if (v11_.v12 == nullptr) {
       return result;
     }
     v10 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v12 + v10))((__int64)v12);
+  return (*(__int64 (**)(__int64))(*v11_.v12 + v10))((__int64)v11_.v12);
 }
 
 void FieldUnit_1015950(__int64 a1, long double a2)
@@ -267,7 +269,7 @@ void FieldUnit_1015950(__int64 a1, long double a2)
 __int64 game_cmdbtl_FieldUnit_Build_lambda0_Invoke(__int64 a1, _QWORD* a2)
 {
   *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL) = *a2;
-  return GameRoutine_1015950();
+  return GameRoutine_1015950(*(_QWORD*)(a1 + 8));
 }
 
 #pragma GCC visibility pop

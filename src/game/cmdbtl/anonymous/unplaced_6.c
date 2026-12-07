@@ -7,7 +7,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 GameRoutine_1627860(__int64 result);
 __int64 GameRoutine_162ac40(__int64 result);
 __int64 GameRoutine_1841dc0(__int64 result, unsigned int, unsigned int);
-__int64 GameSubquestData_125b8e0(_QWORD*, __int64);
+__int64 GameSubquestData_125b8e0(_QWORD*, __int64, unsigned __int8);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1561f50(__int64*, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
@@ -28,6 +28,7 @@ extern __int64 GameData_225c928;
 extern __int64 GameData_225c930;
 extern __int64 GameData_225ca88;
 extern __int64 fw_memory_g_heap_manager_ptr;
+extern __int64 game_GameModeData_instance_;
 extern __int64 ui_Manager_instance_;
 float ui_LayoutAccessor_SetPaneTranslate(__int64*, __int64, __int64);
 float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
@@ -536,8 +537,12 @@ void game_cmdbtl_anonymous_1625bc0(__int64* a1)
                   else {
                     v39 = (char*)&v46_.v46 + 1;
                   }
-                  v40 = GameSubquestData_125b8e0((_QWORD*)GameData_21c9718,
-                                                 (__int64)v39),
+                  v40 = GameSubquestData_125b8e0(
+                      (_QWORD*)GameData_21c9718, (__int64)v39,
+                      game_GameModeData_instance_ != 0
+                          ? *(unsigned __int8*)(game_GameModeData_instance_ +
+                                                15)
+                          : 0),
                   v22 = COERCE_AS(__typeof__(v22),
                                   PSEUDO_REGISTER(float, "s1", "=w")),
                   v35 = COERCE_AS(__typeof__(v35),

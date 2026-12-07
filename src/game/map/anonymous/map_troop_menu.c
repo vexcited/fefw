@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_178cd40(_QWORD, _QWORD);
@@ -67,8 +69,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void __attribute__((noreturn))
@@ -317,7 +319,9 @@ void MapTroopMenu_Unknown85(__int64 a1)
   char* v3;
   __int64 v4;
   __int64 v5;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   if ((unsigned int)*(unsigned __int8*)(a1 + 1184) - 1 > 2) {
     v2 = "MID_TroopList_PlayerTeam";
   }
@@ -325,7 +329,8 @@ void MapTroopMenu_Unknown85(__int64 a1)
     v2 = (char*)GameData_1c001ac +
          GameData_1c001ac[(unsigned __int8)(*(_BYTE*)(a1 + 1184) - 1)];
   }
-  v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0);
+  v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                               &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),

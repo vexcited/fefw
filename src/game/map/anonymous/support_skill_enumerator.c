@@ -78,8 +78,10 @@ game_map_anonymous_SupportSkillEnumerator_EachImpl_closure_Invoke_72dfc0(
   unsigned int v37;
   unsigned int v38;
   unsigned int v39;
-  _QWORD v40[4];
-  _QWORD* v41;
+  struct {
+    _QWORD v40[4];
+    _QWORD* v41;
+  } v40_;
   char v42;
 
   result = game_HasSkill(**(_QWORD**)(a1 + 8) + 1744LL, a2);
@@ -186,19 +188,19 @@ LABEL_17:
       v27 = *(__int64**)(a1 + 16);
       v42 = 0;
       v28 = *v27;
-      v41 = v40;
-      v40[0] = GameData_1f94310;
-      v40[1] = v28;
-      v40[2] = &v42;
-      Unit_6c8a80(v19, v24, v25, v40);
-      result = (__int64)v41;
-      if (v41 == v40) {
+      v40_.v41 = v40_.v40;
+      v40_.v40[0] = GameData_1f94310;
+      v40_.v40[1] = v28;
+      v40_.v40[2] = &v42;
+      Unit_6c8a80(v19, v24, v25, v40_.v40);
+      result = (__int64)v40_.v41;
+      if (v40_.v41 == v40_.v40) {
         break;
       }
-      if (v41 != nullptr) {
+      if (v40_.v41 != nullptr) {
         v29 = 40;
       LABEL_34:
-        result = (*(__int64 (**)(__int64))(*v41 + v29))((__int64)v41);
+        result = (*(__int64 (**)(__int64))(*v40_.v41 + v29))((__int64)v40_.v41);
       }
       if (v42 == 1) {
         v30 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
@@ -207,13 +209,13 @@ LABEL_17:
         v31 = *(_QWORD*)(v30 + 448);
         for (i = *(_QWORD*)(v30 + 456); v31 != i; v31 += 4) {
           v33 = *(_QWORD*)(a1 + 24);
-          v40[0] = v19;
+          v40_.v40[0] = v19;
           v34 = *(_QWORD*)(v33 + 32);
           if (v34 == 0) {
             GameRoutine_60a310(0);
           }
           result = (*(__int64 (**)(__int64, _QWORD*, __int64))(
-              *(_QWORD*)v34 + 48LL))(v34, v40, v31);
+              *(_QWORD*)v34 + 48LL))(v34, v40_.v40, v31);
         }
       }
     LABEL_39:

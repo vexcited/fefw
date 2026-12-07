@@ -2003,7 +2003,7 @@ __int64 TaskSightMapRender_b73720(__int64 a1, _QWORD* a2, __int64 a3,
   v59 = v57;
   LODWORD(v108_.v109) = 0;
   v108_.v108 = 0;
-  v60 = v58(),
+  v60 = ((__int64 (*)(__int64))v58)(v59),
   v100 = COERCE_AS(__typeof__(v100),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v40 = COERCE_AS(__typeof__(v40),

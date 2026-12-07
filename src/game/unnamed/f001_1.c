@@ -346,7 +346,7 @@ _QWORD* GameRoutine_cb5190_alt1(_QWORD* result,
                                 _QWORD*) __asm__("GameRoutine_cb5190");
 __int64* game_facility_144ee80(__int64*, __int64, __int64*);
 __int64 GameRoutine_15e3e20_alt1(__int64 result) __asm__("GameRoutine_15e3e20");
-__int64 SceneManager_138e5e0(__int64);
+__int64 SceneManager_138e5e0(__int64, int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_ProcInst_Register(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -378,6 +378,7 @@ void GameHr_10a27e0(__int64 a1)
   int v11;
 
   if (*(float*)(a1 + 240) < 0x0.0p+0f) {
+    (void)*(volatile __int64*)(*(_QWORD*)(a1 + 176) + 8);
     v2 = *(_QWORD*)(*(_QWORD*)(a1 + 184) + 120LL);
     v3 = *(_QWORD*)(v2 + 88);
     v4 = *(_QWORD*)(v2 + 96);
@@ -451,12 +452,18 @@ __int64 GameHr_118e690(__int64 a1)
   __int64 v21;
   __int64 v22;
   __int64 v23;
-  _QWORD v24[4];
-  _QWORD* v25;
-  _QWORD v26[4];
-  _QWORD* v27;
-  _QWORD v28[4];
-  _QWORD* v29;
+  struct {
+    _QWORD v24[4];
+    _QWORD* v25;
+  } v24_;
+  struct {
+    _QWORD v26[4];
+    _QWORD* v27;
+  } v26_;
+  struct {
+    _QWORD v28[4];
+    _QWORD* v29;
+  } v28_;
   __int64 v30;
 
   v2 = GameData_212c370;
@@ -492,45 +499,45 @@ __int64 GameHr_118e690(__int64 a1)
   v9 = 0;
 LABEL_11:
   v30 = GameRoutine_25eed0(a1);
-  v28[0] = GameData_2014bc0;
-  v29 = v28;
-  v25 = v24;
-  v26[0] = GameData_2014c40;
-  v27 = v26;
-  v24[0] = GameData_2014cc0;
-  v11 = GameRoutine_871860(v9, &v30, v28, v26, v24);
-  if (v25 == v24) {
+  v28_.v28[0] = GameData_2014bc0;
+  v28_.v29 = v28_.v28;
+  v24_.v25 = v24_.v24;
+  v26_.v26[0] = GameData_2014c40;
+  v26_.v27 = v26_.v26;
+  v24_.v24[0] = GameData_2014cc0;
+  v11 = GameRoutine_871860(v9, &v30, v28_.v28, v26_.v26, v24_.v24);
+  if (v24_.v25 == v24_.v24) {
     v12 = 32;
   }
   else {
-    if (v25 == nullptr) {
+    if (v24_.v25 == nullptr) {
       goto LABEL_16;
     }
     v12 = 40;
   }
-  (*(void (**)(__int64))(*v25 + v12))((__int64)v25);
+  (*(void (**)(__int64))(*v24_.v25 + v12))((__int64)v24_.v25);
 LABEL_16:
-  if (v27 == v26) {
+  if (v26_.v27 == v26_.v26) {
     v13 = 32;
   }
   else {
-    if (v27 == nullptr) {
+    if (v26_.v27 == nullptr) {
       goto LABEL_21;
     }
     v13 = 40;
   }
-  (*(void (**)(__int64))(*v27 + v13))((__int64)v27);
+  (*(void (**)(__int64))(*v26_.v27 + v13))((__int64)v26_.v27);
 LABEL_21:
-  if (v29 == v28) {
+  if (v28_.v29 == v28_.v28) {
     v14 = 32;
   }
   else {
-    if (v29 == nullptr) {
+    if (v28_.v29 == nullptr) {
       goto LABEL_26;
     }
     v14 = 40;
   }
-  (*(void (**)(__int64))(*v29 + v14))((__int64)v29);
+  (*(void (**)(__int64))(*v28_.v29 + v14))((__int64)v28_.v29);
 LABEL_26:
   GameRoutine_c775f0(v11);
   v15 = (_QWORD*)*v6;
@@ -611,7 +618,8 @@ __int64 GameHr_13de4c0(__int64 result)
   if (*(_QWORD*)(result + 280) != 0) {
     v1 = result;
     v2 = GameData_212dce8;
-    result = SceneManager_138e5e0(*(_QWORD*)GameData_212dce8);
+    result = SceneManager_138e5e0(*(_QWORD*)GameData_212dce8,
+                                  *(_DWORD*)(result + 264));
     if (result != 0) {
       v3 = *(_QWORD*)(*(_QWORD*)v2 + 264LL);
       if (v3 != 0) {
@@ -968,7 +976,8 @@ __int64 GameHr_15e3a40(__int64 result, char a2, int a3, __int64 a4, int a5)
     if (result != 0) {
       if (result == a4) {
         *(_QWORD*)(v15 + 224) = v15 + 192;
-        result = (*(__int64 (**)(__int64))(*(_QWORD*)result + 24LL))(result);
+        result = (*(__int64 (**)(__int64, __int64))(*(_QWORD*)result + 24LL))(
+            result, (__int64)(v15 + 192));
         *(_BYTE*)(v15 + 240) = 0;
         if (v14 == 0) {
           goto LABEL_32;

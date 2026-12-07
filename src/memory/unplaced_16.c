@@ -20,11 +20,11 @@ __int64 nn_fs_MountRom(const char*, __int64, unsigned __int64);
 __int64 nn_fs_QueryMountRomCacheSize(__int64);
 __int64 nn_fs_SetAllocator(__int64, __int64);
 __int64 nn_os_InitializeConditionVariable(__int64);
-__int64 nn_os_InitializeEvent();
+__int64 nn_os_InitializeEvent(__int64, bool, int);
 __int64 nn_os_InitializeMutex(__int64, bool, int);
 __int64 nn_os_InitializeReaderWriterLock(__int64);
-__int64 nn_os_InitializeTimerEvent();
-__int64 nn_os_StartPeriodicTimerEvent();
+__int64 nn_os_InitializeTimerEvent(__int64, int);
+__int64 nn_os_StartPeriodicTimerEvent(__int64, __int64, __int64);
 __int64 nn_os_StartThread(__int64);
 __int64 std___1___next_prime(unsigned __int64);
 extern __int64 (*GameData_1f8ea80[])();
@@ -174,10 +174,10 @@ __int64 memory_631e60(__int64 a1)
   nn_os_InitializeMutex(v2, false, 0);
   *(_QWORD*)(a1 + 4128) = 0;
   *(_BYTE*)(v2 + 40) = 0;
-  nn_os_InitializeEvent();
-  nn_os_InitializeTimerEvent();
+  nn_os_InitializeEvent(a1 + 4144, false, 0);
+  nn_os_InitializeTimerEvent(a1 + 4184, 1);
   *(_QWORD*)(a1 + 4248) = 0;
-  nn_os_InitializeTimerEvent();
+  nn_os_InitializeTimerEvent(a1 + 4256, 1);
   *(_QWORD*)(v2 + 336) = 0;
   *(_BYTE*)(a1 + 4441) = 0;
   *(_WORD*)(a1 + 4442) = 0;
@@ -391,7 +391,8 @@ LABEL_45:
   *(_QWORD*)(a1 + 3512) = fs_634280;
   fw_world_InitializeWorker(a1 + 3024, 0x20000005u, 0x8000);
   nn_os_StartThread(a1 + 3056);
-  return nn_os_StartPeriodicTimerEvent();
+  return nn_os_StartPeriodicTimerEvent(a1 + 4256, 1000000000,
+                                       *(int*)(a1 + 4624) * 1000000LL);
 }
 
 #pragma GCC visibility pop

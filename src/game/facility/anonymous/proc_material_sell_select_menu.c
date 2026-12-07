@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64* GameData_212e348;
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 GameRoutine_1567590(_QWORD, _QWORD);
 __int64 GameRoutine_15d2910(_QWORD, _QWORD);
@@ -73,7 +75,7 @@ __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 game_facility_17045b0(_QWORD*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -161,24 +163,30 @@ __int64 game_facility_anonymous_ProcMaterialSellSelectMenu_LCall(__int64 a1)
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  _QWORD v6[4];
-  _QWORD* v7;
-  __int64 v8;
+  struct {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64 v8;
+    char gap8_[8];
+  } v8_;
   _BYTE v9[200];
 
-  v6[0] = GameData_20a8d88;
-  v7 = v6;
-  v2 = GameRoutine_15dff80(0, 0, v6, 1);
-  if (v7 == v6) {
+  v6_.v6[0] = GameData_20a8d88;
+  v6_.v7 = v6_.v6;
+  v2 = GameRoutine_15dff80(0, 0, v6_.v6, 1);
+  if (v6_.v7 == v6_.v6) {
     v3 = 32;
   }
   else {
-    if (v7 == nullptr) {
+    if (v6_.v7 == nullptr) {
       goto LABEL_6;
     }
     v3 = 40;
   }
-  (*(void (**)(__int64))(*v7 + v3))((__int64)v7);
+  (*(void (**)(__int64))(*v6_.v7 + v3))((__int64)v6_.v7);
 LABEL_6:
   v4 = *(_QWORD*)(a1 + 152);
   if (v4 == 0) {
@@ -186,7 +194,7 @@ LABEL_6:
   }
   ShopMenuItemSell_1704ea0(*(_QWORD*)(v4 + 32), v2);
   snd_Fade_Fade_10c830(v9, 0.0f);
-  snd_play_ff2d0((void*)(&v8), "SE_SYS_UnitChange_Left",
+  snd_play_ff2d0((void*)(&v8_.v8), "SE_SYS_UnitChange_Left",
                  "SE_SYS_UnitChange_Left", v9, 0, 65537, 0, 0.0f, 1.0f);
   snd_Fade_Destroy_Fade(v9);
   GameRoutine_1873720(a1, v2, 0);
@@ -200,7 +208,11 @@ __int64 ProcMaterialSellSelectMenu_Unknown105(__int64 a1)
   __int64 v4;
   __int64 v5;
   __int64 v6;
-  __int64 v8;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64 v8;
+    char gap8_[8];
+  } v8_;
   _BYTE v9[200];
 
   v1 = *(_QWORD*)(a1 + 152);
@@ -209,7 +221,7 @@ __int64 ProcMaterialSellSelectMenu_Unknown105(__int64 a1)
   }
   ShopMenuItemSell_1704ea0(*(_QWORD*)(v1 + 32), 0);
   snd_Fade_Fade_10c830(v9, 0.0f);
-  snd_play_ff2d0((void*)(&v8), "SE_SYS_UnitChange_Right",
+  snd_play_ff2d0((void*)(&v8_.v8), "SE_SYS_UnitChange_Right",
                  "SE_SYS_UnitChange_Right", v9, 0, 65537, 0, 0.0f, 1.0f);
   snd_Fade_Destroy_Fade(v9);
   v3 = *(_QWORD*)(a1 + 152);
@@ -270,13 +282,15 @@ __int64 ProcMaterialSellSelectMenu_Unknown109(__int64* a1)
   __int64 v39;
   __int64 v40;
   __int64 v41;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   if ((game_facility_17045b0(a1 + 133) & 1) == 0) {
     return 1;
   }
   v2 = msg_MessageManager_instance__ptr[0];
   v3 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0],
-                          "MID_Shop_Sell_TotalNum", 0);
+                          "MID_Shop_Sell_TotalNum", 0, &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox(a1 + 106, (__int64)"T_NumTitle");
@@ -284,7 +298,7 @@ __int64 ProcMaterialSellSelectMenu_Unknown109(__int64* a1)
       GameRoutine_156c5d0(v5, v4, 0);
     }
   }
-  v6 = GameRoutine_a4dbe0(*v2, "MID_Shop_Sell_TotalPrice", 0);
+  v6 = GameRoutine_a4dbe0(*v2, "MID_Shop_Sell_TotalPrice", 0, &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox(a1 + 106, (__int64)"T_CostTitle");
@@ -762,10 +776,12 @@ bool game_facility_anonymous_ProcMaterialSellSelectMenu_SortAndFilter_closure_In
   struct {
     _QWORD v7[3];
     char v8;
+    char gap19_[7];
   } v7_;
   struct {
     _QWORD v9[3];
     char v10;
+    char gap19_[7];
   } v9_;
 
   v3 = *a3;

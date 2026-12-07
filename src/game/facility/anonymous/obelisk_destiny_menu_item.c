@@ -30,7 +30,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
@@ -365,7 +365,7 @@ __int64 ObeliskDestinyMenuItem_DrawText(__int64 result)
           v49_.v67 = 8;
           v49_.v53 = -65529;
           v49_.v54 = -65528;
-          v9 = GameRoutine_a4dbe0(v8, v7, 0);
+          v9 = GameRoutine_a4dbe0(v8, v7, 0, &v49_.v49);
           if (v9 != nullptr) {
             v10 = (__int64)v9;
             v11 = ui_LayoutAccessor_FindTextBox(v2, (__int64)"T_Txt");

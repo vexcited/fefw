@@ -28,9 +28,9 @@ __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_6b7aa0(_QWORD);
+__int64 GameRoutine_6b7aa0(_QWORD, __int64*, __int64*, unsigned __int64);
 
-__int64 GameRoutine_7fb7c0(_QWORD);
+__int64 GameRoutine_7fb7c0(char**, __int64, __int64, __int64);
 
 char** GameRoutine_ad5a50(char** result, __int64, __int64, unsigned __int64);
 
@@ -39,7 +39,7 @@ _QWORD* GameRoutine_ad5bc0(_QWORD* result, __int64, __int64*, unsigned __int64);
 __int64 GameRoutine_adc400(__int64, __int64, __int64, __int64, __int64, _QWORD*,
                            __int64*, __int64);
 
-__int64 GameRoutine_adf390(_QWORD);
+__int64 GameRoutine_adf390(_QWORD, __int64, __int64, __int64);
 
 void __attribute__((noreturn)) GameRoutine_adf500(_QWORD);
 
@@ -199,7 +199,10 @@ LABEL_4:
   *(_QWORD*)(a1 + 368) = v11;
   *(_QWORD*)(a1 + 352) = v10;
 LABEL_15:
-  GameRoutine_6b7aa0(a1 + 424);
+  GameRoutine_6b7aa0(
+      a1 + 424, *(__int64**)(a2 + 424), *(__int64**)(a2 + 432),
+      0xAAAAAAAAAAAAAAABLL *
+          ((__int64)(*(_QWORD*)(a2 + 432) - *(_QWORD*)(a2 + 424)) >> 3));
   v7 = *(_QWORD**)(a2 + 320);
 LABEL_16:
   v17 = *(unsigned __int8*)(a2 + 328);
@@ -237,7 +240,9 @@ LABEL_16:
   v28 = GameRoutine_1a09c70(v27 + 2);
   result = GameRoutine_60a060(a1 + 376, v27 + 2, v28);
   if (a1 != a2) {
-    result = GameRoutine_adf390(a1 + 24);
+    result = GameRoutine_adf390(
+        a1 + 24, *(_QWORD*)(a2 + 24), *(_QWORD*)(a2 + 32),
+        (__int64)(*(_QWORD*)(a2 + 32) - *(_QWORD*)(a2 + 24)) >> 2);
     v30 = *(_QWORD*)(a1 + 80);
     v31 = *(_QWORD*)(a2 + 80);
     v32 = *(_QWORD*)(a2 + 88);
@@ -323,7 +328,9 @@ LABEL_16:
           GameRoutine_ad5bc0(
               v52 + 19, *(_QWORD*)(v53 + 152), *(__int64**)(v53 + 160),
               (__int64)(*(_QWORD*)(v53 + 160) - *(_QWORD*)(v53 + 152)) >> 4);
-          GameRoutine_7fb7c0(v52 + 25);
+          GameRoutine_7fb7c0(
+              v52 + 25, *(_QWORD*)(v53 + 200), *(_QWORD*)(v53 + 208),
+              (__int64)(*(_QWORD*)(v53 + 208) - *(_QWORD*)(v53 + 200)) >> 2);
           v52 = *(char***)(*(_QWORD*)(a1 + 264) + 24 * v49);
         }
         v54 = GameRoutine_5fba80(v52[15], v52[25]);

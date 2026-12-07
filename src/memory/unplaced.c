@@ -1012,11 +1012,12 @@ void memory_bc3dc0(__int64 a1, __int64 a2)
   __int64 v68;
   __int64 v69;
   char* v70;
-  __int64** v71;
+  // One tree of libc++ the call fills, its first node, root and size.
   struct {
+    __int64** v71;
     __int64 v72;
     __int64 v73;
-  } v72_;
+  } v71_;
 
   *(_QWORD*)(a1 + 136) = a2;
   v3 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -1222,12 +1223,12 @@ void memory_bc3dc0(__int64 a1, __int64 a2)
   }
   eft_data_Manager_LoadAsync((_QWORD*)v17);
   if (*(_QWORD*)(a1 + 120) == 0) {
-    GameRoutine_19a5400((void*)(&v71),
+    GameRoutine_19a5400((void*)(&v71_),
                         (__int64)"Contents:/Effect/EffectCulling.ebb", 0x22u);
     v23 = (_QWORD*)fw_memory_HeapManager_Allocate(*v3, 48, 16, 0);
-    v25 = v71;
-    v24 = v72_.v72;
-    v26 = v72_.v73;
+    v25 = v71_.v71;
+    v24 = v71_.v72;
+    v26 = v71_.v73;
     v22 = (__int64)v23;
     v23[1] = 0;
     v23[2] = 0;
@@ -1239,9 +1240,9 @@ void memory_bc3dc0(__int64 a1, __int64 a2)
     v23[5] = v26;
     if (v26 != 0) {
       *(_QWORD*)(v24 + 16) = v28;
-      v71 = (__int64**)&v72_.v72;
-      v72_.v72 = 0;
-      v72_.v73 = 0;
+      v71_.v71 = (__int64**)&v71_.v72;
+      v71_.v72 = 0;
+      v71_.v73 = 0;
     }
     else {
       *v27 = v28;
@@ -1259,7 +1260,7 @@ void memory_bc3dc0(__int64 a1, __int64 a2)
       LABEL_23:
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v22 + 8), 1u,
                                   memory_order_relaxed);
-        GameHr_bc8700((__int64)&v71, v72_.v72);
+        GameHr_bc8700((__int64)&v71_, v71_.v72);
         goto LABEL_24;
       }
     }
@@ -1271,7 +1272,7 @@ void memory_bc3dc0(__int64 a1, __int64 a2)
         goto LABEL_23;
       }
     }
-    GameHr_bc8700((__int64)&v71, v72_.v72);
+    GameHr_bc8700((__int64)&v71_, v71_.v72);
     goto LABEL_28;
   }
   v22 = *(_QWORD*)(a1 + 128);

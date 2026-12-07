@@ -24,19 +24,23 @@ __int64 game_facility_anonymous_14655a0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
-  __int64* v5;
-  __int64 v6;
-  char v7;
-  __int64 v8;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64* v5;
+    __int64 v6;
+    char v7;
+    char gap17_[3];
+    __int64 v8;
+  } v5_;
 
-  v7 = 0;
-  v8 = 0;
+  v5_.v7 = 0;
+  v5_.v8 = 0;
   {
-    v5 = GameData_21313a0[0] + 2;
-    __asm__ volatile("" ::"r"(v5));
+    v5_.v5 = GameData_21313a0[0] + 2;
+    __asm__ volatile("" ::"r"(v5_.v5));
   }
-  v6 = 0;
-  game_facility_SortiePlanVolunteerArgs_Clear((__int64*)&v5);
+  v5_.v6 = 0;
+  game_facility_SortiePlanVolunteerArgs_Clear((__int64*)&v5_.v5);
   {
     v2 = *(unsigned int*)(GameData_21f3ff8 + 8);
     __asm__ volatile("" ::"r"(v2));
@@ -48,8 +52,8 @@ __int64 game_facility_anonymous_14655a0(__int64 a1)
     v3 = *(_QWORD*)(*(_QWORD*)(GameData_21ca080 + 64) + 8 * v2);
     __asm__ volatile("" ::"r"(v3));
   }
-  v6 = v3;
-  return GameRoutine_1466080(a1 + 16, (__int64)&v5);
+  v5_.v6 = v3;
+  return GameRoutine_1466080(a1 + 16, (__int64)&v5_.v5);
 }
 
 void game_facility_anonymous_196c3c0(__int64 a1, int a2)

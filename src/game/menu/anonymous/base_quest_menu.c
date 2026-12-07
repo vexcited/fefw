@@ -21,9 +21,11 @@ void BaseQuestMenu_Unknown85(__int64 a1)
   long double v3;
   __int64 v4;
   __int64 v5;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 v6;
     __int64 v7;
+    char gap16_[184];
   } v6_;
 
   snd_Fade_Fade_10c830(&v6_.v6, 0.0);

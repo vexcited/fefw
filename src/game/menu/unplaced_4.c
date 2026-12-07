@@ -19,7 +19,7 @@ __int64 GameManager_a22bd0();
 __int64 GameRoutine_155da20(__int64 result, float);
 __int64 GameRoutine_159dda0(__int64, char, char);
 __int64 GameRoutine_1631660(__int64 result, char, char);
-__int64 GameRoutine_2b0();
+__int64 GameRoutine_2b0(__int64, __int64, __int64);
 __int64 LayoutAccessor_155cda0(__int64 result, const char*, const char*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Util_1586140(__int64*, __int64*);
@@ -531,6 +531,10 @@ __attribute__((swiftcall)) void game_menu_16cccb0(PSEUDO_X8 x8_, _QWORD* a1,
                                                   _QWORD** a2, _BYTE** a3,
                                                   __int64 a4);
 __int64 game_menu_16e7af0(__int64* a1);
+extern _UNKNOWN * GameData_1f50948;
+__int64 GameRoutine_166eba0();
+__int64 GameRoutine_166ec90();
+__int64 GameRoutine_67e7e0();
 
 _QWORD* game_menu_162e6a0(_QWORD* result)
 {
@@ -662,6 +666,7 @@ _QWORD* game_menu_162e6a0(_QWORD* result)
   } v121_;
   _QWORD v123[2];
   _QWORD v124[2];
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v125[2];
     _BYTE v126[12];
@@ -673,6 +678,7 @@ _QWORD* game_menu_162e6a0(_QWORD* result)
     __int64 v131;
     __int64 v132;
     __int64 v133;
+    char gap80_[120];
   } v125_;
 
   v19 = COERCE_AS(__typeof__(v19),
@@ -2230,7 +2236,8 @@ __int64 game_menu_166ed90()
     v5 = 56;
   }
   nn_mem_StandardAllocator_Free(*v0 + v5, (__int64)v1);
-  GameRoutine_2b0();
+  GameRoutine_2b0((__int64)GameRoutine_67e7e0, (__int64)&GameData_225d708,
+                  (__int64)&GameData_1f50948);
   v6 = *v0;
   GameData_225d720 = 0;
   GameData_225d728 = (__int64)"MID_Config_Graphics";
@@ -2983,7 +2990,7 @@ __int64 game_menu_166ed90()
     v140 = 56;
   }
   nn_mem_StandardAllocator_Free(*v0 + v140, (__int64)v188_.v195);
-  GameRoutine_2b0();
+  GameRoutine_2b0((__int64)GameRoutine_166eba0, 0, (__int64)&GameData_1f50948);
   v141 = *v0;
   GameData_225e280 = 1;
   GameData_225e281 = 0;
@@ -3254,7 +3261,8 @@ LABEL_59:
     v184 = 56;
   }
   nn_mem_StandardAllocator_Free(*v0 + v184, v166);
-  return GameRoutine_2b0();
+  return GameRoutine_2b0((__int64)GameRoutine_166ec90, 0,
+                         (__int64)&GameData_1f50948);
 }
 
 __int64 game_menu_16a0820(__int64 a1, char a2)

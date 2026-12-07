@@ -199,9 +199,9 @@ __int64 opus_silk_4be00(__int64 a1, int* a2, __int64 a3, int a4)
   LODWORD(f_.v170) = a4;
   f_.v160 = a3;
   v8 = 4LL * (v5 + (int)v4);
-  v9 = (char*)&f_.v157 - ((v8 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v9 = (char*)__builtin_alloca((v8 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   v10 = 2 * v4;
-  v11 = (char*)&f_.v157 - ((2 * v4 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v11 = (char*)__builtin_alloca((2 * v4 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   v12 = (unsigned int)(*(int*)(a1 + 4272) >> 6);
   f_.v172[0] = *(int*)(a1 + 4268) >> 6;
   f_.v172[1] = v12;
@@ -335,8 +335,7 @@ __int64 opus_silk_4be00(__int64 a1, int* a2, __int64 a3, int a4)
   else {
     v46 = v45;
   }
-  result =
-      memset_plt((__int64)&f_.v157 - ((v8 + 15) & 0xFFFFFFFFFFFFFFF0LL), 0, v8);
+  result = memset_plt((__int64)v9, 0, v8);
   v48 = *(int*)(a1 + 2336);
   v49 = f_.v162;
   v50 = *(int*)(a1 + 2340) + (__int64)v34;

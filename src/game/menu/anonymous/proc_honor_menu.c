@@ -1,12 +1,14 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_162aea0(_QWORD, _QWORD);
 __int64 GameRoutine_887920(_QWORD, _QWORD);
 __int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GuideBaseMenu_Unknown139(void);
+__int64 GuideBaseMenu_Unknown139(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -25,8 +27,8 @@ __int64 ProcHonorMenu_Unknown93(__int64 result);
 __int64 ProcHonorMenu_Unknown139(_BYTE* a1, __int64* a2);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void ProcHonorMenu_Unknown85(__int64 a1);
@@ -37,13 +39,16 @@ void ProcHonorMenu_Unknown85(__int64 a1)
   char* v3;
   __int64 v4;
   __int64 v5;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v1 = "MID_SysMenu_Honor";
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v1 = "MID_SysMenu_Honor_Part3";
   }
-  v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v1, 0);
+  v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
+                               &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),
@@ -86,7 +91,7 @@ __int64 ProcHonorMenu_Unknown139(_BYTE* a1, __int64* a2)
   unsigned __int64 v17;
   __int64 v18;
 
-  result = GuideBaseMenu_Unknown139();
+  result = GuideBaseMenu_Unknown139((__int64)a1, (__int64)a2);
   if (a1[1068] == 1) {
     result = (*(__int64 (**)(_BYTE*))(*(_QWORD*)a1 + 192LL))(a1);
     v5 = a2[1];

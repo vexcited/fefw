@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 Alignment_56b600(void);
 __int64 GameManager_a2af90(void);
 __int64 GameRoutine_14a1520(_QWORD, _QWORD);
@@ -13,7 +15,7 @@ __int64 GameRoutine_91b950(_QWORD);
 __int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
-__int64 game_menu_GameMenuItem_PlayIdleAnimation(void);
+__int64 game_menu_GameMenuItem_PlayIdleAnimation(__int64);
 __int64 game_util_Format(const char*, ...);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 strlen(_QWORD);
@@ -42,8 +44,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
@@ -60,7 +62,9 @@ __int64 TitleMenuItem_169ebd0(_QWORD* a1)
   char* v8;
   __int64 v9;
   __int64 v10;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   result = (*(__int64 (**)(_QWORD*))(*a1 + 576LL))(a1);
   if ((result & 1) == 0) {
     v3 = a1[1];
@@ -73,7 +77,8 @@ __int64 TitleMenuItem_169ebd0(_QWORD* a1)
       v7 = (_BYTE*)v6;
       ui_LayoutAccessor_SetPaneVisible_alt1(v3 + 848, (__int64)"T_Annotation",
                                             1);
-      v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v7, 0);
+      v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v7, 0,
+                                   &tag_);
       if (v8 != nullptr) {
         v9 = (__int64)v8;
         v10 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(v3 + 848),
@@ -102,26 +107,29 @@ __int64 TitleMenuItem_169ed70(__int64 a1)
   __int64 v3;
   __int64 result;
   __int64 v5;
-  __int64 v6;
-  __int64 v7;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v6;
+    __int64 v7;
+  } v6_;
 
-  game_menu_GameMenuItem_PlayIdleAnimation();
+  game_menu_GameMenuItem_PlayIdleAnimation(a1);
   v2 = *(_QWORD*)(a1 + 88);
   v3 = *(_QWORD*)(a1 + 96);
   if (v3 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
                               memory_order_relaxed);
-    v7 = v3;
+    v6_.v7 = v3;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
                               memory_order_relaxed);
   }
   else {
-    v7 = 0;
+    v6_.v7 = 0;
   }
-  v6 = v2;
-  result = GameRoutine_14a1520(&v6, 1);
-  v5 = v7;
-  if (v7 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
+  v6_.v6 = v2;
+  result = GameRoutine_14a1520(&v6_.v6, 1);
+  v5 = v6_.v7;
+  if (v6_.v7 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v6_.v7 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
     result = std___1___shared_weak_count___release_weak(v5);

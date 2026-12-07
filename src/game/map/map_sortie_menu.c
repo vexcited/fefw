@@ -3,8 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 Alignment_56b600(void);
-__int64 ControlCreator_13633c0(void);
+__int64 Alignment_56b600(__int64);
+__int64 ControlCreator_13633c0(__int64);
+__int64 ControlCreator_13633c0_alt2(__int64) __asm__("ControlCreator_13633c0");
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
@@ -119,8 +120,10 @@ __int64 game_map_MapSortieMenu_CreateBattleStartDialog(__int64 a1, __int64 a2)
   __int64 v6;
   __int64 v7;
   __int64 v8;
-  _QWORD v10[4];
-  _QWORD* v11;
+  struct {
+    _QWORD v10[4];
+    _QWORD* v11;
+  } v10_;
   const char* v12;
   __int64 (*v13[4])();
   __int64 (**v14)();
@@ -136,19 +139,19 @@ __int64 game_map_MapSortieMenu_CreateBattleStartDialog(__int64 a1, __int64 a2)
     v12 = "MID_Menu_StartBattle_Confirm";
     v13[0] = (__int64 (*)())GameData_1fa5b00;
     v14 = v13;
-    v10[0] = GameData_1fa5b00;
-    v11 = v10;
-    v2 = MapSortieMenu_871860_alt1(a1, &v12, v15, v13, v10);
-    if (v11 == v10) {
+    v10_.v10[0] = GameData_1fa5b00;
+    v10_.v11 = v10_.v10;
+    v2 = MapSortieMenu_871860_alt1(a1, &v12, v15, v13, v10_.v10);
+    if (v10_.v11 == v10_.v10) {
       v5 = 32;
     }
     else {
-      if (v11 == nullptr) {
+      if (v10_.v11 == nullptr) {
         goto LABEL_12;
       }
       v5 = 40;
     }
-    (*(void (**)(__int64))(*v11 + v5))((__int64)v11);
+    (*(void (**)(__int64))(*v10_.v11 + v5))((__int64)v10_.v11);
   LABEL_12:
     v3 = v14;
     if (v14 != v13) {
@@ -158,12 +161,12 @@ __int64 game_map_MapSortieMenu_CreateBattleStartDialog(__int64 a1, __int64 a2)
     v4 = 32;
     goto LABEL_14;
   }
-  v10[0] = "MID_Menu_StartBattle_Confirm";
+  v10_.v10[0] = "MID_Menu_StartBattle_Confirm";
   v16 = v15;
   v14 = v13;
   v15[0] = (__int64 (*)())GameData_1fa5b00;
   v13[0] = (__int64 (*)())GameData_1fa5b00;
-  v2 = MapSortieMenu_871860_alt1(a1, v10, a2, v15, v13);
+  v2 = MapSortieMenu_871860_alt1(a1, v10_.v10, a2, v15, v13);
   v3 = v14;
   if (v14 == v13) {
     goto LABEL_13;
@@ -855,6 +858,8 @@ __int64 MapSortieMenu_8728a0(__int64 a1)
   __int64 v15;
   __int64 result;
   __int64 v17;
+  __int64 v18;
+  __int64 v19;
 
   v2 = (__int64*)(a1 + 848);
   v3 = GameData_212ce90[0];
@@ -866,15 +871,16 @@ __int64 MapSortieMenu_8728a0(__int64 a1)
       GameRoutine_156c5d0(v6, v5, 0);
     }
   }
-  if (ui_LayoutAccessor_FindAlignment(v2, "A_Win") != 0) {
-    Alignment_56b600();
+  v18 = ui_LayoutAccessor_FindAlignment(v2, "A_Win");
+  if (v18 != 0) {
+    Alignment_56b600(v18);
     v7 = *(_QWORD*)(a1 + 856);
     if (v7 != 0) {
       v8 = std___1___shared_weak_count_lock(v7);
       if (v8 != 0) {
         v9 = v8;
         if (*v2 != 0) {
-          ControlCreator_13633c0();
+          ControlCreator_13633c0_alt2(*v2);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -892,15 +898,16 @@ __int64 MapSortieMenu_8728a0(__int64 a1)
       GameRoutine_156c5d0(v12, v11, 0);
     }
   }
-  if (ui_LayoutAccessor_FindAlignment(v2, "A_Lose") != 0) {
-    Alignment_56b600();
+  v19 = ui_LayoutAccessor_FindAlignment(v2, "A_Lose");
+  if (v19 != 0) {
+    Alignment_56b600(v19);
     v13 = *(_QWORD*)(a1 + 856);
     if (v13 != 0) {
       v14 = std___1___shared_weak_count_lock(v13);
       if (v14 != 0) {
         v15 = v14;
         if (*v2 != 0) {
-          ControlCreator_13633c0();
+          ControlCreator_13633c0_alt2(*v2);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v15 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -912,7 +919,7 @@ __int64 MapSortieMenu_8728a0(__int64 a1)
   }
   result = ui_LayoutAccessor_FindAlignment(v2, "A_Rule");
   if (result != 0) {
-    Alignment_56b600();
+    Alignment_56b600(result);
     result = *(_QWORD*)(a1 + 856);
     if (result != 0) {
       result = std___1___shared_weak_count_lock(result);
@@ -920,7 +927,7 @@ __int64 MapSortieMenu_8728a0(__int64 a1)
         v17 = result;
         result = *v2;
         if (*v2 != 0) {
-          result = ControlCreator_13633c0();
+          result = ControlCreator_13633c0(result);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v17 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1302,21 +1309,24 @@ __int64 MapSortieMenu_Unknown112(__int64 a1)
 {
   __int64 v1;
   __int64 v2;
-  _BYTE v4[32];
-  _BYTE* v5;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    _BYTE v4[32];
+    _BYTE* v5;
+  } v4_;
 
-  v5 = nullptr;
-  v1 = GameRoutine_871660(a1, (__int64)v4);
-  if (v5 == v4) {
+  v4_.v5 = nullptr;
+  v1 = GameRoutine_871660(a1, (__int64)v4_.v4);
+  if (v4_.v5 == v4_.v4) {
     v2 = 32;
   }
   else {
-    if (v5 == nullptr) {
+    if (v4_.v5 == nullptr) {
       goto LABEL_6;
     }
     v2 = 40;
   }
-  (*(void (**)(void*))(*(_QWORD*)v5 + v2))((void*)v5);
+  (*(void (**)(void*))(*(_QWORD*)v4_.v5 + v2))((void*)v4_.v5);
 
 LABEL_6:
   if (v1 != 0) {

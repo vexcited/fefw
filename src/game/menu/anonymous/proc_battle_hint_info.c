@@ -1,9 +1,10 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 BasicMenuCursor_16e0e00(void);
+__int64 BasicMenuCursor_16e0e00(_QWORD*);
 __int64 GameRoutine_1593d90(_QWORD, _QWORD);
 __int64 GameRoutine_159a5c0(_QWORD, _QWORD);
 __int64 GameRoutine_163c120(_QWORD, _QWORD);
@@ -79,8 +80,8 @@ __int64 game_menu_PageTab_SetupLabel_alt1(
     unsigned int) __asm__("game_menu_PageTab_SetupLabel");
 __int64 game_menu_anonymous_ProcBattleHintInfo_OnBuild(__int64 a1);
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 __attribute__((swiftcall)) void
@@ -100,8 +101,8 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
 bool GameHr_6b3be0(const char*, const char*);
 bool GameRoutine_6bebe0(_QWORD*);
-char* GameRoutine_a4dbe0_alt2(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 extern __int64* GameData_212c770[3];
 extern __int64* GameData_212ce40;
 extern __int64* GameData_212ce58;
@@ -498,7 +499,7 @@ __int64 ProcBattleHintInfo_Unknown106(__int64 a1, char a2)
 __int64 ProcBattleHintInfo_Unknown114(__int64 a1)
 {
   if (*(_DWORD*)(a1 + 1224) != 0) {
-    return BasicMenuCursor_16e0e00();
+    return BasicMenuCursor_16e0e00((_QWORD*)a1);
   }
   GameRoutine_163c120(a1, 1);
   return 11;
@@ -895,7 +896,8 @@ LABEL_13:
       v33_.v51 = 8;
       v33_.v37 = -65529;
       v33_.v38 = -65528;
-      v10 = GameRoutine_a4dbe0_alt2(v9, "MID_BattleHintMenu_MainBattle", 0);
+      v10 = GameRoutine_a4dbe0_alt2(v9, "MID_BattleHintMenu_MainBattle", 0,
+                                    &v33_.v33);
       if (v10 == nullptr) {
         goto LABEL_28;
       }
@@ -1052,7 +1054,9 @@ unsigned __int64 ProcBattleHintInfo_16a64c0(unsigned __int64 result, __int64 a2)
   __int64 v14;
   __int64 v15;
   __int64 v16;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = *(_DWORD*)(a2 + 64);
   v3 = (_QWORD*)result;
   if (v2 != 2) {
@@ -1077,7 +1081,7 @@ unsigned __int64 ProcBattleHintInfo_16a64c0(unsigned __int64 result, __int64 a2)
         return result;
       }
       v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                   "MID_BattleHintMenu_MainBattle", 0);
+                                   "MID_BattleHintMenu_MainBattle", 0, &tag_);
       v5 = (__int64)v4;
     }
     result = strlen_alt1(v4);
@@ -1119,7 +1123,8 @@ unsigned __int64 ProcBattleHintInfo_16a64c0(unsigned __int64 result, __int64 a2)
     v9 = (_BYTE*)(a2 + 41);
   }
   if (v9 != nullptr && *v9 != 0) {
-    v10 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v9, 0);
+    v10 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v9, 0,
+                                  &tag_);
   }
   else {
     v10 = *msg_MessageManager_empty_text__ptr;

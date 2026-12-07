@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -8,7 +9,7 @@ __int64 Element_1888840(__int64);
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameRoutine_188c4a0(_QWORD, _QWORD);
-__int64 GameRoutine_18ae5e0(void);
+__int64 GameRoutine_18ae5e0(__int64, float*);
 __int64 GameRoutine_576600(_QWORD);
 __int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Registration_a4da40(_QWORD);
@@ -54,12 +55,12 @@ _QWORD* MenuItem_188c220_alt1(_QWORD* a1,
                               _QWORD* a2) __asm__("MenuItem_188c220");
 _QWORD* MenuItem_188c270_alt1(_QWORD* result, __int64 a2,
                               int* a3) __asm__("MenuItem_188c270");
-__int64 MenuItem_188c2d0();
+__int64 MenuItem_188c2d0(__int64 a1, __int64 a2);
 __int64 MenuItem_188d320_alt1(__int64* a1) __asm__("MenuItem_188d320");
 __int64 Registration_a4da40_alt1(__int64,
                                  __int64) __asm__("Registration_a4da40");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
@@ -645,7 +646,9 @@ __int64 MenuItem_188bf10(__int64 a1, _BYTE* a2)
   __int64 v6;
   char v7;
   char* v8;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   if (*(_QWORD*)(a1 + 1032) != 0) {
     v4 = msg_MessageManager_instance__ptr[0];
     v5 = Registration_a4da40_alt1(*msg_MessageManager_instance__ptr[0],
@@ -653,7 +656,7 @@ __int64 MenuItem_188bf10(__int64 a1, _BYTE* a2)
     v6 = *(_QWORD*)(a1 + 1032);
     v7 = v5;
     if ((v5 & 1) != 0) {
-      v8 = GameRoutine_a4dbe0_alt1(*v4, a2, 0);
+      v8 = GameRoutine_a4dbe0_alt1(*v4, a2, 0, &tag_);
     }
     else {
       v8 = &GameData_1a9f09e;
@@ -793,13 +796,13 @@ void MenuItem_188c270(__int64 a1, __int64 a2, int* a3)
   }
 }
 
-__int64 MenuItem_188c2d0()
+__int64 MenuItem_188c2d0(__int64 a1, __int64 a2)
 {
   __int64 result;
 
   result = GameData_21f1e08;
   if (GameData_21f1e08 != 0 && *(_QWORD*)(GameData_21f1e08 + 152) != 0) {
-    return GameRoutine_18ae5e0();
+    return GameRoutine_18ae5e0(GameData_21f1e08, (float*)a2);
   }
   return result;
 }

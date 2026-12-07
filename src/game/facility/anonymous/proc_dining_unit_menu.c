@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -17,8 +18,8 @@ __int64
 ProcDiningUnitMenu_Unknown6_alt1() __asm__("ProcDiningUnitMenu_Unknown6");
 __int64 game_facility_anonymous_ProcDiningUnitMenu_CreateBind_closure_Invoke(
     __int64 a1, __int64* a2);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 char* ProcDiningUnitMenu_Unknown160();
 char* ProcDiningUnitMenu_Unknown6();
@@ -185,19 +186,25 @@ LABEL_30:
 char* ProcDiningUnitMenu_Unknown160()
 {
   __int64* v0;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 3u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0);
+  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
+                                 &tag_);
 }
 
 char* ProcDiningUnitMenu_Unknown6()
 {
   __int64* v0;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 3u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0);
+  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
+                                 &tag_);
 }
 
 __int64 game_facility_anonymous_ProcDiningUnitMenu_CreateBind_closure_Invoke(

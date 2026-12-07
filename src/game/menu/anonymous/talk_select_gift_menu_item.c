@@ -36,12 +36,18 @@ __int64 game_menu_anonymous_TalkSelectGiftMenuItem_ACall(__int64 a1)
   __int64 v13;
   unsigned int v14;
   unsigned int v15;
-  _QWORD v17[4];
-  _QWORD* v18;
-  _QWORD v19[4];
-  _QWORD* v20;
-  _QWORD v21[4];
-  _QWORD* v22;
+  struct {
+    _QWORD v17[4];
+    _QWORD* v18;
+  } v17_;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
+  struct {
+    _QWORD v21[4];
+    _QWORD* v22;
+  } v21_;
   const char* v23;
 
   v1 = *(_QWORD*)(a1 + 8);
@@ -68,44 +74,44 @@ __int64 game_menu_anonymous_TalkSelectGiftMenuItem_ACall(__int64 a1)
   v8 = GameData_212c878[0];
   v9 = GameRoutine_6ed030(
       *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v7));
-  v21[0] = GameData_1fe9888;
-  v21[1] = a1;
-  v20 = v19;
-  v18 = v17;
-  v22 = v21;
-  v19[0] = GameData_1fe9908;
-  v17[0] = GameData_1fe9908;
-  v10 = GameRoutine_e92660(v3, &v23, v9, v21, v19, v17);
-  if (v18 == v17) {
+  v21_.v21[0] = GameData_1fe9888;
+  v21_.v21[1] = a1;
+  v19_.v20 = v19_.v19;
+  v17_.v18 = v17_.v17;
+  v21_.v22 = v21_.v21;
+  v19_.v19[0] = GameData_1fe9908;
+  v17_.v17[0] = GameData_1fe9908;
+  v10 = GameRoutine_e92660(v3, &v23, v9, v21_.v21, v19_.v19, v17_.v17);
+  if (v17_.v18 == v17_.v17) {
     v11 = 32;
   }
   else {
-    if (v18 == nullptr) {
+    if (v17_.v18 == nullptr) {
       goto LABEL_12;
     }
     v11 = 40;
   }
-  (*(void (**)(__int64))(*v18 + v11))((__int64)v18);
+  (*(void (**)(__int64))(*v17_.v18 + v11))((__int64)v17_.v18);
 LABEL_12:
-  if (v20 == v19) {
+  if (v19_.v20 == v19_.v19) {
     v12 = 32;
   }
   else {
-    if (v20 == nullptr) {
+    if (v19_.v20 == nullptr) {
       goto LABEL_17;
     }
     v12 = 40;
   }
-  (*(void (**)(__int64))(*v20 + v12))((__int64)v20);
+  (*(void (**)(__int64))(*v19_.v20 + v12))((__int64)v19_.v20);
 LABEL_17:
-  if (v22 == v21) {
+  if (v21_.v22 == v21_.v21) {
     v13 = 32;
     goto LABEL_21;
   }
-  if (v22 != nullptr) {
+  if (v21_.v22 != nullptr) {
     v13 = 40;
   LABEL_21:
-    (*(void (**)(__int64))(*v22 + v13))((__int64)v22);
+    (*(void (**)(__int64))(*v21_.v22 + v13))((__int64)v21_.v22);
   }
   v14 = *(_DWORD*)(a1 + 40);
   if ((v14 & 0x80000000) != 0 ||

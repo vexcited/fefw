@@ -72,23 +72,25 @@ __int64 game_map_anonymous_ProcMapSeqResult_Reliance(__int64 a1)
   __int64 v11;
   __int64 v12;
   bool v13;
-  _QWORD v14[4];
-  _QWORD* v15;
+  struct {
+    _QWORD v14[4];
+    _QWORD* v15;
+  } v14_;
 
-  v14[0] = GameData_1faa4e0;
-  v14[1] = a1;
-  v15 = v14;
+  v14_.v14[0] = GameData_1faa4e0;
+  v14_.v14[1] = a1;
+  v14_.v15 = v14_.v14;
   game_GameReliance_Impl_EachScore(
-      *(_QWORD*)(game_GameModeData_instance_ + 128), 1, v14);
-  result = (__int64)v15;
-  if (v15 == v14) {
+      *(_QWORD*)(game_GameModeData_instance_ + 128), 1, v14_.v14);
+  result = (__int64)v14_.v15;
+  if (v14_.v15 == v14_.v14) {
     v3 = 32;
     goto LABEL_5;
   }
-  if (v15 != nullptr) {
+  if (v14_.v15 != nullptr) {
     v3 = 40;
   LABEL_5:
-    result = (*(__int64 (**)(__int64))(*v15 + v3))((__int64)v15);
+    result = (*(__int64 (**)(__int64))(*v14_.v15 + v3))((__int64)v14_.v15);
   }
   v5 = *(_QWORD*)(a1 + 176);
   v4 = *(_QWORD*)(a1 + 184);

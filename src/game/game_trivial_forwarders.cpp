@@ -1046,6 +1046,9 @@ template <typename T>
   At<Method>(At<U64>(object, 0), 0x8)(object);
 }
 
+[[gnu::visibility("hidden")]] void GameStub_b48100(U64, U64) {
+}
+
 [[gnu::visibility("hidden")]] void GameStub_b481e0(U64, U64 out) {
   At<U16>(out, 0x6) = 21;
 }

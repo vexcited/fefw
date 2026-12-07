@@ -90,8 +90,8 @@ __int64 ui_LayoutAccessor_IsPaneVisible_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_IsPaneVisible");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt2(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 float LayoutAccessor_155d940_alt1(__int64*) __asm__("LayoutAccessor_155d940");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
@@ -263,7 +263,7 @@ LABEL_28:
   *((_QWORD*)&v27_.v29 + 1) = 0xFFFF0006FFFF0005LL;
   v27_.v43 = 8;
   v27_.v30 = 0xFFFF0008FFFF0007LL;
-  v20 = GameRoutine_a4dbe0_alt1(v19, v18, 0);
+  v20 = GameRoutine_a4dbe0_alt1(v19, v18, 0, &v27_.v27);
   if (v20 != nullptr) {
     v21 = (__int64)v20;
     v22 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 168),

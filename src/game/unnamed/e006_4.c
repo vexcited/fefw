@@ -70,20 +70,23 @@ void GameHr_10c0490(__int64 a1, __int64 a2)
   __int64 v13;
   __int64 v14;
   unsigned int v15;
-  int v16;
-  __int16 v17;
-  char v18;
-  __int64 v19;
-  __int64 v20;
-  int v21;
-  char v22;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    int v16;
+    __int16 v17;
+    char v18;
+    __int64 v19;
+    __int64 v20;
+    int v21;
+    char v22;
+  } v16_;
 
   v2 = *(_QWORD*)(a1 + 8);
-  v19 = 0;
-  v20 = 0;
-  v18 = 0;
+  v16_.v19 = 0;
+  v16_.v20 = 0;
+  v16_.v18 = 0;
   v3 = *(_QWORD*)(v2 + 16);
-  v21 = a2;
+  v16_.v21 = a2;
   if ((*(_QWORD*)(v3 + 384) & 0x10LL) != 0) {
     v4 = &GameData_1aa1728;
   }
@@ -91,9 +94,9 @@ void GameHr_10c0490(__int64 a1, __int64 a2)
     v4 = &GameData_1abbaec;
   }
   v5 = *(_DWORD*)v4;
-  v17 = v4[2];
-  v16 = v5;
-  v22 = BYTE4(a2);
+  v16_.v17 = v4[2];
+  v16_.v16 = v5;
+  v16_.v22 = BYTE4(a2);
   if (*(_BYTE*)(v2 + 145) == 1) {
     v6 = *(_QWORD*)(v2 + 232);
     if (v6 != 0) {
@@ -116,7 +119,7 @@ void GameHr_10c0490(__int64 a1, __int64 a2)
                 std___1___shared_weak_count___release_weak(v13);
               }
             }
-            v15 = GameRoutine_10adb80_alt1((_DWORD*)(v14 + 1432), &v16);
+            v15 = GameRoutine_10adb80_alt1((_DWORD*)(v14 + 1432), &v16_.v16);
             if ((v15 & 0x80000000) == 0) {
               CharacterFacialController_10b2280(v7, v15, v9);
             }
@@ -145,20 +148,23 @@ __int64 GameHr_10c05f0(__int64 result)
   __int64 v15;
   __int64 v16;
   __int64 v17;
-  int v18;
-  __int16 v19;
-  char v20;
-  __int64 v21;
-  __int64 v22;
-  int v23;
-  char v24;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    int v18;
+    __int16 v19;
+    char v20;
+    __int64 v21;
+    __int64 v22;
+    int v23;
+    char v24;
+  } v18_;
 
   v1 = *(_QWORD*)(result + 8);
-  v21 = 0;
-  v22 = 0;
-  v20 = 0;
+  v18_.v21 = 0;
+  v18_.v22 = 0;
+  v18_.v20 = 0;
   v2 = *(_QWORD*)(v1 + 16);
-  v23 = 0;
+  v18_.v23 = 0;
   if ((*(_QWORD*)(v2 + 384) & 0x10LL) != 0) {
     v3 = &GameData_1aa1728;
   }
@@ -166,9 +172,9 @@ __int64 GameHr_10c05f0(__int64 result)
     v3 = &GameData_1abbaec;
   }
   v4 = *(_DWORD*)v3;
-  v19 = v3[2];
-  v18 = v4;
-  v24 = 1;
+  v18_.v19 = v3[2];
+  v18_.v18 = v4;
+  v18_.v24 = 1;
   if (*(_BYTE*)(v1 + 145) == 1) {
     v5 = *(_QWORD*)(v1 + 232);
     if (v5 != 0) {
@@ -191,7 +197,7 @@ __int64 GameHr_10c05f0(__int64 result)
                 std___1___shared_weak_count___release_weak(v11);
               }
             }
-            v14 = GameRoutine_10adb80_alt1((_DWORD*)(v12 + 1432), &v18);
+            v14 = GameRoutine_10adb80_alt1((_DWORD*)(v12 + 1432), &v18_.v18);
             result = v13;
             if ((v14 & 0x80000000) == 0) {
               CharacterFacialController_10b2280(v6, v14, 0x0.0p+0f);

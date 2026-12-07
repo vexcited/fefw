@@ -68,11 +68,13 @@ void game_menu_anonymous_ProcTalkSelectQuestMenu_OnBuild(__int64 a1)
     unsigned int** v29;
     unsigned __int64 v30;
   } v28_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 (**v31)();
     __int64 v32;
     char gap48_[16];
     __int64 (***v33)();
+    char gap40_[160];
   } v31_;
 
   BaseQuestMenu_Unknown85(a1);

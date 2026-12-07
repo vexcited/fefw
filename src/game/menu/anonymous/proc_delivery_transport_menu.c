@@ -630,15 +630,17 @@ __int64 game_menu_anonymous_ProcDeliveryTransportMenu_AddItemList(__int64 a1,
   unsigned int v28;
   unsigned int v29;
   unsigned int v30;
-  _QWORD v31[4];
-  _QWORD* v32;
+  struct {
+    _QWORD v31[4];
+    _QWORD* v32;
+  } v31_;
 
-  v31[2] = a2;
+  v31_.v31[2] = a2;
   v4 = a2;
-  v31[0] = GameData_20b0b70;
-  v31[1] = a1;
-  v5 = v31;
-  v32 = v31;
+  v31_.v31[0] = GameData_20b0b70;
+  v31_.v31[1] = a1;
+  v5 = v31_.v31;
+  v31_.v32 = v31_.v31;
   v6 = *(_QWORD*)(*(_QWORD*)game_TransporterConst_List_instance__ptr[0] + 8LL);
   v7 = *(unsigned int*)(v6 + 80);
   if ((int)v7 < 1) {
@@ -649,28 +651,28 @@ __int64 game_menu_anonymous_ProcDeliveryTransportMenu_AddItemList(__int64 a1,
   do {
     a2 = *(_QWORD*)(v6 + 8) + v8;
     if (*(_WORD*)(a2 + 2) != 0) {
-      if (v32 == nullptr) {
+      if (v31_.v32 == nullptr) {
         GameRoutine_60a310(0, a2, a3);
       }
-      (*(void (**)(_QWORD*))(*v32 + 48LL))(v32);
+      (*(void (**)(_QWORD*))(*v31_.v32 + 48LL))(v31_.v32);
     }
     v8 += 12;
   } while (v9 != v8);
-  v5 = v32;
-  if (v32 == v31) {
+  v5 = v31_.v32;
+  if (v31_.v32 == v31_.v31) {
   LABEL_11:
     v10 = 32;
   }
   else {
-    if (v32 == nullptr) {
+    if (v31_.v32 == nullptr) {
       goto LABEL_13;
     }
     v10 = 40;
   }
   (*(void (**)(_QWORD*, __int64, __int64))(*v5 + v10))(v5, a2, a3);
 LABEL_13:
-  LODWORD(v31[0]) = 17;
-  result = game_UnitPool_GetFirst(v31);
+  LODWORD(v31_.v31[0]) = 17;
+  result = game_UnitPool_GetFirst(v31_.v31);
   if (result != 0) {
     v12 = *(_QWORD*)(result + 432);
     v13 = (_WORD*)result;

@@ -469,7 +469,7 @@ LABEL_49:
   v44 = *(_DWORD*)(v13 + 4556);
   v230_.v242 = v43 * 10 * v21;
   v45 = 2LL * (v230_.v242 * v44 / (1000 * v43));
-  v46 = (char*)&v230_.v230 - ((v45 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v46 = (char*)__builtin_alloca((v45 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   v47 = result;
   memset_plt((__int64)v46, 0, v45);
   v48 = 0;

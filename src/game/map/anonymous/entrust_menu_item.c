@@ -41,19 +41,22 @@ __int64 EntrustMenuItem_Unknown25(__int64 a1)
   __int64 v6;
   __int64 v7;
   __int64 v8;
-  __int64 v10;
-  int v11;
-  __int64 v12;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v10;
+    int v11;
+    __int64 v12;
+  } v10_;
 
   v1 = *(_QWORD*)(a1 + 8);
-  v10 = a1;
-  v12 = 0;
+  v10_.v10 = a1;
+  v10_.v12 = 0;
   v2 = *(_QWORD*)(v1 + 152);
-  v11 = 1;
+  v10_.v11 = 1;
   if (v2 != 0) {
     v1 = v2;
   }
-  v3 = (_QWORD*)GameRoutine_16eb960_alt1(v1, &v10);
+  v3 = (_QWORD*)GameRoutine_16eb960_alt1(v1, &v10_.v10);
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 160, 16, 0);

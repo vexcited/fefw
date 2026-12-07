@@ -6,9 +6,7 @@
 
 __int64 GameRoutine_5fb240(__int64 result);
 __int64 GameRoutine_603fb0(_QWORD, _QWORD);
-__int64 GameRoutine_604160(_QWORD, _QWORD);
-__int64 GameRoutine_604160_alt1(__int64, __int64*,
-                                char*) __asm__("GameRoutine_604160");
+__int64 GameRoutine_604160(__int64, __int64*, char*);
 __int64 GameRoutine_604da0(_QWORD, _QWORD);
 __int64 nn_util_BinaryFileHeader_GetFirstBlock_1a0c2d0(__int64);
 __int64 nn_util_BinaryFileHeader_GetFirstBlock_1a0cef0(_QWORD);
@@ -1697,8 +1695,8 @@ __int64 nn_g3d_5fb140(__int64 a1, __int64 a2)
 
   v4 = GameData_2134fd0[0];
   v5 = *(_QWORD*)(*(_QWORD*)(a1 + 32) + *GameData_2134fd0[0]);
-  if (v5 != 0 &&
-      (unsigned int)GameRoutine_604160(*(_QWORD*)(v5 + 104), a2) == 0) {
+  if (v5 != 0 && (unsigned int)GameRoutine_604160(
+                     *(_QWORD*)(v5 + 104), (__int64*)a2, (char*)v5) == 0) {
     v6 = 1;
     v7 = *(_WORD*)(a1 + 52) | 6;
     *(_WORD*)(a1 + 52) = v7;
@@ -1826,8 +1824,8 @@ __int64 nn_g3d_5fbf30(__int64* a1, _QWORD* a2, int a3)
   v6 = GameData_2134fd0[0];
   if ((*(_WORD*)(a2[19] + 66LL) & 8) != 0) {
     v7 = *(_QWORD*)(*(_QWORD*)(v5 + 32) + *GameData_2134fd0[0]);
-    if (v7 != 0 && (unsigned int)GameRoutine_604160_alt1(*(_QWORD*)(v7 + 104),
-                                                         a1, (char*)v7) == 0) {
+    if (v7 != 0 && (unsigned int)GameRoutine_604160(*(_QWORD*)(v7 + 104), a1,
+                                                    (char*)v7) == 0) {
       v11 = 6;
       goto LABEL_12;
     }
@@ -1835,16 +1833,16 @@ __int64 nn_g3d_5fbf30(__int64* a1, _QWORD* a2, int a3)
   v8 = *(_QWORD*)(v5 + 32);
   v9 = *(_QWORD*)(*(char**)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v6) + v8);
   if (v9 != 0) {
-    if ((unsigned int)GameRoutine_604160_alt1(*(_QWORD*)(v9 + 104), a1,
-                                              (char*)v9) == 0) {
+    if ((unsigned int)GameRoutine_604160(*(_QWORD*)(v9 + 104), a1, (char*)v9) ==
+        0) {
       v11 = 18;
       goto LABEL_12;
     }
     v8 = *(_QWORD*)(v5 + 32);
   }
   v10 = *(_QWORD*)(v8 + *(_QWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v6));
-  if (v10 != 0 && (unsigned int)GameRoutine_604160_alt1(*(_QWORD*)(v10 + 104),
-                                                        a1, (char*)v10) == 0) {
+  if (v10 != 0 && (unsigned int)GameRoutine_604160(*(_QWORD*)(v10 + 104), a1,
+                                                   (char*)v10) == 0) {
     v11 = 10;
   LABEL_12:
     *(_WORD*)(v5 + 52) |= v11;

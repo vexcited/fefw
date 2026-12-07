@@ -145,8 +145,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneAlpha_alt1(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneAlpha");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 float GameRoutine_16df380_alt1(__int64) __asm__("GameRoutine_16df380");
 float LayoutAccessor_15638b0_alt1(__int64*, const char*,
                                   char) __asm__("LayoutAccessor_15638b0");
@@ -168,8 +168,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt2(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt2(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt2(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 float LayoutAccessor_15638b0_alt2(__int64*, char*,
                                   char) __asm__("LayoutAccessor_15638b0");
 unsigned __int64 GameHr_1562680_alt1(unsigned __int64 result, char*,
@@ -180,9 +180,6 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 ProcGameOverMenu_Unknown2(__int64 a1);
 void ProcGameOverMenu_Unknown88(__int64 a1);
-__int64 snd_play_ff2d0_alt2(__int64, __int64, __int64, unsigned int,
-                            unsigned int, int, float,
-                            float) __asm__("snd_play_ff2d0");
 __int64 ui_LayoutAccessor_SetPaneAlpha_alt2(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneAlpha");
 float game_menu_16df380(__int64);
@@ -348,6 +345,7 @@ __int64 ProcGameOverMenu_Unknown85(__int64 a1)
     __int64 v31;
     __int64 v32;
   } v31_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v33[2];
     unsigned __int64 v34;
@@ -366,6 +364,7 @@ __int64 ProcGameOverMenu_Unknown85(__int64 a1)
     __int64 v47;
     __int64 v48;
     __int64 v49;
+    char gap144_[56];
   } v33_;
 
   v25 = COERCE_AS(__typeof__(v25),
@@ -395,7 +394,7 @@ __int64 ProcGameOverMenu_Unknown85(__int64 a1)
   v33_.v35 = 0xFFFF0006FFFF0005LL;
   v33_.v49 = 8;
   v33_.v36 = 0xFFFF0008FFFF0007LL;
-  v4 = GameRoutine_a4dbe0_alt2(v3, v2, 0),
+  v4 = GameRoutine_a4dbe0_alt2(v3, v2, 0, v33_.v33),
   v25 = COERCE_AS(__typeof__(v25),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v4 != nullptr) {
@@ -490,7 +489,7 @@ __int64 ProcGameOverMenu_Unknown85(__int64 a1)
     snd_Fade_Fade_10c830_alt1((__int64)v33_.v33, 0x0.0p+0f),
         v25 = COERCE_AS(__typeof__(v25),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    snd_play_ff2d0_alt2((__int64)"SE_SYS_Telop_GameOver",
+    snd_play_ff2d0_alt1((void*)&v31_.v31, (__int64)"SE_SYS_Telop_GameOver",
                         (__int64)"SE_SYS_Telop_GameOver", (__int64)v33_.v33, 0,
                         0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f),
         v25 = COERCE_AS(__typeof__(v25),

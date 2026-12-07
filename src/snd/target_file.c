@@ -4,7 +4,7 @@
 
 __int64 ConstructString_1901f0(_QWORD);
 __int64 GameRoutine_190240(_QWORD);
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6542d0(_QWORD, _QWORD);
 __int64 GameRoutine_6544c0(_QWORD, _QWORD);
 __int64 GameRoutine_a392e0(_QWORD, const char*, ...);
@@ -73,7 +73,7 @@ __int64 TargetFile_Destructor(__int64 a1)
   v1 = *(_QWORD*)(a1 + 72);
   *(_QWORD*)a1 = GameData_1fbe808;
   if (v1 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v1 + 8));
+    GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
     *(_QWORD*)(a1 + 72) = 0;
   }
   if (*(_BYTE*)(a1 + 92) == 1) {
@@ -81,7 +81,8 @@ __int64 TargetFile_Destructor(__int64 a1)
     *(_BYTE*)(a1 + 92) = 0;
   }
   if (*(_QWORD*)(a1 + 96) != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)snd_g_memory + 24LL))(snd_g_memory);
+    (*(void (**)(__int64, __int64))(*(_QWORD*)snd_g_memory + 24LL))(
+        snd_g_memory, *(_QWORD*)(a1 + 96));
     *(_QWORD*)(a1 + 96) = 0;
   }
   return ProxySnd_179810(a1);
@@ -95,7 +96,7 @@ __int64 TargetFile_DeletingDestructor(__int64 a1)
   v1 = *(_QWORD*)(a1 + 72);
   *(_QWORD*)a1 = GameData_1fbe808;
   if (v1 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v1 + 8));
+    GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
     *(_QWORD*)(a1 + 72) = 0;
   }
   if (*(_BYTE*)(a1 + 92) == 1) {
@@ -103,7 +104,8 @@ __int64 TargetFile_DeletingDestructor(__int64 a1)
     *(_BYTE*)(a1 + 92) = 0;
   }
   if (*(_QWORD*)(a1 + 96) != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)snd_g_memory + 24LL))(snd_g_memory);
+    (*(void (**)(__int64, __int64))(*(_QWORD*)snd_g_memory + 24LL))(
+        snd_g_memory, *(_QWORD*)(a1 + 96));
     *(_QWORD*)(a1 + 96) = 0;
   }
   ProxySnd_179810(a1);
@@ -306,7 +308,7 @@ __int64 TargetFile_Unknown7(__int64 a1)
         v9 = *(_QWORD*)(a1 + 72);
         v5 = a1;
         if (v9 != 0) {
-          GameRoutine_634d80(*(_QWORD*)(v9 + 8));
+          GameRoutine_634d80(*(_QWORD*)(v9 + 8), v9);
           v5 = a1;
           *(_QWORD*)(a1 + 72) = 0;
         }

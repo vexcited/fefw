@@ -80,9 +80,12 @@ __int64 SystemMenuItem_Facility_Unknown25(__int64 a1)
   int v44;
   __int64 v45;
   __int64 v46;
-  __int64 v47;
-  int v48;
-  __int64 v49;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v47;
+    int v48;
+    __int64 v49;
+  } v47_;
 
   v1 = *(unsigned __int8*)(a1 + 84);
   result = 1;
@@ -90,17 +93,17 @@ __int64 SystemMenuItem_Facility_Unknown25(__int64 a1)
     return result;
   }
   v4 = *(_QWORD*)(a1 + 8);
-  v47 = a1;
-  v49 = 0;
+  v47_.v47 = a1;
+  v47_.v49 = 0;
   v5 = *(_QWORD*)(v4 + 152);
-  v48 = 1;
+  v47_.v48 = 1;
   if (v5 != 0) {
     v6 = v5;
   }
   else {
     v6 = v4;
   }
-  v7 = (_QWORD*)GameRoutine_16eb960_alt1(v6, &v47);
+  v7 = (_QWORD*)GameRoutine_16eb960_alt1(v6, &v47_.v47);
   v8 = (__int64*)fw_memory_g_heap_manager_ptr;
   v9 = fw_memory_HeapManager_Allocate_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 160, 16, 0);

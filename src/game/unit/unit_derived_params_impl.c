@@ -27,17 +27,23 @@ __int64 UnitDerivedParams_6deeb0(__int64 a1, unsigned int a2)
   float v15;
   float v16;
   int v17;
-  _QWORD v19[4];
-  _QWORD* v20;
-  _QWORD v21[4];
-  _QWORD* v22;
-  _QWORD v23[4];
-  _QWORD* v24;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
+  struct {
+    _QWORD v21[4];
+    _QWORD* v22;
+  } v21_;
+  struct {
+    _QWORD v23[4];
+    _QWORD* v24;
+  } v23_;
   int v25;
 
   v2 = a2;
-  LOBYTE(v23[0]) = 4;
-  v4 = game_Unit_GetParam(a1, v23, a2);
+  LOBYTE(v23_.v23[0]) = 4;
+  v4 = game_Unit_GetParam(a1, v23_.v23, a2);
   v25 = 0;
   v5 = v4;
   v6 = GameData_212c878[0];
@@ -47,51 +53,51 @@ __int64 UnitDerivedParams_6deeb0(__int64 a1, unsigned int a2)
                                        8LL * *(unsigned __int16*)(a1 + 1952)) +
                             89LL);
   }
-  v24 = v23;
-  v19[0] = GameData_1f91e68;
-  v19[1] = &v25;
-  v20 = v19;
-  v21[0] = GameData_1f93088;
-  v21[1] = v19;
-  v22 = v21;
-  v23[0] = GameData_1f92f88;
-  v23[1] = 13;
-  v23[2] = v21;
-  game_UnitItemList_EachItem(a1 + 828, v23);
-  if (v24 == v23) {
+  v23_.v24 = v23_.v23;
+  v19_.v19[0] = GameData_1f91e68;
+  v19_.v19[1] = &v25;
+  v19_.v20 = v19_.v19;
+  v21_.v21[0] = GameData_1f93088;
+  v21_.v21[1] = v19_.v19;
+  v21_.v22 = v21_.v21;
+  v23_.v23[0] = GameData_1f92f88;
+  v23_.v23[1] = 13;
+  v23_.v23[2] = v21_.v21;
+  game_UnitItemList_EachItem(a1 + 828, v23_.v23);
+  if (v23_.v24 == v23_.v23) {
     v7 = 32;
   }
   else {
-    if (v24 == nullptr) {
+    if (v23_.v24 == nullptr) {
       goto LABEL_8;
     }
     v7 = 40;
   }
-  (*(void (**)(__int64))(*v24 + v7))((__int64)v24);
+  (*(void (**)(__int64))(*v23_.v24 + v7))((__int64)v23_.v24);
 
 LABEL_8:
-  if (v22 == v21) {
+  if (v21_.v22 == v21_.v21) {
     v8 = 32;
   }
   else {
-    if (v22 == nullptr) {
+    if (v21_.v22 == nullptr) {
       goto LABEL_13;
     }
     v8 = 40;
   }
-  (*(void (**)(__int64))(*v22 + v8))((__int64)v22);
+  (*(void (**)(__int64))(*v21_.v22 + v8))((__int64)v21_.v22);
 
 LABEL_13:
-  if (v20 == v19) {
+  if (v19_.v20 == v19_.v19) {
     v9 = 32;
   }
   else {
-    if (v20 == nullptr) {
+    if (v19_.v20 == nullptr) {
       goto LABEL_18;
     }
     v9 = 40;
   }
-  (*(void (**)(__int64))(*v20 + v9))((__int64)v20);
+  (*(void (**)(__int64))(*v19_.v20 + v9))((__int64)v19_.v20);
 
 LABEL_18:
   if ((v2 & 1) != 0) {
@@ -101,8 +107,8 @@ LABEL_18:
     v10 = v25;
   }
   if (v10 >= 1) {
-    LOBYTE(v23[0]) = 1;
-    v11 = game_Unit_GetParam(a1, v23, v2 & 1);
+    LOBYTE(v23_.v23[0]) = 1;
+    v11 = game_Unit_GetParam(a1, v23_.v23, v2 & 1);
     v12 = *(char*)(a1 + 807);
     if ((v2 & 1) == 0) {
       v12 = 0;

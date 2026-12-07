@@ -34,7 +34,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 __int64 game_gameui_1593d90(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN GameData_2259070;
 extern _UNKNOWN GameData_22590a0;
 extern _UNKNOWN GameData_22590d0;
@@ -622,7 +622,7 @@ LABEL_33:
   v36_.v56 = 8;
   v36_.v42 = -65529;
   v36_.v43 = -65528;
-  v26 = GameRoutine_a4dbe0(v25, "MID_CmdBtl_NextUnit", 0);
+  v26 = GameRoutine_a4dbe0(v25, "MID_CmdBtl_NextUnit", 0, &v36_.v38);
   if (v26 != nullptr) {
     v27 = (__int64)v26;
     v28 = ui_LayoutAccessor_FindTextBox(v24, (__int64)"T_Next");

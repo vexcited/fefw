@@ -56,8 +56,11 @@ __int64 CmdBtlSkillMenuItem_Unknown71(__int64 a1)
   __int64 v29;
   char v30;
   __int64 v31;
-  __int64 v33;
-  __int64 v34;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v33;
+    __int64 v34;
+  } v33_;
 
   v2 = GameData_212ea58;
   v3 = *GameData_212ea58;
@@ -181,14 +184,14 @@ LABEL_21:
     goto LABEL_33;
   }
   v29 = (*(__int64 (**)(__int64))(*(_QWORD*)v22 + 16LL))(v22);
-  v33 = v11;
-  v34 = v13;
+  v33_.v33 = v11;
+  v33_.v34 = v13;
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
                             memory_order_relaxed);
-  v30 = GameRoutine_e76460(v29, &v33, a1 + 84, v24);
-  v31 = v34;
+  v30 = GameRoutine_e76460(v29, &v33_.v33, a1 + 84, v24);
+  v31 = v33_.v34;
   v15 = v30;
-  if (v34 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v34 + 8),
+  if (v33_.v34 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v33_.v34 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v31 + 16LL))(v31);
     std___1___shared_weak_count___release_weak(v31);

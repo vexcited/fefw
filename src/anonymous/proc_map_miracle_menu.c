@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 game_menu_BasicMenu_Unknown16de2e0(void);
+__int64 game_menu_BasicMenu_Unknown16de2e0(__int64, __int64);
 __int64 ProcMapMiracleMenu_Unknown93(__int64 result);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -26,7 +26,7 @@ bool GameRoutine_90c9e0(__int64);
 bool Situation_763a00(__int64);
 bool game_90cb60(__int64);
 char* GameHr_6fbd80(__int64, int);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* GameData_212da30;
@@ -195,7 +195,7 @@ __int64 ProcMapMiracleMenu_Unknown88(__int64 result)
     v88_.v89 = 0xFFFF0001FFFF0000LL;
     v88_.v90 = (const char*)0xFFFF0004FFFF0002LL;
     v88_.v91 = 0xFFFF0006FFFF0005LL;
-    v9 = GameRoutine_a4dbe0(v7, v5, 0);
+    v9 = GameRoutine_a4dbe0(v7, v5, 0, &v88_.v88);
     if (v9 != nullptr) {
       v10 = v9;
     }
@@ -223,7 +223,7 @@ __int64 ProcMapMiracleMenu_Unknown88(__int64 result)
     v88_.v89 = 0xFFFF0001FFFF0000LL;
     v88_.v90 = (const char*)0xFFFF0004FFFF0002LL;
     v88_.v91 = 0xFFFF0006FFFF0005LL;
-    v12 = GameRoutine_a4dbe0(v11, "MID_MiracleMenu_Detail", 0);
+    v12 = GameRoutine_a4dbe0(v11, "MID_MiracleMenu_Detail", 0, &v88_.v88);
     if (v12 != nullptr) {
       v13 = (__int64)v12;
       v14 = ui_LayoutAccessor_FindTextBox(v4, (__int64)"T_Txt");
@@ -302,7 +302,7 @@ __int64 ProcMapMiracleMenu_Unknown88(__int64 result)
       v88_.v106 = 8;
       v88_.v92 = -65529;
       v88_.v93 = -65528;
-      v50 = GameRoutine_a4dbe0(v49, "MID_Sys_Minus", 0);
+      v50 = GameRoutine_a4dbe0(v49, "MID_Sys_Minus", 0, &v88_.v88);
       if (v50 != nullptr) {
         v51 = (__int64)v50;
         v52 =
@@ -577,7 +577,7 @@ __int64 ProcMapMiracleMenu_Unknown93(__int64 result)
     *(_BYTE*)(result + 1064) = 1;
     *(_BYTE*)(result + 648) = 1;
     *(_DWORD*)(result + 356) &= ~2u;
-    return game_menu_BasicMenu_Unknown16de2e0();
+    return game_menu_BasicMenu_Unknown16de2e0(result, 1);
   }
   return result;
 }

@@ -50,8 +50,10 @@ _QWORD* game_facility_ShopUnitSelectMenu_ApplyChangeTransporter(_QWORD* result)
   _QWORD* v25;
   __int64 v26;
   int v27;
-  _QWORD v28[4];
-  _QWORD* v29;
+  struct {
+    _QWORD v28[4];
+    _QWORD* v29;
+  } v28_;
   __int64 v30;
 
   v1 = *((_DWORD*)result + 348);
@@ -62,9 +64,9 @@ _QWORD* game_facility_ShopUnitSelectMenu_ApplyChangeTransporter(_QWORD* result)
     }
     v3 = (_QWORD*)result[29];
     v4 = (_QWORD*)result[30];
-    result = v28;
-    v28[0] = GameData_20f78d0;
-    v29 = v28;
+    result = v28_.v28;
+    v28_.v28[0] = GameData_20f78d0;
+    v28_.v29 = v28_.v28;
     if (v3 != v4) {
       v5 = GameData_212e008[0];
       v6 = GameData_212e0c8[0];
@@ -74,11 +76,12 @@ _QWORD* game_facility_ShopUnitSelectMenu_ApplyChangeTransporter(_QWORD* result)
           if (v7 != 0) {
             v8 = v7;
             v30 = v7;
-            v9 = v29;
-            if (v29 == nullptr) {
+            v9 = v28_.v29;
+            if (v28_.v29 == nullptr) {
               goto LABEL_47;
             }
-            if (((*(__int64 (**)(_QWORD*, __int64*))(*v29 + 48LL))(v29, &v30) &
+            if (((*(__int64 (**)(_QWORD*, __int64*))(*v28_.v29 + 48LL))(
+                     v28_.v29, &v30) &
                  1) != 0) {
               goto LABEL_20;
             }
@@ -95,9 +98,9 @@ _QWORD* game_facility_ShopUnitSelectMenu_ApplyChangeTransporter(_QWORD* result)
   }
   v10 = (_QWORD*)result[29];
   v11 = (_QWORD*)result[30];
-  result = v28;
-  v28[0] = GameData_20f7950;
-  v29 = v28;
+  result = v28_.v28;
+  v28_.v28[0] = GameData_20f7950;
+  v28_.v29 = v28_.v28;
   if (v10 == v11) {
     goto LABEL_23;
   }
@@ -109,12 +112,13 @@ _QWORD* game_facility_ShopUnitSelectMenu_ApplyChangeTransporter(_QWORD* result)
       if (v14 != 0) {
         v8 = v14;
         v30 = v14;
-        v9 = v29;
-        if (v29 == nullptr) {
+        v9 = v28_.v29;
+        if (v28_.v29 == nullptr) {
         LABEL_47:
           GameRoutine_60a310(v9);
         }
-        if (((*(__int64 (**)(_QWORD*, __int64*))(*v29 + 48LL))(v29, &v30) &
+        if (((*(__int64 (**)(_QWORD*, __int64*))(*v28_.v29 + 48LL))(v28_.v29,
+                                                                    &v30) &
              1) != 0) {
           break;
         }
@@ -127,13 +131,13 @@ _QWORD* game_facility_ShopUnitSelectMenu_ApplyChangeTransporter(_QWORD* result)
     }
   }
 LABEL_20:
-  result = v29;
-  if (v29 == v28) {
+  result = v28_.v29;
+  if (v28_.v29 == v28_.v28) {
   LABEL_24:
     v15 = 32;
     goto LABEL_25;
   }
-  if (v29 != nullptr) {
+  if (v28_.v29 != nullptr) {
     v15 = 40;
   LABEL_25:
     result = (_QWORD*)(*(__int64 (**)(_QWORD*))(*result + v15))(result);

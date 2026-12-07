@@ -38,8 +38,10 @@ void game_character_IKSlopeCargo_IKSlopeCargo(__int64 a1, _QWORD* a2,
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  _QWORD v8[4];
-  _QWORD* v9;
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
 
   *(_QWORD*)(a1 + 24) = a2;
   *(_DWORD*)(a1 + 32) = 0;
@@ -49,25 +51,26 @@ void game_character_IKSlopeCargo_IKSlopeCargo(__int64 a1, _QWORD* a2,
   *(_QWORD*)(a1 + 80) = 0;
   *(_QWORD*)(a1 + 88) = 0;
   *(_WORD*)(a1 + 16) = 256;
-  v9 = v8;
+  v8_.v9 = v8_.v8;
   *(_QWORD*)a1 = game_character_IKSlopeCargo_vtable;
   *(_QWORD*)(a1 + 8) = a3;
   *(_DWORD*)(a1 + 40) = -1;
   *(_DWORD*)(a1 + 112) = 1065353216;
-  v8[0] = GameData_200f3e8;
-  v8[1] = a1;
+  v8_.v8[0] = GameData_200f3e8;
+  v8_.v8[1] = a1;
   *(_OWORD*)(a1 + 96) = GameData_1a83610;
-  GameRoutine_109d2e0(a1 + 40, a2[51], (__int64)"Loc_C_Trans", (__int64)v8, 1u);
-  if (v9 == v8) {
+  GameRoutine_109d2e0(a1 + 40, a2[51], (__int64)"Loc_C_Trans", (__int64)v8_.v8,
+                      1u);
+  if (v8_.v9 == v8_.v8) {
     v5 = 32;
   }
   else {
-    if (v9 == nullptr) {
+    if (v8_.v9 == nullptr) {
       goto LABEL_6;
     }
     v5 = 40;
   }
-  (*(void (**)(__int64))(*v9 + v5))((__int64)v9);
+  (*(void (**)(__int64))(*v8_.v9 + v5))((__int64)v8_.v9);
 LABEL_6:
   v6 = a2[49];
   v7 = a2[50];

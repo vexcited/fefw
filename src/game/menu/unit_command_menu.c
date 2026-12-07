@@ -62,7 +62,7 @@ __int64 game_menu_UnitCommandMenu_MoveToLR(__int64 a1, int a2)
   __int64 v30;
 
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                 (unsigned long long)(a2));
   v29 = nullptr;
   if (a2 < 1) {
     v10 = *(_QWORD*)(a1 + 232);
@@ -242,16 +242,18 @@ _QWORD* game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable(__int64 a1,
   __int64 v8;
   __int64 v9;
   __int64 v10;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
   __int64 v13;
 
   v4 = *(_QWORD*)(a1 + 232);
   v3 = *(_QWORD*)(a1 + 240);
-  v11[0] = GameData_209fc08;
-  v11[1] = a1;
-  result = v11;
-  v12 = v11;
+  v11_.v11[0] = GameData_209fc08;
+  v11_.v11[1] = a1;
+  result = v11_.v11;
+  v11_.v12 = v11_.v11;
   if (v3 == v4) {
     goto LABEL_12;
   }
@@ -265,11 +267,12 @@ _QWORD* game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable(__int64 a1,
         goto LABEL_3;
       }
       v13 = v9;
-      if (v12 == nullptr) {
+      if (v11_.v12 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      if (((*(__int64 (**)(_QWORD*, __int64*))(*v12 + 48LL))(v12, &v13) & 1) !=
-          0) {
+      if (((*(__int64 (**)(_QWORD*, __int64*))(*v11_.v12 + 48LL))(v11_.v12,
+                                                                  &v13) &
+           1) != 0) {
         break;
       }
       v4 = *(_QWORD*)(a1 + 232);
@@ -278,9 +281,9 @@ _QWORD* game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable(__int64 a1,
   LABEL_3:
     ++v6;
   } while (v6 < (v3 - v4) >> 3);
-  result = v12;
-  if (v12 != v11) {
-    if (v12 != nullptr) {
+  result = v11_.v12;
+  if (v11_.v12 != v11_.v11) {
+    if (v11_.v12 != nullptr) {
       v10 = 40;
       return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v10))(result,
                                                                          a2);

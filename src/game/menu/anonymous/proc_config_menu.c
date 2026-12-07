@@ -1,12 +1,14 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 Alignment_56b600(_QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_822b00(_QWORD);
-__int64 MapInfo_825790(void);
+__int64 MapInfo_825790(_QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -73,8 +75,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 
@@ -277,7 +279,7 @@ __int64 ProcConfigMenu_Unknown94(__int64 a1)
   }
   result = GameData_21cd128;
   if (GameData_21cd128 != 0) {
-    return MapInfo_825790();
+    return MapInfo_825790((_QWORD*)GameData_21cd128);
   }
   return result;
 }
@@ -583,10 +585,13 @@ game_menu_anonymous_ProcConfigMenu_OnInit_closure_Invoke(PSEUDO_X8 x8_,
   __int64 v7;
   __int64 v8;
   __int64 v9;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v3 = GameData_207d1f0[*a1];
   if (*v3 != 0) {
-    v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0);
+    v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0,
+                                 &tag_);
   }
   else {
     v4 = msg_MessageManager_empty_text_;

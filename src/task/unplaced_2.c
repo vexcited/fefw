@@ -147,7 +147,7 @@ LABEL_12:
   v26_.v27 = 0;
   v26_.v28 = GameRoutine_64be60;
   v35_.v35[0] = "{}{}{}";
-  v35_.v35[1] = "";
+  v35_.v35[1] = (__typeof__(v35_.v35[1]))((const char*)v35_.v35[0] + 6);
   v12 = v22_.v23;
   v13 = (unsigned __int64)LOBYTE(v22_.v22[0]) >> 1;
   v30_.v31 = v30_.v30;

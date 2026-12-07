@@ -19,7 +19,7 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN GameData_2259100;
 extern _UNKNOWN GameData_2259130;
@@ -1102,7 +1102,8 @@ char* game_gmap_165aa40(char* result, int a2)
           *((_QWORD*)&v24_.v26 + 1) = 0xFFFF0006FFFF0005LL;
           v24_.v40 = 8;
           v24_.v27 = 0xFFFF0008FFFF0007LL;
-          v23 = GameRoutine_a4dbe0(v22, "MID_KeyHelp_GmapSpotPage", 0);
+          v23 =
+              GameRoutine_a4dbe0(v22, "MID_KeyHelp_GmapSpotPage", 0, &v24_.v24);
           result = (char*)GameRoutine_159dcc0((__int64)v20, (__int64)v23);
         }
         else if (v19 == 0) {

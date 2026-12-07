@@ -35,7 +35,7 @@ __int64 MapCombatPrediction_19f2a10(__int64, __int64, __int64*);
 __int64 game_19f3620(__int64, char);
 unsigned __int128 game_19f3620_pair(__int64, char) __asm__("game_19f3620");
 __int64 game_Unit_EquipItem_6d8f40(__int64, unsigned int);
-__int64 game_Unit_GetParam(__int64);
+__int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 game_cmdbtl_anonymous_e70790(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -84,7 +84,7 @@ bool GameHr_e726b0(_QWORD* a1, char a2)
   _BYTE v43[16];
 
   v18 = COERCE_AS(__typeof__(v18),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                  (unsigned long long)(a2));
   v4 = GameData_212ea58;
   v5 = *GameData_212ea58;
   v6 = *(_QWORD*)(*GameData_212ea58 + 640);
@@ -468,7 +468,8 @@ LABEL_9:
           }
         }
       }
-      v21 = game_Unit_GetParam(*(_QWORD*)(v22 + 16));
+      v21 = game_Unit_GetParam(*(_QWORD*)(v22 + 16),
+                               (_QWORD)&(unsigned char){0}, 1);
     LABEL_26:
       v20 += v21;
       v18 += 2;
@@ -601,13 +602,18 @@ __int64 GameHr_e80220(__int64 a1, __int64* a2, _QWORD* a3, __int64 a4,
   __int64 result;
   __int64 v13;
   __int64 v14;
-  float v15[4];
-  _BYTE v16[32];
-  _BYTE* v17;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    float v15[4];
+    _BYTE v16[32];
+    _BYTE* v17;
+  } v15_;
   _QWORD v18[2];
   __int64 v19[2];
-  _BYTE v20[32];
-  _BYTE* v21;
+  struct {
+    _BYTE v20[32];
+    _BYTE* v21;
+  } v20_;
 
   v6 = a2[1];
   v19[0] = *a2;
@@ -643,42 +649,42 @@ LABEL_6:
     return result;
   }
   v11 = *(_QWORD*)(a5 + 32);
-  v17 = nullptr;
-  v15[0] = a6;
+  v15_.v17 = nullptr;
+  v15_.v15[0] = a6;
   if (v11 != 0) {
     if (v11 == a5) {
-      v21 = v20;
-      (*(void (**)(__int64, _BYTE*))(*(_QWORD*)v11 + 24LL))(v11, v20);
+      v20_.v21 = v20_.v20;
+      (*(void (**)(__int64, _BYTE*))(*(_QWORD*)v11 + 24LL))(v11, v20_.v20);
     }
     else {
-      v21 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
+      v20_.v21 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
     }
   }
   else {
-    v21 = nullptr;
+    v20_.v21 = nullptr;
   }
-  GameRoutine_654050(v20, v16);
-  if (v21 == v20) {
+  GameRoutine_654050(v20_.v20, v15_.v16);
+  if (v20_.v21 == v20_.v20) {
     v13 = 32;
     goto LABEL_20;
   }
-  if (v21 != nullptr) {
+  if (v20_.v21 != nullptr) {
     v13 = 40;
   LABEL_20:
-    (*(void (**)(_BYTE*))(*(_QWORD*)v21 + v13))(v21);
+    (*(void (**)(_BYTE*))(*(_QWORD*)v20_.v21 + v13))(v20_.v21);
   }
-  GameRoutine_e803d0(a4, v15);
-  result = (__int64)v17;
-  if (v17 == v16) {
+  GameRoutine_e803d0(a4, v15_.v15);
+  result = (__int64)v15_.v17;
+  if (v15_.v17 == v15_.v16) {
     v14 = 32;
   }
   else {
-    if (v17 == nullptr) {
+    if (v15_.v17 == nullptr) {
       return result;
     }
     v14 = 40;
   }
-  return (*(__int64 (**)(_BYTE*))(*(_QWORD*)v17 + v14))(v17);
+  return (*(__int64 (**)(_BYTE*))(*(_QWORD*)v15_.v17 + v14))(v15_.v17);
 }
 
 #pragma GCC visibility pop

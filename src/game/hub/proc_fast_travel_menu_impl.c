@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16de4d0(_QWORD);
@@ -20,8 +22,8 @@ __int64 game_menu_PageTab_Move_alt1(int*, int,
                                     char) __asm__("game_menu_PageTab_Move");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3);
@@ -34,7 +36,9 @@ __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3)
   char* v8;
   __int64 v9;
   __int64 v10;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   if (*(int*)(a1 + 480) < 1) {
     return 0;
   }
@@ -52,7 +56,8 @@ __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3)
   else {
     v6 = GameData_2083b20[v4];
   }
-  v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v6, 0);
+  v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v6, 0,
+                               &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 776),

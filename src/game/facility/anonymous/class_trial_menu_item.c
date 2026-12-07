@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64* GameData_212e348;
 __int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16ee520(_QWORD);
 __int64 GameRoutine_16ef210(_QWORD, _QWORD);
@@ -36,7 +38,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212c650[5];
 extern __int64* GameData_212c9a0[147];
@@ -181,7 +183,9 @@ __int64 ClassTrialMenuItem_Unknown55(__int64 a1)
   char* v23;
   __int64 v24;
   __int64 v25;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   game_menu_GameMenuItem_DrawText((_QWORD*)a1);
   result = *(_QWORD*)(a1 + 56);
   if (result != 0) {
@@ -274,7 +278,7 @@ __int64 ClassTrialMenuItem_Unknown55(__int64 a1)
             }
           }
           v23 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0],
-                                   "MID_Sys_HonorLv", 0);
+                                   "MID_Sys_HonorLv", 0, &tag_);
           if (v23 != nullptr) {
             v24 = (__int64)v23;
             v25 = ui_LayoutAccessor_FindTextBox(v3, "T_Lv");

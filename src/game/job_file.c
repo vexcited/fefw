@@ -796,8 +796,10 @@ game_JobFile_GetFromClassChangeCondition(PSEUDO_X8 x8_, __int64** result)
   _QWORD* v23;
   unsigned __int64 v24;
   __int64* v25;
-  _QWORD v26[4];
-  __int64** v27;
+  struct {
+    _QWORD v26[4];
+    __int64** v27;
+  } v26_;
   char v28;
   __int64** v29;
   __int64 v30;
@@ -839,30 +841,30 @@ game_JobFile_GetFromClassChangeCondition(PSEUDO_X8 x8_, __int64** result)
       }
       v11 = *(_QWORD*)(v10 + 1032);
       v12 = *(_QWORD*)(v10 + 1040);
-      result = (__int64**)v26;
-      v26[0] = GameData_1f907e0;
-      v26[1] = &v29;
-      v26[2] = &v28;
-      v27 = (__int64**)v26;
+      result = (__int64**)v26_.v26;
+      v26_.v26[0] = GameData_1f907e0;
+      v26_.v26[1] = &v29;
+      v26_.v26[2] = &v28;
+      v26_.v27 = (__int64**)v26_.v26;
       if (v11 == v12) {
         goto LABEL_8;
       }
       do {
-        if (v27 == nullptr) {
+        if (v26_.v27 == nullptr) {
           GameRoutine_60a310(0);
         }
-        ((void (*)(__int64**, __int64))(*v27)[6])(v27, v11);
+        ((void (*)(__int64**, __int64))(*v26_.v27)[6])(v26_.v27, v11);
         v11 += 16;
       } while (v11 != v12);
-      result = v27;
-      if (v27 == v26) {
+      result = v26_.v27;
+      if (v26_.v27 == v26_.v26) {
       LABEL_8:
         v8 = 4;
       LABEL_9:
         result = (__int64**)((__int64 (*)(void*))(*result)[v8])(result);
         goto LABEL_10;
       }
-      if (v27 != nullptr) {
+      if (v26_.v27 != nullptr) {
         v8 = 5;
         goto LABEL_9;
       }

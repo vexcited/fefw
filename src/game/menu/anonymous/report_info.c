@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e5e00(void);
+__int64 GameRoutine_15e5e00(__int64);
 extern __int64 (*GameData_2088ae0[])();
 extern __int64 GameData_2260e80;
 __int64 ReportInfo_Destructor(__int64 a1);
@@ -81,7 +81,7 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneSize(__int64 result, const char*, float,
                                       float);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_2088b10[])();
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -106,7 +106,7 @@ __int64 ReportInfo_Destructor(__int64 a1)
   if (GameData_2260e80 == a1) {
     GameData_2260e80 = 0;
   }
-  return GameRoutine_15e5e00();
+  return GameRoutine_15e5e00(a1);
 }
 
 __int64 ReportInfo_DeletingDestructor_16a73c0(__int64 a1)
@@ -358,7 +358,7 @@ __int64 game_menu_anonymous_ReportInfo_SetClearState(
     v88_.v101 = -1;
     v88_.v102 = 8;
     v88_.v89 = (__int64*)0xFFFF0008FFFF0007LL;
-    v29 = GameRoutine_a4dbe0(v28, "MID_EventLocation_Obelisk", 0),
+    v29 = GameRoutine_a4dbe0(v28, "MID_EventLocation_Obelisk", 0, v88_.v88),
     v80 = COERCE_AS(__typeof__(v80), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v29 != nullptr) {
       v30 = (__int64)v29;

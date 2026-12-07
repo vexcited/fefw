@@ -25,7 +25,7 @@ void SpineBuildCallbackForTalk_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
   __int16 v16;
 
   v11 = COERCE_AS(__typeof__(v11),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                  (unsigned long long)(a2));
   if (a3 != 0 && (a4 & 1) != 0) {
     SpineBuildCallback_Unknown2(a1, a2, a3, 1),
         v11 = COERCE_AS(__typeof__(v11),
@@ -50,7 +50,7 @@ void SpineBuildCallbackForTalk_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
           *(_QWORD*)(*(_QWORD*)(a1 + 96) + 8LL) = v11;
           v13 = *(_QWORD*)(a1 + 96);
           v14 = v10;
-          v15 = (*(__int64 (**)(void))GameData_212e778[0])(),
+          v15 = (*(__int64 (**)(__int64))GameData_212e778[0])(v14),
           v11 = COERCE_AS(__typeof__(v11),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           v16 = ((__int64 (*)(__int64))*GameData_212e780)(v14),

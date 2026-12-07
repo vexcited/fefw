@@ -6,7 +6,7 @@ __int64 GameRoutine_18cd4a0(__int64, __int64);
 __int64 GameRoutine_18cf910(__int64, _QWORD*);
 __int64 GameRoutine_18d04c0(_QWORD);
 __int64 GameRoutine_18d0c60(_QWORD, _QWORD);
-__int64 GameRoutine_18d0ec0(_QWORD);
+__int64 GameRoutine_18d0ec0(_QWORD, __int64);
 __int64 GameRoutine_18d1570(_QWORD);
 __int64 GameRoutine_18d1c50(_QWORD);
 __int64 Manager_18cfce0_alt1(_QWORD) __asm__("Manager_18cfce0");
@@ -34,7 +34,7 @@ extern int GameData_21fdf14;
 __int64 Manager_18cf680(__int64 a1);
 __int64 Manager_18cfa40(__int64 a1, _QWORD* a2);
 __int64 Manager_18cfba0(__int64 a1, _QWORD* a2);
-__int64 Manager_18cfcb0(__int64 a1);
+__int64 Manager_18cfcb0(__int64 a1, __int64);
 __int64 Manager_18cfce0_alt2(__int64 result) __asm__("Manager_18cfce0");
 void omovie_Manager_SetupGfxResources_lambda0_Invoke(__int64 a1, _WORD* a2);
 _QWORD* Manager_18cff90_alt1(_QWORD* result) __asm__("Manager_18cff90");
@@ -217,12 +217,18 @@ __int64 Manager_18cf780(__int64 result)
   __int64 v12;
   __int64 v13;
   __int64 v14;
-  _QWORD v15[4];
-  _QWORD* v16;
-  _QWORD v17[4];
-  _QWORD* v18;
-  _QWORD v19[4];
-  _QWORD* v20;
+  struct {
+    _QWORD v15[4];
+    _QWORD* v16;
+  } v15_;
+  struct {
+    _QWORD v17[4];
+    _QWORD* v18;
+  } v17_;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
 
   v1 = *(_DWORD*)(result + 184);
   v2 = result;
@@ -241,50 +247,51 @@ __int64 Manager_18cf780(__int64 result)
         do {
           v10 = *v8;
           v11 = v7[5];
-          v15[0] = GameData_2109008;
-          v15[1] = v2;
-          v16 = v15;
-          v19[0] = GameData_2109ae8;
-          v20 = v19;
+          v15_.v15[0] = GameData_2109008;
+          v15_.v15[1] = v2;
+          v15_.v16 = v15_.v15;
+          v19_.v19[0] = GameData_2109ae8;
+          v19_.v20 = v19_.v19;
           v12 = *(_QWORD*)(v10 + 16664);
-          v17[0] = GameData_2109b78;
-          v18 = v17;
+          v17_.v17[0] = GameData_2109b78;
+          v17_.v18 = v17_.v17;
           ((void (*)(__int64, _QWORD*, _QWORD*, _QWORD*, __int64, _QWORD,
-                     __int64))GameRoutine_beefc0)(v12, v15, v19, v17, 4, 0,
-                                                  v11);
-          if (v18 == v17) {
+                     __int64))GameRoutine_beefc0)(v12, v15_.v15, v19_.v19,
+                                                  v17_.v17, 4, 0, v11);
+          if (v17_.v18 == v17_.v17) {
             v13 = 32;
           }
           else {
-            if (v18 == nullptr) {
+            if (v17_.v18 == nullptr) {
               goto LABEL_16;
             }
             v13 = 40;
           }
-          (*(void (**)(__int64))(*v18 + v13))((__int64)v18);
+          (*(void (**)(__int64))(*v17_.v18 + v13))((__int64)v17_.v18);
         LABEL_16:
-          if (v20 == v19) {
+          if (v19_.v20 == v19_.v19) {
             v14 = 32;
           }
           else {
-            if (v20 == nullptr) {
+            if (v19_.v20 == nullptr) {
               goto LABEL_21;
             }
             v14 = 40;
           }
-          (*(void (**)(__int64))(*v20 + v14))((__int64)v20);
+          (*(void (**)(__int64))(*v19_.v20 + v14))((__int64)v19_.v20);
         LABEL_21:
-          result = (__int64)v16;
-          if (v16 == v15) {
+          result = (__int64)v15_.v16;
+          if (v15_.v16 == v15_.v15) {
             v9 = 32;
           }
           else {
-            if (v16 == nullptr) {
+            if (v15_.v16 == nullptr) {
               goto LABEL_10;
             }
             v9 = 40;
           }
-          result = (*(__int64 (**)(__int64))(*v16 + v9))((__int64)v16);
+          result =
+              (*(__int64 (**)(__int64))(*v15_.v16 + v9))((__int64)v15_.v16);
         LABEL_10:
           v7 = (_QWORD*)*v7;
         } while (v7 != nullptr);
@@ -449,11 +456,11 @@ __int64 Manager_18cfba0(__int64 a1, _QWORD* a2)
   return result;
 }
 
-__int64 Manager_18cfcb0(__int64 a1)
+__int64 Manager_18cfcb0(__int64 a1, __int64 a2)
 {
   __int64 result;
 
-  result = GameRoutine_18d0ec0(a1 + 144);
+  result = GameRoutine_18d0ec0(a1 + 144, a2);
   if (result != 0) {
     return MoviePlayer_18d1b90(*(_QWORD*)(result + 40));
   }
@@ -762,7 +769,7 @@ __int64 omovie_Manager_Main_lambda0_Invoke(__int64 a1, __int64* a2, __int64 a3,
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-        v21 = (*(__int64 (**)(void))GameData_212e778[0])(),
+        v21 = (*(__int64 (**)(__int64))GameData_212e778[0])(v17),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),

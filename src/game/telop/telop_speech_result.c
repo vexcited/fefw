@@ -1,14 +1,16 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64* GameData_212e348;
 __int64* GameRoutine_1760e40(__int64, unsigned int);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -30,7 +32,9 @@ __int64 TelopSpeechResult_Unknown57(__int64* a1)
   __int64 v9;
   __int64 v10;
   __int64 v11;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = GameRoutine_1760e40((__int64)a1, 0xBu);
   if ((*(unsigned int (**)(__int64*))(*a1 + 464))(a1) != 0) {
     v3 = "MID_Sys_Result_Msg_Recruit_Boost";
@@ -53,7 +57,7 @@ __int64 TelopSpeechResult_Unknown57(__int64* a1)
     v7 = *msg_MessageManager_empty_text__ptr;
   }
   GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v7);
-  v8 = GameRoutine_a4dbe0(*v6, v3, 0);
+  v8 = GameRoutine_a4dbe0(*v6, v3, 0, &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox(v2, "T_Txt");

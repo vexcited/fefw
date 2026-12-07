@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64* GameData_212e348;
 _QWORD* LayoutAccessor_1560520(__int64*, const char*, const char*, const char*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -13,7 +15,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212d690;
@@ -165,7 +167,9 @@ __int64 InfoMenuItem_DrawText(__int64 a1)
   __int64 v10;
   __int64 v11;
   char v12;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   result = *(_QWORD*)(a1 + 56);
   if (result != 0) {
     result = std___1___shared_weak_count_lock(result);
@@ -179,7 +183,8 @@ __int64 InfoMenuItem_DrawText(__int64 a1)
             *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
           v5 = "MID_Sys_HonorLV_Part3";
         }
-        v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0);
+        v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0,
+                                &tag_);
         if (v6 != nullptr) {
           v7 = (__int64)v6;
           v8 = ui_LayoutAccessor_FindTextBox(v3, "T_Lv");

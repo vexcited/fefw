@@ -19,7 +19,7 @@ __int64 game_ProcInst_Unregister(__int64 result);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 strlen(_QWORD);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64 (*GameData_208b2f0[])();
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_menu_anonymous_ProcNextSeq_vtable)();
@@ -40,8 +40,8 @@ _QWORD* ProcSideStorySeq_Unknown20(__int64 a1, __int64 a2, __int64 a3,
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -243,7 +243,7 @@ __attribute__((swiftcall)) void ProcSideStorySeq_Unknown19(PSEUDO_X8 x8_,
     v22_.v42 = 8;
     v22_.v28 = -65529;
     v22_.v29 = -65528;
-    v10 = GameRoutine_a4dbe0_alt1(v9, v5, 0);
+    v10 = GameRoutine_a4dbe0_alt1(v9, v5, 0, &v22_.v24);
   }
   else {
     v10 = *msg_MessageManager_empty_text__ptr;
@@ -282,7 +282,7 @@ __attribute__((swiftcall)) void ProcSideStorySeq_Unknown19(PSEUDO_X8 x8_,
   v22_.v42 = 8;
   v22_.v28 = -65529;
   v22_.v29 = -65528;
-  v14 = GameRoutine_a4dbe0_alt1(v13, "MID_NextSelect_SideStory", 0);
+  v14 = GameRoutine_a4dbe0_alt1(v13, "MID_NextSelect_SideStory", 0, &v22_.v24);
   v15 = strlen_alt1(v14);
   if (v15 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();
@@ -468,7 +468,8 @@ _QWORD* ProcSideStorySeq_Unknown20(__int64 a1, __int64 a2, __int64 a3,
   v47_.v47[3] = 0xFFFF0006FFFF0005LL;
   v47_.v61 = 8;
   v47_.v48 = (_QWORD*)0xFFFF0008FFFF0007LL;
-  v21 = GameRoutine_a4dbe0_alt1(v20, "MID_NextSelect_SideStory_Confirm", 0);
+  v21 = GameRoutine_a4dbe0_alt1(v20, "MID_NextSelect_SideStory_Confirm", 0,
+                                v47_.v47);
   v22 = strlen_alt1(v21);
   if (v22 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();

@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_17d4db0(_QWORD, _QWORD);
 __int64 GameRoutine_631500(_QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_635a60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -61,7 +61,7 @@ _QWORD* Resource_Destructor_bcdae0(_QWORD* result)
   v1 = result[5];
   *result = eft_res_Resource_vtable;
   if (v1 != 0) {
-    return (_QWORD*)GameRoutine_634d80(*(_QWORD*)(v1 + 8));
+    return (_QWORD*)GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
   }
   return result;
 }

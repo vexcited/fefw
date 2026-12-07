@@ -35,7 +35,7 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
 __int64 ui_LayoutAccessor_SetPriority(__int64 result, int);
 char* GameHr_675980(__int64, __int64*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN GameData_2259440;
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -217,7 +217,7 @@ void JobInfo_Unknown33(__int64 a1)
   v52_.v70 = 8;
   v52_.v56 = -65529;
   v52_.v57 = -65528;
-  v19 = GameRoutine_a4dbe0(v18, v17, 0);
+  v19 = GameRoutine_a4dbe0(v18, v17, 0, &v52_.v52);
   if (v19 != nullptr) {
     v20 = (__int64)v19;
     v21 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168), "T_Message");
@@ -390,7 +390,7 @@ LABEL_57:
       v52_.v70 = 8;
       v52_.v56 = -65529;
       v52_.v57 = -65528;
-      v42 = GameRoutine_a4dbe0(v41, v40, 0);
+      v42 = GameRoutine_a4dbe0(v41, v40, 0, &v52_.v52);
     }
     else {
       v42 = *msg_MessageManager_empty_text__ptr;
@@ -422,7 +422,7 @@ LABEL_57:
     v52_.v70 = 8;
     v52_.v56 = -65529;
     v52_.v57 = -65528;
-    v45 = GameRoutine_a4dbe0(v44, "MID_CrownJobInfo_Message", 0);
+    v45 = GameRoutine_a4dbe0(v44, "MID_CrownJobInfo_Message", 0, &v52_.v52);
     if (v45 != nullptr) {
       v46 = (__int64)v45;
       v47 =

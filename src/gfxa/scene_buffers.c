@@ -140,18 +140,22 @@ __int64 gfxa_SceneBuffers_SceneBuffers(__int64* a1, __int64 a2)
   struct {
     __int64 v110;
     int v111;
+    char gap12_[12];
   } v110_;
   struct {
     __int64 v112;
     int v113;
+    char gap12_[12];
   } v112_;
   struct {
     __int64 v114;
     int v115;
+    char gap12_[12];
   } v114_;
   struct {
     __int64 v116;
     int v117;
+    char gap12_[12];
   } v116_;
   struct {
     __int64 v118;

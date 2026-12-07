@@ -10,8 +10,13 @@ NNMUSL_HIDDEN ssize_t __nnmusl_ref_pwrite(struct nnmusl_slot_reference
 	const void *buf, size_t count, off_t offset);
 NNMUSL_HIDDEN ssize_t __nnmusl_ref_read(struct nnmusl_slot_reference reference,
 	void *buf, size_t count);
+NNMUSL_HIDDEN ssize_t __nnmusl_ref_write(struct nnmusl_slot_reference
+	reference, const void *buf, size_t count);
 NNMUSL_HIDDEN ssize_t __nnmusl_socket_read(int fd, void *buf, size_t count);
 NNMUSL_HIDDEN ssize_t __nnmusl_console_read(void *buf, size_t count);
+NNMUSL_HIDDEN ssize_t nnmusl_b59a0(int fd, const void *buf, size_t count);
+NNMUSL_HIDDEN ssize_t SdkStub_aea90(const void *buf, size_t count);
+NNMUSL_HIDDEN ssize_t SdkStub_aeab0(const void *buf, size_t count);
 
 #define NNMUSL_OPEN(reference) (NNMUSL_SLOT_BYTE(reference, 2) & 0x40)
 
@@ -62,6 +67,50 @@ NNMUSL_HIDDEN ssize_t __nnmusl_pwrite(int fd, const void *buf, size_t count,
 
 fail:
 	errno = err;
+	__nnmusl_slot_release(&reference);
+	return -1;
+}
+
+// Native streams 1 and 2 go to the log of the standard output and of the
+// standard error, which takes all of it. Writes to the null stream succeed
+// without doing anything.
+NNMUSL_HIDDEN ssize_t __nnmusl_write(int fd, const void *buf, size_t count)
+{
+	if (NNMUSL_IS_SOCKET(fd)) return nnmusl_b59a0(fd, buf, count);
+
+	struct nnmusl_slot_reference reference = __nnmusl_fd_get(fd);
+	if (!NNMUSL_REFERENCE_VALID(reference)) {
+		errno = EBADF;
+		return -1;
+	}
+
+	ssize_t ret = count;
+	if (!NNMUSL_OPEN(reference)) goto fail;
+	if ((uint16_t)__nnmusl_fd_kind(reference) == 1) {
+		ret = __nnmusl_ref_write(reference, buf, count);
+	} else if ((uint16_t)__nnmusl_fd_kind(reference)) {
+		goto fail;
+	} else {
+		switch ((uint16_t)__nnmusl_fd_native(reference)) {
+		case 0:
+			goto fail;
+		case 1:
+			SdkStub_aea90(buf, count);
+			break;
+		case 2:
+			SdkStub_aeab0(buf, count);
+			break;
+		case 3:
+			break;
+		default:
+			nn_detail_UnexpectedDefaultImpl();
+		}
+	}
+	__nnmusl_slot_release(&reference);
+	return ret;
+
+fail:
+	errno = EBADF;
 	__nnmusl_slot_release(&reference);
 	return -1;
 }

@@ -8,7 +8,7 @@ extern _UNKNOWN GameData_1a9cac4;
 extern __int64 GameData_212dbb8[9];
 extern __int64 game_GameModeData_instance_;
 __int64 ProcTitleSeq_Unknown3(__int64 a1);
-__int64 GameRoutine_169f990(_QWORD, _QWORD);
+__int64 GameRoutine_169f990(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 GameRoutine_66aae0(void);
 __int64 GameRoutine_715780(_QWORD, _QWORD);
 __int64 TimelineFile_890160(_QWORD);
@@ -135,38 +135,42 @@ __int64 game_anonymous_ProcTitleSeq_CreateMenu(__int64 a1)
   __int64 v2;
   __int64 result;
   __int64 v4;
-  _QWORD v5[4];
-  _QWORD* v6;
-  _QWORD v7[4];
-  _QWORD* v8;
+  struct {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } v7_;
 
-  v7[0] = GameData_1fb31e0;
-  v7[1] = a1;
-  v6 = v5;
-  v8 = v7;
-  v5[0] = GameData_1fb3260;
-  v5[1] = a1;
-  GameRoutine_169f990(a1, 1);
-  if (v6 == v5) {
+  v7_.v7[0] = GameData_1fb31e0;
+  v7_.v7[1] = a1;
+  v5_.v6 = v5_.v5;
+  v7_.v8 = v7_.v7;
+  v5_.v5[0] = GameData_1fb3260;
+  v5_.v5[1] = a1;
+  GameRoutine_169f990(a1, 1, (__int64)v7_.v7, (__int64)v5_.v5);
+  if (v5_.v6 == v5_.v5) {
     v2 = 32;
   }
   else {
-    if (v6 == nullptr) {
+    if (v5_.v6 == nullptr) {
       goto LABEL_6;
     }
     v2 = 40;
   }
-  (*(void (**)(__int64))(*v6 + v2))((__int64)v6);
+  (*(void (**)(__int64))(*v5_.v6 + v2))((__int64)v5_.v6);
 LABEL_6:
-  result = (__int64)v8;
-  if (v8 == v7) {
+  result = (__int64)v7_.v8;
+  if (v7_.v8 == v7_.v7) {
     v4 = 32;
     goto LABEL_10;
   }
-  if (v8 != nullptr) {
+  if (v7_.v8 != nullptr) {
     v4 = 40;
   LABEL_10:
-    result = (*(__int64 (**)(__int64))(*v8 + v4))((__int64)v8);
+    result = (*(__int64 (**)(__int64))(*v7_.v8 + v4))((__int64)v7_.v8);
   }
   *(_DWORD*)(a1 + 152) = 7;
   return result;

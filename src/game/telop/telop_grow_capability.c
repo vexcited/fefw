@@ -13,13 +13,13 @@ __int64 GameRoutine_60a020(__int64, const char*);
 __int64 StatusNum_1890220(__int64, unsigned int, unsigned int, unsigned int,
                           char, char, int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 game_Unit_GetParam(__int64);
+__int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParamLimit(_QWORD*, unsigned __int8*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
@@ -37,13 +37,16 @@ __int64 TelopGrowCapability_Unknown56(__int64 a1)
   unsigned __int64 v1;
   unsigned __int64 v2;
   unsigned __int64 v4;
-  __int128 v6;
-  __int64 v7;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int128 v6;
+    __int64 v7;
+  } v6_;
 
   v1 = *(unsigned __int8*)(a1 + 824);
   v2 = *(_QWORD*)(a1 + 832);
-  v7 = 0;
-  v6 = (__typeof__(v6)){0};
+  v6_.v7 = 0;
+  v6_.v6 = (__typeof__(v6_.v6)){0};
   if ((v1 & 1) != 0) {
     v4 = v2;
   }
@@ -51,14 +54,14 @@ __int64 TelopGrowCapability_Unknown56(__int64 a1)
     v4 = v1 >> 1;
   }
   if (v4 != 0) {
-    *(_WORD*)((char*)&v6 + 9) = 28239;
-    *(_QWORD*)((char*)&v6 + 1) = *(_QWORD*)"Pos_TalkOn";
+    *(_WORD*)((char*)&v6_.v6 + 9) = 28239;
+    *(_QWORD*)((char*)&v6_.v6 + 1) = *(_QWORD*)"Pos_TalkOn";
   }
   else {
-    DWORD2(v6) = 1717981035;
-    *(_QWORD*)((char*)&v6 + 1) = *(_QWORD*)"Pos_TalkOff";
+    DWORD2(v6_.v6) = 1717981035;
+    *(_QWORD*)((char*)&v6_.v6 + 1) = *(_QWORD*)"Pos_TalkOff";
   }
-  LayoutAccessor_1562cf0(a1 + 168, (const char*)&v6 + 1);
+  LayoutAccessor_1562cf0(a1 + 168, (const char*)&v6_.v6 + 1);
   return LayoutAccessor_1562cf0(a1 + 168, "Type_TitleOff");
 }
 
@@ -148,7 +151,7 @@ void TelopGrowCapability_Unknown57(__int64 a1)
   v27_.v45 = 8;
   v27_.v31 = -65529;
   v27_.v32 = -65528;
-  v9 = GameRoutine_a4dbe0(v8, "MID_Sys_Result_Msg_Status_Up", 0);
+  v9 = GameRoutine_a4dbe0(v8, "MID_Sys_Result_Msg_Status_Up", 0, &v27_.v27);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 = ui_LayoutAccessor_FindTextBox(v4, "T_Txt");
@@ -201,12 +204,14 @@ LABEL_22:
   if (v16 != 0 && v17 != 0) {
     v18 = *(_QWORD*)(a1 + 1168);
     LOBYTE(v27_.v27) = *(_BYTE*)(a1 + 1176);
-    v19 = game_Unit_GetParam(v18);
+    v19 = game_Unit_GetParam(v18, (_QWORD)&v27_.v27, 1);
     v20 = *(_QWORD**)(a1 + 1168);
     v21 = *(_DWORD*)(a1 + 1180);
     LOBYTE(v26[0]) = *(_BYTE*)(a1 + 1176);
     v22 = game_Unit_GetParamLimit(v20, (unsigned __int8*)v26);
-    v23 = game_Unit_GetParam(*(_QWORD*)(a1 + 1168));
+    v23 = game_Unit_GetParam(*(_QWORD*)(a1 + 1168),
+                             (_QWORD)&(unsigned char){*(_BYTE*)(a1 + 1176)},
+                             0);
     StatusNum_1890220(v17, v19, v21, v22, 1, 0, v23);
     (*(void (**)(__int64, __int64))(*(_QWORD*)v17 + 40LL))(v17, 1);
   }

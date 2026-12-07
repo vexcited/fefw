@@ -466,33 +466,33 @@ void TrainingSceneDiff_14299d0(__int64 a1, unsigned int a2, const char* a3)
     unsigned __int64 v14;
     char* v15;
   } v13_;
-  _QWORD v16[2];
-  char v17;
-  __int64 v18;
-  struct {
-    char gap56_[1];
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    _QWORD v16[2];
+    char v17;
+    __int64 v18;
     char v19[151];
     char v20;
-    char gap209_[47];
+    char gapb1_[47];
     __int64 v21;
-  } v19_;
+  } v16_;
 
   v3 = *(_QWORD*)(*(_QWORD*)(a1 + 16) + 8LL * a2);
   if (v3 == 0) {
     return;
   }
-  v19_.v19[23] = 0;
-  v19_.v19[135] = 0;
-  v19_.v20 = 0;
-  v19_.v21 = 0;
-  v17 = 20;
-  strcpy(v19_.v19, "_D");
-  v18 = 0x335FAC9CE6BA9FE5LL;
+  v16_.v19[23] = 0;
+  v16_.v19[135] = 0;
+  v16_.v20 = 0;
+  v16_.v21 = 0;
+  v16_.v17 = 20;
+  strcpy(v16_.v19, "_D");
+  v16_.v18 = 0x335FAC9CE6BA9FE5LL;
   TrainingArgs_14261c0((void*)(&v13_), a1, v3, a2);
-  v16[0] = v13_.v13;
-  v16[1] = v13_.v14;
-  GameRoutine_60a020_alt1((__int64)&v17, a3);
-  v19_.v20 |= 2u;
+  v16_.v16[0] = v13_.v13;
+  v16_.v16[1] = v13_.v14;
+  GameRoutine_60a020_alt1((__int64)&v16_.v17, a3);
+  v16_.v20 |= 2u;
   v6 = (_QWORD*)GameData_21f4000;
   v7 = game_util_Format_alt1(GameData_1aa5e95, a2);
   v8 = strlen_alt1(v7);
@@ -521,7 +521,7 @@ void TrainingSceneDiff_14299d0(__int64 a1, unsigned int a2, const char* a3)
     memmove_alt1((__int64)v10, (__int64)v7, v9);
   }
   v10[v9] = 0;
-  SceneManager_138c000_alt1(v6, (unsigned __int8*)&v13_.v13, v3, (__int64)v16);
+  SceneManager_138c000_alt1(v6, (unsigned __int8*)&v13_.v13, v3, (__int64)v16_.v16);
   if ((v13_.v13 & 1) != 0 && v13_.v15 != nullptr) {
     v12 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -530,7 +530,7 @@ void TrainingSceneDiff_14299d0(__int64 a1, unsigned int a2, const char* a3)
     nn_mem_StandardAllocator_Free_alt2(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v12, (__int64)v13_.v15);
   }
-  GameRoutine_a0d9a0_alt1((__int64)v16);
+  GameRoutine_a0d9a0_alt1((__int64)v16_.v16);
 }
 
 __int64 game_facility_TrainingSceneDiff_Initialize_lambda0_Invoke(__int64 a1)

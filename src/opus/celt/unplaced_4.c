@@ -185,7 +185,7 @@ bool opus_celt_2ffe0(__int64 a1, unsigned int a2, int a3, _WORD* a4, _DWORD* a5,
   v9 = 2LL * (int)a2;
   v149_.v160 = a5;
   v10 = a4;
-  v11 = (_DWORD**)((char*)&v149_.v149 - ((v9 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+  v11 = (_DWORD**)((char*)__builtin_alloca((v9 + 15) & 0xFFFFFFFFFFFFFFF0LL));
   *(_DWORD*)a7 = 0;
   if (a6 != 0) {
     v12 = 5;
@@ -206,7 +206,7 @@ bool opus_celt_2ffe0(__int64 a1, unsigned int a2, int a3, _WORD* a4, _DWORD* a5,
   v149_.v150 = a6;
   v149_.v149 = a7;
   v149_.v151 = a4;
-  memset_plt((__int64)&v149_.v149 - ((v9 + 15) & 0xFFFFFFFFFFFFFFF0LL), 0, v9);
+  memset_plt((__int64)v11, 0, v9);
   v14 = a1;
   v149_.v166 = (unsigned int)a3;
   v149_.v167 = v8;

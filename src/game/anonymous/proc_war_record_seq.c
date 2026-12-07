@@ -59,8 +59,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -360,7 +360,7 @@ LABEL_19:
     v35_.v55 = 8;
     v35_.v41 = -65529;
     v35_.v42 = -65528;
-    v32 = GameRoutine_a4dbe0_alt1(v31, "MID_Chapter_PartStory", 0);
+    v32 = GameRoutine_a4dbe0_alt1(v31, "MID_Chapter_PartStory", 0, &v35_.v37);
     if (v32 != nullptr) {
       v33 = (__int64)v32;
       v34 = ui_LayoutAccessor_FindTextBox_alt1(v19, (__int64)"T_PartStory");
@@ -621,7 +621,7 @@ LABEL_19:
     v70_.v90 = 8;
     v70_.v76 = -65529;
     v70_.v77 = -65528;
-    v38 = GameRoutine_a4dbe0_alt1(v36, "MID_BtlMenu_TurnCount", 0);
+    v38 = GameRoutine_a4dbe0_alt1(v36, "MID_BtlMenu_TurnCount", 0, &v70_.v72);
     if (v38 != nullptr) {
       v39 = (__int64)v38;
       v40 = ui_LayoutAccessor_FindTextBox_alt1(v19, (__int64)"T_Turn");
@@ -669,7 +669,7 @@ LABEL_19:
     v70_.v90 = 8;
     v70_.v76 = -65529;
     v70_.v77 = -65528;
-    v49 = GameRoutine_a4dbe0_alt1(v48, "MID_Sys_Result_MVP", 0);
+    v49 = GameRoutine_a4dbe0_alt1(v48, "MID_Sys_Result_MVP", 0, &v70_.v72);
     if (v49 != nullptr) {
       v50 = (__int64)v49;
       v51 = ui_LayoutAccessor_FindTextBox_alt1(v19, (__int64)"T_MVP");

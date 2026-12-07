@@ -39,62 +39,68 @@ game_cmdbtl_anonymous_ProcCmdBtlSeqAfterResult_RunRestartBattleDialogProc_closur
   __int64 v14;
   __int64 v15;
   int v16;
-  _QWORD v18[4];
-  _QWORD* v19;
-  _QWORD v20[4];
-  _QWORD* v21;
-  _QWORD v22[4];
-  _QWORD* v23;
+  struct {
+    _QWORD v18[4];
+    _QWORD* v19;
+  } v18_;
+  struct {
+    _QWORD v20[4];
+    _QWORD* v21;
+  } v20_;
+  struct {
+    _QWORD v22[4];
+    _QWORD* v23;
+  } v22_;
   const char* v24;
 
   v2 = *a2;
   v24 = "MID_CmdBtl_RestartBattle_Last_Confirm";
   v3 = *(_QWORD*)(a1 + 8);
   v4 = *(_QWORD*)(v2 + 8);
-  v19 = v18;
-  v22[0] = GameData_20045d8;
-  v22[1] = v3;
+  v18_.v19 = v18_.v18;
+  v22_.v22[0] = GameData_20045d8;
+  v22_.v22[1] = v3;
   if (*(_QWORD*)(v4 + 152) != 0) {
     v5 = *(_QWORD*)(v4 + 152);
   }
   else {
     v5 = v4;
   }
-  v23 = v22;
-  v21 = v20;
-  v20[0] = GameData_2004658;
-  v18[0] = GameData_20046d8;
-  v6 = MapSortieMenu_871860(v5, &v24, v22, v20, v18);
-  if (v19 == v18) {
+  v22_.v23 = v22_.v22;
+  v20_.v21 = v20_.v20;
+  v20_.v20[0] = GameData_2004658;
+  v18_.v18[0] = GameData_20046d8;
+  v6 = MapSortieMenu_871860(v5, &v24, v22_.v22, v20_.v20, v18_.v18);
+  if (v18_.v19 == v18_.v18) {
     v7 = 32;
   }
   else {
-    if (v19 == nullptr) {
+    if (v18_.v19 == nullptr) {
       goto LABEL_9;
     }
     v7 = 40;
   }
-  (*(void (**)(__int64))(*v19 + v7))((__int64)v19);
+  (*(void (**)(__int64))(*v18_.v19 + v7))((__int64)v18_.v19);
 LABEL_9:
-  if (v21 == v20) {
+  if (v20_.v21 == v20_.v20) {
     v8 = 32;
   }
   else {
-    if (v21 == nullptr) {
+    if (v20_.v21 == nullptr) {
       goto LABEL_14;
     }
     v8 = 40;
   }
-  (*(void (**)(__int64))(*v21 + v8))((__int64)v21);
+  (*(void (**)(__int64))(*v20_.v21 + v8))((__int64)v20_.v21);
 LABEL_14:
-  if (v23 == v22) {
+  if (v22_.v23 == v22_.v22) {
     v9 = 32;
     goto LABEL_18;
   }
-  if (v23 != nullptr) {
+  if (v22_.v23 != nullptr) {
     v9 = 40;
   LABEL_18:
-    (*(void (**)(__int64))(*v23 + v9))((__int64)v23);
+    (*(void (**)(__int64))(*v22_.v23 + v9))((__int64)v22_.v23);
   }
   v10 = *(__int64**)(v6 + 232);
   v11 = *(__int64**)(v6 + 240);

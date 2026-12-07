@@ -7,8 +7,9 @@ __int64 GameRoutine_5c04f0(const char*, ...);
 __int64 GameRoutine_5c71a0(_QWORD, _QWORD, _QWORD);
 __int64 strcmp(_QWORD, _QWORD);
 long double GameRoutine_5b6970(__int64);
-__int64 CalculateAllocatedSizeHeap_Unknown2(__int64 a1, __int64 a2);
-__int64 CalculateAllocatedSizeHeap_Unknown3(__int64 a1);
+__int64 CalculateAllocatedSizeHeap_Unknown2(__int64 a1, __int64 a2,
+                                            __int64 a3);
+__int64 CalculateAllocatedSizeHeap_Unknown3(__int64 a1, __int64 a2);
 __int64 CalculateAllocatedSizeHeap_5c7020(
     __int64 result, __int64 (*a2)(__int64*, _QWORD, __int64), __int64 a3);
 __int64 CalculateAllocatedSizeHeap_5c7360(
@@ -101,22 +102,23 @@ __int64 CalculateAllocatedSizeHeap_5c6e20(__int64 a1, __int64 a2, __int64* a3)
   return result;
 }
 
-__int64 CalculateAllocatedSizeHeap_Unknown2(__int64 a1, __int64 a2)
+__int64 CalculateAllocatedSizeHeap_Unknown2(__int64 a1, __int64 a2,
+                                            __int64 a3)
 {
   __int64 result;
 
-  result = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 16LL))(
-      *(_QWORD*)(a1 + 8));
+  result = (*(__int64 (**)(__int64, __int64, __int64))(
+      **(_QWORD**)(a1 + 8) + 16LL))(*(_QWORD*)(a1 + 8), a2, a3);
   *(_QWORD*)(a1 + 16) += a2;
   ++*(_DWORD*)(a1 + 24);
   return result;
 }
 
-__int64 CalculateAllocatedSizeHeap_Unknown3(__int64 a1)
+__int64 CalculateAllocatedSizeHeap_Unknown3(__int64 a1, __int64 a2)
 {
   --*(_DWORD*)(a1 + 24);
-  return (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 24LL))(
-      *(_QWORD*)(a1 + 8));
+  return (*(__int64 (**)(__int64, __int64))(**(_QWORD**)(a1 + 8) + 24LL))(
+      *(_QWORD*)(a1 + 8), a2);
 }
 
 __int64 CalculateAllocatedSizeHeap_5c7020(

@@ -19,7 +19,7 @@ __int64 FileManager_10def0(__int64 a1);
 __int64 FileManager_10e120_alt1(__int64 a1, __int64 a2,
                                 float a3) __asm__("FileManager_10e120");
 __int64 FileManager_10e200(__int64 result, __int64 a2);
-__int64 FileManager_10e2c0();
+__int64 FileManager_10e2c0(__int64, __int64, __int64, unsigned int);
 bool snd_FileManager__destroyFile_lambda0_Invoke(__int64 a1, __int64* a2);
 __int64 snd_fnd_WeakHandle_set(__int64, __int64);
 extern __int64 snd_g_proxy_ptr[2];
@@ -128,7 +128,7 @@ __int64 FileManager_10e120(__int64 a1, __int64 a2)
   __int64 v15;
 
   v4 = COERCE_AS(__typeof__(v4),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
+                 (unsigned long long)(a2)),
   v5 = COERCE_AS(__typeof__(v5),
                  PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   result = snd_fnd_WeakHandle_get_alt1(a2),
@@ -209,7 +209,7 @@ __int64 FileManager_10e200(__int64 result, __int64 a2)
   __int64 v14;
 
   v3 = COERCE_AS(__typeof__(v3),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
+                 (unsigned long long)(a2)),
   v4 = COERCE_AS(__typeof__(v4),
                  PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   v13 = a2;
@@ -267,10 +267,12 @@ __int64 FileManager_10e200(__int64 result, __int64 a2)
   return result;
 }
 
-__int64 FileManager_10e2c0()
+// The manager itself goes unused, the listing comes from the target.
+__int64 FileManager_10e2c0(__int64 a1, __int64 a2, __int64 a3,
+                           unsigned int a4)
 {
-  return (*(__int64 (**)(__int64))(*(_QWORD*)snd_s_target + 296LL))(
-      snd_s_target);
+  return (*(__int64 (**)(__int64, __int64, __int64, unsigned int))(
+      *(_QWORD*)snd_s_target + 296LL))(snd_s_target, a2, a3, a4);
 }
 
 bool snd_FileManager__destroyFile_lambda0_Invoke(__int64 a1, __int64* a2)

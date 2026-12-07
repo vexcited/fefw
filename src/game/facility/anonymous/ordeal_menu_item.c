@@ -39,7 +39,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN game_g_random_mutex;
@@ -333,7 +333,7 @@ void OrdealMenuItem_Unknown73(__int64 a1)
   v36 = GameData_212e348 + 2;
   v45_.v45[0] = GameData_212e348 + 2;
   v45_.v45[1] = 0xFFFF0001FFFF0000LL;
-  v37 = GameRoutine_a4dbe0(v35, v33, 0);
+  v37 = GameRoutine_a4dbe0(v35, v33, 0, v45_.v45);
   if (v37 != nullptr) {
     v38 = v37;
   }
@@ -360,7 +360,7 @@ void OrdealMenuItem_Unknown73(__int64 a1)
   v45_.v47 = 0xFFFF0006FFFF0005LL;
   v45_.v61 = 8;
   v45_.v48 = 0xFFFF0008FFFF0007LL;
-  v40 = GameRoutine_a4dbe0(v39, "MID_TempleMenu_Trial_Help", 0);
+  v40 = GameRoutine_a4dbe0(v39, "MID_TempleMenu_Trial_Help", 0, v45_.v45);
   GameRoutine_60a020((__int64)v44, v40);
   if (*(_BYTE*)(a1 + 96) != 4) {
     v41 = *(_DWORD*)(a1 + 84);

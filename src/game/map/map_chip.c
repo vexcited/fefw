@@ -35,8 +35,11 @@ __int64 MapChip_19fc0b0(__int64 a1, __int64* a2)
   __int64 v6;
   __int64 v7;
   __int64 v8;
-  __int64 v9;
-  __int64 v10;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v9;
+    __int64 v10;
+  } v9_;
 
   result = a2[1];
   if (result == 0) {
@@ -62,17 +65,17 @@ __int64 MapChip_19fc0b0(__int64 a1, __int64* a2)
   }
 LABEL_5:
   v6 = a2[1];
-  v9 = 0;
-  v10 = 0;
+  v9_.v9 = 0;
+  v9_.v10 = 0;
   if (v6 != 0) {
-    v10 = std___1___shared_weak_count_lock(v6);
-    if (v10 != 0) {
-      v9 = *a2;
+    v9_.v10 = std___1___shared_weak_count_lock(v6);
+    if (v9_.v10 != 0) {
+      v9_.v9 = *a2;
     }
   }
-  GameRoutine_19fc190(a1, &v9);
-  v7 = v10;
-  if (v10 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
+  GameRoutine_19fc190(a1, &v9_.v9);
+  v7 = v9_.v10;
+  if (v9_.v10 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9_.v10 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
     std___1___shared_weak_count___release_weak(v7);

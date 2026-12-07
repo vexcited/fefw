@@ -36,26 +36,28 @@ void CorpsManager_973480(__int64 a1, __int64* a2);
 __int64 CorpsManager_971ee0(__int64 a1)
 {
   __int64 v1;
-  _QWORD v3[4];
-  _QWORD* v4;
+  struct {
+    _QWORD v3[4];
+    _QWORD* v4;
+  } v3_;
   __int64 v5;
 
   v5 = 0;
   if ((a1 & 0x80000000) != 0) {
     return 0;
   }
-  v3[0] = GameData_1fb0d30;
-  v3[1] = &v5;
-  v4 = v3;
-  game_CorpsManager_EachUnit(a1, v3);
-  if (v4 == v3) {
+  v3_.v3[0] = GameData_1fb0d30;
+  v3_.v3[1] = &v5;
+  v3_.v4 = v3_.v3;
+  game_CorpsManager_EachUnit(a1, v3_.v3);
+  if (v3_.v4 == v3_.v3) {
     v1 = 32;
     goto LABEL_7;
   }
-  if (v4 != nullptr) {
+  if (v3_.v4 != nullptr) {
     v1 = 40;
   LABEL_7:
-    (*(void (**)(__int64))(*v4 + v1))((__int64)v4);
+    (*(void (**)(__int64))(*v3_.v4 + v1))((__int64)v3_.v4);
   }
   return v5;
 }
@@ -63,23 +65,25 @@ __int64 CorpsManager_971ee0(__int64 a1)
 __int64 CorpsManager_9721d0()
 {
   __int64 v0;
-  _QWORD v2[4];
-  _QWORD* v3;
+  struct {
+    _QWORD v2[4];
+    _QWORD* v3;
+  } v2_;
   int v4;
 
   v4 = 0;
-  v2[0] = GameData_1fb0cb0;
-  v2[1] = &v4;
-  v3 = v2;
-  CorpsManager_9726e0(v2);
-  if (v3 == v2) {
+  v2_.v2[0] = GameData_1fb0cb0;
+  v2_.v2[1] = &v4;
+  v2_.v3 = v2_.v2;
+  CorpsManager_9726e0(v2_.v2);
+  if (v2_.v3 == v2_.v2) {
     v0 = 32;
     goto LABEL_5;
   }
-  if (v3 != nullptr) {
+  if (v2_.v3 != nullptr) {
     v0 = 40;
   LABEL_5:
-    (*(void (**)(__int64))(*v3 + v0))((__int64)v3);
+    (*(void (**)(__int64))(*v2_.v3 + v0))((__int64)v2_.v3);
   }
   return ((v4 & 2) != 0) + (v4 & 1) + ((v4 & 4) != 0) + ((v4 & 8) != 0) +
          ((v4 & 0x10) != 0) + ((v4 & 0x20) != 0) + ((v4 & 0x40) != 0) +
@@ -89,20 +93,22 @@ __int64 CorpsManager_9721d0()
 __int64 CorpsManager_9723f0(__int64 a1)
 {
   __int64 v1;
-  _QWORD v3[4];
-  _QWORD* v4;
+  struct {
+    _QWORD v3[4];
+    _QWORD* v4;
+  } v3_;
 
-  v3[0] = GameData_1fb0f30;
-  v4 = v3;
-  game_CorpsManager_EachUnit(a1, v3);
-  if (v4 == v3) {
+  v3_.v3[0] = GameData_1fb0f30;
+  v3_.v4 = v3_.v3;
+  game_CorpsManager_EachUnit(a1, v3_.v3);
+  if (v3_.v4 == v3_.v3) {
     v1 = 32;
     goto LABEL_5;
   }
-  if (v4 != nullptr) {
+  if (v3_.v4 != nullptr) {
     v1 = 40;
   LABEL_5:
-    (*(void (**)(__int64))(*v4 + v1))((__int64)v4);
+    (*(void (**)(__int64))(*v3_.v4 + v1))((__int64)v3_.v4);
   }
   GameRoutine_972290(0);
   GameRoutine_972290(1);
@@ -243,20 +249,22 @@ __int64 CorpsManager_9726e0(__int64 a1)
 __int64 CorpsManager_9728b0()
 {
   __int64 v0;
-  _QWORD v2[4];
-  _QWORD* v3;
+  struct {
+    _QWORD v2[4];
+    _QWORD* v3;
+  } v2_;
 
-  v2[0] = GameData_1fb1030;
-  v3 = v2;
-  CorpsManager_9726e0(v2);
-  if (v3 == v2) {
+  v2_.v2[0] = GameData_1fb1030;
+  v2_.v3 = v2_.v2;
+  CorpsManager_9726e0(v2_.v2);
+  if (v2_.v3 == v2_.v2) {
     v0 = 32;
     goto LABEL_5;
   }
-  if (v3 != nullptr) {
+  if (v2_.v3 != nullptr) {
     v0 = 40;
   LABEL_5:
-    (*(void (**)(__int64))(*v3 + v0))((__int64)v3);
+    (*(void (**)(__int64))(*v2_.v3 + v0))((__int64)v2_.v3);
   }
   GameRoutine_972290(0);
   GameRoutine_972290(1);

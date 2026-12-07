@@ -146,10 +146,12 @@ void VibVoice_13f5c0(__int64 a1, __int64 a2)
   __int64 v39;
   __int64 v40;
   __int64 v41;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 v42;
     float v43;
     float v44;
+    char gap16_[184];
   } v42_;
 
   v2 = (_BYTE*)(a1 + 4096);
@@ -1805,6 +1807,7 @@ __int64 VibVoice_Destructor(__int64 a1)
   unsigned __int16 v8;
   unsigned int v9;
   __int64 v10;
+  __int64 v11;
 
   v1 = a1 + 4096;
   v3 = GameData_21346a0;
@@ -1851,8 +1854,10 @@ __int64 VibVoice_Destructor(__int64 a1)
     snd_fnd_WeakHandle_reset_alt1(a1 + 6104);
   }
   if (*(_QWORD*)(a1 + 6136) != 0) {
+    v11 = *(_QWORD*)(a1 + 6136);
     *(_QWORD*)(a1 + 6136) = 0;
-    (*(void (**)(__int64))(*(_QWORD*)snd_g_proxy + 560LL))(snd_g_proxy);
+    (*(void (**)(__int64, __int64))(*(_QWORD*)snd_g_proxy + 560LL))(
+        snd_g_proxy, v11);
   }
   return Voice_Destructor(a1);
 }

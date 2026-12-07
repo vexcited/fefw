@@ -1,10 +1,11 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ed000(void);
+__int64 GameRoutine_16ed000(_QWORD*);
 __int64 GameRoutine_16ed430(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16ef100(_QWORD, _QWORD);
 __int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -38,8 +39,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 __int64 TrainingMenuItem_Unknown76(__int64 a1, _QWORD* a2, int a3);
@@ -150,14 +151,16 @@ __int64 TrainingMenuItem_Unknown55(__int64 a1)
   int v9;
   __int64 v10;
   char v11;
-  _QWORD v13[4];
-  _QWORD* v14;
+  struct {
+    _QWORD v13[4];
+    _QWORD* v14;
+  } v13_;
   __int64 v15;
 
-  GameRoutine_16ed000();
-  v2 = v13;
-  v13[0] = GameData_1faf558;
-  v14 = v13;
+  GameRoutine_16ed000(a1);
+  v2 = v13_.v13;
+  v13_.v13[0] = GameData_1faf558;
+  v13_.v14 = v13_.v13;
   v3 = *(_QWORD*)GameData_212c6c0[0];
   if (*(_QWORD*)GameData_212c6c0[0] == 0) {
     v11 = 0;
@@ -183,25 +186,25 @@ __int64 TrainingMenuItem_Unknown55(__int64 a1)
       v5 += 368;
       if (v5 == v6) {
         v11 = 0;
-        v2 = v13;
+        v2 = v13_.v13;
         goto LABEL_18;
       }
     }
   }
-  v2 = v13;
+  v2 = v13_.v13;
   v10 = 32;
   v11 = 0;
   if (v5 == v6 || v5 == 0) {
     goto LABEL_18;
   }
   v15 = v5;
-  v11 = GameRoutine_94e9c0(v13, &v15);
-  v2 = v14;
-  if (v14 == v13) {
+  v11 = GameRoutine_94e9c0(v13_.v13, &v15);
+  v2 = v13_.v14;
+  if (v13_.v14 == v13_.v13) {
     v10 = 32;
     goto LABEL_18;
   }
-  if (v14 != nullptr) {
+  if (v13_.v14 != nullptr) {
     v10 = 40;
   LABEL_18:
     (*(void (**)(_QWORD*))(*v2 + v10))(v2);
@@ -218,7 +221,9 @@ __int64 TrainingMenuItem_Unknown73_15f65b0(_QWORD* a1)
   char* v6;
   __int64 v7;
   __int64 v8;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   (*(void (**)(_QWORD*, __int64))(*a1 + 592LL))(a1, 1);
   v2 = a1[1];
   if (v2 != 0 && (v3 = __dynamic_cast(a1[1], GameData_212e030[0],
@@ -230,7 +235,7 @@ __int64 TrainingMenuItem_Unknown73_15f65b0(_QWORD* a1)
   }
   v5 = LayoutAccessor_155fbe0(v4, "L_ReceptionTime");
   v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                               "MID_Facility_OpeningHour", 0);
+                               "MID_Facility_OpeningHour", 0, &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox_alt1(v5, (__int64)"T_Txt");

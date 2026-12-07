@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -35,8 +36,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameHr_6ed030(__int64);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
@@ -61,7 +62,9 @@ __int64 GetItemMenuItem_Unknown55(__int64 a1)
   _BYTE* v17;
   _BYTE* v18;
   _BYTE* v19;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   result = *(_QWORD*)(a1 + 56);
   if (result != 0) {
     result = std___1___shared_weak_count_lock_alt1(result);
@@ -82,7 +85,7 @@ __int64 GetItemMenuItem_Unknown55(__int64 a1)
         GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704,
                                 v8);
         GameHr_a51e10(*v7 + 14704, 1u, v6, 0);
-        v9 = GameRoutine_a4dbe0_alt1(*v7, "MID_HonorLvMenu_GetItem", 0);
+        v9 = GameRoutine_a4dbe0_alt1(*v7, "MID_HonorLvMenu_GetItem", 0, &tag_);
         if (v9 != nullptr) {
           v10 = (__int64)v9;
           v11 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");

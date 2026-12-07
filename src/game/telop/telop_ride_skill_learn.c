@@ -37,13 +37,16 @@ __int64 TelopRideSkillLearn_Unknown56(__int64 a1)
   unsigned __int64 v1;
   unsigned __int64 v2;
   unsigned __int64 v4;
-  __int128 v6;
-  __int64 v7;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int128 v6;
+    __int64 v7;
+  } v6_;
 
   v1 = *(unsigned __int8*)(a1 + 824);
   v2 = *(_QWORD*)(a1 + 832);
-  v7 = 0;
-  v6 = (__typeof__(v6)){0};
+  v6_.v7 = 0;
+  v6_.v6 = (__typeof__(v6_.v6)){0};
   if ((v1 & 1) != 0) {
     v4 = v2;
   }
@@ -51,14 +54,14 @@ __int64 TelopRideSkillLearn_Unknown56(__int64 a1)
     v4 = v1 >> 1;
   }
   if (v4 != 0) {
-    *(_WORD*)((char*)&v6 + 9) = 28239;
-    *(_QWORD*)((char*)&v6 + 1) = *(_QWORD*)"Pos_TalkOn";
+    *(_WORD*)((char*)&v6_.v6 + 9) = 28239;
+    *(_QWORD*)((char*)&v6_.v6 + 1) = *(_QWORD*)"Pos_TalkOn";
   }
   else {
-    DWORD2(v6) = 1717981035;
-    *(_QWORD*)((char*)&v6 + 1) = *(_QWORD*)"Pos_TalkOff";
+    DWORD2(v6_.v6) = 1717981035;
+    *(_QWORD*)((char*)&v6_.v6 + 1) = *(_QWORD*)"Pos_TalkOff";
   }
-  LayoutAccessor_1562cf0(a1 + 168, (const char*)&v6 + 1);
+  LayoutAccessor_1562cf0(a1 + 168, (const char*)&v6_.v6 + 1);
   return LayoutAccessor_1562cf0(a1 + 168, "Type_TitleOff");
 }
 

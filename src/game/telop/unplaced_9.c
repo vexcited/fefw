@@ -23,7 +23,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* game_g_hero_ids;
 extern __int64* GameData_212e348;
@@ -74,8 +74,7 @@ void game_telop_137ab20(__int64 a1, __int64 a2, int a3)
   char* v34;
   char* v35;
   __int64 v36;
-  _QWORD v37[2];
-  char* v38;
+  _QWORD v37[3];
   __int64 v39;
   char v40[4];
 
@@ -192,7 +191,7 @@ void game_telop_137ab20(__int64 a1, __int64 a2, int a3)
     v31 = (const char*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager,
                                                       v32, 16, 0);
     v37[1] = v29;
-    v38 = v31;
+    v37[2] = (_QWORD)(v31);
     v37[0] = v32 | 1;
     goto LABEL_39;
   }
@@ -205,27 +204,27 @@ void game_telop_137ab20(__int64 a1, __int64 a2, int a3)
   v31[v29] = 0;
   v33 = (float)(v30 + -0x1.c200000000000p+9f) / 0x1.9000000000000p+8f;
   if ((v37[0] & 1) != 0) {
-    v34 = v38;
+    v34 = ((char*)v37[2]);
   }
   else {
     v34 = (char*)v37 + 1;
   }
   GameHr_1562680(a1 + 168, v34, 0x0.0p+0f);
   if ((v37[0] & 1) != 0) {
-    v35 = v38;
+    v35 = ((char*)v37[2]);
   }
   else {
     v35 = (char*)v37 + 1;
   }
   LayoutAccessor_15636c0(a1 + 168, (__int64)v35, 0,
                          v33 * 0x1.9000000000000p+6f);
-  if ((v37[0] & 1) != 0 && v38 != nullptr) {
+  if ((v37[0] & 1) != 0 && ((char*)v37[2]) != nullptr) {
     v36 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v36 = 56;
     }
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v36,
-                                  (__int64)v38);
+                                  (__int64)((char*)v37[2]));
   }
 }
 
@@ -461,7 +460,7 @@ __int64 game_telop_1380b90(__int64 a1)
       v55_.v73 = 8;
       v55_.v59 = -65529;
       v55_.v60 = -65528;
-      v20 = GameRoutine_a4dbe0(msg_MessageManager_instance_, v19, 0);
+      v20 = GameRoutine_a4dbe0(msg_MessageManager_instance_, v19, 0, &v55_.v55);
     }
     else {
       v20 = *msg_MessageManager_empty_text__ptr;

@@ -26,9 +26,11 @@ __attribute__((swiftcall)) void game_sound_80e590(PSEUDO_X8 x8_, __int64 result,
     __int64 v8;
     int v9;
   } v8_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 v10;
     int v11;
+    char gap12_[188];
   } v10_;
   struct {
     _QWORD v12[25];

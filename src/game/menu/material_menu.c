@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15d2910(_QWORD, _QWORD);
@@ -31,8 +33,8 @@ __int64 game_menu_MaterialMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
                                                             _QWORD* a3);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void MaterialMenu_18706d0(__int64 a1);
@@ -57,7 +59,9 @@ void MaterialMenu_18706d0(__int64 a1)
   char* v6;
   __int64 v7;
   __int64 v8;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v1 = *(unsigned __int8*)(a1 + 1064);
   if (v1 == 6) {
     v1 = *(_DWORD*)(a1 + 660);
@@ -73,7 +77,8 @@ void MaterialMenu_18706d0(__int64 a1)
   else {
     v5 = GameData_20f47b8[v4];
   }
-  v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v5, 0);
+  v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v5, 0,
+                               &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),

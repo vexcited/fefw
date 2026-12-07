@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_27db90(_QWORD, _QWORD);
+__int64 GameRoutine_27db90(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_27dbe0(_QWORD);
 __int64 GameRoutine_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_2a0de0(_QWORD, _QWORD);
@@ -72,7 +72,8 @@ __int64 SoundHeap_27bfd0(__int64 a1, __int64 a2, unsigned __int64 a3)
   if (v7 && (GameRoutine_2a4220(a1 + 40, (a2 + 4095) & 0xFFFFFFFFFFFFF000LL,
                                 v8 & 0xFFFFFFFFFFFFF000LL) &
              1) != 0) {
-    GameRoutine_27db90(a1 + 64, (a2 + 4095) & 0xFFFFFFFFFFFFF000LL);
+    GameRoutine_27db90(a1 + 64, (a2 + 4095) & 0xFFFFFFFFFFFFF000LL,
+                       v8 & 0xFFFFFFFFFFFFF000LL);
     v9 = 1;
     *(_BYTE*)(a1 + 72) = 1;
   }

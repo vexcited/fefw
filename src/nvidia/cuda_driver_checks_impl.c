@@ -1258,8 +1258,8 @@ bool cuda_driver_checks_1031f0(__int64 a1)
 
 bool cuda_driver_checks_103220(__int64 a1)
 {
-  return *((_BYTE*)&CudaDriverRoutine_4e68 + (_QWORD)CudaDriverData_1422118) ==
-             0 &&
+  return *((_BYTE*)&CudaDriverRoutine_4e68 + (_QWORD)CudaDriverData_1422118 +
+           1) == 0 &&
          *(_BYTE*)(a1 + 137) == 0;
 }
 

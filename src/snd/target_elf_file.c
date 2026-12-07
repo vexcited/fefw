@@ -4,11 +4,11 @@
 
 __int64 ConstructString_1901f0(_QWORD);
 __int64 GameRoutine_14a650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14ab40(_QWORD);
-__int64 GameRoutine_14ad40(_QWORD);
+__int64 GameRoutine_14ab40(_QWORD, const char*);
+__int64 GameRoutine_14ad40(_QWORD, const char*);
 __int64 GameRoutine_179810(_QWORD);
 __int64 GameRoutine_190240(_QWORD);
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6542d0(_QWORD, _QWORD);
 __int64 GameRoutine_6544c0(_QWORD, _QWORD);
 __int64 GameRoutine_a392e0(__int64, const char*, ...);
@@ -35,8 +35,8 @@ __int64 TargetElfFile_Unknown6(_QWORD* a1);
 __int64 TargetElfFile_Unknown7(__int64 a1);
 __int64 TargetElfFile_Unknown9(__int64 a1);
 __int64 TargetElfFile_Unknown10(__int64 a1);
-__int64 TargetElfFile_Unknown14(_QWORD* a1);
-__int64 TargetElfFile_Unknown15(_QWORD* a1);
+__int64 TargetElfFile_Unknown14(_QWORD* a1, const char* a2);
+__int64 TargetElfFile_Unknown15(_QWORD* a1, const char* a2);
 _DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("GameRoutine_6544c0");
 _QWORD*
 ConstructString_1901f0_alt1(_QWORD* result) __asm__("ConstructString_1901f0");
@@ -66,16 +66,17 @@ __int64 TargetElfFile_Destructor(_QWORD* a1)
   *a1 = snd_TargetElfFile_vtable;
   v3 = snd_g_memory_ptr[0];
   if (v1 != 0) {
-    (*(void (**)(_QWORD))(**(_QWORD**)snd_g_memory_ptr[0] + 24LL))(
-        *snd_g_memory_ptr[0]);
+    (*(void (**)(_QWORD, _QWORD))(**(_QWORD**)snd_g_memory_ptr[0] + 24LL))(
+        *snd_g_memory_ptr[0], v1);
   }
   v4 = a1[9];
   if (v4 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v4 + 8));
+    GameRoutine_634d80(*(_QWORD*)(v4 + 8), v4);
     a1[9] = 0;
   }
   if (a1[12] != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)*v3 + 24LL))(*v3);
+    (*(void (**)(__int64, __int64))(*(_QWORD*)*v3 + 24LL))(*v3,
+                                                         a1[12]);
     a1[12] = 0;
   }
   return GameRoutine_179810(a1);
@@ -92,8 +93,8 @@ void TargetElfFile_DeletingDestructor(_QWORD* a1)
   *a1 = snd_TargetElfFile_vtable;
   v3 = snd_g_memory_ptr[0];
   if (v1 != 0) {
-    (*(void (**)(_QWORD))(**(_QWORD**)snd_g_memory_ptr[0] + 24LL))(
-        *snd_g_memory_ptr[0]);
+    (*(void (**)(_QWORD, _QWORD))(**(_QWORD**)snd_g_memory_ptr[0] + 24LL))(
+        *snd_g_memory_ptr[0], v1);
   }
   v4 = a1[9];
   if (v4 != 0) {
@@ -101,7 +102,8 @@ void TargetElfFile_DeletingDestructor(_QWORD* a1)
     a1[9] = 0;
   }
   if (a1[12] != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)*v3 + 24LL))(*v3);
+    (*(void (**)(__int64, __int64))(*(_QWORD*)*v3 + 24LL))(*v3,
+                                                         a1[12]);
     a1[12] = 0;
   }
   ProxySnd_179810((__int64)a1);
@@ -290,7 +292,7 @@ __int64 TargetElfFile_Unknown7(__int64 a1)
         v9 = *(_QWORD*)(a1 + 72);
         v5 = a1;
         if (v9 != 0) {
-          GameRoutine_634d80(*(_QWORD*)(v9 + 8));
+          GameRoutine_634d80(*(_QWORD*)(v9 + 8), v9);
           v5 = a1;
           *(_QWORD*)(a1 + 72) = 0;
         }
@@ -337,7 +339,7 @@ __int64 TargetElfFile_Unknown10(__int64 a1)
   return *v2;
 }
 
-__int64 TargetElfFile_Unknown14(_QWORD* a1)
+__int64 TargetElfFile_Unknown14(_QWORD* a1, const char* a2)
 {
   __int64 v2;
   __int64 v3;
@@ -354,10 +356,10 @@ __int64 TargetElfFile_Unknown14(_QWORD* a1)
     v2 = v5;
     a1[11] = v5;
   }
-  return GameRoutine_14ab40(v2);
+  return GameRoutine_14ab40(v2, a2);
 }
 
-__int64 TargetElfFile_Unknown15(_QWORD* a1)
+__int64 TargetElfFile_Unknown15(_QWORD* a1, const char* a2)
 {
   __int64 v2;
   __int64 v3;
@@ -374,7 +376,7 @@ __int64 TargetElfFile_Unknown15(_QWORD* a1)
     v2 = v5;
     a1[11] = v5;
   }
-  return GameRoutine_14ad40(v2);
+  return GameRoutine_14ad40(v2, a2);
 }
 
 #pragma GCC visibility pop

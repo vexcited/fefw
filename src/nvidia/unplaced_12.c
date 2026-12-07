@@ -8,7 +8,7 @@ __int64 NvColorFormatFromString_plt(_QWORD);
 
 __int64 NvOsAlloc_plt(_QWORD);
 
-__int64 NvOsDrvClose_plt(void);
+__int64 NvOsDrvClose_plt(_QWORD);
 
 __int64 NvOsDrvIoctl_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 
@@ -83,13 +83,13 @@ extern void (*SdkData_ea42d0)(_QWORD, __int64, _QWORD);
 
 unsigned int* nvrm_surface_query_6078c0(unsigned int* result);
 
-void __attribute__((noreturn)) NvOsAllocAlign_0(__int64 a1, __int64 a2);
+__int64 NvOsAllocAlign_0(__int64 a1, __int64 a2);
 
-void __attribute__((noreturn)) NvOsAlloc_0(__int64 a1);
+__int64 NvOsAlloc_0(__int64 a1);
 
-void __attribute__((noreturn)) NvOsRealloc_0(__int64 a1, __int64 a2);
+__int64 NvOsRealloc_0(__int64 a1, __int64 a2);
 
-void __attribute__((noreturn)) NvOsFree_0(__int64 a1);
+__int64 NvOsFree_0(__int64 a1);
 
 __int64 nvidia_5f7a90(void* a1, __int64 a2, const char* a3);
 
@@ -112,9 +112,9 @@ __int64 nvidia_5f7a90(void* a1, __int64 a2, const char* a3)
   __int16 v16;
 
   v6 = COERCE_AS(__typeof__(v6),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
+                 (unsigned long long)(a3)),
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+                 (unsigned long long)(a3));
   v4 = (unsigned int)a3;
   if ((unsigned int)strcmp_plt(a1, "nvn_no_vsync_capability", a3) != 0 &&
       (unsigned int)strcmp_plt(a1, "0xbaed2s", v6) != 0 &&
@@ -141,7 +141,7 @@ __int64 nvidia_5f7a90(void* a1, __int64 a2, const char* a3)
       atomic_compare_exchange_strong((atomic_uint* volatile)&SdkData_ea4230,
                                      (unsigned int*)&v12, v11);
       if (v12 != -1) {
-        NvOsDrvClose_plt(),
+        NvOsDrvClose_plt(v11),
             v6 = COERCE_AS(__typeof__(v6),
                            PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
             v8 = COERCE_AS(__typeof__(v8),

@@ -51,7 +51,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_9e65a0(unsigned __int8, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_2124f28[])();
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -979,7 +979,7 @@ LABEL_13:
     v54_.v72 = 8;
     v54_.v58 = -65529;
     v54_.v59 = -65528;
-    v14 = GameRoutine_a4dbe0(v13, "MID_Sys_Reliance_Rank_C", 0);
+    v14 = GameRoutine_a4dbe0(v13, "MID_Sys_Reliance_Rank_C", 0, &v54_.v54);
     if (v14 != nullptr) {
       v15 = (__int64)v14;
       v16 = ui_LayoutAccessor_FindTextBox(v12, (__int64)"T_Rank");
@@ -1060,7 +1060,7 @@ LABEL_32:
     v54_.v72 = 8;
     v54_.v58 = -65529;
     v54_.v59 = -65528;
-    v26 = GameRoutine_a4dbe0(v25, "MID_Sys_Reliance_Rank_B", 0);
+    v26 = GameRoutine_a4dbe0(v25, "MID_Sys_Reliance_Rank_B", 0, &v54_.v54);
     if (v26 != nullptr) {
       v27 = (__int64)v26;
       v28 = ui_LayoutAccessor_FindTextBox(v24, (__int64)"T_Rank");
@@ -1141,7 +1141,7 @@ LABEL_51:
     v54_.v72 = 8;
     v54_.v58 = -65529;
     v54_.v59 = -65528;
-    v38 = GameRoutine_a4dbe0(v37, "MID_Sys_Reliance_Rank_A", 0);
+    v38 = GameRoutine_a4dbe0(v37, "MID_Sys_Reliance_Rank_A", 0, &v54_.v54);
     if (v38 != nullptr) {
       v39 = (__int64)v38;
       v40 = ui_LayoutAccessor_FindTextBox(v36, (__int64)"T_Rank");
@@ -1220,7 +1220,7 @@ LABEL_70:
       v54_.v72 = 8;
       v54_.v58 = -65529;
       v54_.v59 = -65528;
-      v50 = GameRoutine_a4dbe0(v49, "MID_Sys_Reliance_Rank_S", 0);
+      v50 = GameRoutine_a4dbe0(v49, "MID_Sys_Reliance_Rank_S", 0, &v54_.v54);
       if (v50 != nullptr) {
         v51 = (__int64)v50;
         v52 = ui_LayoutAccessor_FindTextBox(v48, (__int64)"T_Rank");

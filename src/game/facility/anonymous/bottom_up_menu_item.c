@@ -106,8 +106,10 @@ __int64 BottomUpMenuItem_9bb710(__int64 a1)
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  _QWORD v9[4];
-  _QWORD* v10;
+  struct {
+    _QWORD v9[4];
+    _QWORD* v10;
+  } v9_;
   _BYTE v11[168];
 
   v1 = *(_QWORD*)(a1 + 8);
@@ -121,18 +123,18 @@ __int64 BottomUpMenuItem_9bb710(__int64 a1)
   v5 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 592LL))(a1);
   GameRoutine_16ee370(v11, v4, v5);
   v6 = *(unsigned int*)(a1 + 84);
-  v9[0] = GameData_1fb4668;
-  v9[1] = a1;
-  v10 = v9;
-  GameRoutine_15e7650(v11, v6, v9);
-  if (v10 == v9) {
+  v9_.v9[0] = GameData_1fb4668;
+  v9_.v9[1] = a1;
+  v9_.v10 = v9_.v9;
+  GameRoutine_15e7650(v11, v6, v9_.v9);
+  if (v9_.v10 == v9_.v9) {
     v7 = 32;
     goto LABEL_9;
   }
-  if (v10 != nullptr) {
+  if (v9_.v10 != nullptr) {
     v7 = 40;
   LABEL_9:
-    (*(void (**)(__int64))(*v10 + v7))((__int64)v10);
+    (*(void (**)(__int64))(*v9_.v10 + v7))((__int64)v9_.v10);
   }
   (*(void (**)(__int64, _BYTE*))(*(_QWORD*)a1 + 600LL))(a1, v11);
   return GameRoutine_16ee520(v11);

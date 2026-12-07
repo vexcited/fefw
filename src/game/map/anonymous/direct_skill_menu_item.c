@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -18,8 +19,8 @@ __int64 GameRoutine_60a020_alt1(__int64,
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 char* GameHr_6fbd80(__int64, int);
-char* GameRoutine_a4dbe0_alt1(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 
 __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)
@@ -43,7 +44,9 @@ __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)
   signed int v19;
   __int64* v20;
   char* v21;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = *(_DWORD*)(result + 84);
   if ((v2 & 0xFFF) != 0) {
     v3 = (_DWORD*)result;
@@ -92,8 +95,8 @@ __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)
           v20 = msg_MessageManager_instance__ptr[0];
           GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, v19,
                         0);
-          v21 =
-              GameRoutine_a4dbe0_alt1(*v20, "MID_BtlMenu_Warning_AfterTurn", 0);
+          v21 = GameRoutine_a4dbe0_alt1(*v20, "MID_BtlMenu_Warning_AfterTurn",
+                                        0, &tag_);
           result = GameRoutine_60a020_alt1(a2 + 32, v21);
           *(_BYTE*)(a2 + 77) = 1;
         }

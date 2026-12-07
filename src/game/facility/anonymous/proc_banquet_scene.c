@@ -623,24 +623,28 @@ void ProcBanquetScene_194ec50(__int64 a1)
 void ProcBanquetScene_Unknown18()
 {
   __int64 v0;
-  char v1;
-  unsigned __int64 v2;
-  __int16 v3;
-  char v4;
-  __int64 v5;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    char v1;
+    unsigned __int64 v2;
+    __int16 v3;
+    char v4;
+    char gapc_[4];
+    __int64 v5;
+  } v1_;
 
-  v4 = 0;
-  v1 = 20;
-  v3 = -19282;
-  v2 = 0xE597A5E95F4D4742LL;
-  GameRoutine_1487cc0_alt1((__int64)&v1, 0x13F000000LL);
-  if ((v1 & 1) != 0 && v5 != 0) {
+  v1_.v4 = 0;
+  v1_.v1 = 20;
+  v1_.v3 = -19282;
+  v1_.v2 = 0xE597A5E95F4D4742LL;
+  GameRoutine_1487cc0_alt1((__int64)&v1_.v1, 0x13F000000LL);
+  if ((v1_.v1 & 1) != 0 && v1_.v5 != 0) {
     v0 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v0 = 56;
     }
     nn_mem_StandardAllocator_Free_alt1(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v0, v5);
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v0, v1_.v5);
   }
 }
 
@@ -699,24 +703,28 @@ void ProcBanquetScene_Destructor_194eee0(_QWORD* a1)
 void ProcBanquetScene_Unknown2()
 {
   __int64 v0;
-  char v1;
-  unsigned __int64 v2;
-  __int16 v3;
-  char v4;
-  __int64 v5;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    char v1;
+    unsigned __int64 v2;
+    __int16 v3;
+    char v4;
+    char gapc_[4];
+    __int64 v5;
+  } v1_;
 
-  v4 = 0;
-  v1 = 20;
-  v3 = -19282;
-  v2 = 0xE597A5E95F4D4742LL;
-  GameRoutine_1487cc0_alt1((__int64)&v1, 0x13F000000LL);
-  if ((v1 & 1) != 0 && v5 != 0) {
+  v1_.v4 = 0;
+  v1_.v1 = 20;
+  v1_.v3 = -19282;
+  v1_.v2 = 0xE597A5E95F4D4742LL;
+  GameRoutine_1487cc0_alt1((__int64)&v1_.v1, 0x13F000000LL);
+  if ((v1_.v1 & 1) != 0 && v1_.v5 != 0) {
     v0 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v0 = 56;
     }
     nn_mem_StandardAllocator_Free_alt1(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v0, v5);
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v0, v1_.v5);
   }
 }
 

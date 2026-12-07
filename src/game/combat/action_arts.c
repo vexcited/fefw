@@ -100,11 +100,13 @@ _DWORD* game_combat_ActionArts_OnEnter(__int64 a1)
   const char* v42;
   __int64 v43;
   __int64 v44;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 (**v45)();
     __int64 v46;
     char gap32_[16];
     __int64* v47;
+    char gap40_[160];
   } v45_;
 
   v2 = GameData_212d448[0];
@@ -120,6 +122,7 @@ _DWORD* game_combat_ActionArts_OnEnter(__int64 a1)
     *(_DWORD*)(v7 + 672) = 0;
     v8 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL);
     v9 = *(_QWORD*)(v8 + 40);
+    (void)*(volatile __int64*)(*(_QWORD*)(v8 + 32) + 8);
     v10 = *(_QWORD*)(v9 + 392);
     v11 = *(_QWORD*)(v9 + 400);
     if (v11 != 0) {
@@ -156,7 +159,9 @@ _DWORD* game_combat_ActionArts_OnEnter(__int64 a1)
                                     memory_order_relaxed);
           v19 = *(_QWORD*)(v17 + 40);
           v20 = *(_QWORD*)(v18 + 8) == -1 || v19 == 0;
-          if (v20 || (v21 = *(_QWORD*)(v19 + 80)) == 0 ||
+          if (v20 ||
+              ((void)*(volatile __int64*)(v18 + 8),
+               (v21 = *(_QWORD*)(v19 + 80)) == 0) ||
               (*(_QWORD*)(v21 + 8) != -1 ? (v22 = *(_QWORD*)(v19 + 88) == 0)
                                          : (v22 = true),
                v22 || *(_QWORD*)(v18 + 8) == -1)) {
@@ -202,6 +207,7 @@ _DWORD* game_combat_ActionArts_OnEnter(__int64 a1)
                                   memory_order_relaxed);
         goto LABEL_46;
       }
+      (void)*(volatile __int64*)(*(_QWORD*)(v26[63] + 80LL) + 8);
       v32 = *(_QWORD*)(*(_QWORD*)(v26[63] + 88LL) + 112LL);
       *(_DWORD*)(v32 + 148) = 0;
       v45_.v45 = nullptr;
@@ -254,6 +260,7 @@ _DWORD* game_combat_ActionArts_OnEnter(__int64 a1)
       v38 = (char*)(v31 + 33);
     }
     strcpy(v38, "Signal_Chant");
+    (void)*(volatile __int64*)(*(_QWORD*)(v31 + 8) + 8);
     v39 = *(unsigned __int8*)(v31 + 32);
     v40 = (v39 & 1) == 0;
     v41 = v39 >> 1;
@@ -367,7 +374,9 @@ float ActionArts_Unknown7(__int64 a1)
                                   memory_order_relaxed);
         v8 = *(_QWORD*)(v6 + 40);
         v9 = *(_QWORD*)(v7 + 8) == -1 | v8 == 0;
-        if (v9 || (v10 = *(_QWORD*)(v8 + 80)) == 0 ||
+        if (v9 ||
+            ((void)*(volatile __int64*)(v7 + 8),
+             (v10 = *(_QWORD*)(v8 + 80)) == 0) ||
             (*(_QWORD*)(v10 + 8) != -1 ? (v11 = *(_QWORD*)(v8 + 88) == 0)
                                        : (v11 = true),
              v11 || *(_QWORD*)(v7 + 8) == -1)) {
@@ -402,6 +411,7 @@ float ActionArts_Unknown7(__int64 a1)
       goto LABEL_47;
     }
     v21 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 88LL);
+    (void)*(volatile __int64*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 80LL) + 8);
     v22 = *(_QWORD*)(v21 + 392);
     v23 = *(_QWORD*)(v21 + 400);
     if (v23 != 0) {

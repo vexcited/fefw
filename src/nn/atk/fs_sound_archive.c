@@ -101,8 +101,9 @@ bool FsSoundArchive_276120(__int64 a1, const char* a2)
   const char* v14;
   char v15;
   int v16;
-  char v17[255];
-  _BYTE v18[384];
+  // One buffer. The header is read at the 256-byte boundary inside it, the
+  // directory of the path goes over it afterwards.
+  char v17[639];
 
   if ((FileStreamImpl_Unknown12_alt1(a1 + 744, a2, 1) & 0x80000000) != 0) {
     return false;
@@ -112,13 +113,14 @@ bool FsSoundArchive_276120(__int64 a1, const char* a2)
   *(_DWORD*)(a1 + 876) = v4 + 1;
   memset_alt1((__int64)v17, 0, 0x238u);
   if (FileStreamImpl_Unknown4_alt1((_QWORD*)(a1 + 744),
-                                   (unsigned __int64)v18 & 0xFFFFFFFFFFFFFF00LL,
+                                   (unsigned __int64)(v17 + 255) &
+                                       0xFFFFFFFFFFFFFF00LL,
                                    256, 0) != 256) {
     return false;
   }
   GameRoutine_285210_alt1(
       (_QWORD*)(a1 + 672),
-      (__int64*)((unsigned __int64)v18 & 0xFFFFFFFFFFFFFF00LL));
+      (__int64*)((unsigned __int64)(v17 + 255) & 0xFFFFFFFFFFFFFF00LL));
   GameRoutine_2785d0_alt1(a1, a1 + 672);
   (*(void (**)(__int64))(*(_QWORD*)a1 + 40LL))(a1);
   memset_alt1((__int64)v17, 0, 0x27Fu);

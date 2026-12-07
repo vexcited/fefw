@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameManager_a2f490(_QWORD);
-__int64 GameRoutine_13755a0(void);
+__int64 GameRoutine_13755a0(__int64*);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_17ccc20(_QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -18,7 +18,7 @@ extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_g_frame_clock;
 extern __int64 game_g_game_setting_ptr;
 extern __int64 game_sound_g_game_sound;
-__int64 TelopTitle_Unknown30();
+__int64 TelopTitle_Unknown30(__int64 a1);
 __int64 TelopTitle_Unknown31(__int64 a1);
 __int64 TelopTitle_Unknown44(__int64 result);
 __int64 TelopTitle_Unknown12(__int64 result);
@@ -99,9 +99,11 @@ void TelopTitle_Destructor(__int64 a1)
   __int64 v17;
   __int64 v18;
   __int64 v19;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _DWORD* v20;
     __int64 v21;
+    char gap16_[184];
   } v20_;
 
   *(_QWORD*)a1 = game_telop_TelopTitle_vtable;
@@ -222,9 +224,9 @@ LABEL_42:
   TelopReliance_1386f80(a1);
 }
 
-__int64 TelopTitle_Unknown30()
+__int64 TelopTitle_Unknown30(__int64 a1)
 {
-  GameRoutine_13755a0();
+  GameRoutine_13755a0(a1);
   if (GameData_2241720 != 0) {
     GameRoutine_17ccc20(GameData_2241720, 0, 0);
   }
@@ -714,15 +716,19 @@ __int64 TelopTitle_Unknown35(__int64 result)
   __int64* v6;
   __int64 v7;
   _QWORD v8[2];
-  __int64 v9;
-  int v10;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64 v9;
+    int v10;
+    char gapC_[188];
+  } v9_;
 
   v1 = result;
   if (*(_DWORD*)(result + 864) != 0) {
-    snd_Fade_Fade_10c830(&v9, 0.0f);
-    snd_play_ff2d0((void*)(v8), "AMB_BattleTitle", "AMB_BattleTitle", &v9, 0,
-                   65537, 0, 0.0f, 1.0f);
-    snd_Fade_Destroy_Fade(&v9);
+    snd_Fade_Fade_10c830(&v9_.v9, 0.0f);
+    snd_play_ff2d0((void*)(v8), "AMB_BattleTitle", "AMB_BattleTitle", &v9_.v9,
+                   0, 65537, 0, 0.0f, 1.0f);
+    snd_Fade_Destroy_Fade(&v9_.v9);
     return GameRoutine_112180(v1 + 912, v8);
   }
   else {
@@ -751,13 +757,13 @@ __int64 TelopTitle_Unknown35(__int64 result)
     }
     v7 = game_util_Format("V_%s", *v6);
     if (*game_sound_g_game_sound_ptr[0] != 0) {
-      snd_a30960((void*)(&v9), *game_sound_g_game_sound_ptr[0], v7);
+      snd_a30960((void*)(&v9_.v9), *game_sound_g_game_sound_ptr[0], v7);
     }
     else {
-      v9 = 0;
-      v10 = 0x2000;
+      v9_.v9 = 0;
+      v9_.v10 = 0x2000;
     }
-    GameRoutine_112180(v1 + 888, &v9);
+    GameRoutine_112180(v1 + 888, &v9_.v9);
     result = snd_fnd_WeakHandle_isValid(v1 + 888);
     if ((result & 1) != 0) {
       *(_BYTE*)(v1 + 904) = 1;

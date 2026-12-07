@@ -144,6 +144,7 @@ __int64 game_character_bd8f80(__int64 result, __int64 a2, __int64 a3)
   struct {
     __int64 v17;
     int v18;
+    char gap12_[12];
   } v17_;
 
   v3 = result;

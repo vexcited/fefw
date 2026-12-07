@@ -300,7 +300,8 @@ LABEL_27:
             if (v68_.v71 != nullptr) {
               if (v68_.v71 == &v68_.v68) {
                 *(_QWORD*)(v26 + 64) = v26 + 32;
-                ((void (*)(__int64 (***)(void)))(*v38)[3])(v38);
+                ((void (*)(__int64 (***)(void), __int64))(*v38)[3])(v38,
+                                                                    v26 + 32);
               }
               else {
                 *(_QWORD*)(v26 + 64) =
@@ -356,7 +357,8 @@ LABEL_27:
           if (v68_.v71 != nullptr) {
             if (v68_.v71 == &v68_.v68) {
               *(_QWORD*)(v43 + 64) = v43 + 32;
-              ((void (*)(__int64 (***)(void)))(*v52)[3])(v52);
+              ((void (*)(__int64 (***)(void), __int64))(*v52)[3])(v52,
+                                                                  v43 + 32);
             }
             else {
               *(_QWORD*)(v43 + 64) =
@@ -400,8 +402,8 @@ LABEL_27:
             if (v60 != 0) {
               if (v58 + 32 == v60) {
                 *(_QWORD*)(v59 + 64) = v59 + 32;
-                (*(void (**)(_QWORD))(**(_QWORD**)(v58 + 64) + 24LL))(
-                    *(_QWORD*)(v58 + 64));
+                (*(void (**)(_QWORD, _QWORD))(**(_QWORD**)(v58 + 64) + 24LL))(
+                    *(_QWORD*)(v58 + 64), (_QWORD)(v59 + 32));
               }
               else {
                 *(_QWORD*)(v59 + 64) = v60;
@@ -752,7 +754,7 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
   } v50_;
 
   v38 = COERCE_AS(__typeof__(v38),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                  (unsigned long long)(a2));
   v2 = *a2;
   v4 = *(_QWORD**)(a1 + 8);
   result = GroundAttributeFile_60b080(*(_DWORD*)(*((_QWORD*)*a2 + 2) + 40LL)),

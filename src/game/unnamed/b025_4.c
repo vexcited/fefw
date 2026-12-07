@@ -38,8 +38,8 @@ __int64 game_HasSkill(_QWORD*, unsigned int*);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 extern _DWORD* game_g_shared_system_skills_ptr;
 extern __int64* msg_MessageManager_instance__ptr[2];
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
@@ -174,7 +174,7 @@ void GameHr_18aba70(__int64 a1, __int64 a2)
   v24_.v39 = 8;
   v24_.v25 = -65529;
   v24_.v26 = -65528;
-  v14 = GameRoutine_a4dbe0_alt1(v13, v12, 0);
+  v14 = GameRoutine_a4dbe0_alt1(v13, v12, 0, v24_.v24);
   if (v14 != nullptr) {
     v15 = (__int64)v14;
     v16 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88),

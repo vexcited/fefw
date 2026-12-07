@@ -334,7 +334,8 @@ __int64 game_facility_FacilitySceneBase_CreateBindInitialLoad(__int64 a1,
   if (v10 != nullptr) {
     if (v10 == v13_.v13) {
       *(_QWORD*)(v4 + 224) = v4 + 192;
-      (*(void (**)(_QWORD*))(*v10 + 24LL))(v10);
+      (*(void (**)(_QWORD*, __int64))(*v10 + 24LL))(
+          v10, (__int64)(v4 + 192));
     }
     else {
       *(_QWORD*)(v4 + 224) = (*(__int64 (**)(_QWORD*))(*v10 + 16LL))(v10);

@@ -88,8 +88,10 @@ __int64 game_character_WeaponHoldModule_Start(_QWORD* a1, __int64 a2,
   __int64 v17;
   __int64 v18;
   __int64 v19;
-  _QWORD v20[4];
-  _QWORD* v21;
+  struct {
+    _QWORD v20[4];
+    _QWORD* v21;
+  } v20_;
 
   result = CharacterBuilder_1084a50(a2, a3);
   a1[7] = result;
@@ -129,22 +131,24 @@ __int64 game_character_WeaponHoldModule_Start(_QWORD* a1, __int64 a2,
             }
             v16 = v13[3];
             v17 = a1[1];
-            v21 = v20;
+            v20_.v21 = v20_.v20;
             a1[8] = v16 + 32;
-            v20[0] = GameData_2011050;
-            v20[1] = a1;
-            GameRoutine_109d2e0((__int64)(a1 + 3), v17, v15, (__int64)v20, 0);
-            result = (__int64)v21;
-            if (v21 == v20) {
+            v20_.v20[0] = GameData_2011050;
+            v20_.v20[1] = a1;
+            GameRoutine_109d2e0((__int64)(a1 + 3), v17, v15, (__int64)v20_.v20,
+                                0);
+            result = (__int64)v20_.v21;
+            if (v20_.v21 == v20_.v20) {
               v18 = 32;
             }
             else {
-              if (v21 == nullptr) {
+              if (v20_.v21 == nullptr) {
                 return result;
               }
               v18 = 40;
             }
-            return (*(__int64 (**)(__int64))(*v21 + v18))((__int64)v21);
+            return (*(__int64 (**)(__int64))(*v20_.v21 + v18))(
+                (__int64)v20_.v21);
           }
         }
         return result;

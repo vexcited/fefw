@@ -82,17 +82,20 @@ __int64 UiTreasureCounter_e00880(__int64 result, __int64 a2)
   __int64* v10;
   __int64 v11;
   __int64 v12;
-  __int64 v13;
-  __int64 v14;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
 
   v2 = *(__int64**)(result + 40);
   v3 = *(__int64**)(result + 48);
   v5 = result;
   if (v2 != v3) {
     while (1) {
-      v13 = *v2;
+      v13_.v13 = *v2;
       v6 = v2[1];
-      v14 = v6;
+      v13_.v14 = v6;
       if (v6 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 8), 1u,
                                   memory_order_relaxed);
@@ -102,9 +105,9 @@ __int64 UiTreasureCounter_e00880(__int64 result, __int64 a2)
         break;
       }
       result =
-          (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(v7, &v13);
-      v8 = v14;
-      if (v14 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
+          (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(v7, &v13_.v13);
+      v8 = v13_.v14;
+      if (v13_.v14 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v13_.v14 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
         result = std___1___shared_weak_count___release_weak(v8);
@@ -123,9 +126,9 @@ LABEL_10:
   v10 = *(__int64**)(v5 + 72);
   if (v9 != v10) {
     while (1) {
-      v13 = *v9;
+      v13_.v13 = *v9;
       v11 = v9[1];
-      v14 = v11;
+      v13_.v14 = v11;
       if (v11 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v11 + 8), 1u,
                                   memory_order_relaxed);
@@ -135,9 +138,9 @@ LABEL_10:
         break;
       }
       result =
-          (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(v7, &v13);
-      v12 = v14;
-      if (v14 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
+          (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(v7, &v13_.v13);
+      v12 = v13_.v14;
+      if (v13_.v14 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v13_.v14 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
         result = std___1___shared_weak_count___release_weak(v12);

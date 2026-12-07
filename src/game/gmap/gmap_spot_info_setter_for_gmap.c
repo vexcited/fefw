@@ -66,8 +66,8 @@ __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 GameHr_1562680(unsigned __int64 result, char*, float);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
@@ -323,7 +323,7 @@ void GmapSpotInfoSetterForGmap_165b440(__int64*** a1, unsigned int a2, char a3)
   v85_.v100 = 8;
   v85_.v86 = -65529;
   v85_.v87 = -65528;
-  v20 = GameRoutine_a4dbe0_alt1(v18, v17, 0);
+  v20 = GameRoutine_a4dbe0_alt1(v18, v17, 0, v85_.v85);
   if (v20 != nullptr) {
     v21 = ui_LayoutAccessor_FindTextBox_alt1(v9, "T_Txt");
     if (v21 != 0) {

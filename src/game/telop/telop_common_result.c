@@ -24,8 +24,8 @@ __int64 GameRoutine_17356e0_alt1(__int64*,
                                  __int64) __asm__("GameRoutine_17356e0");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
@@ -97,7 +97,7 @@ __int64 TelopCommonResult_Unknown57(__int64 a1)
     v15_.v30 = 8;
     v15_.v16 = -65529;
     v15_.v17 = -65528;
-    v4 = GameRoutine_a4dbe0_alt1(v3, v1, 0);
+    v4 = GameRoutine_a4dbe0_alt1(v3, v1, 0, v15_.v15);
     a1 = v2;
   }
   else {

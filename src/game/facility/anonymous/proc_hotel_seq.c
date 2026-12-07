@@ -7,7 +7,7 @@ __int64 ArcResourceAccessor_Unknown4(_QWORD, _QWORD, _QWORD);
 __int64 ArcResourceAccessor_Unknown7(_QWORD, _QWORD);
 __int64 GameRoutine_1369810();
 __int64 GameRoutine_195a5c0(_QWORD);
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -68,7 +68,7 @@ __int64 ProcHotelSeq_Destructor(__int64 a1)
           ArcResourceAccessor_573800(v3 + 5784);
           v6 = *(_QWORD*)(v3 + 5776);
         }
-        GameRoutine_634d80(*(_QWORD*)(v6 + 8));
+        GameRoutine_634d80(*(_QWORD*)(v6 + 8), v6);
         *(_QWORD*)(v3 + 5776) = 0;
         v2 = v7;
       }

@@ -708,10 +708,10 @@ __int64 ProcFade_80ac70(float32x4_t* a1)
                              COERCE_AS(float32x2_t, LANES128(v148).n128_u64[0]),
                              1) /
                          v147);
-          v150 = __PAIR64__(LANES128(v145).n128_f32[3] +
-                                (float)(vmuls_lane_f32(v146, v148, 3) / v147),
-                            COERCE_FLOAT(LANES128(a1[28]).n128_u64[1]) +
-                                (float)(vmuls_lane_f32(v146, v148, 2) / v147));
+          v150 = __PAIR64F__(LANES128(v145).n128_f32[3] +
+                                 (float)(vmuls_lane_f32(v146, v148, 3) / v147),
+                             COERCE_FLOAT(LANES128(a1[28]).n128_u64[1]) +
+                                 (float)(vmuls_lane_f32(v146, v148, 2) / v147));
         }
         *(float*)&v139 = *(float*)&v139 +
                          (float)(PSEUDO_UNFUSED(
@@ -808,10 +808,10 @@ __int64 ProcFade_80ac70(float32x4_t* a1)
                         v62, COERCE_AS(float32x2_t, LANES128(v64).n128_u64[0]),
                         1) /
                     v63);
-        v66 = __PAIR64__(LANES128(v61).n128_f32[3] +
-                             (float)(vmuls_lane_f32(v62, v64, 3) / v63),
-                         COERCE_FLOAT(LANES128(a1[12]).n128_u64[1]) +
-                             (float)(vmuls_lane_f32(v62, v64, 2) / v63));
+        v66 = __PAIR64F__(LANES128(v61).n128_f32[3] +
+                              (float)(vmuls_lane_f32(v62, v64, 3) / v63),
+                          COERCE_FLOAT(LANES128(a1[12]).n128_u64[1]) +
+                              (float)(vmuls_lane_f32(v62, v64, 2) / v63));
       }
       *(float*)&v55 =
           *(float*)&v55 + (float)(PSEUDO_UNFUSED(
@@ -912,10 +912,10 @@ __int64 ProcFade_80ac70(float32x4_t* a1)
                         v83, COERCE_AS(float32x2_t, LANES128(v85).n128_u64[0]),
                         1) /
                     v84);
-      v87 = __PAIR64__(LANES128(v82).n128_f32[3] +
-                           (float)(vmuls_lane_f32(v83, v85, 3) / v84),
-                       COERCE_FLOAT(LANES128(a1[16]).n128_u64[1]) +
-                           (float)(vmuls_lane_f32(v83, v85, 2) / v84));
+      v87 = __PAIR64F__(LANES128(v82).n128_f32[3] +
+                            (float)(vmuls_lane_f32(v83, v85, 3) / v84),
+                        COERCE_FLOAT(LANES128(a1[16]).n128_u64[1]) +
+                            (float)(vmuls_lane_f32(v83, v85, 2) / v84));
     }
     *(float*)&v76 =
         *(float*)&v76 +
@@ -1013,10 +1013,10 @@ LABEL_105:
                       v104, COERCE_AS(float32x2_t, LANES128(v106).n128_u64[0]),
                       1) /
                   v105);
-      v108 = __PAIR64__(LANES128(v103).n128_f32[3] +
-                            (float)(vmuls_lane_f32(v104, v106, 3) / v105),
-                        COERCE_FLOAT(LANES128(a1[20]).n128_u64[1]) +
-                            (float)(vmuls_lane_f32(v104, v106, 2) / v105));
+      v108 = __PAIR64F__(LANES128(v103).n128_f32[3] +
+                             (float)(vmuls_lane_f32(v104, v106, 3) / v105),
+                         COERCE_FLOAT(LANES128(a1[20]).n128_u64[1]) +
+                             (float)(vmuls_lane_f32(v104, v106, 2) / v105));
     }
     *(float*)&v97 =
         *(float*)&v97 + (float)(PSEUDO_UNFUSED(
@@ -1114,10 +1114,10 @@ LABEL_116:
                       v125, COERCE_AS(float32x2_t, LANES128(v127).n128_u64[0]),
                       1) /
                   v126);
-      v129 = __PAIR64__(LANES128(v124).n128_f32[3] +
-                            (float)(vmuls_lane_f32(v125, v127, 3) / v126),
-                        COERCE_FLOAT(LANES128(a1[24]).n128_u64[1]) +
-                            (float)(vmuls_lane_f32(v125, v127, 2) / v126));
+      v129 = __PAIR64F__(LANES128(v124).n128_f32[3] +
+                             (float)(vmuls_lane_f32(v125, v127, 3) / v126),
+                         COERCE_FLOAT(LANES128(a1[24]).n128_u64[1]) +
+                             (float)(vmuls_lane_f32(v125, v127, 2) / v126));
     }
     *(float*)&v118 =
         *(float*)&v118 + (float)(PSEUDO_UNFUSED(

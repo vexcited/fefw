@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -26,8 +27,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void GmapSpotWarpMenuItem_Unknown70(__int64 a1);
@@ -85,7 +86,9 @@ void GmapSpotWarpMenuItem_Unknown70(__int64 a1)
   __int64 v6;
   __int64 v7;
   __int64 v8;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = *(_QWORD*)(a1 + 56);
   if (v2 == 0) {
     goto LABEL_5;
@@ -111,7 +114,7 @@ void GmapSpotWarpMenuItem_Unknown70(__int64 a1)
   }
 LABEL_6:
   v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                               &GameData_1a9f09e, 0);
+                               &GameData_1a9f09e, 0, &tag_);
   if (v5 != nullptr) {
     v6 = (__int64)v5;
     v7 = ui_LayoutAccessor_FindTextBox_alt1(v4, (__int64)"T_Help");

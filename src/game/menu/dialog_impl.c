@@ -25,8 +25,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
@@ -176,7 +176,7 @@ __int64 Dialog_1649290(__int64 result, __int64 a2, __int64 a3,
       v29_.v44 = 8;
       v29_.v30 = -65529;
       v29_.v31 = -65528;
-      v13 = GameRoutine_a4dbe0_alt1(v12, v10, 0);
+      v13 = GameRoutine_a4dbe0_alt1(v12, v10, 0, v29_.v29);
       if (v13 == nullptr) {
       LABEL_19:
         v15 = ui_LayoutAccessor_FindTextBox_alt1(v11, a2);

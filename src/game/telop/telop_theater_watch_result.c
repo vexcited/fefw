@@ -42,8 +42,8 @@ __int64 game_telop_1763c20(__int64*, __int64**);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
@@ -203,7 +203,7 @@ void TelopTheaterWatchResult_Unknown57(__int64 a1)
   v68_.v86 = 8;
   v68_.v72 = -65529;
   v68_.v73 = -65528;
-  v12 = GameRoutine_a4dbe0_alt1(v11, v10, 0);
+  v12 = GameRoutine_a4dbe0_alt1(v11, v10, 0, &v68_.v68);
   if (v12 != nullptr) {
     v13 = (__int64)v12;
     v14 = ui_LayoutAccessor_FindTextBox_alt1(v2, (__int64)"T_Txt");

@@ -66,8 +66,11 @@ __int64 FxMultiBridgeNX_Unknown25(__int64 a1, __int64 a2)
   __int64 v7;
   __int64 v8;
   __int64 v9;
-  __int64 v11;
-  int v12;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v11;
+    int v12;
+  } v11_;
 
   if ((snd_fnd_WeakHandle_isValid(a2) & 1) == 0) {
     return 0;
@@ -78,10 +81,10 @@ __int64 FxMultiBridgeNX_Unknown25(__int64 a1, __int64 a2)
                  8) != 0) {
     return 0;
   }
-  v11 = 0;
-  v12 = 0x2000;
-  GameRoutine_112180(&v11, a2);
-  if ((FxMultiBridge_Unknown25(a1, &v11) & 1) == 0) {
+  v11_.v11 = 0;
+  v11_.v12 = 0x2000;
+  GameRoutine_112180(&v11_.v11, a2);
+  if ((FxMultiBridge_Unknown25(a1, &v11_.v11) & 1) == 0) {
     return 0;
   }
   v7 = *(_QWORD*)(*(_QWORD*)(a1 + 5624) + 16LL);

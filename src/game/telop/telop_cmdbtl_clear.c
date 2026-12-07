@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -20,8 +21,8 @@ __int64 TelopCmdbtlClear_DeletingDestructor_alt1(_QWORD* a1) __asm__(
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -37,9 +38,11 @@ __int64 TelopCmdbtlClear_Unknown33(__int64 a1)
   char* v2;
   __int64 v3;
   __int64 v4;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                               "MID_Sys_Result_Win", 0);
+                               "MID_Sys_Result_Win", 0, &tag_);
   if (v2 != nullptr) {
     v3 = (__int64)v2;
     v4 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 168),

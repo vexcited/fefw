@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -22,7 +23,8 @@ TextBoxEx_188ac20_alt1(__int64 result, __int64 a2,
                        unsigned __int16* a3) __asm__("TextBoxEx_188ac20");
 __int64 TextBoxEx_188aec0_alt1(__int64 result) __asm__("TextBoxEx_188aec0");
 __int64 GameRoutine_188a3a0(_QWORD);
-__int64 GameRoutine_188a480(_QWORD, _QWORD);
+__attribute__((swiftcall)) void GameRoutine_188a480(PSEUDO_X8, __int64,
+                                                  __int64*);
 __int64 GameRoutine_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -49,8 +51,8 @@ __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8 x8_,
                                                   __int64* result, int a2);
 __int64 Registration_a4da40_alt1(__int64,
                                  __int64) __asm__("Registration_a4da40");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void TextBoxEx_188ab20(__int64 a1, _BYTE* a2);
@@ -260,14 +262,14 @@ __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8 x8_,
           result = (__int64*)(*(__int64 (**)(__int64*))(*v6 + 16))(v6);
           a3 = v5;
           if (result == GameData_212dfc8) {
-            (__int64*)GameRoutine_188a480(v4[9], v6);
+            GameRoutine_188a480(a3, v4[9], v6);
             return;
           }
           do {
             result = (__int64*)*result;
           } while (result != GameData_212dfc8 && result != nullptr);
           if (result != nullptr) {
-            (__int64*)GameRoutine_188a480(v4[9], v6);
+            GameRoutine_188a480(a3, v4[9], v6);
             return;
           }
         }
@@ -288,14 +290,16 @@ void TextBoxEx_188ab20(__int64 a1, _BYTE* a2)
   char v5;
   __int64 v6;
   char* v7;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   if (a2 != nullptr && *(_QWORD*)(a1 + 80) != 0) {
     v4 = msg_MessageManager_instance__ptr[0];
     v5 = Registration_a4da40_alt1(*msg_MessageManager_instance__ptr[0],
                                   (__int64)a2);
     v6 = *(_QWORD*)(a1 + 80);
     if ((v5 & 1) != 0) {
-      v7 = GameRoutine_a4dbe0_alt1(*v4, a2, 0);
+      v7 = GameRoutine_a4dbe0_alt1(*v4, a2, 0, &tag_);
     }
     else {
       v7 = &GameData_1a9f09e;
@@ -424,7 +428,7 @@ void TextBoxEx_188ac20(__int64 a1, _BYTE* a2, unsigned __int16* a3)
       v25_.v43 = 9;
       v25_.v44 = 0;
       v25_.v30 = 3;
-      v22 = GameRoutine_a4dbe0_alt1(v21, a2, 0);
+      v22 = GameRoutine_a4dbe0_alt1(v21, a2, 0, &v25_.v25);
     }
     else {
       v22 = &GameData_1a9f09e;

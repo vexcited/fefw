@@ -52,8 +52,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 float ui_LayoutAccessor_SetTranslate_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_SetTranslate");
@@ -181,7 +181,7 @@ void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5)
         v26_.v46 = 8;
         v26_.v32 = -65529;
         v26_.v33 = -65528;
-        v17 = GameRoutine_a4dbe0_alt1(v16, "MID_Sys_Plus", 0);
+        v17 = GameRoutine_a4dbe0_alt1(v16, "MID_Sys_Plus", 0, &v26_.v28);
         v18 = game_util_Format_alt1("%s%d", v17, a1);
       }
       v19 = (__int64)v18;

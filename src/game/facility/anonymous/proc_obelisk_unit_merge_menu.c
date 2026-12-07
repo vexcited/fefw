@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_6e31a0(void);
+__int64 GameRoutine_6e31a0(__int64 a1, __int64 a2, char a3);
 __int64 GameRoutine_7f8610(_QWORD);
 __int64 GameRoutine_8ea9a0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -11,7 +11,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 game_Unit_IsUnlocked(_QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
-__int64 game_menu_BasicMenu_Unknown96(void);
+__int64 game_menu_BasicMenu_Unknown96(__int64);
 __int64 game_menu_UnitGridSelectMenu_ApplyChangeUnit(_QWORD);
 extern __int64 (*GameData_1fb83f8[])();
 extern __int64 (*game_facility_anonymous_ObeliskUnitMergeMenuItem_vtable[])();
@@ -59,7 +59,7 @@ __int64 ProcObeliskUnitMergeMenu_Unknown96(__int64 a1)
   __int64 v5;
   __int64 v6;
 
-  game_menu_BasicMenu_Unknown96();
+  game_menu_BasicMenu_Unknown96((__int64)((_QWORD*)(a1)));
   if ((*(unsigned int (**)(__int64))(*(_QWORD*)a1 + 168LL))(a1)-8 <=
       0xFFFFFFF9) {
     (*(void (**)(__int64))(*(_QWORD*)(a1 + 1056) + 96LL))(a1 + 1056);
@@ -83,7 +83,7 @@ __int64 ProcObeliskUnitMergeMenu_Unknown96(__int64 a1)
         result = *(_QWORD*)(v4 + 88);
         if (*(_QWORD*)(result + 392) ==
             *(_QWORD*)(*(_QWORD*)(v5 + 8) + 392LL)) {
-          result = GameRoutine_6e31a0();
+          result = GameRoutine_6e31a0(result, *(_QWORD*)(v5 + 8), 0);
           if ((result & 1) != 0) {
             *(_BYTE*)(v4 + 96) = 1;
             return result;
@@ -115,12 +115,14 @@ _QWORD* ProcObeliskUnitMergeMenu_Unknown128(__int64 a1)
   unsigned int v15;
   unsigned int v16;
   __int64 v17;
-  _QWORD v19[4];
-  _QWORD* v20;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
   char v21;
 
-  LODWORD(v19[0]) = 145;
-  result = (_QWORD*)game_UnitPool_GetFirst(v19);
+  LODWORD(v19_.v19[0]) = 145;
+  result = (_QWORD*)game_UnitPool_GetFirst(v19_.v19);
   if (result != nullptr) {
     v2 = result[54];
     v3 = result;
@@ -155,19 +157,20 @@ _QWORD* ProcObeliskUnitMergeMenu_Unknown128(__int64 a1)
     while (1) {
       v5 = (_QWORD*)v2;
       v21 = 0;
-      v19[0] = GameData_1fb83f8;
-      v19[1] = v3;
-      v19[2] = &v21;
-      v20 = v19;
-      GameRoutine_7f8610(v19);
-      result = v20;
-      if (v20 == v19) {
+      v19_.v19[0] = GameData_1fb83f8;
+      v19_.v19[1] = v3;
+      v19_.v19[2] = &v21;
+      v19_.v20 = v19_.v19;
+      GameRoutine_7f8610(v19_.v19);
+      result = v19_.v20;
+      if (v19_.v20 == v19_.v19) {
         break;
       }
-      if (v20 != nullptr) {
+      if (v19_.v20 != nullptr) {
         v6 = 40;
       LABEL_12:
-        result = (_QWORD*)(*(__int64 (**)(__int64))(*v20 + v6))((__int64)v20);
+        result = (_QWORD*)(*(__int64 (**)(__int64))(*v19_.v20 + v6))(
+            (__int64)v19_.v20);
       }
       if ((v21 & 1) == 0) {
         result = (_QWORD*)GameRoutine_8ea9a0(
@@ -200,7 +203,9 @@ _QWORD* ProcObeliskUnitMergeMenu_Unknown128(__int64 a1)
           while (v11 != v12) {
             if (*(_QWORD*)(*(_QWORD*)(v7 + 88) + 392LL) ==
                     *(_QWORD*)(*(_QWORD*)(v11 + 8) + 392LL) &&
-                (GameRoutine_6e31a0() & 1) != 0) {
+                (GameRoutine_6e31a0(*(_QWORD*)(v7 + 88),
+                                    *(_QWORD*)(v11 + 8), 0) &
+                 1) != 0) {
               *(_BYTE*)(v7 + 96) = 1;
               break;
             }

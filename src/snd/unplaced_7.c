@@ -1058,9 +1058,11 @@ __int64 snd_126f60(_QWORD* a1, __int64 a2)
   __int64 v78;
   __int64 v79;
   __int64 v80;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64 v81;
     int v82;
+    char gap12_[188];
   } v81_;
 
   v3 = a1 + 512;

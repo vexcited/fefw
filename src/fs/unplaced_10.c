@@ -3,9 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_639910(char*, _QWORD*);
-__int64 GameRoutine_63f060(_BYTE*, __int64, long double);
-__int64 GameRoutine_640a40(_BYTE*, __int64, double);
-__int64 GameRoutine_642060(_BYTE*, __int64, long double);
+unsigned __int128
+GameRoutine_639910_pair(char*, _QWORD*) __asm__("GameRoutine_639910");
+// The value, the context and the 16 bytes of parsed specifications.
+__int64 GameRoutine_63f060(_BYTE*, __int64, __int64, float);
+__int64 GameRoutine_640a40(_BYTE*, __int64, __int64, double);
+__int64 GameRoutine_642060(_BYTE*, __int64, __int64, long double);
 __int64 GameRoutine_642ea0(__int64, char*, __int64, __int64*);
 __int64 GameRoutine_642fe0(__int64**, __int64*);
 __int64 fs_638a60(__int64**, char);
@@ -53,16 +56,16 @@ __int64 fs_638520(__int64** a1, __int64* a2)
   __int64* v27;
   unsigned __int64 v28;
   __int64* v30;
-  __int64 v31;
-  long double v32;
-  __int64 v35;
-  __int64 v38;
+  unsigned __int128 v29;
   long double v40;
-  __int64 v41;
-  int v42;
-  char v43;
-  __int16 v44;
-  char v45;
+  // The parsed specifications, one 16-byte object.
+  struct {
+    __int64 v41;
+    int v42;
+    char v43;
+    __int16 v44 __attribute__((packed));
+    char v45;
+  } v41_;
 
   switch (*((_BYTE*)a2 + 16)) {
   case 0:
@@ -86,22 +89,22 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     return fs_63eef0((__int64)a1, (__int64)a2, *a2, a2[1]);
   case 9:
     v10 = *(_DWORD*)a2;
-    v41 = 0;
-    v44 = 0;
-    v45 = 0;
-    v42 = -1;
-    v43 = 32;
+    v41_.v41 = 0;
+    v41_.v44 = 0;
+    v41_.v45 = 0;
+    v41_.v42 = -1;
+    v41_.v43 = 32;
     if (*(_BYTE*)a1[2] == 1) {
       v11 = *a1;
       v12 = a1;
-      v13 = GameRoutine_638b90((char*)&v41, (unsigned __int8**)*a1, 319);
-      if ((unsigned int)BYTE1(v41) - 13 < 6) {
-        if ((SWORD1(v41) & 0x80000000) == 0 && v42 == -1) {
-          v42 = 6;
+      v13 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
+      if ((unsigned int)BYTE1(v41_.v41) - 13 < 6) {
+        if ((SWORD1(v41_.v41) & 0x80000000) == 0 && v41_.v42 == -1) {
+          v41_.v42 = 6;
         }
         goto LABEL_48;
       }
-      if (BYTE1(v41) > 0xCu || ((1 << SBYTE1(v41)) & 0x1801) == 0) {
+      if (BYTE1(v41_.v41) > 0xCu || ((1 << SBYTE1(v41_.v41)) & 0x1801) == 0) {
         goto LABEL_65;
       }
     LABEL_48:
@@ -109,82 +112,82 @@ __int64 fs_638520(__int64** a1, __int64* a2)
       a1 = v12;
     }
     v30 = a1[1];
-    v31 = GameRoutine_639910((char*)&v41, v30);
-    LODWORD(v32) = v10;
-    result = GameRoutine_63f060(v30, v31, v32);
+    v29 = GameRoutine_639910_pair((char*)&v41_.v41, v30);
+    result = GameRoutine_63f060(v30, (__int64)v29, (__int64)(v29 >> 64),
+                                COERCE_FLOAT(v10));
   LABEL_62:
     *v30 = result;
     return result;
   case 0xA:
     v18 = *(double*)a2;
-    v41 = 0;
-    v44 = 0;
-    v45 = 0;
-    v42 = -1;
-    v43 = 32;
+    v41_.v41 = 0;
+    v41_.v44 = 0;
+    v41_.v45 = 0;
+    v41_.v42 = -1;
+    v41_.v43 = 32;
     if (*(_BYTE*)a1[2] != 1) {
       goto LABEL_61;
     }
     v19 = *a1;
     v20 = a1;
-    v21 = GameRoutine_638b90((char*)&v41, (unsigned __int8**)*a1, 319);
-    if ((unsigned int)BYTE1(v41) - 13 < 6) {
-      if ((SWORD1(v41) & 0x80000000) == 0 && v42 == -1) {
-        v42 = 6;
+    v21 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
+    if ((unsigned int)BYTE1(v41_.v41) - 13 < 6) {
+      if ((SWORD1(v41_.v41) & 0x80000000) == 0 && v41_.v42 == -1) {
+        v41_.v42 = 6;
       }
     LABEL_60:
       *v19 = (__int64)v21;
       a1 = v20;
     LABEL_61:
       v30 = a1[1];
-      v38 = GameRoutine_639910((char*)&v41, v30);
-      result = GameRoutine_640a40(v30, v38, v18);
+      v29 = GameRoutine_639910_pair((char*)&v41_.v41, v30);
+      result = GameRoutine_640a40(v30, (__int64)v29, (__int64)(v29 >> 64), v18);
       goto LABEL_62;
     }
-    if (BYTE1(v41) <= 0xCu && ((1 << SBYTE1(v41)) & 0x1801) != 0) {
+    if (BYTE1(v41_.v41) <= 0xCu && ((1 << SBYTE1(v41_.v41)) & 0x1801) != 0) {
       goto LABEL_60;
     }
     goto LABEL_65;
   case 0xB:
     v14 = *(long double*)a2;
-    v41 = 0;
-    v44 = 0;
-    v45 = 0;
-    v42 = -1;
-    v43 = 32;
+    v41_.v41 = 0;
+    v41_.v44 = 0;
+    v41_.v45 = 0;
+    v41_.v42 = -1;
+    v41_.v43 = 32;
     v40 = v14;
     if (*(_BYTE*)a1[2] == 1) {
       v15 = *a1;
       v16 = a1;
-      v17 = GameRoutine_638b90((char*)&v41, (unsigned __int8**)*a1, 319);
-      if ((unsigned int)BYTE1(v41) - 13 >= 6) {
-        if (BYTE1(v41) > 0xCu || ((1 << SBYTE1(v41)) & 0x1801) == 0) {
+      v17 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
+      if ((unsigned int)BYTE1(v41_.v41) - 13 >= 6) {
+        if (BYTE1(v41_.v41) > 0xCu || ((1 << SBYTE1(v41_.v41)) & 0x1801) == 0) {
         LABEL_65:
           fs_639520((__int64)"a floating-point");
         }
       }
-      else if ((SWORD1(v41) & 0x80000000) == 0 && v42 == -1) {
-        v42 = 6;
+      else if ((SWORD1(v41_.v41) & 0x80000000) == 0 && v41_.v42 == -1) {
+        v41_.v42 = 6;
       }
       *v15 = (__int64)v17;
       a1 = v16;
     }
     v30 = a1[1];
-    v35 = GameRoutine_639910((char*)&v41, v30);
-    result = GameRoutine_642060(v30, v35, v40);
+    v29 = GameRoutine_639910_pair((char*)&v41_.v41, v30);
+    result = GameRoutine_642060(v30, (__int64)v29, (__int64)(v29 >> 64), v40);
     goto LABEL_62;
   case 0xC:
-    v44 = 0;
-    v45 = 0;
+    v41_.v44 = 0;
+    v41_.v45 = 0;
     v22 = (char*)*a2;
-    v41 = 1;
-    v42 = -1;
-    v43 = 32;
+    v41_.v41 = 1;
+    v41_.v42 = -1;
+    v41_.v43 = 32;
     if (*(_BYTE*)a1[2] == 1) {
       v23 = *a1;
       v24 = a1;
-      v25 = GameRoutine_638b90((char*)&v41, (unsigned __int8**)*a1, 296);
-      if (BYTE1(v41) >= 2u && BYTE1(v41) != 19) {
+      v25 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 296);
+      if (BYTE1(v41_.v41) >= 2u && BYTE1(v41_.v41) != 19) {
         goto LABEL_64;
       }
       *v23 = (__int64)v25;
@@ -192,22 +195,22 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     }
     v27 = a1[1];
     v28 = GameRoutine_1a09c70(v22);
-    result = GameRoutine_642ea0((__int64)&v41, v22, v28, v27);
+    result = GameRoutine_642ea0((__int64)&v41_.v41, v22, v28, v27);
     *v27 = result;
     return result;
   case 0xD:
-    v44 = 0;
-    v45 = 0;
+    v41_.v44 = 0;
+    v41_.v45 = 0;
     v3 = (char*)*a2;
     v4 = a2[1];
-    v41 = 1;
-    v42 = -1;
-    v43 = 32;
+    v41_.v41 = 1;
+    v41_.v42 = -1;
+    v41_.v43 = 32;
     if (*(_BYTE*)a1[2] == 1) {
       v5 = *a1;
       v6 = a1;
-      v7 = GameRoutine_638b90((char*)&v41, (unsigned __int8**)*a1, 296);
-      if (BYTE1(v41) >= 2u && BYTE1(v41) != 19) {
+      v7 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 296);
+      if (BYTE1(v41_.v41) >= 2u && BYTE1(v41_.v41) != 19) {
       LABEL_64:
         GameRoutine_638240("The type option contains an invalid value for a "
                            "string formatting argument");
@@ -216,7 +219,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
       a1 = v6;
     }
     v9 = a1[1];
-    result = GameRoutine_642ea0((__int64)&v41, v3, v4, v9);
+    result = GameRoutine_642ea0((__int64)&v41_.v41, v3, v4, v9);
     *v9 = result;
     return result;
   case 0xE:

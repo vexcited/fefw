@@ -76,7 +76,7 @@ __int64 game_17358f0(__int64*, float);
 __int64 game_1841930(__int64, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -308,7 +308,7 @@ LABEL_25:
   v26_.v44 = 8;
   v26_.v30 = -65529;
   v26_.v31 = -65528;
-  v17 = GameRoutine_a4dbe0(v16, v15, 0);
+  v17 = GameRoutine_a4dbe0(v16, v15, 0, &v26_.v26);
   if (v17 != nullptr) {
     v18 = (__int64)v17;
     v19 = ui_LayoutAccessor_FindTextBox(v2, (__int64)"L_Legion/T_Txt");

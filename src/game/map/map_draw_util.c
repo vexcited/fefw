@@ -24,8 +24,10 @@ game_map_MapDrawUtil_GetOnUnitImage_lambda0_Invoke_fbbdc0(__int64 result,
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  _QWORD v8[4];
-  _QWORD* v9;
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
 
   if ((**(_BYTE**)(result + 8) & 1) == 0) {
     v2 = *a2;
@@ -36,23 +38,23 @@ game_map_MapDrawUtil_GetOnUnitImage_lambda0_Invoke_fbbdc0(__int64 result,
       v5 = v3[2];
       v4 = v3[3];
       v6 = v3[1];
-      v9 = v8;
-      v8[0] = GameData_1ffcc48;
-      v8[1] = v5;
-      v8[2] = v4;
-      v8[3] = v6;
-      (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v2 + 744LL))(v2, v8);
-      result = (__int64)v9;
-      if (v9 == v8) {
+      v8_.v9 = v8_.v8;
+      v8_.v8[0] = GameData_1ffcc48;
+      v8_.v8[1] = v5;
+      v8_.v8[2] = v4;
+      v8_.v8[3] = v6;
+      (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v2 + 744LL))(v2, v8_.v8);
+      result = (__int64)v8_.v9;
+      if (v8_.v9 == v8_.v8) {
         v7 = 32;
       }
       else {
-        if (v9 == nullptr) {
+        if (v8_.v9 == nullptr) {
           return result;
         }
         v7 = 40;
       }
-      return (*(__int64 (**)(__int64))(*v9 + v7))((__int64)v9);
+      return (*(__int64 (**)(__int64))(*v8_.v9 + v7))((__int64)v8_.v9);
     }
   }
   return result;

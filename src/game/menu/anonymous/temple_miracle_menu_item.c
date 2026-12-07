@@ -26,7 +26,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 bool GameRoutine_90c9e0_alt1(__int64) __asm__("GameRoutine_90c9e0");
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -170,6 +170,7 @@ __int64 TempleMiracleMenuItem_DrawText(_QWORD* a1)
     __int64 v103;
     __int64 v104;
   } v86_;
+  bool v105;
 
   v2 = a1[7];
   if (v2 == 0) {
@@ -216,7 +217,7 @@ LABEL_6:
   v86_.v104 = 8;
   v86_.v90 = -65529;
   v86_.v91 = -65528;
-  v7 = GameRoutine_a4dbe0(v6, v5, 0);
+  v7 = GameRoutine_a4dbe0(v6, v5, 0, &v86_.v86);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox(v4, (__int64)"T_Txt");
@@ -516,11 +517,20 @@ LABEL_80:
   if ((result & 1) != 0) {
     ui_LayoutAccessor_SetPaneVisible((__int64)v59, (__int64)"N_MiracleLv", 0);
     v80 = std___1___shared_weak_count_lock(v59[1]);
-    if (v80 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v80 + 8),
-                                     0xFFFFFFFFFFFFFFFFLL) == 0) {
-      v81 = v80;
-      (*(void (**)(__int64))(*(_QWORD*)v80 + 16LL))(v80);
-      std___1___shared_weak_count___release_weak(v81);
+    v105 = 1;
+    if (v80 != 0) {
+      if (*v59 != 0) {
+        v105 = (*(_BYTE*)(*v59 + 24) != 0 ? *v59 + 152 : 0) != v59[2];
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v80 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        v81 = v80;
+        (*(void (**)(__int64))(*(_QWORD*)v80 + 16LL))(v80);
+        std___1___shared_weak_count___release_weak(v81);
+      }
+    }
+    if (v105) {
+      (void)*(volatile __int64*)(v59[1] + 8);
     }
     result = GameRoutine_159d0c0(*(_QWORD*)(v59[2] + 24) + 32LL, 0, 1);
   }

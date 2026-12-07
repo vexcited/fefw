@@ -44,24 +44,26 @@ __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqMind_FixedCycleSkill(long double a1)
   __int64 v1;
   __int64 result;
   __int64 v3;
-  _QWORD v4[4];
-  _QWORD* v5;
+  struct {
+    _QWORD v4[4];
+    _QWORD* v5;
+  } v4_;
 
-  v5 = v4;
+  v4_.v5 = v4_.v4;
   v1 = *GameData_212ea58;
-  v4[0] = GameData_1fe78b0;
-  CmdbtlPartyNatives_e9a800(v1, v4, a1);
-  result = (__int64)v5;
-  if (v5 == v4) {
+  v4_.v4[0] = GameData_1fe78b0;
+  CmdbtlPartyNatives_e9a800(v1, v4_.v4, a1);
+  result = (__int64)v4_.v5;
+  if (v4_.v5 == v4_.v4) {
     v3 = 32;
   }
   else {
-    if (v5 == nullptr) {
+    if (v4_.v5 == nullptr) {
       return result;
     }
     v3 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v5 + v3))((__int64)v5);
+  return (*(__int64 (**)(__int64))(*v4_.v5 + v3))((__int64)v4_.v5);
 }
 
 void ProcCmdBtlSeqMind_e6ef20()
@@ -167,24 +169,26 @@ game_cmdbtl_anonymous_ProcCmdBtlSeqMind_EndShowControlMind(long double a1)
   __int64 v1;
   __int64 result;
   __int64 v3;
-  _QWORD v4[4];
-  _QWORD* v5;
+  struct {
+    _QWORD v4[4];
+    _QWORD* v5;
+  } v4_;
 
-  v5 = v4;
+  v4_.v5 = v4_.v4;
   v1 = *GameData_212ea58;
-  v4[0] = GameData_1fe7930;
-  CmdbtlPartyNatives_e9a800(v1, v4, a1);
-  result = (__int64)v5;
-  if (v5 == v4) {
+  v4_.v4[0] = GameData_1fe7930;
+  CmdbtlPartyNatives_e9a800(v1, v4_.v4, a1);
+  result = (__int64)v4_.v5;
+  if (v4_.v5 == v4_.v4) {
     v3 = 32;
   }
   else {
-    if (v5 == nullptr) {
+    if (v4_.v5 == nullptr) {
       return result;
     }
     v3 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v5 + v3))((__int64)v5);
+  return (*(__int64 (**)(__int64))(*v4_.v5 + v3))((__int64)v4_.v5);
 }
 
 void ProcCmdBtlSeqMind_e6f1a0()

@@ -44,10 +44,16 @@ __int64 game_combat_MagicCatalog_MagicCatalog(__int64 a1)
   __int64 v5;
   __int64 result;
   __int64 v7;
-  _QWORD v8[4];
-  _QWORD* v9;
-  _QWORD v10[4];
-  _QWORD* v11;
+  // A std::function, its buffer then the callable.
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
+  // A std::function, its buffer then the callable.
+  struct {
+    _QWORD v10[4];
+    _QWORD* v11;
+  } v10_;
 
   if (*GameData_212ff98[0] == 0) {
     *GameData_212ff98[0] = a1;
@@ -70,36 +76,36 @@ __int64 game_combat_MagicCatalog_MagicCatalog(__int64 a1)
   *(_QWORD*)(a1 + 48) = v4;
   *(_QWORD*)v4 = "GameData/Combat/CombatMagic.bprop";
   *(_QWORD*)(v4 + 8) = 0;
-  v9 = v8;
-  v11 = v10;
-  v8[0] = GameData_2008160;
-  v8[1] = a1;
-  v10[0] = GameData_2008160;
-  v10[1] = a1;
-  GameRoutine_111f3e0(v10, v4 + 16);
-  if (v11 == v10) {
+  v8_.v9 = v8_.v8;
+  v10_.v11 = v10_.v10;
+  v8_.v8[0] = GameData_2008160;
+  v8_.v8[1] = a1;
+  v10_.v10[0] = GameData_2008160;
+  v10_.v10[1] = a1;
+  GameRoutine_111f3e0(v10_.v10, v4 + 16);
+  if (v10_.v11 == v10_.v10) {
     v5 = 32;
   }
   else {
-    if (v11 == nullptr) {
+    if (v10_.v11 == nullptr) {
       goto LABEL_8;
     }
     v5 = 40;
   }
-  (*(void (**)(__int64))(*v11 + v5))((__int64)v11);
+  (*(void (**)(__int64))(*v10_.v11 + v5))((__int64)v10_.v11);
 LABEL_8:
   GameRoutine_111ed70(v4);
-  result = (__int64)v9;
-  if (v9 == v8) {
+  result = (__int64)v8_.v9;
+  if (v8_.v9 == v8_.v8) {
     v7 = 32;
   }
   else {
-    if (v9 == nullptr) {
+    if (v8_.v9 == nullptr) {
       return result;
     }
     v7 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v9 + v7))((__int64)v9);
+  return (*(__int64 (**)(__int64))(*v8_.v9 + v7))((__int64)v8_.v9);
 }
 
 void MagicCatalog_109bf60(__int64 a1, __int64 a2)

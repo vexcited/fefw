@@ -61,8 +61,9 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   _QWORD* v41;
   __int64 v42;
   unsigned __int64 v44;
-  __int64 v45;
+  // The split buffer of the vector growth starts at v45.
   struct {
+    __int64 v45;
     __int64* v46;
     __int64 v47;
     unsigned __int64 v48;
@@ -105,7 +106,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   v46_.v50 = 0;
   v46_.v47 = 0;
   v46_.v48 = 0;
-  v45 = 0;
+  v46_.v45 = 0;
   v46_.v46 = nullptr;
   if (a4 != 0) {
     if (a3[a4] != 0) {
@@ -118,7 +119,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
             *(_QWORD*)fw_memory_g_heap_manager_ptr, a4 + 1, 16, 0);
         memset((__int64)v16, 0, a4 + 1);
         a3 = v15;
-        v45 = (__int64)v16;
+        v46_.v45 = (__int64)v16;
       }
       strncpy((__int64)v16, a3, a4);
       v16[a4] = 0;
@@ -132,9 +133,9 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   }
   v46_.v62 = v16;
   v17 = nn_fs_OpenFile((__int64)&v63, v16, 1);
-  v18 = v45;
+  v18 = v46_.v45;
   FileENS0_10FileHandleElPvm = v17;
-  v45 = 0;
+  v46_.v45 = 0;
   if (v18 != 0) {
     v20 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -210,7 +211,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
     v33 = 0;
   }
   v34 = (__int64*)(v33 + v28);
-  v45 = v33;
+  v46_.v45 = v33;
   v46_.v46 = v34;
   *v34 = v23;
   v34[3] = (__int64)v13;
@@ -219,7 +220,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   v34[6] = (__int64)(v34 + 2);
   v46_.v47 = v33 + v28 + 80;
   v46_.v48 = v33 + 80 * v31;
-  GameRoutine_637b00((__int64)a1, &v45);
+  GameRoutine_637b00((__int64)a1, (_QWORD*)&v46_.v45);
   v35 = a1[1];
   v36 = v46_.v46;
   while (1) {
@@ -249,13 +250,13 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
       (*(void (**)(__int64))(*v41 + v37))((__int64)v41);
     }
   }
-  if (v45 != 0) {
+  if (v46_.v45 != 0) {
     v42 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v42 = 56;
     }
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v42,
-                                  v45);
+                                  v46_.v45);
   }
   v25 = (__int64*)(v35 - 80);
   v26 = (_QWORD*)(v35 - 16);

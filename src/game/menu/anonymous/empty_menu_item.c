@@ -5,8 +5,8 @@
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_15b7780(void);
-__int64 game_menu_GameMenuItem_DrawText(void);
+__int64 GameRoutine_15b7780(_QWORD*);
+__int64 game_menu_GameMenuItem_DrawText(__int64);
 __int64 game_util_Format(const char*, ...);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -29,7 +29,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
@@ -41,7 +41,7 @@ __int64 EmptyMenuItem_Unknown55_1710fc0(__int64 a1)
   __int64 result;
   __int64 v3;
 
-  game_menu_GameMenuItem_DrawText();
+  game_menu_GameMenuItem_DrawText(a1);
   result = *(_QWORD*)(a1 + 56);
   if (result != 0) {
     result = std___1___shared_weak_count_lock(result);
@@ -111,7 +111,7 @@ __int64 EmptyMenuItem_Unknown55_17b04a0(__int64 a1)
   int v5;
   const char* v6;
 
-  GameRoutine_15b7780();
+  GameRoutine_15b7780((_QWORD*)a1);
   result = *(_QWORD*)(a1 + 56);
   if (result != 0) {
     result = std___1___shared_weak_count_lock(result);
@@ -275,7 +275,7 @@ LABEL_6:
   v31_.v51 = 8;
   v31_.v37 = -65529;
   v31_.v38 = -65528;
-  v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Empty", 0);
+  v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Empty", 0, &v31_.v33);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox(v4, (__int64)"T_Txt");

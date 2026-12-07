@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -13,8 +14,8 @@ __int64 RetireRouteMenuItem_Unknown77_alt1(__int64 a1) __asm__(
     "RetireRouteMenuItem_Unknown77");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 char* game_1603e30();
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 char* RetireRouteMenuItem_Unknown77(__int64 a1);
@@ -60,14 +61,17 @@ char* RetireRouteMenuItem_Unknown77(__int64 a1)
   const char** v5;
   char* v6;
   const char* v7;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v1 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
   v2 = game_util_Format_alt1("%s_Annotation", v1);
   v3 = game_1603e30();
   v4 = msg_MessageManager_instance__ptr[0];
   v5 = (const char**)msg_MessageManager_empty_text__ptr;
   if (v3 != nullptr && *v3 != 0) {
-    v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0);
+    v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0,
+                                 &tag_);
   }
   else {
     v6 = *msg_MessageManager_empty_text__ptr;
@@ -79,7 +83,7 @@ char* RetireRouteMenuItem_Unknown77(__int64 a1)
     v7 = *v5;
   }
   GameRoutine_60a020_alt1(*v4 + 14704, v7);
-  return GameRoutine_a4dbe0_alt1(*v4, v2, 0);
+  return GameRoutine_a4dbe0_alt1(*v4, v2, 0, &tag_);
 }
 
 #pragma GCC visibility pop

@@ -12,7 +12,7 @@ __int64 UnitItemList_710640(_QWORD);
 __int64 UnitItemList_710b30(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 game_Unit_GetParam(void);
+__int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindAlignment(_QWORD, _QWORD);
@@ -56,7 +56,6 @@ __int64 UnitItemList_710b30_alt1(__int64) __asm__("UnitItemList_710b30");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-__int64 game_Unit_GetParam_alt1(__int64) __asm__("game_Unit_GetParam");
 __int64 ui_LayoutAccessor_FindAlignment_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindAlignment");
 __int64
@@ -68,8 +67,8 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 bool game_gmap_GmapCorpsMenu_IsOppositeEmpty_alt1(__int64, char) __asm__(
     "game_gmap_GmapCorpsMenu_IsOppositeEmpty");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
@@ -506,7 +505,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
       v72_.v89 = 8;
       v72_.v75 = -65529;
       v72_.v76 = -65528;
-      v50 = GameRoutine_a4dbe0_alt1(v49, "MID_Sys_ValueEmpty", 0);
+      v50 = GameRoutine_a4dbe0_alt1(v49, "MID_Sys_ValueEmpty", 0, v72_.v72);
       if (v50 != nullptr) {
         v51 = (__int64)v50;
         v52 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119,
@@ -599,7 +598,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v72[0] = GameData_212e348 + 2;
   v72_.v72[1] = 0xFFFF0001FFFF0000LL;
   v72_.v89 = 8;
-  v33 = GameRoutine_a4dbe0_alt1(v31, "MID_Sys_ValueEmpty", 0);
+  v33 = GameRoutine_a4dbe0_alt1(v31, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v33 != nullptr) {
     v34 = (__int64)v33;
     v35 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_LvNum");
@@ -627,7 +626,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v89 = 8;
   v72_.v75 = -65529;
   v72_.v76 = -65528;
-  v37 = GameRoutine_a4dbe0_alt1(v36, "MID_Sys_ValueEmpty", 0);
+  v37 = GameRoutine_a4dbe0_alt1(v36, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v37 != nullptr) {
     v38 = (__int64)v37;
     v39 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_HpNum");
@@ -656,7 +655,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v72[0] = GameData_212e348 + 2;
   v72_.v72[1] = 0xFFFF0001FFFF0000LL;
   v72_.v89 = 8;
-  v42 = GameRoutine_a4dbe0_alt1(v40, "MID_Sys_ValueEmpty", 0);
+  v42 = GameRoutine_a4dbe0_alt1(v40, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v42 != nullptr) {
     v43 = (__int64)v42;
     v44 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_HpMaxNum");
@@ -686,7 +685,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v89 = 8;
   v72_.v75 = -65529;
   v72_.v76 = -65528;
-  v46 = GameRoutine_a4dbe0_alt1(v45, "MID_Sys_ValueEmpty", 0);
+  v46 = GameRoutine_a4dbe0_alt1(v45, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v46 != nullptr) {
     v47 = (__int64)v46;
     v48 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119,
@@ -722,7 +721,8 @@ game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo_closure_Invoke(__int64 a1,
   if (v3 != 0) {
     v4 = v3;
     **(_DWORD**)(a1 + 8) += *(__int16*)(v3 + 492);
-    **(_DWORD**)(a1 + 16) += game_Unit_GetParam_alt1(v3);
+    **(_DWORD**)(a1 + 16) +=
+        game_Unit_GetParam(v3, (_QWORD)&(unsigned char){0}, 1);
     **(_DWORD**)(a1 + 24) += *(unsigned __int8*)(v4 + 498);
     **(_DWORD**)(a1 + 32) += UnitItemList_710640_alt1(v4 + 828);
     **(_DWORD**)(a1 + 40) += UnitItemList_710b30_alt1(v4 + 828);

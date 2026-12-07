@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -59,8 +60,8 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 bool GameRoutine_90c9e0_alt1(__int64) __asm__("GameRoutine_90c9e0");
 bool game_90cb60(__int64);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 extern __int64 (*GameData_20ed8a0[])();
 extern __int64 (*GameData_20ed920[])();
 extern __int64 GameData_21cd108;
@@ -86,8 +87,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt2(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 const char*
 GameRoutine_185c1a0_alt1(const char* result) __asm__("GameRoutine_185c1a0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
@@ -192,7 +193,9 @@ __int64 anonymous_MiracleMenuItem_Equip_ACall(__int64 a1)
     __int64 v37;
     __int64 v38;
   } v24_;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = GameRoutine_90c9e0_alt1(*(_QWORD*)(a1 + 96));
   v3 = game_90cb60(*(_QWORD*)(a1 + 96));
   if (v2 || !v3) {
@@ -242,7 +245,7 @@ __int64 anonymous_MiracleMenuItem_Equip_ACall(__int64 a1)
     v24_.v24[2] = 0xFFFF0004FFFF0002LL;
     v24_.v24[3] = 0xFFFF0006FFFF0005LL;
     v24_.v38 = 8;
-    v15 = GameRoutine_a4dbe0_alt1(v14, v13, 0);
+    v15 = GameRoutine_a4dbe0_alt1(v14, v13, 0, &tag_);
     v24_.v25 = v24_.v24;
     v24_.v24[0] = GameData_20ed8a0;
     v24_.v24[1] = a1;
@@ -457,7 +460,7 @@ LABEL_6:
   v85_.v103 = 8;
   v85_.v89 = -65529;
   v85_.v90 = -65528;
-  v7 = GameRoutine_a4dbe0_alt2(v6, v5, 0);
+  v7 = GameRoutine_a4dbe0_alt2(v6, v5, 0, &v85_.v85);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox_alt1(v4, "T_Txt");

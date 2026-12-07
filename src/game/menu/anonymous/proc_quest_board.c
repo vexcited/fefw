@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_1847710(__int64, int, __int64);
 __int64 GameSubquestData_125a000(_QWORD, _QWORD, _QWORD);
@@ -32,8 +34,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 _BYTE* ProcInst_657a50(__int64, char);
@@ -400,9 +402,12 @@ __int64 ProcQuestBoard_Unknown128(__int64 a1)
   __int64 v9;
   __int64 v10;
   __int64 v11;
-  __int64* v12;
-  __int64* v13;
-  __int64 v14;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64* v12;
+    __int64* v13;
+    __int64 v14;
+  } v12_;
 
   v2 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v3 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -427,13 +432,13 @@ __int64 ProcQuestBoard_Unknown128(__int64 a1)
   }
   *(_QWORD*)(v3 + 8) = a1;
   *(_QWORD*)(a1 + 344) = v3;
-  v13 = nullptr;
-  v14 = 0;
-  v12 = nullptr;
-  result = GameSubquestData_125a000(*(_QWORD*)GameData_212c7b0[0], &v12, 1);
-  v6 = v12;
-  v7 = v13;
-  if (v12 != v13) {
+  v12_.v13 = nullptr;
+  v12_.v14 = 0;
+  v12_.v12 = nullptr;
+  result = GameSubquestData_125a000(*(_QWORD*)GameData_212c7b0[0], &v12_.v12, 1);
+  v6 = v12_.v12;
+  v7 = v12_.v13;
+  if (v12_.v12 != v12_.v13) {
     do {
       v8 = *v6++;
       v9 = fw_memory_HeapManager_Allocate(*v2, 176, 16, 0);
@@ -443,11 +448,11 @@ __int64 ProcQuestBoard_Unknown128(__int64 a1)
       *(_QWORD*)(v9 + 144) = GameData_20e5c58;
       result = GameRoutine_16e0c00(a1, v9);
     } while (v6 != v7);
-    v6 = v12;
+    v6 = v12_.v12;
   }
   if (v6 != nullptr) {
     v10 = *v2;
-    v13 = v6;
+    v12_.v13 = v6;
     v11 = 128;
     if (*(_QWORD*)(v10 + 200) == 0) {
       v11 = 56;
@@ -490,11 +495,14 @@ game_menu_anonymous_ProcQuestBoard_OnInit_closure_Invoke(PSEUDO_X8 x8_,
   __int64 v7;
   __int64 v8;
   __int64 v9;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v3 = (_BYTE*)(*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 1136LL))(
       *(_QWORD*)(a1 + 8));
   if (v3 != nullptr && *v3 != 0) {
-    v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0);
+    v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0,
+                                 &tag_);
   }
   else {
     v4 = msg_MessageManager_empty_text_;

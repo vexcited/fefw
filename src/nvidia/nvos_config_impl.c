@@ -11,8 +11,8 @@ __int64 strncpy_plt(_QWORD, _QWORD, _QWORD);
 extern __int64 SdkData_f71e60[513];
 extern int SdkData_f71e5c;
 extern int SdkData_f72e68;
-void __attribute__((noreturn)) NvOsAlloc_0(__int64);
-void __attribute__((noreturn)) NvOsFree_0(__int64);
+__int64 NvOsAlloc_0(__int64);
+__int64 NvOsFree_0(__int64);
 __int64 nvos_config_5ef040(char* a1, __int64 a2, const char* a3);
 
 __int64 nvos_config_5ef040(char* a1, __int64 a2, const char* a3)

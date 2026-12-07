@@ -37,29 +37,32 @@ __int16* ProcProgress_86b660(__int64 a1, int a2)
   __int64 v6;
   __int16* v7;
   float v8;
-  __int16 v10;
-  int v11;
-  __int16 v12;
-  __int16 v13;
-  __int16 v14;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int16 v10;
+    int v11;
+    __int16 v12;
+    __int16 v13;
+    __int16 v14;
+  } v10_;
 
   v2 = *(_WORD*)(a1 + 6);
   v3 = *(_WORD*)(a1 + 10);
-  v10 = *(_WORD*)a1;
+  v10_.v10 = *(_WORD*)a1;
   v4 = *(_DWORD*)(a1 + 2);
-  v12 = v2;
-  v14 = v3;
-  v11 = v4;
+  v10_.v12 = v2;
+  v10_.v14 = v3;
+  v10_.v11 = v4;
   v5 = *(_WORD*)(a1 + 8);
-  v13 = v5;
+  v10_.v13 = v5;
   if (a2 != 0) {
-    v14 = 0;
-    v12 = v2 + a2 / 60;
-    v13 = v5 + a2 % 60;
-    Dir_70d7a0_alt1((unsigned __int16*)&v10);
+    v10_.v14 = 0;
+    v10_.v12 = v2 + a2 / 60;
+    v10_.v13 = v5 + a2 % 60;
+    Dir_70d7a0_alt1((unsigned __int16*)&v10_.v10);
   }
   if (game_gmap_GmapClock_instance_ != 0) {
-    ScheduleNatives_869280(game_gmap_GmapClock_instance_, &v10);
+    ScheduleNatives_869280(game_gmap_GmapClock_instance_, &v10_.v10);
     v6 = game_gmap_GmapClock_instance_;
   }
   else {

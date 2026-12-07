@@ -4,10 +4,13 @@
 
 extern unsigned int GameData_1b37d88[29];
 int memcmp(__int64, __int64, unsigned __int64);
-unsigned int* timeline_d680(unsigned int** a1);
+// The index of the first key a later entry repeats comes back in x1, the size
+// of the map when there is none.
+unsigned __int128 timeline_d680(unsigned int** a1);
 
-unsigned int* timeline_d680(unsigned int** a1)
+unsigned __int128 timeline_d680(unsigned int** a1)
 {
+  unsigned __int64 v26;
   unsigned int* v1;
   __int64 v2;
   unsigned __int64 v3;
@@ -36,7 +39,7 @@ unsigned int* timeline_d680(unsigned int** a1)
   v1 = *a1;
   v2 = (*a1)[1];
   if ((_DWORD)v2 == 0) {
-    return v1;
+    return (unsigned __int64)v1;
   }
   v3 = *v1;
   v4 = 17;
@@ -63,9 +66,10 @@ unsigned int* timeline_d680(unsigned int** a1)
         v16 = v15;
       }
       if (v13 == 17) {
-        return v1;
+        return (unsigned __int64)v1 | (unsigned __int128)v2 << 64;
       }
     LABEL_15:
+      v26 = v4 - 17;
       v18 = v5 + 32;
       v19 = v14;
       while (2) {
@@ -101,7 +105,7 @@ unsigned int* timeline_d680(unsigned int** a1)
                 v25 = (__int64)v24;
               }
               if (memcmp(v16, v25, v19) == 0) {
-                return v1;
+                return (unsigned __int64)v1 | (unsigned __int128)v26 << 64;
               }
             }
           }
@@ -109,7 +113,7 @@ unsigned int* timeline_d680(unsigned int** a1)
         ++v4;
         v18 += 32;
         if (1 - v2 + v4 == 17) {
-          return v1;
+          return (unsigned __int64)v1 | (unsigned __int128)v2 << 64;
         }
         continue;
       }
@@ -118,7 +122,7 @@ unsigned int* timeline_d680(unsigned int** a1)
     ++v4;
     v5 += 32;
     if (v4 - v2 == 17) {
-      return v1;
+      return (unsigned __int64)v1 | (unsigned __int128)v2 << 64;
     }
   }
   v10 = *((_QWORD*)v1 + 1);
@@ -138,7 +142,7 @@ LABEL_14:
   if (v13 != 17) {
     goto LABEL_15;
   }
-  return v1;
+  return (unsigned __int64)v1 | (unsigned __int128)v2 << 64;
 }
 
 #pragma GCC visibility pop

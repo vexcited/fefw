@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
                             char);
-__int64 GameRoutine_18ab530(_QWORD);
+__int64 GameRoutine_18ab530(_QWORD, __int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_21f1e08;
@@ -18,7 +18,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212d890[2];
@@ -172,7 +172,7 @@ _QWORD* MenuItemMorphName_18bb1d0(__int64 a1)
         v23_.v40 = 8;
         v23_.v26 = -65529;
         v23_.v27 = -65528;
-        v16 = GameRoutine_a4dbe0(v15, v14, 0);
+        v16 = GameRoutine_a4dbe0(v15, v14, 0, v23_.v23);
         v17 = *(_QWORD*)(v3 + 1032);
         if (v17 == 0) {
           goto LABEL_26;
@@ -250,7 +250,7 @@ MenuItemMorphName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
         if (*(_QWORD*)(v5 + 32) == 0) {
           goto LABEL_12;
         }
-        result = GameRoutine_18ab530(v4);
+        result = GameRoutine_18ab530(v4, *(_QWORD*)(v5 + 32));
       }
       a3 = v7;
     }

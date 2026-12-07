@@ -1731,8 +1731,10 @@ __int64 GmapTargetLine_Unknown5(__int64 result)
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  _QWORD v8[4];
-  _QWORD* v9;
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
   char v10;
 
   v10 = 0;
@@ -1745,23 +1747,23 @@ __int64 GmapTargetLine_Unknown5(__int64 result)
     if (v7 != 0 && *(_BYTE*)(v7 + 32) == 1 &&
         *(_QWORD*)(v6 + 32) != *(_QWORD*)(v6 + 24) &&
         (*(_WORD*)(v6 + 544) & 3) != 2 && (*(_BYTE*)(v6 + 546) & 0xEF) == 0) {
-      v8[0] = GameData_21206b8;
-      v8[1] = v1;
-      v8[2] = &v10;
-      v8[3] = v6;
-      v9 = v8;
-      TroopMgr_13460a0(v8);
-      result = (__int64)v9;
-      if (v9 == v8) {
+      v8_.v8[0] = GameData_21206b8;
+      v8_.v8[1] = v1;
+      v8_.v8[2] = &v10;
+      v8_.v8[3] = v6;
+      v8_.v9 = v8_.v8;
+      TroopMgr_13460a0(v8_.v8);
+      result = (__int64)v8_.v9;
+      if (v8_.v9 == v8_.v8) {
         v5 = 32;
       }
       else {
-        if (v9 == nullptr) {
+        if (v8_.v9 == nullptr) {
           continue;
         }
         v5 = 40;
       }
-      result = (*(__int64 (**)(void*))(*v9 + v5))(v9);
+      result = (*(__int64 (**)(void*))(*v8_.v9 + v5))(v8_.v9);
     }
   }
   return result;

@@ -1,13 +1,15 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64* GameData_212e348;
 __int64 GameRoutine_181b920(int, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 char* GameRoutine_60a020(char*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_207f400[35];
 extern char** msg_MessageManager_empty_text__ptr;
@@ -36,7 +38,9 @@ void game_menu_1674860(__int64 a1)
   char* v18;
   __int64 v19;
   __int64 v20;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = *(_QWORD*)(a1 + 128);
   if (v2 != 0) {
     v3 = std___1___shared_weak_count_lock(v2);
@@ -84,14 +88,14 @@ void game_menu_1674860(__int64 a1)
         LABEL_18:
           v12 = msg_MessageManager_empty_text__ptr;
           if (*v9 != 0) {
-            v13 = GameRoutine_a4dbe0(*v7, v9, 0);
+            v13 = GameRoutine_a4dbe0(*v7, v9, 0, &tag_);
           }
           else {
             v13 = *msg_MessageManager_empty_text__ptr;
           }
           if ((unsigned int)(v10 - 1) <= 4 &&
               *(v14 = GameData_207f400[v10 - 1]) != 0) {
-            v15 = GameRoutine_a4dbe0(*v7, v14, 0);
+            v15 = GameRoutine_a4dbe0(*v7, v14, 0, &tag_);
           }
           else {
             v15 = *v12;
@@ -116,7 +120,7 @@ void game_menu_1674860(__int64 a1)
       }
       v11 = "MID_Config_Disable";
     LABEL_32:
-      v18 = GameRoutine_a4dbe0(*v7, v11, 0);
+      v18 = GameRoutine_a4dbe0(*v7, v11, 0, &tag_);
       if (v18 != nullptr) {
         v19 = (__int64)v18;
         v20 = ui_LayoutAccessor_FindTextBox(v4, (__int64)"T_Txt");

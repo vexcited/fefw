@@ -84,27 +84,29 @@ __int64 game_gmap_ProcAfterEncountSeq_TryHeroWarpOut(__int64 a1)
   int v2;
   __int64 result;
   __int64 v4;
-  _QWORD v5[4];
-  _QWORD* v6;
+  struct {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
 
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3 &&
       (~*(_DWORD*)(game_GameModeData_instance_ + 92) & 6) == 0) {
     v1 = *(_QWORD*)(a1 + 152);
-    v5[0] = GameData_204c370;
-    v6 = v5;
-    v2 = game_gmap_TroopMgr_CountTroop_134e600(v1, v5);
-    result = (__int64)v6;
-    if (v6 == v5) {
+    v5_.v5[0] = GameData_204c370;
+    v5_.v6 = v5_.v5;
+    v2 = game_gmap_TroopMgr_CountTroop_134e600(v1, v5_.v5);
+    result = (__int64)v5_.v6;
+    if (v5_.v6 == v5_.v5) {
       v4 = 32;
     }
     else {
-      if (v6 == nullptr) {
+      if (v5_.v6 == nullptr) {
         goto LABEL_9;
       }
       v4 = 40;
     }
-    result = (*(__int64 (**)(void*))(*v6 + v4))(v6);
+    result = (*(__int64 (**)(void*))(*v5_.v6 + v4))(v5_.v6);
   LABEL_9:
     if (v2 > 0) {
       return result;

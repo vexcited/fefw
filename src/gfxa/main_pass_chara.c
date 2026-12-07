@@ -388,7 +388,7 @@ __int64 gfxa_MainPassChara_SetupTransparentPass(__int64 a1, __int64 a2,
   }
   if (v27 == &v48_.v48) {
     *(_QWORD*)(v24 + 176) = v24 + 144;
-    ((void (*)(__int64 (***)(void)))(*v27)[3])(v27);
+    ((void (*)(__int64 (***)(void), __int64))(*v27)[3])(v27, v24 + 144);
     v28 = v46_.v47;
     if (v46_.v47 != nullptr) {
       goto LABEL_22;
@@ -405,7 +405,8 @@ __int64 gfxa_MainPassChara_SetupTransparentPass(__int64 a1, __int64 a2,
 LABEL_22:
   if (v28 == v46_.v46) {
     *(_QWORD*)(v24 + 224) = v24 + 192;
-    (*(void (**)(_QWORD*))(*v28 + 24LL))(v28);
+    (*(void (**)(_QWORD*, __int64))(*v28 + 24LL))(
+        v28, (__int64)(v24 + 192));
   }
   else {
     *(_QWORD*)(v24 + 224) = (*(__int64 (**)(_QWORD*))(*v28 + 16LL))(v28);
@@ -1148,7 +1149,8 @@ __int64 gfxa_MainPassChara_SetupSceneBuffersPass(__int64 a1, __int64* a2,
   }
   if (v13 == v34_.v34) {
     *(_QWORD*)(v10 + 336) = v10 + 304;
-    (*(void (**)(_QWORD*))(*v13 + 24LL))(v13);
+    (*(void (**)(_QWORD*, __int64))(*v13 + 24LL))(
+        v13, (__int64)(v10 + 304));
     v14 = v32_.v33;
     if (v32_.v33 != nullptr) {
       goto LABEL_6;
@@ -1165,7 +1167,8 @@ __int64 gfxa_MainPassChara_SetupSceneBuffersPass(__int64 a1, __int64* a2,
 LABEL_6:
   if (v14 == v32_.v32) {
     *(_QWORD*)(v10 + 384) = v10 + 352;
-    (*(void (**)(_QWORD*))(*v14 + 24LL))(v14);
+    (*(void (**)(_QWORD*, __int64))(*v14 + 24LL))(
+        v14, (__int64)(v10 + 352));
   }
   else {
     *(_QWORD*)(v10 + 384) = (*(__int64 (**)(_QWORD*))(*v14 + 16LL))(v14);

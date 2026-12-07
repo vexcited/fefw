@@ -20,6 +20,7 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
   __int64 v6;
   _QWORD* v7;
   char* v8;
+  char* v8c;
   __int64 v9;
   __int64 v10;
   __int64 v11;
@@ -131,20 +132,24 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
   v6 = *(_QWORD*)(*(_QWORD*)(*a1 + 48LL) + 8LL * a1[11]);
   v106_.v110 = *(_QWORD**)(*a1 + 48LL);
   v106_.v107 = v6;
-  v7 = (__int64*)((char*)&v106_.v106 - ((8 * v5 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+  v7 =
+      (__int64*)((char*)__builtin_alloca((8 * v5 + 15) & 0xFFFFFFFFFFFFFFF0LL));
   memset_plt((__int64)v7, 0, 8 * v5),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
-  v8 = (char*)&v106_.v106 - ((4 * v5 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v8 = (char*)__builtin_alloca((4 * v5 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt((__int64)v8, 0, 4 * v5),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
-  memset_plt((__int64)v8, 0, 4 * v5),
+  // Hex-Rays merged the next two buffers with the first two, as they have
+  // the same sizes.
+  v8c = (char*)__builtin_alloca((4 * v5 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  memset_plt((__int64)v8c, 0, 4 * v5),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
   v9 = v2;
-  v106_.v111 = v7;
-  memset_plt((__int64)v7, 0, 8 * v5),
+  v106_.v111 = (_QWORD*)__builtin_alloca((8 * v5 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  memset_plt((__int64)v106_.v111, 0, 8 * v5),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
   if ((int)v5 >= 1) {
@@ -166,8 +171,8 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
         v12 = 4LL * (int)MovieRoutine_7b9d0(v21),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
-        v13 =
-            (_DWORD*)((char*)&v106_.v106 - ((v12 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+        v13 = (_DWORD*)((char*)__builtin_alloca((v12 + 15) &
+                                                0xFFFFFFFFFFFFFFF0LL));
         memset_plt((__int64)v13, 0, v12),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
@@ -180,7 +185,7 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
         v22 = 4LL * (int)MovieRoutine_82590(v21),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
-        v23 = (char*)&v106_.v106 - ((v22 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+        v23 = (char*)__builtin_alloca((v22 + 15) & 0xFFFFFFFFFFFFFFF0LL);
         memset_plt((__int64)v23, 0, v22),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
@@ -191,7 +196,7 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
       }
       v15 = v106_.v109;
       v106_.v111[v11] = v14;
-      *(_DWORD*)&v8[4 * v11] = v14 != 0;
+      *(_DWORD*)&v8c[4 * v11] = v14 != 0;
       memset_plt(*(_QWORD*)(a1[7] + 8 * v11++), 0, v15),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
@@ -211,56 +216,56 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
     v30 = 0;
     while (1) {
       v32 = *(v29 - 3);
-      if (*(_DWORD*)&v8[4 * v32] != 0) {
+      if (*(_DWORD*)&v8c[4 * v32] != 0) {
         v33 = *(v29 - 2);
       }
       else {
         v33 = *(v29 - 2);
-        if (*(_DWORD*)&v8[4 * v33] == 0) {
+        if (*(_DWORD*)&v8c[4 * v33] == 0) {
           goto LABEL_22;
         }
       }
-      *(_DWORD*)&v8[4 * v32] = 1;
-      *(_DWORD*)&v8[4 * v33] = 1;
+      *(_DWORD*)&v8c[4 * v32] = 1;
+      *(_DWORD*)&v8c[4 * v33] = 1;
     LABEL_22:
       v34 = *(v29 - 1);
-      if (*(_DWORD*)&v8[4 * v34] != 0) {
+      if (*(_DWORD*)&v8c[4 * v34] != 0) {
         v35 = *v29;
       }
       else {
         v35 = *v29;
-        if (*(_DWORD*)&v8[4 * v35] == 0) {
+        if (*(_DWORD*)&v8c[4 * v35] == 0) {
           goto LABEL_26;
         }
       }
-      *(_DWORD*)&v8[4 * v34] = 1;
-      *(_DWORD*)&v8[4 * v35] = 1;
+      *(_DWORD*)&v8c[4 * v34] = 1;
+      *(_DWORD*)&v8c[4 * v35] = 1;
     LABEL_26:
       v36 = v29[1];
-      if (*(_DWORD*)&v8[4 * v36] != 0) {
+      if (*(_DWORD*)&v8c[4 * v36] != 0) {
         v37 = v29[2];
       }
       else {
         v37 = v29[2];
-        if (*(_DWORD*)&v8[4 * v37] == 0) {
+        if (*(_DWORD*)&v8c[4 * v37] == 0) {
           goto LABEL_30;
         }
       }
-      *(_DWORD*)&v8[4 * v36] = 1;
-      *(_DWORD*)&v8[4 * v37] = 1;
+      *(_DWORD*)&v8c[4 * v36] = 1;
+      *(_DWORD*)&v8c[4 * v37] = 1;
     LABEL_30:
       v38 = v29[3];
-      if (*(_DWORD*)&v8[4 * v38] != 0) {
+      if (*(_DWORD*)&v8c[4 * v38] != 0) {
         v31 = v29[4];
       }
       else {
         v31 = v29[4];
-        if (*(_DWORD*)&v8[4 * v31] == 0) {
+        if (*(_DWORD*)&v8c[4 * v31] == 0) {
           goto LABEL_17;
         }
       }
-      *(_DWORD*)&v8[4 * v38] = 1;
-      *(_DWORD*)&v8[4 * v31] = 1;
+      *(_DWORD*)&v8c[4 * v38] = 1;
+      *(_DWORD*)&v8c[4 * v31] = 1;
     LABEL_17:
       v30 -= 4;
       v29 += 8;
@@ -273,12 +278,12 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
         v39 = (unsigned __int8*)(v26 + 2 * v28 + 1);
         while (2) {
           v41 = *(v39 - 1);
-          if (*(_DWORD*)&v8[4 * v41] != 0) {
+          if (*(_DWORD*)&v8c[4 * v41] != 0) {
             v40 = *v39;
           }
           else {
             v40 = *v39;
-            if (*(_DWORD*)&v8[4 * v40] == 0) {
+            if (*(_DWORD*)&v8c[4 * v40] == 0) {
             LABEL_37:
               v39 += 2;
               if (--v27 == 0) {
@@ -289,8 +294,8 @@ __int64 opus_src_7c480(_QWORD* a1, int* a2)
           }
           break;
         }
-        *(_DWORD*)&v8[4 * v41] = 1;
-        *(_DWORD*)&v8[4 * v40] = 1;
+        *(_DWORD*)&v8c[4 * v41] = 1;
+        *(_DWORD*)&v8c[4 * v40] = 1;
         goto LABEL_37;
       }
     }
@@ -318,7 +323,7 @@ LABEL_41:
           LABEL_49:
             for (i = v43 & 7; i != 0; --i) {
               if (v42 == *(unsigned __int8*)(v44 + v45)) {
-                *(_DWORD*)&v8[4 * (int)v10] = *(_DWORD*)&v8[4 * v45] != 0;
+                *(_DWORD*)&v8[4 * (int)v10] = *(_DWORD*)&v8c[4 * v45] != 0;
                 v7[(int)v10] = *(_QWORD*)(a1[7] + 8 * v45);
                 LODWORD(v10) = v10 + 1;
               }
@@ -329,7 +334,7 @@ LABEL_41:
           v50 = v44 + 3;
           v45 = 0;
           LODWORD(v10) = 0;
-          v51 = v8 + 16;
+          v51 = v8c + 16;
           while (2) {
             v52 = v50 + v45;
             if (v42 == *(unsigned __int8*)(v44 + v45)) {
@@ -432,7 +437,7 @@ LABEL_41:
           v56 = (_QWORD*)v106_.v109;
           v57 = (_QWORD*)(v47 + 32);
           v58 = 0;
-          v59 = v8 + 16;
+          v59 = v8c + 16;
           do {
             v60 = *(v59 - 3);
             v58 -= 8;
@@ -472,7 +477,7 @@ LABEL_41:
           LABEL_79:
             LODWORD(v10) = v48 + 1;
             --v49;
-            *(_DWORD*)&v8[4 * v48] = *(_DWORD*)&v8[4 * v48] != 0;
+            *(_DWORD*)&v8[4 * v48] = *(_DWORD*)&v8c[4 * v48] != 0;
             v7[v48] = *(_QWORD*)(v47 + 8 * v48);
             ++v48;
           } while (v49 != 0);

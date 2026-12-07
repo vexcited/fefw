@@ -24,8 +24,8 @@ __int64 GameRoutine_60a020_alt1(__int64,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
@@ -103,7 +103,7 @@ __int64 TelopSimpleLevelup_Unknown57(__int64 a1)
   v18_.v33 = 8;
   v18_.v19 = -65529;
   v18_.v20 = -65528;
-  v7 = GameRoutine_a4dbe0_alt1(v6, "MID_Sys_Result_Msg_LevelUp", 0);
+  v7 = GameRoutine_a4dbe0_alt1(v6, "MID_Sys_Result_Msg_LevelUp", 0, v18_.v18);
   v8 = GameRoutine_1760e40_alt1(a1, 0);
   v9 = v8;
   if (v7 != nullptr) {

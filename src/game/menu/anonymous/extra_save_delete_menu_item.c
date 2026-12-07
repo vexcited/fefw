@@ -230,7 +230,8 @@ __int64 game_menu_anonymous_ExtraSaveDeleteMenuItem_ACall(__int64 a1,
     if (v10_.v11 != nullptr) {
       if (v10_.v11 == v10_.v10) {
         v12_.v13 = v12_.v12;
-        (*(void (**)(__int64))(*v10_.v11 + 24LL))((__int64)v10_.v11);
+        (*(void (**)(__int64, __int64))(*v10_.v11 + 24LL))((__int64)v10_.v11,
+                                                           (__int64)v12_.v12);
       }
       else {
         v12_.v13 = (_QWORD*)(*(__int64 (**)(__int64))(*v10_.v11 + 16LL))(

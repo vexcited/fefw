@@ -5,7 +5,7 @@
 __int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1a0a680(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6b7f00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_c48320(_QWORD, _QWORD);
 __int64 GameRoutine_c6a240(_QWORD, _QWORD, _QWORD);
@@ -544,8 +544,7 @@ __int64 Manager_c45700(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v89;
   __int64 v90;
   __int64 v91;
-  _QWORD v92[2];
-  char* v93;
+  _QWORD v92[3];
   struct {
     __int64 v94;
     unsigned __int64 v95;
@@ -907,7 +906,7 @@ LABEL_99:
     v74 = (char*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, v76,
                                                 16, 0);
     v92[1] = v51;
-    v93 = v74;
+    v92[2] = (_QWORD)(v74);
     v92[0] = v76 | 1;
   }
   else {
@@ -925,13 +924,13 @@ LABEL_99:
   v77[1] = 0;
   v77[2] = 0;
   *v77 = 0;
-  if ((v92[0] & 1) != 0 && v93 != nullptr) {
+  if ((v92[0] & 1) != 0 && ((char*)v92[2]) != nullptr) {
     v80 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v80 = 56;
     }
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v80,
-                                  (_QWORD)(v93));
+                                  (_QWORD)(((char*)v92[2])));
   }
   v75 = (unsigned __int8)v94_.v94;
   v40 = v94_.v95;
@@ -1684,7 +1683,7 @@ void Manager_c47c80(_QWORD* a1, __int64* a2)
   unsigned __int8 v29;
 
   v15 = COERCE_AS(__typeof__(v15),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                  (unsigned long long)(a2));
   v3 = a1[7] + a1[6] - 1LL;
   if (*(_QWORD*)(*(_QWORD*)(a1[3] + 8 * (v3 >> 9)) + 8 * (v3 & 0x1FF)) == 0) {
     goto LABEL_27;

@@ -73,6 +73,7 @@ template <typename T>
 [[gnu::visibility("hidden")]] void SdkRoutine_85cac0();
 [[gnu::visibility("hidden")]] U64 SdkRoutine_8626a0(U64);
 [[gnu::visibility("hidden")]] void SdkRoutine_8626a0();
+[[gnu::visibility("hidden")]] U64 SdkRoutine_8626c0(U64, U64, U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_862c40(U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_862eb0(U64);
 [[gnu::visibility("hidden")]] void SdkRoutine_863c10();
@@ -100,7 +101,7 @@ template <typename T>
 [[gnu::visibility("hidden")]] U64 SdkRoutine_86dc20(U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_86dc30(U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_86dc60(U64);
-[[gnu::visibility("hidden")]] void SdkRoutine_86dcd0();
+[[gnu::visibility("hidden")]] U64 SdkRoutine_86dcd0(U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_86df20(U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_86def0(U64);
 [[gnu::visibility("hidden")]] U64 SdkRoutine_85bbc0(U64);
@@ -494,6 +495,11 @@ template <typename T>
   SdkRoutine_8626a0(object + 0x10);
 }
 
+[[gnu::visibility("hidden")]] U64 SdkStub_234790(U64 object, U64 out,
+  U64 parameter) {
+  return SdkRoutine_8626c0(object + 0x10, out, parameter);
+}
+
 [[gnu::visibility("hidden")]] void SdkStub_234890() {
   SdkRoutine_8626a0();
 }
@@ -671,8 +677,8 @@ template <typename T>
   SdkRoutine_86dc60(object - 0x8);
 }
 
-[[gnu::visibility("hidden")]] void SdkStub_4d3f00() {
-  SdkRoutine_86dcd0();
+[[gnu::visibility("hidden")]] U64 SdkStub_4d3f00(U64 object) {
+  return SdkRoutine_86dcd0(object);
 }
 
 [[gnu::visibility("hidden")]] void SdkStub_4da050(U64 object) {
@@ -724,10 +730,6 @@ template <typename T>
 
 [[gnu::visibility("hidden")]] U64 SdkStub_4f8570() {
   return 0xffffffffffffffda;
-}
-
-[[gnu::visibility("hidden")]] U32 SdkStub_4f89f0(U64 object) {
-  return At<U32>(object, 0x14);
 }
 
 [[gnu::visibility("hidden")]] U32 SdkStub_500c00() {

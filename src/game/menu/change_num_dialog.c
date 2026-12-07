@@ -69,7 +69,8 @@ _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64 a1, int a2, int a3,
     if (v21 != 0) {
       if (v21 == a8) {
         *(_QWORD*)(v20 + 272) = v20 + 240;
-        (*(void (**)(__int64))(*(_QWORD*)v21 + 24LL))(v21);
+        (*(void (**)(_QWORD*, __int64))(*(_QWORD*)v21 + 24LL))(
+            v21, (__int64)(v20 + 240));
       }
       else {
         *(_QWORD*)(v20 + 272) =
@@ -118,11 +119,15 @@ __int64 game_menu_ChangeNumDialog_CreateBindYesNo_lambda0_Invoke(__int64 a1)
   __int64 v7;
   __int64 v8;
   int v9;
-  __int64 v11;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64 v11;
+    char gap8_[8];
+  } v11_;
   _BYTE v12[200];
 
   snd_Fade_Fade_10c830(v12, 0.0f);
-  snd_play_ff2d0((void*)(&v11), "SE_SYS_Decide_L_Next", "SE_SYS_Decide_L_Next",
+  snd_play_ff2d0((void*)(&v11_.v11), "SE_SYS_Decide_L_Next", "SE_SYS_Decide_L_Next",
                  v12, 0, 65537, 0, 0.0f, 1.0f);
   snd_Fade_Destroy_Fade(v12);
   v2 = *(_QWORD*)(a1 + 8);

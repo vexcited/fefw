@@ -21,19 +21,22 @@ __int64 SystemMenuItem_Assist_Gmap_Unknown25(__int64 a1)
   __int64 v2;
   _QWORD* v3;
   __int64 v4;
-  __int64 v6;
-  int v7;
-  __int64 v8;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v6;
+    int v7;
+    __int64 v8;
+  } v6_;
 
   v1 = *(_QWORD*)(a1 + 8);
-  v6 = a1;
-  v8 = 0;
+  v6_.v6 = a1;
+  v6_.v8 = 0;
   v2 = *(_QWORD*)(v1 + 152);
-  v7 = 1;
+  v6_.v7 = 1;
   if (v2 != 0) {
     v1 = v2;
   }
-  v3 = (_QWORD*)GameRoutine_16eb960_alt1(v1, &v6);
+  v3 = (_QWORD*)GameRoutine_16eb960_alt1(v1, &v6_.v6);
   v4 = fw_memory_HeapManager_Allocate_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 144, 16, 0);
   *(_QWORD*)(v4 + 16) = 0;

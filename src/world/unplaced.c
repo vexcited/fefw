@@ -10,10 +10,13 @@ unsigned __int64 GameRoutine_1a09c70(const char*);
 unsigned __int64 GameRoutine_dc10(unsigned __int8, __int64);
 unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
+unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
+                                   unsigned int*, __int64,
+                                   __int64*) __asm__("game_6b7f00");
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-float world_c47a00();
+float world_c47a00(_QWORD* a1, __int64 a2);
 
-float world_c47a00()
+float world_c47a00(_QWORD* a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
@@ -52,16 +55,8 @@ float world_c47a00()
   } v29_;
   __int64 v32[2];
 
-  v0 = COERCE_AS(__typeof__(v0),
-                 PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-  v1 = COERCE_AS(__typeof__(v1),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-  v17 = COERCE_AS(__typeof__(v17),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-  v25 = COERCE_AS(__typeof__(v25),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-  v26 = COERCE_AS(__typeof__(v26),
-                  PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+  v0 = a1;
+  v1 = a2;
   v3 = v0[7] + v0[6] - 1LL;
   v4 = *(unsigned __int8**)(*(_QWORD*)(v0[3] + 8 * (v3 >> 9)) +
                             8 * (v3 & 0x1FF));
@@ -141,7 +136,12 @@ float world_c47a00()
         ((v29_.v29 & 1) == 0 ? (v13 = (char*)&v29_.v29 + 1) : (v13 = v29_.v31),
          v14 = GameRoutine_1a09c70(v13), v15 = *(unsigned int**)(v11 + 1),
          v32[0] = (__int64)v13, v32[1] = v14,
-         v16 = game_6b7f00(v15, 0, v15, v15[1], v32), v17 != v15[1])) {
+         v16 = ({
+           unsigned __int128 r_ = game_6b7f00_pair(v15, 0, v15, v15[1], v32);
+           v17 = COERCE_AS(__typeof__(v17), (unsigned long long)(r_ >> 64));
+           (__typeof__(v16))(unsigned long long)r_;
+         }),
+         v17 != v15[1])) {
       v18 = *v16;
       if (v17 >= v18) {
         v20 = v17 - v18;

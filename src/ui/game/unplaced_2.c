@@ -17,7 +17,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
@@ -143,7 +143,7 @@ LABEL_11:
       v28_.v46 = 8;
       v28_.v32 = -65529;
       v28_.v33 = -65528;
-      v18 = GameRoutine_a4dbe0(v17, a4, 0);
+      v18 = GameRoutine_a4dbe0(v17, a4, 0, &v28_.v28);
       if (v18 != nullptr) {
         v19 = (__int64)v18;
         v20 = ui_LayoutAccessor_FindTextBox(a1, (__int64)"T_Txt");
@@ -183,7 +183,7 @@ LABEL_20:
     v28_.v46 = 8;
     v28_.v32 = -65529;
     v28_.v33 = -65528;
-    v15 = GameRoutine_a4dbe0(v14, a4, 0);
+    v15 = GameRoutine_a4dbe0(v14, a4, 0, &v28_.v28);
     if (v15 == nullptr) {
       goto LABEL_35;
     }

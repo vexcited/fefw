@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_19ef8e0(_QWORD, _QWORD);
@@ -36,8 +38,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_19ef8e0");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void __attribute__((noreturn))
@@ -182,7 +184,9 @@ void ItemShopSelectMenu_1873eb0(__int64* a1)
   char* v6;
   __int64 v7;
   __int64 v8;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   if (((*(__int64 (**)(__int64*))(*a1 + 1200))(a1) & 1) != 0) {
     v2 = *((unsigned int*)a1 + 165);
     v3 = a1[84];
@@ -200,7 +204,8 @@ void ItemShopSelectMenu_1873eb0(__int64* a1)
   else {
     v5 = "MID_Menu_Detail";
   }
-  v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v5, 0);
+  v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v5, 0,
+                               &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"Menu_T_Type");
@@ -216,10 +221,12 @@ bool ItemShopSelectMenu_18742d0(__int64 a1, __int64 a2, __int64 a3)
   struct {
     _QWORD v6[3];
     char v7;
+    char gap19_[7];
   } v6_;
   struct {
     _QWORD v8[3];
     char v9;
+    char gap19_[7];
   } v8_;
 
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 560LL))(a2);

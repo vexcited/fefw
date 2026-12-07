@@ -29,16 +29,18 @@ _QWORD* game_facility_FacilityMenu_SetSelectedNotUsedItem(__int64 a1,
   __int64 v9;
   __int64 v10;
   __int64 v11;
-  _QWORD v12[4];
-  _QWORD* v13;
+  struct {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
   __int64 v14;
 
   v4 = *(_QWORD*)(a1 + 232);
   v3 = *(_QWORD*)(a1 + 240);
-  v12[0] = GameData_205e0b8;
-  v12[1] = a1;
-  result = v12;
-  v13 = v12;
+  v12_.v12[0] = GameData_205e0b8;
+  v12_.v12[1] = a1;
+  result = v12_.v12;
+  v12_.v13 = v12_.v12;
   if (v3 == v4) {
     goto LABEL_12;
   }
@@ -53,11 +55,12 @@ _QWORD* game_facility_FacilityMenu_SetSelectedNotUsedItem(__int64 a1,
         goto LABEL_3;
       }
       v14 = v10;
-      if (v13 == nullptr) {
+      if (v12_.v13 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      if (((*(__int64 (**)(_QWORD*, __int64*))(*v13 + 48LL))(v13, &v14) & 1) !=
-          0) {
+      if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
+                                                                  &v14) &
+           1) != 0) {
         break;
       }
       v4 = *(_QWORD*)(a1 + 232);
@@ -66,9 +69,9 @@ _QWORD* game_facility_FacilityMenu_SetSelectedNotUsedItem(__int64 a1,
   LABEL_3:
     ++v6;
   } while (v6 < (v3 - v4) >> 3);
-  result = v13;
-  if (v13 != v12) {
-    if (v13 != nullptr) {
+  result = v12_.v13;
+  if (v12_.v13 != v12_.v12) {
+    if (v12_.v13 != nullptr) {
       v11 = 40;
       return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v11))(result,
                                                                          a2);

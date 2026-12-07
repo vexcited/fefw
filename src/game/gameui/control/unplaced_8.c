@@ -12,7 +12,7 @@ __int64 game_HashString(__int64 result);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern _UNKNOWN* GameData_2104130;
 extern __int64* GameData_212c880[5];
@@ -184,7 +184,7 @@ void game_gameui_control_18a6760(__int64 a1, _QWORD* a2, _QWORD* a3, char a4,
     f_.v107 = 8;
     f_.v93 = -65529;
     f_.v94 = -65528;
-    v12 = GameRoutine_a4dbe0(v11, "MID_Sys_Unknown", 0);
+    v12 = GameRoutine_a4dbe0(v11, "MID_Sys_Unknown", 0, f_.v90);
     if (v12 == nullptr) {
       goto LABEL_16;
     }
@@ -224,7 +224,7 @@ void game_gameui_control_18a6760(__int64 a1, _QWORD* a2, _QWORD* a3, char a4,
         f_.v107 = 8;
         f_.v93 = -65529;
         f_.v94 = -65528;
-        v51 = GameRoutine_a4dbe0(v50, v49, 0);
+        v51 = GameRoutine_a4dbe0(v50, v49, 0, f_.v90);
         if (v51 != nullptr) {
           v52 = (__int64)v51;
           v53 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88),
@@ -258,7 +258,7 @@ void game_gameui_control_18a6760(__int64 a1, _QWORD* a2, _QWORD* a3, char a4,
       f_.v107 = 8;
       f_.v93 = -65529;
       f_.v94 = -65528;
-      v13 = GameRoutine_a4dbe0(v17, v16, 0);
+      v13 = GameRoutine_a4dbe0(v17, v16, 0, f_.v90);
       if (v13 == nullptr) {
         goto LABEL_16;
       }
@@ -317,7 +317,7 @@ LABEL_17:
       f_.v107 = 8;
       f_.v93 = -65529;
       f_.v94 = -65528;
-      v24 = GameRoutine_a4dbe0(v23, v22, 0);
+      v24 = GameRoutine_a4dbe0(v23, v22, 0, f_.v90);
       if (v24 != nullptr) {
         v25 = (__int64)v24;
         v26 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88),

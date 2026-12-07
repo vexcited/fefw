@@ -36,16 +36,18 @@ __int64 game_ShopFile_Supply(__int64 result, __int64 a2)
   __int64 (*v16)(_QWORD);
   __int64 v17;
   _QWORD* v18;
-  _QWORD v19[4];
-  _QWORD* v20;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
 
   v2 = *(__int64**)(GameData_21ca018 + 64);
   v3 = *(__int64**)(GameData_21ca018 + 72);
   if (v2 != v3) {
     while (1) {
       v5 = *v2;
-      v20 = v19;
-      v19[0] = GameData_1fa8688;
+      v19_.v20 = v19_.v19;
+      v19_.v19[0] = GameData_1fa8688;
       v6 = *(__int64***)(v5 + 24);
       v7 = *v6;
       v8 = v6[1];
@@ -98,19 +100,19 @@ __int64 game_ShopFile_Supply(__int64 result, __int64 a2)
           }
         }
       LABEL_22:
-        if (v20 == nullptr) {
+        if (v19_.v20 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        LOBYTE(result) =
-            (*(__int64 (**)(_QWORD*, __int64*))(*v20 + 48LL))(v20, v7);
+        LOBYTE(result) = (*(__int64 (**)(_QWORD*, __int64*))(*v19_.v20 + 48LL))(
+            v19_.v20, v7);
       LABEL_24:
         v7 += 3;
       } while (v7 != v8);
-      result = (__int64)v20;
-      if (v20 == v19) {
+      result = (__int64)v19_.v20;
+      if (v19_.v20 == v19_.v19) {
         goto LABEL_4;
       }
-      if (v20 != nullptr) {
+      if (v19_.v20 != nullptr) {
         v4 = 40;
       LABEL_5:
         result = (*(__int64 (**)(__int64))(*(_QWORD*)result + v4))(result);
@@ -119,7 +121,7 @@ __int64 game_ShopFile_Supply(__int64 result, __int64 a2)
         return result;
       }
     }
-    result = (__int64)v19;
+    result = (__int64)v19_.v19;
   LABEL_4:
     v4 = 32;
     goto LABEL_5;

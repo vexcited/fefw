@@ -53,8 +53,10 @@ __int64 gfx_render_LODAdjuster_ExecuteMultiCore(_QWORD* a1)
   unsigned __int64 v13;
   __int64 v14;
   __int64 result;
-  _QWORD v16[4];
-  _QWORD* v17;
+  struct {
+    _QWORD v16[4];
+    _QWORD* v17;
+  } v16_;
 
   v2 = (_QWORD*)GameData_21323e8[0];
   v3 = *(_QWORD*)GameData_21323e8[0];
@@ -90,18 +92,18 @@ __int64 gfx_render_LODAdjuster_ExecuteMultiCore(_QWORD* a1)
   atomic_store(v8, v9);
   v11[1] = v3;
   *((_DWORD*)v11 + 4) = v8;
-  v16[0] = GameData_1fc12f0;
-  v16[1] = a1;
-  v17 = v16;
-  fw_world_SwapCallables(v16, v11 + 4);
-  if (v17 == v16) {
+  v16_.v16[0] = GameData_1fc12f0;
+  v16_.v16[1] = a1;
+  v16_.v17 = v16_.v16;
+  fw_world_SwapCallables(v16_.v16, v11 + 4);
+  if (v16_.v17 == v16_.v16) {
     v14 = 32;
     goto LABEL_13;
   }
-  if (v17 != nullptr) {
+  if (v16_.v17 != nullptr) {
     v14 = 40;
   LABEL_13:
-    (*(void (**)(__int64))(*v17 + v14))((__int64)v17);
+    (*(void (**)(__int64))(*v16_.v17 + v14))((__int64)v16_.v17);
   }
   fw_world_JobQueue_Submit(*(_QWORD*)(v3 + 16), v8);
   result = fw_world_JobContext_Wait(*v2, v8);

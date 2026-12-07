@@ -262,7 +262,7 @@ __int64 gfxa_TaskForward_Impl_ExecuteDepth(__int64 a1, _QWORD* a2, _QWORD* a3,
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v26 = COERCE_AS(__typeof__(v26),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  HIDWORD(v44_.v45) = (*(__int64 (**)(void))GameData_212e778[0])(),
+  HIDWORD(v44_.v45) = (*(__int64 (**)(__int64))GameData_212e778[0])(v36),
   v11 = COERCE_AS(__typeof__(v11),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v26 = COERCE_AS(__typeof__(v26),

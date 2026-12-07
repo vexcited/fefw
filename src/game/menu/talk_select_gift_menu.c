@@ -23,23 +23,27 @@ __int64 game_menu_TalkSelectGiftMenu_HasListItem(__int64 a1, __int64 a2,
   __int64 v7;
   __int64 v8;
   __int64 v9;
-  _QWORD v11[4];
-  _QWORD* v12;
-  _QWORD v13[4];
-  _QWORD* v14;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
+  struct {
+    _QWORD v13[4];
+    _QWORD* v14;
+  } v13_;
   unsigned __int8 v15;
 
   v15 = 0;
-  v11[0] = GameData_1fe9a18;
-  v11[1] = a1;
-  v12 = v11;
-  v3 = v13;
-  v11[2] = &v15;
+  v11_.v11[0] = GameData_1fe9a18;
+  v11_.v11[1] = a1;
+  v11_.v12 = v11_.v11;
+  v3 = v13_.v13;
+  v11_.v11[2] = &v15;
   v4 = *(_QWORD*)(game_TransporterConst_List_instance_ + 8);
-  v13[2] = v11;
-  v14 = v13;
-  v13[0] = GameData_1fa80c0;
-  v13[1] = 19;
+  v13_.v13[2] = v11_.v11;
+  v13_.v14 = v13_.v13;
+  v13_.v13[0] = GameData_1fa80c0;
+  v13_.v13[1] = 19;
   v5 = *(unsigned int*)(v4 + 80);
   if ((int)v5 < 1) {
     goto LABEL_10;
@@ -49,34 +53,34 @@ __int64 game_menu_TalkSelectGiftMenu_HasListItem(__int64 a1, __int64 a2,
   do {
     a2 = *(_QWORD*)(v4 + 8) + v6;
     if (*(_WORD*)(a2 + 2) != 0) {
-      if (v14 == nullptr) {
+      if (v13_.v14 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      (*(void (**)(_QWORD*))(*v14 + 48LL))(v14);
+      (*(void (**)(_QWORD*))(*v13_.v14 + 48LL))(v13_.v14);
     }
     v6 += 12;
   } while (v7 != v6);
-  v3 = v14;
-  if (v14 == v13) {
+  v3 = v13_.v14;
+  if (v13_.v14 == v13_.v13) {
   LABEL_10:
     v8 = 32;
   }
   else {
-    if (v14 == nullptr) {
+    if (v13_.v14 == nullptr) {
       goto LABEL_12;
     }
     v8 = 40;
   }
   (*(void (**)(_QWORD*, __int64, __int64))(*v3 + v8))(v3, a2, a3);
 LABEL_12:
-  if (v12 == v11) {
+  if (v11_.v12 == v11_.v11) {
     v9 = 32;
     goto LABEL_16;
   }
-  if (v12 != nullptr) {
+  if (v11_.v12 != nullptr) {
     v9 = 40;
   LABEL_16:
-    (*(void (**)(_QWORD*, __int64, __int64))(*v12 + v9))(v12, a2, a3);
+    (*(void (**)(_QWORD*, __int64, __int64))(*v11_.v12 + v9))(v11_.v12, a2, a3);
   }
   return v15;
 }

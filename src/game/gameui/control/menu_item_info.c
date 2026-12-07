@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -21,8 +22,8 @@ __int64 Registration_a4da40_alt1(__int64,
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void MenuItemInfo_18be1b0(__int64 a1, _BYTE* a2, _BYTE* a3);
@@ -35,7 +36,9 @@ void MenuItemInfo_18be1b0(__int64 a1, _BYTE* a2, _BYTE* a3)
   __int64* v8;
   char* v9;
   char v10;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   MenuItem_188bf10_alt1(a1, a2);
   v5 = ui_LayoutAccessor_FindPane_alt1((__int64*)(a1 + 88), (__int64)"T_Help");
   if (v5 != 0) {
@@ -47,7 +50,7 @@ void MenuItemInfo_18be1b0(__int64 a1, _BYTE* a2, _BYTE* a3)
         if ((Registration_a4da40_alt1(*msg_MessageManager_instance__ptr[0],
                                       (__int64)a3) &
              1) != 0) {
-          v9 = GameRoutine_a4dbe0_alt1(*v8, a3, 0);
+          v9 = GameRoutine_a4dbe0_alt1(*v8, a3, 0, &tag_);
         }
         else {
           v9 = &GameData_1a9f09e;

@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -41,13 +42,12 @@ __attribute__((swiftcall)) void StatusHP_1891e10(PSEUDO_X8 x8_, __int64 a1,
 _QWORD* StatusNum_1890220(__int64, unsigned int, int, int, char, char, int);
 __int64 game_Unit_GetParamLimit_alt1(_QWORD*, unsigned __int8*) __asm__(
     "game_Unit_GetParamLimit");
-__int64 game_Unit_GetParam_alt1(__int64) __asm__("game_Unit_GetParam");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
@@ -188,9 +188,9 @@ __int64 StatusHP_18920d0(_QWORD* a1, __int64 a2, char a3)
         v9 = result;
         if (v8 != 0) {
           LOBYTE(v16_.v17) = 0;
-          v10 = game_Unit_GetParam_alt1(a2);
+          v10 = game_Unit_GetParam(a2, (_QWORD)&(unsigned char){0}, 1);
           v16_.v16[4] = 0;
-          v11 = game_Unit_GetParam_alt1(a2);
+          v11 = game_Unit_GetParam(a2, (_QWORD)&(unsigned char){0}, 0);
           v16_.v16[0] = 0;
           v12 = game_Unit_GetParamLimit_alt1((_QWORD*)a2, v16_.v16);
           result = (__int64)StatusNum_1890220(v8, v10, v11, v12, a3 & 1, 0, -1);
@@ -227,7 +227,7 @@ __int64 StatusHP_18920d0(_QWORD* a1, __int64 a2, char a3)
       v16_.v35 = 8;
       v16_.v21 = -65529;
       v16_.v22 = -65528;
-      v15 = GameRoutine_a4dbe0_alt1(v14, "MID_Sys_ValueEmpty", 0);
+      v15 = GameRoutine_a4dbe0_alt1(v14, "MID_Sys_ValueEmpty", 0, &v16_.v17);
       GameRoutine_156c5d0_alt1(v13, (__int64)v15, 0);
     }
     result = a1[138];
@@ -252,11 +252,13 @@ __int64 StatusHP_18922b0(_QWORD* a1)
   char* v3;
   __int64 result;
   __int64 v5;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v1 = a1[136];
   if (v1 != 0) {
     v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                 "MID_Sys_ValueEmpty", 0);
+                                 "MID_Sys_ValueEmpty", 0, &tag_);
     GameRoutine_156c5d0_alt1(v1, (__int64)v3, 0);
   }
   result = a1[138];

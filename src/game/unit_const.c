@@ -295,8 +295,10 @@ _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
   __int64* v8;
   __int64 v9;
   __int64 v10;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
 
   *result = 0x3F80000000000000LL;
   result[1] = 0x3F80000000000000LL;
@@ -308,13 +310,13 @@ _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
   result[7] = 0x3F80000000000000LL;
   result[8] = 0x3F80000000000000LL;
   if ((*(_BYTE*)(a2 + 84) & 4) != 0) {
-    v11[2] = a2;
-    v11[0] = GameData_1facae0;
-    v11[1] = result;
+    v11_.v11[2] = a2;
+    v11_.v11[0] = GameData_1facae0;
+    v11_.v11[1] = result;
     v4 = *(_QWORD*)(a2 + 32);
     v5 = *(_QWORD*)(a2 + 40);
-    result = v11;
-    v12 = v11;
+    result = v11_.v11;
+    v11_.v12 = v11_.v11;
     if ((int)((unsigned __int64)(v5 - v4) >> 2) < 1) {
       goto LABEL_11;
     }
@@ -326,10 +328,10 @@ _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
       if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(v9 + 64) +
                                8LL * (*(_DWORD*)(v4 + v6) & 0xFFF)) +
                     115LL) == 2) {
-        if (v12 == nullptr) {
+        if (v11_.v12 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        (*(void (**)(_QWORD*, __int64))(*v12 + 48LL))(v12, v4 + v6);
+        (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, v4 + v6);
         v9 = *v8;
         v4 = *(_QWORD*)(a2 + 32);
         v5 = *(_QWORD*)(a2 + 40);
@@ -337,13 +339,13 @@ _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
       ++v7;
       v6 += 4;
     } while (v7 < (int)((unsigned __int64)(v5 - v4) >> 2));
-    result = v12;
-    if (v12 == v11) {
+    result = v11_.v12;
+    if (v11_.v12 == v11_.v11) {
     LABEL_11:
       v10 = 32;
     }
     else {
-      if (v12 == nullptr) {
+      if (v11_.v12 == nullptr) {
         return result;
       }
       v10 = 40;
@@ -364,20 +366,22 @@ _QWORD* game_UnitConst_BattleInternal_Commit(_QWORD* result, __int64 a2,
   __int64* v8;
   __int64 v9;
   __int64 v10;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
 
   *((_WORD*)result + 8) = 0;
   *result = 0;
   result[1] = 0;
   if ((*(_BYTE*)(a2 + 84) & 2) != 0) {
-    v11[2] = a2;
-    v11[0] = GameData_1facb60;
-    v11[1] = result;
+    v11_.v11[2] = a2;
+    v11_.v11[0] = GameData_1facb60;
+    v11_.v11[1] = result;
     v4 = *(_QWORD*)(a2 + 32);
     v5 = *(_QWORD*)(a2 + 40);
-    result = v11;
-    v12 = v11;
+    result = v11_.v11;
+    v11_.v12 = v11_.v11;
     if ((int)((unsigned __int64)(v5 - v4) >> 2) < 1) {
       goto LABEL_11;
     }
@@ -389,10 +393,10 @@ _QWORD* game_UnitConst_BattleInternal_Commit(_QWORD* result, __int64 a2,
       if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(v9 + 64) +
                                8LL * (*(_DWORD*)(v4 + v6) & 0xFFF)) +
                     115LL) == 1) {
-        if (v12 == nullptr) {
+        if (v11_.v12 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        (*(void (**)(_QWORD*, __int64))(*v12 + 48LL))(v12, v4 + v6);
+        (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, v4 + v6);
         v9 = *v8;
         v4 = *(_QWORD*)(a2 + 32);
         v5 = *(_QWORD*)(a2 + 40);
@@ -400,13 +404,13 @@ _QWORD* game_UnitConst_BattleInternal_Commit(_QWORD* result, __int64 a2,
       ++v7;
       v6 += 4;
     } while (v7 < (int)((unsigned __int64)(v5 - v4) >> 2));
-    result = v12;
-    if (v12 == v11) {
+    result = v11_.v12;
+    if (v11_.v12 == v11_.v11) {
     LABEL_11:
       v10 = 32;
     }
     else {
-      if (v12 == nullptr) {
+      if (v11_.v12 == nullptr) {
         return result;
       }
       v10 = 40;
@@ -427,8 +431,10 @@ _QWORD* game_UnitConst_CapabilityEnhance_Commit(_QWORD* result, __int64 a2,
   __int64* v8;
   __int64 v9;
   __int64 v10;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
 
   *result = 0x3F80000000000000LL;
   result[1] = 0x3F80000000000000LL;
@@ -442,13 +448,13 @@ _QWORD* game_UnitConst_CapabilityEnhance_Commit(_QWORD* result, __int64 a2,
   result[9] = 0x3F80000000000000LL;
   result[10] = 0x3F80000000000000LL;
   if ((*(_BYTE*)(a2 + 84) & 4) != 0) {
-    v11[2] = a2;
-    v11[0] = GameData_1facbe0;
-    v11[1] = result;
+    v11_.v11[2] = a2;
+    v11_.v11[0] = GameData_1facbe0;
+    v11_.v11[1] = result;
     v4 = *(_QWORD*)(a2 + 32);
     v5 = *(_QWORD*)(a2 + 40);
-    result = v11;
-    v12 = v11;
+    result = v11_.v11;
+    v11_.v12 = v11_.v11;
     if ((int)((unsigned __int64)(v5 - v4) >> 2) < 1) {
       goto LABEL_11;
     }
@@ -460,10 +466,10 @@ _QWORD* game_UnitConst_CapabilityEnhance_Commit(_QWORD* result, __int64 a2,
       if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(v9 + 64) +
                                8LL * (*(_DWORD*)(v4 + v6) & 0xFFF)) +
                     115LL) == 2) {
-        if (v12 == nullptr) {
+        if (v11_.v12 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        (*(void (**)(_QWORD*, __int64))(*v12 + 48LL))(v12, v4 + v6);
+        (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, v4 + v6);
         v9 = *v8;
         v4 = *(_QWORD*)(a2 + 32);
         v5 = *(_QWORD*)(a2 + 40);
@@ -471,13 +477,13 @@ _QWORD* game_UnitConst_CapabilityEnhance_Commit(_QWORD* result, __int64 a2,
       ++v7;
       v6 += 4;
     } while (v7 < (int)((unsigned __int64)(v5 - v4) >> 2));
-    result = v12;
-    if (v12 == v11) {
+    result = v11_.v12;
+    if (v11_.v12 == v11_.v11) {
     LABEL_11:
       v10 = 32;
     }
     else {
-      if (v12 == nullptr) {
+      if (v11_.v12 == nullptr) {
         return result;
       }
       v10 = 40;
@@ -789,7 +795,7 @@ __int64 game_UnitConst_RageTarget_EachTarget_lambda0_Invoke(__int64 a1,
   if (v2 == 0) {
     GameRoutine_60a310((unsigned __int8)v2, a2);
   }
-  return (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 48LL))(v2);
+  return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v2 + 48LL))(v2, a2);
 }
 
 float game_UnitConst_BattleEnhance_Commit_lambda0_Invoke(__int64 a1, _DWORD* a2)

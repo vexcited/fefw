@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 nn_os_AcquireReadLock(_QWORD);
 __int64 nn_os_AcquireWriteLock(_QWORD);
 __int64 nn_os_ReleaseReadLock(_QWORD);
@@ -23,7 +23,7 @@ __int64 FontContentLoader_Unknown3(__int64 result)
   v1 = *(_QWORD*)(result + 8);
   v2 = result;
   if (v1 != 0) {
-    result = GameRoutine_634d80(*(_QWORD*)(v1 + 8));
+    result = GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
   }
   *(_QWORD*)(v2 + 8) = 0;
   *(_BYTE*)(v2 + 16) = 0;

@@ -14,7 +14,7 @@ __int64 game_17356e0(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -130,7 +130,7 @@ void TelopDivinationVisitorResult_Unknown57(_QWORD* a1)
         v40_.v43 = -65529;
         v40_.v44 = -65528;
         v17 = GameRoutine_a4dbe0(
-            v16, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination", 0);
+            v16, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination", 0, v40_.v40);
         if (v17 != nullptr) {
           v18 = (__int64)v17;
           v19 = ui_LayoutAccessor_FindTextBox(v15, (__int64)"T_Txt");
@@ -223,7 +223,7 @@ void TelopDivinationVisitorResult_Unknown57(_QWORD* a1)
   v40_.v43 = -65529;
   v40_.v44 = -65528;
   v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination",
-                          0);
+                          0, v40_.v40);
   v7 = GameRoutine_1760e40((__int64)a1, 0);
   v8 = v7;
   if (v6 != nullptr) {

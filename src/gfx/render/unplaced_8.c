@@ -1336,7 +1336,7 @@ int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2)
   v267 = vmulq_f32(v266, vfmsq_f32(vmulq_f32(v237, v250), v247, v261));
   v268 = vmulq_f32(v266, vfmsq_f32(vmulq_f32(v247, v258), v259, v250));
   v269 = vmulq_f32(v266, vfmsq_f32(vmulq_f32(v261, v259), v237, v258));
-  v270 = vaddq_f32(
+  v270 = PSEUDO_FADDQ(
       vfmaq_n_f32(vfmaq_n_f32(vmulq_n_f32(vbicq_s8(v267, v265),
                                           floorf(LANES128(v262).n128_f32[0])),
                               vbicq_s8(v268, v265),

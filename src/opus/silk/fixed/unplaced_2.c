@@ -15,7 +15,6 @@ __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
 __int64 opus_651a0(__int64 result, __int64, int, int);
 __int64 opus_652a0(__int64, __int64, int);
-__int64 opus_652a0_alt1(_QWORD, _QWORD) __asm__("opus_652a0");
 __int64 opus_653a0(__int64, __int64, int);
 __int64 opus_silk_4e380(__int64 result, int, int);
 __int64 opus_silk_560c0(__int64 result, __int64, __int64, __int16, int);
@@ -37,7 +36,7 @@ __int64 opus_silk_fixed_5b060(__int64 result, __int64 a2, int a3, int a4);
 __int64 opus_silk_fixed_5b1c0(_DWORD* a1, int* a2, __int64 a3, __int64 a4,
                               int a5, int a6, int a7, signed int a8);
 __int64 opus_silk_fixed_5cf80(__int64 result, __int64 a2, int a3, int a4,
-                              _DWORD* a5, int a6);
+                              _DWORD* a5, int a6, int a7);
 _WORD* opus_silk_fixed_5ef40(__int64 a1, _WORD* a2, __int64 a3, int a4);
 unsigned int opus_silk_fixed_5f5e0(__int64 a1, __int64 a2, __int64 a3,
                                    __int64 a4, unsigned int a5);
@@ -1929,7 +1928,7 @@ LABEL_208:
 }
 
 __int64 opus_silk_fixed_5cf80(__int64 result, __int64 a2, int a3, int a4,
-                              _DWORD* a5, int a6)
+                              _DWORD* a5, int a6, int a7)
 {
   _DWORD* v6;
   __int64 v8;
@@ -1958,7 +1957,7 @@ __int64 opus_silk_fixed_5cf80(__int64 result, __int64 a2, int a3, int a4,
   if (a6 <= 0) {
     if (a4 >= 1) {
       for (i = (unsigned int)a4; i != 0; --i) {
-        result = opus_652a0_alt1(v8, a2);
+        result = opus_652a0(v8, a2, a3);
         *v6++ = result;
         v8 -= 2;
       }
@@ -2604,14 +2603,14 @@ LABEL_48:
   v72_.v72 = 0;
   v72_.v73 = 0;
   v43 = 2LL * (int)(v42 + v41 * (int)v5);
-  v44 = (char*)&v72_.v72 - ((v43 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v44 = (char*)__builtin_alloca((v43 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt(v44, 0, v43);
   if (*(_BYTE*)(a1 + 4781) == 2) {
     v45 = 4LL * (5 * (int)v5);
-    v46 = (int*)((char*)&v72_.v72 - ((v45 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+    v46 = (int*)((char*)__builtin_alloca((v45 + 15) & 0xFFFFFFFFFFFFFFF0LL));
     memset_plt(v46, 0, v45);
     v47 = 4LL * (25 * (int)v5);
-    v48 = (_DWORD*)((char*)&v72_.v72 - ((v47 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+    v48 = (_DWORD*)((char*)__builtin_alloca((v47 + 15) & 0xFFFFFFFFFFFFFFF0LL));
     memset_plt(v48, 0, v47);
     silk_find_LTP_FIX((__int64)v48, v46, a3, (int*)(a2 + 124),
                       *(_DWORD*)(a1 + 4588), v5, *(_DWORD*)(a1 + 5108));

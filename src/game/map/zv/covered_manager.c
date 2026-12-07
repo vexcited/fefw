@@ -38,26 +38,28 @@ __int64 game_map_zv_CoveredManager_TryBuild(__int64 a1)
   __int64 v2;
   __int64 result;
   __int64 v4;
-  _QWORD v5[4];
-  _QWORD* v6;
+  struct {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
 
   v1 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 72LL);
-  v6 = v5;
+  v5_.v6 = v5_.v5;
   v2 = *GameData_212cfb8[0];
-  v5[0] = GameData_2002e80;
-  v5[1] = v1;
-  game_map_Trick_Impl_EachCoveredCharacter(*(_QWORD*)(v2 + 16), v5);
-  result = (__int64)v6;
-  if (v6 == v5) {
+  v5_.v5[0] = GameData_2002e80;
+  v5_.v5[1] = v1;
+  game_map_Trick_Impl_EachCoveredCharacter(*(_QWORD*)(v2 + 16), v5_.v5);
+  result = (__int64)v5_.v6;
+  if (v5_.v6 == v5_.v5) {
     v4 = 32;
   }
   else {
-    if (v6 == nullptr) {
+    if (v5_.v6 == nullptr) {
       return result;
     }
     v4 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v6 + v4))((__int64)v6);
+  return (*(__int64 (**)(__int64))(*v5_.v6 + v4))((__int64)v5_.v6);
 }
 
 void CoveredManager_Destructor(_QWORD* a1)

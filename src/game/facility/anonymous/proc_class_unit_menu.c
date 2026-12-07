@@ -54,15 +54,17 @@ _QWORD* ProcClassUnitMenu_16bdc20(__int64 a1, __int64 a2)
   __int64* v7;
   _BOOL4 v8;
   __int64 v9;
-  _QWORD v10[4];
-  _QWORD* v11;
+  struct {
+    _QWORD v10[4];
+    _QWORD* v11;
+  } v10_;
   __int64 v12;
 
-  v10[0] = GameData_208e5a0;
-  v10[1] = a1;
-  result = v10;
+  v10_.v10[0] = GameData_208e5a0;
+  v10_.v10[1] = a1;
+  result = v10_.v10;
   v3 = *(__int64****)(game_UnitListSet_instance_ + 24);
-  v11 = v10;
+  v10_.v11 = v10_.v10;
   v4 = *v3;
   v5 = v3[1];
   if (*v3 == v5) {
@@ -100,17 +102,17 @@ _QWORD* ProcClassUnitMenu_16bdc20(__int64 a1, __int64 a2)
     if (v8) {
     LABEL_12:
       v12 = **v4;
-      if (v11 == nullptr) {
+      if (v10_.v11 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      (*(void (**)(_QWORD*, __int64*))(*v11 + 48LL))(v11, &v12);
+      (*(void (**)(_QWORD*, __int64*))(*v10_.v11 + 48LL))(v10_.v11, &v12);
     }
   LABEL_3:
     v4 += 2;
   } while (v4 != v5);
-  result = v11;
-  if (v11 != v10) {
-    if (v11 != nullptr) {
+  result = v10_.v11;
+  if (v10_.v11 != v10_.v10) {
+    if (v10_.v11 != nullptr) {
       v9 = 40;
       return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v9))(result,
                                                                         a2);

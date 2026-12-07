@@ -6,8 +6,8 @@ extern __int64 (*GameData_1fba308[])();
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
 bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2);
-__int64
-game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(__int64 a1);
+__int64 game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(
+    __int64 a1, __int64 a2);
 
 bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
 {
@@ -27,14 +27,16 @@ bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
   __int64 v16;
   _BOOL4 v17;
   __int64 v18;
-  _QWORD v20[4];
-  _QWORD* v21;
+  struct {
+    _QWORD v20[4];
+    _QWORD* v21;
+  } v20_;
 
   v2 = *(_QWORD*)(a1 + 24);
-  v3 = v20;
-  v20[0] = GameData_1fba308;
-  v20[1] = a2;
-  v21 = v20;
+  v3 = v20_.v20;
+  v20_.v20[0] = GameData_1fba308;
+  v20_.v20[1] = a2;
+  v20_.v21 = v20_.v20;
   v4 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ == 0) {
     v17 = false;
@@ -45,7 +47,7 @@ bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
   v5 = *(__int64***)(v2 + 216);
   if (v5 == nullptr) {
     v17 = false;
-    v3 = v20;
+    v3 = v20_.v20;
     goto LABEL_38;
   }
   v6 = 0;
@@ -92,11 +94,13 @@ bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
                 if (v14[2] == v7) {
                 LABEL_30:
                   if (v14[3] != 0) {
-                    if (v21 == nullptr) {
+                    if (v20_.v21 == nullptr) {
                       GameRoutine_60a310(0);
                     }
-                    (*(void (**)(_QWORD*, __int64))(*v21 + 48LL))(
-                        v21, *(_QWORD*)(v2 + 176) + 40LL * *((int*)v5 + 6));
+                    (*(void (**)(_QWORD*, __int64, _QWORD))(*v20_.v21 +
+                        48LL))(v20_.v21,
+                        *(_QWORD*)(v2 + 176) + 40LL * *((int*)v5 + 6),
+                        v14[3]);
                     ++v6;
                   }
                   break;
@@ -119,12 +123,12 @@ bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
   LABEL_4:
     v5 = (__int64**)*v5;
   } while (v5 != nullptr);
-  v3 = v21;
+  v3 = v20_.v21;
   v17 = v6 > 0;
-  if (v21 == v20) {
+  if (v20_.v21 == v20_.v20) {
     goto LABEL_38;
   }
-  if (v21 != nullptr) {
+  if (v20_.v21 != nullptr) {
     v18 = 40;
   LABEL_39:
     (*(void (**)(_QWORD*, __int64))(*v3 + v18))(v3, a2);
@@ -132,9 +136,8 @@ bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
   return v17;
 }
 
-__int64
-
-game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(__int64 a1)
+__int64 game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(
+    __int64 a1, __int64 a2)
 {
   __int64 v1;
 
@@ -142,7 +145,7 @@ game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(__int64 a1)
   if (v1 == 0) {
     GameRoutine_60a310((unsigned __int8)v1);
   }
-  return (*(__int64 (**)(__int64))(*(_QWORD*)v1 + 48LL))(v1);
+  return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v1 + 48LL))(v1, a2);
 }
 
 #pragma GCC visibility pop

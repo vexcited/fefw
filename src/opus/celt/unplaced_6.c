@@ -1078,7 +1078,7 @@ LABEL_13:
   v229_.v232 = (unsigned int)(a4 / 2);
   v50 = a3 + (a3 >> 31);
   v229_.v243 =
-      (signed int*)((char*)&v229_.v229 - ((v18 + 19) & 0xFFFFFFFFFFFFFFF0LL));
+      (signed int*)((char*)__builtin_alloca((v18 + 19) & 0xFFFFFFFFFFFFFFF0LL));
   v229_.v244 = v14;
   memset_plt((__int64)v229_.v243, 0, v18 + 4);
   v51 = v229_.v243;

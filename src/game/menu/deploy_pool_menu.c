@@ -29,15 +29,17 @@ __int64 game_menu_DeployPoolMenu_Apply(_QWORD* a1)
   __int64 v4;
   __int64 v5;
   __int64 v6;
-  _QWORD v8[4];
-  _QWORD* v9;
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
   __int64 v10;
 
-  v2 = v8;
-  v8[0] = GameData_20edfd0;
+  v2 = v8_.v8;
+  v8_.v8[0] = GameData_20edfd0;
   v4 = a1[29];
   v3 = a1[30];
-  v9 = v8;
+  v8_.v9 = v8_.v8;
   if (v3 == v4) {
     goto LABEL_11;
   }
@@ -49,18 +51,19 @@ __int64 game_menu_DeployPoolMenu_Apply(_QWORD* a1)
     }
   }
   v10 = *(_QWORD*)(v4 + 8 * v5);
-  if (v9 == nullptr) {
+  if (v8_.v9 == nullptr) {
     GameRoutine_60a310(0);
   }
-  if (((*(__int64 (**)(_QWORD*, __int64*))(*v9 + 48LL))(v9, &v10) & 1) == 0) {
+  if (((*(__int64 (**)(_QWORD*, __int64*))(*v8_.v9 + 48LL))(v8_.v9, &v10) &
+       1) == 0) {
     v4 = a1[29];
     v3 = a1[30];
     goto LABEL_3;
   }
 LABEL_8:
-  v2 = v9;
-  if (v9 != v8) {
-    if (v9 != nullptr) {
+  v2 = v8_.v9;
+  if (v8_.v9 != v8_.v8) {
+    if (v8_.v9 != nullptr) {
       v6 = 40;
       goto LABEL_12;
     }

@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -49,8 +50,8 @@ extern __int64 game_GameModeData_instance_;
 void* game_97b2f0(__int64);
 __int64
 game_facility_anonymous_ProcTheaterWatchUnitMenu_OnUnitDecide(__int64 a1);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 char* ProcTheaterWatchUnitMenu_Unknown160();
 char* ProcTheaterWatchUnitMenu_Unknown6();
@@ -294,19 +295,25 @@ LABEL_28:
 char* ProcTheaterWatchUnitMenu_Unknown160()
 {
   __int64* v0;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0);
+  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
+                                 &tag_);
 }
 
 char* ProcTheaterWatchUnitMenu_Unknown6()
 {
   __int64* v0;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0);
+  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
+                                 &tag_);
 }
 
 __int64

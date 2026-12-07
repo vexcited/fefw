@@ -10,7 +10,7 @@ __int64 GameRoutine_14a7070(__int64);
 __int64 GameRoutine_14a7290(__int64*);
 __int64 GameRoutine_14a7c40(__int64 result, __int64);
 __int64 GameRoutine_14a80a0(__int64 result, __int64);
-__int64 GameRoutine_14aa940(_QWORD);
+__int64 GameRoutine_14aa940(_QWORD* result, __int64 a2);
 __int64 GameRoutine_14aaa70(_QWORD, _QWORD);
 __int64 GameRoutine_15241d0(_QWORD);
 __int64 atoi(_QWORD);
@@ -338,6 +338,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
   _QWORD* v15;
   __int64 v16;
   char v17;
+  __int64 v18;
   __int64* v19;
   __int64* v20;
   __int64 v21;
@@ -468,10 +469,11 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v15[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v7;
                       v17 = 1;
                     LABEL_156:
                       *(_BYTE*)(a1 + 72) = v17 | v1;
-                      GameRoutine_14aa940(a1);
+                      GameRoutine_14aa940((_QWORD*)a1, v18);
                       return 1;
                     }
                   }
@@ -516,6 +518,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v30[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v22;
                       v17 = 2;
                       goto LABEL_156;
                     }
@@ -561,6 +564,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v43[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v35;
                       v17 = 4;
                       goto LABEL_156;
                     }
@@ -606,6 +610,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v56[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v48;
                       v17 = 8;
                       goto LABEL_156;
                     }
@@ -651,6 +656,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v69[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v61;
                       v17 = 16;
                       goto LABEL_156;
                     }
@@ -696,6 +702,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v82[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v74;
                       v17 = 32;
                       goto LABEL_156;
                     }
@@ -741,6 +748,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v95[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v87;
                       v17 = 64;
                       goto LABEL_156;
                     }
@@ -787,6 +795,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       if ((v109[68] & 8) == 0) {
                         break;
                       }
+                      v18 = v101;
                       v17 = 0x80;
                       goto LABEL_156;
                     }
@@ -1029,7 +1038,7 @@ bool MiasmaManager_14a9ce0(__int64 a1, __int64* a2)
   __int64 v19;
 
   v5 = COERCE_AS(__typeof__(v5),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
+                 (unsigned long long)(a2)),
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   v2 = a2[12];
@@ -1168,8 +1177,10 @@ __int64 MiasmaManager_14a9f60()
   int v5;
   __int64 v6;
   int v7;
-  _QWORD v9[4];
-  _QWORD* v10;
+  struct {
+    _QWORD v9[4];
+    _QWORD* v10;
+  } v9_;
 
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
@@ -1182,17 +1193,17 @@ __int64 MiasmaManager_14a9f60()
         v4 = *v1;
         v5 = *(_DWORD*)(*v1 + 8);
         *(_DWORD*)(v4 + 8) = 0;
-        v9[0] = GameData_2044770;
-        v9[1] = v4;
-        v10 = v9;
-        TroopMgr_13460a0(v9);
-        if (v10 == v9) {
+        v9_.v9[0] = GameData_2044770;
+        v9_.v9[1] = v4;
+        v9_.v10 = v9_.v9;
+        TroopMgr_13460a0(v9_.v9);
+        if (v9_.v10 == v9_.v9) {
           break;
         }
-        if (v10 != nullptr) {
+        if (v9_.v10 != nullptr) {
           v6 = 40;
         LABEL_11:
-          (*(void (**)(void*))(*v10 + v6))(v10);
+          (*(void (**)(void*))(*v9_.v10 + v6))(v9_.v10);
         }
         v7 = *(_DWORD*)(v4 + 8);
         if (v5 != v7) {
@@ -1895,7 +1906,7 @@ void game_gmap_MiasmaManager_DisposHellGateBarrier_lambda0_Invoke(__int64 a1,
   __int64 v39;
 
   v7 = COERCE_AS(__typeof__(v7),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
+                 (unsigned long long)(a2)),
   v8 = COERCE_AS(__typeof__(v8),
                  PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   v2 = *a2;

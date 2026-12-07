@@ -120,11 +120,13 @@ void GmapDisposFile_Unknown4(long double a1)
   __int64* v79;
   __int64 v80;
   __int64* v81;
-  __int64 v82;
-  unsigned __int64 v83;
-  _QWORD* v84;
-  unsigned __int64 v85;
-  float v86;
+  struct {
+    __int64 v82;
+    unsigned __int64 v83;
+    _QWORD* v84;
+    unsigned __int64 v85;
+    float v86;
+  } v82_;
 
   if (GameData_21fe048 != 0) {
     v2 = (_QWORD*)GameData_21fe040;
@@ -197,11 +199,11 @@ void GmapDisposFile_Unknown4(long double a1)
         }
       }
       if ((unsigned int)strcmp(v45, &GameData_1aedbbd) == 0) {
-        v84 = nullptr;
-        v85 = 0;
-        v82 = 0;
-        v83 = 0;
-        v86 = 1.0;
+        v82_.v84 = nullptr;
+        v82_.v85 = 0;
+        v82_.v82 = 0;
+        v82_.v83 = 0;
+        v82_.v86 = 1.0;
         v48 = *(__int64***)(v80 + 40);
         v49 = *v48;
         v50 = v48[1];
@@ -211,23 +213,23 @@ void GmapDisposFile_Unknown4(long double a1)
             v54 = *(unsigned __int64**)(*v49 + 64);
             if (v54 != nullptr) {
               v55 = *v54;
-              v56 = v83;
-              if (v83 != 0) {
-                v57 = v83 - 1;
-                if ((v83 & (v83 - 1)) != 0) {
+              v56 = v82_.v83;
+              if (v82_.v83 != 0) {
+                v57 = v82_.v83 - 1;
+                if ((v82_.v83 & (v82_.v83 - 1)) != 0) {
                   v1 = v55;
-                  if (v55 >= v83) {
-                    v1 = v55 % v83;
+                  if (v55 >= v82_.v83) {
+                    v1 = v55 % v82_.v83;
                   }
                 }
                 else {
                   v1 = v57 & v55;
                 }
-                v60 = *(_QWORD***)(v82 + 8 * v1);
+                v60 = *(_QWORD***)(v82_.v82 + 8 * v1);
                 if (v60 != nullptr) {
                   v61 = *v60;
                   if (*v60 != nullptr) {
-                    if ((v83 & v57) == 0) {
+                    if ((v82_.v83 & v57) == 0) {
                       while (1) {
                         v63 = v61[1];
                         if (v63 == v55) {
@@ -252,8 +254,8 @@ void GmapDisposFile_Unknown4(long double a1)
                         }
                       }
                       else {
-                        if (v62 >= v83) {
-                          v62 %= v83;
+                        if (v62 >= v82_.v83) {
+                          v62 %= v82_.v83;
                         }
                         if (v62 != v1) {
                           break;
@@ -267,8 +269,8 @@ void GmapDisposFile_Unknown4(long double a1)
             LABEL_138:
               v64 = (_QWORD*)fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 32, 16, 0);
-              v65 = v85;
-              v66 = v86;
+              v65 = v82_.v85;
+              v66 = v82_.v86;
               v61 = v64;
               *v64 = 0;
               v64[1] = v55;
@@ -294,14 +296,14 @@ void GmapDisposFile_Unknown4(long double a1)
                 }
                 else if ((v70 & (v70 - 1)) != 0) {
                   primeEm = std___1___next_prime(v70);
-                  v56 = v83;
+                  v56 = v82_.v83;
                   v70 = primeEm;
                 }
                 if (v70 > v56) {
                   goto LABEL_150;
                 }
                 if (v70 < v56) {
-                  *(float*)&v47 = (float)v85 / v86;
+                  *(float*)&v47 = (float)v82_.v85 / v82_.v86;
                   v72 = vcvtps_u64_f32(*(float*)&v47);
                   if (v56 < 3 || (v56 & (v56 - 1)) != 0) {
                     v72 = std___1___next_prime(v72);
@@ -317,33 +319,33 @@ void GmapDisposFile_Unknown4(long double a1)
                   }
                   if (v70 < v56) {
                   LABEL_150:
-                    GameRoutine_b15000(&v82, v70);
+                    GameRoutine_b15000(&v82_.v82, v70);
                   }
                 }
-                v56 = v83;
-                if ((v83 & (v83 - 1)) != 0) {
-                  if (v55 >= v83) {
-                    v1 = v55 % v83;
+                v56 = v82_.v83;
+                if ((v82_.v83 & (v82_.v83 - 1)) != 0) {
+                  if (v55 >= v82_.v83) {
+                    v1 = v55 % v82_.v83;
                   }
                   else {
                     v1 = v55;
                   }
                 }
                 else {
-                  v1 = (v83 - 1) & v55;
+                  v1 = (v82_.v83 - 1) & v55;
                 }
               }
-              v51 = v82;
-              v52 = *(_QWORD**)(v82 + 8 * v1);
+              v51 = v82_.v82;
+              v52 = *(_QWORD**)(v82_.v82 + 8 * v1);
               if (v52 != nullptr) {
                 *v61 = *v52;
                 *v52 = v61;
               }
               else {
-                v58 = v84;
-                v84 = v61;
+                v58 = v82_.v84;
+                v82_.v84 = v61;
                 *v61 = v58;
-                *(_QWORD*)(v51 + 8 * v1) = &v84;
+                *(_QWORD*)(v51 + 8 * v1) = &v82_.v84;
                 if (*v61 != 0) {
                   v59 = *(_QWORD*)(*v61 + 8LL);
                   if ((v56 & (v56 - 1)) != 0) {
@@ -354,17 +356,17 @@ void GmapDisposFile_Unknown4(long double a1)
                   else {
                     v59 &= v56 - 1;
                   }
-                  *(_QWORD*)(v82 + 8 * v59) = v61;
+                  *(_QWORD*)(v82_.v82 + 8 * v59) = v61;
                 }
               }
-              ++v85;
+              ++v82_.v85;
             LABEL_111:
               v61[3] = v53;
             }
             ++v49;
           } while (v49 != v50);
-          v74 = v84;
-          if (v84 != nullptr) {
+          v74 = v82_.v84;
+          if (v82_.v84 != nullptr) {
             do {
               v75 = (_QWORD*)*v74;
               v76 = 128;
@@ -378,8 +380,8 @@ void GmapDisposFile_Unknown4(long double a1)
             } while (v75 != nullptr);
           }
         }
-        v77 = v82;
-        v82 = 0;
+        v77 = v82_.v82;
+        v82_.v82 = 0;
         if (v77 != 0) {
           v78 = 128;
           if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

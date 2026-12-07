@@ -9,10 +9,10 @@ void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 unsigned __int8* GameRoutine_638b90(char*, unsigned __int8**, __int16);
 void __attribute__((noreturn)) GameRoutine_639520(__int64);
 __int64 GameRoutine_639910(char*, _QWORD*);
-__int64 GameRoutine_63d030(__int64);
+__int64 GameRoutine_63d030(__int64, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_67afd0(_QWORD);
-__int64 GameHr_639910(char*, _QWORD*);
+unsigned __int128 GameHr_639910(char*, _QWORD*);
 void __attribute__((noreturn)) fs_639520(__int64);
 __int64 GameHr_642fe0(__int64 a1, __int64* a2);
 
@@ -22,30 +22,38 @@ __int64 GameHr_642fe0(__int64 a1, __int64* a2)
   unsigned __int8** v4;
   unsigned __int8* v5;
   __int64* v7;
+  unsigned __int128 v8;
   __int64 result;
-  __int64 v9;
-  int v10;
-  char v11;
-  __int16 v12;
-  char v13;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v9;
+    int v10;
+    char v11;
+    __int16 v12;
+    char v13;
+  } v9_;
 
-  v9 = 0;
-  v12 = 0;
+  v9_.v9 = 0;
+  v9_.v12 = 0;
   v2 = *a2;
-  v13 = 0;
-  v10 = -1;
-  v11 = 32;
+  v9_.v13 = 0;
+  v9_.v10 = -1;
+  v9_.v11 = 32;
   if (**(_BYTE**)(a1 + 16) == 1) {
     v4 = *(unsigned __int8***)a1;
-    v5 = GameRoutine_638b90((char*)&v9, *(unsigned __int8***)a1, 292);
-    if ((unsigned int)BYTE1(v9) - 8 >= 2 && BYTE1(v9) != 0) {
+    v5 = GameRoutine_638b90((char*)&v9_.v9, *(unsigned __int8***)a1, 292);
+    if ((unsigned int)BYTE1(v9_.v9) - 8 >= 2 && BYTE1(v9_.v9) != 0) {
       fs_639520((__int64)"a pointer");
     }
     *v4 = v5;
   }
   v7 = *(__int64**)(a1 + 8);
-  GameHr_639910((char*)&v9, v7);
-  result = GameRoutine_63d030(v2);
+  v8 = GameHr_639910((char*)&v9_.v9, v7);
+  result = GameRoutine_63d030(
+      v2, (__int64)v7,
+      ((unsigned __int64)v8 & 0xFFFFFFFFFFFF00FFLL) |
+          (((unsigned __int64)v8 & 0xFF00) == 0x900 ? 0x700 : 0x600) | 0x20,
+      (unsigned __int64)(v8 >> 64), 0);
   *v7 = result;
   return result;
 }

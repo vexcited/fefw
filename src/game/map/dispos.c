@@ -377,8 +377,10 @@ __int64 game_map_Dispos_DeploySortie_lambda0_Invoke(__int64 a1, int* a2,
   __int64 v16;
   char v17;
   long double v18;
-  _QWORD v19[4];
-  _QWORD* v20;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
   _BYTE v21[4];
 
   v3 = *a2;
@@ -401,19 +403,19 @@ __int64 game_map_Dispos_DeploySortie_lambda0_Invoke(__int64 a1, int* a2,
   if (v9 || *(_QWORD*)(v8 - 1832) == 0) {
     goto LABEL_18;
   }
-  v19[0] = GameData_1f94d58;
-  v19[1] = v8 - 2224;
-  v20 = v19;
-  v10 = GameRoutine_73bf60(v8 - 2224, v19);
-  result = (__int64)v20;
-  if (v20 == v19) {
+  v19_.v19[0] = GameData_1f94d58;
+  v19_.v19[1] = v8 - 2224;
+  v19_.v20 = v19_.v19;
+  v10 = GameRoutine_73bf60(v8 - 2224, v19_.v19);
+  result = (__int64)v19_.v20;
+  if (v19_.v20 == v19_.v19) {
     v12 = 32;
     goto LABEL_14;
   }
-  if (v20 != nullptr) {
+  if (v19_.v20 != nullptr) {
     v12 = 40;
   LABEL_14:
-    result = (*(__int64 (**)(__int64))(*v20 + v12))((__int64)v20);
+    result = (*(__int64 (**)(__int64))(*v19_.v20 + v12))((__int64)v19_.v20);
   }
   if ((v10 & 1) == 0) {
     return result;
@@ -434,10 +436,10 @@ LABEL_18:
   }
   else {
     v16 = v14;
-    LODWORD(v19[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x4LL) +
+    LODWORD(v19_.v19[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x4LL) +
                                  game_g_shared_system_skills_ptr) &
                       0xFFF;
-    v17 = game_HasSkill(v14 + 1744, v19) ^ 1;
+    v17 = game_HasSkill(v14 + 1744, v19_.v19) ^ 1;
     v14 = v16;
   }
   GameRoutine_6c47b0(v14, v21, v17 & 1, 0);

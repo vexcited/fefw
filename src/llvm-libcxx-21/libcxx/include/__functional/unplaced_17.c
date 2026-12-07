@@ -1,7 +1,9 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
+extern __int64 (*GameData_210fe18[])();
 _QWORD* GameRoutine_113c480(__int64, unsigned __int8*, __int64**);
 _QWORD* GameRoutine_113cb60(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
@@ -26,7 +28,7 @@ __int64 game_113af00();
 __int64 game_113af20();
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212c730;
 extern _UNKNOWN GameData_1afac00;
 extern __int64 (*GameData_2011bd0[])();
@@ -634,7 +636,9 @@ llvm_libcxx_21_libcxx_include___functional_163f8c0(PSEUDO_X8 x8_, __int64 a1,
   __int64 v9;
   __int64 v10;
   __int64 v11;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v4 = *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 1064LL) + *a2);
   if (v4 <= 3) {
     if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 1064LL) + *a2) == 0) {
@@ -680,7 +684,8 @@ llvm_libcxx_21_libcxx_include___functional_163f8c0(PSEUDO_X8 x8_, __int64 a1,
         }
       }
     LABEL_20:
-      v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0);
+      v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0,
+                              &tag_);
       goto LABEL_23;
     }
     if (v4 == 6) {
@@ -811,7 +816,9 @@ llvm_libcxx_21_libcxx_include___functional_1791870(PSEUDO_X8 x8_,
   __int64 v8;
   __int64 v9;
   __int64 v10;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v3 = *a1 - 1;
   if (v3 > 2) {
     v4 = "MID_TroopList_Page1";
@@ -823,7 +830,8 @@ llvm_libcxx_21_libcxx_include___functional_1791870(PSEUDO_X8 x8_,
     v4 = (char*)GameData_1c01998 + GameData_1c01998[v3];
     if (*v4 != 0) {
     LABEL_3:
-      v5 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v4, 0);
+      v5 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v4, 0,
+                              &tag_);
       goto LABEL_6;
     }
   }
@@ -878,7 +886,9 @@ llvm_libcxx_21_libcxx_include___functional_1832520(PSEUDO_X8 x8_,
   __int64 v8;
   __int64 v9;
   __int64 v10;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v3 = *a1 - 1;
   if (v3 > 0xA) {
     v4 = "MID_SysMenu_Item";
@@ -890,7 +900,8 @@ llvm_libcxx_21_libcxx_include___functional_1832520(PSEUDO_X8 x8_,
     v4 = (char*)GameData_1c0db74 + GameData_1c0db74[v3];
     if (*v4 != 0) {
     LABEL_3:
-      v5 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v4, 0);
+      v5 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v4, 0,
+                              &tag_);
       goto LABEL_6;
     }
   }

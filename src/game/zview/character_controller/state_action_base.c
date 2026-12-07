@@ -157,8 +157,11 @@ float StateActionBase_Unknown5(__int64 a1, long double a2)
   __int64 v15;
   __int64 v16;
   __int64 v17;
-  __int64 v19;
-  __int64 v20;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v19;
+    __int64 v20;
+  } v19_;
 
   if (*(_BYTE*)(a1 + 16) == 1 && *(_BYTE*)(a1 + 17) != 0) {
     *(_BYTE*)(a1 + 17) = 0;
@@ -214,15 +217,15 @@ float StateActionBase_Unknown5(__int64 a1, long double a2)
   if (*(_QWORD*)(a1 + 40) != 0) {
     v14 = *(_QWORD*)(a1 + 48);
     v15 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 456LL);
-    v19 = *(_QWORD*)(a1 + 40);
-    v20 = v14;
+    v19_.v19 = *(_QWORD*)(a1 + 40);
+    v19_.v20 = v14;
     if (v14 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v14 + 8), 1u,
                                 memory_order_relaxed);
     }
-    GameRoutine_d477c0(v15 + 8, &v19);
-    v16 = v20;
-    if (v20 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v20 + 8),
+    GameRoutine_d477c0(v15 + 8, &v19_.v19);
+    v16 = v19_.v20;
+    if (v19_.v20 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v19_.v20 + 8),
                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
       std___1___shared_weak_count___release_weak(v16);
@@ -256,10 +259,16 @@ __int64 StateActionBase_d48970(__int64 a1, float a2)
   __int64 v16;
   __int64 result;
   __int64 v18;
-  __int64 v19;
-  __int64 v20;
-  __int64 v21;
-  __int64 v22;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v19;
+    __int64 v20;
+  } v19_;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v21;
+    __int64 v22;
+  } v21_;
 
   v4 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -275,13 +284,13 @@ __int64 StateActionBase_d48970(__int64 a1, float a2)
   *(_QWORD*)v5 = v8 + 2;
   *(_QWORD*)(v5 + 24) = 0x3F80000000000000LL;
   v9 = *(_QWORD*)(a1 + 8);
-  v21 = v5 + 24;
-  v22 = v5;
+  v21_.v21 = v5 + 24;
+  v21_.v22 = v5;
   v10 = *(_QWORD*)(v9 + 464);
   atomic_fetch_add_explicit(v6, 1u, memory_order_relaxed);
-  GameRoutine_d78b40(v10, &v21);
-  v11 = v22;
-  if (v22 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v22 + 8),
+  GameRoutine_d78b40(v10, &v21_.v21);
+  v11 = v21_.v22;
+  if (v21_.v22 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v21_.v22 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
     std___1___shared_weak_count___release_weak(v11);
@@ -298,16 +307,16 @@ __int64 StateActionBase_d48970(__int64 a1, float a2)
   *(_QWORD*)v12 = v8 + 2;
   *(_QWORD*)(v12 + 24) = 0x3F00000000000000LL;
   v15 = *(_QWORD*)(a1 + 8);
-  v19 = v12 + 24;
-  v20 = v12;
+  v19_.v19 = v12 + 24;
+  v19_.v20 = v12;
   *(float*)(v12 + 32) = a2 * 0.5;
   *(float*)(v12 + 36) = a2 * 0.5;
   *(float*)(v12 + 40) = fmaxf(a2 * 0.5, 0.0);
   v16 = *(_QWORD*)(*(_QWORD*)(v15 + 488) + 88LL);
   atomic_fetch_add_explicit(v13, 1u, memory_order_relaxed);
-  result = GameRoutine_d78b40(v16, &v19);
-  v18 = v20;
-  if (v20 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v20 + 8),
+  result = GameRoutine_d78b40(v16, &v19_.v19);
+  v18 = v19_.v20;
+  if (v19_.v20 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v19_.v20 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
     result = std___1___shared_weak_count___release_weak(v18);

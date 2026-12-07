@@ -28,7 +28,7 @@ __int64 SpineModel_64dde0(void);
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 fw_text_String_CopyTerminated(_QWORD, _QWORD);
+__int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, __int64);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -856,8 +856,11 @@ __int64 Element_1885f00(__int64 result, __int64 a2)
   char v6;
   __int64 v7;
   __int64 v8;
-  __int64 v9;
-  __int64 v10;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v9;
+    __int64 v10;
+  } v9_;
 
   v2 = *(__int64**)(result + 328);
   v3 = *(__int64**)(result + 336);
@@ -865,7 +868,7 @@ __int64 Element_1885f00(__int64 result, __int64 a2)
     return result;
   }
   while (1) {
-    v9 = 0;
+    v9_.v9 = 0;
     result = v2[1];
     if (result != 0) {
       break;
@@ -877,10 +880,10 @@ __int64 Element_1885f00(__int64 result, __int64 a2)
     }
   }
   result = std___1___shared_weak_count_lock(result);
-  v10 = result;
+  v9_.v10 = result;
   if (result != 0) {
-    v9 = *v2;
-    if (v9 == 0) {
+    v9_.v9 = *v2;
+    if (v9_.v9 == 0) {
     LABEL_11:
       if (result != 0 && atomic_fetch_add((atomic_ullong* volatile)(result + 8),
                                           0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -891,19 +894,19 @@ __int64 Element_1885f00(__int64 result, __int64 a2)
       goto LABEL_3;
     }
   }
-  else if (v9 == 0) {
+  else if (v9_.v9 == 0) {
     goto LABEL_11;
   }
   v5 = *(_QWORD*)(a2 + 32);
   if (v5 == 0) {
     GameRoutine_60a310(0);
   }
-  v6 = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v5 + 48LL))(v5, &v9);
-  result = v10;
+  v6 = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v5 + 48LL))(v5, &v9_.v9);
+  result = v9_.v10;
   if ((v6 & 1) == 0) {
     goto LABEL_11;
   }
-  if (v10 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
+  if (v9_.v10 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9_.v10 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     v8 = result;
     (*(void (**)(__int64))(*(_QWORD*)result + 16LL))(result);
@@ -1202,8 +1205,11 @@ __int64 Element_1887de0(__int64 result, __int64* a2, __int64 a3, __int64 a4)
   bool v36;
   unsigned __int64 v37;
   __int64 v38;
-  _QWORD* v39;
-  __int64 v40;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    _QWORD* v39;
+    __int64 v40;
+  } v39_;
   _QWORD v41[2];
   struct {
     _QWORD* v42;
@@ -1320,8 +1326,8 @@ LABEL_12:
       if (result == 0) {
         goto LABEL_57;
       }
-      v39 = v16;
-      v40 = v15;
+      v39_.v39 = v16;
+      v39_.v40 = v15;
       if (v15 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v15 + 8), 1u,
                                   memory_order_relaxed);
@@ -1331,10 +1337,11 @@ LABEL_12:
         }
       }
       result = (*(__int64 (**)(__int64, _QWORD**))(*(_QWORD*)result + 48LL))(
-          result, &v39);
-      v21 = v40;
-      if (v40 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v40 + 8),
-                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
+          result, &v39_.v39);
+      v21 = v39_.v40;
+      if (v39_.v40 != 0 &&
+          atomic_fetch_add((atomic_ullong* volatile)(v39_.v40 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
         v22 = result;
         (*(void (**)(__int64))(*(_QWORD*)v21 + 16LL))(v21);
         std___1___shared_weak_count___release_weak(v21);
@@ -1425,7 +1432,7 @@ _QWORD* Element_18882a0(_QWORD* result, __int64* a2)
 
   v3 = result;
   if ((*(_BYTE*)a2 & 1) != 0) {
-    result = (_QWORD*)fw_text_String_CopyTerminated(result, a2[2]);
+    result = (_QWORD*)fw_text_String_CopyTerminated(result, a2[2], a2[1]);
   }
   else {
     v4 = *a2;
@@ -1435,7 +1442,7 @@ _QWORD* Element_18882a0(_QWORD* result, __int64* a2)
     *result = v4;
   }
   if ((a2[3] & 1) != 0) {
-    result = (_QWORD*)fw_text_String_CopyTerminated(v3 + 3, a2[5]);
+    result = (_QWORD*)fw_text_String_CopyTerminated(v3 + 3, a2[5], a2[4]);
   }
   else {
     v6 = a2[3];
@@ -1445,7 +1452,7 @@ _QWORD* Element_18882a0(_QWORD* result, __int64* a2)
     v3[3] = v6;
   }
   if ((a2[6] & 1) != 0) {
-    result = (_QWORD*)fw_text_String_CopyTerminated(v3 + 6, a2[8]);
+    result = (_QWORD*)fw_text_String_CopyTerminated(v3 + 6, a2[8], a2[7]);
   }
   else {
     v8 = a2[6];
@@ -1455,7 +1462,7 @@ _QWORD* Element_18882a0(_QWORD* result, __int64* a2)
     v3[6] = v8;
   }
   if ((a2[9] & 1) != 0) {
-    result = (_QWORD*)fw_text_String_CopyTerminated(v3 + 9, a2[11]);
+    result = (_QWORD*)fw_text_String_CopyTerminated(v3 + 9, a2[11], a2[10]);
   }
   else {
     v10 = a2[9];
@@ -1465,7 +1472,7 @@ _QWORD* Element_18882a0(_QWORD* result, __int64* a2)
     v3[9] = v10;
   }
   if ((a2[12] & 1) != 0) {
-    return (_QWORD*)fw_text_String_CopyTerminated(v3 + 12, a2[14]);
+    return (_QWORD*)fw_text_String_CopyTerminated(v3 + 12, a2[14], a2[13]);
   }
   v12 = a2[12];
   v13 = a2[14];

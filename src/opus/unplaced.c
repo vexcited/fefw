@@ -252,7 +252,7 @@ int64x2_t* opus_325e80(__int64 a1, _DWORD* a2, __int64 a3, unsigned __int64 a4,
   v135_.v151 = 0;
   v135_.v148 = 0;
   v135_.v149 = 0;
-  v14 = (void*)((char*)&v133_.v133 - ((v10 + 207) & 0xFFFFFFFFFFFFFFF0LL));
+  v14 = (void*)((char*)__builtin_alloca((v10 + 207) & 0xFFFFFFFFFFFFFFF0LL));
   v135_.v146 = 0;
   v135_.v147 = 0;
   v135_.v144 = 0;
@@ -329,7 +329,7 @@ int64x2_t* opus_325e80(__int64 a1, _DWORD* a2, __int64 a3, unsigned __int64 a4,
   PSEUDO_LOW_LANE128(v16, n128_u32, v12 << 15);
   v31 = 4LL * ((int)v22 + a5);
   v133_.v133 = v16;
-  v32 = (char*)&v133_.v133 - ((v31 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v32 = (char*)__builtin_alloca((v31 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   LANES128(v19[5]).n128_u64[0] = 0;
   LANES128(v19[5]).n128_u64[1] = 0;
   LANES128(v19[4]).n128_u64[0] = 0;

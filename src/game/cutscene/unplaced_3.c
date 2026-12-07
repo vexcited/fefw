@@ -126,7 +126,8 @@ LABEL_22:
   if (v17 != nullptr) {
     if (v17 == a3 + 4) {
       v16[8] = v16 + 4;
-      (*(void (**)(int*))(*(_QWORD*)v17 + 24LL))(v17);
+      (*(void (**)(int*, _QWORD))(*(_QWORD*)v17 + 24LL))(v17,
+                                                         (_QWORD)(v16 + 4));
     }
     else {
       v16[8] = (*(__int64 (**)(int*))(*(_QWORD*)v17 + 16LL))(v17);

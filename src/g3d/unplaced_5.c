@@ -34,7 +34,6 @@ __int64 GameRoutine_1a0b940_alt1(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64);
 bool GameRoutine_ad7390_alt1(_QWORD*);
 unsigned __int64 GameRoutine_ad8640_alt1(unsigned __int64 result);
-void GameRoutine_ad6d20_alt1(__int64, __int64, unsigned __int64);
 void ResFile_ad7640_alt1(_QWORD*);
 void __attribute__((noreturn)) String_60a1d0_alt1();
 
@@ -179,7 +178,8 @@ LABEL_11:
     if (f_.v50 != nullptr) {
       if (f_.v50 == f_.v49) {
         *(_QWORD*)(v9 + 48) = v9 + 16;
-        (*(void (**)(_BYTE*))(*(_QWORD*)f_.v50 + 24LL))(f_.v50);
+        (*(void (**)(_BYTE*, __int64))(*(_QWORD*)f_.v50 + 24LL))(
+            f_.v50, (__int64)(v9 + 16));
       }
       else {
         *(_QWORD*)(v9 + 48) = (*(__int64 (**)(__int64))(*(_QWORD*)f_.v50 +
@@ -226,7 +226,8 @@ LABEL_11:
   if (v23 != nullptr) {
     if (v23 == f_.v49) {
       *(_QWORD*)(v21 + 48) = v21 + 16;
-      (*(void (**)(_BYTE*))(*(_QWORD*)v23 + 24LL))(v23);
+      (*(void (**)(_BYTE*, _QWORD))(*(_QWORD*)v23 + 24LL))(v23,
+                                                           (_QWORD)(v21 + 16));
     }
     else {
       *(_QWORD*)(v21 + 48) =
@@ -490,7 +491,8 @@ __attribute__((swiftcall)) void g3d_ada270(PSEUDO_X8 x8_, __int64 a1,
       v21 = v20;
       if (v16 == f_.v65) {
         v20[8] = v20 + 4;
-        (*(void (**)(_BYTE*))(*(_QWORD*)v16 + 24LL))(v16);
+        (*(void (**)(_BYTE*, _QWORD))(*(_QWORD*)v16 + 24LL))(v16,
+                                                             (_QWORD)(v20 + 4));
         v20 = v21;
       }
       else {
@@ -808,7 +810,7 @@ __attribute__((swiftcall)) void g3d_ada270(PSEUDO_X8 x8_, __int64 a1,
     String_60a1d0_alt1();
   }
   f_.v68 = nullptr;
-  GameRoutine_ad6d20_alt1(v13, a1, a2);
+  GameRoutine_ad6d20(v13, a1, a2, (_QWORD)f_.v67);
   result = nullptr;
   if (f_.v67 == nullptr) {
     goto LABEL_5;

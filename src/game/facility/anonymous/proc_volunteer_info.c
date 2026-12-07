@@ -15,7 +15,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 char* GameHr_6fbd80(__int64, int);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212cc60[59];
@@ -175,7 +175,7 @@ __int64 ProcVolunteerInfo_Unknown28(__int64 a1)
   v67_.v85 = 8;
   v67_.v71 = -65529;
   v67_.v72 = -65528;
-  v9 = GameRoutine_a4dbe0(v8, v7, 0);
+  v9 = GameRoutine_a4dbe0(v8, v7, 0, &v67_.v67);
   if (v9 != nullptr) {
     goto LABEL_19;
   }

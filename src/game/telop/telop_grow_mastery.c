@@ -34,7 +34,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -57,13 +57,16 @@ __int64 TelopGrowMastery_Unknown56(__int64 a1)
   unsigned __int64 v1;
   unsigned __int64 v2;
   unsigned __int64 v4;
-  __int128 v6;
-  __int64 v7;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int128 v6;
+    __int64 v7;
+  } v6_;
 
   v1 = *(unsigned __int8*)(a1 + 824);
   v2 = *(_QWORD*)(a1 + 832);
-  v7 = 0;
-  v6 = (__typeof__(v6)){0};
+  v6_.v7 = 0;
+  v6_.v6 = (__typeof__(v6_.v6)){0};
   if ((v1 & 1) != 0) {
     v4 = v2;
   }
@@ -71,14 +74,14 @@ __int64 TelopGrowMastery_Unknown56(__int64 a1)
     v4 = v1 >> 1;
   }
   if (v4 != 0) {
-    *(_WORD*)((char*)&v6 + 9) = 28239;
-    *(_QWORD*)((char*)&v6 + 1) = *(_QWORD*)"Pos_TalkOn";
+    *(_WORD*)((char*)&v6_.v6 + 9) = 28239;
+    *(_QWORD*)((char*)&v6_.v6 + 1) = *(_QWORD*)"Pos_TalkOn";
   }
   else {
-    DWORD2(v6) = 1717981035;
-    *(_QWORD*)((char*)&v6 + 1) = *(_QWORD*)"Pos_TalkOff";
+    DWORD2(v6_.v6) = 1717981035;
+    *(_QWORD*)((char*)&v6_.v6 + 1) = *(_QWORD*)"Pos_TalkOff";
   }
-  LayoutAccessor_1562cf0(a1 + 168, (const char*)&v6 + 1);
+  LayoutAccessor_1562cf0(a1 + 168, (const char*)&v6_.v6 + 1);
   return LayoutAccessor_1562cf0(a1 + 168, "Type_TitleOff");
 }
 
@@ -166,7 +169,7 @@ __int64 TelopGrowMastery_Unknown57(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v9 = GameRoutine_a4dbe0(v8, "MID_Sys_Result_Msg_Skill_EXP_Up", 0);
+  v9 = GameRoutine_a4dbe0(v8, "MID_Sys_Result_Msg_Skill_EXP_Up", 0, &v23_.v23);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 = ui_LayoutAccessor_FindTextBox(v4, "T_Txt");

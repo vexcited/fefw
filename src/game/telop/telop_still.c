@@ -19,7 +19,7 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 __int64 TelopStill_Unknown31(__int64 result);
 __int64 TelopStill_Unknown33(__int64 a1);
-__int64 GameRoutine_634d80(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
 __int64 TelopReliance_1386f80(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_telop_TelopStill_vtable[])();

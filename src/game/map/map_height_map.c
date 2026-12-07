@@ -295,8 +295,10 @@ __int64 MapHeightMap_f0f740(__int64 a1)
   unsigned int v111;
   __int64 v112;
   __int64 v114;
-  _QWORD v115[4];
-  _QWORD* v116;
+  struct {
+    _QWORD v115[4];
+    _QWORD* v116;
+  } v115_;
   char v117;
   __int64 v118;
 
@@ -527,9 +529,9 @@ __int64 MapHeightMap_f0f740(__int64 a1)
       do {
         v59 = *v56;
         v60 = v56[1];
-        v115[0] = &v118;
+        v115_.v115[0] = &v118;
         v118 = v60 + (v59 << 8);
-        v61 = GameRoutine_1003260(a1 + 16, &v118, v58, v115, &v117);
+        v61 = GameRoutine_1003260(a1 + 16, &v118, v58, v115_.v115, &v117);
         *(_QWORD*)(v61 + 128) = 0;
         *(_QWORD*)(v61 + 144) = 0;
         v62 = *(_OWORD*)(v61 + 128);
@@ -548,14 +550,14 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         *(_QWORD*)(v61 + 96) = 0;
         *(_QWORD*)(v61 + 104) = 0;
         *(_DWORD*)(v61 + 112) = 0;
-        v115[0] = &v118;
+        v115_.v115[0] = &v118;
         *(_OWORD*)(v61 + 128) = (unsigned __int64)v62;
         *(_OWORD*)(v61 + 144) = (unsigned __int64)v63;
         v64 = *(_OWORD*)(v61 + 176);
         *(_OWORD*)(v61 + 160) = *(unsigned __int64*)(v61 + 160);
         *(_OWORD*)(v61 + 176) = (unsigned __int64)v64;
         *(_OWORD*)(v61 + 192) = *(unsigned __int64*)(v61 + 192);
-        v65 = GameRoutine_1003260(a1 + 16, &v118, v58, v115, &v117);
+        v65 = GameRoutine_1003260(a1 + 16, &v118, v58, v115_.v115, &v117);
         *(_QWORD*)(v65 + 32) = a1 + 16;
         v66 = *(_DWORD*)v56;
         v56 += 4;
@@ -572,9 +574,9 @@ __int64 MapHeightMap_f0f740(__int64 a1)
       do {
         v68 = *v56;
         v69 = v56[1];
-        v115[0] = &v118;
+        v115_.v115[0] = &v118;
         v118 = v69 + (v68 << 8);
-        v70 = GameRoutine_1003260(a1 + 72, &v118, v67, v115, &v117);
+        v70 = GameRoutine_1003260(a1 + 72, &v118, v67, v115_.v115, &v117);
         *(_QWORD*)(v70 + 128) = 0;
         *(_QWORD*)(v70 + 144) = 0;
         v71 = *(_OWORD*)(v70 + 128);
@@ -593,14 +595,14 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         *(_QWORD*)(v70 + 96) = 0;
         *(_QWORD*)(v70 + 104) = 0;
         *(_DWORD*)(v70 + 112) = 0;
-        v115[0] = &v118;
+        v115_.v115[0] = &v118;
         *(_OWORD*)(v70 + 128) = (unsigned __int64)v71;
         *(_OWORD*)(v70 + 144) = (unsigned __int64)v72;
         v73 = *(_OWORD*)(v70 + 176);
         *(_OWORD*)(v70 + 160) = *(unsigned __int64*)(v70 + 160);
         *(_OWORD*)(v70 + 176) = (unsigned __int64)v73;
         *(_OWORD*)(v70 + 192) = *(unsigned __int64*)(v70 + 192);
-        v74 = GameRoutine_1003260(a1 + 72, &v118, v67, v115, &v117);
+        v74 = GameRoutine_1003260(a1 + 72, &v118, v67, v115_.v115, &v117);
         *(_QWORD*)(v74 + 32) = a1 + 72;
         v75 = *(_DWORD*)v56;
         v56 += 4;
@@ -617,9 +619,9 @@ __int64 MapHeightMap_f0f740(__int64 a1)
       do {
         v79 = *v76;
         v80 = v76[1];
-        v115[0] = &v118;
+        v115_.v115[0] = &v118;
         v118 = v80 + (v79 << 8);
-        v81 = GameRoutine_1003260(a1 + 128, &v118, v78, v115, &v117);
+        v81 = GameRoutine_1003260(a1 + 128, &v118, v78, v115_.v115, &v117);
         *(_QWORD*)(v81 + 128) = 0;
         *(_QWORD*)(v81 + 144) = 0;
         v82 = *(_OWORD*)(v81 + 128);
@@ -638,14 +640,14 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         *(_QWORD*)(v81 + 96) = 0;
         *(_QWORD*)(v81 + 104) = 0;
         *(_DWORD*)(v81 + 112) = 0;
-        v115[0] = &v118;
+        v115_.v115[0] = &v118;
         *(_OWORD*)(v81 + 128) = (unsigned __int64)v82;
         *(_OWORD*)(v81 + 144) = (unsigned __int64)v83;
         v84 = *(_OWORD*)(v81 + 176);
         *(_OWORD*)(v81 + 160) = *(unsigned __int64*)(v81 + 160);
         *(_OWORD*)(v81 + 176) = (unsigned __int64)v84;
         *(_OWORD*)(v81 + 192) = *(unsigned __int64*)(v81 + 192);
-        v85 = GameRoutine_1003260(a1 + 128, &v118, v78, v115, &v117);
+        v85 = GameRoutine_1003260(a1 + 128, &v118, v78, v115_.v115, &v117);
         *(_QWORD*)(v85 + 32) = a1 + 128;
         v86 = *(_DWORD*)v76;
         v76 += 4;
@@ -659,13 +661,13 @@ __int64 MapHeightMap_f0f740(__int64 a1)
     *(_BYTE*)(a1 + 8) = 1;
   }
   v87 = *(_QWORD*)(a1 + 256);
-  v88 = v115;
+  v88 = v115_.v115;
   v89 = GameData_212cfb8[0];
-  v116 = v115;
+  v115_.v116 = v115_.v115;
   *(_QWORD*)(a1 + 264) = v87;
   v90 = *v89;
-  v115[0] = GameData_1ff1ec0;
-  v115[1] = a1;
+  v115_.v115[0] = GameData_1ff1ec0;
+  v115_.v115[1] = a1;
   v91 = *(_QWORD*)(v90 + 16);
   v92 = *(__int64**)(v91 + 18568);
   v93 = *(__int64**)(v91 + 18560);
@@ -673,14 +675,14 @@ __int64 MapHeightMap_f0f740(__int64 a1)
     do {
       v94 = *v93++;
       v118 = v94;
-      if (v116 == nullptr) {
+      if (v115_.v116 == nullptr) {
         GameRoutine_60a310(0, v3, v4);
       }
-      (*(void (**)(_QWORD*, __int64*))(*v116 + 48LL))(v116, &v118);
+      (*(void (**)(_QWORD*, __int64*))(*v115_.v116 + 48LL))(v115_.v116, &v118);
     } while (v93 != v92);
-    v88 = v116;
-    if (v116 != v115) {
-      if (v116 != nullptr) {
+    v88 = v115_.v116;
+    if (v115_.v116 != v115_.v115) {
+      if (v115_.v116 != nullptr) {
         v95 = 40;
       LABEL_81:
         (*(void (**)(void*))(*v88 + v95))(v88);
@@ -724,23 +726,23 @@ __int64 MapHeightMap_f0f740(__int64 a1)
       *((_DWORD*)v106 + 4) = v103;
       v109 = (_QWORD*)fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 40, 16, 0);
-      v116 = v109;
+      v115_.v116 = v109;
       *v109 = GameData_1ff1fc0;
       v109[1] = v96;
       v109[2] = 3;
       v109[3] = a1;
       v109[4] = &v118;
-      fw_world_SwapCallables(v115, v106 + 4);
-      if (v116 == v115) {
+      fw_world_SwapCallables(v115_.v115, v106 + 4);
+      if (v115_.v116 == v115_.v115) {
         v110 = 32;
       }
       else {
-        if (v116 == nullptr) {
+        if (v115_.v116 == nullptr) {
           goto LABEL_95;
         }
         v110 = 40;
       }
-      (*(void (**)(void*))(*v116 + v110))(v116);
+      (*(void (**)(void*))(*v115_.v116 + v110))(v115_.v116);
     LABEL_95:
       fw_world_JobQueue_Submit(*(_QWORD*)(v98 + 16), v103);
       fw_world_JobContext_Wait(*v97, v103);
@@ -765,26 +767,28 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda0_Invoke_f10200(__int64 a1,
   __int64 v3;
   __int64 result;
   __int64 v5;
-  _QWORD v6[4];
-  _QWORD* v7;
+  struct {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *a2;
-  v7 = v6;
-  v6[0] = GameData_1ff1f30;
-  v6[1] = v2;
-  (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v3 + 744LL))(v3, v6);
-  result = (__int64)v7;
-  if (v7 == v6) {
+  v6_.v7 = v6_.v6;
+  v6_.v6[0] = GameData_1ff1f30;
+  v6_.v6[1] = v2;
+  (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v3 + 744LL))(v3, v6_.v6);
+  result = (__int64)v6_.v7;
+  if (v6_.v7 == v6_.v6) {
     v5 = 32;
   }
   else {
-    if (v7 == nullptr) {
+    if (v6_.v7 == nullptr) {
       return result;
     }
     v5 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v7 + v5))((__int64)v7);
+  return (*(__int64 (**)(__int64))(*v6_.v7 + v5))((__int64)v6_.v7);
 }
 
 _BYTE* game_map_MapHeightMap_TryRefreshBmap_lambda0_Invoke_f10370(__int64 a1,

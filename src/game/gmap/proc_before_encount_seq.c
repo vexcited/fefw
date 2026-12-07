@@ -47,14 +47,16 @@ _QWORD* game_gmap_ProcBeforeEncountSeq_HideAnimal(__int64 a1, __int64 a2)
   _QWORD* v5;
   _QWORD* v6;
   __int64 v7;
-  _QWORD v8[4];
-  _QWORD* v9;
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
   _QWORD* v10;
 
   v2 = *(_QWORD*)(a1 + 152);
-  result = v8;
-  v8[0] = GameData_204c138;
-  v9 = v8;
+  result = v8_.v8;
+  v8_.v8[0] = GameData_204c138;
+  v8_.v9 = v8_.v8;
   if (v2 == 0) {
     goto LABEL_11;
   }
@@ -62,7 +64,7 @@ _QWORD* game_gmap_ProcBeforeEncountSeq_HideAnimal(__int64 a1, __int64 a2)
   v5 = *(_QWORD**)(v4 + 8);
   v6 = *(_QWORD**)(v4 + 16);
   if (v5 == v6) {
-    result = v8;
+    result = v8_.v8;
   LABEL_11:
     v7 = 32;
     return (_QWORD*)(*(__int64 (**)(_QWORD*))(*result + v7))(result);
@@ -70,18 +72,18 @@ _QWORD* game_gmap_ProcBeforeEncountSeq_HideAnimal(__int64 a1, __int64 a2)
   do {
     if (*(_QWORD*)*v5 == v2) {
       v10 = (_QWORD*)*v5;
-      if (v9 == nullptr) {
+      if (v8_.v9 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      (*(void (**)(_QWORD*, _QWORD**))(*v9 + 48LL))(v9, &v10);
+      (*(void (**)(_QWORD*, _QWORD**))(*v8_.v9 + 48LL))(v8_.v9, &v10);
     }
     ++v5;
   } while (v5 != v6);
-  result = v9;
-  if (v9 == v8) {
+  result = v8_.v9;
+  if (v8_.v9 == v8_.v8) {
     goto LABEL_11;
   }
-  if (v9 == nullptr) {
+  if (v8_.v9 == nullptr) {
     return result;
   }
   v7 = 40;

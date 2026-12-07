@@ -22,15 +22,17 @@ __int64 game_facility_IShopSelectMenu_OnUnbindImpl(_QWORD* a1)
   __int64 v7;
   __int64 v8;
   __int64 v9;
-  _QWORD v11[4];
-  _QWORD* v12;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
   __int64 v13;
 
   v3 = a1[29];
   v2 = a1[30];
-  v4 = v11;
-  v11[0] = GameData_20f74c0;
-  v12 = v11;
+  v4 = v11_.v11;
+  v11_.v11[0] = GameData_20f74c0;
+  v11_.v12 = v11_.v11;
   if (v2 == v3) {
     goto LABEL_12;
   }
@@ -44,11 +46,12 @@ __int64 game_facility_IShopSelectMenu_OnUnbindImpl(_QWORD* a1)
         goto LABEL_3;
       }
       v13 = v8;
-      if (v12 == nullptr) {
+      if (v11_.v12 == nullptr) {
         GameRoutine_60a310(0);
       }
-      if (((*(__int64 (**)(_QWORD*, __int64*))(*v12 + 48LL))(v12, &v13) & 1) !=
-          0) {
+      if (((*(__int64 (**)(_QWORD*, __int64*))(*v11_.v12 + 48LL))(v11_.v12,
+                                                                  &v13) &
+           1) != 0) {
         break;
       }
       v3 = a1[29];
@@ -57,9 +60,9 @@ __int64 game_facility_IShopSelectMenu_OnUnbindImpl(_QWORD* a1)
   LABEL_3:
     ++v5;
   } while (v5 < (v2 - v3) >> 3);
-  v4 = v12;
-  if (v12 != v11) {
-    if (v12 != nullptr) {
+  v4 = v11_.v12;
+  if (v11_.v12 != v11_.v11) {
+    if (v11_.v12 != nullptr) {
       v9 = 40;
       goto LABEL_13;
     }

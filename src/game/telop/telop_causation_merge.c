@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1384e90(__int64);
-__int64 GameRoutine_173fe30(void);
+__int64 GameRoutine_173fe30(__int64);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -27,7 +27,7 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_GetPaneAlpha(__int64*, __int64);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 double ui_LayoutAccessor_GetPaneTranslate(__int64*, __int64);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -179,7 +179,8 @@ __int64 TelopCausationMerge_Unknown33(__int64 a1)
     v19_.v37 = 8;
     v19_.v23 = -65529;
     v19_.v24 = -65528;
-    v15 = GameRoutine_a4dbe0(v14, "MID_Sys_Result_Msg_Causation_Marged", 0);
+    v15 = GameRoutine_a4dbe0(v14, "MID_Sys_Result_Msg_Causation_Marged", 0,
+                             &v19_.v19);
     if (v15 != nullptr) {
       v16 = (__int64)v15;
       v17 = ui_LayoutAccessor_FindTextBox(v3, (__int64)"T_Title");
@@ -459,7 +460,7 @@ __int64 TelopCausationMerge_1385040(_QWORD* a1)
   }
 LABEL_18:
   v11 = (*(__int64 (**)(_QWORD*))(*a1 + 216LL))(a1);
-  if ((a1[99] == 0 || (GameRoutine_173fe30() & 1) == 0) &&
+  if ((a1[99] == 0 || (GameRoutine_173fe30((a1[99])) & 1) == 0) &&
       (LayoutAccessor_1563280(a1 + 21, v11, 0) & 1) == 0) {
     v12 = LayoutAccessor_1563280(a1 + 21, "Title_Out", 0) ^ 1;
     return v12 & 1;

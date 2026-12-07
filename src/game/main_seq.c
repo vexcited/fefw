@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_809dc0(_QWORD, _QWORD, float);
-__int64 ProcList_9bd480(void);
+__int64 ProcList_9bd480(__int64);
 __int64 game_ProcList_Call_9bce00(_QWORD, _QWORD);
 __int64 game_ProcList_Tick_9bd140(_QWORD, _QWORD);
 extern _UNKNOWN* GameData_212c960;
@@ -26,76 +26,78 @@ __int64 game_MainSeq_Shutdown(__int64 result, int a2)
   __int64 v6;
   __int64 v7;
   __int64 v8;
-  _QWORD v9[4];
-  _QWORD* v10;
+  struct {
+    _QWORD v9[4];
+    _QWORD* v10;
+  } v9_;
 
   if (result == 0) {
     return result;
   }
   v3 = result;
-  result = ProcList_9bd480();
+  result = ProcList_9bd480(result);
   if (result == 0) {
     return result;
   }
   v4 = result;
-  v9[0] = GameData_1f8fef0;
-  v10 = v9;
-  game_ProcList_Call_9bce00(result, v9);
-  if (v10 == v9) {
+  v9_.v9[0] = GameData_1f8fef0;
+  v9_.v10 = v9_.v9;
+  game_ProcList_Call_9bce00(result, v9_.v9);
+  if (v9_.v10 == v9_.v9) {
     v5 = 32;
   }
   else {
-    if (v10 == nullptr) {
+    if (v9_.v10 == nullptr) {
       goto LABEL_8;
     }
     v5 = 40;
   }
-  (*(void (**)(__int64))(*v10 + v5))((__int64)v10);
+  (*(void (**)(__int64))(*v9_.v10 + v5))((__int64)v9_.v10);
 
 LABEL_8:
-  v9[0] = GameData_1f8ff70;
-  v10 = v9;
-  game_ProcList_Tick_9bd140(v4, v9);
-  if (v10 == v9) {
+  v9_.v9[0] = GameData_1f8ff70;
+  v9_.v10 = v9_.v9;
+  game_ProcList_Tick_9bd140(v4, v9_.v9);
+  if (v9_.v10 == v9_.v9) {
     v6 = 32;
   }
   else {
-    if (v10 == nullptr) {
+    if (v9_.v10 == nullptr) {
       goto LABEL_13;
     }
     v6 = 40;
   }
-  (*(void (**)(__int64))(*v10 + v6))((__int64)v10);
+  (*(void (**)(__int64))(*v9_.v10 + v6))((__int64)v9_.v10);
 
 LABEL_13:
-  v9[0] = GameData_1f8fff0;
-  v9[1] = v3;
-  v10 = v9;
-  game_ProcList_Call_9bce00(v4, v9);
-  if (v10 == v9) {
+  v9_.v9[0] = GameData_1f8fff0;
+  v9_.v9[1] = v3;
+  v9_.v10 = v9_.v9;
+  game_ProcList_Call_9bce00(v4, v9_.v9);
+  if (v9_.v10 == v9_.v9) {
     v7 = 32;
     goto LABEL_17;
   }
-  if (v10 != nullptr) {
+  if (v9_.v10 != nullptr) {
     v7 = 40;
   LABEL_17:
-    (*(void (**)(__int64))(*v10 + v7))((__int64)v10);
+    (*(void (**)(__int64))(*v9_.v10 + v7))((__int64)v9_.v10);
   }
-  LODWORD(v9[1]) = a2;
-  v9[0] = GameData_1f90070;
-  v10 = v9;
-  game_ProcList_Call_9bce00(v4, v9);
-  result = (__int64)v10;
-  if (v10 == v9) {
+  LODWORD(v9_.v9[1]) = a2;
+  v9_.v9[0] = GameData_1f90070;
+  v9_.v10 = v9_.v9;
+  game_ProcList_Call_9bce00(v4, v9_.v9);
+  result = (__int64)v9_.v10;
+  if (v9_.v10 == v9_.v9) {
     v8 = 32;
   }
   else {
-    if (v10 == nullptr) {
+    if (v9_.v10 == nullptr) {
       return result;
     }
     v8 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v10 + v8))((__int64)v10);
+  return (*(__int64 (**)(__int64))(*v9_.v10 + v8))((__int64)v9_.v10);
 }
 
 __int64 game_MainSeq_Shutdown_lambda0_Invoke()

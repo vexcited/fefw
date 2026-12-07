@@ -5,6 +5,7 @@
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
+extern __int64 (*GameData_1fed6f0[6])();
 extern __int64 (*decltype_c81af0_ptr[6])();
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_evt_anonymous_ProcEventSeq_vtable[])();
@@ -33,7 +34,7 @@ __int64 ProcEventSeq_Destructor_eabbc0(__int64 a1)
       v4 = *(unsigned int*)(v3 - 8);
       v5 = v3 - 32;
       if ((_DWORD)v4 != -1) {
-        ((void (*)(char*, __int64))decltype_c81af0_ptr[v4])(&v9, v3 - 32);
+        ((void (*)(char*, __int64))GameData_1fed6f0[v4])(&v9, v3 - 32);
       }
       *(_DWORD*)(v3 - 8) = -1;
       v3 -= 32;

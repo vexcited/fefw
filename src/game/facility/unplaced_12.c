@@ -1243,7 +1243,8 @@ LABEL_128:
   if (v87 != nullptr) {
     if (v87 == v96_.v96) {
       *(_QWORD*)(v9 + 1168) = v9 + 1136;
-      (*(void (**)(_BYTE*))(*(_QWORD*)v87 + 24LL))(v87);
+      (*(void (**)(_BYTE*, _QWORD))(*(_QWORD*)v87 + 24LL))(v87,
+                                                           (_QWORD)(v9 + 1136));
     }
     else {
       *(_QWORD*)(v9 + 1168) =

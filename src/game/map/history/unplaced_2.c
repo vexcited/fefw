@@ -9,7 +9,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
 char* GameRoutine_123c840(__int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_map_history__1238f10(const char*, __int64, __int64);
 char* game_map_history__1239240(const char*, __int64, __int64, __int64);
 char* game_map_history__1239da0(unsigned __int64);
@@ -462,7 +462,7 @@ LABEL_55:
       v161_.v177 = 8;
     LABEL_169:
       v161_.v164 = (_QWORD*)0xFFFF0008FFFF0007LL;
-      v98 = GameRoutine_a4dbe0(v34, v35, 0);
+      v98 = GameRoutine_a4dbe0(v34, v35, 0, v161_.v161);
       v99 = strlen(v98);
       if (v99 >= 0xFFFFFFFFFFFFFFF7LL) {
         goto LABEL_277;
@@ -1087,7 +1087,7 @@ LABEL_55:
       v161_.v163 = 0xFFFF0006FFFF0005LL;
       v161_.v177 = 8;
       v161_.v164 = (_QWORD*)0xFFFF0008FFFF0007LL;
-      v116 = GameRoutine_a4dbe0(v107, v108, 0);
+      v116 = GameRoutine_a4dbe0(v107, v108, 0, v161_.v161);
       v117 = strlen(v116);
       if (v117 >= 0xFFFFFFFFFFFFFFF7LL) {
         goto LABEL_277;

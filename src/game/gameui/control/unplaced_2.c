@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -49,7 +50,7 @@ __int64 ui_LayoutAccessor_IsPaneVisible(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 bool Util_1579d20(__int64, __int64);
 char* GameHr_6ed1a0(__int64);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 char* Registration_a51f40(char*);
 char* game_util_Format(const char*, ...);
 const char* GameRoutine_156bee0(const char* result, __int64, __int64, __int64,
@@ -535,7 +536,7 @@ __int64 game_gameui_control_18a4290(__int64* a1, int a2, char a3)
   v22_.v40 = 8;
   v22_.v26 = -65529;
   v22_.v27 = -65528;
-  v9 = GameRoutine_a4dbe0(v7, "MID_XHelp_Base", 0);
+  v9 = GameRoutine_a4dbe0(v7, "MID_XHelp_Base", 0, &v22_.v22);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 = ui_LayoutAccessor_FindTextBox(a1, (__int64)"T_StatusDetail_Txt00");
@@ -583,7 +584,7 @@ __int64 game_gameui_control_18a4290(__int64* a1, int a2, char a3)
         v22_.v40 = 8;
         v22_.v26 = -65529;
         v22_.v27 = -65528;
-        v15 = GameRoutine_a4dbe0(v14, "MID_Sys_ValueEmpty", 0);
+        v15 = GameRoutine_a4dbe0(v14, "MID_Sys_ValueEmpty", 0, &v22_.v22);
         if (v15 != nullptr) {
           v16 = (__int64)v15;
           v17 = ui_LayoutAccessor_FindTextBox(v13, (__int64)"T_Num");
@@ -803,7 +804,7 @@ LABEL_31:
   v39_.v57 = 8;
   v39_.v43 = -65529;
   v39_.v44 = -65528;
-  v30 = GameRoutine_a4dbe0(v29, "MID_Sys_Plus", 0);
+  v30 = GameRoutine_a4dbe0(v29, "MID_Sys_Plus", 0, &v39_.v39);
   v31 = game_util_Format("%s%d", v30, a4);
   result = GameRoutine_156c910(v28, "%s", 1, v31);
   if (v28 != 0) {
@@ -1475,7 +1476,7 @@ LABEL_13:
     v28_.v43 = 8;
     v28_.v29 = -65529;
     v28_.v30 = -65528;
-    v17 = GameRoutine_a4dbe0(v18, "MID_Sys_ValueEmptyLong", 0);
+    v17 = GameRoutine_a4dbe0(v18, "MID_Sys_ValueEmptyLong", 0, v28_.v28);
     if (v17 == nullptr) {
       goto LABEL_25;
     }
@@ -1666,7 +1667,7 @@ void game_gameui_control_18aa420(__int64 a1, __int64* a2, __int64 a3)
   v100_.v118 = 8;
   v100_.v104 = -65529;
   v100_.v105 = -65528;
-  v7 = GameRoutine_a4dbe0(v6, "MID_XHelp_Reliance", 0);
+  v7 = GameRoutine_a4dbe0(v6, "MID_XHelp_Reliance", 0, &v100_.v100);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88),
@@ -2080,7 +2081,7 @@ LABEL_133:
             v100_.v118 = 8;
             v100_.v104 = -65529;
             v100_.v105 = -65528;
-            v75 = GameRoutine_a4dbe0(v74, "MID_Sys_Plus", 0);
+            v75 = GameRoutine_a4dbe0(v74, "MID_Sys_Plus", 0, &v100_.v100);
             v76 = game_util_Format("%s%d", v75, v68);
           }
           v77 = v76;
@@ -2147,7 +2148,7 @@ LABEL_133:
   v100_.v118 = 8;
   v100_.v104 = -65529;
   v100_.v105 = -65528;
-  v87 = GameRoutine_a4dbe0(v86, "MID_Sys_Empty", 0);
+  v87 = GameRoutine_a4dbe0(v86, "MID_Sys_Empty", 0, &v100_.v100);
   if (v87 != nullptr) {
     v88 = (__int64)v87;
     v89 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88),
@@ -2267,7 +2268,7 @@ __int64 game_gameui_control_18b5650(__int64 a1)
   v10_.v13 = 0xFFFF0006FFFF0005LL;
   v10_.v27 = 8;
   v10_.v14 = (__int64**)0xFFFF0008FFFF0007LL;
-  v3 = GameRoutine_a4dbe0(v2, "MID_Sys_NoEquipment", 0);
+  v3 = GameRoutine_a4dbe0(v2, "MID_Sys_NoEquipment", 0, &v10_.v10);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88), (__int64)"T_Txt");
@@ -2373,7 +2374,7 @@ __int64 game_gameui_control_18b5800(__int64 a1)
   v11_.v29 = 8;
   v11_.v15 = -65529;
   v11_.v16 = -65528;
-  v3 = GameRoutine_a4dbe0(v2, "MID_Sys_Empty", 0);
+  v3 = GameRoutine_a4dbe0(v2, "MID_Sys_Empty", 0, &v11_.v11);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 88), (__int64)"T_Txt");
@@ -2489,7 +2490,9 @@ __int64 game_gameui_control_18bfa40(__int64 a1, unsigned int a2)
   __int64 v12;
   __int64 v13;
   const char* v14;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v2 = *(_DWORD*)(a1 + 232);
   v5 = a1 + 80;
   if (v2 != 0) {
@@ -2510,7 +2513,7 @@ __int64 game_gameui_control_18bfa40(__int64 a1, unsigned int a2)
   strcpy(v7, "Anim_AttackC");
   v8 = msg_MessageManager_instance__ptr[0];
   Registration_a51f40((char*)(*msg_MessageManager_instance__ptr[0] + 14704));
-  v9 = GameRoutine_a4dbe0(*v8, "MID_Battle_Damage_Critical", 0);
+  v9 = GameRoutine_a4dbe0(*v8, "MID_Battle_Damage_Critical", 0, &tag_);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 80), (__int64)"T_Txt");
@@ -2560,6 +2563,7 @@ __int64 game_gameui_control_18c0480(__int64 a1, int a2)
     __int64 v20;
     int v21;
   } v19_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v22[2];
     unsigned __int64 v23;
@@ -2579,6 +2583,7 @@ __int64 game_gameui_control_18c0480(__int64 a1, int a2)
     __int64 v37;
     __int64 v38;
     __int64 v39;
+    char gap144_[56];
   } v22_;
 
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
@@ -2614,7 +2619,7 @@ __int64 game_gameui_control_18c0480(__int64 a1, int a2)
     v22_.v39 = 8;
     v22_.v25 = -65529;
     v22_.v26 = -65528;
-    v13 = GameRoutine_a4dbe0(v12, "MID_Battle_StatusDown", 0);
+    v13 = GameRoutine_a4dbe0(v12, "MID_Battle_StatusDown", 0, v22_.v22);
     if (v13 != nullptr) {
       v14 = (__int64)v13;
       v15 =
@@ -2655,7 +2660,7 @@ __int64 game_gameui_control_18c0480(__int64 a1, int a2)
     v22_.v39 = 8;
     v22_.v25 = -65529;
     v22_.v26 = -65528;
-    v6 = GameRoutine_a4dbe0(v5, "MID_Battle_StatusUp", 0);
+    v6 = GameRoutine_a4dbe0(v5, "MID_Battle_StatusUp", 0, v22_.v22);
     if (v6 != nullptr) {
       v7 = (__int64)v6;
       v8 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 80), (__int64)"T_Txt");
@@ -2700,6 +2705,7 @@ __int64 game_gameui_control_18c0790(__int64 a1)
     _QWORD v11[2];
     int v12;
   } v11_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v13[4];
     int v14;
@@ -2717,6 +2723,7 @@ __int64 game_gameui_control_18c0790(__int64 a1)
     __int64 v26;
     __int64 v27;
     __int64 v28;
+    char gap144_[56];
   } v13_;
 
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
@@ -2751,7 +2758,7 @@ __int64 game_gameui_control_18c0790(__int64 a1)
   v13_.v28 = 8;
   v13_.v14 = -65529;
   v13_.v15 = -65528;
-  v5 = GameRoutine_a4dbe0(v4, "MID_Battle_BadCondition", 0);
+  v5 = GameRoutine_a4dbe0(v4, "MID_Battle_BadCondition", 0, v13_.v13);
   if (v5 != nullptr) {
     v6 = (__int64)v5;
     v7 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 80), (__int64)"T_Txt");
@@ -2795,6 +2802,7 @@ __int64 game_gameui_control_18c0980(__int64 a1)
     _QWORD v11[2];
     int v12;
   } v11_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD v13[4];
     int v14;
@@ -2812,6 +2820,7 @@ __int64 game_gameui_control_18c0980(__int64 a1)
     __int64 v26;
     __int64 v27;
     __int64 v28;
+    char gap144_[56];
   } v13_;
 
   if ((*(_BYTE*)(a1 + 248) & 1) != 0) {
@@ -2846,7 +2855,7 @@ __int64 game_gameui_control_18c0980(__int64 a1)
   v13_.v28 = 8;
   v13_.v14 = -65529;
   v13_.v15 = -65528;
-  v5 = GameRoutine_a4dbe0(v4, "MID_Battle_CureCondition", 0);
+  v5 = GameRoutine_a4dbe0(v4, "MID_Battle_CureCondition", 0, v13_.v13);
   if (v5 != nullptr) {
     v6 = (__int64)v5;
     v7 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 80), (__int64)"T_Txt");

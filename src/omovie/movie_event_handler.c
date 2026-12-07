@@ -245,8 +245,10 @@ __int64 MovieEventHandler_18cbc40(__int64 a1)
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  _BYTE v8[32];
-  _BYTE* v9;
+  struct {
+    _BYTE v8[32];
+    _BYTE* v9;
+  } v8_;
 
   atomic_store(1u, (unsigned __int8*)(a1 + 57));
   do {
@@ -257,32 +259,32 @@ __int64 MovieEventHandler_18cbc40(__int64 a1)
       v7 = *(_QWORD*)(result + 32);
       if (v7 != 0) {
         if (v7 == v6) {
-          v9 = v8;
+          v8_.v9 = v8_.v8;
           (*(void (**)(_QWORD, _BYTE*))(**(_QWORD**)(v6 + 32) + 24LL))(
-              *(_QWORD*)(v6 + 32), v8);
+              *(_QWORD*)(v6 + 32), v8_.v8);
         }
         else {
-          v9 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+          v8_.v9 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
         }
       }
       else {
-        v9 = nullptr;
+        v8_.v9 = nullptr;
       }
       if (*(_BYTE*)(v6 + 48) == 1) {
         nn_os_ClearSystemEvent(*(_QWORD*)(v6 + 56));
       }
-      if (v9 == nullptr) {
+      if (v8_.v9 == nullptr) {
         GameRoutine_60a310(0);
       }
-      (*(void (**)(_BYTE*))(*(_QWORD*)v9 + 48LL))(v9);
-      result = (__int64)v9;
-      if (v9 == v8) {
+      (*(void (**)(_BYTE*))(*(_QWORD*)v8_.v9 + 48LL))(v8_.v9);
+      result = (__int64)v8_.v9;
+      if (v8_.v9 == v8_.v8) {
         v2 = 32;
       LABEL_3:
-        result = (*(__int64 (**)(void*))(*(_QWORD*)v9 + v2))((void*)v9);
+        result = (*(__int64 (**)(void*))(*(_QWORD*)v8_.v9 + v2))((void*)v8_.v9);
         goto LABEL_4;
       }
-      if (v9 != nullptr) {
+      if (v8_.v9 != nullptr) {
         v2 = 40;
         goto LABEL_3;
       }

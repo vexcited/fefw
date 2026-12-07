@@ -1,4 +1,5 @@
 #include "decomp/pseudo_helpers.h"
+#include "msg/tag_selector.h"
 
 #pragma GCC visibility push(hidden)
 
@@ -54,8 +55,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
                               char) __asm__("GameRoutine_156c5d0");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
@@ -202,7 +203,11 @@ __int64 game_facility_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1)
   __int64 v1;
   __int64 v2;
   __int64 v3;
-  __int64 v5;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64 v5;
+    char gap8_[8];
+  } v5_;
   _BYTE v6[200];
 
   if (*(_DWORD*)(game_GameRestartData_unknown_ + 652) == 0) {
@@ -225,7 +230,7 @@ __int64 game_facility_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1)
     }
   }
   snd_Fade_Fade_10c830(v6, 0.0f);
-  snd_play_ff2d0((void*)(&v5), "SE_SYS_Decide_H_Light", "SE_SYS_Decide_H_Light",
+  snd_play_ff2d0((void*)(&v5_.v5), "SE_SYS_Decide_H_Light", "SE_SYS_Decide_H_Light",
                  v6, 0, 65537, 0, 0.0f, 1.0f);
   snd_Fade_Destroy_Fade(v6);
   if (GameData_2241720 != 0) {
@@ -258,7 +263,9 @@ __int64 RestartMenuItem_Unknown55(_QWORD* a1)
   char* v5;
   __int64 v6;
   __int64 v7;
+  msg_TagSelector tag_;
 
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   game_menu_GameMenuItem_DrawText_alt1(a1);
   result = a1[7];
   if (result != 0) {
@@ -268,7 +275,7 @@ __int64 RestartMenuItem_Unknown55(_QWORD* a1)
       v4 = result;
       if (v3 != nullptr) {
         v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                     "MID_HeroMenu_Continue_Part3", 0);
+                                     "MID_HeroMenu_Continue_Part3", 0, &tag_);
         if (v5 != nullptr) {
           v6 = (__int64)v5;
           v7 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");

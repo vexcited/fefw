@@ -151,7 +151,7 @@ void game_cutscene_17fcd20(__int64 a1, __int64 a2, __int64 a3, char a4)
   v48[2] = 13;
   v53_.v54 = v53_.v53;
   v61_.v61[0] = "CutScene{}";
-  v61_.v61[1] = "";
+  v61_.v61[1] = (__typeof__(v61_.v61[1]))((const char*)v61_.v61[0] + 10);
   v61_.v63 = 0;
   v61_.v64 = 1;
   v55_.v57 = (char*)v48;

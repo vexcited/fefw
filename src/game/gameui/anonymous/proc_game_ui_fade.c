@@ -2077,7 +2077,8 @@ __int64 ProcGameUIFade_15e32a0(__int64 a1, char a2, int a3, int a4, int a5,
   if (v18 != 0) {
     if (v18 == a8) {
       *(_QWORD*)(v16 + 352) = v16 + 320;
-      (*(void (**)(__int64))(*(_QWORD*)v18 + 24LL))(v18);
+      (*(void (**)(_QWORD*, __int64))(*(_QWORD*)v18 + 24LL))(
+          v18, (__int64)(v16 + 320));
     }
     else {
       *(_QWORD*)(v16 + 352) =

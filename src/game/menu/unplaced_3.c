@@ -82,7 +82,7 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
 bool GameSituation_906560(__int64, __int64*);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 const char* game_HashString32(const char* result);
 extern _UNKNOWN* GameData_212c188;
@@ -1387,8 +1387,11 @@ __int64 game_menu_16af630(__int64 a1)
 {
   _QWORD* v2;
   int v3;
-  __int64 v5;
-  int v6;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v5;
+    int v6;
+  } v5_;
 
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22627e0,
                             memory_order_acquire) &
@@ -1602,9 +1605,9 @@ __int64 game_menu_16af630(__int64 a1)
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 288, 16, 0);
   v3 = *(_DWORD*)((char*)((_UNKNOWN**)0x8LL) +
                   game_gmap_GmapClock_kDefaultTime_ptr);
-  v5 = *(_QWORD*)game_gmap_GmapClock_kDefaultTime_ptr;
-  v6 = v3;
-  ProcNextSeq_16b0800((__int64)v2, &GameData_1a9f09e, (__int16*)&v5);
+  v5_.v5 = *(_QWORD*)game_gmap_GmapClock_kDefaultTime_ptr;
+  v5_.v6 = v3;
+  ProcNextSeq_16b0800((__int64)v2, &GameData_1a9f09e, (__int16*)&v5_.v5);
   *v2 = game_menu_anonymous_ProcHotelPart3Seq_vtable;
   return ProcInst_657850((__int64)v2, (__int64)&GameData_22621a0, (__int64)"T",
                          1, a1);
@@ -2083,7 +2086,7 @@ __int64 game_menu_16ed000(_QWORD* a1)
         v30_.v48 = 8;
         v30_.v34 = -65529;
         v30_.v35 = -65528;
-        v11 = GameRoutine_a4dbe0(v10, v7, 0);
+        v11 = GameRoutine_a4dbe0(v10, v7, 0, &v30_.v30);
       }
       else {
         v11 = *msg_MessageManager_empty_text__ptr;
@@ -2509,6 +2512,7 @@ __int64 game_menu_16ef9a0(__int64* a1)
     __int64 v54;
     __int64 v55;
     __int64 v56;
+    char gap90_[32];
   } v38_;
   float v57;
   _DWORD v58[2];
@@ -2622,7 +2626,7 @@ LABEL_29:
     v38_.v56 = 8;
     v38_.v42 = -65529;
     v38_.v43 = -65528;
-    v19 = GameRoutine_a4dbe0(v18, "MID_Sys_Remaining", 0);
+    v19 = GameRoutine_a4dbe0(v18, "MID_Sys_Remaining", 0, &v38_.v38);
     if (v19 != nullptr) {
       v20 = (__int64)v19;
       v21 = ui_LayoutAccessor_FindTextBox(v17, "T_Txt");

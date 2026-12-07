@@ -62,8 +62,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
@@ -100,7 +100,7 @@ __int64 game_menu_ScoutBaseProc_ShowYesNoDialog(__int64 a1, __int64 a2,
   const char* v21;
 
   v10 = COERCE_AS(__typeof__(v10),
-                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                  (unsigned long long)(a2));
   *(_BYTE*)(a1 + 8) = 0;
   v4 = *a3;
   v5 = *((const char**)a3 + 2);
@@ -232,7 +232,7 @@ _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
     v20_.v35 = 8;
     v20_.v21 = -65529;
     v20_.v22 = -65528;
-    v14 = GameRoutine_a4dbe0_alt1(v13, v6, 0);
+    v14 = GameRoutine_a4dbe0_alt1(v13, v6, 0, v20_.v20);
     a1 = v10;
   }
   else {

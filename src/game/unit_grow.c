@@ -28,8 +28,10 @@ __int64 game_UnitGrow_Clamp(__int64 result)
   int v10;
   int v11;
   __int64 v12;
-  _QWORD v13[4];
-  _QWORD* v14;
+  struct {
+    _QWORD v13[4];
+    _QWORD* v14;
+  } v13_;
 
   v1 = *(_QWORD*)result;
   if (*(_QWORD*)result != 0) {
@@ -64,21 +66,21 @@ __int64 game_UnitGrow_Clamp(__int64 result)
       }
     }
     *(_DWORD*)(v3 + 8) = v2;
-    v13[0] = GameData_1faa628;
-    v13[1] = v3;
-    v14 = v13;
-    GameRoutine_70cdd0(v13);
-    result = (__int64)v14;
-    if (v14 == v13) {
+    v13_.v13[0] = GameData_1faa628;
+    v13_.v13[1] = v3;
+    v13_.v14 = v13_.v13;
+    GameRoutine_70cdd0(v13_.v13);
+    result = (__int64)v13_.v14;
+    if (v13_.v14 == v13_.v13) {
       v12 = 32;
     }
     else {
-      if (v14 == nullptr) {
+      if (v13_.v14 == nullptr) {
         return result;
       }
       v12 = 40;
     }
-    return (*(__int64 (**)(__int64))(*v14 + v12))((__int64)v14);
+    return (*(__int64 (**)(__int64))(*v13_.v14 + v12))((__int64)v13_.v14);
   }
   return result;
 }

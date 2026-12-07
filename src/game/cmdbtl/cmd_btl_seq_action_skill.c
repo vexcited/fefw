@@ -491,38 +491,43 @@ __int64 game_cmdbtl_CmdBtlSeqActionSkill_SkillBind_lambda1_Invoke(__int64 a1,
   int v12;
   int v13;
   float v14;
-  __int64 v15;
-  __int64 v16;
-  _QWORD v17[4];
-  _QWORD* v18;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v15;
+    __int64 v16;
+  } v15_;
+  struct {
+    _QWORD v17[4];
+    _QWORD* v18;
+  } v17_;
   __int64 v19;
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *a2;
   v4 = GameData_212ea58;
-  v15 = 0;
-  v16 = 0;
-  v18 = v17;
+  v15_.v15 = 0;
+  v15_.v16 = 0;
+  v17_.v18 = v17_.v17;
   v19 = v2;
   v5 = *GameData_212ea58;
-  v17[0] = GameData_1fec818;
-  v17[1] = &v19;
-  v17[2] = &v15;
-  CmdbtlPartyNatives_e9a800(v5, v17);
-  result = (__int64)v18;
-  if (v18 == v17) {
+  v17_.v17[0] = GameData_1fec818;
+  v17_.v17[1] = &v19;
+  v17_.v17[2] = &v15_.v15;
+  CmdbtlPartyNatives_e9a800(v5, v17_.v17);
+  result = (__int64)v17_.v18;
+  if (v17_.v18 == v17_.v17) {
     v7 = 32;
   }
   else {
-    if (v18 == nullptr) {
+    if (v17_.v18 == nullptr) {
       goto LABEL_6;
     }
     v7 = 40;
   }
-  result = (*(__int64 (**)(__int64))(*v18 + v7))((__int64)v18);
+  result = (*(__int64 (**)(__int64))(*v17_.v18 + v7))((__int64)v17_.v18);
 LABEL_6:
-  if (v15 != 0) {
-    v8 = *(_QWORD*)(*(_QWORD*)(v15 + 16) + 440LL);
+  if (v15_.v15 != 0) {
+    v8 = *(_QWORD*)(*(_QWORD*)(v15_.v15 + 16) + 440LL);
     if (v8 != 0 && (unsigned __int64)(v9 = *(unsigned __int8*)(v8 + 16)) <= 3) {
       v10 = GameData_1b01768[v9];
     }
@@ -531,8 +536,8 @@ LABEL_6:
     }
     result = CmdBtlParty_e73380(*v4 + (v10 << 7) + 672);
   }
-  v11 = v16;
-  if (v16 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
+  v11 = v15_.v16;
+  if (v15_.v16 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v15_.v16 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
     result = std___1___shared_weak_count___release_weak(v11);
