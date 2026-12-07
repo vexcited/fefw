@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1a31e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cb2f70(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_cb2f70(_QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void scriptbuilder_1a6f10(PSEUDO_X8 x8_, _QWORD* a1,
                                                      unsigned __int8* a2);
 
@@ -19,7 +19,7 @@ __attribute__((swiftcall)) void scriptbuilder_1a6f10(PSEUDO_X8 x8_, _QWORD* a1,
   unsigned __int64 v10;
 
   if ((*(_BYTE*)a1 & 1) != 0) {
-    GameRoutine_cb2f70(a3, a1[2], a1[1]);
+    GameHr_cb2f70(a3, a1[2], a1[1]);
   }
   else {
     v5 = a1[1];

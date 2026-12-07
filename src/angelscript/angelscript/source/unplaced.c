@@ -4,7 +4,7 @@
 
 _QWORD* asCScriptNode_DisconnectParent(_QWORD* result);
 __int64 CastToObjectType(__int64 result);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 asCBuilder_AddDefaultConstructor(__int64, __int64, __int64);
 __int64 asCBuilder_CompleteFuncDef(__int64, _QWORD*);
 __int64 asCBuilder_DetermineTypeRelations(__int64 result);
@@ -88,7 +88,7 @@ __int64 angelscript_angelscript_source_1b8c00(__int64 a1)
       v7 = v6;
       v8 = 8 * v4;
     LABEL_11:
-      GameRoutine_1a0ba50(v7, 0, v8);
+      memset_plt(v7, 0, v8);
       v3 = *(_QWORD*)(a1 + 48);
       goto LABEL_12;
     }
@@ -268,7 +268,7 @@ __int64 angelscript_angelscript_source_1e0f40(__int64 a1)
   }
   if ((unsigned int)v1 <= 2) {
     v3 = v62;
-    GameRoutine_1a0ba50((__int64)v62, 0, 8 * v1);
+    memset_plt((__int64)v62, 0, 8 * v1);
   LABEL_7:
     v60 = v3;
     DWORDn(v61, sizeof(v61) / 4 - 1) = v1;
@@ -277,7 +277,7 @@ __int64 angelscript_angelscript_source_1e0f40(__int64 a1)
   v4 = ((__int64 (*)(__int64))*GameData_212bff8)(8 * v1);
   if (v4 != 0) {
     v3 = (_QWORD*)v4;
-    GameRoutine_1a0ba50(v4, 0, 8 * v1);
+    memset_plt(v4, 0, 8 * v1);
     goto LABEL_7;
   }
 LABEL_8:
@@ -341,7 +341,7 @@ LABEL_8:
       v16 = (__int64)&v13[(unsigned int)v61];
       v15 = 8LL * (v12 + ~(_DWORD)v61) + 8;
     LABEL_26:
-      GameRoutine_1a0ba50(v16, 0, v15);
+      memset_plt(v16, 0, v15);
     LABEL_27:
       v14 = v60;
     }

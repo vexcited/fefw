@@ -5,7 +5,7 @@
 __int64* GameRoutine_1a31e0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_1b0740(_QWORD);
 __int64 GameRoutine_25ec90(_QWORD, _QWORD);
-__int64 GameRoutine_cb2f70(__int64*, __int64, unsigned __int64);
+__int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*CStdStringFactory_GetStringConstant_ptr[])();
 void GameRoutine_1b0a00(__int64, _QWORD*);
@@ -34,7 +34,7 @@ __int64 StringAddGeneric(__int64 a1)
   v3 = (unsigned __int8*)(*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a1 +
                                                            104LL))(a1, 0);
   if ((*(_BYTE*)v2 & 1) != 0) {
-    GameRoutine_cb2f70(v12_.v12, v2[2], v2[1]);
+    GameHr_cb2f70(v12_.v12, v2[2], v2[1]);
   }
   else {
     v4 = *v2;

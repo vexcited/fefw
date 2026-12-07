@@ -10,9 +10,9 @@ extern __int64 (*GameData_219a968)(__int64);
 extern char GameData_1a9f09e;
 unsigned int* GameRoutine_25f940(unsigned int*, __int64);
 __int64 asCScriptCode_SetCode_alt1(__int64 a1, char* a2, __int64 a3, char a4);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 extern void (*GameData_219a968_alt1)(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned int* GameRoutine_25f940_alt1(unsigned int*, const char*);
 __int64 asCScriptCode_SetCode_1f66a0(__int64 a1, char* a2, char* a3,
                                      unsigned __int64 a4, char a5);
@@ -70,7 +70,7 @@ __int64 asCScriptCode_SetCode_1f66a0(__int64 a1, char* a2, char* a3,
     }
     goto LABEL_19;
   }
-  v6 = GameRoutine_1a09c70(a3);
+  v6 = strlen_plt(a3);
   v13 = v6;
   *(_QWORD*)(a1 + 32) = v6;
   if ((a5 & 1) == 0) {
@@ -81,7 +81,7 @@ LABEL_9:
   v9 = ((__int64 (*)(unsigned __int64))*GameData_212bff8)(v6);
   *(_QWORD*)(a1 + 24) = v9;
   if (v9 != 0) {
-    GameRoutine_1a0b950(v9, (__int64)a3, v6);
+    memcpy_plt(v9, (__int64)a3, v6);
     v12 = 0;
     GameRoutine_1b4100((__int64*)(a1 + 56), &v12);
     if (v6 == 0) {

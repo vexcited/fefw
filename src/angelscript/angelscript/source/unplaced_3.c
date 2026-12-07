@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64* GameRoutine_2208a0(__int64* result, _QWORD*);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 asCContext_SetInternalException(__int64 result, __int64, char);
 __int64 asCDataType_GetSizeInMemoryBytes(unsigned int*);
 __int64 asCDataType_GetSizeInMemoryDWords(__int64);
@@ -353,7 +353,7 @@ __int64 angelscript_angelscript_source_1bc0e0(__int64 a1, __int64 a2, int* a3,
             }
             if (v54 <= 180 - v56) {
               v57 = *(_QWORD*)(a4 + 4LL * v16);
-              GameRoutine_1a0b950((__int64)&v106_.v106[v56], v57, v55),
+              memcpy_plt((__int64)&v106_.v106[v56], v57, v55),
                   v81 = COERCE_AS(
                       __typeof__(v81),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -366,7 +366,7 @@ __int64 angelscript_angelscript_source_1bc0e0(__int64 a1, __int64 a2, int* a3,
               v81 = COERCE_AS(__typeof__(v81),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
               v57 = *(_QWORD*)(a4 + 4LL * v16);
-              GameRoutine_1a0b950((__int64)&v106_.v106[v104], v57, v86),
+              memcpy_plt((__int64)&v106_.v106[v104], v57, v86),
                   v81 = COERCE_AS(
                       __typeof__(v81),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -417,7 +417,7 @@ __int64 angelscript_angelscript_source_1bc0e0(__int64 a1, __int64 a2, int* a3,
             }
             if (v49 <= 180 - v59) {
               v60 = *(_QWORD*)(a4 + 4LL * v16);
-              GameRoutine_1a0b950((__int64)&v106_.v106[v59], v60, v58),
+              memcpy_plt((__int64)&v106_.v106[v59], v60, v58),
                   v81 = COERCE_AS(
                       __typeof__(v81),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -430,7 +430,7 @@ __int64 angelscript_angelscript_source_1bc0e0(__int64 a1, __int64 a2, int* a3,
               v81 = COERCE_AS(__typeof__(v81),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
               v60 = *(_QWORD*)(a4 + 4LL * v16);
-              GameRoutine_1a0b950((__int64)&v106_.v106[v104], v60, v87),
+              memcpy_plt((__int64)&v106_.v106[v104], v60, v87),
                   v81 = COERCE_AS(
                       __typeof__(v81),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -446,7 +446,7 @@ __int64 angelscript_angelscript_source_1bc0e0(__int64 a1, __int64 a2, int* a3,
             v81 = COERCE_AS(__typeof__(v81),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
             v51 = *(_QWORD*)(a4 + 4LL * v16);
-            GameRoutine_1a0b950((__int64)&v106_.v106[v101], v51, v50),
+            memcpy_plt((__int64)&v106_.v106[v101], v51, v50),
                 v81 =
                     COERCE_AS(__typeof__(v81),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -737,7 +737,7 @@ LABEL_78:
         v85 = asCDataType_GetSizeInMemoryBytes((unsigned int*)(v9 + 96)),
         v81 = COERCE_AS(__typeof__(v81),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-        GameRoutine_1a0b950((__int64)a5, (__int64)v106_.v112, v85),
+        memcpy_plt((__int64)a5, (__int64)v106_.v112, v85),
             v81 = COERCE_AS(__typeof__(v81),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
         return v84;
@@ -833,7 +833,7 @@ __int64 angelscript_angelscript_source_231400(__int64 a1, __int64 a2,
     v9 = (unsigned int)v7;
     v10 = v56;
   }
-  GameRoutine_1a0ba50((__int64)v10, 0, v9);
+  memset_plt((__int64)v10, 0, v9);
   v53_.v54 = v10;
   DWORDn(v53_.v55, sizeof(v53_.v55) / 4 - 1) = v6 + 1;
   if (v6 <= 1) {
@@ -858,7 +858,7 @@ LABEL_11:
     v12 = v11;
     v13 = v7;
   }
-  GameRoutine_1a0ba50(v12, 0, v13);
+  memset_plt(v12, 0, v13);
 LABEL_16:
   v15 = *(_QWORD*)a3;
   if (*(_QWORD*)a3 != 0) {
@@ -1014,7 +1014,7 @@ LABEL_23:
               v38 = 8LL * v35;
               v39 = v36;
             }
-            GameRoutine_1a0ba50(v39, 0, v38);
+            memset_plt(v39, 0, v38);
           LABEL_85:
             v37 = *(_QWORD*)a3;
           LABEL_86:
@@ -1119,7 +1119,7 @@ LABEL_23:
         v48 = (__int64)&v45[(unsigned int)v53_.v55];
         v47 = 8LL * (v44 + ~(_DWORD)v53_.v55) + 8;
       LABEL_118:
-        GameRoutine_1a0ba50(v48, 0, v47);
+        memset_plt(v48, 0, v47);
       LABEL_119:
         v20 = v53_.v54;
       }

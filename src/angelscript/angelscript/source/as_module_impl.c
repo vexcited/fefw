@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameRoutine_260a40(PSEUDO_X8, __int64,
                                                    const char*);
 __attribute__((swiftcall)) void asCDataType_Format(PSEUDO_X8, __int64, __int64,
                                                    char);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_1c2180(__int64*, unsigned int);
 __int64 GameRoutine_25fba0(__int64 result, unsigned int*);
 __int64 asCAtomic_get(_QWORD);
@@ -22,7 +22,7 @@ __int64 asCScriptEngine_RemoveGlobalProperty(__int64 result, __int64);
 __int64 asCScriptFunction_ReleaseInternal(_DWORD*);
 __int64 asCString_Destroy_asCString(__int64 result);
 __int64 asCThreadManager_GetLocalData();
-bool GameRoutine_2606f0(__int64, const char*);
+bool GameHr_2606f0(__int64, const char*);
 bool asCDataType_IsReadOnly(__int64);
 extern char GameData_1a9f09e;
 unsigned int* GameRoutine_25fd90(unsigned int*, const char*);
@@ -133,7 +133,7 @@ __int64 asCModule_1dbf80(__int64 a1, __int64 a2)
     LABEL_27:
       v19 = asCGlobalProperty_GetAddressOfValue(v17);
       v20 = asCDataType_GetSizeOnStackDWords(v17 + 24);
-      GameRoutine_1a0ba50(v19, 0, 4LL * v20);
+      memset_plt(v19, 0, 4LL * v20);
       v12 = *(unsigned int*)(v14 + 464);
       v16 = *(_QWORD*)(v14 + 456);
       v21 = v18 + 1;
@@ -286,7 +286,7 @@ __int64 asCModule_1dceb0(__int64 a1, unsigned int a2, char a3)
   asCString_Destroy_asCString((__int64)v13);
   GameRoutine_25fd90((unsigned int*)(v8 + 32), " ");
   if ((a3 & 1) != 0 &&
-      GameRoutine_2606f0(*(_QWORD*)(v5 + 56), &GameData_1a9f09e)) {
+      GameHr_2606f0(*(_QWORD*)(v5 + 56), &GameData_1a9f09e)) {
     GameRoutine_260a40((void*)(v13), *(_QWORD*)(v5 + 56), "::");
     GameRoutine_25fee0((unsigned int*)(v8 + 32), v13);
     asCString_Destroy_asCString((__int64)v13);

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CastToObjectType(__int64 result);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 asCContext_PushCallState(__int64);
 __int64 asCDataType_GetSizeInMemoryBytes(unsigned int*);
 __int64 asCDataType_GetSizeOnStackDWords(__int64);
@@ -652,7 +652,7 @@ __int64 asCContext_1b87a0(__int64 a1)
           *(_DWORD*)(a1 + 56) = v5;
           v9 = v5;
         }
-        GameRoutine_1a0b950(v6, v8, 8LL * v9),
+        memcpy_plt(v6, v8, 8LL * v9),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v16 = COERCE_AS(__typeof__(v16),
@@ -693,7 +693,7 @@ LABEL_23:
           *(_DWORD*)(a1 + 56) = v12;
           v15 = v12;
         }
-        GameRoutine_1a0b950(v13, v14, 8LL * v15),
+        memcpy_plt(v13, v14, 8LL * v15),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v16 = COERCE_AS(__typeof__(v16),

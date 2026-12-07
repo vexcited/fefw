@@ -8,7 +8,7 @@ __int64 asCString_Format(void*, const char*, ...);
 __int64 asCString_asCString_25f460(__int64 result);
 __int64 asCThreadCriticalSection_Enter(__int64);
 __int64 asCThreadCriticalSection_Leave(__int64);
-bool GameRoutine_2606c0(__int64, const char*);
+bool GameHr_2606c0(__int64, const char*);
 __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1);
 
 __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1)
@@ -65,7 +65,7 @@ __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1)
           **(_QWORD**)a1 + 56LL))((void*)*(_QWORD**)a1, "", 0, 0, 2,
                                   *(_DWORD*)v17 < 0xC ? (const char*)&v17[1]
                                                       : (const char*)v17[1]);
-      if (GameRoutine_2606c0(v12, "$func")) {
+      if (GameHr_2606c0(v12, "$func")) {
         v4 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)v7 + 104LL))(v7);
         v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v7 + 32LL))(v7);
         asCString_Format(&v17,
@@ -74,7 +74,7 @@ __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1)
                          v4, v5);
       }
       else {
-        if (!GameRoutine_2606c0(v12, "$obj")) {
+        if (!GameHr_2606c0(v12, "$obj")) {
           goto LABEL_5;
         }
         v15 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)v7 + 48LL))(v7);
