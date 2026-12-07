@@ -9,16 +9,16 @@ _QWORD* TroopUnitList_Destructor_alt1(_QWORD* result) __asm__(
     "TroopUnitList_Destructor");
 __int64 TroopUnitList_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "TroopUnitList_DeletingDestructor");
-__int64 GameRoutine_6c2b50(_QWORD);
-__int64 GameRoutine_6c3470(_QWORD, _QWORD);
-__int64 GameRoutine_6d7010(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_6c2b50(_QWORD);
+__int64 GameHr_6c3470(_QWORD, _QWORD);
+__int64 GameHr_6d7010(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_Destroy_Unit(_QWORD);
-char* GameRoutine_9964e0(char**, __int64);
+char* game_gmap_9964e0(char**, __int64);
 extern __int64 (*game_gmap_TroopUnit_vtable[])();
 __int64 game_gmap_TroopUnitList_CreateReinforce_lambda0_Invoke(__int64 a1,
                                                                __int64* a2);
-__int64 GameRoutine_6c6da0(__int64);
-__int64 GameRoutine_995da0(_QWORD*, __int64, int);
+__int64 GameHr_6c6da0(__int64);
+__int64 GameHr_995da0(_QWORD*, __int64, int);
 __int64 Impl_13261c0(__int64);
 __int64 Troop_133e6e0(__int64);
 __int64 Unit_6ca760(__int64, _WORD*);
@@ -185,7 +185,7 @@ bool TroopUnitList_995fc0(__int64 a1)
       if ((v12 & 0x10000000) == 0) {
         *(_DWORD*)(v6 + 416) = v12 | 0x10000000;
         game_6c51e0(v6);
-        GameRoutine_6c6da0(v6);
+        GameHr_6c6da0(v6);
         game_6c6ec0(v6);
         *(_DWORD*)(v6 + 416) &= ~0x10000000u;
       }
@@ -207,16 +207,16 @@ __int64 game_gmap_TroopUnitList_CreateReinforce_lambda0_Invoke(__int64 a1,
 
   v2 = *a2;
   v3 = *(_QWORD*)(a1 + 8);
-  GameRoutine_6c2b50(v9);
+  GameHr_6c2b50(v9);
   v5 = *(unsigned int*)(a1 + 16);
   v9[0] = game_gmap_TroopUnit_vtable;
-  GameRoutine_6d7010(v9, v2, v5);
+  GameHr_6d7010(v9, v2, v5);
   v6 = *(_QWORD**)(v3 + 16);
   if ((unsigned __int64)v6 >= *(_QWORD*)(v3 + 24)) {
-    v7 = GameRoutine_9964e0((char**)(v3 + 8), (__int64)v9);
+    v7 = game_gmap_9964e0((char**)(v3 + 8), (__int64)v9);
   }
   else {
-    GameRoutine_6c3470(*(_QWORD*)(v3 + 16), v9);
+    GameHr_6c3470(*(_QWORD*)(v3 + 16), v9);
     *v6 = game_gmap_TroopUnit_vtable;
     v7 = (char*)(v6 + 278);
   }
@@ -293,7 +293,7 @@ __int64 game_gmap_TroopUnitList_CreateReinforce(__int64 result, __int64 a2,
   v12 = *(_QWORD*)(v4 + 568);
   *(_DWORD*)(v4 + 80) = v7;
   if (1884841763 * (unsigned int)((unsigned __int64)(v11 - v12) >> 4) == 0) {
-    result = GameRoutine_995da0((_QWORD*)(v4 + 560), *(_QWORD*)(v4 + 96), v7);
+    result = GameHr_995da0((_QWORD*)(v4 + 560), *(_QWORD*)(v4 + 96), v7);
     v14 = *(_QWORD*)(v4 + 96);
     v15 = *(unsigned int*)(v4 + 80);
     v16 = *(__int64 (****)(_QWORD))(v4 + 616);

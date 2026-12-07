@@ -4,16 +4,16 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1993840(__int64);
+_QWORD* gfxa_1993840(__int64);
 _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 _QWORD* PrimitiveDrawManager_1994180(_QWORD* result);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
-__int64 GameRoutine_1130770(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_13412c0(_QWORD, _QWORD, float);
-__int64 GameRoutine_14d2480();
-__int64 GameRoutine_1523f30();
-__int64 GameRoutine_718280(void);
-__int64 GameRoutine_ae0560(void);
+__int64 GameHr_14d2480();
+__int64 GameHr_1523f30();
+__int64 GameHr_718280(void);
+__int64 GameHr_ae0560(void);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 Troop_133e8b0(__int64 result);
@@ -36,7 +36,7 @@ __int64 game_gmap_1523f70();
 __int64 game_gmap_1524170();
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_14a1520(_QWORD*, char);
+__n128 GameHr_14a1520(_QWORD*, char);
 __n64 game_gmap_1540e50(__int64**, __int128*, __int64*, __int128*, float, float,
                         float);
 char* Impl_1327e40(__int64);
@@ -207,7 +207,7 @@ extern int GameData_2253440;
 float Camera_1315570(__int64);
 float math_Vec3_Angle(float32x4_t*, float32x4_t*);
 float powf(float, float);
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
+float32x4_t* gfxa_1994460(float32x4_t* result);
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void game_gmap_133f780_alt1(__int64 a1, _DWORD* a2,
@@ -220,15 +220,15 @@ __int64 game_gmap_1522780(__int64 a1);
 unsigned int* game_gmap_1541180(unsigned int* result, unsigned int* a2,
                                 __int128* a3, __int64 a4, __int64 a5,
                                 __int64 a6, float a7);
-__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameRoutine_14a1520");
+__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameHr_14a1520");
 __int64 UnitActor_81a540_alt1(__int64, unsigned int,
                               __int64) __asm__("UnitActor_81a540");
 __int64 game_gmap_133f780(__int64 result, _DWORD* a2, char a3);
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
 __int64 GameRoutine_13412c0_alt1(float32x4_t*, float32x4_t*,
                                  float) __asm__("GameRoutine_13412c0");
-__int64 GameRoutine_718280_alt1() __asm__("GameRoutine_718280");
-__int64 GameRoutine_ae0560_alt1() __asm__("GameRoutine_ae0560");
+__int64 GameRoutine_718280_alt1() __asm__("GameHr_718280");
+__int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 ProcInst_657850_alt1(__int64, __int64, __int64, char,
                              __int64) __asm__("ProcInst_657850");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -244,7 +244,7 @@ game_HashString32_alt2(const char* result) __asm__("game_HashString32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64
 GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameRoutine_1130770");
+                         __int64*) __asm__("GameHr_1130770");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -791,7 +791,7 @@ __int64 game_gmap_14d1e10(__int64 result)
         GameData_2251a20 = 0;
         GameData_2251a28 = 19;
         GameData_22519b0 = 0;
-        GameData_22519b8 = (__int64)GameRoutine_14d2480;
+        GameData_22519b8 = (__int64)GameHr_14d2480;
         GameData_22518f0 = 0;
         GameData_22518f8 = (__int64)game_80a680_ptr[0];
         GameData_2251968 = 13;
@@ -953,7 +953,7 @@ __int64 game_gmap_1522780(__int64 a1)
       __cxa_guard_acquire_alt2((__int64)&GameData_2253450) != 0) {
     GameData_22532d0 = 13;
     GameData_22532d8 = 0;
-    GameData_22532e0 = (__int64)GameRoutine_1523f30;
+    GameData_22532e0 = (__int64)GameHr_1523f30;
     GameData_2253350 = 13;
     GameData_22533d0 = 13;
     GameData_22532e8 = 0;
@@ -1562,12 +1562,12 @@ LABEL_92:
     return result;
   }
 LABEL_50:
-  GameRoutine_1993840(***(_QWORD***)v10);
+  gfxa_1993840(***(_QWORD***)v10);
   v38 = **(_QWORD****)v10;
   v39 = Impl_1327e40((__int64)a2);
   v40 = strlen(v39);
   v41 = (float32x4_t**)PrimitiveDrawManager_19935e0(*v38, (__int64)v39, v40, 0);
-  GameRoutine_1994460(*v41);
+  gfxa_1994460(*v41);
   v47 = GameData_2130e00;
   if (v37) {
     v48 = 48;

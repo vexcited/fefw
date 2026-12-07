@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1317f10(_QWORD, _QWORD);
+__int64 game_gmap_1317f10(_QWORD, _QWORD);
 __int64 GameRoutine_81a540(_QWORD, _QWORD, _QWORD);
 __int64 Impl_13261c0(_QWORD);
 extern __int64 GameData_21c96e8;
@@ -15,11 +15,11 @@ void game_gmap_ProcGmapFort_ResetTimeScale_closure_Invoke(__int64 a1,
 __int64 game_gmap_ProcGmapFort_WaitFade_closure_Invoke(__int64 result,
                                                        __int64 a2);
 __int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("GameRoutine_1317f10");
+                                 float32x4_t*) __asm__("game_gmap_1317f10");
 __int64 TroopMgr_1347860();
 __int64 game_gmap_SpotMgr_EachSpotAttachment(char, __int64);
 extern __int64 (*GameData_204c648[])();
-float GameRoutine_135bea0();
+float GameHr_135bea0();
 _QWORD* game_gmap_ProcGmapFort_TryFocus(__int64 a1);
 void game_gmap_ProcGmapFort_WaitMotion_closure_Invoke(__int64 a1, __int64* a2);
 __int64 UnitActor_81a540(__int64, unsigned int, __int64);
@@ -129,7 +129,7 @@ __int64 game_gmap_ProcGmapFort_TryFocus_closure_Invoke(__int64 result,
           if (v8 != 0 && *(_BYTE*)(v8 + 32) == 1) {
             *(_DWORD*)(v3 + 152) = 2;
             result =
-                GameRoutine_1317f10(*(_QWORD*)(GameData_21f1658 + 16), v2 + 32);
+                game_gmap_1317f10(*(_QWORD*)(GameData_21f1658 + 16), v2 + 32);
             **(_BYTE**)(v4 + 16) = 1;
             return result;
           }
@@ -179,7 +179,7 @@ void game_gmap_ProcGmapFort_WaitMotion_closure_Invoke(__int64 a1, __int64* a2)
     v4 = *(_DWORD*)(*(_QWORD*)(v3 + 72) + 120LL);
     if (v4 == 2017201876 || v4 == -1193575777) {
       ++**(_DWORD**)(a1 + 8);
-      v6 = GameRoutine_135bea0();
+      v6 = GameHr_135bea0();
       v7 = *(_QWORD*)(v2 + 376);
       if (v7 != 0) {
         *(float*)(*(_QWORD*)(v7 + 304) + 12LL) = v6;

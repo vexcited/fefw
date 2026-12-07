@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1314ec0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1317f10(_QWORD, _QWORD);
-__int64 GameRoutine_15255d0(__int64);
-__int64 GameRoutine_17b8f40(_QWORD, _QWORD);
+__int64 Camera_1314ec0(_QWORD, _QWORD, _QWORD);
+__int64 game_gmap_1317f10(_QWORD, _QWORD);
+__int64 GameHr_15255d0(__int64);
+__int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 GameRoutine_7fa250(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8c4be0(_QWORD);
+__int64 GameHr_8c4be0(_QWORD);
 __int64 GmapSituation_14dbd80(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1567000(_QWORD, _QWORD);
@@ -35,8 +35,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 BonusExpList_7ffb30(_QWORD);
-__int64 GameRoutine_7dbc20(_QWORD, _QWORD);
-__int64 GameRoutine_867df0(void);
+__int64 GameHr_7dbc20(_QWORD, _QWORD);
+__int64 GameHr_867df0(void);
 __int64 TelopParts_17cc7d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
@@ -66,14 +66,14 @@ __int64 game_gmap_anonymous_ProcGmapCycleExp_CalcExp_closure_Invoke_alt1(
     __int64 a1, __int64* a2) __asm__("game_gmap_anonymous_ProcGmapCycleExp_"
                                      "CalcExp_closure_Invoke");
 __int64 GameHr_7fa250(__int64, __int64*, __int64);
-__int64 GameRoutine_8c4be0_alt1(__int64 result) __asm__("GameRoutine_8c4be0");
+__int64 GameRoutine_8c4be0_alt1(__int64 result) __asm__("GameHr_8c4be0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcGmapCycleExp_152f200(__int64 a1);
 __int64 BonusExpList_7ffb30_alt1(__int64) __asm__("BonusExpList_7ffb30");
 __int64 GameRoutine_7dbc20_alt1(unsigned __int64,
-                                int) __asm__("GameRoutine_7dbc20");
+                                int) __asm__("GameHr_7dbc20");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -186,7 +186,7 @@ __int64 ProcGmapCycleExp_152ef30(__int64 a1)
   v2 = game_VariableManager_SetFlag(v9, 1);
   result = GmapSituation_14dbd80(v2);
   if ((result & 1) != 0) {
-    result = GameRoutine_15255d0(a1);
+    result = GameHr_15255d0(a1);
     *(_BYTE*)(a1 + 252) = 1;
   }
   else {
@@ -212,7 +212,7 @@ __int64 ProcGmapCycleExp_152f160()
   } v1_;
   _BYTE v2[200];
 
-  GameRoutine_867df0();
+  GameHr_867df0();
   if (GameData_2241720 != 0) {
     TelopParts_17cc7d0(GameData_2241720, "MID_Sys_InfoTelop_GainCycleExp", 0, 0,
                        0, 0);
@@ -457,7 +457,7 @@ __int64 ProcGmapCycleExp_152f570()
   v0 = *(_QWORD*)(*GameData_212d728[0] + 8);
   LayoutAccessor_155e830(*(_QWORD*)(v0 + 16), 0);
   if (game_hub_ProgressEventView_instance_ != 0) {
-    GameRoutine_17b8f40(game_hub_ProgressEventView_instance_, 1);
+    GameHr_17b8f40(game_hub_ProgressEventView_instance_, 1);
   }
   result = game_gameui_Footer_instance_;
   v2 = *(_DWORD*)(v0 + 5856) & 0xFFFEFFFF;
@@ -476,9 +476,9 @@ __int64 ProcGmapCycleExp_152f5f0(__int64 a1)
 
   v1 = game_gmap_SpotMgr_GetCurrentSpot(a1);
   if (v1 != 0) {
-    GameRoutine_1317f10(*(_QWORD*)(GameData_21f1658 + 16), v1 + 32);
+    game_gmap_1317f10(*(_QWORD*)(GameData_21f1658 + 16), v1 + 32);
   }
-  return GameRoutine_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
+  return Camera_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
                              *(_QWORD*)(GameData_21f1658 + 16) + 80LL, 0);
 }
 
@@ -490,8 +490,8 @@ __int64 ProcGmapCycleExp_152f660(__int64 result)
   v1 = *(_QWORD*)(result + 232);
   if (v1 != 0) {
     v2 = GameData_212d708;
-    GameRoutine_1317f10(*(_QWORD*)(*GameData_212d708 + 16), v1 + 32);
-    return GameRoutine_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
+    game_gmap_1317f10(*(_QWORD*)(*GameData_212d708 + 16), v1 + 32);
+    return Camera_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
                                *(_QWORD*)(*v2 + 16) + 80LL, 0);
   }
   return result;

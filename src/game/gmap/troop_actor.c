@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 TroopActor_Unknown2(__int64 a1);
-__int64 GameRoutine_bd7f40(_QWORD, _QWORD);
+__int64 GameHr_bd7f40(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
@@ -37,8 +37,8 @@ __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void game_gmap_13408e0(PSEUDO_X8, __int64, double,
                                                   float);
 __int64 CharacterBuilder_1083e90(_QWORD, _QWORD);
-__int64 GameRoutine_100d7e0(_QWORD, float);
-__int64 GameRoutine_100e280(__int64, __int64, float);
+__int64 game_map_100d7e0(_QWORD, float);
+__int64 InfoCursorBottomImpl_100e280(__int64, __int64, float);
 __int64 Impl_13261c0(_QWORD);
 __int64 InfoCursorBottomImpl_100de20(__int64);
 __int64 InfoCursorBottomImpl_100e5d0(__int64, int);
@@ -75,7 +75,7 @@ float Camera_1315570_alt1(__int64, double,
 __attribute__((swiftcall)) void TroopActor_Unknown4(PSEUDO_X8 x8_, __int64 a1,
                                                     double a3, long double a4);
 __int64 GameRoutine_bd7f40_alt1(__int64 result,
-                                char) __asm__("GameRoutine_bd7f40");
+                                char) __asm__("GameHr_bd7f40");
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
@@ -1343,7 +1343,7 @@ LABEL_182:
           }
           v160 = v98;
         }
-        GameRoutine_100e280(LANES128(a1[3]).n128_u64[0], v160 + 48,
+        InfoCursorBottomImpl_100e280(LANES128(a1[3]).n128_u64[0], v160 + 48,
                             *(float*)(LANES128(a1[3]).n128_u64[0] + 192));
       }
     }
@@ -1445,7 +1445,7 @@ LABEL_182:
     LABEL_234:
       *(_BYTE*)(v112 + 160) = v113 & 1;
       InfoCursorBottomImpl_100de20(v112);
-      GameRoutine_100d7e0(
+      game_map_100d7e0(
           LANES128(a1[3]).n128_u64[0],
           (float)(*(float*)(*(_QWORD*)v12 + 160LL) * 0x1.0aef000000000p+4) /
               0x1.f400000000000p+9);

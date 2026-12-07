@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1871990(_QWORD);
+__int64 GameHr_1871990(_QWORD);
 extern char GameData_2260e78;
 extern char GameData_226b31c;
 _QWORD* BlacksmithMenuItem_Unknown24(_QWORD* result);
@@ -22,7 +22,7 @@ _QWORD* BlacksmithMenuItem_Unknown24(_QWORD* result)
 
 __int64 BlacksmithMenuItem_Unknown25(__int64 a1)
 {
-  GameRoutine_1871990(*(_QWORD*)(a1 + 8));
+  GameHr_1871990(*(_QWORD*)(a1 + 8));
   return 9;
 }
 

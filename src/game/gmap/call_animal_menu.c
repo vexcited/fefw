@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);
@@ -22,7 +22,7 @@ bool game_gmap_CallAnimalMenu_SortAndFilter_lambda0_Invoke(__int64 a1,
                                                            __int64 a2);
 _QWORD* game_TransporterConst_List_Impl_EachData(_QWORD* result, __int64,
                                                  __int64);
-bool GameRoutine_19ef8e0(_QWORD*, _QWORD*);
+bool GameHr_19ef8e0(_QWORD*, _QWORD*);
 extern __int64* GameData_212d7f0[5];
 extern __int64* game_g_empty_item_ptr;
 bool game_gmap_CallAnimalMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
@@ -110,7 +110,7 @@ __int64 CallAnimalMenu_DeletingDestructor(_QWORD* a1)
   *a1 = GameData_21319f8[0] + 2;
   a1[22] = v2 + 149;
   a1[132] = v2 + 175;
-  GameRoutine_155e140(a1 + 133);
+  LayoutAccessor_155e140(a1 + 133);
   v3 = a1[145];
   if (v3 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -357,7 +357,7 @@ bool game_gmap_CallAnimalMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
       v37_.v37[1] = 0;
       v32_.v32[0] = &v36;
       v32_.v32[1] = 0;
-      return GameRoutine_19ef8e0(v37_.v37, v32_.v32);
+      return GameHr_19ef8e0(v37_.v37, v32_.v32);
     }
   }
   return false;

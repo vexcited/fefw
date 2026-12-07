@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_dbc1e0(_QWORD*, __int64);
+_QWORD* GameHr_dbc1e0(_QWORD*, __int64);
 
 __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
 
-__int64* GameRoutine_1328d60(__int64);
+__int64* GameHr_1328d60(__int64);
 
 __int64 GameHr_14a1390(__int64*, char);
 
@@ -15,9 +15,9 @@ __int64 GameHr_14a1520(__int64*, char);
 
 __int64 GameHr_14a7290(__int64*);
 
-__int64 GameRoutine_133e110(void);
+__int64 GameHr_133e110(void);
 
-__int64 GameRoutine_1545120(_QWORD, _QWORD);
+__int64 GameHr_1545120(_QWORD, _QWORD);
 
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 

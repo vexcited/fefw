@@ -16,15 +16,15 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                unsigned int, int, float, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-float32x4_t GameRoutine_a6c440(float32x4_t*, __int128*, float32x4_t*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*, __int128*, float32x4_t*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64 GameData_21c6978;
 extern __int64 GameData_21f1658;
 extern __int64 msg_MessageManager_instance_;
 float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_gmap_anonymous_1542880(__int64 a1);
 
@@ -188,7 +188,7 @@ __int64 game_gmap_anonymous_1542880(__int64 a1)
     v28[2] = v16;
     v28[3] = v17;
     v18 = COERCE_AS(__typeof__(v18),
-                    GameRoutine_a6c440(&v26, (__int128*)v29_.v29, v28)),
+                    llvm_libcxx_21_libcxx_include___vector_a6c440(&v26, (__int128*)v29_.v29, v28)),
     v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(__n128, "v0", "=w")),
     v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v2", "=w")),
@@ -282,7 +282,7 @@ LABEL_22:
   v29_.v29[3] = 0xFFFF0006FFFF0005LL;
   v29_.v41 = 8;
   *(_QWORD*)&v29_.v30 = 0xFFFF0008FFFF0007LL;
-  v22 = GameRoutine_a4dbe0(msg_MessageManager_instance_, v21, 0, &v29_.v29[0]),
+  v22 = task_a4dbe0(msg_MessageManager_instance_, v21, 0, &v29_.v29[0]),
   v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v2", "=w")),
@@ -303,7 +303,7 @@ LABEL_22:
     v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(__n128, "v2", "=w")),
     v17 = COERCE_AS(__typeof__(v17), PSEUDO_REGISTER(__n128, "v3", "=w"));
     if (v24 != 0) {
-      GameRoutine_156c5d0(v24, v23, 0),
+      game_156c5d0(v24, v23, 0),
           v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v2", "=w")),

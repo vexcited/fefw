@@ -16,7 +16,7 @@ __int64 TalkEventMenuItem_Unknown70(__int64 a1);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 TalkOtherClanMenuItem_14cfb10(__int64, __int64);
 extern __int64 GameData_2131860;
-void GameRoutine_1526260(__int64, __int64);
+void GameHr_1526260(__int64, __int64);
 __int64 TalkEventMenuItem_Unknown25(__int64 a1);
 
 __int64 TalkEventMenuItem_Unknown55(_QWORD* a1)
@@ -61,7 +61,7 @@ __int64 TalkEventMenuItem_Unknown25(__int64 a1)
 
   v2 = (__int64*)GameData_2131860;
   if (*(_QWORD*)GameData_2131860 != 0) {
-    GameRoutine_1526260(*(_QWORD*)GameData_2131860, *(_QWORD*)(a1 + 88));
+    GameHr_1526260(*(_QWORD*)GameData_2131860, *(_QWORD*)(a1 + 88));
     v3 = *v2;
     if (*v2 != 0) {
       if (*(_QWORD*)(v3 + 224) != *(_QWORD*)(v3 + 216)) {

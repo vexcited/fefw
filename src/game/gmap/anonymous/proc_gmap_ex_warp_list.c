@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1567000(_QWORD, _QWORD);
+__int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 GameRoutine_167f810(__int64, int, __int64, __int64, int, __int64);
 __int64 GameRoutine_16dd280(void);
-__int64 GameRoutine_17b8f40(_QWORD, _QWORD);
+__int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d5d770(_QWORD, _QWORD);
-__int64 GameRoutine_dbced0(_QWORD, _QWORD);
+__int64 GameHr_d5d770(_QWORD, _QWORD);
+__int64 game_dbced0(_QWORD, _QWORD);
 __int64 GameRoutine_f2a950(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -59,7 +59,7 @@ _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
 __int64* ProcGmapWarpList_f2a950(__int64, __int64, __int64*, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 BasicMenu_16dd280(_QWORD*);
-__int64 GameRoutine_17b8f40_alt1(__int64, char) __asm__("GameRoutine_17b8f40");
+__int64 GameRoutine_17b8f40_alt1(__int64, char) __asm__("GameHr_17b8f40");
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1567000(__int64, char);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -67,10 +67,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 float GameRoutine_d5d770_alt1(__int64,
-                              unsigned __int8*) __asm__("GameRoutine_d5d770");
+                              unsigned __int8*) __asm__("GameHr_d5d770");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_167f810(__int64, int, char**, __int64, int, __int64);
-void GameRoutine_dbced0_alt1(__int64*, __int64) __asm__("GameRoutine_dbced0");
+void GameRoutine_dbced0_alt1(__int64*, __int64) __asm__("game_dbced0");
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

@@ -4,14 +4,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_1993840(__int64);
+__int64* gfxa_1993840(__int64);
 __int64* PrimitiveDrawManager_1994180(__int64* result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int128 GameData_1a83090;
 extern __int64* GameData_212c780;
 extern __int64 fw_memory_g_heap_manager_ptr;
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
+float32x4_t* gfxa_1994460(float32x4_t* result);
 void __attribute__((noreturn)) GameRoutine_12680d0();
 void __attribute__((noreturn)) GameRoutine_60a210();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -196,7 +196,7 @@ __int64* game_gmap_anonymous_168a340(__int64**** a1, _QWORD* a2, float a3)
   v4 = a1[1];
   v5 = a1;
   v7 = (*a1)[1];
-  GameRoutine_1993840(****a1);
+  gfxa_1993840(****a1);
   v8 = ***v3;
   *(_DWORD*)(v8 + 17328) = *((_DWORD*)v7 + 57);
   v9 = *(__int64****)v8;
@@ -208,7 +208,7 @@ __int64* game_gmap_anonymous_168a340(__int64**** a1, _QWORD* a2, float a3)
   v12 = *v11;
   v13 = *(float32x4_t**)v12;
   *(_DWORD*)(v12 + 17296) = 0;
-  GameRoutine_1994460(v13);
+  gfxa_1994460(v13);
   v15 = v4[48];
   v16 = a3;
   v4[49] = v15;

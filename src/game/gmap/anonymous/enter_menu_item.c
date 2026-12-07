@@ -4,8 +4,8 @@
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 EnterMenuItem_131e070(__int64 a1, __int64 a2);
-__int64 GameRoutine_d5d770(_QWORD, _QWORD);
-__int64 GameRoutine_dbced0(_QWORD, _QWORD);
+__int64 GameHr_d5d770(_QWORD, _QWORD);
+__int64 game_dbced0(_QWORD, _QWORD);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -27,8 +27,8 @@ extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) String_60a1d0(void);
 __int64 game_gmap_anonymous_EnterMenuItem_ACall_closure_Invoke();
 __int64 game_gmap_anonymous_EnterMenuItem_ACall_closure1_Invoke(__int64 a1);
-__int64 GameRoutine_1522300(_QWORD, _QWORD);
-__int64 GameRoutine_8ab560(_QWORD);
+__int64 game_gmap_1522300(_QWORD, _QWORD);
+__int64 GameHr_8ab560(_QWORD);
 __int64 game_gmap_SpotMgr_GetCurrentSpot(void);
 extern __int128 GameData_22532c0;
 extern __int64 GameData_22506e0;
@@ -46,9 +46,9 @@ game_VariableManager_SetFlag_alt1(__int64 result,
                                   int) __asm__("game_VariableManager_SetFlag");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 float GameRoutine_d5d770_alt1(__int64,
-                              unsigned __int8*) __asm__("GameRoutine_d5d770");
+                              unsigned __int8*) __asm__("GameHr_d5d770");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_dbced0_alt1(__int64*, __int64) __asm__("GameRoutine_dbced0");
+void GameRoutine_dbced0_alt1(__int64*, __int64) __asm__("game_dbced0");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -327,12 +327,12 @@ __int64 game_gmap_anonymous_EnterMenuItem_ACall_closure3_Invoke()
         GameData_22532c0 == 0) {
       v15 = *v5;
       if (v15 != game_gmap_SpotMgr_GetCurrentSpot()) {
-        GameRoutine_1522300(v14, v15);
+        game_gmap_1522300(v14, v15);
       }
     }
     return 4;
   }
-  GameRoutine_8ab560(4);
+  GameHr_8ab560(4);
   if (GameData_21c9600 != 0) {
     *(_DWORD*)(GameData_21c9600 + 152) = 7;
   }

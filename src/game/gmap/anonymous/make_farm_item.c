@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_715440(_QWORD);
+__int64 GameHr_715440(_QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 game_gmap_MakeFarmMenu_CreateBind(_QWORD, _QWORD);
 __int64 game_gmap_SpotAttachmentFarm_GetGrowthData(_QWORD);
@@ -190,7 +190,7 @@ __int64 MakeFarmItem_Unknown70(_WORD* a1, __int64 a2)
            ? (v9 = v8 == 0)
            : (v9 = true),
        v9)) {
-    v10 = GameRoutine_715440(v6);
+    v10 = GameHr_715440(v6);
     v11 = *(unsigned __int16*)(v7 + 56);
     if (*(_WORD*)(v7 + 56) != 0 &&
         (v12 = *(unsigned __int8**)(v7 + 64), v10 >= *v12)) {

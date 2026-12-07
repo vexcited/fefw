@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1657240(_QWORD* result);
+_QWORD* GmapSpotInfoSetterForGmap_1657240(_QWORD* result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_gmap_GmapSpotInfoSetter_vtable)();
@@ -11,9 +11,9 @@ const char* GmapSpotInfoSetterForList_Unknown8(__int64 a1, char a2);
 __int64 GmapSpotInfoSetterForList_DeletingDestructor(_QWORD* a1);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameRoutine_156bee0(__int64 result, __int64, __int64, __int64, char,
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char,
                             float, float);
-__int64 GameRoutine_165aa40(__int64 result, int, long double);
+__int64 game_gmap_165aa40(__int64 result, int, long double);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64, long double);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64, long double);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char,
@@ -28,7 +28,7 @@ __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-float32x4_t* GameRoutine_156c240(float32x4_t* result);
+float32x4_t* game_156c240(float32x4_t* result);
 __int64 GmapSpotInfoSetterForList_Unknown9(__int64 a1, __int64* a2, int a3);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -97,7 +97,7 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
     v7 = LANES128_OF(
              vmulq_f32(*(float32x4_t*)(v5 + 128), *(float32x4_t*)(v5 + 128)))
              .n128_u64[0];
-    GameRoutine_156bee0(
+    GameHr_156bee0(
         v5, (__int64)&v39, (__int64)&v38, (__int64)v40, 0,
         sqrtf((float)(*(float*)&v7 +
                       (float)(COERCE_FLOAT(*(_OWORD*)(v5 + 112)) *
@@ -150,7 +150,7 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
               v40[0] = 0;
               v39 = 0xFF7FFFFF7F7FFFFFLL;
               v38 = 0x7F7FFFFFFF7FFFFFLL;
-              GameRoutine_156bee0(
+              GameHr_156bee0(
                   v18, (__int64)&v39, (__int64)&v38, (__int64)v40, 0,
                   sqrtf((float)(*(float*)&v21 +
                                 (float)(*(float*)&v19 * *(float*)&v19)) +
@@ -287,7 +287,7 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
       } while (v11 != v12);
     }
     if (*(int*)(a1 + 32) >= 1) {
-      GameRoutine_165aa40(a1, 0, v10),
+      game_gmap_165aa40(a1, 0, v10),
           v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
   }
@@ -405,7 +405,7 @@ __int64 GmapSpotInfoSetterForList_Unknown9(__int64 a1, __int64* a2, int a3)
                 ui_LayoutAccessor_FindPane_alt1(v9, "Gauge01_L");
             LANES128(v20_.v20).n128_u64[1] =
                 ui_LayoutAccessor_FindPane_alt1(v9, "A_ItemL");
-            GameRoutine_156c240(&v20_.v20);
+            game_156c240(&v20_.v20);
           }
           if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -442,7 +442,7 @@ __int64 GmapSpotInfoSetterForList_Unknown9(__int64 a1, __int64* a2, int a3)
       LANES128(v20_.v20).n128_u64[1] = ui_LayoutAccessor_FindPane_alt1(v9, v16);
       BYTE1(v20_.v25) = 1;
       BYTE3(v20_.v25) = 1;
-      GameRoutine_156c240(&v20_.v20);
+      game_156c240(&v20_.v20);
       goto LABEL_20;
     }
   }
@@ -568,7 +568,7 @@ __int64 GmapSpotInfoSetterForList_DeletingDestructor(_QWORD* a1)
   v3 = a1 + 5;
   v4 = fw_memory_g_heap_manager_ptr;
   if (a1[5] != 0) {
-    GameRoutine_1657240(a1 + 5);
+    GmapSpotInfoSetterForGmap_1657240(a1 + 5);
     if (*v3 != 0) {
       v5 = 128;
       if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Util_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_212cf80[5];
@@ -74,7 +74,7 @@ LABEL_6:
   else {
     v8 = GameData_212ceb0;
   }
-  return GameRoutine_15823b0(v6, v8, 0, *(unsigned __int8*)(a1 + 82), 0);
+  return Util_15823b0(v6, v8, 0, *(unsigned __int8*)(a1 + 82), 0);
 }
 
 #pragma GCC visibility pop

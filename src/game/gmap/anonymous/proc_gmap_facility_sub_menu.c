@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_17b8e80(_QWORD, _QWORD);
-__int64 GameRoutine_17b8f40(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
+__int64 GameHr_1567000(_QWORD, _QWORD);
+__int64 GameHr_17b8e80(_QWORD, _QWORD);
+__int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_SubMenu_Unknown96(void);
 extern __int64 GameData_212c610;
@@ -55,10 +55,10 @@ __int64 ProcGmapFacilitySubMenu_Unknown96()
 
   game_menu_SubMenu_Unknown96();
   v0 = *(_QWORD*)(*GameData_212d728[0] + 8);
-  GameRoutine_155e830(*(_QWORD*)(v0 + 16), 1);
+  LayoutAccessor_155e830(*(_QWORD*)(v0 + 16), 1);
   result = game_hub_ProgressEventView_instance_;
   if (game_hub_ProgressEventView_instance_ != 0) {
-    result = GameRoutine_17b8e80(game_hub_ProgressEventView_instance_, 1);
+    result = GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);
   }
   *(_DWORD*)(v0 + 5856) |= 0x10000u;
   return result;
@@ -71,15 +71,15 @@ __int64 ProcGmapFacilitySubMenu_Unknown133()
   unsigned int v2;
 
   v0 = *(_QWORD*)(*GameData_212d728[0] + 8);
-  GameRoutine_155e830(*(_QWORD*)(v0 + 16), 0);
+  LayoutAccessor_155e830(*(_QWORD*)(v0 + 16), 0);
   if (game_hub_ProgressEventView_instance_ != 0) {
-    GameRoutine_17b8f40(game_hub_ProgressEventView_instance_, 1);
+    GameHr_17b8f40(game_hub_ProgressEventView_instance_, 1);
   }
   result = game_gameui_Footer_instance_;
   v2 = *(_DWORD*)(v0 + 5856) & 0xFFFEFFFF;
   *(_DWORD*)(v0 + 5856) = v2;
   if (result != 0) {
-    result = GameRoutine_1567000(result, 0);
+    result = GameHr_1567000(result, 0);
     v2 = *(_DWORD*)(v0 + 5856);
   }
   *(_DWORD*)(v0 + 5856) = v2 & 0xFFFDFFFF;

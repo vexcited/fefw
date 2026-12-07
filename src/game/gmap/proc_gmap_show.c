@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_133dba0(_QWORD, _QWORD);
 __int64 GameRoutine_1347b30(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17b8e80(_QWORD, _QWORD);
+__int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 TroopMgr_13485a0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -169,7 +169,7 @@ void ProcGmapShow_1536b50()
     v0 = *(_QWORD*)(*GameData_212d728[0] + 8);
     LayoutAccessor_155e830(*(_QWORD*)(v0 + 16), 1);
     if (game_hub_ProgressEventView_instance_ != 0) {
-      GameRoutine_17b8e80(game_hub_ProgressEventView_instance_, 1);
+      GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);
     }
     *(_DWORD*)(v0 + 5856) |= 0x10000u;
   }

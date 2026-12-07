@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1317f10(_QWORD, _QWORD);
+__int64 game_gmap_1317f10(_QWORD, _QWORD);
 __int64 GameRoutine_734a80(_QWORD, _QWORD);
 extern __int64 GameData_21f1628;
 extern __int64* GameData_212d708;
@@ -23,9 +23,9 @@ __int64* game_8224a0(unsigned __int8);
 __int64 Cursor_734a80(_QWORD, _QWORD);
 __int64 GameRoutine_112180(__int64, __int64);
 __int64 GameRoutine_112180_alt1(_QWORD, _QWORD) __asm__("GameRoutine_112180");
-__int64 GameRoutine_13176d0(__int64, long double, double, long double);
-__int64 GameRoutine_190240(__int64);
-__int64 GameRoutine_190240_alt1(_QWORD) __asm__("GameRoutine_190240");
+__int64 GameHr_13176d0(__int64, long double, double, long double);
+__int64 GameHr_190240(__int64);
+__int64 GameRoutine_190240_alt1(_QWORD) __asm__("GameHr_190240");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
@@ -91,13 +91,13 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4);
 __int64 Camera_1317820(__int64 a1);
 __int64 Cursor_734a80_alt1(__int64, __int64*) __asm__("Cursor_734a80");
 __int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("GameRoutine_1317f10");
+                                 float32x4_t*) __asm__("game_gmap_1317f10");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 Camera_1317300_alt1(_QWORD, long double) __asm__("Camera_1317300");
 __int64 Camera_1317820_alt1(_QWORD) __asm__("Camera_1317820");
-__int64 GameRoutine_13176d0_alt1(_QWORD) __asm__("GameRoutine_13176d0");
+__int64 GameRoutine_13176d0_alt1(_QWORD) __asm__("GameHr_13176d0");
 __int64 game_8224a0_alt1(_QWORD) __asm__("game_8224a0");
 __int64 gfx_render_b3aee0(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -2804,7 +2804,7 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4)
   v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
   v4 = *(float*)&a2;
   if (*(float*)&a2 == 0x0.0p+0f) {
-    result = GameRoutine_13176d0(a1, a2, a3, a4),
+    result = GameHr_13176d0(a1, a2, a3, a4),
     v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
     if (*(float*)(a1 + 952) != v4) {
       result = snd_fnd_WeakHandle_isValid((__int64*)(a1 + 896)),
@@ -2812,7 +2812,7 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4)
       if ((result & 1) != 0) {
         v18 = snd_fnd_WeakHandle_get(a1 + 896),
         v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
-        result = GameRoutine_190240(v18 + 144),
+        result = GameHr_190240(v18 + 144),
         v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
         if (result != 0) {
           result = strcmp(result, "SE_SYS_Zoom_Move"),
@@ -2963,7 +2963,7 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4)
     if (*(float*)(a1 + 952) != v4) {
       if ((snd_fnd_WeakHandle_isValid((__int64*)(a1 + 896)) & 1) == 0 ||
           (v32 = snd_fnd_WeakHandle_get(a1 + 896),
-           (v33 = GameRoutine_190240(v32 + 144)) == 0) ||
+           (v33 = GameHr_190240(v32 + 144)) == 0) ||
           (_DWORD)(result = strcmp(v33, "SE_SYS_Zoom_Move")) != 0) {
         if ((snd_fnd_WeakHandle_isValid((__int64*)(a1 + 896)) & 1) != 0) {
           snd_Fade_Fade_10c830_alt1((__int64)v38, 0x0.0p+0f),

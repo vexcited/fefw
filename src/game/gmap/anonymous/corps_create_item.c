@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Register(_QWORD);
 extern _UNKNOWN* GameData_21319e0;
@@ -94,7 +94,7 @@ __int64 CorpsCreateItem_Unknown25(_QWORD* a1)
   *(_QWORD*)(v4 + 184) = 0;
   *(_QWORD*)v4 = v7 + 16;
   *(_DWORD*)(v4 + 407) = 0;
-  GameRoutine_657850(v4, GameData_21319e0, "GmapCorpsMenu", 1, v3);
+  ProcInst_657850(v4, GameData_21319e0, "GmapCorpsMenu", 1, v3);
   return 9;
 }
 

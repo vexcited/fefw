@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1317f10(_QWORD, _QWORD);
+__int64 game_gmap_1317f10(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -24,7 +24,7 @@ extern __int64* GameData_2130df0[3];
 extern __int64* GameData_2130e00;
 float Cursor_Unknown2(__int64 a1);
 __int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("GameRoutine_1317f10");
+                                 float32x4_t*) __asm__("game_gmap_1317f10");
 extern __int64* GameData_212d708;
 extern __int64 GameData_21c96e8;
 extern __int64 GameData_21f1658;
@@ -179,7 +179,7 @@ LABEL_24:
   v23 = *v21;
 
 LABEL_25:
-  GameRoutine_1317f10(v3, v23 + 32);
+  game_gmap_1317f10(v3, v23 + 32);
   *(_DWORD*)(v3 + 120) = 0;
   *(_QWORD*)(v3 + 144) = 0x400000002LL;
   v38 = 1090519040;

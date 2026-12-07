@@ -14,7 +14,7 @@ extern __int64 (*GameData_202abf0[])();
 extern __int64 (*GameData_202ac70[])();
 extern __int64 (*GameData_202acf0[])();
 __int64 game_gmap_anonymous_DestroyHellGateItem_ACall(__int64 a1);
-__int64 GameRoutine_133f1d0(_QWORD);
+__int64 GameHr_133f1d0(_QWORD);
 extern __int64 GameData_21c96e8;
 __int64 DestroyHellGateItem_Unknown58();
 
@@ -201,7 +201,7 @@ LABEL_14:
       }
       ++v2;
     }
-    if ((GameRoutine_133f1d0(*v2) & 1) != 0) {
+    if ((GameHr_133f1d0(*v2) & 1) != 0) {
       v19 = v17[12];
       if (v19 == 0) {
         v15 = 1;

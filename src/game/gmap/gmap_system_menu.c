@@ -4,13 +4,13 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_158a7c0(unsigned __int8);
-__int64 GameRoutine_1840e20(__int64, __int64);
+__int64 GameHr_158a7c0(unsigned __int8);
+__int64 GameHr_1840e20(__int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-__n128 GameRoutine_1592690(__int64, _BYTE*, _BYTE*, char*);
+__n128 game_gameui_1592690(__int64, _BYTE*, _BYTE*, char*);
 __n128 std___1___shared_weak_count___release_weak();
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -25,7 +25,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void GameRoutine_1592690_alt1(__int64, _BYTE*, _BYTE*,
-                              char*) __asm__("GameRoutine_1592690");
+                              char*) __asm__("game_gameui_1592690");
 __int64 GmapSystemMenu_Unknown85(__int64 a1);
 
 __int64 GmapSystemMenu_Unknown85(__int64 a1)
@@ -76,8 +76,8 @@ __int64 GmapSystemMenu_Unknown85(__int64 a1)
       LABEL_16:
         v9 = *(_BYTE*)(v8 + 15);
       LABEL_19:
-        v10 = GameRoutine_158a7c0(v9);
-        GameRoutine_1840e20(v7, v10);
+        v10 = GameHr_158a7c0(v9);
+        GameHr_1840e20(v7, v10);
         result =
             ui_LayoutAccessor_SetPaneVisible((__int64)v3, (__int64)"N_Spot", 0);
       LABEL_20:

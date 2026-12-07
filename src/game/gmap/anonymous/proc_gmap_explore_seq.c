@@ -12,9 +12,9 @@ __int64 ProcGmapExploreSeq_Destructor_alt1(__int64 a1) __asm__(
     "ProcGmapExploreSeq_Destructor");
 __int64 ProcGmapExploreSeq_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcGmapExploreSeq_DeletingDestructor");
-__int64 GameRoutine_135c560(__int64, char);
-__int64 GameRoutine_1769a80(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9b11a0(_QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_135c560(__int64, char);
+__int64 game_telop_1769a80(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -40,7 +40,7 @@ __int64 game_8ae640(_QWORD, _QWORD, _QWORD);
 __int64 game_8aef60(_QWORD, _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
-__n128 GameRoutine_175b880(__int64, __n128 result);
+__n128 GameHr_175b880(__int64, __n128 result);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64 (*GameData_202ec28[])();
@@ -58,9 +58,9 @@ __int64 ProcGmapExploreSeq_135f2a0_alt1(__int64 result) __asm__(
     "ProcGmapExploreSeq_135f2a0");
 __n128 ProcGmapExploreSeq_135f500(__n128 a1);
 __int64 GameRoutine_1769a80_alt1(__int64, __int64**, int,
-                                 __int64) __asm__("GameRoutine_1769a80");
+                                 __int64) __asm__("game_telop_1769a80");
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
+                                int) __asm__("GameHr_9b11a0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -231,7 +231,7 @@ __int64 ProcGmapExploreSeq_135ece0(__int64 a1)
 
   v1 = *(_QWORD*)(a1 + 152);
   *(_QWORD*)(v1 + 40) = *(_QWORD*)(v1 + 32);
-  return GameRoutine_135c560(v1, 0);
+  return llvm_libcxx_21_libcxx_include___vector_135c560(v1, 0);
 }
 
 __int64 ProcGmapExploreSeq_135ed00(__int64 result)
@@ -690,7 +690,7 @@ __n128 ProcGmapExploreSeq_135f500(__n128 a1)
   if (GameData_2241720 != 0) {
     *(_BYTE*)(GameData_2241720 + 1688) = 1;
   }
-  return GameRoutine_175b880(*(_QWORD*)(*GameData_212d728[0] + 8) + 5800LL, a1);
+  return GameHr_175b880(*(_QWORD*)(*GameData_212d728[0] + 8) + 5800LL, a1);
 }
 
 __int64 ProcGmapExploreSeq_135f540(__int64 a1)
@@ -704,7 +704,7 @@ __int64 ProcGmapExploreSeq_135f540(__int64 a1)
   *(_QWORD*)(v1 + 64) = *(_QWORD*)(v1 + 56);
   *(_DWORD*)(v1 + 80) = 1;
   v3[0] = game_HashString(&GameData_1a8ac57);
-  return GameRoutine_9b11a0(&GameData_21f61c0, v3, 1);
+  return GameHr_9b11a0(&GameData_21f61c0, v3, 1);
 }
 
 void game_gmap_anonymous_ProcGmapExploreSeq_Initialize_closure_Invoke(

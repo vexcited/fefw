@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13261c0(_QWORD);
-__int64 GameRoutine_14d4a20(__int64, __int64);
-__int64 GameRoutine_14d4c90(__int64, __int64, int);
-__int64 GameRoutine_1536e70(_QWORD);
+__int64 GameHr_13261c0(_QWORD);
+__int64 SpotAttachmentBase_14d4a20(__int64, __int64);
+__int64 SpotAttachmentBase_14d4c90(__int64, __int64, int);
+__int64 game_gmap_1536e70(_QWORD);
 __int64 GameRoutine_70d7a0(_QWORD);
-__int64 GameRoutine_828800(_QWORD, _QWORD, _QWORD);
+__int64 GameVariable_828800(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_gmap_SpotAttachmentFarm_GetData(_QWORD);
@@ -517,7 +517,7 @@ __int64 SpotAttachmentFarm_Unknown11(__int64 result)
     result = game_HashString(v13);
     v12 = result;
     if (game_GameModeData_instance_ != 0) {
-      result = GameRoutine_828800(game_GameModeData_instance_ + 40, &v12, 1);
+      result = GameVariable_828800(game_GameModeData_instance_ + 40, &v12, 1);
     }
   }
   if ((*(_BYTE*)(v1 + 40) & 1) == 0) {
@@ -564,7 +564,7 @@ bool SpotAttachmentFarm_1516610(__int64 a1)
   _BOOL8 result;
   __int64 v3;
 
-  if ((GameRoutine_1536e70(1) & 1) == 0) {
+  if ((game_gmap_1536e70(1) & 1) == 0) {
     return false;
   }
   result = false;
@@ -576,9 +576,9 @@ bool SpotAttachmentFarm_1516610(__int64 a1)
                      *(_QWORD*)(a1 + 280)) &
                  1) != 0 ||
             *(_QWORD*)(a1 + 280) == 0 ||
-            (unsigned __int8)GameRoutine_13261c0(a1) == 14) &&
-           ((unsigned __int8)GameRoutine_13261c0(a1) == 10 ||
-            (unsigned __int8)GameRoutine_13261c0(a1) == 14);
+            (unsigned __int8)GameHr_13261c0(a1) == 14) &&
+           ((unsigned __int8)GameHr_13261c0(a1) == 10 ||
+            (unsigned __int8)GameHr_13261c0(a1) == 14);
   }
   return result;
 }
@@ -1184,7 +1184,7 @@ __int64 SpotAttachmentFarm_Unknown36(__int64 a1, __int64 a2)
   __int64 v17;
   __int64 v18;
 
-  result = GameRoutine_14d4a20(a1, a2);
+  result = SpotAttachmentBase_14d4a20(a1, a2);
   v5 = *(int*)(a2 + 20);
   v6 = *(_DWORD*)(a1 + 44);
   *(_DWORD*)(a2 + 20) = v5 + 1;
@@ -1308,7 +1308,7 @@ __int64 SpotAttachmentFarm_Unknown37(__int64 a1, __int64 a2, int a3)
   __int64 v83;
   __int64 v84;
 
-  result = GameRoutine_14d4c90(a1, a2, a3);
+  result = SpotAttachmentBase_14d4c90(a1, a2, a3);
   v7 = *(int*)(a2 + 20);
   *(_DWORD*)(a2 + 20) = v7 + 1;
   *(_DWORD*)(a1 + 44) = *(unsigned __int8*)(*(_QWORD*)(a2 + 8) + v7);

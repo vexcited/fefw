@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14d0010(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_14d0010(_QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
+__int64 GameHr_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TalkEventMenuItem_Unknown55(_QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -28,7 +28,7 @@ __int64 TalkOtherClanMenuItem_Unknown25(__int64 a1)
   __int64 v2;
   __int64 v3;
 
-  GameRoutine_155e830(*(_QWORD*)(a1 + 8) + 848LL, 0);
+  LayoutAccessor_155e830(*(_QWORD*)(a1 + 8) + 848LL, 0);
   v2 = *(_QWORD*)(a1 + 8);
   if (*(_QWORD*)(v2 + 152) != 0) {
     v3 = *(_QWORD*)(v2 + 152);
@@ -36,7 +36,7 @@ __int64 TalkOtherClanMenuItem_Unknown25(__int64 a1)
   else {
     v3 = *(_QWORD*)(a1 + 8);
   }
-  GameRoutine_14d0010(v3, *(_QWORD*)(a1 + 88), a1);
+  GameHr_14d0010(v3, *(_QWORD*)(a1 + 88), a1);
   return 10;
 }
 
@@ -134,7 +134,7 @@ LABEL_12:
   if (v13 != 0) {
     v13 = __dynamic_cast(v13, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  return GameRoutine_1840a20(v13, 0, a1[11], 6, 1);
+  return GameHr_1840a20(v13, 0, a1[11], 6, 1);
 }
 
 #pragma GCC visibility pop

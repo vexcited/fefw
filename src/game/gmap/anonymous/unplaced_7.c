@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19edd80(_QWORD*, int, char, char);
-__int64 GameRoutine_19ee0c0(__int64, int, char, char);
-__int64 GameRoutine_19ee9a0(_QWORD*, int, char);
+__int64 MenuInput_19edd80(_QWORD*, int, char, char);
+__int64 MenuInput_19ee0c0(__int64, int, char, char);
+__int64 MenuInput_19ee9a0(_QWORD*, int, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_21319e8[10];
 extern __int64 GameData_20702e8;
@@ -28,10 +28,10 @@ __int64 game_gmap_anonymous_1643860(_QWORD* a1, int a2, char a3, char a4)
   v9 = a3 & 1;
   v10 = a4 & 1;
   if (v8 != 0) {
-    return GameRoutine_19ee0c0((__int64)a1, a2, v9, v10);
+    return MenuInput_19ee0c0((__int64)a1, a2, v9, v10);
   }
   else {
-    return GameRoutine_19edd80(a1, a2, v9, v10);
+    return MenuInput_19edd80(a1, a2, v9, v10);
   }
 }
 
@@ -43,7 +43,7 @@ __int64 game_gmap_anonymous_1643900(_QWORD* a1, int a2, char a3)
     return 0;
   }
   else {
-    return GameRoutine_19ee9a0(a1, a2, a3 & 1);
+    return MenuInput_19ee9a0(a1, a2, a3 & 1);
   }
 }
 
@@ -64,10 +64,10 @@ __int64 game_gmap_anonymous_172cbe0(__int64 a1, int a2, char a3, char a4)
   v11 = a3 & 1;
   v12 = a4 & 1;
   if (v10 != 0) {
-    return GameRoutine_19ee0c0((__int64)v8, a2, v11, v12);
+    return MenuInput_19ee0c0((__int64)v8, a2, v11, v12);
   }
   else {
-    return GameRoutine_19edd80(v8, a2, v11, v12);
+    return MenuInput_19edd80(v8, a2, v11, v12);
   }
 }
 
@@ -85,7 +85,7 @@ __int64 game_gmap_anonymous_172cc80(__int64 a1, int a2, char a3)
     return 0;
   }
   else {
-    return GameRoutine_19ee9a0(v6, a2, a3 & 1);
+    return MenuInput_19ee9a0(v6, a2, a3 & 1);
   }
 }
 
@@ -101,10 +101,10 @@ __int64 game_gmap_anonymous_172cd20(_QWORD* a1, int a2, char a3, char a4)
   v9 = a3 & 1;
   v10 = a4 & 1;
   if (v8 != 0) {
-    return GameRoutine_19ee0c0((__int64)a1, a2, v9, v10);
+    return MenuInput_19ee0c0((__int64)a1, a2, v9, v10);
   }
   else {
-    return GameRoutine_19edd80(a1, a2, v9, v10);
+    return MenuInput_19edd80(a1, a2, v9, v10);
   }
 }
 
@@ -116,7 +116,7 @@ __int64 game_gmap_anonymous_172cdc0(_QWORD* a1, int a2, char a3)
     return 0;
   }
   else {
-    return GameRoutine_19ee9a0(a1, a2, a3 & 1);
+    return MenuInput_19ee9a0(a1, a2, a3 & 1);
   }
 }
 

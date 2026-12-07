@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13261c0(_QWORD);
+__int64 GameHr_13261c0(_QWORD);
 __int64 GameRoutine_135c2e0(void);
 __int64 GameRoutine_151a420();
 __int64 GameRoutine_8924a0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -42,9 +42,9 @@ extern _UNKNOWN GameData_1ab7f34;
 extern __int64 GameData_21c9ed0;
 bool SpotAttachmentExplore_15199c0(__int64 a1, __int64 a2);
 __int64 SpotAttachmentExplore_151a420();
-__int64 GameRoutine_1328d60(_QWORD);
-__int64 GameRoutine_8ae640(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8af240(_QWORD, _QWORD);
+__int64 GameHr_1328d60(_QWORD);
+__int64 game_8ae640(_QWORD, _QWORD, _QWORD);
+__int64 game_8af240(_QWORD, _QWORD);
 extern __int64 GameData_21f1618;
 extern __int64 GameData_2241720;
 extern __int64* GameData_212c998[148];
@@ -105,8 +105,8 @@ __int64 SpotAttachmentExplore_15197c0(_QWORD* a1, char a2)
   if ((a2 & 1) == 0) {
     return (*(__int64 (**)(_QWORD*, _QWORD))(*a1 + 88LL))(a1, 0);
   }
-  GameRoutine_8af240(v5, a1 + 6);
-  result = GameRoutine_8ae640(v5, 0, 0);
+  game_8af240(v5, a1 + 6);
+  result = game_8ae640(v5, 0, 0);
   if (v5[0] != 0) {
     v5[1] = v5[0];
     v4 = 128;
@@ -120,7 +120,7 @@ __int64 SpotAttachmentExplore_15197c0(_QWORD* a1, char a2)
     *(_BYTE*)(GameData_2241720 + 1688) = 1;
   }
   if (GameData_21f1618 != 0) {
-    return GameRoutine_1328d60(a1[4]);
+    return GameHr_1328d60(a1[4]);
   }
   return result;
 }

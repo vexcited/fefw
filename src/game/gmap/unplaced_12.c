@@ -17,7 +17,7 @@ __int64 CorpsManager_972290(__int64 result);
 
 __int64 GameHr_14a1520(__int64*, char);
 
-__int64 GameRoutine_ae4560(__int64 result);
+__int64 GameHr_ae4560(__int64 result);
 
 __int64 GmapCorpsMenu_172b6e0(__int64);
 
@@ -109,7 +109,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 
 extern __int64 game_GameModeData_instance_;
 
-float GameRoutine_135bea0();
+float GameHr_135bea0();
 
 float cosf(float);
 
@@ -151,7 +151,7 @@ __int64 game_gmap_172a580(__int64 a1, int a2);
 
 __int64 BasicMenuCursor_16de1f0(__int64*, int, int);
 
-__int64 GameRoutine_89aac0(_QWORD*, _QWORD*);
+__int64 GameHr_89aac0(_QWORD*, _QWORD*);
 
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 
@@ -683,7 +683,7 @@ __int64 game_gmap_13412c0(float32x4_t* a1, __int64 a2, float a3)
       v6 = (float)*(int*)(v7 + 32);
     }
   }
-  v8 = GameRoutine_135bea0();
+  v8 = GameHr_135bea0();
   v9 = LANES128(a1[23]).n128_u64[1];
   if (v9 != 0) {
     *(float*)(*(_QWORD*)(v9 + 304) + 12LL) =
@@ -1236,7 +1236,7 @@ __int64 game_gmap_16c3940(__int64 a1)
   UnitItem_6e8800((__int64)v19_.v19, (unsigned __int64*)&v21_.v21),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v9 = GameRoutine_89aac0(
+  v9 = GameHr_89aac0(
       *(_QWORD**)(*(_QWORD*)game_TransporterConst_List_instance__ptr[0] + 8LL),
       v19_.v19),
   v6 = COERCE_AS(__typeof__(v6),

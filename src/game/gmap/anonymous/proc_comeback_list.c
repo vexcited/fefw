@@ -58,7 +58,7 @@ extern __int64 (*GameData_20a2660[])();
 extern __int64 GameData_21ca060;
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
 void GameHr_1651c40(__int64, __int64);
-void GameRoutine_167fe20(__int64, __int64);
+void game_templates_167fe20(__int64, __int64);
 void GmapSpotInfoSetterForGmap_1657240(__int64*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -378,7 +378,7 @@ char* ProcComebackList_Unknown88(_QWORD* a1)
     v11 = 0;
   }
   if (GameData_225e7a0 != 0) {
-    GameRoutine_167fe20(GameData_225e7a0, v11);
+    game_templates_167fe20(GameData_225e7a0, v11);
   }
   LayoutAccessor_1560070((void*)(&v21_.v21), a1 + 106, "L_DispatchDetail");
   if (v21_.v22 != nullptr) {

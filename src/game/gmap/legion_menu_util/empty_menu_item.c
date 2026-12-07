@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 ui_LayoutAccessor_empty_;
@@ -50,7 +50,7 @@ __int64 EmptyMenuItem_Unknown55_16f1c50(__int64 a1)
   }
 
 LABEL_6:
-  GameRoutine_1562680(v6, "Menu_Off", 1.0);
+  GameHr_1562680(v6, "Menu_Off", 1.0);
   v7 = *(_QWORD*)(a1 + 56);
   if (v7 == 0) {
     goto LABEL_10;
@@ -68,7 +68,7 @@ LABEL_6:
     std___1___shared_weak_count___release_weak(v9);
     v11 = v14;
     if (v14 != nullptr) {
-      return GameRoutine_1562680(v11, "Info_Default", 1.0);
+      return GameHr_1562680(v11, "Info_Default", 1.0);
     }
     goto LABEL_10;
   }
@@ -76,7 +76,7 @@ LABEL_6:
   LABEL_10:
     v11 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1562680(v11, "Info_Default", 1.0);
+  return GameHr_1562680(v11, "Info_Default", 1.0);
 }
 
 #pragma GCC visibility pop

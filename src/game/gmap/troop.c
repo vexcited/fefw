@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_133f780(__int64 result, _DWORD*, char);
-__int64 GameRoutine_65f3d0(_QWORD, _QWORD);
-__int64 GameRoutine_65f710(_QWORD);
+__int64 GameHr_65f3d0(_QWORD, _QWORD);
+__int64 GameHr_65f710(_QWORD);
 __int64 GameRoutine_6e5dc0(_QWORD);
 __int64 GameRoutine_8680c0(void);
 __int64 GameRoutine_888970(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9011a0(_QWORD, _QWORD);
-__int64 GameRoutine_9962a0(_QWORD, _QWORD);
+__int64 GameHr_9011a0(_QWORD, _QWORD);
+__int64 GameHr_9962a0(_QWORD, _QWORD);
 __int64 GameSideStoryData_12b50c0(_QWORD, _QWORD);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 TroopMgr_996180(_QWORD, _QWORD);
@@ -43,7 +43,7 @@ __int64 game_gmap_Troop_TryChangeCorpsLeader_lambda0_Invoke(__int64 result,
                                                             __int64* a2);
 __int64 game_gmap_Troop_HasPerson_lambda0_Invoke(__int64 result, __int64 a2);
 void game_gmap_Troop_OnEnterGmap_lambda0_Invoke(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_9010a0(_QWORD* result);
+_QWORD* GameHr_9010a0(_QWORD* result);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 __attribute__((swiftcall)) void GameSituation_906320(PSEUDO_X8, __int64,
                                                      __int64*, __int64);
@@ -102,7 +102,7 @@ GameRoutine_888970_alt1(__int64* result, __int64, __int64,
                         unsigned __int64) __asm__("GameRoutine_888970");
 __int64 GameRoutine_6e5dc0_alt1(__int64) __asm__("GameRoutine_6e5dc0");
 __int64 GameRoutine_9962a0_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_9962a0");
+                                __int64*) __asm__("GameHr_9962a0");
 __int64 SpotMgr_132ffa0_alt1(unsigned int*) __asm__("SpotMgr_132ffa0");
 __int64 UnitActor_81ae00_alt1(__int64, float) __asm__("UnitActor_81ae00");
 __int64 UnitActor_81aee0_alt1(__int64, float) __asm__("UnitActor_81aee0");
@@ -111,7 +111,7 @@ __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 game_gmap_133f780(__int64 result, _DWORD*, char);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool game_8680c0();
-unsigned __int64 GameRoutine_65f710_alt1(__int64) __asm__("GameRoutine_65f710");
+unsigned __int64 GameRoutine_65f710_alt1(__int64) __asm__("GameHr_65f710");
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
 void __attribute__((noreturn))
@@ -120,7 +120,7 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 Troop_1343c40(__int64 a1, __int64 a2);
 __int64 GameRoutine_9011a0_alt1(_QWORD*,
-                                __int16*) __asm__("GameRoutine_9011a0");
+                                __int16*) __asm__("GameHr_9011a0");
 void GameRoutine_932c10_alt1(__int64*, _QWORD*) __asm__("GameRoutine_932c10");
 void GameSideStoryData_12b50c0_alt1(__int64, __int64*) __asm__(
     "GameSideStoryData_12b50c0");
@@ -131,8 +131,8 @@ GameSituation_906320_alt1(PSEUDO_X8, __int64,
                           __int64*) __asm__("GameSituation_906320");
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
 __int64 GameHr_14a1520(__int64*, char);
-__int64 GameRoutine_14a17c0(__int64*, long double);
-__int64 GameRoutine_ae0560();
+__int64 GameHr_14a17c0(__int64*, long double);
+__int64 GameHr_ae0560();
 __int64 Troop_133ed80(__int64 result, __int64);
 __int64 UnitActor_81a540(__int64, int, __int64);
 __int64 UnitActor_81cda0(__int64, __int128*, float);
@@ -796,7 +796,7 @@ __int64 Troop_1342210(__int64 a1, long double a2, long double a3)
         (*(_DWORD*)(a1 + 84) & 0x80000000) != 0 &&
         (*(_BYTE*)(game_GameModeData_instance_ + 92) & 2) == 0) {
       v4 = *(_QWORD*)(*(_QWORD*)a1 + 120LL);
-      if (v4 == GameRoutine_ae0560()) {
+      if (v4 == GameHr_ae0560()) {
         v5 = game_gmap_SpotMgr_GetCurrentSpot_alt1(),
         v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v28 = COERCE_AS(__typeof__(v28), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -875,7 +875,7 @@ __int64 Troop_1342210(__int64 a1, long double a2, long double a3)
                 COERCE_AS(__typeof__(v62), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v64 =
                 COERCE_AS(__typeof__(v64), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        GameRoutine_14a17c0((__int64*)(a1 + 656), v65_.v65),
+        GameHr_14a17c0((__int64*)(a1 + 656), v65_.v65),
             v14 =
                 COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v28 =
@@ -2419,7 +2419,7 @@ __int64 Troop_13433c0(__int64 a1, __int64 a2)
   v63 = *(int*)(a2 + 20);
   *(_DWORD*)(a2 + 20) = v63 + 1;
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v63) = HIBYTE(v62);
-  GameRoutine_65f3d0(a2, *(_QWORD*)(a1 + 552));
+  GameHr_65f3d0(a2, *(_QWORD*)(a1 + 552));
   TroopMgr_996180(a1 + 560, a2);
   TroopMgr_996180(a1 + 600, a2);
   v64 = ((__int64)*(__int16*)(a1 + 642) << 24) +
@@ -3820,7 +3820,7 @@ void game_gmap_Troop_GetAmong_lambda0_Invoke(__int64 a1, __int64* a2)
     GameSituation_906320_alt1((void*)(v29_.v29),
                               game_GameModeData_instance_ + 136, v28);
     if (v29_.v30 != 0 && v29_.v31 != 0) {
-      v13 = GameRoutine_9010a0(*(_QWORD**)(v29_.v31 + 88));
+      v13 = GameHr_9010a0(*(_QWORD**)(v29_.v31 + 88));
       if (v13 != nullptr && v13[3] == *(_QWORD*)(v3 + 552)) {
         v14 = *(__int64**)(a1 + 16);
         v16 = (__int64*)v14[1];

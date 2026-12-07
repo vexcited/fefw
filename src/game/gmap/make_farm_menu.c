@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);
@@ -30,7 +30,7 @@ __int64 MakeFarmMenu_DeletingDestructor(_QWORD* a1)
   *a1 = GameData_21319f8[0] + 2;
   a1[22] = v2 + 149;
   a1[132] = v2 + 175;
-  GameRoutine_155e140(a1 + 133);
+  LayoutAccessor_155e140(a1 + 133);
   v3 = a1[145];
   if (v3 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

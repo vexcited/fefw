@@ -4,13 +4,13 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_13261c0(_QWORD);
+__int64 GameHr_13261c0(_QWORD);
 extern _UNKNOWN GameData_1a925e2;
 extern _UNKNOWN* GameData_20a0e80;
 extern __int64 game_GameModeData_instance_;
 void* ProcDispatchMenu_Unknown67(__int64 a1);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_16f33e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_16f33e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212cf80[5];
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -23,7 +23,7 @@ game_gmap_anonymous_ProcDispatchMenu_AddItemList_closure0_Invoke(__int64 a1,
 __int64 game_gmap_anonymous_ProcDispatchMenu_SortAndFilter_closure_Invoke(
     __int64 a1, unsigned __int8** a2);
 __int64 GameRoutine_16f33e0_alt1(__int64, int, __int64,
-                                 int) __asm__("GameRoutine_16f33e0");
+                                 int) __asm__("GameHr_16f33e0");
 _QWORD* game_16f1350(_QWORD*, __int64, char);
 __int64 BasicMenu_16e1f40(__int64 result, __int64, __int64);
 bool LegionPool_9374e0(_QWORD*, __int64);
@@ -40,19 +40,19 @@ void BasicMenu_16e1f40_alt1(_QWORD*, __int64,
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
-__int64 GameRoutine_159b400(__int64, __int64, char);
+__int64 GameHr_159b400(__int64, __int64, char);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 Impl_13261c0(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_20a0798[])();
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20a0ea8[3];
 extern char** msg_MessageManager_empty_text__ptr;
 extern char GameData_1bf68f2;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void game_16f03e0(__int64*);
 void game_menu_PageTab_SetupImage(int*, __int64, __int64, int, unsigned int,
                                   unsigned int);
@@ -74,7 +74,7 @@ void* ProcDispatchMenu_Unknown67(__int64 a1)
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     return &GameData_1a925e2;
   }
-  v3 = GameRoutine_13261c0(v1) - 5;
+  v3 = GameHr_13261c0(v1) - 5;
   if (v3 > 4u) {
     return nullptr;
   }
@@ -151,7 +151,7 @@ void game_gmap_anonymous_ProcDispatchMenu_OnInit(__int64 a1)
       v21_.v24 = 0xFFFF0006FFFF0005LL;
       v21_.v37 = 8;
       v21_.v25 = (__int64**)0xFFFF0008FFFF0007LL;
-      v8 = GameRoutine_a4dbe0(v7, v6, 0, &v21_.v21);
+      v8 = task_a4dbe0(v7, v6, 0, &v21_.v21);
     }
     else {
       v8 = *msg_MessageManager_empty_text__ptr;
@@ -187,13 +187,13 @@ void game_gmap_anonymous_ProcDispatchMenu_OnInit(__int64 a1)
   v21_.v24 = 0xFFFF0006FFFF0005LL;
   v21_.v37 = 8;
   v21_.v25 = (__int64**)0xFFFF0008FFFF0007LL;
-  v11 = GameRoutine_a4dbe0(v10, v9, 0, &v21_.v21);
+  v11 = task_a4dbe0(v10, v9, 0, &v21_.v21);
   if (v11 != nullptr) {
     v12 = (__int64)v11;
     v13 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848),
                                         "L_MenuHeader/T_Txt");
     if (v13 != 0) {
-      GameRoutine_156c5d0(v13, v12, 0);
+      game_156c5d0(v13, v12, 0);
     }
   }
   LayoutAccessor_1560070((void*)(&v19_.v19), (__int64*)(a1 + 952),
@@ -231,7 +231,7 @@ LABEL_20:
   LOBYTE(v21_.v33) = 1;
   *(_QWORD*)((char*)&v21_.v33 + 4) = 36;
   BYTE12(v21_.v33) = 5;
-  GameRoutine_159b400((__int64)&v21_.v21, v16, *(_BYTE*)(a1 + 1072) != 1);
+  GameHr_159b400((__int64)&v21_.v21, v16, *(_BYTE*)(a1 + 1072) != 1);
   game_16f03e0((__int64*)&v21_.v21);
   if (((unsigned __int8)v21_.v25 & 1) != 0 && v21_.v27 != 0) {
     v17 = 128;
@@ -276,13 +276,13 @@ void ProcDispatchMenu_Unknown85(__int64 a1)
   else {
     v5 = GameData_20a0ef0[v4];
   }
-  v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0, &tag_);
+  v6 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0, &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
                                             (__int64)"T_Title");
     if (v8 != 0) {
-      GameRoutine_156c5d0(v8, v7, 0);
+      game_156c5d0(v8, v7, 0);
     }
   }
 }
@@ -509,7 +509,7 @@ _QWORD* game_gmap_anonymous_ProcDispatchMenu_AddItemList_closure_Invoke(
     v5 = result;
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         104, 16, 0);
-    GameRoutine_16f33e0(v6, (unsigned int)v2, v4[133], *(unsigned int*)v5[2]);
+    GameHr_16f33e0(v6, (unsigned int)v2, v4[133], *(unsigned int*)v5[2]);
     result = BasicMenuCursor_16e0c00(v4, v6);
     ++*(_DWORD*)v5[2];
   }

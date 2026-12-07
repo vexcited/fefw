@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1993840(__int64);
+_QWORD* gfxa_1993840(__int64);
 _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 __int64 GameHr_6c3470(__int64, __int64);
 __int64 Impl_13261c0(__int64);
@@ -24,7 +24,7 @@ extern __int64 GameData_21f1658;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 float Camera_1315570(__int64);
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
+float32x4_t* gfxa_1994460(float32x4_t* result);
 unsigned __int64 strlen(const char*);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_996680();
@@ -191,7 +191,7 @@ void game_gmap_1541940(_QWORD** a1, __int64 a2, float32x4_t* a3, __int128* a4)
     v14 = v49_.v50;
   }
   if (v14 != 0) {
-    GameRoutine_1993840(*(_QWORD*)**a1);
+    gfxa_1993840(*(_QWORD*)**a1);
     v15 = (_QWORD**)**a1;
     if ((v49_.v49 & 1) != 0) {
       v16 = v49_.v51;
@@ -202,7 +202,7 @@ void game_gmap_1541940(_QWORD** a1, __int64 a2, float32x4_t* a3, __int128* a4)
     v17 = strlen(v16);
     v18 =
         (float32x4_t**)PrimitiveDrawManager_19935e0(*v15, (__int64)v16, v17, 0);
-    GameRoutine_1994460(*v18);
+    gfxa_1994460(*v18);
     v19 = GameData_2130e00;
     if (*(_BYTE*)(a2 + 115) == 1) {
       v20 = (float*)(*GameData_2130e00 + 660);

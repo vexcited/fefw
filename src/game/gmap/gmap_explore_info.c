@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_135c560(_QWORD*, char);
+__int64 llvm_libcxx_21_libcxx_include___vector_135c560(_QWORD*, char);
 __int64 GameRoutine_135e360(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GmapExploreData_GetObtainedFirstFlagName(_QWORD);
@@ -255,7 +255,7 @@ void GmapExploreInfo_135d220(_QWORD* a1, __int64* a2, int a3)
   _QWORD* v23;
 
   v5 = a1;
-  GameRoutine_135c560(a1, 1);
+  llvm_libcxx_21_libcxx_include___vector_135c560(a1, 1);
   v6 = v5[4];
   v7 = v5[5];
   if (v6 != v7) {

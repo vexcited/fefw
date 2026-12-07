@@ -8,7 +8,7 @@ __int64 Camera_1315450(__int64 result);
 __int64 game_gmap_1317f10(float32x4_t*, float32x4_t*);
 __int64 game_gmap_1340560(__int64 result, char, __n128, long double);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-float32x4_t GameRoutine_a6c440(float32x4_t*, __int128*, float32x4_t*);
+float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*, __int128*, float32x4_t*);
 extern _UNKNOWN* GameData_212c188;
 extern __int64* GameData_212d708;
 extern __int64 GameData_212c638;
@@ -300,7 +300,7 @@ void game_gmap_1522f60(__int64 a1, __n128 a2, long double a3)
   v20[2] = v14;
   v20[3] = v15;
   LANES64(v16).n64_u64[0] = ({
-    float32x4_t r_ = GameRoutine_a6c440(v4 + 2, (__int128*)v21, v20);
+    float32x4_t r_ = llvm_libcxx_21_libcxx_include___vector_a6c440(v4 + 2, (__int128*)v21, v20);
 
     v17 = vgetq_lane_f32(r_, 2);
     LANES64_OF(r_).n64_u64[0];

@@ -5,9 +5,9 @@
 extern __int64* GameData_212d708;
 __int64 game_gmap_GmapUI_Impl_UpdateCorpsInfo_closure_Invoke(__int64 result,
                                                              __int64 a2);
-__int64 GameRoutine_1366260(_QWORD, _QWORD);
-__int64 GameRoutine_17bd780(_QWORD);
-__int64 GameRoutine_17be300(void);
+__int64 game_1366260(_QWORD, _QWORD);
+__int64 GameHr_17bd780(_QWORD);
+__int64 game_17be300(void);
 __int64 RenderTask_1369e30(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -33,19 +33,19 @@ extern int GameData_2265734;
 __int64 GmapUI_17bc0a0_alt1(_QWORD* a1) __asm__("GmapUI_17bc0a0");
 __int64 GameHr_1369e30(__int64, unsigned int);
 __int64 GameRoutine_1366260_alt1(const char*,
-                                 char) __asm__("GameRoutine_1366260");
-__int64 GameRoutine_17be300_alt1(__int64) __asm__("GameRoutine_17be300");
+                                 char) __asm__("game_1366260");
+__int64 GameRoutine_17be300_alt1(__int64) __asm__("game_17be300");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void GameRoutine_17bd780_alt1(__int64*) __asm__("GameRoutine_17bd780");
+void GameRoutine_17bd780_alt1(__int64*) __asm__("GameHr_17bd780");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapUI_17bc0a0(_QWORD* a1);
 __int64 GmapSpotNameManager_17bddb0(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-const char* GameRoutine_1366820(const char* result);
+const char* GameHr_1366820(const char* result);
 extern __int64 (*GameData_20d89b0[])();
 extern __int64 (*GameData_20d8a50[])();
 void GmapUI_Destructor(_QWORD* a1);
@@ -217,7 +217,7 @@ void GmapUI_Destructor(_QWORD* a1)
   for (j = GameData_21f1cb0; v11 != (int*)j; ++v11) {
     v13 = *v11;
     if (GameData_21f1dd8[v13] == 1) {
-      GameRoutine_1366820(GameData_1fa9470[v13]);
+      GameHr_1366820(GameData_1fa9470[v13]);
       GameData_21f1dd8[v13] = 0;
     }
   }

@@ -7,7 +7,7 @@ extern __int64 GameData_21c96e8;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_g_game_setting_ptr;
 extern __int64 game_script_hub_g_frame_counter;
-void GameRoutine_133f780(__int64, _DWORD*, char);
+void game_gmap_133f780(__int64, _DWORD*, char);
 void ProcGmapUpdateSpotViewSeq_Unknown2(__int64 a1);
 
 void ProcGmapUpdateSpotViewSeq_Unknown2(__int64 a1)
@@ -120,7 +120,7 @@ void ProcGmapUpdateSpotViewSeq_Unknown2(__int64 a1)
   v12 = *(_DWORD****)(v10 + 16);
   while (v11 != v12) {
     v13 = *v11++;
-    GameRoutine_133f780((__int64)v13, *v13, 0);
+    game_gmap_133f780((__int64)v13, *v13, 0);
   }
   v14 = *(float*)(game_script_hub_g_frame_counter + 160) + *(float*)(a1 + 152);
   *(float*)(a1 + 152) = v14;

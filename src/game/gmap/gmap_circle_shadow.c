@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1993840(__int64, __int64, __int64, __int64, __int64,
+_QWORD* gfxa_1993840(__int64, __int64, __int64, __int64, __int64,
                             __int64);
 _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 _QWORD* PrimitiveDrawManager_1994180(_QWORD* result);
@@ -10,7 +10,7 @@ extern __int128 GameData_1a82dd0;
 extern __int64* GameData_212c790;
 extern __int64 GameData_2241420;
 extern __int64 game_map_MapColorPalette_g_texture_archives;
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
+float32x4_t* gfxa_1994460(float32x4_t* result);
 _QWORD* GmapCircleShadow_Unknown4(__int64 a1, __int64 a2, __int64 a3,
                                   __int64 a4, __int64 a5, __int64 a6);
 
@@ -71,7 +71,7 @@ _QWORD* GmapCircleShadow_Unknown4(__int64 a1, __int64 a2, __int64 a3,
   __int64 v60;
   __int64 v61;
 
-  GameRoutine_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives,
+  gfxa_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives,
                       a2, a3, a4, a5, a6);
   v6 = **(__int64*****)game_map_MapColorPalette_g_texture_archives;
   *((_DWORD*)v6 + 4330) = 0;
@@ -94,7 +94,7 @@ _QWORD* GmapCircleShadow_Unknown4(__int64 a1, __int64 a2, __int64 a3,
   v15 = *v14;
   v16 = *(float32x4_t**)v15;
   *(_DWORD*)(v15 + 17296) = 0;
-  GameRoutine_1994460(v16);
+  gfxa_1994460(v16);
   v22 = *(_DWORD*)(GameData_2241420 + 584);
   if (v22 > *(_DWORD*)(GameData_2241420 + 576)) {
     v22 += 16;

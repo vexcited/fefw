@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_132b230(__int64, __int64);
+__int64 Spot_132b230(__int64, __int64);
 __int64 GameRoutine_132b480(__int64, __int64*, int);
 __int64 GameRoutine_876a40(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -207,7 +207,7 @@ __int64 Impl_Unknown7_1337600(__int64 result, __int64 a2)
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v6) = v5 >> 11;
   v7 = *(__int64**)(result + 48);
   for (i = *(__int64**)(result + 56); v7 != i;
-       result = GameRoutine_132b230(v10, a2)) {
+       result = Spot_132b230(v10, a2)) {
     v9 = *(int*)(a2 + 20);
     v10 = *v7++;
     v11 = *(_DWORD*)(v10 + 96);

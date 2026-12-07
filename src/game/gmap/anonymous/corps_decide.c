@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_172b500(__int64 result, char, char);
-__int64 GameRoutine_17871c0(_QWORD, _QWORD, _QWORD);
+__int64 game_gmap_GmapCorpsMenu_SetPoolTab(__int64 result, char, char);
+__int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1787b80(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -186,7 +186,7 @@ __int64 CorpsDecide_Unknown107(_QWORD* a1)
     (*(void (**)(_QWORD*))(v3 + 144))(v2);
     v4 = GameData_21319e8[0];
     v5 = __dynamic_cast(v2[110], GameData_21319e8[0], &GameData_20b3420, 0);
-    GameRoutine_17871c0(v5, 1, 1);
+    MultiMenuSequence_17871c0(v5, 1, 1);
     *(_BYTE*)(__dynamic_cast(v2[110], v4, &GameData_20b3420, 0) + 410) = 1;
   }
   return 0;
@@ -430,7 +430,7 @@ __int64 CorpsDecide_Unknown146(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20b3420, 0);
-  return GameRoutine_17871c0(v1, 1, 1);
+  return MultiMenuSequence_17871c0(v1, 1, 1);
 }
 
 __int64 CorpsDecide_Unknown149(__int64 a1)
@@ -439,7 +439,7 @@ __int64 CorpsDecide_Unknown149(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20b3420, 0);
-  return GameRoutine_172b500(v1, 0, 1);
+  return game_gmap_GmapCorpsMenu_SetPoolTab(v1, 0, 1);
 }
 
 __int64 CorpsDecide_Unknown150(__int64 a1)
@@ -448,7 +448,7 @@ __int64 CorpsDecide_Unknown150(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20b3420, 0);
-  return GameRoutine_172b500(v1, 1, 1);
+  return game_gmap_GmapCorpsMenu_SetPoolTab(v1, 1, 1);
 }
 
 __int64 CorpsDecide_Unknown157(__int64 a1)

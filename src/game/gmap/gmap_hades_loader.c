@@ -3,15 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1535b40();
-__int64 GameRoutine_1535b50();
-__int64 GameRoutine_1535c20();
-__int64 GameRoutine_1535cc0();
-__int64 GameRoutine_1535e90();
-__int64 GameRoutine_1535ec0();
-__int64 GameRoutine_1535ef0();
+__int64 game_gmap_1535b50();
+__int64 GameHr_1535c20();
+__int64 GameHr_1535cc0();
+__int64 GameHr_1535e90();
+__int64 game_gmap_1535ec0();
+__int64 GameHr_1535ef0();
 __int64 GameRoutine_1535f40();
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c73b90(_QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 HadesMaskLoader_c73b90(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -129,7 +129,7 @@ __int64 GmapHadesLoader_Unknown3(__int64 result)
     v3 = result;
     v4 = fw_memory_g_heap_manager_ptr;
     if (v2 != 0) {
-      GameRoutine_c73b90(v2);
+      HadesMaskLoader_c73b90(v2);
       v5 = 128;
       if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
         v5 = 56;
@@ -172,10 +172,10 @@ void GmapHadesLoader_1535820(__int64 a1, __int64 a2, char a3)
       GameData_2255750 = 0;
       GameData_2255758 = 0;
       GameData_2255728 = 0;
-      GameData_2255730 = (__int64)GameRoutine_1535b50;
+      GameData_2255730 = (__int64)game_gmap_1535b50;
       GameData_2255760 = 10;
       GameData_2255828 = 0;
-      GameData_2255830 = (__int64)GameRoutine_1535e90;
+      GameData_2255830 = (__int64)GameHr_1535e90;
       GameData_2255780 = 0;
       GameData_2255788 = 0;
       GameData_2255790 = 0;
@@ -201,9 +201,9 @@ void GmapHadesLoader_1535820(__int64 a1, __int64 a2, char a3)
       GameData_2255768 = 0;
       GameData_2255770 = (__int64)GameData_212c720;
       GameData_22557a8 = 0;
-      GameData_22557b0 = (__int64)GameRoutine_1535c20;
+      GameData_22557b0 = (__int64)GameHr_1535c20;
       GameData_22557e8 = 0;
-      GameData_22557f0 = (__int64)GameRoutine_1535cc0;
+      GameData_22557f0 = (__int64)GameHr_1535cc0;
       GameData_2255820 = 15;
       GameData_22558a0 = 13;
       GameData_22558e0 = 15;
@@ -237,12 +237,12 @@ void GmapHadesLoader_1535820(__int64 a1, __int64 a2, char a3)
       GameData_2255978 = 0;
       GameData_2255970 = 0;
       GameData_2255968 = 0;
-      GameData_22558f0 = (__int64)GameRoutine_1535ef0;
+      GameData_22558f0 = (__int64)GameHr_1535ef0;
       GameData_2255930 = (__int64)GameRoutine_1535f40;
       GameData_2255868 = 0;
       GameData_2255870 = (__int64)GameData_212d760[0];
       GameData_22558a8 = 0;
-      GameData_22558b0 = (__int64)GameRoutine_1535ec0;
+      GameData_22558b0 = (__int64)game_gmap_1535ec0;
       __cxa_guard_release(&GameData_22559a0);
     }
     v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -271,7 +271,7 @@ void GmapHadesLoader_1535820(__int64 a1, __int64 a2, char a3)
     game_ProcInst_Register();
     *(_BYTE*)(v5 + 152) = a3 & 1;
     *(_QWORD*)v5 = game_gmap_anonymous_ProcGmapHadesLoad_vtable;
-    GameRoutine_657850(v5, &GameData_22556e0, "ProcGmapHadesLoad", 1, a2);
+    ProcInst_657850(v5, &GameData_22556e0, "ProcGmapHadesLoad", 1, a2);
   }
 }
 

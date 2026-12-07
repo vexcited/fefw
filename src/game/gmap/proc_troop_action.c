@@ -12,7 +12,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcTroopAction_Destructor(__int64 a1);
 __int64 ProcTroopAction_DeletingDestructor(__int64 a1);
 __int64 GameRoutine_13412c0_alt1(_QWORD, _QWORD,
-                                 float) __asm__("GameRoutine_13412c0");
+                                 float) __asm__("game_gmap_13412c0");
 __int64 ProcTroopAction_14b5fe0_alt1(_QWORD, _QWORD,
                                      _QWORD) __asm__("ProcTroopAction_14b5fe0");
 __int64 TroopMgr_134c680(void);
@@ -57,7 +57,7 @@ extern __int64 GameData_21316c8;
 extern __int64 GameData_21c96e8;
 extern __int64 game_GameModeData_instance_;
 long double GameRoutine_752d30(_QWORD, _QWORD);
-void GameRoutine_13412c0(float32x4_t*, __int64, float);
+void game_gmap_13412c0(float32x4_t*, __int64, float);
 void __attribute__((noreturn)) GameRoutine_14b6540(void);
 void __attribute__((noreturn))
 GameRoutine_14b6540_alt1(_QWORD) __asm__("GameRoutine_14b6540");
@@ -82,7 +82,7 @@ unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
 __int64 ProcTroopAction_14b4f80(_QWORD* a1);
 __int64 GameRoutine_13412c0_alt2(float32x4_t*, float32x4_t*,
-                                 float) __asm__("GameRoutine_13412c0");
+                                 float) __asm__("game_gmap_13412c0");
 __int64 UnitActor_81a540_alt1(__int64, unsigned int,
                               __int64) __asm__("UnitActor_81a540");
 __int64
@@ -103,7 +103,7 @@ void ProcTroopAction_14b5200(__int64 a1, unsigned __int64** a2);
 void ProcTroopAction_14b5760(_QWORD* a1, float32x4_t*** a2);
 __int64 ProcTroopAction_14b5fe0(__int64 a1, __int64* a2, __int64** a3);
 __int64 GameRoutine_13412c0_alt3(float32x4_t*, __int64,
-                                 float) __asm__("GameRoutine_13412c0");
+                                 float) __asm__("game_gmap_13412c0");
 __int64 game_gmap_133dba0(__int64, char, long double, long double);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);

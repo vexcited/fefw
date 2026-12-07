@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13289e0(_QWORD);
+__int64 GameHr_13289e0(_QWORD);
 __int64 GameRoutine_1329500(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1332f00(_QWORD);
 __int64 SpotMgr_1333c60(void);
@@ -27,7 +27,7 @@ __int64 game_gmap_anonymous_ProcGmapOpenRouteSeq_BeginRouteOpen_closure_Invoke(
     __int64 result, __int64 a2);
 bool SpotMgr_1333c60_alt1() __asm__("SpotMgr_1333c60");
 bool SpotMgr_1333de0_alt1(__int64) __asm__("SpotMgr_1333de0");
-void GameRoutine_13289e0_alt1(float32x4_t*) __asm__("GameRoutine_13289e0");
+void GameRoutine_13289e0_alt1(float32x4_t*) __asm__("GameHr_13289e0");
 void SpotMgr_1332f00(__int64);
 void game_gmap_1329500(__int64, char*, char, char);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

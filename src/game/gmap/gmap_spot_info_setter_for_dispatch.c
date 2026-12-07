@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1657240(_QWORD* result);
+_QWORD* GmapSpotInfoSetterForGmap_1657240(_QWORD* result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_gmap_GmapSpotInfoSetter_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 GmapSpotInfoSetterForDispatch_DeletingDestructor(_QWORD* a1);
-_DWORD* GameRoutine_157b170(__int64*, __int64, char);
+_DWORD* GameHr_157b170(__int64*, __int64, char);
 __attribute__((swiftcall)) void game_gmap_165d4a0(PSEUDO_X8, __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_151b120(__int64);
+__int64 GameHr_151b120(__int64);
 __int64 Impl_13261c0(__int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 SpotAttachmentFort_151c7c0(float*, __int64*, __int64, __int64**);
@@ -27,7 +27,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* GameHr_6ed030(__int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_GmapExploreData_GetShowRareFlagName(__int64);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* GameData_212da30;
@@ -45,8 +45,8 @@ extern int GameData_1bebc40[];
 extern int GameData_22594e8;
 int __cxa_guard_acquire(__int64);
 unsigned int* game_de7fb0(__int64, unsigned int*);
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_156c910(__int64, const char*, int, ...);
+void game_156c5d0(__int64, __int64, char);
+void game_156c910(__int64, const char*, int, ...);
 void __attribute__((noreturn)) GameRoutine_151cd70();
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_6e5c60();
@@ -266,12 +266,12 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
   v143_.v161 = 8;
   v143_.v147 = -65529;
   v143_.v148 = -65528;
-  v8 = GameRoutine_a4dbe0(v6, v3, 0, &v143_.v143);
+  v8 = task_a4dbe0(v6, v3, 0, &v143_.v143);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Txt");
     if (v10 != 0) {
-      GameRoutine_156c5d0(v10, v9, 0);
+      game_156c5d0(v10, v9, 0);
     }
   }
   v11 = (unsigned __int8)Impl_13261c0(*(_QWORD*)(v1 + 24));
@@ -552,12 +552,12 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
           v143_.v161 = 8;
           v143_.v147 = -65529;
           v143_.v148 = -65528;
-          v49 = GameRoutine_a4dbe0(v48, "MID_Sys_Unknown", 0, &v143_.v143);
+          v49 = task_a4dbe0(v48, "MID_Sys_Unknown", 0, &v143_.v143);
           if (v49 != nullptr) {
           LABEL_85:
             v52 = ui_LayoutAccessor_FindTextBox(v40, (__int64)"T_Txt");
             if (v52 != 0) {
-              GameRoutine_156c5d0(v52, (__int64)v49, 0);
+              game_156c5d0(v52, (__int64)v49, 0);
             }
           }
         LABEL_87:
@@ -565,10 +565,10 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
           if (v53 != 0) {
             v54 = __dynamic_cast(v53, GameData_212d670[0], GameData_212d690, 0);
             if (v54 != 0) {
-              GameRoutine_156c910(v54, "%d", 1, v31);
+              game_156c910(v54, "%d", 1, v31);
             }
           }
-          GameRoutine_157b170(v41, v20, 0);
+          GameHr_157b170(v41, v20, 0);
           v1 = v138;
           ++v18;
         LABEL_19:
@@ -603,7 +603,7 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
     (*(void (**)(_QWORD))(**(_QWORD**)(v55 + 280) + 112LL))(
         *(_QWORD*)(v55 + 280));
   }
-  v56 = GameRoutine_151b120(*(_QWORD*)(v55 + 280));
+  v56 = GameHr_151b120(*(_QWORD*)(v55 + 280));
   v57 = *(__int64**)(v56 + 40);
   v58 = v56;
   v59 = *v57;
@@ -788,17 +788,17 @@ LABEL_129:
       v122 = (__int64)v121;
       v123 = ui_LayoutAccessor_FindTextBox(v107, (__int64)"T_Txt");
       if (v123 != 0) {
-        GameRoutine_156c5d0(v123, v122, 0);
+        game_156c5d0(v123, v122, 0);
       }
     }
     v124 = ui_LayoutAccessor_FindPane(v107, (__int64)"T_Num");
     if (v124 != 0) {
       v125 = __dynamic_cast(v124, GameData_212d670[0], GameData_212d690, 0);
       if (v125 != 0) {
-        GameRoutine_156c910(v125, "%d", 1, v117);
+        game_156c910(v125, "%d", 1, v117);
       }
     }
-    GameRoutine_157b170(v118, *(_QWORD*)(v62 + 8 * v103), 0);
+    GameHr_157b170(v118, *(_QWORD*)(v62 + 8 * v103), 0);
     v102 = v138;
   LABEL_131:
     if (++v103 != 9) {
@@ -861,7 +861,7 @@ __int64 GmapSpotInfoSetterForDispatch_DeletingDestructor(_QWORD* a1)
   v3 = a1 + 5;
   v4 = fw_memory_g_heap_manager_ptr;
   if (a1[5] != 0) {
-    GameRoutine_1657240(a1 + 5);
+    GmapSpotInfoSetterForGmap_1657240(a1 + 5);
     if (*v3 != 0) {
       v5 = 128;
       if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {

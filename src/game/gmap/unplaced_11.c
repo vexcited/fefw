@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_dbc1e0(_QWORD*, __int64);
+_QWORD* GameHr_dbc1e0(_QWORD*, __int64);
 
 __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
 
-__int64* GameRoutine_1328d60(__int64);
+__int64* GameHr_1328d60(__int64);
 
 __int64 GameHr_14a1390(__int64*, char);
 
@@ -15,9 +15,9 @@ __int64 GameHr_14a1520(__int64*, char);
 
 __int64 GameHr_14a7290(__int64*);
 
-__int64 GameRoutine_133e110(void);
+__int64 GameHr_133e110(void);
 
-__int64 GameRoutine_1545120(_QWORD, _QWORD);
+__int64 GameHr_1545120(_QWORD, _QWORD);
 
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 
@@ -100,9 +100,9 @@ __int64 game_gmap_14ca660();
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 
-__int64 GameRoutine_1326a40(__int64);
+__int64 GameHr_1326a40(__int64);
 
-__int64 GameRoutine_1a0a690(const char*, int);
+__int64 strchr_plt(const char*, int);
 
 __int64 Troop_133ed80(__int64 result, __int64);
 
@@ -551,7 +551,7 @@ LABEL_91:
     }
   }
   v51 = *(_QWORD*)v44;
-  v52 = GameRoutine_1326a40(*(_QWORD*)v44);
+  v52 = GameHr_1326a40(*(_QWORD*)v44);
   v53 = game_GameModeData_instance_;
   if (v52 == 0) {
     goto LABEL_108;
@@ -563,7 +563,7 @@ LABEL_91:
       goto LABEL_105;
     }
   LABEL_103:
-    v56 = GameRoutine_1a0a690(v55, 95);
+    v56 = strchr_plt(v55, 95);
     if (v56 != 0) {
       v55 = (const char*)(v56 + 1);
     }

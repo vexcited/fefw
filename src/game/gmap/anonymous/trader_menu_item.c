@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1334ec0(_QWORD);
-__int64 GameRoutine_133f460(_QWORD);
-__int64 GameRoutine_133f9e0(_QWORD, _QWORD);
-__int64 GameRoutine_14891b0(_QWORD);
-__int64 GameRoutine_1700aa0(_QWORD, _QWORD);
-__int64 GameRoutine_175b880(_QWORD);
-__int64 GameRoutine_18659c0(_QWORD, _QWORD);
-__int64 GameRoutine_828dc0(_QWORD, _QWORD, _QWORD);
+__int64 SpotMgr_1334ec0(_QWORD);
+__int64 GameHr_133f460(_QWORD);
+__int64 GameHr_133f9e0(_QWORD, _QWORD);
+__int64 game_14891b0(_QWORD);
+__int64 GameHr_1700aa0(_QWORD, _QWORD);
+__int64 GameHr_175b880(_QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_18659c0(_QWORD, _QWORD);
+__int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 SpotMgr_1333f20(_QWORD);
 __int64 game_HashString(__int64);
 extern _UNKNOWN GameData_1ae3518;
@@ -107,7 +107,7 @@ __int64 TraderMenuItem_Unknown24(_QWORD* a1)
     else {
       v20 = a1[1];
     }
-    GameRoutine_133f9e0(v12, v20);
+    GameHr_133f9e0(v12, v20);
     v21 = (__int64*)v12[3];
     v22 = (__int64*)v12[4];
     while (v21 != v22) {
@@ -165,7 +165,7 @@ __int64 TraderMenuItem_Unknown24(_QWORD* a1)
       else {
         v25 = a1[1];
       }
-      GameRoutine_133f9e0(v12, v25);
+      GameHr_133f9e0(v12, v25);
       v26 = (__int64*)v12[3];
       v27 = (__int64*)v12[4];
       while (v26 != v27) {
@@ -173,16 +173,16 @@ __int64 TraderMenuItem_Unknown24(_QWORD* a1)
         SpotMgr_1333f20(v28);
       }
     LABEL_28:
-      GameRoutine_1334ec0(v12);
-      GameRoutine_133f460(v12);
+      SpotMgr_1334ec0(v12);
+      GameHr_133f460(v12);
     }
   LABEL_29:
-    GameRoutine_175b880(*(_QWORD*)(*GameData_212d728[0] + 8) + 5800LL);
+    GameHr_175b880(*(_QWORD*)(*GameData_212d728[0] + 8) + 5800LL);
     v29[1] = &GameData_1ae3518;
     result = game_HashString((__int64)&GameData_1ae3518);
     v29[0] = result;
     if (game_GameModeData_instance_ != 0) {
-      result = GameRoutine_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48),
+      result = GameVariable_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48),
                                   v29, 1);
     }
   }
@@ -208,7 +208,7 @@ __int64 TraderMenuItem_Unknown25(_QWORD* a1)
   if (((*(__int64 (**)(_QWORD*))(*a1 + 464LL))(a1) & 1) == 0) {
     return 1;
   }
-  GameRoutine_14891b0(a1[11]);
+  game_14891b0(a1[11]);
   v2 = *(_QWORD*)(a1[11] + 80LL);
   if (v2 != 0) {
     v3 = *(__int64***)(v2 + 40);
@@ -218,7 +218,7 @@ __int64 TraderMenuItem_Unknown25(_QWORD* a1)
     LABEL_6:
       v7 = a1[1];
       v10 = *(_QWORD*)(a1[11] + 80LL);
-      GameRoutine_18659c0(v7, &v10);
+      llvm_libcxx_21_libcxx_include___functional_18659c0(v7, &v10);
     }
     else {
       while (1) {
@@ -232,7 +232,7 @@ __int64 TraderMenuItem_Unknown25(_QWORD* a1)
       }
       v9 = a1[1];
       v10 = *(_QWORD*)(a1[11] + 80LL);
-      GameRoutine_1700aa0(v9, &v10);
+      GameHr_1700aa0(v9, &v10);
     }
   }
   return 9;

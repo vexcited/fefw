@@ -7,7 +7,7 @@ __int64 GameRoutine_16dd280(void);
 extern __int64 (*GameData_20811e0[])();
 extern __int64 GameData_225e7a0;
 _QWORD* ProcGmapCarriageList_Unknown145(__int64 a1);
-__int64 GameRoutine_9db9e0(_QWORD, _QWORD);
+__int64 GameHr_9db9e0(_QWORD, _QWORD);
 extern __int64 (*game_gmap_anonymous_GmapSpotCarriageMenuItem_vtable[])();
 extern __int64 GameData_212d750;
 extern __int64 GameData_21c96f8;
@@ -18,8 +18,8 @@ __int64 ProcGmapCarriageList_Unknown100(__int64 a1);
 _QWORD* GmapSpotList_167b0c0(__int64, __int64, char);
 __attribute__((swiftcall)) void GmapUIDef_1654700(PSEUDO_X8, __int64);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_168c0a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 game_gmap_anonymous_168c0a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_1678f00(__int64, __int64);
@@ -169,13 +169,13 @@ LABEL_8:
   if (v21 < 1) {
     v25 = 0;
   LABEL_21:
-    result = GameRoutine_168c0a0(v19, v20, v21, 0, v25);
+    result = game_gmap_anonymous_168c0a0(v19, v20, v21, 0, v25);
   }
   else {
     v22 = (v54_.v55 - v54_.v54) >> 4;
     v23 = GameData_212c060;
     while (1) {
-      v24 = GameRoutine_1a09d20(16 * v22, v23);
+      v24 = _ZnwmRKSt9nothrow_t_plt(16 * v22, v23);
       if (v24 != 0) {
         break;
       }
@@ -186,7 +186,7 @@ LABEL_8:
         goto LABEL_21;
       }
     }
-    GameRoutine_168c0a0(v19, v20, v21, v24, v22);
+    game_gmap_anonymous_168c0a0(v19, v20, v21, v24, v22);
     v28 = 128;
     if (*(_QWORD*)(*v2 + 200LL) == 0) {
       v28 = 56;
@@ -300,7 +300,7 @@ __int64 ProcGmapCarriageList_Unknown100(__int64 a1)
     return 1;
   }
   v3 =
-      GameRoutine_9db9e0(23, *(unsigned __int16*)(*(_QWORD*)(v1 + 288) + 64LL));
+      GameHr_9db9e0(23, *(unsigned __int16*)(*(_QWORD*)(v1 + 288) + 64LL));
   if (game_GameModeData_instance_ != 0) {
     v4 = (*(_DWORD*)(game_GameModeData_instance_ + 72) - v3) &
          ~((int)((*(_DWORD*)(game_GameModeData_instance_ + 72) - v3)) >> 31);

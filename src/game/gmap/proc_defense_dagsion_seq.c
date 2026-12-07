@@ -10,7 +10,7 @@ extern __int64 (*game_gmap_ProcDefenseDagsionSeq_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcDefenseDagsionSeq_Destructor(__int64 a1);
 __int64 ProcDefenseDagsionSeq_DeletingDestructor(__int64 a1);
-__int64 GameRoutine_1130770(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString32(const char* a1);
@@ -33,7 +33,7 @@ const char*
 game_HashString32_alt2(const char* result) __asm__("game_HashString32");
 unsigned __int64
 GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameRoutine_1130770");
+                         __int64*) __asm__("GameHr_1130770");
 
 __int64 ProcDefenseDagsionSeq_1521b80(__int64 a1)
 {
@@ -50,7 +50,7 @@ __int64 ProcDefenseDagsionSeq_1521b80(__int64 a1)
     if (GameData_21ec7b8 == 0) {
       v3 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 1376, 16, 0);
-      GameRoutine_1130770(v3, "MID_DefenseBattle_e09", 0);
+      GameHr_1130770(v3, "MID_DefenseBattle_e09", 0);
       v4 = *(_QWORD*)(a1 + 40);
       if (v4 != 0) {
         *(_QWORD*)(v4 + 48) = v3;
@@ -101,7 +101,7 @@ __int64 ProcDefenseDagsionSeq_1521ce0(__int64 result)
     if (GameData_21ec7b8 == 0) {
       v2 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 1376, 16, 0);
-      GameRoutine_1130770(v2, "MID_DefenseBattle_e10", 0);
+      GameHr_1130770(v2, "MID_DefenseBattle_e10", 0);
       v3 = *(_QWORD*)(v1 + 40);
       if (v3 != 0) {
         *(_QWORD*)(v3 + 48) = v2;

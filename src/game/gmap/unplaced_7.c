@@ -4,7 +4,7 @@
 
 _QWORD* MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 
-__attribute__((swiftcall)) void GameRoutine_134b980(PSEUDO_X8,
+__attribute__((swiftcall)) void game_gmap_TroopMgr_GetEncountEnemyList(PSEUDO_X8,
                                                     __int64(__fastcall*)());
 
 __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, char**, char,
@@ -19,9 +19,9 @@ __int64* GameRoutine_888970(__int64* result, __int64, __int64,
 
 __int64 GameHr_1340b20(__int64*);
 
-__int64 GameRoutine_1317f10(float32x4_t*, float32x4_t*);
+__int64 game_gmap_1317f10(float32x4_t*, float32x4_t*);
 
-__int64 GameRoutine_14b4cf0(__int64, unsigned int, __int64);
+__int64 GameHr_14b4cf0(__int64, unsigned int, __int64);
 
 __int64 GameRoutine_1530790();
 
@@ -31,9 +31,9 @@ __int64 GameRoutine_15308b0();
 
 __int64 GameRoutine_1530910();
 
-__int64 GameRoutine_19023d0(__int64, __int64);
+__int64 GameHr_19023d0(__int64, __int64);
 
-__int64 GameRoutine_ae0560();
+__int64 GameHr_ae0560();
 
 __int64 Impl_13261c0(__int64);
 
@@ -1689,7 +1689,7 @@ LABEL_301:
             TroopMgr_134d2e0(*(_QWORD*)(*GameData_212c790 + 8));
             v173 = *v7;
             *(_BYTE*)(*(_QWORD*)(*v7 + 16) + 176LL) = 1;
-            GameRoutine_1317f10(*(float32x4_t**)(v173 + 16), v171 + 3);
+            game_gmap_1317f10(*(float32x4_t**)(v173 + 16), v171 + 3);
             GameRoutine_1530910();
             UnitActor_81a540((__int64)&v171[7], 0x783C0ED4u,
                              (__int64)GameData_212ceb8);
@@ -1721,7 +1721,7 @@ LABEL_301:
         }
         *(_BYTE*)(v208 + 169) = 0;
         GameRoutine_1530790();
-        GameRoutine_19023d0((__int64)a1, v207);
+        GameHr_19023d0((__int64)a1, v207);
       }
     }
     return;
@@ -1784,7 +1784,7 @@ LABEL_301:
       }
     }
   LABEL_379:
-    GameRoutine_1317f10(*(float32x4_t**)(*v7 + 16), v197 + 3);
+    game_gmap_1317f10(*(float32x4_t**)(*v7 + 16), v197 + 3);
     v192 = *v184;
   }
 LABEL_380:
@@ -1961,7 +1961,7 @@ LABEL_26:
   if (game_GameModeData_instance_ == 0 ||
       (*(_BYTE*)(game_GameModeData_instance_ + 92) & 0xC) == 0) {
     v13 = *(_QWORD**)(*(_QWORD*)(a1 + 152) + 120LL);
-    v14 = (_QWORD*)GameRoutine_ae0560();
+    v14 = (_QWORD*)GameHr_ae0560();
     if (v13 == v14) {
       if (game_GameModeData_instance_ == 0 ||
           (*(_BYTE*)(game_GameModeData_instance_ + 92) & 0x10) != 0) {
@@ -1974,7 +1974,7 @@ LABEL_26:
     if ((*(_BYTE*)(game_GameModeData_instance_ + 92) & 0x10) != 0) {
       if (*(_BYTE*)(*(_QWORD*)(GameData_21c96f8 + 16) + 129LL) == 1) {
         v17 = TroopMgr_134c680(v14);
-        GameRoutine_134b980((void*)(&v26_.v26), (__int64 (*)())v17);
+        game_gmap_TroopMgr_GetEncountEnemyList((void*)(&v26_.v26), (__int64 (*)())v17);
         v18 = v26_.v26;
         v19 = v26_.v27;
         if (v26_.v26 != v26_.v27) {

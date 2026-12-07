@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_172a580(_QWORD, _QWORD);
-__int64 GameRoutine_17317a0(void);
+__int64 ui_1567590(_QWORD, _QWORD);
+__int64 game_gmap_172a580(_QWORD, _QWORD);
+__int64 GameHr_17317a0(void);
 __int64 GameRoutine_6e5900(_QWORD, _QWORD);
 __int64 GameRoutine_7d6200(_QWORD, _QWORD);
 __int64 GameRoutine_9725a0(_QWORD);
@@ -78,7 +78,7 @@ bool game_gmap_GmapCorpsMenu_SelectedUser_lambda0_Invoke(__int64 a1,
                                                          _QWORD* a2);
 __int64 CorpsManager_972290(__int64 result);
 __int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("GameRoutine_1567590");
+                                 char) __asm__("ui_1567590");
 __int64 MultiMenuSequence_17871c0(__int64 result, unsigned int, int);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
     __int64 result, char, unsigned __int8,
@@ -505,7 +505,7 @@ __int64 GmapCorpsMenu_Unknown41(__int64 result)
 
   if ((*(_BYTE*)(result + 356) & 1) != 0) {
     v1 = result;
-    GameRoutine_1567590("Tutorial", 1);
+    ui_1567590("Tutorial", 1);
     v2 = *(_QWORD*)(v1 + 320);
     (*(void (**)(__int64, _QWORD))(*(_QWORD*)v2 + 240LL))(v2, 0);
     (*(void (**)(__int64, _QWORD))(*(_QWORD*)v2 + 248LL))(v2, 0);
@@ -534,12 +534,12 @@ unsigned __int128 GmapCorpsMenu_172a480(__int64 a1, char a2, __int64 a3)
     (*(void (**)(__int64, __int64))(*(_QWORD*)a3 + 64LL))(a3, 1);
   }
   if ((a2 & 1) != 0) {
-    GameRoutine_172a580(a1, 0);
+    game_gmap_172a580(a1, 0);
   }
   else {
     GmapCorpsMenu_172a860(a1, 0);
   }
-  GameRoutine_1567590("Tutorial", 1);
+  ui_1567590("Tutorial", 1);
   v6 = *(_QWORD*)(a1 + 320);
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v6 + 240LL))(v6, 0);
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v6 + 248LL))(v6, 0);

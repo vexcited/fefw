@@ -3,18 +3,18 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1524e70();
-__int64 GameRoutine_1524e80();
-__int64 GameRoutine_1524f00();
-__int64 GameRoutine_1524f30();
-__int64 GameRoutine_1525070();
-__int64 GameRoutine_1525190();
-__int64 GameRoutine_1525270();
-__int64 GameRoutine_15252b0();
-__int64 GameRoutine_15252f0();
-__int64 GameRoutine_1525390();
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65f240(_QWORD, _QWORD);
-__int64 GameRoutine_70e760(__int16*, __int16*);
+__int64 GameHr_1524e80();
+__int64 GameHr_1524f00();
+__int64 game_gmap_1524f30();
+__int64 GameHr_1525070();
+__int64 GameHr_1525190();
+__int64 GameHr_1525270();
+__int64 GameHr_15252b0();
+__int64 game_gmap_ProcFinishReconstruction_SetCursorAtPlayer();
+__int64 ProcFinishReconstruction_1525390();
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_65f240(_QWORD, _QWORD);
+__int64 Dir_70e760(__int16*, __int16*);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -216,7 +216,7 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_2253798) != 0) {
     GameData_2253560 = 0;
-    GameData_2253568 = (__int64)GameRoutine_1525070;
+    GameData_2253568 = (__int64)GameHr_1525070;
     GameData_2253460 = 0;
     GameData_2253468 = (__int64)GameRoutine_1524e70;
     GameData_2253470 = 0;
@@ -227,18 +227,18 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_22534d8 = 13;
     GameData_2253558 = 13;
     GameData_22535a0 = 0;
-    GameData_22535a8 = (__int64)GameRoutine_1525190;
+    GameData_22535a8 = (__int64)GameHr_1525190;
     GameData_22534a0 = 0;
-    GameData_22534a8 = (__int64)GameRoutine_1524e80;
+    GameData_22534a8 = (__int64)GameHr_1524e80;
     GameData_2253598 = 13;
     GameData_22535d8 = 13;
     GameData_2253618 = 13;
     GameData_2253698 = 13;
     GameData_2253718 = 13;
     GameData_22535e0 = 0;
-    GameData_22535e8 = (__int64)GameRoutine_1525270;
+    GameData_22535e8 = (__int64)GameHr_1525270;
     GameData_22534e0 = 0;
-    GameData_22534e8 = (__int64)GameRoutine_1524f00;
+    GameData_22534e8 = (__int64)GameHr_1524f00;
     GameData_2253488 = 0;
     GameData_2253490 = 0;
     GameData_22534b0 = 0;
@@ -246,7 +246,7 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_22534c0 = 0;
     GameData_22534c8 = 0;
     GameData_2253620 = 0;
-    GameData_2253628 = (__int64)GameRoutine_15252b0;
+    GameData_2253628 = (__int64)GameHr_15252b0;
     GameData_22534d0 = 0;
     GameData_22534f0 = 0;
     GameData_22534f8 = 0;
@@ -255,7 +255,7 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_2253510 = 0;
     GameData_2253518 = 14;
     GameData_2253520 = 0;
-    GameData_2253528 = (__int64)GameRoutine_1524f30;
+    GameData_2253528 = (__int64)game_gmap_1524f30;
     GameData_2253530 = 0;
     GameData_2253538 = 0;
     GameData_2253658 = 4;
@@ -290,7 +290,7 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_2253680 = 0;
     GameData_2253690 = 0;
     GameData_22536a0 = 0;
-    GameData_22536a8 = (__int64)GameRoutine_15252f0;
+    GameData_22536a8 = (__int64)game_gmap_ProcFinishReconstruction_SetCursorAtPlayer;
     GameData_22536b0 = 0;
     GameData_22536b8 = 0;
     GameData_22536c0 = 0;
@@ -298,14 +298,14 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_22536d0 = 0;
     GameData_22536d8 = 14;
     GameData_22536e0 = 0;
-    GameData_22536e8 = (__int64)GameRoutine_1524f30;
+    GameData_22536e8 = (__int64)game_gmap_1524f30;
     GameData_22536f0 = 0;
     GameData_22536f8 = 0;
     GameData_2253700 = 0;
     GameData_2253708 = 0;
     GameData_2253710 = 0;
     GameData_2253720 = 0;
-    GameData_2253728 = (__int64)GameRoutine_1525390;
+    GameData_2253728 = (__int64)ProcFinishReconstruction_1525390;
     GameData_2253730 = 0;
     GameData_2253738 = 0;
     GameData_2253740 = 0;
@@ -347,7 +347,7 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
   game_ProcInst_Register(v4);
   *(_QWORD*)(v4 + 152) = v2;
   *(_QWORD*)v4 = game_gmap_ProcFinishReconstruction_vtable;
-  return GameRoutine_657850(v4, &GameData_2253458, "ProcFinishReconstruction",
+  return ProcInst_657850(v4, &GameData_2253458, "ProcFinishReconstruction",
                             1, a2);
 }
 
@@ -413,7 +413,7 @@ __int16* SpotAttachmentReconstruction_Unknown17(__int16* a1, int a2)
                          ((__int64)result[2] << 18) +
                          ((__int64)result[3] << 12) +
                          ((__int64)result[4] << 6) + result[5])) {
-    result = (__int16*)GameRoutine_70e760(result, v3);
+    result = (__int16*)Dir_70e760(result, v3);
     a2 += ~(_DWORD)result;
   }
   if (a2 >= 1) {
@@ -500,13 +500,13 @@ __int64 SpotAttachmentReconstruction_Unknown36(__int64 a1, __int64 a2)
   v6 = *(int*)(a2 + 20);
   *(_DWORD*)(a2 + 20) = v6 + 1;
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v6) = 9;
-  GameRoutine_65f240(a2, ((__int64)*(__int16*)(a1 + 22) << 24) +
+  GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 22) << 24) +
                              ((__int64)*(__int16*)(a1 + 20) << 32) +
                              ((__int64)*(__int16*)(a1 + 24) << 18) +
                              ((__int64)*(__int16*)(a1 + 26) << 12) +
                              ((__int64)*(__int16*)(a1 + 28) << 6) +
                              *(__int16*)(a1 + 30));
-  result = GameRoutine_65f240(a2, ((__int64)*(__int16*)(a1 + 10) << 24) +
+  result = GameHr_65f240(a2, ((__int64)*(__int16*)(a1 + 10) << 24) +
                                       ((__int64)*(__int16*)(a1 + 8) << 32) +
                                       ((__int64)*(__int16*)(a1 + 12) << 18) +
                                       ((__int64)*(__int16*)(a1 + 14) << 12) +

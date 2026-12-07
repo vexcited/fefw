@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17b8e80(_QWORD, _QWORD);
+__int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 extern __int64 game_hub_ProgressEventView_instance_;
 extern __int64* GameData_212d728[2];
 __int64 ProcFinishReconstruction_1525390();
 __int64 game_gmap_ProcFinishReconstruction_SetCursorAtPlayer_closure_Invoke(
     __int64 a1, __int64* a2);
-__int64 GameRoutine_1317f10(float32x4_t*, float32x4_t*);
+__int64 game_gmap_1317f10(float32x4_t*, float32x4_t*);
 __int64 TroopMgr_1345be0();
 __int64 game_gmap_SpotMgr_EachSpotAttachment(char, __int64);
 extern __int64 (*GameData_204a9c0[])();
@@ -50,7 +50,7 @@ LABEL_6:
   if ((v2_.v4 & 1) == 0) {
     result = (float32x4_t*)TroopMgr_1345be0();
     if (result != nullptr) {
-      return (float32x4_t*)GameRoutine_1317f10(
+      return (float32x4_t*)game_gmap_1317f10(
           *(float32x4_t**)(*GameData_212d708 + 16), result + 3);
     }
   }
@@ -66,7 +66,7 @@ __int64 ProcFinishReconstruction_1525390()
   LayoutAccessor_155e830(*(_QWORD*)(v0 + 16), 1);
   result = game_hub_ProgressEventView_instance_;
   if (game_hub_ProgressEventView_instance_ != 0) {
-    result = GameRoutine_17b8e80(game_hub_ProgressEventView_instance_, 1);
+    result = GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);
   }
   *(_DWORD*)(v0 + 5856) |= 0x10000u;
   return result;

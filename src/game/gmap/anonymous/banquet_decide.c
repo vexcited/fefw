@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16425d0(__int64 (*)());
-__int64 GameRoutine_17871c0(_QWORD, _QWORD, _QWORD);
+__int64 game_gmap_16425d0(__int64 (*)());
+__int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1787b80(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -13,7 +13,7 @@ __int64 game_menu_BasicMenu_Unknown16de4d0(_QWORD);
 __int64 game_menu_PageTab_Update(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
-bool GameRoutine_16427c0(__int64);
+bool game_gmap_GmapBanquetMenu_Cancel(__int64);
 extern _UNKNOWN GameData_1a9e7d2;
 extern _UNKNOWN GameData_1ad7c96;
 extern _UNKNOWN* GameData_21319e0;
@@ -92,7 +92,7 @@ __int64 BanquetDecide_Unknown100(__int64 a1)
   }
   v2 = (__int64 (*)())__dynamic_cast(v1, GameData_21319e8[0], &GameData_20702e8,
                                      0);
-  if ((GameRoutine_16425d0(v2) & 1) != 0) {
+  if ((game_gmap_16425d0(v2) & 1) != 0) {
     return 12;
   }
   else {
@@ -114,7 +114,7 @@ __int64 BanquetDecide_Unknown107(_QWORD* a1)
     (*(void (**)(_QWORD*))(v3 + 144))(v2);
     v4 = GameData_21319e8[0];
     v5 = __dynamic_cast(v2[110], GameData_21319e8[0], &GameData_20702e8, 0);
-    GameRoutine_17871c0(v5, 1, 1);
+    MultiMenuSequence_17871c0(v5, 1, 1);
     *(_BYTE*)(__dynamic_cast(v2[110], v4, &GameData_20702e8, 0) + 440) = 1;
   }
   return 0;
@@ -250,7 +250,7 @@ __int64 BanquetDecide_Unknown112(__int64 a1)
   }
   v2 = (__int64 (*)())__dynamic_cast(v1, GameData_21319e8[0], &GameData_20702e8,
                                      0);
-  if ((GameRoutine_16425d0(v2) & 1) != 0) {
+  if ((game_gmap_16425d0(v2) & 1) != 0) {
     return 12;
   }
   else {
@@ -324,7 +324,7 @@ __int64 BanquetDecide_Unknown141(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20702e8, 0);
-  if (GameRoutine_16427c0(v1)) {
+  if (game_gmap_GmapBanquetMenu_Cancel(v1)) {
     return 12;
   }
   else {
@@ -338,7 +338,7 @@ __int64 BanquetDecide_Unknown146(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_20702e8, 0);
-  return GameRoutine_17871c0(v1, 1, 1);
+  return MultiMenuSequence_17871c0(v1, 1, 1);
 }
 
 _DWORD* BanquetDecide_Unknown149(__int64 a1)

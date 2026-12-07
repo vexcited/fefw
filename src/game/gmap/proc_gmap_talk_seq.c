@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1314ec0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1317f10(_QWORD, _QWORD);
-__int64 GameRoutine_17b8e80(_QWORD, _QWORD);
+__int64 Camera_1314ec0(_QWORD, _QWORD, _QWORD);
+__int64 game_gmap_1317f10(_QWORD, _QWORD);
+__int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
@@ -48,14 +48,14 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
-unsigned __int64 GameRoutine_1130770(__int64, char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, char*, __int64*);
 void ProcGmapTalkSeq_14d0630(__int64 a1);
 __int64 game_gmap_ProcGmapTalkSeq_OpenSpots();
 __n128 ProcGmapTalkSeq_Destructor_alt1(__int64 a1) __asm__(
     "ProcGmapTalkSeq_Destructor");
 void ProcGmapTalkSeq_14d1c70(__int64 a1, __int64 a2, __int64 a3);
 __int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("GameRoutine_1317f10");
+                                 float32x4_t*) __asm__("game_gmap_1317f10");
 __int64
 game_gmap_ProcGmapTalkSeq_SetCursorAtOpenSpot_closure_Invoke(__int64 a1,
                                                              float32x4_t** a2);
@@ -64,7 +64,7 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 unsigned __int64
 GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameRoutine_1130770");
+                         __int64*) __asm__("GameHr_1130770");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -217,7 +217,7 @@ __int64 ProcGmapTalkSeq_14d11b0(__int64 a1)
   int v7;
 
   v2 = GameData_212d718;
-  result = GameRoutine_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
+  result = Camera_1314ec0(*(_QWORD*)(*GameData_212d718 + 16),
                                *(_QWORD*)(*GameData_212d708 + 16) + 80LL, 0);
   if (*(float*)(*(_QWORD*)(*v2 + 16) + 796LL) ==
       *(float*)(*(_QWORD*)(*v2 + 16) + 792LL)) {
@@ -354,7 +354,7 @@ __int64 ProcGmapTalkSeq_14d13e0(__int64 result)
     LayoutAccessor_155e830(*(_QWORD*)(v2 + 16), 1);
     result = game_hub_ProgressEventView_instance_;
     if (game_hub_ProgressEventView_instance_ != 0) {
-      result = GameRoutine_17b8e80(game_hub_ProgressEventView_instance_, 1);
+      result = GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);
     }
     *(_DWORD*)(v2 + 5856) |= 0x10000u;
   }

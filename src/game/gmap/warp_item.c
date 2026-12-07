@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14d5420(__int64);
+__int64 GameHr_14d5420(__int64);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_ae4100(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_ae4100(_QWORD, _QWORD, _QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 Impl_132a360(_QWORD);
 __int64 ProcGmapExWarpList_1690440(_QWORD);
@@ -112,7 +112,7 @@ LABEL_10:
   }
   v15 = *v6;
   v16 = (*(__int64 (**)(_QWORD*))(*a1 + 24LL))(a1);
-  if (GameRoutine_ae4100(0, v15, v16) == 0) {
+  if (GameHr_ae4100(0, v15, v16) == 0) {
     v21 = *(_QWORD*)(GameData_21c96e8 + 8);
     v22 = *(_DWORD*)(v21 + 56);
     v23 = *(__int64**)(v21 + 8);
@@ -244,7 +244,7 @@ LABEL_10:
     v19 = *v18;
   }
   if (v19 != 0) {
-    GameRoutine_14d5420(v19);
+    GameHr_14d5420(v19);
   }
   return 2;
 }

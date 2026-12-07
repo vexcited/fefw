@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1514360(__int64);
-__int64 GameRoutine_1514a00(__int64 result, __int64, __int64);
-__int64 GameRoutine_1522bc0(__int64, char);
-__int64 GameRoutine_1522f20();
-__int64 GameRoutine_1522f60();
-__int64 GameRoutine_15232e0();
+__int64 GameHr_1514360(__int64);
+__int64 game_unnamed_1514a00(__int64 result, __int64, __int64);
+__int64 game_gmap_1522bc0(__int64, char);
+__int64 GameHr_1522f20();
+__int64 game_gmap_1522f60();
+__int64 GameHr_15232e0();
 __int64 Impl_13261c0(__int64);
 __int64 Impl_1328670(__int64);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
@@ -157,7 +157,7 @@ __int64 game_gmap_14c4bd0(__int64 a1)
 
 __int64 game_gmap_14d3e20(__int64 a1)
 {
-  return GameRoutine_1514a00(a1, *(_QWORD*)(*(_QWORD*)(a1 + 216) + 72LL), 0);
+  return game_unnamed_1514a00(a1, *(_QWORD*)(*(_QWORD*)(a1 + 216) + 72LL), 0);
 }
 
 __int64 game_gmap_14d3f10(__int64 a1)
@@ -168,8 +168,8 @@ __int64 game_gmap_14d3f10(__int64 a1)
 
   v2 = *(_QWORD*)(a1 + 216);
   v3 = *(_QWORD*)(v2 + 72);
-  v4 = GameRoutine_1514360(v2);
-  return GameRoutine_1514a00(a1, v3, v4);
+  v4 = GameHr_1514360(v2);
+  return game_unnamed_1514a00(a1, v3, v4);
 }
 
 __int64 game_gmap_1522300(__int64 a1, __int64 a2)
@@ -210,7 +210,7 @@ __int64 game_gmap_1522300(__int64 a1, __int64 a2)
         __cxa_guard_acquire((__int64)&GameData_22532b8) != 0) {
       GameData_2252ff8 = 13;
       GameData_2253000 = 0;
-      GameData_2253008 = (__int64)GameRoutine_1522f20;
+      GameData_2253008 = (__int64)GameHr_1522f20;
       GameData_2253078 = 13;
       GameData_22530f8 = 13;
       GameData_2253178 = 13;
@@ -274,13 +274,13 @@ __int64 game_gmap_1522300(__int64 a1, __int64 a2)
       GameData_2253238 = 8;
       GameData_2253240 = 0;
       GameData_2253080 = 0;
-      GameData_2253088 = (__int64)GameRoutine_1522f60;
+      GameData_2253088 = (__int64)game_gmap_1522f60;
       GameData_22530b8 = 14;
       GameData_2253138 = 14;
       GameData_2253180 = 0;
       GameData_2253188 = (__int64)game_gmap_1523240;
       GameData_22531c0 = 0;
-      GameData_22531c8 = (__int64)GameRoutine_15232e0;
+      GameData_22531c8 = (__int64)GameHr_15232e0;
       GameData_2253258 = 0;
       GameData_2253260 = 0;
       GameData_2253268 = 0;
@@ -388,7 +388,7 @@ __int64 game_gmap_1522300(__int64 a1, __int64 a2)
     ProcInst_657850(v2, (__int64)&GameData_2252ff8, "ProcHeroWarp", 1, a1);
     return v2;
   }
-  return GameRoutine_1522bc0(a1, 1);
+  return game_gmap_1522bc0(a1, 1);
 }
 
 #pragma GCC visibility pop

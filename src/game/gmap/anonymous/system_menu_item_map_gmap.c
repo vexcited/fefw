@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_167b840(_QWORD, _QWORD, _QWORD);
+__int64 GmapSpotList_167b840(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21f1658;
 extern __int64 game_GameModeData_instance_;
 __int64 SystemMenuItem_Map_Gmap_Unknown6(__int64 a1);
@@ -62,7 +62,7 @@ __int64 SystemMenuItem_Map_Gmap_Unknown25(__int64 a1)
   else {
     v2 = *(_QWORD*)(a1 + 8);
   }
-  GameRoutine_167b840(v2, *(_QWORD*)(*(_QWORD*)(GameData_21f1658 + 16) + 96LL),
+  GmapSpotList_167b840(v2, *(_QWORD*)(*(_QWORD*)(GameData_21f1658 + 16) + 96LL),
                       1);
   return 9;
 }

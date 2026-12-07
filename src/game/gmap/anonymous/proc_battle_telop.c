@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
@@ -21,12 +21,12 @@ __int64 ProcBattleTelop_Destructor(__int64 a1)
   __int64 v5;
   __int64 v6;
 
-  GameRoutine_155e830(a1 + 176, 0);
+  LayoutAccessor_155e830(a1 + 176, 0);
   v2 = *(_QWORD*)(a1 + 160);
   if (v2 != 0) {
     *(_BYTE*)(v2 + 2376) = 1;
   }
-  GameRoutine_155e140(a1 + 176);
+  LayoutAccessor_155e140(a1 + 176);
   v3 = *(_QWORD*)(a1 + 168);
   *(_QWORD*)(a1 + 160) = 0;
   *(_QWORD*)(a1 + 168) = 0;
@@ -35,7 +35,7 @@ __int64 ProcBattleTelop_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 176);
+  LayoutAccessor_155e140(a1 + 176);
   v4 = *(_QWORD*)(a1 + 272);
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

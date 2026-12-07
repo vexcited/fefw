@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_89b900(_QWORD, _QWORD);
+__int64 GameHr_89b900(_QWORD, _QWORD);
 extern __int64 GameData_212d750;
 extern __int64 GameData_21c99b8;
 extern __int64 GameData_22416c0;
@@ -181,7 +181,7 @@ __int64 game_gmap_anonymous_BoostFarmMenuItem_ACall_closure_Invoke(__int64 a1,
           *(_QWORD*)(v13 + 4) = 0;
         }
         *(_WORD*)(v13 + 2) = 0;
-        GameRoutine_89b900(v8, a2);
+        GameHr_89b900(v8, a2);
       }
     }
   }

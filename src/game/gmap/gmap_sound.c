@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_133f1d0(_QWORD, _QWORD);
+__int64 GameHr_133f1d0(_QWORD, _QWORD);
 __int64 game_gmap_GmapSound_Impl_HadesAtmos_getBgmVolumeTarget_closure_Invoke(
     __int64 a1, _QWORD* a2);
 __attribute__((swiftcall)) void GameConst_7f8880(PSEUDO_X8, unsigned __int8);
@@ -47,7 +47,7 @@ extern __int64 GameData_21c96e8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 long double snd_getDefineValue(_QWORD);
-unsigned __int64 GameRoutine_810240(__int64, __int64);
+unsigned __int64 GameHr_810240(__int64, __int64);
 unsigned __int8* snd_fnd_calcCrc32_alt1(unsigned __int8* result,
                                         int) __asm__("snd_fnd_calcCrc32");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -63,7 +63,7 @@ __int64 GmapSound_1531270(__int64 result);
 void game_gmap_GmapSound_Impl_HadesAtmos_getBgmVolumeTarget(__int64 a1);
 void GmapSound_15317a0(_BYTE* a1);
 __attribute__((swiftcall)) void game_gmap_13408e0(PSEUDO_X8, _QWORD);
-__int64* GameRoutine_714e40();
+__int64* GameHr_714e40();
 __int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
 __int64 GameRoutine_60a020_alt1(__int64, __int64) __asm__("GameRoutine_60a020");
 __int64
@@ -304,7 +304,7 @@ LABEL_22:
     else {
       v15 = 0;
     }
-    return GameRoutine_810240((__int64)v3, v15);
+    return GameHr_810240((__int64)v3, v15);
   }
   result = game_HashString((__int64)v3);
   if (result != 0) {
@@ -446,7 +446,7 @@ __int64 GmapSound_1530b00(__int64 result, __int64 a2)
     if ((result & 1) == 0) {
       if (game_GameModeData_instance_ != 0 &&
           *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
-        if (*((_BYTE*)GameRoutine_714e40() + 32) == 1) {
+        if (*((_BYTE*)GameHr_714e40() + 32) == 1) {
           v4 = "V_PTV_IsmM_Gmap_Battle";
         }
         else {
@@ -518,7 +518,7 @@ __int64 GmapSound_1530c60(__int64 result)
         goto LABEL_15;
       }
       v3 = v2;
-      if (*((_BYTE*)GameRoutine_714e40() + 32) == 1) {
+      if (*((_BYTE*)GameHr_714e40() + 32) == 1) {
         v4 = "V_PTV_IsmM_Gmap_Battle";
       }
       else {
@@ -922,7 +922,7 @@ __int64 game_gmap_GmapSound_Impl_HadesAtmos_getBgmVolumeTarget_closure_Invoke(
     __int64 a1, _QWORD* a2)
 {
   if ((*(_WORD*)(*a2 + 544LL) & 8) != 0) {
-    return ((unsigned int)GameRoutine_133f1d0(*a2, a2) ^ 1) & 1;
+    return ((unsigned int)GameHr_133f1d0(*a2, a2) ^ 1) & 1;
   }
   else {
     return 0;

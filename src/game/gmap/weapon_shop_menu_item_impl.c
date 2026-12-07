@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1703290(_QWORD, _QWORD);
-__int64 GameRoutine_18659c0(_QWORD, _QWORD);
+__int64 GameHr_1703290(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_18659c0(_QWORD, _QWORD);
 extern char GameData_2260e78;
 extern char GameData_226b31c;
 void __attribute__((noreturn)) GameRoutine_8a5530(_QWORD, _QWORD);
@@ -58,10 +58,10 @@ __int64 WeaponShopMenuItem_16a4600(__int64 a1)
   }
   v6 = *(_QWORD*)(a1 + 152);
   if (v2 == 2) {
-    GameRoutine_1703290(v4, &v6);
+    GameHr_1703290(v4, &v6);
   }
   else {
-    GameRoutine_18659c0(v4, &v6);
+    llvm_libcxx_21_libcxx_include___functional_18659c0(v4, &v6);
   }
   return 9;
 }

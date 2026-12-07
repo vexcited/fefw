@@ -9,7 +9,7 @@ extern __int128 GameData_22532c0;
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_gmap_anonymous_ProcHeroWarp_vtable[])();
 __int64 ProcHeroWarp_Destructor(__int64 a1);
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
+__int64 GameHr_14a1390(_QWORD, _QWORD);
 extern __int64 GameData_22400f8;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
@@ -82,7 +82,7 @@ void ProcHeroWarp_Unknown2(__int64 a1)
   }
   if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 2) {
   LABEL_15:
-    GameRoutine_14a1390(a1 + 168, 1);
+    GameHr_14a1390(a1 + 168, 1);
     v6 = *(unsigned __int8**)(a1 + 16);
     *(_DWORD*)(a1 + 184) = 0;
     if (v6 != nullptr) {

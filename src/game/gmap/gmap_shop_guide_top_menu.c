@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1902180(_QWORD, _QWORD);
-__int64 GameRoutine_ae0560(void);
+__int64 GameHr_1902180(_QWORD, _QWORD);
+__int64 GameHr_ae0560(void);
 __int64 Impl_13261c0(_QWORD);
 __int64 Impl_13262e0(_QWORD);
 extern __int64 (*GameData_210f310[])();
@@ -15,8 +15,8 @@ game_gmap_GmapShopGuideTopMenu_HasShopGuide_lambda0_Invoke(__int64 result,
                                                            __int64 a2);
 __int64
 GameRoutine_1902180_alt1(__int64,
-                         unsigned __int8) __asm__("GameRoutine_1902180");
-__int64 GameRoutine_ae0560_alt1() __asm__("GameRoutine_ae0560");
+                         unsigned __int8) __asm__("GameHr_1902180");
+__int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 Impl_13262e0_alt1(__int64) __asm__("Impl_13262e0");
 void __attribute__((noreturn))

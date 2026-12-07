@@ -3,12 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_134ad70(void);
-__int64 GameRoutine_15446c0(_QWORD, _QWORD);
-__int64 GameRoutine_1544c00(_QWORD, _QWORD);
+__int64 GameHr_15446c0(_QWORD, _QWORD);
+__int64 GameHr_1544c00(_QWORD, _QWORD);
 __int64 GameRoutine_827070(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_82e5c0(unsigned __int8);
+__int64 GameVariable_82e5c0(unsigned __int8);
 __int64 GameRoutine_9724a0(void);
-__int64 GameRoutine_ae3e80(_QWORD);
+__int64 GameHr_ae3e80(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
@@ -89,8 +89,8 @@ void game_gmap_GmapSituation_CheckHellGate_lambda0_Invoke_alt1(
         a2) __asm__("game_gmap_GmapSituation_CheckHellGate_lambda0_Invoke");
 _WORD* game_UnitItemList_EachItem(_WORD* result, __int64);
 __attribute__((swiftcall)) void game_ae0900(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_14cd330(_QWORD, _QWORD);
-__int64 GameRoutine_89aac0(_QWORD, _QWORD);
+__int64 GameHr_14cd330(_QWORD, _QWORD);
+__int64 GameHr_89aac0(_QWORD, _QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 SpotMgr_13388c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TroopMgr_13460a0(__int64);
@@ -146,13 +146,13 @@ GmapSituation_14db740_alt1(__int64 result) __asm__("GmapSituation_14db740");
 __int64 game_gmap_GmapSituation_CalcBladeResonance_lambda0_Invoke_14ddaf0(
     __int64 result, __int64* a2);
 __int64 BanquetManager_96a680(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1518560(_QWORD);
-__int64 GameRoutine_1518fe0(_QWORD);
-__int64 GameRoutine_15190c0(_QWORD);
-__int64 GameRoutine_15191b0(_QWORD);
-__int64 GameRoutine_715440(void);
-__int64 GameRoutine_8a1ae0(_QWORD);
-__int64 GameRoutine_ae0560(void);
+__int64 SpotAttachmentRecruit_1518560(_QWORD);
+__int64 GameHr_1518fe0(_QWORD);
+__int64 GameHr_15190c0(_QWORD);
+__int64 GameHr_15191b0(_QWORD);
+__int64 GameHr_715440(void);
+__int64 GameHr_8a1ae0(_QWORD);
+__int64 GameHr_ae0560(void);
 __int64 Impl_13262e0(_QWORD);
 __int64 Impl_1326560(_QWORD);
 __int64 Impl_1328300(_QWORD);
@@ -243,7 +243,7 @@ bool GameHr_995200(__int64);
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
 void GameRoutine_15446c0_alt1(__int64*,
-                              const char***) __asm__("GameRoutine_15446c0");
+                              const char***) __asm__("GameHr_15446c0");
 void __attribute__((noreturn))
 GameRoutine_14c2010_alt1() __asm__("GameRoutine_14c2010");
 void __attribute__((noreturn))
@@ -262,8 +262,8 @@ __int64* game_821090_alt1(int) __asm__("game_821090");
 __int64 BanquetManager_96a680_alt1(__int64, __int64,
                                    __int64*) __asm__("BanquetManager_96a680");
 __int64 GameRoutine_14cd330_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_14cd330");
-__int64 GameRoutine_89aac0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_89aac0");
+                                 __int64) __asm__("GameHr_14cd330");
+__int64 GameRoutine_89aac0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_89aac0");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 SpotMgr_13388c0_alt1(__int64*, __int64, __int64*, __int64*,
                              __int64) __asm__("SpotMgr_13388c0");
@@ -2129,7 +2129,7 @@ LABEL_40:
       v27 = *(__int64**)(v24 + 40);
       while (1) {
         v28 = *v27++;
-        v29 = GameRoutine_8a1ae0(v28);
+        v29 = GameHr_8a1ae0(v28);
         if (v29 <= 4u && ((1 << v29) & 0x16) != 0) {
           break;
         }
@@ -2275,7 +2275,7 @@ LABEL_35:
   v19 = *v11;
   if (game_GameModeData_instance_ == 0 ||
       *(_DWORD*)(game_GameModeData_instance_ + 60) != 3 ||
-      (v20 = *(_QWORD*)(v19 + 120)) != GameRoutine_ae0560()) {
+      (v20 = *(_QWORD*)(v19 + 120)) != GameHr_ae0560()) {
     if ((Impl_1328300(v19) & 1) != 0) {
       if ((Impl_1328460(v19) & 1) == 0) {
         if (game_GameModeData_instance_ != 0 &&
@@ -2472,7 +2472,7 @@ LABEL_31:
   v25 = game_gmap_SpotMgr_CountSpotAttachment(0);
   v26 = game_gmap_SpotAttachmentAnimal_GetData();
   if (*(_WORD*)(v26 + 88) != 0 &&
-      (v27 = v26, v28 = GameRoutine_715440(),
+      (v27 = v26, v28 = GameHr_715440(),
        v29 = *(unsigned __int16*)(v27 + 72), *(_WORD*)(v27 + 72) != 0) &&
       (v30 = *(unsigned __int8**)(v27 + 80), v28 >= *v30)) {
     v60 = v29 - 1;
@@ -2864,7 +2864,7 @@ LABEL_31:
            ? (v29 = v28 == 0)
            : (v29 = true),
        v29)) {
-    v30 = GameRoutine_715440();
+    v30 = GameHr_715440();
     v31 = *(unsigned __int16*)(v27 + 56);
     if (*(_WORD*)(v27 + 56) != 0 &&
         (v32 = *(unsigned __int8**)(v27 + 64), v30 >= *v32)) {
@@ -3308,7 +3308,7 @@ LABEL_33:
     }
   }
   v22 = *v14;
-  v23 = GameRoutine_1518560(*v14);
+  v23 = SpotAttachmentRecruit_1518560(*v14);
   v24 = v9 | 0x4008;
   if ((v23 & 1) != 0) {
     v24 = v9;
@@ -3599,9 +3599,9 @@ LABEL_11:
     v1 |= 0x4020u;
     goto LABEL_37;
   }
-  if ((GameRoutine_15190c0(v14) & 1) == 0 &&
-      (GameRoutine_1518fe0(v14) & 1) == 0) {
-    v17 = GameRoutine_15191b0(v14);
+  if ((GameHr_15190c0(v14) & 1) == 0 &&
+      (GameHr_1518fe0(v14) & 1) == 0) {
+    v17 = GameHr_15191b0(v14);
   LABEL_35:
     if ((v17 & 1) == 0) {
       v1 |= 0x4008u;
@@ -3682,7 +3682,7 @@ LABEL_52:
        v36)) {
     LODWORD(v35) = *(unsigned __int16*)(v33 + 88);
     if (*(_WORD*)(v33 + 88) != 0) {
-      v37 = GameRoutine_715440();
+      v37 = GameHr_715440();
       v35 = *(unsigned __int16*)(v34 + 72);
       if (*(_WORD*)(v34 + 72) != 0) {
         v38 = *(unsigned __int8**)(v34 + 80);
@@ -5028,10 +5028,10 @@ bool GmapSituation_14dbd80(__int64 a1, __int64 a2)
   __int64 v9;
   _QWORD v11[2];
 
-  v2 = GameRoutine_ae3e80(a1);
+  v2 = GameHr_ae3e80(a1);
   v3 = v2;
   if (v2 != 0) {
-    GameRoutine_1544c00(*(_QWORD*)(*(_QWORD*)GameData_212d740[0] + 8LL), v2);
+    GameHr_1544c00(*(_QWORD*)(*(_QWORD*)GameData_212d740[0] + 8LL), v2);
     v4 = *(_QWORD*)(v3 + 24);
     v5 = *(unsigned __int8*)(v4 + 96);
     v6 = *(_QWORD*)(v4 + 104);
@@ -5256,7 +5256,7 @@ __int64 GmapSituation_14dc120(unsigned int a1)
     v1 = *(unsigned __int8*)(game_GameModeData_instance_ + 15);
     return v1 == (unsigned __int8)a1;
   }
-  v3 = (_QWORD*)GameRoutine_82e5c0(a1);
+  v3 = (_QWORD*)GameVariable_82e5c0(a1);
   if (*v3 != 0 && game_GameModeData_instance_ != 0) {
     result = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v3);

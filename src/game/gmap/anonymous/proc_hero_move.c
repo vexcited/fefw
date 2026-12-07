@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13412c0(_QWORD, _QWORD, float);
+__int64 game_gmap_13412c0(_QWORD, _QWORD, float);
 __int64 UnitActor_81a540(_QWORD, _QWORD, _QWORD);
 __int64 UnitActor_81ab40(_QWORD, float, float);
 extern _UNKNOWN* GameData_212ceb8;
@@ -10,8 +10,8 @@ extern __int128* GameData_212c680;
 extern __int128 GameData_1a83090;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_135bea0(void);
-long double GameRoutine_752d30(_QWORD, _QWORD);
+float GameHr_135bea0(void);
+long double MapUtil_752d30(_QWORD, _QWORD);
 __int64 ProcHeroMove_Unknown2(__int64 a1);
 
 __int64 ProcHeroMove_Unknown2(__int64 a1)
@@ -42,7 +42,7 @@ __int64 ProcHeroMove_Unknown2(__int64 a1)
   float32x4_t v25;
 
   v2 = *(float*)(*(_QWORD*)game_script_hub_g_frame_counter_ptr[0] + 160LL);
-  v3 = GameRoutine_135bea0();
+  v3 = GameHr_135bea0();
   v4 = game_ProcGameSkipView_instance_;
   v5 = *(float*)(a1 + 208) + (float)(v2 * v3);
   v6 = *(float*)(a1 + 160);
@@ -63,7 +63,7 @@ __int64 ProcHeroMove_Unknown2(__int64 a1)
   v11 = vmulq_n_f32(vsubq_f32(*(float32x4_t*)(a1 + 192), v9), v5 / v6);
   LANES128(v11).n128_u32[3] = 0;
   v25 = vaddq_f32(v9, v11);
-  result = GameRoutine_13412c0(v10, &v25, 0x1.0000000000000p+0);
+  result = game_gmap_13412c0(v10, &v25, 0x1.0000000000000p+0);
   if (*(float*)(a1 + 208) >= *(float*)(a1 + 160)) {
     v13 = *(float32x4_t***)(a1 + 152);
     LANES64(v14).n64_u64[0] =
@@ -90,7 +90,7 @@ __int64 ProcHeroMove_Unknown2(__int64 a1)
         v20 = *((_OWORD*)v18 + 4);
         *((_QWORD*)&v20 + 1) = LANES128(v19).n128_u32[2];
         *((_OWORD*)v18 + 4) = v20;
-        GameRoutine_13412c0(*(_QWORD*)(a1 + 152), **(_QWORD**)(a1 + 152) + 32LL,
+        game_gmap_13412c0(*(_QWORD*)(a1 + 152), **(_QWORD**)(a1 + 152) + 32LL,
                             0x1.0000000000000p+0);
         result = UnitActor_81a540(*(_QWORD*)(a1 + 152) + 112LL, 119788728,
                                   GameData_212ceb8);
@@ -113,7 +113,7 @@ __int64 ProcHeroMove_Unknown2(__int64 a1)
       v25 = COERCE_AS(float32x4_t, GameData_1a83090);
     }
     v24 = v15;
-    v17 = GameRoutine_752d30(&v25, &v24);
+    v17 = MapUtil_752d30(&v25, &v24);
     UnitActor_81ab40(v13 + 14, *(float*)&v17 * 0x1.ca5dc00000000p+5,
                      -0x1.0000000000000p+0);
     goto LABEL_18;

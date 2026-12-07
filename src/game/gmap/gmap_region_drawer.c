@@ -13,7 +13,7 @@ __int64 GmapRegionDrawer_Unknown6(__int64 a1);
 _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64* GameRoutine_1993840(__int64);
+__int64* gfxa_1993840(__int64);
 __int64* PrimitiveDrawManager_1994180(__int64* result);
 __int64 Impl_13261c0(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -27,7 +27,7 @@ extern __int64* GameData_212d708;
 extern __int64* GameData_2130e00;
 extern __int64 game_map_MapColorPalette_g_texture_archives;
 float powf(float, float);
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
+float32x4_t* gfxa_1994460(float32x4_t* result);
 unsigned __int64 strlen(const char*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -37,7 +37,7 @@ extern _DWORD game_script_hub_schedule_kHourCycles[24];
 extern __int16 GameData_21caa02;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 void game_gmap_1543010(__int64 a1);
 
 _QWORD* GmapRegionDrawer_Destructor(_QWORD* result)
@@ -250,7 +250,7 @@ void game_gmap_1543010(__int64 a1)
     v32 = v22 + (float)((float)(*(float*)(v18 + 4 * v31) - v22) *
                         (float)(v9 / *(float*)(v7 + 304)));
     *(float*)v1 = v32;
-    *(float*)v1 = GameRoutine_1a0a550(v32, *(float*)(v7 + 308));
+    *(float*)v1 = powf_plt(v32, *(float*)(v7 + 308));
   }
 }
 
@@ -377,7 +377,7 @@ void GmapRegionDrawer_Unknown4(__int64 a1)
   v103 = *(_QWORD*)(a1 + 8);
   if ((*(float (**)(__int64))(*(_QWORD*)(v103 + 8) + 16LL))(v103 + 8) >
       0x0.0p+0f) {
-    GameRoutine_1993840(
+    gfxa_1993840(
         **(_QWORD**)game_map_MapColorPalette_g_texture_archives);
     v1 = **(__int64*************)game_map_MapColorPalette_g_texture_archives;
     *((_DWORD*)v1 + 4328) = 0;
@@ -404,7 +404,7 @@ void GmapRegionDrawer_Unknown4(__int64 a1)
     v12 = *v11;
     v13 = *(float32x4_t**)v12;
     *(_DWORD*)(v12 + 17316) = 1;
-    GameRoutine_1994460(v13);
+    gfxa_1994460(v13);
     v14 = *GameData_2130e00;
     v15 = *(float32x4_t*)(*(_QWORD*)(*GameData_212d708 + 16) + 80LL);
     v110 = vaddq_f32(v15, COERCE_AS(float32x4_t, GameData_1a83880));
@@ -455,7 +455,7 @@ void GmapRegionDrawer_Unknown4(__int64 a1)
             }
             if (v31 == v24) {
             LABEL_27:
-              GameRoutine_1993840(
+              gfxa_1993840(
                   **(_QWORD**)game_map_MapColorPalette_g_texture_archives);
               v32 = *(const char**)(v24 + 32);
               v33 = *(_QWORD***)game_map_MapColorPalette_g_texture_archives;
@@ -472,7 +472,7 @@ void GmapRegionDrawer_Unknown4(__int64 a1)
               v39 = GameData_2130e00;
               v40 = (float32x4_t**)PrimitiveDrawManager_19935e0(
                   v38, (__int64)v36, v37, 0);
-              GameRoutine_1994460(*v40);
+              gfxa_1994460(*v40);
               v41 = (__int64*)fw_memory_g_heap_manager_ptr;
               v42 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 16, 16, 0);
