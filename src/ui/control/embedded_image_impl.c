@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1841c80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18899f0(__int64);
+__int64 GameHr_1841c80(_QWORD, _QWORD, _QWORD);
+__int64 ui_control_18899f0(__int64);
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_ui2d_Pane_GetRuntimeTypeInfoStatic(void);
@@ -29,7 +29,7 @@ __int64* EmbeddedImage_188a0a0(__int64 a1, __int64 a2);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
 __int64 GameRoutine_1841c80_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1841c80");
+                                 __int64) __asm__("GameHr_1841c80");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64
 std___1___hash_memory_alt1(__int64,
@@ -84,7 +84,7 @@ __int64 EmbeddedImage_1889ae0(__int64 a1, __int64 a2)
       v13 = Manager_136a920(ui_Manager_instance_ + 1264, v5, 0, 2u, v12);
       result = 0;
       if ((v13 & 1) != 0) {
-        GameRoutine_18899f0(a1);
+        ui_control_18899f0(a1);
         v14 = *(_QWORD*)(a1 + 80);
         if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22594f0,
                                   memory_order_acquire) &
@@ -136,7 +136,7 @@ __int64 EmbeddedImage_1889bf0(__int64 a1, __int64 a2)
       v7 = Manager_136a920(ui_Manager_instance_ + 1264, v5, 0, 2u, v6);
       result = 0;
       if ((v7 & 1) != 0) {
-        GameRoutine_18899f0(a1);
+        ui_control_18899f0(a1);
         v8 = *(_QWORD*)(a1 + 80);
         if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22594f0,
                                   memory_order_acquire) &
@@ -185,7 +185,7 @@ __int64 EmbeddedImage_1889d00(__int64 a1, __int64 a2)
     if (((*(__int64 (**)(__int64, __int64*))(*(_QWORD*)result + 48LL))(result,
                                                                        &v10) &
          1) != 0) {
-      GameRoutine_18899f0(a1);
+      ui_control_18899f0(a1);
       v5 = *(_QWORD*)(a1 + 80);
       if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22594f0,
                                 memory_order_acquire) &
@@ -227,7 +227,7 @@ __int64 EmbeddedImage_1889df0(__int64 a1, __int64 a2)
   result = *(_QWORD*)(a1 + 80);
   if (result != 0) {
     if ((GameRoutine_1841c80_alt1(result, a2) & 1) != 0) {
-      GameRoutine_18899f0(a1);
+      ui_control_18899f0(a1);
       v4 = *(_QWORD*)(a1 + 80);
       if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22594f0,
                                 memory_order_acquire) &
@@ -278,7 +278,7 @@ __int64 EmbeddedImage_1889eb0(__int64 a1, _BYTE* a2)
       return 0;
     }
   }
-  GameRoutine_18899f0(a1);
+  ui_control_18899f0(a1);
   v6 = *(_QWORD*)(a1 + 80);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22594f0,
                             memory_order_acquire) &
@@ -318,7 +318,7 @@ __int64 EmbeddedImage_1889fc0(__int64 a1, _BYTE* a2)
   if ((Manager_136a920(ui_Manager_instance_ + 1264, v3, 0, 7u, a2) & 1) == 0) {
     return 0;
   }
-  GameRoutine_18899f0(a1);
+  ui_control_18899f0(a1);
   v5 = *(_QWORD*)(a1 + 80);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_22594f0,
                             memory_order_acquire) &

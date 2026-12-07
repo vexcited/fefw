@@ -9,9 +9,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
 
-__int64 GameRoutine_17c1720(__int64);
+__int64 GameHr_17c1720(__int64);
 
-__int64 GameRoutine_17c55b0(__int64);
+__int64 GameHr_17c55b0(__int64);
 
 __int64 GameRoutine_17c89c0(__int64*);
 
@@ -96,11 +96,11 @@ _QWORD* ui_game_17c7dc0(__int64 a1)
   *(_QWORD*)(a1 + 112) = 0;
   *(_QWORD*)(a1 + 117) = 0;
   v3 = fw_memory_HeapManager_Allocate(*v2, 288, 16, 0);
-  GameRoutine_17c55b0(v3);
+  GameHr_17c55b0(v3);
   *GameData_212f628[0] = v3;
   (*(void (**)(__int64))(*(_QWORD*)(v3 + 240) + 16LL))(v3 + 240);
   v4 = fw_memory_HeapManager_Allocate(*v2, 368, 16, 0);
-  GameRoutine_17c1720(v4);
+  GameHr_17c1720(v4);
   *(_QWORD*)GameData_212f5c0[0] = v4;
   result = (_QWORD*)(*(__int64 (**)(__int64))(*(_QWORD*)(v4 + 240) + 16LL))(
       v4 + 240);

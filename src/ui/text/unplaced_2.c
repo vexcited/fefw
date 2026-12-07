@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_19089c0(PSEUDO_X8, __int64,
+__attribute__((swiftcall)) void TextTagProcessor_19089c0(PSEUDO_X8, __int64,
                                                     __int64);
 
 __attribute__((swiftcall)) void
@@ -19,7 +19,7 @@ __attribute__((swiftcall)) void TextTagProcessor_19091a0(PSEUDO_X8, __int64,
 
 __int64 GameRoutine_1905b00();
 
-__int64 GameRoutine_1905b10();
+__int64 GameHr_1905b10();
 
 __int64 GameRoutine_1905b80();
 
@@ -27,7 +27,7 @@ __int64 GameRoutine_5662e0(_QWORD);
 
 __int64 GameRoutine_59d3b0(_QWORD);
 
-__int64 GameRoutine_a488a0(__int64*, __int64);
+__int64 GameHr_a488a0(__int64*, __int64);
 
 __int64 TextBox_566290(__int64);
 
@@ -55,9 +55,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 
 extern int GameData_2175a00;
 
-float GameRoutine_55c190(__int64, float, float);
+float GameHr_55c190(__int64, float, float);
 
-void GameRoutine_19083e0(__int64, unsigned __int64, unsigned __int64, __int64);
+void ui_text_19083e0(__int64, unsigned __int64, unsigned __int64, __int64);
 
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
@@ -167,7 +167,7 @@ _FLOAT2 ui_text_190a0c0(float* a1, __int64 a2, float* a3, _QWORD* a4,
   v72 = v13;
   v14 = (__int64*)*GameData_212eb78[0];
   v15 = GameRoutine_59d3b0(v6);
-  v16 = GameRoutine_a488a0(v14, v15);
+  v16 = GameHr_a488a0(v14, v15);
   if (v16 != 0 && (v17 = *(_QWORD*)(v16 + 8)) != 0) {
     v18 = *(_QWORD*)(v17 + 20);
   }
@@ -230,9 +230,9 @@ _FLOAT2 ui_text_190a0c0(float* a1, __int64 a2, float* a3, _QWORD* a4,
     v39_.v43 = v56_.v60;
     v39_.v39 = v56_.v56;
     memset((__int64)&v39_.v51, 0, 0x114u);
-    GameRoutine_55c190((__int64)&v39_.v39, v27, v28);
+    GameHr_55c190((__int64)&v39_.v39, v27, v28);
     *(float*)&v39_.v46 = v13;
-    GameRoutine_19083e0((__int64)&v39_.v39, v68_.v68, v29, (__int64)&v39_.v39);
+    ui_text_19083e0((__int64)&v39_.v39, v68_.v68, v29, (__int64)&v39_.v39);
     v30 = *((float*)&v39_.v52 + 1) - *((float*)&v39_.v51 + 1);
     v74 = *(_QWORD*)v71;
     *a1 = *(float*)&v39_.v52 - *(float*)&v39_.v51;

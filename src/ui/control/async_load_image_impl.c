@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_576600(_QWORD, _QWORD);
-__int64 GameRoutine_5fc1f0(_QWORD);
-__int64 GameRoutine_636000(__int64, unsigned __int64);
+__int64 GameHr_576600(_QWORD, _QWORD);
+__int64 GameHr_5fc1f0(_QWORD);
+__int64 GameHr_636000(__int64, unsigned __int64);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -48,7 +48,7 @@ __int64 AsyncLoadImage_17e48a0(__int64 a1, __int64 a2, __int64 a3, _QWORD* a4)
   __int64 v7;
   __int64* v8;
 
-  v5 = GameRoutine_576600(a3, *a4);
+  v5 = GameHr_576600(a3, *a4);
   v7 = 0;
   if (a2 != 0) {
     v6 = v5;
@@ -234,7 +234,7 @@ __int64 AsyncLoadImage_17e51e0(__int64 a1)
     return 0;
   }
   if (*(_BYTE*)(a1 + 160) == 1) {
-    GameRoutine_636000(*(_QWORD*)(*(_QWORD*)(v1 + 208) + 8LL),
+    GameHr_636000(*(_QWORD*)(*(_QWORD*)(v1 + 208) + 8LL),
                        *(_QWORD*)(v1 + 208));
     v1 = *(_QWORD*)(a1 + 152);
   }
@@ -247,7 +247,7 @@ __int64 AsyncLoadImage_17e51e0(__int64 a1)
   }
   v6 = *(_QWORD*)(a1 + 152);
   v7 = *(
-      __int64**)(GameRoutine_5fc1f0(*(_QWORD*)(*(_QWORD*)(v6 + 208) + 592LL)) +
+      __int64**)(GameHr_5fc1f0(*(_QWORD*)(*(_QWORD*)(v6 + 208) + 592LL)) +
                  40);
   v8 = *(_QWORD*)(v6 + 184);
   v9 = *v7;

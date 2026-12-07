@@ -11,7 +11,7 @@ extern __int64* GameData_212ce98[2];
 extern __int64* GameData_212cfb8[11];
 extern __int64 GameData_21c9b78;
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void ui_1836ca0(__int64* a1, unsigned __int8 a2);
 
 void ui_1836ca0(__int64* a1, unsigned __int8 a2)
@@ -75,7 +75,7 @@ void ui_1836ca0(__int64* a1, unsigned __int8 a2)
   }
   v11 = ui_LayoutAccessor_FindTextBox(a1 + 3, (__int64)v10);
   if (v11 != 0) {
-    GameRoutine_156c5d0(v11, (__int64)&GameData_1a9f09e, 0);
+    game_156c5d0(v11, (__int64)&GameData_1a9f09e, 0);
   }
   if ((v8 & 1) != 0) {
     v12 = "Player_Terrain01/T_Txt";
@@ -85,7 +85,7 @@ void ui_1836ca0(__int64* a1, unsigned __int8 a2)
   }
   v13 = ui_LayoutAccessor_FindTextBox(a1 + 3, (__int64)v12);
   if (v13 != 0) {
-    GameRoutine_156c5d0(v13, (__int64)&GameData_1a9f09e, 0);
+    game_156c5d0(v13, (__int64)&GameData_1a9f09e, 0);
   }
   v15 = (v9 & 0x8000) == 0 && v7 != 0;
   if (v6 == 0 && !v15) {

@@ -7,7 +7,7 @@ __int64 GameRoutine_190ad40(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-char* GameRoutine_1905ba0(char**, char*);
+char* GameHr_1905ba0(char**, char*);
 extern __int64 (*ui_text_TextSelector_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212e348;
@@ -29,7 +29,7 @@ extern char* GameData_20ff340[5];
 __attribute__((swiftcall)) void
 TextSelector_19063a0_alt1(PSEUDO_X8 x8_, _QWORD* result, __int64 a2, __int64 a3,
                           __int64 a4, int a5) __asm__("TextSelector_19063a0");
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3);
 _QWORD* GameHr_190ad40(__int64*, __int64*);
@@ -1712,7 +1712,7 @@ char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3)
             else {
               *(_WORD*)result = 0;
             }
-            result = (char*)GameRoutine_1a09ce0(
+            result = (char*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
                 (__int64)result, (const char*)(v18 + 2), v20 - 2);
             v3 = *a3;
             a2 = v23;
@@ -1730,7 +1730,7 @@ char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3)
             else {
               *(_WORD*)a2 = 0;
             }
-            return (char*)GameRoutine_1a09ce0(a2, (const char*)(v29 + 2),
+            return (char*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, (const char*)(v29 + 2),
                                               v31 - 2);
           }
         }
@@ -1748,7 +1748,7 @@ char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3)
           else {
             *(_WORD*)result = 0;
           }
-          GameRoutine_1a09ce0((__int64)result, (const char*)(v10 + 2), v11 - 2);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)result, (const char*)(v10 + 2), v11 - 2);
           v3 = *a3;
           a2 = v16;
         }

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
-__int64 GameRoutine_1647b80(__int64, const char**);
+__int64 GameHr_1647b80(__int64, const char**);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern _UNKNOWN* GameData_212c730;
@@ -34,7 +34,7 @@ __int64 ui_game_13fa850(__int64 a1, char** a2)
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1648, 16, 0);
   f_.v12[0] = *a2;
-  GameRoutine_1647b80(v4, f_.v12);
+  GameHr_1647b80(v4, f_.v12);
   v5 = GameData_2130d38[0];
   *(_WORD*)(v4 + 1496) = 0;
   *(_QWORD*)(v4 + 1552) = 0;

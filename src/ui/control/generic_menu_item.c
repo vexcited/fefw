@@ -5,7 +5,7 @@
 __int64 Element_18863e0(__int64, _QWORD*, char);
 __int64 GenericMenuItem_188d1f0(_QWORD* a1);
 __int64* GameRoutine_1889230(__int64, __int64, __int64);
-__int64 GameRoutine_5766a0(_QWORD, _QWORD);
+__int64 GameHr_5766a0(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 MenuItem_188afa0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -27,7 +27,7 @@ extern char* GameData_20ffc80;
 __attribute__((swiftcall)) void
 GenericMenuItem_188ce90(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
 __int64 GameRoutine_5766a0_alt1(__int64,
-                                const char*) __asm__("GameRoutine_5766a0");
+                                const char*) __asm__("GameHr_5766a0");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

@@ -5,7 +5,7 @@
 _BYTE* ControlCreator_1363080(_BYTE* result, unsigned int);
 __int64 ControlCreator_1362b40(__int64 result);
 __int64 GameRoutine_13636c0(__int64 result);
-__int64 GameRoutine_1369840(_QWORD);
+__int64 GameHr_1369840(_QWORD);
 __int64 GameRoutine_606390(_QWORD);
 __int64 GameRoutine_606500(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);

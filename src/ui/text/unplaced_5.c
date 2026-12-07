@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* TextBox_5664a0(_QWORD* result, int*, __int64, unsigned int);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_190af20();
@@ -66,7 +66,7 @@ void ui_text_19083e0(__int64 a1, unsigned __int64 a2, unsigned __int64 a3,
     __int64 v54;
   } v53_;
 
-  GameRoutine_1a0ba50(a1 + 104, 0, 0x114u);
+  memset_plt(a1 + 104, 0, 0x114u);
   if (a4[5] == 0 || a2 == 0 || a3 == 0) {
     return;
   }
@@ -153,7 +153,7 @@ void ui_text_19083e0(__int64 a1, unsigned __int64 a2, unsigned __int64 a3,
         v29[1] = (unsigned __int64)v16;
         v30 = v26 + v18 - 16 * v20;
         v11 = (char*)(v26 + v18 + 16);
-        GameRoutine_1a0b950(v30, v23, v18);
+        memcpy_plt(v30, v23, v18);
         if (v23 != 0) {
           v31 = 128;
           if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -264,7 +264,7 @@ LABEL_64:
   *((_QWORD*)v37 + 1) = v32;
   v39 = (__int64)&v33[v36 + -16 * v34];
   v11 = &v33[v36 + 16];
-  GameRoutine_1a0b950(v39, v10, v38);
+  memcpy_plt(v39, v10, v38);
   if (v10 != 0) {
     v40 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

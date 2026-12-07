@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13681c0(_QWORD, _QWORD);
+__int64 game_13681c0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -17,7 +17,7 @@ extern __int64 ui_Manager_instance_;
 __int64 EmbeddedImage_188a200_alt1(__int64 a1,
                                    __int64 a2) __asm__("EmbeddedImage_188a200");
 __int64 AsyncLoadImage_17e48a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576740(_QWORD, _QWORD);
+__int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 Pane_58fac0(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -33,7 +33,7 @@ std___1___hash_memory_alt1(__int64,
                            unsigned __int64) __asm__("std___1___hash_memory");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_13681c0_alt1(_QWORD*,
-                              unsigned __int64) __asm__("GameRoutine_13681c0");
+                              unsigned __int64) __asm__("game_13681c0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -99,15 +99,15 @@ __attribute__((swiftcall)) void EmbeddedImage_18895c0(PSEUDO_X8 x8_, __int64 a1,
   v19[1] = 5;
   v9[13] = AsyncLoadImage_17e48a0(v10, a2, a1, v19);
   v15 = Pane_58fac0(*(_QWORD*)(a2 + 24), "Margin");
-  if (v15 != 0 || (v15 = GameRoutine_576740(a1, "Margin")) != 0) {
+  if (v15 != 0 || (v15 = GameHr_576740(a1, "Margin")) != 0) {
     *((float*)v9 + 30) = (float)*(int*)(v15 + *(unsigned int*)(v15 + 4));
   }
   v16 = Pane_58fac0(*(_QWORD*)(a2 + 24), "FixedWidth");
-  if (v16 != 0 || (v16 = GameRoutine_576740(a1, "FixedWidth")) != 0) {
+  if (v16 != 0 || (v16 = GameHr_576740(a1, "FixedWidth")) != 0) {
     *((float*)v9 + 31) = (float)*(int*)(v16 + *(unsigned int*)(v16 + 4));
   }
   v17 = Pane_58fac0(*(_QWORD*)(a2 + 24), "FixedHeight");
-  if (v17 != 0 || (v17 = GameRoutine_576740(a1, "FixedHeight")) != 0) {
+  if (v17 != 0 || (v17 = GameHr_576740(a1, "FixedHeight")) != 0) {
     *((float*)v9 + 32) = (float)*(int*)(v17 + *(unsigned int*)(v17 + 4));
   }
   result = (*(__int64 (**)(_QWORD*, _QWORD))(v9[3] + 40LL))(v10, 0);

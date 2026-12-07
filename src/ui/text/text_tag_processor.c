@@ -5,20 +5,20 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1909a50(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1909b00(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1909b00(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1909ba0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1909c50(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_55c2c0(_QWORD);
-__int64 GameRoutine_561000(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_561100(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1909c50(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_55c2c0(_QWORD);
+__int64 GameHr_561000(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_561100(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5612a0(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(long double, double);
-char* GameRoutine_1905ba0(char**, char*);
+char* GameHr_1905ba0(char**, char*);
 extern __int64 fw_memory_g_heap_manager_ptr;
-float GameRoutine_55c240(_QWORD);
-float GameRoutine_55c280(_QWORD);
+float GameHr_55c240(_QWORD);
+float GameHr_55c280(_QWORD);
 void __attribute__((noreturn)) GameRoutine_190af40(void);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 __int64 TextTagProcessor_Unknown6(__int64 a1, _DWORD** a2);
@@ -29,9 +29,9 @@ __int64 nn_util_PickOutCharacterFromUtf8String(_QWORD, _QWORD);
 __int64 TextTagProcessor_561320(__int64 a1, _BYTE* a2, __int64 a3);
 _QWORD* TextTagProcessor_1909b00(_QWORD* result, __int64, _DWORD**, __int64);
 __int64 GameRoutine_561000_alt1(__int64, int,
-                                float*) __asm__("GameRoutine_561000");
+                                float*) __asm__("GameHr_561000");
 __int64 GameRoutine_561100_alt1(__int64, float*, float*,
-                                int) __asm__("GameRoutine_561100");
+                                int) __asm__("GameHr_561100");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(

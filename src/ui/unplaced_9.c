@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09c60(__int64, int, unsigned __int64);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memchr_plt(__int64, int, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 LayoutEx_57cfc0(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 ui_155e4a0(__int64 a1, __int64 a2, char* a3);
@@ -64,7 +64,7 @@ __int64 ui_155e4a0(__int64 a1, __int64 a2, char* a3)
   if (a2 == 0 || a3 == nullptr) {
     return result;
   }
-  v7 = GameRoutine_1a09c70(a3);
+  v7 = strlen_plt(a3);
   if (v7 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_76;
   }
@@ -89,7 +89,7 @@ __int64 ui_155e4a0(__int64 a1, __int64 a2, char* a3)
       goto LABEL_12;
     }
   }
-  GameRoutine_1a0b950((__int64)v9, (__int64)a3, v8);
+  memcpy_plt((__int64)v9, (__int64)a3, v8);
 LABEL_12:
   v9[v8] = 0;
   if ((f_.v42 & 1) != 0) {
@@ -108,7 +108,7 @@ LABEL_12:
     v13 = &v11[v12];
     v14 = (__int64)v11;
     while (1) {
-      v15 = GameRoutine_1a09c60(v14, 47, v12);
+      v15 = memchr_plt(v14, 47, v12);
       if (v15 == 0) {
         goto LABEL_30;
       }
@@ -125,7 +125,7 @@ LABEL_12:
       v16 = v15 - (_QWORD)v11;
       if (v15 - (_QWORD)v11 != -1) {
         v17 = v15;
-        v18 = GameRoutine_1a09c70((const char*)(v15 + 1));
+        v18 = strlen_plt((const char*)(v15 + 1));
         if (v18 >= 0xFFFFFFFFFFFFFFF7LL) {
           goto LABEL_76;
         }
@@ -187,7 +187,7 @@ LABEL_12:
                   goto LABEL_58;
                 }
               }
-              GameRoutine_1a0b940((__int64)v30, (__int64)v28, v29);
+              memmove_plt((__int64)v30, (__int64)v28, v29);
             LABEL_58:
               v30[v29] = 0;
               if ((f_.v38[0] & 1) != 0) {
@@ -236,7 +236,7 @@ LABEL_12:
             String_60a1d0();
           }
         }
-        GameRoutine_1a0b940((__int64)v20, v17 + 1, v19);
+        memmove_plt((__int64)v20, v17 + 1, v19);
         goto LABEL_43;
       }
     }
@@ -309,7 +309,7 @@ __int64 ui_155f760(__int64 a1, __int64 a2, char* a3)
   if (a2 == 0 || a3 == nullptr) {
     return result;
   }
-  v7 = GameRoutine_1a09c70(a3);
+  v7 = strlen_plt(a3);
   if (v7 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_75;
   }
@@ -334,7 +334,7 @@ __int64 ui_155f760(__int64 a1, __int64 a2, char* a3)
       goto LABEL_12;
     }
   }
-  GameRoutine_1a0b950((__int64)v9, (__int64)a3, v8);
+  memcpy_plt((__int64)v9, (__int64)a3, v8);
 LABEL_12:
   v9[v8] = 0;
   if ((f_.v42 & 1) != 0) {
@@ -353,7 +353,7 @@ LABEL_12:
     v13 = &v11[v12];
     v14 = (__int64)v11;
     while (1) {
-      v15 = GameRoutine_1a09c60(v14, 47, v12);
+      v15 = memchr_plt(v14, 47, v12);
       if (v15 == 0) {
         goto LABEL_30;
       }
@@ -370,7 +370,7 @@ LABEL_12:
       v16 = v15 - (_QWORD)v11;
       if (v15 - (_QWORD)v11 != -1) {
         v17 = v15;
-        v18 = GameRoutine_1a09c70((const char*)(v15 + 1));
+        v18 = strlen_plt((const char*)(v15 + 1));
         if (v18 >= 0xFFFFFFFFFFFFFFF7LL) {
           goto LABEL_75;
         }
@@ -432,7 +432,7 @@ LABEL_12:
                   goto LABEL_57;
                 }
               }
-              GameRoutine_1a0b940((__int64)v30, (__int64)v28, v29);
+              memmove_plt((__int64)v30, (__int64)v28, v29);
             LABEL_57:
               v30[v29] = 0;
               if ((f_.v38[0] & 1) != 0) {
@@ -481,7 +481,7 @@ LABEL_12:
             String_60a1d0();
           }
         }
-        GameRoutine_1a0b940((__int64)v20, v17 + 1, v19);
+        memmove_plt((__int64)v20, v17 + 1, v19);
         goto LABEL_42;
       }
     }

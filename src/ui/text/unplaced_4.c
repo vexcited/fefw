@@ -16,7 +16,7 @@ __attribute__((swiftcall)) void TextTagProcessor_19091a0(PSEUDO_X8, __int64,
 
 __int64 GameRoutine_1905b00();
 
-__int64 GameRoutine_1905b10();
+__int64 GameHr_1905b10();
 
 __int64 GameRoutine_1905b80();
 

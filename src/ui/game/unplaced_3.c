@@ -30,7 +30,7 @@ extern __int64 GameData_212d690;
 __int64 ui_game_19ac9e0(__int64 a1, int a2, int a3, int a4, unsigned __int8 a5,
                         int a6);
 
-__int64 GameRoutine_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 
@@ -72,7 +72,7 @@ __attribute__((swiftcall)) void ui_game_18b35a0(PSEUDO_X8 x8_, __int64 a1,
   v8[1] = 0;
   v8[2] = 0;
   *v8 = GameData_21050e0;
-  GameRoutine_18b26a0(v8 + 3, a1, a2, a3);
+  GameHr_18b26a0(v8 + 3, a1, a2, a3);
   v10[138] = 0;
   v10[139] = 0;
   v10[3] = game_gameui_control_InfoItemSkill_vtable;

@@ -4,9 +4,9 @@
 
 __int64 GameHr_89b900(_QWORD);
 __int64 GameHr_95f500(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_89aac0(_QWORD, _QWORD);
-__int64 GameRoutine_95e0e0(_QWORD, _QWORD);
-__int64 GameRoutine_95f930(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_89aac0(_QWORD, _QWORD);
+__int64 GameHr_95e0e0(_QWORD, _QWORD);
+__int64 GameHr_95f930(_QWORD, _QWORD, _QWORD);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 game_149e9e0(_QWORD);
 __int64 game_UnitItemList_Find_70f780(_QWORD, __int64);
@@ -101,7 +101,7 @@ __int64 ui_control_8b7900(__int64 a1)
         }
       }
       v22 = game_TransporterConst_List_instance__ptr[0];
-      v23 = GameRoutine_89aac0(
+      v23 = GameHr_89aac0(
           *(_QWORD*)(*(_QWORD*)game_TransporterConst_List_instance__ptr[0] +
                      8LL),
           &v33);
@@ -154,7 +154,7 @@ __int64 ui_control_8b7900(__int64 a1)
   if (game_GameModeData_instance_ != 0) {
     GameVariable_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48), v4, 1);
   }
-  v5 = GameRoutine_95e0e0(*(_QWORD*)(a1 + 152), *(_QWORD*)(a1 + 160));
+  v5 = GameHr_95e0e0(*(_QWORD*)(a1 + 152), *(_QWORD*)(a1 + 160));
   result = game_Unit_RollPercent(*(_QWORD*)(a1 + 152), v5);
   v7 = result;
   if ((result & 1) == 0) {
@@ -167,7 +167,7 @@ __int64 ui_control_8b7900(__int64 a1)
   }
   GameHr_95f500(0, *(_QWORD*)(a1 + 168), *(_QWORD*)(a1 + 152),
                 *(_QWORD*)(a1 + 160));
-  result = GameRoutine_95f930(0, *(_QWORD*)(a1 + 152), *(_QWORD*)(a1 + 160));
+  result = GameHr_95f930(0, *(_QWORD*)(a1 + 152), *(_QWORD*)(a1 + 160));
   v8 = 0;
   v9 = *v2;
   if (*v2 != 0) {

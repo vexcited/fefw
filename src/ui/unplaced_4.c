@@ -20,7 +20,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-bool GameRoutine_1651fc0(__int64);
+bool GameHr_1651fc0(__int64);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 char* game_util_Format(const char*, ...);
 extern _BYTE GameData_1bee1cc[80];
@@ -28,7 +28,7 @@ extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212c790;
 extern __int64 GameData_225e7a0;
 extern char GameData_1a9f09e;
-void GameRoutine_159da00(__int64*, unsigned int, unsigned int);
+void game_159da00(__int64*, unsigned int, unsigned int);
 __int64 ui_1572370(__int64* a1, char a2);
 __int64 ui_1685800(__int64* a1, unsigned __int8 a2);
 __int64 ui_1839560(__int64 a1, char a2, unsigned int a3);
@@ -40,7 +40,7 @@ __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 ui_LayoutAccessor_FindAlignment_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindAlignment");
 __int64 ui_LayoutAccessor_SetPriority(__int64 result, int);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_21ca000;
@@ -54,7 +54,7 @@ extern char** msg_MessageManager_empty_text__ptr;
 extern int GameData_21f8110;
 extern int GameData_21f8130;
 float LayoutAccessor_155d940(__int64*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_60a310();
 void game_gameui_157cb40(__int64*, int, __int64, __int64, unsigned int, char);
 void ui_1565800(char* a1, __int64 a2, char a3, int a4, int a5);
@@ -516,11 +516,11 @@ LABEL_62:
   } while (v38 != 768);
   v55 = ui_LayoutAccessor_FindTextBox((__int64*)(v5 + 168), (__int64)"T_Title");
   if (v55 != 0) {
-    GameRoutine_156c5d0(v55, (__int64)" ", 0);
+    game_156c5d0(v55, (__int64)" ", 0);
   }
   v56 = ui_LayoutAccessor_FindTextBox((__int64*)(v5 + 168), (__int64)"T_Help");
   if (v56 != 0) {
-    GameRoutine_156c5d0(v56, (__int64)" ", 0);
+    game_156c5d0(v56, (__int64)" ", 0);
   }
   if (v103 == 0) {
     if (v104 == 0) {
@@ -531,13 +531,13 @@ LABEL_62:
     v58 =
         ui_LayoutAccessor_FindTextBox((__int64*)(v5 + 168), (__int64)"T_Help");
     if (v58 != 0) {
-      GameRoutine_156c5d0(v58, v104, 0);
+      game_156c5d0(v58, v104, 0);
     }
     goto LABEL_123;
   }
   v57 = ui_LayoutAccessor_FindTextBox((__int64*)(v5 + 168), (__int64)"T_Title");
   if (v57 != 0) {
-    GameRoutine_156c5d0(v57, v103, 0);
+    game_156c5d0(v57, v103, 0);
   }
   if (v104 != 0) {
     goto LABEL_121;
@@ -582,12 +582,12 @@ LABEL_126:
       v109_.v112 = 0xFFFF0006FFFF0005LL;
       v109_.v126 = 8;
       v109_.v113 = (__int64 (***)(void))0xFFFF0008FFFF0007LL;
-      v63 = GameRoutine_a4dbe0(v62, v61, 0, &v109_.v109);
+      v63 = task_a4dbe0(v62, v61, 0, &v109_.v109);
       if (v63 != nullptr) {
         v64 = (__int64)v63;
         v65 = ui_LayoutAccessor_FindTextBox((__int64*)v40, (__int64)"T_Title");
         if (v65 != 0) {
-          GameRoutine_156c5d0(v65, v64, 0);
+          game_156c5d0(v65, v64, 0);
         }
       }
       v66 = ui_LayoutAccessor_FindAlignment_alt1((__int64*)v40,
@@ -1036,7 +1036,7 @@ __int64 ui_1685800(__int64* a1, unsigned __int8 a2)
                                                1);
               v40 = *(_QWORD*)(v39 + 8);
               if ((*(_QWORD*)(v40 + 96) | *(_QWORD*)(v40 + 552)) == 0) {
-                if (GameRoutine_1651fc0(v40)) {
+                if (GameHr_1651fc0(v40)) {
                   v41 = "StatusPlayer_Fixed";
                 }
                 else {
@@ -1136,7 +1136,7 @@ __int64 ui_1839560(__int64 a1, char a2, unsigned int a3)
       v10 = std___1___shared_weak_count_lock(v7);
       if (v10 != 0) {
         v11 = v10;
-        GameRoutine_159da00(v8, a3, 0);
+        game_159da00(v8, a3, 0);
         if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);

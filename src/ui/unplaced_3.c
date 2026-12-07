@@ -9,7 +9,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64* GameRoutine_1567fc0(_QWORD*, unsigned __int8*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_156d320();
+__int64 GameHr_156d320();
 __int64 LayoutAccessor_155cda0(__int64 result, const char*, const char*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1563280(__int64*, __int64, char);
@@ -67,7 +67,7 @@ float LayoutAccessor_155d940(__int64*);
 int memcmp(__int64, __int64, unsigned __int64);
 unsigned __int64 strlen(const char*);
 void GameHr_16832b0(_QWORD*, __int64, __int64, __int64, const char*);
-void GameRoutine_156c910(__int64, const char*, int, ...);
+void game_156c910(__int64, const char*, int, ...);
 void __attribute__((noreturn)) GameRoutine_1654e20();
 void __attribute__((noreturn)) GameRoutine_1686400();
 void __attribute__((noreturn)) GameRoutine_60a210();
@@ -105,7 +105,7 @@ __int64 ui_1564dd0()
   } v10_;
   unsigned int v12;
 
-  result = GameRoutine_156d320();
+  result = GameHr_156d320();
   if (result != 0) {
     v1 = *(unsigned __int16*)(result + 16);
     v2 = GameData_212c878[0];
@@ -613,7 +613,7 @@ LABEL_11:
         if (v17 != 0) {
           v18 = __dynamic_cast(v17, GameData_212d670[0], GameData_212d690, 0);
           if (v18 != 0) {
-            GameRoutine_156c910(v18, "%d", 1, a2);
+            game_156c910(v18, "%d", 1, a2);
           }
         }
         if (a3 != 5) {

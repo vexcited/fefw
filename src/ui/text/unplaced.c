@@ -11,12 +11,12 @@ __attribute__((swiftcall)) void GameRoutine_1908f00(PSEUDO_X8, __int64,
 __attribute__((swiftcall)) void GameRoutine_19091a0(PSEUDO_X8, __int64,
                                                     __int64);
 __int64 GameRoutine_1905b00();
-__int64 GameRoutine_1905b10();
+__int64 GameHr_1905b10();
 __int64 GameRoutine_1905b70();
 __int64 GameRoutine_1905b80();
-__int64 GameRoutine_19083e0(__int64, unsigned __int64, unsigned __int64,
+__int64 ui_text_19083e0(__int64, unsigned __int64, unsigned __int64,
                             __int64, __int64, __int64);
-__int64 GameRoutine_55c190(_QWORD, float, float);
+__int64 GameHr_55c190(_QWORD, float, float);
 __int64 GameRoutine_5662e0(_QWORD);
 __int64 GameRoutine_59d3b0(_QWORD);
 __int64 TextBox_566290(_QWORD);
@@ -32,9 +32,9 @@ __int64 ui_text_190a640(__int64 a1);
 __int64 TextBox_566290_alt1(__int64) __asm__("TextBox_566290");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 float GameRoutine_55c190_alt1(__int64, float,
-                              float) __asm__("GameRoutine_55c190");
+                              float) __asm__("GameHr_55c190");
 void GameRoutine_19083e0_alt1(__int64, unsigned __int64, unsigned __int64,
-                              __int64) __asm__("GameRoutine_19083e0");
+                              __int64) __asm__("ui_text_19083e0");
 __attribute__((swiftcall)) void TextTagProcessor_19089c0(PSEUDO_X8, __int64,
                                                          __int64);
 __attribute__((swiftcall)) void TextTagProcessor_1908c60(PSEUDO_X8, __int64,
@@ -163,7 +163,7 @@ LABEL_6:
   (*(void (**)(__int64))(*v17_.v18 + v3))((__int64)v17_.v18);
 LABEL_11:
   v17_.v17[0] = GameData_210fc28;
-  v17_.v17[1] = GameRoutine_1905b10;
+  v17_.v17[1] = GameHr_1905b10;
   v17_.v18 = v17_.v17;
   TextTagProcessor_1908c60((void*)((__int64)v15_.v15), a1, (__int64)v17_.v17);
   if (v15_.v16 == v15_.v15) {

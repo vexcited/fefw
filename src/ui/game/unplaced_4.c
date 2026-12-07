@@ -4,7 +4,7 @@
 
 _QWORD* Element_1886290(__int64, const char**);
 __int64 Element_1884860(__int64, __int64, __int64, __int64);
-__int64 GameRoutine_576600(__int64, const char*);
+__int64 GameHr_576600(__int64, const char*);
 __int64 LayoutEx_579160(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 ui_control_1888c80(__int64, __int64, __int64);
@@ -20,7 +20,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char* GameData_21004f8;
 extern char* GameData_2100508;
 extern char* GameData_2100518;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void ui_game_188f010(PSEUDO_X8 x8_, __int64 a1,
                                                 __int64 a2, __int64 a3);
@@ -69,26 +69,26 @@ __attribute__((swiftcall)) void ui_game_188f010(PSEUDO_X8 x8_, __int64 a1,
   v15 = GameData_2100500;
   *(_QWORD*)v12 = GameData_21004f8;
   *(_QWORD*)(v12 + 8) = v15;
-  v16 = (const char*)GameRoutine_576600(a1, "Text");
+  v16 = (const char*)GameHr_576600(a1, "Text");
   if (v16 != nullptr) {
     v22_.v22 = v16;
-    v22_.v23 = GameRoutine_1a09c70(v16);
+    v22_.v23 = strlen_plt(v16);
     if (v22_.v23 != 0) {
       ui_control_1888c80((__int64)(v10 + 29), v12, (__int64)&v22_.v22);
     }
   }
-  v17 = (const char*)GameRoutine_576600(a1, *(const char**)(v12 + 16));
+  v17 = (const char*)GameHr_576600(a1, *(const char**)(v12 + 16));
   if (v17 != nullptr) {
     v22_.v22 = v17;
-    v22_.v23 = GameRoutine_1a09c70(v17);
+    v22_.v23 = strlen_plt(v17);
     if (v22_.v23 != 0) {
       ui_control_1888c80((__int64)(v10 + 29), v12 + 16, (__int64)&v22_.v22);
     }
   }
-  v18 = (const char*)GameRoutine_576600(a1, *(const char**)(v12 + 32));
+  v18 = (const char*)GameHr_576600(a1, *(const char**)(v12 + 32));
   if (v18 != nullptr) {
     v22_.v22 = v18;
-    v22_.v23 = GameRoutine_1a09c70(v18);
+    v22_.v23 = strlen_plt(v18);
     if (v22_.v23 != 0) {
       ui_control_1888c80((__int64)(v10 + 29), v12 + 32, (__int64)&v22_.v22);
     }

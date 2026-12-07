@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* AnimTransformBasic_570de0(_QWORD* result, __int64);
-_QWORD* GameRoutine_9bea80(_QWORD*, __int64*);
+_QWORD* GameHr_9bea80(_QWORD*, __int64*);
 __int64 AnimTransformBasic_570f40(__int64);
 __int64 AnimTransformBasic_570f60(__int64);
 __int64 Layout_57b830(__int64, const char*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned __int128 ui_15623e0(__int64* a1, char* a2);
 
 unsigned __int128 ui_15623e0(__int64* a1, char* a2)
@@ -38,9 +38,9 @@ unsigned __int128 ui_15623e0(__int64* a1, char* a2)
     v3 = (char*)a1[11];
     if (v3 != nullptr) {
       v15_.v15 = a2;
-      v15_.v16 = GameRoutine_1a09c70(a2);
+      v15_.v16 = strlen_plt(a2);
       if (v15_.v16 != 0 &&
-          (v4 = GameRoutine_9bea80(v3, (__int64*)&v15_.v15)) != nullptr) {
+          (v4 = GameHr_9bea80(v3, (__int64*)&v15_.v15)) != nullptr) {
         v3 = (char*)v4[5];
         v14 = v4[6];
         if (v14 != 0) {
@@ -79,7 +79,7 @@ unsigned __int128 ui_15623e0(__int64* a1, char* a2)
         v12 = (const char*)AnimTransformBasic_570f60((__int64)&v15_.v15);
         v3 = (char*)v12;
       LABEL_26:
-        v14 = GameRoutine_1a09c70(v12);
+        v14 = strlen_plt(v12);
       }
     }
   }

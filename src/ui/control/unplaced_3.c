@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void Pane_58dfa0(PSEUDO_X8, __int64);
-__int64* GameRoutine_1889100(__int64* result, __int64*, __int64*);
+__int64* GameHr_1889100(__int64* result, __int64*, __int64*);
 __int64* ui_control_1888dc0(__int64, __int64);
 unsigned __int128
 ui_control_1888dc0_pair(__int64, __int64) __asm__("ui_control_1888dc0");
-__int64 GameRoutine_5766a0(__int64, const char*);
+__int64 GameHr_5766a0(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___hash_memory(__int64, unsigned __int64);
 extern __int64 (*GameData_20ffc38[])();
@@ -21,7 +21,7 @@ extern char* GameData_20ffc50;
 extern char* GameData_20ffc60;
 extern char* GameData_20ffc70;
 extern char* GameData_20ffc80;
-unsigned __int64 GameRoutine_1889360(__int64*, __int64*, const char**);
+unsigned __int64 GameHr_1889360(__int64*, __int64*, const char**);
 void MenuItem_188afa0(_QWORD*, __int64, __int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 // Three floats come back in s0 to s2.
@@ -136,7 +136,7 @@ unsigned __int128 ui_control_1888c80(__int64 a1, __int64* a2, __int64* a3)
                                       64, 16, 0);
   *(_QWORD*)v7 = 0;
   *(_QWORD*)(v7 + 8) = 0;
-  GameRoutine_1889100((__int64*)(v7 + 16), a2, a3);
+  GameHr_1889100((__int64*)(v7 + 16), a2, a3);
   v8 = *(unsigned __int8*)(v7 + 16);
   v9 = (v8 & 1) == 0;
   v10 = v8 >> 1;
@@ -214,7 +214,7 @@ unsigned __int128 ui_control_1889230(__int64 a1, __int64* a2, const char** a3)
                                       64, 16, 0);
   *(_QWORD*)v7 = 0;
   *(_QWORD*)(v7 + 8) = 0;
-  GameRoutine_1889360((__int64*)(v7 + 16), a2, a3);
+  GameHr_1889360((__int64*)(v7 + 16), a2, a3);
   v8 = *(unsigned __int8*)(v7 + 16);
   v9 = (v8 & 1) == 0;
   v10 = v8 >> 1;
@@ -297,19 +297,19 @@ void ui_control_188ca50(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4)
   v9 = GameData_20ffc68;
   *(_QWORD*)(v5 + 16) = GameData_20ffc60;
   *(_QWORD*)(v5 + 24) = v9;
-  v11 = (const char*)GameRoutine_5766a0(a2, "Default");
+  v11 = (const char*)GameHr_5766a0(a2, "Default");
   if (v11 != nullptr) {
     ui_control_1889230((__int64)(a1 + 31), (__int64*)v5, &v11);
   }
-  v11 = (const char*)GameRoutine_5766a0(a2, *(const char**)(v5 + 16));
+  v11 = (const char*)GameHr_5766a0(a2, *(const char**)(v5 + 16));
   if (v11 != nullptr) {
     ui_control_1889230((__int64)(a1 + 31), (__int64*)(v5 + 16), &v11);
   }
-  v11 = (const char*)GameRoutine_5766a0(a2, *(const char**)(v5 + 32));
+  v11 = (const char*)GameHr_5766a0(a2, *(const char**)(v5 + 32));
   if (v11 != nullptr) {
     ui_control_1889230((__int64)(a1 + 31), (__int64*)(v5 + 32), &v11);
   }
-  v11 = (const char*)GameRoutine_5766a0(a2, *(const char**)(v5 + 48));
+  v11 = (const char*)GameHr_5766a0(a2, *(const char**)(v5 + 48));
   if (v11 != nullptr) {
     ui_control_1889230((__int64)(a1 + 31), (__int64*)(v5 + 48), &v11);
   }
