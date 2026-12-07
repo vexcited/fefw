@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_66fe60(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void game_66fe60(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_670240(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__int64 GameRoutine_17d4db0(_QWORD, _QWORD);
+__int64 GameHr_17d4db0(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_66e000(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
+__int64 game_66e000(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_ClearThreadCache(_QWORD);
@@ -24,12 +24,12 @@ __int64* Components_a5e340_alt1(__int64* result,
                                 __int64 a2) __asm__("Components_a5e340");
 int** Components_a8a090(int** result, int** a2, int** a3, int** a4, int** a5);
 __attribute__((swiftcall)) void
-GameRoutine_66fe60_alt1(PSEUDO_X8, _QWORD*) __asm__("GameRoutine_66fe60");
+GameRoutine_66fe60_alt1(PSEUDO_X8, _QWORD*) __asm__("game_66fe60");
 __attribute__((swiftcall)) void game_670240(PSEUDO_X8, __int64 result, __int64,
                                             unsigned __int64);
 __int64 GameRoutine_17d4db0_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_17d4db0");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+                                 __int64) __asm__("GameHr_17d4db0");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -41,7 +41,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 char* GameRoutine_60a060_alt1(char*, __int64,
                               unsigned __int64) __asm__("GameRoutine_60a060");
 void GameRoutine_66e000_alt1(__int64, __int64,
-                             int32x4_t*) __asm__("GameRoutine_66e000");
+                             int32x4_t*) __asm__("game_66e000");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Components_a5df80(__int64 a1, __int64 a2, atomic_uint* a3);
