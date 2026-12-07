@@ -4,7 +4,7 @@
 
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_a46540(__int64);
+__int64 GameHr_a46540(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -511,7 +511,7 @@ __int64 snd_debug_a46f30(unsigned __int8* a1)
             v18 = memcmp((__int64)v5, (__int64)".bfttf", v6);
             v10 = 12;
             if (v4 == 6 && v18 == 0) {
-              v10 = GameRoutine_a46540((__int64)a1) + 5;
+              v10 = GameHr_a46540((__int64)a1) + 5;
             }
           }
           else {

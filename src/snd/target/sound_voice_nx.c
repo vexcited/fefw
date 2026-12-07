@@ -4,8 +4,8 @@
 
 extern __int64 GameData_21346e8;
 extern _UNKNOWN* GameData_1f50948;
-__int64 GameRoutine_2892d0(_QWORD);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2892d0(_QWORD);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_21346d8;
@@ -43,7 +43,7 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 SoundVoiceNX_Unknown2(__int64 result, __int64 a2, int a3);
 __int64 SoundVoiceNX_Unknown8(__int64 a1, __int64 a2);
-__int64 GameRoutine_14e990(__int64);
+__int64 SoundVoiceNx_14e990(__int64);
 __int64 SoundVoiceNX_Unknown14(__int64 a1, int a2, float a3);
 
 void SoundVoiceNX_Destructor(__int64 a1)
@@ -152,8 +152,8 @@ void* SoundVoiceNX_14e360()
     return GameData_21346e0;
   }
   if ((unsigned int)__cxa_guard_acquire(GameData_21346d8) != 0) {
-    GameRoutine_2892d0(GameData_21346e0);
-    GameRoutine_2b0((__int64)GameData_21346e8, (__int64)(GameData_21346e0),
+    GameHr_2892d0(GameData_21346e0);
+    GameHr_2b0((__int64)GameData_21346e8, (__int64)(GameData_21346e0),
                     (__int64)&GameData_1f50948);
     __cxa_guard_release(GameData_21346d8);
   }
@@ -295,7 +295,7 @@ __int64 SoundVoiceNX_Unknown14(__int64 a1, int a2, float a3)
 #pragma clang fp contract(off)
   if (*(_BYTE*)(a1 + 48) == 1) {
     *(float*)(a1 + 4LL * a2 + 32) = a3;
-    return GameRoutine_14e990(a1);
+    return SoundVoiceNx_14e990(a1);
   }
   return a1;
 }

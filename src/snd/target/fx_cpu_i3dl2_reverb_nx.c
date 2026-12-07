@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1685a0(__int64 result);
+__int64 GameHr_1685a0(__int64 result);
 extern _UNKNOWN* GameData_212c190;
 extern int* GameData_2134848[27];
 extern int* GameData_2134858[25];
@@ -138,7 +138,7 @@ LABEL_11:
   *(_DWORD*)(v6 + 156) = *(_DWORD*)(a2 + 36);
   *(_DWORD*)(v6 + 160) = *(_DWORD*)(a2 + 40);
   *(float*)(v6 + 164) = a3 * *(float*)(a2 + 44);
-  return GameRoutine_1685a0(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 16LL));
+  return GameHr_1685a0(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 16LL));
 }
 
 #pragma GCC visibility pop

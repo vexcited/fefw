@@ -4,12 +4,12 @@
 
 __int64 GameRoutine_2769e0(_QWORD, _QWORD);
 __int64 GameRoutine_276ac0(_QWORD);
-__int64 GameRoutine_278890(_QWORD, _QWORD);
-__int64 GameRoutine_27e060(_QWORD, _QWORD);
-__int64 GameRoutine_27e140(_QWORD);
-__int64 GameRoutine_27e180(_QWORD, _QWORD);
-__int64 GameRoutine_27e260(_QWORD);
-__int64 GameRoutine_2a1b90(_QWORD);
+__int64 GameHr_278890(_QWORD, _QWORD);
+__int64 GameHr_27e060(_QWORD, _QWORD);
+__int64 GameHr_27e140(_QWORD);
+__int64 GameHr_27e180(_QWORD, _QWORD);
+__int64 GameHr_27e260(_QWORD);
+__int64 GameHr_2a1b90(_QWORD);
 __int64 SequenceSound_28d790(_QWORD, _QWORD);
 __int64 StreamSound_2964c0(_QWORD, _QWORD);
 __int64 WaveSound_2ac390(_QWORD, _QWORD);
@@ -30,9 +30,9 @@ extern __int64* GameData_2135000;
 __int64 SoundHandleNx_2769e0(__int64 result, __int64* a2);
 __int64* SoundHandleNx_276ac0(__int64* result);
 _QWORD* BaseNx_278890(__int64, unsigned int);
-__int64* GameRoutine_27e260_alt1(__int64* result) __asm__("GameRoutine_27e260");
+__int64* GameRoutine_27e260_alt1(__int64* result) __asm__("GameHr_27e260");
 __int64 GameRoutine_27e180_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_27e180");
+                                __int64*) __asm__("GameHr_27e180");
 __int64 SequenceSound_28d790_alt1(__int64,
                                   char) __asm__("SequenceSound_28d790");
 __int64 WaveSound_2ac390_alt1(__int64, char) __asm__("WaveSound_2ac390");
@@ -52,15 +52,15 @@ __int64 SoundHandleNX_Unknown11(__int64 a1)
   _DWORD v6[12];
   __int64 v7;
 
-  v2 = ((__int64 (*)(void))GameRoutine_2a1b90)();
+  v2 = ((__int64 (*)(void))GameHr_2a1b90)();
   nn_os_LockMutex(v2 + 840);
-  GameRoutine_27e060(&v7, a1 + 32);
+  GameHr_27e060(&v7, a1 + 32);
   if (v7 != 0) {
     StreamSound_2964c0(v7, v6);
     LODWORD(a1) = v6[1];
   }
-  v3 = GameRoutine_27e140(&v7);
-  v4 = GameRoutine_2a1b90(v3);
+  v3 = GameHr_27e140(&v7);
+  v4 = GameHr_2a1b90(v3);
   nn_os_UnlockMutex(v4 + 840);
   return (unsigned int)a1;
 }

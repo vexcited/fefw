@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_190020(_QWORD, _QWORD);
+__int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameRoutine_1905a40(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
@@ -47,7 +47,7 @@ __attribute__((swiftcall)) void GroupCtrl_ecb80(PSEUDO_X8 x8_)
     }
   }
   else {
-    GameRoutine_190020(a1, &GameData_1a9f09e);
+    GameHr_190020(a1, &GameData_1a9f09e);
     {
       nn_os_UnlockMutex(snd_g_groupMutex_ptr[0]);
       return;

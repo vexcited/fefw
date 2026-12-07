@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_112180(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_a2af20(__int64, __int64, const char*, ...);
+__int64 snd_a2af20(__int64, __int64, const char*, ...);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 snd_Voice_getBufferLabel(_QWORD);
@@ -103,23 +103,23 @@ LABEL_16:
   v21 = false;
   v19[v18] = 0;
   if ((a6 & 1) != 0) {
-    GameRoutine_a2af20((__int64)v33, 256, "%s_Hds", a3);
+    snd_a2af20((__int64)v33, 256, "%s_Hds", a3);
     v21 = snd_hasSound((__int64)v33);
   }
   if ((a4 & 1) != 0 && (a5 & 1) != 0) {
-    GameRoutine_a2af20((__int64)v33, 256, "%s_Rain_Night", a3);
+    snd_a2af20((__int64)v33, 256, "%s_Rain_Night", a3);
     v21 = snd_hasSound((__int64)v33);
   }
   if ((a4 & 1) != 0 && !v21) {
-    GameRoutine_a2af20((__int64)v33, 256, "%s_Rain", a3);
+    snd_a2af20((__int64)v33, 256, "%s_Rain", a3);
     v21 = snd_hasSound((__int64)v33);
   }
   if ((a5 & 1) != 0 && !v21) {
-    GameRoutine_a2af20((__int64)v33, 256, "%s_Night", a3);
+    snd_a2af20((__int64)v33, 256, "%s_Night", a3);
     v21 = snd_hasSound((__int64)v33);
   }
   if (!v21) {
-    GameRoutine_a2af20((__int64)v33, 256, "%s", a3);
+    snd_a2af20((__int64)v33, 256, "%s", a3);
   }
   v22 = strlen(v33);
   v23 = v34_.v34;

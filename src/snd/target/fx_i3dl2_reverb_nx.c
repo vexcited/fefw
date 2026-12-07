@@ -15,7 +15,7 @@ __int64 EffectI3dl2Reverb_2b1270(__int64 result, float);
 __int64 EffectI3dl2Reverb_2b1360(__int64 result, float);
 __int64 EffectI3dl2Reverb_2b13e0(__int64 result, float);
 __int64 EffectI3dl2Reverb_2b1460(__int64 result, float);
-__int64 GameRoutine_2b14e0(__int64 result, float);
+__int64 EffectI3dl2Reverb_2b14e0(__int64 result, float);
 __int64 nn_atk_EffectI3dl2Reverb_SetLateReverbDelayTime(__int64 result,
                                                         __int64);
 __int64 nn_atk_EffectI3dl2Reverb_SetReflectionDelayTime(__int64 result,
@@ -158,7 +158,7 @@ LABEL_11:
                            *(float*)(a2 + 36));
   EffectI3dl2Reverb_2b1460(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 8LL),
                            *(float*)(a2 + 40));
-  return GameRoutine_2b14e0(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 8LL),
+  return EffectI3dl2Reverb_2b14e0(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 8LL),
                             *(float*)(a2 + 44));
 }
 

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Crc32List_11ec20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_145700(_QWORD);
-__int64 GameRoutine_f7060(_QWORD);
+__int64 Voice_Destructor(_QWORD);
+__int64 GameHr_f7060(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -39,7 +39,7 @@ bool snd_Voice_hasFeature22(__int64);
 double Voice_1446e0(__int64);
 extern __int64 snd_g_frameCount;
 extern __int64 snd_g_proxy_ptr[2];
-void GameRoutine_f05f0();
+void GameHr_f05f0();
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 WaveVoice_18d880(__int64 a1, __int64 a2);
 __int64 WaveVoice_18e630(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -505,7 +505,7 @@ __int64 WaveVoice_18e630(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   GameRoutine_112180(a1 + 5848, (__int64)&v21_.v21);
   v19 = *(_QWORD*)(a1 + 5648);
   *(_DWORD*)(a1 + 5920) = *(_DWORD*)(a8 + 208);
-  ((void (*)(__int64, __int64))GameRoutine_f05f0)(v19, a5);
+  ((void (*)(__int64, __int64))GameHr_f05f0)(v19, a5);
   *(_QWORD*)(a1 + 5656) = a6;
   GameHr_18d540(a1, a8);
   WaveVoice_18d880(a1, a8);
@@ -544,7 +544,7 @@ __int64 WaveVoice_Destructor(__int64 a1)
   v5 = *(_QWORD*)(a1 + 5648);
   if (v5 != 0) {
     v6 = *(_QWORD*)(a1 + 32);
-    GameRoutine_f7060(*(_QWORD*)(a1 + 5648));
+    GameHr_f7060(*(_QWORD*)(a1 + 5648));
     nn_os_LockMutex(v6 + 2880);
     v7 = *(_QWORD*)(v6 + 2864);
     v8 = (v5 - *(_QWORD*)(v6 + 2856)) / 0x298uLL;
@@ -554,7 +554,7 @@ __int64 WaveVoice_Destructor(__int64 a1)
     nn_os_UnlockMutex(v6 + 2880);
     *(_QWORD*)(a1 + 5648) = 0;
   }
-  return GameRoutine_145700(a1);
+  return Voice_Destructor(a1);
 }
 
 __int64 WaveVoice_Unknown96(__int64 a1, char a2)

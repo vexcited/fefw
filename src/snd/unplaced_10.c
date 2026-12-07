@@ -28,10 +28,10 @@ __int64* GameRoutine_a3a260(__int64*, __int64, unsigned __int64);
 __int64* snd_131280(__int64* result, unsigned __int64);
 __int64 Crc32List_1163b0();
 __int64 GameAlloc_e5eb0(__int64);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a09cf0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 strlen_plt(_QWORD);
+__int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_a1efd0(__int64);
 __int64 TargetFile_a392e0(__int64, __int64, ...);
 __int64 Wind_e5340(__int64 result, char*, const char*, const char*, __int64,
@@ -702,7 +702,7 @@ _QWORD* snd_130d20(_QWORD* result, unsigned __int64 a2, char a3)
       }
       v22 = v4 >> 6;
       if (v4 >= 0x40) {
-        result = (_QWORD*)GameRoutine_1a0ba50((__int64)v18, 255, 8 * v22);
+        result = (_QWORD*)memset_plt((__int64)v18, 255, 8 * v22);
       }
       if ((v4 & 0x3F) != 0) {
         v23 = v18[v22] | (0xFFFFFFFFFFFFFFFFLL >> ((-(v4 & 0x3F)) & 63));
@@ -734,7 +734,7 @@ _QWORD* snd_130d20(_QWORD* result, unsigned __int64 a2, char a3)
   }
   v22 = v4 >> 6;
   if (v4 >= 0x40) {
-    result = (_QWORD*)GameRoutine_1a0ba50((__int64)v18, 0, 8 * v22);
+    result = (_QWORD*)memset_plt((__int64)v18, 0, 8 * v22);
   }
   if ((v4 & 0x3F) != 0) {
     v23 = v18[v22] & ~(0xFFFFFFFFFFFFFFFFLL >> ((-(v4 & 0x3F)) & 63));

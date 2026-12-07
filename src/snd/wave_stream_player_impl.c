@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17c740(_QWORD*);
-__int64 GameRoutine_186740(__int64, int, int*, _DWORD*);
-__int64 GameRoutine_187a80(__int64);
+__int64 snd_17c740(_QWORD*);
+__int64 WavePlayer_186740(__int64, int, int*, _DWORD*);
+__int64 WavePlayer_187a80(__int64);
 __int64 WaveMultiStreamPlayer_18a920(_QWORD);
 __int64 WavePlayer_1843e0(__int64 result);
 __int64 WavePlayer_184430(__int64 result);
@@ -45,7 +45,7 @@ __int64 WaveStreamPlayer_189f20(__int64 result)
 
   if ((*(_BYTE*)(result + 5576) & 1) == 0) {
     v1 = result;
-    result = GameRoutine_17c740(*(_QWORD**)(result + 5568));
+    result = snd_17c740(*(_QWORD**)(result + 5568));
     *(_QWORD*)(v1 + 10848) = 0;
     *(_QWORD*)(v1 + 10856) = 0;
     *(_QWORD*)(v1 + 10864) = 0;
@@ -112,7 +112,7 @@ void WaveStreamPlayer_189fe0(__int64 a1)
       if (((*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 5664) + 56LL))(
                *(_QWORD*)(a1 + 5664)) &
            1) != 0) {
-        GameRoutine_187a80(a1);
+        WavePlayer_187a80(a1);
         v7 = *(_QWORD*)(a1 + 5664);
         *(_DWORD*)(a1 + 5604) = 0;
         *v4 = 0;
@@ -210,7 +210,7 @@ void WaveStreamPlayer_18a260(_BYTE* a1)
     nn_os_LockMutex(a1 + 11128);
     v3 = WavePlayer_186880((__int64)a1,
                            (int)(float)(*((float*)a1 + 2781) * 1000.0));
-    GameRoutine_186740((__int64)a1, v3, &v16, &v15);
+    WavePlayer_186740((__int64)a1, v3, &v16, &v15);
     v4 = v15;
     v5 = v16;
     v6 = *((_QWORD*)a1 + 708);

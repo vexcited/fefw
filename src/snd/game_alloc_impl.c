@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_126000(_QWORD);
-__int64 GameRoutine_190020(_QWORD, _QWORD);
+__int64 GameHr_126000(_QWORD);
+__int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameRoutine_a1efd0(__int64);
 __int64 GameRoutine_e0b20(__int64, __int64, __int64, __int64);
-__int64 GameRoutine_e1c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 Env_e1c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD);
-__int64 GameRoutine_e59d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 Wind_e59d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
@@ -23,7 +23,7 @@ extern __int64 GameData_21340e0[4];
 extern __int64* snd_g_memory_ptr[2];
 extern char GameData_1a9f09e;
 float snd_fnd_calcDistanceTo(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_a36650(void);
+void __attribute__((noreturn)) snd_a36650(void);
 __int64 GameAlloc_e1ba0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                         __int64 a5, __int64 a6);
 _QWORD* GameAlloc_e22b0(__int64 a1);
@@ -35,11 +35,11 @@ __int64 GameAlloc_e5eb0(__int64 a1);
 __int64 Env_e0b20(__int64, __int64, __int64, __int64);
 float snd_fnd_calcDistanceTo_alt1(float*,
                                   float*) __asm__("snd_fnd_calcDistanceTo");
-__int64 GameRoutine_126000_alt1(__int64) __asm__("GameRoutine_126000");
+__int64 GameRoutine_126000_alt1(__int64) __asm__("GameHr_126000");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameRoutine_190020");
+GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
 void nn_diag_detail_AbortImpl_1a0a590_alt1() __asm__(
     "nn_diag_detail_AbortImpl_1a0a590");
 float snd_fnd_calcDistanceTo_alt2(float*, float*);
@@ -60,7 +60,7 @@ __int64 GameAlloc_e1ba0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   while (v13 != v14) {
     v15 = *(__int64**)(*(_QWORD*)v13 + 32LL);
     for (i = *(__int64**)(*(_QWORD*)v13 + 40LL); v15 != i;
-         v12 = GameRoutine_e1c50(v12, v17, a2, a3, a4, a5, a6)) {
+         v12 = Env_e1c50(v12, v17, a2, a3, a4, a5, a6)) {
       v17 = *v15++;
     }
     v13 += 8;
@@ -193,7 +193,7 @@ __int64 GameAlloc_e2400(__int64 a1, __int64 a2, __int64 a3)
       if (v9 == v12) {
         v13 = v9;
         if (v9 == -1) {
-          GameRoutine_a36650();
+          snd_a36650();
         }
         if ((v20_.v20[0] & 1) != 0) {
           v14 = v20_.v21;
@@ -349,7 +349,7 @@ __int64 GameAlloc_e5920(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   while (v13 != v14) {
     v15 = *(__int64**)(*(_QWORD*)v13 + 32LL);
     for (i = *(__int64**)(*(_QWORD*)v13 + 40LL); v15 != i;
-         v12 = GameRoutine_e59d0(v12, v17, a2, a3, a4, a5, a6)) {
+         v12 = Wind_e59d0(v12, v17, a2, a3, a4, a5, a6)) {
       v17 = *v15++;
     }
     v13 += 8;

@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10e800(_QWORD);
-__int64 GameRoutine_10eb50(_QWORD, _QWORD);
+__int64 GameHr_10e800(_QWORD);
+__int64 GameHr_10eb50(_QWORD, _QWORD);
 __int64 GameRoutine_17ca30(_QWORD);
 __int64 GameRoutine_1889a0(void);
 __int64 GameRoutine_18b5b0(_QWORD);
 __int64 GameRoutine_18c820(_QWORD);
-__int64 GameRoutine_190200(_QWORD, _QWORD);
+__int64 GameHr_190200(_QWORD, _QWORD);
 __int64 WaveReader_188ee0(__int64);
 __int64 WaveReader_Destructor(__int64);
 __int64 WaveReader_Unknown3(__int64 result);
@@ -46,10 +46,10 @@ __int64 WaveStreamReader_Unknown10_alt1(
 __attribute__((swiftcall)) void FileManager_10df70(PSEUDO_X8, __int64, __int64,
                                                    unsigned int);
 __int64 Crc32List_1163b0();
-__int64 GameRoutine_10ede0(_QWORD*, char*);
+__int64 snd_10ede0(_QWORD*, char*);
 __int64 GameRoutine_112180(__int64, __int64);
 __int64 GameRoutine_118ff0(_QWORD);
-__int64 GameRoutine_190240(__int64);
+__int64 GameHr_190240(__int64);
 __int64 WaveReader_10e800();
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
 __int64
@@ -208,8 +208,8 @@ __int64 WaveStreamReader_18b5b0(__int64 a1)
 
   if (*(_BYTE*)(a1 + 40) == 1) {
     v2 = (_QWORD*)WaveReader_10e800();
-    v3 = (char*)GameRoutine_190240(a1 + 16);
-    result = GameRoutine_10ede0(v2, v3);
+    v3 = (char*)GameHr_190240(a1 + 16);
+    result = snd_10ede0(v2, v3);
     *(_QWORD*)(a1 + 48) = result;
     if (result != 0) {
       *(_DWORD*)(a1 + 72) = 5;
@@ -219,7 +219,7 @@ __int64 WaveStreamReader_18b5b0(__int64 a1)
   else {
     v5 = Crc32List_1163b0();
     v6 = GameRoutine_118ff0(v5);
-    v7 = GameRoutine_190240(a1 + 16);
+    v7 = GameHr_190240(a1 + 16);
     FileManager_10df70((void*)((__int64)v10), v6, v7, 0x40u);
     GameRoutine_112180(a1 + 56, (__int64)v10);
     result = snd_fnd_WeakHandle_isValid_alt1((__int64*)(a1 + 56));
@@ -262,8 +262,8 @@ __int64 WaveStreamReader_18b6d0(__int64 a1)
     *(_DWORD*)(a1 + 72) = 7;
     return 0;
   }
-  v6 = GameRoutine_10e800(v4);
-  if ((GameRoutine_10eb50(v6, *(_QWORD*)(a1 + 48)) & 1) == 0) {
+  v6 = GameHr_10e800(v4);
+  if ((GameHr_10eb50(v6, *(_QWORD*)(a1 + 48)) & 1) == 0) {
     return 1;
   }
   **(_DWORD**)(a1 + 168) = 0;
@@ -281,7 +281,7 @@ __int64 WaveStreamReader_Unknown6(__int64 a1, __int64 a2, char a3, char a4,
   __int64 v10;
 
   nn_os_LockMutex(a1 + 120);
-  GameRoutine_190200(a1 + 16, a2);
+  GameHr_190200(a1 + 16, a2);
   *(_BYTE*)(a1 + 40) = a3;
   *(_BYTE*)(a1 + 41) = a4;
   *(_BYTE*)(a1 + 43) = a5;

@@ -6,7 +6,7 @@ __int64 Crc32List_11ed40(__int64, int*);
 __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 GameRoutine_119040(_QWORD);
 __int64 GameRoutine_119060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_190020(_QWORD, _QWORD);
+__int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameRoutine_651190(unsigned __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -131,7 +131,7 @@ __int64 Slot_136c00(_QWORD* a1, __int64 a2);
 __int64 Slot_136e40_alt1(__int64** a1, __int64 a2) __asm__("Slot_136e40");
 __int64 Slot_137080(__int64 a1);
 __int64* Slot_Unknown8();
-__int64 GameRoutine_190240(_QWORD);
+__int64 GameHr_190240(_QWORD);
 __int64 SeqVoice_12dce0(_QWORD*, __int64);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD) __asm__("snd_Fade_Destroy_Fade");
@@ -226,7 +226,7 @@ __int64 snd_Slot_countActiveVoice_lambda0_Invoke_alt1(
 __int64 snd_Slot_countActiveVoice_lambda1_Invoke(__int64 a1, _QWORD** a2);
 __int64 snd_Slot_countActiveVoice_lambda2_Invoke_alt1(
     __int64 a1, _QWORD* a2) __asm__("snd_Slot_countActiveVoice_lambda2_Invoke");
-__int64 GameRoutine_190240_alt1(__int64) __asm__("GameRoutine_190240");
+__int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
 __int64 GameRoutine_651190_alt1(__int64) __asm__("GameRoutine_651190");
 __int64 snd_Fade_Destroy_Fade_alt2(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 bool snd_Voice_hasSends(__int64);
@@ -250,7 +250,7 @@ extern __int64 (*GameData_1f59778[])();
 extern __int64 (*GameData_1f597f8[])();
 extern __int64 snd_g_proxy;
 extern __int64 snd_g_proxy_ptr[2];
-void GameRoutine_133ba0(__int64, __int64, __int64, __int64, __int64);
+void snd_133ba0(__int64, __int64, __int64, __int64, __int64);
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void snd_Fade_Fade_10c830(__int64, float);
@@ -268,7 +268,7 @@ __int64 snd_fnd_WeakHandle_set_alt1(__int64,
                                     __int64) __asm__("snd_fnd_WeakHandle_set");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameRoutine_190020");
+GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) snd_a36650();
 __int64 Slot_132a00(__int64 a1);
@@ -2036,7 +2036,7 @@ __int64 snd_Slot_checkPriority_1340a0(__int64 a1, __int64 a2)
         }
         goto LABEL_19;
       }
-      GameRoutine_133ba0(a1, v87[0], v23 + 88, (__int64)v21, v83),
+      snd_133ba0(a1, v87[0], v23 + 88, (__int64)v21, v83),
           v59 = COERCE_AS(__typeof__(v59),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v60 = COERCE_AS(__typeof__(v60),
@@ -2060,7 +2060,7 @@ __int64 snd_Slot_checkPriority_1340a0(__int64 a1, __int64 a2)
         *(_DWORD*)(v86 + 32) = 1065353216;
         goto LABEL_20;
       }
-      GameRoutine_133ba0(a1, v87[0], v25 + 40, (__int64)v21, v83),
+      snd_133ba0(a1, v87[0], v25 + 40, (__int64)v21, v83),
           v59 = COERCE_AS(__typeof__(v59),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v60 = COERCE_AS(__typeof__(v60),
@@ -2756,7 +2756,7 @@ __int64 snd_Slot_checkPriority_134880(__int64 a1, __int64 a2)
       v69 = v83;
       v70 = v25 + 40;
     }
-    GameRoutine_133ba0(a1, v68, v70, (__int64)v21, v69),
+    snd_133ba0(a1, v68, v70, (__int64)v21, v69),
         v58 = COERCE_AS(__typeof__(v58),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v59 = COERCE_AS(__typeof__(v59),

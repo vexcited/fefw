@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_27cc40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a1b90(_QWORD);
+__int64 GameHr_27cc40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a1b90(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern __int64 (*snd_target_SoundActorNX_vtable[])();
@@ -54,7 +54,7 @@ __int64 SoundActorNX_Unknown5(__int64 a1, __int64 a2, __int64 a3)
   unsigned int v10;
   __int64 v11;
 
-  v6 = GameRoutine_2a1b90(a1);
+  v6 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v6 + 840);
   v7 = snd_target_s_platform;
   v8 = (*(__int64 (**)(__int64))(*(_QWORD*)snd_target_s_platform + 1200LL))(
@@ -66,7 +66,7 @@ __int64 SoundActorNX_Unknown5(__int64 a1, __int64 a2, __int64 a3)
                                    *(unsigned int*)(a2 + 8),
                                    *(_QWORD*)(a2 + 16))) &
        1) != 0) {
-    v9 = GameRoutine_27cc40(*(_QWORD*)(a1 + 48), a2 + 32,
+    v9 = GameHr_27cc40(*(_QWORD*)(a1 + 48), a2 + 32,
                             *(unsigned int*)(a2 + 24), *(_QWORD*)(a2 + 16),
                             a3 + 8);
     v10 = v9;
@@ -74,7 +74,7 @@ __int64 SoundActorNX_Unknown5(__int64 a1, __int64 a2, __int64 a3)
   else {
     v10 = 128;
   }
-  v11 = GameRoutine_2a1b90(v9);
+  v11 = GameHr_2a1b90(v9);
   nn_os_UnlockMutex(v11 + 840);
   return v10;
 }
@@ -91,7 +91,7 @@ __n128 SoundActorNX_Unknown9(_DWORD* a1, _DWORD* a2)
   int v12;
   int v13;
 
-  v4 = GameRoutine_2a1b90(a1);
+  v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
   v5 = a2[2];
   a1[6] = v5;
@@ -108,7 +108,7 @@ __n128 SoundActorNX_Unknown9(_DWORD* a1, _DWORD* a2)
   if ((v8 & 1) != 0) {
     a1[10] = v13;
   }
-  v9 = GameRoutine_2a1b90(v8);
+  v9 = GameHr_2a1b90(v8);
   return nn_os_UnlockMutex(v9 + 840);
 }
 

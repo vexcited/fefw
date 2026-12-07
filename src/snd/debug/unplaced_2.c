@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_a3b980(__int64, _DWORD*);
+_QWORD* snd_GetListenerPos(__int64, _DWORD*);
 _QWORD* snd_bgm_DisableIgnoreStopBGM();
 _QWORD* snd_bgm_WaitDoneChangeCtrlBGM();
 _QWORD* snd_bgm_WaitPrepared();
@@ -13,7 +13,7 @@ _QWORD* snd_se_WaitPrepared();
 __int64 ActorHandle_Construct();
 __int64 ActorHandle_ConstructFrom();
 __int64 GameRoutine_a3b650();
-__int64 GameRoutine_a3b690();
+__int64 GameHr_a3b690();
 __int64 GameRoutine_a3b710();
 __int64 GameRoutine_a3b780();
 __int64 SlotHandle_Construct();
@@ -1848,7 +1848,7 @@ __int64 (*snd_debug_a3c950())()
   GameData_21fafb0 = 0;
   GameData_21fafc0 = 2;
   GameData_21fafc8 = (__int64)"void f()";
-  GameData_21faf30 = (__int64)GameRoutine_a3b690;
+  GameData_21faf30 = (__int64)GameHr_a3b690;
   GameData_21fafa0 = (__int64)SlotHandle_Construct;
   GameData_21fb020 = 0x400000000LL;
   GameData_21fb028 = (__int64)&GameData_21faf90;
@@ -1911,7 +1911,7 @@ __int64 (*snd_debug_a3c950())()
   GameData_21fb1e8 = 0;
   GameData_21fb1d8 = 0;
   GameData_21fb1e0 = 0;
-  GameData_21fb1d0 = (__int64)GameRoutine_a3b690;
+  GameData_21fb1d0 = (__int64)GameHr_a3b690;
   GameData_21fb1f0 = 3;
   GameData_21fb1f8 = (__int64)"bool isInvalid() const";
   GameData_21fb200 = 3;
@@ -1988,7 +1988,7 @@ __int64 (*snd_debug_a3c950())()
   GameData_21fb438 = 0;
   GameData_21fb428 = 0;
   GameData_21fb430 = 0;
-  GameData_21fb420 = (__int64)GameRoutine_a3b690;
+  GameData_21fb420 = (__int64)GameHr_a3b690;
   GameData_21fb440 = 3;
   GameData_21fb448 = (__int64)"bool isInvalid() const";
   GameData_21fb450 = 3;
@@ -2018,7 +2018,7 @@ __int64 (*snd_debug_a3c950())()
   GameData_21fb4f8 = 0;
   GameData_21fb508 = 2;
   GameData_21fb520 = (__int64)"snd";
-  GameData_21fb528 = (__int64)GameRoutine_a3b980;
+  GameData_21fb528 = (__int64)snd_GetListenerPos;
   GameData_21fb540 = 0;
   GameData_21fb530 = 0;
   GameData_21fb538 = 0;

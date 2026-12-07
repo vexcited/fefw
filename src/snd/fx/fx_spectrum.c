@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1679b0(_QWORD*);
+__int64 FxBase_1679b0(_QWORD*);
 extern __int64* GameData_2134428;
 extern __int64* snd_g_memory_ptr[2];
 __int64 FxSpectrum_Destructor_16f0e0(_QWORD* a1);
@@ -81,7 +81,7 @@ __int64 FxSpectrum_Destructor_16f0e0(_QWORD* a1)
   if (v14 != 0) {
     (*(void (**)(__int64, _QWORD))(*(_QWORD*)*v4 + 24LL))(*v4, (_QWORD)v14);
   }
-  return GameRoutine_1679b0(a1);
+  return FxBase_1679b0(a1);
 }
 
 __int64 FxSpectrum_16f2b0(__int64 a1)

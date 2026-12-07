@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_101e80(__int64, __int64);
+__int64 Actor_101e80(__int64, __int64);
 __int64 GameRoutine_112c20(__int64, int*);
-__int64 GameRoutine_190200(_QWORD, _QWORD);
+__int64 GameHr_190200(_QWORD, _QWORD);
 __int64 Param_Destructor(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -39,7 +39,7 @@ void Listener_DeletingDestructor(__int64 a1);
 _QWORD* ConstructString_1901f0(_QWORD* result);
 _QWORD* GameRoutine_a3a3a0(_QWORD*, __int64, unsigned __int64);
 __int64* GameRoutine_a3a260(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_a392e0(__int64, __int64, ...);
+__int64 TargetFile_a392e0(__int64, __int64, ...);
 __int64 Listener_112c20(__int64 a1, int* a2);
 float Listener_112ab0(__int64 result);
 float Listener_112ad0(__int64 result);
@@ -91,7 +91,7 @@ float Listener_112890(__int64 a1, float a2)
   v4 = snd_fnd_WeakHandle_get(a1 + 5664, a2);
   if (v4 != 0) {
     v5 = v4;
-    GameRoutine_101e80(a1 + 48, v4 - 5544);
+    Actor_101e80(a1 + 48, v4 - 5544);
     *(_DWORD*)(a1 + 5688) = *(_DWORD*)(v5 + 96);
     *(_DWORD*)(a1 + 5692) = *(_DWORD*)(v5 + 100);
     *(_DWORD*)(a1 + 5696) = *(_DWORD*)(v5 + 104);
@@ -292,7 +292,7 @@ __int64 Listener_112c20(__int64 a1, int* a2)
   v2 = *a2;
   v4 = a1 + 4096;
   ConstructString_1901f0(&v13_.v13);
-  result = GameRoutine_a392e0((__int64)&v13_.v13, (__int64)"[ %08x ]", v2);
+  result = TargetFile_a392e0((__int64)&v13_.v13, (__int64)"[ %08x ]", v2);
   v7 = (_QWORD*)(v4 + 1544);
   if ((__int64*)(v4 + 1544) == &v13_.v13) {
     if ((*(_BYTE*)(v4 + 1544) & 1) != 0) {
@@ -359,7 +359,7 @@ __int64 Listener_112d70(__int64 a1, __int64 a2)
   int* v4;
   int v6;
 
-  GameRoutine_190200(a1 + 5640, a2);
+  GameHr_190200(a1 + 5640, a2);
   v6 = snd_fnd_calcCrc32(a2, 0);
   v4 = (int*)snd_data_findSurroundData(&v6);
   return GameRoutine_112c20(a1, v4);

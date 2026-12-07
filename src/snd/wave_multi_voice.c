@@ -9,7 +9,7 @@ __int64 Crc32List_11ec20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 GameRoutine_145700(_QWORD);
 __int64 GameRoutine_182d20(_QWORD);
-__int64 GameRoutine_f7060(_QWORD);
+__int64 GameHr_f7060(_QWORD);
 __int64 WaveMultiStreamPlayer_1804a0(__int64);
 __int64 WaveMultiStreamPlayer_180660(__int64, int, unsigned int);
 __int64 WaveMultiStreamPlayer_180720(__int64, int, int, __int64, __int64,
@@ -74,7 +74,7 @@ __int64 snd_fnd_WeakHandle_set_alt1(_QWORD,
 double Voice_1446e0(__int64);
 extern __int64 snd_g_frameCount;
 extern __int64 snd_g_proxy_ptr[2];
-void GameRoutine_f05f0();
+void GameHr_f05f0();
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 WaveMultiVoice_180fb0(__int64 a1);
 __int64 WaveMultiVoice_1818d0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -96,7 +96,7 @@ __int64* WaveMultiVoice_183280(__int64 a1, int a2, __int64 a3);
 __int64* WaveMultiVoice_1832f0(__int64 a1, int a2);
 __int64 Crc32List_11ec20_alt1(__int64, __int64,
                               unsigned int) __asm__("Crc32List_11ec20");
-__int64 GameRoutine_f7060_alt1(__int64 result) __asm__("GameRoutine_f7060");
+__int64 GameRoutine_f7060_alt1(__int64 result) __asm__("GameHr_f7060");
 __int64 Voice_Destructor(__int64);
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
@@ -383,7 +383,7 @@ __int64 WaveMultiVoice_1818d0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   GameRoutine_112180_alt1(a1 + 5848, (__int64)&v20_.v20);
   v18 = *(_QWORD*)(a1 + 5648);
   *(_DWORD*)(a1 + 5920) = *(_DWORD*)(a8 + 208);
-  ((void (*)(__int64, __int64))GameRoutine_f05f0)(v18, a5);
+  ((void (*)(__int64, __int64))GameHr_f05f0)(v18, a5);
   *(_QWORD*)(a1 + 5656) = a6;
   GameHr_180c80(a1, a8);
   WaveMultiVoice_180fb0(a1);

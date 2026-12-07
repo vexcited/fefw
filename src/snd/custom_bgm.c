@@ -53,7 +53,7 @@ snd_BGM_getFirstHandle_alt1(PSEUDO_X8,
 __int64* GameManager_a223a0(__int64);
 __int64* GameVariable_82e7c0(unsigned __int8, int);
 __int64 GameHr_a360a0(__int64 result, unsigned __int8*);
-__int64 GameRoutine_10ebc0(__int64 result);
+__int64 GameHr_10ebc0(__int64 result);
 __int64 GameRoutine_119000(_QWORD);
 __int64 GameRoutine_183040(_QWORD, _QWORD);
 __int64 game_Force_Find(__int64*, __int64);
@@ -716,7 +716,7 @@ __int64 CustomBGM_requestNext(__int64 a1, const char* a2, __int64 a3,
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    GameRoutine_10ebc0(v65),
+    GameHr_10ebc0(v65),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
         v44 = COERCE_AS(__typeof__(v44),

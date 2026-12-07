@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_27e140(__int64* result);
-__int64* GameRoutine_27e260(__int64* result);
+__int64* GameHr_27e140(__int64* result);
+__int64* GameHr_27e260(__int64* result);
 __int64 BaseNx_278800(__int64, __int64, unsigned int, unsigned int);
-__int64 GameRoutine_27e060(__int64 result, __int64*);
-__int64 GameRoutine_27e180(__int64 result, __int64*);
+__int64 GameHr_27e060(__int64 result, __int64*);
+__int64 GameHr_27e180(__int64 result, __int64*);
 __int64 StreamSound_2964c0(__int64, __int64);
 __int64 WaveSound_2ac560(__int64, __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -48,16 +48,16 @@ __int64 snd_target_14c760(__int64 a1)
 
   v2 = BaseNx_2a1b90();
   nn_os_LockMutex((__int64)v2 + 840);
-  GameRoutine_27e180((__int64)&v27, (__int64*)(a1 + 32));
+  GameHr_27e180((__int64)&v27, (__int64*)(a1 + 32));
   if (v27 == 0) {
-    GameRoutine_27e260(&v27);
-    GameRoutine_27e060((__int64)&v27, (__int64*)(a1 + 32));
+    GameHr_27e260(&v27);
+    GameHr_27e060((__int64)&v27, (__int64*)(a1 + 32));
     v6 = v27;
     if (v27 != 0) {
       goto LABEL_4;
     }
   LABEL_8:
-    GameRoutine_27e140(&v27);
+    GameHr_27e140(&v27);
     v9 = *(_DWORD*)(a1 + 8);
     v10 = *(const char**)(a1 + 16);
     v26[0] = 0;
@@ -70,11 +70,11 @@ __int64 snd_target_14c760(__int64 a1)
   v3 = WaveSound_2ac560(v27, (__int64)v26);
   v4 = v26[0];
   v5 = v3;
-  GameRoutine_27e260(&v27);
+  GameHr_27e260(&v27);
   if ((v5 & 1) != 0) {
     goto LABEL_26;
   }
-  GameRoutine_27e060((__int64)&v27, (__int64*)(a1 + 32));
+  GameHr_27e060((__int64)&v27, (__int64*)(a1 + 32));
   v6 = v27;
   if (v27 == 0) {
     goto LABEL_8;
@@ -83,7 +83,7 @@ LABEL_4:
   v7 = StreamSound_2964c0(v6, (__int64)v26);
   v4 = v26[0];
   v8 = v7;
-  GameRoutine_27e140(&v27);
+  GameHr_27e140(&v27);
   if ((v8 & 1) == 0) {
     v9 = *(_DWORD*)(a1 + 8);
     v10 = *(const char**)(a1 + 16);

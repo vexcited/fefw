@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10e800(_QWORD);
-__int64 GameRoutine_10eb50(_QWORD, _QWORD);
-__int64 GameRoutine_10ede0(_QWORD, _QWORD);
-__int64 GameRoutine_10f100(_QWORD, _QWORD);
-__int64 GameRoutine_190020(_QWORD, _QWORD);
-__int64 GameRoutine_190200(_QWORD, _QWORD);
-__int64 GameRoutine_190240(_QWORD);
-__int64 GameRoutine_190260(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_10e800(_QWORD);
+__int64 GameHr_10eb50(_QWORD, _QWORD);
+__int64 snd_10ede0(_QWORD, _QWORD);
+__int64 GameHr_10f100(_QWORD, _QWORD);
+__int64 GameHr_190020(_QWORD, _QWORD);
+__int64 GameHr_190200(_QWORD, _QWORD);
+__int64 GameHr_190240(_QWORD);
+__int64 GameHr_190260(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
@@ -35,9 +35,9 @@ __int64 WaveReader_Unknown17();
 __int64 WaveReader_Unknown18();
 __int64 WaveReader_Unknown20(__int64 a1);
 __int64 GameRoutine_190260_alt1(unsigned __int8*, unsigned __int8*,
-                                unsigned __int64) __asm__("GameRoutine_190260");
+                                unsigned __int64) __asm__("GameHr_190260");
 unsigned __int64
-GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameRoutine_190020");
+GameRoutine_190020_alt1(__int64*, const char*) __asm__("GameHr_190020");
 
 __int64 WaveReader_Destructor(__int64 a1)
 {
@@ -133,10 +133,10 @@ __int64 WaveReader_Unknown3(__int64 result)
     }
   }
   if (*(_QWORD*)(v2 + 48) != 0) {
-    v16 = GameRoutine_10e800(result);
+    v16 = GameHr_10e800(result);
     v17 = *(_QWORD*)(v2 + 48);
     *(_QWORD*)(v2 + 48) = 0;
-    return GameRoutine_10f100(v16, v17);
+    return GameHr_10f100(v16, v17);
   }
   return result;
 }
@@ -156,17 +156,17 @@ __int64 WaveReader_Unknown4(__int64 result)
     if (v1 != 1) {
       return result;
     }
-    v3 = GameRoutine_10e800(result);
-    v4 = GameRoutine_190240(v2 + 16);
-    result = GameRoutine_10ede0(v3, v4);
+    v3 = GameHr_10e800(result);
+    v4 = GameHr_190240(v2 + 16);
+    result = snd_10ede0(v3, v4);
     *(_QWORD*)(v2 + 48) = result;
     v5 = 2;
     goto LABEL_4;
   }
   result = snd_fnd_WeakHandle_isValid(*(_QWORD*)(result + 48) + 24LL);
   if ((result & 1) != 0) {
-    v6 = GameRoutine_10e800(result);
-    result = GameRoutine_10eb50(v6, *(_QWORD*)(v2 + 48));
+    v6 = GameHr_10e800(result);
+    result = GameHr_10eb50(v6, *(_QWORD*)(v2 + 48));
     if ((result & 1) != 0) {
       v5 = 3;
     LABEL_4:
@@ -180,7 +180,7 @@ __int64 WaveReader_Unknown6(__int64 a1, __int64 a2, char a3, char a4, char a5)
 {
   __int64 result;
 
-  result = GameRoutine_190200(a1 + 16, a2);
+  result = GameHr_190200(a1 + 16, a2);
   *(_BYTE*)(a1 + 40) = a3;
   *(_BYTE*)(a1 + 41) = a4;
   *(_BYTE*)(a1 + 43) = a5;

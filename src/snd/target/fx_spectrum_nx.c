@@ -6,7 +6,7 @@
 
 __int64 FxSpectrum_Destructor_16f0e0(_QWORD);
 __int64 GameRoutine_16f2b0(void);
-__int64 GameRoutine_16f2e0(_QWORD, _QWORD, _QWORD);
+__int64 FxSpectrum_16f2e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16f420(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_atk_EffectAux_IsEnabled(_QWORD);
@@ -118,7 +118,7 @@ __int64 FxSpectrumNX_Unknown9(_QWORD* a1)
     v3 = *(_QWORD*)(a1[703] + 16LL);
     if (*(int*)(v3 + 32872) >= 1) {
       nn_os_LockMutex(v3 + 32888);
-      GameRoutine_16f2e0(a1, v3 + 104, *(int*)(v3 + 32872));
+      FxSpectrum_16f2e0(a1, v3 + 104, *(int*)(v3 + 32872));
       *(_DWORD*)(v3 + 32872) = 0;
       *(__n128*)&v4 = nn_os_UnlockMutex(v3 + 32888);
       (*(void (**)(_QWORD*, __int64, long double))(*a1 + 200LL))(a1, 1, v4);

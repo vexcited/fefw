@@ -8,7 +8,7 @@ __attribute__((swiftcall)) void
 SeqVoice_1305a0(PSEUDO_X8, __int64, int, __int64, __int64, _DWORD*, char);
 __int64 Crc32List_1212c0(__int64, unsigned __int8*);
 __int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_13fd90(__int64 result);
+__int64 GameHr_13fd90(__int64 result);
 __int64 VibVoice_1420e0(__int64 result);
 __int64 Voice_145cc0(__int64, __int64);
 __int64 snd_120f10(__int64, __int64);
@@ -34,9 +34,9 @@ extern __int64* GameData_2134c70[5];
 extern __int64* snd_g_memory_ptr[2];
 extern __int64 snd_g_proxy_ptr[2];
 extern float snd_g_semitoneRatios[170];
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
+int memcmp_plt(__int64, __int64, unsigned __int64);
 int rand();
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) snd_a36650();
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 snd_db740(__int64 result, __int64 a2, __int64 a3);
@@ -77,7 +77,7 @@ __int64 snd_db740(__int64 result, __int64 a2, __int64 a3)
       v7 = (const char*)a2;
       (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
           *(_QWORD*)(v3 - 416) + 32LL))((void*)v12_.v12, v3 - 416);
-      result = GameRoutine_1a09c70(v7);
+      result = strlen_plt(v7);
       v8 = LOBYTE(v12_.v12[0]) >> 1;
       if ((v12_.v12[0] & 1) != 0) {
         v8 = v12_.v12[1];
@@ -93,7 +93,7 @@ __int64 snd_db740(__int64 result, __int64 a2, __int64 a3)
         else {
           v10 = (char*)v12_.v12 + 1;
         }
-        result = GameRoutine_1a09cf0((__int64)v10, (__int64)v7, v9);
+        result = memcmp_plt((__int64)v10, (__int64)v7, v9);
         v11 = (_DWORD)result == 0;
       }
       else {
@@ -645,7 +645,7 @@ LABEL_55:
           return !snd_Voice_hasFeature6(a1) || !VibVoice_13fc10((_QWORD*)a1);
         }
       LABEL_88:
-        GameRoutine_13fd90(a1),
+        GameHr_13fd90(a1),
             v11 =
                 COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s0", "=w")),
             v15 =

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_1679b0(_QWORD);
+__int64 FxBase_1679b0(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
@@ -72,7 +72,7 @@ __int64 FxMultiBridge_Destructor_178880(_QWORD* a1)
     *v4 = v10;
     (*(void (**)(__int64, __int64))(*(_QWORD*)v11 + 24LL))(v11, (__int64)v10);
   }
-  return GameRoutine_1679b0(a1);
+  return FxBase_1679b0(a1);
 }
 
 void FxMultiBridge_178a80(__int64 a1)

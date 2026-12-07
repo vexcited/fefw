@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_17c140(_QWORD*);
+__int64 snd_17c140(_QWORD*);
 __int64 GameRoutine_17edc0(_QWORD);
 __int64 GameRoutine_180060(_QWORD);
-__int64 GameRoutine_186740(__int64, int, int*, _DWORD*);
+__int64 WavePlayer_186740(__int64, int, int*, _DWORD*);
 __int64 WavePlayer_184430(_QWORD);
 __int64 WaveReader_188ee0(__int64);
 __int64 WaveStreamPlayer_Destructor(_QWORD);
@@ -216,7 +216,7 @@ __int64 WaveMultiStreamPlayer_Unknown155(__int64 a1, __int64 a2, char a3,
   v10 = *(_QWORD*)(a1 + 11160);
   if (*(_QWORD*)(a1 + 11168) == v10) {
   LABEL_10:
-    v16 = GameRoutine_17c140(*(_QWORD**)(a1 + 5568));
+    v16 = snd_17c140(*(_QWORD**)(a1 + 5568));
     if (v16 != 0) {
       v12 = v16;
       (*(void (**)(__int64, __int64))(*(_QWORD*)v16 + 1208LL))(v16, 1);
@@ -239,7 +239,7 @@ __int64 WaveMultiStreamPlayer_Unknown155(__int64 a1, __int64 a2, char a3,
     v12 = 0;
     while (1) {
       if ((snd_fnd_WeakHandle_isValid_alt1((__int64*)(v10 + v11)) & 1) == 0) {
-        v13 = GameRoutine_17c140(*(_QWORD**)(a1 + 5568));
+        v13 = snd_17c140(*(_QWORD**)(a1 + 5568));
         v14 = v13;
         v18_.v18 = 0;
         v18_.v19 = 0x2000;
@@ -603,7 +603,7 @@ __int64 WaveMultiStreamPlayer_18a4e0(__int64 a1, int a2)
          a2 > i; a2 += *(_DWORD*)(a1 + 10732) - i) {
       ;
     }
-    GameRoutine_186740(a1, a2, &v17, &v16);
+    WavePlayer_186740(a1, a2, &v17, &v16);
     v5 = v16;
     v6 = v17;
     v7 = *(_QWORD*)(a1 + 5664);

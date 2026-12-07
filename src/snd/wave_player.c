@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Crc32List_1163b0(_QWORD);
-__int64 GameRoutine_f7060(_QWORD);
+__int64 GameHr_f7060(_QWORD);
 __int64 Param_Destructor(_QWORD);
 __int64 WaveReader_188ee0(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -49,7 +49,7 @@ __int64 WavePlayer_184a90_alt1(__int64 result, __int64 a2, int a3, __int64 a4,
 __int64 WavePlayer_187420(__int64 result, int a2, int a3);
 __attribute__((swiftcall)) void Manager_120450(PSEUDO_X8, __int64, __int64);
 __int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_17bcd0(__int64, __int64);
+__int64 GameHr_17bcd0(__int64, __int64);
 __int64 snd_fnd_WeakHandle_isValid(__int64*);
 __int64 snd_fnd_WeakHandle_set(__int64, __int64);
 extern __int64* snd_s_target_ptr;
@@ -117,7 +117,7 @@ __int64 WavePlayer_17bc10(__int64 a1)
     snd_fnd_WeakHandle_set((__int64)&v4_.v4, v3 + 5592);
     GameRoutine_112180(a1 + 256, (__int64)&v4_.v4);
     Manager_120450((void*)((__int64)&v4_.v4), *(_QWORD*)(a1 + 8), v3);
-    return GameRoutine_17bcd0(a1, v3);
+    return GameHr_17bcd0(a1, v3);
   }
   return result;
 }
@@ -350,7 +350,7 @@ __int64 WavePlayer_Destructor(_QWORD* a1)
     v9 = v1[1355];
     v10 = v8;
     v1[1355] = 0;
-    GameRoutine_f7060(v9);
+    GameHr_f7060(v9);
     nn_os_LockMutex(v10 + 2880);
     v11 = *(_QWORD*)(v10 + 2864);
     v12 = (v9 - *(_QWORD*)(v10 + 2856)) / 0x298uLL;

@@ -17,10 +17,10 @@ __int64 StartInfoNX_Unknown15(__int64 a1, __int64 a2);
 __int64 StartInfoNX_Destructor(__int64 result);
 void StartInfoNX_DeletingDestructor(_QWORD* a1);
 __int64 StartInfoNX_Unknown14(__int64 result);
-_BYTE* GameRoutine_190120(_BYTE* result, unsigned __int8*);
+_BYTE* GameHr_190120(_BYTE* result, unsigned __int8*);
 _QWORD* GameRoutine_a3a3a0(_QWORD*, __int64, unsigned __int64);
 __int64* GameRoutine_a3a260(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_190240(__int64);
+__int64 GameHr_190240(__int64);
 __int64 GameRoutine_651190(__int64);
 __int64 GameRoutine_a392e0(__int64, __int64, ...);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -291,7 +291,7 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
     v7 = (const char*)(*(__int64 (**)(_QWORD))(*(_QWORD*)*v5 + 136LL))(*v5);
     TargetFile_a392e0((__int64)(a1 + 47), (__int64)"%s%s%s", v6, v7, v3);
     v8 = *v5;
-    v9 = GameRoutine_190240((__int64)(a1 + 47));
+    v9 = GameHr_190240((__int64)(a1 + 47));
     v10 = strlen(v9);
     if (v10 >= 0xFFFFFFFFFFFFFFF7LL) {
       String_60a1d0();
@@ -317,7 +317,7 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
         v12[v11] = 0;
         (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64, _QWORD*))(
             *(_QWORD*)v8 + 184LL))((void*)(v23), v8, v21_.v21);
-        GameRoutine_190120(&v24_.v24, (unsigned __int8*)v23);
+        GameHr_190120(&v24_.v24, (unsigned __int8*)v23);
         if (v4 == &v24_.v24) {
           if ((*(_BYTE*)v4 & 1) != 0) {
             (*(void (**)(_QWORD, __int64))(**(_QWORD**)snd_g_memory_ptr[0] +
@@ -376,7 +376,7 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
         }
         else if ((v21_.v21[0] & 1) == 0) {
         LABEL_30:
-          v19 = GameRoutine_190240((__int64)(a1 + 47));
+          v19 = GameHr_190240((__int64)(a1 + 47));
           v20 = *a1;
           a1[8] = v19;
           return (*(__int64 (**)(__int64*, __int64))(v20 + 24))(a1, 32);

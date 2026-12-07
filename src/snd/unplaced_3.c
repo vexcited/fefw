@@ -9,8 +9,8 @@ __attribute__((swiftcall)) void wld_map_c21180(PSEUDO_X8, __int64, unsigned int,
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* snd_data_getAnimeSoundData(int);
 __int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_190200(__int64, char*);
-__int64 GameRoutine_190240(__int64);
+__int64 GameHr_190200(__int64, char*);
+__int64 GameHr_190240(__int64);
 __int64 GameRoutine_1905a40(__int64*, __int64, unsigned __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 snd_BGM_getFirstName(__int64);
@@ -34,8 +34,8 @@ extern int* GameData_212ea88;
 int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 int strcmp(const char*, const char*);
-unsigned __int64* GameRoutine_1905100(unsigned __int64* result);
-unsigned __int64 GameRoutine_190020(__int64*, const char*);
+unsigned __int64* GameHr_1905100(unsigned __int64* result);
+unsigned __int64 GameHr_190020(__int64*, const char*);
 unsigned __int64 strlen(const char*);
 unsigned __int8* snd_fnd_calcCrc32(unsigned __int8* result, int);
 void __attribute__((noreturn)) GameRoutine_1905ae0();
@@ -382,9 +382,9 @@ void snd_1905280(unsigned __int64* a1)
 
   v56 = a1 + 2;
   a1[3] = a1[2];
-  GameRoutine_1905100(a1 + 2);
+  GameHr_1905100(a1 + 2);
   v1 = snd_data_getAnimeSoundDataCount();
-  GameRoutine_190020(&v70_.v70, &GameData_1a9f09e);
+  GameHr_190020(&v70_.v70, &GameData_1a9f09e);
   v2 = snd_g_memory_ptr[0];
   if (v1 >= 1) {
     v3 = 0;
@@ -414,7 +414,7 @@ void snd_1905280(unsigned __int64* a1)
       if (memcmp((__int64)v12, (__int64)v7, v11) != 0) {
       LABEL_14:
         v55 = v3;
-        GameRoutine_190200((__int64)&v70_.v70, v7);
+        GameHr_190200((__int64)&v70_.v70, v7);
         v13 = (v70_.v70 & 1) != 0 ? v70_.v72 : (__int64*)((char*)&v70_.v70 + 1);
         v14 = (v70_.v70 & 1) != 0
                   ? v70_.v71
@@ -493,7 +493,7 @@ void snd_1905280(unsigned __int64* a1)
         v59_.v59[1] = v70_.v71;
         v59_.v60 = v70_.v72;
       }
-      v29 = (unsigned __int8*)GameRoutine_190240((__int64)v59_.v59);
+      v29 = (unsigned __int8*)GameHr_190240((__int64)v59_.v59);
       v59_.v62 = (unsigned int)snd_fnd_calcCrc32(v29, 0);
       if ((v59_.v59[0] & 1) != 0) {
         (*(void (**)(__int64, __int64*))(*(_QWORD*)*v2 + 24LL))(*v2, v59_.v60);

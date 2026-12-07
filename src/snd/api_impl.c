@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_190200(_QWORD, _QWORD);
+__int64 GameHr_190200(_QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 snd_fnd_WeakHandle_reset(_QWORD, long double);
 extern __int64* snd_s_target_ptr;
 extern char GameData_1a9f09e;
 __int64 Api_1115e0(__int64 a1);
-__int64 GameRoutine_190200_alt1(__int64, char*) __asm__("GameRoutine_190200");
+__int64 GameRoutine_190200_alt1(__int64, char*) __asm__("GameHr_190200");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64

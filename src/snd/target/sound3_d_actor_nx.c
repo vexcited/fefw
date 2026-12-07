@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_14b560(_QWORD*, __int64*, int, __int64);
-__int64 GameRoutine_276b50(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_277160(_QWORD, _QWORD);
+__int64 GameHr_276b50(_QWORD, _QWORD, _QWORD);
+__int64 Sound3DActor_277160(_QWORD, _QWORD);
 __int64 GameRoutine_277190(_QWORD);
 __int64 GameRoutine_2771b0(_QWORD, _QWORD);
-__int64 GameRoutine_278be0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_27cc40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2a1b90(_QWORD);
+__int64 GameHr_278be0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_27cc40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a1b90(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern __int64 (*snd_target_Sound3DActorNX_vtable[])();
@@ -41,7 +41,7 @@ __attribute__((swiftcall)) void Sound3DActorNX_Unknown10(PSEUDO_X8 x8_,
                                                          __int64 a1);
 __int64 BaseNx_27cc40(__int64, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_278be0_alt1(__int64, __int64,
-                                unsigned int) __asm__("GameRoutine_278be0");
+                                unsigned int) __asm__("GameHr_278be0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void* BaseNx_2a1b90_alt1() __asm__("BaseNx_2a1b90");
@@ -434,14 +434,14 @@ __n128 Sound3DActorNX_Unknown8(__int64 a1, __int64 a2)
   __int64 v8;
   __int128 v10;
 
-  v4 = GameRoutine_2a1b90(a1);
+  v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
   *(_QWORD*)&v5 = *(_QWORD*)(a2 + 8);
   v6 = *(_QWORD*)(a1 + 48);
   *((_QWORD*)&v5 + 1) = *(unsigned int*)(a2 + 16);
   v10 = v5;
   v7 = GameRoutine_2771b0(v6, &v10);
-  v8 = GameRoutine_2a1b90(v7);
+  v8 = GameHr_2a1b90(v7);
   return nn_os_UnlockMutex(v8 + 840);
 }
 
@@ -454,14 +454,14 @@ __n128 Sound3DActorNX_Unknown9(__int64 a1, __int64 a2)
   __int64 v8;
   __int128 v10;
 
-  v4 = GameRoutine_2a1b90(a1);
+  v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
   *(_QWORD*)&v5 = *(_QWORD*)(a2 + 8);
   v6 = *(_QWORD*)(a1 + 48);
   *((_QWORD*)&v5 + 1) = *(unsigned int*)(a2 + 16);
   v10 = v5;
-  v7 = GameRoutine_277160(v6, &v10);
-  v8 = GameRoutine_2a1b90(v7);
+  v7 = Sound3DActor_277160(v6, &v10);
+  v8 = GameHr_2a1b90(v7);
   return nn_os_UnlockMutex(v8 + 840);
 }
 
@@ -493,10 +493,10 @@ __n128 Sound3DActorNX_Unknown11(__int64 a1)
   __int64 v3;
   __int64 v4;
 
-  v2 = GameRoutine_2a1b90(a1);
+  v2 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v2 + 840);
   v3 = GameRoutine_277190(*(_QWORD*)(a1 + 48));
-  v4 = GameRoutine_2a1b90(v3);
+  v4 = GameHr_2a1b90(v3);
   return nn_os_UnlockMutex(v4 + 840);
 }
 
@@ -506,10 +506,10 @@ __n128 Sound3DActorNX_Unknown12(__int64 a1, int a2)
   __int64 v5;
   __int64 v6;
 
-  v4 = GameRoutine_2a1b90(a1);
+  v4 = GameHr_2a1b90(a1);
   v5 = nn_os_LockMutex(v4 + 840);
   *(_DWORD*)(*(_QWORD*)(a1 + 48) + 232LL) = a2;
-  v6 = GameRoutine_2a1b90(v5);
+  v6 = GameHr_2a1b90(v5);
   return nn_os_UnlockMutex(v6 + 840);
 }
 
@@ -537,13 +537,13 @@ __n128 Sound3DActorNX_Unknown14(__int64 a1)
         *v3, v1);
   }
   v4 = snd_target_s_platform;
-  v5 = GameRoutine_2a1b90(a1);
+  v5 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v5 + 840);
   v6 = v4 + 4088LL * *(int*)(v2 + 8);
   v7 = v6 + 96LL * *(int*)(v2 + 44);
   v8 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v3 + 16LL))(
       *v3, 288, 32);
-  v9 = GameRoutine_276b50(v8, v6 + 2392, v7 + 3784);
+  v9 = GameHr_276b50(v8, v6 + 2392, v7 + 3784);
   v10 = *(void (****)(_QWORD))(v2 + 48);
   *(_QWORD*)(v2 + 48) = v8;
   if (v10 != nullptr) {
@@ -551,7 +551,7 @@ __n128 Sound3DActorNX_Unknown14(__int64 a1)
     v9 = (*(__int64 (**)(__int64, void (***)(_QWORD)))(*(_QWORD*)*v3 + 24LL))(
         *v3, v10);
   }
-  v11 = GameRoutine_2a1b90(v9);
+  v11 = GameHr_2a1b90(v9);
   return nn_os_UnlockMutex(v11 + 840);
 }
 

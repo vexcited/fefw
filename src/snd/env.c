@@ -37,10 +37,10 @@ void Env_de340(__int64 a1, __int64 a2);
 __int64 Env_e0b20(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 Env_e25a0(__int64 a1, __int64 a2);
 bool Env_e2b90(__int64 a1, float* a2, float* a3, float* a4);
-_BYTE* GameRoutine_190120(_BYTE* result, unsigned __int8*);
-__int64 GameRoutine_190200(__int64, char*);
-__int64 GameRoutine_190240(__int64);
-__int64 GameRoutine_a2af20(__int64, __int64, const char*, ...);
+_BYTE* GameHr_190120(_BYTE* result, unsigned __int8*);
+__int64 GameHr_190200(__int64, char*);
+__int64 GameHr_190240(__int64);
+__int64 snd_a2af20(__int64, __int64, const char*, ...);
 __int64 Env_e0de0(__int64 a1, __int64 a2, __int64 a3, float* a4, float a5);
 __int64 snd_BGM_getAudibleStartOffset(__int64);
 __int64 snd_BGM_isFirstActive(__int64);
@@ -1240,7 +1240,7 @@ LABEL_35:
               *(_QWORD*)v120 + 480LL))((void*)(v144), v120, v121),
               v8 =
                   COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
-          GameRoutine_190120(&v152_.v152, (unsigned __int8*)v144),
+          GameHr_190120(&v152_.v152, (unsigned __int8*)v144),
               v8 =
                   COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
           if (((__int64)v144[0] & 1) != 0) {
@@ -1254,16 +1254,16 @@ LABEL_35:
             v122 =
                 (char*)(*(__int64 (**)(__int64))(*(_QWORD*)*v53 + 24LL))(*v53),
             v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
-            GameRoutine_190200((__int64)&v152_.v152, v122),
+            GameHr_190200((__int64)&v152_.v152, v122),
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(float, "s0", "=w"));
-            v123 = GameRoutine_190240((__int64)&v152_.v152),
+            v123 = GameHr_190240((__int64)&v152_.v152),
             v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
             if (!snd_hasSound(v123)) {
               goto LABEL_157;
             }
           LABEL_180:
-            v138 = GameRoutine_190240((__int64)&v152_.v152),
+            v138 = GameHr_190240((__int64)&v152_.v152),
             v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
             v139 = *v53;
             v140 = v138;
@@ -1312,7 +1312,7 @@ LABEL_35:
               goto LABEL_156;
             }
           LABEL_179:
-            v137 = GameRoutine_190240((__int64)&v152_.v152),
+            v137 = GameHr_190240((__int64)&v152_.v152),
             v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
             if (snd_hasSound(v137)) {
               goto LABEL_180;
@@ -1333,7 +1333,7 @@ LABEL_35:
           v12 = &GameData_1fbea38;
           if (v100 != 0) {
             v124 = *(_QWORD*)snd_g_proxy_ptr[0];
-            v125 = (const char*)GameRoutine_190240(v100 + 88),
+            v125 = (const char*)GameHr_190240(v100 + 88),
             v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
             (*(void (**)(__int64, const char*, ...))(*(_QWORD*)v124 + 384LL))(
                 v124, "#Sound warning : Env Voice AutoStop Out of range : %s\n",
@@ -1561,7 +1561,7 @@ void Env_e0580(__int64 a1, _QWORD* a2, char* a3, char* a4, char* a5, char a6,
   }
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)(v19 + 40) + 1048LL))((void*)(v62), v19 + 40);
-  GameRoutine_190200(a7 + 80, a3);
+  GameHr_190200(a7 + 80, a3);
   if ((a6 & 1) != 0 && *(_BYTE*)(a7 + 153) == 1) {
     *(_BYTE*)(a7 + 154) = 1;
     if (*a4 != 0) {
@@ -1574,15 +1574,15 @@ void Env_e0580(__int64 a1, _QWORD* a2, char* a3, char* a4, char* a5, char a6,
   }
   if (*a4 == 0) {
   LABEL_16:
-    if (*a5 == 0 || (GameRoutine_a2af20((__int64)v61, 256, "%s%s", a3, a5),
+    if (*a5 == 0 || (snd_a2af20((__int64)v61, 256, "%s%s", a3, a5),
                      !snd_hasSound_alt1(v61))) {
-      GameRoutine_a2af20((__int64)v61, 256, "%s", a3);
+      snd_a2af20((__int64)v61, 256, "%s", a3);
     }
     goto LABEL_19;
   }
 LABEL_12:
   if (*a5 != 0) {
-    GameRoutine_a2af20((__int64)v61, 256, "%s%s%s", a3, a4, a5);
+    snd_a2af20((__int64)v61, 256, "%s%s%s", a3, a4, a5);
     if (snd_hasSound_alt1(v61)) {
       goto LABEL_19;
     }
@@ -1590,7 +1590,7 @@ LABEL_12:
       goto LABEL_16;
     }
   }
-  GameRoutine_a2af20((__int64)v61, 256, "%s%s", a3, a4);
+  snd_a2af20((__int64)v61, 256, "%s%s", a3, a4);
   if (!snd_hasSound_alt1(v61)) {
     goto LABEL_16;
   }
@@ -2801,12 +2801,12 @@ __int64 Env_e1c50(__int64 a1, _BYTE* a2, const char* a3, char* a4,
     v9 = &GameData_1a9f09e;
     v10 = &GameData_1a9f09e;
   }
-  v13 = (const char*)GameRoutine_190240((__int64)(a2 + 80));
+  v13 = (const char*)GameHr_190240((__int64)(a2 + 80));
   v14 = *(unsigned __int8*)v9;
   v15 = (char*)v13;
   memset(v62, 0, sizeof(v62));
   if (v14 != 0) {
-    GameRoutine_a2af20((__int64)v62, 256, "%s%s", v13, v9);
+    snd_a2af20((__int64)v62, 256, "%s%s", v13, v9);
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _BYTE*))(
         *(_QWORD*)a2 + 32LL))((void*)(&v59_.v59), a2);
     result = strlen_alt1((const char*)v62);
@@ -2859,7 +2859,7 @@ __int64 Env_e1c50(__int64 a1, _BYTE* a2, const char* a3, char* a4,
   }
 LABEL_23:
   if (*v10 != 0) {
-    GameRoutine_a2af20((__int64)v62, 256, v15, v11, v10);
+    snd_a2af20((__int64)v62, 256, v15, v11, v10);
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _BYTE*))(
         *(_QWORD*)a2 + 32LL))((void*)(&v59_.v59), a2);
     result = strlen_alt1((const char*)v62);
@@ -2893,7 +2893,7 @@ LABEL_23:
           goto LABEL_54;
         }
       LABEL_35:
-        GameRoutine_a2af20((__int64)v62, 256, "%s%s", v15, v11);
+        snd_a2af20((__int64)v62, 256, "%s%s", v15, v11);
         (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _BYTE*))(
             *(_QWORD*)a2 + 32LL))((void*)(&v59_.v59), a2);
         result = strlen_alt1((const char*)v62);
@@ -2971,7 +2971,7 @@ LABEL_54:
   if (*v10 == 0) {
     goto LABEL_68;
   }
-  GameRoutine_a2af20((__int64)v62, 256, "%s%s", v15, v10);
+  snd_a2af20((__int64)v62, 256, "%s%s", v15, v10);
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _BYTE*))(
       *(_QWORD*)a2 + 32LL))((void*)(&v59_.v59), a2);
   result = strlen_alt1((const char*)v62);
@@ -3016,7 +3016,7 @@ LABEL_68:
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD, char*))(
       **(_QWORD**)snd_g_proxy_ptr[0] + 480LL))(
       (void*)(v58), *(_QWORD*)snd_g_proxy_ptr[0], v15);
-  GameRoutine_190120(&v59_.v59, (unsigned __int8*)v58);
+  GameHr_190120(&v59_.v59, (unsigned __int8*)v58);
   if (((__int64)v58[0] & 1) != 0) {
     GameRoutine_651250((__int64)v58[2]);
     if ((v59_.v59 & 1) != 0) {
@@ -3088,13 +3088,13 @@ LABEL_68:
       goto LABEL_73;
     }
   }
-  GameRoutine_190200((__int64)&v59_.v59, v15);
+  GameHr_190200((__int64)&v59_.v59, v15);
   if ((snd_fnd_WeakHandle_isValid((__int64*)a2 + 5) & 1) == 0) {
     goto LABEL_92;
   }
 LABEL_74:
   v40 = snd_fnd_WeakHandle_get((__int64)(a2 + 40));
-  v41 = (const char*)GameRoutine_190240(v40 + 144);
+  v41 = (const char*)GameHr_190240(v40 + 144);
   v42 = strlen_alt1(v41);
   v43 = v59_.v59;
   v44 = (unsigned __int8)v59_.v59 >> 1;

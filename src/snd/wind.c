@@ -8,8 +8,8 @@ __attribute__((swiftcall)) void Manager_1181f0(PSEUDO_X8, __int64 result, int);
 __attribute__((swiftcall)) void snd_Wind_getListenerPosition(PSEUDO_X8);
 __int64 Crc32List_1163b0();
 __int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_190240(__int64);
-__int64 GameRoutine_a2af20(__int64, __int64, const char*, ...);
+__int64 GameHr_190240(__int64);
+__int64 snd_a2af20(__int64, __int64, const char*, ...);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 rand(void);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -37,7 +37,7 @@ void snd_Fade_Fade_10c830(__int64, float);
 __int64 Wind_e59d0(__int64 a1, __int64 a2, const char* a3, const char* a4,
                    const char* a5, __int64 a6, __int64 a7);
 void Wind_e60d0(__int64 a1, __int64* a2);
-__int64 GameRoutine_190200(__int64, char*);
+__int64 GameHr_190200(__int64, char*);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 bool snd_hasSound_alt1(unsigned __int8*) __asm__("snd_hasSound");
@@ -73,25 +73,25 @@ __int64 Wind_e5340(__int64 result, char* a2, char* a3, char* a4, __int64 a5,
     return result;
   }
   v6 = result;
-  GameRoutine_190200(a5 + 80, a2);
+  GameHr_190200(a5 + 80, a2);
   if (*a3 == 0) {
     goto LABEL_7;
   }
   if (*a4 != 0) {
-    GameRoutine_a2af20((__int64)v30, 256, "%s%s%s", a2, a3, a4);
+    snd_a2af20((__int64)v30, 256, "%s%s%s", a2, a3, a4);
     if (snd_hasSound_alt1(v30)) {
       goto LABEL_10;
     }
     if (*a3 == 0) {
     LABEL_7:
-      if (*a4 == 0 || (GameRoutine_a2af20((__int64)v30, 256, "%s%s", a2, a4),
+      if (*a4 == 0 || (snd_a2af20((__int64)v30, 256, "%s%s", a2, a4),
                        !snd_hasSound_alt1(v30))) {
-        GameRoutine_a2af20((__int64)v30, 256, "%s", a2);
+        snd_a2af20((__int64)v30, 256, "%s", a2);
       }
       goto LABEL_10;
     }
   }
-  GameRoutine_a2af20((__int64)v30, 256, "%s%s", a2, a3);
+  snd_a2af20((__int64)v30, 256, "%s%s", a2, a3);
   if (!snd_hasSound_alt1(v30)) {
     goto LABEL_7;
   }
@@ -204,13 +204,13 @@ __int64 Wind_e59d0(__int64 a1, __int64 a2, const char* a3, const char* a4,
   } v47_;
   _QWORD v50[32];
 
-  v13 = (const char*)GameRoutine_190240(a2 + 80);
+  v13 = (const char*)GameHr_190240(a2 + 80);
   v14 = a5;
   v15 = *(unsigned __int8*)a5;
   v16 = v13;
   memset(v50, 0, sizeof(v50));
   if (v15 != 0) {
-    GameRoutine_a2af20((__int64)v50, 256, "%s%s", v13, v14);
+    snd_a2af20((__int64)v50, 256, "%s%s", v13, v14);
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
         *(_QWORD*)a2 + 32LL))((void*)(&v47_.v47), a2);
     result = strlen(v50);
@@ -263,7 +263,7 @@ __int64 Wind_e59d0(__int64 a1, __int64 a2, const char* a3, const char* a4,
   }
 LABEL_17:
   if (*a4 != 0) {
-    GameRoutine_a2af20((__int64)v50, 256, "%s%s%s", v16, a3, a4);
+    snd_a2af20((__int64)v50, 256, "%s%s%s", v16, a3, a4);
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
         *(_QWORD*)a2 + 32LL))((void*)(&v47_.v47), a2);
     result = strlen(v50);
@@ -297,7 +297,7 @@ LABEL_17:
           goto LABEL_48;
         }
       LABEL_29:
-        GameRoutine_a2af20((__int64)v50, 256, "%s%s", v16, a3);
+        snd_a2af20((__int64)v50, 256, "%s%s", v16, a3);
         (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
             *(_QWORD*)a2 + 32LL))((void*)(&v47_.v47), a2);
         result = strlen(v50);
@@ -364,7 +364,7 @@ LABEL_48:
   if (*a4 == 0) {
     goto LABEL_62;
   }
-  GameRoutine_a2af20((__int64)v50, 256, "%s%s", v16, a4);
+  snd_a2af20((__int64)v50, 256, "%s%s", v16, a4);
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)a2 + 32LL))((void*)(&v47_.v47), a2);
   result = strlen(v50);
@@ -647,7 +647,7 @@ LABEL_36:
       *((_BYTE*)a2 + 124) = 1;
       if (v40 != 0) {
         v45 = *(_QWORD*)snd_g_proxy_ptr[0];
-        v46 = (const char*)GameRoutine_190240(v40 + 88);
+        v46 = (const char*)GameHr_190240(v40 + 88);
         (*(void (**)(__int64, const char*, ...))(*(_QWORD*)v45 + 384LL))(
             v45, "#Sound warning : Wind Voice AutoStop Out of range : %s\n",
             v46);

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13e100(_QWORD, _QWORD);
-__int64 GameRoutine_13e2c0(_QWORD);
-__int64 GameRoutine_190240(_QWORD);
+__int64 GameHr_13e100(_QWORD, _QWORD);
+__int64 GameHr_13e2c0(_QWORD);
+__int64 GameHr_190240(_QWORD);
 extern __int64* GameData_2134690;
 extern __int64* snd_g_memory_ptr[2];
 __int64 VibrationGroup_Destructor(__int64 result);
@@ -14,10 +14,10 @@ __int64* VibrationGroup_13f000(__int64, __int64*);
 __int64 GameRoutine_112180(__int64, __int64);
 __int64 GameRoutine_112180_alt1(_QWORD, _QWORD) __asm__("GameRoutine_112180");
 __int64 GameRoutine_118ff0(_QWORD);
-__int64 GameRoutine_13f240(_QWORD, _QWORD);
-__int64 GameRoutine_190200(__int64, char*);
+__int64 GameHr_13f240(_QWORD, _QWORD);
+__int64 GameHr_190200(__int64, char*);
 __int64 GameRoutine_1905a40(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_a2af20(_QWORD, _QWORD, const char*, ...);
+__int64 snd_a2af20(_QWORD, _QWORD, const char*, ...);
 __int64 VibrationGroup_13eb00(_QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -28,7 +28,7 @@ extern __int16* GameData_2134698[2];
 extern __int16 GameData_2199008;
 extern __int64 snd_g_proxy_ptr[2];
 extern char GameData_1a9f09e;
-unsigned __int64 GameRoutine_190020(__int64*, char*);
+unsigned __int64 GameHr_190020(__int64*, char*);
 void __attribute__((noreturn)) GameRoutine_13efd0();
 void __attribute__((noreturn)) snd_a36650();
 __n128 VibrationGroup_13e780(__int64 a1, char* a2);
@@ -37,9 +37,9 @@ VibrationGroup_13e9d0_alt1(__int64 a1,
                            const char* a2) __asm__("VibrationGroup_13e9d0");
 __int64* VibrationGroup_13eb00_alt1(__int64*) __asm__("VibrationGroup_13eb00");
 __int64 GameRoutine_13f240_alt1(__int64*,
-                                __int64) __asm__("GameRoutine_13f240");
+                                __int64) __asm__("GameHr_13f240");
 __int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
-                                ...) __asm__("GameRoutine_a2af20");
+                                ...) __asm__("snd_a2af20");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
@@ -66,13 +66,13 @@ __int64 VibrationGroup_Destructor(__int64 result)
     v2 = *(_QWORD*)(result + 16);
     if (v2 != *(_QWORD*)(result + 8)) {
       do {
-        v3 = GameRoutine_190240(v2 - 48);
-        GameRoutine_13e100(v1, v3);
+        v3 = GameHr_190240(v2 - 48);
+        GameHr_13e100(v1, v3);
         v2 = *(_QWORD*)(v1 + 16);
       } while (v2 != *(_QWORD*)(v1 + 8));
     }
     *(_QWORD*)(v1 + 40) = *(_QWORD*)(v1 + 32);
-    result = GameRoutine_13e2c0(v1 + 32);
+    result = GameHr_13e2c0(v1 + 32);
     *(_BYTE*)(v1 + 64) = 0;
   }
   v4 = *(_QWORD*)(v1 + 32);
@@ -146,11 +146,11 @@ __n128 VibrationGroup_13e780(__int64 a1, char* a2)
   v5 = *(_QWORD*)(a1 + 16) - v4;
   if (v5 == 0) {
   LABEL_13:
-    GameRoutine_190020(&v24_.v24, &GameData_1a9f09e);
+    GameHr_190020(&v24_.v24, &GameData_1a9f09e);
     v24_.v28 = 0;
     v24_.v29 = 0;
     v24_.v27 = 0;
-    GameRoutine_190200((__int64)&v24_.v24, a2);
+    GameHr_190200((__int64)&v24_.v24, a2);
     v11 = *(__int64**)(a1 + 16);
     v12 = snd_g_memory_ptr[0];
     if ((unsigned __int64)v11 >= *(_QWORD*)(a1 + 24)) {
