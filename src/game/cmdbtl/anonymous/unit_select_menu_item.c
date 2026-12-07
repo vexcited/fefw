@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18fdde0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_18fdde0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_210ba90;
 extern __int64 game_GameModeData_instance_;
@@ -64,7 +64,7 @@ __int64 UnitSelectMenuItem_Unknown25(__int64 a1)
     if (v3 == 0) {
       v3 = v1;
     }
-    GameRoutine_18fdde0(v3, result + 1080, *(unsigned __int8*)(result + 1072),
+    GameHr_18fdde0(v3, result + 1080, *(unsigned __int8*)(result + 1072),
                         0);
     return 9;
   }

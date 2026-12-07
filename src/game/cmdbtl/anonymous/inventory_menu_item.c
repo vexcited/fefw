@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17ab020(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_820d50(_QWORD);
+__int64 game_singleton_17ab020(_QWORD, _QWORD, _QWORD);
+__int64 game_820d50(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 GameData_210ba90;
@@ -32,7 +32,7 @@ __int64 InventoryMenuItem_Unknown25(__int64 a1)
     return 1;
   }
   v4 = v3;
-  v5 = GameRoutine_820d50(8);
+  v5 = game_820d50(8);
   if (game_GameModeData_instance_ != 0 &&
       (v6 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v5)) != 0) {
@@ -53,7 +53,7 @@ __int64 InventoryMenuItem_Unknown25(__int64 a1)
     else {
       v10 = *(_QWORD*)(a1 + 8);
     }
-    GameRoutine_17ab020(v10, v4 + 1080, 0);
+    game_singleton_17ab020(v10, v4 + 1080, 0);
     return 9;
   }
   return result;

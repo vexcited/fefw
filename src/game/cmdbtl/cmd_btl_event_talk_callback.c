@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ead840(_QWORD);
+__int64 GameHr_ead840(_QWORD);
 __int64 memcmp(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_cmdbtl_CmdBtlEventTalkCallback_vtable[])();
@@ -14,7 +14,7 @@ __int64 CmdBtlEventTalkCallback_Destructor_alt1(__int64 a1) __asm__(
 __int64 CmdBtlEventTalkCallback_DeletingDestructor_alt1(__int64 a1) __asm__(
     "CmdBtlEventTalkCallback_DeletingDestructor");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
-void GameRoutine_ead840_alt1(__int64) __asm__("GameRoutine_ead840");
+void GameRoutine_ead840_alt1(__int64) __asm__("GameHr_ead840");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CmdBtlEventTalkCallback_Destructor(__int64 a1);

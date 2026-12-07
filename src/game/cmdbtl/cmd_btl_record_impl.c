@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdBtlRecord_ebcaa0();
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_e9c780(_QWORD, _QWORD);
 __int64 GameRoutine_e9c990(_QWORD, _QWORD);
-__int64 GameRoutine_ea9100(__int64 result, _QWORD*, _QWORD*, unsigned __int64);
+__int64 game_cmdbtl_ea9100(__int64 result, _QWORD*, _QWORD*, unsigned __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -145,7 +145,7 @@ __int64 CmdBtlRecord_ebc930(__int64 a1)
   *(_QWORD*)(v2 + 8) = 0;
   game_ProcInst_Register(v2);
   *(_QWORD*)v2 = game_cmdbtl_anonymous_ProcCmdBtlSeqRecord_vtable;
-  return GameRoutine_657850(v2, &GameData_221d478, "ProcCmdBtlSeqRecord", 1,
+  return ProcInst_657850(v2, &GameData_221d478, "ProcCmdBtlSeqRecord", 1,
                             a1);
 }
 
@@ -532,7 +532,7 @@ __int64 CmdBtlRecord_ebd120(__int64 result)
       *(_QWORD*)(v13 + 48) = v19;
       *(_DWORD*)(v13 + 60) = *(_DWORD*)(v12 + 60);
       if (v13 != v12) {
-        return GameRoutine_ea9100(
+        return game_cmdbtl_ea9100(
             v13 + 64, *(_QWORD**)(v12 + 64), *(_QWORD**)(v12 + 72),
             0xAAAAAAAAAAAAAAABLL *
                 ((__int64)(*(_QWORD*)(v12 + 72) - *(_QWORD*)(v12 + 64)) >> 3));
@@ -609,7 +609,7 @@ LABEL_32:
   *(_QWORD*)(v26 + 48) = v31;
   *(_DWORD*)(v26 + 60) = *(_DWORD*)(v25 + 60);
   if (v26 != v25) {
-    result = GameRoutine_ea9100(
+    result = game_cmdbtl_ea9100(
         v26 + 64, *(_QWORD**)(v25 + 64), *(_QWORD**)(v25 + 72),
         0xAAAAAAAAAAAAAAABLL *
             ((__int64)(*(_QWORD*)(v25 + 72) - *(_QWORD*)(v25 + 64)) >> 3));

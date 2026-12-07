@@ -4,13 +4,13 @@
 
 __int64 Alignment_56b600(__int64);
 __int64 ControlCreator_13633c0(__int64);
-__int64 GameRoutine_155ca60(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
+__int64 GameHr_155ca60(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_d541e0(void);
-__int64 GameRoutine_f5f760(void);
+__int64 Manager_d541e0(void);
+__int64 DungeonController_f5f760(void);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -25,7 +25,7 @@ extern __int64 GameData_225ca88;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcCmdBtlUI_Destructor(__int64 a1);
 __int64 ProcCmdBtlUI_Unknown2(__int64 result);
-__int64 GameRoutine_1627bf0(__int64);
+__int64 GameHr_1627bf0(__int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562680(__int64 result, __int64, float);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
@@ -67,7 +67,7 @@ __int64 ProcCmdBtlUI_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 176);
+  LayoutAccessor_155e140(a1 + 176);
   v4 = *(_QWORD*)(a1 + 1992);
   v5 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v4 != 0) {
@@ -103,16 +103,16 @@ __int64 ProcCmdBtlUI_Destructor(__int64 a1)
   if (v14 != 0) {
     std___1___shared_weak_count___release_weak(v14);
   }
-  GameRoutine_155ca60(a1 + 1704);
-  GameRoutine_155ca60(a1 + 1528);
-  GameRoutine_155ca60(a1 + 1352);
-  GameRoutine_155ca60(a1 + 1168);
-  GameRoutine_155ca60(a1 + 992);
-  GameRoutine_155ca60(a1 + 816);
-  GameRoutine_155ca60(a1 + 632);
-  GameRoutine_155ca60(a1 + 456);
-  GameRoutine_155ca60(a1 + 280);
-  GameRoutine_155e140(a1 + 176);
+  GameHr_155ca60(a1 + 1704);
+  GameHr_155ca60(a1 + 1528);
+  GameHr_155ca60(a1 + 1352);
+  GameHr_155ca60(a1 + 1168);
+  GameHr_155ca60(a1 + 992);
+  GameHr_155ca60(a1 + 816);
+  GameHr_155ca60(a1 + 632);
+  GameHr_155ca60(a1 + 456);
+  GameHr_155ca60(a1 + 280);
+  LayoutAccessor_155e140(a1 + 176);
   v15 = *(_QWORD*)(a1 + 272);
   if (v15 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v15 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -159,11 +159,11 @@ __int64 ProcCmdBtlUI_Unknown2(__int64 result)
     v1 = result;
     if ((*(_BYTE*)(result + 1977) & 1) != 0) {
       if (GameData_21f3d10 != 0 && *(_QWORD*)(GameData_21f3d10 + 200) != 0) {
-        v2 = GameRoutine_f5f760();
+        v2 = DungeonController_f5f760();
         *(_BYTE*)(v1 + 1979) = v2 & 1;
         ui_LayoutAccessor_SetPaneVisible(v1 + 176, "N_FieldKill", v2 & 1);
         if (GameData_21f3d10 != 0 && *(_QWORD*)(GameData_21f3d10 + 200) != 0) {
-          v3 = GameRoutine_d541e0();
+          v3 = Manager_d541e0();
           if (v3 == 0) {
             goto LABEL_14;
           }
@@ -276,7 +276,7 @@ __int64 ProcCmdBtlUI_Unknown3(__int64 result)
       }
       LayoutAccessor_155e830((__int64)v7, 1);
       *(_DWORD*)(v5 + 388) = 0;
-      GameRoutine_1627bf0(v5 + 224);
+      GameHr_1627bf0(v5 + 224);
       if (*(_QWORD*)(v5 + 168) != 0) {
         v8 = *(_QWORD*)(v5 + 168);
       }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17859d0(_QWORD, _QWORD, _QWORD);
+__int64 game_map_anonymous_17859d0(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21c9608;
 __int64 StartBattleMenuItem_Unknown25(__int64 a1);
 
@@ -22,7 +22,7 @@ __int64 StartBattleMenuItem_Unknown25(__int64 a1)
   }
   v1 = *(_QWORD*)(a1 + 8);
   v5_.v6 = nullptr;
-  v2 = GameRoutine_17859d0(v1, 0, v5_.v5);
+  v2 = game_map_anonymous_17859d0(v1, 0, v5_.v5);
   if (v5_.v6 == v5_.v5) {
     v3 = 32;
   }

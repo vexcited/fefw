@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_14a1390(_QWORD, _QWORD);
 __int64 GameRoutine_9a4300(_QWORD);
-__int64 GameRoutine_e1d240(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_e1d240(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_1ff57e8[])();
@@ -14,7 +14,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_22230f0;
 void Effect_Destructor_f4e920(_QWORD* a1);
 __int64* GameRoutine_e1d240_alt1(__int64, __int64*,
-                                 __int64*) __asm__("GameRoutine_e1d240");
+                                 __int64*) __asm__("GameHr_e1d240");
 __int64 GameHr_14a1390(__int64*, char);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");

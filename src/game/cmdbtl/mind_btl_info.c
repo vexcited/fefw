@@ -11,7 +11,7 @@ __int64 MindBtlInfo_Unknown5(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_e9af40(PSEUDO_X8, _QWORD);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
 __int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c6da0(_QWORD);
+__int64 GameHr_6c6da0(_QWORD);
 __int64 GameRoutine_6c6ec0(_QWORD);
 __int64 GameRoutine_84edc0(_QWORD, _QWORD);
 __int64 UnitSkillList_84cc00(_QWORD, _QWORD, _QWORD);
@@ -48,9 +48,9 @@ __attribute__((swiftcall)) void Manager_e9af40(PSEUDO_X8, _QWORD*);
 __attribute__((swiftcall)) void game_cmdbtl_ed9ba0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, long double);
 __int64 BattleInfo_7902e0(__int64, unsigned __int8, __int64, int);
-__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameRoutine_6c6da0");
-__int64 GameRoutine_7992e0(__int64);
-__int64 GameRoutine_7a39e0(__int64 result, __int64*, __int64*,
+__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
+__int64 GameHr_7992e0(__int64);
+__int64 GameHr_7a39e0(__int64 result, __int64*, __int64*,
                            unsigned __int64);
 __int64 game_6c51e0(__int64 result);
 __int64 game_6c6ec0(__int64);
@@ -69,7 +69,7 @@ extern __int64 (*GameData_1fef308[])();
 extern __int64* GameData_212c878[6];
 extern __int64 fw_memory_g_heap_manager;
 extern unsigned int GameData_1b95a60[3];
-void GameRoutine_d28880(__int64**, __int64*);
+void GameHr_d28880(__int64**, __int64*);
 void __attribute__((noreturn)) GameRoutine_60a310();
 void game_map_790ba0(__int64);
 void MindBtlInfo_edb740(__int64 a1);
@@ -101,7 +101,7 @@ extern _DWORD GameData_1b95a60_alt1[3] __asm__("GameData_1b95a60");
 __attribute__((swiftcall)) void
     game_cmdbtl_ed9ba0_alt1(PSEUDO_X8, _QWORD, _QWORD,
                             _QWORD) __asm__("game_cmdbtl_ed9ba0");
-void GameRoutine_d28880_alt1(__int64*, __int64*) __asm__("GameRoutine_d28880");
+void GameRoutine_d28880_alt1(__int64*, __int64*) __asm__("GameHr_d28880");
 void game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo_lambda0_Invoke(__int64 a1,
                                                            __int64* a2);
 
@@ -570,22 +570,22 @@ void game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo(__int64 a1, __int64 a2, int a3)
   v18 = COERCE_AS(__typeof__(v18),
                   PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   if (v7 == 0 || v8 == 0) {
-    GameRoutine_7992e0(a2 + 16),
+    GameHr_7992e0(a2 + 16),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_7992e0(a2 + 776),
+    GameHr_7992e0(a2 + 776),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_7992e0(a2 + 1536),
+    GameHr_7992e0(a2 + 1536),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_7992e0(a2 + 2296),
+    GameHr_7992e0(a2 + 2296),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
@@ -793,7 +793,7 @@ LABEL_27:
 LABEL_48:
   v34 = v62_.v62;
   if ((__int64**)(a2 + 752) != &v62_.v62) {
-    GameRoutine_7a39e0(a2 + 752, v62_.v62, v62_.v63,
+    GameHr_7a39e0(a2 + 752, v62_.v62, v62_.v63,
                        ((char*)v62_.v63 - (char*)v62_.v62) >> 5),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -896,7 +896,7 @@ LABEL_48:
   }
   v46 = v62_.v62;
   if ((__int64**)(a2 + 1512) != &v62_.v62) {
-    GameRoutine_7a39e0(a2 + 1512, v62_.v62, v62_.v63,
+    GameHr_7a39e0(a2 + 1512, v62_.v62, v62_.v63,
                        ((char*)v62_.v63 - (char*)v62_.v62) >> 5),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1025,22 +1025,22 @@ LABEL_48:
 LABEL_102:
   v57 = *(_QWORD*)(a1 + 24);
   if (*(_BYTE*)(v6 + 3081) != 0) {
-    GameRoutine_7992e0(a2 + 16),
+    GameHr_7992e0(a2 + 16),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_7992e0(a2 + 776),
+    GameHr_7992e0(a2 + 776),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_7992e0(a2 + 1536),
+    GameHr_7992e0(a2 + 1536),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_7992e0(a2 + 2296),
+    GameHr_7992e0(a2 + 2296),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v18 = COERCE_AS(__typeof__(v18),
@@ -1622,7 +1622,7 @@ __int64 game_cmdbtl_MindBtlInfo_ClearSupportSkill_lambda1_Invoke(__int64 a1,
     if ((v5 & 0x10000000) == 0) {
       *(_DWORD*)(v4 + 416) = v5 & 0xCFFFFFFF | 0x10000000;
       GameRoutine_6c51e0(v4);
-      GameRoutine_6c6da0(v4);
+      GameHr_6c6da0(v4);
       result = GameRoutine_6c6ec0(v4);
       *(_DWORD*)(v4 + 416) &= ~0x10000000u;
     }

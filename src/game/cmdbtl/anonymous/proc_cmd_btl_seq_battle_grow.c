@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_6fcb20(_QWORD, _QWORD);
+__int64 GameHr_6fcb20(_QWORD, _QWORD);
 __int64 Unit_6cc580(_QWORD, _QWORD, _QWORD);
 __int64 Unit_6cc9e0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -65,7 +65,7 @@ __int64 game_telop_TelopSkillLearnIndividually_CreateBind_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__int64 GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameRoutine_6fcb20");
+__int64 GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameHr_6fcb20");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
@@ -75,7 +75,7 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn_alt2(
     __int64* a1);
 void ProcCmdBtlSeqBattleGrow_fa5db0(_QWORD* a1);
 void ProcCmdBtlSeqBattleGrow_Destructor(__int64 a1);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn(__int64* a1);
@@ -222,7 +222,7 @@ __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn(__int64* a1)
     v54_.v58 = v9;
     v54_.v59 = v9;
     v54_.v60 = v9 + v8;
-    result = GameRoutine_1a0b950(v9, v6, v8);
+    result = memcpy_plt(v9, v6, v8);
     v54_.v59 = v10;
   }
   v54_.v62 = 0;
@@ -241,7 +241,7 @@ __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn(__int64* a1)
     v54_.v61 = v14;
     v54_.v62 = v14;
     v54_.v63 = v14 + v13;
-    result = GameRoutine_1a0b950(v14, v12, v13);
+    result = memcpy_plt(v14, v12, v13);
     v54_.v62 = v15;
   }
   v16 = *(_QWORD*)(v3 + 80);

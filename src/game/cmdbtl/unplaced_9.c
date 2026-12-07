@@ -11,10 +11,10 @@ __int64* game_8224a0(unsigned __int8);
 __int64 BattleInfo_797e40(__int64, unsigned __int8*);
 __int64 BattleScenes_7a7a20(__int64, unsigned __int8*, __int64);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_1a0a8e0(__int64, unsigned __int64, unsigned __int64,
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(__int64, unsigned __int64, unsigned __int64,
                             const char*, unsigned __int64);
-__int64 GameRoutine_9db9e0(unsigned int, unsigned int);
+__int64 GameHr_9db9e0(unsigned int, unsigned int);
 __int64 JobFile_6763c0(__int64, unsigned __int8*, __int64);
 __int64 MapBattleHUD_18c53e0(__int64 result, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -26,8 +26,8 @@ __int64 game_cmdbtl_1006570(__int64, unsigned __int8*);
 __int64 memchr(__int64, int, unsigned __int64);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-bool GameRoutine_7fcd20(__int64, __int64);
-bool GameRoutine_8c4ee0(__int64);
+bool GameHr_7fcd20(__int64, __int64);
+bool GameHr_8c4ee0(__int64);
 extern _DWORD* game_g_shared_system_skills_ptr_alt1 __asm__(
     "game_g_shared_system_skills_ptr");
 extern _QWORD game_g_shared_system_skills_ptr;
@@ -55,7 +55,7 @@ void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_cmdbtl_f33800(__int64 a1);
 void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3);
-__int64 GameRoutine_1a09c60(__int64, int, unsigned __int64);
+__int64 memchr_plt(__int64, int, unsigned __int64);
 
 void game_cmdbtl_f33800(__int64 a1)
 {
@@ -187,14 +187,14 @@ void game_cmdbtl_f33800(__int64 a1)
   LABEL_39:
     v26 = (__int64)v24;
     do {
-      v27 = GameRoutine_1a09c60(v26, 66, v25 - 4),
+      v27 = memchr_plt(v26, 66, v25 - 4),
       v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s0", "=w"));
       if (v27 == 0) {
         break;
       }
       if (*(_DWORD*)v27 == 1885433154 && *(_BYTE*)(v27 + 4) == 95) {
         if ((_BYTE*)v27 != v23 && v27 - (_QWORD)v24 != -1) {
-          GameRoutine_1a0a8e0((__int64)v64, v27 - (_QWORD)v24, 5u,
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)v64, v27 - (_QWORD)v24, 5u,
                               &GameData_1a9f09e, 0),
               v42 = COERCE_AS(__typeof__(v42),
                               PSEUDO_REGISTER(float, "s0", "=w"));
@@ -259,14 +259,14 @@ void game_cmdbtl_f33800(__int64 a1)
   LABEL_18:
     v17 = (__int64)v14;
     do {
-      v18 = GameRoutine_1a09c60(v17, 66, v12 - 4),
+      v18 = memchr_plt(v17, 66, v12 - 4),
       v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s0", "=w"));
       if (v18 == 0) {
         break;
       }
       if (*(_DWORD*)v18 == 1885433154 && *(_BYTE*)(v18 + 4) == 95) {
         if ((_BYTE*)v18 != v13 && v18 - (_QWORD)v14 != -1) {
-          GameRoutine_1a0a8e0((__int64)v64, v18 - (_QWORD)v14, 5u,
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt((__int64)v64, v18 - (_QWORD)v14, 5u,
                               &GameData_1a9f09e, 0),
               v42 = COERCE_AS(__typeof__(v42),
                               PSEUDO_REGISTER(float, "s0", "=w"));
@@ -291,7 +291,7 @@ void game_cmdbtl_f33800(__int64 a1)
       v12 = (signed __int64)&v13[-v17];
     } while ((__int64)&v13[-v17] >= 5);
   }
-  GameRoutine_1a09ce0((__int64)v64, "_CommandBattle", 0xEu),
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v64, "_CommandBattle", 0xEu),
       v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s0", "=w"));
 LABEL_56:
   v29 = v64[0] & 1;
@@ -642,8 +642,8 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v12[51] == 0) {
                   v32 = *(_QWORD*)(*(_QWORD*)(v12[50] + 24LL) + 1104LL);
                   if (v32 != 0 &&
-                      !GameRoutine_7fcd20((__int64)(v12 + 64), v32)) {
-                    v33 = GameRoutine_9db9e0(2u, 1u);
+                      !GameHr_7fcd20((__int64)(v12 + 64), v32)) {
+                    v33 = GameHr_9db9e0(2u, 1u);
                     *(_DWORD*)(v9 + 36) = v33 & ~(v33 >> 31);
                   }
                 }
@@ -677,7 +677,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                         v36 = game_cmdbtl_1006570((__int64)v12,
                                                   (unsigned __int8*)&v72);
                         if ((unsigned int)v35 <= 0xC && (_DWORD)v35 != 7) {
-                          v38 = GameRoutine_9db9e0(GameData_1b59c6a[v35], v36);
+                          v38 = GameHr_9db9e0(GameData_1b59c6a[v35], v36);
                           v36 = v38 & ~(v38 >> 31);
                         }
                         *(_DWORD*)(v9 + 4 * v35 + 44) = v36;
@@ -694,7 +694,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v40 = game_Unit_GetJob((__int64)v12);
                     v41 = JobFile_6763c0(v40, (unsigned __int8*)&v72,
                                          (__int64)v12);
-                    v42 = GameRoutine_9db9e0(
+                    v42 = GameHr_9db9e0(
                         0xAu, (v41 + v39) & (unsigned int)~((v41 + v39) >> 31));
                     *(_DWORD*)(v9 + 76) = v42 & ~(v42 >> 31);
                   }
@@ -708,7 +708,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v44 = game_Unit_GetJob((__int64)v12);
                     v45 = JobFile_6763c0(v44, (unsigned __int8*)&v72,
                                          (__int64)v12);
-                    v46 = GameRoutine_9db9e0(
+                    v46 = GameHr_9db9e0(
                         0xBu, (v45 + v43) & (unsigned int)~((v45 + v43) >> 31));
                     *(_DWORD*)(v9 + 80) = v46 & ~(v46 >> 31);
                   }
@@ -722,7 +722,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v48 = game_Unit_GetJob((__int64)v12);
                     v49 = JobFile_6763c0(v48, (unsigned __int8*)&v72,
                                          (__int64)v12);
-                    v50 = GameRoutine_9db9e0(
+                    v50 = GameHr_9db9e0(
                         0xCu, (v49 + v47) & (unsigned int)~((v49 + v47) >> 31));
                     *(_DWORD*)(v9 + 84) = v50 & ~(v50 >> 31);
                   }
@@ -736,7 +736,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v52 = game_Unit_GetJob((__int64)v12);
                     v53 = JobFile_6763c0(v52, (unsigned __int8*)&v72,
                                          (__int64)v12);
-                    v54 = GameRoutine_9db9e0(
+                    v54 = GameHr_9db9e0(
                         0xDu, (v53 + v51) & (unsigned int)~((v53 + v51) >> 31));
                     *(_DWORD*)(v9 + 88) = v54 & ~(v54 >> 31);
                   }
@@ -750,13 +750,13 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v56 = game_Unit_GetJob((__int64)v12);
                     v57 = JobFile_6763c0(v56, (unsigned __int8*)&v72,
                                          (__int64)v12);
-                    v58 = GameRoutine_9db9e0(
+                    v58 = GameHr_9db9e0(
                         0xEu, (v57 + v55) & (unsigned int)~((v57 + v55) >> 31));
                     *(_DWORD*)(v9 + 92) = v58 & ~(v58 >> 31);
                   }
                 }
                 game_UnitGrow_Clamp(v10);
-                if (GameRoutine_8c4ee0(v10)) {
+                if (GameHr_8c4ee0(v10)) {
                   v59 = (__int64*)a1[1];
                   v60 = a1[2];
                   if ((unsigned __int64)v59 >= v60) {

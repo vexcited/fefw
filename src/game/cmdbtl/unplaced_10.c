@@ -9,7 +9,7 @@ __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-bool GameRoutine_1013eb0(__int64, __int64, int);
+bool GameHr_1013eb0(__int64, __int64, int);
 extern _DWORD* GameData_212f4f8;
 extern _UNKNOWN GameData_1a9c715;
 extern _UNKNOWN GameData_1af1205;
@@ -30,7 +30,7 @@ extern __int64 game_GameModeData_instance_;
 extern char GameData_2216858;
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 void GameRoutine_1013ad0(__int64);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void game_1013d60(__int64, char, __int64, __int64, __int64, __int64, __int64,
                   __int64, __int64, __int64, unsigned __int64, char*);
 void game_cmdbtl_1011740_alt1(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -121,7 +121,7 @@ void game_cmdbtl_10118b0(__int64 a1)
   __int64 v10;
 
   if ((GameData_2216858 & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v2 = (unsigned int*)GameData_2216818;
   if (GameData_2216818 != 0) {
@@ -155,7 +155,7 @@ void game_cmdbtl_10118b0(__int64 a1)
           *(_DWORD*)(v5 + 32) != 0 ||
       (game_HashString((__int64)&GameData_1a9c715),
        *(_BYTE*)((v6 = *(_QWORD*)(a1 + 48)) + 188) == 0) ||
-      !GameRoutine_1013eb0(*(_QWORD*)(a1 + 56), v3,
+      !GameHr_1013eb0(*(_QWORD*)(a1 + 56), v3,
                            *(unsigned __int8*)(v6 + 188))) {
     v8 = game_820d50(18);
     if (game_GameModeData_instance_ == 0 ||
@@ -166,7 +166,7 @@ void game_cmdbtl_10118b0(__int64 a1)
       game_HashString((__int64)&GameData_1af1205);
       v10 = *(_QWORD*)(a1 + 48);
       if (*(_BYTE*)(v10 + 189) != 0 &&
-          GameRoutine_1013eb0(*(_QWORD*)(a1 + 56), v3,
+          GameHr_1013eb0(*(_QWORD*)(a1 + 56), v3,
                               *(unsigned __int8*)(v10 + 189))) {
         game_1013d60_alt1(*(_QWORD*)(a1 + 56), 1);
       }

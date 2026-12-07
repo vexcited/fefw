@@ -37,7 +37,7 @@ extern __int64 (*game_cmdbtl_CmdBtlCameraCutBase_vtable)();
 extern __int64* GameData_212e460[2];
 extern __int64 GameData_212e438;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_b3aee0(float32x4_t*);
+void gfx_render_b3aee0(float32x4_t*);
 void CmdBtlCameraCutBase_e822b0(__int64 a1);
 float CmdBtlCameraCutBase_e82510(__int64 a1, __int64 a2);
 __attribute__((swiftcall)) void CmdBtlCameraCutBase_e82a10(PSEUDO_X8 x8_,
@@ -539,7 +539,7 @@ float CmdBtlCameraCutBase_e82510(__int64 a1, __int64 a2)
   v48 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(v48 + 92) = 0;
   *(_DWORD*)(v48 + 96) = v47;
-  GameRoutine_b3aee0(*(float32x4_t**)(a1 + 8)),
+  gfx_render_b3aee0(*(float32x4_t**)(a1 + 8)),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w"));
   return result;

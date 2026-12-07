@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_629ac0(_QWORD, _QWORD);
+__int64 GameHr_629ac0(_QWORD, _QWORD);
 __int64 ScriptBase_Destructor(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -19,10 +19,10 @@ extern __int64* as_g_script_manager_ptr;
 extern char GameData_1a9f09e;
 extern char GameData_2216858;
 extern int GameData_221c4d0;
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
-void __attribute__((noreturn)) GameRoutine_8123d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
+void __attribute__((noreturn)) GameHr_8123d0(void);
 __int64 CmdBtlScript_Destructor(_QWORD* a1);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void CmdBtlScript_Unknown4_eac810(PSEUDO_X8 x8_);
 __attribute__((swiftcall)) void CmdBtlScript_Unknown2(PSEUDO_X8 x8_);
 __attribute__((swiftcall)) void CmdBtlScript_Unknown5(PSEUDO_X8 x8_, __int64 a1,
@@ -55,7 +55,7 @@ __int64 CmdBtlScript_Destructor(_QWORD* a1)
   a1[1] = GameData_1fed858;
   v1 = a1 + 1;
   if ((GameData_2216858 & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v3 = GameData_2216810;
   if (GameData_2216810 == 0) {
@@ -70,7 +70,7 @@ __int64 CmdBtlScript_Destructor(_QWORD* a1)
   }
   v5 = strlen(v4);
   if (v5 >= 0xFFFFFFFFFFFFFFF7LL) {
-    GameRoutine_60a1d0();
+    String_60a1d0();
   }
   v6 = v5;
   if (v5 >= 0x17) {
@@ -106,7 +106,7 @@ LABEL_17:
     v3 = v8 >> 1;
   }
   if (v3 != 0) {
-    GameRoutine_629ac0(*as_g_script_manager_ptr,
+    GameHr_629ac0(*as_g_script_manager_ptr,
                        *(_QWORD*)GameData_212eb28 + 16LL);
   }
   if ((v8 & 1) != 0 && v13_.v15 != nullptr) {
@@ -149,9 +149,9 @@ __attribute__((swiftcall)) void CmdBtlScript_Unknown5(PSEUDO_X8 x8_, __int64 a1,
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)a1 + 32LL))((void*)(a3), (__int64)a1);
   v5 = strlen(a2);
-  GameRoutine_1a09ce0(a3, a2, v5);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, a2, v5);
   {
-    GameRoutine_1a09ce0(a3, ".bin", 4);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, ".bin", 4);
     return;
   }
 }
@@ -165,9 +165,9 @@ __attribute__((swiftcall)) void CmdBtlScript_Unknown3(PSEUDO_X8 x8_, __int64 a1,
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)(a1 - 8) + 32LL))((void*)(a3), a1 - 8);
   v5 = strlen(a2);
-  GameRoutine_1a09ce0(a3, a2, v5);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, a2, v5);
   {
-    GameRoutine_1a09ce0(a3, ".bin", 4);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a3, ".bin", 4);
     return;
   }
 }

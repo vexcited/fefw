@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_17859d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18fdde0(__int64, int*, char, __int64);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 game_map_anonymous_17859d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_18fdde0(__int64, int*, char, __int64);
 __int64 GameRoutine_1900180(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -25,8 +25,8 @@ __int64 CmdBtlSystemTroopMenu_Unknown101(__int64 a1);
 __int64 CmdBtlSystemTroopMenu_Unknown109(__int64 a1);
 __int64 CmdBtlSystemTroopMenu_Unknown112(__int64 a1, __int64 a2);
 __int64 CmdBtlSystemTroopMenu_Unknown128(__int64 result);
-__int64 GameRoutine_1625030(__int64);
-__int64 GameRoutine_178bfa0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1625030(__int64);
+__int64 game_menu_178bfa0(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 game_IsVibrationEnabled(_QWORD);
@@ -68,7 +68,7 @@ __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __int64 CmdBtlSystemTroopMenu_CmdBtlSystemSortieMenuItem_ACall(__int64 a1);
 __int64 GameRoutine_17859d0_alt1(__int64, char,
-                                 _QWORD*) __asm__("GameRoutine_17859d0");
+                                 _QWORD*) __asm__("game_map_anonymous_17859d0");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 GameRoutine_1638d20(__int64 result, __int64*, __int64 (**)(__int64),
@@ -353,7 +353,7 @@ __int64 CmdBtlSystemTroopMenu_Unknown109(__int64 a1)
     if (v4 == 0) {
       v4 = a1;
     }
-    GameRoutine_18fdde0(*(_QWORD*)(v4 + 32), (int*)(a1 + 1184),
+    GameHr_18fdde0(*(_QWORD*)(v4 + 32), (int*)(a1 + 1184),
                         *(_BYTE*)(a1 + 1216), *(_QWORD*)(result + 88));
     return 8;
   }
@@ -515,7 +515,7 @@ __int64 CmdBtlSystemTroopMenu_Unknown128(__int64 result)
         *(_BYTE*)(v6 + 101) = v4 < v1;
         *(_WORD*)(v6 + 80) = 257;
         *(_BYTE*)(v6 + 82) = 1;
-        result = GameRoutine_16e0c00(v3, v6);
+        result = BasicMenuCursor_16e0c00(v3, v6);
       }
       ++v4;
       v2 = v7;
@@ -1082,7 +1082,7 @@ game_cmdbtl_anonymous_CmdBtlSystemTroopMenu_PlusCall_closure_Invoke(__int64 a1)
 {
   GameRoutine_1900180(*(_QWORD*)(a1 + 8));
   if (GameData_225ca88 != 0) {
-    GameRoutine_1625030(GameData_225ca88);
+    GameHr_1625030(GameData_225ca88);
   }
   return 4;
 }

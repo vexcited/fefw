@@ -14,14 +14,14 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcCmdBtlSeqEscape_Destructor(__int64 a1);
 __int64 ProcCmdBtlSeqEscape_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcCmdBtlSeqEscape_DeletingDestructor");
-__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64 CmdBtlUnit_e7c3f0(__int64, int, __int16, float);
 __int64 CmdBtlUnit_e7df20(__int64 result, char, float);
-__int64 GameRoutine_e80c40(__int64, __int64, float);
-__int64 GameRoutine_f90c20(__int64 result);
+__int64 GameHr_e80c40(__int64, __int64, float);
+__int64 GameHr_f90c20(__int64 result);
 __int64 game_cmdbtl_Manager_UnitRelocationImpl(_QWORD*, __int64);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
@@ -37,7 +37,7 @@ extern __int64* GameData_212d450[8];
 extern __int64* GameData_212ea58;
 extern __int64* GameData_212f2e0;
 extern __int64* game_map_MapRandom_instance__ptr[3];
-int8x16_t* GameRoutine_e7bed0(int8x16_t* result, char);
+int8x16_t* CmdBtlUnit_e7bed0(int8x16_t* result, char);
 __int64 ProcCmdBtlSeqEscape_f8f900();
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
@@ -142,7 +142,7 @@ __int64 ProcCmdBtlSeqEscape_f8f900()
   int8x16_t v90;
   int8x16_t v91[2];
 
-  GameRoutine_f90c20(*GameData_212d450[0]);
+  GameHr_f90c20(*GameData_212d450[0]);
   v0 = GameData_212ea58;
   v1 = (_QWORD*)*GameData_212ea58;
   v2 = *(__int64**)(*GameData_212ea58 + 712);
@@ -318,7 +318,7 @@ __int64 ProcCmdBtlSeqEscape_f8f900()
         LANES128(v41).n128_u64[1] = LANES128(v44).n128_u64[1];
         v91[0] = v44;
         v90 = v41;
-        GameRoutine_1085a10((void*)(&v87_.v87), v27 + 160, v91, &v90, 0);
+        game_character_1085a10((void*)(&v87_.v87), v27 + 160, v91, &v90, 0);
         v43 = v84;
         LANES128(v43).n128_u32[1] = HIDWORD(v87_.v87);
       }
@@ -327,7 +327,7 @@ __int64 ProcCmdBtlSeqEscape_f8f900()
       LANES128(v26[6]).n128_u32[1] = LANES128(v45).n128_u32[1];
       LANES128(v45).n128_u64[1] = LANES128(v43).n128_u32[2];
       v26[7] = v45;
-      GameRoutine_e7bed0(v26, 1);
+      CmdBtlUnit_e7bed0(v26, 1);
       v46 = *v7;
       v47 = LANES128((*v7)[19]).n128_u64[0];
       LANES128(v46[5]).n128_u8[0] = 1;
@@ -338,7 +338,7 @@ __int64 ProcCmdBtlSeqEscape_f8f900()
       if (v47 != 0) {
         std___1___shared_weak_count___release_weak(v47);
       }
-      GameRoutine_e7bed0(v46, 1);
+      CmdBtlUnit_e7bed0(v46, 1);
       v10 = *v7;
       v7 += 2;
       result = CmdBtlUnit_e7df20((__int64)v10, 1, 0x1.0000000000000p+0f);
@@ -524,12 +524,12 @@ __int64 ProcCmdBtlSeqEscape_f8f900()
       v87_.v87 = LANES128(v81).n128_u64[0];
       v82 = *v49 + 16;
       *(float*)&v87_.v89 = v54 + 0x1.b800000000000p+7f;
-      GameRoutine_e80c40(v82, (__int64)&v87_.v87, 0x0.0p+0f);
+      GameHr_e80c40(v82, (__int64)&v87_.v87, 0x0.0p+0f);
       HIDWORD(v87_.v88) = 1112014848;
       v83 = *v49 + 16;
       *(float*)&v87_.v89 = v54 + 0x1.e000000000000p+7f;
       result =
-          GameRoutine_e80c40(v83, (__int64)&v87_.v87, 0x1.8000000000000p+1f);
+          GameHr_e80c40(v83, (__int64)&v87_.v87, 0x1.8000000000000p+1f);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v52 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -10,7 +10,7 @@ __attribute__((swiftcall)) void game_ec1260(PSEUDO_X8);
 
 __int64* GameHr_1005520(_QWORD*, __int64);
 
-__int64 GameRoutine_9db9e0(unsigned int, unsigned int);
+__int64 GameHr_9db9e0(unsigned int, unsigned int);
 
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 
@@ -84,7 +84,7 @@ extern __int64 game_GameModeData_instance_;
 
 int __cxa_guard_acquire(__int64);
 
-void GameRoutine_8232c0(__int64*);
+void GameHr_8232c0(__int64*);
 
 void MapTransition_823980(__int64, _QWORD*);
 
@@ -437,7 +437,7 @@ void game_cmdbtl_e7f4d0(__int64 a1)
   }
   *(_DWORD*)(*(_QWORD*)(a1 + 488) + 8LL) = 0;
   *(_DWORD*)(*(_QWORD*)(a1 + 488) + 92LL) = 0;
-  GameRoutine_8232c0(*(__int64**)(a1 + 488));
+  GameHr_8232c0(*(__int64**)(a1 + 488));
 }
 
 __attribute__((swiftcall)) void game_cmdbtl_ed78e0(PSEUDO_X8 x8_, _QWORD* a1,

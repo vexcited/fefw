@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ff7420(_QWORD, _QWORD);
-__int64 GameRoutine_ff7720(_QWORD, _QWORD);
+__int64 GameHr_ff7420(_QWORD, _QWORD);
+__int64 game_ff7720(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*game_cmdbtl_CmdBtlCameraCutBase_vtable)();
@@ -49,7 +49,7 @@ __int64 CmdBtlCameraCutSuccessCapture_Destructor(_QWORD* a1)
       if (v4 != nullptr) {
         v17[0] = "Capture";
         v17[1] = 7;
-        GameRoutine_ff7720(v4 + 43, v17);
+        game_ff7720(v4 + 43, v17);
         v6 = v4[27];
         v7 = v4[28];
         if (v7 != 0) {
@@ -81,7 +81,7 @@ __int64 CmdBtlCameraCutSuccessCapture_Destructor(_QWORD* a1)
       if (v10 != nullptr) {
         v17[0] = "Capture";
         v17[1] = 7;
-        GameRoutine_ff7720(v10 + 43, v17);
+        game_ff7720(v10 + 43, v17);
         v12 = v10[27];
         v13 = v10[28];
         if (v13 != 0) {
@@ -271,7 +271,7 @@ __int64 CmdBtlCameraCutSuccessCapture_f43960(__int64 a1, __int64* a2,
       if (v16 != nullptr) {
         v25[0] = "Capture";
         v25[1] = 7;
-        GameRoutine_ff7420(v16 + 43, v25);
+        GameHr_ff7420(v16 + 43, v25);
         v18 = v16[27];
         v19 = v16[28];
         if (v19 != 0) {
@@ -303,7 +303,7 @@ __int64 CmdBtlCameraCutSuccessCapture_f43960(__int64 a1, __int64* a2,
       if (v21 != nullptr) {
         v25[0] = "Capture";
         v25[1] = 7;
-        result = GameRoutine_ff7420(v21 + 43, v25);
+        result = GameHr_ff7420(v21 + 43, v25);
         v23 = v21[27];
         v24 = v21[28];
         if (v24 != 0) {

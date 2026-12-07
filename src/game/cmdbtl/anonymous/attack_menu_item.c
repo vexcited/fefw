@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e6cfa0(_QWORD, _QWORD);
-__int64 GameRoutine_e76940(_QWORD, _QWORD);
+__int64 GameHr_e6cfa0(_QWORD, _QWORD);
+__int64 game_cmdbtl_e76940(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_2203490;
@@ -170,7 +170,7 @@ LABEL_18:
     v26_.v26 = 0;
     v26_.v27 = 0;
   }
-  v7 = GameRoutine_e76940(v13, &v26_.v26);
+  v7 = game_cmdbtl_e76940(v13, &v26_.v26);
   v23 = v26_.v27;
   if (v26_.v27 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v26_.v27 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -258,7 +258,7 @@ __int64 AttackMenuItem_Unknown72(__int64 a1)
 
 LABEL_4:
   *(_BYTE*)(v2 + 8) = 1;
-  return GameRoutine_e6cfa0(*(unsigned int*)(a1 + 40), 2);
+  return GameHr_e6cfa0(*(unsigned int*)(a1 + 40), 2);
 }
 
 #pragma GCC visibility pop

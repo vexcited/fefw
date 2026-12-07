@@ -21,7 +21,7 @@ void Field_Destructor_alt1(__int64 a1, __n128 a2) __asm__("Field_Destructor");
 void Field_1012de0(__int64 a1);
 __int64 Field_1012de0_alt1(_QWORD) __asm__("Field_1012de0");
 __int64 Field_1012ce0(__int64 result);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameRoutine_ecb40(void);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -56,7 +56,7 @@ void __attribute__((noreturn)) GameRoutine_9baea0();
 void Field_1013090(_QWORD* a1, int8x16_t* a2, float a3, float a4, float a5);
 __int16* game_8697c0(__int16* result, char, float);
 __int64 GameHr_f41c80();
-__int64 GameRoutine_eb9120(__int64);
+__int64 GameHr_eb9120(__int64);
 __int64 ObjectBuildCreate_c21360(__int64, __int64, unsigned __int64);
 __int64 ObjectTransparent_f38dc0(__int64 result);
 extern _UNKNOWN GameData_2216780;
@@ -65,16 +65,16 @@ extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern char GameData_2216858;
 unsigned __int64 strlen(const char*);
 void GameHr_f41f00(unsigned __int16*);
-void GameRoutine_10118b0(__int64);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void game_cmdbtl_10118b0(__int64);
+void __attribute__((noreturn)) GameHr_8123d0();
 void game_cmdbtl_Field_LoadMap_lambda0_Invoke(__int64 a1);
-__int64 GameRoutine_1013de0(unsigned int, float);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 GameHr_1013de0(unsigned int, float);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 Manager_c444d0(__int64 result, int);
 __int64 ProcLoadWait_9a4d20(int, _QWORD*);
 extern __int64 GameData_212f500[8];
 extern __int64 fw_memory_g_heap_manager;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 void Field_1013ad0(__int64 a1);
@@ -310,7 +310,7 @@ __int64 Field_1012f40(__int64 a1)
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
     Registration_a5aca0((__int64)&GameData_21fdd90);
-    GameRoutine_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
+    GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
@@ -691,9 +691,9 @@ void game_cmdbtl_Field_LoadMap_lambda0_Invoke(__int64 a1)
   ObjectTransparent_f38dc0(*(_QWORD*)GameData_212c7d8[0]);
   GameHr_f41c80();
   if ((GameData_2216858 & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
-  v4 = GameRoutine_eb9120((__int64)&GameData_2216780);
+  v4 = GameHr_eb9120((__int64)&GameData_2216780);
   GameHr_f41f00((unsigned __int16*)(v4 + 64));
   v5 = *(unsigned __int16*)(v4 + 80);
   if (*(_WORD*)(v4 + 80) != 0) {
@@ -728,7 +728,7 @@ void game_cmdbtl_Field_LoadMap_lambda0_Invoke(__int64 a1)
       ++v6;
     } while (v6 != v5);
   }
-  GameRoutine_10118b0(v1);
+  game_cmdbtl_10118b0(v1);
 }
 
 void Field_1013ad0(__int64 a1)
@@ -789,7 +789,7 @@ void Field_1013ad0(__int64 a1)
     *(_DWORD*)((char*)v19_.v19 + 1) = 1852399954;
   }
   ProcLoadWait_9a4d20(2, v19_.v19);
-  GameRoutine_1013de0(1u, v2);
+  GameHr_1013de0(1u, v2);
   v3 = *(_DWORD*)(a1 + 8);
   v4 = GameData_212f500[0];
   if ((v3 & 2) != 0) {
@@ -808,7 +808,7 @@ void Field_1013ad0(__int64 a1)
       else {
         v8 = v7;
       }
-      GameRoutine_1013de0(v8, 0x1.0000000000000p+0f);
+      GameHr_1013de0(v8, 0x1.0000000000000p+0f);
       v3 = *(_DWORD*)(a1 + 8);
     }
   }
@@ -835,7 +835,7 @@ void Field_1013ad0(__int64 a1)
   v12 = *(_QWORD*)(*(_QWORD*)v4 + 48LL);
   if (v12 != 0) {
     v13 = *(const char**)(v12 + 8);
-    v14 = GameRoutine_1a09c70(v13);
+    v14 = strlen_plt(v13);
     if (v14 >= 0xFFFFFFFFFFFFFFF7LL) {
       String_60a1d0();
     }
@@ -860,7 +860,7 @@ void Field_1013ad0(__int64 a1)
         goto LABEL_34;
       }
     }
-    GameRoutine_1a0b940((__int64)v16, (__int64)v13, v15);
+    memmove_plt((__int64)v16, (__int64)v13, v15);
   LABEL_34:
     v16[v15] = 0;
     ProcLoadWait_9a4d20(3, v19_.v19);

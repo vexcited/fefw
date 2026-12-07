@@ -36,8 +36,8 @@ void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 void game_cmdbtl_anonymous_LinkMenuItem_CreateSubMenu(int** a1, int a2);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
-__int64 GameRoutine_16ef760(__int64);
-__int64 GameRoutine_16ef880(__int64, __int64);
+__int64 GameHr_16ef760(__int64);
+__int64 GameHr_16ef880(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 double ui_LayoutAccessor_GetTranslate(__int64*);
 extern _UNKNOWN GameData_1be8524;
@@ -556,7 +556,7 @@ void LinkMenuItem_Unknown71(_QWORD* a1, __int64 a2)
   v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s1", "=w")),
   v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(float, "s2", "=w"));
   v29 = a1;
-  v28 = GameRoutine_16ef880((__int64)a1, a2),
+  v28 = GameHr_16ef880((__int64)a1, a2),
   v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s1", "=w")),
   v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(float, "s2", "=w"));
   v27 = 0;
@@ -1207,7 +1207,7 @@ LABEL_42:
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v31,
                                   (__int64)v36_.v38);
   }
-  GameRoutine_16ef760(v2);
+  GameHr_16ef760(v2);
   game_16f03e0(&v39_.v39);
   if ((v39_.v42[0] & 1) != 0 && v39_.v43 != 0) {
     v32 = 128;

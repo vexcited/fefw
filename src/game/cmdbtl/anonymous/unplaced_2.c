@@ -10,7 +10,7 @@ __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int,
                                                unsigned int, int, float, float);
-__n128 GameRoutine_159e540(__int64);
+__n128 game_159e540(__int64);
 __n128 game_cmdbtl_anonymous_e70790(__int64);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212ea58;
@@ -109,7 +109,7 @@ __int64 game_cmdbtl_anonymous_e724e0(__int64 a1, char a2)
   }
   LayoutAccessor_1560070((void*)(&v17_.v17),
                          (__int64*)(*GameData_212f628[0] + 24), (__int64)v15);
-  GameRoutine_159e540((__int64)&v17_.v17);
+  game_159e540((__int64)&v17_.v17);
   if (v17_.v18 != 0) {
     std___1___shared_weak_count___release_weak(v17_.v18);
   }

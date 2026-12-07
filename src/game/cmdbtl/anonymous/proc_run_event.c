@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1006d40(_QWORD);
+__int64 GameHr_1006d40(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -117,7 +117,7 @@ __int64 ProcRunEvent_Unknown19_ead1f0(__int64 result)
   v2 = v1 > 0xC;
   v3 = (1 << v1) & 0x1500;
   if (v2 || v3 == 0) {
-    return GameRoutine_1006d40(GameData_22190c0);
+    return GameHr_1006d40(GameData_22190c0);
   }
   return result;
 }

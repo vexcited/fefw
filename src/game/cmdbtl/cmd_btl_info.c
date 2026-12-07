@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BattleSide_Destructor(_QWORD);
-__int64 GameRoutine_799290(_QWORD);
+__int64 GameHr_799290(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -68,7 +68,7 @@ _QWORD* CmdBtlInfo_Unknown2(_QWORD* result)
         v15 = v14;
         result = v29;
         if (v15 != 0) {
-          GameRoutine_799290(&GameData_21d40b8);
+          GameHr_799290(&GameData_21d40b8);
           __cxa_guard_release(&GameData_21d41b0);
           LOWORD(v2) = v22;
           v1 = v25;
@@ -102,7 +102,7 @@ _QWORD* CmdBtlInfo_Unknown2(_QWORD* result)
         v17 = v16;
         result = v30;
         if (v17 != 0) {
-          GameRoutine_799290(&GameData_21d40b8);
+          GameHr_799290(&GameData_21d40b8);
           __cxa_guard_release(&GameData_21d41b0);
           LOWORD(v5) = v23;
           v1 = v26;
@@ -137,7 +137,7 @@ _QWORD* CmdBtlInfo_Unknown2(_QWORD* result)
         v19 = v18;
         result = v31;
         if (v19 != 0) {
-          GameRoutine_799290(&GameData_21d40b8);
+          GameHr_799290(&GameData_21d40b8);
           __cxa_guard_release(&GameData_21d41b0);
           LOWORD(v8) = v24;
           v1 = v27;
@@ -170,7 +170,7 @@ _QWORD* CmdBtlInfo_Unknown2(_QWORD* result)
         v21 = v20;
         result = v32;
         if (v21 != 0) {
-          GameRoutine_799290(&GameData_21d40b8);
+          GameHr_799290(&GameData_21d40b8);
           __cxa_guard_release(&GameData_21d41b0);
           LOWORD(v11) = v28;
           result = v32;

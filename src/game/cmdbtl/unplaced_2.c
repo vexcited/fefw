@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64* game_Tutorial_CreateBind(__int64, __int64*);
 __int64 CmdBtlSkipInput_1007060(__int64);
-__int64 GameRoutine_ec1530();
+__int64 GameHr_ec1530();
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -470,10 +470,10 @@ extern char GameData_221f2b0;
 extern char GameData_221f2e8;
 extern char GameData_221f2f0;
 extern char GameData_2228068;
-float GameRoutine_a5e890(float, float);
-void GameRoutine_e7bed0(__int64, char);
-void GameRoutine_e7fde0(__int64, __int64*, _QWORD*, int, float, float);
-void __attribute__((noreturn)) GameRoutine_8123d0();
+float game_templates_a5e890(float, float);
+void CmdBtlUnit_e7bed0(__int64, char);
+void GameHr_e7fde0(__int64, __int64*, _QWORD*, int, float, float);
+void __attribute__((noreturn)) GameHr_8123d0();
 __int64 game_cmdbtl_e63c00_alt1(__int64 a1) __asm__("game_cmdbtl_e63c00");
 void game_cmdbtl_ed5720();
 void game_cmdbtl_f37d60();
@@ -519,11 +519,11 @@ void game_cmdbtl_e63c00(__int64 a1)
       goto LABEL_5;
     }
     if ((GameData_2216858 & 1) == 0) {
-      GameRoutine_8123d0();
+      GameHr_8123d0();
     }
     if ((GameData_2216820 & 8) == 0) {
     LABEL_5:
-      if ((GameRoutine_ec1530() & 1) == 0) {
+      if ((GameHr_ec1530() & 1) == 0) {
         v2 = GameHr_ec13d0();
         v3 = (__int64*)fw_memory_g_heap_manager_ptr;
         v4 = fw_memory_HeapManager_Allocate(
@@ -1274,7 +1274,7 @@ void game_cmdbtl_f37d60()
         *((_QWORD*)&v21 + 1) = *((_QWORD*)&v24 + 1);
         v43 = v21;
         v44 = v24;
-        GameRoutine_1085a10((void*)(&v40_.v40), v10 + 160, &v44, &v43, 0);
+        game_character_1085a10((void*)(&v40_.v40), v10 + 160, &v44, &v43, 0);
         v23 = v38;
         DWORD1(v23) = HIDWORD(v40_.v40);
       }
@@ -1283,7 +1283,7 @@ void game_cmdbtl_f37d60()
       *(_DWORD*)(v9 + 100) = DWORD1(v6);
       *((_QWORD*)&v6 + 1) = DWORD2(v23);
       *(_OWORD*)(v9 + 112) = v6;
-      GameRoutine_e7bed0(v9, 1);
+      CmdBtlUnit_e7bed0(v9, 1);
       v3 += 2;
     } while (v3 != v4);
     v2 = *v0;
@@ -1321,14 +1321,14 @@ void game_cmdbtl_f37d60()
   if (v32 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v32 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_e7fde0(v2 + 16, &v40_.v40, &v44, 0, 0x0.0p+0f, 0x0.0p+0f);
+    GameHr_e7fde0(v2 + 16, &v40_.v40, &v44, 0, 0x0.0p+0f, 0x0.0p+0f);
     std___1___shared_weak_count___release_weak(v32);
     if (v28 == 0) {
       goto LABEL_21;
     }
     goto LABEL_20;
   }
-  GameRoutine_e7fde0(v2 + 16, &v40_.v40, &v44, 0, 0x0.0p+0f, 0x0.0p+0f);
+  GameHr_e7fde0(v2 + 16, &v40_.v40, &v44, 0, 0x0.0p+0f, 0x0.0p+0f);
   if (v28 != 0) {
   LABEL_20:
     std___1___shared_weak_count___release_weak(v28);
@@ -1374,11 +1374,11 @@ __attribute__((swiftcall)) void game_cmdbtl_f901d0(PSEUDO_X8 x8_, float a2,
   }
   if (!(*(float*)&GameData_2228060 <= 0x0.0p+0f)) {
     v3 = a1;
-    v6 = GameRoutine_a5e890(a2 * *(float*)&GameData_2228060,
+    v6 = game_templates_a5e890(a2 * *(float*)&GameData_2228060,
                             a3 + 0x1.0000000000000p+5f);
-    v7 = GameRoutine_a5e890(a2 * *(float*)&GameData_2228060,
+    v7 = game_templates_a5e890(a2 * *(float*)&GameData_2228060,
                             a3 + 0x1.0000000000000p+6f);
-    v8 = GameRoutine_a5e890(a2 * *(float*)&GameData_2228060,
+    v8 = game_templates_a5e890(a2 * *(float*)&GameData_2228060,
                             a3 + 0x1.0000000000000p+7f);
     *(float*)&v9 = (float)(*(float*)&GameData_2228050 +
                            (float)(*((float*)&GameData_2228060 + 1) * v6)) *

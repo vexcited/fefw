@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
 __int64 GameRoutine_97b2f0(_QWORD);
@@ -32,7 +32,7 @@ extern __int64* GameData_212ea58;
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern char* GameData_206d198[3];
 __int64 LinkUnitMenuItem_DrawText(_QWORD* a1);
-__int64 GameRoutine_e6cfa0(_QWORD, _QWORD);
+__int64 GameHr_e6cfa0(_QWORD, _QWORD);
 extern _QWORD GameData_1b01768[4];
 extern __int64 GameData_2203490;
 __int64 LinkUnitMenuItem_ACall(__int64 a1);
@@ -57,9 +57,9 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
 char* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
     "game_menu_GameMenuItem_DrawText");
 
@@ -188,7 +188,7 @@ LABEL_5:
       *(_DWORD*)(v3 + 48) = v17;
     }
   }
-  GameRoutine_e6cfa0(*(unsigned int*)(a1 + 40), 9);
+  GameHr_e6cfa0(*(unsigned int*)(a1 + 40), 9);
   return 4;
 }
 

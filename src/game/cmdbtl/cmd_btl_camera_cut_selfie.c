@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e7d0a0(_QWORD, _QWORD);
+__int64 CmdBtlUnit_e7d0a0(_QWORD, _QWORD);
 __int64 GameRoutine_edf9f0(_QWORD);
-__int64 GameRoutine_ff7720(_QWORD, _QWORD);
+__int64 game_ff7720(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*game_cmdbtl_CmdBtlCameraCutBase_vtable)();
@@ -12,7 +12,7 @@ extern __int64 (*game_cmdbtl_CmdBtlCameraCutSelfie_vtable[])();
 float GameRoutine_e7d750(_QWORD);
 __int64 CmdBtlCameraCutSelfie_Destructor(__int64 a1);
 __int64 CmdBtlCameraCutSelfie_Unknown2(__int64 a1);
-__int64 GameRoutine_ff7420(_QWORD, _QWORD);
+__int64 GameHr_ff7420(_QWORD, _QWORD);
 __int64 CmdBtlCameraCutSelfie_edfe30(__int64 a1, __int64* a2, __int64 a3,
                                      _DWORD* a4, char a5, char a6, float a7,
                                      float a8, float a9);
@@ -31,7 +31,7 @@ extern __int128 GameData_1a83800;
 extern __int128 GameData_21a6120;
 float CmdBtlCameraCutBase_e82510(__int64, __int64);
 float CmdBtlUnit_e7d750(_QWORD*);
-void GameRoutine_e9f200(__int64);
+void game_e9f200(__int64);
 void CmdBtlCameraCutSelfie_edf9f0(__int64 a1);
 
 __int64 CmdBtlCameraCutSelfie_Destructor(__int64 a1)
@@ -55,7 +55,7 @@ __int64 CmdBtlCameraCutSelfie_Destructor(__int64 a1)
       if (v4 != nullptr) {
         v9[0] = "Selfie";
         v9[1] = 6;
-        GameRoutine_ff7720(v4 + 43, v9);
+        game_ff7720(v4 + 43, v9);
         v6 = v4[27];
         v7 = v4[28];
         if (v7 != 0) {
@@ -71,7 +71,7 @@ __int64 CmdBtlCameraCutSelfie_Destructor(__int64 a1)
           std___1___shared_weak_count___release_weak(v7);
         }
         if (*(_BYTE*)(a1 + 120) == 1 && *(float*)(a1 + 116) < 0.0) {
-          GameRoutine_e7d0a0(v4, 1);
+          CmdBtlUnit_e7d0a0(v4, 1);
         }
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
@@ -118,7 +118,7 @@ __int64 CmdBtlCameraCutSelfie_Unknown2(__int64 a1)
         if (*(_QWORD*)(a1 + 40) != 0 && *(_BYTE*)(a1 + 120) == 1 &&
             *(float*)(a1 + 116) < 0.0) {
           v4 = v3;
-          GameRoutine_e7d0a0(*(_QWORD*)(a1 + 40), 0);
+          CmdBtlUnit_e7d0a0(*(_QWORD*)(a1 + 40), 0);
           v3 = v4;
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
@@ -266,7 +266,7 @@ void CmdBtlCameraCutSelfie_edf9f0(__int64 a1)
                                   memory_order_relaxed);
       }
       if (v12 != 0) {
-        GameRoutine_e9f200(v12),
+        game_e9f200(v12),
             v13 =
                 COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(float, "s0", "=w")),
             v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -581,7 +581,7 @@ __int64 CmdBtlCameraCutSelfie_edfe30(__int64 a1, __int64* a2, __int64 a3,
       if (v24 != nullptr) {
         v29[0] = "Selfie";
         v29[1] = 6;
-        GameRoutine_ff7420(v24 + 43, v29);
+        GameHr_ff7420(v24 + 43, v29);
         v26 = v24[27];
         v27 = v24[28];
         if (v27 != 0) {
@@ -597,7 +597,7 @@ __int64 CmdBtlCameraCutSelfie_edfe30(__int64 a1, __int64* a2, __int64 a3,
           std___1___shared_weak_count___release_weak(v27);
         }
         if (*(_BYTE*)(a1 + 120) == 1 && *(float*)(a1 + 116) < 0.0) {
-          GameRoutine_e7d0a0(v24, 0);
+          CmdBtlUnit_e7d0a0(v24, 0);
         }
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v25 + 8),

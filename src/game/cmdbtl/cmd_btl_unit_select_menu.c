@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1626520(__int64, __int64);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_1626520(__int64, __int64);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
 extern __int64 (*GameData_206e870[])();
@@ -14,8 +14,8 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 __int64 CmdBtlUnitSelectMenu_1638100(_DWORD* a1, __int64 a2);
-__int64 GameRoutine_1590740(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1590b40(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_1590740(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1590b40(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -38,7 +38,7 @@ game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce_lambda0_Invoke(__int64 a1,
                                                                  __int64* a2);
 __int64 GameRoutine_1638d20(__int64 result, __int64*, __int64 (**)(__int64),
                             __int64, char);
-__int64 GameRoutine_1639f60(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_cmdbtl_1639f60(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -61,7 +61,7 @@ __int64 game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo_alt1(
 __int64 game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce_alt1(
     __int64 a1) __asm__("game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce");
 __int64 GameRoutine_1639f60_alt1(__int64 result, __int64*, __int64,
-                                 char) __asm__("GameRoutine_1639f60");
+                                 char) __asm__("game_cmdbtl_1639f60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -348,7 +348,7 @@ __int64 CmdBtlUnitSelectMenu_1638100(_DWORD* a1, __int64 a2)
       *(_BYTE*)(v24 + 82) = 1;
       *(_QWORD*)v24 = game_cmdbtl_anonymous_UnitMenuItem_vtable;
       *(_QWORD*)(v24 + 8) = 0;
-      GameRoutine_16e0c00(a1, v24);
+      BasicMenuCursor_16e0c00(a1, v24);
       v25 = *(_QWORD*)(v3 + 392);
       v26 = game_GameModeData_instance_;
       if (game_GameModeData_instance_ != 0) {
@@ -418,7 +418,7 @@ __int64 CmdBtlUnitSelectMenu_1638100(_DWORD* a1, __int64 a2)
   v38[4] = v30;
   *(_QWORD*)v30 = GameData_206e870;
   *(_QWORD*)(v30 + 8) = a1;
-  GameRoutine_1626520((__int64)a1, (__int64)v38);
+  GameHr_1626520((__int64)a1, (__int64)v38);
   (*(void (**)(__int64))(*(_QWORD*)v32 + 40LL))(v32);
   return (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 1032LL))(a1);
 }
@@ -907,8 +907,8 @@ __int64 game_cmdbtl_CmdBtlUnitSelectMenu_CreateImpl_lambda0_Invoke(__int64 a1,
     *(_QWORD*)(v2 + 1408) = v11;
   }
 LABEL_19:
-  GameRoutine_1590b40(a2, 0, v2 + 1400, 0);
-  return GameRoutine_1590740(a2, *(unsigned int*)(v2 + 1388),
+  GameHr_1590b40(a2, 0, v2 + 1400, 0);
+  return game_gameui_1590740(a2, *(unsigned int*)(v2 + 1388),
                              *(unsigned int*)(v2 + 1392));
 }
 

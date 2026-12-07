@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_1593d90(_QWORD, _QWORD);
-__int64 GameRoutine_15940f0(_QWORD, _QWORD, _QWORD);
-void GameRoutine_1637e20(_QWORD);
-__int64 GameRoutine_16cd870(__int64*);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__int64 game_gameui_1593d90(_QWORD, _QWORD);
+__int64 GameHr_15940f0(_QWORD, _QWORD, _QWORD);
+void game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo(_QWORD);
+__int64 EquipUnitSelectMenu_16cd870(__int64*);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -113,7 +113,7 @@ void CmdbtlUnitSelectMenu_1637cf0(__int64 a1)
     __int64 v17;
   } v12_;
 
-  GameRoutine_16cd870((__int64*)a1);
+  EquipUnitSelectMenu_16cd870((__int64*)a1);
   ui_LayoutAccessor_SetPaneVisible(a1 + 952, "L_Num", 1);
   ui_LayoutAccessor_SetPaneVisible(a1 + 952, "L_Num/L_KeyHelp", 1);
   v2 = LayoutAccessor_155fbe0(a1 + 952, "L_Num/L_KeyHelp");
@@ -131,14 +131,14 @@ void CmdbtlUnitSelectMenu_1637cf0(__int64 a1)
   v12_.v14 = 11;
   v12_.v15 = v5;
   v12_.v16 = 3;
-  GameRoutine_1593d90(v4, v12_.v12);
-  GameRoutine_1560070((void*)&v10_.v10, a1 + 952, "L_Num");
+  game_gameui_1593d90(v4, v12_.v12);
+  LayoutAccessor_1560070((void*)&v10_.v10, a1 + 952, "L_Num");
   v8 = CmdbtlUnitSelectMenu_1637be0(a1, v7);
-  GameRoutine_15940f0(&v10_.v10, v8, *(unsigned int*)(a1 + 1424));
+  GameHr_15940f0(&v10_.v10, v8, *(unsigned int*)(a1 + 1424));
   if (v10_.v11 != 0) {
     std___1___shared_weak_count___release_weak(v10_.v11);
   }
-  GameRoutine_1637e20(a1);
+  game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo(a1);
   return;
 }
 

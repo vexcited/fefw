@@ -13,7 +13,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcCmdBtlSeqTurnTelop_Destructor(__int64 a1);
 __int64 ProcCmdBtlSeqTurnTelop_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcCmdBtlSeqTurnTelop_DeletingDestructor");
-__int64 GameRoutine_137c970(__int64);
+__int64 GameHr_137c970(__int64);
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 void ProcCmdBtlSeqTurnTelop_fac3a0(__int64 a1);
@@ -60,7 +60,7 @@ void ProcCmdBtlSeqTurnTelop_fac3a0(__int64 a1)
                         v4 + 160, *((float*)&v5 + 3)))
                 .n128_f32[3] != 0x1.0000000000000p+0f) {
     LABEL_14:
-      GameRoutine_137c970(a1);
+      GameHr_137c970(a1);
     }
   }
 }

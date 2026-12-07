@@ -6,12 +6,12 @@ _QWORD* CmdbtlPartyNatives_e9a800(_QWORD*, __int64);
 _QWORD* CmdbtlPartyNatives_e9aba0(_QWORD*, __int64);
 __int64 CmdBtlParty_e77060(unsigned int, __int64, __int64*);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_ea5c40(__int64, __int64);
-__int64 GameRoutine_ea60e0(__int64*, __int64);
-__int64 GameRoutine_eab520(__int64, __int64, __int64*);
-__int64 GameRoutine_ec1c50(__int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_ea5c40(__int64, __int64);
+__int64 GameHr_ea60e0(__int64*, __int64);
+__int64 GameHr_eab520(__int64, __int64, __int64*);
+__int64 GameHr_ec1c50(__int64);
 __int64 Manager_e9b1b0(_QWORD*);
 __int64 MindBtlInfo_Destructor(_QWORD*);
 __int64 MindBtlInfo_edb660(__int64);
@@ -61,7 +61,7 @@ typedef __int64 GameAlign_1ad3775 __attribute__((aligned(1)));
 extern GameAlign_1ad3775 GameData_1ad3775;
 typedef __int64 GameAlign_1ae2cac __attribute__((aligned(4)));
 extern GameAlign_1ae2cac GameData_1ae2cac;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void CmdBtlMindEnumeration_Destructor(_QWORD*);
 void CmdBtlMindEnumeration_ea3900(__int64, __int64*, _DWORD*, __int64);
 void GameRoutine_edd530(__int64*, _QWORD*);
@@ -338,7 +338,7 @@ LABEL_14:
   if (v2 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 8), 1u,
                               memory_order_relaxed);
-    LODWORD(v58_.v71) = GameRoutine_ea5c40((__int64)v52, (__int64)v51);
+    LODWORD(v58_.v71) = GameHr_ea5c40((__int64)v52, (__int64)v51);
     if (atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
@@ -346,7 +346,7 @@ LABEL_14:
     }
   }
   else {
-    LODWORD(v58_.v71) = GameRoutine_ea5c40((__int64)v52, (__int64)v51);
+    LODWORD(v58_.v71) = GameHr_ea5c40((__int64)v52, (__int64)v51);
   }
   if (v35 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v35 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -355,7 +355,7 @@ LABEL_14:
   }
   v36 = *(_QWORD*)(v8 + 56);
   if (v36 >= *(_QWORD*)(v8 + 64)) {
-    v46 = GameRoutine_ea60e0((__int64*)(v8 + 48), (__int64)&v57);
+    v46 = GameHr_ea60e0((__int64*)(v8 + 48), (__int64)&v57);
   }
   else {
     *(_DWORD*)v36 = v57;
@@ -487,7 +487,7 @@ __int64 game_cmdbtl_ead240(__int64 a1)
   else {
     v6 = (const char*)(v3 + 9);
   }
-  v7 = GameRoutine_1a09c70(v6);
+  v7 = strlen_plt(v6);
   if (v7 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();
   }
@@ -512,7 +512,7 @@ __int64 game_cmdbtl_ead240(__int64 a1)
       goto LABEL_14;
     }
   }
-  GameRoutine_1a0b940((__int64)v10, (__int64)v6, v8);
+  memmove_plt((__int64)v10, (__int64)v6, v8);
 LABEL_14:
   v10[v8] = 0;
   if ((v32_.v32 & 1) != 0 && v32_.v34 != nullptr) {
@@ -550,7 +550,7 @@ LABEL_14:
   }
   v20 = v18 - v17;
   if (v18 == v17) {
-    GameRoutine_eab520(a1, v19, &v32_.v32);
+    GameHr_eab520(a1, v19, &v32_.v32);
   }
   else {
     if (v20 < 0) {
@@ -575,7 +575,7 @@ LABEL_14:
     } while (v17 + v22 != v18);
     v26 = v21 + v22;
     v32_.v33 = v26;
-    GameRoutine_eab520(a1, v19, &v32_.v32);
+    GameHr_eab520(a1, v19, &v32_.v32);
     v27 = -v22;
     v28 = v26 - 32;
     do {
@@ -751,7 +751,7 @@ __int64 game_cmdbtl_edc800(_DWORD* a1)
   } v136_;
 
   v2 = GameData_212dec0[0];
-  if ((GameRoutine_ec1c50(*GameData_212dec0[0]) & 1) == 0) {
+  if ((GameHr_ec1c50(*GameData_212dec0[0]) & 1) == 0) {
     goto LABEL_95;
   }
   v3 = a1[13];
@@ -808,7 +808,7 @@ LABEL_9:
       (v11 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 32LL))(a1)) == 0 ||
       (v12 = *(_QWORD*)(v11 + 88)) == 0) {
   LABEL_95:
-    if ((GameRoutine_ec1c50(*v2) & 1) == 0 || (a1[13] & 0x2000) != 0 ||
+    if ((GameHr_ec1c50(*v2) & 1) == 0 || (a1[13] & 0x2000) != 0 ||
         (a1[13] & 0x800 | a1[3]) != 0) {
       goto LABEL_190;
     }
@@ -995,7 +995,7 @@ LABEL_9:
                     v93 = (__int64)&v90[-2 * v86];
                     v70 = (char*)(v90 + 2);
                     v119 = v92;
-                    GameRoutine_1a0b950(v93, (__int64)v69, v85);
+                    memcpy_plt(v93, (__int64)v69, v85);
                     if (v69 != nullptr) {
                       v94 = 128;
                       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr +

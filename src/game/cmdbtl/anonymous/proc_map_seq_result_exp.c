@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1006e20(_QWORD);
-__int64 GameRoutine_17549a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_17549a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -25,7 +25,7 @@ extern _UNKNOWN GameData_21a6130;
 extern __int128 GameData_21a6120;
 extern __int64 (*GameData_1fec818[])();
 extern __int64* GameData_212ea58;
-void GameRoutine_e80e80(__int64, float*);
+void GameHr_e80e80(__int64, float*);
 bool game_cmdbtl_anonymous_ProcMapSeqResultExp_Open_closure_Invoke(__int64 a1,
                                                                    __int64* a2);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -275,7 +275,7 @@ LABEL_6:
     v14_.v15 = v8;
     v10 = *v3;
     v14_.v18 = 3248488448LL;
-    GameRoutine_e80e80(v10 + 16, (float*)&v14_.v14),
+    GameHr_e80e80(v10 + 16, (float*)&v14_.v14),
         v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v0", "=w"));
     if (v14_.v15 != nullptr) {
       *(__n128*)&v5 = std___1___shared_weak_count___release_weak(v14_.v15),

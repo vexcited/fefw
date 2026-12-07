@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 CmdbtlUnitSelectMenu_1637be0(void);
-__int64 GameRoutine_156c910(__int64 result, const char*, int, ...);
+__int64 game_156c910(__int64 result, const char*, int, ...);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo(_QWORD*, __int64, __int64);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
@@ -85,7 +85,7 @@ __int64 UnitMenuItem_Unknown25(_QWORD* a1)
         if (v11 != 0) {
           v14 = __dynamic_cast(v11, GameData_212d670[0], GameData_212d690, 0);
           if (v14 != 0) {
-            GameRoutine_156c910(v14, "%d", 1, v10);
+            game_156c910(v14, "%d", 1, v10);
           }
         }
         game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo_alt1(v9);

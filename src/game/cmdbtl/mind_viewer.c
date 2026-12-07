@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e7e800(_QWORD);
+__int64 CmdBtlUnit_e7e800(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -17,14 +17,14 @@ __int64 MindViewer_eda160(__int64 a1, __int64* a2);
 _QWORD* MindViewer_eda380(_QWORD* result, __int64 a2, __int64 a3);
 __attribute__((swiftcall)) void game_cmdbtl_ed9ba0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, long double);
-__int64 GameRoutine_10d6d40(__int64*, int*, int*);
+__int64 GameHr_10d6d40(__int64*, int*, int*);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern _UNKNOWN GameData_1a0d058;
 extern __int64 (*GameData_1fef170[])();
 extern __int64 GameData_212f520[4];
-void GameRoutine_d28880(__int64**, __int64*);
+void GameHr_d28880(__int64**, __int64*);
 void __attribute__((noreturn)) GameRoutine_60a310();
 unsigned __int64 game_cmdbtl_MindViewer_CalcCmdBtlViewer(_QWORD* a1,
                                                          __int64 a2);
@@ -128,7 +128,7 @@ __int64 MindViewer_eda030(__int64 a1, __int64* a2)
   v3 = a2[1];
   *a2 = 0;
   a2[1] = 0;
-  result = GameRoutine_e7e800(v2);
+  result = CmdBtlUnit_e7e800(v2);
   if (v3 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
@@ -972,7 +972,7 @@ LABEL_58:
         LODWORD(v73_.v73[0]) = v62;
         LODWORD(v76_.v76) = v63;
         if (result >= v64) {
-          result = GameRoutine_10d6d40((__int64*)(a2 + 192), (int*)v73_.v73,
+          result = GameHr_10d6d40((__int64*)(a2 + 192), (int*)v73_.v73,
                                        (int*)&v76_.v76),
           v42 = COERCE_AS(__typeof__(v42),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1003,7 +1003,7 @@ LABEL_58:
         LODWORD(v73_.v73[0]) = *v60;
         LODWORD(v76_.v76) = v66;
         if (result >= v67) {
-          result = GameRoutine_10d6d40((__int64*)(a2 + 192), (int*)v73_.v73,
+          result = GameHr_10d6d40((__int64*)(a2 + 192), (int*)v73_.v73,
                                        (int*)&v76_.v76),
           v42 = COERCE_AS(__typeof__(v42),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1197,7 +1197,7 @@ __n128 game_cmdbtl_MindViewer_CalcCmdBtlViewer_lambda0_Invoke(__int64 a1,
                            *(_QWORD*)(v3 + 16), *(long double*)&result),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
-        GameRoutine_d28880(*(__int64***)(a1 + 16), v24),
+        GameHr_d28880(*(__int64***)(a1 + 16), v24),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
         goto LABEL_35;

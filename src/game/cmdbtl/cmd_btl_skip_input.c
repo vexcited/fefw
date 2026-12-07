@@ -9,10 +9,10 @@ extern __int64 GameData_22190c0;
 extern int GameData_22330fc;
 __int64 CmdBtlSkipInput_Destructor(_QWORD* a1);
 __int64 GameRoutine_1006e20(void);
-__int64 GameRoutine_100b330(_QWORD);
-__int64 GameRoutine_100b790(_QWORD);
+__int64 game_100b330(_QWORD);
+__int64 GameHr_100b790(_QWORD);
 __int64 GameRoutine_828800(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ec1530(_QWORD);
+__int64 GameHr_ec1530(_QWORD);
 __int64 GameRoutine_f82bc0(__int64, int);
 __int64 game_HashString(_QWORD);
 extern _UNKNOWN GameData_1abc9d5;
@@ -25,7 +25,7 @@ extern __int64* GameData_212f4e0[3];
 __int64 CmdBtlSkipInput_1006910(__int64 result);
 __int64 CmdbtlPartyNatives_e9ba00(__int64, __int64, unsigned int,
                                   unsigned __int8, __int64*, __n128);
-__int64 GameRoutine_100b790_alt1(__int64 result) __asm__("GameRoutine_100b790");
+__int64 GameRoutine_100b790_alt1(__int64 result) __asm__("GameHr_100b790");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -41,13 +41,13 @@ __int64 CmdbtlPartyNatives_e9ba00_alt1(
     long double) __asm__("CmdbtlPartyNatives_e9ba00");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_100b790_alt2(__int64) __asm__("GameRoutine_100b790");
+void GameRoutine_100b790_alt2(__int64) __asm__("GameHr_100b790");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CmdBtlSkipInput_1006e20(__int64 a1, long double a2);
 __int64 AutoPlay_f82bc0(__int64, int);
-__int64 GameRoutine_100b330_alt1(__int64 result) __asm__("GameRoutine_100b330");
-__int64 GameRoutine_ec1530_alt1() __asm__("GameRoutine_ec1530");
+__int64 GameRoutine_100b330_alt1(__int64 result) __asm__("game_100b330");
+__int64 GameRoutine_ec1530_alt1() __asm__("GameHr_ec1530");
 __int64 GameVariable_828800(__int64, unsigned __int64*, int);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 void CmdBtlSkipInput_1006e20_alt2(__int64) __asm__("CmdBtlSkipInput_1006e20");

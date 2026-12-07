@@ -15,7 +15,7 @@ extern __int64 GameData_2203490;
 extern __int64 GameData_2216820;
 extern __int64 game_sound_g_game_sound;
 extern char GameData_2216858;
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 void Sound_f904d0();
 __int64 Sound_f90970(__int64 result);
 
@@ -144,7 +144,7 @@ __int64 Sound_f90970(__int64 result)
   _QWORD v6[25];
 
   if ((GameData_2216858 & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   if ((GameData_2216820 & 0x20) == 0 && *(_BYTE*)(result + 8) != 0) {
     v1 = result;

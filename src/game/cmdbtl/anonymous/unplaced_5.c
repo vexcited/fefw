@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void game_f4ec40(PSEUDO_X8, _QWORD*, __int64,
                                             __int64*, __int64*, float);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
-__int64 GameRoutine_8b0040(__int64, __int64, int, __int64, __int64);
+__int64 GameHr_8b0040(__int64, __int64, int, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -141,7 +141,7 @@ LABEL_18:
   LABEL_44:
     v29 = *(_DWORD*)(v3 + 16);
     v31_.v33 = 0;
-    GameRoutine_8b0040(a1, v12, v29, v12, (__int64)v31_.v31);
+    GameHr_8b0040(a1, v12, v29, v12, (__int64)v31_.v31);
     goto LABEL_45;
   }
   v16 = LANES128(v11[13]).n128_i64[0];

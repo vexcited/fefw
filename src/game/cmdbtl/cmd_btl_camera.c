@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8234c0(void);
+__int64 GameHr_8234c0(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64 (*GameData_1fe8348[])();
@@ -14,7 +14,7 @@ CmdBtlCamera_Destructor_alt1(__int64 a1) __asm__("CmdBtlCamera_Destructor");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern __int64 (*CmdBtlCamera_Destructor_ptr[])();
-void GameRoutine_8234c0_alt1() __asm__("GameRoutine_8234c0");
+void GameRoutine_8234c0_alt1() __asm__("GameHr_8234c0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CmdBtlCamera_Destructor(__int64 a1);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1567590(__int64 result, char);
+__int64 ui_1567590(__int64 result, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e0c8[6];
@@ -32,7 +32,7 @@ __int64 CmdBtlSystemTroopSequence_Unknown48(unsigned int* a1)
          (v5 = __dynamic_cast(v4, GameData_212e008[0], GameData_212e0c8[0],
                               0)) == 0 ||
          *(_QWORD*)(v5 + 88) == 0;
-    GameRoutine_1567590((__int64)"OpenStatus", v6);
+    ui_1567590((__int64)"OpenStatus", v6);
   }
   v7 = *(_QWORD*)&a1[2 * a1[88] + 76];
   v11 =
@@ -43,7 +43,7 @@ __int64 CmdBtlSystemTroopSequence_Unknown48(unsigned int* a1)
       (v10 = __dynamic_cast(v9, GameData_212e008[0], GameData_212e0c8[0], 0)) ==
           0 ||
       *(_QWORD*)(v10 + 88) == 0;
-  return GameRoutine_1567590((__int64)"SortieUnit", v11);
+  return ui_1567590((__int64)"SortieUnit", v11);
 }
 
 #pragma GCC visibility pop

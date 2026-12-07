@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-bool GameRoutine_163a9f0(__int64*, __int64*, __int64*, __int64*);
-bool GameRoutine_163ab40(__int64*, __int64*);
-__int64 GameRoutine_ec1940(_QWORD);
+bool GameHr_163a9f0(__int64*, __int64*, __int64*, __int64*);
+bool GameHr_163ab40(__int64*, __int64*);
+__int64 GameHr_ec1940(_QWORD);
 bool ui_game_15b75f0(__int64, __int64);
 extern __int64* GameData_212ea58;
 extern __int64 GameData_21f4cc0;
@@ -21,7 +21,7 @@ __int64 game_cmdbtl_e63390()
   __int64 v2;
   int v3;
 
-  result = GameRoutine_ec1940(GameData_21f4cc0);
+  result = GameHr_ec1940(GameData_21f4cc0);
   if (((result & 1) != 0 || *(_BYTE*)(GameData_21f4cc0 + 12) == 1) &&
       (*(_BYTE*)(*GameData_212ea58 + 12576) & 1) == 0) {
     *(_BYTE*)(*GameData_212ea58 + 12576) = 1;
@@ -572,9 +572,9 @@ LABEL_2:
         goto LABEL_78;
       }
       v8 = v61 + 1;
-      v62 = GameRoutine_163ab40(v7, v61);
+      v62 = GameHr_163ab40(v7, v61);
       result =
-          ((__int64 (*)(__int64*, __int64*))GameRoutine_163ab40)(v61 + 1, a2);
+          ((__int64 (*)(__int64*, __int64*))GameHr_163ab40)(v61 + 1, a2);
       if ((result & 1) != 0) {
         a2 = v61;
         if (!v62) {
@@ -641,11 +641,11 @@ LABEL_2:
   }
   if (v9 != 3) {
     if (v9 == 4) {
-      GameRoutine_163a9f0(v8, v8 + 1, v8 + 2, a2 - 1);
+      GameHr_163a9f0(v8, v8 + 1, v8 + 2, a2 - 1);
       return;
     }
     if (v9 == 5) {
-      GameRoutine_163a9f0(v8, v8 + 1, v8 + 2, v8 + 3);
+      GameHr_163a9f0(v8, v8 + 1, v8 + 2, v8 + 3);
       result =
           ((__int64 (*)(__int64, __int64))ui_game_15b75f0)(*(a2 - 1), v8[3]);
       if ((result & 1) == 0) {

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_ea8da0(int*, int*);
-__int64 GameRoutine_ea9100(__int64 result, _QWORD*, _QWORD*, unsigned __int64);
+__int64 game_cmdbtl_ea9100(__int64 result, _QWORD*, _QWORD*, unsigned __int64);
 __int64 MindBtlInfo_Destructor(_QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_cmdbtl_ea86a0_alt1(__int64 result, __int64, __int64,
@@ -346,7 +346,7 @@ LABEL_33:
     *((_QWORD*)v34 + 61) = *(_QWORD*)((char*)v3 + v28 + 344);
     *((_DWORD*)v34 + 124) = *(int*)((char*)v3 + v28 + 352);
     *((_DWORD*)v34 + 125) = *(int*)((char*)v3 + v28 + 356);
-    GameRoutine_ea9100((__int64)v3 + v28 + 504, v35, v36,
+    game_cmdbtl_ea9100((__int64)v3 + v28 + 504, v35, v36,
                        0xAAAAAAAAAAAAAAABLL * (v36 - v35));
     v38 = *(_QWORD*)((char*)v3 + v28 + 384);
     v37 = *(_QWORD*)((char*)v3 + v28 + 392);
@@ -401,7 +401,7 @@ LABEL_62:
   *((_DWORD*)v40 + 88) = *(_DWORD*)&v57_.v63[8];
   *(_DWORD*)(v43 + 68) = v57_.v64;
   if ((int*)v43 != &v56) {
-    GameRoutine_ea9100(v43 + 72, v57_.v65, v57_.v66,
+    game_cmdbtl_ea9100(v43 + 72, v57_.v65, v57_.v66,
                        0xAAAAAAAAAAAAAAABLL * (v57_.v66 - v57_.v65));
   }
   v49 = v57_.v68;

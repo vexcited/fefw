@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_e6cfa0(_QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_e6cfa0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_2203490;
 extern __int64 ui_Manager_instance_;
@@ -51,7 +51,7 @@ __int64 LinkSelectMenuItem_ACall(unsigned int* a1)
     else if (v6 != 0) {
     LABEL_8:
       *(_BYTE*)(v6 + 8) = v4;
-      GameRoutine_e6cfa0(a1[10], 8);
+      GameHr_e6cfa0(a1[10], 8);
       return 4;
     }
     v6 = *(_QWORD*)(v5 + 656);
@@ -85,7 +85,7 @@ __int64 LinkSelectMenuItem_Unknown70(__int64 a1, __int64 a2)
   else {
     v3 = GameData_206a130[v2];
   }
-  return GameRoutine_136a920(ui_Manager_instance_ + 1264, a2, 0, 7, v3);
+  return Manager_136a920(ui_Manager_instance_ + 1264, a2, 0, 7, v3);
 }
 
 #pragma GCC visibility pop
