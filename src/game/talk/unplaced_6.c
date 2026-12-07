@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_170c1a0(__int64 result, __int64*);
+__int64 GameHr_170c1a0(__int64 result, __int64*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 extern __int64* game_talk_g_window_layout_ptr[5];
 __int64 game_talk_1135940(__int64 result);
@@ -13,12 +13,12 @@ __attribute__((swiftcall)) void Manager_a4fd20(PSEUDO_X8, __int64, __int64,
                                                __int64, char);
 __attribute__((swiftcall)) void Manager_a50e90(PSEUDO_X8, __int64, __int64);
 __int64 (***GameReliance_8e1730(__int64, __int64, __int64))();
-__int64* GameRoutine_1138e00(__int64*, const char**);
+__int64* GameHr_1138e00(__int64*, const char**);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 ChoiceMenu_16e7e00(__int64, __int64, __int64, __int64, __int64);
-__int64 GameRoutine_1374080(__int64, __int64, int, char);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_a51280(__int64, const char*);
+__int64 GameHr_1374080(__int64, __int64, int, char);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 MessageManager_a51280(__int64, const char*);
 __int64 GameSideStoryData_12b3d60(__int64 result);
 __int64 Manager_a51640(__int64, __int64, _DWORD*);
 __int64 Message_16f9b50(__int64, __int64, __int64);
@@ -44,7 +44,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 extern char GameData_1a9f09e;
 extern int game_script_hub_talk_g_choice_menu_result;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void* Registration_a4f800(__int64, __int64, int);
 void Seq_1132180(__int64, const char*);
 void Seq_1132580(__int64*, _QWORD*);
@@ -61,7 +61,7 @@ __int64 game_talk_1135940(__int64 result)
     v1 = *(__int64**)(result + 1328);
     if (v1 != nullptr) {
       v2 = result;
-      result = GameRoutine_170c1a0(result, v1);
+      result = GameHr_170c1a0(result, v1);
       if (*(_BYTE*)(v2 + 289) == 1) {
         return ui_LayoutAccessor_SetPaneVisible(
             (__int64)game_talk_g_window_layout_ptr[0], (__int64)"N_Auto", 0);
@@ -295,7 +295,7 @@ void game_talk_1135ee0(__int64 a1)
           else {
             v10 = (char*)&v167_.v167 + 1;
           }
-          v11 = GameRoutine_a51280(*v6, v10);
+          v11 = MessageManager_a51280(*v6, v10);
           if (((unsigned __int8)v167_.v167 & 1) != 0 && v167_.v169 != nullptr) {
             v12 = v11;
             if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) != 0) {
@@ -357,7 +357,7 @@ void game_talk_1135ee0(__int64 a1)
         else {
           v20 = (const char*)(v18 + 1);
         }
-        v21 = GameRoutine_a51280(*msg_MessageManager_instance__ptr[0], v20);
+        v21 = MessageManager_a51280(*msg_MessageManager_instance__ptr[0], v20);
         v22 = v21 - 5;
         if ((unsigned int)(v21 - 5) > 3 &&
             (v22 = v21 - 9, (unsigned int)(v21 - 9) > 3)) {
@@ -447,7 +447,7 @@ void game_talk_1135ee0(__int64 a1)
                   v97 = (*(_BYTE*)(a1 + 1144) & 1) != 0
                             ? *(const char**)(a1 + 1160)
                             : (const char*)(a1 + 1145);
-                  v98 = GameRoutine_a51280(*v91, v97);
+                  v98 = MessageManager_a51280(*v91, v97);
                   if ((unsigned int)(v98 - 13) <= 3 &
                       *(_DWORD*)(a1 + 1300) == v98 - 13) {
                     if (((unsigned __int8)v172_.v172 & 1) != 0) {
@@ -654,7 +654,7 @@ void game_talk_1135ee0(__int64 a1)
           else {
             v129 = (const char*)(a1 + 1145);
           }
-          v130 = GameRoutine_a51280(*v123, v129);
+          v130 = MessageManager_a51280(*v123, v129);
           if ((unsigned int)(v130 - 5) <= 7) {
             v131 = *(__int64**)(a1 + 1312);
             v132 = *(_QWORD*)(a1 + 1320);
@@ -663,7 +663,7 @@ void game_talk_1135ee0(__int64 a1)
             }
             v167_.v167 = v128;
             if ((unsigned __int64)v131 >= v132) {
-              v143 = GameRoutine_1138e00((__int64*)(a1 + 1304), &v167_.v167);
+              v143 = GameHr_1138e00((__int64*)(a1 + 1304), &v167_.v167);
             LABEL_328:
               v149 = *(_DWORD*)(a1 + 1168);
               *(_QWORD*)(a1 + 1312) = v143;
@@ -676,13 +676,13 @@ void game_talk_1135ee0(__int64 a1)
               if (v152 == 0 ||
                   ((v151 & 1) == 0 ? (v153 = (const char*)(v150 + 1))
                                    : (v153 = *((const char**)v150 + 2)),
-                   (unsigned int)GameRoutine_a51280(*v123, v153) - 13 <=
+                   (unsigned int)MessageManager_a51280(*v123, v153) - 13 <=
                        0xFFFFFFF7)) {
                 *(_DWORD*)(a1 + 1296) = 1;
               }
               goto LABEL_336;
             }
-            v133 = GameRoutine_1a09c70(v128);
+            v133 = strlen_plt(v128);
             if (v133 >= 0xFFFFFFFFFFFFFFF7LL) {
               String_60a1d0();
             }
@@ -707,7 +707,7 @@ void game_talk_1135ee0(__int64 a1)
                 goto LABEL_327;
               }
             }
-            GameRoutine_1a0b940(v135, (__int64)v128, v134);
+            memmove_plt(v135, (__int64)v128, v134);
           LABEL_327:
             *(_BYTE*)(v135 + v134) = 0;
             v143 = v131 + 3;
@@ -805,7 +805,7 @@ void game_talk_1135ee0(__int64 a1)
                   v157 = (const char*)(a1 + 1145);
                 }
                 v167_.v167 = v157;
-                v167_.v168 = (const char*)GameRoutine_1a09c70(v157);
+                v167_.v168 = (const char*)strlen_plt(v157);
                 v171[0] = &GameData_1a9f09e;
                 v171[1] = 0;
                 Message_16f9b50(a1, (__int64)&v167_.v167, (__int64)v171);
@@ -959,7 +959,7 @@ void game_talk_1135ee0(__int64 a1)
                                     Seq_1132580((__int64*)(a1 + 1344),
                                                 &v172_.v172);
                                   }
-                                  GameRoutine_1374080(v30, v71, v29,
+                                  GameHr_1374080(v30, v71, v29,
                                                       v75 == (0));
                                   v78 = *(
                                       __int64**)(*(_QWORD*)GameData_212c7b8[0] +
@@ -1090,7 +1090,7 @@ LABEL_90:
         else {
           v51 = (char*)&v167_.v167 + 1;
         }
-        v52 = GameRoutine_a51280(*v47, v51);
+        v52 = MessageManager_a51280(*v47, v51);
         if (((unsigned __int8)v167_.v167 & 1) != 0 && v167_.v169 != nullptr) {
           v53 = v52;
           if (*(_QWORD*)(*(_QWORD*)v48 + 200LL) != 0) {
