@@ -1,7 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_7cd620();
+__int64 SdkHr_7cd620();
 
 __int64 SdkRoutine_857220(_QWORD, _QWORD);
 __int64 _Unwind_Resume_plt(_QWORD);
@@ -30,7 +30,7 @@ bool memory_resource_7d7db0(__int64 a1, __int64 a2);
 
 void __attribute__((noreturn)) memory_resource_7d7da4(__int64 a1)
 {
-  GameRoutine_7cd620(a1);
+  SdkHr_7cd620(a1);
 }
 
 bool memory_resource_7d7db0(__int64 a1, __int64 a2) { return a1 == a2; }
