@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_604050(_QWORD);
+__int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 GameRoutine_b6adf0(_QWORD);
 __int64 GameRoutine_b78b40(_QWORD);
@@ -186,7 +186,7 @@ void GlobalEnvTask_b37340(__int64 a1, __int64 a2, _QWORD* a3)
     if (v11 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v11 + 8LL))(v11);
     }
-    GameRoutine_604050(v9 + 200);
+    _Z15GameStub_604050v(v9 + 200);
     ResourceBuilder_b78b40(v9 + 8);
     v12 = 128;
     if (*(_QWORD*)(*v6 + 200) == 0) {
@@ -211,7 +211,7 @@ void GlobalEnvTask_b37340(__int64 a1, __int64 a2, _QWORD* a3)
     if (v17 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v17 + 8LL))(v17);
     }
-    GameRoutine_604050(v15 + 200);
+    _Z15GameStub_604050v(v15 + 200);
     ResourceBuilder_b78b40(v15 + 8);
     v18 = 128;
     if (*(_QWORD*)(*v6 + 200) == 0) {
@@ -236,7 +236,7 @@ void GlobalEnvTask_b37340(__int64 a1, __int64 a2, _QWORD* a3)
     if (v23 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v23 + 8LL))(v23);
     }
-    GameRoutine_604050(v21 + 200);
+    _Z15GameStub_604050v(v21 + 200);
     ResourceBuilder_b78b40(v21 + 8);
     v24 = 128;
     if (*(_QWORD*)(*v6 + 200) == 0) {
@@ -261,7 +261,7 @@ void GlobalEnvTask_b37340(__int64 a1, __int64 a2, _QWORD* a3)
     if (v29 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v29 + 8LL))(v29);
     }
-    GameRoutine_604050(v27 + 3);
+    _Z15GameStub_604050v(v27 + 3);
     v30 = v27[2];
     if (v30 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v30 + 8),
                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -436,7 +436,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
     if (v7 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v7 + 8LL))(v7);
     }
-    GameRoutine_604050(v5 + 3);
+    _Z15GameStub_604050v(v5 + 3);
     v8 = v5[2];
     if (v8 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
                                     0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -463,7 +463,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
     if (v12 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v12 + 8LL))(v12);
     }
-    GameRoutine_604050(v10 + 200);
+    _Z15GameStub_604050v(v10 + 200);
     GameRoutine_b78b40(v10 + 8);
     v13 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
@@ -485,7 +485,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
     if (v16 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v16 + 8LL))(v16);
     }
-    GameRoutine_604050(v14 + 200);
+    _Z15GameStub_604050v(v14 + 200);
     GameRoutine_b78b40(v14 + 8);
     v17 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
@@ -507,7 +507,7 @@ _QWORD* GlobalEnvTask_Destructor(_QWORD* result)
     if (v20 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v20 + 8LL))(v20);
     }
-    GameRoutine_604050(v18 + 200);
+    _Z15GameStub_604050v(v18 + 200);
     GameRoutine_b78b40(v18 + 8);
     v21 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {

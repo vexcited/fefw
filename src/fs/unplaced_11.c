@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
-                                                   unsigned int);
+__attribute__((swiftcall)) void
+_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj(PSEUDO_X8, __int64, unsigned int);
 __int64 GameHr_17d4db0(__int64, __int64);
 __int64 GameHr_17d4f20(__int64, _QWORD*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -18,8 +18,10 @@ __int64 nn_os_SignalTimerEvent(__int64);
 __int64 nn_os_SleepThread(_QWORD);
 __int64 nn_os_UnlockMutex(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_9b3b00(__int64*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj107EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 fs_633ae0(__int64 a1);
 
@@ -111,7 +113,8 @@ __int64 fs_633ae0(__int64 a1)
         v6 = v3;
         goto LABEL_4;
       }
-      GameRoutine_632da0((void*)(&v56_.v56), v8, *(_DWORD*)(v3 + 8));
+      _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj((void*)(&v56_.v56), v8,
+                                                    *(_DWORD*)(v3 + 8));
       if (*(_QWORD*)(*v4 + 200) != 0) {
         v10 = 128;
       }
@@ -280,7 +283,8 @@ __int64 fs_633ae0(__int64 a1)
           }
           v38 = *(_QWORD*)(a1 + 3784) + *(_QWORD*)(a1 + 3776);
           if (v37 == v38) {
-            GameRoutine_9b3b00((__int64*)(a1 + 3744));
+            _ZNSt3__15dequeIPN4game11UnrecoveredILj107EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+                (__int64*)(a1 + 3744));
             v36 = *(_QWORD*)(a1 + 3752);
             v38 = *(_QWORD*)(a1 + 3784) + *(_QWORD*)(a1 + 3776);
           }
@@ -300,7 +304,7 @@ __int64 fs_633ae0(__int64 a1)
         v62_.v62[0] = v46;
         if (v56_.v60 == nullptr) {
         LABEL_92:
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(_BYTE*, _QWORD*))(*(_QWORD*)v56_.v60 + 48LL))(v56_.v60,
                                                                    v62_.v62);

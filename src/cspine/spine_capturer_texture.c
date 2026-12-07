@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_190de60(_QWORD);
-__int64 GameRoutine_190dfc0(_QWORD);
+__int64
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj15ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN** GameData_212e778[2];
@@ -24,8 +28,12 @@ __int64 SpineCapturerTexture_Unknown7_alt1(
     __int64 a4) __asm__("SpineCapturerTexture_Unknown7");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_190de60_alt1(__int64*) __asm__("GameRoutine_190de60");
-void GameRoutine_190dfc0_alt1(__int64*) __asm__("GameRoutine_190dfc0");
+void GameRoutine_190de60_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_"
+    "EEED2B8nn210108Ev");
+void GameRoutine_190dfc0_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj15ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE19__add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SpineCapturerTexture_Destructor(__int64 a1);

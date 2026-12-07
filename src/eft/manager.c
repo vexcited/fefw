@@ -13,7 +13,9 @@ __int64 GameHr_5d2fc0(__int64, int, __int64);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_9a58b0(_QWORD*);
 __int64 GameHr_bc7fc0(_QWORD);
-__int64 GameRoutine_bc81b0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEm(
+        _QWORD, _QWORD);
 __int64 GameRoutine_bc8ac0(float*, unsigned __int8*, __int64**);
 __int64 GameRoutine_bcb9e0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -42,7 +44,9 @@ __int64 Manager_bc57c0_alt1(__int64 a1, __int64 a2,
                             __int64 a3) __asm__("Manager_bc57c0");
 __int64* Manager_bc6460_alt1(float* a1, float32x4_t* a2,
                              char a3) __asm__("Manager_bc6460");
-__int64* GameRoutine_a90ce0(__int64* result, unsigned __int64);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj24EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64* result, unsigned __int64);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 std___1___hash_memory(_QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
@@ -66,8 +70,9 @@ int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void Config_bc5b80_alt1(__int64, __int64*,
                         unsigned int) __asm__("Config_bc5b80");
-void GameRoutine_bc81b0_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_bc81b0");
+void GameRoutine_bc81b0_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_"
+    "EEE8__appendEm");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 char* Manager_bc57c0(__int64* a1, __int64 a2, unsigned __int64 a3);
@@ -1229,7 +1234,8 @@ LABEL_41:
       }
       if (primeEm < v36) {
       LABEL_53:
-        GameRoutine_a90ce0((__int64*)a1, primeEm);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj24EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, primeEm);
       }
     }
     v12 = *((_QWORD*)a1 + 1);

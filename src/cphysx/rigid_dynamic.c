@@ -13,7 +13,8 @@ extern __int64 (*cphysx_RigidActor_vtable)();
 extern __int64 (*cphysx_RigidDynamic_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_14a03b0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 RigidDynamic_Destructor(_QWORD* a1);
 __int64 RigidDynamic_Unknown2(__int64 a1, __int64 a2, __int64 a3);
 __int64 RigidDynamic_Unknown3(_QWORD* a1, __int64 a2, float a3);
@@ -153,7 +154,7 @@ __int64 RigidDynamic_Unknown3(_QWORD* a1, __int64 a2, float a3)
     }
     if (v16 != 0) {
       if (v16 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v17 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v16, 16, 0);
@@ -308,7 +309,7 @@ __int64 RigidDynamic_14a0140(__int64* a1, __int64 a2, float a3, __int64 a4,
     }
     if (v25 != 0) {
       if (v25 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v26 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v25, 16, 0);

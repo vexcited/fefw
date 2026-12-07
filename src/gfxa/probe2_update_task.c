@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_604050(_QWORD);
+__int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 GameRoutine_b47f40(_QWORD);
 __int64 GameRoutine_b6adf0(_QWORD);
@@ -533,8 +533,8 @@ __int64 Probe2UpdateTask_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v27 + 16LL))(v27);
     std___1___shared_weak_count___release_weak(v27);
   }
-  GameRoutine_604050(a1 + 26);
-  result = GameRoutine_604050(a1 + 10);
+  _Z15GameStub_604050v(a1 + 26);
+  result = _Z15GameStub_604050v(a1 + 10);
   v29 = a1[9];
   a1[9] = 0;
   if (v29 != 0) {

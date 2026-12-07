@@ -5,7 +5,9 @@
 _QWORD* VariableAssign_62dbb0(_QWORD*, __int64, unsigned __int64);
 __int64 GameRoutine_627e70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-_QWORD* GameRoutine_d9e780(__int64, _QWORD*);
+_QWORD*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj13EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    __int64, _QWORD*);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64* VariableAssign_62da90(__int64*, __int64, unsigned __int64);
 extern _UNKNOWN as_g_context_slots;
@@ -34,7 +36,7 @@ Manager_629f20_alt1(PSEUDO_X8, __int64, _BYTE*, __int64, __int64, unsigned int,
 __attribute__((swiftcall)) void Manager_d9b900(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                _QWORD, _QWORD);
-__int64 GameRoutine_25ec90(_QWORD, _QWORD);
+__int64 _ZN2as9allocatorIcE10deallocateEPcm(_QWORD, _QWORD);
 __int64 GameHr_606c30(_QWORD);
 __int64 GameRoutine_627e70_alt1(__int64, __int64, char, __int64,
                                 char) __asm__("GameRoutine_627e70");
@@ -72,10 +74,13 @@ extern __int64 as_g_script_manager;
 extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager;
 extern char GameData_1a9f09e;
-unsigned __int64 GameRoutine_25eca0(__int64*, __int64);
+unsigned __int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+    __int64*, __int64);
 void (***scene_652dd0(__int64))(_QWORD);
 void Manager_d9a500(__int64, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 String_60a1d0_alt1(_QWORD) __asm__("String_60a1d0");
@@ -139,8 +144,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 Manager_d9c8c0(__int64 a1, unsigned __int64* a2);
 __int64 GameHr_62ec90(__int64, __int64);
 __int64 GameRoutine_652cd0_alt1(__int64, const char*, __int64,
@@ -162,8 +167,9 @@ __attribute__((swiftcall)) void as_d9b900(PSEUDO_X8, __int64, __int64, __int64,
                                           __int64*);
 __int64 as_627e70(__int64, __int64, char, __int64, char);
 extern __int64 (*GameData_1f8e860[])();
-unsigned __int64
-GameRoutine_25eca0_alt1(__int64*, const char*) __asm__("GameRoutine_25eca0");
+unsigned __int64 GameRoutine_25eca0_alt1(__int64*, const char*) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+    "9allocatorIcEEEC2B8nn190107ILi0EEEPKc");
 __attribute__((swiftcall)) void
 as_Manager_executeContext_d9d220(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
                                  __int64 a3, _QWORD* a4, unsigned int a5);
@@ -3212,7 +3218,9 @@ Manager_d9b060(PSEUDO_X8 x8_, __int64 a1, const char* ret, __int64 ret_size,
     memmove(data, name, size);
   LABEL_KEY:
     data[size] = 0;
-    found = GameRoutine_d9e780(a1 + 40LL * context + 160, key);
+    found =
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj13EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+            a1 + 40LL * context + 160, key);
     if ((key[0] & 1) != 0 && key[2] != 0) {
       pool = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -3685,12 +3693,13 @@ __attribute__((swiftcall)) void Manager_d9ba20(PSEUDO_X8 x8_, __int64 a1,
                   else {
                     v26 = (__int64)v18 + 1;
                   }
-                  GameRoutine_25eca0(&v29_.v29, v26);
+                  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+                      &v29_.v29, v26);
                   result = (*(__int64 (**)(_QWORD, _QWORD, __int64*))(
                       **(_QWORD**)(v25 + 24) + 160LL))(*(_QWORD*)(v25 + 24),
                                                        v21, &v29_.v29);
                   if ((v29_.v29 & 1) != 0) {
-                    result = GameRoutine_25ec90(
+                    result = _ZN2as9allocatorIcE10deallocateEPcm(
                         v29_.v31, v29_.v29 & 0xFFFFFFFFFFFFFFFELL);
                   }
                   break;

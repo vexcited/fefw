@@ -14,7 +14,8 @@ __attribute__((swiftcall)) void gfx_ad5600(PSEUDO_X8 x8_,
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ad5a30(void);
 _QWORD* gfx_ad57c0_alt1(_QWORD* result, unsigned __int64 a2,
                         _QWORD* a3) __asm__("gfx_ad57c0");
@@ -22,8 +23,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_ad5a30_alt1() __asm__("GameRoutine_ad5a30");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

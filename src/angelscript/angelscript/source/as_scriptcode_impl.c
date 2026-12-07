@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_1b4100(__int64* result, _QWORD*);
+__int64* _ZN8asCArrayImE8PushLastERKm(__int64* result, _QWORD*);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern _UNKNOWN** GameData_212bff8;
 extern __int64 (*GameData_219a968)(__int64);
 extern char GameData_1a9f09e;
-unsigned int* GameRoutine_25f940(unsigned int*, __int64);
+unsigned int* _ZN9asCStringaSEPKc(unsigned int*, __int64);
 __int64 asCScriptCode_SetCode_alt1(__int64 a1, char* a2, __int64 a3, char a4);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 extern void (*GameData_219a968_alt1)(__int64);
@@ -55,17 +55,17 @@ __int64 asCScriptCode_SetCode_1f66a0(__int64 a1, char* a2, char* a3,
     *(_QWORD*)(a1 + 24) = a3;
     *(_BYTE*)(a1 + 40) = 1;
     v12 = 0;
-    GameRoutine_1b4100((__int64*)(a1 + 56), &v12);
+    _ZN8asCArrayImE8PushLastERKm((__int64*)(a1 + 56), &v12);
     if (v6 == 0) {
     LABEL_19:
-      GameRoutine_1b4100((__int64*)(a1 + 56), &v13);
+      _ZN8asCArrayImE8PushLastERKm((__int64*)(a1 + 56), &v13);
       return 0;
     }
   LABEL_15:
     for (i = 0; i < v6; ++i) {
       if (a3[i] == 10) {
         v12 = i + 1;
-        GameRoutine_1b4100((__int64*)(a1 + 56), &v12);
+        _ZN8asCArrayImE8PushLastERKm((__int64*)(a1 + 56), &v12);
       }
     }
     goto LABEL_19;
@@ -83,7 +83,7 @@ LABEL_9:
   if (v9 != 0) {
     memcpy_plt(v9, (__int64)a3, v6);
     v12 = 0;
-    GameRoutine_1b4100((__int64*)(a1 + 56), &v12);
+    _ZN8asCArrayImE8PushLastERKm((__int64*)(a1 + 56), &v12);
     if (v6 == 0) {
       goto LABEL_19;
     }

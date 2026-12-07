@@ -4,7 +4,8 @@
 
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 SingleThreadFunctionalJob_DeletingDestructor(__int64 a1,
                                                      long double a2);
 __int64 SingleThreadFunctionalJob_Unknown2(__int64 a1, __int64 a2);
@@ -44,7 +45,7 @@ __int64 SingleThreadFunctionalJob_Unknown2(__int64 a1, __int64 a2)
 
   v2 = *(_QWORD*)(a1 + 64);
   if (v2 == 0) {
-    GameRoutine_60a310((unsigned __int8)v2, a2);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v2, a2);
   }
   return (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 48LL))(v2);
 }

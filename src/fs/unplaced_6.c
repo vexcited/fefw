@@ -44,7 +44,7 @@ void Section_18db740(__int64*);
 void Value_77d0(__int64*);
 void __attribute__((noreturn)) GameRoutine_18db820();
 void __attribute__((noreturn)) GameRoutine_18dcac0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6706a0();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
@@ -1276,7 +1276,7 @@ LABEL_7:
       }
       if (v115 > 0x38E38E38E38E38ELL) {
       LABEL_159:
-        GameRoutine_60a210(),
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
             v107 = COERCE_AS(__typeof__(v107),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v15 = COERCE_AS(__typeof__(v15),

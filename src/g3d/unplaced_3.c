@@ -9,7 +9,7 @@ extern __int128 GameData_1a82c50;
 extern __int128 GameData_1a837f0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int memcmp(__int64, __int64, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 g3d_b3f0c0(__int64 a1, unsigned __int8* a2, __int64 a3, __int64** a4);
 
@@ -247,7 +247,7 @@ LABEL_41:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v40 = fw_memory_HeapManager_Allocate(*v26, 8 * primeEm, 16, 0);
     v41 = *(_QWORD*)a1;

@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void asCDataType_CreatePrimitive(PSEUDO_X8, int,
                                                             char);
-__int64 GameRoutine_1bd280(__int64 result, __int64);
+__int64 _ZN11asCDataTypeaSERKS_(__int64 result, __int64);
 __int64 asCByteCode_Instr(_QWORD*, unsigned int);
 __int64 asCByteCode_InstrSHORT(_QWORD*, unsigned int, __int16);
 __int64 asCByteCode_InstrW_DW(_QWORD*, unsigned int, __int16, int);
@@ -351,7 +351,7 @@ __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                             PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
             v20 = COERCE_AS(__typeof__(v20),
                             PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-        GameRoutine_1bd280(a6 + 104, (__int64)v50),
+        _ZN11asCDataTypeaSERKS_(a6 + 104, (__int64)v50),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
             v17 = COERCE_AS(__typeof__(v17),
@@ -393,7 +393,7 @@ __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                           PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
           v20 = COERCE_AS(__typeof__(v20),
                           PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-      GameRoutine_1bd280(a6 + 104, (__int64)v50),
+      _ZN11asCDataTypeaSERKS_(a6 + 104, (__int64)v50),
           v16 = COERCE_AS(__typeof__(v16),
                           PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
           v17 = COERCE_AS(__typeof__(v17),
@@ -563,7 +563,7 @@ __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                             PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
             v20 = COERCE_AS(__typeof__(v20),
                             PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-        GameRoutine_1bd280(a6 + 104, (__int64)v50),
+        _ZN11asCDataTypeaSERKS_(a6 + 104, (__int64)v50),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
             v17 = COERCE_AS(__typeof__(v17),
@@ -637,7 +637,7 @@ __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                               PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
               v20 = COERCE_AS(__typeof__(v20),
                               PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-          GameRoutine_1bd280(a6 + 104, a3 + 104),
+          _ZN11asCDataTypeaSERKS_(a6 + 104, a3 + 104),
               v16 = COERCE_AS(__typeof__(v16),
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
               v17 = COERCE_AS(__typeof__(v17),
@@ -823,7 +823,7 @@ __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                       PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
       v20 = COERCE_AS(__typeof__(v20),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-  GameRoutine_1bd280(a6 + 104, (__int64)v50),
+  _ZN11asCDataTypeaSERKS_(a6 + 104, (__int64)v50),
       v16 = COERCE_AS(__typeof__(v16),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v17 = COERCE_AS(__typeof__(v17),

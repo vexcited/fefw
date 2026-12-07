@@ -32,7 +32,8 @@ extern __int64* GameData_212e0c0[7];
 extern __int64* GameData_212e0c8[6];
 extern __int64* GameData_21319b0[6];
 struct PseudoSret GameRoutine_1560070(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __n128 ProcObeliskClearStatusMenu_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ProcObeliskClearStatusMenu_DeletingDestructor");
 __n128 ProcObeliskClearStatusMenu_Unknown88(__int64 a1);
@@ -367,7 +368,7 @@ _QWORD* anonymous_ProcObeliskClearStatusMenu_CreateBindClear_closure0_Invoke(
   do {
     v21 = v11;
     if (v19_.v20 == nullptr) {
-      GameRoutine_60a310(0, v6);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v6);
     }
     (*(void (**)(_QWORD*, __int64*))(*v19_.v20 + 48LL))(v19_.v20, &v21);
     v11 += 2224;

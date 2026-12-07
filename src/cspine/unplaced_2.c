@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_190e620(__int64* result, _QWORD*, __int64*, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64
@@ -264,7 +266,8 @@ __int64 cspine_1911530(__int64* a1, __int64* a2, __int64 a3,
       SpineModel_64dde0(&v65_.v65, (__int64)v38, v39);
     }
     else if ((v54_.v54 & 1) != 0) {
-      GameRoutine_64df20(&v65_.v65, (__int64)v54_.v56, v54_.v55);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          &v65_.v65, (__int64)v54_.v56, v54_.v55);
     }
     else {
       v65_.v65 = v54_.v54;
@@ -289,7 +292,8 @@ __int64 cspine_1911530(__int64* a1, __int64* a2, __int64 a3,
       SpineModel_64dde0(a2, (__int64)v41, v42);
     }
     else if ((v65_.v65 & 1) != 0) {
-      GameRoutine_64df20(a2, (__int64)v65_.v67, v65_.v66);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          a2, (__int64)v65_.v67, v65_.v66);
     }
     else {
       v40 = v65_.v66;

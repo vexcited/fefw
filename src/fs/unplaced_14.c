@@ -5,8 +5,8 @@
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_212dd70[1])();
 _QWORD* GameHr_633980(_QWORD* result, __int64*);
-__attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
-                                                   unsigned int);
+__attribute__((swiftcall)) void
+_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj(PSEUDO_X8, __int64, unsigned int);
 __int64 GameHr_631820(__int64);
 __int64 GameHr_632cd0(__int64, __int64);
 __int64 fs_635a60(__int64, __int64*, char, char, __int64, __int64);
@@ -16,7 +16,8 @@ __int64 nn_os_ReleaseWriteLock(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 extern __int64 (*GameData_1fbf880[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 fs_Manager_a51920(__int64 a1, __int64 a2);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -162,7 +163,8 @@ LABEL_6:
   if ((v7 & 1) == 0) {
     return v5;
   }
-  GameRoutine_632da0((void*)(&v22_.v22), v5, *(_DWORD*)(a2 + 24)),
+  _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj((void*)(&v22_.v22), v5,
+                                                *(_DWORD*)(a2 + 24)),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   GameHr_633980((_QWORD*)v5, (__int64*)&v22_.v22),
@@ -190,7 +192,7 @@ LABEL_6:
     v28 = v10;
     if (v22_.v27 == nullptr) {
     LABEL_36:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v6 = COERCE_AS(__typeof__(v6),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

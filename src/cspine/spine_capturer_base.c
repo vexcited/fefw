@@ -2,13 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_190de60(_QWORD);
+__int64
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*cspine_SpineCapturerBase_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 SpineCapturerBase_Destructor_alt1(__int64 a1) __asm__(
     "SpineCapturerBase_Destructor");
-void GameRoutine_190de60_alt1(__int64*) __asm__("GameRoutine_190de60");
+void GameRoutine_190de60_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SpineCapturerBase_Destructor(__int64 a1);

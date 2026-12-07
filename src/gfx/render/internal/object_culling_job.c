@@ -7,7 +7,8 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_194adf0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ObjectCullingJob_Unknown3_alt1(__int64 result) __asm__(
     "ObjectCullingJob_Unknown3");
 __int64 Scene_a70560(_QWORD, _QWORD, _QWORD, long double);
@@ -21,8 +22,8 @@ __int64 Scene_a70560_alt1(_QWORD*, unsigned int,
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void GameRoutine_19433b0_alt1(_QWORD*, int) __asm__(
     "llvm_libcxx_21_libcxx_include___vector_19433b0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

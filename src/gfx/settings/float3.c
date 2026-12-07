@@ -9,12 +9,15 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*GameData_1fc1848[])();
 extern __int64 GameData_212e530[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
-long double GameRoutine_abc0c0(_QWORD, _QWORD, _QWORD, float);
+long double
+_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12EvaluateOverENSt3__18optionalIS4_EES5_f(
+    _QWORD, _QWORD, _QWORD, float);
 void __attribute__((noreturn)) GameRoutine_abc340(_QWORD);
 void Float3_abb150(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
                    float a6);
-__int64 GameRoutine_abc0c0_alt1(__int64, _QWORD*, __int64,
-                                float) __asm__("GameRoutine_abc0c0");
+__int64 GameRoutine_abc0c0_alt1(__int64, _QWORD*, __int64, float) __asm__(
+    "_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12EvaluateOverENSt3_"
+    "_18optionalIS4_EES5_f");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

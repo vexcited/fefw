@@ -2,14 +2,19 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_1a31e0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1b0740(_QWORD);
-__int64 GameRoutine_25ec90(_QWORD, _QWORD);
+__int64*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN2as9allocatorIcEEE6appendEPKcm(
+    __int64*, __int64, unsigned __int64);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIN2as6stringEiEENS_19__map_value_compareIS3_S4_NS_4lessIS3_EELb1EEENS_9allocatorIS4_EEE4findIS3_EENS_15__tree_iteratorIS4_PNS_11__tree_nodeIS4_PvEElEERKT_(
+        _QWORD);
+__int64 _ZN2as9allocatorIcE10deallocateEPcm(_QWORD, _QWORD);
 __int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*CStdStringFactory_GetStringConstant_ptr[])();
-void GameRoutine_1b0a00(__int64, _QWORD*);
-void GameRoutine_651250(void*);
+void _ZNSt3__16__treeINS_12__value_typeIN2as6stringEiEENS_19__map_value_compareIS3_S4_NS_4lessIS3_EELb1EEENS_9allocatorIS4_EEE7destroyEPNS_11__tree_nodeIS4_PvEE(
+    __int64, _QWORD*);
+void _ZdlPvm(void*);
 __int64 StringAddGeneric(__int64 a1);
 void CStdStringFactory_Destroy_CStdStringFactory(__int64 a1);
 
@@ -58,11 +63,13 @@ __int64 StringAddGeneric(__int64 a1)
   else {
     v10 = *((_QWORD*)v3 + 1);
   }
-  GameRoutine_1a31e0(v12_.v12, v9, v10);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN2as9allocatorIcEEE6appendEPKcm(
+      v12_.v12, v9, v10);
   result =
       (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)a1 + 192LL))(a1, v12_.v12);
   if ((v12_.v12[0] & 1) != 0) {
-    return GameRoutine_25ec90(v12_.v13, v12_.v12[0] & 0xFFFFFFFFFFFFFFFELL);
+    return _ZN2as9allocatorIcE10deallocateEPcm(
+        v12_.v13, v12_.v12[0] & 0xFFFFFFFFFFFFFFFELL);
   }
   return result;
 }
@@ -85,16 +92,19 @@ void CStdStringFactory_Destroy_CStdStringFactory(__int64 a1)
                          "/Program/Externals/angelscript2_35_0/add_on/"
                          "scriptstdstring/scriptstdstring.cpp",
                          46, "~CStdStringFactory");
-      GameRoutine_1b0740(v3);
+      _ZNSt3__16__treeINS_12__value_typeIN2as6stringEiEENS_19__map_value_compareIS3_S4_NS_4lessIS3_EELb1EEENS_9allocatorIS4_EEE4findIS3_EENS_15__tree_iteratorIS4_PNS_11__tree_nodeIS4_PvEElEERKT_(
+          v3);
     }
     else {
       v2 = (void*)v1;
-      GameRoutine_1b0a00(v1 + 8, *(_QWORD**)(v1 + 16));
-      GameRoutine_651250(v2);
+      _ZNSt3__16__treeINS_12__value_typeIN2as6stringEiEENS_19__map_value_compareIS3_S4_NS_4lessIS3_EELb1EEENS_9allocatorIS4_EEE7destroyEPNS_11__tree_nodeIS4_PvEE(
+          v1 + 8, *(_QWORD**)(v1 + 16));
+      _ZdlPvm(v2);
     }
   }
   else {
-    GameRoutine_1b0a00(a1 + 8, *(_QWORD**)(a1 + 16));
+    _ZNSt3__16__treeINS_12__value_typeIN2as6stringEiEENS_19__map_value_compareIS3_S4_NS_4lessIS3_EELb1EEENS_9allocatorIS4_EEE7destroyEPNS_11__tree_nodeIS4_PvEE(
+        a1 + 8, *(_QWORD**)(a1 + 16));
   }
 }
 

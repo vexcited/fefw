@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_18dd980(_QWORD* result, char);
-_QWORD* GameRoutine_6498b0(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj1EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 _QWORD* GameHr_b873c0(_QWORD*, __int64*);
 __attribute__((swiftcall)) void
 llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
@@ -12,7 +14,9 @@ llvm_libcxx_21_libcxx_include___vector_b34420(PSEUDO_X8, _QWORD*, __int64,
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void wld_a85bd0(PSEUDO_X8, __int64*, __int64);
 __int64* GameHr_b83490(__int64, __int64);
-__int64* GameRoutine_a94c80(_QWORD*, __int64*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj2EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, __int64*);
 __int64* GameHr_b3f6c0(_QWORD*, const char*);
 __int64* GameHr_b3f800(_QWORD*, const char*);
 __int64 GameHr_18dd060(_QWORD*);
@@ -625,7 +629,8 @@ void gfx_render_b7fd60(__int64 a1, __int64 a2, int a3, __int64* a4)
   memory_a6eb40((int*)(v13 + 24), v10, (int*)&v353_.v353);
   v340_.v340 = v14;
   v340_.v341 = v15;
-  GameRoutine_6498b0((__int64*)(v10 + 13200), &v340_.v340);
+  _ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj1EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+      (__int64*)(v10 + 13200), &v340_.v340);
   v16 = v340_.v340;
   v17 = v340_.v341;
   v18 = *(_QWORD*)(a1 + 24);
@@ -3750,7 +3755,9 @@ LABEL_153:
   v144 = *(_QWORD*)(game_g_frame_clock + 13232);
   LANES128(f_.v228).n128_u64[0] = (unsigned __int64)"BmapToZoom";
   LANES128(f_.v228).n128_u64[1] = 10;
-  v145 = GameRoutine_a94c80((_QWORD*)(v144 + 48), (__int64*)&f_.v228),
+  v145 =
+      _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj2EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+          (_QWORD*)(v144 + 48), (__int64*)&f_.v228),
   v105 = COERCE_AS(__typeof__(v105), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v106 = COERCE_AS(__typeof__(v106), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v107 = COERCE_AS(__typeof__(v107), PSEUDO_REGISTER(__n128, "v2", "=w")),
@@ -3778,7 +3785,9 @@ LABEL_153:
   v149 = *(unsigned __int8*)(v140 + 176);
   LANES128(f_.v228).n128_u64[0] = (unsigned __int64)"DitherAlphaBeginDist";
   LANES128(f_.v228).n128_u64[1] = 20;
-  v150 = GameRoutine_a94c80((_QWORD*)(v144 + 48), (__int64*)&f_.v228),
+  v150 =
+      _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj2EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+          (_QWORD*)(v144 + 48), (__int64*)&f_.v228),
   v105 = COERCE_AS(__typeof__(v105), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v106 = COERCE_AS(__typeof__(v106), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v107 = COERCE_AS(__typeof__(v107), PSEUDO_REGISTER(__n128, "v2", "=w")),
@@ -3806,7 +3815,9 @@ LABEL_153:
   v154 = *(unsigned __int8*)(v140 + 256);
   LANES128(f_.v228).n128_u64[0] = (unsigned __int64)"DitherAlphaEndDist";
   LANES128(f_.v228).n128_u64[1] = 18;
-  v155 = GameRoutine_a94c80((_QWORD*)(v144 + 48), (__int64*)&f_.v228),
+  v155 =
+      _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj2EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+          (_QWORD*)(v144 + 48), (__int64*)&f_.v228),
   v105 = COERCE_AS(__typeof__(v105), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v106 = COERCE_AS(__typeof__(v106), PSEUDO_REGISTER(__n128, "v1", "=w")),
   v107 = COERCE_AS(__typeof__(v107), PSEUDO_REGISTER(__n128, "v2", "=w")),

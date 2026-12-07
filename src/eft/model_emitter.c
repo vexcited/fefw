@@ -19,7 +19,8 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_14a69f0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64
 ModelEmitter_Unknown2_alt1(__int64 a1,
                            __int64* a2) __asm__("ModelEmitter_Unknown2");
@@ -53,8 +54,8 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_a6ca80(__int64, __int64, __int64, _QWORD*);
 void __attribute__((noreturn))
 GameRoutine_14a69f0_alt1() __asm__("GameRoutine_14a69f0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ModelEmitter_Unknown2(__int64 a1, __int64* a2);

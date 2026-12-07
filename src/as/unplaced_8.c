@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void Manager_d9b060(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                _QWORD);
@@ -233,7 +235,8 @@ __attribute__((swiftcall)) void as_d9bf20(PSEUDO_X8 x8_, __int64 a1, char* a2,
     v100_.v102 = v98_.v99;
     goto LABEL_30;
   }
-  GameRoutine_64df20(&v100_.v100, (__int64)v98_.v99, v98_.v98[1]);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+      &v100_.v100, (__int64)v98_.v99, v98_.v98[1]);
   if ((v98_.v98[0] & 1) != 0) {
   LABEL_26:
     if (v98_.v99 != nullptr) {

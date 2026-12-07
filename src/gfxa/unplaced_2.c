@@ -84,7 +84,8 @@ extern __int64 GameData_212e530[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void nn_vfx_5d3320();
 void nn_vfx_5d3420();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 gfxa_ab4070(__int64 result);
 __int64 gfxa_ab69a0(__int64 result);
 __int64 gfxa_b60140(__int64 a1, _QWORD* a2, __int64* a3, _QWORD* a4,
@@ -2686,7 +2687,7 @@ LABEL_11:
           v101 = j;
           v100 = 0;
           if (v93_.v96 == nullptr) {
-            GameRoutine_60a310(),
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
                 v47 =
                     COERCE_AS(__typeof__(v47),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

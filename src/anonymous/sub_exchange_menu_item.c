@@ -13,7 +13,7 @@ extern __int64* GameData_212ceb0;
 __int64 SubExchangeMenuItem_Unknown25_185f7e0(__int64 a1);
 __int64 SubExchangeMenuItem_Unknown58(__int64 a1);
 __int64* GameHr_931040(unsigned __int8*, __int64);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 RidePool_93ce60(__int64*, __int64, unsigned int);
 __int64 game_1191430(__int64, _BYTE**, const char*, const char*, const char*,
                      __int64);
@@ -35,7 +35,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char** msg_MessageManager_empty_text__ptr;
 extern char GameData_1a9f09e;
 void* game_97b2f0(__int64);
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void SubExchangeMenuItem_DeletingDestructor_1863900(__int64 a1);
 __int64 SubExchangeMenuItem_Unknown25(__int64 a1);
@@ -296,7 +297,7 @@ __int64 SubExchangeMenuItem_Unknown25(__int64 a1)
   v26_.v33 = nullptr;
   v26_.v28 = &v26_.v29;
   v26_.v29 = nullptr;
-  GameRoutine_930b90((__int64)&v26_.v26, (__int64)v5);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v26_.v26, (__int64)v5);
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1) & 1) != 0) {
     RidePool_93ce60(*(__int64**)(*(_QWORD*)GameData_212cf88[0] + 8LL),
                     *(_QWORD*)(a1 + 152), *(_DWORD*)(a1 + 40));
@@ -400,7 +401,8 @@ LABEL_30:
   else {
     LOWORD(v26_.v31) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v26_.v28, v26_.v29);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v26_.v28, v26_.v29);
   v26_.v29 = nullptr;
   v26_.v30 = 0;
   v26_.v28 = &v26_.v29;
@@ -419,7 +421,8 @@ LABEL_30:
   else {
     v23 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v26_.v28, v23);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v26_.v28, v23);
   return v7;
 }
 
@@ -468,7 +471,7 @@ __int64 SubExchangeMenuItem_Unknown58_1863d60(__int64 a1)
   v11_.v18 = nullptr;
   v11_.v13 = &v11_.v14;
   v11_.v14 = nullptr;
-  GameRoutine_930b90((__int64)&v11_.v11, (__int64)v5);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v11_.v11, (__int64)v5);
   if ((_BYTE)v11_.v11 != 0 &&
       *(_BYTE*)(*(_QWORD*)(*(_QWORD*)(GameData_21c99a8 + 64) +
                            8LL * (unsigned __int8)v11_.v11) +
@@ -492,7 +495,8 @@ __int64 SubExchangeMenuItem_Unknown58_1863d60(__int64 a1)
   else {
     LOWORD(v11_.v16) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v11_.v13, v11_.v14);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v11_.v13, v11_.v14);
   v11_.v14 = nullptr;
   v11_.v15 = 0;
   v11_.v13 = &v11_.v14;
@@ -511,7 +515,8 @@ __int64 SubExchangeMenuItem_Unknown58_1863d60(__int64 a1)
   else {
     v8 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v11_.v13, v8);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v11_.v13, v8);
   return v7 & 1;
 }
 

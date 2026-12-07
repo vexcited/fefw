@@ -5,8 +5,8 @@
 __int64 GameRoutine_19119d0(__int64 result);
 __int64 GameRoutine_1912fc0(void);
 __int64 GameHr_19e10(_QWORD);
-__int64 GameRoutine_604050(_QWORD);
-__int64 GameRoutine_606500(_QWORD);
+__int64 _Z15GameStub_604050v(_QWORD);
+__int64 _Z15GameStub_606500v(_QWORD);
 __int64 cspine_SpineModel_AsyncArgument_Destroy_AsyncArgument(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD);
@@ -18,8 +18,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 SpineModel_Destructor_alt1(__int64 a1) __asm__("SpineModel_Destructor");
 __int64 SpineModel_1912d60(_QWORD* a1);
 __int64 SpineModel_1912dc0(_QWORD* a1);
-__int64 GameRoutine_4e7c0(_QWORD);
-__int64 GameRoutine_4e940(void);
+__int64 _ZN5spine11SpineObjectnwEm(_QWORD);
+__int64 _Z14GameStub_4e940m(void);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 SpineModel_19119d0(__int64 result);
@@ -61,7 +61,9 @@ void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64* SpineModel_190e620(__int64* result, _QWORD* a2, __int64* a3,
                             _QWORD* a4);
 _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2);
-__int64 GameRoutine_1918840(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj54EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+        _QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 _QWORD* SpineModel_19184e0(float* a1, _QWORD* a2, __int64** a3);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -69,11 +71,11 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 _QWORD* cspine_SpineModel_Draw_lambda0_Destructor(_QWORD* a1);
 void cspine_SpineModel_Draw_lambda0_DeletingDestructor(_QWORD* a1);
 _QWORD* cspine_SpineModel_Draw_lambda0_Destroy(_QWORD* a1);
-_QWORD* GameRoutine_4e940_alt1(_QWORD* result) __asm__("GameRoutine_4e940");
+_QWORD* GameRoutine_4e940_alt1(_QWORD* result) __asm__("_Z14GameStub_4e940m");
 __int64* cspine_SpineModel_AsyncArgument_Assign_alt1(
     __int64* result, __int64) __asm__("cspine_SpineModel_AsyncArgument_Assign");
 __int64 GameRoutine_19e10_alt1() __asm__("GameHr_19e10");
-__int64 GameRoutine_4e7c0_alt1(__int64) __asm__("GameRoutine_4e7c0");
+__int64 GameRoutine_4e7c0_alt1(__int64) __asm__("_ZN5spine11SpineObjectnwEm");
 __int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -606,9 +608,9 @@ void SpineModel_Destructor(__int64 a1)
   if (v42 != 0) {
     (*(void (**)(__int64))(*(_QWORD*)v42 + 8LL))(v42);
   }
-  GameRoutine_604050(a1 + 680);
-  GameRoutine_604050(a1 + 552);
-  GameRoutine_604050(a1 + 424);
+  _Z15GameStub_604050v(a1 + 680);
+  _Z15GameStub_604050v(a1 + 552);
+  _Z15GameStub_604050v(a1 + 424);
   v43 = *(_QWORD*)(a1 + 384);
   *(_QWORD*)(a1 + 384) = 0;
   if (v43 != 0) {
@@ -766,7 +768,7 @@ void SpineModel_Destructor(__int64 a1)
             nn_mem_StandardAllocator_Free_alt1(*(_QWORD*)v7 + v79, v78);
           }
         }
-        GameRoutine_606500(v76 + 16);
+        _Z15GameStub_606500v(v76 + 16);
         if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) != 0) {
           v75 = 128;
         }
@@ -1039,7 +1041,7 @@ void SpineModel_1912fc0(__int64 a1)
                                              v13);
         }
       }
-      GameRoutine_606500(v11 + 16);
+      _Z15GameStub_606500v(v11 + 16);
       if (*(_QWORD*)(fw_memory_g_heap_manager + 200) != 0) {
         v10 = 128;
       }
@@ -1382,7 +1384,8 @@ LABEL_25:
       }
       if (v26 < v9) {
       LABEL_37:
-        GameRoutine_1918840(a1, v26);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj54EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            a1, v26);
       }
     }
     v9 = *((_QWORD*)a1 + 1);

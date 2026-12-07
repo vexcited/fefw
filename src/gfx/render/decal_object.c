@@ -7,7 +7,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_604050(_QWORD);
+__int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*gfx_render_DecalObject_vtable[])();
@@ -247,7 +247,7 @@ __int64 DecalObject_Destructor(__int64 a1)
 
   *(_QWORD*)a1 = gfx_render_DecalObject_vtable;
   GameHr_6040f0(a1 + 288, *game_g_frame_clock_ptr[0] + 568);
-  GameRoutine_604050(a1 + 288);
+  _Z15GameStub_604050v(a1 + 288);
   v2 = *(_QWORD*)(a1 + 120);
   *(_QWORD*)(a1 + 120) = 0;
   if (v2 != 0) {

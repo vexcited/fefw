@@ -23,7 +23,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 struct PseudoSret spine_cpp_src_spine_53ae0(_QWORD, _QWORD);
 struct PseudoSret spine_cpp_src_spine_53c20(_QWORD);
 struct PseudoSret spine_cpp_src_spine_53c70(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_b340b0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_b340d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_b340f0(_QWORD);
@@ -41,8 +42,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 nn_mem_StandardAllocator_Free_alt2(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_b340b0_alt1() __asm__("GameRoutine_b340b0");
 void __attribute__((noreturn))

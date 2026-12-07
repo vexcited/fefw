@@ -6,7 +6,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_bbce10();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfxa_anonymous_bbccb0(__int64* a1, unsigned __int64 a2);
@@ -54,7 +54,7 @@ void gfxa_anonymous_bbccb0(__int64* a1, unsigned __int64 a2)
     }
     if (v12 != 0) {
       if (v12 >> 60 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v13 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v12, 16, 0);

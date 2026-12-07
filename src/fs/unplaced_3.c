@@ -22,7 +22,8 @@ __int64 std___1_locale_use_facet(__int64, __int64);
 extern __int64 GameData_212c3d8;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1f0(const char*);
+void __attribute__((noreturn))
+_ZNSt3__120__throw_length_errorB8nn210108EPKc(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a250(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -43,7 +44,7 @@ void __attribute__((noreturn)) fs_60a230() { String_60a250("basic_string"); }
 
 void __attribute__((noreturn)) fs_638220()
 {
-  GameRoutine_60a1f0("__direct_iterator_buffer");
+  _ZNSt3__120__throw_length_errorB8nn210108EPKc("__direct_iterator_buffer");
 }
 
 _QWORD* fs_63dd60(__int64 a1, unsigned __int64 a2, __int64 a3,

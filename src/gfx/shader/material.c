@@ -15,7 +15,8 @@ extern _UNKNOWN** GameData_212e4d8[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 g3d_g_passKinds;
 extern __int64* game_g_frame_clock_ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a250(_QWORD);
 void __attribute__((noreturn)) GameRoutine_adf350(void);
 void __attribute__((noreturn)) GameRoutine_adf370(_QWORD);
@@ -42,8 +43,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_adf350_alt1() __asm__("GameRoutine_adf350");
 void __attribute__((noreturn))
@@ -788,7 +789,7 @@ __int64 Material_ade2c0(__int64 result)
             v17 = v15;
           }
           if (v17 >> 61 != 0) {
-            GameRoutine_60a210(result);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
           }
           result = fw_memory_HeapManager_Allocate(*v7, 8 * v17, 16, 0);
           v18 = *(_DWORD*)(v1 + 16);

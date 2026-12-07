@@ -2,13 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_260a40(PSEUDO_X8, __int64,
-                                                   const char*);
+__attribute__((swiftcall)) void _ZplRK9asCStringPKc(PSEUDO_X8, __int64,
+                                                    const char*);
 __attribute__((swiftcall)) void asCDataType_Format(PSEUDO_X8, __int64, __int64,
                                                    char);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 GameRoutine_1c2180(__int64*, unsigned int);
-__int64 GameRoutine_25fba0(__int64 result, unsigned int*);
+__int64 _ZN14asCSymbolTableI17asCGlobalPropertyE5EraseEj(__int64*,
+                                                         unsigned int);
+__int64 _ZN9asCStringaSEOS_(__int64 result, unsigned int*);
 __int64 asCAtomic_get(_QWORD);
 __int64 asCDataType_GetSizeOnStackDWords(__int64);
 __int64 asCGlobalProperty_DestroyInternal(__int64);
@@ -25,8 +26,8 @@ __int64 asCThreadManager_GetLocalData();
 bool GameHr_2606f0(__int64, const char*);
 bool asCDataType_IsReadOnly(__int64);
 extern char GameData_1a9f09e;
-unsigned int* GameRoutine_25fd90(unsigned int*, const char*);
-unsigned int* GameRoutine_25fee0(unsigned int*, unsigned int*);
+unsigned int* _ZN9asCStringpLEPKc(unsigned int*, const char*);
+unsigned int* _ZN9asCStringpLERKS_(unsigned int*, unsigned int*);
 __int64 asCModule_1dbf80(__int64 a1, __int64 a2);
 __int64 asCModule_1dcc70(__int64 a1, unsigned int a2);
 __int64 asCModule_1dceb0(__int64 a1, unsigned int a2, char a3);
@@ -259,7 +260,7 @@ __int64 asCModule_1dcc70(__int64 a1, unsigned int a2)
   if ((unsigned int)asCAtomic_get(v3 + 108) == 2) {
     asCScriptEngine_RemoveGlobalProperty(*(_QWORD*)(a1 + 32), v3);
   }
-  GameRoutine_1c2180((__int64*)(a1 + 344), a2);
+  _ZN14asCSymbolTableI17asCGlobalPropertyE5EraseEj((__int64*)(a1 + 344), a2);
   asCGlobalProperty_Release(v3);
   return 0;
 }
@@ -282,15 +283,15 @@ __int64 asCModule_1dceb0(__int64 a1, unsigned int a2, char a3)
   }
   v8 = asCThreadManager_GetLocalData();
   asCDataType_Format((void*)((__int64)v13), v5 + 24, *(_QWORD*)(a1 + 88), 0);
-  GameRoutine_25fba0(v8 + 32, v13);
+  _ZN9asCStringaSEOS_(v8 + 32, v13);
   asCString_Destroy_asCString((__int64)v13);
-  GameRoutine_25fd90((unsigned int*)(v8 + 32), " ");
+  _ZN9asCStringpLEPKc((unsigned int*)(v8 + 32), " ");
   if ((a3 & 1) != 0 && GameHr_2606f0(*(_QWORD*)(v5 + 56), &GameData_1a9f09e)) {
-    GameRoutine_260a40((void*)(v13), *(_QWORD*)(v5 + 56), "::");
-    GameRoutine_25fee0((unsigned int*)(v8 + 32), v13);
+    _ZplRK9asCStringPKc((void*)(v13), *(_QWORD*)(v5 + 56), "::");
+    _ZN9asCStringpLERKS_((unsigned int*)(v8 + 32), v13);
     asCString_Destroy_asCString((__int64)v13);
   }
-  GameRoutine_25fee0((unsigned int*)(v8 + 32), (unsigned int*)v5);
+  _ZN9asCStringpLERKS_((unsigned int*)(v8 + 32), (unsigned int*)v5);
   v11 = *(_QWORD*)(v8 + 40);
   v10 = v8 + 40;
   v9 = v11;

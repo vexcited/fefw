@@ -32,7 +32,7 @@ __int64 EmitterSet_5b6440(__int64 result, __int64);
 __int64 GameHr_5d2530(__int64, __int64);
 __int64 EmitterSet_5b58c0(__int64 result, unsigned int a2, char a3,
                           __int64 (*a4)(__int64*), long double a5);
-__int64 GameRoutine_5c02c0(_QWORD);
+__int64 _Z15GameStub_5c02c0v(_QWORD);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 EmitterSet_5d27c0(__int64 a1, __int64 a2);
@@ -537,7 +537,7 @@ __int64 EmitterSet_5d27c0(__int64 a1, __int64 a2)
   __int64 v7;
 
   if (*(_BYTE*)(a2 + 12) == 0) {
-    return GameRoutine_5c02c0("EmitterSet has been already deleted.\n");
+    return _Z15GameStub_5c02c0v("EmitterSet has been already deleted.\n");
   }
   nn_os_LockMutex(a1 + 5824);
   v4 = *(_DWORD*)(a1 + 2232);

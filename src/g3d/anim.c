@@ -7,7 +7,8 @@ extern __int64 (*g3d_Anim_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_g_frame_clock;
 extern __int64* game_g_frame_clock_ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a310(void);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 __int64 Anim_Destructor(__int64 a1);
 
 __int64 Anim_Destructor(__int64 a1)
@@ -203,7 +204,7 @@ __int64 Anim_Destructor(__int64 a1)
         goto LABEL_44;
       }
     LABEL_65:
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
   }
 

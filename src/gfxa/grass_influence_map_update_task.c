@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_604050(_QWORD);
+__int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*gfxa_GrassInfluenceMapUpdateTask_vtable[])();
@@ -618,7 +618,7 @@ __int64 GrassInfluenceMapUpdateTask_Destructor(_QWORD* a1)
   if (v37 != 0) {
     (*(void (**)(__int64))(*(_QWORD*)v37 + 8LL))(v37);
   }
-  result = GameRoutine_604050(a1 + 13);
+  result = _Z15GameStub_604050v(a1 + 13);
   v39 = a1[9];
   if (v39 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v39 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {

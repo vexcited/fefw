@@ -2,11 +2,19 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_b48e70(__int64, __int64);
-__int64 GameRoutine_b4a510(__int64, __int64);
-__int64 GameRoutine_b5a5d0(__int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj3EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
 __int64 GameRoutine_b5d610(_DWORD*, __int64, __int64);
-__int64 GameRoutine_b60f30(__int64*, __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_PKcRKT0_(
+    __int64*, __int64, __int64);
 __int64 TaskEffectDecal_b61ab0(_DWORD*, __int64, __int64, __int64);
 __int64 ResourceBuilder_b61dc0(__int64, __int64, _QWORD**, __int64*);
 __int64 TaskEffectDecal_b620c0(__int64, __int64, _QWORD*, _QWORD*, _QWORD*);
@@ -24,7 +32,7 @@ extern __int64 (*GameData_1fca120[])();
 extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 float exp2f(float);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_b32f30();
 __int64
 MainPassEffect_b90e00_alt1(__int64 a1,
@@ -496,7 +504,7 @@ LABEL_21:
       goto LABEL_67;
     }
   LABEL_73:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v62 = 0;
 LABEL_67:
@@ -843,7 +851,7 @@ __int64 gfxa_MainPassEffect_Setup3DPass(__int64 a1, __int64 a2, _QWORD* a3)
       goto LABEL_45;
     }
   LABEL_51:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v52 = 0;
 LABEL_45:
@@ -972,7 +980,7 @@ __int64 gfxa_MainPassEffect_SetupCursorUIPass(__int64 a1, __int64 a2,
     }
     if (v16 != 0) {
       if (v16 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v17 = v7;
       v18 = fw_memory_HeapManager_Allocate(*v6, 8 * v16, 16, 0);
@@ -1115,7 +1123,7 @@ __int64 gfxa_MainPassEffect_SetupOffscreenPass(__int64 a1, __int64 a2,
     }
     if (v18 != 0) {
       if (v18 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v19 = v9;
       v20 = fw_memory_HeapManager_Allocate(*v8, 8 * v18, 16, 0);
@@ -1287,7 +1295,7 @@ LABEL_21:
     }
     if (v19 != 0) {
       if (v19 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v20 = fw_memory_HeapManager_Allocate(*v4, 8 * v19, 16, 0);
     }
@@ -1912,9 +1920,12 @@ __int64 gfxa_MainPassEffect_SetupLightingPass_lambda2_Invoke(__int64 a1,
   } v15_;
 
   v3 = *(__int64**)(a1 + 16);
-  **a2 = GameRoutine_b48e70((__int64)a3, ***(_QWORD***)(a1 + 8));
+  **a2 =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_S6_(
+          (__int64)a3, ***(_QWORD***)(a1 + 8));
   (*a2)[1] =
-      GameRoutine_b4a510((__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 32LL));
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj3EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 32LL));
   v7 = *v3;
   v15_.v18 = 0x100000001LL;
   v8 = *(unsigned __int8*)(v7 + 16700);
@@ -1931,14 +1942,18 @@ __int64 gfxa_MainPassEffect_SetupLightingPass_lambda2_Invoke(__int64 a1,
   v15_.v20 = 0;
   v15_.v16 = v13;
   v15_.v17 = v12;
-  *a2[1] = GameRoutine_b5a5d0((__int64)a3, (__int64)"CopyColor", &v15_.v15);
+  *a2[1] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_PKcRKT0_(
+          (__int64)a3, (__int64)"CopyColor", &v15_.v15);
   v15_.v18 = 0x100000001LL;
   v15_.v19 = 1;
   v15_.v20 = 0;
   v15_.v16 = v13;
   v15_.v17 = v12;
   v15_.v15 = 0x1500000000LL;
-  result = GameRoutine_b60f30(a3, (__int64)"CopyDepth", (__int64)&v15_.v15);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_PKcRKT0_(
+          a3, (__int64)"CopyDepth", (__int64)&v15_.v15);
   a2[1][1] = result;
   return result;
 }

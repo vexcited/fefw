@@ -23,7 +23,7 @@ extern int GameData_21fdec4;
 extern int GameData_21fdee0;
 extern int GameData_21fdf10;
 extern int GameData_21fdf14;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a7f560();
 __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
                                            _QWORD* a4, __int64 a5);
@@ -335,7 +335,7 @@ __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
           }
           if (v34 != 0) {
             if (v34 >> 61 != 0) {
-              GameRoutine_60a210(),
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                   v43 = COERCE_AS(
                       __typeof__(v43),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

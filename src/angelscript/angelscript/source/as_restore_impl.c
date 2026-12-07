@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1d5df0(__int64, __int64);
+__int64
+_ZN6asCMapI20asSNameSpaceNamePair8asCArrayIjEE8EraseAllEP10asSMapNodeIS0_S2_E(
+    __int64, __int64);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern _UNKNOWN** GameData_212bff8;
 extern __int64 (*GameData_219a968)(__int64);
@@ -90,7 +92,9 @@ LABEL_11:
   *(_DWORD*)(a1 + 124) = a2;
 LABEL_28:
   if ((a3 & 1) == 0) {
-    result = GameRoutine_1d5df0(a1, *(_QWORD*)a1);
+    result =
+        _ZN6asCMapI20asSNameSpaceNamePair8asCArrayIjEE8EraseAllEP10asSMapNodeIS0_S2_E(
+            a1, *(_QWORD*)a1);
     *(_QWORD*)a1 = 0;
   }
   return result;

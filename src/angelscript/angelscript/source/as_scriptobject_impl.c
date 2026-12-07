@@ -16,7 +16,7 @@ extern __int64 (*asCScriptObject_GetRefCount_ptr[5])();
 extern __int64 (*asCScriptObject_ReleaseAllHandles_ptr)();
 extern __int64 (*asCScriptObject_SetFlag_ptr[4])();
 extern __int64 (*rcContext_doLog_ptr[3])();
-unsigned int* GameRoutine_25f940(unsigned int*, __int64);
+unsigned int* _ZN9asCStringaSEPKc(unsigned int*, __int64);
 __int64 RegisterScriptObject(__int64 a1);
 
 __int64 RegisterScriptObject(__int64 a1)
@@ -32,7 +32,7 @@ __int64 RegisterScriptObject(__int64 a1)
 
   *(_QWORD*)(a1 + 192) = a1;
   *(_DWORD*)(a1 + 168) = 2097157;
-  GameRoutine_25f940((unsigned int*)(a1 + 128), (__int64)"$obj");
+  _ZN9asCStringaSEPKc((unsigned int*)(a1 + 128), (__int64)"$obj");
   v3_.v6 = 0;
   v3_.v5 = 0;
   v3_.v7 = 2;

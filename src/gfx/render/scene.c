@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a71f30(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj4ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_a73160(_QWORD);
 __int64 GameHr_a733a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a73480(_QWORD);
@@ -33,8 +35,10 @@ extern __int64 GameData_226b900;
 extern __int64 GameData_226b908;
 extern __int64 GameData_226b910;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 void __attribute__((noreturn)) GameRoutine_a71b80(void);
 __int64 Scene_a70560(_QWORD* a1, unsigned int a2, __int64* a3);
 __int64 Scene_a70700(_QWORD* a1, unsigned int a2, __int64* a3, int a4, int a5);
@@ -73,8 +77,8 @@ extern __int64 GameData_212e368[4];
 extern __int64 GameData_212e410[6];
 extern __int64 GameData_212e418[5];
 extern int GameData_2167538;
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_a71b60();
 __int64 gfx_render_Scene_Update(__int64 result);
 _QWORD* GameHr_a73480(_QWORD* result);
@@ -86,7 +90,9 @@ __int64 fw_world_JobContext_Drain_alt1(unsigned int*) __asm__(
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_os_ClearLightEvent_alt1(__int64) __asm__("nn_os_ClearLightEvent");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_a71f30_alt1(__int64*, _DWORD*) __asm__("GameRoutine_a71f30");
+void GameRoutine_a71f30_alt1(__int64*, _DWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj4ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void LODAdjuster_a9b980(__int64*, unsigned __int64);
 void __attribute__((noreturn))
 GameRoutine_a71b80_alt1() __asm__("GameRoutine_a71b80");
@@ -1862,7 +1868,7 @@ __int64 Scene_a72100(__int64 a1)
   v2 = *(_QWORD*)(a1 + 64);
   v4 = v1;
   if (v2 == 0) {
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   return (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v2 + 48LL))(v2, &v4);
 }

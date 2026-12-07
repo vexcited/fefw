@@ -38,7 +38,7 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_22030f8;
 extern int GameData_22030fc;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_c5d7c0();
 void __attribute__((noreturn)) GameRoutine_c5d7e0();
 __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2);
@@ -596,7 +596,7 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
       if (v62 != 0) {
         if (v62 >> 61 != 0) {
         LABEL_106:
-          GameRoutine_60a210(),
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
               v44 = COERCE_AS(__typeof__(v44),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }

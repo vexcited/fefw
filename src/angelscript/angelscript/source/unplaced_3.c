@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_2208a0(__int64* result, _QWORD*);
+__int64* _ZN8asCArrayIP13asCScriptNodeE8PushLastERKS1_(__int64* result,
+                                                       _QWORD*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 asCContext_SetInternalException(__int64 result, __int64, char);
@@ -1173,7 +1174,7 @@ LABEL_23:
     }
     LODWORD(v53_.v55) = v53_.v55 - 1;
     v53_.v53 = v53_.v54[v51 - 1];
-    GameRoutine_2208a0((__int64*)a3, &v53_.v53);
+    _ZN8asCArrayIP13asCScriptNodeE8PushLastERKS1_((__int64*)a3, &v53_.v53);
   }
   result = (__int64)v53_.v54;
   if (v53_.v54 != nullptr) {

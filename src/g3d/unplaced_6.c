@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_adf6e0(_QWORD*, __int64*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 gfx_shader_Material_SetColor_ade9d0(__int64, __int64, __int64,
                                             int8x16_t);
@@ -61,7 +63,9 @@ __int64 g3d_b3df00(__int64 a1, char* a2, unsigned __int64 a3, int8x16_t a4)
   v39_.v39 = a2;
   v39_.v40[0] = a3;
   if (v4 != nullptr && v4[19] != v4[18] &&
-      (v8 = GameRoutine_adf6e0(v4 + 21, (__int64*)&v39_.v39)) != nullptr &&
+      (v8 =
+           _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+               v4 + 21, (__int64*)&v39_.v39)) != nullptr &&
       *((_DWORD*)v8 + 10) == 3) {
     v9 = (_QWORD*)(*(_QWORD*)(a1 + 24) + 4LL * *((int*)v8 + 11));
     *v9 = LANES128(a4).n128_u64[0];

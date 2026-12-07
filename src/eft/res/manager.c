@@ -8,7 +8,9 @@ struct PseudoSret {
 __int64 CalculateAllocatedSizeHeap_5c7360(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5d2320(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_ad7390(_QWORD);
-__int64 GameRoutine_bcd900(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm24ELm8EEENS_9allocatorIS3_EEE8__appendEm(
+        _QWORD, _QWORD);
 __int64 ResFile_5e5f00(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD);
@@ -38,7 +40,8 @@ extern char GameData_1af96e6;
 extern char GameData_1af96e7;
 extern char GameData_1af96e8;
 __attribute__((swiftcall)) void GameRoutine_bccce0(PSEUDO_X8, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 Manager_bcc860(__int64 result);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -60,8 +63,9 @@ int snprintf_alt1(__int64, unsigned __int64, const char*,
                   ...) __asm__("snprintf");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_bcd900_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_bcd900");
+void GameRoutine_bcd900_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm24ELm8EEENS_9allocatorIS3_"
+    "EEE8__appendEm");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -415,7 +419,7 @@ LABEL_44:
             v41 = v34;
             v38_.v38[0] = v36;
             if (v37 == 0) {
-              GameRoutine_60a310(0);
+              _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
             }
             result = (*(__int64 (**)(__int64, int*, _QWORD*))(
                 *(_QWORD*)v37 + 48LL))(v37, &v41, v38_.v38);

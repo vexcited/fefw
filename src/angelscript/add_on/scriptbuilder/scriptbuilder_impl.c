@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a31e0(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN2as9allocatorIcEEE6appendEPKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_cb2f70(_QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void scriptbuilder_1a6f10(PSEUDO_X8 x8_, _QWORD* a1,
                                                      unsigned __int8* a2);
@@ -43,7 +45,8 @@ __attribute__((swiftcall)) void scriptbuilder_1a6f10(PSEUDO_X8 x8_, _QWORD* a1,
     v10 = *((_QWORD*)a2 + 1);
   }
   {
-    GameRoutine_1a31e0(a3, v9, v10);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN2as9allocatorIcEEE6appendEPKcm(
+        a3, v9, v10);
     return;
   }
 }

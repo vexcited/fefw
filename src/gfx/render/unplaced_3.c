@@ -20,7 +20,7 @@ extern char GameData_1ac00b9[11];
 unsigned __int64 strlen(const char*);
 void GameHr_7a8220(__int64*, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_1938be0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void game_adc400(__int64, __int64, __int64, __int64, __int64, _QWORD*, __int64*,
                  _QWORD*);
@@ -587,7 +587,7 @@ void gfx_render_19387a0(__int64* a1, unsigned __int64 a2, _QWORD* a3)
     }
     if (v10 != 0) {
       if (v10 > 0x555555555555555LL) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v11 = a2;
       v12 = a3;

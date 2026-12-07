@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_a54160(PSEUDO_X8, _QWORD* result,
-                                                   _QWORD*);
+__attribute__((swiftcall)) void
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
+    PSEUDO_X8, _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Manager_a4fd20(PSEUDO_X8, __int64, __int64,
                                                __int64, char);
 __attribute__((swiftcall)) void fs_6354c0(PSEUDO_X8, __int64);
@@ -47,7 +48,7 @@ int memcmp(__int64, __int64, unsigned __int64);
 int strcmp(const char*, const char*);
 unsigned __int64 nn_mem_StandardAllocator_GetSizeOf(__int64, __int64);
 unsigned __int64 strlen(const char*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a52f40();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -1244,7 +1245,7 @@ void fs_a4c820(_QWORD* a1)
     }
     if (v11 != 0) {
       if (v11 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v12 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v11, 16, 0);
@@ -1374,7 +1375,8 @@ void fs_a4c820(_QWORD* a1)
         (v39 = **(_DWORD**)(*(_QWORD*)(v37 + 24) + 24LL * v38)) < 1) {
     LABEL_143:
       GameHr_634d80(*(_QWORD*)(v34 + 8), v34);
-      GameRoutine_a54160((void*)((__int64)v93_.v93), v17 + 1, v22);
+      _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
+          (void*)((__int64)v93_.v93), v17 + 1, v22);
       v73 = v93_.v93[0];
       v19 = v81;
       if (v93_.v93[0] != 0) {
@@ -1501,7 +1503,8 @@ void fs_a4c820(_QWORD* a1)
                 if (memcmp_plt(v67, v83, v53) == 0) {
                   v8 = &fw_memory_g_heap_manager;
                 LABEL_122:
-                  GameRoutine_a54160((void*)((__int64)v93_.v93), a1 + 6, v59);
+                  _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
+                      (void*)((__int64)v93_.v93), a1 + 6, v59);
                   v68 = v93_.v93[0];
                   v39 = v82;
                   if (v93_.v93[0] != 0) {

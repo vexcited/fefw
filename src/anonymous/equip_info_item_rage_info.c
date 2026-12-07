@@ -10,10 +10,12 @@ extern _UNKNOWN* GameData_212c8a8;
 extern __int64* GameData_212c880[5];
 __int64 EquipInfoItem_RageInfo_Unknown70(__int64 a1, __int64* a2);
 _QWORD* MenuItem_188b5e0(_QWORD* result, __int64);
-__attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_16d5d10(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control9HelpGroupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control12MenuItemRageEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+    PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_16d5e40(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_16d5fc0(PSEUDO_X8, __int64, _QWORD**,
                                              _QWORD*, __int64);
@@ -21,7 +23,8 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 EquipInfoItem_Unknown17(_QWORD*);
-__int64 GameRoutine_16d5f50(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj66EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 MenuItemRage_18a1120(__int64 result, __int64*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -186,7 +189,8 @@ LABEL_6:
           } while (v18 != &GameData_21f8020 && v18 != nullptr);
           if (v18 != nullptr) {
           LABEL_21:
-            GameRoutine_16d5d10((void*)((__int64*)&v66_.v66), v13, v16);
+            _ZN2ui6Layout10GetControlIN4game6gameui7control12MenuItemRageEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+                (void*)((__int64*)&v66_.v66), v13, v16);
             v20 = v66_.v67;
             if (v66_.v67 != 0) {
               v21 = std___1___shared_weak_count_lock_alt1(v66_.v67);
@@ -260,7 +264,8 @@ LABEL_6:
               v29 = 0;
             }
           }
-          GameRoutine_16d5d10((void*)((__int64*)&v66_.v66), v26, v29);
+          _ZN2ui6Layout10GetControlIN4game6gameui7control12MenuItemRageEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+              (void*)((__int64*)&v66_.v66), v26, v29);
           v32 = 0;
         }
         else {
@@ -340,7 +345,8 @@ LABEL_6:
               std___1___shared_weak_count___release_weak_alt1(v44);
             }
           LABEL_89:
-            GameRoutine_16d5f50((__int64)&v64_.v64);
+            _ZNSt3__110shared_ptrIN4game11UnrecoveredILj66EEEED2B8nn210108Ev(
+                (__int64)&v64_.v64);
           LABEL_90:
             if (atomic_fetch_add((atomic_ullong* volatile)(v39 + 8),
                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -384,7 +390,8 @@ LABEL_6:
           std___1___shared_weak_count___release_weak_alt1(v60);
         }
       LABEL_85:
-        GameRoutine_16d5f50((__int64)&v64_.v64);
+        _ZNSt3__110shared_ptrIN4game11UnrecoveredILj66EEEED2B8nn210108Ev(
+            (__int64)&v64_.v64);
         if (v39 == 0) {
           goto LABEL_92;
         }
@@ -516,9 +523,10 @@ __int64 EquipInfoItem_RageInfo_Unknown17(_QWORD* a1)
         v10 = *(_QWORD*)(v9 + 848);
         v11 = result;
         if (v10 != 0) {
-          result = X8CALL_X0(__int64,
-                             GameRoutine_16c7c30((void*)((__int64*)&v22_.v22),
-                                                 v10, (__int64)v19));
+          result = X8CALL_X0(
+              __int64,
+              _ZN2ui6Layout10GetControlIN4game6gameui7control9HelpGroupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)((__int64*)&v22_.v22), v10, (__int64)v19));
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

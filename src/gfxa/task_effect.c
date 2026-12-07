@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_20();
+__int64 _Z11GameStub_20v();
 __int64 GameHr_5d3770(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fc230(_QWORD);
 __int64 GameHr_604020(_QWORD);

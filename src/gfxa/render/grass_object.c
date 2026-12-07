@@ -13,7 +13,8 @@ extern __int64 (*gfxa_render_GrassObject_vtable[])();
 extern __int64 GameData_212c060;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ad5790(void);
 _QWORD*
 GrassObject_Destructor_alt1(_QWORD* result) __asm__("GrassObject_Destructor");
@@ -54,8 +55,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_c76170_alt1() __asm__("GameRoutine_c76170");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

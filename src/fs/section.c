@@ -7,7 +7,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64* Section_18db560_alt1(__int64* result) __asm__("Section_18db560");
 __int64 Section_18db600_alt1(__int64 result) __asm__("Section_18db600");
 __int64* Section_18db740_alt1(__int64* result) __asm__("Section_18db740");
-__int64 GameRoutine_18d72c0(_QWORD);
+__int64
+    _ZNSt3__113unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEENS_4hashIS6_EENS_8equal_toIS6_EENS4_INS_4pairIKS6_SA_EEEEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_a93ea0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -15,7 +17,8 @@ __int64 memmove(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212ce38;
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
 __attribute__((swiftcall)) void Section_18d9aa0(PSEUDO_X8 x8_, __int64 result);
 __int64 Section_18dabe0_alt1(__int64 result,
@@ -26,9 +29,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_templates_a93ea0(float*, unsigned __int8*, __int64, __int64**);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_18d72c0_alt1(__int64*) __asm__("GameRoutine_18d72c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_18d72c0_alt1(__int64*) __asm__(
+    "_ZNSt3__113unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_"
+    "9allocatorIcEEEEPN4game11UnrecoveredILj3EEENS_4hashIS6_EENS_8equal_toIS6_"
+    "EENS4_INS_4pairIKS6_SA_EEEEED2B8nn210108Ev");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -9,7 +9,8 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*base_time_Manager_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_17db4b0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 _QWORD* Manager_Destructor_17dab60(_QWORD* result);
 __int64 Manager_DeletingDestructor_17dac60(_QWORD* a1);
 _QWORD* Manager_17dad60(_QWORD* result, __int64 a2);
@@ -177,7 +178,7 @@ _QWORD* Manager_17dad60(_QWORD* result, __int64 a2)
     }
     if (v12 != 0) {
       if (v12 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v13 = a2;
       v14 = fw_memory_HeapManager_Allocate(

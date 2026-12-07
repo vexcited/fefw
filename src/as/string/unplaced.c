@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* as_string_string_25ed50(_QWORD* result, __int64*);
-__int64 GameRoutine_6565d0(__int64);
+__int64 _Z15GameStub_6565d0m(__int64);
 __int64 GameHr_6565f0(__int64 result);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) VariableAssign_62dc60();
@@ -64,7 +64,7 @@ as_string_25f180(PSEUDO_X8 x8_, unsigned __int8* a1, unsigned int a2, int a3)
     else {
       v13 = (v11 | 7) + 1;
     }
-    v12 = (char*)GameRoutine_6565d0(v13);
+    v12 = (char*)_Z15GameStub_6565d0m(v13);
     v14_.v14[1] = v11;
     v14_.v15 = v12;
     v14_.v14[0] = v13 | 1;

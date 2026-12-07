@@ -12,13 +12,16 @@ extern __int64 (*g3d_InstanceModel_vtable[])();
 extern __int64 (*gfx_render_Object_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64* game_g_frame_clock_ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64
 InstanceModel_Destructor_alt1(__int64 a1) __asm__("InstanceModel_Destructor");
 __attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, _QWORD);
 __int64 ElementRenderer_a74470(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5de60(_QWORD, _QWORD);
-__int64 GameRoutine_a73760(void);
+__int64
+_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj1EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    void);
 __int64 Material_add560(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -32,7 +35,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_1987fb0(void);
 void __attribute__((noreturn)) GameRoutine_1987fd0(void);
 void __attribute__((noreturn)) GameRoutine_1987ff0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void InstanceModel_19859a0_alt1(__int64 a1, int a2, unsigned int a3, __int64 a4,
                                 __int64 a5,
@@ -50,8 +54,9 @@ extern __int128 GameData_1a83610;
 float32x4_t InstanceModel_19862d0(__int64 a1, int a2, float32x4_t* a3,
                                   float32x4_t* a4, float32x4_t* a5,
                                   float32x4_t result);
-_QWORD* GameRoutine_a73760_alt1(__int64*,
-                                _QWORD*) __asm__("GameRoutine_a73760");
+_QWORD* GameRoutine_a73760_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj1EEEEENS_"
+    "9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_");
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory_alt1(_QWORD* result) __asm__(
     "gxc_GpuMemory_Destroy_GpuMemory");
 __attribute__((swiftcall)) void
@@ -77,10 +82,10 @@ void __attribute__((noreturn))
 GameRoutine_1987fd0_alt1() __asm__("GameRoutine_1987fd0");
 void __attribute__((noreturn))
 GameRoutine_1987ff0_alt1() __asm__("GameRoutine_1987ff0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -15,7 +15,8 @@ extern __int64 (*GameData_1fcfa18[])();
 extern __int64 (*GameData_1fcfaa8[])();
 extern __int64 (*GameData_1fcfb38[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_b32f30(void);
 __int64 gfxa_MainPass2D_SetupCapturePass_alt1(__int64 a1, __int64* a2) __asm__(
     "gfxa_MainPass2D_SetupCapturePass");
@@ -27,10 +28,18 @@ __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_b48f90(__int64, __int64);
-__int64 GameRoutine_b494f0(__int64, __int64, __int64*);
-__int64 GameRoutine_b50c60(__int64, __int64, __int64*);
-__int64 GameRoutine_b53d40(__int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj100EEENS0_15UnrecoveredDescILj100EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
 __int64 ResourceBuilder_b4bb60(__int64*, unsigned __int8*, __int64);
 extern _DWORD GameData_1b7d8bc[7];
 __int64 gfxa_MainPass2D_SetupEffectPass_lambda0_Invoke(__int64 a1, __int64 a2,
@@ -42,14 +51,16 @@ __int64 GameRoutine_1a09ce0_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_b53d40_alt1(__int64*, const char*,
-                                __int64) __asm__("GameRoutine_b53d40");
+__int64 GameRoutine_b53d40_alt1(__int64*, const char*, __int64) __asm__(
+    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+    "19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_"
+    "PKcRKT0_");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_b32f30_alt1() __asm__("GameRoutine_b32f30");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -1007,12 +1018,15 @@ __int64 gfxa_MainPass2D_SetupEffectPass_lambda0_Invoke(__int64 a1, __int64 a2,
   HIDWORD(v11_.v11) = v5;
   v11_.v15 = 0;
   **(_QWORD**)(a2 + 8) =
-      GameRoutine_b50c60(a3, (__int64)"Vfx2DRefract", &v11_.v11);
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
+          a3, (__int64)"Vfx2DRefract", &v11_.v11);
   v11_.v12 = v8 >> 1;
   v11_.v13 = v7 >> 1;
   HIDWORD(v11_.v11) = 20;
   v11_.v15 = 1;
-  result = GameRoutine_b494f0(a3, (__int64)"BloomInput", &v11_.v11);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj100EEENS0_15UnrecoveredDescILj100EEEEEPT_PKcRKT0_(
+          a3, (__int64)"BloomInput", &v11_.v11);
   *(_QWORD*)(*(_QWORD*)(a2 + 8) + 8LL) = result;
   return result;
 }
@@ -1133,7 +1147,8 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   v8 = v6 >> 1;
   v9 = v7 >> 1;
   **a2 =
-      GameRoutine_b48f90((__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 24LL));
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 24LL));
   v96_.v101 = 0;
   v96_.v97 = v6 >> 1;
   v96_.v98 = v7 >> 1;

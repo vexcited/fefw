@@ -9,7 +9,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 Material_Destructor(_QWORD* a1);
 __int64 Material_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "Material_DeletingDestructor");
-__int64* GameRoutine_adf6e0(_QWORD*, _QWORD*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD);
@@ -24,8 +26,13 @@ void gfx_shader_Material_Destroy_Material_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Material_DeletingDestructor(_QWORD* a1);
-__int64* GameRoutine_adf6e0_alt1(_QWORD*,
-                                 __int64*) __asm__("GameRoutine_adf6e0");
+__int64* GameRoutine_adf6e0_alt1(_QWORD*, __int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__"
+    "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_"
+    "8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_"
+    "EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_"
+    "nodeISC_PvEEEERKT_");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 strncpy_alt1(__int64, const char*, unsigned __int64) __asm__("strncpy");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
@@ -189,7 +196,9 @@ __int64 Material_SetFloat(__int64 a1, char* a2, __int64 a3, float a4)
   v39_.v39 = a2;
   v39_.v40[0] = a3;
   if (v4 != nullptr && v4[19] != v4[18] &&
-      (v9 = GameRoutine_adf6e0(v4 + 21, &v39_.v39)) != nullptr &&
+      (v9 =
+           _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+               v4 + 21, &v39_.v39)) != nullptr &&
       *((_DWORD*)v9 + 10) == 0) {
     v26 = 1;
     *(float*)(*(_QWORD*)(a1 + 24) + 4LL * *((int*)v9 + 11)) = a4;

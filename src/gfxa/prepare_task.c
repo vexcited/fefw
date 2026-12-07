@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_20();
+__int64 _Z11GameStub_20v();
 extern _UNKNOWN* GameData_212c2a0;
 extern _UNKNOWN** GameData_212e750[2];
 extern _UNKNOWN** GameData_212e758;

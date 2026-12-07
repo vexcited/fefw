@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 FogSetting_Destructor(_QWORD);
-__int64 GameRoutine_b60f30(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_PKcRKT0_(
+        _QWORD, _QWORD, _QWORD);
 __int64 ResourceBuilder_b5a4b0(__int64, __int64);
 __int64 ResourceBuilder_b5a9c0(__int64, _QWORD*, _QWORD*, __int64*, int*);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -34,7 +36,8 @@ extern __int64* GameData_212e568[23];
 extern __int64* GameData_212e570[22];
 extern __int64* GameData_212e578[21];
 extern __int64* GameData_212e588[19];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a9fd80(_QWORD);
 void __attribute__((noreturn)) GameRoutine_aa0e00(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ab9110(_QWORD);
@@ -58,15 +61,33 @@ __int64 gfxa_MainPassImageProcess_SetupDepthUpscalePass_lambda0_Invoke(
     __int64 a1, __int64** a2, __int64 a3);
 __int64* GameHr_b3f6c0(_QWORD*, __int64);
 __int64* GameHr_b3f800(_QWORD*, __int64);
-__int64 GameRoutine_b48f90(__int64, __int64);
-__int64 GameRoutine_b494f0(__int64, __int64, __int64*);
-__int64 GameRoutine_b4a3f0(__int64, __int64);
-__int64 GameRoutine_b4ba10(__int64*, __int64, __int64);
-__int64 GameRoutine_b509c0(__int64, __int64, __int64*);
-__int64 GameRoutine_b53d40(__int64, __int64, __int64*);
-__int64 GameRoutine_b54ca0(__int64, __int64, __int64*);
-__int64 GameRoutine_b5a5d0(__int64, __int64, __int64*);
-__int64 GameRoutine_b5acb0(__int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj100EEENS0_15UnrecoveredDescILj100EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj101EEENS0_15UnrecoveredDescILj101EEEEEPT_PKcRKT0_(
+    __int64*, __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj104EEENS0_15UnrecoveredDescILj104EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj108EEENS0_15UnrecoveredDescILj108EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj112EEENS0_15UnrecoveredDescILj112EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
 __int64 TaskDoF_b5b7e0(__int64, _QWORD*, _QWORD*, _QWORD*, __int64);
 __int64 ResourceBuilder_b6b560(__int64, _QWORD*, _QWORD*, __int64*,
                                float32x4_t*);
@@ -100,16 +121,18 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_b32f30_alt2() __asm__("GameRoutine_b32f30");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 gfxa_MainPassImageProcess_SetupHeightFogPass(__int64 result, __int64 a2,
                                                      _QWORD* a3, _QWORD* a4);
-__int64 GameRoutine_b60f30_alt1(__int64, const char*,
-                                __int64*) __asm__("GameRoutine_b60f30");
+__int64 GameRoutine_b60f30_alt1(__int64, const char*, __int64*) __asm__(
+    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+    "19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_"
+    "PKcRKT0_");
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
@@ -5855,19 +5878,27 @@ LABEL_38:
   }
   v68 = *(_BYTE*)(v11 + v67);
   v69 = *a2;
-  LANES128(*(v69)).n128_u64[0] = GameRoutine_b48f90(a3, v80),
+  LANES128(*(v69)).n128_u64[0] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          a3, v80),
   v35 = COERCE_AS(__typeof__(v35),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   LANES128(v69[2]).n128_u64[0] = ResourceBuilder_b5a4b0(a3, v81),
   v35 = COERCE_AS(__typeof__(v35),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  LANES128(v69[2]).n128_u64[1] = GameRoutine_b4a3f0(a3, v82),
+  LANES128(v69[2]).n128_u64[1] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+          a3, v82),
   v35 = COERCE_AS(__typeof__(v35),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  LANES128(v69[3]).n128_u64[0] = GameRoutine_b4a3f0(a3, v83),
+  LANES128(v69[3]).n128_u64[0] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+          a3, v83),
   v35 = COERCE_AS(__typeof__(v35),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  LANES128(v69[3]).n128_u64[1] = GameRoutine_b48f90(a3, v84),
+  LANES128(v69[3]).n128_u64[1] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          a3, v84),
   v35 = COERCE_AS(__typeof__(v35),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   LANES128(v69[6]).n128_f32[2] = v50;
@@ -5899,7 +5930,9 @@ LABEL_38:
   LANES128(v69[6]).n128_u32[0] = v73;
   LANES128(v69[6]).n128_f32[1] = v77;
   v70 = (__int64*)a2[1];
-  result = GameRoutine_b509c0(a3, (__int64)"DstColor", &v87_.v87),
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj104EEENS0_15UnrecoveredDescILj104EEEEEPT_PKcRKT0_(
+          a3, (__int64)"DstColor", &v87_.v87),
   v35 = COERCE_AS(__typeof__(v35),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   *v70 = result;
@@ -5928,7 +5961,9 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass1_lambda0_Invoke(
   } v14_;
 
   v3 = *(_QWORD*)(a1 + 16);
-  (*a2)[1] = GameRoutine_b48f90(a3, ***(_QWORD***)(a1 + 8));
+  (*a2)[1] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          a3, ***(_QWORD***)(a1 + 8));
   (*a2)[2] = ResourceBuilder_b5a4b0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 8LL));
   v8 = *(_QWORD*)(**(_QWORD**)(a1 + 8) + 520LL);
   v9 = (__int64*)(*(_QWORD*)v3 + 13304LL);
@@ -5938,7 +5973,9 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass1_lambda0_Invoke(
   v10 = *v9;
   v11 = HIDWORD(*v9);
   v7 = *a2;
-  *v7 = GameRoutine_b4a3f0(a3, v8);
+  *v7 =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+          a3, v8);
   v14_.v19 = 0;
   v14_.v15 = v10;
   v14_.v16 = v11;
@@ -5946,7 +5983,9 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass1_lambda0_Invoke(
   v14_.v14 = 0x1400000000LL;
   v14_.v17 = 0x100000001LL;
   v14_.v18 = 1;
-  result = GameRoutine_b5a5d0(a3, (__int64)"MirageDst", &v14_.v14);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_PKcRKT0_(
+          a3, (__int64)"MirageDst", &v14_.v14);
   *v12 = result;
   return result;
 }
@@ -6236,17 +6275,22 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass4_lambda0_Invoke(
   } v13_;
 
   v3 = *(_QWORD*)(a1 + 16);
-  *(_QWORD*)*a2 = GameRoutine_b48f90(a3, ***(_QWORD***)(a1 + 8));
+  *(_QWORD*)*a2 =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          a3, ***(_QWORD***)(a1 + 8));
   *(_QWORD*)(*a2 + 8LL) =
       ResourceBuilder_b5a4b0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 8LL));
   *(_QWORD*)(*a2 + 24LL) =
-      GameRoutine_b4a3f0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 504LL));
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+          a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 504LL));
   v7 = **(_QWORD**)(a1 + 8);
   v8 = *(_QWORD*)(v7 + 464);
   if (v8 == 0) {
     v8 = *(_QWORD*)(v7 + 456);
   }
-  *(_QWORD*)(*a2 + 16LL) = GameRoutine_b48f90(a3, v8);
+  *(_QWORD*)(*a2 + 16LL) =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          a3, v8);
   v9 = (__int64*)a2[1];
   v10 = (__int64*)(*(_QWORD*)v3 + 13304LL);
   if (*(_BYTE*)(*(_QWORD*)v3 + 16700LL) != 0) {
@@ -6259,21 +6303,29 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass4_lambda0_Invoke(
   v13_.v15 = 0x500000001LL;
   LODWORD(v13_.v14) = (int)v11 / 2;
   HIDWORD(v13_.v14) = SHIDWORD(v11) / 2;
-  *v9 = GameRoutine_b54ca0(a3, (__int64)"tmpHalfColorCoC", &v13_.v13);
+  *v9 =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj108EEENS0_15UnrecoveredDescILj108EEEEEPT_PKcRKT0_(
+          a3, (__int64)"tmpHalfColorCoC", &v13_.v13);
   LODWORD(v13_.v14) = (int)v11 / 2;
   HIDWORD(v13_.v14) = SHIDWORD(v11) / 2;
   HIDWORD(v13_.v15) = 1;
   HIDWORD(v13_.v13) = 13;
-  v9[2] = GameRoutine_b5a5d0(a3, (__int64)"tmpGather", &v13_.v13);
+  v9[2] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_PKcRKT0_(
+          a3, (__int64)"tmpGather", &v13_.v13);
   LODWORD(v13_.v14) = (int)v11 / 2;
   HIDWORD(v13_.v14) = SHIDWORD(v11) / 2;
   HIDWORD(v13_.v15) = 1;
   HIDWORD(v13_.v13) = 13;
-  v9[3] = GameRoutine_b494f0(a3, (__int64)"tmpGather2", &v13_.v13);
+  v9[3] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj100EEENS0_15UnrecoveredDescILj100EEEEEPT_PKcRKT0_(
+          a3, (__int64)"tmpGather2", &v13_.v13);
   v13_.v14 = v11;
   HIDWORD(v13_.v15) = 1;
   HIDWORD(v13_.v13) = 20;
-  result = GameRoutine_b5acb0(a3, (__int64)"dstDoF", &v13_.v13);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj112EEENS0_15UnrecoveredDescILj112EEEEEPT_PKcRKT0_(
+          a3, (__int64)"dstDoF", &v13_.v13);
   v9[4] = result;
   return result;
 }
@@ -6346,7 +6398,9 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass4_lambda4_Invoke(
   v11 = *v9;
   v12 = HIDWORD(*v9);
   v4 = *a2;
-  *v4 = GameRoutine_b48f90(a3, ***(_QWORD***)(a1 + 16));
+  *v4 =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          a3, ***(_QWORD***)(a1 + 16));
   v15_.v20 = 0;
   v15_.v16 = v11;
   v15_.v17 = v12;
@@ -6354,7 +6408,9 @@ __int64 gfxa_MainPassImageProcess_SetupPostProcessPass4_lambda4_Invoke(
   v15_.v15 = 0x1400000000LL;
   v15_.v18 = 0x100000001LL;
   v15_.v19 = 1;
-  result = GameRoutine_b53d40(a3, (__int64)"RadialBlurDst", &v15_.v15);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_PKcRKT0_(
+          a3, (__int64)"RadialBlurDst", &v15_.v15);
   *v13 = result;
   return result;
 }
@@ -6570,8 +6626,12 @@ __int64 gfxa_MainPassImageProcess_SetupOffscreenPostProcessPass_lambda0_Invoke(
   v13 = ((int)(float)(v12 * 0x1.6666660000000p-1f) + 1) & 0xFFFFFFFE;
   v14 = *(_QWORD*)(*(_QWORD*)v3 + 56LL);
   v15 = (int)(float)((float)((float)*v10 / v12) * (float)v13);
-  *v5 = GameRoutine_b48f90((__int64)a3, *(_QWORD*)(*(_QWORD*)v3 + 96LL));
-  v5[1] = GameRoutine_b48f90((__int64)a3, v14);
+  *v5 =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(*(_QWORD*)v3 + 96LL));
+  v5[1] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          (__int64)a3, v14);
   v18_.v23 = 0;
   v18_.v19 = v15;
   v18_.v20 = v13;
@@ -6579,7 +6639,9 @@ __int64 gfxa_MainPassImageProcess_SetupOffscreenPostProcessPass_lambda0_Invoke(
   v18_.v18 = 0xD00000000LL;
   v18_.v21 = 0x100000001LL;
   v18_.v22 = 1;
-  result = GameRoutine_b4ba10(a3, (__int64)"TimeSlipDst", (__int64)&v18_.v18);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj101EEENS0_15UnrecoveredDescILj101EEEEEPT_PKcRKT0_(
+          a3, (__int64)"TimeSlipDst", (__int64)&v18_.v18);
   *v16 = result;
   return result;
 }

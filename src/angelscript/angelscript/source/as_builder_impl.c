@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_260a40(PSEUDO_X8, __int64, __int64);
+__attribute__((swiftcall)) void _ZplRK9asCStringPKc(PSEUDO_X8, __int64,
+                                                    __int64);
 __attribute__((swiftcall)) void asCDataType_CreateAuto(PSEUDO_X8, char);
 __attribute__((swiftcall)) void asCDataType_CreatePrimitive(PSEUDO_X8, int,
                                                             char);
@@ -15,8 +16,8 @@ __attribute__((swiftcall)) void asCString_SubString(PSEUDO_X8, unsigned int*,
                                                     unsigned __int64);
 __int64 CastToObjectType(__int64 result);
 __int64 CastToTypedefType(__int64 result);
-__int64 GameRoutine_1bd280(__int64 result, __int64);
-__int64 GameRoutine_25fba0(__int64 result, unsigned int*);
+__int64 _ZN11asCDataTypeaSERKS_(__int64 result, __int64);
+__int64 _ZN9asCStringaSEOS_(__int64 result, unsigned int*);
 __int64 asCBuilder_GetNameSpaceFromNode(__int64, __int64, __int64, __int64,
                                         _QWORD*, __int64*);
 __int64 asCBuilder_GetObjectType(__int64, __int64, unsigned __int64);
@@ -54,7 +55,7 @@ bool asCBuilder_DoesGlobalPropertyExist(__int64, __int64, __int64, __int64*,
                                         __int64*, _BYTE*);
 bool asCDataType_IsAbstractClass(__int64);
 extern char GameData_1a9f09e;
-unsigned int* GameRoutine_25f940(unsigned int*, __int64);
+unsigned int* _ZN9asCStringaSEPKc(unsigned int*, __int64);
 __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
                                      unsigned int* a4, unsigned __int64 a5,
                                      char a6, char a7);
@@ -143,14 +144,14 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
       }
       asCString_asCString_25f460((__int64)&v120_.v120);
       if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-        GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-        GameRoutine_260a40((void*)((__int64)&v122_.v122), (__int64)v119, a2);
-        GameRoutine_25fba0((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
+        _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+        _ZplRK9asCStringPKc((void*)((__int64)&v122_.v122), (__int64)v119, a2);
+        _ZN9asCStringaSEOS_((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
         asCString_Destroy_asCString((__int64)&v122_.v122);
         asCString_Destroy_asCString((__int64)v119);
       }
       else {
-        GameRoutine_25f940((unsigned int*)&v120_.v120, a2);
+        _ZN9asCStringaSEPKc((unsigned int*)&v120_.v120, a2);
       }
       v28 = v120_.v120;
       v29 = "Name conflict. '%s' is a global property.";
@@ -194,14 +195,14 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
         }
         asCString_asCString_25f460((__int64)&v120_.v120);
         if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-          GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-          GameRoutine_260a40((void*)((__int64)&v122_.v122), (__int64)v119, a2);
-          GameRoutine_25fba0((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
+          _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+          _ZplRK9asCStringPKc((void*)((__int64)&v122_.v122), (__int64)v119, a2);
+          _ZN9asCStringaSEOS_((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
           asCString_Destroy_asCString((__int64)&v122_.v122);
           asCString_Destroy_asCString((__int64)v119);
         }
         else {
-          GameRoutine_25f940((unsigned int*)&v120_.v120, a2);
+          _ZN9asCStringaSEPKc((unsigned int*)&v120_.v120, a2);
         }
         v28 = v120_.v120;
         v29 = "Name conflict. '%s' is a class.";
@@ -225,14 +226,14 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
         }
         asCString_asCString_25f460((__int64)&v120_.v120);
         if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-          GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-          GameRoutine_260a40((void*)((__int64)&v122_.v122), (__int64)v119, a2);
-          GameRoutine_25fba0((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
+          _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+          _ZplRK9asCStringPKc((void*)((__int64)&v122_.v122), (__int64)v119, a2);
+          _ZN9asCStringaSEOS_((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
           asCString_Destroy_asCString((__int64)&v122_.v122);
           asCString_Destroy_asCString((__int64)v119);
         }
         else {
-          GameRoutine_25f940((unsigned int*)&v120_.v120, a2);
+          _ZN9asCStringaSEPKc((unsigned int*)&v120_.v120, a2);
         }
         v28 = v120_.v120;
         v29 = "Name conflict. '%s' is a named type.";
@@ -260,14 +261,14 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
         }
         asCString_asCString_25f460((__int64)&v122_.v122);
         if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-          GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-          GameRoutine_260a40((void*)((__int64)&v120_.v120), (__int64)v119, a2);
-          GameRoutine_25fba0((__int64)&v122_.v122, (unsigned int*)&v120_.v120);
+          _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+          _ZplRK9asCStringPKc((void*)((__int64)&v120_.v120), (__int64)v119, a2);
+          _ZN9asCStringaSEOS_((__int64)&v122_.v122, (unsigned int*)&v120_.v120);
           asCString_Destroy_asCString((__int64)&v120_.v120);
           asCString_Destroy_asCString((__int64)v119);
         }
         else {
-          GameRoutine_25f940((unsigned int*)&v122_.v122, a2);
+          _ZN9asCStringaSEPKc((unsigned int*)&v122_.v122, a2);
         }
         v115 = v122_.v122;
         v116 = (_QWORD*)v122_.v123[0];
@@ -290,16 +291,16 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
           }
           asCString_asCString_25f460((__int64)&v122_.v122);
           if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-            GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-            GameRoutine_260a40((void*)((__int64)&v120_.v120), (__int64)v119,
-                               a2);
-            GameRoutine_25fba0((__int64)&v122_.v122,
-                               (unsigned int*)&v120_.v120);
+            _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+            _ZplRK9asCStringPKc((void*)((__int64)&v120_.v120), (__int64)v119,
+                                a2);
+            _ZN9asCStringaSEOS_((__int64)&v122_.v122,
+                                (unsigned int*)&v120_.v120);
             asCString_Destroy_asCString((__int64)&v120_.v120);
             asCString_Destroy_asCString((__int64)v119);
           }
           else {
-            GameRoutine_25f940((unsigned int*)&v122_.v122, a2);
+            _ZN9asCStringaSEPKc((unsigned int*)&v122_.v122, a2);
           }
           v115 = v122_.v122;
           v116 = (_QWORD*)v122_.v123[0];
@@ -340,16 +341,16 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
             }
             asCString_asCString_25f460((__int64)&v120_.v120);
             if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-              GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-              GameRoutine_260a40((void*)((__int64)&v122_.v122), (__int64)v119,
-                                 a2);
-              GameRoutine_25fba0((__int64)&v120_.v120,
-                                 (unsigned int*)&v122_.v122);
+              _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+              _ZplRK9asCStringPKc((void*)((__int64)&v122_.v122), (__int64)v119,
+                                  a2);
+              _ZN9asCStringaSEOS_((__int64)&v120_.v120,
+                                  (unsigned int*)&v122_.v122);
               asCString_Destroy_asCString((__int64)&v122_.v122);
               asCString_Destroy_asCString((__int64)v119);
             }
             else {
-              GameRoutine_25f940((unsigned int*)&v120_.v120, a2);
+              _ZN9asCStringaSEPKc((unsigned int*)&v120_.v120, a2);
             }
             v28 = v120_.v120;
             v29 = "Name conflict. '%s' is a virtual property.";
@@ -384,16 +385,16 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
           }
           asCString_asCString_25f460((__int64)&v122_.v122);
           if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-            GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-            GameRoutine_260a40((void*)((__int64)&v120_.v120), (__int64)v119,
-                               a2);
-            GameRoutine_25fba0((__int64)&v122_.v122,
-                               (unsigned int*)&v120_.v120);
+            _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+            _ZplRK9asCStringPKc((void*)((__int64)&v120_.v120), (__int64)v119,
+                                a2);
+            _ZN9asCStringaSEOS_((__int64)&v122_.v122,
+                                (unsigned int*)&v120_.v120);
             asCString_Destroy_asCString((__int64)&v120_.v120);
             asCString_Destroy_asCString((__int64)v119);
           }
           else {
-            GameRoutine_25f940((unsigned int*)&v122_.v122, a2);
+            _ZN9asCStringaSEPKc((unsigned int*)&v122_.v122, a2);
           }
           v115 = v122_.v122;
           v116 = (_QWORD*)v122_.v123[0];
@@ -434,14 +435,14 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
       }
       asCString_asCString_25f460((__int64)&v120_.v120);
       if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-        GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-        GameRoutine_260a40((void*)((__int64)&v122_.v122), (__int64)v119, a2);
-        GameRoutine_25fba0((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
+        _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+        _ZplRK9asCStringPKc((void*)((__int64)&v122_.v122), (__int64)v119, a2);
+        _ZN9asCStringaSEOS_((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
         asCString_Destroy_asCString((__int64)&v122_.v122);
         asCString_Destroy_asCString((__int64)v119);
       }
       else {
-        GameRoutine_25f940((unsigned int*)&v120_.v120, a2);
+        _ZN9asCStringaSEPKc((unsigned int*)&v120_.v120, a2);
       }
       v28 = v120_.v120;
       v29 = "Name conflict. '%s' is a global function.";
@@ -452,14 +453,14 @@ __int64 asCBuilder_CheckNameConflict(__int64 a1, __int64 a2, __int64 a3,
   if (a4 != nullptr) {
     asCString_asCString_25f460((__int64)&v120_.v120);
     if (GameHr_2606f0(a5, (__int64)&GameData_1a9f09e)) {
-      GameRoutine_260a40((void*)((__int64)v119), a5, (__int64)"::");
-      GameRoutine_260a40((void*)((__int64)&v122_.v122), (__int64)v119, a2);
-      GameRoutine_25fba0((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
+      _ZplRK9asCStringPKc((void*)((__int64)v119), a5, (__int64)"::");
+      _ZplRK9asCStringPKc((void*)((__int64)&v122_.v122), (__int64)v119, a2);
+      _ZN9asCStringaSEOS_((__int64)&v120_.v120, (unsigned int*)&v122_.v122);
       asCString_Destroy_asCString((__int64)&v122_.v122);
       asCString_Destroy_asCString((__int64)v119);
     }
     else {
-      GameRoutine_25f940((unsigned int*)&v120_.v120, a2);
+      _ZN9asCStringaSEPKc((unsigned int*)&v120_.v120, a2);
     }
     v28 = v120_.v120;
     v29 = "Name conflict. '%s' is an extended data type.";
@@ -621,7 +622,7 @@ asCBuilder_CreateDataTypeFromNode(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
   v20 = v18 == 0;
   if ((v18 | v120) == 0) {
     asCDataType_CreatePrimitive((void*)((__int64)v117), 68, 0);
-    GameRoutine_1bd280((__int64)v122_.v122, (__int64)v117);
+    _ZN11asCDataTypeaSERKS_((__int64)v122_.v122, (__int64)v117);
     asCDataType_Destroy_asCDataType(v117);
     if (a8 != nullptr) {
       *a8 = 0;
@@ -639,7 +640,7 @@ asCBuilder_CreateDataTypeFromNode(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
   if (v23 != 5) {
     asCDataType_CreatePrimitive((void*)((__int64)v117), v23, v17 == 90);
   LABEL_67:
-    GameRoutine_1bd280((__int64)v122_.v122, (__int64)v117);
+    _ZN11asCDataTypeaSERKS_((__int64)v122_.v122, (__int64)v117);
     asCDataType_Destroy_asCDataType(v117);
     v32 = (unsigned int*)v22;
     v70 = a8;
@@ -688,7 +689,7 @@ asCBuilder_CreateDataTypeFromNode(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
           if (v41 != 0) {
             if (GameHr_2606c0(v41 + 8, v38)) {
               asCDataType_CreateType((void*)((__int64)v117), v41, 0);
-              GameRoutine_1bd280((__int64)v122_.v122, (__int64)v117);
+              _ZN11asCDataTypeaSERKS_((__int64)v122_.v122, (__int64)v117);
               asCDataType_Destroy_asCDataType(v117);
               a9 = v107;
               v32 = v108;
@@ -834,7 +835,7 @@ asCBuilder_CreateDataTypeFromNode(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
         asCString_Destroy_asCString((__int64)v117);
       }
       asCDataType_CreatePrimitive((void*)((__int64)v117), 68, v105 == 90);
-      GameRoutine_1bd280((__int64)v122_.v122, (__int64)v117);
+      _ZN11asCDataTypeaSERKS_((__int64)v122_.v122, (__int64)v117);
       asCDataType_Destroy_asCDataType(v117);
       if (v112 != nullptr) {
         *v112 = 0;
@@ -906,7 +907,7 @@ LABEL_143:
   v70 = v112;
   if ((v87 & 0x10000000) != 0) {
     v93 = CastToTypedefType(v36);
-    GameRoutine_1bd280((__int64)v122_.v122, v93 + 128);
+    _ZN11asCDataTypeaSERKS_((__int64)v122_.v122, v93 + 128);
     asCDataType_MakeReadOnly((__int64)v122_.v122, v105 == 90);
   LABEL_70:
     v71 = a7;
@@ -955,7 +956,7 @@ LABEL_143:
   }
 LABEL_170:
   asCDataType_CreateType((void*)((__int64)v117), v36, v105 == 90);
-  GameRoutine_1bd280((__int64)v122_.v122, (__int64)v117);
+  _ZN11asCDataTypeaSERKS_((__int64)v122_.v122, (__int64)v117);
   asCDataType_Destroy_asCDataType(v117);
 LABEL_71:
   asCString_Destroy_asCString((__int64)&v118_.v118);

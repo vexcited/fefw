@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_633980(_QWORD* result, __int64*);
-__attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
-                                                   unsigned int);
+__attribute__((swiftcall)) void
+_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj(PSEUDO_X8, __int64, unsigned int);
 __int64 GameHr_17d4db0(__int64, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_631500(__int64 result, _QWORD*);
@@ -33,7 +33,8 @@ int snprintf_plt(__int64, unsigned __int64, const char*, ...);
 unsigned __int64 strlen_plt(const char*);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void fs_Manager_a51b80();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void fs_a4c1e0(_QWORD* a1, char* a2, char a3);
@@ -401,7 +402,7 @@ LABEL_43:
   if ((v32 & 1) == 0) {
     goto LABEL_72;
   }
-  GameRoutine_632da0((void*)(&f_.v71), v27, f_.v64),
+  _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj((void*)(&f_.v71), v27, f_.v64),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v31 = COERCE_AS(__typeof__(v31),
@@ -447,7 +448,7 @@ LABEL_43:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (f_.v77 == nullptr) {
     LABEL_99:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v28 = COERCE_AS(__typeof__(v28),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v31 = COERCE_AS(__typeof__(v31),
@@ -718,7 +719,8 @@ LABEL_6:
   if ((v7 & 1) == 0) {
     return v5;
   }
-  GameRoutine_632da0((void*)((__int64*)&f_.v22), v5, *(_DWORD*)(a2 + 24)),
+  _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj((void*)((__int64*)&f_.v22), v5,
+                                                *(_DWORD*)(a2 + 24)),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   GameHr_633980((_QWORD*)v5, (__int64*)&f_.v22),
@@ -746,7 +748,7 @@ LABEL_6:
     v28 = v10;
     if (f_.v27 == nullptr) {
     LABEL_36:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v6 = COERCE_AS(__typeof__(v6),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

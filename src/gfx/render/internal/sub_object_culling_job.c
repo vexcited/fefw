@@ -5,14 +5,15 @@
 _QWORD* SubObjectCullingJob_Unknown3(_QWORD* result);
 __int64 Scene_a70700(long double);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void SubObjectCullingJob_Unknown2_alt1(__int64 a1, int a2) __asm__(
     "SubObjectCullingJob_Unknown2");
 __int64 Scene_a70700_alt1(_QWORD*, unsigned int, __int64*, int,
                           int) __asm__("Scene_a70700");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 SubObjectCullingJob_Unknown2(__int64 a1, int a2);
 
 __int64 SubObjectCullingJob_Unknown2(__int64 a1, int a2)

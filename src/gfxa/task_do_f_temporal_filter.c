@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_604050(_QWORD);
+__int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* game_g_frame_clock_ptr[3];
@@ -230,8 +230,8 @@ __int64 TaskDoFTemporalFilter_b7d840(_QWORD* a1)
   v2 = game_g_frame_clock_ptr[0];
   GameHr_6040f0(a1 + 11, *game_g_frame_clock_ptr[0] + 568);
   GameHr_6040f0(a1 + 27, *v2 + 568);
-  GameRoutine_604050(a1 + 27);
-  GameRoutine_604050(a1 + 11);
+  _Z15GameStub_604050v(a1 + 27);
+  _Z15GameStub_604050v(a1 + 11);
   v3 = a1[5];
   a1[5] = 0;
   if (v3 != 0) {

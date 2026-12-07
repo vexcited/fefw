@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_5d610(_QWORD* result, _QWORD*);
+_QWORD* _ZN3gxc9GpuMemoryaSEOS0_(_QWORD* result, _QWORD*);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0(_QWORD* result);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -25,8 +25,9 @@ void AnimLayerCtrlModule_ce4320(__int64*, unsigned __int64, char);
 void InstanceModel_19859a0(__int64, int, unsigned int);
 void __attribute__((noreturn)) GameRoutine_1988010();
 void __attribute__((noreturn)) GameRoutine_1988030();
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void llvm_libcxx_21_libcxx_include___vector_a67360(__int64*, unsigned __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3);
@@ -471,7 +472,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
               **(_QWORD**)(game_g_frame_clock + 312) + 48LL))(
               (void*)(v109_.v109), *(_QWORD*)(game_g_frame_clock + 312),
               ((v79 + v80 - 1) & -(__int64)v80) * *((int*)v3 + 34), v80);
-          GameRoutine_5d610(v10 + 40, v109_.v109);
+          _ZN3gxc9GpuMemoryaSEOS0_(v10 + 40, v109_.v109);
           gxc_GpuMemory_Destroy_GpuMemory(v109_.v109);
           v84 = *((_DWORD*)v3 + 34);
           if (v84 >= 1) {
@@ -532,7 +533,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
                   v148 = v90;
                   v92 = *(_QWORD*)(*game_g_frame_clock_ptr[0] + 32);
                   if (v92 == 0) {
-                    GameRoutine_60a310();
+                    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
                   }
                   v93 = v3;
                   v94 = (__int64*)(v89 + 112LL * (v87 + (int)v85 * v91));
@@ -629,7 +630,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
       goto LABEL_50;
     }
   LABEL_84:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   return result;
 }

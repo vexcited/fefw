@@ -23,7 +23,7 @@ float atanf(float);
 float cosf(float);
 float sinf(float);
 float tanf(float);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a74630();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfx_render_a72660(__int64 a1, int a2);
@@ -109,7 +109,7 @@ void gfx_render_a72660(__int64 a1, int a2)
           v4 = 0xAAAAAAAAAAAAAAALL;
         }
         if (v4 > 0xAAAAAAAAAAAAAAALL) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v14 = 3 * v4;
         v15 = fw_memory_HeapManager_Allocate(

@@ -6,8 +6,12 @@ __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-__int64 GameRoutine_b48e70(__int64, __int64);
-__int64 GameRoutine_b4ba10(__int64*, const char*, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj101EEENS0_15UnrecoveredDescILj101EEEEEPT_PKcRKT0_(
+    __int64*, const char*, __int64);
 __int64 ResourceBuilder_b4bb60(__int64*, unsigned __int8*, __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -149,7 +153,9 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
   v7 = *(_DWORD*)(a3 + 16);
   v115_.v115[0] = 0;
   v115_.v115[1] = v7;
-  a1[1] = GameRoutine_b4ba10(a2, "RTTempHiLum", (__int64)v115_.v115);
+  a1[1] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj101EEENS0_15UnrecoveredDescILj101EEEEEPT_PKcRKT0_(
+          a2, "RTTempHiLum", (__int64)v115_.v115);
   v8 = *(_DWORD*)a3;
   v9 = *(_DWORD*)(a3 + 4);
   v110_.v111[15] = 0;
@@ -644,7 +650,9 @@ __int64 gfx_flow_b4af90(__int64* a1, __int64* a2, __int64 a3)
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v98,
                                   *(__int64*)&v110_.v111[15]);
   }
-  result = GameRoutine_b48e70((__int64)a2, *(_QWORD*)(a3 + 8));
+  result =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_S6_(
+          (__int64)a2, *(_QWORD*)(a3 + 8));
   *a1 = result;
   return result;
 }
