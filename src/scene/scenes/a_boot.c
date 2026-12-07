@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ad3360(_QWORD, _QWORD);
-__int64 GameRoutine_b367c0(_QWORD);
+__int64 Archive_ad3360(_QWORD, _QWORD);
+__int64 GameHr_b367c0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_oe_SetCpuBoostMode(_QWORD);
 __int64 nn_os_ClearEvent(_QWORD);
@@ -120,8 +120,8 @@ __int64 A_Boot_Unknown2(__int64 a1)
   case 2:
     v3 = a1;
     v4 = game_g_frame_clock_ptr[0];
-    GameRoutine_ad3360(*(_QWORD*)(*game_g_frame_clock_ptr[0] + 13408), 0);
-    GameRoutine_b367c0(*(_QWORD*)(*v4 + 13424));
+    Archive_ad3360(*(_QWORD*)(*game_g_frame_clock_ptr[0] + 13408), 0);
+    GameHr_b367c0(*(_QWORD*)(*v4 + 13424));
     nn_oe_SetCpuBoostMode(0);
     v5 = snd_g_fileIndex;
     if (*(_DWORD*)(snd_g_fileIndex + 4736) != 0) {

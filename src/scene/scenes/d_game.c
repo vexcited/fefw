@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_659c60();
-__int64 GameRoutine_a83620(_QWORD);
+__int64 ProcInst_659c60();
+__int64 GameHr_a83620(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-bool GameRoutine_66ad10();
+bool GameHr_66ad10();
 extern _UNKNOWN GameData_1af4e96;
 extern __int64 (*scene_scenes_D_Game_vtable[])();
 extern __int64 GameData_21c6978;
@@ -15,12 +15,12 @@ void D_Game_Destructor(_QWORD* a1);
 __int64 D_Game_DeletingDestructor(_QWORD* a1);
 bool D_Game_Unknown2(__int64 a1);
 __int64 GameCalendar_Destructor(_QWORD*);
-__int64 GameRoutine_109b270();
-__int64 GameRoutine_1919df0();
-__int64 GameRoutine_659aa0();
-__int64 GameRoutine_7c50c0();
-__int64 GameRoutine_876a40(_QWORD*, _QWORD*);
-__int64 GameRoutine_9ad960();
+__int64 GameHr_109b270();
+__int64 GameHr_1919df0();
+__int64 GameHr_659aa0();
+__int64 GameHr_7c50c0();
+__int64 GameHr_876a40(_QWORD*, _QWORD*);
+__int64 GameHr_9ad960();
 __int64 GameSideStoryData_Destructor(_QWORD*);
 __int64 GameSubquestData_Destructor(_QWORD*);
 __int64 Manager_a4c820(__int64 result);
@@ -83,7 +83,7 @@ extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern char GameData_1a9f09e;
 extern char GameData_21c9698;
 extern int GameData_21d92dc;
-void GameRoutine_8b6090();
+void GameHr_8b6090();
 void Impl_1551900();
 void D_Game_66a180();
 
@@ -192,7 +192,7 @@ void D_Game_66a180()
     }
     v4[1] = GameData_212d6d0 + 2;
     v74 = v4 + 1;
-    GameRoutine_876a40(&GameData_21eea40, &v74);
+    GameHr_876a40(&GameData_21eea40, &v74);
     *v4 = GameData_2130dd0 + 2;
     if ((_QWORD*)*v3 == v4) {
       *v3 = 0;
@@ -358,8 +358,8 @@ void D_Game_66a180()
     *v33 = 0;
   }
   *(_QWORD*)game_TransporterConst_List_instance__ptr[0] = 0;
-  GameRoutine_9ad960();
-  GameRoutine_659aa0();
+  GameHr_9ad960();
+  GameHr_659aa0();
   v34 = GameData_21c9bd8;
   v35 = GameData_21c9be0;
   if (GameData_21c9be0 != GameData_21c9bd8) {
@@ -386,12 +386,12 @@ void D_Game_66a180()
   }
   GameData_21c9be0 = v34;
   GameData_21c9bf8 = GameData_21c9bf0;
-  GameRoutine_109b270();
+  GameHr_109b270();
   Impl_1551900();
   *(_DWORD*)(*game_g_frame_clock_ptr[0] + 476) = 60;
   GameData_21d92dc = 0;
-  GameRoutine_7c50c0();
-  GameRoutine_8b6090();
+  GameHr_7c50c0();
+  GameHr_8b6090();
   if (*game_sound_g_game_sound_ptr[0] != 0) {
     snd_a2a770(*game_sound_g_game_sound_ptr[0], 1);
   }
@@ -409,7 +409,7 @@ void D_Game_66a180()
     }
   }
   GameData_21f5398 = v39;
-  GameRoutine_1919df0();
+  GameHr_1919df0();
   v49 = GameData_21c9668;
   for (j = GameData_21c9670; j != v49; j -= 16) {
     v63 = *(_QWORD*)(j - 8);
@@ -518,8 +518,8 @@ LABEL_105:
 void D_Game_Destructor(_QWORD* a1)
 {
   *a1 = scene_scenes_D_Game_vtable;
-  GameRoutine_659c60();
-  GameRoutine_a83620(GameData_21c6978);
+  ProcInst_659c60();
+  GameHr_a83620(GameData_21c6978);
   GameRoutine_66a180();
 }
 
@@ -528,8 +528,8 @@ __int64 D_Game_DeletingDestructor(_QWORD* a1)
   __int64 v2;
 
   *a1 = scene_scenes_D_Game_vtable;
-  GameRoutine_659c60();
-  GameRoutine_a83620(GameData_21c6978);
+  ProcInst_659c60();
+  GameHr_a83620(GameData_21c6978);
   GameRoutine_66a180();
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -543,7 +543,7 @@ bool D_Game_Unknown2(__int64 a1)
 {
   bool v2;
 
-  v2 = GameRoutine_66ad10();
+  v2 = GameHr_66ad10();
   if (!v2) {
     *(_QWORD*)(*(_QWORD*)(a1 + 88) + 136LL) = &GameData_1af4e96;
     *(_BYTE*)(*(_QWORD*)(a1 + 88) + 96LL) = 1;
