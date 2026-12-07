@@ -14,7 +14,7 @@ __int64 Dialog_1649e50(__int64 result, const char*, char, char);
 
 __int64 GameRoutine_14c4c80();
 
-__int64 GameRoutine_14c4fc0();
+__int64 GameHr_14c4fc0();
 
 __int64 GameRoutine_60a020(__int64, const char*);
 
@@ -357,7 +357,7 @@ extern int GameData_224ecb8;
 
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 
-void __attribute__((noreturn)) GameRoutine_8123d0();
+void __attribute__((noreturn)) GameHr_8123d0();
 
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
@@ -441,7 +441,7 @@ void game_proc_104cf00(__int64 a1, __n128 a2)
   v26_.v26 = 0;
   *(_BYTE*)(a1 + 212) = 1;
   if ((GameData_2216858 & 1) == 0) {
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   if ((GameData_2216820 & 0x800000) != 0) {
     v10 = "MID_CmdBtl_RestartBattle_Annotation";
@@ -663,7 +663,7 @@ LABEL_13:
       GameData_224eb88 = 13;
       GameData_224ebc8 = 13;
       GameData_224ead0 = 0;
-      GameData_224ead8 = (__int64)GameRoutine_14c4fc0;
+      GameData_224ead8 = (__int64)GameHr_14c4fc0;
       GameData_224e938 = 0;
       GameData_224e940 = 0;
       GameData_224e960 = 0;

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_657850(__int64, __int64, __int64, char, __int64);
+__int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 GameRoutine_65b240(_QWORD);
-__int64 GameRoutine_a83fa0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a83fa0(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -124,7 +124,7 @@ __int64 ProcRegistry_65a2e0(_QWORD* a1, _QWORD* a2)
     } while (v4 != nullptr);
   }
   if (*(_QWORD*)GameData_212c638 != 0) {
-    GameRoutine_a83fa0(*(_QWORD*)GameData_212c638, *a2, a2[1]);
+    GameHr_a83fa0(*(_QWORD*)GameData_212c638, *a2, a2[1]);
     ++GameData_21c68c8;
   }
   return ProcRegistry_65a470(a1);
@@ -207,7 +207,7 @@ __int64 ProcRegistry_65a470(__int64 result)
             v6 = v4;
           }
         }
-        result = GameRoutine_657850(v6, (__int64)&GameData_21c67a8,
+        result = ProcInst_657850(v6, (__int64)&GameData_21c67a8,
                                     (__int64)"ProcWaitRelease", 1, v3);
         v2 = *v1;
       }
