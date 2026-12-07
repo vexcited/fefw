@@ -3747,9 +3747,11 @@ void GameHr_1090da0(__int64 a1)
   int v84;
   float v85;
   float v86;
-  __int64 v87;
-  __int64 v88;
-  __int64 v89;
+  // 10ba6d0 gets the from and to points through x8 as one 16 byte record.
+  struct {
+    __int64 v89;
+    __int64 v90;
+  } v89_;
   __int64 var8[5];
 
   *(_BYTE*)(a1 + 72) = 1;
@@ -4250,38 +4252,36 @@ LABEL_156:
   v81 = a1;
   v82 = *(_DWORD*)(a1 + 112);
   if ((v82 & 0x8268) == 0) {
-    var8[1] = v87;
-    var8[2] = v88;
-    var8[3] = var8[4];
     v83 = a1 + 120;
     if ((*(_BYTE*)(v80 + 77) & 1) == 0) {
       if ((v82 & 0x400) != 0 || (*(_BYTE*)(v80 + 76) & 1) != 0) {
-        game_111df40((void*)(&v89), v80, v81);
+        game_111df40((void*)(&v89_), v80, v81);
       }
       else {
-        GameRoutine_111d920_alt1((void*)((float*)&v89), v80, v81);
+        GameRoutine_111d920_alt1((void*)(&v89_), v80, v81);
       }
-      v84 = HIDWORD(v89);
-      v86 = *((float*)var8 + 1);
-      v85 = *(float*)var8;
-      if ((float)((float)(PSEUDO_UNFUSED(
-                      (float)(*((float*)var8 + 1) - *((float*)&v89 + 1)) *
-                      (float)(*((float*)var8 + 1) - *((float*)&v89 + 1)))) +
-                  (float)((float)(*(float*)var8 - *(float*)&v89) *
-                          (float)(*(float*)var8 - *(float*)&v89))) <
+      v84 = HIDWORD(v89_.v89);
+      v86 = *((float*)&v89_.v90 + 1);
+      v85 = *(float*)&v89_.v90;
+      if ((float)((float)(PSEUDO_UNFUSED((float)(*((float*)&v89_.v90 + 1) -
+                                                 *((float*)&v89_.v89 + 1)) *
+                                         (float)(*((float*)&v89_.v90 + 1) -
+                                                 *((float*)&v89_.v89 + 1)))) +
+                  (float)((float)(*(float*)&v89_.v90 - *(float*)&v89_.v89) *
+                          (float)(*(float*)&v89_.v90 - *(float*)&v89_.v89))) <
           0x1.0000000000000p+0f) {
-        v86 = *((float*)var8 + 1) + *(float*)(v83 + 60);
-        v85 = *(float*)var8 + *(float*)(v83 + 56);
+        v86 = *((float*)&v89_.v90 + 1) + *(float*)(v83 + 60);
+        v85 = *(float*)&v89_.v90 + *(float*)(v83 + 56);
         if ((float)((float)(PSEUDO_UNFUSED(
-                        (float)(v86 - *((float*)&v89 + 1)) *
-                        (float)(v86 - *((float*)&v89 + 1)))) +
-                    (float)((float)(v85 - *(float*)&v89) *
-                            (float)(v85 - *(float*)&v89))) <
+                        (float)(v86 - *((float*)&v89_.v89 + 1)) *
+                        (float)(v86 - *((float*)&v89_.v89 + 1)))) +
+                    (float)((float)(v85 - *(float*)&v89_.v89) *
+                            (float)(v85 - *(float*)&v89_.v89))) <
             0x1.0000000000000p+0f) {
           v86 = v86 + 0x1.4000000000000p+2f;
         }
       }
-      *(_DWORD*)(v83 + 32) = v89;
+      *(_DWORD*)(v83 + 32) = v89_.v89;
       *(_DWORD*)(v83 + 36) = v84;
       *(float*)(v83 + 40) = v85;
       *(float*)(v83 + 44) = v86;
