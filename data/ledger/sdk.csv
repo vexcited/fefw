@@ -4643,7 +4643,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 13d770,80,verified,src/nn/nlibsdk/nlib_misc.cpp,nnmem_nlib_log_vprint
 13d7c0,380,verified,src/nn/nlibsdk/nlib_log.cpp,_ZN2nn7nlibsdk8WriteLogEiPKcS2_St9__va_list
 13d940,144,verified,src/nn/nlibsdk/nlib_misc.cpp,nnmem_nlib_log_print
-13d9e0,1240,verified,src/nn/nlibsdk/nlib_log.cpp,nnmem_nlib_log_attr_setint
+13d9e0,1432,verified,src/nn/nlibsdk/nlib_log.cpp,nnmem_nlib_log_attr_setint
 13dfe0,492,verified,src/nn/nlibsdk/nlib_fd_vector.cpp,nnmem_nlib_fd_readv
 13e200,876,verified,src/nn/nlibsdk/nlib_fd_vector.cpp,nnmem_nlib_fd_writev
 13e6c0,512,verified,src/nn/nlibsdk/nlib_fd_vector.cpp,nnmem_nlib_fd_preadv
@@ -12662,7 +12662,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 33c3b0,44,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec18aacDecoder_drcInitEPNS0_8CDrcInfoE
 33c3e0,36,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec29aacDecoder_drcInitChannelDataEPNS0_15CDrcChannelDataE
 33c410,404,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec22aacDecoder_drcSetParamEPNS0_8CDrcInfoENS0_16AACDEC_DRC_PARAMEi
-33c5c0,2084,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcMarkPayload
+33c5c0,2088,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcMarkPayload
 33d340,2240,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcApply
 33fe40,32,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec20aacDecoder_drcEpilogEPNS0_8CDrcInfoEPNS0_13FDK_BITSTREAMEPPNS0_28CAacDecoderStaticChannelInfoEhPhi
 33fe60,48,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec21aacDecoder_drcGetInfoEPNS0_8CDrcInfoEPaS3_
@@ -13182,7 +13182,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3a1300,4,verified,src/fdk-aac/libMpegTPDec/src/tpdec_drm.cpp,_ZN2nn5codec17drmRead_CrcEndRegEPNS0_10STRUCT_DRMEPNS0_13FDK_BITSTREAMEi
 3a1310,60,verified,src/fdk-aac/libMpegTPDec/src/tpdec_drm.cpp,_ZN2nn5codec16drmRead_CrcCheckEPNS0_10STRUCT_DRME
 3a1350,504,verified,src/fdk-aac/libMpegTPDec/src/tpdec_latm_impl.c,nn_codec_CLatmDemux_Read
-3a1560,2160,verified,src/fdk-aac/libMpegTPDec/src/unplaced_3.c,fdk_aac_libMpegTPDec_src_3a1560
+3a1560,2620,verified,src/fdk-aac/libMpegTPDec/src/unplaced_3.c,fdk_aac_libMpegTPDec_src_3a1560
 3a20e0,368,verified,src/fdk-aac/libMpegTPDec/src/tpdec_latm_impl.c,tpdec_latm_3a20e0
 3a2260,340,verified,src/fdk-aac/libMpegTPDec/src/tpdec_latm.cpp,_ZN2nn5codec32CLatmDemux_ReadPayloadLengthInfoEPNS0_13FDK_BITSTREAMEPNS0_10CLatmDemuxE
 3a2440,232,verified,src/fdk-aac/libMpegTPDec/src/unplaced_2.c,fdk_aac_libMpegTPDec_src_3a2440
@@ -14458,8 +14458,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4305a0,24,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_4305a0
 4305c0,24,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_4305c0
 4305e0,376,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_4305e0
-430760,164,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_430760
-4308e0,164,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_4308e0
+430760,280,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_430760
+4308e0,292,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_4308e0
 430a60,192,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_430a60
 430b20,240,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_430b20
 430c10,44,verified,src/nn/fontll/itype/unplaced_2.c,nn_fontll_itype_430c10
@@ -19947,7 +19947,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 586580,8,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter10InitializeEPvm
 586590,76,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter17GetContentVersionEv
 5865e0,788,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter19CheckProfanityWordsEPjjPPKcm
-5869a0,840,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter19CheckProfanityWordsEPjjPPKDsm
+5869a0,1084,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter19CheckProfanityWordsEPjjPPKDsm
 586df0,12,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter19CheckProfanityWordsEPjjPPKtm
 586e00,512,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter24MaskProfanityWordsInTextEPiPcj
 5870c0,520,verified,src/nn/ngc/ngc_profanity_filter.cpp,_ZN2nn3ngc15ProfanityFilter24MaskProfanityWordsInTextEPiPDsj
@@ -27508,7 +27508,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6a5780,180,verified,src/nn/unnamed/s900_1.c,SdkHr_6a5780
 6a5840,1144,verified,src/nn/unnamed/s004_2.c,SdkHr_6a5840
 6a5de0,804,verified,src/nn/unnamed/s004_2.c,SdkHr_6a5de0
-6a61e0,736,verified,src/nn/unnamed/s004_2.c,SdkHr_6a61e0
+6a61e0,912,verified,src/nn/unnamed/s004_2.c,SdkHr_6a61e0
 6a65e0,932,verified,src/nn/unnamed/s004_2.c,SdkHr_6a65e0
 6a6ac0,592,verified,src/nn/unnamed/s004_2.c,SdkHr_6a6ac0
 6a6d60,28,verified,src/nn/unnamed/s004_2.c,SdkHr_6a6d60
@@ -30841,7 +30841,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7545a0,3044,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_EncodeFullSilhouetteROK
 755220,2972,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_DecodeFullSilhouetteROK
 755e60,4,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_755e60v
-755e80,2940,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_DecodeFullSilhouetteImplROK
+755e80,3016,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_DecodeFullSilhouetteImplROK
 756b20,272,verified,src/nn/unnamed/s005_0.c,SdkHr_756b20
 756c30,12,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced_3.c,nerd_gillette_internal_otete_jaimev2_756c30
 756c40,76,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced_3.c,nerd_gillette_internal_otete_jaimev2_756c40
@@ -32521,7 +32521,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7c5f40,672,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c5f40
 7c6240,812,verified,src/llvm-libcxx/libcxx/src/algorithm.cpp,_ZNSt3__119__partial_sort_implB8ne180100INS_17_ClassicAlgPolicyERNS_6ranges4lessEPsS5_EET1_S6_S6_T2_OT0_
 7c65a0,2056,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c65a0
-7c6e00,532,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c6e00
+7c6e00,748,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c6e00
 7c7100,760,verified,src/llvm-libcxx/libcxx/src/algorithm.cpp,_ZNSt3__119__partial_sort_implB8ne180100INS_17_ClassicAlgPolicyERNS_6ranges4lessEPtS5_EET1_S6_S6_T2_OT0_
 7c7460,1968,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c7460
 7c7c40,692,verified,src/llvm-libcxx/libcxx/src/algorithm_impl.c,algorithm_7c7c40
