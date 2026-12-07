@@ -1245,7 +1245,7 @@ __int64 GameHr_10bfee0(__int64 a1, __int64 a2, char a3)
   if (v11 != nullptr) {
     v9 = *v11;
   LABEL_15:
-    v9[5]();
+    ((void (*)(__int64))v9[5])(*(_QWORD*)(a1 + 192));
     (*(void (**)(_QWORD))(**(_QWORD**)(a1 + 192) + 24LL))(*(_QWORD*)(a1 + 192));
   }
   return 1;
