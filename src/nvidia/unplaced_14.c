@@ -107,9 +107,6 @@ void __attribute__((noreturn)) nvidia_c7f5c(__int64 a1);
 void __attribute__((noreturn)) nvidia_c8580(__int64 a1);
 void __attribute__((noreturn)) nvidia_c8ba0(__int64 a1);
 void __attribute__((noreturn)) nvidia_c91c0(__int64 a1);
-__int64 nvidia_c9770(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
-                     __int64 a6, __int64 a7, __int64 a8, __int64 a9,
-                     __int64 a10, __int64 a11, __int64 a12);
 __int64 nvidia_c97d0(__int64 a1, __int64 a2, _BYTE* a3, _BYTE* a4);
 __int64 nvidia_c9be0(__int64 a1, __int64 a2, _DWORD* a3, _DWORD* a4);
 __int64 nvidia_c9fe0(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4, char a5);
@@ -1910,20 +1907,6 @@ void __attribute__((noreturn)) nvidia_c91c0(__int64 a1)
   NgxRoutine_430(v1[6], v1[4] & 0xFFFFFFFFFFFFFFFELL);
   _Unwind_Resume_plt(a1);
   __udf(0);
-}
-
-__int64 nvidia_c9770(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
-                     __int64 a6, __int64 a7, __int64 a8, __int64 a9,
-                     __int64 a10, __int64 a11, __int64 a12)
-{
-  __int64 v13;
-
-  __cxa_guard_abort_plt(&NgxData_2b89de8);
-  if ((a10 & 1) != 0) {
-    NgxRoutine_430(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
-  }
-  v13 = _Unwind_Resume_plt(a1);
-  return nvidia_c97d0_alt1(v13);
 }
 
 __int64 nvidia_c97d0(__int64 a1, __int64 a2, _BYTE* a3, _BYTE* a4)
