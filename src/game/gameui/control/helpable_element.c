@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 FloatingHelp_18ae5e0(__int64, float*);
-__int64 GameRoutine_18a59b0(__int64, char*);
+__int64 GameHr_18a59b0(__int64, char*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_21f1e08;
@@ -401,7 +401,7 @@ __int64 HelpableElement_18b3070(__int64 a1, __int64* a2)
         else {
           v6 = (char*)(a1 + 1049);
         }
-        result = GameRoutine_18a59b0(result, v6);
+        result = GameHr_18a59b0(result, v6);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

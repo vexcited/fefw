@@ -6,7 +6,7 @@ __int64 Element_18850d0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
-__n128 GameRoutine_156d490(_QWORD, long double);
+__n128 GameHr_156d490(_QWORD, long double);
 extern __int64 (*GameData_20c9c00[])();
 extern __int64 (*GameData_20c9c40[])();
 extern __int64 (*GameData_20c9df8[])();
@@ -28,7 +28,7 @@ __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-const char* GameRoutine_156d490_alt1(__int64*) __asm__("GameRoutine_156d490");
+const char* GameRoutine_156d490_alt1(__int64*) __asm__("GameHr_156d490");
 
 __attribute__((swiftcall)) void KeyArrow_1796880(PSEUDO_X8 x8_, __int64 a1,
                                                  __int64 a2)

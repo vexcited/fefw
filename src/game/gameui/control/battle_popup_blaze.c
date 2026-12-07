@@ -32,9 +32,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
                                                  _QWORD, double, float);
-__int64 GameRoutine_18be910(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18c9f10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576740(_QWORD, _QWORD);
+__int64 GameHr_18be910(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_18c9f10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, double);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 LayoutAccessor_15635a0(_QWORD, _QWORD, _QWORD);
@@ -52,7 +52,7 @@ extern __int64 (*BattlePopupBlaze_18c2e50_ptr[])();
 extern __int64 (*GameData_2107a58[])();
 extern __int64* GameData_212d1e0[2];
 extern __int64 GameData_2131678;
-void GameRoutine_18bea40();
+void game_gameui_control_18bea40();
 __attribute__((swiftcall)) void
 BattlePopupBlaze_18c10b0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
 __attribute__((swiftcall)) void
@@ -97,8 +97,8 @@ __attribute__((swiftcall)) void game_templates_14a4be0(PSEUDO_X8, _QWORD,
                                                        _QWORD, _QWORD, _QWORD);
 __int64* Manager_bc6460(_QWORD*, __int64, char);
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_14a1840(__int64*);
-__int64 GameRoutine_15614b0(__int64 result);
+__int64 GameHr_14a1840(__int64*);
+__int64 ui_15614b0(__int64 result);
 __int64 GameRoutine_1627860(__int64 result);
 __int64 GameRoutine_18c25b0(__int64 result);
 __int64 GameRoutine_f2f380(__int64 result);
@@ -119,7 +119,7 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64 GameData_224b668;
 extern char GameData_1a9f09e;
 void GameRoutine_18c9f10_alt1(__int64, char, int, int,
-                              char) __asm__("GameRoutine_18c9f10");
+                              char) __asm__("game_18c9f10");
 void BattlePopupBlaze_18c1660(__int64 a1, long double a2, long double a3);
 __attribute__((swiftcall)) void
 
@@ -142,7 +142,7 @@ BattlePopupBlaze_18c10b0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
   v8[1] = 0;
   v8[2] = 0;
   *v8 = GameData_2107a58;
-  GameRoutine_18be910(v8 + 4, a1, a2, a3);
+  GameHr_18be910(v8 + 4, a1, a2, a3);
   *((_DWORD*)v10 + 77) = 0;
   *((_BYTE*)v10 + 312) = 0;
   v10[4] = game_gameui_control_BattlePopupBlaze_vtable;
@@ -237,7 +237,7 @@ BattlePopupBlaze_18c10b0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
   if (a2 != 0) {
     result = Pane_58fac0(*(_QWORD*)(a2 + 24), "InfoTextMargin");
     if (result != 0 ||
-        (result = GameRoutine_576740(a1, "InfoTextMargin")) != 0) {
+        (result = GameHr_576740(a1, "InfoTextMargin")) != 0) {
       *((_DWORD*)v10 + 93) = *(_DWORD*)(result + *(unsigned int*)(result + 4));
     }
   }
@@ -324,7 +324,7 @@ __attribute__((swiftcall)) void BattlePopupBlaze_18c12f0(PSEUDO_X8 x8_,
   v7[37] = 0;
   *((_WORD*)v7 + 152) = 0;
   *((_DWORD*)v7 + 68) = v14;
-  ((void (*)(_QWORD*))GameRoutine_18bea40)(v8);
+  ((void (*)(_QWORD*))game_gameui_control_18bea40)(v8);
   *((_DWORD*)v7 + 77) = 0;
   *((_BYTE*)v7 + 312) = 0;
   *v8 = game_gameui_control_BattlePopupBlaze_vtable;
@@ -1180,10 +1180,10 @@ void BattlePopupBlaze_18c1660(__int64 a1, long double a2, long double a3)
           GameRoutine_f2f380((__int64)&v107_.v107),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-          GameRoutine_15614b0(a1 + 80),
+          ui_15614b0(a1 + 80),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-          GameRoutine_14a1840((__int64*)(a1 + 304)),
+          GameHr_14a1840((__int64*)(a1 + 304)),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           {
@@ -1549,10 +1549,10 @@ void BattlePopupBlaze_18c1660(__int64 a1, long double a2, long double a3)
             v57 = COERCE_AS(__typeof__(v57),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      GameRoutine_15614b0(a1 + 80),
+      ui_15614b0(a1 + 80),
           v57 = COERCE_AS(__typeof__(v57),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      GameRoutine_14a1840((__int64*)(a1 + 304)),
+      GameHr_14a1840((__int64*)(a1 + 304)),
           v57 = COERCE_AS(__typeof__(v57),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       {
@@ -1702,7 +1702,7 @@ __int64 BattlePopupBlaze_18c2620(__int64 a1, long double a2)
       }
     }
     else {
-      GameRoutine_18c9f10(
+      game_18c9f10(
           v4, *(unsigned __int8*)(a1 + 280), *(unsigned int*)(a1 + 328),
           *(unsigned int*)(a1 + 332), *(unsigned __int8*)(a1 + 345));
     }

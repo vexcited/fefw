@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18a7690(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_18a7690(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -167,7 +167,7 @@ MenuItemMorphSkill_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
                       0x3FF0 |
                   1;
             }
-            result = GameRoutine_18a7690(v4, &v16, *(_QWORD*)(v10 + 24), 0);
+            result = GameHr_18a7690(v4, &v16, *(_QWORD*)(v10 + 24), 0);
             a3 = v7;
           }
         }

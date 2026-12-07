@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_145f5d0(_QWORD* result, _QWORD*);
-__int64* GameRoutine_15a2880(__int64* result, __int64*, __int64*, __int64*);
+__int64* GameHr_15a2880(__int64* result, __int64*, __int64*, __int64*);
 __int64 game_gameui_15dfa40(__int64, __int64, char, __int64, char);
 __int64 game_gameui_UnitUtil_GetPrevDefault(__int64, _QWORD*, char);
 bool game_gameui_15a2a40(__int64*, __int64*);
@@ -168,10 +168,10 @@ LABEL_2:
       break;
     }
     if (v9 == 4) {
-      return (__int64)GameRoutine_15a2880(v8, v8 + 1, v8 + 2, a2 - 1);
+      return (__int64)GameHr_15a2880(v8, v8 + 1, v8 + 2, a2 - 1);
     }
     if (v9 == 5) {
-      result = (__int64)GameRoutine_15a2880(v8, v8 + 1, v8 + 2, v8 + 3);
+      result = (__int64)GameHr_15a2880(v8, v8 + 1, v8 + 2, v8 + 3);
       v75 = *(a2 - 1);
       v76 = v8[3];
       if (*(unsigned __int16*)(v75 + 16) +

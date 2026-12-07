@@ -7,10 +7,10 @@ __int64 BattleInfo_7905d0(__int64, __int64, int);
 __int64 Element_1885f00(__int64 result, __int64);
 __int64 FloatingHelp_18acc00(__int64, _QWORD*);
 __int64 FloatingHelp_18aed20(__int64 result, __int64);
-__int64 GameRoutine_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
+__int64 GameHr_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
                             char, __int64, char, char, char);
-__int64 GameRoutine_790080(__int64);
-__int64 GameRoutine_7992e0(__int64);
+__int64 GameHr_790080(__int64);
+__int64 GameHr_7992e0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_LockMutex(__int64);
@@ -145,15 +145,15 @@ void game_gameui_158e7e0(__int64 a1, unsigned int* a2, __int64 a3, char a4)
   else {
     v20 = v16;
   }
-  GameRoutine_790080((__int64)v41);
+  GameHr_790080((__int64)v41);
   if ((a4 & 1) != 0) {
     BattleInfo_7905d0((__int64)v41, a3, -1);
     v22 = *(_QWORD*)(*(_QWORD*)(*v9 + 64) + 8LL * (*a2 & 0xFFF));
     if (HIBYTE(v49) != 0) {
-      GameRoutine_7992e0((__int64)v42);
-      GameRoutine_7992e0((__int64)v45);
-      GameRoutine_7992e0((__int64)v46);
-      GameRoutine_7992e0((__int64)v47);
+      GameHr_7992e0((__int64)v42);
+      GameHr_7992e0((__int64)v45);
+      GameHr_7992e0((__int64)v46);
+      GameHr_7992e0((__int64)v47);
       v48 = 0;
       v49 = 0;
       v50[0] = 0;
@@ -227,7 +227,7 @@ void game_gameui_158e7e0(__int64 a1, unsigned int* a2, __int64 a3, char a4)
   v37[5] = &f_.v56;
   v37[6] = a2;
   v37[7] = &v57;
-  GameRoutine_1586d80(a1, v33, v33 + 6, (__int64)f_.v39, 0, 0, 0, 0, 0, v35,
+  GameHr_1586d80(a1, v33, v33 + 6, (__int64)f_.v39, 0, 0, 0, 0, 0, v35,
                       v36);
   (*(void (**)(_QWORD*))(*v37 + 40LL))(v37);
   v38 = 128;

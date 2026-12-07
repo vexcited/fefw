@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18a6430(__int64, char*, char*, __int64);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_18a6430(__int64, char*, char*, __int64);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -37,7 +37,7 @@ __int64 IconGimmick_18cae30(__int64* a1, unsigned int a2)
         else {
           v6 = GameData_2108d90[a2];
         }
-        GameRoutine_136a920(ui_Manager_instance_ + 1264, v5, 0, 7, v6);
+        Manager_136a920(ui_Manager_instance_ + 1264, v5, 0, 7, v6);
       }
     }
   }
@@ -133,7 +133,7 @@ __int64 IconGimmick_18cb040(__int64 result, __int64* a2)
         else {
           v13 = 0;
         }
-        result = GameRoutine_18a6430(v6, v9, v10, v13);
+        result = GameHr_18a6430(v6, v9, v10, v13);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-void GameRoutine_157e0f0(__int64*, __int64, const char*);
+void GameHr_157e0f0(__int64*, __int64, const char*);
 void game_gameui_157e310(__int64* a1, unsigned __int8 a2);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_15a0060(__int64 result, _DWORD*);
@@ -46,7 +46,7 @@ void game_gameui_157e310(__int64* a1, unsigned __int8 a2)
   v2 = "MID_Menu_Detail";
   v3 = "MID_Sys_Remaining";
 LABEL_6:
-  GameRoutine_157e0f0(a1, (__int64)v2, v3);
+  GameHr_157e0f0(a1, (__int64)v2, v3);
 }
 
 unsigned __int64 game_gameui_1581fc0(__int64 a1, __int64 a2, _QWORD* a3)

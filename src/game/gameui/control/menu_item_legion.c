@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Element_1885bc0(__int64, __int64*);
-__int64 GameRoutine_18855c0(__int64 result, _QWORD*);
+__int64 ui_control_18855c0(__int64 result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64
@@ -13,7 +13,7 @@ MenuItemLegion_1897d20_alt1(__int64 result,
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 MenuItem_188afa0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MenuItem_188b0e0(_QWORD, _QWORD, _QWORD);
-__n128 GameRoutine_1897520(__int64);
+__n128 game_gameui_control_1897520(__int64);
 extern __int64 (*GameData_2102220[])();
 extern __int64 (*GameData_2102290[])();
 extern __int64 (*GameData_2102488[])();
@@ -31,7 +31,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_18855c0");
+void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
 void MenuItemLegion_1897d20(__int64 a1, _QWORD** a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -43,14 +43,14 @@ __int64 MenuItemLegionName_1896cc0(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-bool GameRoutine_15def40(_DWORD*, int*, __int64);
+bool GameHr_15def40(_DWORD*, int*, __int64);
 extern _UNKNOWN GameData_1b47d74;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212c998[148];
 extern __int64* GameData_212d890[2];
 void AsyncLoadThumbImage_1899ba0(__int64);
-void GameRoutine_157f4e0(__int64*, __int64, __int64);
-void GameRoutine_1896ee0();
+void Util_157f4e0(__int64*, __int64, __int64);
+void MenuItemLegionName_1896ee0();
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 __int64 MenuItemLegion_1897960(__int64 a1);
 __attribute__((swiftcall)) void
@@ -76,7 +76,7 @@ MenuItemLegion_18977d0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
   *((_BYTE*)v10 + 1120) = 0;
   v10[3] = game_gameui_control_MenuItemLegion_vtable;
   v10[12] = GameData_2102220;
-  GameRoutine_1897520(v9);
+  game_gameui_control_1897520(v9);
   *a4 = v9;
   a4[1] = (__int64)v10;
   v10[3] =
@@ -106,7 +106,7 @@ __attribute__((swiftcall)) void MenuItemLegion_1897890(PSEUDO_X8 x8_,
   *((_BYTE*)v8 + 1120) = 0;
   v8[3] = game_gameui_control_MenuItemLegion_vtable;
   v8[12] = GameData_2102220;
-  GameRoutine_1897520(v7);
+  game_gameui_control_1897520(v7);
   *a3 = v7;
   a3[1] = (__int64)v8;
   v8[3] = game_gameui_control_MenuItemLegion_Destroy_MenuItemLegion_1898480_ptr;
@@ -149,7 +149,7 @@ __int64 MenuItemLegion_1897960(__int64 a1)
 
   v1 = *(_QWORD*)(a1 + 1064);
   if (v1 == 0 || *(_BYTE*)(v1 + 1944) == 0) {
-    ((void (*)(_QWORD))GameRoutine_1896ee0)(*(_QWORD*)(a1 + 1080));
+    ((void (*)(_QWORD))MenuItemLegionName_1896ee0)(*(_QWORD*)(a1 + 1080));
     MenuItemLegionGambit_1897250(*(_QWORD*)(a1 + 1088));
     result =
         ui_LayoutAccessor_SetPaneVisible(a1 + 88, (__int64)"L_GambitRange", 0);
@@ -213,7 +213,7 @@ LABEL_16:
           v18 = *(_QWORD*)(v13 + 24);
           v29 = 0;
           v25 = 0;
-          GameRoutine_15def40(&v29, &v25, v18);
+          GameHr_15def40(&v29, &v25, v18);
           v19 = v25;
           if (*(_BYTE*)(v13 + 32) == 1) {
             v20 = v25 >= 1 && *(_QWORD*)(*(_QWORD*)(v13 + 24) + 408LL) == 0;
@@ -263,7 +263,7 @@ LABEL_16:
   }
   if (v23 != 0 && v24 != nullptr) {
     LayoutAccessor_155e830((__int64)v24, 1);
-    GameRoutine_157f4e0(v24, *(_QWORD*)(a1 + 1064),
+    Util_157f4e0(v24, *(_QWORD*)(a1 + 1064),
                         *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                                    8LL * (v11 & 0xFFF)));
   }

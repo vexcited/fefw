@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_657a50(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_gameui_DelayImageLoader_vtable[])();
@@ -11,10 +11,10 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 DelayImageLoader_Destructor(_QWORD* a1);
 __int64 DelayImageLoader_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "DelayImageLoader_DeletingDestructor");
-__int64 GameRoutine_19a35b0(__int64, __int64);
+__int64 GameHr_19a35b0(__int64, __int64);
 __int64 GameRoutine_19a3910(_QWORD, _QWORD);
-__int64 GameRoutine_5fc1f0(_QWORD);
-__int64 GameRoutine_636000(_QWORD, unsigned __int64);
+__int64 GameHr_5fc1f0(_QWORD);
+__int64 GameHr_636000(_QWORD, unsigned __int64);
 __int64 Pane_58f8a0(_QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -43,7 +43,7 @@ __int64 DelayImageLoader_19a3910(__int64 a1, int a2);
 __attribute__((swiftcall)) void DelayImageLoader_19a3b20(PSEUDO_X8 x8_,
                                                          __int64 result);
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void DelayImageLoader_DeletingDestructor(_QWORD* a1);
@@ -64,7 +64,7 @@ __int64 DelayImageLoader_Destructor(_QWORD* a1)
   v3 = a1[2];
   a1[1] = game_gameui_ImageLoader_vtable;
   if (v3 != 0) {
-    result = GameRoutine_634d80(*(_QWORD*)(v3 + 8), v3);
+    result = GameHr_634d80(*(_QWORD*)(v3 + 8), v3);
     a1[2] = 0;
   }
   return result;
@@ -129,7 +129,7 @@ __int64 DelayImageLoader_19a37d0(__int64 a1, __int64 a2, unsigned int a3)
       if (v13 != 0) {
         v14 = *(int*)(a1 + 56);
         *(_QWORD*)(a1 + 32) =
-            *(_QWORD*)(**(_QWORD**)(GameRoutine_5fc1f0(*(_QWORD*)(v13 + 592)) +
+            *(_QWORD*)(**(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(v13 + 592)) +
                                     40) +
                        144LL);
         v15 = Pane_58f8a0(v12);
@@ -148,7 +148,7 @@ __int64 DelayImageLoader_19a37d0(__int64 a1, __int64 a2, unsigned int a3)
       }
       *(_QWORD*)(a1 + 64) = 0;
     }
-    if ((GameRoutine_19a35b0(a1 + 8, a2) & 1) != 0) {
+    if ((GameHr_19a35b0(a1 + 8, a2) & 1) != 0) {
       *(_QWORD*)(a1 + 64) = GameRoutine_19a3910(a1, a3);
       return 1;
     }
@@ -362,14 +362,14 @@ __int64 DelayImageLoader_19a3bf0(__int64 result)
     v2 = *(_QWORD*)(v1 + 16);
     if (v2 != 0) {
       v3 = result;
-      result = GameRoutine_636000(*(_QWORD*)(v2 + 8), v2);
+      result = GameHr_636000(*(_QWORD*)(v2 + 8), v2);
       v4 = *(_QWORD*)(v3 + 152);
       v5 = *(_QWORD*)(v4 + 16);
       v6 = *(_QWORD*)(v4 + 48);
       if (v5 != 0 && v6 != 0) {
         v8 = *(int*)(v4 + 56);
         *(_QWORD*)(v4 + 32) =
-            *(_QWORD*)(**(_QWORD**)(GameRoutine_5fc1f0(*(_QWORD*)(v5 + 592)) +
+            *(_QWORD*)(**(_QWORD**)(GameHr_5fc1f0(*(_QWORD*)(v5 + 592)) +
                                     40) +
                        144LL);
         result = Pane_58f8a0(v6);

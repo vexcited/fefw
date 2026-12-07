@@ -4,8 +4,8 @@
 
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1842b90(_QWORD, _QWORD);
-__int64 GameRoutine_8ca0c0(_QWORD, _QWORD);
+__int64 GameHr_1842b90(_QWORD, _QWORD);
+__int64 GameHr_8ca0c0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 __n128 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
@@ -18,8 +18,8 @@ __int64 BattleInfoReliance_18b5f90_alt1(
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameReliance_8e17a0_alt1(_QWORD*, __int64,
                                  __int64) __asm__("GameReliance_8e17a0");
-__int64 GameRoutine_1842b90_alt1(__int64, int) __asm__("GameRoutine_1842b90");
-__int64 GameRoutine_8ca0c0_alt1(__int64, __int64) __asm__("GameRoutine_8ca0c0");
+__int64 GameRoutine_1842b90_alt1(__int64, int) __asm__("GameHr_1842b90");
+__int64 GameRoutine_8ca0c0_alt1(__int64, __int64) __asm__("GameHr_8ca0c0");
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");

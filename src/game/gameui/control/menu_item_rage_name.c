@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18863e0(__int64, _QWORD*, char);
-__int64 GameRoutine_188bf10(__int64, __int64);
-__int64 GameRoutine_189a700(__int64);
+__int64 Element_18863e0(__int64, _QWORD*, char);
+__int64 MenuItem_188bf10(__int64, __int64);
+__int64 MenuItemSkill_189a700(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__int64* GameRoutine_1899480(__int64, unsigned int, char, char);
+__int64* MenuItemSkill_1899480(__int64, unsigned int, char, char);
 __int64 MenuItemRageName_18a0790(__int64 a1);
-__int64 GameRoutine_18ab7b0(_QWORD, unsigned int*, __int64, __int64, char);
+__int64 GameHr_18ab7b0(_QWORD, unsigned int*, __int64, __int64, char);
 extern _UNKNOWN* GameData_212c8a8;
 extern __int64* GameData_212c880[5];
 extern __int64 GameData_212d8b0[3];
@@ -31,17 +31,17 @@ __int64 MenuItemRageName_18a0790(__int64 a1)
       v3 = *(_QWORD*)(a1 + 8);
       v4 = result;
       if (v3 != 0) {
-        GameRoutine_1899480(v3, 1u, 0, 0);
+        MenuItemSkill_1899480(v3, 1u, 0, 0);
         *(_BYTE*)(v3 + 1072) = 6;
-        GameRoutine_189a700(v3);
-        GameRoutine_188bf10(v3, (__int64)"MID_Sys_Empty");
+        MenuItemSkill_189a700(v3);
+        MenuItem_188bf10(v3, (__int64)"MID_Sys_Empty");
         v5 = *(_QWORD*)(v3 + 1032);
         if (v5 != 0) {
           *(_BYTE*)(v5 + 88) |= 1u;
         }
         v6[0] = "NumNone";
         v6[1] = 7;
-        result = GameRoutine_18863e0(v3, v6, 1);
+        result = Element_18863e0(v3, v6, 1);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -116,7 +116,7 @@ MenuItemRageName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
               }
             LABEL_14:
               if ((*v15 & 0xFFF) != 0) {
-                result = GameRoutine_18ab7b0(v5, ((unsigned int*)(v15)), v10,
+                result = GameHr_18ab7b0(v5, ((unsigned int*)(v15)), v10,
                                              0, 0);
                 a3 = v8;
               }

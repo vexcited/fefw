@@ -17,13 +17,13 @@ _QWORD* Element_1886290(__int64, const char**);
 __attribute__((swiftcall)) void game_1603b10(PSEUDO_X8,
                                              unsigned __int64 result);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
-__int64 GameRoutine_156ddc0(unsigned int, __int64);
+__int64 GameHr_156ddc0(unsigned int, __int64);
 extern _UNKNOWN* GameData_2130ea8;
 extern _UNKNOWN GameData_22416d8;
 extern __int64 GameData_22416d0;
 int __cxa_guard_acquire(__int64);
 unsigned __int64 strlen(const char*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void KeyIcon_17aa380(__int64 a1, const char* a2, unsigned int a3);
@@ -112,14 +112,14 @@ void KeyIcon_17aa380(__int64 a1, const char* a2, unsigned int a3)
     if (v6 != nullptr) {
     LABEL_10:
       if ((*(_BYTE*)(a1 + 1040) & 1) == 0) {
-        a3 = GameRoutine_156ddc0(*(_DWORD*)(a1 + 1036), a3);
+        a3 = GameHr_156ddc0(*(_DWORD*)(a1 + 1036), a3);
       }
       if (a3 != 36) {
         game_1603b10((void*)((__int64)v10_.v10), a3);
         v8 = ((__int64)v10_.v10[0] & 1) != 0
                  ? v10_.v11
                  : (const char**)((char*)v10_.v10 + 1);
-        GameRoutine_156c5d0((__int64)v5, (__int64)v8, 0);
+        game_156c5d0((__int64)v5, (__int64)v8, 0);
         if (((__int64)v10_.v10[0] & 1) != 0 && v10_.v11 != nullptr) {
           v9 = 128;
           if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

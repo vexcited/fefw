@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18a9f60(_QWORD, _QWORD);
+__int64 GameHr_18a9f60(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 StatusTotal_19acc40(_QWORD* a1);
@@ -11,8 +11,8 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 GameRoutine_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576600(_QWORD);
+__int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
@@ -40,9 +40,9 @@ __attribute__((swiftcall)) void StatusTotal_19ac7b0(PSEUDO_X8 x8_, __int64 a1,
 __int64 StatusTotal_19ac9e0(__int64 a1, int a2, int a3, int a4,
                             unsigned __int8 a5, int a6);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
-                                 __int64) __asm__("GameRoutine_18b26a0");
+                                 __int64) __asm__("GameHr_18b26a0");
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -316,7 +316,7 @@ __int64 StatusTotal_19acd60(__int64 a1, __int64* a2)
       v5 = result;
       result = *a2;
       if (*a2 != 0) {
-        result = GameRoutine_18a9f60(result, *(unsigned int*)(a1 + 1076));
+        result = GameHr_18a9f60(result, *(unsigned int*)(a1 + 1076));
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

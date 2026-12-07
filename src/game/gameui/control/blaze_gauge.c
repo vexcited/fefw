@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18aa140(__int64, __int64);
+__int64 game_gameui_control_18aa140(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 bool BlazeGauge_18ca480(_QWORD* a1);
@@ -75,7 +75,7 @@ __int64 BlazeGauge_18ca5c0(__int64 result, __int64* a2)
         v4 = result;
         result = *a2;
         if (*a2 != 0) {
-          result = GameRoutine_18aa140(result, *(_QWORD*)(v2 + 1080));
+          result = game_gameui_control_18aa140(result, *(_QWORD*)(v2 + 1080));
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_15abc70(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_18b3e30(void);
-__int64 GameRoutine_576740(_QWORD, _QWORD);
+__int64 GameHr_18b3e30(void);
+__int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 Pane_58dee0(_QWORD, _QWORD);
 __int64 Pane_58df60(_QWORD, _QWORD);
@@ -43,9 +43,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 const char* GameRoutine_18b3e30_alt1(__int64,
-                                     __int64) __asm__("GameRoutine_18b3e30");
+                                     __int64) __asm__("GameHr_18b3e30");
 const char* GameRoutine_576740_alt1(__int64,
-                                    const char*) __asm__("GameRoutine_576740");
+                                    const char*) __asm__("GameHr_576740");
 const char* Pane_58fac0_alt1(__int64, const char*) __asm__("Pane_58fac0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn))
@@ -57,7 +57,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void ui_ILayoutControl_UpdatePath_alt1(__int64) __asm__(
     "ui_ILayoutControl_UpdatePath");
 const char* GameRoutine_18b3e30_alt2(__int64, __int64, __int64,
-                                     __int64) __asm__("GameRoutine_18b3e30");
+                                     __int64) __asm__("GameHr_18b3e30");
 __attribute__((swiftcall)) void
 BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
 __attribute__((swiftcall)) void

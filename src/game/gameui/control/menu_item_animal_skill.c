@@ -2,30 +2,30 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_18863e0(__int64, _QWORD*, char);
-__int64 GameRoutine_188bf10(__int64, __int64);
-__int64 GameRoutine_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_189a700(_QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 Element_18863e0(__int64, _QWORD*, char);
+__int64 MenuItem_188bf10(__int64, __int64);
+__int64 MenuItemSkill_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MenuItemSkill_189a700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 MenuItemAnimalSkill_1893870(_QWORD* a1);
-__int64 GameRoutine_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
-__int64 GameRoutine_932360(_QWORD, _QWORD);
-__int64 GameRoutine_932460(_QWORD, _QWORD);
+__int64 GameHr_932360(_QWORD, _QWORD);
+__int64 GameHr_932460(_QWORD, _QWORD);
 extern __int64 GameData_21f1e08;
 extern __int64 GameData_21f4018[];
 extern __int64 GameData_21f4228;
 __attribute__((swiftcall)) void
 MenuItemAnimalSkill_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2);
 _DWORD* GameRoutine_932460_alt1(unsigned __int8*,
-                                __int64*) __asm__("GameRoutine_932460");
+                                __int64*) __asm__("GameHr_932460");
 __int64 GameRoutine_18a7ae0_alt1(__int64, unsigned int*, __int64, char, int,
                                  const char*,
-                                 char) __asm__("GameRoutine_18a7ae0");
+                                 char) __asm__("game_gameui_control_18a7ae0");
 __int64 GameRoutine_932360_alt1(unsigned __int8*,
-                                __int64*) __asm__("GameRoutine_932360");
+                                __int64*) __asm__("GameHr_932360");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -51,17 +51,17 @@ __int64 MenuItemAnimalSkill_1893870(_QWORD* a1)
         }
         *(_DWORD*)(v3 + 1076) = 0;
         *(_QWORD*)(v3 + 1096) = a1[3];
-        GameRoutine_1899480(v3, 1, 0, 0);
-        GameRoutine_189a700(v3);
-        GameRoutine_188bf10(v3, (__int64)"MID_Sys_Empty");
+        MenuItemSkill_1899480(v3, 1, 0, 0);
+        MenuItemSkill_189a700(v3);
+        MenuItem_188bf10(v3, (__int64)"MID_Sys_Empty");
         v5 = *(_QWORD*)(v3 + 1032);
         if (v5 != 0) {
           *(_BYTE*)(v5 + 88) |= 1u;
         }
         v6[0] = "NumNone";
         v6[1] = 7;
-        GameRoutine_18863e0(v3, v6, 1);
-        result = GameRoutine_1562cf0(v3 + 88, "RelianceOff");
+        Element_18863e0(v3, v6, 1);
+        result = LayoutAccessor_1562cf0(v3 + 88, "RelianceOff");
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

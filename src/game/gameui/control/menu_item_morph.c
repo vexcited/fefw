@@ -3,17 +3,17 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
-_QWORD* GameRoutine_18bb1d0(__int64);
-_QWORD* GameRoutine_18bb8b0(_QWORD*);
+_QWORD* MenuItemMorphName_18bb1d0(__int64);
+_QWORD* MenuItemMorphSkill_18bb8b0(_QWORD*);
 __int64 Alignment_56b600(_QWORD);
 __int64 AsyncLoadThumbImage_189a3a0(_QWORD*, __int64);
 __int64 Element_1885bc0(__int64, __int64*);
 __int64 Element_18863e0(__int64, _QWORD*, char);
 __int64 Element_1888840(__int64);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18855c0(__int64 result, _QWORD*);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 ui_control_18855c0(__int64 result, _QWORD*);
 __int64 GameRoutine_18bc9c0(__int64, _DWORD*);
-__int64 GameRoutine_6ed030(_QWORD);
+__int64 GameHr_6ed030(_QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_Unit_GetJob(_QWORD);
 __int64 game_gameui_Util_GetMorphRage(_QWORD, _QWORD);
@@ -43,7 +43,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_18855c0");
+void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
 void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -52,7 +52,7 @@ LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
 __int64 MenuItemMorphRage_18bbd50(__int64);
 extern __int64 (*ui_Event_vtable[])();
-void GameRoutine_157f4e0(__int64*, __int64, __int64);
+void Util_157f4e0(__int64*, __int64, __int64);
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 __int64 MenuItemMorph_18bc9c0(__int64 a1, _DWORD* a2);
 void Element_1888840_alt1(__int64) __asm__("Element_1888840");
@@ -89,7 +89,7 @@ __int64 MenuItemMorph_18bc7d0(__int64 a1, __int64 a2)
   if (a2 == 0) {
     v24 = *(_QWORD**)(a1 + 1088);
   LABEL_26:
-    GameRoutine_18bb8b0(v24);
+    MenuItemMorphSkill_18bb8b0(v24);
     goto LABEL_27;
   }
   v4 = *(_QWORD*)(a1 + 1064);
@@ -145,10 +145,10 @@ __int64 MenuItemMorph_18bc7d0(__int64 a1, __int64 a2)
         GameRoutine_1899480(v16[1], 1u, 0, 0);
         *(_QWORD*)(v19 + 1096) = v16[3];
         AsyncLoadThumbImage_189a3a0((_QWORD*)v19, v16[4]);
-        v21 = GameRoutine_6ed030(v16[4]);
+        v21 = GameHr_6ed030(v16[4]);
         v22 = *(_QWORD*)(v19 + 1032);
         if (v22 != 0) {
-          GameRoutine_156c5d0(v22, v21, 0);
+          game_156c5d0(v22, v21, 0);
           v23 = *(_QWORD*)(v19 + 1032);
           if (v23 != 0) {
             *(_BYTE*)(v23 + 88) |= 1u;
@@ -167,7 +167,7 @@ __int64 MenuItemMorph_18bc7d0(__int64 a1, __int64 a2)
     }
   }
 LABEL_27:
-  GameRoutine_18bb8b0(*(_QWORD**)(a1 + 1096));
+  MenuItemMorphSkill_18bb8b0(*(_QWORD**)(a1 + 1096));
   return LayoutAccessor_1562cf0(a1 + 88, "DragonInfo_Attack00");
 }
 
@@ -339,7 +339,7 @@ __int64 MenuItemMorph_18bc9c0(__int64 a1, _DWORD* a2)
       if (v24 != 0) {
         v26 = v24;
         if (v35_.v35 != nullptr) {
-          GameRoutine_157f4e0(v35_.v35, v25, v23),
+          Util_157f4e0(v35_.v35, v25, v23),
               v25 = COERCE_AS(__typeof__(v25),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
@@ -408,9 +408,9 @@ __int64 MenuItemMorph_18bccc0(__int64 a1)
     *(_DWORD*)(*(_QWORD*)(a1 + 1080) + 24LL) = 0;
     *(_QWORD*)(*(_QWORD*)(a1 + 1080) + 32LL) = 0;
     *(_QWORD*)(*(_QWORD*)(a1 + 1080) + 40LL) = *(_QWORD*)(a1 + 1064);
-    GameRoutine_18bb1d0(*(_QWORD*)(a1 + 1080));
-    GameRoutine_18bb8b0(*(_QWORD**)(a1 + 1088));
-    GameRoutine_18bb8b0(*(_QWORD**)(a1 + 1096));
+    MenuItemMorphName_18bb1d0(*(_QWORD*)(a1 + 1080));
+    MenuItemMorphSkill_18bb8b0(*(_QWORD**)(a1 + 1088));
+    MenuItemMorphSkill_18bb8b0(*(_QWORD**)(a1 + 1096));
     LayoutAccessor_1562cf0(a1 + 88, "DragonInfo_Attack00");
     v10 = GameData_212c8a8;
     goto LABEL_41;
@@ -444,7 +444,7 @@ __int64 MenuItemMorph_18bccc0(__int64 a1)
     *(_DWORD*)(*(_QWORD*)(a1 + 1080) + 24LL) = 0;
     *(_QWORD*)(*(_QWORD*)(a1 + 1080) + 32LL) = v3;
     *(_QWORD*)(*(_QWORD*)(a1 + 1080) + 40LL) = *(_QWORD*)(a1 + 1064);
-    GameRoutine_18bb1d0(*(_QWORD*)(a1 + 1080));
+    MenuItemMorphName_18bb1d0(*(_QWORD*)(a1 + 1080));
     if (v5 != 0) {
       v21 = *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                        8LL * *(unsigned __int16*)(v4 + 1952));
@@ -520,7 +520,7 @@ LABEL_36:
   *(_DWORD*)(*(_QWORD*)(a1 + 1080) + 24LL) = *v20;
   *(_QWORD*)(*(_QWORD*)(a1 + 1080) + 32LL) = v30;
   *(_QWORD*)(*(_QWORD*)(a1 + 1080) + 40LL) = *(_QWORD*)(a1 + 1064);
-  GameRoutine_18bb1d0(*(_QWORD*)(a1 + 1080));
+  MenuItemMorphName_18bb1d0(*(_QWORD*)(a1 + 1080));
   v26 = a1;
   v21 = v31;
 LABEL_40:

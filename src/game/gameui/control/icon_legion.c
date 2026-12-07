@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1841930(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18aadd0(__int64, _QWORD, char);
-__int64 GameRoutine_18ab160(__int64, _QWORD, char);
+__int64 game_1841930(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_18aadd0(__int64, _QWORD, char);
+__int64 GameHr_18ab160(__int64, _QWORD, char);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -19,8 +19,8 @@ bool IconLegion_19abe40(__int64 a1, __int64 a2);
 bool IconLegion_19ac160(__int64 a1);
 __int64 IconLegion_19ac290(__int64 result, __int64* a2);
 __int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
+__int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -38,9 +38,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __attribute__((swiftcall)) void IconLegion_19abb70(PSEUDO_X8 x8_, __int64 a1,
                                                    __int64 a2, __int64 a3);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
-                                 __int64) __asm__("GameRoutine_18b26a0");
+                                 __int64) __asm__("GameHr_18b26a0");
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -197,7 +197,7 @@ LABEL_4:
   LayoutAccessor_155e830(a1 + 88, 1);
   LayoutAccessor_1562680(a1 + 88, "BgLegion", 1.0);
   LayoutAccessor_1562cf0(a1 + 88, v10);
-  GameRoutine_1841930(
+  game_1841930(
       v6,
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*v8 + 64) +
                             8LL * *(unsigned __int8*)(a2 + 1944)) +
@@ -379,11 +379,11 @@ __int64 IconLegion_19ac290(__int64 result, __int64* a2)
       result = *v4;
       if (*v4 != 0) {
         if (*(_QWORD*)(v2 + 1096) != 0) {
-          result = GameRoutine_18ab160(result, *(_QWORD*)(v2 + 1096),
+          result = GameHr_18ab160(result, *(_QWORD*)(v2 + 1096),
                                        *(unsigned __int8*)(v2 + 1112));
         }
         else {
-          result = GameRoutine_18aadd0(result, *(_QWORD*)(v2 + 1104),
+          result = GameHr_18aadd0(result, *(_QWORD*)(v2 + 1104),
                                        *(unsigned __int8*)(v2 + 1112));
         }
       }

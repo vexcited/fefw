@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
@@ -41,7 +41,7 @@ __int64 ProcScheduleUI_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
   if ((*(_BYTE*)(a1 + 328) & 1) != 0) {
     v4 = *(_QWORD*)(a1 + 344);
     if (v4 != 0) {
@@ -65,7 +65,7 @@ __int64 ProcScheduleUI_Destructor(__int64 a1)
                                     v6);
     }
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
   v8 = *(_QWORD*)(a1 + 264);
   if (v8 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

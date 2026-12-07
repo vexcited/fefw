@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Element_1886290(_QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_18a82e0(__int64, unsigned int, __int64, char);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 GameHr_18a82e0(__int64, unsigned int, __int64, char);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -27,10 +27,10 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4);
 bool BattleInfoStatus_19ad8a0(_QWORD* a1);
 __int64 BattleInfoStatus_19ad9c0(__int64 result, __int64* a2);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1888c80(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
+__int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,9 +55,9 @@ __attribute__((swiftcall)) void
 BattleInfoStatus_19ad260(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
 __int64* BattleInfoStatus_19ad4e0(__int64 a1);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
-                                 __int64) __asm__("GameRoutine_18b26a0");
+                                 __int64) __asm__("GameHr_18b26a0");
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -210,8 +210,8 @@ __int64* BattleInfoStatus_19ad4e0(__int64 a1)
       v9_.v24 = 8;
       v9_.v10 = -65529;
       v9_.v11 = -65528;
-      v8 = GameRoutine_a4dbe0(v7, "MID_Sys_ValueEmpty", 0, v9_.v9);
-      GameRoutine_156c5d0(v3, v8, 0);
+      v8 = task_a4dbe0(v7, "MID_Sys_ValueEmpty", 0, v9_.v9);
+      game_156c5d0(v3, v8, 0);
       return (__int64*)LayoutAccessor_1562cf0(a1 + 88, "Caution_Off");
     }
   }
@@ -290,9 +290,9 @@ __int64* BattleInfoStatus_19ad660(__int64 a1, __int64 a2, int a3, char a4)
         v15_.v30 = 8;
         v15_.v16 = -65529;
         v15_.v17 = -65528;
-        percent = (const char*)GameRoutine_a4dbe0(v11, "MID_Sys_Percent", 0,
+        percent = (const char*)task_a4dbe0(v11, "MID_Sys_Percent", 0,
                                                   v15_.v15);
-        result = (__int64*)GameRoutine_156c910(v9, "%d%s", 2, a3, percent);
+        result = (__int64*)game_156c910(v9, "%d%s", 2, a3, percent);
       }
     }
     if ((a4 & 1) != 0) {
@@ -397,7 +397,7 @@ __int64 BattleInfoStatus_19ad9c0(__int64 result, __int64* a2)
         v3 = result;
         result = *a2;
         if (*a2 != 0) {
-          result = GameRoutine_18a82e0(*a2, *(_BYTE*)(v4 + 1092) != 0 ? 13 : 10,
+          result = GameHr_18a82e0(*a2, *(_BYTE*)(v4 + 1092) != 0 ? 13 : 10,
                                        *(_QWORD*)(v4 + 1080), 0);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),

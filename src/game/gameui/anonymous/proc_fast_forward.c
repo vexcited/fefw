@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155ca60(_QWORD);
-__int64 GameRoutine_155dbf0(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 GameHr_155ca60(_QWORD);
+__int64 GameHr_155dbf0(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
@@ -38,10 +38,10 @@ __int64 ProcFastForward_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 168);
-  GameRoutine_155ca60(a1 + 448);
-  GameRoutine_155ca60(a1 + 272);
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
+  GameHr_155ca60(a1 + 448);
+  GameHr_155ca60(a1 + 272);
+  LayoutAccessor_155e140(a1 + 168);
   v4 = *(_QWORD*)(a1 + 264);
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -75,10 +75,10 @@ __int64 ProcFastForward_Unknown2(__int64 result)
 
   if (*(_DWORD*)(result + 624) != 1) {
     v1 = result;
-    result = GameRoutine_155dbf0(result + 272);
+    result = GameHr_155dbf0(result + 272);
     if ((result & 1) != 0) {
       if (*(_DWORD*)(v1 + 624) == 2) {
-        result = GameRoutine_155e830(v1 + 168, 0);
+        result = LayoutAccessor_155e830(v1 + 168, 0);
       }
       *(_DWORD*)(v1 + 624) = 1;
     }

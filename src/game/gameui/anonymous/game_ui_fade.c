@@ -12,7 +12,7 @@ extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_gameui_anonymous_GameUIFade_vtable[])();
 void __attribute__((noreturn)) GameRoutine_60a310();
 _QWORD* GameUIFade_Destructor(__int64 a1);
-__int64 GameRoutine_15e3a40(__int64 result, char, int, __int64, int);
+__int64 GameHr_15e3a40(__int64 result, char, int, __int64, int);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 extern __int64 GameData_21c6968;
 extern __int64 GameData_2259528;
@@ -190,7 +190,7 @@ __int64 GameUIFade_Unknown2(__int64 result)
           v17 = 1;
           v18 = 1;
         }
-        result = GameRoutine_15e3a40(GameData_21c6968, v17, v14, v16, v18);
+        result = GameHr_15e3a40(GameData_21c6968, v17, v14, v16, v18);
       }
       v19 = *(unsigned __int8**)(v4 + 16);
       if (v19 != nullptr) {

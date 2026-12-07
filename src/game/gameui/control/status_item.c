@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64 AsyncLoadThumbImage_188f620(__int64);
-__int64 GameRoutine_1890220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 StatusNum_1890220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
-__int64 GameRoutine_18a57c0(__int64);
-__int64 GameRoutine_18a82e0(__int64, unsigned int, __int64, char);
-__int64 GameRoutine_18a8b50(__int64, int);
-__int64 GameRoutine_18a8f40(__int64, __int64, char);
-__int64 GameRoutine_18a9940(__int64, unsigned __int8, __int64);
+__int64 GameHr_18a57c0(__int64);
+__int64 GameHr_18a82e0(__int64, unsigned int, __int64, char);
+__int64 game_gameui_control_18a8b50(__int64, int);
+__int64 GameHr_18a8f40(__int64, __int64, char);
+__int64 GameHr_18a9940(__int64, unsigned __int8, __int64);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 LayoutAccessor_15636c0(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
@@ -22,14 +22,14 @@ __int64 StatusItem_188e7e0(__int64 a1);
 __int64 StatusItem_188e890(__int64 a1, __int64* a2);
 __int64 Element_18850d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1888c80(__int64, __int64, __int64);
-__int64 GameRoutine_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
+__int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_188d7a0(_QWORD*);
+__n128 ui_control_188d7a0(_QWORD*);
 extern __int64 (*GameData_2100080[])();
 extern __int64 (*GameData_2100120[])();
 extern __int64 (*GameData_21002f8[])();
@@ -72,27 +72,27 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 bool Util_1579d20(__int64, __int64);
 bool Util_1584ac0(__int64, unsigned __int8**);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 float LayoutAccessor_15638b0(__int64*, const char*, char);
 void AsyncLoadThumbImage_188f320(__int64, unsigned int, char, char,
                                  unsigned __int8);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 StatusItem_188df50(__int64* a1, unsigned int* a2, __int64 a3,
                            __int64 a4);
-__int64 GameRoutine_188d7a0_alt1(_QWORD*) __asm__("GameRoutine_188d7a0");
+__int64 GameRoutine_188d7a0_alt1(_QWORD*) __asm__("ui_control_188d7a0");
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 ui_control_1888c80(__int64, __int64, __int64);
 const char* GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
-                                     __int64) __asm__("GameRoutine_18b26a0");
+                                     __int64) __asm__("GameHr_18b26a0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 
 __attribute__((swiftcall)) void StatusItem_188dba0(PSEUDO_X8 x8_, __int64 a1,
@@ -261,7 +261,7 @@ __attribute__((swiftcall)) void StatusItem_188de10(PSEUDO_X8 x8_, __int64 a1,
   v8[145] = 0;
   *((_DWORD*)v8 + 288) = v13;
   *(_QWORD*)((char*)v8 + 1166) = 0;
-  GameRoutine_188d7a0(v7);
+  ui_control_188d7a0(v7);
   *a3 = v7;
   a3[1] = v8;
   v8[3] = game_gameui_control_StatusItem_Destroy_StatusItem_188ecc0_ptr;
@@ -411,12 +411,12 @@ __int64 StatusItem_188df50(__int64* a1, unsigned int* a2, __int64 a3,
             v46_.v63 = 8;
             v46_.v49 = -65529;
             v46_.v50 = -65528;
-            v19 = GameRoutine_a4dbe0(v18, "MID_Sys_Self", 0, &v46_.v46);
+            v19 = task_a4dbe0(v18, "MID_Sys_Self", 0, &v46_.v46);
             if (v19 != nullptr) {
               v20 = (__int64)v19;
               v21 = ui_LayoutAccessor_FindTextBox(a1 + 11, (__int64)"T_Txt");
               if (v21 != 0) {
-                GameRoutine_156c5d0(v21, v20, 0);
+                game_156c5d0(v21, v20, 0);
               }
             }
             v22 = a1 + 11;
@@ -634,7 +634,7 @@ __int64 StatusItem_188e530(__int64 a1, __int64 a2)
         v17[0] = 1;
         v12 = (v10 / 5 + v11) & ~((v10 / 5 + v11) >> 31);
         v13 = game_Unit_GetParam(a2, v17, 0);
-        GameRoutine_1890220(v8, v12,
+        StatusNum_1890220(v8, v12,
                             (v13 / 5) & (unsigned int)~((v13 / 5) >> 31),
                             0xFFFFFFFFLL, 1, 0, 0xFFFFFFFFLL);
         result =
@@ -754,23 +754,23 @@ __int64 StatusItem_188e890(__int64 a1, __int64* a2)
             else {
               v7 = v6;
             }
-            result = GameRoutine_18a9940(result, v7, *(_QWORD*)(a1 + 1136));
+            result = GameHr_18a9940(result, v7, *(_QWORD*)(a1 + 1136));
           }
           else if (*(_BYTE*)(a1 + 1145) == 1) {
-            result = GameRoutine_18a8f40(result, *(_QWORD*)(a1 + 1136),
+            result = GameHr_18a8f40(result, *(_QWORD*)(a1 + 1136),
                                          *(unsigned __int8*)(a1 + 1144));
           }
           else {
-            result = GameRoutine_18a82e0(result, *(_DWORD*)(a1 + 1128),
+            result = GameHr_18a82e0(result, *(_DWORD*)(a1 + 1128),
                                          *(_QWORD*)(a1 + 1136),
                                          *(unsigned __int8*)(a1 + 1144));
           }
         }
         else if (*(_DWORD*)(a1 + 1128) == 42) {
-          result = GameRoutine_18a57c0(result);
+          result = GameHr_18a57c0(result);
         }
         else {
-          result = GameRoutine_18a8b50(result, *(_DWORD*)(a1 + 1128));
+          result = game_gameui_control_18a8b50(result, *(_DWORD*)(a1 + 1128));
         }
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),

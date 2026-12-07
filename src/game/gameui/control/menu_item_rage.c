@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Element_1885bc0(__int64, __int64*);
-__int64 GameRoutine_18855c0(__int64 result, _QWORD*);
+__int64 ui_control_18855c0(__int64 result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 MenuItemRage_18a1120_alt1(__int64 result,
@@ -16,7 +16,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_18855c0");
+void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
 void MenuItemRage_18a1120(__int64 a1, _QWORD** a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -28,7 +28,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 extern _UNKNOWN* GameData_212c8a8;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212d890[2];
-void GameRoutine_157f4e0(__int64*, __int64, __int64);
+void Util_157f4e0(__int64*, __int64, __int64);
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 __int64 MenuItemRage_18a0d40(__int64* a1);
 
@@ -220,7 +220,7 @@ LABEL_39:
             if (((unsigned __int8)v1 & 1) != 0) {
             LABEL_59:
               LayoutAccessor_155e830((__int64)v26, 1);
-              GameRoutine_157f4e0(
+              Util_157f4e0(
                   v26, a1[133],
                   *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                              8LL * (*(_DWORD*)v8 & 0xFFF)));

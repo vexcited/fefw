@@ -13,7 +13,7 @@ extern _UNKNOWN GameData_1b47d74;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212c998[148];
 __int64 MenuItemLegionName_1896cc0(__int64 a1);
-__int64 GameRoutine_18aadd0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_18aadd0(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21f1e08;
 __attribute__((swiftcall)) void
 MenuItemLegionName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2);
@@ -220,7 +220,7 @@ MenuItemLegionName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
         if (v4 != 0) {
           v9 = *(_QWORD*)(v5 + 24);
           if (v9 != 0) {
-            result = GameRoutine_18aadd0(
+            result = GameHr_18aadd0(
                 v4,
                 *(_QWORD*)(*(_QWORD*)(*GameData_212c998[0] + 64) +
                            8LL * *(unsigned __int8*)(v9 + 1944)),

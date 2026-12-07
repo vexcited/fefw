@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-_DWORD* GameRoutine_157b170(__int64*, __int64, char);
+_DWORD* GameHr_157b170(__int64*, __int64, char);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void game_16051a0(PSEUDO_X8, unsigned int);
-__int64** GameRoutine_171ad80(__int64** result, __int16*, unsigned int);
-__int64** GameRoutine_171afa0(__int64** result, __int16*, unsigned int);
+__int64** GameHr_171ad80(__int64** result, __int16*, unsigned int);
+__int64** GameHr_171afa0(__int64** result, __int16*, unsigned int);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1651990(__int64);
-__int64 GameRoutine_1651740(_QWORD*);
+__int64 GameHr_1651740(_QWORD*);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
@@ -25,7 +25,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_adf880(__int64, char);
+char* GameHr_adf880(__int64, char);
 char* game_util_Format(const char*, ...);
 extern __int64 (*game_gameui_ProcInOutAnim_vtable[])();
 extern __int64 (*game_gameui_ProcWaitAnim_vtable[])();
@@ -42,7 +42,7 @@ extern char* GameData_20aee00[18];
 float LayoutAccessor_15638b0(__int64*, char*, char);
 unsigned __int16* Dir_70d7a0(unsigned __int16* result);
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_60a310();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -53,10 +53,10 @@ void game_gameui_171a220(__int64 a1);
 __int64 game_gameui_173f090(__int64 a1, _QWORD* a2, __int64 a3);
 __int64 game_gameui_173f7c0(__int64 a1, _QWORD* a2, char a3, __int64* a4,
                             __int64* a5, float a6);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void game_gameui_1597230(__int64** a1, char a2);
 void game_gameui_1597490(__int64** a1, char a2);
 void game_gameui_1597700(__int64** a1, char a2);
@@ -70,7 +70,7 @@ _DWORD* game_gameui_157b310(__int64* a1, unsigned __int16* a2, __int64 a3)
   __int64 v8;
 
   if (*a2 != 0) {
-    return GameRoutine_157b170(
+    return GameHr_157b170(
         a1, *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * *a2),
         (*((_BYTE*)a2 + 3) & 8) != 0);
   }
@@ -134,7 +134,7 @@ void game_gameui_1597230(__int64** a1, char a2)
     v3 = "Status";
     *(_BYTE*)(v5 + 88) |= 1u;
   }
-  v6 = GameRoutine_1a09c70(v3);
+  v6 = strlen_plt(v3);
   if (v6 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_42;
   }
@@ -157,7 +157,7 @@ void game_gameui_1597230(__int64** a1, char a2)
   v8 = (char*)&v24_.v24 + 1;
   if (v6 != 0) {
   LABEL_12:
-    GameRoutine_1a0b950((__int64)v8, (__int64)v3, v7);
+    memcpy_plt((__int64)v8, (__int64)v3, v7);
   }
   v8[v7] = 0;
   v10 = v24_.v24;
@@ -200,7 +200,7 @@ void game_gameui_1597230(__int64** a1, char a2)
   v16 = (char*)&v21_.v21 + 1;
   if (v13 != 0) {
   LABEL_27:
-    GameRoutine_1a0b940((__int64)v16, (__int64)v12, v13);
+    memmove_plt((__int64)v16, (__int64)v12, v13);
   }
   strcpy((char*)&v16[v13], "_Check");
   if ((v21_.v21 & 1) != 0) {
@@ -268,7 +268,7 @@ void game_gameui_1597490(__int64** a1, char a2)
     v3 = "Status";
     *(_BYTE*)(v5 + 88) |= 1u;
   }
-  v6 = GameRoutine_1a09c70(v3);
+  v6 = strlen_plt(v3);
   if (v6 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_42;
   }
@@ -291,7 +291,7 @@ void game_gameui_1597490(__int64** a1, char a2)
   v8 = (char*)&v24_.v24 + 1;
   if (v6 != 0) {
   LABEL_12:
-    GameRoutine_1a0b950((__int64)v8, (__int64)v3, v7);
+    memcpy_plt((__int64)v8, (__int64)v3, v7);
   }
   v8[v7] = 0;
   v10 = v24_.v24;
@@ -334,7 +334,7 @@ void game_gameui_1597490(__int64** a1, char a2)
   v16 = (char*)&v21_.v21 + 1;
   if (v13 != 0) {
   LABEL_27:
-    GameRoutine_1a0b940((__int64)v16, (__int64)v12, v13);
+    memmove_plt((__int64)v16, (__int64)v12, v13);
   }
   strcpy((char*)&v16[v13], "_Acceptable");
   if ((v21_.v21 & 1) != 0) {
@@ -402,7 +402,7 @@ void game_gameui_1597700(__int64** a1, char a2)
     v3 = "Status";
     *(_BYTE*)(v5 + 88) |= 1u;
   }
-  v6 = GameRoutine_1a09c70(v3);
+  v6 = strlen_plt(v3);
   if (v6 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_42;
   }
@@ -425,7 +425,7 @@ void game_gameui_1597700(__int64** a1, char a2)
   v8 = (char*)&v24_.v24 + 1;
   if (v6 != 0) {
   LABEL_12:
-    GameRoutine_1a0b950((__int64)v8, (__int64)v3, v7);
+    memcpy_plt((__int64)v8, (__int64)v3, v7);
   }
   v8[v7] = 0;
   v10 = v24_.v24;
@@ -468,7 +468,7 @@ void game_gameui_1597700(__int64** a1, char a2)
   v16 = (char*)&v21_.v21 + 1;
   if (v13 != 0) {
   LABEL_27:
-    GameRoutine_1a0b940((__int64)v16, (__int64)v12, v13);
+    memmove_plt((__int64)v16, (__int64)v12, v13);
   }
   strcpy((char*)&v16[v13], "_New");
   if ((v21_.v21 & 1) != 0) {
@@ -541,13 +541,13 @@ void game_gameui_1597960(__int64** a1, char a2)
   else {
     v10 = 21;
   }
-  GameRoutine_1a0b950((__int64)v13_.v15, (__int64)v7, v8);
+  memcpy_plt((__int64)v13_.v15, (__int64)v7, v8);
   v11 = *a1;
   v13_.v15[v8] = 0;
   v13_.v13[1] = 0;
   v13_.v14 = 0;
   v13_.v13[0] = (unsigned __int8)(2 * v8 + 16);
-  GameRoutine_1a0b950((__int64)v13_.v13 + 1, (__int64)v13_.v15, v8);
+  memcpy_plt((__int64)v13_.v13 + 1, (__int64)v13_.v15, v8);
   *(_QWORD*)((char*)v13_.v13 + v9) = 0x746C75616665445FLL;
   *((_BYTE*)v13_.v13 + v10) = 0;
   LayoutAccessor_1562cf0((__int64)v11, (const char*)v13_.v13 + 1);
@@ -592,7 +592,7 @@ __int64 game_gameui_159a340(__int64 a1, __int64 a2, __int64* a3, int a4,
   *(_DWORD*)(a1 + 64) = a4;
   v12 = game_gmap_SpotMgr_FindSpot(a5);
   if (v12 == nullptr) {
-    v14 = GameRoutine_adf880((__int64)a5, 0);
+    v14 = GameHr_adf880((__int64)a5, 0);
     GameRoutine_60a020((__int64)v6, v14);
     result = GameHr_1651990((__int64)a5);
     goto LABEL_17;
@@ -613,16 +613,16 @@ __int64 game_gameui_159a340(__int64 a1, __int64 a2, __int64* a3, int a4,
     v16 = v12;
     if (*((_BYTE*)v12 + 176) != 1) {
     LABEL_12:
-      v18 = GameRoutine_adf880((__int64)a5, 0);
+      v18 = GameHr_adf880((__int64)a5, 0);
       GameRoutine_60a020((__int64)v6, v18);
-      result = GameRoutine_1651740(v16);
+      result = GameHr_1651740(v16);
       goto LABEL_17;
     }
     goto LABEL_13;
   }
 LABEL_10:
   v16 = v12;
-  v17 = GameRoutine_adf880((__int64)a5, 0);
+  v17 = GameHr_adf880((__int64)a5, 0);
   if (v17 != nullptr && *v17 != 0) {
     goto LABEL_12;
   }
@@ -758,11 +758,11 @@ void game_gameui_171a220(__int64 a1)
                v12)) {
         GameHr_1562680((__int64)v5, "DayNone", 0x1.0000000000000p+0f);
         GameHr_1562680((__int64)v5, "ColorNone", 0x1.0000000000000p+0f);
-        GameRoutine_171afa0(v38, (__int16*)&v35_.v35, 0);
+        GameHr_171afa0(v38, (__int16*)&v35_.v35, 0);
         ProcCalendar_171b110((__int64)v5, 0, 1);
       }
       else {
-        GameRoutine_171ad80(v38, (__int16*)&v35_.v35, 0);
+        GameHr_171ad80(v38, (__int16*)&v35_.v35, 0);
         v13 = (__int16)v7;
         v14 = v8;
         v15 = v10;
@@ -789,7 +789,7 @@ void game_gameui_171a220(__int64 a1)
         if (v18 != nullptr) {
           v19 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Day");
           if (v19 != 0) {
-            GameRoutine_156c5d0(v19, (__int64)v18, 0);
+            game_156c5d0(v19, (__int64)v18, 0);
           }
         }
         if ((v32_.v32 & 1) != 0 && v32_.v34 != nullptr) {

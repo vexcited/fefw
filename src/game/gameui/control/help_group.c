@@ -10,7 +10,7 @@ __int64
 game_gameui_control_HelpGroup_HasTargetElement_lambda0_Invoke(__int64 a1,
                                                               __int64* a2);
 __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576740(_QWORD, _QWORD);
+__int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 Pane_58fac0(_QWORD, _QWORD);
 extern __int64 (*Element_1888840_ptr[])();
@@ -663,11 +663,11 @@ __attribute__((swiftcall)) void HelpGroup_18b3f00(PSEUDO_X8 x8_, __int64 a1,
   *((_DWORD*)v10 + 263) = 100;
   *((_BYTE*)v10 + 1056) = 1;
   v11 = Pane_58fac0(*(_QWORD*)(v10[4] + 24LL), "HelpPriority");
-  if (v11 != 0 || (v11 = GameRoutine_576740(a1, "HelpPriority")) != 0) {
+  if (v11 != 0 || (v11 = GameHr_576740(a1, "HelpPriority")) != 0) {
     *((_DWORD*)v10 + 263) = *(_DWORD*)(v11 + *(unsigned int*)(v11 + 4));
   }
   result = Pane_58fac0(*(_QWORD*)(v10[4] + 24LL), "HelpTarget");
-  if (result != 0 || (result = GameRoutine_576740(a1, "HelpTarget")) != 0) {
+  if (result != 0 || (result = GameHr_576740(a1, "HelpTarget")) != 0) {
     *((_BYTE*)v10 + 1056) =
         *(_DWORD*)(result + *(unsigned int*)(result + 4)) != 0;
   }

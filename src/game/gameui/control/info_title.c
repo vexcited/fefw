@@ -5,20 +5,20 @@
 _QWORD* Element_1886290(__int64, _QWORD*);
 __int64 Alignment_56b600(_QWORD);
 __int64 Element_18863e0(__int64, _QWORD*, char);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 Util_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD);
 __int64 GameRoutine_157ee20(_QWORD, _QWORD);
-__int64 GameRoutine_15823b0(__int64* a1, unsigned __int8* a2, char a3, char a4,
+__int64 Util_15823b0(__int64* a1, unsigned __int8* a2, char a3, char a4,
                             __int64 a5);
-__int64 GameRoutine_6ed1a0(_QWORD);
-__int64 GameRoutine_931120(_QWORD);
-__int64 GameRoutine_996d60(__int64, int, int);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_6ed1a0(_QWORD);
+__int64 Unit_931120(_QWORD);
+__int64 game_996d60(__int64, int, int);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 HistoryLogInfo_6fb810(_QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
@@ -90,8 +90,8 @@ __int64 AsyncLoadThumbImage_18b72e0_alt1(_QWORD) __asm__(
     "AsyncLoadThumbImage_18b72e0");
 __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1888c80(__int64, __int64, __int64);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
-__int64 GameRoutine_5766a0(_QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
+__int64 GameHr_5766a0(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -140,7 +140,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 Element_18863e0_alt1(__int64, const char**,
                              char) __asm__("Element_18863e0");
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_157ecd0(__int64*, __int64, char);
+__int64 GameHr_157ecd0(__int64*, __int64, char);
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
 __int64 Pane_58f8a0(__int64);
 __int64 game_15df0e0(__int64 result, _DWORD*);
@@ -158,12 +158,12 @@ extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212dfc8;
 extern __int64 GameData_212d690;
 extern __int64 GameData_21759e0;
-unsigned __int64 GameRoutine_842cb0(_DWORD*, _QWORD*);
+unsigned __int64 game_842cb0(_DWORD*, _QWORD*);
 void AsyncLoadThumbImage_18b72e0_alt2(__int64) __asm__(
     "AsyncLoadThumbImage_18b72e0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
-void GameRoutine_190a0c0(float*, __int64, float*, _QWORD*, __int64);
+                              char) __asm__("game_156c5d0");
+void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void InfoTitle_18b7e40_alt1(__int64, __int64) __asm__("InfoTitle_18b7e40");
 void InfoTitle_18b83a0_alt1(__int64, const char*,
                             char) __asm__("InfoTitle_18b83a0");
@@ -178,9 +178,9 @@ __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 Element_1884860_alt1(__int64, __int64, __int64,
                              __int64) __asm__("Element_1884860");
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 GameRoutine_5766a0_alt1(__int64,
-                                const char*) __asm__("GameRoutine_5766a0");
+                                const char*) __asm__("GameHr_5766a0");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -189,12 +189,12 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 ui_control_1888c80(__int64, __int64, __int64);
 __int64 ui_control_1889230(__int64, __int64, __int64);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_21066f0[])();
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_18b72e0(__int64);
 void GameRoutine_156c910_alt1(__int64, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void InfoTitle_18b7e40(__int64 a1, __int64 a2);
@@ -1012,7 +1012,7 @@ void InfoTitle_18b85c0(__int64 a1)
             v9 = (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(v6,
                                                              (__int64)"T_Txt");
             if (v9 != nullptr) {
-              GameRoutine_190a0c0((float*)&v13_.v13, (__int64)v16, &v15, v9,
+              ui_text_190a0c0((float*)&v13_.v13, (__int64)v16, &v15, v9,
                                   v9[27]);
               v10 = v16[0];
               v11 = v16[1];
@@ -1550,10 +1550,10 @@ __int64* InfoTitle_18b9170(__int64 a1, _WORD* a2)
 
   LayoutAccessor_1562cf0(a1 + 88, "L_Icon");
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 144LL))(a1);
-  GameRoutine_15792c0(a1 + 88, a2, 0, 0, 0, "L_Icon", "T_Txt", v4 & 1);
+  Util_15792c0(a1 + 88, a2, 0, 0, 0, "L_Icon", "T_Txt", v4 & 1);
   v5 = GameData_212c878[0];
   if (*a2 != 0) {
-    v6 = GameRoutine_6ed1a0(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
+    v6 = GameHr_6ed1a0(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                                        8LL * (unsigned __int16)*a2));
     result = GameRoutine_18b8160(a1, v6, 1);
   }
@@ -1584,12 +1584,12 @@ __int64* InfoTitle_18b9170(__int64 a1, _WORD* a2)
     v10_.v11 = -65529;
     v10_.v12 = -65528;
     result =
-        (__int64*)GameRoutine_a4dbe0(v8, "MID_Sys_ValueEmptyLong", 0, v10_.v10);
+        (__int64*)task_a4dbe0(v8, "MID_Sys_ValueEmptyLong", 0, v10_.v10);
     if (result != nullptr) {
       v9 = result;
       result = (__int64*)ui_LayoutAccessor_FindTextBox(a1 + 88, "T_Txt");
       if (result != nullptr) {
-        return (__int64*)GameRoutine_156c5d0(result, v9, 0);
+        return (__int64*)game_156c5d0(result, v9, 0);
       }
     }
   }
@@ -1631,7 +1631,7 @@ __int64* InfoTitle_18b9330(__int64 a1, unsigned __int16* a2)
           if ((*((_DWORD*)a2 + 1) & 0x3FF0) == 0) {
             goto LABEL_14;
           }
-          result = (__int64*)GameRoutine_996d60(
+          result = (__int64*)game_996d60(
               (*(_QWORD*)(v6 + 376)), (((*((_DWORD*)a2 + 1)) >> 4) & 0x3FF) - 1,
               1000);
           if (result == nullptr || result[5] == 0) {
@@ -1808,7 +1808,7 @@ void InfoTitle_18b9480(__int64 a1, unsigned int* a2, _QWORD* a3, _DWORD* a4)
       else {
         ui_LayoutAccessor_Setup_155dea0_alt2((__int64*)&v68_.v68, v77, v18);
       }
-      GameRoutine_157ecd0((__int64*)&v68_.v68, v9, 0);
+      GameHr_157ecd0((__int64*)&v68_.v68, v9, 0);
       LayoutAccessor_155e140_alt1((__int64*)&v68_.v68);
       v20 = v68_.v76;
       if (v68_.v76 != 0 &&
@@ -1834,7 +1834,7 @@ void InfoTitle_18b9480(__int64 a1, unsigned int* a2, _QWORD* a3, _DWORD* a4)
   InfoTitle_18b7e40_alt1(a1, (__int64)v21);
   if (v10 <= 5) {
     if ((unsigned int)(v10 - 2) < 2) {
-      v22 = GameRoutine_842cb0(a2, a3);
+      v22 = game_842cb0(a2, a3);
       InfoTitle_18b88c0_alt1(a1, v22);
       if (v10 == 2) {
         v23 = "MID_BtlMenu_WeaponCost";
@@ -1844,10 +1844,10 @@ void InfoTitle_18b9480(__int64 a1, unsigned int* a2, _QWORD* a3, _DWORD* a4)
       }
       InfoTitle_18b8760_alt1(a1, v23);
       if ((*(_WORD*)a4 & 0xFFF) != 0 &&
-          (v24 = GameRoutine_842cb0(a2, a3)) !=
-              (unsigned int)GameRoutine_842cb0(a4, a3)) {
-        v58 = GameRoutine_842cb0(a2, a3);
-        v59 = GameRoutine_842cb0(a4, a3);
+          (v24 = game_842cb0(a2, a3)) !=
+              (unsigned int)game_842cb0(a4, a3)) {
+        v58 = game_842cb0(a2, a3);
+        v59 = game_842cb0(a4, a3);
         if (v58 >= v59) {
           v60 = "Down";
         }
@@ -2083,7 +2083,7 @@ __int64 InfoTitle_18b9dd0(__int64 a1, _BYTE* a2)
 
   LayoutAccessor_1562cf0(a1 + 88, "Icon");
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 144LL))(a1);
-  GameRoutine_15823b0((__int64*)(a1 + 88), (unsigned __int8*)a2, 0, v4 & 1, 0);
+  Util_15823b0((__int64*)(a1 + 88), (unsigned __int8*)a2, 0, v4 & 1, 0);
   v5 = GameData_212c998[0];
   if (*a2 != 0) {
     v6 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c998[0] + 64) +
@@ -2109,7 +2109,7 @@ __int64 InfoTitle_18b9dd0(__int64 a1, _BYTE* a2)
     v12_.v27 = 8;
     v12_.v13 = -65529;
     v12_.v14 = -65528;
-    v8 = GameRoutine_a4dbe0(v7, v6, 0, v12_.v12);
+    v8 = task_a4dbe0(v7, v6, 0, v12_.v12);
     InfoTitle_18b7e40_alt2(a1, v8);
     v9 = (unsigned __int8)*a2;
     if (*a2 != 0) {
@@ -2248,11 +2248,11 @@ __int64* InfoTitle_18ba0f0(__int64 a1, _BYTE* a2)
             v11 = (char*)*(&GameData_2106888 +
                            (unsigned __int8)(*(_BYTE*)(v10 + 32) - 1));
           }
-          GameRoutine_136a920(ui_Manager_instance_ + 1264, v6, 0, 2, v11);
+          Manager_136a920(ui_Manager_instance_ + 1264, v6, 0, 2, v11);
         }
       }
     }
-    v12 = GameRoutine_931120(a2);
+    v12 = Unit_931120(a2);
     InfoTitle_18b7e40_alt2(a1, v12);
     v17_.v17[0] = "NumNone";
     v17_.v17[1] = 7;
@@ -2281,7 +2281,7 @@ __int64* InfoTitle_18ba0f0(__int64 a1, _BYTE* a2)
       v17_.v32 = 8;
       v17_.v18 = -65529;
       v17_.v19 = -65528;
-      v15 = GameRoutine_a4dbe0(v14, v13, 0, v17_.v17);
+      v15 = task_a4dbe0(v14, v13, 0, v17_.v17);
       InfoTitle_18b7e40_alt2(a1, v15);
       v8 = (unsigned __int8)*a2;
       if (*a2 != 0) {

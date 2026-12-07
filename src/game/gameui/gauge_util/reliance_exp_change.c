@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_174e040(__int64 result, __int64*, __int64, __int64,
+__int64 GaugeUtil_174e040(__int64 result, __int64*, __int64, __int64,
                             unsigned int);
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
+__int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -120,7 +120,7 @@ _QWORD* RelianceExpChange_174e380(_QWORD* a1, _QWORD* a2, _QWORD* a3,
       else {
         v15 = v11;
       }
-      GameRoutine_64dde0(v5, v14, v15);
+      SpineModel_64dde0(v5, v14, v15);
     }
     else if ((v8 & 1) != 0) {
       GameRoutine_64df20(v5, a2[2], a2[1]);
@@ -151,7 +151,7 @@ _QWORD* RelianceExpChange_174e380(_QWORD* a1, _QWORD* a2, _QWORD* a3,
       else {
         v23 = a3[1];
       }
-      GameRoutine_64dde0(v16, v22, v23);
+      SpineModel_64dde0(v16, v22, v23);
     }
     else if ((v17 & 1) != 0) {
       GameRoutine_64df20(v16, a3[2], a3[1]);
@@ -182,7 +182,7 @@ _QWORD* RelianceExpChange_174e380(_QWORD* a1, _QWORD* a2, _QWORD* a3,
       else {
         v31 = a4[1];
       }
-      return (_QWORD*)GameRoutine_64dde0(result, v30, v31);
+      return (_QWORD*)SpineModel_64dde0(result, v30, v31);
     }
     else if ((v25 & 1) != 0) {
       return (_QWORD*)GameRoutine_64df20(result, a4[2], a4[1]);
@@ -244,11 +244,11 @@ __int64 RelianceExpChange_174ea70(__int64 a1, __int64* a2, __int64* a3,
   v22[0] = v19;
   v22[1] = v20;
   if (v20 == 0) {
-    return GameRoutine_174e040(a1, v22, a4, a5, a6);
+    return GaugeUtil_174e040(a1, v22, a4, a5, a6);
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v20 + 16), 1u,
                             memory_order_relaxed);
-  GameRoutine_174e040(a1, v22, a4, a5, a6);
+  GaugeUtil_174e040(a1, v22, a4, a5, a6);
   return std___1___shared_weak_count___release_weak_alt1(v20);
 }
 

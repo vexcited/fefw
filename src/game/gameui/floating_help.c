@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1363e00(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_1366ac0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void GameHr_1366ac0(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_16d1510(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 GameRoutine_18ac620(__int64, __int64);
 __int64 GameRoutine_59f140(_QWORD, _QWORD);
-__int64 GameRoutine_c8b000(_QWORD, _QWORD, _QWORD);
+__int64 game_c8b000(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
@@ -140,12 +140,12 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_SetPriority_alt1(__int64 result, int) __asm__(
     "ui_LayoutAccessor_SetPriority");
 __attribute__((swiftcall)) void
-GameRoutine_18acd40(PSEUDO_X8, __int64 result, _QWORD*, unsigned int, __int64*);
+game_gameui_18acd40(PSEUDO_X8, __int64 result, _QWORD*, unsigned int, __int64*);
 __attribute__((swiftcall)) void Pane_58dfa0(PSEUDO_X8, __int64);
 __int64 Element_1885f00(__int64 result, __int64);
 __int64 GameHr_18a57c0(__int64);
-__int64 GameRoutine_18a4fa0(__int64, __int64**);
-__int64 GameRoutine_18afc00(_QWORD*);
+__int64 FloatingHelp_18a4fa0(__int64, __int64**);
+__int64 game_gameui_18afc00(_QWORD*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -162,7 +162,7 @@ extern __int64* GameData_212d890[2];
 extern __int64 GameData_212d8b0[3];
 float ui_LayoutAccessor_SetTranslate_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_SetTranslate");
-void GameRoutine_18ae960(_QWORD*, char);
+void game_gameui_18ae960(_QWORD*, char);
 __int64 FloatingHelp_18ac620(__int64 a1, __int64 a2);
 void FloatingHelp_18acaf0(__int64 a1, char a2);
 __int64 FloatingHelp_18ade60(__int64* a1);
@@ -733,7 +733,7 @@ __int64 FloatingHelp_18ac620(__int64 a1, __int64 a2)
       v14 = result;
       result = *(_QWORD*)(a1 + 136);
       if (result != 0) {
-        result = GameRoutine_18a4fa0(result, (__int64**)a2);
+        result = FloatingHelp_18a4fa0(result, (__int64**)a2);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -798,7 +798,7 @@ __int64 FloatingHelp_18ac7f0(_QWORD* a1, __int64 a2, __int64 a3)
       std___1___shared_weak_count___release_weak_alt1(v8);
     }
   }
-  GameRoutine_1366ac0((void*)(&v30_), a2, a3);
+  GameHr_1366ac0((void*)(&v30_), a2, a3);
   v9 = v30_.v30;
   v10 = v30_.v31;
   v11 = a1[3];
@@ -1020,7 +1020,7 @@ __int64 FloatingHelp_18acc00(__int64 a1, _QWORD* a2)
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v10 + 16), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_c8b000(v9, &v11_.v11, 1);
+      game_c8b000(v9, &v11_.v11, 1);
       result = v11_.v12;
       if (v11_.v12 != 0) {
         result = std___1___shared_weak_count___release_weak(v11_.v12);
@@ -1471,7 +1471,7 @@ __int64 FloatingHelp_18ae4d0(__int64 a1, _QWORD* a2, unsigned int a3)
   if (*a2 != 0) {
     v12[0] = 0;
     v12[1] = 0;
-    GameRoutine_18acd40((void*)(&v13_.v13), a1, a2, a3, v12);
+    game_gameui_18acd40((void*)(&v13_.v13), a1, a2, a3, v12);
     v5 = v13_.v13;
     if (v13_.v13 != 0) {
       if (a3 > 3) {
@@ -2398,7 +2398,7 @@ LABEL_39:
   v7 = a2;
   if ((v46 & 1) != 0) {
   LABEL_50:
-    GameRoutine_18ae960((_QWORD*)v5, 1),
+    game_gameui_18ae960((_QWORD*)v5, 1),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   }
@@ -2442,7 +2442,7 @@ LABEL_39:
                 v34 = 1;
               }
               else {
-                v34 = GameRoutine_18afc00(&v48_.v48);
+                v34 = game_gameui_18afc00(&v48_.v48);
               }
               v33 = v37;
             }
@@ -2528,7 +2528,7 @@ LABEL_39:
             v40 = 1;
           }
           else {
-            v40 = GameRoutine_18afc00(&v48_.v48),
+            v40 = game_gameui_18afc00(&v48_.v48),
             v34 = COERCE_AS(__typeof__(v34),
                             PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
           }

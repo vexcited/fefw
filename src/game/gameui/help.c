@@ -13,17 +13,17 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __attribute__((swiftcall)) void Unit_932880(PSEUDO_X8, _QWORD);
 __int64* InfoTitle_18b7c20(__int64);
-__int64 GameRoutine_15837a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15837a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1586d80(__int64, _DWORD*, _DWORD*, __int64, char, char,
                             char, __int64, char, char, char);
 __int64 GameRoutine_1586d80_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  _QWORD, _QWORD, _DWORD, _BYTE,
                                  _BYTE) __asm__("GameRoutine_1586d80");
-__int64 GameRoutine_1595040(unsigned __int8*, __int64, unsigned __int8);
-__int64 GameRoutine_15da6e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1595040(unsigned __int8*, __int64, unsigned __int8);
+__int64 GameHr_15da6e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_92b880(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_92b980(_QWORD, _QWORD);
+__int64 GameHr_92b880(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_92b980(_QWORD, _QWORD);
 __int64 InfoTitle_18b9dd0(__int64, _BYTE*);
 __int64 InfoTitle_18b9f60(__int64, unsigned __int8*);
 __int64 InfoTitle_18ba0f0(_QWORD, _QWORD);
@@ -68,7 +68,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 ui_Manager_instance_;
 extern char* GameData_1fafc88[8];
-unsigned __int64 GameRoutine_157f4e0(unsigned __int64 result, __int64, __int64);
+unsigned __int64 Util_157f4e0(unsigned __int64 result, __int64, __int64);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(void);
 __int64 game_gameui_Help_SetLegion(__int64* a1, unsigned __int8* a2,
@@ -96,14 +96,14 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void
 Unit_932880_alt1(PSEUDO_X8, __int64) __asm__("Unit_932880");
 __int64* GameRoutine_15837a0_alt1(__int64* result, __int64,
-                                  __int64) __asm__("GameRoutine_15837a0");
+                                  __int64) __asm__("GameHr_15837a0");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameHr_1586d80(__int64*, _DWORD*, _DWORD*, __int64, char, char, char,
                        __int64, char, char, char);
 __int64 GameRoutine_15da6e0_alt1(__int64 result, __int64*, _QWORD*, __int64,
-                                 char) __asm__("GameRoutine_15da6e0");
+                                 char) __asm__("GameHr_15da6e0");
 __int64 GameRoutine_92b980_alt1(__int64,
-                                unsigned __int8) __asm__("GameRoutine_92b980");
+                                unsigned __int8) __asm__("GameHr_92b980");
 __int64 InfoTitle_18ba0f0_alt1(__int64,
                                unsigned __int8*) __asm__("InfoTitle_18ba0f0");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
@@ -130,9 +130,9 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 int* GameRoutine_92b880_alt1(__int64, int,
-                             unsigned __int8) __asm__("GameRoutine_92b880");
+                             unsigned __int8) __asm__("GameHr_92b880");
 void GameRoutine_157f4e0_alt1(__int64*, __int64,
-                              __int64) __asm__("GameRoutine_157f4e0");
+                              __int64) __asm__("Util_157f4e0");
 void InfoTitle_18b7c20_alt1(__int64) __asm__("InfoTitle_18b7c20");
 void LayoutAccessor_1562060_alt1(__int64*, const char*,
                                  const char*) __asm__("LayoutAccessor_1562060");
@@ -1024,7 +1024,7 @@ game_gameui_Help_SetAnimal_lambda0_Invoke(PSEUDO_X8 x8_, __int64 a1, int* a2)
   }
   v8 = *(unsigned __int8**)(a1 + 8);
   v9 = *v8;
-  result = GameRoutine_1595040(v8, ***(_QWORD***)(a1 + 16), v7);
+  result = GameHr_1595040(v8, ***(_QWORD***)(a1 + 16), v7);
   v11 = result;
   v12 = **(_QWORD**)(a1 + 24);
   if (v12 != 0) {
@@ -1054,7 +1054,7 @@ game_gameui_Help_SetAnimal_lambda0_Invoke(PSEUDO_X8 x8_, __int64 a1, int* a2)
       if (*(_BYTE*)(v12 + 1880) != 0) {
         v15 = (__int64*)(v12 + 1880);
       LABEL_15:
-        result = GameRoutine_1595040((unsigned __int8*)v15,
+        result = GameHr_1595040((unsigned __int8*)v15,
                                      ***(_QWORD***)(a1 + 16), v7);
       }
     }

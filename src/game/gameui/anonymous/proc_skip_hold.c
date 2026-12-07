@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155ca60(_QWORD);
+__int64 GameHr_155ca60(_QWORD);
 __int64 GameRoutine_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
@@ -15,7 +15,7 @@ extern __int64 GameData_22632e0;
 __int64
 ProcSkipHold_Destructor_alt1(__int64 a1) __asm__("ProcSkipHold_Destructor");
 __int64* game_8224a0(unsigned __int8);
-__int64 GameRoutine_155dbf0(float*);
+__int64 GameHr_155dbf0(float*);
 __int64 LayoutAccessor_155cda0(__int64 result, const char*, const char*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -26,8 +26,8 @@ double game_868350();
 extern __int64 GameData_2258178;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
-float GameRoutine_155db10(__int64*);
-void GameRoutine_159da00(__int64*, unsigned int, unsigned int);
+float GameHr_155db10(__int64*);
+void game_159da00(__int64*, unsigned int, unsigned int);
 void ProcSkipHold_Unknown2(__int64 a1);
 __int64 LayoutAccessor_155ca60(__int64);
 __int64 LayoutAccessor_155e140(__int64*);
@@ -119,7 +119,7 @@ void ProcSkipHold_Unknown2(__int64 a1)
 
   v2 = *(_DWORD*)(a1 + 624);
   if (v2 == 2) {
-    if ((GameRoutine_155dbf0((float*)(a1 + 272)) & 1) == 0) {
+    if ((GameHr_155dbf0((float*)(a1 + 272)) & 1) == 0) {
       return;
     }
     goto LABEL_26;
@@ -157,7 +157,7 @@ void ProcSkipHold_Unknown2(__int64 a1)
             else {
               v9 = 0;
             }
-            GameRoutine_159da00((__int64*)(a1 + 168), v9, 0xBu);
+            game_159da00((__int64*)(a1 + 168), v9, 0xBu);
             LayoutAccessor_155e830(a1 + 168, 1);
             v24 = "In";
             goto LABEL_46;
@@ -175,7 +175,7 @@ void ProcSkipHold_Unknown2(__int64 a1)
     return;
   }
   v11 = *(float*)&v10;
-  v12 = GameRoutine_155db10((__int64*)(a1 + 448));
+  v12 = GameHr_155db10((__int64*)(a1 + 448));
   if (*(_QWORD*)(a1 + 464) == 0) {
     goto LABEL_37;
   }

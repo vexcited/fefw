@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_18863e0(__int64, _QWORD*, char);
-__int64 GameRoutine_188bf10(__int64, __int64);
+__int64 MenuItem_188bf10(__int64, __int64);
 __int64 GameRoutine_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_189a700(_QWORD);
+__int64 MenuItemSkill_189a700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 __int64 MenuItemAnimalName_1892e90(__int64 a1);
-__int64 GameRoutine_18ab160(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_18ab160(_QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212c8a0;
 extern __int64 GameData_21f1e08;
 extern __int64 GameData_21f4018[];
@@ -19,7 +19,7 @@ __attribute__((swiftcall)) void
 MenuItemAnimalName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2);
 __int64 AsyncLoadThumbImage_189a040(__int64, _BYTE*);
 __int64 Element_18863e0(__int64, const char**, char);
-__int64 GameRoutine_189b0e0(__int64, __int64, __int64);
+__int64 MenuItemSkill_189b0e0(__int64, __int64, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -28,7 +28,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 extern __int64 GameData_21c99a8;
 unsigned __int8* Unit_931120(unsigned __int8*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 __int64 MenuItemAnimalName_1892c90(__int64 a1);
 
@@ -97,7 +97,7 @@ LABEL_7:
   v10 = Unit_931120((unsigned __int8*)v4);
   v11 = *(_QWORD*)(v8 + 1032);
   if (v11 != 0) {
-    GameRoutine_156c5d0(v11, (__int64)v10, 0);
+    game_156c5d0(v11, (__int64)v10, 0);
     v12 = *(_QWORD*)(v8 + 1032);
     if (v12 != 0) {
       *(_BYTE*)(v12 + 88) |= 1u;
@@ -111,7 +111,7 @@ LABEL_7:
       *(_BYTE*)(*(_QWORD*)(*(_QWORD*)(GameData_21c99a8 + 64) +
                            8LL * *(unsigned __int8*)v4) +
                 109LL) != 0) {
-    GameRoutine_189b0e0(v8, (__int64)v4, *(_QWORD*)(a1 + 24));
+    MenuItemSkill_189b0e0(v8, (__int64)v4, *(_QWORD*)(a1 + 24));
   }
   else {
     ui_LayoutAccessor_SetPaneVisible_alt1(v8 + 88, (__int64)"L_AnimalLv", 0);
@@ -140,8 +140,8 @@ __int64 MenuItemAnimalName_1892e90(__int64 a1)
       v4 = result;
       if (v3 != 0) {
         GameRoutine_1899480(v3, 4, 0, 0);
-        GameRoutine_189a700(v3);
-        GameRoutine_188bf10(v3, (__int64)"MID_Sys_Empty");
+        MenuItemSkill_189a700(v3);
+        MenuItem_188bf10(v3, (__int64)"MID_Sys_Empty");
         v5 = *(_QWORD*)(v3 + 1032);
         if (v5 != 0) {
           *(_BYTE*)(v5 + 88) |= 1u;
@@ -208,7 +208,7 @@ MenuItemAnimalName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
               v11 = *(unsigned __int8*)v14;
             }
             if (v11 != 0) {
-              result = GameRoutine_18ab160(
+              result = GameHr_18ab160(
                   v4,
                   *(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) + 8LL * v11),
                   0);

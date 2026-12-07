@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18cf680(_QWORD);
-__int64 GameRoutine_18cfa40(_QWORD, _QWORD);
+__int64 Manager_18cf680(_QWORD);
+__int64 Manager_18cfa40(_QWORD, _QWORD);
 __int64 GameRoutine_18d04c0(_QWORD, _QWORD);
 __int64 GameRoutine_18d0ec0(_QWORD, _QWORD);
-__int64 GameRoutine_18d1b90(_QWORD);
+__int64 MoviePlayer_18d1b90(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 Pane_58f8a0(_QWORD, long double);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -33,7 +33,7 @@ __int64 ProcMovie_Unknown5(__int64 a1, long double a2)
 {
   *(_QWORD*)(*(_QWORD*)(Pane_58f8a0(*(_QWORD*)(a1 + 184), a2) + 24) + 8LL) =
       *(_QWORD*)(a1 + 192);
-  return GameRoutine_18cf680(GameData_2265ea0);
+  return Manager_18cf680(GameData_2265ea0);
 }
 
 __int64 ProcMovie_Unknown2(__int64 result)
@@ -66,9 +66,9 @@ __int64 ProcMovie_Unknown2(__int64 result)
       v5 = GameData_212c598[0];
       result = GameRoutine_18d0ec0(*GameData_212c598[0] + 144, result + 160);
       if (result != 0) {
-        result = GameRoutine_18d1b90(*(_QWORD*)(result + 40));
+        result = MoviePlayer_18d1b90(*(_QWORD*)(result + 40));
         if ((result & 1) != 0) {
-          GameRoutine_18cfa40(*v5, v2);
+          Manager_18cfa40(*v5, v2);
           v6 = GameRoutine_18d04c0(*v5 + 144, v2);
           if (v6 != 0) {
             *(_BYTE*)(*(_QWORD*)(v6 + 40) + 4865LL) = 0;

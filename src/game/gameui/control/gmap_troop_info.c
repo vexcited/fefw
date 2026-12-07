@@ -22,7 +22,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
-__n128 GameRoutine_1653f50(_DWORD*, __int64, __n128 result);
+__n128 GmapUIDef_1653f50(_DWORD*, __int64, __n128 result);
 char* game_util_Format(__int64, __int64, __int64, __int64, __int64, __int64,
                        __int64, __int64, char);
 extern _UNKNOWN GameData_1ac6c8b;
@@ -46,10 +46,10 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212fc70[2];
 extern __int64 GameData_212d690;
 extern char GameData_1a9f09e;
-float32x4_t* GameRoutine_156c240(float32x4_t* result);
-unsigned int* GameRoutine_190a0c0(unsigned int* result, __int64, float*,
+float32x4_t* game_156c240(float32x4_t* result);
+unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*,
                                   _QWORD*, __int64);
-void GameRoutine_156c910(__int64, __int64, int, ...);
+void game_156c910(__int64, __int64, int, ...);
 void LayoutAccessor_1562680_alt1(__int64*, __int64,
                                  float) __asm__("LayoutAccessor_1562680");
 void __attribute__((noreturn))
@@ -616,7 +616,7 @@ __n128 game_gameui_control_GmapTroopInfo_SetInfoPlayerOther_lambda0_Invoke(
       v18_.v19 = v12;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
                                 memory_order_relaxed);
-      result = GameRoutine_1653f50(v9, (__int64)&v18_.v18, v15),
+      result = GmapUIDef_1653f50(v9, (__int64)&v18_.v18, v15),
       v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(__n128, "v0", "=w"));
       if (v18_.v19 != 0) {
         result = std___1___shared_weak_count___release_weak(v18_.v19),
@@ -733,7 +733,7 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 16), 1u,
                               memory_order_relaxed);
   }
-  GameRoutine_1653f50((_DWORD*)v8, (__int64)&v49_.v55, v12),
+  GmapUIDef_1653f50((_DWORD*)v8, (__int64)&v49_.v55, v12),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (v49_.v56 != 0) {
     std___1___shared_weak_count___release_weak(v49_.v56),
@@ -755,7 +755,7 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
       v24 = __dynamic_cast(v23, GameData_212d670[0], GameData_212d690, 0),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
       if (v24 != 0) {
-        GameRoutine_156c910(v24, (__int64)"%d", 1, v22),
+        game_156c910(v24, (__int64)"%d", 1, v22),
             v12 =
                 COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
       }
@@ -794,7 +794,7 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
           v33 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v14, (__int64)"T_Txt"),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
           if (v33 != nullptr) {
-            GameRoutine_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57,
+            ui_text_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57,
                                 v33, v33[27]),
                 v12 = COERCE_AS(__typeof__(v12),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -817,7 +817,7 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
           v39 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v14, (__int64)"T_NumLv"),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
           if (v39 != nullptr) {
-            GameRoutine_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57,
+            ui_text_190a0c0((unsigned int*)&v49_.v49, (__int64)v58, &v57,
                                 v39, v39[27]),
                 v12 = COERCE_AS(__typeof__(v12),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -870,7 +870,7 @@ float game_gameui_control_GmapTroopInfo_SetInfoEnemy_lambda0_Invoke(
         if (v46 != nullptr) {
           *(float*)&v49_.v52 = (float)*(int*)((char*)v46 + v46[1]);
         }
-        GameRoutine_156c240(&v49_.v49),
+        game_156c240(&v49_.v49),
             v12 =
                 COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w"));
       }

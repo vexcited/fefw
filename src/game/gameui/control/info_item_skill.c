@@ -9,7 +9,7 @@ extern __int64* GameData_2132080[6];
 __int64 InfoItemSkill_DeletingDestructor_alt1(__int64 a1) __asm__(
     "InfoItemSkill_DeletingDestructor");
 __int64 Element_1888840(__int64);
-__int64 GameRoutine_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
+__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
                             char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -94,7 +94,7 @@ __int64 InfoItemSkill_18b3910(__int64 result, __int64* a2)
           }
           v6 = *(_QWORD*)(v2 + 1088);
           v7 = v5;
-          result = GameRoutine_18a7ae0(result, &v7, v6, 0, 0, 0, 0);
+          result = game_gameui_control_18a7ae0(result, &v7, v6, 0, 0, 0, 0);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

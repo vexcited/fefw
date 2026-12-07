@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
+__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
                             char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -99,7 +99,7 @@ __int64 IconSkill_18b4b20(__int64 result, __int64* a2)
           else {
             v9 = 0;
           }
-          result = GameRoutine_18a7ae0(
+          result = game_gameui_control_18a7ae0(
               result, (unsigned int*)(v2 + 1096), *(_QWORD*)(v2 + 1088), 1,
               ((*(_DWORD*)(v2 + 1096) >> 19) & 0x1Fu) + 1, v9, 0);
         }

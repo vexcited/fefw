@@ -4,11 +4,11 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15960f0(_QWORD);
-__int64 GameRoutine_1596140(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15969c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15960f0(_QWORD);
+__int64 game_gameui_1596140(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15969c0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155ea30(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -31,7 +31,7 @@ char* HelpQuestInfo_12b3a80(__int64 a1);
 __int64 HelpQuestInfo_15d4830(__int64 a1, __int64 a2);
 __int64 HelpQuestInfo_15d4a40(__int64 result, __int64 a2);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 
 char* HelpQuestInfo_1256780(__int64 a1)
 {
@@ -197,10 +197,10 @@ __int64 HelpQuestInfo_15d4830(__int64 a1, __int64 a2)
       if ((*(unsigned int (**)(__int64))(*(_QWORD*)a2 + 56LL))(a2) != 9) {
         v12 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 48LL))(a2);
         v13 = strlen((const char*)v12);
-        GameRoutine_1596140(&v17_.v17, v12, v13);
+        game_gameui_1596140(&v17_.v17, v12, v13);
         v14 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 48LL))(a2);
         v15 = strlen((const char*)v14);
-        GameRoutine_15969c0(a1, v14, v15);
+        GameHr_15969c0(a1, v14, v15);
         goto LABEL_13;
       }
       v17_.v20 = 1;
@@ -228,7 +228,7 @@ __int64 HelpQuestInfo_15d4830(__int64 a1, __int64 a2)
       v8 = v11;
       v9 = game_util_Format("IconQuest_%s", "Main");
     }
-    GameRoutine_136a920(ui_Manager_instance_ + 1264, v8, 0, 7, v9);
+    Manager_136a920(ui_Manager_instance_ + 1264, v8, 0, 7, v9);
   LABEL_11:
     HelpQuestInfo_15d4a40(&v17_.v17, a2);
     ui_LayoutAccessor_SetPaneVisible(a1, "IconQuestKind", 0);
@@ -303,7 +303,7 @@ __int64 HelpQuestInfo_15d4a40(__int64 result, __int64 a2)
     v5 = "Status_Accept";
     goto LABEL_4;
   }
-  result = GameRoutine_15960f0(v3);
+  result = GameHr_15960f0(v3);
   if ((*(_BYTE*)(v3 + 12) & 1) == 0) {
     return LayoutAccessor_155e830(*(_QWORD*)v3, a2 != 0);
   }

@@ -25,15 +25,15 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 Alignment_56b600(_QWORD);
 __int64 BauquetHPChange_1752840(_QWORD);
 __int64 BlnPopup_19f25b0(_QWORD, long double);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
+__int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_157c220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1627860(_QWORD);
 __int64 GameRoutine_174dd80(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1841190(_QWORD, _QWORD);
-__int64 GameRoutine_1841470(_QWORD, _QWORD);
-__int64 GameRoutine_1841fc0(_QWORD, _QWORD);
-__int64 GameRoutine_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_90c6c0(_QWORD, _QWORD);
+__int64 GameHr_1841190(_QWORD, _QWORD);
+__int64 GameHr_1841470(_QWORD, _QWORD);
+__int64 game_1841fc0(_QWORD, _QWORD);
+__int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_90c6c0(_QWORD, _QWORD);
 __int64 GameRoutine_90c8d0(_QWORD, long double);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 StatusNum_1890220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -63,7 +63,7 @@ extern __int64 GameData_21d99d0;
 extern __int64 as_g_base_frame_counter;
 extern __int64 game_g_game_setting;
 extern __int64 game_g_game_setting_ptr;
-float GameRoutine_618640(_QWORD, float, float, float, float);
+float task_618640(_QWORD, float, float, float, float);
 long double ui_LayoutAccessor_GetPaneSize(_QWORD, _QWORD);
 __int64 GaugeUtil_174e4e0(__int64 a1, int a2);
 __int64 GaugeUtil_174f600(__int64 a1, int a2);
@@ -92,11 +92,11 @@ __int64 GameRoutine_174dd80_alt2(__int64 result, __int64, int,
                                  int) __asm__("GameRoutine_174dd80");
 __int64
 GameRoutine_1841190_alt1(__int64,
-                         unsigned __int8) __asm__("GameRoutine_1841190");
+                         unsigned __int8) __asm__("GameHr_1841190");
 __int64
 GameRoutine_1841470_alt1(__int64,
-                         unsigned __int8) __asm__("GameRoutine_1841470");
-__int64 GameRoutine_1841fc0_alt1(__int64, int) __asm__("GameRoutine_1841fc0");
+                         unsigned __int8) __asm__("GameHr_1841470");
+__int64 GameRoutine_1841fc0_alt1(__int64, int) __asm__("game_1841fc0");
 __int64 ProcPopup_1736c50_alt1(__int64 result, __int64*, __int64,
                                int*) __asm__("ProcPopup_1736c50");
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
@@ -114,9 +114,9 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("GameRoutine_618640");
+                              float) __asm__("task_618640");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64* RelianceExpChange_174e380(__int64*, __int64*, __int64*, __int64*);
 extern __int64 GameData_21d9968;
@@ -154,7 +154,7 @@ __int64* Util_1580bf0_alt1(__int64* result, __int64, unsigned int, char, char,
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_174dd80(__int64 result, __int64, int, int);
 __int64 GameRoutine_90c6c0_alt1(__int64 result,
-                                int) __asm__("GameRoutine_90c6c0");
+                                int) __asm__("GameHr_90c6c0");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64 StatusNum_1890220_alt1(__int64, unsigned int, unsigned int,
@@ -174,7 +174,7 @@ float ui_LayoutAccessor_GetPaneSize_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_GetPaneSize");
 unsigned __int64 BlnPopup_19f25b0_alt2(__int64*) __asm__("BlnPopup_19f25b0");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("GameRoutine_190a0c0");
+                              __int64) __asm__("ui_text_190a0c0");
 void StatusNum_1890ac0_alt1(__int64, int) __asm__("StatusNum_1890ac0");
 void ui_LayoutAccessor_FitPaneSizeToText_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FitPaneSizeToText");
@@ -1927,7 +1927,7 @@ __int64 GaugeUtil_1750310(__int64 a1, int a2)
           v19 = *(float*)(a1 + 16);
           v18 = *(_DWORD*)(a1 + 20);
           *(float*)(a1 + 44) = v17;
-          v12 = GameRoutine_618640(4, 0.0f, (float)v18, v17, v14) -
+          v12 = task_618640(4, 0.0f, (float)v18, v17, v14) -
                 (float)((float)v18 - *(float*)(a1 + 16));
           if (!(v12 < v19)) {
             v20 = v12;

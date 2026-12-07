@@ -7,7 +7,7 @@ __int64 Element_1888840(__int64);
 __int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_157b170(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_157b170(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -42,10 +42,10 @@ __attribute__((swiftcall)) void MenuItem_188b680(PSEUDO_X8, _QWORD*, __int64);
 __int64 GameRoutine_1888c80(__int64, __int64, __int64);
 __int64 GameRoutine_188ca50(_QWORD*, __int64);
 __int64 GameRoutine_189e9c0(_QWORD);
-__int64 GameRoutine_18a78d0(_QWORD, _QWORD);
+__int64 GameHr_18a78d0(_QWORD, _QWORD);
 __int64 GameRoutine_18ae4d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
-__int64 GameRoutine_576740(_QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
+__int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 MenuItem_188b0e0(_QWORD, _QWORD, _QWORD);
 __int64 MenuItem_188b880(_QWORD, _QWORD);
@@ -86,7 +86,7 @@ __int64 MenuItemItem_189fe70_alt1(_QWORD* a1, char a2);
 __int64 MenuItemItem_189ff90_alt1(_QWORD* a1, char a2, int a3);
 __int64 MenuItemItem_18a00b0_alt1(_QWORD* a1, char a2, int a3);
 _DWORD* GameRoutine_157b170_alt1(__int64*, __int64,
-                                 char) __asm__("GameRoutine_157b170");
+                                 char) __asm__("GameHr_157b170");
 _QWORD* Element_1886290_alt1(__int64, const char**) __asm__("Element_1886290");
 _QWORD* ui_LayoutAccessor_Setup_155dea0_alt1(_QWORD*, _QWORD*, __int64) __asm__(
     "ui_LayoutAccessor_Setup_155dea0");
@@ -116,14 +116,14 @@ void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
 __int64 MenuItemItem_189f990(__int64 result);
 _QWORD* MenuItemItem_189fcb0(__int64 a1);
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 ui_control_1888c80(__int64, __int64, __int64);
 const char* GameRoutine_576740_alt1(__int64,
-                                    const char*) __asm__("GameRoutine_576740");
+                                    const char*) __asm__("GameHr_576740");
 const char* Pane_58fac0_alt1(__int64, const char*) __asm__("Pane_58fac0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void Element_1888840_alt1(__int64) __asm__("Element_1888840");
@@ -705,7 +705,7 @@ __attribute__((swiftcall)) void MenuItemItem_189fa60(PSEUDO_X8 x8_, __int64 a1,
         if (v11 != 0) {
           v12 = v11;
           if (v9 != 0) {
-            GameRoutine_18a78d0(v9, a1 + 1080);
+            GameHr_18a78d0(v9, a1 + 1080);
           }
           if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {

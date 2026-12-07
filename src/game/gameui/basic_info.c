@@ -2,16 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14877f0(_QWORD, _QWORD);
-_QWORD* GameRoutine_15e59c0(_QWORD* result);
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_14877f0(_QWORD, _QWORD);
+_QWORD* GameHr_15e59c0(_QWORD* result);
+__int64 GameHr_1553220(_QWORD);
 __int64 game_gameui_MenuAnimator_PlayOut(_QWORD, _QWORD, _QWORD);
 extern __int64 game_g_game_setting;
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 _QWORD* BasicInfo_15e5fa0(_QWORD* result);
 _QWORD* BasicInfo_15e60c0(__int64 a1);
 __int64 BasicInfo_15e6120(__int64** a1);
-__int64 GameRoutine_8679c0(_QWORD);
+__int64 GameHr_8679c0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Register(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -39,7 +39,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 ui_LayoutAccessor_SetPriority_alt1(__int64 result, int) __asm__(
     "ui_LayoutAccessor_SetPriority");
-void GameRoutine_8679c0_alt1() __asm__("GameRoutine_8679c0");
+void GameRoutine_8679c0_alt1() __asm__("GameHr_8679c0");
 void BasicInfo_15e5b50(__int64 a1, __int64* a2, __int64 a3);
 
 void BasicInfo_15e5b50(__int64 a1, __int64* a2, __int64 a3)
@@ -246,7 +246,7 @@ _QWORD* BasicInfo_15e5fa0(_QWORD* result)
       v7 = v3;
       v3[23] = result;
       if ((v6 & 2) != 0 && *((_BYTE*)v3 + 204) == 1) {
-        result = (_QWORD*)GameRoutine_1553220(*((unsigned int*)v3 + 50));
+        result = (_QWORD*)GameHr_1553220(*((unsigned int*)v3 + 50));
         v7 = v3;
         if (*((_BYTE*)v3 + 204) == 1) {
           *((_BYTE*)v3 + 204) = 0;
@@ -278,9 +278,9 @@ _QWORD* BasicInfo_15e60c0(__int64 a1)
 {
   _QWORD* result;
 
-  result = GameRoutine_15e59c0((_QWORD*)a1);
+  result = GameHr_15e59c0((_QWORD*)a1);
   if ((*(_WORD*)(a1 + 136) & 2) != 0 && *(_BYTE*)(a1 + 204) == 1) {
-    result = (_QWORD*)GameRoutine_1553220(*(unsigned int*)(a1 + 200));
+    result = (_QWORD*)GameHr_1553220(*(unsigned int*)(a1 + 200));
     if (*(_BYTE*)(a1 + 204) == 1) {
       *(_BYTE*)(a1 + 204) = 0;
     }
@@ -351,7 +351,7 @@ LABEL_16:
   v7 = *((_WORD*)a1 + 68);
   a1[23] = (__int64*)result;
   if ((v7 & 2) != 0 && *((_BYTE*)a1 + 204) == 1) {
-    result = GameRoutine_1553220(*((unsigned int*)a1 + 50));
+    result = GameHr_1553220(*((unsigned int*)a1 + 50));
     if (*((_BYTE*)a1 + 204) == 1) {
       *((_BYTE*)a1 + 204) = 0;
     }

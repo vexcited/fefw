@@ -10,10 +10,10 @@ __int64 std___1___shared_weak_count_lock(__int64);
 bool LayoutAccessor_1563380(__int64*, __int64, char);
 float LayoutAccessor_15638b0(__int64*, char*, char);
 __int64 game_gameui_anonymous_1738240(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_878ea0(PSEUDO_X8, const char**);
+__attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, const char**);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
-__int64 GameRoutine_1738e80();
+__int64 GameHr_1738e80();
 __int64 ProcGameOverMenu_1738fa0();
 __int64 ProcGameOverMenu_1738fd0();
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
@@ -250,9 +250,9 @@ extern int GameData_2263288;
 extern int GameData_22632b8;
 extern int GameData_22632c8;
 int __cxa_guard_acquire(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void BasicMenuCursor_16de600(__int64);
-void GameRoutine_8679c0();
+void GameHr_8679c0();
 void __cxa_guard_release(__int64);
 __int64 game_gameui_anonymous_1738620(__int64 a1, int a2, char a3);
 float LayoutAccessor_15638b0_alt1(__int64*, const char*, char);
@@ -450,7 +450,7 @@ __int64 game_gameui_anonymous_1738620(__int64 a1, int a2, char a3)
     GameData_2262d20 = 0;
     GameData_2262d58 = 13;
     GameData_2262d60 = 0;
-    GameData_2262d68 = (__int64)GameRoutine_1738e80;
+    GameData_2262d68 = (__int64)GameHr_1738e80;
     GameData_2262d70 = 0;
     GameData_2262d78 = 0;
     GameData_2262d80 = 0;
@@ -690,7 +690,7 @@ __int64 game_gameui_anonymous_1738620(__int64 a1, int a2, char a3)
   *(_DWORD*)(v10 + 292) = 2;
   *(_QWORD*)(v10 + 24) = 0;
   *(_QWORD*)(v7 + 1080) = v10 + 24;
-  GameRoutine_8679c0();
+  GameHr_8679c0();
   v12 = game_ProcGameSkipView_instance_;
   if (game_ProcGameSkipView_instance_ != 0) {
     v13 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156);
@@ -737,8 +737,8 @@ __int64 game_gameui_anonymous_1738620(__int64 a1, int a2, char a3)
   LABEL_18:
     v18 = game_util_Format("%s_%s_%d", "Part", "Ism", 3);
     v25 = game_util_Format("%s/%s", "000", v18);
-    v19 = GameRoutine_1a09c70(v25);
-    GameRoutine_878ea0((void*)((__int64)&v26_.v26), (const char**)&v25);
+    v19 = strlen_plt(v25);
+    GameHr_878ea0((void*)((__int64)&v26_.v26), (const char**)&v25);
     v15 = v26_.v26;
     if ((_BYTE)v26_.v26 != 0) {
       if ((v26_.v28 & 0x40) == 0) {

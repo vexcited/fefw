@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_15a2880(__int64* result, __int64*, __int64*, __int64*);
+__int64* GameHr_15a2880(__int64* result, __int64*, __int64*, __int64*);
 __int64* game_821090(int);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -190,7 +190,7 @@ bool game_gameui_15a2a40(__int64* a1, __int64* a2)
     }
     if (v2 != 4) {
       if (v2 == 5) {
-        GameRoutine_15a2880(a1, a1 + 1, a1 + 2, a1 + 3);
+        GameHr_15a2880(a1, a1 + 1, a1 + 2, a1 + 3);
         {
           v7 = *(a2 - 1);
           __asm__ volatile("" ::"r"(v7));
@@ -247,7 +247,7 @@ bool game_gameui_15a2a40(__int64* a1, __int64* a2)
       }
       goto LABEL_17;
     }
-    GameRoutine_15a2880(a1, a1 + 1, a1 + 2, a2 - 1);
+    GameHr_15a2880(a1, a1 + 1, a1 + 2, a2 - 1);
     return true;
   }
   if ((unsigned __int64)v2 < 2) {

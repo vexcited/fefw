@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
-__int64 GameRoutine_17b8f40(__int64, char);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_17b8f40(__int64, char);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_hub_ProgressEventView_instance__ptr[6];
@@ -21,7 +21,7 @@ extern __int64 GameData_2259528;
 __int64 GameRoutine_15e1310();
 __int64 game_gameui_15e12f4()
 {
-  return GameRoutine_2b0((__int64)GameRoutine_15ddb90,
+  return GameHr_2b0((__int64)GameRoutine_15ddb90,
                          (__int64)&GameData_22594f8,
                          (__int64)&GameData_1f50948);
 }
@@ -45,7 +45,7 @@ void game_gameui_15e1310(__int64* a1)
 
 __int64 game_gameui_15e51c4()
 {
-  return GameRoutine_2b0((__int64)GameRoutine_15e1310,
+  return GameHr_2b0((__int64)GameRoutine_15e1310,
                          (__int64)&GameData_2259528,
                          (__int64)&GameData_1f50948);
 }
@@ -95,7 +95,7 @@ __int64 game_gameui_17bb860(__int64 result)
     }
   LABEL_15:
     if (result != 0 && (*(_BYTE*)(v1 + 190) & 1) != 0) {
-      result = GameRoutine_17b8f40(result, 1);
+      result = GameHr_17b8f40(result, 1);
     }
     *(_BYTE*)(v1 + 152) = 0;
   }

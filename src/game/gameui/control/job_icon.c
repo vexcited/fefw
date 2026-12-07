@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18a6760(__int64, _QWORD*, _QWORD*, char, char);
-__int64 GameRoutine_18b2d50(_QWORD, _QWORD);
-__int64 GameRoutine_18b2e10(_QWORD, _QWORD);
+__int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_control_18a6760(__int64, _QWORD*, _QWORD*, char, char);
+__int64 HelpableElement_18b2d50(_QWORD, _QWORD);
+__int64 HelpableElement_18b2e10(_QWORD, _QWORD);
 __int64 GameRoutine_19a8d80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
@@ -92,7 +92,7 @@ extern GameAlign_1a8f93c GameData_1a8f93c;
 typedef __int64 GameAlign_1aec02e __attribute__((aligned(2)));
 extern GameAlign_1aec02e GameData_1aec02e;
 unsigned __int64 strlen(const char*);
-unsigned __int8* GameRoutine_a539c0(unsigned __int8* result, __int64,
+unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
                                     unsigned __int64);
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
@@ -456,7 +456,7 @@ __int64 JobIcon_19a8d80(__int64 a1, __int64 a2, char a3, unsigned int* a4,
               v19[v27] = 0;
             }
             else {
-              GameRoutine_a539c0((unsigned __int8*)&v128_.v128, v27, v28);
+              GameHr_a539c0((unsigned __int8*)&v128_.v128, v27, v28);
             }
           }
         }
@@ -1187,7 +1187,7 @@ __int64 JobIcon_19a9dd0(__int64 a1, __int64 a2, __int64 a3)
   _BOOL8 v4;
 
   v4 = a2 != 0 && game_Unit_GetJob(a2) == a3;
-  return GameRoutine_157ac20(a1 + 88, "IconEquip", v4, 1);
+  return GameHr_157ac20(a1 + 88, "IconEquip", v4, 1);
 }
 
 __int64 JobIcon_19a9e30(__int64 a1)
@@ -1277,7 +1277,7 @@ __int64 JobIcon_19a9fc0(__int64 result, __int64* a2)
         v3 = result;
         result = *a2;
         if (*a2 != 0) {
-          result = GameRoutine_18a6760(*a2, *(_QWORD**)(v2 + 1096),
+          result = game_gameui_control_18a6760(*a2, *(_QWORD**)(v2 + 1096),
                                        *(_QWORD**)(v2 + 1088), 1,
                                        *(_BYTE*)(v2 + 1109) == 2);
         }
@@ -1295,7 +1295,7 @@ __int64 JobIcon_19a9fc0(__int64 result, __int64* a2)
 __int64 JobIcon_19aa070(__int64 result, char a2)
 {
   if ((a2 & 1) != 0 || *(_BYTE*)(result + 1110) != 2) {
-    return GameRoutine_18b2d50(result, a2 & 1);
+    return HelpableElement_18b2d50(result, a2 & 1);
   }
   return result;
 }
@@ -1303,7 +1303,7 @@ __int64 JobIcon_19aa070(__int64 result, char a2)
 __int64 JobIcon_19aa090(__int64 result, char a2)
 {
   if ((a2 & 1) != 0 || *(_BYTE*)(result + 1110) != 1) {
-    return GameRoutine_18b2e10(result, a2 & 1);
+    return HelpableElement_18b2e10(result, a2 & 1);
   }
   return result;
 }

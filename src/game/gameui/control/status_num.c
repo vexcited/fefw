@@ -5,9 +5,9 @@
 _QWORD* Element_1886290(__int64, _QWORD*);
 _QWORD* GameRoutine_188fdc0(__int64, int, int, int, int, unsigned __int8, int,
                             char, int);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -34,7 +34,7 @@ __int64 GameRoutine_188fdc0_alt1(__int64, int, int, int, int, unsigned __int8,
 __int64 GameRoutine_188fdc0_alt2(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  _QWORD, _QWORD,
                                  _DWORD) __asm__("GameRoutine_188fdc0");
-__int64 GameRoutine_576600(_QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_alt1(_QWORD) __asm__("__cxa_guard_acquire");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -81,20 +81,20 @@ _QWORD* StatusNum_188fdc0(__int64 a1, int a2, int a3, int a4, int a5,
 __int64 Element_1884860_alt1(__int64, __int64, __int64,
                              __int64) __asm__("Element_1884860");
 __int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 ui_control_1888c80(__int64, __int64, __int64);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_2100aa8[])();
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 _QWORD* StatusNum_1890820(__int64 a1, unsigned int a2, unsigned int a3);
@@ -460,7 +460,7 @@ __int64 StatusNum_1890220(__int64 a1, int a2, int a3, int a4, char a5, char a6,
     if (v15 != nullptr) {
     LABEL_11:
       if (a2 < 0 || (a6 & 1) == 0) {
-        GameRoutine_156c910(v14, "%d", 1, a2);
+        game_156c910(v14, "%d", 1, a2);
       }
       else {
         v20_.v23 = -1;
@@ -483,8 +483,8 @@ __int64 StatusNum_1890220(__int64 a1, int a2, int a3, int a4, char a5, char a6,
         v20_.v35 = 8;
         v20_.v21 = -65529;
         v20_.v22 = -65528;
-        v18 = (const char*)GameRoutine_a4dbe0(v17, "MID_Sys_Plus", 0, v20_.v20);
-        GameRoutine_156c910(v14, "%s%d", 2, v18, a2);
+        v18 = (const char*)task_a4dbe0(v17, "MID_Sys_Plus", 0, v20_.v20);
+        game_156c910(v14, "%s%d", 2, v18, a2);
       }
     }
   }
@@ -539,7 +539,7 @@ __int64 StatusNum_1890420(__int64 a1, unsigned int a2, unsigned int a3,
     if (v11 != nullptr) {
     LABEL_11:
       if ((a2 & 0x80000000) != 0 || (a5 & 1) == 0) {
-        GameRoutine_156c910(v10, "%d", 1, a2);
+        game_156c910(v10, "%d", 1, a2);
       }
       else {
         v16_.v19 = -1;
@@ -562,8 +562,8 @@ __int64 StatusNum_1890420(__int64 a1, unsigned int a2, unsigned int a3,
         v16_.v31 = 8;
         v16_.v17 = -65529;
         v16_.v18 = -65528;
-        v14 = (const char*)GameRoutine_a4dbe0(v13, "MID_Sys_Plus", 0, v16_.v16);
-        GameRoutine_156c910(v10, "%s%d", 2, v14, a2);
+        v14 = (const char*)task_a4dbe0(v13, "MID_Sys_Plus", 0, v16_.v16);
+        game_156c910(v10, "%s%d", 2, v14, a2);
       }
     }
   }
@@ -617,7 +617,7 @@ __int64 StatusNum_1890620(__int64 a1, int a2, int a3, int a4, char a5, int a6)
     if (v13 != nullptr) {
     LABEL_11:
       if (a2 < 0 || (a5 & 1) == 0) {
-        GameRoutine_156c910(v12, "%d", 1, a2);
+        game_156c910(v12, "%d", 1, a2);
       }
       else {
         v18_.v21 = -1;
@@ -640,8 +640,8 @@ __int64 StatusNum_1890620(__int64 a1, int a2, int a3, int a4, char a5, int a6)
         v18_.v33 = 8;
         v18_.v19 = -65529;
         v18_.v20 = -65528;
-        v16 = (const char*)GameRoutine_a4dbe0(v15, "MID_Sys_Plus", 0, v18_.v18);
-        GameRoutine_156c910(v12, "%s%d", 2, v16, a2);
+        v16 = (const char*)task_a4dbe0(v15, "MID_Sys_Plus", 0, v18_.v18);
+        game_156c910(v12, "%s%d", 2, v16, a2);
       }
     }
   }
@@ -854,12 +854,12 @@ __int64 StatusNum_1890ba0(__int64 a1, int* a2, char a3, char a4, char a5)
       v32_.v49 = 8;
       v32_.v35 = -65529;
       v32_.v36 = -65528;
-      v22 = (const char*)GameRoutine_a4dbe0(v21, "MID_Sys_Plus", 0, v32_.v32);
-      GameRoutine_156c910(v10, "%s%d", 2, v22, v14);
+      v22 = (const char*)task_a4dbe0(v21, "MID_Sys_Plus", 0, v32_.v32);
+      game_156c910(v10, "%s%d", 2, v22, v14);
       goto LABEL_25;
     }
   LABEL_24:
-    GameRoutine_156c910(v10, "%d", 1, v14);
+    game_156c910(v10, "%d", 1, v14);
     goto LABEL_25;
   }
   if (v13 != 9) {
@@ -875,7 +875,7 @@ __int64 StatusNum_1890ba0(__int64 a1, int* a2, char a3, char a4, char a5)
     if ((int)(v16 + v15) >= 1) {
       v17 = a2[6];
       if ((_DWORD)v15 == v16) {
-        GameRoutine_156c910(v10, "%d", 1, v15);
+        game_156c910(v10, "%d", 1, v15);
       }
       else {
         if ((a5 & 1) != 0) {
@@ -884,7 +884,7 @@ __int64 StatusNum_1890ba0(__int64 a1, int* a2, char a3, char a4, char a5)
         else {
           v31 = "-";
         }
-        GameRoutine_156c910(v10, "%d%s%d", 3, v15, v31, v16);
+        game_156c910(v10, "%d%s%d", 3, v15, v31, v16);
       }
       v29 = -1;
       v25 = a3 & 1;
@@ -919,8 +919,8 @@ __int64 StatusNum_1890ba0(__int64 a1, int* a2, char a3, char a4, char a5)
   v32_.v35 = -65529;
   v32_.v36 = -65528;
   percent =
-      (const char*)GameRoutine_a4dbe0(v20, "MID_Sys_Percent", 0, v32_.v32);
-  GameRoutine_156c910(v10, "%d%s", 2, v19, percent);
+      (const char*)task_a4dbe0(v20, "MID_Sys_Percent", 0, v32_.v32);
+  game_156c910(v10, "%d%s", 2, v19, percent);
 LABEL_25:
   v23 = a2[4];
   v24 = a2[5];
