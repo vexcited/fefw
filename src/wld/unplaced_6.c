@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -20,8 +20,8 @@ void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_c53620();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void wld_c52ad0(PSEUDO_X8 x8_, __int64 a1);
-__int64* GameRoutine_b3f940(_QWORD*, const char*);
-__int64* GameRoutine_b3fa80(_QWORD*, const char*);
+__int64* GameHr_b3f940(_QWORD*, const char*);
+__int64* GameHr_b3fa80(_QWORD*, const char*);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -39,14 +39,14 @@ extern __int64 GameData_212e9c8[5];
 extern __int64 GameData_212e9d0[4];
 float cosf(float);
 float sinf(float);
-void GameRoutine_c4c550(float*, float*, _QWORD*, char);
+void GameHr_c4c550(float*, float*, _QWORD*, char);
 void wld_c4a9a0(__int64* a1, _DWORD* a2);
 __attribute__((swiftcall)) void wld_c52150(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void wld_c525f0(PSEUDO_X8 x8_, __int64 a1);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-float GameRoutine_1a09fb0(float);
-float GameRoutine_1a09fc0(float);
-float GameRoutine_1a0a550(float, float);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+float sinf_plt(float);
+float cosf_plt(float);
+float powf_plt(float, float);
 unsigned __int128 wld_c4c260(_DWORD* a1, float** a2);
 
 void wld_c4a9a0(__int64* a1, _DWORD* a2)
@@ -615,28 +615,28 @@ void wld_c4a9a0(__int64* a1, _DWORD* a2)
     f_.v304 = v84[12] + (float)((float)(v85[12] - v84[12]) * v82);
     f_.v343 = v91;
     f_.v318 = v84[1] + (float)((float)(v85[1] - v84[1]) * v82);
-    v93 = GameRoutine_1a09fb0(v88 * 0x1.1df46a0000000p-6f),
+    v93 = sinf_plt(v88 * 0x1.1df46a0000000p-6f),
     v262 = COERCE_AS(__typeof__(v262),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     *(float*)&f_.v306 =
-        -(float)(v93 * GameRoutine_1a09fc0(v87 * 0x1.1df46a0000000p-6f)),
+        -(float)(v93 * cosf_plt(v87 * 0x1.1df46a0000000p-6f)),
     v262 = COERCE_AS(__typeof__(v262),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    *(float*)&f_.v302 = -GameRoutine_1a09fb0(v87 * 0x1.1df46a0000000p-6f),
+    *(float*)&f_.v302 = -sinf_plt(v87 * 0x1.1df46a0000000p-6f),
     v262 = COERCE_AS(__typeof__(v262),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    v94 = GameRoutine_1a09fc0(v92),
+    v94 = cosf_plt(v92),
     v262 = COERCE_AS(__typeof__(v262),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    v95 = GameRoutine_1a09fc0(v87 * 0x1.1df46a0000000p-6f),
+    v95 = cosf_plt(v87 * 0x1.1df46a0000000p-6f),
     v262 = COERCE_AS(__typeof__(v262),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v270 = COERCE_AS(__typeof__(v270),
@@ -653,28 +653,28 @@ void wld_c4a9a0(__int64* a1, _DWORD* a2)
       f_.v334 = __PAIR64__(LODWORD(f_.v325), LODWORD(f_.v336));
       f_.v314 = v86 + (float)(f_.v313 * v82);
       f_.v332 = v97;
-      v151 = GameRoutine_1a09fb0(v99 * 0x1.1df46a0000000p-6f),
+      v151 = sinf_plt(v99 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       *(float*)&f_.v327 =
-          -(float)(v151 * GameRoutine_1a09fc0(v98 * 0x1.1df46a0000000p-6f)),
+          -(float)(v151 * cosf_plt(v98 * 0x1.1df46a0000000p-6f)),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&f_.v308 = -GameRoutine_1a09fb0(v98 * 0x1.1df46a0000000p-6f),
+      *(float*)&f_.v308 = -sinf_plt(v98 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v152 = GameRoutine_1a09fc0(v99 * 0x1.1df46a0000000p-6f),
+      v152 = cosf_plt(v99 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      f_.v303 = v152 * GameRoutine_1a09fc0(v98 * 0x1.1df46a0000000p-6f),
+      f_.v303 = v152 * cosf_plt(v98 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
@@ -695,54 +695,54 @@ void wld_c4a9a0(__int64* a1, _DWORD* a2)
       else {
         v159 = -0x1.99999a0000000p-4f;
       }
-      v160 = GameRoutine_1a09fb0(v155 * 0x1.1df46a0000000p-6f),
+      v160 = sinf_plt(v155 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&f_.v319 = -(float)(v160 * GameRoutine_1a09fc0(v158)),
+      *(float*)&f_.v319 = -(float)(v160 * cosf_plt(v158)),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&f_.v309 = -GameRoutine_1a09fb0(v158),
+      *(float*)&f_.v309 = -sinf_plt(v158),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v161 = GameRoutine_1a09fc0(v157),
+      v161 = cosf_plt(v157),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      f_.v300 = v161 * GameRoutine_1a09fc0(v158),
+      f_.v300 = v161 * cosf_plt(v158),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       f_.v310 = COERCE_AS(float32x4_t, __PAIR64__(f_.v309, f_.v319));
-      v162 = GameRoutine_1a09fb0(v156 * 0x1.1df46a0000000p-6f),
+      v162 = sinf_plt(v156 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       *(float*)&f_.v320 =
-          -(float)(v162 * GameRoutine_1a09fc0(v159 * 0x1.1df46a0000000p-6f)),
+          -(float)(v162 * cosf_plt(v159 * 0x1.1df46a0000000p-6f)),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&f_.v297 = -GameRoutine_1a09fb0(v159 * 0x1.1df46a0000000p-6f),
+      *(float*)&f_.v297 = -sinf_plt(v159 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v163 = GameRoutine_1a09fc0(v156 * 0x1.1df46a0000000p-6f),
+      v163 = cosf_plt(v156 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v164 = v163 * GameRoutine_1a09fc0(v159 * 0x1.1df46a0000000p-6f),
+      v164 = v163 * cosf_plt(v159 * 0x1.1df46a0000000p-6f),
       v262 = COERCE_AS(__typeof__(v262),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v270 = COERCE_AS(__typeof__(v270),
@@ -1312,27 +1312,27 @@ void wld_c4a9a0(__int64* a1, _DWORD* a2)
   v62 = v58 * 0x1.1df46a0000000p-6f;
   v63 = (float)(*v56 + (float)((float)(*v57 - *v56) * v48)) *
         0x1.1df46a0000000p-6f;
-  v64 = GameRoutine_1a09fb0(v58 * 0x1.1df46a0000000p-6f),
+  v64 = sinf_plt(v58 * 0x1.1df46a0000000p-6f),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  *(float*)&f_.v329 = -(float)(v64 * GameRoutine_1a09fc0(v63)),
+  *(float*)&f_.v329 = -(float)(v64 * cosf_plt(v63)),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  *(float*)&f_.v324 = -GameRoutine_1a09fb0(v63),
+  *(float*)&f_.v324 = -sinf_plt(v63),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v65 = GameRoutine_1a09fc0(v62),
+  v65 = cosf_plt(v62),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v66 = GameRoutine_1a09fc0(v63),
+  v66 = cosf_plt(v63),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
@@ -1435,27 +1435,27 @@ void wld_c4a9a0(__int64* a1, _DWORD* a2)
   v137 = v70 * 0x1.1df46a0000000p-6f;
   v138 = v69 * 0x1.1df46a0000000p-6f;
   f_.v307 = v68;
-  v139 = GameRoutine_1a09fb0(v70 * 0x1.1df46a0000000p-6f),
+  v139 = sinf_plt(v70 * 0x1.1df46a0000000p-6f),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  *(float*)&f_.v331 = -(float)(v139 * GameRoutine_1a09fc0(v138)),
+  *(float*)&f_.v331 = -(float)(v139 * cosf_plt(v138)),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  *(float*)&f_.v326 = -GameRoutine_1a09fb0(v138),
+  *(float*)&f_.v326 = -sinf_plt(v138),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v140 = GameRoutine_1a09fc0(v137),
+  v140 = cosf_plt(v137),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v141 = GameRoutine_1a09fc0(v138),
+  v141 = cosf_plt(v138),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
@@ -1491,12 +1491,12 @@ LABEL_181:
       (LANES64(v238).n64_u8[4] & 1) != 0) {
     *v237 = v2;
   }
-  v239 = GameRoutine_b3fa80((_QWORD*)(*(_QWORD*)(v7 + 288) + 592LL), "Moon"),
+  v239 = GameHr_b3fa80((_QWORD*)(*(_QWORD*)(v7 + 288) + 592LL), "Moon"),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v240 = GameRoutine_b3f940((_QWORD*)(*(_QWORD*)(v7 + 288) + 592LL), "Sun"),
+  v240 = GameHr_b3f940((_QWORD*)(*(_QWORD*)(v7 + 288) + 592LL), "Sun"),
   v262 = COERCE_AS(__typeof__(v262),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v270 = COERCE_AS(__typeof__(v270),
@@ -1643,7 +1643,7 @@ LABEL_208:
       }
     }
     else {
-      GameRoutine_c4c550((float*)a1, (float*)&f_.v346, a1 + 15, 1),
+      GameHr_c4c550((float*)a1, (float*)&f_.v346, a1 + 15, 1),
           v262 = COERCE_AS(__typeof__(v262),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v270 = COERCE_AS(__typeof__(v270),
@@ -1655,7 +1655,7 @@ LABEL_208:
       a1[10] = f_.v346;
       *((_DWORD*)a1 + 22) = f_.v347;
       if ((*((_BYTE*)a1 + 169) & 1) == 0) {
-        GameRoutine_1a0b950(*(_QWORD*)(v253 + 288) + 192LL,
+        memcpy_plt(*(_QWORD*)(v253 + 288) + 192LL,
                             *(_QWORD*)(v253 + 288) + 8LL, 0xB8u),
             v262 = COERCE_AS(__typeof__(v262),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1676,7 +1676,7 @@ LABEL_208:
     f_.v344 = v268;
     f_.v345 = v270;
     if (v269 != (_DWORD)v268 || *((float*)a1 + 24) != *((float*)&v268 + 1)) {
-      GameRoutine_c4c550((float*)a1, (float*)&f_.v344, a1 + 18, 0),
+      GameHr_c4c550((float*)a1, (float*)&f_.v344, a1 + 18, 0),
           v262 = COERCE_AS(__typeof__(v262),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v270 = COERCE_AS(__typeof__(v270),
@@ -1955,11 +1955,11 @@ unsigned __int128 wld_c4c260(_DWORD* a1, float** a2)
               if (v29 <= 0x0.0p+0f) {
                 if (v29 < 0x0.0p+0f) {
                   v25 = 0x1.0000000000000p+0f -
-                        GameRoutine_1a0a550(0x1.0000000000000p+0f - v25, -v29);
+                        powf_plt(0x1.0000000000000p+0f - v25, -v29);
                 }
               }
               else {
-                v25 = GameRoutine_1a0a550(v25, v29);
+                v25 = powf_plt(v25, v29);
               }
             }
             v14 = *(float*)(*((_QWORD*)v15 + 4) + v22 + 4) +
@@ -1975,11 +1975,11 @@ unsigned __int128 wld_c4c260(_DWORD* a1, float** a2)
               if (v32 <= 0x0.0p+0f) {
                 if (v32 < 0x0.0p+0f) {
                   v31 = 0x1.0000000000000p+0f -
-                        GameRoutine_1a0a550(0x1.0000000000000p+0f - v31, -v32);
+                        powf_plt(0x1.0000000000000p+0f - v31, -v32);
                 }
               }
               else {
-                v31 = GameRoutine_1a0a550(v31, v32);
+                v31 = powf_plt(v31, v32);
               }
             }
             v33 = *(float*)(*((_QWORD*)v15 + 4) + v22 + 4);
@@ -1992,11 +1992,11 @@ unsigned __int128 wld_c4c260(_DWORD* a1, float** a2)
         if (v34 <= 0x0.0p+0f) {
           if (v34 < 0x0.0p+0f) {
             v14 = 0x1.0000000000000p+0f -
-                  GameRoutine_1a0a550(0x1.0000000000000p+0f - v14, -v34);
+                  powf_plt(0x1.0000000000000p+0f - v14, -v34);
           }
         }
         else {
-          v14 = GameRoutine_1a0a550(v14, v34);
+          v14 = powf_plt(v14, v34);
         }
       }
       v26 = (unsigned __int64)LODWORD(v14) << 32;
@@ -2144,7 +2144,7 @@ __attribute__((swiftcall)) void wld_c52150(PSEUDO_X8 x8_, __int64 a1)
   else {
     v11 = (unsigned __int64)LOBYTE(f_.v45[0]) >> 1;
   }
-  v12 = (__int64*)GameRoutine_1a09ce0((__int64)f_.v47, v10, v11);
+  v12 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)f_.v47, v10, v11);
   v13 = *v12;
   v14 = v12[1];
   *v12 = 0;
@@ -2465,7 +2465,7 @@ __attribute__((swiftcall)) void wld_c525f0(PSEUDO_X8 x8_, __int64 a1)
   else {
     v11 = (unsigned __int64)LOBYTE(v45_.v45[0]) >> 1;
   }
-  v12 = (__int64*)GameRoutine_1a09ce0((__int64)&v48_.v47, v10, v11);
+  v12 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v48_.v47, v10, v11);
   v13 = *v12;
   v14 = v12[1];
   *v12 = 0;
@@ -2755,7 +2755,7 @@ __attribute__((swiftcall)) void wld_c52ad0(PSEUDO_X8 x8_, __int64 a1)
   else {
     v12 = (unsigned __int64)LOBYTE(f_.v46[0]) >> 1;
   }
-  v13 = (__int64*)GameRoutine_1a09ce0((__int64)f_.v48, v11, v12);
+  v13 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)f_.v48, v11, v12);
   v14 = *v13;
   v15 = v13[1];
   *v13 = 0;

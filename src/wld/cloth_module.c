@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a59790(__int64 result);
+__int64 GameHr_a59790(__int64 result);
 __int64 Model_a66d00(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -12,7 +12,7 @@ extern _UNKNOWN* GameData_212df10;
 extern __int64 (*wld_ClothModule_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212df08;
-void __attribute__((noreturn)) GameRoutine_8123d0(void);
+void __attribute__((noreturn)) GameHr_8123d0(void);
 __int64
 ClothModule_Destructor_alt1(__int64 result) __asm__("ClothModule_Destructor");
 __int64 ClothModule_DeletingDestructor_alt1(__int64 a1) __asm__(
@@ -23,7 +23,7 @@ __int64 Model_a66980(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fbfd68[])();
 extern __int64 as_g_base_frame_counter;
 unsigned __int64 CharacterBuilder_a585e0(unsigned __int64 result, __int64);
-void GameRoutine_a58fe0(__int64, __int64, float32x4_t*, char, float32x4_t _Q0,
+void llvm_libcxx_21_libcxx_include___vector_a58fe0(__int64, __int64, float32x4_t*, char, float32x4_t _Q0,
                         double, double, double, double, long double);
 _QWORD* wld_ClothModule_ClothModule_alt1(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
@@ -41,7 +41,7 @@ void CharacterBuilder_a585e0_alt1(__int64*,
 void CharacterBuilder_a59790(__int64);
 void GameHr_a577c0(__int64, __int64, int, char);
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -233,7 +233,7 @@ void wld_ClothModule_ClothModule_lambda0_Invoke(__int64 a1, float32x4_t a2,
     // The ldr into s0 clears the upper lanes.
     a2 = vreinterpretq_f32_u32(
         (uint32x4_t){*(_DWORD*)(as_g_base_frame_counter + 156)});
-    GameRoutine_a58fe0(v7 + 24, *(_QWORD*)(v7 + 72), *(float32x4_t**)(v7 + 80),
+    llvm_libcxx_21_libcxx_include___vector_a58fe0(v7 + 24, *(_QWORD*)(v7 + 72), *(float32x4_t**)(v7 + 80),
                        *(_BYTE*)(v7 + 96), a2, a3, a4, a5, a6, a7);
   }
 }

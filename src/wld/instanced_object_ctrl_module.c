@@ -27,10 +27,10 @@ float32x4_t InstanceModel_19862d0(__int64, int, float32x4_t*, float32x4_t*,
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void InstancedObjectCtrlModule_Unknown7(_QWORD* a1, long double a2);
-__int64 GameRoutine_193b020(__int64*, __int64, int);
+__int64 GameHr_193b020(__int64*, __int64, int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-void GameRoutine_1943530(_QWORD*, int);
+void GameHr_1943530(_QWORD*, int);
 void InstancedObjectCtrlModule_193bb40(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -378,7 +378,7 @@ void InstancedObjectCtrlModule_193bb40(__int64 a1)
             v18 = 0;
             v19 = (unsigned int)v15;
             do {
-              GameRoutine_1943530(
+              GameHr_1943530(
                   (_QWORD*)(*(_QWORD*)(*(_QWORD*)(v16 + 80) + v17) + 32 * v19),
                   v7);
               ++v18;
@@ -399,7 +399,7 @@ void InstancedObjectCtrlModule_193bb40(__int64 a1)
               else {
                 v25 = 72;
               }
-              GameRoutine_193b020((__int64*)(v24 + 40), *(_QWORD*)(v13 + v25),
+              GameHr_193b020((__int64*)(v24 + 40), *(_QWORD*)(v13 + v25),
                                   v23);
             }
             ++v23;

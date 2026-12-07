@@ -7,7 +7,7 @@ bool GameRoutine_c05fb0(_QWORD*, __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 float GameStringReads_c3cd70(__int64, char*);
 int** Components_a8a090(int** result, int**, int**, int**, int**);
-void GameRoutine_c3b780(__int64, _QWORD*);
+void wld_c3b780(__int64, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 bool wld_a8a220(int** a1, int** a2);
 void wld_c3b610(__int64 a1, unsigned int** a2);
@@ -300,7 +300,7 @@ void wld_c3b610(__int64 a1, unsigned int** a2)
   } v9_;
   unsigned int v11;
 
-  GameRoutine_c3b780(a1, a2);
+  wld_c3b780(a1, a2);
   v9_.v10 = (_DWORD*)(a1 + 248);
   v9_.v9[0] = 0x615272656E6E6916LL;
   v9_.v9[1] = 1937074532;
@@ -356,7 +356,7 @@ void wld_c3e760(__int64 a1, unsigned int** a2)
   } v14_;
   unsigned int v16;
 
-  GameRoutine_c3b780(a1, a2);
+  wld_c3b780(a1, a2);
   v14_.v15 = (_DWORD*)(a1 + 256);
   v14_.v14[0] = 0x6974636572696412LL;
   v14_.v14[1] = 28271;

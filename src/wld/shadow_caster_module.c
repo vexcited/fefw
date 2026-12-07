@@ -7,7 +7,7 @@ __int64 __cxa_guard_release(_QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212df10;
 extern int* GameData_212df08;
-void __attribute__((noreturn)) GameRoutine_8123d0(void);
+void __attribute__((noreturn)) GameHr_8123d0(void);
 __int64 ShadowCasterModule_Unknown5(__int64 result);
 
 __int64 ShadowCasterModule_Unknown5(__int64 result)
@@ -95,7 +95,7 @@ __int64 ShadowCasterModule_Unknown5(__int64 result)
         }
         v13 = result + 16LL * v12;
         if ((*(_BYTE*)(v13 + 36) & 1) == 0) {
-          GameRoutine_8123d0();
+          GameHr_8123d0();
         }
         v14 = *(_DWORD*)(v13 + 24);
         v15 = *(_DWORD*)(v13 + 28);

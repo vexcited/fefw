@@ -16,8 +16,8 @@ _QWORD* GameRoutine_c032b0(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, __int64, unsigned __int64,
                                            __int64);
 __int64 ElfFile_631220(__int64*, __int64);
-__int64 GameRoutine_a81a70(__int64, unsigned __int64);
-__int64 GameRoutine_c14e30(__int64, __int64, unsigned __int64);
+__int64 GameHr_a81a70(__int64, unsigned __int64);
+__int64 GameHr_c14e30(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -275,7 +275,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
       v26 = *(_QWORD*)v3;
       v27 = *(const char**)(*((_QWORD*)v9 + 4) + 8 * v20);
       v28 = strlen_alt1(v27);
-      v29 = GameRoutine_c14e30(v26, (__int64)v27, v28);
+      v29 = GameHr_c14e30(v26, (__int64)v27, v28);
       if (v29 != 0) {
         v30 = *(_QWORD**)(v3 + 16);
         v31 = *(_QWORD*)(v3 + 24);
@@ -363,7 +363,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
     do {
       v51 = *(const char**)(*((_QWORD*)v9 + 3) + v47);
       v52 = strlen_alt1(v51);
-      v53 = GameRoutine_a81a70((__int64)v51, v52);
+      v53 = GameHr_a81a70((__int64)v51, v52);
       v55 = *(_DWORD**)(v3 + 40);
       v54 = *(_QWORD*)(v3 + 48);
       if ((unsigned __int64)v55 < v54) {

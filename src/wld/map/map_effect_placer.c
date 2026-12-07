@@ -4,8 +4,8 @@
 
 __int64 GameRoutine_198c1e0(_QWORD, _QWORD, _QWORD, float);
 __int64 GameRoutine_c24fe0(_QWORD);
-__int64 GameRoutine_c25240(_QWORD, _QWORD);
-__int64 GameRoutine_c253a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_c25240(_QWORD, _QWORD);
+__int64 GameHr_c253a0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_211d628[])();
@@ -16,12 +16,12 @@ __int64 wld_map_MapEffectPlacer_PlaceCommon_lambda0_Invoke(__int64 result);
 __int64 wld_map_MapEffectPlacer_PlaceTagged_lambda0_Invoke(__int64 result);
 __attribute__((swiftcall)) void wld_c2c890(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14a1e70(_QWORD, float);
+__int64 GameHr_14a1e70(_QWORD, float);
 __int64 GameRoutine_14a3920(long double, long double);
-__int64 GameRoutine_14a3a60(_QWORD, _QWORD, long double);
+__int64 GameHr_14a3a60(_QWORD, _QWORD, long double);
 __int64 GameRoutine_98ed40(_QWORD);
-__int64 GameRoutine_bd16c0(_QWORD, _QWORD);
-__int64 GameRoutine_c26680(_QWORD, _QWORD);
+__int64 wld_bd16c0(_QWORD, _QWORD);
+__int64 GameHr_c26680(_QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 ObjectGroup_c24fe0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -48,16 +48,16 @@ __attribute__((swiftcall)) void
 wld_c2c890_alt1(PSEUDO_X8, __int64, __int64,
                 unsigned __int64) __asm__("wld_c2c890");
 __int64** GameRoutine_14a1e70_alt1(__int64** result,
-                                   float) __asm__("GameRoutine_14a1e70");
+                                   float) __asm__("GameHr_14a1e70");
 __int64*
 GameRoutine_14a3a60_alt1(__int64*,
-                         unsigned __int8*) __asm__("GameRoutine_14a3a60");
+                         unsigned __int8*) __asm__("GameHr_14a3a60");
 __int64* Manager_bc6460_alt1(float*, __int64, char) __asm__("Manager_bc6460");
 unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
                                            char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_98ed40(__int64);
-__int64 GameRoutine_bd16c0_alt1(_QWORD*, __int64) __asm__("GameRoutine_bd16c0");
+__int64 GameRoutine_bd16c0_alt1(_QWORD*, __int64) __asm__("wld_bd16c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -117,7 +117,7 @@ __int64 wld_map_MapEffectPlacer_PlaceCommon(__int64 a1, __int64* a2, float a3)
                               memory_order_relaxed);
   }
   GameRoutine_c24fe0(v9);
-  result = GameRoutine_c25240(v9 + 200, (int)v6);
+  result = GameHr_c25240(v9 + 200, (int)v6);
   v11 = (_DWORD*)a2[9];
   v12 = (_DWORD*)a2[10];
   if (v11 != v12) {
@@ -196,7 +196,7 @@ __int64 wld_map_MapEffectPlacer_PlaceCommon(__int64 a1, __int64* a2, float a3)
     v22_.v22[0] = GameData_211d628;
     v22_.v22[1] = a2;
     v22_.v22[2] = v19;
-    GameRoutine_c253a0(v17, &v24_.v24, v22_.v22);
+    GameHr_c253a0(v17, &v24_.v24, v22_.v22);
     result = (__int64)v22_.v23;
     if (v22_.v23 == v22_.v22) {
       v20 = 32;
@@ -1292,7 +1292,7 @@ void wld_map_MapEffectPlacer_PlaceTagged(_QWORD* a1, __int64 a2, __int64 a3,
                                 memory_order_relaxed);
     }
     ObjectGroup_c24fe0(v13);
-    GameRoutine_c25240(v13 + 200, (int)v10);
+    GameHr_c25240(v13 + 200, (int)v10);
     v14 = *(_DWORD**)(a2 + 48);
     v15 = *(_DWORD**)(a2 + 56);
     if (v14 != v15) {
@@ -1302,7 +1302,7 @@ void wld_map_MapEffectPlacer_PlaceTagged(_QWORD* a1, __int64 a2, __int64 a3,
         if (((*(_QWORD*)(*(_QWORD*)(a2 + 24) + 8 * (v17 >> 6)) >> v17) & 1) ==
             0) {
           v18 = (float32x4_t*)(*(_QWORD*)a2 + 288LL * (unsigned int)v17);
-          if ((GameRoutine_c26680(&v18[10], a3) & 1) != 0) {
+          if ((GameHr_c26680(&v18[10], a3) & 1) != 0) {
             break;
           }
         }
@@ -1374,7 +1374,7 @@ void wld_map_MapEffectPlacer_PlaceTagged(_QWORD* a1, __int64 a2, __int64 a3,
       v27_.v27[0] = GameData_211d6a8;
       v27_.v27[1] = a2;
       v27_.v27[2] = v24;
-      GameRoutine_c253a0(v22, &v29_.v29, v27_.v27);
+      GameHr_c253a0(v22, &v29_.v29, v27_.v27);
       if (v27_.v28 == v27_.v27) {
         v25 = 32;
       }

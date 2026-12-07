@@ -4,9 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_be6480(_QWORD* result, __int64, unsigned __int64, float);
+_QWORD* wld_be6480(_QWORD* result, __int64, unsigned __int64, float);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_bea200(_QWORD);
 __int64 GameRoutine_bea360(_QWORD);
 __int64 GameRoutine_beb940(_QWORD);
@@ -29,13 +29,13 @@ _QWORD* MaterialAnimModule_be7090(_QWORD* result, __int64 a2,
 _QWORD* MaterialAnimModule_be9e20_alt1(_QWORD* result) __asm__(
     "MaterialAnimModule_be9e20");
 _QWORD* MaterialAnimModule_be9f20(_QWORD* result, __int64* a2);
-__int64 GameRoutine_430(void);
+__int64 GameHr_430(void);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_634d80_alt1(_QWORD, _QWORD) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_634d80_alt1(_QWORD, _QWORD) __asm__("GameHr_634d80");
 __int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7910(_QWORD, _QWORD);
-__int64 GameRoutine_be9640(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 wld_be9640(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_bea560(_QWORD, _QWORD);
 __int64 GameRoutine_bea820(_QWORD, _QWORD);
 __int64
@@ -154,10 +154,10 @@ __int64*
 MaterialAnimModule_be9f20_alt1(__int64* result,
                                __int64) __asm__("MaterialAnimModule_be9f20");
 __int64 GameHr_7aa0(int**, _QWORD*);
-__int64 GameRoutine_430_alt1() __asm__("GameRoutine_430");
+__int64 GameRoutine_430_alt1() __asm__("GameHr_430");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_634d80_alt2(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_634d80_alt2(__int64, __int64) __asm__("GameHr_634d80");
 __int64 Value_7f50_alt1(__int64*) __asm__("Value_7f50");
 __int64
 std___1___hash_memory_alt1(__int64,
@@ -174,7 +174,7 @@ timeline_Value_ToFloat_alt1(__int64) __asm__("timeline_Value_ToFloat");
 unsigned __int64
 timeline_Value_ToInt_alt1(__int64) __asm__("timeline_Value_ToInt");
 void GameRoutine_be9640_alt1(__int64, __int64, unsigned __int64,
-                             unsigned __int8*) __asm__("GameRoutine_be9640");
+                             unsigned __int8*) __asm__("wld_be9640");
 void GameRoutine_bea560_alt1(__int64*,
                              unsigned __int64) __asm__("GameRoutine_bea560");
 void GameRoutine_bea820_alt1(__int64*,
@@ -3542,7 +3542,7 @@ _QWORD* MaterialAnimModule_be7090(_QWORD* result, __int64 a2,
 
   *((_BYTE*)result + 76) = 1;
   if (a4 > 0.0) {
-    return GameRoutine_be6480(result, a2, a3, a4);
+    return wld_be6480(result, a2, a3, a4);
   }
   if (a3 != 0) {
     v4 = (__int64)result;

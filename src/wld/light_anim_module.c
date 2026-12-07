@@ -14,7 +14,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*wld_LightAnimModule_vtable[])();
 extern __int64 GameData_212c638;
 extern __int64 fw_memory_g_heap_manager_ptr;
-float GameRoutine_c51ba0(__int64, float);
+float wld_c51ba0(__int64, float);
 __int64 LightAnimModule_Destructor(_QWORD* a1);
 __int64 LightAnimModule_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "LightAnimModule_DeletingDestructor");
@@ -67,7 +67,7 @@ void LightAnimModule_c51a60(__int64 a1, int a2, float a3)
       if (*(_BYTE*)(v3 + 16) == 1) {
         v8 = fmodf_alt1(a3, *(float*)(v3 + 12));
       }
-      v9 = GameRoutine_c51ba0(v3, v8);
+      v9 = wld_c51ba0(v3, v8);
       v10 = *(_DWORD*)(v3 + 4);
       if (v10 <= 2) {
         if (v10 != 0) {
@@ -973,7 +973,7 @@ void LightAnimModule_c5fca0(__int64 a1, float*** a2, int a3, float a4)
                     v28 = 0x1.a36e2e0000000p-14f;
                   }
                   v30 = fmodf_alt1(v29, v28);
-                  v31 = GameRoutine_c51ba0(v24 + 40, v30);
+                  v31 = wld_c51ba0(v24 + 40, v30);
                   v32 = *v4;
                   v33 = *(_DWORD*)(v24 + 44);
                   v34 = v31 * v9[3];

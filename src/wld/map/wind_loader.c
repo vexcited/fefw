@@ -6,10 +6,10 @@ _QWORD* GameRoutine_a934d0(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8, __int64 result,
                                               unsigned __int64, __int64,
                                               unsigned __int64);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_2020(unsigned __int16*, _WORD*);
 __int64 GameRoutine_21c0(unsigned int*, unsigned int*);
-__int64 GameRoutine_634d80(__int64, __int64);
+__int64 GameHr_634d80(__int64, __int64);
 __int64 Value_2500(__int64*, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -40,8 +40,8 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
                            __int64 a4, unsigned __int64 a5);
 __int64 WindLoader_c734b0_alt3(__int64** a1,
                                __int64* a2) __asm__("WindLoader_c734b0");
-__int64 GameRoutine_1fa0(void);
-__int64 GameRoutine_1fd0(_QWORD, _QWORD);
+__int64 GameHr_1fa0(void);
+__int64 GameHr_1fd0(_QWORD, _QWORD);
 __int64 GameRoutine_2020_alt1(_QWORD, _QWORD) __asm__("GameRoutine_2020");
 __int64 GameRoutine_21c0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_21c0");
 __int64 GameRoutine_60a060_alt1(_QWORD, _QWORD,
@@ -58,8 +58,8 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64* GameData_212ce30;
 __int64 wld_map_WindLoader_create_lambda0_Invoke(__int64 result, __int64* a2);
-__int64 GameRoutine_1fa0_alt1(__int64, int) __asm__("GameRoutine_1fa0");
-__int64 GameRoutine_1fd0_alt1(__int64, __int64) __asm__("GameRoutine_1fd0");
+__int64 GameRoutine_1fa0_alt1(__int64, int) __asm__("GameHr_1fa0");
+__int64 GameRoutine_1fd0_alt1(__int64, __int64) __asm__("GameHr_1fd0");
 __int64 memset_alt2(__int64, int, unsigned __int64) __asm__("memset");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -401,7 +401,7 @@ __int64 WindLoader_c72960(int8x16_t* a1)
 
   v1 = LANES128(a1[10]).n128_i64[1];
   if (v1 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
     LANES128(a1[10]).n128_u64[1] = 0;
   }
   if (LANES128(a1[5]).n128_u8[4] == 1) {
@@ -671,7 +671,7 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   else {
     v13 = (unsigned __int64)(unsigned __int8)v31_.v31 >> 1;
   }
-  v14 = (_QWORD*)GameRoutine_1a09ce0(v34_.v34, v12, v13);
+  v14 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v34_.v34, v12, v13);
   v16 = v14[1];
   v15 = v14[2];
   v36_.v36[0] = *v14;
@@ -692,7 +692,7 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   else {
     v18 = (unsigned __int64)(unsigned __int8)v40_.v40 >> 1;
   }
-  v19 = (_QWORD*)GameRoutine_1a09ce0(v36_.v36, v17, v18);
+  v19 = (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v36_.v36, v17, v18);
   v21 = v19[1];
   v20 = v19[2];
   v38_.v38[0] = *v19;
@@ -701,7 +701,7 @@ __int64* WindLoader_c72c80(_QWORD* a1, __int64 a2, unsigned __int64 a3,
   v19[1] = 0;
   v19[2] = 0;
   *v19 = 0;
-  result = (__int64*)GameRoutine_1a09ce0(v38_.v38, ".wind", 5);
+  result = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v38_.v38, ".wind", 5);
   v23 = *result;
   v24 = result[1];
   *result = 0;

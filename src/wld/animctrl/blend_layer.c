@@ -16,7 +16,7 @@ __attribute__((swiftcall)) void
 BlendLayer_d2b700_alt1(PSEUDO_X8, __int64* result) __asm__("BlendLayer_d2b700");
 __int64 AnimCtrlModule_a77c00(__int64, int);
 __int64 GameRoutine_7d6200(_QWORD, _QWORD);
-__int64 GameRoutine_d28f20(_QWORD, float);
+__int64 GameHr_d28f20(_QWORD, float);
 __int64 GameRoutine_d2a2e0(_QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -31,7 +31,7 @@ void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
 void __attribute__((noreturn))
 GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD, long double);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);
 __int64 BlendLayer_d29fa0(__int64 result, int a2, float a3);
 __int64 BlendLayer_d2ae40_alt1(__int64 a1) __asm__("BlendLayer_d2ae40");
 float* BlendLayer_d2af80(float* result, long double a2, double a3, double a4,
@@ -44,7 +44,7 @@ __int64 GameHr_d2a2e0(__int64 result, float);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void BlendLayer_d2ae40(__int64 a1);
@@ -659,7 +659,7 @@ float* BlendLayer_d2af80(float* result, long double a2, double a3, double a4,
               result = (float*)Graph_d29060((_QWORD*)v10, a2, a3, a4, v15, a6);
             }
             if (v9 > 0.0) {
-              result = (float*)GameRoutine_d28f20(v10, 0.5);
+              result = (float*)GameHr_d28f20(v10, 0.5);
             }
             goto LABEL_31;
           }
@@ -791,7 +791,7 @@ LABEL_76:
       }
       if (result != nullptr) {
         result[28] = v61;
-        result = (float*)GameRoutine_d28f20(result, 0.0);
+        result = (float*)GameHr_d28f20(result, 0.0);
       }
       if (v63 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v63 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -4,8 +4,8 @@
 
 _QWORD* GameRoutine_bf2be0(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_bf2ee0(_QWORD* result, _QWORD*);
-__int64 GameRoutine_1a09c60(__int64, int, unsigned __int64);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 memchr_plt(__int64, int, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
@@ -19,7 +19,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212df08;
 int __cxa_guard_acquire(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void CharacterSelfShadow_bf80a0(__int64, __int64, __int64, __int64, char);
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
@@ -359,7 +359,7 @@ __attribute__((swiftcall)) void wld_c09c40(PSEUDO_X8 x8_, __int64 a1)
   } f_;
 
   v2 = *(_QWORD*)(a1 + 8);
-  v4 = GameRoutine_1a09c70((const char*)(v2 + 16));
+  v4 = strlen_plt((const char*)(v2 + 16));
   if (v4 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_63;
   }
@@ -384,7 +384,7 @@ __attribute__((swiftcall)) void wld_c09c40(PSEUDO_X8 x8_, __int64 a1)
       goto LABEL_10;
     }
   }
-  GameRoutine_1a0b940((__int64)v6, v2 + 16, v5);
+  memmove_plt((__int64)v6, v2 + 16, v5);
 LABEL_10:
   v6[v5] = 0;
   v9 = f_.v33;
@@ -408,7 +408,7 @@ LABEL_10:
     v15 = v13;
     v16 = (__int64)v12;
     while (1) {
-      v17 = (char*)GameRoutine_1a09c60(v16, 46, v15);
+      v17 = (char*)memchr_plt(v16, 46, v15);
       if (v17 == nullptr) {
         goto LABEL_42;
       }
@@ -471,7 +471,7 @@ LABEL_10:
           goto LABEL_42;
         }
       }
-      GameRoutine_1a0b940((__int64)v19, (__int64)v12, v18);
+      memmove_plt((__int64)v19, (__int64)v12, v18);
       goto LABEL_36;
     }
   }
@@ -514,7 +514,7 @@ LABEL_42:
       goto LABEL_57;
     }
   }
-  GameRoutine_1a0b940(v26, (__int64)v24, v23);
+  memmove_plt(v26, (__int64)v24, v23);
 LABEL_57:
   strcpy((char*)(v26 + v23), ".matanimb");
   if (v10 != 0 && v8 != 0) {

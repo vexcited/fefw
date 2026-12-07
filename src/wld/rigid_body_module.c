@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a0820(_QWORD*);
-__int64 GameRoutine_14a0c60(_QWORD*, __int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 game_14a0820(_QWORD*);
+__int64 GameHr_14a0c60(_QWORD*, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_212c840;
@@ -39,12 +39,12 @@ __int64 RigidBodyModule_Destructor(_QWORD* a1)
           (_UNKNOWN*)1065353216;
       *((_BYTE*)((char*)0x40LL) + (_QWORD)v6) = 0;
       *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v6) = 0;
-      GameRoutine_14a0820(v6);
-      GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v6,
+      game_14a0820(v6);
+      GameHr_2b0((__int64)GameData_212c848[0], (__int64)v6,
                       (__int64)&GameData_1f50948);
       __cxa_guard_release(GameData_212c840);
     }
-    GameRoutine_14a0c60(GameData_212c838, a1[3]);
+    GameHr_14a0c60(GameData_212c838, a1[3]);
     v2 = a1[3];
     a1[3] = 0;
     if (v2 != 0) {

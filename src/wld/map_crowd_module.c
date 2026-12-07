@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a70ec0(_QWORD, _QWORD);
+__int64 Scene_a70ec0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -36,7 +36,7 @@ __int64 MapCrowdModule_Destructor(_QWORD* a1)
       v4 = v3;
       v5 = a1[5];
       if (v5 != 0) {
-        GameRoutine_a70ec0(v5, a1[4]);
+        Scene_a70ec0(v5, a1[4]);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

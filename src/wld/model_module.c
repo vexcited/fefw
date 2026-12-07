@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19887e0(_QWORD, _QWORD);
+__int64 GameHr_19887e0(_QWORD, _QWORD);
 __int64 GameRoutine_a70ec0(__int64 result, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -17,7 +17,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 ModelModule_Destructor(__int64 a1);
 __int64 ModelModule_Unknown7(__int64 result, long double a2);
-__int64 GameRoutine_19850c0(_QWORD, _QWORD, _QWORD);
+__int64 g3d_instance_model_19850c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_19862d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Scene_a70a20(_QWORD, _QWORD);
 __int64 Scene_a70ec0(_QWORD, _QWORD);
@@ -32,7 +32,7 @@ void Model_a64140(__int64, long double);
 void Model_a64b80(__int64, long double);
 void ModelModule_Unknown6(__int64 a1, long double a2);
 _QWORD* GameRoutine_19850c0_alt1(__int64*, __int64,
-                                 unsigned int*) __asm__("GameRoutine_19850c0");
+                                 unsigned int*) __asm__("g3d_instance_model_19850c0");
 __int64 Scene_a70a20_alt1(_QWORD*, __int64) __asm__("Scene_a70a20");
 __int64 Scene_a70ec0_alt1(__int64 result,
                           unsigned __int64) __asm__("Scene_a70ec0");
@@ -49,8 +49,8 @@ void ModelModule_a7f2a0(__int64 a1, __int64* a2, int a3, float32x4_t* a4,
                         char a5);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+int memcmp_plt(__int64, __int64, unsigned __int64);
+unsigned __int64 strlen_plt(const char*);
 bool wld_a7f140(__int64 a1, __int64 a2, char* a3);
 
 __int64 ModelModule_Destructor(__int64 a1)
@@ -450,7 +450,7 @@ __int64 ModelModule_Unknown7(__int64 result, long double a2)
 
   v2 = result;
   if (*(_BYTE*)(result + 169) == 1) {
-    result = GameRoutine_19887e0(result + 120, *(_QWORD*)(result + 24) + 336LL);
+    result = GameHr_19887e0(result + 120, *(_QWORD*)(result + 24) + 336LL);
     if (*(_BYTE*)(v2 + 169) == 1) {
       v3 = *(float*)(v2 + 124);
       v4 = *(_QWORD*)(v2 + 128);
@@ -504,7 +504,7 @@ __int64 ModelModule_Unknown7(__int64 result, long double a2)
         LABEL_32:
           v22 = v7 + v13;
           // The original sign extends the index sum.
-          result = GameRoutine_19887e0(
+          result = GameHr_19887e0(
               v7 + v13 - 49, *(_QWORD*)(*(_QWORD*)(v2 + 32) + 392LL) +
                                  24LL * (int)(*(_DWORD*)(v2 + 176) + (int)v10));
           if (*(_BYTE*)(v7 + v13) == 1) {
@@ -616,7 +616,7 @@ bool wld_a7f140(__int64 a1, __int64 a2, char* a3)
     if (v3 != nullptr) {
       v4 = *(_QWORD*)(*v3 + 8LL);
       if (v4 != 0) {
-        v7 = GameRoutine_1a09c70(a3);
+        v7 = strlen_plt(a3);
         v9 = v4 + 8;
         v10 = *(unsigned __int16*)(v4 + 12);
         v11 = v4 + 8 + 16 * v10;
@@ -639,7 +639,7 @@ bool wld_a7f140(__int64 a1, __int64 a2, char* a3)
         }
         v16 = *(unsigned __int16**)(v11 + 8);
         if (v7 == *v16 &&
-            GameRoutine_1a09cf0((__int64)(v16 + 1), (__int64)a3, v7) == 0) {
+            memcmp_plt((__int64)(v16 + 1), (__int64)a3, v7) == 0) {
           v17 = v11 - v4 - 24;
           if ((~v17 & 0xFFFFFFFF0LL) != 0) {
             v18 = v3[4] + ((__int64)(int)(v17 >> 4) << 6);

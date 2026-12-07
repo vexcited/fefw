@@ -12,7 +12,7 @@ __int64 LocatorModule_a7c180_alt1(_QWORD,
                                   _QWORD) __asm__("LocatorModule_a7c180");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-long double GameRoutine_a7b5b0(float32x4_t*, float32x4_t**, float32x4_t*,
+long double wld_a7b5b0(float32x4_t*, float32x4_t**, float32x4_t*,
                                __int64);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a7c7a0(void);
@@ -23,7 +23,7 @@ wld_LocatorModule_OnLocatorConnectionChanged_lambda0_Invoke(__int64 a1, int* a2,
                                                             float32x4_t** a3);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
-long double GameRoutine_a7ad80(float32x4_t*, float32x4_t*, __int64);
+long double wld_a7ad80(float32x4_t*, float32x4_t*, __int64);
 long double LocatorModule_Unknown6(_QWORD* a1);
 __int64 LocatorModule_a7bee0(__int64 a1, __int64 a2);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
@@ -168,7 +168,7 @@ long double LocatorModule_Unknown6(_QWORD* a1)
     v4 = *(_QWORD*)(v3 + 32);
     do {
       v6 = *v1++;
-      result = GameRoutine_a7ad80(
+      result = wld_a7ad80(
           v6, (float32x4_t*)(v4 + ((__int64)LANES128(v6[1]).n128_i32[0] << 6)),
           v5 + 96LL * LANES128(v6[1]).n128_i32[0]);
     } while (v1 != v2);
@@ -644,7 +644,7 @@ long double
 wld_LocatorModule_OnLocatorConnectionChanged_lambda0_Invoke(__int64 a1, int* a2,
                                                             float32x4_t** a3)
 {
-  return GameRoutine_a7b5b0(
+  return wld_a7b5b0(
       (float32x4_t*)*(_QWORD*)(a1 + 16), a3,
       (float32x4_t*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL) + 32LL) +
                      ((__int64)*a2 << 6)),

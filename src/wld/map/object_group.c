@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1460(_DWORD*);
-__int64 GameRoutine_14a15e0(_DWORD*);
-__int64 GameRoutine_14a16a0(_QWORD, _QWORD, float);
+__int64 game_14a1460(_DWORD*);
+__int64 game_14a15e0(_DWORD*);
+__int64 GameHr_14a16a0(_QWORD, _QWORD, float);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
 __int64* ObjectGroup_c25a40(__int64* result, _QWORD* a2);
 __int64 ObjectGroup_c25d60(__int64 a1, __int64 a2);
-__int64 GameRoutine_c26680(_QWORD, _QWORD);
+__int64 GameHr_c26680(_QWORD, _QWORD);
 extern _BYTE GameData_1b7f8a9[5];
 unsigned __int64
 wld_map_ObjectGroup_FadeMapEffects_lambda0_Invoke(__int64 a1,
@@ -365,18 +365,18 @@ __int64 ObjectGroup_c25d60(__int64 a1, __int64 a2)
     }
     if (fabsf(*((float*)&v5 + 1)) >= 0x1p-23f) {
       if (*((float*)&v5 + 1) > 0.0f) {
-        GameRoutine_14a16a0(&v9_.v9, 1, *((float*)&v5 + 1));
+        GameHr_14a16a0(&v9_.v9, 1, *((float*)&v5 + 1));
         goto LABEL_18;
       }
       if (*((float*)&v5 + 1) < 0.0f && *(_QWORD*)v9_.v9 != 0 &&
           *(_DWORD*)(*(_QWORD*)v9_.v9 + 16LL) == v9_.v9[2]) {
-        GameRoutine_14a15e0(v9_.v9);
+        game_14a15e0(v9_.v9);
         goto LABEL_11;
       }
     }
     else if (*(_QWORD*)v9_.v9 != 0 &&
              *(_DWORD*)(*(_QWORD*)v9_.v9 + 16LL) == v9_.v9[2]) {
-      GameRoutine_14a1460(v9_.v9);
+      game_14a1460(v9_.v9);
     LABEL_11:
       snd_fnd_WeakHandle_isValid(v9_.v9 + 4);
     }
@@ -792,7 +792,7 @@ wld_map_ObjectGroup_FadeMapEffects_lambda0_Invoke(__int64 a1,
       }
       if ((GameData_1b7f8a9[v4] & (_BYTE)v2[33]) != 0) {
       LABEL_13:
-        if ((GameRoutine_c26680(v2 + 18, *(_QWORD*)(a1 + 8)) & 1) == 0) {
+        if ((GameHr_c26680(v2 + 18, *(_QWORD*)(a1 + 8)) & 1) == 0) {
           v3 = (unsigned __int64)*(unsigned int*)(a1 + 24) << 32;
           v6 = 1;
           return v3 | v6;

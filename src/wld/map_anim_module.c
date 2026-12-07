@@ -5,7 +5,7 @@
 __int64 AnimCtrlModule_a77840(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_98f140(_QWORD, _QWORD);
 __int64 GameRoutine_a76440(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a8c0c0(_QWORD);
+__int64 GameHr_a8c0c0(_QWORD);
 __int64 GameRoutine_be3840(__int64 result, __int64);
 __int64 GameRoutine_c09420(__int64 result, int, long double);
 __int64 GameRoutine_c09920(__int64, int);
@@ -51,12 +51,12 @@ __int64 wld_MapAnimModule_initializeMaterialTable_lambda0_Invoke(__int64 result,
                                                                  _BYTE* a2);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* GameRoutine_c0b4e0(float*, unsigned __int8*, char*);
-__attribute__((swiftcall)) void GameRoutine_c09c40(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void wld_c09c40(PSEUDO_X8, __int64);
 __int64* GameRoutine_98f140_alt1(__int64* result,
                                  _QWORD*) __asm__("GameRoutine_98f140");
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 ElfFile_631220(__int64*, __int64);
-__int64 GameRoutine_a8c0c0_alt1(__int64) __asm__("GameRoutine_a8c0c0");
+__int64 GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
 __int64 GameRoutine_c0b3c0(__int64, unsigned __int8*);
 __int64 LightingAnimModule_c74350(_QWORD*, unsigned __int8*, unsigned __int64,
                                   float);
@@ -77,7 +77,7 @@ __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 __int64 wld_MaterialAnimModule_LoadAnimAsync(_QWORD*, __int64, __int64,
                                              __int64);
-bool GameRoutine_ad7390(_QWORD*);
+bool GameHr_ad7390(_QWORD*);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern _UNKNOWN GameData_22034e0;
 extern __int64 (*GameData_1fd1690[])();
@@ -107,7 +107,7 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameRoutine_98f140_alt2(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
-void GameRoutine_a8c0c0_alt2(__int64) __asm__("GameRoutine_a8c0c0");
+void GameRoutine_a8c0c0_alt2(__int64) __asm__("GameHr_a8c0c0");
 void MaterialAnimModule_be3840(__int64, __int64);
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -267,7 +267,7 @@ __int64 wld_MapAnimModule_initializeMaterialTable(__int64 result, __int64 a2,
   f_.v116 = 0;
   f_.v113 = nullptr;
   f_.v114 = nullptr;
-  GameRoutine_ad7390(a3);
+  GameHr_ad7390(a3);
   v7 = ResFile_5e5f00(*(_QWORD*)(a3[1] + 592LL));
   nn_util_SNPrintf(&f_.v113, 64, "%s.mataniminfo.elf",
                    (const char*)(*(_QWORD*)(v7 + 32) + 2LL));
@@ -313,7 +313,7 @@ LABEL_11:
   if (v3 + 816 == v12) {
     goto LABEL_85;
   }
-  GameRoutine_c09c40((void*)(&f_.v108), (__int64)a3);
+  wld_c09c40((void*)(&f_.v108), (__int64)a3);
   v14 = (__int64*)(v6 + 32);
   if ((__int64*)(v6 + 32) == &f_.v108) {
   LABEL_29:

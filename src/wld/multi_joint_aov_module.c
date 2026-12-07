@@ -13,7 +13,7 @@ __int64 MultiJointAOVModule_Destructor_alt1(__int64 a1) __asm__(
 __int64 MultiJointAovModule_a71220(__int64 result, _QWORD* a2);
 _QWORD* GameRoutine_a710d0(__int64*, _QWORD*);
 __int64 GameRoutine_19a7490(__int64);
-__int64 GameRoutine_c35c00(__int64 result, float*, __int64, char);
+__int64 GameHr_c35c00(__int64 result, float*, __int64, char);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -30,7 +30,7 @@ extern __int64 (*GameData_1fd1d58[])();
 extern __int64 (*GameData_1fd1da8[])();
 extern __int64 GameData_212c638;
 extern int* GameData_212df08;
-float32x4_t GameRoutine_b3bca0(float*, float32x4_t*);
+float32x4_t gfx_render_b3bca0(float*, float32x4_t*);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_c35be0();
 void __attribute__((noreturn)) GameRoutine_c36b60();
@@ -1129,7 +1129,7 @@ void MultiJointAOVModule_Unknown7(__int64 a1)
         v15 = LANES128(v12[6]).n128_i64[1];
         v42[2] = LANES128(v12[6]).n128_u64[0];
         v42[3] = v15;
-        v16 = GameRoutine_b3bca0((float*)v42, v14),
+        v16 = gfx_render_b3bca0((float*)v42, v14),
         v17 = COERCE_AS(__typeof__(v17), PSEUDO_REGISTER(__n128, "v1", "=w"));
         v18 = vmuls_lane_f32(
             0x1.0000000000000p-1f,
@@ -1199,7 +1199,7 @@ void MultiJointAOVModule_Unknown7(__int64 a1)
         ++v8;
       } while (v6 != v7);
       if ((float*)v9 != v10) {
-        GameRoutine_c35c00(v9, v10,
+        GameHr_c35c00(v9, v10,
                            (2 * __clz(((__int64)v10 - v9) >> 3)) ^ 0x7E, 1),
             v17 =
                 COERCE_AS(__typeof__(v17), PSEUDO_REGISTER(__n128, "v1", "=w"));

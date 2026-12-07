@@ -5,10 +5,10 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_193ab40(_QWORD);
-__int64 GameRoutine_193b240(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_193b3e0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a9a7e0(__int64, __int64**, unsigned int**);
+__int64 GameHr_193ab40(_QWORD);
+__int64 GameHr_193b240(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_193b3e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_a9a7e0(__int64, __int64**, unsigned int**);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_os_ConvertToTimeSpan(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -18,23 +18,23 @@ extern __int64 GameData_2132398[3];
 extern __int64 as_g_base_frame_counter;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 LODModule_Destructor(__int64 a1);
 __int64 LODModule_Unknown6(__int64 result);
 __int64 LODModule_Unknown7(__int64 result);
 __int64 LODModule_Unknown8(__int64 result);
 __int64 LODModule_Unknown9(__int64 result);
 __int64 LODModule_a98560(__int64 result);
-__int64 GameRoutine_193ac30(_QWORD, _QWORD);
+__int64 GameHr_193ac30(_QWORD, _QWORD);
 __int64 GameRoutine_a991b0(_QWORD, _QWORD);
-__int64 GameRoutine_a993a0(_QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_a993a0(_QWORD, _QWORD, _QWORD);
 __int64 LODModule_a98560_alt1(_QWORD) __asm__("LODModule_a98560");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 std___1___shared_weak_count_lock(void);
-struct PseudoSret GameRoutine_a99c80(_QWORD, _QWORD);
+struct PseudoSret llvm_libcxx_21_libcxx_include___vector_a99c80(_QWORD, _QWORD);
 __int64 LODModule_a98be0_alt1(__int64 result, __int64 a2, __int64 a3,
                               unsigned int a4) __asm__("LODModule_a98be0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -52,26 +52,26 @@ __int64 strlen(_QWORD);
 extern _UNKNOWN* GameData_212c3d0;
 __int64 LODModule_a98ee0(_QWORD* a1, unsigned int a2);
 _QWORD* GameRoutine_a993a0_alt1(__int64, __int64*,
-                                __int64*) __asm__("GameRoutine_a993a0");
+                                __int64*) __asm__("llvm_libcxx_21_libcxx_include___vector_a993a0");
 __attribute__((swiftcall)) void LODModule_a99c80(PSEUDO_X8, int*, __int64*);
 __int64 GameRoutine_193ac30_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_193ac30");
+                                 __int64) __asm__("GameHr_193ac30");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_193ab40_alt1(__int64) __asm__("GameRoutine_193ab40");
+void GameRoutine_193ab40_alt1(__int64) __asm__("GameHr_193ab40");
 void LODModule_a991b0_alt1(__int64*,
                            unsigned __int64) __asm__("LODModule_a991b0");
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void LODModule_a98be0(__int64 a1, __int64 a2, __int64 a3, unsigned int a4);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void LODModule_a991b0(__int64* a1, unsigned __int64 a2);
-__int64 GameRoutine_1a09c70(_QWORD);
+__int64 strlen_plt(_QWORD);
 
 __int64 LODModule_Destructor(__int64 a1)
 {
@@ -94,11 +94,11 @@ __int64 LODModule_Destructor(__int64 a1)
   v3 = a1 + 40;
   v4 = a1 + 48;
   if (*(_QWORD*)(a1 + 40) != 0 && *(_QWORD*)(a1 + 48) != v2) {
-    GameRoutine_a9a7e0(*(_QWORD*)(a1 + 40), (__int64**)v4,
+    GameHr_a9a7e0(*(_QWORD*)(a1 + 40), (__int64**)v4,
                        (unsigned int**)(a1 + 72));
     *(_QWORD*)(a1 + 40) = 0;
-    GameRoutine_193b240(v4, 0, 0, 0);
-    GameRoutine_193b3e0(a1 + 72, 0, 0, 0);
+    GameHr_193b240(v4, 0, 0, 0);
+    GameHr_193b3e0(a1 + 72, 0, 0, 0);
     *(_DWORD*)(a1 + 104) = 0;
   }
   v6 = *(_QWORD**)(a1 + 184);
@@ -135,7 +135,7 @@ __int64 LODModule_Destructor(__int64 a1)
     }
     nn_mem_StandardAllocator_Free(v13 + v14, v12);
   }
-  GameRoutine_193ab40(v3);
+  GameHr_193ab40(v3);
   result = *(_QWORD*)(a1 + 32);
   if (result != 0) {
     return std___1___shared_weak_count___release_weak(result);
@@ -1451,7 +1451,7 @@ __int64 LODModule_a98ee0(_QWORD* a1, unsigned int a2)
   }
   v5 = *(_QWORD*)(a1[1] + 16LL) + 96LL * a2;
   v6 = *(_QWORD*)v5;
-  v7 = GameRoutine_1a09c70(*(_QWORD*)v5 + 2LL);
+  v7 = strlen_plt(*(_QWORD*)v5 + 2LL);
   if (v7 >= 9 && *(_QWORD*)(v6 + 2) == 0x70756F7247444F4CLL &&
       *(_BYTE*)(v6 + 10) == 95) {
     v10 = v6 + 11 + v7 - 9;

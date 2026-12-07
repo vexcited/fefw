@@ -32,7 +32,7 @@ __int64 std___1___next_prime(unsigned __int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 extern _UNKNOWN* GameData_212df10;
 extern int* GameData_212df08;
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
+int memcmp_plt(__int64, __int64, unsigned __int64);
 int __cxa_guard_acquire(__int64);
 void GameRoutine_bdff40(__int64*, unsigned __int64);
 void GameRoutine_bebfa0(__int64*, unsigned __int64);
@@ -325,7 +325,7 @@ void wld_be68a0(__int64 a1)
         }
         if (v11 == v5) {
           v12 = (v10 & 1) != 0 ? *((_QWORD*)v4 + 2) : (__int64)(v4 + 1);
-          if (GameRoutine_1a09cf0(v12, v9, v5) == 0) {
+          if (memcmp_plt(v12, v9, v5) == 0) {
             break;
           }
         }
@@ -345,7 +345,7 @@ void wld_be68a0(__int64 a1)
         }
         if (v7 == v5) {
           v8 = (v6 & 1) != 0 ? *((_QWORD*)v4 + 2) : (__int64)(v4 + 1);
-          if (GameRoutine_1a09cf0(v8, a1 + 81, v5) == 0) {
+          if (memcmp_plt(v8, a1 + 81, v5) == 0) {
             break;
           }
         }

@@ -10,10 +10,10 @@ __int64 SkeletalBlendCallback_Unknown2(__int64 result, __int64 a2);
 __int64* SkeletalBlendCallback_ce5120(__int64* result, _QWORD* a2);
 __attribute__((swiftcall)) void GameRoutine_d2b700(PSEUDO_X8, _QWORD);
 __int64 AnimCtrlModule_a78450(_QWORD, _QWORD);
-__int64 GameRoutine_1a0a8b0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_c3b000(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ce4320(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ce5320(_QWORD, _QWORD);
+__int64 AnimLayerCtrlModule_ce4320(_QWORD, _QWORD, _QWORD);
+__int64 AnimLayerCtrlModule_ce5320(_QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -22,7 +22,7 @@ __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ce5850(void);
 __int64 SkeletalBlendCallback_ce3be0_alt1(
     __int64 result, _QWORD* a2, __int64 a3, unsigned int a4, int a5,
@@ -35,7 +35,7 @@ float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2, long double a3);
 float SkeletalBlendCallback_ce4db0(__int64 a1, int a2, long double a3);
 __int64 SkeletalBlendCallback_ce4ec0(__int64 result, int a2, float a3);
 _QWORD* GameRoutine_ce5320_alt1(_QWORD* result,
-                                __int64*) __asm__("GameRoutine_ce5320");
+                                __int64*) __asm__("AnimLayerCtrlModule_ce5320");
 __int64*
 GameRoutine_c3b000_alt1(__int64* result, __int64, __int64,
                         unsigned __int64) __asm__("GameRoutine_c3b000");
@@ -46,7 +46,7 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_ce4320_alt1(__int64*, unsigned __int64,
-                             char) __asm__("GameRoutine_ce4320");
+                             char) __asm__("AnimLayerCtrlModule_ce4320");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -785,7 +785,7 @@ void SkeletalBlendCallback_ce4b70(__int64 a1, int a2, long double a3)
 
 LABEL_10:
   if ((*(_BYTE*)(v3 + 52) & 1) == 0) {
-    GameRoutine_8123d0(a1);
+    GameHr_8123d0(a1);
   }
   v7 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 56LL * *(int*)(v3 + 48) + 16);
   if ((v7 & 0x100000000LL) != 0) {
@@ -855,7 +855,7 @@ float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2, long double a3)
 
 LABEL_10:
   if ((*(_BYTE*)(v3 + 52) & 1) == 0) {
-    GameRoutine_8123d0(a1);
+    GameHr_8123d0(a1);
   }
   v7 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 56LL * *(int*)(v3 + 48) + 16);
   if ((v7 & 0x100000000LL) != 0) {
@@ -926,7 +926,7 @@ float SkeletalBlendCallback_ce4db0(__int64 a1, int a2, long double a3)
 
 LABEL_10:
   if ((*(_BYTE*)(v3 + 52) & 1) == 0) {
-    GameRoutine_8123d0(a1);
+    GameHr_8123d0(a1);
   }
   v7 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 56LL * *(int*)(v3 + 48) + 16);
   if ((v7 & 0x100000000LL) != 0) {
@@ -998,7 +998,7 @@ __int64 SkeletalBlendCallback_ce4ec0(__int64 result, int a2, float a3)
 
 LABEL_10:
   if ((*(_BYTE*)(v3 + 52) & 1) == 0) {
-    GameRoutine_8123d0(result);
+    GameHr_8123d0(result);
   }
   v7 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 56LL * *(int*)(v3 + 48) + 16);
   if ((v7 & 0x100000000LL) != 0) {
@@ -1025,7 +1025,7 @@ LABEL_10:
         if (v15 < 0xC) {
         LABEL_31:
           AnimCtrlModule_a78450(v14, &v18);
-          return GameRoutine_1a0a8b0(*v14, v14[1], &v19);
+          return _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(*v14, v14[1], &v19);
         }
         v13 += 2;
         while (1) {

@@ -5,7 +5,7 @@
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* GameRoutine_c18930(_QWORD* result, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 WindLoader_c72960(int8x16_t*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memchr(__int64, int, unsigned __int64);
@@ -745,9 +745,9 @@ __int64 wld_c10300(__int64 a1, unsigned __int8* a2, __int64* a3, _QWORD* a4,
         v96 = v103;
       LABEL_167:
         v104[v102] = 0;
-        GameRoutine_1a09ce0((__int64)&v135_.v135, "/Data/Model/", 0xCu);
-        GameRoutine_1a09ce0((__int64)&v135_.v135, v97, v96);
-        GameRoutine_1a09ce0((__int64)&v135_.v135, ".elf", 4u);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, "/Data/Model/", 0xCu);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, v97, v96);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v135_.v135, ".elf", 4u);
         if ((v135_.v135 & 1) != 0) {
           v105 = v135_.v137;
         }

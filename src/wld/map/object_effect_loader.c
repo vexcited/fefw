@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ElfFile_631220(_QWORD, _QWORD);
-__int64 GameRoutine_18df040(_QWORD);
-__int64 GameRoutine_198e190(_QWORD, _QWORD);
-__int64 GameRoutine_198e2c0(_QWORD);
-__int64 GameRoutine_198f8e0(_QWORD);
+__int64 GameHr_18df040(_QWORD);
+__int64 GameHr_198e190(_QWORD, _QWORD);
+__int64 GameHr_198e2c0(_QWORD);
+__int64 GameHr_198f8e0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a81a70(_QWORD, _QWORD);
+__int64 GameHr_a81a70(_QWORD, _QWORD);
 __int64 ObjectBuildCreate_c23160(_QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -34,11 +34,11 @@ __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 ElfFile_631220_alt1(__int64*, const char*) __asm__("ElfFile_631220");
 __int64 GameRoutine_198e190_alt1(__int64,
-                                 __int64*) __asm__("GameRoutine_198e190");
+                                 __int64*) __asm__("GameHr_198e190");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 GameRoutine_a81a70_alt1(__int64,
-                                unsigned __int64) __asm__("GameRoutine_a81a70");
+                                unsigned __int64) __asm__("GameHr_a81a70");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -48,11 +48,11 @@ std___1___hash_memory_alt1(__int64,
                            unsigned __int64) __asm__("std___1___hash_memory");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
-char* GameRoutine_18df040_alt1(char* result) __asm__("GameRoutine_18df040");
+char* GameRoutine_18df040_alt1(char* result) __asm__("GameHr_18df040");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_198e2c0_alt1(__int64*) __asm__("GameRoutine_198e2c0");
-void GameRoutine_198f8e0_alt1(_QWORD*) __asm__("GameRoutine_198f8e0");
+void GameRoutine_198e2c0_alt1(__int64*) __asm__("GameHr_198e2c0");
+void GameRoutine_198f8e0_alt1(_QWORD*) __asm__("GameHr_198f8e0");
 void ObjectBuildCreate_c23160_alt1(__int64) __asm__("ObjectBuildCreate_c23160");
 void __attribute__((noreturn))
 GameRoutine_198e2a0_alt1() __asm__("GameRoutine_198e2a0");

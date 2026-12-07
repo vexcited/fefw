@@ -2,18 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d2ae40(_QWORD);
-__int64 GameRoutine_d2af80(_QWORD, float);
+__int64 BlendLayer_d2ae40(_QWORD);
+__int64 BlendLayer_d2af80(_QWORD, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*wld_AnimLayerCtrlModule_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 AnimLayerCtrlModule_Destructor(_QWORD* a1);
 __int64 AnimLayerCtrlModule_Unknown4(__int64 a1);
 __int64 AnimLayerCtrlModule_Unknown6(__int64 a1);
-__int64 GameRoutine_d2a4a0(__int64, __int64, float);
-__int64 GameRoutine_d2a940(__int64, __int64*, __int64*, float);
+__int64 GameHr_d2a4a0(__int64, __int64, float);
+__int64 GameHr_d2a940(__int64, __int64*, __int64*, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 AnimLayerCtrlModule_ce3880(__int64 a1, __int64 a2, int a3, float a4);
 __int64 AnimLayerCtrlModule_ce3970(__int64 a1, __int64 a2, __int64 a3, int a4,
                                    float a5);
@@ -194,7 +194,7 @@ __int64 AnimLayerCtrlModule_Unknown4(__int64 a1)
     while (v4 != v5) {
       if (*(_BYTE*)(v4 + 41) == 1) {
         *(_BYTE*)(v4 + 41) = 0;
-        GameRoutine_d2ae40(v4);
+        BlendLayer_d2ae40(v4);
       }
       v4 += 56;
     }
@@ -217,7 +217,7 @@ __int64 AnimLayerCtrlModule_Unknown6(__int64 a1)
                  0x1.0aefp+4f) /
          1000.0f;
     do {
-      GameRoutine_d2af80(v1, v4);
+      BlendLayer_d2af80(v1, v4);
       v1 += 72;
     } while (v1 != v2);
   }
@@ -234,11 +234,11 @@ __int64 AnimLayerCtrlModule_ce3880(__int64 a1, __int64 a2, int a3, float a4)
   __int64 v9;
   __int64 v10;
 
-  v5 = GameRoutine_d2a4a0(*(_QWORD*)(a1 + 32) + 72LL * a3, a2, a4);
+  v5 = GameHr_d2a4a0(*(_QWORD*)(a1 + 32) + 72LL * a3, a2, a4);
   v6 = *(_QWORD*)(a1 + 32) + 72LL * a3;
   if (*(_BYTE*)(v6 + 52) != 1) {
   LABEL_12:
-    GameRoutine_8123d0(v5);
+    GameHr_8123d0(v5);
   }
   v7 = (__int64*)(*(_QWORD*)(v6 + 24) + 56LL * *(int*)(v6 + 48));
   v9 = *v7;
@@ -293,12 +293,12 @@ __int64 AnimLayerCtrlModule_ce3970(__int64 a1, __int64 a2, __int64 a3, int a4,
   __int64 v10;
   __int64 v11;
 
-  v6 = GameRoutine_d2a940(*(_QWORD*)(a1 + 32) + 72LL * a4, (__int64*)a2,
+  v6 = GameHr_d2a940(*(_QWORD*)(a1 + 32) + 72LL * a4, (__int64*)a2,
                           (__int64*)a3, a5);
   v7 = *(_QWORD*)(a1 + 32) + 72LL * a4;
   if (*(_BYTE*)(v7 + 52) != 1) {
   LABEL_12:
-    GameRoutine_8123d0(v6);
+    GameHr_8123d0(v6);
   }
   v8 = (__int64*)(*(_QWORD*)(v7 + 24) + 56LL * *(int*)(v7 + 48));
   v10 = *v8;

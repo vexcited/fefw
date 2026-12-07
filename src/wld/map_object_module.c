@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_a5cb20(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___functional_a5cb20(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a5aca0(_QWORD);
 __int64 MapObjectModule_a7d120(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -33,17 +33,17 @@ MapObjectModule_a7d120_alt1(__int64 result) __asm__("MapObjectModule_a7d120");
 __int64 MapObjectModule_Unknown5(__int64 result);
 __attribute__((swiftcall)) void
     GameRoutine_a5cb20_alt1(PSEUDO_X8, _QWORD, _QWORD,
-                            _QWORD) __asm__("GameRoutine_a5cb20");
-__int64 GameRoutine_66f720(__int64 result, int, char);
+                            _QWORD) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
+__int64 GameHr_66f720(__int64 result, int, char);
 __int64 Registration_a5aca0(_QWORD);
 __attribute__((swiftcall)) void MapObjectModule_a7d410(PSEUDO_X8 x8_,
                                                        __int64 result);
 __int64 MapObjectModule_a7d640(__int64 a1, __int64 a2, __int64 a3, char a4);
 __attribute__((swiftcall)) void
 GameRoutine_a5cb20_alt2(PSEUDO_X8, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_a5cb20");
+                        unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
 __int64 GameRoutine_2b0_alt2(__int64, __int64,
-                             __int64) __asm__("GameRoutine_2b0");
+                             __int64) __asm__("GameHr_2b0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -61,7 +61,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64* MapObjectModule_a7dcc0(__int64 a1);
 extern _QWORD GameData_21fdd90_alt1[] __asm__("GameData_21fdd90");
-void GameRoutine_a5cc60(_QWORD*, unsigned __int8**);
+void GameHr_a5cc60(_QWORD*, unsigned __int8**);
 void MapObjectModule_a7d780(__int64 a1);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* Manager_66cc20(__int64*, _QWORD*);
@@ -584,7 +584,7 @@ __int64 MapObjectModule_a7d640(__int64 a1, __int64 a2, __int64 a3, char a4)
     if (v11 != v10) {
       v15 = -858993459 * ((unsigned __int64)(v11 - v9) >> 3);
       if ((v15 & 0x80000000) == 0) {
-        result = GameRoutine_66f720(v8, v15, a4 & 1);
+        result = GameHr_66f720(v8, v15, a4 & 1);
       }
     }
   }
@@ -631,7 +631,7 @@ void MapObjectModule_a7d780(__int64 a1)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6_.v7 + 8), 1u,
                                 memory_order_relaxed);
     }
-    GameRoutine_a5cc60(GameData_21fdd90_alt1, &v4_.v4);
+    GameHr_a5cc60(GameData_21fdd90_alt1, &v4_.v4);
     v2 = v4_.v5;
     if (v4_.v5 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4_.v5 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {

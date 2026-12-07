@@ -13,7 +13,7 @@ __attribute__((swiftcall)) void math_Quat_FromAxisAngle(PSEUDO_X8, _QWORD,
 __attribute__((swiftcall)) void math_Quat_Slerp(PSEUDO_X8, _QWORD, _QWORD,
                                                 long double);
 unsigned int wld_Crc32(int, const char*, unsigned __int64);
-__int64 GameRoutine_b3aee0(_QWORD);
+__int64 gfx_render_b3aee0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_212c188;
@@ -2540,7 +2540,7 @@ LABEL_122:
   LANES128(a1[7]).n128_f32[3] = v251;
   LANES128(a1[8]).n128_f32[0] =
     v252 + (float)((float)(v253 - v252) * *(float*)&a4);
-  return GameRoutine_b3aee0(a1);
+  return gfx_render_b3aee0(a1);
 }
 
 float32x4_t wld_bd2320(__int64 a1, float32x2_t* a2, char a3)
