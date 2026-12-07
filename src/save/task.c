@@ -19,9 +19,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
 __int64 Task_Unknown2_alt1(__int64 a1) __asm__("Task_Unknown2");
 __int64 Task_Unknown4(__int64 a1);
-__int64 GameRoutine_656f20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_657150(_QWORD);
-__int64 GameRoutine_657220(_QWORD, _QWORD);
+__int64 GameHr_656f20(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_657150(_QWORD);
+__int64 _657220(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD);
 __int64 nn_fs_CloseFile(_QWORD);
@@ -1133,7 +1133,7 @@ __int64 save_Task_Open_lambda0_Invoke(__int64 a1)
     v2 = a1 + 17;
   }
   result =
-      GameRoutine_656f20(*(_QWORD*)(v1 + 792), v2, *(unsigned int*)(a1 + 40));
+      GameHr_656f20(*(_QWORD*)(v1 + 792), v2, *(unsigned int*)(a1 + 40));
   *(_DWORD*)(v1 + 800) = result;
   *(_QWORD*)(v1 + 808) = 0;
   return result;
@@ -1145,7 +1145,7 @@ __int64 save_Task_Close_lambda0_Invoke(__int64 a1)
   __int64 result;
 
   v1 = *(_QWORD*)(a1 + 8);
-  result = GameRoutine_657150(*(_QWORD*)(v1 + 792));
+  result = GameHr_657150(*(_QWORD*)(v1 + 792));
   *(_DWORD*)(v1 + 800) = result;
   *(_QWORD*)(v1 + 808) = 0;
   return result;
@@ -1350,7 +1350,7 @@ __int64 save_Task_Delete_lambda0_Invoke(__int64 a1)
   else {
     v2 = a1 + 17;
   }
-  result = GameRoutine_657220(*(_QWORD*)(v1 + 792), v2);
+  result = _657220(*(_QWORD*)(v1 + 792), v2);
   *(_DWORD*)(v1 + 800) = result;
   return result;
 }
