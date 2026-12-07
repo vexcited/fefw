@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -14,14 +14,14 @@ extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64 GameData_21759e0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* msg_MessageManager_instance__ptr[2];
-struct PseudoSret GameRoutine_17d7bc0(_QWORD, _QWORD, _QWORD);
+struct PseudoSret task_17d7bc0(_QWORD, _QWORD, _QWORD);
 __int64 Format_7a7fc0_alt1(const char** a1) __asm__("Format_7a7fc0");
 __attribute__((swiftcall)) void
 GameRoutine_17d7bc0_alt1(PSEUDO_X8, unsigned __int8*, unsigned __int64,
-                         __int64) __asm__("GameRoutine_17d7bc0");
+                         __int64) __asm__("task_17d7bc0");
 __int64 memchr_alt1(__int64, int, unsigned __int64) __asm__("memchr");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(__int64, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
