@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_577d40(_QWORD, _QWORD);
-__int64 GameRoutine_578920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_577d40(_QWORD, _QWORD);
+__int64 GameHr_578920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_58c820(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5987a0(_QWORD);
-__int64 GameRoutine_5a0010(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5fe0a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_5987a0(_QWORD);
+__int64 GameHr_5a0010(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_5fe0a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 _QWORD* BaseNx_2abfb0(_QWORD* result);
 __int64 BaseNx_2abf10(__int64 result, int);
 __int64 nn_atk_detail_2a7b20(__int64 result);
@@ -15,24 +15,24 @@ float BaseNx_28b580(__int64);
 void* SoundVoiceNX_14e360();
 void GameHr_2a7e40(__int64 a1);
 __int64 GameRoutine_577d40_alt1(__int64,
-                                unsigned int) __asm__("GameRoutine_577d40");
+                                unsigned int) __asm__("GameHr_577d40");
 __int64 GameRoutine_578920_alt1(__int64, int, int, int,
-                                int) __asm__("GameRoutine_578920");
+                                int) __asm__("GameHr_578920");
 __int64 GameRoutine_5a0010_alt1(__int64, __int64, __int64,
-                                unsigned int) __asm__("GameRoutine_5a0010");
+                                unsigned int) __asm__("GameHr_5a0010");
 __int64 GameRoutine_5fcd30_alt1(__int64, unsigned int, unsigned int, _QWORD*,
                                 unsigned int,
-                                unsigned int) __asm__("GameRoutine_5fcd30");
+                                unsigned int) __asm__("GameHr_5fcd30");
 __int64 GameRoutine_5fe0a0_alt1(__int64, unsigned int, unsigned int,
                                 unsigned int*,
-                                unsigned int*) __asm__("GameRoutine_5fe0a0");
+                                unsigned int*) __asm__("GameHr_5fe0a0");
 __int64 GameRoutine_5fe120_alt1(__int64, unsigned int, unsigned int, _QWORD*,
-                                __int64) __asm__("GameRoutine_5fe120");
+                                __int64) __asm__("GameHr_5fe120");
 __int64 VectorGraphicsTexture_5987a0(__int64);
 __int64 GameHr_5926a0(__int64 result, __int64 a2, __int64 a3);
 __int64 GameHr_593100(__int64 a1, __int64 a2, __int64 a3);
 _QWORD* internalMBP_BitArray_Destroy_BitArray(_QWORD* result);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameRoutine_2fff00(__int64, _QWORD*);
 __int64 GameRoutine_3aeb00(__int64, _QWORD*);
 __int64 GameRoutine_3afc20(__int64 result, unsigned int);
@@ -499,12 +499,12 @@ __int64 GameHr_3acc80(__int64 result)
           *(_DWORD*)(v1 + 384) = v8;
           *(_DWORD*)(v1 + 400) = v8;
           if ((_DWORD)v10 != 0) {
-            result = GameRoutine_1a0b950(*(_QWORD*)(v1 + 392) + 8LL * v5,
+            result = memcpy_plt(*(_QWORD*)(v1 + 392) + 8LL * v5,
                                          v6 + 608, v10);
           }
           v11 = (unsigned int)(4 * v7);
           if ((_DWORD)v11 != 0) {
-            result = GameRoutine_1a0b950(*(_QWORD*)(v1 + 376) + 4LL * v5,
+            result = memcpy_plt(*(_QWORD*)(v1 + 376) + 4LL * v5,
                                          v6 + 92, v11);
           }
           v5 += v7;
@@ -571,7 +571,7 @@ __int64 GameHr_3db190(__int64 result, _WORD* a2, unsigned __int16 a3)
       a2 = v7;
       *(_BYTE*)(v10 + 49) = v13 | 1;
     }
-    result = GameRoutine_1a0b950(*(_QWORD*)v5, (__int64)a2, 2LL * v4);
+    result = memcpy_plt(*(_QWORD*)v5, (__int64)a2, 2LL * v4);
     goto LABEL_9;
   }
   return result;

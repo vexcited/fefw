@@ -6,17 +6,17 @@ extern char* GameData_21762b8;
 
 extern __int64 GameData_21c9650;
 
-__int64 GameRoutine_14874a0(void);
+__int64 GameHr_14874a0(void);
 
-__int64 GameRoutine_1487670(void);
+__int64 GameHr_1487670(void);
 
-__int64 GameRoutine_14877f0(_QWORD, _QWORD);
+__int64 GameHr_14877f0(_QWORD, _QWORD);
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 
-__int64 GameRoutine_15e5fa0(_QWORD*);
+__int64 BasicInfo_15e5fa0(_QWORD*);
 
-__int64 GameRoutine_809fd0(_QWORD, float);
+__int64 GameHr_809fd0(_QWORD, float);
 
 bool GameHr_174d9f0(__int64 a1) { return *(float*)(a1 + 16) != 0.0; }
 
@@ -35,10 +35,10 @@ __int64 GameHr_17b7410(__int64 a1)
 
 __int64 GameHr_17b8910(__int64 a1)
 {
-  return GameRoutine_1562680(a1 + 168, "Out", 1.0);
+  return GameHr_1562680(a1 + 168, "Out", 1.0);
 }
 
-__int64 GameHr_17bb840() { return GameRoutine_809fd0(1, 0.25); }
+__int64 GameHr_17bb840() { return GameHr_809fd0(1, 0.25); }
 
 __int64 GameHr_1839860(__int64 result)
 {
@@ -94,9 +94,9 @@ __int64 GameHr_191d1e0(__int64 a1, __int64 a2, __int64 a3)
   return (*(__int64 (**)(__int64, __int64))(a1 + 8))(a2, a3);
 }
 
-__int64 GameHr_194f3c0() { return GameRoutine_14877f0(0, 0x13F000000LL); }
+__int64 GameHr_194f3c0() { return GameHr_14877f0(0, 0x13F000000LL); }
 
-__int64 GameHr_194f5c0() { return GameRoutine_14877f0(0, 0x13F000000LL); }
+__int64 GameHr_194f5c0() { return GameHr_14877f0(0, 0x13F000000LL); }
 
 __int64 GameHr_1955080(__int64 a1)
 {
@@ -104,7 +104,7 @@ __int64 GameHr_1955080(__int64 a1)
 
   result = *(_QWORD*)(a1 + 296);
   if (result != 0) {
-    return GameRoutine_15e5fa0((_QWORD*)result);
+    return BasicInfo_15e5fa0((_QWORD*)result);
   }
   return result;
 }
@@ -112,10 +112,10 @@ __int64 GameHr_1955080(__int64 a1)
 __int64 GameHr_19584b0(__int64 a1)
 {
   if (*(_BYTE*)(a1 + 208) == 1) {
-    return GameRoutine_1487670();
+    return GameHr_1487670();
   }
   else {
-    return GameRoutine_14874a0();
+    return GameHr_14874a0();
   }
 }
 
@@ -123,7 +123,7 @@ void GameHr_197fab0() { *(_QWORD*)(GameData_21c9650 + 212) = 0; }
 
 __int64 GameHr_19b9200(__int64 a1)
 {
-  return GameRoutine_1562680(a1 + 256, "Out", 1.0);
+  return GameHr_1562680(a1 + 256, "Out", 1.0);
 }
 
 #pragma GCC visibility pop

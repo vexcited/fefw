@@ -16,11 +16,11 @@ extern __int64 GameData_21ee260;
 
 extern __int64 GameData_22127a8;
 
-__int64 GameRoutine_1a09b70(_QWORD);
+__int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 
-__int64 GameRoutine_1a09b80(_QWORD);
+__int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 
-__int64 GameRoutine_d9d220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 as_Manager_executeContext_d9d220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
 bool GameHr_cc1180(int a1, int a2)
 {
@@ -70,16 +70,16 @@ LABEL_9:
     v9 = (unsigned __int16*)GameData_212cf60;
   }
   v10 = ((__int16)v9[1] << 14) + (*v9 << 20) + ((__int16)v9[2] << 8);
-  GameRoutine_1a09b70(&GameData_2166898);
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(&GameData_2166898);
   v11 = v10 & 0xFFFFFFFC | (v10 >> 30);
   v12 = 1812433253 * v11;
   v13 = 1812433253 * ((1812433253 * (v12 ^ (v12 >> 30)) + 1) ^
                       ((1812433253 * (v12 ^ (v12 >> 30)) + 1) >> 30)) +
         2;
   v14 = 1812433253 * (v13 ^ (v13 >> 30)) + 3;
-  GameRoutine_1a09b80(&GameData_2166898);
-  GameRoutine_1a09b70(&GameData_2166898);
-  GameRoutine_1a09b80(&GameData_2166898);
+  _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(&GameData_2166898);
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(&GameData_2166898);
+  _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(&GameData_2166898);
   return (int)(((((1011558400 * v11) ^ v12) >> 8) ^ (v14 >> 19) ^
                 (1011558400 * v11) ^ v12 ^ v14) &
                0x7FFFFFFF) %
@@ -159,7 +159,7 @@ LABEL_9:
   else {
     v13 = *((_QWORD*)a1 + 1);
   }
-  return GameRoutine_d9d220(v8, v12, v13, v15, 0);
+  return as_Manager_executeContext_d9d220(v8, v12, v13, v15, 0);
 }
 
 #pragma GCC visibility pop

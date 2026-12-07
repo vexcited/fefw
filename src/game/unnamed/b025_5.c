@@ -5,10 +5,10 @@
 extern __int64 GameData_212bf68;
 extern __int64 GameData_21f3d10;
 extern __int64 GameData_2265ee0;
-unsigned __int64 GameRoutine_18f34a0(__int64, unsigned __int8*);
+unsigned __int64 GameHr_18f34a0(__int64, unsigned __int8*);
 __int64 GameRoutine_18f3d00(_QWORD, _QWORD);
-__int64 GameRoutine_1a0a4e0(_QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -86,7 +86,7 @@ void GameHr_18f3890(__int64 a1, __int64* a2)
   memmove((__int64)v10, v8, v7);
 LABEL_18:
   *(_DWORD*)&v10[v7] = 3227999;
-  GameRoutine_18f34a0(a1, (unsigned __int8*)&v13_.v13);
+  GameHr_18f34a0(a1, (unsigned __int8*)&v13_.v13);
   if ((v13_.v13 & 1) != 0 && v13_.v15 != nullptr) {
     v12 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

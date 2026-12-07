@@ -14,20 +14,20 @@ extern char GameData_2222318;
 extern __int64 GameData_222a058;
 extern int GameData_222e468;
 extern __int64 GameData_22400f8;
-__int64 GameRoutine_1155100(__int64, float32x4_t);
-__int64 GameRoutine_12276a0(_BYTE*);
-__int64 GameRoutine_1340560(_QWORD, _QWORD);
-__int64 GameRoutine_14877f0(_QWORD, _QWORD);
-__int64 GameRoutine_15f2e30(_QWORD, _QWORD, __int64);
-__int64 GameRoutine_177ba70(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a09c50(void);
-__int64 GameRoutine_1a0a310(void);
-__attribute__((swiftcall)) void GameRoutine_1a0acd0(PSEUDO_X8, float);
-__int64 GameRoutine_7c6120(__int64);
-__int64 GameRoutine_947910(__int64);
-__int64 GameRoutine_948fc0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a867a0(_QWORD);
-__int64 GameRoutine_f2e5a0(_QWORD, _QWORD, _QWORD);
+__int64 game_evt_demo_1155100(__int64, float32x4_t);
+__int64 game_map_history_12276a0(_BYTE*);
+__int64 game_gmap_1340560(_QWORD, _QWORD);
+__int64 GameHr_14877f0(_QWORD, _QWORD);
+__int64 game_proc_15f2e30(_QWORD, _QWORD, __int64);
+__int64 game_telop_177ba70(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(void);
+__int64 _ZNSt3__119__shared_weak_countD2Ev_plt(void);
+__attribute__((swiftcall)) void _ZNSt3__19to_stringEf_plt(PSEUDO_X8, float);
+__int64 GameHr_7c6120(__int64);
+__int64 VolunteerArgs_947910(__int64);
+__int64 FacilityUtil_948fc0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a867a0(_QWORD);
+__int64 game_hub_ItemSupport_TryAutoEquipReloadCheck(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 GameHr_efda70(__int64 a1);
 __int64 GameHr_ffeec0(__int64 a1);
@@ -141,7 +141,7 @@ __int64 GameHr_f2ed20(__int64 result)
 
   v1 = *(_QWORD*)(result + 160);
   if (v1 != 0) {
-    return GameRoutine_f2e5a0(result, v1, *(_QWORD*)(result + 152));
+    return game_hub_ItemSupport_TryAutoEquipReloadCheck(result, v1, *(_QWORD*)(result + 152));
   }
   return result;
 }
@@ -150,7 +150,7 @@ void GameHr_f49800() { GameData_2222318 = 0; }
 
 __int64 GameHr_f6c730(__int64 a1)
 {
-  return GameRoutine_177ba70(a1, *(_QWORD*)(a1 + 152),
+  return game_telop_177ba70(a1, *(_QWORD*)(a1 + 152),
                              *(_DWORD*)(a1 + 168) != 0);
 }
 
@@ -166,19 +166,19 @@ __int64 GameHr_f81760(__int64 a1)
   v2 = *(_QWORD*)(a1 + 40);
   result = a1 + 40;
   if (v2 != 0) {
-    return GameRoutine_a867a0(result);
+    return GameHr_a867a0(result);
   }
   return result;
 }
 
 __attribute__((swiftcall)) void GameHr_fa9300(PSEUDO_X8 x8_)
 {
-  GameRoutine_1a0acd0(x8_, *(float*)(GameData_21f3cb0 + 100));
+  _ZNSt3__19to_stringEf_plt(x8_, *(float*)(GameData_21f3cb0 + 100));
 }
 
 __attribute__((swiftcall)) void GameHr_fa9520(PSEUDO_X8 x8_)
 {
-  GameRoutine_1a0acd0(x8_, *(float*)(GameData_21f3cb0 + 104));
+  _ZNSt3__19to_stringEf_plt(x8_, *(float*)(GameData_21f3cb0 + 104));
 }
 
 bool GameHr_fac240() { return GameData_222a058 != 0; }
@@ -217,12 +217,12 @@ __int64 GameHr_11489e0(__int64 a1, __int64 a2)
 
 __int64 GameHr_1155280(__int64 a1)
 {
-  return GameRoutine_1155100(a1, *(float32x4_t*)GameData_212c960);
+  return game_evt_demo_1155100(a1, *(float32x4_t*)GameData_212c960);
 }
 
 __int64 GameHr_11553d0(__int64 a1)
 {
-  return GameRoutine_1155100(a1, *(float32x4_t*)GameData_212c958);
+  return game_evt_demo_1155100(a1, *(float32x4_t*)GameData_212c958);
 }
 
 __int64 GameHr_122f620()
@@ -231,7 +231,7 @@ __int64 GameHr_122f620()
 
   result = GameData_22400f8;
   if (GameData_22400f8 != 0) {
-    return GameRoutine_12276a0((_BYTE*)GameData_22400f8);
+    return game_map_history_12276a0((_BYTE*)GameData_22400f8);
   }
   return result;
 }
@@ -239,7 +239,7 @@ __int64 GameHr_122f620()
 __int64 GameHr_126ca40(__int64 result)
 {
   if (*(_DWORD*)(result + 160) == 2) {
-    return GameRoutine_7c6120(result);
+    return GameHr_7c6120(result);
   }
   return result;
 }
@@ -278,7 +278,7 @@ void __attribute__((noreturn)) GameHr_140c230() { __udf(0x8002u); }
 __int64 GameHr_141fb20(__int64 result)
 {
   if (*(_QWORD*)(result + 216) != 0) {
-    return GameRoutine_15f2e30(result, *(unsigned int*)(result + 224),
+    return game_proc_15f2e30(result, *(unsigned int*)(result + 224),
                                *(_QWORD*)(result + 216));
   }
   return result;
@@ -298,13 +298,13 @@ __int64 GameHr_1437c20(__int64 a1)
 
 __int64 GameHr_1467630(__int64 a1)
 {
-  return GameRoutine_948fc0(*(_QWORD*)(a1 + 192), *(unsigned int*)(a1 + 204),
+  return FacilityUtil_948fc0(*(_QWORD*)(a1 + 192), *(unsigned int*)(a1 + 204),
                             *(unsigned int*)(a1 + 208));
 }
 
-__int64 GameHr_1470b90() { return GameRoutine_14877f0(0, 0x13F000000LL); }
+__int64 GameHr_1470b90() { return GameHr_14877f0(0, 0x13F000000LL); }
 
-__int64 GameHr_1470e10() { return GameRoutine_14877f0(0, 0x13F000000LL); }
+__int64 GameHr_1470e10() { return GameHr_14877f0(0, 0x13F000000LL); }
 
 __int64 GameHr_14ae940(__int64 result)
 {
@@ -361,7 +361,7 @@ __int64 GameHr_1529b10(__int64 a1)
 
   result = *(_QWORD*)(a1 + 264);
   if (result != 0) {
-    return GameRoutine_1340560(result, 0);
+    return game_gmap_1340560(result, 0);
   }
   return result;
 }
@@ -375,7 +375,7 @@ __int64 GameHr_1529bf0(__int64 result)
 __int64 GameHr_1564c20(_QWORD* a1)
 {
   *a1 = GameData_204cb50;
-  return GameRoutine_1a0a310();
+  return _ZNSt3__119__shared_weak_countD2Ev_plt();
 }
 
 __int64 GameHr_1568220(__int64 a1) { return (*(__int64 (**)(void))(a1 + 8))(); }
@@ -386,9 +386,9 @@ void __attribute__((noreturn)) GameHr_1569cb0() { __udf(0x8002u); }
 
 bool GameHr_15bb590(__int64 a1) { return (*(_WORD*)(a1 + 108) & 0xFFF) == 0; }
 
-__int64 GameHr_15f16e0() { return GameRoutine_14877f0(0, 0x13F000000LL); }
+__int64 GameHr_15f16e0() { return GameHr_14877f0(0, 0x13F000000LL); }
 
-__int64 GameHr_15f1960() { return GameRoutine_14877f0(0, 0x13F000000LL); }
+__int64 GameHr_15f1960() { return GameHr_14877f0(0, 0x13F000000LL); }
 
 __int64 GameHr_16112f0(__int64 a1, _QWORD* a2)
 {
@@ -413,7 +413,7 @@ __int64 GameHr_170ab80(__int64 a1)
 
   result = *(_QWORD*)(a1 + 88);
   if (result != 0) {
-    return GameRoutine_947910(result);
+    return VolunteerArgs_947910(result);
   }
   return result;
 }

@@ -13,9 +13,9 @@ extern __int64 GameData_21c9f60;
 extern int GameData_220f854;
 extern _UNKNOWN GameData_220f858;
 extern __int64 GameData_22336e0;
-__int64 GameRoutine_11970a0(_QWORD);
-__int64 GameRoutine_1a09fd0(_QWORD);
-__int64 GameRoutine_1a09fe0(_QWORD);
+__int64 GameHr_11970a0(_QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
 __int64 GameRoutine_540(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -24,12 +24,12 @@ __int64 GameRoutine_7a86e0(_QWORD);
 __int64 GameRoutine_7d1480(_QWORD, long double);
 __int64 GameRoutine_7e7620(_QWORD, _QWORD);
 __int64 GameRoutine_7e7b20(_QWORD, _QWORD);
-__int64 GameRoutine_7e8000(_QWORD);
+__int64 GameHr_7e8000(_QWORD);
 __int64 GameRoutine_7e95e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7e9880(_QWORD);
 __int64 GameRoutine_7ec8a0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_c8c1e0(_QWORD);
-__int64 GameRoutine_d2b5f0(_QWORD);
+__int64 GameHr_d2b5f0(_QWORD);
 _QWORD* game_UnitPool_Find_6eac40(__int64*);
 __int64 AssetTableFile_7e7620(__int64 result, __int64);
 __int64 AssetTableFile_7e7b20(__int64 result, unsigned __int64*);
@@ -37,7 +37,7 @@ __int64 AssetTableFile_7e8000(__int64);
 __int64 AssetTableFile_7e95e0(__int64, __int64*, unsigned int);
 __int64 AssetTableFile_7e9880(__int64 result);
 __int64 AssetTableFile_7ec8a0(__int64, int);
-__int64 GameRoutine_11970a0_alt1() __asm__("GameRoutine_11970a0");
+__int64 GameRoutine_11970a0_alt1() __asm__("GameHr_11970a0");
 __int64 game_HashString(__int64 result);
 void TrickEntity_7d1480(__int64);
 __int64 GameHr_112e3e0(__int64 a1, _BYTE* a2, __int64** a3, _BYTE* a4);
@@ -379,11 +379,11 @@ bool GameHr_118a5a0(_BOOL8 result)
                                 memory_order_acquire) &
            1) == 0) {
         v13 = v1;
-        v12 = GameRoutine_1a09fd0(&GameData_220f858);
+        v12 = __cxa_guard_acquire_plt(&GameData_220f858);
         v1 = v13;
         if (v12 != 0) {
           GameData_220f854 = GameRoutine_540(0, "CharacterAnimator", 17);
-          GameRoutine_1a09fe0(&GameData_220f858);
+          __cxa_guard_release_plt(&GameData_220f858);
           v1 = v13;
         }
       }
@@ -410,7 +410,7 @@ bool GameHr_118a5a0(_BOOL8 result)
       if (v8 == 0) {
         return 0;
       }
-      v9 = GameRoutine_d2b5f0(*(_QWORD*)(v8 + 32) + 72LL);
+      v9 = GameHr_d2b5f0(*(_QWORD*)(v8 + 32) + 72LL);
       if ((v9 & 0x100000000LL) == 0) {
         return 0;
       }

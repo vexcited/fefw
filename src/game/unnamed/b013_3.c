@@ -6,18 +6,18 @@ extern char* GameData_1ff1ad8;
 extern __int64 GameData_212bf68;
 extern int GameData_2167768;
 extern __int64 GameData_2265ee0;
-__int64 GameRoutine_177b500(_QWORD, _QWORD);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a09cc0(_QWORD, const char*, ...);
-__int64 GameRoutine_1a0a4e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 game_telop_177b500(_QWORD, _QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 sscanf_plt(_QWORD, const char*, ...);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_609260(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_91c600(_QWORD);
-bool GameRoutine_f23ea0(__int64);
-__int64 GameRoutine_f25050(__int64);
-__int64 GameRoutine_f6bb90(__int64, __int64*, int, char, char);
+__int64 GameHr_91c600(_QWORD);
+bool GameHr_f23ea0(__int64);
+__int64 DeployData_f25050(__int64);
+__int64 GameHr_f6bb90(__int64, __int64*, int, char, char);
 __int64 fs_609260(__int64, const char*, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -245,7 +245,7 @@ __int64 GameHr_f25920(__int64 a1, int a2, int a3, unsigned int a4, __int16 a5)
   __int64 v17;
   int v18;
 
-  v10 = GameRoutine_f25050(a1);
+  v10 = DeployData_f25050(a1);
   if (v10 != 4) {
     if (a4 == v10) {
       v13 = (__int64)(a2 + 32 * a3) >> 5;
@@ -280,7 +280,7 @@ __int64 GameHr_f25920(__int64 a1, int a2, int a3, unsigned int a4, __int16 a5)
 LABEL_11:
   v15 = (v12 >> a2) & 1;
 LABEL_12:
-  if (!GameRoutine_f23ea0(a1)) {
+  if (!GameHr_f23ea0(a1)) {
     v15 |= *(_DWORD*)(a1 + 13256LL * (int)a4 + 4LL * ((a2 + 32 * a3) >> 5) +
                       12880) >>
            a2;
@@ -298,13 +298,13 @@ __int64 GameHr_f6e830(__int64 result)
     v1 = *(_QWORD*)(result + 208);
     v2 = result;
     v3 = v1;
-    result = GameRoutine_91c600(&v3);
+    result = GameHr_91c600(&v3);
     if (result != 0) {
-      return GameRoutine_177b500(v2, v1);
+      return game_telop_177b500(v2, v1);
     }
   }
   else if (GameData_2167768 == 0) {
-    return GameRoutine_f6bb90(result, (__int64*)(result + 208), 0, 0, 0);
+    return GameHr_f6bb90(result, (__int64*)(result + 208), 0, 0, 0);
   }
   return result;
 }

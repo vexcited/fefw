@@ -156,63 +156,63 @@ extern __int64 GameData_2265a98;
 extern __int64 GameData_2265ec8;
 extern __int64 GameData_2265ee0;
 extern __int64 GameData_226b6b0;
-__int64 GameRoutine_111b0a0(void);
+__int64 GameHr_111b0a0(void);
 __attribute__((swiftcall)) void GameRoutine_127cec0(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_17d4db0(_QWORD, _QWORD);
-__int64 GameRoutine_17d4f20(_QWORD, _QWORD);
-__int64 GameRoutine_1a09b70(_QWORD);
-__int64 GameRoutine_1a09b80(_QWORD);
-__int64 GameRoutine_1a09c00(_QWORD);
-__int64 GameRoutine_1a09c10(_QWORD);
-__int64 GameRoutine_1a09c50(_QWORD);
-__int64 GameRoutine_1a09f20(_QWORD);
-__int64 GameRoutine_1a09f40(_QWORD);
-__int64 GameRoutine_1a09fd0(_QWORD);
-__int64 GameRoutine_1a09fe0(_QWORD);
-__int64 GameRoutine_1a0a0c0(void);
-__int64 GameRoutine_1a0a180(_QWORD);
-__int64 GameRoutine_1a0a1c0(_QWORD);
-__int64 GameRoutine_1a0a1d0(_QWORD);
-__int64 GameRoutine_1a0a1e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a0a4e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0ba50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_17d4db0(_QWORD, _QWORD);
+__int64 GameHr_17d4f20(_QWORD, _QWORD);
+__int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__int64 _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(_QWORD);
+__int64 _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 _ZN2nn2os14StopTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
+__int64 _ZN2nn2os14WaitTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count4lockEv_plt(void);
+__int64 _ZN2nn2os16SignalTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
+__int64 _ZN2nn2os15ClearTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
+__int64 _ZN2nn2os17TryWaitTimerEventEPNS0_14TimerEventTypeE_plt(_QWORD);
+__int64 _ZN2nn2os22StartOneShotTimerEventEPNS0_14TimerEventTypeENS_8TimeSpanE_plt(_QWORD, _QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
+__int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
 __int64 GameRoutine_62c360(__int64 result, __int64);
-__int64 GameRoutine_6313f0(__int64, __int64, _BYTE*, __int64*, __int64, int*);
+__int64 GameHr_6313f0(__int64, __int64, _BYTE*, __int64*, __int64, int*);
 __int64 GameRoutine_6328c0(__int64, int);
-__int64 GameRoutine_632cd0(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_638240(const char*);
+__int64 GameHr_632cd0(__int64, __int64);
+void __attribute__((noreturn)) GameHr_638240(const char*);
 __int64 GameRoutine_638de0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_638f40(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6390c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_639280(_QWORD, _QWORD);
-__int64 GameRoutine_639350(_QWORD);
+__int64 fs_638f40(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_6390c0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_639280(_QWORD, _QWORD);
+__int64 fs_639350(_QWORD);
 __int64 GameRoutine_63b1a0(__int64, unsigned __int64, unsigned int, __int64,
                            __int64, __int64);
 void __attribute__((noreturn)) GameRoutine_64aa00(void);
-__int64* GameRoutine_64dde0(__int64*, __int64, unsigned __int64);
+__int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_6530(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void timeline_6530(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_657e40(__int64, long double);
 __int64 GameRoutine_6588e0(__int64);
 __int64 GameRoutine_658a60(__int64);
-__int64 GameRoutine_65a470(__int64 result);
+__int64 ProcRegistry_65a470(__int64 result);
 __int64 GameRoutine_65b240(_QWORD);
 __int64 GameRoutine_65c580(_QWORD, _QWORD);
 __int64 GameRoutine_668c50();
 __int64* GameRoutine_668cc0(__int64* result);
-__int64 GameRoutine_668d80(_QWORD);
-__int64 GameRoutine_66ac50();
+__int64 game_templates_668d80(_QWORD);
+__int64 GameHr_66ac50();
 __int64 GameRoutine_66bbe0();
 __int64 GameRoutine_66bc00();
 __int64 GameRoutine_674b80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_674d00(_QWORD, _QWORD);
+__int64 GameHr_674d00(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_675230(void);
 void __attribute__((noreturn)) GameRoutine_6753f0(void);
 void __attribute__((noreturn)) GameRoutine_675650(void);
@@ -232,8 +232,8 @@ __int64 GameRoutine_68e1d0(__int64*);
 __int64 GameRoutine_69a5d0();
 __int64 GameRoutine_69a610();
 __int64 GameRoutine_6b30a0(__int64 result);
-__int64 GameRoutine_6b51e0(_QWORD);
-__int64 GameRoutine_6b55a0(_QWORD, unsigned __int8);
+__int64 MemoryInputStream_6b51e0(_QWORD);
+__int64 GameHr_6b55a0(_QWORD, unsigned __int8);
 __int64 GameRoutine_6b71e0(_QWORD);
 __int64 GameRoutine_6b7940(_QWORD);
 __int64 GameRoutine_6b97c0();
@@ -244,35 +244,35 @@ __int64 GameRoutine_6c24e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD);
 __int64 GameRoutine_6c29c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6c3050(_QWORD);
-__int64 GameRoutine_6c3980(_QWORD, _QWORD);
-__int64 GameRoutine_6cc580(__int64, _DWORD*);
-__int64 GameRoutine_6cc9e0(__int64, _DWORD*);
+__int64 GameHr_6c3980(_QWORD, _QWORD);
+__int64 Unit_6cc580(__int64, _DWORD*);
+__int64 Unit_6cc9e0(__int64, _DWORD*);
 __int64 GameRoutine_6ead60(_QWORD, _QWORD);
-__int64 GameRoutine_6fcb20(_QWORD, _QWORD);
-__int64 GameRoutine_715780(_QWORD, _QWORD);
-__int64 GameRoutine_743460(_QWORD);
-__int64 GameRoutine_77d0(_QWORD);
-__int64 GameRoutine_7910(__int64, __int64);
+__int64 GameHr_6fcb20(_QWORD, _QWORD);
+__int64 GameHr_715780(_QWORD, _QWORD);
+__int64 GameHr_743460(_QWORD);
+__int64 GameHr_77d0(_QWORD);
+__int64 timeline_7910(__int64, __int64);
 __int64 GameRoutine_7a8520(_QWORD);
 __int64 GameRoutine_7a86e0(_QWORD);
-__int64 GameRoutine_7aa0(_QWORD, _QWORD);
-__int64 GameRoutine_7bb130(void);
-__int64 GameRoutine_7f50(_QWORD);
+__int64 GameHr_7aa0(_QWORD, _QWORD);
+__int64 GameHr_7bb130(void);
+__int64 Value_7f50(_QWORD);
 __int64 GameRoutine_7fe910(_QWORD, _QWORD);
 __int64 GameRoutine_819160(void);
-__int64 GameRoutine_823020(void);
-__int64 GameRoutine_83d720(_QWORD, _QWORD);
+__int64 GameHr_823020(void);
+__int64 GameHr_83d720(_QWORD, _QWORD);
 __int64 GameRoutine_84cb50(_QWORD, _QWORD);
-__int64 GameRoutine_84f400(_QWORD, _QWORD, __int64);
-__int64 GameRoutine_890160(_QWORD);
-__int64 GameRoutine_96de20(__int64);
-__int64 GameRoutine_975940(void);
+__int64 game_UnitSkillList_GetWorkSkill(_QWORD, _QWORD, __int64);
+__int64 TimelineFile_890160(_QWORD);
+__int64 GameHr_96de20(__int64);
+__int64 GameHr_975940(void);
 __int64 GameRoutine_97b2f0(void);
-__int64 GameRoutine_9a28e0(_QWORD);
-__int64 GameRoutine_9a3940(_QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_9a28e0(_QWORD);
+__int64 game_9a3940(_QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a84710(_QWORD);
+__int64 GameHr_a84710(_QWORD);
 __int64 GameRoutine_f8eb50(void);
 __int64 Manager_62c360(__int64 result, __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -287,11 +287,11 @@ __int64 DGame_7bb130();
 __int64 GameHr_6c2240(__int64 result, __int64*, __int64, unsigned __int64,
                       __int64*);
 __int64 GameRoutine_6313f0_alt1(__int64, __int64, const char*, __int64*,
-                                __int64, int*) __asm__("GameRoutine_6313f0");
+                                __int64, int*) __asm__("GameHr_6313f0");
 __int64 GameRoutine_6c24e0_alt1(__int64 result, char*, char*, __int64, __int64,
                                 __int64, __int64,
                                 __int64) __asm__("GameRoutine_6c24e0");
-__int64 GameRoutine_975940_alt1(__int64) __asm__("GameRoutine_975940");
+__int64 GameRoutine_975940_alt1(__int64) __asm__("GameHr_975940");
 __int64 Manager_6328c0(__int64, int);
 __int64 ProcInst_658a60(__int64);
 __int64 fs_63b1a0(__int64, unsigned __int64, int);
@@ -307,7 +307,7 @@ __int64 nn_os_TryWaitTimerEvent(_QWORD);
 __int64 nn_os_WaitTimerEvent(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern __int64 (*game_ArchiveFile_vtable[])();
 extern __int64 (*game_IdentMap_vtable[])();
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -320,7 +320,7 @@ void DGame_111b0a0(__int64);
 void DGame_743460();
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_6b30a0_alt1(__int64) __asm__("GameRoutine_6b30a0");
-void GameRoutine_9a3940_alt1() __asm__("GameRoutine_9a3940");
+void GameRoutine_9a3940_alt1() __asm__("game_9a3940");
 void ProcInst_657e40(__int64);
 void ProcInst_6588e0(__int64);
 void __attribute__((noreturn))
@@ -345,7 +345,7 @@ __int64 GameHr_6c1f80(__int64 result, __int64* a2, __int64 a3,
                       unsigned __int64 a4, __int64* a5, __int64 a6);
 __int64 GameHr_6c3050(__int64);
 __int64 GameRoutine_6c3980_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_6c3980");
+                                __int64) __asm__("GameHr_6c3980");
 __int64 UnitActor_819160(__int64);
 __int64 memset(__int64, int, unsigned __int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -354,7 +354,7 @@ extern __int64 (*game_InterpolatorFloat_vtable[])();
 extern __int64 (*game_UnitActor_vtable[])();
 extern __int64 (*game_Unit_vtable[])();
 extern int game_Unit_count_;
-void GameRoutine_823020_alt1(long double) __asm__("GameRoutine_823020");
+void GameRoutine_823020_alt1(long double) __asm__("GameHr_823020");
 void UnitMastery_7fe910(__int64*, unsigned __int64);
 void game_f8eb50(float32x4_t*);
 __int64 GameHr_63b800(__int64 a1, __int64 a2, unsigned __int8* a3, int a4,
@@ -366,7 +366,7 @@ __int64 GameHr_6405a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 void GameHr_669da0(long double a1);
 __int64 GameHr_6c2b50(__int64 a1);
 __int64 GameHr_6c3470(__int64 a1, __int64 a2);
-__int64 GameRoutine_83d720_alt1(__int64, __int64) __asm__("GameRoutine_83d720");
+__int64 GameRoutine_83d720_alt1(__int64, __int64) __asm__("GameHr_83d720");
 __int64 game_HasSkill(_QWORD*, unsigned int*);
 __int64 GameHr_67efe0(__int64 result, __int64 a2, __int64 a3);
 
@@ -538,20 +538,20 @@ __int64 GameHr_6341c0(__int64 a1)
   unsigned __int64 v4;
   _QWORD* v5;
 
-  result = GameRoutine_17d4f20(a1 + 3840, &v5);
+  result = GameHr_17d4f20(a1 + 3840, &v5);
   for (i = v5; v5 != nullptr; i = v5) {
     (*(void (**)(_QWORD*))(*i + 16LL))(i);
     if (i[97] == i[96]) {
-      GameRoutine_632cd0(a1, (__int64)i);
+      GameHr_632cd0(a1, (__int64)i);
     }
     else {
-      GameRoutine_17d4db0(a1 + 3944, i);
+      GameHr_17d4db0(a1 + 3944, i);
       v4 = atomic_load((unsigned __int64*)(a1 + 4248));
       if (v4 != 0) {
-        GameRoutine_1a0a180(a1 + 4184);
+        _ZN2nn2os16SignalTimerEventEPNS0_14TimerEventTypeE_plt(a1 + 4184);
       }
     }
-    result = GameRoutine_17d4f20(a1 + 3840, &v5);
+    result = GameHr_17d4f20(a1 + 3840, &v5);
   }
   return result;
 }
@@ -758,12 +758,12 @@ LABEL_16:
     v21 = ++result;
     if (result != v5) {
     LABEL_24:
-      v16 = GameRoutine_638f40(v11, &v21, v5, v12);
+      v16 = fs_638f40(v11, &v21, v5, v12);
       result = v21;
       if ((v16 & 1) == 0 || v21 != v5) {
         v17 = v9;
         if ((a3 & 8) != 0) {
-          v20 = GameRoutine_6390c0(v9, &v21, v5, a2);
+          v20 = GameHr_6390c0(v9, &v21, v5, a2);
           result = v21;
           if ((v20 & 1) != 0) {
             v17 = v9;
@@ -782,11 +782,11 @@ LABEL_16:
               (v19 = *v17, ++result, v21 = result, *v17 = v19 | 0x80,
                result != v5)) {
             if ((a3 & 0x20) != 0) {
-              GameRoutine_639280(v17, &v21);
+              GameHr_639280(v17, &v21);
               result = v21;
             }
             if ((a3 & 0x100) != 0 && result != v5 && *result != 125) {
-              GameRoutine_638240("The format specifier should consume the "
+              GameHr_638240("The format specifier should consume the "
                                  "input or end with a '}'");
             }
           }
@@ -813,8 +813,8 @@ __int64 GameHr_638de0(_BYTE* a1, unsigned __int8** a2, unsigned __int64 a3)
 
   v16[0] = *a2;
   v16[1] = a3;
-  if ((GameRoutine_639350(v16) & 0x80000000) != 0) {
-    GameRoutine_638240(
+  if ((fs_639350(v16) & 0x80000000) != 0) {
+    GameHr_638240(
         "The format specifier contains malformed Unicode characters");
   }
   v6 = (unsigned __int8*)v16[0];
@@ -836,12 +836,12 @@ __int64 GameHr_638de0(_BYTE* a1, unsigned __int8** a2, unsigned __int64 a3)
       if (v14 == 1) {
         v15 = *v13;
         if (v15 == 123) {
-          GameRoutine_638240("The fill option contains an invalid value");
+          GameHr_638240("The fill option contains an invalid value");
         }
         a1[12] = v15;
       }
       else if (v6 != v13) {
-        GameRoutine_1a0b940(a1 + 12, v13, v6 - *a2);
+        memmove_plt(a1 + 12, v13, v6 - *a2);
       }
       v11 = &(*a2)[v14];
       goto LABEL_23;
@@ -1748,7 +1748,7 @@ __int64 GameHr_65a640(__int64 a1)
   __int64 v15;
 
   if (*(_QWORD*)GameData_212c638 != 0) {
-    GameRoutine_a84710(*(_QWORD*)GameData_212c638);
+    GameHr_a84710(*(_QWORD*)GameData_212c638);
     --GameData_21c68c8;
   }
   if (a1 != 0) {
@@ -1794,7 +1794,7 @@ __int64 GameHr_65a640(__int64 a1)
           else {
             v15 = 56;
           }
-          GameRoutine_1a0a4e0(*(_QWORD*)v7 + v15, v14);
+          _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v7 + v15, v14);
           v3 = GameData_21c68a0;
           v4 = GameData_21c68a8;
           v5 = GameData_21c68b8;
@@ -1806,7 +1806,7 @@ __int64 GameHr_65a640(__int64 a1)
       v2 = (_QWORD*)v2[4];
     } while (v2 != nullptr);
   }
-  return GameRoutine_65a470(a1);
+  return ProcRegistry_65a470(a1);
 }
 
 __int64 GameHr_665250(__int64 result)
@@ -1819,7 +1819,7 @@ __int64 GameHr_665250(__int64 result)
     v1 = *(unsigned __int8*)GameData_21eea58;
     v2 = result;
     if (v1 == 6) {
-      result = GameRoutine_890160(&GameData_1ad6605);
+      result = TimelineFile_890160(&GameData_1ad6605);
       if (result == 0) {
         return result;
       }
@@ -1828,7 +1828,7 @@ __int64 GameHr_665250(__int64 result)
       if (v1 != 5) {
         return result;
       }
-      result = GameRoutine_890160(&GameData_1acabe6);
+      result = TimelineFile_890160(&GameData_1acabe6);
       if (result == 0) {
         return result;
       }
@@ -1836,7 +1836,7 @@ __int64 GameHr_665250(__int64 result)
     v3 = result;
     result = GameData_21caab0;
     if (GameData_21caab0 != 0) {
-      result = GameRoutine_715780(GameData_21caab0, v3);
+      result = GameHr_715780(GameData_21caab0, v3);
       if (GameData_21caab0 != 0) {
         *(_BYTE*)(GameData_21caab0 + 312) = 0;
       }
@@ -1851,9 +1851,9 @@ void GameHr_668be0()
   if ((atomic_load_explicit((atomic_uchar* volatile)GameData_212c758,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)GameRoutine_1a09fd0(GameData_212c758) != 0) {
-    GameRoutine_2b0(GameRoutine_668c50, GameData_212c750, &GameData_1f50948);
-    GameRoutine_1a09fe0(GameData_212c758);
+      (unsigned int)__cxa_guard_acquire_plt(GameData_212c758) != 0) {
+    GameHr_2b0(GameRoutine_668c50, GameData_212c750, &GameData_1f50948);
+    __cxa_guard_release_plt(GameData_212c758);
   }
 }
 
@@ -1875,7 +1875,7 @@ __int64* GameHr_668cc0(__int64* result)
     do {
       result = *(__int64**)(v2 - 8);
       if (result != nullptr) {
-        result = (__int64*)GameRoutine_1a09c50(result);
+        result = (__int64*)_ZNSt3__119__shared_weak_count14__release_weakEv_plt(result);
       }
       v2 -= 16;
     } while (v2 != v1);
@@ -1888,7 +1888,7 @@ __int64* GameHr_668cc0(__int64* result)
       if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
         v5 = 56;
       }
-      return (__int64*)GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v5, v1);
+      return (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v5, v1);
     }
   }
   return result;
@@ -2150,8 +2150,8 @@ bool GameHr_66ad10()
 
 __int64 GameHr_66b490()
 {
-  GameRoutine_2b0(GameRoutine_668cc0, &GameData_21c9668, &GameData_1f50948);
-  return GameRoutine_2b0(GameRoutine_668cc0, &GameData_21c9680,
+  GameHr_2b0(GameRoutine_668cc0, &GameData_21c9668, &GameData_1f50948);
+  return GameHr_2b0(GameRoutine_668cc0, &GameData_21c9680,
                          &GameData_1f50948);
 }
 
@@ -2210,8 +2210,8 @@ __int64 GameHr_66b5f0(__int64 a1, __int64 a2)
   v11 = v5;
   *(_BYTE*)(v5 + 97) = 1;
   *(_QWORD*)v5 = GameData_1f901b0;
-  GameRoutine_668d80(1);
-  GameRoutine_66ac50();
+  game_templates_668d80(1);
+  GameHr_66ac50();
   *v3 = v4;
   v13 = v3[3];
   v12 = v3 + 3;
@@ -2266,21 +2266,21 @@ __int64 GameHr_66dcc0()
   GameData_21c9778 = 0;
   GameData_21c9760 = 0;
   GameData_21c9768 = 0;
-  GameRoutine_2b0(GameRoutine_66bbe0, &GameData_21c9760, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_66bbe0, &GameData_21c9760, &GameData_1f50948);
   GameData_21c9790 = 0;
   GameData_21c9798 = 0;
   GameData_21c97a0 = 0;
   GameData_21c97a8 = 0;
   GameData_21c97b0 = 0;
   GameData_21c97b8 = 0;
-  GameRoutine_2b0(GameRoutine_66bbe0, &GameData_21c9790, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_66bbe0, &GameData_21c9790, &GameData_1f50948);
   GameData_21c97c0 = 0;
   GameData_21c97c8 = 0;
   GameData_21c97d0 = 0;
   GameData_21c97d8 = 0;
   GameData_21c97e0 = 0;
   GameData_21c97e8 = 0;
-  return GameRoutine_2b0(GameRoutine_66bc00, &GameData_21c97c0,
+  return GameHr_2b0(GameRoutine_66bc00, &GameData_21c97c0,
                          &GameData_1f50948);
 }
 
@@ -2289,9 +2289,9 @@ void GameHr_66dfa0()
   if ((atomic_load_explicit((atomic_uchar* volatile)GameData_212c830,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)GameRoutine_1a09fd0(GameData_212c830) != 0) {
+      (unsigned int)__cxa_guard_acquire_plt(GameData_212c830) != 0) {
     *GameData_212c828 = GameData_1a82c70;
-    GameRoutine_1a09fe0(GameData_212c830);
+    __cxa_guard_release_plt(GameData_212c830);
   }
 }
 
@@ -2983,10 +2983,10 @@ __int64 GameHr_674160(__int64 result, __int64* a2, __int64 a3, char a4)
       if (v50 < v51) {
         goto LABEL_84;
       }
-      v61 = GameRoutine_674d00(v8, v60);
+      v61 = GameHr_674d00(v8, v60);
       v8 = v60 + 1;
       v62 = v61;
-      result = GameRoutine_674d00(v60 + 1, a2);
+      result = GameHr_674d00(v60 + 1, a2);
       if ((result & 1) != 0) {
         break;
       }
@@ -3171,7 +3171,7 @@ __int64* GameHr_675000(__int64* result, __int64 a2)
         v18 = v17 + v14 - 8 * (v14 >> 3);
         *(_QWORD*)(v17 + v14) = v12;
         v7 = (__int64*)(v17 + v14 + 8);
-        result = (__int64*)GameRoutine_1a0b950(v18, v13, v14);
+        result = (__int64*)memcpy_plt(v18, v13, v14);
         *v5 = v18;
         v5[2] = (__int64)v6;
         if (v13 != 0) {
@@ -3179,7 +3179,7 @@ __int64* GameHr_675000(__int64* result, __int64 a2)
           if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
             v19 = 56;
           }
-          result = (__int64*)GameRoutine_1a0a4e0(
+          result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
               *(_QWORD*)GameData_212bf68 + v19, v13);
         }
         v8 = a2 + 8;
@@ -3275,7 +3275,7 @@ __int64 GameHr_675260(__int64* a1, __int64 a2)
     if (*(_QWORD*)(*(_QWORD*)v9 + 200LL) == 0) {
       v22 = 56;
     }
-    GameRoutine_1a0a4e0(*(_QWORD*)v9 + v22, v2);
+    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v9 + v22, v2);
   }
   return v17;
 }
@@ -3356,7 +3356,7 @@ __int64* GameHr_675420(__int64* result, __int64 a2)
         v18 = v17 + v14 - 8 * (v14 >> 3);
         *(_QWORD*)(v17 + v14) = v12;
         v7 = (__int64*)(v17 + v14 + 8);
-        result = (__int64*)GameRoutine_1a0b950(v18, v13, v14);
+        result = (__int64*)memcpy_plt(v18, v13, v14);
         *v5 = v18;
         v5[2] = (__int64)v6;
         if (v13 != 0) {
@@ -3364,7 +3364,7 @@ __int64* GameHr_675420(__int64* result, __int64 a2)
           if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
             v19 = 56;
           }
-          result = (__int64*)GameRoutine_1a0a4e0(
+          result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(
               *(_QWORD*)GameData_212bf68 + v19, v13);
         }
         v8 = a2 + 8;
@@ -3398,7 +3398,7 @@ __int64 GameHr_6756b0()
       v1 = 56;
     }
     result =
-        GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v1, GameData_21c9910);
+        _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v1, GameData_21c9910);
   }
   if (GameData_21c98f8 != 0) {
     GameData_21c9900 = GameData_21c98f8;
@@ -3406,7 +3406,7 @@ __int64 GameHr_6756b0()
     if (*(_QWORD*)(*(_QWORD*)v0 + 200LL) == 0) {
       v3 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)v0 + v3, GameData_21c98f8);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v0 + v3, GameData_21c98f8);
   }
   if (GameData_21c98e0 != 0) {
     GameData_21c98e8 = GameData_21c98e0;
@@ -3414,7 +3414,7 @@ __int64 GameHr_6756b0()
     if (*(_QWORD*)(*(_QWORD*)v0 + 200LL) == 0) {
       v4 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)v0 + v4, GameData_21c98e0);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v0 + v4, GameData_21c98e0);
   }
   if (GameData_21c98c8 != 0) {
     GameData_21c98d0 = GameData_21c98c8;
@@ -3422,7 +3422,7 @@ __int64 GameHr_6756b0()
     if (*(_QWORD*)(*(_QWORD*)v0 + 200LL) == 0) {
       v5 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)v0 + v5, GameData_21c98c8);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v0 + v5, GameData_21c98c8);
   }
   if (GameData_21c98b0 != 0) {
     GameData_21c98b8 = GameData_21c98b0;
@@ -3430,7 +3430,7 @@ __int64 GameHr_6756b0()
     if (*(_QWORD*)(*(_QWORD*)v0 + 200LL) == 0) {
       v6 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)v0 + v6, GameData_21c98b0);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v0 + v6, GameData_21c98b0);
   }
   if (GameData_21c9898 != 0) {
     GameData_21c98a0 = GameData_21c9898;
@@ -3438,16 +3438,16 @@ __int64 GameHr_6756b0()
     if (*(_QWORD*)(*(_QWORD*)v0 + 200LL) == 0) {
       v7 = 56;
     }
-    return GameRoutine_1a0a4e0(*(_QWORD*)v0 + v7, GameData_21c9898);
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v0 + v7, GameData_21c9898);
   }
   return result;
 }
 
 __int64 GameHr_675820()
 {
-  GameRoutine_2b0(GameRoutine_675670, &GameData_21c9868, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_675670, &GameData_21c9880, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_6756b0, 0, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_675670, &GameData_21c9868, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_675670, &GameData_21c9880, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_6756b0, 0, &GameData_1f50948);
   GameData_21c9928 = 0;
   GameData_21c9930 = 0;
   GameData_21c9938 = 0;
@@ -3460,7 +3460,7 @@ __int64 GameHr_675820()
   GameData_21c9970 = 0;
   GameData_21c9978 = 0;
   GameData_21c9980 = 0;
-  return GameRoutine_2b0(GameRoutine_6758c0, &GameData_21c9928,
+  return GameHr_2b0(GameRoutine_6758c0, &GameData_21c9928,
                          &GameData_1f50948);
 }
 
@@ -3488,7 +3488,7 @@ __int64 GameHr_6758c0(__int64 result)
     if (*(_QWORD*)(v4 + 200) == 0) {
       v5 = 56;
     }
-    result = GameRoutine_1a0a4e0(v4 + v5, v1);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v4 + v5, v1);
   }
   v6 = v2[4];
   if (v6 != 0) {
@@ -3498,7 +3498,7 @@ __int64 GameHr_6758c0(__int64 result)
     if (*(_QWORD*)(v7 + 200) == 0) {
       v8 = 56;
     }
-    result = GameRoutine_1a0a4e0(v7 + v8, v6);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v7 + v8, v6);
   }
   v9 = *v2;
   if (*v2 != 0) {
@@ -3508,7 +3508,7 @@ __int64 GameHr_6758c0(__int64 result)
     if (*(_QWORD*)(v10 + 200) == 0) {
       v11 = 56;
     }
-    return GameRoutine_1a0a4e0(v10 + v11, v9);
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v10 + v11, v9);
   }
   return result;
 }
@@ -3555,7 +3555,7 @@ __int64 GameHr_676350(unsigned __int8 a1)
   __int64 result;
 
   if (a1 != 0) {
-    v1 = (__int64*)GameRoutine_9a28e0(
+    v1 = (__int64*)game_9a28e0(
         *(unsigned int*)&GameData_1b37730[4 * a1 - 4]);
   }
   else {
@@ -3605,7 +3605,7 @@ __int64* GameHr_67e7e0(__int64* result)
           else {
             v8 = 56;
           }
-          result = (__int64*)GameRoutine_1a0a4e0(*(_QWORD*)v4 + v8, v7);
+          result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v4 + v8, v7);
         }
       }
       v2 = v5;
@@ -3619,7 +3619,7 @@ __int64* GameHr_67e7e0(__int64* result)
       if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
         v10 = 56;
       }
-      return (__int64*)GameRoutine_1a0a4e0(*(_QWORD*)v4 + v10, v1);
+      return (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v4 + v10, v1);
     }
   }
   return result;
@@ -4057,7 +4057,7 @@ __int64 GameHr_67f460(__int64 a1)
 
   result = *(_QWORD*)(a1 + 336);
   if (result != 0) {
-    return *(unsigned __int8*)(GameRoutine_96de20(result) + 40);
+    return *(unsigned __int8*)(GameHr_96de20(result) + 40);
   }
   return result;
 }
@@ -4648,7 +4648,7 @@ char* GameHr_68c3c0(char* result, char* a2, char* a3, __int64 a4, __int64 a5,
             return result;
           }
         }
-        return (char*)GameRoutine_1a0b940(result, a6, -(a6 + v38));
+        return (char*)memmove_plt(result, a6, -(a6 + v38));
       }
     }
     else if (a2 != a3) {
@@ -4700,43 +4700,43 @@ __int64 GameHr_68c910(__int64 result, _QWORD* a2)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v4 = 56;
     }
-    return GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v4, a2);
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v4, a2);
   }
   return result;
 }
 
 __int64 GameHr_68e080()
 {
-  GameRoutine_2b0(GameRoutine_67e7e0, &GameData_21c99d0, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67e7e0, &GameData_21c99d0, &GameData_1f50948);
   GameData_21c99e8 = 0;
   GameData_21c99f0 = 0;
   GameData_21c99f8 = 0;
   GameData_21c9a00 = 0;
   GameData_21c9a08 = 1065353216;
-  GameRoutine_2b0(GameRoutine_67e8c0, &GameData_21c99e8, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67e8c0, &GameData_21c99e8, &GameData_1f50948);
   GameData_21c9a10 = 0;
   GameData_21c9a18 = 0;
   GameData_21c9a20 = 0;
   GameData_21c9a28 = 0;
   GameData_21c9a30 = 1065353216;
-  GameRoutine_2b0(GameRoutine_67e9c0, &GameData_21c9a10, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67e9c0, &GameData_21c9a10, &GameData_1f50948);
   GameData_21c9a38 = 0;
   GameData_21c9a40 = 0;
   GameData_21c9a48 = 0;
   GameData_21c9a50 = 0;
   GameData_21c9a58 = 1065353216;
-  GameRoutine_2b0(GameRoutine_67ea80, &GameData_21c9a38, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_67eb40, &GameData_21c9a60, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_67eb40, &GameData_21c9a78, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_67eb40, &GameData_21c9a90, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_67eb40, &GameData_21c9aa8, &GameData_1f50948);
-  GameRoutine_2b0(GameRoutine_67eb40, &GameData_21c9ac0, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67ea80, &GameData_21c9a38, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67eb40, &GameData_21c9a60, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67eb40, &GameData_21c9a78, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67eb40, &GameData_21c9a90, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67eb40, &GameData_21c9aa8, &GameData_1f50948);
+  GameHr_2b0(GameRoutine_67eb40, &GameData_21c9ac0, &GameData_1f50948);
   GameData_21c9af8 = 1065353216;
   GameData_21c9ad8 = 0;
   GameData_21c9ae0 = 0;
   GameData_21c9ae8 = 0;
   GameData_21c9af0 = 0;
-  return GameRoutine_2b0(GameRoutine_67eb80, &GameData_21c9ad8,
+  return GameHr_2b0(GameRoutine_67eb80, &GameData_21c9ad8,
                          &GameData_1f50948);
 }
 
@@ -4754,7 +4754,7 @@ __int64 GameHr_68e1d0(__int64* a1)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v4 = 56;
     }
-    return GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v4, v3);
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v4, v3);
   }
   return result;
 }
@@ -5170,14 +5170,14 @@ __int64 GameHr_69a5a0()
   GameData_21c9b70 = 0;
   GameData_21c9b58 = 0;
   GameData_21c9b60 = (__int64)&GameData_21c9b68;
-  return GameRoutine_2b0(GameRoutine_68e1d0, &GameData_21c9b48,
+  return GameHr_2b0(GameRoutine_68e1d0, &GameData_21c9b48,
                          &GameData_1f50948);
 }
 
 __int64 GameHr_6b3040()
 {
-  GameRoutine_2b0(GameRoutine_69a5d0, &GameData_21c9bd8, &GameData_1f50948);
-  return GameRoutine_2b0(GameRoutine_69a610, &GameData_21c9bf0,
+  GameHr_2b0(GameRoutine_69a5d0, &GameData_21c9bd8, &GameData_1f50948);
+  return GameHr_2b0(GameRoutine_69a610, &GameData_21c9bf0,
                          &GameData_1f50948);
 }
 
@@ -5223,7 +5223,7 @@ __int64 GameHr_6b30a0(__int64 result)
       if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
         v3 = 56;
       }
-      result = GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v3, v2);
+      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v3, v2);
     }
   }
   v4 = v1[16];
@@ -5234,7 +5234,7 @@ __int64 GameHr_6b30a0(__int64 result)
     }
     do {
       v5 -= 88;
-      result = GameRoutine_6b51e0(v5);
+      result = MemoryInputStream_6b51e0(v5);
     } while (v5 != v4);
     v6 = v1[16];
     v1[17] = v4;
@@ -5245,7 +5245,7 @@ __int64 GameHr_6b30a0(__int64 result)
       if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
         v7 = 56;
       }
-      result = GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v7, v4);
+      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v7, v4);
     }
   }
   v8 = v1[13];
@@ -5255,7 +5255,7 @@ __int64 GameHr_6b30a0(__int64 result)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v9 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v9, v8);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v9, v8);
   }
   v10 = v1[10];
   if (v10 != 0) {
@@ -5264,7 +5264,7 @@ __int64 GameHr_6b30a0(__int64 result)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v11 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v11, v10);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v11, v10);
   }
   v12 = v1[7];
   if (v12 != 0) {
@@ -5273,7 +5273,7 @@ __int64 GameHr_6b30a0(__int64 result)
     if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
       v13 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v13, v12);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v13, v12);
   }
   v14 = v1[4];
   if (v14 != 0) {
@@ -5295,7 +5295,7 @@ __int64 GameHr_6b30a0(__int64 result)
           else {
             v20 = 56;
           }
-          result = GameRoutine_1a0a4e0(*(_QWORD*)v17 + v20, v19);
+          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v17 + v20, v19);
         }
       }
       v15 = v16;
@@ -5309,7 +5309,7 @@ __int64 GameHr_6b30a0(__int64 result)
       if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
         v22 = 56;
       }
-      result = GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v22, v14);
+      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v22, v14);
     }
   }
   v23 = v1[1];
@@ -5332,7 +5332,7 @@ __int64 GameHr_6b30a0(__int64 result)
           else {
             v29 = 56;
           }
-          result = GameRoutine_1a0a4e0(*(_QWORD*)v26 + v29, v28);
+          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v26 + v29, v28);
         }
       }
       v24 = v25;
@@ -5346,7 +5346,7 @@ __int64 GameHr_6b30a0(__int64 result)
       if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
         v31 = 56;
       }
-      return GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v31, v23);
+      return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v31, v23);
     }
   }
   return result;
@@ -5489,7 +5489,7 @@ __int64 GameHr_6b35a0(__int64 result)
       else {
         v5 = 56;
       }
-      result = GameRoutine_1a0a4e0(*(_QWORD*)v3 + v5, v1);
+      result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v5, v1);
       v1 = v4;
     } while (v4 != nullptr);
   }
@@ -5500,7 +5500,7 @@ __int64 GameHr_6b35a0(__int64 result)
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v7 = 56;
     }
-    result = GameRoutine_1a0a4e0(*(_QWORD*)v3 + v7, v6);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v7, v6);
   }
   v8 = v2[3];
   if (v8 != 0) {
@@ -5510,7 +5510,7 @@ __int64 GameHr_6b35a0(__int64 result)
     if (*(_QWORD*)(v9 + 200) == 0) {
       v10 = 56;
     }
-    result = GameRoutine_1a0a4e0(v9 + v10, v8);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v9 + v10, v8);
   }
   v11 = *v2;
   if (*v2 != 0) {
@@ -5531,7 +5531,7 @@ __int64 GameHr_6b35a0(__int64 result)
           else {
             v16 = 56;
           }
-          result = GameRoutine_1a0a4e0(*(_QWORD*)v3 + v16, v15);
+          result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v16, v15);
         }
       }
       v12 = v13;
@@ -5545,7 +5545,7 @@ __int64 GameHr_6b35a0(__int64 result)
       if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
         v18 = 56;
       }
-      return GameRoutine_1a0a4e0(*(_QWORD*)v3 + v18, v11);
+      return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v18, v11);
     }
   }
   return result;
@@ -5670,33 +5670,33 @@ _QWORD* GameHr_6b4ef0(__int64* a1, __int64 a2, __int64 a3)
   *(_WORD*)(v6 + 40) = 0;
   *a1 = v6;
   *(_DWORD*)(v6 + 16) = -1;
-  GameRoutine_7910(v6, a3);
-  GameRoutine_7aa0(*a1, a2);
-  result = X8CALL_X0(_QWORD*, GameRoutine_6530((void*)&v18, *a1, 0));
+  timeline_7910(v6, a3);
+  GameHr_7aa0(*a1, a2);
+  result = X8CALL_X0(_QWORD*, timeline_6530((void*)&v18, *a1, 0));
   v8 = v18;
   v9 = (unsigned __int8*)a1[1];
   v18 = nullptr;
   a1[1] = (__int64)v8;
   if (v9 != nullptr) {
     if ((unsigned int)*v9 - 6 <= 4) {
-      GameRoutine_6b55a0(v9, (*v9));
+      GameHr_6b55a0(v9, (*v9));
     }
     v10 = 128;
     if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
       v10 = 56;
     }
-    result = (_QWORD*)GameRoutine_1a0a4e0(*(_QWORD*)v5 + v10, v9);
+    result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v5 + v10, v9);
     v11 = v18;
     v18 = nullptr;
     if (v11 != nullptr) {
       if ((unsigned int)*v11 - 6 <= 4) {
-        GameRoutine_6b55a0(v11, (*v11));
+        GameHr_6b55a0(v11, (*v11));
       }
       v12 = 128;
       if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
         v12 = 56;
       }
-      result = (_QWORD*)GameRoutine_1a0a4e0(*(_QWORD*)v5 + v12, v11);
+      result = (_QWORD*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v5 + v12, v11);
     }
   }
   v13 = a1[3];
@@ -5725,29 +5725,29 @@ __int64 GameHr_6b50a0(_QWORD* a1)
   __int64 v5;
   __int64 v6;
 
-  GameRoutine_7f50(*a1);
+  Value_7f50(*a1);
   result = GameRoutine_6b7940(a1 + 2);
   v3 = (unsigned __int8*)a1[1];
   a1[1] = 0;
   if (v3 != nullptr) {
     if ((unsigned int)*v3 - 6 <= 4) {
-      GameRoutine_6b55a0(v3, (*v3));
+      GameHr_6b55a0(v3, (*v3));
     }
     v4 = 128;
     if (*(_QWORD*)(GameData_2265ee0 + 200) == 0) {
       v4 = 56;
     }
-    result = GameRoutine_1a0a4e0(GameData_2265ee0 + v4, v3);
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(GameData_2265ee0 + v4, v3);
   }
   v5 = *a1;
   *a1 = 0;
   if (v5 != 0) {
-    GameRoutine_77d0(v5);
+    GameHr_77d0(v5);
     v6 = 128;
     if (*(_QWORD*)(GameData_2265ee0 + 200) == 0) {
       v6 = 56;
     }
-    return GameRoutine_1a0a4e0(GameData_2265ee0 + v6, v5);
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(GameData_2265ee0 + v6, v5);
   }
   return result;
 }
@@ -5828,7 +5828,7 @@ __int64* GameHr_6b7aa0(__int64* result, __int64* a2, __int64* a3,
             else {
               v15 = 56;
             }
-            GameRoutine_1a0a4e0(*(_QWORD*)v12 + v15, v14);
+            _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v12 + v15, v14);
           }
         }
         v10 = v11;
@@ -5842,7 +5842,7 @@ __int64* GameHr_6b7aa0(__int64* result, __int64* a2, __int64* a3,
         if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
           v37 = 56;
         }
-        GameRoutine_1a0a4e0(*(_QWORD*)GameData_212bf68 + v37, v5);
+        _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)GameData_212bf68 + v37, v5);
       }
       v4 = 0;
       v9[1] = nullptr;
@@ -5911,7 +5911,7 @@ __int64* GameHr_6b7aa0(__int64* result, __int64* a2, __int64* a3,
             else {
               v32 = v8[1];
             }
-            result = GameRoutine_64dde0(v5, v31, v32);
+            result = SpineModel_64dde0(v5, v31, v32);
           }
           else if ((v33 & 1) != 0) {
             result = (__int64*)GameRoutine_64df20(v5, v8[2], v8[1]);
@@ -5946,7 +5946,7 @@ __int64* GameHr_6b7aa0(__int64* result, __int64* a2, __int64* a3,
           else {
             v53 = 56;
           }
-          result = (__int64*)GameRoutine_1a0a4e0(*(_QWORD*)v50 + v53, v52);
+          result = (__int64*)_ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v50 + v53, v52);
         }
       }
       v16 = v49;
@@ -5976,7 +5976,7 @@ __int64* GameHr_6b7aa0(__int64* result, __int64* a2, __int64* a3,
           else {
             v23 = v8[v19 / 8 + 1];
           }
-          result = GameRoutine_64dde0(result, v22, v23);
+          result = SpineModel_64dde0(result, v22, v23);
         }
         else if ((v25 & 1) != 0) {
           result = (__int64*)GameRoutine_64df20(result, v8[v19 / 8 + 2],
@@ -6383,7 +6383,7 @@ char* GameHr_6be500(char* result, char* a2, char* a3, __int64 a4, __int64 a5,
             return result;
           }
         }
-        return (char*)GameRoutine_1a0b940(result, a6, -(a6 + v61));
+        return (char*)memmove_plt(result, a6, -(a6 + v61));
       }
     }
     else if (a2 != a3) {
@@ -6692,8 +6692,8 @@ __int64 GameHr_6c16e0()
   GameData_21ca218 = 0;
   GameData_21ca220 = 0;
   GameData_21ca238 = 1065353216;
-  GameRoutine_2b0(GameRoutine_6b97c0, &GameData_21ca218, &GameData_1f50948);
-  return GameRoutine_2b0(GameRoutine_6bf2c0, &GameData_21ca240,
+  GameHr_2b0(GameRoutine_6b97c0, &GameData_21ca218, &GameData_1f50948);
+  return GameHr_2b0(GameRoutine_6bf2c0, &GameData_21ca240,
                          &GameData_1f50948);
 }
 
@@ -7148,7 +7148,7 @@ __int64 GameHr_6c24e0(__int64 result, char* a2, char* a3, __int64 a4,
           return result;
         }
       }
-      return GameRoutine_1a0b940(v14, a7, -(a7 + v48));
+      return memmove_plt(v14, a7, -(a7 + v48));
     }
   }
   else if (a2 != a3) {
@@ -7837,7 +7837,7 @@ __int64 GameHr_6c6da0(__int64 a1, __int64 a2, __int64 a3)
   __int64 v13;
 
   v13 = 0x40000;
-  result = GameRoutine_84f400(a1 + 1744, &v13, a3);
+  result = game_UnitSkillList_GetWorkSkill(a1 + 1744, &v13, a3);
   v3 = GameData_212c880[0];
   if (result != *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                            8LL * (*(_DWORD*)(a1 + 1872) & 0xFFF))) {
@@ -7900,7 +7900,7 @@ __int64 GameHr_6ce590(__int64 a1, __int64 a2)
       goto LABEL_7;
     }
     v5 = GameData_212c880[0];
-    if ((GameRoutine_6fcb20(
+    if ((GameHr_6fcb20(
              *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8 * v3),
              a1 + 1840) &
          1) == 0) {
@@ -7910,11 +7910,11 @@ __int64 GameHr_6ce590(__int64 a1, __int64 a2)
                                         8LL * (unsigned int)v3) +
                              104LL);
     if (v6 == 2) {
-      v7 = GameRoutine_6cc580(a1, &v9);
+      v7 = Unit_6cc580(a1, &v9);
       return v7 & 1;
     }
     if (v6 == 1) {
-      v7 = GameRoutine_6cc9e0(a1, &v9);
+      v7 = Unit_6cc9e0(a1, &v9);
     }
     else {
     LABEL_7:
@@ -7950,14 +7950,14 @@ __int64* GameHr_6d36d0(_QWORD* a1)
   v4 = result;
   v5 = a1;
   v6 = a1 + 50;
-  v7 = GameRoutine_9a28e0(1);
+  v7 = game_9a28e0(1);
   if (GameData_21caab0 != 0) {
     v8 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v7);
     if (v8 != 0 && *(_DWORD*)(v8 + 32) != 0) {
       goto LABEL_20;
     }
   }
-  v9 = GameRoutine_9a28e0(2);
+  v9 = game_9a28e0(2);
   if (GameData_21caab0 == 0) {
     goto LABEL_20;
   }

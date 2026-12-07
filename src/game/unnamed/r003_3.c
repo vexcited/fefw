@@ -22,30 +22,30 @@ extern __int64 GameData_2265ee0;
 __int64 GameRoutine_1083780(_QWORD, _QWORD);
 __int64 GameRoutine_1971f0(_QWORD, _QWORD);
 __int64 GameRoutine_1976c0(_QWORD);
-__int64 GameRoutine_1a09c50(_QWORD);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a09fd0(_QWORD);
-__int64 GameRoutine_1a09fe0(_QWORD);
-__int64 GameRoutine_1a0a200(_QWORD);
-__int64 GameRoutine_1a0a4e0(_QWORD, long double);
-__int64 GameRoutine_1a0a540(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0ba50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
+__int64 _ZNSt3__16localeD1Ev_plt(_QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, long double);
+__int64 strncmp_plt(_QWORD, _QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
+__int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_540(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-__int64 GameRoutine_6380e0(_QWORD, _QWORD);
+__int64 GameHr_6380e0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_64aa00(long double, long double,
                                                   long double, long double);
-__int64 GameRoutine_64be60();
+__int64 GameHr_64be60();
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6b7aa0(_QWORD);
+__int64 GameHr_6b7aa0(_QWORD);
 __int64 GameRoutine_6b7aa0_alt1(_QWORD, _QWORD, _QWORD, _QWORD) __asm__(
-    "GameRoutine_6b7aa0");
+    "GameHr_6b7aa0");
 __int64 GameRoutine_1a0a4e0_alt1(_QWORD, _QWORD) __asm__(
-    "GameRoutine_1a0a4e0");
+    "_ZN2nn3mem17StandardAllocator4FreeEPv_plt");
 __int64 GameRoutine_a7bee0(__int64, __int64);
 __int64 GameRoutine_a7c000(_QWORD);
 __int64 GameRoutine_ad6000(_QWORD, _QWORD);
@@ -53,7 +53,7 @@ __int64 GameRoutine_ade2c0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_bda1f0(void);
 __int64 GameRoutine_bda220(void);
 __int64* GameRoutine_6380e0_alt1(__int64,
-                                 __int64**) __asm__("GameRoutine_6380e0");
+                                 __int64**) __asm__("GameHr_6380e0");
 __int64 CharacterBuilder_1083780(__int64, _BYTE*);
 __int64 GameHr_ad6000(__int64, unsigned __int64);
 __int64 GameHr_bda220(__int64, __int64*);
@@ -531,7 +531,7 @@ LABEL_20:
     v152_.v153 = 12;
     v152_.v152[0] = "Jnt_C_Head";
     v154_.v155 = 0;
-    v154_.v156 = GameRoutine_64be60;
+    v154_.v156 = GameHr_64be60;
     v160_.v162 = v152_.v152;
     v160_.v163 = 12;
     v154_.v154[0] = v158_.v158;
@@ -609,7 +609,7 @@ LABEL_20:
       v104 = *(_QWORD*)(a1 + 232);
     }
     v154_.v155 = 0;
-    v154_.v156 = GameRoutine_64be60;
+    v154_.v156 = GameHr_64be60;
     v154_.v157 = 0;
     v166_.v167 = 0;
     v164_.v164[0] = 0;
@@ -694,7 +694,7 @@ LABEL_20:
     }
     v152_.v152[0] = "Jnt_C_Head";
     v154_.v155 = 0;
-    v154_.v156 = GameRoutine_64be60;
+    v154_.v156 = GameHr_64be60;
     v154_.v157 = 0;
     v166_.v167 = 0;
     v152_.v153 = 12;
@@ -980,7 +980,7 @@ LABEL_9:
       else {
         v14 = v13 + 1;
       }
-      v15 = GameRoutine_1a09c70(v14);
+      v15 = strlen_plt(v14);
       if (v15 >= 0xFFFFFFFFFFFFFFF7LL) {
         GameRoutine_60a1d0(v15);
       }
@@ -1004,7 +1004,7 @@ LABEL_9:
           goto LABEL_25;
         }
       }
-      v15 = GameRoutine_1a0b940(v21, v14, v20);
+      v15 = memmove_plt(v21, v14, v20);
     LABEL_25:
       v21[v20] = 0;
       if ((unsigned __int64)v8 < v9) {
@@ -1047,7 +1047,7 @@ LABEL_9:
         *v27 = v37_.v37;
         v27[1] = v28;
         v27[2] = (__int64)v37_.v39;
-        GameRoutine_1a0b950(v26, v7, v23);
+        memcpy_plt(v26, v7, v23);
         if (v7 != nullptr) {
           v30 = 128;
           if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {

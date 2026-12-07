@@ -4,15 +4,15 @@
 
 extern __int64 (*GameData_1fb2880[])();
 extern __int64 GameData_212bf68;
-__int64 GameRoutine_1a0a4e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a0ba50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6c2b50(_QWORD);
-__int64 GameRoutine_6c3470(_QWORD, _QWORD);
+__int64 GameHr_6c2b50(_QWORD);
+__int64 GameHr_6c3470(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_996680(void);
-__int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameRoutine_6c2b50");
-__int64 GameRoutine_6c3470_alt1(__int64, __int64) __asm__("GameRoutine_6c3470");
+__int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameHr_6c2b50");
+__int64 GameRoutine_6c3470_alt1(__int64, __int64) __asm__("GameHr_6c3470");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memset(__int64, int, unsigned __int64);
 extern __int64 (*game_gmap_TroopUnit_vtable[])();

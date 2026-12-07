@@ -14,12 +14,12 @@ __int64 GameRoutine_764060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7645e0(void);
 __int64 GameRoutine_7e74e0(_QWORD);
 __int64 GameRoutine_84cb50(_QWORD, _QWORD);
-__int64 GameRoutine_975940(_QWORD, _QWORD);
+__int64 GameHr_975940(_QWORD, _QWORD);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
                                 unsigned __int64) __asm__("GameRoutine_64df20");
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_7e74e0(__int64);
-__int64 GameRoutine_975940_alt1(__int64) __asm__("GameRoutine_975940");
+__int64 GameRoutine_975940_alt1(__int64) __asm__("GameHr_975940");
 __int64 Situation_764060(__int64, __int64);
 __int64 Situation_7645e0(__int64);
 __int64 game_HasSkill(_QWORD*, unsigned int*);

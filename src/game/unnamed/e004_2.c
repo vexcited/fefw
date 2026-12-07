@@ -14,19 +14,19 @@ extern __int64* GameData_212cc00[71];
 extern __int64 GameData_212dbb8[9];
 extern __int64 GameData_21a6070;
 extern __int64 GameData_22127a8;
-__int64 GameRoutine_1a09c60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a0a4e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a0a8e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 memchr_plt(_QWORD, _QWORD, _QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6b7aa0(_QWORD);
+__int64 GameHr_6b7aa0(_QWORD);
 __int64 GameRoutine_7a86e0(_QWORD);
-__int64 GameRoutine_d90ae0(_QWORD, _QWORD);
-struct PseudoSret GameRoutine_d9bf20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_d90ae0(_QWORD, _QWORD);
+struct PseudoSret as_d9bf20(_QWORD, _QWORD, _QWORD, _QWORD);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
                                 unsigned __int64) __asm__("GameRoutine_64df20");
 __attribute__((swiftcall)) void Manager_d9bf20(PSEUDO_X8, _QWORD* result,
@@ -35,7 +35,7 @@ __attribute__((swiftcall)) void Manager_d9bf20(PSEUDO_X8, _QWORD* result,
                                                unsigned __int8**);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_d90ae0_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_d90ae0");
+                                __int64*) __asm__("GameHr_d90ae0");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString(__int64 result);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
@@ -50,7 +50,7 @@ extern __int64* util_g_handle_slots_ptr[2];
 extern __int64 as_g_thread_info;
 unsigned __int64 strlen(const char*);
 void GameRoutine_6b7aa0_alt1(__int64, __int64*, __int64*,
-                             unsigned __int64) __asm__("GameRoutine_6b7aa0");
+                             unsigned __int64) __asm__("GameHr_6b7aa0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GameHr_e0dce0(__int64 a1, __int64 a2, __int64 a3);
@@ -454,7 +454,7 @@ LABEL_65:
             }
             if (*(_DWORD*)v111 == 1598310736) {
               if (v111 != v109 && v111 - v108 != -1) {
-                GameRoutine_1a0a8e0(a1 + 112, v111 - v108, 4, &GameData_1a9f09e,
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(a1 + 112, v111 - v108, 4, &GameData_1a9f09e,
                                     0);
                 v112 = *(unsigned __int8*)(a1 + 112);
                 v113 = (v112 & 1) == 0;

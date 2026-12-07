@@ -1,10 +1,10 @@
 #include "decomp/pseudo_types.h"
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_56eaa0(__int64, __int64, __int64);
-__int64 GameRoutine_5714e0(_QWORD, _QWORD);
-__int64 GameRoutine_5716e0(_QWORD, _QWORD);
-__int64 GameRoutine_58fac0(_QWORD, _QWORD);
+__int64 AnimTransformBasic_56eaa0(__int64, __int64, __int64);
+__int64 GameHr_5714e0(_QWORD, _QWORD);
+__int64 GameHr_5716e0(_QWORD, _QWORD);
+__int64 Pane_58fac0(_QWORD, _QWORD);
 
 __int64 GameHr_56f120(__int64 result, __int64 a2, __int64 a3)
 {
@@ -32,13 +32,13 @@ __int64 GameHr_56f120(__int64 result, __int64 a2, __int64 a3)
     v10 = v3 + *(unsigned int*)(v8 + 4 * v7);
     v11 = *(unsigned __int8*)(v10 + 29);
     if (v11 == 2) {
-      result = GameRoutine_5714e0(a3 + 176, v3 + *(unsigned int*)(v8 + 4 * v7));
+      result = GameHr_5714e0(a3 + 176, v3 + *(unsigned int*)(v8 + 4 * v7));
       if (a2 == 0 || (result & 1) == 0) {
         goto LABEL_11;
       }
       v16 = *(unsigned __int8*)(v10 + 29);
       if (v16 == 4 || v16 == 2) {
-        result = GameRoutine_58fac0(
+        result = Pane_58fac0(
             a2, v10 + *(unsigned int*)(v10 + 36) +
                     *(unsigned int*)(v10 + *(unsigned int*)(v10 + 36)));
         if (result == 0) {
@@ -46,7 +46,7 @@ __int64 GameHr_56f120(__int64 result, __int64 a2, __int64 a3)
         }
       }
       else {
-        result = GameRoutine_58fac0(a2, 0);
+        result = Pane_58fac0(a2, 0);
         if (result == 0) {
           goto LABEL_11;
         }
@@ -61,7 +61,7 @@ __int64 GameHr_56f120(__int64 result, __int64 a2, __int64 a3)
       break;
     }
     if (*(_BYTE*)(v10 + 29) == 0) {
-      result = GameRoutine_5714e0(a3 + 176, v3 + *(unsigned int*)(v8 + 4 * v7));
+      result = GameHr_5714e0(a3 + 176, v3 + *(unsigned int*)(v8 + 4 * v7));
       if ((result & 1) == 0) {
         goto LABEL_11;
       }
@@ -91,12 +91,12 @@ __int64 GameHr_56f120(__int64 result, __int64 a2, __int64 a3)
   while (1) {
     result = (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a3 + 88LL))(a3, v15);
     if (result != 0) {
-      result = GameRoutine_5716e0(*(_QWORD*)(result + 40), v10);
+      result = GameHr_5716e0(*(_QWORD*)(result + 40), v10);
       if ((result & 1) != 0) {
         result =
             (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a2 + 88LL))(a2, v15);
         if (result != 0) {
-          result = GameRoutine_56eaa0(v6, result, v10);
+          result = AnimTransformBasic_56eaa0(v6, result, v10);
           if ((result & 1) == 0) {
             return result;
           }

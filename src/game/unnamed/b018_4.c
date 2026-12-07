@@ -132,19 +132,19 @@ extern __int64 GameData_2243950;
 
 extern _UNKNOWN GameData_2243958;
 
-__int64 GameRoutine_13892a0(__int64);
+__int64 game_facility_SceneManager_SceneManager(__int64);
 
-void GameRoutine_1418aa0();
+void GameHr_1418aa0();
 
-__int64 GameRoutine_141ff70();
+__int64 game_facility_141ff70();
 
 __int64 GameRoutine_1420000();
 
-__int64 GameRoutine_1420010();
+__int64 GameHr_1420010();
 
-__int64 GameRoutine_1a09fd0(_QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
 
-__int64 GameRoutine_1a09fe0(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
 
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 
@@ -173,7 +173,7 @@ __int64 GameHr_141fb90(__int64 a1)
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2243958,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)GameRoutine_1a09fd0(&GameData_2243958) != 0) {
+      (unsigned int)__cxa_guard_acquire_plt(&GameData_2243958) != 0) {
     GameData_22437a0 = 0;
     GameData_22437a8 = 0;
     GameData_22437b0 = 0;
@@ -181,7 +181,7 @@ __int64 GameHr_141fb90(__int64 a1)
     GameData_22437d0 = 0;
     GameData_22437d8 = 13;
     GameData_22437e0 = 0;
-    GameData_22437e8 = (__int64)GameRoutine_141ff70;
+    GameData_22437e8 = (__int64)game_facility_141ff70;
     GameData_2243858 = 13;
     GameData_2243798 = 4;
     GameData_22437b8 = 1;
@@ -208,7 +208,7 @@ __int64 GameHr_141fb90(__int64 a1)
     GameData_2243890 = 0;
     GameData_2243898 = 15;
     GameData_22438a0 = 0;
-    GameData_22438a8 = (__int64)GameRoutine_1420010;
+    GameData_22438a8 = (__int64)GameHr_1420010;
     GameData_22438b0 = 0;
     GameData_22438b8 = 0;
     GameData_22438c0 = 0;
@@ -230,7 +230,7 @@ __int64 GameHr_141fb90(__int64 a1)
     GameData_2243928 = 0;
     GameData_2243930 = 0;
     GameData_2243938 = 0;
-    GameRoutine_1a09fe0(&GameData_2243958);
+    __cxa_guard_release_plt(&GameData_2243958);
   }
   v3 = (_QWORD*)GameData_212bf68;
   v4 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 192, 16, 0);
@@ -265,14 +265,14 @@ __int64 GameHr_141fb90(__int64 a1)
   *(_BYTE*)(v4 + 176) = 0;
   *(_BYTE*)(v4 + 180) = 0;
   *(_QWORD*)(v4 + 168) = v8 + 2;
-  GameRoutine_1418aa0();
+  GameHr_1418aa0();
   v9 = (__int64**)GameData_212dce8;
   if (*(_QWORD*)GameData_212dce8 != 0) {
     ++*GameData_2130fb8;
   }
   else {
     v10 = (__int64*)GameRoutine_651b90(*v3, 336, 16, 0);
-    GameRoutine_13892a0((__int64)v10);
+    game_facility_SceneManager_SceneManager((__int64)v10);
     v11 = *v10;
     *v9 = v10;
     (*(void (**)(__int64*))(v11 + 16))(v10);

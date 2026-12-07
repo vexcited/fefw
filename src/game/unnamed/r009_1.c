@@ -8,16 +8,16 @@ extern __int64 GameData_2131da0[6];
 __int64 GameRoutine_1084940(_QWORD, _QWORD, float);
 __int64 GameRoutine_155ec10(_QWORD, _QWORD);
 __int64 GameRoutine_17c4f00(_QWORD, _QWORD);
-__int64 GameRoutine_1a09fd0(_QWORD);
-__int64 GameRoutine_1a09fe0(_QWORD);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_540(_QWORD, _QWORD, _QWORD, double);
-float GameRoutine_618640(_QWORD, float, float, float, float);
-__int64 GameRoutine_70df40(_QWORD, _QWORD);
+float task_618640(_QWORD, float, float, float, float);
+__int64 Dir_70df40(_QWORD, _QWORD);
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("GameRoutine_618640");
+                              float) __asm__("task_618640");
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __int64 GameHr_179af60(__int64 a1, char a2, char a3);
@@ -109,7 +109,7 @@ __int64 GameHr_17ba5e0(__int64 a1)
   int v3;
   __int64 v4;
 
-  result = GameRoutine_70df40(a1 + 154, a1 + 166);
+  result = Dir_70df40(a1 + 154, a1 + 166);
   if ((int)result >= *(_DWORD*)(a1 + 208) + *(_DWORD*)(a1 + 204)) {
     v3 = 2;
   }

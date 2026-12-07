@@ -13,13 +13,13 @@ __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 GameRoutine_112290(_QWORD, float);
 __int64 GameRoutine_1163b0(_QWORD);
 __int64 GameRoutine_118ff0(_QWORD);
-__int64 GameRoutine_a2af20(_QWORD, _QWORD, const char*, ...);
+__int64 snd_a2af20(_QWORD, _QWORD, const char*, ...);
 __attribute__((swiftcall)) void FileManager_10e040(PSEUDO_X8, __int64, __int64,
                                                    unsigned int);
 __int64 Crc32List_1163b0();
 __int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
 __int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
-                                ...) __asm__("GameRoutine_a2af20");
+                                ...) __asm__("snd_a2af20");
 __int64 snd_fnd_WeakHandle_get(__int64);
 extern _UNKNOWN snd_data_s_dataFile;
 extern _UNKNOWN snd_data_s_settingFile;
