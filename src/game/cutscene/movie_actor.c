@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_18d0ec0(_QWORD, _QWORD);
-__int64 GameRoutine_18d1b90(_QWORD);
+__int64 MoviePlayer_18d1b90(_QWORD);
 __int64 GameRoutine_b86660(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_cutscene_MovieActor_vtable[])();
@@ -85,7 +85,7 @@ __int64 MovieActor_Unknown3(__int64 a1)
 
   result = GameRoutine_18d0ec0(*GameData_212c598[0] + 144, a1 + 16);
   if (result != 0) {
-    return GameRoutine_18d1b90(*(_QWORD*)(result + 40));
+    return MoviePlayer_18d1b90(*(_QWORD*)(result + 40));
   }
   return result;
 }

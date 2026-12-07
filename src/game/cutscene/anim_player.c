@@ -8,11 +8,11 @@ __int64 AnimCtrlModule_a77840(_QWORD, _QWORD, _QWORD);
 __int64 AnimCtrlModule_a77c00(_QWORD, _QWORD);
 __int64 AnimLayerCtrlModule_ce3880(_QWORD, _QWORD, _QWORD, float);
 __int64 BlendLayer_d2ae40(_QWORD);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
 __int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a539c0(_QWORD);
-__int64 GameRoutine_ad7390(_QWORD);
+__int64 GameHr_a539c0(_QWORD);
+__int64 GameHr_ad7390(_QWORD);
 __int64 MaterialAnimModule_be6340(_QWORD);
 __int64 ResFile_5e5f00(_QWORD);
 __int64 SkeletalBlendCallback_ce4b70(_QWORD, _QWORD, float);
@@ -37,7 +37,7 @@ extern int* GameData_212ea88;
 extern int* GameData_212ea98;
 extern int* GameData_212ed88;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_65c760(void);
+void __attribute__((noreturn)) GameHr_65c760(void);
 void __attribute__((noreturn)) String_60a230(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 game_cutscene_AnimPlayer_PlayMaterialAnim_alt1(__int64 result,
@@ -54,7 +54,7 @@ __int64 game_cutscene_AnimPlayer_PlayMaterialAnim_lambda0_Invoke(__int64 result,
                                                                  _BYTE* a2);
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -68,16 +68,16 @@ std___1___hash_memory_alt1(__int64,
 __int64 wld_MaterialAnimModule_LoadAnimAsync_alt1(
     _QWORD*, const char*, __int64,
     __int64) __asm__("wld_MaterialAnimModule_LoadAnimAsync");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned __int8*
 GameRoutine_a539c0_alt1(unsigned __int8* result, __int64,
-                        unsigned __int64) __asm__("GameRoutine_a539c0");
+                        unsigned __int64) __asm__("GameHr_a539c0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
-GameRoutine_65c760_alt1() __asm__("GameRoutine_65c760");
+GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 void __attribute__((noreturn)) fs_60a230();
@@ -90,7 +90,7 @@ __int64 AnimCtrlModule_a77840_alt1(__int64, _QWORD*, int);
 __int64 AnimCtrlModule_a77c00_alt1(__int64, int);
 __int64 AnimLayerCtrlModule_ce3880_alt1(__int64, __int64, int);
 __int64 GameRoutine_1a09ce0_alt2(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 MaterialAnimModule_be6340_alt2(__int64 result);
 __int64 ResFile_5e5f00_alt1(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
@@ -103,7 +103,7 @@ __int64 wld_MaterialAnimModule_LoadAnimAsync_alt2(_QWORD*, const char*, __int64,
 bool GameRoutine_ad7390_alt2(_QWORD*);
 char* GameRoutine_60a060_alt2(char*, __int64, unsigned __int64);
 int __cxa_guard_acquire_alt1(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned __int8* GameRoutine_a539c0_alt2(unsigned __int8* result, __int64,
                                          unsigned __int64);
 void BlendLayer_d2ae40_alt1(__int64);
@@ -828,7 +828,7 @@ LABEL_52:
     LABEL_149:
       if (v54 != nullptr) {
         v86 = *snd_g_fileIndex_ptr[0];
-        v87 = GameRoutine_1a09c70(v54),
+        v87 = strlen_plt(v54),
         v41 = COERCE_AS(__typeof__(v41), PSEUDO_REGISTER(float, "s0", "=w"));
         if ((fs_6360e0(v86, (__int64)v54, v87, 0, 0) & 1) != 0) {
           v89 = (__int64*)v50[1];
@@ -876,7 +876,7 @@ LABEL_52:
             v104 = (__int64)&v102[-v94];
             *v102 = v81;
             v91 = v102 + 1;
-            GameRoutine_1a0b950(v104, v92, v101),
+            memcpy_plt(v104, v92, v101),
                 v41 = COERCE_AS(__typeof__(v41),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             *v50 = v104;

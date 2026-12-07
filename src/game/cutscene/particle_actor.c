@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
+__int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -23,7 +23,7 @@ __int64* Manager_bc6460(_QWORD*, __int64, char);
 unsigned __int128 Manager_bc6460_pair(_QWORD*, __int64,
                                       char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_14a1520(__int64*, char);
+__int64 GameHr_14a1520(__int64*, char);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;
 extern __int64* eft_g_effectSystem_ptr[3];
@@ -143,7 +143,7 @@ __int64 ParticleActor_Unknown4(__int64 result, float a2, float a3)
         if (v6 > 0x0.0p+0f) {
         LABEL_32:
           if (a3 > (float)(v6 + *(float*)(v5 + 48))) {
-            result = GameRoutine_14a1520(v4, 1),
+            result = GameHr_14a1520(v4, 1),
             v20 = COERCE_AS(__typeof__(v20),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           }
@@ -169,7 +169,7 @@ __int64 ParticleActor_Unknown4(__int64 result, float a2, float a3)
         if (v11 <= (float)(v10 * 0x1.0000000000000p-23f)) {
         LABEL_10:
           if (v7 > (float)(*(float*)(v5 + 48) + *(float*)(v9 + 84))) {
-            result = GameRoutine_14a1520(v4, 1),
+            result = GameHr_14a1520(v4, 1),
             v20 = COERCE_AS(__typeof__(v20),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           }
@@ -282,7 +282,7 @@ __int64 ParticleActor_Unknown9(__int64 a1, float* a2)
       !(*a2 <= (float)(*(float*)(a1 + 48) + 2.0f))) {
     v7 = fabsf(*(float*)(a1 + 52));
     if (v7 <= 0x1p-23f || v7 <= (float)(v7 * 0x1p-23f)) {
-      return GameRoutine_14a1390(result, 1);
+      return GameHr_14a1390(result, 1);
     }
   }
   return result;

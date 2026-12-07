@@ -5,14 +5,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 AnimCtrlModule_a78450(_QWORD, _QWORD);
-__int64 GameRoutine_10758f0(_QWORD);
-__int64 GameRoutine_1075d50(_QWORD, _QWORD);
-__int64 GameRoutine_110b040(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17fe9d0(__int64, __int64*, unsigned __int8*, char);
+__int64 GameHr_10758f0(_QWORD);
+__int64 GameHr_1075d50(_QWORD, _QWORD);
+__int64 game_combat_110b040(_QWORD, _QWORD, _QWORD);
+__int64 CharacterActor_17fe9d0(__int64, __int64*, unsigned __int8*, char);
 __int64 GameRoutine_98f140(_QWORD, _QWORD);
-__int64 GameRoutine_a867a0(_QWORD);
-__int64 GameRoutine_a8c0c0(_QWORD);
-__int64 GameRoutine_ce3010(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_a867a0(_QWORD);
+__int64 GameHr_a8c0c0(_QWORD);
+__int64 GameHr_ce3010(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -46,7 +46,7 @@ __int64 CharacterActor_17ff8a0(_QWORD);
 __int64 CharacterActor_18055a0(_QWORD);
 __int64 Components_a870e0(_QWORD, _QWORD);
 __int64 GameRoutine_17fc340(__int64, __int64, _QWORD*);
-__int64 GameRoutine_ad7390(_QWORD);
+__int64 GameHr_ad7390(_QWORD);
 __int64 GameRoutine_c22420(_QWORD, _QWORD);
 __int64 GameRoutine_d3d1c0(void);
 __int64 PropActor_1807a80_alt1(_QWORD) __asm__("PropActor_1807a80");
@@ -67,7 +67,7 @@ __int64 CharacterBuilder_1082900(_QWORD);
 __int64 CharacterBuilder_1082ce0(_QWORD);
 __int64 CharacterBuilder_10873c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1800440(_QWORD);
-__int64 GameRoutine_c15dc0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 wld_map_c15dc0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_facility_13fe840(_QWORD);
 extern _UNKNOWN* GameData_212ec88;
@@ -91,7 +91,7 @@ __int64*
 GameRoutine_c22420_alt1(_QWORD*,
                         unsigned __int8*) __asm__("GameRoutine_c22420");
 __int64 GameRoutine_ce3010_alt1(__int64, __int64, __int64, unsigned int,
-                                unsigned int) __asm__("GameRoutine_ce3010");
+                                unsigned int) __asm__("GameHr_ce3010");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -108,7 +108,7 @@ int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
-void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameRoutine_a8c0c0");
+void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -136,10 +136,10 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 game_facility_13fe840_alt1(__int64) __asm__("game_facility_13fe840");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 char* GameHr_1800440(unsigned __int8*);
 void GameRoutine_c15dc0_alt1(__int64, __int64, __int64,
-                             __int64) __asm__("GameRoutine_c15dc0");
+                             __int64) __asm__("wld_map_c15dc0");
 void __attribute__((noreturn)) fs_60a230();
 void game_cutscene_AnimPlayer_LoadMaterialAnim(__int64*, _QWORD*, _QWORD*);
 void PropActor_Unknown2(__int64 a1);
@@ -179,7 +179,7 @@ __int64 PropActor_Destructor(__int64 a1)
   v3 = *(_QWORD*)(a1 + 144);
   v2 = a1 + 144;
   if (v3 != 0 && (unsigned int)(*(_DWORD*)(a1 + 124) - 1) <= 1) {
-    GameRoutine_a867a0(v2);
+    GameHr_a867a0(v2);
   }
   v4 = *(_QWORD*)(a1 + 136);
   *(_QWORD*)(a1 + 128) = 0;
@@ -262,7 +262,7 @@ __int64 PropActor_Destructor(__int64 a1)
       v23 = *(_QWORD*)(v22 - 8);
       *(_QWORD*)(v22 - 8) = 0;
       if (v23 != 0) {
-        GameRoutine_10758f0(v23 + 8);
+        GameHr_10758f0(v23 + 8);
         if (*(_QWORD*)(*(_QWORD*)v6 + 200LL) != 0) {
           v24 = 128;
         }
@@ -375,12 +375,12 @@ __int64 PropActor_1806fc0(_QWORD* a1, _QWORD* a2, char a3)
   *(_QWORD*)(v11 + 72) = 0;
   strcpy(v46, "_Prop");
   *(_DWORD*)(v11 + 8) = -1;
-  v12 = GameRoutine_17fe9d0(v11 + 8, (__int64*)(v9 + 32), &v45, a3 & 1);
+  v12 = CharacterActor_17fe9d0(v11 + 8, (__int64*)(v9 + 32), &v45, a3 & 1);
   *(_BYTE*)v11 = v12 & 1;
   if ((v12 & 1) != 0) {
     v49 = nullptr;
-    if ((GameRoutine_1075d50(v11 + 8, v48) & 1) != 0 && GameData_2235618 != 0) {
-      GameRoutine_110b040(GameData_2235618, v11 + 16, v11 + 64);
+    if ((GameHr_1075d50(v11 + 8, v48) & 1) != 0 && GameData_2235618 != 0) {
+      game_combat_110b040(GameData_2235618, v11 + 16, v11 + 64);
     }
     v12 = (__int64)v49;
     if (v49 == v48) {
@@ -457,7 +457,7 @@ __int64 PropActor_1806fc0(_QWORD* a1, _QWORD* a2, char a3)
         v33 = *((_QWORD*)v27 + 2);
         *((_QWORD*)v27 + 2) = 0;
         if (v33 != 0) {
-          GameRoutine_10758f0(v33 + 8);
+          GameHr_10758f0(v33 + 8);
           if (*(_QWORD*)(*v10 + 200LL) != 0) {
             v34 = 128;
           }

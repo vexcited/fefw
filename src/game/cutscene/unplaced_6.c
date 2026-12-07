@@ -8,7 +8,7 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, int*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 Components_a870e0(__int64*, char);
-__int64 GameRoutine_a83fa0(_QWORD*, __int64, unsigned __int64);
+__int64 GameHr_a83fa0(_QWORD*, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_809dc0(__int64, _QWORD*, float);
 __int64 game_GameView_Update();
@@ -40,7 +40,7 @@ int __cxa_guard_acquire(__int64);
 void Config_bc72a0(__int64, unsigned int);
 void GameHr_ce5aa0(__int64);
 void GameRoutine_98f140(__int64*, _QWORD*);
-void GameRoutine_a8c0c0(__int64);
+void GameHr_a8c0c0(__int64);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __cxa_guard_release(__int64);
@@ -372,7 +372,7 @@ LABEL_31:
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   }
   v36 = GameData_212c638;
-  GameRoutine_a83fa0(*(_QWORD**)GameData_212c638, (__int64)"RealtimePlayer",
+  GameHr_a83fa0(*(_QWORD**)GameData_212c638, (__int64)"RealtimePlayer",
                      0xEu),
       v24 = COERCE_AS(__typeof__(v24),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
@@ -615,7 +615,7 @@ LABEL_96:
   }
 LABEL_100:
   *(_QWORD*)(v41 + 560) = v70;
-  GameRoutine_a8c0c0(v41),
+  GameHr_a8c0c0(v41),
       v24 = COERCE_AS(__typeof__(v24),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   *(_BYTE*)(v41 + 576) = 1;

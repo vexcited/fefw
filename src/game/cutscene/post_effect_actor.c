@@ -14,14 +14,14 @@ extern __int64 game_g_frame_clock;
 extern __int64* game_g_frame_clock_ptr[3];
 extern unsigned int GameData_1c0b528[3];
 float GameRoutine_17fb700(_QWORD, _QWORD);
-float GameRoutine_618640(_QWORD, double, float);
+float task_618640(_QWORD, double, float);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 __int64 PostEffectActor_Unknown8(__int64 result, __int64 a2);
 __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3);
 void PostEffectActor_Unknown9(__int64 a1, __int64 a2);
 _QWORD* PostEffectActor_Destructor_alt1(_QWORD* result) __asm__(
     "PostEffectActor_Destructor");
-__int64 GameRoutine_17fb4a0(_QWORD, float, float);
+__int64 game_cutscene_17fb4a0(_QWORD, float, float);
 void __attribute__((noreturn)) GameRoutine_1800840(long double);
 float PostEffectActor_17fb700_alt2(
     __int64 a1, __int64* a2, long double a3) __asm__("PostEffectActor_17fb700");
@@ -29,7 +29,7 @@ _OWORD* PostEffectActor_17fca10(_OWORD* result, float a2, float a3, float a4,
                                 float a5, float a6, float a7);
 _OWORD* PostEffectActor_17fcb90(_OWORD* result, float a2, float a3, float a4,
                                 float a5, float a6, float a7);
-__attribute__((swiftcall)) void GameRoutine_17fd670(PSEUDO_X8, _QWORD*,
+__attribute__((swiftcall)) void game_cutscene_17fd670(PSEUDO_X8, _QWORD*,
                                                     unsigned int, unsigned int,
                                                     float32x2_t*, float32x4_t*,
                                                     char);
@@ -37,8 +37,8 @@ __int64 PostEffectActor_17fb700_alt1(_QWORD,
                                      _QWORD) __asm__("PostEffectActor_17fb700");
 extern __int64 GameData_21c6978;
 float GameRoutine_618640_alt1(_QWORD, double,
-                              double) __asm__("GameRoutine_618640");
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+                              double) __asm__("task_618640");
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 PostEffectActor_Unknown5(__int64 result, float a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -46,15 +46,15 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 extern _DWORD GameData_1c0b528_alt1[3] __asm__("GameData_1c0b528");
 float GameRoutine_17fb4a0_alt1(__int64*, long double, long double,
-                               long double) __asm__("GameRoutine_17fb4a0");
+                               long double) __asm__("game_cutscene_17fb4a0");
 float GameRoutine_618640_alt2(int, float result, float, float,
-                              float) __asm__("GameRoutine_618640");
+                              float) __asm__("task_618640");
 void __attribute__((noreturn))
 GameRoutine_1800840_alt1() __asm__("GameRoutine_1800840");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 float PostEffectActor_17fb700(__int64 a1, __int64* a2, long double a3,
@@ -10080,7 +10080,7 @@ __int64 PostEffectActor_Unknown5(__int64 result, float a2)
             v33 = LANES64(v26[15]).n64_u64[0];
             LANES128(v67).n128_u64[0] = LANES64(v26[14]).n64_u64[0];
             LANES128(v67).n128_u64[1] = v33;
-            GameRoutine_17fd670((void*)(&v51_.v51), v28, v30, v31, v68, &v67,
+            game_cutscene_17fd670((void*)(&v51_.v51), v28, v30, v31, v68, &v67,
                                 v32),
                 v39 = COERCE_AS(__typeof__(v39),
                                 PSEUDO_REGISTER(__n128, "v0", "=w")),

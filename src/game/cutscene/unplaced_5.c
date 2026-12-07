@@ -19,8 +19,8 @@ __int64 CharacterAppearance_10735d0(__int64);
 __int64 FieldActor_1801f00(__int64, _QWORD*);
 __int64 GameHr_10784f0(__int64, int, __int64);
 __int64 GameHr_7e8000(__int64);
-__int64 GameRoutine_17fe060(__int64, _QWORD*);
-__int64 GameRoutine_17fe700(__int64, _QWORD*);
+__int64 GameHr_17fe060(__int64, _QWORD*);
+__int64 GameHr_17fe700(__int64, _QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -2753,7 +2753,7 @@ LABEL_17:
                     std___1___shared_weak_count___release_weak(v330);
                   }
                   if (v328 != 0) {
-                    GameRoutine_17fe060((__int64)v416, v403);
+                    GameHr_17fe060((__int64)v416, v403);
                   }
                 }
               }
@@ -2801,7 +2801,7 @@ LABEL_17:
                     std___1___shared_weak_count___release_weak(v340);
                   }
                   if (v338 != 0) {
-                    GameRoutine_17fe700((__int64)v416, v405);
+                    GameHr_17fe700((__int64)v416, v405);
                   }
                 }
               }
