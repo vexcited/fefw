@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_70f2d0(_QWORD, _QWORD);
+__int64 GameHr_70f2d0(_QWORD, _QWORD);
 __int64 GameRoutine_876a40(_QWORD*, _QWORD*);
 __int64 GameRoutine_9369a0(__int64 result);
 __int64 GameRoutine_938160(__int64, __int64);
@@ -19,7 +19,7 @@ Impl_Unknown5_93ace0_alt1(__int64 result) __asm__("Impl_Unknown5_93ace0");
 __int64 Impl_Unknown8_93af40(__int64 a1, __int64 a2, int a3);
 __int64 GameHr_876a40(_QWORD*, _QWORD*);
 __int64 GameRoutine_70f2d0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_70f2d0");
+                                __int64) __asm__("GameHr_70f2d0");
 __int64 LegionPool_9369a0(__int64 result);
 __int64 LegionPool_938160(__int64, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
