@@ -4,24 +4,24 @@
 
 __int64 GameRoutine_947cc0(_QWORD);
 bool StayMenuItem_Unknown58(__int64 a1);
-_QWORD* GameRoutine_15e7650(_QWORD* result, int, __int64);
-__int64 GameRoutine_16ee520(__int64);
+_QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
+__int64 GameHr_16ee520(__int64);
 __int64 VolunteerArgs_947cc0(int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_2061d18[])();
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
-unsigned __int64 GameRoutine_16ee370(__int64, __int64, _BYTE*);
+unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
 __int64 game_facility_anonymous_StayMenuItem_UpdateHelp(__int64 a1);
-_QWORD* GameRoutine_13fa790(__int64, __int64, __int64, __int64, __int64);
+_QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Dir_70ea50(PSEUDO_X8, __int16* result,
                                            __int16*);
 __int64 CorpsManager_971ee0(__int64);
 __int64 Dialog_1649e50(__int64 result, const char*, char, char);
-__int64 GameRoutine_17b9400(__int64 result, __int64);
+__int64 GameHr_17b9400(__int64 result, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_2061c18[])();
 extern __int64 (*GameData_2061c98[])();
 extern __int64 (*game_sound_PlayDecideLightSe_ptr[6])();
@@ -129,7 +129,7 @@ __int64 game_facility_anonymous_StayMenuItem_ACall(unsigned __int64 a1)
     v41_.v42 = 0;
     v38_.v38[0] = v43_.v43;
     LODWORD(v38_.v38[1]) = (_DWORD)v43_.v44;
-    GameRoutine_17b9400((__int64)v38_.v38, (__int64)&v41_.v41);
+    GameHr_17b9400((__int64)v38_.v38, (__int64)&v41_.v41);
   }
   v6 = *(_QWORD*)(a1 + 8);
   v43_.v45 = a1;
@@ -143,7 +143,7 @@ __int64 game_facility_anonymous_StayMenuItem_ACall(unsigned __int64 a1)
   v38_.v38[1] = a1;
   v36_.v36[0] = GameData_2061c98;
   v36_.v36[1] = a1;
-  v7 = GameRoutine_13fa790(v6, (__int64)&v40, (__int64)&v43_.v43,
+  v7 = GameHr_13fa790(v6, (__int64)&v40, (__int64)&v43_.v43,
                            (__int64)v38_.v38, (__int64)v36_.v36);
   if (v36_.v37 == v36_.v36) {
     v8 = 32;
@@ -264,7 +264,7 @@ LABEL_18:
               v43_.v46 = 0xFFFF0006FFFF0005LL;
               v43_.v60 = 8;
               v43_.v47 = (__int64**)0xFFFF0008FFFF0007LL;
-              v29 = GameRoutine_a4dbe0(
+              v29 = task_a4dbe0(
                   v28, "MID_HotelMenu_Stay_Part3_Annotation", 0, &v43_.v43);
               v30 = 1;
               v31 = v29;
@@ -382,7 +382,7 @@ __int64 game_facility_anonymous_StayMenuItem_UpdateHelp(__int64 a1)
   else {
     v4 = v1 + 848;
   }
-  GameRoutine_16ee370((__int64)v12_.v12, v4, "MID_HotelMenu_Stay_Help");
+  GameHr_16ee370((__int64)v12_.v12, v4, "MID_HotelMenu_Stay_Help");
   v5 = VolunteerArgs_947cc0(*(_DWORD*)(a1 + 88));
   if ((*(_BYTE*)(a1 + 83) & 1) != 0) {
     v6 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 568LL))(a1);
@@ -397,7 +397,7 @@ __int64 game_facility_anonymous_StayMenuItem_UpdateHelp(__int64 a1)
   v12_.v17 = 0;
   v12_.v18 = v7;
   v10_.v10[0] = GameData_2061d18;
-  GameRoutine_15e7650(v12_.v12, v5, (__int64)v10_.v10);
+  game_facility_15e7650(v12_.v12, v5, (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
     goto LABEL_11;
@@ -407,7 +407,7 @@ __int64 game_facility_anonymous_StayMenuItem_UpdateHelp(__int64 a1)
   LABEL_11:
     (*(void (**)(__int64))(*v10_.v11 + v8))((__int64)v10_.v11);
   }
-  return GameRoutine_16ee520((__int64)v12_.v12);
+  return GameHr_16ee520((__int64)v12_.v12);
 }
 
 #pragma GCC visibility pop

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19350e0(__int64);
+__int64 game_facility_19350e0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 extern __int64 GameData_21168b8;
@@ -34,7 +34,7 @@ __int64 IndividualDecideMenu_Unknown100(__int64 a1)
 
   v1 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_21168b8, 0);
-  GameRoutine_19350e0(v1);
+  game_facility_19350e0(v1);
   return 12;
 }
 

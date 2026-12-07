@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_9db8a0(unsigned __int8, int);
+__int64* GameHr_9db8a0(unsigned __int8, int);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 game_19307a0(__int64, char);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -50,7 +50,7 @@ __int64* game_facility_anonymous_192f500(__int64 a1)
   else {
     v5 = 0;
   }
-  result = GameRoutine_9db8a0(v1, v5);
+  result = GameHr_9db8a0(v1, v5);
   if (result != nullptr) {
     v7 = (unsigned __int64*)(GameData_21f84b8 +
                              40LL * *(unsigned __int8*)(a1 + 96));
@@ -99,7 +99,7 @@ __int64* game_facility_anonymous_192f500(__int64 a1)
             else {
               v20 = 0;
             }
-            if ((v16 & (GameRoutine_9db8a0(v17, v20) != nullptr)) != 0) {
+            if ((v16 & (GameHr_9db8a0(v17, v20) != nullptr)) != 0) {
               v21 = "KeyOn";
             }
             else {

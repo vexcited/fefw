@@ -7,7 +7,7 @@ SceneCameraCharaViewerController_DeletingDestructor();
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void
 game_facility_1450df0(PSEUDO_X8, __int128*, float, float, float, float);
-__int64 GameRoutine_a7fed0(_QWORD, _QWORD, _QWORD, float, float);
+__int64 wld_a7fed0(_QWORD, _QWORD, _QWORD, float, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 wld_a7fda0(_QWORD, _QWORD);
@@ -29,14 +29,14 @@ __attribute__((swiftcall)) void
 game_facility_148df80(PSEUDO_X8, __int64 result, __int64, _QWORD*, __int64);
 __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);
-__int64 GameRoutine_d25920(__int64 result);
+__int64 GameHr_d25920(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern __int64 (*GameData_2043458[])();
 extern __int64 GameData_220f848;
 extern __int64 game_script_hub_g_frame_counter;
 float Cursor_734120(int, int, float, float, float, float);
-float GameRoutine_1016910(__int64, float);
+float GameHr_1016910(__int64, float);
 float GameRoutine_1016b40(float32x4_t*, float);
 void game_d25cc0(__int64);
 void game_d26240(__int64);
@@ -198,7 +198,7 @@ void game_facility_SceneCameraCharaViewerController_CommitBlend(__int64 a1,
   if (*(_BYTE*)(a1 + 100) == 1) {
     v3 = GameData_220f848;
     if (GameData_220f848 != 0) {
-      GameRoutine_d25920(GameData_220f848);
+      GameHr_d25920(GameData_220f848);
       game_d25cc0(v3);
       game_d26240(v3);
     }
@@ -311,7 +311,7 @@ void game_facility_SceneCameraCharaViewerController_CommitBlend(__int64 a1,
     }
   LABEL_39:
     *(float*)(v16 - 52) = v35;
-    GameRoutine_1016910(v16 - 368, v5);
+    GameHr_1016910(v16 - 368, v5);
     GameRoutine_1016b40((float32x4_t*)(v16 - 368), v5);
     if (v11 <= 1) {
       v37 = 1;
@@ -1025,7 +1025,7 @@ game_facility_SceneCameraCharaViewerController_CommitBlend_lambda0_Invoke(
           }
           wld_a7fda0(LANES128(v2[3]).n128_u64[1], v49);
           if (v46 > 0.0f && v46 < 0x1.0000000000000p+0f) {
-            GameRoutine_a7fed0(v48, v31, v47, v46, v46);
+            wld_a7fed0(v48, v31, v47, v46, v46);
           }
           result = wld_a7fda0(v31, LANES128(v2[3]).n128_u64[1]);
           v51 = LANES128(v2[1]).n128_u64[0];

@@ -5,7 +5,7 @@
 _QWORD* SceneCharacter_14020c0(__int64);
 __attribute__((swiftcall)) void
 SceneTalk_1497520(PSEUDO_X8, __int64, __int64, __int64, __int64, __int64, int);
-__int64 GameRoutine_196e120(_QWORD, _QWORD);
+__int64 game_196e120(_QWORD, _QWORD);
 __int64 SceneManager_138e5e0(__int64);
 extern _UNKNOWN GameData_1ae1fdd;
 extern __int64 GameData_212dce8;
@@ -31,7 +31,7 @@ DiningArgs_Destructor(PSEUDO_X8 x8_, __int64 result, __int64 a2,
     goto LABEL_18;
   }
   v4 = result;
-  result = GameRoutine_196e120(a2, a4);
+  result = game_196e120(a2, a4);
   v5 = *(_QWORD**)(v4 + 8);
   if (*(_QWORD*)(*v5 + 392LL) == result) {
     v6 = 0;

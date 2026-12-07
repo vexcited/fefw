@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_940640(_QWORD, _QWORD);
-__int64 GameRoutine_94d840(void);
+__int64 GameHr_940640(_QWORD, _QWORD);
+__int64 FacilityUtil_94d840(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_212dde0[2];
@@ -39,7 +39,7 @@ extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 SortiePlanBottomUpArgs_Unknown5_1427d10();
 __int64 SortiePlanBottomUpArgs_Unknown4_1427da0();
 __int64 GameRoutine_940640_alt1(_QWORD*,
-                                __int64**) __asm__("GameRoutine_940640");
+                                __int64**) __asm__("GameHr_940640");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void __attribute__((noreturn))
@@ -345,7 +345,7 @@ __int64 SortiePlanBottomUpArgs_Unknown4(__int64 a1)
   if (GameData_2246cb0 != 0) {
     *(_QWORD*)(GameData_2246cb0 + 160) = *(_QWORD*)(GameData_2246cb0 + 152);
   }
-  result = GameRoutine_94d840();
+  result = FacilityUtil_94d840();
   *(_DWORD*)(a1 + 64) = result;
   return result;
 }
@@ -357,7 +357,7 @@ __int64 SortiePlanBottomUpArgs_1427cd0(__int64 a1)
   if (GameData_2246cb0 != 0) {
     *(_QWORD*)(GameData_2246cb0 + 160) = *(_QWORD*)(GameData_2246cb0 + 152);
   }
-  result = GameRoutine_94d840();
+  result = FacilityUtil_94d840();
   *(_DWORD*)(a1 + 56) = result;
   return result;
 }

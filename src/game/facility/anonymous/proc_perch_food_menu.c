@@ -5,7 +5,7 @@
 __int64 GameRoutine_145e5c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_145e820(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_192d3d0(_QWORD);
-__int64 GameRoutine_19ef8e0(_QWORD, _QWORD);
+__int64 GameHr_19ef8e0(_QWORD, _QWORD);
 __int64 _ZN4game4menu8GameMenu12Unknown16e9cd0Ev(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -319,7 +319,7 @@ LABEL_4:
   v9_.v10 = 0;
   v7_.v7[2] = 0;
   v7_.v8 = 0;
-  return GameRoutine_19ef8e0(v9_.v9, v7_.v7) & 1;
+  return GameHr_19ef8e0(v9_.v9, v7_.v7) & 1;
 }
 
 __int64

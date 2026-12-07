@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1868780(_QWORD);
-__int64 GameRoutine_8a1dc0(_QWORD);
-__int64 GameRoutine_8a2260(_QWORD);
+__int64 GameHr_1868780(_QWORD);
+__int64 GameHr_8a1dc0(_QWORD);
+__int64 game_8a2260(_QWORD);
 __int64 ShopMenuItem_Trade_Unknown83(__int64 a1);
 __int64 ShopMenuItem_Trade_Unknown3(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
@@ -12,7 +12,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
-__int64 GameRoutine_9b11a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a06060(_QWORD, _QWORD, _QWORD);
 __int64 game_8a26a0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -40,7 +40,7 @@ __int64 ShopMenuItem_Trade_Unknown4(_QWORD* a1);
 __int64 ShopMenuItem_Trade_1867b40_alt1(__int64 a1, __int64 a2) __asm__(
     "ShopMenuItem_Trade_1867b40");
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
+                                int) __asm__("GameHr_9b11a0");
 __int64 game_8a26a0_alt1(__int64**) __asm__("game_8a26a0");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
@@ -119,9 +119,9 @@ __int64 ShopMenuItem_Trade_Unknown82(__int64 a1)
 
 __int64 ShopMenuItem_Trade_Unknown83(__int64 a1)
 {
-  if ((GameRoutine_8a2260(*(_QWORD*)(a1 + 120)) & 1) != 0 &&
-      (unsigned int)GameRoutine_8a1dc0(*(_QWORD*)(a1 + 120)) != 0) {
-    return GameRoutine_1868780(a1);
+  if ((game_8a2260(*(_QWORD*)(a1 + 120)) & 1) != 0 &&
+      (unsigned int)GameHr_8a1dc0(*(_QWORD*)(a1 + 120)) != 0) {
+    return GameHr_1868780(a1);
   }
   else {
     return 0;
@@ -130,9 +130,9 @@ __int64 ShopMenuItem_Trade_Unknown83(__int64 a1)
 
 __int64 ShopMenuItem_Trade_Unknown3(__int64 a1)
 {
-  if ((GameRoutine_8a2260(*(_QWORD*)(a1 + 24)) & 1) != 0 &&
-      (unsigned int)GameRoutine_8a1dc0(*(_QWORD*)(a1 + 24)) != 0) {
-    return GameRoutine_1868780(a1 - 96);
+  if ((game_8a2260(*(_QWORD*)(a1 + 24)) & 1) != 0 &&
+      (unsigned int)GameHr_8a1dc0(*(_QWORD*)(a1 + 24)) != 0) {
+    return GameHr_1868780(a1 - 96);
   }
   else {
     return 0;
@@ -186,7 +186,7 @@ __int64 ShopMenuItem_Trade_Unknown4(_QWORD* a1)
         v3 = &GameData_1a90da4;
       }
       v10_.v10 = game_HashString(v3);
-      GameRoutine_9b11a0(&GameData_21f61c0, &v10_.v10, 1);
+      GameHr_9b11a0(&GameData_21f61c0, &v10_.v10, 1);
     }
   }
   v6 = (*(__int64 (**)(_QWORD*))(*a1 + 80LL))(a1);

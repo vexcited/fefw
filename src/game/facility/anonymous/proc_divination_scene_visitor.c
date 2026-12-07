@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1389160(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_138a920(_QWORD, _QWORD);
 __int64 GameRoutine_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(__int64 result, __int64);
 __int64 GameRoutine_19688e0(__int64);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
@@ -68,14 +68,14 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 bool GameRoutine_1389160_alt1(__int64, __int64,
-                              __int64) __asm__("GameRoutine_1389160");
+                              __int64) __asm__("GameHr_1389160");
 extern __int64 (*ProcDivinationScene_Destructor_ptr)();
 extern char GameData_1aefb8d_alt1[] __asm__("GameData_1aefb8d");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void FacilitySceneBase_1958ed0(__int64, __int64);
 void GameHr_19513c0(unsigned __int8*);
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void __attribute__((noreturn)) String_60a1d0();
 void game_facility_anonymous_19688e0();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -5,7 +5,7 @@
 extern __int64 (*GameData_20433d8[])();
 _QWORD* game_facility_SceneCameraSyncStickController_SetImpl_lambda0_CloneInto(
     _QWORD* result, _QWORD* a2);
-__int64 GameRoutine_b3aee0(_QWORD);
+__int64 gfx_render_b3aee0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 wld_a7fda0(_QWORD, _QWORD);
 extern _UNKNOWN* GameData_212c2a0;
@@ -161,7 +161,7 @@ game_facility_SceneCameraSyncStickController_SetImpl_lambda0_Invoke(
   *(_DWORD*)(v5 + 40) = 0;
   *(_OWORD*)(v5 + 64) = v33;
   {
-    GameRoutine_b3aee0(v5 + 32);
+    gfx_render_b3aee0(v5 + 32);
     return;
   }
 }

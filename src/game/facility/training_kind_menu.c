@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1841190(_QWORD, _QWORD);
+__int64 GameHr_1841190(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -21,7 +21,7 @@ __int64 game_facility_TrainingKindMenu_SetTrainingMastery_lambda0_Invoke_alt1(
                                  "SetTrainingMastery_lambda0_Invoke");
 __int64
 GameRoutine_1841190_alt1(__int64,
-                         unsigned __int8) __asm__("GameRoutine_1841190");
+                         unsigned __int8) __asm__("GameHr_1841190");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

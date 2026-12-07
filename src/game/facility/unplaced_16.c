@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_13fa790(__int64, const char**, __int64, __int64, __int64);
+_QWORD* GameHr_13fa790(__int64, const char**, __int64, __int64, __int64);
 _QWORD* GameRoutine_16ae640(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
@@ -10,7 +10,7 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 char* GameRoutine_60a020(char*, const char*);
-char* GameRoutine_67ed20(_QWORD*);
+char* GameHr_67ed20(_QWORD*);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64 (*GameData_20e1f48[])();
 extern __int64 (*GameData_20e1fc8[])();
@@ -151,7 +151,7 @@ LABEL_19:
   f_.v37 = (__int64 (***)(void))f_.v36;
   f_.v36[0] = GameData_20e20c8;
   f_.v34[0] = GameData_20e20c8;
-  v11 = GameRoutine_13fa790(v3, &v38, (__int64)&f_.v39, (__int64)f_.v36,
+  v11 = GameHr_13fa790(v3, &v38, (__int64)&f_.v39, (__int64)f_.v36,
                             (__int64)f_.v34);
   if (f_.v35 == f_.v34) {
     v12 = 32;
@@ -222,7 +222,7 @@ LABEL_44:
       v19 = (const char*)game_97b2f0(v18 + 2104);
     }
     else {
-      v19 = GameRoutine_67ed20(*(_QWORD**)(v18 + 392));
+      v19 = GameHr_67ed20(*(_QWORD**)(v18 + 392));
     }
     game_16ad210((__int64)v11, *(_QWORD*)(v18 + 392), 6, v19);
   }

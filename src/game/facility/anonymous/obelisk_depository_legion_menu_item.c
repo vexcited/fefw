@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_936f60(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-__int64 GameRoutine_667ea0(_QWORD, _QWORD);
+__int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212cf80[5];
@@ -391,7 +391,7 @@ __int64 ObeliskDepositoryLegionMenuItem_Unknown73(__int64 a1)
         LODWORD(v12) = *(unsigned __int16*)(v12 + 32);
       }
       if (v9 >= (int)v12) {
-        GameRoutine_936f60((void*)&v20, *(_QWORD*)(*v8 + 16), (_QWORD)v11, 0);
+        LegionPool_936f60((void*)&v20, *(_QWORD*)(*v8 + 16), (_QWORD)v11, 0);
         v3 = game_GameModeData_instance_;
         if ((v20 & 0x8000000000000000LL) == 0) {
           v13 = *(unsigned int*)(a1 + 40);
@@ -496,7 +496,7 @@ __int64 ObeliskDepositoryLegionMenuItem_Unknown74(__int64 a1)
   v12_.v15 = v2;
   v9 = *(_QWORD*)(a1 + 8);
   v16 = "MID_DepositoryMenu_FullItem_Legion_Message";
-  v10 = GameRoutine_667ea0(v9, &v16);
+  v10 = game_menu_Dialog__CreateBind_game_menu_Dialog(v9, &v16);
   if (v10 != 0) {
     v12_.v13 = nullptr;
     GameRoutine_6680e0(v12_.v12, v10 + 1248);

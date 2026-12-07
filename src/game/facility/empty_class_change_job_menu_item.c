@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -17,7 +17,7 @@ GameRoutine_1587740_alt1(PSEUDO_X8, __int64*,
                          __int64*) __asm__("GameRoutine_1587740");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_157ac20_alt1(__int64*, __int64, char,
-                                 char) __asm__("GameRoutine_157ac20");
+                                 char) __asm__("GameHr_157ac20");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");

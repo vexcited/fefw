@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_717b40(void);
+__int64 GameHr_717b40(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_2042fd8[])();
 extern __int64 (*GameData_2043fd8[])();
@@ -286,7 +286,7 @@ __int64 Impl_Destructor_149a1f0(_QWORD* a1)
   __int64 result;
 
   *a1 = game_facility_anonymous_Impl_vtable;
-  result = GameRoutine_717b40();
+  result = GameHr_717b40();
   *a1 = GameData_2044078;
   if ((_QWORD*)GameData_224b478 == a1) {
     GameData_224b478 = 0;
@@ -299,7 +299,7 @@ __int64 Impl_DeletingDestructor_149a240(_QWORD* a1)
   __int64 v2;
 
   *a1 = game_facility_anonymous_Impl_vtable;
-  GameRoutine_717b40();
+  GameHr_717b40();
   if ((_QWORD*)GameData_224b478 == a1) {
     GameData_224b478 = 0;
   }

@@ -11,10 +11,10 @@ game_facility_VolunteerSceneDiff_OnReadyResult_lambda0_Invoke_alt1() __asm__(
     "game_facility_VolunteerSceneDiff_OnReadyResult_lambda0_Invoke");
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
-__int64 GameRoutine_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1400c40(__int64, __int64*, char, __int64);
-__int64 GameRoutine_195b020(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_1400c40(__int64, __int64*, char, __int64);
+__int64 game_195b020(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneCharacter_14020c0(_QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
 __int64 SceneManager_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -56,12 +56,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 bool GameRoutine_1389160_alt1(__int64, __int64,
-                              __int64) __asm__("GameRoutine_1389160");
+                              __int64) __asm__("GameHr_1389160");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_195b020_alt1(__int64, int, unsigned __int8*, __int64*,
-                              __int64*) __asm__("GameRoutine_195b020");
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+                              __int64*) __asm__("game_195b020");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void SceneManager_138a920_alt1(__int64,
                                __int64) __asm__("SceneManager_138a920");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -920,7 +920,7 @@ void game_facility_VolunteerSceneDiff_Initialize_lambda2_Invoke(__int64 a1)
   SceneCharacterAppearance_140f320((void*)(&v19_.v19), (__int64)&v18,
                                    (__int64)v5);
   v14_.v17 = nullptr;
-  GameRoutine_1400c40(v4, &v19_.v19, 0, (__int64)v14_.v14);
+  game_facility_1400c40(v4, &v19_.v19, 0, (__int64)v14_.v14);
   if (v14_.v17 == v14_.v14) {
     v6 = 32;
     goto LABEL_6;
@@ -947,7 +947,7 @@ LABEL_10:
   SceneCharacterAppearance_140f320((void*)(&v19_.v19), (__int64)&v18,
                                    (__int64)v10);
   v14_.v17 = nullptr;
-  GameRoutine_1400c40(v9, &v19_.v19, 0, (__int64)v14_.v14);
+  game_facility_1400c40(v9, &v19_.v19, 0, (__int64)v14_.v14);
   if (v14_.v17 == v14_.v14) {
     v11 = 32;
     goto LABEL_15;

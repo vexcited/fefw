@@ -4,12 +4,12 @@
 
 extern int game_facility_g_perch_view;
 __int64 ProcPerchMenu_Unknown88(__int64 result);
-_QWORD* GameRoutine_7a8220(_QWORD* result, _QWORD*);
+_QWORD* GameHr_7a8220(_QWORD* result, _QWORD*);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 __attribute__((swiftcall)) void ProcPerchMenu_Unknown66(PSEUDO_X8 x8_);
-void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameRoutine_7a8220");
+void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 

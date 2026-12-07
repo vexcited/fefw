@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_138e5e0(_QWORD, _QWORD);
-__int64 GameRoutine_1405080(_QWORD);
-__int64 GameRoutine_143a390(_QWORD);
-__int64 GameRoutine_143b060(_QWORD);
+__int64 SceneManager_138e5e0(_QWORD, _QWORD);
+__int64 GameHr_1405080(_QWORD);
+__int64 ProcPerchSceneGaze_143a390(_QWORD);
+__int64 game_facility_anonymous_143b060(_QWORD);
 __int64 SceneCharacter_1401ce0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -32,7 +32,7 @@ _QWORD* CameraStateFront_Unknown5()
   _QWORD* result;
 
   v0 = (__int64*)GameData_212dce8;
-  v1 = GameRoutine_138e5e0(*(_QWORD*)GameData_212dce8, 0);
+  v1 = SceneManager_138e5e0(*(_QWORD*)GameData_212dce8, 0);
   if (v1 != 0) {
     v2 = v1;
     v3 = *(_QWORD*)(v1 + 128);
@@ -40,7 +40,7 @@ _QWORD* CameraStateFront_Unknown5()
     if (v4 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                                 memory_order_relaxed);
-      v1 = GameRoutine_1405080(v3);
+      v1 = GameHr_1405080(v3);
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
@@ -48,13 +48,13 @@ _QWORD* CameraStateFront_Unknown5()
       }
     }
     else {
-      v1 = GameRoutine_1405080(v3);
+      v1 = GameHr_1405080(v3);
     }
   }
-  GameRoutine_143a390(v1);
+  ProcPerchSceneGaze_143a390(v1);
   v5 = *v0;
   GameData_22469e0 = 0;
-  v6 = GameRoutine_138e5e0(v5, 0);
+  v6 = SceneManager_138e5e0(v5, 0);
   if (v6 != 0) {
     SceneCharacter_1401ce0(v6, &GameData_2242748);
   }
@@ -72,7 +72,7 @@ __int64 CameraStateFront_Unknown8()
   __int64 v2;
   __int64 v3;
 
-  v0 = GameRoutine_138e5e0(*(_QWORD*)GameData_212dce8, 0);
+  v0 = SceneManager_138e5e0(*(_QWORD*)GameData_212dce8, 0);
   if (v0 != 0) {
     v1 = v0;
     v2 = *(_QWORD*)(v0 + 128);
@@ -80,7 +80,7 @@ __int64 CameraStateFront_Unknown8()
     if (v3 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
                                 memory_order_relaxed);
-      v0 = GameRoutine_1405080(v2);
+      v0 = GameHr_1405080(v2);
       if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
@@ -88,10 +88,10 @@ __int64 CameraStateFront_Unknown8()
       }
     }
     else {
-      v0 = GameRoutine_1405080(v2);
+      v0 = GameHr_1405080(v2);
     }
   }
-  return GameRoutine_143b060(v0);
+  return game_facility_anonymous_143b060(v0);
 }
 
 #pragma GCC visibility pop

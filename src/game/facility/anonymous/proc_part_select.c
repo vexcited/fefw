@@ -3,17 +3,17 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15e0120(_QWORD);
 __int64 GameRoutine_15e0200(_QWORD);
 __int64 GameRoutine_15e04f0(_QWORD);
-__int64 GameRoutine_173e750(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_173e750(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_185a020(_QWORD);
+__int64 GameHr_185a020(_QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
-__int64 GameRoutine_82e7c0(_QWORD, _QWORD);
+__int64 GameVariable_82e7c0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -41,9 +41,9 @@ long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 ProcPartSelect_Unknown96(_QWORD* a1);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_173e750_alt1(__int64, __int64, __int64, char,
-                                 char) __asm__("GameRoutine_173e750");
+                                 char) __asm__("game_gameui_173e750");
 __int64
-GameRoutine_185a020_alt1(unsigned __int8) __asm__("GameRoutine_185a020");
+GameRoutine_185a020_alt1(unsigned __int8) __asm__("GameHr_185a020");
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 UnitUtil_15e0120(__int64);
 __int64 UnitUtil_15e0200(__int64);
@@ -60,7 +60,7 @@ char* GameHr_67ed20(_QWORD*);
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void LayoutAccessor_1562060(__int64*, const char*, const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -68,7 +68,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 
 __int64 ProcPartSelect_Unknown58(__int64 a1)
 {
-  return GameRoutine_1562680(a1 + 848, "Out", 1.0);
+  return GameHr_1562680(a1 + 848, "Out", 1.0);
 }
 
 __int64 ProcPartSelect_Unknown96(_QWORD* a1)
@@ -127,7 +127,7 @@ __int64 ProcPartSelect_Unknown142(__int64 a1, unsigned int a2)
   }
 
 LABEL_13:
-  v4 = (__int64*)GameRoutine_82e7c0(a2, 1);
+  v4 = (__int64*)GameVariable_82e7c0(a2, 1);
   v6 = *v4;
   if (*v4 != 0) {
     v5 = game_GameModeData_instance_;

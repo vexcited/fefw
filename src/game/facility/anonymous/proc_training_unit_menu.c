@@ -3,7 +3,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -46,7 +46,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 char* ProcTrainingUnitMenu_Unknown160();
@@ -54,7 +54,7 @@ char* ProcTrainingUnitMenu_Unknown6();
 __attribute__((swiftcall)) void game_941ce0(PSEUDO_X8, __int64);
 __int64 FacilityUnitMenu_15e8f40(__int64*, _BYTE*);
 __int64 FacilityUtil_948620(__int64, __int64**);
-__int64 GameRoutine_156d580(__int64);
+__int64 GameHr_156d580(__int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -282,7 +282,7 @@ LABEL_46:
           v51_.v52 = (__int64 (***)(void))v22;
           v51_.v53 = v23 + 90;
           v51_.v54 = &v56;
-          GameRoutine_156d580((__int64)&v51_.v51);
+          GameHr_156d580((__int64)&v51_.v51);
           if (v51_.v55 == (__int64**)&v51_.v51) {
             v24 = 4;
           LABEL_63:
@@ -373,7 +373,7 @@ LABEL_46:
       v51_.v51 = GameData_2064208;
       v51_.v52 = &v49_.v49;
       v51_.v55 = (__int64**)&v51_.v51;
-      GameRoutine_156d580((__int64)&v51_.v51);
+      GameHr_156d580((__int64)&v51_.v51);
       if (v51_.v55 == (__int64**)&v51_.v51) {
         v36 = 4;
         goto LABEL_95;
@@ -411,7 +411,7 @@ LABEL_46:
       v51_.v51 = GameData_2064208;
       v51_.v52 = &v49_.v49;
       v51_.v55 = (__int64**)&v51_.v51;
-      GameRoutine_156d580((__int64)&v51_.v51);
+      GameHr_156d580((__int64)&v51_.v51);
       result = (__int64 (***)(void))v51_.v55;
       if (v51_.v55 == (__int64**)&v51_.v51) {
         v40 = 4;

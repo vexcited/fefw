@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_143f2e0(_QWORD);
-__int64 GameRoutine_16ed000(_QWORD*);
-__int64 GameRoutine_16ed430(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_94eea0(_QWORD, _QWORD);
+__int64 GameHr_143f2e0(_QWORD);
+__int64 game_menu_16ed000(_QWORD*);
+__int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1aa0a21;
 extern __int64 (*GameData_1faf778[])();
@@ -14,19 +14,19 @@ extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 DiningMenuItem_Unknown55(__int64 a1);
 __int64 DiningMenuItem_Unknown72(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_15e7650(_QWORD* result, int, __int64);
-_QWORD* GameRoutine_16ef210(_QWORD* result, _QWORD*);
+_QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
+_QWORD* GameHr_16ef210(_QWORD* result, _QWORD*);
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
-__int64 GameRoutine_16ee520(__int64);
-__int64 GameRoutine_94a540();
-__int64 GameRoutine_94a820();
+__int64 GameHr_16ee520(__int64);
+__int64 game_facility_94a540();
+__int64 game_facility_94a820();
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
 extern __int64 GameData_212ddf8[2];
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_UnitListSet_instance_;
-unsigned __int64 GameRoutine_16ee370(__int64, __int64, _BYTE*);
+unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
 __int64 DiningMenuItem_Unknown73(__int64 a1);
 
 __int64 DiningMenuItem_Unknown55(__int64 a1)
@@ -47,7 +47,7 @@ __int64 DiningMenuItem_Unknown55(__int64 a1)
   } v13_;
   __int64 v15;
 
-  GameRoutine_16ed000(a1);
+  game_menu_16ed000(a1);
   v2 = v13_.v13;
   v13_.v13[0] = GameData_1faf778;
   v13_.v14 = v13_.v13;
@@ -88,7 +88,7 @@ __int64 DiningMenuItem_Unknown55(__int64 a1)
     goto LABEL_18;
   }
   v15 = v5;
-  v11 = GameRoutine_94eea0(v13_.v13, &v15);
+  v11 = game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(v13_.v13, &v15);
   v2 = v13_.v14;
   if (v13_.v14 == v13_.v13) {
     v10 = 32;
@@ -99,7 +99,7 @@ __int64 DiningMenuItem_Unknown55(__int64 a1)
   LABEL_18:
     (*(void (**)(_QWORD*))(*v2 + v10))(v2);
   }
-  return GameRoutine_16ed430(a1, v11 & 1, 0);
+  return game_menu_16ed430(a1, v11 & 1, 0);
 }
 
 __int64 DiningMenuItem_Unknown72(__int64 a1, __int64 a2)
@@ -108,7 +108,7 @@ __int64 DiningMenuItem_Unknown72(__int64 a1, __int64 a2)
 
   v3[1] = &GameData_1aa0a21;
   v3[0] = game_HashString(&GameData_1aa0a21, a2);
-  return GameRoutine_143f2e0(v3);
+  return GameHr_143f2e0(v3);
 }
 
 __int64 DiningMenuItem_Unknown73(__int64 a1)
@@ -156,8 +156,8 @@ __int64 DiningMenuItem_Unknown73(__int64 a1)
   else {
     v4 = v1 + 848;
   }
-  GameRoutine_16ee370((__int64)v13_.v13, v4, "MID_HotelMenu_Dining_Help");
-  v5 = GameRoutine_94a540();
+  GameHr_16ee370((__int64)v13_.v13, v4, "MID_HotelMenu_Dining_Help");
+  v5 = game_facility_94a540();
   v6 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ != 0) {
     v6 = *(_DWORD*)(game_GameModeData_instance_ + 72);
@@ -165,10 +165,10 @@ __int64 DiningMenuItem_Unknown73(__int64 a1)
   v13_.v14 = 0;
   v13_.v15 = v5;
   v13_.v16 = v6 < v5;
-  v7 = GameRoutine_94a820();
+  v7 = game_facility_94a820();
   v8 = v7;
   v20_.v25 = nullptr;
-  GameRoutine_15e7650(v13_.v13, v7, (__int64)v20_.v20);
+  game_facility_15e7650(v13_.v13, v7, (__int64)v20_.v20);
   v26 = 0;
   v9 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
   v20_.v25 = v20_.v20;
@@ -199,9 +199,9 @@ LABEL_12:
   v20_.v21 = 1;
   v20_.v22 = 10;
   v20_.v23 = v11;
-  GameRoutine_16ef210(v13_.v13, v20_.v20);
+  GameHr_16ef210(v13_.v13, v20_.v20);
   v13_.v17 = 1;
-  return GameRoutine_16ee520((__int64)v13_.v13);
+  return GameHr_16ee520((__int64)v13_.v13);
 }
 
 #pragma GCC visibility pop

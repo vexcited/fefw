@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 ui_1567590(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -19,7 +19,7 @@ __int64 ProcObeliskDestinyMenu_Unknown91(_QWORD* a1, int a2);
 __int64 ProcObeliskDestinyMenu_Unknown128(__int64 a1);
 __int64 ProcObeliskDestinyMenu_Unknown143_alt1(_BYTE* a1, __int64* a2) __asm__(
     "ProcObeliskDestinyMenu_Unknown143");
-__int64 GameRoutine_990c70(_QWORD);
+__int64 GameHr_990c70(_QWORD);
 __int64 ObeliskDestinyMenuItem_1a06510(_QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a06cc0(_QWORD, _QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);
@@ -36,7 +36,7 @@ bool game_facility_anonymous_ProcObeliskDestinyMenu_SortAndFilter_closure_Invoke
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_16497b0(_QWORD, _QWORD);
+__int64 game_menu_16497b0(_QWORD, _QWORD);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
@@ -151,7 +151,7 @@ __int64 ProcObeliskDestinyMenu_Unknown91(_QWORD* a1, int a2)
   if (v8 == 0) {
   LABEL_23:
     *((_BYTE*)a1 + 1064) = 0;
-    return GameRoutine_1567590("AllRecieve", 1);
+    return ui_1567590("AllRecieve", 1);
   }
   return result;
 }
@@ -247,7 +247,7 @@ __int64 game_facility_anonymous_ProcObeliskDestinyMenu_ZLCall(__int64 a1)
         else {
           if (v17_.v18 == nullptr) {
           LABEL_30:
-            GameRoutine_16497b0(v8, "SE_SYS_Decide_L");
+            game_menu_16497b0(v8, "SE_SYS_Decide_L");
             return 11;
           }
           v12 = 40;
@@ -317,7 +317,7 @@ __int64 ProcObeliskDestinyMenu_Unknown128(__int64 a1)
       *(_QWORD*)(v10 + 8) = 0;
       *(_QWORD*)(v10 + 88) = v9;
       *(_DWORD*)(v10 + 40) = v8;
-      result = GameRoutine_16e0c00(a1, v10);
+      result = BasicMenuCursor_16e0c00(a1, v10);
       ++v8;
     } while (v6 != v7);
   }
@@ -539,7 +539,7 @@ game_facility_anonymous_ProcObeliskDestinyMenu_ZLCall_closure_Invoke(__int64 a1)
                                        0);
   ObeliskDestinyMenuItem_1a06510(v10 + 824, *(unsigned int*)(a1 + 16));
   Se_80e330(v10, "FF_Positive1");
-  GameRoutine_1567590("AllRecieve", 1);
+  ui_1567590("AllRecieve", 1);
   return 5;
 }
 
@@ -550,7 +550,7 @@ bool game_facility_anonymous_ProcObeliskDestinyMenu_SortAndFilter_closure_Invoke
   int v4;
 
   v2 = *a2;
-  if ((GameRoutine_990c70(*(_QWORD*)(*a2 + 88)) & 1) == 0) {
+  if ((GameHr_990c70(*(_QWORD*)(*a2 + 88)) & 1) == 0) {
     return false;
   }
   v4 = *(_DWORD*)(a1 + 8);

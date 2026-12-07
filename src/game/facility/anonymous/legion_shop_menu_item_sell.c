@@ -2,20 +2,20 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_132b100(_QWORD, _QWORD);
-__int64 GameRoutine_149e9e0(_QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_157d280(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, __int64);
+__int64 Spot_132b100(_QWORD, _QWORD);
+__int64 game_149e9e0(_QWORD);
+__int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
+__int64 Util_157d280(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Util_15823b0(_QWORD, _QWORD, _QWORD, _QWORD, __int64);
 __int64 GameRoutine_16f60e0(_QWORD, _QWORD);
 __int64 GameRoutine_16f64c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16f69a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a06060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_828dc0(_QWORD, _QWORD, _QWORD);
+__int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
-__int64 GameRoutine_937de0(_QWORD, _QWORD);
+__int64 LegionPool_937de0(_QWORD, _QWORD);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
@@ -117,7 +117,7 @@ __int64 LegionShopMenuItem_Sell_Unknown55(__int64 a1)
   }
 
 LABEL_6:
-  v7 = GameRoutine_155fbe0(v6, "L_CostGold");
+  v7 = LayoutAccessor_155fbe0(v6, "L_CostGold");
   v8 = *(unsigned int*)(a1 + 40);
   v9 = GameData_212cf80[0];
   v10 = GameData_212ceb0;
@@ -133,7 +133,7 @@ LABEL_6:
   v12 = GameData_212c998[0];
   v13 = *(_QWORD*)(*(_QWORD*)(*GameData_212c998[0] + 64) +
                    8LL * *(unsigned __int8*)v11);
-  GameRoutine_157d280(v7, 4, *(unsigned __int16*)(v13 + 52), 0, 0,
+  Util_157d280(v7, 4, *(unsigned __int16*)(v13 + 52), 0, 0,
                       *(unsigned __int16*)(v13 + 152) != 0);
   v14 = *(_QWORD*)(a1 + 56);
   if (v14 == 0) {
@@ -178,7 +178,7 @@ LABEL_14:
   else {
     v21 = "CantSell";
   }
-  GameRoutine_1562680(v18, v21, 1.0);
+  GameHr_1562680(v18, v21, 1.0);
   v22 = *(_QWORD*)(a1 + 56);
   if (v22 == 0) {
     goto LABEL_24;
@@ -214,7 +214,7 @@ LABEL_25:
   else {
     v28 = v10;
   }
-  return GameRoutine_15823b0(
+  return Util_15823b0(
       v26, v28, 1,
       *(_WORD*)(*(_QWORD*)(*(_QWORD*)(*v12 + 64) +
                            8LL * *(unsigned __int8*)v28) +
@@ -533,7 +533,7 @@ __int64 LegionShopMenuItem_Sell_Unknown74(__int64 a1)
     v24[0] = v8;
     v24[1] = &GameData_1a9f09e;
     v9 = SpotMgr_132ffa0(v24);
-    GameRoutine_132b100(v9, 0);
+    Spot_132b100(v9, 0);
     v4 = *(_QWORD*)v3;
     LODWORD(v1) = *(_DWORD*)(a1 + 40);
     v5 = *(_QWORD*)(*(_QWORD*)v3 + 8LL);
@@ -574,7 +574,7 @@ __int64 LegionShopMenuItem_Sell_Unknown74(__int64 a1)
       else {
         v16 = 0;
       }
-      GameRoutine_937de0(v5, v16);
+      LegionPool_937de0(v5, v16);
       *(_QWORD*)v15 = 0;
       v17 = 300;
       v18 = 0;
@@ -604,9 +604,9 @@ __int64 LegionShopMenuItem_Sell_Unknown74(__int64 a1)
       } while (v17 != 0);
     }
   }
-  v20 = GameRoutine_149e9e0(8);
+  v20 = game_149e9e0(8);
   if (game_GameModeData_instance_ != 0) {
-    GameRoutine_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48), v20, 1);
+    GameVariable_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48), v20, 1);
   }
   v21 = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 88) + 80LL))(a1 + 88);
   if (v21 != 0) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_975940(_QWORD);
+__int64 GameHr_975940(_QWORD);
 __int64 TheaterWatchUnitMenuItem_Unknown80(__int64 a1);
 
 __int64 TheaterWatchUnitMenuItem_Unknown80(__int64 a1)
@@ -26,7 +26,7 @@ __int64 TheaterWatchUnitMenuItem_Unknown80(__int64 a1)
     return 0;
   }
   v4 = *(_QWORD*)(a1 + 104);
-  result = GameRoutine_975940(v3);
+  result = GameHr_975940(v3);
   if (result != 0) {
     if (*(unsigned __int16*)(v4 + 16) >=
         (unsigned int)*(unsigned __int16*)(result + 192)) {

@@ -8,8 +8,8 @@ void __attribute__((noreturn)) SceneObjectHolder_DeletingDestructor()
 };
 __int64 GameRoutine_13fec20(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1462280(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a7bee0(_QWORD, _QWORD);
-__int64 GameRoutine_bd3bc0(_QWORD, _QWORD);
+__int64 LocatorModule_a7bee0(_QWORD, _QWORD);
+__int64 GameHr_bd3bc0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -83,7 +83,7 @@ __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2)
     if (v2 == 0) {
       v15 = *(_QWORD*)(a1[1] + 8LL);
       v30 = *(__int64**)(v7 + 24);
-      v2 = GameRoutine_bd3bc0(v15, &v30);
+      v2 = GameHr_bd3bc0(v15, &v30);
       a1[2] = v2;
       if (v2 == 0) {
         return 0;
@@ -94,7 +94,7 @@ __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2)
   v6 = (__int64*)a1[4];
   if (v5 == v6) {
   LABEL_5:
-    v9 = GameRoutine_a7bee0(v2, a2);
+    v9 = LocatorModule_a7bee0(v2, a2);
     v7 = v9;
     if (v9 != 0) {
       v11 = (__int64*)a1[4];

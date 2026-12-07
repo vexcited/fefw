@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_15d2910(_QWORD, _QWORD);
-__int64 GameRoutine_15e5fa0(_QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__int64 game_gameui_15d2910(_QWORD, _QWORD);
+__int64 BasicInfo_15e5fa0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -30,13 +30,13 @@ _QWORD*
 BasicMenuCursor_16e0c00_alt1(_QWORD* result,
                              __int64) __asm__("BasicMenuCursor_16e0c00");
 __int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
-__int64 GameRoutine_89aac0(_QWORD*, _QWORD*);
-__int64 GameRoutine_89aac0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_89aac0");
-__int64 GameRoutine_92b980(__int64, unsigned __int8);
+__int64 GameHr_89aac0(_QWORD*, _QWORD*);
+__int64 GameRoutine_89aac0_alt1(_QWORD, _QWORD) __asm__("GameHr_89aac0");
+__int64 GameHr_92b980(__int64, unsigned __int8);
 __int64 GameRoutine_92b980_alt1(_QWORD, _QWORD,
-                                long double) __asm__("GameRoutine_92b980");
+                                long double) __asm__("GameHr_92b980");
 __int64 GameRoutine_930b90(__int64, __int64);
-__int64 GameRoutine_94b860(__int64);
+__int64 GameHr_94b860(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -46,7 +46,7 @@ __int64 game_TransporterConst_List_Impl_GetStock(unsigned __int16*);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
-bool GameRoutine_19ef8e0(_QWORD*, _QWORD*);
+bool GameHr_19ef8e0(_QWORD*, _QWORD*);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64 (*GameData_208fcd8[])();
 extern __int64 (*game_facility_anonymous_BreedingFoodMenuItem_vtable[])();
@@ -122,7 +122,7 @@ __int64 ProcStableBreedingFoodMenu_Unknown88(__int64 a1)
     result = __dynamic_cast(result, GameData_212e008[0], &GameData_208fa50, 0);
     if (result != 0) {
       v3 = result;
-      GameRoutine_1560070((void*)&v7_.v7, a1 + 848, "L_InfoDetail");
+      LayoutAccessor_1560070((void*)&v7_.v7, a1 + 848, "L_InfoDetail");
       result = v7_.v8;
       if (v7_.v8 != 0) {
         v4 = std___1___shared_weak_count_lock(v7_.v8);
@@ -133,7 +133,7 @@ __int64 ProcStableBreedingFoodMenu_Unknown88(__int64 a1)
         }
         if (v4 != 0 && v5 != 0) {
           v6 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3);
-          result = GameRoutine_15d2910(v5, v6);
+          result = game_gameui_15d2910(v5, v6);
         }
         else if (v4 == 0) {
           return result;
@@ -167,7 +167,7 @@ __int64 ProcStableBreedingFoodMenu_Unknown101(_QWORD* a1)
     return 3;
   }
   if (a1[133] != 0) {
-    GameRoutine_15e5fa0(a1[133]);
+    BasicInfo_15e5fa0(a1[133]);
   }
   (*(void (**)(_QWORD*))(a1[132] + 104LL))(a1 + 132);
   result = a1[42];
@@ -244,7 +244,7 @@ void game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList(_QWORD* a1)
   }
   *(_QWORD*)(v5 + 8) = a1;
   a1[43] = v5;
-  v7 = GameRoutine_92b980(*(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) +
+  v7 = GameHr_92b980(*(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) +
                                      8LL * (unsigned __int8)v25_.v25),
                           BYTE1(v25_.v25));
   v23_.v23[0] = 0;
@@ -277,7 +277,7 @@ void game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList(_QWORD* a1)
           1;
     }
   }
-  v34 = GameRoutine_89aac0(
+  v34 = GameHr_89aac0(
       *(_QWORD**)(*(_QWORD*)game_TransporterConst_List_instance__ptr[0] + 8LL),
       v23_.v23);
   v14 = *v4;
@@ -289,7 +289,7 @@ void game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList(_QWORD* a1)
   v15[2] = &v25_.v25;
   v15[3] = &v34;
   v15[4] = &v33;
-  GameRoutine_94b860((__int64)v23_.v23);
+  GameHr_94b860((__int64)v23_.v23);
   if (v23_.v24 == v23_.v23) {
     v17 = 32;
   }
@@ -645,7 +645,7 @@ bool game_facility_anonymous_ProcStableBreedingFoodMenu_SortAndFilter_closure_In
       v21_.v21[1] = 0;
       v17_.v17[0] = &v25;
       v17_.v17[1] = 0;
-      return GameRoutine_19ef8e0(v21_.v21, v17_.v17);
+      return GameHr_19ef8e0(v21_.v21, v17_.v17);
     default:
     LABEL_17:
       v14 = 0;

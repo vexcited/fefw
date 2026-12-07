@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_18607b0(_QWORD*);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 GameHr_18607b0(_QWORD*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 BreedingRideMenuItem_Unknown55(_QWORD* a1);
 bool BreedingRideMenuItem_Unknown58(__int64 a1);
-__int64 GameRoutine_16dd280(_QWORD);
-__int64 GameRoutine_1953c40(_QWORD);
-__int64 GameRoutine_1954030(_QWORD, _QWORD);
+__int64 BasicMenu_16dd280(_QWORD);
+__int64 GameHr_1953c40(_QWORD);
+__int64 GameHr_1954030(_QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 game_gameui_anonymous_ProcGameUIFade_In(_QWORD, _QWORD, _QWORD, _QWORD,
                                                 _QWORD, _QWORD);
@@ -25,9 +25,9 @@ __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure_Invoke_alt1(
                          "closure_Invoke");
 __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure0_Invoke(
     __int64 result);
-__int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameRoutine_1953c40");
+__int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameHr_1953c40");
 __int64 GameRoutine_1954030_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1954030");
+                                 __int64) __asm__("GameHr_1954030");
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -43,7 +43,7 @@ __int64 BreedingRideMenuItem_Unknown55(_QWORD* a1)
   const char* v6;
   __int16* v7;
 
-  GameRoutine_18607b0(a1);
+  GameHr_18607b0(a1);
   result = a1[7];
   if (result != 0) {
     result = std___1___shared_weak_count_lock(result);
@@ -64,7 +64,7 @@ __int64 BreedingRideMenuItem_Unknown55(_QWORD* a1)
             v6 = "FullOff";
           }
         }
-        result = GameRoutine_1562cf0(v3, v6);
+        result = LayoutAccessor_1562cf0(v3, v6);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -178,7 +178,7 @@ __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure0_Invoke(
   v1 = GameData_2259540;
   if (GameData_2259540 != 0) {
     v2 = *(_QWORD*)(*(_QWORD*)(result + 8) + 8LL);
-    v3 = GameRoutine_16dd280(v2);
+    v3 = BasicMenu_16dd280(v2);
     v4 = v3 - (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 224LL))(v2);
     v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 496LL))(v2);
     return game_gameui_anonymous_ProcGameUIFade_In(v1, v4, 0, v5, 1, v2);

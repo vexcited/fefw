@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1566d90(_QWORD, _QWORD);
-__int64 GameRoutine_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_157af40(_QWORD, _QWORD);
-__int64 GameRoutine_1843470(_QWORD, _QWORD);
+__int64 GameHr_1566d90(_QWORD, _QWORD);
+__int64 GameHr_1567000(_QWORD, _QWORD);
+__int64 GameHr_157af40(_QWORD, _QWORD);
+__int64 game_1843470(_QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(__int64);
@@ -34,10 +34,10 @@ __int64 BreedingFoodMenuItem_Unknown25(_DWORD* a1)
   }
   *(_DWORD*)(GameData_21f3ff8 + 20) = a1[10];
   if (game_gameui_Header_instance_ != 0) {
-    GameRoutine_1566d90(game_gameui_Header_instance_, 0);
+    GameHr_1566d90(game_gameui_Header_instance_, 0);
   }
   if (game_gameui_Footer_instance_ != 0) {
-    GameRoutine_1567000(game_gameui_Footer_instance_, 0);
+    GameHr_1567000(game_gameui_Footer_instance_, 0);
   }
   return 2;
 }
@@ -81,7 +81,7 @@ __int64 BreedingFoodMenuItem_Unknown55(__int64 a1)
       v3 = *(_QWORD*)(a1 + 48);
       v4 = result;
       if (v3 != 0) {
-        GameRoutine_157af40(*(_QWORD*)(a1 + 48), *(unsigned int*)(a1 + 40));
+        GameHr_157af40(*(_QWORD*)(a1 + 48), *(unsigned int*)(a1 + 40));
         v5 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)
                                        game_TransporterConst_List_instance__ptr
                                            [0] +
@@ -155,7 +155,7 @@ __int64 BreedingFoodMenuItem_Unknown55(__int64 a1)
         else {
           v25 = 0;
         }
-        GameRoutine_1843470(v21, v25);
+        game_1843470(v21, v25);
         if (v21 != 0) {
           if (*(_BYTE*)(a1 + 85) != 0) {
             v26 = v22;

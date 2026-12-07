@@ -4,8 +4,8 @@
 
 __int64 GameRoutine_15e7650(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212cf88[4];
 extern __int64 GameData_21f42d0;
@@ -17,8 +17,8 @@ __int64
 ReleaseMenuItem_Unknown73_alt1(__int64 a1) __asm__("ReleaseMenuItem_Unknown73");
 _QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520_alt1(__int64) __asm__("GameRoutine_16ee520");
-void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_16ef210");
+void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
+void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameHr_16ef210");
 void ReleaseMenuItem_Unknown73(__int64 a1);
 
 bool ReleaseMenuItem_Unknown58()

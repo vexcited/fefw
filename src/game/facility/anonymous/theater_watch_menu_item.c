@@ -2,18 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16ed000(__int64);
-__int64 GameRoutine_16ed430(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_949ea0(_QWORD);
+__int64 game_menu_16ed000(__int64);
+__int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_FacilityUtil_GetSpecialDramaOnCalendar(_QWORD);
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 TheaterWatchMenuItem_Unknown55(__int64 a1);
 _QWORD* GameRoutine_15e7650(_QWORD* result, int, __int64);
-_QWORD* GameRoutine_16ef210(_QWORD* result, _QWORD*);
+_QWORD* GameHr_16ef210(_QWORD* result, _QWORD*);
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
-__int64 GameRoutine_143dc40(__int64);
-__int64 GameRoutine_16ee520(__int64);
-__int64 GameRoutine_9db9e0(unsigned int, unsigned int);
+__int64 GameHr_143dc40(__int64);
+__int64 GameHr_16ee520(__int64);
+__int64 GameHr_9db9e0(unsigned int, unsigned int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
@@ -33,8 +33,8 @@ __int64 TheaterWatchMenuItem_Unknown73_alt1(__int64 a1) __asm__(
     "TheaterWatchMenuItem_Unknown73");
 _QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520_alt1(__int64) __asm__("GameRoutine_16ee520");
-void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_16ef210");
+void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
+void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameHr_16ef210");
 void TheaterWatchMenuItem_Unknown73(__int64 a1);
 
 __int64 TheaterWatchMenuItem_Unknown55(__int64 a1)
@@ -42,15 +42,15 @@ __int64 TheaterWatchMenuItem_Unknown55(__int64 a1)
   __int64 v2;
   _BOOL8 v3;
 
-  GameRoutine_16ed000(a1);
+  game_menu_16ed000(a1);
   if (game_gmap_GmapClock_instance_ != 0) {
     v2 = game_gmap_GmapClock_instance_ + 8;
   }
   else {
     v2 = game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  v3 = GameRoutine_949ea0(v2) != 0;
-  return GameRoutine_16ed430(a1, v3, 1);
+  v3 = game_facility_FacilityUtil_GetSpecialDramaOnCalendar(v2) != 0;
+  return game_menu_16ed430(a1, v3, 1);
 }
 
 void TheaterWatchMenuItem_Unknown73(__int64 a1)
@@ -136,7 +136,7 @@ void TheaterWatchMenuItem_Unknown73(__int64 a1)
   else {
     v11 = 0;
   }
-  v12 = GameRoutine_9db9e0(0x14u, v11);
+  v12 = GameHr_9db9e0(0x14u, v11);
   v18_.v19 = 0;
   v18_.v20 = v12;
   v27_.v33 = nullptr;
@@ -164,7 +164,7 @@ LABEL_20:
     v18_.v23 = 2;
   }
   v15 = (*(_BYTE*)(a1 + 84) & 2) != 0;
-  v16 = GameRoutine_143dc40((__int64)&GameData_1aa8535);
+  v16 = GameHr_143dc40((__int64)&GameData_1aa8535);
   v18_.v25 = v15;
   v18_.v26 = 0;
   v18_.v24 = v16;

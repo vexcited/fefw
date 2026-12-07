@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_11912b0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -13,7 +13,7 @@ __int64
 game_facility_anonymous_DownDifficultyItem_ACall_closure_Invoke(__int64 a1);
 __int64 game_11912b0(__int64, _BYTE**, const char*, __int64);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 __int64
 
 game_facility_anonymous_DownDifficultyItem_ACall_closure_Invoke(__int64 a1)

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenu_16e2460(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_15b7780(_QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 GameHr_15b7780(_QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -587,7 +587,7 @@ __int64 FacilityUnitMenu_15e8f40(__int64* a1, _BYTE* a2)
   }
   *(_QWORD*)(v11 + 8 * v16) = *((_QWORD*)a2 + 11);
   (*(void (**)(__int64*, _BYTE*))(*a1 + 1248))(a1, a2);
-  GameRoutine_15b7780(a2);
+  GameHr_15b7780(a2);
   v17 = *a1;
   ++*((_DWORD*)a1 + 302);
   extra = (*(__int64 (**)(__int64*))(v17 + 1192))(a1);
@@ -595,7 +595,7 @@ __int64 FacilityUnitMenu_15e8f40(__int64* a1, _BYTE* a2)
   if (v18 != 0) {
     v19 = __dynamic_cast(v18, GameData_212d670[0], GameData_212d690, 0);
     if (v19 != 0) {
-      GameRoutine_156c910(v19, "%d", 1,
+      game_156c910(v19, "%d", 1,
                           *((_DWORD*)a1 + 302) + (int)(extra & 1));
     }
   }
@@ -734,7 +734,7 @@ _QWORD* game_facility_FacilityUnitMenu_Cancel(_QWORD* a1)
         (*(void (**)(_DWORD*, _QWORD))(*(_QWORD*)v17 + 56LL))(v17, 0);
         (*(void (**)(_QWORD*, _DWORD*))(*a1 + 1256LL))(a1, v17);
         v17[10] = 0;
-        GameRoutine_15b7780(v17);
+        GameHr_15b7780(v17);
         v19 = (_DWORD*)a1[42];
         if (v19 != v17) {
           if (v19 != nullptr) {

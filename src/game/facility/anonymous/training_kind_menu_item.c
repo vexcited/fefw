@@ -4,7 +4,7 @@
 
 __int64 GameHr_16eb610(_QWORD*, unsigned int, const char*, __int64, __int64,
                        unsigned int, int);
-__int64 GameRoutine_156d580(__int64);
+__int64 GameHr_156d580(__int64);
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
 __int64 VolunteerArgs_948220(__int16*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -98,7 +98,7 @@ __int64 TrainingKindMenuItem_Unknown55(__int64 result)
         v18_.v19 = v18_.v18;
         v18_.v18[2] = v13 + 90;
         v18_.v18[3] = &v20;
-        GameRoutine_156d580((__int64)v18_.v18);
+        GameHr_156d580((__int64)v18_.v18);
         result = (__int64)v18_.v19;
         if (v18_.v19 == v18_.v18) {
           v14 = 32;

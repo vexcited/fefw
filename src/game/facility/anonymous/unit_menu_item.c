@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
+__int64 GameHr_1562680(_QWORD, _QWORD, long double);
 __int64 GameRoutine_82e7c0(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 game_GameModeData_instance_;
 __int64 UnitMenuItem_PlayCursorAnimation(__int64 a1);
-__int64 GameRoutine_158a7c0(_QWORD);
+__int64 GameHr_158a7c0(_QWORD);
 __int64 GameRoutine_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameVariable_82e7c0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -34,7 +34,7 @@ __int64* GameVariable_82e7c0_alt1(unsigned __int8,
                                   int) __asm__("GameVariable_82e7c0");
 __int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
 __int64
-GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameRoutine_158a7c0");
+GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameHr_158a7c0");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -295,7 +295,7 @@ __int64 UnitMenuItem_PlayCursorAnimation(__int64 a1)
         else {
           v10 = "Select_Clear_Off";
         }
-        result = GameRoutine_1562680(v3, v10, v7);
+        result = GameHr_1562680(v3, v10, v7);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16dac80(_QWORD);
+__int64 game_facility_anonymous_ProcEducateUnitMenu_CreateBind(_QWORD);
 __int64 EducateMenuItem_ACall(_QWORD* a1);
-__int64 GameRoutine_16ef100(_QWORD, _QWORD);
+__int64 GameHr_16ef100(_QWORD, _QWORD);
 __int64 game_facility_anonymous_EducateMenuItem_UpdateHelp_closure_Invoke(
     __int64 a1, __int64 a2, __int64 a3);
 _QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
@@ -14,8 +14,8 @@ extern __int64 (*GameData_2111db8[])();
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520(__int64);
-void GameRoutine_16ef210(_QWORD*, _QWORD*);
+void GameHr_16ee520(__int64);
+void GameHr_16ef210(_QWORD*, _QWORD*);
 void game_facility_anonymous_EducateMenuItem_UpdateHelp(__int64 a1);
 __attribute__((swiftcall)) void FacilityUnitList_145eea0(PSEUDO_X8, __int64,
                                                          __int64);
@@ -120,7 +120,7 @@ __int64 EducateMenuItem_ACall(_QWORD* a1)
   else {
     v3 = a1[1];
   }
-  GameRoutine_16dac80(v3);
+  game_facility_anonymous_ProcEducateUnitMenu_CreateBind(v3);
   return 9;
 }
 
@@ -177,8 +177,8 @@ void game_facility_anonymous_EducateMenuItem_UpdateHelp(__int64 a1)
   v8_.v9 = 1;
   v8_.v10 = 10;
   v8_.v11 = v7;
-  GameRoutine_16ef210(v14, v8_.v8);
-  GameRoutine_16ee520((__int64)v14);
+  GameHr_16ef210(v14, v8_.v8);
+  GameHr_16ee520((__int64)v14);
 }
 
 __int64 game_facility_anonymous_EducateMenuItem_UpdateHelp_closure_Invoke(
@@ -187,7 +187,7 @@ __int64 game_facility_anonymous_EducateMenuItem_UpdateHelp_closure_Invoke(
   __int64 result;
 
   if ((*(_BYTE*)(a3 + 1) & 0x10) != 0) {
-    return GameRoutine_16ef100(a2, "MID_Menu_Cause_NotHero_Educate");
+    return GameHr_16ef100(a2, "MID_Menu_Cause_NotHero_Educate");
   }
   return result;
 }

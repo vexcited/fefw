@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1862ec0(_QWORD, _QWORD);
-__int64 GameRoutine_19efcc0(_QWORD, _QWORD);
+__int64 GameHr_19efcc0(_QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -19,14 +19,14 @@ __int64 ProcStableReleaseRideMenu_Unknown150_alt1(
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
-bool GameRoutine_19efcc0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_19efcc0");
+bool GameRoutine_19efcc0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19efcc0");
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 bool ProcStableReleaseRideMenu_Unknown150(__int64 a1, _DWORD* a2, _DWORD* a3);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_1595490(__int64*);
+__int64 GameHr_1595490(__int64*);
 __int64 game_menu_BasicMenu_Unknown16de4d0(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -54,7 +54,7 @@ __int64 ProcStableReleaseRideMenu_Unknown139(__int64 a1)
       result = std___1___shared_weak_count___release_weak(v5_.v6);
     }
     if (v3 != 0 && v4 != nullptr) {
-      result = GameRoutine_1595490(v4);
+      result = GameHr_1595490(v4);
     }
     else if (v3 == 0) {
       return result;

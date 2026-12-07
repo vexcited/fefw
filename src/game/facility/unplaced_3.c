@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_16ef210(_QWORD* result, _QWORD*);
+_QWORD* GameHr_16ef210(_QWORD* result, _QWORD*);
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
 __int64 FacilityUtil_948340();
 __int64 FacilityVariable_1472420(unsigned __int64*, unsigned __int64*, char);
-__int64 GameRoutine_143de80(int);
-__int64 GameRoutine_16ee520(__int64);
-__int64 GameRoutine_16ef100(_QWORD*, __int64);
-__int64 GameRoutine_86b4e0(__int64*);
-__int64 GameRoutine_942180();
-__int64 GameRoutine_94a700(__int16*);
-__int64 GameRoutine_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
+__int64 GameHr_143de80(int);
+__int64 GameHr_16ee520(__int64);
+__int64 GameHr_16ef100(_QWORD*, __int64);
+__int64 GameHr_86b4e0(__int64*);
+__int64 game_942180();
+__int64 GameHr_94a700(__int16*);
+__int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
@@ -34,7 +34,7 @@ extern char* GameData_2174ec0[6];
 extern char* game_menu_g_mid_cause_invalid[7];
 extern char GameData_1a9f09e;
 unsigned __int16* Dir_70d7a0(unsigned __int16* result);
-unsigned __int64 GameRoutine_16ee370(__int64, __int64, _BYTE*);
+unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
 void GameRoutine_1498f60(__int64*, unsigned __int64);
 __int64 game_facility_94ad40(__int64 a1);
 __int64* game_facility_1498ce0(__int64 a1, unsigned __int64 a2,
@@ -42,7 +42,7 @@ __int64* game_facility_1498ce0(__int64 a1, unsigned __int64 a2,
 _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3);
 __int64 game_facility_16b3920(__int64 a1, char a2);
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
+                                int) __asm__("GameHr_9b11a0");
 
 __int64 game_facility_94ad40(__int64 a1)
 {
@@ -80,7 +80,7 @@ __int64 game_facility_94ad40(__int64 a1)
   else {
     v3 = (__int16*)game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  v4 = GameRoutine_94a700(v3);
+  v4 = GameHr_94a700(v3);
   v5 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ != 0) {
     v6 = 0x1.0000000000000p+0;
@@ -136,7 +136,7 @@ __int64 game_facility_94ad40(__int64 a1)
             *(_WORD*)(v13 + 16) = v18 + v12 % 60;
             Dir_70d7a0(v15);
             *(_DWORD*)(v13 + 44) = 0;
-            GameRoutine_86b4e0(&v21_.v21);
+            GameHr_86b4e0(&v21_.v21);
           }
         }
       }
@@ -144,7 +144,7 @@ __int64 game_facility_94ad40(__int64 a1)
   }
   v21_.v22 = &GameData_1ac3209;
   v21_.v21 = game_HashString((__int64)&GameData_1ac3209);
-  GameRoutine_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v21_.v21, 1u);
+  GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v21_.v21, 1u);
   return FacilityVariable_1472420((unsigned __int64*)&GameData_2249208,
                                   (unsigned __int64*)&GameData_2249218,
                                   *(_WORD*)(a1 + 16));
@@ -330,7 +330,7 @@ _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3)
   if (a2 != 0) {
     v4 = result;
     if ((a2 & 1) != 0) {
-      return (_QWORD*)GameRoutine_16ef100(
+      return (_QWORD*)GameHr_16ef100(
           result, (__int64)game_menu_g_mid_cause_invalid[0]);
     }
     if ((a2 & 0x70000) != 0) {
@@ -355,13 +355,13 @@ _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3)
       }
       v8 = game_menu_g_mid_cause_invalid[0];
     }
-    result = (_QWORD*)GameRoutine_16ef100(result, (__int64)v8);
+    result = (_QWORD*)GameHr_16ef100(result, (__int64)v8);
   LABEL_15:
     if ((int)(-1431655765 * ((v4[8] - v4[7]) >> 3)) > 0) {
       return result;
     }
     if ((a2 & 0x80) != 0) {
-      GameRoutine_16ef100(v4, (__int64)"MID_Menu_Cause_NotRide");
+      GameHr_16ef100(v4, (__int64)"MID_Menu_Cause_NotRide");
       if ((a2 & 0x200) == 0) {
       LABEL_18:
         if ((a2 & 0x100) == 0) {
@@ -373,7 +373,7 @@ _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3)
     else if ((a2 & 0x200) == 0) {
       goto LABEL_18;
     }
-    GameRoutine_16ef100(v4, (__int64)GameData_2174ec0[0]);
+    GameHr_16ef100(v4, (__int64)GameData_2174ec0[0]);
     if ((a2 & 0x100) == 0) {
     LABEL_19:
       if ((a2 & 0x400) == 0) {
@@ -382,7 +382,7 @@ _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3)
       goto LABEL_26;
     }
   LABEL_25:
-    GameRoutine_16ef100(v4, (__int64)"MID_Menu_Cause_NotResource");
+    GameHr_16ef100(v4, (__int64)"MID_Menu_Cause_NotResource");
     if ((a2 & 0x400) == 0) {
     LABEL_20:
       result = *(_QWORD**)(a3 + 32);
@@ -392,7 +392,7 @@ _QWORD* game_facility_15e7650(_QWORD* result, int a2, __int64 a3)
       goto LABEL_21;
     }
   LABEL_26:
-    GameRoutine_16ef100(v4, (__int64)"MID_Menu_Cause_NotMotivation");
+    GameHr_16ef100(v4, (__int64)"MID_Menu_Cause_NotMotivation");
     result = *(_QWORD**)(a3 + 32);
     if (result == nullptr) {
       return result;
@@ -457,7 +457,7 @@ __int64 game_facility_16b3920(__int64 a1, char a2)
   else {
     v6 = v2 + 848;
   }
-  GameRoutine_16ee370((__int64)v17_.v17, v6, "MID_ArenaMenu_Training_Help");
+  GameHr_16ee370((__int64)v17_.v17, v6, "MID_ArenaMenu_Training_Help");
   v7 = FacilityUtil_948340();
   v8 = v7;
   v28_.v33 = nullptr;
@@ -484,7 +484,7 @@ LABEL_10:
     v17_.v24 = 2;
   }
   if ((a2 & 1) != 0) {
-    v11 = GameRoutine_942180();
+    v11 = game_942180();
     v12 = game_GameModeData_instance_;
     if (game_GameModeData_instance_ != 0) {
       v12 = *(_DWORD*)(game_GameModeData_instance_ + 72);
@@ -496,7 +496,7 @@ LABEL_10:
   v17_.v22 = 0;
   v17_.v21 = 0x100000006LL;
   v13 = (FacilityUtil_948340() & 2) != 0;
-  v14 = GameRoutine_143de80(1);
+  v14 = GameHr_143de80(1);
   v17_.v26 = v13;
   v17_.v27 = 0;
   v17_.v25 = v14;
@@ -509,8 +509,8 @@ LABEL_10:
   v28_.v28[1] = "MID_KeyHelp_Tutorial";
   v28_.v30 = 10;
   v28_.v31 = v15;
-  GameRoutine_16ef210(v17_.v17, v28_.v28);
-  return GameRoutine_16ee520((__int64)v17_.v17);
+  GameHr_16ef210(v17_.v17, v28_.v28);
+  return GameHr_16ee520((__int64)v17_.v17);
 }
 
 #pragma GCC visibility pop

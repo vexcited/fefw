@@ -8,14 +8,14 @@ struct PseudoSret {
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
 __int64 GameRoutine_1563280(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_1593d90(_QWORD, _QWORD);
+__int64 game_gameui_1593d90(_QWORD, _QWORD);
 extern __int16 GameData_21eea60;
-long double GameRoutine_16df7a0(void);
+long double BasicMenu_16df7a0(void);
 __int64 ProcObeliskResumeMenu_Unknown2(__int64 a1);
 __int64 ProcObeliskResumeMenu_Unknown84_alt1(__int64 a1) __asm__(
     "ProcObeliskResumeMenu_Unknown84");
-__int64 GameRoutine_17e4db0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f8a870(_QWORD, _QWORD);
+__int64 AsyncLoadImage_17e4db0(_QWORD, _QWORD, _QWORD);
+__int64 game_hub_f8a870(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -39,8 +39,8 @@ unsigned __int64 ProcObeliskResumeMenu_1727210(unsigned __int64 result,
 __int64 ProcObeliskResumeMenu_1727400(__int64* a1);
 __int64
 game_facility_anonymous_ProcObeliskResumeMenu_ACall_closure_Invoke(__int64 a1);
-__int64 GameRoutine_158a7c0(_QWORD);
-__int64 GameRoutine_1840e20(_QWORD, _QWORD);
+__int64 GameHr_158a7c0(_QWORD);
+__int64 GameHr_1840e20(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -54,7 +54,7 @@ __n128 ProcObeliskResumeMenu_1726d70_alt1(_QWORD) __asm__(
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 bool game_879ce0(__int64, _QWORD*, __int64);
-char* GameRoutine_874b20(unsigned __int8, unsigned __int8, int, int);
+char* GameHr_874b20(unsigned __int8, unsigned __int8, int, int);
 extern __int64 (*GameData_2001310[])();
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -67,13 +67,13 @@ __n128 ProcObeliskResumeMenu_1727070_alt2(__int64 a1) __asm__(
 __n128 ProcObeliskResumeMenu_17276f0_alt2(
     __int64 a1, unsigned __int8 a2,
     char a3) __asm__("ProcObeliskResumeMenu_17276f0");
-__int64 GameRoutine_159e7c0(_QWORD, _QWORD);
-__int64 GameRoutine_17265a0(_QWORD, _QWORD, long double);
+__int64 game_159e7c0(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_17265a0(_QWORD, _QWORD, long double);
 __int64 ProcObeliskResumeMenu_1727070_alt1(_QWORD, long double) __asm__(
     "ProcObeliskResumeMenu_1727070");
 __int64 ProcObeliskResumeMenu_Unknown142(__int64 a1, int a2, char a3);
 __int64 GameRoutine_17e4db0_alt1(__int64 result, const char*,
-                                 char) __asm__("GameRoutine_17e4db0");
+                                 char) __asm__("AsyncLoadImage_17e4db0");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -85,10 +85,10 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_1593d90_alt1(__int64*,
-                                 __int64) __asm__("GameRoutine_1593d90");
-__int64 GameRoutine_16df7a0_alt1(__int64 result) __asm__("GameRoutine_16df7a0");
+                                 __int64) __asm__("game_gameui_1593d90");
+__int64 GameRoutine_16df7a0_alt1(__int64 result) __asm__("BasicMenu_16df7a0");
 __int64 GameRoutine_f8a870_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_f8a870");
+                                __int64*) __asm__("game_hub_f8a870");
 __int64 LayoutAccessor_1563280(__int64*, const char*, char);
 bool game_879ce0_alt1(__int64, __int64*, __int64) __asm__("game_879ce0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
@@ -113,17 +113,17 @@ extern __int64 (*GameData_20b23d0[])();
 extern __int64 (*GameData_20b2450[])();
 extern __int64 GameData_21c99c8;
 void* GameHr_67ed20(_QWORD*);
-void GameRoutine_16497b0(__int64, const char*);
+void game_menu_16497b0(__int64, const char*);
 __int64 game_facility_anonymous_ProcObeliskResumeMenu_ACall(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_1612a90(PSEUDO_X8, __int64,
                                                     __int64);
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_15744f0(__int64*, char, char);
 __int64
-GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameRoutine_158a7c0");
-__int64 GameRoutine_17265a0_alt1(__int64, int) __asm__("GameRoutine_17265a0");
+GameRoutine_158a7c0_alt1(unsigned __int8) __asm__("GameHr_158a7c0");
+__int64 GameRoutine_17265a0_alt1(__int64, int) __asm__("llvm_libcxx_21_libcxx_include___vector_17265a0");
 __int64 GameRoutine_1840e20_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1840e20");
+                                 __int64) __asm__("GameHr_1840e20");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64
@@ -1021,7 +1021,7 @@ LABEL_69:
   if (*(_BYTE*)(a1 + 1210) == 1) {
     Dialog_1649e50((__int64)v27, "MID_HeroMenu_RestartChapter_Attention", 1, 0);
   }
-  GameRoutine_16497b0((__int64)v27, "SE_SYS_Decide_Obelisk_Door");
+  game_menu_16497b0((__int64)v27, "SE_SYS_Decide_Obelisk_Door");
   if ((v42_.v42[0] & 1) != 0 && v42_.v43 != nullptr) {
     v31 = 128;
     if (*(_QWORD*)(*(_QWORD*)v17 + 200LL) == 0) {
@@ -1086,7 +1086,7 @@ __int64 ProcObeliskResumeMenu_Unknown102(__int64 a1)
   else {
     v14 = 7;
   }
-  v19[0] = GameRoutine_874b20(v14, *(_BYTE*)(a1 + 1200), v9, v10);
+  v19[0] = GameHr_874b20(v14, *(_BYTE*)(a1 + 1200), v9, v10);
   v19[1] = (const char*)strlen_alt1(v19[0]);
   v17_.v17[0] = GameData_2001310;
   v17_.v18 = v17_.v17;
@@ -1231,7 +1231,7 @@ LABEL_17:
     return 14;
   }
   ProcObeliskResumeMenu_1727070_alt1(a1, v24);
-  GameRoutine_159e7c0(a1 + 848, (unsigned int)a2 >> 31);
+  game_159e7c0(a1 + 848, (unsigned int)a2 >> 31);
   LODWORD(v25) = COERCE_UNSIGNED_INT((float)(1.0));
   if (a2 >= 0) {
     v26 = "In_L";
@@ -1245,7 +1245,7 @@ LABEL_17:
   if ((int)v28 < (unsigned __int64)((*(_QWORD*)(a1 + 1096) - v29) >> 2)) {
     v28 = *(unsigned int*)(v29 + 4LL * (int)v28);
   }
-  GameRoutine_17265a0(a1, v28, v27);
+  llvm_libcxx_21_libcxx_include___vector_17265a0(a1, v28, v27);
   ProcObeliskResumeMenu_1726d70_alt1(a1);
   return 13;
 }

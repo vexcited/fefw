@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14877f0(_QWORD, _QWORD);
+__int64 GameHr_14877f0(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 extern _UNKNOWN GameData_1a9e2d1;
 extern __int64 GameData_21f4010;
@@ -18,10 +18,10 @@ __int64 SceneManager_138c000(_QWORD*, __int64*, __int64, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_a0d9a0(__int64);
+__n128 GameHr_a0d9a0(__int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak();
-bool GameRoutine_1389160(__int64, __int64, __int64);
+bool GameHr_1389160(__int64, __int64, __int64);
 char* game_util_Format(__int64, __int64, __int64, __int64, __int64, __int64,
                        __int64, __int64, char);
 extern _UNKNOWN GameData_1a9e2e2;
@@ -33,7 +33,7 @@ extern __int64 (*game_facility_SceneManager_FacilityMapArgs_vtable[])();
 extern __int64 GameData_212dce8;
 extern __int64 GameData_212e1c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_195ab40(__int64, __int64);
+void game_195ab40(__int64, __int64);
 void __attribute__((noreturn)) String_60a1d0();
 void game_facility_SceneManager_CreateMob(_QWORD*, __int64);
 __n128 game_facility_anonymous_ProcThermaeScene_InitialLoadImpl_alt1(
@@ -51,7 +51,7 @@ extern char GameData_1a9e2e2_alt1[] __asm__("GameData_1a9e2e2");
 extern char GameData_1aa5e95_alt1[] __asm__("GameData_1aa5e95");
 extern char GameData_1af2a36_alt1[] __asm__("GameData_1af2a36");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void SceneManager_138a920_alt1(__int64,
                                __int64) __asm__("SceneManager_138a920");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -102,7 +102,7 @@ __int64 ProcThermaeScene_StartFade()
               v6 = (_QWORD*)*v6;
               v8 = 0;
               if (v6 == nullptr) {
-                return GameRoutine_14877f0(v8, 0x13F000000LL);
+                return GameHr_14877f0(v8, 0x13F000000LL);
               }
             }
           }
@@ -112,7 +112,7 @@ __int64 ProcThermaeScene_StartFade()
               if (v6[2] == v0) {
               LABEL_27:
                 v8 = v6[3];
-                return GameRoutine_14877f0(v8, 0x13F000000LL);
+                return GameHr_14877f0(v8, 0x13F000000LL);
               }
             }
             else {
@@ -132,7 +132,7 @@ __int64 ProcThermaeScene_StartFade()
 
 LABEL_25:
   v8 = 0;
-  return GameRoutine_14877f0(v8, 0x13F000000LL);
+  return GameHr_14877f0(v8, 0x13F000000LL);
 }
 
 void game_facility_anonymous_ProcThermaeScene_InitialLoadImpl(__int64 a1)
@@ -238,7 +238,7 @@ void game_facility_anonymous_ProcThermaeScene_InitialLoadImpl(__int64 a1)
       GameData_1a9e2e2_alt1,
       *(_QWORD*)(**(_QWORD**)(*(_QWORD*)(a1 + 216) + 24LL) + 32LL));
   v3 = strlen_alt1(v2);
-  GameRoutine_1389160((__int64)&v60_.v60, (__int64)v2, v3);
+  GameHr_1389160((__int64)&v60_.v60, (__int64)v2, v3);
   SceneManager_138a920_alt1(*(_QWORD*)GameData_212dce8, (__int64)&v60_.v60);
   v60_.v60 = GameData_212e1c0 + 16;
   if (v60_.v65 == &v60_.v62) {
@@ -327,7 +327,7 @@ void game_facility_anonymous_ProcThermaeScene_InitialLoadImpl(__int64 a1)
     }
   LABEL_25:
     v16[v15] = 0;
-    GameRoutine_195ab40((__int64)&v47_.v47, (__int64)v45_.v45);
+    game_195ab40((__int64)&v47_.v47, (__int64)v45_.v45);
     LODWORD(v60_.v65) = v47_.v47;
     if (v60_.v78 != 1) {
       v23 = v47_.v51;

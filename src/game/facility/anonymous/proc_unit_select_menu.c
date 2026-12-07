@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1009aa0(_QWORD, char);
+__int64 anonymous_ProcObeliskClearStatusMenu_CreateBindClear(_QWORD, char);
 __int64 GameRoutine_82e7c0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -16,7 +16,7 @@ __int64 ProcUnitSelectMenu_Unknown102(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 ProcInOutAnim_173fac0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -114,7 +114,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212db20;
@@ -122,7 +122,7 @@ extern char* GameData_20b1da0[3];
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 LayoutAccessor_1562b50(__int64*, const char*);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -381,7 +381,7 @@ LABEL_40:
     v48_.v51 = 0xFFFF0006FFFF0005LL;
     v48_.v65 = 8;
     v48_.v52 = (__int64**)0xFFFF0008FFFF0007LL;
-    v34 = GameRoutine_a4dbe0(v33, "MID_Menu_UnitSelect_Help", 0, &v48_.v48);
+    v34 = task_a4dbe0(v33, "MID_Menu_UnitSelect_Help", 0, &v48_.v48);
     if (v34 != nullptr) {
       v35 = (__int64)v34;
       v36 = ui_LayoutAccessor_FindTextBox_alt1(v32, (__int64)"T_Help");
@@ -1138,7 +1138,7 @@ __int64 ProcUnitSelectMenu_Unknown102(__int64 a1)
       }
       if (*(_DWORD*)(result + 32) != 0) {
         GameData_2262bfc = *(_BYTE*)(v3 + 83);
-        GameRoutine_1009aa0(a1, GameData_2262bfc);
+        anonymous_ProcObeliskClearStatusMenu_CreateBindClear(a1, GameData_2262bfc);
         return 9;
       }
       else {

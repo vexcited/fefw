@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1952360(__int64 result);
+__int64 game_facility_1952360(__int64 result);
 extern __int64 game_script_hub_g_frame_counter;
 float Cursor_734120(int, int, float, float, float, float);
 void SceneCharacterBehaviorBlank_Unknown4(__int64 a1);
@@ -52,7 +52,7 @@ void SceneCharacterBehaviorBlank_Unknown4(__int64 a1)
     }
     *(float*)(v1 + 48) = v11;
     if (v11 != v4) {
-      GameRoutine_1952360(v1);
+      game_facility_1952360(v1);
     }
   }
 }

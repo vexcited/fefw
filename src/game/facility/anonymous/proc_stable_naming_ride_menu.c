@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1862ec0(_QWORD, _QWORD);
-__int64 GameRoutine_19efcc0(_QWORD, _QWORD);
+__int64 GameHr_19efcc0(_QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -19,7 +19,7 @@ __int64 ProcStableNamingRideMenu_Unknown150_alt1(
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
-bool GameRoutine_19efcc0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_19efcc0");
+bool GameRoutine_19efcc0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19efcc0");
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

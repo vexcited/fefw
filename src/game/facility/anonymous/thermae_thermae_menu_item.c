@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_15e6c00(_QWORD);
-__int64 GameRoutine_16ed000(_QWORD*);
-__int64 GameRoutine_16ed430(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_16ed000(_QWORD*);
+__int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_94efe0(_QWORD, _QWORD);
 extern __int64 (*GameData_1faf7f8[])();
 extern __int64 GameData_212c6c0[2];
@@ -12,16 +12,16 @@ extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 ThermaeThermaeMenuItem_ACall(_QWORD* a1);
 __int64 ThermaeThermaeMenuItem_Unknown55(__int64 a1);
-__int64 GameRoutine_143de80(_QWORD);
-__int64 GameRoutine_145e440(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15e7650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
+__int64 GameHr_143de80(_QWORD);
+__int64 FacilityUnitList_145e440(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_15e7650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
 __int64 GameRoutine_1789cf0(_QWORD, _QWORD);
 __int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_94af40(_QWORD);
-__int64 GameRoutine_9db9e0(_QWORD, _QWORD);
+__int64 game_facility_94af40(_QWORD);
+__int64 GameHr_9db9e0(_QWORD, _QWORD);
 __int64 GameRoutine_f369a0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -50,13 +50,13 @@ __attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, __int64*,
 __int64 GameHr_16eb610(_QWORD*, unsigned int, const char*, __int64, __int64,
                        unsigned int, int);
 __int64 GameRoutine_9db9e0_alt1(unsigned int,
-                                unsigned int) __asm__("GameRoutine_9db9e0");
+                                unsigned int) __asm__("GameHr_9db9e0");
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ThermaeThermaeMenuItem_Unknown55_192ca20(__int64 result);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
                                             unsigned int);
@@ -123,7 +123,7 @@ __int64 ThermaeThermaeMenuItem_Unknown55(__int64 a1)
   } v13_;
   __int64 v15;
 
-  GameRoutine_16ed000(a1);
+  game_menu_16ed000(a1);
   v2 = v13_.v13;
   v13_.v13[0] = GameData_1faf7f8;
   v13_.v14 = v13_.v13;
@@ -175,7 +175,7 @@ __int64 ThermaeThermaeMenuItem_Unknown55(__int64 a1)
   LABEL_18:
     (*(void (**)(_QWORD*))(*v2 + v10))(v2);
   }
-  return GameRoutine_16ed430(a1, v11 & 1, 1);
+  return game_menu_16ed430(a1, v11 & 1, 1);
 }
 
 __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1)
@@ -234,14 +234,14 @@ __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1)
     v5 = "MID_ThermaeMenu_Thermae_Part3_Help";
   }
   v6 = 999999;
-  v7 = GameRoutine_16ee370(v20_.v20, v4, v5);
+  v7 = GameHr_16ee370(v20_.v20, v4, v5);
   v8 = *(__int64**)(*GameData_212cc58[0] + 64);
   v9 = *(__int64**)(*GameData_212cc58[0] + 72);
   while (v8 != v9) {
     v10 = *v8;
-    v7 = GameRoutine_9db9e0(21, *(unsigned __int16*)(*v8 + 68));
+    v7 = GameHr_9db9e0(21, *(unsigned __int16*)(*v8 + 68));
     if ((int)v7 < v6) {
-      v7 = GameRoutine_9db9e0(21, *(unsigned __int16*)(v10 + 68));
+      v7 = GameHr_9db9e0(21, *(unsigned __int16*)(v10 + 68));
       v6 = v7;
     }
     ++v8;
@@ -253,15 +253,15 @@ __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1)
   v20_.v21 = 0;
   v20_.v22 = v6;
   v20_.v23 = v11 < v6;
-  v12 = (unsigned int)GameRoutine_94af40(v7);
+  v12 = (unsigned int)game_facility_94af40(v7);
   v29_.v34 = nullptr;
-  GameRoutine_15e7650(v20_.v20, v12, v29_.v29);
+  game_facility_15e7650(v20_.v20, v12, v29_.v29);
   v35 = 0;
   v13 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
   v29_.v34 = v29_.v29;
   v29_.v29[0] = GameData_212ddf8[0] + 16;
   v29_.v29[1] = &v35;
-  GameRoutine_145e440(v13, v29_.v29, 2);
+  FacilityUnitList_145e440(v13, v29_.v29, 2);
   v14 = (__int64)v29_.v34;
   if (v29_.v34 == v29_.v29) {
     v15 = 32;
@@ -279,8 +279,8 @@ LABEL_20:
     v20_.v24 = v35;
     v20_.v25 = 2;
   }
-  v16 = (GameRoutine_94af40(v14) & 2) != 0;
-  v17 = GameRoutine_143de80(7);
+  v16 = (game_facility_94af40(v14) & 2) != 0;
+  v17 = GameHr_143de80(7);
   v20_.v27 = v16;
   v20_.v28 = 0;
   v20_.v26 = v17;
@@ -293,8 +293,8 @@ LABEL_20:
   v29_.v30 = 1;
   v29_.v31 = 10;
   v29_.v32 = v18;
-  GameRoutine_16ef210(v20_.v20, v29_.v29);
-  return GameRoutine_16ee520(v20_.v20);
+  GameHr_16ef210(v20_.v20, v29_.v29);
+  return GameHr_16ee520(v20_.v20);
 }
 
 _QWORD* ThermaeThermaeMenuItem_15e6c00(__int64 a1)
@@ -345,7 +345,7 @@ _QWORD* ThermaeThermaeMenuItem_15e6c00(__int64 a1)
   v4 = *(_QWORD*)(v2 + 1184);
   v5 = *(_QWORD*)(v2 + 1192) - v4;
   if (v5 >= 1) {
-    GameRoutine_1a0ba50(v4, 0, v5),
+    memset_plt(v4, 0, v5),
         v6 = COERCE_AS(__typeof__(v6),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }

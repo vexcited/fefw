@@ -4,11 +4,11 @@
 
 __attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(__int64);
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15760a0(_QWORD, _QWORD);
-__int64 GameRoutine_18b7c20(_QWORD);
-__int64 GameRoutine_18b8160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
+__int64 Util_15760a0(_QWORD, _QWORD);
+__int64 InfoTitle_18b7c20(_QWORD);
+__int64 InfoTitle_18b8160(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -20,7 +20,7 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20e21b8[3];
 __int64 ClassJobRecycleMenu_Unknown88(__int64 a1);
-__int64 GameRoutine_16dd280(_QWORD);
+__int64 BasicMenu_16dd280(_QWORD);
 __int64 game_gameui_anonymous_ProcGameUIFade_In(_QWORD, _QWORD, _QWORD, _QWORD,
                                                 _QWORD, _QWORD);
 extern __int64 GameData_2259540;
@@ -287,7 +287,7 @@ __int64 ClassJobRecycleMenu_Unknown88(__int64 a1)
           }
           goto LABEL_24;
         }
-        GameRoutine_18b7c20(v6);
+        InfoTitle_18b7c20(v6);
         v8 = v4[11];
         v7 = v4[12];
         if (v8 == 0) {
@@ -331,9 +331,9 @@ __int64 ClassJobRecycleMenu_Unknown88(__int64 a1)
         v18_.v36 = 8;
         v18_.v22 = -65529;
         v18_.v23 = -65528;
-        v12 = (char*)GameRoutine_a4dbe0(v13, v12, 0, &v18_.v18);
+        v12 = (char*)task_a4dbe0(v13, v12, 0, &v18_.v18);
       LABEL_22:
-        GameRoutine_18b8160(v6, v12, 0);
+        InfoTitle_18b8160(v6, v12, 0);
         v15 = v4[11];
         v14 = v4[12];
         v37 = 0;
@@ -343,10 +343,10 @@ __int64 ClassJobRecycleMenu_Unknown88(__int64 a1)
         v18_.v19 = &v38;
         v18_.v20 = v17;
         v18_.v21 = &v37;
-        GameRoutine_15760a0(&v18_.v18, 1);
-        GameRoutine_15760a0(&v18_.v18, 2);
+        Util_15760a0(&v18_.v18, 1);
+        Util_15760a0(&v18_.v18, 2);
         v16 = (*(__int64 (**)(_QWORD*))(*v4 + 24LL))(v4);
-        GameRoutine_1562060(v3, "T_Job", v16);
+        LayoutAccessor_1562060(v3, "T_Job", v16);
         result = ui_LayoutAccessor_FindAlignment(v3, "A_JobIcon");
         if (result != 0) {
           result = Alignment_56b600(result);
@@ -421,7 +421,7 @@ game_facility_ClassJobRecycleMenu_OnUnbindImpl_lambda0_Invoke(__int64 result)
   v1 = GameData_2259540;
   if (GameData_2259540 != 0) {
     v2 = *(_QWORD*)(result + 8);
-    v3 = GameRoutine_16dd280(v2);
+    v3 = BasicMenu_16dd280(v2);
     v4 = v3 - (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 224LL))(v2);
     v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 496LL))(v2);
     return game_gameui_anonymous_ProcGameUIFade_In(v1, v4, 0, v5, 1, v2);

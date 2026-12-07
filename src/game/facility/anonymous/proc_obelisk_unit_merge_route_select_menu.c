@@ -11,11 +11,11 @@ __attribute__((swiftcall)) void GameRoutine_158b3c0(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_158ca00(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_158cac0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16e6880(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a06060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
-__int64 GameRoutine_9d1500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9d3d10(_QWORD, _QWORD);
+__int64 GameHr_9d1500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_9d3d10(_QWORD, _QWORD);
 __int64 GameRoutine_9d3e90(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -42,13 +42,13 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_Unknown104(__int64 a1, char a2);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_Unknown106(__int64 a1, char a2);
 __int64 Alignment_56b600(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                          _QWORD);
-__int64 GameRoutine_156c5d0(__int64, __int64, char);
+__int64 game_156c5d0(__int64, __int64, char);
 __int64 GameRoutine_1589ce0(__int64 result, __int64, __int64, char, char,
                             unsigned int);
-__int64 GameRoutine_158b720(__int64, _QWORD*, _QWORD*);
-__int64 GameRoutine_6c2b50(_QWORD);
-__int64 GameRoutine_6c3980(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_158b720(__int64, _QWORD*, _QWORD*);
+__int64 GameHr_6c2b50(_QWORD);
+__int64 GameHr_6c3980(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158ab40(__int64*, __int64, __int64,
                                                     unsigned int);
@@ -88,7 +88,7 @@ game_facility_anonymous_ProcObeliskUnitMergeRouteSelectMenu_confirm_dialog_closu
     __int64 a1, __int64* a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_157a1e0(__int64*, unsigned int*, __int64, __int64, __int64,
+__int64 game_gameui_157a1e0(__int64*, unsigned int*, __int64, __int64, __int64,
                             __int64, __int64);
 __int64 GameRoutine_6e3b50_alt1(__int64 result,
                                 _QWORD*) __asm__("GameRoutine_6e3b50");
@@ -110,10 +110,10 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_9d3c00(__int64 a1);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 Manager_a51e10(__int64, unsigned int, unsigned int, int);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern char** msg_MessageManager_empty_text__ptr;
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 __int64 ProcObeliskUnitMergeRouteSelectMenu_9d3e90(__int64 a1);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
 __attribute__((swiftcall)) void
@@ -129,11 +129,11 @@ __attribute__((swiftcall)) void
 game_gameui_Util_GetNewSkillList(PSEUDO_X8, __int64 result, __int64, __int64);
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_1384630(__int64, __int64, __int64);
-__int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameRoutine_6c2b50");
+__int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameHr_6c2b50");
 __int64 GameRoutine_6c3980_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_6c3980");
+                                __int64) __asm__("GameHr_6c3980");
 __int64 GameRoutine_9d1500_alt1(__int64, __int64, const char*, __int64, __int64,
-                                __int64) __asm__("GameRoutine_9d1500");
+                                __int64) __asm__("GameHr_9d1500");
 __int64 PageTab_16e6880(__int64, int, int, int);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158c0d0_alt1(__int64) __asm__(
     "ProcObeliskUnitMergeRouteSelectMenu_158c0d0");
@@ -170,7 +170,7 @@ GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GameRoutine_157a1e0_alt1(__int64*, unsigned int*, unsigned __int8, char,
-                              char, char, char) __asm__("GameRoutine_157a1e0");
+                              char, char, char) __asm__("game_gameui_157a1e0");
 
 __int64 ProcObeliskUnitMergeRouteSelectMenu_Unknown84(__int64 a1)
 {
@@ -1679,12 +1679,12 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_158c0d0(__int64* a1)
         v9_.v24 = 8;
         v9_.v10 = -65529;
         v9_.v11 = -65528;
-        v6 = GameRoutine_a4dbe0(v5, "MID_Sys_SkillLv", 0, v9_.v9);
+        v6 = task_a4dbe0(v5, "MID_Sys_SkillLv", 0, v9_.v9);
         if (v6 != 0) {
           v7 = v6;
           v8 = ui_LayoutAccessor_FindTextBox(v3, "T_Title");
           if (v8 != 0) {
-            GameRoutine_156c5d0(v8, v7, 0);
+            game_156c5d0(v8, v7, 0);
           }
         }
         ui_LayoutAccessor_SetPaneVisible(v3, "L_PageTab", 0);
@@ -2597,11 +2597,11 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_158cac0(_QWORD* a1, _QWORD* a2,
   v10[0] = v7;
   v10[1] = v8;
   if (v8 == 0) {
-    return GameRoutine_158b720((__int64)v10, a2, a3);
+    return game_gameui_158b720((__int64)v10, a2, a3);
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v8 + 16), 1u,
                             memory_order_relaxed);
-  GameRoutine_158b720((__int64)v10, a2, a3);
+  game_gameui_158b720((__int64)v10, a2, a3);
   return std___1___shared_weak_count___release_weak(v8);
 }
 

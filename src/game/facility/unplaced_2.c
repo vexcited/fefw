@@ -4,9 +4,9 @@
 
 __int64 FacilityUnitList_145d160(_QWORD, _QWORD);
 __int64 FacilityUnitList_145d420(_QWORD, _QWORD);
-__int64 GameRoutine_145c3e0(void);
-__int64 GameRoutine_1464a50(_QWORD);
-__int64 GameRoutine_19537e0(_QWORD, _QWORD);
+__int64 GameHr_145c3e0(void);
+__int64 GameHr_1464a50(_QWORD);
+__int64 game_facility_19537e0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_809dc0(_QWORD, _QWORD, float);
@@ -37,7 +37,7 @@ __attribute__((swiftcall)) void game_facility_1953090(PSEUDO_X8 x8_, _QWORD* a1,
 void game_facility_1958220(__int64 a1);
 __int64 game_facility_195a410(void (***a1)(_QWORD));
 __int64 GameRoutine_19537e0_alt1(__int64,
-                                 __int64*) __asm__("GameRoutine_19537e0");
+                                 __int64*) __asm__("game_facility_19537e0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -335,7 +335,7 @@ __int64 game_facility_195a410(void (***a1)(_QWORD))
     v5[5] = -1;
     *v5 = (__int64)(v7 + 2);
     v5[1] = -1;
-    GameRoutine_145c3e0();
+    GameHr_145c3e0();
     v8 = *v6;
     *v2 = (__int64)v6;
     (*(void (**)(__int64*))(v8 + 16))(v6);
@@ -349,7 +349,7 @@ __int64 game_facility_195a410(void (***a1)(_QWORD))
   *(_QWORD*)(v3 + 20) = -1;
   *(_QWORD*)(v3 + 28) = -1;
   *(_QWORD*)(v3 + 36) = -1;
-  GameRoutine_1464a50(
+  GameHr_1464a50(
       *(_QWORD*)((char*)((__int128*)0x10LL) + (_QWORD)GameData_212c628));
   v12_.v13 = 0;
   v9 = *(_QWORD*)game_UnitListSet_instance_;

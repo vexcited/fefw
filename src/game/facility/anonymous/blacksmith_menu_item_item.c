@@ -2,19 +2,19 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1875d20(__int64, __int64, int, _QWORD*);
-__int64 GameRoutine_187ca80(_QWORD);
+__int64 GameHr_1875d20(__int64, __int64, int, _QWORD*);
+__int64 game_facility_BlacksmithMenuUtil_CanRefine(_QWORD);
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 __int64 BlacksmithMenuItem_Item_Unknown25(__int64 a1);
 __int64 BlacksmithMenuItem_Item_Unknown58(__int64 a1);
 __int64 BlacksmithMenuItem_Item_Unknown70(__int64 a1);
-__int64 GameRoutine_120d940(_QWORD, _QWORD);
+__int64 GameHr_120d940(_QWORD, _QWORD);
 __int64
 game_facility_anonymous_BlacksmithMenuItem_Item_CanRefine_closure_Invoke(
     __int64 a1, unsigned int* a2);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_157ada0(__int64*, __int64, unsigned __int16*, char);
-__int64 GameRoutine_157ac20(__int64*, __int64, char, char);
+__int64 GameHr_157ac20(__int64*, __int64, char, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Util_1581060(__int64*, __int64, unsigned __int16*, char,
                      unsigned __int8);
@@ -30,7 +30,7 @@ __int64 BlacksmithMenuItem_Item_Unknown25(__int64 a1)
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1) & 1) == 0) {
     return 1;
   }
-  GameRoutine_1875d20(*(_QWORD*)(a1 + 8), *(_QWORD*)(a1 + 112),
+  GameHr_1875d20(*(_QWORD*)(a1 + 8), *(_QWORD*)(a1 + 112),
                       *(_DWORD*)(a1 + 40), (_QWORD*)(a1 + 96));
   return 9;
 }
@@ -160,7 +160,7 @@ LABEL_11:
 LABEL_16:
   v16 = *(_BYTE*)((*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1) + 3);
   v17 = (*(__int64 (**)(_QWORD*))(*a1 + 464LL))(a1);
-  GameRoutine_157ac20(v15, (__int64)"IconEquip", v16 & 1, v17 & 1);
+  GameHr_157ac20(v15, (__int64)"IconEquip", v16 & 1, v17 & 1);
   v18 = *a1;
   v41 = 0;
   v19 = (unsigned __int16*)(*(__int64 (**)(_QWORD*))(v18 + 560))(a1);
@@ -250,7 +250,7 @@ __int64 BlacksmithMenuItem_Item_Unknown58(__int64 a1)
   __int64 v1;
 
   v1 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 560LL))(a1);
-  return GameRoutine_187ca80(v1);
+  return game_facility_BlacksmithMenuUtil_CanRefine(v1);
 }
 
 __int64 BlacksmithMenuItem_Item_Unknown70(__int64 a1)
@@ -285,7 +285,7 @@ game_facility_anonymous_BlacksmithMenuItem_Item_CanRefine_closure_Invoke(
   v3 = *a2;
   v4 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 560LL))(
       *(_QWORD*)(a1 + 8));
-  result = GameRoutine_120d940(v4, v3);
+  result = GameHr_120d940(v4, v3);
   if ((result & 1) != 0) {
     ++**(_DWORD**)(a1 + 16);
   }

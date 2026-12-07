@@ -34,7 +34,7 @@ __int64 ProcDivinePerformance_Destructor(__int64* a1);
 __int64 ProcDivinePerformance_DeletingDestructor_alt1(__int64* a1) __asm__(
     "ProcDivinePerformance_DeletingDestructor");
 __attribute__((swiftcall)) void
-GameRoutine_1950740(__attribute__((swift_indirect_result)) void*, _QWORD*,
+game_facility_1950740(__attribute__((swift_indirect_result)) void*, _QWORD*,
                     __int64, unsigned int);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -689,7 +689,7 @@ void game_facility_anonymous_ProcDivinePerformance_StartPerformance_closure_Invo
   v2_.v2 = 26;
   *(_QWORD*)v2_.v3 = 0xE75F8481E3A08DE5LL;
   *(_QWORD*)&v2_.v3[5] = 0x8AB8E4A49BE75F84LL;
-  GameRoutine_1950740((void*)(v10_), (_QWORD*)&v6_.v6, (__int64)&v2_.v2, 1u);
+  game_facility_1950740((void*)(v10_), (_QWORD*)&v6_.v6, (__int64)&v2_.v2, 1u);
   v0 = v10_[1];
   if (v10_[1] != 0 && atomic_fetch_add((atomic_ullong* volatile)(v10_[1] + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {

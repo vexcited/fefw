@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_667ea0(_QWORD, _QWORD);
+__int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
-__int64 GameRoutine_9c0680(_QWORD*);
+__int64 GameHr_9c0680(_QWORD*);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -32,7 +32,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, __int64);
 __int64 GameRoutine_71fb20(__int64*);
 __int64 ItemShopSelectMenu_1874060(__int64);
 __int64 LayoutAccessor_1572ac0(__int64*, __int64, unsigned int, unsigned int);
-bool GameRoutine_19ef8e0(_QWORD*, _QWORD*);
+bool GameHr_19ef8e0(_QWORD*, _QWORD*);
 extern __int64* GameData_212cd68[26];
 extern __int64 GameData_212cf90[3];
 extern __int64 game_GameModeData_instance_;
@@ -43,10 +43,10 @@ bool ProcObeliskDepositoryTransporterMenu_Unknown153(__int64 a1, __int64 a2,
                                                      __int64 a3);
 __int64 ProcObeliskDepositoryTransporterMenu_9c5c90_alt1(__int64 a1) __asm__(
     "ProcObeliskDepositoryTransporterMenu_9c5c90");
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_157d1a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 game_gameui_157d1a0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0_alt1(_QWORD,
                                     _QWORD) __asm__("LayoutAccessor_155fbe0");
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -179,10 +179,10 @@ __int64 ProcObeliskDepositoryTransporterMenu_Unknown109(_QWORD* a1)
   } v6_;
   const char* v8;
 
-  v2 = GameRoutine_9c0680(a1 + 136);
+  v2 = GameHr_9c0680(a1 + 136);
   if (v2 == 2) {
     v8 = "MID_Shop_FullItem_Transport_Message";
-    v4 = GameRoutine_667ea0(a1, &v8);
+    v4 = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v8);
     if (v4 != 0) {
       v6_.v7 = nullptr;
       GameRoutine_6680e0(v6_.v6, v4 + 1248);
@@ -389,12 +389,12 @@ __int64 ProcObeliskDepositoryTransporterMenu_Unknown141(__int64 a1)
   v43_.v43[0] = GameData_212e348 + 2;
   v43_.v43[1] = 0xFFFF0001FFFF0000LL;
   v43_.v60 = 8;
-  v12 = GameRoutine_a4dbe0(v10, "MID_DepositoryMenu_TotalNum", 0, v43_.v43);
+  v12 = task_a4dbe0(v10, "MID_DepositoryMenu_TotalNum", 0, v43_.v43);
   if (v12 != 0) {
     v13 = v12;
     v14 = ui_LayoutAccessor_FindTextBox(a1 + 848, "T_NumTitle");
     if (v14 != 0) {
-      GameRoutine_156c5d0(v14, v13, 0);
+      game_156c5d0(v14, v13, 0);
     }
   }
   v15 = *v9;
@@ -417,12 +417,12 @@ __int64 ProcObeliskDepositoryTransporterMenu_Unknown141(__int64 a1)
   v43_.v60 = 8;
   v43_.v46 = -65529;
   v43_.v47 = -65528;
-  v16 = GameRoutine_a4dbe0(v15, "MID_DepositoryMenu_TotalPrice", 0, v43_.v43);
+  v16 = task_a4dbe0(v15, "MID_DepositoryMenu_TotalPrice", 0, v43_.v43);
   if (v16 != 0) {
     v17 = v16;
     v18 = ui_LayoutAccessor_FindTextBox(a1 + 848, "T_CostTitle");
     if (v18 != 0) {
-      GameRoutine_156c5d0(v18, v17, 0);
+      game_156c5d0(v18, v17, 0);
     }
   }
   v19 = LayoutAccessor_155fbe0_alt1(a1 + 848, "L_CostGold");
@@ -466,7 +466,7 @@ __int64 ProcObeliskDepositoryTransporterMenu_Unknown141(__int64 a1)
       ++v20;
     } while (v20 != v21);
   }
-  GameRoutine_157d1a0(v22, "T_Num", v23);
+  game_gameui_157d1a0(v22, "T_Num", v23);
   v31 = ui_LayoutAccessor_FindPane(v22, "Icon");
   if (v31 != 0) {
     v32 = __dynamic_cast(v31, GameData_212d670[0], GameData_212d678[0], 0);
@@ -501,7 +501,7 @@ __int64 ProcObeliskDepositoryTransporterMenu_Unknown141(__int64 a1)
   if (result != 0) {
     result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
     if (result != 0) {
-      return GameRoutine_156c910(result, "%d", 1, v38);
+      return game_156c910(result, "%d", 1, v38);
     }
   }
   return result;
@@ -586,7 +586,7 @@ bool ProcObeliskDepositoryTransporterMenu_Unknown153(__int64 a1, __int64 a2,
   v16_.v17 = 0;
   v16_.v18 = v13;
   v16_.v19 = v14;
-  return GameRoutine_19ef8e0(v20_.v20, v16_.v16);
+  return GameHr_19ef8e0(v20_.v20, v16_.v16);
 }
 
 void ProcObeliskDepositoryTransporterMenu_Unknown163(__int64 a1, __int64* a2)

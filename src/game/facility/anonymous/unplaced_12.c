@@ -9,9 +9,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 BlnPopup_19f25b0(__int64*);
 __int64 BlnPopup_19f2680(__int64);
-__int64 GameRoutine_174dbb0(__int64, int);
-__int64 GameRoutine_1842180(__int64, int);
-__int64 GameRoutine_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
+__int64 GameHr_174dbb0(__int64, int);
+__int64 GameHr_1842180(__int64, int);
+__int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(__int64 result);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -98,7 +98,7 @@ __int64 game_facility_anonymous_16c0c20(__int64 a1)
   } f_;
 
   v1 = *(_QWORD*)(a1 + 160);
-  GameRoutine_174dbb0(v1 + 224, 1);
+  GameHr_174dbb0(v1 + 224, 1);
   v3 = (unsigned __int64)(GameData_21d9990 - GameData_21d9988) >> 2;
   if ((int)v3 < 1) {
     v5 = 0;
@@ -202,7 +202,7 @@ LABEL_16:
   if (v23 != 0) {
     v23 = __dynamic_cast(v23, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  GameRoutine_1842180(v23, v5);
+  GameHr_1842180(v23, v5);
   snd_Fade_Fade_10c830((__int64)&f_.v48, 0x0.0p+0f);
   snd_play_ff2d0((void*)x8_handle_, (__int64)"SE_SYS_FriendShipLevel_Up",
                  (__int64)"SE_SYS_FriendShipLevel_Up", (__int64)&f_.v48, 0,
@@ -227,7 +227,7 @@ LABEL_16:
   }
   f_.v49 = (__int64)v24;
   f_.v48 = game_HashString((__int64)v24);
-  GameRoutine_9b11a0(&GameData_21f61c0, (unsigned __int64*)&f_.v48, 1u);
+  GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&f_.v48, 1u);
 LABEL_53:
   if (*(_QWORD*)(v1 + 168) != 0) {
     v25 = *(__int64**)(v1 + 168);

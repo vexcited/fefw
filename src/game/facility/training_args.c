@@ -14,8 +14,8 @@ __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f650(PSEUDO_X8, __int64*, _QWORD*, __int64);
 __int64* Registration_a4da40(__int64, __int64);
 __int64 FacilityDialogueFile_196eb20(__int64, __int64*, __int64);
-__int64 GameRoutine_196e120(_QWORD, _QWORD);
-__int64 GameRoutine_682bc0(_QWORD, _QWORD);
+__int64 game_196e120(_QWORD, _QWORD);
+__int64 GameHr_682bc0(_QWORD, _QWORD);
 __int64 Manager_a51640(__int64, __int64, _DWORD*);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_Unit_GetJob(_QWORD);
@@ -51,7 +51,7 @@ __int64
 game_VariableManager_SetFlag_alt1(__int64 result,
                                   int) __asm__("game_VariableManager_SetFlag");
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
-                                         __int64) __asm__("GameRoutine_682bc0");
+                                         __int64) __asm__("GameHr_682bc0");
 void SceneTalk_1497180_alt1(unsigned __int8*, __int64, unsigned __int64,
                             __int64, __int64, unsigned __int64,
                             int) __asm__("SceneTalk_1497180");
@@ -552,7 +552,7 @@ __attribute__((swiftcall)) void TrainingArgs_Unknown3(PSEUDO_X8 x8_,
     goto LABEL_4;
   }
   v5 = result;
-  result = GameRoutine_196e120(a2, a3);
+  result = game_196e120(a2, a3);
   v6 = *(_QWORD**)(v5 + 16);
   if (*(_QWORD*)(*v6 + 392LL) == result) {
     v7 = 0;
@@ -588,7 +588,7 @@ __attribute__((swiftcall)) void TrainingArgs_Destructor(PSEUDO_X8 x8_,
     goto LABEL_4;
   }
   v5 = result;
-  result = GameRoutine_196e120(a2, a3);
+  result = game_196e120(a2, a3);
   v6 = *(_QWORD**)(v5 + 8);
   if (*(_QWORD*)(*v6 + 392LL) == result) {
     v7 = 0;

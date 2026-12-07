@@ -6,13 +6,13 @@
 extern __int64 (*GameData_210fe18[])();
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 GameRoutine_18d3900(__int64);
-__int64 GameRoutine_18d3a00(__int64);
+__int64 save_18d3a00(__int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_YieldThread(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-bool GameRoutine_185a200(unsigned int, unsigned int);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+bool game_185a200(unsigned int, unsigned int);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64 (**game_anonymous_MountBind_vtable_ptr)();
 extern __int64 (*game_facility_ObeliskHeroRetryMenuItem_vtable[])();
@@ -23,8 +23,8 @@ extern __int64 GameData_2265e90;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern int GameData_21668e0;
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_1662dc0(__int64);
+void game_156c5d0(__int64, __int64, char);
+void game_facility_ObeliskHeroMenu_UpdatePage(__int64);
 __int64 ProcObeliskHero3Menu_Unknown128_alt1(__int64 a1) __asm__(
     "ProcObeliskHero3Menu_Unknown128");
 __int64 ProcObeliskHero3Menu_Unknown143(__int64 a1);
@@ -121,7 +121,7 @@ void ProcObeliskHero3Menu_Unknown128(__int64 a1)
                            (_QWORD)game_anonymous_MountBind_vtable_ptr))(
         (__int64)&game_anonymous_MountBind_vtable_ptr);
     v16 = (_QWORD*)GameData_2265e90;
-    GameRoutine_18d3a00(*(_QWORD*)GameData_2265e90);
+    save_18d3a00(*(_QWORD*)GameData_2265e90);
     v17 = (unsigned int*)(*v16 + 804LL);
     v18 = atomic_load(v17);
     if (v18 != 0) {
@@ -143,7 +143,7 @@ __int64 ProcObeliskHero3Menu_Unknown143(__int64 a1)
   msg_TagSelector tag_;
 
   msg_TagSelector_Construct(&tag_, GameData_210fe18);
-  GameRoutine_1662dc0(a1);
+  game_facility_ObeliskHeroMenu_UpdatePage(a1);
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v2 = game_util_Format("MID_Obelisk_3ISM_c0%d_Digest",
@@ -152,16 +152,16 @@ __int64 ProcObeliskHero3Menu_Unknown143(__int64 a1)
   else {
     v2 = "MID_Obelisk_3ISM_c01_Digest";
   }
-  v3 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v2, 0, &tag_);
+  v3 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], v2, 0, &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848),
                                        (__int64)"T_StoryInfo");
     if (v5 != 0) {
-      GameRoutine_156c5d0(v5, v4, 0);
+      game_156c5d0(v5, v4, 0);
     }
   }
-  if (GameRoutine_185a200(*(unsigned __int8*)(a1 + 1064), 3u)) {
+  if (game_185a200(*(unsigned __int8*)(a1 + 1064), 3u)) {
     v6 = "StoryOff";
   }
   else {

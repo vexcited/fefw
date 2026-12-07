@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_187c960(__int64 result, __int64, unsigned __int16*);
-__int64 GameRoutine_2b0(_QWORD);
+__int64 game_facility_187c960(__int64 result, __int64, unsigned __int16*);
+__int64 GameHr_2b0(_QWORD);
 __int64 GameRoutine_6ed500();
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -28,7 +28,7 @@ unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result,
 __int64 game_facility_BlacksmithMenuUtil_EachItem_lambda0_Invoke(__int64 a1,
                                                                  int* a2);
 __int64 GameRoutine_2b0_alt1(__int64, __int64,
-                             __int64) __asm__("GameRoutine_2b0");
+                             __int64) __asm__("GameHr_2b0");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -238,7 +238,7 @@ unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result,
 __int64 game_facility_BlacksmithMenuUtil_EachItem_lambda0_Invoke(__int64 a1,
                                                                  int* a2)
 {
-  return GameRoutine_187c960(
+  return game_facility_187c960(
       *(_QWORD*)(a1 + 8), *a2,
       (unsigned __int16*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)
                                                     game_TransporterConst_List_instance__ptr

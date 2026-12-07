@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_16eacc0(_QWORD*);
 __int64 game_menu_GameMenuItem_PlayIdleAnimation(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -30,7 +30,7 @@ __int64 TalkMenuItem_PlayIdleAnimation(__int64 a1)
         if (atomic_fetch_add(v5, 0xFFFFFFFFFFFFFFFFLL) != 0) {
           if (v6 != nullptr) {
           LABEL_7:
-            GameRoutine_1562680(v6, "Wait", 1.0);
+            GameHr_1562680(v6, "Wait", 1.0);
             return GameRoutine_16eacc0((_QWORD*)a1);
           }
         }

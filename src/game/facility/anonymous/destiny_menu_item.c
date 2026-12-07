@@ -3,16 +3,16 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
 __int64
 DestinyMenuItem_Unknown73_alt1(__int64 a1) __asm__("DestinyMenuItem_Unknown73");
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520_alt1(__int64) __asm__("GameRoutine_16ee520");
-void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_16ef210");
+void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
+void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameHr_16ef210");
 void DestinyMenuItem_Unknown73(__int64 a1);
 
 void DestinyMenuItem_Unknown73(__int64 a1)

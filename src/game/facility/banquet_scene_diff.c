@@ -6,11 +6,11 @@ extern __int64 GameData_22445e8;
 extern __int64 GameData_22445f8;
 extern __int64 GameData_2244608;
 __int64 BanquetSceneDiff_Unknown4(__int64 a1);
-__int64 GameRoutine_149efe0(_QWORD, _QWORD);
+__int64 game_149efe0(_QWORD, _QWORD);
 extern __int64 GameData_226bb60;
 extern __int64 game_ProcGameSkipView_instance_;
 __int64 game_facility_BanquetSceneDiff_StartCameraWork_lambda0_Invoke();
-_QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
+_QWORD* DiningSceneDiff_1413d00(float*, unsigned __int8*, __int64, __int64**,
                             __int64*);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void
@@ -18,10 +18,10 @@ SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
                                                       _QWORD);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14127e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_14127e0(_QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneCameraWorkUpdater_14559c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 SceneCharacter_1401690(_QWORD, _QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
@@ -82,7 +82,7 @@ __int64* game_facility_BanquetSceneDiff_StartCameraWork_alt1(
     __int64* result) __asm__("game_facility_BanquetSceneDiff_StartCameraWork");
 __int64
 GameRoutine_14127e0_alt1(__int64,
-                         unsigned __int8*) __asm__("GameRoutine_14127e0");
+                         unsigned __int8*) __asm__("GameHr_14127e0");
 __int64 SceneManager_138e5e0_alt1(__int64, int) __asm__("SceneManager_138e5e0");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
@@ -109,10 +109,10 @@ __int64 SceneManager_138c000_alt1(_QWORD*, __int64*, __int64,
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 bool GameRoutine_1389160_alt1(__int64, __int64,
-                              __int64) __asm__("GameRoutine_1389160");
+                              __int64) __asm__("GameHr_1389160");
 extern __int64 (*BanquetSceneDiff_142c160_ptr)();
 void GameHr_138a920(__int64, __int64);
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void game_facility_BanquetSceneDiff_Initialize_lambda0_Invoke(__int64 a1);
 void game_facility_BanquetSceneDiff_StartCameraWork(__int64 a1);
 __int64 SceneCharacterLookAt_1400060(__int64, float32x4_t*);
@@ -392,7 +392,7 @@ LABEL_61:
   v42_.v43 = a1;
   v48 = &v42_.v42;
   v49 = &v46_.v46;
-  GameRoutine_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
+  DiningSceneDiff_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
                       (__int64)std___1_piecewise_construct_ptr, (__int64**)&v49,
                       (__int64*)&v48),
       result =
@@ -425,7 +425,7 @@ LABEL_61:
   v42_.v43 = a1;
   v48 = &v42_.v42;
   v49 = &v46_.v46;
-  GameRoutine_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
+  DiningSceneDiff_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
                       (__int64)std___1_piecewise_construct_ptr, (__int64**)&v49,
                       (__int64*)&v48),
       result =
@@ -466,7 +466,7 @@ LABEL_61:
   v42_.v43 = a1;
   v48 = &v42_.v42;
   v49 = &v46_.v46;
-  GameRoutine_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
+  DiningSceneDiff_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
                       (__int64)std___1_piecewise_construct_ptr, (__int64**)&v49,
                       (__int64*)&v48),
       result =
@@ -505,7 +505,7 @@ LABEL_61:
   v42_.v43 = a1;
   v48 = &v42_.v42;
   v49 = &v46_.v46;
-  GameRoutine_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
+  DiningSceneDiff_1413d00((float*)(a1 + 56), (unsigned __int8*)&v46_.v46,
                       (__int64)std___1_piecewise_construct_ptr, (__int64**)&v49,
                       (__int64*)&v48),
       result =
@@ -584,7 +584,7 @@ __attribute__((swiftcall)) void BanquetSceneDiff_142bfb0(PSEUDO_X8 x8_,
     v10 = v9 >> 1;
   }
   if (v10 != 0) {
-    GameRoutine_1a09ce0(a2, &GameData_1ac690d, 1);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, &GameData_1ac690d, 1);
     if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
       v11 = *(_QWORD*)(a1 + 48);
     }
@@ -593,7 +593,7 @@ __attribute__((swiftcall)) void BanquetSceneDiff_142bfb0(PSEUDO_X8 x8_,
     }
     v12 = strlen(v11);
     {
-      GameRoutine_1a09ce0(a2, v11, v12);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, v11, v12);
       return;
     }
   }
@@ -1438,7 +1438,7 @@ __int64 game_facility_BanquetSceneDiff_StartCameraWork_lambda0_Invoke()
              ? (v2 = 2)
              : (v2 = 3),
          (v2 & v1) != 0)) {
-      result = GameRoutine_149efe0(GameData_226bb60, GameData_226bb60 + 184);
+      result = game_149efe0(GameData_226bb60, GameData_226bb60 + 184);
       *(_BYTE*)(v0 + 232) = 1;
     }
   }

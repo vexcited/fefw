@@ -6,10 +6,10 @@ __int64* game_149e9e0(unsigned __int8);
 __int64* game_821090(int);
 __int64 Dir_70df40(__int16*, __int16*);
 __int64 FacilityUnitList_145e440(__int64 result, __int64, char);
-__int64 GameRoutine_143d0a0(__int64, __int16*);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
-__int64 GameRoutine_86b4e0(__int64*);
-__int64 GameRoutine_94a700(__int16*);
+__int64 GameHr_143d0a0(__int64, __int16*);
+__int64 GameHr_2b0(__int64, __int64, __int64);
+__int64 GameHr_86b4e0(__int64*);
+__int64 GameHr_94a700(__int16*);
 __int64 GameVariable_828dc0(__int64, unsigned __int64*, int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
@@ -53,7 +53,7 @@ __int64 game_facility_94a820();
 __int64 game_facility_94bf40();
 __int64 game_facility_1410d30();
 extern _UNKNOWN* GameData_1f50948;
-__int64 GameRoutine_1410770();
+__int64 GameHr_1410770();
 
 __int64 game_facility_94a540()
 {
@@ -140,7 +140,7 @@ __int64 game_facility_94a540()
         v13 = (__int16*)v0;
       }
       v14 = (double)*(unsigned __int64*)&v7;
-      v15 = GameRoutine_94a700(v13);
+      v15 = GameHr_94a700(v13);
       v16 = (double)v15 / -0x1.9000000000000p+6 + 0x1.0000000000000p+0;
       if (v16 <= 0x1.0000000000000p+0) {
         v17 = (double)v15 / -0x1.9000000000000p+6 + 0x1.0000000000000p+0;
@@ -385,7 +385,7 @@ LABEL_50:
   else {
     v27 = (__int16*)game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  if ((GameRoutine_143d0a0((__int64)&GameData_1aa850c, v27) & 1) != 0) {
+  if ((GameHr_143d0a0((__int64)&GameData_1aa850c, v27) & 1) != 0) {
     return v8;
   }
   else {
@@ -481,7 +481,7 @@ LABEL_7:
             *(_WORD*)(v6 + 16) = v11 + v5 % 60;
             Dir_70d7a0(v8);
             *(_DWORD*)(v6 + 44) = 0;
-            return GameRoutine_86b4e0(&v13_.v13);
+            return GameHr_86b4e0(&v13_.v13);
           }
         }
       }
@@ -507,7 +507,7 @@ __int64 game_facility_1410d30()
   GameData_2242748 = 0xB8B8E59A80E90CLL;
   GameData_2242768 = GameData_2242104;
   GameData_2242774 = WORD2(GameData_224210c);
-  return GameRoutine_2b0((__int64)GameRoutine_1410770,
+  return GameHr_2b0((__int64)GameHr_1410770,
                          (__int64)&GameData_2242748,
                          (__int64)&GameData_1f50948);
 }

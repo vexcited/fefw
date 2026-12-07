@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16497b0(__int64, __int64);
-__int64 GameRoutine_812170(_QWORD);
-__int64 GameRoutine_f8a870(_QWORD, _QWORD);
+__int64 game_menu_16497b0(__int64, __int64);
+__int64 GameHr_812170(_QWORD);
+__int64 game_hub_f8a870(_QWORD, _QWORD);
 extern __int64 GameData_212efc0;
 __int64 game_facility_ObeliskHeroStartMenuItem_ACall_lambda1_Invoke(__int64 a1);
 __int64
@@ -28,7 +28,7 @@ extern char* GameData_1fa6240;
 __int64 ObeliskHeroStartMenuItem_1663bb0(__int64 a1);
 __int64 game_facility_ObeliskHeroStartMenuItem_ACall(__int64 a1);
 __int64 GameRoutine_f8a870_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_f8a870");
+                                __int64*) __asm__("game_hub_f8a870");
 bool game_879ce0_alt1(__int64, __int64*, __int64) __asm__("game_879ce0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 _QWORD* ScoutBaseProc_f6c060(__int64, const char**, const char*, __int64,
@@ -270,8 +270,8 @@ __int64 game_facility_ObeliskHeroStartMenuItem_ACall_lambda1_Invoke(__int64 a1)
     if (result != 0) {
       v3 = result;
       v4 = (*(__int64 (**)(__int64))(*(_QWORD*)v1 + 576LL))(v1);
-      GameRoutine_16497b0(v3, v4);
-      return GameRoutine_812170("V_PTV_Fot_Preview");
+      game_menu_16497b0(v3, v4);
+      return GameHr_812170("V_PTV_Fot_Preview");
     }
   }
   return result;

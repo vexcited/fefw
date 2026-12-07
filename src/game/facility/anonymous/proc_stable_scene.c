@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14877f0(_QWORD, _QWORD);
+__int64 GameHr_14877f0(_QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
@@ -30,8 +30,8 @@ __int64 ProcStableScene_Destructor_1955bd0_alt1(__int64 a1) __asm__(
     "ProcStableScene_Destructor_1955bd0");
 __int64 ProcStableScene_DeletingDestructor_1955d80_alt1(__int64 a1) __asm__(
     "ProcStableScene_DeletingDestructor_1955d80");
-__int64 GameRoutine_112e1e0(__int64, __int64);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_112e1e0(__int64, __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -112,7 +112,7 @@ unsigned __int64 ProcStableScene_19550a0(__int64 a1)
               LABEL_26:
                 v13 = v10[3];
                 if (v13 != 0) {
-                  return GameRoutine_112e1e0(a1, *(_QWORD*)(v13 + 32));
+                  return llvm_libcxx_21_libcxx_include___vector_112e1e0(a1, *(_QWORD*)(v13 + 32));
                 }
                 return result;
               }
@@ -187,7 +187,7 @@ __attribute__((swiftcall)) void ProcStableScene_1955550(PSEUDO_X8 x8_,
     v10 = v9 >> 1;
   }
   if (v10 != 0) {
-    GameRoutine_1a09ce0(a2, &GameData_1ac690d, 1);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, &GameData_1ac690d, 1);
     if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
       v11 = *(_QWORD*)(a1 + 48);
     }
@@ -196,7 +196,7 @@ __attribute__((swiftcall)) void ProcStableScene_1955550(PSEUDO_X8 x8_,
     }
     v12 = strlen(v11);
     {
-      GameRoutine_1a09ce0(a2, v11, v12);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a2, v11, v12);
       return;
     }
   }
@@ -410,7 +410,7 @@ __int64 ProcStableScene_StartFade()
               v6 = (_QWORD*)*v6;
               v8 = 0;
               if (v6 == nullptr) {
-                return GameRoutine_14877f0(v8, 0x13F000000LL);
+                return GameHr_14877f0(v8, 0x13F000000LL);
               }
             }
           }
@@ -420,7 +420,7 @@ __int64 ProcStableScene_StartFade()
               if (v6[2] == v0) {
               LABEL_27:
                 v8 = v6[3];
-                return GameRoutine_14877f0(v8, 0x13F000000LL);
+                return GameHr_14877f0(v8, 0x13F000000LL);
               }
             }
             else {
@@ -440,7 +440,7 @@ __int64 ProcStableScene_StartFade()
 
 LABEL_25:
   v8 = 0;
-  return GameRoutine_14877f0(v8, 0x13F000000LL);
+  return GameHr_14877f0(v8, 0x13F000000LL);
 }
 
 void ProcStableScene_Destructor_1955bd0(__int64 a1)

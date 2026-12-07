@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1700e60(__int64, __int64, char, __int64);
+__int64 game_facility_1700e60(__int64, __int64, char, __int64);
 __int64 MaterialShopTopMenuItem_Unknown25(_QWORD* a1);
 
 __int64 MaterialShopTopMenuItem_Unknown25(_QWORD* a1)
@@ -28,7 +28,7 @@ __int64 MaterialShopTopMenuItem_Unknown25(_QWORD* a1)
   else {
     v4 = v2;
   }
-  GameRoutine_1700e60(v4, v3, 0, (__int64)v7_.v7);
+  game_facility_1700e60(v4, v3, 0, (__int64)v7_.v7);
   if (v7_.v8 == v7_.v7) {
     v5 = 32;
     goto LABEL_10;

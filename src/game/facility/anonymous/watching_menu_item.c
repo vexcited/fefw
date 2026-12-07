@@ -2,20 +2,20 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_efdf40(_QWORD, _QWORD);
+__int64 GameHr_efdf40(_QWORD, _QWORD);
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern __int64* GameData_212cc78[56];
 bool WatchingMenuItem_Unknown58();
 extern __int64 GameData_225c918;
 __int64 game_facility_anonymous_WatchingMenuItem_ACall_closure_Invoke();
-_QWORD* GameRoutine_16ef210(_QWORD* result, _QWORD*);
+_QWORD* GameHr_16ef210(_QWORD* result, _QWORD*);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
-__int64 GameRoutine_16ee520(__int64);
-__int64 GameRoutine_16ef100(_QWORD*, __int64);
-__int64 GameRoutine_17bed50(__int64*, __int16*);
+__int64 GameHr_16ee520(__int64);
+__int64 GameHr_16ef100(_QWORD*, __int64);
+__int64 game_17bed50(__int64*, __int16*);
 __int64 GameRoutine_efdf40_alt1(__int64,
-                                __int16*) __asm__("GameRoutine_efdf40");
+                                __int16*) __asm__("GameHr_efdf40");
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 Pane_58f8a0(__int64);
 __int64 WatchingArenaFile_efe560(__int64, __int16*);
@@ -23,14 +23,14 @@ __int64 WatchingArenaFile_efeb20(__int64, __int16*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-unsigned __int64 GameRoutine_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
+void game_156c5d0(__int64, __int64, char);
 void LayoutAccessor_1562060(__int64*, __int64, _BYTE*);
 __int64 WatchingMenuItem_Unknown73(_QWORD* a1);
 
@@ -57,7 +57,7 @@ bool WatchingMenuItem_Unknown58()
     return false;
   }
   v5 = 0;
-  while ((GameRoutine_efdf40(*(_QWORD*)(v3 + 8 * v5), v2) & 1) == 0) {
+  while ((GameHr_efdf40(*(_QWORD*)(v3 + 8 * v5), v2) & 1) == 0) {
     ++v5;
     v3 = *(_QWORD*)(*v0 + 64);
     if (v5 >= (int)((unsigned __int64)(*(_QWORD*)(*v0 + 72) - v3) >> 3)) {
@@ -197,7 +197,7 @@ LABEL_19:
   else {
     v14 = v12 + 848;
   }
-  GameRoutine_16ee370((__int64)v49_.v49, v14, "MID_ArenaMenu_Watching_Help");
+  GameHr_16ee370((__int64)v49_.v49, v14, "MID_ArenaMenu_Watching_Help");
   v15 = *v4;
   if (game_gmap_GmapClock_instance_ != 0) {
     v16 = (__int16*)(game_gmap_GmapClock_instance_ + 8);
@@ -245,11 +245,11 @@ LABEL_19:
     }
     v48 = WatchingArenaFile_efeb20(*v4, v47);
     if (v48 == 0) {
-      GameRoutine_16ef100(v49_.v49, (__int64)"MID_Menu_Cause_NotWatching");
+      GameHr_16ef100(v49_.v49, (__int64)"MID_Menu_Cause_NotWatching");
       goto LABEL_56;
     }
     v20 = v48;
-    GameRoutine_16ef100(v49_.v49, (__int64)"MID_Menu_Cause_FinishedWatching");
+    GameHr_16ef100(v49_.v49, (__int64)"MID_Menu_Cause_FinishedWatching");
   }
   LayoutAccessor_1562060((__int64*)(a1[1] + 848LL), (__int64)"T_Txt",
                          *(_BYTE**)(v20 + 32));
@@ -271,7 +271,7 @@ LABEL_19:
   WORD2(v54_.v54[0]) = v32;
   HIWORD(v54_.v54[0]) = v29 / 0x64u;
   LODWORD(v54_.v54[1]) = v29 % 0x64u;
-  GameRoutine_17bed50(v28, (__int16*)v54_.v54);
+  game_17bed50(v28, (__int16*)v54_.v54);
   v33 = 10000 * *(__int16*)(v20 + 88) + 100 * *(unsigned __int8*)(v20 + 90) +
         *(unsigned __int8*)(v20 + 91);
   if (game_gmap_GmapClock_instance_ != 0) {
@@ -320,12 +320,12 @@ LABEL_19:
   v54_.v70 = 8;
   v54_.v57 = 0xFFFF0008FFFF0007LL;
   v42 =
-      GameRoutine_a4dbe0(v41, "MID_ArenaMenu_Watching_Period", 0, &v54_.v54[0]);
+      task_a4dbe0(v41, "MID_ArenaMenu_Watching_Period", 0, &v54_.v54[0]);
   if (v42 != nullptr) {
     v43 = (__int64)v42;
     v44 = ui_LayoutAccessor_FindTextBox(v31, (__int64)"T_Txt");
     if (v44 != 0) {
-      GameRoutine_156c5d0(v44, v43, 0);
+      game_156c5d0(v44, v43, 0);
     }
   }
 LABEL_56:
@@ -337,8 +337,8 @@ LABEL_56:
   LOBYTE(v54_.v55) = 1;
   HIDWORD(v54_.v55) = 10;
   LODWORD(v54_.v56) = v45;
-  GameRoutine_16ef210(v49_.v49, v54_.v54);
-  return GameRoutine_16ee520((__int64)v49_.v49);
+  GameHr_16ef210(v49_.v49, v54_.v54);
+  return GameHr_16ee520((__int64)v49_.v49);
 }
 
 __int64 game_facility_anonymous_WatchingMenuItem_ACall_closure_Invoke()

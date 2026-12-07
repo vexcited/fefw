@@ -10,7 +10,7 @@ extern __int64 GameData_209b890;
 extern __int64* GameData_212e008[9];
 __int64 ProcEducateSkillMenu_Unknown88(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_94d380(_QWORD, _QWORD);
+__int64 GameHr_94d380(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_facility_anonymous_EducateSkillMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -128,7 +128,7 @@ __int64 game_facility_anonymous_ProcEducateSkillMenu_AddItemList_closure_Invoke(
                                       104, 16, 0);
   v5 = *(_QWORD*)(v2 + 1064);
   v6 = v4;
-  v7 = GameRoutine_94d380(v5, a2);
+  v7 = GameHr_94d380(v5, a2);
   *(_WORD*)(v6 + 16) = 0;
   *(_DWORD*)(v6 + 40) = 0;
   *(_QWORD*)(v6 + 48) = 0;

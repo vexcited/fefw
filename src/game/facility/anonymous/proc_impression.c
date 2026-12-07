@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1450640(PSEUDO_X8, __int64);
-__int64 GameRoutine_14869b0(_QWORD);
-__int64 GameRoutine_14877f0(_QWORD, _QWORD);
+__attribute__((swiftcall)) void game_facility_1450640(PSEUDO_X8, __int64);
+__int64 GameHr_14869b0(_QWORD);
+__int64 GameHr_14877f0(_QWORD, _QWORD);
 __int64 SceneCharacter_1400a90(_QWORD, _QWORD);
 __int64 SceneManager_138a5a0(_QWORD);
 __int64 SceneManager_138e5e0(_QWORD, _QWORD);
@@ -32,7 +32,7 @@ void ProcImpression_1432370();
 _QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void TheaterWatchArgs_13db060(PSEUDO_X8, __int64,
                                                          int);
-__int64 GameRoutine_1130770(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1958ed0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_1958ed0");
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 ProcOpening_142ea60(__int64);
@@ -91,7 +91,7 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 unsigned __int64
 GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameRoutine_1130770");
+                         __int64*) __asm__("GameHr_1130770");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcImpression_1431480(__int64 a1, int a2);
@@ -917,7 +917,7 @@ game_facility_anonymous_ProcImpression_PrepareCamera_closure_Invoke(
   *(_QWORD*)(v1 + 30) = 0x8883E3AB83E3B682LL;
   *(_QWORD*)v1 = 0x83E3BC83E3B782E3LL;
   *(_QWORD*)(v1 + 8) = 0xE3A183E3AB82E3B3LL;
-  GameRoutine_1450640(x8, (__int64)v4);
+  game_facility_1450640(x8, (__int64)v4);
   if ((v4[0] & 1) != 0 && v5 != 0) {
     v3 = 128;
     if (*(_QWORD*)(*(_QWORD*)v0 + 200LL) == 0) {
@@ -1023,7 +1023,7 @@ __int64 ProcImpression_1432340()
   __int64 v0;
 
   v0 = SceneManager_138a5a0(GameData_21f4000);
-  return GameRoutine_14869b0(v0);
+  return GameHr_14869b0(v0);
 }
 
 void ProcImpression_1432370()
@@ -1084,7 +1084,7 @@ __int64 ProcImpression_14323b0(__int64 a1)
 
 __int64 ProcImpression_14324c0()
 {
-  return GameRoutine_14877f0(0, 0x13F000000LL);
+  return GameHr_14877f0(0, 0x13F000000LL);
 }
 
 __n128 ProcImpression_Destructor(_QWORD* a1)
@@ -1185,7 +1185,7 @@ LABEL_12:
 
 __int64 ProcImpression_1432780()
 {
-  return GameRoutine_14877f0(0, 0x13F000000LL);
+  return GameHr_14877f0(0, 0x13F000000LL);
 }
 
 void ProcImpression_14327f0(__int64 a1)

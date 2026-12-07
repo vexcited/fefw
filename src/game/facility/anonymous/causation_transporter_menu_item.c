@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_169e630(__int64);
+__int64 GameHr_169e630(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*game_facility_anonymous_LegionDepositoryMenuItem_vtable[])();
 extern __int64 (*game_facility_anonymous_MaterialDepositoryMenuItem_vtable[])();
@@ -24,7 +24,7 @@ __int64 CausationTransporterMenuItem_Unknown25(__int64 a1)
   __int64 v6;
   __int64 v7;
 
-  v1 = (_QWORD*)GameRoutine_169e630(a1);
+  v1 = (_QWORD*)GameHr_169e630(a1);
   v2 = (__int64*)fw_memory_g_heap_manager_ptr;
   v3 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       144, 16, 0);

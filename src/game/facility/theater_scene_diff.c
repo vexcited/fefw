@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
+__int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -29,13 +29,13 @@ _QWORD* SceneManager_138a920_alt1(__int64,
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
-__int64 GameRoutine_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1400780(_QWORD*, __int64, float);
+__int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(_QWORD*, __int64, float);
 __int64 GameRoutine_19513c0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a020_alt1(__int64, __int64) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_682bc0(_QWORD, _QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 GameHr_682bc0(_QWORD, _QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
 __int64 SceneManager_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 SceneManager_138c000_alt1(_QWORD*, __int64*, __int64,
@@ -47,13 +47,13 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_util_Format(const char*, ...);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
-__n128 GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+__n128 GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");
 bool GameRoutine_1389160_alt1(__int64, __int64,
-                              __int64) __asm__("GameRoutine_1389160");
+                              __int64) __asm__("GameHr_1389160");
 char* game_util_Format_alt1(__int64, __int64, __int64, __int64, __int64,
                             __int64, __int64, __int64,
                             char) __asm__("game_util_Format");
@@ -102,7 +102,7 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
 char* game_util_Format_alt2(const char*, ...) __asm__("game_util_Format");
 extern char GameData_1a8ed10_alt1[] __asm__("GameData_1a8ed10");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_a0d9a0_alt2(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_a0d9a0_alt2(__int64) __asm__("GameHr_a0d9a0");
 void SceneManager_138a920_alt2(__int64,
                                __int64) __asm__("SceneManager_138a920");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -114,7 +114,7 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140f320_alt1(
     PSEUDO_X8, __int64*, __int64) __asm__("SceneCharacterAppearance_140f320");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
-                                         __int64) __asm__("GameRoutine_682bc0");
+                                         __int64) __asm__("GameHr_682bc0");
 void GameHr_138a920(__int64, __int64);
 void GameHr_138cae0(_QWORD*, __int64);
 void GameHr_19513c0(unsigned __int8*);
@@ -318,7 +318,7 @@ _BYTE* TheaterSceneDiff_1424140(_QWORD* a1, _QWORD* a2, _QWORD* a3)
       else {
         v13 = v9;
       }
-      GameRoutine_64dde0(v4, v12, v13);
+      SpineModel_64dde0(v4, v12, v13);
     }
     else if ((v6 & 1) != 0) {
       GameRoutine_64df20(v4, a2[2], a2[1]);
@@ -355,7 +355,7 @@ _BYTE* TheaterSceneDiff_1424140(_QWORD* a1, _QWORD* a2, _QWORD* a3)
     else {
       v21 = a3[1];
     }
-    result = (_BYTE*)GameRoutine_64dde0(result, v20, v21);
+    result = (_BYTE*)SpineModel_64dde0(result, v20, v21);
     goto LABEL_25;
   }
   if ((v15 & 1) != 0) {
@@ -898,7 +898,7 @@ void game_facility_TheaterSceneDiff_Initialize_lambda1_Invoke(__int64 a1)
       LABEL_14:
         v10[v9] = 0;
         game_facility_140d160((void*)(&v17_.v17), (__int64)v15_.v15);
-        GameRoutine_1400780(v6, (__int64)&v17_.v17, 0x0.0p+0f);
+        game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(v6, (__int64)&v17_.v17, 0x0.0p+0f);
         if ((v17_.v18 & 1) != 0 && v17_.v19 != 0) {
           v12 = 128;
           if (*(_QWORD*)(*v4 + 200) == 0) {

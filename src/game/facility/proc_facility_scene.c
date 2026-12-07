@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
+__int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_facility_ReleaseGroups(void);
@@ -29,7 +29,7 @@ __int64 ProcFacilityScene_DeletingDestructor(__int64 a1)
   *(_QWORD*)a1 = game_facility_ProcFacilityScene_vtable;
   *(_QWORD*)(a1 + 152) = GameData_1fae8b8;
   v2 = (_QWORD*)(a1 + 152);
-  GameRoutine_1958ed0(a1 + 152, a1);
+  FacilitySceneBase_1958ed0(a1 + 152, a1);
   *v2 = game_facility_FacilitySceneBase_vtable;
   if (GameData_21f4000 != 0 && GameData_2241730-- <= 1) {
     (*(void (**)(__int64))(*(_QWORD*)GameData_21f4000 + 24LL))(
@@ -64,7 +64,7 @@ __int64 ProcFacilityScene_Destructor(_QWORD* a1)
   *(a1 - 19) = game_facility_ProcFacilityScene_vtable;
   v2 = a1 - 19;
   *a1 = GameData_1fae8b8;
-  GameRoutine_1958ed0(a1, a1 - 19);
+  FacilitySceneBase_1958ed0(a1, a1 - 19);
   *a1 = GameData_2132488 + 2;
   v3 = (_QWORD*)GameData_212dce8;
   v4 = *(_QWORD*)GameData_212dce8;

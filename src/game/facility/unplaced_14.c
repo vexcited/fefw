@@ -14,11 +14,11 @@ __int64 GameHr_138ea40(__int64*, __int64);
 
 __int64 GameHr_1499720(__int64 result);
 
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 
-__int64 GameRoutine_a85120(__int64, unsigned __int8*);
+__int64 GameHr_a85120(__int64, unsigned __int8*);
 
 __int64 ObjectTransparent_f38dc0(__int64 result);
 
@@ -42,13 +42,13 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 
 extern char GameData_1a9f09e;
 
-long double GameRoutine_138b340(__int64, __int64, __int64);
+long double game_facility_138b340(__int64, __int64, __int64);
 
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 
-void GameRoutine_1499b60();
+void GameHr_1499b60();
 
-void GameRoutine_a853b0(__int64);
+void GameHr_a853b0(__int64);
 
 void __attribute__((noreturn)) String_60a1d0();
 

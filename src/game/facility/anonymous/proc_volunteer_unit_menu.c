@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 __int64 ProcVolunteerUnitMenu_Unknown160();
@@ -16,7 +16,7 @@ __int64
 game_facility_anonymous_ProcVolunteerUnitMenu_OnUnitDecide_closure_Invoke();
 __int64 game_facility_anonymous_ProcVolunteerUnitMenu_CreateBind_closure_Invoke(
     __int64 a1, __int64* a2);
-__int64 GameRoutine_1789cf0(_QWORD, _QWORD);
+__int64 game_menu_1789cf0(_QWORD, _QWORD);
 __int64 GameRoutine_f369a0(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -32,11 +32,11 @@ extern __int64* GameData_21312e0[10];
 extern __int64 game_UnitListSet_instance_;
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
 _QWORD* game_facility_anonymous_ProcVolunteerUnitMenu_CreateBind(__int64 a1);
-_QWORD* GameRoutine_13fa790(__int64, __int64, __int64, __int64, __int64);
+_QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_9591b0(PSEUDO_X8, __int64);
-__int64 GameRoutine_928b80(_QWORD*, __int64);
-__int64 GameRoutine_975940(__int64);
+__int64 GameHr_928b80(_QWORD*, __int64);
+__int64 GameHr_975940(__int64);
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -95,7 +95,7 @@ _QWORD* game_facility_anonymous_ProcVolunteerUnitMenu_CreateBind(__int64 a1)
 
   v2 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1216, 16, 0);
-  GameRoutine_1789cf0(v2, "VolunteerUnitMenu");
+  game_menu_1789cf0(v2, "VolunteerUnitMenu");
   v3 = GameData_21312e0[0];
   *(_QWORD*)(v2 + 1184) = 0;
   *(_QWORD*)(v2 + 1192) = 0;
@@ -358,7 +358,7 @@ __int64 game_facility_anonymous_ProcVolunteerUnitMenu_OnUnitDecide(__int64 a1)
   v4 = *(__int64**)(a1 + 1192);
   while (v3 != v4) {
     v5 = *v3++;
-    GameRoutine_928b80((_QWORD*)*v2, v5);
+    GameHr_928b80((_QWORD*)*v2, v5);
   }
   v30 = "MID_VolunteerMenu_Confirm";
   v31_.v31[0] = (__int64 (*)())GameData_2112d60;
@@ -367,7 +367,7 @@ __int64 game_facility_anonymous_ProcVolunteerUnitMenu_OnUnitDecide(__int64 a1)
   v28_.v29 = v28_.v28;
   v28_.v28[0] = (__int64 (*)())GameData_2112de0;
   v26_.v26[0] = GameData_2112de0;
-  v6 = (char*)GameRoutine_13fa790(a1, (__int64)&v30, (__int64)v31_.v31,
+  v6 = (char*)GameHr_13fa790(a1, (__int64)&v30, (__int64)v31_.v31,
                                   (__int64)v28_.v28, (__int64)v26_.v26);
   if (v26_.v27 == v26_.v26) {
     v7 = 32;
@@ -454,7 +454,7 @@ LABEL_28:
             if (*(_BYTE*)(v13 + 82) != 6 &&
                 (v22 = *(_QWORD*)(v21 + 392)) != 0 &&
                 (v23 = *(_QWORD*)(v22 + 288)) != 0 &&
-                (v24 = GameRoutine_975940(v23)) != 0) {
+                (v24 = GameHr_975940(v23)) != 0) {
               v19 = *(_BYTE*)(v24 + *(unsigned __int8*)(v13 + 82) + 183);
               if (*(_BYTE*)(v21 + 2136) == 0) {
               LABEL_45:
@@ -507,7 +507,7 @@ __int64 ProcVolunteerUnitMenu_Unknown160()
   } v3_;
 
   v0 = msg_MessageManager_instance__ptr[0];
-  GameRoutine_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2, 0);
+  GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2, 0);
   v1 = *v0;
   v3_.v6 = -1;
   v3_.v7 = -1;
@@ -528,7 +528,7 @@ __int64 ProcVolunteerUnitMenu_Unknown160()
   v3_.v18 = 8;
   v3_.v4 = -65529;
   v3_.v5 = -65528;
-  return GameRoutine_a4dbe0(v1, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
+  return task_a4dbe0(v1, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
                             v3_.v3);
 }
 

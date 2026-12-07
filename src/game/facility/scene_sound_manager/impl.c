@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1488580(__int64 result, unsigned __int8);
+__int64 GameHr_1488580(__int64 result, unsigned __int8);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_20431b0[])();
 extern __int64 (*game_facility_SceneSoundManager_Impl_vtable[])();
@@ -23,8 +23,8 @@ __int64 Impl_Destructor_1488d50(_QWORD* a1)
   __int64 v9;
 
   *a1 = game_facility_SceneSoundManager_Impl_vtable;
-  GameRoutine_1488580((__int64)a1, 0);
-  result = GameRoutine_1488580((__int64)a1, 1u);
+  GameHr_1488580((__int64)a1, 0);
+  result = GameHr_1488580((__int64)a1, 1u);
   v3 = a1[4];
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v3 != 0) {

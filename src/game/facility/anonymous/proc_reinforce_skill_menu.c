@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_1572370(_QWORD, _QWORD);
-__int64 GameRoutine_15740c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d2f60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d3110(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ui_1572370(_QWORD, _QWORD);
+__int64 ui_game_15740c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15d2f60(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15d3110(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu8GameMenu12Unknown16e9cd0Ev(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -30,7 +30,7 @@ __int64 ProcReinforceSkillMenu_16d73d0_alt1(__int64 a1, __int64 a2) __asm__(
     "ProcReinforceSkillMenu_16d73d0");
 __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_94cd60(_QWORD, _QWORD);
+__int64 GameHr_94cd60(_QWORD, _QWORD);
 extern __int64 (*game_facility_anonymous_ReinforceSkillMenuItem_vtable[])();
 __int64
 game_facility_anonymous_ProcReinforceSkillMenu_AddItemList_closure_Invoke(
@@ -43,7 +43,7 @@ __int64 game_facility_anonymous_ProcReinforceSkillMenu_AddItemList(__int64 a1,
 _QWORD* GameMenu_16e9cd0(__int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("GameRoutine_1572370");
+__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
 __int64 LayoutAccessor_15740c0(__int64*, __int64, char, _BYTE*, char);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -63,7 +63,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 ProcReinforceSkillMenu_16d7120(__int64* a1, char a2);
 __int64 ProcReinforceSkillMenu_16d73d0(_QWORD* a1, __int64 a2);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_1572370_alt2(__int64*, char) __asm__("GameRoutine_1572370");
+__int64 GameRoutine_1572370_alt2(__int64*, char) __asm__("ui_1572370");
 __int64 LayoutAccessor_15740c0_alt1(__int64*, __int64, char, const char*,
                                     char) __asm__("LayoutAccessor_15740c0");
 bool game_159e890(__int64, char, __int64);
@@ -319,7 +319,7 @@ __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1)
       if ((*(_BYTE*)(result + 102) & 0x10) != 0) {
         ui_LayoutAccessor_SetPaneVisible(a1 + 848, "N_After", 0);
         GameRoutine_1560070((void*)&v15_.v15, a1 + 848, "L_InfoDetail_Before");
-        GameRoutine_15d2f60(&v15_.v15, v3 + 96, *(_QWORD*)(v3 + 88), 0);
+        GameHr_15d2f60(&v15_.v15, v3 + 96, *(_QWORD*)(v3 + 88), 0);
         result = v15_.v16;
         if (v15_.v16 != 0) {
           return std___1___shared_weak_count___release_weak(result);
@@ -329,7 +329,7 @@ __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1)
         ui_LayoutAccessor_SetPaneVisible(a1 + 848, "N_After", 1);
         GameRoutine_1560070((void*)&v13_.v13, a1 + 848, "L_InfoDetail_Before");
         v4 = GameData_212c880[0];
-        GameRoutine_15d2f60(
+        GameHr_15d2f60(
             &v13_.v13,
             *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                                   8LL * (*(_DWORD*)(v3 + 96) & 0xFFF)) +
@@ -358,7 +358,7 @@ __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1)
         v8 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*v4 + 64) +
                                    8LL * (*(_DWORD*)(v3 + 96) & 0xFFF)) +
                         24LL);
-        GameRoutine_15d3110(&v11_.v11, v8 + 12, v8 + 8, *(_QWORD*)(v3 + 88), 0);
+        GameHr_15d3110(&v11_.v11, v8 + 12, v8 + 8, *(_QWORD*)(v3 + 88), 0);
         if (v11_.v12 != 0) {
           std___1___shared_weak_count___release_weak(v11_.v12);
         }
@@ -426,7 +426,7 @@ game_facility_anonymous_ProcReinforceSkillMenu_AddItemList_closure_Invoke(
                                       112, 16, 0);
   v5 = *(_QWORD*)(v2 + 1064);
   v6 = v4;
-  v7 = GameRoutine_94cd60(v5, a2);
+  v7 = GameHr_94cd60(v5, a2);
   *(_WORD*)(v6 + 16) = 0;
   *(_DWORD*)(v6 + 40) = 0;
   LOBYTE(v8) = 0;

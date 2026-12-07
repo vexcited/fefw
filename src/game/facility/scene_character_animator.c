@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112ea40(_QWORD, _QWORD);
+__int64 GameHr_112ea40(_QWORD, _QWORD);
 __int64 GameRoutine_1952140(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -32,10 +32,10 @@ GameRoutine_14127e0_alt1(__int64,
                          unsigned __int8*) __asm__("GameRoutine_14127e0");
 __int64 GameRoutine_1412f00(__int64, __int64, __int64);
 __int64 GameRoutine_1413240(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_142af20(int);
+__int64 GameHr_142af20(int);
 __int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1952360(__int64 result);
-__int64 GameRoutine_1952d00(__int64, __int64, __int64);
+__int64 game_facility_1952360(__int64 result);
+__int64 GameHr_1952d00(__int64, __int64, __int64);
 __int64 GameRoutine_ecb40(_QWORD);
 __int64 SceneCharacterAnimator_1411a00_alt1(_QWORD) __asm__(
     "SceneCharacterAnimator_1411a00");
@@ -66,7 +66,7 @@ extern __int64 GameData_2242780;
 extern __int64 game_script_hub_g_frame_counter;
 float CharacterAnimator_1079580(__int64, int, long double, float, float);
 float Cursor_734120(int, int, float, float, float, float);
-unsigned __int64 GameRoutine_d2b5f0(__int64);
+unsigned __int64 GameHr_d2b5f0(__int64);
 unsigned __int64 game_108cc80(unsigned __int64 result, int);
 void __attribute__((noreturn)) String_60a1d0();
 void game_facility_14187c0(__int64, __n128);
@@ -110,7 +110,7 @@ void SceneCharacterAnimator_1411f80(__int64 a1);
 void SceneCharacterAnimator_1412540(__int64 a1, int a2, unsigned __int8* a3);
 __int64 GameHr_1412f00(__int64, const char*, __int64);
 __int64 GameRoutine_112ea40_alt1(__int64,
-                                 _BYTE*) __asm__("GameRoutine_112ea40");
+                                 _BYTE*) __asm__("GameHr_112ea40");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 void GameHr_14127e0(__int64, unsigned __int8*);
 void game_facility_1952140(__int64);
@@ -1170,12 +1170,12 @@ LABEL_14:
       }
       *(_DWORD*)(v11 + 48) = LODWORD(v4);
       if (*(float*)&v4 != v14) {
-        GameRoutine_1952360(v11);
+        game_facility_1952360(v11);
       }
     }
     v21 = *(_QWORD*)(*(_QWORD*)(a1 + 80) + 96LL);
     if (v21 == 0 ||
-        ((v22 = GameRoutine_d2b5f0(*(_QWORD*)(v21 + 32) + 72LL)) &
+        ((v22 = GameHr_d2b5f0(*(_QWORD*)(v21 + 32) + 72LL)) &
          0x100000000LL) == 0 ||
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v21 + 24) + 72LL) +
                    104LL * (int)v22) == 0 ||
@@ -1453,7 +1453,7 @@ LABEL_57:
     LODWORD(v39) = 0;
   }
   else {
-    v38 = GameRoutine_142af20(v13);
+    v38 = GameHr_142af20(v13);
     v39 = HIDWORD(v38);
     if (HIDWORD(v38) != 0) {
       v1 = *(float*)(a1 + 64);
@@ -1585,7 +1585,7 @@ LABEL_57:
 LABEL_89:
   v47 = *(unsigned int*)(a1 + 60);
   v55_.v56 = nullptr;
-  GameRoutine_1952d00(v42, v47 | 0x100000000LL, (__int64)v55_.v55);
+  GameHr_1952d00(v42, v47 | 0x100000000LL, (__int64)v55_.v55);
   if (v55_.v56 == v55_.v55) {
     v48 = 32;
   LABEL_93:

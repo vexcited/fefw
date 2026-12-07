@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Alignment_56b600(__int64);
-__int64 GameRoutine_1467a30(_QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_15760a0(_QWORD, _QWORD);
-__int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_facility_1467a30(_QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 Util_15760a0(_QWORD, _QWORD);
+__int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -52,7 +52,7 @@ __int64 ClassJobRecycleMenuItem_OnSelect(__int64 a1)
     }
     *(_DWORD*)(v3 + v5) = v6;
   }
-  return GameRoutine_1467a30(*(_QWORD*)(a1 + 88));
+  return game_facility_1467a30(*(_QWORD*)(a1 + 88));
 }
 
 bool ClassJobRecycleMenuItem_IsActive(__int64 a1)
@@ -150,8 +150,8 @@ __int64 ClassJobRecycleMenuItem_DrawText(_QWORD* a1)
         v15[1] = &v17;
         v15[2] = &v18;
         v15[3] = &v16;
-        GameRoutine_15760a0(v15, 1);
-        GameRoutine_15760a0(v15, 2);
+        Util_15760a0(v15, 1);
+        Util_15760a0(v15, 2);
         v6 = ui_LayoutAccessor_FindPane(v3, "Face");
         v7 = __dynamic_cast(v6, GameData_212d670[0], GameData_212d678[0], 0);
         v8 = *(_BYTE*)(v7 + 88) & 0xFE;
@@ -165,7 +165,7 @@ __int64 ClassJobRecycleMenuItem_DrawText(_QWORD* a1)
             v9 =
                 __dynamic_cast(v9, GameData_212d670[0], GameData_212d678[0], 0);
           }
-          GameRoutine_1840740(v9, 0, a1[11], 6, 1);
+          GameHr_1840740(v9, 0, a1[11], 6, 1);
           v10 = a1[11];
           v11 = "IconEquip_Off";
           if (v10 != 0) {
@@ -184,7 +184,7 @@ __int64 ClassJobRecycleMenuItem_DrawText(_QWORD* a1)
         else {
           v11 = "IconEquip_Off";
         }
-        GameRoutine_1562cf0(v3, v11);
+        LayoutAccessor_1562cf0(v3, v11);
         result = ui_LayoutAccessor_FindAlignment(v3, "A_Txt");
         if (result != 0) {
           result = Alignment_56b600(result);

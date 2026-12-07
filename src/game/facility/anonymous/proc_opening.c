@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
+__int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
@@ -26,9 +26,9 @@ __int64 ProcOpening_DeletingDestructor(__int64* a1);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
                                                       _QWORD);
 __int64 GameRoutine_1488900();
-__int64 GameRoutine_1795980(__int64, int, __int64);
-__int64 GameRoutine_1952d00(__int64, __int64, __int64);
-__int64 GameRoutine_2b0(_QWORD, _QWORD, _QWORD, float);
+__int64 llvm_libcxx_21_libcxx_include___functional_1795980(__int64, int, __int64);
+__int64 GameHr_1952d00(__int64, __int64, __int64);
+__int64 GameHr_2b0(_QWORD, _QWORD, _QWORD, float);
 __int64 SceneCameraWorkUpdater_14559c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -56,13 +56,13 @@ __int64 (***game_facility_anonymous_ProcOpening_StartCameraWork(
     __int64 (***result)()))();
 __int64 game_facility_anonymous_ProcOpening_PlaySpecialTelop(__int64 result);
 __int64 game_facility_anonymous_ProcOpening_StartCameraWork_closure0_Invoke();
-__int64 GameRoutine_2b0_alt1() __asm__("GameRoutine_2b0");
+__int64 GameRoutine_2b0_alt1() __asm__("GameHr_2b0");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
 __int64
 snd_fnd_WeakHandle_isValid_alt1(__int64*) __asm__("snd_fnd_WeakHandle_isValid");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
-__int64 GameRoutine_14127e0(__int64, unsigned __int8*);
+__int64 GameHr_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138c8e0(__int64, __int64);
 __int64 SceneManager_138e5e0(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -182,7 +182,7 @@ __int64 (***game_facility_anonymous_ProcOpening_PlayMotion(__int64 a1))()
     if (v14 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v14 + 8), 1u,
                                 memory_order_relaxed);
-      GameRoutine_14127e0(v13, (unsigned __int8*)&v33_.v33);
+      GameHr_14127e0(v13, (unsigned __int8*)&v33_.v33);
       if (atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v14 + 16LL))(v14);
@@ -201,7 +201,7 @@ __int64 (***game_facility_anonymous_ProcOpening_PlayMotion(__int64 a1))()
       }
       goto LABEL_23;
     }
-    GameRoutine_14127e0(v13, (unsigned __int8*)&v33_.v33);
+    GameHr_14127e0(v13, (unsigned __int8*)&v33_.v33);
     if (((unsigned __int8)v33_.v33 & 1) != 0) {
       goto LABEL_19;
     }
@@ -682,11 +682,11 @@ __int64 game_facility_anonymous_ProcOpening_PlaySpecialTelop(__int64 result)
   v1 = *(_QWORD*)(result + 8);
   v2 = *(_QWORD*)(*(_QWORD*)(v1 + 184) + 32LL);
   if (*(_BYTE*)(v2 + 72) == 3) {
-    GameRoutine_1795980(*(_QWORD*)(result + 8), 1, *(_QWORD*)(v2 + 48));
+    llvm_libcxx_21_libcxx_include___functional_1795980(*(_QWORD*)(result + 8), 1, *(_QWORD*)(v2 + 48));
     v3 = *(_QWORD*)(v1 + 192);
     v5_.v5[0] = GameData_203bc48;
     v5_.v6 = v5_.v5;
-    GameRoutine_1952d00(v3, 0, (__int64)v5_.v5);
+    GameHr_1952d00(v3, 0, (__int64)v5_.v5);
     result = (__int64)v5_.v6;
     if (v5_.v6 == v5_.v5) {
       v4 = 32;
@@ -788,7 +788,7 @@ __int64 ProcOpening_Destructor(__int64* a1)
   v4 = GameData_212dd18[0] + 192;
   *(a1 - 19) = GameData_212dd18[0] + 16;
   *a1 = v4;
-  GameRoutine_1958ed0(a1, v3);
+  FacilitySceneBase_1958ed0(a1, v3);
   *a1 = (__int64)(GameData_2132488 + 2);
   v5 = (_QWORD*)GameData_212dce8;
   v6 = *(_QWORD*)GameData_212dce8;
@@ -829,7 +829,7 @@ __int64 ProcOpening_DeletingDestructor(__int64* a1)
   v4 = GameData_212dd18[0] + 192;
   *(a1 - 19) = GameData_212dd18[0] + 16;
   *a1 = v4;
-  GameRoutine_1958ed0(a1, v3);
+  FacilitySceneBase_1958ed0(a1, v3);
   *a1 = (__int64)(GameData_2132488 + 2);
   v5 = (_QWORD*)GameData_212dce8;
   v6 = *(_QWORD*)GameData_212dce8;

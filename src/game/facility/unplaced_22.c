@@ -6,9 +6,9 @@ _QWORD* DiningSceneDiff_1413d00(float*, unsigned __int8*, __int64, __int64**,
                                 __int64*);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_143e800();
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_143e800();
+__int64 strlen_plt(_QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
@@ -89,7 +89,7 @@ __n128 game_facility_141cb00(unsigned __int64 a1, __int64 a2)
 
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   *(_QWORD*)(a1 + 96) = a2;
-  v4 = GameRoutine_143e800(),
+  v4 = GameHr_143e800(),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (v4 == 0) {
     goto LABEL_5;
@@ -109,7 +109,7 @@ __n128 game_facility_141cb00(unsigned __int64 a1, __int64 a2)
   LABEL_5:
     v8 = &GameData_1a9f09e;
   }
-  v9 = GameRoutine_1a09c70(v8),
+  v9 = strlen_plt(v8),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (v9 >= 0xFFFFFFFFFFFFFFF7LL) {
   LABEL_127:
@@ -138,14 +138,14 @@ __n128 game_facility_141cb00(unsigned __int64 a1, __int64 a2)
   v12 = (char*)&v51_.v51 + 1;
   if (v9 != 0) {
   LABEL_14:
-    GameRoutine_1a0b940(v12, v8, v10),
+    memmove_plt(v12, v8, v10),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
   v12[v10] = 0;
   v14 = (*(__int64 (**)(unsigned __int64))(*(_QWORD*)a1 + 32LL))(a1),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  v15 = GameRoutine_1a09c70(v14),
+  v15 = strlen_plt(v14),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (v15 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_127;
@@ -169,7 +169,7 @@ __n128 game_facility_141cb00(unsigned __int64 a1, __int64 a2)
   v17 = (char*)&v55_.v55 + 1;
   if (v15 != 0) {
   LABEL_23:
-    GameRoutine_1a0b940(v17, v14, v16),
+    memmove_plt(v17, v14, v16),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }

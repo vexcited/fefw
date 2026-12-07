@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_15e77c0(_QWORD);
+__int64 game_facility_FacilityMenu_SetSelectedNotUsedItem(_QWORD);
 __int64 GameRoutine_18b7c20(_QWORD);
 __int64 GameRoutine_18b7f20(_QWORD, _QWORD);
 __int64 GameRoutine_18b83a0(_QWORD, _QWORD, _QWORD);
@@ -29,9 +29,9 @@ __int64 ProcThermaeThermaeMenu_192c430(__int64 a1, unsigned int a2);
 __int64 BasicMenuCursor_16ddaa0(_QWORD, _QWORD);
 __int64
 game_facility_anonymous_ProcThermaeThermaeMenu_ACall_closure_Invoke(__int64 a1);
-_QWORD* GameRoutine_13fa790(__int64, __int64, __int64, __int64, __int64);
+_QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
-__int64 GameRoutine_9db9e0(unsigned int, unsigned int);
+__int64 GameHr_9db9e0(unsigned int, unsigned int);
 char* GameHr_67ed20(_QWORD*);
 char* GameRoutine_60a020(char*, const char*);
 extern __int64 (*GameData_2114398[])();
@@ -75,7 +75,7 @@ __int64 ProcThermaeThermaeMenu_Unknown84(__int64 a1)
 {
   GameRoutine_192c430(a1, 0);
   GameRoutine_192c430(a1, 1);
-  return GameRoutine_15e77c0(a1);
+  return game_facility_FacilityMenu_SetSelectedNotUsedItem(a1);
 }
 
 void ProcThermaeThermaeMenu_Unknown88(__int64 a1)
@@ -300,7 +300,7 @@ LABEL_34:
       if (v18 != nullptr) {
         GameRoutine_60a020_alt1(v10 + 1496, v18);
       }
-      v19 = GameRoutine_9db9e0(0x15u, *(unsigned __int16*)(v17 + 68));
+      v19 = GameHr_9db9e0(0x15u, *(unsigned __int16*)(v17 + 68));
       v20 = *v6;
       *(_DWORD*)(v10 + 1568) = v19;
       v21 = *(_QWORD*)(v20 + 48);

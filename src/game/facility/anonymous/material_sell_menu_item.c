@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1704d80(__int64*);
+_QWORD* game_facility_1704d80(__int64*);
 __int64 GameRoutine_1212520(_QWORD);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_157a130(_QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 GameHr_157a130(_QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 ShopMenuItem_Sell_Unknown55(_QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,7 +55,7 @@ game_facility_anonymous_MaterialSellMenuItem_CreateDialog_closure_Invoke_alt1(
                      "CreateDialog_closure_Invoke");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-_QWORD* GameRoutine_9d1500(__int64, __int64, __int64, __int64, __int64,
+_QWORD* GameHr_9d1500(__int64, __int64, __int64, __int64, __int64,
                            __int64);
 _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
@@ -66,7 +66,7 @@ __int64 GameRoutine_6e3b50_alt1(__int64 result,
 __int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
 __int64 UnitUtil_1212520(unsigned __int16*);
 __int64 game_facility_1704ae0(__int64 result, __int64);
-char* GameRoutine_164cdb0(__int64, int, int, int, char*, __int64, __int64,
+char* game_menu_ExchangeNumDialog_CreateBindExchange(__int64, int, int, int, char*, __int64, __int64,
                           __int64, __int64, __int64);
 extern __int64 (*GameData_20a91a8[])();
 extern __int64 (*GameData_20a9228[])();
@@ -158,7 +158,7 @@ LABEL_6:
   if (v6 != 0) {
     v7 = __dynamic_cast(v6, GameData_212d670[0], GameData_212d690, 0);
     if (v7 != 0) {
-      GameRoutine_156c910(v7, "%d", 1, stock);
+      game_156c910(v7, "%d", 1, stock);
     }
   }
   v8 = a1[7];
@@ -227,10 +227,10 @@ LABEL_14:
   }
 
 LABEL_24:
-  v22 = GameRoutine_155fbe0(v21, "L_CostGold");
+  v22 = LayoutAccessor_155fbe0(v21, "L_CostGold");
   v23 = (*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
   v24 = (*(__int64 (**)(_QWORD*))(*a1 + 464LL))(a1);
-  GameRoutine_157a130(v22, v23, v24 & 1);
+  GameHr_157a130(v22, v23, v24 & 1);
   result = ui_LayoutAccessor_FindPane(v22, "Icon");
   if (result != 0) {
     result =
@@ -247,7 +247,7 @@ LABEL_24:
       if (v29 != 0) {
         *(_DWORD*)(v29 + 12) = v28;
       }
-      return GameRoutine_136a920(ui_Manager_instance_ + 1264, v26, 0, 7,
+      return Manager_136a920(ui_Manager_instance_ + 1264, v26, 0, 7,
                                  "IconStock_Gold");
     }
   }
@@ -369,7 +369,7 @@ __int64 MaterialSellMenuItem_Unknown78(__int64 a1)
     v3 = (__int64*)__dynamic_cast(v2, GameData_212e030[0], GameData_2131c80[0],
                                   -2);
     if (v3 != nullptr) {
-      GameRoutine_1704d80(v3);
+      game_facility_1704d80(v3);
     }
   }
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 96) + 80LL))(a1 + 96);
@@ -734,7 +734,7 @@ char* game_facility_anonymous_MaterialSellMenuItem_CreateDialog(_QWORD* a1,
       v8 = __dynamic_cast(v3, GameData_212e030[0], GameData_212e000[0], 0);
       v9 = (*(__int64 (**)(_QWORD*))(*a1 + 648LL))(a1);
       v10 = (*(__int64 (**)(_QWORD*))(*a1 + 656LL))(a1);
-      return (char*)GameRoutine_9d1500(v8, v9, v10, a2, a3, a3);
+      return (char*)GameHr_9d1500(v8, v9, v10, a2, a3, a3);
     }
   }
   *((_DWORD*)a1 + 21) = 1;
@@ -752,7 +752,7 @@ char* game_facility_anonymous_MaterialSellMenuItem_CreateDialog(_QWORD* a1,
   v21_.v21[0] = GameData_20a9228;
   v21_.v21[1] = a1;
   v21_.v22 = v21_.v21;
-  v19 = GameRoutine_164cdb0(v16, 1, 1, v14, v17, v18, (__int64)v21_.v21, a2, a3,
+  v19 = game_menu_ExchangeNumDialog_CreateBindExchange(v16, 1, 1, v14, v17, v18, (__int64)v21_.v21, a2, a3,
                             a3);
   if (v21_.v22 == v21_.v21) {
     v20 = 32;
@@ -836,7 +836,7 @@ __int64 MaterialSellMenuItem_Unknown4(__int64 a1)
     v3 = (__int64*)__dynamic_cast(v2, GameData_212e030[0], GameData_2131c80[0],
                                   -2);
     if (v3 != nullptr) {
-      GameRoutine_1704d80(v3);
+      game_facility_1704d80(v3);
     }
   }
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 80LL))(a1);

@@ -70,7 +70,7 @@ const char* game_HashString32(const char* result);
 extern _UNKNOWN GameData_216de68;
 extern __int16 GameData_224ae48;
 extern __int64 GameData_21ec7b8;
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 void ProcConversation_1496100(__int64 a1);
 __attribute__((swiftcall)) void
 FacilityDialogueFile_196e9e0(PSEUDO_X8, unsigned __int64 result, __int64, int);
@@ -419,7 +419,7 @@ void ProcConversation_1496100(__int64 a1)
   if (GameData_21ec7b8 == 0 && v5 != nullptr) {
     v7 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v7, v5, nullptr);
+    GameHr_1130770(v7, v5, nullptr);
     v8 = *(_QWORD*)(a1 + 40);
     if (v8 != 0) {
       *(_QWORD*)(v8 + 48) = v7;
@@ -489,7 +489,7 @@ void ProcConversation_14962e0(__int64 a1, int a2)
   if (GameData_21ec7b8 == 0 && v4 != nullptr) {
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v6, v4, nullptr);
+    GameHr_1130770(v6, v4, nullptr);
     v7 = *(_QWORD*)(a1 + 40);
     if (v7 != 0) {
       *(_QWORD*)(v7 + 48) = v6;

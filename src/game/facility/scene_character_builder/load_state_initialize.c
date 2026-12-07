@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1952d00(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1952d00(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_facility_SceneCharacterBuilder_LoadStateHide_vtable[])();
 extern __int64 (*game_facility_SceneCharacterBuilder_LoadStateIdle_vtable[])();
@@ -54,7 +54,7 @@ _QWORD* LoadStateInitialize_Unknown2(__int64 a1, __int64 a2)
     v6 = *(_QWORD*)(a2 + 24);
     v8_.v9 = nullptr;
     *v5 = game_facility_SceneCharacterBuilder_LoadStateHide_vtable;
-    GameRoutine_1952d00(v6, 0, v8_.v8);
+    GameHr_1952d00(v6, 0, v8_.v8);
     result = v8_.v9;
     if (v8_.v9 == v8_.v8) {
       v7 = 32;

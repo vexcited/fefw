@@ -8,7 +8,7 @@ __attribute__((swiftcall)) void GameConst_7f8880(PSEUDO_X8, unsigned __int8);
 __attribute__((swiftcall)) void game_185a130(PSEUDO_X8, __int64);
 __int64 game_11912b0(__int64, const char**, const char*, __int64);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64 (*GameData_20fe4b8[])();
 extern __int64 (*GameData_20fe538[])();
@@ -122,7 +122,7 @@ void game_facility_anonymous_1725860(__int64 a1)
       f_.v21 = 0xFFFF0006FFFF0005LL;
       f_.v35 = 8;
       f_.v22 = (__int64*)0xFFFF0008FFFF0007LL;
-      v10 = GameRoutine_a4dbe0(v9, v7, 0, f_.v19);
+      v10 = task_a4dbe0(v9, v7, 0, f_.v19);
     }
     else {
       v10 = msg_MessageManager_empty_text_;

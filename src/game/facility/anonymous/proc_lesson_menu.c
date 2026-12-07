@@ -12,13 +12,13 @@ __attribute__((swiftcall)) void GameRoutine_fa73c0(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 Alignment_56b600(__int64 result);
-__int64 GameRoutine_157a1e0(__int64*, unsigned int*, __int64, __int64, __int64,
+__int64 game_gameui_157a1e0(__int64*, unsigned int*, __int64, __int64, __int64,
                             __int64, __int64);
 __int64 GameRoutine_189d120(__int64*, _QWORD*, char, char, char, char, char);
 __int64 GameRoutine_189ddb0(__int64*, unsigned __int8, char);
 __int64 GameRoutine_67ed20(_QWORD*);
 __int64 GameRoutine_6c2b50(__int64);
-__int64 GameRoutine_6c3980(__int64 result, __int64);
+__int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
 __int64 GameRoutine_930b90(__int64, __int64);
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
@@ -43,7 +43,7 @@ extern __int64* GameData_212e008[9];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 GameData_1ffa128;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 ProcLessonMenu_Unknown88(__int64 a1);
 _QWORD*
 game_UnitPool_Find_6ead60_alt1(__int64*,
@@ -54,7 +54,7 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
 __int64 GameHr_6c2b50(__int64);
 __int64 GameRoutine_157a1e0_alt1(__int64*, unsigned int*, unsigned __int8, char,
                                  char, char,
-                                 char) __asm__("GameRoutine_157a1e0");
+                                 char) __asm__("game_gameui_157a1e0");
 __int64
 LayoutAccessor_1562060_alt1(__int64 result, __int64,
                             const char*) __asm__("LayoutAccessor_1562060");
@@ -166,7 +166,7 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
           v7 = (__int64)v6;
           v8 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Name");
           if (v8 != 0) {
-            GameRoutine_156c5d0(v8, v7, 0);
+            game_156c5d0(v8, v7, 0);
           }
         }
         v9 = ui_LayoutAccessor_FindAlignment(v5, (__int64)"A_Help");
@@ -197,7 +197,7 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
               v55[0] = v12;
               v56[0] = 241;
               v13 = game_UnitPool_Find_6ead60_alt1(v55, v56);
-              GameRoutine_6c3980((__int64)v44_.v44, (__int64)v13);
+              GameHr_6c3980((__int64)v44_.v44, (__int64)v13);
               if (v44_.v54 != *(_QWORD*)(*(_QWORD*)(v3 + 24) + 24LL)) {
                 v44_.v54 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 24LL);
                 game_Unit_Unknown6c8630((__int64)v44_.v44);

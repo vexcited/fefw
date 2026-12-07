@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1952d00(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1952d00(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1984a30(_QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -14,7 +14,7 @@ __int64 LoadStateExec_DeletingDestructor(__int64 a1, __int64 a2);
 __int64 LoadStateExec_Unknown2(__int64 a1, _QWORD* a2);
 __int64 GameHr_1984a30(__int64 result, float);
 __int64 GameRoutine_1952d00_alt1(__int64, __int64,
-                                 __int64) __asm__("GameRoutine_1952d00");
+                                 __int64) __asm__("GameHr_1952d00");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

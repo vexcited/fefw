@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 (***game_gmap_SpotMgr_OnProgressCycle(int))();
-__int64 GameRoutine_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
-__int64 GameRoutine_efbb60(__int64, __int64*, char);
+__int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
+__int64 GameHr_efbb60(__int64, __int64*, char);
 __int64 ScheduleNatives_869ec0();
 __int64 Unit_6cfa20(__int64);
 __int64 game_HashString(__int64 result);
@@ -138,7 +138,7 @@ LABEL_21:
   }
   v20_.v21 = (__int64*)&GameData_1aa0a93;
   v20_.v20 = (__int64 (**)(void))game_HashString((__int64)&GameData_1aa0a93);
-  GameRoutine_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v20_.v20, 1u);
+  GameHr_9b11a0(&GameData_21f61c0, (unsigned __int64*)&v20_.v20, 1u);
   GmapSituation_14dc380();
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
@@ -150,7 +150,7 @@ LABEL_21:
         *(_BYTE*)(GameData_21f3d10 + 11) = 1;
         v20_.v20 = nullptr;
         v20_.v21 = nullptr;
-        GameRoutine_efbb60(*(_QWORD*)GameData_212dbf0[0], (__int64*)&v20_.v20,
+        GameHr_efbb60(*(_QWORD*)GameData_212dbf0[0], (__int64*)&v20_.v20,
                            0);
         if (game_script_hub_talk_g_select_menu != 0) {
           *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 12;

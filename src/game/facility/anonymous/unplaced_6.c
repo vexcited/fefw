@@ -15,7 +15,7 @@ extern __int16 GameData_224ae48;
 extern __int64 GameData_212dce8;
 extern __int64 GameData_21ec7b8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_facility_anonymous_196c0e0(__int64 a1);
 void game_facility_anonymous_197c740(__int64 a1);
@@ -73,7 +73,7 @@ void game_facility_anonymous_196c0e0(__int64 a1)
   if (GameData_21ec7b8 == 0 && v10 != nullptr) {
     v12 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          1376, 16, 0);
-    GameRoutine_1130770(v12, v10, nullptr);
+    GameHr_1130770(v12, v10, nullptr);
     v13 = *(_QWORD*)(a1 + 40);
     if (v13 != 0) {
       *(_QWORD*)(v13 + 48) = v12;
@@ -151,7 +151,7 @@ void game_facility_anonymous_197c740(__int64 a1)
   if (GameData_21ec7b8 == 0 && v5 != nullptr) {
     v7 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v7, v5, nullptr);
+    GameHr_1130770(v7, v5, nullptr);
     v8 = *(_QWORD*)(a1 + 40);
     if (v8 != 0) {
       *(_QWORD*)(v8 + 48) = v7;

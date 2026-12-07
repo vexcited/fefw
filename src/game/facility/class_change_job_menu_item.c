@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_95eaa0(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_19a9be0(_QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -14,7 +14,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 __int64 ClassChangeJobMenuItem_DrawText(_QWORD* a1);
 __attribute__((swiftcall)) void game_95eaa0(PSEUDO_X8, __int64 result, __int64);
-__int64 GameRoutine_1952d00(__int64, __int64, __int64);
+__int64 GameHr_1952d00(__int64, __int64, __int64);
 extern __int64 (*GameData_20416b0[])();
 extern __int64 GameData_21f3ff8;
 extern __int64 game_facility_FacilityView_instance_;
@@ -25,7 +25,7 @@ GameRoutine_1587740_alt1(PSEUDO_X8, __int64*,
                          __int64*) __asm__("GameRoutine_1587740");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_157ac20_alt1(__int64*, __int64, char,
-                                 char) __asm__("GameRoutine_157ac20");
+                                 char) __asm__("GameHr_157ac20");
 __int64 JobIcon_19a9be0(__int64, __int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -156,7 +156,7 @@ __int64 ClassChangeJobMenuItem_16b3c70(__int64 a1)
     v8_.v8[0] = GameData_20416b0;
     v8_.v8[1] = v6;
     v8_.v9 = v8_.v8;
-    GameRoutine_1952d00(result, 0, (__int64)v8_.v8);
+    GameHr_1952d00(result, 0, (__int64)v8_.v8);
     result = (__int64)v8_.v9;
     if (v8_.v9 == v8_.v8) {
       v7 = 32;

@@ -4,9 +4,9 @@
 
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_155ea30(_QWORD);
-__int64 GameRoutine_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_17b8e80(_QWORD, _QWORD);
-__int64 GameRoutine_17b8f40(_QWORD, _QWORD);
+__int64 GameHr_1567000(_QWORD, _QWORD);
+__int64 GameHr_17b8e80(_QWORD, _QWORD);
+__int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 GameRoutine_947000(void);
 extern __int64 (*GameData_2119b98[])();
 extern __int64 GameData_21f1668;
@@ -49,7 +49,7 @@ __int64 UIVisibleBinder_Unknown4(__int64 result)
     if ((result & 1) != 0) {
       result = *v2;
       if (*v2 != 0) {
-        result = GameRoutine_17b8f40(result, 1);
+        result = GameHr_17b8f40(result, 1);
       }
       *(_BYTE*)(v1 + 20) |= 2u;
     }
@@ -62,13 +62,13 @@ __int64 UIVisibleBinder_Unknown4(__int64 result)
       v3 = *(_QWORD*)(GameData_21f1668 + 8);
       GameRoutine_155e830(*(_QWORD*)(v3 + 16), 0);
       if (*v2 != 0) {
-        GameRoutine_17b8f40(*v2, 1);
+        GameHr_17b8f40(*v2, 1);
       }
       result = game_gameui_Footer_instance_;
       v4 = *(_DWORD*)(v3 + 5856) & 0xFFFEFFFF;
       *(_DWORD*)(v3 + 5856) = v4;
       if (result != 0) {
-        result = GameRoutine_1567000(result, 0);
+        result = GameHr_1567000(result, 0);
         v4 = *(_DWORD*)(v3 + 5856);
       }
       *(_DWORD*)(v3 + 5856) = v4 & 0xFFFDFFFF;
@@ -96,7 +96,7 @@ __int64 UIVisibleBinder_Unknown5(__int64 result)
     GameRoutine_155e830(*(_QWORD*)(v2 + 16), 1);
     result = game_hub_ProgressEventView_instance_;
     if (game_hub_ProgressEventView_instance_ != 0) {
-      result = GameRoutine_17b8e80(game_hub_ProgressEventView_instance_, 1);
+      result = GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);
     }
     *(_DWORD*)(v2 + 5856) |= 0x10000u;
   }
@@ -118,7 +118,7 @@ __int64 UIVisibleBinder_Destructor_195a940(__int64 result)
     if ((result & 1) != 0) {
       result = *v2;
       if (*v2 != 0) {
-        result = GameRoutine_17b8f40(result, 1);
+        result = GameHr_17b8f40(result, 1);
       }
       *(_BYTE*)(v1 + 12) |= 2u;
     }
@@ -131,7 +131,7 @@ __int64 UIVisibleBinder_Destructor_195a940(__int64 result)
       v3 = *(_QWORD*)(GameData_21f1668 + 8);
       LayoutAccessor_155e830(*(_QWORD*)(v3 + 16), 0);
       if (*v2 != 0) {
-        GameRoutine_17b8f40(*v2, 1);
+        GameHr_17b8f40(*v2, 1);
       }
       result = game_gameui_Footer_instance_;
       v4 = *(_DWORD*)(v3 + 5856) & 0xFFFEFFFF;
@@ -165,7 +165,7 @@ __int64 UIVisibleBinder_DeletingDestructor(__int64 result)
     LayoutAccessor_155e830(*(_QWORD*)(v2 + 16), 1);
     result = game_hub_ProgressEventView_instance_;
     if (game_hub_ProgressEventView_instance_ != 0) {
-      result = GameRoutine_17b8e80(game_hub_ProgressEventView_instance_, 1);
+      result = GameHr_17b8e80(game_hub_ProgressEventView_instance_, 1);
     }
     *(_DWORD*)(v2 + 5856) |= 0x10000u;
   }

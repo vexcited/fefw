@@ -4,9 +4,9 @@
 
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
-__int64 GameRoutine_9312c0(_QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ce2bc0(_QWORD, _QWORD);
+__int64 GameHr_9312c0(_QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_hub_anonymous_ce2bc0(_QWORD, _QWORD);
 __int64 RidePool_93c4f0(_QWORD, _QWORD, _QWORD);
 __int64 Unit_9313d0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -120,10 +120,10 @@ __int64 NamingRideMenuItem_Unknown25(__int64 a1)
   v37_.v39 = 0xFFFF0006FFFF0005LL;
   v37_.v40 = 0xFFFF0008FFFF0007LL;
   v27_.v28 =
-      GameRoutine_a4dbe0(v3, "MID_CharaMaking_Swkbd_Header", 0, v37_.v37);
+      task_a4dbe0(v3, "MID_CharaMaking_Swkbd_Header", 0, v37_.v37);
   v27_.v29 = strlen(v27_.v28);
   v4 = GameData_212cf88[0];
-  v27_.v27[0] = GameRoutine_9312c0(
+  v27_.v27[0] = GameHr_9312c0(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)GameData_212cf88[0] + 8LL) + 120LL) +
       ((__int64)*(int*)(a1 + 40) << 6));
   v27_.v27[1] = strlen(v27_.v27[0]);
@@ -132,7 +132,7 @@ __int64 NamingRideMenuItem_Unknown25(__int64 a1)
   *(__n128*)&v7 = snd_Fade_Fade_10c830(v37_.v37, 0.0);
   snd_Wind_mute(v6, v37_.v37, v7);
   snd_Fade_Destroy_Fade(v37_.v37);
-  GameRoutine_ce2bc0(v2 + 85, v27_.v27);
+  game_hub_anonymous_ce2bc0(v2 + 85, v27_.v27);
   v8 = *(_QWORD*)(*v5 + 16);
   *(__n128*)&v9 = snd_Fade_Fade_10c830(v37_.v37, 0.0);
   snd_Wind_resumeMute(v8, v37_.v37, v9);

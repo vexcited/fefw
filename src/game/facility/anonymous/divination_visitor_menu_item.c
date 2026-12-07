@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e7650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_94bdc0(_QWORD);
+__int64 game_facility_15e7650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameHr_94bdc0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
@@ -13,7 +13,7 @@ __int64 DivinationVisitorMenuItem_Unknown73(__int64 a1);
 extern __int64 GameData_226dcb0;
 __int64
 game_facility_anonymous_DivinationVisitorMenuItem_ACall_closure_Invoke();
-_QWORD* GameRoutine_13fa790(__int64, __int64, __int64, __int64, __int64);
+_QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 extern __int64 (*GameData_211b298[])();
 extern __int64 (*GameData_211b318[])();
@@ -151,17 +151,17 @@ __int64 DivinationVisitorMenuItem_Unknown73(__int64 a1)
   else {
     v4 = v1 + 848;
   }
-  v5 = GameRoutine_16ee370(v11_.v11, v4,
+  v5 = GameHr_16ee370(v11_.v11, v4,
                            "MID_DivinationMenu_DivinationVisiter_Help");
-  v6 = GameRoutine_94bdc0(v5);
+  v6 = GameHr_94bdc0(v5);
   v7 = v6;
   v10[4] = 0;
-  GameRoutine_15e7650(v11_.v11, v6, v10);
+  game_facility_15e7650(v11_.v11, v6, v10);
   v8 = *(_DWORD*)(a1 + 84);
   v11_.v14 = (v7 & 0x10) != 0;
   v11_.v12 = 0;
   v11_.v13 = v8;
-  return GameRoutine_16ee520(v11_.v11);
+  return GameHr_16ee520(v11_.v11);
 }
 
 __int64 game_facility_anonymous_DivinationVisitorMenuItem_ACall_closure_Invoke()

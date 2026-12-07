@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1469730(_QWORD, _QWORD);
+__int64 SceneCharacterBuilder_1469730(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 LoadStateIdle_Unknown2(__int64 a1, __int64 a2);
@@ -19,7 +19,7 @@ __int64 LoadStateIdle_Unknown2(__int64 a1, __int64 a2)
 
   v3 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       16, 16, 0);
-  result = GameRoutine_1469730(v3, a2);
+  result = SceneCharacterBuilder_1469730(v3, a2);
   *(_QWORD*)(a2 + 16) = v3;
   return result;
 }

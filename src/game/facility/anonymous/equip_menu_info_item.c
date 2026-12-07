@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 Util_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD);
-__int64 GameRoutine_157b5c0(_QWORD, _QWORD);
+__int64 GameHr_157b5c0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 game_g_empty_item;
@@ -28,7 +28,7 @@ __int64 EquipMenuInfo_Item_Unknown58(__int64 a1)
   else {
     v3 = (__int64*)(v2 + 8 * v1 + 828);
   }
-  return GameRoutine_157b5c0(v2, v3);
+  return GameHr_157b5c0(v2, v3);
 }
 
 __int64 EquipMenuInfo_Item_Unknown55(__int64 a1)
@@ -82,7 +82,7 @@ LABEL_6:
     v7 = (__int64*)(v6 + 8 * v5 + 828);
   }
   v8 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);
-  GameRoutine_15792c0(v4, v7, 0, 1, v6, "L_Icon", "T_Txt", v8 & 1);
+  Util_15792c0(v4, v7, 0, 1, v6, "L_Icon", "T_Txt", v8 & 1);
   v9 = *(_QWORD*)(a1 + 56);
   if (v9 == 0) {
     goto LABEL_13;
@@ -100,7 +100,7 @@ LABEL_6:
     std___1___shared_weak_count___release_weak(v11);
     v13 = v16;
     if (v16 != nullptr) {
-      return GameRoutine_1562cf0(v13, "Info");
+      return LayoutAccessor_1562cf0(v13, "Info");
     }
     goto LABEL_13;
   }
@@ -108,7 +108,7 @@ LABEL_6:
   LABEL_13:
     v13 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1562cf0(v13, "Info");
+  return LayoutAccessor_1562cf0(v13, "Info");
 }
 
 #pragma GCC visibility pop

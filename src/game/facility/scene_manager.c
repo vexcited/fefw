@@ -3,18 +3,18 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1390f60(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_13fc020(_QWORD, _QWORD);
+__int64 GameHr_13fc020(_QWORD, _QWORD);
 __int64 GameRoutine_13fc4d0(_QWORD);
-__int64 GameRoutine_13fcbc0(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_13fcbc0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_13fed60(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_144e320(_QWORD);
-__int64 GameRoutine_1488aa0(_QWORD);
-__int64 GameRoutine_1951980(_QWORD, _QWORD);
-__int64 GameRoutine_1953500(_QWORD);
-__int64 GameRoutine_66ae00(_QWORD);
+__int64 GameHr_1488aa0(_QWORD);
+__int64 GameHr_1951980(_QWORD, _QWORD);
+__int64 game_facility_1953500(_QWORD);
+__int64 GameHr_66ae00(_QWORD);
 __int64 GameRoutine_7a88a0(_QWORD);
 __int64 GameRoutine_9a4300(_QWORD);
-__int64 GameRoutine_e1d240(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_e1d240(_QWORD, _QWORD, _QWORD);
 __int64 SceneCharacter_13ff850(_QWORD);
 __int64 SceneManager_1389860(__int64 result);
 __int64 SceneManager_138a760_alt1(_QWORD) __asm__("SceneManager_138a760");
@@ -102,7 +102,7 @@ __attribute__((swiftcall)) void game_13f84c0(PSEUDO_X8, _BYTE*);
 __int64 GameRoutine_14127e0(__int64, unsigned __int8*);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_7a88a0_alt1(__int64*) __asm__("GameRoutine_7a88a0");
-__int64 GameRoutine_ad7390(_QWORD*);
+__int64 GameHr_ad7390(_QWORD*);
 __int64 GameRoutine_ecb40(void);
 __int64 SceneCharacter_13ff750(_QWORD);
 __int64 SceneCharacter_13ff750_alt1(__int64) __asm__("SceneCharacter_13ff750");
@@ -142,7 +142,7 @@ extern __int64 eft_g_effectSystem;
 extern __int64 game_GameModeData_instance_;
 extern int GameData_1aced17;
 float game_facility_1410900(__int64, __int64);
-unsigned __int64 GameRoutine_682bc0(_QWORD*, __int64);
+unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 void SceneCharacterMovement_1417e70(__int64, char);
 void __attribute__((noreturn))
 GameRoutine_138ec50_alt1() __asm__("GameRoutine_138ec50");
@@ -178,7 +178,7 @@ __attribute__((swiftcall)) void SceneManager_13910f0(PSEUDO_X8 x8_, __int64 a1);
 __n128 SceneManager_FacilityMapArgs_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "SceneManager_FacilityMapArgs_DeletingDestructor");
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, float32x4_t*);
-__int64 GameRoutine_14886c0(__int64 result, long double);
+__int64 game_facility_anonymous_14886c0(__int64 result, long double);
 __int64 SceneCharacter_13ffd30(__int64);
 extern __int64 GameData_212dce8;
 __int64 game_facility_SceneManager_SceneManager_lambda0_Invoke(__int64 a1,
@@ -187,12 +187,12 @@ __attribute__((swiftcall)) void
 GameRoutine_1390f60_alt1(PSEUDO_X8, _QWORD* result,
                          _QWORD*) __asm__("GameRoutine_1390f60");
 __int64*
-GameRoutine_1488aa0_alt1(__int64* result) __asm__("GameRoutine_1488aa0");
+GameRoutine_1488aa0_alt1(__int64* result) __asm__("GameHr_1488aa0");
 __int64* GameRoutine_e1d240_alt1(__int64, __int64*,
-                                 __int64*) __asm__("GameRoutine_e1d240");
+                                 __int64*) __asm__("GameHr_e1d240");
 __int64 GameRoutine_1951980_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1951980");
-__int64 GameRoutine_1953500_alt1(__int64 result) __asm__("GameRoutine_1953500");
+                                 __int64) __asm__("GameHr_1951980");
+__int64 GameRoutine_1953500_alt1(__int64 result) __asm__("game_facility_1953500");
 __int64 SceneCharacter_13ff850_alt1(__int64) __asm__("SceneCharacter_13ff850");
 __int64 game_facility_144e320(__int64);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -212,7 +212,7 @@ void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void game_facility_SceneManager_ShowMob(__int64 a1, const char** a2);
 __int64 GameHr_14127e0(__int64, unsigned __int8*);
 __int64 GameHr_7a88a0(__int64*);
-__int64 GameRoutine_66ae00_alt1(__int64 result) __asm__("GameRoutine_66ae00");
+__int64 GameRoutine_66ae00_alt1(__int64 result) __asm__("GameHr_66ae00");
 __int64 SceneCharacterMovement_1417e70_alt1(__int64 result, char) __asm__(
     "SceneCharacterMovement_1417e70");
 __int64 SceneCharacter_13fed60_alt1(__int64, __int64*, __int64*,
@@ -1872,7 +1872,7 @@ __int64 SceneManager_138c520(_QWORD* a1, __int64* a2, _BYTE* a3, __int64* a4)
     else {
       v32 = (char*)v43_.v46 + 1;
     }
-    GameRoutine_682bc0(&v43_.v43, (__int64)v32);
+    GameHr_682bc0(&v43_.v43, (__int64)v32);
     SceneCharacterAppearance_140ed50((void*)(&v43_.v44), &v43_.v43, a3);
     v33 = v43_.v44;
     v34 = v43_.v45;
@@ -2684,8 +2684,8 @@ __int64 SceneManager_138dac0(__int64 a1, unsigned __int8* a2, __int64 a3,
     else {
       v19 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 224, 16, 0);
-      GameRoutine_13fc020(v19, a2);
-      GameRoutine_13fcbc0(v19, a3, a4);
+      GameHr_13fc020(v19, a2);
+      game_facility_13fcbc0(v19, a3, a4);
     }
     v20 = SceneManager_138dbe0_alt1(a1, v19);
   }
@@ -3066,7 +3066,7 @@ __int64 SceneManager_138e060(_QWORD* a1)
       v15 = *v11;
       v16 = *(_QWORD*)(*v11 + 136);
       if (v16 != 0 && (*(_BYTE*)(v16 + 165) != 1 ||
-                       (GameRoutine_ad7390((_QWORD*)v16) & 1) == 0)) {
+                       (GameHr_ad7390((_QWORD*)v16) & 1) == 0)) {
         v12 = *(_DWORD*)(v15 + 132);
         v13 = __OFSUB__(v12, 1);
         v14 = v12 - 1;
@@ -3749,7 +3749,7 @@ __int64 game_facility_SceneManager_SceneManager_lambda0_Invoke(__int64 a1,
   }
   result = GameData_224ae20;
   if (GameData_224ae20 != 0) {
-    return GameRoutine_14886c0(GameData_224ae20, a2);
+    return game_facility_anonymous_14886c0(GameData_224ae20, a2);
   }
   return result;
 }

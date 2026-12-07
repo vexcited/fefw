@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_16d88b0(__int64, __int64, const char*, __int64, __int64,
+_QWORD* GameHr_16d88b0(__int64, __int64, const char*, __int64, __int64,
                             __int64);
-_QWORD* GameRoutine_9d1500(__int64, __int64, const char*, __int64, __int64,
+_QWORD* GameHr_9d1500(__int64, __int64, const char*, __int64, __int64,
                            __int64);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
 __int64 GameRoutine_930b90(__int64, __int64);
@@ -88,7 +88,7 @@ __int64 game_facility_16d8030(__int64 a1)
   f_.v41 = f_.v40;
   f_.v40[0] = GameData_209a808;
   f_.v38[0] = GameData_209a808;
-  v4 = GameRoutine_16d88b0(v3, (__int64)"MID_ReinforceMenu_Confirm",
+  v4 = GameHr_16d88b0(v3, (__int64)"MID_ReinforceMenu_Confirm",
                            "MID_Shop_Consumption", (__int64)f_.v27,
                            (__int64)f_.v40, (__int64)f_.v38);
   if (f_.v39 == f_.v38) {
@@ -365,7 +365,7 @@ __int64 game_facility_16da080(__int64 a1)
   f_.v33 = f_.v32;
   f_.v32[0] = GameData_209bc68;
   f_.v30[0] = GameData_209bc68;
-  v4 = GameRoutine_9d1500(v3, (__int64)"MID_EducateMenu_Confirm",
+  v4 = GameHr_9d1500(v3, (__int64)"MID_EducateMenu_Confirm",
                           "MID_Shop_Consumption", (__int64)f_.v19,
                           (__int64)f_.v32, (__int64)f_.v30);
   if (f_.v31 == f_.v30) {

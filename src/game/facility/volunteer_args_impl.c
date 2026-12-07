@@ -12,7 +12,7 @@ extern _UNKNOWN GameData_1ab3bd9;
 extern _UNKNOWN GameData_1ada589;
 extern _UNKNOWN GameData_1af900a;
 extern __int64 game_GameModeData_instance_;
-float GameRoutine_143f400(_QWORD);
+float GameHr_143f400(_QWORD);
 __int64 VolunteerArgs_9582f0(__int64 a1, char a2);
 __int64 VolunteerArgs_958d60(__int64 a1, char a2);
 
@@ -238,7 +238,7 @@ __int64 VolunteerArgs_9582f0(__int64 a1, char a2)
 LABEL_84:
   v33[1] = &GameData_1aa0aa7;
   v33[0] = game_HashString(&GameData_1aa0aa7);
-  return (unsigned int)(int)(float)(GameRoutine_143f400(v33) * v2);
+  return (unsigned int)(int)(float)(GameHr_143f400(v33) * v2);
 }
 
 __int64 VolunteerArgs_958d60(__int64 a1, char a2)

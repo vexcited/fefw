@@ -6,7 +6,7 @@ extern _QWORD GameData_1c13200[17];
 __int64
 game_facility_ItemShopMenuInfo_ItemShopMenuInfo_lambda0_Invoke(__int64 result,
                                                                __int64 a2);
-__int64 GameRoutine_8a29c0(__int64 result, __int64);
+__int64 GameHr_8a29c0(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_20f47f0[])();
@@ -133,7 +133,7 @@ void game_facility_ItemShopMenuInfo_ItemShopMenuInfo(__int64* a1, __int64 a2,
   v44_.v44[0] = GameData_20f47f0;
   v44_.v44[1] = &v46;
   v44_.v45 = v44_.v44;
-  GameRoutine_8a29c0(a2, (__int64)v44_.v44);
+  GameHr_8a29c0(a2, (__int64)v44_.v44);
   if (v44_.v45 == v44_.v44) {
     v18 = 32;
   }

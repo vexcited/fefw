@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_93f620(void);
+__int64 game_93f620(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_2246cb0;
 extern __int64 fw_memory_g_heap_manager;
@@ -20,7 +20,7 @@ __int64 SortiePlanTrainingArgs_14272f0(__int64 a1);
 __attribute__((swiftcall)) void
 game_12dd620(PSEUDO_X8, unsigned __int16* result, int, int, int);
 __attribute__((swiftcall)) void game_93fa20(PSEUDO_X8, __int64, char);
-__int64 GameRoutine_940640(_QWORD*, __int64**);
+__int64 GameHr_940640(_QWORD*, __int64**);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -324,7 +324,7 @@ LABEL_19:
 LABEL_20:
   (*(void (**)(__int64))(*v2 + v9))((__int64)v2);
 LABEL_21:
-  GameRoutine_940640((_QWORD*)(a1 + 8), &v11_.v11);
+  GameHr_940640((_QWORD*)(a1 + 8), &v11_.v11);
   if (v11_.v11 != nullptr) {
     v11_.v12 = v11_.v11;
     v10 = 128;
@@ -343,7 +343,7 @@ __int64 SortiePlanTrainingArgs_Unknown4(__int64 a1)
   if (GameData_2246cb0 != 0) {
     *(_QWORD*)(GameData_2246cb0 + 160) = *(_QWORD*)(GameData_2246cb0 + 152);
   }
-  result = GameRoutine_93f620();
+  result = game_93f620();
   *(_BYTE*)(a1 + 64) = result;
   return result;
 }
@@ -355,7 +355,7 @@ __int64 SortiePlanTrainingArgs_14272f0(__int64 a1)
   if (GameData_2246cb0 != 0) {
     *(_QWORD*)(GameData_2246cb0 + 160) = *(_QWORD*)(GameData_2246cb0 + 152);
   }
-  result = GameRoutine_93f620();
+  result = game_93f620();
   *(_BYTE*)(a1 + 56) = result;
   return result;
 }

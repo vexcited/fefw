@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_159e2c0(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
+__int64 game_159e2c0(_QWORD, _QWORD);
 __int64 GameRoutine_170e3e0(_QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8,
@@ -37,7 +37,7 @@ _QWORD* game_facility_anonymous_TalkMenu_CheckFirstSelect(_QWORD* result);
 __int64
 game_facility_anonymous_TalkMenu_CheckFirstSelect_closure_Invoke(__int64 a1,
                                                                  __int64 a2);
-_QWORD* GameRoutine_159e2c0_alt1(__int64, char) __asm__("GameRoutine_159e2c0");
+_QWORD* GameRoutine_159e2c0_alt1(__int64, char) __asm__("game_159e2c0");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
@@ -269,9 +269,9 @@ __int64 TalkMenu_Unknown94(__int64 a1)
   if (*(_QWORD*)(a1 + 624) != 0) {
     *(_QWORD*)(a1 + 624) = 0;
   }
-  GameRoutine_155e830(a1 + 848, 0);
-  GameRoutine_155e830(a1 + 848, 1);
-  return GameRoutine_155e830(a1 + 952, 0);
+  LayoutAccessor_155e830(a1 + 848, 0);
+  LayoutAccessor_155e830(a1 + 848, 1);
+  return LayoutAccessor_155e830(a1 + 952, 0);
 }
 
 __int64 TalkMenu_Unknown136(__int64 a1, int a2, char a3)

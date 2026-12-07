@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1211bc0(_QWORD);
-__int64 GameRoutine_94cee0(void);
-__int64 GameRoutine_94d260(_QWORD);
+__int64 game_UnitUtil_GetSpotAsPlayerCorps(_QWORD);
+__int64 GameHr_94cee0(void);
+__int64 game_facility_FacilityUtil_CalcEducateSkill(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,7 +55,7 @@ __int64 FacilityUnitList_1460900_alt1(
     signed __int64 a5) __asm__("FacilityUnitList_1460900");
 _QWORD* GameRoutine_145f5d0(_QWORD* result, _QWORD*);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
-__int64 GameRoutine_145d8a0(__int64*);
+__int64 GameHr_145d8a0(__int64*);
 __int64 UnitSkillList_84ddc0(__int64 result, _WORD*, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -63,7 +63,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __n128 GameRoutine_145f010(__int64**, __int64);
-__n128 GameRoutine_145f4b0(_QWORD*, _QWORD*);
+__n128 GameHr_145f4b0(_QWORD*, _QWORD*);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern _QWORD game_g_shared_system_skills_ptr;
@@ -97,7 +97,7 @@ bool game_facility_FacilityUnitList_BuildReinforce_lambda0_Invoke(__int64 a1,
 void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
                               __int64 a5, _QWORD* a6, __int64 a7);
 _QWORD* GameRoutine_145f4b0_alt1(_QWORD* result,
-                                 _QWORD*) __asm__("GameRoutine_145f4b0");
+                                 _QWORD*) __asm__("GameHr_145f4b0");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -271,7 +271,7 @@ LABEL_22:
   }
   (*(void (**)(__int64))(*v23_.v24 + v20))((__int64)v23_.v24);
 LABEL_36:
-  GameRoutine_145d8a0((__int64*)a1);
+  GameHr_145d8a0((__int64*)a1);
   if (v10 != 0) {
     v21 = 128;
     if (*(_QWORD*)(*(_QWORD*)v13 + 200LL) == 0) {
@@ -1449,7 +1449,7 @@ LABEL_6:
 bool game_facility_FacilityUnitList_BuildEducate_lambda0_Invoke(__int64 a1,
                                                                 _QWORD* a2)
 {
-  return (unsigned int)GameRoutine_94d260(*a2) == 0;
+  return (unsigned int)game_facility_FacilityUtil_CalcEducateSkill(*a2) == 0;
 }
 
 __int64
@@ -1493,7 +1493,7 @@ bool game_facility_FacilityUnitList_GetInstructionPersonCount_lambda0_Invoke(
   v2 = *(_QWORD*)(*(_QWORD*)a2 + 392LL);
   result = false;
   if (v2 != 0) {
-    v3 = GameRoutine_94cee0();
+    v3 = GameHr_94cee0();
     if (v3 == 0 || *(_QWORD*)(*(_QWORD*)(v2 + 24) + 1672LL) !=
                        *(_QWORD*)(*(_QWORD*)(v3 + 24) + 1672LL)) {
       return true;
@@ -1549,7 +1549,7 @@ __int64 FacilityUnitList_1460260(__int64 a1, __int64 a2)
       }
       v5 = true;
       if (((1 << v9) & 0x11) != 0) {
-        v10 = GameRoutine_1211bc0(v6);
+        v10 = game_UnitUtil_GetSpotAsPlayerCorps(v6);
         v11 = *(_QWORD*)(*GameData_212c790 + 8);
         v12 = *(_DWORD*)(v11 + 56);
         v13 = *(__int64***)(v11 + 8);

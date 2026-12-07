@@ -30,9 +30,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float atan2f(long double, float);
 void SceneCharacter_1401180(__int64, float);
-void __attribute__((noreturn)) GameRoutine_8123d0(void);
+void __attribute__((noreturn)) GameHr_8123d0(void);
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1(_QWORD) __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1(_QWORD) __asm__("GameHr_8123d0");
 __n128 SceneCharacterBehaviorMove_Unknown3_alt1(__int64 a1) __asm__(
     "SceneCharacterBehaviorMove_Unknown3");
 void SceneCharacterBehaviorMove_Unknown4(float32x4_t* a1);
@@ -52,7 +52,7 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 void SceneCharacterBehaviorMove_Unknown3(__int64 a1);
 __int64 GameHr_14127e0(__int64, unsigned __int8*);
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt2() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt2() __asm__("GameHr_8123d0");
 void SceneCharacterBehaviorMove_Unknown5(__int64 a1);
 
 void SceneCharacterBehaviorMove_Unknown3(__int64 a1)
@@ -311,7 +311,7 @@ void SceneCharacterBehaviorMove_Unknown4(float32x4_t* a1)
   }
   if ((LANES128(a1[6]).n128_u8[0] & 1) == 0) {
   LABEL_112:
-    GameRoutine_8123d0();
+    GameHr_8123d0();
   }
   v9 = LANES128(a1[1]).n128_u64[0];
   v10 = *(float32x4_t**)(v9 + 192);

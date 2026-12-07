@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
-__int64 GameRoutine_94a700(_QWORD);
+__int64 GameHr_94a700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 game_gmap_GmapClock_instance_;
@@ -36,7 +36,7 @@ __int64 DiningRecipeMenuItem_Unknown55(__int64 result)
         v2 = result;
         result = v1[6];
         if (result != 0) {
-          GameRoutine_1562060(result, "T_Txt", *(_QWORD*)(v1[11] + 32LL));
+          LayoutAccessor_1562060(result, "T_Txt", *(_QWORD*)(v1[11] + 32LL));
           if (game_gmap_GmapClock_instance_ != 0) {
             v4 = game_gmap_GmapClock_instance_ + 8;
           }
@@ -45,7 +45,7 @@ __int64 DiningRecipeMenuItem_Unknown55(__int64 result)
           }
           v3 = (unsigned __int16)(*(_WORD*)(v1[11] + 52LL));
           v5 = (double)v3;
-          v6 = (double)(unsigned int)GameRoutine_94a700(v4);
+          v6 = (double)(unsigned int)GameHr_94a700(v4);
           v7 = 1.0;
           v8 = v6 / -100.0 + 1.0;
           if (v8 <= 1.0) {
@@ -64,7 +64,7 @@ __int64 DiningRecipeMenuItem_Unknown55(__int64 result)
             v10 = (int)(v9 * v5);
           }
           v11 = (*(__int64 (**)(_QWORD*))(*v1 + 560LL))(v1);
-          result = GameRoutine_16eb610(v1, 0, "L_Gold", "Icon", "T_Num", v10,
+          result = GameHr_16eb610(v1, 0, "L_Gold", "Icon", "T_Num", v10,
                                        (v11 & 0x10) != 0);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),

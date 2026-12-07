@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_928b80(_QWORD, _QWORD);
+__int64 GameHr_928b80(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_facility_FacilityUnitMenuItem_vtable[])();
 extern __int64 GameData_21f3ff8;
@@ -18,7 +18,7 @@ game_facility_anonymous_ProcPerchOnlyGazeUnitMenu_CreateBind_closure_Invoke(
 __int64 ScoutBaseProc_f6c060(__int64, _BYTE**, __int64, __int64, __int64,
                              __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
-char* GameRoutine_67ed20(_QWORD*);
+char* GameHr_67ed20(_QWORD*);
 extern __int64 (*GameData_20608e8[])();
 extern __int64 (*GameData_2060968[])();
 extern __int64* GameData_212e008[9];
@@ -69,7 +69,7 @@ game_facility_anonymous_ProcPerchOnlyGazeUnitMenu_OnUnitDecide(__int64 a1)
     v6 = game_97b2f0(v5 + 2104);
   }
   else {
-    v6 = GameRoutine_67ed20(*(_QWORD**)(v5 + 392));
+    v6 = GameHr_67ed20(*(_QWORD**)(v5 + 392));
   }
   v15_.v15[0] = GameData_20608e8;
   v15_.v15[1] = v4;
@@ -123,7 +123,7 @@ game_facility_anonymous_ProcPerchOnlyGazeUnitMenu_OnUnitDecide_closure_Invoke(
 
   v1 = GameData_21f3ff8;
   *(_QWORD*)(GameData_21f3ff8 + 56) = *(_QWORD*)(GameData_21f3ff8 + 48);
-  GameRoutine_928b80(v1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 88LL));
+  GameHr_928b80(v1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 88LL));
   if (GameData_225b938 != 0) {
     *(_DWORD*)(GameData_225b938 + 152) = 3;
   }

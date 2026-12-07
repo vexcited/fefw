@@ -7,7 +7,7 @@ _QWORD* LayoutAccessor_1560520(__int64*, __int64, const char*, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_157a130(__int64*, unsigned __int16*, char);
+__int64 GameHr_157a130(__int64*, unsigned __int16*, char);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -146,7 +146,7 @@ LABEL_18:
 LABEL_22:
   v14 = (unsigned __int16*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 560LL))(a1);
   v15 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);
-  GameRoutine_157a130(v13, v14, v15 & 1);
+  GameHr_157a130(v13, v14, v15 & 1);
   v16 = *(_QWORD*)(a1 + 56);
   if (v16 == 0) {
     goto LABEL_26;

@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1871dc0(_QWORD, _QWORD);
+__int64 GameHr_1871dc0(_QWORD, _QWORD);
 const char* ItemShopTopMenuItem_Unknown3(__int64 a1);
 __int64 ItemShopTopMenuItem_Unknown25(_QWORD* a1);
 const char* ItemShopTopMenuItem_Unknown75(__int64 a1);
-__int64 GameRoutine_143d0a0(_QWORD, _QWORD);
-__int64 GameRoutine_821090(_QWORD);
+__int64 GameHr_143d0a0(_QWORD, _QWORD);
+__int64 game_821090(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1abbc6b;
 extern __int64 game_GameModeData_instance_;
@@ -40,7 +40,7 @@ __int64 ItemShopTopMenuItem_Unknown25(_QWORD* a1)
   else {
     v3 = a1[1];
   }
-  GameRoutine_1871dc0(v3, a1 + 12);
+  GameHr_1871dc0(v3, a1 + 12);
   return 9;
 }
 
@@ -51,7 +51,7 @@ __int64 ItemShopTopMenuItem_1871d00()
   _BOOL4 v2;
   __int64 v3;
 
-  v0 = GameRoutine_821090(9);
+  v0 = game_821090(9);
   v2 = game_GameModeData_instance_ == 0 ||
        (v1 = game_GameVariableTable_Find(
             *(_QWORD*)(game_GameModeData_instance_ + 48), v0)) == 0 ||
@@ -62,7 +62,7 @@ __int64 ItemShopTopMenuItem_1871d00()
   else {
     v3 = game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  if ((GameRoutine_143d0a0(&GameData_1abbc6b, v3) & 1) != 0) {
+  if ((GameHr_143d0a0(&GameData_1abbc6b, v3) & 1) != 0) {
     return v2;
   }
   else {

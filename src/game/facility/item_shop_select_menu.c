@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_1842ee0(_QWORD, _QWORD);
+__int64 ui_1567590(_QWORD, _QWORD);
+__int64 game_1842ee0(_QWORD, _QWORD);
 __int64 ItemShopSelectMenu_1873d80(_QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_20f7088;
@@ -54,7 +54,7 @@ __int64 ItemShopSelectMenu_1874060(__int64 a1)
         v5 = false;
       }
     }
-    return GameRoutine_1567590("StatusChange", v5);
+    return ui_1567590("StatusChange", v5);
   }
   return result;
 }
@@ -95,7 +95,7 @@ __int64 game_facility_ItemShopSelectMenu_OnInit_lambda0_Invoke(__int64 a1,
   v3 = *a2;
   v4 = (*(__int64 (**)(_QWORD, _QWORD))(**(_QWORD**)(a1 + 8) + 1240LL))(
       *(_QWORD*)(a1 + 8), *a3);
-  return GameRoutine_1842ee0(v3, v4);
+  return game_1842ee0(v3, v4);
 }
 
 __int64 game_facility_ItemShopSelectMenu_SortAndFilter_lambda0_Invoke(

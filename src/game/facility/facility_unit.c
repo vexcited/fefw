@@ -9,8 +9,8 @@ unsigned __int64
 game_facility_FacilityUnit_CalcCause_lambda0_Invoke(__int64 a1,
                                                     unsigned __int8* a2);
 __int64 GameConst_7f8610(__int64);
-__int64 GameRoutine_15b74b0();
-__int64 GameRoutine_ae0660();
+__int64 ui_game_15b74b0();
+__int64 GameHr_ae0660();
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -224,7 +224,7 @@ LABEL_14:
         (v14 = *(__int64**)(v5 + 48), v15 = *(__int64**)(v5 + 56),
          v14 == v15)) {
     LABEL_23:
-      v17 = (unsigned int*)GameRoutine_ae0660();
+      v17 = (unsigned int*)GameHr_ae0660();
       if (v12 == game_gmap_SpotMgr_FindSpot(v17) &&
           (unsigned int*)v5 == game_gmap_SpotMgr_GetCurrentSpot()) {
         goto LABEL_26;
@@ -333,7 +333,7 @@ LABEL_36:
     if (v22 != 4) {
       goto LABEL_72;
     }
-    if ((GameRoutine_15b74b0() & 1) == 0) {
+    if ((ui_game_15b74b0() & 1) == 0) {
       goto LABEL_72;
     }
     v23 = *(__int64**)(*(_QWORD*)v3 + 440LL);

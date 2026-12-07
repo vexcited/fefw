@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_17048e0(__int64*);
-__int64 GameRoutine_1566440(_QWORD, _QWORD);
-__int64 GameRoutine_1873720(void);
-__int64 GameRoutine_1874560(_QWORD, _QWORD, _QWORD);
+__int64 ui_1566440(_QWORD, _QWORD);
+__int64 GameHr_1873720(void);
+__int64 GameHr_1874560(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);
 __int64 game_menu_BasicMenu_Unknown16defa0(_QWORD);
@@ -36,7 +36,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_gameui_Util_EachItemFromTransporter(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
-bool GameRoutine_159ea20(__int64, __int64, char);
+bool game_159ea20(__int64, __int64, char);
 extern _UNKNOWN* GameData_212da30;
 extern __int64 (*GameData_20a72c0[])();
 extern __int64 (*GameData_20a7340[])();
@@ -48,17 +48,17 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e010[8];
 extern __int64 GameData_212d690;
 extern __int64 ui_Manager_instance_;
-void GameRoutine_156c910(__int64, __int64, int, ...);
-void GameRoutine_157cff0(__int64*, __int64, int, char);
+void game_156c910(__int64, __int64, int, ...);
+void game_gameui_157cff0(__int64*, __int64, int, char);
 _QWORD* game_facility_anonymous_ProcItemSellMenu_AddItemList(_QWORD* a1);
 void ProcItemSellMenu_Unknown141(__int64* a1);
 _QWORD* game_facility_anonymous_ProcItemSellMenu_UpdateInfo(__int64 a1);
 _QWORD* game_facility_SellController_Clear(__int64*);
 __int64 GameRoutine_1873720_alt1(__int64, __int64,
-                                 char) __asm__("GameRoutine_1873720");
+                                 char) __asm__("GameHr_1873720");
 __int64 game_menu_BasicMenu_Unknown16defa0_alt1(float*) __asm__(
     "game_menu_BasicMenu_Unknown16defa0");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("GameRoutine_1566440");
+void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcItemSellMenu_Unknown154(__int64 a1, __int64 a2, char a3);
@@ -409,7 +409,7 @@ void ProcItemSellMenu_Unknown141(__int64* a1)
       ++v17;
     } while (v17 != v18);
   }
-  GameRoutine_157cff0(v19, (__int64)"T_Num", v20, 0);
+  game_gameui_157cff0(v19, (__int64)"T_Num", v20, 0);
   v31 = ui_LayoutAccessor_FindPane(v19, (__int64)"Icon");
   if (v31 != 0) {
     v32 = __dynamic_cast(v31, GameData_212d670[0], GameData_212d678[0], 0);
@@ -447,7 +447,7 @@ void ProcItemSellMenu_Unknown141(__int64* a1)
   if (v42 != 0) {
     v43 = __dynamic_cast(v42, GameData_212d670[0], GameData_212d690, 0);
     if (v43 != 0) {
-      GameRoutine_156c910(v43, (__int64)"%d", 1, v38);
+      game_156c910(v43, (__int64)"%d", 1, v38);
     }
   }
 }
@@ -575,7 +575,7 @@ __int64 ProcItemSellMenu_Unknown160(__int64 a1, __int64* a2)
     *(_QWORD*)(v2 + 20) = 0x200000007LL;
   }
   a2[1] = v5;
-  return GameRoutine_1874560(a1, a2, 1);
+  return GameHr_1874560(a1, a2, 1);
 }
 
 _QWORD* game_facility_anonymous_ProcItemSellMenu_UpdateInfo(__int64 a1)
@@ -595,7 +595,7 @@ _QWORD* game_facility_anonymous_ProcItemSellMenu_UpdateInfo(__int64 a1)
   v9_.v9[0] = GameData_20a72c0;
   v9_.v9[1] = a1;
   v9_.v10 = v9_.v9;
-  v3 = GameRoutine_159ea20(v2, (__int64)v9_.v9, 1);
+  v3 = game_159ea20(v2, (__int64)v9_.v9, 1);
   if (v9_.v10 == v9_.v9) {
     v4 = 32;
   }

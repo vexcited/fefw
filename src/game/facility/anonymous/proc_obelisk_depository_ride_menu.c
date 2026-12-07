@@ -4,18 +4,18 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15e0120(_QWORD);
-__int64 GameRoutine_15e0200(_QWORD);
-__int64 GameRoutine_15e04f0(_QWORD);
+__int64 ui_1567590(_QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 UnitUtil_15e0120(_QWORD);
+__int64 UnitUtil_15e0200(_QWORD);
+__int64 UnitUtil_15e04f0(_QWORD);
 __int64 GameRoutine_185c7a0(void);
-__int64 GameRoutine_1862240(_QWORD, _QWORD);
-__int64 GameRoutine_1a06b90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_93cc20(_QWORD, _QWORD);
-__int64 GameRoutine_9d0620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9d0bc0(__int64);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_1862240(_QWORD, _QWORD);
+__int64 GameHr_1a06b90(_QWORD, _QWORD, _QWORD);
+__int64 RidePool_93cc20(_QWORD, _QWORD);
+__int64 GameHr_9d0620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_facility_anonymous_9d0bc0(__int64);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_AnimalPoolMenu_Unknown148(_QWORD, _QWORD);
@@ -52,8 +52,8 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown149(__int64 a1, __int64 a2,
                                                  int a6);
 __int64 ProcObeliskDepositoryRideMenu_Unknown151(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16f9b50(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_931120(_QWORD);
+__int64 Message_16f9b50(_QWORD, _QWORD, _QWORD);
+__int64 Unit_931120(_QWORD);
 __int64 RidePool_93d820(_QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 strlen(_QWORD);
@@ -67,13 +67,13 @@ game_facility_anonymous_ProcObeliskDepositoryRideMenu_OnAddItemList_closure_Invo
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 AnimalPoolMenu_1862830(__int64);
 __int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("GameRoutine_1567590");
+                                 char) __asm__("ui_1567590");
 __int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
 __int64 GameRoutine_930b90(__int64, __int64);
-__int64 GameRoutine_930ee0(_QWORD*, _QWORD*);
+__int64 GameHr_930ee0(_QWORD*, _QWORD*);
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
 bool GameRoutine_19efcc0(_QWORD*, _QWORD*);
-bool GameRoutine_930fd0(unsigned __int8*, unsigned __int8*);
+bool GameHr_930fd0(unsigned __int8*, unsigned __int8*);
 extern __int64* GameData_212c8a0;
 extern __int64* GameData_212c8b0[11];
 extern __int64* GameData_212cd68[26];
@@ -81,13 +81,13 @@ bool ProcObeliskDepositoryRideMenu_Unknown150(__int64 a1, _DWORD* a2,
                                               _DWORD* a3);
 __int64 ProcObeliskDepositoryRideMenu_Unknown152(__int64 a1);
 __int64 GameRoutine_1862240_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1862240");
+                                 __int64) __asm__("game_menu_1862240");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void LayoutAccessor_1562060(__int64*, __int64, _BYTE*);
 void ProcObeliskDepositoryRideMenu_Unknown85(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -199,7 +199,7 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown109(__int64 a1)
   v16_.v17 = v16_.v16;
   v14_.v14[0] = GameData_1fb7880;
   v12_.v12[0] = GameData_1fb7880;
-  v7 = GameRoutine_9d0620(v3, &v18, v16_.v16, v14_.v14, v12_.v12);
+  v7 = GameHr_9d0620(v3, &v18, v16_.v16, v14_.v14, v12_.v12);
   if (v12_.v13 == v12_.v12) {
     v8 = 32;
   }
@@ -234,7 +234,7 @@ LABEL_16:
     (*(void (**)(__int64))(*v16_.v17 + v10))((__int64)v16_.v17);
   }
   v11 = (*(__int64 (**)(__int64))(*(_QWORD*)v5 + 560LL))(v5);
-  GameRoutine_1a06b90(v7 + 1496, v11, 1);
+  GameHr_1a06b90(v7 + 1496, v11, 1);
   return 12;
 }
 
@@ -260,7 +260,7 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown139(_QWORD* a1)
   v2 = a1[29];
   if (a1[30] == v2) {
     v14 = true;
-    return GameRoutine_1567590("Release", v14);
+    return ui_1567590("Release", v14);
   }
   v3 = 0;
   while (1) {
@@ -327,7 +327,7 @@ LABEL_32:
 
 LABEL_14:
   v14 = v12 == 0 || v12 == a1[43];
-  return GameRoutine_1567590("Release", v14);
+  return ui_1567590("Release", v14);
 }
 
 void ProcObeliskDepositoryRideMenu_Unknown141(__int64 a1, __int64* a2)
@@ -421,10 +421,10 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown148(__int64 a1, __int64 a2)
 {
   _BYTE v5[20];
 
-  GameRoutine_15e0120(v5);
-  GameRoutine_15e0200(v5);
+  UnitUtil_15e0120(v5);
+  UnitUtil_15e0200(v5);
   game_menu_AnimalPoolMenu_Unknown148(a1, a2);
-  return GameRoutine_15e04f0(v5);
+  return UnitUtil_15e04f0(v5);
 }
 
 __int64 ProcObeliskDepositoryRideMenu_Unknown149(__int64 a1, __int64 a2,
@@ -448,7 +448,7 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown149(__int64 a1, __int64 a2,
   *(_BYTE*)(v10 + 82) = 1;
   *(_QWORD*)v10 = game_facility_anonymous_ObeliskDepositoryRideMenuItem_vtable;
   *(_QWORD*)(v10 + 8) = 0;
-  GameRoutine_9d0bc0(v10);
+  game_facility_anonymous_9d0bc0(v10);
   return v10;
 }
 
@@ -673,7 +673,7 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown151(__int64 a1)
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
   v3_.v3[2] = &v5;
-  GameRoutine_93cc20(*(_QWORD*)(GameData_21f42d0 + 8), v3_.v3);
+  RidePool_93cc20(*(_QWORD*)(GameData_21f42d0 + 8), v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;
@@ -713,9 +713,9 @@ __int64 ProcObeliskDepositoryRideMenu_Unknown152(__int64 a1)
                *(_DWORD*)((char*)GameData_212c8b0[0] +
                           (unsigned __int64)((_UNKNOWN**)0x8LL)) &&
            (v5 = v3,
-            (GameRoutine_930ee0((_QWORD*)v3 + 2, GameData_212c8b0[0] + 2) &
+            (GameHr_930ee0((_QWORD*)v3 + 2, GameData_212c8b0[0] + 2) &
              1) != 0) &&
-           GameRoutine_930fd0(v5 + 40, (unsigned __int8*)v4 + 40);
+           GameHr_930fd0(v5 + 40, (unsigned __int8*)v4 + 40);
       return GameRoutine_1567590_alt1((__int64)"Release", v6);
     }
   }
@@ -732,13 +732,13 @@ game_facility_anonymous_ProcObeliskDepositoryRideMenu_ZRCall_closure_Invoke(
   _QWORD v5[2];
 
   v1 = *(_QWORD*)(a1 + 8);
-  v4[0] = GameRoutine_931120(
+  v4[0] = Unit_931120(
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)GameData_212cf88[0] + 8LL) + 120LL) +
       ((__int64)*(int*)(*(_QWORD*)(a1 + 16) + 40LL) << 6));
   v5[0] = "MID_ReleaseMenu_Result";
   v5[1] = 22;
   v4[1] = strlen(v4[0]);
-  GameRoutine_16f9b50(v1, v5, v4);
+  Message_16f9b50(v1, v5, v4);
   RidePool_93d820(*(unsigned int*)(*(_QWORD*)(a1 + 16) + 40LL));
   (*(void (**)(__int64))(*(_QWORD*)v1 + 1112LL))(v1);
   return 2;

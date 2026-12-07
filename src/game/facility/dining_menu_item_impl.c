@@ -4,12 +4,12 @@
 
 _QWORD* GameRoutine_15e7650(_QWORD* result, int, __int64);
 __int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
+__int64 GameHr_16ee520(_QWORD);
 __int64 GameRoutine_16ef100(_QWORD, _QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
-__int64 GameRoutine_1789cf0(_QWORD, _QWORD);
-__int64 GameRoutine_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
+__int64 game_menu_1789cf0(_QWORD, _QWORD);
+__int64 GameHr_17b8f40(_QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_f369a0(_QWORD, _QWORD);
 __int64 VolunteerArgs_947af0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -42,8 +42,8 @@ _QWORD* game_facility_15e7650(_QWORD* result, int, __int64);
 __int64 GameHr_16ef100(_QWORD*, const char*);
 __int64 VolunteerArgs_947af0_alt1() __asm__("VolunteerArgs_947af0");
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520_alt1(__int64) __asm__("GameRoutine_16ee520");
-void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_16ef210");
+void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
+void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameHr_16ef210");
 __int64 DiningMenuItem_15f48a0(__int64 a1, _QWORD* a2, __int64 a3);
 void DiningMenuItem_15f4c60(_QWORD* a1);
 
@@ -74,7 +74,7 @@ _QWORD* DiningMenuItem_13fb2e0(__int64 a1)
 
   v2 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1216, 16, 0);
-  GameRoutine_1789cf0(v2, "DiningUnitMenu");
+  game_menu_1789cf0(v2, "DiningUnitMenu");
   v3 = GameData_21312e0[0];
   *(_QWORD*)(v2 + 1184) = 0;
   *(_QWORD*)(v2 + 1192) = 0;
@@ -94,7 +94,7 @@ _QWORD* DiningMenuItem_13fb2e0(__int64 a1)
   *(_QWORD*)(v2 + 1056) =
       game_facility_anonymous_ProcDiningUnitMenu_vtable + 189;
   *(_DWORD*)(*GameData_212dcd0 + 8) = -1;
-  GameRoutine_657850(v2, GameData_212c730, "ProcDiningUnitMenu", 1, a1);
+  ProcInst_657850(v2, GameData_212c730, "ProcDiningUnitMenu", 1, a1);
   v20 = v2;
   result = v18_.v18;
   v18_.v18[0] = GameData_2038448;
@@ -172,7 +172,7 @@ __int64 DiningMenuItem_15f4610(__int64 a1)
   v1 = *(_QWORD*)(a1 + 8);
   v3 = (_QWORD*)game_hub_ProgressEventView_instance__ptr[0];
   if (*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] != 0) {
-    GameRoutine_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
+    GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
                         1);
     v4 = *(_BYTE*)(*(_QWORD*)(a1 + 16) + 83LL) != 1 || *v3 == 0;
     if (!v4 && game_hub_ProgressDisplayView_instance_ != 0) {

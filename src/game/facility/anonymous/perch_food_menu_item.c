@@ -4,7 +4,7 @@
 
 extern __int64 GameData_225b938;
 __int64 game_facility_anonymous_PerchFoodMenuItem_ACall_closure_Invoke();
-_QWORD* GameRoutine_13fa790(__int64, __int64, __int64, __int64, __int64);
+_QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 char* GameHr_67ed20(_QWORD*);
 extern __int64 (*GameData_2115048[])();
@@ -67,7 +67,7 @@ __int64 game_facility_anonymous_PerchFoodMenuItem_ACall(__int64 a1)
   v21_.v22 = v21_.v21;
   v21_.v21[0] = (__int64 (*)())GameData_21150c8;
   v19_.v19[0] = GameData_21150c8;
-  v5 = GameRoutine_13fa790(v4, (__int64)&v25, (__int64)v23_.v23,
+  v5 = GameHr_13fa790(v4, (__int64)&v25, (__int64)v23_.v23,
                            (__int64)v21_.v21, (__int64)v19_.v19);
   if (v19_.v20 == v19_.v19) {
     v6 = 32;

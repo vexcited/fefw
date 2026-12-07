@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_196e120(_QWORD, _QWORD);
+__int64 game_196e120(_QWORD, _QWORD);
 __int64 SceneCharacter_14020c0(__int64);
 __int64 SceneManager_138e5e0(_QWORD, _QWORD);
 __attribute__((swiftcall)) void SceneTalk_1497520(PSEUDO_X8, _QWORD, _QWORD,
@@ -27,7 +27,7 @@ __attribute__((swiftcall)) void ThermaeArgs_Destructor(PSEUDO_X8 x8_,
 
   if (a2 != 0) {
     v5 = result;
-    result = GameRoutine_196e120(a2, a3);
+    result = game_196e120(a2, a3);
     v6 = *(_QWORD**)(v5 + 8);
     if (*(_QWORD*)(*v6 + 392LL) == result) {
       v7 = 0;

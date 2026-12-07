@@ -6,7 +6,7 @@ __int64 TitleMenuItem_169ebd0(_QWORD*);
 __int64 game_facility_anonymous_MemoryMenuItem_ACall_closure_Invoke(__int64 a1,
                                                                     _QWORD* a2);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_169e630(__int64);
+__int64 GameHr_169e630(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*GameData_2077f90[])();
 extern __int64 (*game_facility_anonymous_MemoryEventMenuItem_vtable[])();
@@ -33,7 +33,7 @@ __int64 game_facility_anonymous_MemoryMenuItem_ACall(__int64 a1)
     _QWORD* v14;
   } v13_;
 
-  v2 = (_QWORD*)GameRoutine_169e630(a1);
+  v2 = (_QWORD*)GameHr_169e630(a1);
   v3 = (__int64*)fw_memory_g_heap_manager_ptr;
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       192, 16, 0);

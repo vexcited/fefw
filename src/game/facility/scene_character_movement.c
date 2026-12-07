@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1077500(_QWORD, _QWORD);
+__int64 game_character_1077500(_QWORD, _QWORD);
 __int64 GameRoutine_1417e70(_QWORD, _QWORD);
 __int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -311,7 +311,7 @@ float SceneCharacterMovement_1417ce0(__int64 a1)
   }
   v10 = 1.0;
   if (v8 != 0) {
-    v12 = GameRoutine_1077500(*(unsigned int*)(v8 + 11784), 0);
+    v12 = game_character_1077500(*(unsigned int*)(v8 + 11784), 0);
     if (v12 != 0) {
       v10 = SceneCharacterMovement_1417b60(a1) / *(float*)(v12 + 32);
     }

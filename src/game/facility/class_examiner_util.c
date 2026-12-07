@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
-__int64 GameRoutine_73c460(void);
+__int64 GameHr_73c460(void);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 extern char GameData_22478a0;
 __int64 game_facility_ClassExaminerUtil_AddRelayCallback_lambda0_Invoke();
@@ -14,7 +14,7 @@ __int64 game_facility_ClassExaminerUtil_AddRelayCallback_lambda0_Invoke()
 {
   __int64 result;
 
-  result = GameRoutine_73c460();
+  result = GameHr_73c460();
   GameData_22478a0 = result & 1;
   return result;
 }

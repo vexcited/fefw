@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64* Registration_a4da40(__int64, __int64);
-__int64 GameRoutine_196e120(_QWORD, _QWORD);
+__int64 game_196e120(_QWORD, _QWORD);
 __int64 Manager_a51640(__int64, __int64, _DWORD*);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
@@ -156,7 +156,7 @@ __attribute__((swiftcall)) void TheaterWatchArgs_Destructor(PSEUDO_X8 x8_,
     goto LABEL_4;
   }
   v5 = result;
-  result = GameRoutine_196e120(a2, a3);
+  result = game_196e120(a2, a3);
   v6 = *(_QWORD**)(v5 + 8);
   if (*(_QWORD*)(*v6 + 392LL) == result) {
     v7 = 0;

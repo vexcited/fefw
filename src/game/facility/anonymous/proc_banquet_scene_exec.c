@@ -18,7 +18,7 @@ __int64 BanquetManager_96a680(_QWORD, _QWORD, _QWORD);
 __int64 BanquetManager_96af60(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BanquetManager_96b520(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1753970(_QWORD, _QWORD);
+__int64 GameHr_1753970(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -58,7 +58,7 @@ __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 game_Unit_GetParam_alt1(__int64) __asm__("game_Unit_GetParam");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
-void GameRoutine_1753970_alt1(__int64, int) __asm__("GameRoutine_1753970");
+void GameRoutine_1753970_alt1(__int64, int) __asm__("GameHr_1753970");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcBanquetSceneExec_144dc90(__int64 a1);

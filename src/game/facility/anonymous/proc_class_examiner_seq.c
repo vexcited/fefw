@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_145d8a0(__int64*);
+__int64 GameHr_145d8a0(__int64*);
 __n128 FacilityUnitList_145d420(__int64, __int64);
 extern __int64 (*GameData_203fab0[])();
 extern __int64 game_UnitListSet_instance_;
 void FacilityUnitList_145e2c0(__int64**, __int64, char);
 __int64 ProcClassExaminerSeq_Unknown18();
 __int64 ProcClassExaminerSeq_Destructor();
-__int64 GameRoutine_195a5c0(__int64);
+__int64 GameHr_195a5c0(__int64);
 __int64 game_ProcInst_Unregister(__int64 result);
 __int64 game_facility_ReleaseGroups();
 extern __int64 (*GameData_203cb48[])();
@@ -33,7 +33,7 @@ void ProcClassExaminerSeq_Destructor_1435990(__int64 a1)
   *(_QWORD*)a1 = game_facility_anonymous_ProcClassExaminerSeq_vtable;
   *(_QWORD*)(a1 + 208) = &ProcClassExaminerSeq_Destructor_ptr;
   game_facility_ReleaseGroups();
-  GameRoutine_195a5c0(a1 + 208);
+  GameHr_195a5c0(a1 + 208);
   v2 = *(_QWORD*)(a1 + 248);
   if (v2 != 0) {
     *(_QWORD*)(a1 + 256) = v2;
@@ -105,7 +105,7 @@ __int64 ProcClassExaminerSeq_Unknown18()
   LABEL_5:
     (*(void (**)(__int64))(*v4_.v5 + v2))((__int64)v4_.v5);
   }
-  return GameRoutine_145d8a0(*(__int64**)(game_UnitListSet_instance_ + 24));
+  return GameHr_145d8a0(*(__int64**)(game_UnitListSet_instance_ + 24));
 }
 
 __int64 ProcClassExaminerSeq_Destructor()
@@ -137,7 +137,7 @@ __int64 ProcClassExaminerSeq_Destructor()
   LABEL_5:
     (*(void (**)(__int64))(*v4_.v5 + v2))((__int64)v4_.v5);
   }
-  return GameRoutine_145d8a0(*(__int64**)(game_UnitListSet_instance_ + 24));
+  return GameHr_145d8a0(*(__int64**)(game_UnitListSet_instance_ + 24));
 }
 
 #pragma GCC visibility pop

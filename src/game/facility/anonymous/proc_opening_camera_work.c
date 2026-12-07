@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1450260(_QWORD, _QWORD);
+__int64 game_facility_1450260(_QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(__int64 result, __int64);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -24,7 +24,7 @@ __int64 ProcOpeningCameraWork_DeletingDestructor_alt1(__int64* a1) __asm__(
     "ProcOpeningCameraWork_DeletingDestructor");
 __attribute__((swiftcall)) void
 GameRoutine_1450260_alt1(PSEUDO_X8, __int64,
-                         __int64) __asm__("GameRoutine_1450260");
+                         __int64) __asm__("game_facility_1450260");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

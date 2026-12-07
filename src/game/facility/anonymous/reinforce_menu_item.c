@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e7650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16d9240(_QWORD);
-__int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
+__int64 game_facility_15e7650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16d9240(_QWORD);
+__int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
@@ -81,7 +81,7 @@ __int64 ReinforceMenuItem_ACall(_QWORD* a1)
   else {
     v3 = a1[1];
   }
-  GameRoutine_16d9240(v3);
+  GameHr_16d9240(v3);
   return 9;
 }
 
@@ -112,10 +112,10 @@ __int64 ReinforceMenuItem_Unknown73(__int64 a1)
   else {
     v4 = v2 + 848;
   }
-  GameRoutine_16ee370(v14, v4, "MID_TempleMenu_Reinforce_Help");
+  GameHr_16ee370(v14, v4, "MID_TempleMenu_Reinforce_Help");
   v5 = *(unsigned int*)(a1 + 84);
   v8_.v13 = 0;
-  GameRoutine_15e7650(v14, v5, v8_.v8);
+  game_facility_15e7650(v14, v5, v8_.v8);
   v6 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 192LL))(
       *(_QWORD*)(a1 + 8));
   v8_.v12 = 0;
@@ -125,8 +125,8 @@ __int64 ReinforceMenuItem_Unknown73(__int64 a1)
   v8_.v9 = 1;
   v8_.v10 = 10;
   v8_.v11 = v6;
-  GameRoutine_16ef210(v14, v8_.v8);
-  return GameRoutine_16ee520(v14);
+  GameHr_16ef210(v14, v8_.v8);
+  return GameHr_16ee520(v14);
 }
 
 #pragma GCC visibility pop

@@ -4,10 +4,10 @@
 
 __int64 GameRoutine_16ed000(void);
 __int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
+__int64 GameHr_16ee520(_QWORD);
 __int64 GameRoutine_16ef100(_QWORD, _QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
-__int64 GameRoutine_ffc660(_QWORD, _QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
+__int64 game_ffc660(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(void);
@@ -21,15 +21,15 @@ __int64
 HintMenuItem_Unknown55_alt1(__int64 a1) __asm__("HintMenuItem_Unknown55");
 __int64
 HintMenuItem_Unknown73_alt1(_QWORD* a1) __asm__("HintMenuItem_Unknown73");
-__int64 GameRoutine_f9f860(_QWORD);
-__int64 GameRoutine_f9f980(_QWORD, _QWORD);
+__int64 game_f9f860(_QWORD);
+__int64 GameHr_f9f980(_QWORD, _QWORD);
 __int64
 game_facility_anonymous_HintMenuItem_OnDecide_closure_Invoke(__int64 a1,
                                                              _QWORD* a2);
 __int64 FacilityUtil_949380();
-__int64 GameRoutine_16a4d20(__int64, int, char);
-__int64 GameRoutine_717fc0(unsigned __int64*, int);
-__int64 GameRoutine_f9faa0(__int64 result);
+__int64 GameHr_16a4d20(__int64, int, char);
+__int64 GameHr_717fc0(unsigned __int64*, int);
+__int64 GameHr_f9faa0(__int64 result);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 extern __int64 (*GameData_205faa8[])();
@@ -38,11 +38,11 @@ extern __int64 game_kVariableHubFacilityForced;
 __int64 HintMenuItem_Unknown25(_QWORD* a1);
 __int64 GameHr_16ef100(_QWORD*, const char*);
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520_alt1(__int64) __asm__("GameRoutine_16ee520");
-void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_16ef210");
+void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
+void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameHr_16ef210");
 void HintMenuItem_Unknown73(_QWORD* a1);
 __int64 GameRoutine_ffc660_alt1(unsigned int,
-                                const char*) __asm__("GameRoutine_ffc660");
+                                const char*) __asm__("game_ffc660");
 __int64 game_menu_16ed000(_QWORD*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -77,7 +77,7 @@ __int64 HintMenuItem_Unknown25(_QWORD* a1)
     v3 = v2;
   }
   v9_.v9[0] = GameData_205faa8;
-  GameRoutine_f9faa0((__int64)v9_.v9);
+  GameHr_f9faa0((__int64)v9_.v9);
   if (v9_.v10 == v9_.v9) {
     v4 = 32;
     goto LABEL_10;
@@ -90,14 +90,14 @@ __int64 HintMenuItem_Unknown25(_QWORD* a1)
   game_VariableManager_SetFlag((__int64)&GameData_22491f8, 0);
   v6 = FacilityUtil_949380();
   if (v6 != 0) {
-    GameRoutine_717fc0((unsigned __int64*)(*(_QWORD*)(v6 + 24) + 1152LL), 1);
+    GameHr_717fc0((unsigned __int64*)(*(_QWORD*)(v6 + 24) + 1152LL), 1);
   }
   v8 = game_GameModeData_instance_ != 0 &&
        (v7 = game_GameVariableTable_Find(
             *(_QWORD**)(game_GameModeData_instance_ + 48),
             (unsigned __int64*)&game_kVariableHubFacilityForced)) != 0 &&
        *(_DWORD*)(v7 + 32) != 0;
-  GameRoutine_16a4d20(v3, 1, v8);
+  GameHr_16a4d20(v3, 1, v8);
   return 9;
 }
 
@@ -202,9 +202,9 @@ __int64 game_facility_anonymous_HintMenuItem_OnDecide_closure_Invoke(__int64 a1,
   __int64 result;
 
   v2 = *a2;
-  result = GameRoutine_f9f860(*a2);
+  result = game_f9f860(*a2);
   if ((result & 1) != 0) {
-    return GameRoutine_f9f980(v2, 1);
+    return GameHr_f9f980(v2, 1);
   }
   return result;
 }

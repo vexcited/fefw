@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1433810(void);
+__int64 GameHr_1433810(void);
 __int64 GameRoutine_60a020(_QWORD);
 __int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125b8e0(void);
@@ -13,7 +13,7 @@ extern __int64 GameData_21c9718;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212dcd0;
 __int64 LessonMenuItem_ACall(_QWORD* a1);
-__int64 GameRoutine_1433810_alt1(_QWORD, _QWORD) __asm__("GameRoutine_1433810");
+__int64 GameRoutine_1433810_alt1(_QWORD, _QWORD) __asm__("GameHr_1433810");
 extern __int64 GameData_21f3ff8;
 __int64 game_facility_anonymous_LessonMenuItem_ACall_closure_Invoke(__int64 a1,
                                                                     __int64 a2);
@@ -23,13 +23,13 @@ __int64 GameSubquestData_125b8e0_alt1(
     _QWORD*, const char*, unsigned __int8) __asm__("GameSubquestData_125b8e0");
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 extern __int64 game_GameModeData_instance_;
-void GameRoutine_1433810_alt2() __asm__("GameRoutine_1433810");
+void GameRoutine_1433810_alt2() __asm__("GameHr_1433810");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameRoutine_156c910(__int64 result, const char*, int, ...);
-__int64 GameRoutine_715440();
+__int64 GameHr_715440();
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Pane_58f8a0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -334,7 +334,7 @@ __int64 LessonMenuItem_DrawText(_QWORD* a1)
       __asm__ volatile("" ::"r"(v8));
     }
     v9 = v7;
-    v10 = GameRoutine_715440();
+    v10 = GameHr_715440();
     LayoutAccessor_1562060(v4, (__int64)"T_Txt", *(const char**)(v6 + 32));
     {
       v11 = *(unsigned __int8*)(v6 + 72);

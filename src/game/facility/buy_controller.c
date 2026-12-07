@@ -5,8 +5,8 @@
 __int64 game_facility_BuyController_Clear_lambda0_Invoke(__int64 a1,
                                                          __int64 a2);
 __int64 EmptyShopMenuItem_Buy_186b2c0(_QWORD);
-__int64 GameRoutine_186a120(__int64);
-__int64 GameRoutine_186b9a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ShopMenuItem_Buy_186a120(__int64);
+__int64 game_facility_186b9a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e008[9];
 extern __int64 GameData_20f20a0;
@@ -28,13 +28,13 @@ __int64 BuyController_186b3c0(_QWORD* a1)
     if (v6 != 0) {
       v7 = __dynamic_cast(v6, GameData_212e008[0], &GameData_20f20a0, 0);
       if (v7 != 0) {
-        GameRoutine_186a120(v7);
+        ShopMenuItem_Buy_186a120(v7);
       }
     }
   }
   else {
     if (v2 != v1) {
-      GameRoutine_186b9a0(a1[1], v1, (2 * __clz((v1 - v2) >> 3)) ^ 0x7E, 1);
+      game_facility_186b9a0(a1[1], v1, (2 * __clz((v1 - v2) >> 3)) ^ 0x7E, 1);
       v2 = (char*)a1[1];
       v1 = (char*)a1[2];
     }
@@ -44,7 +44,7 @@ __int64 BuyController_186b3c0(_QWORD* a1)
         if (*(_QWORD*)v2 != 0) {
           v5 = __dynamic_cast(*(_QWORD*)v2, v4, &GameData_20f20a0, 0);
           if (v5 != 0) {
-            GameRoutine_186a120(v5);
+            ShopMenuItem_Buy_186a120(v5);
           }
         }
         v2 += 8;

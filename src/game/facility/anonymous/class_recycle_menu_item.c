@@ -3,22 +3,22 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_16ef210(_QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameHr_16ef210(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
 __int64 ClassRecycleMenuItem_Unknown73_alt1(__int64 a1) __asm__(
     "ClassRecycleMenuItem_Unknown73");
-__int64 GameRoutine_1822fe0(__int64);
-__int64 GameRoutine_1952d00(__int64, __int64, __int64);
+__int64 GameHr_1822fe0(__int64);
+__int64 GameHr_1952d00(__int64, __int64, __int64);
 extern __int64 (*GameData_20416b0[])();
 extern __int64 GameData_21f3ff8;
 extern __int64 game_facility_FacilityView_instance_;
 __int64 ClassRecycleMenuItem_Unknown25(_QWORD* a1);
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_16ee520_alt1(__int64) __asm__("GameRoutine_16ee520");
-void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_16ef210");
+void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
+void GameRoutine_16ef210_alt1(_QWORD*, _QWORD*) __asm__("GameHr_16ef210");
 void ClassRecycleMenuItem_Unknown73(__int64 a1);
 
 __int64 ClassRecycleMenuItem_Unknown25(_QWORD* a1)
@@ -54,7 +54,7 @@ __int64 ClassRecycleMenuItem_Unknown25(_QWORD* a1)
   v9_.v9[0] = GameData_20416b0;
   v9_.v9[1] = game_facility_FacilityView_instance_;
   v9_.v10 = v9_.v9;
-  GameRoutine_1952d00(v4, 0, (__int64)v9_.v9);
+  GameHr_1952d00(v4, 0, (__int64)v9_.v9);
   if (v9_.v10 == v9_.v9) {
     v5 = 32;
   }
@@ -80,7 +80,7 @@ LABEL_13:
   else {
     v8 = a1[1];
   }
-  GameRoutine_1822fe0(v8);
+  GameHr_1822fe0(v8);
   return 9;
 }
 

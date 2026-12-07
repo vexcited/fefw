@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e5b50(__int64, __int64*, __int64);
+__int64 BasicInfo_15e5b50(__int64, __int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(const char* a1);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -18,12 +18,12 @@ void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcTheaterMenu_Unknown102(__int64 a1);
 __int64 ProcTheaterMenu_Unknown146(__int64 a1, __int64* a2);
-_QWORD* GameRoutine_7a8220(_QWORD* result, _QWORD*);
+_QWORD* GameHr_7a8220(_QWORD* result, _QWORD*);
 __int64 game_facility_949fe0(__int64);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void ProcTheaterMenu_Unknown66(PSEUDO_X8 x8_);
-void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameRoutine_7a8220");
+void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -102,7 +102,7 @@ __int64 ProcTheaterMenu_Unknown102(__int64 a1)
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 216, 16, 0);
       v10_.v10 = 0;
       v10_.v11 = 0;
-      GameRoutine_15e5b50(v4, &v10_.v10, 0);
+      BasicInfo_15e5b50(v4, &v10_.v10, 0);
       v5 = v10_.v11;
       if (v10_.v11 != 0 &&
           atomic_fetch_add((atomic_ullong* volatile)(v10_.v11 + 8),

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7a88a0(_QWORD);
+__int64 GameHr_7a88a0(_QWORD);
 __int64 game_HashString(_QWORD);
 extern __int64 GameData_21f4000;
 __int64 game_facility_DiningSceneDiff_LoadProp_lambda0_Invoke(__int64 result);
@@ -14,12 +14,12 @@ SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_1391f60(PSEUDO_X8, __int64 result);
 __attribute__((swiftcall)) void game_92b240(PSEUDO_X8, _QWORD);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19513c0(_QWORD);
-__int64 GameRoutine_195ab40(_QWORD, _QWORD);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_19513c0(_QWORD);
+__int64 game_195ab40(_QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
 __int64 SceneManager_138b7a0(_QWORD, _QWORD);
 __int64 SceneManager_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -72,7 +72,7 @@ __attribute__((swiftcall)) void
 game_92b240_alt1(PSEUDO_X8, __int64) __asm__("game_92b240");
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 SceneManager_138a920_alt1(__int64,
@@ -91,13 +91,13 @@ __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 bool GameRoutine_1389160_alt1(__int64, __int64,
-                              __int64) __asm__("GameRoutine_1389160");
+                              __int64) __asm__("GameHr_1389160");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 extern const char GameData_1ae7519_alt1[] __asm__("GameData_1ae7519");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_19513c0_alt1(unsigned __int8*) __asm__("GameRoutine_19513c0");
-void GameRoutine_195ab40_alt1(__int64, __int64) __asm__("GameRoutine_195ab40");
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_19513c0_alt1(unsigned __int8*) __asm__("GameHr_19513c0");
+void GameRoutine_195ab40_alt1(__int64, __int64) __asm__("game_195ab40");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 _QWORD* SceneCharacter_14020c0(__int64);
@@ -1733,7 +1733,7 @@ __int64 game_facility_DiningSceneDiff_LoadProp_lambda0_Invoke(__int64 result)
       v16[0] = v11;
       v16[1] = v13;
       v14 = game_HashString(v10);
-      result = GameRoutine_7a88a0(v16);
+      result = GameHr_7a88a0(v16);
       if (v14 == result) {
         break;
       }

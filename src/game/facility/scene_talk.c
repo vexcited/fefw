@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_975940(_QWORD);
+__int64 GameHr_975940(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
@@ -29,7 +29,7 @@ __int64* Registration_a4da40(__int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 AssetTableFile_7e94a0(_QWORD);
 __int64 GameManager_a35ca0(_QWORD, _QWORD);
-__int64 GameRoutine_975940_alt1(__int64) __asm__("GameRoutine_975940");
+__int64 GameRoutine_975940_alt1(__int64) __asm__("GameHr_975940");
 __int64 Manager_a51640(__int64, __int64, _DWORD*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -716,7 +716,7 @@ LABEL_10:
   *(_BYTE*)(v13 + a3) = 0;
   v12[7] = a4;
   if (a4 != 0 && (v17 = *(_QWORD*)(a4 + 288)) != 0 &&
-      (v18 = GameRoutine_975940(v17)) != 0) {
+      (v18 = GameHr_975940(v17)) != 0) {
     v21 = *(_BYTE**)(v18 + 160);
     v19 = (__int64*)(v18 + 160);
     v20 = v21;
@@ -825,19 +825,19 @@ LABEL_10:
   else {
     v43 = v12[12];
   }
-  GameRoutine_1a09ce0(v49, "MID", 3);
-  GameRoutine_1a09ce0(v49, &GameData_1ac690d, 1);
-  GameRoutine_1a09ce0(v49, &GameData_1ae3887, 2);
-  GameRoutine_1a09ce0(v49, &GameData_1ac690d, 1);
-  GameRoutine_1a09ce0(v49, v34, v32);
-  GameRoutine_1a09ce0(v49, &GameData_1ac690d, 1);
-  GameRoutine_1a09ce0(v49, v39, v37);
-  GameRoutine_1a09ce0(v49, &GameData_1ac690d, 1);
-  GameRoutine_1a09ce0(v49, v42, v43);
-  GameRoutine_1a09ce0(v49, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, "MID", 3);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, &GameData_1ae3887, 2);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, v34, v32);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, v39, v37);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, &GameData_1ac690d, 1);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, v42, v43);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, &GameData_1ac690d, 1);
   v44 = game_util_Format("%02d", a7);
   v45 = strlen(v44);
-  result = GameRoutine_1a09ce0(v49, v44, v45);
+  result = _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v49, v44, v45);
   if ((*(_BYTE*)v12 & 1) != 0) {
     v47 = v12[2];
     if (v47 != 0) {

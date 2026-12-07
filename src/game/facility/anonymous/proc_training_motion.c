@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1495040(_QWORD);
+__int64 GameHr_1495040(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_203b128)();
 extern __int64 (*GameData_211bff8[])();
@@ -23,7 +23,7 @@ __int64 ProcTrainingMotion_Destructor_197bd40(__int64 a1, __int64 a2);
 extern __int64 (*ProcTrainingMotion_Destructor_197bc00_ptr[])();
 extern __int64 (*ProcTrainingMotion_Destructor_197bd40_ptr[])();
 extern __int64 (*TrainingArgs_Destructor_ptr)();
-void GameRoutine_1495040_alt1(__int64) __asm__("GameRoutine_1495040");
+void GameRoutine_1495040_alt1(__int64) __asm__("GameHr_1495040");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcTrainingMotion_Destructor_alt2(_QWORD* a1) __asm__(
@@ -123,7 +123,7 @@ void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 __int64 ProcTrainingMotion_Unknown20(__int64 a1, __int64 a2);
 void ProcTrainingMotion_Unknown23(__int64 a1);
-__int64 GameRoutine_1495040_alt2(__int64) __asm__("GameRoutine_1495040");
+__int64 GameRoutine_1495040_alt2(__int64) __asm__("GameHr_1495040");
 __int64 ProcTrainingMotion_Destructor(_QWORD* a1);
 void ProcTrainingMotion_DeletingDestructor_197aee0(_QWORD* a1);
 
@@ -1058,7 +1058,7 @@ __int64 ProcTrainingMotion_Destructor_197bc00(_QWORD* a1)
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v3,
                                   (_QWORD)(v2));
   }
-  return GameRoutine_1495040(v1);
+  return GameHr_1495040(v1);
 }
 
 void ProcTrainingMotion_DeletingDestructor_197bc90(_QWORD* a1)

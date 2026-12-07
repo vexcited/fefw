@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_MenuAnimator_PlayIn(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_MenuAnimator_PlayOut(_QWORD, _QWORD, _QWORD);
@@ -176,9 +176,9 @@ __int64 GazeBranchMenu_Unknown94(__int64 a1)
   if (*(_QWORD*)(a1 + 624) != 0) {
     *(_QWORD*)(a1 + 624) = 0;
   }
-  GameRoutine_155e830(a1 + 848, 0);
-  GameRoutine_155e830(a1 + 848, 1);
-  return GameRoutine_155e830(a1 + 952, 0);
+  LayoutAccessor_155e830(a1 + 848, 0);
+  LayoutAccessor_155e830(a1 + 848, 1);
+  return LayoutAccessor_155e830(a1 + 952, 0);
 }
 
 __int64 GazeBranchMenu_Unknown101()

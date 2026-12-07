@@ -5,7 +5,7 @@
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
-__int64 GameRoutine_18607b0(void);
+__int64 GameHr_18607b0(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(void);
 extern __int64 game_GameModeData_instance_;
@@ -16,7 +16,7 @@ __int64 ObeliskDepositoryRideMenuItem_Unknown55(_QWORD* a1);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16eb610(_QWORD*, unsigned int, _BYTE*, __int64, __int64,
                        unsigned int, int);
-__int64 GameRoutine_18607b0_alt1(_QWORD*) __asm__("GameRoutine_18607b0");
+__int64 GameRoutine_18607b0_alt1(_QWORD*) __asm__("GameHr_18607b0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -25,14 +25,14 @@ _QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
 __int64* game_820d50(int);
 __int64 GameRoutine_930b90(__int64, __int64);
-__int64 GameRoutine_9d1500(__int64, __int64, const char*, __int64, __int64,
+__int64 GameHr_9d1500(__int64, __int64, const char*, __int64, __int64,
                            __int64);
 __int64 RidePool_93cd60(_QWORD*, __int64);
 __int64 RidePool_93e660(_QWORD*, _BYTE*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
-bool GameRoutine_822320(unsigned int);
+bool GameHr_822320(unsigned int);
 extern __int64 (*GameData_1fb7be8[])();
 extern __int64 (*GameData_1fb7c68[])();
 extern __int64* GameData_212c8b0[11];
@@ -118,7 +118,7 @@ __int64 game_facility_anonymous_ObeliskDepositoryRideMenuItem_ACall(_QWORD* a1)
             *(_QWORD**)(game_GameModeData_instance_ + 48),
             (unsigned __int64*)v2)) == 0 ||
        *(_DWORD*)(v3 + 32) == 0) &&
-      GameRoutine_822320(1u)) {
+      GameHr_822320(1u)) {
     if (game_GameModeData_instance_ != 0) {
       v4 = *(_DWORD*)(game_GameModeData_instance_ + 80);
     }
@@ -177,7 +177,7 @@ __int64 game_facility_anonymous_ObeliskDepositoryRideMenuItem_ACall(_QWORD* a1)
     v38_.v40 = v38_.v38;
     v51_.v51[0] = GameData_1fb7c68;
     v49_.v49[0] = GameData_1fb7c68;
-    v23 = GameRoutine_9d1500(v6, (__int64)"MID_DepositoryMenu_Confirm",
+    v23 = GameHr_9d1500(v6, (__int64)"MID_DepositoryMenu_Confirm",
                              "MID_Shop_Consumption", (__int64)v38_.v38,
                              (__int64)v51_.v51, (__int64)v49_.v49);
     if (v49_.v50 == v49_.v49) {

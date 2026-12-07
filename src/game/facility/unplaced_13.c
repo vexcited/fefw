@@ -27,7 +27,7 @@ void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8 x8_,
                                                       __int64 a1);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 LayoutAccessor_155ea30(__int64*);
 __int64 Message_16f9b50(__int64, __int64*, __int64*);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -38,7 +38,7 @@ extern _BYTE GameData_225d6e8[12];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_gameui_Footer_instance_;
 extern char* GameData_2066090;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_facility_1662370(__int64 a1);
 
@@ -374,7 +374,7 @@ __int64 game_facility_1662370(__int64 a1)
       v3 = (&GameData_2066090)[v2];
     }
     v5 = game_util_Format("MID_Obelisk_HowToPlay_%s", v3);
-    v6 = GameRoutine_1a09c70(v5);
+    v6 = strlen_plt(v5);
     if (v6 >= 0xFFFFFFFFFFFFFFF7LL) {
       String_60a1d0();
     }
@@ -399,7 +399,7 @@ __int64 game_facility_1662370(__int64 a1)
         goto LABEL_17;
       }
     }
-    GameRoutine_1a0b940((__int64)v8, (__int64)v5, v7);
+    memmove_plt((__int64)v8, (__int64)v5, v7);
   LABEL_17:
     v8[v7] = 0;
     if ((v14_.v14[0] & 1) != 0) {
@@ -409,7 +409,7 @@ __int64 game_facility_1662370(__int64 a1)
       v10 = (char*)v14_.v14 + 1;
     }
     v16[0] = (__int64)v10;
-    v16[1] = GameRoutine_1a09c70(v10);
+    v16[1] = strlen_plt(v10);
     v17[0] = (__int64)"";
     v17[1] = 0;
     v11 = Message_16f9b50(a1, v16, v17);

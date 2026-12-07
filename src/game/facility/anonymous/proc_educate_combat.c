@@ -4,13 +4,13 @@
 
 __attribute__((swiftcall)) void game_facility_140d000(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
-__int64 GameRoutine_10d4da0(__int64, __int64*, __int64);
-__int64 GameRoutine_10d6d40(__int64*, int*, int*);
-__int64 GameRoutine_14127e0(__int64, unsigned __int8*);
+__int64 game_10d4da0(__int64, __int64*, __int64);
+__int64 GameHr_10d6d40(__int64*, int*, int*);
+__int64 GameHr_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138e5e0(__int64, __int64, __int64, __int64, __int64,
                              __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
-__n128 GameRoutine_a0eb00(__int64);
+__n128 GameHr_a0eb00(__int64);
 __n128 memset(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -20,8 +20,8 @@ extern __int64* GameData_2131560[2];
 extern __int64 GameData_212dce8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 float game_facility_14107c0(__int64, __int64);
-void GameRoutine_1090da0(__int64);
-void GameRoutine_10eb860(__int64, __int64);
+void GameHr_1090da0(__int64);
+void GameHr_10eb860(__int64, __int64);
 void SceneCharacter_14013e0(__int64, __int64, float);
 __n128 ProcEducateCombat_Unknown23(__int64 a1, __int64 a2, __int64 a3,
                                    __int64 a4, __int64 a5, __int64 a6,
@@ -781,7 +781,7 @@ __n128 ProcEducateCombat_Unknown23(__int64 a1, __int64 a2, __int64 a3,
     LANES128(v65_.v65).n128_u32[0] = 1525034596;
     LODWORD(v61_.v61) = -1193575789;
   LABEL_53:
-    v48 = GameRoutine_10d6d40(&v69_.v91, (int*)&v65_.v65, (int*)&v61_.v61),
+    v48 = GameHr_10d6d40(&v69_.v91, (int*)&v65_.v65, (int*)&v61_.v61),
     v12 = COERCE_AS(__typeof__(v12),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v13 = COERCE_AS(__typeof__(v13),
@@ -982,7 +982,7 @@ __n128 ProcEducateCombat_Unknown23(__int64 a1, __int64 a2, __int64 a3,
   v43 = *(_QWORD*)(v40 + 112);
   v44 = *(_QWORD*)(v40 + 120);
   if (v44 == 0) {
-    GameRoutine_14127e0(v43, (unsigned __int8*)&v65_.v65),
+    GameHr_14127e0(v43, (unsigned __int8*)&v65_.v65),
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v13 = COERCE_AS(__typeof__(v13),
@@ -1026,7 +1026,7 @@ __n128 ProcEducateCombat_Unknown23(__int64 a1, __int64 a2, __int64 a3,
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v44 + 8), 1u,
                             memory_order_relaxed);
-  GameRoutine_14127e0(v43, (unsigned __int8*)&v65_.v65),
+  GameHr_14127e0(v43, (unsigned __int8*)&v65_.v65),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
@@ -1403,7 +1403,7 @@ LABEL_54:
   *(_QWORD*)(v52 + 512) = -4294967197LL;
   *(_QWORD*)(v52 + 588) = 0x6300000063LL;
   *(_QWORD*)(v52 + 608) = -4294967197LL;
-  GameRoutine_10eb860(v51, (__int64)v69_.v69),
+  GameHr_10eb860(v51, (__int64)v69_.v69),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
@@ -1440,7 +1440,7 @@ LABEL_54:
                       PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
       v39 = COERCE_AS(__typeof__(v39),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-  GameRoutine_1090da0(v51),
+  GameHr_1090da0(v51),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
@@ -1477,7 +1477,7 @@ LABEL_54:
                       PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
       v39 = COERCE_AS(__typeof__(v39),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-  GameRoutine_10d4da0(a1, (__int64*)&v65_.v65, a1 + 184),
+  game_10d4da0(a1, (__int64*)&v65_.v65, a1 + 184),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v13 = COERCE_AS(__typeof__(v13),
@@ -1594,7 +1594,7 @@ LABEL_54:
         v39 = COERCE_AS(__typeof__(v39),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  return GameRoutine_a0eb00((__int64)v69_.v69);
+  return GameHr_a0eb00((__int64)v69_.v69);
 }
 
 #pragma GCC visibility pop

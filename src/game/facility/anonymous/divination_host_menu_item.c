@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_94bac0(void);
+__int64 GameHr_94bac0(void);
 __int64 DivinationHostMenuItem_Unknown58();
 extern __int64 GameData_226dcb0;
 __int64 game_facility_anonymous_DivinationHostMenuItem_ACall_closure_Invoke();
-__int64 GameRoutine_15e7650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_94bac0_alt1(_QWORD) __asm__("GameRoutine_94bac0");
+__int64 game_facility_15e7650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 GameRoutine_94bac0_alt1(_QWORD) __asm__("GameHr_94bac0");
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
@@ -17,7 +17,7 @@ __int64 DivinationHostMenuItem_Unknown73(__int64 a1);
 
 __int64 DivinationHostMenuItem_Unknown58()
 {
-  GameRoutine_94bac0();
+  GameHr_94bac0();
   return 0;
 }
 
@@ -44,13 +44,13 @@ __int64 DivinationHostMenuItem_Unknown73(__int64 a1)
   else {
     v3 = v1 + 848;
   }
-  v4 = GameRoutine_16ee370(v8_.v8, v3, "MID_DivinationMenu_Divination_Help");
+  v4 = GameHr_16ee370(v8_.v8, v3, "MID_DivinationMenu_Divination_Help");
   v5 = GameRoutine_94bac0_alt1(v4);
   v7[4] = 0;
-  GameRoutine_15e7650(v8_.v8, v5, v7);
+  game_facility_15e7650(v8_.v8, v5, v7);
   v8_.v10 = 0;
   v8_.v9 = 0x100000006LL;
-  return GameRoutine_16ee520(v8_.v8);
+  return GameHr_16ee520(v8_.v8);
 }
 
 __int64 game_facility_anonymous_DivinationHostMenuItem_ACall_closure_Invoke()

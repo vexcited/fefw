@@ -23,8 +23,8 @@ __attribute__((swiftcall)) void SceneEffectManager_1950850_alt1(
     unsigned int a3) __asm__("SceneEffectManager_1950850");
 __int64 GameRoutine_1951cc0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_98ed40(_QWORD);
-__int64 GameRoutine_ad7390(_QWORD);
-__int64 GameRoutine_bd16c0(_QWORD, _QWORD);
+__int64 GameHr_ad7390(_QWORD);
+__int64 wld_bd16c0(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __attribute__((swiftcall)) void SceneEffectManager_1950ce0_alt1(
     PSEUDO_X8 x8_, _QWORD* a1, __int64 a2,
@@ -57,8 +57,8 @@ _QWORD** GameRoutine_1951cc0_alt1(_QWORD** result, __int64,
 __int64 GameHr_14a1390(__int64*, char);
 __int64 GameHr_98ed40(__int64);
 __int64 GameRoutine_bd16c0_alt1(_QWORD*,
-                                __int64**) __asm__("GameRoutine_bd16c0");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+                                __int64**) __asm__("wld_bd16c0");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 __attribute__((swiftcall)) void SceneEffectManager_1950ce0(PSEUDO_X8 x8_,
                                                            __int64 a1,

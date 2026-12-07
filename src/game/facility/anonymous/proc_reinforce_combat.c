@@ -4,12 +4,12 @@
 
 __attribute__((swiftcall)) void game_facility_140d000(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
-__int64 GameRoutine_10d4da0(__int64, __int64*, __int64);
-__int64 GameRoutine_10d6d40(__int64*, int*, int*);
+__int64 game_10d4da0(__int64, __int64*, __int64);
+__int64 GameHr_10d6d40(__int64*, int*, int*);
 __int64 SceneManager_138e5e0(__int64, __int64, __int64, __int64, __int64,
                              __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
-__n128 GameRoutine_a0eb00(__int64);
+__n128 GameHr_a0eb00(__int64);
 __n128 memset(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak();
@@ -19,7 +19,7 @@ extern __int64* GameData_2131560[2];
 extern __int64 GameData_212dce8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameRoutine_1090da0(__int64);
-void GameRoutine_10eb860(__int64, __int64);
+void GameHr_10eb860(__int64, __int64);
 __n128 ProcReinforceCombat_Unknown23_alt1(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, __int64 a6,
     __int64 a7, __int64 a8) __asm__("ProcReinforceCombat_Unknown23");
@@ -33,7 +33,7 @@ __int64 game_combat_CombatSequenceImpl_CombatSequenceImpl(__int64, __int64,
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_a0eb00_alt1(__int64) __asm__("GameRoutine_a0eb00");
+void GameRoutine_a0eb00_alt1(__int64) __asm__("GameHr_a0eb00");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcReinforceCombat_Unknown23(__int64 a1);
@@ -265,7 +265,7 @@ void ProcReinforceCombat_Unknown23(__int64 a1)
   }
   LANES128(v27_.v27).n128_u32[0] = 1525034596;
   LODWORD(v24_.v24) = -1193575789;
-  v52_.v53 = GameRoutine_10d6d40(&v52_.v52, (int*)&v27_.v27, (int*)&v24_.v24);
+  v52_.v53 = GameHr_10d6d40(&v52_.v52, (int*)&v27_.v27, (int*)&v24_.v24);
   v16 = *(_QWORD*)v4;
   LODWORD(v52_.v55) = v52_.v55 | 0x8004820;
   v52_.v69 = "Side";
@@ -353,7 +353,7 @@ void ProcReinforceCombat_Unknown23(__int64 a1)
   *(_QWORD*)(v19 + 512) = -4294967197LL;
   *(_QWORD*)(v19 + 588) = 0x6300000063LL;
   *(_QWORD*)(v19 + 608) = -4294967197LL;
-  GameRoutine_10eb860(v18, (__int64)v30_.v30);
+  GameHr_10eb860(v18, (__int64)v30_.v30);
   GameHr_1090da0(v18);
   game_combat_CombatSequenceImpl_CombatSequenceImpl(a1, (__int64)&v27_.v27,
                                                     a1 + 184);

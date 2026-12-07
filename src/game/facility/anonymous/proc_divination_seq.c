@@ -5,8 +5,8 @@
 __attribute__((swiftcall)) void
     game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8c7640(_QWORD);
-__int64 GameRoutine_94b9a0(_QWORD);
+__int64 GameHr_8c7640(_QWORD);
+__int64 GameHr_94b9a0(_QWORD);
 __int64 GameSideStoryData_12b3d60(_QWORD);
 __int64 RelianceCheck_19a7f00(_QWORD, _QWORD, _QWORD);
 __int64 game_195c040(__int64);
@@ -331,7 +331,7 @@ __int64 ProcDivinationSeq_1964e60(__int64 a1)
   v4 = *(_QWORD*)game_RelianceCheck_unknown_;
   *(_DWORD*)(game_RelianceCheck_unknown_ + 24) = 0;
   *(_QWORD*)(v2 + 8) = v4;
-  v5 = GameRoutine_94b9a0(a1);
+  v5 = GameHr_94b9a0(a1);
   v24_.v24 = 0;
   v24_.v25 = v5;
   if (v5 != 0) {
@@ -418,8 +418,8 @@ LABEL_27:
     v20 = *v18++;
     GameSideStoryData_12b3d60(v20);
   }
-  v21 = GameRoutine_8c7640(v11[3]);
-  v22 = GameRoutine_8c7640(v11[4]);
+  v21 = GameHr_8c7640(v11[3]);
+  v22 = GameHr_8c7640(v11[4]);
   return RelianceCheck_19a7f00(v21, v22, v17);
 }
 

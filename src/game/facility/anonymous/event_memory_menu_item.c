@@ -7,7 +7,7 @@ extern __int64* GameData_212e348;
 const char* EventMemoryMenuItem_Unknown3(_QWORD* a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_1859ec0(_QWORD, _QWORD);
-__int64 GameRoutine_185a4f0(_QWORD, _QWORD, _QWORD);
+__int64 game_185a4f0(_QWORD, _QWORD, _QWORD);
 __int64 TimelineFile_890160(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -31,7 +31,7 @@ __int64* game_facility_anonymous_EventMemoryMenuItem_EventMemoryMenuItem_alt1(
 __int64* EventMemoryMenu_19e2a20(unsigned __int8);
 __int64 GameHr_1859ec0(__int64 result, __int64);
 __int64 GameRoutine_185a4f0_alt1(unsigned int, unsigned int,
-                                 int) __asm__("GameRoutine_185a4f0");
+                                 int) __asm__("game_185a4f0");
 __int64 TimelineFile_890160_alt1(const char*) __asm__("TimelineFile_890160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -52,14 +52,14 @@ void game_facility_anonymous_EventMemoryMenuItem_EventMemoryMenuItem(
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 char* game_util_Format(const char*, ...);
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern char* GameData_20660e0[8];
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void game_menu_GameMenuItem_DrawText(_QWORD*);
 void EventMemoryMenuItem_DrawText(__int64 a1);
 
@@ -552,7 +552,7 @@ void EventMemoryMenuItem_DrawText(__int64 a1)
             if (v2 != 1) {
             LABEL_7:
               if (v2 == 2) {
-                v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0],
+                v6 = task_a4dbe0(*msg_MessageManager_instance__ptr[0],
                                         "MID_Sys_ValueEmptyLong", 0, &tag_);
                 if (v6 != nullptr) {
                   v7 = v6;
@@ -560,7 +560,7 @@ void EventMemoryMenuItem_DrawText(__int64 a1)
                   if (v8 != 0) {
                     v9 = v7;
                   LABEL_18:
-                    GameRoutine_156c5d0(v8, (__int64)v9, 0);
+                    game_156c5d0(v8, (__int64)v9, 0);
                     return;
                   }
                 }

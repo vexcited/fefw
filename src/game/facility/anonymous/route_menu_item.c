@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameRoutine_9d5180(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_136afb0(_QWORD, _QWORD);
 __int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_158a7c0(_QWORD);
+__int64 GameHr_158a7c0(_QWORD);
 __int64 GameRoutine_15e0120(_QWORD);
 __int64 GameRoutine_15e0200(_QWORD);
 __int64 GameRoutine_15e04f0(_QWORD);
@@ -46,7 +46,7 @@ __attribute__((swiftcall)) void
 GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*,
                         _QWORD*) __asm__("GameRoutine_9d5180");
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_158a7c0_alt1(unsigned int) __asm__("GameRoutine_158a7c0");
+__int64 GameRoutine_158a7c0_alt1(unsigned int) __asm__("GameHr_158a7c0");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Manager_136afb0(__int64, unsigned int, _BYTE*);
 __int64 Pane_58f8a0_alt1(__int64) __asm__("Pane_58f8a0");

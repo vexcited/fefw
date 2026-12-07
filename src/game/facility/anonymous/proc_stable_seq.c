@@ -9,8 +9,8 @@ game_facility_anonymous_ProcStableSeq_ReadyInstructionMind_closure_Invoke(
     __int64 result, int* a2);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 __int64 FacilityUnitList_145d160(__int64*, __int64);
-__int64 GameRoutine_1953c40(__int64);
-__int64 GameRoutine_1954030(__int64, __int64);
+__int64 GameHr_1953c40(__int64);
+__int64 GameHr_1954030(__int64, __int64);
 __int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -31,7 +31,7 @@ __int64 ProcStableSeq_Destructor();
 _QWORD*
 game_UnitPool_Find_6ead60_alt1(__int64*,
                                int*) __asm__("game_UnitPool_Find_6ead60");
-__int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameRoutine_1953c40");
+__int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameHr_1953c40");
 void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -158,7 +158,7 @@ LABEL_22:
   v23_.v23 = nullptr;
   v23_.v28 = -1;
   GameRoutine_1953c40_alt1((__int64)v18_.v18);
-  GameRoutine_1954030(a1, (__int64)v18_.v18);
+  GameHr_1954030(a1, (__int64)v18_.v18);
   LODWORD(v18_.v21) = 0;
   v18_.v20 = 0;
   if ((v23_.v25 & 1) != 0) {

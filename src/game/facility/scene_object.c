@@ -12,7 +12,7 @@ extern __int64 (*game_facility_SceneObject_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 SceneObject_Destructor_alt1(__int64 a1) __asm__("SceneObject_Destructor");
-_QWORD* GameRoutine_13fc020(__int64, __int64*);
+_QWORD* GameHr_13fc020(__int64, __int64*);
 __int64 GameRoutine_13fd4a0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -35,8 +35,8 @@ __attribute__((swiftcall)) void game_13d2c60(PSEUDO_X8,
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
 __int64 CharacterTrailModule_d3d1c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_98f140(_QWORD, _QWORD);
-__int64 GameRoutine_a867a0(__int64 result);
-__int64 GameRoutine_a8c0c0(_QWORD);
+__int64 GameHr_a867a0(__int64 result);
+__int64 GameHr_a8c0c0(_QWORD);
 __int64 LodModule_a97380(_QWORD, _QWORD);
 __int64 MapObjectModule_a7d120(__int64 result);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -94,9 +94,9 @@ extern __int64 (
 float GameRoutine_13fd4a0_alt1(__int64, __int64) __asm__("GameRoutine_13fd4a0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_13fc020_alt1(__int64, __int64*) __asm__("GameRoutine_13fc020");
+void GameRoutine_13fc020_alt1(__int64, __int64*) __asm__("GameHr_13fc020");
 void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
-void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameRoutine_a8c0c0");
+void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -491,7 +491,7 @@ void SceneObject_Unknown2(float32x4_t* a1)
     }
   }
   else {
-    GameRoutine_a867a0((__int64)&LANES128(*(a1)).n128_i64[1]);
+    GameHr_a867a0((__int64)&LANES128(*(a1)).n128_i64[1]);
     LANES128(*(a1)).n128_u64[1] = 0;
   }
 }

@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 extern int GameData_222e468;
-__int64 GameRoutine_1479fc0(__int64);
-__int64 GameRoutine_187d290(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1479fc0(__int64);
+__int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_187d880(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_efb6f0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_efb6f0(_QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125af60(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -31,7 +31,7 @@ game_facility_anonymous_ShowmanSeqBase_TryReportBarQuestPre_closure_Invoke(
     __int64 result);
 __int64 GameHr_187d880(__int64, __int64, __int64);
 __int64 GameRoutine_efb6f0_alt1(__int64, __int64,
-                                _QWORD*) __asm__("GameRoutine_efb6f0");
+                                _QWORD*) __asm__("GameHr_efb6f0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -222,7 +222,7 @@ __int64 ShowmanSeqBase_fc9720(__int64 a1)
     }
     *(_DWORD*)(GameData_21f3ff8 + 12) = v9;
   }
-  return GameRoutine_1479fc0(a1);
+  return GameHr_1479fc0(a1);
 }
 
 __int64 ShowmanSeqBase_fc97d0(__int64 result)
@@ -233,7 +233,7 @@ __int64 ShowmanSeqBase_fc97d0(__int64 result)
   v1 = *(_QWORD*)(result + 168);
   if (v1 != 0) {
     memset(v2, 0, sizeof(v2));
-    return GameRoutine_187d290(result, v1, v2);
+    return game_menu_TalkSelectQuestMenu_CreateBindNoChoice(result, v1, v2);
   }
   return result;
 }

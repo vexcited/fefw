@@ -13,7 +13,7 @@ extern __int64 GameData_2131c18[55];
 __int64 ProcLegionShopMenu_Unknown92(__int64 a1);
 __int64 ProcLegionShopMenu_Unknown96(_QWORD* a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_15d32c0(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_Help_SetLegion(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20fe308[])();
@@ -71,14 +71,14 @@ extern _QWORD GameData_1c15ef0[7];
 extern __int64 GameData_212c998[148];
 bool game_facility_anonymous_ProcLegionShopMenu_SortAndFilter_closure_Invoke_1883e00(
     __int64 a1, __int64* a2, __int64* a3);
-__int64 GameRoutine_1595570(__int64*);
+__int64 GameHr_1595570(__int64*);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20fe5f8[4];
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 ProcLegionShopMenu_Unknown85(__int64 a1);
 
 const char* ProcLegionShopMenu_Unknown43(__int64 a1, char a2)
@@ -196,12 +196,12 @@ __int64 ProcLegionShopMenu_Unknown85(__int64 a1)
   v13_.v31 = 8;
   v13_.v17 = -65529;
   v13_.v18 = -65528;
-  v7 = GameRoutine_a4dbe0(v6, v5, 0, &v13_.v13);
+  v7 = task_a4dbe0(v6, v5, 0, &v13_.v13);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 952), (__int64)"T_Type");
     if (v9 != 0) {
-      GameRoutine_156c5d0(v9, v8, 0);
+      game_156c5d0(v9, v8, 0);
     }
   }
   LayoutAccessor_1560070((void*)(&v13_.v13), (__int64*)(a1 + 952), "L_Num");
@@ -214,7 +214,7 @@ __int64 ProcLegionShopMenu_Unknown85(__int64 a1)
       result = std___1___shared_weak_count___release_weak(v13_.v14);
     }
     if (v11 != 0 && v12 != nullptr) {
-      result = GameRoutine_1595570(v12);
+      result = GameHr_1595570(v12);
     }
     else if (v11 == 0) {
       return result;
@@ -242,7 +242,7 @@ __int64 ProcLegionShopMenu_Unknown88(__int64 a1)
       v3 = result;
       v4 = LayoutAccessor_155fbe0(a1 + 848, "L_InfoDetail");
       v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3);
-      return GameRoutine_15d32c0(v4, v5, 0);
+      return game_gameui_Help_SetLegion(v4, v5, 0);
     }
   }
   return result;

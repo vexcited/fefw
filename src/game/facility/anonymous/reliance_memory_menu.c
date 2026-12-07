@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1789830(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_1789830(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
@@ -288,7 +288,7 @@ __int64 RelianceMemoryMenu_Unknown128(__int64 a1)
         v9 = *(_QWORD*)(v4 + 392);
         while (1) {
           v10 = *v7++;
-          result = GameRoutine_1789830(v9, v10);
+          result = GameHr_1789830(v9, v10);
           if ((result & 1) != 0) {
             break;
           }
@@ -310,7 +310,7 @@ __int64 RelianceMemoryMenu_Unknown128(__int64 a1)
         *(_QWORD*)(v11 + 8) = 0;
         *(_BYTE*)(v11 + 82) = 1;
         *(_BYTE*)(v11 + 96) = 1;
-        result = GameRoutine_16e0c00(a1, v11);
+        result = BasicMenuCursor_16e0c00(a1, v11);
       }
     LABEL_14:
       if (v8 == 0) {
@@ -369,7 +369,7 @@ __int64 RelianceMemoryMenu_Unknown128(__int64 a1)
         *(_QWORD*)v19 = game_facility_anonymous_RelianceMemoryMenuItem_vtable;
         *(_QWORD*)(v19 + 8) = 0;
         *(_BYTE*)(v19 + 96) = 0;
-        result = GameRoutine_16e0c00(a1, v19);
+        result = BasicMenuCursor_16e0c00(a1, v19);
       }
     } while (v15 != 0);
   }

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1984a30(_QWORD, float);
-__int64 GameRoutine_1984bd0(_QWORD, float);
+__int64 GameHr_1984a30(_QWORD, float);
+__int64 GameHr_1984bd0(_QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 SceneCharacterBehaviorFade_Unknown3(__int64 a1);
 
@@ -24,21 +24,21 @@ __int64 SceneCharacterBehaviorFade_Unknown3(__int64 a1)
   v5 = *(_QWORD*)(v1 + 168);
   if (v3 == 1) {
     if (v5 == 0) {
-      return GameRoutine_1984a30(v4, v2);
+      return GameHr_1984a30(v4, v2);
     }
     v6 = (atomic_ullong*)(v5 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 8), 1u,
                               memory_order_relaxed);
-    result = GameRoutine_1984a30(v4, v2);
+    result = GameHr_1984a30(v4, v2);
   }
   else {
     if (v5 == 0) {
-      return GameRoutine_1984bd0(v4, v2);
+      return GameHr_1984bd0(v4, v2);
     }
     v6 = (atomic_ullong*)(v5 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 8), 1u,
                               memory_order_relaxed);
-    result = GameRoutine_1984bd0(v4, v2);
+    result = GameHr_1984bd0(v4, v2);
   }
   if (atomic_fetch_add(v6, 0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);

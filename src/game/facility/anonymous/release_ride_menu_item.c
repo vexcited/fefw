@@ -5,7 +5,7 @@
 __int64 GameRoutine_16f9b50(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_8aef60(_QWORD);
 __int64 GameRoutine_931120(_QWORD);
-__int64 GameRoutine_932600(_QWORD);
+__int64 GameHr_932600(_QWORD);
 __int64 ItemSeq_8af940(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 RidePool_93d820(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -17,19 +17,19 @@ extern __int64* GameData_212e030[4];
 extern __int64* GameData_212e090[13];
 __int64
 game_facility_anonymous_ReleaseRideMenuItem_ACall_closure_Invoke(__int64 a1);
-_QWORD* GameRoutine_e92660(__int64, _BYTE**, __int64, __int64, __int64,
+_QWORD* GameHr_e92660(__int64, _BYTE**, __int64, __int64, __int64,
                            __int64);
 _QWORD* ProcObeliskDepositoryRideMenu_9d0620(__int64, __int64, __int64, __int64,
                                              __int64);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 ObeliskDestinyMenuItem_1a06b90(_QWORD*, __int64, int);
-char* GameRoutine_67ed20(_QWORD*);
+char* GameHr_67ed20(_QWORD*);
 extern __int64 (*GameData_20af778[])();
 extern __int64 (*GameData_20af7f8[])();
 void* game_97b2f0(__int64);
 __int64 game_facility_anonymous_ReleaseRideMenuItem_ACall(_QWORD* a1);
 __int64* game_8aef60(__int64, unsigned __int16*);
-__int64 GameRoutine_932600_alt1(unsigned __int8*) __asm__("GameRoutine_932600");
+__int64 GameRoutine_932600_alt1(unsigned __int8*) __asm__("GameHr_932600");
 __int64 ItemSeq_8af940_alt1(__int64, __int64*, __int64, const char**,
                             const char**, char) __asm__("ItemSeq_8af940");
 __int64 Message_16f9b50(__int64);
@@ -113,7 +113,7 @@ __int64 game_facility_anonymous_ReleaseRideMenuItem_ACall(_QWORD* a1)
     v8 = game_97b2f0((__int64)(v5 + 263));
   }
   else {
-    v8 = GameRoutine_67ed20((_QWORD*)v5[49]);
+    v8 = GameHr_67ed20((_QWORD*)v5[49]);
   }
   v21_.v21[0] = GameData_20af778;
   v21_.v21[1] = a1;
@@ -122,7 +122,7 @@ __int64 game_facility_anonymous_ReleaseRideMenuItem_ACall(_QWORD* a1)
   v21_.v22 = v21_.v21;
   v19_.v19[0] = GameData_20af7f8;
   v17_.v17[0] = GameData_20af7f8;
-  v11 = GameRoutine_e92660(v7, (_BYTE**)&v23, (__int64)v8, (__int64)v21_.v21,
+  v11 = GameHr_e92660(v7, (_BYTE**)&v23, (__int64)v8, (__int64)v21_.v21,
                            (__int64)v19_.v19, (__int64)v17_.v17);
 LABEL_16:
   v12 = v11;

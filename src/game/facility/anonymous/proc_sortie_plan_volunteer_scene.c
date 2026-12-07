@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
+__int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_facility_ReleaseGroups(void);
@@ -24,7 +24,7 @@ extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_facility_FacilitySceneBase_vtable[])();
 extern __int64 GameData_21f4000;
 extern int GameData_2241730;
-void GameRoutine_1958ed0_alt1(__int64, __int64) __asm__("GameRoutine_1958ed0");
+void GameRoutine_1958ed0_alt1(__int64, __int64) __asm__("FacilitySceneBase_1958ed0");
 __n128 ProcSortiePlanVolunteerScene_Destructor_1467650(__int64 a1);
 __int64 game_telop_1773410(__int64, __int64);
 __int64 game_facility_anonymous_1467620(__int64 a1);
@@ -77,7 +77,7 @@ __int64 ProcSortiePlanVolunteerScene_Destructor(__int64* a1)
   *(a1 - 19) = GameData_212dd18[0] + 16;
   v3 = a1 - 19;
   *a1 = v2;
-  GameRoutine_1958ed0(a1, a1 - 19);
+  FacilitySceneBase_1958ed0(a1, a1 - 19);
   *a1 = (__int64)(GameData_2132488 + 2);
   v4 = (_QWORD*)GameData_212dce8;
   v5 = *(_QWORD*)GameData_212dce8;
@@ -109,7 +109,7 @@ __int64 ProcSortiePlanVolunteerScene_DeletingDestructor(__int64* a1)
   *(a1 - 19) = GameData_212dd18[0] + 16;
   v3 = a1 - 19;
   *a1 = v2;
-  GameRoutine_1958ed0(a1, a1 - 19);
+  FacilitySceneBase_1958ed0(a1, a1 - 19);
   *a1 = (__int64)(GameData_2132488 + 2);
   v4 = (_QWORD*)GameData_212dce8;
   v5 = *(_QWORD*)GameData_212dce8;
