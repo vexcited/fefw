@@ -4,7 +4,7 @@
 
 __int16* game_8697c0(__int16* result, char, float);
 __int64 FacilitySceneBase_1958ea0();
-__int64 GameRoutine_1553130(__int64 result);
+__int64 GameHr_1553130(__int64 result);
 __int64 ProcGameUIFade_15e1e60(__int64, __int64, __int64);
 __int64 ProcRegistry_65a2e0(_QWORD*, _QWORD*);
 __int64 game_GameView_Update();
@@ -113,7 +113,7 @@ __int64 cphysx_194df30(_QWORD* a1)
   }
   game_8697c0(v13, 0, v14);
   if ((*(_BYTE*)(v5 + 28) & 1) == 0) {
-    GameRoutine_1553130(17);
+    GameHr_1553130(17);
     *(_DWORD*)(v5 + 24) = 17;
     *(_BYTE*)(v5 + 28) = 1;
   }

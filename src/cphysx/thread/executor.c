@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a06a0(__int64, float);
+__int64 game_14a06a0(__int64, float);
 __int64 GameRoutine_19449a0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_ClearThreadCache(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -17,14 +17,14 @@ extern __int64 GameData_226b920;
 extern __int64 fw_memory_g_heap_manager;
 __int64 Executor_Unknown2_alt1(__int64 a1) __asm__("Executor_Unknown2");
 __int64 Executor_Unknown4(__int64 a1);
-__int64 GameRoutine_64dfe0(void);
+__int64 GameHr_64dfe0(void);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 Executor_19449a0(_QWORD* a1, __int64 a2);
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
-                                 __int64*) __asm__("GameRoutine_64dfe0");
+                                 __int64*) __asm__("GameHr_64dfe0");
 __int64 nn_os_ClearLightEvent_alt1(__int64) __asm__("nn_os_ClearLightEvent");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_SignalLightEvent_alt1(__int64) __asm__("nn_os_SignalLightEvent");
@@ -84,7 +84,7 @@ __int64 Executor_Unknown4(__int64 a1)
   nn_os_WaitLightEvent(a1 + 484);
   for (result = *(_QWORD*)(a1 + 512); result != 0;
        result = *(_QWORD*)(a1 + 512)) {
-    GameRoutine_14a06a0(result, *(float*)(a1 + 520));
+    game_14a06a0(result, *(float*)(a1 + 520));
     if (*(_QWORD*)(fw_memory_g_heap_manager + 760) != 0) {
       nn_mem_StandardAllocator_ClearThreadCache(fw_memory_g_heap_manager + 688);
     }
