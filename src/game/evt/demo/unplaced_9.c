@@ -4,8 +4,8 @@
 
 _QWORD* kaneko_disposable_10aa900(__int64*, __int64*);
 __int64 EveryFrameProc_10aa5e0(__int64, __int64, float);
-__int64 GameRoutine_1159ac0(__int64);
-__int64 GameRoutine_1159be0(__int64);
+__int64 GameHr_1159ac0(__int64);
+__int64 GameHr_1159be0(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -19,7 +19,7 @@ extern char GameData_1a9f09e;
 float CharacterWork_11c7720(__int64, float32x4_t*, float32x4_t*, int8x16_t*,
                             int8x16_t*, const char*, _DWORD*, _DWORD*, float,
                             float, float, float);
-float GameRoutine_1a0ac90(const char*, __int64);
+float strtof_plt(const char*, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_evt_demo_115a360(__int64 a1);
 
@@ -148,13 +148,13 @@ __int64 game_evt_demo_115a360(__int64 a1)
         LANES128(f_.v59).n128_u64[0] = 0, (v9 & 1) != 0)
            ? (v13 = v11)
            : (v13 = v12),
-       (v14 = GameRoutine_1a0ac90(v13, (__int64)&f_.v59),
+       (v14 = strtof_plt(v13, (__int64)&f_.v59),
         *(_BYTE*)LANES128(f_.v59).n128_u64[0] != 0) &&
                (*(_BYTE*)LANES128(f_.v59).n128_u64[0] != 102 ||
                 *((_BYTE*)((_UNKNOWN*)0x0LL) + LANES128(f_.v59).n128_u64[0]) !=
                     0) ||
            v14 <= 0x0.0p+0f)) {
-    v17 = GameRoutine_1159ac0((__int64)&f_.v67);
+    v17 = GameHr_1159ac0((__int64)&f_.v67);
     if (v17 != 0) {
       v22 = v17;
       if ((f_.v64 & 1) != 0) {
@@ -164,7 +164,7 @@ __int64 game_evt_demo_115a360(__int64 a1)
         v23 = (unsigned __int64)(unsigned __int8)f_.v64 >> 1;
       }
       if (v23 != 0) {
-        v23 = GameRoutine_1159be0((__int64)&f_.v64);
+        v23 = GameHr_1159be0((__int64)&f_.v64);
       }
       v24 = *(_QWORD*)(GameData_22336e0 + 600);
       if (v24 != 0) {

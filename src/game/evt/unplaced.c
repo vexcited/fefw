@@ -5,7 +5,7 @@
 extern __int64 GameData_21cd148;
 extern __int64 GameData_21cd150;
 extern int GameData_220b68c;
-void GameRoutine_1196940(_QWORD*);
+void GameHr_1196940(_QWORD*);
 void game_evt_1195540();
 
 void game_evt_1195540()
@@ -19,7 +19,7 @@ void game_evt_1195540()
           v0, (unsigned int)GameData_220b68c);
     }
   }
-  GameRoutine_1196940((_QWORD*)(GameData_21cd150 + 40));
+  GameHr_1196940((_QWORD*)(GameData_21cd150 + 40));
 }
 
 #pragma GCC visibility pop

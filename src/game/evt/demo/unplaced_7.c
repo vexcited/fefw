@@ -8,7 +8,7 @@ extern __int64* GameData_212d460[6];
 extern __int64 GameData_22336e0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
-float GameRoutine_1a0ac90(const char*, __int64);
+float strtof_plt(const char*, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64* game_evt_demo_1156100(__int64 a1);
 
@@ -97,7 +97,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     else {
       v12 = v11;
     }
-    v13 = GameRoutine_1a0ac90(v12, (__int64)&v40);
+    v13 = strtof_plt(v12, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
@@ -128,7 +128,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     else {
       v18 = v17;
     }
-    v9 = GameRoutine_1a0ac90(v18, (__int64)&v40);
+    v9 = strtof_plt(v18, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
@@ -157,7 +157,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     else {
       v24 = v23;
     }
-    v25 = GameRoutine_1a0ac90(v24, (__int64)&v40);
+    v25 = strtof_plt(v24, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
@@ -183,7 +183,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     v29 = v4 + 97;
     v40 = nullptr;
     v30 = (const char*)((v26 & 1) != 0 ? v28 : v29);
-    v21 = GameRoutine_1a0ac90(v30, (__int64)&v40);
+    v21 = strtof_plt(v30, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {

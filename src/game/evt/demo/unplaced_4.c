@@ -8,7 +8,7 @@ __int64* GameHr_10aa000(__int64* result, _QWORD*);
 __int64* GameRoutine_1152360(_QWORD*, unsigned __int8*);
 __int64* GameRoutine_1152500(_QWORD*, unsigned __int8*);
 __int64 EveryFrameProc_10aa5e0(__int64, __int64, float);
-__int64 GameRoutine_112ea40(__int64, _BYTE*);
+__int64 GameHr_112ea40(__int64, _BYTE*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -28,7 +28,7 @@ extern char GameData_1a9f09e;
 extern float game_script_math_kDirCorrections[91];
 float strtof(const char*, __int64);
 unsigned __int64 strlen(const char*);
-void GameRoutine_11c4fc0(__int64, __int64, __int64, float);
+void GameHr_11c4fc0(__int64, __int64, __int64, float);
 void __attribute__((noreturn)) String_60a1d0();
 void game_11c2f00(__int64, __int64, unsigned __int64, float);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -269,7 +269,7 @@ __int64 game_evt_demo_1156900(__int64 a1)
                 else {
                   v31 = (char*)&v84_.v84 + 1;
                 }
-                v32 = GameRoutine_112ea40(v30, v31);
+                v32 = GameHr_112ea40(v30, v31);
                 if (v32 != 0) {
                   v33 = *(unsigned __int16*)(v32 + 16);
                 }
@@ -319,7 +319,7 @@ __int64 game_evt_demo_1156900(__int64 a1)
       }
       if (*(_BYTE*)(v27 + 129) == 1) {
         if (v20 <= 0x0.0p+0f) {
-          GameRoutine_11c4fc0(v26[5], (__int64)&v81_.v81, (__int64)&v84_.v84,
+          GameHr_11c4fc0(v26[5], (__int64)&v81_.v81, (__int64)&v84_.v84,
                               v14);
         }
         else {

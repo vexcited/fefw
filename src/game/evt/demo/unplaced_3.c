@@ -7,7 +7,7 @@
 __attribute__((swiftcall)) void MagicInst_10a43c0(PSEUDO_X8, int, float32x4_t*,
                                                   float32x4_t*, int, float,
                                                   float);
-__int64 GameRoutine_11c32d0(__int64);
+__int64 GameHr_11c32d0(__int64);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -1562,7 +1562,7 @@ void game_evt_demo_11c8190(__int64 a1)
                 0x1.3333340000000p-2f);
     goto LABEL_84;
   }
-  v6 = GameRoutine_11c32d0(a1 + 320);
+  v6 = GameHr_11c32d0(a1 + 320);
   if (v6 == 0) {
     goto LABEL_107;
   }

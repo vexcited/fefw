@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _BYTE* ProcInst_657a50(__int64, char);
-__int64 GameRoutine_62c840(__int64 result, char);
+__int64 GameHr_62c840(__int64 result, char);
 __int64 GameRoutine_e8160(__int64 result, __int64);
 __int64 Seq_114f000(__int64 result);
 __int64 game_809dc0(__int64, _QWORD*, float);
@@ -68,7 +68,7 @@ __int64 game_evt_demo_11500e0(__int64 a1, __n128 a2)
     GameRoutine_e8160(v8, (__int64)v13);
     snd_Fade_Destroy_Fade(v13);
   }
-  result = GameRoutine_62c840(*as_g_script_manager_ptr, 0);
+  result = GameHr_62c840(*as_g_script_manager_ptr, 0);
   v10 = *(_QWORD*)(a1 + 8);
   v11 = *(_QWORD*)(a1 + 16);
   if (v10 > v11) {

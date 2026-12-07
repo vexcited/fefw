@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_8693c0();
-__int64 GameRoutine_8c9a60(__int64);
+__int64 GameHr_8693c0();
+__int64 GameHr_8c9a60(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString(__int64 result);
 __int64 game_ProcInst_Register(__int64);
@@ -620,7 +620,7 @@ LABEL_123:
     v87 = (const char*)(a1 + 161);
   }
   if (strncmp(v87, "MID_SE_", 7u) == 0) {
-    v96 = GameRoutine_8c9a60((__int64)v87);
+    v96 = GameHr_8c9a60((__int64)v87);
     if (v96 != 0) {
       if (game_GameModeData_instance_ == 0) {
         goto LABEL_147;
@@ -677,7 +677,7 @@ LABEL_123:
   *(_BYTE*)(a1 + 777) = 0;
   *(_WORD*)(a1 + 552) = 256;
   *(_QWORD*)(a1 + 696) = 3212836864LL;
-  result = GameRoutine_8693c0();
+  result = GameHr_8693c0();
   v93 = GameData_21f61c8++;
   if (v93 == 0) {
     result = (*(__int64 (**)(__int64*))GameData_21f61c0)(&GameData_21f61c0);
