@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_17b5050(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_17b5050(_QWORD, _QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -20,7 +20,7 @@ extern __int64* GameData_212e008[9];
 __int64 ProcCmdBtlEquipUnitSelectMenu_Unknown128(__int64 a1);
 __int64 ProcCmdBtlEquipUnitSelectMenu_Unknown155(__int64 a1);
 __attribute__((swiftcall)) void game_eb68e0(PSEUDO_X8, int);
-__int64 GameRoutine_1590b40(__int64 result, char, __int64**, char);
+__int64 GameHr_1590b40(__int64 result, char, __int64**, char);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -127,7 +127,7 @@ __int64 ProcCmdBtlEquipUnitSelectMenu_Unknown128(__int64 a1)
       *(_BYTE*)(v11 + 97) = v15;
       *(_BYTE*)(v11 + 82) = v17 & 1;
       *(_QWORD*)v11 = game_menu_anonymous_CmdBtlUnitMenuItem_vtable;
-      result = GameRoutine_16e0c00(a1, v11);
+      result = BasicMenuCursor_16e0c00(a1, v11);
       if (v7 == 0) {
         break;
       }
@@ -184,8 +184,8 @@ __int64 ProcCmdBtlEquipUnitSelectMenu_Unknown155(__int64 a1)
       v5 = *(_QWORD*)(v3 + 32);
       v6 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 544, 16, 0);
-      GameRoutine_17b5050(v6, a1 + 1400, v4);
-      return GameRoutine_657850(v6, GameData_21319e0,
+      GameHr_17b5050(v6, a1 + 1400, v4);
+      return ProcInst_657850(v6, GameData_21319e0,
                                 "CmdBtlInventoryUnitTroopSequence", 1, v5);
     }
   }
@@ -293,7 +293,7 @@ void game_menu_anonymous_ProcCmdBtlEquipUnitSelectMenu_CreateBind_closure_Invoke
       v21_.v22 = (__int64*)v6;
     } while (v3 != v4);
   }
-  GameRoutine_1590b40((__int64)a2, 0, &v21_.v21, 0);
+  GameHr_1590b40((__int64)a2, 0, &v21_.v21, 0);
   game_gameui_1590740(a2, v24_.v27, v24_.v28);
   if (v21_.v21 != nullptr) {
     v17 = *v5;

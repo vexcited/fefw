@@ -4,11 +4,11 @@
 
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_15d4ba0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_15d4ba0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_167f810(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16dd280(_QWORD);
-__int64 GameRoutine_187eb30(__int64, long double);
-__int64 GameRoutine_187ec30(__int64);
+__int64 game_menu_187eb30(__int64, long double);
+__int64 game_menu_anonymous_187ec30(__int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gmap_SpotMgr_FindSpot(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -22,7 +22,7 @@ __int64 BaseQuestMenu_Unknown85(__int64);
 __int64 BasicMenu_16dd280(_QWORD*);
 __int64 GameHr_167f810(__int64, int, __int64, __int64, int, __int64);
 __int64 GameRoutine_15d4ba0_alt1(__int64, __int64, char, unsigned __int8,
-                                 char) __asm__("GameRoutine_15d4ba0");
+                                 char) __asm__("game_gameui_15d4ba0");
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -69,7 +69,7 @@ unsigned int* ProcSideStoryInfo_Unknown85(__int64 a1)
   GameRoutine_15d4ba0_alt1((__int64)v2, a1 + 1072, 0, 0, 1),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_187ec30(a1),
+  game_menu_anonymous_187ec30(a1),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   result = *(unsigned int**)(**(_QWORD**)(a1 + 1080) + 200LL);

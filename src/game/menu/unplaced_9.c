@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_878ea0(PSEUDO_X8, const char**);
-__int64* GameRoutine_714e40();
+__attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, const char**);
+__int64* GameHr_714e40();
 __int64 AssetTableFile_7e95e0(__int64, __int64, unsigned int);
 __int64 GameHr_111bd80(__int64, __int64, __int64, int);
 __int64 GameHr_111be90(__int64, __int64);
 __int64 GameHr_7e8000(__int64);
-__int64 GameRoutine_185a020(unsigned __int8);
+__int64 GameHr_185a020(unsigned __int8);
 __int64 SpineSlotChecker_19220e0(__int64 result, const char*, char);
 __int64 SpineSlotChecker_1924b40(_QWORD*);
 __int64 game_111c720(unsigned __int8*);
@@ -125,14 +125,14 @@ void game_menu_16a7080()
 
   v23_.v23 = game_util_Format("%s/%s", "000", "Auto");
   v23_.v24 = strlen(v23_.v23);
-  GameRoutine_878ea0((void*)((__int64)v67_.v67), (const char**)&v23_.v23);
+  GameHr_878ea0((void*)((__int64)v67_.v67), (const char**)&v23_.v23);
   if (v67_.v67[0] != 0 && (v67_.v70 & 0x40) == 0) {
     v0 = game_GameModeData_instance_;
     if (game_GameModeData_instance_ != 0) {
       v0 = *(_DWORD*)(game_GameModeData_instance_ + 8);
     }
     if (v67_.v68 == v0) {
-      v1 = GameRoutine_185a020(v67_.v69);
+      v1 = GameHr_185a020(v67_.v69);
       if (v1 != 0) {
         v23_.v47 = 0;
         v23_.v48 = 0;
@@ -219,7 +219,7 @@ void game_menu_16a7080()
             }
           }
           if ((game_111c720((unsigned __int8*)&v11_.v11) & 1) != 0) {
-            v6 = GameRoutine_714e40();
+            v6 = GameHr_714e40();
             GameHr_111bd80(*GameData_2132348[0], (__int64)v6, v23_.v51, 1);
           }
           else if (v23_.v51 != 0) {

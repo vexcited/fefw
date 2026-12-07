@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
@@ -103,7 +103,7 @@ __int64 CmdBtlInfoUnitTroopMenu_Unknown128(_QWORD* a1)
       *(_QWORD*)(v10 + 8) = 0;
       *(_BYTE*)(v10 + 100) = v14;
       *(_WORD*)(v10 + 80) = 257;
-      result = GameRoutine_16e0c00(a1, v10);
+      result = BasicMenuCursor_16e0c00(a1, v10);
       if (v6 == 0) {
         break;
       }

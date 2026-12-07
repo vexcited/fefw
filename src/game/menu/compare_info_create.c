@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_158c260(__int64*, __int64, __int64, unsigned int, char);
-__int64 GameRoutine_158ca00(__int64*, __int64, unsigned int);
-__int64 GameRoutine_15e5e00(__int64);
+__int64 ProcObeliskUnitMergeRouteSelectMenu_158c260(__int64*, __int64, __int64, unsigned int, char);
+__int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00(__int64*, __int64, unsigned int);
+__int64 GameHr_15e5e00(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 ui_LayoutAccessor_SetTranslate(_QWORD, _QWORD);
@@ -38,12 +38,12 @@ __int64 CompareInfoCreate_Unknown28(_QWORD* a1)
     v7_.v7 = a1[21];
     v7_.v8 = v3;
     if (v3 == 0) {
-      GameRoutine_158ca00(&v7_.v7, v9, 0);
+      ProcObeliskUnitMergeRouteSelectMenu_158ca00(&v7_.v7, v9, 0);
       goto LABEL_9;
     }
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_158ca00(&v7_.v7, v9, 0);
+    ProcObeliskUnitMergeRouteSelectMenu_158ca00(&v7_.v7, v9, 0);
   LABEL_8:
     std___1___shared_weak_count___release_weak(v3);
     goto LABEL_9;
@@ -55,7 +55,7 @@ __int64 CompareInfoCreate_Unknown28(_QWORD* a1)
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
                               memory_order_relaxed);
   }
-  GameRoutine_158c260(&v7_.v7, v9, v10, 0, 0);
+  ProcObeliskUnitMergeRouteSelectMenu_158c260(&v7_.v7, v9, v10, 0, 0);
   v3 = v7_.v8;
   if (v7_.v8 != 0) {
     goto LABEL_8;
@@ -83,7 +83,7 @@ __int64 CompareInfoCreate_DeletingDestructor(__int64 a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  GameRoutine_15e5e00(a1);
+  GameHr_15e5e00(a1);
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;
@@ -102,7 +102,7 @@ __int64 CompareInfoCreate_Destructor(_QWORD* a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  return GameRoutine_15e5e00(v1);
+  return GameHr_15e5e00(v1);
 }
 
 __int64 CompareInfoCreate_DeletingDestructor_166cd50(_QWORD* a1)
@@ -116,7 +116,7 @@ __int64 CompareInfoCreate_DeletingDestructor_166cd50(_QWORD* a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  GameRoutine_15e5e00((__int64)(a1 - 26));
+  GameHr_15e5e00((__int64)(a1 - 26));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

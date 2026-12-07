@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_9067c0(_QWORD, _QWORD);
+__int64 GameSituation_9067c0(_QWORD, _QWORD);
 extern __int16 GameData_221b408;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_script_hub_talk_g_select_menu;
@@ -35,7 +35,7 @@ __int64 ScoutUnitMenuItem_Unknown58(__int64 a1)
   v1 = *(_QWORD*)(a1 + 88);
   v3[0] = 0;
   v3[1] = v1;
-  return GameRoutine_9067c0(game_GameModeData_instance_ + 136, v3) & 1;
+  return GameSituation_9067c0(game_GameModeData_instance_ + 136, v3) & 1;
 }
 
 __int64 ScoutUnitMenuItem_Unknown70(__int64 a1, __int64 a2)

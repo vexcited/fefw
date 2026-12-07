@@ -4,7 +4,7 @@
 
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_8ea9a0(__int64, unsigned __int64*);
+__int64 GameHr_8ea9a0(__int64, unsigned __int64*);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_1789cf0(__int64, __int64);
@@ -19,7 +19,7 @@ extern __int64 GameData_2131bb8[5];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
-void GameRoutine_717660();
+void GameHr_717660();
 __int64* game_menu_1630850(__int64* result);
 void game_menu_166c220(__int64 a1, unsigned __int64* a2);
 
@@ -115,9 +115,9 @@ void game_menu_166c220(__int64 a1, unsigned __int64* a2)
   *(_QWORD*)v3 = game_menu_anonymous_ProcRouteMenu_vtable;
   *(_QWORD*)(v3 + 176) = GameData_207c4e0;
   *(_QWORD*)(v3 + 1056) = game_menu_GameMenuImpl_ImplUnknown00_ptr_207c5b0;
-  GameRoutine_717660();
+  GameHr_717660();
   ProcInst_657850(v3, (__int64)GameData_212c730, "ProcRouteMenu", 1, a1);
-  v4 = (char**)GameRoutine_8ea9a0(*(_QWORD*)(game_GameModeData_instance_ + 176),
+  v4 = (char**)GameHr_8ea9a0(*(_QWORD*)(game_GameModeData_instance_ + 176),
                                   a2);
   v5 = *v4;
   v6 = v4[1];

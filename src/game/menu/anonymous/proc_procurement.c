@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1847710(__int64, int, __int64);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_1847710(__int64, int, __int64);
 __int64 GameSubquestData_125abc0(_QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125c0c0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -70,11 +70,11 @@ __int64 ProcProcurement_Unknown128(__int64 a1)
       v9 = *v7++;
       GameSubquestData_125c0c0(*v5, v9);
       v10 = fw_memory_HeapManager_Allocate(*v2, 176, 16, 0);
-      GameRoutine_1847710(v10, 1, v9);
+      llvm_libcxx_21_libcxx_include___functional_1847710(v10, 1, v9);
       *(_QWORD*)v10 = game_menu_anonymous_QuestBoardMenuItem_vtable;
       *(_BYTE*)(v10 + 160) = 0;
       *(_QWORD*)(v10 + 144) = GameData_20e5c58;
-      result = GameRoutine_16e0c00(a1, v10);
+      result = BasicMenuCursor_16e0c00(a1, v10);
     } while (v7 != v8);
     v7 = v13_.v13;
   }

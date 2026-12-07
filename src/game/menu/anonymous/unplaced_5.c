@@ -8,7 +8,7 @@ const char* game_HashString32(const char* result);
 extern _UNKNOWN GameData_216de68;
 extern __int64 GameData_21ec7b8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_menu_anonymous_f6fb70(__int64 a1, int a2);
 void game_menu_anonymous_f70590(__int64 a1);
@@ -38,7 +38,7 @@ void game_menu_anonymous_f6fb70(__int64 a1, int a2)
   if (GameData_21ec7b8 == 0 && v4 != nullptr) {
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v6, v4, nullptr);
+    GameHr_1130770(v6, v4, nullptr);
     v7 = *(_QWORD*)(a1 + 40);
     if (v7 != 0) {
       *(_QWORD*)(v7 + 48) = v6;
@@ -103,7 +103,7 @@ void game_menu_anonymous_f70590(__int64 a1)
   if (GameData_21ec7b8 == 0 && v3 != nullptr) {
     v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v5, v3, nullptr);
+    GameHr_1130770(v5, v3, nullptr);
     v6 = *(_QWORD*)(a1 + 40);
     if (v6 != 0) {
       *(_QWORD*)(v6 + 48) = v5;

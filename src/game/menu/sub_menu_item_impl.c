@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Alignment_56b600(__int64);
-__int64 GameRoutine_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -52,7 +52,7 @@ __int64 SubMenuItem_16ec270(_QWORD* a1)
               v6 = v5;
               v7 = ui_LayoutAccessor_FindTextBox(v3, "T_Txt");
               if (v7 != 0) {
-                GameRoutine_190a0c0(v13, v12, v11, v7, *(_QWORD*)(v7 + 216));
+                ui_text_190a0c0(v13, v12, v11, v7, *(_QWORD*)(v7 + 216));
                 v8 = v12[0];
                 v9 = v12[1];
               }

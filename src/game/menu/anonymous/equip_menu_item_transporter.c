@@ -29,7 +29,7 @@ game_menu_anonymous_EquipMenuItem_Transporter_ACall_closure2_Invoke(__int64 a1,
 __int64
 game_menu_anonymous_EquipMenuItem_Transporter_ACall_closure3_Invoke(__int64 a1);
 _QWORD* GameRoutine_166a010(__int64, __int64, __int64, int, __int64);
-_QWORD* GameRoutine_166a500(__int64, char*, int, __int64);
+_QWORD* game_menu_166a500(__int64, char*, int, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 GameRoutine_157ada0(__int64*, __int64, unsigned __int16*, char);
@@ -1031,7 +1031,7 @@ game_menu_anonymous_EquipMenuItem_Transporter_ACall_closure3_Invoke_15d15c0(
   }
   v10_.v10[0] = GameData_205aae8;
   v10_.v10[1] = v3;
-  GameRoutine_166a500(v7, v5, v6, (__int64)v10_.v10);
+  game_menu_166a500(v7, v5, v6, (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
     goto LABEL_10;

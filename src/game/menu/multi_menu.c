@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_887920(_QWORD, _QWORD);
-__int64 GameRoutine_97ee10(_QWORD, _QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
+__int64 GameHr_97ee10(_QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(__int64 result, unsigned int, int);
 __int64 MultiMenuSequence_1787b80(__int64);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -28,14 +28,14 @@ __int64 MultiMenu_17890a0(__int64 a1, char a2);
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 GameRoutine_97ee10_alt1(__int64 result,
-                                unsigned __int8) __asm__("GameRoutine_97ee10");
+                                unsigned __int8) __asm__("GameHr_97ee10");
 __int64 ProcInst_657850_alt1(__int64, __int64, __int64, char,
                              __int64) __asm__("ProcInst_657850");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 unsigned __int64 GameRoutine_887920_alt1(_QWORD*,
-                                         __int64) __asm__("GameRoutine_887920");
+                                         __int64) __asm__("GameHr_887920");
 void TutorialInfo_162b900_alt1(__int64,
                                __int64) __asm__("TutorialInfo_162b900");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

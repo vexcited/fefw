@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-_QWORD* GameRoutine_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_120c6c0(_QWORD, _QWORD, _QWORD);
+_QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
+__int64 game_120c6c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15d2540(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15de9d0(_QWORD, _QWORD);
-__int64 GameRoutine_15dea90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8ae490(_QWORD, __int64, char);
-__int64 GameRoutine_8aed00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8af4b0(_QWORD, _QWORD);
+__int64 GameHr_15de9d0(_QWORD, _QWORD);
+__int64 GameHr_15dea90(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_8ae490(_QWORD, __int64, char);
+__int64 game_8aed00(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_8af4b0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -273,8 +273,8 @@ _QWORD* SendUnitItemMenu_Unknown128(_QWORD* result)
       else {
         v9 = *v1 + (v3 >> 29);
       }
-      *(_BYTE*)(v8 + 104) = GameRoutine_8ae490(v9, v7, 0);
-      result = GameRoutine_16e0c00(v2, v8);
+      *(_BYTE*)(v8 + 104) = GameHr_8ae490(v9, v7, 0);
+      result = BasicMenuCursor_16e0c00(v2, v8);
       v1 = (_QWORD*)v2[134];
       ++v4;
       v3 += 0x100000000LL;
@@ -590,7 +590,7 @@ __int64 SendUnitItemMenu_16fb620(_QWORD* a1)
         v13 = *(_QWORD*)(*(_QWORD*)(v10 + 64) + 8 * v9);
       }
       v14 = *(unsigned __int8*)(v13 + 73);
-      result = GameRoutine_8aed00(a1[134], a1[133], (unsigned int)v3);
+      result = game_8aed00(a1[134], a1[133], (unsigned int)v3);
       if ((result & 1) != 0) {
         v15 = (_QWORD*)a1[134];
         v16 = *(int*)(v4 + 40);
@@ -613,14 +613,14 @@ __int64 SendUnitItemMenu_16fb620(_QWORD* a1)
           v15[1] = v18;
           v15 = (_QWORD*)a1[134];
         }
-        GameRoutine_8af4b0(v15, a1[133]);
+        GameHr_8af4b0(v15, a1[133]);
         if ((_DWORD)v3 != v5) {
-          GameRoutine_120c6c0(a1[133], 5, 1);
+          game_120c6c0(a1[133], 5, 1);
           if (v11) {
-            GameRoutine_15de9d0(a1[133], 1);
+            GameHr_15de9d0(a1[133], 1);
           }
           else if (v12) {
-            GameRoutine_15dea90(a1[133], v14, 1);
+            GameHr_15dea90(a1[133], v14, 1);
           }
         }
         result = a1[140];

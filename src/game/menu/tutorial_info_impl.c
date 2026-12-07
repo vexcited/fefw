@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_17e5d20(_QWORD, _QWORD);
-__int64 GameRoutine_17e5d20_alt1(_QWORD*, int) __asm__("GameRoutine_17e5d20");
-__int64 GameRoutine_17e6a30(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_17e5d20(_QWORD, _QWORD);
+__int64 GameRoutine_17e5d20_alt1(_QWORD*, int) __asm__("game_menu_17e5d20");
+__int64 game_menu_17e6a30(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PageTab_16e6880(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
@@ -395,7 +395,7 @@ __int64 TutorialInfoImpl_17e5b40(__int64 result, __int64 a2)
         v22_.v22[1] = 0xFFFF0001FFFF0000LL;
         v22_.v22[2] = 0xFFFF0004FFFF0002LL;
         v22_.v22[3] = 0xFFFF0006FFFF0005LL;
-        v13 = (_BYTE*)GameRoutine_a4dbe0(v12, v11, 0, v22_.v22);
+        v13 = (_BYTE*)task_a4dbe0(v12, v11, 0, v22_.v22);
         if (v13 == nullptr) {
           break;
         }
@@ -439,7 +439,7 @@ __int64 TutorialInfoImpl_17e5b40(__int64 result, __int64 a2)
         std___1___shared_weak_count___release_weak(v20_.v21);
       }
     }
-    return GameRoutine_17e5d20(v4, 0);
+    return game_menu_17e5d20(v4, 0);
   }
   return result;
 }
@@ -624,7 +624,7 @@ __int64 TutorialInfoImpl_17e68f0(_QWORD* a1, __int64 a2)
                              0xFFFFFFFFFFFFFFFFLL) != 0) {
           if ((v11 & 1) != 0) {
           LABEL_15:
-            result = GameRoutine_17e6a30(a1, a2);
+            result = game_menu_17e6a30(a1, a2);
             a1[38] = result;
             return result;
           }

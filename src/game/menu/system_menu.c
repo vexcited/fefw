@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenu_Unknown135(_QWORD, _QWORD);
 __int64 game_menu_GameMenu_Unknown136(_QWORD, _QWORD);
@@ -43,7 +43,7 @@ __int64 SystemMenu_1854750(__int64 a1, __int64* a2)
   v5 = game_gameui_MenuAnimator_instance_;
   if (game_gameui_MenuAnimator_instance_ != 0) {
     sprintf(v20, "%s%s", "Alpha", "In");
-    result = GameRoutine_156af20(v5, 4, 0, a1 + 848, 0, v20);
+    result = ProcTransitionAnim_156af20(v5, 4, 0, a1 + 848, 0, v20);
     if (result != -1) {
       v7 = (__int64*)a2[1];
       v6 = a2[2];
@@ -130,7 +130,7 @@ __int64 SystemMenu_1854910(__int64 a1, __int64* a2)
   v5 = game_gameui_MenuAnimator_instance_;
   if (game_gameui_MenuAnimator_instance_ != 0) {
     sprintf(v20, "%s%s", "Alpha", "Out");
-    result = GameRoutine_156af20(v5, 4, 1, a1 + 848, 0, v20);
+    result = ProcTransitionAnim_156af20(v5, 4, 1, a1 + 848, 0, v20);
     if (result != -1) {
       v7 = (__int64*)a2[1];
       v6 = a2[2];

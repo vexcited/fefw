@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -32,7 +32,7 @@ __int64 ActionMenuItem_Unknown55(__int64 a1)
       v3 = *(_QWORD*)(a1 + 48);
       v4 = result;
       if (v3 != 0) {
-        GameRoutine_1562cf0(*(_QWORD*)(a1 + 48), "Action");
+        LayoutAccessor_1562cf0(*(_QWORD*)(a1 + 48), "Action");
         v5 = ui_Manager_instance_;
         v6 = ui_LayoutAccessor_FindPane(v3, "Icon");
         if (v6 != 0) {
@@ -47,7 +47,7 @@ __int64 ActionMenuItem_Unknown55(__int64 a1)
         else {
           v8 = a1 + 89;
         }
-        result = GameRoutine_136a920(v5 + 1264, v7, 0, 7, v8);
+        result = Manager_136a920(v5 + 1264, v7, 0, 7, v8);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

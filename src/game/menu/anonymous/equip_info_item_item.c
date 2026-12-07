@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15748c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16d2250(__int64);
-__int64 GameRoutine_18a73c0(__int64, unsigned __int16*);
-__int64 GameRoutine_18a7690(__int64, _WORD*, __int64, char);
-__int64 GameRoutine_6e8bc0(_QWORD, __int64);
-__int64 GameRoutine_996d60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15748c0(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_16d2250(__int64);
+__int64 game_gameui_control_18a73c0(__int64, unsigned __int16*);
+__int64 GameHr_18a7690(__int64, _WORD*, __int64, char);
+__int64 UnitItem_6e8bc0(_QWORD, __int64);
+__int64 game_996d60(_QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -148,7 +148,7 @@ __int64 EquipInfoItem_Item_DrawText(__int64 a1)
   __int64 result;
   __int64 v17;
 
-  GameRoutine_16d2250(a1);
+  game_menu_16d2250(a1);
   v2 = *(_QWORD*)(a1 + 56);
   if (v2 == 0) {
     goto LABEL_5;
@@ -241,7 +241,7 @@ unsigned __int64 EquipInfoItem_Item_IsActive(__int64 a1)
   }
   v20 = *v3;
   v4 = v20;
-  v5 = GameRoutine_6e8bc0(&v20, *(_QWORD*)(a1 + 96));
+  v5 = UnitItem_6e8bc0(&v20, *(_QWORD*)(a1 + 96));
   v6 = (unsigned __int16)v4;
   v7 = GameData_212c878[0];
   v8 = *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
@@ -264,7 +264,7 @@ unsigned __int64 EquipInfoItem_Item_IsActive(__int64 a1)
       v12 = HIDWORD(v4);
       if (v11 != 0 && (v4 & 0x3FF000000000LL) != 0) {
         v17 = v5;
-        v18 = GameRoutine_996d60(v11, (((unsigned int)v12 >> 4) & 0x3FF) - 1,
+        v18 = game_996d60(v11, (((unsigned int)v12 >> 4) & 0x3FF) - 1,
                                  1000);
         if (v18 != 0) {
           v19 = *(_QWORD*)(v18 + 40);
@@ -291,7 +291,7 @@ LABEL_19:
     LOBYTE(v15) = v5 | v10;
   }
   else {
-    v15 = (unsigned __int64)GameRoutine_15748c0(*(_QWORD*)(a1 + 96), &v20, 0) >>
+    v15 = (unsigned __int64)GameHr_15748c0(*(_QWORD*)(a1 + 96), &v20, 0) >>
           40;
   }
   return v15 & 1;
@@ -355,7 +355,7 @@ __int64 EquipInfoItem_Item_Unknown70(__int64 a1, __int64* a2)
         }
         if (v10 <= 7 && v11 != 0) {
         LABEL_24:
-          result = GameRoutine_18a7690(result, (_WORD*)v8, v6, 0);
+          result = GameHr_18a7690(result, (_WORD*)v8, v6, 0);
         LABEL_25:
           if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -365,7 +365,7 @@ __int64 EquipInfoItem_Item_Unknown70(__int64 a1, __int64* a2)
           return result;
         }
       }
-      result = GameRoutine_18a73c0(result, (unsigned __int16*)v8);
+      result = game_gameui_control_18a73c0(result, (unsigned __int16*)v8);
       goto LABEL_25;
     }
   }

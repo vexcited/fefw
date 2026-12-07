@@ -18,7 +18,7 @@ __int64 ProcDeliveryMaterialMenu_Unknown96(_QWORD* a1);
 const char* ProcDeliveryMaterialMenu_Unknown139(__int64 a1);
 const char* ProcDeliveryMaterialMenu_Unknown140(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD, long double);
 __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -41,8 +41,8 @@ __int64 game_menu_anonymous_ProcDeliveryMaterialMenu_AddItemList_closure_Invoke(
 bool game_menu_anonymous_ProcDeliveryMaterialMenu_SortAndFilter_closure_Invoke_17a35f0(
     __int64 a1, __int64 a2);
 __int64 GameRoutine_17a1df0(__int64);
-__int64 GameRoutine_187dc60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19ef8e0(_QWORD, _QWORD);
+__int64 GameHr_187dc60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_19ef8e0(_QWORD, _QWORD);
 __int64 GameSubquestData_125ec20(_QWORD, _QWORD);
 extern __int64 GameData_212c610;
 extern __int64 GameData_2131c18[55];
@@ -66,7 +66,7 @@ game_menu_anonymous_ProcDeliveryMaterialMenu_SortAndFilter_closure_Invoke_17a374
     __int64 a1, _QWORD* a2,
     __int64* a3) __asm__("game_menu_anonymous_ProcDeliveryMaterialMenu_"
                          "SortAndFilter_closure_Invoke_17a3740");
-bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_19ef8e0");
+bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19ef8e0");
 bool game_menu_anonymous_ProcDeliveryMaterialMenu_SortAndFilter_closure_Invoke_17a3740(
     __int64 a1, _QWORD* a2, __int64* a3);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
@@ -90,7 +90,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_20cd4f0[])();
 extern __int64 (*GameData_20cd570[])();
 extern __int64 (*GameData_20cd5e0[])();
@@ -107,7 +107,7 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20cde78[16];
 extern char GameData_1a9f09e;
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void GameRoutine_6e3b50(__int64, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_1267e70();
 void __attribute__((noreturn)) GameRoutine_60a210();
@@ -219,7 +219,7 @@ __int64 ProcDeliveryMaterialMenu_Unknown85(__int64 a1)
   v24_.v45 = 8;
   v24_.v31 = -65529;
   v24_.v32 = -65528;
-  v7 = GameRoutine_a4dbe0(v6, v5, 0, &v24_.v27);
+  v7 = task_a4dbe0(v6, v5, 0, &v24_.v27);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952), "T_Title");
@@ -1649,7 +1649,7 @@ game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDeliverDialog_closure_Invoke(
     if (v8 == nullptr) {
       v8 = v3;
     }
-    GameRoutine_187dc60(v8[4], v2, v1 + 135);
+    GameHr_187dc60(v8[4], v2, v1 + 135);
   }
   else {
     GameSubquestData_125ec20(v1[135], v1[136]);

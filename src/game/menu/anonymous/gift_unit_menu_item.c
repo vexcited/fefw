@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_89cc80(_QWORD);
+__int64 TransporterConst_89cc80(_QWORD);
 __int64 GameRoutine_89cc80_alt1(unsigned __int8,
-                                __int64) __asm__("GameRoutine_89cc80");
+                                __int64) __asm__("TransporterConst_89cc80");
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int16 GameData_221b408;
 extern __int64 game_GameModeData_instance_;
@@ -24,7 +24,7 @@ __int64 GiftUnitMenuItem_Unknown6(__int64 a1)
   __int64 v2;
 
   v1 = *(_QWORD*)(a1 + 88);
-  GameRoutine_89cc80(19);
+  TransporterConst_89cc80(19);
   if (v1 != 0 && *(_QWORD*)(v1 + 272) != 0) {
     v2 = *(_QWORD*)(v1 + 24);
     if (*(_QWORD*)(v2 + 1472) != 0 && game_GameModeData_instance_ != 0) {
@@ -62,7 +62,7 @@ bool GiftUnitMenuItem_Unknown58(__int64 a1)
   unsigned int v10;
 
   v1 = *(_QWORD*)(a1 + 88);
-  v2 = GameRoutine_89cc80(19);
+  v2 = TransporterConst_89cc80(19);
   if (v1 == 0 || *(_QWORD*)(v1 + 272) == 0) {
     return false;
   }

@@ -9,11 +9,11 @@ extern __int64* GameData_212e008[9];
 const char* SkillChangeMenu_Unknown49(__int64 a1);
 const char* SkillChangeMenu_15b88d0(__int64 a1);
 __int64 SkillChangeMenu_15b8900(__int64 a1);
-__int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c6da0(_QWORD);
-__int64 GameRoutine_6c6ec0(_QWORD);
-__int64 GameRoutine_6cc580(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6cc9e0(_QWORD, _QWORD, _QWORD);
+__int64 game_6c51e0(_QWORD);
+__int64 GameHr_6c6da0(_QWORD);
+__int64 game_6c6ec0(_QWORD);
+__int64 Unit_6cc580(_QWORD, _QWORD, _QWORD);
+__int64 Unit_6cc9e0(_QWORD, _QWORD, _QWORD);
 __int64 UnitSkillList_84dea0(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_Unknown6c4610(_QWORD);
 __int64 game_Unit_Unknown6ccf10(_QWORD, _QWORD, _QWORD);
@@ -23,8 +23,8 @@ __int64 game_menu_SkillChangeMenu_CreateLeftMenu_lambda0_Invoke(__int64 a1,
                                                                 _QWORD* a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1787ce0(void);
+__int64 GameHr_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_1787ce0(void);
 __int64 LayoutAccessor_15740c0(__int64, __int64, char, __int64, char);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -43,7 +43,7 @@ __int64
 SkillChangeMenu_Unknown48_alt1(__int64* a1,
                                __int64 a2) __asm__("SkillChangeMenu_Unknown48");
 _QWORD* GameRoutine_1787ce0_alt1(_QWORD* result,
-                                 __int64) __asm__("GameRoutine_1787ce0");
+                                 __int64) __asm__("game_menu_1787ce0");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -459,9 +459,9 @@ __int64 SkillChangeMenu_15debb0(__int64 result, __int64 a2, _WORD* a3,
           v5 = *(_DWORD*)(a2 + 416);
           if ((v5 & 0x10000000) == 0) {
             *(_DWORD*)(a2 + 416) = v5 | 0x10000000;
-            GameRoutine_6c51e0(a2);
-            GameRoutine_6c6da0(a2);
-            GameRoutine_6c6ec0(a2);
+            game_6c51e0(a2);
+            GameHr_6c6da0(a2);
+            game_6c6ec0(a2);
             *(_DWORD*)(a2 + 416) &= ~0x10000000u;
           }
         }
@@ -471,10 +471,10 @@ __int64 SkillChangeMenu_15debb0(__int64 result, __int64 a2, _WORD* a3,
       }
     }
     else if ((unsigned __int8)result == 2) {
-      GameRoutine_6cc580(a2, a4, 1);
+      Unit_6cc580(a2, a4, 1);
     }
     else {
-      GameRoutine_6cc9e0(a2, a4, 1);
+      Unit_6cc9e0(a2, a4, 1);
     }
     result = game_Unit_Unknown6c4610(a2);
     *(_WORD*)(a2 + 20) |= 1u;

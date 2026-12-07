@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15de420(_QWORD, _QWORD);
-__int64 GameRoutine_15de9d0(_QWORD, _QWORD);
-__int64 GameRoutine_15dea90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17871c0(_QWORD, _QWORD, _QWORD);
+__int64 game_15de420(_QWORD, _QWORD);
+__int64 GameHr_15de9d0(_QWORD, _QWORD);
+__int64 GameHr_15dea90(_QWORD, _QWORD, _QWORD);
+__int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 game_IsVibrationEnabled(_QWORD);
@@ -42,7 +42,7 @@ __int64 SubEquipMenuItem_15cd3a0(__int64 a1, _QWORD* a2)
 
   v3 = *(_QWORD*)(a1 + 8);
   if (((*(__int64 (**)(_QWORD))(*(_QWORD*)*a2 + 464LL))(*a2) & 1) == 0 ||
-      (GameRoutine_15de420(*(_QWORD*)(v3 + 88), *(unsigned int*)(v3 + 40)) &
+      (game_15de420(*(_QWORD*)(v3 + 88), *(unsigned int*)(v3 + 40)) &
        1) == 0) {
     return 1;
   }
@@ -130,10 +130,10 @@ __int64 SubEquipMenuItem_15cd3a0(__int64 a1, _QWORD* a2)
 LABEL_4:
   v4 = *(_QWORD*)(v3 + 88);
   if (*(_BYTE*)(a1 + 16) == 1) {
-    GameRoutine_15de9d0(v4, 1);
+    GameHr_15de9d0(v4, 1);
   }
   else if (*(_BYTE*)(a1 + 17) == 1) {
-    GameRoutine_15dea90(v4, *(unsigned __int8*)(a1 + 18), 1);
+    GameHr_15dea90(v4, *(unsigned __int8*)(a1 + 18), 1);
   }
   v6 = *(_QWORD*)(v3 + 88);
   if (v6 != 0) {
@@ -171,7 +171,7 @@ __int64 SubEquipMenuItem_15cd7e0(__int64 a1, _QWORD* a2)
   *(_DWORD*)(v3 + 356) |= 1u;
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v4 + 240LL))(v4, 0);
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v4 + 248LL))(v4, 0);
-  GameRoutine_17871c0(*(_QWORD*)(v2 + 96), 1, 0);
+  MultiMenuSequence_17871c0(*(_QWORD*)(v2 + 96), 1, 0);
   return 2;
 }
 
@@ -288,10 +288,10 @@ LABEL_19:
 LABEL_2:
   v3 = v1[11];
   if (*(_BYTE*)(a1 + 16) == 1) {
-    GameRoutine_15de9d0(v3, 1);
+    GameHr_15de9d0(v3, 1);
   }
   else if (*(_BYTE*)(a1 + 17) == 1) {
-    GameRoutine_15dea90(v3, *(unsigned __int8*)(a1 + 18), 1);
+    GameHr_15dea90(v3, *(unsigned __int8*)(a1 + 18), 1);
   }
   v4 = v1[11];
   if (v4 != 0) {

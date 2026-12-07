@@ -5,7 +5,7 @@
 __int64 GameRoutine_164aaf0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_8f23a0(_QWORD);
+__int64 GameConverge_8f23a0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -25,7 +25,7 @@ __int64 game_HashString32(__int64 result);
 extern _UNKNOWN GameData_1a89034;
 extern _UNKNOWN GameData_2174f00;
 extern __int64 (*GameData_1f90100[])();
-void GameRoutine_1647b80(__int64, char**);
+void GameHr_1647b80(__int64, char**);
 __int64 ProcDialogList_164aaf0(__int64 a1, char** a2, __int64 a3);
 
 __int64 ProcDialogList_Destructor(__int64 a1)
@@ -88,7 +88,7 @@ __int64 ProcDialogList_Destructor(__int64 a1)
   }
   v17 = (_QWORD*)(a1 + 152);
   if (*(_QWORD*)(a1 + 152) != 0) {
-    GameRoutine_8f23a0(a1 + 152);
+    GameConverge_8f23a0(a1 + 152);
     if (*v17 != 0) {
       v18 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -168,7 +168,7 @@ __int64 ProcDialogList_DeletingDestructor(__int64 a1)
   }
   v18 = (_QWORD*)(a1 + 152);
   if (*(_QWORD*)(a1 + 152) != 0) {
-    GameRoutine_8f23a0(a1 + 152);
+    GameConverge_8f23a0(a1 + 152);
     if (*v18 != 0) {
       v19 = 128;
       if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
@@ -336,7 +336,7 @@ __int64 ProcDialogList_164aaf0(__int64 a1, char** a2, __int64 a3)
   }
   v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1504, 16, 0);
-  GameRoutine_1647b80(v6, a2);
+  GameHr_1647b80(v6, a2);
   v7 = *(_QWORD*)(a1 + 40);
   if (v7 != 0) {
     *(_QWORD*)(v7 + 48) = v6;

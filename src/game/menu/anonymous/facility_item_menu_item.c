@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18659c0(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_18659c0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_8a5530(_QWORD, _QWORD);
 __int64 FacilityItemMenuItem_Unknown3(__int64 a1, __int64 a2);
 __int64 FacilityItemMenuItem_ACall(__int64 a1);
-void GameRoutine_18659c0_alt1(__int64, __int64*) __asm__("GameRoutine_18659c0");
+void GameRoutine_18659c0_alt1(__int64, __int64*) __asm__("llvm_libcxx_21_libcxx_include___functional_18659c0");
 
 __int64 FacilityItemMenuItem_Unknown3(__int64 a1, __int64 a2)
 {

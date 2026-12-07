@@ -28,7 +28,7 @@ __int64 nn_os_LockMutex(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __n128 nn_os_UnlockMutex(_QWORD);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 const char* game_HashString32(const char* result);
 extern _UNKNOWN GameData_216de68;
 extern _UNKNOWN game_g_random_mutex;
@@ -42,9 +42,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_gameui_MenuAnimator_instance_;
 extern char* msg_MessageManager_empty_text_;
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 unsigned __int64 strlen(const char*);
-void GameRoutine_18855c0(_QWORD*, _QWORD*);
+void ui_control_18855c0(_QWORD*, _QWORD*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_menu_anonymous_f6fcf0(__int64 a1);
@@ -304,7 +304,7 @@ void game_menu_anonymous_f708a0(__int64 a1)
   if (GameData_21ec7b8 == 0 && v3 != nullptr) {
     v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v5, v3, nullptr);
+    GameHr_1130770(v5, v3, nullptr);
     v6 = *(_QWORD*)(a1 + 40);
     if (v6 != 0) {
       *(_QWORD*)(v6 + 48) = v5;
@@ -409,7 +409,7 @@ __attribute__((swiftcall)) void game_menu_anonymous_16b1fb0(PSEUDO_X8 x8_)
     v12_.v27 = 8;
     v12_.v13 = -65529;
     v12_.v14 = -65528;
-    v4 = GameRoutine_a4dbe0(v3, v2, 0, &tag_);
+    v4 = task_a4dbe0(v3, v2, 0, &tag_);
   }
   v5 = strlen(v4);
   if (v5 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -485,7 +485,7 @@ game_menu_anonymous_16c8660(PSEUDO_X8 x8_, _QWORD* a1, _QWORD** a2, _BYTE** a3,
     v13_.v14 = v10;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v10 + 8), 1u,
                               memory_order_relaxed);
-    GameRoutine_18855c0(a1, &v13_.v13);
+    ui_control_18855c0(a1, &v13_.v13);
     v12 = v13_.v14;
     if (v13_.v14 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v13_.v14 + 8),

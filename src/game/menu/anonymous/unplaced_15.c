@@ -28,9 +28,9 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int,
                                                unsigned int, int, float, float);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
-bool GameRoutine_1613a00(__int64, __int64, __int64);
-bool GameRoutine_1613dd0(__int64*, __int64*, __int64*, __int64*, __int64*);
-bool GameRoutine_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*,
+bool GameHr_1613a00(__int64, __int64, __int64);
+bool GameHr_1613dd0(__int64*, __int64*, __int64*, __int64*, __int64*);
+bool GameHr_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*,
                          __int64*);
 bool ProcEquipUnitSelectMenu_17ae020(__int64, __int64, char);
 char* game_util_Format(const char*, ...);
@@ -331,8 +331,8 @@ bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3)
   if (v6 > 2) {
     switch (v6) {
     case 3LL:
-      v8 = GameRoutine_1613a00(*a3, a1[1], *a1);
-      v9 = GameRoutine_1613a00(*a3, *(a2 - 1), a1[1]);
+      v8 = GameHr_1613a00(*a3, a1[1], *a1);
+      v9 = GameHr_1613a00(*a3, *(a2 - 1), a1[1]);
       if (v8) {
         v10 = *a1;
         if (v9) {
@@ -342,7 +342,7 @@ bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3)
         else {
           *a1 = a1[1];
           a1[1] = v10;
-          if (GameRoutine_1613a00(*a3, *(a2 - 1), v10)) {
+          if (GameHr_1613a00(*a3, *(a2 - 1), v10)) {
             v22 = a1[1];
             a1[1] = *(a2 - 1);
             *(a2 - 1) = v22;
@@ -353,7 +353,7 @@ bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3)
         v16 = a1[1];
         a1[1] = *(a2 - 1);
         *(a2 - 1) = v16;
-        if (GameRoutine_1613a00(*a3, a1[1], *a1)) {
+        if (GameHr_1613a00(*a3, a1[1], *a1)) {
           v17 = *a1;
           *a1 = a1[1];
           a1[1] = v17;
@@ -361,10 +361,10 @@ bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3)
       }
       return true;
     case 4LL:
-      GameRoutine_1613dd0(a1, a1 + 1, a1 + 2, a2 - 1, a3);
+      GameHr_1613dd0(a1, a1 + 1, a1 + 2, a2 - 1, a3);
       break;
     case 5LL:
-      GameRoutine_1613f30(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1, a3);
+      GameHr_1613f30(a1, a1 + 1, a1 + 2, a1 + 3, a2 - 1, a3);
       break;
     default:
       goto LABEL_13;
@@ -375,7 +375,7 @@ bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3)
     return true;
   }
   if (v6 == 2) {
-    if (GameRoutine_1613a00(*a3, *(a2 - 1), *a1)) {
+    if (GameHr_1613a00(*a3, *(a2 - 1), *a1)) {
       v7 = *a1;
       *a1 = *(a2 - 1);
       *(a2 - 1) = v7;
@@ -383,9 +383,9 @@ bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3)
     return true;
   }
 LABEL_13:
-  v11 = GameRoutine_1613a00(*a3, a1[1], *a1);
+  v11 = GameHr_1613a00(*a3, a1[1], *a1);
   v12 = a1 + 2;
-  v13 = GameRoutine_1613a00(*a3, a1[2], a1[1]);
+  v13 = GameHr_1613a00(*a3, a1[2], a1[1]);
   if (v11) {
     v14 = *a1;
     if (v13) {
@@ -397,7 +397,7 @@ LABEL_13:
       v23 = a1[2];
       *a1 = a1[1];
       a1[1] = v14;
-      if (GameRoutine_1613a00(*a3, v23, v14)) {
+      if (GameHr_1613a00(*a3, v23, v14)) {
         v24 = a1[1];
         a1[1] = a1[2];
         a1[2] = v24;
@@ -410,7 +410,7 @@ LABEL_13:
     v20 = *a1;
     a1[1] = v18;
     a1[2] = v19;
-    if (GameRoutine_1613a00(*a3, v18, v20)) {
+    if (GameHr_1613a00(*a3, v18, v20)) {
       v21 = *a1;
       *a1 = a1[1];
       a1[1] = v21;
@@ -423,7 +423,7 @@ LABEL_13:
   v26 = 0;
   v27 = 0;
   while (1) {
-    if (GameRoutine_1613a00(*a3, *v25, *v12)) {
+    if (GameHr_1613a00(*a3, *v25, *v12)) {
       v29 = *v25;
       v30 = v26;
       do {
@@ -434,7 +434,7 @@ LABEL_13:
           goto LABEL_30;
         }
         v30 -= 8;
-      } while (GameRoutine_1613a00(*a3, v29, *((_QWORD*)v31 + 1)));
+      } while (GameHr_1613a00(*a3, v29, *((_QWORD*)v31 + 1)));
       v28 = (__int64*)((char*)a1 + v30 + 24);
     LABEL_30:
       ++v27;

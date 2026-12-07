@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -14,7 +14,7 @@ __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gameui_MenuAnimator_instance_;
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 __int64 ExDialog_1669470(__int64 result, int a2, char a3);
 __int64 ExDialog_Unknown100(__int64 a1);
 __int64 ExDialog_Unknown135(__int64 a1, __int64 a2, char a3);
@@ -95,7 +95,7 @@ __int64 ExDialog_1669470(__int64 result, int a2, char a3)
         else {
           v15 = (char*)v28 + 1;
         }
-        GameRoutine_1562060(v7 + 848, "T_Title", v15);
+        LayoutAccessor_1562060(v7 + 848, "T_Title", v15);
         if ((*(_BYTE*)(v7 + 1184) & 1) != 0) {
           v16 = *(_QWORD*)(v7 + 1200);
         }
@@ -135,12 +135,12 @@ __int64 ExDialog_1669470(__int64 result, int a2, char a3)
           else {
             v22 = (char*)v26_.v26 + 1;
           }
-          result = GameRoutine_1562060(v7 + 848, "T_Text", v22);
+          result = LayoutAccessor_1562060(v7 + 848, "T_Text", v22);
           if ((a3 & 1) != 0) {
             v23 = game_gameui_MenuAnimator_instance_;
             if (game_gameui_MenuAnimator_instance_ != 0) {
               sprintf(v30, "%s%s", "Alpha", "In");
-              result = GameRoutine_156af20(v23, 4, 0, v7 + 848, "T_Text", v30);
+              result = ProcTransitionAnim_156af20(v23, 4, 0, v7 + 848, "T_Text", v30);
             }
             else {
               result = -1;
@@ -168,7 +168,7 @@ __int64 ExDialog_1669470(__int64 result, int a2, char a3)
           return result;
         }
       LABEL_50:
-        GameRoutine_60a1d0();
+        String_60a1d0();
       }
     }
     memmove(v13, v10, v12);

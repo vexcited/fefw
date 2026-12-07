@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_159e180(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(__int64);
 __int64 ControlCreator_13633c0(__int64);
-__int64 GameRoutine_156d490(_QWORD);
-__int64 GameRoutine_17aa380(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_156d490(_QWORD);
+__int64 KeyIcon_17aa380(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -74,7 +74,7 @@ __int64 PageTab_16e6880(__int64 a1, int a2, unsigned int a3, unsigned int a4)
   v26 = a3;
   for (i = 0; i != 13; ++i) {
     v12 = game_util_Format("L_Tab%02d", i);
-    GameRoutine_1560070((void*)&v28_.v28, v9, v12);
+    LayoutAccessor_1560070((void*)&v28_.v28, v9, v12);
     if (v28_.v29 == 0) {
       continue;
     }
@@ -104,7 +104,7 @@ __int64 PageTab_16e6880(__int64 a1, int a2, unsigned int a3, unsigned int a4)
   ui_LayoutAccessor_SetPaneVisible(v9, "A_Tab", 1);
   ui_LayoutAccessor_SetPaneVisible(v9, "L_ArrowL", *(int*)a1 > 0);
   ui_LayoutAccessor_SetPaneVisible(v9, "L_ArrowR", *(int*)a1 > 0);
-  *(_BYTE*)(a1 + 112) = GameRoutine_156d490(v9);
+  *(_BYTE*)(a1 + 112) = GameHr_156d490(v9);
   v27[0] = "L_ArrowL";
   v27[1] = 8;
   GameRoutine_159e180((void*)&v28_.v28, v9, v27);
@@ -120,7 +120,7 @@ __int64 PageTab_16e6880(__int64 a1, int a2, unsigned int a3, unsigned int a4)
       LayoutAccessor_1562680(v17 + 88, game_menu_kTabAnimations[3 * v18], 1.0);
       *(_DWORD*)(v17 + 1036) = a2;
       *(_DWORD*)(v17 + 1028) = v26;
-      GameRoutine_17aa380(v17, "TextKey", v26);
+      KeyIcon_17aa380(v17, "TextKey", v26);
     LABEL_27:
       if (atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -147,7 +147,7 @@ __int64 PageTab_16e6880(__int64 a1, int a2, unsigned int a3, unsigned int a4)
       LayoutAccessor_1562680(v21 + 88, game_menu_kTabAnimations[3 * v22], 1.0);
       *(_DWORD*)(v21 + 1036) = a2;
       *(_DWORD*)(v21 + 1028) = a4;
-      GameRoutine_17aa380(v21, "TextKey", a4);
+      KeyIcon_17aa380(v21, "TextKey", a4);
     LABEL_36:
       if (atomic_fetch_add((atomic_ullong* volatile)(v20 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

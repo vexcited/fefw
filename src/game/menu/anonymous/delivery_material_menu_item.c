@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_157af40(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 UnitUtil_1212520(_QWORD);
@@ -27,7 +27,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameHr_157af40(__int64*, unsigned int);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void DeliveryMaterialMenuItem_DrawText(__int64 a1);
 
 void DeliveryMaterialMenuItem_DrawText(__int64 a1)

@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1030ce0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void QuestSupport_1030ce0(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_8903a0(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_1845b60(_QWORD);
 __int64 GameRoutine_1846260(_QWORD);
-__int64 GameRoutine_1847710(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_1847710(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSideStoryData_12b51c0(_QWORD, _QWORD);
 __int64 GameSubquestData_125a300(_QWORD, _QWORD, _QWORD);
 __int64 GuideBaseMenu_Unknown139(__int64, __int64*);
@@ -62,7 +62,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_1846260(__int64);
-__int64 GameRoutine_15d4ba0(__int64, __int64*, char, unsigned __int8, char);
+__int64 game_gameui_15d4ba0(__int64, __int64*, char, unsigned __int8, char);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 game_menu_anonymous_1846100(__int64, __int64*, char);
@@ -385,7 +385,7 @@ LABEL_4:
         if (v7 != 0) {
           v8 = v7;
           if (v34_.v34 != 0) {
-            GameRoutine_15d4ba0(v34_.v34, v6, v3, 0, 1);
+            game_gameui_15d4ba0(v34_.v34, v6, v3, 0, 1);
           }
           if (atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -807,7 +807,7 @@ __int64 ProcQuestMenu_Unknown128(_QWORD* a1)
     v16 = *(_QWORD*)(game_GameModeData_instance_ + 24);
   }
   *(_QWORD*)(v10 + 152) = v16;
-  GameRoutine_16e0c00(a1, v10);
+  BasicMenuCursor_16e0c00(a1, v10);
   v5 = v65_.v65;
   if (v8 != v65_.v65) {
     v17 = GameData_212d630[0] + 2;
@@ -864,7 +864,7 @@ __int64 ProcQuestMenu_Unknown128(_QWORD* a1)
       *((_BYTE*)v23 + 160) = 0;
       v23[18] = (__int64*)GameData_20e41b0;
       v23[19] = v21;
-      GameRoutine_16e0c00(a1, v23);
+      BasicMenuCursor_16e0c00(a1, v23);
       v5 = v65_.v65;
     } while (v8 != v65_.v65);
   }
@@ -889,8 +889,8 @@ LABEL_30:
     do {
       v30 = *v28++;
       v31 = fw_memory_HeapManager_Allocate(*v26, 160, 16, 0);
-      GameRoutine_1847710(v31, 1, v30);
-      GameRoutine_16e0c00(a1, v31);
+      llvm_libcxx_21_libcxx_include___functional_1847710(v31, 1, v30);
+      BasicMenuCursor_16e0c00(a1, v31);
     } while (v28 != v29);
     v28 = v65_.v65;
   }
@@ -908,8 +908,8 @@ LABEL_30:
   while (v34 != v35) {
     v36 = *v34++;
     v37 = fw_memory_HeapManager_Allocate(*v26, 160, 16, 0);
-    GameRoutine_1847710(v37, 3, v36);
-    GameRoutine_16e0c00(a1, v37);
+    llvm_libcxx_21_libcxx_include___functional_1847710(v37, 3, v36);
+    BasicMenuCursor_16e0c00(a1, v37);
   }
   v62_.v63 = nullptr;
   v62_.v64 = 0;
@@ -945,7 +945,7 @@ LABEL_30:
         v82 = 8;
         v83 = 0;
         v69 = 0xFFFF0008FFFF0007LL;
-        v45 = GameRoutine_a4dbe0(v44, v43, 0, &v65_.v65);
+        v45 = task_a4dbe0(v44, v43, 0, &v65_.v65);
       }
       else {
         v45 = (__int64)*msg_MessageManager_empty_text__ptr;
@@ -1006,7 +1006,7 @@ LABEL_30:
           (_QWORD)(game_menu_anonymous_SideStoryMenuItem_vtable + 75);
       v26 = (_QWORD*)fw_memory_g_heap_manager_ptr;
       if (*(_QWORD*)GameData_212efa8[0] != 0) {
-        GameRoutine_1030ce0((void*)&v65_.v65, *(_QWORD*)GameData_212efa8[0],
+        QuestSupport_1030ce0((void*)&v65_.v65, *(_QWORD*)GameData_212efa8[0],
                             *(_QWORD*)(v42 + 152));
         v53 = *(_QWORD*)(v42 + 112);
         *(_DWORD*)(v42 + 96) = (_DWORD)v65_.v65;
@@ -1029,7 +1029,7 @@ LABEL_30:
           std___1___shared_weak_count___release_weak(v53);
         }
       }
-      result = GameRoutine_16e0c00(a1, v42);
+      result = BasicMenuCursor_16e0c00(a1, v42);
       if (++v39 == v40) {
         v39 = v62_.v62;
         break;
@@ -1264,7 +1264,7 @@ game_menu_anonymous_ProcQuestMenu_OnInit_closure_Invoke(PSEUDO_X8 x8_,
     v28 = 8;
     v14 = -65529;
     v15 = -65528;
-    v7 = (char*)GameRoutine_a4dbe0(v6, v5, 0, v13);
+    v7 = (char*)task_a4dbe0(v6, v5, 0, v13);
   }
   else {
     v7 = msg_MessageManager_empty_text_;

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16f9b50(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_931120(_QWORD);
+__int64 Message_16f9b50(_QWORD, _QWORD, _QWORD);
+__int64 Unit_931120(_QWORD);
 __int64 strlen(_QWORD);
 __int64
 game_menu_anonymous_ReleaseAnimalMenuItem_ACall_closure_Invoke(__int64 a1);
@@ -111,7 +111,7 @@ game_menu_anonymous_ReleaseAnimalMenuItem_ACall_closure_Invoke(__int64 a1)
   _QWORD v13[2];
 
   v1 = *(_QWORD*)(a1 + 8);
-  v2 = GameRoutine_931120(*(_QWORD*)(v1 + 112));
+  v2 = Unit_931120(*(_QWORD*)(v1 + 112));
   v3 = *(_QWORD*)(v1 + 8);
   v12[0] = v2;
   if (*(_QWORD*)(v3 + 152) != 0) {
@@ -123,7 +123,7 @@ game_menu_anonymous_ReleaseAnimalMenuItem_ACall_closure_Invoke(__int64 a1)
   v13[0] = "MID_ReleaseMenu_Result";
   v13[1] = 22;
   v12[1] = strlen(v2);
-  GameRoutine_16f9b50(v4, v13, v12);
+  Message_16f9b50(v4, v13, v12);
   v5 = *(_QWORD*)(v1 + 8);
   v6 = *(unsigned __int8**)(v5 + 16);
   if (v6 != nullptr) {

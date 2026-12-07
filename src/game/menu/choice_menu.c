@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_1565800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16df7a0(__int64 result);
-__int64 GameRoutine_16e7bd0(__int64);
-__int64 GameRoutine_82dfe0(_QWORD, _QWORD);
+_QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
+__int64 ui_1565800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BasicMenu_16df7a0(__int64 result);
+__int64 GameHr_16e7bd0(__int64);
+__int64 GameHr_82dfe0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(const char* a1);
 void game_menu_BasicMenu_Unknown57(__int64, __int64*);
@@ -23,7 +23,7 @@ extern __int64* GameData_212d460[6];
 extern __int64* GameData_212d630[11];
 extern char GameData_2262914;
 extern int game_script_hub_talk_g_choice_menu_result;
-void __attribute__((noreturn)) GameRoutine_60a1d0(void);
+void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60f930(void);
 __int64 ChoiceMenu_16e7e00_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
@@ -394,7 +394,7 @@ __int64 ChoiceMenu_16e8140(__int64 a1, __int64* a2)
   unsigned __int64 v18;
 
   game_script_hub_talk_g_choice_menu_result = 0;
-  GameRoutine_82dfe0(game_GameModeData_instance_ + 40, 0xFFFFFFFFLL);
+  GameHr_82dfe0(game_GameModeData_instance_ + 40, 0xFFFFFFFFLL);
   if (a2[1] == *a2) {
     return 0;
   }
@@ -407,7 +407,7 @@ __int64 ChoiceMenu_16e8140(__int64 a1, __int64* a2)
   }
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1072, 16, 0);
-  GameRoutine_16e7bd0(v4);
+  GameHr_16e7bd0(v4);
   v5 = *(_QWORD*)(a1 + 40);
   if (v5 != 0) {
     *(_QWORD*)(v5 + 48) = v4;
@@ -449,7 +449,7 @@ __int64 ChoiceMenu_16e8140(__int64 a1, __int64* a2)
       v14[1] = nullptr;
       v17 = strlen(v15);
       if (v17 >= 0xFFFFFFFFFFFFFFF7LL) {
-        GameRoutine_60a1d0();
+        String_60a1d0();
       }
       v18 = v17;
       if (v17 >= 0x17) {
@@ -481,7 +481,7 @@ __int64 ChoiceMenu_16e8140(__int64 a1, __int64* a2)
       *(_QWORD*)(v16 + 56) = 0;
       *(_QWORD*)v16 = game_menu_anonymous_ChoiceMenuItem_vtable;
       *(_DWORD*)(v16 + 40) = v10;
-      GameRoutine_16e0c00((_QWORD*)v4, v16);
+      BasicMenuCursor_16e0c00((_QWORD*)v4, v16);
       v9 = *a2;
       ++v10;
     } while (v10 < (a2[1] - *a2) >> 3);
@@ -513,18 +513,18 @@ __int64 ChoiceMenu_Unknown2_16e83f0(__int64 result)
 
   if (game_ProcGameSkipView_instance_ == 0 ||
       *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) != 3) {
-    return GameRoutine_16df7a0(result);
+    return BasicMenu_16df7a0(result);
   }
   v1 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156);
   v2 = (v1 & 8) != 0 ? 2 : 3;
   if ((v2 & v1) != 0) {
-    return GameRoutine_16df7a0(result);
+    return BasicMenu_16df7a0(result);
   }
   v3 = result;
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)result + 800LL))(result);
   result = v3;
   if (v4 != 2) {
-    return GameRoutine_16df7a0(result);
+    return BasicMenu_16df7a0(result);
   }
   v5 = *(unsigned __int8**)(v3 + 16);
   if (v5 != nullptr) {
@@ -542,7 +542,7 @@ __int64 ChoiceMenu_Unknown2_16e83f0(__int64 result)
 __int64 ChoiceMenu_Unknown57(__int64 a1, __int64* a2)
 {
   game_menu_BasicMenu_Unknown57(a1, a2);
-  return GameRoutine_1565800(
+  return ui_1565800(
       0, 0, 0, 2 * (unsigned int)*(unsigned __int8*)(a1 + 1056), 0);
 }
 

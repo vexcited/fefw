@@ -50,8 +50,8 @@ bool game_menu_MultiMenuSequence_RequestChangeParentUnit_lambda1_Invoke_17897e0(
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_1553130(_QWORD);
-__int64 GameRoutine_7a8220(_QWORD, _QWORD);
+__int64 GameHr_1553130(_QWORD);
+__int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -76,7 +76,7 @@ __attribute__((swiftcall)) void MultiMenuSequence_1786e90(PSEUDO_X8 x8_,
                                                           __int64 a1);
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
-__int64 GameRoutine_1553130_alt1(__int64 result) __asm__("GameRoutine_1553130");
+__int64 GameRoutine_1553130_alt1(__int64 result) __asm__("GameHr_1553130");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64 ProcTransitionAnim_156af20_alt1(
@@ -99,7 +99,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameRoutine_7a8220");
+void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

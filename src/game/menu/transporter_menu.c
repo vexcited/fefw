@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17871c0(_QWORD, _QWORD, _QWORD);
+__int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -17,8 +17,8 @@ __int64 game_menu_TransporterMenu_ChangeUnit_lambda0_Invoke(__int64 a1,
                                                             _QWORD* a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
-__int64 GameRoutine_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1787ce0(void);
+__int64 GameHr_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_1787ce0(void);
 __int64 LayoutAccessor_15740c0(__int64, __int64, char, __int64, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -37,7 +37,7 @@ extern __int64 fw_memory_g_heap_manager;
 __int64 game_menu_TransporterMenu_CreateLeftMenu(__int64 a1);
 __int64 game_menu_TransporterMenu_ChangeUnit(__int64 a1, __int64 a2);
 _QWORD* GameRoutine_1787ce0_alt1(_QWORD* result,
-                                 __int64) __asm__("GameRoutine_1787ce0");
+                                 __int64) __asm__("game_menu_1787ce0");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -325,7 +325,7 @@ __int64 TransporterMenu_Unknown41(__int64 result)
     if (v5 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v5 + 1080LL))(v5);
     }
-    result = GameRoutine_17871c0(v2, 0, 0);
+    result = MultiMenuSequence_17871c0(v2, 0, 0);
     v1 = *(_DWORD*)(v2 + 356);
   }
   if ((v1 & 1) != 0) {

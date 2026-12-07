@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Alignment_56b600(_QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
+__int64 game_156c910(_QWORD, const char*, ...);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -114,7 +114,7 @@ __int64 ExchangeNumMenuItem_Unknown72(__int64 a1, int a2)
         if (v5 != 0) {
           v6 = __dynamic_cast(v5, GameData_212d670[0], GameData_212d690, 0);
           if (v6 != 0) {
-            GameRoutine_156c910(v6, "%d", 1, a2);
+            game_156c910(v6, "%d", 1, a2);
           }
         }
         result = ui_LayoutAccessor_FindAlignment(v3, "A_Num");

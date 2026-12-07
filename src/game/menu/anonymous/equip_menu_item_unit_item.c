@@ -2,16 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15748c0(__int64, unsigned __int16*, char);
-__int64 GameRoutine_157b5c0(__int64 result, unsigned __int16*);
+__int64 GameHr_15748c0(__int64, unsigned __int16*, char);
+__int64 GameHr_157b5c0(__int64 result, unsigned __int16*);
 __int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
 extern __int64 game_g_empty_item;
 extern __int64* GameData_212c878[6];
 __int64 EquipMenuItem_UnitItem_Unknown58(_QWORD* a1);
 bool EquipMenuItem_UnitItem_Unknown60(__int64 a1);
 __int64* EquipMenuItem_UnitItem_Unknown70(__int64 a1);
-__int64 GameRoutine_15de630(_QWORD);
-__int64 GameRoutine_996d60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15de630(_QWORD);
+__int64 game_996d60(_QWORD, _QWORD, _QWORD);
 __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 __int64 UnitItem_6e91b0(_QWORD, __int64);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
@@ -43,7 +43,7 @@ bool game_menu_anonymous_EquipMenuItem_UnitItem_ACall_closure_Invoke_15ccc00(
 __int64
 game_menu_anonymous_EquipMenuItem_UnitItem_ACall_closure0_Invoke(__int64 a1);
 _QWORD* GameRoutine_166a010(__int64, __int64, __int64, int, __int64);
-_QWORD* GameRoutine_166a500(__int64, char*, int, __int64);
+_QWORD* game_menu_166a500(__int64, char*, int, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 Util_15792c0(__int64*, unsigned __int16*, char, char, _QWORD*, __int64,
@@ -64,7 +64,7 @@ game_menu_anonymous_EquipMenuItem_UnitItem_ACall_closure3_Invoke(__int64 a1,
                                                                  _QWORD* a2);
 bool EquipMenuItem_UnitItem_Unknown5(__int64 a1);
 __int64 GameRoutine_15de630_alt1(char, __int64,
-                                 unsigned int) __asm__("GameRoutine_15de630");
+                                 unsigned int) __asm__("GameHr_15de630");
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
 void __attribute__((noreturn))
@@ -248,7 +248,7 @@ __int64 EquipMenuItem_UnitItem_Unknown58(_QWORD* a1)
       1) {
     v4 = a1[11];
     v5 = (unsigned __int16*)(*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
-    return (GameRoutine_15748c0(v4, v5, 1) & 0x100000000LL) != 0;
+    return (GameHr_15748c0(v4, v5, 1) & 0x100000000LL) != 0;
   }
   v7 = (unsigned __int16*)(*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
   if (((*((_BYTE*)v7 + 3) & 0x10) != 0 ||
@@ -271,7 +271,7 @@ __int64 EquipMenuItem_UnitItem_Unknown58(_QWORD* a1)
   }
   v11 = a1[11];
   v12 = (unsigned __int16*)(*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
-  return GameRoutine_157b5c0(v11, v12);
+  return GameHr_157b5c0(v11, v12);
 }
 
 bool EquipMenuItem_UnitItem_Unknown60(__int64 a1)
@@ -498,7 +498,7 @@ __int64 EquipMenuItem_UnitItem_15cc380(__int64 a1, __int64 a2, __int64 a3,
   if ((v16 & 0x3FF0) == 0) {
     goto LABEL_19;
   }
-  v17 = GameRoutine_996d60(v15, ((v16 >> 4) & 0x3FF) - 1, 1000);
+  v17 = game_996d60(v15, ((v16 >> 4) & 0x3FF) - 1, 1000);
   if (v17 == 0) {
     a5 = *(_DWORD*)(a1 + 40);
     a4 = *(_QWORD*)(a1 + 152);
@@ -636,7 +636,7 @@ __int64 EquipMenuItem_UnitItem_15cc5d0(__int64 a1, __int64 a2, __int64 a3,
   if ((v16 & 0x3FF0) == 0) {
     goto LABEL_19;
   }
-  v17 = GameRoutine_996d60(v15, ((v16 >> 4) & 0x3FF) - 1, 1000);
+  v17 = game_996d60(v15, ((v16 >> 4) & 0x3FF) - 1, 1000);
   if (v17 == 0) {
     a5 = *(_DWORD*)(a1 + 40);
     a4 = *(_QWORD*)(a1 + 152);
@@ -971,7 +971,7 @@ game_menu_anonymous_EquipMenuItem_UnitItem_ACall_closure3_Invoke(__int64 a1,
   }
   v11_.v11[0] = GameData_20596e0;
   v11_.v11[1] = v3;
-  GameRoutine_166a500(v8, v5, v7, (__int64)v11_.v11);
+  game_menu_166a500(v8, v5, v7, (__int64)v11_.v11);
   if (v11_.v12 == v11_.v11) {
     v9 = 32;
     goto LABEL_10;

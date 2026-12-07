@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1591700(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1591700(_QWORD, _QWORD, _QWORD);
 __int64 UnitItemList_710640(_QWORD);
 __int64 UnitItemList_710b30(_QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
@@ -24,7 +24,7 @@ __int64 game_menu_anonymous_CorpsSelectDialogItem_UpdateHelpImpl_closure_Invoke(
   **(_DWORD**)(a1 + 24) += *(unsigned __int8*)(v2 + 498);
   **(_DWORD**)(a1 + 32) += UnitItemList_710640(v2 + 828);
   **(_DWORD**)(a1 + 40) += UnitItemList_710b30(v2 + 828);
-  return GameRoutine_1591700(*(_QWORD*)(a1 + 48), v2, 0);
+  return GameHr_1591700(*(_QWORD*)(a1 + 48), v2, 0);
 }
 
 #pragma GCC visibility pop

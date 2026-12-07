@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1647ee0(__int64);
-__int64 GameRoutine_1648380(__int64);
+__int64 Dialog_1647ee0(__int64);
+__int64 game_menu_Dialog_PostBuild(__int64);
 __int64 Pane_58df20(_QWORD, _QWORD);
 __int64 Pane_58df60(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
@@ -13,7 +13,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_157a1e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_gameui_157a1e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
@@ -33,13 +33,13 @@ __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_game_setting;
-void GameRoutine_1648c60(__int64);
+void Dialog_1648c60(__int64);
 void __attribute__((noreturn)) GameRoutine_e66f80(_QWORD);
 __int64 ExchangeNumDialog_Unknown135(__int64 a1);
 __int64
 game_menu_ExchangeNumDialog_CreateBindExchange_lambda0_Invoke(__int64 a1);
-__int64 GameRoutine_16477d0(__int64, const char*, __int64, __int64);
-__int64 GameRoutine_164cfc0(__int64, _QWORD*);
+__int64 GameHr_16477d0(__int64, const char*, __int64, __int64);
+__int64 game_menu_164cfc0(__int64, _QWORD*);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -57,8 +57,8 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
 __int64 GameRoutine_157a1e0_alt1(__int64*, unsigned __int16*, unsigned __int8,
                                  char, char, char,
-                                 char) __asm__("GameRoutine_157a1e0");
-__int64 GameRoutine_1648c60_alt1(__int64) __asm__("GameRoutine_1648c60");
+                                 char) __asm__("game_gameui_157a1e0");
+__int64 GameRoutine_1648c60_alt1(__int64) __asm__("Dialog_1648c60");
 __int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
@@ -98,7 +98,7 @@ _QWORD* game_menu_ExchangeNumDialog_CreateBindExchange(
   } v27_;
 
   v27_.v27[0] = a5;
-  v16 = GameRoutine_164cfc0(a1, v27_.v27);
+  v16 = game_menu_164cfc0(a1, v27_.v27);
   v17 = (_QWORD*)v16;
   if (v16 != 0) {
     *(_DWORD*)(v16 + 1572) = a2;
@@ -109,7 +109,7 @@ _QWORD* game_menu_ExchangeNumDialog_CreateBindExchange(
     v27_.v28 = v27_.v27;
     v27_.v27[0] = GameData_2074db8;
     v27_.v27[1] = v17;
-    GameRoutine_16477d0(v19, &GameData_1a9f09e, (__int64)v27_.v27, a10);
+    GameHr_16477d0(v19, &GameData_1a9f09e, (__int64)v27_.v27, a10);
     v20 = *(_QWORD*)(a7 + 32);
     *(_DWORD*)(v19 + 192) = a3;
     *(_DWORD*)(v19 + 196) = a4;
@@ -147,10 +147,10 @@ _QWORD* game_menu_ExchangeNumDialog_CreateBindExchange(
       if (v27_.v28 == nullptr) {
       LABEL_12:
         v24 = fw_memory_HeapManager_Allocate_alt1(*v18, 192, 16, 0);
-        GameRoutine_16477d0(v24, "MID_Sys_Yes", a8, a10);
+        GameHr_16477d0(v24, "MID_Sys_Yes", a8, a10);
         BasicMenuCursor_16e0c00(v17, v24);
         v25 = fw_memory_HeapManager_Allocate_alt1(*v18, 192, 16, 0);
-        GameRoutine_16477d0(v25, "MID_Sys_No", a9, a10);
+        GameHr_16477d0(v25, "MID_Sys_No", a9, a10);
         BasicMenuCursor_16e0c00(v17, v25);
         return v17;
       }
@@ -711,9 +711,9 @@ __int64 ExchangeNumDialog_Unknown85(__int64 a1)
     *(_QWORD*)(v3 + 52) = 0;
     *(_BYTE*)(v3 + 88) = v5 | 0x10;
   }
-  GameRoutine_1647ee0(a1);
+  Dialog_1647ee0(a1);
   (*(void (**)(__int64))(*(_QWORD*)a1 + 1080LL))(a1);
-  return GameRoutine_1648380(a1);
+  return game_menu_Dialog_PostBuild(a1);
 }
 
 __int64

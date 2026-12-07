@@ -6,8 +6,8 @@ const char* ReportMenuItem_Yes_Unknown3(__int64 a1);
 bool ReportMenuItem_Yes_Unknown58(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(void);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_173eee0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_173eee0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_187f3c0(__int64);
 __int64 HelpQuestInfo_12568a0(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -32,7 +32,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameRoutine_173eee0_alt1(__int64, _QWORD*,
-                                 __int64) __asm__("GameRoutine_173eee0");
+                                 __int64) __asm__("GameHr_173eee0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -43,19 +43,19 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* HelpQuestInfo_12568a0_alt1(__int64*) __asm__("HelpQuestInfo_12568a0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 _QWORD* ScoutBaseProc_f6c060(__int64, _BYTE**, const char*, __int64, __int64,
                              __int64);
 __attribute__((swiftcall)) void GameSubquestData_1256d00(PSEUDO_X8, __int64);
 __int64 BasicMenuCursor_16ddaa0(__int64 result, int);
-__int64 GameRoutine_171cd00(__int64, __int64);
-__int64 GameRoutine_171ee20(__int64, __int64);
-__int64 GameRoutine_17a0340(__int64, __int64);
+__int64 GameHr_171cd00(__int64, __int64);
+__int64 GameHr_171ee20(__int64, __int64);
+__int64 GameHr_17a0340(__int64, __int64);
 __int64 GameSubquestData_125b8e0(_QWORD*, const char*, unsigned __int8);
 __int64 GameSubquestData_1267be0(__int64, __int64, __int64, _BYTE*);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern _UNKNOWN* GameData_2130b30;
 extern __int64 (*GameData_20fb5d8[])();
 extern __int64 (*GameData_20fb658[])();
@@ -162,7 +162,7 @@ __int64 ReportMenuItem_Yes_Unknown25(__int64 a1)
         else {
           v14 = *(_QWORD*)(a1 + 8);
         }
-        GameRoutine_171ee20(v14, (__int64)v1);
+        GameHr_171ee20(v14, (__int64)v1);
         return 9;
       }
     }
@@ -174,7 +174,7 @@ __int64 ReportMenuItem_Yes_Unknown25(__int64 a1)
       else {
         v12 = *(_QWORD*)(a1 + 8);
       }
-      GameRoutine_171cd00(v12, (__int64)v1);
+      GameHr_171cd00(v12, (__int64)v1);
       return 9;
     }
     v15 = *(_QWORD*)(v2 + 208);
@@ -219,7 +219,7 @@ __int64 ReportMenuItem_Yes_Unknown25(__int64 a1)
       v34_.v37 = 0xFFFF0006FFFF0005LL;
       v34_.v51 = 8;
       v34_.v38 = (__int64*)0xFFFF0008FFFF0007LL;
-      v26 = GameRoutine_a4dbe0(v25, v23, 0, &v34_.v34);
+      v26 = task_a4dbe0(v25, v23, 0, &v34_.v34);
       a1 = v24;
     }
     else {
@@ -302,7 +302,7 @@ __int64 ReportMenuItem_Yes_Unknown25(__int64 a1)
   if (*(_QWORD*)(v18 + 152) != 0) {
     v18 = *(_QWORD*)(v18 + 152);
   }
-  GameRoutine_17a0340(v18, *(_QWORD*)(v4 + 88));
+  GameHr_17a0340(v18, *(_QWORD*)(v4 + 88));
   if (v5 != nullptr) {
     v19 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

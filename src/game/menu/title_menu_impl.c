@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_169e7d0(_QWORD*);
-__int64 GameRoutine_173f310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_173fc80(_QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 TitleMenuItem_169e7d0(_QWORD*);
+__int64 GameHr_173f310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float);
+__int64 GameHr_173fc80(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562b50(_QWORD, _QWORD);
 __int64 ProcInOutAnim_173fac0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -62,8 +62,8 @@ _QWORD* TitleMenu_16a0000_alt1(__int64 a1,
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameRoutine_173f310_alt1(__int64, __int64*, char, __int64, __int64,
-                                 float) __asm__("GameRoutine_173f310");
-__int64 GameRoutine_173fc80_alt1(__int64, char) __asm__("GameRoutine_173fc80");
+                                 float) __asm__("GameHr_173f310");
+__int64 GameRoutine_173fc80_alt1(__int64, char) __asm__("GameHr_173fc80");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -104,7 +104,7 @@ __int64 TitleMenu_1666920(__int64 a1, __int64* a2)
     v4 = game_gameui_MenuAnimator_instance_;
     if (game_gameui_MenuAnimator_instance_ != 0 &&
         (LayoutAccessor_1562b50(a1 + 952, "Back") & 1) != 0) {
-      v5 = GameRoutine_156af20(v4, 7, 2, a1 + 952, 0, "Back");
+      v5 = ProcTransitionAnim_156af20(v4, 7, 2, a1 + 952, 0, "Back");
       if (v5 != -1) {
         v7 = (__int64*)a2[1];
         v6 = a2[2];
@@ -190,7 +190,7 @@ __int64 TitleMenu_1666ac0(__int64 a1, __int64* a2)
     v4 = game_gameui_MenuAnimator_instance_;
     if (game_gameui_MenuAnimator_instance_ != 0 &&
         (LayoutAccessor_1562b50(a1 + 952, "Next") & 1) != 0) {
-      v5 = GameRoutine_156af20(v4, 7, 2, a1 + 952, 0, "Next");
+      v5 = ProcTransitionAnim_156af20(v4, 7, 2, a1 + 952, 0, "Next");
       if (v5 != -1) {
         v7 = (__int64*)a2[1];
         v6 = a2[2];
@@ -288,7 +288,7 @@ _QWORD* TitleMenu_16a0000(_QWORD* a1, __int64* a2)
     result = (_QWORD*)__dynamic_cast(result, GameData_212e008[0],
                                      &GameData_2084398, 0);
     if (result != nullptr) {
-      result = (_QWORD*)GameRoutine_169e7d0(result);
+      result = (_QWORD*)TitleMenuItem_169e7d0(result);
     }
   }
   if (GameData_2260e70 == 0) {

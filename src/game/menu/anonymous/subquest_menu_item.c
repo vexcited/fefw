@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1847120(__int64);
+__int64 game_1847120(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_menu_BasicMenuItem_vtable[])();
@@ -52,7 +52,7 @@ __int64 SubquestMenuItem_DeletingDestructor(__int64 a1)
 __int64 SubquestMenuItem_ACall(__int64 a1)
 {
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 568LL))(a1) & 1) != 0) {
-    return GameRoutine_1847120(a1);
+    return game_1847120(a1);
   }
   else {
     return 0;

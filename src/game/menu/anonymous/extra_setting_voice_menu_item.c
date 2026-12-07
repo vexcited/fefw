@@ -5,7 +5,7 @@
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 BasicMenu_16e2280(__int64, int, char, char);
 __int64 Dialog_16499c0(__int64 result);
-__int64 GameRoutine_16477d0(__int64, __int64, __int64, __int64);
+__int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
@@ -66,11 +66,11 @@ __int64 game_menu_anonymous_ExtraSettingVoiceMenuItem_ACall(__int64 a1)
     v4 = (__int64*)fw_memory_g_heap_manager_ptr;
     v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         192, 16, 0);
-    GameRoutine_16477d0(v5, (__int64)"MID_Title_SettingVoice_Jp",
+    GameHr_16477d0(v5, (__int64)"MID_Title_SettingVoice_Jp",
                         (__int64)v18_.v18, (__int64)v14_.v14);
     BasicMenuCursor_16e0c00(v3, v5);
     v6 = fw_memory_HeapManager_Allocate(*v4, 192, 16, 0);
-    GameRoutine_16477d0(v6, (__int64)"MID_Title_SettingVoice_En",
+    GameHr_16477d0(v6, (__int64)"MID_Title_SettingVoice_En",
                         (__int64)v16_.v16, (__int64)v14_.v14);
     BasicMenuCursor_16e0c00(v3, v6);
   }

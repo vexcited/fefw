@@ -11,7 +11,7 @@ __int64 GameHr_1789e40();
 
 __int64 GameHr_178a080();
 
-__int64 GameRoutine_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 

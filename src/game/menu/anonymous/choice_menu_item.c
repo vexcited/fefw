@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 ui_LayoutAccessor_empty_;
@@ -52,7 +52,7 @@ __int64 ChoiceMenuItem_Draw(_QWORD* a1)
 
 LABEL_6:
   v5 = (*(__int64 (**)(_QWORD*))(*a1 + 24LL))(a1);
-  GameRoutine_1562060(v4, "T_Txt", v5);
+  LayoutAccessor_1562060(v4, "T_Txt", v5);
   v6 = a1[7];
   if (v6 == 0) {
     goto LABEL_10;
@@ -86,7 +86,7 @@ LABEL_11:
   else {
     v11 = "Default";
   }
-  return GameRoutine_1562680(v10, v11, 1.0);
+  return GameHr_1562680(v10, v11, 1.0);
 }
 
 __int64 ChoiceMenuItem_OnSelect(__int64 a1)
@@ -115,7 +115,7 @@ __int64 ChoiceMenuItem_OnSelect(__int64 a1)
     std___1___shared_weak_count___release_weak(v4);
     v6 = v8;
     if (v8 != nullptr) {
-      return GameRoutine_1562680(v6, "Select", 1.0);
+      return GameHr_1562680(v6, "Select", 1.0);
     }
     goto LABEL_5;
   }
@@ -123,7 +123,7 @@ __int64 ChoiceMenuItem_OnSelect(__int64 a1)
   LABEL_5:
     v6 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1562680(v6, "Select", 1.0);
+  return GameHr_1562680(v6, "Select", 1.0);
 }
 
 __int64 ChoiceMenuItem_OnDeselect(__int64 a1)
@@ -152,7 +152,7 @@ __int64 ChoiceMenuItem_OnDeselect(__int64 a1)
     std___1___shared_weak_count___release_weak(v4);
     v6 = v8;
     if (v8 != nullptr) {
-      return GameRoutine_1562680(v6, "Default", 1.0);
+      return GameHr_1562680(v6, "Default", 1.0);
     }
     goto LABEL_5;
   }
@@ -160,7 +160,7 @@ __int64 ChoiceMenuItem_OnDeselect(__int64 a1)
   LABEL_5:
     v6 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_1562680(v6, "Default", 1.0);
+  return GameHr_1562680(v6, "Default", 1.0);
 }
 
 #pragma GCC visibility pop

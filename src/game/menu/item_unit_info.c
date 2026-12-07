@@ -4,7 +4,7 @@
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 EquipUnitSelectMenuItem_16d25e0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15748c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15748c0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -19,7 +19,7 @@ __int64
 ItemUnitInfo_Unknown137_alt1(_QWORD* a1,
                              __int16 a2) __asm__("ItemUnitInfo_Unknown137");
 __int64 GameRoutine_15748c0_alt1(__int64, unsigned __int16*,
-                                 char) __asm__("GameRoutine_15748c0");
+                                 char) __asm__("GameHr_15748c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

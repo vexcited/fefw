@@ -11,10 +11,10 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 bool GameHr_1613a00(__int64, __int64, __int64);
-__int64 GameRoutine_1613dd0(__int64*, __int64*, __int64*, __int64*, __int64*);
-__int64 GameRoutine_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*,
+__int64 GameHr_1613dd0(__int64*, __int64*, __int64*, __int64*, __int64*);
+__int64 GameHr_1613f30(__int64*, __int64*, __int64*, __int64*, __int64*,
                             __int64*);
-bool GameRoutine_1614020(__int64*, __int64*, __int64*);
+bool game_menu_anonymous_1614020(__int64*, __int64*, __int64*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* GameData_212c958;
 extern __int64 game_ProcFadeView_instance_;
@@ -566,8 +566,8 @@ LABEL_2:
         goto LABEL_78;
       }
       v10 = v63 + 1;
-      v64 = GameRoutine_1614020(v9, v63, a3);
-      result = ((__int64 (*)(__int64*, __int64*, __int64*))GameRoutine_1614020)(
+      v64 = game_menu_anonymous_1614020(v9, v63, a3);
+      result = ((__int64 (*)(__int64*, __int64*, __int64*))game_menu_anonymous_1614020)(
           v63 + 1, a2, a3);
       if ((result & 1) != 0) {
         a2 = v63;
@@ -640,10 +640,10 @@ LABEL_2:
   }
   if (v11 != 3) {
     if (v11 == 4) {
-      return GameRoutine_1613dd0(v10, v10 + 1, v10 + 2, a2 - 1, a3);
+      return GameHr_1613dd0(v10, v10 + 1, v10 + 2, a2 - 1, a3);
     }
     if (v11 == 5) {
-      return GameRoutine_1613f30(v10, v10 + 1, v10 + 2, v10 + 3, a2 - 1, a3);
+      return GameHr_1613f30(v10, v10 + 1, v10 + 2, v10 + 3, a2 - 1, a3);
     }
     goto LABEL_10;
   }

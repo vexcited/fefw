@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_133e4e0(_QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 Troop_133e4e0(_QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_menu_anonymous_CorpsSelectDialogItem_vtable[])();
@@ -36,7 +36,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* GameData_212da30;
 extern _UNKNOWN GameData_1a96743;
@@ -54,8 +54,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 ui_Manager_instance_;
 extern char* GameData_20757f0[7];
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_156c910(__int64, __int64, int, ...);
+void game_156c5d0(__int64, __int64, char);
+void game_156c910(__int64, __int64, int, ...);
 void LayoutAccessor_1562060(__int64*, __int64, _BYTE*);
 __int64 game_menu_CorpsSelectDialog_SortAndFilter(__int64 a1);
 __int64 CorpsSelectDialog_Unknown88_alt1(__int64 result) __asm__(
@@ -75,9 +75,9 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 void LayoutAccessor_1562060_alt1(__int64*, const char*,
                                  const char*) __asm__("LayoutAccessor_1562060");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -86,7 +86,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-const char* GameRoutine_156bee0(const char* result, __int64, __int64, __int64,
+const char* GameHr_156bee0(const char* result, __int64, __int64, __int64,
                                 char, float, float);
 const char* Pane_58fac0(__int64, const char*);
 extern __int64* GameData_212fc70[2];
@@ -114,7 +114,7 @@ __int64 CorpsSelectDialog_Unknown128(__int64 result)
       v5 = fw_memory_HeapManager_Allocate(*v4, 104, 16, 0);
       v6 = *v1++;
       v7 = v5;
-      v8 = GameRoutine_133e4e0(v6);
+      v8 = Troop_133e4e0(v6);
       *(_WORD*)(v7 + 16) = 0;
       *(_DWORD*)(v7 + 40) = 0;
       *(_QWORD*)(v7 + 48) = 0;
@@ -127,7 +127,7 @@ __int64 CorpsSelectDialog_Unknown128(__int64 result)
       *(_QWORD*)(v7 + 8) = 0;
       *(_QWORD*)(v7 + 88) = v8;
       *(_QWORD*)(v7 + 96) = v6;
-      result = GameRoutine_16e0c00(v3, v7);
+      result = BasicMenuCursor_16e0c00(v3, v7);
     } while (v1 != v2);
   }
   return result;
@@ -285,7 +285,7 @@ __int64 CorpsSelectDialog_Unknown85(__int64 a1)
           v16 = LANES128_OF(vmulq_f32(*(float32x4_t*)(v14 + 128),
                                       *(float32x4_t*)(v14 + 128)))
                     .n128_u64[0];
-          GameRoutine_156bee0(
+          GameHr_156bee0(
               (const char*)v14, (__int64)&v26, (__int64)&v25, (__int64)v27, 0,
               sqrtf((float)(*(float*)&v16 +
                             (float)(COERCE_FLOAT(*(_OWORD*)(v14 + 112)) *
@@ -601,7 +601,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
           v57 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
                                                    "T_MagicEndureNum");
           if (v57 != 0) {
-            GameRoutine_156c5d0(v57, v56, 0);
+            game_156c5d0(v57, v56, 0);
           }
         }
       }
@@ -691,7 +691,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
       v25 = (__int64)v24;
       v26 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952), "T_LvNum");
       if (v26 != 0) {
-        GameRoutine_156c5d0(v26, v25, 0);
+        game_156c5d0(v26, v25, 0);
       }
     }
     v27 = *v21;
@@ -718,7 +718,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
       v29 = (__int64)v28;
       v30 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952), "T_HpNum");
       if (v30 != 0) {
-        GameRoutine_156c5d0(v30, v29, 0);
+        game_156c5d0(v30, v29, 0);
       }
     }
     v31 = *v21;
@@ -747,7 +747,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
       v35 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
                                                "T_HpMaxNum");
       if (v35 != 0) {
-        GameRoutine_156c5d0(v35, v34, 0);
+        game_156c5d0(v35, v34, 0);
       }
     }
     v36 = *v21;
@@ -775,7 +775,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
       v39 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
                                                "T_MagicEndureNum");
       if (v39 != 0) {
-        GameRoutine_156c5d0(v39, v38, 0);
+        game_156c5d0(v39, v38, 0);
       }
     }
     ui_LayoutAccessor_SetPaneVisible_alt1(a1 + 952, "A_Icon", 0);

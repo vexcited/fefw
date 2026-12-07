@@ -26,8 +26,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 GameRoutine_1797850(__int64, __int64*, char);
-__int64 GameRoutine_1797af0(__int64, __int64*, char);
-__int64 GameRoutine_b3aee0(_QWORD);
+__int64 game_1797af0(__int64, __int64*, char);
+__int64 gfx_render_b3aee0(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
@@ -409,7 +409,7 @@ LABEL_14:
                               1.0f)) *
               v10);
   *(_OWORD*)(*(_QWORD*)(a1 + 152) + 16LL) = v48;
-  return GameRoutine_b3aee0(*(_QWORD*)(a1 + 152));
+  return gfx_render_b3aee0(*(_QWORD*)(a1 + 152));
 }
 
 __int64 UnitMakeCamera_179ba60(__int64 result)
@@ -443,7 +443,7 @@ __int64 UnitMakeCamera_179ba60(__int64 result)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 8), 1u,
                                 memory_order_relaxed);
       result =
-          GameRoutine_1797af0(v4, v7, *(_BYTE*)(GameData_225d4e8 + 276) == 1);
+          game_1797af0(v4, v7, *(_BYTE*)(GameData_225d4e8 + 276) == 1);
       *(_QWORD*)(v3 + 176) = result;
       if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -452,7 +452,7 @@ __int64 UnitMakeCamera_179ba60(__int64 result)
       }
     }
     else {
-      result = GameRoutine_1797af0(v4, v7,
+      result = game_1797af0(v4, v7,
                                    *(_BYTE*)(*GameData_2131a88[0] + 276) == 1);
       *(_QWORD*)(v3 + 176) = result;
     }

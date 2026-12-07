@@ -7,8 +7,8 @@ __attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
                                                     __int64);
 __attribute__((swiftcall)) void GameRoutine_16c9570(PSEUDO_X8, __int64,
                                                     __int64);
-__attribute__((swiftcall)) void GameRoutine_16c96a0(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void GameRoutine_16c9820(PSEUDO_X8, __int64,
+__attribute__((swiftcall)) void game_16c96a0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_16c9820(PSEUDO_X8, __int64,
                                                     _QWORD**, _QWORD*, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -299,7 +299,7 @@ LABEL_6:
           v39 = std___1___shared_weak_count_lock(v38);
           std___1___shared_weak_count___release_weak(v36);
           if (v39 != 0 && v37 != 0) {
-            GameRoutine_16c96a0((void*)(&v62_.v62), v37);
+            game_16c96a0((void*)(&v62_.v62), v37);
             v40 = v62_.v63;
             v64_.v64 = nullptr;
             v64_.v65 = 0;
@@ -343,7 +343,7 @@ LABEL_6:
         else {
           v39 = 0;
         }
-        GameRoutine_16c9820((void*)(&v62_.v62), v13, &v66_.v66, v61, v15);
+        game_16c9820((void*)(&v62_.v62), v13, &v66_.v66, v61, v15);
         v56 = v62_.v63;
         v64_.v64 = nullptr;
         v64_.v65 = 0;

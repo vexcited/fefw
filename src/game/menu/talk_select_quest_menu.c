@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8679c0(_QWORD);
+__int64 GameHr_8679c0(_QWORD);
 __int64 GameSubquestData_1267be0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_1267cf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -24,7 +24,7 @@ __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda0_Invoke(
     __int64 result, __int64* a2, _BYTE** a3);
 __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda1_Invoke(
     __int64 a1, __int64* a2, __int64* a3);
-__int64 GameRoutine_187d450(__int64, __int64, __int64, char);
+__int64 GameHr_187d450(__int64, __int64, __int64, char);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -62,7 +62,7 @@ __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(__int64 a1, __int64 a2,
   if ((*(_BYTE*)(a2 + 9) & 0xFE) != 2) {
     v18_.v18[0] = GameData_20fd628;
     v18_.v19 = v18_.v18;
-    v10 = GameRoutine_187d450(a1, a2, (__int64)v18_.v18, 0);
+    v10 = GameHr_187d450(a1, a2, (__int64)v18_.v18, 0);
     if (v18_.v19 == v18_.v18) {
       v11 = 32;
     }
@@ -116,7 +116,7 @@ __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(__int64 a1, __int64 a2,
     v13[2] = v15;
   }
   v18_.v19 = v13;
-  v10 = GameRoutine_187d450(v6, v7, (__int64)v18_.v18, 1);
+  v10 = GameHr_187d450(v6, v7, (__int64)v18_.v18, 1);
   (*(void (**)(_QWORD*))(*v13 + 40LL))(v13);
   if (v8 != 0) {
     v16 = 128;
@@ -293,7 +293,7 @@ __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda1_Invoke(
   *(_QWORD*)(v6 + 192) = 0;
   *(_BYTE*)(v6 + 200) = 0;
   *(_QWORD*)v6 = v10 + 2;
-  GameRoutine_8679c0(v9);
+  GameHr_8679c0(v9);
   return ProcInst_657850(v6, GameData_2130b28, "ProcAccept", 1, v3);
 }
 

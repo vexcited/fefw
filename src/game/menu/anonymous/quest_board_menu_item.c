@@ -11,13 +11,13 @@ extern __int64 (*game_menu_anonymous_BaseQuestMenuItem_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 QuestBoardMenuItem_DeletingDestructor(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
-__int64 GameRoutine_16824c0(_QWORD);
-__int64 GameRoutine_1683020(_QWORD);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
+__int64 game_templates_16824c0(_QWORD);
+__int64 GameHr_1683020(_QWORD);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
-__int64 GameRoutine_717fc0(_QWORD, _QWORD);
+__int64 GameHr_717fc0(_QWORD, _QWORD);
 __int64 GameRoutine_821090(_QWORD);
-__int64 GameRoutine_887920(_QWORD, _QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
 __int64 GameSubquestData_1267be0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_1267cf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 HelpQuestInfo_15d4830(_QWORD, _QWORD);
@@ -63,9 +63,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_173eee0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_173eee0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1849a70(_QWORD);
-__int64 GameRoutine_184a010(__int64);
+__int64 GameHr_184a010(__int64);
 __int64 ProcList_9bd480(_QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -113,7 +113,7 @@ __int64
 game_ProcList_Call_9bcfa0_alt1(__int64,
                                __int64) __asm__("game_ProcList_Call_9bcfa0");
 __int64 game_menu_1a06650(__int64, __int64, int);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern _UNKNOWN* GameData_2130b28;
 extern __int64 (*GameData_20e5df0[])();
 extern __int64 (*GameData_20e6070[])();
@@ -136,7 +136,7 @@ extern __int64 GameData_212c608[2];
 extern __int64 game_GameModeData_instance_;
 extern char* msg_MessageManager_empty_text_;
 void GameHr_8679c0();
-void GameRoutine_16497b0(__int64, const char*);
+void game_menu_16497b0(__int64, const char*);
 __int64
 game_menu_anonymous_QuestBoardMenuItem_ACall_18492f0(unsigned __int64 a1);
 __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a290(
@@ -145,7 +145,7 @@ __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_184aae0(__int64 result,
                                                              __int64* a2);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 char* HelpQuestInfo_12568a0(__int64*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void QuestBoardMenuItem_1849a70(__int64 a1);
 
 __int64 QuestBoardMenuItem_DeletingDestructor(__int64 a1)
@@ -331,7 +331,7 @@ game_menu_anonymous_QuestBoardMenuItem_ACall_18492f0(unsigned __int64 a1)
     v29_.v32 = 0xFFFF0006FFFF0005LL;
     v29_.v46 = 8;
     v29_.v33 = (__int64 (***)(void))0xFFFF0008FFFF0007LL;
-    v13 = GameRoutine_a4dbe0(v12, v11, 0, &v29_.v29);
+    v13 = task_a4dbe0(v12, v11, 0, &v29_.v29);
   }
   else {
     v13 = msg_MessageManager_empty_text_;
@@ -378,7 +378,7 @@ LABEL_43:
   LABEL_47:
     ((__int64 (*)(__int64))(*v29_.v33)[v23])((__int64)v29_.v33);
   }
-  GameRoutine_16497b0((__int64)v16, "SE_SYS_Decide_Quest");
+  game_menu_16497b0((__int64)v16, "SE_SYS_Decide_Quest");
   return 12;
 }
 
@@ -503,7 +503,7 @@ void QuestBoardMenuItem_1849a70(__int64 a1)
         v6 = (__int64)v5;
         v7 = ui_LayoutAccessor_FindTextBox(v3, (__int64)"T_Help");
         if (v7 != 0) {
-          GameRoutine_156c5d0(v7, v6, 0);
+          game_156c5d0(v7, v6, 0);
         }
       }
     }
@@ -623,7 +623,7 @@ LABEL_10:
 __int64
 game_menu_anonymous_QuestBoardMenuItem_ACall_closure_Invoke_1849fd0(__int64 a1)
 {
-  return GameRoutine_184a010(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL));
+  return GameHr_184a010(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL));
 }
 
 __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a290(
@@ -846,8 +846,8 @@ __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a720(
   } v4_;
 
   v2 = *a2;
-  GameRoutine_887920(&v4_.v4, &GameData_1aebe59);
-  return GameRoutine_162aea0(v2, &v4_.v4);
+  GameHr_887920(&v4_.v4, &GameData_1aebe59);
+  return GameHr_162aea0(v2, &v4_.v4);
 }
 
 __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a830(
@@ -869,7 +869,7 @@ __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a830(
   v8 = "LGV_XXX_Notice_Unlock_Quest_001";
   v5_.v6 = *(_QWORD*)(GameRoutine_821090(37) + 8);
   v5_.v5 = game_HashString(v5_.v6);
-  result = GameRoutine_717fc0(&v5_.v5, 1);
+  result = GameHr_717fc0(&v5_.v5, 1);
   if ((result & 1) != 0) {
     result = game_menu_Dialog__CreateBind_game_menu_Dialog(v2, &v8);
     if (result != 0) {
@@ -901,8 +901,8 @@ __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a9b0(
   } v4_;
 
   v2 = *a2;
-  GameRoutine_887920(&v4_.v4, &GameData_1ad0ee4);
-  return GameRoutine_162aea0(v2, &v4_.v4);
+  GameHr_887920(&v4_.v4, &GameData_1ad0ee4);
+  return GameHr_162aea0(v2, &v4_.v4);
 }
 
 __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_184aae0(__int64 result,
@@ -1028,7 +1028,7 @@ game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke(__int64 result,
         }
         v6[0] = "In";
         v6[1] = 2;
-        GameRoutine_173eee0(v3, &v7_.v7, v6);
+        GameHr_173eee0(v3, &v7_.v7, v6);
         if (v8 != 0) {
           std___1___shared_weak_count___release_weak(v8);
         }

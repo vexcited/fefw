@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157b5c0(__int64 result, unsigned __int16*);
+__int64 GameHr_157b5c0(__int64 result, unsigned __int16*);
 extern __int64 game_g_empty_item;
 extern __int64* GameData_212c878[6];
 __int64 EquipMenuItem_ItemExchange_Unknown58(__int64 a1);
@@ -26,8 +26,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 EquipMenuItem_ItemExchange_15c9400_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "EquipMenuItem_ItemExchange_15c9400");
 __int64 ExchangeMenu_15c7680(__int64);
-__int64 GameRoutine_15de9d0(_QWORD, _QWORD);
-__int64 GameRoutine_15dea90(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15de9d0(_QWORD, _QWORD);
+__int64 GameHr_15dea90(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 Util_15792c0(__int64*, unsigned __int16*, char, char, _QWORD*, __int64,
                      __int64, char);
@@ -54,9 +54,9 @@ __n128 EquipMenuItem_ItemExchange_Unknown55_alt1(__int64 a1) __asm__(
 extern __int64* GameData_21319f0[9];
 __int64 EquipMenuItem_ItemExchange_Unknown5(__int64 a1);
 __int64 ExchangeMenu_15c7680_alt1(__int64) __asm__("ExchangeMenu_15c7680");
-__int64 GameRoutine_15de9d0_alt1(__int64, char) __asm__("GameRoutine_15de9d0");
+__int64 GameRoutine_15de9d0_alt1(__int64, char) __asm__("GameHr_15de9d0");
 __int64 GameRoutine_15dea90_alt1(__int64, __int64,
-                                 char) __asm__("GameRoutine_15dea90");
+                                 char) __asm__("GameHr_15dea90");
 __int64
 MultiMenuSequence_17871c0_alt1(__int64 result, unsigned int,
                                int) __asm__("MultiMenuSequence_17871c0");
@@ -916,7 +916,7 @@ __int64 EquipMenuItem_ItemExchange_Unknown58(__int64 a1)
     return 0;
   }
   else {
-    return GameRoutine_157b5c0(v2, (unsigned __int16*)v3);
+    return GameHr_157b5c0(v2, (unsigned __int16*)v3);
   }
 }
 

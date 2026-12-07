@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1670c60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1670c60(_QWORD, _QWORD, _QWORD);
 __int64 SystemMenuItem_Config_ACall(__int64 a1);
 
 __int64 SystemMenuItem_Config_ACall(__int64 a1)
@@ -16,7 +16,7 @@ __int64 SystemMenuItem_Config_ACall(__int64 a1)
   if (*(_QWORD*)(v1 + 152) != 0) {
     v1 = *(_QWORD*)(v1 + 152);
   }
-  GameRoutine_1670c60(v1, 0, *(unsigned __int8*)(a1 + 144));
+  GameHr_1670c60(v1, 0, *(unsigned __int8*)(a1 + 144));
   return 9;
 }
 

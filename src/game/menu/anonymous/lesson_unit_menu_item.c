@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_94c420(_QWORD);
+__int64 GameHr_94c420(_QWORD);
 extern __int16 GameData_221b408;
 extern __int64 game_script_hub_talk_g_select_menu;
 bool LessonUnitMenuItem_Unknown6(__int64 a1);
@@ -17,7 +17,7 @@ __int64 game_menu_anonymous_e97700(__int64 a1, __int64 a2);
 
 bool LessonUnitMenuItem_Unknown6(__int64 a1)
 {
-  return (unsigned int)GameRoutine_94c420(*(_QWORD*)(a1 + 88)) < 0x400000;
+  return (unsigned int)GameHr_94c420(*(_QWORD*)(a1 + 88)) < 0x400000;
 }
 
 __int64 LessonUnitMenuItem_Unknown25(__int64 a1)
@@ -37,7 +37,7 @@ __int64 LessonUnitMenuItem_Unknown25(__int64 a1)
 
 bool LessonUnitMenuItem_Unknown58(__int64 a1)
 {
-  return (unsigned int)GameRoutine_94c420(*(_QWORD*)(a1 + 88)) == 0;
+  return (unsigned int)GameHr_94c420(*(_QWORD*)(a1 + 88)) == 0;
 }
 
 __int64 game_menu_anonymous_e97700(__int64 a1, __int64 a2)

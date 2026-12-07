@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1862a60(_QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 AnimalPoolMenu_1862a60(_QWORD);
 __int64 GameRoutine_1862ec0(_QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
@@ -423,8 +423,8 @@ __int64 ProcDeleteAnimalMenu_Unknown151(__int64 a1)
   *(_QWORD*)v2 = game_menu_anonymous_ReleaseAnimalMenuItem_vtable;
   *(_QWORD*)(v2 + 8) = 0;
   *(_QWORD*)(v2 + 112) = v3;
-  GameRoutine_16e0c00(a1, v2);
-  GameRoutine_1862a60(a1);
+  BasicMenuCursor_16e0c00(a1, v2);
+  AnimalPoolMenu_1862a60(a1);
   result = *(_QWORD*)(a1 + 336);
   if (result != v4) {
     if (result != 0) {

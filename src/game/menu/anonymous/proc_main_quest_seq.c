@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_70e760(_QWORD, _QWORD);
+__int64 Dir_70e760(_QWORD, _QWORD);
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
@@ -115,7 +115,7 @@ __int64 ProcMainQuestSeq_Unknown18(__int64 result)
   else {
     v3 = game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  result = GameRoutine_70e760(v3, v2);
+  result = Dir_70e760(v3, v2);
   v4 = (int*)(v1 + 152);
   if ((int)result < 1) {
     goto LABEL_14;

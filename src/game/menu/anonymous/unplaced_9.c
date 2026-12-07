@@ -29,7 +29,7 @@ extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_script_map_effect_g_sequence;
 void GameRoutine_6e5a40(__int64*, unsigned __int64, _DWORD*);
-void GameRoutine_8679c0();
+void GameHr_8679c0();
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_menu_anonymous_17a5a00(__int64 a1, char a2, int a3);
 __int64 BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
@@ -170,7 +170,7 @@ LABEL_30:
   LABEL_34:
     (*(void (**)(__int64))(*v14 + v16))((__int64)v14);
   }
-  GameRoutine_8679c0();
+  GameHr_8679c0();
   v17 = game_ProcGameSkipView_instance_;
   if (game_ProcGameSkipView_instance_ != 0) {
     v18 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156);

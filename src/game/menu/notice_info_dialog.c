@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Alignment_56b600(__int64);
-__int64 GameRoutine_1562060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
+__int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 ui_LayoutAccessor_FindAlignment(_QWORD, _QWORD);
@@ -51,7 +51,7 @@ __int64 NoticeInfoDialog_1904750(__int64 a1, int a2)
   else {
     v5 = *(_QWORD*)(v4 + 32LL * a2);
     v6 = game_util_Format("T_Txt_%02d", 0);
-    GameRoutine_1562060(a1 + 848, v6, *(_QWORD*)(v5 + 64));
+    LayoutAccessor_1562060(a1 + 848, v6, *(_QWORD*)(v5 + 64));
     v7 = game_util_Format("N_Help_%02d", 0);
     v8 = 1;
     ui_LayoutAccessor_SetPaneVisible(a1 + 848, v7, 1);
@@ -59,7 +59,7 @@ __int64 NoticeInfoDialog_1904750(__int64 a1, int a2)
     if ((v2 | 1) < (*(_QWORD*)(*(_QWORD*)(a1 + 1184) + 8LL) - v9) >> 3) {
       v10 = *(_QWORD*)(v9 + 8 * (v2 | 1));
       v11 = game_util_Format("T_Txt_%02d", 1);
-      GameRoutine_1562060(a1 + 848, v11, *(_QWORD*)(v10 + 64));
+      LayoutAccessor_1562060(a1 + 848, v11, *(_QWORD*)(v10 + 64));
       v12 = game_util_Format("N_Help_%02d", 1);
       ui_LayoutAccessor_SetPaneVisible(a1 + 848, v12, 1);
       v13 = **(_QWORD**)(a1 + 1184);
@@ -69,7 +69,7 @@ __int64 NoticeInfoDialog_1904750(__int64 a1, int a2)
       else {
         v14 = *(_QWORD*)(v13 + 8 * (v2 | 2));
         v15 = game_util_Format("T_Txt_%02d", 2);
-        GameRoutine_1562060(a1 + 848, v15, *(_QWORD*)(v14 + 64));
+        LayoutAccessor_1562060(a1 + 848, v15, *(_QWORD*)(v14 + 64));
         v16 = game_util_Format("N_Help_%02d", 2);
         ui_LayoutAccessor_SetPaneVisible(a1 + 848, v16, 1);
         v17 = **(_QWORD**)(a1 + 1184);
@@ -79,7 +79,7 @@ __int64 NoticeInfoDialog_1904750(__int64 a1, int a2)
         else {
           v18 = *(_QWORD*)(v17 + 8 * (v2 | 3));
           v19 = game_util_Format("T_Txt_%02d", 3);
-          GameRoutine_1562060(a1 + 848, v19, *(_QWORD*)(v18 + 64));
+          LayoutAccessor_1562060(a1 + 848, v19, *(_QWORD*)(v18 + 64));
           v20 = game_util_Format("N_Help_%02d", 3);
           ui_LayoutAccessor_SetPaneVisible(a1 + 848, v20, 1);
           v8 = 4;
@@ -88,7 +88,7 @@ __int64 NoticeInfoDialog_1904750(__int64 a1, int a2)
     }
   }
   v21 = game_util_Format("Help_%02d", v8 - 1);
-  GameRoutine_1562680(a1 + 848, v21, 1.0);
+  GameHr_1562680(a1 + 848, v21, 1.0);
   v22 = game_util_Format("N_Help_%02d", v8);
   ui_LayoutAccessor_SetPaneVisible(a1 + 848, v22, 0);
   if (v8 != 4) {
@@ -108,7 +108,7 @@ __int64 NoticeInfoDialog_1904750(__int64 a1, int a2)
     }
   }
   if (*(int*)(a1 + 1056) >= 1) {
-    GameRoutine_1562cf0(a1 + 848, "Help_PageTab");
+    LayoutAccessor_1562cf0(a1 + 848, "Help_PageTab");
   }
   result = ui_LayoutAccessor_FindAlignment(a1 + 848, "A_Dialog");
   if (result != 0) {

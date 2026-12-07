@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_80cdc0(_QWORD);
+__int64 game_80cdc0(_QWORD);
 __int64 game_menu_anonymous_IRetireMenuItem_ACall_closure_Invoke(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -72,7 +72,7 @@ __int64 game_menu_anonymous_IRetireMenuItem_ACall_closure_Invoke(__int64 a1)
   if (v2 != 0) {
     v2 = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 48LL))(v2);
   }
-  GameRoutine_80cdc0(v2);
+  game_80cdc0(v2);
   return 2;
 }
 

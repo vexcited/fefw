@@ -4,19 +4,19 @@
 
 _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_87dcb0(_QWORD* result, _QWORD*);
-__int64* GameRoutine_6b7aa0(__int64* result, __int64*, __int64*,
+__int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*,
                             unsigned __int64);
-__int64 GameRoutine_e98d00();
-__int64 GameRoutine_e98e00();
+__int64 GameHr_e98d00();
+__int64 GameHr_e98e00();
 __int64 GameRoutine_e98e40();
-__int64 GameRoutine_e99120();
+__int64 GameHr_e99120();
 __int64 GameRoutine_e99170();
 __int64 GameRoutine_e991a0();
 __int64 GameRoutine_e991d0();
 __int64 GameRoutine_e991f0();
 __int64 GameRoutine_e99200();
-__int64 GameRoutine_e99210();
-__int64 GameRoutine_e99250();
+__int64 GameHr_e99210();
+__int64 game_menu_anonymous_e99250();
 __int64 GameRoutine_e992a0();
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -27,7 +27,7 @@ __int64 game_menu_anonymous_e98b00();
 __int64 game_menu_anonymous_e98fc0();
 __int64 memset(_QWORD, _QWORD, _QWORD);
 char** GameRoutine_68bdf0(char** result, __int64, __int64, unsigned __int64);
-char** GameRoutine_d68d60(char** result, __int64, __int64, unsigned __int64);
+char** GameHr_d68d60(char** result, __int64, __int64, unsigned __int64);
 extern _UNKNOWN GameData_221bea0;
 extern __int64 (*GameData_212f6b8)();
 extern __int64 (*game_menu_anonymous_TalkSelectSeqProc_vtable[])();
@@ -380,9 +380,9 @@ __int64 GameHr_e991a0();
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_6b7aa0_alt1(__int64, __int64*, __int64*,
-                             unsigned __int64) __asm__("GameRoutine_6b7aa0");
+                             unsigned __int64) __asm__("GameHr_6b7aa0");
 void GameRoutine_d68d60_alt1(__int64*, __int64, __int64,
-                             unsigned __int64) __asm__("GameRoutine_d68d60");
+                             unsigned __int64) __asm__("GameHr_d68d60");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2);
 
@@ -420,7 +420,7 @@ __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2)
     GameData_221b5e8 = 0;
     GameData_221b5f0 = (__int64)game_menu_anonymous_e98fc0;
     GameData_221b4e8 = 0;
-    GameData_221b4f0 = (__int64)GameRoutine_e98d00;
+    GameData_221b4f0 = (__int64)GameHr_e98d00;
     GameData_221b458 = 0;
     GameData_221b460 = 13;
     GameData_221b478 = 0;
@@ -429,7 +429,7 @@ __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2)
     GameData_221b490 = 0;
     GameData_221b640 = 4;
     GameData_221b528 = 0;
-    GameData_221b530 = (__int64)GameRoutine_e98e00;
+    GameData_221b530 = (__int64)GameHr_e98e00;
     GameData_221b498 = 0;
     GameData_221b4a0 = 2;
     GameData_221b4a8 = 0;
@@ -437,7 +437,7 @@ __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2)
     GameData_221b4b8 = 0;
     GameData_221b4c0 = 2;
     GameData_221b4c8 = 0;
-    GameData_221b670 = (__int64)GameRoutine_e99120;
+    GameData_221b670 = (__int64)GameHr_e99120;
     GameData_221b4d0 = 0;
     GameData_221b4d8 = 0;
     GameData_221b4e0 = 13;
@@ -526,7 +526,7 @@ __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2)
     GameData_221b738 = 0;
     GameData_221b740 = 0;
     GameData_221b748 = 0;
-    GameData_221bcf0 = (__int64)GameRoutine_e99210;
+    GameData_221bcf0 = (__int64)GameHr_e99210;
     GameData_221b750 = 0;
     GameData_221b758 = 0;
     GameData_221b760 = 12;
@@ -698,7 +698,7 @@ __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2)
     GameData_221bd10 = 0;
     GameData_221bd18 = 0;
     GameData_221bd28 = 0;
-    GameData_221bd30 = (__int64)GameRoutine_e99250;
+    GameData_221bd30 = (__int64)game_menu_anonymous_e99250;
     GameData_221bd38 = 0;
     GameData_221bd40 = 0;
     GameData_221bd48 = 0;

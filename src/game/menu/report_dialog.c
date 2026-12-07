@@ -10,11 +10,11 @@ __int64 game_menu_ReportDialog_CreateBindContinue_lambda1_Invoke();
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_65a020(_QWORD);
-__int64 GameRoutine_877220(__int64 result, int, __int64);
+__int64 GameHr_65a020(_QWORD);
+__int64 GameHr_877220(__int64 result, int, __int64);
 __int64 GameRoutine_877220_alt1(_QWORD, _QWORD,
-                                _QWORD) __asm__("GameRoutine_877220");
-__int64 GameRoutine_879320(__int64, __int64);
+                                _QWORD) __asm__("GameHr_877220");
+__int64 GameHr_879320(__int64, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64 (*GameData_2088c00[])();
@@ -40,7 +40,7 @@ extern __int64 (*ReportInfo_Destructor_16a7490_ptr[])();
 extern __int64 (*game_menu_anonymous_ReportInfo_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void BasicInfo_15e5b50(__int64, __int64*, __int64);
-void GameRoutine_16497b0(__int64, const char*);
+void game_menu_16497b0(__int64, const char*);
 __int64 game_menu_ReportDialog_CreateBindSave(__int64 a1);
 __int64 game_menu_ReportDialog_CreateBindSuspend(__int64 a1);
 __int64 ReportDialog_16a93e0(__int64 a1);
@@ -191,7 +191,7 @@ LABEL_29:
     *(_QWORD*)(v5 + 364) = 0xC35C000000000000LL;
     *(_BYTE*)(v5 + 1301) = 1;
   }
-  GameRoutine_16497b0(v5, "SE_SYS_Decide_H_Save");
+  game_menu_16497b0(v5, "SE_SYS_Decide_H_Save");
   return v5;
 }
 
@@ -341,7 +341,7 @@ LABEL_29:
     *(_QWORD*)(v5 + 364) = 0xC35C000000000000LL;
     *(_BYTE*)(v5 + 1301) = 1;
   }
-  GameRoutine_16497b0(v5, "SE_SYS_Decide_H_Save");
+  game_menu_16497b0(v5, "SE_SYS_Decide_H_Save");
   return v5;
 }
 
@@ -358,7 +358,7 @@ __int64 game_menu_ReportDialog_CreateBindSave_lambda0_Invoke(__int64 a1)
   v4_.v5 = v4_.v4;
   v4_.v4[0] = GameData_2088c00;
   v4_.v4[1] = v1;
-  GameRoutine_879320(v1, (__int64)v4_.v4);
+  GameHr_879320(v1, (__int64)v4_.v4);
   if (v4_.v5 == v4_.v4) {
     v2 = 32;
     goto LABEL_5;
@@ -368,7 +368,7 @@ __int64 game_menu_ReportDialog_CreateBindSave_lambda0_Invoke(__int64 a1)
   LABEL_5:
     (*(void (**)(__int64))(*v4_.v5 + v2))((__int64)v4_.v5);
   }
-  GameRoutine_877220(2, -1, 0);
+  GameHr_877220(2, -1, 0);
   return 2;
 }
 
@@ -393,7 +393,7 @@ __int64 game_menu_ReportDialog_CreateBindSuspend_lambda0_Invoke(__int64 a1)
   v4_.v5 = v4_.v4;
   v4_.v4[0] = GameData_2088e80;
   v4_.v4[1] = v1;
-  GameRoutine_879320(v1, (__int64)v4_.v4);
+  GameHr_879320(v1, (__int64)v4_.v4);
   if (v4_.v5 == v4_.v4) {
     v2 = 32;
     goto LABEL_5;
@@ -403,7 +403,7 @@ __int64 game_menu_ReportDialog_CreateBindSuspend_lambda0_Invoke(__int64 a1)
   LABEL_5:
     (*(void (**)(__int64))(*v4_.v5 + v2))((__int64)v4_.v5);
   }
-  GameRoutine_877220(2, -1, 0);
+  GameHr_877220(2, -1, 0);
   return 2;
 }
 
@@ -447,7 +447,7 @@ __int64 ReportDialog_16a9540(__int64 a1)
   snd_play_ff2d0((void*)(&v3_.v3), "SE_SYS_Decide_M", "SE_SYS_Decide_M", v4, 0,
                  65537, 0, 0.0f, 1.0f);
   snd_Fade_Destroy_Fade(v4);
-  GameRoutine_65a020(*(_QWORD*)(a1 + 8));
+  GameHr_65a020(*(_QWORD*)(a1 + 8));
   if (GameData_21c9600 != 0) {
     *(_DWORD*)(GameData_21c9600 + 152) = 1;
   }
@@ -478,7 +478,7 @@ __int64 game_menu_ReportDialog_CreateBindContinue_lambda0_Invoke(__int64 a1)
     BasicInfo_15e5fa0((_QWORD*)GameData_2260e80);
   }
   GameRoutine_877220_alt1(2, 0xFFFFFFFFLL, 0);
-  GameRoutine_65a020(*(_QWORD*)(a1 + 8));
+  GameHr_65a020(*(_QWORD*)(a1 + 8));
   if (GameData_21c9600 != 0) {
     *(_DWORD*)(GameData_21c9600 + 152) = 32;
   }

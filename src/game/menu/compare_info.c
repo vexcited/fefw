@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e5e00(__int64);
+__int64 GameHr_15e5e00(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_207cad8[])();
 extern __int64 GameData_225d6f8;
@@ -24,7 +24,7 @@ unsigned __int64 game_menu_CompareInfo_Build_lambda0_Invoke_alt1(
 __int64 GameConst_7f8610(__int64);
 __int64 GameConverge_8ea460(__int64, __int64, unsigned int, __int64);
 __int64 GameConverge_8ea590(__int64, __int64, unsigned int, __int64);
-__int64 GameRoutine_6c2b50(__int64);
+__int64 GameHr_6c2b50(__int64);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158c260(__int64**, __int64, __int64,
                                                     unsigned int, char);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00(_QWORD*, __int64,
@@ -94,8 +94,8 @@ float game_menu_CompareInfo_Build(__int64 a1)
     if (game_GameModeData_instance_ == 0) {
       goto LABEL_39;
     }
-    GameRoutine_6c2b50((__int64)&v29_.v29);
-    GameRoutine_6c2b50((__int64)v28);
+    GameHr_6c2b50((__int64)&v29_.v29);
+    GameHr_6c2b50((__int64)v28);
     GameConverge_8ea460(*(_QWORD*)(v2 + 176), (__int64)&v29_.v29,
                         *(unsigned __int8*)(a1 + 216), *(_QWORD*)(a1 + 240));
     GameConverge_8ea590(*(_QWORD*)(v2 + 176), (__int64)v28,
@@ -238,7 +238,7 @@ __int64 CompareInfo_DeletingDestructor(__int64 a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  GameRoutine_15e5e00(a1);
+  GameHr_15e5e00(a1);
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;
@@ -257,7 +257,7 @@ __int64 CompareInfo_Destructor(_QWORD* a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  return GameRoutine_15e5e00(v1);
+  return GameHr_15e5e00(v1);
 }
 
 __int64 CompareInfo_DeletingDestructor_166cbd0(_QWORD* a1)
@@ -271,7 +271,7 @@ __int64 CompareInfo_DeletingDestructor_166cbd0(_QWORD* a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  GameRoutine_15e5e00((__int64)(a1 - 26));
+  GameHr_15e5e00((__int64)(a1 - 26));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

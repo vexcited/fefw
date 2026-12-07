@@ -5,10 +5,10 @@
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_15d32c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_185c940(_QWORD*);
-__int64 GameRoutine_18ae960(_QWORD, _QWORD);
-__int64 GameRoutine_18aee60(_QWORD, _QWORD);
+__int64 game_gameui_18ae960(_QWORD, _QWORD);
+__int64 FloatingHelp_18aee60(_QWORD, _QWORD);
 __int64 GameRoutine_820d50(_QWORD);
-__int64 GameRoutine_822320(_QWORD);
+__int64 GameHr_822320(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HasActiveSkill_843420(_QWORD, _QWORD);
@@ -33,7 +33,7 @@ bool game_menu_LegionPoolMenu_SortAndFilter_lambda0_Invoke(__int64 a1,
 __int64* game_820d50(int);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
-bool GameRoutine_822320_alt1(unsigned int) __asm__("GameRoutine_822320");
+bool GameRoutine_822320_alt1(unsigned int) __asm__("GameHr_822320");
 bool game_HasActiveSkill_843420_alt1(_DWORD*, __int64) __asm__(
     "game_HasActiveSkill_843420");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -50,7 +50,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 FloatingHelp_18af980(__int64, __int64*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
-bool GameRoutine_19eff60(_QWORD*, _QWORD*);
+bool GameHr_19eff60(_QWORD*, _QWORD*);
 bool game_159e890(__int64, char, __int64);
 extern _QWORD GameData_1c11e88[7];
 extern __int64 (*GameData_20ef340[])();
@@ -74,11 +74,11 @@ __int64 game_menu_PageTab_SetupImage(int*, __int64, __int64, unsigned int,
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_20ef2c0[])();
 __int64 game_menu_LegionPoolMenu_OnInit(__int64 a1);
-__int64 GameRoutine_1595570(__int64*);
+__int64 GameHr_1595570(__int64*);
 __int64 game_menu_LegionPoolMenu_UpdateEquipList_alt1(
     __int64, __int64 (*)()) __asm__("game_menu_LegionPoolMenu_UpdateEquipList");
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64 (*GameData_20ef3c0[])();
 extern __int64 (*GameData_20ef440[])();
@@ -86,7 +86,7 @@ extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20ef4b0[14];
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 LegionPoolMenu_Unknown85(__int64 a1);
 __int64 game_menu_LegionPoolMenu_SortAndFilter(__int64 a1);
 
@@ -488,8 +488,8 @@ __int64 LegionPoolMenu_Unknown93(__int64 result)
     v3 = result;
     v4 = GameData_21f1e08;
     *(_BYTE*)(GameData_21f1e08 + 256) = 1;
-    GameRoutine_18aee60(v4, v2);
-    GameRoutine_18ae960(v1, 1);
+    FloatingHelp_18aee60(v4, v2);
+    game_gameui_18ae960(v1, 1);
     result = *(_QWORD*)(v1 + 240);
     *(_QWORD*)(v1 + 232) = 0;
     *(_QWORD*)(v1 + 240) = 0;
@@ -577,12 +577,12 @@ __int64 LegionPoolMenu_Unknown85(__int64 a1)
   v14_.v32 = 8;
   v14_.v18 = -65529;
   v14_.v19 = -65528;
-  v7 = GameRoutine_a4dbe0(v6, v5, 0, &v14_.v14);
+  v7 = task_a4dbe0(v6, v5, 0, &v14_.v14);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 952), (__int64)"T_Type");
     if (v9 != 0) {
-      GameRoutine_156c5d0(v9, v8, 0);
+      game_156c5d0(v9, v8, 0);
     }
   }
   game_menu_LegionPoolMenu_UpdateEquipList_alt1(
@@ -598,7 +598,7 @@ __int64 LegionPoolMenu_Unknown85(__int64 a1)
       result = std___1___shared_weak_count___release_weak_alt1(v14_.v15);
     }
     if (v12 != 0 && v13 != nullptr) {
-      result = GameRoutine_1595570(v13);
+      result = GameHr_1595570(v13);
     }
     else if (v12 == 0) {
       return result;
@@ -816,7 +816,7 @@ bool LegionPoolMenu_Unknown144(__int64 a1, _QWORD* a2)
       return false;
     }
   }
-  if ((GameRoutine_822320(3) & 1) == 0) {
+  if ((GameHr_822320(3) & 1) == 0) {
     return false;
   }
   v5 = a2[218];
@@ -1156,7 +1156,7 @@ bool game_menu_LegionPoolMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
         v43_.v46 = v14;
         v43_.v47 = v15;
         v43_.v48 = v21;
-        return GameRoutine_19eff60(&v49_.v49, &v43_.v43);
+        return GameHr_19eff60(&v49_.v49, &v43_.v43);
       }
       v23 = 3;
     }

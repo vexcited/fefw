@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasActiveSkill_843420(_QWORD, _QWORD);
 __int64 game_ProcInst_Register(void);
@@ -93,7 +93,7 @@ __int64 SubArtsMenuItem_Unknown25(_QWORD* a1)
   *(_QWORD*)(v5 + 184) = 0;
   *(_QWORD*)v5 = v8;
   *(_BYTE*)(v5 + 376) = 2;
-  GameRoutine_657850(v5, GameData_21319e0, "SkillChangeMenu", 1, v4);
+  ProcInst_657850(v5, GameData_21319e0, "SkillChangeMenu", 1, v4);
   return 9;
 }
 

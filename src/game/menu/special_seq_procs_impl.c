@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_667ea0(_QWORD, _QWORD);
+__int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
 __int64 GameRoutine_e91980(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -281,7 +281,7 @@ __int64 SpecialSeqProcs_fe1600(__int64 a1)
   const char* v5;
 
   v5 = "MID_LGV_Scout_Negotiation_SP_ItemChoice_Fab_m01_001";
-  result = GameRoutine_667ea0(a1, &v5);
+  result = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v5);
   if (result != 0) {
     v3_.v4 = nullptr;
     GameRoutine_6680e0(v3_.v3, result + 1248);
@@ -380,7 +380,7 @@ __int64 SpecialSeqProcs_fe2ba0(__int64 a1)
   const char* v5;
 
   v5 = "MID_LGV_Scout_Negotiation_SP_ItemChoice_Tob_m01_001";
-  result = GameRoutine_667ea0(a1, &v5);
+  result = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v5);
   if (result != 0) {
     v3_.v4 = nullptr;
     GameRoutine_6680e0(v3_.v3, result + 1248);

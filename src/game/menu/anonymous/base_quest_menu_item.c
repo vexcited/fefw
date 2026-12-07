@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ee2760(_QWORD, _QWORD, _QWORD);
+__int64 game_hub_ee2760(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64* GameData_212ec18[2];
 __int64
 game_menu_anonymous_BaseQuestMenuItem_JumpCall_closure_Invoke(__int64 a1);
 __int64 GameRoutine_ee2760_alt1(__int64, _QWORD*,
-                                __int128*) __asm__("GameRoutine_ee2760");
+                                __int128*) __asm__("game_hub_ee2760");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(

@@ -9,7 +9,7 @@ __attribute__((swiftcall)) void
 RidePool_93c6a0(PSEUDO_X8, __int64, unsigned __int8*, __int64, char);
 __int64* game_8aef60(__int64, unsigned __int16*);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_932600(unsigned __int8*);
+__int64 GameHr_932600(unsigned __int8*);
 __int64 ItemSeq_8af940(__int64, unsigned __int16**, __int64, const char**,
                        const char**, char);
 __int64 Message_16f9b50(__int64);
@@ -186,7 +186,7 @@ game_menu_anonymous_DeleteAnimalMenuItem_ACall_closure_Invoke(__int64 a1)
                                                8LL) +
                                     120LL) +
                          ((__int64)*(int*)(v1 + 40) << 6)));
-  v4 = GameRoutine_932600(
+  v4 = GameHr_932600(
       (unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v2 + 8LL) + 120LL) +
                          ((__int64)*(int*)(v1 + 40) << 6)));
   if (v4 != 0 && *(v5 = *(unsigned __int16**)(v4 + 24)) != 0) {

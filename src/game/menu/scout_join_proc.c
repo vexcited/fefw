@@ -12,18 +12,18 @@ __n128 ScoutJoinProc_f6ca00_alt1(__int64 a1) __asm__("ScoutJoinProc_f6ca00");
 _QWORD* HubTalkNatives_e13380(__int64, unsigned __int8**, _QWORD*, _QWORD*,
                               __int64, __int64, __int64, __int64);
 __int64 BasicInfo_15e5fa0(_QWORD*);
-__int64 GameRoutine_120f3d0(__int64 result);
-__int64 GameRoutine_120f3d0_alt1(_QWORD) __asm__("GameRoutine_120f3d0");
-__int64 GameRoutine_166c870(__int64);
-__int64 GameRoutine_177d0e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6c47b0(__int64, _BYTE*, char, char);
+__int64 GameHr_120f3d0(__int64 result);
+__int64 GameRoutine_120f3d0_alt1(_QWORD) __asm__("GameHr_120f3d0");
+__int64 GameHr_166c870(__int64);
+__int64 game_telop_177d0e0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_6c47b0(__int64, _BYTE*, char, char);
 __int64 GameRoutine_6c47b0_alt1(_QWORD, _QWORD, _QWORD,
-                                _QWORD) __asm__("GameRoutine_6c47b0");
-__int64 GameRoutine_7152e0();
+                                _QWORD) __asm__("GameHr_6c47b0");
+__int64 GameHr_7152e0();
 __int64 game_HasSkill(_QWORD*, unsigned int*);
 __int64 game_HasSkill_alt1(_QWORD, _QWORD) __asm__("game_HasSkill");
 __n128 Unit_6d8180(__int64, __int64, int);
-char* GameRoutine_67ed20(_QWORD*);
+char* GameHr_67ed20(_QWORD*);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64 (*GameData_1ff6cb8[])();
 extern __int64 (*GameData_1ff6d38[])();
@@ -87,10 +87,10 @@ __int64 game_menu_ScoutJoinProc_RunAutoGrowthDialog(__int64 result)
   v2 = *(_QWORD*)(v1 + 556216);
   if (v2 != 0) {
     v3 = result;
-    GameRoutine_6c47b0(*(_QWORD*)(v1 + 556216), v22_.v22, 1, 0);
+    GameHr_6c47b0(*(_QWORD*)(v1 + 556216), v22_.v22, 1, 0);
     Unit_6d8180(v2, *(_QWORD*)(v3 + 152), 0);
     v4 = *(unsigned __int8*)(v2 + 498);
-    result = GameRoutine_7152e0();
+    result = GameHr_7152e0();
     if ((int)result > v4) {
       LOBYTE(v22_.v22[0]) = 8;
       v5 = *(_QWORD*)(GameData_21ca310 + 56);
@@ -98,11 +98,11 @@ __int64 game_menu_ScoutJoinProc_RunAutoGrowthDialog(__int64 result)
       if (v6 == 0) {
         return result;
       }
-      GameRoutine_6c47b0(*(_QWORD*)(v5 + 556216), v22_.v22, 1, 0);
+      GameHr_6c47b0(*(_QWORD*)(v5 + 556216), v22_.v22, 1, 0);
       v7 = *(_QWORD*)(v3 + 152);
-      v8 = GameRoutine_7152e0();
+      v8 = GameHr_7152e0();
       Unit_6d8180(v6, v7, v8);
-      v9 = GameRoutine_166c870(v3);
+      v9 = GameHr_166c870(v3);
       *(_QWORD*)(v9 + 224) = v2;
       *(_QWORD*)(v9 + 232) = v6;
       v25 = "MID_RouteSelectMenu_AutoGrow_Yes";
@@ -112,7 +112,7 @@ __int64 game_menu_ScoutJoinProc_RunAutoGrowthDialog(__int64 result)
         v10 = game_97b2f0(v2 + 2104);
       }
       else {
-        v10 = GameRoutine_67ed20(*(_QWORD**)(v2 + 392));
+        v10 = GameHr_67ed20(*(_QWORD**)(v2 + 392));
       }
       v22_.v22[1] = v6;
       v22_.v22[2] = v2;
@@ -183,8 +183,8 @@ __int64 game_menu_ScoutJoinProc_RunAutoGrowthDialog(__int64 result)
                              0xFFF;
       v12 = game_HasSkill((_QWORD*)(v2 + 1744), (unsigned int*)v22_.v22) ^ 1;
     }
-    GameRoutine_6c47b0(v2, v20_.v20, v12 & 1, 0);
-    return GameRoutine_120f3d0(v2);
+    GameHr_6c47b0(v2, v20_.v20, v12 & 1, 0);
+    return GameHr_120f3d0(v2);
   }
   return result;
 }
@@ -278,7 +278,7 @@ __int64 game_menu_ScoutJoinProc_RunAutoGrowthDialog_closure_Invoke(__int64 a1,
   if (*(_QWORD*)(v4 + 152) != 0) {
     v4 = *(_QWORD*)(v4 + 152);
   }
-  GameRoutine_177d0e0(*(_QWORD*)(v4 + 32),
+  game_telop_177d0e0(*(_QWORD*)(v4 + 32),
                       *(_QWORD*)(*(_QWORD*)(a1 + 8) + 392LL),
                       *(unsigned __int8*)(*(_QWORD*)(a1 + 8) + 498LL));
   v5 = *(_QWORD*)(a1 + 16);

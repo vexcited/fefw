@@ -12,7 +12,7 @@ __int64 ShowItemList_1a084d0_alt1(_QWORD,
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-__int64* GameRoutine_1a05f00(__int64* result, __int64*);
+__int64* GameHr_1a05f00(__int64* result, __int64*);
 extern __int64 (*GameData_212bab8[])();
 extern __int64 (*GameData_212bb38[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -626,7 +626,7 @@ _QWORD* game_menu_ShowItemList_CreateBindResult_lambda1_Clone(__int64 a1)
     v4[5] = v8;
     v4[6] = v9;
   }
-  GameRoutine_1a05f00(v4 + 7, (__int64*)(a1 + 56));
+  GameHr_1a05f00(v4 + 7, (__int64*)(a1 + 56));
   *((_BYTE*)v4 + 80) = *(_BYTE*)(a1 + 80);
   return v4;
 }
@@ -664,7 +664,7 @@ __int64* game_menu_ShowItemList_CreateBindResult_lambda1_CloneInto(__int64 a1,
     *(_QWORD*)(a2 + 48) = v8;
     *(_QWORD*)(a2 + 32) = v7;
   }
-  result = GameRoutine_1a05f00((__int64*)(a2 + 56), (__int64*)(a1 + 56));
+  result = GameHr_1a05f00((__int64*)(a2 + 56), (__int64*)(a1 + 56));
   *(_BYTE*)(a2 + 80) = *(_BYTE*)(a1 + 80);
   return result;
 }

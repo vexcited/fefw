@@ -14,12 +14,12 @@ __int64 UnitMakeZoomCamera_Destructor_alt1(__int64 a1) __asm__(
     "UnitMakeZoomCamera_Destructor");
 __int64 UnitMakeZoomCamera_DeletingDestructor_alt1(__int64 a1) __asm__(
     "UnitMakeZoomCamera_DeletingDestructor");
-__int64 GameRoutine_b3aee0(_QWORD);
+__int64 gfx_render_b3aee0(_QWORD);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern __int128 GameData_1a833b0;
 extern __int128 GameData_1a83920;
-float GameRoutine_618640(_QWORD, float, float, float, float);
+float task_618640(_QWORD, float, float, float, float);
 bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
@@ -246,7 +246,7 @@ bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2)
   v80 = v14;
   v16 = *(float*)&v15;
   v17 = *(float*)(*(_QWORD*)(a1 + 152) + 68LL);
-  v18 = GameRoutine_618640(5, v8, v7, v6, 0x1.4000000000000p+6f);
+  v18 = task_618640(5, v8, v7, v6, 0x1.4000000000000p+6f);
   v19 = (float)(v17 * 0x1.1df46a0000000p-6f) +
         (float)(roundf((float)(v17 * 0x1.1df46a0000000p-6f) *
                        0x1.45f3060000000p-3f) *
@@ -408,11 +408,11 @@ bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2)
                                       (float)(v50 * v50)) +
                               1.0f)) *
               v18);
-  v73 = GameRoutine_618640(5, v72, v13, *(float*)(a1 + 172),
+  v73 = task_618640(5, v72, v13, *(float*)(a1 + 172),
                            0x1.4000000000000p+6f);
-  v52 = GameRoutine_618640(5, v74, v75, *(float*)(a1 + 172),
+  v52 = task_618640(5, v74, v75, *(float*)(a1 + 172),
                            0x1.4000000000000p+6f);
-  v53 = GameRoutine_618640(5, v78, v76, *(float*)(a1 + 172),
+  v53 = task_618640(5, v78, v76, *(float*)(a1 + 172),
                            0x1.4000000000000p+6f);
   v54 = (float)((float)(v17 + v52) * 0x1.1df46a0000000p-6f) +
         (float)(roundf((float)((float)(v17 + v52) * 0x1.1df46a0000000p-6f) *
@@ -486,7 +486,7 @@ bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2)
                                       (float)(v59 * v59)) +
                               1.0f)) *
               v53);
-  v61 = GameRoutine_618640(5, v84, v83, *(float*)(a1 + 172),
+  v61 = task_618640(5, v84, v83, *(float*)(a1 + 172),
                            0x1.4000000000000p+6f);
   *(_QWORD*)&v62 = __PAIR64__(LODWORD(v73), LODWORD(v82));
   *((_QWORD*)&v62 + 1) = LODWORD(v81);
@@ -495,7 +495,7 @@ bool UnitMakeZoomCamera_1797ef0(__int64 a1, char a2)
   *((float*)&v63 + 1) = v73 + v61;
   *((_QWORD*)&v63 + 1) = v77;
   *(_OWORD*)(*(_QWORD*)(a1 + 152) + 16LL) = v63;
-  GameRoutine_b3aee0(*(_QWORD*)(a1 + 152));
+  gfx_render_b3aee0(*(_QWORD*)(a1 + 152));
   v64 = *(float*)(a1 + 172);
   if (v64 >= 0x1.4000000000000p+6f) {
     *(_DWORD*)(a1 + 172) = 0;

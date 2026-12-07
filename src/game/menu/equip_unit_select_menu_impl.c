@@ -6,13 +6,13 @@ __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(__int64);
 __int64 ControlCreator_13633c0(__int64);
 __int64 GameRoutine_1574c20(_QWORD);
-__int64 GameRoutine_1574d80(_QWORD, _QWORD);
-__int64 GameRoutine_1593d90(_QWORD, _QWORD);
-__int64 GameRoutine_16ce360(_QWORD, _QWORD, _QWORD);
+__int64 Util_1574d80(_QWORD, _QWORD);
+__int64 game_gameui_1593d90(_QWORD, _QWORD);
+__int64 game_menu_EquipUnitSelectMenu_UpdateEquipList(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16d09f0(_QWORD, _QWORD);
 __int64 GameRoutine_16d0b10(_QWORD, _QWORD);
 __int64 GameRoutine_820d50(_QWORD);
-__int64 GameRoutine_822320(_QWORD);
+__int64 GameHr_822320(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 PageTab_16e6880(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -51,9 +51,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_822320_alt1(unsigned __int8) __asm__("GameRoutine_822320");
+bool GameRoutine_822320_alt1(unsigned __int8) __asm__("GameHr_822320");
 void GameRoutine_16ce360_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_16ce360");
+                              char) __asm__("game_menu_EquipUnitSelectMenu_UpdateEquipList");
 void GameRoutine_16d0b10_alt1(__int64*, _DWORD*) __asm__("GameRoutine_16d0b10");
 __int64 EquipUnitSelectMenu_16cdee0(_QWORD* a1);
 
@@ -118,7 +118,7 @@ __int64 EquipUnitSelectMenu_15e82e0(__int64 a1)
       else {
         v11 = 0;
       }
-      return GameRoutine_1574d80(v4, v11);
+      return Util_1574d80(v4, v11);
     }
   }
   return result;
@@ -574,7 +574,7 @@ __int64 EquipUnitSelectMenu_16cdaa0(_QWORD* a1, _QWORD* a2)
           if (v23 != 0 && v24 != nullptr) {
             LayoutAccessor_155e830(v24, 0);
             if (a2[1] != *a2) {
-              GameRoutine_1593d90(v24, *a2);
+              game_gameui_1593d90(v24, *a2);
               GameRoutine_16d09f0(a1 + 170, *a2 + 20LL);
             }
           }
@@ -598,7 +598,7 @@ __int64 EquipUnitSelectMenu_16cdaa0(_QWORD* a1, _QWORD* a2)
             if (v26 != 0 && v27 != nullptr) {
               LayoutAccessor_155e830(v27, 0);
               if (0xCCCCCCCCCCCCCCCDLL * ((__int64)(a2[1] - *a2) >> 3) >= 2) {
-                GameRoutine_1593d90(v27, *a2 + 40LL);
+                game_gameui_1593d90(v27, *a2 + 40LL);
                 GameRoutine_16d09f0(a1 + 170, *a2 + 60LL);
               }
               goto LABEL_60;

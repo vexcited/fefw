@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_22587e8;
@@ -298,7 +298,7 @@ LABEL_12:
     LABEL_31:
       v16 = &ui_LayoutAccessor_empty_;
     }
-    result = GameRoutine_155e830(v16, 0);
+    result = LayoutAccessor_155e830(v16, 0);
   }
 
 LABEL_33:

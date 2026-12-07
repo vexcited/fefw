@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -70,7 +70,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
   if (v5 != 0) {
     v4 = v5;
   }
-  v6 = GameRoutine_16eb960(v4, &v27_.v27);
+  v6 = GameHr_16eb960(v4, &v27_.v27);
   v7 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       160, 16, 0);
@@ -87,7 +87,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
   *(_QWORD*)v8 = game_menu_anonymous_SystemMenuItem_Config_vtable;
   *(_QWORD*)(v8 + 8) = 0;
   *(_BYTE*)(v8 + 144) = v9;
-  GameRoutine_16e0c00(v6, v8);
+  BasicMenuCursor_16e0c00(v6, v8);
   v10 = fw_memory_HeapManager_Allocate(*v7, 144, 16, 0);
   *(_QWORD*)(v10 + 16) = 0;
   *(_QWORD*)(v10 + 24) = 0;
@@ -110,7 +110,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
   *(_BYTE*)(v10 + 82) = 1;
   *(_QWORD*)v10 = game_menu_anonymous_SystemMenuItem_MouseGuide_vtable;
   *(_QWORD*)(v10 + 8) = 0;
-  GameRoutine_16e0c00(v6, v10);
+  BasicMenuCursor_16e0c00(v6, v10);
   v11 = fw_memory_HeapManager_Allocate(*v7, 160, 16, 0);
   *(_BYTE*)(v11 + 80) = 1;
   *(_BYTE*)(v11 + 82) = 1;
@@ -158,7 +158,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
       v14 = !v17;
     LABEL_21:
       *(_BYTE*)(v12 + 81) = v14;
-      GameRoutine_16e0c00(v6, v12);
+      BasicMenuCursor_16e0c00(v6, v12);
       v18 = fw_memory_HeapManager_Allocate(*v7, 144, 16, 0);
       v19 = *(_QWORD*)(a1 + 8);
       v21 = v19 != 0 &&
@@ -211,7 +211,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
       LOBYTE(v21) = 1;
     LABEL_38:
       *(_BYTE*)(v18 + 81) = v21;
-      GameRoutine_16e0c00(v6, v18);
+      BasicMenuCursor_16e0c00(v6, v18);
       v22 = fw_memory_HeapManager_Allocate(*v7, 160, 16, 0);
       v23 = *(_QWORD*)(a1 + 8);
       v25 = v23 != 0 &&
@@ -231,7 +231,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
       *(_BYTE*)(v22 + 80) = 1;
       *(_BYTE*)(v22 + 82) = 1;
       *(_BYTE*)(v22 + 144) = 1;
-      GameRoutine_16e0c00(v6, v22);
+      BasicMenuCursor_16e0c00(v6, v22);
       v26 = fw_memory_HeapManager_Allocate(*v7, 144, 16, 0);
       *(_QWORD*)(v26 + 80) = 0;
       *(_QWORD*)(v26 + 88) = 0;
@@ -254,7 +254,7 @@ __int64 SystemMenuItem_System_Unknown25(__int64 a1)
       *(_WORD*)(v26 + 80) = 257;
       *(_QWORD*)v26 = game_menu_anonymous_SystemMenuItem_ExitTitle_vtable;
       *(_QWORD*)(v26 + 8) = 0;
-      GameRoutine_16e0c00(v6, v26);
+      BasicMenuCursor_16e0c00(v6, v26);
       return 10;
     default:
       break;

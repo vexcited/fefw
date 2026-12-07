@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_120dd60(_QWORD);
-__int64 GameRoutine_17b9400(_QWORD, _QWORD);
-__int64 GameRoutine_197f100(_QWORD, _QWORD);
+__int64 game_120dd60(_QWORD);
+__int64 GameHr_17b9400(_QWORD, _QWORD);
+__int64 GameHr_197f100(_QWORD, _QWORD);
 __int64 GameRoutine_654050(_QWORD, _QWORD);
-__int64 GameRoutine_70e760(_QWORD, _QWORD);
-__int64 GameRoutine_869d10(_QWORD);
-__int64 GameRoutine_8ab560(_QWORD);
+__int64 Dir_70e760(_QWORD, _QWORD);
+__int64 GameHr_869d10(_QWORD);
+__int64 GameHr_8ab560(_QWORD);
 __int64 MapSortieMenu_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcNextSeq_16b0ac0_alt1(_QWORD, _QWORD) __asm__("ProcNextSeq_16b0ac0");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -71,9 +71,9 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure3_Invoke(__int64 a1,
 __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure4_Invoke();
 _QWORD* GameRoutine_658c00(_QWORD* result);
 _QWORD* RouteMenuItem_166e450(__int64, char**, __int64, __int64, __int64);
-__int64 (***GameRoutine_1933ba0(__int64, signed int, __int64, __int64))();
-__int64 GameRoutine_145c3e0();
-__int64 GameRoutine_946c20(int);
+__int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(__int64, signed int, __int64, __int64))();
+__int64 GameHr_145c3e0();
+__int64 GameHr_946c20(int);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -236,7 +236,7 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_16b0100(void* a1)
   else {
     v2 = game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  GameRoutine_17b9400(v2, &v19_.v19);
+  GameHr_17b9400(v2, &v19_.v19);
   if (game_GameModeData_instance_ == 0) {
     goto LABEL_14;
   }
@@ -392,7 +392,7 @@ __int64 ProcNextSeq_16b0370(__int64 a1)
     v4[5] = -1;
     *v4 = (__int64)(v6 + 2);
     v4[1] = -1;
-    GameRoutine_145c3e0();
+    GameHr_145c3e0();
     v7 = *v5;
     *v2 = (__int64)v5;
     (*(void (**)(__int64*))(v7 + 16))(v5);
@@ -542,7 +542,7 @@ __int64 ProcNextSeq_16b0680(__int64 result, __int64 a2)
   if (GameData_226b868 == 1) {
     v2 = result;
     ProcNextSeq_16b0ac0_alt1(result, a2);
-    result = GameRoutine_197f100(v2, v2 + 236);
+    result = GameHr_197f100(v2, v2 + 236);
     game_script_hub_ui_g_talk_result = 2;
   }
   return result;
@@ -692,10 +692,10 @@ __int64 ProcNextSeq_16b0800(__int64 a1, __int64 a2, __int16* a3)
     else {
       v11 = game_gmap_GmapClock_kDefaultTime_ptr;
     }
-    result = GameRoutine_70e760(v11, a3);
+    result = Dir_70e760(v11, a3);
   }
   else {
-    result = GameRoutine_869d10(v7);
+    result = GameHr_869d10(v7);
     if (game_gmap_GmapClock_instance_ != 0) {
       a3 = (__int16*)(game_gmap_GmapClock_instance_ + 20);
     }
@@ -740,10 +740,10 @@ __int64 ProcNextSeq_16b0ac0(__int64 a1)
         (a1 = game_GameVariableTable_Find(
              *(_QWORD*)(game_GameModeData_instance_ + 48), &v3)) == 0 ||
         *(_DWORD*)(a1 + 32) == 0) {
-      a1 = GameRoutine_8ab560(4);
+      a1 = GameHr_8ab560(4);
     }
   }
-  GameRoutine_120dd60(a1);
+  game_120dd60(a1);
   return game_gmap_SpotMgr_OnProgressCycle(*(unsigned int*)(v1 + 232));
 }
 
@@ -918,7 +918,7 @@ game_menu_anonymous_ProcNextSeq_CheckFree_closure0_Invoke_16b14d0(__int64 a1,
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *a2;
-  v4 = GameRoutine_946c20(*(_DWORD*)(v2 + 232));
+  v4 = GameHr_946c20(*(_DWORD*)(v2 + 232));
   if (*(_DWORD*)(v2 + 232) == v4) {
     ProcNextSeq_16b0ac0(v2);
     game_script_hub_ui_g_talk_result = 1;
@@ -930,7 +930,7 @@ game_menu_anonymous_ProcNextSeq_CheckFree_closure0_Invoke_16b14d0(__int64 a1,
   v12_.v12[0] = GameData_208ad80;
   v12_.v12[1] = v2;
   v12_.v13 = v12_.v12;
-  GameRoutine_1933ba0(v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
+  game_facility_IndividualMenu_CreateFirstReminderDialog(v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
   }
@@ -1002,7 +1002,7 @@ game_menu_anonymous_ProcNextSeq_CheckFree_closure_Invoke_16b19c0(__int64 a1,
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *a2;
-  v4 = GameRoutine_946c20(*(_DWORD*)(v2 + 232));
+  v4 = GameHr_946c20(*(_DWORD*)(v2 + 232));
   if (*(_DWORD*)(v2 + 232) == v4) {
     ProcNextSeq_16b0ac0(v2);
     game_script_hub_ui_g_talk_result = 1;
@@ -1014,7 +1014,7 @@ game_menu_anonymous_ProcNextSeq_CheckFree_closure_Invoke_16b19c0(__int64 a1,
   v12_.v12[0] = GameData_208ad80;
   v12_.v12[1] = v2;
   v12_.v13 = v12_.v12;
-  GameRoutine_1933ba0(v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
+  game_facility_IndividualMenu_CreateFirstReminderDialog(v7, v6, (__int64)v12_.v12, (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
   }

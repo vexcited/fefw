@@ -4,12 +4,12 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_159d0c0(__int64 result, char, char);
+__int64 GameHr_159d0c0(__int64 result, char, char);
 __int64 LayoutAccessor_1562680(__int64 result, const char*, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-bool GameRoutine_90c9e0(__int64);
+bool GameHr_90c9e0(__int64);
 extern __int64 ui_LayoutAccessor_empty_;
 unsigned __int8 game_menu_anonymous_1464830(__int64 result);
 
@@ -64,14 +64,14 @@ unsigned __int8 game_menu_anonymous_1464830(__int64 result)
     v4 = &ui_LayoutAccessor_empty_;
   }
 LABEL_7:
-  if (GameRoutine_90c9e0(v1[12])) {
+  if (GameHr_90c9e0(v1[12])) {
     v5 = "FixedDefault";
   }
   else {
     v5 = "Decide";
   }
   LayoutAccessor_1562680((__int64)v4, v5, 0x1.0000000000000p+0f);
-  result = ((__int64 (*)(__int64))GameRoutine_90c9e0)(v1[12]);
+  result = ((__int64 (*)(__int64))GameHr_90c9e0)(v1[12]);
   if ((result & 1) != 0) {
     v6 = v1[7];
     if (v6 == 0) {
@@ -125,7 +125,7 @@ LABEL_7:
         }
         (void)*(volatile __int64*)(*(_QWORD*)(v13 + 8) + 8);
       WK_SKIP:
-        result = GameRoutine_159d0c0(
+        result = GameHr_159d0c0(
             *(_QWORD*)(*(_QWORD*)(v13 + 16) + 24LL) + 32LL, 0, 1);
       }
       else if (v12 == 0) {

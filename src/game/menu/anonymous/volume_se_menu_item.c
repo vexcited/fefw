@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1572370(_QWORD, _QWORD);
-__int64 GameRoutine_1673c10(__int64*, char);
+__int64 ui_1572370(_QWORD, _QWORD);
+__int64 game_menu_anonymous_1673c10(__int64*, char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 VolumeSeMenuItem_OnDeselect(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_181b920(_QWORD, _QWORD);
+__int64 GameHr_181b920(_QWORD, _QWORD);
 __int64 game_sound_PlayGaugeLeftSe(void);
 __int64 game_sound_PlayGaugeRightSe(void);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -82,7 +82,7 @@ __int64 VolumeSeMenuItem_OnDeselect(__int64 a1)
     if (v9 != 0) {
       v10 = v9;
       if (v7 != 0) {
-        GameRoutine_1572370(v7, 0);
+        ui_1572370(v7, 0);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -92,7 +92,7 @@ __int64 VolumeSeMenuItem_OnDeselect(__int64 a1)
     }
     std___1___shared_weak_count___release_weak(v6);
   }
-  return GameRoutine_1673c10((__int64*)a1, 0);
+  return game_menu_anonymous_1673c10((__int64*)a1, 0);
 }
 
 __int64 VolumeSeMenuItem_PlayCursorSe(__int64 a1)
@@ -115,7 +115,7 @@ __int64 VolumeSeMenuItem_PlayCursorSe(__int64 a1)
   snd_stop_ffbe0("SE_SYS_VolCheck_SE", v6);
   snd_Fade_Destroy_Fade(v6);
   v2 = *(unsigned int*)(a1 + 140);
-  if ((_DWORD)v2 != 0 && (int)(result = GameRoutine_181b920(v2, 0)) > 0) {
+  if ((_DWORD)v2 != 0 && (int)(result = GameHr_181b920(v2, 0)) > 0) {
     v4 = 1;
   }
   else {
@@ -150,7 +150,7 @@ __int64 VolumeSeMenuItem_PlayPageSe(__int64 a1)
   snd_Fade_Destroy_Fade(v5);
   result = *(unsigned int*)(a1 + 140);
   if ((_DWORD)result != 0 &&
-      (int)(result = GameRoutine_181b920(result, 0)) >= 10) {
+      (int)(result = GameHr_181b920(result, 0)) >= 10) {
     snd_Fade_Fade_10c830(v5, 0.0f);
     snd_play_ff2d0((void*)(&v4_.v4), "SE_SYS_VolCheck_SE", "SE_SYS_VolCheck_SE",
                    v5, 0, 65537, 0, 0.0f, 1.0f);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157b780(_QWORD, _QWORD);
+__int64 game_gameui_157b780(_QWORD, _QWORD);
 __int64 game_menu_EquipUnitSelectMenu_UpdateEquipList_lambda1_Invoke(__int64 a1,
                                                                      int* a2);
 __attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, __int64*,
@@ -24,8 +24,8 @@ __int64 EquipUnitSelectMenu_16cd870(__int64* a1);
 _QWORD*
 game_menu_EquipUnitSelectMenu_UpdateEquipList_lambda0_Invoke(_QWORD* result,
                                                              int* a2);
-_DWORD* GameRoutine_932460(unsigned __int8*, __int64*);
-_QWORD* GameRoutine_6d7e80(__int64, __int64, __int64);
+_DWORD* GameHr_932460(unsigned __int8*, __int64*);
+_QWORD* GameHr_6d7e80(__int64, __int64, __int64);
 _QWORD* Util_1575c70(__int64, __int64, int, const char*, char, __int64);
 __attribute__((swiftcall)) void
 GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*,
@@ -40,14 +40,14 @@ __int64 AsyncLoadThumbImage_189a3a0(_QWORD*, __int64);
 __int64 Element_18863e0(__int64, const char**, char);
 __int64 ExpTableFile_7d67c0(int);
 __int64 GameHr_157b5c0(__int64 result, unsigned __int16*);
-__int64 GameRoutine_15748c0(__int64, unsigned __int16*, char);
-__int64 GameRoutine_1583710(__int64*, __int64, __int64);
-__int64 GameRoutine_15de930(__int64 result);
-__int64 GameRoutine_15dedb0(int*, unsigned __int8*, __int64);
+__int64 GameHr_15748c0(__int64, unsigned __int16*, char);
+__int64 GameHr_1583710(__int64*, __int64, __int64);
+__int64 GameHr_15de930(__int64 result);
+__int64 GameHr_15dedb0(int*, unsigned __int8*, __int64);
 __int64 GameRoutine_1627860(__int64 result);
 __int64 GameRoutine_16ccdc0(__int64 result);
-__int64 GameRoutine_932160(__int64, __int64);
-__int64 GameRoutine_932360(unsigned __int8*, __int64*);
+__int64 GameHr_932160(__int64, __int64);
+__int64 GameHr_932360(unsigned __int8*, __int64*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155ea30(__int64*);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
@@ -62,7 +62,7 @@ __int64 game_gameui_control_1898940(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-bool GameRoutine_15dee60(_DWORD*, __int64);
+bool GameHr_15dee60(_DWORD*, __int64);
 char* GameHr_6ed030(__int64);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 extern _UNKNOWN* GameData_212c8a8;
@@ -82,15 +82,15 @@ extern char* GameData_2096d18[];
 unsigned __int8* Unit_931120(unsigned __int8*);
 void AsyncLoadThumbImage_1899ba0(__int64);
 void GameHr_157e0f0(__int64, const char*, const char*);
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_157e060(__int64*, const char*, const char*);
+void game_156c5d0(__int64, __int64, char);
+void GameHr_157e060(__int64*, const char*, const char*);
 void Util_157f4e0(__int64*, __int64, __int64);
 void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
                                                    char a3);
 __attribute__((swiftcall)) void GameRoutine_15d4100_alt2(PSEUDO_X8, __int64*,
                                                          _QWORD*);
 __int64 ui_LayoutAccessor_SetPaneVisible_alt2(__int64 result, __int64, char);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 
 __int64 EquipUnitSelectMenu_16cd870(__int64* a1)
 {
@@ -486,11 +486,11 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
             if (v24 != 0) {
               atomic_fetch_add_explicit((atomic_ullong* volatile)(v24 + 16), 1u,
                                         memory_order_relaxed);
-              GameRoutine_157e060(v195, "MID_DeployMenu_Legion", nullptr);
+              GameHr_157e060(v195, "MID_DeployMenu_Legion", nullptr);
               std___1___shared_weak_count___release_weak(v24);
             }
             else {
-              GameRoutine_157e060(v195, "MID_DeployMenu_Legion", nullptr);
+              GameHr_157e060(v195, "MID_DeployMenu_Legion", nullptr);
             }
             LayoutAccessor_1562cf0((__int64)v25, "UnitInfoDetail_Short");
           }
@@ -540,7 +540,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
           v144 = v215[0];
           if (*(_BYTE*)(v215[0] + 1944) != 0) {
             v208 = 0;
-            GameRoutine_15dee60(&v208, v215[0]);
+            GameHr_15dee60(&v208, v215[0]);
             v205 = "L_Legion_Name";
             v206 = 13;
             GameRoutine_15d4100_alt2((void*)(&v200_.v200), v6, &v205);
@@ -933,7 +933,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
           v109 = Unit_931120((unsigned __int8*)v78);
           v110 = *((_QWORD*)v108 + 129);
           if (v110 != 0) {
-            GameRoutine_156c5d0(v110, (__int64)v109, 0);
+            game_156c5d0(v110, (__int64)v109, 0);
           }
           v111 = v209_.v209;
           v112 = *((_QWORD*)v209_.v209 + 129);
@@ -953,7 +953,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
             (__int64)v6, (__int64)"L_AnimalName/L_AnimalLv", 1);
         LayoutAccessor_1560070((void*)(&v196_.v196), v6,
                                "L_AnimalName/L_AnimalLv");
-        GameRoutine_1583710(&v196_.v196, (__int64)v78, v215[0]);
+        GameHr_1583710(&v196_.v196, (__int64)v78, v215[0]);
         if (v196_.v197 != 0) {
           std___1___shared_weak_count___release_weak(v196_.v197);
         }
@@ -962,7 +962,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
         if (v215[0] != 0) {
           v200_.v200 = *(_QWORD*)(v215[0] + 392);
         }
-        v113 = GameRoutine_932160((__int64)v78, (__int64)&v200_.v200);
+        v113 = GameHr_932160((__int64)v78, (__int64)&v200_.v200);
         v114 = (unsigned __int64)(GameData_21d9990 - GameData_21d9988) >> 2;
         if ((int)v114 >= 5) {
           LODWORD(v114) = 5;
@@ -994,7 +994,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
         }
         if (v209_.v209 != nullptr) {
           v208 = 0;
-          v118 = GameRoutine_15dedb0(&v208, (unsigned __int8*)v78, v215[0]);
+          v118 = GameHr_15dedb0(&v208, (unsigned __int8*)v78, v215[0]);
           v119 = v208;
           if ((v208 & 0xFFF) != 0) {
             MenuItemSkill_1899480((__int64)v209_.v209, 1u, (v118 & 1) == 0, 0);
@@ -1098,7 +1098,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
             v174 = v175;
             v176 = *(_QWORD**)(*(_QWORD*)(v77 + 136) + v173);
             v209_.v209 = (char*)v175;
-            v209_.v210 = GameRoutine_1a09c70(v175);
+            v209_.v210 = strlen_plt(v175);
             GameRoutine_15d4100_alt2((void*)(&v200_.v200), v6, &v209_.v209);
             if (v200_.v201 != 0) {
               v177 = std___1___shared_weak_count_lock(v200_.v201);
@@ -1116,7 +1116,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
                   v179 = GameHr_6ed030((__int64)v176);
                   v180 = *((_QWORD*)v178 + 129);
                   if (v180 != 0) {
-                    GameRoutine_156c5d0(v180, (__int64)v179, 0);
+                    game_156c5d0(v180, (__int64)v179, 0);
                     v181 = *((_QWORD*)v178 + 129);
                     if (v181 != 0) {
                       *(_BYTE*)(v181 + 88) |= 1u;
@@ -1297,7 +1297,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
         v85 = (const char*)(GameData_212d890[0] + 2);
         while (1) {
           v209_.v209 = game_util_Format("L_Skill%02d", v84);
-          v209_.v210 = GameRoutine_1a09c70(v209_.v209);
+          v209_.v210 = strlen_plt(v209_.v209);
           GameRoutine_15d4100_alt2((void*)(&v200_.v200), v6, &v209_.v209);
           if (v200_.v201 != 0) {
             v86 = std___1___shared_weak_count_lock(v200_.v201);
@@ -1356,7 +1356,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
         v91 = v81 + 1;
         while (1) {
           v209_.v209 = game_util_Format("L_Skill%02d", v89);
-          v209_.v210 = GameRoutine_1a09c70(v209_.v209);
+          v209_.v210 = strlen_plt(v209_.v209);
           GameRoutine_15d4100_alt2((void*)(&v200_.v200), v6, &v209_.v209);
           if (v200_.v201 != 0) {
             v92 = std___1___shared_weak_count_lock(v200_.v201);
@@ -1515,17 +1515,17 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
               if (v215[0] != 0 && *(_BYTE*)(v215[0] + 1880) != 0) {
                 v200_.v200 = *(_QWORD*)(v215[0] + 392);
                 v200_.v201 = v215[0];
-                v56 = *(_DWORD*)GameRoutine_932360(
+                v56 = *(_DWORD*)GameHr_932360(
                     (unsigned __int8*)(v215[0] + 1880), &v200_.v200);
                 v57 = v56 & 0xFFF;
                 if ((v56 & 0xFFF) != 0 ||
                     (v200_.v200 = *(_QWORD*)(v54 + 392), v200_.v201 = v54,
-                     ((v56 = *GameRoutine_932460((unsigned __int8*)(v54 + 1880),
+                     ((v56 = *GameHr_932460((unsigned __int8*)(v54 + 1880),
                                                  &v200_.v200)) &
                       0xFFF) != 0)) {
                   v58 = v208++;
                   v205 = game_util_Format("L_Skill%02d", v58);
-                  v206 = GameRoutine_1a09c70(v205);
+                  v206 = strlen_plt(v205);
                   GameRoutine_15d4100_alt2((void*)(&v200_.v200), v6, &v205);
                   if (v200_.v201 != 0) {
                     v59 = std___1___shared_weak_count_lock(v200_.v201);
@@ -1574,7 +1574,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
               v62[1] = (char*)&v207 + 4;
               v62[2] = &v207;
               v62[3] = v7;
-              GameRoutine_6d7e80(v54, v53, (__int64)&v200_.v200);
+              GameHr_6d7e80(v54, v53, (__int64)&v200_.v200);
               if ((__int64*)v200_.v204 == &v200_.v200) {
                 v52 = 32;
               }
@@ -1600,7 +1600,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
             LABEL_146:
               while (2) {
                 v205 = game_util_Format("L_Skill%02d", v49);
-                v206 = GameRoutine_1a09c70(v205);
+                v206 = strlen_plt(v205);
                 GameRoutine_15d4100_alt2((void*)(&v200_.v200), v6, &v205);
                 if (v200_.v201 != 0) {
                   v68 = std___1___shared_weak_count_lock(v200_.v201);
@@ -1794,7 +1794,7 @@ void game_menu_EquipUnitSelectMenu_UpdateEquipList(__int64 a1, __int64 a2,
   v200_.v201 = -1;
   v200_.v202 = -1;
   v200_.v200 = -1;
-  GameRoutine_15de930(v215[0]);
+  GameHr_15de930(v215[0]);
   v10 = v215[0];
   if ((a3 & 1) == 0) {
     v36 = (unsigned __int16*)(v215[0] + 884);
@@ -1895,7 +1895,7 @@ LABEL_12:
       }
       else {
         v18 = v11 + 8 * v17;
-        v19 = GameRoutine_15748c0(v215[0], (unsigned __int16*)(v18 + 48), 1) &
+        v19 = GameHr_15748c0(v215[0], (unsigned __int16*)(v18 + 48), 1) &
               0x100000000LL;
         v20 = HIDWORD(v19);
         if (v19 != 0) {
@@ -2034,7 +2034,7 @@ __int64 game_menu_EquipUnitSelectMenu_UpdateEquipList_lambda1_Invoke(__int64 a1,
 
   v2 = **(_QWORD**)(a1 + 8);
   v4 = *a2;
-  return GameRoutine_157b780(v2, &v4) & 1;
+  return game_gameui_157b780(v2, &v4) & 1;
 }
 
 #pragma GCC visibility pop

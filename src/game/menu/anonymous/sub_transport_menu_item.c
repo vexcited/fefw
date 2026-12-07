@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Register(void);
 extern _UNKNOWN* GameData_21319e0;
@@ -94,7 +94,7 @@ __int64 SubTransportMenuItem_Unknown25(__int64 a1)
   *(_QWORD*)v6 = v9 + 2;
   *(_QWORD*)(v6 + 380) = 0;
   *(_WORD*)(v6 + 388) = 257;
-  GameRoutine_657850(v6, GameData_21319e0, "TransporterMenu", 1, v5);
+  ProcInst_657850(v6, GameData_21319e0, "TransporterMenu", 1, v5);
   return 9;
 }
 

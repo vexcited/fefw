@@ -6,10 +6,10 @@ __attribute__((swiftcall)) void GameRoutine_1572980(PSEUDO_X8, _QWORD, _QWORD);
 __int64 AsyncLoadThumbImage_18ba690(_QWORD, _QWORD);
 __int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_136afb0(_QWORD, _QWORD, const char*);
-__int64 GameRoutine_158a7c0(_QWORD);
-__int64 GameRoutine_16cd870(void);
-__int64 GameRoutine_16cdee0(_QWORD);
-__int64 GameRoutine_974b60(_QWORD);
+__int64 GameHr_158a7c0(_QWORD);
+__int64 EquipUnitSelectMenu_16cd870(void);
+__int64 EquipUnitSelectMenu_16cdee0(_QWORD);
+__int64 GameHr_974b60(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -26,7 +26,7 @@ __int64 ProcRouteMenu_Unknown88(_QWORD* a1);
 __attribute__((swiftcall)) void
 GameRoutine_1572980_alt1(PSEUDO_X8, __int64*,
                          __int64*) __asm__("GameRoutine_1572980");
-__int64 GameRoutine_16cd870_alt1(_DWORD*) __asm__("GameRoutine_16cd870");
+__int64 GameRoutine_16cd870_alt1(_DWORD*) __asm__("EquipUnitSelectMenu_16cd870");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Manager_136afb0(__int64, unsigned int, _BYTE*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -36,7 +36,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
-bool GameRoutine_974b60_alt1(__int64**) __asm__("GameRoutine_974b60");
+bool GameRoutine_974b60_alt1(__int64**) __asm__("GameHr_974b60");
 void AsyncLoadThumbImage_18ba690_alt1(__int64, __int64) __asm__(
     "AsyncLoadThumbImage_18ba690");
 __int64 ProcRouteMenu_Unknown84(_DWORD* a1);
@@ -133,7 +133,7 @@ __int64 ProcRouteMenu_Unknown88(_QWORD* a1)
     __int64 v12;
   } v11_;
 
-  GameRoutine_16cdee0(a1);
+  EquipUnitSelectMenu_16cdee0(a1);
   result = a1[42];
   if (result == 0) {
     return result;
@@ -142,7 +142,7 @@ __int64 ProcRouteMenu_Unknown88(_QWORD* a1)
   if (result == 0) {
     return result;
   }
-  result = GameRoutine_158a7c0(*(unsigned __int8*)(result + 96));
+  result = GameHr_158a7c0(*(unsigned __int8*)(result + 96));
   if (result == 0) {
     return result;
   }

@@ -11,7 +11,7 @@ __int64 SkillPoolMenu_Unknown139(__int64 a1);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_15df0e0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
-bool GameRoutine_157b780(_BOOL8 result, _DWORD*);
+bool game_gameui_157b780(_BOOL8 result, _DWORD*);
 extern __int64 (*game_menu_anonymous_EquipMenuItem_SkillPool_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 bool game_menu_anonymous_SkillPoolMenu_AddItemList_closure_Invoke_15bc6a0(
@@ -24,7 +24,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void
 game_gameui_Util_CollectArtsInfoList(PSEUDO_X8, __int64 result, __int64,
                                      __int64, char);
-__int64 GameRoutine_157e0f0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_157e0f0(_QWORD, _QWORD, _QWORD);
 __int64 game_15df0e0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -80,7 +80,7 @@ __int64 SkillPoolMenu_Unknown84(__int64 a1)
         else {
           v6 = nullptr;
         }
-        GameRoutine_157e0f0(v7_.v7, "MID_Sys_Acquired", v6);
+        GameHr_157e0f0(v7_.v7, "MID_Sys_Acquired", v6);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -328,7 +328,7 @@ bool game_menu_anonymous_SkillPoolMenu_AddItemList_closure_Invoke_15bc6a0(
 
   v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 1072LL);
   v4 = *a2;
-  return GameRoutine_157b780(v2, &v4);
+  return game_gameui_157b780(v2, &v4);
 }
 
 __int64

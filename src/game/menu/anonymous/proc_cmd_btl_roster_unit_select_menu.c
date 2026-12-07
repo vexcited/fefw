@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_975940(_QWORD);
+__int64 GameHr_975940(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -109,7 +109,7 @@ __int64 ProcCmdBtlRosterUnitSelectMenu_Unknown128(__int64 a1)
       if (v10 != 0) {
         result = *(_QWORD*)(v10 + 288);
         if (result != 0) {
-          result = GameRoutine_975940(result);
+          result = GameHr_975940(result);
           if (result != 0) {
             v11 = fw_memory_HeapManager_Allocate(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 104, 16, 0);

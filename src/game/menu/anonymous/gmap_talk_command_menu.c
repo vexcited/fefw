@@ -7,10 +7,10 @@ struct PseudoSret {
 };
 __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_9067c0(_QWORD, _QWORD);
-__int64 GameRoutine_94c420(_QWORD);
-__int64 GameRoutine_cb2640(_QWORD);
-__int64 GameRoutine_d691e0(_QWORD, _QWORD);
+__int64 GameSituation_9067c0(_QWORD, _QWORD);
+__int64 GameHr_94c420(_QWORD);
+__int64 util_cb2640(_QWORD);
+__int64 GameHr_d691e0(_QWORD, _QWORD);
 __int64 GameSubquestData_125bbc0(_QWORD);
 __int64 TransporterConst_89cc80(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -96,7 +96,7 @@ __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
-void GameRoutine_cb2640_alt1(__int64**) __asm__("GameRoutine_cb2640");
+void GameRoutine_cb2640_alt1(__int64**) __asm__("util_cb2640");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -279,7 +279,7 @@ __int64 GmapTalkCommandMenu_e94ee0(_QWORD* a1, __int64* a2)
     a1[11] = v15;
     a1[12] = v15 + v14;
     do {
-      v11 = GameRoutine_d691e0(v15, v12);
+      v11 = GameHr_d691e0(v15, v12);
       v12 += 176;
       v15 += 176;
     } while (v12 != v13);
@@ -630,7 +630,7 @@ __int64 GmapTalkCommandMenu_e95a40(__int64 a1)
   v1 = *(_QWORD*)(a1 + 152);
   v3[0] = 0;
   v3[1] = v1;
-  return GameRoutine_9067c0(game_GameModeData_instance_ + 136, v3) & 1;
+  return GameSituation_9067c0(game_GameModeData_instance_ + 136, v3) & 1;
 }
 
 __int64 GmapTalkCommandMenu_e95b70(__int64 a1)
@@ -647,7 +647,7 @@ __int64 GmapTalkCommandMenu_e95b70(__int64 a1)
 
 bool GmapTalkCommandMenu_e95cc0(__int64 a1)
 {
-  return (unsigned int)GameRoutine_94c420(*(_QWORD*)(a1 + 152)) < 0x400000;
+  return (unsigned int)GameHr_94c420(*(_QWORD*)(a1 + 152)) < 0x400000;
 }
 
 __int64 GmapTalkCommandMenu_e95cf0(__int64 a1)
@@ -667,7 +667,7 @@ __int64 GmapTalkCommandMenu_e95cf0(__int64 a1)
 
 bool GmapTalkCommandMenu_e95d60(__int64 a1)
 {
-  return (unsigned int)GameRoutine_94c420(*(_QWORD*)(a1 + 152)) == 0;
+  return (unsigned int)GameHr_94c420(*(_QWORD*)(a1 + 152)) == 0;
 }
 
 __int64 GmapTalkCommandMenu_e95e90()

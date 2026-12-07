@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_17ab020(__int64, int*, __int64);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 game_singleton_17ab020(__int64, int*, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
@@ -348,7 +348,7 @@ __int64 CmdBtlInventoryUnitTroopListMenu_Unknown128(__int64 a1)
       *(_QWORD*)(v10 + 8) = 0;
       *(_WORD*)(v10 + 80) = 257;
       *(_BYTE*)(v10 + 101) = v14;
-      result = GameRoutine_16e0c00(a1, v10);
+      result = BasicMenuCursor_16e0c00(a1, v10);
       if (v6 == 0) {
         break;
       }
@@ -393,7 +393,7 @@ __int64 CmdBtlInventoryUnitTroopListMenu_Unknown167(__int64 a1, __int64 a2)
   if (v2 == 0) {
     v2 = a1;
   }
-  return GameRoutine_17ab020(*(_QWORD*)(v2 + 32), (int*)(a1 + 1192), a2);
+  return game_singleton_17ab020(*(_QWORD*)(v2 + 32), (int*)(a1 + 1192), a2);
 }
 
 bool game_menu_anonymous_CmdBtlInventoryUnitTroopListMenu_Create_closure_Invoke(

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_159d0c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_159d0c0(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
@@ -25,7 +25,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 const char* GameRoutine_159d0c0_alt1(const char* result, char,
-                                     char) __asm__("GameRoutine_159d0c0");
+                                     char) __asm__("GameHr_159d0c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");

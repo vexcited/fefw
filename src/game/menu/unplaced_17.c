@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_8c9820(__int64, __int64, unsigned __int8);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_8c7aa0(__int64);
-__int64 GameRoutine_9e60d0(unsigned int*);
+__int64* GameHr_8c9820(__int64, __int64, unsigned __int8);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_8c7aa0(__int64);
+__int64 GameHr_9e60d0(unsigned int*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_anonymous_RuntimeTalk_GetCondition(__int64);
@@ -61,18 +61,18 @@ void game_menu_184d360(__int64* a1, __int64* a2)
     v6 = v2 == 0 | v3 == 0;
     v7 = !v6;
     if (!v6) {
-      g_.v28 = GameRoutine_8c9820(v2, v3, 0);
-      g_.v29 = GameRoutine_8c9820(v2, v3, 1u);
-      g_.v30 = GameRoutine_8c9820(v2, v3, 2u);
-      g_.v31 = GameRoutine_8c9820(v2, v3, 3u);
-      g_.v32 = GameRoutine_8c9820(v2, v3, 4u);
+      g_.v28 = GameHr_8c9820(v2, v3, 0);
+      g_.v29 = GameHr_8c9820(v2, v3, 1u);
+      g_.v30 = GameHr_8c9820(v2, v3, 2u);
+      g_.v31 = GameHr_8c9820(v2, v3, 3u);
+      g_.v32 = GameHr_8c9820(v2, v3, 4u);
     }
     v8 = 2;
     do {
       if (v7 != 0) {
         v11 = g_.v27[v8];
         if (v11 != 0) {
-          v12 = GameRoutine_8c7aa0(g_.v27[v8]);
+          v12 = GameHr_8c7aa0(g_.v27[v8]);
           if (v12 != 0) {
             v13 = v12;
             if ((game_GameModeData_instance_ == 0 ||
@@ -80,7 +80,7 @@ void game_menu_184d360(__int64* a1, __int64* a2)
                       *(_QWORD**)(game_GameModeData_instance_ + 48),
                       (unsigned __int64*)(*(_QWORD*)(v11 + 24) + 40LL))) == 0 ||
                  *(_DWORD*)(v14 + 32) == 0) &&
-                (GameRoutine_9e60d0(*(unsigned int**)(v11 + 24)) & 1) != 0 &&
+                (GameHr_9e60d0(*(unsigned int**)(v11 + 24)) & 1) != 0 &&
                 ((unsigned __int16)game_anonymous_RuntimeTalk_GetCondition(
                      v11) == 0 ||
                  (unsigned int)game_anonymous_RuntimeTalk_GetCondition(v11) ==
@@ -123,7 +123,7 @@ void game_menu_184d360(__int64* a1, __int64* a2)
                 v25 = v23 + v19 - 8 * (v19 >> 3);
                 *(_QWORD*)(v23 + v19) = v13;
                 v9 = v23 + v19 + 8;
-                GameRoutine_1a0b950(v25, v17, v19);
+                memcpy_plt(v25, v17, v19);
                 a2 = v18;
                 *v18 = v25;
                 v18[1] = v9;

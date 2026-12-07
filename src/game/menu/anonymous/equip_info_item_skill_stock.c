@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_gameui_control_18a7ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -34,7 +34,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __attribute__((swiftcall)) void
 EquipInfoItem_SkillStock_16cce20(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
                                  _QWORD* a3, _QWORD* a4, __n128 result);
-_QWORD* GameRoutine_189afa0(__int64, int, int);
+_QWORD* MenuItemSkill_189afa0(__int64, int, int);
 __int64 EquipInfoItem_Unknown17(_QWORD*);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -79,7 +79,7 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt2();
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
 __int64 std___1___shared_weak_count_lock_alt2(__int64);
 int __cxa_guard_acquire_alt2(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void __cxa_guard_release_alt2(__int64);
 
 __int64 EquipInfoItem_SkillStock_Unknown16(__int64 a1)
@@ -158,7 +158,7 @@ __int64 EquipInfoItem_SkillStock_Unknown16(__int64 a1)
   v53_.v54[1] = 21;
   v3 = game_util_Format("StockSkill%02d", v1);
   v53_.v53[0] = v3;
-  v53_.v53[1] = GameRoutine_1a09c70(v3);
+  v53_.v53[1] = strlen_plt(v3);
   v4 = *(_QWORD*)(a1 + 56);
   if (v4 == 0) {
     goto LABEL_5;
@@ -492,7 +492,7 @@ __int64* EquipInfoItem_SkillStock_Unknown17(__int64 a1)
   v7 = (__int64)v10_.v10;
   if (v10_.v10 != nullptr) {
     *((_BYTE*)v10_.v10 + 1072) = 0;
-    GameRoutine_189afa0(v7, *(_DWORD*)(a1 + 128), *(_DWORD*)(a1 + 132));
+    MenuItemSkill_189afa0(v7, *(_DWORD*)(a1 + 128), *(_DWORD*)(a1 + 132));
     v8 = *(_DWORD*)(a1 + 136);
     if ((*(_BYTE*)(v7 + 1080) & 1) == 0) {
       *(_BYTE*)(v7 + 1080) = 1;
@@ -532,7 +532,7 @@ __int64 EquipInfoItem_SkillStock_Unknown70(__int64 a1, __int64* a2)
       v5 = result;
       result = *a2;
       if (*a2 != 0) {
-        result = GameRoutine_18a7ae0(result, a1 + 136, *(_QWORD*)(a1 + 96), 0,
+        result = game_gameui_control_18a7ae0(result, a1 + 136, *(_QWORD*)(a1 + 96), 0,
                                      0, 0, 0);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),

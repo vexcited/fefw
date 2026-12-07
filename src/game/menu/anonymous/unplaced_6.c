@@ -36,7 +36,7 @@ extern int GameData_222e468;
 
 extern int game_script_hub_talk_g_choice_menu_result;
 
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 
 void game_menu_1a06840(__int64, __int64, int, int);
 
@@ -84,7 +84,7 @@ void game_menu_anonymous_fe0d20(__int64 a1)
     strcpy(v3, "MID_LGV_Scout_Negotiation_SP_No_Tia_m02");
     if (GameData_21ec7b8 == 0) {
       v4 = fw_memory_HeapManager_Allocate(*v2, 1376, 16, 0);
-      GameRoutine_1130770(v4, v3, nullptr);
+      GameHr_1130770(v4, v3, nullptr);
       v5 = *(_QWORD*)(a1 + 40);
       if (v5 != 0) {
         *(_QWORD*)(v5 + 48) = v4;
@@ -146,7 +146,7 @@ void game_menu_anonymous_fe0d20(__int64 a1)
       strcpy(v23, "MID_LGV_Scout_Negotiation_SP_Reason_Tia_m02");
       if (GameData_21ec7b8 == 0) {
         v24 = fw_memory_HeapManager_Allocate(*v22, 1376, 16, 0);
-        GameRoutine_1130770(v24, v23, nullptr);
+        GameHr_1130770(v24, v23, nullptr);
         v25 = *(_QWORD*)(a1 + 40);
         if (v25 != 0) {
           *(_QWORD*)(v25 + 48) = v24;
@@ -206,7 +206,7 @@ void game_menu_anonymous_fe0d20(__int64 a1)
   strcpy(v15, "MID_LGV_Scout_Negotiation_SP_NoMoney_Tia_m01");
   if (GameData_21ec7b8 == 0) {
     v16 = fw_memory_HeapManager_Allocate(*v14, 1376, 16, 0);
-    GameRoutine_1130770(v16, v15, nullptr);
+    GameHr_1130770(v16, v15, nullptr);
     v17 = *(_QWORD*)(a1 + 40);
     if (v17 != 0) {
       *(_QWORD*)(v17 + 48) = v16;

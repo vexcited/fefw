@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_1566440(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
+__int64 GameHr_1562680(_QWORD, _QWORD, long double);
+__int64 ui_1566440(_QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -23,7 +23,7 @@ extern __int64* GameData_2131a88[7];
 extern __int64* GameData_2131a90[6];
 extern char GameData_21759d0;
 extern char GameData_2264530;
-void GameRoutine_1798540(__int64, __int64, __int64, __int64*, char, char);
+void game_menu_1798540(__int64, __int64, __int64, __int64*, char, char);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
 __int64 UnitMakeBodySelectMenu_Unknown57_alt1(
     __int64 result, __int64 a2) __asm__("UnitMakeBodySelectMenu_Unknown57");
@@ -33,7 +33,7 @@ __int64 UnitMakeBodySelectMenu_Unknown144(__int64 a1, int a2, char a3);
 __int64 game_menu_UnitMakeBodySelectMenu_MoveToLR_lambda0_Invoke(__int64 a1,
                                                                  _QWORD* a2);
 __int64 GameRoutine_1798540_alt1(__int64, __int64, __int64, __int64*, char,
-                                 char) __asm__("GameRoutine_1798540");
+                                 char) __asm__("game_menu_1798540");
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
     __int64 result, char, unsigned __int8,
     unsigned __int8) __asm__("_ZN4game4menu9BasicMenu13Unknown16dea40Ebbb");
@@ -42,7 +42,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("GameRoutine_1566440");
+void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void game_menu_BasicMenu_Unknown57_alt1(__int64, __int64*) __asm__(
@@ -124,7 +124,7 @@ __int64 UnitMakeBodySelectMenu_Unknown85(__int64 a1, long double a2)
     *(_DWORD*)(a1 + 356) |= 4u;
   }
   LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-  GameRoutine_1562680(a1 + 952, "Wait", a2);
+  GameHr_1562680(a1 + 952, "Wait", a2);
   result = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 176) + 16LL))(a1 + 176);
   v7 = *(_QWORD**)(a1 + 184);
   v8 = result;
@@ -156,7 +156,7 @@ __int64 UnitMakeBodySelectMenu_Unknown93()
   __int64 result;
 
   if (GameData_225d4e8 != 0) {
-    result = GameRoutine_155e830(GameData_225d4e8 + 416, 0);
+    result = LayoutAccessor_155e830(GameData_225d4e8 + 416, 0);
     if (GameData_2233d70 != 0) {
       *(_BYTE*)(GameData_2233d70 + 220) = 1;
     }

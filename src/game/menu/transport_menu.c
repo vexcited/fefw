@@ -6,7 +6,7 @@
 extern __int64 (*GameData_210fe18[])();
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_15d2540(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19ef8e0(_QWORD, _QWORD);
+__int64 GameHr_19ef8e0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -21,12 +21,12 @@ __int64 game_menu_TransportMenu_SortAndFilter_lambda1_Invoke_alt1(
     _QWORD**
         a3) __asm__("game_menu_TransportMenu_SortAndFilter_lambda1_Invoke");
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
-__int64 GameRoutine_15724c0(__int64*);
+__int64 GameHr_15724c0(__int64*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20aa298[7];
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 TransportMenu_170b4c0(__int64 a1);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -35,7 +35,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_19ef8e0");
+bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19ef8e0");
 bool game_menu_TransportMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
                                                           _QWORD* a2,
                                                           _QWORD** a3);
@@ -130,17 +130,17 @@ __int64 TransportMenu_170b4c0(__int64 a1)
   else {
     v5 = GameData_20aa298[v4];
   }
-  v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0, &tag_);
+  v6 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0, &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 952),
                                        (__int64)"Menu_T_Type");
     if (v8 != 0) {
-      GameRoutine_156c5d0(v8, v7, 0);
+      game_156c5d0(v8, v7, 0);
     }
   }
   v9 = LayoutAccessor_155fbe0((__int64*)(a1 + 952), (__int64)"L_Num");
-  return GameRoutine_15724c0(v9);
+  return GameHr_15724c0(v9);
 }
 
 __int64 TransportMenu_170b5f0(__int64 a1)

@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_159ede0(_BOOL8);
-__int64 GameRoutine_185d480(_QWORD, __int64);
-__int64 GameRoutine_1860cc0(_QWORD, __int64);
+__int64 GameHr_185d480(_QWORD, __int64);
+__int64 GameHr_1860cc0(_QWORD, __int64);
 __int64 SubDeployMenuItem_Unknown25(_QWORD* a1);
 __int64 SubDeployMenuItem_Unknown58(__int64 a1);
 __int64 SubDeployMenuItem_Unknown71(__int64 a1);
-__int64 GameRoutine_820d50(_QWORD);
-__int64 GameRoutine_822320(_QWORD);
+__int64 game_820d50(_QWORD);
+__int64 GameHr_822320(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HasActiveSkill_843420(_QWORD, _QWORD);
@@ -59,7 +59,7 @@ bool SubDeployMenuItem_159ede0(_BOOL8 result)
 
   if (result) {
     v1 = (_QWORD*)result;
-    v2 = GameRoutine_820d50(7);
+    v2 = game_820d50(7);
     if (game_GameModeData_instance_ != 0) {
       v3 = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), v2);
@@ -67,7 +67,7 @@ bool SubDeployMenuItem_159ede0(_BOOL8 result)
         goto LABEL_20;
       }
     }
-    if ((GameRoutine_822320(3) & 1) == 0) {
+    if ((GameHr_822320(3) & 1) == 0) {
       goto LABEL_20;
     }
     v4 = v1[218];
@@ -93,7 +93,7 @@ bool SubDeployMenuItem_159ede0(_BOOL8 result)
                         : (v13 = true),
                     v13 || *(_BYTE*)(v1[50] + 96LL) != 1)) {
     LABEL_20:
-      v14 = GameRoutine_820d50(6);
+      v14 = game_820d50(6);
       if (game_GameModeData_instance_ != 0) {
         v15 = game_GameVariableTable_Find(
             *(_QWORD*)(game_GameModeData_instance_ + 48), v14);
@@ -101,7 +101,7 @@ bool SubDeployMenuItem_159ede0(_BOOL8 result)
           return false;
         }
       }
-      if ((GameRoutine_822320(1) & 1) == 0) {
+      if ((GameHr_822320(1) & 1) == 0) {
         return false;
       }
       v16 = v1[218];
@@ -195,7 +195,7 @@ __int64 SubDeployMenuItem_Unknown25(_QWORD* a1)
       else {
         v7 = a1[1];
       }
-      GameRoutine_1860cc0(v7, (a1[18]));
+      GameHr_1860cc0(v7, (a1[18]));
       return 9;
     }
     if (v2 == 1) {
@@ -206,7 +206,7 @@ __int64 SubDeployMenuItem_Unknown25(_QWORD* a1)
       else {
         v4 = a1[1];
       }
-      GameRoutine_185d480(v4, a1[18]);
+      GameHr_185d480(v4, a1[18]);
       return 9;
     }
   }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_878ea0(PSEUDO_X8, _QWORD*);
+__attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, _QWORD*);
 __int64 nn_time_StandardUserSystemClock_GetCurrentTime(_QWORD);
 __int64 nn_time_ToCalendarTime(_QWORD, _QWORD, _QWORD);
 char* game_util_Format(const char*, ...);
@@ -11,7 +11,7 @@ extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void game_menu_anonymous_ReportInfo_SetClearState(__int64, __int64*,
                                                   unsigned int, int, char,
                                                   __int64, unsigned __int8,
@@ -161,8 +161,8 @@ void game_menu_anonymous_16a75e0(__int64 a1)
     return;
   }
   g_.v44[0] = game_util_Format("%s/%s", "000", "Auto");
-  g_.v44[1] = (const char*)GameRoutine_1a09c70(g_.v44[0]);
-  GameRoutine_878ea0((void*)((__int64)g_.v31), g_.v44);
+  g_.v44[1] = (const char*)strlen_plt(g_.v44[0]);
+  GameHr_878ea0((void*)((__int64)g_.v31), g_.v44);
   if (g_.v31[0] != 0 && (g_.v40 & 0x40000000) == 0) {
     v6 = game_GameModeData_instance_;
     if (game_GameModeData_instance_ != 0) {

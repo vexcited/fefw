@@ -13,7 +13,7 @@ __int64 DeleteTransportMenu_Unknown101(__int64 a1);
 __int64 DeleteTransportMenu_Unknown144(__int64 a1, __int64* a2);
 __int64 GameHr_1700840(__int64 a1, __int64 a2);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_170af90(__int64);
+__int64 GameHr_170af90(__int64);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
 __int64 UnitUtil_1212820(_QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
@@ -31,7 +31,7 @@ _QWORD* game_menu_DeleteTransportMenu_AddItemList_lambda0_Invoke(__int64 a1,
                                                                  int* a2);
 __int64 game_menu_DeleteTransportMenu_ACall_lambda0_Invoke(__int64 a1,
                                                            __int64 a2);
-_QWORD* GameRoutine_166a500(__int64, char*, int, __int64);
+_QWORD* game_menu_166a500(__int64, char*, int, __int64);
 __int64 ProcList_9bd480(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -278,7 +278,7 @@ __int64 game_menu_DeleteTransportMenu_ACall(__int64 a1)
       v9_.v9[0] = GameData_20a3d68;
       v9_.v9[1] = v3;
       v9_.v10 = v9_.v9;
-      GameRoutine_166a500(v3, nullptr, v7, (__int64)v9_.v9);
+      game_menu_166a500(v3, nullptr, v7, (__int64)v9_.v9);
       if (v9_.v10 == v9_.v9) {
         v8 = 32;
       }
@@ -679,7 +679,7 @@ _QWORD* game_menu_DeleteTransportMenu_AddItemList_lambda0_Invoke(__int64 a1,
   *(_DWORD*)(v4 + 40) = v3;
   *(_QWORD*)v4 = game_menu_TransportMenuItem_vtable;
   *(_QWORD*)(v4 + 8) = 0;
-  v6 = (unsigned __int16*)GameRoutine_170af90(v4);
+  v6 = (unsigned __int16*)GameHr_170af90(v4);
   v7 = *v6;
   if (*v6 != 0) {
     LOBYTE(v7) =

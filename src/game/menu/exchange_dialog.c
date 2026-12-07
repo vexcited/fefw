@@ -10,7 +10,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_1648c60(__int64);
+void Dialog_1648c60(__int64);
 void GameRoutine_6e3b50(__int64, _QWORD*);
 void Util_1585690(__int64, __int64*, const char*, __int64);
 void __attribute__((noreturn)) GameRoutine_e66f80();
@@ -78,7 +78,7 @@ __int64 ExchangeDialog_Unknown135(__int64 a1)
     __int64 v53;
   } v52_;
 
-  GameRoutine_1648c60(a1);
+  Dialog_1648c60(a1);
   LayoutAccessor_1560070((void*)(&v52_.v52), (__int64*)(a1 + 848), "L_Target");
   v49_.v50 = 0;
   v49_.v51 = 0;

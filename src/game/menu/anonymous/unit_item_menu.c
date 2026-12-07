@@ -5,8 +5,8 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 ui_1567590(_QWORD, _QWORD);
+__int64 Util_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD);
 __int64 GameRoutine_15d2540(_QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -46,7 +46,7 @@ __int64 game_gameui_anonymous_15d2540_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "game_gameui_anonymous_15d2540");
 __int64 game_menu_BasicMenu_Unknown96(__int64 result);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 GameRoutine_1567590_alt1(__int64, char) __asm__("GameRoutine_1567590");
+__n128 GameRoutine_1567590_alt1(__int64, char) __asm__("ui_1567590");
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -168,7 +168,7 @@ __int64 UnitItemMenu_Unknown88(__int64 a1)
       v10 = *(unsigned __int8*)(v11 + 72) >= 8u &&
             (unsigned __int64)(*(_BYTE*)(v11 + 73) != 16);
     }
-    GameRoutine_1567590("StatusChange", v10);
+    ui_1567590("StatusChange", v10);
     GameRoutine_1560070((void*)(&v18_.v18), v1 + 200, "L_ItemDetail");
     result = v18_.v19;
     v12 = *(_BYTE*)(v1 + 389) != 0 ? *(_QWORD*)(v1 + 360) : 0LL;
@@ -496,7 +496,7 @@ LABEL_6:
     v8 = (__int64*)(*v5 + 8 * v7);
   }
   v9 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);
-  return GameRoutine_15792c0(v4, v8, 0, 1, v6, "L_Icon", "T_Txt", v9 & 1);
+  return Util_15792c0(v4, v8, 0, 1, v6, "L_Icon", "T_Txt", v9 & 1);
 }
 
 bool UnitItemMenu_Unknown58(__int64 a1)

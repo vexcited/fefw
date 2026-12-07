@@ -27,7 +27,7 @@ extern __int64 GameData_2131c40[50];
 extern __int64 GameData_21f4018[];
 extern __int64 GameData_21f4228;
 void Element_1886580(__int64, char);
-void GameRoutine_157e0f0(__int64*, __int64, const char*);
+void GameHr_157e0f0(__int64*, __int64, const char*);
 void LayoutAccessor_1572ac0(__int64*, __int64, char, char);
 _QWORD* game_menu_1787ce0(_QWORD* result, __int64 a2);
 __int64 game_menu_1862240(__int64 a1, __int64 a2);
@@ -233,7 +233,7 @@ LABEL_12:
   }
   v8 = LayoutAccessor_155fbe0((__int64*)(a1 + 848),
                               "L_UnitEquipInfo/L_MenuItem_Info");
-  GameRoutine_157e0f0(v8, (__int64)"MID_DeployMenu_Ride", nullptr);
+  GameHr_157e0f0(v8, (__int64)"MID_DeployMenu_Ride", nullptr);
   v24[0] = "L_UnitEquipInfo/L_AnimalInfo";
   v24[1] = 28;
   GameRoutine_1612480((void*)(&f_.v29), (__int64*)(a1 + 848), v24);

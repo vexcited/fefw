@@ -9,11 +9,11 @@ _QWORD* GameRoutine_658c00(_QWORD* result);
 _QWORD* RouteMenuItem_166e340(__int64, char**, __int64*, __int64*, __int64*,
                               __int64, __int64, __int64, __int64);
 
-__attribute__((swiftcall)) void GameRoutine_17d8b50(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void task_17d8b50(PSEUDO_X8, int, __int64);
 
-__attribute__((swiftcall)) void GameRoutine_17d8c30(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void task_17d8c30(PSEUDO_X8, int, __int64);
 
-__attribute__((swiftcall)) void GameRoutine_17d8d20(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void task_17d8d20(PSEUDO_X8, int, __int64);
 
 __attribute__((swiftcall)) void GameSituation_906320(PSEUDO_X8, __int64,
                                                      __int64*);
@@ -30,25 +30,25 @@ __attribute__((swiftcall)) void TransporterConst_89b3d0(PSEUDO_X8, _QWORD,
 
 __int64* game_Tutorial_CreateBind(__int64, __int64*);
 
-__int64 GameRoutine_1130770(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 GameRoutine_1583b80(_QWORD, _QWORD);
 
-__int64 GameRoutine_16477d0(__int64, __int64, __int64, __int64);
+__int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 
 __int64 GameRoutine_60a020(__int64, __int64);
 
 __int64 GameRoutine_717fc0(unsigned __int64*, int);
 
-__int64 GameRoutine_91bc00(__int64);
+__int64 GameHr_91bc00(__int64);
 
-__int64 GameRoutine_91bea0(__int64);
+__int64 GameHr_91bea0(__int64);
 
 __int64 GameRoutine_94c220(_QWORD);
 
-__int64 GameRoutine_94cab0(_QWORD);
+__int64 GameHr_94cab0(_QWORD);
 
 __int64 GameSituation_906440(_QWORD, _QWORD);
 
@@ -118,7 +118,7 @@ __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
 
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 
 extern _UNKNOWN* GameData_212da30;
 
@@ -389,9 +389,9 @@ __int64 GameHr_1583b80(__int64*, unsigned int);
 __int64 GameHr_94c220(__int64);
 
 __int64 GameRoutine_157ac20_alt1(__int64*, __int64, char,
-                                 char) __asm__("GameRoutine_157ac20");
+                                 char) __asm__("GameHr_157ac20");
 
-__int64 GameRoutine_94cab0_alt1(__int64 result) __asm__("GameRoutine_94cab0");
+__int64 GameRoutine_94cab0_alt1(__int64 result) __asm__("GameHr_94cab0");
 
 __int64 GameSituation_906440_alt1(__int64,
                                   __int64*) __asm__("GameSituation_906440");
@@ -431,7 +431,7 @@ _QWORD* RouteMenuItem_166e340_alt1(__int64, const char**, const char**,
 __int64 GameHr_717fc0(unsigned __int64*, int);
 
 __int64 GameRoutine_16477d0_alt1(__int64, const char*, __int64,
-                                 __int64) __asm__("GameRoutine_16477d0");
+                                 __int64) __asm__("GameHr_16477d0");
 
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
@@ -443,14 +443,14 @@ HubTalkNatives_e14270_alt1(__int64,
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 
 unsigned __int64
 GameRoutine_1130770_alt1(__int64, const char*,
-                         __int64*) __asm__("GameRoutine_1130770");
+                         __int64*) __asm__("GameHr_1130770");
 
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
@@ -896,7 +896,7 @@ void game_menu_anonymous_f6e4e0(__int64 a1)
   }
   if (GameData_21ec7b8 == 0 && v8 != nullptr) {
     v10 = fw_memory_HeapManager_Allocate_alt1(*v4, 1376, 16, 0);
-    GameRoutine_1130770(v10, v8, 0);
+    GameHr_1130770(v10, v8, 0);
     v11 = *(_QWORD*)(a1 + 40);
     if (v11 != 0) {
       *(_QWORD*)(v11 + 48) = v10;
@@ -979,14 +979,14 @@ __int64 game_menu_anonymous_f70500(__int64 result)
     v6[1] = v1;
     GameSituation_906320((void*)(v7_.v7), game_GameModeData_instance_ + 136,
                          v6);
-    v3 = GameRoutine_91bea0(v7_.v8);
+    v3 = GameHr_91bea0(v7_.v8);
     v4 = game_GameModeData_instance_;
     v5 = *(_QWORD*)(v2 + 152);
     *(_DWORD*)(v2 + 168) = v3;
     v6[0] = 0;
     v6[1] = v5;
     GameSituation_906320((void*)(v7_.v7), v4 + 136, v6);
-    result = GameRoutine_91bc00(v7_.v8);
+    result = GameHr_91bc00(v7_.v8);
     *(_QWORD*)(v2 + 176) = result;
   }
   return result;
@@ -2654,7 +2654,7 @@ __n128 game_menu_anonymous_fe0360(__int64 a1)
   }
   if (GameData_21ec7b8 == 0 && v11 != nullptr) {
     v13 = fw_memory_HeapManager_Allocate_alt1(*v7, 1376, 16, 0);
-    GameRoutine_1130770(v13, v11, 0);
+    GameHr_1130770(v13, v11, 0);
     v14 = *(_QWORD*)(a1 + 40);
     if (v14 != 0) {
       *(_QWORD*)(v14 + 48) = v13;
@@ -5668,7 +5668,7 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
     }
     v14 = v13[2];
     v15 = v13[3];
-    GameRoutine_17d8b50((void*)((__int64*)v45_.v45), v13[1],
+    task_17d8b50((void*)((__int64*)v45_.v45), v13[1],
                         (__int64)&GameData_21759e0);
     if (((__int64)v45_.v45[0] & 1) != 0) {
       v16 = v45_.v46;
@@ -5676,7 +5676,7 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
     else {
       v16 = (char*)v45_.v45 + 1;
     }
-    GameRoutine_17d8c30((void*)((__int64*)v43_.v43), v14,
+    task_17d8c30((void*)((__int64*)v43_.v43), v14,
                         (__int64)&GameData_21759e0);
     if (((__int64)v43_.v43[0] & 1) != 0) {
       v17 = v43_.v44;
@@ -5684,7 +5684,7 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
     else {
       v17 = (char*)v43_.v43 + 1;
     }
-    GameRoutine_17d8d20((void*)((__int64*)v41_.v41), v15,
+    task_17d8d20((void*)((__int64*)v41_.v41), v15,
                         (__int64)&GameData_21759e0);
     v18 = msg_MessageManager_instance__ptr[0];
     if (((__int64)v41_.v41[0] & 1) != 0) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15deb50(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15deb50(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64
 game_menu_anonymous_EquipMenuItem_SkillEquip_ACall_closure_Invoke(__int64 a1);
@@ -79,7 +79,7 @@ game_menu_anonymous_EquipMenuItem_SkillEquip_ACall_closure0_Invoke(__int64 a1)
       ((*(_DWORD*)(v5 + 4 * ((v3 >> 5) & 0x7F)) >> v3) & 1) == 0) {
     return 1;
   }
-  GameRoutine_15deb50(*(unsigned __int8*)(*(_QWORD*)(v1 + 96) + 376LL),
+  GameHr_15deb50(*(unsigned __int8*)(*(_QWORD*)(v1 + 96) + 376LL),
                       *(_QWORD*)(*(_QWORD*)(v1 + 96) + 360LL), v1 + 108);
   v6 = *(_QWORD**)(v1 + 96);
   v7 = v6[38];

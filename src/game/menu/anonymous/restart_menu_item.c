@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_173bc80(_QWORD, _QWORD);
+__int64 GameHr_173bc80(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_20b7100;
 extern __int64 game_GameModeData_instance_;
@@ -11,7 +11,7 @@ extern __int64* GameData_212e030[4];
 __int64 RestartMenuItem_BCall(_QWORD* a1);
 __int64 RestartMenuItem_Unknown73_173b7a0(__int64 a1);
 bool RestartMenuItem_Unknown74(__int64 a1);
-__int64 GameRoutine_80cdc0(_QWORD);
+__int64 game_80cdc0(_QWORD);
 extern __int64 GameData_21c9600;
 __int64 game_menu_anonymous_RestartMenuItem_ACall_closure1_Invoke(__int64 a1);
 __int64 game_menu_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1);
@@ -49,7 +49,7 @@ __int64 RestartMenuItem_BCall(_QWORD* a1)
   }
   (*(void (**)(_QWORD*))(*a1 + 352LL))(a1);
   v2 = __dynamic_cast(a1[1], GameData_212e030[0], &GameData_20b7100, 0);
-  GameRoutine_173bc80(v2, 0);
+  GameHr_173bc80(v2, 0);
   return 13;
 }
 
@@ -204,7 +204,7 @@ __int64 game_menu_anonymous_RestartMenuItem_ACall_closure1_Invoke(__int64 a1)
   if (v4 != 0) {
     v4 = (*(__int64 (**)(__int64))(*(_QWORD*)v4 + 48LL))(v4);
   }
-  GameRoutine_80cdc0(v4);
+  game_80cdc0(v4);
   return 2;
 }
 
@@ -229,7 +229,7 @@ __int64 game_menu_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1)
   if (v4 != 0) {
     v4 = (*(__int64 (**)(__int64))(*(_QWORD*)v4 + 48LL))(v4);
   }
-  GameRoutine_80cdc0(v4);
+  game_80cdc0(v4);
   return 2;
 }
 

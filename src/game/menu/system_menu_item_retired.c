@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_134ca00(_QWORD, _QWORD);
+__int64 TroopMgr_134ca00(_QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 extern __int64 game_GameModeData_instance_;
 const char* SystemMenuItem_Retired_1857480(__int64 a1);
@@ -45,7 +45,7 @@ __int64 SystemMenuItem_Retired_18574e0(__int64 a1, __int64 a2)
     if (v3 != 0 && (*(_BYTE*)(v3 + 185) & 2) != 0) {
       if ((*(_BYTE*)(game_GameModeData_instance_ + 92) & 2) != 0) {
         v5 = a1;
-        v2 = GameRoutine_134ca00(a1, a2);
+        v2 = TroopMgr_134ca00(a1, a2);
         a1 = v5;
       }
       else {

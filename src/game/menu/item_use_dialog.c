@@ -7,7 +7,7 @@ __int64 game_menu_Dialog_Destroy_Dialog(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ItemUseDialog_DeletingDestructor(__int64 a1);
-__int64 GameRoutine_8b0040(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_8b0040(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_207b338[])();
 extern __int64 (*GameData_207b3a8[])();
@@ -310,7 +310,7 @@ __int64 ItemUseDialog_166b3a0(__int64 a1, __int64* a2)
   v4 = *(unsigned int*)(a1 + 16);
   v5 = *(_QWORD*)(a1 + 24);
   v8_.v9 = nullptr;
-  GameRoutine_8b0040(v2, v3, v4, v5, v8_.v8);
+  GameHr_8b0040(v2, v3, v4, v5, v8_.v8);
   result = (__int64)v8_.v9;
   if (v8_.v9 == v8_.v8) {
     v7 = 32;

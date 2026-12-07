@@ -7,7 +7,7 @@ struct PseudoSret {
 };
 __int64 ControlCreator_13633c0(_QWORD);
 __int64 GameRoutine_15ba6a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -19,17 +19,17 @@ __int64 SkillUnitMenu_Unknown88(__int64 a1);
 __int64 game_unnamed_15b9050(__int64, __int64);
 __int64 SkillUnitMenu_Unknown90(_QWORD* a1);
 __int64 SkillUnitMenu_Unknown139(__int64 a1);
-bool GameRoutine_157b780(_BOOL8 result, _DWORD*);
+bool game_gameui_157b780(_BOOL8 result, _DWORD*);
 bool game_menu_anonymous_SkillUnitMenu_OnAddArtsMenuItem_closure_Invoke(
     __int64 a1, int* a2);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
-_QWORD* GameRoutine_6d7e80(__int64, __int64, __int64);
+_QWORD* GameHr_6d7e80(__int64, __int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __attribute__((swiftcall)) void
 game_gameui_Util_CollectArtsInfoList(PSEUDO_X8, __int64, int, __int64, char);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
-__int64 GameRoutine_932360(unsigned __int8*, __int64*);
+__int64 GameHr_932360(unsigned __int8*, __int64*);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 LayoutAccessor_1562cf0_alt1(_QWORD,
@@ -54,7 +54,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane_alt1(_QWORD, _QWORD) __asm__(
     "ui_LayoutAccessor_FindPane");
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-__n64 GameRoutine_16e54e0(__int64);
+__n64 BasicMenuItem_16e54e0(__int64);
 char* game_util_Format_alt1(__int64, __int64, __int64, __int64, __int64,
                             __int64, __int64, __int64,
                             char) __asm__("game_util_Format");
@@ -71,7 +71,7 @@ extern __int64 GameData_2259398;
 extern __int64 GameData_22593a0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-int* GameRoutine_932460(unsigned __int8*, __int64*);
+int* GameHr_932460(unsigned __int8*, __int64*);
 void GameRoutine_157e0f0(__int64*, __int64, _BYTE*);
 void __attribute__((noreturn)) GameRoutine_15baa10();
 void __attribute__((noreturn)) GameRoutine_60a210();
@@ -400,13 +400,13 @@ __int64 SkillUnitMenu_Unknown128(__int64 a1)
       if (v20 != 0 && *(_BYTE*)(v20 + 1880) != 0) {
         v75_.v75[0] = *(_QWORD*)(v20 + 392);
         v75_.v75[1] = v20;
-        v19 = *(_DWORD*)GameRoutine_932360((unsigned __int8*)(v20 + 1880),
+        v19 = *(_DWORD*)GameHr_932360((unsigned __int8*)(v20 + 1880),
                                            v75_.v75);
         v77 = v19;
         if ((v19 & 0xFFF) == 0) {
           v75_.v75[0] = *(_QWORD*)(v20 + 392);
           v75_.v75[1] = v20;
-          v19 = *GameRoutine_932460((unsigned __int8*)(v20 + 1880), v75_.v75);
+          v19 = *GameHr_932460((unsigned __int8*)(v20 + 1880), v75_.v75);
           v77 = v19;
         }
       }
@@ -453,7 +453,7 @@ __int64 SkillUnitMenu_Unknown128(__int64 a1)
     *(_QWORD*)(v23 + 16) = &v73_.v73;
     *(_QWORD*)(v23 + 24) = &v78;
     *(_QWORD*)(v23 + 32) = v8;
-    GameRoutine_6d7e80(v22, v17, (__int64)v75_.v75);
+    GameHr_6d7e80(v22, v17, (__int64)v75_.v75);
     if (v75_.v76 == v75_.v75) {
       v24 = 32;
     }
@@ -1059,7 +1059,7 @@ LABEL_38:
   if (v46 != nullptr) {
     v49 = LANES64_OF(vdup_lane_s32(v46[15], 1)).n64_u32[0];
     v51 = LANES64(v46[19]).n64_u32[1];
-    GameRoutine_16e54e0(v37),
+    BasicMenuItem_16e54e0(v37),
         v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s1", "=w"));
     LANES128(v44).n128_u64[0] = __PAIR64__(v42, v49);
     v43 = (int32x2_t*)LANES64(v46[3]).n64_u64[0];
@@ -1077,7 +1077,7 @@ LABEL_38:
     v39 = 1;
   }
   else {
-    GameRoutine_16e54e0(v37),
+    BasicMenuItem_16e54e0(v37),
         v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s1", "=w"));
     v10 = v47;
     v39 = 1;
@@ -1103,7 +1103,7 @@ bool game_menu_anonymous_SkillUnitMenu_OnAddArtsMenuItem_closure_Invoke(
 
   v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 1072LL);
   v4 = *a2;
-  return GameRoutine_157b780(v2, &v4);
+  return game_gameui_157b780(v2, &v4);
 }
 
 void game_menu_anonymous_SkillUnitMenu_OnAddSkillMenuItem_closure_Invoke(

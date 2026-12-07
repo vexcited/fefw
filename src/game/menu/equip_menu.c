@@ -10,7 +10,7 @@ extern __int64 (*GameData_2052880[])();
 extern __int64* GameData_21319d8;
 extern __int64* GameData_21319e8[10];
 __int64 game_menu_EquipMenu_RCall(__int64 a1);
-__int64 GameRoutine_15dff80(__int64, char, __int64, char);
+__int64 game_gameui_15dff80(__int64, char, __int64, char);
 extern __int64 (*GameData_2052800[])();
 __int64 game_menu_EquipMenu_LCall(__int64 a1);
 
@@ -42,7 +42,7 @@ __int64 game_menu_EquipMenu_LCall(__int64 a1)
   v7_.v7[0] = GameData_2052800;
   v7_.v7[1] = v3;
   v7_.v8 = v7_.v7;
-  v5 = GameRoutine_15dff80(v4, 0, (__int64)v7_.v7, 0);
+  v5 = game_gameui_15dff80(v4, 0, (__int64)v7_.v7, 0);
   if (v7_.v8 == v7_.v7) {
     v6 = 32;
   }

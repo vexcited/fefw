@@ -10,7 +10,7 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 _DWORD* ProcSupplyPart2Menu_Unknown139(_DWORD* result, __int64* a2);
-__int64 GameRoutine_1308480(void);
+__int64 game_1308480(void);
 __int64 GameRoutine_6680e0(_QWORD, _QWORD);
 __int64 ProcList_9bd480(_QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
@@ -22,7 +22,7 @@ __int64 game_menu_anonymous_ProcSupplyPart2Menu_CreateBind(__int64 a1,
 __int64
 game_menu_anonymous_ProcSupplyPart2Menu_CreateBind_closure_Invoke(__int64 a1,
                                                                   __int64* a2);
-__int64 GameRoutine_17ab880(__int64);
+__int64 game_menu_anonymous_17ab880(__int64);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 extern __int64 (*GameData_20d43b8[])();
 extern __int64 (*GameData_20d4438[])();
@@ -42,7 +42,7 @@ __int64 game_menu_anonymous_ProcSupplyPart2Menu_CreateBind(__int64 a1,
   } v7_;
 
   v2 = *a2;
-  GameRoutine_1308480();
+  game_1308480();
   result = ProcList_9bd480(v2);
   if (result == 0) {
     return result;
@@ -131,7 +131,7 @@ __int64 game_menu_anonymous_ProcSupplyPart2Menu_BCall(__int64 a1)
   } v10_;
   const char* v12;
 
-  result = GameRoutine_17ab880(a1);
+  result = game_menu_anonymous_17ab880(a1);
   if ((_DWORD)result == 3) {
     v12 = "MID_Menu_Part2Sortie_Confirm";
     v10_.v10[0] = GameData_20d43b8;

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157ac20(__int64, __int64, __int64, char);
-__int64 GameRoutine_15baf60(__int64);
+__int64 GameHr_157ac20(__int64, __int64, __int64, char);
+__int64 game_menu_anonymous_15baf60(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 ui_LayoutAccessor_empty_;
@@ -11,7 +11,7 @@ __int64 EquipMenuItem_SkillPool_Unknown55(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_15deb50(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_15deb50(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 SkillChangeMenu_15b8900(_QWORD);
 __int64 Unit_6cc580(_QWORD, _QWORD, _QWORD);
@@ -103,7 +103,7 @@ LABEL_7:
     snd_play_ff2d0((void*)(v26), "SE_SYS_Skill_Remove", "SE_SYS_Skill_Remove",
                    v27, 0, 65537, 0, 0.0f, 1.0f);
     snd_Fade_Destroy_Fade(v27);
-    GameRoutine_15deb50(*(unsigned __int8*)(*(_QWORD*)(a1 + 96) + 376LL),
+    GameHr_15deb50(*(unsigned __int8*)(*(_QWORD*)(a1 + 96) + 376LL),
                         *(_QWORD*)(*(_QWORD*)(a1 + 96) + 360LL), a1 + 108);
     goto LABEL_16;
   }
@@ -175,7 +175,7 @@ __int64 EquipMenuItem_SkillPool_Unknown55(__int64 a1)
   unsigned int v10;
   char v11;
 
-  GameRoutine_15baf60(a1);
+  game_menu_anonymous_15baf60(a1);
   v2 = *(_QWORD*)(a1 + 56);
   if (v2 == 0) {
     goto LABEL_8;
@@ -229,7 +229,7 @@ LABEL_13:
 
 LABEL_15:
   v11 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);
-  return GameRoutine_157ac20((__int64)v4, (__int64)"IconEquip", v10, v11 & 1);
+  return GameHr_157ac20((__int64)v4, (__int64)"IconEquip", v10, v11 & 1);
 }
 
 #pragma GCC visibility pop

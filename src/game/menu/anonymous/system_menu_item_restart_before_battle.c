@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_65a020(_QWORD);
+__int64 GameHr_65a020(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64 GameData_21c9600;
@@ -119,7 +119,7 @@ game_menu_anonymous_SystemMenuItem_RestartBeforeBattle_ACall_closure_Invoke(
   else {
     v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL);
   }
-  GameRoutine_65a020(v2);
+  GameHr_65a020(v2);
   v3 = game_GameRestartData_unknown_;
   if (*(_DWORD*)(game_GameRestartData_unknown_ + 1756) != 0) {
     *(_BYTE*)(game_GameRestartData_unknown_ + 16) = 0;

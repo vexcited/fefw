@@ -15,7 +15,7 @@ __int64 UnitMakeSelectBody_Destructor_alt1(__int64 a1) __asm__(
     "UnitMakeSelectBody_Destructor");
 __int64 UnitMakeSelectBody_DeletingDestructor_alt1(__int64 a1) __asm__(
     "UnitMakeSelectBody_DeletingDestructor");
-__int64 GameRoutine_179ac50(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_179ac50(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_179af60(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_b3aee0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -28,7 +28,7 @@ extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_21a6130;
 extern __int128 GameData_21a6120;
 extern __int64 game_g_frame_clock;
-float GameRoutine_618640(_QWORD, float, float, float, float);
+float task_618640(_QWORD, float, float, float, float);
 __int64 UnitMakeSelectBody_1799770(__int64 a1);
 __int64 UnitMakeSelectBody_1799a80(__int64 a1);
 __int64 UnitMakeSelectBody_179a240(__int64 a1);
@@ -36,7 +36,7 @@ __int64 UnitMakeSelectBody_179a4c0(__int64 a1);
 void UnitMakeSelectBody_179a880(__int64 a1, __int64 a2);
 __int64 GameHr_179af60(__int64, char, char);
 __int64 GameRoutine_179ac50_alt1(__int64, __int64,
-                                 int) __asm__("GameRoutine_179ac50");
+                                 int) __asm__("game_menu_179ac50");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
@@ -44,7 +44,7 @@ __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("GameRoutine_618640");
+                              float) __asm__("task_618640");
 void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
 void gfx_render_b3aee0(float32x4_t*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_70e760(_QWORD, _QWORD);
+__int64 Dir_70e760(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 extern _UNKNOWN GameData_1adfa87;
@@ -30,7 +30,7 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 memmove(__int64, __int64, unsigned __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN GameData_1ac4744;
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -140,7 +140,7 @@ __int64 ProcMainQuestPart3Seq_Unknown18(__int64 a1)
   else {
     v4 = game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  result = GameRoutine_70e760(v4, v3);
+  result = Dir_70e760(v4, v3);
   v5 = (int*)(a1 + 152);
   if ((int)result < 1) {
     goto LABEL_16;
@@ -226,7 +226,7 @@ __attribute__((swiftcall)) void ProcMainQuestPart3Seq_Unknown19(PSEUDO_X8 x8_,
     v16_.v34 = 8;
     v16_.v20 = -65529;
     v16_.v21 = -65528;
-    v7 = GameRoutine_a4dbe0(v6, v4, 0, &v16_.v16);
+    v7 = task_a4dbe0(v6, v4, 0, &v16_.v16);
   }
   else {
     v7 = msg_MessageManager_empty_text_;

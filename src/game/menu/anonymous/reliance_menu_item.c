@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15b7a20(_QWORD);
-__int64 GameRoutine_15b7b80(_QWORD);
-__int64 GameRoutine_1850ee0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18515e0(_QWORD);
+__int64 ui_game_15b7a20(_QWORD);
+__int64 ui_game_15b7b80(_QWORD);
+__int64 game_menu_1850ee0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_18515e0(_QWORD);
 __int64 GameRoutine_821090(_QWORD);
 __int64 GameRoutine_8c77c0(_QWORD);
-__int64 GameRoutine_8ca200(_QWORD);
+__int64 GameHr_8ca200(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -20,17 +20,17 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_1789b00(_QWORD);
+__int64 GameHr_1789b00(_QWORD);
 __int64 game_821090(_QWORD);
 __int64 game_anonymous_RuntimeTalk_GetCondition(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __int64 RelianceMenuItem_PlayDecideSe(__int64 result);
 __int64* game_821090_alt1(int) __asm__("game_821090");
-__int64 GameRoutine_15b7b80_alt1(__int64) __asm__("GameRoutine_15b7b80");
+__int64 GameRoutine_15b7b80_alt1(__int64) __asm__("ui_game_15b7b80");
 __int64 GameRoutine_1850ee0_alt1(__int64*, _QWORD*, __int64, char, char,
-                                 char) __asm__("GameRoutine_1850ee0");
-__int64 GameRoutine_8ca200_alt1(_QWORD*) __asm__("GameRoutine_8ca200");
+                                 char) __asm__("game_menu_1850ee0");
+__int64 GameRoutine_8ca200_alt1(_QWORD*) __asm__("GameHr_8ca200");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_anonymous_RuntimeTalk_GetCondition_alt1(__int64) __asm__(
@@ -39,7 +39,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_15b7a20_alt1(__int64) __asm__("GameRoutine_15b7a20");
+bool GameRoutine_15b7a20_alt1(__int64) __asm__("ui_game_15b7a20");
 bool RelianceMenuItem_18515e0(__int64*);
 
 __int64 RelianceMenuItem_Unknown75(__int64 a1)
@@ -64,7 +64,7 @@ __int64 RelianceMenuItem_Unknown75(__int64 a1)
   if (*(int*)(result + 32) < 1 || *(_BYTE*)(a1 + 164) != 0) {
     return 0;
   }
-  v5 = GameRoutine_8ca200(a1 + 104);
+  v5 = GameHr_8ca200(a1 + 104);
   if (v5 != 0 && (v6 = *(unsigned __int8*)(v5 + 64)) != 4) {
     v6 = (game_GameModeData_instance_ == 0 ||
           (v8 = v5,
@@ -112,7 +112,7 @@ __int64 RelianceMenuItem_Unknown58(__int64 a1)
   if (*(int*)(result + 32) < 1 || *(_BYTE*)(a1 + 164) != 0) {
     return 0;
   }
-  v6 = GameRoutine_8ca200(a1 + 104);
+  v6 = GameHr_8ca200(a1 + 104);
   if (v6 != 0 && (v7 = *(unsigned __int8*)(v6 + 64)) != 4) {
     v7 = (game_GameModeData_instance_ == 0 ||
           (v9 = v6,
@@ -150,7 +150,7 @@ __int64 RelianceMenuItem_PlayDecideSe(__int64 result)
           *(_QWORD*)(game_GameModeData_instance_ + 48), result);
       if (result != 0 && *(int*)(result + 32) >= 1 &&
           *(_BYTE*)(v1 + 164) == 0) {
-        result = GameRoutine_8ca200(v1 + 104);
+        result = GameHr_8ca200(v1 + 104);
         if (result != 0 && *(_BYTE*)(result + 64) != 4) {
           if (game_GameModeData_instance_ == 0 ||
               (v3 = result,
@@ -170,10 +170,10 @@ __int64 RelianceMenuItem_PlayDecideSe(__int64 result)
                            *(_QWORD*)(game_GameModeData_instance_ + 48),
                            result)) != 0 &&
                       *(int*)(result + 32) >= 1 && *(_BYTE*)(v1 + 164) == 0 &&
-                      (result = GameRoutine_8ca200(v1 + 104)) != 0 &&
+                      (result = GameHr_8ca200(v1 + 104)) != 0 &&
                       *(_BYTE*)(result + 64) != 4 &&
                       (v7[0] = result,
-                       ((result = GameRoutine_1789b00(v7)) & 1) != 0)) {
+                       ((result = GameHr_1789b00(v7)) & 1) != 0)) {
                 snd_Fade_Fade_10c830(v7, 0.0f);
                 snd_play_ff2d0((void*)(&v6_.v6), "SE_SYS_Decide_H_Light",
                                "SE_SYS_Decide_H_Light", v7, 0, 65537, 0, 0.0f,

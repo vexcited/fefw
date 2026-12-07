@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_163c120(_QWORD, _QWORD);
-__int64 GameRoutine_1713a00(_QWORD, _QWORD);
+__int64 GameHr_163c120(_QWORD, _QWORD);
+__int64 game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
@@ -129,7 +129,7 @@ __int64 GuideBaseMenu_17129d0(__int64 a1, char a2)
         if (v7 < (*(_QWORD*)(v5 + 1096) - v6) >> 2) {
           v7 = *(int*)(v6 + 4 * v7);
         }
-        GameRoutine_1713a00(v5,
+        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(v5,
                             *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
         return 2;
       }
@@ -165,7 +165,7 @@ __int64 GuideBaseMenu_1712a70(__int64 a1, char a2)
         if (v7 < (*(_QWORD*)(v5 + 1096) - v6) >> 2) {
           v7 = *(int*)(v6 + 4 * v7);
         }
-        GameRoutine_1713a00(v5,
+        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(v5,
                             *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
         return 2;
       }
@@ -179,7 +179,7 @@ __int64 GuideBaseMenu_1712a70(__int64 a1, char a2)
 
 __int64 GuideBaseMenu_1712b30(__int64 a1)
 {
-  GameRoutine_163c120(a1, 1);
+  GameHr_163c120(a1, 1);
   return 11;
 }
 
