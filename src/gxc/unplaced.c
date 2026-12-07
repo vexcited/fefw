@@ -6,7 +6,7 @@ _QWORD* GameRoutine_5d610(_QWORD* result, _QWORD*);
 _QWORD* gxc_DeviceChild_DeviceChild(_QWORD* result);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0(_QWORD* result);
-__int64 GameRoutine_5d210(int);
+__int64 GameHr_5d210(int);
 __int64 GameRoutine_651190(__int64);
 __int64 gxc_DeviceChild_GetDevice();
 __int64 gxc_NvnDescriptorPool_AllocateTextureDescriptor(__int64);
@@ -34,7 +34,7 @@ extern _UNKNOWN* GameData_2132c70[5];
 extern _UNKNOWN* GameData_2132c78[4];
 extern _UNKNOWN* GameData_2132c80[3];
 extern __int64* GameData_2132d88[2];
-void GameRoutine_575c0(__int64, unsigned __int64);
+void GameHr_575c0(__int64, unsigned __int64);
 void GameRoutine_651250(void*);
 void gxc_54ea0(_QWORD*, unsigned __int64);
 void gxc_56ce0(__int64 a1, unsigned int* a2);
@@ -329,7 +329,7 @@ void gxc_56ce0(__int64 a1, unsigned int* a2)
   (*(void (**)(_QWORD*, _QWORD))GameData_2132c10[0])(v67, v9),
       v62 = COERCE_AS(__typeof__(v62),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v10 = GameRoutine_5d210(a2[4]),
+  v10 = GameHr_5d210(a2[4]),
   v62 = COERCE_AS(__typeof__(v62),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   (*(void (**)(_QWORD*, _QWORD))GameData_2132c18[0])(v67, v10),
@@ -420,7 +420,7 @@ void gxc_56ce0(__int64 a1, unsigned int* a2)
     goto LABEL_32;
   }
 LABEL_31:
-  GameRoutine_575c0((__int64)v63, v23),
+  GameHr_575c0((__int64)v63, v23),
       v62 = COERCE_AS(__typeof__(v62),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
 LABEL_32:
@@ -450,7 +450,7 @@ LABEL_32:
         *(_QWORD*)(*(_QWORD*)(a1 + 64) + 16 * v31 + 8) = v38;
         (*v32)(v38);
         (*v33)(v38, 0, 1);
-        v39 = GameRoutine_5d210(a2[4]),
+        v39 = GameHr_5d210(a2[4]),
         v62 = COERCE_AS(__typeof__(v62),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         (*v34)(v38, v39);
@@ -486,7 +486,7 @@ LABEL_32:
         *(_QWORD*)(*v63 + 16 * v47 + 8) = v55;
         (*v48)(v55);
         (*v49)(v55, 0, 1);
-        v56 = GameRoutine_5d210(a2[4]),
+        v56 = GameHr_5d210(a2[4]),
         v62 = COERCE_AS(__typeof__(v62),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         (*v50)(v55, v56);
