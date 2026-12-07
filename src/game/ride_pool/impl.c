@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_876a40(_QWORD*, _QWORD*);
-__int64 GameRoutine_9331a0(__int64, __int64);
-__int64 GameRoutine_93bb80(__int64);
-__int64 GameRoutine_93bf20(__int64*);
-__int64 GameRoutine_93d4a0(__int64*, __int64);
+__int64 Unit_9331a0(__int64, __int64);
+__int64 RidePool_93bb80(__int64);
+__int64 RidePool_93bf20(__int64*);
+__int64 RidePool_93d4a0(__int64*, __int64);
 __int64 List_93b820(__int64 result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_RidePool_List_vtable[])();
@@ -88,9 +88,9 @@ __int64 Impl_Unknown8_93e920(__int64 a1, __int64 a2, int a3)
 
   v3 = *(__int64**)(a1 + 16);
   if (a3 > 2) {
-    return GameRoutine_93d4a0(*(__int64**)(a1 + 16), a2);
+    return RidePool_93d4a0(*(__int64**)(a1 + 16), a2);
   }
-  GameRoutine_93bb80(*(_QWORD*)(a1 + 16));
+  RidePool_93bb80(*(_QWORD*)(a1 + 16));
   v5 = *(int*)(a2 + 20);
   v6 = *(_QWORD*)(a2 + 8);
   *(_DWORD*)(a2 + 20) = v5 + 1;
@@ -101,11 +101,11 @@ __int64 Impl_Unknown8_93e920(__int64 a1, __int64 a2, int a3)
     v9 = (unsigned __int64)v8 << 6;
     v10 = 0;
     do {
-      GameRoutine_9331a0(v3[15] + v10, a2);
+      Unit_9331a0(v3[15] + v10, a2);
       v10 += 64;
     } while (v9 != v10);
   }
-  return GameRoutine_93bf20(v3);
+  return RidePool_93bf20(v3);
 }
 
 #pragma GCC visibility pop
