@@ -4872,9 +4872,9 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 153050,136,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_create
 1530e0,80,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_destroy
 153130,32,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_enter
-153160,272,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_leave
+153160,292,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_leave
 1532a0,64,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_wait
-153300,104,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_wait_for
+153300,148,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_wait_for
 1533e0,184,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_submit
 1534a0,252,verified,src/nn/nlibsdk/nlib_taskgroup.cpp,nnmem_nlib_taskgroup_then
 1535c0,320,verified,src/nn/nlibsdk/nlib_threadpool.cpp,nnmem_nlib_threadpool_submit_sync
@@ -6690,7 +6690,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1a06a0,324,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver18GetHostStringErrorEj
 1a07f0,548,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver17ResolverGetOptionEPNS0_14ResolverOptionENS0_17ResolverOptionKeyE
 1a0ab0,332,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver17GetGaiStringErrorEj
-1a0c10,312,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver17ResolverSetOptionERKNS0_14ResolverOptionE
+1a0c10,376,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver17ResolverSetOptionERKNS0_14ResolverOptionE
 1a0dc0,176,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver21SetSupportedProtocolsEj
 1a0e70,172,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver21GetSupportedProtocolsEPj
 1a0f20,180,verified,src/nn/socket/resolver/client/resolver_client.cpp,_ZN2nn6socket8resolver30ResolverSetDnsAddressesRequestEPKNS0_10DnsAddressEj
@@ -17277,7 +17277,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4d86e0,104,verified,src/nn/movie/detail/hls_media_extractor.c,nn_movie_detail_HlsMediaExtractor_SignalAllTracks
 4d8750,20,verified,src/nn/movie/detail/hls_media_extractor.c,nn_movie_detail_HlsMediaExtractor_IsVideoTrack
 4d8770,376,verified,src/nn/movie/detail/hls_media_extractor.c,nn_movie_detail_HlsMediaExtractor_GetCacheConfig
-4d8900,1092,verified,src/nn/movie/detail/hls_media_extractor.c,nn_movie_detail_HlsMediaExtractor_QueueSamplesLoop
+4d8900,1320,verified,src/nn/movie/detail/hls_media_extractor.c,nn_movie_detail_HlsMediaExtractor_QueueSamplesLoop
 4d8ee0,1260,verified,src/nn/movie/detail/hls_media_extractor.c,hls_media_extractor_4d8ee0
 4d9640,152,verified,src/nn/movie/detail/hls_media_extractor.c,nn_movie_detail_HlsMediaExtractor_SetTrackSampleAvailableEventType
 4d96e0,124,verified,src/nn/movie/detail/hls_media_extractor_handler.c,nn_movie_detail_HlsMediaExtractorHandler_HlsMediaExtractorHandler
@@ -24462,7 +24462,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 627b10,196,verified,src/nvidia/unplaced_4.c,nvidia_627b10
 627be0,220,verified,src/nvidia/unplaced_4.c,nvidia_627be0
 627cd0,256,verified,src/nvidia/unplaced_4.c,nvidia_627cd0
-627de0,428,verified,src/nvidia/unplaced_4.c,nvidia_627de0
+627de0,704,verified,src/nvidia/unplaced_4.c,nvidia_627de0
 6280e0,108,verified,src/nvidia/unplaced_11.c,nvidia_6280e0
 628160,780,verified,src/nvidia/spooky_hash.c,NvSpookyHashShort
 628520,328,verified,src/nvidia/sha1.c,NvSha1Final
@@ -34251,7 +34251,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8300c0,132,verified,src/llvm-libcxx/libcxx/src/unplaced_2.c,llvmlibcxx_libcxx_8300c0
 830194,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_830194
 8301b0,132,verified,src/llvm-libcxx/libcxx/src/unplaced_5.c,llvm_libcxx_libcxx_src_8301b0
-830290,268,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_830290
+830290,612,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_830290
 830500,156,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_830500
 8305c0,168,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_8305c0
 8306a0,160,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_8306a0
