@@ -115,11 +115,11 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 IKFoot_Destructor(_QWORD* a1);
-__int64 GameRoutine_112c460(__int64 result);
+__int64 game_character_112c460(__int64 result);
 extern __int128 GameData_1a83610;
-float GameRoutine_10a92a0(float32x4_t*, float, float);
+float llvm_libcxx_21_libcxx_include___functional_10a92a0(float32x4_t*, float, float);
 float powf(float, float);
-void GameRoutine_10a98e0(int8x16_t*, float, float, float);
+void llvm_libcxx_21_libcxx_include___functional_10a98e0(int8x16_t*, float, float, float);
 void IKFoot_Unknown4(__int64 a1);
 __int64 game_109f0c0(__int64 result, const char*);
 __int64 game_character_10b4f00(__int64 result, __int64, __int64);
@@ -1260,7 +1260,7 @@ void IKFoot_Unknown4(__int64 a1)
   }
   v10 = *(_QWORD*)(a1 + 120);
   if (v10 != 0) {
-    GameRoutine_112c460(v10),
+    game_character_112c460(v10),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s0", "=w"));
     v12 = v11;
   }
@@ -1284,7 +1284,7 @@ void IKFoot_Unknown4(__int64 a1)
     v20 = 0x1.9000000000000p+7f;
     do {
       v21 = (float*)(*(_QWORD*)(a1 + 80) + v17);
-      GameRoutine_10a92a0((float32x4_t*)(v21 - 41), *(float*)(a1 + 104), v4),
+      llvm_libcxx_21_libcxx_include___functional_10a92a0((float32x4_t*)(v21 - 41), *(float*)(a1 + 104), v4),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s0", "=w"));
       v17 += 192;
       if (*v21 < v20) {
@@ -1312,7 +1312,7 @@ void IKFoot_Unknown4(__int64 a1)
     v20 = v3;
   }
   for (; v13 != v26; v13 += 12) {
-    GameRoutine_10a98e0(v13, *(float*)(a1 + 32), v4,
+    llvm_libcxx_21_libcxx_include___functional_10a98e0(v13, *(float*)(a1 + 32), v4,
                         *(float*)(*(_QWORD*)(a1 + 8) + 8LL)),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s0", "=w"));
   }

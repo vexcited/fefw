@@ -5,8 +5,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* CharacterBuilder_1083bf0(_QWORD* result);
-__int64 GameRoutine_10bc1a0(void);
-__int64 GameRoutine_10bc340(__int64);
+__int64 GameHr_10bc1a0(void);
+__int64 TumbleHorse_Unknown5(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*game_character_CharacterDie_Body_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -14,7 +14,7 @@ __int64 TumbleHuman_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "TumbleHuman_DeletingDestructor");
 __int64 TumbleHuman_Unknown5(__int64 a1);
 __int64 TumbleHuman_10bbbb0(__int64 result);
-__int64 GameRoutine_10bc1a0_alt1(__int64) __asm__("GameRoutine_10bc1a0");
+__int64 GameRoutine_10bc1a0_alt1(__int64) __asm__("GameHr_10bc1a0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void TumbleHuman_DeletingDestructor(_QWORD* a1);
@@ -408,7 +408,7 @@ LABEL_6:
 
 __int64 TumbleHuman_Unknown5(__int64 a1)
 {
-  GameRoutine_10bc340(a1);
+  TumbleHorse_Unknown5(a1);
   return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 16LL))(a1);
 }
 

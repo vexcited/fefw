@@ -3,15 +3,15 @@
 #include "decomp/pseudo_float.h"
 
 #pragma GCC visibility push(hidden)
-int GameRoutine_1a09fd0(__int64);
-void GameRoutine_1a09fe0(__int64);
-float GameRoutine_1a0a550(float, float);
+int __cxa_guard_acquire_plt(__int64);
+void __cxa_guard_release_plt(__int64);
+float powf_plt(float, float);
 float32x4_t GameRoutine_621c90(float32x4_t*, float32x4_t*);
 
-__int64 GameRoutine_109f1e0(__int64, _BYTE*);
-__int64 GameRoutine_109f3c0(_QWORD, _QWORD, _QWORD);
+__int64 game_109f1e0(__int64, _BYTE*);
+__int64 game_109f3c0(_QWORD, _QWORD, _QWORD);
 __int64 math_Mtx43_SetRotate(_QWORD, _QWORD);
-__n128 GameRoutine_109d5e0(unsigned int*);
+__n128 GameHr_109d5e0(unsigned int*);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int128 GameData_1a83610;
 extern __int64 (*GameData_200c6e0[])();
@@ -21,13 +21,13 @@ extern __int64 (*GameData_200c860[])();
 extern __int64 (*GameData_200c8e0[])();
 extern __int64 (*GameData_200c960[])();
 extern __int64 (*game_character_IKChariot_vtable[])();
-void GameRoutine_109d2e0(__int64, __int64, __int64, __int64, unsigned int);
+void game_109d2e0(__int64, __int64, __int64, __int64, unsigned int);
 void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3);
 __n128 IKChariot_Destructor(__int64 a1);
 long double game_character_IKChariot_IKChariot_lambda5_Invoke(__int64 a1,
                                                               __int64 a2,
                                                               _DWORD** a3);
-__int64 GameRoutine_1085a10(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_character_1085a10(_QWORD, _QWORD, _QWORD, _QWORD);
 unsigned int __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_212c2f0;
@@ -35,8 +35,8 @@ extern _UNKNOWN* GameData_212c558;
 extern _UNKNOWN GameData_21a6190;
 extern __int128 GameData_21a6180;
 extern __int64 GameData_212d270;
-float GameRoutine_1062d90(float*, float*);
-float GameRoutine_a5e890(float, float);
+float game_1062d90(float*, float*);
+float game_templates_a5e890(float, float);
 float powf(float, float);
 float32x4_t
 math_Mtx43_SetRotate_alt1(float32x4_t*,
@@ -52,7 +52,7 @@ long double game_character_IKChariot_IKChariot_lambda4_Invoke(__int64 a1,
                                                               _DWORD** a3);
 __attribute__((swiftcall)) void
     GameRoutine_1085a10_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
-                             _QWORD) __asm__("GameRoutine_1085a10");
+                             _QWORD) __asm__("game_character_1085a10");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 extern _UNKNOWN* GameData_212c188;
@@ -171,24 +171,24 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
   v14 = a2[51];
   if (v14 != 0) {
     v15 = a2[56];
-    if (v15 != 0 && GameRoutine_109f1e0(a2[51], "Jnt_C_Hip") != 0) {
+    if (v15 != 0 && game_109f1e0(a2[51], "Jnt_C_Hip") != 0) {
       v23_.v23[0] = "Jnt_C_Hip";
       v23_.v23[1] = "Loc_LH_C_Trans";
       v23_.v23[2] = "Loc_RH_C_Trans";
       v23_.v23[3] = "Jnt_L_Wheel";
       v23_.v24 = "Jnt_R_Wheel";
       v23_.v25 = "Jnt_C_Fulcrum";
-      if ((GameRoutine_109f3c0(v15, v23_.v23, 6) & 1) != 0) {
+      if ((game_109f3c0(v15, v23_.v23, 6) & 1) != 0) {
         *(_QWORD*)(a1 + 40) = v15;
-        *(_QWORD*)(a1 + 48) = GameRoutine_109f1e0(v15, "Jnt_L_Wheel");
-        *(_QWORD*)(a1 + 56) = GameRoutine_109f1e0(v15, "Jnt_R_Wheel");
-        v16 = GameRoutine_109f1e0(v15, "Jnt_C_Fulcrum");
+        *(_QWORD*)(a1 + 48) = game_109f1e0(v15, "Jnt_L_Wheel");
+        *(_QWORD*)(a1 + 56) = game_109f1e0(v15, "Jnt_R_Wheel");
+        v16 = game_109f1e0(v15, "Jnt_C_Fulcrum");
         *(_QWORD*)(a1 + 64) = v16;
         if (v16 != 0 && *(_QWORD*)(a1 + 48) != 0 && *(_QWORD*)(a1 + 56) != 0) {
           v23_.v23[0] = GameData_200c6e0;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          GameRoutine_109d2e0(v5, v14, (__int64)"Jnt_C_Hip", (__int64)v23_.v23,
+          game_109d2e0(v5, v14, (__int64)"Jnt_C_Hip", (__int64)v23_.v23,
                               0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v17 = 32;
@@ -204,7 +204,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c760;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          GameRoutine_109d2e0(v6, v15, (__int64)"Jnt_C_Hip", (__int64)v23_.v23,
+          game_109d2e0(v6, v15, (__int64)"Jnt_C_Hip", (__int64)v23_.v23,
                               0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v18 = 32;
@@ -220,7 +220,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c7e0;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          GameRoutine_109d2e0(v4, v15, (__int64)"Loc_LH_C_Trans",
+          game_109d2e0(v4, v15, (__int64)"Loc_LH_C_Trans",
                               (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v19 = 32;
@@ -236,7 +236,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c860;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          GameRoutine_109d2e0(v7, v15, (__int64)"Loc_RH_C_Trans",
+          game_109d2e0(v7, v15, (__int64)"Loc_RH_C_Trans",
                               (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v20 = 32;
@@ -252,7 +252,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c8e0;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          GameRoutine_109d2e0(v8, v15, (__int64)"Jnt_L_Wheel",
+          game_109d2e0(v8, v15, (__int64)"Jnt_L_Wheel",
                               (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v21 = 32;
@@ -268,7 +268,7 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
           v23_.v23[0] = GameData_200c960;
           v23_.v23[1] = a1;
           v23_.v24 = (const char*)v23_.v23;
-          GameRoutine_109d2e0(v9, v15, (__int64)"Jnt_R_Wheel",
+          game_109d2e0(v9, v15, (__int64)"Jnt_R_Wheel",
                               (__int64)v23_.v23, 0);
           if (v23_.v24 == (const char*)v23_.v23) {
             v22 = 32;
@@ -321,14 +321,14 @@ float IKChariot_Unknown3(__int64 a1, float result)
       *(float*)(a1 + 352) = v10;
       *(float*)(a1 + 356) =
           v6[78] *
-          (float)(v9 * (float)((float)((float)(GameRoutine_a5e890(
+          (float)(v9 * (float)((float)((float)(game_templates_a5e890(
                                                    v10 * v6[79],
                                                    0x1.4000000000000p+2f) *
                                                0x1.0000000000000p-1f) +
                                        0x1.0000000000000p-1f) *
                                0x1.99999a0000000p-5f));
       result = v6[80] *
-               (float)(v9 * (float)(GameRoutine_a5e890(
+               (float)(v9 * (float)(game_templates_a5e890(
                                         -(float)(*(float*)(a1 + 352) * v6[81]),
                                         0x0.0p+0f) *
                                     0x1.99999a0000000p-6f));
@@ -349,32 +349,32 @@ __n128 IKChariot_Destructor(__int64 a1)
   __int64 v8;
 
   *(_QWORD*)a1 = game_character_IKChariot_vtable;
-  GameRoutine_109d5e0((unsigned int*)(a1 + 232));
+  GameHr_109d5e0((unsigned int*)(a1 + 232));
   v2 = *(_QWORD*)(a1 + 256);
   if (v2 != 0) {
     std___1___shared_weak_count___release_weak(v2);
   }
-  GameRoutine_109d5e0((unsigned int*)(a1 + 200));
+  GameHr_109d5e0((unsigned int*)(a1 + 200));
   v3 = *(_QWORD*)(a1 + 224);
   if (v3 != 0) {
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_109d5e0((unsigned int*)(a1 + 168));
+  GameHr_109d5e0((unsigned int*)(a1 + 168));
   v4 = *(_QWORD*)(a1 + 192);
   if (v4 != 0) {
     std___1___shared_weak_count___release_weak(v4);
   }
-  GameRoutine_109d5e0((unsigned int*)(a1 + 136));
+  GameHr_109d5e0((unsigned int*)(a1 + 136));
   v5 = *(_QWORD*)(a1 + 160);
   if (v5 != 0) {
     std___1___shared_weak_count___release_weak(v5);
   }
-  GameRoutine_109d5e0((unsigned int*)(a1 + 104));
+  GameHr_109d5e0((unsigned int*)(a1 + 104));
   v6 = *(_QWORD*)(a1 + 128);
   if (v6 != 0) {
     std___1___shared_weak_count___release_weak(v6);
   }
-  result = GameRoutine_109d5e0((unsigned int*)(a1 + 72));
+  result = GameHr_109d5e0((unsigned int*)(a1 + 72));
   v8 = *(_QWORD*)(a1 + 96);
   if (v8 != 0) {
     return std___1___shared_weak_count___release_weak(v8);
@@ -1495,13 +1495,13 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
                                 memory_order_acquire) &
            1) == 0) {
         v63 = v25;
-        v33 = GameRoutine_1a09fd0((__int64)&GameData_21a6190);
+        v33 = __cxa_guard_acquire_plt((__int64)&GameData_21a6190);
         v25 = v63;
         if (v33 != 0) {
           v34 = *((_QWORD*)GameData_212c558 + 1);
           *(_QWORD*)&GameData_21a6180 = *(_QWORD*)GameData_212c558;
           *((_QWORD*)&GameData_21a6180 + 1) = v34;
-          GameRoutine_1a09fe0((__int64)&GameData_21a6190);
+          __cxa_guard_release_plt((__int64)&GameData_21a6190);
           v25 = v63;
         }
       }
@@ -1697,7 +1697,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
                       int32x2_t,
                       LANES128_OF(vextq_s8(v12[2], v12[2], 8u)).n128_u64[0])))
               .n64_u64[0];
-      v47 = GameRoutine_1062d90((float*)&v70, (float*)&v65_.v65);
+      v47 = game_1062d90((float*)&v70, (float*)&v65_.v65);
       v48 = *(float*)(*(_QWORD*)GameData_212d270 + 208LL);
       if (v48 > 0x0.0p+0f) {
         v49 = -(float)((float)((float)(v47 / 0x1.921fb60000000p+0f) +
@@ -1712,7 +1712,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
           v64 = -(float)((float)((float)(v47 / 0x1.921fb60000000p+0f) +
                                  -0x1.0000000000000p+0f) *
                          v31);
-          v51 = GameRoutine_1a0a550(0x1.0000000000000p+0f - v48,
+          v51 = powf_plt(0x1.0000000000000p+0f - v48,
                                     v50 * 0x1.df851e0000000p+4f);
           v52 = a1 + 4LL * a3;
           v53 = 0x1.0000000000000p+0f - v51;

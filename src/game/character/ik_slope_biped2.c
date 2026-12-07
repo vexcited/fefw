@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d2b5f0(_QWORD, double);
+__int64 GameHr_d2b5f0(_QWORD, double);
 __int64 strlen(_QWORD);
 __int64 strncmp(_QWORD, _QWORD, _QWORD);
 extern __int64 (*eft_ClampCurve_ptr)();
 bool IKSlopeBiped2_112c3b0(_BOOL8 result, double a2);
 __attribute__((swiftcall)) void
-GameRoutine_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
-__int64 GameRoutine_d2b5f0_alt1(_QWORD) __asm__("GameRoutine_d2b5f0");
+game_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
+__int64 GameRoutine_d2b5f0_alt1(_QWORD) __asm__("GameHr_d2b5f0");
 __int64 IKSlopeBiped2_112c3b0_alt1(_QWORD) __asm__("IKSlopeBiped2_112c3b0");
 extern __int64 GameData_21d8778;
 float math_Vec3_Angle(_QWORD, _QWORD);
@@ -149,7 +149,7 @@ float IKSlopeBiped2_Unknown3(float32x4_t* a1)
                 (float)(*(float*)(v1 + 248) * -0x1.1df46a0000000p-6f);
           if (v12 > 0.0f) {
             LANES128(v11).n128_f32[0] = v12 / LANES128(v11).n128_f32[0];
-            GameRoutine_109da60((void*)(&v32), &v34, &v33, v11);
+            game_109da60((void*)(&v32), &v34, &v33, v11);
             a1 = v3;
             LANES128(v13).n128_u64[0] = LANES128(v32).n128_u64[0];
             LANES128(v13).n128_u64[1] = LANES128(v32).n128_u32[2];
@@ -195,7 +195,7 @@ bool IKSlopeBiped2_112c3b0(_BOOL8 result, double a2)
     v2 = *(_QWORD*)(*(_QWORD*)(result + 72) + 96LL);
     result = false;
     if (v2 != 0) {
-      v3 = GameRoutine_d2b5f0(*(_QWORD*)(v2 + 32) + 72LL, a2);
+      v3 = GameHr_d2b5f0(*(_QWORD*)(v2 + 32) + 72LL, a2);
       if ((v3 & 0x100000000LL) != 0) {
         v4 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v2 + 24) + 72LL) +
                         104LL * (int)v3);

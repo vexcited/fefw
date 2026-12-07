@@ -7,7 +7,7 @@ __attribute__((swiftcall)) void GameRoutine_d2b700(PSEUDO_X8, _QWORD);
 __int64 AnimLayerCtrlModule_ce3880(_QWORD, _QWORD, _QWORD, float);
 __int64 CharacterModel_1070c00(_QWORD, _QWORD);
 __int64 GameRoutine_1079580(_QWORD, _QWORD, float, float, float);
-__int64 GameRoutine_108c760(_QWORD);
+__int64 game_108c760(_QWORD);
 __int64 SkeletalBlendCallback_ce4b70(_QWORD, _QWORD, float);
 __int64 SkeletalBlendCallback_ce4ec0(_QWORD, _QWORD, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
@@ -16,7 +16,7 @@ extern __int64 GameData_22356f0;
 extern __int64 GameData_22356f8;
 extern __int64 GameData_2235708;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD);
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 void* GameRoutine_1070860(__int64, int);
 __int64 CharacterAnimator_Unknown8(__int64 a1);
 __int64 CharacterAnimator_1079d90(__int64 a1, __int64 a2);
@@ -46,7 +46,7 @@ void SkeletalBlendCallback_ce4b70_alt1(__int64, int, __n128) __asm__(
     "SkeletalBlendCallback_ce4b70");
 void __attribute__((noreturn)) GameRoutine_60a310();
 void __attribute__((noreturn))
-GameRoutine_8123d0_alt1() __asm__("GameRoutine_8123d0");
+GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 float CharacterAnimator_1079580(__int64 a1, int a2, long double a3, float a4,
                                 float a5);
 float CharacterAnimator_107a200(__int64 a1, long double a2);
@@ -569,7 +569,7 @@ __int64 CharacterAnimator_1079e10(__int64 a1)
   __int64 v18;
   char v19;
 
-  v2 = GameRoutine_108c760(*(unsigned int*)(a1 + 120));
+  v2 = game_108c760(*(unsigned int*)(a1 + 120));
   if ((v2 & 1) != 0) {
     goto LABEL_28;
   }
@@ -608,7 +608,7 @@ __int64 CharacterAnimator_1079e10(__int64 a1)
 LABEL_12:
   if (v7 == 0) {
     if ((*(_BYTE*)(v4 + 124) & 1) == 0) {
-      GameRoutine_8123d0(v2);
+      GameHr_8123d0(v2);
     }
     v8 = *(_QWORD*)(*(_QWORD*)(v4 + 96) + 56LL * *(int*)(v4 + 120) + 16);
     if ((v8 & 0x100000000LL) == 0) {
@@ -737,7 +737,7 @@ LABEL_5:
       if (v11 == 0) {
       LABEL_16:
         if ((*(_BYTE*)(v7 + 124) & 1) == 0) {
-          GameRoutine_8123d0(a1);
+          GameHr_8123d0(a1);
         }
         v12 = *(_QWORD*)(*(_QWORD*)(v7 + 96) + 56LL * *(int*)(v7 + 120) + 16);
         if ((v12 & 0x100000000LL) == 0) {
@@ -1136,7 +1136,7 @@ __int64 CharacterAnimator_107a6f0(__int64 a1)
   }
 LABEL_11:
   if ((*(_BYTE*)(v2 + 124) & 1) == 0) {
-    GameRoutine_8123d0(a1);
+    GameHr_8123d0(a1);
   }
   v6 = *(_QWORD*)(*(_QWORD*)(v2 + 96) + 56LL * *(int*)(v2 + 120) + 16);
   if ((v6 & 0x100000000LL) == 0) {

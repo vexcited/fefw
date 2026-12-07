@@ -4,13 +4,13 @@
 
 #pragma GCC visibility push(hidden)
 
-_DWORD* GameRoutine_10ad920(_DWORD* result, _BYTE*);
+_DWORD* GameHr_10ad920(_DWORD* result, _BYTE*);
 __attribute__((swiftcall)) void math_6221a0(PSEUDO_X8, float32x4_t*);
 __attribute__((swiftcall)) void math_Quat_FromEulerianAngle(PSEUDO_X8, float*);
 __int128* math_6225d0();
 __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, double);
 __int64 AnimLayerCtrlModule_ce3970(__int64, __int64, __int64, int, float);
-__int64 GameRoutine_ce3010(__int64, __int64, __int64, unsigned int,
+__int64 GameHr_ce3010(__int64, __int64, __int64, unsigned int,
                            unsigned int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -38,16 +38,16 @@ extern char* GameData_2008fe0;
 extern char GameData_1a9f09e;
 extern int* GameData_212df08;
 extern int* GameData_212ed88;
-float GameRoutine_10d9570(_QWORD*);
+float GameHr_10d9570(_QWORD*);
 int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 int strcmp(const char*, const char*);
 unsigned __int64 strlen(const char*);
 void GameHr_10d93e0(_QWORD*, int);
-void GameRoutine_111d7a0(__int64, int);
+void game_111d7a0(__int64, int);
 void GameRoutine_7d6200(__int64*, _DWORD*);
 void GameRoutine_98f140(__int64*, _QWORD*);
-void GameRoutine_a8c0c0(__int64);
+void GameHr_a8c0c0(__int64);
 void SkeletalBlendCallback_ce3be0(_QWORD*, const char**, __int64, unsigned int,
                                   int, float);
 void __attribute__((noreturn)) GameRoutine_60a210();
@@ -284,7 +284,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
   v6 = result;
   if (v4 == 0) {
     result =
-        (__int64)GameRoutine_10ad920((_DWORD*)(v3 + 1432), GameData_1abbaec);
+        (__int64)GameHr_10ad920((_DWORD*)(v3 + 1432), GameData_1abbaec);
     v7 = result;
     if (result == 0) {
       return result;
@@ -351,7 +351,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
         if (v63 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v63 + 8), 1u,
                                     memory_order_relaxed);
-          v64 = GameRoutine_10ad920((_DWORD*)(v62 + 1432), "BrowUp");
+          v64 = GameHr_10ad920((_DWORD*)(v62 + 1432), "BrowUp");
           if (atomic_fetch_add((atomic_ullong* volatile)(v63 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             v65 = v64;
@@ -361,7 +361,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
           }
         }
         else {
-          v64 = GameRoutine_10ad920((_DWORD*)(v62 + 1432), "BrowUp");
+          v64 = GameHr_10ad920((_DWORD*)(v62 + 1432), "BrowUp");
         }
         if (v64 != nullptr) {
           AnimLayerCtrlModule_ce3970(*v21, (__int64)(v64 + 10), v7 + 40, 6,
@@ -372,7 +372,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
         if (v67 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v67 + 8), 1u,
                                     memory_order_relaxed);
-          v68 = GameRoutine_10ad920((_DWORD*)(v66 + 1432), GameData_1af6361);
+          v68 = GameHr_10ad920((_DWORD*)(v66 + 1432), GameData_1af6361);
           if (atomic_fetch_add((atomic_ullong* volatile)(v67 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             v69 = v68;
@@ -382,7 +382,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
           }
         }
         else {
-          v68 = GameRoutine_10ad920((_DWORD*)(v66 + 1432), GameData_1af6361);
+          v68 = GameHr_10ad920((_DWORD*)(v66 + 1432), GameData_1af6361);
         }
         if (v68 != nullptr) {
           v70 = v68;
@@ -402,7 +402,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
     nn_os_LockMutex((__int64)GameData_212df28);
     v20 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          120, 16, 0);
-    GameRoutine_ce3010(v20, v2, v13, 8u, 4u);
+    GameHr_ce3010(v20, v2, v13, 8u, 4u);
     if ((atomic_load_explicit(v14, memory_order_acquire) & 1) == 0 &&
         __cxa_guard_acquire((__int64)GameData_212ed90) != 0) {
       *v16 = wld_Crc32(0, "AnimLayerCtrlModule", 0x13u);
@@ -520,7 +520,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
       v48 = (__int64)(v46 + 1);
     LABEL_70:
       *(_QWORD*)(v2 + 560) = v48;
-      GameRoutine_a8c0c0(v2);
+      GameHr_a8c0c0(v2);
       *(_BYTE*)(v2 + 576) = 1;
       nn_os_UnlockMutex((__int64)GameData_212df28);
       *v21 = v20;
@@ -576,7 +576,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                             memory_order_relaxed);
-  result = (__int64)GameRoutine_10ad920((_DWORD*)(v3 + 1432), GameData_1abbaec);
+  result = (__int64)GameHr_10ad920((_DWORD*)(v3 + 1432), GameData_1abbaec);
   v7 = result;
   if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -972,7 +972,7 @@ void game_character_10b4f00(__int64 a1, __int64 a2, __int64 a3)
                     *(_DWORD*)(a1 + 96) = LANES128(v45).n128_u32[1];
                     *(_QWORD*)(a1 + 80) =
                         *(_QWORD*)(v61 + 32) + ((__int64)(int)(v43 >> 4) << 6);
-                    GameRoutine_10d9570((_QWORD*)a1);
+                    GameHr_10d9570((_QWORD*)a1);
                     v54 = *(unsigned __int16*)(v46 + 56);
                     for (i = v20 + 1; i < v54; ++i) {
                       if (i != 0 && i != (_DWORD)v58 && i != (_DWORD)v37) {
@@ -1346,7 +1346,7 @@ LABEL_37:
   }
 LABEL_59:
   if ((v16 & 0x80) != 0) {
-    GameRoutine_111d7a0(a3, 0),
+    game_111d7a0(a3, 0),
         v62 = COERCE_AS(__typeof__(v62), PSEUDO_REGISTER(float, "s0", "=w")),
         v71 = COERCE_AS(__typeof__(v71), PSEUDO_REGISTER(float, "s0", "=w"));
     v63 = LANES64(a1[4]).n64_f32[0];
@@ -1372,7 +1372,7 @@ LABEL_59:
       }
       LANES64(a1[4]).n64_f32[1] = v69;
     }
-    GameRoutine_111d7a0(a3, 1),
+    game_111d7a0(a3, 1),
         v62 = COERCE_AS(__typeof__(v62), PSEUDO_REGISTER(float, "s0", "=w")),
         v71 = COERCE_AS(__typeof__(v71), PSEUDO_REGISTER(float, "s0", "=w"));
     v72 = LANES64(a1[5]).n64_f32[0];

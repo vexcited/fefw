@@ -6,7 +6,7 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 CmdBtlZoomIn_10a04e0(__int64*, float*, float*, __int64);
-__int64 GameRoutine_109fee0(_QWORD, float, float);
+__int64 GameHr_109fee0(_QWORD, float, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_200f0b0[])();
@@ -122,7 +122,7 @@ __int64 CharacterIshAppear_Unknown5(__int64 result)
   v14 = (float)(*(float*)(*(_QWORD*)(*(_QWORD*)(result + 8) + 496LL) + 16LL) *
                 0x1.0aefp+4f) /
         1000.0f;
-  result = GameRoutine_109fee0(result + 56, v12, v12 + v14);
+  result = GameHr_109fee0(result + 56, v12, v12 + v14);
   v15 = *(float*)(v5 + 84);
   v16 = *(float**)(v5 + 56);
   v17 = *(float**)(v5 + 64);

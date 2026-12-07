@@ -9,7 +9,7 @@ __attribute__((swiftcall)) void
 CharacterTrailVertex_d35500(PSEUDO_X8, float32x4_t**, float32x4_t result);
 __attribute__((swiftcall)) void
 CharacterTrailVertex_d35680(PSEUDO_X8, int8x16_t*, _QWORD*, float32x4_t*);
-__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_character_1116460(PSEUDO_X8, __int128*,
                                                        __int64, float*, _DWORD*,
@@ -20,10 +20,10 @@ __attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(
 __attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);
 __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int);
 __int64 CharacterTrailModule_d3c310(__int64);
-__int64 GameRoutine_10bc1a0(__int64);
-__int64 GameRoutine_10fec60(__int64 result, float);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_adf1e0(__int64, unsigned __int8*, unsigned __int64, __int64,
+__int64 GameHr_10bc1a0(__int64);
+__int64 GameHr_10fec60(__int64 result, float);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64 GameHr_adf1e0(__int64, unsigned __int8*, unsigned __int64, __int64,
                            int);
 __int64 ProcManager_10ff3b0(__int64);
 __int64 TumbleHorse_10bc820(__int64, unsigned int);
@@ -157,7 +157,7 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
         }
         memmove((__int64)v7, a2, a3);
         v7[a3] = 0;
-        v14 = (__int64*)GameRoutine_1a09ce0((__int64)&v56_.v56, "_Mask", 5u);
+        v14 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v56_.v56, "_Mask", 5u);
         v16 = v14[1];
         v15 = v14[2];
         v59_.v59 = *v14;
@@ -193,7 +193,7 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
         }
         memmove((__int64)v18, a2, a3);
         v18[a3] = 0;
-        v29 = (__int64*)GameRoutine_1a09ce0((__int64)&v53_.v53, "_NM", 3u);
+        v29 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v53_.v53, "_NM", 3u);
         v31 = v29[1];
         v30 = v29[2];
         v56_.v56 = *v29;
@@ -246,10 +246,10 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
             do {
               Material_addbe0((_QWORD*)*v40, (__int64)"co_pattern_change", 17,
                               1);
-              GameRoutine_adf1e0(*v40, "ScarMask", 8u, v42, v43);
+              GameHr_adf1e0(*v40, "ScarMask", 8u, v42, v43);
               v46 = *v40;
               v40 += 2;
-              GameRoutine_adf1e0(v46, "ScarNormal", 0xAu, v44, v45);
+              GameHr_adf1e0(v46, "ScarNormal", 0xAu, v44, v45);
             } while (v40 != v41);
           }
           if ((v56_.v56 & 1) != 0 && v56_.v58 != nullptr) {
@@ -338,7 +338,7 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
             Material_addbe0((_QWORD*)*v24, (__int64)"co_pattern_change", 17, 1);
             v27 = *v24;
             v24 += 2;
-            GameRoutine_adf1e0(v27, "ScarMask", 8u, v25, v26);
+            GameHr_adf1e0(v27, "ScarMask", 8u, v25, v26);
           } while (v24 != v23);
         }
         goto LABEL_62;
@@ -360,14 +360,14 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
           (void*)((__int64)&v59_.v59), *(_QWORD*)(*v10 + 13424),
           (__int64)"Graphics/Textures/character_default", 0x23u,
           (__int64)"CMN_Character_Scar_Default_Mask", 31, 0);
-      GameRoutine_adf1e0(*v8, "ScarMask", 8u, v59_.v59, v59_.v60);
+      GameHr_adf1e0(*v8, "ScarMask", 8u, v59_.v59, v59_.v60);
       llvm_libcxx_21_libcxx_include___vector_b34420(
           (void*)((__int64)&v56_.v56), *(_QWORD*)(*v10 + 13424),
           (__int64)"Graphics/Textures/character_default", 0x23u,
           (__int64)"CMN_Character_Default_NM", 24, 0);
       v11 = *v8;
       v8 += 2;
-      GameRoutine_adf1e0(v11, "ScarNormal", 0xAu, v56_.v56, v56_.v57);
+      GameHr_adf1e0(v11, "ScarNormal", 0xAu, v56_.v56, v56_.v57);
     } while (v8 != v9);
   }
 }
@@ -1641,7 +1641,7 @@ void game_character_10bda00(__int64 a1)
   v2 = game_109f1e0(*(_QWORD*)(a1 + 8), "Jnt_C_Hip");
   if (v2 != 0) {
     v3 = v2;
-    v4 = GameRoutine_10bc1a0(a1);
+    v4 = GameHr_10bc1a0(a1);
     v5 = *(int8x16_t*)(*(_QWORD*)(a1 + 8) + 304LL);
     *(_QWORD*)&v6 = LANES128(v5).n128_u32[0] | 0x4348000000000000LL;
     *((_QWORD*)&v6 + 1) = LANES128_OF(vextq_s8(v5, v5, 8u)).n128_u32[0];
@@ -1649,7 +1649,7 @@ void game_character_10bda00(__int64 a1)
     LANES128(v5).n128_u32[1] = -1027080192;
     LANES128(v5).n128_u64[1] = *((_QWORD*)&v6 + 1);
     v85 = v5;
-    GameRoutine_1085a10((void*)(&v87_.v87), v4 + 160, v86, &v85, 0);
+    game_character_1085a10((void*)(&v87_.v87), v4 + 160, v86, &v85, 0);
     v7 = *(float*)(v3 + 52);
     v8 = *((float*)&v87_.v87 + 1);
     v9 = *(_DWORD*)(a1 + 112);
@@ -1689,7 +1689,7 @@ void game_character_10bda00(__int64 a1)
           if (v19 == *GameData_212ed88) {
             if (*(_QWORD*)(v16 + 512) != v17 && *(_QWORD*)(v17 + 8) != 0) {
               AnimLayerCtrlModule_ce3880(*(_QWORD*)(v17 + 8), v15, 1);
-              v20 = *(_QWORD*)(GameRoutine_10bc1a0(a1) + 72);
+              v20 = *(_QWORD*)(GameHr_10bc1a0(a1) + 72);
               *(_DWORD*)(v20 + 120) = v14;
               *(_DWORD*)(v20 + 124) = 0;
             }
@@ -1697,7 +1697,7 @@ void game_character_10bda00(__int64 a1)
           }
         }
       }
-      v21 = GameRoutine_10bc1a0(a1);
+      v21 = GameHr_10bc1a0(a1);
       if (v21 != 0 && (*(_BYTE*)(v21 + 340) & 9) == 0 && *v12 != 0) {
         v79 = *(_QWORD*)(*v12 + 128);
         if (v79 != 0) {
@@ -1708,7 +1708,7 @@ void game_character_10bda00(__int64 a1)
       if ((*(_BYTE*)(a1 + 16) & 1) != 0) {
         goto LABEL_21;
       }
-      v67 = GameRoutine_10bc1a0(a1);
+      v67 = GameHr_10bc1a0(a1);
       if (v67 == 0) {
         goto LABEL_21;
       }
@@ -1740,7 +1740,7 @@ void game_character_10bda00(__int64 a1)
     LABEL_68:
       if (*v12 == 0 || (v80 = *(_QWORD*)(*v12 + 8)) == 0 || (v69 & 1) != 0 ||
           (*(_DWORD*)(v80 + 112) & 0x10000000) == 0) {
-        GameRoutine_10fec60(v68, 0x1.ddddde0000000p-2f);
+        GameHr_10fec60(v68, 0x1.ddddde0000000p-2f);
       }
       goto LABEL_21;
     }
@@ -1781,7 +1781,7 @@ LABEL_23:
   else {
     v22 = 0x1.0000000000000p-1f;
   }
-  v23 = GameRoutine_10bc1a0(a1);
+  v23 = GameHr_10bc1a0(a1);
   v24 = *(_QWORD*)(a1 + 8);
   *(_QWORD*)&v87_.v87 = GameData_20077d8;
   *((_QWORD*)&v87_.v87 + 1) = v23;
@@ -1810,7 +1810,7 @@ LABEL_31:
   *((_QWORD*)&v29 + 1) = DWORD2(v27);
   *(_OWORD*)(a1 + 64) = v28;
   *(_OWORD*)(a1 + 80) = v29;
-  v30 = GameRoutine_10bc1a0(a1);
+  v30 = GameHr_10bc1a0(a1);
   v31 = *(_QWORD*)(v30 + 392);
   v32 = *(_QWORD*)(v30 + 400);
   if (v32 == 0) {

@@ -16,7 +16,7 @@ __int64 CharacterAim_DeletingDestructor_alt1(__int64 a1) __asm__(
 extern __int64 (*GameData_2009208[])();
 extern __int64 (*GameData_2009288[])();
 extern __int64 (*GameData_2009308[])();
-void GameRoutine_109d2e0(__int64, __int64, __int64, __int64, int);
+void game_109d2e0(__int64, __int64, __int64, __int64, int);
 float game_character_CharacterAim_Start(__int64 a1, _DWORD* a2, float a3);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -54,8 +54,8 @@ game_character_CharacterAim_Start_lambda1_Invoke(float32x4_t* result,
 float32x4_t*
 game_character_CharacterAim_Start_lambda2_Invoke(float32x4_t* result,
                                                  __int64 a2, float32x4_t** a3);
-double GameRoutine_1a09f70(double);
-double GameRoutine_1a09f80(double);
+double sin_plt(double);
+double cos_plt(double);
 float task_618640(int, float result, float, float, float);
 unsigned int* GameRoutine_109d5e0_alt1(unsigned int* result);
 
@@ -226,7 +226,7 @@ LABEL_9:
   v22_.v22[0] = v10;
   v22_.v22[1] = a1;
   v22_.v23 = v22_.v22;
-  GameRoutine_109d2e0(v8, v7, (__int64)v11, (__int64)v22_.v22, 0);
+  game_109d2e0(v8, v7, (__int64)v11, (__int64)v22_.v22, 0);
   if (v22_.v23 == v22_.v22) {
     v12 = 32;
   }
@@ -486,8 +486,8 @@ game_character_CharacterAim_Start_lambda0_Invoke(float32x4_t* result,
         __cxa_guard_release((__int64)&GameData_21a61b0);
       }
       v39 = *(float*)(LANES128(*(v3)).n128_u64[1] + 324) * 0x1.0000000000000p-1;
-      v40 = GameRoutine_1a09f80(v39);
-      v41 = GameRoutine_1a09f70(v39);
+      v40 = cos_plt(v39);
+      v41 = sin_plt(v39);
       *(float*)&v42 = v40 + PSEUDO_UNFUSED(v41 * 0x0.0p+0);
       LANES128(v43).n128_u64[0] = GameData_21a61a0;
       *(float*)&v44 = PSEUDO_UNFUSED(v41 * -0x0.0p+0) + v40 * 0x0.0p+0;

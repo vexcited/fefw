@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterBuilder_1084400(_QWORD, _QWORD);
-__int64 GameRoutine_66ae00(_QWORD);
+__int64 GameHr_66ae00(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
@@ -32,11 +32,11 @@ extern __int64* GameData_21320e8;
 extern __int64 GameData_21c9668;
 extern __int64 game_script_hub_g_frame_counter;
 extern char* GameData_2008550[4];
-unsigned __int64 GameRoutine_d2b5f0(__int64);
-void GameRoutine_66ae00_alt1(__int64*) __asm__("GameRoutine_66ae00");
+unsigned __int64 GameHr_d2b5f0(__int64);
+void GameRoutine_66ae00_alt1(__int64*) __asm__("GameHr_66ae00");
 __n128 game_character_CharacterSelfie_Start(__int64 a1, char a2, __int64* a3);
 __int64 CharacterSelfie_10a6b90();
-__int64 GameRoutine_66ae00_alt2(__int64 result) __asm__("GameRoutine_66ae00");
+__int64 GameRoutine_66ae00_alt2(__int64 result) __asm__("GameHr_66ae00");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void CharacterBuilder_1084400_alt2(__int64,
@@ -70,9 +70,9 @@ void game_character_CharacterSelfie_Start_lambda0_Invoke(__int64 a1);
 __int64 CharacterSelfie_10a6ac0_alt2(__int64 result);
 __int64 nn_os_ConvertToTimeSpan_alt2(_QWORD);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
-double GameRoutine_1a09ff0(double, double);
-float GameRoutine_1a0a550(float, float);
-long double GameRoutine_1a0a000(long double, long double);
+double atan2_plt(double, double);
+float powf_plt(float, float);
+long double asin_plt(long double, long double);
 long double GameRoutine_1a09ff0_alt1(double, double);
 
 __n128 CharacterSelfie_Destructor(_QWORD* a1)
@@ -236,7 +236,7 @@ LABEL_17:
   }
   v14 = *(_QWORD*)(*(_QWORD*)(v4 + 72) + 96LL);
   if (v14 != 0) {
-    v15 = GameRoutine_d2b5f0(*(_QWORD*)(v14 + 32) + 72LL),
+    v15 = GameHr_d2b5f0(*(_QWORD*)(v14 + 32) + 72LL),
     result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     if ((v15 & 0x100000000LL) != 0) {
       v16 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v14 + 24) + 72LL) +
@@ -1062,7 +1062,7 @@ LABEL_41:
   if (*(double*)&v56 < -0x1.0000000000000p+0) {
     *(double*)&v56 = -0x1.0000000000000p+0;
   }
-  v57 = GameRoutine_1a0a000(v56, v55);
+  v57 = asin_plt(v56, v55);
   v58 = *(double*)&v57;
   *(float*)&v57 =
       vmuls_lane_f32(LANES128(v127).n128_f32[0],
@@ -1414,7 +1414,7 @@ LABEL_58:
               v111 = 0x1.3333340000000p-2f;
             }
             v110 = 0x1.0000000000000p+0f -
-                   GameRoutine_1a0a550(v111, v109 * 0x1.df851e0000000p+4f);
+                   powf_plt(v111, v109 * 0x1.df851e0000000p+4f);
           }
           v112 = *(float*)(v1 + 188) +
                  (float)((float)(v108 - *(float*)(v1 + 188)) * v110);

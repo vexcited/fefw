@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10b5f80(_QWORD);
+__int64 GameHr_10b5f80(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
@@ -22,7 +22,7 @@ void CharacterWeaponAnimator_Unknown7(_QWORD* a1, double a2, double a3,
                                       double a6);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_10b5f80_alt1(__int64) __asm__("GameRoutine_10b5f80");
+void GameRoutine_10b5f80_alt1(__int64) __asm__("GameHr_10b5f80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 CharacterWeaponAnimator_Destructor(__int64 a1);

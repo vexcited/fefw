@@ -39,7 +39,7 @@ CharacterSound_10962d0(__attribute__((swift_indirect_result)) void*,
                        __int64* result, __int64, unsigned __int64);
 __int64 CharacterAnimatorSound_10f8000_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "CharacterAnimatorSound_10f8000");
-__int64 GameRoutine_190240(_QWORD);
+__int64 GameHr_190240(_QWORD);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __int64 snd_fnd_WeakHandle_get(_QWORD, long double);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
@@ -1173,7 +1173,7 @@ game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda0_Invoke(
       }
       else {
         v27 = snd_fnd_WeakHandle_get(&v35_.v35, v25);
-        result = GameRoutine_190240(v27 + 88);
+        result = GameHr_190240(v27 + 88);
         if (result == 0 || (result = strstr(result, "_lp")) == 0) {
           if ((v5 & 1) == 0) {
             return result;

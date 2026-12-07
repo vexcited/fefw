@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_bd7d60(__int64 result);
+__int64 game_character_bd7d60(__int64 result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterMaterial_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_bd7800(__int64);
+void CharacterMaterial_bd7800(__int64);
 __int64 CharacterMaterialBody_Unknown7(_QWORD* a1);
 __int64 CharacterMaterialBody_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "CharacterMaterialBody_DeletingDestructor");
@@ -34,7 +34,7 @@ __int64 CharacterMaterialBody_Unknown7(_QWORD* a1)
   double v14;
   __int64 v15;
 
-  GameRoutine_bd7800((__int64)a1);
+  CharacterMaterial_bd7800((__int64)a1);
   v2 = a1[33];
   v3 = *(_QWORD*)(a1[30] + 24LL);
   if (v2 != 0) {
@@ -51,7 +51,7 @@ __int64 CharacterMaterialBody_Unknown7(_QWORD* a1)
     (*(void (**)(__int64, const char*, __int64, float))(*(_QWORD*)v7 + 16LL))(
         v7, "RootPositionY", 13, v4);
   }
-  result = GameRoutine_bd7d60((__int64)a1);
+  result = game_character_bd7d60((__int64)a1);
   v9 = a1[35];
   if (v9 != 0) {
     v10 = a1[36];

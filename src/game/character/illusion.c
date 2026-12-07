@@ -16,7 +16,7 @@ extern _UNKNOWN* GameData_212df10;
 extern __int64 (*GameData_200eb60[])();
 extern int GameData_21f4d44;
 extern int* GameData_212df08;
-void GameRoutine_109d740(__int64, __int64, _QWORD*, unsigned int);
+void GameHr_109d740(__int64, __int64, _QWORD*, unsigned int);
 __int64 game_character_Illusion_Illusion_lambda0_Invoke_11040c0(__int64 result,
                                                                 __int64 a2);
 __int64 game_character_Illusion_Illusion_lambda0_Invoke_1104b20(__int64 result);
@@ -133,7 +133,7 @@ __int64 game_character_Illusion_Illusion_lambda0_Invoke_11040c0(__int64 result,
   v85_.v86 = v6;
   v85_.v87 = v85_.v85;
   *(_BYTE*)(v6 + 289) = v11;
-  GameRoutine_109d740(v4 + 16, v6, v85_.v85, 5u);
+  GameHr_109d740(v4 + 16, v6, v85_.v85, 5u);
   result = (__int64)v85_.v87;
   if (v85_.v87 == v85_.v85) {
     v12 = 32;
@@ -165,7 +165,7 @@ LABEL_13:
     v85_.v86 = v13;
     v85_.v87 = v85_.v85;
     *(_BYTE*)(v13 + 289) = v18;
-    GameRoutine_109d740(v4 + 48, v13, v85_.v85, 5u);
+    GameHr_109d740(v4 + 48, v13, v85_.v85, 5u);
     result = (__int64)v85_.v87;
     if (v85_.v87 == v85_.v85) {
       v19 = 32;
@@ -201,7 +201,7 @@ LABEL_25:
     v85_.v86 = v20;
     v85_.v87 = v85_.v85;
     *(_BYTE*)(v20 + 289) = v25;
-    GameRoutine_109d740(v4 + 80, v20, v85_.v85, 5u);
+    GameHr_109d740(v4 + 80, v20, v85_.v85, 5u);
     result = (__int64)v85_.v87;
     if (v85_.v87 == v85_.v85) {
       v26 = 32;
@@ -237,7 +237,7 @@ LABEL_37:
     v85_.v86 = v27;
     v85_.v87 = v85_.v85;
     *(_BYTE*)(v27 + 289) = v32;
-    GameRoutine_109d740(v4 + 176, v27, v85_.v85, 5u);
+    GameHr_109d740(v4 + 176, v27, v85_.v85, 5u);
     result = (__int64)v85_.v87;
     if (v85_.v87 == v85_.v85) {
       v33 = 32;
@@ -273,7 +273,7 @@ LABEL_49:
     v85_.v86 = v34;
     v85_.v87 = v85_.v85;
     *(_BYTE*)(v34 + 289) = v39;
-    GameRoutine_109d740(v4 + 208, v34, v85_.v85, 5u);
+    GameHr_109d740(v4 + 208, v34, v85_.v85, 5u);
     result = (__int64)v85_.v87;
     if (v85_.v87 == v85_.v85) {
       v40 = 32;
@@ -309,7 +309,7 @@ LABEL_61:
     v85_.v86 = v41;
     v85_.v87 = v85_.v85;
     *(_BYTE*)(v41 + 289) = v46;
-    GameRoutine_109d740(v4 + 240, v41, v85_.v85, 5u);
+    GameHr_109d740(v4 + 240, v41, v85_.v85, 5u);
     result = (__int64)v85_.v87;
     if (v85_.v87 == v85_.v85) {
       v47 = 32;
@@ -345,7 +345,7 @@ LABEL_73:
     v85_.v86 = v48;
     v85_.v87 = v85_.v85;
     *(_BYTE*)(v48 + 289) = v53;
-    GameRoutine_109d740(v4 + 112, v48, v85_.v85, 5u);
+    GameHr_109d740(v4 + 112, v48, v85_.v85, 5u);
     result = (__int64)v85_.v87;
     if (v85_.v87 == v85_.v85) {
       v54 = 32;
@@ -382,7 +382,7 @@ LABEL_85:
       v85_.v86 = v55;
       v85_.v87 = v85_.v85;
       *(_BYTE*)(v55 + 289) = v59;
-      GameRoutine_109d740(v4 + 144, v55, v85_.v85, 5u);
+      GameHr_109d740(v4 + 144, v55, v85_.v85, 5u);
       result = (__int64)v85_.v87;
       if (v85_.v87 == v85_.v85) {
         v60 = 32;
@@ -420,7 +420,7 @@ LABEL_95:
       v85_.v86 = v61;
       v85_.v87 = v85_.v85;
       *(_BYTE*)(v61 + 289) = v65;
-      GameRoutine_109d740(v4 + 272, v61, v85_.v85, 5u);
+      GameHr_109d740(v4 + 272, v61, v85_.v85, 5u);
       result = (__int64)v85_.v87;
       if (v85_.v87 == v85_.v85) {
         v66 = 32;
@@ -458,7 +458,7 @@ LABEL_105:
       v85_.v86 = v67;
       v85_.v87 = v85_.v85;
       *(_BYTE*)(v67 + 289) = v71;
-      GameRoutine_109d740(v4 + 304, v67, v85_.v85, 5u);
+      GameHr_109d740(v4 + 304, v67, v85_.v85, 5u);
       result = (__int64)v85_.v87;
       if (v85_.v87 == v85_.v85) {
         v72 = 32;
@@ -496,7 +496,7 @@ LABEL_115:
       v85_.v86 = v73;
       v85_.v87 = v85_.v85;
       *(_BYTE*)(v73 + 289) = v77;
-      GameRoutine_109d740(v4 + 336, v73, v85_.v85, 5u);
+      GameHr_109d740(v4 + 336, v73, v85_.v85, 5u);
       result = (__int64)v85_.v87;
       if (v85_.v87 == v85_.v85) {
         v78 = 32;
@@ -534,7 +534,7 @@ LABEL_125:
       v85_.v86 = v79;
       v85_.v87 = v85_.v85;
       *(_BYTE*)(v79 + 289) = v83;
-      GameRoutine_109d740(v4 + 368, v79, v85_.v85, 5u);
+      GameHr_109d740(v4 + 368, v79, v85_.v85, 5u);
       result = (__int64)v85_.v87;
       if (v85_.v87 == v85_.v85) {
         v84 = 32;

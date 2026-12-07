@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-bool GameRoutine_108cdc0(int);
+bool game_108cdc0(int);
 extern int GameData_21d87e8;
 __int64 game_character_CharacterIK_Startup_lambda0_Invoke(__int64 result);
 void game_character_CharacterIK_Startup_lambda1_Invoke(__int64 a1, int* a2);
 __n128 GameRoutine_109d900(unsigned int*);
-__n128 GameRoutine_109ded0(__int128*, int8x16_t*, __int64);
+__n128 game_109ded0(__int128*, int8x16_t*, __int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-char* GameRoutine_10e26e0(__int64);
+char* GameHr_10e26e0(__int64);
 extern _DWORD* GameData_212d280;
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
 extern __int64 (*game_character_CharacterIK_vtable[])();
@@ -26,7 +26,7 @@ unsigned int* GameHr_109d900(unsigned int* result);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 CharacterIK_Destructor(__int64 a1);
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 void CharacterIK_Unknown6(int8x16_t* a1);
 
 void CharacterIK_Unknown6(int8x16_t* a1)
@@ -184,7 +184,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
       }
       v28 = a1;
       v29 = 0x1.0000000000000p+0f -
-            GameRoutine_1a0a550(0x1.0000000000000p+0f - v27,
+            powf_plt(0x1.0000000000000p+0f - v27,
                                 v16 * 0x1.df851e0000000p+4f),
       v36 = COERCE_AS(__typeof__(v36),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -220,7 +220,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
     v34 = a1[10];
     LANES128(v34).n128_u64[1] = (unsigned int)v31[82];
     a1[10] = v34;
-    GameRoutine_109ded0(&v54_.v54, a1 + 9, 3),
+    game_109ded0(&v54_.v54, a1 + 9, 3),
         v36 = COERCE_AS(__typeof__(v36),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v35 = v32;
@@ -248,7 +248,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
               if (v40 > 0x0.0p+0f) {
                 v53 = v38;
                 v41 = 0x1.0000000000000p+0f -
-                      GameRoutine_1a0a550(0x1.0000000000000p+0f - v39,
+                      powf_plt(0x1.0000000000000p+0f - v39,
                                           v40 * 0x1.df851e0000000p+4f),
                 v36 =
                     COERCE_AS(__typeof__(v36),
@@ -338,7 +338,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
     if (v3 < 0x1.0000000000000p+0f) {
       v7 = a1;
       v6 = 0x1.0000000000000p+0f -
-           GameRoutine_1a0a550(0x1.0000000000000p+0f - v3,
+           powf_plt(0x1.0000000000000p+0f - v3,
                                v1 * 0x1.df851e0000000p+4f),
       v36 = COERCE_AS(__typeof__(v36),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -383,7 +383,7 @@ __int64 CharacterIK_Destructor(__int64 a1)
   __int64 result;
 
   *(_QWORD*)a1 = game_character_CharacterIK_vtable;
-  GameRoutine_10e26e0(a1);
+  GameHr_10e26e0(a1);
   GameHr_109d900((unsigned int*)(a1 + 104));
   v2 = *(_QWORD*)(a1 + 128);
   if (v2 != 0) {
@@ -474,7 +474,7 @@ void game_character_CharacterIK_Startup_lambda1_Invoke(__int64 a1, int* a2)
   int v4;
 
   v2 = *(_QWORD*)(a1 + 8);
-  if (GameRoutine_108cdc0(*a2)) {
+  if (game_108cdc0(*a2)) {
     v4 = 0;
   }
   else {

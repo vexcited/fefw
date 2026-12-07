@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* CharacterBuilder_1083bf0(_QWORD* result);
-_QWORD* GameRoutine_10bc340(__int64);
-__int64 GameRoutine_10bc1a0(__int64);
+_QWORD* TumbleHorse_Unknown5(__int64);
+__int64 GameHr_10bc1a0(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*game_character_CharacterDie_Body_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -21,7 +21,7 @@ void FallingBody_DeletingDestructor(_QWORD* a1)
   __int64 v3;
 
   *a1 = &game_character_CharacterDie_Body_vtable;
-  v2 = (_QWORD*)GameRoutine_10bc1a0((__int64)a1);
+  v2 = (_QWORD*)GameHr_10bc1a0((__int64)a1);
   if (v2 != nullptr) {
     CharacterBuilder_1083bf0(v2);
   }
@@ -37,7 +37,7 @@ _QWORD* FallingBody_Unknown5(__int64 a1)
 {
   _QWORD* result;
 
-  result = GameRoutine_10bc340(a1);
+  result = TumbleHorse_Unknown5(a1);
   *(_BYTE*)(a1 + 100) = 1;
   return result;
 }

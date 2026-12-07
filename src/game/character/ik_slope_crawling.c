@@ -24,7 +24,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void IKSlopeCrawling_DeletingDestructor(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_1086020(PSEUDO_X8, __int64, __int128*, __int64, float*, int, float);
+GameHr_1086020(PSEUDO_X8, __int64, __int128*, __int64, float*, int, float);
 __int128* Vector_650e70();
 __int64 game_character_10fd8d0(_QWORD*, float32x4_t*, float32x4_t*,
                                float32x4_t*, float32x4_t*, _DWORD*);
@@ -241,7 +241,7 @@ __n128 game_character_IKSlopeCrawling_IKSlopeCrawling_lambda0_Invoke(
           v13 = *(_QWORD*)(v4 + 56);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_1086020((void*)(&v73_.v73), v13, (__int128*)(v10 + 304),
+          GameHr_1086020((void*)(&v73_.v73), v13, (__int128*)(v10 + 304),
                               0, nullptr, 0,
                               *(float*)(*(_QWORD*)(v11 + 11792) + 40LL));
           v75 = v73_.v74;
@@ -253,7 +253,7 @@ __n128 game_character_IKSlopeCrawling_IKSlopeCrawling_lambda0_Invoke(
           }
         }
         else {
-          GameRoutine_1086020((void*)(&v73_.v73), *(_QWORD*)(v4 + 56),
+          GameHr_1086020((void*)(&v73_.v73), *(_QWORD*)(v4 + 56),
                               (__int128*)(v10 + 304), 0, nullptr, 0,
                               *(float*)(*(_QWORD*)(v11 + 11792) + 40LL));
           v75 = v73_.v74;

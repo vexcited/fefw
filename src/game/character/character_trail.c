@@ -6,8 +6,8 @@ __int64* GameRoutine_98f140(__int64* result, _QWORD*);
 __int64 Components_a870e0(__int64*, char);
 __int64 Components_a87260(__int64 result, __int64, int);
 __int64 Components_a878a0(__int64 result, __int64);
-__int64 GameRoutine_a8c0c0(__int64);
-__int64 GameRoutine_a8c380(__int64, _QWORD*);
+__int64 GameHr_a8c0c0(__int64);
+__int64 GameHr_a8c380(__int64, _QWORD*);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -26,7 +26,7 @@ extern __int64 GameData_212c638;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212ed98;
 extern int GameData_220f8d4;
-unsigned __int64 GameRoutine_d2b5f0(__int64);
+unsigned __int64 GameHr_d2b5f0(__int64);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __attribute__((noreturn)) GameRoutine_d3ad80();
@@ -44,7 +44,7 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void Components_a87260_alt1(__int64, __int64, int) __asm__("Components_a87260");
 void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
-void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameRoutine_a8c0c0");
+void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_character_CharacterTrailModule_CharacterTrailModule_alt1(
     __int64, __int64, __int64, __int64,
@@ -219,7 +219,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
       return;
     }
   }
-  v12 = GameRoutine_d2b5f0(*(_QWORD*)(v11 + 32) + 72LL);
+  v12 = GameHr_d2b5f0(*(_QWORD*)(v11 + 32) + 72LL);
   if ((v12 & 0x100000000LL) != 0 &&
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v11 + 24) + 72LL) + 104LL * (int)v12 +
                  16) != 0) {
@@ -228,7 +228,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
     v123 = v2;
     v14 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v13 + 24) + 72LL) +
                      104LL *
-                         (int)GameRoutine_d2b5f0(*(_QWORD*)(v13 + 32) + 72LL) +
+                         (int)GameHr_d2b5f0(*(_QWORD*)(v13 + 32) + 72LL) +
                      16);
     v16 = *(_QWORD**)(v14 + 80);
     v15 = *(_QWORD**)(v14 + 88);
@@ -299,7 +299,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
     v28 = *(_QWORD*)(v10 + 96);
     v29 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v28 + 24) + 72LL) +
                      104LL *
-                         (int)GameRoutine_d2b5f0(*(_QWORD*)(v28 + 32) + 72LL) +
+                         (int)GameHr_d2b5f0(*(_QWORD*)(v28 + 32) + 72LL) +
                      16);
     v30 = *(_QWORD**)(v29 + 80);
     v31 = *(_QWORD**)(v29 + 88);
@@ -462,7 +462,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
                                 8LL) +
                      48LL),
         0);
-    GameRoutine_a8c380(v62, *v122);
+    GameHr_a8c380(v62, *v122);
     v63 = *((_DWORD*)*v122 + 70) + 10;
     if (*(_DWORD*)(v62 + 280) != v63) {
       v64 = *(_QWORD*)(v62 + 8);

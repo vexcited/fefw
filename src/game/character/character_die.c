@@ -5,8 +5,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterDie_Unknown5(__int64 a1);
-__int64 GameRoutine_10fec60(_QWORD, long double);
-__int64 GameRoutine_10ff3b0(_QWORD);
+__int64 GameHr_10fec60(_QWORD, long double);
+__int64 ProcManager_10ff3b0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
@@ -20,7 +20,7 @@ __int64 CharacterDie_DeletingDestructor_alt1(_QWORD* a1) __asm__(
 __int64 game_character_CharacterDie_CharacterDie_lambda0_Invoke(__int64 a1,
                                                                 long double a2);
 _QWORD* CharacterBuilder_1084020(_QWORD* result);
-__int64 GameRoutine_10bc1a0(__int64);
+__int64 GameHr_10bc1a0(__int64);
 double cos(double);
 double sin(double);
 extern __int128 GameData_1a83610;
@@ -146,12 +146,12 @@ __int64 game_character_CharacterDie_CharacterDie_lambda0_Invoke(__int64 a1,
     v6 = 0;
   LABEL_20:
     *(_QWORD*)&a2 = 0;
-    return GameRoutine_10fec60(v6, a2);
+    return GameHr_10fec60(v6, a2);
   }
   if ((v8 & 0x20) != 0) {
     goto LABEL_20;
   }
-  result = GameRoutine_10ff3b0(v6);
+  result = ProcManager_10ff3b0(v6);
   if ((result & 1) != 0) {
     v9 = *(_DWORD*)(v6 + 340);
     if ((v9 & 0x800000) == 0) {
@@ -169,7 +169,7 @@ __int64 game_character_CharacterDie_CharacterDie_lambda0_Invoke(__int64 a1,
            (v14 = *(_QWORD*)(GameData_21ec7b0 + 8)) == 0 || (v9 & 1) != 0 ||
            (*(_DWORD*)(v14 + 112) & 0x10000000) == 0)) {
         LODWORD(a2) = 1055846127;
-        return GameRoutine_10fec60(v6, a2);
+        return GameHr_10fec60(v6, a2);
       }
     }
   }
@@ -218,7 +218,7 @@ void CharacterDie_10bb840(__int64 a1, _QWORD* a2)
   *(_QWORD*)a1 = &game_character_CharacterDie_Body_vtable;
   *(_QWORD*)(a1 + 8) = a2;
   *(_OWORD*)(a1 + 80) = GameData_1a83610;
-  v4 = GameRoutine_10bc1a0(a1);
+  v4 = GameHr_10bc1a0(a1);
   *(_BYTE*)(a1 + 16) = *(_QWORD*)(v4 + 448) == (_QWORD)a2;
   v5 = *(_QWORD*)(v4 + 392);
   v6 = *(_QWORD*)(v4 + 400);

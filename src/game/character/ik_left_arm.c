@@ -20,14 +20,14 @@ __n128 IKLeftArm_Destructor_10e5dc0_alt1(_QWORD* a1) __asm__(
     "IKLeftArm_Destructor_10e5dc0");
 __int64 game_character_IKLeftArm_IKLeftArm_lambda0_Invoke(__int64 result,
                                                           int* a2);
-__int64 GameRoutine_109f1e0(__int64, _BYTE*);
+__int64 game_109f1e0(__int64, _BYTE*);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 __n128 IKLeftArm_10e5930_alt1(_QWORD*, __int64*,
                               __int64) __asm__("IKLeftArm_10e5930");
-bool GameRoutine_ad7390(_QWORD*);
+bool GameHr_ad7390(_QWORD*);
 extern _UNKNOWN* GameData_200c5b0;
 extern _UNKNOWN* GameData_212df10;
 extern __int64 (*GameData_200c608[])();
@@ -38,8 +38,8 @@ extern char* GameData_200c5a8[3];
 extern char* GameData_200c5b8;
 extern int* GameData_212df08;
 float powf(long double, float);
-float32x4_t GameRoutine_10d95c0(__int64);
-long double GameRoutine_10d9a00(__int64);
+float32x4_t game_10d95c0(__int64);
+long double game_10d9a00(__int64);
 void game_10d9020(_QWORD*, __int64, __int64*);
 void game_character_IKLeftArm_IKLeftArm(__int64 a1, _QWORD* a2, __int64 a3);
 void IKLeftArm_Unknown4(__int64 a1);
@@ -157,7 +157,7 @@ void game_character_IKLeftArm_IKLeftArm(__int64 a1, _QWORD* a2, __int64 a3)
   }
   v13 = *(_QWORD*)(v11 + 448);
   if (v13 != 0 && *(_BYTE*)(v13 + 165) == 1) {
-    v14 = GameRoutine_ad7390((_QWORD*)v13);
+    v14 = GameHr_ad7390((_QWORD*)v13);
     if (v12 == 0) {
       goto LABEL_17;
     }
@@ -232,12 +232,12 @@ LABEL_17:
         if (v26 == 0) {
           return;
         }
-        v27 = GameRoutine_109f1e0(v15, "Loc_C_Handle");
+        v27 = game_109f1e0(v15, "Loc_C_Handle");
         *(_QWORD*)(a1 + 160) = v27;
         if (v27 == 0) {
           return;
         }
-        v28 = GameRoutine_109f1e0(v19, "Loc_L_Weapon");
+        v28 = game_109f1e0(v19, "Loc_L_Weapon");
         *(_QWORD*)(a1 + 168) = v28;
         if (v28 == 0) {
           return;
@@ -413,8 +413,8 @@ void IKLeftArm_Unknown4(__int64 a1)
     v18 = *(_OWORD*)(v15 - 16);
     *((_QWORD*)&v18 + 1) = LANES128(v17).n128_u32[2];
     *(_OWORD*)(v15 - 16) = v18;
-    GameRoutine_10d95c0(a1 + 80);
-    GameRoutine_10d9a00((__int64)(v16 + 10));
+    game_10d95c0(a1 + 80);
+    game_10d9a00((__int64)(v16 + 10));
     v19 = (int*)v16[14];
     v20 = (int*)v16[15];
     if (v19 != v20) {

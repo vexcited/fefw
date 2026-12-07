@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterBuilder_1083bf0(_QWORD);
-__int64 GameRoutine_10bc1a0(_QWORD);
+__int64 GameHr_10bc1a0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 GameRoutine_109d5e0(unsigned int*);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -16,9 +16,9 @@ __int64 ChariotCrew_Destructor(__int64 a1);
 __int64 ChariotCrew_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ChariotCrew_DeletingDestructor");
 __attribute__((swiftcall)) void
-GameRoutine_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
+game_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, int8x16_t result);
 __int64 GameRoutine_109f1e0(__int64, _BYTE*);
-__int64 GameRoutine_1116460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_character_1116460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_212c558;
@@ -36,8 +36,8 @@ _QWORD* CharacterBuilder_1083bf0_alt1(_QWORD* result) __asm__(
 __attribute__((swiftcall)) void
 GameRoutine_1116460_alt1(PSEUDO_X8, __int128*, __int64, float*, _DWORD*,
                          unsigned __int64, int,
-                         float) __asm__("GameRoutine_1116460");
-__int64 GameRoutine_10bc1a0_alt1(__int64) __asm__("GameRoutine_10bc1a0");
+                         float) __asm__("game_character_1116460");
+__int64 GameRoutine_10bc1a0_alt1(__int64) __asm__("GameHr_10bc1a0");
 __int64 game_109f1e0(__int64, const char*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -50,7 +50,7 @@ void ChariotCrew_DeletingDestructor(__int64 a1);
 long double
 game_character_ChariotCrew_ChariotCrew_closure_Invoke(__int64 a1, __int64 a2,
                                                       long double** a3);
-__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD, _QWORD);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a837f0;
@@ -76,7 +76,7 @@ __int64 ChariotCrew_Destructor(__int64 a1)
     std___1___shared_weak_count___release_weak(v3);
   }
   *(_QWORD*)a1 = &game_character_CharacterDie_Body_vtable;
-  result = GameRoutine_10bc1a0(a1);
+  result = GameHr_10bc1a0(a1);
   if (result != 0) {
     return CharacterBuilder_1083bf0(result);
   }
@@ -253,7 +253,7 @@ game_character_ChariotCrew_ChariotCrew_closure_Invoke(__int64 a1, __int64 a2,
                          0x1.0000000000000p+0f -
                              exp2f(v23 * -0x1.df851e0000000p+4f));
     }
-    GameRoutine_109da60((void*)(&v34_.v35), v3 + 11, &v32_.v33, v10);
+    game_109da60((void*)(&v34_.v35), v3 + 11, &v32_.v33, v10);
     v24 = v34_.v35;
   }
   else {
@@ -358,7 +358,7 @@ __n128 game_character_ChariotCrew_ChariotCrew_closure0_Invoke(__int64 a1,
       LANES128(v8).n128_u32[1] = -1027080192;
       LANES128(v8).n128_u64[1] = *((_QWORD*)&v10 + 1);
       v40 = v8;
-      GameRoutine_1085a10((void*)(&v39), v7 + 160, &v41, &v40, 3);
+      game_character_1085a10((void*)(&v39), v7 + 160, &v41, &v40, 3);
       v5 = v39;
       v11 = *(_QWORD*)(v9 + 392);
       v12 = *(_QWORD*)(v9 + 400);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10f5f80(_QWORD);
+__int64 GameHr_10f5f80(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_AuraModule_vtable[])();
@@ -10,7 +10,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 AuraModule_Destructor_alt1(_QWORD* a1) __asm__("AuraModule_Destructor");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_10f5f80_alt1(__int64*) __asm__("GameRoutine_10f5f80");
+void GameRoutine_10f5f80_alt1(__int64*) __asm__("GameHr_10f5f80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AuraModule_Destructor(_QWORD* a1);

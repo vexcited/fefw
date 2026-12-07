@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void GameRoutine_fc5ce0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_fc45a0(PSEUDO_X8, __int64);
-__int64 GameRoutine_fc6740(_QWORD, _QWORD, _QWORD);
+__int64 game_character_fc6740(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -40,7 +40,7 @@ extern __int128 GameData_1a83800;
 extern __int128 GameData_21a5670;
 extern __int128 GameData_21a6120;
 float32x4_t GameRoutine_fc6740_alt1(_QWORD*, int,
-                                    int8x16_t*) __asm__("GameRoutine_fc6740");
+                                    int8x16_t*) __asm__("game_character_fc6740");
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __attribute__((swiftcall)) void IKSkirt_fc5ce0(PSEUDO_X8 x8_, __int64 a1,
@@ -719,7 +719,7 @@ float32x4_t IKSkirt_Unknown4(__int64 a1)
           LANES128_OF(vextq_s8(v22, v22, 8u)).n128_u64[0];
     }
   }
-  GameRoutine_fc6740(v4, *(unsigned int*)(a1 + 112), &v23_.v23);
+  game_character_fc6740(v4, *(unsigned int*)(a1 + 112), &v23_.v23);
 LABEL_10:
   v7 = *(int**)(a1 + 48);
   v8 = *(int**)(a1 + 56);

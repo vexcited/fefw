@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7f7720(_QWORD, __int64);
+__int64 GameHr_7f7720(_QWORD, __int64);
 __int64* game_character_CharacterAnimSet_LoadAsync_lambda0_Invoke(__int64 a1);
-__int64 GameRoutine_1075d50(__int64, __int64);
+__int64 GameHr_1075d50(__int64, __int64);
 extern __int64 (*GameData_2006430[])();
 extern __int64 (*GameData_20065c0[])();
 extern __int64 GameData_21323e8[4];
@@ -98,7 +98,7 @@ __int64 (***game_character_CharacterAnimSet_LoadAsync_lambda0_Invoke_1072100(
         goto LABEL_15;
       }
       v35_.v37 = nullptr;
-      v20 = GameRoutine_1075d50(v19, (__int64)&v35_.v35);
+      v20 = GameHr_1075d50(v19, (__int64)&v35_.v35);
       if (v35_.v37 == &v35_.v35) {
         v21 = 4;
       }
@@ -237,7 +237,7 @@ __int64* game_character_CharacterAnimSet_LoadAsync_lambda0_Invoke(__int64 a1)
   v2 = *result;
   *result = 0;
   if (v2 != 0) {
-    return (__int64*)GameRoutine_7f7720(result, v2);
+    return (__int64*)GameHr_7f7720(result, v2);
   }
   return result;
 }

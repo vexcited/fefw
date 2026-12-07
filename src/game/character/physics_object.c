@@ -12,13 +12,13 @@ __n128
 PhysicsObject_Destructor_alt1(_QWORD* a1) __asm__("PhysicsObject_Destructor");
 __int64 PhysicsObject_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "PhysicsObject_DeletingDestructor");
-__attribute__((swiftcall)) void GameRoutine_1096110(PSEUDO_X8, __int64 result,
+__attribute__((swiftcall)) void CharacterSound_1096110(PSEUDO_X8, __int64 result,
                                                     unsigned __int8*,
                                                     const char*, __int64,
                                                     long double);
-__int64 GameRoutine_10fa840(_QWORD);
-__int64 GameRoutine_14a0820(_QWORD);
-__int64 GameRoutine_2b0(_QWORD, __int64, __int64);
+__int64 GameHr_10fa840(_QWORD);
+__int64 game_14a0820(_QWORD);
+__int64 GameHr_2b0(_QWORD, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_HashString(_QWORD);
@@ -26,7 +26,7 @@ __int64 nn_os_ConvertToTimeSpan(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 strchr(_QWORD, _QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
-__n128 GameRoutine_109ded0(__int128*, int8x16_t*, __int64);
+__n128 game_109ded0(__int128*, int8x16_t*, __int64);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern _UNKNOWN* GameData_212c840;
 extern _UNKNOWN GameData_21a6118;
@@ -51,9 +51,9 @@ void game_character_PhysicsObject_PhysicsObject_lambda0_Invoke_alt1(
                                      "PhysicsObject_lambda0_Invoke");
 __attribute__((swiftcall)) void
 GameRoutine_1096110_alt1(PSEUDO_X8, __int64, const char*, const char*,
-                         int8x16_t*, float) __asm__("GameRoutine_1096110");
+                         int8x16_t*, float) __asm__("CharacterSound_1096110");
 __int64
-GameRoutine_10fa840_alt1(unsigned __int64*) __asm__("GameRoutine_10fa840");
+GameRoutine_10fa840_alt1(unsigned __int64*) __asm__("GameHr_10fa840");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -125,8 +125,8 @@ __int64 PhysicsObject_10f9fe0(__int64 result, _OWORD* a2)
               *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v9) = 0;
               *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v9) =
                   (_UNKNOWN*)1065353216;
-              GameRoutine_14a0820(GameData_212c838);
-              GameRoutine_2b0(GameData_212c848[0], (__int64)GameData_212c838,
+              game_14a0820(GameData_212c838);
+              GameHr_2b0(GameData_212c848[0], (__int64)GameData_212c838,
                               (__int64)&GameData_1f50948);
               __cxa_guard_release(GameData_212c840);
               v9 = GameData_212c838;
@@ -208,8 +208,8 @@ __int64 PhysicsObject_10fa1a0(__int64 result, _OWORD* a2)
               *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v9) = 0;
               *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v9) =
                   (_UNKNOWN*)1065353216;
-              GameRoutine_14a0820(GameData_212c838);
-              GameRoutine_2b0(GameData_212c848[0], (__int64)GameData_212c838,
+              game_14a0820(GameData_212c838);
+              GameHr_2b0(GameData_212c848[0], (__int64)GameData_212c838,
                               (__int64)&GameData_1f50948);
               __cxa_guard_release(GameData_212c840);
               v9 = GameData_212c838;
@@ -412,8 +412,8 @@ _QWORD* PhysicsObject_10fa360(_QWORD* result, float32x4_t* a2)
               *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v35) = 0;
               *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v35) =
                   (_UNKNOWN*)1065353216;
-              GameRoutine_14a0820(GameData_212c838);
-              GameRoutine_2b0(GameData_212c848[0], (__int64)GameData_212c838,
+              game_14a0820(GameData_212c838);
+              GameHr_2b0(GameData_212c848[0], (__int64)GameData_212c838,
                               (__int64)&GameData_1f50948);
               __cxa_guard_release(GameData_212c840);
               v27 = v57;
@@ -644,7 +644,7 @@ __n128 game_character_PhysicsObject_PhysicsObject_lambda0_Invoke(__int64 a1,
             v29_.v30 = 0;
             v29_.v31 = 0;
             v29_.v29 = (__typeof__(v29_.v29)){0};
-            result = GameRoutine_109ded0(&v29_.v29, v12 + 19, 513),
+            result = game_109ded0(&v29_.v29, v12 + 19, 513),
             v14 = COERCE_AS(__typeof__(v14),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
             if ((v14 & 1) != 0 && (v29_.v32 & 2) == 0) {

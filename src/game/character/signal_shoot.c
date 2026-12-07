@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_820d50(int);
-__int64 GameRoutine_821090(int);
-__int64 GameRoutine_8224a0(_QWORD);
+__int64 game_820d50(int);
+__int64 game_821090(int);
+__int64 game_8224a0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
 extern __int64 game_GameModeData_instance_;
@@ -27,7 +27,7 @@ __int64 Signal_Shoot_Destructor(char a1)
   __int64 result;
   __int64 v4;
 
-  v2 = GameRoutine_8224a0(33);
+  v2 = game_8224a0(33);
   if ((a1 & 1) == 0) {
     if (game_GameModeData_instance_ != 0) {
       v4 = game_GameVariableTable_Find(
@@ -54,7 +54,7 @@ __int64 Signal_Shoot_DeletingDestructor(char a1)
   __int64 result;
   __int64 v4;
 
-  v2 = GameRoutine_8224a0(34);
+  v2 = game_8224a0(34);
   if ((a1 & 1) == 0) {
     if (game_GameModeData_instance_ != 0) {
       v4 = game_GameVariableTable_Find(
@@ -81,7 +81,7 @@ __int64 Signal_Shoot_Unknown2(char a1)
   __int64 result;
   __int64 v4;
 
-  v2 = GameRoutine_8224a0(35);
+  v2 = game_8224a0(35);
   if ((a1 & 1) == 0) {
     if (game_GameModeData_instance_ != 0) {
       v4 = game_GameVariableTable_Find(
@@ -108,7 +108,7 @@ __int64 Signal_Shoot_Unknown3(char a1)
   __int64 result;
   __int64 v4;
 
-  v2 = GameRoutine_8224a0(36);
+  v2 = game_8224a0(36);
   if ((a1 & 1) == 0) {
     if (game_GameModeData_instance_ != 0) {
       v4 = game_GameVariableTable_Find(
@@ -134,7 +134,7 @@ __int64 Signal_Shoot_Unknown4(char a1)
   __int64 v2;
   __int64 result;
 
-  v2 = GameRoutine_8224a0(37);
+  v2 = game_8224a0(37);
   if ((a1 & 1) != 0) {
     if (game_GameModeData_instance_ != 0) {
       result = game_GameVariableTable_Find(
@@ -162,7 +162,7 @@ bool Signal_Shoot_820d00(int a1)
   __int64 v0;
   __int64 v1;
 
-  v0 = GameRoutine_820d50(a1);
+  v0 = game_820d50(a1);
   return game_GameModeData_instance_ == 0 ||
          (v1 = game_GameVariableTable_Find(
               *(_QWORD*)(game_GameModeData_instance_ + 48), v0)) == 0 ||
@@ -174,7 +174,7 @@ __int64 Signal_Shoot_821040(int a1)
   __int64 v0;
   __int64 result;
 
-  v0 = GameRoutine_821090(a1);
+  v0 = game_821090(a1);
   if (game_GameModeData_instance_ == 0) {
     return 0;
   }
@@ -190,7 +190,7 @@ __int64 Signal_Shoot_Unknown5(unsigned int a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_8224a0(33);
+  v2 = game_8224a0(33);
   return game_VariableManager_SetFlag(v2, a1);
 }
 
@@ -198,7 +198,7 @@ __int64 Signal_Shoot_Unknown6(unsigned int a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_8224a0(34);
+  v2 = game_8224a0(34);
   return game_VariableManager_SetFlag(v2, a1);
 }
 
@@ -206,7 +206,7 @@ __int64 Signal_Shoot_Unknown7(unsigned int a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_8224a0(35);
+  v2 = game_8224a0(35);
   return game_VariableManager_SetFlag(v2, a1);
 }
 
@@ -214,7 +214,7 @@ __int64 Signal_Shoot_Unknown8(unsigned int a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_8224a0(36);
+  v2 = game_8224a0(36);
   return game_VariableManager_SetFlag(v2, a1);
 }
 
@@ -222,7 +222,7 @@ __int64 Signal_Shoot_Unknown9(unsigned int a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_8224a0(37);
+  v2 = game_8224a0(37);
   return game_VariableManager_SetFlag(v2, a1);
 }
 

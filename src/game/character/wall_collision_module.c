@@ -7,9 +7,9 @@
 __int64 WallCollisionModule_Unknown8(__int64 result);
 __attribute__((swiftcall)) void collision_672120(PSEUDO_X8, __int128*, __int64,
                                                  float);
-__int64 GameRoutine_11057c0(__int64);
-__int64 GameRoutine_14a0820(_QWORD*);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_11057c0(__int64);
+__int64 game_14a0820(_QWORD*);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 physx_PxGeometryQuery_computePenetration(float*, __int64, int*, int*,
@@ -31,7 +31,7 @@ __attribute__((swiftcall)) void collision_6725f0(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64, float);
 void WallCollisionModule_1106720(float* a1, float* a2, float* a3, float a4,
                                  float a5, float a6);
-__int64 GameRoutine_1085a10(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_character_1085a10(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
 WallCollisionModule_1106720_alt1(float*, float*, float*, double, double,
                                  float) __asm__("WallCollisionModule_1106720");
@@ -88,7 +88,7 @@ int32x2_t* WallCollisionModule_1105be0(_QWORD* a1, float a2)
   } while (v9 != *v6);
   if (a1[64] == v7 || (result = *(int32x2_t**)(v7 + 8)) == nullptr) {
   LABEL_7:
-    result = (int32x2_t*)GameRoutine_11057c0((__int64)a1);
+    result = (int32x2_t*)GameHr_11057c0((__int64)a1);
   }
   LANES64(result[6]).n64_f32[0] = a2;
   LANES64(result[6]).n64_u8[4] = 1;
@@ -788,8 +788,8 @@ void WallCollisionModule_1106aa0(float* a1, float a2, float a3, float a4)
                 (_UNKNOWN*)1065353216;
             *((_BYTE*)((char*)0x40LL) + (_QWORD)v24) = 0;
             *((_BYTE*)((_UNKNOWN*)0x44LL) + (_QWORD)v24) = 0;
-            GameRoutine_14a0820(v24);
-            GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)v24,
+            game_14a0820(v24);
+            GameHr_2b0((__int64)GameData_212c848[0], (__int64)v24,
                             (__int64)&GameData_1f50948);
             __cxa_guard_release_alt1((__int64)GameData_212c840);
           }

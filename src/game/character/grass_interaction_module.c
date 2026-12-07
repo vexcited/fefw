@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__n128 GameRoutine_c62110(__int64, __int128*, __n128 result);
+__n128 GameHr_c62110(__int64, __int128*, __n128 result);
 extern __int64 GameData_212c638;
 float GrassInteractionModule_Unknown6(float32x4_t* a1, long double a2);
 __int64 GameRoutine_c62110_alt1(__int64 result, __int128*, float);

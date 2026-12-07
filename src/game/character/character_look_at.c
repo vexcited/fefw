@@ -6,9 +6,9 @@
 
 __int64 CharacterTrailModule_d3d7a0(_QWORD, _QWORD, _QWORD);
 __int64 CharacterTrailModule_d3d960(_QWORD, _QWORD);
-__n128 GameRoutine_109d5e0(unsigned int*);
+__n128 GameHr_109d5e0(unsigned int*);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-char** GameRoutine_108c640(int);
+char** GameHr_108c640(int);
 extern __int64 (*GameData_2009400[])();
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
 extern __int64 (*game_character_CharacterLookAt_vtable[])();
@@ -265,9 +265,9 @@ void CharacterLookAt_10b7fc0(__int64 a1)
   char* v6;
   __int64 v7;
 
-  GameRoutine_109d5e0((unsigned int*)(a1 + 168));
-  GameRoutine_109d5e0((unsigned int*)(a1 + 200));
-  *(__n128*)&v2 = GameRoutine_109d5e0((unsigned int*)(a1 + 232));
+  GameHr_109d5e0((unsigned int*)(a1 + 168));
+  GameHr_109d5e0((unsigned int*)(a1 + 200));
+  *(__n128*)&v2 = GameHr_109d5e0((unsigned int*)(a1 + 232));
   *(_QWORD*)(a1 + 264) = 0;
   (void)*(volatile __int64*)(*(_QWORD*)(a1 + 32) + 8);
   v3 = *(_DWORD*)(a1 + 440);
@@ -616,17 +616,17 @@ __n128 CharacterLookAt_Destructor(__int64 a1)
   *(_QWORD*)a1 = game_character_CharacterLookAt_vtable;
   *(_QWORD*)(a1 + 56) = GameData_2009400;
   CharacterLookAt_10b7fc0(a1);
-  GameRoutine_109d5e0((unsigned int*)(a1 + 232));
+  GameHr_109d5e0((unsigned int*)(a1 + 232));
   v2 = *(_QWORD*)(a1 + 256);
   if (v2 != 0) {
     std___1___shared_weak_count___release_weak(v2);
   }
-  GameRoutine_109d5e0((unsigned int*)(a1 + 200));
+  GameHr_109d5e0((unsigned int*)(a1 + 200));
   v3 = *(_QWORD*)(a1 + 224);
   if (v3 != 0) {
     std___1___shared_weak_count___release_weak(v3);
   }
-  result = GameRoutine_109d5e0((unsigned int*)(a1 + 168));
+  result = GameHr_109d5e0((unsigned int*)(a1 + 168));
   v5 = *(_QWORD*)(a1 + 192);
   if (v5 != 0) {
     result = std___1___shared_weak_count___release_weak(v5);
@@ -797,7 +797,7 @@ char** game_character_CharacterLookAt_Startup_lambda2_Invoke(__int64 a1,
 
   v2 = *a2;
   v3 = *(float**)(a1 + 8);
-  result = GameRoutine_108c640(*a2);
+  result = GameHr_108c640(*a2);
   v5 = *((_DWORD*)result + 6);
   v6 = *((_DWORD*)result + 7);
   v7 = *((_DWORD*)result + 8);

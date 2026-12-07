@@ -30,10 +30,10 @@ __attribute__((swiftcall)) void
 __attribute__((swiftcall)) void
 CharacterSound_1096020_alt1(PSEUDO_X8, _QWORD, _QWORD,
                             float) __asm__("CharacterSound_1096020");
-__int64 GameRoutine_109e190(_QWORD, _QWORD);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 game_109e190(_QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD);
-__int64 GameRoutine_a539c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a539c0(_QWORD, _QWORD, _QWORD);
 __int64 GroundAttributeFile_60b080(_QWORD);
 __int64 Seq_114d520(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -74,10 +74,10 @@ CharacterSound_1096020_alt2(PSEUDO_X8, _QWORD*, _BYTE*,
 __int64 Crc32List_11ec20_alt1(__int64, __int64,
                               unsigned int) __asm__("Crc32List_11ec20");
 __int64 GameRoutine_109e190_alt1(float32x4_t*,
-                                 int8x16_t*) __asm__("GameRoutine_109e190");
+                                 int8x16_t*) __asm__("game_109e190");
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64
@@ -103,7 +103,7 @@ int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned __int8*
 GameRoutine_a539c0_alt1(unsigned __int8* result, __int64,
-                        unsigned __int64) __asm__("GameRoutine_a539c0");
+                        unsigned __int64) __asm__("GameHr_a539c0");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __attribute__((noreturn)) String_60a230_alt1() __asm__("String_60a230");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* CharacterBuilder_1083bf0(_QWORD* result);
-__int64 GameRoutine_10bc1a0(__int64);
+__int64 GameHr_10bc1a0(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*game_character_CharacterDie_Body_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -13,13 +13,13 @@ __int64 TumbleHorse_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "TumbleHorse_DeletingDestructor");
 _BYTE* CharacterModel_1070320(__int64, unsigned int);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-void* GameRoutine_1070860(__int64, int);
+void* game_1070860(__int64, int);
 _BYTE* TumbleHorse_10bc820(__int64 a1, unsigned int a2);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, double);
 __int64 CharacterAnimator_1079e10(__int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 WallCollisionModule_1106720(float*, float*, float*, double, double,
                                     float);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -123,7 +123,7 @@ __int64 TumbleHorse_Unknown5(__int64 a1)
   } v54_;
 
   *(_BYTE*)(a1 + 52) = 1;
-  result = GameRoutine_10bc1a0(a1);
+  result = GameHr_10bc1a0(a1);
   if (result == 0) {
     return result;
   }
@@ -352,7 +352,7 @@ LABEL_48:
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_21fde98) != 0) {
     Registration_a5aca0((__int64)&GameData_21fdd90);
-    GameRoutine_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
+    GameHr_2b0((__int64)GameData_212e358[0], (__int64)&GameData_21fdd90,
                     (__int64)&GameData_1f50948);
     __cxa_guard_release(&GameData_21fde98);
   }
@@ -396,18 +396,18 @@ _BYTE* TumbleHorse_10bc820(__int64 a1, unsigned int a2)
   _BYTE* result;
   _BYTE* v10;
 
-  v4 = GameRoutine_10bc1a0(a1);
+  v4 = GameHr_10bc1a0(a1);
   v5 = *(unsigned __int8*)(a1 + 16);
   v6 = *(_QWORD*)(v4 + 392);
   v7 = *(_QWORD*)(v4 + 400);
   if (v5 == 1) {
     if (v7 == 0) {
-      return GameRoutine_1070860(*(_QWORD*)(v6 + 11608), a2);
+      return game_1070860(*(_QWORD*)(v6 + 11608), a2);
     }
     v8 = (atomic_ullong*)(v7 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
                               memory_order_relaxed);
-    result = GameRoutine_1070860(*(_QWORD*)(v6 + 11608), a2);
+    result = game_1070860(*(_QWORD*)(v6 + 11608), a2);
   }
   else {
     if (v7 == 0) {
@@ -433,7 +433,7 @@ void TumbleHorse_DeletingDestructor(_QWORD* a1)
   __int64 v3;
 
   *a1 = &game_character_CharacterDie_Body_vtable;
-  v2 = (_QWORD*)GameRoutine_10bc1a0((__int64)a1);
+  v2 = (_QWORD*)GameHr_10bc1a0((__int64)a1);
   if (v2 != nullptr) {
     CharacterBuilder_1083bf0(v2);
   }
@@ -499,7 +499,7 @@ int8x16_t TumbleHorse_Unknown4(__int64 a1)
     int8x16_t* v49;
   } v47_;
 
-  v2 = GameRoutine_10bc1a0(a1);
+  v2 = GameHr_10bc1a0(a1);
   v3 = *(_QWORD*)(a1 + 8);
   v4 = *(float*)(a1 + 96);
   LANES128(v47_.v47).n128_u64[0] = (unsigned __int64)GameData_20077d8;

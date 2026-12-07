@@ -17,7 +17,7 @@ _BYTE* ProcInst_657a50(__int64, char);
 __attribute__((swiftcall)) void
 game_108d130(PSEUDO_X8, __int64, char*, float32x4_t*, __int64*, long double);
 __attribute__((swiftcall)) void game_10f8f00(PSEUDO_X8, unsigned __int8*, char);
-__int64* GameRoutine_109fee0(__int64* result, float, long double);
+__int64* GameHr_109fee0(__int64* result, float, long double);
 __int64 CmdBtlZoomIn_10a04e0(__int64*, float*, float*, __int64);
 __int64 GameRoutine_108e940(_QWORD);
 __int64 GameRoutine_109ecc0(_BYTE*, unsigned __int64, __int64, __int64);
@@ -33,7 +33,7 @@ float EvaporatorImpl_Unknown3(__int64 a1, double a2, long double a3);
 void game_character_EvaporatorImpl_Start_closure_Invoke(__int64 a1);
 _QWORD* kaneko_disposable_10aa900(__int64*, __int64*);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 GameRoutine_10aa280(__int64, __int64, __int64, float);
+__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64, __int64, float);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 extern __int64 (*GameData_200d9b8[])();
@@ -321,7 +321,7 @@ float EvaporatorImpl_Unknown3(__int64 a1, double a2, long double a3)
          0x1.0624de0000000p-10f;
     v9 = *(float*)(a1 + 208);
     *(float*)&a3 = v9 + v8;
-    GameRoutine_109fee0((__int64*)(a1 + 184), v9, a3),
+    GameHr_109fee0((__int64*)(a1 + 184), v9, a3),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w"));
     result = v8 + *(float*)(a1 + 208);
@@ -847,7 +847,7 @@ __int64 game_character_EvaporatorImpl_Start_closure0_Invoke(__int64 result)
       v22_.v22[0] = GameData_200e758;
       v22_.v22[1] = v6;
       v22_.v23 = v22_.v22;
-      v13 = (_QWORD*)GameRoutine_10aa280(
+      v13 = (_QWORD*)llvm_libcxx_21_libcxx_include___functional_10aa280(
           0, (__int64)v24_.v24, (__int64)v22_.v22, 0x1.99999a0000000p-2f);
       v14 = v13[21];
       v15 = v13[22];

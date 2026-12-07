@@ -5,8 +5,8 @@
 __int64 CharacterTrailModule_d3d7a0(_QWORD, _QWORD, _QWORD);
 __int64 CharacterTrailModule_d3d960(__int64, __int64);
 __int64 FileManager_10e120(_QWORD, _QWORD);
-__int64 GameRoutine_10adb80(_QWORD, _QWORD, long double);
-__int64 GameRoutine_10b39a0(_QWORD);
+__int64 GameHr_10adb80(_QWORD, _QWORD, long double);
+__int64 GameHr_10b39a0(_QWORD);
 __int64 GameRoutine_118ff0(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN GameData_1a8e4ab;
@@ -27,7 +27,7 @@ __int64 CharacterFacialController_10b2a20(__int64 result);
 __n128 CharacterFacialController_Destructor(__int64 a1);
 _QWORD* GameRoutine_10a0100(_QWORD* result, __int64);
 __int64 CharacterFacialController_10b4280(__int64 result, float);
-__int64 GameRoutine_10b3cb0(_QWORD, _QWORD, float);
+__int64 GameHr_10b3cb0(_QWORD, _QWORD, float);
 __int64 MaterialAnimModule_be7090(_QWORD*, __int64, unsigned __int64, float);
 __int64 Model_a661a0(__int64, int, __int64, int);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -46,9 +46,9 @@ extern __int64 GameData_21d8778;
 extern __int64 GameData_21ec7b0;
 extern __int64 game_script_hub_g_frame_counter;
 extern int* GameData_212ea98;
-float* GameRoutine_a1b580(__int64, float);
+float* GameHr_a1b580(__int64, float);
 float GameRoutine_109d070();
-float GameRoutine_a5e890(float, float);
+float game_templates_a5e890(float, float);
 float powf(float, float);
 void CharacterFacialController_10b2650_alt1(__int64, int) __asm__(
     "CharacterFacialController_10b2650");
@@ -68,7 +68,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 __int64 GameHr_be7140(_QWORD*, __int64*, __int64, char);
-bool GameRoutine_ad7390(_QWORD*);
+bool GameHr_ad7390(_QWORD*);
 extern __int64 (*GameData_2008ef0[])();
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int strncmp(const char*, const char*, unsigned __int64);
@@ -83,7 +83,7 @@ float powf_alt1(float, float) __asm__("powf");
 void CharacterFacialController_10b4440(float* a1, char a2, float a3);
 __int64 CharacterFacialController_10b2650_alt2(__int64 result, int);
 float CharacterFacialController_10b4280_alt1(__int64 result, float);
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 float game_109d070();
 void game_character_10b3d80(__int64);
 
@@ -192,10 +192,10 @@ void game_character_CharacterFacialController_Startup(__int64 a1)
                   v11 != 0)) {
     v12 = *(_QWORD*)(v5 + 1384);
     if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 &&
-        GameRoutine_ad7390((_QWORD*)v12)) {
+        GameHr_ad7390((_QWORD*)v12)) {
       v13 = *(_QWORD*)(v5 + 1384);
       if (*(_BYTE*)(v13 + 165) == 1 &&
-          GameRoutine_ad7390(*(_QWORD**)(v5 + 1384))) {
+          GameHr_ad7390(*(_QWORD**)(v5 + 1384))) {
         v14 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v13 + 8) + 592LL));
         if (v14 != 0) {
           v15 = *(_QWORD*)(a1 + 32);
@@ -280,10 +280,10 @@ void game_character_CharacterFacialController_Startup(__int64 a1)
                       }
                       v36 = *(_QWORD*)(v35 + 1384);
                       if (v36 != 0 && *(_BYTE*)(v36 + 165) == 1 &&
-                          GameRoutine_ad7390((_QWORD*)v36)) {
+                          GameHr_ad7390((_QWORD*)v36)) {
                         v37 = *(_QWORD*)(v35 + 1384);
                         if (*(_BYTE*)(v37 + 165) == 1 &&
-                            GameRoutine_ad7390(*(_QWORD**)(v35 + 1384))) {
+                            GameHr_ad7390(*(_QWORD**)(v35 + 1384))) {
                           v38 = ResFile_5e5f00(
                               *(_QWORD*)(*(_QWORD*)(v37 + 8) + 592LL));
                           if (v38 != 0) {
@@ -485,7 +485,7 @@ void CharacterFacialController_10b2280(__int64 a1, unsigned int a2, float a3)
         v12 = *(float*)(v11 + 12) > 0.0;
       }
       v13 = a3;
-      if ((GameRoutine_10b3cb0(a1 + 120, v10, a3) & 1) != 0) {
+      if ((GameHr_10b3cb0(a1 + 120, v10, a3) & 1) != 0) {
         v14 = *(unsigned __int8*)(v10 + 400);
         v15 = (v14 & 1) != 0 ? *(_QWORD*)(v10 + 408) : v14 >> 1;
         if (v15 != 0) {
@@ -726,7 +726,7 @@ void CharacterFacialController_10b2650(__int64 a1, int a2, __n128 a3)
     }
     v24 = &GameData_1aa1728;
   LABEL_60:
-    v13 = GameRoutine_10adb80(v22 + 1432, v24, *(long double*)&a3);
+    v13 = GameHr_10adb80(v22 + 1432, v24, *(long double*)&a3);
     if ((v13 & 0x80000000) != 0) {
       return;
     }
@@ -794,7 +794,7 @@ LABEL_13:
       }
       v12 = &GameData_1a8e4ab;
     LABEL_22:
-      v13 = GameRoutine_10adb80(v10 + 1432, v12, *(long double*)&a3);
+      v13 = GameHr_10adb80(v10 + 1432, v12, *(long double*)&a3);
       if ((v13 & 0x80000000) != 0) {
         return;
       }
@@ -835,7 +835,7 @@ void CharacterFacialController_10b2950(__int64 a1, __int64 a2, __n128 a3)
           a2 = v11;
         }
       }
-      v12 = GameRoutine_10adb80(v8 + 1432, a2, *(long double*)&a3);
+      v12 = GameHr_10adb80(v8 + 1432, a2, *(long double*)&a3);
       if ((v12 & 0x80000000) == 0) {
         GameRoutine_10b2280(a1, v12, v9);
       }
@@ -855,7 +855,7 @@ __int64 CharacterFacialController_10b2a20(__int64 result)
 
   if ((*(_BYTE*)(result + 96) & 1) == 0) {
     v1 = result;
-    result = GameRoutine_10b39a0(result + 120);
+    result = GameHr_10b39a0(result + 120);
     v2 = *(_QWORD*)(v1 + 32);
     *(_DWORD*)(v1 + 224) = 0;
     *(_QWORD*)(v1 + 208) = 0;
@@ -972,7 +972,7 @@ void CharacterFacialController_Unknown5(__int64 a1)
     v7 = 0x1.0000000000000p+0f;
     if (!(v4 >= 0x1.0000000000000p+0f)) {
       v7 = 0x1.0000000000000p+0f -
-           GameRoutine_1a0a550(0x1.0000000000000p+0f - v4,
+           powf_plt(0x1.0000000000000p+0f - v4,
                                v2 * 0x1.df851e0000000p+4f);
       v3 = *(float*)(a1 + 104);
     }
@@ -1044,7 +1044,7 @@ LABEL_37:
     v16 = snd_fnd_WeakHandle_isValid((__int64*)(a1 + 320));
     v17 = 0x0.0p+0f;
     if ((v16 & 1) != 0) {
-      v18 = GameRoutine_a1b580(a1 + 272,
+      v18 = GameHr_a1b580(a1 + 272,
                                *(float*)(*(_QWORD*)GameData_212d270 + 360LL) *
                                    0x1.1111120000000p-6f);
       v17 = 0x0.0p+0f;
@@ -1146,7 +1146,7 @@ LABEL_37:
         goto LABEL_80;
       }
       v45 = 0x1.0000000000000p+0f -
-            GameRoutine_1a0a550(0x1.0000000000000p+0f - v44,
+            powf_plt(0x1.0000000000000p+0f - v44,
                                 v15 * 0x1.df851e0000000p+4f);
       if (v45 <= 0x0.0p+0f) {
         goto LABEL_80;
@@ -1294,7 +1294,7 @@ float CharacterFacialController_10b3f60(__int64 a1, char a2, float result)
         *(float*)(a1 + 60) = v15;
         v17 = v7 * v15;
         v18 = result;
-        v19 = GameRoutine_a5e890(v16, v17);
+        v19 = game_templates_a5e890(v16, v17);
         a1 = v14;
         result = v18;
         v13 = (float)((float)(v19 * 0x1.0000000000000p-1f) +
@@ -1344,7 +1344,7 @@ float CharacterFacialController_10b3f60(__int64 a1, char a2, float result)
         v32 = a1;
         v33 = result + *(float*)(a1 + 80);
         *(float*)(a1 + 80) = v33;
-        v34 = GameRoutine_a5e890(v23 * v33, v33);
+        v34 = game_templates_a5e890(v23 * v33, v33);
         a1 = v32;
         v31 = (float)((float)(v34 * 0x1.0000000000000p-1f) +
                       0x1.0000000000000p-1f) *
@@ -1460,7 +1460,7 @@ void CharacterFacialController_10b4440(float* a1, char a2, float a3)
     if (v4 > 0x0.0p+0f) {
       v12 = a3 + a1[7];
       a1[7] = v12;
-      v11 = (float)((float)(GameRoutine_a5e890(v6 * v12, v12 * 0x0.0p+0f) *
+      v11 = (float)((float)(game_templates_a5e890(v6 * v12, v12 * 0x0.0p+0f) *
                             0x1.0000000000000p-1f) +
                     0x1.0000000000000p-1f) *
             a1[4];

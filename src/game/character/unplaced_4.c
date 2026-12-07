@@ -5,11 +5,11 @@
 #pragma GCC visibility push(hidden)
 extern __int64 (*GameData_20100f0[])();
 extern _UNKNOWN* GameData_212c2f0;
-__n128 GameRoutine_109ded0(__int128*, int8x16_t*, __int64);
+__n128 game_109ded0(__int128*, int8x16_t*, __int64);
 
-__int64 GameRoutine_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*,
+__int64 game_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*,
                             float32x4_t*, _DWORD*);
-__int64 GameRoutine_11188c0(__int64 result, int*, __int64**, __int64, char);
+__int64 GameHr_11188c0(__int64 result, int*, __int64**, __int64, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -443,16 +443,16 @@ __int64 game_character_10fd8d0(_QWORD* a1, float32x4_t* a2, float32x4_t* a3,
                                .n64_f32[0]),
                      v40)));
       LANES128(v70).n128_u32[1] = LANES128(v45).n128_u32[1];
-      if ((GameRoutine_10fdef0(&v73, &v72, &v71, &v70, a6) & 1) != 0) {
+      if ((game_10fdef0(&v73, &v72, &v71, &v70, a6) & 1) != 0) {
         v59 = 1;
       }
       else {
-        v59 = GameRoutine_10fdef0(a2, a3, a4, a5, a6);
+        v59 = game_10fdef0(a2, a3, a4, a5, a6);
       }
       return v59 & 1;
     }
   }
-  return GameRoutine_10fdef0(a2, a3, a4, a5, a6);
+  return game_10fdef0(a2, a3, a4, a5, a6);
 }
 
 __attribute__((swiftcall)) void
@@ -1988,7 +1988,7 @@ LABEL_228:
     v368[0] = v384_.v434;
     v368[1] = v384_.v404;
     v384_.v384 = (__int64)v368;
-    result = GameRoutine_11188c0((__int64)&v369, (int*)&v377_.v377,
+    result = GameHr_11188c0((__int64)&v369, (int*)&v377_.v377,
                                  (__int64**)&v384_.v384, 8, 1);
     v384_.v386 = v371;
     LODWORD(v384_.v387) = v372;
@@ -2419,7 +2419,7 @@ float game_character_1117fb0(__int128* a1, int8x16_t* a2, float a3)
   v29_.v31 = 0;
   v32_.v33 = (__typeof__(v32_.v33)){0};
   v32_.v32 = (__typeof__(v32_.v32)){0};
-  GameRoutine_109ded0(&v32_.v32, a2, 3),
+  game_109ded0(&v32_.v32, a2, 3),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if ((v7 & 1) == 0) {
