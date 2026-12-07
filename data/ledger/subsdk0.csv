@@ -695,7 +695,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 70c50,8,verified,src/nvidia/ngx_trivial.cpp,_Z13NgxStub_70c50v
 70c60,2336,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_network_transformers.c,dltss_network_transformers_70c60
 71640,248,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_network_transformers.c,dltss_network_transformers_71640
-71740,4832,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_network_transformers.c,dltss_network_transformers_71740
+71740,4944,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_network_transformers.c,dltss_network_transformers_71740
 72b20,7200,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_3.c,nvidia_dlss_rel_source_features_dlaa_72b20
 74e30,1100,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced.c,nvidia_dlss_rel_source_features_dlaa_74e30
 75280,220,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced.c,nvidia_dlss_rel_source_features_dlaa_75280
@@ -1420,7 +1420,7 @@ c4f8c,56,verified,src/nvidia/unnamed/n001_0.c,NgxHr_c4f8c
 c4ff0,260,verified,src/nvidia/unplaced_14.c,nvidia_c4ff0
 c52a0,1068,verified,src/nvidia/unplaced_18.c,nvidia_c52a0
 c5718,36,verified,src/nvidia/unnamed/n001_1.c,NgxHr_c5718
-c5750,1352,verified,src/nvidia/unplaced_34.c,nvidia_c5750
+c5750,1384,verified,src/nvidia/unplaced_34.c,nvidia_c5750
 c5e00,1324,verified,src/nvidia/unplaced_34.c,nvidia_c5e00
 c64c0,1352,verified,src/nvidia/unplaced_34.c,nvidia_c64c0
 c6b80,1352,verified,src/nvidia/unplaced_34.c,nvidia_c6b80
