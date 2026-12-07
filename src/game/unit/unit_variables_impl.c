@@ -6,11 +6,11 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64dfe0(__int64*, __int64*);
+__int64 GameHr_64dfe0(__int64*, __int64*);
 __int64 GameRoutine_6e36c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7fcb00(_QWORD, _QWORD);
-__int64 GameRoutine_933800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_93d8e0(__int64);
+__int64 GameHr_7fcb00(_QWORD, _QWORD);
+__int64 Unit_933800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 RidePool_93d8e0(__int64);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 UnitSkillList_84cf20(_QWORD, _QWORD, _QWORD);
 __int64 UnitSkillList_84daa0(_QWORD, _QWORD);
@@ -23,14 +23,14 @@ extern __int64 GameData_21c99a8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c8a0;
 extern __int64* game_map_history_g_ride_pool_ptr[3];
-__attribute__((swiftcall)) void GameRoutine_932880(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void Unit_932880(PSEUDO_X8, _QWORD);
 void __attribute__((noreturn)) GameRoutine_9337e0(void);
 __int64 UnitVariables_6e31a0(__int64 a1, __int64 a2, char a3);
 __int64 UnitVariables_931520(__int64 result, __int64* a2, int a3);
 __int64 UnitVariables_931c00(unsigned __int8* a1, __int64* a2, int a3);
 bool UnitVariables_932770(__int64 a1, __int64 a2);
 __int64 GameHr_84cf20(__int64, __int64, char);
-__int64 GameRoutine_7fcb00_alt1(__int64, __int64) __asm__("GameRoutine_7fcb00");
+__int64 GameRoutine_7fcb00_alt1(__int64, __int64) __asm__("GameHr_7fcb00");
 bool game_UnitSkillList_Remove(__int64, _WORD*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -504,7 +504,7 @@ __int64 UnitVariables_931520(__int64 result, __int64* a2, int a3)
           *(_QWORD*)(v4 + 16) = v20;
         }
         --*(_QWORD*)(v4 + 32);
-        GameRoutine_64dfe0((__int64*)v6, (__int64*)v14);
+        GameHr_64dfe0((__int64*)v6, (__int64*)v14);
         v37 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
           v37 = 56;
@@ -521,7 +521,7 @@ __int64 UnitVariables_931520(__int64 result, __int64* a2, int a3)
       goto LABEL_76;
     }
     v22 = a3;
-    GameRoutine_932880((void*)(&v85_.v85), v4);
+    Unit_932880((void*)(&v85_.v85), v4);
     v23 = v85_.v85;
     v24 = v85_.v86;
     if (v85_.v86 == v85_.v85) {
@@ -627,7 +627,7 @@ __int64 UnitVariables_931520(__int64 result, __int64* a2, int a3)
         *(_QWORD*)(v4 + 16) = v34;
       }
       --*(_QWORD*)(v4 + 32);
-      GameRoutine_64dfe0((__int64*)v6, (__int64*)v28);
+      GameHr_64dfe0((__int64*)v6, (__int64*)v28);
       v41 = 128;
       if (*(_QWORD*)(*v21 + 200LL) == 0) {
         v41 = 56;
@@ -720,7 +720,7 @@ LABEL_87:
   v85_.v86 = (char*)v4;
   if ((_BYTE*)v49 != v50) {
     v61 = (unsigned __int64)&v50[-v49];
-    GameRoutine_933800(v49, v50, &v85_.v85,
+    Unit_933800(v49, v50, &v85_.v85,
                        (2 * __clz((unsigned __int64)&v50[-v49])) ^ 0x7E, 1);
     if (v50 - 1 == (_BYTE*)v49) {
       v62 = 0;
@@ -803,7 +803,7 @@ LABEL_129:
     result = game_UnitPool_Get(result);
     if (result != 0) {
       v70 = result;
-      result = GameRoutine_93d8e0(result);
+      result = RidePool_93d8e0(result);
       if ((result & 0x80000000) == 0) {
         v71 = *(_QWORD*)(*(_QWORD*)(*game_map_history_g_ride_pool_ptr[0] + 16) +
                          120LL) +

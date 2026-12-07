@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_66dd60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6c9cf0(_QWORD, _QWORD);
+__int64 Unit_6c9cf0(_QWORD, _QWORD);
 __int64 GameRoutine_6e3d00(_QWORD, _QWORD);
-__int64 GameRoutine_6fc510(_QWORD);
-__int64 GameRoutine_6fc650(_QWORD);
-__int64 GameRoutine_7536a0(_QWORD);
+__int64 GameHr_6fc510(_QWORD);
+__int64 GameHr_6fc650(_QWORD);
+__int64 MapUtil_7536a0(_QWORD);
 __int64 game_FindSkillOrFirst(_QWORD);
 __int64 game_HasActiveSkill_843420(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -355,7 +355,7 @@ __int64 UnitSkillList_858e20(__int64 result, _DWORD* a2);
 __int64* UnitSkillList_858f80(__int64 a1, __int64* a2);
 __int64* UnitSkillList_8590e0(__int64 a1, _DWORD* a2);
 __int64* UnitSkillList_859210(__int64 a1, unsigned int* a2);
-__int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameRoutine_6fc510");
+__int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameHr_6fc510");
 __int64 game_Unit_SkillList_CountActive_alt1(__int64, _QWORD*) __asm__(
     "game_Unit_SkillList_CountActive");
 void GameRoutine_66dd60_alt1(__int64*, unsigned __int64,
@@ -1780,8 +1780,8 @@ __int64 UnitSkillList_843de0(_DWORD* a1, __int64 a2, __int64 a3)
   }
 
 LABEL_11:
-  if ((GameRoutine_7536a0(a3) & 1) == 0 ||
-      (GameRoutine_6c9cf0(a2, a3) & 1) == 0) {
+  if ((MapUtil_7536a0(a3) & 1) == 0 ||
+      (Unit_6c9cf0(a2, a3) & 1) == 0) {
     return 0;
   }
   v14 = *(
@@ -1893,7 +1893,7 @@ bool UnitSkillList_844040(_DWORD* a1, __int64 a2)
     return true;
   }
   if ((*a1 & 0xFFF) == 0 ||
-      (GameRoutine_6fc510(
+      (GameHr_6fc510(
            *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8 * v3)) &
        1) != 0) {
     return false;
@@ -2810,7 +2810,7 @@ __int64 UnitSkillList_858e20(__int64 result, _DWORD* a2)
 
   if ((*a2 & 0xFFF) != 0) {
     v2 = *(__int64**)(result + 8);
-    result = GameRoutine_6fc650(*(
+    result = GameHr_6fc650(*(
         _QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (*a2 & 0xFFF)));
     if ((result & 1) != 0) {
       return UnitSkillList_84cc00(v2, a2, 1);
