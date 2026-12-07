@@ -213,26 +213,8 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
   unsigned int v38;
   struct {
     __int64 v39;
-    union {
-      _QWORD v40[2];
-      struct {
-        char pad16_v41_[8];
-        __int128 v41;
-      };
-    };
-    __int64 v42;
-    __int64 v43;
-    __int64 v44;
-    __int64 v45;
-    __int64 v46;
-    __int64 v47;
-    __int64 v48;
-    __int64 v49;
-    __int64 v50;
-    __int64 v51;
-    __int64 v52;
-    __int64 v53;
-    __int64 v54;
+    // One 128 byte name buffer at sp + 8, right after v39.
+    _QWORD v40[16];
     _QWORD v55[32];
     char gap392_[4];
     int v56;
@@ -242,21 +224,7 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
   memset(f_.v55, 0, sizeof(f_.v55));
   f_.v56 = 0;
   __builtin_strcpy(v57, "bgsh/");
-  f_.v53 = 0;
-  f_.v54 = 0;
-  f_.v51 = 0;
-  f_.v52 = 0;
-  f_.v49 = 0;
-  f_.v50 = 0;
-  f_.v47 = 0;
-  f_.v48 = 0;
-  f_.v45 = 0;
-  f_.v46 = 0;
-  f_.v43 = 0;
-  f_.v44 = 0;
-  f_.v42 = 0;
-  f_.v40[0] = 0;
-  f_.v41 = (__typeof__(f_.v41)){0};
+  memset(f_.v40, 0, sizeof(f_.v40));
   f_.v39 = 0;
   result = nn_ui2d_575980((__int64)(a1 + 1), &f_.v56, (__int64)f_.v55, 1);
   if ((_DWORD)result != 0) {
@@ -369,8 +337,8 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
           if (v23 != 0) {
             f_.v39 = 0;
             if (f_.v40[0] == 0x7669686372415F5FLL &&
-                (_QWORD)f_.v41 == 0x2E72656461685365LL &&
-                *(_QWORD*)((char*)&f_.v41 + 5) == 0x68736E622E7265LL) {
+                f_.v40[1] == 0x2E72656461685365LL &&
+                *(_QWORD*)((char*)&f_.v40[1] + 5) == 0x68736E622E7265LL) {
               v26 = v22;
             }
             else {
@@ -404,8 +372,8 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
             }
             v34 = a1[25];
             if (f_.v40[0] == 0x7669686372415F5FLL &&
-                (_QWORD)f_.v41 == 0x2E72656461685365LL &&
-                *(_QWORD*)((char*)&f_.v41 + 5) == 0x68736E622E7265LL) {
+                f_.v40[1] == 0x2E72656461685365LL &&
+                *(_QWORD*)((char*)&f_.v40[1] + 5) == 0x68736E622E7265LL) {
               GameRoutine_1a09be0((__int64)f_.v40, v57);
               v37 = GameRoutine_1a09c70((const char*)f_.v40);
               GameRoutine_1a09c80((__int64)f_.v40, "__ArchiveShader.bushvt",
