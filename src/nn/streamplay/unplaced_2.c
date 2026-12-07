@@ -32,7 +32,7 @@ extern void (*SdkData_e89240[12])();
 extern void (*SdkData_e89248[11])();
 extern void (*SdkData_e89250[10])();
 float nn_audio_GetAudioDeviceOutputVolume_plt(__int64);
-int nn_streamplay_detail_IsAbortNeeded_plt(bool);
+bool nn_streamplay_detail_IsAbortNeeded_plt(int);
 void nn_diag_detail_AbortImpl_plt_856170();
 __int64 nn_streamplay_764aa0(unsigned int a1, unsigned int a2,
                              unsigned __int64 a3, __int64 a4);
@@ -118,11 +118,11 @@ __int64 nn_streamplay_764aa0(unsigned int a1, unsigned int a2,
   SdkData_10556e8 = 1;
   LOBYTE(SdkData_10556d8) =
       nn_audio_IsDeviceOutputVolumeAutoTuneModeEnabled_plt(v15) & 1;
-  HIDWORD(SdkData_10556d8) = nn_audio_GetAudioDeviceOutputVolume_plt(
+  *((float*)&SdkData_10556d8 + 1) = nn_audio_GetAudioDeviceOutputVolume_plt(
       (__int64)"AudioBuiltInSpeakerOutput");
-  LODWORD(SdkData_10556e0) =
+  *(float*)&SdkData_10556e0 =
       nn_audio_GetAudioDeviceOutputVolume_plt((__int64)"AudioTvOutput");
-  HIDWORD(SdkData_10556e0) =
+  *((float*)&SdkData_10556e0 + 1) =
       nn_audio_GetAudioDeviceOutputVolume_plt((__int64)"AudioExternalOutput");
   nn_audio_SetCallbackFuncForSetAudioDeviceOutputVolume_plt(
       (__int64)nn_streamplay_767ae0, 0);

@@ -31124,7 +31124,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 764860,200,verified,src/nn/streamplay/streamplay_hid_api.cpp,_ZN2nn10streamplay25GetGuestTouchScreenStatesILm15EEEiPNS0_21GuestTouchScreenStateIXT_EEEiNS0_7GuestIdE
 764940,200,verified,src/nn/streamplay/streamplay_hid_api.cpp,_ZN2nn10streamplay25GetGuestTouchScreenStatesILm16EEEiPNS0_21GuestTouchScreenStateIXT_EEEiNS0_7GuestIdE
 764a10,144,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay21GetRequiredMemorySizeENS0_14StreamPlayTypeENS0_13StreamingModeEi
-764aa0,348,verified,src/nn/streamplay/unplaced_2.c,nn_streamplay_764aa0
+764aa0,540,verified,src/nn/streamplay/unplaced_2.c,nn_streamplay_764aa0
 764d40,280,verified,src/nn/streamplay/streamplay_api_impl.c,nn_streamplay_Finalize
 764e60,736,verified,src/nn/streamplay/streamplay_api_impl.c,nn_streamplay_StartStreaming
 765140,164,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay12CloseSessionEv
