@@ -30547,7 +30547,7 @@ a1ca90,16,verified,src/snd/proxy_snd.cpp,_ZN3snd8ProxySnd16getDopplerFactorEv
 a1caa0,340,verified,src/snd/unplaced_17.c,snd_a1caa0
 a1cc20,8,verified,src/snd/proxy_snd.cpp,_ZN3snd8ProxySnd14isSoundEnabledEv
 a1cc40,268,verified,src/snd/proxy_snd.c,ProxySnd_Unknown52
-a1cd50,1536,verified,src/snd/proxy_snd.c,ProxySnd_Unknown53
+a1cd50,1680,verified,src/snd/proxy_snd.c,ProxySnd_Unknown53
 a1d4e0,1124,verified,src/snd/proxy_snd.c,ProxySnd_Unknown54
 a1da00,296,verified,src/snd/proxy_snd.c,ProxySnd_Unknown55
 a1db40,224,verified,src/snd/proxy_mem_snd.c,ProxySnd_a1db40
@@ -31932,7 +31932,7 @@ a99370,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vect
 a993a0,1340,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_a993a0
 a99910,288,verified,src/game/unnamed/b009_0.c,GameHr_a99910
 a99a40,508,verified,src/game/unnamed/b009_0.c,GameHr_a99a40
-a99c80,2596,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_a99c80
+a99c80,2600,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_a99c80
 a9a7e0,340,verified,src/game/unnamed/b009_0.c,GameHr_a9a7e0
 a9a960,728,verified,src/game/unnamed/b009_0.c,GameHr_a9a960
 a9ac50,516,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_a9ac50
@@ -43690,7 +43690,7 @@ e59200,16,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emp
 e59210,92,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game6combat17CombatLegionGroup7PlatoonENS_9allocatorIS4_EEED0Ev
 e59280,288,verified,src/game/unnamed/b012_3.c,GameHr_e59280
 e59410,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe59410
-e59440,2408,verified,src/memory/unplaced_5.c,memory_e59440
+e59440,2424,verified,src/memory/unplaced_5.c,memory_e59440
 e59e90,312,verified,src/game/combat/legion_gambit_camera.c,LegionGambitCamera_e59e90
 e59fd0,496,verified,src/game/combat/legion_gambit_camera.c,LegionGambitCamera_e59fd0
 e5a1c0,732,verified,src/game/combat/legion_gambit_camera.c,LegionGambitCamera_e5a1c0
@@ -45105,7 +45105,7 @@ eba910,252,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNativ
 ebaa20,336,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_ebaa20
 ebabb0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_out_of_range()
 ebabe0,1696,verified,src/game/unplaced_13.c,game_ebabe0
-ebb360,1912,verified,src/game/unnamed/b013_1.c,GameHr_ebb360
+ebb360,2060,verified,src/game/unnamed/b013_1.c,GameHr_ebb360
 ebbc40,2148,verified,src/game/unplaced_16.c,game_ebbc40
 ebc760,336,verified,src/game/unnamed/b013_0.c,GameHr_ebc760
 ebc930,364,verified,src/game/cmdbtl/cmd_btl_record_impl.c,CmdBtlRecord_ebc930
@@ -49961,7 +49961,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 103ee50,452,verified,src/game/zview/unplaced.c,game_zview_103ee50
 103f020,4,verified,src/memory/new_delete.cpp,complete destructor at 0x103f020
 103f030,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x103f030
-103f060,2592,verified,src/memory/unplaced_18.c,memory_103f060
+103f060,2636,verified,src/memory/unplaced_18.c,memory_103f060
 103fb80,2364,verified,src/game/zview/unplaced.c,game_zview_103fb80
 10404f0,4,verified,src/memory/new_delete.cpp,complete destructor at 0x10404f0
 1040500,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x1040500
@@ -69858,7 +69858,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15f9ed0,384,verified,src/game/facility/anonymous/proc_theater_menu.c,ProcTheaterMenu_Unknown102
 15fa050,12,verified,src/game/game_trivial.cpp,_Z16GameStub_15fa050v
 15fa060,8,verified,src/game/game_trivial.cpp,_Z16GameStub_15fa060v
-15fa070,184,verified,src/game/facility/anonymous/proc_theater_menu.c,ProcTheaterMenu_Unknown146
+15fa070,408,verified,src/game/facility/anonymous/proc_theater_menu.c,ProcTheaterMenu_Unknown146
 15fa210,12,verified,src/game/game_trivial.cpp,_Z16GameStub_15fa210v
 15fa220,8,verified,src/game/game_trivial.cpp,_Z16GameStub_15fa220v
 15fa230,8,verified,src/game/facility/proc_dining_unit_menu.cpp,_ZThn1056_N4game8facility12_GLOBAL__N_118ProcDiningUnitMenu13ImplUnknown06Ev
@@ -86199,7 +86199,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19390a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 19390c0,1624,disputed,src/game/unnamed/b026_0.c,GameHr_19390c0
 1939d80,292,verified,src/game/unnamed/b026_0.c,GameHr_1939d80
-1939ec0,696,verified,src/game/unnamed/b026_0.c,GameHr_1939ec0
+1939ec0,776,verified,src/game/unnamed/b026_0.c,GameHr_1939ec0
 193a2a0,2136,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_2.c,llvm_libcxx_21_libcxx_include___vector_193a2a0
 193ab40,240,verified,src/game/unnamed/b026_0.c,GameHr_193ab40
 193ac30,400,verified,src/game/unnamed/b026_0.c,GameHr_193ac30
