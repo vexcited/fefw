@@ -3992,7 +3992,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 11f020,136,verified,src/nn/fs/fs_hierarchical_rom_file_table.cpp,_ZN2nn2fs24HierarchicalRomFileTable12FindNextFileEPcPNS1_12FindPositionEm
 11f0b0,24,verified,src/nn/fs/fs_hierarchical_rom_file_table.cpp,_ZN2nn2fs24HierarchicalRomFileTable22QueryRomFileSystemSizeEPlS2_
 11f0d0,12,verified,src/nn/fs/fs_hierarchical_rom_file_table.cpp,_ZN2nn2fs24HierarchicalRomFileTable8DumpTreeEv
-11f0e0,368,verified,src/nn/fs/unplaced_5.c,nn_fs_11f0e0
+11f0e0,472,verified,src/nn/fs/unplaced_5.c,nn_fs_11f0e0
 11f2d0,208,verified,src/nn/fs/fs_hierarchical_rom_file_table.cpp,_ZN2nn2fs24HierarchicalRomFileTable9GetParentEPjPNS1_8EntryKeyEPNS1_17DirectoryRomEntryEjNS0_11RomPathTool12RomEntryNameEPKc
 11f3a0,600,verified,src/nn/fs/fs_hierarchical_rom_file_table.cpp,_ZN2nn2fs24HierarchicalRomFileTable28FindParentDirectoryRecursiveEPjPNS1_8EntryKeyEPNS1_17DirectoryRomEntryEPNS0_11RomPathTool10PathParserEPKc
 11f600,524,verified,src/nn/fs/fs_hierarchical_rom_file_table.cpp,_ZN2nn2fs24HierarchicalRomFileTable17FindPathRecursiveEPNS1_8EntryKeyEPNS1_17DirectoryRomEntryEbPKc
@@ -13852,7 +13852,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 401900,40,verified,src/nn/ec/ec_shop_page.cpp,_ZN2nn2ec6detail22GetNsUidLengthAsStringENS0_5NsUidE
 401940,88,verified,src/nn/ec/ec_shop_page.cpp,_ZN2nn2ec6detail13AppIdToStringEPcmNS_13ApplicationIdE
 4019a0,84,verified,src/nn/ec/ec_shop_page.cpp,_ZN2nn2ec6detail16CouponIdToStringEPcmNS0_8CouponIdE
-401a00,1304,verified,src/nn/ec/unplaced_5.c,nn_ec_401a00
+401a00,1316,verified,src/nn/ec/unplaced_5.c,nn_ec_401a00
 401fe0,372,verified,src/nn/ec/unplaced.c,nn_ec_401fe0
 402180,52,verified,src/nn/ec/ec_string_util.cpp,_ZN2nn2ec6detail18IsStringTerminatedEPKcm
 4021c0,248,verified,src/nn/ec/ec_string_util.cpp,_ZN2nn2ec6detail16EncodeUriRfc3986EPcmPKc
@@ -15282,7 +15282,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4762a0,68,verified,src/nn/grc/grc_movie_api_impl.c,nn_grc_CloseMovieLayer
 4762f0,56,verified,src/nn/grc/grc_movie_api_impl.c,nn_grc_OpenMovieLayer
 476330,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc20GetVideoNativeWindowEPPvPNS0_10MovieLayerE
-4763b0,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc14StartMovieFileEPNS0_10MovieLayerERKNS0_27OffscreenRecordingParameterE
+4763b0,164,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc14StartMovieFileEPNS0_10MovieLayerERKNS0_27OffscreenRecordingParameterE
 476460,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc22RequestFinishMovieFileEPNS0_10MovieLayerE
 4764b0,184,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc23CompleteFinishMovieFileEPNS_6capsrv21ApplicationAlbumEntryEPNS0_10MovieLayerERKNS_2sf8InBufferES9_NS_5album9ImageSizeE
 476570,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc14AbortMovieFileEPNS0_10MovieLayerE
@@ -20181,7 +20181,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 590aa0,152,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm24GetCurrentNetworkProfileEPNS0_20NetworkProfileDataV2E
 590b40,140,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm21GetCurrentAccessPointEPNS0_15AccessPointDataE
 590be0,184,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm26EnumerateNetworkInterfacesEPNS0_20NetworkInterfaceInfoEPiij
-590ce0,184,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm24EnumerateNetworkProfilesEPNS0_23NetworkProfileBasicInfoEPiih
+590ce0,308,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm24EnumerateNetworkProfilesEPNS0_23NetworkProfileBasicInfoEPiih
 590e20,168,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm17GetNetworkProfileEPNS0_20NetworkProfileDataV2ERKNS_4util4UuidE
 590ed0,156,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm17SetNetworkProfileEPNS_4util4UuidERKNS0_20NetworkProfileDataV2E
 590f70,100,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm20RemoveNetworkProfileERKNS_4util4UuidE
@@ -22880,7 +22880,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5d8840,168,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClientC2ENS_2sf13SharedPointerINS_7timesrv6detail7service14IStaticServiceEEE
 5d8900,204,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient38GetStandardSteadyClockCurrentTimePointEPNS0_20SteadyClockTimePointE
 5d89e0,112,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient37GetStandardUserSystemClockCurrentTimeEPNS0_9PosixTimeE
-5d8a60,152,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient31CalculateSystemClockCurrentTimeEPNS0_9PosixTimeERKNS0_18SystemClockContextE
+5d8a60,276,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient31CalculateSystemClockCurrentTimeEPNS0_9PosixTimeERKNS0_18SystemClockContextE
 5d8b80,80,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient33GetStandardUserSystemClockContextEPNS0_18SystemClockContextE
 5d8be0,40,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient51IsStandardUserSystemClockAutomaticCorrectionEnabledEv
 5d8c20,88,verified,src/nn/time/detail/time_shared_memory_client.cpp,_ZN2nn4time6detail18SharedMemoryClient40GetStandardNetworkSystemClockCurrentTimeEPNS0_9PosixTimeE
@@ -23616,7 +23616,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5f0740,244,verified,src/nvidia/nvu_string.cpp,NvUStrtoull
 5f0880,264,verified,src/nvidia/nvu_string.cpp,NvUStrtoul
 5f09a0,236,verified,src/nvidia/nvu_string.cpp,NvUStrtol
-5f0ac0,476,verified,src/nvidia/unplaced_11.c,NvUStrlConvertCodePage
+5f0ac0,528,verified,src/nvidia/unplaced_11.c,NvUStrlConvertCodePage
 5f0d40,160,verified,src/nvidia/unplaced.c,nvidia_5f0d40
 5f0ea0,84,verified,src/nvidia/unplaced.c,nvidia_5f0ea0
 5f0f00,276,verified,src/nvidia/unplaced_31.c,nvidia_5f0f00
@@ -24327,7 +24327,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 61e570,116,verified,src/nvidia/unplaced_3.c,nvidia_61e570
 61e5f0,148,verified,src/nvidia/unplaced_23.c,nvidia_61e5f0
 61e690,628,verified,src/nvidia/unplaced_3.c,nvidia_61e690
-61e910,204,verified,src/nvidia/unplaced_3.c,nvidia_61e910
+61e910,240,verified,src/nvidia/unplaced_3.c,nvidia_61e910
 61ea60,180,verified,src/nvidia/unplaced_3.c,nvidia_61ea60
 61eb20,236,verified,src/nvidia/unplaced_3.c,nvidia_61eb20
 61ec10,16,verified,src/nvidia/unplaced_3.c,nvidia_61ec10
@@ -27789,7 +27789,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6b4bd0,396,verified,src/nn/chat/chat_api_impl.c,nn_chat_InitializeRemoteCameraVideoStorage
 6b4d60,296,verified,src/nn/chat/chat_api_impl.c,nn_chat_FinalizeRemoteCameraVideoStorage
 6b4e90,104,verified,src/nn/chat/chat_api.cpp,_ZN2nn4chat26GetRemoteCameraImageHandleEPKNS0_21RemoteCameraVideoTypeEi
-6b4f00,348,verified,src/nn/chat/chat_api_impl.c,nn_chat_RequestNextRemoteCameraImage
+6b4f00,416,verified,src/nn/chat/chat_api_impl.c,nn_chat_RequestNextRemoteCameraImage
 6b50a0,48,verified,src/nn/chat/chat_api.cpp,_ZN2nn4chat39SetAlternativeScreenSharingLayerEnabledEb
 6b50d0,48,verified,src/nn/chat/chat_api.cpp,_ZN2nn4chat35CreateAlternativeScreenSharingLayerEPPNS_2vi5LayerEPNS1_7DisplayEPKNS1_21LayerCreationSettingsE
 6b5100,288,verified,src/nn/chat/unplaced.c,nn_chat_InitializeVirtualCamera
