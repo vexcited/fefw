@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void Cursor_7319a0(PSEUDO_X8, __int64);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_f066e0(_QWORD*);
+__int64 GameHr_f066e0(_QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64* GameData_212ce80[5];
 extern __int64* GameData_212ce98[2];
@@ -21,11 +21,11 @@ void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_74e1f0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_singleton_fe96c0(__int64 a1);
-__int64* GameRoutine_122f660(__int64* result);
-__int64 GameRoutine_123e340();
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
-__int64 GameRoutine_6c2b50(__int64);
+__int64* GameHr_122f660(__int64* result);
+__int64 GameHr_123e340();
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
+__int64 GameHr_6c2b50(__int64);
 __int64 Impl_1226760();
 __int64 nn_mem_StandardAllocator_StandardAllocator_1a0ad40(__int64, __int64,
                                                            unsigned __int64);
@@ -135,7 +135,7 @@ void game_singleton_fe96c0(__int64 a1)
   v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w"));
   v2 = GameData_212d020[0];
   if (*(_QWORD*)GameData_212d020[0] != 0 &&
-      (GameRoutine_f066e0(*(_QWORD**)GameData_212d020[0]) & 1) == 0) {
+      (GameHr_f066e0(*(_QWORD**)GameData_212d020[0]) & 1) == 0) {
     v3 = GameData_212cfc0[0];
     v4 = *(_QWORD*)(*GameData_212cfc0[0] + 48);
     v5 = *(_DWORD*)(v4 + 8);
@@ -487,7 +487,7 @@ void game_singleton_12262c0(__int64 a1)
   *(_QWORD*)(a1 + 960) = 0;
   *(_QWORD*)(a1 + 952) = 0;
   v4 = (_QWORD*)fw_memory_HeapManager_Allocate(v3, 491520, 16, 0);
-  GameRoutine_1a0ba50((__int64)(v4 + 4), 0, 0x77FE0u);
+  memset_plt((__int64)(v4 + 4), 0, 0x77FE0u);
   *(_QWORD*)(a1 + 952) = v4;
   *(_QWORD*)(a1 + 960) = 491520;
   *v4 = 0;
@@ -511,7 +511,7 @@ void game_singleton_12262c0(__int64 a1)
   *(_QWORD*)(a1 + 1152) = &GameData_1a9f09e;
   if (*v6 == 0) {
     v7 = fw_memory_HeapManager_Allocate(*v2, 2224, 16, 0);
-    GameRoutine_6c2b50(v7);
+    GameHr_6c2b50(v7);
     *v6 = v7;
   }
   game_12a5280();
@@ -593,7 +593,7 @@ void game_singleton_12262c0(__int64 a1)
   v22[31] = 0;
   v22[32] = 0;
   game_map_UnitFlags_instance_ = (__int64)v22;
-  GameRoutine_123e340();
+  GameHr_123e340();
   v30_.v30[2] = 0;
   v30_.v30[3] = a1;
   v32_.v32[2] = 0;
@@ -604,7 +604,7 @@ void game_singleton_12262c0(__int64 a1)
   v32_.v33 = v32_.v32;
   v32_.v32[0] = (__int64)GameData_201a728;
   v32_.v32[1] = (__int64)Impl_1226760;
-  GameRoutine_122f660(v32_.v32);
+  GameHr_122f660(v32_.v32);
   if (v32_.v33 == v32_.v32) {
     v23 = 32;
   }
@@ -627,12 +627,12 @@ LABEL_14:
   LABEL_18:
     (*(void (**)(__int64))(*v24 + v25))((__int64)v24);
   }
-  GameRoutine_1a0ba50(a1 + 24, 0, 0x320u);
+  memset_plt(a1 + 24, 0, 0x320u);
   v26 = *(_QWORD*)(a1 + 840);
   if ((unsigned __int64)(*(_QWORD*)(a1 + 856) - v26) <= 0xFF) {
     v27 = *(_QWORD*)(a1 + 848) - v26;
     v28 = fw_memory_HeapManager_Allocate(*v2, 256, 16, 0);
-    GameRoutine_1a0b950(v28, v26, v27);
+    memcpy_plt(v28, v26, v27);
     *(_QWORD*)(a1 + 840) = v28;
     *(_QWORD*)(a1 + 848) = v28 + v27;
     *(_QWORD*)(a1 + 856) = v28 + 256;

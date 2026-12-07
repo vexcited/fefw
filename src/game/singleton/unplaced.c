@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d60750(__int64 result);
+__int64 GameHr_d60750(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 GameData_21c9758;
 extern __int64 GameData_21d96b8;
@@ -61,7 +61,7 @@ void game_singleton_d28340()
     do {
       v7 = *v1;
       v8 = *(_QWORD*)(*(_QWORD*)(*v1 + 8) + 328LL);
-      GameRoutine_d60750(v8);
+      GameHr_d60750(v8);
       if (*(float*)(v8 + 376) > 0x0.0p+0f) {
         LANES128(v9).n128_u32[0] = 0;
         LANES128(v9).n128_u32[3] = 0;

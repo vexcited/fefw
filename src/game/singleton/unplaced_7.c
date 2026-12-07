@@ -5,7 +5,7 @@
 _QWORD* GameRoutine_579230(_QWORD* result);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 __int64 GameRoutine_576880(_QWORD);
-__int64 GameRoutine_578430(__int64);
+__int64 GameHr_578430(__int64);
 __int64 GameRoutine_606390(_QWORD);
 __int64 GameRoutine_606680(_QWORD, _QWORD);
 __int64 MultiArcResourceAccessor_DeletingDestructor(_QWORD*);
@@ -124,7 +124,7 @@ __int64 game_singleton_1361880(_QWORD* a1)
   GameRoutine_606390(a1 + 248);
   gxc_GpuMemory_Destroy_GpuMemory(a1 + 244);
   gxc_GpuMemory_Destroy_GpuMemory(a1 + 230);
-  GameRoutine_578430((__int64)(a1 + 86));
+  GameHr_578430((__int64)(a1 + 86));
   GameRoutine_576880(a1 + 32);
   GameRoutine_579230(a1 + 19);
   MultiArcResourceAccessor_DeletingDestructor(a1 + 10);

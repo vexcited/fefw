@@ -6,8 +6,8 @@
 
 __attribute__((swiftcall)) void game_d74a00(PSEUDO_X8, float*);
 __int64* Manager_bc6460(_QWORD*, __int64, char);
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_14a1390(__int64*, char);
+__int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
+__int64 GameHr_14a1390(__int64*, char);
 __int64 game_14a3920(__int64 result);
 __int64 game_zview_cf22c0(__int64, __int64, char);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -542,7 +542,7 @@ LABEL_81:
         LANES128(a1[30]).n128_u8[0] = 1;
         if (LANES128(a1[20]).n128_u8[1] == 1 &&
             (LANES128(a1[20]).n128_u8[0] & 1) != 0) {
-          GameRoutine_14a1390((__int64*)&a1[25], 1),
+          GameHr_14a1390((__int64*)&a1[25], 1),
               v43 = COERCE_AS(__typeof__(v43),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v70 = COERCE_AS(__typeof__(v70),
@@ -582,7 +582,7 @@ LABEL_81:
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v70 = COERCE_AS(__typeof__(v70),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-          GameRoutine_14a10d0(&f_.v93, (__int64)v42, v43,
+          GameHr_14a10d0(&f_.v93, (__int64)v42, v43,
                               (__int64)&GameData_1a9f09e),
               v43 = COERCE_AS(__typeof__(v43),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -620,12 +620,12 @@ LABEL_81:
           goto LABEL_100;
         }
       LABEL_106:
-        GameRoutine_14a1390(v38, 1),
+        GameHr_14a1390(v38, 1),
             v43 = COERCE_AS(__typeof__(v43),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v70 = COERCE_AS(__typeof__(v70),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-        GameRoutine_14a1390((__int64*)&a1[25], 1),
+        GameHr_14a1390((__int64*)&a1[25], 1),
             v43 = COERCE_AS(__typeof__(v43),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v70 = COERCE_AS(__typeof__(v70),
@@ -638,7 +638,7 @@ LABEL_81:
         (LANES128(a1[20]).n128_u8[0] & 1) == 0) {
       goto LABEL_106;
     }
-    GameRoutine_14a1390((__int64*)&a1[24], 1),
+    GameHr_14a1390((__int64*)&a1[24], 1),
         v43 = COERCE_AS(__typeof__(v43),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v70 = COERCE_AS(__typeof__(v70),
@@ -676,7 +676,7 @@ LABEL_81:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v70 = COERCE_AS(__typeof__(v70),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_14a10d0(&f_.v93, (__int64)v69, v70, (__int64)&GameData_1a9f09e),
+    GameHr_14a10d0(&f_.v93, (__int64)v69, v70, (__int64)&GameData_1a9f09e),
         v43 = COERCE_AS(__typeof__(v43),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v70 = COERCE_AS(__typeof__(v70),
