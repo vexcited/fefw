@@ -3,13 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* wld_map_c1f5e0(float*, unsigned __int8*, char*);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(__int64, __int64);
-__int64 GameRoutine_a85710(__int64 result);
-__int64 GameRoutine_c380b0(__int64);
-__int64 GameRoutine_c4e8c0(_QWORD*, __int64, __int64, __int64, __int64, __int64,
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_634d80(__int64, __int64);
+__int64 GameHr_a85710(__int64 result);
+__int64 GameHr_c380b0(__int64);
+__int64 GameHr_c4e8c0(_QWORD*, __int64, __int64, __int64, __int64, __int64,
                            __int64, __int64, __int64, __int64, char);
-__int64 GameRoutine_c55ca0(_QWORD*);
+__int64 GameHr_c55ca0(_QWORD*);
 __int64 ObjectBuildCreate_c1b700(__int64, __int64, __int64, __int64, __int64,
                                  __int64, __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -252,12 +252,12 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
     v36 = 0;
     v35 = 0;
   }
-  GameRoutine_a85710(*(_QWORD*)(v36 + 288)),
+  GameHr_a85710(*(_QWORD*)(v36 + 288)),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-  GameRoutine_c55ca0((_QWORD*)(*(_QWORD*)(v36 + 288) + 864LL)),
+  GameHr_c55ca0((_QWORD*)(*(_QWORD*)(v36 + 288) + 864LL)),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
@@ -340,7 +340,7 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
   v43 = (char*)&v76_.v76 + 1;
   if (a14 != 0) {
   LABEL_24:
-    GameRoutine_1a0b940(v43, a13, a14),
+    memmove_plt(v43, a13, a14),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
         v50 = COERCE_AS(__typeof__(v50),
@@ -357,7 +357,7 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
       v50 = COERCE_AS(__typeof__(v50),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if (v79_.v81 != 0) {
-    GameRoutine_c380b0(v79_.v81),
+    GameHr_c380b0(v79_.v81),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
         v50 = COERCE_AS(__typeof__(v50),
@@ -445,7 +445,7 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
     v68 = v29[15];
   }
   result =
-      GameRoutine_c4e8c0(v49, v59, v57, v64, v62, v67, v68, v50, a13, a14, 1),
+      GameHr_c4e8c0(v49, v59, v57, v64, v62, v67, v68, v50, a13, a14, 1),
   v40 = COERCE_AS(__typeof__(v40),
                   PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
   v50 = COERCE_AS(__typeof__(v50),
@@ -454,7 +454,7 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
   v29[48] = (__int64)v54;
   if (v70 != nullptr) {
     if (*v70 != 0) {
-      GameRoutine_634d80(*(_QWORD*)(*v70 + 8), *v70),
+      GameHr_634d80(*(_QWORD*)(*v70 + 8), *v70),
           v40 = COERCE_AS(__typeof__(v40),
                           PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
           v50 = COERCE_AS(__typeof__(v50),
@@ -463,7 +463,7 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
     }
     v71 = v70[1];
     if (v71 != 0) {
-      GameRoutine_634d80(*(_QWORD*)(v71 + 8), v71),
+      GameHr_634d80(*(_QWORD*)(v71 + 8), v71),
           v40 = COERCE_AS(__typeof__(v40),
                           PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
           v50 = COERCE_AS(__typeof__(v50),

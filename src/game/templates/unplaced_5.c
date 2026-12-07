@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_878ea0(PSEUDO_X8, const char**);
+__attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, const char**);
 __int64* Manager_bc6460(_QWORD*, __int64, char);
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_a84710(__int64);
-__int64 GameRoutine_7bb0a0();
-__int64 GameRoutine_8b5110();
+__int64 GameHr_7bb0a0();
+__int64 GameHr_8b5110();
 __int64 game_1919ef0();
 __int64 snd_a2a770(__int64, char);
 char* game_util_Format(const char*, ...);
@@ -68,12 +68,12 @@ __int64 game_templates_66aae0()
       (*(void (**)(_QWORD))(**(_QWORD**)(v1 + 16) + 40LL))(*(_QWORD*)(v1 + 16));
     }
   }
-  GameRoutine_8b5110();
+  GameHr_8b5110();
   if (*game_sound_g_game_sound_ptr[0] != 0) {
     snd_a2a770(*game_sound_g_game_sound_ptr[0], 0);
   }
   GameData_21ec590 = 0;
-  GameRoutine_7bb0a0();
+  GameHr_7bb0a0();
   game_1919ef0();
   v2 = (__int64*)GameData_212c638;
   v3 = (_DWORD*)GameData_212c630;
@@ -172,7 +172,7 @@ __int64 game_templates_156e270()
   v0 = game_util_Format("%s_%s_%d", "Part", "Ism", 3);
   v6[0] = game_util_Format("%s/%s", "000", v0);
   v6[1] = (const char*)strlen(v6[0]);
-  GameRoutine_878ea0((void*)((__int64)v4_.v4), v6);
+  GameHr_878ea0((void*)((__int64)v4_.v4), v6);
   v1 = LOBYTE(v4_.v4[0]);
   if (LOBYTE(v4_.v4[0]) != 0) {
     if ((v4_.v5 & 0x40) != 0) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1639680(_QWORD*, _QWORD*, _QWORD*, _QWORD*,
+__int64 GameHr_1639680(_QWORD*, _QWORD*, _QWORD*, _QWORD*,
                             __int64 (**)(_QWORD));
 bool game_templates_16397e0(__int64* a1, __int64* a2,
                             __int64 (**a3)(__int64, __int64));
@@ -77,10 +77,10 @@ bool game_templates_16397e0(__int64* a1, __int64* a2,
       v15 = (*a3)(a1[1], *a1);
       break;
     case 4LL:
-      GameRoutine_1639680(a1, a1 + 1, a1 + 2, a2 - 1, (__int64 (**)(_QWORD))a3);
+      GameHr_1639680(a1, a1 + 1, a1 + 2, a2 - 1, (__int64 (**)(_QWORD))a3);
       return true;
     case 5LL:
-      GameRoutine_1639680(a1, a1 + 1, a1 + 2, a1 + 3, (__int64 (**)(_QWORD))a3);
+      GameHr_1639680(a1, a1 + 1, a1 + 2, a1 + 3, (__int64 (**)(_QWORD))a3);
       if (((*a3)(*(a2 - 1), a1[3]) & 1) == 0) {
         return true;
       }

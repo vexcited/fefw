@@ -6,7 +6,7 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_6b8c20(unsigned __int8*, __int64);
 extern _UNKNOWN* GameData_212ce38;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -93,7 +93,7 @@ void game_templates_6b8990(_QWORD* a1, __int64* a2)
     if ((*(_BYTE*)v10 & 0x7F) == 8 &&
         ((v24_.v24 & 1) == 0 ? (v12 = (char*)&v24_.v24 + 1) : (v12 = v24_.v26),
          v13 = ({
-           __auto_type t_ = GameRoutine_1a09c70(v12);
+           __auto_type t_ = strlen_plt(v12);
            v16 = COERCE_AS(__typeof__(v16),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
            t_;

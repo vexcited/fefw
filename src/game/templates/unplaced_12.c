@@ -4,7 +4,7 @@
 
 extern _UNKNOWN* GameData_1f50948;
 __int64 GameRoutine_9aca40();
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 extern _UNALIGNED_INT32 GameData_21f6001;
 extern _UNALIGNED_INT64 GameData_21f601c;
 extern _UNALIGNED_INT64 GameData_21f6034;
@@ -70,7 +70,7 @@ __int64 game_templates_9ad2e0()
   GameData_21f6060 = 256;
   GameData_21f5fc8 = (__int64)&GameData_21f5fd8;
   GameData_21f5fd0 = 12;
-  return GameRoutine_2b0((__int64)GameRoutine_9aca40,
+  return GameHr_2b0((__int64)GameRoutine_9aca40,
                          (__int64)&GameData_21f6068,
                          (__int64)&GameData_1f50948);
 }
