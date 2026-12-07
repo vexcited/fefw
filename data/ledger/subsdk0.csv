@@ -856,7 +856,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 902c0,1088,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_902c0
 90740,504,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_9.c,nvidia_dlss_rel_source_features_dlaa_90740
 90960,752,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_14.c,nvidia_dlss_rel_source_features_dlaa_90960
-90ca0,1048,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_90ca0
+90ca0,1256,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_90ca0
 91300,1016,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_2.c,nvidia_dlss_rel_source_features_dlaa_91300
 91a20,588,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_91a20
 91cc0,708,verified,src/nvidia/dlss/rel/source/features/dlaa/unplaced_15.c,nvidia_dlss_rel_source_features_dlaa_91cc0
@@ -1434,14 +1434,14 @@ c9d5c,44,verified,src/nvidia/unnamed/n001_0.c,NgxHr_c9d5c
 c9d90,508,verified,src/nvidia/unnamed/n001_0.c,NgxHr_c9d90
 c9fe0,184,verified,src/nvidia/unplaced_14.c,nvidia_c9fe0
 ca1e4,60,verified,src/nvidia/unnamed/n001_0.c,NgxHr_ca1e4
-ca220,472,verified,src/nvidia/unplaced_14.c,nvidia_ca220
+ca220,760,verified,src/nvidia/unplaced_14.c,nvidia_ca220
 cab78,24,verified,src/nvidia/unnamed/n001_0.c,NgxHr_cab78
-cab90,384,verified,src/nvidia/unplaced_14.c,nvidia_cab90
+cab90,688,verified,src/nvidia/unplaced_14.c,nvidia_cab90
 cae58,24,verified,src/nvidia/unnamed/n001_0.c,NgxHr_cae58
 cb820,64,verified,src/nvidia/unplaced_14.c,nvidia_cb820
 cb860,184,verified,src/nvidia/unplaced_14.c,nvidia_cb860
 cc3d4,24,verified,src/nvidia/unnamed/n001_0.c,NgxHr_cc3d4
-cc3f0,396,verified,src/nvidia/unplaced_14.c,nvidia_cc3f0
+cc3f0,700,verified,src/nvidia/unplaced_14.c,nvidia_cc3f0
 cc6d4,24,verified,src/nvidia/unnamed/n001_0.c,NgxHr_cc6d4
 cd0a0,64,verified,src/nvidia/unplaced_14.c,nvidia_cd0a0
 cd0e0,896,verified,src/nvidia/unplaced_14.c,nvidia_cd0e0
