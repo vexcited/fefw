@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_c1a2c0(_QWORD*, __int64*);
-__attribute__((swiftcall)) void GameRoutine_c09c40(PSEUDO_X8, __int64);
+_QWORD* GameHr_c1a2c0(_QWORD*, __int64*);
+__attribute__((swiftcall)) void wld_c09c40(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 llvm_libcxx_21_libcxx_include___memory_d2be90_alt1(
     PSEUDO_X8, __int64 result,
@@ -15,11 +15,11 @@ llvm_libcxx_21_libcxx_include___memory_d2caa0_alt1(
 __int64 ElfFile_631220(__int64*, const char*);
 __int64 GameHr_1070320(_QWORD, _QWORD);
 __int64 GameHr_198b6c0(__int64*);
-__int64 GameRoutine_108c3c0(_QWORD);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 game_script_108c3c0(_QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameRoutine_c0b3c0(__int64, unsigned __int8*);
-__int64 GameRoutine_d2db60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_d2db60(_QWORD, _QWORD, _QWORD);
 __int64 ResFile_5e5f00(__int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -33,7 +33,7 @@ __int64 nn_os_AcquireReadLock(__int64);
 __int64 nn_os_ReleaseReadLock(__int64);
 __int64 nn_util_SNPrintf(_QWORD, _QWORD, const char*, ...);
 __int64 strlen(_QWORD);
-bool GameRoutine_ad7390(_QWORD*);
+bool GameHr_ad7390(_QWORD*);
 extern __int64* snd_g_fileIndex_ptr[2];
 extern __int64 GameData_22356f0;
 extern __int64 GameData_22356f8;
@@ -174,7 +174,7 @@ __attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___memory_d2be90(
       *v6 = 0xBF984FAF1716242DLL;
       v76 = v6 + 1;
       v77 = v6 + 1;
-      GameRoutine_d2db60(a3, a2, &v75);
+      GameHr_d2db60(a3, a2, &v75);
       v7 = *(_QWORD*)v5;
       v8 = v6;
       v9 = 128;
@@ -206,7 +206,7 @@ __attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___memory_d2be90(
     }
     nn_mem_StandardAllocator_Free(v20 + v22, v14);
     v76 = (_QWORD*)v21;
-    GameRoutine_d2db60(a3, a2, &v75);
+    GameHr_d2db60(a3, a2, &v75);
     v7 = *v13;
     v8 = (_QWORD*)v16;
     if (*(_QWORD*)(*v13 + 200LL) != 0) {
@@ -766,7 +766,7 @@ LABEL_63:
     result = v19;
   }
 LABEL_69:
-  v20 = GameRoutine_108c3c0(result);
+  v20 = game_script_108c3c0(result);
   v21 = strlen(v20);
   if (v21 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();
@@ -987,7 +987,7 @@ __int64 llvm_libcxx_21_libcxx_include___memory_1988c80(_QWORD* a1)
   } v18_;
   _QWORD v20[8];
 
-  GameRoutine_ad7390(a1);
+  GameHr_ad7390(a1);
   v2 = ResFile_5e5f00(*(_QWORD*)(a1[1] + 592LL));
   if (*(_WORD*)(v2 + 226) != 0 || *(_WORD*)(v2 + 230) != 0) {
     LOBYTE(v3) = 1;
@@ -1045,7 +1045,7 @@ LABEL_15:
     goto LABEL_31;
   }
   v14 = *snd_g_fileIndex_ptr[0];
-  GameRoutine_c09c40((void*)(v18_.v18), (__int64)a1);
+  wld_c09c40((void*)(v18_.v18), (__int64)a1);
   v15 = v18_.v18[0] & 1;
   if ((v18_.v18[0] & 1) != 0) {
     v3 = (__int64)v18_.v19;
@@ -2019,7 +2019,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989b20(__int64 a1, __int64 a2,
           GameRoutine_60a020(v47 - 144, *v223);
           v194 = v193;
           v16 = v240;
-          GameRoutine_1a09ce0(v194, "_combine", 8u);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v194, "_combine", 8u);
           v68 = v233;
           v47 = v236;
           v10 = v192;
@@ -2278,7 +2278,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989b20(__int64 a1, __int64 a2,
     }
     if (v57 ||
         (v123 = v10, v124 = (_QWORD*)(*(_QWORD*)v29 + 496LL), v241[0] = v232,
-         v241[1] = v37, v125 = GameRoutine_c1a2c0(v124, v241), v10 = v123,
+         v241[1] = v37, v125 = GameHr_c1a2c0(v124, v241), v10 = v123,
          v125 == nullptr)) {
       v32 = (unsigned int*)v230;
       v127 = 3;
@@ -2333,7 +2333,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989b20(__int64 a1, __int64 a2,
     }
     *(_QWORD*)(a1 + 40) = v131;
     GameRoutine_60a020(v131 - 144, *(const char**)v33);
-    GameRoutine_1a09ce0(v131 - 144, "_auto_inst", 0xAu);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v131 - 144, "_auto_inst", 0xAu);
     *(_QWORD*)(v131 - 168) = 0;
     *(_DWORD*)(v131 - 160) = v127;
     *(_DWORD*)(v131 - 120) = v31;

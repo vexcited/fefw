@@ -14,7 +14,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int16 GameData_1a8fe60[];
 extern __int64* GameData_212d448[9];
 extern int GameData_21d92e0;
-int GameRoutine_1a09bf0(__int64, const char*, ...);
+int sprintf_plt(__int64, const char*, ...);
 void EntityObject_817560(__int64);
 void MapAnimModule_c09200(__int64, int, float);
 void MapAnimModule_c09420(__int64, int, long double);
@@ -256,7 +256,7 @@ LABEL_36:
     v17 = "L";
   }
   if ((v12 & v15) == 1 && *(_BYTE*)(v2 + 416) == 1) {
-    GameRoutine_1a09bf0((__int64)v20, "SE_ACT_<LD/MB>_WingFlap%s_%s_%s", v13,
+    sprintf_plt((__int64)v20, "SE_ACT_<LD/MB>_WingFlap%s_%s_%s", v13,
                         v14, v17);
     {
       __typeof__(v18) z_ = (__typeof__(v18)){0};

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ede500(__int64);
+__int64 GameHr_ede500(__int64);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_21a6130;
 extern __int128 GameData_21a6120;
@@ -145,7 +145,7 @@ LABEL_14:
     game_ede020(v17),
         v0 = COERCE_AS(__typeof__(v0),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_ede500((__int64)v17),
+    GameHr_ede500((__int64)v17),
         v0 = COERCE_AS(__typeof__(v0),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     game_ede740(v17),

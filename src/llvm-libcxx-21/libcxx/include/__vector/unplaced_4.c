@@ -15,7 +15,7 @@ __int64 GameHr_17cc7d0(__int64, const char*, const char*, char, const char*,
 
 __int64 GameRoutine_12e1980();
 
-__int64 GameRoutine_18e4620(__int64 result, __int64);
+__int64 GameHr_18e4620(__int64 result, __int64);
 
 __int64 GameRoutine_91afe0();
 
@@ -431,7 +431,7 @@ extern int GameData_2240ec8;
 
 int __cxa_guard_acquire(__int64);
 
-unsigned int* GameRoutine_714df0();
+unsigned int* GameHr_714df0();
 
 void __attribute__((noreturn)) GameRoutine_60a210();
 
@@ -1562,8 +1562,8 @@ void llvm_libcxx_21_libcxx_include___vector_12e06e0(__int64 a1)
       v27_.v27[1] = &GameData_1a95031;
       v27_.v27[0] = game_HashString((__int64)&GameData_1a95031);
       v24 = (unsigned int*)SpotMgr_132ffa0((unsigned int*)v27_.v27);
-      if (v24 != GameRoutine_714df0()) {
-        v25 = GameRoutine_714df0();
+      if (v24 != GameHr_714df0()) {
+        v25 = GameHr_714df0();
         if (v25 != nullptr && (*((_BYTE*)v25 + 178) & 1) == 0) {
           v27_.v27[0] = GameData_2023b60;
           v27_.v28 = v27_.v27;

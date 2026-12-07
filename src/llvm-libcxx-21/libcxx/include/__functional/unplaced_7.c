@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_633980(_QWORD* result, __int64*);
+_QWORD* GameHr_633980(_QWORD* result, __int64*);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
                                                    unsigned int);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_631820(__int64);
-__int64 GameRoutine_632cd0(__int64, __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_631820(__int64);
+__int64 GameHr_632cd0(__int64, __int64);
 __int64 fs_635a60(__int64, __int64*, char, char, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_AcquireWriteLock(__int64);
@@ -121,7 +121,7 @@ void llvm_libcxx_21_libcxx_include___functional_ff9980(__int64 a1, __int64* a2,
         v18 = v16 + v12 - 8 * (v12 >> 3);
         *(_QWORD*)(v16 + v12) = v5;
         v10 = v16 + v12 + 8;
-        GameRoutine_1a0b950(v18, v11, v12);
+        memcpy_plt(v18, v11, v12);
         *v7 = v18;
         v7[1] = v10;
         v7[2] = v17;
@@ -308,16 +308,16 @@ LABEL_6:
   GameRoutine_632da0((void*)((__int64*)&f_.v22), v5, *(_DWORD*)(a2 + 24)),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_633980((_QWORD*)v5, (__int64*)&f_.v22),
+  GameHr_633980((_QWORD*)v5, (__int64*)&f_.v22),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_632cd0(a1, v5),
+  GameHr_632cd0(a1, v5),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_631820(v5),
+  GameHr_631820(v5),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   nn_os_AcquireWriteLock(v5 + 696),

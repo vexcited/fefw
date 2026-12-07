@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14b4cf0(__int64, unsigned int, __int64);
+__int64 GameHr_14b4cf0(__int64, unsigned int, __int64);
 
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 

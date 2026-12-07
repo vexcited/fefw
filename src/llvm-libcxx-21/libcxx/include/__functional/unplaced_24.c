@@ -9,8 +9,8 @@ extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;
 extern __int64* GameData_212f878;
 extern __int64 GameData_212d020[5];
-float GameRoutine_1a0a550(float, float);
-float GameRoutine_1a0a6a0(float, float);
+float powf_plt(float, float);
+float fmodf_plt(float, float);
 void llvm_libcxx_21_libcxx_include___functional_feb630(__int64 a1);
 
 void llvm_libcxx_21_libcxx_include___functional_feb630(__int64 a1)
@@ -73,7 +73,7 @@ void llvm_libcxx_21_libcxx_include___functional_feb630(__int64 a1)
     if (!v9) {
       v10 = v8;
     }
-    v11 = GameRoutine_1a0a550(v10, 0x1.0000000000000p-1f);
+    v11 = powf_plt(v10, 0x1.0000000000000p-1f);
     *(_QWORD*)&v12 = *v2;
     LANES64(v13).n64_u64[0] = v2[1];
     LANES64(v13).n64_f32[1] = vmuls_lane_f32(v11, v13, 1);
@@ -85,7 +85,7 @@ void llvm_libcxx_21_libcxx_include___functional_feb630(__int64 a1)
   v16 = *GameData_212f878;
   v17 = *(float*)(*GameData_212f878 + 1492);
   if ((float)(v17 + v17) != 0x0.0p+0f) {
-    v18 = GameRoutine_1a0a6a0(*(float*)(*(_QWORD*)GameData_212d020[0] + 160LL),
+    v18 = fmodf_plt(*(float*)(*(_QWORD*)GameData_212d020[0] + 160LL),
                               v17 + v17);
     if (!(v18 < 0x0.0p+0f)) {
       v15 = v18 + 0x0.0p+0f;
@@ -93,8 +93,8 @@ void llvm_libcxx_21_libcxx_include___functional_feb630(__int64 a1)
       v15 = (float)(v17 + v17) + (float)(v18 + 0x0.0p+0f);
     }
   }
-  v19 = GameRoutine_1a0a6a0(v15, v17 + v17);
-  v20 = GameRoutine_1a0a6a0(v15, v17);
+  v19 = fmodf_plt(v15, v17 + v17);
+  v20 = fmodf_plt(v15, v17);
   if (v17 != 0x0.0p+0f) {
     v21 = 0x1.0000000000000p+0f;
     if (!(v19 < v17)) {

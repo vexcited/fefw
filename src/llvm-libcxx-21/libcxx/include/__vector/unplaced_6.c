@@ -4,7 +4,7 @@
 
 __int64 Config_bc7840(__int64, __int64);
 
-__int64 GameRoutine_18e4620(__int64 result, __int64);
+__int64 GameHr_18e4620(__int64 result, __int64);
 
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 

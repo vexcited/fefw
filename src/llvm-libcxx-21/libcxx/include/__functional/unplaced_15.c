@@ -3,12 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int16* game_8450e0(__int64, __int16, __int16);
-__int64 GameRoutine_844950(__int64, __int64);
+__int64 GameHr_844950(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*GameData_1ff2e90[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_844ee0(__int64);
+void GameHr_844ee0(__int64);
 __int64 llvm_libcxx_21_libcxx_include___functional_f29200(__int64 a1,
                                                           _DWORD* a2, int* a3);
 
@@ -55,7 +55,7 @@ __int64 llvm_libcxx_21_libcxx_include___functional_f29200(__int64 a1,
     v11[1] = 0;
     v11[2] = 0;
     *v11 = GameData_1ff2e90;
-    GameRoutine_844ee0((__int64)(v11 + 3));
+    GameHr_844ee0((__int64)(v11 + 3));
     v14 = *v5;
     v15 = (*v5)[1];
     *v14 = (__int64)v12;
@@ -71,7 +71,7 @@ __int64 llvm_libcxx_21_libcxx_include___functional_f29200(__int64 a1,
   v8 = **v5;
   *(_DWORD*)(v8 + 12336) |= g_.v22;
   v9 = game_8450e0(v8, v6, v7);
-  return GameRoutine_844950((__int64)v9, (__int64)&g_.v16);
+  return GameHr_844950((__int64)v9, (__int64)&g_.v16);
 }
 
 #pragma GCC visibility pop

@@ -7,7 +7,7 @@ __int64 ResFile_5e5f00(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
-bool GameRoutine_ad7390(_QWORD*);
+bool GameHr_ad7390(_QWORD*);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a210();
@@ -58,7 +58,7 @@ llvm_libcxx_21_libcxx_include___memory_a97000(PSEUDO_X8 x8_, _QWORD* a1, int a2)
     char v40;
   } v35_;
 
-  GameRoutine_ad7390(a1);
+  GameHr_ad7390(a1);
   v6 = *(_QWORD*)(ResFile_5e5f00(*(_QWORD*)(a1[1] + 592LL)) + 40);
   v35_.v37 = 0;
   v35_.v38 = 0;

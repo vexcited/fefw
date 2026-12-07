@@ -24,7 +24,7 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void eft_bc9d40(PSEUDO_X8, __int64 result, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 llvm_libcxx_21_libcxx_include___vector_bd62d0(__int64 result, __int64,
                                                       __int64, __int64);
@@ -427,7 +427,7 @@ __int64 llvm_libcxx_21_libcxx_include___vector_bd3fe0(__int64 result)
   v62 = COERCE_AS(__typeof__(v62), PSEUDO_REGISTER(__n128, "v2", "=w")),
   v63 = COERCE_AS(__typeof__(v63), PSEUDO_REGISTER(__n128, "v3", "=w")),
   v69 = COERCE_AS(__typeof__(v69), PSEUDO_REGISTER(__n128, "v1", "=w"));
-  GameRoutine_1a09ce0((__int64)&v117_.v117, v11, v12),
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v117_.v117, v11, v12),
       v61 = COERCE_AS(__typeof__(v61), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v62 = COERCE_AS(__typeof__(v62), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v63 = COERCE_AS(__typeof__(v63), PSEUDO_REGISTER(__n128, "v3", "=w")),

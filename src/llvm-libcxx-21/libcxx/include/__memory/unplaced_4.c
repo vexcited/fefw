@@ -6,19 +6,19 @@
 
 extern _UNKNOWN* GameData_1f50948;
 extern _UNKNOWN GameData_21fdf18;
-__int64 GameRoutine_a95e90();
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_1a0a680(__int64, unsigned __int64, const char*,
+__int64 GameHr_a95e90();
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(__int64, unsigned __int64, const char*,
                             unsigned __int64);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
+int memcmp_plt(__int64, __int64, unsigned __int64);
 void GameRoutine_6b87d0(__int64*, unsigned __int64);
 void GameRoutine_7d6200(__int64*, _DWORD*);
 void GameRoutine_c3f7a0(__int64*, unsigned __int64);
@@ -34,12 +34,12 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
 void llvm_libcxx_21_libcxx_include___memory_198ad80(__int64 a1, int a2,
                                                     __int64 a3,
                                                     unsigned __int64 a4);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 llvm_libcxx_21_libcxx_include___memory_a96fe4();
 
 __int64 llvm_libcxx_21_libcxx_include___memory_a96fe4()
 {
-  return GameRoutine_2b0((__int64)GameRoutine_a95e90,
+  return GameHr_2b0((__int64)GameHr_a95e90,
                          (__int64)&GameData_21fdf18,
                          (__int64)&GameData_1f50948);
 }
@@ -168,7 +168,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
     v10 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          24 * v7, 16, 0);
     v11 = v10 + 24 * v7;
-    GameRoutine_1a0ba50(v10, 0, 24 * ((24 * v7 - 24) / 0x18) + 24);
+    memset_plt(v10, 0, 24 * ((24 * v7 - 24) / 0x18) + 24);
     *a1 = v10;
     a1[1] = v10 + 24 * ((24 * v7 - 24) / 0x18) + 24;
     v4 = v89;
@@ -200,9 +200,9 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
       LOBYTE(v90_.v90[0]) = 2 * a4;
       v12 = (char*)v90_.v90 + 1;
     }
-    GameRoutine_1a0b940((__int64)v12, a3, a4);
+    memmove_plt((__int64)v12, a3, a4);
     v12[a4] = 0;
-    v16 = (__int64*)GameRoutine_1a0a680((__int64)v90_.v90, 0, "[", 1u);
+    v16 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt((__int64)v90_.v90, 0, "[", 1u);
     v18 = v16[1];
     v17 = v16[2];
     v92_.v92 = *v16;
@@ -211,7 +211,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
     v16[1] = 0;
     v16[2] = 0;
     *v16 = 0;
-    v19 = (__int64*)GameRoutine_1a09ce0((__int64)&v92_.v92, "]", 1u);
+    v19 = (__int64*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v92_.v92, "]", 1u);
     v20 = *v19;
     v21 = v19[1];
     v22 = (_QWORD*)v19[2];
@@ -306,7 +306,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
           if (v42 - 1 < v40) {
             v43 = (v95_.v95 & 1) != 0 ? v95_.v97
                                       : (__int64*)((char*)&v95_.v95 + 1);
-            if (GameRoutine_1a09cf0((__int64)v41, (__int64)v43, v42) == 0) {
+            if (memcmp_plt((__int64)v41, (__int64)v43, v42) == 0) {
               v44 = v40 - v42;
               if (v40 - v42 >= 0xFFFFFFFFFFFFFFF7LL) {
                 goto LABEL_119;
@@ -349,7 +349,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
                   goto LABEL_40;
                 }
               }
-              GameRoutine_1a0b940((__int64)v45, (__int64)&v41[v42], v44);
+              memmove_plt((__int64)v45, (__int64)&v41[v42], v44);
               goto LABEL_68;
             }
           }
@@ -390,7 +390,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
         v58 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 24 * v55, 16, 0);
         v59 = v58 + 8 * v56;
-        GameRoutine_1a0b950(v58, v53, v57);
+        memcpy_plt(v58, v53, v57);
         *v52 = v58;
         v52[1] = v58 + v57;
         v50 = v88;
@@ -493,7 +493,7 @@ void llvm_libcxx_21_libcxx_include___memory_1989340(__int64* a1, _QWORD* a2,
         *v79 = v80;
       LABEL_106:
         v66 = v79 + 3;
-        GameRoutine_1a0b950((__int64)v79 - v74, v73, v74);
+        memcpy_plt((__int64)v79 - v74, v73, v74);
         *(_QWORD*)v70 = (char*)v79 - v74;
         *(_QWORD*)(v70 + 8) = v79 + 3;
         *(_QWORD*)(v70 + 16) = v78 + 24 * v77;
@@ -723,7 +723,7 @@ void llvm_libcxx_21_libcxx_include___memory_198ad80(__int64 a1, int a2,
   v19 = a4 >> 6;
   v20 = v18;
   if (a4 >= 0x40) {
-    GameRoutine_1a0ba50(v18, 0, 8 * v19);
+    memset_plt(v18, 0, 8 * v19);
   }
   if ((a4 & 0x3F) != 0) {
     // lsr takes the amount mod 64, a negative shift in C is undefined.
@@ -1057,7 +1057,7 @@ void llvm_libcxx_21_libcxx_include___memory_198ad80(__int64 a1, int a2,
       v108 = v105 + v100 - 8 * v101;
       *(_QWORD*)(v105 + v100) = v106;
       v91 = (_QWORD*)(v105 + v100 + 8);
-      GameRoutine_1a0b950(v108, v99, v100);
+      memcpy_plt(v108, v99, v100);
       v12[6] = v108;
       v12[7] = (__int64)v91;
       v12[8] = v107;

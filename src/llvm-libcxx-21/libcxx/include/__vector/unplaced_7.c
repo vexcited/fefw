@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
 char* GameRoutine_60a020(char*, const char*);
@@ -82,7 +82,7 @@ typedef __int64 GameAlign_1ae56d5 __attribute__((aligned(1)));
 extern GameAlign_1ae56d5 GameData_1ae56d5;
 typedef __int64 GameAlign_1af8ccd __attribute__((aligned(1)));
 extern GameAlign_1af8ccd GameData_1af8ccd;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 unsigned __int64 llvm_libcxx_21_libcxx_include___vector_6f0e10(__int64 a1,
                                                                __int64 a2);
@@ -115,7 +115,7 @@ unsigned __int64 llvm_libcxx_21_libcxx_include___vector_6f0e10(__int64 a1,
 
   v2 = *(_QWORD*)(a2 + 448);
   if (v2 != 0) {
-    result = GameRoutine_1a09c70(*(const char**)(a2 + 448));
+    result = strlen_plt(*(const char**)(a2 + 448));
     if (result >= 0xFFFFFFFFFFFFFFF7LL) {
       String_60a1d0();
     }
@@ -141,7 +141,7 @@ unsigned __int64 llvm_libcxx_21_libcxx_include___vector_6f0e10(__int64 a1,
         goto LABEL_13;
       }
     }
-    result = GameRoutine_1a0b940(v6, v2, v5);
+    result = memmove_plt(v6, v2, v5);
   LABEL_13:
     *(_BYTE*)(v6 + v5) = 0;
     return result;
@@ -347,7 +347,7 @@ unsigned __int64 llvm_libcxx_21_libcxx_include___vector_6f0e10(__int64 a1,
         }
         v17 = (const char*)&GameData_1af4f07;
       }
-      return GameRoutine_1a09ce0(a1, v17, 8u);
+      return _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(a1, v17, 8u);
     case 0x16:
       *(_BYTE*)a1 = 30;
       v18 = &GameData_1aafc90;
