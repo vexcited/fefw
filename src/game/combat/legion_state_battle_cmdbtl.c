@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LegionStateBattleCmdbtl_Unknown2(__int64 result);
-__int64 GameRoutine_e3b8e0(__int64 result, char*, char*, unsigned __int64);
+__int64 GameHr_e3b8e0(__int64 result, char*, char*, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_combat_e43d60(void);
 __int64 nn_os_LockMutex(_QWORD);
@@ -16,7 +16,7 @@ extern _UNKNOWN game_g_random_mutex;
 extern __int64* GameData_212d448[9];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_e9f200(__int64);
+void game_e9f200(__int64);
 __int64 LegionStateBattleCmdbtl_Unknown3(__int64 a1);
 __attribute__((swiftcall)) void LegionStateBattleCmdbtl_Unknown6(PSEUDO_X8 x8_,
                                                                  __int64 a1);
@@ -184,7 +184,7 @@ __attribute__((swiftcall)) void LegionStateBattleCmdbtl_Unknown6(PSEUDO_X8 x8_,
       v16 = *(_QWORD*)(v14 + 136);
       v17 = *(float*)(v15 + 16);
       v18 = *(float*)(v15 + 20);
-      GameRoutine_e9f200(v16),
+      game_e9f200(v16),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
           v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s0", "=w")),
           v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -204,7 +204,7 @@ __attribute__((swiftcall)) void LegionStateBattleCmdbtl_Unknown6(PSEUDO_X8 x8_,
       v11 = *v7;
       v7 += 2;
       v10 = v11;
-      GameRoutine_e9f200(v11),
+      game_e9f200(v11),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
           v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s0", "=w")),
           v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -304,7 +304,7 @@ LABEL_47:
                                (float)(*(float*)(v41 + 20) - v18))) +
         (float)((float)(*(float*)(v41 + 16) - v17) *
                 (float)(*(float*)(v41 + 16) - v17));
-  GameRoutine_e9f200(v42),
+  game_e9f200(v42),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
       v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s0", "=w")),
       v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -327,7 +327,7 @@ LABEL_47:
     v48 = (char*)v51;
   }
   {
-    GameRoutine_e3b8e0(v46, (char*)&v50, v48, v47),
+    GameHr_e3b8e0(v46, (char*)&v50, v48, v47),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
         v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s0", "=w")),
         v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));

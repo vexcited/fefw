@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1079e10(__int64);
-void GameRoutine_10a6ac0(__int64);
+__int64 CharacterAnimator_1079e10(__int64);
+void CharacterSelfie_10a6ac0(__int64);
 void ActionRazeBlaze_Unknown6(__int64 a1);
 __attribute__((swiftcall)) void
 CombatCharacterSound_1091ac0(PSEUDO_X8, __int64 result, __int64, float);
@@ -13,7 +13,7 @@ __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_212d270;
 float CharacterAnimator_1079580(__int64, int, long double, float, float);
-void GameRoutine_10de8e0(unsigned int*);
+void GameHr_10de8e0(unsigned int*);
 void ActionRazeBlaze_Unknown5(__int64 a1, __n128 a2);
 
 void ActionRazeBlaze_Unknown5(__int64 a1, __n128 a2)
@@ -120,7 +120,7 @@ void ActionRazeBlaze_Unknown5(__int64 a1, __n128 a2)
       }
       v24 = *(unsigned int**)(*(_QWORD*)(v21 + 8) + 728LL);
       if (v24 != nullptr) {
-        GameRoutine_10de8e0(v24);
+        GameHr_10de8e0(v24);
       }
       if (*(_DWORD*)(a1 + 24) == -1152263229) {
         CombatCharacterSound_1091ac0(
@@ -136,7 +136,7 @@ void ActionRazeBlaze_Unknown6(__int64 a1)
   int v2;
   int v4;
 
-  if ((GameRoutine_1079e10(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL)) & 1) != 0) {
+  if ((CharacterAnimator_1079e10(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL)) & 1) != 0) {
     v2 = *(_DWORD*)(a1 + 16);
     if (v2 != 1 && v2 != 3) {
       if (v2 == 2) {
@@ -148,7 +148,7 @@ void ActionRazeBlaze_Unknown6(__int64 a1)
       *(_DWORD*)(a1 + 16) = v4;
     }
     (void)*(volatile __int64*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 80LL) + 8);
-    GameRoutine_10a6ac0(
+    CharacterSelfie_10a6ac0(
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 88LL) + 128LL));
   }
 }

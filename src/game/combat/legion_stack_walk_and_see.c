@@ -6,7 +6,7 @@ bool LegionStackWalkAndSee_Unknown5(__int64 a1)
 {
   return *(float*)(a1 + 52) <= 0.0;
 };
-__int64 GameRoutine_e40be0(_QWORD, _QWORD);
+__int64 GameHr_e40be0(_QWORD, _QWORD);
 __int64 LegionStackWalkAndSee_Unknown4(__int64 result);
 __int64 StateMachines_e32f40(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212c188;
@@ -56,7 +56,7 @@ __int64 LegionStackWalkAndSee_Unknown4(__int64 result)
   v2 = *(_QWORD*)(*(_QWORD*)(result + 40) + 120LL);
   if (*(_BYTE*)(v2 + 96) != 0) {
     *(_BYTE*)(v2 + 96) = 0;
-    return GameRoutine_e40be0(*(_QWORD*)(*(_QWORD*)(v2 + 8) + 104LL), 0);
+    return GameHr_e40be0(*(_QWORD*)(*(_QWORD*)(v2 + 8) + 104LL), 0);
   }
   return result;
 }

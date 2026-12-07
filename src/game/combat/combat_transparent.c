@@ -19,7 +19,7 @@ extern __int64 (*GameData_1ff4c60[])();
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_212c7d8[6];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_d28580(__int64*, __int64);
+void GameHr_d28580(__int64*, __int64);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_d28710(_QWORD, long double);
@@ -645,7 +645,7 @@ void game_combat_CombatTransparent_Tick_lambda0_Invoke(__int64 a1,
       }
     }
   }
-  GameRoutine_d28580(*(__int64**)(a1 + 8), (__int64)&v15_.v15);
+  GameHr_d28580(*(__int64**)(a1 + 8), (__int64)&v15_.v15);
 }
 
 void game_combat_CombatTransparent_Tick_lambda1_Invoke(__int64 a1, _QWORD* a2)
@@ -742,7 +742,7 @@ void game_combat_CombatTransparent_Tick_lambda1_Invoke(__int64 a1, _QWORD* a2)
       }
     }
   }
-  GameRoutine_d28580(*(__int64**)(a1 + 8), (__int64)&v20_.v20);
+  GameHr_d28580(*(__int64**)(a1 + 8), (__int64)&v20_.v20);
 }
 
 #pragma GCC visibility pop

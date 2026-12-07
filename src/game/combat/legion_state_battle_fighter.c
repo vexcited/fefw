@@ -11,8 +11,8 @@ __attribute__((swiftcall)) void LegionStateBattleFighter_e3b770_alt1(
 __attribute__((swiftcall)) void game_combat_e32e50(PSEUDO_X8, __int64,
                                                    unsigned int);
 __int64 CombatLegionGroup_e58ae0(__int64, __int64, __int64);
-__int64 GameRoutine_e3b8e0(__int64 result, char*, char*, unsigned __int64);
-__int64 GameRoutine_e412a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_e3b8e0(__int64 result, char*, char*, unsigned __int64);
+__int64 GameHr_e412a0(_QWORD, _QWORD, _QWORD);
 __int64 JostleManager_ea0220(_QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 StateMachines_e32f40(__int64, float*, __int64);
 __int64 StateMachines_e32f40_alt1(_QWORD, _QWORD,
@@ -28,12 +28,12 @@ extern __int64* GameData_212f2e0;
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 GameData_21ec7b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-float GameRoutine_e9f200_alt1(_QWORD) __asm__("GameRoutine_e9f200");
+float GameRoutine_e9f200_alt1(_QWORD) __asm__("game_e9f200");
 float game_combat_e401e0(float*, float*);
 float game_combat_e401e0_alt1(_QWORD, _QWORD) __asm__("game_combat_e401e0");
 void CombatLegionManager_e2ddb0(__int64, __int64, __int64);
 void GameRoutine_e3b650(__int64*, _QWORD*);
-void GameRoutine_e9f200(__int64);
+void game_e9f200(__int64);
 __int64 LegionStateBattleFighter_e3a100(__int64 a1);
 unsigned __int64 LegionStateBattleFighter_e3ae20(__int64 a1, unsigned int** a2,
                                                  float* a3);
@@ -49,7 +49,7 @@ game_combat_e32e50_alt1(PSEUDO_X8, __int64,
                         signed int) __asm__("game_combat_e32e50");
 __int64 CombatLegionGroup_e58ae0_alt1(
     __int64, __int64, unsigned __int64) __asm__("CombatLegionGroup_e58ae0");
-__int64 GameRoutine_e9f200_alt2(__int64 result) __asm__("GameRoutine_e9f200");
+__int64 GameRoutine_e9f200_alt2(__int64 result) __asm__("game_e9f200");
 __int64 LegionStateBattleFighter_e3b0b0_alt1(__int64, int) __asm__(
     "LegionStateBattleFighter_e3b0b0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -1606,7 +1606,7 @@ __int64 LegionStateBattleFighter_e3b0b0(__int64 a1, unsigned int a2)
       return 0;
     }
     v14 = a2 == 9 ? 3416160455LL : 3421701581LL;
-    if ((GameRoutine_e412a0(
+    if ((GameHr_e412a0(
              *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 176LL) + 104LL), v14,
              0) &
          1) == 0) {
@@ -2039,7 +2039,7 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     f_.v36 = 0xA00000000LL;
     f_.v34 = 0x1400000003LL;
     f_.v35 = 0x1E00000004LL;
-    GameRoutine_e3b8e0((__int64)&f_.v38, (char*)&f_.v34, (char*)f_.v37, 3u);
+    GameHr_e3b8e0((__int64)&f_.v38, (char*)&f_.v34, (char*)f_.v37, 3u);
     v13 = f_.v38;
     v14 = (_QWORD*)f_.v39;
     f_.v35 = 0;
@@ -2058,7 +2058,7 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     LABEL_22:
       f_.v41[0] = 0x3200000003LL;
       f_.v41[1] = 0xA00000000LL;
-      GameRoutine_e3b8e0((__int64)&f_.v34, (char*)f_.v41, v42, 2u);
+      GameHr_e3b8e0((__int64)&f_.v34, (char*)f_.v41, v42, 2u);
     }
     if (f_.v38 != nullptr) {
       f_.v39 = (__int64)f_.v38;
@@ -2091,7 +2091,7 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     f_.v36 = 0x500000000LL;
     f_.v37[0] = 0xA00000009LL;
     f_.v37[1] = 0xA0000000ALL;
-    GameRoutine_e3b8e0((__int64)&f_.v38, (char*)&f_.v34, (char*)&f_.v38, 5u);
+    GameHr_e3b8e0((__int64)&f_.v38, (char*)&f_.v34, (char*)&f_.v38, 5u);
     v31 = f_.v38;
     v32 = (_QWORD*)f_.v39;
     f_.v35 = 0;
@@ -2110,7 +2110,7 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     LABEL_56:
       f_.v41[0] = 0x3200000003LL;
       f_.v41[1] = 0xA00000000LL;
-      GameRoutine_e3b8e0((__int64)&f_.v34, (char*)f_.v41, v42, 2u);
+      GameHr_e3b8e0((__int64)&f_.v34, (char*)f_.v41, v42, 2u);
     }
     if (f_.v38 != nullptr) {
       f_.v39 = (__int64)f_.v38;
@@ -2135,7 +2135,7 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     goto LABEL_34;
   }
   f_.v34 = 0x3200000002LL;
-  GameRoutine_e3b8e0((__int64)&f_.v38, (char*)&f_.v34, (char*)&f_.v35, 1u);
+  GameHr_e3b8e0((__int64)&f_.v38, (char*)&f_.v34, (char*)&f_.v35, 1u);
   v16 = (__int64)f_.v38;
   v17 = f_.v39;
   v12 = 0x10000000000LL;
@@ -2273,7 +2273,7 @@ __attribute__((swiftcall)) void LegionStateBattleFighter_Unknown6(PSEUDO_X8 x8_,
     v31[0] = 0xF0000000ALL;
     v31[1] = 0x3200000002LL;
     {
-      GameRoutine_e3b8e0(v25, (char*)v28_.v28, v26, v24),
+      GameHr_e3b8e0(v25, (char*)v28_.v28, v26, v24),
           v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(float, "s0", "=w")),
           v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w"));
       return;
@@ -2307,7 +2307,7 @@ LABEL_5:
   }
   v13 = *(float*)(v9 + 16);
   v14 = *(float*)(v9 + 20);
-  GameRoutine_e9f200(*(_QWORD*)(v8 + 136)),
+  game_e9f200(*(_QWORD*)(v8 + 136)),
       v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(float, "s0", "=w")),
       v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w"));
   v16 = fmaxf(v15, 0x1.3333340000000p-1f);
@@ -2320,7 +2320,7 @@ LABEL_5:
                                (float)(*(float*)(v11 + 20) - v14))) +
         (float)((float)(*(float*)(v11 + 16) - v13) *
                 (float)(*(float*)(v11 + 16) - v13));
-  GameRoutine_e9f200(v18),
+  game_e9f200(v18),
       v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(float, "s0", "=w")),
       v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w"));
   v20 = *(float*)(v18 + 88);
@@ -2343,7 +2343,7 @@ LABEL_5:
   v28_.v30 = 0x2800000002LL;
   v26 = (char*)v31;
   {
-    GameRoutine_e3b8e0(v25, (char*)v28_.v28, v26, v24),
+    GameHr_e3b8e0(v25, (char*)v28_.v28, v26, v24),
         v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(float, "s0", "=w")),
         v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w"));
     return;

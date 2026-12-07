@@ -4,12 +4,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1108d00(_QWORD*, float32x4_t*);
+_QWORD* CharacterIshAppear_1108d00(_QWORD*, float32x4_t*);
 __attribute__((swiftcall)) void GameRoutine_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __int64 GameRoutine_11085c0(__int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_os_ConvertToTimeSpan(_QWORD, long double);
@@ -23,12 +23,12 @@ extern __int64* GameData_212d448[9];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern int* GameData_21300c8;
 float CharacterAnimator_1079580(__int64, int, long double, float, float);
-void GameRoutine_1068b40(__int64, char);
+void game_combat_1068b40(__int64, char);
 void Registration_a5aca0(__int64);
 __int64 ActionIshAppear_Unknown6_alt1(__int64 result, long double a2) __asm__(
     "ActionIshAppear_Unknown6");
 _QWORD* GameRoutine_1108d00_alt1(_QWORD*,
-                                 __int64) __asm__("GameRoutine_1108d00");
+                                 __int64) __asm__("CharacterIshAppear_1108d00");
 __attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __int64 GameHr_11085c0(__int64);
 __int64 nn_os_ConvertToTimeSpan_alt1(_QWORD) __asm__("nn_os_ConvertToTimeSpan");
@@ -204,7 +204,7 @@ __int64 ActionIshAppear_Unknown6(__int64 result)
         *(float*)(v7 + 52) = v54;
         *(float*)(v7 + 40) = (float)(v51 + v51) + v52;
         *(float*)(v7 + 44) = (float)(v54 + v54) + v53;
-        GameRoutine_1068b40(v7, 1);
+        game_combat_1068b40(v7, 1);
         LANES128(v55).n128_u64[0] = *(_QWORD*)(v7 + 40);
         LANES128(v56).n128_u64[0] =
             LANES128(v55).n128_u32[0] | 0x4348000000000000LL;
@@ -218,7 +218,7 @@ __int64 ActionIshAppear_Unknown6(__int64 result)
              1) == 0 &&
             __cxa_guard_acquire_alt1((__int64)&GameData_21fde98) != 0) {
           GameHr_a5aca0((__int64)GameData_21fdd90_alt1);
-          GameRoutine_2b0((__int64)GameData_212e358[0],
+          GameHr_2b0((__int64)GameData_212e358[0],
                           (__int64)&GameData_21fdd90,
                           (__int64)&GameData_1f50948);
           __cxa_guard_release_alt1((__int64)&GameData_21fde98);

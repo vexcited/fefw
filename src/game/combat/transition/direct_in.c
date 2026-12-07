@@ -2,28 +2,28 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10a04e0(__int64*, float*, float*, __int64);
+__int64 GameHr_10a04e0(__int64*, float*, float*, __int64);
 extern __int64 (*GameData_200dca0[])();
 extern __int64 (*GameData_200dd20[])();
 extern __int64 (*GameData_200dda0[])();
 __int64 DirectIn_Unknown18(__int64* a1);
 __int64 WallCollisionModule_Unknown8(__int64 result);
-__int64 GameRoutine_809ba0(__int64 a1, float a2);
-__int64 GameRoutine_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809ba0(__int64 a1, float a2);
+__int64 game_809dc0(_QWORD, _QWORD, long double);
 extern _UNKNOWN* GameData_212c960;
 extern __int64 game_ProcFadeView_instance_;
 __int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(long double a1);
 __int64 game_combat_transition_DirectIn_Schedule_closure1_Invoke();
 __int64 CombatLegionManager_e2cca0();
 __int64 GameHr_106e1a0(__int64 result);
-__int64 GameRoutine_758bc0(float);
+__int64 GameHr_758bc0(float);
 __int64 game_GameView_Update();
 extern __int64 GameData_21c96a8;
 extern __int64 GameData_21cd0d0;
 extern __int64 GameData_21ec7b0;
 extern int GameData_21d92e0;
 void BattleUtil_7a96a0(float);
-void GameRoutine_10ecb60();
+void GameHr_10ecb60();
 __int64 game_combat_transition_DirectIn_Schedule_closure0_Invoke();
 
 __int64 DirectIn_Unknown18(__int64* a1)
@@ -51,7 +51,7 @@ __int64 DirectIn_Unknown18(__int64* a1)
   v15 = 0;
   v2 = (_QWORD*)a1[20];
   if ((unsigned __int64)v2 >= a1[21]) {
-    v3 = (_QWORD*)GameRoutine_10a04e0(a1 + 19, (float*)&v15, (float*)&v14,
+    v3 = (_QWORD*)GameHr_10a04e0(a1 + 19, (float*)&v15, (float*)&v14,
                                       (__int64)v12_.v12);
   }
   else {
@@ -80,7 +80,7 @@ LABEL_9:
   v15 = 1061997773;
   v14 = -1082130432;
   if ((unsigned __int64)v3 >= a1[21]) {
-    v6 = (_QWORD*)GameRoutine_10a04e0(a1 + 19, (float*)&v15, (float*)&v14,
+    v6 = (_QWORD*)GameHr_10a04e0(a1 + 19, (float*)&v15, (float*)&v14,
                                       (__int64)v12_.v12);
   }
   else {
@@ -109,7 +109,7 @@ LABEL_17:
   v14 = -1082130432;
   v15 = 1065353216;
   if ((unsigned __int64)v6 >= a1[21]) {
-    v9 = GameRoutine_10a04e0(a1 + 19, (float*)&v15, (float*)&v14,
+    v9 = GameHr_10a04e0(a1 + 19, (float*)&v15, (float*)&v14,
                              (__int64)v12_.v12);
   }
   else {
@@ -141,7 +141,7 @@ __int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(long double a1)
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
     LODWORD(a1) = 1045220557;
-    return GameRoutine_809dc0(game_ProcFadeView_instance_, GameData_212c960,
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
                               a1);
   }
   return result;
@@ -165,9 +165,9 @@ __int64 game_combat_transition_DirectIn_Schedule_closure0_Invoke()
     }
   }
   GameHr_106e1a0(GameData_21ec7b0);
-  GameRoutine_10ecb60();
+  GameHr_10ecb60();
   BattleUtil_7a96a0(0x1.0000000000000p+0f);
-  GameRoutine_758bc0(0x1.0000000000000p+0f);
+  GameHr_758bc0(0x1.0000000000000p+0f);
   if (GameData_21c96a8 != 0) {
     *(_DWORD*)(*(_QWORD*)(GameData_21c96a8 + 8) + 32LL) = 1065353216;
   }
@@ -180,7 +180,7 @@ __int64 game_combat_transition_DirectIn_Schedule_closure1_Invoke()
 
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    return GameRoutine_809ba0(game_ProcFadeView_instance_, 0.2f);
+    return game_809ba0(game_ProcFadeView_instance_, 0.2f);
   }
   return result;
 }

@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_10690a0(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, _QWORD);
 __int64 CharacterAnimator_1079e10(_QWORD);
-__int64 GameRoutine_1079580(_QWORD, _QWORD, float, float, float);
-__int64 GameRoutine_108c8a0(_QWORD);
+__int64 CharacterAnimator_1079580(_QWORD, _QWORD, float, float, float);
+__int64 game_108c8a0(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_2235e30;
 extern __int64 GameData_2235e68;
@@ -90,11 +90,11 @@ LABEL_15:
   v10 = *(_QWORD*)(v1 + 368);
   v11 = result;
   if (*(_DWORD*)(v10 + 120) != 501870813) {
-    v12 = GameRoutine_108c8a0(501870813);
+    v12 = game_108c8a0(501870813);
     if (v12 == -574916402 ||
-        v12 != (unsigned int)GameRoutine_108c8a0(*(unsigned int*)(v10 + 120))) {
+        v12 != (unsigned int)game_108c8a0(*(unsigned int*)(v10 + 120))) {
       if ((CharacterAnimator_1079e10(v10) & 1) != 0) {
-        GameRoutine_1079580(v10, 501870813, -1.0, -1.0, 1.0);
+        CharacterAnimator_1079580(v10, 501870813, -1.0, -1.0, 1.0);
       }
       else {
         *(_DWORD*)(v10 + 124) = 501870813;
@@ -103,7 +103,7 @@ LABEL_15:
   }
   v13 = v11[1];
   result = X8CALL_X0(_QWORD*,
-                     GameRoutine_10690a0((void*)&v25, *(_QWORD*)(v13 + 808)));
+                     game_combat_10690a0((void*)&v25, *(_QWORD*)(v13 + 808)));
   if (*v2 == 0 || (v14 = *(_QWORD*)(*v2 + 8)) == 0 ||
       (~*(_DWORD*)(v14 + 112) & 0x28000) != 0) {
     v15 = *(_QWORD*)(*(_QWORD*)(v13 + 808) + 88LL);

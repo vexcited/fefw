@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LegionStateBattleSupporter_Unknown2(__int64 result);
-__int64 GameRoutine_e3b8e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_e3b8e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 nn_os_LockMutex(_QWORD);
@@ -142,7 +142,7 @@ LegionStateBattleSupporter_Unknown6(PSEUDO_X8 x8_)
   v2[2] = 0x300000009LL;
   v2[3] = 0x30000000ALL;
   {
-    GameRoutine_e3b8e0(a1, v2, v2 + 4, 4);
+    GameHr_e3b8e0(a1, v2, v2 + 4, 4);
     return;
   }
 }

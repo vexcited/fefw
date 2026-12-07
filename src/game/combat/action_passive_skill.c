@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10de7c0(_QWORD);
+__int64 game_combat_10de7c0(_QWORD);
 extern __int64 GameData_21ec7b0;
 __int64 ActionPassiveSkill_Unknown5(__int64 result);
 extern __int64 game_g_frame_clock;
@@ -57,7 +57,7 @@ __int64 ActionPassiveSkill_Unknown5(__int64 result)
       v8 = *(_DWORD*)(*(_QWORD*)(result + 8) + 96LL);
       do {
         if (*v2 == v8) {
-          result = GameRoutine_10de7c0(v2);
+          result = game_combat_10de7c0(v2);
         }
         v2 += 6;
       } while (v2 != v3);
@@ -110,7 +110,7 @@ float* ActionPassiveSkill_Unknown6(float* result)
       v4 = (_DWORD*)(v3 + 24LL * v2);
       if (*v4 == *(_DWORD*)(*((_QWORD*)result + 1) + 96LL)) {
         v5 = result;
-        GameRoutine_10de7c0(v4);
+        game_combat_10de7c0(v4);
         result = v5;
         v2 = *((_DWORD*)v5 + 10);
         v5[11] = v5[6];

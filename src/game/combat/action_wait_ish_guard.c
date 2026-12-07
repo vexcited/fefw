@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_10691b0(PSEUDO_X8, __int64 result);
+__attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8, __int64 result);
 __int64 CharacterAnimator_1079e10(__int64);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _QWORD GameData_1bb1b18[3];
@@ -39,7 +39,7 @@ __n128 ActionWaitIshGuard_Unknown7(__int64 a1, __n128 result)
     (void)*(volatile __int64*)(*(_QWORD*)(v3 + 80) + 8);
     if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(v3 + 88) + 8LL) + 289LL) == 1) {
       v4 = *(_QWORD*)(a1 + 24);
-      GameRoutine_10691b0((void*)(&v21), *(_QWORD*)(a1 + 8));
+      game_combat_10691b0((void*)(&v21), *(_QWORD*)(a1 + 8));
       result = v21;
       *(_QWORD*)(v4 + 32) = LANES128(v21).n128_u64[0];
       v5 = *(_OWORD*)(v4 + 32);
@@ -88,7 +88,7 @@ __n128 ActionWaitIshGuard_Unknown7(__int64 a1, __n128 result)
                                       0x1.0000000000000p+0f);
           }
           v18 = *(float32x4_t**)(a1 + 8);
-          GameRoutine_10691b0((void*)(&v21), (__int64)v18);
+          game_combat_10691b0((void*)(&v21), (__int64)v18);
           v19 = *(_QWORD*)(a1 + 24);
           result = vaddq_f32(vsubq_f32(v21, v18[7]), v10[7]);
           *(_QWORD*)(v19 + 32) = LANES128(result).n128_u64[0];

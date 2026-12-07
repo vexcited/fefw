@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e42820(_QWORD);
+__int64 GameHr_e42820(_QWORD);
 __int64 LegionStackMotion_Unknown3(__int64 result);
 __int64 LegionStackMotion_Unknown5(__int64 a1);
 
@@ -60,7 +60,7 @@ __int64 LegionStackMotion_Unknown5(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     return *(float*)(a1 + 84) == 0.0;
   }
-  return GameRoutine_e42820(*(_QWORD*)(*(_QWORD*)(a1 + 40) + 104LL));
+  return GameHr_e42820(*(_QWORD*)(*(_QWORD*)(a1 + 40) + 104LL));
 }
 
 #pragma GCC visibility pop

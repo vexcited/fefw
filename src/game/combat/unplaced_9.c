@@ -5,8 +5,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64* CharacterModel_1070c00(__int64, __int64);
-__int64* GameRoutine_108fa60(__int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64* GameHr_108fa60(__int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_106ffe0(__int64, unsigned int, unsigned int*, unsigned __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -245,7 +245,7 @@ void game_combat_10def80(_QWORD* a1)
   unsigned int v222[2];
 
   v1 = a1[3];
-  v3 = GameRoutine_108fa60(v1);
+  v3 = GameHr_108fa60(v1);
   v4 = *(_DWORD*)(v1 + 68);
   v5 = v3;
   v6 = GameData_212d448[0];
@@ -301,11 +301,11 @@ void game_combat_10def80(_QWORD* a1)
     }
     v221 = (float*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v18 - v19, 16, 0);
-    GameRoutine_1a0b950((__int64)v221, v19, v21);
+    memcpy_plt((__int64)v221, v19, v21);
     v22 = fw_memory_HeapManager_Allocate(*v20, v21, 16, 0);
     v23 = v22 + v21;
     v220 = v22;
-    GameRoutine_1a0b950(v22, v19, v21);
+    memcpy_plt(v22, v19, v21);
   }
   if (v4 <= -93581018) {
     if ((unsigned int)(v4 + 1193575789) <= 0x10) {
@@ -486,7 +486,7 @@ void game_combat_10def80(_QWORD* a1)
             *(float*)(v194 + 8) = v124;
             *(_BYTE*)(v194 + 12) = 0;
             v30 = v159 + v154 + 16;
-            GameRoutine_1a0b950(v196, v153, v154);
+            memcpy_plt(v196, v153, v154);
             a1[9] = v196;
             a1[10] = v30;
             a1[11] = v195;
@@ -620,7 +620,7 @@ void game_combat_10def80(_QWORD* a1)
           *(_DWORD*)(v85 + 8) = 0;
           *(_BYTE*)(v85 + 12) = 1;
           v30 = v71 + v66 + 16;
-          GameRoutine_1a0b950(v87, v57, v66);
+          memcpy_plt(v87, v57, v66);
           a1[9] = v87;
           a1[10] = v30;
           a1[11] = v86;
@@ -794,7 +794,7 @@ void game_combat_10def80(_QWORD* a1)
             LABEL_243:
               v186 = v184 - 16 * v175;
               v36 = v184 + 16;
-              GameRoutine_1a0b950(v186, v173, v174);
+              memcpy_plt(v186, v173, v174);
               a1[9] = v186;
               a1[10] = v36;
               a1[11] = v185;
@@ -859,7 +859,7 @@ void game_combat_10def80(_QWORD* a1)
       v36 = v84 + v79 + 16;
       *(_QWORD*)(v139 + 4) = 232551549;
     }
-    GameRoutine_1a0b950(v143, v141, v142);
+    memcpy_plt(v143, v141, v142);
     a1[9] = v143;
     a1[10] = v36;
     a1[11] = v140;
@@ -924,7 +924,7 @@ LABEL_76:
       v30 = v63 + v58 + 16;
       v138 = v137;
     LABEL_250:
-      GameRoutine_1a0b950(v138, v135, v136);
+      memcpy_plt(v138, v135, v136);
       a1[9] = v137;
       a1[10] = v30;
       a1[11] = v134;
@@ -1022,7 +1022,7 @@ LABEL_76:
       *(_DWORD*)(v197 + 8) = 0;
       *(_BYTE*)(v197 + 12) = 1;
       v105 = v166 + v161 + 16;
-      GameRoutine_1a0b950(v199, v160, v161);
+      memcpy_plt(v199, v160, v161);
       a1[9] = v199;
       a1[10] = v105;
       a1[11] = v198;
@@ -1099,7 +1099,7 @@ LABEL_76:
           *(_DWORD*)(v216 + 8) = 0;
           *(_BYTE*)(v216 + 12) = 1;
           v202 = v215 + v210 + 16;
-          GameRoutine_1a0b950(v218, v209, v210);
+          memcpy_plt(v218, v209, v210);
           a1[9] = v218;
           a1[10] = v202;
           a1[11] = v217;

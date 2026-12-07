@@ -4,8 +4,8 @@
 
 __int64 AssetTableFile_7e9d00(_QWORD, _QWORD, _QWORD);
 __int64 CharacterAppearance_10735d0(_QWORD);
-__int64 GameRoutine_1072580(unsigned __int64, char**);
-__int64 GameRoutine_10784f0(__int64, int, __int64);
+__int64 game_character_CharacterAppearance_Setup(unsigned __int64, char**);
+__int64 GameHr_10784f0(__int64, int, __int64);
 __int64 GameRoutine_108f600(_QWORD, _QWORD, _QWORD);
 __int64 TrickEntity_7d1480(_QWORD, long double);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -41,11 +41,11 @@ game_combat_CombatGameUnit_CreateInvisibleMan_lambda0_Invoke(__int64 a1,
                                                              _QWORD* a2);
 __int64 game_combat_CombatGameUnit_CreateIshPhantom_lambda0_Invoke(__int64 a1,
                                                                    _QWORD* a2);
-__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD, _QWORD);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 GameHr_1083840(__int64 result);
-__int64 GameRoutine_a7c6a0(__int64 result, __int64);
+__int64 GameHr_a7c6a0(__int64 result, __int64);
 extern __int64 (*GameData_20076d8[])();
 extern __int64 (*GameData_2007758[])();
 extern __int64 GameData_21ec7b0;
@@ -144,11 +144,11 @@ __int64 game_combat_CombatGameUnit_CreateInvisibleMan(__int64 result)
   CharacterAppearance_10735d0(v7 + 3);
   v17 = v8;
   v18 = v9;
-  GameRoutine_1072580(v8, v19_.v19);
+  game_character_CharacterAppearance_Setup(v8, v19_.v19);
   v15_.v15[0] = GameData_2007a08;
   v15_.v15[1] = v3;
   v15_.v16 = v15_.v15;
-  v10 = GameRoutine_10784f0((__int64)&v17, 512, (__int64)v15_.v15);
+  v10 = GameHr_10784f0((__int64)&v17, 512, (__int64)v15_.v15);
   v12 = v15_.v16;
   *(_QWORD*)(v3 + 24) = v10;
   if (v12 == v15_.v15) {
@@ -273,11 +273,11 @@ LABEL_12:
   CharacterAppearance_10735d0(v9 + 3);
   v20 = v10;
   v21 = v11;
-  GameRoutine_1072580(v10, v22_.v22);
+  game_character_CharacterAppearance_Setup(v10, v22_.v22);
   v18_.v19 = v18_.v18;
   v18_.v18[0] = GameData_2007a88;
   v18_.v18[1] = a1;
-  v12 = GameRoutine_10784f0((__int64)&v20, 2048, (__int64)v18_.v18);
+  v12 = GameHr_10784f0((__int64)&v20, 2048, (__int64)v18_.v18);
   v14 = v18_.v19;
   *(_QWORD*)(a1 + 24) = v12;
   if (v14 == v18_.v18) {
@@ -355,7 +355,7 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
   v28 = v5;
   v29 = v6;
   result = X8CALL_X0(
-      void*, GameRoutine_1085a10((void*)(&v30_.v30), a1 + 160, &v29, &v28, 0));
+      void*, game_character_1085a10((void*)(&v30_.v30), a1 + 160, &v29, &v28, 0));
   v9 = LANES128(v30_.v30).n128_u32[2];
   v10 = vsubq_f32(v3[19], v30_.v30);
   v11 = vmulq_f32(v10, v10);
@@ -429,7 +429,7 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
         *(_DWORD*)(v21 + 128) = v22 | 0x20;
         *((_QWORD*)&v24 + 1) = LODWORD(v27);
         *(_OWORD*)(v21 + 112) = v24;
-        GameRoutine_a7c6a0(v23, v21);
+        GameHr_a7c6a0(v23, v21);
       } while (v19 != v20);
     }
     result = (_QWORD*)GameHr_1083840(a1);

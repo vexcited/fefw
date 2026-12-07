@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e40be0(_QWORD, _QWORD);
+__int64 GameHr_e40be0(_QWORD, _QWORD);
 __int64 LegionStackMoveTo_Unknown4(__int64 a1);
 bool LegionStackMoveTo_Unknown5(__int64 a1);
 void GameRoutine_e3f8b0(_QWORD*, double, double, double, double);
@@ -115,10 +115,10 @@ __int64 LegionStackMoveTo_Unknown4(__int64 a1)
   if (*(_BYTE*)(v3 + 96) != 0) {
     v4 = *(_QWORD*)(v3 + 8);
     *(_BYTE*)(v3 + 96) = 0;
-    GameRoutine_e40be0(*(_QWORD*)(v4 + 104), 0);
+    GameHr_e40be0(*(_QWORD*)(v4 + 104), 0);
     v1 = *(_QWORD*)(a1 + 40);
   }
-  result = GameRoutine_e40be0(*(_QWORD*)(v1 + 104), 0);
+  result = GameHr_e40be0(*(_QWORD*)(v1 + 104), 0);
   v6 = *(_QWORD*)(*(_QWORD*)(a1 + 40) + 120LL);
   *(_QWORD*)(v6 + 120) = 0;
   *(_QWORD*)(v6 + 40) = 0;

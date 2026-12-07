@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_111eae0(_QWORD);
-__int64 GameRoutine_111ed70(_QWORD);
+__int64 GameHr_111ed70(_QWORD);
 __int64 GameRoutine_111f3e0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -26,8 +26,8 @@ __int64 CinematicZoom_10e0fc0(__int64 result);
 float GameRoutine_618640_alt1(int, float result, float, float,
                               float) __asm__("GameRoutine_618640");
 float CinematicZoom_10e1030(int a1);
-__int64 GameRoutine_111ef70(__int64, __int64, ...);
-__int64 GameRoutine_65f9a0(_QWORD*, unsigned int*, unsigned int);
+__int64 game_111ef70(__int64, __int64, ...);
+__int64 GameHr_65f9a0(_QWORD*, unsigned int*, unsigned int);
 __int64 game_6616e0(float*, unsigned int*);
 __int64 game_combat_10e0730(__int64, __int64);
 const char* game_HashString32(const char* result);
@@ -105,7 +105,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom(__int64 a1)
   }
   (*(void (**)(__int64))(*v10_.v11 + v5))((__int64)v10_.v11);
 LABEL_8:
-  GameRoutine_111ed70(v4);
+  GameHr_111ed70(v4);
   result = (__int64)v8_.v9;
   if (v8_.v9 == v8_.v8) {
     v7 = 32;
@@ -1054,7 +1054,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
   v3 = *(_QWORD*)(a2 + 8);
   if (*(_BYTE*)(a2 + 64) == 1) {
     v26 = (unsigned int)game_HashString32("CineZoom");
-    GameRoutine_65f9a0((_QWORD*)v3, &v26, 0);
+    GameHr_65f9a0((_QWORD*)v3, &v26, 0);
   }
   else {
     v5 = (unsigned int)game_HashString32("CineZoom");
@@ -1070,7 +1070,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     *(_DWORD*)(v3 + 20) = v9 + 1;
     *(_BYTE*)(*(_QWORD*)(v3 + 8) + v9) = 0;
   }
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 0);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 0);
   game_combat_10e0730(v2 + 8, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v10 = 24;
@@ -1079,7 +1079,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v10 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v10))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 1);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 1);
   game_combat_10e0730(v2 + 72, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v11 = 24;
@@ -1088,7 +1088,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v11 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v11))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 2);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 2);
   game_combat_10e0730(v2 + 136, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v12 = 24;
@@ -1097,7 +1097,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v12 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v12))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 3);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 3);
   game_combat_10e0730(v2 + 200, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v13 = 24;
@@ -1106,7 +1106,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v13 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v13))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 4);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 4);
   game_combat_10e0730(v2 + 264, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v14 = 24;
@@ -1115,7 +1115,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v14 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v14))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 5);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 5);
   game_combat_10e0730(v2 + 328, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v15 = 24;
@@ -1124,7 +1124,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v15 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v15))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 6);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 6);
   game_combat_10e0730(v2 + 392, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v16 = 24;
@@ -1133,7 +1133,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v16 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v16))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 7);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 7);
   game_combat_10e0730(v2 + 456, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v17 = 24;
@@ -1142,7 +1142,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v17 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v17))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 8);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 8);
   game_combat_10e0730(v2 + 520, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v18 = 24;
@@ -1151,7 +1151,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v18 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v18))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 9);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 9);
   game_combat_10e0730(v2 + 584, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v19 = 24;
@@ -1160,7 +1160,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v19 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v19))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 10);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 10);
   game_combat_10e0730(v2 + 648, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v20 = 24;
@@ -1169,7 +1169,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v20 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v20))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 11);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 11);
   game_combat_10e0730(v2 + 712, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v21 = 24;
@@ -1178,7 +1178,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v21 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v21))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 12);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 12);
   game_combat_10e0730(v2 + 776, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v22 = 24;
@@ -1187,7 +1187,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v22 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v22))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 13);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 13);
   game_combat_10e0730(v2 + 840, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v23 = 24;
@@ -1196,7 +1196,7 @@ __int64 game_combat_CinematicZoom_CinematicZoom_lambda0_Invoke(__int64 a1,
     v23 = 8;
   }
   (*(void (**)(void*))(**(_QWORD**)(a2 + 8) + v23))((void*)*(_QWORD**)(a2 + 8));
-  GameRoutine_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 14);
+  game_111ef70(a2, (__int64)"%s[%d]", "CineZoom", 14);
   game_combat_10e0730(v2 + 904, a2);
   if (*(_BYTE*)(a2 + 64) != 0) {
     v24 = 24;

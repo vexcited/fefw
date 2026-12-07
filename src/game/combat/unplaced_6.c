@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_e443d0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_combat_e443d0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __attribute__((swiftcall)) void game_108e3e0(PSEUDO_X8, __int64, char*,
                                              const char*, int, char, float);
 __int64 CharacterSelfie_10a6b90();
 __int64 GameHr_e42180(__int64);
-__int64 GameRoutine_e34260(__int64 result);
-__int64 GameRoutine_e37c80(__int64 result);
+__int64 GameHr_e34260(__int64 result);
+__int64 GameHr_e37c80(__int64 result);
 __int64 StateMachines_e322d0(__int64);
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 game_combat_e414c0(__int64, float*);
@@ -202,8 +202,8 @@ void game_combat_e3fad0(float32x4_t* a1)
   }
   v32 = LANES128(a1[7]).n128_u64[0];
   StateMachines_e322d0(v32 + 16);
-  GameRoutine_e37c80(v32 + 128);
-  GameRoutine_e34260(*(_QWORD*)(v32 + 184));
+  GameHr_e37c80(v32 + 128);
+  GameHr_e34260(*(_QWORD*)(v32 + 184));
   v33 = LANES128(a1[3]).n128_u64[0];
   if (v33 == 0) {
     goto LABEL_97;
@@ -245,7 +245,7 @@ void game_combat_e3fad0(float32x4_t* a1)
   }
 LABEL_61:
   if (*(_QWORD*)(v33 + 8) != -1 && LANES128(a1[3]).n128_u64[1] != 0) {
-    GameRoutine_e443d0((void*)((__int64)&v79_.v79),
+    game_combat_e443d0((void*)((__int64)&v79_.v79),
                        LANES128(a1[8]).n128_i64[0]);
     v38 = v79_.v80;
     if (v79_.v80 != 1) {

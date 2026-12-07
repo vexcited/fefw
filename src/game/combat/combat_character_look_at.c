@@ -13,7 +13,7 @@ __int64 CombatCharacterLookAt_DeletingDestructor(_QWORD* a1);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
 __int64 GameHr_1068130(__int64);
 __int64 GameHr_10682a0(__int64);
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 __int128* Vector_650e00();
 void CombatCharacterLookAt_11029a0(float32x4_t* a1);
 
@@ -242,7 +242,7 @@ LABEL_25:
       v29 = 0x1.11570c0000000p-5f;
     }
     v31 =
-        GameRoutine_1a0a550(0x1.99999a0000000p-1f, v29 * 0x1.df851e0000000p+4f);
+        powf_plt(0x1.99999a0000000p-1f, v29 * 0x1.df851e0000000p+4f);
     v24 = a1;
     v26 = 0x1.0000000000000p+0f - v31;
     v23 = a1[3];

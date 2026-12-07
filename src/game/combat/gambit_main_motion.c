@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1079580(_QWORD, _QWORD, float, float, float);
+__int64 CharacterAnimator_1079580(_QWORD, _QWORD, float, float, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212d448[9];
 __int64 GambitMainMotion_Dispatch(__int64 result);
@@ -62,7 +62,7 @@ __int64 GambitMainMotion_Dispatch(__int64 result)
         if (v10 != -1 && v11 != 0) {
           result = *(_QWORD*)(v11 + 72);
           if (result != 0) {
-            return GameRoutine_1079580(result, *(unsigned int*)(v8 + 56),
+            return CharacterAnimator_1079580(result, *(unsigned int*)(v8 + 56),
                                        *(float*)(v8 + 60), -1.0, 1.0);
           }
         }

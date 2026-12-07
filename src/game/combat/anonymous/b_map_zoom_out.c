@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10a04e0(__int64*, float*, float*, __int64);
-__int64 GameRoutine_10a0720(__int64*, float*, float*, __int64);
+__int64 GameHr_10a04e0(__int64*, float*, float*, __int64);
+__int64 GameHr_10a0720(__int64*, float*, float*, __int64);
 extern __int64 (*GameData_200cdb0[])();
 extern __int64 (*GameData_200ceb0[])();
 __int64 BMapZoomOut_Unknown18(__int64* a1);
@@ -16,7 +16,7 @@ extern int GameData_22355f0;
 extern int* GameData_212fe98;
 void game_combat_anonymous_BMapZoomOut_Schedule_closure_Invoke(__int64 a1,
                                                                __int64* a2);
-__int64 GameRoutine_758bc0(float);
+__int64 GameHr_758bc0(float);
 extern __int64 GameData_21c96a8;
 void BattleUtil_7a96a0(float);
 __int64 game_combat_anonymous_BMapZoomOut_Schedule_closure0_Invoke(__int64 a1,
@@ -26,7 +26,7 @@ __int64 CombatLegionManager_e2cfa0(__int64 result, __int64);
 __int64 Config_bc5620(__int64, __int64);
 __int64 Config_bc7840(__int64, __int64);
 __int64 GameRoutine_10a2b90(__int64);
-__int64 GameRoutine_14a4d00(__int64 result);
+__int64 GameHr_14a4d00(__int64 result);
 __int64 GameRoutine_18c8060(__int64);
 __int64 game_GameView_Update();
 __int64 game_combat_106c820(_QWORD*, __int64);
@@ -62,7 +62,7 @@ __int64 BMapZoomOut_Unknown18(__int64* a1)
   v12 = 0.5;
   v2 = (_QWORD*)a1[20];
   if ((unsigned __int64)v2 >= a1[21]) {
-    v3 = (_QWORD*)GameRoutine_10a04e0(a1 + 19, &v12, (float*)&v11,
+    v3 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v12, (float*)&v11,
                                       (__int64)v9_.v9);
   }
   else {
@@ -91,7 +91,7 @@ LABEL_9:
   v11 = 1065353216;
   v12 = 0.0;
   if ((unsigned __int64)v3 >= a1[21]) {
-    v6 = GameRoutine_10a0720(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
+    v6 = GameHr_10a0720(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
   }
   else {
     v3[2] = GameData_200ceb0;
@@ -217,7 +217,7 @@ LABEL_11:
     }
     ++v7;
   }
-  GameRoutine_14a4d00((__int64)&GameData_224b668);
+  GameHr_14a4d00((__int64)&GameData_224b668);
   v12 = *(_QWORD*)(GameData_21ec7b0 + 120);
   if (v12 != 0 && *(_DWORD*)(v12 + 80) != 4) {
     *(_DWORD*)(v12 + 80) = 4;
@@ -351,7 +351,7 @@ __int64 game_combat_anonymous_BMapZoomOut_Schedule_closure0_Invoke(__int64 a1,
                 0x1.0000000000000p+3f) +
         0x1.0000000000000p+0f;
   }
-  result = GameRoutine_758bc0(v3);
+  result = GameHr_758bc0(v3);
   if (GameData_21c96a8 != 0) {
     *(float*)(*(_QWORD*)(GameData_21c96a8 + 8) + 32LL) = v3;
   }

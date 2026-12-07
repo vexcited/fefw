@@ -45,14 +45,14 @@ CombatCharacterSound_1091ac0(PSEUDO_X8, __int64 result, __int64, float);
 __attribute__((swiftcall)) void GameHr_108d740(PSEUDO_X8, _QWORD*, const char*);
 __int64 CharacterBuilder_10821f0(__int64 result);
 __int64 CombatUniverse_106bd20(__int64, unsigned int);
-__int64 GameRoutine_1068e00(__int64, __int64, long double);
-__int64 GameRoutine_108cfd0(int);
+__int64 GameHr_1068e00(__int64, __int64, long double);
+__int64 game_108cfd0(int);
 __int64 game_character_CharacterSelfie_Start(__int64 result, char, __int64*);
 __int64 game_combat_106c820(_QWORD*, __int64);
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_2235e30;
 extern int GameData_21d92e0;
-float GameRoutine_10773c0(int);
+float GameHr_10773c0(int);
 float game_combat_1068a00(__int64);
 void CharacterAnimator_1079fe0(__int64);
 void game_combat_1068b40(__int64, char);
@@ -1007,7 +1007,7 @@ game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda0_Invoke(
         }
       }
       else {
-        result = GameRoutine_108cfd0(*(_DWORD*)(*(_QWORD*)(v7 + 368) + 120LL));
+        result = game_108cfd0(*(_DWORD*)(*(_QWORD*)(v7 + 368) + 120LL));
         if ((result & 1) != 0) {
           return result;
         }
@@ -1112,11 +1112,11 @@ LABEL_44:
       }
       v39 =
           v24 +
-          (float)(PSEUDO_UNFUSED(GameRoutine_10773c0(*(_DWORD*)(v35 + 11784)) *
+          (float)(PSEUDO_UNFUSED(GameHr_10773c0(*(_DWORD*)(v35 + 11784)) *
                                  *(float*)(v35 + 32)));
       v41 =
           v39 +
-          (float)(PSEUDO_UNFUSED(GameRoutine_10773c0(*(_DWORD*)(v38 + 11784)) *
+          (float)(PSEUDO_UNFUSED(GameHr_10773c0(*(_DWORD*)(v38 + 11784)) *
                                  *(float*)(v38 + 32)));
       if (v23 != 0) {
         v42 = *(_QWORD*)(v2 + 8);
@@ -1138,7 +1138,7 @@ LABEL_44:
         *(float*)&v40 = *(float*)&v40 + (float)(PSEUDO_UNFUSED(v41 * v48));
         LODWORD(f_.v115) = LODWORD(v40);
         *((float*)&f_.v115 + 1) = v43 + (float)(PSEUDO_UNFUSED(v41 * v47));
-        GameRoutine_1068e00(v56, (__int64)&f_.v115, v40);
+        GameHr_1068e00(v56, (__int64)&f_.v115, v40);
         *(float*)(v56 + 48) = -v48;
         *(float*)(v56 + 52) = -v47;
         game_combat_1068b40(v56, 1);
@@ -1253,7 +1253,7 @@ LABEL_44:
           v98 = v87;
           *(_DWORD*)(v87 + 840) = 0;
           *(_QWORD*)(v87 + 860) = 0;
-          GameRoutine_1068e00(v87, (__int64)&f_.v115, v88);
+          GameHr_1068e00(v87, (__int64)&f_.v115, v88);
           *(float*)(v98 + 48) = v93;
           *(float*)(v98 + 52) = v89;
           game_combat_1068b40(v98, 1);
@@ -1290,7 +1290,7 @@ LABEL_44:
           v110 = v100;
           *(_DWORD*)(v100 + 840) = 0;
           *(_QWORD*)(v100 + 860) = 0;
-          GameRoutine_1068e00(v100, (__int64)&f_.v115, v101);
+          GameHr_1068e00(v100, (__int64)&f_.v115, v101);
           *(float*)(v110 + 48) = v108;
           *(float*)(v110 + 52) = v107;
           game_combat_1068b40(v110, 1);

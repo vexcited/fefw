@@ -17,7 +17,7 @@ __int64
 CombatLegionGroup_e58ae0_alt1(__int64 a1, __int64 a2,
                               __int64 a3) __asm__("CombatLegionGroup_e58ae0");
 __int64 GameRoutine_10784f0(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_e56ec0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_e56ec0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
@@ -27,7 +27,7 @@ __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
 extern __int64 (*GameData_1fe6cf0[])();
 extern __int64 (*GameData_1fe6d40[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_e3e720(__int64, __int64*, __int64, __int64, unsigned __int64,
+void game_combat_e3e720(__int64, __int64*, __int64, __int64, unsigned __int64,
                         char, unsigned __int64);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_e58e80(_QWORD, long double);
@@ -74,13 +74,13 @@ __int64* GameHr_a867a0(__int64* result);
 __int64 GameHr_10784f0(__int64, int, __int64);
 __int64 GameRoutine_e3e720_alt1(__int64, __int64*, __int64, __int64,
                                 unsigned __int64, char,
-                                unsigned __int64) __asm__("GameRoutine_e3e720");
+                                unsigned __int64) __asm__("game_combat_e3e720");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameRoutine_e56ec0_alt1(__int64, _QWORD*, __int64,
-                             unsigned __int64) __asm__("GameRoutine_e56ec0");
+                             unsigned __int64) __asm__("GameHr_e56ec0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))
@@ -92,7 +92,7 @@ _QWORD* game_combat_CombatLegionGroup_AddCharacter(_QWORD* a1, __int64 a2,
                                                    __int64 a3, __int64 a4,
                                                    unsigned __int64 a5);
 __int64 CombatLegionGroup_e58ae0(__int64 a1, __int64 a2, unsigned __int64 a3);
-_QWORD* GameRoutine_70f1c0(_QWORD* result, unsigned __int64*);
+_QWORD* GameHr_70f1c0(_QWORD* result, unsigned __int64*);
 __attribute__((swiftcall)) void
 CombatLegionGroup_e57320_alt1(PSEUDO_X8, __int64, __int64, __int64,
                               char) __asm__("CombatLegionGroup_e57320");
@@ -116,7 +116,7 @@ void game_character_CharacterAppearance_Setup_alt1(
     __int64) __asm__("game_character_CharacterAppearance_Setup");
 void CombatLegionGroup_e57880(_QWORD* a1);
 __int64 GameHr_1083840(__int64 result);
-__int64 GameRoutine_a7c6a0(__int64 result, __int64);
+__int64 GameHr_a7c6a0(__int64 result, __int64);
 __int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(double a1,
                                                                   double a2,
                                                                   __int64 a3,
@@ -751,7 +751,7 @@ void CombatLegionGroup_e57880(_QWORD* a1)
               }
               v163_.v164 = (char*)v25;
               v163_.v163 = game_HashString(v25);
-              GameRoutine_70f1c0(&v207_.v207, (unsigned __int64*)&v163_.v163);
+              GameHr_70f1c0(&v207_.v207, (unsigned __int64*)&v163_.v163);
               v26 = *(_DWORD*)(*v20 + 56LL);
               if (v26 >= 6) {
                 v27 = 6;
@@ -889,7 +889,7 @@ void CombatLegionGroup_e57880(_QWORD* a1)
                 v206 = 0;
                 v163_.v164 = (char*)&GameData_1a9d735;
                 v163_.v163 = game_HashString((__int64)&GameData_1a9d735);
-                GameRoutine_70f1c0(&v206, (unsigned __int64*)&v163_.v163);
+                GameHr_70f1c0(&v206, (unsigned __int64*)&v163_.v163);
                 v60 = 1;
                 CombatLegionGroup_e57320_alt1((void*)(&v207_.v207), v19,
                                               (__int64)&v206, 0, 1);
@@ -2072,7 +2072,7 @@ __int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(double a1,
           *(_DWORD*)(v13 + 128) = v14 | 0x20;
           *((_QWORD*)&v16 + 1) = LODWORD(v18);
           *(_OWORD*)(v13 + 112) = v16;
-          GameRoutine_a7c6a0(v15, v13),
+          GameHr_a7c6a0(v15, v13),
               result =
                   COERCE_AS(__typeof__(result),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

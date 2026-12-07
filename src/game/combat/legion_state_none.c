@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_108c760(_QWORD);
-__int64 GameRoutine_e412a0(_QWORD, _QWORD);
-__int64 GameRoutine_e414c0(_QWORD);
+__int64 game_108c760(_QWORD);
+__int64 GameHr_e412a0(_QWORD, _QWORD);
+__int64 game_combat_e414c0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -142,7 +142,7 @@ __int64 LegionStateNone_Unknown3(__int64 result)
     v19 -= 16;
     v17 -= 16;
   } while (v20 != *v7);
-  v21 = GameRoutine_108c760(*(unsigned int*)(*(_QWORD*)(v17 + 8) + 120LL));
+  v21 = game_108c760(*(unsigned int*)(*(_QWORD*)(v17 + 8) + 120LL));
   result = v18;
   if ((v21 & 1) != 0) {
   LABEL_38:
@@ -192,7 +192,7 @@ __int64 LegionStateNone_Unknown3(__int64 result)
     v31 = 119788728;
   LABEL_54:
     v32 = result;
-    result = GameRoutine_e412a0(result, v31);
+    result = GameHr_e412a0(result, v31);
     if ((result & 1) != 0) {
       *(_DWORD*)(v32 + 48) = v31;
       v33 = *(_BYTE*)(v32 + 80);
@@ -207,7 +207,7 @@ __int64 LegionStateNone_Unknown3(__int64 result)
         *(_BYTE*)(v32 + 80) = 1;
       }
       if ((*(_BYTE*)(v32 + 44) & 1) == 0) {
-        result = GameRoutine_e414c0(v32);
+        result = game_combat_e414c0(v32);
         if ((result & 1) != 0 && (*(_BYTE*)(v32 + 80) & 1) != 0) {
           *(_BYTE*)(v32 + 80) = 0;
         }

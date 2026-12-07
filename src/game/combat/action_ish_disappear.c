@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* game_character_CharacterIshAppear_Disappear(_QWORD*);
-__int64 GameRoutine_11085c0(__int64);
+__int64 GameHr_11085c0(__int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
@@ -95,7 +95,7 @@ float* ActionIshDisappear_Unknown6(float* result)
     if (*(_QWORD*)(v12 + 512) == v16 ||
         (v19 = *(_QWORD**)(v16 + 8)) == nullptr) {
     LABEL_22:
-      v19 = (_QWORD*)GameRoutine_11085c0(v12);
+      v19 = (_QWORD*)GameHr_11085c0(v12);
     }
     result = (float*)game_character_CharacterIshAppear_Disappear(v19);
     v20 = *((_DWORD*)v2 + 4);

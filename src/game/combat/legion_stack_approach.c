@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e40be0(_QWORD, _QWORD);
+__int64 GameHr_e40be0(_QWORD, _QWORD);
 __int64 GameRoutine_e40f80(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212d448[9];
-float GameRoutine_e9f200(_QWORD);
+float game_e9f200(_QWORD);
 __int64 LegionStackApproach_Unknown2(__int64 result);
 __int64 LegionStackApproach_Unknown4(__int64 a1);
 __int64 LegionStackApproach_Unknown5(__int64 a1);
@@ -156,10 +156,10 @@ __int64 LegionStackApproach_Unknown4(__int64 a1)
   if (*(_BYTE*)(v3 + 96) != 0) {
     v4 = *(_QWORD*)(v3 + 8);
     *(_BYTE*)(v3 + 96) = 0;
-    GameRoutine_e40be0(*(_QWORD*)(v4 + 104), 0);
+    GameHr_e40be0(*(_QWORD*)(v4 + 104), 0);
     v1 = *(_QWORD*)(a1 + 40);
   }
-  result = GameRoutine_e40be0(*(_QWORD*)(v1 + 104), 0);
+  result = GameHr_e40be0(*(_QWORD*)(v1 + 104), 0);
   v6 = *(_QWORD*)(*(_QWORD*)(a1 + 40) + 120LL);
   *(_QWORD*)(v6 + 120) = 0;
   *(_QWORD*)(v6 + 40) = 0;
@@ -245,7 +245,7 @@ __int64 LegionStackApproach_Unknown5(__int64 a1)
                   v30 = *v26;
                   v26 += 2;
                   v29 = v30;
-                  v31 = fmaxf(GameRoutine_e9f200(v30), 0.6f);
+                  v31 = fmaxf(game_e9f200(v30), 0.6f);
                   if ((*(_BYTE*)(v30 + 92) & (*(float*)(v30 + 88) < v31)) !=
                       0) {
                     v31 = *(float*)(v29 + 88);
@@ -265,7 +265,7 @@ __int64 LegionStackApproach_Unknown5(__int64 a1)
                   (float)((float)(*(float*)(v34 + 20) - *(float*)(v19 + 44)) *
                           (float)(*(float*)(v34 + 20) - *(float*)(v19 + 44))) +
                   (float)(v35 * v35);
-              v36 = GameRoutine_e9f200(v11);
+              v36 = game_e9f200(v11);
               v14 = 0;
               v15 = fmaxf(v36, 0.6f);
               goto LABEL_5;
@@ -284,7 +284,7 @@ __int64 LegionStackApproach_Unknown5(__int64 a1)
   v6 = *(_QWORD*)(v2 + 136);
   v7 = *(float*)(v4 + 16);
   v8 = *(float*)(v4 + 20);
-  v9 = fmaxf(GameRoutine_e9f200(v6), 0.6f);
+  v9 = fmaxf(game_e9f200(v6), 0.6f);
   if ((*(_BYTE*)(v6 + 92) & (*(float*)(v6 + 88) < v9)) != 0) {
     v9 = *(float*)(v6 + 88);
   }
@@ -294,7 +294,7 @@ __int64 LegionStackApproach_Unknown5(__int64 a1)
                 (float)(*(float*)(v3 + 20) - v8)) +
         (float)((float)(*(float*)(v3 + 16) - v7) *
                 (float)(*(float*)(v3 + 16) - v7));
-  v13 = GameRoutine_e9f200(v11);
+  v13 = game_e9f200(v11);
   v14 = 0;
   v15 = fmaxf(v13, 0.6f);
 

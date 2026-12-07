@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_111eae0(_QWORD);
-__int64 GameRoutine_111ed70(_QWORD);
-__int64 GameRoutine_111ef70(_QWORD, const char*, ...);
-__int64 GameRoutine_111f130(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_111f220(_QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_111f310(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_111eae0(_QWORD);
+__int64 GameHr_111ed70(_QWORD);
+__int64 game_111ef70(_QWORD, const char*, ...);
+__int64 GameHr_111f130(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_111f220(_QWORD, _QWORD, _QWORD, float);
+__int64 GameHr_111f310(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_111f3e0(_QWORD, _QWORD);
-__int64 GameRoutine_65f7a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65f9a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_65f7a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_65f9a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6616e0(_QWORD, _QWORD);
-__int64 GameRoutine_d35bc0(__int64 result);
+__int64 GameHr_d35bc0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -31,23 +31,23 @@ __int64 game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke_alt1(
     __int64 a1,
     __int64 a2) __asm__("game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke");
 __int64 GameRoutine_111ef70_alt1(__int64, __int64,
-                                 ...) __asm__("GameRoutine_111ef70");
+                                 ...) __asm__("game_111ef70");
 __int64 GameRoutine_111f130_alt1(__int64, const char*, int*,
-                                 unsigned int) __asm__("GameRoutine_111f130");
+                                 unsigned int) __asm__("GameHr_111f130");
 __int64 GameRoutine_65f7a0_alt1(_QWORD*, unsigned int*,
-                                unsigned int) __asm__("GameRoutine_65f7a0");
+                                unsigned int) __asm__("GameHr_65f7a0");
 __int64 GameRoutine_65f9a0_alt1(_QWORD*, unsigned int*,
-                                unsigned int) __asm__("GameRoutine_65f9a0");
+                                unsigned int) __asm__("GameHr_65f9a0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_6616e0(float*, unsigned int*);
 const char* GameRoutine_111f310_alt1(__int64, const char*, __int64,
-                                     char*) __asm__("GameRoutine_111f310");
+                                     char*) __asm__("GameHr_111f310");
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 void GameRoutine_111f220_alt1(__int64, const char*, float*,
-                              float) __asm__("GameRoutine_111f220");
+                              float) __asm__("GameHr_111f220");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -103,7 +103,7 @@ __int64 game_combat_PhotoSpots_PhotoSpots(_QWORD* a1)
   }
   (*(void (**)(__int64))(*v8_.v9 + v3))((__int64)v8_.v9);
 LABEL_8:
-  GameRoutine_111ed70(v2);
+  GameHr_111ed70(v2);
   result = (__int64)v6_.v7;
   if (v6_.v7 == v6_.v6) {
     v5 = 32;
@@ -145,7 +145,7 @@ _QWORD* PhotoSpots_Destructor(_QWORD* result)
     goto LABEL_14;
   }
   if (*(_BYTE*)(v1 + 65) == 1) {
-    GameRoutine_111eae0(v1);
+    GameHr_111eae0(v1);
   }
   v4 = *(_QWORD**)(v1 + 48);
   if (v4 == (_QWORD*)(v1 + 16)) {
@@ -321,7 +321,7 @@ void game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke(__int64 a1, __int64 a2)
     v85 = v2 + 1;
   }
   else {
-    GameRoutine_d35bc0(*(_QWORD*)(a1 + 8));
+    GameHr_d35bc0(*(_QWORD*)(a1 + 8));
     v85 = v2 + 1;
     if (*(_BYTE*)(a2 + 64) != 1) {
       v46 = 0x4EC4EC4EC4EC4EC5LL * ((__int64)(v2[2] - v2[1]) >> 3);
@@ -658,7 +658,7 @@ LABEL_57:
     } while (0x4EC4EC4EC4EC4EC5LL * ((__int64)(v2[2] - v2[1]) >> 3) > v55);
   }
   if (*(_BYTE*)(a2 + 64) == 1) {
-    GameRoutine_d35bc0((__int64)v2);
+    GameHr_d35bc0((__int64)v2);
   }
 }
 

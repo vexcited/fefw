@@ -7,7 +7,7 @@ struct PseudoSret {
 };
 __int64 GameRoutine_1091720(_QWORD, long double);
 __int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_a19f00(_QWORD, _QWORD);
+__int64 memory_a19f00(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -35,7 +35,7 @@ __int64 CombatCharacterSound_1091900_alt1(_QWORD, long double) __asm__(
     "CombatCharacterSound_1091900");
 __int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
 __int64 GameRoutine_a19f00_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_a19f00");
+                                __int64) __asm__("memory_a19f00");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64
@@ -323,7 +323,7 @@ __attribute__((swiftcall)) void CombatCharacterSound_1091ac0(PSEUDO_X8 x8_,
       if (*(_DWORD*)(v13 + 96) <= 1u) {
         GameRoutine_112180(v13 + 320, a3);
         {
-          GameRoutine_a19f00(v13 + 272, v13 + 320);
+          memory_a19f00(v13 + 272, v13 + 320);
           return;
         }
       }

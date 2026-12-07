@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1064730(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_combat_1064730(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_21ec7b0;
 __int64 ActionNonAttack_Unknown5(__int64 a1);
@@ -124,7 +124,7 @@ __int64 ActionNonAttack_Unknown5(__int64 a1)
 LABEL_49:
   v25[0] = 0;
   v25[1] = 0;
-  return GameRoutine_1064730(v26, v21, 0, 0, v25);
+  return game_combat_1064730(v26, v21, 0, 0, v25);
 }
 
 __int64 ActionNonAttack_Unknown7(__int64 result)

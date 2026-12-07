@@ -9,7 +9,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void GameRoutine_10a9ec0(__int64*);
 __int64 ThrownStraight_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ThrownStraight_DeletingDestructor");
-__attribute__((swiftcall)) void GameRoutine_622ac0(PSEUDO_X8, float32x2_t*);
+__attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);
 long double ThrownStraight_Unknown10(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -85,7 +85,7 @@ long double ThrownStraight_Unknown10(__int64 a1)
           v14 = *(_DWORD*)(v5 + 508);
           LANES128(v7[18]).n128_u32[2] = v13;
           LANES128(v7[21]).n128_u32[3] = v14;
-          GameRoutine_622ac0((void*)(&v16), (float32x2_t*)(v5 + 496));
+          math_622ac0((void*)(&v16), (float32x2_t*)(v5 + 496));
           result = v16;
           LANES128(v7[20]).n128_u64[0] = *(_QWORD*)&v16;
           v15 = v7[20];

@@ -7,7 +7,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_e37f80(__int64*, char*, char*);
+char* GameHr_e37f80(__int64*, char*, char*);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64 (*game_combat_LegionStackDelay_vtable[])();
 extern __int64 (*game_combat_LegionStackMotion_vtable[])();
@@ -119,7 +119,7 @@ __int64 LegionStateEnd_Unknown3(__int64 a1)
   else {
     v17 = (char*)(v16 + ((v12 + 0xFFFFFFFF0LL) & 0xFFFFFFFF0LL) + 16);
   }
-  GameRoutine_e37f80(v8, v17, (char*)&v43_.v43);
+  GameHr_e37f80(v8, v17, (char*)&v43_.v43);
   v18 = v43_.v44;
   if (v43_.v44 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v43_.v44 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -147,7 +147,7 @@ __int64 LegionStateEnd_Unknown3(__int64 a1)
   else {
     v22 = (char*)v21;
   }
-  result = (__int64)GameRoutine_e37f80(v8, v22, (char*)&v41_.v41);
+  result = (__int64)GameHr_e37f80(v8, v22, (char*)&v41_.v41);
   v24 = v41_.v42;
   if (v41_.v42 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v41_.v42 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -215,7 +215,7 @@ __int64 LegionStateEnd_Unknown3(__int64 a1)
       else {
         v36 = (char*)(v35 + ((v12 + 16) & 0xFFFFFFFF0LL) + 16);
       }
-      result = (__int64)GameRoutine_e37f80(v8, v36, (char*)&v38_.v38);
+      result = (__int64)GameHr_e37f80(v8, v36, (char*)&v38_.v38);
       v37 = v38_.v39;
       if (v38_.v39 != 0 &&
           atomic_fetch_add((atomic_ullong* volatile)(v38_.v39 + 8),

@@ -4,7 +4,7 @@
 
 __int64 LegionStateBattleSupporterEnd_Unknown2(__int64 result);
 __int64 CombatLegionManager_e2d1a0(__int64, int);
-__int64 GameRoutine_e3b8e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_e3b8e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 nn_os_LockMutex(_QWORD);
@@ -161,7 +161,7 @@ LegionStateBattleSupporterEnd_Unknown6(PSEUDO_X8 x8_)
   v2[0] = 0xA00000003LL;
   v2[1] = 0x3200000000LL;
   {
-    GameRoutine_e3b8e0(a1, v2, v2 + 2, 2);
+    GameHr_e3b8e0(a1, v2, v2 + 2, 2);
     return;
   }
 }

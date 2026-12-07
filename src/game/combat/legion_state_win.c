@@ -7,7 +7,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_e37f80(__int64*, char*, char*);
+char* GameHr_e37f80(__int64*, char*, char*);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64* GameData_212f368[9];
 extern __int64* GameData_212f388[5];
@@ -149,7 +149,7 @@ char* LegionStateWin_Unknown3(__int64 a1)
   else {
     v23 = (char*)(v22 + ((v17 + 0xFFFFFFFF0LL) & 0xFFFFFFFF0LL) + 16);
   }
-  GameRoutine_e37f80(v14, v23, (char*)&v56_.v56);
+  GameHr_e37f80(v14, v23, (char*)&v56_.v56);
   v24 = v56_.v57;
   if (v56_.v57 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v56_.v57 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -178,7 +178,7 @@ char* LegionStateWin_Unknown3(__int64 a1)
   else {
     v29 = (char*)v28;
   }
-  GameRoutine_e37f80(v14, v29, (char*)&v54_.v54);
+  GameHr_e37f80(v14, v29, (char*)&v54_.v54);
   v30 = v54_.v55;
   if (v54_.v55 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v54_.v55 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -204,7 +204,7 @@ char* LegionStateWin_Unknown3(__int64 a1)
   else {
     v33 = (char*)(v32 + ((v17 + 16) & 0xFFFFFFFF0LL) + 16);
   }
-  GameRoutine_e37f80(v14, v33, (char*)&v52_.v52);
+  GameHr_e37f80(v14, v33, (char*)&v52_.v52);
   v34 = v52_.v53;
   if (v52_.v53 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v52_.v53 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -244,7 +244,7 @@ char* LegionStateWin_Unknown3(__int64 a1)
   else {
     v41 = (char*)(v40 + ((v17 + 32) & 0xFFFFFFFF0LL) + 16);
   }
-  GameRoutine_e37f80(v14, v41, (char*)&v50_.v50);
+  GameHr_e37f80(v14, v41, (char*)&v50_.v50);
   v42 = v50_.v51;
   if (v50_.v51 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v50_.v51 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -281,7 +281,7 @@ char* LegionStateWin_Unknown3(__int64 a1)
     v45 = (char*)(*v14 + ((v17 + 48) & 0xFFFFFFFF0LL) + 16);
   }
   v48_.v48 = v44;
-  result = GameRoutine_e37f80(v14, v45, (char*)&v48_.v48);
+  result = GameHr_e37f80(v14, v45, (char*)&v48_.v48);
   v47 = v48_.v49;
   if (v48_.v49 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v48_.v49 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {

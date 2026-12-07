@@ -9,17 +9,17 @@ __attribute__((swiftcall)) void game_combat_106b310(PSEUDO_X8, float*, float*,
                                                     float result);
 __int64 CharacterAppearance_10743e0(__int64);
 __int64 CinematicZoom_10e0fc0(__int64 result);
-__int64 GameRoutine_10d4560(__int64 result, int*, float, long double);
+__int64 CombatSequenceImpl_10d4560(__int64 result, int*, float, long double);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_21d8778;
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_2235738;
-float GameRoutine_10a00a0(float, long double, float);
+float GameHr_10a00a0(float, long double, float);
 float game_combat_106aaf0(__int64);
 float game_combat_106aff0(__int64);
 void CombatCharacterLookAt_11029a0(float32x4_t*);
-void GameRoutine_1066e60(_QWORD*);
+void GameHr_1066e60(_QWORD*);
 void game_combat_1065370(int** a1, double a2, long double a3);
 void game_combat_1068090(float32x4_t* a1);
 
@@ -126,7 +126,7 @@ void game_combat_1065370(int** a1, double a2, long double a3)
                                                      0x1.1111120000000p-6f)) -
                               (float)(PSEUDO_UNFUSED((float)*(int*)(v38 + 80) *
                                                      0x1.1111120000000p-6f))) *
-                      GameRoutine_10a00a0(*(float*)(GameData_21d8778 + 72), a3,
+                      GameHr_10a00a0(*(float*)(GameData_21d8778 + 72), a3,
                                           *(float*)(GameData_21d8778 + 76)));
         }
         if (v39 > 0x0.0p+0f) {
@@ -243,7 +243,7 @@ void game_combat_1065370(int** a1, double a2, long double a3)
             }
           }
         LABEL_75:
-          GameRoutine_10d4560(GameData_21ec7b0 + 136, *a1, *(float*)&v5, a3);
+          CombatSequenceImpl_10d4560(GameData_21ec7b0 + 136, *a1, *(float*)&v5, a3);
           return;
         }
       }
@@ -278,8 +278,8 @@ void game_combat_1068090(float32x4_t* a1)
   __int64 v6;
   __int64 v7;
 
-  GameRoutine_1066e60(&LANES128(a1[17]).n128_u64[1]);
-  GameRoutine_1066e60((float32x4_t*)LANES128(a1[12]).n128_u64);
+  GameHr_1066e60(&LANES128(a1[17]).n128_u64[1]);
+  GameHr_1066e60((float32x4_t*)LANES128(a1[12]).n128_u64);
   game_combat_106aaf0((__int64)&a1[38]);
   if (LANES128(a1[52]).n128_i32[2] < 1) {
     game_combat_106aff0((__int64)&a1[50]);

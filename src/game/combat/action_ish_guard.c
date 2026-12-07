@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_10691b0(PSEUDO_X8, __int64 result);
+__attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8, __int64 result);
 __int64 CharacterAnimator_1079e10(__int64);
 __int64 game_108c8a0(int);
 __int64 nn_os_ConvertToTimeSpan(_QWORD, long double);
@@ -50,7 +50,7 @@ void ActionIshGuard_Unknown6(__int64 a1, long double a2)
         (float)(v2 + (float)((float)*(int*)(GameData_21d8778 + 24) *
                              -0x1.1111120000000p-6f))) {
       v7 = *(_QWORD*)(a1 + 24);
-      GameRoutine_10691b0((void*)(&v15), *(_QWORD*)(a1 + 8));
+      game_combat_10691b0((void*)(&v15), *(_QWORD*)(a1 + 8));
       v8 = v15;
       *(_QWORD*)(v7 + 32) = *(_QWORD*)&v15;
       v9 = *(_OWORD*)(v7 + 32);

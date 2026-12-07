@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_edec80(_QWORD* result, _QWORD*);
+_QWORD* GameHr_edec80(_QWORD* result, _QWORD*);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __n128 nn_os_LockMutex(_QWORD);
@@ -210,7 +210,7 @@ LABEL_6:
   *(_QWORD*)&v29 = __PAIR64__(v17, v27);
   *((_QWORD*)&v29 + 1) = v28;
   v46_.v47 = v29;
-  return GameRoutine_edec80((_QWORD*)(v23 + 8), &v46_.v46);
+  return GameHr_edec80((_QWORD*)(v23 + 8), &v46_.v46);
 }
 
 __attribute__((swiftcall)) void GambitCameraShakeVec_Unknown3(PSEUDO_X8 x8_)

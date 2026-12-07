@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10ecb60(long double);
+__int64 GameHr_10ecb60(long double);
 __int64 GameRoutine_809ba0(float);
-__int64 GameRoutine_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, long double);
 __int64 game_GameView_Update(_QWORD);
 __n128 CombatLegionManager_e2cca0(_QWORD);
 __n128 GameRoutine_106e1a0(__int64);
@@ -21,7 +21,7 @@ void game_combat_anonymous_ZoomFadeIn_Schedule_closure2_Invoke();
 __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure3_Invoke(__int64 a1);
 __int64 CmdBtlZoomIn_10a04e0(__int64*, float*, float*, __int64);
 __int64 CmdBtlZoomIn_10a0720(__int64*, float*, float*, __int64);
-__int64 GameRoutine_758bc0(float);
+__int64 GameHr_758bc0(float);
 extern __int64 (*GameData_200d5c0[])();
 extern __int64 (*GameData_200d640[])();
 extern __int64 (*GameData_200d6c0[])();
@@ -36,7 +36,7 @@ __int64 CombatLegionManager_e2cca0_alt1() __asm__("CombatLegionManager_e2cca0");
 __int64 GameHr_106e1a0(__int64 result);
 __int64 game_809ba0(__int64);
 __int64 game_GameView_Update_alt1() __asm__("game_GameView_Update");
-void GameRoutine_10ecb60_alt1() __asm__("GameRoutine_10ecb60");
+void GameRoutine_10ecb60_alt1() __asm__("GameHr_10ecb60");
 __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure1_Invoke();
 
 __int64 game_combat_anonymous_ZoomFadeIn_Schedule(__int64* a1, __int64 a2)
@@ -274,7 +274,7 @@ __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure_Invoke(__int64 a1,
                 0x1.0000000000000p+3f) +
         0x1.0000000000000p+0f;
   }
-  result = GameRoutine_758bc0(v3);
+  result = GameHr_758bc0(v3);
   if (GameData_21c96a8 != 0) {
     *(float*)(*(_QWORD*)(GameData_21c96a8 + 8) + 32LL) = v3;
   }
@@ -290,7 +290,7 @@ __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure0_Invoke(__int64 a1)
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
     *(float*)&v1 = *(float*)&v1 * 0.6f;
-    return GameRoutine_809dc0(game_ProcFadeView_instance_, GameData_212c960,
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
                               v1);
   }
   return result;

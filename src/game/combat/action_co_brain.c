@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1079580(_QWORD, _QWORD, float, float, float);
+__int64 CharacterAnimator_1079580(_QWORD, _QWORD, float, float, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_combat_ActionCoBrain_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
@@ -14,7 +14,7 @@ __int64 ActionCoBrain_Unknown2(_QWORD* a1);
 __attribute__((swiftcall)) void GameRoutine_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void GameRoutine_10692c0(PSEUDO_X8, int32x2_t*);
 __int64 CharacterModel_106cdd0(_QWORD*);
-__n128 GameRoutine_1109640(__int64*, __n128 result);
+__n128 game_1109640(__int64*, __n128 result);
 __n128 std___1___shared_weak_count___release_weak();
 extern _QWORD GameData_1bb1d80[3];
 extern __int64 GameData_21ec7b0;
@@ -23,7 +23,7 @@ __attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_combat_10692c0(PSEUDO_X8, __int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_1109640_alt1(__int64*) __asm__("GameRoutine_1109640");
+void GameRoutine_1109640_alt1(__int64*) __asm__("game_1109640");
 
 void ActionCoBrain_Unknown6(__int64 a1)
 {
@@ -128,20 +128,20 @@ __int64 ActionCoBrain_Unknown7(__int64 a1)
   if (v3 > 119788727) {
     if (v3 <= 1131178863) {
       if (v3 != 119788728 && v3 != 501870813) {
-        return GameRoutine_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
+        return CharacterAnimator_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
       }
     }
     else if (v3 != 1131178864 && v3 != 1188437166 && v3 != 1817091785) {
-      return GameRoutine_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
+      return CharacterAnimator_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
     }
   }
   else if (v3 <= -1070254889) {
     if (v3 != -1101902990 && v3 != -1072101930) {
-      return GameRoutine_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
+      return CharacterAnimator_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
     }
   }
   else if (v3 != -1070254888 && v3 != -589947500 && v3 != -574916402) {
-    return GameRoutine_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
+    return CharacterAnimator_1079580(result, 3720050894LL, -1.0, -1.0, 1.0);
   }
   return result;
 }

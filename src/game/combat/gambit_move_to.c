@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe6470[])();
 extern __int64 (*game_combat_GambitMoveTo_vtable[])();
@@ -14,7 +14,7 @@ GambitMoveTo_Destructor_alt1(__int64 a1) __asm__("GambitMoveTo_Destructor");
 __n128 GambitMoveTo_DeletingDestructor(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-char* GameRoutine_e37f80(signed __int64*, char*, char*);
+char* GameHr_e37f80(signed __int64*, char*, char*);
 extern __int64 (*GameData_1fe64e0[])();
 extern __int64 (*game_combat_LegionStackDelay_vtable[])();
 extern __int64 (*game_combat_LegionStackMoveTo_vtable[])();
@@ -38,7 +38,7 @@ __int64 game_combat_GambitMoveTo_Run(__int64 a1)
   v3_.v3[0] = GameData_1fe6470;
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;
@@ -255,7 +255,7 @@ void game_combat_GambitMoveTo_Run_lambda0_Invoke(__int64 a1, __int64* a2,
   v30_.v30 = v16;
   v30_.v31 = v14;
   atomic_fetch_add_explicit(v13, 1u, memory_order_relaxed);
-  GameRoutine_e37f80((signed __int64*)(v17 + 136), *(char**)(v17 + 136),
+  GameHr_e37f80((signed __int64*)(v17 + 136), *(char**)(v17 + 136),
                      (char*)&v30_.v30),
       v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -305,7 +305,7 @@ void game_combat_GambitMoveTo_Run_lambda0_Invoke(__int64 a1, __int64* a2,
   v30_.v30 = v24;
   v30_.v31 = v22;
   atomic_fetch_add_explicit(v21, 1u, memory_order_relaxed);
-  GameRoutine_e37f80((signed __int64*)(v25 + 136), *(char**)(v25 + 136),
+  GameHr_e37f80((signed __int64*)(v25 + 136), *(char**)(v25 + 136),
                      (char*)&v30_.v30),
       v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));

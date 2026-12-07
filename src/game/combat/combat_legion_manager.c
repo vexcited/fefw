@@ -9,7 +9,7 @@ __int64 GameRoutine_e2ff40(__int64, __int64);
 __int64 GameRoutine_e305a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_e30760(__int64, __int64);
 __int64 GameRoutine_e4b940(_QWORD);
-__int64 GameRoutine_ea1560(_QWORD, _QWORD);
+__int64 JostleManager_ea1560(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_combat_CombatLegionManager_vtable[])();
@@ -31,23 +31,23 @@ __int64 CombatLegionManager_e2f8a0_alt1(_QWORD, _QWORD) __asm__(
     "CombatLegionManager_e2f8a0");
 __int64 CombatLegionManager_e302c0_alt1(_QWORD, _QWORD, long double) __asm__(
     "CombatLegionManager_e302c0");
-__int64 GameRoutine_17cece0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ce68a0(_QWORD);
+__int64 game_map_17cece0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_ce68a0(_QWORD);
 __int64 GameRoutine_e2c540(_QWORD);
 __int64 GameRoutine_e2ca80(_QWORD);
 __int64 GameRoutine_e2d1a0(__int64, int);
 __int64 GameRoutine_e2e6a0(_QWORD);
 __int64 GameRoutine_e3f5f0(_QWORD);
-__int64 GameRoutine_e3fad0(_QWORD);
-__int64 GameRoutine_e404c0(_QWORD);
-__int64 GameRoutine_e42180(_QWORD);
-__int64 GameRoutine_e4bbd0(_QWORD);
-__int64 GameRoutine_e4bd20(_QWORD);
-__int64 GameRoutine_e4bf40(_QWORD);
+__int64 game_combat_e3fad0(_QWORD);
+__int64 GameHr_e404c0(_QWORD);
+__int64 GameHr_e42180(_QWORD);
+__int64 GameHr_e4bbd0(_QWORD);
+__int64 LegionGambit_e4bd20(_QWORD);
+__int64 GameHr_e4bf40(_QWORD);
 __int64 GameRoutine_e58720(_QWORD);
-__int64 GameRoutine_e5ccc0(__int64);
-__int64 GameRoutine_e5ce20(__int64);
-__int64 GameRoutine_ea3620(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_e5ccc0(__int64);
+__int64 GameHr_e5ce20(__int64);
+__int64 game_ea3620(_QWORD, _QWORD, _QWORD);
 __int64 JostleManager_ea0ec0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
@@ -109,7 +109,7 @@ extern _UNKNOWN* GameData_212c190;
 extern __int128 GameData_1a83570;
 extern __int64 (*GameData_1fe3c40[])();
 extern __int64 fw_memory_g_heap_manager;
-void GameRoutine_e9f200(__int64);
+void game_e9f200(__int64);
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void __attribute__((noreturn)) GameRoutine_a78a90(_QWORD);
@@ -131,7 +131,7 @@ __int64 (***game_combat_CombatLegionManager_SetDieCamera(
 __int64
 CombatLegionManager_e2ddb0_alt1(__int64, __int64,
                                 __int64) __asm__("CombatLegionManager_e2ddb0");
-__int64 GameRoutine_e9f200_alt1(__int64 result) __asm__("GameRoutine_e9f200");
+__int64 GameRoutine_e9f200_alt1(__int64 result) __asm__("game_e9f200");
 __int64 nn_mem_StandardAllocator_Free_alt3(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 CombatLegionManager_e2e820(__int64 result, float* a2, __int64 a3,
@@ -891,7 +891,7 @@ __int64 CombatLegionManager_Destructor(__int64 a1)
       if (v19 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v19 + 8), 1u,
                                   memory_order_relaxed);
-        GameRoutine_ea1560(v18, v35);
+        JostleManager_ea1560(v18, v35);
         if (atomic_fetch_add((atomic_ullong* volatile)(v19 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v19 + 16LL))(v19);
@@ -899,7 +899,7 @@ __int64 CombatLegionManager_Destructor(__int64 a1)
         }
       }
       else {
-        GameRoutine_ea1560(GameData_22162a8, v35);
+        JostleManager_ea1560(GameData_22162a8, v35);
       }
       v16 += 2;
     } while (v16 != v17);
@@ -1042,7 +1042,7 @@ __int64 CombatLegionManager_e2bfa0(_QWORD* a1)
         v27 = *(_QWORD*)(v23 + 56);
         v28 = v26 == -1 || v27 == 0;
         if (v28 || (*(_BYTE*)(v27 + 342) & 1) == 0 ||
-            (GameRoutine_e42180(*(_QWORD*)(v23 + 104)) & 1) == 0) {
+            (GameHr_e42180(*(_QWORD*)(v23 + 104)) & 1) == 0) {
           break;
         }
         if (v21 == v22) {
@@ -1062,7 +1062,7 @@ __int64 CombatLegionManager_e2bfa0(_QWORD* a1)
         v18 = *(_QWORD*)(v14 + 56);
         v19 = v17 == -1 || v18 == 0;
         if (v19 || (*(_BYTE*)(v18 + 342) & 1) == 0 ||
-            (GameRoutine_e42180(*(_QWORD*)(v14 + 104)) & 1) == 0) {
+            (GameHr_e42180(*(_QWORD*)(v14 + 104)) & 1) == 0) {
           break;
         }
         if (v12 == v13) {
@@ -1083,7 +1083,7 @@ __int64 CombatLegionManager_e2bfa0(_QWORD* a1)
       v9 = *(_QWORD*)(v5 + 56);
       v10 = v8 == -1 || v9 == 0;
       if (v10 || (*(_BYTE*)(v9 + 342) & 1) == 0 ||
-          (GameRoutine_e42180(*(_QWORD*)(v5 + 104)) & 1) == 0) {
+          (GameHr_e42180(*(_QWORD*)(v5 + 104)) & 1) == 0) {
         break;
       }
       if (v3 == v4) {
@@ -1147,7 +1147,7 @@ __int64 CombatLegionManager_e2c0e0(__int64 result)
           else {
             v6 = 0;
           }
-          result = GameRoutine_17cece0(*(_QWORD*)(GameData_21ed090 + v5), v3,
+          result = game_map_17cece0(*(_QWORD*)(GameData_21ed090 + v5), v3,
                                        v6, 1, 0);
         }
       }
@@ -1170,31 +1170,31 @@ __int64 CombatLegionManager_e2c0e0(__int64 result)
           *(_BYTE*)(v10 + 112) = 1;
           v10 = *(_QWORD*)(v9 + 128);
         }
-        GameRoutine_ce68a0(v10);
+        GameHr_ce68a0(v10);
       }
-      GameRoutine_e4bbd0(v9);
-      GameRoutine_e4bd20(v9);
+      GameHr_e4bbd0(v9);
+      LegionGambit_e4bd20(v9);
       if (*(_QWORD*)(v9 + 112) != 0) {
-        GameRoutine_e5ce20(*(_QWORD*)(v9 + 112));
+        GameHr_e5ce20(*(_QWORD*)(v9 + 112));
       }
       JostleManager_ea0ec0(GameData_22162a8);
       result = GameRoutine_e2e6a0(v1);
       v11 = *(_QWORD*)(v1 + 16);
       v12 = *(__int64**)(v11 + 88);
       for (i = *(__int64**)(v11 + 96); v12 != i;
-           result = GameRoutine_e3fad0(v14)) {
+           result = game_combat_e3fad0(v14)) {
         v14 = *v12++;
       }
       v15 = *(_QWORD*)(v1 + 24);
       v16 = *(__int64**)(v15 + 88);
       for (j = *(__int64**)(v15 + 96); v16 != j;
-           result = GameRoutine_e3fad0(v18)) {
+           result = game_combat_e3fad0(v18)) {
         v18 = *v16++;
       }
       v19 = *(_QWORD*)(v1 + 32);
       v20 = *(__int64**)(v19 + 88);
       for (k = *(__int64**)(v19 + 96); v20 != k;
-           result = GameRoutine_e3fad0(v22)) {
+           result = game_combat_e3fad0(v22)) {
         v22 = *v20++;
       }
     }
@@ -1831,7 +1831,7 @@ __int64 CombatLegionManager_e2cca0()
             result = *(_QWORD*)(*(_QWORD*)(v0 + 40) + 112LL);
             if (result != 0) {
               result =
-                  GameRoutine_e5ccc0((*(_QWORD*)(*(_QWORD*)(v0 + 40) + 112LL)));
+                  GameHr_e5ccc0((*(_QWORD*)(*(_QWORD*)(v0 + 40) + 112LL)));
             }
           }
           v4 = *(_QWORD*)(v0 + 16);
@@ -1927,7 +1927,7 @@ __int64 CombatLegionManager_e2ce80(__int64 result)
     result = CombatLegionManager_e2cfa0_alt1(v1, v1[4]);
   }
   if ((v2 & 0x10000) != 0) {
-    result = GameRoutine_e4bf40(v1[5]);
+    result = GameHr_e4bf40(v1[5]);
     v5 = v1[2];
     v6 = *(__int64**)(v5 + 88);
     for (i = *(__int64**)(v5 + 96); v6 != i; result = GameRoutine_e3f5f0(v8)) {
@@ -2030,7 +2030,7 @@ __int64 CombatLegionManager_e2cfa0(__int64 result, __int64 a2)
       *(_DWORD*)(a2 + 120) = (_DWORD)v6;
       v16 = *(__int64**)(a2 + 88);
       for (i = *(__int64**)(a2 + 96); v16 != i;
-           result = GameRoutine_e404c0(v18)) {
+           result = GameHr_e404c0(v18)) {
         v18 = *v16++;
       }
     }
@@ -5260,13 +5260,13 @@ __int64 game_combat_CombatLegionManager_SetDieCamera_lambda0_Invoke(__int64 a1,
   v2 = *(_QWORD*)(*(_QWORD*)a2 + 136LL);
   v3 = *(_QWORD*)(*(_QWORD*)a2 + 144LL);
   if (v3 == 0) {
-    return GameRoutine_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0,
+    return game_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0,
                               64);
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
                             memory_order_relaxed);
   result =
-      GameRoutine_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0, 64);
+      game_ea3620(*(_QWORD*)(v2 + 40), (*(_BYTE*)(a1 + 8) & 1) == 0, 64);
   if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);

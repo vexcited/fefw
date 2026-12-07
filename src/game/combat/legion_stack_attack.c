@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_e35470(_QWORD);
-__int64 GameRoutine_e42820(_QWORD);
+__int64 GameHr_e42820(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_combat_LegionStackAttack_vtable[])();
@@ -20,13 +20,13 @@ __int64 Signal_d30dc0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LegionStackAttack_e35470_alt1(__int64 result) __asm__(
     "LegionStackAttack_e35470");
 __int64 CharacterAnimator_107a7e0(__int64);
-__int64 GameRoutine_e3f8b0(_QWORD);
-__int64 GameRoutine_e41bc0(_QWORD);
+__int64 game_combat_e3f8b0(_QWORD);
+__int64 GameHr_e41bc0(_QWORD);
 __int64 game_combat_LegionStackAttack_OnEnter_lambda2_Invoke(__int64 result,
                                                              __int64 a2);
 _QWORD* GameRoutine_e34780(__int64*, _QWORD*);
-_WORD* GameRoutine_6d7b80(__int64);
-__int64 GameRoutine_10a09d0(__int64);
+_WORD* GameHr_6d7b80(__int64);
+__int64 GameHr_10a09d0(__int64);
 __int64 Signal_d30a60(__int64**, const char*, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_combat_e414c0(__int64, float*);
@@ -53,7 +53,7 @@ _QWORD* Signal_d30dc0_alt1(__int64, const char*, __int64,
 void LegionStackAttack_Destructor(__int64 a1);
 void LegionStackAttack_DeletingDestructor(__int64 a1);
 void LegionStackAttack_e35470(__int64* a1);
-void GameRoutine_e5d3b0(__int64, __int64, int8x16_t*, __int64);
+void game_e5d3b0(__int64, __int64, int8x16_t*, __int64);
 void game_edea70(__int64, float, float);
 void game_combat_LegionStackAttack_OnEnter_lambda3_Invoke(__int64 a1);
 
@@ -294,8 +294,8 @@ LABEL_24:
       v31 = 1;
     }
     LODWORD(v95_.v95) = v31;
-    if (v30 != 0 && (*GameRoutine_6d7b80(v30) & 0xFFF) != 0) {
-      v32 = GameRoutine_6d7b80(v30),
+    if (v30 != 0 && (*GameHr_6d7b80(v30) & 0xFFF) != 0) {
+      v32 = GameHr_6d7b80(v30),
       v43 = COERCE_AS(__typeof__(v43),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v44 = COERCE_AS(__typeof__(v44),
@@ -310,7 +310,7 @@ LABEL_24:
       }
       v95_.v101 = v33;
     }
-    v26 = (_QWORD*)GameRoutine_10a09d0((__int64)&v95_.v95),
+    v26 = (_QWORD*)GameHr_10a09d0((__int64)&v95_.v95),
     v43 = COERCE_AS(__typeof__(v43),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
@@ -691,7 +691,7 @@ __int64 LegionStackAttack_Unknown5(__int64 a1)
 {
   char v2;
 
-  if ((GameRoutine_e42820(*(_QWORD*)(*(_QWORD*)(a1 + 40) + 104LL)) & 1) != 0) {
+  if ((GameHr_e42820(*(_QWORD*)(*(_QWORD*)(a1 + 40) + 104LL)) & 1) != 0) {
     v2 = *(_BYTE*)(*(_QWORD*)(a1 + 216) + 41LL);
   }
   else {
@@ -873,7 +873,7 @@ __int64 game_combat_LegionStackAttack_OnEnter_lambda2_Invoke(__int64 result,
       v13 = 0.0f;
     }
     v15 = *(float*)(*(_QWORD*)a2 + 32LL);
-    result = GameRoutine_e41bc0(v3[13]);
+    result = GameHr_e41bc0(v3[13]);
     if (result != 0) {
       v16 = fabsf(v15);
       v17 = v16 * v13;
@@ -894,7 +894,7 @@ __int64 game_combat_LegionStackAttack_OnEnter_lambda2_Invoke(__int64 result,
         *(_QWORD*)(v22 + 40) = 0;
         *(_QWORD*)(v22 + 80) = 0;
         *(_QWORD*)(v22 + 88) = 0;
-        return GameRoutine_e3f8b0(v25);
+        return game_combat_e3f8b0(v25);
       }
       else {
         v23 = *(float*)(v22 + 16);
@@ -940,7 +940,7 @@ void game_combat_LegionStackAttack_OnEnter_lambda3_Invoke(__int64 a1)
     strcpy(v11, " Stratagem_Shot_A");
     v9_.v9[0] = 24;
     strcpy(&v9_.v9[1], "Loc_R_Weapon");
-    GameRoutine_e5d3b0(v7, v6, (int8x16_t*)v11, (__int64)v9_.v9);
+    game_e5d3b0(v7, v6, (int8x16_t*)v11, (__int64)v9_.v9);
     if ((v9_.v9[0] & 1) != 0 && v9_.v10 != 0) {
       v8 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

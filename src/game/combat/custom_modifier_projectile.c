@@ -8,11 +8,11 @@ __int128* Vector_650e70();
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_2235e30;
-float GameRoutine_110d5c0(__int64, float32x4_t*);
+float game_110d5c0(__int64, float32x4_t*);
 float CustomModifier_Projectile_Unknown4(__int64 a1, long double a2);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64 GameRoutine_10bfee0(__int64, __int64, char);
+__int64 GameHr_10bfee0(__int64, __int64, char);
 bool game_10bfbf0(float32x4_t*);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -25,7 +25,7 @@ extern __int128 GameData_1a83610;
 extern __int128 GameData_21a6160;
 extern __int128 GameData_21a6180;
 extern __int64* GameData_212d448[9];
-float GameRoutine_1a0a6a0(float, float);
+float fmodf_plt(float, float);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 float game_combat_110daa0(__int64 a1, int8x16_t* a2, __int64 a3,
@@ -203,7 +203,7 @@ float CustomModifier_Projectile_Unknown4(__int64 a1, long double a2)
                     *((_QWORD*)&v36 + 1) = *((unsigned int*)v35 + 2);
                     *(_OWORD*)(a1 + 80) = v36;
                     *(_DWORD*)(a1 + 96) = LANES128(v2[5]).n128_u32[0];
-                    GameRoutine_110d5c0(a1 + 48, (float32x4_t*)(a1 + 64));
+                    game_110d5c0(a1 + 48, (float32x4_t*)(a1 + 64));
                     v37 = *(float32x4_t*)(a1 + 48);
                     v38 = vsubq_f32(v37, v22[28]);
                     v39 = vmulq_f32(v38, v38);
@@ -512,7 +512,7 @@ float game_combat_110daa0(__int64 a1, int8x16_t* a2, __int64 a3,
           BYTE1(v58_.v68) = 1;
         }
         v46 = v9;
-        GameRoutine_10bfee0((__int64)&v58_.v58, a1, 0);
+        GameHr_10bfee0((__int64)&v58_.v58, a1, 0);
         HIBYTE(v58_.v68) = 1;
         if (game_10bfbf0(&v58_.v58)) {
           v57 = COERCE_AS(float32x4_t, v58_.v62);
@@ -593,7 +593,7 @@ float game_combat_110daa0(__int64 a1, int8x16_t* a2, __int64 a3,
         LANES128(v30).n128_f32[2] = vmuls_lane_f32(v23, v25, 2) -
                                     (float)(v22 * LANES128(v25).n128_f32[0]);
         v52 = v30;
-        v10 = GameRoutine_1a0a6a0(v10 + 0x1.3332200000000p+1f,
+        v10 = fmodf_plt(v10 + 0x1.3332200000000p+1f,
                                   0x1.921fb60000000p+2f);
         ++v21;
         v9 = vaddq_f32(v49, v52);
