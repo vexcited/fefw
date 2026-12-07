@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
-__int64 GameRoutine_1a0b960(_QWORD, _QWORD);
-__int64 GameRoutine_5fa0(unsigned int*, unsigned __int64);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
+__int64 _ZnamRKSt9nothrow_t_plt(_QWORD, _QWORD);
+__int64 timeline_5fa0(unsigned int*, unsigned __int64);
 __int64 Value_2870(__int64 result);
 __int64 Value_2ad0(__int64*, __int64, __int64);
 __int64 Value_33e0(__int64, __int64);
@@ -1003,7 +1003,7 @@ int* timeline_2de0(__int64 a1, unsigned __int64 a2)
               else if (v3 <= v2) {
               LABEL_10:
                 v9 = (_DWORD*)a1;
-                if ((GameRoutine_5fa0((unsigned int*)(a1 + 16), 0) & 1) != 0) {
+                if ((timeline_5fa0((unsigned int*)(a1 + 16), 0) & 1) != 0) {
                   v10 = v9[4];
                   LODWORD(v2) = v9[5];
                   a1 = (__int64)v9;
@@ -1058,7 +1058,7 @@ int* timeline_2de0(__int64 a1, unsigned __int64 a2)
         else if (v3 <= v2) {
         LABEL_34:
           v9 = (_DWORD*)a1;
-          if ((GameRoutine_5fa0((unsigned int*)(a1 + 16), 0) & 1) != 0) {
+          if ((timeline_5fa0((unsigned int*)(a1 + 16), 0) & 1) != 0) {
             v24 = v9[4];
             LODWORD(v2) = v9[5];
             a1 = (__int64)v9;
@@ -1195,7 +1195,7 @@ int* timeline_2de0(__int64 a1, unsigned __int64 a2)
       else if (v3 <= v2) {
       LABEL_21:
         v9 = (_DWORD*)a1;
-        if ((GameRoutine_5fa0((unsigned int*)(a1 + 16), 0) & 1) == 0) {
+        if ((timeline_5fa0((unsigned int*)(a1 + 16), 0) & 1) == 0) {
           goto LABEL_45;
         }
         v19 = v9[4];
@@ -1302,10 +1302,10 @@ __int64 timeline_7910(__int64 a1, int8x16_t* a2)
   else {
     v5 = LANES128(a2[1]).n128_i64[0];
   }
-  v6 = GameRoutine_1a0b960(v5, GameData_212c060);
+  v6 = _ZnamRKSt9nothrow_t_plt(v5, GameData_212c060);
   if (v6 != 0) {
     v7 = (void*)v6;
-    v8 = GameRoutine_1a09d20(176, GameData_212c060);
+    v8 = _ZnwmRKSt9nothrow_t_plt(176, GameData_212c060);
     if (v8 != 0) {
       v9 = (int8x16_t*)v8;
       *(_QWORD*)(v8 + 64) = 0;
@@ -1341,7 +1341,7 @@ __int64 timeline_7910(__int64 a1, int8x16_t* a2)
         v13 = 8 * v12;
       }
       v19 = v10;
-      v14 = (_QWORD*)GameRoutine_1a0b960(v13, GameData_212c060);
+      v14 = (_QWORD*)_ZnamRKSt9nothrow_t_plt(v13, GameData_212c060);
       if (v14 != nullptr) {
         *(_QWORD*)(a1 + 24) = v7;
         *(_QWORD*)(a1 + 32) = 0;

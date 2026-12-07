@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_651190(__int64);
-__int64 GameRoutine_b940(unsigned int**);
+__int64 timeline_b940(unsigned int**);
 unsigned __int128
-GameRoutine_b940_pair(unsigned int**) __asm__("GameRoutine_b940");
-__int64 GameRoutine_ca80(__int64, __int64, __int64, ...);
+GameRoutine_b940_pair(unsigned int**) __asm__("timeline_b940");
+__int64 GameHr_ca80(__int64, __int64, __int64, ...);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
 extern unsigned int GameData_1b37d88[29];
@@ -722,7 +722,7 @@ __attribute__((swiftcall)) void timeline_c3e0(PSEUDO_X8 x8_, _BYTE* a1,
       }
       *v38++ = 47;
       if ((*(_BYTE*)*v41 & 0x7F) == 7) {
-        GameRoutine_ca80((__int64)&v60, (__int64)v61, (__int64)"%u",
+        GameHr_ca80((__int64)&v60, (__int64)v61, (__int64)"%u",
                          *((_DWORD*)v41 + 2));
         if (&v38[v60] > v35) {
           *(_QWORD*)(v6 + 8) = 0;

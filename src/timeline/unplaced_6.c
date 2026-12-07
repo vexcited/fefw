@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ce90(unsigned int**);
+__int64 timeline_ce90(unsigned int**);
 unsigned __int128
-GameRoutine_ce90_pair(unsigned int**) __asm__("GameRoutine_ce90");
+GameRoutine_ce90_pair(unsigned int**) __asm__("timeline_ce90");
 extern unsigned int GameData_1b37d88[29];
 void __attribute__((noreturn)) GameHr_4c20(__int64);
 void __attribute__((noreturn)) timeline_4c1c(__int64 a1);

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
-__int64 GameRoutine_5fa0(_QWORD, _QWORD);
-__int64 GameRoutine_6a0(unsigned __int64*, __int64, unsigned __int64);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
+__int64 timeline_5fa0(_QWORD, _QWORD);
+__int64 wld_6a0(unsigned __int64*, __int64, unsigned __int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212c060;
@@ -220,7 +220,7 @@ __int64 Value_10e0(unsigned __int64* a1, unsigned __int64* a2, __int64 a3,
 
   v9 = a2;
   if (a7 == 0) {
-    return GameRoutine_6a0(a2, a5, a6);
+    return wld_6a0(a2, a5, a6);
   }
   if (a7 == 1) {
     v12 = 0;
@@ -229,7 +229,7 @@ __int64 Value_10e0(unsigned __int64* a1, unsigned __int64* a2, __int64 a3,
       while (1) {
       LABEL_5:
         v14 = a5 + v12;
-        v15 = GameRoutine_6a0(&v38, a5 + v12, a6 - v12);
+        v15 = wld_6a0(&v38, a5 + v12, a6 - v12);
         v16 = v38;
         v17 = v15;
         v18 = v38 + v13;
@@ -302,7 +302,7 @@ __int64 Value_10e0(unsigned __int64* a1, unsigned __int64* a2, __int64 a3,
     return 34;
   }
   v23 = a1;
-  v24 = GameRoutine_6a0(&v38, a5, a6);
+  v24 = wld_6a0(&v38, a5, a6);
   v18 = v38;
   v25 = v24;
   if (a3 != 0) {
@@ -353,7 +353,7 @@ __int64 Value_10e0(unsigned __int64* a1, unsigned __int64* a2, __int64 a3,
         }
       }
       v14 = a5 + v12;
-      v26 = GameRoutine_6a0(&v38, a5 + v12, a6 - v12);
+      v26 = wld_6a0(&v38, a5 + v12, a6 - v12);
       v18 = v38;
       v25 = v26;
       if (v38 + v13 > a4) {
@@ -368,7 +368,7 @@ __int64 Value_10e0(unsigned __int64* a1, unsigned __int64* a2, __int64 a3,
     if (v24 != 0) {
       while (v12 >= a6) {
       LABEL_36:
-        v28 = GameRoutine_6a0(&v38, a5 + v12, a6 - v12);
+        v28 = wld_6a0(&v38, a5 + v12, a6 - v12);
         v12 += v38;
         v18 += v38;
         if (v28 == 0) {
@@ -821,7 +821,7 @@ __int64 Value_3a70(__int64* a1, _BYTE* a2)
   if (*a1 != 0) {
     return 114;
   }
-  v5 = GameRoutine_1a09d20(152, GameData_212c060);
+  v5 = _ZnwmRKSt9nothrow_t_plt(152, GameData_212c060);
   if (v5 != 0) {
     v6 = (unsigned __int8)a2[2];
     *(_QWORD*)(v5 + 144) = 0;
@@ -924,7 +924,7 @@ __int64 Value_3b80(_QWORD* a1, __int64 a2)
   }
   v11 = a1;
   v12 = a2;
-  if ((GameRoutine_5fa0(v2 + 16, 0) & 1) != 0) {
+  if ((timeline_5fa0(v2 + 16, 0) & 1) != 0) {
     v13 = *(_DWORD*)(v2 + 16);
     LODWORD(v4) = *(_DWORD*)(v2 + 20);
     a2 = v12;

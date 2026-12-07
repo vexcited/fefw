@@ -3,19 +3,19 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void
-GameRoutine_b760(PSEUDO_X8, unsigned __int8** result, unsigned int*);
+timeline_b760(PSEUDO_X8, unsigned __int8** result, unsigned int*);
 
 __attribute__((swiftcall)) void
-GameRoutine_b830(PSEUDO_X8, unsigned __int8** result, unsigned int*);
+timeline_b830(PSEUDO_X8, unsigned __int8** result, unsigned int*);
 
 __attribute__((swiftcall)) void
-GameRoutine_db10(PSEUDO_X8, unsigned __int8** result, unsigned int*);
+timeline_db10(PSEUDO_X8, unsigned __int8** result, unsigned int*);
 
 __int64 GameHr_4c20();
 
-__int64 GameRoutine_1a0b960(unsigned __int64, __int64);
+__int64 _ZnamRKSt9nothrow_t_plt(unsigned __int64, __int64);
 
-__int64 GameRoutine_b290(__int64*, __int64);
+__int64 GameHr_b290(__int64*, __int64);
 
 __int64 Value_10e0(unsigned __int64*, unsigned __int64*, __int64,
                    unsigned __int64, __int64, unsigned __int64, int);
@@ -33,9 +33,9 @@ extern __int64 GameData_212c060;
 
 extern unsigned __int8 GameData_1aff518[256];
 
-unsigned __int64 GameRoutine_b600(unsigned __int8**);
+unsigned __int64 timeline_b600(unsigned __int8**);
 
-unsigned __int64 GameRoutine_b6b0(unsigned __int8**);
+unsigned __int64 timeline_b6b0(unsigned __int8**);
 
 unsigned __int64 Value_2640(_QWORD*, __int64, unsigned __int64);
 
@@ -365,7 +365,7 @@ LABEL_32:
   v26 = a2;
   v27 = (_QWORD*)a1;
   v28 = a3;
-  v29 = GameRoutine_1a0b960(*(_QWORD*)(a1 + 48), GameData_212c060);
+  v29 = _ZnamRKSt9nothrow_t_plt(*(_QWORD*)(a1 + 48), GameData_212c060);
   if (v29 == 0) {
     result = 0xFFFFFFFFLL;
     *v26 = 14;
@@ -618,7 +618,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
           if ((unsigned int)Value_b440(v3) != 0) {
             goto LABEL_148;
           }
-          v87 = GameRoutine_b6b0(v8);
+          v87 = timeline_b6b0(v8);
           if ((_DWORD)v87 == 0) {
             v9 = HIDWORD(v87);
             if (*(_QWORD*)(a1 + 40) >= (unsigned __int64)HIDWORD(v87)) {
@@ -672,7 +672,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
         if ((unsigned int)Value_b440(v3) != 0) {
           goto LABEL_148;
         }
-        v87 = GameRoutine_b600(v8);
+        v87 = timeline_b600(v8);
         if ((_DWORD)v87 != 0) {
           goto LABEL_260;
         }
@@ -740,7 +740,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
             if (v66 > v100) {
               if (*(_DWORD*)(a1 + 72) == 2) {
                 v67 =
-                    GameRoutine_1a0b960(*(_QWORD*)(a1 + 48), GameData_212c060);
+                    _ZnamRKSt9nothrow_t_plt(*(_QWORD*)(a1 + 48), GameData_212c060);
                 if (v67 != 0) {
                   v68 = v67;
                   v69 = Value_b320((_QWORD**)v3, v67, v66, v94_.v95, v94_.v96,
@@ -801,7 +801,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
             }
             v70 = v100 - v94_.v96;
             if (v100 <= v94_.v96 ||
-                (v44 = GameRoutine_b290((__int64*)*v3, v100 - v94_.v96)) ==
+                (v44 = GameHr_b290((__int64*)*v3, v100 - v94_.v96)) ==
                     v70) {
               **(_BYTE**)(a3 + 8) = 0;
               *(_QWORD*)(a3 + 16) = 0;
@@ -819,7 +819,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
       if ((unsigned int)Value_b440(v3) != 0) {
         goto LABEL_148;
       }
-      GameRoutine_db10((void*)((__int64)&v94_.v94), v8, &v100);
+      timeline_db10((void*)((__int64)&v94_.v94), v8, &v100);
       v84 = v94_.v94;
       if ((_DWORD)v94_.v94 == 0) {
         goto LABEL_136;
@@ -874,7 +874,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
       if ((unsigned int)Value_b440(v3) != 0) {
         goto LABEL_148;
       }
-      GameRoutine_b760((void*)((__int64)&v94_.v94), v8, (unsigned int*)&v99);
+      timeline_b760((void*)((__int64)&v94_.v94), v8, (unsigned int*)&v99);
       v84 = v94_.v94;
       if ((_DWORD)v94_.v94 != 0) {
         goto LABEL_240;
@@ -914,7 +914,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
     LABEL_54:
       if ((unsigned int)v40 < (unsigned int)v41) {
         v43 = v41 - v40;
-        v44 = GameRoutine_b290((__int64*)*v3, v43);
+        v44 = GameHr_b290((__int64*)*v3, v43);
         if (v44 != v43) {
           goto LABEL_145;
         }
@@ -1001,7 +1001,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
     if ((unsigned int)Value_b440(v3) != 0) {
       goto LABEL_199;
     }
-    GameRoutine_b830((void*)((__int64)&v94_.v94), v8, (unsigned int*)&v99);
+    timeline_b830((void*)((__int64)&v94_.v94), v8, (unsigned int*)&v99);
     if ((_DWORD)v94_.v94 != 0) {
       if ((_DWORD)v94_.v94 != 61) {
         goto LABEL_199;

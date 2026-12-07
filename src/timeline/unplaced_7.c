@@ -5,7 +5,7 @@
 __int64 GameRoutine_651190(__int64);
 extern unsigned int GameData_1b37d88[29];
 void GameRoutine_651250(__int64);
-void GameRoutine_6b55a0(__int64, unsigned __int8);
+void GameHr_6b55a0(__int64, unsigned __int8);
 // The chunk of a map iterator, 0 for the entries kept inline, and the entry
 // it stands on in x1.
 unsigned __int128 timeline_b940(unsigned int** a1);
@@ -98,7 +98,7 @@ __int64 timeline_bc80(__int64* a1, unsigned int* a2, unsigned __int64 a3)
         LABEL_13:
           v17 = *v9;
           if ((unsigned int)(v17 - 6) <= 4) {
-            GameRoutine_6b55a0((__int64)v9, v17);
+            GameHr_6b55a0((__int64)v9, v17);
           }
           *(_OWORD*)v9 = *(_OWORD*)v15;
           *v15 = 0;
@@ -107,7 +107,7 @@ __int64 timeline_bc80(__int64* a1, unsigned int* a2, unsigned __int64 a3)
           v20 = v9 + 16;
           v19 = v21;
           if ((unsigned int)(v21 - 6) <= 4) {
-            GameRoutine_6b55a0((__int64)v20, v19);
+            GameHr_6b55a0((__int64)v20, v19);
           }
           *v20 = *v18;
           *(_BYTE*)v18 = 0;
@@ -171,12 +171,12 @@ LABEL_21:
       LABEL_27:
         v30 = *v26;
         if ((unsigned int)(v30 - 6) <= 4) {
-          GameRoutine_6b55a0((__int64)v26, v30);
+          GameHr_6b55a0((__int64)v26, v30);
         }
         return 0;
       }
     }
-    GameRoutine_6b55a0(v27, v28);
+    GameHr_6b55a0(v27, v28);
     goto LABEL_27;
   }
   return 0;
