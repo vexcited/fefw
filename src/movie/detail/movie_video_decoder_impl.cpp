@@ -21,6 +21,13 @@ void Finalize();
 
 }
 
+namespace nn::codec {
+
+gs::NativeImageHandle GetDecoderImagePoolNativeImageHandle(
+  const VideoDecoderImagePoolType* pool, uint32_t index);
+
+}
+
 namespace nn::gs {
 
 bool TryWaitNativeSync(const NativeSyncHandle& sync);
@@ -42,6 +49,9 @@ nn::codec::ImageTilingMode MovieVideoCodecModeToNnCodecImageTilingMode(
   VideoCodecMode mode);
 int GetVideoMinCompressionRatio(nn::movie::MediaMimeType mimeType,
   int level);
+MovieResult ConvertNnMovieToMovieResult(nn::Result result);
+size_t CalculateDecoderMemorySize(uint32_t width, uint32_t height,
+  int memoryType, int codecType);
 
 namespace {
 
@@ -54,6 +64,20 @@ constexpr size_t InputBufferSizeMax = 0xbdd800;
 // The first part of the decoder memory is the stack of the event thread.
 constexpr size_t EventThreadStackSize = 0x4000;
 constexpr MovieResult ResultInvalidParameter = static_cast<MovieResult>(9);
+// What an acquire returns with no decoded frame, by whether the last read
+// of the frame properties failed.
+constexpr MovieResult ResultNoDecodedFrame = static_cast<MovieResult>(123);
+constexpr MovieResult ResultDecodeFailed = static_cast<MovieResult>(124);
+// The frame keeps its pixels in a buffer of the caller.
+constexpr auto PixelStorageType_Buffer = static_cast<PixelStorageType>(1);
+constexpr auto Format_Rgba =
+  static_cast<nn::codec::VideoDecoderOutputFormat>(2);
+constexpr auto Format_Nv12 =
+  static_cast<nn::codec::VideoDecoderOutputFormat>(3);
+// The decoder memory is a whole number of pages, the part the codec takes
+// a whole number of 64 KiB.
+constexpr size_t MemoryAlignment = 0x1000;
+constexpr size_t CodecMemoryAlignment = 0x10000;
 // Flag 8 marks the end of the stream, as does an empty buffer.
 constexpr int BufferFlags_EndOfStream = 8;
 
@@ -77,6 +101,34 @@ inline void Unlink(VideoDecoderImpl::ListNode* node) {
   next->prev = node->prev;
   last->next = node;
   node->prev = last;
+}
+
+// Links a node that is out of any list before the position.
+inline void LinkBefore(VideoDecoderImpl::ListNode* position,
+  VideoDecoderImpl::ListNode* node) {
+  VideoDecoderImpl::ListNode* last = node->prev;
+  node->prev = position->prev;
+  last->next = position;
+  position->prev->next = node;
+  position->prev = last;
+}
+
+// Takes the lowest clear bit of the bitmap.
+inline bool TryAllocateBit(size_t* pOutIndex, std::atomic<uint64_t>* bitmap,
+  size_t count) {
+  for (size_t i = 0; i < count; i++) {
+    uint64_t bits = bitmap[i].load(std::memory_order_relaxed);
+    while (bits != ~uint64_t(0)) {
+      size_t bit = __builtin_ctzll(~bits);
+      if (bitmap[i].compare_exchange_strong(bits, bits | uint64_t(1) << bit,
+        std::memory_order_acquire)) {
+        *pOutIndex = bit | i << 6;
+        return true;
+      }
+    }
+  }
+
+  return false;
 }
 
 }
@@ -292,6 +344,39 @@ MovieResult VideoDecoderImpl::GetVideoFrameRequirements(
   return MovieResult_Success;
 }
 
+// Every frame goes back to the decoder, those it finished, those waiting
+// to be acquired and those the caller still holds.
+MovieResult VideoDecoderImpl::Flush() {
+  FlushDecoder(&m_Decoder);
+  m_EventManager.Pause();
+  m_Mutex.Lock();
+  Frame* frame = nullptr;
+  while (TryPopDecodingFrame(&frame)) {
+    ResubmitFrame(frame);
+  }
+
+  while (m_DecodedFrames.count != 0) {
+    frame = m_DecodedFrames.Pop();
+    ResubmitFrame(frame);
+  }
+
+  while (m_AcquiredFrames.next != &m_AcquiredFrames) {
+    AcquiredFrame* acquired =
+      reinterpret_cast<AcquiredFrame*>(m_AcquiredFrames.next);
+    size_t index = acquired->index;
+    frame = acquired->frame;
+    Unlink(&acquired->link);
+    m_AcquiredBitmap[index / 64].fetch_and(~(uint64_t(1) << (index % 64)),
+      std::memory_order_release);
+    ResubmitFrame(frame);
+  }
+
+  nn::os::ClearSystemEvent(&m_OutputReadyEvent);
+  m_Mutex.Unlock();
+  m_EventManager.Resume();
+  return MovieResult_Success;
+}
+
 MovieResult VideoDecoderImpl::DecodeAsync(const nn::movie::Buffer* buffer) {
   m_Mutex.Lock();
   nn::os::ClearSystemEvent(m_pInputReadyEvent);
@@ -318,6 +403,131 @@ MovieResult VideoDecoderImpl::DecodeAsync(const nn::movie::Buffer* buffer) {
   return result;
 }
 
+// Each frame of the caller is copied into a frame of the decoder, which
+// gets one image pool over the next free memory and goes to the decoder.
+MovieResult VideoDecoderImpl::RegisterVideoFrame(VideoFrame** frames,
+  int count) {
+  m_EventManager.Pause();
+  m_Mutex.Lock();
+  for (int i = 0; i < count; i++) {
+    Memory memory = m_FreeMemory.Pop();
+    VideoFrame* source = frames[i];
+    size_t index = m_FrameCount++;
+    Frame* frame = &m_Frames[index];
+    Frame fresh = {};
+    fresh.index = static_cast<uint32_t>(index);
+    *frame = fresh;
+    frame->frame = *source;
+    frame->buffer.Initialize(memory.address, memory.size, m_Width, m_Height,
+      m_OutputFormat, m_TilingMode);
+    RegisterDecoderBuffer(&m_Decoder, frame->index, frame->buffer.GetPool(),
+      0);
+    uint32_t outputIndex = 0;
+    nn::gs::NativeSyncHandle sync = {};
+    AcquireDecoderOutputBuffer(&outputIndex, &sync, &m_Decoder);
+    SetVideoFramePostSyncHandle(&frame->frame, sync);
+    bool wasEmpty = m_DecodingFrames.count == 0;
+    m_DecodingFrames.Push(frame);
+    if (wasEmpty) {
+      m_EventManager.SetFence(GetVideoFramePostSyncHandle(&frame->frame));
+    }
+  }
+
+  m_Mutex.Unlock();
+  m_EventManager.Resume();
+  return MovieResult_Success;
+}
+
+MovieResult VideoDecoderImpl::AcquireVideoFrame(VideoFrame** pOutFrame,
+  int* pOutCount) {
+  m_Mutex.Lock();
+  if (m_DecodedFrames.count == 0) {
+    MovieResult result = m_LastResult.IsFailure()
+      ? ResultDecodeFailed : ResultNoDecodedFrame;
+    m_Mutex.Unlock();
+    return result;
+  }
+
+  Frame* frame = m_DecodedFrames.Pop();
+  uint16_t width = 0;
+  uint16_t height = 0;
+  uint16_t stride = 0;
+  uint16_t alignedHeight = 0;
+  nn::TimeSpan timeStamp = {};
+  bool isEndOfStream = false;
+  m_LastResult = GetDecoderOutputBufferProperties(&width, &height, &stride,
+    &alignedHeight, &timeStamp, &isEndOfStream, &m_Decoder, frame->index);
+  if (m_LastResult.IsFailure()) {
+    MovieResult result = ConvertNnMovieToMovieResult(m_LastResult);
+    m_Mutex.Unlock();
+    return result;
+  }
+
+  VideoFrame* video = &frame->frame;
+  PixelStorageType storage = PixelStorageType_None;
+  NN_ABORT_UNLESS(video->GetPixelStorageType(&storage) ==
+    MovieResult_Success);
+  if (storage == PixelStorageType_Buffer) {
+    void* data = nullptr;
+    size_t size = 0;
+    NN_ABORT_UNLESS(video->GetBuffer(&data, &size) == MovieResult_Success);
+    frame->buffer.ReadBuffer(data);
+    NN_ABORT_UNLESS(video->SetTimeStamp(timeStamp) == MovieResult_Success);
+    NN_ABORT_UNLESS(video->SetEndOfStreamState(isEndOfStream) ==
+      MovieResult_Success);
+    if (m_OutputFormat == Format_Rgba) {
+      NN_ABORT_UNLESS(video->SetPixelPlaneData(data,
+        static_cast<int64_t>(m_Width * m_Height) * 4, PixelPlane_Y) ==
+        MovieResult_Success);
+    }
+    else if (m_OutputFormat == Format_Nv12) {
+      int64_t lumaSize = static_cast<int64_t>(m_Width) * m_Height;
+      NN_ABORT_UNLESS(video->SetPixelPlaneData(data, lumaSize,
+        PixelPlane_Y) == MovieResult_Success);
+      NN_ABORT_UNLESS(video->SetPixelPlaneData(
+        static_cast<uint8_t*>(data) + lumaSize,
+        static_cast<int32_t>(lumaSize) / 2, PixelPlane_U) ==
+        MovieResult_Success);
+    }
+    else {
+      nn::diag::detail::AbortImpl();
+    }
+  }
+  else if (storage == PixelStorageType_NativeImage) {
+    nn::gs::NativeImageHandle handle =
+      nn::codec::GetDecoderImagePoolNativeImageHandle(
+        frame->buffer.GetPool(), 0);
+    NN_ABORT_UNLESS(video->SetTimeStamp(timeStamp) == MovieResult_Success);
+    NN_ABORT_UNLESS(video->SetEndOfStreamState(isEndOfStream) ==
+      MovieResult_Success);
+    NN_ABORT_UNLESS(video->SetNativeImageHandle(handle) ==
+      MovieResult_Success);
+  }
+  else {
+    nn::diag::detail::AbortImpl();
+  }
+
+  size_t index = 0;
+  NN_ABORT_UNLESS(TryAllocateBit(&index, m_AcquiredBitmap,
+    m_AcquiredBitmapCount));
+  NN_ABORT_UNLESS(index < FrameCountMax);
+  AcquiredFrame* acquired = &m_AcquiredFramePool[index];
+  acquired->index = index;
+  acquired->frame = frame;
+  LinkBefore(&m_AcquiredFrames, &acquired->link);
+  if (m_DecodedFrames.count != 0) {
+    nn::os::SignalSystemEvent(&m_OutputReadyEvent);
+  }
+  else {
+    nn::os::ClearSystemEvent(&m_OutputReadyEvent);
+  }
+
+  *pOutCount = static_cast<int>(m_DecodedFrames.count);
+  *pOutFrame = video;
+  m_Mutex.Unlock();
+  return MovieResult_Success;
+}
+
 MovieResult VideoDecoderImpl::ReleaseVideoFrame(VideoFrame* frame) {
   m_EventManager.Pause();
   m_Mutex.Lock();
@@ -339,6 +549,83 @@ MovieResult VideoDecoderImpl::ReleaseVideoFrame(VideoFrame* frame) {
   m_Mutex.Unlock();
   m_EventManager.Resume();
   return MovieResult_Success;
+}
+
+// The memory a decoder of these properties asks for, the stack of the event
+// thread, the frame buffers and the memory of the codec unless it is remote.
+VideoDecoderImpl::BufferRequirements
+VideoDecoderImpl::CalculateBufferRequirements(
+  const nn::movie::MediaProperty* property) const {
+  int32_t value = 0;
+  int32_t width = property->GetInt32(&value, "width") ? value : 0;
+  value = 0;
+  int32_t height = property->GetInt32(&value, "height") ? value : 0;
+  value = 0;
+  int32_t maxWidth = property->GetInt32(&value, "max-width") ? value : width;
+  value = 0;
+  int32_t maxHeight =
+    property->GetInt32(&value, "max-height") ? value : height;
+  value = 0;
+  uint32_t frameCount =
+    property->GetInt32(&value, "video-frame-count") ? value : 2;
+  NN_ABORT_UNLESS(frameCount <= FrameCountMax);
+  m_Mutex.Lock();
+  size_t bufferSize = 0;
+  size_t alignment = 0;
+  VideoDecoderBuffer::CalculateBufferRequirement(&bufferSize, &alignment,
+    (width + 1) & ~1, (height + 1) & ~1, m_OutputFormat, m_TilingMode);
+  size_t size = EventThreadStackSize;
+  for (; frameCount != 0; frameCount--) {
+    size = ((size + alignment - 1) & -alignment) + bufferSize;
+  }
+
+  if (!m_IsRemoteMemoryEnabled) {
+    size = (size + MemoryAlignment - 1) & ~(MemoryAlignment - 1);
+    size += (CalculateDecoderMemorySize((maxWidth + 1) & ~1,
+      (maxHeight + 1) & ~1, static_cast<int>(m_TilingMode), m_Decoder.type) +
+      CodecMemoryAlignment - 1) & ~(CodecMemoryAlignment - 1);
+  }
+
+  m_Mutex.Unlock();
+  return {size, MemoryAlignment};
+}
+
+// Runs on the event thread when the decoder is done with the frame at the
+// front of the frames being decoded.
+void VideoDecoderImpl::HandleSyncPoint() {
+  m_EventManager.Pause();
+  m_Mutex.Lock();
+  Frame* frame = nullptr;
+  NN_ABORT_UNLESS(TryPopDecodingFrame(&frame));
+  if (m_State == State_Started) {
+    uint16_t width = 0;
+    uint16_t height = 0;
+    uint16_t stride = 0;
+    uint16_t alignedHeight = 0;
+    nn::TimeSpan timeStamp = {};
+    bool isEndOfStream = false;
+    m_LastResult = GetDecoderOutputBufferProperties(&width, &height, &stride,
+      &alignedHeight, &timeStamp, &isEndOfStream, &m_Decoder, frame->index);
+    if (m_LastResult.IsSuccess()) {
+      if (m_Stride == stride && m_AlignedHeight == alignedHeight) {
+        m_DecodedFrames.Push(frame);
+      }
+      else {
+        m_Stride = stride;
+        m_AlignedHeight = alignedHeight;
+        m_DecodedFrames.Push(frame);
+        nn::os::SignalSystemEvent(&m_FormatChangedEvent);
+      }
+    }
+
+    nn::os::SignalSystemEvent(&m_OutputReadyEvent);
+  }
+  else {
+    ResubmitFrame(frame);
+  }
+
+  m_Mutex.Unlock();
+  m_EventManager.Resume();
 }
 
 bool VideoDecoderImpl::TryPopDecodingFrame(Frame** pOutFrame) {
@@ -405,8 +692,8 @@ void VideoDecoderImpl::Finalize() {
     m_InputBufferSize = 0;
     m_Width = 0;
     m_Height = 0;
-    m_Reserved[0] = 0;
-    m_Reserved[1] = 0;
+    m_Stride = 0;
+    m_AlignedHeight = 0;
     FinalizeDecoder(&m_Decoder);
   }
 

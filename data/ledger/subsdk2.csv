@@ -95,7 +95,7 @@ ea0,596,verified,src/movie/movie_audio_decoder.cpp,_ZN5movie12AudioDecoder18Regi
 2990,1028,verified,src/movie/unnamed/p000_0.c,MovieHr_2990
 2da0,292,verified,src/movie/detail/movie_video_decoder_impl.cpp,_ZN5movie6detail16VideoDecoderImpl10InitializeEPvmNS0_16VideoDecoderTypeENS_24VideoDecoderOutputFormatENS_14VideoCodecModeE
 2ed0,8,verified,src/movie/movie_video_decoder.cpp,_ZN5movie12VideoDecoder9ConfigureEPKN2nn5movie13MediaPropertyEPKvm
-2ee0,444,verified,src/movie/detail/movie_video_decoder_impl.cpp,_ZN5movie6detail16VideoDecoderImpl9ConfigureEPKN2nn5movie13MediaPropertyEPKvm
+2ee0,1180,verified,src/movie/detail/movie_video_decoder_impl.cpp,_ZN5movie6detail16VideoDecoderImpl9ConfigureEPKN2nn5movie13MediaPropertyEPKvm
 33f0,8,verified,src/movie/movie_video_decoder.cpp,_ZN5movie12VideoDecoder25GetVideoFrameRequirementsEPN2nn5movie13MediaPropertyE
 3400,240,verified,src/movie/detail/movie_video_decoder_impl.cpp,_ZN5movie6detail16VideoDecoderImpl25GetVideoFrameRequirementsEPN2nn5movie13MediaPropertyE
 3500,84,verified,src/movie/movie_video_decoder.cpp,_ZN5movie12VideoDecoder18GetInputReadyEventEPPN2nn2os15SystemEventTypeE
@@ -284,7 +284,7 @@ bef0,124,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail
 bf70,148,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl11SetUriMediaEPKci
 c010,148,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl16SetInMemoryMediaEPKvm
 c0b0,128,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl13GetTrackCountEPi
-c130,392,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl11SelectTrackEi
+c130,440,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl11SelectTrackEi
 c760,144,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN2nn5movie6detail4MakeINS0_6BufferEJEEEPT_PNS1_13AllocatorInfoEDpOT0_
 c7f0,360,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl13DeselectTrackEi
 c960,136,verified,src/movie/detail/movie_media_decoder_impl.cpp,_ZN5movie6detail16MediaDecoderImpl18GetTrackPropertiesEPN2nn5movie13MediaPropertyEi
@@ -904,8 +904,8 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 6cc20,964,verified,src/opus/src/opus_encoder_impl2.c,opus_encoder_6cc20
 6d020,1140,verified,src/opus/src/opus_encoder_impl2.c,opus_encoder_6d020
 6d6a0,692,verified,src/opus/src/opus_encoder.c,decide_dtx_mode
-6d9a0,440,verified,src/opus/src/opus_encoder_impl2.c,opus_encode_float
-6dbf0,248,verified,src/opus/src/opus_encoder_impl2.c,opus_encode
+6d9a0,496,verified,src/opus/src/opus_encoder_impl2.c,opus_encode_float
+6dbf0,308,verified,src/opus/src/opus_encoder_impl2.c,opus_encode
 6dd30,200,verified,src/opus/src/opus_encoder.c,opus_encoder_ctl
 6ece0,4,verified,src/opus/src/opus_encoder.c,opus_encoder_destroy
 6ecf0,8,verified,src/opus/src/repacketizer.c,opus_repacketizer_get_size
@@ -934,7 +934,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 75250,116,verified,src/opus/src/opus_multistream_decoder.c,opus_multistream_decoder_get_size
 752e0,520,verified,src/opus/src/unplaced_10.c,opus_752e0
 75500,288,verified,src/opus/src/opus_multistream_decoder_impl2.c,opus_multistream_decoder_create
-75620,820,verified,src/opus/src/opus_multistream_decoder_impl2.c,opus_multistream_decode_native
+75620,920,verified,src/opus/src/opus_multistream_decoder_impl2.c,opus_multistream_decode_native
 75ab0,108,verified,src/opus/src/opus_multistream_decoder.c,opus_multistream_decoder_ctl
 75b20,52,verified,src/opus/src/opus_multistream_decoder_impl2.c,opus_multistream_decode
 75b60,436,verified,src/opus/src/opus_multistream_decoder_impl2.c,opus_multistream_decoder_75b60
@@ -989,14 +989,14 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 7f7a0,924,verified,src/movie/unnamed/p000_0.c,MovieHr_7f7a0
 7fb50,24,verified,src/opus/src/unplaced_3.c,opus_src_7fb50
 7fc30,96,verified,src/movie/unnamed/p000_0.c,MovieHr_7fc30
-7fca0,184,verified,src/opus/src/unplaced_3.c,opus_src_7fca0
+7fca0,320,verified,src/opus/src/unplaced_3.c,opus_src_7fca0
 804b0,72,verified,src/opus/src/unplaced_3.c,opus_src_804b0
 80500,84,verified,src/opus/src/unplaced_3.c,opus_src_80500
 80560,952,verified,src/movie/unnamed/p000_0.c,MovieHr_80560
 80920,44,verified,src/movie/unnamed/p000_0.c,MovieHr_80920
 80960,844,verified,src/movie/unnamed/p000_0.c,MovieHr_80960
 80ce0,244,verified,src/movie/unnamed/p000_0.c,MovieHr_80ce0
-80de0,372,verified,src/opus/src/unplaced_3.c,opus_src_80de0
+80de0,596,verified,src/opus/src/unplaced_3.c,opus_src_80de0
 81060,244,verified,src/movie/unnamed/p000_1.c,MovieHr_81060
 81160,320,verified,src/movie/unnamed/p000_1.c,MovieHr_81160
 812c0,260,verified,src/movie/unnamed/p000_1.c,MovieHr_812c0
