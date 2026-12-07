@@ -7,7 +7,7 @@ _QWORD* timeline_ValueWriter_Key(_QWORD*);
 _QWORD* timeline_ValueWriter_Write(_QWORD*, char);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void graphics_c5ab10(_QWORD** a1, __int64 a2);
 void graphics_c5ac70(_QWORD** a1, __int64 a2);
@@ -70,7 +70,7 @@ void graphics_c5ab10(_QWORD** a1, __int64 a2)
     else {
       v9 = (char*)&v12_.v12 + 1;
     }
-    GameRoutine_1a09c70(v9);
+    strlen_plt(v9);
     v10 = timeline_ValueWriter_Key(v7);
     timeline_ValueWriter_Write(v10, **(_BYTE**)(a2 + 24));
     if ((v12_.v12 & 1) != 0 && v12_.v14 != nullptr) {
@@ -147,7 +147,7 @@ void graphics_c5ac70(_QWORD** a1, __int64 a2)
     else {
       v9 = (char*)&v12_.v12 + 1;
     }
-    GameRoutine_1a09c70(v9);
+    strlen_plt(v9);
     v10 = timeline_ValueWriter_Key(v7);
     timeline_5aa0(v10, **(float**)(a2 + 24));
     if ((v12_.v12 & 1) != 0 && v12_.v14 != nullptr) {
