@@ -9223,7 +9223,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 20a0e0,172,verified,src/nn/audio/audio_fft.cpp,_ZN2nn5audio6detail34FftInPlaceProcessRealFixedPointIntEPiPKiRNS1_13FftWorkBufferENS1_12FftDirectionE
 20a190,172,verified,src/nn/audio/audio_fft.cpp,_ZN2nn5audio6detail36FftInPlaceProcessRealFixedPointShortEPsPKsRNS1_13FftWorkBufferENS1_12FftDirectionE
 20a240,3216,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.neonintrinsic.c,nnaudiodetail_ne10_mixed_radix_fft_forward_float32_neon
-20af20,3236,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.neonintrinsic.c,nnaudiodetail_ne10_mixed_radix_fft_backward_float32_neon
+20af20,3296,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.neonintrinsic.c,nnaudiodetail_ne10_mixed_radix_fft_backward_float32_neon
 20bc50,780,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2c_1d_float32_neon
 20bf60,708,verified,src/ne10/modules/dsp/NE10_fft_generic_float32.neonintrinsic.cpp,ne10_mixed_radix_generic_butterfly_float32_neon
 20c240,1772,verified,src/ne10/modules/dsp/NE10_fft_generic_float32.neonintrinsic.cpp,_ZL52ne10_mixed_radix_generic_butterfly_float32_neon_implILi0ELb1EEvP13float32x4x2_tPKS0_PKiPK22ne10_fft_cpx_float32_tS1_
@@ -13872,7 +13872,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 402d80,20,verified,src/nn/err/err_startup_param.cpp,_ZN2nn3err41ErrorViewerStartupParamForParentalControl19SetCallerIdentifierERKNS0_16CallerIdentifierE
 402da0,20,verified,src/nn/err/err_startup_param.cpp,_ZN2nn3err41ErrorViewerStartupParamForParentalControl18SetResultBacktraceERKNS0_15ResultBacktraceE
 402dc0,20,verified,src/nn/err/err_startup_param.cpp,_ZN2nn3err41ErrorViewerStartupParamForParentalControl15SetErrorContextERKNS0_12ErrorContextE
-402de0,100,verified,src/nn/err/err_show_error.cpp,_ZN2nn3err9ShowErrorENS_6ResultE
+402de0,164,verified,src/nn/err/err_show_error.cpp,_ZN2nn3err9ShowErrorENS_6ResultE
 402f40,224,verified,src/nn/err/err_show_error.cpp,_ZN2nn3err9ShowErrorENS0_9ErrorCodeE
 403050,176,verified,src/nn/err/err_show_error.cpp,_ZN2nn3err9ShowErrorERKNS0_18ErrorResultVariantE
 403140,112,verified,src/nn/err/err_show_error.cpp,_ZN2nn3err39ShowUnacceptableApplicationVersionErrorEv
@@ -19765,7 +19765,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 57f850,116,verified,src/nn/nfc/unplaced.c,nn_nfc_57f850
 57f8e0,172,verified,src/nn/unnamed/s002_0.c,SdkHr_57f8e0
 57f990,448,verified,src/nn/nfc/unplaced.c,nn_nfc_57f990
-57fb50,88,verified,src/nn/nfc/nfc_api.cpp,_ZN2nn3nfc6detail10CheckErrorERKNS_6ResultE
+57fb50,152,verified,src/nn/nfc/nfc_api.cpp,_ZN2nn3nfc6detail10CheckErrorERKNS_6ResultE
 57fbf0,160,verified,src/nn/nfc/nfc_api.cpp,_ZN2nn3nfc8GetStateEv
 57fc90,184,verified,src/nn/nfc/nfc_api.cpp,_ZN2nn3nfc14GetDeviceStateERKNS0_12DeviceHandleE
 57fd50,128,verified,src/nn/nfc/nfc_api.cpp,_ZN2nn3nfc12IsNfcEnabledEv
@@ -19926,7 +19926,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 585930,24,verified,src/nn/nfp/nfp_detail.cpp,_ZN2nn3nfp6detail26GetBufferForAmiiboSettingsEPPNS0_28ReturnValueForAmiiboSettingsEPPNS0_27StartParamForAmiiboSettingsE
 585950,160,verified,src/nn/nfp/nfp_detail.cpp,_ZN2nn3nfp6detail19StartAmiiboSettingsEPNS0_28ReturnValueForAmiiboSettingsERKNS0_27StartParamForAmiiboSettingsE
 5859f0,28,verified,src/nn/sdk_trivial_wrappers.cpp,_Z14SdkStub_5859f0m
-585a10,88,verified,src/nn/nfp/nfp_detail.cpp,_ZN2nn3nfp6detail10CheckErrorERKNS_6ResultE
+585a10,152,verified,src/nn/nfp/nfp_detail.cpp,_ZN2nn3nfp6detail10CheckErrorERKNS_6ResultE
 585ac0,40,verified,src/nn/ngc/ngc_string.cpp,_ZN2nn3ngc6wcslenEPKDs
 585b00,80,verified,src/nn/ngc/ngc_string.cpp,_ZN2nn3ngc7wcsncmpEPKDsS2_m
 585b60,48,verified,src/nn/ngc/ngc_string.cpp,_ZN2nn3ngc7strncpyEPcPKcm
@@ -23632,7 +23632,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5f1580,4716,verified,src/nn/unnamed/t001_0.c,SdkHr_5f1580
 5f29a0,1988,verified,src/nvidia/nvos/hos/dlmalloc.c,dlmalloc_5f29a0
 5f3220,564,verified,src/nvidia/nvos/hos/dlmalloc.c,dlmalloc_5f3220
-5f34a0,1028,verified,src/nvidia/nvos/hos/dlmalloc.c,dlmalloc_5f34a0
+5f34a0,1116,verified,src/nvidia/nvos/hos/dlmalloc.c,dlmalloc_5f34a0
 5f3930,308,verified,src/nvidia/nvos/hos/dlmalloc.c,dlmalloc_5f3930
 5f3a80,1072,verified,src/nn/unnamed/s900_0.c,SdkHr_5f3a80
 5f3f60,556,verified,src/nn/unnamed/s003_0.c,SdkHr_5f3f60
@@ -32582,7 +32582,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7d00e0,476,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d00e0
 7d0300,496,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0300
 7d0530,264,verified,src/llvm-libcxx/libcxx/src/unplaced_6.c,llvm_libcxx_libcxx_src_7d0530
-7d0680,152,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0680
+7d0680,200,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0680
 7d1080,796,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1080
 7d1420,1048,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1420
 7d18c0,628,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d18c0
