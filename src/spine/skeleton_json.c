@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10();
+__int64 GameHr_19e10();
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD);
 extern __int64 (*GameData_1f51898[])();
@@ -81,7 +81,7 @@ LABEL_14:
   *(_QWORD*)(a1 + 56) = GameData_21322b8[0] + 2;
   v12 = *(_QWORD*)(a1 + 72);
   if (v12 != 0 && (*(_BYTE*)(a1 + 80) & 1) != 0) {
-    v13 = GameRoutine_19e10();
+    v13 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v13 +
                                                           40LL))(
         v13, v12, "/Program/Externals/Spine/include\\spine/SpineString.h", 206);
@@ -91,7 +91,7 @@ LABEL_14:
   *(_QWORD*)(a1 + 16) = GameData_1f51898;
   *(_QWORD*)(a1 + 24) = 0;
   if (v14 != 0) {
-    v15 = GameRoutine_19e10();
+    v15 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v15 +
                                                           40LL))(
         v15, v14, "/Program/Externals/Spine/include\\spine/Vector.h", 206);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10(_QWORD);
+__int64 GameHr_19e10(_QWORD);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 spine_Skeleton_getSlots(_QWORD);
@@ -15,10 +15,10 @@ void spine_19171d0(__int64, __int64, int8x16_t*, char, char);
 __int64 spine_1917400_alt1(__int64 result, __int64 a2, unsigned __int64 a3,
                            int8x16_t* a4, char a5, char a6);
 __int64 GameRoutine_19e10_alt1();
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 __assert_fail_alt1();
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0_alt1(_QWORD*);
-int GameRoutine_1a0a540(const char*, const char*, unsigned __int64);
+int strncmp_plt(const char*, const char*, unsigned __int64);
 __int64 spine_1917400(__int64 result, char* a2, unsigned __int64 a3,
                       int8x16_t* a4, char a5, char a6);
 
@@ -75,7 +75,7 @@ __int64 spine_1917400(__int64 result, char* a2, unsigned __int64 a3,
                                        (__int64)"/Program/Externals/Spine/"
                                                 "include\\spine/SpineString.h",
                                        68);
-            GameRoutine_1a0b950(v25_.v27, *(_QWORD*)(v17 + 16),
+            memcpy_plt(v25_.v27, *(_QWORD*)(v17 + 16),
                                 *(_QWORD*)(v17 + 8) + 1LL);
             v15 = v25_.v26;
             v19 = v25_.v27;
@@ -89,7 +89,7 @@ __int64 spine_1917400(__int64 result, char* a2, unsigned __int64 a3,
             v25_.v27 = 0;
             if (a3 == 0) {
             LABEL_11:
-              v20 = GameRoutine_1a0a540(a2, (const char*)(v19 + v15 - a3), a3);
+              v20 = strncmp_plt(a2, (const char*)(v19 + v15 - a3), a3);
               if ((_DWORD)v20 == 0) {
                 spine_19171d0(v20, v12, a4, a5 & 1, a6 & 1);
                 v19 = v25_.v27;

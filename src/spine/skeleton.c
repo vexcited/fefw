@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10();
+__int64 GameHr_19e10();
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD);
 extern __int64 (*GameData_1f50fd8[])();
@@ -245,7 +245,7 @@ LABEL_14:
   a1[27] = 0;
   v39 = a1[29];
   if (v39 != 0) {
-    v40 = GameRoutine_19e10();
+    v40 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v40 +
                                                           40LL))(
         v40, v39, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -255,7 +255,7 @@ LABEL_14:
   a1[22] = GameData_1f515a8;
   a1[23] = 0;
   if (v41 != 0) {
-    v42 = GameRoutine_19e10();
+    v42 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v42 +
                                                           40LL))(
         v42, v41, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -265,7 +265,7 @@ LABEL_14:
   a1[18] = GameData_1f51570;
   a1[19] = 0;
   if (v43 != 0) {
-    v44 = GameRoutine_19e10();
+    v44 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v44 +
                                                           40LL))(
         v44, v43, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -275,7 +275,7 @@ LABEL_14:
   a1[14] = GameData_1f51538;
   a1[15] = 0;
   if (v45 != 0) {
-    v46 = GameRoutine_19e10();
+    v46 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v46 +
                                                           40LL))(
         v46, v45, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -286,7 +286,7 @@ LABEL_14:
   a1[11] = 0;
   v48 = a1[13];
   if (v48 != 0) {
-    v49 = GameRoutine_19e10();
+    v49 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v49 +
                                                           40LL))(
         v49, v48, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -296,7 +296,7 @@ LABEL_14:
   a1[6] = v47;
   a1[7] = 0;
   if (v50 != 0) {
-    v51 = GameRoutine_19e10();
+    v51 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v51 +
                                                           40LL))(
         v51, v50, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -306,7 +306,7 @@ LABEL_14:
   a1[2] = GameData_1f50fd8;
   a1[3] = 0;
   if (v52 != 0) {
-    v53 = GameRoutine_19e10();
+    v53 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v53 +
                                                           40LL))(
         v53, v52, "/Program/Externals/Spine/include\\spine/Vector.h", 206);

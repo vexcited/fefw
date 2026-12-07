@@ -2,16 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10(void);
+__int64 GameHr_19e10(void);
 __int64 GameRoutine_4e860(_QWORD);
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD);
 extern __int64 (*spine_String_vtable[])();
 extern __int64* GameData_21322b8[2];
 __int64 String_Destructor(__int64 a1);
 __int64 String_DeletingDestructor(__int64 a1);
-__int64* GameRoutine_6380e0(__int64, __int64**);
-__int64 GameRoutine_1916be0(__int64, int, const char*, __int64, char);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+__int64* GameHr_6380e0(__int64, __int64**);
+__int64 GameHr_1916be0(__int64, int, const char*, __int64, char);
+unsigned __int64 strlen_plt(const char*);
 void fs_638220();
 void std___1_locale_Destroy_locale(__int64);
 __int64 spine_190b870(__int64 a1, unsigned int a2, int a3);
@@ -26,7 +26,7 @@ __int64 String_Destructor(__int64 a1)
   *(_QWORD*)a1 = spine_String_vtable;
   if (v1 != 0 && (*(_BYTE*)(a1 + 24) & 1) != 0) {
     v2 = a1;
-    v3 = GameRoutine_19e10();
+    v3 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
         v3, v1, "/Program/Externals/Spine/include\\spine/SpineString.h", 206);
     a1 = v2;
@@ -94,13 +94,13 @@ __int64 spine_190b870(__int64 a1, unsigned int a2, int a3)
   v9[3] = (_QWORD*)0x6C;
   v9[0] = v16_.v16;
   v9[1] = (_QWORD*)2;
-  GameRoutine_6380e0((__int64)v12_.v12, v9);
+  GameHr_6380e0((__int64)v12_.v12, v9);
   if (v10_.v11 == 1) {
     std___1_locale_Destroy_locale((__int64)v10_.v10);
   }
   v16_.v20[v16_.v17] = 0;
-  v5 = GameRoutine_1a09c70(v7);
-  return GameRoutine_1916be0(a1, 5, v7, v5, 1);
+  v5 = strlen_plt(v7);
+  return GameHr_1916be0(a1, 5, v7, v5, 1);
 }
 
 __int64 String_DeletingDestructor(__int64 a1)
@@ -111,7 +111,7 @@ __int64 String_DeletingDestructor(__int64 a1)
   v2 = *(_QWORD*)(a1 + 16);
   *(_QWORD*)a1 = GameData_21322b8[0] + 2;
   if (v2 != 0 && (*(_BYTE*)(a1 + 24) & 1) != 0) {
-    v3 = GameRoutine_19e10();
+    v3 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
         v3, v2, "/Program/Externals/Spine/include\\spine/SpineString.h", 206);
   }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10(_QWORD);
+__int64 GameHr_19e10(_QWORD);
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD);
 __int64 spine_Triangulator_Destroy_Triangulator_50d00(_QWORD);
 extern __int64 (*GameData_2110158[])();
@@ -35,7 +35,7 @@ __int64 SkeletonClipping_Destructor(_QWORD* a1)
   a1[52] = GameData_2110158;
   a1[53] = 0;
   if (v1 != 0) {
-    v3 = GameRoutine_19e10(a1);
+    v3 = GameHr_19e10(a1);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
         v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
   }
@@ -44,7 +44,7 @@ __int64 SkeletonClipping_Destructor(_QWORD* a1)
   a1[48] = GameData_2110158;
   a1[49] = 0;
   if (v5 != 0) {
-    v6 = GameRoutine_19e10(v4);
+    v6 = GameHr_19e10(v4);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v6 + 40LL))(
         v6, v5, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
   }
@@ -53,7 +53,7 @@ __int64 SkeletonClipping_Destructor(_QWORD* a1)
   a1[44] = GameData_21101c8;
   a1[45] = 0;
   if (v8 != 0) {
-    v9 = GameRoutine_19e10(v7);
+    v9 = GameHr_19e10(v7);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v9 + 40LL))(
         v9, v8, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
   }
@@ -62,7 +62,7 @@ __int64 SkeletonClipping_Destructor(_QWORD* a1)
   a1[40] = GameData_2110158;
   a1[41] = 0;
   if (v11 != 0) {
-    v12 = GameRoutine_19e10(v10);
+    v12 = GameHr_19e10(v10);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v12 +
                                                           40LL))(
         v12, v11, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -72,7 +72,7 @@ __int64 SkeletonClipping_Destructor(_QWORD* a1)
   a1[36] = GameData_2110158;
   a1[37] = 0;
   if (v14 != 0) {
-    v15 = GameRoutine_19e10(v13);
+    v15 = GameHr_19e10(v13);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v15 +
                                                           40LL))(
         v15, v14, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
@@ -82,7 +82,7 @@ __int64 SkeletonClipping_Destructor(_QWORD* a1)
   a1[32] = GameData_2110158;
   a1[33] = 0;
   if (v17 != 0) {
-    v18 = GameRoutine_19e10(v16);
+    v18 = GameHr_19e10(v16);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v18 +
                                                           40LL))(
         v18, v17, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
