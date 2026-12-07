@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* game_UnitPool_Find_6ead60(__int64*, int*);
-__int64 GameRoutine_1313fe0(unsigned __int64);
+__int64 GameHr_1313fe0(unsigned __int64);
 __int64 Manager_13114c0(__int64 result);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_GetHero(unsigned __int8);
@@ -16,7 +16,7 @@ __int64 nn_prepo_PlayReport_Add_1a0ae20(__int64, const char*, __int64);
 __int64 nn_prepo_PlayReport_GetCount(__int64);
 __int64 nn_prepo_PlayReport_Save(__int64, __int64);
 __int64 nn_prepo_PlayReport_SetEventId(__int64, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN GameData_1abf7e9;
 extern _UNKNOWN GameData_2240f68;
 extern __int64 (*GameData_2025b08[])();
@@ -201,7 +201,7 @@ void game_playreport_13108c0(__int64 a1, unsigned __int64** a2)
     v45_.v47 = 0xFFFF0006FFFF0005LL;
     v45_.v61 = 8;
     v45_.v48 = (__int64*)0xFFFF0008FFFF0007LL;
-    v15 = GameRoutine_a4dbe0(v14, v12, 0, v45_.v45),
+    v15 = task_a4dbe0(v14, v12, 0, v45_.v45),
     v36 = COERCE_AS(__typeof__(v36),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v37 = COERCE_AS(__typeof__(v37),
@@ -470,14 +470,14 @@ LABEL_62:
       goto LABEL_83;
     }
     do {
-      v41 = GameRoutine_1313fe0(*v39),
+      v41 = GameHr_1313fe0(*v39),
       v36 = COERCE_AS(__typeof__(v36),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v37 = COERCE_AS(__typeof__(v37),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-      v42 = GameRoutine_1313fe0(v39[1]),
+      v42 = GameHr_1313fe0(v39[1]),
       v36 = COERCE_AS(__typeof__(v36),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v37 = COERCE_AS(__typeof__(v37),

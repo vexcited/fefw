@@ -10,11 +10,11 @@ extern __int64 GameData_2240f10;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_2240f20;
 __int64 Manager_Destructor_130d940(_QWORD* a1);
-__int64 GameRoutine_8224a0(_QWORD);
-__int64 GameRoutine_8c7640(_QWORD);
-__int64 GameRoutine_8c9820(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9a28e0(_QWORD);
-__int64 GameRoutine_9e60d0(_QWORD);
+__int64 game_8224a0(_QWORD);
+__int64 GameHr_8c7640(_QWORD);
+__int64 GameHr_8c9820(_QWORD, _QWORD, _QWORD);
+__int64 game_9a28e0(_QWORD);
+__int64 GameHr_9e60d0(_QWORD);
 __int64 Manager_13114c0_alt1(_QWORD) __asm__("Manager_13114c0");
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 nn_oe_GetDesiredLanguage(void);
@@ -57,7 +57,7 @@ __int64 game_playreport_Manager_ReportBmap_lambda0_Invoke(__int64 result,
                                                           __int64* a2,
                                                           unsigned int* a3);
 __int64 GameRoutine_130f910(__int64, __int64, ...);
-__int64 GameRoutine_715440();
+__int64 GameHr_715440();
 __int64 GameSideStoryData_12b56c0(_QWORD*, unsigned __int64**);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -93,7 +93,7 @@ __int64 Manager_130dee0();
 __int64 Manager_130f220(__int64 a1);
 _BYTE* game_playreport_Manager_ReportReliance_alt1(__int64 a1);
 __int64 GameRoutine_130de40(__int64);
-__int64 GameRoutine_9adea0(__int64);
+__int64 GameHr_9adea0(__int64);
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 game_Unit_GetJob(__int64);
 __int64 game_Unit_GetParam(__int64, __int64, __int64);
@@ -231,9 +231,9 @@ __int64 Manager_130fdc0(__int64 a1);
 __int64 Manager_13122a0(__int64 result);
 _QWORD* Manager_1312e60(__int64 a1, __int64 a2);
 __int64* GameRoutine_8c9820_alt1(__int64, __int64,
-                                 unsigned __int8) __asm__("GameRoutine_8c9820");
-__int64 GameRoutine_8c7640_alt1(__int64) __asm__("GameRoutine_8c7640");
-__int64 GameRoutine_9e60d0_alt1(unsigned int*) __asm__("GameRoutine_9e60d0");
+                                 unsigned __int8) __asm__("GameHr_8c9820");
+__int64 GameRoutine_8c7640_alt1(__int64) __asm__("GameHr_8c7640");
+__int64 GameRoutine_9e60d0_alt1(unsigned int*) __asm__("GameHr_9e60d0");
 __int64
 nn_prepo_Array_Add_1a0af20_alt1(__int64,
                                 __int64) __asm__("nn_prepo_Array_Add_1a0af20");
@@ -679,7 +679,7 @@ __int64 Manager_130e260(__int64 a1)
   __int64 result;
   __int64 v160;
 
-  v2 = GameRoutine_8224a0(28);
+  v2 = game_8224a0(28);
   if (game_GameModeData_instance_ != 0 &&
       (v3 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v2)) != 0) {
@@ -691,7 +691,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "Brightness", v4);
   }
-  v5 = GameRoutine_8224a0(29);
+  v5 = game_8224a0(29);
   if (game_GameModeData_instance_ != 0 &&
       (v6 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v5)) != 0) {
@@ -703,7 +703,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "UIBrightness", v7);
   }
-  v8 = GameRoutine_8224a0(33);
+  v8 = game_8224a0(33);
   if (game_GameModeData_instance_ != 0 &&
       (v9 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v8)) != 0) {
@@ -715,7 +715,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "BGMVolume", v10);
   }
-  v11 = GameRoutine_8224a0(34);
+  v11 = game_8224a0(34);
   if (game_GameModeData_instance_ != 0 &&
       (v12 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v11)) != 0) {
@@ -727,7 +727,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "SEVolume", v13);
   }
-  v14 = GameRoutine_8224a0(35);
+  v14 = game_8224a0(35);
   if (game_GameModeData_instance_ != 0 &&
       (v15 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v14)) != 0) {
@@ -739,7 +739,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "SystemSEVolume", v16);
   }
-  v17 = GameRoutine_8224a0(36);
+  v17 = game_8224a0(36);
   if (game_GameModeData_instance_ != 0 &&
       (v18 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v17)) != 0) {
@@ -751,7 +751,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "VoiceVolume", v19);
   }
-  v20 = GameRoutine_8224a0(19);
+  v20 = game_8224a0(19);
   if (game_GameModeData_instance_ != 0) {
     v21 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v20);
@@ -773,7 +773,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "TalkAutoPlayMode", v22);
   }
-  v25 = GameRoutine_8224a0(20);
+  v25 = game_8224a0(20);
   if (game_GameModeData_instance_ != 0) {
     v26 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v25);
@@ -795,7 +795,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "MovieCaption", v27);
   }
-  v30 = GameRoutine_8224a0(25);
+  v30 = game_8224a0(25);
   if (game_GameModeData_instance_ != 0) {
     v31 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v30);
@@ -817,7 +817,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "SkipHold", v32);
   }
-  v35 = GameRoutine_8224a0(37);
+  v35 = game_8224a0(37);
   if (game_GameModeData_instance_ != 0 &&
       (v36 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v35)) != 0) {
@@ -829,7 +829,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "VibrationVolume", v37);
   }
-  v38 = GameRoutine_8224a0(38);
+  v38 = game_8224a0(38);
   if (game_GameModeData_instance_ != 0) {
     v39 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v38);
@@ -851,7 +851,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "MouseMode", v40);
   }
-  v43 = GameRoutine_8224a0(41);
+  v43 = game_8224a0(41);
   if (game_GameModeData_instance_ != 0 &&
       (v44 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v43)) != 0) {
@@ -863,7 +863,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "MouseSenseMenu", v45);
   }
-  v46 = GameRoutine_8224a0(32);
+  v46 = game_8224a0(32);
   if (game_GameModeData_instance_ != 0) {
     v47 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v46);
@@ -892,7 +892,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ade0(a1, "InsectPhobia", v51 & 1);
   }
-  v52 = GameRoutine_8224a0(26);
+  v52 = game_8224a0(26);
   if (game_GameModeData_instance_ != 0) {
     v53 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v52);
@@ -914,7 +914,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "GameSpeed", v54);
   }
-  v57 = GameRoutine_8224a0(27);
+  v57 = game_8224a0(27);
   if (game_GameModeData_instance_ != 0) {
     v58 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v57);
@@ -936,7 +936,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "GmapTurnEndConfirm", v59);
   }
-  v62 = GameRoutine_8224a0(0);
+  v62 = game_8224a0(0);
   if (game_GameModeData_instance_ != 0 &&
       (v63 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v62)) != 0) {
@@ -954,7 +954,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "BattleAnime", v65);
   }
-  v66 = GameRoutine_8224a0(1);
+  v66 = game_8224a0(1);
   if (game_GameModeData_instance_ != 0 &&
       (v67 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v66)) != 0) {
@@ -972,7 +972,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "AssistAnime", v69);
   }
-  v70 = GameRoutine_8224a0(2);
+  v70 = game_8224a0(2);
   if (game_GameModeData_instance_ != 0) {
     v71 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v70);
@@ -994,7 +994,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "ChangeAnime", v72);
   }
-  v75 = GameRoutine_8224a0(11);
+  v75 = game_8224a0(11);
   if (game_GameModeData_instance_ != 0) {
     v76 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v75);
@@ -1016,7 +1016,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "StatusWindowType", v77);
   }
-  v80 = GameRoutine_8224a0(12);
+  v80 = game_8224a0(12);
   if (game_GameModeData_instance_ != 0) {
     v81 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v80);
@@ -1038,7 +1038,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "HpGaugeType", v82);
   }
-  v85 = GameRoutine_8224a0(15);
+  v85 = game_8224a0(15);
   if (game_GameModeData_instance_ != 0) {
     v86 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v85);
@@ -1060,7 +1060,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "OnMapFace", v87);
   }
-  v90 = GameRoutine_8224a0(16);
+  v90 = game_8224a0(16);
   if (game_GameModeData_instance_ != 0 &&
       (v91 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v90)) != 0) {
@@ -1072,7 +1072,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "GridAlpha", v92);
   }
-  v93 = GameRoutine_8224a0(17);
+  v93 = game_8224a0(17);
   if (game_GameModeData_instance_ != 0 &&
       (v94 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v93)) != 0) {
@@ -1084,7 +1084,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "RangeAlpha", v95);
   }
-  v96 = GameRoutine_8224a0(18);
+  v96 = game_8224a0(18);
   if (game_GameModeData_instance_ != 0 &&
       (v97 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v96)) != 0) {
@@ -1102,7 +1102,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "SubInfoType", v99);
   }
-  v100 = GameRoutine_8224a0(13);
+  v100 = game_8224a0(13);
   if (game_GameModeData_instance_ != 0 &&
       (v101 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v100)) != 0) {
@@ -1120,7 +1120,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "MiniMapType", v103);
   }
-  v104 = GameRoutine_8224a0(14);
+  v104 = game_8224a0(14);
   if (game_GameModeData_instance_ != 0 &&
       (v105 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v104)) != 0) {
@@ -1138,7 +1138,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "MiniMapRotType", v107);
   }
-  v108 = GameRoutine_8224a0(9);
+  v108 = game_8224a0(9);
   if (game_GameModeData_instance_ != 0) {
     v109 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v108);
@@ -1159,7 +1159,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "BmapCameraReverseX", v110);
   }
-  v112 = GameRoutine_8224a0(10);
+  v112 = game_8224a0(10);
   if (game_GameModeData_instance_ != 0) {
     v113 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v112);
@@ -1180,7 +1180,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "BmapCameraReverseY", v114);
   }
-  v116 = GameRoutine_8224a0(40);
+  v116 = game_8224a0(40);
   if (game_GameModeData_instance_ != 0 &&
       (v117 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v116)) != 0) {
@@ -1192,7 +1192,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "MouseSenseMapCamera", v118);
   }
-  v119 = GameRoutine_8224a0(21);
+  v119 = game_8224a0(21);
   if (game_GameModeData_instance_ != 0 &&
       (v120 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v119)) != 0 &&
@@ -1205,7 +1205,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "EncountBGM", v122);
   }
-  v123 = GameRoutine_8224a0(22);
+  v123 = game_8224a0(22);
   if (game_GameModeData_instance_ != 0) {
     v124 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v123);
@@ -1222,7 +1222,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "CommandBattleBGM", v126);
   }
-  v127 = GameRoutine_8224a0(24);
+  v127 = game_8224a0(24);
   if (game_GameModeData_instance_ != 0) {
     v128 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v127);
@@ -1244,7 +1244,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "SkipAI", v129);
   }
-  v132 = GameRoutine_8224a0(39);
+  v132 = game_8224a0(39);
   if (game_GameModeData_instance_ != 0 &&
       (v133 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v132)) != 0) {
@@ -1256,7 +1256,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "MouseSenseMapCursor", v134);
   }
-  v135 = GameRoutine_8224a0(30);
+  v135 = game_8224a0(30);
   if (game_GameModeData_instance_ != 0) {
     v136 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v135);
@@ -1278,7 +1278,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "HubMiniMapType", v137);
   }
-  v140 = GameRoutine_8224a0(31);
+  v140 = game_8224a0(31);
   if (game_GameModeData_instance_ != 0) {
     v141 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v140);
@@ -1300,7 +1300,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "HubMiniMapRotType", v142);
   }
-  v145 = GameRoutine_8224a0(7);
+  v145 = game_8224a0(7);
   if (game_GameModeData_instance_ != 0) {
     v146 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v145);
@@ -1321,7 +1321,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "CameraReverseX", v147);
   }
-  v149 = GameRoutine_8224a0(8);
+  v149 = game_8224a0(8);
   if (game_GameModeData_instance_ != 0) {
     v150 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v149);
@@ -1342,7 +1342,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0adf0(a1, "CameraReverseY", v151);
   }
-  v153 = GameRoutine_8224a0(4);
+  v153 = game_8224a0(4);
   if (game_GameModeData_instance_ != 0 &&
       (v154 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v153)) != 0) {
@@ -1354,7 +1354,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "CameraRotateSpeedPad", v155);
   }
-  v156 = GameRoutine_8224a0(5);
+  v156 = game_8224a0(5);
   if (game_GameModeData_instance_ != 0 &&
       (v157 = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), v156)) != 0) {
@@ -1366,7 +1366,7 @@ __int64 Manager_130e260(__int64 a1)
   if (*(_BYTE*)(a1 + 88) == 1) {
     nn_prepo_PlayReport_Add_1a0ae00(a1, "CameraRotateSpeedMouse", v158);
   }
-  result = GameRoutine_8224a0(6);
+  result = game_8224a0(6);
   if (game_GameModeData_instance_ != 0 &&
       (result = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), result)) != 0) {
@@ -1687,7 +1687,7 @@ __int64 Manager_130f220(__int64 a1)
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  result = GameRoutine_715440(),
+  result = GameHr_715440(),
   v14 = COERCE_AS(__typeof__(v14),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (*(_BYTE*)(a1 + 88) == 1) {
@@ -2309,7 +2309,7 @@ __int64 Manager_130fdc0(__int64 a1)
     nn_prepo_Struct_Add_1a0ae80(a1 + 96, "IsSortie", v39);
     nn_prepo_Struct_Add_1a0aea0(a1 + 96, "SortieCount", *(int*)(v4 + 2164));
     nn_prepo_Struct_Add_1a0aea0(a1 + 96, "BattleCount", *(int*)(v4 + 2156));
-    v40 = GameRoutine_9adea0(v4 + 2144);
+    v40 = GameHr_9adea0(v4 + 2144);
     if (v40 != 0) {
       v41 = *(char*)(v4 + 2194);
       v42 = *(char*)(v4 + 2193);
@@ -2735,7 +2735,7 @@ __int64 Manager_13114c0(__int64 result)
   }
   if (v2 != 0) {
     if (*(_DWORD*)(v2 + 60) == 2) {
-      result = GameRoutine_9a28e0(44);
+      result = game_9a28e0(44);
       v6 = game_GameModeData_instance_ != 0 &&
            (result = game_GameVariableTable_Find(
                 *(_QWORD*)(game_GameModeData_instance_ + 48), result)) != 0 &&
