@@ -23,7 +23,7 @@ extern char GameData_1a9f09e;
 unsigned __int64 strlen(const char*);
 void CmdbtlPartyNatives_eb8c40(__int64);
 void GameHr_eb7780(__int64, int, __int64);
-void GameRoutine_7a8220(__int64*, _QWORD*);
+void GameHr_7a8220(__int64*, _QWORD*);
 void HubEventNatives_d63b00(__int64, unsigned __int8*, __int64**);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_64aa00();
@@ -1575,7 +1575,7 @@ LABEL_192:
     memmove((__int64)v128, (__int64)v125, v127);
   }
   v128[v127] = 0;
-  GameRoutine_7a8220((__int64*)(a1 + 120), &v133_.v133);
+  GameHr_7a8220((__int64*)(a1 + 120), &v133_.v133);
   if ((v133_.v133 & 1) != 0 && v133_.v135 != nullptr) {
     v130 = 128;
     if (*(_QWORD*)(*v9 + 200) == 0) {

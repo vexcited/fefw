@@ -5,7 +5,7 @@
 _QWORD* game_script_WaitProc();
 __int64* game_820d50(int);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_682bc0(_QWORD, _QWORD);
+__int64 GameHr_682bc0(_QWORD, _QWORD);
 __int64 as_string_c_str(_QWORD);
 __int64 game_820d50_alt1(_QWORD) __asm__("game_820d50");
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -324,7 +324,7 @@ _QWORD* unit_ability_SetPollution_117a1a0(__int64 a1, int a2)
   if (*v8 == 0) {
     goto LABEL_73;
   }
-  GameRoutine_682bc0(&v44, v8);
+  GameHr_682bc0(&v44, v8);
   if (v44 == 0) {
     goto LABEL_73;
   }

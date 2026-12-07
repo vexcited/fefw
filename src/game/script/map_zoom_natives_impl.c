@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7c5ed0(_QWORD, _QWORD);
-__int64 GameRoutine_7c6120(_QWORD);
+__int64 GameHr_7c5ed0(_QWORD, _QWORD);
+__int64 GameHr_7c6120(_QWORD);
 __int64 game_script_StartWaitProc(_QWORD);
 __int64 game_script_WaitProc(void);
 extern __int64 GameData_212eb20[2];
@@ -74,7 +74,7 @@ _QWORD* map_zoom_In()
   }
   v7 = 0;
 LABEL_11:
-  v9 = GameRoutine_7c5ed0(v7, 0);
+  v9 = GameHr_7c5ed0(v7, 0);
   if (v9 == 0) {
     v13 = *v0;
     v14 = *(_QWORD*)(v13 +
@@ -206,7 +206,7 @@ _QWORD* map_zoom_Out()
   }
   v7 = 0;
 LABEL_11:
-  v9 = GameRoutine_7c6120(v7);
+  v9 = GameHr_7c6120(v7);
   if (v9 == 0) {
     v13 = *v0;
     v14 = *(_QWORD*)(v13 +

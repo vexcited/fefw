@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_122f8e0(_QWORD);
-__int64 GameRoutine_6c3980(_QWORD, _QWORD);
+__int64 GameHr_122f8e0(_QWORD);
+__int64 GameHr_6c3980(_QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 extern __int64 GameData_21ca310;
 extern __int64 GameData_21cd108;
@@ -40,7 +40,7 @@ __int64 map_history_ReserveToRecordMindAndChangeDead(__int64 result)
             result = v2;
             if (*(unsigned __int8*)(v2 + 2088) == v4 &&
                 *(_BYTE*)(v1 + 17) == 0) {
-              v5 = GameRoutine_122f8e0(v2);
+              v5 = GameHr_122f8e0(v2);
               result = v2;
               *(_BYTE*)(v1 + 17) = v5;
               v1 = GameData_22400f8;
@@ -97,7 +97,7 @@ __int64 map_history_ReserveMindUnit(__int64 result)
       v2 = GameData_2130ad8[0];
       result = *GameData_2130ad8[0];
       if (*GameData_2130ad8[0] != 0) {
-        result = GameRoutine_6c3980(result, v1);
+        result = GameHr_6c3980(result, v1);
         v3 = *v2;
         v4 = *(_QWORD*)(v1 + 440);
         if (v4 != 0) {

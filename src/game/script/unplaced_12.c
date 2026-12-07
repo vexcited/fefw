@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_eabe20(__int64* result, __int64, __int64,
+__int64* GameHr_eabe20(__int64* result, __int64, __int64,
                             unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -150,7 +150,7 @@ void game_script_ed45e0(unsigned __int8* a1, unsigned __int8* a2,
   }
   GameRoutine_60a060((char*)&v63_.v63, v19, v18);
   if (&v57_.v57 != a4) {
-    GameRoutine_eabe20(&v57_.v57, *a4, a4[1], (a4[1] - *a4) >> 5);
+    GameHr_eabe20(&v57_.v57, *a4, a4[1], (a4[1] - *a4) >> 5);
   }
   v20 = *(_QWORD*)GameData_212d240;
   v21 = (__int64*)fw_memory_g_heap_manager_ptr;

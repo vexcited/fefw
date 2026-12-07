@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_887920(_QWORD, _QWORD);
-__int64 GameRoutine_d799f0(_QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
+__int64 game_hub_d799f0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 GameData_220b6e0;
 extern __int64 as_g_script_manager;
@@ -12,9 +12,9 @@ extern __int64 game_GameModeData_instance_;
 extern __int64* as_g_script_manager_ptr;
 _QWORD* HubUiNatives_10da250();
 __int64 HubUiNatives_10db830(__int64 a1);
-__int64 GameRoutine_d859a0(_QWORD);
+__int64 GameHr_d859a0(_QWORD);
 __int64 GameRoutine_d8b9c0(_QWORD, _QWORD);
-__int64 GameRoutine_d8bae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_d8bae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a070b0(_QWORD, _QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -25,10 +25,10 @@ extern __int64 game_hub_ProcHubSeqView_instance_;
 _QWORD* hub_ui_GainGoldFund(unsigned int a1);
 __int64** game_8aef60(__int64**, unsigned __int16*);
 __int64* GameRoutine_d8bae0_alt1(__int64**, unsigned __int8*, __int64,
-                                 __int64**) __asm__("GameRoutine_d8bae0");
-__int64 GameRoutine_1377920(__int64, __int64);
-__int64 GameRoutine_162aea0(__int64, _QWORD*);
-__int64 GameRoutine_d859a0_alt1(unsigned __int8*) __asm__("GameRoutine_d859a0");
+                                 __int64**) __asm__("GameHr_d8bae0");
+__int64 game_telop_1377920(__int64, __int64);
+__int64 GameHr_162aea0(__int64, _QWORD*);
+__int64 GameRoutine_d859a0_alt1(unsigned __int8*) __asm__("GameHr_d859a0");
 __int64 GameRoutine_d8b9c0_alt1(__int64,
                                 unsigned __int8*) __asm__("GameRoutine_d8b9c0");
 __int64 ItemSeq_8af940(__int64, unsigned __int16**, __int64, char**, char**,
@@ -40,11 +40,11 @@ __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64* game_vstring_kEmpty_ptr[2];
 unsigned __int64 GameRoutine_887920_alt1(_QWORD*,
-                                         __int64) __asm__("GameRoutine_887920");
+                                         __int64) __asm__("GameHr_887920");
 __n128 hub_ui_RunReminderTelop();
 void hub_ui_GainItemCount(__int64 a1, int a2);
 __n128 hub_ui_TutorialForceShow(__int64 a1);
-__int64 GameRoutine_d859a0_alt2(__int64) __asm__("GameRoutine_d859a0");
+__int64 GameRoutine_d859a0_alt2(__int64) __asm__("GameHr_d859a0");
 __int64 ItemSupport_f2e1b0(__int64, __int64);
 extern __int64* GameData_212c878[6];
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -97,7 +97,7 @@ LABEL_9:
     if (v6 == 0) {
       (*(void (**)(__int64))(*(_QWORD*)(v5 + 184) + 8LL))(v5 + 184);
     }
-    return (_QWORD*)GameRoutine_d799f0(v5);
+    return (_QWORD*)game_hub_d799f0(v5);
   }
   return result;
 }
@@ -157,11 +157,11 @@ __n128 hub_ui_RunReminderTelop()
             v6 = v5;
             v5 = *(_QWORD*)(v5 + 40);
           } while (v5 != 0);
-          if (GameRoutine_1377920(v6, v4) == 0) {
+          if (game_telop_1377920(v6, v4) == 0) {
             goto LABEL_23;
           }
         }
-        else if (GameRoutine_1377920(0, v4) == 0) {
+        else if (game_telop_1377920(0, v4) == 0) {
           goto LABEL_23;
         }
         v7 = game_hub_ProcHubSeqView_instance_;
@@ -711,7 +711,7 @@ _QWORD* hub_ui_GainGoldFund(unsigned int a1)
           ++v12;
         } while (v11 != 0);
         v25 = v22_.v22;
-        *(_DWORD*)(GameRoutine_d8bae0(v10 + 424, v22_.v22,
+        *(_DWORD*)(GameHr_d8bae0(v10 + 424, v22_.v22,
                                       std___1_piecewise_construct_ptr, &v25,
                                       &v24) +
                    56) = v12;
@@ -729,7 +729,7 @@ _QWORD* hub_ui_GainGoldFund(unsigned int a1)
 LABEL_26:
   v22_.v22[0] = 24;
   strcpy(&v22_.v22[1], "GainGoldFund");
-  v14 = GameRoutine_d859a0(v22_.v22);
+  v14 = GameHr_d859a0(v22_.v22);
   v15 = *v2;
   v16 = *(
       _QWORD*)(v15 +
@@ -820,7 +820,7 @@ LABEL_9:
   else {
     v7 = a1 + 1;
   }
-  GameRoutine_887920(&v12, v7);
+  GameHr_887920(&v12, v7);
   v9 = v12;
   if (v12 != 0) {
     v8 = game_GameModeData_instance_;
@@ -890,7 +890,7 @@ __n128 hub_ui_TutorialForceShow(__int64 a1)
     GameRoutine_887920_alt1(v22_.v22, v8),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    if (GameRoutine_162aea0(v7, v22_.v22) != 0) {
+    if (GameHr_162aea0(v7, v22_.v22) != 0) {
       v9 = game_hub_ProcHubSeqView_instance_;
       LOBYTE(v22_.v22[0]) = 24;
       strcpy((char*)v22_.v22 + 1, "TutorialInfo");

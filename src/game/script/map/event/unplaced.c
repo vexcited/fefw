@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_116c400(__int64* result, __int64);
+__int64* GameHr_116c400(__int64* result, __int64);
 __n128 GameRoutine_113ff20(__int64, int, __int64*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*decltype_c81af0_ptr[6])();
@@ -37,7 +37,7 @@ void game_script_map_event_116f040(_QWORD* a1, __int64 a2)
   } v11_;
   char v16;
 
-  GameRoutine_116c400(v11_.v11, a2);
+  GameHr_116c400(v11_.v11, a2);
   result = GameRoutine_113ff20_alt1((__int64)a1, 21, v11_.v11);
   if ((v11_.v14 & 1) != 0 && v11_.v15 != 0) {
     v4 = 128;

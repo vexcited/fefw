@@ -7,7 +7,7 @@
 __int64 UnitActor_81ab40(__int64, float, float);
 __int64 as_string_c_str(__int64);
 extern __int64 GameData_21ca310;
-unsigned __int64 GameRoutine_682bc0(_QWORD*, __int64);
+unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 unsigned __int64 unit_dir_Set(__int64 a1, unsigned __int8 a2);
 __int64* game_UnitPool_Get(_BYTE*);
 extern __int128 GameData_1a83090;
@@ -37,7 +37,7 @@ unsigned __int64 unit_dir_Set(__int64 a1, unsigned __int8 a2)
   if (*(_BYTE*)result == 0) {
     return result;
   }
-  result = GameRoutine_682bc0(&v15, result);
+  result = GameHr_682bc0(&v15, result);
   if (v15 == 0) {
     return result;
   }
@@ -282,7 +282,7 @@ unsigned __int64 unit_dir_SetByPos_117e1c0(__int64 a1, int a2, int a3)
 
   result = as_string_c_str(a1);
   if (*(_BYTE*)result != 0) {
-    result = GameRoutine_682bc0(&v31, result);
+    result = GameHr_682bc0(&v31, result);
     if ((_QWORD)v31 != 0) {
       result = *(_QWORD*)(GameData_21ca310 + 56);
       if (result != 0) {

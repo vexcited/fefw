@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7bfd40(_QWORD, _QWORD, float);
+__int64 game_map_7bfd40(_QWORD, _QWORD, float);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -290,7 +290,7 @@ void map_camera_SetRoll(int a1)
       v5 = v5 + 360.0;
     }
     if ((int)(float)(v5 + 15.0) / 30 % 12 != a1) {
-      GameRoutine_7bfd40(v1, 1, (float)a1 * 30.0);
+      game_map_7bfd40(v1, 1, (float)a1 * 30.0);
     }
   }
 }

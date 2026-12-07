@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* CmdbtlPartyNatives_e9a800(_QWORD*, __int64);
-_QWORD* GameRoutine_e0ef40();
+_QWORD* game_script_e0ef40();
 _QWORD* hub_dbg_EndHub();
 __int64 GameRoutine_e0d060(unsigned __int64, __int64, __int64, __int64);
 __int64 HubCameraNatives_e11540();
@@ -125,14 +125,14 @@ __int64 hub_unique_OpenCrownDoorAchievement();
 __int64 hub_unique_RunAreaChange_Hub000_A1();
 __int64 hub_unique_WaterArrivalToHub();
 __int64 map_battle_Battle();
-__n128 GameRoutine_ec7920(__int64);
-__n128 GameRoutine_ec7c80();
-__n128 GameRoutine_ec8000(__int64);
-__n128 GameRoutine_ec8300(__int64);
-__n128 GameRoutine_ec8ca0(__int64);
-__n128 GameRoutine_ec9000(__int64);
-__n128 GameRoutine_ec97e0();
-__n128 GameRoutine_ecb6c0(__int64, __int64);
+__n128 game_script_ec7920(__int64);
+__n128 game_script_ec7c80();
+__n128 game_script_ec8000(__int64);
+__n128 game_script_ec8300(__int64);
+__n128 game_script_ec8ca0(__int64);
+__n128 game_script_ec9000(__int64);
+__n128 game_script_ec97e0();
+__n128 game_script_ecb6c0(__int64, __int64);
 __n128 hub_unique_CrownJIDWindow(__int64, __int64);
 __n128 hub_unique_RunMapReload();
 __n128 hub_unique_ShowScoutSuccessResult(__int64);
@@ -1349,10 +1349,10 @@ extern int GameData_2214d90;
 extern int GameData_2214e78;
 extern int GameData_2214ea0;
 extern int GameData_2214ec8;
-void GameRoutine_e80e80(__int64, float*);
-void GameRoutine_ec9ce0();
-void GameRoutine_ec9fc0();
-void GameRoutine_eca340(__int64);
+void GameHr_e80e80(__int64, float*);
+void game_script_ec9ce0();
+void game_script_ec9fc0();
+void game_script_eca340(__int64);
 void hub_unique_WaitTimeProgressionEnd();
 void game_script_e0e560();
 void game_script_e0f180();
@@ -1362,8 +1362,8 @@ void game_script_ed6550(int a1, __int128* a2, float a3, float a4, float a5,
                         float a6);
 void game_script_1162fc0();
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 SmoothPath_d91350(__int64);
 __int64 SmoothPath_d92360(__int64, int);
 __int64 SmoothPath_d928a0(__int64);
@@ -1534,17 +1534,17 @@ __int64 game_script_e0d060(unsigned __int64 a1, __int64 a2, __int64 a3,
       if (v17 > (unsigned __int64)(v24 - v14)) {
         v26 = v85_.v88 + v25;
         if (v24 != v14) {
-          GameRoutine_1a0b940(*(_QWORD*)(v9 + 56), v85_.v88, v25);
+          memmove_plt(*(_QWORD*)(v9 + 56), v85_.v88, v25);
           v24 = *(_QWORD*)(v9 + 64);
         }
         if (v15 != v26) {
-          GameRoutine_1a0b940(v24, v26, v15 - v26);
+          memmove_plt(v24, v26, v15 - v26);
         }
         v27 = v24 + v15 - v26;
         goto LABEL_35;
       }
       if (v85_.v89 != v85_.v88) {
-        GameRoutine_1a0b940(*(_QWORD*)(v9 + 56), v85_.v88, v85_.v89 - v85_.v88);
+        memmove_plt(*(_QWORD*)(v9 + 56), v85_.v88, v85_.v89 - v85_.v88);
       }
     }
     else {
@@ -1582,7 +1582,7 @@ __int64 game_script_e0d060(unsigned __int64 a1, __int64 a2, __int64 a3,
       *(_QWORD*)(v9 + 64) = v23;
       *(_QWORD*)(v9 + 72) = v23 + 8 * v22;
       if (v15 != v16) {
-        GameRoutine_1a0b950(v23, v16, v17);
+        memcpy_plt(v23, v16, v17);
       }
     }
     v27 = v14 + v17;
@@ -2276,7 +2276,7 @@ void game_script_e0f180()
   GameData_2214af0 = 0;
   GameData_2214b00 = 2;
   GameData_2214ad8 = (__int64)"hub::dbg";
-  GameData_2214ae0 = (__int64)GameRoutine_e0ef40;
+  GameData_2214ae0 = (__int64)game_script_e0ef40;
   GameData_2214b08 = (__int64)"void ShowDialog(string message)";
   GameData_2214b10 = (__int64)&GameData_2214a98;
 }
@@ -2904,7 +2904,7 @@ void game_script_ecbd30()
   GameData_221dfd0 = 0;
   GameData_221dfe0 = 2;
   GameData_221e0b8 = (__int64)"hub::unique";
-  GameData_221e0c0 = (__int64)GameRoutine_ec8300;
+  GameData_221e0c0 = (__int64)game_script_ec8300;
   GameData_221e0d8 = 0;
   GameData_221e0c8 = 0;
   GameData_221e0d0 = 0;
@@ -2912,7 +2912,7 @@ void game_script_ecbd30()
   GameData_221dfe8 = (__int64)"int GetCanTempleAudienceState(string arg1)";
   GameData_221dff0 = (__int64)&GameData_221df78;
   GameData_221dff8 = (__int64)"hub::unique";
-  GameData_221e000 = (__int64)GameRoutine_ec7920;
+  GameData_221e000 = (__int64)game_script_ec7920;
   GameData_221e018 = 0;
   GameData_221e008 = 0;
   GameData_221e010 = 0;
@@ -2920,7 +2920,7 @@ void game_script_ecbd30()
   GameData_221e028 = (__int64)"void RunTempleAudience(string arg1)";
   GameData_221e030 = (__int64)&GameData_221dfb8;
   GameData_221e038 = (__int64)"hub::unique";
-  GameData_221e040 = (__int64)GameRoutine_ec7c80;
+  GameData_221e040 = (__int64)game_script_ec7c80;
   GameData_221e058 = 0;
   GameData_221e048 = 0;
   GameData_221e050 = 0;
@@ -2928,7 +2928,7 @@ void game_script_ecbd30()
   GameData_221e068 = (__int64)"void RunLessonInstruction()";
   GameData_221e070 = (__int64)&GameData_221dff8;
   GameData_221e078 = (__int64)"hub::unique";
-  GameData_221e080 = (__int64)GameRoutine_ec8000;
+  GameData_221e080 = (__int64)game_script_ec8000;
   GameData_221e098 = 0;
   GameData_221e088 = 0;
   GameData_221e090 = 0;
@@ -2980,7 +2980,7 @@ void game_script_ecbd30()
   GameData_221e268 = (__int64)"void RunDitChallengeBegin(string arrangerId)";
   GameData_221e270 = (__int64)&GameData_221e1f8;
   GameData_221e238 = (__int64)"hub::unique";
-  GameData_221e240 = (__int64)GameRoutine_ec8ca0;
+  GameData_221e240 = (__int64)game_script_ec8ca0;
   GameData_221e258 = 0;
   GameData_221e248 = 0;
   GameData_221e250 = 0;
@@ -2990,7 +2990,7 @@ void game_script_ecbd30()
   GameData_221e290 = 0;
   GameData_221e2a0 = 2;
   GameData_221e278 = (__int64)"hub::unique";
-  GameData_221e280 = (__int64)GameRoutine_ec9000;
+  GameData_221e280 = (__int64)game_script_ec9000;
   GameData_221e2a8 = (__int64)"void RunDitChallengeAfter(string arrangerId)";
   GameData_221e2b0 = (__int64)&GameData_221e238;
   GameData_221e2b8 = (__int64)"hub::unique";
@@ -3010,7 +3010,7 @@ void game_script_ecbd30()
   GameData_221e310 = 0;
   GameData_221e320 = 2;
   GameData_221e338 = (__int64)"hub::unique";
-  GameData_221e340 = (__int64)GameRoutine_ec97e0;
+  GameData_221e340 = (__int64)game_script_ec97e0;
   GameData_221e358 = 0;
   GameData_221e348 = 0;
   GameData_221e350 = 0;
@@ -3028,7 +3028,7 @@ void game_script_ecbd30()
   GameData_221e3e8 = (__int64)"void ShowLegionDeployMenu()";
   GameData_221e3f0 = (__int64)&GameData_221e378;
   GameData_221e3b8 = (__int64)"hub::unique";
-  GameData_221e3c0 = (__int64)GameRoutine_ec9ce0;
+  GameData_221e3c0 = (__int64)game_script_ec9ce0;
   GameData_221e3d8 = 0;
   GameData_221e3c8 = 0;
   GameData_221e3d0 = 0;
@@ -3038,11 +3038,11 @@ void game_script_ecbd30()
   GameData_221e410 = 0;
   GameData_221e420 = 2;
   GameData_221e3f8 = (__int64)"hub::unique";
-  GameData_221e400 = (__int64)GameRoutine_ec9fc0;
+  GameData_221e400 = (__int64)game_script_ec9fc0;
   GameData_221e428 = (__int64)"void ShowBattleHintInstruction()";
   GameData_221e430 = (__int64)&GameData_221e3b8;
   GameData_221e438 = (__int64)"hub::unique";
-  GameData_221e440 = (__int64)GameRoutine_eca340;
+  GameData_221e440 = (__int64)game_script_eca340;
   GameData_221e458 = 0;
   GameData_221e448 = 0;
   GameData_221e450 = 0;
@@ -3102,7 +3102,7 @@ void game_script_ecbd30()
   GameData_221e5e8 = (__int64)"void ShowScoutSuccessResult(const string& pid)";
   GameData_221e5f0 = (__int64)&GameData_221e578;
   GameData_221e5f8 = (__int64)"hub::unique";
-  GameData_221e600 = (__int64)GameRoutine_ecb6c0;
+  GameData_221e600 = (__int64)game_script_ecb6c0;
   GameData_221e628 = (__int64)"void ShowTelopNoticeNewJob(const string& "
                               "rewardFlag, const string& jid)";
   GameData_221e630 = (__int64)&GameData_221e5b8;
@@ -3256,7 +3256,7 @@ LABEL_9:
   *(_QWORD*)&v24 = v23;
   *((_QWORD*)&v24 + 1) = DWORD2(v23);
   v26_.v33 = v24;
-  GameRoutine_e80e80(v20 + 16, (float*)&v26_.v26);
+  GameHr_e80e80(v20 + 16, (float*)&v26_.v26);
   if (v26_.v27 != nullptr) {
     std___1___shared_weak_count___release_weak(v26_.v27);
   }

@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17b8e80(_QWORD, _QWORD);
-__int64 GameRoutine_17b95c0(_QWORD, _QWORD);
-__int64 GameRoutine_65c660(_QWORD, _QWORD);
-__int64 GameRoutine_714b20(void);
-__int64 GameRoutine_842b40(_QWORD, _QWORD);
-__int64 GameRoutine_95f930(_QWORD, _QWORD, __int64);
+__int64 GameHr_17b8e80(_QWORD, _QWORD);
+__int64 GameHr_17b95c0(_QWORD, _QWORD);
+__int64 GameHr_65c660(_QWORD, _QWORD);
+__int64 GameHr_714b20(void);
+__int64 GameHr_842b40(_QWORD, _QWORD);
+__int64 GameHr_95f930(_QWORD, _QWORD, __int64);
 __int64 GameRoutine_d541e0(_QWORD);
 __int64 GameRoutine_d8b9c0(_QWORD, _QWORD);
-__int64 GameRoutine_d8bae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_eb6a20(__int64, __int64);
-__int64 GameRoutine_ffd760(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_d8bae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_eb6a20(__int64, __int64);
+__int64 GameHr_ffd760(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125b0c0(_QWORD, _QWORD);
 __int64 ScheduleNatives_869280(_QWORD, _QWORD);
 __int64 UnitItem_6e8800(_QWORD, _QWORD);
@@ -66,7 +66,7 @@ __int64 HubUniqueNatives_ecaf60(__int64 a1, __int64 a2);
 __int64 HubUniqueNatives_ecb160(__int64 a1, __int64 a2);
 __int64 HubUniqueNatives_1028b30(unsigned int a1);
 __int64 HubUniqueNatives_1028be0(unsigned int a1);
-__int64 GameRoutine_9b11a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
@@ -78,9 +78,9 @@ __int64 hub_unique_GetExHistoryHeaderCount(__int64 a1);
 __int64 hub_unique_OpenCrownDoorAchievement_alt1() __asm__(
     "hub_unique_OpenCrownDoorAchievement");
 __int64* GameVariable_82e7c0(unsigned __int8, int);
-__int64 GameRoutine_17b8f40(__int64, char);
+__int64 GameHr_17b8f40(__int64, char);
 __int64 GameRoutine_25eca0(_QWORD, _QWORD);
-__int64 GameRoutine_d859a0(__int64);
+__int64 GameHr_d859a0(__int64);
 __int64 GameSubquestData_125a860(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -102,14 +102,14 @@ __int64 hub_unique_WaterArrivalToHub(char a1);
 __attribute__((swiftcall)) void hub_unique_GetDitChallengeSQID(PSEUDO_X8 x8_);
 __int64 hub_unique_GetPart2RouteClearedCount();
 __int64* GameRoutine_d8bae0_alt1(__int64**, unsigned __int8*, __int64,
-                                 __int64**) __asm__("GameRoutine_d8bae0");
-__int64 GameRoutine_17b8e80_alt1(__int64, char) __asm__("GameRoutine_17b8e80");
+                                 __int64**) __asm__("GameHr_d8bae0");
+__int64 GameRoutine_17b8e80_alt1(__int64, char) __asm__("GameHr_17b8e80");
 __int64 GameRoutine_17b95c0_alt1(__int64 result,
-                                 __int16*) __asm__("GameRoutine_17b95c0");
+                                 __int16*) __asm__("GameHr_17b95c0");
 __int64
 GameRoutine_65c660_alt1(_QWORD*,
-                        unsigned __int64*) __asm__("GameRoutine_65c660");
-__int64 GameRoutine_714b20_alt1(_QWORD*) __asm__("GameRoutine_714b20");
+                        unsigned __int64*) __asm__("GameHr_65c660");
+__int64 GameRoutine_714b20_alt1(_QWORD*) __asm__("GameHr_714b20");
 __int64 GameRoutine_d8b9c0_alt1(__int64,
                                 unsigned __int8*) __asm__("GameRoutine_d8b9c0");
 __int64 ScheduleNatives_869280_alt1(__int64 result,
@@ -121,7 +121,7 @@ void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void HubUniqueNatives_ec6600();
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
+                                int) __asm__("GameHr_9b11a0");
 __int64 GameVariable_828dc0_alt1(__int64, unsigned __int64*,
                                  int) __asm__("GameVariable_828dc0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -170,7 +170,7 @@ __int64 HubUniqueNatives_949240()
                 *(__int16*)(game_gmap_GmapClock_instance_ + 20) *
                 *(__int16*)(game_gmap_GmapClock_instance_ + 24) !=
             0) {
-      return GameRoutine_ffd760(11, &GameData_1a9f09e, 0, 1);
+      return GameHr_ffd760(11, &GameData_1a9f09e, 0, 1);
     }
     v5[1] = &GameData_1adebe5;
     v5[0] = game_HashString(&GameData_1adebe5);
@@ -178,7 +178,7 @@ __int64 HubUniqueNatives_949240()
       v3 = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), v5);
       if (v3 != 0 && *(_DWORD*)(v3 + 32) != 0) {
-        return GameRoutine_ffd760(11, &GameData_1a9f09e, 0, 1);
+        return GameHr_ffd760(11, &GameData_1a9f09e, 0, 1);
       }
     }
   }
@@ -782,7 +782,7 @@ void hub_unique_WaitTimeProgressionEnd()
 LABEL_9:
   v14_.v14 = 30;
   strcpy(v14_.v15, "TimeProgression");
-  v6 = GameRoutine_d859a0((__int64)&v14_.v14);
+  v6 = GameHr_d859a0((__int64)&v14_.v14);
   v7 = *v0;
   v8 = *(
       _QWORD*)(v7 +
@@ -825,7 +825,7 @@ LABEL_19:
   }
   if ((v6 & 1) == 0 &&
       *(_QWORD*)game_hub_ProgressEventView_instance__ptr[0] != 0) {
-    GameRoutine_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
+    GameHr_17b8f40(*(_QWORD*)game_hub_ProgressEventView_instance__ptr[0],
                         1);
   }
 }
@@ -1410,7 +1410,7 @@ LABEL_9:
   }
   v22[1] = v9;
   v22[0] = game_HashString(v9);
-  GameRoutine_842b40(&v23, v22);
+  GameHr_842b40(&v23, v22);
   LODWORD(v22[0]) = 16;
   v10 = game_UnitPool_GetFirst(v22);
   if (v10 != 0) {
@@ -1655,7 +1655,7 @@ LABEL_37:
                   if (v26[2] == result) {
                   LABEL_67:
                     if (v26[3] != 0) {
-                      return GameRoutine_95f930(1, v19, v26[3]);
+                      return GameHr_95f930(1, v19, v26[3]);
                     }
                     return result;
                   }
@@ -2244,7 +2244,7 @@ LABEL_37:
     v22 = as_string_c_str(a2);
     v21 = game_HashString(v22);
     UnitItem_6e8800(&v23, &v21);
-    if ((unsigned int)GameRoutine_eb6a20(
+    if ((unsigned int)game_eb6a20(
             v19, *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                             8LL * (unsigned __int16)v23)) -
             2 <

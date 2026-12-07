@@ -4,7 +4,7 @@
 
 _QWORD* GameRoutine_cb4e70(_QWORD* result, _QWORD*);
 _QWORD* GameRoutine_cb5190(_QWORD* result, _QWORD*);
-__int64* GameRoutine_eabe20(__int64* result, __int64, __int64,
+__int64* GameHr_eabe20(__int64* result, __int64, __int64,
                             unsigned __int64);
 __int64* HubCharacterNatives_cb40c0(__int64*, __int64*);
 __int64* HubCharacterNatives_cb4210(__int64*, __int64*);
@@ -25,7 +25,7 @@ extern __int64 GameData_22356f8;
 extern __int64 GameData_2235708;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char* game_hub_g_motions;
-void GameRoutine_f47e80(__int64, int, __int64*);
+void GameHr_f47e80(__int64, int, __int64*);
 void __attribute__((noreturn)) GameRoutine_c8c1e0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_script_cab8c0(_QWORD* a1);
@@ -383,7 +383,7 @@ void game_script_ed0c20(int a1, unsigned __int8* a2, unsigned int a3,
   }
   GameRoutine_60a060((char*)&v144_.v144, v18, v17);
   if (&v140_.v140 != a5) {
-    GameRoutine_eabe20(&v140_.v140, *a5, a5[1], (a5[1] - *a5) >> 5);
+    GameHr_eabe20(&v140_.v140, *a5, a5[1], (a5[1] - *a5) >> 5);
   }
   v19 = *(_QWORD*)GameData_212d240;
   v20 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -482,7 +482,7 @@ void game_script_ed0c20(int a1, unsigned __int8* a2, unsigned int a3,
           v154_.v155 = v114_.v115;
           v154_.v156 = v114_.v116;
         }
-        GameRoutine_f47e80((__int64)v21, 8, &v147_.v147);
+        GameHr_f47e80((__int64)v21, 8, &v147_.v147);
         if ((v154_.v154 & 1) != 0 && v154_.v156 != 0) {
           v64 = 128;
           if (*(_QWORD*)(*v20 + 200) == 0) {
@@ -666,7 +666,7 @@ void game_script_ed0c20(int a1, unsigned __int8* a2, unsigned int a3,
             v154_.v155 = v124_.v125;
             v154_.v156 = v124_.v126;
           }
-          GameRoutine_f47e80((__int64)v21, 7, &v147_.v147);
+          GameHr_f47e80((__int64)v21, 7, &v147_.v147);
           if ((v154_.v154 & 1) != 0 && v154_.v156 != 0) {
             v59 = 128;
             if (*(_QWORD*)(*v20 + 200) == 0) {
@@ -866,7 +866,7 @@ LABEL_80:
     v154_.v156 = v134_.v136;
   }
   v20 = v22;
-  GameRoutine_f47e80((__int64)v21, 6, &v147_.v147);
+  GameHr_f47e80((__int64)v21, 6, &v147_.v147);
   v69 = &v127_.v129;
   if ((v154_.v154 & 1) != 0 && v154_.v156 != 0) {
     v70 = 128;

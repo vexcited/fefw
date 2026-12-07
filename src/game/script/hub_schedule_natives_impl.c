@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 GameData_212dbd0[6];
@@ -14,7 +14,7 @@ extern __int64 game_hub_ProcHubSeqView_instance_;
 extern __int64* as_g_script_manager_ptr;
 _QWORD* HubScheduleNatives_dafab0(int* a1);
 bool HubScheduleNatives_db06b0(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_da1b80(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_hub_da1b80(PSEUDO_X8, __int64);
 __int64 GameRoutine_25eca0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -332,7 +332,7 @@ LABEL_9:
     v16_.v17 = 0;
     v16_.v16[0] = 0;
     result =
-        (_QWORD*)GameRoutine_1a09ce0(v16_.v16, "Insert - ProgressDate", 21);
+        (_QWORD*)_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(v16_.v16, "Insert - ProgressDate", 21);
     if ((v16_.v16[0] & 1) != 0 && v16_.v17 != 0) {
       v15 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -399,7 +399,7 @@ LABEL_9:
   else {
     v9 = a1 + 1;
   }
-  result = X8CALL_X0(__int64, GameRoutine_da1b80((void*)((__int64)v16), v9));
+  result = X8CALL_X0(__int64, game_hub_da1b80((void*)((__int64)v16), v9));
   v11 = v16[1];
   v12 = v16[2];
   v13 = v16[3];

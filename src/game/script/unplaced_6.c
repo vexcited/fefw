@@ -8,9 +8,9 @@ __attribute__((swiftcall)) void std___1_to_string_1a0abd0(PSEUDO_X8, _QWORD);
 __int64* GameHr_cb2b00(__int64* result, __int64, __int64, unsigned __int64);
 __int64 GameHr_918ce0(__int64*, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_975940(__int64);
-__int64 GameRoutine_d6aa20(__int64);
-__int64 GameRoutine_e149a0(__int64, __int64, unsigned __int64);
+__int64 GameHr_975940(__int64);
+__int64 GameHr_d6aa20(__int64);
+__int64 game_e149a0(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_hub_d6a700(unsigned __int64*, __int64);
@@ -227,7 +227,7 @@ __attribute__((swiftcall)) void game_script_cac400(PSEUDO_X8 x8_, __int64 a1,
       goto LABEL_26;
     }
     v18 = v16[36];
-    if (v18 == 0 || (v19 = GameRoutine_975940(v18)) == 0 ||
+    if (v18 == 0 || (v19 = GameHr_975940(v18)) == 0 ||
         (v20 = *(const char**)(v19 + 72)) == nullptr) {
       v20 = (const char*)v16[4];
       if (v20 == nullptr) {
@@ -290,7 +290,7 @@ LABEL_26:
   else {
     v31 = *(_QWORD*)(*(_QWORD*)v22 + 72LL);
   }
-  GameRoutine_e149a0((__int64)v79_.v79, v30, v31);
+  game_e149a0((__int64)v79_.v79, v30, v31);
   game_hub_d6a700(v75_.v75, (__int64)v79_.v79);
   v32 = *(unsigned __int64**)(GameData_21ec7c0 + 24);
   v33 = *(unsigned __int64**)(GameData_21ec7c0 + 32);
@@ -504,7 +504,7 @@ LABEL_26:
     nn_mem_StandardAllocator_Free(*v25 + v67, (__int64)v77_.v78);
   }
 LABEL_108:
-  GameRoutine_d6aa20((__int64)v75_.v75);
+  GameHr_d6aa20((__int64)v75_.v75);
   GameHr_cacc00((__int64)v79_.v79);
   if ((v89_.v89 & 1) != 0 && v89_.v90 != nullptr) {
     v68 = 128;

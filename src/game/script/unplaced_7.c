@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6c6da0(__int64);
+__int64 GameHr_6c6da0(__int64);
 __int64 Unit_6ca760(__int64, _WORD*);
 __int64 game_6c51e0(__int64 result);
 __int64 game_6c6ec0(__int64);
@@ -14,7 +14,7 @@ typedef __int64 GameAlign_1aad104 __attribute__((aligned(4)));
 extern GameAlign_1aad104 GameData_1aad104;
 typedef __int64 GameAlign_1ac0782 __attribute__((aligned(2)));
 extern GameAlign_1ac0782 GameData_1ac0782;
-unsigned int* GameRoutine_842b40(unsigned int* result, unsigned __int64*);
+unsigned int* GameHr_842b40(unsigned int* result, unsigned __int64*);
 void game_script_e73e20(__int64 a1);
 
 void game_script_e73e20(__int64 a1)
@@ -66,14 +66,14 @@ void game_script_e73e20(__int64 a1)
       v9 = *(_QWORD*)(v8 + 16);
       f_.v22 = (char*)&f_.v19 + 1;
       f_.v21 = game_HashString((__int64)&f_.v19 + 1);
-      GameRoutine_842b40(&f_.v23, (unsigned __int64*)&f_.v21);
+      GameHr_842b40(&f_.v23, (unsigned __int64*)&f_.v21);
       if ((game_HasSkill((_QWORD*)(v9 + 1744), &f_.v23) & 1) == 0) {
         v10 = *v6;
         f_.v23 = 0;
         v11 = *(_QWORD*)(v10 + 16);
         f_.v22 = (char*)&f_.v19 + 1;
         f_.v21 = game_HashString((__int64)&f_.v19 + 1);
-        GameRoutine_842b40(&f_.v23, (unsigned __int64*)&f_.v21);
+        GameHr_842b40(&f_.v23, (unsigned __int64*)&f_.v21);
         Unit_6ca760(v11, &f_.v23);
       }
       v6 += 2;
@@ -111,7 +111,7 @@ void game_script_e73e20(__int64 a1)
       if ((v18 & 0x10000000) == 0) {
         *(_DWORD*)(v14 + 416) = v18 | 0x10000000;
         game_6c51e0(v14);
-        GameRoutine_6c6da0(v14);
+        GameHr_6c6da0(v14);
         game_6c6ec0(v14);
         *(_DWORD*)(v14 + 416) &= ~0x10000000u;
       }

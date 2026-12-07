@@ -4,9 +4,9 @@
 
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
-__n128 GameRoutine_eaea00(__int64, int, __int64*);
+__n128 GameHr_eaea00(__int64, int, __int64*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-char** GameRoutine_eabe20(char** result, __int64, __int64, unsigned __int64);
+char** GameHr_eabe20(char** result, __int64, __int64, unsigned __int64);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fee6a0[3])();
 extern __int64 (*decltype_c81af0_ptr_1fee688[6])();
@@ -252,7 +252,7 @@ __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (&v144_.v144 != (char**)a5) {
-    GameRoutine_eabe20(&v144_.v144, *a5, a5[1], (a5[1] - *a5) >> 5),
+    GameHr_eabe20(&v144_.v144, *a5, a5[1], (a5[1] - *a5) >> 5),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
@@ -370,7 +370,7 @@ __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
           v151_.v159 = v118_.v119;
           v151_.v160 = v118_.v120;
         }
-        v65 = GameRoutine_eaea00((__int64)v21, 11, &v151_.v151),
+        v65 = GameHr_eaea00((__int64)v21, 11, &v151_.v151),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
         if ((v151_.v158 & 1) != 0 && v151_.v160 != 0) {
@@ -587,7 +587,7 @@ __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
             v151_.v159 = v128_.v129;
             v151_.v160 = v128_.v130;
           }
-          v59 = GameRoutine_eaea00((__int64)v21, 10, &v151_.v151),
+          v59 = GameHr_eaea00((__int64)v21, 10, &v151_.v151),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(__n128, "v0", "=w"));
           if ((v151_.v158 & 1) != 0 && v151_.v160 != 0) {
@@ -822,7 +822,7 @@ LABEL_80:
     v151_.v160 = v138_.v140;
   }
   v20 = v22;
-  v71 = GameRoutine_eaea00((__int64)v21, 9, &v151_.v151),
+  v71 = GameHr_eaea00((__int64)v21, 9, &v151_.v151),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v72 = &v133_.v133;
   if ((v151_.v158 & 1) != 0 && v151_.v160 != 0) {

@@ -6,7 +6,7 @@ extern __int64 as_g_script_manager;
 extern __int64 as_g_thread_info;
 _QWORD* hub_dbg_PushString_e0ecc0();
 _QWORD* hub_dbg_PushString_e0ed70();
-__int64 GameRoutine_efbb60(__int64, __int64*, char);
+__int64 GameHr_efbb60(__int64, __int64*, char);
 extern __int64 GameData_212dbe0[4];
 extern __int64 GameData_21f3d08;
 extern __int64 GameData_21f3d10;
@@ -125,7 +125,7 @@ _QWORD* hub_dbg_EndHub()
     *(_BYTE*)(GameData_21f3d10 + 11) = 1;
     v5[0] = 0;
     v5[1] = 0;
-    result = (_QWORD*)GameRoutine_efbb60(GameData_21f3d08, v5, 0);
+    result = (_QWORD*)GameHr_efbb60(GameData_21f3d08, v5, 0);
     if (game_script_hub_talk_g_select_menu != 0) {
       *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 12;
     }

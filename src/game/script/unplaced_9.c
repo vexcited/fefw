@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdbtlPartyNatives_e73d00(__int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_Unit_GetParam(__int64, __int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -108,7 +108,7 @@ void game_script_e74040(__int64 a1, _QWORD* a2)
     }
     v19 = (__int64)&v17[-2 * v10];
     v7 = v17 + 2;
-    GameRoutine_1a0b950(v19, v8, v9);
+    memcpy_plt(v19, v8, v9);
     *(_QWORD*)(a1 + 40) = v19;
     *(_QWORD*)(a1 + 48) = v7;
     *(_QWORD*)(a1 + 56) = v18;

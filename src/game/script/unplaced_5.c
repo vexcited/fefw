@@ -5,10 +5,10 @@
 _QWORD* CmdbtlPartyNatives_e9a800(_QWORD*, __int64);
 __int64* GameHr_eabe20(__int64* result, __int64, __int64, unsigned __int64);
 __int64 GameRoutine_25ec90(_QWORD, _QWORD);
-__int64 GameRoutine_cb2f70(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_d85900(_QWORD);
-__int64 GameRoutine_d859a0(_QWORD);
-__int64 GameRoutine_f6bb90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
+__int64 GameHr_d85900(_QWORD);
+__int64 GameHr_d859a0(_QWORD);
+__int64 GameHr_f6bb90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_HashString(_QWORD);
@@ -29,7 +29,7 @@ extern __int64 GameData_212dc58[3];
 extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_hub_ProcHubSeqView_instance_;
-void GameRoutine_f96b20();
+void CharacterSituation_f96b20();
 void __attribute__((noreturn)) GameRoutine_c8c1e0();
 void memory_eaeda0(__int64, int, __int64*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -266,7 +266,7 @@ LABEL_51:
                 if (v35[2] == v29) {
                 LABEL_85:
                   if (v35[3] != 0) {
-                    ((void (*)(_QWORD))GameRoutine_f96b20)(
+                    ((void (*)(_QWORD))CharacterSituation_f96b20)(
                         *(_QWORD*)GameData_212dc58[0]);
                   }
                   return;
@@ -356,7 +356,7 @@ LABEL_9:
   f_.v22_.v23 = 0;
   v7 = (_QWORD*)*GameData_212ea58;
   if ((*(_BYTE*)a1 & 1) != 0) {
-    GameRoutine_cb2f70(&f_.v17_.v17, *(_QWORD*)(a1 + 16), *(_QWORD*)(a1 + 8));
+    GameHr_cb2f70(&f_.v17_.v17, *(_QWORD*)(a1 + 16), *(_QWORD*)(a1 + 8));
   }
   else {
     v8 = *(_QWORD*)(a1 + 8);

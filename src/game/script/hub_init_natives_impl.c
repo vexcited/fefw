@@ -17,8 +17,8 @@ __attribute__((swiftcall)) void
 LocatorDispos_db2180(PSEUDO_X8, unsigned __int8*, unsigned __int8*);
 __attribute__((swiftcall)) void game_hub_LocatorDispos_CreateExternalDataImpl(
     PSEUDO_X8, __int64, __int64, __int64, char**, __int64, __int64);
-__int64 GameRoutine_d5d770(_QWORD, _QWORD);
-__int64 GameRoutine_d85ce0(_QWORD);
+__int64 GameHr_d5d770(_QWORD, _QWORD);
+__int64 GameHr_d85ce0(_QWORD);
 __int64 HubNatives_ccba40(_QWORD, _QWORD);
 __int64 HubNatives_ccbf80(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -29,7 +29,7 @@ extern __int64 GameData_212ec00;
 extern __int64 GameData_21f3d10;
 extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int8* GameRoutine_dbced0(__int64*, unsigned __int8*);
+unsigned __int8* game_dbced0(__int64*, unsigned __int8*);
 void hub_init_OverrideInitLocator(unsigned __int8* a1);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
                                 unsigned __int64) __asm__("GameRoutine_64df20");
@@ -236,7 +236,7 @@ LABEL_9:
         v34_.v50 = v56_.v57;
         v34_.v51 = v56_.v58;
       }
-      if ((GameRoutine_d85ce0(&v34_.v34) & 1) != 0) {
+      if ((GameHr_d85ce0(&v34_.v34) & 1) != 0) {
         *(_BYTE*)(*(_QWORD*)GameData_212dbd8[0] + 8LL) = 1;
       }
       if (v34_.v55 == 1 && v34_.v53 != 0) {
@@ -275,7 +275,7 @@ LABEL_9:
       v34_.v43 = 0;
       memset(v34_.v44, 0, 21);
       v34_.v45 = 0;
-      GameRoutine_dbced0((__int64*)&v34_.v34, v59_.v59 + 376);
+      game_dbced0((__int64*)&v34_.v34, v59_.v59 + 376);
       *(_QWORD*)&v19 = *((_QWORD*)v17 + 20);
       v34_.v40 = 2;
       *(_QWORD*)v34_.v44 = v19;
@@ -283,7 +283,7 @@ LABEL_9:
       *(_OWORD*)v34_.v44 = v19;
       v34_.v44[4] = *((_DWORD*)v17 + 43);
       *(_BYTE*)(v18 + 40) = 1;
-      GameRoutine_d5d770(v18 + 48, &v34_.v34);
+      GameHr_d5d770(v18 + 48, &v34_.v34);
       if ((v34_.v41 & 1) != 0 && v34_.v43 != 0) {
         v20 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

@@ -6,9 +6,9 @@ _QWORD* HandlePtr_d5bf40(_QWORD* result, __int64, __int64*);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6b7aa0(_QWORD);
+__int64 GameHr_6b7aa0(_QWORD);
 __int64 GameRoutine_cb4e70(_QWORD, _QWORD);
-__int64 GameRoutine_fb6f80(_QWORD, _QWORD);
+__int64 game_hub_fb6f80(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cb40c0(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cb4210(_QWORD, _QWORD);
 __int64 HubEventNatives_d5bb40(__int64*, __int64);
@@ -54,7 +54,7 @@ _QWORD* HubEventNatives_d66da0(__int64 a1, _DWORD* a2);
 unsigned __int64 HubEventNatives_d67180(__int64 a1, __int64 a2);
 _QWORD* HubEventNatives_d675c0(__int64 a1);
 _QWORD* HubEventNatives_d67df0(__int64 a1, __int64 a2);
-__int64 GameRoutine_e224c0(_QWORD, _QWORD, _QWORD, float);
+__int64 GameHr_e224c0(_QWORD, _QWORD, _QWORD, float);
 __int64 GameRoutine_e24420(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_66cc20(_QWORD, _QWORD);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
@@ -72,16 +72,16 @@ __attribute__((swiftcall)) void EventManager_cbc0c0(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void game_hub_d6abb0(PSEUDO_X8, __int64, float);
 __attribute__((swiftcall)) void game_hub_d6ae60(PSEUDO_X8, float*, float*,
                                                 float);
-__int64* GameRoutine_d6d880(__int64*, __int64);
+__int64* game_hub_d6d880(__int64*, __int64);
 __int64* HandlePtr_d5bf40_alt1(__int64* result, __int64,
                                __int64*) __asm__("HandlePtr_d5bf40");
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_cacc00(__int64 result);
-__int64 GameRoutine_cae2c0(__int64, __int64*);
+__int64 GameHr_cacc00(__int64 result);
+__int64 GameHr_cae2c0(__int64, __int64*);
 __int64 GameRoutine_dbec20(__int64, __int64, __int64, char);
 __int64 GameRoutine_e22300(__int64, __int64, __int64*);
-__int64 GameRoutine_f71d40(__int64, __int64, __int64);
-__int64 GameRoutine_f72090(__int64, __int64);
+__int64 GameHr_f71d40(__int64, __int64, __int64);
+__int64 GameHr_f72090(__int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -133,11 +133,11 @@ __attribute__((swiftcall)) void
 EventManager_cbc0c0_alt1(PSEUDO_X8, unsigned __int64 result, __int64, __int64,
                          __int64) __asm__("EventManager_cbc0c0");
 void GameRoutine_6b7aa0_alt1(__int64, __int64*, __int64*,
-                             unsigned __int64) __asm__("GameRoutine_6b7aa0");
+                             unsigned __int64) __asm__("GameHr_6b7aa0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void HubEventNatives_d63b00(__int64 a1, unsigned __int8* a2, __int64** a3);
-__int64 GameRoutine_f7cb70(__int64 result, __int64);
+__int64 GameHr_f7cb70(__int64 result, __int64);
 extern __int64* GameData_212ef20;
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -1474,7 +1474,7 @@ _QWORD* hub_event_SetMid(__int64 a1, unsigned __int8* a2)
                     16 * v9);
     v12 = v11[1];
     if (v12 != 0 && *v11 == *(_QWORD*)(a1 + 8)) {
-      GameRoutine_cae2c0((__int64)v31_.v31, (__int64*)(v12 + 120));
+      GameHr_cae2c0((__int64)v31_.v31, (__int64*)(v12 + 120));
       v13 = *a2;
       if ((v13 & 1) != 0) {
         v14 = *((_QWORD*)a2 + 1);
@@ -1501,11 +1501,11 @@ _QWORD* hub_event_SetMid(__int64 a1, unsigned __int8* a2)
       else {
         v18 = 0;
       }
-      GameRoutine_d6d880((__int64*)(v18 + 120), (__int64)v31_.v31);
+      game_hub_d6d880((__int64*)(v18 + 120), (__int64)v31_.v31);
       *(_DWORD*)(v18 + 1208) = 0;
       v19 = *(_QWORD*)GameData_212dbb8[0];
       v20 = GameData_212ebb0[0];
-      if ((GameRoutine_f72090(*GameData_212ebb0[0],
+      if ((GameHr_f72090(*GameData_212ebb0[0],
                               *(_QWORD*)GameData_212dbb8[0] + 64LL) &
            1) != 0) {
         if (*(_BYTE*)(v18 + 80) == 1) {
@@ -1529,20 +1529,20 @@ _QWORD* hub_event_SetMid(__int64 a1, unsigned __int8* a2)
             *(unsigned int*)(v18 + 280);
         v34 = v23;
         v35 = vaddq_f32(v23, v25);
-        v27 = 1 << GameRoutine_f71d40(v26, (__int64)&v33, v19 + 64);
+        v27 = 1 << GameHr_f71d40(v26, (__int64)&v33, v19 + 64);
         v28 = *v20;
         *(_DWORD*)(v18 + 1208) |= v27;
-        v29 = 1 << GameRoutine_f71d40(v28, (__int64)&v34, v19 + 64);
+        v29 = 1 << GameHr_f71d40(v28, (__int64)&v34, v19 + 64);
         v30 = *v20;
         *(_DWORD*)(v18 + 1208) |= v29;
         v24 = *(_DWORD*)(v18 + 1208) |
-              (1 << GameRoutine_f71d40(v30, (__int64)&v35, v19 + 64));
+              (1 << GameHr_f71d40(v30, (__int64)&v35, v19 + 64));
       }
       else {
         v24 = *(_DWORD*)(v18 + 1208) | 1;
       }
       *(_DWORD*)(v18 + 1208) = v24;
-      return (_QWORD*)GameRoutine_cacc00((__int64)v31_.v31);
+      return (_QWORD*)GameHr_cacc00((__int64)v31_.v31);
     }
   }
   return result;
@@ -3425,7 +3425,7 @@ LABEL_9:
   memmove(v20, v17, v19);
 LABEL_33:
   v20[v19] = 0;
-  result = GameRoutine_e224c0(v11, v27, v25_.v25, a3);
+  result = GameHr_e224c0(v11, v27, v25_.v25, a3);
   if ((v25_.v25[0] & 1) != 0 && v25_.v26 != nullptr) {
     v23 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -4462,7 +4462,7 @@ void hub_event_SetDestinationOverride(__int64 a1)
       v16_.v17 = (__int64)(v13 + 1);
       v16_.v18 = v13 + 1;
       v16_.v19 = 1;
-      GameRoutine_f7cb70(v11 + 152, (__int64)&v16_.v16);
+      GameHr_f7cb70(v11 + 152, (__int64)&v16_.v16);
       if (v16_.v19 == 1 && v16_.v16 != nullptr) {
         v14 = *v12;
         v16_.v17 = (__int64)v16_.v16;
@@ -4566,7 +4566,7 @@ _QWORD* HubEventNatives_d67df0(__int64 a1, __int64 a2)
 
 LABEL_24:
   v16[v15] = 0;
-  result = (_QWORD*)GameRoutine_fb6f80(v12, v19);
+  result = (_QWORD*)game_hub_fb6f80(v12, v19);
   if ((v19[0] & 1) != 0 && ((char*)v19[2]) != nullptr) {
     v18 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

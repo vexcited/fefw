@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_dbd500(_QWORD* result, _QWORD*);
-__int64 GameRoutine_122f360(__int64 result);
+_QWORD* GameHr_dbd500(_QWORD* result, _QWORD*);
+__int64 GameHr_122f360(__int64 result);
 __int64 Unit_6ddce0(__int64);
 __int64 game_HashString(__int64 result);
 __int64 game_UnitItemList_Find_70f780(unsigned __int16*, __int64);
@@ -114,7 +114,7 @@ LABEL_28:
   if (v12 == 0) {
     goto LABEL_31;
   }
-  GameRoutine_dbd500(v18, (_QWORD*)(v2 + 828));
+  GameHr_dbd500(v18, (_QWORD*)(v2 + 828));
   v13 = game_UnitItemList_Find_70f780((unsigned __int16*)v18, v12);
   if ((v13 & 0x80000000) != 0) {
     goto LABEL_31;
@@ -197,14 +197,14 @@ unsigned __int64 game_script_1189020(unsigned __int64 result, __int64 a2)
                   LABEL_28:
                     v11 = v8[3];
                     if (v11 != 0) {
-                      GameRoutine_dbd500(v12, (_QWORD*)(v2 + 828));
+                      GameHr_dbd500(v12, (_QWORD*)(v2 + 828));
                       result = game_UnitItemList_Find_70f780(
                           (unsigned __int16*)v12, v11);
                       if ((result & 0x80000000) == 0) {
                         result = game_Unit_RemoveItem(v2, result);
                         if ((result & 1) != 0) {
                           *(_WORD*)(v2 + 20) |= 1u;
-                          return GameRoutine_122f360(v2);
+                          return GameHr_122f360(v2);
                         }
                       }
                     }

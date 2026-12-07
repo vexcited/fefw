@@ -5,17 +5,17 @@
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 _QWORD* HubTalkNatives_e13380(__int64, unsigned __int8**, _QWORD*, _QWORD*,
                               __int64, __int64, __int64, __int64);
-__int64* GameRoutine_d8bae0(__int64**, unsigned __int8*, __int64, __int64**);
-__int64 GameRoutine_16477d0(__int64, __int64, __int64, __int64);
-__int64 GameRoutine_16497b0(__int64, __int64);
+__int64* GameHr_d8bae0(__int64**, unsigned __int8*, __int64, __int64**);
+__int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
+__int64 game_menu_16497b0(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_d859a0(__int64);
+__int64 GameHr_d859a0(__int64);
 __int64 GameRoutine_d8b9c0(__int64, unsigned __int8*);
 __int64 HubTalkNatives_e14270(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-char* GameRoutine_a4dbe0(__int64, unsigned __int8*, char, void*);
+char* task_a4dbe0(__int64, unsigned __int8*, char, void*);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 (*GameData_1fe2c00[])();
 extern __int64 (*GameData_1fe2c80[])();
@@ -299,7 +299,7 @@ LABEL_9:
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v87 = COERCE_AS(__typeof__(v87),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      GameRoutine_16477d0(v69, v68, (__int64)v98_.v98, (__int64)v94_.v94),
+      GameHr_16477d0(v69, v68, (__int64)v98_.v98, (__int64)v94_.v94),
           v45 = COERCE_AS(__typeof__(v45),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v87 = COERCE_AS(__typeof__(v87),
@@ -314,7 +314,7 @@ LABEL_9:
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v87 = COERCE_AS(__typeof__(v87),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      GameRoutine_16477d0(v70, v66, (__int64)v96_.v96, (__int64)v94_.v94),
+      GameHr_16477d0(v70, v66, (__int64)v96_.v96, (__int64)v94_.v94),
           v45 = COERCE_AS(__typeof__(v45),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v87 = COERCE_AS(__typeof__(v87),
@@ -521,7 +521,7 @@ LABEL_9:
     v98_.v100 = 0xFFFF0006FFFF0005LL;
     v98_.v114 = 8;
     v98_.v101 = (__int64**)0xFFFF0008FFFF0007LL;
-    v35 = GameRoutine_a4dbe0(v34, v24, 0, v98_.v98),
+    v35 = task_a4dbe0(v34, v24, 0, v98_.v98),
     v45 = COERCE_AS(__typeof__(v45),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v87 = COERCE_AS(__typeof__(v87),
@@ -544,7 +544,7 @@ LABEL_9:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v87 = COERCE_AS(__typeof__(v87),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_16477d0(v49, v25, (__int64)v96_.v96, (__int64)v92_.v92),
+    GameHr_16477d0(v49, v25, (__int64)v96_.v96, (__int64)v92_.v92),
         v45 = COERCE_AS(__typeof__(v45),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v87 = COERCE_AS(__typeof__(v87),
@@ -559,7 +559,7 @@ LABEL_9:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v87 = COERCE_AS(__typeof__(v87),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    GameRoutine_16477d0(v50, v26, (__int64)v94_.v94, (__int64)v92_.v92),
+    GameHr_16477d0(v50, v26, (__int64)v94_.v94, (__int64)v92_.v92),
         v45 = COERCE_AS(__typeof__(v45),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v87 = COERCE_AS(__typeof__(v87),
@@ -629,7 +629,7 @@ LABEL_107:
       else {
         v75 = (__int64)(a1 + 73);
       }
-      GameRoutine_16497b0((__int64)v46, v75),
+      game_menu_16497b0((__int64)v46, v75),
           v45 = COERCE_AS(__typeof__(v45),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v87 = COERCE_AS(__typeof__(v87),
@@ -653,7 +653,7 @@ LABEL_107:
           ++v78;
         } while (v77 != 0);
         v96_.v96[0] = v98_.v98;
-        *((_DWORD*)GameRoutine_d8bae0(
+        *((_DWORD*)GameHr_d8bae0(
               (__int64**)(v76 + 424), (unsigned __int8*)v98_.v98,
               (__int64)std___1_piecewise_construct_ptr, v96_.v96) +
           14) = v78,
@@ -679,7 +679,7 @@ LABEL_107:
 LABEL_128:
   LOBYTE(v98_.v98[0]) = 22;
   strcpy((char*)v98_.v98 + 1, "YesNoDialog");
-  v80 = GameRoutine_d859a0((__int64)v98_.v98),
+  v80 = GameHr_d859a0((__int64)v98_.v98),
   v45 = COERCE_AS(__typeof__(v45),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v87 = COERCE_AS(__typeof__(v87),

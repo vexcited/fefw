@@ -6,13 +6,13 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 Dir_70dd80(_QWORD, _QWORD);
-__int64 GameRoutine_12274e0(_QWORD, _QWORD);
+__int64 GameHr_12274e0(_QWORD, _QWORD);
 __int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_682bc0(_QWORD, _QWORD);
+__int64 GameHr_682bc0(_QWORD, _QWORD);
 __int64 GameRoutine_82cfe0(__int64, __int16*);
-__int64 GameRoutine_82d270(__int64 result, __int16*);
-__int64 GameRoutine_867df0(__int64);
-__int64 GameRoutine_86ad40(__int64, __int16*);
+__int64 GameHr_82d270(__int64 result, __int16*);
+__int64 GameHr_867df0(__int64);
+__int64 game_86ad40(__int64, __int16*);
 __int64 GameRoutine_8aef60(_QWORD, _QWORD);
 __int64 GameRoutine_9a28e0(_QWORD);
 __int64 ProcProgress_86b660(_QWORD, _QWORD);
@@ -101,8 +101,8 @@ __int64* game_9a28e0(int);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64
 GameRoutine_12274e0_alt1(__int64 result,
-                         unsigned __int64*) __asm__("GameRoutine_12274e0");
-__int64 GameRoutine_867df0_alt1() __asm__("GameRoutine_867df0");
+                         unsigned __int64*) __asm__("GameHr_12274e0");
+__int64 GameRoutine_867df0_alt1() __asm__("GameHr_867df0");
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 ProcProgress_86b660_alt1(__int16*, int,
                                  long double) __asm__("ProcProgress_86b660");
@@ -126,7 +126,7 @@ bool StringIsEmpty_25eef0_alt1(unsigned __int8*) __asm__(
     "StringIsEmpty_25eef0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
-                                         __int64) __asm__("GameRoutine_682bc0");
+                                         __int64) __asm__("GameHr_682bc0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
@@ -162,7 +162,7 @@ __int64 ScheduleNatives_869280(__int64 result, __int16* a2)
     v7 = *(__int16*)(result + 8);
     *(_DWORD*)(result + 16) = *((_DWORD*)a2 + 2);
     *(_QWORD*)(result + 8) = v2;
-    GameRoutine_86ad40(result, (__int16*)(result + 8));
+    game_86ad40(result, (__int16*)(result + 8));
     if (v3 * v7 * v5 != 0) {
       v8 = game_script_hub_schedule_kHourCycles[v6 % 24];
     }
@@ -210,7 +210,7 @@ __int64 ScheduleNatives_869ba0(__int64 result, char a2)
       *(_BYTE*)(*(_QWORD*)(v2 + 48) + 3932768LL) &= ~8u;
     }
     else {
-      GameRoutine_82d270(game_GameModeData_instance_ + 40,
+      GameHr_82d270(game_GameModeData_instance_ + 40,
                          (__int16*)(result + 8));
     }
     v4 = game_9a28e0(17);

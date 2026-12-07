@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e7fde0(_QWORD, _QWORD, _QWORD, _QWORD, float, double);
+__int64 GameHr_e7fde0(_QWORD, _QWORD, _QWORD, _QWORD, float, double);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_2203490;
 extern __int64 as_g_thread_info;
@@ -288,14 +288,14 @@ LABEL_26:
   if (v11 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v11 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_e7fde0(v9 + 16, v21, v20, 0, a2, 0.0f);
+    GameHr_e7fde0(v9 + 16, v21, v20, 0, a2, 0.0f);
     result = std___1___shared_weak_count___release_weak(v11);
     if ((v17 & 1) != 0) {
       goto LABEL_31;
     }
     goto LABEL_30;
   }
-  result = GameRoutine_e7fde0(v9 + 16, v21, v20, 0, a2, 0.0f);
+  result = GameHr_e7fde0(v9 + 16, v21, v20, 0, a2, 0.0f);
   if ((v17 & 1) == 0) {
   LABEL_30:
     result = std___1___shared_weak_count___release_weak(v18);

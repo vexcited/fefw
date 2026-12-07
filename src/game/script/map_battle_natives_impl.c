@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7a98a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BattleUtil_7a98a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 game_script_StartWaitProc(void);
 __int64 game_script_WaitProc(void);
@@ -94,7 +94,7 @@ LABEL_6:
   }
   v14 = 0;
 LABEL_16:
-  if (GameRoutine_7a98a0(v14, v5, v6, a3) == 0) {
+  if (BattleUtil_7a98a0(v14, v5, v6, a3) == 0) {
     v19 = *v7;
     v20 = *(_QWORD*)(v19 +
                      8LL * (*(unsigned int (**)(__int64))(

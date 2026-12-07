@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_1188e20(__int64 result, __int64);
+__int64 game_script_1188e20(__int64 result, __int64);
 __int64 as_string_c_str(__int64);
 extern __int64 GameData_21ca310;
-unsigned __int64 GameRoutine_1189020(unsigned __int64 result, __int64);
-unsigned __int64 GameRoutine_682bc0(_QWORD*, __int64);
+unsigned __int64 game_script_1189020(unsigned __int64 result, __int64);
+unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 __int64 unit_item_Equip_117bca0(int a1, __int64 a2);
 __int64 unit_item_Equip_117bd00(__int64 a1, __int64 a2);
 unsigned __int64 unit_item_PutOff_117c190(int a1, __int64 a2);
@@ -27,7 +27,7 @@ __int64 unit_item_Equip_117bca0(int a1, __int64 a2)
     v3 = game_UnitPool_Get(v6);
   }
   v4 = as_string_c_str(a2);
-  return GameRoutine_1188e20((__int64)v3, v4);
+  return game_script_1188e20((__int64)v3, v4);
 }
 
 __int64 unit_item_Equip_117bd00(__int64 a1, __int64 a2)
@@ -45,7 +45,7 @@ __int64 unit_item_Equip_117bd00(__int64 a1, __int64 a2)
   __int64 v14;
 
   v3 = (_BYTE*)as_string_c_str(a1);
-  if (*v3 != 0 && (GameRoutine_682bc0(&v14, (__int64)v3), v14 != 0)) {
+  if (*v3 != 0 && (GameHr_682bc0(&v14, (__int64)v3), v14 != 0)) {
     v4 = *(_QWORD**)(GameData_21ca310 + 56);
     if (v4 != nullptr) {
       v5 = 250;
@@ -91,7 +91,7 @@ __int64 unit_item_Equip_117bd00(__int64 a1, __int64 a2)
   }
 LABEL_23:
   v12 = as_string_c_str(a2);
-  return GameRoutine_1188e20((__int64)v4, v12);
+  return game_script_1188e20((__int64)v4, v12);
 }
 
 unsigned __int64 unit_item_PutOff_117c190(int a1, __int64 a2)
@@ -108,7 +108,7 @@ unsigned __int64 unit_item_PutOff_117c190(int a1, __int64 a2)
     v3 = game_UnitPool_Get(v6);
   }
   v4 = as_string_c_str(a2);
-  return GameRoutine_1189020((unsigned __int64)v3, v4);
+  return game_script_1189020((unsigned __int64)v3, v4);
 }
 
 unsigned __int64 unit_item_PutOff_117c200(__int64 a1, __int64 a2)
@@ -126,7 +126,7 @@ unsigned __int64 unit_item_PutOff_117c200(__int64 a1, __int64 a2)
   __int64 v14;
 
   v3 = (_BYTE*)as_string_c_str(a1);
-  if (*v3 != 0 && (GameRoutine_682bc0(&v14, (__int64)v3), v14 != 0)) {
+  if (*v3 != 0 && (GameHr_682bc0(&v14, (__int64)v3), v14 != 0)) {
     v4 = *(_QWORD**)(GameData_21ca310 + 56);
     if (v4 != nullptr) {
       v5 = 250;
@@ -172,7 +172,7 @@ unsigned __int64 unit_item_PutOff_117c200(__int64 a1, __int64 a2)
   }
 LABEL_23:
   v12 = as_string_c_str(a2);
-  return GameRoutine_1189020((unsigned __int64)v4, v12);
+  return game_script_1189020((unsigned __int64)v4, v12);
 }
 
 #pragma GCC visibility pop

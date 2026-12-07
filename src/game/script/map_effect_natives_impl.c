@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_961d00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 EffectConst_961d00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
-__int64 GameRoutine_9629e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_9a4ac0(_QWORD, _QWORD);
+__int64 EffectConst_9629e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_9a4ac0(_QWORD, _QWORD);
 __int64 as_string_c_str(_QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 __int64 game_script_StartWaitProc(_QWORD);
@@ -109,7 +109,7 @@ LABEL_10:
                    80 * ((v8 + v7[9] - 1) % 0x33uLL) + 72);
 LABEL_14:
   v11 = as_string_c_str(v9);
-  v12 = GameRoutine_9a4ac0(v10, v11);
+  v12 = GameHr_9a4ac0(v10, v11);
   if (v12 == 0) {
     v16 = *v2;
     v17 = *(_QWORD*)(v16 +
@@ -302,7 +302,7 @@ LABEL_10:
                    80 * ((v18 + v17[9] - 1) % 0x33uLL) + 72);
 LABEL_14:
   v35 = as_string_c_str(v19);
-  v21 = GameRoutine_961d00(v20, &v35, a2, a3, a4, a5, a6 & 1);
+  v21 = EffectConst_961d00(v20, &v35, a2, a3, a4, a5, a6 & 1);
   if (v21 == 0) {
     v25 = *v12;
     v26 = *(_QWORD*)(v25 +
@@ -457,7 +457,7 @@ _QWORD* map_effect_Shoot_1168f80(_QWORD* result, unsigned int a2,
                    80 * ((v18 + v17[9] - 1) % 0x33uLL) + 72);
 LABEL_15:
   v34 = as_string_c_str(v15);
-  v20 = GameRoutine_9629e0(v19, &v34, a2, a3, v14, a5 & 1);
+  v20 = EffectConst_9629e0(v19, &v34, a2, a3, v14, a5 & 1);
   if (v20 == 0) {
     v24 = *v10;
     v25 = *(_QWORD*)(v24 +
