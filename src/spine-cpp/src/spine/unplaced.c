@@ -5,7 +5,7 @@
 __int64 DeviceChild_53d60(__int64, unsigned int*);
 __int64 GameHr_5ceb0(_QWORD*, __int64);
 __int64 GameHr_5df00(_QWORD*, unsigned int*);
-__int64 GameRoutine_19e10();
+__int64 GameHr_19e10();
 __int64 GameRoutine_651190(__int64);
 __int64 NvnDescriptorPool_57720(__int64, int*);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -106,7 +106,7 @@ LABEL_14:
   *(_QWORD*)(a1 + 72) = GameData_21322b8[0] + 2;
   v11 = *(_QWORD*)(a1 + 88);
   if (v11 != 0 && (*(_BYTE*)(a1 + 96) & 1) != 0) {
-    v12 = GameRoutine_19e10();
+    v12 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v12 +
                                                           40LL))(
         v12, v11, "/Program/Externals/Spine/include\\spine/SpineString.h", 206);
@@ -128,7 +128,7 @@ LABEL_14:
   *(_QWORD*)(a1 + 8) = GameData_1f50998;
   *(_QWORD*)(a1 + 16) = 0;
   if (v15 != 0) {
-    v16 = GameRoutine_19e10();
+    v16 = GameHr_19e10();
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v16 +
                                                           40LL))(
         v16, v15, "/Program/Externals/Spine/include\\spine/Vector.h", 206);

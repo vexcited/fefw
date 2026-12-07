@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10();
+__int64 GameHr_19e10();
 __int64 GameRoutine_3df80(_QWORD, _QWORD);
 __int64 GameRoutine_4e800(__int64, __int64, unsigned int);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -89,7 +89,7 @@ __int64 spine_11800(__int64* a1, unsigned __int64 a2, __int64 a3, char a4)
         v20 = v19;
       }
       a1[12] = v20;
-      v21 = GameRoutine_19e10();
+      v21 = GameHr_19e10();
       v22 = (*(__int64 (**)(__int64, __int64, __int64, const char*, __int64))(
           *(_QWORD*)v21 + 32LL))(
           v21, v18, 8LL * v20,

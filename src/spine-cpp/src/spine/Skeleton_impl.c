@@ -10,9 +10,9 @@ __int64 spine_Skin_getAttachment(_QWORD, _QWORD, _QWORD);
 __int64 spine_SlotData_getAttachmentName(_QWORD);
 __int64 spine_Slot_setAttachment(__int64 result, __int64);
 __int64* spine_Skeleton_setSkin(__int64* result, __int64 a2);
-__int64 GameRoutine_19e10();
-__int64 GameRoutine_1eec0(_QWORD);
-__int64 GameRoutine_4e000(__int64);
+__int64 GameHr_19e10();
+__int64 GameHr_1eec0(_QWORD);
+__int64 GameHr_4e000(__int64);
 __int64 spine_BoneData_getIndex(_QWORD);
 __int64 spine_BoneData_isSkinRequired(_QWORD);
 __int64 spine_ConstraintData_getOrder(_QWORD);
@@ -381,7 +381,7 @@ __int64 spine_cpp_src_spine_1ed60(__int64 result)
           v9 = (int)(float)((float)v6 * 0x1.c000000000000p+0f);
         }
         v2[12] = v9;
-        v10 = GameRoutine_19e10();
+        v10 = GameHr_19e10();
         result = (*(__int64 (**)(__int64, __int64, __int64, const char*,
                                  __int64))(*(_QWORD*)v10 + 32LL))(
             v10, v8, 8LL * v9,
@@ -398,7 +398,7 @@ __int64 spine_cpp_src_spine_1ed60(__int64 result)
           }
           v13 = 0;
           while (v13 < v2[7]) {
-            result = GameRoutine_4e000(*(_QWORD*)(v2[9] + 8 * v13++));
+            result = GameHr_4e000(*(_QWORD*)(v2[9] + 8 * v13++));
             if (v12 == v13) {
               return result;
             }
@@ -418,7 +418,7 @@ __int64 spine_cpp_src_spine_1ed60(__int64 result)
     v14 = __assert_fail("inIndex < _size",
                         "/Program/Externals/Spine/include\\spine/Vector.h", 162,
                         "operator[]");
-    return GameRoutine_1eec0(v14);
+    return GameHr_1eec0(v14);
   }
   return result;
 }

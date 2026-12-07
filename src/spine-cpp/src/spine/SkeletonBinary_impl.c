@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10();
+__int64 GameHr_19e10();
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 void spine_SkeletonBinary_readFloatArray(float a1, __int64 a2, __int64 a3,
                                          int a4, _QWORD* a5);
@@ -45,7 +45,7 @@ void spine_SkeletonBinary_readFloatArray(float a1, __int64 a2, __int64 a3,
     v13 = (int)(float)((float)(unsigned __int64)a4 * 0x1.c000000000000p+0f);
   }
   a5[2] = v13;
-  v14 = GameRoutine_19e10();
+  v14 = GameHr_19e10();
   for (a5[3] = (*(__int64 (**)(__int64, __int64, __int64, const char*,
                                __int64))(*(_QWORD*)v14 + 32LL))(
            v14, v12, 4LL * v13,
