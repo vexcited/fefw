@@ -14,7 +14,9 @@ void GameHr_a84f30(__int64, __int64, unsigned __int64, __int64,
                    unsigned __int64, int, __int64, int);
 void gfx_render_b3aee0(float32x4_t*);
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_a867a0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -36,7 +38,7 @@ __int64 game_menu_162c2a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                           _QWORD);
 __int64 GameHr_179c0a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ecb40(void);
+__int64 _Z14GameStub_ecb40v(void);
 __int64 ProcRegistry_65a640(_QWORD);
 __int64 Seq_a85600(_QWORD);
 __int64 TrickEntity_7d1480(_QWORD);
@@ -113,7 +115,9 @@ void game_character_CharacterAppearance_Setup(unsigned __int64, __int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcCharaMakeSeq_Destructor(__int64 a1);
@@ -528,13 +532,13 @@ bool ProcCharaMakeSeq_97c420(__int64 a1)
   v19 = *(_QWORD*)(*(_QWORD*)GameData_212c638 + 32LL);
   if (*(_QWORD*)(*(_QWORD*)GameData_212c638 + 24LL) == v19) {
     v20 = 0;
-    if ((GameRoutine_ecb40() & 1) != 0) {
+    if ((_Z14GameStub_ecb40v() & 1) != 0) {
       goto LABEL_21;
     }
     return true;
   }
   v20 = *(_QWORD*)(v19 - 8);
-  if ((GameRoutine_ecb40() & 1) == 0) {
+  if ((_Z14GameStub_ecb40v() & 1) == 0) {
     return true;
   }
 LABEL_21:

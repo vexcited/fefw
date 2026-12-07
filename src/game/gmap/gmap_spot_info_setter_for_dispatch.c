@@ -48,7 +48,7 @@ unsigned int* game_de7fb0(__int64, unsigned int*);
 void game_156c5d0(__int64, __int64, char);
 void game_156c910(__int64, const char*, int, ...);
 void __attribute__((noreturn)) GameRoutine_151cd70();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6e5c60();
 void __cxa_guard_release(__int64);
 void game_gmap_1659b80(__int64**);
@@ -654,7 +654,7 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
         }
         if (v97 != 0) {
           if (v97 >> 61 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v98 = fw_memory_HeapManager_Allocate(*v91, 8 * v97, 16, 0);
         }

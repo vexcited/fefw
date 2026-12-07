@@ -28,7 +28,8 @@ bool game_map_786420(_QWORD*, int, int, long double);
 bool game_map_Cursor_Impl_Tick(__int64*, __int64, double, double, double,
                                long double, long double, long double,
                                long double, long double);
-char* GameRoutine_6e7840(char*, char*, char*);
+char* _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+    char*, char*, char*);
 extern _UNKNOWN* GameData_212c960;
 extern _UNKNOWN GameData_1b47d78;
 extern __int128 GameData_1a82c50;
@@ -49,7 +50,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_g_game_setting_ptr;
 float math_Vec3_Angle(float32x4_t*, float32x4_t*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void game_map_a18af0(int*, int*, int*, __int64*);
 void game_map_a18eb0(int*, int*, int*, int*, int*, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -553,7 +555,9 @@ __int64 game_map_783be0(__int64 result, int* a2, int* a3, _QWORD* a4,
       }
       a5 -= v23;
       v11 -= v17;
-      v29 = (int*)GameRoutine_6e7840((char*)v18, (char*)a2, (char*)a3),
+      v29 = (int*)
+          _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+              (char*)v18, (char*)a2, (char*)a3),
       v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v31 = v29;
       if (v23 + v17 >= a5 + v11) {
@@ -794,7 +798,9 @@ __int64 game_map_7873a0(__int64 result, int* a2, int* a3, _QWORD* a4,
       }
       a5 -= v23;
       v11 -= v17;
-      v29 = (int*)GameRoutine_6e7840((char*)v18, (char*)a2, (char*)a3),
+      v29 = (int*)
+          _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+              (char*)v18, (char*)a2, (char*)a3),
       v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v31 = v29;
       if (v23 + v17 >= a5 + v11) {
@@ -2174,7 +2180,7 @@ LABEL_1:
         }
       }
     LABEL_169:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(float, "s0", "=w")),
           v115 =
@@ -4541,7 +4547,7 @@ void game_map_a18d30(int* a1, int* a2, int* a3, int* a4, __int64* a5)
       ((*(void (**)(__int64, int*))(*(_QWORD*)v23 + 48LL))(v23, &v28),
        v25 = *a5, v28 = v22, (v26 = *(_QWORD*)(v25 + 32)) == 0)) {
   LABEL_12:
-    GameRoutine_60a310(),
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
         v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s0", "=w")),
         v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -4612,7 +4618,7 @@ bool game_map_a190c0(int* a1, int* a2, __int64* a3)
                             PSEUDO_REGISTER(float, "s0", "=w")),
              v10 = *a3, v32 = v7, (v11 = *(_QWORD*)(v10 + 32)) == 0)) {
         LABEL_30:
-          GameRoutine_60a310(),
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
               v20 = COERCE_AS(__typeof__(v20),
                               PSEUDO_REGISTER(float, "s0", "=w")),
               v28 = COERCE_AS(__typeof__(v28),

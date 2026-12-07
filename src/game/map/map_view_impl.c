@@ -11,7 +11,8 @@ extern __int64* GameData_212c880[5];
 extern __int64* GameData_2130190[17];
 extern __int64* GameData_21301b8[12];
 void __attribute__((noreturn)) GameRoutine_1a02350(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_705570(void);
 __int64 MapView_1a020c0(__int64* a1, __int64 a2);
 __int64 MapView_1a02440_alt1(__int64 result,
@@ -25,8 +26,8 @@ __int64 fw_text_String_CopyTerminated_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
 GameRoutine_1a02350_alt1() __asm__("GameRoutine_1a02350");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

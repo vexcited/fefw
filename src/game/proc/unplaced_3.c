@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* RouteMenuItem_166e450(__int64, const char**, __int64, __int64, __int64);
 extern __int64 (*GameData_208a920[])();
 extern __int64 (*GameData_208a9a0[])();
@@ -102,7 +104,8 @@ LABEL_22:
   v12_.v12[1] = game_sound_PlayDecideLightSe_ptr[0];
   v17_.v17[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   v17_.v17[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(v17_.v17, v5 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v17_.v17, v5 + 144);
   if (v17_.v18 == v17_.v17) {
     v9 = 32;
   }
@@ -213,7 +216,8 @@ LABEL_22:
   v12_.v12[1] = game_sound_PlayDecideSe_ptr[0];
   v17_.v17[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   v17_.v17[1] = game_sound_PlayDecideSe_ptr[0];
-  GameRoutine_654050(v17_.v17, v5 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v17_.v17, v5 + 144);
   if (v17_.v18 == v17_.v17) {
     v9 = 32;
   }

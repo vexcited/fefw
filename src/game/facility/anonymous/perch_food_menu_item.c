@@ -5,7 +5,9 @@
 extern __int64 GameData_225b938;
 __int64 game_facility_anonymous_PerchFoodMenuItem_ACall_closure_Invoke();
 _QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 char* GameHr_67ed20(_QWORD*);
 extern __int64 (*GameData_2115048[])();
 extern __int64 (*GameData_21150c8[])();
@@ -108,7 +110,8 @@ LABEL_19:
   v21_.v21[1] = game_sound_PlayDecideLightSe_ptr[0];
   v23_.v23[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   v23_.v23[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(v23_.v23, v5 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v23_.v23, v5 + 144);
   if (v23_.v24 == v23_.v23) {
     v9 = 32;
   }

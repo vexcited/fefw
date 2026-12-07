@@ -107,7 +107,7 @@ extern int* GameData_212df08;
 void GameRoutine_10b4f00(__int64, __int64, __int64*);
 void IKFoot_10e4480_alt1(__int64*, unsigned __int64) __asm__("IKFoot_10e4480");
 void __attribute__((noreturn)) GameRoutine_10e5410();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3);
 float IKFoot_Unknown3(__int64 a1, float32x4_t a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -851,7 +851,7 @@ void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
               }
               if (v105 != 0) {
                 if (v105 > 0x333333333333333LL) {
-                  GameRoutine_60a210();
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                 }
                 v106 = 5 * v105;
                 v107 = fw_memory_HeapManager_Allocate(*v6, 80 * v105, 16, 0);
@@ -1702,7 +1702,7 @@ void IKFoot_10e4bc0(__int64* a1, unsigned __int64 a2)
     }
     if (v9 != 0) {
       if (v9 > 0x155555555555555LL) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v10 = a2;
       v11 = fw_memory_HeapManager_Allocate(

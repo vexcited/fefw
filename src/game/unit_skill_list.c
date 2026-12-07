@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_6fc650(_QWORD);
-__int64 GameRoutine_7fb7c0(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+        _QWORD);
 __int64 UnitSkillList_67efe0(_QWORD, _QWORD, _QWORD);
 __int64 UnitSkillList_84cc00(_QWORD, _QWORD, _QWORD);
 __int64 UnitSkillList_84cc00_alt1(__int64*, _DWORD*,
@@ -37,10 +39,12 @@ extern __int64 GameData_21c99b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD, _QWORD) __asm__("GameRoutine_60a310");
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD, _QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) GameRoutine_705570(void);
 bool game_UnitSkillList_Remove_alt1(__int64 a1, _WORD* a2, __int64 a3) __asm__(
     "game_UnitSkillList_Remove");
@@ -94,9 +98,15 @@ __int64 game_UnitSkillList_GetTotalValue_alt1(_QWORD*, __int64*) __asm__(
     "game_UnitSkillList_GetTotalValue");
 __int64 game_Unit_GetJob_alt1(__int64) __asm__("game_Unit_GetJob");
 bool game_HasActiveSkill_843420(_DWORD*, __int64);
-char** GameRoutine_7fb7c0_alt1(char** result, __int64, __int64,
-                               unsigned __int64) __asm__("GameRoutine_7fb7c0");
-char** GameRoutine_7fb930(char** result, __int64, __int64, unsigned __int64);
+char** GameRoutine_7fb7c0_alt1(
+    char** result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
+char**
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+    char** result, __int64, __int64, unsigned __int64);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int16* GameData_212cf20[6];
 extern __int64 (*GameData_1fa16e8[])();
@@ -108,8 +118,8 @@ extern __int64 (*GameData_1fa1968[])();
 extern __int64* GameData_212ceb0;
 extern __int64 GameData_212c998[148];
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_UnitSkillList_GetRangeAddImpl(__int64 a1, __int64 a2);
 bool UnitSkillList_850100(__int64 a1, __int64 a2);
 __int64 UnitSkillList_67efe0_alt1(__int64 result, __int64,
@@ -122,9 +132,12 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 bool game_UnitSkillList_Remove(__int64 a1, _WORD* a2);
 bool game_UnitSkillList_UpdateLearn(__int64 a1, __int64 a2);
-__int64*
-GameRoutine_7fb7c0_alt2(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_7fb7c0");
+__int64* GameRoutine_7fb7c0_alt2(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 __int64 game_UnitSkillList_GetUseFactorImpl(__int64 a1, __int64 a2);
 __int64* game_UnitSkillList_GetRangeAddImpl_lambda0_CloneInto(__int64 a1,
                                                               __int64 a2);
@@ -356,7 +369,7 @@ __int64 game_UnitSkillList_GetMaxValue(_QWORD* a1, __int64* a2, __int64 a3)
                       250LL)) &
            1) != 0) {
         if (v16_.v17 == nullptr) {
-          GameRoutine_60a310(0, a2, a3);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
         }
         (*(void (**)(_QWORD*, __int64))(*v16_.v17 + 48LL))(v16_.v17, v7 + v10);
         v13 = *v12;
@@ -632,7 +645,7 @@ __int64 game_UnitSkillList_GetTotalValue(_QWORD* a1, __int64* a2, __int64 a3)
                       250LL)) &
            1) != 0) {
         if (v16_.v17 == nullptr) {
-          GameRoutine_60a310(0, a2, a3);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
         }
         (*(void (**)(_QWORD*, __int64))(*v16_.v17 + 48LL))(v16_.v17, v7 + v10);
         v13 = *v12;
@@ -700,7 +713,7 @@ float game_UnitSkillList_GetTotalRatio(_QWORD* a1, __int64* a2, __int64 a3)
                       250LL)) &
            1) != 0) {
         if (v15_.v16 == nullptr) {
-          GameRoutine_60a310(0, a2, a3);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
         }
         (*(void (**)(_QWORD*, __int64))(*v15_.v16 + 48LL))(v15_.v16, v6 + v9);
         v12 = *v11;
@@ -770,7 +783,7 @@ __int64 game_UnitSkillList_GetWorkSkill(_QWORD* a1, __int64* a2, __int64 a3)
                       250LL)) &
            1) != 0) {
         if (v16_.v17 == nullptr) {
-          GameRoutine_60a310(0, a2, a3);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
         }
         (*(void (**)(_QWORD*, __int64))(*v16_.v17 + 48LL))(v16_.v17, v7 + v10);
         v13 = *v12;
@@ -838,7 +851,7 @@ __int64 game_UnitSkillList_IsVanish(__int64 a1, __int64 a2, __int64 a3)
                                8LL * (*(_DWORD*)(v7 + v9) & 0xFFF)) +
                     250LL) == 44) {
         if (v15_.v16 == nullptr) {
-          GameRoutine_60a310(0, a2, a3);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
         }
         (*(void (**)(_QWORD*, __int64))(*v15_.v16 + 48LL))(v15_.v16, v7 + v9);
         v12 = *v11;
@@ -1628,7 +1641,8 @@ bool UnitSkillList_850100(__int64 a1, __int64 a2)
   v9 = *(_QWORD*)(a1 + 40);
   v131_.v131[0] = v7;
   v131_.v132 = *(unsigned __int8*)(a2 + 499);
-  GameRoutine_7fb930((char**)(a1 + 56), v8, v9, (v9 - v8) >> 2);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+      (char**)(a1 + 56), v8, v9, (v9 - v8) >> 2);
   v10 = *(_QWORD*)a1;
   v11 = v133_.v133;
   *(_DWORD*)(a1 + 24) = 0;
@@ -2387,7 +2401,8 @@ __int64 game_UnitSkillList_EachDirectSkill_lambda0_Invoke(__int64 result,
   if (v3 != nullptr && *v3 != 0) {
     v4 = *(_QWORD*)(result + 48);
     if (v4 == 0) {
-      GameRoutine_60a310((unsigned __int8)v4, a2, a3);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v4, a2,
+                                                       a3);
     }
     return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 48LL))(
         v4, (__int64)a2);
@@ -2442,7 +2457,8 @@ __int64 game_UnitSkillList_EachIndirectSkill_lambda0_Invoke(__int64 a1,
                   80LL);
   if (v4 == nullptr || *v4 == 0) {
     if (result == 0) {
-      GameRoutine_60a310((unsigned __int8)result, a2, a3);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)result,
+                                                       a2, a3);
     }
     return (*(__int64 (**)(__int64))(*(_QWORD*)result + 48LL))(result);
   }
@@ -2492,7 +2508,7 @@ __int64 game_UnitSkillList_UpdateCommand_lambda0_Invoke(__int64 result,
       if (v12 != v13) {
         do {
           if (v22_.v23 == nullptr) {
-            GameRoutine_60a310(0, a2, a3);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
           }
           (*(void (**)(_QWORD*, int*))(*v22_.v23 + 48LL))(v22_.v23, v12);
           v14 = *v12++;
@@ -2591,7 +2607,7 @@ __int64 game_UnitSkillList_UpdateCommand_lambda1_Invoke(__int64 result,
       if (v12 != v13) {
         do {
           if (v22_.v23 == nullptr) {
-            GameRoutine_60a310(0, a2, a3);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
           }
           (*(void (**)(_QWORD*, int*))(*v22_.v23 + 48LL))(v22_.v23, v12);
           v14 = *v12++;
@@ -2690,7 +2706,7 @@ __int64 game_UnitSkillList_UpdateCommand_lambda2_Invoke(__int64 result,
       if (v12 != v13) {
         do {
           if (v22_.v23 == nullptr) {
-            GameRoutine_60a310(0, a2, a3);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
           }
           (*(void (**)(_QWORD*, int*))(*v22_.v23 + 48LL))(v22_.v23, v12);
           v14 = *v12++;
@@ -2789,7 +2805,7 @@ __int64 game_UnitSkillList_UpdateCommand_lambda3_Invoke(__int64 result,
       if (v12 != v13) {
         do {
           if (v22_.v23 == nullptr) {
-            GameRoutine_60a310(0, a2, a3);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
           }
           (*(void (**)(_QWORD*, int*))(*v22_.v23 + 48LL))(v22_.v23, v12);
           v14 = *v12++;
@@ -3119,7 +3135,7 @@ __int64 game_UnitSkillList_UpdateCommand_lambda5_Invoke(__int64 result,
       }
       if (v12 != 0) {
         if (v12 >> 61 != 0) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v13 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);

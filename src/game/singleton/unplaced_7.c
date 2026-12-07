@@ -2,17 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_579230(_QWORD* result);
+_QWORD* _Z15GameStub_579230m(_QWORD* result);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
-__int64 GameRoutine_576880(_QWORD);
+__int64 _Z15GameStub_576880v(_QWORD);
 __int64 GameHr_578430(__int64);
-__int64 GameRoutine_606390(_QWORD);
-__int64 GameRoutine_606680(_QWORD, _QWORD);
+__int64 _Z15GameStub_606390v(_QWORD);
+__int64 _Z15GameStub_606680v(_QWORD, _QWORD);
 __int64 MultiArcResourceAccessor_DeletingDestructor(_QWORD*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*ui_Layout_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_singleton_1361880(_QWORD* a1);
 
@@ -78,7 +79,7 @@ __int64 game_singleton_1361880(_QWORD* a1)
     v10 = a1[294];
     v25 = v9;
     if (v10 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     (*(void (**)(__int64, __int64))(*(_QWORD*)v10 + 48LL))(v10, (__int64)&v25);
   }
@@ -120,13 +121,13 @@ __int64 game_singleton_1361880(_QWORD* a1)
       } while (v15 != a1 + 284);
     }
   }
-  GameRoutine_606680(a1 + 275, v7);
-  GameRoutine_606390(a1 + 248);
+  _Z15GameStub_606680v(a1 + 275, v7);
+  _Z15GameStub_606390v(a1 + 248);
   gxc_GpuMemory_Destroy_GpuMemory(a1 + 244);
   gxc_GpuMemory_Destroy_GpuMemory(a1 + 230);
   GameHr_578430((__int64)(a1 + 86));
-  GameRoutine_576880(a1 + 32);
-  GameRoutine_579230(a1 + 19);
+  _Z15GameStub_576880v(a1 + 32);
+  _Z15GameStub_579230m(a1 + 19);
   MultiArcResourceAccessor_DeletingDestructor(a1 + 10);
   v18 = a1[7];
   if (v18 != 0) {

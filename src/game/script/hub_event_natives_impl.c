@@ -5,9 +5,13 @@
 _QWORD* HandlePtr_d5bf40(_QWORD* result, __int64, __int64*);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6b7aa0(_QWORD);
-__int64 GameRoutine_cb4e70(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 game_hub_fb6f80(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cb40c0(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cb4210(_QWORD, _QWORD);
@@ -63,8 +67,9 @@ __int64 hub_event_PushArrangementCharaPid_alt1(__int64 a1, __int64 a2) __asm__(
     "hub_event_PushArrangementCharaPid");
 __int64 hub_event_PushArrangementCharaAnimOnetime(__int64 a1, __int64 a2,
                                                   float a3);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 __attribute__((swiftcall)) void EventDispos_d82a40(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 __attribute__((swiftcall)) void EventManager_cbc0c0(PSEUDO_X8, _QWORD, _QWORD,
@@ -105,8 +110,10 @@ extern __int64 GameData_212dbf8;
 extern __int64 GameData_212dc68;
 extern char GameData_1a9f09e;
 extern char game_hub_g_no_map;
-unsigned __int64 GameRoutine_25eca0(__int64*, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+unsigned __int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+    __int64*, __int64);
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_cdcc10();
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 __attribute__((swiftcall)) void
@@ -146,8 +153,9 @@ __attribute__((swiftcall)) void hub_event_GetCharaExitPosDefault(PSEUDO_X8 x8_,
 void hub_event_SetDestinationOverride(__int64 a1);
 __int64 GameHr_dbec20(__int64, __int64, __int64, char);
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-unsigned __int64
-GameRoutine_25eca0_alt1(__int64*, const char*) __asm__("GameRoutine_25eca0");
+unsigned __int64 GameRoutine_25eca0_alt1(__int64*, const char*) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+    "9allocatorIcEEEC2B8nn190107ILi0EEEPKc");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_e22300(__int64, __int64, __int64*);
 void hub_event_AddEventAccess(__int64 a1, unsigned __int8* a2);
@@ -166,8 +174,9 @@ void hub_event_StartSelectExMenu(__int64 a1, double a2, double a3, double a4,
                                  double a9, __int64 a10, __int64 a11,
                                  __int64 a12, __int64 a13, __int64 a14,
                                  __int64 a15, __int64 a16);
-_QWORD* GameRoutine_cb4e70_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_cb4e70");
+_QWORD* GameRoutine_cb4e70_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_");
 __int64*
 HubCharacterNatives_cb40c0_alt1(__int64*,
                                 __int64*) __asm__("HubCharacterNatives_cb40c0");

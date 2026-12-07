@@ -4,7 +4,7 @@
 
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_cdcc10();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3,
@@ -81,7 +81,7 @@ __int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3,
           v18 = v16;
         }
         if (v18 >> 60 != 0) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v19 = fw_memory_HeapManager_Allocate(*v9, 16 * v18, 16, 0);
         HIDWORD(a4) = DWORD1(v28);

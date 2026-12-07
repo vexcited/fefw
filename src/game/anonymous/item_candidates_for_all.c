@@ -13,7 +13,8 @@ void __attribute__((noreturn)) GameRoutine_12f2f30(void);
 void __attribute__((noreturn)) GameRoutine_12f2f50(void);
 void __attribute__((noreturn)) GameRoutine_12f2f70(void);
 void __attribute__((noreturn)) GameRoutine_12f2f90(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_anonymous_ItemCandidatesForAll_Prepare_closure3_Invoke_alt1(
     __int64 result, int* a2,
     unsigned __int16* a3) __asm__("game_anonymous_ItemCandidatesForAll_Prepare_"
@@ -38,7 +39,9 @@ __attribute__((swiftcall)) void
 game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8, __int64, unsigned __int16*,
                                       __int64);
 __int64 game_12f2800(__int64 result, __int64, __int64, __int64);
-__int64 GameRoutine_15b59e0(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 GameHr_6c6da0(__int64);
 __int64 ItemCandidatesForAll_12f1580_alt1(__int64, _DWORD*) __asm__(
     "ItemCandidatesForAll_12f1580");
@@ -92,9 +95,10 @@ void __attribute__((noreturn))
 GameRoutine_12f2f70_alt1() __asm__("GameRoutine_12f2f70");
 void __attribute__((noreturn))
 GameRoutine_12f2f90_alt1() __asm__("GameRoutine_12f2f90");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
-void __attribute__((noreturn)) GameRoutine_60a310();
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_6c1f60();
 __n128
 ItemCandidatesForAll_12eff40_alt1() __asm__("ItemCandidatesForAll_12eff40");
@@ -588,7 +592,8 @@ void ItemCandidatesForAll_12eff40()
   v211_.v215 = (__int64*)&v211_.v211;
   v211_.v211 = (__int64 (***)(void))(GameData_2131908[0] + 16);
   v211_.v212 = &v234_.v234;
-  GameRoutine_15b59e0((__int64)&v211_.v211);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)&v211_.v211);
   if (v211_.v215 == (__int64*)&v211_.v211) {
     v4 = 32;
   }
@@ -1106,7 +1111,7 @@ LABEL_177:
       if ((*((_BYTE*)v110 + 7) & 1) == 0) {
         if (v234_.v237 == nullptr) {
         LABEL_431:
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         if ((((__int64 (*)(__int64 (***)(void), __int16*))(*v234_.v237)[6])(
                  v234_.v237, v110) &

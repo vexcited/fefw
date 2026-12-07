@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_9312c0(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_hub_anonymous_ce2bc0(_QWORD, _QWORD);
@@ -163,7 +165,8 @@ __int64 NamingRideMenuItem_Unknown25(__int64 a1)
     v37_.v41 = 0;
     v37_.v42 = 0;
     v37_.v43 = 0;
-    GameRoutine_930b90(v37_.v37, *(_QWORD*)(v17 + 120) + (v16 << 6));
+    _ZN4game4Unit9VariablesaSERKS1_(v37_.v37,
+                                    *(_QWORD*)(v17 + 120) + (v16 << 6));
     if ((v24_.v24 & 1) != 0) {
       v18 = v24_.v26;
     }
@@ -186,7 +189,8 @@ __int64 NamingRideMenuItem_Unknown25(__int64 a1)
     else {
       LOWORD(v37_.v41) = 0;
     }
-    GameRoutine_6e3b50(&v37_.v38, v37_.v39);
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        &v37_.v38, v37_.v39);
     v37_.v39 = 0;
     v37_.v40 = 0;
     v37_.v38 = &v37_.v39;
@@ -205,7 +209,8 @@ __int64 NamingRideMenuItem_Unknown25(__int64 a1)
     else {
       v20 = 0;
     }
-    GameRoutine_6e3b50(&v37_.v38, v20);
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        &v37_.v38, v20);
     v13 = v24_.v24 & 1;
   }
   if (v13 != 0 && v24_.v26 != nullptr) {

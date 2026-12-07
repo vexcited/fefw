@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void Manager_a501f0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void Manager_a503b0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void fs_a50740(PSEUDO_X8, __int64, __int64);
@@ -109,7 +111,8 @@ unsigned __int8* game_talk_1134110(unsigned __int8* result)
         SpineModel_64dde0(v12, v16, v17);
       }
       else if ((v11 & 1) != 0) {
-        GameRoutine_64df20(v12, *(_QWORD*)(v1 + 1216), *(_QWORD*)(v1 + 1208));
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            v12, *(_QWORD*)(v1 + 1216), *(_QWORD*)(v1 + 1208));
       }
       else {
         v13 = *(_QWORD*)(v1 + 1208);

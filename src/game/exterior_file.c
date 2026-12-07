@@ -3,13 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_66bfc0(_QWORD);
-__int64 GameRoutine_8fd4c0(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_12ExteriorDataES1_E12AddShortHashEjPS1_(_QWORD,
+                                                                     _QWORD,
+                                                                     _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ExteriorFile_Unknown4_alt1(__int64 a1) __asm__("ExteriorFile_Unknown4");
 __int64 Resources_66bfc0(unsigned __int64*);
-void GameRoutine_8fd4c0_alt1(__int64, unsigned int,
-                             __int64) __asm__("GameRoutine_8fd4c0");
+void GameRoutine_8fd4c0_alt1(__int64, unsigned int, __int64) __asm__(
+    "_ZN4game8DataFileINS_12ExteriorDataES1_E12AddShortHashEjPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ExteriorFile_Unknown4(__int64 a1);

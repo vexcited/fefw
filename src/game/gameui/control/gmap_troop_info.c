@@ -13,7 +13,8 @@ __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_2001710[])();
 float LayoutAccessor_15637c0(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* game_gameui_control_GmapTroopInfo_SetInfoEnemy(__int64 a1, __int64 a2,
                                                        char a3);
 __int64 GmapTroopInfo_1010590(_QWORD* a1);
@@ -52,8 +53,8 @@ unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*, _QWORD*,
 void game_156c910(__int64, __int64, int, ...);
 void LayoutAccessor_1562680_alt1(__int64*, __int64,
                                  float) __asm__("LayoutAccessor_1562680");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gameui_control_GmapTroopInfo_SetInfoPlayerOther(__int64 a1,
                                                              __int64 a2,
                                                              char a3);

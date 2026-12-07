@@ -71,7 +71,8 @@ void __attribute__((noreturn)) GameRoutine_1812db0(void);
 void __attribute__((noreturn)) GameRoutine_1812dd0(void);
 void __attribute__((noreturn)) GameRoutine_1812df0(void);
 void __attribute__((noreturn)) GameRoutine_1812e10(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_cutscene_ActorList_SetupSorted_lambda0_Invoke(__int64 a1,
                                                            __int64* a2);
 __int64 game_cutscene_ActorList_SetupSorted_lambda1_Invoke(__int64 a1,
@@ -161,7 +162,8 @@ extern __int64 (*GameData_20def80[])();
 extern __int64 (*GameData_20df000[])();
 extern __int64 (*GameData_20df080[])();
 void game_cutscene_18190a0(__int64, unsigned int*, int*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_cutscene_ActorList_SetupSorted(__int64 a1, __int64 a2, __int64 a3);
@@ -928,7 +930,7 @@ LABEL_141:
               LABEL_173:
                 v44 = v41[8];
                 if (v44 == 0) {
-                  GameRoutine_60a310();
+                  _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
                 }
                 (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v44 + 48LL))(v44,
                                                                        v35);
@@ -1130,7 +1132,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -1283,7 +1285,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -1622,7 +1624,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -1871,7 +1873,7 @@ LABEL_8:
       v19 = v17;
     }
     if (v19 >> 60 != 0) {
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
     v20 = fw_memory_g_heap_manager_ptr;
     v21 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2241,7 +2243,7 @@ LABEL_8:
       v19 = v17;
     }
     if (v19 >> 60 != 0) {
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
     v20 = fw_memory_g_heap_manager_ptr;
     v21 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2424,7 +2426,7 @@ LABEL_8:
       v19 = v17;
     }
     if (v19 >> 60 != 0) {
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
     v20 = fw_memory_g_heap_manager_ptr;
     v21 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2695,7 +2697,7 @@ LABEL_8:
       v19 = v17;
     }
     if (v19 >> 60 != 0) {
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
     v20 = fw_memory_g_heap_manager_ptr;
     v21 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2906,7 +2908,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3059,7 +3061,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3212,7 +3214,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3365,7 +3367,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3519,7 +3521,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3672,7 +3674,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3825,7 +3827,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -3978,7 +3980,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -4131,7 +4133,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);
@@ -4284,7 +4286,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 60 != 0) {
-    GameRoutine_60a210(v3);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
   }
   v19 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        16 * v18, 16, 0);

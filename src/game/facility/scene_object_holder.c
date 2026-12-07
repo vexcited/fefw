@@ -6,8 +6,10 @@ void __attribute__((noreturn)) SceneObjectHolder_DeletingDestructor()
 {
   __udf(0x8002u);
 };
-__int64 GameRoutine_13fec20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1462280(_QWORD, _QWORD, _QWORD);
+__int64 _ZNK3wld6search12ModuleFinderINS0_11ModelModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD, _QWORD, _QWORD);
+__int64 _ZNK3wld6search12ModuleFinderINS0_13LocatorModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD, _QWORD, _QWORD);
 __int64 LocatorModule_a7bee0(_QWORD, _QWORD);
 __int64 GameHr_bd3bc0(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -20,7 +22,8 @@ __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN GameData_21ec970;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21ec968;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_d48080(void);
 __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2);
 void game_facility_SceneObjectHolder_HideBindEffect_lambda0_Invoke(__int64 a1,
@@ -69,7 +72,8 @@ __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2)
     v13 = a1[1];
     v29 = 0;
     v30 = &v29;
-    GameRoutine_13fec20(&v30, &v30, *(_QWORD*)(v13 + 8));
+    _ZNK3wld6search12ModuleFinderINS0_11ModelModuleEEclERKS3_PKNS0_4NodeE(
+        &v30, &v30, *(_QWORD*)(v13 + 8));
     v7 = v29;
     if (v29 == 0) {
       return v7;
@@ -77,7 +81,8 @@ __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2)
     v14 = a1[1];
     v29 = 0;
     v30 = &v29;
-    GameRoutine_1462280(&v30, &v30, *(_QWORD*)(v14 + 8));
+    _ZNK3wld6search12ModuleFinderINS0_13LocatorModuleEEclERKS3_PKNS0_4NodeE(
+        &v30, &v30, *(_QWORD*)(v14 + 8));
     v2 = v29;
     a1[2] = v29;
     if (v2 == 0) {
@@ -120,7 +125,7 @@ __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2)
         }
         if (v22 != 0) {
           if (v22 >> 61 != 0) {
-            GameRoutine_60a210(v9);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(v9);
           }
           v23 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v22, 16, 0);

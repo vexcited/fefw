@@ -87,7 +87,8 @@ extern __int64 GameData_212c608[2];
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64 game_g_game_setting_ptr;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_688200();
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_menu_15cf5a0(__int64 a1);
@@ -779,7 +780,7 @@ LABEL_19:
             v52 = v51;
             v142[0] = v51;
             if (v143_.v144 == nullptr) {
-              GameRoutine_60a310();
+              _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
             }
             if (((*(__int64 (**)(_QWORD*, _QWORD*))(*v143_.v144 + 48LL))(
                      v143_.v144, v142) &

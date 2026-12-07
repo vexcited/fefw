@@ -11,7 +11,7 @@ __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_anonymous_RuntimeTalk_GetCondition(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_9cc3b0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_menu_184d360(__int64* a1, __int64* a2);
@@ -111,7 +111,7 @@ void game_menu_184d360(__int64* a1, __int64* a2)
                 }
                 if (v22 != 0) {
                   if (v22 >> 61 != 0) {
-                    GameRoutine_60a210();
+                    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                   }
                   v23 = fw_memory_HeapManager_Allocate(
                       *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v22, 16, 0);

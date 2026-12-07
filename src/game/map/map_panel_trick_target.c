@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f85d20(_QWORD);
+__int64 _Z21GameMapDestroy_f85d20m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_map_MapPanelTrickTarget_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -67,8 +67,10 @@ extern __int64 GameData_2226690;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern unsigned __int8 GameData_1b41abf[17];
 float32x4_t* game_map_f54fe0(float32x4_t* result);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_MapPanelTrickTarget_UpdateTarget(__int64 a1);
@@ -109,11 +111,11 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameHr_f85860(__int64, __int64);
-void GameRoutine_f85d20_alt1(_QWORD*) __asm__("GameRoutine_f85d20");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void GameRoutine_f85d20_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f85d20m");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_74e1f0_alt1() __asm__("GameRoutine_74e1f0");
 void __attribute__((noreturn))
@@ -1787,7 +1789,7 @@ void MapPanelTrickTarget_Unknown4(__int64 a1)
 __int64 MapPanelTrickTarget_Destructor(_QWORD* a1)
 {
   *a1 = game_map_MapPanelTrickTarget_vtable;
-  return GameRoutine_f85d20(a1[3]);
+  return _Z21GameMapDestroy_f85d20m(a1[3]);
 }
 
 void MapPanelTrickTarget_DeletingDestructor(__int64 a1)

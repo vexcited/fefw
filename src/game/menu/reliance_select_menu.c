@@ -44,7 +44,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 RelianceSelectMenu_Unknown96(__int64 a1);
 __int64 RelianceSelectMenu_Unknown88(__int64 a1);
@@ -185,7 +186,8 @@ extern __int64 GameData_21ca310;
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_menu_RelianceSelectMenu_ZLCall(__int64 a1);
 void game_menu_RelianceSelectMenu_AddItemList(__int64 a1);
 __int64 RelianceSelectMenu_184dea0(unsigned int a1, char a2, __int64 a3);
@@ -731,7 +733,7 @@ __int64 RelianceSelectMenu_Unknown142(__int64 result, __int64* a2)
       }
       if (v11 != 0) {
         if (v11 > 0x666666666666666LL) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v12 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 40 * v11, 16, 0);
@@ -1522,7 +1524,7 @@ void game_menu_RelianceSelectMenu_AddItemList(__int64 a1)
       v50 = *(_QWORD*)(v11 + 8 * i);
       if (v46_.v48 == nullptr) {
       LABEL_95:
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       if (((*(__int64 (**)(__int64*, __int64*))(*v46_.v48 + 48))(v46_.v48,
                                                                  &v50) &
@@ -1899,7 +1901,7 @@ __int64 RelianceSelectMenu_184dea0(unsigned int a1, char a2, __int64 a3)
                 v53 = v20;
                 if (v28 == 0) {
                 LABEL_102:
-                  GameRoutine_60a310();
+                  _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
                 }
                 result = (*(__int64 (**)(__int64, _QWORD**))(*(_QWORD*)v28 +
                                                              48LL))(v28, &v53);

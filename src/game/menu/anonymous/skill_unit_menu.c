@@ -74,7 +74,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 int* GameHr_932460(unsigned __int8*, __int64*);
 void GameRoutine_157e0f0(__int64*, __int64, _BYTE*);
 void __attribute__((noreturn)) GameRoutine_15baa10();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __attribute__((noreturn)) String_60a230();
@@ -194,7 +194,7 @@ void SkillUnitMenu_Unknown85(__int64 a1)
               }
               if (v19 != 0) {
                 if (v19 >> 60 != 0) {
-                  GameRoutine_60a210();
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                 }
                 v20 = v11;
                 v21 = fw_memory_HeapManager_Allocate(*v9, 16 * v19, 16, 0);

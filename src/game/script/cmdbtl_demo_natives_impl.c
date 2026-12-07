@@ -8,7 +8,7 @@ struct PseudoSret {
 __int64 CmdBtlWindow_17c8500(__int64);
 __int64 CmdBtlWindow_17c8620(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CmdbtlPartyNatives_e73d00(_QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_1627bf0(_QWORD);
 __int64 game_telop_177ba70(_QWORD, _QWORD, _QWORD);
 __int64 CmdBtlCombatWindow_17c1f00(__int64);
@@ -16,7 +16,9 @@ __int64 CmdBtlCombatWindow_17c2410(__int64 result, unsigned __int64 a2,
                                    unsigned int a3);
 __int64 CmdBtlCombatWindow_17c2620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17c89c0(_QWORD);
+__int64
+    _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 GameRoutine_e734e0(_QWORD);
 __int64 GameRoutine_e9cd90(_QWORD);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
@@ -65,7 +67,9 @@ __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 void CmdBtlParty_e734e0(__int64);
 void CmdBtlWindow_17c8620_alt1(__int64, __int64*, char,
                                char) __asm__("CmdBtlWindow_17c8620");
-void GameRoutine_17c89c0_alt1(__int64*) __asm__("GameRoutine_17c89c0");
+void GameRoutine_17c89c0_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE19__add_back_capacityEv");
 void CmdbtlDemoNatives_10092c0(__int64 a1, __int64 a2);
 
 __int64 CmdbtlDemoNatives_f636a0(__int64 result)
@@ -108,7 +112,8 @@ __int64 CmdbtlDemoNatives_f636a0(__int64 result)
   }
   v8 = *(_QWORD*)(v1 + 80) + *(_QWORD*)(v1 + 72);
   if (v7 == v8) {
-    GameRoutine_17c89c0(v1 + 40);
+    _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        v1 + 40);
     v4 = *(_QWORD*)(v1 + 48);
     v8 = *(_QWORD*)(v1 + 80) + *(_QWORD*)(v1 + 72);
   }
@@ -275,7 +280,7 @@ __int64 CmdbtlDemoNatives_f63a30(__int64 a1)
   snd_play_ff2d0((void*)(v3), "SE_SYS_HPGauge_Up_lp", "SE_SYS_HPGauge_Up_lp",
                  v4, 0, 65537, 0, 0.0f, 1.0f);
   snd_Fade_Destroy_Fade(v4);
-  result = GameRoutine_112180(a1 + 168, v3);
+  result = _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 168, v3);
   *(_BYTE*)(a1 + 156) = 1;
   return result;
 }

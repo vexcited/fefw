@@ -40,8 +40,10 @@ extern __int64 game_gmap_GmapClock_instance_;
 extern __int64* GameData_2130e70;
 extern char GameData_1aeb3a4[];
 void __attribute__((noreturn)) GameRoutine_14c2010(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 void __attribute__((noreturn)) GameRoutine_667c50(void);
 __int64 GmapSituation_14d7f60();
 __int64 GmapSituation_14daf80();
@@ -135,8 +137,8 @@ extern __int64 GameData_21316c8;
 extern const char GameData_1a990db[];
 unsigned int* BladeResonance_14b7a80(__int64);
 void __attribute__((noreturn)) GameRoutine_14bec90(void);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) GameRoutine_8875e0(void);
 __int64 game_gmap_GmapSituation_CalcDivideCorps();
 __int64 GmapSituation_14da880();
@@ -206,8 +208,8 @@ extern __int64 GameData_212cf80[5];
 extern __int64 GameData_21f4960;
 extern __int64 GameData_21f4968;
 extern __int64 GameData_22416b0;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2(_QWORD, _QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2(_QWORD, _QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gmap_GmapSituation_CalcExplore();
 __int64 game_gmap_GmapSituation_CalcBanquet(__int64 a1, __int64 a2);
 __int64 GmapSituation_14d7700();
@@ -246,8 +248,8 @@ void GameRoutine_15446c0_alt1(__int64*,
                               const char***) __asm__("GameHr_15446c0");
 void __attribute__((noreturn))
 GameRoutine_14c2010_alt1() __asm__("GameRoutine_14c2010");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_667c50_alt1() __asm__("GameRoutine_667c50");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -5125,7 +5127,7 @@ __int64 GmapSituation_14dbeb0(__int64 result)
     }
     if (v11 != 0) {
       if (v11 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v12 = result;
       v13 = fw_memory_HeapManager_Allocate(

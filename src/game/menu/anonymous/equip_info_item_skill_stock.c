@@ -49,15 +49,19 @@ _QWORD* MenuItem_188b5e0(_QWORD* result, __int64);
 __attribute__((swiftcall)) void EquipInfoItem_SkillStock_16cce20_alt1(
     PSEUDO_X8, __int64, _QWORD**, _QWORD*,
     _QWORD*) __asm__("EquipInfoItem_SkillStock_16cce20");
-__attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD*,
-                                                    _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_15dd090(PSEUDO_X8);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, _QWORD*, _QWORD*);
+__attribute__((swiftcall)) void
+    _ZN2ui6Layout10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+        PSEUDO_X8);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void game_menu_16cccb0(PSEUDO_X8, __int64);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
-__int64 GameRoutine_16ccdc0(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj64EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 char* game_util_Format(const char*, ...);
@@ -330,7 +334,8 @@ LABEL_6:
               std___1___shared_weak_count___release_weak_alt3(v36);
             }
           LABEL_58:
-            GameRoutine_16ccdc0((__int64)&v53_.v57_.v57);
+            _ZNSt3__110shared_ptrIN4game11UnrecoveredILj64EEEED2B8nn210108Ev(
+                (__int64)&v53_.v57_.v57);
           LABEL_59:
             if (atomic_fetch_add((atomic_ullong* volatile)(v31 + 8),
                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -375,7 +380,8 @@ LABEL_6:
           std___1___shared_weak_count___release_weak_alt3(v43);
         }
       LABEL_54:
-        GameRoutine_16ccdc0((__int64)&v53_.v57_.v57);
+        _ZNSt3__110shared_ptrIN4game11UnrecoveredILj64EEEED2B8nn210108Ev(
+            (__int64)&v53_.v57_.v57);
         if (v31 != 0) {
           goto LABEL_59;
         }

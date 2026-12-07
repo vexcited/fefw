@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8f0320(_QWORD, _QWORD, __int64, __int64);
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj4EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    _QWORD, _QWORD, __int64, __int64);
 __int64
 game_evt_demo_SceneObjectWork_SceneObjectWork_lambda0_Invoke(__int64 a1,
                                                              _QWORD* a2);
@@ -19,7 +21,8 @@ __int64 game_evt_demo_SceneObjectWork_SceneObjectWork_lambda0_Invoke(__int64 a1,
   result = v2 + 32;
   if ((_QWORD*)(v2 + 32) != a2) {
     result =
-        GameRoutine_8f0320(result, *a2, a2[1], (__int64)(a2[1] - *a2) >> 3);
+        _ZNSt3__16vectorIPN4game11UnrecoveredILj4EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+            result, *a2, a2[1], (__int64)(a2[1] - *a2) >> 3);
   }
   *(_BYTE*)(v2 + 88) = 0;
   return result;

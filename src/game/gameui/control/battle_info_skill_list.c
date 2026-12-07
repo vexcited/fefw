@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_15abc70(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui6Layout10GetControlIN4game6gameui7control9IconSkillEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_18b3e30(void);
 __int64 GameHr_576740(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
@@ -25,12 +27,14 @@ extern __int64 (
 extern __int64 (*game_gameui_control_BattleInfoSkillList_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_18b6f90(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __attribute__((swiftcall)) void BattleInfoSkillList_18b66c0_alt1(
     PSEUDO_X8 x8_, __int64 a1) __asm__("BattleInfoSkillList_18b66c0");
-__attribute__((swiftcall)) void
-GameRoutine_15abc70_alt1(PSEUDO_X8, __int64,
-                         __int64) __asm__("GameRoutine_15abc70");
+__attribute__((swiftcall)) void GameRoutine_15abc70_alt1(
+    PSEUDO_X8, __int64,
+    __int64) __asm__("_ZN2ui6Layout10GetControlIN4game6gameui7control9IconSkill"
+                     "EEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 Pane_58dee0_alt1(__int64 result, __int64) __asm__("Pane_58dee0");
 __int64 Pane_58df60_alt1(__int64 result, _QWORD*) __asm__("Pane_58df60");
@@ -50,8 +54,8 @@ const char* Pane_58fac0_alt1(__int64, const char*) __asm__("Pane_58fac0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn))
 GameRoutine_18b6f90_alt1() __asm__("GameRoutine_18b6f90");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ui_ILayoutControl_UpdatePath_alt1(__int64) __asm__(

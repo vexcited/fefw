@@ -41,7 +41,8 @@ float fmodf(float, float);
 int __cxa_guard_acquire(__int64);
 unsigned int* RouteNavMesh_fe6c60(_QWORD*, unsigned int**);
 void CharacterController_d14ce0(float*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_zview_cf26c0(__int64 a1, __int64 a2);
@@ -1430,7 +1431,7 @@ __int64 game_zview_dab2c0(_QWORD* a1, __int64* a2, int a3)
           }
         }
       LABEL_24:
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
     LABEL_21:
       if (atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),

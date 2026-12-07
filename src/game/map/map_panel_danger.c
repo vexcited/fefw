@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f14f80(_QWORD);
-__int64 GameRoutine_f150c0(_QWORD);
-__int64 GameRoutine_f15200(_QWORD);
+__int64 _Z21GameMapDestroy_f14f80m(_QWORD);
+__int64 _Z21GameMapDestroy_f150c0m(_QWORD);
+__int64 _Z21GameMapDestroy_f15200m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_map_MapPanelDanger_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -77,7 +77,8 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 GameData_212d020[5];
 extern __int64 GameData_21ca310;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_f14f60(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void __attribute__((noreturn))
@@ -107,8 +108,8 @@ unsigned __int64 DangerCursorMeshData_Unknown4_alt1(__int64) __asm__(
     "DangerCursorMeshData_Unknown4");
 void MeshData_f555a0_alt1(float32x4_t*, float32x4_t*, unsigned __int64*,
                           unsigned __int64*) __asm__("MeshData_f555a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_f14f60_alt1() __asm__("GameRoutine_f14f60");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -3053,10 +3054,10 @@ __int64 MapPanelDanger_Destructor(_QWORD* a1)
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v3,
                                   v1);
   }
-  GameRoutine_f14f80(a1[12]);
-  GameRoutine_f150c0(a1[9]);
-  GameRoutine_f15200(a1[6]);
-  return GameRoutine_f15200(a1[3]);
+  _Z21GameMapDestroy_f14f80m(a1[12]);
+  _Z21GameMapDestroy_f150c0m(a1[9]);
+  _Z21GameMapDestroy_f15200m(a1[6]);
+  return _Z21GameMapDestroy_f15200m(a1[3]);
 }
 
 __int64 MapPanelDanger_DeletingDestructor(_QWORD* a1)
@@ -3079,10 +3080,10 @@ __int64 MapPanelDanger_DeletingDestructor(_QWORD* a1)
     }
     nn_mem_StandardAllocator_Free(v4 + v5, v1);
   }
-  GameRoutine_f14f80(a1[12]);
-  GameRoutine_f150c0(a1[9]);
-  GameRoutine_f15200(a1[6]);
-  GameRoutine_f15200(a1[3]);
+  _Z21GameMapDestroy_f14f80m(a1[12]);
+  _Z21GameMapDestroy_f150c0m(a1[9]);
+  _Z21GameMapDestroy_f15200m(a1[6]);
+  _Z21GameMapDestroy_f15200m(a1[3]);
   v6 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v6 = 56;

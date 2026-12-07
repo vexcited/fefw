@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14552a0(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj4EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -16,7 +18,9 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_14552a0_alt1(__int64*) __asm__("GameRoutine_14552a0");
+void GameRoutine_14552a0_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj4EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void StateBlackOutWait_Unknown4(__int64 a1, __int64* a2);

@@ -28,7 +28,8 @@ extern __int64 GameData_21323e8[4];
 extern __int64 GameData_21cd120;
 extern __int64 GameData_226b928;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_f0c890(void);
 __int64
 MapDrawManager_Destructor_alt1(_QWORD* a1) __asm__("MapDrawManager_Destructor");
@@ -225,8 +226,8 @@ void GameHr_ad69c0(_QWORD*);
 void GameRoutine_f06500_alt1(_QWORD*) __asm__("GameHr_f06500");
 void GameRoutine_f2ffc0_alt1(_QWORD*) __asm__("GameHr_f2ffc0");
 void PrimitiveDrawStack_f515e0(__int64);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_f0af70_alt1() __asm__("GameRoutine_f0af70");
 void game_101c320_alt1(__int64) __asm__("game_101c320");
@@ -4265,7 +4266,7 @@ LABEL_21:
     }
     if (v19 != 0) {
       if (v19 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v20 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v19, 16, 0);

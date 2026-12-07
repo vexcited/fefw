@@ -78,10 +78,13 @@ int strcmp(const char*, const char*);
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_682bc0");
 unsigned __int8* snd_fnd_calcCrc32(unsigned __int8* result, int);
-void GameRoutine_1563f90(__int64, __int64);
-void GameRoutine_1564060(__int64*);
+void _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+    __int64, __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+    __int64*);
 void GameHr_191ae50(_QWORD*, __int64);
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void SpineBuildArgument_Unknown16(__int64, __int64);
 void cspine_SpineModel_AsyncArgument_Destroy_AsyncArgument(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -1630,8 +1633,10 @@ void ProcAfterEpisodeSeq_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v20 + 16LL))(v20);
     std___1___shared_weak_count___release_weak(v20);
   }
-  GameRoutine_1564060((__int64*)(a1 + 304));
-  GameRoutine_1563f90(a1 + 280, *(_QWORD*)(a1 + 288));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      (__int64*)(a1 + 304));
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 280, *(_QWORD*)(a1 + 288));
   v21 = *(_QWORD*)(a1 + 264);
   if (v21 != 0) {
     std___1___shared_weak_count___release_weak(v21);
@@ -1677,7 +1682,8 @@ void ProcAfterEpisodeSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 #pragma GCC visibility pop

@@ -18,7 +18,8 @@ extern __int64 game_hub_ProgressEventView_instance_;
 extern __int64* GameData_212c790;
 extern __int64* GameData_212d728[2];
 extern __int64* GameData_2130e70;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6c1f60(_QWORD);
 __int64 ProcGmapFixedEventSeq_14c3f50(__int64 result);
 __int64 ProcGmapFixedEventSeq_14c4140();
@@ -55,8 +56,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6c1f60_alt1() __asm__("GameRoutine_6c1f60");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(

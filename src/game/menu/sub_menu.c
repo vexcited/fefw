@@ -43,7 +43,8 @@ extern __int64 (*GameData_209ef38[])();
 extern __int64 (*GameData_209efb8[])();
 extern __int64 game_g_game_setting;
 extern __int64 ui_LayoutAccessor_empty_;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_menu_SubMenu_OnBuild(__int64 a1);
 __int64 game_menu_SubMenu_OnBuild_lambda0_Invoke(__int64 a1, __int64* a2);
 
@@ -242,7 +243,7 @@ __int64 game_menu_SubMenu_OnBuild(__int64 a1)
   v83 = *(_QWORD*)(v21 + 8 * v22);
   if (v79_.v81 == nullptr) {
   LABEL_104:
-    GameRoutine_60a310(),
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
         v3 = COERCE_AS(__typeof__(v3),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v51 = COERCE_AS(__typeof__(v51), PSEUDO_REGISTER(float, "s1", "=w")),

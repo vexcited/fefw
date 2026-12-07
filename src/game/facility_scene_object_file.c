@@ -14,7 +14,8 @@ extern __int64 GameData_2241798;
 extern __int64 GameData_2241860;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_13a2010(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 FacilitySceneObjectFile_Unknown4_alt1(__int64 result) __asm__(
     "FacilitySceneObjectFile_Unknown4");
 void FacilitySceneObjectFile_Unknown5();
@@ -25,8 +26,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
 GameRoutine_13a2010_alt1() __asm__("GameRoutine_13a2010");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void FacilitySceneObjectFile_Unknown4();

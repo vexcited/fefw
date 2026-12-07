@@ -45,9 +45,11 @@ extern __int64* GameData_212ca10[133];
 extern __int64* GameData_212ca70[121];
 void GameRoutine_1329500(__int64, char*, char, char);
 void __attribute__((noreturn)) GameRoutine_60a1d0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_60a230(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_8875e0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_892740(void);
 __int64 SpotMgr_Unknown3(__int64 a1);
@@ -83,8 +85,8 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
 extern __int64 GameData_21c96e8;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1(_QWORD) __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1(_QWORD) __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 game_gmap_SpotMgr_GetAroundSpot_lambda0_Invoke_alt1(
     __int64 result,
     __int64** a2) __asm__("game_gmap_SpotMgr_GetAroundSpot_lambda0_Invoke");
@@ -102,7 +104,9 @@ __int64 GameRoutine_1325de0_alt1(_QWORD) __asm__("GameRoutine_1325de0");
 __int64 GameRoutine_1326c00_alt1(_QWORD, _QWORD) __asm__("GameHr_1326c00");
 __int64 GameRoutine_14ce840(_QWORD, _QWORD);
 __int64 GameRoutine_6360e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_888970(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ae07e0_alt1(void) __asm__("GameHr_ae07e0");
 __int64 Impl_13261c0(_QWORD);
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
@@ -163,8 +167,8 @@ void __attribute__((noreturn)) GameRoutine_13381b0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_1338850(_QWORD);
 void __attribute__((noreturn)) GameRoutine_1338870(_QWORD);
 void __attribute__((noreturn)) GameRoutine_1338890(_QWORD);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt2() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt2() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_a78a90(void);
 void __attribute__((noreturn)) String_60a1d0(void);
 void game_gmap_1329500(__int64, char*, char, char);
@@ -237,8 +241,8 @@ void __attribute__((noreturn))
 GameRoutine_13381b0_alt1() __asm__("GameRoutine_13381b0");
 void __attribute__((noreturn))
 GameRoutine_1338870_alt1() __asm__("GameRoutine_1338870");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_892740_alt1() __asm__("GameRoutine_892740");
 void __attribute__((noreturn))
@@ -252,9 +256,11 @@ void game_gmap_SpotMgr_TryPlayAppearAnimal_lambda0_Invoke(__int64 a1,
 void SpotMgr_13338e0();
 __int64* GameRoutine_1326c00_alt2(__int64* result,
                                   unsigned __int8) __asm__("GameHr_1326c00");
-__int64*
-GameRoutine_888970_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_888970");
+__int64* GameRoutine_888970_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_"
+                              "9allocatorIS4_EEE18__assign_with_"
+                              "sizeB8nn210108IPS4_S9_EEvT_T0_l");
 __int64 GameHr_1328460(__int64);
 __int64 Impl_1328670_alt1(__int64) __asm__("Impl_1328670");
 __int64 Impl_132a360_alt1(__int64) __asm__("Impl_132a360");
@@ -4457,7 +4463,7 @@ bool SpotMgr_1333c60(__int64 a1, __int64 a2)
       LABEL_3:
         v19 = v7;
         if (v17_.v18 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         LOBYTE(v2) = (*(__int64 (**)(_QWORD*, __int64*))(*v17_.v18 + 48LL))(
             v17_.v18, &v19);
@@ -4535,7 +4541,7 @@ bool SpotMgr_1333de0(__int64 a1, __int64 a2)
         v7 = *(_QWORD*)(v5 + 32);
         v16 = v8;
         if (v7 == 0) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         LOBYTE(a1) =
             (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(v7, &v16);

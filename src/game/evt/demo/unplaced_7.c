@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_1152360(_QWORD*, unsigned __int8*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, unsigned __int8*);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 extern __int64* GameData_212d460[6];
 extern __int64 GameData_22336e0;
@@ -198,15 +200,17 @@ __int64* game_evt_demo_1156100(__int64 a1)
   if (GameData_22336e0 == 0) {
     goto LABEL_75;
   }
-  result = GameRoutine_1152360((_QWORD*)(GameData_22336e0 + 560),
-                               (unsigned __int8*)v38_.v38);
+  result =
+      _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+          (_QWORD*)(GameData_22336e0 + 560), (unsigned __int8*)v38_.v38);
   if (result != nullptr) {
     v32 = result[5];
     if (v32 == 0 || *(_QWORD*)(v32 + 136) == 0 || GameData_22336e0 == 0) {
       goto LABEL_75;
     }
-    result = GameRoutine_1152360((_QWORD*)(GameData_22336e0 + 560),
-                                 (unsigned __int8*)v38_.v38);
+    result =
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+            (_QWORD*)(GameData_22336e0 + 560), (unsigned __int8*)v38_.v38);
     if (result != nullptr) {
       v33 = result[5];
       if (v33 == 0 || *(_BYTE*)(v33 + 128) != 1) {

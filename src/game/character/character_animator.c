@@ -44,7 +44,8 @@ extern __int64 (*game_character_CharacterBaseModule_vtable)();
 void* game_1070860(__int64, int);
 void SkeletalBlendCallback_ce4b70_alt1(__int64, int, __n128) __asm__(
     "SkeletalBlendCallback_ce4b70");
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 float CharacterAnimator_1079580(__int64 a1, int a2, long double a3, float a4,
@@ -501,7 +502,7 @@ LABEL_87:
           }
           v63 = *(_QWORD*)(v60 + 64);
           if (v63 == 0) {
-            GameRoutine_60a310();
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
           }
           (*(void (**)(__int64, unsigned __int64*))(*(_QWORD*)v63 + 48LL))(
               v63, &v64_.v64);

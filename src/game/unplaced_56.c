@@ -25,7 +25,8 @@ extern __int64 game_map_UnitFlags_instance_;
 extern char GameData_1bb7384[2];
 void AIDeploy_1274f90(_QWORD*, __int64, unsigned int, _DWORD*);
 void __attribute__((noreturn)) GameRoutine_11f1220();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) game_14a150();
 void __attribute__((noreturn)) game_14a170();
 void __attribute__((noreturn)) game_27bd20();
@@ -448,7 +449,7 @@ void game_11f1960(__int64 a1, __int64 a2)
                         v128_.v129 = v54;
                         if (v124_.v125 == nullptr) {
                         LABEL_205:
-                          GameRoutine_60a310();
+                          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
                         }
                         (*(void (**)(_QWORD*, int*, int*))(*v124_.v125 + 48LL))(
                             v124_.v125, &v128_.v129, &v128_.v128);

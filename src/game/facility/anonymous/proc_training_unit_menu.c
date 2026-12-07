@@ -21,7 +21,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_2131a40[2];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6c1f60(void);
 __int64
 ProcTrainingUnitMenu_Unknown6_alt1() __asm__("ProcTrainingUnitMenu_Unknown6");
@@ -69,7 +70,8 @@ extern __int64 game_kVariableHubFacilityForced;
 void LayoutAccessor_1562060(__int64*, const char*, const char*);
 void ProcTrainingUnitMenu_15f9440_alt1(__int64*, _QWORD*) __asm__(
     "ProcTrainingUnitMenu_15f9440");
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcTrainingUnitMenu_Unknown84(__int64* a1);
@@ -455,7 +457,7 @@ LABEL_46:
               v47 = (_BYTE*)v46;
               v49_.v49 = (__int64 (**)(void))v46;
               if (v51_.v55 == nullptr) {
-                GameRoutine_60a310();
+                _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
               }
               if ((((__int64 (*)(__int64**, __int64 (***)(void)))(
                        *v51_.v55)[6])(v51_.v55, &v49_.v49) &
@@ -656,7 +658,7 @@ LABEL_23:
             if (v27 != 0) {
               if (v27 >> 61 != 0) {
               LABEL_51:
-                GameRoutine_60a210(result);
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
               }
               v28 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v27, 16, 0);

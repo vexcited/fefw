@@ -7,7 +7,9 @@ __int64 GameRoutine_1495240(void);
 extern __int64 GameData_21ec7b0;
 extern __int64 game_ProcGameSkipView_instance_;
 __int64 IProcFacilitySceneCombat_14951c0();
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_2043b48[])();
@@ -93,7 +95,8 @@ game_facility_IProcFacilitySceneCombat_CopyCombatCameraProperty(__n128 result)
         v7_.v8 = v7_.v7;
         v7_.v10 = v7_.v9;
         v7_.v9[0] = GameData_2043b48;
-        GameRoutine_14514d0(v7_.v9, (_QWORD*)(v2 + 272));
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+            v7_.v9, (_QWORD*)(v2 + 272));
         // The calls leave q0 for the result.
         result = PSEUDO_REGISTER(__n128, "v0", "=w");
         if (v7_.v10 == v7_.v9) {

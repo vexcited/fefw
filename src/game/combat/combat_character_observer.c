@@ -34,7 +34,7 @@ extern __int64 (*game_combat_CombatCharacterObserver_vtable[])();
 extern int GameData_2235744;
 void __attribute__((noreturn)) GameRoutine_1101ca0();
 void __attribute__((noreturn)) GameRoutine_1102670();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 _QWORD*
@@ -687,7 +687,7 @@ LABEL_147:
       goto LABEL_171;
     }
   LABEL_210:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v87 = 0;
 LABEL_171:

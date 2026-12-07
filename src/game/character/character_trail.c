@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_98f140(__int64* result, _QWORD*);
+__int64*
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64* result, _QWORD*);
 __int64 Components_a870e0(__int64*, char);
 __int64 Components_a87260(__int64 result, __int64, int);
 __int64 Components_a878a0(__int64 result, __int64);
@@ -27,7 +29,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212ed98;
 extern int GameData_220f8d4;
 unsigned __int64 GameHr_d2b5f0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __attribute__((noreturn)) GameRoutine_d3ad80();
 void __attribute__((noreturn)) GameRoutine_d3ada0();
@@ -43,7 +45,9 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void Components_a87260_alt1(__int64, __int64, int) __asm__("Components_a87260");
-void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
+void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_character_CharacterTrailModule_CharacterTrailModule_alt1(
@@ -715,7 +719,7 @@ void game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke(
         goto LABEL_160;
       }
     LABEL_170:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_177:
     GameRoutine_98f290();

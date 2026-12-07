@@ -82,7 +82,8 @@ float Camera_1315570(_QWORD);
 long double BladeResonance_14b7810(void);
 long double GameRoutine_1994460_alt1(_QWORD) __asm__("gfxa_1994460");
 long double powf(float, float);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GmapDrawer_1538c80_alt1(__int64*** a1,
                                 char a2) __asm__("GmapDrawer_1538c80");
 void GmapDrawer_153aa40(__int64** a1, char a2);
@@ -139,8 +140,8 @@ extern __int64 game_map_MapColorPalette_g_texture_archives;
 unsigned __int64 GameHr_151d2b0(float*);
 void GameHr_151d100(__int64*, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_153aa20();
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void gfxa_PrimitiveDrawManager_Impl_LoadTextureBntx(_QWORD*, __int64,
                                                     unsigned __int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -4783,7 +4784,7 @@ LABEL_8:
           }
         }
         if (v1398 >> 61 != 0) {
-          GameRoutine_60a210(primeEm);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(primeEm);
         }
         v1399 = fw_memory_HeapManager_Allocate(*v17, 8 * v1398, 16, 0);
         v1400 = v1570;

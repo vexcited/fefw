@@ -17,7 +17,7 @@ extern __int64 GameData_21caab0;
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 GameHr_6b6860(__int64);
 __int64 GameHr_6b6ee0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6ea8c0(_QWORD, long double);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
 __int64 GameHr_71e5c0(_QWORD);
 __int64 Image_72a260(_QWORD);
 __int64 Image_72b4a0(_QWORD);
@@ -25,7 +25,7 @@ __int64 Image_72b6c0(_QWORD);
 __int64 GameRoutine_738de0(void);
 __int64 GameHr_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
                       __int64);
-__int64 GameRoutine_7a8520(_QWORD);
+__int64 _ZN4game12HashString32EPKc(_QWORD);
 __int64 GameRoutine_7c6120(_QWORD);
 __int64 GameRoutine_828a00(_QWORD, _QWORD);
 __int64 GameRoutine_829bb0(_QWORD, _QWORD, _QWORD);

@@ -29,7 +29,8 @@ extern __int64 GameData_2058740;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64 game_g_game_setting;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 EquipMenuItem_UnitItem_15cc1a0(__int64 a1, __int64 a2, __int64 a3,
                                        __int64 a4, int a5);
 __int64 EquipMenuItem_UnitItem_15cc380(__int64 a1, __int64 a2, __int64 a3,
@@ -67,8 +68,8 @@ __int64 GameRoutine_15de630_alt1(char, __int64,
                                  unsigned int) __asm__("GameHr_15de630");
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");

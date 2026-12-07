@@ -52,7 +52,8 @@ __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 bool CmdbtlPartyNatives_e73070(_QWORD*, __int64*);
 bool GameHr_e726b0(_QWORD*, char);
-char* GameRoutine_162a080(char*, char*, char*);
+char* _ZNSt3__16rotateB8nn210108IPPN4game11UnrecoveredILj13EEEEET_S6_S6_S6_(
+    char*, char*, char*);
 double ui_LayoutAccessor_GetTranslate(__int64*);
 extern _QWORD GameData_1b01768[];
 extern _QWORD GameData_1b91358[3];
@@ -3839,7 +3840,9 @@ void game_cmdbtl_anonymous_1629c80(__int64** a1, __int64** a2, __int64** a3,
       v9 -= v16;
       v32 = (char*)a2;
       v33 = v24;
-      v34 = GameRoutine_162a080((char*)v18, v32, (char*)v17);
+      v34 =
+          _ZNSt3__16rotateB8nn210108IPPN4game11UnrecoveredILj13EEEEET_S6_S6_S6_(
+              (char*)v18, v32, (char*)v17);
       v35 = v33;
       v36 = v33 + v16;
       v37 = (__int64**)v34;
@@ -4409,7 +4412,9 @@ void game_cmdbtl_anonymous_162a720(__int64** a1, __int64** a2, __int64** a3,
       v9 -= v16;
       v32 = (char*)a2;
       v33 = v24;
-      v34 = GameRoutine_162a080((char*)v18, v32, (char*)v17);
+      v34 =
+          _ZNSt3__16rotateB8nn210108IPPN4game11UnrecoveredILj13EEEEET_S6_S6_S6_(
+              (char*)v18, v32, (char*)v17);
       v35 = v33;
       v36 = v33 + v16;
       v37 = (__int64**)v34;

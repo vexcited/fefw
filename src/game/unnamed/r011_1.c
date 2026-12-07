@@ -53,11 +53,11 @@ __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65a7c0(_QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
+__int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 GameHr_682bc0(_QWORD, _QWORD);
-__int64 GameRoutine_7a8520(void);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game12HashString32EPKc(void);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameHr_8c9820(_QWORD, _QWORD, _QWORD);
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
 __int64 GameConverge_8e7ca0(_QWORD, _QWORD);
@@ -417,7 +417,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
       }
       v193 = v20;
       v183 = GameData_22730f0;
-      v32 = GameRoutine_7a86e0(*(_QWORD*)(v9 + 32));
+      v32 = _ZN4game10HashStringEPKc(*(_QWORD*)(v9 + 32));
       if (v32 == 0) {
         goto LABEL_124;
       }
@@ -653,7 +653,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
       *(_QWORD*)(v76 + 24) = v74;
       *(_QWORD*)(v76 + 32) = v75;
       *(_QWORD*)v76 = GameData_2120b50;
-      v77 = GameRoutine_7a86e0(v74);
+      v77 = _ZN4game10HashStringEPKc(v74);
       if (v77 == 0) {
         goto LABEL_158;
       }
@@ -718,7 +718,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
     LABEL_222:
       v85 = (__int64 (*)())v83[3];
     LABEL_159:
-      v87 = GameRoutine_7a86e0(v75);
+      v87 = _ZN4game10HashStringEPKc(v75);
       if (v87 == 0) {
         goto LABEL_183;
       }
@@ -951,7 +951,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
       if ((GameHr_19bbcb0(v85) & 1) != 0 || (GameHr_19bbcb0(v95) & 1) != 0) {
         goto LABEL_351;
       }
-      v123 = GameRoutine_7a86e0(&GameData_1a90b0d);
+      v123 = _ZN4game10HashStringEPKc(&GameData_1a90b0d);
       if (v123 != 0) {
         v124 = *(_QWORD*)(*v72 + 96);
         if (v124 != 0 && *(_QWORD*)(*v72 + 112) != 0) {
@@ -1001,8 +1001,9 @@ __int64 GameHr_19b6b20(_QWORD* a1)
                     v143 = GameHr_8c9820(v85, v95, 4);
                     if (v143 != 0 && GameData_21caab0 != 0) {
                       v144 =
-                          GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48),
-                                             *(_QWORD*)(v143 + 24) + 40LL);
+                          _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+                              *(_QWORD*)(GameData_21caab0 + 48),
+                              *(_QWORD*)(v143 + 24) + 40LL);
                       if (v144 != 0 && *(_DWORD*)(v144 + 32) != 0) {
                         v98 = 1000000000;
                         goto LABEL_352;
@@ -1028,7 +1029,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
         }
       }
     LABEL_309:
-      v133 = GameRoutine_7a86e0(&GameData_1a90b0d);
+      v133 = _ZN4game10HashStringEPKc(&GameData_1a90b0d);
       if (v133 == 0) {
         goto LABEL_341;
       }
@@ -1104,8 +1105,8 @@ __int64 GameHr_19b6b20(_QWORD* a1)
       if (GameData_21caab0 == 0) {
         goto LABEL_351;
       }
-      v146 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48),
-                                *(_QWORD*)(v145 + 24) + 40LL);
+      v146 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+          *(_QWORD*)(GameData_21caab0 + 48), *(_QWORD*)(v145 + 24) + 40LL);
       if (v146 == 0 || *(_DWORD*)(v146 + 32) == 0) {
         goto LABEL_351;
       }
@@ -1276,7 +1277,7 @@ LABEL_361:
   *(_QWORD*)(v179 + 88) = 0;
   *(_QWORD*)v179 = v180 + 16;
   *(_QWORD*)(v179 + 8) = 0;
-  GameRoutine_65a7c0(v179);
+  _ZN4game8ProcInst8RegisterEv(v179);
   *(_QWORD*)v179 = GameData_2120ba0;
   GameHr_1553130(19);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21c6868,
@@ -1317,7 +1318,7 @@ LABEL_361:
   a1[5] = v179;
   *(_QWORD*)(v179 + 24) = "ProcTalkMouseMode";
   *(_QWORD*)(v179 + 32) = a1;
-  *(_DWORD*)(v179 + 140) = GameRoutine_7a8520();
+  *(_DWORD*)(v179 + 140) = _ZN4game12HashString32EPKc();
   *(_QWORD*)(v179 + 8) = &GameData_21c67a8;
   *(_QWORD*)(v179 + 16) = &GameData_21c67a8;
   *(_QWORD*)(v179 + 64) = 0;

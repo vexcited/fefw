@@ -52,8 +52,10 @@ extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 GmapBanquetMenu_Unknown48(__int64 a1, __int64* a2);
 __int64 GmapBanquetMenu_Unknown41(__int64 result);
@@ -77,8 +79,8 @@ const char* GmapBanquetMenu_Unknown3();
 const char* GmapBanquetMenu_Unknown47();
 const char* GmapBanquetMenu_Unknown5();
 __int64 GmapBanquetMenu_96a120(__int64, int);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -213,7 +215,7 @@ __int64 GmapBanquetMenu_Unknown48(__int64 a1, __int64* a2)
     }
     if (v12 != 0) {
       if (v12 > 0x666666666666666LL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v13 = result;
       v14 = fw_memory_HeapManager_Allocate(

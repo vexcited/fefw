@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_658c00(_QWORD* result);
+_QWORD*
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD* result);
 __int64* GameHr_64dfe0(__int64* result, __int64*);
 __int64 CharacterBuilder_1084780(__int64 result);
 __int64 Cursor_734a80(__int64, __int64*);
@@ -422,7 +424,8 @@ LABEL_86:
   game_ProcInst_Unregister(a1),
       v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  return GameRoutine_658c00((_QWORD*)(a1 + 88));
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (_QWORD*)(a1 + 88));
 }
 
 void ProcUnitMove_Unknown2(__int64 a1)

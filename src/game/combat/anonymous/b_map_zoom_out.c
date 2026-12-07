@@ -25,9 +25,13 @@ __int64 CombatLegionManager_e2cca0();
 __int64 CombatLegionManager_e2cfa0(__int64 result, __int64);
 __int64 Config_bc5620(__int64, __int64);
 __int64 Config_bc7840(__int64, __int64);
-__int64 GameRoutine_10a2b90(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6combat9MagicInstEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 GameHr_14a4d00(__int64 result);
-__int64 GameRoutine_18c8060(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 game_GameView_Update();
 __int64 game_combat_106c820(_QWORD*, __int64);
 extern __int64 (*GameData_200ce20[])();
@@ -164,7 +168,8 @@ __int64 game_combat_anonymous_BMapZoomOut_Schedule_closure_Invoke_10ed780()
 LABEL_11:
   v15_.v16 = v15_.v15;
   v15_.v15[0] = GameData_21320e8 + 2;
-  GameRoutine_18c8060((__int64)v15_.v15);
+  _ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v15_.v15);
   if (v15_.v16 == v15_.v15) {
     v3 = 32;
     goto LABEL_15;
@@ -183,7 +188,8 @@ LABEL_11:
   }
   v15_.v16 = v15_.v15;
   v15_.v15[0] = GameData_212fff8[0] + 2;
-  GameRoutine_10a2b90((__int64)v15_.v15);
+  _ZN4game11ProcManager11EachByClassINS_6combat9MagicInstEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v15_.v15);
   if (v15_.v16 == v15_.v15) {
     v5 = 32;
     goto LABEL_23;

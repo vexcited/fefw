@@ -11,7 +11,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fe17e8[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_df5ca0(_QWORD);
 __int64 CharacterBehaviorStack_Destructor_alt1(_QWORD* a1) __asm__(
     "CharacterBehaviorStack_Destructor");
@@ -38,8 +39,8 @@ float atan2f(long double, float);
 float32x4_t* CharacterBehaviorStack_df6260_alt1(
     float32x4_t* result, __int64*) __asm__("CharacterBehaviorStack_df6260");
 void CharacterRotate_d519c0(int8x16_t*);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_cdcc10();
 void __attribute__((noreturn))
 GameRoutine_cdcc10_alt1(_QWORD) __asm__("GameRoutine_cdcc10");

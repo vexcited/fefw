@@ -59,7 +59,8 @@ extern __int64 GameData_2241720;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) GameRoutine_152fd80(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 _QWORD* game_gmap_anonymous_ProcGmapCycleExp_CalcExp(__int64 a1);
 __int64 ProcGmapCycleExp_152f160();
 __int64 game_gmap_anonymous_ProcGmapCycleExp_CalcExp_closure_Invoke_alt1(
@@ -81,15 +82,16 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void __attribute__((noreturn))
 GameRoutine_152fd80_alt1() __asm__("GameRoutine_152fd80");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void game_gmap_anonymous_ProcGmapCycleExp_CalcExp_closure_Invoke(__int64 a1,
                                                                  __int64* a2);
 __int64 game_ProcInst_Unregister(__int64 result);
 extern __int64 (*GameData_204b028[])();
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_gmap_anonymous_ProcGmapCycleExp_vtable[])();
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void ProcGmapCycleExp_Destructor(__int64 a1);
 void ProcGmapCycleExp_DeletingDestructor(__int64 a1);
 
@@ -932,7 +934,8 @@ LABEL_10:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 void ProcGmapCycleExp_DeletingDestructor(__int64 a1)
@@ -975,7 +978,8 @@ LABEL_10:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
   v8 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v8 = 56;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1524e70();
+__int64 _Z16GameStub_1524e70v();
 __int64 GameHr_1524e80();
 __int64 GameHr_1524f00();
 __int64 game_gmap_1524f30();
@@ -218,7 +218,7 @@ __int64 SpotAttachmentReconstruction_Unknown11(__int64 a1, __int64 a2)
     GameData_2253560 = 0;
     GameData_2253568 = (__int64)GameHr_1525070;
     GameData_2253460 = 0;
-    GameData_2253468 = (__int64)GameRoutine_1524e70;
+    GameData_2253468 = (__int64)_Z16GameStub_1524e70v;
     GameData_2253470 = 0;
     GameData_2253478 = 0;
     GameData_2253480 = 0;

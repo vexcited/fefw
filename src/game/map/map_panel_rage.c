@@ -8,7 +8,8 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f8b0[14];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
 __int64 MapPanelRage_f19700(__int64 result, _QWORD* a2);
 _QWORD* MapPanelRage_f19840(_QWORD* a1, _QWORD* a2);
@@ -1097,7 +1098,7 @@ _BYTE* MapPanelRage_f1a700(_QWORD* a1, __int64 a2)
       v12 = v10;
     }
     if (v12 >> 62 != 0) {
-      GameRoutine_60a210(a1);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
     }
     v13 = fw_memory_g_heap_manager_ptr;
     v14 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

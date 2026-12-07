@@ -3,8 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21c99b8;
@@ -14,18 +16,24 @@ __int64
 ItemResult_Unknown29_alt1(__int64 result) __asm__("ItemResult_Unknown29");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void __attribute__((noreturn))
 GameRoutine_e66f80_alt1() __asm__("GameRoutine_e66f80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ItemResult_Unknown29(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
-                                                   const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -214,7 +222,8 @@ __int64 ItemResult_Unknown33(__int64 a1)
 
   v32[0] = "L_Txt";
   v32[1] = ((_BYTE*)0x4LL + 1);
-  GameRoutine_9b8fe0((void*)(&v33_.v33), (__int64*)(a1 + 168), v32);
+  _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+      (void*)(&v33_.v33), (__int64*)(a1 + 168), v32);
   if (v33_.v34 != 0) {
     v2 = std___1___shared_weak_count_lock(v33_.v34);
     v3 = v33_.v33;

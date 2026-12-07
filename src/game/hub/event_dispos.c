@@ -31,8 +31,10 @@ extern __int64 GameData_212dbb8[9];
 extern __int64 GameData_212dc68;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ebb8[6];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 void __attribute__((noreturn)) GameRoutine_d83f20(_QWORD);
 __int64 game_hub_EventDispos_Rebuild(__int64 result, _DWORD* a2);
 __int64 EventDispos_d83f40(__int64 result, __int64 a2);
@@ -58,8 +60,8 @@ __int64 strcmp(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 GameData_21f3d10;
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_d84380();
 void __attribute__((noreturn)) String_60a1d0();
 __attribute__((swiftcall)) void
@@ -91,8 +93,8 @@ void GameRoutine_c9be50_alt1(__int64, unsigned int,
                              __int64*) __asm__("GameRoutine_c9be50");
 void GameRoutine_c9c320_alt2(__int64) __asm__("GameRoutine_c9c320");
 void GameRoutine_d58680_alt1(__int64, _QWORD*, __int64*) __asm__("game_d58680");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_d83f20_alt1() __asm__("GameRoutine_d83f20");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(

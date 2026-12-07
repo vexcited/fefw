@@ -23,8 +23,10 @@ extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212d708;
 extern __int64* GameData_212e008[9];
 void __attribute__((noreturn)) GameRoutine_167e010(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* GmapSpotList_Unknown145(_QWORD* a1);
 __int64 GmapSpotList_167c6c0(_QWORD* a1);
 __int64 GmapSpotList_Unknown100(__int64 a1);
@@ -43,7 +45,9 @@ __int64 GameHr_1683020(_QWORD);
 __int64 GameHr_16962f0(_QWORD);
 __int64 game_1843710(_QWORD, _QWORD);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -76,8 +80,9 @@ __int64 GmapSpotList_167ece0(__int64 result, __int64* a2, unsigned __int64 a3,
                              __int64* a4);
 __int64 game_gmap_GmapSpotList_SortAndFilter_lambda0_Invoke(__int64 a1,
                                                             __int64 a2);
-_QWORD* GameRoutine_654050_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_654050");
+_QWORD* GameRoutine_654050_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_");
 __int64 BasicMenu_16dd8b0(_QWORD, _QWORD, _QWORD);
 __int64 ControlCreator_13633c0(_QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
@@ -163,8 +168,8 @@ void GameHr_1679140(__int64);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_16824c0_alt1(__int64) __asm__("game_templates_16824c0");
 void GameRoutine_1683020_alt1(__int64*) __asm__("GameHr_1683020");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 game_gmap_GmapSpotList_OnInit(__int64 a1);
@@ -1282,7 +1287,7 @@ __int64 GmapSpotList_167c6c0(_QWORD* a1)
     if (v26 != 0) {
       if (v26 >> 62 != 0) {
       LABEL_113:
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v27 = result;
       v28 = fw_memory_HeapManager_Allocate(
@@ -1443,7 +1448,8 @@ __int64 game_gmap_GmapSpotList_ZRCall(__int64 a1)
     v5_.v6 = v5_.v5;
     v7_.v8 = v7_.v7;
     v7_.v7[0] = GameData_2080258;
-    GameRoutine_654050(v7_.v7, a1 + 288);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        v7_.v7, a1 + 288);
     if (v7_.v8 == v7_.v7) {
       v3 = 32;
     }
@@ -1772,7 +1778,7 @@ __int64 GmapSpotList_167d440(__int64 a1, __int64 a2, char a3)
     if (*(_BYTE*)(v8 + 224) == 1) {
       v16 = *v9;
       if (v14_.v15 == nullptr) {
-        GameRoutine_60a310(0, v5);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v5);
       }
       v11 = (*(__int64 (**)(_QWORD*, __int64*))(*v14_.v15 + 48LL))(v14_.v15,
                                                                    &v16);

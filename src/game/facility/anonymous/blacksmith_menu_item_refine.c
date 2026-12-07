@@ -16,8 +16,10 @@ __int64 BlacksmithMenuItem_Refine_Unknown58(__int64 a1);
 __int64 BlacksmithMenuItem_Refine_Unknown81(__int64 a1);
 __int64 BlacksmithMenuItem_Refine_Unknown82(__int64 a1, __int64 a2, __int64 a3);
 __int64 BlacksmithMenuItem_Refine_Unknown5(__int64 a1, __int64 a2, __int64 a3);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a06060(_QWORD, _QWORD, _QWORD);
@@ -460,7 +462,7 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   v47_.v57 = nullptr;
   v47_.v52 = &v47_.v53;
   v47_.v53 = nullptr;
-  GameRoutine_930b90(&v47_.v50, GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_(&v47_.v50, GameData_212c8b0[0]);
   v47_.v58 = 0x100000000LL;
   v47_.v59 = -1;
   ObeliskDestinyMenuItem_1a06060(a2 + 1520, &v47_.v47, 0);
@@ -473,7 +475,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   else {
     LOWORD(v47_.v55) = 0;
   }
-  GameRoutine_6e3b50(&v47_.v52, v47_.v53);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v47_.v52, v47_.v53);
   v47_.v53 = nullptr;
   v47_.v54 = 0;
   v47_.v52 = &v47_.v53;
@@ -492,7 +495,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   else {
     v9 = nullptr;
   }
-  GameRoutine_6e3b50(&v47_.v52, v9);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v47_.v52, v9);
   v11 = *(_QWORD*)(*(_QWORD*)(v5 + 112) + 24LL);
   v46 = v5;
   if (v11 != 0) {
@@ -548,7 +552,7 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   v47_.v57 = nullptr;
   v47_.v52 = &v47_.v53;
   v47_.v53 = nullptr;
-  GameRoutine_930b90(&v47_.v50, GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_(&v47_.v50, GameData_212c8b0[0]);
   v47_.v58 = 0x100000000LL;
   v47_.v59 = -1;
   ObeliskDestinyMenuItem_1a06060(a2 + 1520, &v47_.v47, 0);
@@ -561,7 +565,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   else {
     LOWORD(v47_.v55) = 0;
   }
-  GameRoutine_6e3b50(&v47_.v52, v47_.v53);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v47_.v52, v47_.v53);
   v47_.v53 = nullptr;
   v47_.v54 = 0;
   v47_.v52 = &v47_.v53;
@@ -580,7 +585,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   else {
     v19 = nullptr;
   }
-  GameRoutine_6e3b50(&v47_.v52, v19);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v47_.v52, v19);
   v21 = *(__int64**)(v5 + 112);
   v22 = *v21;
   if (v21[1] != *v21) {
@@ -641,7 +647,7 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
       v47_.v55 = 0;
       v47_.v56 = 0;
       v47_.v57 = nullptr;
-      GameRoutine_930b90(&v47_.v50, GameData_212c8b0[0]);
+      _ZN4game4Unit9VariablesaSERKS1_(&v47_.v50, GameData_212c8b0[0]);
       LODWORD(v47_.v58) = 0;
       HIDWORD(v47_.v58) = v28;
       v47_.v59 = -1;
@@ -655,7 +661,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
       else {
         LOWORD(v47_.v55) = 0;
       }
-      GameRoutine_6e3b50(&v47_.v52, v47_.v53);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          &v47_.v52, v47_.v53);
       v47_.v53 = nullptr;
       v47_.v54 = 0;
       v47_.v52 = &v47_.v53;
@@ -674,7 +681,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
       else {
         v25 = nullptr;
       }
-      GameRoutine_6e3b50(&v47_.v52, v25);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          &v47_.v52, v25);
       v21 = *(__int64**)(v5 + 112);
       ++v24;
       v23 += 16;
@@ -700,7 +708,7 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   v47_.v57 = nullptr;
   v47_.v52 = &v47_.v53;
   v47_.v53 = nullptr;
-  GameRoutine_930b90(&v47_.v50, GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_(&v47_.v50, GameData_212c8b0[0]);
   LODWORD(v47_.v58) = 0;
   HIDWORD(v47_.v58) = v41;
   v47_.v59 = 0;
@@ -714,7 +722,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   else {
     LOWORD(v47_.v55) = 0;
   }
-  GameRoutine_6e3b50(&v47_.v52, v47_.v53);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v47_.v52, v47_.v53);
   v47_.v53 = nullptr;
   v47_.v54 = 0;
   v47_.v52 = &v47_.v53;
@@ -733,7 +742,8 @@ __int64 BlacksmithMenuItem_Refine_Unknown83(__int64 a1, __int64 a2)
   else {
     v43 = nullptr;
   }
-  return GameRoutine_6e3b50(&v47_.v52, v43);
+  return _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v47_.v52, v43);
 }
 
 __int64 BlacksmithMenuItem_Refine_Unknown5(__int64 a1, __int64 a2, __int64 a3)

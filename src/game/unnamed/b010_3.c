@@ -36,7 +36,9 @@ __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
 void __attribute__((noreturn)) GameRoutine_919020(_QWORD);
@@ -54,7 +56,9 @@ __int64 GameHr_cac2c0(__int64 result, int);
 __int64 game_hub_cb12a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_cb40c0(__int64*, __int64);
 _QWORD* GameRoutine_cb4210(_QWORD*, __int64*);
-__int64 GameRoutine_cb4e70(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_cba3a0(__int64, __int64*);
 __int64 GameRoutine_ce5c00(void);
 __int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
@@ -79,10 +83,12 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_c71860(__int64 a1, int a2, unsigned int a3);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
-_QWORD* GameRoutine_cb4e70_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_cb4e70");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
+_QWORD* GameRoutine_cb4e70_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_");
 __int64* HubCharacterNatives_cb40c0(__int64*, __int64*);
 __int64* HubCharacterNatives_cb4210(__int64*, __int64*);
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");

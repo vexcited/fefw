@@ -34,9 +34,13 @@ __int64
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
         _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_c20db0(_QWORD, _QWORD);
-__int64 GameRoutine_f2d940(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj27EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -57,10 +61,12 @@ extern __int64 GameData_212dbb8[9];
 float32x4_t* game_hub_f2c8c0(__int64);
 __int64 game_hub_ObjectBuildCreate_CreateObject_alt1(__int64 a1) __asm__(
     "game_hub_ObjectBuildCreate_CreateObject");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
-_QWORD* GameRoutine_f2d940_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_f2d940");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
+_QWORD* GameRoutine_f2d940_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj27EEEEE4swapB8nn210108ERS7_");
 __attribute__((swiftcall)) void
 GameRoutine_a5cb20_alt1(PSEUDO_X8, __int64, __int64, unsigned __int64) __asm__(
     "llvm_libcxx_21_libcxx_include___functional_a5cb20");

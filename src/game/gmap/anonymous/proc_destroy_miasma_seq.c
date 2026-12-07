@@ -6,7 +6,9 @@ __int64 BonusExpList_7ffb30(_QWORD);
 __int64 Camera_1314ec0(_QWORD, _QWORD, _QWORD);
 __int64 game_gmap_1317f10(_QWORD, _QWORD);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_7dbc20(_QWORD, _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
@@ -35,7 +37,8 @@ extern __int64 game_hub_ProgressEventView_instance_;
 extern __int64* GameData_212d708;
 extern __int64* GameData_212d718;
 extern __int64* GameData_212d728[2];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_8c43b0(void);
 __int64 ProcDestroyMiasmaSeq_14abed0_alt1(__int64 a1) __asm__(
     "ProcDestroyMiasmaSeq_14abed0");
@@ -51,7 +54,9 @@ _QWORD* game_telop_17549a0(__int64, __int64**, int, __int64);
 __int64 GameHr_8b03f0(__int64, int, char);
 __int64 Troop_133ed80(__int64 result, __int64);
 __int64 game_ProcInst_Unregister(__int64 result);
-__n128 GameRoutine_658c00(_QWORD*);
+__n128
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD*);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak();
@@ -104,7 +109,9 @@ void MiasmaManager_14a9bc0(__int64);
 __int64 ProcDestroyMiasmaSeq_14ac310(__int64 a1);
 __int64 game_telop_17549a0_alt1(__int64, __int64**, unsigned int,
                                 __int64) __asm__("game_telop_17549a0");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void game_gmap_anonymous_ProcDestroyMiasmaSeq_ShowExpResult(__int64 a1);
 void ProcDestroyMiasmaSeq_Destructor(__int64 a1);
 void ProcDestroyMiasmaSeq_DeletingDestructor(__int64 a1);
@@ -578,7 +585,8 @@ __int64 ProcDestroyMiasmaSeq_14ac580(__int64 a1)
   result = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v5);
   if (result != 0) {
     v3_.v4 = nullptr;
-    GameRoutine_6680e0(v3_.v3, result + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v3_.v3, result + 1248);
     result = (__int64)v3_.v4;
     if (v3_.v4 == v3_.v3) {
       v2 = 32;
@@ -892,7 +900,7 @@ LABEL_59:
     }
     if (v46 != 0) {
       if (v46 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v47 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 24 * v46, 16, 0);

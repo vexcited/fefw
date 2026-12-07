@@ -11,7 +11,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_20f47f0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6e5a20();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_facility_ItemShopMenuInfo_ItemShopMenuInfo(__int64* a1, __int64 a2,
@@ -171,7 +171,7 @@ LABEL_25:
       if (v26 != 0) {
         if (v26 >> 62 != 0) {
         LABEL_65:
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v27 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v26, 16, 0);

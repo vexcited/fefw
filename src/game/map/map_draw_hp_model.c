@@ -59,7 +59,7 @@ extern __int64 game_GameModeData_instance_;
 float powf(float, float);
 int __cxa_guard_acquire(__int64);
 long double GameHr_f0dfe0(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_740050();
 void __attribute__((noreturn)) GameRoutine_f816d0();
 void __cxa_guard_release(__int64);
@@ -459,7 +459,7 @@ LABEL_51:
   if (v27 != 0) {
     if (v27 >> 61 != 0) {
     LABEL_230:
-      GameRoutine_60a210(),
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
           v86 = COERCE_AS(__typeof__(v86), PSEUDO_REGISTER(float, "s0", "=w"));
     }
     v28 = fw_memory_HeapManager_Allocate(*v5, 8 * v27, 16, 0),

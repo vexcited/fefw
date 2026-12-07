@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_7a96a0(float);
 __int64 GameHr_d783a0(_QWORD, float);
 __int64 game_ProcInst_Unregister(_QWORD);
@@ -54,7 +56,9 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-char** GameRoutine_d5ffa0(char** result, __int64, __int64, unsigned __int64);
+char**
+_ZNSt3__16vectorIPN4game11UnrecoveredILj9EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    char** result, __int64, __int64, unsigned __int64);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern _UNKNOWN GameData_1a99717;
 extern _UNKNOWN GameData_1af1e9b;
@@ -78,7 +82,7 @@ extern char GameData_2216858;
 float atan2f(long double, float);
 void CharacterRotate_d519c0(int8x16_t*);
 void GameRoutine_da5c00(__int64*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) GameRoutine_cba660();
@@ -95,9 +99,11 @@ char** ProcHubSeqFieldKill_da4bc0_alt1(char** result) __asm__(
     "ProcHubSeqFieldKill_da4bc0");
 __attribute__((swiftcall)) void game_eb68e0(PSEUDO_X8, int);
 __attribute__((swiftcall)) void game_hub_e1b4d0(PSEUDO_X8, __int64, int);
-__int64*
-GameRoutine_d5ffa0_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_d5ffa0");
+__int64* GameRoutine_d5ffa0_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj9EEENS_"
+                              "9allocatorIS4_EEE18__assign_with_"
+                              "sizeB8nn210108IPS4_S9_EEvT_T0_l");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 GameRoutine_d783a0_alt1(__int64 result, float) __asm__("GameHr_d783a0");
@@ -398,7 +404,7 @@ void ProcHubSeqFieldKill_da3200(_QWORD* a1)
         }
         if (v43 != 0) {
           if (v43 >> 60 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v44 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v43, 16, 0);
@@ -972,7 +978,7 @@ void ProcHubSeqFieldKill_da4bc0(char a1)
         if (v10 != 0) {
           if (v10 >> 61 != 0) {
           LABEL_110:
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v11 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v10, 16, 0);
@@ -1283,7 +1289,8 @@ __int64 ProcHubSeqFieldKill_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 ProcHubSeqFieldKill_DeletingDestructor(__int64 a1)
@@ -1325,7 +1332,8 @@ __int64 ProcHubSeqFieldKill_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00(a1 + 88);
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v9 = 56;

@@ -4,7 +4,9 @@
 
 extern int GameData_21d92e0;
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
-__n128 GameRoutine_1094d60(__int64*);
+__n128
+_ZNSt3__15dequeIPN4game11UnrecoveredILj108EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 extern _DWORD* GameData_212fe58;
 extern __int64 (*GameData_2007bc0[])();
 extern __int64 (*game_combat_ActionTick_vtable[])();
@@ -44,7 +46,8 @@ void game_combat_CombatASMBuilder_AddWaitTransition(_QWORD* a1)
   v3[22] = "WaitTransition";
   v8 = a1[10] + a1[9];
   if (v7 == v8) {
-    GameRoutine_1094d60(a1 + 5);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj108EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        a1 + 5);
     v4 = a1[6];
     v8 = a1[10] + a1[9];
   }

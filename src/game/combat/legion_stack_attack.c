@@ -24,7 +24,9 @@ __int64 game_combat_e3f8b0(_QWORD);
 __int64 GameHr_e41bc0(_QWORD);
 __int64 game_combat_LegionStackAttack_OnEnter_lambda2_Invoke(__int64 result,
                                                              __int64 a2);
-_QWORD* GameRoutine_e34780(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj12EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 _WORD* GameHr_6d7b80(__int64);
 __int64 GameHr_10a09d0(__int64);
 __int64 Signal_d30a60(__int64**, const char*, __int64, __int64);
@@ -373,7 +375,8 @@ LABEL_24:
   v44 = COERCE_AS(__typeof__(v44),
                   PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   v95_.v96 = v36;
-  GameRoutine_e34780((__int64*)(v35 + 16), &v95_.v95),
+  _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj12EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+      (__int64*)(v35 + 16), &v95_.v95),
       v43 = COERCE_AS(__typeof__(v43),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v44 = COERCE_AS(__typeof__(v44),

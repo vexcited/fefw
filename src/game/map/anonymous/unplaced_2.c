@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_60eb40(__int64* result, unsigned __int64);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE11__do_rehashILb1EEEvm(
+    __int64* result, unsigned __int64);
 __int64 Cursor_730ff0(__int64, float*);
 __int64 EffectConst_961520(__int64*, __int64, __int64*, int, char, float,
                            float);
@@ -177,7 +179,8 @@ LABEL_23:
       if (primeEm < v6) {
       LABEL_35:
         v23 = result;
-        GameRoutine_60eb40((__int64*)a1, primeEm);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, primeEm);
         result = v23;
       }
     }

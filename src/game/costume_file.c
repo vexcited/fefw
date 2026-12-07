@@ -29,7 +29,7 @@ extern __int64 GameData_21c9ce0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_GameModeData_instance_;
 extern int GameData_21f9300;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a008f0();
 __attribute__((swiftcall)) void CostumeFile_9fea70(PSEUDO_X8 x8_,
                                                    __int64 result, __int64 a2);
@@ -614,7 +614,7 @@ void CostumeFile_Unknown4()
       v31 = fw_memory_g_heap_manager_ptr;
       if (v29 >> 61 != 0) {
       LABEL_185:
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v32 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v29, 16, 0);

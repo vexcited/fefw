@@ -50,7 +50,8 @@ extern char* GameData_2075cb8[16];
 extern char* GameData_2075cf8[8];
 extern char* GameData_2075d18[4];
 void __attribute__((noreturn)) GameRoutine_1654e20(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 bool game_gmap_GmapUIDef_SetQuestIcon(__int64 a1, __int64 a2, char a3);
 bool GmapUIDef_1653b80_alt1(__int64* a1, int a2,
                             float a3) __asm__("GmapUIDef_1653b80");
@@ -103,8 +104,8 @@ void GameSubquestData_125a1a0_alt1(__int64, __int64*, unsigned int*,
                                    char) __asm__("GameSubquestData_125a1a0");
 void __attribute__((noreturn))
 GameRoutine_1654e20_alt1() __asm__("GameRoutine_1654e20");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void game_gameui_1596b00(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -118,8 +119,9 @@ __int64 LayoutAccessor_15635a0_alt1(__int64*, const char*,
                                     char) __asm__("LayoutAccessor_15635a0");
 bool GmapUIDef_1653b80(__int64 a1, int a2, float a3);
 _QWORD* Troop_133e4e0(__int64);
-__attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, __int64*,
-                                                    const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1562680_alt1(__int64 result, unsigned int*,
@@ -2007,7 +2009,8 @@ void GmapUIDef_1653f50(_DWORD* a1, __int64 a2)
             v19 = *(_BYTE*)(*((_QWORD*)a1 + 1) + 546LL);
             v28[0] = "L_Class";
             v28[1] = (_BYTE*)((_UNKNOWN*)0x7LL);
-            GameRoutine_1587740((void*)(&v29_.v29), v6, v28);
+            _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                (void*)(&v29_.v29), v6, v28);
             if (v29_.v30 != 0) {
               v20 = std___1___shared_weak_count_lock_alt1(v29_.v30);
               v21 = v29_.v29;

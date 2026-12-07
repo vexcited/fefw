@@ -16,7 +16,9 @@ __int64
         _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T__plt(_QWORD, _QWORD,
                                                            _QWORD);
-__int64 GameRoutine_c97f50(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_c9b1a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_c9c440(_QWORD, _QWORD);
 __int64 GameHr_ca7fe0(_QWORD, _QWORD, _QWORD);
@@ -43,7 +45,8 @@ extern __int64 (*game_HubDisposFileLoaderMap_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64* GameData_212c778[2];
 extern unsigned __int8 GameData_1b81c1c[9];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
 void __attribute__((noreturn)) GameRoutine_943410(_QWORD);
 void __attribute__((noreturn)) GameRoutine_c9c2c0(_QWORD);
@@ -61,8 +64,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 nn_mem_StandardAllocator_Free_alt2(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_c9c2e0();
 __attribute__((swiftcall)) void HubDisposFileReader_c98880(PSEUDO_X8 x8_,
                                                            _QWORD* a1);
@@ -1657,9 +1660,12 @@ LABEL_121:
   v420_.v422 = nullptr;
   v420_.v420 = 0;
   LODWORD(v417_.v417[0]) = 1;
-  GameRoutine_c97f50(&v420_.v420, v417_.v417);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      &v420_.v420, v417_.v417);
   LODWORD(v417_.v417[0]) = 0;
-  v91 = GameRoutine_c97f50(&v420_.v420, v417_.v417);
+  v91 =
+      _ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+          &v420_.v420, v417_.v417);
   if ((unsigned __int8*)v79 != v77) {
     v92 = v420_.v420;
     v93 = (char*)v420_.v421;
@@ -1693,7 +1699,7 @@ LABEL_121:
           if (v102 != 0) {
             if (v102 >> 62 != 0) {
             LABEL_776:
-              GameRoutine_60a210(v91);
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(v91);
             }
             v103 = fw_memory_HeapManager_Allocate(*v96, 4 * v102, 16, 0);
           }
@@ -3484,7 +3490,7 @@ __attribute__((swiftcall)) void HubDisposFileReader_c9bf60(PSEUDO_X8 x8_,
         }
         if (v19 != 0) {
           if (v19 >> 62 != 0) {
-            GameRoutine_60a210(result);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
           }
           v20 = fw_memory_HeapManager_Allocate(*v8, 4 * v19, 16, 0);
         }

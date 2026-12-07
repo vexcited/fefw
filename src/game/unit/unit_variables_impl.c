@@ -5,9 +5,13 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_64dfe0(__int64*, __int64*);
-__int64 GameRoutine_6e36c0(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_7fcb00(_QWORD, _QWORD);
 __int64 Unit_933800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 RidePool_93d8e0(__int64);
@@ -966,7 +970,8 @@ bool UnitVariables_932770(__int64 a1, __int64 a2)
       SpineModel_64dde0(a1 + 40, v13, v14);
     }
     else if ((v8 & 1) != 0) {
-      GameRoutine_64df20(a1 + 40, *(_QWORD*)(a2 + 56), *(_QWORD*)(a2 + 48));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          a1 + 40, *(_QWORD*)(a2 + 56), *(_QWORD*)(a2 + 48));
     }
     else {
       v9 = *(_QWORD*)(a2 + 40);
@@ -975,7 +980,8 @@ bool UnitVariables_932770(__int64 a1, __int64 a2)
       *(_QWORD*)(a1 + 56) = v10;
       *(_QWORD*)(a1 + 40) = v9;
     }
-    GameRoutine_6e36c0(a1 + 16, *(_QWORD*)(a2 + 16), a2 + 24);
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_(
+        a1 + 16, *(_QWORD*)(a2 + 16), a2 + 24);
   }
   return v6 == v7;
 }

@@ -57,7 +57,7 @@ __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern _UNKNOWN GameData_1aa5cc9;
 extern __int64* GameData_212c780;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_892740();
 __n128 GameGmapData_13602c0_alt1(__int64 a1,
                                  __n128 a2) __asm__("GameGmapData_13602c0");
@@ -405,7 +405,7 @@ __int64 GameGmapData_13602c0(__int64 a1)
           }
           if (v13 != 0) {
             if (v13 >> 61 != 0) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v14 = fw_memory_HeapManager_Allocate(*v4, 8 * v13, 16, 0);
           }

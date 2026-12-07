@@ -3,13 +3,16 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterBuilder_1083e90(_QWORD, _QWORD);
-__int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_20076d8[])();
 extern __int64 (*GameData_2007758[])();
 void SceneCharacterFade_Unknown2(__int64 a1);
-_QWORD** GameRoutine_1469c40_alt1(_QWORD** result, __int64,
-                                  _QWORD*) __asm__("GameRoutine_1469c40");
+_QWORD** GameRoutine_1469c40_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
+    "_ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_"
+    "4NodeE");
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -45,7 +48,8 @@ void SceneCharacterFade_Unknown2(__int64 a1)
       v6 = *(_QWORD*)(v5 + 8);
       v16 = 0;
       v13 = (__int64 (**)())&v16;
-      GameRoutine_1469c40(&v13, &v13, v6);
+      _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+          &v13, &v13, v6);
       v7 = v16;
     }
     else {
@@ -65,7 +69,8 @@ void SceneCharacterFade_Unknown2(__int64 a1)
     v9 = *(_QWORD*)(v8 + 8);
     v16 = 0;
     v13 = (__int64 (**)())&v16;
-    GameRoutine_1469c40(&v13, &v13, v9);
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        &v13, &v13, v9);
     v7 = v16;
   }
   if (v7 == 0) {

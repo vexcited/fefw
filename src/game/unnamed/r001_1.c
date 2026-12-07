@@ -17,13 +17,14 @@ extern __int64 GameData_21cd0e8;
 extern __int64 GameData_21cd128;
 __int64 GameRoutine_19f3aa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
-__int64 GameRoutine_6c90c0(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
+__int64 _ZNK4game4Unit13Unknown6c90c0Ev(_QWORD);
 __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 bool UnitItem_6e8e50(unsigned __int16*, __int64);
 __int64 GameRoutine_6e8e50_wide(unsigned __int16*,
                                 __int64) __asm__("UnitItem_6e8e50");
-__int64 GameRoutine_6ea8c0(_QWORD, long double);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
 __int64 GameHr_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7545a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
@@ -38,8 +39,8 @@ _QWORD* GameRoutine_74d660_alt1(__int64, int, char,
 bool MapUtil_7545a0(unsigned int*, unsigned int*, unsigned int, __int64,
                     unsigned int, unsigned int, __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_757f60(__int64 a1, _DWORD* a2, unsigned int a3, unsigned int a4,
                    __int64 a5);
@@ -148,7 +149,7 @@ __int64 GameHr_74ae00(__int64 result, __int64 a2, unsigned __int16* a3,
       if ((*((_BYTE*)a3 + 3) & 0x20) != 0) {
         return result;
       }
-      result = GameRoutine_6c90c0(a2);
+      result = _ZNK4game4Unit13Unknown6c90c0Ev(a2);
       if ((result & 1) == 0) {
         return result;
       }

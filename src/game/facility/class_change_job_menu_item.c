@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_95eaa0(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
@@ -21,8 +23,9 @@ extern __int64 game_facility_FacilityView_instance_;
 __int64 ClassChangeJobMenuItem_16b3c70(__int64 a1);
 bool ClassChangeJobMenuItem_IsActive(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_1587740_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_1587740");
+GameRoutine_1587740_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_157ac20_alt1(__int64*, __int64, char,
                                  char) __asm__("GameHr_157ac20");

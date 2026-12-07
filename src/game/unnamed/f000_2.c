@@ -18,7 +18,7 @@ __int64 GameRoutine_1083e90(_QWORD, _QWORD);
 __int64 GameRoutine_10c05f0(_QWORD);
 struct PseudoSret __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD, float);
-__int64 GameRoutine_540(_QWORD, _QWORD, _QWORD);
+__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_cf4780(_QWORD);
 char* GameRoutine_cf5da0(__int64);
 __int64 GameRoutine_cf7940(_QWORD);

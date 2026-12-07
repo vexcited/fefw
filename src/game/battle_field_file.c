@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_66bfc0(_QWORD);
-__int64 GameRoutine_8641c0(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_15BattleFieldDataES1_E12AddShortHashEjPS1_(_QWORD,
+                                                                        _QWORD,
+                                                                        _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 BattleFieldFile_Unknown4_alt1(__int64 a1);

@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1535b40();
+__int64 _Z16GameStub_1535b40v();
 __int64 game_gmap_1535b50();
 __int64 GameHr_1535c20();
 __int64 GameHr_1535cc0();
 __int64 GameHr_1535e90();
 __int64 game_gmap_1535ec0();
 __int64 GameHr_1535ef0();
-__int64 GameRoutine_1535f40();
+__int64 _Z16GameStub_1535f40v();
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 HadesMaskLoader_c73b90(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -158,7 +158,7 @@ void GmapHadesLoader_1535820(__int64 a1, __int64 a2, char a3)
          1) == 0 &&
         (unsigned int)__cxa_guard_acquire(&GameData_22559a0) != 0) {
       GameData_22556e8 = 0;
-      GameData_22556f0 = (__int64)GameRoutine_1535b40;
+      GameData_22556f0 = (__int64)_Z16GameStub_1535b40v;
       GameData_22556e0 = 13;
       GameData_22556f8 = 0;
       GameData_2255700 = 0;
@@ -238,7 +238,7 @@ void GmapHadesLoader_1535820(__int64 a1, __int64 a2, char a3)
       GameData_2255970 = 0;
       GameData_2255968 = 0;
       GameData_22558f0 = (__int64)GameHr_1535ef0;
-      GameData_2255930 = (__int64)GameRoutine_1535f40;
+      GameData_2255930 = (__int64)_Z16GameStub_1535f40v;
       GameData_2255868 = 0;
       GameData_2255870 = (__int64)GameData_212d760[0];
       GameData_22558a8 = 0;

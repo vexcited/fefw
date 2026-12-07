@@ -35,7 +35,7 @@ extern __int64 GameData_21d9970;
 extern __int64 GameData_21d99e8;
 extern __int64 GameData_21d99f8;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6e5c60();
 __attribute__((swiftcall)) void
 game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
@@ -466,7 +466,7 @@ game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
                       *(_BYTE*)(a5 + 20) = v83;
                       *(_DWORD*)(a5 + 24) = v89_.v93;
                       *(_QWORD*)(a5 + 32) = v82;
-                      GameRoutine_60a210();
+                      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                     }
                     v76 = fw_memory_HeapManager_Allocate_alt1(
                         *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v75, 16, 0);

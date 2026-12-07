@@ -5,7 +5,9 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_16dcd30(__int64, __int64, _QWORD*, __int64);
@@ -28,7 +30,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_script_map_effect_g_sequence;
-void GameRoutine_6e5a40(__int64*, unsigned __int64, _DWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+    __int64*, unsigned __int64, _DWORD*);
 void GameHr_8679c0();
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_menu_anonymous_17a5a00(__int64 a1, char a2, int a3);
@@ -123,7 +126,8 @@ __int64 game_menu_anonymous_17a5a00(__int64 a1, char a2, int a3)
   *(_DWORD*)(v6 + 656) = 2;
   *(_QWORD*)(v6 + 792) = *(_QWORD*)(v6 + 784);
   *(_QWORD*)(v6 + 816) = *(_QWORD*)(v6 + 808);
-  GameRoutine_6e5a40((__int64*)(v6 + 784), 3u, &v23_.v23);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+      (__int64*)(v6 + 784), 3u, &v23_.v23);
   v10 = *(_QWORD*)(v6 + 816);
   v11 = *(_QWORD*)(v6 + 808);
   LODWORD(v23_.v23) = 0;
@@ -135,7 +139,8 @@ __int64 game_menu_anonymous_17a5a00(__int64 a1, char a2, int a3)
     }
   }
   else {
-    GameRoutine_6e5a40((__int64*)(v6 + 808), 3 - v13, &v23_.v23);
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        (__int64*)(v6 + 808), 3 - v13, &v23_.v23);
   }
   v14 = v21_.v21;
   v21_.v21[0] = GameData_20d0d60;
@@ -147,7 +152,8 @@ __int64 game_menu_anonymous_17a5a00(__int64 a1, char a2, int a3)
   v23_.v23 = GameData_20d0d60;
   v23_.v24 = v6;
   v23_.v25 = &v23_.v23;
-  GameRoutine_654050(&v23_.v23, (_QWORD*)(game_gameui_Footer_instance_ + 448));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &v23_.v23, (_QWORD*)(game_gameui_Footer_instance_ + 448));
   if (v23_.v25 == &v23_.v23) {
     v15 = 4;
   }

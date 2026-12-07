@@ -14,11 +14,15 @@ __int64 CharacterControllerAutonomy_StateFollow_Unknown2(__int64 result);
 __int64
 game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy_lambda0_Invoke(
     __int64 a1, __int64* a2);
-_QWORD* GameRoutine_dac8c0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj23EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* HubCharacterNatives_ceca80(_QWORD* result, __int64, char);
 __attribute__((swiftcall)) void Character_cb1ec0(PSEUDO_X8, __int64,
                                                  unsigned int);
-__int64* GameRoutine_ceecc0(__int64* result, _DWORD*);
+__int64*
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj7ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64* result, _DWORD*);
 __int64 GameHr_cb2080(__int64 result, _QWORD*);
 __int64 GameHr_cecb70(__int64);
 __int64 GameHr_cecf30(__int64);
@@ -39,7 +43,7 @@ extern __int64 (*game_hub_CharacterControllerAutonomy_vtable[])();
 extern __int64 (*game_hub_CharacterControllerBase_vtable)();
 extern __int64 (*game_hub_StateMachine_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_e17ef0();
 __n128 game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy_alt1(
     __int64 a1, __int64 a2) __asm__("game_hub_CharacterControllerAutonomy_"
@@ -54,7 +58,9 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_ceecc0_alt1(__int64*, _DWORD*) __asm__("GameRoutine_ceecc0");
+void GameRoutine_ceecc0_alt1(__int64*, _DWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj7ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64
@@ -374,7 +380,7 @@ game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy(__int64 a1,
       goto LABEL_61;
     }
   LABEL_92:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v58 = 0;
 LABEL_61:
@@ -409,7 +415,8 @@ LABEL_65:
   v65 = *(_QWORD*)(*(_QWORD*)(v64 + 24) + 32LL);
   v74_.v75 = v74_.v74;
   v76_.v77 = v76_.v76;
-  GameRoutine_dac8c0(v76_.v76, (_QWORD*)(v65 + 176));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj23EEEEE4swapB8nn210108ERS7_(
+      v76_.v76, (_QWORD*)(v65 + 176));
   if (v76_.v77 == v76_.v76) {
     v66 = 32;
   }

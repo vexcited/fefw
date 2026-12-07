@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_16eacc0(_QWORD);
+__int64 _ZN4game4menu12GameMenuItem20UpdateStateAnimationEv(_QWORD);
 __int64 game_menu_GameMenuItem_PlayCursorAnimation(__int64);
 __int64 game_menu_GameMenuItem_PlayIdleAnimation(__int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -33,7 +33,7 @@ __int64 SoundMenuItem_PlayIdleAnimation(__int64 a1)
           if (v6 != nullptr) {
           LABEL_7:
             GameHr_1562680(v6, "Decide", 1.0);
-            return GameRoutine_16eacc0(a1);
+            return _ZN4game4menu12GameMenuItem20UpdateStateAnimationEv(a1);
           }
         }
         else {
@@ -74,7 +74,7 @@ __int64 SoundMenuItem_PlayCursorAnimation(__int64 a1)
           if (v6 != nullptr) {
           LABEL_7:
             GameHr_1562680(v6, "DecideSelect", 1.0);
-            return GameRoutine_16eacc0(a1);
+            return _ZN4game4menu12GameMenuItem20UpdateStateAnimationEv(a1);
           }
         }
         else {

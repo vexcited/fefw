@@ -9,7 +9,8 @@ extern __int64 (*GameData_1fac120[])();
 extern __int64 (*GameData_1fac1a0[])();
 extern __int64* GameData_212dd88[5];
 extern __int64* GameData_212dda8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_anonymous_DepositoryData_Commit(_BYTE* a1, _QWORD* a2);
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, __int64 result,
                                                   unsigned __int8*, __int64);
@@ -31,8 +32,8 @@ game_anonymous_DepositoryData_Commit_closure_Invoke_8f3160(__int64 a1,
                                                            unsigned __int8* a2);
 bool LegionPool_9374e0_alt1(_QWORD*, __int64) __asm__("LegionPool_9374e0");
 bool RidePool_93cc20_alt1(_QWORD*, __int64) __asm__("RidePool_93cc20");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 game_anonymous_DepositoryData_Commit(_BYTE* a1, _QWORD* a2)
 {

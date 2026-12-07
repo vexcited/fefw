@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1059680(_QWORD);
-__int64 GameRoutine_1059960(_QWORD);
+__int64 _ZN4game8DataFileINS_13AnimSetDataEvES1_ED2Ev(_QWORD);
+__int64 _ZN4game8DataFileINS_13AnimSetDataEvES1_E6UnloadEv(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
@@ -26,8 +26,10 @@ AnimSetFileEv_Destructor_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                               __int64 a6) __asm__("AnimSetFileEv_Destructor");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void GameRoutine_1059680_alt1(_QWORD*) __asm__("GameRoutine_1059680");
-void GameRoutine_1059960_alt1(_QWORD*) __asm__("GameRoutine_1059960");
+void GameRoutine_1059680_alt1(_QWORD*) __asm__(
+    "_ZN4game8DataFileINS_13AnimSetDataEvES1_ED2Ev");
+void GameRoutine_1059960_alt1(_QWORD*) __asm__(
+    "_ZN4game8DataFileINS_13AnimSetDataEvES1_E6UnloadEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AnimSetFileEv_Destructor(_QWORD* a1);

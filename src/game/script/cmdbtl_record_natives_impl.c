@@ -8,7 +8,8 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_cmdbtl_CmdBtlRecord_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f768[4];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ebdb90(void);
 __int64 CmdbtlRecordNatives_ebd760_alt2(__int64 result) __asm__(
     "CmdbtlRecordNatives_ebd760");
@@ -125,7 +126,7 @@ __int64 CmdbtlRecordNatives_ebd9a0(__int64* a1, __int64 a2)
     v5 = v3;
   }
   if (v5 > 0x555555555555555LL) {
-    GameRoutine_60a210(a1);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
   }
   v6 = 3 * v5;
   v8 = fw_memory_g_heap_manager_ptr;

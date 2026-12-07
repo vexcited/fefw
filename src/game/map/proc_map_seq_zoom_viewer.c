@@ -79,7 +79,9 @@ void game_map_ProcMapSeqZoomViewer_ViewerZoomIn_closure_Invoke(__int64 a1,
                                                                __int64 a2);
 __attribute__((swiftcall)) void CharacterModel_cf7a40(PSEUDO_X8, __int64,
                                                       __int64);
-__int64* GameRoutine_fb16c0(__int64* result, _DWORD*);
+__int64*
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64* result, _DWORD*);
 __int64 Cursor_730ff0(__int64, float*);
 __int64 ui_1566440(_QWORD, _QWORD);
 __int64 game_telop_175d500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -132,7 +134,7 @@ float fmodf(float, float);
 void CharacterRotate_d519c0(int8x16_t*);
 void GameRoutine_cfc7c0(__int64, float*, char, float);
 void GameRoutine_f56340(__int64, int);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void __attribute__((noreturn)) String_60a250(const char*);
 void snd_Fade_Fade_10c830(__int64, float);
@@ -1322,7 +1324,7 @@ void ProcMapSeqZoomViewer_fb0fc0()
       }
       if (v11 != 0) {
         if (v11 >> 62 != 0) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v12 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v11, 16, 0);

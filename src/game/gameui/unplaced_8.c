@@ -19,7 +19,7 @@ __int64 GameHr_1841dc0(__int64 result, unsigned int, unsigned int);
 __int64 GameHr_1842830(__int64, unsigned int, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameHr_715440();
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1561f50(__int64*, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
@@ -1216,7 +1216,8 @@ LABEL_82:
       v149_.v158 = 0;
       v149_.v153 = (__int64)&v149_.v154;
       v149_.v154 = 0;
-      GameRoutine_930b90((__int64)&v149_.v150, (__int64)GameData_212c8b0[0]),
+      _ZN4game4Unit9VariablesaSERKS1_((__int64)&v149_.v150,
+                                      (__int64)GameData_212c8b0[0]),
           v50 = COERCE_AS(__typeof__(v50),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
       LODWORD(v149_.v159) = 0;

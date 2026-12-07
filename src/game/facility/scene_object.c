@@ -34,7 +34,9 @@ __attribute__((swiftcall)) void game_13d2c60(PSEUDO_X8,
                                              unsigned __int16* result);
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
 __int64 CharacterTrailModule_d3d1c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_98f140(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameHr_a8c0c0(_QWORD);
 __int64 LodModule_a97380(_QWORD, _QWORD);
@@ -59,7 +61,8 @@ extern __int64 GameData_212e4f8;
 extern __int64 GameData_2132398[3];
 extern int* GameData_212eaa8;
 extern int GameData_21ec978;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_98f290(_QWORD);
 void SceneObject_13fc4d0(__int64 a1);
 void SceneObject_Unknown2(float32x4_t* a1);
@@ -95,10 +98,12 @@ float GameRoutine_13fd4a0_alt1(__int64, __int64) __asm__("GameRoutine_13fd4a0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_13fc020_alt1(__int64, __int64*) __asm__("GameHr_13fc020");
-void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
+void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_98f290_alt1() __asm__("GameRoutine_98f290");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -110,7 +115,8 @@ void game_facility_SceneObject_LoadAssetImpl_lambda0_Destructor(__int64 a1);
 void game_facility_SceneObject_LoadAssetImpl_lambda0_DeletingDestructor(
     __int64 a1);
 void game_facility_SceneObject_LoadAssetImpl_lambda0_Destroy(__int64 a1);
-_QWORD** GameRoutine_13fec20(_QWORD** result, __int64, _QWORD*);
+_QWORD** _ZNK3wld6search12ModuleFinderINS0_11ModelModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD** result, __int64, _QWORD*);
 __attribute__((swiftcall)) void MapObjectModule_a7d410(PSEUDO_X8,
                                                        __int64 result);
 __attribute__((swiftcall)) void game_13f8980(PSEUDO_X8, unsigned __int8*);
@@ -826,7 +832,8 @@ float SceneObject_13fd4a0(__int64 a1, __int64 a2)
   }
   v45 = 0;
   LANES128(v43_.v43).n128_u64[0] = (unsigned __int64)&v45;
-  GameRoutine_13fec20(&v43_.v43, (__int64)&v43_.v43, v9),
+  _ZNK3wld6search12ModuleFinderINS0_11ModelModuleEEclERKS3_PKNS0_4NodeE(
+      &v43_.v43, (__int64)&v43_.v43, v9),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w"));
   if (v45 != 0) {

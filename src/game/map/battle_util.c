@@ -20,7 +20,8 @@ extern __int64 (*GameData_1f991c8[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 game_map_BattleUtil_EachFactorSkill_7a8c20(__int64 result, __int64 a2,
                                                    char a3, __int64 a4,
                                                    __int64 a5);
@@ -79,9 +80,9 @@ __int64 GameHr_7afc60();
 __int64 GameHr_7afca0();
 __int64 GameHr_7afdb0();
 __int64 GameHr_7afdf0();
-__int64 GameRoutine_7b00b0();
+__int64 _Z15GameStub_7b00b0v();
 __int64 GameHr_7b00c0();
-__int64 GameRoutine_7b0210();
+__int64 _Z15GameStub_7b0210v();
 __int64 GameHr_7b0670();
 __int64 game_map_7b0700();
 __int64 GameHr_7b11a0();
@@ -109,17 +110,17 @@ __int64 GameHr_7b4200();
 __int64 GameHr_7b4390();
 __int64 GameHr_7b43b0();
 __int64 GameHr_7b44d0();
-__int64 GameRoutine_7b4550();
+__int64 _Z15GameStub_7b4550v();
 __int64 GameHr_7b47b0();
 __int64 GameHr_7b4a20();
 __int64 GameHr_7b4a30();
 __int64 GameHr_7b4a90();
 __int64 GameHr_7b5630();
 __int64 GameHr_7b5870();
-__int64 GameRoutine_7b5890();
+__int64 _Z15GameStub_7b5890v();
 __int64 GameHr_7b58a0();
 __int64 GameHr_7b5a10();
-__int64 GameRoutine_7b5ac0();
+__int64 _Z15GameStub_7b5ac0v();
 __int64 GameHr_7b5ad0();
 __int64 GameHr_7b5b00();
 __int64 GameHr_7b5bd0();
@@ -127,7 +128,7 @@ __int64 GameHr_7b5c80();
 __int64 GameHr_7b5d70();
 __int64 GameHr_7b5e20();
 __int64 GameHr_7b5e30();
-__int64 GameRoutine_7b60e0();
+__int64 _Z15GameStub_7b60e0v();
 __int64 GameHr_7b62c0();
 __int64 GameHr_7b6310();
 __int64 GameHr_8517e0(__int64 result, int*, __int64, char);
@@ -1425,7 +1426,8 @@ float task_618640(int, float result, float, float, float);
 float Height_7c4d10(__int64, float, float);
 float Unit_6c7fa0(__int64, _OWORD*);
 void GameHr_821a20();
-void __attribute__((noreturn)) GameRoutine_60a210(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_688200(void);
 int* game_map_BattleUtil_GetFactorSkill(__int64 a1);
 __int64 BattleUtil_7a9320(int a1);
@@ -3196,7 +3198,7 @@ __int64 game_map_BattleUtil_GetRevengeSkill(__int64 result, __int64 a2,
                                8LL * (*(_DWORD*)(v6 + v7) & 0xFFF)) +
                     104LL) == 4) {
         if (v12_.v13 == nullptr) {
-          GameRoutine_60a310(0, a2, a3);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
         }
         (*(void (**)(_QWORD*, __int64))(*v12_.v13 + 48LL))(v12_.v13, v6 + v7);
         v10 = *v9;
@@ -3581,7 +3583,7 @@ __int64 game_map_BattleUtil_EachFactorSkill_lambda1_Invoke(__int64 result,
           if ((result & 1) != 0) {
             v14 = *(_QWORD*)(v5 + 64);
             if (v14 == 0) {
-              GameRoutine_60a310(0, v12, v13);
+              _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v12, v13);
             }
             return (*(__int64 (**)(__int64, _DWORD*))(*(_QWORD*)v14 + 48LL))(
                 v14, a2);
@@ -3675,7 +3677,7 @@ __int64 game_map_BattleUtil_GetHealPower_lambda0_Invoke(__int64 a1, _DWORD* a2,
 
   v4 = *(_QWORD*)(a1 + 48);
   if (v4 == 0) {
-    GameRoutine_60a310(0, a2, a3);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
   }
   result = (*(__int64 (**)(__int64))(*(_QWORD*)v4 + 48LL))(v4);
   if ((result & 1) != 0) {
@@ -3833,11 +3835,11 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d78c0 = (__int64)GameHr_7b3ac0;
     GameData_21d64f0 = 3;
     GameData_21d6810 = 3;
-    GameData_21d69c0 = (__int64)GameRoutine_7b00b0;
+    GameData_21d69c0 = (__int64)_Z15GameStub_7b00b0v;
     GameData_21d78f0 = 13;
     GameData_21d6a00 = (__int64)GameHr_7b00c0;
     GameData_21d6440 = (__int64)GameHr_7afa60;
-    GameData_21d6a40 = (__int64)GameRoutine_7b0210;
+    GameData_21d6a40 = (__int64)_Z15GameStub_7b0210v;
     GameData_21d7900 = (__int64)GameHr_7b3bb0;
     GameData_21d7840 = (__int64)GameHr_7afa60;
     GameData_21d6a80 = (__int64)ProcMapSeqBattle_7b0220;
@@ -3901,7 +3903,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d6980 = (__int64)GameHr_7afdf0;
     GameData_21d6e80 = (__int64)GameHr_7b13d0;
     GameData_21d6ec0 = (__int64)ProcMapSeqBattle_7b1520;
-    GameData_21d7dc0 = (__int64)GameRoutine_7b4550;
+    GameData_21d7dc0 = (__int64)_Z15GameStub_7b4550v;
     GameData_21d6f40 = (__int64)ProcMapSeqBattle_7b16f0;
     GameData_21d63b0 = 13;
     GameData_21d63f0 = 13;
@@ -4678,13 +4680,13 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d8230 = 13;
     GameData_21d8240 = (__int64)GameHr_7b5870;
     GameData_21d8270 = 13;
-    GameData_21d8280 = (__int64)GameRoutine_7b5890;
+    GameData_21d8280 = (__int64)_Z15GameStub_7b5890v;
     GameData_21d82b0 = 13;
     GameData_21d82c0 = (__int64)GameHr_7b58a0;
     GameData_21d82f0 = 14;
     GameData_21d8300 = (__int64)GameHr_7b5a10;
     GameData_21d8330 = 13;
-    GameData_21d8340 = (__int64)GameRoutine_7b5ac0;
+    GameData_21d8340 = (__int64)_Z15GameStub_7b5ac0v;
     GameData_21d8370 = 13;
     GameData_21d8380 = (__int64)GameHr_7b5ad0;
     GameData_21d83b0 = 13;
@@ -4714,7 +4716,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7250 = 14;
     GameData_21d8540 = (__int64)GameHr_7b5e30;
     GameData_21d8570 = 13;
-    GameData_21d8580 = (__int64)GameRoutine_7b60e0;
+    GameData_21d8580 = (__int64)_Z15GameStub_7b60e0v;
     GameData_21d85b0 = 13;
     GameData_21d85c0 = (__int64)game_map_anonymous_ProcMapSeqBattle_TryNotice;
     GameData_21d85f0 = 13;
@@ -5140,7 +5142,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
             if (v37 != 0) {
               if (v37 >> 61 != 0) {
               LABEL_62:
-                GameRoutine_60a210();
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v();
               }
               v38 = fw_memory_HeapManager_Allocate(*v4, 8 * v37, 16, 0);
             }

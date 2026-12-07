@@ -30,7 +30,8 @@ extern __int64 (*GameData_201f2f8[])();
 extern __int64 (*GameData_201f378[])();
 extern __int64 GameData_21ca300;
 extern __int64 GameData_21ca310;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_AITarget_EnumerateTalk(__int64 a1, __int64 a2, int a3, int a4);
 __int64 game_AITarget_EnumerateAssist(__int64 a1, __int64 a2, int a3, int a4,
                                       unsigned int a5);
@@ -898,7 +899,7 @@ LABEL_66:
       v52 = a4 + v43[1];
       v53 = v46;
       if (v50_.v51 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(_QWORD*, unsigned int*, int*))(*v50_.v51 + 48LL))(
           v50_.v51, &v53, &v52);
@@ -1593,7 +1594,7 @@ LABEL_66:
           v51_.v51 = v19 + v42[1];
           v51_.v52 = v46;
           if (v49_.v50 == nullptr) {
-            GameRoutine_60a310();
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
           }
           (*(void (**)(_QWORD*, unsigned int*, int*))(*v49_.v50 + 48LL))(
               v49_.v50, &v51_.v52, &v51_.v51);

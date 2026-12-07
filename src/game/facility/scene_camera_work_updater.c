@@ -60,7 +60,7 @@ extern __int64 GameData_212e438;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_ProcFadeView_instance_;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0(void);
 float* SceneCameraWorkUpdater_1452520_alt1(float* result) __asm__(
     "SceneCameraWorkUpdater_1452520");
@@ -2126,7 +2126,7 @@ LABEL_23:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v29 = fw_memory_HeapManager_Allocate_alt1(*v16, 8 * primeEm, 16, 0);
     v30 = *(_QWORD*)a1;

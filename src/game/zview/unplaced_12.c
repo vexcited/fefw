@@ -5,7 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* CharacterRotate_d50180(__int64);
-_QWORD* GameRoutine_d78b40(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 __attribute__((swiftcall)) void game_d74a00(PSEUDO_X8, float*);
 __attribute__((swiftcall)) void game_zview_d13080(PSEUDO_X8,
                                                   float32x4_t* result, float*,
@@ -54,7 +56,7 @@ extern GameAlign_22110ac GameData_22110ac;
 void CharacterRotate_d50de0(__int64);
 void GameHr_d132c0(__int64*, int*);
 void GameHr_d96580(__int64*, int, int, int);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) GameRoutine_d13ce0();
 void __cxa_guard_release(__int64);
@@ -1003,7 +1005,8 @@ LABEL_24:
           v83 = *(__int64**)(a1 + 464);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v75 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_d78b40(v83, &f_.v546),
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+              v83, &f_.v546),
               v321 = COERCE_AS(__typeof__(v321),
                                PSEUDO_REGISTER(float, "s1", "=w"));
           v84 = LANES128(f_.v546).n128_i64[1];
@@ -1032,7 +1035,8 @@ LABEL_24:
           LANES128(v545).n128_u64[1] = v85;
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v85 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_d78b40(v86, &v545),
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+              v86, &v545),
               v321 = COERCE_AS(__typeof__(v321),
                                PSEUDO_REGISTER(float, "s1", "=w"));
           v87 = LANES128(v545).n128_i64[1];
@@ -1084,7 +1088,8 @@ LABEL_24:
           v76 = *(__int64**)(a1 + 464);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v75 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_d78b40(v76, &f_.v546),
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+              v76, &f_.v546),
               v321 = COERCE_AS(__typeof__(v321),
                                PSEUDO_REGISTER(float, "s1", "=w"));
           v77 = LANES128(f_.v546).n128_i64[1];
@@ -1113,7 +1118,8 @@ LABEL_24:
           v79 = *(__int64**)(a1 + 464);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v78 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_d78b40(v79, &v545),
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+              v79, &v545),
               v321 = COERCE_AS(__typeof__(v321),
                                PSEUDO_REGISTER(float, "s1", "=w"));
           v80 = LANES128(v545).n128_i64[1];
@@ -2086,7 +2092,8 @@ LABEL_302:
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v263 + 8), 1u,
                                     memory_order_relaxed);
         }
-        GameRoutine_d78b40(v262, &f_.v546),
+        _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+            v262, &f_.v546),
             v321 =
                 COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
         v264 = LANES128(f_.v546).n128_i64[1];
@@ -2689,7 +2696,8 @@ LABEL_423:
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v308 + 8), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_d78b40(v307, &f_.v540),
+      _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+          v307, &f_.v540),
           v321 =
               COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
       v309 = f_.v541;
@@ -2854,7 +2862,7 @@ LABEL_440:
         v355 = v353;
       }
       if (v355 >> 61 != 0) {
-        GameRoutine_60a210(),
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
             v321 =
                 COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
       }

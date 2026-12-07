@@ -35,7 +35,9 @@ __int64 GameRoutine_c477c0(_QWORD);
 __int64 GameRoutine_c4c940(_QWORD, _QWORD);
 __int64 GameHr_d6fa80(_QWORD, _QWORD);
 __int64 GameHr_d859a0(_QWORD);
-__int64 GameRoutine_d8b9c0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        _QWORD, _QWORD);
 __int64 GameHr_d8bae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_ef82a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
@@ -747,7 +749,8 @@ LABEL_34:
           strcpy((char*)v54 + 1, "Facility");
           LOBYTE(v54[0]) = 16;
           if (GameData_2212270 != 0) {
-            GameRoutine_d8b9c0(GameData_2212270 + 424, v54);
+            _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+                GameData_2212270 + 424, v54);
             v41 = *(_QWORD*)(*(_QWORD*)(v40 + 416) + 40LL);
             if (v41 != 0) {
               v42 = 0;

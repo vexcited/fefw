@@ -9,7 +9,7 @@ __int64 GameHr_148f060(__int64);
 __int64 GameHr_6c2b50(__int64);
 __int64 game_a0c630();
 __int64 GameHr_a0c640();
-__int64 GameRoutine_a0c700();
+__int64 _Z15GameStub_a0c700m();
 __int64 GameHr_a0c720();
 __int64 GameHr_a0c960();
 __int64 GameHr_a0c9e0();
@@ -24,7 +24,7 @@ __int64 GameHr_a0d7c0();
 __int64 GameHr_a0d8e0();
 __int64 GameHr_a0d8f0();
 __int64 GameHr_a0d920();
-__int64 GameRoutine_a0d970();
+__int64 _Z15GameStub_a0d970m();
 __int64 ProcJobIntroCombat_a0ccc0();
 __int64 ProcJobIntroCombat_a0d700();
 __int64 __cxa_guard_acquire(_QWORD);
@@ -434,7 +434,8 @@ extern int GameData_21fa448;
 extern int GameData_21fa458;
 void GameHr_1418aa0();
 void GameHr_717660();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_JobIntroGroup_IsCondition(__int64 a1);
 
 __int64 game_JobIntroGroup_IsCondition(__int64 a1)
@@ -557,7 +558,7 @@ __int64 game_JobIntroGroup_IsCondition(__int64 a1)
     GameData_21f9b10 = 0;
     GameData_21f9b18 = 0;
     GameData_21f9930 = 0;
-    GameData_21f9938 = (__int64)GameRoutine_a0c700;
+    GameData_21f9938 = (__int64)_Z15GameStub_a0c700m;
     GameData_21f9b20 = 0;
     GameData_21f9b28 = 13;
     GameData_21f9b30 = 0;
@@ -852,7 +853,7 @@ __int64 game_JobIntroGroup_IsCondition(__int64 a1)
     GameData_21fa438 = 0;
     GameData_21fa440 = 0;
     GameData_21fa448 = 0;
-    GameData_21fa378 = (__int64)GameRoutine_a0d970;
+    GameData_21fa378 = (__int64)_Z15GameStub_a0d970m;
     GameData_21fa3a8 = 3;
     GameData_21fa3e8 = 6;
     GameData_21fa338 = (__int64)GameData_212e1e8;
@@ -952,7 +953,7 @@ __int64 game_JobIntroGroup_IsCondition(__int64 a1)
       if (*(_WORD*)(*v24 + 16) != 0) {
         v37 = *v24;
         if (v34_.v35 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(_QWORD*, __int64*))(*v34_.v35 + 48LL))(v34_.v35, &v37);
       }

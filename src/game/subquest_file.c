@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1253900(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_12SubquestDataES1_E12AddShortHashEjPS1_(_QWORD,
+                                                                     _QWORD,
+                                                                     _QWORD);
 __int64 GameRoutine_66bfc0(_QWORD);
 __int64 game_HashString(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -13,8 +15,8 @@ unsigned __int64 SubquestFile_Unknown4_alt1(unsigned __int64 result) __asm__(
     "SubquestFile_Unknown4");
 __int64 Resources_66bfc0(unsigned __int64*);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-void GameRoutine_1253900_alt1(__int64, unsigned int,
-                              __int64) __asm__("GameRoutine_1253900");
+void GameRoutine_1253900_alt1(__int64, unsigned int, __int64) __asm__(
+    "_ZN4game8DataFileINS_12SubquestDataES1_E12AddShortHashEjPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SubquestFile_Unknown4(_QWORD* a1);

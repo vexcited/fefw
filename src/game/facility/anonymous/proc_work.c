@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1958ed0(__int64 result, __int64);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_facility_ReleaseGroups(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -25,7 +27,9 @@ extern __int64 (*game_facility_FacilitySceneBase_vtable[])();
 extern __int64 GameData_21f4000;
 extern int GameData_2241730;
 void FacilitySceneBase_1958ed0(__int64, _QWORD*);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcWork_DeletingDestructor_197cb40(__int64 a1);
@@ -97,7 +101,8 @@ __int64 ProcWork_Destructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister(v3);
-  return GameRoutine_658c00(a1 - 8);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 8);
 }
 
 void ProcWork_DeletingDestructor(__int64* a1)

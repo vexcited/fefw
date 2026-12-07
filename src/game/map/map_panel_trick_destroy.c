@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_103d5c0(_QWORD);
+__int64 _Z22GameMapDestroy_103d5c0m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_map_MapPanelTrickDestroy_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -47,7 +47,8 @@ extern __int64 GameData_22346a0;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern unsigned __int8 GameData_1b41abf[17];
 void __attribute__((noreturn)) GameRoutine_103d5a0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_74e1f0(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1);
@@ -78,11 +79,11 @@ __int64 game_map_f54910_alt1(__int64) __asm__("game_map_f54910");
 float32x4_t*
 GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_103d5c0_alt1(_QWORD*) __asm__("GameRoutine_103d5c0");
+void GameRoutine_103d5c0_alt1(_QWORD*) __asm__("_Z22GameMapDestroy_103d5c0m");
 void __attribute__((noreturn))
 GameRoutine_103d5a0_alt1() __asm__("GameRoutine_103d5a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_74e1f0_alt1() __asm__("GameRoutine_74e1f0");
 void __attribute__((noreturn))
@@ -1208,7 +1209,7 @@ void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1)
 __int64 MapPanelTrickDestroy_Destructor(_QWORD* a1)
 {
   *a1 = game_map_MapPanelTrickDestroy_vtable;
-  return GameRoutine_103d5c0(a1[3]);
+  return _Z22GameMapDestroy_103d5c0m(a1[3]);
 }
 
 void MapPanelTrickDestroy_DeletingDestructor(__int64 a1)

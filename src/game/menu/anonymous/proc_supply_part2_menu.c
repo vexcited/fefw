@@ -7,11 +7,14 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 _DWORD* ProcSupplyPart2Menu_Unknown139(_DWORD* result, __int64* a2);
 __int64 game_1308480(void);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 ProcList_9bd480(_QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
@@ -95,7 +98,8 @@ game_menu_anonymous_ProcSupplyPart2Menu_CreateBind_closure_Invoke(__int64 a1,
   result = game_menu_Dialog__CreateBind_game_menu_Dialog(v2, &v7);
   if (result != 0) {
     v5_.v6 = nullptr;
-    GameRoutine_6680e0(v5_.v5, result + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v5_.v5, result + 1248);
     result = (__int64)v5_.v6;
     if (v5_.v6 == v5_.v5) {
       v4 = 32;
@@ -221,7 +225,7 @@ _DWORD* ProcSupplyPart2Menu_Unknown139(_DWORD* result, __int64* a2)
       }
       if (v11 != 0) {
         if (v11 > 0x666666666666666LL) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v12 = (int)result;
         v13 = fw_memory_HeapManager_Allocate(

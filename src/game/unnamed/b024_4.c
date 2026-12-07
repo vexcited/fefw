@@ -20,7 +20,7 @@ __int64 GameHr_1854cf0(_QWORD*);
 
 __int64 GameHr_19ef790(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 
 __int64 game_821090(_QWORD);
 
@@ -60,8 +60,9 @@ __int64 GameHr_1851d60(__int64 a1)
         v7 = (unsigned __int8)GameSituation_906440(GameData_21caab0 + 136, v12);
         if (v7 != 2 &&
             (v7 == 3 || GameData_21caab0 == 0 ||
-             (v8 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48),
-                                      *(_QWORD*)(v6 + 24) + 1272LL)) == 0 ||
+             (v8 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+                  *(_QWORD*)(GameData_21caab0 + 48),
+                  *(_QWORD*)(v6 + 24) + 1272LL)) == 0 ||
              *(_DWORD*)(v8 + 32) == 0) &&
             RelianceSelectMenu_184e500(v2, v6)) {
           break;
@@ -81,8 +82,9 @@ __int64 GameHr_1851d60(__int64 a1)
             }
           }
           else {
-            v11 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48),
-                                     *(_QWORD*)(v10 + 24) + 1032LL);
+            v11 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+                *(_QWORD*)(GameData_21caab0 + 48),
+                *(_QWORD*)(v10 + 24) + 1032LL);
             if (v11 == 0 || *(_DWORD*)(v11 + 32) == 0) {
               return 0;
             }
@@ -137,14 +139,16 @@ __int64 GameHr_18537d0(_QWORD* a1, char a2, __int64 a3, __int64 a4)
   v32_.v32 = 0;
   v8 = game_821090(1);
   if (GameData_21caab0 == 0 ||
-      (v9 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v8)) == 0 ||
+      (v9 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+           *(_QWORD*)(GameData_21caab0 + 48), v8)) == 0 ||
       (*(int*)(v9 + 32) >= 1 ? (v10 = *(_BYTE*)(a3 + 164) == 0) : (v10 = false),
        !v10 || (v11 = GameHr_8ca200(a3 + 104)) == 0 ||
            *(_BYTE*)(v11 + 64) == 4 ||
            GameData_21caab0 != 0 &&
                (v12 = v11,
-                v13 = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48),
-                                         *(_QWORD*)(v11 + 24) + 40LL),
+                v13 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+                    *(_QWORD*)(GameData_21caab0 + 48),
+                    *(_QWORD*)(v11 + 24) + 40LL),
                 v11 = v12, v13 != 0) &&
                *(_DWORD*)(v13 + 32) != 0 ||
            (unsigned __int16)game_anonymous_RuntimeTalk_GetCondition(v11) !=

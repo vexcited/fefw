@@ -8,7 +8,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcBmapConfigMenu_Unknown142(__int64 a1, __int64* a2);
 
@@ -149,7 +150,7 @@ __int64 ProcBmapConfigMenu_Unknown142(__int64 a1, __int64* a2)
       goto LABEL_29;
     }
   LABEL_35:
-    GameRoutine_60a210(result);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
   }
   v28 = 0;
 

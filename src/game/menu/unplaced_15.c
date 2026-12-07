@@ -2,9 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_16ea050(_QWORD* result, _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_1612480(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj52EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control14MenuItemAnimalEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -87,7 +90,8 @@ _QWORD* game_menu_1787ce0(_QWORD* result, __int64 a2)
       f_.v15[1] = v7;
       f_.v14 = f_.v13;
       f_.v17 = f_.v15;
-      GameRoutine_16ea050(f_.v15, (_QWORD*)(v6 + 1088));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj52EEEEE4swapB8nn210108ERS7_(
+          f_.v15, (_QWORD*)(v6 + 1088));
       if (f_.v17 == f_.v15) {
         v9 = 32;
       }
@@ -236,7 +240,8 @@ LABEL_12:
   GameHr_157e0f0(v8, (__int64)"MID_DeployMenu_Ride", nullptr);
   v24[0] = "L_UnitEquipInfo/L_AnimalInfo";
   v24[1] = 28;
-  GameRoutine_1612480((void*)(&f_.v29), (__int64*)(a1 + 848), v24);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control14MenuItemAnimalEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&f_.v29), (__int64*)(a1 + 848), v24);
   result = f_.v30;
   if (f_.v30 != 0) {
     v10 = std___1___shared_weak_count_lock(f_.v30);

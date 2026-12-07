@@ -22,7 +22,9 @@ __int64 GameRoutine_1789cf0(_QWORD, _QWORD);
 __int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_94af40(_QWORD);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
-__int64 GameRoutine_f369a0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEm(
+        _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -41,12 +43,14 @@ extern __int64* GameData_212dcd0;
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
 extern __int64* GameData_21312e0[10];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 bool ThermaeThermaeMenuItem_94efe0(__int64 a1, __int64 a2);
 __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1);
 _QWORD* ThermaeThermaeMenuItem_15e6c00(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, __int64*,
-                                                    __int64*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, __int64*);
 __int64 GameHr_16eb610(_QWORD*, unsigned int, const char*, __int64, __int64,
                        unsigned int, int);
 __int64 GameRoutine_9db9e0_alt1(unsigned int,
@@ -463,7 +467,8 @@ __int64 ThermaeThermaeMenuItem_Unknown55_192ca20(__int64 result)
                          (v5 & 0x10) != 0);
           v8[0] = (__int64)"L_Special";
           v8[1] = 9;
-          GameRoutine_1114920((void*)(&v9_.v9), v2, v8);
+          _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+              (void*)(&v9_.v9), v2, v8);
           result = v9_.v10;
           if (v9_.v10 != 0) {
             v6 = std___1___shared_weak_count_lock(v9_.v10);

@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdBtlUnit_e7c280(_QWORD, long double);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_e80e80(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -52,7 +54,8 @@ extern __int128 GameData_1a831d0;
 extern __int128 GameData_1a832e0;
 extern __int128 GameData_1a83800;
 extern __int64 (*GameData_1ff8ef8[])();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_CharaSetupPos();
 __int64 GameHr_e80e80(__int64, float*);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -66,7 +69,9 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 ProcCmdBtlSeqSupportAttack_f9ddf0(__int64 result);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcCmdBtlSeqSupportAttack_DeletingDestructor(__int64 a1);
@@ -258,7 +263,7 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_CharaSetupPos()
                                     memory_order_relaxed);
         }
         if (v65_.v66 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(_QWORD*, __int64*))(*v65_.v66 + 48LL))(v65_.v66,
                                                             &v69_.v69);
@@ -1084,7 +1089,8 @@ __int64 ProcCmdBtlSeqSupportAttack_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 void ProcCmdBtlSeqSupportAttack_DeletingDestructor(__int64 a1)

@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_gameui_1599e20(_QWORD);
-__int64 GameRoutine_66dd60(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        _QWORD, _QWORD, _QWORD);
 __int64 game_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
 __int64 game_6c6ec0(_QWORD);
@@ -46,8 +48,9 @@ extern __int64* GameData_212c930;
 extern __int64* GameData_212ce98[2];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern int GameData_21d97bc;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 UnitItem_6e6000(__int64 result, _DWORD* a2, _DWORD* a3);
 __int64 UnitItem_6e6150(__int64 result, unsigned __int16* a2);
 _QWORD* UnitItem_6e6280(_QWORD* result, _DWORD* a2);
@@ -205,7 +208,9 @@ __int64 UnitItem_6e67e0(__int64 result, unsigned __int16* a2)
       v7 = (__int64)(*(_QWORD*)(v3 + 1848) - *(_QWORD*)(v3 + 1840)) >> 2;
       if (v6 > v7) {
         v9 = 0;
-        result = GameRoutine_66dd60(v3 + 1840, v6 - v7, &v9);
+        result =
+            _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+                v3 + 1840, v6 - v7, &v9);
         v4 = *(_QWORD*)(v2 + 104);
         v5 = *(_QWORD*)(v2 + 112);
       }
@@ -400,7 +405,8 @@ __int64 UnitItem_6e7ce0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
 
   v4 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL);
   if (v4 == 0) {
-    GameRoutine_60a310((unsigned __int8)v4, a2, a3, a4);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v4, a2,
+                                                     a3, a4);
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 48LL))(v4, a2);
 }
@@ -411,7 +417,8 @@ __int64 UnitItem_6e7e00(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
 
   v4 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL);
   if (v4 == 0) {
-    GameRoutine_60a310((unsigned __int8)v4, a2, a3, a4);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v4, a2,
+                                                     a3, a4);
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 48LL))(v4, a2);
 }

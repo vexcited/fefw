@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void LocatorDispos_db1e20(PSEUDO_X8,
                                                      __int64* result);
 __attribute__((swiftcall)) void Manager_628460(PSEUDO_X8, __int64, const char*,
@@ -23,7 +25,9 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_HashString(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-bool GameRoutine_eef920(_QWORD*, const char*, __int64, int);
+bool _ZN4game8DataFileINS_17HubMapReplaceDataES1_E4LoadEPKcS4_b(_QWORD*,
+                                                                const char*,
+                                                                __int64, int);
 extern _DWORD* GameData_212ef28;
 extern _QWORD as_g_context_slots[16384];
 extern _UNKNOWN GameData_1abcbcf;
@@ -37,7 +41,7 @@ extern char GameData_1a9f09e;
 unsigned __int64 strlen_plt(const char*);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void Manager_d9d980(_QWORD*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_d9d8b0();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a230();
@@ -229,7 +233,7 @@ void game_hub_d99480(_QWORD* a1, char* a2, char a3)
           v37 = 0xAAAAAAAAAAAAAAALL;
         }
         if (v37 > 0xAAAAAAAAAAAAAAALL) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v39 = 3 * v37;
         v40 = fw_memory_HeapManager_Allocate(*v9, 24 * v37, 16, 0);
@@ -527,8 +531,9 @@ __attribute__((swiftcall)) void game_hub_103a620(PSEUDO_X8 x8_, __int64 a1)
     v11 = GameData_212f7f8[0] + 8;
     *(_QWORD*)v8 = GameData_212f7f8[0] + 2;
     *(_QWORD*)(v8 + 8) = v11;
-    GameRoutine_eef920((_QWORD*)(v9 + 8), "GameData/HubProgram.bin",
-                       (__int64)&GameData_1abcbcf, 1);
+    _ZN4game8DataFileINS_17HubMapReplaceDataES1_E4LoadEPKcS4_b(
+        (_QWORD*)(v9 + 8), "GameData/HubProgram.bin",
+        (__int64)&GameData_1abcbcf, 1);
     v12 = *v10;
     *v4 = (__int64)v10;
     (*(void (**)(__int64))(v12 + 16))((__int64)v10);
@@ -1277,8 +1282,8 @@ LABEL_235:
       SpineModel_64dde0((__int64*)&f_.v154, (__int64)v117, v118);
     }
     else if ((f_.v150 & 1) != 0) {
-      GameRoutine_64df20(&f_.v154, (__int64)f_.v151,
-                         *((unsigned __int64*)&f_.v150 + 1));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          &f_.v154, (__int64)f_.v151, *((unsigned __int64*)&f_.v150 + 1));
     }
     else {
       f_.v154 = f_.v150;
@@ -1342,8 +1347,8 @@ LABEL_235:
     goto LABEL_293;
   }
   if ((f_.v145 & 1) != 0) {
-    GameRoutine_64df20(&f_.v154, (__int64)f_.v146,
-                       *((unsigned __int64*)&f_.v145 + 1));
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        &f_.v154, (__int64)f_.v146, *((unsigned __int64*)&f_.v145 + 1));
     if ((f_.v145 & 1) == 0) {
       goto LABEL_293;
     }
@@ -1385,8 +1390,8 @@ LABEL_298:
   a2[1] = 0;
   if (a2 != (__int64*)&f_.v154) {
     if ((f_.v154 & 1) != 0) {
-      GameRoutine_64df20(a2, (__int64)f_.v155,
-                         *((unsigned __int64*)&f_.v154 + 1));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          a2, (__int64)f_.v155, *((unsigned __int64*)&f_.v154 + 1));
     }
     else {
       *(_OWORD*)a2 = f_.v154;
@@ -1417,7 +1422,8 @@ LABEL_298:
     goto LABEL_324;
   }
   if ((f_.v159 & 1) != 0) {
-    GameRoutine_64df20(a2 + 3, (__int64)f_.v161, f_.v160);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        a2 + 3, (__int64)f_.v161, f_.v160);
     if ((f_.v152 & 1) == 0) {
       goto LABEL_329;
     }

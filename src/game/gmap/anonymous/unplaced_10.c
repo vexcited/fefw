@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
 __int64 game_gmap_anonymous_1537a90(__int64 result);
 
@@ -21,7 +23,8 @@ __int64 game_gmap_anonymous_1537a90(__int64 result)
         game_menu_Dialog__CreateBind_game_menu_Dialog(result, (__int64)&v8);
     if (result != 0) {
       v4_.v5 = nullptr;
-      GameRoutine_6680e0(v4_.v4, (_QWORD*)(result + 1248));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+          v4_.v4, (_QWORD*)(result + 1248));
       result = (__int64)v4_.v5;
       if (v4_.v5 == v4_.v4) {
         v3 = 32;

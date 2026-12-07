@@ -5,7 +5,9 @@
 __int64 GameRoutine_120e680(_QWORD);
 __int64 GameHr_1487cc0(_QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(_QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_9a28e0(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
@@ -27,7 +29,8 @@ extern __int64 game_UnitListSet_instance_;
 extern __int64 game_facility_FacilityView_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern __int64* GameData_2132488;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ProcClassExaminerScene_Destructor_alt1(__int64 a1) __asm__(
     "ProcClassExaminerScene_Destructor");
 void ProcClassExaminerScene_146fec0();
@@ -40,7 +43,8 @@ __int64 GameRoutine_1400f80(_QWORD, _QWORD);
 __int64 GameRoutine_1405080(_QWORD);
 __int64 GameRoutine_140f750(_QWORD, _QWORD);
 __int64 GameRoutine_1412540(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1462640(_QWORD, _QWORD, _QWORD);
+__int64 _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_146df70(__int64 result, __int64);
 __int64 GameHr_148cdb0(_QWORD, __int64, __int64);
 __int64 GameRoutine_7a88a0(_QWORD);
@@ -107,7 +111,9 @@ game_facility_anonymous_ProcClassExaminerScene_SetJobSelectCharacterCameraMotion
     __int64 result);
 __int64 ProcClassExaminerScene_146ea70_alt1(_QWORD, _QWORD) __asm__(
     "ProcClassExaminerScene_146ea70");
-_QWORD* GameRoutine_138ff80(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* SceneManager_138a920(__int64, __int64);
 _QWORD* game_facility_anonymous_ProcClassTrialJobMenu_CreateBind(__int64,
                                                                  __int64,
@@ -149,7 +155,9 @@ __int64 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 strlen(_QWORD);
-__n128 GameRoutine_658c00_alt1(_QWORD*) __asm__("GameRoutine_658c00");
+__n128 GameRoutine_658c00_alt1(_QWORD*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 __n128 GameHr_a0d9a0(__int64);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -286,8 +294,8 @@ void game_facility_anonymous_ProcClassExaminerScene_ChangeJobSelectCharacterAppe
     __int64 a1);
 void game_facility_anonymous_ProcClassExaminerScene_SetJobSelectCharacterCameraMotion(
     __int64 a1);
-_QWORD** GameRoutine_1462640_alt1(_QWORD** result, __int64,
-                                  _QWORD*) __asm__("GameRoutine_1462640");
+_QWORD** GameRoutine_1462640_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
+    "_ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE");
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140ea90(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void SceneCharacterAppearance_140f8e0_alt1(
@@ -305,12 +313,14 @@ void GameHr_138a920(__int64, __int64);
 void GameHr_138cae0(_QWORD*, __int64);
 void GameHr_1405080(__int64);
 void GameHr_19513c0(unsigned __int8*);
-void GameRoutine_658c00_alt2(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt2(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcClassExaminerScene_146e1c0_alt1(
     __int64*, _QWORD*, const char*) __asm__("ProcClassExaminerScene_146e1c0");
 void SceneCharacterAnimator_1412540(__int64, int, unsigned __int8*);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void ProcClassExaminerScene_146c9b0();
 void game_facility_anonymous_ProcClassExaminerScene_CommitCharaViewerParam_closure_DeletingDestructor(
     _QWORD* a1);
@@ -2177,7 +2187,8 @@ game_facility_anonymous_ProcClassExaminerScene_PrepareTrialResult_closure_Invoke
   v1 = *(_QWORD*)(a1 + 8);
   v18 = 0;
   v19 = &v18;
-  result = GameRoutine_1462640(&v19, &v19, *(_QWORD*)(v1 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v19, &v19, *(_QWORD*)(v1 + 8));
   v3 = v18;
   if (v18 != 0) {
     v5 = *(_QWORD*)(v18 + 48);
@@ -2718,7 +2729,8 @@ void game_facility_anonymous_ProcClassExaminerScene_ChangeJobSelectCharacterAppe
             v76_.v76 = GameData_20415b0;
             v76_.v77 = v47;
             v76_.v79 = (__int64*)&v76_.v76;
-            GameRoutine_138ff80(&v76_.v76, v64_.v73);
+            _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+                &v76_.v76, v64_.v73);
             if (v76_.v79 == (__int64*)&v76_.v76) {
               v50 = 32;
             }
@@ -3150,7 +3162,8 @@ __int64 game_facility_anonymous_ProcClassExaminerScene_LoadJobSelectCharacter()
         v34_.v37 = &v34_.v34;
         v34_.v34 = (__int64)GameData_2041630;
         v34_.v35 = v8;
-        GameRoutine_138ff80(&v34_.v34, v29_.v33);
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+            &v34_.v34, v29_.v33);
         if (v34_.v37 == &v34_.v34) {
           v11 = 32;
         }
@@ -3802,7 +3815,8 @@ game_facility_anonymous_ProcClassExaminerScene_LoadJobSelectCharacter_closure_In
   v3 = *(_QWORD*)(v2 + 8);
   v20 = 0;
   v21 = &v20;
-  result = GameRoutine_1462640(&v21, &v21, v3);
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v21, &v21, v3);
   v5 = v20;
   if (v20 != 0) {
     v7 = *(__int64*)((char*)&(*(__int64 (*)[2])0x28LL)[1] + v20);

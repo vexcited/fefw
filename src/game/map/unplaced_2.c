@@ -120,9 +120,10 @@ unsigned __int64* game_map_f0ee60(unsigned __int64* result, __int64);
 unsigned __int64 HeightCellMap_1003040(unsigned __int64 result,
                                        unsigned __int8*, int, int);
 void GameRoutine_ad69c0(_QWORD*);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) GameRoutine_74e1f0();
 void __attribute__((noreturn)) GameRoutine_cefa90(_QWORD);

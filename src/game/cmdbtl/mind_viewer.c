@@ -8,7 +8,8 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ea6540(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ebd590(_QWORD);
 __int64* MindViewer_ed9d60(__int64* result, _QWORD* a2);
@@ -25,7 +26,8 @@ extern _UNKNOWN GameData_1a0d058;
 extern __int64 (*GameData_1fef170[])();
 extern __int64 GameData_212f520[4];
 void GameHr_d28880(__int64**, __int64*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 unsigned __int64 game_cmdbtl_MindViewer_CalcCmdBtlViewer(_QWORD* a1,
                                                          __int64 a2);
 __n128 game_cmdbtl_MindViewer_CalcCmdBtlViewer_lambda0_Invoke(__int64 a1,
@@ -70,7 +72,7 @@ __int64* MindViewer_ed9d60(__int64* result, _QWORD* a2)
       v10 = 0xAAAAAAAAAAAAAAALL;
     }
     if (v10 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
     v12 = 3 * v10;
     v13 = fw_memory_g_heap_manager_ptr;
@@ -282,7 +284,7 @@ _QWORD* MindViewer_eda380(_QWORD* result, __int64 a2, __int64 a3)
     }
     if (v26 != 0) {
       if (v26 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v27 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v26, 16, 0);
@@ -813,7 +815,7 @@ LABEL_58:
     }
     if (v73_.v75 == nullptr) {
     LABEL_125:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v42 = COERCE_AS(__typeof__(v42),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v43 = COERCE_AS(__typeof__(v43),

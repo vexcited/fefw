@@ -6,7 +6,7 @@
 int __cxa_guard_acquire_plt(__int64);
 void __cxa_guard_release_plt(__int64);
 float powf_plt(float, float);
-float32x4_t GameRoutine_621c90(float32x4_t*, float32x4_t*);
+float32x4_t _ZN4math5Mtx439SetRotateERKNS_4Vec3E(float32x4_t*, float32x4_t*);
 
 __int64 game_109f1e0(__int64, _BYTE*);
 __int64 game_109f3c0(_QWORD, _QWORD, _QWORD);
@@ -1732,7 +1732,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
     LABEL_35:
       *v54 = v49;
       v71 = COERCE_AS(float32x4_t, LODWORD(v49));
-      GameRoutine_621c90(&v65_.v65, &v71);
+      _ZN4math5Mtx439SetRotateERKNS_4Vec3E(&v65_.v65, &v71);
       v56 = v65_.v65;
       v57 = v65_.v66;
       v58 = *v12;

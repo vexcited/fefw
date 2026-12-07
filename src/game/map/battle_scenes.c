@@ -6,8 +6,9 @@ __int64 BattleInfo_7a3000(_QWORD*, __int64);
 __int64 BattleInfo_7a3110(_QWORD*, __int64);
 extern _UNKNOWN GameData_21d41b8;
 extern __int64 (*GameData_1f98c80[])();
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 void* BattleScenes_7a7840_alt1(__int64 a1, __int64 a2, _BYTE* a3,
                                _BYTE* a4) __asm__("BattleScenes_7a7840");
 __int64 BattleScenes_7a7a20_alt1(__int64 a1, unsigned __int8* a2, __int64 a3,
@@ -16,8 +17,8 @@ __int64 game_map_BattleScenes_GetCurrentCount_lambda0_Invoke(__int64 result,
                                                              __int64 a2);
 __int64 game_map_BattleScenes_GetReverseCount_lambda0_Invoke(__int64 result,
                                                              __int64 a2);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 BattleScenes_7a7a20(__int64 a1, unsigned __int8* a2, __int64 a3);
 __int64 BattleInfo_7a3000_alt1(__int64) __asm__("BattleInfo_7a3000");
 __int64 BattleInfo_7a3110_alt2(__int64) __asm__("BattleInfo_7a3110");

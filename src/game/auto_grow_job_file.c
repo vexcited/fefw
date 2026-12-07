@@ -2,18 +2,23 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_12bfd60(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game15AutoGrowJobDataEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 extern __int64* GameData_212cba0[83];
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 AutoGrowJobFile_Unknown4(unsigned __int64 result);
-__int64 GameRoutine_7d0c20(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj9EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+        _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 void __attribute__((noreturn)) GameRoutine_12c60f0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64
 AutoGrowJobFile_12c0bc0_alt1(__int64 a1, __int64 a2,
                              char** a3) __asm__("AutoGrowJobFile_12c0bc0");
@@ -24,12 +29,15 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
-void GameRoutine_7d0c20_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_7d0c20");
+void GameRoutine_7d0c20_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_"
+    "typeImPN4game11UnrecoveredILj9EEEEENS_22__unordered_map_hasherImNS_"
+    "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
+    "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm");
 void __attribute__((noreturn))
 GameRoutine_12c60f0_alt1() __asm__("GameRoutine_12c60f0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AutoGrowJobFile_12c0bc0(__int64 a1, __int64 a2, char** a3);
@@ -114,7 +122,9 @@ unsigned __int64 AutoGrowJobFile_Unknown4(unsigned __int64 result)
     }
     if (v3 < v4) {
     LABEL_6:
-      result = GameRoutine_12bfd60(v1 + 264, v3);
+      result =
+          _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game15AutoGrowJobDataEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm(
+              v1 + 264, v3);
     }
   }
   v6 = *v2;
@@ -296,7 +306,9 @@ unsigned __int64 AutoGrowJobFile_Unknown4(unsigned __int64 result)
           }
           if (v39 < v15) {
           LABEL_86:
-            result = GameRoutine_12bfd60(v1 + 264, v39);
+            result =
+                _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game15AutoGrowJobDataEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm(
+                    v1 + 264, v39);
           }
         }
         v15 = *(_QWORD*)(v1 + 272);

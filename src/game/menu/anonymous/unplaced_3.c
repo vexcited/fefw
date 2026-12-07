@@ -4,8 +4,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_156cb80(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -23,8 +27,12 @@ __int64 GameHr_17afc10(__int64*, __int64*, __int64*, __int64*, __int64*,
                        __int64 (**)(__int64*, __int64*));
 __int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
                        float);
-__int64 GameRoutine_15b59e0(__int64);
-__int64 GameRoutine_15b5f20(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 GameHr_181b920(int, char);
 __int64 GameHr_1841000(__int64, int);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -247,7 +255,8 @@ void game_menu_anonymous_1673c10(__int64* a1, char a2)
           SpineModel_64dde0(&v24_.v24, (__int64)v19, v20);
         }
         else if ((v27_.v27 & 1) != 0) {
-          GameRoutine_64df20(&v24_.v24, (__int64)v27_.v29, v27_.v28);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+              &v24_.v24, (__int64)v27_.v29, v27_.v28);
         }
         else {
           v24_.v24 = v27_.v27;
@@ -1584,7 +1593,8 @@ LABEL_18:
   v11 = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v23);
   if (v11 != 0) {
     f_.v21_.v22 = (_QWORD*)(*(__int64 (**)(_QWORD*))(*v8 + 16LL))(v8);
-    GameRoutine_6680e0(f_.v21_.v21, (_QWORD*)(v11 + 1248));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        f_.v21_.v21, (_QWORD*)(v11 + 1248));
     if (f_.v21_.v22 == f_.v21_.v21) {
       v12 = 32;
     }
@@ -3491,7 +3501,8 @@ __int64 game_menu_anonymous_17b0590(int a1)
     v12_.v13 = v12_.v12;
     v12_.v12[0] = GameData_2131908[0] + 16;
     v12_.v12[1] = &v14;
-    GameRoutine_15b59e0((__int64)v12_.v12);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v12_.v12);
     if (v12_.v13 == v12_.v12) {
       v5 = 32;
     }
@@ -3512,7 +3523,8 @@ LABEL_24:
   v12_.v13 = v12_.v12;
   v12_.v12[0] = GameData_2131910[0] + 16;
   v12_.v12[1] = &v14;
-  GameRoutine_15b5f20((__int64)v12_.v12);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v12_.v12);
   if (v12_.v13 == v12_.v12) {
     v9 = 32;
     goto LABEL_28;
@@ -3534,7 +3546,8 @@ LABEL_13:
       v12_.v13 = v12_.v12;
       v12_.v12[0] = GameData_2131910[0] + 16;
       v12_.v12[1] = &v14;
-      GameRoutine_15b5f20((__int64)v12_.v12);
+      _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+          (__int64)v12_.v12);
       if (v12_.v13 == v12_.v12) {
         v10 = 32;
       }
@@ -3556,7 +3569,8 @@ LABEL_13:
     v12_.v13 = v12_.v12;
     v12_.v12[0] = GameData_2131908[0] + 16;
     v12_.v12[1] = &v14;
-    GameRoutine_15b59e0((__int64)v12_.v12);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v12_.v12);
     if (v12_.v13 == v12_.v12) {
       v8 = 32;
     }

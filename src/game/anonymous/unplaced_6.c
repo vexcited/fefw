@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 DeliveryKindExecutor_12634c0(__int64 result, int*, __int64**,
                                      unsigned __int64, int*, signed __int64);
@@ -13,7 +15,8 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 bool DeliveryKindExecutor_12638e0(_QWORD*, int, int);
 bool GameHr_19bc360(__int64);
-char* GameRoutine_6e7840(char*, char*, char*);
+char* _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+    char*, char*, char*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 int strcmp(const char*, const char*);
@@ -437,7 +440,9 @@ __int64 game_anonymous_1263ea0(__int64 result, int* a2, int* a3, _QWORD** a4,
       v10 -= v16;
       v28 = (char*)a2;
       v29 = v22;
-      v30 = (int*)GameRoutine_6e7840((char*)v17, v28, (char*)a3);
+      v30 = (int*)
+          _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+              (char*)v17, v28, (char*)a3);
       v31 = v29;
       v32 = v29 + v16;
       v33 = v30;
@@ -651,8 +656,9 @@ __int64 game_anonymous_19bc420(__int64 a1, unsigned __int64 a2, const char* a3)
               SpineModel_64dde0((__int64*)(a2 + 112), v20, v21);
             }
             else if ((v15 & 1) != 0) {
-              GameRoutine_64df20((_QWORD*)(a2 + 112), *(_QWORD*)(v12 + 40),
-                                 *(_QWORD*)(v12 + 32));
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                  (_QWORD*)(a2 + 112), *(_QWORD*)(v12 + 40),
+                  *(_QWORD*)(v12 + 32));
             }
             else {
               v16 = *(_QWORD*)(v12 + 24);
@@ -681,8 +687,8 @@ __int64 game_anonymous_19bc420(__int64 a1, unsigned __int64 a2, const char* a3)
               SpineModel_64dde0(v22, v28, v29);
             }
             else if ((v23 & 1) != 0) {
-              GameRoutine_64df20(v22, *(_QWORD*)(v12 + 64),
-                                 *(_QWORD*)(v12 + 56));
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                  v22, *(_QWORD*)(v12 + 64), *(_QWORD*)(v12 + 56));
             }
             else {
               v24 = *(_QWORD*)(v12 + 48);

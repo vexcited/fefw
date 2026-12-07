@@ -52,7 +52,7 @@ extern char GameData_1a9f09e;
 extern unsigned __int8 GameData_1b59c6a[13];
 float MapBattleHUD_18c5bc0(__int64, char);
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_fa64f0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -780,7 +780,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                       v66 = v64;
                     }
                     if (v66 >> 60 != 0) {
-                      GameRoutine_60a210();
+                      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                     }
                     v67 = fw_memory_HeapManager_Allocate(*v6, 16 * v66, 16, 0);
                     v68 = (__int64*)(v67 + v63);

@@ -8,7 +8,9 @@ struct PseudoSret {
 };
 
 _QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* SceneCharacter_14020c0(__int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -1337,7 +1339,8 @@ LABEL_18:
   v33_.v33[1] = game_sound_PlayDecideLightSe_ptr[0];
   v36_.v36[0] = GameData_212d2b8 + 2;
   v36_.v36[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(v36_.v36, v6 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v36_.v36, v6 + 144);
   if (v36_.v37 == v36_.v36) {
     v10 = 32;
   }

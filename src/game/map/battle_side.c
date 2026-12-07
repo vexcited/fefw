@@ -18,9 +18,13 @@ __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
 __int64 game_6c51e0(_QWORD);
 __int64 GameHr_6c6da0(_QWORD);
 __int64 game_6c6ec0(_QWORD);
-__int64 GameRoutine_6e3d00(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_6fcf60(unsigned __int8*, __int64);
-__int64 GameRoutine_7410c0(_QWORD, __int64, __int64);
+__int64
+_ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPPN4game11UnrecoveredILj3EEES6_EENS_4pairIT0_S8_EES8_S8_T1_(
+    _QWORD, __int64, __int64);
 __int64 game_map_MapUtil_EachTerrain(__int64 result, unsigned int, unsigned int,
                                      __int64);
 __int64 GameHr_799290(_QWORD*);
@@ -74,8 +78,9 @@ extern int GameData_21d9788;
 extern int GameData_21d978c;
 extern int GameData_21d97bc;
 extern int GameData_21d9828;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 void __attribute__((noreturn)) GameRoutine_8d7580(void);
 __int64 BattleSide_79e8e0(_QWORD* a1);
 __int64 BattleSide_79e950(__int64 result, __int64 a2);
@@ -144,16 +149,18 @@ extern __int64* game_g_empty_item_ptr;
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 GameData_21d4028;
 extern __int64 GameData_21d4058;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2(_QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 unsigned __int8 game_map_BattleSide_GetHealPower(unsigned __int64 result);
 __int64 BattleSide_7a2480(__int64 a1, __int64 a2, __int64 a3);
 __int64 game_map_BattleSide_EachMaskSkill_alt1(
     __int64 result, _DWORD* a2, char a3,
     __int64 a4) __asm__("game_map_BattleSide_EachMaskSkill");
-__int64* GameRoutine_7a6cc0(__int64* result, unsigned __int64);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj8EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64* result, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -181,7 +188,7 @@ extern __int64 (*GameData_1f98978[])();
 extern __int64 GameData_212c060;
 extern __int64 GameData_21ca300;
 extern __int64 GameData_2203490;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_740050();
 void game_map_BattleSide_UpdateCoop(__int64 a1);
 void game_map_BattleSide_UpdateCoop_lambda0_Invoke(__int64 a1, __int64* a2);
@@ -1699,7 +1706,7 @@ void game_map_BattleSide_UpdateCoop(__int64 a1)
               }
               if (v19 != 0) {
                 if (v19 >> 61 != 0) {
-                  GameRoutine_60a210();
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                 }
                 v20 = fw_memory_HeapManager_Allocate_alt1(
                     *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v19, 16, 0);
@@ -4874,7 +4881,7 @@ void game_map_BattleSide_UpdateCoop_lambda0_Invoke(__int64 a1, __int64* a2)
       }
       if (v13 != 0) {
         if (v13 >> 61 != 0) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v14 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v13, 16, 0);
@@ -6997,7 +7004,9 @@ __int64 BattleSide_7a5860(__int64 result, __int64* a2, __int64* a3, __int64* a4,
   LABEL_118:
     a5 -= v58;
     v10 = v148 - v34;
-    v81 = GameRoutine_7410c0(v36, (__int64)a2, (__int64)v35);
+    v81 =
+        _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPPN4game11UnrecoveredILj3EEES6_EENS_4pairIT0_S8_EES8_S8_T1_(
+            v36, (__int64)a2, (__int64)v35);
     v82 = (__int64*)v81;
     if (v58 + v34 >= a5 + v148 - v34) {
       result = BattleSide_7a5860(v81, v35, v149, v12, a5, v10, v150, a8);
@@ -7272,7 +7281,8 @@ LABEL_23:
       if (primeEm < v6) {
       LABEL_35:
         v23 = result;
-        GameRoutine_7a6cc0((__int64*)a1, primeEm);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj8EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, primeEm);
         result = v23;
       }
     }
@@ -7424,7 +7434,7 @@ __int64 game_map_BattleSide_EachMaskSkill_lambda0_Invoke(__int64 result,
   if (v4[113] == 0) {
     v13 = *(_QWORD*)(result + 80);
     if (v13 == 0) {
-      GameRoutine_60a310(0, a2, a3, a4);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3, a4);
     }
     return (*(__int64 (**)(__int64, _DWORD*))(*(_QWORD*)v13 + 48LL))(v13, a2);
   }
@@ -7503,7 +7513,8 @@ LABEL_34:
   v20 = *(_DWORD*)(v19 + 20) + 1;
 LABEL_32:
   *(_DWORD*)(v19 + 20) = v20;
-  return GameRoutine_6e3d00(*(_QWORD*)(v18 + 40), a2);
+  return _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      *(_QWORD*)(v18 + 40), a2);
 }
 
 #pragma GCC visibility pop

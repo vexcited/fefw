@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8c9dc0(_QWORD, _QWORD);
+__int64
+    _ZN4game8DataFileINS_19RelianceSpecialDataES1_E6AddKeyERKNS_12HashedStringEPS1_(
+        _QWORD, _QWORD);
 extern __int64 GameData_21c9ff0;
 extern char GameData_1a9f09e;
 __int64 RelianceSpecialFile_Unknown4(__int64 result);
@@ -58,7 +60,9 @@ __int64 RelianceSpecialFile_Unknown4(__int64 result)
             v8 = (int)v8;
           }
           v16[0] = v8;
-          result = GameRoutine_8c9dc0(v3 + 8, v16);
+          result =
+              _ZN4game8DataFileINS_19RelianceSpecialDataES1_E6AddKeyERKNS_12HashedStringEPS1_(
+                  v3 + 8, v16);
         }
       }
       v1 += 8;
@@ -117,7 +121,9 @@ __int64 RelianceSpecialFile_8c9fd0(__int64 result)
             v8 = (int)v8;
           }
           v16[0] = v8;
-          result = GameRoutine_8c9dc0(v3, v16);
+          result =
+              _ZN4game8DataFileINS_19RelianceSpecialDataES1_E6AddKeyERKNS_12HashedStringEPS1_(
+                  v3, v16);
         }
       }
       v1 += 8;

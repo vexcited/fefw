@@ -15,7 +15,8 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern unsigned int GameData_1c0b528[3];
 float GameRoutine_17fb700(_QWORD, _QWORD);
 float task_618640(_QWORD, double, float);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 PostEffectActor_Unknown8(__int64 result, __int64 a2);
 __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3);
 void PostEffectActor_Unknown9(__int64 a1, __int64 a2);
@@ -49,8 +50,8 @@ float GameRoutine_618640_alt2(int, float result, float, float,
                               float) __asm__("task_618640");
 void __attribute__((noreturn))
 GameRoutine_1800840_alt1() __asm__("GameRoutine_1800840");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

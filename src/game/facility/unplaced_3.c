@@ -35,7 +35,8 @@ extern char* game_menu_g_mid_cause_invalid[7];
 extern char GameData_1a9f09e;
 unsigned __int16* Dir_70d7a0(unsigned __int16* result);
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
-void GameRoutine_1498f60(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj51EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 __int64 game_facility_94ad40(__int64 a1);
 __int64* game_facility_1498ce0(__int64 a1, unsigned __int64 a2,
                                unsigned __int8* a3);
@@ -311,7 +312,8 @@ LABEL_40:
       }
       if (v27 < v3) {
       LABEL_52:
-        GameRoutine_1498f60((__int64*)a1, v27);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj51EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, v27);
       }
     }
   }

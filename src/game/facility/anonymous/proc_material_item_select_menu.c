@@ -6,7 +6,9 @@ __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 game_gameui_15d2a40(_QWORD, _QWORD);
 __int64 game_facility_186ad20(_QWORD, _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
@@ -15,7 +17,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e010[8];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcMaterialItemSelectMenu_Unknown88(__int64 a1);
 __int64 ProcMaterialItemSelectMenu_Unknown110(_BYTE* a1, char a2);
@@ -100,8 +103,8 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -159,7 +162,8 @@ __int64 ProcMaterialItemSelectMenu_Unknown110(_BYTE* a1, char a2)
     v7 = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v13);
     if (v7 != 0) {
       v9_.v10 = nullptr;
-      GameRoutine_6680e0(v9_.v9, v7 + 1248);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+          v9_.v9, v7 + 1248);
       if (v9_.v10 == v9_.v9) {
         v8 = 32;
         goto LABEL_14;
@@ -599,7 +603,7 @@ _BYTE* ProcMaterialItemSelectMenu_Unknown150(_BYTE* result, __int64* a2)
       }
       if (v11 != 0) {
         if (v11 > 0x666666666666666LL) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v12 = (int)result;
         v13 = fw_memory_HeapManager_Allocate(

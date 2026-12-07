@@ -7,7 +7,7 @@ __attribute__((swiftcall)) void game_hub_e1c160(PSEUDO_X8, __int64, char*,
 __int64 GameHr_10c0c60(__int64);
 __int64 GameHr_c08540(__int64, __int64, __int64, unsigned int, float);
 __int64 GameHr_d70540(__int64, const char*);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_e18130(__int64 result);
 __int64 HubCharacterNatives_cee990(__int64, unsigned __int32, int, __int64,
                                    __int64, __int64, float);
@@ -428,7 +428,7 @@ void game_hub_anonymous_f8dc00(__int64 a1)
   snd_Fade_Destroy_Fade(v34),
       v18 = COERCE_AS(__typeof__(v18),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  GameRoutine_112180(a1 + 200, (__int64)v31),
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 200, (__int64)v31),
       v18 = COERCE_AS(__typeof__(v18),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v4 = 128;

@@ -5,14 +5,15 @@
 __int64 game_CorpsManager_EachUnit(_QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 extern __int64 GameData_21ca310;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 Troop_133ed80(__int64 result, __int64 a2);
 __int64
 game_CorpsManager_EachUnit_alt1(__int64 result,
                                 __int64) __asm__("game_CorpsManager_EachUnit");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 Troop_133ed80(__int64 result, __int64 a2)
 {

@@ -28,9 +28,11 @@ __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_667c80(_QWORD);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_d58590(_QWORD, _QWORD);
 __int64 game_d58e20(__int64 result, int, __int64*, int);
@@ -200,7 +202,7 @@ __int64 GameHr_da4a70()
   _QWORD v6[2];
 
   v6[1] = &GameData_1a99732;
-  v6[0] = GameRoutine_7a86e0(&GameData_1a99732);
+  v6[0] = _ZN4game10HashStringEPKc(&GameData_1a99732);
   if (GameData_21caab0 != 0) {
     GameVariable_828dc0(*(_QWORD*)(GameData_21caab0 + 48), v6, 1);
   }
@@ -364,7 +366,8 @@ __int64 GameHr_e81140(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   else {
     v15_.v16 = nullptr;
   }
-  GameRoutine_654050(v15_.v15, v12_.v13);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v15_.v15, v12_.v13);
   if (v15_.v16 == v15_.v15) {
     v10 = 32;
     goto LABEL_11;

@@ -75,7 +75,8 @@ extern char GameData_2216858;
 extern int* GameData_212f760;
 extern int GameData_22167b0;
 void GameHr_6d7010(__int64, __int64, int);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameHr_8123d0();
 __int64 game_hub_1033a80(int* a1, char a2);
 
@@ -1340,7 +1341,7 @@ LABEL_53:
   for (j = 24; j != 0; --j) {
     if (*v199 != 0) {
       if (v209_.v210 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(__int64*, _WORD*))(*v209_.v210 + 48))(v209_.v210, v199);
     }

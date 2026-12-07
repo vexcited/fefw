@@ -6,12 +6,13 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20a7440[])();
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e010[8];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* game_facility_SellController_Clear(__int64* a1);
 __int64 game_facility_SellController_Clear_lambda0_Invoke(__int64 a1,
                                                           __int64 a2);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 _QWORD* game_facility_SellController_Clear(__int64* a1)
 {

@@ -88,7 +88,7 @@ void GameHr_8232c0(__int64*);
 
 void MapTransition_823980(__int64, _QWORD*);
 
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
 void __attribute__((noreturn)) GameRoutine_6c1f60();
 
@@ -614,7 +614,7 @@ __attribute__((swiftcall)) void game_cmdbtl_ed78e0(PSEUDO_X8 x8_, _QWORD* a1,
           v31 = v29;
         }
         if (v31 >> 60 != 0) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v32 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v31, 16, 0);

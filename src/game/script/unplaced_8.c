@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, __int64 result,
                                                   unsigned __int8*, __int64);
 __attribute__((swiftcall)) void LocatorDispos_db2c40(PSEUDO_X8,
@@ -25,7 +27,9 @@ __int64 GameHr_8b03f0(__int64, int, char);
 __int64 GameHr_cdfa20(__int64);
 __int64 GameHr_d85900(__int64 result);
 __int64 GameHr_d859a0(__int64);
-__int64 GameRoutine_d8b9c0(__int64, unsigned __int8*);
+__int64
+_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+    __int64, unsigned __int8*);
 __int64 GameHr_e1e440(__int64 result, char);
 __int64 GameHr_f6bb90(__int64, __int64*, int, char, char);
 __int64 GameHr_f9b190(__int64, __int64);
@@ -82,7 +86,7 @@ unsigned __int64 GameHr_887920(_QWORD*, __int64);
 void GameHr_15f2260(__int64);
 void Se_80e330(__int64, const char*);
 void StateMoveTo_d42860(__int64*, __int64*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_df5ca0();
 void __attribute__((noreturn)) String_60a1d0();
 void game_hub_d799f0(__int64);
@@ -547,7 +551,8 @@ void game_script_cc7620(__int64 a1)
     v29_.v29[0] = 26;
     strcpy(&v29_.v29[1], "SideStoryInfo");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v29_.v29);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, v29_.v29);
       v16 = *(_QWORD*)(*(_QWORD*)(v15 + 416) + 40LL);
       if (v16 != 0) {
         v17 = 0;
@@ -708,8 +713,8 @@ LABEL_9:
     v11 = game_hub_ProcHubSeqView_instance_;
     strcpy((char*)v24, " PushWorldPrepare");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                         (unsigned __int8*)v24);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v24);
       v12 = *(_QWORD*)(*(_QWORD*)(v11 + 416) + 40LL);
       if (v12 != 0) {
         v13 = 0;
@@ -886,8 +891,8 @@ LABEL_9:
     v17 = game_hub_ProcHubSeqView_instance_;
     strcpy((char*)v30, ",RunTalkSelectQuestMenu");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                         (unsigned __int8*)v30);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v30);
       v18 = *(_QWORD*)(*(_QWORD*)(v17 + 416) + 40LL);
       if (v18 != 0) {
         v19 = 0;
@@ -1073,8 +1078,8 @@ void game_script_cdc420(__int64 a1)
     v17 = game_hub_ProcHubSeqView_instance_;
     strcpy((char*)v30, "\"BeginDngTalkSetup");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                         (unsigned __int8*)v30);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v30);
       v18 = *(_QWORD*)(*(_QWORD*)(v17 + 416) + 40LL);
       if (v18 != 0) {
         v19 = 0;
@@ -1275,7 +1280,7 @@ void game_script_df5280(_QWORD* a1, __int64* a2, double a3)
       v29 = v27;
     }
     if (v29 >> 60 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v30 = fw_memory_HeapManager_Allocate(*v18, 16 * v29, 16, 0);
     v31 = (__int64*)(v30 + v25);
@@ -1353,7 +1358,8 @@ void game_script_e0ef40()
     strcpy((char*)&v17_.v17[1], "DebugDialog");
     v4 = game_hub_ProcHubSeqView_instance_;
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v17_.v17);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, v17_.v17);
       v5 = *(_QWORD*)(*(_QWORD*)(v4 + 416) + 40LL);
       if (v5 != 0) {
         v6 = 0;
@@ -1524,8 +1530,8 @@ LABEL_14:
     v15 = game_hub_ProcHubSeqView_instance_;
     strcpy((char*)v28, "$TalkTempleAudience");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                         (unsigned __int8*)v28);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v28);
       v16 = *(_QWORD*)(*(_QWORD*)(v15 + 416) + 40LL);
       if (v16 != 0) {
         v17 = 0;
@@ -1724,8 +1730,8 @@ LABEL_27:
   v16 = game_hub_ProcHubSeqView_instance_;
   strcpy((char*)v29, "(RunLessonInstruction");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v29);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v29);
     v17 = *(_QWORD*)(*(_QWORD*)(v16 + 416) + 40LL);
     if (v17 != 0) {
       v18 = 0;
@@ -2251,8 +2257,8 @@ void game_script_ec8ca0(__int64 a1)
   v14 = game_hub_ProcHubSeqView_instance_;
   strcpy((char*)v27, "(RunDitChallengeBegin");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v27);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v27);
     v15 = *(_QWORD*)(*(_QWORD*)(v14 + 416) + 40LL);
     if (v15 != 0) {
       v16 = 0;
@@ -2416,8 +2422,8 @@ void game_script_ec9000(__int64 a1)
   v14 = game_hub_ProcHubSeqView_instance_;
   strcpy((char*)v27, "(RunDitChallengeAfter");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v27);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v27);
     v15 = *(_QWORD*)(*(_QWORD*)(v14 + 416) + 40LL);
     if (v15 != 0) {
       v16 = 0;
@@ -2538,7 +2544,8 @@ void game_script_ec9580()
     v19_.v19[0] = 24;
     strcpy(&v19_.v19[1], "RunMapReload");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v19_.v19);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, v19_.v19);
       v7 = *(_QWORD*)(*(_QWORD*)(v6 + 416) + 40LL);
       if (v7 != 0) {
         v8 = 0;
@@ -2669,8 +2676,8 @@ void game_script_ec97e0()
   v8 = game_hub_ProcHubSeqView_instance_;
   strcpy((char*)v21, "\"ShowGmapSpotCrown");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v21);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v21);
     v9 = *(_QWORD*)(*(_QWORD*)(v8 + 416) + 40LL);
     if (v9 != 0) {
       v10 = 0;
@@ -2794,7 +2801,8 @@ void game_script_ec9a60(__int64 a1, __int64 a2)
       v25_.v25[0] = 28;
       strcpy(&v25_.v25[1], "CrownJIDWindow");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v25_.v25);
+        _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+            game_hub_ProcHubSeqView_instance_ + 424, v25_.v25);
         v13 = *(_QWORD*)(*(_QWORD*)(v12 + 416) + 40LL);
         if (v13 != 0) {
           v14 = 0;
@@ -2922,8 +2930,8 @@ void game_script_ec9ce0()
   v8 = game_hub_ProcHubSeqView_instance_;
   strcpy((char*)v22, "(ShowLegionDeployMenu");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v22);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v22);
     v9 = *(_QWORD*)(*(_QWORD*)(v8 + 416) + 40LL);
     if (v9 != 0) {
       v10 = 0;
@@ -3101,7 +3109,8 @@ void game_script_ec9fc0()
     v31_.v33 = v15;
     strcpy(v15, "ShowBattleHintInstruction");
     if (v16 != 0) {
-      GameRoutine_d8b9c0(v16 + 424, (unsigned __int8*)&v31_.v31);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          v16 + 424, (unsigned __int8*)&v31_.v31);
       v17 = *(_QWORD*)(*(_QWORD*)(v16 + 416) + 40LL);
       if (v17 != 0) {
         v18 = 0;
@@ -3290,8 +3299,8 @@ void game_script_eca340(__int64 a1)
   v21 = game_hub_ProcHubSeqView_instance_;
   strcpy((char*)v35, " ShowGuideTopMenu");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v35);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v35);
     v22 = *(_QWORD*)(*(_QWORD*)(v21 + 416) + 40LL);
     if (v22 != 0) {
       v23 = 0;
@@ -3808,7 +3817,8 @@ void game_script_10db040(int a1)
     strcpy(&v23_.v23[1], "GainGold");
     v23_.v23[0] = 16;
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v23_.v23);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, v23_.v23);
       v11 = *(_QWORD*)(*(_QWORD*)(v10 + 416) + 40LL);
       if (v11 != 0) {
         v12 = 0;
@@ -3935,7 +3945,8 @@ void game_script_10db5c0(int a1)
       v21_.v21[0] = 18;
       strcpy(&v21_.v21[1], "GainHonor");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v21_.v21);
+        _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+            game_hub_ProcHubSeqView_instance_ + 424, v21_.v21);
         v9 = *(_QWORD*)(*(_QWORD*)(v8 + 416) + 40LL);
         if (v9 != 0) {
           v10 = 0;
@@ -4061,8 +4072,9 @@ void game_script_10db960(__int64 a1)
       LOBYTE(v22_.v22[0]) = 24;
       strcpy((char*)v22_.v22 + 1, "TutorialInfo");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                           (unsigned __int8*)v22_.v22);
+        _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+            game_hub_ProcHubSeqView_instance_ + 424,
+            (unsigned __int8*)v22_.v22);
         v10 = *(_QWORD*)(*(_QWORD*)(v9 + 416) + 40LL);
         if (v10 != 0) {
           v11 = 0;
@@ -4194,7 +4206,8 @@ void game_script_10dbe60(__int64 a1)
     goto LABEL_26;
   }
   v24_.v26 = nullptr;
-  GameRoutine_6680e0(v24_.v24, (_QWORD*)(v9 + 1248));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+      v24_.v24, (_QWORD*)(v9 + 1248));
   if (v24_.v26 == v24_.v24) {
     v10 = 32;
   }
@@ -4210,8 +4223,8 @@ LABEL_16:
   LOBYTE(v24_.v24[0]) = 12;
   strcpy((char*)v24_.v24 + 1, "Dialog");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                       (unsigned __int8*)v24_.v24);
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v24_.v24);
     v12 = *(_QWORD*)(*(_QWORD*)(v11 + 416) + 40LL);
     if (v12 != 0) {
       v13 = 0;
@@ -4345,7 +4358,8 @@ void game_script_10dc380(char* a1)
       v24_.v24[0] = 18;
       strcpy(&v24_.v24[1], "MainQuest");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v24_.v24);
+        _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+            game_hub_ProcHubSeqView_instance_ + 424, v24_.v24);
         v12 = *(_QWORD*)(*(_QWORD*)(v11 + 416) + 40LL);
         if (v12 != 0) {
           v13 = 0;
@@ -4487,7 +4501,8 @@ void game_script_10dc600(_DWORD* a1, char* a2)
       v29_.v29[0] = 18;
       strcpy(&v29_.v29[1], "MainQuest");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v29_.v29);
+        _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+            game_hub_ProcHubSeqView_instance_ + 424, v29_.v29);
         v17 = *(_QWORD*)(*(_QWORD*)(v16 + 416) + 40LL);
         if (v17 != 0) {
           v18 = 0;
@@ -4612,7 +4627,8 @@ void game_script_10dc960(__int64 a1)
       v22_.v22[0] = 18;
       strcpy(&v22_.v22[1], "SideStory");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v22_.v22);
+        _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+            game_hub_ProcHubSeqView_instance_ + 424, v22_.v22);
         v10 = *(_QWORD*)(*(_QWORD*)(v9 + 416) + 40LL);
         if (v10 != 0) {
           v11 = 0;

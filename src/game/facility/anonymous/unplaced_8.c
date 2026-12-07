@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -354,7 +356,8 @@ void game_facility_anonymous_1936870(__int64* a1, char a2)
           SpineModel_64dde0(&v24_.v24, (__int64)v19, v20);
         }
         else if ((v27_.v27 & 1) != 0) {
-          GameRoutine_64df20(&v24_.v24, (__int64)v27_.v29, v27_.v28);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+              &v24_.v24, (__int64)v27_.v29, v27_.v28);
         }
         else {
           v24_.v24 = v27_.v27;

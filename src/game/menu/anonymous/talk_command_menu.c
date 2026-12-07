@@ -27,7 +27,7 @@ TalkCommandMenu_e97b90_alt1(__int64 a1) __asm__("TalkCommandMenu_e97b90");
 __int64
 TalkCommandMenu_e97c00_alt1(__int64 a1) __asm__("TalkCommandMenu_e97c00");
 _QWORD* GmapTalkCommandMenu_e95140(_QWORD*);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 game_sound_PlayCursorHorizontalSe(void);
 extern char game_sound_g_vibration_enabled;
 __int64 TalkCommandMenu_Unknown143(__int64 a1);
@@ -41,7 +41,9 @@ _QWORD* game_menu_BasicMenu_Unknown69_alt1(_QWORD*) __asm__(
     "game_menu_BasicMenu_Unknown69");
 _QWORD* game_menu_BasicMenu_Unknown72_alt1(_QWORD*) __asm__(
     "game_menu_BasicMenu_Unknown72");
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 game_sound_PlayCursorHorizontalSe_alt1() __asm__(
     "game_sound_PlayCursorHorizontalSe");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");

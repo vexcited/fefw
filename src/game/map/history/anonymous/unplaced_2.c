@@ -6,7 +6,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_65c760();
 void game_map_history_anonymous_1241580(__int64, unsigned __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -278,7 +278,7 @@ void game_map_history_anonymous_1243060(__int64 a1, __int64 a2)
         }
         if (v59 != 0) {
           if (v59 >> 61 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v60 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v59, 16, 0);

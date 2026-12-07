@@ -4,7 +4,9 @@
 
 __attribute__((swiftcall)) void GameRoutine_d1fdc0(PSEUDO_X8, _QWORD);
 __int64 GameHr_cf12a0(_QWORD);
-__int64 GameRoutine_cf3760(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIPN4game11UnrecoveredILj8EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memory_d196c0(_QWORD, _QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -19,7 +21,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212eba8[8];
 extern __int64* GameData_212ed08[13];
 extern __int64* GameData_212f4d0[5];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_cf38d0(void);
 __int64 EventFocusCharacter_Destructor(__int64 result);
 __int64 EventFocusCharacter_DeletingDestructor_alt1(__int64 a1) __asm__(
@@ -33,12 +36,17 @@ __int64 GameRoutine_d196c0_alt1(__int64 result, char,
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 char** GameRoutine_cf12a0_alt1(char** result) __asm__("GameHr_cf12a0");
-char** GameRoutine_cf3760_alt1(char** result, __int64, __int64,
-                               unsigned __int64) __asm__("GameRoutine_cf3760");
+char** GameRoutine_cf3760_alt1(
+    char** result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj8EEENS_"
+                              "9allocatorIS4_EEE18__assign_with_"
+                              "sizeB8nn210108IPS4_S9_EEvT_T0_l");
 __int64 EventFocusCharacter_e5f1b0(__int64 result);
-__int64*
-GameRoutine_cf3760_alt2(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_cf3760");
+__int64* GameRoutine_cf3760_alt2(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj8EEENS_"
+                              "9allocatorIS4_EEE18__assign_with_"
+                              "sizeB8nn210108IPS4_S9_EEvT_T0_l");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -46,8 +54,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void GameRoutine_cf12a0_alt2(_QWORD*) __asm__("GameHr_cf12a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_cf38d0_alt1() __asm__("GameRoutine_cf38d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

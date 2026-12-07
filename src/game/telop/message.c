@@ -9,8 +9,12 @@ __int64 GameHr_1138e00(_QWORD, _QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1374b10(_QWORD, _QWORD);
 __int64 GameHr_1378190(_QWORD, _QWORD);
-__int64 GameRoutine_16fa6a0(_QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj53EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6ed030(_QWORD);
 __int64 Unit_931120(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -59,7 +63,9 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern char** msg_MessageManager_empty_text__ptr;
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 struct PseudoSret TextBoxEx_188aa00(_QWORD, _QWORD, long double);
 __int64 Message_16f9b50(__int64 a1, __int64* a2, __int64* a3);
 __int64 Message_16f9d60(__int64 a1, __int64* a2, __int64* a3);
@@ -370,7 +376,8 @@ __int64 game_telop_Message_SetCommon(__int64 a1, unsigned __int8* a2)
     goto LABEL_28;
   }
   if ((v20 & 1) != 0) {
-    GameRoutine_64df20(v5 + 832, *((_QWORD*)a2 + 2), *((_QWORD*)a2 + 1));
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v5 + 832, *((_QWORD*)a2 + 2), *((_QWORD*)a2 + 1));
     v22 = *((_QWORD*)a2 + 7);
     if (v22 == 0) {
       goto LABEL_36;
@@ -595,7 +602,8 @@ LABEL_101:
   v53 = v5 + 880;
 LABEL_64:
   v76_.v77 = v76_.v76;
-  GameRoutine_16fa6a0(v76_.v76, v53);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj53EEEEE4swapB8nn210108ERS7_(
+      v76_.v76, v53);
   if (v76_.v77 == v76_.v76) {
     v55 = 32;
     goto LABEL_68;

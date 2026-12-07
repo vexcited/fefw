@@ -20,8 +20,10 @@ extern __int64* GameData_212d448[9];
 extern __int64 GameData_212c7d8[6];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_d28580(__int64*, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_d28710(_QWORD, long double);
 void game_combat_CombatTransparent_Tick();
 void game_combat_CombatTransparent_Tick_lambda0_Invoke(__int64 a1,
@@ -33,10 +35,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_combat_106c820(_QWORD*, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_d28710_alt1() __asm__("GameRoutine_d28710");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

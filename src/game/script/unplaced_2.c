@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_eb5940(PSEUDO_X8);
 __int64* GameHr_eb8a90(__int64*, __int64, int);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -25,7 +27,7 @@ void CmdbtlPartyNatives_eb8c40(__int64);
 void GameHr_eb7780(__int64, int, __int64);
 void GameHr_7a8220(__int64*, _QWORD*);
 void HubEventNatives_d63b00(__int64, unsigned __int8*, __int64**);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_64aa00();
 void __attribute__((noreturn)) GameRoutine_6e5c60();
 void __attribute__((noreturn)) GameRoutine_705570();
@@ -377,7 +379,7 @@ void game_script_cd5a00(__int64 a1, unsigned __int8* a2, unsigned __int8* a3,
         goto LABEL_76;
       }
     LABEL_107:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_106:
     GameRoutine_64aa00();
@@ -929,8 +931,9 @@ void game_script_eb7e60(__int64 a1, __int64 a2, int a3)
     goto LABEL_24;
   }
   if ((v133_.v133 & 1) != 0) {
-    LOBYTE(v7) = (unsigned __int8)GameRoutine_64df20(
-        (_QWORD*)a1, (__int64)v133_.v135, v133_.v134);
+    LOBYTE(v7) = (unsigned __int8)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            (_QWORD*)a1, (__int64)v133_.v135, v133_.v134);
     if ((v133_.v133 & 1) == 0) {
       goto LABEL_28;
     }

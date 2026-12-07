@@ -7,8 +7,9 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 TelopNoticeNewAction_Destructor(__int64 a1);
 __int64 TelopNoticeNewAction_DeletingDestructor(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
-                                                   const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
 __int64* game_telop_1760e40(__int64, unsigned int);
 __int64 EmbeddedImage_1889fc0(__int64, _BYTE*);
@@ -130,7 +131,8 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
   v12 = game_telop_1760e40(a1, 0);
   v37[0] = "L_Txt";
   v37[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
-  GameRoutine_9b8fe0((void*)(&v38_.v38), v12, v37);
+  _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+      (void*)(&v38_.v38), v12, v37);
   result = v38_.v39;
   if (v38_.v39 == 0) {
     return result;

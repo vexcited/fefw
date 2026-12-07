@@ -5,7 +5,9 @@
 __int64 Impl_12439e0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_12adb70(_QWORD, unsigned int);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_660f80(_QWORD);
+__int64
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 GameHr_6e0f00(_QWORD, _QWORD, char);
 __int64 GameHr_762f30(_QWORD, _QWORD);
 __int64 Stream_Destructor(_QWORD, _QWORD);
@@ -19,7 +21,8 @@ extern __int64 GameData_2240178;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn)) GameRoutine_12352b0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 RecordSerializer_123cfa0(__int64 a1, __int64 a2);
 __int64 RecordSerializer_123d0b0(__int64 result, unsigned int a2);
 __int64 RecordSerializer_123d170(__int64 a1);
@@ -32,7 +35,9 @@ RecordSerializer_123d810_alt2(__int64* result,
                               __int64* a2) __asm__("RecordSerializer_123d810");
 void RecordSerializer_126ad60(__int64 a1, __int64 a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_660f80_alt1(__int64*) __asm__("GameRoutine_660f80");
+void GameRoutine_660f80_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE19__add_back_capacityEv");
 void RecordSerializer_123d810_alt1(__int64*, __int64*) __asm__(
     "RecordSerializer_123d810");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -45,8 +50,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 void __attribute__((noreturn))
 GameRoutine_12352b0_alt1() __asm__("GameRoutine_12352b0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void RecordSerializer_123d810(__int64* a1, __int64* a2);
 
 __int64 RecordSerializer_123cfa0(__int64 a1, __int64 a2)

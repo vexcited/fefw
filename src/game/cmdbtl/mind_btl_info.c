@@ -29,7 +29,8 @@ extern __int64 GameData_21c99b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212ea58;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_edd9e0(void);
 __int64 MindBtlInfo_Destructor(_QWORD* a1);
 __int64 MindBtlInfo_edb660(__int64 a1);
@@ -69,7 +70,8 @@ extern __int64* GameData_212c878[6];
 extern __int64 fw_memory_g_heap_manager;
 extern unsigned int GameData_1b95a60[3];
 void GameHr_d28880(__int64**, __int64*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void game_map_790ba0(__int64);
 void MindBtlInfo_edb740(__int64 a1);
 void game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo(__int64 a1, __int64 a2, int a3);
@@ -87,8 +89,8 @@ __int64 game_UnitSkillList_GetRangeAddImpl(__int64, __int64*);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_edd9e0_alt1() __asm__("GameRoutine_edd9e0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -369,7 +371,7 @@ LABEL_6:
                                8LL * (*(_DWORD*)(v12 + v14) & 0xFFF)) +
                     115LL) == 14) {
         if (v38_.v42 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(__int64*, __int64))(*v38_.v42 + 48))(v38_.v42, v12 + v14);
         v13 = *v8;
@@ -741,7 +743,7 @@ LABEL_27:
       }
       if (v58_.v61 == nullptr) {
       LABEL_105:
-        GameRoutine_60a310(),
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
             v17 = COERCE_AS(__typeof__(v17),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v18 = COERCE_AS(__typeof__(v18),

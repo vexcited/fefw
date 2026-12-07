@@ -6,7 +6,7 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 GameRoutine_1091720(_QWORD, long double);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 memory_a19f00(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -33,7 +33,9 @@ CharacterSound_1095750_alt1(PSEUDO_X8, __int64, __int64, __int64,
                             float) __asm__("CharacterSound_1095750");
 __int64 CombatCharacterSound_1091900_alt1(_QWORD, long double) __asm__(
     "CombatCharacterSound_1091900");
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 GameRoutine_a19f00_alt1(__int64 result,
                                 __int64) __asm__("memory_a19f00");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -312,16 +314,16 @@ __attribute__((swiftcall)) void CombatCharacterSound_1091ac0(PSEUDO_X8 x8_,
     }
     else {
       CharacterSound_1095750((void*)(v14), v9, "V_AV_<VoiceID>_<Arg>", a2, a4);
-      GameRoutine_112180(v9 + 104, v14);
+      _ZN3snd3fnd10WeakHandleaSERKS1_(v9 + 104, v14);
       *(_QWORD*)a3 = 0;
       *(_DWORD*)(a3 + 8) = 0x2000;
-      GameRoutine_112180(a3, v9 + 104);
+      _ZN3snd3fnd10WeakHandleaSERKS1_(a3, v9 + 104);
     }
     result = snd_fnd_WeakHandle_isValid(a3);
     if ((result & 1) != 0) {
       v13 = *(_QWORD*)(v7 + 88);
       if (*(_DWORD*)(v13 + 96) <= 1u) {
-        GameRoutine_112180(v13 + 320, a3);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v13 + 320, a3);
         {
           memory_a19f00(v13 + 272, v13 + 320);
           return;

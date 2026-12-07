@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f3d070(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj13EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+        _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
@@ -136,7 +138,9 @@ __int64 ObjectDissolveModule_f8e8c0(__int64 result, __int64 a2)
             v10 = *(_QWORD*)(v9 + 24);
             v11 = *(_QWORD*)(v10 + 312);
             for (i = *(_QWORD*)(v10 + 320); v11 != i; v11 += 16) {
-              result = GameRoutine_f3d070(a2, v11);
+              result =
+                  _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj13EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+                      a2, v11);
             }
           }
         }

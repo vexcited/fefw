@@ -11,7 +11,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 extern __int64* GameData_212c878[6];
 void __attribute__((noreturn)) GameRoutine_1620920(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64
 game_map_CommandAttackMenu_Base_CreateBindAttackMenu_lambda0_Invoke(__int64 a1,
                                                                     int* a2);
@@ -30,8 +31,8 @@ extern __int64 (*GameData_206c488[])();
 extern __int64 (*GameData_206c508[])();
 void __attribute__((noreturn))
 GameRoutine_1620920_alt1() __asm__("GameRoutine_1620920");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 _QWORD* game_map_CommandAttackMenu_Base_CreateBindAssistMenu_alt1(
     _QWORD* a1,
     __int64 a2) __asm__("game_map_CommandAttackMenu_Base_CreateBindAssistMenu");

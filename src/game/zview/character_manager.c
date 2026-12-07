@@ -24,7 +24,8 @@ extern _DWORD* GameData_212d168;
 extern __int64 GameData_21d96b8;
 extern __int64 fw_memory_g_heap_manager;
 void game_zview_ceb260(__int64, char);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_cefa90(void);
 void CharacterManager_cf02a0(_QWORD* a1);
 
@@ -395,7 +396,7 @@ LABEL_20:
               }
               if (v24 != 0) {
                 if (v24 >> 61 != 0) {
-                  GameRoutine_60a210(a1);
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
                 }
                 v25 = fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager,
                                                      8 * v24, 16, 0);

@@ -7,7 +7,8 @@ extern __int64 (*GameData_1fec658[])();
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_menu_anonymous_TalkSelectSeqProc_vtable[])();
 extern __int64 game_script_hub_talk_g_select_menu;
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void GmapTalkCommandMenu_e95140(_QWORD*);
 void TalkSelectSeqProc_Destructor(__int64 a1);
 
@@ -37,7 +38,8 @@ LABEL_6:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 #pragma GCC visibility pop

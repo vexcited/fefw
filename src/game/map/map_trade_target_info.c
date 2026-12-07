@@ -25,7 +25,8 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64 game_gameui_MenuAnimator_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874500(void);
 __int64 MapTradeTargetInfo_Unknown57(__int64 a1, __int64* a2);
 __int64 MapTradeTargetInfo_Unknown84_alt1(__int64 a1) __asm__(
@@ -58,8 +59,8 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

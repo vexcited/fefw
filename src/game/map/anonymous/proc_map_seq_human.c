@@ -4,7 +4,9 @@
 
 __int64 ui_1566440(_QWORD, _QWORD);
 __int64 GameHr_182ae70(_QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_739f00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -106,7 +108,8 @@ float Unit_6c7fa0(__int64, __int64);
 void Cursor_730b20(__int64, int, int);
 void Cursor_730cb0(__int64, char*);
 void Cursor_730e40(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 ProcMapSeqHuman_736ac0(__int64 result, double a2, double a3, double a4,
                                long double a5, long double a6, long double a7,
@@ -123,8 +126,8 @@ __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 long double UnitActor_81ba20_alt1(__int64) __asm__("UnitActor_81ba20");
 void CharacterBuilder_1084780_alt1(__int64) __asm__("CharacterBuilder_1084780");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 _BYTE* ProcMapSeqHuman_738de0();
 _QWORD* ProcMapSeqHuman_739f00();
 __int64 GameHr_7484f0(__int64, __int64);
@@ -1798,7 +1801,8 @@ LABEL_10:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 ProcMapSeqHuman_Unknown9(__int64 a1)

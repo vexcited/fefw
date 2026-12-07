@@ -29,10 +29,17 @@ __int64 GameHr_181b7d0();
 __int64 game_181b800(__int64 result);
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
-__int64 GameRoutine_6e3b50_alt1(_QWORD, _QWORD) __asm__("GameRoutine_6e3b50");
-__int64 GameRoutine_930b90(__int64, __int64);
-__int64 GameRoutine_930b90_alt1(_QWORD, _QWORD) __asm__("GameRoutine_930b90");
+__int64
+_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64 result, _QWORD*);
+__int64 GameRoutine_6e3b50_alt1(_QWORD, _QWORD) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
+__int64
+    GameRoutine_930b90_alt1(_QWORD,
+                            _QWORD) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a06060_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
@@ -149,7 +156,8 @@ void game_gameui_1597230();
 void game_gameui_1597490();
 void game_gameui_1597700();
 void LayoutAccessor_155e830(__int64*, char);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874500(void);
 void __attribute__((noreturn)) String_60a1d0(void);
 __attribute__((swiftcall)) void game_menu_f6be60(PSEUDO_X8 x8_, __int64 a1,
@@ -261,9 +269,12 @@ game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
                                           __int64*) __asm__("GameHr_1130770");
-void GameRoutine_6e3b50_alt2(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_6e3b50_alt2(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -1829,7 +1840,8 @@ _QWORD* game_menu_16f60e0(__int64 a1, __int64 a2, int a3, __int64 a4,
                 v36_.v41 = 0;
                 v36_.v42 = 0;
                 v36_.v43 = nullptr;
-                GameRoutine_930b90((__int64)v36_.v37, (__int64)v19);
+                _ZN4game4Unit9VariablesaSERKS1_((__int64)v36_.v37,
+                                                (__int64)v19);
                 v36_.v44 = 0x100000000LL;
                 v36_.v45 = -1;
                 ObeliskDestinyMenuItem_1a06060(v7 + 193, (int*)v36_.v36, 0);
@@ -2030,7 +2042,8 @@ _QWORD* game_menu_16f64c0(__int64 a1, const char* a2, int a3, __int64 a4,
                 v44_.v49 = 0;
                 v44_.v50 = 0;
                 v44_.v51 = nullptr;
-                GameRoutine_930b90((__int64)v44_.v45, (__int64)v27);
+                _ZN4game4Unit9VariablesaSERKS1_((__int64)v44_.v45,
+                                                (__int64)v27);
                 v44_.v52 = 0x100000000LL;
                 v44_.v53 = -1;
                 ObeliskDestinyMenuItem_1a06060(v17 + 193, (int*)v44_.v44, 0);
@@ -2235,7 +2248,8 @@ LABEL_9:
                 v43_.v48 = 0;
                 v43_.v49 = 0;
                 v43_.v50 = nullptr;
-                GameRoutine_930b90((__int64)v43_.v44, (__int64)v26);
+                _ZN4game4Unit9VariablesaSERKS1_((__int64)v43_.v44,
+                                                (__int64)v26);
                 v43_.v51 = 0x100000000LL;
                 v43_.v52 = -1;
                 ObeliskDestinyMenuItem_1a06060(v16 + 193, (int*)v43_.v43, 0);
@@ -4954,7 +4968,8 @@ void game_menu_1a06650(_QWORD* a1, __int64 a2, int a3)
   v15_.v25 = nullptr;
   v15_.v20 = &v15_.v21;
   v15_.v21 = nullptr;
-  GameRoutine_930b90((__int64)&v15_.v18, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v15_.v18,
+                                  (__int64)GameData_212c8b0[0]);
   v15_.v26 = 0;
   v15_.v27 = a3;
   v15_.v28 = -1;
@@ -5075,7 +5090,8 @@ void game_menu_1a06840(_QWORD* a1, __int64 a2, int a3, int a4)
   v17_.v27 = nullptr;
   v17_.v22 = &v17_.v23;
   v17_.v23 = nullptr;
-  GameRoutine_930b90((__int64)&v17_.v20, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v17_.v20,
+                                  (__int64)GameData_212c8b0[0]);
   v17_.v28 = 0;
   v17_.v29 = a3;
   v17_.v30 = a4;

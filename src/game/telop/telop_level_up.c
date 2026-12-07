@@ -32,7 +32,9 @@ __int64
 TelopLevelUp_Unknown39_alt1(__int64 result,
                             long double a2) __asm__("TelopLevelUp_Unknown39");
 __int64 TelopLevelUp_Unknown2(__int64 a1, long double a2);
-__attribute__((swiftcall)) void GameRoutine_9d5180(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
@@ -97,7 +99,9 @@ unsigned __int64 GameHr_1562680_alt1(unsigned __int64 result, char*,
                                      float) __asm__("GameHr_1562680");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 TelopLevelUp_Unknown39(__int64 result);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -558,7 +562,8 @@ LABEL_77:
     goto LABEL_93;
   }
   if ((v92_.v92 & 1) != 0) {
-    GameRoutine_64df20(v75, (__int64)v92_.v94, v92_.v93);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v75, (__int64)v92_.v94, v92_.v93);
     if ((v92_.v92 & 1) == 0) {
       return;
     }
@@ -2563,7 +2568,8 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
               }
               v142_.v142 = "L_NumStatus";
               v142_.v143 = 11;
-              GameRoutine_9d5180((void*)(&v144_.v144), v65, &v142_.v142);
+              _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)(&v144_.v144), v65, &v142_.v142);
               if (v144_.v145 != 0) {
                 v103 = std___1___shared_weak_count_lock(v144_.v145);
                 v104 = v144_.v144;

@@ -44,18 +44,20 @@ __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_667c80(_QWORD);
 __int64 GameRoutine_66cc20(_QWORD, _QWORD);
-__int64 GameRoutine_6fa5d0(_QWORD);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game10RandomSeed3GetEi(_QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);
 __int64 GameHr_d783a0(_QWORD, float);
 float GameRoutine_d78a40(_QWORD);
 __int64 GameRoutine_d799f0(__int64);
-__int64 GameRoutine_d9850(_QWORD);
+__int64 _ZNK3snd3BGM13isFirstActiveEv(_QWORD);
 __int64 GameRoutine_da5c00(_QWORD);
-__int64 GameRoutine_dab80(_QWORD);
+__int64 _ZNK3snd3BGM12getFirstNameEv(_QWORD);
 __int64 GameHr_e61c90(_QWORD, _QWORD);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD, long double);
 struct PseudoSret GameRoutine_eb5940(_QWORD);
@@ -69,8 +71,9 @@ __int64 GameHr_ec0820(_QWORD);
 __int64 GameHr_ec17d0(__int64);
 __int64 GameRoutine_f5ec20(void);
 _QWORD* CmdbtlPartyNatives_eba910(_QWORD*, __int64*);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 _QWORD* Manager_66cc20(__int64*, _QWORD*);
 __attribute__((swiftcall)) void game_eb5940(PSEUDO_X8);
 __attribute__((swiftcall)) void game_eb68e0(PSEUDO_X8, int);

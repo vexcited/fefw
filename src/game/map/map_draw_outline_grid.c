@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f9f480(_QWORD);
+__int64 _Z21GameMapDestroy_f9f480m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_map_MapDrawOutlineGrid_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -50,7 +50,7 @@ __int64* GameHr_f9f5c0(__int64**, __int64*);
 __int64* GameRoutine_f155c0_alt1(__int64* result, char*, char*,
                                  unsigned __int64) __asm__("GameHr_f155c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_f9f480_alt1(_QWORD*) __asm__("GameRoutine_f9f480");
+void GameRoutine_f9f480_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f9f480m");
 void MeshData_f555a0_alt1(float32x4_t*, float32x4_t*, unsigned __int64*,
                           unsigned __int64*) __asm__("MeshData_f555a0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -819,8 +819,8 @@ void MapDrawOutlineGrid_Unknown4(_QWORD* a1)
 __int64 MapDrawOutlineGrid_Destructor(_QWORD* a1)
 {
   *a1 = game_map_MapDrawOutlineGrid_vtable;
-  GameRoutine_f9f480(a1[6]);
-  return GameRoutine_f9f480(a1[3]);
+  _Z21GameMapDestroy_f9f480m(a1[6]);
+  return _Z21GameMapDestroy_f9f480m(a1[3]);
 }
 
 void MapDrawOutlineGrid_DeletingDestructor(__int64 a1)

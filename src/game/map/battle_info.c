@@ -43,8 +43,9 @@ extern __int64* GameData_212c880[5];
 extern __int64* GameData_212d000[2];
 extern __int64* GameData_212d258[2];
 extern char game_script_map_event_g_active_unit;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 BattleInfo_DeletingDestructor(_QWORD* a1);
 __int64 BattleInfo_7902e0(__int64 a1, unsigned __int8 a2, __int64 a3, int a4);
 __int64 BattleInfo_790460(__int64 result, __int64 a2);
@@ -812,7 +813,7 @@ _QWORD* BattleInfo_795b40(_QWORD* result, __int64 a2, _WORD* a3, __int64 a4)
                                      8LL * (*(_DWORD*)(v11 + v12) & 0xFFF)) +
                           104LL) == 7) {
               if (v23_.v24 == nullptr) {
-                GameRoutine_60a310(0, a2, a3, a4);
+                _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3, a4);
               }
               (*(void (**)(_QWORD*, __int64))(*v23_.v24 + 48LL))(v23_.v24,
                                                                  v11 + v12);

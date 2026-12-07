@@ -5,8 +5,9 @@
 #include "msg/tag_selector.h"
 
 extern __int64* GameData_212e348;
-__attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, __int64*,
-                                                    const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, __int64,
@@ -290,7 +291,8 @@ void game_facility_anonymous_16b7ae0(__int64* a1, __int64* a2)
   LayoutAccessor_1562cf0((__int64)a2, (unsigned int*)"JobChange");
   v21[0] = "L_Job";
   v21[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
-  GameRoutine_1587740((void*)(&v22_.v22), a2, v21);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v22_.v22), a2, v21);
   if (v22_.v23 != 0) {
     v4 = std___1___shared_weak_count_lock(v22_.v23);
     v5 = (__int64)v22_.v22;
@@ -313,7 +315,8 @@ void game_facility_anonymous_16b7ae0(__int64* a1, __int64* a2)
 LABEL_10:
   v21[0] = "L_Job_After";
   v21[1] = (_BYTE*)(((_UNKNOWN**)((char*)0x8LL + 3)));
-  GameRoutine_1587740((void*)(&v22_.v22), a2, v21);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v22_.v22), a2, v21);
   if (v22_.v23 == 0) {
     return;
   }
@@ -443,7 +446,8 @@ void game_facility_anonymous_16b8020(__int64* a1, __int64* a2)
   LayoutAccessor_1562cf0((__int64)a2, (unsigned int*)"JobChange");
   v21[0] = "L_Job";
   v21[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
-  GameRoutine_1587740((void*)(&v22_.v22), a2, v21);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v22_.v22), a2, v21);
   if (v22_.v23 != 0) {
     v4 = std___1___shared_weak_count_lock(v22_.v23);
     v5 = (__int64)v22_.v22;
@@ -466,7 +470,8 @@ void game_facility_anonymous_16b8020(__int64* a1, __int64* a2)
 LABEL_10:
   v21[0] = "L_Job_After";
   v21[1] = (_BYTE*)(((_UNKNOWN**)((char*)0x8LL + 3)));
-  GameRoutine_1587740((void*)(&v22_.v22), a2, v21);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v22_.v22), a2, v21);
   if (v22_.v23 == 0) {
     return;
   }

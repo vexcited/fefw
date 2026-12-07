@@ -100,7 +100,9 @@ __int64 HubNatives_ccb310_alt1(__int64 a1) __asm__("HubNatives_ccb310");
 unsigned __int64 HubNatives_ccb460(__int64 a1);
 _QWORD* HubNatives_ccba40(_QWORD* result, __int64* a2);
 __int64 HubNatives_ccbf80_alt2(__int64 result) __asm__("HubNatives_ccbf80");
-_QWORD* GameRoutine_ccc9b0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj19EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* game_hub_e1cee0(_QWORD*, _QWORD*);
 __attribute__((swiftcall)) void Dir_70ea50(PSEUDO_X8, __int16* result,
                                            __int16*);
@@ -126,7 +128,9 @@ __int64 GameRoutine_89aac0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_89aac0");
 __int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
 __int64 game_hub_d856f0(__int64);
 __int64 GameHr_d859a0(__int64);
-__int64 GameRoutine_d8b9c0(__int64, unsigned __int8*);
+__int64
+_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+    __int64, unsigned __int8*);
 __int64 GameHr_e1c3a0(__int64, __int64*, __int64*);
 __int64 game_ffc660(unsigned int, char*);
 __int64 GameRoutine_ffd760(int, __int64, __int64, char);
@@ -4713,7 +4717,8 @@ LABEL_18:
 LABEL_41:
   v50_.v51 = v50_.v50;
   v50_.v50[0] = GameData_1fd4be0;
-  GameRoutine_ccc9b0(v50_.v50, v44_.v46);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj19EEEEE4swapB8nn210108ERS7_(
+      v50_.v50, v44_.v46);
   if (v50_.v51 == v50_.v50) {
     v27 = 32;
   }
@@ -5084,7 +5089,8 @@ LABEL_9:
     v23_.v23 = 30;
     strcpy(v23_.v24, "TryPopWorldPost");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, &v23_.v23);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, &v23_.v23);
       v13 = *(_QWORD*)(*(_QWORD*)(v12 + 416) + 40LL);
       if (v13 != 0) {
         v14 = 0;
@@ -5265,8 +5271,8 @@ LABEL_9:
     v17 = game_hub_ProcHubSeqView_instance_;
     strcpy((char*)v29, ",RunTalkSelectQuestMenu");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                         (unsigned __int8*)v29);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v29);
       v18 = *(_QWORD*)(*(_QWORD*)(v17 + 416) + 40LL);
       if (v18 != 0) {
         v19 = 0;

@@ -4,7 +4,9 @@
 
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 
-_QWORD* GameRoutine_658c00(_QWORD* result);
+_QWORD*
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD* result);
 
 _QWORD* RouteMenuItem_166e340(__int64, char**, __int64*, __int64*, __int64*,
                               __int64, __int64, __int64, __int64);
@@ -198,7 +200,7 @@ extern int GameData_222e468;
 
 extern int game_script_hub_talk_g_choice_menu_result;
 
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
 void __attribute__((noreturn)) GameRoutine_688200();
 
@@ -454,7 +456,9 @@ unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -694,7 +698,7 @@ void game_menu_anonymous_e98b00()
       }
       if (v10 != 0) {
         if (v10 >> 61 != 0) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v11 = fw_memory_HeapManager_Allocate(*v3, 8 * v10, 16, 0);
       }

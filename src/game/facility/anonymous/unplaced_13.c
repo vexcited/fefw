@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_167f6d0(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void GameConst_7f8880(PSEUDO_X8, unsigned __int8);
 __attribute__((swiftcall)) void game_185a130(PSEUDO_X8, __int64);
 __int64 game_11912b0(__int64, const char**, const char*, __int64);
@@ -74,7 +78,8 @@ void game_facility_anonymous_1725860(__int64 a1)
       return;
     }
     f_.v22 = nullptr;
-    GameRoutine_6680e0(f_.v19, (_QWORD*)(v2 + 1248));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        f_.v19, (_QWORD*)(v2 + 1248));
     v3 = f_.v22;
     if (f_.v22 != f_.v19) {
       goto LABEL_5;
@@ -205,7 +210,8 @@ _QWORD* game_facility_anonymous_1882b70(__int64 a1)
   v11_.v11 = GameData_20fe4b8;
   v11_.v13 = &v11_.v11;
   v11_.v12 = v4;
-  GameRoutine_167f6d0(&v11_.v11, v9_.v9);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+      &v11_.v11, v9_.v9);
   if (v11_.v13 == &v11_.v11) {
     v5 = 4;
   }
@@ -276,7 +282,8 @@ _QWORD* game_facility_anonymous_199b440(__int64 a1)
   v11_.v11 = GameData_211e778;
   v11_.v13 = &v11_.v11;
   v11_.v12 = v4;
-  GameRoutine_167f6d0(&v11_.v11, v9_.v9);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+      &v11_.v11, v9_.v9);
   if (v11_.v13 == &v11_.v11) {
     v5 = 4;
   }

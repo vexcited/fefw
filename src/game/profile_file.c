@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_66bfc0(_QWORD);
-__int64 GameRoutine_97ac00(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_11ProfileDataES1_E12AddShortHashEjPS1_(_QWORD,
+                                                                    _QWORD,
+                                                                    _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -11,7 +13,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c8d8[6];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_977b40(void);
 _QWORD*
 ProfileFile_Unknown4_alt1(_QWORD* result) __asm__("ProfileFile_Unknown4");
@@ -23,10 +26,10 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
-void GameRoutine_97ac00_alt1(__int64, unsigned int,
-                             __int64) __asm__("GameRoutine_97ac00");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_97ac00_alt1(__int64, unsigned int, __int64) __asm__(
+    "_ZN4game8DataFileINS_11ProfileDataES1_E12AddShortHashEjPS1_");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_977b40_alt1() __asm__("GameRoutine_977b40");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 unsigned __int128 Manager_bc6460_pair(_QWORD*, float32x4_t*,
                                       char) __asm__("Manager_bc6460");
@@ -184,7 +186,8 @@ __int64 ProcLoadWait_9a4d20(int a1, _QWORD* a2)
   v12_.v15 = 1114636288;
   if (v12_.v13 != a2) {
     if ((*(_BYTE*)a2 & 1) != 0) {
-      GameRoutine_64df20(v12_.v13, a2[2], a2[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v12_.v13, a2[2], a2[1]);
     }
     else {
       v6 = a2[1];

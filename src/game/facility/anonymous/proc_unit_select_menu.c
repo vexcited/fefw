@@ -29,7 +29,8 @@ extern __int64 (*game_facility_anonymous_UnitMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gameui_MenuAnimator_instance_;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_874500(void);
 __int64 ProcUnitSelectMenu_Unknown58_alt1(_QWORD* a1, __int64* a2) __asm__(
     "ProcUnitSelectMenu_Unknown58");
@@ -73,7 +74,8 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64 game_g_game_setting_ptr;
 unsigned __int8* snd_fnd_calcCrc32_alt1(unsigned __int8* result,
                                         int) __asm__("snd_fnd_calcCrc32");
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 ProcUnitSelectMenu_Unknown84(__int64 a1);
 __int64 game_facility_anonymous_ProcUnitSelectMenu_OnUnbindImpl(__int64 a1);
@@ -122,8 +124,8 @@ extern char* GameData_20b1da0[3];
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 LayoutAccessor_1562b50(__int64*, const char*);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -1058,7 +1060,7 @@ __int64 game_facility_anonymous_ProcUnitSelectMenu_OnUnbindImpl(__int64 a1)
         v7 = v6;
         v16 = v6;
         if (v14_.v15 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         if (((*(__int64 (**)(_QWORD*, __int64*))(*v14_.v15 + 48LL))(v14_.v15,
                                                                     &v16) &

@@ -12,7 +12,8 @@ extern __int64 GameData_21c96e8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c780;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 SpotAttachmentFort_Unknown30(__int64 a1);
 _QWORD* SpotAttachmentFort_Unknown16(__int64 a1, __int64 a2);
 __int64 SpotAttachmentFort_DeletingDestructor_alt1(_QWORD* a1) __asm__(
@@ -23,7 +24,8 @@ extern __int64 GameData_21c9ed0;
 __int64 SpotAttachmentFort_151b980();
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_888610(void);
 __int64 game_gmap_SpotAttachmentFort_OnStartPhase_lambda0_Invoke(__int64 result,
                                                                  __int64* a2);
@@ -51,7 +53,8 @@ extern __int64 (*GameData_2049f30[])();
 extern __int64* GameData_212c790;
 extern __int64* GameData_212d1e0[2];
 extern __int64* eft_g_effectSystem_ptr[3];
-void GameRoutine_151cae0(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj52EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 _QWORD* game_gmap_SpotAttachmentFort_OnStartPhase_alt1(
     __int64 a1,
     __int64 a2) __asm__("game_gmap_SpotAttachmentFort_OnStartPhase");
@@ -74,8 +77,8 @@ snd_playAt_ff5f0_alt1(PSEUDO_X8, __int64, __int64, __int64, __int64,
                       float) __asm__("snd_playAt_ff5f0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 void game_gmap_SpotAttachmentFort_OnStartPhase(__int64 a1, double a2,
                                                long double a3);
@@ -454,7 +457,7 @@ _QWORD* SpotAttachmentFort_Unknown16(__int64 a1, __int64 a2)
     if (*(_QWORD*)*v5 == v2) {
       v10 = (_QWORD*)*v5;
       if (v8_.v9 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       (*(void (**)(_QWORD*, _QWORD**))(*v8_.v9 + 48LL))(v8_.v9, &v10);
     }
@@ -696,7 +699,8 @@ LABEL_23:
       if (primeEm < v9) {
       LABEL_35:
         v26 = result;
-        GameRoutine_151cae0((__int64*)a1, primeEm);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj52EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, primeEm);
         result = v26;
       }
     }
@@ -787,7 +791,7 @@ __int64 game_gmap_SpotAttachmentFort_OnStartPhase_lambda0_Invoke(__int64 result,
       }
       if (v13 != 0) {
         if (v13 >> 61 != 0) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v14 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v13, 16, 0);

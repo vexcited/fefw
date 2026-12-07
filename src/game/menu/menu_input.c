@@ -8,7 +8,8 @@ __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
 __int64 game_IsVibrationEnabled(_BYTE*);
 extern __int64 (*GameData_2125318[])();
 extern __int64 game_g_game_setting;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 MenuInput_19edcf0(_QWORD* a1, unsigned int a2, char a3, char a4);
 __int64 MenuInput_19ee540(__int64 a1, int a2, char a3);
 __int64 MenuInput_19ee930(_QWORD* a1, int a2, char a3);
@@ -101,7 +102,7 @@ __int64 MenuInput_19edd80(_QWORD* a1, __int64 a2, char a3, char a4)
   }
   v37 = *(_QWORD*)(v11 + 8 * v12);
   if (v34_.v35 == nullptr) {
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   if (((*(__int64 (**)(_QWORD*, __int64*))(*v34_.v35 + 48LL))(v34_.v35, &v37) &
        1) == 0) {
@@ -317,7 +318,7 @@ __int64 MenuInput_19ee0c0(__int64 a1, int a2, char a3, char a4)
   }
   v55 = *(_QWORD*)(v11 + 8 * v12);
   if (v52_.v53 == nullptr) {
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   if (((*(__int64 (**)(_QWORD*, __int64*))(*v52_.v53 + 48LL))(v52_.v53, &v55) &
        1) == 0) {
@@ -591,7 +592,7 @@ __int64 MenuInput_19ee540(__int64 a1, int a2, char a3)
   }
   v52 = *(_QWORD*)(v10 + 8 * v11);
   if (v49_.v50 == nullptr) {
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   if (((*(__int64 (**)(_QWORD*, __int64*))(*v49_.v50 + 48LL))(v49_.v50, &v52) &
        1) == 0) {
@@ -848,7 +849,7 @@ __int64 MenuInput_19ee9a0(_QWORD* a1, int a2, char a3)
   }
   v52 = *(_QWORD*)(v7 + 8 * v8);
   if (v49_.v50 == nullptr) {
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   if (((*(__int64 (**)(_QWORD*, __int64*))(*v49_.v50 + 48LL))(v49_.v50, &v52) &
        1) == 0) {

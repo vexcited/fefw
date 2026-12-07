@@ -21,7 +21,8 @@ extern __int64 game_UnitListSet_instance_;
 extern __int64 game_hub_ProcHubSeqView_instance_;
 extern __int64 game_script_hub_talk_g_select_menu;
 void GmapSituation_14dc380();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_facility_947f80(int a1);
 
@@ -101,7 +102,7 @@ void game_facility_947f80(int a1)
     LABEL_12:
       v23 = **v4;
       if (v20_.v22 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(__int64, __int64))(*v20_.v22 + 48))((__int64)v20_.v22,
                                                        (__int64)&v23);

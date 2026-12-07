@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
-__int64 GameRoutine_65b240(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj1EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 GameHr_a83fa0(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -84,7 +86,8 @@ __int64 ProcRegistry_65a2e0(_QWORD* a1, _QWORD* a2)
         v13 = 0;
       }
       if (v13 == v12) {
-        GameRoutine_65b240(&GameData_21c6898);
+        _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj1EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+            &GameData_21c6898);
         v5 = GameData_21c68a0;
         v12 = GameData_21c68c0 + GameData_21c68b8;
       }

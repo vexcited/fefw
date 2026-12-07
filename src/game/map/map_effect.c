@@ -5,12 +5,13 @@
 __int64 game_9a3bc0(_QWORD, _QWORD);
 extern __int64 (*GameData_1fb0408[])();
 extern __int64 GameData_21ec7c8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 _QWORD* game_map_MapEffect_Load();
 void GameRoutine_9a3bc0_alt1(int, const char*) __asm__("game_9a3bc0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 _QWORD* game_map_MapEffect_Load()
 {

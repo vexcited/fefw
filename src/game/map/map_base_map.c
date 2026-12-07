@@ -11,8 +11,9 @@ extern __int64 (*GameData_212b160[])();
 extern __int64 GameData_21c99b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern const char GameData_1ad7b01[];
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_705570();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* game_map_MapBaseMap_CreatePersonSkillDataList(__int64 a1, __int64 a2,
@@ -170,7 +171,7 @@ LABEL_26:
       }
       if (v29 != 0) {
         if (v29 >> 61 != 0) {
-          GameRoutine_60a210(),
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
               v11 = COERCE_AS(__typeof__(v11),
@@ -259,7 +260,7 @@ LABEL_26:
   v41 = 0;
   do {
     if (v43_.v44 == nullptr) {
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v11 = COERCE_AS(__typeof__(v11),

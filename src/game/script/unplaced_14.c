@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_cb4e70(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_cb5190(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj18EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64* GameHr_eabe20(__int64* result, __int64, __int64, unsigned __int64);
 __int64* HubCharacterNatives_cb40c0(__int64*, __int64*);
 __int64* HubCharacterNatives_cb4210(__int64*, __int64*);
@@ -77,7 +81,8 @@ void game_script_cab8c0(_QWORD* a1)
     v19_.v20 = v19_.v19;
     v19_.v19[0] = GameData_1fd4080;
     v19_.v19[1] = a1;
-    GameRoutine_cb4e70(v19_.v19, v12_.v17);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj17EEEEE4swapB8nn210108ERS7_(
+        v19_.v19, v12_.v17);
     if (v19_.v20 == v19_.v19) {
       v4 = 32;
     }
@@ -92,7 +97,8 @@ void game_script_cab8c0(_QWORD* a1)
     v19_.v20 = v19_.v19;
     v19_.v19[0] = GameData_1fd4100;
     v19_.v19[1] = a1;
-    GameRoutine_cb5190(v19_.v19, v12_.v13);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj18EEEEE4swapB8nn210108ERS7_(
+        v19_.v19, v12_.v13);
     if (v19_.v20 == v19_.v19) {
       v5 = 32;
     }

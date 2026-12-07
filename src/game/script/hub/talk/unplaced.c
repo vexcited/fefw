@@ -10,7 +10,9 @@ __int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 __int64 game_menu_16497b0(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 GameHr_d859a0(__int64);
-__int64 GameRoutine_d8b9c0(__int64, unsigned __int8*);
+__int64
+_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+    __int64, unsigned __int8*);
 __int64 HubTalkNatives_e14270(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
@@ -639,8 +641,8 @@ LABEL_107:
     LOBYTE(v98_.v98[0]) = 22;
     strcpy((char*)v98_.v98 + 1, "YesNoDialog");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424,
-                         (unsigned __int8*)v98_.v98),
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, (unsigned __int8*)v98_.v98),
           v45 = COERCE_AS(__typeof__(v45),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v87 = COERCE_AS(__typeof__(v87),

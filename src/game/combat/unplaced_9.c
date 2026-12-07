@@ -18,7 +18,7 @@ extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 GameData_212d270;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_10e0710();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_combat_10def80(_QWORD* a1);
@@ -637,7 +637,7 @@ void game_combat_10def80(_QWORD* a1)
           goto LABEL_122;
         }
       LABEL_295:
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
     LABEL_294:
       GameRoutine_10e0710();

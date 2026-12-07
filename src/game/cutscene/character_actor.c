@@ -13,7 +13,9 @@ __int64 GameRoutine_17fe9d0(__int64, __int64*, unsigned __int8*, char);
 __int64 GameRoutine_17fede0(__int64, __int64*, unsigned __int8*, char, char);
 __int64 GameRoutine_17ff8a0(__int64 result);
 __int64 GameRoutine_1805160(_QWORD);
-__int64 GameRoutine_98f140(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_a867a0(_QWORD);
 __int64 GameHr_a8c0c0(_QWORD);
 __int64 GameHr_ad7390(_QWORD);
@@ -51,7 +53,8 @@ extern int* GameData_212fa28;
 extern int* GameData_212fef0;
 extern int* GameData_212ff00;
 void __attribute__((noreturn)) GameRoutine_1812bf0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_98f290(_QWORD);
 __int64 CharacterActor_Destructor(_QWORD* a1);
 __int64 CharacterActor_1804600(_QWORD* a1, _QWORD* a2, __int64 a3);
@@ -112,10 +115,12 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
+void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_98f290_alt1() __asm__("GameRoutine_98f290");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -1915,7 +1920,7 @@ __int64 CharacterActor_1804600(_QWORD* a1, _QWORD* a2, __int64 a3)
     }
     if (v33 != 0) {
       if (v33 >> 59 != 0) {
-        GameRoutine_60a210(v21);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(v21);
       }
       v34 = fw_memory_HeapManager_Allocate(*v11, 32 * v33, 16, 0);
       v28 = (char*)a1[3];

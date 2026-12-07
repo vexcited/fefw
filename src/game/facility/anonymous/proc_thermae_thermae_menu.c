@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_facility_FacilityMenu_SetSelectedNotUsedItem(_QWORD);
 __int64 GameRoutine_18b7c20(_QWORD);
 __int64 GameRoutine_18b7f20(_QWORD, _QWORD);
@@ -30,7 +32,9 @@ __int64 BasicMenuCursor_16ddaa0(_QWORD, _QWORD);
 __int64
 game_facility_anonymous_ProcThermaeThermaeMenu_ACall_closure_Invoke(__int64 a1);
 _QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 GameHr_9db9e0(unsigned int, unsigned int);
 char* GameHr_67ed20(_QWORD*);
 char* GameRoutine_60a020(char*, const char*);
@@ -43,8 +47,9 @@ void* game_97b2f0(__int64);
 void game_16ad210(__int64, __int64, char, __int64);
 unsigned __int8 ProcThermaeThermaeMenu_Unknown100_alt1(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_13fa520_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_13fa520");
+GameRoutine_13fa520_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3_"
+    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64
@@ -269,7 +274,8 @@ LABEL_24:
   v28_.v28[1] = game_sound_PlayDecideLightSe_ptr[0];
   v31_.v31 = GameData_212d2b8 + 2;
   v31_.v32 = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(&v31_.v31, (_QWORD*)(v10 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &v31_.v31, (_QWORD*)(v10 + 1152));
   if (v31_.v33 == &v31_.v31) {
     v14 = 4;
   }

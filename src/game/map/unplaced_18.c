@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_7fb7c0(__int64* result, __int64, __int64,
-                            unsigned __int64);
+__int64*
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+    __int64* result, __int64, __int64, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
@@ -26,7 +27,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 unsigned __int64 strlen_plt(const char*);
 void GameHr_749500(__int64, __int64, int*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_map_748f80(__int64 a1, __int64 a2, int a3, int a4, int a5,
@@ -176,7 +178,7 @@ __int64 game_map_748f80(__int64 a1, __int64 a2, int a3, int a4, int a5,
   f_.v62 = v25;
   f_.v63 = 0;
   if (&f_.v64 != (__int64*)(a2 + 1744)) {
-    GameRoutine_7fb7c0(
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
         &f_.v64, *(_QWORD*)(a2 + 1744), *(_QWORD*)(a2 + 1752),
         (__int64)(*(_QWORD*)(a2 + 1752) - *(_QWORD*)(a2 + 1744)) >> 2);
   }
@@ -202,7 +204,7 @@ __int64 game_map_748f80(__int64 a1, __int64 a2, int a3, int a4, int a5,
                     250LL) == 27) {
         if (f_.v71 == nullptr) {
         LABEL_30:
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(__int64, __int64))(*f_.v71 + 48LL))((__int64)f_.v71,
                                                          v28 + v29);

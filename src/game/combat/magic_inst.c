@@ -6,7 +6,9 @@
 
 __int64 GameRoutine_10a9ec0(_QWORD, long double);
 __int64 GameRoutine_10ea2a0(long double, long double);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_e5d5a0(_QWORD, _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -102,7 +104,9 @@ __int64 GameHr_1098db0(__int64);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 void GameHr_10a9ec0(__int64*);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void MagicInst_Destructor(__int64 a1);
 
 void game_combat_MagicInst_MagicInst(__int64 a1, __int64 a2)

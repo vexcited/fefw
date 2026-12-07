@@ -21,7 +21,8 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_21319e8[10];
 extern __int64* GameData_21319f0[9];
 extern __int64* game_g_empty_item_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ExchangeUnitMenu_Unknown101(__int64* a1);
 __int64 ExchangeUnitMenu_Unknown135(_QWORD* a1);
 __int64 ExchangeUnitMenu_Unknown147(_QWORD* a1, unsigned __int8 a2);
@@ -47,8 +48,8 @@ __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __attribute__((swiftcall)) void ExchangeUnitMenu_Unknown50(PSEUDO_X8 x8_,
                                                            __int64 a1)

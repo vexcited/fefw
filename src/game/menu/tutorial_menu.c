@@ -32,7 +32,8 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_2131a78[9];
 extern __int64* GameData_2131a80[8];
 extern char game_menu_TutorialMenu_unknown_225d650_;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 TutorialMenu_Destructor(_QWORD* a1);
 __int64 TutorialMenu_DeletingDestructor(_QWORD* a1);
 __int64 TutorialMenu_Unknown84(__int64 a1);
@@ -321,7 +322,7 @@ LABEL_15:
       v50 = v21;
       if (v48_.v49 == nullptr) {
       LABEL_76:
-        GameRoutine_60a310(v22, v20);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v22, v20);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v48_.v49 + 48LL))(v48_.v49,
                                                                   &v50) &

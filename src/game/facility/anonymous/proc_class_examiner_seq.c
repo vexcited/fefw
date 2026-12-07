@@ -17,7 +17,8 @@ extern __int64 (*ProcClassExaminerSeq_Destructor_ptr)();
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_facility_anonymous_ProcClassExaminerSeq_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void ProcClassExaminerSeq_Destructor_1435990(__int64 a1);
 
@@ -73,7 +74,8 @@ LABEL_15:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 __int64 ProcClassExaminerSeq_Unknown18()

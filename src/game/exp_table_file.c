@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7d6200(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1aa07b9;
 extern _UNKNOWN GameData_1acaac4;
@@ -28,7 +30,9 @@ void ExpTableFile_Unknown5();
 void ExpTableFile_7d6750();
 __int64 ExpTableFile_7d67c0(int a1);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__("GameRoutine_7d6200");
+void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void ExpTableFile_Unknown4();
 
 void ExpTableFile_Unknown4()

@@ -36,7 +36,8 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e098[12];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 const char* ProcObeliskDepositoryRideMenu_Unknown43(__int64 a1, char a2);
 __int64 ProcObeliskDepositoryRideMenu_Unknown85_alt1(__int64 a1) __asm__(
@@ -67,8 +68,10 @@ game_facility_anonymous_ProcObeliskDepositoryRideMenu_OnAddItemList_closure_Invo
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 AnimalPoolMenu_1862830(__int64);
 __int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
-__int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64
+_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64 result, _QWORD*);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 GameHr_930ee0(_QWORD*, _QWORD*);
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
 bool GameRoutine_19efcc0(_QWORD*, _QWORD*);
@@ -93,9 +96,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool GameHr_19efcc0(_QWORD*, _QWORD*);
 void GameHr_185c7a0(__int64, __int64*);
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -520,7 +526,7 @@ bool ProcObeliskDepositoryRideMenu_Unknown150(__int64 a1, _DWORD* a2,
   v46_.v53 = nullptr;
   v46_.v48 = &v46_.v49;
   v46_.v49 = nullptr;
-  GameRoutine_930b90((__int64)&v46_.v46, v7);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v46_.v46, v7);
   v8 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a3 + 560LL))(a3);
   WORD1(v38_.v38) = 0;
   HIDWORD(v38_.v38) = 0;
@@ -530,7 +536,7 @@ bool ProcObeliskDepositoryRideMenu_Unknown150(__int64 a1, _DWORD* a2,
   v38_.v45 = nullptr;
   v38_.v40 = &v38_.v41;
   v38_.v41 = nullptr;
-  GameRoutine_930b90((__int64)&v38_.v38, v8);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v38_.v38, v8);
   if (BYTE3(v46_.v46) != 0) {
     v10 = game_UnitPool_Get_alt1((_BYTE*)&v46_.v46 + 3);
     if (BYTE3(v38_.v38) != 0) {

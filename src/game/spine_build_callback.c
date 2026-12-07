@@ -19,7 +19,8 @@ __int64 spine_Skeleton_setScaleX(__int64);
 __int64 spine_Skeleton_setScaleY(_QWORD, float);
 extern __int64 (*GameData_21107b0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 double* SpineBuildCallback_Unknown2_alt1(
     double* result, int a2, __int64 a3,
     char a4) __asm__("SpineBuildCallback_Unknown2");
@@ -33,8 +34,8 @@ spine_Skeleton_getSlots_alt1(__int64) __asm__("spine_Skeleton_getSlots");
 __int64
 spine_Skeleton_setPosition_alt1(__int64 result, float,
                                 float) __asm__("spine_Skeleton_setPosition");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4);

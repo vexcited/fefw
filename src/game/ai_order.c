@@ -22,7 +22,8 @@ extern __int64* GameData_212ce90[3];
 extern __int64 GameData_21306a0[7];
 extern __int64 GameData_21ca310;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 AIOrder_11ec0a0(__int64 result);
 __int64 AIOrder_11ec3e0(__int64 result);
 __int64 AIOrder_11ec780(__int64 result);
@@ -683,7 +684,7 @@ __int64 AIOrder_11ecb20(__int64 result, __int64 a2)
       v12 = *(_QWORD*)(a2 + 32);
       v43 = v5;
       if (v12 == 0) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       result =
           (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v12 + 48LL))(v12, &v43);

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 LayoutAccessor_1562680(__int64 result, const char*, float);
@@ -18,7 +20,7 @@ extern __int64 ui_Manager_instance_;
 extern char* GameData_21088f8[3];
 extern char GameData_1a9f09e;
 float LayoutAccessor_15638b0(__int64*, char*, char);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_bef610();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _BYTE* game_beefc0(char** a1, __int64 a2, __int64 a3, __int64 a4,
@@ -268,7 +270,7 @@ LABEL_21:
   }
   if (v28 != 0) {
     if (v28 > 0x199999999999999LL) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v29 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          160 * v28, 16, 0);
@@ -582,8 +584,8 @@ void game_18c9f10(__int64 a1, char a2, int a3, int a4, char a5)
       SpineModel_64dde0(v12, (__int64)v16, v17);
     }
     else if ((v27_.v27 & 1) != 0) {
-      GameRoutine_64df20(v12, (__int64)v27_.v28,
-                         *((unsigned __int64*)&v27_.v27 + 1));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v12, (__int64)v27_.v28, *((unsigned __int64*)&v27_.v27 + 1));
     }
     else {
       v15 = *((_QWORD*)&v27_.v27 + 1);

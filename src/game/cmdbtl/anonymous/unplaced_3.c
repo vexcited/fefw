@@ -4,8 +4,9 @@
 
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 _QWORD* ui_LayoutAccessor_Setup_155dda0(__int64*, __int64*);
-__attribute__((swiftcall)) void GameRoutine_1572840(PSEUDO_X8, __int64*,
-                                                    const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -59,7 +60,7 @@ void* game_97b2f0(__int64);
 void game_156c5d0(__int64, __int64, char);
 void game_gameui_1591240(__int64*, char, char, __int64**);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_740050();
 void game_menu_PageTab_Update(int*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -598,7 +599,8 @@ void game_cmdbtl_anonymous_16278c0(__int64 result)
     v14 = *(__int64**)result;
     v24[0] = "L_Lv";
     v24[1] = (_BYTE*)((_UNKNOWN*)0x4LL);
-    GameRoutine_1572840((void*)(&v25_.v25), v14, v24);
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        (void*)(&v25_.v25), v14, v24);
     if (v25_.v26 == 0) {
       goto LABEL_43;
     }
@@ -1104,7 +1106,7 @@ void game_cmdbtl_anonymous_1628980(__int64* a1, char a2)
                     : v17;
           if (v19 != 0) {
             if (v19 >> 61 != 0) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v20 = fw_memory_HeapManager_Allocate(*v12, 8 * v19, 16, 0);
           }

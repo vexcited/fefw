@@ -187,14 +187,16 @@ __int64 game_map_f10c90();
 __int64* game_map_1832ca0(__int64** a1);
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 GameData_21d21b0;
-__int64 GameRoutine_7686c0();
+__int64 _Z15GameStub_7686c0m();
 extern __int64 (*GameData_212c138)(__int64);
 extern char GameData_2167730[];
 extern _UNKNOWN GameData_2167748;
 extern __int64 GameData_21d21c8;
-__int64 GameRoutine_86ea70();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj12EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 GameHr_f02e80();
-__int64 GameRoutine_f0f490();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj25EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 
 __int64 game_map_772df0()
 {
@@ -226,12 +228,12 @@ __int64 game_map_772df0()
   GameData_21d2118 = 12;
   GameData_21d21b8 = nullptr;
   game_map_Action_units_ = (__int64)&GameData_21d21b8;
-  GameHr_2b0((__int64)GameRoutine_7686c0, (__int64)&GameData_21d21b0,
+  GameHr_2b0((__int64)_Z15GameStub_7686c0m, (__int64)&GameData_21d21b0,
              (__int64)&GameData_1f50948);
   GameData_21d21d0 = nullptr;
   game_script_unit_g_damage_sequence = 0;
   game_map_Action_targets_ = (__int64)&GameData_21d21d0;
-  return GameHr_2b0((__int64)GameRoutine_7686c0, (__int64)&GameData_21d21c8,
+  return GameHr_2b0((__int64)_Z15GameStub_7686c0m, (__int64)&GameData_21d21c8,
                     (__int64)&GameData_1f50948);
 }
 
@@ -397,8 +399,10 @@ __int64 game_map_870c30()
   v0[1] = v3;
   GameData_21ee320 = (__int64)(v0 + 10);
   GameData_21ee328 = (__int64)(v0 + 10);
-  return GameHr_2b0((__int64)GameRoutine_86ea70, (__int64)&GameData_21ee318,
-                    (__int64)&GameData_1f50948);
+  return GameHr_2b0(
+      (__int64)
+          _ZNSt3__16vectorIPN4game11UnrecoveredILj12EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+      (__int64)&GameData_21ee318, (__int64)&GameData_1f50948);
 }
 
 __int64 game_map_f0d970()
@@ -482,8 +486,10 @@ __int64 game_map_f10c90()
   GameData_221fec8 = v0 + 12;
   GameData_221feb8 = v0;
   *(_DWORD*)(v0 + 8) = 2;
-  return GameHr_2b0((__int64)GameRoutine_f0f490, (__int64)&GameData_221feb8,
-                    (__int64)&GameData_1f50948);
+  return GameHr_2b0(
+      (__int64)
+          _ZNSt3__16vectorIPN4game11UnrecoveredILj25EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+      (__int64)&GameData_221feb8, (__int64)&GameData_1f50948);
 }
 
 __int64* game_map_1832ca0(__int64** a1)

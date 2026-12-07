@@ -10,7 +10,8 @@ extern __int64 (*game_facility_anonymous_ProcIndividualSeq_vtable[])();
 extern __int64* GameData_212dcd0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21f3ff4;
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void ProcIndividualSeq_Destructor(__int64 a1);
 
@@ -90,7 +91,8 @@ LABEL_25:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 #pragma GCC visibility pop

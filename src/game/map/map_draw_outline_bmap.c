@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f59d40(_QWORD);
+__int64 _Z21GameMapDestroy_f59d40m(_QWORD);
 extern _UNKNOWN* GameData_212c958;
 extern __int64 (*game_map_MapDrawOutlineBmap_vtable[])();
 __int64 MapDrawOutlineBmap_Destructor(_QWORD* a1);
@@ -17,7 +17,7 @@ __int64 GameHr_f155c0(_QWORD, char*, char*, unsigned __int64);
 __int64 GameHr_f59e80(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2);
-void GameRoutine_f59d40_alt1(_QWORD*) __asm__("GameRoutine_f59d40");
+void GameRoutine_f59d40_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f59d40m");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapDrawOutlineBmap_DeletingDestructor(__int64 a1);
@@ -1305,7 +1305,7 @@ LABEL_16:
 __int64 MapDrawOutlineBmap_Destructor(_QWORD* a1)
 {
   *a1 = game_map_MapDrawOutlineBmap_vtable;
-  return GameRoutine_f59d40(a1[3]);
+  return _Z21GameMapDestroy_f59d40m(a1[3]);
 }
 
 void MapDrawOutlineBmap_DeletingDestructor(__int64 a1)

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 _QWORD* MenuItemMorphName_18bb1d0(__int64);
 _QWORD* MenuItemMorphSkill_18bb8b0(_QWORD*);
 __int64 Alignment_56b600(_QWORD);
@@ -37,8 +39,9 @@ MenuItemMorph_18bd000_alt1(__int64 result,
 __int64 MenuItemMorph_DeletingDestructor_alt1(__int64* a1) __asm__(
     "MenuItemMorph_DeletingDestructor");
 __attribute__((swiftcall)) void
-GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_15d4100");
+GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEE"
+    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(

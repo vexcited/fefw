@@ -3,9 +3,13 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SceneCharacterBuilder_Unknown3(__int64 a1);
-_QWORD* GameRoutine_cfad30(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj21EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 CharacterBuilder_107e140(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1984bd0(_QWORD, double);
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -175,7 +179,8 @@ __int64 SceneCharacterBuilder_1469220(__int64 result, __int64* a2, char a3,
     else {
       v17_.v18 = nullptr;
     }
-    GameRoutine_cfad30(v17_.v17, (_QWORD*)(v7 + 64));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj21EEEEE4swapB8nn210108ERS7_(
+        v17_.v17, (_QWORD*)(v7 + 64));
     result = (__int64)v17_.v18;
     if (v17_.v18 == v17_.v17) {
       v16 = 32;
@@ -233,7 +238,9 @@ _QWORD* SceneCharacterBuilder_1469730(__int64 a1, __int64 a2)
   v5 = *(_QWORD*)(v4 + 8);
   v30 = 0;
   v28_.v28 = &v30;
-  result = (_QWORD*)GameRoutine_1469c40(&v28_.v28, &v28_.v28, v5);
+  result = (_QWORD*)
+      _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+          &v28_.v28, &v28_.v28, v5);
   if (v30 == 0) {
     goto LABEL_13;
   }
@@ -283,7 +290,8 @@ LABEL_29:
   v20 = *(_QWORD*)(a2 + 8);
   v30 = 0;
   v28_.v28 = &v30;
-  GameRoutine_1469c40(&v28_.v28, &v28_.v28, *(_QWORD*)(v20 + 8));
+  _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+      &v28_.v28, &v28_.v28, *(_QWORD*)(v20 + 8));
   v21 = *(_QWORD*)(a2 + 40);
   v22 = v30;
   v24 = *(__int64**)(v21 + 120);

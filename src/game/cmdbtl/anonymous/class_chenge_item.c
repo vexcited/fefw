@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1434e70(_QWORD, _QWORD);
-__int64 GameRoutine_68bdf0(void);
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    void);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_210ba90;
 extern __int64* GameData_212e030[4];
@@ -40,7 +42,7 @@ __int64 ClassChengeItem_Unknown25(__int64 a1)
     if (v7 != 0) {
       v8 = v7;
       if (v7 + 248 != v3 + 1088) {
-        GameRoutine_68bdf0();
+        _ZNSt3__16vectorIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l();
       }
       *(_DWORD*)(v8 + 272) = *(_DWORD*)(v3 + 1080);
       *(_BYTE*)(v8 + 240) = 1;

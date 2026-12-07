@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_15b71b0(PSEUDO_X8, unsigned __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, unsigned __int64, __int64);
 __attribute__((swiftcall)) void ui_control_1886f20(PSEUDO_X8, _QWORD*,
                                                    unsigned int, __int64);
 __attribute__((swiftcall)) void ui_control_1888120(PSEUDO_X8, _QWORD*,
@@ -49,7 +50,7 @@ void FloatingHelp_18ae010(__int64*, _QWORD*);
 void FloatingHelp_18ae160(unsigned int, __int64, _QWORD*, _QWORD*, __int64*);
 void GameHr_6c2b50(__int64);
 void __attribute__((noreturn)) GameRoutine_18883b0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_map_790ba0(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_gameui_158ebe0(__int64 a1, _DWORD* a2, __int64 a3, __int64 a4);
@@ -58,7 +59,8 @@ game_gameui_18acd40_alt1(PSEUDO_X8 x8_, __int64 result, unsigned __int64** a2,
                          unsigned int a3, __int64* a4);
 __int64 GameHr_15df820(__int64, _QWORD*, char);
 __int64 game_gameui_UnitUtil_GetPrevDefault(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_gameui_15df6c0(__int64 a1, __int64 a2, char a3, __int64 a4,
                             char a5);
 __int64 game_gameui_15dfa40(__int64 a1, __int64 a2, char a3, __int64 a4,
@@ -394,7 +396,7 @@ __int64 game_gameui_15df6c0(__int64 a1, __int64 a2, char a3, __int64 a4,
     v20_.v21[0] = a3 & 1;
     v20_.v20[0] = a5 & 1;
     if (v11 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     v12 = (*(__int64 (**)(__int64, __int64, __int64, __int64, __int64))(
         *(_QWORD*)v11 + 48LL))(v11, (__int64)&v22, (__int64)v20_.v21,
@@ -478,7 +480,7 @@ __int64 game_gameui_15dfa40(__int64 a1, __int64 a2, char a3, __int64 a4,
     v20_.v21[0] = a3 & 1;
     v20_.v20[0] = a5 & 1;
     if (v11 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     v12 = (*(__int64 (**)(__int64, __int64, __int64, __int64, __int64))(
         *(_QWORD*)v11 + 48LL))(v11, (__int64)&v22, (__int64)v20_.v21,
@@ -1029,7 +1031,7 @@ LABEL_72:
                   if (v133 != 0) {
                     if (v133 >> 60 != 0) {
                     LABEL_301:
-                      GameRoutine_60a210();
+                      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                     }
                     v134 = fw_memory_HeapManager_Allocate(
                         *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v133, 16,

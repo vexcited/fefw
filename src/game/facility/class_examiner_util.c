@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_73c460(void);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 extern char GameData_22478a0;
@@ -44,7 +46,8 @@ void game_facility_ClassExaminerUtil_AddRelayCallback_lambda1_Invoke(
     v5 = game_menu_Dialog__CreateBind_game_menu_Dialog(v4, &v11);
     if (v5 != 0) {
       v7_.v8 = nullptr;
-      GameRoutine_6680e0(v7_.v7, v5 + 1248);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+          v7_.v7, v5 + 1248);
       if (v7_.v8 == v7_.v7) {
         v6 = 32;
       }

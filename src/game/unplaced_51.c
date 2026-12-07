@@ -38,10 +38,11 @@ unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
 unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
                                    unsigned int*, __int64,
                                    __int64*) __asm__("game_6b7f00");
-void GameRoutine_6b71e0(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 void DisposFile_6b81a0(_QWORD*, __int64);
 void game_templates_6b8990(_QWORD*, __int64*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_6b8da0(_QWORD* a1, __int64* a2);
@@ -249,7 +250,7 @@ LABEL_20:
           v22 = 0x7FFFFFFFFFFFFFFLL;
         }
         if (v22 >> 59 != 0) {
-          GameRoutine_60a210(),
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
               v11 = COERCE_AS(__typeof__(v11),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
@@ -344,7 +345,8 @@ LABEL_20:
         }
         v59 = a1[7] + a1[6];
         if (v58 == v59) {
-          GameRoutine_6b71e0(a1 + 2),
+          _ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+              a1 + 2),
               v11 = COERCE_AS(__typeof__(v11),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           v56 = a1[3];

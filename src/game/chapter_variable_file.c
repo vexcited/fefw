@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_66cf00(_QWORD);
-__int64 GameRoutine_66d660(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21c9760;
 extern __int64 GameData_21c9768;
@@ -26,7 +30,8 @@ __int64 ChapterVariableFile_fd0680_alt1(__int64 result) __asm__(
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212cd70[25];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_fd0e10(void);
 __attribute__((swiftcall)) void
 ChapterVariableFile_fcfea0(PSEUDO_X8 x8_, __int64 result, int a2, int a3,
@@ -35,10 +40,14 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_66cf00_alt1(__int64*) __asm__("GameRoutine_66cf00");
-void GameRoutine_66d660_alt1(__int64*) __asm__("GameRoutine_66d660");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_66cf00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
+void GameRoutine_66d660_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_fd0e10_alt1() __asm__("GameRoutine_fd0e10");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -25,7 +27,8 @@ __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN GameData_1abccc0;
 extern __int64 GameData_212dc60[2];
 extern __int64 GameData_21f3ca8;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_fba420(void);
 __int64* game_hub_anonymous_ProcHubSeqObeliskCleared_CallAchievementDialog_alt1(
     __int64 a1) __asm__("game_hub_anonymous_ProcHubSeqObeliskCleared_"
@@ -50,9 +53,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_fba420_alt1() __asm__("GameRoutine_fba420");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

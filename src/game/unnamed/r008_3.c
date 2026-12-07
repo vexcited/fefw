@@ -64,19 +64,23 @@ __int64 GameRoutine_1314fe0(_QWORD, _QWORD, _QWORD, float, float);
 __int64 GameHr_13289e0(void);
 __int64 GameRoutine_132b0a0(void);
 __int64 GameRoutine_132ffa0(_QWORD);
-__int64 GameRoutine_13300a0(_QWORD);
+__int64 _ZN4game4gmap7SpotMgr8FindSpotEPKNS_12GmapSpotDataE(_QWORD);
 __int64 GameRoutine_13304c0(_QWORD);
-__int64 GameRoutine_13305c0(_QWORD, _QWORD);
+__int64 _ZN4game4gmap7SpotMgr14GetCurrentSpotEv(_QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_13306e0(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD);
-__int64 GameRoutine_133d560(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_1345b40(_QWORD);
 __int64 GameRoutine_1345be0(void);
 __int64 GameRoutine_1346380(void);
 __int64 GameRoutine_1360000(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14b7840(void);
 __int64 GameHr_152a080(_QWORD);
-__int64 GameRoutine_152a180(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj12ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_152a2a0(_QWORD);
 __int64 GameHr_152a3a0(_QWORD);
 __int64 GameHr_152a4a0(_QWORD, _QWORD);
@@ -105,24 +109,31 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5eraseEmm_plt(
         _QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD);
 __int64 GameRoutine_6326c0(_QWORD, _QWORD);
 __int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_657ca0(_QWORD, _QWORD, float);
 __int64 GameHr_65be40(_QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 GameRoutine_667ea0(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
-__int64 GameRoutine_716d80(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
+__int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
 __int64 GameHr_7a8220(_QWORD, _QWORD);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameRoutine_809ba0(float);
 __int64 GameRoutine_809ce0(float);
 void __attribute__((noreturn)) GameRoutine_8875e0(void);
-__int64 GameRoutine_888970(void);
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    void);
 __int64 GameRoutine_8924a0(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_892740(void);
 __int64 GameRoutine_8af860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -132,18 +143,22 @@ __attribute__((swiftcall)) void GameRoutine_936f60(PSEUDO_X8, _QWORD, _QWORD,
 __int64 GameRoutine_972680(void);
 __attribute__((swiftcall)) void GameRoutine_ae0900(PSEUDO_X8, _QWORD);
 __int64 GameHr_fb1e50(_QWORD, _QWORD);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
-_QWORD* GameRoutine_6680e0_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_6680e0");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
+_QWORD* GameRoutine_6680e0_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_");
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, __int64 result,
                                                   unsigned __int8*, __int64);
 __attribute__((swiftcall)) void SpotMgr_13306e0(PSEUDO_X8, char**, char,
                                                 char**);
 __attribute__((swiftcall)) void game_ae0900(PSEUDO_X8, __int64);
-__int64*
-GameRoutine_888970_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_888970");
+__int64* GameRoutine_888970_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_"
+                              "9allocatorIS4_EEE18__assign_with_"
+                              "sizeB8nn210108IPS4_S9_EEvT_T0_l");
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 CorpsManager_972680();
 __int64 GameGmapData_1360000(__int64 result, __int64, char);
@@ -237,12 +252,16 @@ unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
 void BladeResonance_14b7840();
 void GameRoutine_13289e0_alt1(float32x4_t*) __asm__("GameHr_13289e0");
-void GameRoutine_133d560_alt1(__int64*, _QWORD*) __asm__("GameRoutine_133d560");
-void GameRoutine_152a180_alt1(__int64*, _QWORD*) __asm__("GameRoutine_152a180");
+void GameRoutine_133d560_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm8ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
+void GameRoutine_152a180_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj12ELm8ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void GameRoutine_1545000_alt1(__int64) __asm__("GameHr_1545000");
 void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_8875e0_alt1() __asm__("GameRoutine_8875e0");
 void __attribute__((noreturn))

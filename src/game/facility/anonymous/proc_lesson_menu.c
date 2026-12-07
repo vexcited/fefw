@@ -7,8 +7,9 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_kVariableHubFacilityForced;
 __int64 ProcLessonMenu_Unknown101(__int64 a1);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
-__attribute__((swiftcall)) void GameRoutine_fa73c0(PSEUDO_X8, __int64*,
-                                                   _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 Alignment_56b600(__int64 result);
@@ -19,8 +20,10 @@ __int64 GameRoutine_189ddb0(__int64*, unsigned __int8, char);
 __int64 GameRoutine_67ed20(_QWORD*);
 __int64 GameRoutine_6c2b50(__int64);
 __int64 GameHr_6c3980(__int64 result, __int64);
-__int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64
+_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64 result, _QWORD*);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
@@ -67,7 +70,10 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 char* GameHr_67ed20(_QWORD*);
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -179,7 +185,8 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
         if (*(_QWORD*)(*(_QWORD*)(v3 + 24) + 24LL) != 0) {
           v55[0] = (__int64)"L_Job00";
           v55[1] = 7;
-          GameRoutine_fa73c0((void*)(v44_.v44), v5, v55);
+          _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+              (void*)(v44_.v44), v5, v55);
           if (*(_QWORD*)&v44_.v44[8] != 0) {
             v10 =
                 std___1___shared_weak_count_lock_alt1(*(__int64*)&v44_.v44[8]);
@@ -323,7 +330,8 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
           v44_.v51 = nullptr;
           v44_.v46 = &v44_.v47;
           v44_.v47 = nullptr;
-          GameRoutine_930b90((__int64)v44_.v45, (__int64)GameData_212c8b0[0]);
+          _ZN4game4Unit9VariablesaSERKS1_((__int64)v44_.v45,
+                                          (__int64)GameData_212c8b0[0]);
           v44_.v52 = 0x100000000LL;
           v44_.v53 = -1;
           LayoutAccessor_1560070_alt1((void*)(&v42_.v42), v5, "L_RewardItem00");

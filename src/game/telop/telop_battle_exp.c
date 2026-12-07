@@ -33,8 +33,12 @@ __int64 TelopBattleExp_Unknown47(__int64 a1);
 __int64
 TelopBattleExp_Destructor_alt1(__int64 a1) __asm__("TelopBattleExp_Destructor");
 __int64 TelopBattleExp_Unknown46(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __attribute__((swiftcall)) void game_80c770(PSEUDO_X8, _QWORD);
@@ -125,11 +129,13 @@ void TelopBattleExp_1745000_alt2(_QWORD* a1,
 __n128 TelopBattleExp_17453e0(__int64 a1, __int64 a2);
 _QWORD* GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_1587740_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_1587740");
+GameRoutine_1587740_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -191,11 +197,13 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 TelopBattleExp_1745000(__int64* a1, int a2);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_1587740_alt2(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1587740");
+GameRoutine_1587740_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 GameHr_14a10d0_alt1(_QWORD*, __int64, __int64,
                             __int64) __asm__("GameHr_14a10d0");
 __int64 GameRoutine_9b11a0_alt2(_QWORD*, unsigned __int64*,

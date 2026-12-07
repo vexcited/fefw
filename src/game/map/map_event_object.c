@@ -14,10 +14,13 @@ extern __int64 GameData_21cd150;
 extern __int64 GameData_22400f8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 MapEventObject_c8c9c0(__int64 a1);
 unsigned __int64 MapEventObject_c8c9e0(unsigned __int64 result);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* GameVariable_826e40(__int64, unsigned int, unsigned __int64*, int, int,
                             int, int, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -51,8 +54,8 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 GameRoutine_12274e0_alt1(__int64 result,
                                  unsigned __int64*) __asm__("GameHr_12274e0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 GameRoutine_1a09ce0_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
@@ -140,7 +143,8 @@ void MapEventObject_c8c4c0(__int64 a1, __int64* a2)
       SpineModel_64dde0(v3, v10, v11);
     }
     else if ((v4 & 1) != 0) {
-      GameRoutine_64df20(v3, a2[2], a2[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v3, a2[2], a2[1]);
     }
     else {
       v5 = *a2;

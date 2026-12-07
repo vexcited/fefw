@@ -80,7 +80,9 @@ bool GameHr_995200(__int64);
 bool game_8ae640(__int64*, __int64, char);
 bool game_gmap_SpotMgr_CalcExcludedDisposSpot(__int64 (***)());
 bool game_gmap_Spot_CanPopTroop(__int64, char);
-char** GameRoutine_888970(char** result, __int64, __int64, unsigned __int64);
+char**
+_ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    char** result, __int64, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_1adf7b0;
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -142,11 +144,12 @@ extern unsigned int GameData_1bdb634[7];
 float LayoutAccessor_15637c0(_QWORD, _QWORD, _QWORD);
 unsigned int* TroopMgr_134c680();
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
-void GameRoutine_152dd00(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj53EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 void LayoutAccessor_155e830(__int64*, char);
 void LayoutAccessor_1567000(__int64, char);
 void __attribute__((noreturn)) GameRoutine_14bec90();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_8875e0();
 void game_19a0e60(__int64);
 void snd_Fade_Fade_10c830(__int64, float);
@@ -180,7 +183,8 @@ extern __int64 (*GameData_2075dc8[])();
 extern __int64* GameData_2130e70;
 extern __int64 GameData_21f1658;
 long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64* Manager_bc6460_alt2(_QWORD*, __int64, char) __asm__("Manager_bc6460");
 unsigned __int128 Manager_bc6460_alt2_pair(_QWORD*, __int64,
@@ -216,8 +220,8 @@ float LayoutAccessor_15638b0_alt1(__int64*, const char*,
                                   char) __asm__("LayoutAccessor_15638b0");
 unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
                                           __int64*) __asm__("GameHr_1130770");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gmap_1656640(__int64 result, float a2);
 _QWORD* Situation_767300_alt1(__int64*, _QWORD*) __asm__("Situation_767300");
 _QWORD* game_8af240_alt1(_QWORD* result, __int64**) __asm__("game_8af240");
@@ -549,7 +553,7 @@ void game_gmap_152c5a0(__int64 a1)
             if (v56 != 0) {
               if (v56 >> 61 != 0) {
               LABEL_110:
-                GameRoutine_60a210();
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v();
               }
               v57 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v56, 16, 0);
@@ -857,7 +861,7 @@ void game_gmap_152cc00(__int64 a1)
           }
           if (v22 != 0) {
             if (v22 >> 61 != 0) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v23 = fw_memory_HeapManager_Allocate(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v22, 16, 0);
@@ -1318,7 +1322,8 @@ LABEL_22:
       if (primeEm < v8) {
       LABEL_34:
         v25 = result;
-        GameRoutine_152dd00((__int64*)a1, primeEm);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj53EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, primeEm);
         result = v25;
       }
     }
@@ -1512,7 +1517,8 @@ LABEL_23:
       if (primeEm < v8) {
       LABEL_35:
         v25 = result;
-        GameRoutine_152dd00((__int64*)a1, primeEm);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj53EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, primeEm);
         result = v25;
       }
     }

@@ -7,7 +7,9 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 ProcMainQuestSeq_Unknown18(__int64 result);
-_QWORD* GameRoutine_658c00(_QWORD* result);
+_QWORD*
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD* result);
 __int64 game_ProcInst_Unregister(__int64 result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_208b2f0[])();
@@ -17,7 +19,9 @@ extern __int64 (*game_menu_anonymous_ProcNextSeq_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcMainQuestSeq_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcMainQuestSeq_DeletingDestructor");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcMainQuestSeq_DeletingDestructor(__int64 a1);

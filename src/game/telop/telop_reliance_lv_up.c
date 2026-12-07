@@ -62,7 +62,8 @@ __int64 EmbeddedImage_1889fc0(__int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
-__int64 GameRoutine_137ec40(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj57EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 GameHr_1735a70(__int64*, __int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 _ZN4game12Unknown8c9b80Ev(__int64);
@@ -597,7 +598,9 @@ LABEL_19:
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
                 }
               }
-              v52 = GameRoutine_137ec40((__int64)&v74_.v74),
+              v52 =
+                  _ZNSt3__110shared_ptrIN4game11UnrecoveredILj57EEEED2B8nn210108Ev(
+                      (__int64)&v74_.v74),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
               _ZN4game12Unknown8c9b80Ev(v52),

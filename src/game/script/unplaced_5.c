@@ -4,7 +4,7 @@
 
 _QWORD* CmdbtlPartyNatives_e9a800(_QWORD*, __int64);
 __int64* GameHr_eabe20(__int64* result, __int64, __int64, unsigned __int64);
-__int64 GameRoutine_25ec90(_QWORD, _QWORD);
+__int64 _ZN2as9allocatorIcE10deallocateEPcm(_QWORD, _QWORD);
 __int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
 __int64 GameHr_d85900(_QWORD);
 __int64 GameHr_d859a0(_QWORD);
@@ -391,7 +391,8 @@ LABEL_9:
   (*(void (**)(__int64))(*(_QWORD*)f_.v20_.v21 + v13))((__int64)f_.v20_.v21);
 LABEL_17:
   if ((f_.v17_.v17 & 1) != 0) {
-    GameRoutine_25ec90(f_.v17_.v19, f_.v17_.v17 & 0xFFFFFFFFFFFFFFFELL);
+    _ZN2as9allocatorIcE10deallocateEPcm(f_.v17_.v19,
+                                        f_.v17_.v17 & 0xFFFFFFFFFFFFFFFELL);
   }
   if (f_.v22_.v22 != 0) {
     result = *(unsigned int*)(f_.v22_.v22 + 8);

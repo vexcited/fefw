@@ -54,7 +54,8 @@ extern __int128 GameData_1a83800;
 extern __int64* GameData_212ebd0[3];
 extern __int64 GameData_212dc68;
 extern __int64 GameData_21f3cc0;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 PopupController_d7c000(__int64 result);
 __int64 PopupController_d7d880(_QWORD* a1, __int64 a2);
 __int64
@@ -89,7 +90,9 @@ extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void __attribute__((noreturn)) GameHr_8123d0();
 float32x4_t* game_hub_PopupController_TryScreenRaycast(float32x4_t* result);
 __int64 PopupController_d7cc30(float32x4_t* a1);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_db1400(PSEUDO_X8, __int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_d9cfa0(__int64, __int64, __int64, __int64, unsigned int);
@@ -106,7 +109,7 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212dbb8[9];
 extern __int64 GameData_22127a8;
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_919020();
 void __cxa_guard_release(__int64);
 __int64 PopupController_d7c300(float32x4_t* a1);
@@ -3068,7 +3071,7 @@ __int64 PopupController_d7d880(_QWORD* a1, __int64 a2)
         return result;
       }
     LABEL_21:
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
   }
   return result;
@@ -3326,7 +3329,7 @@ void PopupController_d7e220(__int64 a1)
             v30 = 0x7FFFFFFFFFFFFFFLL;
           }
           if (v30 >> 59 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v64 = 32 * v30;
           v31 = fw_memory_HeapManager_Allocate_alt1(*v6, 32 * v30, 16, 0);
@@ -3508,7 +3511,8 @@ void PopupController_d7e220(__int64 a1)
     goto LABEL_95;
   }
   if ((v72_.v72 & 1) != 0) {
-    GameRoutine_64df20(v58, (__int64)v72_.v74, v72_.v73);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v58, (__int64)v72_.v74, v72_.v73);
     if ((v72_.v72 & 1) != 0) {
       goto LABEL_96;
     }

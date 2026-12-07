@@ -39,7 +39,8 @@ extern __int64* GameData_212cfd8[7];
 extern __int64* game_g_empty_item_ptr;
 extern __int64 GameData_212d290;
 extern __int64 GameData_21ca310;
-void __attribute__((noreturn)) GameRoutine_60a310(void);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 __int64 AI_11eb060(__int64 a1);
 _QWORD* Mind_743dc0_alt1(_QWORD* result) __asm__("Mind_743dc0");
 __int64 AIThink_11ef3e0_alt1(__int64, __int64, char) __asm__("AIThink_11ef3e0");
@@ -61,8 +62,8 @@ __int64 IDeploy_748f80_alt1(__int64, __int64, unsigned int, unsigned int, int,
 __int64 IRoute_750a00_alt1(__int64, int, int) __asm__("IRoute_750a00");
 __int64 Mind_743fc0_alt1(__int64, char*) __asm__("Mind_743fc0");
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 AI_Destructor(__int64 result)
 {

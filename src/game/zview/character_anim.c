@@ -14,7 +14,8 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212ed90;
 extern int* GameData_212ed88;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_d1d6c0(void);
 void __attribute__((noreturn)) GameRoutine_d1d6e0(void);
 __int64* CharacterAnim_d1d300(__int64* result, __int64* a2);
@@ -280,7 +281,7 @@ __int64* CharacterAnim_d1d300(__int64* result, __int64* a2)
     }
     if (v12 != 0) {
       if (v12 > 0x1555555555555555LL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v13 = a2;
       v14 = fw_memory_HeapManager_Allocate(
@@ -366,7 +367,7 @@ _QWORD* CharacterAnim_d1d480(__int64** a1, _QWORD* a2, _QWORD* a3)
   }
   if (v10 != 0) {
     if (v10 > 0x333333333333333LL) {
-      GameRoutine_60a210(a1);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
     }
     v11 = a3;
     v12 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

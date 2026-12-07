@@ -73,16 +73,19 @@ __int64
 BattleInfoWindow_1835440_alt1(__int64 a1, __int64 a2, int a3, int a4,
                               unsigned int a5,
                               __int64 a6) __asm__("BattleInfoWindow_1835440");
-__attribute__((swiftcall)) void GameRoutine_1573280(PSEUDO_X8, _QWORD, _QWORD,
-                                                    long double);
-__attribute__((swiftcall)) void GameRoutine_17c77c0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, _QWORD, _QWORD, long double);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control15BattleInfoEquipEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_80c7f0(PSEUDO_X8, _QWORD);
 __int64 AsyncLoadThumbImage_18b53c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BattleInfo_797b50(_QWORD);
 __int64 CombatHudWindow_1832b70(_QWORD, _QWORD, _QWORD);
 __int64 FloatingHelp_18af120(_QWORD, _QWORD);
 __int64 GameHr_1014aa0(_QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 game_map_BattleInfoWindowBase_SetSkillIcons(_QWORD*, unsigned __int8);
 __int64 GameHr_1836b00(_QWORD, _QWORD);
 __int64 ui_1836ca0(_QWORD*, unsigned __int8);
@@ -122,11 +125,14 @@ void BattleInfoWindow_183f160_alt1(__int64 a1) __asm__(
 __int64 BattleInfoWindow_Unknown4(__int64 a1);
 _QWORD* GameRoutine_1014aa0_alt1(__int64) __asm__("GameHr_1014aa0");
 __attribute__((swiftcall)) void
-GameRoutine_1573280_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1573280");
-__attribute__((swiftcall)) void
-GameRoutine_17c77c0_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_17c77c0");
+GameRoutine_1573280_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt"
+    "3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void GameRoutine_17c77c0_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "15BattleInfoEquipEEENSt3__18weak_ptrIT_EERKNS6_17basic_"
+                      "string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void
@@ -138,7 +144,9 @@ __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 CombatHudWindow_1832b70_alt1(__int64, unsigned int,
                                      char) __asm__("CombatHudWindow_1832b70");
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 GameRoutine_1837780_alt1(__int64*, char) __asm__("ui_1837780");
 __int64 GameRoutine_1839880_alt1(__int64) __asm__("GameHr_1839880");
 __int64 GameRoutine_1839980_alt1(__int64, char) __asm__("ui_1839980");
@@ -194,10 +202,12 @@ __int64 BattleInfoWindow_18352d0(__int64 a1, __int64* a2, unsigned int a3,
 __int64 BattleInfoWindow_1835440(__int64 a1, const char* a2, int a3, int a4,
                                  char a5, _BYTE* a6);
 __int64 BattleInfoWindow_183f160(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_15725c0(PSEUDO_X8, __int64*,
-                                                    __int64*);
-__attribute__((swiftcall)) void GameRoutine_182ba50(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8UnitNameEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, __int64*);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64, __int64);
 __int64 BattleSide_7a2950(_QWORD*);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 game_156c910(__int64 result, const char*, int, ...);
@@ -231,9 +241,11 @@ void BattleInfoWindow_18337f0(__int64 a1, char a2, int a3, int a4, char a5);
 __int64 BattleInfoWindow_1833920(__int64* a1, unsigned __int8 a2);
 __int64 BattleInfoWindow_1833e80(__int64* a1, unsigned __int8 a2);
 __int64 (***BattleInfoWindow_183faa0(__int64* a1, unsigned int a2))(_QWORD);
-__attribute__((swiftcall)) void
-GameRoutine_17c77c0_alt2(PSEUDO_X8, __int64*,
-                         const char**) __asm__("GameRoutine_17c77c0");
+__attribute__((swiftcall)) void GameRoutine_17c77c0_alt2(
+    PSEUDO_X8, __int64*,
+    const char**) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7con"
+                          "trol15BattleInfoEquipEEENSt3__18weak_ptrIT_EERKNS6_"
+                          "17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64
 AsyncLoadThumbImage_18b53c0_alt1(__int64, unsigned __int16*, __int64,
                                  char) __asm__("AsyncLoadThumbImage_18b53c0");
@@ -243,10 +255,12 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 __int64 BattleInfoWindow_1834c80(__int64* a1, const char* a2, __int64 a3);
 __int64 BattleInfoWindow_1834e50(__int64 a1, const char* a2,
                                  unsigned __int16* a3);
-__attribute__((swiftcall)) void GameRoutine_15883c0(PSEUDO_X8, __int64*,
-                                                    const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13InfoItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __int64 GameHr_18b3670(__int64*, _DWORD*, __int64, char);
-__int64 GameRoutine_183a380(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj107EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_gameui_control_18b5650(__int64);
 char* LayoutAccessor_1562060_alt2(char* result, __int64, const char*) __asm__(
@@ -355,7 +369,8 @@ void BattleInfoWindow_18331d0(__int64* a1, unsigned __int8 a2)
   }
   v18[0] = (__int64)v10;
   v18[1] = 13;
-  GameRoutine_15725c0((void*)(&v19_.v19), a1 + 3, v18);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8UnitNameEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v19_.v19), a1 + 3, v18);
   if (v19_.v20 != 0) {
     v11 = std___1___shared_weak_count_lock_alt1(v19_.v20);
     v12 = v19_.v19;
@@ -446,9 +461,10 @@ __int64 BattleInfoWindow_1833350(_QWORD* a1, unsigned __int8 a2)
       v9 = a1[3];
       v10 = result;
       if (v9 != 0) {
-        result =
-            X8CALL_X0(__int64, GameRoutine_182ba50((void*)((__int64*)&v13_.v13),
-                                                   v9, (__int64)&v15_.v15));
+        result = X8CALL_X0(
+            __int64,
+            _ZN2ui6Layout10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                (void*)((__int64*)&v13_.v13), v9, (__int64)&v15_.v15));
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1719,7 +1735,8 @@ void BattleInfoWindow_1833f20(__int64* a1, int a2)
                                           (__int64)"T_CommandInfo_Title", v69);
               v121_.v121 = "L_CommandInfo_Skill";
               v121_.v122 = ((_BYTE*)0x10LL + 3);
-              GameRoutine_15883c0((void*)(&v107_.v107), a1 + 3, &v121_.v121);
+              _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13InfoItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)(&v107_.v107), a1 + 3, &v121_.v121);
               v111_.v111 = nullptr;
               v111_.v112 = nullptr;
               if (v107_.v108 == nullptr) {
@@ -1760,7 +1777,8 @@ void BattleInfoWindow_1833f20(__int64* a1, int a2)
                                           (__int64)"T_CommandInfo_Title", v84);
               v121_.v121 = "L_CommandInfo_Skill";
               v121_.v122 = ((_BYTE*)0x10LL + 3);
-              GameRoutine_15883c0((void*)(&v107_.v107), a1 + 3, &v121_.v121);
+              _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13InfoItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)(&v107_.v107), a1 + 3, &v121_.v121);
               v111_.v111 = nullptr;
               v111_.v112 = nullptr;
               if (v107_.v108 == nullptr) {
@@ -1792,7 +1810,8 @@ void BattleInfoWindow_1833f20(__int64* a1, int a2)
             LODWORD(v107_.v107) = v92;
             GameHr_18b3670(v70, &v107_.v107, 0, 1);
           LABEL_181:
-            GameRoutine_183a380((__int64)&v111_.v111);
+            _ZNSt3__110shared_ptrIN4game11UnrecoveredILj107EEEED2B8nn210108Ev(
+                (__int64)&v111_.v111);
             *(_WORD*)((char*)a1 + 193) = 257;
             goto LABEL_182;
           }

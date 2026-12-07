@@ -41,7 +41,9 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64* HandlePtr_cb3600(__int64* result, __int64 a2, __int64 a3,
                           unsigned __int64 a4);
 void HandlePtr_Unknown25(__int64* a1, __int64 a2, _QWORD* a3);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* VariableAssign_62dbb0(_QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* VariableAssign_62da90(__int64*, __int64, unsigned __int64);
@@ -250,7 +252,8 @@ __int64* HandlePtr_cb3290(__int64* result, __int64* a2, __int64* a3)
       return SpineModel_64dde0(a2, v12, v15);
     }
     else if ((v6 & 1) != 0) {
-      return GameRoutine_64df20(a2, a3[2], a3[1]);
+      return _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          a2, a3[2], a3[1]);
     }
     else {
       v7 = *a3;

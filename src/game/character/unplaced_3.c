@@ -44,12 +44,14 @@ int strcmp(const char*, const char*);
 unsigned __int64 strlen(const char*);
 void GameHr_10d93e0(_QWORD*, int);
 void game_111d7a0(__int64, int);
-void GameRoutine_7d6200(__int64*, _DWORD*);
-void GameRoutine_98f140(__int64*, _QWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _DWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
 void SkeletalBlendCallback_ce3be0(_QWORD*, const char**, __int64, unsigned int,
                                   int, float);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __attribute__((noreturn)) String_60a250(const char*);
 void __cxa_guard_release(__int64);
@@ -437,7 +439,8 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
             *(_QWORD*)fw_memory_g_heap_manager_ptr + v28, v23);
       }
     }
-    GameRoutine_98f140((__int64*)(v2 + 504), v71);
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        (__int64*)(v2 + 504), v71);
     if ((*(_BYTE*)(v20 + 16) & 1) == 0) {
     LABEL_32:
       *(_BYTE*)(v20 + 16) = 1;
@@ -567,7 +570,7 @@ __int64 game_character_10b3240(__int64 result, _QWORD* a2)
         goto LABEL_66;
       }
     LABEL_94:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_93:
     GameRoutine_98f290();
@@ -981,7 +984,8 @@ void game_character_10b4f00(__int64 a1, __int64 a2, __int64 a3)
                         } while (v56 != 0 && (_DWORD)v20 != v56);
                         if (v56 != 0) {
                           LANES128(v64[0]).n128_u32[0] = i;
-                          GameRoutine_7d6200((__int64*)(a1 + 32), v64);
+                          _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+                              (__int64*)(a1 + 32), v64);
                           v54 = *(unsigned __int16*)(v63 + 56);
                         }
                       }

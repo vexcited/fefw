@@ -24,7 +24,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212c780;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
 __int64 SpotAttachmentExplore_Unknown30(__int64 a1);
 __int64 SpotAttachmentExplore_Unknown40_alt1(_QWORD* a1) __asm__(
@@ -77,8 +78,8 @@ __int64 game_gmap_SpotAttachmentFort_GetData_alt1() __asm__(
     "game_gmap_SpotAttachmentFort_GetData");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 int atoi_alt1(const char*) __asm__("atoi");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

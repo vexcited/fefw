@@ -114,7 +114,9 @@ __int64 game_anonymous_ConvergeImpl_TryRunConverge_closure3_Invoke(__int64 a1,
 _QWORD* game_anonymous_ConvergeImpl_TryRunConverge_closure4_Clone(__int64 a1);
 __int64 game_anonymous_ConvergeImpl_TryRunConverge_closure4_Invoke(__int64 a1,
                                                                    __int64* a2);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* GameConverge_8f2280(__int64*, __int64*);
 __int64* GameHr_6b7aa0(__int64* result, __int64*, __int64*, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -182,7 +184,7 @@ __int64 (**game_ConvergeConst_Part3ItemAdjuster_CheckBeforeCommit(
     __int64, unsigned int))();
 __int64 GameConverge_8ea270(__int64, unsigned int, __int64);
 __int64 GameHr_8f31e0(_QWORD*, unsigned __int64*);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 LegionPool_936cf0(__int64 result, __int64);
 __int64 RidePool_93c2e0(__int64 result, __int64);
 __int64 UnitHeroes_6d2b90(__int64, unsigned __int8*);
@@ -196,7 +198,8 @@ extern __int64 GameData_212cf88[4];
 extern __int64 GameData_21ca060;
 unsigned __int64 strlen(const char*);
 void GameRoutine_1050140_alt1(__int64*, __int64*) __asm__("GameHr_1050140");
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void GameHr_7a8220(__int64*, _QWORD*);
 void __attribute__((noreturn)) String_60a1d0();
 void game_ConvergeConst_Part3ItemAdjuster_CheckAndAdjustAfterCommit(
@@ -512,7 +515,8 @@ LABEL_5:
             SpineModel_64dde0(v12, (__int64)v11, 0x1Cu);
           }
           else {
-            GameRoutine_64df20(v12, (__int64)v11, 0x1Cu);
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                v12, (__int64)v11, 0x1Cu);
           }
           GameRoutine_6b7aa0_alt1((__int64)(v12 + 3), v154_.v157, v154_.v158,
                                   0xAAAAAAAAAAAAAAABLL *
@@ -1237,7 +1241,7 @@ void game_anonymous_ConvergeImpl_SetupConvergeResult_closure_Invoke(
           v73_.v80 = nullptr;
           v73_.v75 = (char*)&v73_.v76;
           v73_.v76 = nullptr;
-          GameRoutine_930b90((__int64)&v73_.v73, v9 + 1880);
+          _ZN4game4Unit9VariablesaSERKS1_((__int64)&v73_.v73, v9 + 1880);
           v12 = *(unsigned __int8*)(v9 + 1880);
           BYTE3(v73_.v73) = 0;
           if ((v12 == 0 ||
@@ -1266,7 +1270,8 @@ void game_anonymous_ConvergeImpl_SetupConvergeResult_closure_Invoke(
           else {
             LOWORD(v73_.v78) = 0;
           }
-          GameRoutine_6e3b50((__int64)&v73_.v75, v73_.v76);
+          _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+              (__int64)&v73_.v75, v73_.v76);
           v73_.v76 = nullptr;
           v73_.v77 = nullptr;
           v73_.v75 = (char*)&v73_.v76;
@@ -1284,7 +1289,8 @@ void game_anonymous_ConvergeImpl_SetupConvergeResult_closure_Invoke(
           else {
             v14 = nullptr;
           }
-          GameRoutine_6e3b50((__int64)&v73_.v75, v14);
+          _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+              (__int64)&v73_.v75, v14);
         }
         v16 = *(unsigned __int8*)(v9 + 1944);
         if (*(_BYTE*)(v9 + 1944) != 0) {

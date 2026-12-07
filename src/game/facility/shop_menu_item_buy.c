@@ -7,10 +7,12 @@ __int64 game_facility_1866c80(__int64);
 __int64 GameRoutine_18674a0(__int64*, __int64, __int64);
 __int64 GameRoutine_1867b40(__int64, __int64);
 __int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
 __int64 TransporterConst_89ca00(_QWORD);
 __int64 GameHr_8a1dc0(_QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_9d1500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -32,7 +34,8 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e030[4];
 extern __int64* game_g_empty_item_ptr;
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ShopMenuItem_Buy_Unknown17(_QWORD* a1);
 __int64 ShopMenuItem_Buy_Unknown55(__int64 a1);
 bool ShopMenuItem_Buy_1868b60(__int64 a1);
@@ -91,8 +94,13 @@ __int64 ShopMenuItem_Buy_Unknown2(__int64 a1);
 __int64 ShopMenuItem_Buy_Unknown77(__int64* a1, __int64 a2, __int64 a3);
 _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_facility_ShopMenuItem_Buy_OnOpenDialog_lambda0_Invoke(__int64 a1,
@@ -102,8 +110,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 void ShopMenuItem_Trade_1867b40(__int64, __int64);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void ShopMenuItem_Buy_Unknown78(__int64 a1, __int64* a2);
 __attribute__((swiftcall)) void game_UnitUtil_UniqueMap_Commit_89abc0_alt1(
     PSEUDO_X8, __int64, unsigned __int16*,

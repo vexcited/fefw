@@ -2,30 +2,40 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6e36c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_(
+        _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 RidePool_93c4f0(_QWORD, _QWORD, _QWORD);
 __int64 UnitVariables_930e20(_QWORD);
 extern __int64 GameData_21f42d0;
 __int64 game_CarryMap_RideMap_Restore_closure_Invoke_alt1(
     __int64 result,
     int* a2) __asm__("game_CarryMap_RideMap_Restore_closure_Invoke");
-_QWORD* GameRoutine_6e36c0_alt1(_QWORD* result, _QWORD*,
-                                _QWORD*) __asm__("GameRoutine_6e36c0");
+_QWORD* GameRoutine_6e36c0_alt1(_QWORD* result, _QWORD*, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__"
+    "tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_");
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
-__int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
+__int64
+_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64 result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 extern __int64 GameData_212cf88[4];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __int64 game_CarryMap_RideMap_Store_closure_Invoke(__int64 result, int* a2);
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 RidePool_93c4f0_alt1(__int64 result, unsigned int,
                              unsigned __int8*) __asm__("RidePool_93c4f0");
-void GameRoutine_6e36c0_alt2(__int64, _QWORD*,
-                             _QWORD*) __asm__("GameRoutine_6e36c0");
+void GameRoutine_6e36c0_alt2(__int64, _QWORD*, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__"
+    "tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_");
 void UnitVariables_930e20_alt1(__int64) __asm__("UnitVariables_930e20");
 void game_CarryMap_RideMap_Restore_closure_Invoke(__int64 a1, int* a2);
 
@@ -141,7 +151,8 @@ __int64 game_CarryMap_RideMap_Store_closure_Invoke(__int64 result, int* a2)
             v12 = v10[1];
             if (v12 == v3) {
               if (*((_DWORD*)v10 + 4) == v3) {
-                return GameRoutine_6e3b50((__int64)&v66_.v66, v66_.v67[0]);
+                return _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+                    (__int64)&v66_.v66, v66_.v67[0]);
               }
             }
             else if ((v12 & v8) != v2) {
@@ -157,7 +168,8 @@ __int64 game_CarryMap_RideMap_Store_closure_Invoke(__int64 result, int* a2)
           v11 = v10[1];
           if (v11 == v3) {
             if (*((_DWORD*)v10 + 4) == v3) {
-              return GameRoutine_6e3b50((__int64)&v66_.v66, v66_.v67[0]);
+              return _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+                  (__int64)&v66_.v66, v66_.v67[0]);
             }
           }
           else {
@@ -360,7 +372,7 @@ LABEL_26:
     }
   }
   if (primeEm >> 61 != 0) {
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v41 = fw_memory_HeapManager_Allocate(*v13, 8 * primeEm, 16, 0);
   v42 = *(_QWORD*)v6;
@@ -497,7 +509,8 @@ LABEL_121:
     }
   }
   ++*((_QWORD*)v6 + 3);
-  return GameRoutine_6e3b50((__int64)&v66_.v66, v66_.v67[0]);
+  return _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v66_.v66, v66_.v67[0]);
 }
 
 void game_CarryMap_RideMap_Restore_closure_Invoke(__int64 a1, int* a2)

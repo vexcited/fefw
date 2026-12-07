@@ -23,8 +23,10 @@ extern __int64 GameData_21c9b70;
 extern __int64 GameData_21c9bd0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_68c910(__int64, _QWORD*);
-void GameRoutine_696f40(__int64, unsigned int, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void _ZN4game8DataFileINS_11TerrainDataES1_E12AddShortHashEjPS1_(__int64,
+                                                                 unsigned int,
+                                                                 __int64);
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_693e60();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void TerrainFile_Unknown4(_QWORD* a1);
@@ -210,11 +212,13 @@ void TerrainFile_Unknown4(_QWORD* a1)
     v14 = *v12;
     v15 = **v12;
     if (v15 != 0) {
-      GameRoutine_696f40((__int64)(a1 + 1), v15, (__int64)*v12);
+      _ZN4game8DataFileINS_11TerrainDataES1_E12AddShortHashEjPS1_(
+          (__int64)(a1 + 1), v15, (__int64)*v12);
     }
     v16 = Resources_66bfc0((unsigned __int64*)v14);
     if (v16 != 0) {
-      GameRoutine_696f40((__int64)(a1 + 1), v16, (__int64)v14);
+      _ZN4game8DataFileINS_11TerrainDataES1_E12AddShortHashEjPS1_(
+          (__int64)(a1 + 1), v16, (__int64)v14);
     }
     ++v12;
   }
@@ -462,7 +466,7 @@ LABEL_99:
             }
             if (v64 >> 60 != 0) {
             LABEL_230:
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v65 = fw_memory_HeapManager_Allocate(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v64, 16, 0);

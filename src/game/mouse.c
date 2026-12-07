@@ -8,7 +8,8 @@ __int64* game_8224a0(unsigned __int8);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 extern __int64 (*GameData_204c5b8[])();
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 (***game_Mouse_OnChangeMenuSenseConfig())();
 
 __int64 (***game_Mouse_OnChangeMenuSenseConfig())()
@@ -58,7 +59,7 @@ __int64 (***game_Mouse_OnChangeMenuSenseConfig())()
       if ((unsigned int)(v6 - 2) < 9 || (unsigned int)(v6 - 23) <= 1) {
         v12 = v6;
         if (v9_.v11 == nullptr) {
-          GameRoutine_60a310(),
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
               v1 = COERCE_AS(__typeof__(v1),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }

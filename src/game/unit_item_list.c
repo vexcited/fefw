@@ -11,8 +11,9 @@ extern _UNKNOWN GameData_1b47d74;
 extern _UNKNOWN* GameData_212c8a8;
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 UnitItemList_713600(unsigned __int16* a1, __int64 a2);
 __int64 UnitItemList_713a00(_QWORD* a1, __int64* a2);
 __int64 game_UnitItemList_GetBloodSkill_lambda0_Invoke(__int64 result,
@@ -733,7 +734,8 @@ __int64 game_UnitItemList_EachItem_lambda0_Invoke_713e30(__int64 result,
                           72LL) == *(unsigned __int8*)(result + 8)) {
     v4 = *(_QWORD*)(*(_QWORD*)(result + 16) + 32LL);
     if (v4 == 0) {
-      GameRoutine_60a310((unsigned __int8)v4, a2, a3, a4);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v4, a2,
+                                                       a3, a4);
     }
     return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 48LL))(
         v4, (__int64)a2);
@@ -751,7 +753,8 @@ __int64 game_UnitItemList_EachItem_lambda0_Invoke_713f80(__int64 result,
       *(_QWORD*)(result + 8)) {
     v4 = *(_QWORD*)(*(_QWORD*)(result + 16) + 32LL);
     if (v4 == 0) {
-      GameRoutine_60a310((unsigned __int8)v4, a2, a3, a4);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v4, a2,
+                                                       a3, a4);
     }
     return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 48LL))(
         v4, (__int64)a2);
@@ -768,7 +771,8 @@ __int64 game_UnitItemList_EachAccouted_lambda0_Invoke(__int64 result,
   if ((*(_BYTE*)(a2 + 3) & 1) != 0) {
     v4 = *(_QWORD*)(*(_QWORD*)(result + 8) + 32LL);
     if (v4 == 0) {
-      GameRoutine_60a310((unsigned __int8)v4, a2, a3, a4);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v4, a2,
+                                                       a3, a4);
     }
     return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 48LL))(v4, a2);
   }

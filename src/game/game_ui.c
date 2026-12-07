@@ -41,7 +41,9 @@ __int64 GameHr_17b7d20(_QWORD);
 __int64 GameRoutine_18a2660(void);
 __int64 GameRoutine_19aeaf0(void);
 __int64 GameRoutine_19ef080(_QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 HeaderFooter_15651c0(_QWORD);
 __int64 LayoutAccessor_155e140(__int64*);
 __int64 LayoutArchive_13669e0(_QWORD);

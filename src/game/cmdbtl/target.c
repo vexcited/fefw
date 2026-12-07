@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdBtlParty_e773c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e5900(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 game_cmdbtl_e76590(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_cmdbtl_e766a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_cmdbtl_e76770(_QWORD, _QWORD, _QWORD);
@@ -18,7 +20,8 @@ extern __int64 (*game_cmdbtl_Target_vtable[])();
 extern __int64 GameData_2203490;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ea58;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __n128 Target_Destructor_alt1(_QWORD* a1) __asm__("Target_Destructor");
 __n128
 Target_DeletingDestructor_alt1(_QWORD* a1) __asm__("Target_DeletingDestructor");
@@ -29,8 +32,8 @@ __int64 Target_f477e0(__int64 a1, __int64 a2, __int64* a3);
 __int64 game_cmdbtl_Target_CalcLink_lambda0_Invoke(_QWORD* a1, __int64* a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Target_Destructor(_QWORD* a1);
@@ -862,7 +865,9 @@ __int64 game_cmdbtl_Target_CalcLink_lambda0_Invoke(_QWORD* a1, __int64* a2)
       } while (v28 != v29);
     }
     v32 = v30;
-    result = GameRoutine_6e5900(v8 + 40, &v32);
+    result =
+        _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+            v8 + 40, &v32);
   }
 LABEL_39:
   if (v2 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),

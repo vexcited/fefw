@@ -38,7 +38,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212ea88;
 extern int* GameData_212ea98;
 extern int* GameData_212ed88;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameHr_65c760(void);
 void __attribute__((noreturn)) String_60a230(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
@@ -77,8 +78,8 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 unsigned __int8*
 GameRoutine_a539c0_alt1(unsigned __int8* result, __int64,
                         unsigned __int64) __asm__("GameHr_a539c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void __attribute__((noreturn))

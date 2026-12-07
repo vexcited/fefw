@@ -5,8 +5,12 @@
 __int64 ui_1567590(_QWORD, _QWORD);
 __int64 game_gmap_172a580(_QWORD, _QWORD);
 __int64 GameHr_17317a0(void);
-__int64 GameRoutine_6e5900(_QWORD, _QWORD);
-__int64 GameRoutine_7d6200(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_9725a0(_QWORD);
 __int64 GmapCorpsMenu_172a860(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -22,7 +26,8 @@ extern __int64 GameData_20b33d8;
 extern __int64 GameData_21c96e8;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 GmapCorpsMenu_Unknown38(__int64 a1);
 __int64 GmapCorpsMenu_Unknown41(__int64 result);
 unsigned __int128 GmapCorpsMenu_172a480(__int64 a1, char a2, __int64 a3);
@@ -119,11 +124,11 @@ extern __int64 GameData_20b5d20;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_game_setting_ptr;
 __int64 GameRoutine_1728e00(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2(_QWORD, _QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2(_QWORD, _QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_menu_PageTab_Update_alt1(int*) __asm__("game_menu_PageTab_Update");
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 (**game_gmap_GmapCorpsMenu_ExchangeImpl(__int64 a1, char a2, _QWORD* a3,
@@ -151,8 +156,8 @@ extern __int64* GameData_212d728[2];
 extern __int64 GameData_212d750;
 extern __int64 GameData_21316c8;
 extern __int64 GameData_2131860;
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1(_QWORD) __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1(_QWORD) __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_6706a0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(_QWORD);
 __int64 game_gmap_GmapCorpsMenu_Run_lambda0_Invoke(__int64 a1);
@@ -164,8 +169,12 @@ __int64 game_menu_BasicMenu_Unknown16de2e0_alt1(__int64 result, char) __asm__(
     "game_menu_BasicMenu_Unknown16de2e0");
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
-void GameRoutine_6e5900_alt1(__int64*, _DWORD*) __asm__("GameRoutine_6e5900");
-void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__("GameRoutine_7d6200");
+void GameRoutine_6e5900_alt1(__int64*, _DWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
+void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void game_gmap_GmapCorpsMenu_OnPreCreate_lambda0_Invoke(__int64 a1, __int64 a2);
 void game_gmap_GmapCorpsMenu_OnPreCreate_lambda1_Invoke(__int64 a1, __int64 a2);
 __int64 CorpsManager_9723f0_alt1(__int64) __asm__("CorpsManager_9723f0");
@@ -2641,7 +2650,7 @@ LABEL_87:
     if (v122 != 0) {
       if (v122 >> 62 != 0) {
       LABEL_209:
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v123 = fw_memory_HeapManager_Allocate(*v21, 4 * v122, 16, 0);
     }
@@ -3313,7 +3322,7 @@ LABEL_22:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v23 = result;
     v24 = fw_memory_HeapManager_Allocate(*v13, 8 * primeEm, 16, 0);

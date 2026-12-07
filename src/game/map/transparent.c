@@ -13,7 +13,8 @@ extern __int64 GameData_212d038[2];
 extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
 long double Unit_6c7fa0(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_d28710(_QWORD, long double);
 void Transparent_fe8fa0();
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -23,8 +24,8 @@ __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 float Unit_6c7fa0_alt1(__int64, __int64) __asm__("Unit_6c7fa0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_d28710_alt1() __asm__("GameRoutine_d28710");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

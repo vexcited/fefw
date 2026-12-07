@@ -50,11 +50,13 @@ extern __int64* GameData_212ce98[2];
 extern __int64* GameData_212cfb8[11];
 extern __int64* GameData_212cfd0[8];
 extern int GameData_21d9780;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD) __asm__("GameRoutine_60a310");
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) GameRoutine_6e5a20(_QWORD);
 __int64 IRoute_74f1a0(__int64 result, __int64 a2, __int64 a3, __int64 a4);
 __int64 IRoute_74f480(__int64 result, int a2, unsigned int a3);
@@ -72,9 +74,13 @@ __int64 game_map_IRoute_TryGetEncountPos_lambda0_Invoke(__int64 result, int* a2,
                                                         int* a3);
 __int64 game_map_IRoute_IsSightOut_lambda0_Invoke(__int64 result, _DWORD* a2,
                                                   _DWORD* a3);
-__int64 GameRoutine_74cd60(__int64*);
+__int64
+_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 __int64 IDeploy_7480e0(__int64, int, int, int*, __int64, __int64);
-char** GameRoutine_7fb7c0(char** result, __int64, __int64, unsigned __int64);
+char**
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+    char** result, __int64, __int64, unsigned __int64);
 __int64 IRoute_7502e0(__int64 a1, int a2, int a3, __int64 a4, __int64 a5,
                       __int64 a6);
 __int64 IRoute_74f280(__int64 result, int a2);
@@ -123,7 +129,7 @@ __int64 IRoute_74f1a0(__int64 result, __int64 a2, __int64 a3, __int64 a4)
         }
       }
     LABEL_8:
-      GameRoutine_60a310(v7, a2, a3, a4);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v7, a2, a3, a4);
     }
   }
   return result;
@@ -722,7 +728,7 @@ LABEL_26:
                     if (v75 != 0) {
                       if (v75 >> 62 != 0) {
                       LABEL_298:
-                        GameRoutine_60a210(result);
+                        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
                       }
                       v76 = fw_memory_HeapManager_Allocate(
                           *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v75, 16,
@@ -1478,9 +1484,9 @@ __int64 IRoute_7502e0(__int64 a1, int a2, int a3, __int64 a4, __int64 a5,
   f_.v79 = v43;
   f_.v80 = v42;
   if (&f_.v79 != (__int64*)v40) {
-    GameRoutine_7fb7c0(&f_.v82, *(_QWORD*)(v40 + 24), *(_QWORD*)(v40 + 32),
-                       (__int64)(*(_QWORD*)(v40 + 32) - *(_QWORD*)(v40 + 24)) >>
-                           2);
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+        &f_.v82, *(_QWORD*)(v40 + 24), *(_QWORD*)(v40 + 32),
+        (__int64)(*(_QWORD*)(v40 + 32) - *(_QWORD*)(v40 + 24)) >> 2);
   }
   v44 = v19[1344];
   v45 = v19[1343];
@@ -1494,7 +1500,8 @@ __int64 IRoute_7502e0(__int64 a1, int a2, int a3, __int64 a4, __int64 a5,
   LODWORD(f_.v79) = 34;
   v48 = v19[1347] + v19[1346];
   if (v47 == v48) {
-    GameRoutine_74cd60(v19 + 1342);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        v19 + 1342);
     v45 = v19[1343];
     v48 = v19[1347] + v19[1346];
   }
@@ -2704,7 +2711,7 @@ bool game_map_IRoute_IsSightOut(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4)
         v22 = v9;
         v23 = v7;
         if (v19_.v20 == nullptr) {
-          GameRoutine_60a310(0, a2, a3, a4);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3, a4);
         }
         (*(void (**)(_QWORD*, int*, int*))(*v19_.v20 + 48LL))(v19_.v20, &v23,
                                                               &v22);

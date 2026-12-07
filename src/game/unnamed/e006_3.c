@@ -27,7 +27,8 @@ __int64 GameHr_10f0fa0(_QWORD);
 __int64 GameRoutine_10f1120(__int64, char, __n128);
 __int64 GameHr_10f1a20(_QWORD, _QWORD);
 __n128 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 game_809ba0(__int64, float);
 void __attribute__((noreturn)) GameRoutine_d38e30(long double);
@@ -549,7 +550,7 @@ void GameHr_10d7320(__int64 a1, __n128 a2)
       v10 = *(_QWORD*)(v7 + 64);
       v22 = 0;
       if (v10 == 0) {
-        GameRoutine_60a310(0);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
       }
       (*(void (**)(__int64, int*))(*(_QWORD*)v10 + 48LL))(v10, &v22);
       if ((*(_DWORD*)v7 & 0x80000000) != 0) {

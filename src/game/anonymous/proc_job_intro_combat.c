@@ -52,7 +52,9 @@ GameRoutine_a0d980_alt1() __asm__("GameRoutine_a0d980");
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 ProcJobIntroCombat_a0ccc0(__int64 a1);
 __int64 ProcJobIntroCombat_a0d700(__int64 a1);
-_QWORD** GameRoutine_1469c40(_QWORD** result, __int64, _QWORD*);
+_QWORD**
+_ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+    _QWORD** result, __int64, _QWORD*);
 _QWORD* GameHr_1090da0(__int64);
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
 __int64 GameHr_10d6d40(__int64*, int*, int*);
@@ -1007,7 +1009,8 @@ LABEL_16:
         if (v84 != 0 &&
             (v85 = *(_QWORD**)(v84 + 8), LANES128(v160).n128_u64[0] = 0,
              *(_QWORD*)v116 = &v160,
-             GameRoutine_1469c40((_QWORD**)v116, (__int64)v116, v85),
+             _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+                 (_QWORD**)v116, (__int64)v116, v85),
              LANES128(v160).n128_u64[0] != 0)) {
           v87 = *(_QWORD*)((char*)((_UNKNOWN*)0x188LL) +
                            LANES128(v160).n128_u64[0]);
@@ -1033,7 +1036,8 @@ LABEL_16:
         if (v88 == 0 ||
             (v89 = *(_QWORD**)(v88 + 8), LANES128(v160).n128_u64[0] = 0,
              *(_QWORD*)v116 = &v160,
-             GameRoutine_1469c40((_QWORD**)v116, (__int64)v116, v89),
+             _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+                 (_QWORD**)v116, (__int64)v116, v89),
              LANES128(v160).n128_u64[0] == 0)) {
         LABEL_115:
           v91 = game_facility_142b1a0(3u, (__int64)v9);

@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_57f0(_QWORD, _QWORD);
-__int64 GameRoutine_bdff40(void);
+__int64
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEm(
+    void);
 __int64 timeline_Cursor_HasNext(_QWORD);
 __int64 timeline_Cursor_Next(_QWORD);
 __int64 timeline_IKey_Serialize(void);
@@ -27,8 +29,9 @@ bool timeline_Cursor_HasNext_alt1(_DWORD*) __asm__("timeline_Cursor_HasNext");
 double timeline_Value_ToDouble_alt1(__int64) __asm__("timeline_Value_ToDouble");
 unsigned __int64
 timeline_Value_ToInt_alt1(__int64) __asm__("timeline_Value_ToInt");
-void GameRoutine_bdff40_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_bdff40");
+void GameRoutine_bdff40_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE8__appendEm");
 void Signal_TrailHandR_Unknown5(__int64 a1, __int64 a2, __int64* a3);
 
 void Signal_TrailHandR_Unknown5(__int64 a1, __int64 a2, __int64* a3)

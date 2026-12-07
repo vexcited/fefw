@@ -5,7 +5,9 @@
 __int64 GameRoutine_1386f80(__int64);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 game_gameui_173e750(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18d0ec0(_QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj23EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+        _QWORD);
 __int64 MoviePlayer_18d1b90(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -50,7 +52,9 @@ __int64 TelopCutInMovie_Unknown32(__int64 result)
            : (v6 = v5),
        v6 == 0 || (*(_BYTE*)(v3 - 7) & 1) != 0 ||
            (*(_BYTE*)(v3 - 6) & 1) != 0 ||
-           (result = GameRoutine_18d0ec0(GameData_2265ea0 + 144)) != 0 &&
+           (result =
+                _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj23EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+                    GameData_2265ea0 + 144)) != 0 &&
                ((result = MoviePlayer_18d1b90(*(_QWORD*)(result + 40))) & 1) !=
                    0)) {
     v7 = *(unsigned __int8**)(v1 + 16);

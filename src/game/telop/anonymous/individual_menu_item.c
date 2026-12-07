@@ -15,8 +15,12 @@ __int64 IndividualMenuItem_Destructor_1756c80_alt1(__int64 a1) __asm__(
     "IndividualMenuItem_Destructor_1756c80");
 __int64 IndividualMenuItem_Unknown73_1758340(__int64 a1, __int64 a2);
 __int64 IndividualMenuItem_Unknown75(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_9d5180(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
@@ -43,13 +47,16 @@ __int64
 IndividualMenuItem_1758480_alt2(__int64 a1,
                                 int a2) __asm__("IndividualMenuItem_1758480");
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt1(PSEUDO_X8, __int64*,
-                         const char**) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt1(PSEUDO_X8, __int64*, const char**) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*,
-                        _QWORD*) __asm__("GameRoutine_9d5180");
-__attribute__((swiftcall)) void GameRoutine_fa73c0(PSEUDO_X8, __int64*,
-                                                   const char**);
+GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3_"
+    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __int64*
 LayoutAccessor_155fbe0_alt1(__int64*,
                             const char*) __asm__("LayoutAccessor_155fbe0");
@@ -98,8 +105,9 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 IndividualMenuItem_Unknown55(__int64 a1);
 void IndividualMenuItem_Unknown72(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 GameHr_174dbb0(__int64, int);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
@@ -625,7 +633,8 @@ LABEL_82:
 LABEL_105:
   v70[0] = "L_Class";
   v70[1] = (_BYTE*)((_UNKNOWN*)0x7LL);
-  GameRoutine_fa73c0((void*)(v71), v4, v70);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(v71), v4, v70);
   if (v71[1] == 0) {
     goto LABEL_114;
   }

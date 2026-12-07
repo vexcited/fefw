@@ -19,7 +19,8 @@ extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1bb7384[2];
 void AIDeploy_1274c80(_QWORD*, __int64, int, unsigned int*);
-void GameRoutine_74cd60(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_ai_think_129bb80(__int64 a1, __int64 a2);
 
@@ -448,7 +449,8 @@ void game_ai_think_129bb80(__int64 a1, __int64 a2)
         }
         v30 = v26[1347] + v26[1346];
         if (v29 == v30) {
-          GameRoutine_74cd60(v26 + 1342);
+          _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+              v26 + 1342);
           v28 = v26[1343];
           v30 = v26[1347] + v26[1346];
         }
@@ -465,7 +467,8 @@ void game_ai_think_129bb80(__int64 a1, __int64 a2)
         ++v26[1347];
         v35 = v33 + v26[2620];
         if (v34 == v35) {
-          GameRoutine_74cd60(v26 + 2616);
+          _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+              v26 + 2616);
           v32 = v26[2617];
           v35 = v26[2621] + v26[2620];
         }

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -15,7 +17,9 @@ __int64 GameHr_1373bf0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_telop_17685e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_67ef00(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_6fcb20(_QWORD, _QWORD);
-__int64 GameRoutine_7fb7c0(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+        _QWORD);
 __int64 GameHr_932360(_QWORD, _QWORD);
 __int64 UnitSkillList_84d980(_QWORD, _QWORD);
 __int64 Unit_6cc580(_QWORD, _QWORD, _QWORD);
@@ -26,7 +30,8 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1f9cef8[])();
 extern __int64 GameData_21c99b0;
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6881c0(void);
 void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
 __int64 ProcGrowSeq_7faa40(__int64 result);
@@ -52,9 +57,12 @@ void game_Unit_LevelUp(__int64, char);
 __int64 game_anonymous_ProcGrowSeq_LevelUp_alt1(__int64 result) __asm__(
     "game_anonymous_ProcGrowSeq_LevelUp");
 __int64* ProcGrowSeq_7fa8f0(__int64* result);
-__int64*
-GameRoutine_7fb7c0_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_7fb7c0");
+__int64* GameRoutine_7fb7c0_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 __int64
 UnitSkillList_84d980_alt1(__int64*,
                           unsigned int*) __asm__("UnitSkillList_84d980");
@@ -68,8 +76,8 @@ __int64
 game_Unit_Unknown6c4610_alt1(__int64) __asm__("game_Unit_Unknown6c4610");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameHr_6fcb20");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6881c0_alt1() __asm__("GameRoutine_6881c0");
 void __attribute__((noreturn))
@@ -804,7 +812,8 @@ __int64 ProcGrowSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 #pragma GCC visibility pop

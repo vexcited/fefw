@@ -59,10 +59,11 @@ extern int* GameData_212ff30;
 extern int* GameData_212ff40;
 extern int GameData_223577c;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_98f140(__int64*, _QWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
 void GameHr_bd6740(__int64, __int64, _QWORD*, char);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_688200();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) GameRoutine_98f290();
@@ -1026,7 +1027,8 @@ LABEL_11:
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v26, v21);
     }
   }
-  GameRoutine_98f140((__int64*)(v11 + 504), f_.v255);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      (__int64*)(v11 + 504), f_.v255);
   if ((*(_BYTE*)(v15 + 16) & 1) == 0) {
   LABEL_33:
     *(_BYTE*)(v15 + 16) = 1;
@@ -1207,7 +1209,8 @@ LABEL_39:
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v68, v63);
     }
   }
-  GameRoutine_98f140((__int64*)(v11 + 504), f_.v255);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      (__int64*)(v11 + 504), f_.v255);
   if ((*(_BYTE*)(v59 + 16) & 1) == 0) {
   LABEL_87:
     *(_BYTE*)(v59 + 16) = 1;
@@ -1824,7 +1827,8 @@ LABEL_132:
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v199, v190);
     }
   }
-  GameRoutine_98f140((__int64*)(v11 + 504), f_.v255);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      (__int64*)(v11 + 504), f_.v255);
   if ((*(_BYTE*)(v152 + 16) & 1) == 0) {
   LABEL_234:
     *(_BYTE*)(v152 + 16) = 1;
@@ -1930,7 +1934,7 @@ LABEL_240:
       goto LABEL_268;
     }
   LABEL_294:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v226 = 0;
 LABEL_268:

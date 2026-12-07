@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7d6200(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 extern __int64 GameData_21f8118;
 extern __int64 GameData_21f8120;
 extern __int64 GameData_21f8138;
@@ -17,7 +19,8 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(void);
 __attribute__((swiftcall)) void HonorFile_9c7620(PSEUDO_X8 x8_,
                                                  unsigned __int16* result);
@@ -43,7 +46,9 @@ __int64 HonorFile_Unknown4()
       v4 = *v2;
       if (*(_BYTE*)(*v2 + 32) != 0 && *(unsigned __int8*)(v4 + 33) <= 1u) {
         GameData_21f8110 += *(unsigned __int16*)(v4 + 34);
-        result = GameRoutine_7d6200(&GameData_21f8118, &GameData_21f8110);
+        result =
+            _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+                &GameData_21f8118, &GameData_21f8110);
       }
       ++v2;
     } while (v2 != v3);
@@ -56,7 +61,9 @@ __int64 HonorFile_Unknown4()
     v6 = *v2;
     if (*(_BYTE*)(*v2 + 32) != 0 && *(unsigned __int8*)(v6 + 33) <= 3u) {
       GameData_21f8130 += *(unsigned __int16*)(v6 + 34);
-      result = GameRoutine_7d6200(&GameData_21f8138, &GameData_21f8130);
+      result =
+          _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+              &GameData_21f8138, &GameData_21f8130);
     }
     ++v2;
   }
@@ -139,7 +146,7 @@ __attribute__((swiftcall)) void HonorFile_9c7620(PSEUDO_X8 x8_,
         if (v15 != 0) {
           if (v15 >> 61 != 0) {
             *a2 = v7;
-            GameRoutine_60a210(result);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
           }
           v16 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v15, 16, 0);

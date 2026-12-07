@@ -13,7 +13,7 @@ __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                       __int64);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 MapDrawConst_fcbcc0(__int64, int, unsigned __int8, unsigned __int8,
                             __int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -51,7 +51,8 @@ extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float fmodf(float, float);
 float32x4_t* game_map_f54fe0(float32x4_t* result);
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a250(const char*);
 void __cxa_guard_release(__int64);
 void game_map_1141500(_QWORD*, int, __int64*);
@@ -646,7 +647,7 @@ void game_map_f4b620(__int64 a1)
     v8 = *v7++;
     v109_.v109[0] = v8;
     if ((_QWORD)v115_.v117 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     (*(void (**)(_QWORD, _QWORD*))(*(_QWORD*)v115_.v117 + 48LL))(v115_.v117,
                                                                  v109_.v109);
@@ -1037,7 +1038,7 @@ LABEL_22:
                      (__int64)&v115_.v115, 0, 0x10001u, 0, 0x0.0p+0f,
                      0x1.0000000000000p+0f);
     snd_Fade_Destroy_Fade(&v115_.v115);
-    GameRoutine_112180(v1 + 40, (__int64)v111);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v1 + 40, (__int64)v111);
   }
 LABEL_111:
   if (v138_.v138 != 0) {

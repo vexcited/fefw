@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -96,7 +98,8 @@ void WatchingArenaFile_Unknown4()
         goto LABEL_3;
       }
       if ((v15_.v15 & 1) != 0) {
-        GameRoutine_64df20(v9, v15_.v17, v15_.v16);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            v9, v15_.v17, v15_.v16);
         if ((v15_.v15 & 1) != 0) {
         LABEL_26:
           if (v15_.v17 != nullptr) {

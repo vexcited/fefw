@@ -14,7 +14,7 @@ __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Manager_18cfba0(__int64, _QWORD*);
 __int64 Manager_18cfcb0(__int64, __int64);
@@ -112,7 +112,8 @@ __int64 game_gameui_1584d90(__int64 a1, _QWORD* a2, int a3, int a4)
   *(_QWORD*)(a1 + 64) = 0;
   *(_QWORD*)(a1 + 72) = 0;
   *(_QWORD*)(a1 + 80) = 0;
-  result = GameRoutine_930b90(a1 + 24, (__int64)GameData_212c8b0[0]);
+  result =
+      _ZN4game4Unit9VariablesaSERKS1_(a1 + 24, (__int64)GameData_212c8b0[0]);
   v7[10] = 0;
   v7[11] = a3;
   v7[12] = a4;

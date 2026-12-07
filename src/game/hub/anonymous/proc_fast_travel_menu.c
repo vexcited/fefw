@@ -66,7 +66,8 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
 extern char* GameData_2083b20[6];
 void __attribute__((noreturn)) GameRoutine_60a1d0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcFastTravelMenu_Unknown2(__int64 a1);
 __int64 ProcFastTravelMenu_Unknown84_alt1(__int64* a1) __asm__(
@@ -116,7 +117,9 @@ void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcFastTravelMenu_Unknown84(__int64* a1);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* GmapSpotList_167b840(__int64, __int64, unsigned int);
 __int64 game_menu_BasicMenu_Unknown16de4d0(__int64);
 __int64 game_menu_PageTab_Move(int*, int, char);
@@ -747,7 +750,8 @@ __int64 game_hub_anonymous_ProcFastTravelMenu_ZRCall(__int64 a1)
     v13_.v13[0] = GameData_2082b88;
     v11_.v12 = v11_.v11;
     v13_.v14 = v13_.v13;
-    GameRoutine_654050(v13_.v13, (_QWORD*)(a1 + 288));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        v13_.v13, (_QWORD*)(a1 + 288));
     if (v13_.v14 == v13_.v13) {
       v9 = 32;
     }
@@ -1284,7 +1288,7 @@ __int64 ProcFastTravelMenu_Unknown141(__int64 result, __int64* a2)
     }
     if (v15 != 0) {
       if (v15 > 0x666666666666666LL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v16 = result;
       v17 = fw_memory_HeapManager_Allocate(

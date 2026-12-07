@@ -30,7 +30,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64* GameData_212d448[9];
 extern int GameData_2235610;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 CombatUniverse_106bd20(__int64 a1, unsigned int a2);
 void CombatUniverse_Destructor_alt1(_QWORD* a1, long double a2) __asm__(
     "CombatUniverse_Destructor");
@@ -64,7 +65,9 @@ __int64 Config_bc5620(__int64, __int64);
 __int64 GameHr_1090be0(__int64 result);
 __int64 GameHr_10f15b0();
 __int64 GameHr_10f1e60();
-__int64 GameRoutine_18c8060(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 game_10f20b0();
 __int64 game_10f21c0(_BYTE*, unsigned int);
 __int64 game_80e8e0(__int64 result);
@@ -77,8 +80,8 @@ float32x4_t
 GameRoutine_1102cc0_alt1(__int64, float32x4_t result) __asm__("game_1102cc0");
 void GameHr_106dcd0(_QWORD*, char, char);
 void GameRoutine_14a4d00_alt1(__int64**) __asm__("GameRoutine_14a4d00");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_10d43c0(__int64);
 void game_combat_106e570(_QWORD*);
 __int64 game_combat_CombatUniverse_MakeLastSituationOnSkip(_QWORD* a1);
@@ -1058,7 +1061,8 @@ __int64 game_combat_CombatUniverse_MakeLastSituationOnSkip(_QWORD* a1)
   GameRoutine_14a4d00_alt1((__int64**)&GameData_224b668);
   v45_.v46 = v45_.v45;
   v45_.v45[0] = GameData_21320e8 + 2;
-  GameRoutine_18c8060((__int64)v45_.v45);
+  _ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v45_.v45);
   if (v45_.v46 == v45_.v45) {
     v29 = 32;
     goto LABEL_48;

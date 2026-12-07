@@ -136,8 +136,10 @@ extern char GameData_2216858;
 float CmdBtlUnit_e7d750(_QWORD*);
 void* game_97b2f0(__int64);
 void Sound_f904d0();
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_6c1f60(void);
 void __attribute__((noreturn)) GameRoutine_740050(void);
 void __attribute__((noreturn)) GameHr_8123d0();
@@ -215,8 +217,8 @@ void GameRoutine_1591240_alt1(__int64*, char, char,
                               __int64**) __asm__("game_gameui_1591240");
 void GameRoutine_1625030_alt1(__int64) __asm__("GameHr_1625030");
 void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6c1f60_alt1() __asm__("GameRoutine_6c1f60");
 void __attribute__((noreturn))
@@ -736,7 +738,7 @@ __int64 game_cmdbtl_e76940(__int64 a1, __int64* a2)
   for (i = 24; i != 0; --i) {
     if (*v4 != 0) {
       if (v9_.v10 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(_QWORD*, _WORD*))(*v9_.v10 + 48LL))(v9_.v10, v4);
     }
@@ -873,7 +875,7 @@ __int64 game_cmdbtl_e76c00(__int64 a1, __int64* a2)
   for (i = 24; i != 0; --i) {
     if (*v4 != 0) {
       if (v9_.v10 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(_QWORD*, _WORD*))(*v9_.v10 + 48LL))(v9_.v10, v4);
     }

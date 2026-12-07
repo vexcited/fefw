@@ -16,7 +16,8 @@ extern __int64 GameData_21f2548;
 extern __int64 GameData_21f2550;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c890[3];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(void);
 void __attribute__((noreturn)) GameRoutine_902bb0(void);
 void SituationFile_Unknown4();
@@ -29,8 +30,8 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 std___1___next_prime(_QWORD);
 extern int GameData_21f2538;
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64* SituationFile_905c80(unsigned __int64* a1, __int64** a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))

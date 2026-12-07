@@ -10,7 +10,7 @@ __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameHr_6ed030(__int64);
 __int64 GameHr_90dc20(__int64, unsigned __int64*);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 ProcList_9bd480(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_ProcInst_Register(__int64);
@@ -44,7 +44,8 @@ extern __int64 GameData_2131d08[25];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void GameHr_1378190(__int64, const char*);
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void Se_80e330(__int64, const char*);
 void TelopParts_17cbd60(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -484,7 +485,7 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
         v45_.v52 = 0;
         v45_.v53 = 0;
         v45_.v54 = nullptr;
-        GameRoutine_930b90((__int64)v45_.v48, (__int64)v22);
+        _ZN4game4Unit9VariablesaSERKS1_((__int64)v45_.v48, (__int64)v22);
         v35 = *(_QWORD*)(v5 + 1184);
         v45_.v55 = 0x100000000LL;
         v45_.v56 = -1;
@@ -513,7 +514,7 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
           *(_QWORD*)(v39 + 16) = 0;
           *(_QWORD*)(v39 + 24) = 0;
           *(_QWORD*)(v39 + 32) = 0;
-          GameRoutine_930b90(v39 - 24, (__int64)v45_.v48);
+          _ZN4game4Unit9VariablesaSERKS1_(v39 - 24, (__int64)v45_.v48);
           v40 = v45_.v55;
           v41 = v45_.v56;
           *(_WORD*)(v39 + 56) = 0;
@@ -532,7 +533,8 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
         else {
           LOWORD(v45_.v52) = 0;
         }
-        GameRoutine_6e3b50((__int64)&v45_.v49, v45_.v50);
+        _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+            (__int64)&v45_.v49, v45_.v50);
         v45_.v50 = nullptr;
         v45_.v51 = 0;
         v45_.v49 = &v45_.v50;
@@ -553,7 +555,8 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
         else {
           v23 = nullptr;
         }
-        GameRoutine_6e3b50((__int64)&v45_.v49, v23);
+        _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+            (__int64)&v45_.v49, v23);
       }
       else {
         while (*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +

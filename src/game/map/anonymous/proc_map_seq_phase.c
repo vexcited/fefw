@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BattleSide_Destructor(_QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_849e70(__int64 result);
 __int64 GameHr_84b0e0(__int64*, __int64, int, char**);
 __int64 game_ProcInst_Unregister(_QWORD);
@@ -26,7 +28,9 @@ __int64 BattleInfo_790460(_QWORD, _QWORD);
 __int64 Cursor_730e40(_QWORD, _QWORD);
 __int64 GameHr_122ece0(_QWORD);
 __int64 GameHr_122f000(_QWORD);
-__int64 GameRoutine_658d60(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 Unit_6dcf40(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7536a0(_QWORD);
 __int64 GameRoutine_758d40(_QWORD);
@@ -88,8 +92,10 @@ extern __int64* GameData_212cfb8[11];
 extern __int64* GameData_212cfc8[9];
 extern __int64* GameData_212cfd0[8];
 void Camera_7c0e80(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6c1f60(void);
 void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
 void __attribute__((noreturn)) GameRoutine_84a1c0(_QWORD);
@@ -163,8 +169,12 @@ game_map_anonymous_ProcMapSeqPhase_TargetData_TryBurstHeal_closure_Invoke(
     __int64 a1, _DWORD* a2);
 __int64 (***game_map_812800(int, int))();
 __int64* game_820d50(int);
-__int64 GameRoutine_6e3d00(_QWORD, _QWORD);
-__int64 GameRoutine_9bd620(__int64*, __int64);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
+__int64
+_ZNSt3__16vectorINS_8functionIFN4game8ProcList6ResultEPNS2_8ProcInstEEEENS_9allocatorIS8_EEE24__emplace_back_slow_pathIJRKS8_EEEPS8_DpOT_(
+    __int64*, __int64);
 __int64 MapDrawer_808650(__int64, __int64, int);
 __int64 ProcList_9bd480_alt1(__int64) __asm__("ProcList_9bd480");
 __int64 ProcMapSeqPhase_849ba0_alt2(_QWORD,
@@ -216,8 +226,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 void ProcMapSeqPhase_849e70_alt2(_QWORD*) __asm__("ProcMapSeqPhase_849e70");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_84a1c0_alt1() __asm__("GameRoutine_84a1c0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -233,11 +243,15 @@ __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
 __int64 game_UnitSkillList_GetMaxValue_alt1(_QWORD*, __int64*) __asm__(
     "game_UnitSkillList_GetMaxValue");
 void BattleSide_Destructor_alt1(_QWORD*) __asm__("BattleSide_Destructor");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
-void GameRoutine_658d60_alt1(__int64*) __asm__("GameRoutine_658d60");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
+void GameRoutine_658d60_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
 void ProcMapSeqPhase_849860_alt2(__int64*) __asm__("ProcMapSeqPhase_849860");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_map_790ba0(__int64);
 void game_map_BattleSide_EachMaskSkill(__int64, _DWORD*, char, __int64);
 void game_map_Mind_UpdateSubTarget_alt1(__int64) __asm__(
@@ -1537,7 +1551,7 @@ __int64 game_map_anonymous_ProcMapSeqPhase_TargetData_TryPollution(
   do {
     if (*v5 != 0) {
       if (v16 == nullptr) {
-        GameRoutine_60a310(0, a2, a3);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
       }
       v8 |= ((__int64 (*)(__int64 (***)(), _DWORD*))(*v16)[6])(v16, v5);
     }
@@ -2467,7 +2481,7 @@ __int64 ProcMapSeqPhase_849860(__int64* a1)
           }
           if (v11 != 0) {
             if (v11 >> 61 != 0) {
-              GameRoutine_60a210(v5);
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(v5);
             }
             v12 = fw_memory_HeapManager_Allocate(*v3, 8 * v11, 16, 0);
           }
@@ -3182,7 +3196,7 @@ __int64* ProcMapSeqPhase_84a590(__int64* result, _QWORD* a2)
     }
     if (v13 != 0) {
       if (v13 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v14 = a2;
       v15 = fw_memory_HeapManager_Allocate(
@@ -3255,7 +3269,9 @@ __int64 game_map_anonymous_ProcMapSeqPhase_TerrainEnumerate_closure0_Invoke(
     result = game_910680(v2, v6);
     if ((result & 1) != 0) {
       v8 = ProcMapSeqPhase_849ba0_alt2(v3 + 152, v2);
-      result = GameRoutine_6e3d00(v8 + 128, v6);
+      result =
+          _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+              v8 + 128, v6);
     }
     v6 += 4;
   }
@@ -3294,7 +3310,9 @@ __int64 game_map_anonymous_ProcMapSeqPhase_TerrainEnumerate_closure1_Invoke(
     result = game_910680(v2, v6);
     if ((result & 1) != 0) {
       v8 = ProcMapSeqPhase_849ba0_alt2(v3 + 152, v2);
-      result = GameRoutine_6e3d00(v8 + 128, v6);
+      result =
+          _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+              v8 + 128, v6);
     }
     v6 += 4;
   }
@@ -3597,7 +3615,9 @@ __int64 ProcMapSeqPhase_84aec0(__int64* a1, __int64 a2, int a3, _BYTE** a4,
       v39_.v40 = v38;
       v21 = v20[1];
       if (v21 >= v20[2]) {
-        v23 = GameRoutine_9bd620(v20, (__int64)v38),
+        v23 =
+            _ZNSt3__16vectorINS_8functionIFN4game8ProcList6ResultEPNS2_8ProcInstEEEENS_9allocatorIS8_EEE24__emplace_back_slow_pathIJRKS8_EEEPS8_DpOT_(
+                v20, (__int64)v38),
         v22 = COERCE_AS(__typeof__(v22),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

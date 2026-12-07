@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_1572840(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
 __int64 GameRoutine_1562f00(_QWORD, _QWORD);
 __int64 GameRoutine_1563030(_QWORD, _QWORD, _QWORD);
@@ -41,9 +45,11 @@ __int64 ExpMenuItem_1756170(_QWORD, _QWORD);
 __int64 GameRoutine_1756280_alt1(_QWORD) __asm__("GameRoutine_1756280");
 __int64 GameRoutine_17565c0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_17565c0");
 __int64 ExpMenuItem_Unknown75(__int64 a1);
-__attribute__((swiftcall)) void
-    GameRoutine_1114920_alt1(PSEUDO_X8, _QWORD,
-                             _QWORD) __asm__("GameRoutine_1114920");
+__attribute__((swiftcall)) void GameRoutine_1114920_alt1(
+    PSEUDO_X8, _QWORD,
+    _QWORD) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8B"
+                    "lnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_"
+                    "viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
@@ -89,8 +95,9 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 ExpMenuItem_1756280(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_1572840_alt1(PSEUDO_X8, __int64*,
-                         const char**) __asm__("GameRoutine_1572840");
+GameRoutine_1572840_alt1(PSEUDO_X8, __int64*, const char**) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1756170(__int64, __int64);
@@ -109,11 +116,13 @@ void GameRoutine_156c910_alt1(__int64 result, const char*, int,
 __int64 ExpMenuItem_Unknown17(__int64 a1);
 __int64 ExpMenuItem_Unknown71(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_1572840_alt2(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1572840");
+GameRoutine_1572840_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 GameHr_174dbb0(__int64, int);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 LayoutAccessor_1562f00(__int64 result, unsigned int*, float);

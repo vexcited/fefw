@@ -58,7 +58,9 @@ long double CharacterWork_11c6f00(__int64 a1);
 __int64 CharacterAnimatorSound_10f73b0(_QWORD, _QWORD, _QWORD, _QWORD,
                                        long double);
 __int64 CharacterAnimator_1079580(_QWORD, _QWORD, double, float, float);
-__int64 GameRoutine_1152360(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+        _QWORD, _QWORD);
 __int64 GameHr_11c46e0(_QWORD);
 __int64 ProcInst_657a50(void);
 __int64 game_HashString(_QWORD);
@@ -74,9 +76,12 @@ _QWORD* game_evt_demo_CharacterWork_CharacterWork_lambda0_Invoke_11c6440_alt1(
     _QWORD* result, _QWORD* a2) __asm__("game_evt_demo_CharacterWork_"
                                         "CharacterWork_lambda0_Invoke_11c6440");
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
-__int64*
-GameRoutine_1152360_alt1(_QWORD*,
-                         unsigned __int8*) __asm__("GameRoutine_1152360");
+__int64* GameRoutine_1152360_alt1(_QWORD*, unsigned __int8*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__"
+    "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
+    "EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_"
+    "EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_");
 __int64 CharacterAnimatorSound_10f73b0_alt1(
     _QWORD*, __int64*, __int64, int) __asm__("CharacterAnimatorSound_10f73b0");
 __int64 CharacterModel_1071880_alt1(__int64,

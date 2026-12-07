@@ -11,7 +11,9 @@ __int64 GameHr_1272ce0(_QWORD, _QWORD);
 __int64 GameHr_1272e40(_QWORD, _QWORD);
 __int64 GameHr_12b3d60(_QWORD);
 __int64 GameHr_629ac0(_QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameHr_727360(_QWORD);
 __int64 game_GameView_Update(void);
 __int64 GameHr_80cb30(_QWORD);
@@ -289,7 +291,8 @@ LABEL_48:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 void ProcMapSeq_Unknown3(__int64 a1)

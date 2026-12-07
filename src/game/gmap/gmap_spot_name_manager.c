@@ -24,7 +24,8 @@ extern __int64 (*GameData_211eaf8[])();
 extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_hub_ProgressEventView_instance_;
 extern __int64 game_hub_ProgressEventView_instance__ptr[6];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_gmap_GmapSpotNameManager_ShowOnlyDagsionHp_alt1(
     __int64 a1,
     char a2) __asm__("game_gmap_GmapSpotNameManager_ShowOnlyDagsionHp");
@@ -47,15 +48,15 @@ extern __int64 (*GameData_211e978[])();
 extern __int64 (*GameData_211e9f8[])();
 extern __int64* GameData_212c780;
 struct PseudoSret Pane_58dfa0(void);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_gmap_GmapSpotNameManager_Update_alt1(__int64 a1, _BYTE* a2) __asm__(
     "game_gmap_GmapSpotNameManager_Update");
 __int64 LayoutAccessor_1567000_alt1(__int64,
                                     char) __asm__("LayoutAccessor_1567000");
 void GameRoutine_17bd0e0_alt1(__int64) __asm__("game_gmap_17bd0e0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_gmap_GmapSpotNameManager_ShowOnlyDagsionHp(__int64 a1, char a2);
 __int64 GmapSpotNameManager_17be200_alt1(__int64 result) __asm__(
     "GmapSpotNameManager_17be200");

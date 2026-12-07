@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, int*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 Components_a870e0(__int64*, char);
@@ -39,9 +41,10 @@ extern int GameData_226b208;
 int __cxa_guard_acquire(__int64);
 void Config_bc72a0(__int64, unsigned int);
 void GameHr_ce5aa0(__int64);
-void GameRoutine_98f140(__int64*, _QWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __cxa_guard_release(__int64);
 void game_cutscene_17fcd20(__int64, __int64, __int64, char);
@@ -344,8 +347,8 @@ LABEL_31:
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     }
     else if ((v28 & 1) != 0) {
-      GameRoutine_64df20((_QWORD*)(v17 + 8), *(_QWORD*)(v21 + 24),
-                         *(_QWORD*)(v21 + 16)),
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          (_QWORD*)(v17 + 8), *(_QWORD*)(v21 + 24), *(_QWORD*)(v21 + 16)),
           v24 = COERCE_AS(__typeof__(v24),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     }
@@ -467,7 +470,8 @@ LABEL_31:
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     }
   }
-  GameRoutine_98f140((__int64*)(v41 + 504), v84_.v84),
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      (__int64*)(v41 + 504), v84_.v84),
       v24 = COERCE_AS(__typeof__(v24),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   if ((*(_BYTE*)(v42 + 16) & 1) == 0) {
@@ -586,7 +590,7 @@ LABEL_68:
       goto LABEL_96;
     }
   LABEL_107:
-    GameRoutine_60a210(),
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
         v24 = COERCE_AS(__typeof__(v24),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   }

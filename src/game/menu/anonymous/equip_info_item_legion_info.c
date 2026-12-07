@@ -58,15 +58,19 @@ __attribute__((swiftcall)) void EquipInfoItem_LegionInfo_16c7650(PSEUDO_X8,
 __attribute__((swiftcall)) void EquipInfoItem_LegionInfo_16c77c0_alt2(
     PSEUDO_X8, __int64, _QWORD**, _QWORD*,
     __int64) __asm__("EquipInfoItem_LegionInfo_16c77c0");
-__attribute__((swiftcall)) void GameRoutine_1612340(PSEUDO_X8, __int64*,
-                                                    const char**);
-__attribute__((swiftcall)) void GameRoutine_1612700(PSEUDO_X8, __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control14MenuItemLegionEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control14MenuItemLegionEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+    PSEUDO_X8, __int64, __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control9HelpGroupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, unsigned __int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_16c7760(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj61EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 MenuItemLegion_1897d20(__int64 result, __int64*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
@@ -212,7 +216,8 @@ LABEL_6:
           } while (v17 != &GameData_21f8020 && v17 != nullptr);
           if (v17 != nullptr) {
           LABEL_21:
-            GameRoutine_1612700((void*)((__int64*)&v57_.v57), v13, v16);
+            _ZN2ui6Layout10GetControlIN4game6gameui7control14MenuItemLegionEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+                (void*)((__int64*)&v57_.v57), v13, v16);
             if (v57_.v58 != 0) {
               v19 = std___1___shared_weak_count_lock_alt1(v57_.v58);
               if (v19 != 0) {
@@ -258,7 +263,8 @@ LABEL_6:
             goto LABEL_63;
           }
         }
-        GameRoutine_1612340((void*)(&v57_.v57), v11, v52);
+        _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control14MenuItemLegionEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+            (void*)(&v57_.v57), v11, v52);
         if (v57_.v58 == 0) {
         LABEL_66:
           if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
@@ -316,7 +322,8 @@ LABEL_6:
               std___1___shared_weak_count___release_weak_alt1(v34);
             }
           LABEL_58:
-            GameRoutine_16c7760((__int64)&v55_.v55);
+            _ZNSt3__110shared_ptrIN4game11UnrecoveredILj61EEEED2B8nn210108Ev(
+                (__int64)&v55_.v55);
           LABEL_59:
             if (atomic_fetch_add((atomic_ullong* volatile)(v29 + 8),
                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -361,7 +368,8 @@ LABEL_6:
           std___1___shared_weak_count___release_weak_alt1(v41);
         }
       LABEL_54:
-        GameRoutine_16c7760((__int64)&v55_.v55);
+        _ZNSt3__110shared_ptrIN4game11UnrecoveredILj61EEEED2B8nn210108Ev(
+            (__int64)&v55_.v55);
         if (v29 != 0) {
           goto LABEL_59;
         }
@@ -506,9 +514,10 @@ __int64 EquipInfoItem_LegionInfo_Unknown17(_QWORD* a1)
         v10 = *(_QWORD*)(v9 + 848);
         v11 = result;
         if (v10 != 0) {
-          result = X8CALL_X0(__int64,
-                             GameRoutine_16c7c30((void*)((__int64*)&v22_.v22),
-                                                 v10, (__int64)v19));
+          result = X8CALL_X0(
+              __int64,
+              _ZN2ui6Layout10GetControlIN4game6gameui7control9HelpGroupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)((__int64*)&v22_.v22), v10, (__int64)v19));
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

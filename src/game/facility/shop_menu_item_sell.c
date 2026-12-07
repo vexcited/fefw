@@ -12,9 +12,11 @@ __int64 game_facility_1704ae0(_QWORD, _QWORD);
 __int64 game_facility_1704d80(_QWORD);
 __int64 game_facility_1873150(_QWORD*);
 __int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
 __int64 GameHr_89b900(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_RemoveItem(_QWORD, _QWORD);
 __int64 game_Unit_Unknown6c4610(_QWORD);
@@ -55,12 +57,17 @@ _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
 __int64 GameRoutine_15de9d0_alt1(__int64, char) __asm__("GameHr_15de9d0");
 __int64 GameRoutine_15dea90_alt1(__int64, __int64,
                                  char) __asm__("GameHr_15dea90");
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 game_Unit_RemoveItem_alt1(__int64,
                                   unsigned int) __asm__("game_Unit_RemoveItem");
 __int64
 game_Unit_Unknown6c4610_alt1(__int64) __asm__("game_Unit_Unknown6c4610");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void GameRoutine_89b900_alt1(__int64) __asm__("GameHr_89b900");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -596,7 +603,7 @@ LABEL_8:
   v28_.v36 = nullptr;
   v28_.v31 = &v28_.v32;
   v28_.v32 = nullptr;
-  GameRoutine_930b90(&v28_.v29, GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_(&v28_.v29, GameData_212c8b0[0]);
   v28_.v37 = 0;
   v28_.v38 = v9;
   v28_.v39 = 0;
@@ -610,7 +617,8 @@ LABEL_8:
   else {
     LOWORD(v28_.v34) = 0;
   }
-  GameRoutine_6e3b50(&v28_.v31, v28_.v32);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v28_.v31, v28_.v32);
   v28_.v32 = nullptr;
   v28_.v33 = 0;
   v28_.v31 = &v28_.v32;
@@ -629,7 +637,8 @@ LABEL_8:
   else {
     v26 = nullptr;
   }
-  return GameRoutine_6e3b50(&v28_.v31, v26);
+  return _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      &v28_.v31, v26);
 }
 
 __int64 ShopMenuItem_Sell_Unknown78(__int64 a1)

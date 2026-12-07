@@ -19,7 +19,9 @@ __int64 GameHr_133e110(void);
 
 __int64 GameHr_1545120(_QWORD, _QWORD);
 
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 
 __int64 Impl_13261c0(__int64);
 

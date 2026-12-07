@@ -36,13 +36,13 @@ __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14a3920(long double);
 __int64 GameHr_155cda0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155ea30(_QWORD);
-__int64 GameRoutine_155f480(_QWORD, _QWORD);
+__int64 _ZN2ui14LayoutAccessor8FindPaneEPKc(_QWORD, _QWORD);
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
 __int64 game_menu_16dcd30(__int64, __int64, _QWORD*, __int64);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 _QWORD* GameRoutine_16e0c00(_QWORD* result, __int64);
-__int64 GameRoutine_1990fb0(_QWORD);
+__int64 _ZN4game18IsVibrationEnabledERKNS_16VibrationSettingE(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 memchr_plt(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
@@ -58,9 +58,9 @@ __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 GameHr_715440(_QWORD);
-__int64 GameRoutine_7a7dc0(const char*, ...);
+__int64 _ZN4game4util6FormatEPKcz(const char*, ...);
 __int64 GameHr_9c6120(_QWORD, _QWORD);
 __int64 GameRoutine_bc6460(_QWORD, _QWORD, _QWORD);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -779,8 +779,8 @@ __int64 GameHr_170f8c0(__int64 a1, char a2)
           }
           v27 = GameData_21caab0;
           if (GameData_21caab0 != 0) {
-            v28 =
-                GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v25 + 8);
+            v28 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+                *(_QWORD*)(GameData_21caab0 + 48), v25 + 8);
             v27 = v28 != 0 && *(_DWORD*)(v28 + 32) != 0;
           }
           if (*(unsigned __int8*)(v25 + 24) != v27) {
@@ -1096,7 +1096,8 @@ __int64 GameHr_170f8c0(__int64 a1, char a2)
     v73 = *(_QWORD*)(v5 + 336);
     if (v73 != 0) {
       (*(void (**)(__int64))(*(_QWORD*)v73 + 160LL))(v73);
-      GameRoutine_1990fb0(*(_QWORD*)GameData_212c470 + 712LL);
+      _ZN4game18IsVibrationEnabledERKNS_16VibrationSettingE(
+          *(_QWORD*)GameData_212c470 + 712LL);
       v74 = *(_QWORD*)(v5 + 336);
       v75 = 4;
       if (v74 != 0) {

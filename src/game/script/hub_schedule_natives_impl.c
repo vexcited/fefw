@@ -17,7 +17,9 @@ extern __int64* as_g_script_manager_ptr;
 _QWORD* HubScheduleNatives_dafab0(int* a1);
 bool HubScheduleNatives_db06b0(__int64 a1);
 __attribute__((swiftcall)) void game_hub_da1b80(PSEUDO_X8, __int64);
-__int64 GameRoutine_25eca0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 extern _QWORD GameData_1b89d10[9];
@@ -123,7 +125,9 @@ LABEL_9:
   else {
     v15 = (char*)v18 + 1;
   }
-  result = GameRoutine_25eca0(a2, v15);
+  result =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+          a2, v15);
   if ((v18[0] & 1) != 0 && ((char*)v18[2]) != nullptr) {
     v17 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* GameHr_e07e20(unsigned __int8*);
 __int64 memchr_plt(__int64, int, unsigned __int64);
 __int64
@@ -107,8 +109,8 @@ __attribute__((swiftcall)) void game_ff57a0(PSEUDO_X8 x8_, __int64 a1,
   *(_DWORD*)(v5 + 840) = 0;
   if (v5 + 112 != a1) {
     if ((*(_BYTE*)a1 & 1) != 0) {
-      GameRoutine_64df20((_QWORD*)(v5 + 112), *(_QWORD*)(a1 + 16),
-                         *(_QWORD*)(a1 + 8));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          (_QWORD*)(v5 + 112), *(_QWORD*)(a1 + 16), *(_QWORD*)(a1 + 8));
       if ((*v7 & 1) == 0) {
         goto LABEL_5;
       }
@@ -249,7 +251,8 @@ LABEL_8:
     v32 = v5 + 24;
     goto LABEL_51;
   }
-  GameRoutine_64df20(v28, *(_QWORD*)(a1 + 40), *(_QWORD*)(a1 + 32));
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+      v28, *(_QWORD*)(a1 + 40), *(_QWORD*)(a1 + 32));
   v32 = *a3;
   v29 = *(_BYTE*)(a1 + 24);
 LABEL_51:

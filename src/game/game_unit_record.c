@@ -9,9 +9,11 @@ __int64 GameUnitRecord_Destructor(_QWORD* a1);
 __int64 GameUnitRecord_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "GameUnitRecord_DeletingDestructor");
 __int64 GameHr_130ab20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_130c5c0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj47EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+        _QWORD, _QWORD);
 __int64 GameRoutine_130c860(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e5c80(_QWORD);
+__int64 _ZN4game6Stream13ReadShortDataINS_10PersonDataEEEPKT_v(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(_QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -29,8 +31,11 @@ __attribute__((swiftcall)) void GameUnitRecord_130c080(PSEUDO_X8 x8_,
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void GameRoutine_130c5c0_alt1(__int64*,
-                              unsigned __int64) __asm__("GameRoutine_130c5c0");
+void GameRoutine_130c5c0_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_"
+    "typeImPN4game11UnrecoveredILj47EEEEENS_22__unordered_map_hasherImNS_"
+    "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
+    "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm");
 void GameUnitRecord_130b1a0(__int64 a1, int a2, __int64 a3);
 void GameUnitRecord_130c860(__int64 a1, unsigned __int64* a2, __int64* a3,
                             __int64* a4);
@@ -43,7 +48,8 @@ float* GameUnitRecord_130c860_alt1(float* result, unsigned __int64*, __int64*,
                                    __int64*) __asm__("GameUnitRecord_130c860");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
-__int64 GameRoutine_6e5c80_alt1(__int64) __asm__("GameRoutine_6e5c80");
+__int64 GameRoutine_6e5c80_alt1(__int64) __asm__(
+    "_ZN4game6Stream13ReadShortDataINS_10PersonDataEEEPKT_v");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
 const char*

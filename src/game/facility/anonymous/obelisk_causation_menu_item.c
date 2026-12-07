@@ -7,9 +7,13 @@ __int64 GameHr_1647b80(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_9db8a0(_QWORD, _QWORD);
 __int64 CausationFile_9dc200(__int64 a1);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -801,7 +805,8 @@ LABEL_35:
         *(_WORD*)(v56 + 136) = v62 | 2;
         v101[0] = GameData_21159e0;
         *(_QWORD*)v85_.v85 = GameData_21159e0;
-        GameRoutine_654050(v85_.v85, v56 + 1200);
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+            v85_.v85, v56 + 1200);
         if (v85_.v87 == v85_.v85) {
           v63 = 32;
         LABEL_105:
@@ -889,7 +894,7 @@ LABEL_35:
       v85_.v93 = 0;
       v85_.v88 = (__int64)&v85_.v89;
       v85_.v89 = 0;
-      GameRoutine_930b90(&v85_.v86, GameData_212c8b0[0]);
+      _ZN4game4Unit9VariablesaSERKS1_(&v85_.v86, GameData_212c8b0[0]);
       LODWORD(v85_.v94) = 0;
       HIDWORD(v85_.v94) = v72;
       LODWORD(v85_.v95) = 0;
@@ -903,7 +908,8 @@ LABEL_35:
       else {
         LOWORD(v85_.v91) = 0;
       }
-      GameRoutine_6e3b50(&v85_.v88, v85_.v89);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          &v85_.v88, v85_.v89);
       v85_.v89 = 0;
       v85_.v90 = 0;
       v85_.v88 = (__int64)&v85_.v89;
@@ -922,7 +928,8 @@ LABEL_35:
       else {
         v74 = 0;
       }
-      GameRoutine_6e3b50(&v85_.v88, v74);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          &v85_.v88, v74);
       if ((v83[0] & 1) != 0 && v84 != nullptr) {
         v76 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

@@ -5,7 +5,7 @@ extern __int64* GameData_212cfd0[8];
 extern __int64 GameData_2240160;
 extern __int64 GameData_2240168;
 __int64 GameHr_1237450(__int64 result);
-__int64* GameRoutine_6ea8c0(_BYTE*);
+__int64* _ZN4game8UnitPool3GetERKh(_BYTE*);
 
 __int64 CharacterBuilder_1084780(__int64 result);
 __int64 Cursor_734a80(__int64, __int64*);
@@ -26,7 +26,9 @@ __int64 GameRoutine_12a6020(_QWORD, _QWORD);
 __int64 GameHr_12a64a0(_QWORD);
 __int64 GameHr_12a6820(_QWORD);
 __int64 GameHr_65d6c0(_QWORD);
-__int64 GameRoutine_660f80(_QWORD);
+__int64
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 GameRoutine_6c3050(void);
 __int64 GameRoutine_6c3050_alt1(__int64) __asm__("GameRoutine_6c3050");
 __int64 GameRoutine_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -155,8 +157,10 @@ unsigned int** GameHr_1234e60(unsigned int** result, unsigned int**,
                               unsigned int**, unsigned int**, unsigned int**);
 void __attribute__((noreturn)) GameRoutine_122f7a0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_122fad0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_map_history_1227820_alt1(__int64 result) __asm__(
     "game_map_history_1227820");
 __int64 game_map_history_12297e0(__int64 a1, int a2);
@@ -252,7 +256,9 @@ void GameHr_12a6020();
 void GameHr_963d60();
 void GameRoutine_123f0a0_alt1() __asm__("GameHr_123f0a0");
 void GameRoutine_65d6c0_alt1(_QWORD*) __asm__("GameHr_65d6c0");
-void GameRoutine_660f80_alt1(__int64*) __asm__("GameRoutine_660f80");
+void GameRoutine_660f80_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE19__add_back_capacityEv");
 void GameRoutine_a35760_alt1(__int64) __asm__("GameRoutine_a35760");
 void RecordSerializer_123d650_alt1(__int64,
                                    __int64) __asm__("RecordSerializer_123d650");
@@ -262,10 +268,10 @@ void __attribute__((noreturn))
 GameRoutine_122f7a0_alt1() __asm__("GameRoutine_122f7a0");
 void __attribute__((noreturn))
 GameRoutine_122fad0_alt1() __asm__("GameRoutine_122fad0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_map_history_123d310_alt2(__int64) __asm__("game_map_history_123d310");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -4776,7 +4782,7 @@ __int64 game_map_history_12276a0(_BYTE* a1)
   __int64 v11;
 
   if (*(_BYTE*)(*GameData_212cfd0[0] + 8) != 0 &&
-      (v2 = GameRoutine_6ea8c0((_BYTE*)(*GameData_212cfd0[0] + 8))) !=
+      (v2 = _ZN4game8UnitPool3GetERKh((_BYTE*)(*GameData_212cfd0[0] + 8))) !=
           nullptr) {
     if (v2[49] != 0) {
       v3 = v2;

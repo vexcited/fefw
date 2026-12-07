@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_12ef5a0(_QWORD);
+__int64 _ZNSt3__16rotateB8nn210108IPPN4game11UnrecoveredILj11EEEEET_S6_S6_S6_(
+    _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 char* Part2SuppliedLegionFile_12ef1e0(char* result, char* a2, char* a3,
                                       __int64 a4, __int64 a5, __int64 a6,
@@ -143,7 +144,9 @@ char* Part2SuppliedLegionFile_12ef1e0(char* result, char* a2, char* a3,
       v30 = a4;
       v31 = a5;
       v32 = a4 - v22 - v10;
-      v33 = GameRoutine_12ef5a0(v15);
+      v33 =
+          _ZNSt3__16rotateB8nn210108IPPN4game11UnrecoveredILj11EEEEET_S6_S6_S6_(
+              v15);
       v34 = (char*)v33;
       if (v22 + v13 >= v31 + v30 - (v22 + v13) - v10) {
         a7 = v50;

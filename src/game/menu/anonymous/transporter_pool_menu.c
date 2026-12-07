@@ -54,10 +54,18 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_15b59e0(_QWORD);
-__int64 GameRoutine_15b59e0_alt1(__int64) __asm__("GameRoutine_15b59e0");
-__int64 GameRoutine_15b5f20(_QWORD);
-__int64 GameRoutine_15b5f20_alt1(__int64) __asm__("GameRoutine_15b5f20");
+__int64
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        _QWORD);
+__int64 GameRoutine_15b59e0_alt1(__int64) __asm__(
+    "_ZN4game11ProcManager11EachByClassINS_"
+    "6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE");
+__int64
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        _QWORD);
+__int64 GameRoutine_15b5f20_alt1(__int64) __asm__(
+    "_ZN4game11ProcManager11EachByClassINS_"
+    "6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

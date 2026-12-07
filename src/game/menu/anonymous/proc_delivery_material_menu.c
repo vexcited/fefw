@@ -79,7 +79,7 @@ _QWORD* game_menu_ExchangeNumDialog_CreateBindExchange(__int64, int, int, int,
                                                        __int64, __int64,
                                                        __int64, __int64);
 __attribute__((swiftcall)) void GameSubquestData_1256d00(PSEUDO_X8, __int64);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 UnitUtil_1212520(unsigned __int16*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -107,9 +107,10 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20cde78[16];
 extern char GameData_1a9f09e;
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_1267e70();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_menu_1a06650(__int64, __int64, int);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -625,7 +626,8 @@ LABEL_55:
   v39_.v47 = nullptr;
   v39_.v42 = &v39_.v43;
   v39_.v43 = nullptr;
-  GameRoutine_930b90((__int64)&v39_.v40, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v39_.v40,
+                                  (__int64)GameData_212c8b0[0]);
   v39_.v48 = 0x100000000LL;
   v39_.v49 = -1;
   ObeliskDestinyMenuItem_1a06060(v28 + 190, (int*)v39_.v39, 0);
@@ -638,7 +640,8 @@ LABEL_55:
   else {
     LOWORD(v39_.v45) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v39_.v42, v39_.v43);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v39_.v42, v39_.v43);
   v39_.v43 = nullptr;
   v39_.v44 = 0;
   v39_.v42 = &v39_.v43;
@@ -657,7 +660,8 @@ LABEL_55:
   else {
     v37 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v39_.v42, v37);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v39_.v42, v37);
   return 12;
 }
 
@@ -1501,7 +1505,7 @@ LABEL_15:
           }
           if (v29 != 0) {
             if (v29 >> 60 != 0) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v30 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v29, 16, 0);

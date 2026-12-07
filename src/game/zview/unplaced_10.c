@@ -35,7 +35,8 @@ void GameHr_6b4ef0(__int64*, __int64);
 
 void GameHr_6b50a0(__int64*);
 
-void GameRoutine_6b71e0(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 
 void world_c47a00(_QWORD*, __int64*);
 
@@ -45,7 +46,7 @@ void SmoothPath_d92a40(__int64);
 
 void SmoothPath_d930a0(__int64);
 
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
 void __attribute__((noreturn)) GameRoutine_d95550();
 

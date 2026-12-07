@@ -19,10 +19,13 @@ extern __int64 GameData_2258cf8;
 __int64 GameRoutine_102e240(__int64, __int128*, __int64*);
 __int64 GameRoutine_102f560(_QWORD, _QWORD);
 __int64 GameHr_102f7e0(_QWORD, _QWORD);
-__int64 GameRoutine_1152360(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+        _QWORD, _QWORD);
 __int64 GameHr_11c7ec0(_QWORD, _QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1560ec0(_QWORD, _QWORD, _QWORD, long double);
+__int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD,
+                                                    long double);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_15635a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -32,7 +35,7 @@ __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 game_9a3bc0(_QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_db1f30(PSEUDO_X8, _QWORD);
 __int64 game_hub_f71cb0(_QWORD, _QWORD);
@@ -50,9 +53,12 @@ extern __int64 game_talk_g_window_layout;
 int sprintf(__int64, const char*, ...);
 __int64 GameHr_113da20(__int64 result, char a2, char a3);
 __attribute__((swiftcall)) void LocatorDispos_db1f30(PSEUDO_X8, __int64*);
-__int64*
-GameRoutine_1152360_alt1(_QWORD*,
-                         unsigned __int8*) __asm__("GameRoutine_1152360");
+__int64* GameRoutine_1152360_alt1(_QWORD*, unsigned __int8*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__"
+    "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
+    "EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_"
+    "EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_");
 __int64 GameHr_102f560(__int64*, __int64);
 __int64 GameRoutine_11c7ec0_alt1(__int64 result,
                                  __int64) __asm__("GameHr_11c7ec0");

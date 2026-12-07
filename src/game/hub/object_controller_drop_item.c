@@ -96,7 +96,9 @@ __int64 __cxa_guard_release_x0(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ObjectControllerDropItem_DeletingDestructor(_QWORD* a1);
-_QWORD* GameRoutine_ccc9b0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj19EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* game_hub_e1cee0(__int64*, _QWORD*);
 __int64 GameHr_17cbee0(__int64, int);
 __int64 GameHr_17cbfa0(__int64, int);
@@ -1496,7 +1498,8 @@ LABEL_42:
       LABEL_149:
         f_.v147 = f_.v145;
         f_.v145[0] = GameData_1fe26b0;
-        GameRoutine_ccc9b0(f_.v145, f_.v141),
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj19EEEEE4swapB8nn210108ERS7_(
+            f_.v145, f_.v141),
             v29 =
                 COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v0", "=w"));
         if (f_.v147 == f_.v145) {

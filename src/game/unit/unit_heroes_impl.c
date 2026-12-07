@@ -7,7 +7,7 @@ __int64 GameHr_6c6da0(__int64);
 __int64 game_6c6ec0(__int64);
 __int64 Unit_6cc0a0(__int64);
 __int64 game_7fbb60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_930ee0(_QWORD, _QWORD);
 __int64 GameHr_930fd0(_QWORD, _QWORD);
 __int64 GameHr_975940(void);
@@ -174,7 +174,7 @@ __int64 UnitHeroes_6d2b90(__int64 a1, unsigned __int8* a2)
        (v4 & 1) == 0) ||
       (result = GameHr_930fd0(a1 + 1920, v3 + 40), a2 = v3,
        (result & 1) == 0)) {
-    GameRoutine_930b90(a1 + 1880, a2);
+    _ZN4game4Unit9VariablesaSERKS1_(a1 + 1880, a2);
     v6 = *(_QWORD*)(a1 + 400);
     if (v6 != 0 && (*(_QWORD*)(v6 + 88) == 0 ||
                     *(_QWORD*)(*(_QWORD*)(v6 + 24) + 1112LL) != 0)) {

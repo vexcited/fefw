@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* Seq_114a9c0(__int64);
 __attribute__((swiftcall)) void wld_map_c20fe0(PSEUDO_X8, __int64, __int64,
                                                __int64);
@@ -1905,8 +1907,8 @@ bool game_evt_demo_114af80(__int64 a1, __int64 a2, __int16* a3, char a4)
                               goto LABEL_484;
                             }
                           LABEL_476:
-                            GameRoutine_64df20(v163, (__int64)v317_.v319,
-                                               v317_.v318);
+                            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                                v163, (__int64)v317_.v319, v317_.v318);
                             goto LABEL_484;
                           }
                         LABEL_477:
@@ -2487,9 +2489,9 @@ bool game_evt_demo_114af80(__int64 a1, __int64 a2, __int16* a3, char a4)
                                                           (__int64)v244, v245);
                                       }
                                       else if ((v323_.v323 & 1) != 0) {
-                                        GameRoutine_64df20((_QWORD*)(a1 + 304),
-                                                           (__int64)v323_.v325,
-                                                           v323_.v324);
+                                        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                                            (_QWORD*)(a1 + 304),
+                                            (__int64)v323_.v325, v323_.v324);
                                       }
                                       else {
                                         v243 = v323_.v324;
@@ -2520,9 +2522,9 @@ bool game_evt_demo_114af80(__int64 a1, __int64 a2, __int16* a3, char a4)
                                                           v249);
                                       }
                                       else if ((v320_.v320 & 1) != 0) {
-                                        GameRoutine_64df20(v246,
-                                                           (__int64)v320_.v322,
-                                                           v320_.v321);
+                                        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                                            v246, (__int64)v320_.v322,
+                                            v320_.v321);
                                       }
                                       else {
                                         v247 = v320_.v321;

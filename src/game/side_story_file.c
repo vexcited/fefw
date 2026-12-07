@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_12b2c20(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_13SideStoryDataES1_E12AddShortHashEjPS1_(_QWORD,
+                                                                      _QWORD,
+                                                                      _QWORD);
 __int64 GameRoutine_66bfc0(_QWORD);
 __int64 game_HashString(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -13,13 +15,17 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 SideStoryFile_Unknown4_alt1(__int64 a1) __asm__("SideStoryFile_Unknown4");
 __int64 SideStoryFile_12ae4c0(unsigned __int8 a1);
-__int64 GameRoutine_66cf00(_QWORD);
-__int64 GameRoutine_66d660(_QWORD);
-__int64 GameRoutine_675b20(_QWORD);
-__int64 GameRoutine_67fae0(_QWORD);
-__int64 GameRoutine_6b9680(_QWORD);
-__int64 GameRoutine_88cc60(_QWORD);
-__int64 GameRoutine_88cda0(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64 _ZN4game11DataRefListINS_8ItemDataEE7ResolveEv(_QWORD);
+__int64 _ZN4game7DataRefINS_10PersonDataEE12LookupSharedEv(_QWORD);
+__int64 _ZN4game7DataRefINS_10LegionDataEE12LookupSharedEv(_QWORD);
+__int64 _ZN4game7DataRefINS_12GmapSpotDataEE12LookupSharedEv(_QWORD);
+__int64 _ZN4game7DataRefINS_15BattleFieldDataEE12LookupSharedEv(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21c9760;
 extern __int64 GameData_21c9768;
@@ -39,26 +45,30 @@ extern __int64 GameData_21c97e8;
 __int64
 SideStoryFile_12ae7e0_alt1(__int64 result) __asm__("SideStoryFile_12ae7e0");
 __int64 Resources_66bfc0(unsigned __int64*);
-void GameRoutine_12b2c20_alt1(__int64, unsigned int,
-                              __int64) __asm__("GameRoutine_12b2c20");
+void GameRoutine_12b2c20_alt1(__int64, unsigned int, __int64) __asm__(
+    "_ZN4game8DataFileINS_13SideStoryDataES1_E12AddShortHashEjPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SideStoryFile_Unknown4(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-unsigned __int64
-GameRoutine_675b20_alt1(unsigned __int64 result) __asm__("GameRoutine_675b20");
-unsigned __int64
-GameRoutine_67fae0_alt1(unsigned __int64*) __asm__("GameRoutine_67fae0");
-unsigned __int64
-GameRoutine_6b9680_alt1(unsigned __int64*) __asm__("GameRoutine_6b9680");
-unsigned __int64
-GameRoutine_88cc60_alt1(unsigned __int64*) __asm__("GameRoutine_88cc60");
-unsigned __int64
-GameRoutine_88cda0_alt1(unsigned __int64*) __asm__("GameRoutine_88cda0");
-void GameRoutine_66cf00_alt1(__int64*) __asm__("GameRoutine_66cf00");
-void GameRoutine_66d660_alt1(__int64*) __asm__("GameRoutine_66d660");
+unsigned __int64 GameRoutine_675b20_alt1(unsigned __int64 result) __asm__(
+    "_ZN4game11DataRefListINS_8ItemDataEE7ResolveEv");
+unsigned __int64 GameRoutine_67fae0_alt1(unsigned __int64*) __asm__(
+    "_ZN4game7DataRefINS_10PersonDataEE12LookupSharedEv");
+unsigned __int64 GameRoutine_6b9680_alt1(unsigned __int64*) __asm__(
+    "_ZN4game7DataRefINS_10LegionDataEE12LookupSharedEv");
+unsigned __int64 GameRoutine_88cc60_alt1(unsigned __int64*) __asm__(
+    "_ZN4game7DataRefINS_12GmapSpotDataEE12LookupSharedEv");
+unsigned __int64 GameRoutine_88cda0_alt1(unsigned __int64*) __asm__(
+    "_ZN4game7DataRefINS_15BattleFieldDataEE12LookupSharedEv");
+void GameRoutine_66cf00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
+void GameRoutine_66d660_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
 void SideStoryFile_12ae7e0(__int64 a1);
 void GameRoutine_12b2c20_alt2(__int64, unsigned int, __int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);

@@ -17,8 +17,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 TelopShowDestination_Unknown35_alt1(_QWORD* a1) __asm__(
     "TelopShowDestination_Unknown35");
 __int64 TelopShowDestination_Unknown37(_QWORD* a1);
-__attribute__((swiftcall)) void GameRoutine_1388320(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
@@ -105,7 +106,8 @@ __int64 TelopShowDestination_Unknown33(__int64 a1)
       v5 = *v2;
       v6 = v4;
       if (v5 != 0) {
-        GameRoutine_1388320((void*)(&v19_.v19), v5, (__int64)v21);
+        _ZN2ui6Layout10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+            (void*)(&v19_.v19), v5, (__int64)v21);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

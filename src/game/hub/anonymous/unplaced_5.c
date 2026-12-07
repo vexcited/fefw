@@ -19,7 +19,8 @@ __int64 nn_swkbd_ShowKeyboard(__int64, __int64);
 extern __int64 GameData_21759e0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 nn_swkbd_GetRequiredStringBufferSize();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_hub_anonymous_ce2bc0(__int64* a1, __int64 a2);
 
@@ -284,7 +285,7 @@ __int64 game_hub_anonymous_ce2bc0(__int64* a1, __int64 a2)
       }
     }
   }
-  GameRoutine_60a310();
+  _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 }
 
 #pragma GCC visibility pop

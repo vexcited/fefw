@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
@@ -170,7 +171,8 @@ LABEL_16:
   }
   f_.v46 = "L_LvUp";
   f_.v47 = 6;
-  GameRoutine_1114920((void*)(&f_.v48), v18, &f_.v46);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&f_.v48), v18, &f_.v46);
   if (f_.v49 != 0) {
     v19 = std___1___shared_weak_count_lock(f_.v49);
     v20 = (__int64*)f_.v48;
@@ -292,7 +294,8 @@ LABEL_53:
   }
   v45[0] = "L_LvUp";
   v45[1] = 6;
-  GameRoutine_1114920((void*)(&f_.v48), v37, v45);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&f_.v48), v37, v45);
   result = f_.v49;
   if (f_.v49 != 0) {
     v39 = std___1___shared_weak_count_lock(f_.v49);

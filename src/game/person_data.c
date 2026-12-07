@@ -5,7 +5,8 @@
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1f909e0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 _QWORD* game_PersonData_EachLearnSkill_lambda0_Clone(__int64 a1);
 __int64 game_PersonData_EachLearnSkill_lambda0_Invoke(__int64 result,
                                                       __int64 a2);
@@ -54,7 +55,7 @@ __int64 game_PersonData_EachLearnSkill_lambda0_Invoke(__int64 result,
     v2 = *(_QWORD*)(result + 48);
     v3 = *(_QWORD*)(*(_QWORD*)a2 + 48LL);
     if (v2 == 0) {
-      GameRoutine_60a310(0);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
     }
     return (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v2 + 48LL))(v2, &v3);
   }

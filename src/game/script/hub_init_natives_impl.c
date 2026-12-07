@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_66cc20(_QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -31,8 +33,9 @@ extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int8* game_dbced0(__int64*, unsigned __int8*);
 void hub_init_OverrideInitLocator(unsigned __int8* a1);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 _QWORD* Manager_66cc20(__int64*, _QWORD*);
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
@@ -229,7 +232,8 @@ LABEL_9:
         SpineModel_64dde0(&v34_.v49, v23, v24);
       }
       else if ((v56_.v56 & 1) != 0) {
-        GameRoutine_64df20(&v34_.v49, v56_.v58, v56_.v57);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            &v34_.v49, v56_.v58, v56_.v57);
       }
       else {
         v34_.v49 = v56_.v56;

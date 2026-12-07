@@ -16,7 +16,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_script_hub_g_frame_counter;
 extern __int64* GameData_212c790;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_892740(void);
 __int64 game_gmap_anonymous_ProcGmapOpenRouteSeq_BeginRouteOpen_alt1(
     __int64 result) __asm__("game_gmap_anonymous_ProcGmapOpenRouteSeq_"
@@ -224,7 +225,7 @@ __int64 game_gmap_anonymous_ProcGmapOpenRouteSeq_BeginRouteOpen_closure_Invoke(
     }
     if (v12 != 0) {
       if (v12 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v13 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);

@@ -6,7 +6,9 @@ __int64 MapUtil_7576e0(_QWORD, _QWORD);
 __int64 GameRoutine_f36bc0(_QWORD, _QWORD);
 extern __int64 GameData_21ca310;
 __int64 CmdBtlDispos_f35040(__int64 result);
-__int64 GameRoutine_f369a0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm8ELm8EEENS_9allocatorIS3_EEE8__appendEm(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -17,8 +19,10 @@ extern __int64 GameData_22167c8;
 extern __int64 GameData_22167d0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_2216858;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6c1f60(void);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 CmdBtlDispos_f35d20(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
@@ -29,7 +33,9 @@ __int64 game_cmdbtl_CmdBtlDispos_Initialize_lambda0_Invoke(__int64 result,
                                                            __int64 a2);
 _QWORD* CmdbtlPartyNatives_eba910(_QWORD*, __int64*);
 __int64 CmdbtlPartyNatives_eba740(__int64*, __int64*);
-__int64 GameRoutine_932c10(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 extern __int64 GameData_21f4cc0;
 extern int GameData_22167c0;
 unsigned __int64 GameRoutine_f36300(__int64, __int64, int);
@@ -102,8 +108,8 @@ extern __int64 GameData_2216820;
 extern __int64 GameData_22190a8;
 extern __int64 GameData_22190c8;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __attribute__((noreturn)) GameRoutine_f36b00(void);
@@ -119,10 +125,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_f369a0_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_f369a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_f369a0_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm8ELm8EEENS_9allocatorIS3_"
+    "EEE8__appendEm");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6c1f60_alt2() __asm__("GameRoutine_6c1f60");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
@@ -1693,7 +1700,7 @@ __int64 CmdBtlDispos_f35d20(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   }
   do {
     if (v10_.v11 == nullptr) {
-      GameRoutine_60a310(0, a2, a3);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
     }
     (*(void (**)(_QWORD*, __int64))(*v10_.v11 + 48LL))(v10_.v11, v5);
     v5 += 88;
@@ -2549,7 +2556,9 @@ __int64 game_cmdbtl_CmdBtlDispos_CreatePlayer_lambda0_Invoke(__int64 result,
           if (result != 0) {
             v11 = result;
             ++**(_DWORD**)(v9 + 40);
-            result = GameRoutine_932c10(*(_QWORD*)(v9 + 16), a2);
+            result =
+                _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+                    *(_QWORD*)(v9 + 16), a2);
             if ((*(_BYTE*)(a2 + 76) & 2) != 0) {
               v14 = *(__int64**)(v9 + 48);
               v16 = (__int64*)v14[1];
@@ -2574,7 +2583,7 @@ __int64 game_cmdbtl_CmdBtlDispos_CreatePlayer_lambda0_Invoke(__int64 result,
                 }
                 if (v23 != 0) {
                   if (v23 >> 61 != 0) {
-                    GameRoutine_60a210(result);
+                    _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
                   }
                   v24 = fw_memory_HeapManager_Allocate(
                       *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v23, 16, 0);

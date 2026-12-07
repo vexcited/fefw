@@ -28,7 +28,8 @@ extern __int64* GameData_212d458[7];
 extern __int64* GameData_212ebb0[7];
 extern __int64* GameData_212ebe0;
 extern __int64* GameData_212ec18[2];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __n128
 MapSimulator_Destructor_alt1(__int64 a1) __asm__("MapSimulator_Destructor");
 _QWORD* game_hub_MapSimulator_Build_MinimapIcon_alt1(
@@ -57,8 +58,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 bool GameRoutine_d8fca0_alt1(__int64) __asm__("GameHr_d8fca0");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameRoutine_102e7c0_alt1(__int64) __asm__("GameHr_102e7c0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapSimulator_Destructor(__int64 a1);

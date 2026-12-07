@@ -21,7 +21,9 @@ __int64 ItemShopSelectMenu_1873eb0(__int64);
 __int64 GameHr_1874560(_QWORD);
 __int64 GameHr_19ef8e0(_QWORD, _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_8a1dc0(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -54,7 +56,8 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern char GameData_226b338;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 void* ProcItemShopMenu_Unknown67(__int64 a1);
 __int64 ProcItemShopMenu_Unknown151(__int64 a1);
@@ -139,8 +142,8 @@ char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void ItemShopSelectMenu_1874560(_BYTE*, __int64*, char);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -547,7 +550,8 @@ __int64 ProcItemShopMenu_Unknown110(__int64 a1, char a2)
         return 12;
       }
       v9_.v10 = nullptr;
-      GameRoutine_6680e0(v9_.v9, v7 + 1248);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+          v9_.v9, v7 + 1248);
       if (v9_.v10 == v9_.v9) {
         v8 = 32;
       }

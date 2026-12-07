@@ -2,8 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_18b2560(_QWORD* result, _QWORD*);
-__int64 GameRoutine_18ac780(__int64 result);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj54EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj108EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -14,7 +17,7 @@ extern __int64 GameData_212d8b0[3];
 extern __int64 GameData_21319a0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_18b0de0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_gameui_18ae960(_QWORD*, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_gameui_18af480_alt1(_QWORD* a1, __int64* a2, __int64 a3);
@@ -140,7 +143,8 @@ _QWORD* game_gameui_18af480(_QWORD* a1, __int64* a2, __int64 a3)
         else {
           v50_.v53 = nullptr;
         }
-        GameRoutine_18b2560(&v50_.v50, v9 + 2);
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj54EEEEE4swapB8nn210108ERS7_(
+            &v50_.v50, v9 + 2);
         result = v50_.v53;
         if (v50_.v53 == &v50_.v50) {
           v17 = 32;
@@ -181,7 +185,8 @@ _QWORD* game_gameui_18af480(_QWORD* a1, __int64* a2, __int64 a3)
       else {
         v55_.v56 = nullptr;
       }
-      GameRoutine_18b2560(v55_.v55, v50_.v52);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj54EEEEE4swapB8nn210108ERS7_(
+          v55_.v55, v50_.v52);
       if (v55_.v56 == v55_.v55) {
         v18 = 32;
       }
@@ -233,7 +238,7 @@ _QWORD* game_gameui_18af480(_QWORD* a1, __int64* a2, __int64 a3)
             v29 = v27;
           }
           if (v29 >> 58 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v30 = v29 << 6;
           v31 = fw_memory_HeapManager_Allocate(
@@ -512,7 +517,8 @@ __int64 game_gameui_18afc00(__int64 (****a1)(__int64))
     if (v19_.v20 != 0) {
       std___1___shared_weak_count___release_weak(v19_.v20);
     }
-    GameRoutine_18ac780((__int64)&v24_.v24);
+    _ZNSt3__110shared_ptrIN4game11UnrecoveredILj108EEEED2B8nn210108Ev(
+        (__int64)&v24_.v24);
     goto LABEL_40;
   }
   if (((**v5)((__int64)v5) & 1) == 0) {

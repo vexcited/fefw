@@ -112,11 +112,12 @@ unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 unsigned __int64 strlen(const char*);
 void* game_97b2f0(__int64);
 void* game_facility_140c9a0();
-void GameRoutine_19b4ae0(__int64*, _QWORD*);
+void _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj11EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+    __int64*, _QWORD*);
 void MapCombatPrediction_19f34f0(_QWORD*, __int64, __int64);
 void MapCombatPrediction_19f3700(__int64*);
 void __attribute__((noreturn)) GameRoutine_19b4ac0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_705570();
 void __attribute__((noreturn)) GameRoutine_9a0990();
 void __attribute__((noreturn)) String_60a1d0();
@@ -4710,7 +4711,7 @@ __int64 game_19b2e40(_QWORD* a1)
         v125 = v123;
       }
       if (v125 >> 60 != 0) {
-        GameRoutine_60a210(),
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
             v155 =
                 COERCE_AS(__typeof__(v155), PSEUDO_REGISTER(float, "s1", "=w")),
             v173 =
@@ -4962,7 +4963,8 @@ LABEL_233:
   v220_.v221 = v143;
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v143 + 8), 1u,
                             memory_order_relaxed);
-  GameRoutine_19b4ae0(v234_.j, &v220_.v220),
+  _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj11EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+      v234_.j, &v220_.v220),
       v155 = COERCE_AS(__typeof__(v155), PSEUDO_REGISTER(float, "s1", "=w")),
       v173 = COERCE_AS(__typeof__(v173), PSEUDO_REGISTER(float, "s1", "=w")),
       v179 = COERCE_AS(__typeof__(v179), PSEUDO_REGISTER(float, "s1", "=w"));
@@ -5150,7 +5152,8 @@ LABEL_233:
           *(float*)(v172 + 52) = v175;
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v172 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_19b4ae0(v234_.j, &v220_.v220),
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj11EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+              v234_.j, &v220_.v220),
               v155 = COERCE_AS(__typeof__(v155),
                                PSEUDO_REGISTER(float, "s1", "=w")),
               v173 = COERCE_AS(__typeof__(v173),
@@ -5231,7 +5234,8 @@ LABEL_233:
       *(float*)(v178 + 52) = v181;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v178 + 8), 1u,
                                 memory_order_relaxed);
-      GameRoutine_19b4ae0(v234_.j, &v220_.v220),
+      _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj11EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+          v234_.j, &v220_.v220),
           v155 =
               COERCE_AS(__typeof__(v155), PSEUDO_REGISTER(float, "s1", "=w")),
           v173 =
@@ -5667,7 +5671,7 @@ _QWORD* game_19f2c80(_QWORD* a1, _QWORD* a2, unsigned __int16*** a3, int a4,
     }
     if (v17 >> 61 != 0) {
     LABEL_147:
-      GameRoutine_60a210(),
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
           v93 = COERCE_AS(__typeof__(v93),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

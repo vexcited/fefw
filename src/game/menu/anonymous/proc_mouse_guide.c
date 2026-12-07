@@ -8,9 +8,13 @@ __int64 GameHr_1566d90(_QWORD, _QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 ui_1567980(_QWORD);
 __int64 GameRoutine_17a7290(_QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_667ea0(_QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown96(__int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -23,7 +27,8 @@ extern __int64 game_g_game_setting;
 extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_gameui_Header_instance_;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcMouseGuide_Unknown96(__int64 a1);
 __int64 ProcMouseGuide_Unknown112(__int64 a1);
@@ -80,8 +85,9 @@ game_menu_anonymous_ProcMouseGuide_OnInit_closure_Invoke(PSEUDO_X8 x8_,
                                                          __int64 unused_int0,
                                                          int* a1);
 void ProcMouseGuide_17a8800(__int64 a1, const char* a2, int a3, __int64 a4);
-_QWORD* GameRoutine_6680e0_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_6680e0");
+_QWORD* GameRoutine_6680e0_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -117,8 +123,8 @@ char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -227,7 +233,8 @@ __int64 ProcMouseGuide_Unknown96(__int64 a1)
   v9_.v9[0] = GameData_20d0e78;
   v9_.v9[1] = a1;
   v9_.v10 = v9_.v9;
-  GameRoutine_654050(v9_.v9, game_gameui_Footer_instance_ + 448);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v9_.v9, game_gameui_Footer_instance_ + 448);
   if (v9_.v10 == v9_.v9) {
     v4 = 32;
   }

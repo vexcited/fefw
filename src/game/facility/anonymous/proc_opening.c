@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_facility_ReleaseGroups(void);
@@ -25,7 +27,8 @@ __int64 ProcOpening_Destructor(__int64* a1);
 __int64 ProcOpening_DeletingDestructor(__int64* a1);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
                                                       _QWORD);
-__int64 GameRoutine_1488900();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj31EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 llvm_libcxx_21_libcxx_include___functional_1795980(__int64, int,
                                                            __int64);
 __int64 GameHr_1952d00(__int64, __int64, __int64);
@@ -84,7 +87,8 @@ extern char GameData_1a9f09e;
 extern char GameData_1afe562[];
 unsigned __int64 strlen(const char*);
 void SceneManager_138d7c0(__int64, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -230,7 +234,7 @@ __int64 (***game_facility_anonymous_ProcOpening_PlayMotion(__int64 a1))()
   do {
     if (v33_.v36 == nullptr) {
     LABEL_47:
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     ((void (*)(__int64 (***)(void), __int64))(*v33_.v36)[6])(
         v33_.v36, *(_QWORD*)(v18 + 200) + v20);
@@ -807,7 +811,8 @@ __int64 ProcOpening_Destructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister(v3);
-  return GameRoutine_658c00(a1 - 8);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 8);
 }
 
 __int64 ProcOpening_DeletingDestructor(__int64* a1)
@@ -848,7 +853,8 @@ __int64 ProcOpening_DeletingDestructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister(v3);
-  GameRoutine_658c00(a1 - 8);
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 8);
   v8 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v8 = 56;

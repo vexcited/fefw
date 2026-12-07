@@ -24,7 +24,8 @@ extern __int64 (*game_facility_anonymous_EventMemoryMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) GameRoutine_19e5e30(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64* game_facility_anonymous_EventMemoryMenuItem_EventMemoryMenuItem_alt1(
     __int64 a1) __asm__("game_facility_anonymous_EventMemoryMenuItem_"
                         "EventMemoryMenuItem");
@@ -43,8 +44,8 @@ void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 void __attribute__((noreturn))
 GameRoutine_19e5e30_alt1() __asm__("GameRoutine_19e5e30");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_facility_anonymous_EventMemoryMenuItem_EventMemoryMenuItem(

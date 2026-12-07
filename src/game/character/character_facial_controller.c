@@ -7,7 +7,7 @@ __int64 CharacterTrailModule_d3d960(__int64, __int64);
 __int64 FileManager_10e120(_QWORD, _QWORD);
 __int64 GameHr_10adb80(_QWORD, _QWORD, long double);
 __int64 GameHr_10b39a0(_QWORD);
-__int64 GameRoutine_118ff0(_QWORD);
+__int64 _Z15GameStub_118ff0m(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN GameData_1a8e4ab;
 extern _UNKNOWN GameData_1aa1728;
@@ -1176,7 +1176,7 @@ __n128 CharacterFacialController_Destructor(__int64 a1)
   *(_QWORD*)(a1 + 56) = GameData_2008fd0;
   CharacterFacialController_10b2a20(a1);
   if (*(_BYTE*)(a1 + 312) == 1) {
-    v3 = GameRoutine_118ff0(GameData_2265eb0);
+    v3 = _Z15GameStub_118ff0m(GameData_2265eb0);
     FileManager_10e120(v3, a1 + 296);
     *(_BYTE*)(a1 + 312) = 0;
   }

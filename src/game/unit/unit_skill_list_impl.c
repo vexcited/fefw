@@ -2,9 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_66dd60(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        _QWORD, _QWORD, _QWORD);
 __int64 Unit_6c9cf0(_QWORD, _QWORD);
-__int64 GameRoutine_6e3d00(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_6fc510(_QWORD);
 __int64 GameHr_6fc650(_QWORD);
 __int64 MapUtil_7536a0(_QWORD);
@@ -358,8 +362,9 @@ __int64* UnitSkillList_859210(__int64 a1, unsigned int* a2);
 __int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameHr_6fc510");
 __int64 game_Unit_SkillList_CountActive_alt1(__int64, _QWORD*) __asm__(
     "game_Unit_SkillList_CountActive");
-void GameRoutine_66dd60_alt1(__int64*, unsigned __int64,
-                             _DWORD*) __asm__("GameRoutine_66dd60");
+void GameRoutine_66dd60_alt1(__int64*, unsigned __int64, _DWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
+    "EEE8__appendEmRKS3_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64
@@ -2030,7 +2035,8 @@ __int64 UnitSkillList_84cc00(__int64* a1, _DWORD* a2, char a3)
     }
     else {
     LABEL_24:
-      GameRoutine_6e3d00(a1 + 4, a2);
+      _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+          a1 + 4, a2);
       v22 = (unsigned int)*a2;
       v23 = *a1;
       v24 = (v22 >> 5) & 0x7F;
@@ -2046,7 +2052,8 @@ __int64 UnitSkillList_84cc00(__int64* a1, _DWORD* a2, char a3)
       }
       else {
         v35 = 0;
-        GameRoutine_66dd60(a1, v24 + 1 - v25, &v35);
+        _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+            a1, v24 + 1 - v25, &v35);
         v23 = *a1;
         v26 = (v22 >> 5) & 0x7F;
         v27 = 1 << v22;

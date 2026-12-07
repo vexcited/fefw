@@ -58,7 +58,9 @@ void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 const char* SpineSlotChecker_19233d0(const char* result);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 AssetTableFile_7e7620(__int64 result, __int64);
 __int64 AssetTableFile_7e7b20(__int64 result, unsigned __int64*);
@@ -889,7 +891,8 @@ LABEL_86:
     v42 = (__int64)f_.v52;
     goto LABEL_83;
   }
-  GameRoutine_64df20(a1, v9, v10);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+      a1, v9, v10);
   if ((f_.v50 & 1) != 0) {
     goto LABEL_92;
   }

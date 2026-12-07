@@ -17,7 +17,8 @@ __attribute__((swiftcall)) void GameRoutine_936f60(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
                                             _QWORD);
 struct PseudoSret GameRoutine_93e420(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ConvergeConst_8e68e0_alt3(__int64 a1, __int64 a2,
                                   __int64 a3) __asm__("ConvergeConst_8e68e0");
 _QWORD* game_ConvergeConst_Depository_Clone_lambda1_Invoke(__int64 a1,
@@ -50,7 +51,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64* game_g_empty_item_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_8f6950(void);
 __int64 game_ConvergeConst_Part3ItemAdjuster_CheckAndAdjustAfterCommit_alt1(
     __int64 result,
@@ -125,13 +127,13 @@ __attribute__((swiftcall)) void game_UnitUtil_UniqueMap_Commit_89abc0_alt1(
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 void GameRoutine_89d1e0_alt1(__int64) __asm__(
     "game_TransporterConst_List_Impl_UpdateMerge");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ConvergeConst_8e68e0(unsigned __int8 a1, __int64 a2, __int64 a3);
 void game_ConvergeConst_Depository_Merge_lambda0_Invoke(__int64 a1, __int64 a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_8f6950_alt1() __asm__("GameRoutine_8f6950");
 void game_ConvergeConst_Part3ItemAdjuster_CheckBeforeCommit_lambda0_Invoke(
@@ -144,7 +146,8 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*GameData_1fac720[])();
 extern __int64 (*GameData_1fac770[])();
 extern __int64 (*game_ConvergeConst_CompData_vtable[])();
-void GameRoutine_8301a0(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj12EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 void __attribute__((noreturn)) GameRoutine_8ed650();
 __int64 ConvergeConst_8e61e0(__int64 a1, __int64 a2);
 
@@ -373,7 +376,8 @@ __int64 ConvergeConst_8e61e0(__int64 a1, __int64 a2)
         }
         if (v44 < v28) {
         LABEL_62:
-          GameRoutine_8301a0((__int64*)(a1 + 32), v44);
+          _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj12EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+              (__int64*)(a1 + 32), v44);
         }
       }
       v28 = *(_QWORD*)(a1 + 40);

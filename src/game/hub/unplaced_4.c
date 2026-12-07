@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* game_zview_d57520(_QWORD* result, __int64, char, float32x4_t*);
 __attribute__((swiftcall)) void game_hub_fb48a0(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void RouteNavMesh_fe7000(PSEUDO_X8, _QWORD*,
@@ -26,7 +28,7 @@ __int64 GameHr_d7ff80(__int64, __int64*);
 __int64 GameHr_d8b5b0();
 __int64 GameHr_d8b680();
 __int64 GameHr_d8b6c0();
-__int64 GameRoutine_d8b700();
+__int64 _Z15GameStub_d8b700m();
 __attribute__((swiftcall)) void GameHr_d95720(PSEUDO_X8, __int64, long double);
 __int64 GameHr_efbda0(_QWORD*);
 __int64 GameHr_f71d40(__int64, __int64, __int64);
@@ -433,7 +435,8 @@ void game_hub_d5c4a0(__int64* a1, __int64* a2, __int64* a3, long double a4,
         return;
       }
       v25 = a2;
-      GameRoutine_64df20(a2, a3[2], a3[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          a2, a3[2], a3[1]);
     }
     a2 = v25;
     goto LABEL_31;
@@ -1484,7 +1487,7 @@ __int64 game_hub_d856f0(__int64 a1)
     GameData_2212498 = 0;
     GameData_2212488 = 0;
     GameData_2212408 = 0;
-    GameData_2212410 = (__int64)GameRoutine_d8b700;
+    GameData_2212410 = (__int64)_Z15GameStub_d8b700m;
     __cxa_guard_release((__int64)&GameData_22124c0);
   }
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

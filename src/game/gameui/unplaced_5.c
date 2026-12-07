@@ -43,7 +43,8 @@ float LayoutAccessor_15638b0(__int64*, char*, char);
 unsigned __int16* Dir_70d7a0(unsigned __int16* result);
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 void game_156c5d0(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _DWORD* game_gameui_157b310(__int64* a1, unsigned __int16* a2, __int64 a3);
@@ -86,7 +87,7 @@ _DWORD* game_gameui_157b310(__int64* a1, unsigned __int16* a2, __int64 a3)
     v8 = v6;
     v7 = *(_QWORD*)(a3 + 32);
     if (v7 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     return (_DWORD*)(*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(
         v7, &v8);

@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_188aa00(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_telop_1760e40(__int64, unsigned int);
 __int64 game_telop_1762890(__int64, unsigned int);
 __int64 GameRoutine_1889ae0(_QWORD, _QWORD);
@@ -16,8 +18,9 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 __int64 TelopDivinationResult_Unknown57(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*,
-                        _QWORD*) __asm__("GameRoutine_9b8fe0");
+GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_"
+    "ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
 __int64* GameRoutine_1760e40_alt1(__int64,
                                   unsigned int) __asm__("game_telop_1760e40");

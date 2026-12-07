@@ -5,8 +5,10 @@
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 AnimalPoolMenu_1862a60(_QWORD);
 __int64 GameRoutine_1862ec0(_QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -22,7 +24,9 @@ __int64 ProcDeleteAnimalMenu_Unknown149(__int64 a1, __int64 a2, __int64 a3,
                                         __int64 a4, int a5, int a6);
 bool ProcDeleteAnimalMenu_Unknown150(__int64 a1, _DWORD* a2, _DWORD* a3);
 __int64 ProcDeleteAnimalMenu_Unknown151(__int64 a1);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
 __int64
 game_menu_anonymous_ProcDeleteAnimalMenu_CreateBind_closure_Invoke(__int64 a1,
@@ -50,10 +54,15 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
 bool GameHr_19efcc0(unsigned __int8**, unsigned __int8**);
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -181,7 +190,8 @@ game_menu_anonymous_ProcDeleteAnimalMenu_CreateBind_closure_Invoke(__int64 a1,
   result = game_menu_Dialog__CreateBind_game_menu_Dialog(v2, &v7);
   if (result != 0) {
     v5_.v6 = nullptr;
-    GameRoutine_6680e0(v5_.v5, result + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v5_.v5, result + 1248);
     result = (__int64)v5_.v6;
     if (v5_.v6 == v5_.v5) {
       v4 = 32;

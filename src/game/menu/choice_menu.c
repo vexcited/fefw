@@ -24,7 +24,8 @@ extern __int64* GameData_212d630[11];
 extern char GameData_2262914;
 extern int game_script_hub_talk_g_choice_menu_result;
 void __attribute__((noreturn)) String_60a1d0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60f930(void);
 __int64 ChoiceMenu_16e7e00_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                                 __int64 a5) __asm__("ChoiceMenu_16e7e00");
@@ -36,8 +37,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_60f930_alt1() __asm__("GameRoutine_60f930");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

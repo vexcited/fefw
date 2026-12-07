@@ -60,8 +60,10 @@ extern __int64 GameData_21ed090;
 extern __int64 GameData_2235e30;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern int GameData_21d92e0;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_e30420(void);
 __int64 CombatLegionManager_e2bfa0(_QWORD* a1);
 __int64 CombatLegionManager_e2c0e0(__int64 result);
@@ -110,8 +112,8 @@ extern __int128 GameData_1a83570;
 extern __int64 (*GameData_1fe3c40[])();
 extern __int64 fw_memory_g_heap_manager;
 void game_e9f200(__int64);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) GameRoutine_a78a90(_QWORD);
 void __attribute__((noreturn)) GameRoutine_cdcc10(_QWORD);
 void __attribute__((noreturn)) GameRoutine_e2fbc0(long double);
@@ -146,8 +148,8 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void CombatLegionManager_e2ca80_alt1(__int64) __asm__(
     "CombatLegionManager_e2ca80");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_e2fbc0_alt1() __asm__("GameRoutine_e2fbc0");
 void __attribute__((noreturn))
@@ -2882,7 +2884,7 @@ __attribute__((swiftcall)) void CombatLegionManager_e2dfe0(PSEUDO_X8 x8_,
             }
             if (v21 >> 60 != 0) {
             LABEL_71:
-              GameRoutine_60a210(v3);
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(v3);
             }
             v22 = v5;
             v23 = v10;
@@ -3099,7 +3101,7 @@ _QWORD* game_combat_CombatLegionManager_SetAllSoundEnable(_QWORD* a1,
           v28 = *v7;
           if (v25_.v26 == nullptr) {
           LABEL_38:
-            GameRoutine_60a310(v9, a2);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v9, a2);
           }
           (*(void (**)(_QWORD*, __int64*))(*v25_.v26 + 48LL))(v25_.v26, &v28);
         }

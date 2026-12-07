@@ -13,7 +13,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 GameManager_a2cf60(__int64 result, __int64, _BYTE*, float);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GmapSound_1531270_alt1(_QWORD,
                                long double) __asm__("GmapSound_1531270");
@@ -64,7 +64,9 @@ void game_gmap_GmapSound_Impl_HadesAtmos_getBgmVolumeTarget(__int64 a1);
 void GmapSound_15317a0(_BYTE* a1);
 __attribute__((swiftcall)) void game_gmap_13408e0(PSEUDO_X8, _QWORD);
 __int64* GameHr_714e40();
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 GameRoutine_60a020_alt1(__int64, __int64) __asm__("GameRoutine_60a020");
 __int64
 snd_fnd_WeakHandle_isValid_alt1(__int64*) __asm__("snd_fnd_WeakHandle_isValid");

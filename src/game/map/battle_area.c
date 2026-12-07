@@ -8,7 +8,9 @@ __int64 BattleArea_8bf0e0_alt1(_QWORD, _QWORD, _QWORD, _QWORD,
                                _QWORD) __asm__("BattleArea_8bf0e0");
 __int64 GameRoutine_8bf520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD);
-__int64 GameRoutine_9ba840(_QWORD);
+__int64
+    _ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj10ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 Impl_9baec0(void);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -45,7 +47,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212c930;
 extern __int64* GameData_212ce98[2];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __n128 BattleArea_8b9d00(__int64 a1);
 __int64 BattleArea_8bc350_alt1() __asm__("BattleArea_8bc350");
 __int64 BattleArea_8bc4c0(__int64 a1, __int64 a2);
@@ -79,8 +82,12 @@ __int64 BattleInfo_79c940(__int64, unsigned int*);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
-__int64 GameRoutine_74cd60(__int64*);
-__int64 GameRoutine_9ba840_alt1(__int64*) __asm__("GameRoutine_9ba840");
+__int64
+_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
+__int64 GameRoutine_9ba840_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj10ELm1ELm1EEENS_9allocatorIS3_"
+    "EEE19__add_back_capacityEv");
 __int64 IDeploy_7480e0(__int64, int, int, int*);
 __int64 Registration_a5aca0(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -123,7 +130,7 @@ extern __int64 GameData_21ca2e8;
 float Height_7c4d10(__int64, float, float);
 float32x4_t GameRoutine_8bce30(float32x2_t*, double, double, long double,
                                double, long double, long double);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_74e1f0();
 __int64 BattleArea_8b9f80(__int64 a1, __int64 a2, double a3, double a4,
                           long double a5, double a6, long double a7,
@@ -151,7 +158,9 @@ __int64 Impl_9baec0_alt1(__int64 result,
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void GameRoutine_9b9cb0_alt1(__int64, float32x4_t*,
                              float32x4_t*) __asm__("game_9b9cb0");
-void GameRoutine_9ba840_alt2(__int64*) __asm__("GameRoutine_9ba840");
+void GameRoutine_9ba840_alt2(__int64*) __asm__(
+    "_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj10ELm1ELm1EEENS_9allocatorIS3_"
+    "EEE19__add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_map_BattleArea_CreateBorder(__int64 a1);
@@ -1702,7 +1711,7 @@ LABEL_238:
             }
             if (v263 >> 62 != 0) {
             LABEL_474:
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v264 = fw_memory_HeapManager_Allocate_alt2(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v263, 16, 0);

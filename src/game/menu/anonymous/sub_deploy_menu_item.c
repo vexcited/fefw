@@ -18,12 +18,15 @@ extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_21319c8[3];
 extern int game_g_shared_system_skills;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 bool SubDeployMenuItem_159ede0(_BOOL8 result);
 __int64 SubDeployMenuItem_185cd60(_QWORD* a1);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
-__int64 GameRoutine_15b5f20(__int64);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 extern __int64 GameData_212dbb8[9];
 extern __int64 GameData_2131910[19];
 extern char game_facility_g_unknown_2259368;
@@ -160,7 +163,8 @@ __int64 SubDeployMenuItem_Unknown6(__int64 a1)
   v6_.v7 = v6_.v6;
   v6_.v6[0] = GameData_2131910[0] + 16;
   v6_.v6[1] = &v8;
-  GameRoutine_15b5f20((__int64)v6_.v6);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v6_.v6);
   if (v6_.v7 == v6_.v6) {
     v4 = 32;
     goto LABEL_9;

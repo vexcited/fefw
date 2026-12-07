@@ -75,8 +75,9 @@ void GameHr_d90ea0(__int64, __int64);
 void GameRoutine_ee3be0(char*, char*, __int64, char);
 void GameHr_ee6e80(char*, char*, __int64, char);
 void GameHr_ee85a0(char*, char*, __int64, char, __n128);
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_dd28c0();
 void __attribute__((noreturn)) GameRoutine_ee3450();
 void __attribute__((noreturn)) GameRoutine_ee3470();
@@ -1343,7 +1344,7 @@ LABEL_51:
             }
             if (v114 >> 60 != 0) {
             LABEL_430:
-              GameRoutine_60a210(),
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                   v158 = COERCE_AS(
                       __typeof__(v158),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2667,7 +2668,7 @@ LABEL_387:
         }
       }
     LABEL_429:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v158 = COERCE_AS(__typeof__(v158),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v78 = COERCE_AS(__typeof__(v78),
@@ -3103,7 +3104,7 @@ void game_hub_FastTravelManager_RefreshTravelList_lambda2_Invoke(__int64 a1,
             v53 = v51;
           }
           if (v53 >> 60 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v54 = fw_memory_HeapManager_Allocate_alt1(*v40, 16 * v53, 16, 0);
           v55 = (__int64*)&v50[v54];

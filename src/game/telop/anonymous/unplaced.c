@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_7fb7c0(__int64* result, __int64, __int64,
-                            unsigned __int64);
+__int64*
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+    __int64* result, __int64, __int64, unsigned __int64);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_67ed20(_QWORD*);
@@ -212,7 +213,7 @@ LABEL_16:
   v99_.v101 = 0;
   v99_.v102 = 0;
   if (&v99_.v99 != (__int64*)(v11 + 1072)) {
-    GameRoutine_7fb7c0(
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
         &v99_.v99, *(_QWORD*)(v11 + 1072), *(_QWORD*)(v11 + 1080),
         (__int64)(*(_QWORD*)(v11 + 1080) - *(_QWORD*)(v11 + 1072)) >> 2);
   }
@@ -265,7 +266,7 @@ LABEL_16:
   v99_.v109 = v24;
   v99_.v110 = v25;
   if (&v87_.v87 != (__int64*)(v6 + 1072)) {
-    GameRoutine_7fb7c0(
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
         &v87_.v87, *(_QWORD*)(v6 + 1072), *(_QWORD*)(v6 + 1080),
         (__int64)(*(_QWORD*)(v6 + 1080) - *(_QWORD*)(v6 + 1072)) >> 2);
   }

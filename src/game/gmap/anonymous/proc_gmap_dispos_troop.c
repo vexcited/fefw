@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_ProcInst_Unregister(__int64 result);
-__n128 GameRoutine_658c00(_QWORD*);
+__n128
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_204ae20[])();
 extern __int64 (*game_ProcInst_vtable[])();
@@ -11,7 +13,9 @@ extern __int64 (*game_gmap_anonymous_ProcGmapDisposTroop_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __n128 ProcGmapDisposTroop_Destructor_alt1(__int64 a1) __asm__(
     "ProcGmapDisposTroop_Destructor");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcGmapDisposTroop_Destructor(__int64 a1);

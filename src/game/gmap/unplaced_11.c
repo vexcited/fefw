@@ -19,7 +19,9 @@ __int64 GameHr_133e110(void);
 
 __int64 GameHr_1545120(_QWORD, _QWORD);
 
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 
 __int64 Impl_13261c0(__int64);
 
@@ -213,7 +215,8 @@ extern const char GameData_1afaabd[];
 
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 
-void GameRoutine_6e5a40(__int64*, unsigned __int64, _DWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+    __int64*, unsigned __int64, _DWORD*);
 
 void GameSubquestData_125b340(__int64, __int64*, __int64);
 
@@ -861,7 +864,8 @@ __int64 game_gmap_1729620(__int64 a1)
   *(_QWORD*)(v2 + 176) = game_menu_MenuInput_InputUnknown00_ptr_20b3a18;
   *(_QWORD*)(v2 + 792) = *(_QWORD*)(v2 + 784);
   *(_QWORD*)(v2 + 816) = *(_QWORD*)(v2 + 808);
-  GameRoutine_6e5a40((__int64*)(v2 + 784), 1u, &v35_.v35);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+      (__int64*)(v2 + 784), 1u, &v35_.v35);
   v11 = *(_QWORD*)(v2 + 816);
   v12 = *(_QWORD*)(v2 + 808);
   LODWORD(v35_.v35) = 0;
@@ -869,7 +873,8 @@ __int64 game_gmap_1729620(__int64 a1)
   v13 = v14 == 0;
   v15 = v14 >> 2;
   if (v13) {
-    GameRoutine_6e5a40((__int64*)(v2 + 808), 1 - v15, &v35_.v35);
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        (__int64*)(v2 + 808), 1 - v15, &v35_.v35);
   }
   else if (v15 >= 2) {
     *(_QWORD*)(v2 + 816) = v12 + 4;

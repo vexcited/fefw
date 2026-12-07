@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1269740(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj40EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 extern _UNKNOWN GameData_21ed530;
@@ -11,7 +13,8 @@ extern __int64 (*GameData_201df08[])();
 extern __int64 game_GameModeData_instance_;
 extern int GameData_21ed528;
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release(__int64);
 __int64 game_12571e0(__int64* a1);
 
@@ -58,7 +61,8 @@ __int64 game_12571e0(__int64* a1)
   if (v1 == 1) {
     f_.v22 = GameData_201df08;
     f_.v24 = (unsigned __int64*)&f_.v22;
-    GameRoutine_1269740(&f_.v22, f_.v20),
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj40EEEEE4swapB8nn210108ERS7_(
+        &f_.v22, f_.v20),
         v13 = COERCE_AS(__typeof__(v13),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     if (f_.v24 == (unsigned __int64*)&f_.v22) {
@@ -88,7 +92,8 @@ __int64 game_12571e0(__int64* a1)
   }
   f_.v22 = GameData_201de78;
   f_.v24 = (unsigned __int64*)&f_.v22;
-  GameRoutine_1269740(&f_.v22, f_.v20),
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj40EEEEE4swapB8nn210108ERS7_(
+      &f_.v22, f_.v20),
       v13 = COERCE_AS(__typeof__(v13),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   if (f_.v24 == (unsigned __int64*)&f_.v22) {
@@ -153,7 +158,7 @@ LABEL_19:
         f_.v26[0] = v4 & 1;
         f_.v25[0] = (v14 != 0) & (unsigned __int8)v13;
         if (f_.v21 == nullptr) {
-          GameRoutine_60a310(),
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
               v13 = COERCE_AS(__typeof__(v13),
                               PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
         }

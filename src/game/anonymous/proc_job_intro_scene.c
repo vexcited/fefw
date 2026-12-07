@@ -6,7 +6,9 @@ __int64 SceneManager_138a5a0(_QWORD);
 __int64 GameHr_14869b0(_QWORD);
 __int64 GameRoutine_1487e00(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(_QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_6c3050(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_Unit_Destroy_Unit(_QWORD);
@@ -60,7 +62,9 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 void FacilitySceneBase_1958ed0(__int64, __int64);
 void GameHr_6c3050(__int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcJobIntroScene_Destructor(__int64 a1);
 
 void ProcJobIntroScene_Destructor(__int64 a1)

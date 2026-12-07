@@ -185,7 +185,7 @@ __int64 ProcProcurementSeq_DeletingDestructor_10214e0();
 __int64 GameHr_1021500();
 __int64 GameHr_10215d0();
 __int64 GameHr_10217c0();
-__int64 GameRoutine_10297a0();
+__int64 _Z16GameStub_10297a0m();
 __int64 GameHr_1033840();
 __int64 GameRoutine_104bf20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_195a410(_QWORD);
@@ -200,10 +200,10 @@ void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
-__int64 GameRoutine_65a7c0(_QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
-__int64 GameRoutine_7a8520(void);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
+__int64 _ZN4game12HashString32EPKc(void);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameHr_efb6f0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_f88b70(__int64, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_fc3b20(__int64);
@@ -767,7 +767,7 @@ __int64 GameHr_1020f60(__int64 a1)
   *(_QWORD*)(v2 + 16) = GameData_1f8f7e8;
   *(_QWORD*)(v2 + 40) = "NULL";
   *(_QWORD*)(v2 + 48) = 0;
-  GameRoutine_65a7c0(v2 + 16);
+  _ZN4game8ProcInst8RegisterEv(v2 + 16);
   *(_WORD*)(v2 + 168) = 0;
   *(_QWORD*)(v2 + 208) = 0;
   *(_QWORD*)(v2 + 224) = 0;
@@ -807,7 +807,7 @@ __int64 GameHr_10289e0(__int64 a1)
     GameData_22342f0 = 0;
     GameData_2234330 = 0;
     GameData_2234298 = 0;
-    GameData_22342a0 = (__int64)GameRoutine_10297a0;
+    GameData_22342a0 = (__int64)_Z16GameStub_10297a0m;
     GameData_2234320 = 0;
     GameData_2234328 = 0;
     GameData_2234318 = 0;
@@ -836,7 +836,7 @@ __int64 GameHr_10289e0(__int64 a1)
   *(_QWORD*)(v2 + 88) = 0;
   *(_QWORD*)v2 = v3 + 16;
   *(_QWORD*)(v2 + 8) = 0;
-  GameRoutine_65a7c0(v2);
+  _ZN4game8ProcInst8RegisterEv(v2);
   *(_QWORD*)v2 = GameData_2002a88;
   return ProcInst_657850(v2, &GameData_2234290, "ProcSimulationDungeonDispos",
                          1, a1);
@@ -893,7 +893,7 @@ __int64 GameHr_1033670(__int64 a1, int a2)
   *(_QWORD*)(v4 + 88) = 0;
   *(_QWORD*)v4 = v5 + 16;
   *(_QWORD*)(v4 + 8) = 0;
-  result = GameRoutine_65a7c0(v4);
+  result = _ZN4game8ProcInst8RegisterEv(v4);
   *(_DWORD*)(v4 + 152) = a2;
   *(_QWORD*)v4 = GameData_2003110;
   if (a1 != 0) {
@@ -905,7 +905,7 @@ __int64 GameHr_1033670(__int64 a1, int a2)
     *(_QWORD*)(a1 + 40) = v4;
     *(_QWORD*)(v4 + 24) = "BuildSceneSeq";
     *(_QWORD*)(v4 + 32) = a1;
-    *(_DWORD*)(v4 + 140) = GameRoutine_7a8520();
+    *(_DWORD*)(v4 + 140) = _ZN4game12HashString32EPKc();
     *(_QWORD*)(v4 + 64) = 0;
     *(_QWORD*)(v4 + 72) = 24;
     *(_QWORD*)(v4 + 80) = 1;

@@ -29,7 +29,8 @@ extern __int64 game_RelianceCheck_unknown_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern char GameData_2166cf2;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6c1f60(_QWORD);
 __int64
 VolunteerArgs_Unknown2_alt1(_QWORD* a1) __asm__("VolunteerArgs_Unknown2");
@@ -80,7 +81,8 @@ extern __int64 game_hub_ProgressEventView_instance_;
 extern __int64* GameData_2130e70;
 extern __int64* game_map_MapRandom_instance__ptr[3];
 float GameHr_143f400(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_94e420(void);
 void VolunteerArgs_946ed0();
 void VolunteerArgs_947000();
@@ -146,8 +148,8 @@ Dir_70d7a0_alt1(unsigned __int16* result) __asm__("Dir_70d7a0");
 void SceneTalk_1497180_alt1(unsigned __int8*, __int64, unsigned __int64,
                             __int64, __int64, unsigned __int64,
                             int) __asm__("SceneTalk_1497180");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -155,8 +157,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_telop_1741620(__int64, __int64*, char);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6c1f60_alt1() __asm__("GameRoutine_6c1f60");
 void __attribute__((noreturn))

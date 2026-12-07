@@ -4,7 +4,9 @@
 
 __int64 Config_bc7520(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_dbc2c0(_QWORD*, __int64);
 __int64 GameHr_e02a40(__int64);
 __int64 MapAnimModule_c08540(_QWORD, _QWORD, _QWORD, _QWORD, double);
@@ -30,8 +32,9 @@ __int64 HubObjectNatives_dfd9e0(__int64 a1);
 _QWORD*
 HubObjectNatives_dfdb40_alt1(_QWORD* a1,
                              _QWORD* a2) __asm__("HubObjectNatives_dfdb40");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 GameHr_c08540(__int64, __int64, __int64, unsigned int, float);

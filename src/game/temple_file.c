@@ -13,7 +13,8 @@ extern __int64 GameData_21f4358;
 extern __int64 GameData_21f4360;
 extern __int64 GameData_21f4368;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(void);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_95acb0(void);
 void TempleFile_Unknown4();
 void TempleFile_Unknown5();
@@ -22,8 +23,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_95acb0_alt1() __asm__("GameRoutine_95acb0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -2,13 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_ProcList_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ProcList_Destructor(__int64 a1);
 __int64 ProcList_Unknown2(__int64 result);
 
@@ -82,7 +85,8 @@ LABEL_18:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 ProcList_Unknown2(__int64 result)
@@ -116,7 +120,7 @@ __int64 ProcList_Unknown2(__int64 result)
       v17 = v2;
       v11 = *(_QWORD*)(v3 + 48 * v5 + 32);
       if (v11 == 0) {
-        GameRoutine_60a310(0);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
       }
       result =
           (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v11 + 48LL))(v11, &v17);

@@ -5,7 +5,9 @@
 __int64 game_120dd60(_QWORD);
 __int64 GameHr_17b9400(_QWORD, _QWORD);
 __int64 GameHr_197f100(_QWORD, _QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 Dir_70e760(_QWORD, _QWORD);
 __int64 GameHr_869d10(_QWORD);
 __int64 GameHr_8ab560(_QWORD);
@@ -69,7 +71,9 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure2_Invoke();
 __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure3_Invoke(__int64 a1,
                                                                   __int64 a2);
 __int64 game_menu_anonymous_ProcNextSeq_CheckFree_closure4_Invoke();
-_QWORD* GameRoutine_658c00(_QWORD* result);
+_QWORD*
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD* result);
 _QWORD* RouteMenuItem_166e450(__int64, char**, __int64, __int64, __int64);
 __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     __int64, signed int, __int64, __int64))();
@@ -119,7 +123,9 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 ProcNextSeq_16b06e0();
 _QWORD* RouteMenuItem_166e450_alt1(__int64, __int64, __int64, __int64,
                                    __int64) __asm__("RouteMenuItem_166e450");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcNextSeq_Destructor(__int64 a1);
 
 __int64 game_menu_anonymous_ProcNextSeq_CheckNextFree(__int64 a1)
@@ -872,7 +878,8 @@ LABEL_19:
   v17[1] = game_sound_PlayDecideLightSe_ptr[0];
   v20[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   v20[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(v20, v7 + 1152);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v20, v7 + 1152);
   if (v21 == v20) {
     v12 = 32;
   }

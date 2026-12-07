@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_74e080(_QWORD, _QWORD);
-__int64 GameRoutine_f4c840(_QWORD);
+__int64 _Z21GameMapDestroy_f4c840m(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1ff5668[])();
 extern __int64 (*game_map_MapPanelTutorial_vtable[])();
@@ -24,7 +24,7 @@ __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
                                                  _QWORD, double, float);
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_64dfe0(_QWORD, _QWORD);
 __int64 GameHr_f155c0(_QWORD);
 __int64 game_map_f54fe0(_QWORD);
@@ -51,7 +51,8 @@ extern __int64* GameData_212d1e0[2];
 extern __int64* GameData_212f8b0[14];
 extern __int64 GameData_212d020[5];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void MapPanelTutorial_Unknown3(__int64 a1);
 _BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameHr_74e080");
@@ -70,7 +71,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void snd_Fade_Fade_10c910(__int64, int);
 void MapPanelTutorial_Unknown4(_QWORD* a1);
-void GameRoutine_f4c840_alt1(_QWORD*) __asm__("GameRoutine_f4c840");
+void GameRoutine_f4c840_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f4c840m");
 void MapPanelTutorial_DeletingDestructor(__int64 a1);
 
 void MapPanelTutorial_Unknown3(__int64 a1)
@@ -277,7 +278,7 @@ void MapPanelTutorial_Unknown3(__int64 a1)
     v10 = *v9++;
     v111[0] = v10;
     if ((_QWORD)v120 == 0) {
-      GameRoutine_60a310(0, v4, v5);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v4, v5);
     }
     (*(void (**)(_QWORD, _QWORD*))(*(_QWORD*)v120 + 48LL))(v120, v111);
   } while (v9 != v8);
@@ -656,7 +657,7 @@ LABEL_22:
                      "SE_SYS_AttentionSign", v111, &v117, 0, 65537, 0, 0.0,
                      0x1.0000000000000p+0);
     snd_Fade_Destroy_Fade(&v117);
-    GameRoutine_112180(v1 + 40, v113);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v1 + 40, v113);
   }
 LABEL_111:
   if (v141 != 0) {
@@ -1061,7 +1062,7 @@ void MapPanelTutorial_Unknown4(_QWORD* a1)
 __int64 MapPanelTutorial_Destructor(_QWORD* a1)
 {
   *a1 = game_map_MapPanelTutorial_vtable;
-  return GameRoutine_f4c840(a1[3]);
+  return _Z21GameMapDestroy_f4c840m(a1[3]);
 }
 
 void MapPanelTutorial_DeletingDestructor(__int64 a1)

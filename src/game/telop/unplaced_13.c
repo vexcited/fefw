@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* Se_80e330(__int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 strlen_plt(_QWORD);
@@ -429,7 +431,8 @@ __int64 game_telop_1377920(__int64 a1, __int64 a2)
       *(_QWORD*)(v6 + 864) = v67_.v69;
       goto LABEL_72;
     }
-    GameRoutine_64df20(v49, (__int64)v67_.v69, (unsigned __int64)v67_.v68);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v49, (__int64)v67_.v69, (unsigned __int64)v67_.v68);
   }
   if (v67_.v69 != nullptr) {
     v53 = 128;
@@ -497,8 +500,8 @@ LABEL_85:
     SpineModel_64dde0((__int64*)(v6 + 824), (__int64)v61, v62);
   }
   else if ((v67_.v67 & 1) != 0) {
-    GameRoutine_64df20((_QWORD*)(v6 + 824), (__int64)v67_.v69,
-                       (unsigned __int64)v67_.v68);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        (_QWORD*)(v6 + 824), (__int64)v67_.v69, (unsigned __int64)v67_.v68);
   }
   else {
     v60 = v67_.v68;

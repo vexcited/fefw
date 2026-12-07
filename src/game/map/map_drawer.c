@@ -21,7 +21,9 @@ __int64 GameRoutine_6fb960(_QWORD, _QWORD);
 __int64 GameHr_965080(_QWORD);
 __int64 EffectConst_965ec0(_QWORD);
 __int64 GameHr_9acba0(_QWORD);
-__int64 GameRoutine_9acc80(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj3EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 MapDrawer_8084c0_alt1(_QWORD) __asm__("MapDrawer_8084c0");
 __int64 MapOnMapInfo_16012a0(__int64);
 __int64 PrimitiveDrawManager_19935e0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -57,7 +59,8 @@ extern __int64* GameData_212d570[7];
 extern int GameData_21d92e0;
 struct PseudoSret snd_playAt_ff5f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD, _QWORD, double, float);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 game_map_MapDrawer_DrawMap();
 void MapDrawer_8084c0(__int64 a1);
 __int64 MapDrawer_808650(__int64 a1, __int64 a2, int a3);
@@ -89,8 +92,8 @@ bool game_HasSkill_alt1(_QWORD*, _DWORD*) __asm__("game_HasSkill");
 char* GameHr_6fb960(__int64, __int64);
 void GameRoutine_965220_alt1(__int64, unsigned int, unsigned int, unsigned int,
                              _QWORD*, float) __asm__("game_map_965220");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 void game_map_MapDrawer_DrawMap_lambda1_Invoke(__int64 a1, _BOOL8* a2);
 
@@ -167,7 +170,8 @@ __int64 game_map_MapDrawer_DrawMap()
   }
   v7 = GameData_21f6090 + GameData_21f6088;
   if (v6 == GameData_21f6090 + GameData_21f6088) {
-    GameRoutine_9acc80(&GameData_21f6068);
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj3EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        &GameData_21f6068);
     v4 = GameData_21f6070;
     v7 = GameData_21f6090 + GameData_21f6088;
   }

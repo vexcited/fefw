@@ -70,7 +70,7 @@ void CharacterModel_d1b800(float32x2_t*);
 void GameHr_d1aa20(float*, unsigned int, __int64, __int64);
 void Graph_d29060(_QWORD*, long double, double);
 void SkeletalBlendCallback_ce4b70(__int64, int, long double);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void __attribute__((noreturn)) GameRoutine_d1d2e0();
@@ -623,7 +623,7 @@ __int64 game_zview_d198c0(float32x2_t* a1, float32x2_t* a2, char a3, char a4)
       v32 = v29;
     }
     if (v32 >> 58 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v33 = v32 << 6;
     v34 = fw_memory_g_heap_manager_ptr;
@@ -2018,7 +2018,7 @@ LABEL_29:
         }
         if (v78 != 0) {
           if (v78 >> 62 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v79 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v78, 16, 0);

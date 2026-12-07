@@ -90,7 +90,7 @@ __attribute__((swiftcall)) void GameHr_113bfb0(PSEUDO_X8, __int64);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
 __int64 GameHr_17d27a0(__int64 result, __int64);
 __int64 GameHr_1916dd0(__int64, int, const char*, float, __int64, char);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_112ea40(__int64, _BYTE*);
 __int64 GameHr_17d2b20(__int64*, __int64*);
 __int64 GameHr_17d3040(_QWORD*);
@@ -1702,7 +1702,7 @@ __int64 ProcTalkLogMenu_TalkLogMenuItem_ACall(__int64 a1)
         }
         game_113af40(v11 + 1056, v20);
         GameHr_113bfb0((void*)x8_handle_, v11 + 1056);
-        GameRoutine_112180(v11 + 1192, (__int64)v54_.v54);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v11 + 1192, (__int64)v54_.v54);
         v21 = v56_.v56;
         *(_DWORD*)(v11 + 1692) = v10;
         if ((v21 & 1) != 0 && v56_.v58 != nullptr) {

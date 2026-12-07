@@ -52,7 +52,8 @@ extern __int64 GameData_21f3d10;
 extern __int64 game_g_frame_clock;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void GameRoutine_f5f030_alt1(__int64, char) __asm__("GameRoutine_f5f030");
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_da89a0(_QWORD);
 void DungeonController_f5e9c0(__int64 a1);
 __int64 DungeonController_f5ec20();
@@ -69,8 +70,8 @@ __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __attribute__((noreturn))

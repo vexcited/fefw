@@ -17,7 +17,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_1030ad0(__int64);
+__n128
+_ZNSt3__110shared_ptrIN4game11UnrecoveredILj53EEEED2B8nn210108Ev(__int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212ebe0;
@@ -39,7 +40,8 @@ QuestSupport_1030ce0(PSEUDO_X8 x8_, __int64 unused_int0, __int64 a1,
                      double unused_float0, double a3);
 __attribute__((swiftcall)) void
 LocatorDispos_db1f30_alt1(PSEUDO_X8, __int64*) __asm__("LocatorDispos_db1f30");
-__int64 GameRoutine_1030ad0_alt1(__int64 result) __asm__("GameRoutine_1030ad0");
+__int64 GameRoutine_1030ad0_alt1(__int64 result) __asm__(
+    "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj53EEEED2B8nn210108Ev");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(

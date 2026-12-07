@@ -24,7 +24,8 @@ extern __int64 GameData_212c060;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_TransporterConst_List_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 DeliveryKindExecutor_Unknown6_alt1(__int64 a1) __asm__(
@@ -44,8 +45,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
 void __attribute__((noreturn))

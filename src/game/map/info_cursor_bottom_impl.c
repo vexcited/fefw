@@ -43,7 +43,9 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern char GameData_1a9f09e;
 __int64 InfoCursorBottomImpl_100e280(__int64 result, __int128* a2,
                                      int32x2_t a3);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void memory_a6ea10(PSEUDO_X8, __int64, int);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 AnimCtrlModule_a77840(__int64, _QWORD*, unsigned int);
@@ -69,9 +71,10 @@ extern char* GameData_2001480;
 extern int* GameData_212ea00;
 int __cxa_guard_acquire(__int64);
 unsigned __int64 strlen(const char*);
-void GameRoutine_98f140(__int64*, _QWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -250,7 +253,8 @@ void game_map_InfoCursorBottomImpl_CreateModel(__int64* a1, unsigned int a2)
       nn_mem_StandardAllocator_Free(*v21 + v33, v28);
     }
   }
-  GameRoutine_98f140((__int64*)(v19 + 504), v77);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+      (__int64*)(v19 + 504), v77);
   if ((*(_BYTE*)(v23 + 16) & 1) == 0) {
   LABEL_19:
     *(_BYTE*)(v23 + 16) = 1;
@@ -353,7 +357,7 @@ LABEL_25:
       goto LABEL_53;
     }
   LABEL_96:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v60 = 0;
 LABEL_53:
@@ -442,7 +446,8 @@ LABEL_57:
     goto LABEL_86;
   }
   if ((v76[0] & 1) != 0) {
-    GameRoutine_64df20(v71, v76[2], v76[1]);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v71, v76[2], v76[1]);
     if ((v76[0] & 1) == 0) {
       return;
     }

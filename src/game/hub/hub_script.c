@@ -8,7 +8,9 @@ __attribute__((swiftcall)) void game_eec580(PSEUDO_X8, _QWORD, _QWORD,
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d9d640(__int64 result);
+__int64
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS_22__unordered_map_hasherIS7_NS_4pairIKS7_S7_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SC_SG_SE_Lb1EEENS5_ISC_EEED2Ev(
+    __int64 result);
 __int64 Manager_d9d980(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -52,7 +54,11 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
 void GameRoutine_d99480_alt1(_QWORD*, const char*,
                              char) __asm__("game_hub_d99480");
-void GameRoutine_d9d640_alt1(__int64*) __asm__("GameRoutine_d9d640");
+void GameRoutine_d9d640_alt1(__int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEES7_EENS_22__unordered_map_hasherIS7_"
+    "NS_4pairIKS7_S7_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_"
+    "map_equalIS7_SC_SG_SE_Lb1EEENS5_ISC_EEED2Ev");
 void Manager_d9d980_alt1(_QWORD*) __asm__("Manager_d9d980");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

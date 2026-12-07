@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_195a5c0(void);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_20023f0[])();
@@ -22,7 +24,9 @@ __int64 GameHr_195a5c0();
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 extern __int64 (*ProcProcurementSeq_Destructor_ptr[])();
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcProcurementSeq_Unknown2(__int64 a1);
@@ -66,7 +70,8 @@ LABEL_6:
     *(_WORD*)(a1 + 152) &= ~0x100u;
   }
   game_ProcInst_Unregister(v2);
-  return GameRoutine_658c00(a1 + 104);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 104);
 }
 
 void ProcProcurementSeq_Unknown2(__int64 a1)
@@ -133,7 +138,8 @@ LABEL_6:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 void ProcProcurementSeq_DeletingDestructor_1021a00(__int64 a1)

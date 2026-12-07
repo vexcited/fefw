@@ -20,7 +20,8 @@ extern __int64 GameData_21ca0a8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212cc70[57];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_9829b0(void);
 __int64* game_Tutorial_CreateBind(__int64 a1, __int64* a2);
 __int64 Tutorial_f9a740(__int64 a1, __int64 a2);
@@ -37,8 +38,8 @@ game_VariableManager_SetFlag_alt1(__int64 result,
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 GameData_21f4cc8[];
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_64aa00();
 void __attribute__((noreturn)) String_60a1d0();
 __int64* Tutorial_f9a8c0_alt1(__int64 a1,

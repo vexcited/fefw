@@ -25,7 +25,9 @@ __int64 SceneTalk_1497180(unsigned __int64 a1, __int64 a2, unsigned __int64 a3,
                           __int64 a4, __int64 a5, unsigned __int64 a6, int a7);
 __int64 game_facility_SceneTalk_Args_Args_lambda0_Invoke(__int64 result,
                                                          __int64 a2);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void Manager_a501f0(PSEUDO_X8, __int64, __int64);
 __int64* Registration_a4da40(__int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -73,8 +75,9 @@ void SceneTalk_1497180_alt1(_DWORD*, __int64, unsigned __int64, __int64,
                             __int64, unsigned __int64,
                             unsigned int) __asm__("SceneTalk_1497180");
 void __attribute__((noreturn)) GameRoutine_14984e0();
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_6e5a20();
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 __n128 game_facility_SceneTalk_Args_Args_alt1(
@@ -475,8 +478,8 @@ void game_facility_SceneTalk_Args_Args(unsigned __int8* a1, __int64 a2,
             v43 = *v42;
             if ((*v9 & 1) == 0) {
               if ((v43 & 1) != 0) {
-                GameRoutine_64df20((_QWORD*)a1 + 4, *((_QWORD*)v30 + 8),
-                                   *((_QWORD*)v30 + 7)),
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                    (_QWORD*)a1 + 4, *((_QWORD*)v30 + 8), *((_QWORD*)v30 + 7)),
                     v55 = COERCE_AS(
                         __typeof__(v55),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -527,7 +530,7 @@ void game_facility_SceneTalk_Args_Args(unsigned __int8* a1, __int64 a2,
                       }
                     }
                   LABEL_151:
-                    GameRoutine_60a310(),
+                    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
                         v55 = COERCE_AS(
                             __typeof__(v55),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -595,8 +598,9 @@ void game_facility_SceneTalk_Args_Args(unsigned __int8* a1, __int64 a2,
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
                   }
                   else if ((*(v59 - 48) & 1) != 0) {
-                    GameRoutine_64df20((_QWORD*)a1 + 11, *((_QWORD*)v59 - 4),
-                                       *((_QWORD*)v59 - 5)),
+                    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                        (_QWORD*)a1 + 11, *((_QWORD*)v59 - 4),
+                        *((_QWORD*)v59 - 5)),
                         v55 = COERCE_AS(
                             __typeof__(v55),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -1078,7 +1082,7 @@ __attribute__((swiftcall)) void SceneTalk_1497520(PSEUDO_X8 x8_, __int64 a1,
       }
       if (v29 != 0) {
         if (v29 >> 62 != 0) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v30 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v29, 16, 0);
@@ -1235,7 +1239,8 @@ __attribute__((swiftcall)) void SceneTalk_1497520(PSEUDO_X8 x8_, __int64 a1,
   }
   else {
     if ((v81_.v81 & 1) != 0) {
-      GameRoutine_64df20((_QWORD*)v16, (__int64)v81_.v83, v81_.v82);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          (_QWORD*)v16, (__int64)v81_.v83, v81_.v82);
       if ((v81_.v81 & 1) == 0) {
         goto LABEL_126;
       }

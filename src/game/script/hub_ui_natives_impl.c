@@ -13,7 +13,9 @@ extern __int64* as_g_script_manager_ptr;
 _QWORD* HubUiNatives_10da250();
 __int64 HubUiNatives_10db830(__int64 a1);
 __int64 GameHr_d859a0(_QWORD);
-__int64 GameRoutine_d8b9c0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        _QWORD, _QWORD);
 __int64 GameHr_d8bae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a070b0(_QWORD, _QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);
@@ -29,8 +31,11 @@ __int64* GameRoutine_d8bae0_alt1(__int64**, unsigned __int8*, __int64,
 __int64 game_telop_1377920(__int64, __int64);
 __int64 GameHr_162aea0(__int64, _QWORD*);
 __int64 GameRoutine_d859a0_alt1(unsigned __int8*) __asm__("GameHr_d859a0");
-__int64 GameRoutine_d8b9c0_alt1(__int64,
-                                unsigned __int8*) __asm__("GameRoutine_d8b9c0");
+__int64 GameRoutine_d8b9c0_alt1(__int64, unsigned __int8*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
+    "traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_"
+    "value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_"
+    "EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_");
 __int64 ItemSeq_8af940(__int64, unsigned __int16**, __int64, char**, char**,
                        char);
 __int64 UnitItem_6e8800(__int64 result, unsigned __int64*);
@@ -702,7 +707,8 @@ _QWORD* hub_ui_GainGoldFund(unsigned int a1)
     v22_.v22[0] = 24;
     strcpy(&v22_.v22[1], "GainGoldFund");
     if (game_hub_ProcHubSeqView_instance_ != 0) {
-      GameRoutine_d8b9c0(game_hub_ProcHubSeqView_instance_ + 424, v22_.v22);
+      _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+          game_hub_ProcHubSeqView_instance_ + 424, v22_.v22);
       v11 = *(_QWORD*)(*(_QWORD*)(v10 + 416) + 40LL);
       if (v11 != 0) {
         v12 = 0;

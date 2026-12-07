@@ -44,7 +44,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void CharacterCollisionShape_fff0a0(__int64);
 void GameHr_cf3c40(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void game_zview_CharacterController_CharacterController(__int64, __int64);
 __int64 game_zview_Character_Character(__int64 a1);
@@ -659,7 +659,7 @@ LABEL_27:
       goto LABEL_87;
     }
   LABEL_106:
-    GameRoutine_60a210(),
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
         v33 = COERCE_AS(__typeof__(v33),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }

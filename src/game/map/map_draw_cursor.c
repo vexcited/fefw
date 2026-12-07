@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_f0a0d0(__int64, int);
-__int64 GameRoutine_f1e9a0(_QWORD);
+__int64 _Z21GameMapDestroy_f1e9a0m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -145,7 +145,7 @@ __int64 MapDrawCursor_Destructor(_QWORD* a1)
     std___1___shared_weak_count___release_weak(v1);
     a1 = v2;
   }
-  return GameRoutine_f1e9a0(a1[3]);
+  return _Z21GameMapDestroy_f1e9a0m(a1[3]);
 }
 
 __int64 MapDrawCursor_DeletingDestructor(_QWORD* a1)
@@ -160,7 +160,7 @@ __int64 MapDrawCursor_DeletingDestructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v1 + 16LL))(v1);
     std___1___shared_weak_count___release_weak(v1);
   }
-  GameRoutine_f1e9a0(a1[3]);
+  _Z21GameMapDestroy_f1e9a0m(a1[3]);
   v3 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v3 = 56;

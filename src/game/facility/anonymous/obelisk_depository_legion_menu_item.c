@@ -5,7 +5,9 @@
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                   _QWORD);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212cf80[5];
 extern __int64 GameData_2132048;
@@ -28,7 +30,7 @@ _QWORD* game_menu_ExchangeNumDialog_CreateBindExchange(__int64, int, int, int,
                                                        __int64, __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 Util_157d280(__int64*, int, unsigned int, char, char, char);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -39,7 +41,8 @@ extern __int64* GameData_212e038[3];
 extern __int64* game_g_empty_item_ptr;
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 ObeliskDepositoryLegionMenuItem_Unknown55(__int64 a1);
 __int64 ObeliskDepositoryLegionMenuItem_Unknown72(__int64 a1);
@@ -499,7 +502,8 @@ __int64 ObeliskDepositoryLegionMenuItem_Unknown74(__int64 a1)
   v10 = game_menu_Dialog__CreateBind_game_menu_Dialog(v9, &v16);
   if (v10 != 0) {
     v12_.v13 = nullptr;
-    GameRoutine_6680e0(v12_.v12, v10 + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v12_.v12, v10 + 1248);
     if (v12_.v13 == v12_.v12) {
       v11 = 32;
       goto LABEL_18;
@@ -680,7 +684,8 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   v20_.v30 = nullptr;
   v20_.v25 = &v20_.v26;
   v20_.v26 = nullptr;
-  GameRoutine_930b90((__int64)&v20_.v23, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v20_.v23,
+                                  (__int64)GameData_212c8b0[0]);
   v20_.v31 = 0;
   v20_.v32 = v7;
   v20_.v33 = 0;
@@ -694,7 +699,8 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   else {
     LOWORD(v20_.v28) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v20_.v25, v20_.v26);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v20_.v25, v20_.v26);
   v20_.v26 = nullptr;
   v20_.v27 = 0;
   v20_.v25 = &v20_.v26;
@@ -713,7 +719,8 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   else {
     v11 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v20_.v25, v11);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v20_.v25, v11);
   v13 = *(unsigned int*)(a1 + 40);
   if ((int)v13 >= 0) {
     v14 =
@@ -752,7 +759,8 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   v20_.v30 = nullptr;
   v20_.v25 = &v20_.v26;
   v20_.v26 = nullptr;
-  GameRoutine_930b90((__int64)&v20_.v23, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&v20_.v23,
+                                  (__int64)GameData_212c8b0[0]);
   v20_.v31 = 0;
   v20_.v32 = v16;
   v20_.v33 = 0;
@@ -766,7 +774,8 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   else {
     LOWORD(v20_.v28) = 0;
   }
-  GameRoutine_6e3b50((__int64)&v20_.v25, v20_.v26);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v20_.v25, v20_.v26);
   v20_.v26 = nullptr;
   v20_.v27 = 0;
   v20_.v25 = &v20_.v26;
@@ -785,7 +794,8 @@ void ObeliskDepositoryLegionMenuItem_Unknown76(__int64 a1, __int64 a2)
   else {
     v18 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&v20_.v25, v18);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&v20_.v25, v18);
 }
 
 __int64 ObeliskDepositoryLegionMenuItem_Unknown79(__int64 a1)
@@ -899,7 +909,8 @@ void game_facility_anonymous_ObeliskDepositoryLegionMenuItem_CreateDialog_closur
       v20_.v27 = nullptr;
       v20_.v22 = &v20_.v23;
       v20_.v23 = nullptr;
-      GameRoutine_930b90((__int64)&v20_.v20, (__int64)GameData_212c8b0[0]);
+      _ZN4game4Unit9VariablesaSERKS1_((__int64)&v20_.v20,
+                                      (__int64)GameData_212c8b0[0]);
       v20_.v28 = 0;
       v20_.v29 = v13;
       v20_.v30 = v12;
@@ -914,7 +925,8 @@ void game_facility_anonymous_ObeliskDepositoryLegionMenuItem_CreateDialog_closur
       else {
         LOWORD(v20_.v25) = 0;
       }
-      GameRoutine_6e3b50((__int64)&v20_.v22, v20_.v23);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          (__int64)&v20_.v22, v20_.v23);
       v20_.v23 = nullptr;
       v20_.v24 = 0;
       v20_.v22 = &v20_.v23;
@@ -933,7 +945,8 @@ void game_facility_anonymous_ObeliskDepositoryLegionMenuItem_CreateDialog_closur
       else {
         v15 = nullptr;
       }
-      GameRoutine_6e3b50((__int64)&v20_.v22, v15);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          (__int64)&v20_.v22, v15);
     }
   }
 }

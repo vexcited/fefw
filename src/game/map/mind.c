@@ -72,9 +72,11 @@ extern int GameData_21cfa68;
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 void __attribute__((noreturn)) GameRoutine_747270(_QWORD);
 _QWORD* Mind_Destructor_743c00(_QWORD* result);
 bool Mind_743d50(__int64 a1);
@@ -1486,7 +1488,7 @@ LABEL_62:
       v55 = v53;
     }
     if (v55 > 0x666666666666666LL) {
-      GameRoutine_60a210(v12);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(v12);
     }
     v56 = 5 * v55;
     v57 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2808,7 +2810,7 @@ _QWORD* game_map_Mind_SetTargetList(__int64 a1, _QWORD* a2, __int64 a3,
   v19 = 0;
   do {
     if (v21_.v22 == nullptr) {
-      GameRoutine_60a310(0, a2, a3, a4);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3, a4);
     }
     (*(void (**)(_QWORD*, char*))(*v21_.v22 + 48LL))(v21_.v22, v18);
     ++v19;

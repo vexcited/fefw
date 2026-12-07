@@ -81,7 +81,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void SceneManager_138d3a0_alt1(_QWORD*,
                                __int64) __asm__("SceneManager_138d3a0");
 void game_facility_VolunteerSceneDiff_Initialize_lambda2_Invoke(__int64 a1);
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, __int64,
                                                       __int64);
@@ -1150,7 +1152,8 @@ LABEL_43:
       v25_.v28 = &v25_.v25;
       v29_.v31 = &v29_.v29;
       *(_QWORD*)&v29_.v29 = GameData_203a300;
-      GameRoutine_14514d0(&v29_.v29, (_QWORD*)(v20 + 272));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+          &v29_.v29, (_QWORD*)(v20 + 272));
       if (v29_.v31 == &v29_.v29) {
         v23 = 32;
       }

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -13,7 +15,9 @@ __int64 ProcNotice_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcNotice_DeletingDestructor");
 __int64 GameRoutine_162aea0(void);
 __int64 GameHr_1904520(_QWORD, _QWORD);
-__int64 GameRoutine_9caac0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 ProcList_9bd480(__int64);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -40,14 +44,18 @@ __int64 GameHr_162aea0(__int64, _QWORD*);
 __int64
 game_ProcList_Call_9bcfa0_alt1(__int64,
                                __int64) __asm__("game_ProcList_Call_9bcfa0");
-void GameRoutine_9caac0_alt1(__int64*, _QWORD*) __asm__("GameRoutine_9caac0");
+void GameRoutine_9caac0_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_anonymous_ProcNotice_TryMastery(__int64 a1);
 void ProcNotice_9d6140(__int64 a1);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcNotice_Destructor(__int64 a1);
 void ProcNotice_DeletingDestructor(__int64 a1);
 __int64 GameHr_7fa250(__int64, __int64, __int64);

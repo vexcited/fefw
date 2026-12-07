@@ -50,8 +50,10 @@ extern __int64 game_map_UnitFlags_instance_;
 extern __int64* GameData_212cfb8[11];
 extern char GameData_1a9f09e;
 void __attribute__((noreturn)) GameRoutine_12a6f80(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameHr_65c760(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
 __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2);
@@ -84,8 +86,8 @@ __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn))
 GameRoutine_12a6f80_alt1() __asm__("GameRoutine_12a6f80");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -95,8 +97,8 @@ __int64 GameRoutine_12274e0_alt1(__int64 result,
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void Impl_12439e0(__int64 a1, __int64 a2, unsigned int a3);
@@ -146,7 +148,7 @@ __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2)
     }
     do {
       if (v10_.v11 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       (*(void (**)(_QWORD*, __int64))(*v10_.v11 + 48LL))(v10_.v11, v5);
       v5 += 176;

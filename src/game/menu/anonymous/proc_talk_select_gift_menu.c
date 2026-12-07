@@ -11,7 +11,8 @@ extern __int64 (*GameData_1fe9998[])();
 extern __int64 (*game_menu_MaterialMenuItem_Empty_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ProcTalkSelectGiftMenu_Destructor_alt1(__int64 a1) __asm__(
     "ProcTalkSelectGiftMenu_Destructor");
 __int64 ProcTalkSelectGiftMenu_Unknown128(_QWORD* a1);
@@ -31,8 +32,8 @@ __int64 MapSortieMenu_871860_alt1(__int64, __int64, __int64, __int64,
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_menu_BasicMenu_Destroy_BasicMenu_alt1(__int64) __asm__(
     "game_menu_BasicMenu_Destroy_BasicMenu");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

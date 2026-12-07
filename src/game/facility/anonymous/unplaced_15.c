@@ -3,15 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_1661600(__int64, char, int, __int64*);
-__int64 GameRoutine_1466310();
+__int64 _Z16GameStub_1466310m();
 __int64 GameHr_1466380();
 __int64 GameHr_1466400();
-__int64 GameRoutine_1466dd0();
+__int64 _Z16GameStub_1466dd0m();
 __int64 GameHr_1466e40();
-__int64 GameRoutine_1466ec0();
+__int64 _Z16GameStub_1466ec0m();
 __int64 GameHr_1479fc0(__int64);
 __int64 GameHr_1952d00(__int64, __int64, __int64);
-__int64 GameRoutine_197c650();
+__int64 _Z16GameStub_197c650v();
 __int64 GameRoutine_197c6e0();
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
@@ -820,7 +820,7 @@ __int64 game_facility_anonymous_1465aa0(__int64 a1)
       __cxa_guard_acquire((__int64)&GameData_22474c8) != 0) {
     GameData_2247288 = 3;
     GameData_22472d0 = 0;
-    GameData_22472d8 = (__int64)GameRoutine_1466310;
+    GameData_22472d8 = (__int64)_Z16GameStub_1466310m;
     GameData_2247350 = 0;
     GameData_2247358 = (__int64)game_facility_anonymous_1466320_alt1;
     GameData_22472b0 = 0;
@@ -972,7 +972,7 @@ __int64 game_facility_anonymous_1465d90(__int64 a1)
       __cxa_guard_acquire((__int64)&GameData_2247710) != 0) {
     GameData_22474d0 = 3;
     GameData_2247518 = 0;
-    GameData_2247520 = (__int64)GameRoutine_1466dd0;
+    GameData_2247520 = (__int64)_Z16GameStub_1466dd0m;
     GameData_2247598 = 0;
     GameData_22475a0 = (__int64)game_facility_anonymous_1466de0_alt1;
     GameData_22474f8 = 0;
@@ -1028,7 +1028,7 @@ __int64 game_facility_anonymous_1465d90(__int64 a1)
     GameData_2247680 = 0;
     GameData_2247688 = 0;
     GameData_2247698 = 0;
-    GameData_22476a0 = (__int64)GameRoutine_1466ec0;
+    GameData_22476a0 = (__int64)_Z16GameStub_1466ec0m;
     GameData_22476a8 = 0;
     GameData_22476b0 = 0;
     GameData_22476b8 = 0;
@@ -1825,7 +1825,7 @@ __int64 game_facility_anonymous_197c090(__int64 a1, __int64 a2)
       __cxa_guard_acquire((__int64)&GameData_2271248) != 0) {
     GameData_2270ac8 = 18;
     GameData_2270b50 = 0;
-    GameData_2270b58 = (__int64)GameRoutine_197c650;
+    GameData_2270b58 = (__int64)_Z16GameStub_197c650v;
     GameData_2270af0 = 0;
     GameData_2270af8 = 0;
     GameData_2270b00 = 0;

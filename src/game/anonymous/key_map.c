@@ -41,9 +41,10 @@ extern __int64 (*GameData_204cad0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void KeyMap_1559920_alt1(__int64*, unsigned __int64) __asm__("KeyMap_1559920");
 void __attribute__((noreturn)) GameRoutine_1559c60(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 KeyMap_1557b10_alt1(__int64 a1, int a2) __asm__("KeyMap_1557b10");
 _QWORD* KeyMap_1559360_alt3(_QWORD* result, int a2,

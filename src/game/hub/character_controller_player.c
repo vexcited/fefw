@@ -18,7 +18,9 @@ __int64 GameHr_cecf30(_QWORD);
 __int64 GameHr_cf12a0(_QWORD);
 __int64 GameHr_da21c0(_QWORD, _QWORD);
 __int64 GameRoutine_daa020(_QWORD, _QWORD);
-__int64 GameRoutine_dac8c0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj23EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_efbb60(_QWORD, _QWORD, _QWORD, long double);
 __int64 HubCharacterNatives_caea10(_QWORD, _QWORD, _QWORD);
 __int64 HubCharacterNatives_cec780(_QWORD*);
@@ -56,7 +58,9 @@ __int64 CharacterControllerPlayer_10c9cf0(__int64 a1);
 __int64
 game_hub_CharacterControllerPlayer_CharacterControllerPlayer_lambda0_Invoke(
     __int64 a1, __int64* a2);
-_QWORD* GameRoutine_d342a0(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj5EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD);
 __attribute__((swiftcall)) void
@@ -100,8 +104,9 @@ void game_hub_CharacterControllerPlayer_UpdateAccessLookTo_lambda0_Invoke(
 _QWORD* EventManager_cbc520_alt1(__int64, __int64, __int64,
                                  __int64) __asm__("EventManager_cbc520");
 _QWORD* GameHr_daa020(_QWORD* result, __int64);
-_QWORD* GameRoutine_dac8c0_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_dac8c0");
+_QWORD* GameRoutine_dac8c0_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj23EEEEE4swapB8nn210108ERS7_");
 _QWORD*
 HubCharacterNatives_ceca80_alt1(_QWORD* result, __int64,
                                 char) __asm__("HubCharacterNatives_ceca80");
@@ -196,7 +201,8 @@ __int64 game_hub_CharacterControllerPlayer_CharacterControllerPlayer(__int64 a1,
   v6 = *(_QWORD*)(*(_QWORD*)(v5 + 24) + 32LL);
   v10_.v11 = v10_.v10;
   v12_.v13 = v12_.v12;
-  GameRoutine_dac8c0(v12_.v12, v6 + 176);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj23EEEEE4swapB8nn210108ERS7_(
+      v12_.v12, v6 + 176);
   if (v12_.v13 == v12_.v12) {
     v7 = 32;
   }
@@ -1639,7 +1645,8 @@ void game_hub_CharacterControllerPlayer_UpdateAccessLookTo_lambda0_Invoke(
           v41_.v42 = v29;
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v29 + 8), 1u,
                                     memory_order_relaxed);
-          GameRoutine_d342a0((__int64*)(v34 + 352), &v41_.v41),
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj5EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+              (__int64*)(v34 + 352), &v41_.v41),
               v35 = COERCE_AS(__typeof__(v35),
                               PSEUDO_REGISTER(__n128, "v0", "=w"));
           v36 = v41_.v42;

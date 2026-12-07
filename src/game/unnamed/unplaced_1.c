@@ -9,8 +9,12 @@
 void physx_Dy_FeatherstoneArticulation_propagateLinksDown(__int64, __int64,
                                                           __int64, __int64,
                                                           __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_d30390(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj22EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* game_hub_d6bda0(_QWORD* result);
 _QWORD*
 physx_Dy_FeatherstoneArticulation_computeAndEnforceJointPositions(__int64,
@@ -27,10 +31,11 @@ __int64 BaseNx_2a0e80(__int64, _QWORD*);
 __int64 ControlCreator_13633c0(__int64);
 __int64 FxBase_1679b0(_QWORD*);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
-__int64 GameRoutine_15152a0();
+__int64
+_ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_123ProcGmapAnimalCmdBtlSeqENS2_5LabelEE9ApplyJumpEv();
 __int64 GameHr_1515420();
-__int64 GameRoutine_1515490();
-__int64 GameRoutine_15154a0();
+__int64 _Z16GameStub_1515490v();
+__int64 _Z16GameStub_15154a0v();
 __int64 GameHr_15154c0();
 __int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
 __int64 GameHr_1944880(__int64, __int64);
@@ -242,8 +247,9 @@ unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
 void* BaseNx_2a18e0();
 void* SoundVoiceNX_14e360();
-void GameRoutine_651250(__int64);
-void GameRoutine_6b71e0(__int64*);
+void _ZdlPvm(__int64);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 void GameHr_e5e8c0(__int64*);
 void __attribute__((noreturn)) GameHr_8123d0();
 void __cxa_guard_release(__int64);
@@ -692,7 +698,8 @@ LABEL_20:
         }
         v32 = a1[7] + a1[6];
         if (v31 == v32) {
-          GameRoutine_6b71e0(a1 + 2),
+          _ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+              a1 + 2),
               v11 = COERCE_AS(__typeof__(v11),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           v29 = a1[3];

@@ -7,13 +7,16 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21c99b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_705570(void);
 void __attribute__((noreturn)) GameRoutine_9337e0(void);
 _QWORD* game_ThermaeData_GetLearnSkillList_lambda0_Invoke_alt1(
     _QWORD* result, __int64* a2,
     char* a3) __asm__("game_ThermaeData_GetLearnSkillList_lambda0_Invoke");
-__int64 GameRoutine_950d50(_QWORD, _QWORD, long double);
+__int64
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    _QWORD, _QWORD, long double);
 __int64 GameRoutine_952000(void);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
@@ -32,12 +35,14 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-void GameRoutine_950d50_alt1(__int64*, _QWORD*) __asm__("GameRoutine_950d50");
+void GameRoutine_950d50_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
 void __attribute__((noreturn))

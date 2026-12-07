@@ -40,7 +40,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 void __attribute__((noreturn)) GameRoutine_151cd70(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
 unsigned __int64 SpotAttachmentDungeon_Unknown17_alt1(
     __int64 a1, int a2) __asm__("SpotAttachmentDungeon_Unknown17");
@@ -61,8 +62,8 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 strchr_alt1(const char*, int) __asm__("strchr");
 void __attribute__((noreturn))
 GameRoutine_151cd70_alt1() __asm__("GameRoutine_151cd70");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
 void SpotAttachmentDungeon_Unknown17(__int64 a1, int a2);

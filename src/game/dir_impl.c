@@ -6,8 +6,9 @@ extern _DWORD GameData_1b394e8[2];
 extern _UNKNOWN GameData_1b394f0;
 extern __int64 GameData_21ca9f0;
 extern int GameData_21ca9f8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 Dir_70d5b0(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 unsigned __int16* Dir_70d7a0(unsigned __int16* result);
 __int16* Dir_70dd80(__int16* result, __int16* a2);
@@ -43,7 +44,7 @@ __int64 Dir_70d5b0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
       }
     }
   }
-  GameRoutine_60a310(v5, a2, a3, a4);
+  _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v5, a2, a3, a4);
 }
 
 unsigned __int16* Dir_70d7a0(unsigned __int16* result)

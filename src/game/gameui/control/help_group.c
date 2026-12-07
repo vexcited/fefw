@@ -21,8 +21,9 @@ extern __int64 (*game_gameui_control_HelpGroup_vtable[])();
 __attribute__((swiftcall)) void HelpGroup_18b3f00(PSEUDO_X8 x8_, __int64 a1,
                                                   __int64 a2, __int64 a3);
 _QWORD* ui_control_1886790(_QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_15b71b0(PSEUDO_X8, unsigned __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, unsigned __int64, __int64);
 __int64 Element_1885f00(__int64 result, __int64);
 __int64 FloatingHelp_18ade60(_QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -33,7 +34,7 @@ extern __int64 (*GameData_2105728[])();
 extern __int64* GameData_2131a70[10];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_1618240();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
                                                          __int64 (**a2)(),
@@ -144,9 +145,10 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
       v6 = *v3;
       v7 = result;
       if (v6 != 0) {
-        result =
-            X8CALL_X0(__int64, GameRoutine_15b71b0((void*)((__int64*)&v61_.v61),
-                                                   v6, (__int64)&v63_.v63)),
+        result = X8CALL_X0(
+            __int64,
+            _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+                (void*)((__int64*)&v61_.v61), v6, (__int64)&v63_.v63)),
         v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
         v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
         v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -496,7 +498,7 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
                 v41 = 0x555555555555555LL;
               }
               if (v41 > 0x555555555555555LL) {
-                GameRoutine_60a210(),
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                     v21 = COERCE_AS(__typeof__(v21),
                                     PSEUDO_REGISTER(float, "s0", "=w")),
                     v23 = COERCE_AS(__typeof__(v23),

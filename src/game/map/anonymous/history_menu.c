@@ -26,7 +26,9 @@ extern __int64 ui_LayoutAccessor_empty_;
 __int64
 HistoryMenu_Destructor_alt1(__int64 a1) __asm__("HistoryMenu_Destructor");
 __int64 HistoryMenu_Unknown2(__int64 a1);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void
 game_map_history_1237860(PSEUDO_X8, unsigned __int8*, int, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -899,8 +901,8 @@ bool HistoryMenu_1270b00(__int64 a1, int a2)
             SpineModel_64dde0((__int64*)(v15 + 24), (__int64)v30, v31);
           }
           else if ((v39_.v39 & 1) != 0) {
-            GameRoutine_64df20((_QWORD*)(v15 + 24), (__int64)v39_.v41,
-                               v39_.v40);
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                (_QWORD*)(v15 + 24), (__int64)v39_.v41, v39_.v40);
           }
           else {
             v29 = v39_.v40;

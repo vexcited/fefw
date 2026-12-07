@@ -69,9 +69,10 @@ void ScheduleManager_da0c00_alt1(char*, char*, char*,
                                  __int64 (**)(char*, __int64*), __int64,
                                  __int64, char*,
                                  __int64) __asm__("ScheduleManager_da0c00");
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_da01f0(_QWORD);
 void __attribute__((noreturn))
 GameRoutine_da01f0_alt1() __asm__("GameRoutine_da01f0");
@@ -96,7 +97,9 @@ ScheduleManager_d9f100_alt1(__attribute__((swift_indirect_result)) void*,
                             _QWORD*,
                             __int16*) __asm__("ScheduleManager_d9f100");
 __int64 Dir_70d7a0(_QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*GameData_1fdefc0[])();
 __int64 game_hub_ScheduleManager_SetDateChangeEvent(_QWORD* a1);
@@ -1322,7 +1325,8 @@ LABEL_31:
   rec_.v27_.v28 = v36_.v37;
   v38_.v38 = GameData_1fdefc0;
   v38_.v39 = a1;
-  GameRoutine_654050(&v38_.v38, rec_.v32_.v32);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &v38_.v38, rec_.v32_.v32);
   if (v38_.v40 == (__int64*)&v38_.v38) {
     v20 = 32;
   }

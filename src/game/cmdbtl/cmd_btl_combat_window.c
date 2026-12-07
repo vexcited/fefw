@@ -84,7 +84,7 @@ __int64 CmdBtlCombatWindow_17c33f0_alt1(_QWORD, _QWORD, long double) __asm__(
     "CmdBtlCombatWindow_17c33f0");
 __int64 CombatHudWindow_1832b70(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1014aa0(_QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameRoutine_17c2c40(_QWORD, long double);
 __int64 ui_1839420(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -1536,7 +1536,7 @@ __int64 CmdBtlCombatWindow_17c33f0(__int64 result, int a2)
       snd_play_ff2d0((void*)(v4), "SE_SYS_HPGauge_Up_lp",
                      "SE_SYS_HPGauge_Up_lp", v5, 0, 65537, 0, 0.0f, 1.0f);
       snd_Fade_Destroy_Fade(v5);
-      result = GameRoutine_112180(v3 + 280, v4);
+      result = _ZN3snd3fnd10WeakHandleaSERKS1_(v3 + 280, v4);
     }
   }
   *(_DWORD*)(v3 + 360) = a2;

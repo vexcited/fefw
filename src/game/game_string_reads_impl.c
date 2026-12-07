@@ -6,16 +6,34 @@ __int64 GameRoutine_2020(_QWORD, _QWORD);
 __int64 GameRoutine_21c0(_QWORD, _QWORD);
 __int64 GameRoutine_2360(_QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c05690(_QWORD, _QWORD);
-__int64 GameRoutine_c05d90(void);
-__int64 GameRoutine_c05fb0(_QWORD, _QWORD);
+__int64
+    _Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+        _QWORD, _QWORD);
+__int64
+_Z21GameStringRead_c05d90PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+    void);
+__int64
+    _Z21GameStringRead_c05fb0PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+        _QWORD, _QWORD);
 __int64 wld_c3b780(void);
-__int64 GameRoutine_c3d0b0(void);
-__int64 GameRoutine_c3d2d0(_QWORD, _QWORD);
-__int64 GameRoutine_c3da20(void);
-__int64 GameRoutine_c3dd90(void);
-__int64 GameRoutine_c3dfb0(void);
-__int64 GameRoutine_c3e190(_QWORD, _QWORD);
+__int64
+_Z21GameStringRead_c3d0b0PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+    void);
+__int64
+    _Z21GameStringRead_c3d2d0PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+        _QWORD, _QWORD);
+__int64
+_Z21GameStringRead_c3da20PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+    void);
+__int64
+_Z21GameStringRead_c3dd90PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+    void);
+__int64
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm12ELm4EEENS_9allocatorIS3_EEE8__appendEm(
+    void);
+__int64
+    _Z21GameStringRead_c3e190PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+        _QWORD, _QWORD);
 __int64 Value_2500(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -53,18 +71,33 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 timeline_21c0(unsigned int*, unsigned int*);
 __int64 timeline_2360(unsigned __int64*, unsigned __int64*);
-bool GameRoutine_c05690_alt1(_QWORD*, __int64) __asm__("GameRoutine_c05690");
-bool GameRoutine_c05fb0_alt1(__int64**, __int64) __asm__("GameRoutine_c05fb0");
-bool GameRoutine_c3d0b0_alt1(__int64**, __int64) __asm__("GameRoutine_c3d0b0");
-bool GameRoutine_c3d2d0_alt1(__int64**, __int64) __asm__("GameRoutine_c3d2d0");
-bool GameRoutine_c3da20_alt1(__int64**, __int64) __asm__("GameRoutine_c3da20");
-bool GameRoutine_c3dd90_alt1(__int64**, __int64) __asm__("GameRoutine_c3dd90");
-bool GameRoutine_c3e190_alt1(__int64**, __int64) __asm__("GameRoutine_c3e190");
+bool GameRoutine_c05690_alt1(_QWORD*, __int64) __asm__(
+    "_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
+bool GameRoutine_c05fb0_alt1(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c05fb0PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
+bool GameRoutine_c3d0b0_alt1(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c3d0b0PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
+bool GameRoutine_c3d2d0_alt1(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c3d2d0PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
+bool GameRoutine_c3da20_alt1(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c3da20PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
+bool GameRoutine_c3dd90_alt1(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c3dd90PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
+bool GameRoutine_c3e190_alt1(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c3e190PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
 float GameStringReads_c3cd70_alt2(unsigned int**,
                                   char*) __asm__("GameStringReads_c3cd70");
 void GameRoutine_c3b780_alt1(__int64, __int64**) __asm__("wld_c3b780");
-void GameRoutine_c3dfb0_alt1(__int64*,
-                             unsigned __int64) __asm__("GameRoutine_c3dfb0");
+void GameRoutine_c3dfb0_alt1(__int64*, unsigned __int64) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm12ELm4EEENS_9allocatorIS3_"
+    "EEE8__appendEm");
 void GameStringReads_c3cf10_alt2(_QWORD*,
                                  __int64) __asm__("GameStringReads_c3cf10");
 void GameStringReads_c3dc40_alt2(unsigned __int64**,
@@ -84,7 +117,9 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 timeline_2020(unsigned __int16*, _WORD*);
-bool GameRoutine_c05d90_alt1(_QWORD*, __int64) __asm__("GameRoutine_c05d90");
+bool GameRoutine_c05d90_alt1(_QWORD*, __int64) __asm__(
+    "_Z21GameStringRead_c05d90PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
 char* GameRoutine_60a060_alt1(char*, __int64,
                               unsigned __int64) __asm__("GameRoutine_60a060");
 unsigned __int64 Value_2500_alt1(__int64*, __int64,

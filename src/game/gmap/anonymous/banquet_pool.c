@@ -17,7 +17,8 @@ extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64* GameData_212d7f8[4];
 extern __int64* GameData_21319e8[10];
 extern char* GameData_2072a98[8];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 const char* BanquetPool_Unknown43(__int64 a1, char a2);
 __int64 BanquetPool_Unknown107(__int64* a1);
 __int64 BanquetPool_Unknown128(__int64 a1);
@@ -52,8 +53,8 @@ bool game_gmap_anonymous_BanquetPool_SortAndFilter_closure_Invoke_1646570(
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 BanquetPool_Unknown148(__int64 a1, unsigned __int8 a2);
 extern __int64 (*GameData_2071ea0[])();
 extern __int64 (*GameData_2071f20[])();

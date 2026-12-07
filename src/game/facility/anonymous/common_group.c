@@ -2,28 +2,61 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1392960(_QWORD);
-__int64 GameRoutine_1393690(_QWORD);
-__int64 GameRoutine_1396e30(_QWORD);
-__int64 GameRoutine_139abb0(_QWORD);
-__int64 GameRoutine_139b8b0(_QWORD);
-__int64 GameRoutine_139c590(_QWORD);
-__int64 GameRoutine_139d270(_QWORD);
-__int64 GameRoutine_139df50(_QWORD);
-__int64 GameRoutine_139f4f0(_QWORD);
-__int64 GameRoutine_13a01d0(_QWORD);
-__int64 GameRoutine_13a1410(_QWORD);
-__int64 GameRoutine_13ad560(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13ba7e0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13bd800(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13bff60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13c2f80(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13c5fc0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13c8fe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13cd1e0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13d0220(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13d2de0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13d7000(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game9SingletonINS_34FacilitySceneCharacterResponseFileELb0EE10InitializeEv(
+        _QWORD);
+__int64
+    _ZN4game9SingletonINS_23FacilitySceneObjectFileELb0EE10InitializeEv(_QWORD);
+__int64
+    _ZN4game9SingletonINS_22FacilitySceneSoundFileELb0EE10InitializeEv(_QWORD);
+__int64
+    _ZN4game9SingletonINS_32FacilitySceneCharacterMotionFileELb0EE10InitializeEv(
+        _QWORD);
+__int64 _ZN4game9SingletonINS_26FacilityScenePartVoiceFileELb0EE10InitializeEv(
+    _QWORD);
+__int64 _ZN4game9SingletonINS_27FacilitySceneAppearanceFileELb0EE10InitializeEv(
+    _QWORD);
+__int64
+    _ZN4game9SingletonINS_32FacilitySceneCharacterDisposFileELb0EE10InitializeEv(
+        _QWORD);
+__int64
+    _ZN4game9SingletonINS_20FacilitySceneMobFileELb0EE10InitializeEv(_QWORD);
+__int64
+    _ZN4game9SingletonINS_23FacilitySceneEffectFileELb0EE10InitializeEv(_QWORD);
+__int64
+    _ZN4game9SingletonINS_31FacilitySceneObjectLocationFileELb0EE10InitializeEv(
+        _QWORD);
+__int64 _ZN4game9SingletonINS_25FacilitySceneVariableFileELb0EE10InitializeEv(
+    _QWORD);
+__int64 _ZN4game8DataFileINS_22FacilitySceneSoundDataES1_E4LoadEPKcS4_b(_QWORD,
+                                                                        _QWORD,
+                                                                        _QWORD,
+                                                                        _QWORD);
+__int64
+    _ZN4game8DataFileINS_32FacilitySceneCharacterMotionDataES1_E4LoadEPKcS4_b(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game8DataFileINS_34FacilitySceneCharacterResponseDataES1_E4LoadEPKcS4_b(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_26FacilityScenePartVoiceDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_27FacilitySceneAppearanceDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game8DataFileINS_32FacilitySceneCharacterDisposDataES1_E4LoadEPKcS4_b(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game8DataFileINS_21FacilitySceneMobArrayENS_20FacilitySceneMobDataEE4LoadEPKcS5_b(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_23FacilitySceneEffectDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_23FacilitySceneObjectDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game8DataFileINS_32FacilitySceneObjectLocationArrayENS_31FacilitySceneObjectLocationDataEE4LoadEPKcS5_b(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_25FacilitySceneVariableDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern _DWORD* GameData_2131080;
@@ -86,28 +119,33 @@ __int64 CommonGroup_Unknown4_alt1() __asm__("CommonGroup_Unknown4");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-bool GameRoutine_13ad560_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13ad560");
-bool GameRoutine_13ba7e0_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13ba7e0");
-bool GameRoutine_13bd800_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13bd800");
-bool GameRoutine_13bff60_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13bff60");
-bool GameRoutine_13c2f80_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13c2f80");
-bool GameRoutine_13c5fc0_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13c5fc0");
-bool GameRoutine_13c8fe0_alt1(_QWORD*, const char*, __int64,
-                              char) __asm__("GameRoutine_13c8fe0");
-bool GameRoutine_13cd1e0_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13cd1e0");
-bool GameRoutine_13d0220_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13d0220");
-bool GameRoutine_13d2de0_alt1(_QWORD*, const char*, __int64,
-                              char) __asm__("GameRoutine_13d2de0");
-bool GameRoutine_13d7000_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13d7000");
+bool GameRoutine_13ad560_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_22FacilitySceneSoundDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13ba7e0_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_32FacilitySceneCharacterMotionDataES1_E4LoadEPKcS4_"
+    "b");
+bool GameRoutine_13bd800_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_34FacilitySceneCharacterResponseDataES1_E4LoadEPKcS4_"
+    "b");
+bool GameRoutine_13bff60_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_26FacilityScenePartVoiceDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13c2f80_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_27FacilitySceneAppearanceDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13c5fc0_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_32FacilitySceneCharacterDisposDataES1_E4LoadEPKcS4_"
+    "b");
+bool GameRoutine_13c8fe0_alt1(_QWORD*, const char*, __int64, char) __asm__(
+    "_ZN4game8DataFileINS_21FacilitySceneMobArrayENS_"
+    "20FacilitySceneMobDataEE4LoadEPKcS5_b");
+bool GameRoutine_13cd1e0_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_23FacilitySceneEffectDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13d0220_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_23FacilitySceneObjectDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13d2de0_alt1(_QWORD*, const char*, __int64, char) __asm__(
+    "_ZN4game8DataFileINS_32FacilitySceneObjectLocationArrayENS_"
+    "31FacilitySceneObjectLocationDataEE4LoadEPKcS5_b");
+bool GameRoutine_13d7000_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_25FacilitySceneVariableDataES1_E4LoadEPKcS4_b");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CommonGroup_Unknown4();
@@ -258,7 +296,7 @@ void CommonGroup_Unknown4()
   *v3 = v2;
   *v2 = v5 + 2;
   v2[1] = v5 + 8;
-  GameRoutine_1396e30(v2);
+  _ZN4game9SingletonINS_22FacilitySceneSoundFileELb0EE10InitializeEv(v2);
   if (*v3 != 0) {
     v6 = *v3 + 8LL;
   }
@@ -312,7 +350,7 @@ void CommonGroup_Unknown4()
   *v9 = (__int64)v8;
   *v8 = v11 + 2;
   v8[1] = v11 + 10;
-  GameRoutine_1393690(v8);
+  _ZN4game9SingletonINS_23FacilitySceneObjectFileELb0EE10InitializeEv(v8);
   if (*v9 != 0) {
     v12 = *v9 + 8;
   }
@@ -369,7 +407,8 @@ void CommonGroup_Unknown4()
   *v16 = (__int64)v15;
   *v15 = v18 + 2;
   v15[1] = v18 + 8;
-  GameRoutine_139abb0(v15);
+  _ZN4game9SingletonINS_32FacilitySceneCharacterMotionFileELb0EE10InitializeEv(
+      v15);
   if (*v16 != 0) {
     v19 = *v16 + 8;
   }
@@ -435,7 +474,8 @@ void CommonGroup_Unknown4()
   *v27 = (__int64)v26;
   *v26 = v29 + 2;
   v26[1] = v29 + 10;
-  GameRoutine_1392960(v26);
+  _ZN4game9SingletonINS_34FacilitySceneCharacterResponseFileELb0EE10InitializeEv(
+      v26);
   v30 = *v0;
   if (*v27 != 0) {
     v31 = *v27 + 8;
@@ -491,7 +531,7 @@ void CommonGroup_Unknown4()
   *v34 = (__int64)v33;
   *v33 = v36 + 2;
   v33[1] = v36 + 8;
-  GameRoutine_139b8b0(v33);
+  _ZN4game9SingletonINS_26FacilityScenePartVoiceFileELb0EE10InitializeEv(v33);
   if (*v34 != 0) {
     v37 = *v34 + 8;
   }
@@ -560,7 +600,7 @@ void CommonGroup_Unknown4()
   *v46 = (__int64)v45;
   *v45 = v48 + 2;
   v45[1] = v48 + 8;
-  GameRoutine_139c590(v45);
+  _ZN4game9SingletonINS_27FacilitySceneAppearanceFileELb0EE10InitializeEv(v45);
   v49 = *v0;
   if (*v46 != 0) {
     v50 = *v46 + 8;
@@ -616,7 +656,8 @@ void CommonGroup_Unknown4()
   *v53 = (__int64)v52;
   *v52 = v55 + 2;
   v52[1] = v55 + 8;
-  GameRoutine_139d270(v52);
+  _ZN4game9SingletonINS_32FacilitySceneCharacterDisposFileELb0EE10InitializeEv(
+      v52);
   v56 = *v0;
   if (*v53 != 0) {
     v57 = *v53 + 8;
@@ -672,7 +713,7 @@ void CommonGroup_Unknown4()
   *v60 = (__int64)v59;
   *v59 = v62 + 2;
   v59[1] = v62 + 8;
-  GameRoutine_139df50(v59);
+  _ZN4game9SingletonINS_20FacilitySceneMobFileELb0EE10InitializeEv(v59);
   v63 = *v0;
   if (*v60 != 0) {
     v64 = *v60 + 8;
@@ -728,7 +769,7 @@ void CommonGroup_Unknown4()
   *v67 = (__int64)v66;
   *v66 = v69 + 2;
   v66[1] = v69 + 8;
-  GameRoutine_139f4f0(v66);
+  _ZN4game9SingletonINS_23FacilitySceneEffectFileELb0EE10InitializeEv(v66);
   if (*v67 != 0) {
     v70 = *v67 + 8;
   }
@@ -803,7 +844,8 @@ void CommonGroup_Unknown4()
   *v81 = v80;
   *v80 = v83 + 2;
   v80[1] = v83 + 8;
-  GameRoutine_13a01d0(v80);
+  _ZN4game9SingletonINS_31FacilitySceneObjectLocationFileELb0EE10InitializeEv(
+      v80);
   v84 = *v0;
   if (*v81 != 0) {
     v85 = *v81 + 8LL;
@@ -859,7 +901,7 @@ void CommonGroup_Unknown4()
   *v88 = (__int64)v87;
   *v87 = v90 + 2;
   v87[1] = v90 + 8;
-  GameRoutine_13a1410(v87);
+  _ZN4game9SingletonINS_25FacilitySceneVariableFileELb0EE10InitializeEv(v87);
   v91 = *(_QWORD*)v73;
   if (*v88 != 0) {
     v92 = *v88 + 8;

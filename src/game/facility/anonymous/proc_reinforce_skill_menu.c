@@ -23,7 +23,8 @@ extern __int64 game_kVariableHubFacilityForced;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212dcd0;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcReinforceSkillMenu_16d7120_alt1(_QWORD* a1, char a2) __asm__(
     "ProcReinforceSkillMenu_16d7120");
 __int64 ProcReinforceSkillMenu_16d73d0_alt1(__int64 a1, __int64 a2) __asm__(
@@ -56,8 +57,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 ProcReinforceSkillMenu_16d7120(__int64* a1, char a2);

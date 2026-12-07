@@ -15,7 +15,9 @@ __attribute__((swiftcall)) void Shape_f63ef0(PSEUDO_X8, __int128*, __int64, int,
                                              float);
 __int64 CharacterCollisionShape_fff7f0_alt1(_QWORD, long double) __asm__(
     "CharacterCollisionShape_fff7f0");
-__int64 GameRoutine_d6c500(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+        _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -425,7 +427,8 @@ LABEL_51:
                 (atomic_ullong* volatile)(*((_QWORD*)&v67 + 1) + 16LL), 1u,
                 memory_order_relaxed);
           }
-          GameRoutine_d6c500(v54 + 32, &v65);
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+              v54 + 32, &v65);
           if (*((_QWORD*)&v65 + 1) != 0) {
             std___1___shared_weak_count___release_weak(*((_QWORD*)&v65 + 1));
           }
@@ -436,7 +439,8 @@ LABEL_51:
                 (atomic_ullong* volatile)(*((_QWORD*)&v66 + 1) + 16LL), 1u,
                 memory_order_relaxed);
           }
-          GameRoutine_d6c500(v55 + 32, &v65);
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+              v55 + 32, &v65);
           if (*((_QWORD*)&v65 + 1) != 0) {
             v56 = std___1___shared_weak_count___release_weak(
                 *((_QWORD*)&v65 + 1));
@@ -467,7 +471,8 @@ LABEL_51:
                 (atomic_ullong* volatile)(*((_QWORD*)&v67 + 1) + 16LL), 1u,
                 memory_order_relaxed);
           }
-          GameRoutine_d6c500(v62 + 32, &v66);
+          _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+              v62 + 32, &v66);
           v58 = *((_QWORD*)&v66 + 1);
           if (*((_QWORD*)&v66 + 1) == 0) {
             goto LABEL_87;

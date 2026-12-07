@@ -26,7 +26,9 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 
 extern char** msg_MessageManager_empty_text__ptr;
 
-struct PseudoSret GameRoutine_9b8fe0(_QWORD, _QWORD);
+struct PseudoSret
+    _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+        _QWORD, _QWORD);
 
 struct PseudoSret TextBoxEx_188aa00(_QWORD, _QWORD, long double);
 

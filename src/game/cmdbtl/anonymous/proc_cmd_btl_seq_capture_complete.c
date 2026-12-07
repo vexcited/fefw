@@ -36,7 +36,8 @@ extern float GameData_1b9ac04[5];
 void CmdBtlUnit_e7ada0(__int64);
 void CmdBtlUnit_e7c6f0(__int64, char, float);
 void CmdBtlUnit_e7bed0(__int64, char);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameHr_8123d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_cmdbtl_anonymous_ProcCmdBtlSeqCaptureComplete_SuccessPerformance1();
@@ -263,7 +264,7 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqCaptureComplete_SuccessPerformance1()
                                     memory_order_relaxed);
         }
         if (v108_.v109 == nullptr) {
-          GameRoutine_60a310(),
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
               v62 = COERCE_AS(__typeof__(v62),
                               PSEUDO_REGISTER(float, "s0", "=w")),
               v67 = COERCE_AS(__typeof__(v67),

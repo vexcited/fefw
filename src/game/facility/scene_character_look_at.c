@@ -21,9 +21,12 @@ __int64 SceneCharacterLookAt_1416860_alt2(__int64 a1, _QWORD* a2) __asm__(
     "SceneCharacterLookAt_1416860");
 __int64 SceneCharacterLookAt_1416a00(__int64 a1, __int64 a2, float a3,
                                      float a4);
-__int64 GameRoutine_14172a0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj47EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
+        _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 SceneCharacterLookAt_1416c80(__int64* a1, _QWORD* a2);
 __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8,
                                                                _QWORD);
@@ -31,7 +34,9 @@ __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, float32x4_t*);
 __attribute__((swiftcall)) void math_Mtx43_MakeRotation(PSEUDO_X8, _QWORD);
 __int64 GameRoutine_1400780(_QWORD, _QWORD, float);
-__int64 GameRoutine_14176e0(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_15CharacterLookAtEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 SceneCharacterAnimator_1412540(_QWORD, _QWORD, _QWORD);
 __int64 SceneCharacter_13ff750(_QWORD);
 __int64 SceneObjectHolder_1461dc0(_QWORD, _QWORD);
@@ -66,9 +71,11 @@ __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_14172a0_alt1(__int64*, _QWORD*) __asm__("GameRoutine_14172a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_14172a0_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj47EEENS_9allocatorIS5_"
+    "EEE12emplace_backIJRS5_EEEvDpOT_");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 SceneCharacterLookAt_1416860_alt1(__int64, const char**) __asm__(
     "SceneCharacterLookAt_1416860");
 __int64 game_facility_1418520(__int64, float*, float);
@@ -757,7 +764,9 @@ __int64 SceneCharacterLookAt_Unknown2(__int64 a1)
     v3 = *(_QWORD*)(a1 + 8);
     v5 = 0;
     v6 = &v5;
-    result = GameRoutine_14176e0(&v6, &v6, *(_QWORD*)(v3 + 8));
+    result =
+        _ZNK3wld6search12ModuleFinderINS0_15CharacterLookAtEEclERKS3_PKNS0_4NodeE(
+            &v6, &v6, *(_QWORD*)(v3 + 8));
     v4 = v5;
     if (v5 != 0) {
       *(_QWORD*)((char*)((_UNKNOWN*)0x9CLL) + v5) = 0x80000000800000LL;
@@ -816,7 +825,9 @@ __attribute__((swiftcall)) void SceneCharacterLookAt_14164a0(PSEUDO_X8 x8_,
     v4 = *(_QWORD*)(a1 + 8);
     LANES128(v41).n128_u64[0] = 0;
     LANES128(v42).n128_u64[0] = (unsigned __int64)&v41;
-    result = (_QWORD*)GameRoutine_14176e0(&v42, &v42, *(_QWORD*)(v4 + 8));
+    result = (_QWORD*)
+        _ZNK3wld6search12ModuleFinderINS0_15CharacterLookAtEEclERKS3_PKNS0_4NodeE(
+            &v42, &v42, *(_QWORD*)(v4 + 8));
     if (LANES128(v41).n128_u64[0] != 0) {
       v6 = *(float32x4_t*)((char*)((_UNKNOWN*)0x14CLL) +
                            LANES128(v41).n128_u64[0] + 4);

@@ -12,7 +12,8 @@ extern __int64 GameData_21cd108;
 extern __int64 GameData_2203490;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_21319c0[4];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 MapUnitCommandItemMenu_15c09e0(__int64 a1);
 __int64 MapUnitCommandItemMenu_15c0b80();
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
@@ -61,8 +62,8 @@ __int64 MapUnitInfo_1828ef0_alt1(__int64 result,
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
 __int64 game_menu_BasicMenu_Unknown16defa0_alt1(float*) __asm__(
     "game_menu_BasicMenu_Unknown16defa0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");

@@ -21,7 +21,7 @@ __int64 GameHr_7e8000(__int64);
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameHr_6c6da0(__int64);
 __int64 GameHr_8a1dc0(__int64**);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 Impl_1951600(__int64, __int64**, unsigned __int8);
 __int64 Pane_58f8a0(__int64);
 __int64 UnitHeroes_6d2b90(__int64, unsigned __int8*);
@@ -99,7 +99,8 @@ void ConditionMap_7ec000(__int64*);
 void GameHr_6c2b50(__int64);
 void game_156c5d0(__int64, __int64, char);
 void game_156c910(__int64 result, const char*, int, ...);
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void TrickEntity_7d1480(__int64);
 void Unit_6d1530(unsigned __int64, __int64, __int64, int);
 void __cxa_guard_release(__int64);
@@ -623,8 +624,8 @@ void game_facility_140daf0(unsigned __int8* a1)
             v92_.v99 = nullptr;
             v92_.v94 = &v92_.v95;
             v92_.v95 = nullptr;
-            GameRoutine_930b90((__int64)&v92_.v92,
-                               (__int64)&GameData_21f4018[8 * v25]);
+            _ZN4game4Unit9VariablesaSERKS1_(
+                (__int64)&v92_.v92, (__int64)&GameData_21f4018[8 * v25]);
             UnitHeroes_6d2b90(v16, (unsigned __int8*)&v92_.v92);
             LODWORD(v92_.v93) = 0;
             v92_.v92 = 0;
@@ -635,7 +636,8 @@ void game_facility_140daf0(unsigned __int8* a1)
             else {
               LOWORD(v92_.v97) = 0;
             }
-            GameRoutine_6e3b50((__int64)&v92_.v94, v92_.v95);
+            _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+                (__int64)&v92_.v94, v92_.v95);
             v92_.v95 = nullptr;
             v92_.v96 = 0;
             v92_.v94 = &v92_.v95;
@@ -653,7 +655,8 @@ void game_facility_140daf0(unsigned __int8* a1)
             else {
               v26 = nullptr;
             }
-            GameRoutine_6e3b50((__int64)&v92_.v94, v26);
+            _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+                (__int64)&v92_.v94, v26);
           }
         }
         v28 = (_QWORD*)fw_memory_HeapManager_Allocate(*v15, 32, 16, 0);

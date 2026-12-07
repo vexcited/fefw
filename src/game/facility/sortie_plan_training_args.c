@@ -32,7 +32,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_UnitListSet_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __n128 SortiePlanTrainingArgs_1427120_alt1(__int64 a1) __asm__(
     "SortiePlanTrainingArgs_1427120");
 __int64 SortiePlanTrainingArgs_Unknown5_1427330();
@@ -304,7 +305,7 @@ void SortiePlanTrainingArgs_1427120(__int64 a1)
     LABEL_12:
       v16 = **v4;
       if (v14_.v15 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(_QWORD*, __int64*))(*v14_.v15 + 48LL))(v14_.v15, &v16);
     }

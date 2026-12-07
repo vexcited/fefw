@@ -5,7 +5,9 @@
 __int64 GameRoutine_108e620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14a1390(_QWORD, _QWORD);
 __int64 GameRoutine_1950380(_QWORD, _QWORD);
-__int64 GameRoutine_1951b80(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_15CharacterEffectEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 Impl_1951600(_QWORD, _QWORD, _QWORD);
 __int64 SceneCharacter_13ff750(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -21,7 +23,8 @@ extern char* GameData_2171090;
 __attribute__((swiftcall)) void SceneEffectManager_1950850_alt1(
     PSEUDO_X8 x8_, _QWORD* a1, __int64 a2,
     unsigned int a3) __asm__("SceneEffectManager_1950850");
-__int64 GameRoutine_1951cc0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNK3wld6search12ModuleFinderINS0_12EffectModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_98ed40(_QWORD);
 __int64 GameHr_ad7390(_QWORD);
 __int64 wld_bd16c0(_QWORD, _QWORD);
@@ -29,8 +32,9 @@ __int64 strlen(_QWORD);
 __attribute__((swiftcall)) void SceneEffectManager_1950ce0_alt1(
     PSEUDO_X8 x8_, _QWORD* a1, __int64 a2,
     unsigned int a3) __asm__("SceneEffectManager_1950ce0");
-_QWORD** GameRoutine_1951b80_alt1(_QWORD** result, __int64,
-                                  _QWORD*) __asm__("GameRoutine_1951b80");
+_QWORD** GameRoutine_1951b80_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
+    "_ZNK3wld6search12ModuleFinderINS0_15CharacterEffectEEclERKS3_PKNS0_"
+    "4NodeE");
 __int64 GameHr_108e620(__int64, __int64**, const char*, int, char);
 __int64 GameHr_1950380(__int64*, __int64);
 __int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameRoutine_14a1390");
@@ -52,8 +56,8 @@ __attribute__((swiftcall)) void SceneEffectManager_1950850(PSEUDO_X8 x8_,
                                                            __int64 a1,
                                                            __int64 a2,
                                                            unsigned __int8 a3);
-_QWORD** GameRoutine_1951cc0_alt1(_QWORD** result, __int64,
-                                  _QWORD*) __asm__("GameRoutine_1951cc0");
+_QWORD** GameRoutine_1951cc0_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
+    "_ZNK3wld6search12ModuleFinderINS0_12EffectModuleEEclERKS3_PKNS0_4NodeE");
 __int64 GameHr_14a1390(__int64*, char);
 __int64 GameHr_98ed40(__int64);
 __int64 GameRoutine_bd16c0_alt1(_QWORD*, __int64**) __asm__("wld_bd16c0");

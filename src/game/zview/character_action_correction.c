@@ -10,7 +10,8 @@ bool nn_g3d_5eb5c0(__int64, float32x4_t*);
 extern __int64 GameData_212dc38[7];
 float atan2f(long double, float);
 float fmodf(float, float);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
                                                   unsigned __int64** a2,
                                                   float32x4_t* a3, float a4,
@@ -83,7 +84,7 @@ unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
     v15 = *(_QWORD*)(a1 + 32);
     LANES128(v55_.v55).n128_u64[0] = *v10;
     if (v15 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     if (((*(__int64 (**)(__int64, float32x4_t*))(*(_QWORD*)v15 + 48LL))(
              v15, &v55_.v55) &

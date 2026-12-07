@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_167f6d0(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
@@ -128,7 +132,8 @@ __int64 game_hub_anonymous_ce10d0(__int64 a1)
         f_.v18[1] = game_sound_PlayDecideLightSe_ptr[0];
         f_.v21 = GameData_212d2b8 + 2;
         f_.v22 = game_sound_PlayDecideLightSe_ptr[0];
-        GameRoutine_654050(&f_.v21, (_QWORD*)(v10 + 1152));
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+            &f_.v21, (_QWORD*)(v10 + 1152));
         if (f_.v23 == (unsigned __int64*)&f_.v21) {
           v14 = 32;
         }
@@ -191,7 +196,8 @@ _QWORD* game_hub_anonymous_1697e30(__int64 a1)
     v11_.v11 = GameData_20838d0;
     v11_.v13 = &v11_.v11;
     LOBYTE(v11_.v12) = v3;
-    GameRoutine_167f6d0(&v11_.v11, v9_.v9);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+        &v11_.v11, v9_.v9);
     if (v11_.v13 == &v11_.v11) {
       v5 = 4;
     }

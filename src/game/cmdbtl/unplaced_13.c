@@ -35,9 +35,10 @@ extern char GameData_2216858;
 extern float GameData_1b913ec[26];
 extern unsigned __int8 GameData_2216780[];
 void CmdBtlUnit_e7bed0(__int64, char);
-void GameRoutine_e76320(_QWORD*, _QWORD*);
+void _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj4EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+    _QWORD*, _QWORD*);
 void UnitActor_81d740(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) GameRoutine_a78a90();
 void __attribute__((noreturn)) GameRoutine_e77e10();
@@ -500,7 +501,8 @@ void game_cmdbtl_e74b60(__int64 a1, __int64 a2)
         f_.v282 = 0;
         f_.v283 = nullptr;
       }
-      GameRoutine_e76320(&f_.v279, &f_.v282),
+      _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj4EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+          &f_.v279, &f_.v282),
           v114 =
               COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(float, "s0", "=w")),
           v129 =
@@ -707,7 +709,7 @@ void game_cmdbtl_e74b60(__int64 a1, __int64 a2)
                 }
                 if (v248 >> 60 != 0) {
                 LABEL_383:
-                  GameRoutine_60a210(),
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                       v114 = COERCE_AS(__typeof__(v114),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v129 = COERCE_AS(__typeof__(v129),
@@ -901,7 +903,8 @@ void game_cmdbtl_e74b60(__int64 a1, __int64 a2)
     f_.v282 = 0;
     f_.v283 = nullptr;
   }
-  GameRoutine_e76320(&f_.v279, &f_.v282),
+  _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj4EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+      &f_.v279, &f_.v282),
       v114 = COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(float, "s0", "=w")),
       v129 = COERCE_AS(__typeof__(v129), PSEUDO_REGISTER(float, "s0", "=w")),
       v133 = COERCE_AS(__typeof__(v133), PSEUDO_REGISTER(float, "s0", "=w")),

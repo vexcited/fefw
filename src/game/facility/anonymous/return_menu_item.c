@@ -18,7 +18,7 @@ void GameHr_16ee520(__int64);
 void _ZN2nn3mem17StandardAllocator4FreeEPv_plt(__int64, __int64);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, const char*);
-char* GameRoutine_7a7dc0(const char*, ...);
+char* _ZN4game4util6FormatEPKcz(const char*, ...);
 __attribute__((swiftcall)) void game_7f8880(PSEUDO_X8, unsigned __int8);
 __int64 task_a4dbe0(__int64, const char*, char, void*);
 
@@ -121,7 +121,7 @@ void ReturnMenuItem_15eaa30(__int64 a1)
         else {
           v9 = (char*)&v22_.v22 + 1;
         }
-        v10 = GameRoutine_7a7dc0("MCID_episode_%s", v9);
+        v10 = _ZN4game4util6FormatEPKcz("MCID_episode_%s", v9);
         v11 = v10;
         if (((unsigned __int8)v22_.v22 & 1) != 0 && v22_.v24 != nullptr) {
           v12 = v10;

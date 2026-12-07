@@ -25,18 +25,24 @@ __int64 SceneCharacterAnimator_1411710(__int64 a1);
 _BYTE* CharacterModel_1070320(__int64, unsigned int);
 __attribute__((swiftcall)) void game_facility_1410b80(PSEUDO_X8, __int64);
 __int64 CharacterAnimator_1079e10(__int64);
-__int64 GameRoutine_1403e20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14127e0(_QWORD, _QWORD);
 __int64
 GameRoutine_14127e0_alt1(__int64,
                          unsigned __int8*) __asm__("GameRoutine_14127e0");
 __int64 GameRoutine_1412f00(__int64, __int64, __int64);
-__int64 GameRoutine_1413240(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_17CharacterAnimatorEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_142af20(int);
-__int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 game_facility_1952360(__int64 result);
 __int64 GameHr_1952d00(__int64, __int64, __int64);
-__int64 GameRoutine_ecb40(_QWORD);
+__int64 _Z14GameStub_ecb40v(_QWORD);
 __int64 SceneCharacterAnimator_1411a00_alt1(_QWORD) __asm__(
     "SceneCharacterAnimator_1411a00");
 __int64 __cxa_guard_acquire(_QWORD);
@@ -799,7 +805,8 @@ __int64 SceneCharacterAnimator_Unknown2(__int64 a1)
   v1 = *(_QWORD*)(a1 + 8);
   v11 = 0;
   v12 = &v11;
-  GameRoutine_1413240(&v12, &v12, *(_QWORD*)(v1 + 8));
+  _ZNK3wld6search12ModuleFinderINS0_17CharacterAnimatorEEclERKS3_PKNS0_4NodeE(
+      &v12, &v12, *(_QWORD*)(v1 + 8));
   v3 = v11;
   *(_QWORD*)(a1 + 80) = v11;
   v4 = *(_QWORD*)((char*)((char*)0x20LL) + v3 + 8);
@@ -824,7 +831,9 @@ __int64 SceneCharacterAnimator_Unknown2(__int64 a1)
   v11 = 0;
   v9 = *(_QWORD*)(v8 + 8);
   v12 = &v11;
-  result = GameRoutine_1403e20(&v12, &v12, v9);
+  result =
+      _ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE(
+          &v12, &v12, v9);
   *(_QWORD*)(a1 + 96) = v11;
   if (*(_DWORD*)(a1 + 108) == 0) {
     result = SceneCharacterAnimator_1411a00_alt1(a1);
@@ -893,8 +902,11 @@ __int64 SceneCharacterAnimator_1411a00(_QWORD* a1)
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 8), 1u,
                               memory_order_relaxed);
     v6 = *(_QWORD*)(v4 + 8);
-    if (v6 != 0 && (v7 = *(_QWORD*)(v6 + 8), v30 = 0, v31 = &v30,
-                    GameRoutine_1469c40(&v31, &v31, v7), v30 != 0)) {
+    if (v6 != 0 &&
+        (v7 = *(_QWORD*)(v6 + 8), v30 = 0, v31 = &v30,
+         _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+             &v31, &v31, v7),
+         v30 != 0)) {
       v9 = *(_QWORD*)((char*)((_UNKNOWN*)0x188LL) + v30);
       v8 = *(_QWORD*)((char*)((_UNKNOWN*)0x188LL) + v30 + 8);
       if (v8 != 0) {
@@ -920,7 +932,8 @@ __int64 SceneCharacterAnimator_1411a00(_QWORD* a1)
     v11 = *(_QWORD*)(v10 + 8);
     v30 = 0;
     v31 = &v30;
-    GameRoutine_1469c40(&v31, &v31, v11);
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        &v31, &v31, v11);
     if (v30 == 0) {
       return v3;
     }
@@ -1117,13 +1130,13 @@ void SceneCharacterAnimator_Unknown3(__int64 a1)
   v2 = *(_QWORD*)(*(_QWORD*)GameData_212c638 + 32LL);
   if (*(_QWORD*)(*(_QWORD*)GameData_212c638 + 24LL) == v2) {
     v3 = 0;
-    if ((GameRoutine_ecb40(a1) & 1) == 0) {
+    if ((_Z14GameStub_ecb40v(a1) & 1) == 0) {
       goto LABEL_12;
     }
   }
   else {
     v3 = *(_QWORD*)(v2 - 8);
-    if ((GameRoutine_ecb40(a1) & 1) == 0) {
+    if ((_Z14GameStub_ecb40v(a1) & 1) == 0) {
       goto LABEL_12;
     }
   }

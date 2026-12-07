@@ -2,16 +2,21 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
-                                                   const char**);
-__attribute__((swiftcall)) void GameRoutine_fa73c0(PSEUDO_X8, __int64*,
-                                                   _QWORD*);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void HonorFile_9c7620(PSEUDO_X8, unsigned __int16*);
 __attribute__((swiftcall)) void game_1604c70(PSEUDO_X8, int, unsigned int,
                                              unsigned int);
-__int64* GameRoutine_6f4cd0(__int64* result, __int64, __int64,
-                            unsigned __int64);
+__int64*
+_ZNSt3__16vectorIPN4game11UnrecoveredILj1EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    __int64* result, __int64, __int64, unsigned __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 Alignment_56b600(__int64 result);
@@ -903,7 +908,8 @@ __int64 game_telop_1758970(__int64 a1, int a2)
 LABEL_6:
   v12[0] = "L_Class";
   v12[1] = 7;
-  GameRoutine_fa73c0((void*)(&v13_.v13), v7, v12);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v13_.v13), v7, v12);
   result = v13_.v14;
   if (v13_.v14 == 0) {
     return result;
@@ -1799,7 +1805,8 @@ __int64 game_telop_175ef80(__int64 a1, __int16* a2)
     }
   }
   else if ((v21_.v21 & 1) != 0) {
-    GameRoutine_64df20((_QWORD*)(v7 + 832), (__int64)v21_.v23, v21_.v22);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        (_QWORD*)(v7 + 832), (__int64)v21_.v23, v21_.v22);
     if ((v21_.v21 & 1) == 0) {
       return v3;
     }
@@ -1903,7 +1910,8 @@ __int64 game_telop_17644e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
 
   v59[0] = "L_Txt";
   v59[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
-  GameRoutine_9b8fe0((void*)(&v60_.v60), a1, v59);
+  _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+      (void*)(&v60_.v60), a1, v59);
   if (v60_.v61 != 0) {
     v8 = std___1___shared_weak_count_lock(v60_.v61);
     v9 = (__int64)v60_.v60;
@@ -3319,7 +3327,8 @@ __int64 game_telop_176a400(__int64 a1, __int64* a2, int a3)
     GameHr_1378190(v3, "SE_SYS_Telop_Mini_Out");
     Se_80e330(v3, "SE_SYS_Telop_MiasmaRemoval");
     if ((__int64*)(v3 + 1168) != a2) {
-      GameRoutine_6f4cd0((__int64*)(v3 + 1168), *a2, a2[1], (a2[1] - *a2) >> 3);
+      _ZNSt3__16vectorIPN4game11UnrecoveredILj1EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+          (__int64*)(v3 + 1168), *a2, a2[1], (a2[1] - *a2) >> 3);
     }
     *(_DWORD*)(v3 + 1216) = a3;
   }
@@ -3589,7 +3598,8 @@ __int64 game_telop_176aa90(__int64 a1, __int64* a2, int a3)
     GameHr_1378190(v3, "SE_SYS_Telop_Mini_Out");
     Se_80e330(v3, "SE_SYS_Telop_GateDestroy");
     if ((__int64*)(v3 + 1168) != a2) {
-      GameRoutine_6f4cd0((__int64*)(v3 + 1168), *a2, a2[1], (a2[1] - *a2) >> 3);
+      _ZNSt3__16vectorIPN4game11UnrecoveredILj1EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+          (__int64*)(v3 + 1168), *a2, a2[1], (a2[1] - *a2) >> 3);
     }
     *(_DWORD*)(v3 + 1216) = a3;
   }
@@ -3874,8 +3884,8 @@ __int64 game_telop_176b120(__int64 a1, __int64 a2)
       v19 = 96;
     }
     HonorFile_9c7620((void*)(&v23_.v23), (unsigned __int16*)(a2 + v19));
-    GameRoutine_6f4cd0((__int64*)(v5 + 1168), v23_.v23, v23_.v24,
-                       (v23_.v24 - v23_.v23) >> 3);
+    _ZNSt3__16vectorIPN4game11UnrecoveredILj1EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+        (__int64*)(v5 + 1168), v23_.v23, v23_.v24, (v23_.v24 - v23_.v23) >> 3);
     if (v23_.v23 != 0) {
       v20 = *v4;
       v23_.v24 = v23_.v23;

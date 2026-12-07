@@ -16,26 +16,26 @@ __int64 BasicSound_282480(_QWORD*, __int64, __int64);
 __int64 GameRoutine_282aa0(_QWORD, _QWORD, float);
 __int64 GameHr_2832c0(unsigned int*, char);
 __int64 nn_atk_detail_283380(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_283920(void);
+__int64 _Z15GameStub_283920m(void);
 __int64 GameHr_283a20(__int64 result, int, _QWORD*);
-__int64 GameRoutine_283b10(_QWORD);
+__int64 _Z15GameStub_283b10m(_QWORD);
 __int64 GameHr_283b20(__int64 result, int, float);
-__int64 GameRoutine_283c70(_QWORD, _QWORD);
+__int64 _Z15GameStub_283c70mm(_QWORD, _QWORD);
 __int64 GameHr_283c90(_QWORD, _QWORD);
 __int64 GameHr_283cb0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_283cd0(_QWORD);
-__int64 GameRoutine_283ce0(_QWORD);
+__int64 _Z15GameStub_283cd0m(_QWORD);
+__int64 _Z15GameStub_283ce0m(_QWORD);
 __int64 GameHr_283d10(_QWORD, float);
-__int64 GameRoutine_283d50(_QWORD);
+__int64 _Z15GameStub_283d50m(_QWORD);
 __int64 GameHr_283d80(_QWORD, _QWORD);
 __int64 GameHr_28b6d0(__int64, int, int, int, long double, long double,
                       long double);
 __int64 GameRoutine_28e2a0(_QWORD*, _QWORD*);
 __int64 GameRoutine_28e3c0(__int64, int);
 float GameRoutine_28e540(__int64, int, int);
-__int64 GameRoutine_28e580(_QWORD, float);
-__int64 GameRoutine_28e590(_QWORD, _QWORD);
-__int64 GameRoutine_28e5a0(_QWORD, _QWORD);
+__int64 _Z15GameStub_28e580mf(_QWORD, float);
+__int64 _Z15GameStub_28e590mh(_QWORD, _QWORD);
+__int64 _Z15GameStub_28e5a0mh(_QWORD, _QWORD);
 __int64 GameRoutine_28e5b0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_28e6e0(__int64, int, __int16);
 __int64 GameRoutine_28e730(int, __int16);
@@ -68,7 +68,7 @@ __int64 StreamSoundPlayer_298260(__int64, __int64);
 __int64 GameRoutine_2985e0(__int64 result, __int64);
 __int64 GameRoutine_2987b0(__int64, __int64);
 __int64 GameRoutine_299620(int*, char, __int64, unsigned __int16);
-__int64 GameRoutine_299a40(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_299a40mmmm(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_29b320(__int64 result, unsigned int, float);
 __int64 GameRoutine_29b380(__int64 result, unsigned int, char);
 __int64 GameRoutine_29b3e0(__int64 result, unsigned int, int);
@@ -98,8 +98,8 @@ __int64 GameHr_2aa100(_QWORD);
 __int64 GameHr_2aa920(_QWORD, _QWORD);
 __int64 GameRoutine_2ad2d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_2ad400(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_2ad590(_QWORD, _QWORD);
-__int64 GameRoutine_2ad5a0(_QWORD, _QWORD);
+__int64 _Z15GameStub_2ad590mh(_QWORD, _QWORD);
+__int64 _Z15GameStub_2ad5a0mh(_QWORD, _QWORD);
 __int64 GameRoutine_2b60e0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b61c0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b62a0(_QWORD, _QWORD, _QWORD);
@@ -134,9 +134,10 @@ __int64 BaseNx_2b72e0(__int64, int, int, unsigned int, unsigned int);
 __int64 BasicSoundPlayer_282aa0(__int64 result, char, float);
 __int64 GameHr_2b60e0(_QWORD*, __int64*, int);
 __int64 GameHr_2b7580(__int64);
-__int64 GameRoutine_283c70_alt1(__int64, __int64) __asm__("GameRoutine_283c70");
+__int64 GameRoutine_283c70_alt1(__int64,
+                                __int64) __asm__("_Z15GameStub_283c70mm");
 __int64 GameRoutine_299a40_alt1(__int64, __int64, __int64,
-                                __int64) __asm__("GameRoutine_299a40");
+                                __int64) __asm__("_Z15GameStub_299a40mmmm");
 __int64 SequenceSoundPlayer_28e2a0(_QWORD*, _QWORD*);
 __int64 SequenceSoundPlayer_28e3c0(__int64, int);
 __int64 SequenceSoundPlayer_28e5b0(_QWORD, _QWORD, _QWORD);
@@ -182,10 +183,10 @@ __int64 StreamSoundPlayer_29b6a0(__int64 result, unsigned int, int, float);
 __int64 WaveSoundPlayer_2ad2d0(__int64, __int64, __int64);
 __int64 WaveSoundPlayer_2ad400(__int64, __int64, __int64*);
 __int64 rcContext_doStartTimer_283ce0(_QWORD);
-bool GameRoutine_283920_alt1(_QWORD*) __asm__("GameRoutine_283920");
-bool GameRoutine_283b10_alt1(__int64) __asm__("GameRoutine_283b10");
-bool GameRoutine_283cd0_alt1(__int64) __asm__("GameRoutine_283cd0");
-bool GameRoutine_283d50_alt1(__int64) __asm__("GameRoutine_283d50");
+bool GameRoutine_283920_alt1(_QWORD*) __asm__("_Z15GameStub_283920m");
+bool GameRoutine_283b10_alt1(__int64) __asm__("_Z15GameStub_283b10m");
+bool GameRoutine_283cd0_alt1(__int64) __asm__("_Z15GameStub_283cd0m");
+bool GameRoutine_283d50_alt1(__int64) __asm__("_Z15GameStub_283d50m");
 float SequenceSoundPlayer_28e540(__int64, int, int);
 unsigned __int64 SoundArchivePlayer_27dc10();
 unsigned __int128
@@ -796,8 +797,8 @@ void GameHr_2a0f40(__int64* a1)
         continue;
       case 0x14:
         SequenceSoundPlayer_28e2a0((_QWORD*)i[3], i + 4);
-        GameRoutine_28e590(i[3], *((unsigned __int8*)i + 56));
-        GameRoutine_28e5a0(i[3], *((unsigned __int8*)i + 57));
+        _Z15GameStub_28e590mh(i[3], *((unsigned __int8*)i + 56));
+        _Z15GameStub_28e5a0mh(i[3], *((unsigned __int8*)i + 57));
         SequenceSoundPlayer_28e5b0(i[3], i[8], i[9]);
         continue;
       case 0x15:
@@ -810,10 +811,10 @@ void GameHr_2a0f40(__int64* a1)
         SequenceSoundPlayer_28e540(i[3], *((_DWORD*)i + 8), *((_DWORD*)i + 9));
         continue;
       case 0x18:
-        GameRoutine_28e580(i[3], *((float*)i + 8));
+        _Z15GameStub_28e580mf(i[3], *((float*)i + 8));
         continue;
       case 0x19:
-        GameRoutine_28e590(i[3], *((unsigned __int8*)i + 32));
+        _Z15GameStub_28e590mh(i[3], *((unsigned __int8*)i + 32));
         continue;
       case 0x1A:
         SequenceSoundPlayer_28e6e0(i[3], *((_DWORD*)i + 9), *((_DWORD*)i + 10));
@@ -891,11 +892,11 @@ void GameHr_2a0f40(__int64* a1)
         WaveSoundPlayer_2ad400(i[3], (__int64)(i + 4), i + 11);
         continue;
       case 0x30:
-        GameRoutine_2ad590(i[3], *((unsigned __int8*)i + 32));
+        _Z15GameStub_2ad590mh(i[3], *((unsigned __int8*)i + 32));
         continue;
       case 0x31:
-        GameRoutine_2ad590(i[3], *((unsigned __int8*)i + 32));
-        GameRoutine_2ad5a0(i[3], *((unsigned __int8*)i + 33));
+        _Z15GameStub_2ad590mh(i[3], *((unsigned __int8*)i + 32));
+        _Z15GameStub_2ad5a0mh(i[3], *((unsigned __int8*)i + 33));
         continue;
       case 0x32:
         AdvancedWaveSoundPlayer_27f6e0(i[3], (__int64)(i + 4));

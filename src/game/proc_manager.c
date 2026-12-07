@@ -41,7 +41,9 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64 Camera_7c04c0(__int64, __int128*);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 GameRoutine_1100a50(_QWORD);
+__int64
+    _ZN4game11ProcManager11EachByClassINS_9character14EvaporatorImplEEEvRKNSt3__18functionIFvPT_EEE(
+        _QWORD);
 __int64 GameHr_126df50();
 __int64 GameHr_90c9e0(_QWORD);
 __int64 Impl_1229960(__int64);
@@ -85,7 +87,9 @@ __int64 strlen(_QWORD);
 __n128 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
 __n128 GameHr_14a1390(_QWORD*, char);
 __n128 GameHr_14a1520(_QWORD*, char);
-__n128 GameRoutine_7bb6c0(__int64*);
+__n128
+_ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+    __int64*);
 __n128 GameHr_90dac0(_QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -912,7 +916,8 @@ __int64 game_ProcManager_FindByClass_game_character_EvaporatorImpl()
   v3_.v3[0] = GameData_200e858;
   v3_.v3[1] = &v5;
   v3_.v4 = v3_.v3;
-  GameRoutine_1100a50(v3_.v3);
+  _ZN4game11ProcManager11EachByClassINS_9character14EvaporatorImplEEEvRKNSt3__18functionIFvPT_EEE(
+      v3_.v3);
   if (v3_.v4 == v3_.v3) {
     v0 = 32;
     goto LABEL_5;
@@ -929,7 +934,8 @@ __int64 game_ProcManager_FindByClass_game_character_EvaporatorImpl()
   v3_.v3[0] = GameData_200e858;
   v3_.v3[1] = &v5;
   v3_.v4 = v3_.v3;
-  GameRoutine_1100a50(v3_.v3);
+  _ZN4game11ProcManager11EachByClassINS_9character14EvaporatorImplEEEvRKNSt3__18functionIFvPT_EEE(
+      v3_.v3);
   if (v3_.v4 == v3_.v3) {
     v1 = 32;
   }
@@ -2496,7 +2502,8 @@ void ProcManager_126d2d0()
   }
   v5 = GameData_21d87e0 + GameData_21d87d8;
   if (v4 == GameData_21d87e0 + GameData_21d87d8) {
-    GameRoutine_7bb6c0(&GameData_21d87b8);
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        &GameData_21d87b8);
     v1 = GameData_21d87c0;
     v5 = GameData_21d87e0 + GameData_21d87d8;
   }

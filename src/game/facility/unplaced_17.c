@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*GameData_203f410[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -367,7 +369,8 @@ void game_facility_1454640(__int64 a1, __int64 a2)
   v58 = *(_QWORD*)(v54 + 40);
   *(_QWORD*)(v55 + 32) = *(_QWORD*)(v54 + 32);
   *(_QWORD*)(v55 + 40) = v58;
-  GameRoutine_14514d0(f_.v80, (_QWORD*)(v52 + 272));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+      f_.v80, (_QWORD*)(v52 + 272));
   if (f_.v81 == f_.v80) {
     v59 = 32;
   }

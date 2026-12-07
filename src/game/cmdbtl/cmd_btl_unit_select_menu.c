@@ -20,7 +20,8 @@ __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_163b880(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_cmdbtl_CmdBtlUnitSelectMenu_CreateImpl_lambda0_Invoke(__int64 a1,
                                                                    __int64 a2);
 bool game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce_lambda1_Invoke(
@@ -36,8 +37,9 @@ game_cmdbtl_CmdBtlUnitSelectMenu_GetSortieCount_lambda0_Invoke(__int64 a1,
 __int64
 game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce_lambda0_Invoke(__int64 a1,
                                                                  __int64* a2);
-__int64 GameRoutine_1638d20(__int64 result, __int64*, __int64 (**)(__int64),
-                            __int64, char);
+__int64
+_ZNSt3__111__introsortINS_17_ClassicAlgPolicyERPFbPN4game11UnrecoveredILj201EEES5_EPS5_Lb0EEEvT1_SA_T0_NS_15iterator_traitsISA_E15difference_typeEb(
+    __int64 result, __int64*, __int64 (**)(__int64), __int64, char);
 __int64 game_cmdbtl_1639f60(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
@@ -51,9 +53,10 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e0c8[6];
 extern __int64 GameData_206e7b8;
 extern __int64 GameData_212c6a0[3];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) GameRoutine_740050(_QWORD, _QWORD, _QWORD);
 __int64 game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo_alt1(
     _QWORD* a1, __int64 a2,
@@ -66,8 +69,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_740050_alt1() __asm__("GameRoutine_740050");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -537,7 +540,7 @@ LABEL_13:
 LABEL_14:
   v50_.v50[0] = (__int64 (*)(__int64))GameData_21319a8;
   if (v52_.v52 != v52_.v53) {
-    GameRoutine_1638d20(
+    _ZNSt3__111__introsortINS_17_ClassicAlgPolicyERPFbPN4game11UnrecoveredILj201EEES5_EPS5_Lb0EEEvT1_SA_T0_NS_15iterator_traitsISA_E15difference_typeEb(
         (__int64)v52_.v52, v52_.v53, v50_.v50,
         (2 * __clz(((__int64)v52_.v53 - (__int64)v52_.v52) >> 3)) ^ 0x7E, 1);
   }
@@ -880,7 +883,7 @@ __int64 game_cmdbtl_CmdBtlUnitSelectMenu_CreateImpl_lambda0_Invoke(__int64 a1,
         v14 = v13;
       }
       if (v14 >> 61 != 0) {
-        GameRoutine_60a210(v6);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(v6);
       }
       v15 = v6;
       v16 = fw_memory_g_heap_manager_ptr;
@@ -957,7 +960,7 @@ game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce_lambda0_Invoke(__int64 a1,
     }
     if (v12 != 0) {
       if (v12 >> 61 != 0) {
-        GameRoutine_60a210(a1);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
       }
       v13 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);
@@ -1061,7 +1064,7 @@ __int64 game_cmdbtl_CmdBtlUnitSelectMenu_UpdateInfo_lambda0_Invoke(__int64 a1,
         }
         if (v18 != 0) {
           if (v18 >> 61 != 0) {
-            GameRoutine_60a210(v8);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(v8);
           }
           v19 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v18, 16, 0);

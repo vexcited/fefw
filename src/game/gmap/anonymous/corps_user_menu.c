@@ -68,7 +68,9 @@ bool game_gmap_anonymous_CorpsUserMenu_SortAndFilter_closure_Invoke(
 _QWORD*
 BasicMenuCursor_16e0c00_alt1(_QWORD* result,
                              __int64) __asm__("BasicMenuCursor_16e0c00");
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 BasicMenu_16e1f40(__int64 result, __int64, __int64);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 Troop_133ed80(__int64 result, __int64);
@@ -471,7 +473,8 @@ LABEL_21:
   v12_.v12[1] = game_sound_PlayDecideSe_ptr[0];
   v15_.v15 = GameData_212d2b8 + 2;
   v15_.v16 = game_sound_PlayDecideSe_ptr[0];
-  GameRoutine_654050(&v15_.v15, v1 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &v15_.v15, v1 + 144);
   if (v15_.v17 == &v15_.v15) {
     v5 = 4;
   }

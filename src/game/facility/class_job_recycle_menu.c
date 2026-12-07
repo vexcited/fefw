@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(__int64);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 Util_15760a0(_QWORD, _QWORD);
@@ -45,14 +47,16 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_UnitListSet_instance_;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void game_facility_ClassJobRecycleMenu_AddItemList(_QWORD* a1);
 __int64 game_facility_ClassJobRecycleMenu_SortAndFilter(_QWORD* a1);
 __int64
 game_facility_ClassJobRecycleMenu_AddItemList_lambda0_Invoke(__int64 a1,
                                                              __int64* a2);
-__attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __int64 JobIcon_19a9be0(__int64, __int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -141,7 +145,7 @@ void game_facility_ClassJobRecycleMenu_AddItemList(_QWORD* a1)
       LABEL_19:
         v18 = **v11;
         if (v15_.v16 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(_QWORD*, __int64*))(*v15_.v16 + 48LL))(v15_.v16, &v18);
       }
@@ -272,7 +276,8 @@ __int64 ClassJobRecycleMenu_Unknown88(__int64 a1)
       v4 = (_QWORD*)result;
       v17[0] = "L_Info/L_InfoTitle";
       v17[1] = 18;
-      GameRoutine_13fa520((void*)&v18_.v18, a1 + 848, v17);
+      _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+          (void*)&v18_.v18, a1 + 848, v17);
       result = (__int64)v18_.v19;
       if (v18_.v19 != nullptr) {
         v5 = std___1___shared_weak_count_lock(v18_.v19);
@@ -462,7 +467,8 @@ __int64 game_facility_ClassJobRecycleMenu_ACall_lambda4_Invoke(__int64 a1,
   LayoutAccessor_1562cf0((__int64)a2, "JobTrial");
   v7[0] = "L_Job";
   v7[1] = 5;
-  GameRoutine_1587740((void*)(&v8_.v8), a2, v7);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v8_.v8), a2, v7);
   result = v8_.v9;
   if (v8_.v9 != 0) {
     v5 = std___1___shared_weak_count_lock_alt1(v8_.v9);

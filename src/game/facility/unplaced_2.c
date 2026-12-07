@@ -29,7 +29,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_UnitListSet_instance_;
 void __attribute__((noreturn)) GameRoutine_1953ad0(long double);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 bool game_facility_18754f0(__int64 a1);
 __attribute__((swiftcall)) void game_facility_1953090(PSEUDO_X8 x8_, _QWORD* a1,
                                                       _QWORD* a2, __int64 a3,
@@ -49,8 +50,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void __attribute__((noreturn))
 GameRoutine_1953ad0_alt1() __asm__("GameRoutine_1953ad0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 

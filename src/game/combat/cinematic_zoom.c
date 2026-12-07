@@ -4,7 +4,9 @@
 
 __int64 GameRoutine_111eae0(_QWORD);
 __int64 GameHr_111ed70(_QWORD);
-__int64 GameRoutine_111f3e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_200bec8[])();
@@ -93,7 +95,8 @@ __int64 game_combat_CinematicZoom_CinematicZoom(__int64 a1)
   v10_.v11 = v10_.v10;
   v10_.v10[0] = GameData_200bef8;
   v10_.v10[1] = a1;
-  GameRoutine_111f3e0(v10_.v10, v4 + 16);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
+      v10_.v10, v4 + 16);
   if (v10_.v11 == v10_.v10) {
     v5 = 32;
   }

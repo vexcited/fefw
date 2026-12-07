@@ -19,7 +19,9 @@ __int64 GameRoutine_16eb610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
 __int64 GameRoutine_1872d40(void);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_89bb10(_QWORD, _QWORD);
 __int64 game_TransporterConst_List_Impl_EachData(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_9d1500(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -66,8 +68,10 @@ __int64 DepositoryMenuItem_9c29c0(__int64 a1);
 __int64 DepositoryMenuItem_Unknown26(__int64 a1);
 __int64 DepositoryMenuItem_Unknown25(__int64 a1);
 __int64 GameHr_a0a7b0(__int64 result, _BYTE* a2);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a06060(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern _UNALIGNED_INT64 GameData_21caa2c;
@@ -95,10 +99,16 @@ _QWORD* game_facility_DepositoryController_Clear(__int64*);
 __attribute__((swiftcall)) void
 game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8, __int64 result,
                                       unsigned __int16*, int);
-__int64 GameRoutine_6e3b50_alt1(__int64 result,
-                                _QWORD*) __asm__("GameRoutine_6e3b50");
-__int64 GameRoutine_71fb20(__int64*);
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64 GameRoutine_6e3b50_alt1(__int64 result, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
+__int64
+_ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 GameRoutine_9c2e20(__int64 result, __int64*, __int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_facility_9c0c20(_DWORD*);
@@ -111,7 +121,8 @@ extern __int64 (*GameData_1fb6400[])();
 extern __int64 (*GameData_1fb6490[])();
 extern __int64 GameData_212cf90[3];
 extern __int64 game_TransporterConst_List_instance__ptr[6];
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_facility_DepositoryMenuItem_OnOpenDialog_alt1(
     __int64 a1,
     __int64 a2) __asm__("game_facility_DepositoryMenuItem_OnOpenDialog");
@@ -119,7 +130,10 @@ __int64 game_facility_DepositoryMenuItem_OnDialogYes(__int64 a1);
 __int64 game_facility_DepositoryMenuItem_OnDialogYes_lambda0_Invoke(__int64 a1);
 extern char GameData_1a9f09e;
 const char* DepositoryMenuItem_Unknown69(_BYTE* a1);
-void GameRoutine_6e3b50_alt2(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt2(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_facility_DepositoryMenuItem_OnOpenDialog(__int64 a1, __int64 a2);
@@ -947,7 +961,7 @@ void game_facility_DepositoryMenuItem_OnOpenDialog(__int64 a1, __int64 a2)
                 }
               }
             LABEL_86:
-              GameRoutine_60a310(),
+              _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
                   v6 = COERCE_AS(
                       __typeof__(v6),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -1480,7 +1494,8 @@ __int64 DepositoryMenuItem_Unknown77(_QWORD* a1)
   v6 = game_menu_Dialog__CreateBind_game_menu_Dialog(v5, &v8);
   if (v6 != 0) {
     v9_.v10 = nullptr;
-    GameRoutine_6680e0(v9_.v9, v6 + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v9_.v9, v6 + 1248);
     if (v9_.v10 == v9_.v9) {
       v7 = 32;
       goto LABEL_9;

@@ -7,10 +7,13 @@ __int64 game_HashString(_QWORD);
 extern _UNKNOWN GameData_1a9e2d1;
 extern __int64 GameData_21f4010;
 __int64 ProcThermaeScene_StartFade();
-__int64 GameRoutine_1462640(_QWORD, _QWORD, _QWORD);
+__int64 _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD, _QWORD, _QWORD);
 __int64 game_facility_anonymous_ProcThermaeScene_InitialLoadImpl_closure_Invoke(
     __int64 a1, __int64* a2);
-_QWORD* GameRoutine_138ff80(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* SceneManager_138a920(__int64, __int64);
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
@@ -446,7 +449,8 @@ void game_facility_anonymous_ProcThermaeScene_InitialLoadImpl(__int64 a1)
     }
     v47_.v50 = &v47_.v47;
     v47_.v47 = (__int64)GameData_2039088;
-    GameRoutine_138ff80(&v47_.v47, v60_.v80);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+        &v47_.v47, v60_.v80);
     if (v47_.v50 == &v47_.v47) {
       v34 = 32;
     }
@@ -552,7 +556,8 @@ __int64 game_facility_anonymous_ProcThermaeScene_InitialLoadImpl_closure_Invoke(
   v2 = *a2;
   v19 = 0;
   v20 = &v19;
-  result = GameRoutine_1462640(&v20, &v20, *(_QWORD*)(v2 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v20, &v20, *(_QWORD*)(v2 + 8));
   v4 = v19;
   if (v19 != 0) {
     v6 = *(_QWORD*)(v19 + 48);

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_145f5d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj46EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64* GameHr_15a2880(__int64* result, __int64*, __int64*, __int64*);
 __int64 game_gameui_15dfa40(__int64, __int64, char, __int64, char);
 __int64 game_gameui_UnitUtil_GetPrevDefault(__int64, _QWORD*, char);
@@ -836,7 +838,8 @@ __int64 game_gameui_15dff80(__int64 a1, char a2, _QWORD* a3, char a4)
   if (v5 == 0) {
     v19_.v19[0] = GameData_205c0f8;
     v19_.v20 = v19_.v19;
-    GameRoutine_145f5d0(v19_.v19, a3);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj46EEEEE4swapB8nn210108ERS7_(
+        v19_.v19, a3);
     if (v19_.v20 == v19_.v19) {
       v9 = 32;
     }

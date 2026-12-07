@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13064a0(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_13RecommendDataES1_E12AddShortHashEjPS1_(_QWORD,
+                                                                      _QWORD,
+                                                                      _QWORD);
 __int64 GameRoutine_66bfc0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -16,7 +18,8 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212c060;
 extern __int64 GameData_21c9fd8;
 void __attribute__((noreturn)) GameRoutine_13033d0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __attribute__((swiftcall)) void
 RecommendFile_1302360_alt1(PSEUDO_X8 x8_, unsigned __int64 result, int a2,
                            int a3, __int64 a4) __asm__("RecommendFile_1302360");
@@ -29,12 +32,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_13064a0_alt1(__int64, unsigned int,
-                              __int64) __asm__("GameRoutine_13064a0");
+void GameRoutine_13064a0_alt1(__int64, unsigned int, __int64) __asm__(
+    "_ZN4game8DataFileINS_13RecommendDataES1_E12AddShortHashEjPS1_");
 void __attribute__((noreturn))
 GameRoutine_13033d0_alt1() __asm__("GameRoutine_13033d0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void RecommendFile_Unknown4(__int64 a1);

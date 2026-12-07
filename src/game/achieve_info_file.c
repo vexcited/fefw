@@ -18,8 +18,12 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD, _QWORD,
                                              _QWORD);
 __int64 AchieveInfoFile_Unknown4();
-__int64 GameRoutine_66cf00(_QWORD);
-__int64 GameRoutine_66d660(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 game_FlagCondition_Append(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 extern __int64 GameData_21c9760;
@@ -51,8 +55,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-void GameRoutine_66cf00_alt1(__int64*) __asm__("GameRoutine_66cf00");
-void GameRoutine_66d660_alt1(__int64*) __asm__("GameRoutine_66d660");
+void GameRoutine_66cf00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
+void GameRoutine_66d660_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AchieveInfoFile_991460(__int64 a1);

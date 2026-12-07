@@ -60,7 +60,8 @@ extern int GameData_21c6808;
 extern int GameData_21c6818;
 extern int GameData_21c6848;
 extern int GameData_21c6858;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_9c2e00(void);
 __int64 BasicMenuCursor_16ddaa0(__int64 result, int a2);
 _QWORD* BasicMenuCursor_16ddbe0(_QWORD* result);
@@ -99,8 +100,8 @@ float ui_LayoutAccessor_SetPaneTranslate_alt1(
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 GameRoutine_887920_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_887920");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_9c2e00_alt1() __asm__("GameRoutine_9c2e00");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -1052,7 +1053,7 @@ _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64 a2)
         goto LABEL_30;
       }
     LABEL_37:
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
   LABEL_36:
     GameRoutine_9c2e00();

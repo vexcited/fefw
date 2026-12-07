@@ -25,7 +25,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern const char GameData_1aa9f0a[];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
 __int64 SpotAttachmentFarm_Unknown11(__int64 result);
 bool SpotAttachmentFarm_1516610(__int64 a1);
@@ -101,8 +102,8 @@ bool game_8ae640_alt1(__int64*, __int64, char) __asm__("game_8ae640");
 unsigned __int16*
 Dir_70d7a0_alt1(unsigned __int16* result) __asm__("Dir_70d7a0");
 void TelopParts_17cbd60_alt1(__int64) __asm__("TelopParts_17cbd60");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
@@ -1446,7 +1447,7 @@ LABEL_29:
         if (v56 != 0) {
           if (v56 >> 61 != 0) {
           LABEL_104:
-            GameRoutine_60a210(result);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
           }
           v57 = result;
           v58 = fw_memory_HeapManager_Allocate(
@@ -1767,7 +1768,7 @@ LABEL_26:
         }
         if (v23 != 0) {
           if (v23 >> 61 != 0) {
-            GameRoutine_60a210(result);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
           }
           v24 = fw_memory_HeapManager_Allocate(*v14, 8 * v23, 16, 0);
         }

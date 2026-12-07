@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1469c40(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1952d00(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_facility_SceneCharacterBuilder_LoadStateHide_vtable[])();
@@ -25,7 +27,8 @@ __int64 LoadStateInitialize_DeletingDestructor(__int64 a1, __int64 a2)
   v3 = *(_QWORD*)(v2 + 8);
   v5 = 0;
   v6 = &v5;
-  GameRoutine_1469c40(&v6, &v6, v3);
+  _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+      &v6, &v6, v3);
   if (v5 != 0) {
     return *(_BYTE*)(v5 + 342) & 1;
   }

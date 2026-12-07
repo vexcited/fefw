@@ -9,7 +9,8 @@ extern _UNKNOWN GameData_1af9473;
 extern __int64 (*GameData_1fc47a0[])();
 extern __int64 (*GameData_1fc4830[])();
 extern __int64 GameData_21c9e40;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_GmapExploreData_GetShowRareFlagName(__int64 a1, __int64 a2);
 __int64 game_GmapExploreData_GetObtainedFirstFlagName(__int64 a1, __int64 a2);
 __int64 game_GmapExploreData_GetShowRareFlagName_lambda0_Invoke(__int64 result,
@@ -57,7 +58,7 @@ __int64 game_GmapExploreData_GetShowRareFlagName(__int64 a1, __int64 a2)
     }
     v15 = v7;
     if (v12_.v13 == nullptr) {
-      GameRoutine_60a310(0, a2);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
     }
     (*(void (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13, &v15);
     v6 = *(_QWORD*)(v4 + 64);
@@ -130,7 +131,7 @@ __int64 game_GmapExploreData_GetObtainedFirstFlagName(__int64 a1, __int64 a2)
     }
     v15 = v7;
     if (v12_.v13 == nullptr) {
-      GameRoutine_60a310(0, a2);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
     }
     (*(void (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13, &v15);
     v6 = *(_QWORD*)(v4 + 64);

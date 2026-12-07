@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_map_anonymous_ProcMapTransition_vtable[])();
@@ -15,15 +17,18 @@ extern __int64 GameData_21fdf38;
 extern __int64 GameData_21fdf48;
 extern __int64 GameData_21fdf58;
 extern __int64 GameData_21fdf68;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ProcMapTransition_Destructor_alt1(__int64 a1) __asm__(
     "ProcMapTransition_Destructor");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ProcMapTransition_Unknown2(__int64 a1);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcMapTransition_Destructor(__int64 a1);
 
 void ProcMapTransition_Destructor(__int64 a1)

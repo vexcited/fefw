@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 Element_1885bc0(__int64, __int64*);
 __int64 ui_control_18855c0(__int64 result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -25,8 +27,9 @@ MenuItemLegion_18977d0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
 __attribute__((swiftcall)) void MenuItemLegion_1897890(PSEUDO_X8 x8_,
                                                        __int64 a1, __int64 a2);
 __attribute__((swiftcall)) void
-GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_15d4100");
+GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEE"
+    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(

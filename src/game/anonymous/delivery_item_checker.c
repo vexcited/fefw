@@ -13,7 +13,8 @@ __int64 DeliveryItemChecker_1265f00(_QWORD* a1, unsigned __int16* a2, int a3);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___next_prime(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_7a6cc0(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj8EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 void DeliveryItemChecker_1265c20(unsigned __int64 result, int* a2, int* a3,
                                  int* a4);
 bool DeliveryItemChecker_Unknown4(__int64 a1);
@@ -182,7 +183,8 @@ LABEL_22:
       }
       if (v25 < v6) {
       LABEL_34:
-        GameRoutine_7a6cc0((__int64*)result, v25);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj8EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+            (__int64*)result, v25);
       }
     }
     v6 = *(_QWORD*)(result + 8);

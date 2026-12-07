@@ -7,8 +7,12 @@ struct PseudoSret {
   _QWORD words[3];
 };
 
-__int64 GameRoutine_1563f90(_QWORD, _QWORD);
-__int64 GameRoutine_1564060(_QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+        _QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -25,8 +29,9 @@ __int64
 BattlePopupBlaze_18c2c90_alt1(__int64 a1) __asm__("BattlePopupBlaze_18c2c90");
 __int64
 BattlePopupBlaze_18c2e50_alt1(__int64 a1) __asm__("BattlePopupBlaze_18c2e50");
-__attribute__((swiftcall)) void GameRoutine_1573280(PSEUDO_X8, _QWORD, _QWORD,
-                                                    long double);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, _QWORD, _QWORD, long double);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
@@ -60,8 +65,9 @@ BattlePopupBlaze_18c12f0(PSEUDO_X8 x8_, __int64 a1, __int64 a2);
 __int64 BattlePopupBlaze_18c2620(__int64 a1, long double a2);
 __int64 BattlePopupBlaze_18c2800(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_1573280_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1573280");
+GameRoutine_1573280_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt"
+    "3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 LayoutAccessor_15635a0_alt1(__int64*, __int64,
                                     char) __asm__("LayoutAccessor_15635a0");
@@ -75,8 +81,18 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 LayoutAccessor_155e140_alt1(__int64*) __asm__("LayoutAccessor_155e140");
-void GameRoutine_1563f90_alt1(__int64, __int64) __asm__("GameRoutine_1563f90");
-void GameRoutine_1564060_alt1(__int64*) __asm__("GameRoutine_1564060");
+void GameRoutine_1563f90_alt1(__int64, __int64) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
+    "traitsIcEENS_9allocatorIcEEEENS_10shared_"
+    "ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_"
+    "4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_"
+    "nodeISD_PvEE");
+void GameRoutine_1564060_alt1(__int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEENS_10shared_"
+    "ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_"
+    "SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_"
+    "SJ_SH_Lb1EEENS5_ISG_EEED2Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void BattlePopupBlaze_18c2b80(__int64 a1);
@@ -84,8 +100,9 @@ void BattlePopupBlaze_18c2c90(__int64 a1);
 void BattlePopupBlaze_18c2e50(__int64 a1);
 _DWORD* game_map_18c63a0(__int64, int*, __int64, __int64, char);
 __attribute__((swiftcall)) void
-GameRoutine_1573280_alt2(PSEUDO_X8, __int64*,
-                         const char**) __asm__("GameRoutine_1573280");
+GameRoutine_1573280_alt2(PSEUDO_X8, __int64*, const char**) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt"
+    "3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -99,9 +116,12 @@ __int64* Manager_bc6460(_QWORD*, __int64, char);
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_14a1840(__int64*);
 __int64 ui_15614b0(__int64 result);
-__int64 GameRoutine_1627860(__int64 result);
-__int64 GameRoutine_18c25b0(__int64 result);
-__int64 GameRoutine_f2f380(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev(
+    __int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj109EEEED2B8nn210108Ev(
+    __int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj52EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 game_14a3920(__int64 result);
 __int64 game_18ca1f0(__int64 result, float);
 __int64 game_18ca380(__int64, float);
@@ -745,7 +765,8 @@ void BattlePopupBlaze_18c1660(__int64 a1, long double a2, long double a3)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             }
           }
-          GameRoutine_18c25b0((__int64)&v107_.v107),
+          _ZNSt3__110shared_ptrIN4game11UnrecoveredILj109EEEED2B8nn210108Ev(
+              (__int64)&v107_.v107),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           v50 = 2;
@@ -783,7 +804,8 @@ void BattlePopupBlaze_18c1660(__int64 a1, long double a2, long double a3)
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           }
         }
-        GameRoutine_1627860((__int64)&v107_.v107),
+        _ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev(
+            (__int64)&v107_.v107),
             v57 = COERCE_AS(__typeof__(v57),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -1173,10 +1195,12 @@ void BattlePopupBlaze_18c1660(__int64 a1, long double a2, long double a3)
                       (__int64*)&v107_.v107),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-          GameRoutine_f2f380((__int64)v102),
+          _ZNSt3__110shared_ptrIN4game11UnrecoveredILj52EEEED2B8nn210108Ev(
+              (__int64)v102),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-          GameRoutine_f2f380((__int64)&v107_.v107),
+          _ZNSt3__110shared_ptrIN4game11UnrecoveredILj52EEEED2B8nn210108Ev(
+              (__int64)&v107_.v107),
               v57 = COERCE_AS(__typeof__(v57),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           ui_15614b0(a1 + 80),
@@ -1688,7 +1712,8 @@ __int64 BattlePopupBlaze_18c2620(__int64 a1, long double a2)
 
   v12_.v12 = (__int64*)"L_Gauge";
   v12_.v13 = 7;
-  GameRoutine_1573280((void*)(&v15_.v15), a1 + 80, &v12_.v12, a2);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v15_.v15), a1 + 80, &v12_.v12, a2);
   if (v15_.v16 != 0) {
     v3 = std___1___shared_weak_count_lock(v15_.v16);
     v4 = v15_.v15;

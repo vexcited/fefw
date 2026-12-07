@@ -3,8 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
-__int64 GameRoutine_15b59e0(__int64);
-__int64 GameRoutine_15b5f20(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 bool game_Unit_IsUnlocked(__int64);
@@ -56,7 +60,8 @@ __int64 ProcItemShopUnitSelectMenu_Unknown153(__int64 a1, __int64 a2,
   v30_.v31 = v30_.v30;
   v30_.v30[0] = GameData_2131910[0] + 16;
   v30_.v30[1] = (__int64)&v32;
-  GameRoutine_15b5f20((__int64)v30_.v30);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v30_.v30);
   if (v30_.v31 == v30_.v30) {
     v6 = 32;
   }
@@ -78,7 +83,8 @@ LABEL_6:
     v30_.v31 = v30_.v30;
     v30_.v30[0] = GameData_2131908[0] + 16;
     v30_.v30[1] = (__int64)&v32;
-    GameRoutine_15b59e0((__int64)v30_.v30);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v30_.v30);
     if (v30_.v31 == v30_.v30) {
       v18 = 32;
     }

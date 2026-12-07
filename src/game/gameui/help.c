@@ -2,13 +2,20 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
 __attribute__((swiftcall)) void
-    GameRoutine_13fa520_alt1(PSEUDO_X8, _QWORD,
-                             _QWORD) __asm__("GameRoutine_13fa520");
-__attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_15d4240(PSEUDO_X8, _QWORD, _QWORD);
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
+__attribute__((swiftcall)) void GameRoutine_13fa520_alt1(
+    PSEUDO_X8, _QWORD,
+    _QWORD) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9I"
+                    "nfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_"
+                    "viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12MenuItemItemEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __attribute__((swiftcall)) void Unit_932880(PSEUDO_X8, _QWORD);
@@ -69,7 +76,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 ui_Manager_instance_;
 extern char* GameData_1fafc88[8];
 unsigned __int64 Util_157f4e0(unsigned __int64 result, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(void);
 __int64 game_gameui_Help_SetLegion(__int64* a1, unsigned __int8* a2,
                                    __int64 a3);
@@ -85,11 +93,13 @@ _QWORD*
 game_UnitPool_Find_6ead60_alt1(__int64*,
                                int*) __asm__("game_UnitPool_Find_6ead60");
 __attribute__((swiftcall)) void
-GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_15d4100");
+GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEE"
+    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_15d4240_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_15d4240");
+GameRoutine_15d4240_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12MenuItemItemEEEN"
+    "St3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -137,8 +147,8 @@ void InfoTitle_18b7c20_alt1(__int64) __asm__("InfoTitle_18b7c20");
 void LayoutAccessor_1562060_alt1(__int64*, const char*,
                                  const char*) __asm__("LayoutAccessor_1562060");
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_688200_alt1() __asm__("GameRoutine_688200");
 void game_gameui_Util_SetGambitSkillStatus_alt1(
@@ -189,7 +199,8 @@ __int64 game_gameui_Help_SetLegion(__int64* a1, unsigned __int8* a2, __int64 a3)
                  64LL);
   v22[0] = "L_LegionInfoTitle";
   v22[1] = 17;
-  GameRoutine_13fa520((void*)(&v23_.v23), a1, v22),
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v23_.v23), a1, v22),
       v16 = COERCE_AS(__typeof__(v16),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v23_.v24 != nullptr) {
@@ -225,7 +236,8 @@ __int64 game_gameui_Help_SetLegion(__int64* a1, unsigned __int8* a2, __int64 a3)
 LABEL_12:
   v22[0] = "L_GambitInfoTitle";
   v22[1] = 17;
-  GameRoutine_13fa520((void*)(&v23_.v23), a1, v22),
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v23_.v23), a1, v22),
       v16 = COERCE_AS(__typeof__(v16),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v23_.v24 == nullptr) {
@@ -454,7 +466,8 @@ void game_gameui_Help_SetAnimal(__int64* a1, unsigned __int8* a2, __int64* a3,
   v88_.v88 = "L_AnimalInfoTitle";
   v88_.v89 = 17;
   v90 = v8;
-  GameRoutine_13fa520((void*)(&v91_.v91), a1, &v88_.v88);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v91_.v91), a1, &v88_.v88);
   if (v91_.v92 == nullptr) {
     goto LABEL_13;
   }

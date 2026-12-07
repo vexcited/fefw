@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD** GameRoutine_1469c40(_QWORD** result, __int64, _QWORD*);
+_QWORD**
+_ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+    _QWORD** result, __int64, _QWORD*);
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, float32x4_t*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 GameData_21f4000;
@@ -41,7 +43,8 @@ float game_facility_1418380(__int64 a1)
       v7 = *(_QWORD**)(v6 + 8);
       v15 = 0;
       LANES128(v14).n128_u64[0] = (unsigned __int64)&v15;
-      GameRoutine_1469c40(&v14, (__int64)&v14, v7),
+      _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+          &v14, (__int64)&v14, v7),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
           v0 = COERCE_AS(__typeof__(v0),
@@ -73,7 +76,8 @@ float game_facility_1418380(__int64 a1)
     v10 = *(_QWORD**)(v9 + 8);
     v15 = 0;
     LANES128(v14).n128_u64[0] = (unsigned __int64)&v15;
-    GameRoutine_1469c40(&v14, (__int64)&v14, v10),
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        &v14, (__int64)&v14, v10),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
         v0 = COERCE_AS(__typeof__(v0),

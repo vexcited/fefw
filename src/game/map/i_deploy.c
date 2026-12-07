@@ -8,7 +8,9 @@ _QWORD* GameHr_74d660(__int64, int, char, char);
 __int64 GameHr_68e840(__int64, _QWORD*);
 __int64 GameRoutine_748580(__int64, unsigned __int8);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-char** GameRoutine_7fb7c0(char** result, __int64, __int64, unsigned __int64);
+char**
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+    char** result, __int64, __int64, unsigned __int64);
 extern __int64* GameData_212ce98[2];
 extern __int64* GameData_212cfb8[11];
 extern __int64 GameData_21c9bd0;
@@ -18,9 +20,12 @@ __int64 game_map_IDeploy_FillCannon_lambda0_Invoke(__int64 result, _DWORD* a2,
                                                    _DWORD* a3);
 __int64 game_map_IDeploy_FillRegion_lambda0_Invoke(__int64 result, _DWORD* a2,
                                                    _DWORD* a3);
-__int64*
-GameRoutine_7fb7c0_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_7fb7c0");
+__int64* GameRoutine_7fb7c0_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 __int64 GameRoutine_74d660_alt1(__int64, int, char,
                                 char) __asm__("GameHr_74d660");
 __int64 game_map_748580(__int64, unsigned __int8);

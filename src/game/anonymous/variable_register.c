@@ -67,7 +67,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 std___1___next_prime(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 unsigned __int64 game_anonymous_VariableRegister_RegisterKeyMap_closure_Invoke(
     unsigned __int64 result, unsigned __int8* a2);
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
@@ -3453,7 +3453,7 @@ unsigned __int64 game_anonymous_VariableRegister_RegisterKeyMap_closure_Invoke(
       }
     }
     if (v29 >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     result = fw_memory_HeapManager_Allocate_alt1(fw_memory_g_heap_manager,
                                                  8 * v29, 16, 0);

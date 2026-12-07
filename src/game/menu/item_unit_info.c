@@ -13,7 +13,8 @@ extern __int64 (*GameData_2096ce8[])();
 extern __int64 (*game_menu_anonymous_EquipInfoItem_Item_vtable[])();
 extern __int64 (*game_menu_anonymous_EquipInfoItem_SkillStock_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
 __int64
 ItemUnitInfo_Unknown137_alt1(_QWORD* a1,
@@ -29,8 +30,8 @@ unsigned __int64 EquipUnitSelectMenuItem_16d25e0_alt1(
     const char*) __asm__("EquipUnitSelectMenuItem_16d25e0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

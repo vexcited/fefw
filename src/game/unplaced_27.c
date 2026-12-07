@@ -49,7 +49,7 @@ int sprintf(__int64, const char*, ...);
 typedef __int64 GameAlign_21f430c __attribute__((aligned(4)));
 extern GameAlign_21f430c GameData_21f430c;
 unsigned __int64 strlen(const char*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6e56b0();
 void __attribute__((noreturn)) GameRoutine_6f26d0();
 void __attribute__((noreturn)) GameRoutine_6f93f0();
@@ -183,7 +183,7 @@ __attribute__((swiftcall)) void game_950ec0(PSEUDO_X8 x8_, __int16* a1)
               if (v33 != 0) {
                 if (v33 >> 61 != 0) {
                   *a2 = v27;
-                  GameRoutine_60a210();
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                 }
                 v34 = fw_memory_HeapManager_Allocate(
                     *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v33, 16, 0);
@@ -1651,7 +1651,7 @@ void game_1254c80(__int64 a1)
                   if (v49 != 0) {
                     if (v49 >> 61 != 0) {
                     LABEL_91:
-                      GameRoutine_60a210();
+                      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                     }
                     v50 = fw_memory_HeapManager_Allocate(*v3, 8 * v49, 16, 0);
                   }

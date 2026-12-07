@@ -38,10 +38,12 @@ float SkeletalBlendCallback_ce4db0(__int64, int, long double);
 int __cxa_guard_acquire(__int64);
 void GameHr_a5aca0(__int64);
 void GameHr_1118720(__int64*, _QWORD*);
-void GameRoutine_98f140(__int64*, _QWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -142,7 +144,7 @@ void game_character_10b3d80(__int64 a1)
             LODWORD(v21_.v21) = 0;
             v20 = *(_QWORD*)(v17 + 64);
             if (v20 == 0) {
-              GameRoutine_60a310(),
+              _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
                   v3 = COERCE_AS(__typeof__(v3),
                                  PSEUDO_REGISTER(__n128, "v0", "=w"));
             }
@@ -627,7 +629,8 @@ __int64 game_character_10b5460(__int64 result)
                       *(_QWORD*)fw_memory_g_heap_manager_ptr + v85, v80);
                 }
               }
-              GameRoutine_98f140((__int64*)(v4 + 504), &v125_.v125);
+              _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+                  (__int64*)(v4 + 504), &v125_.v125);
             LABEL_92:
               if ((*(_BYTE*)(v78 + 16) & 1) == 0) {
                 *(_BYTE*)(v78 + 16) = 1;
@@ -788,7 +791,7 @@ __int64 game_character_10b5460(__int64 result)
                   goto LABEL_127;
                 }
               LABEL_157:
-                GameRoutine_60a210();
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v();
               }
             LABEL_156:
               GameRoutine_98f290();

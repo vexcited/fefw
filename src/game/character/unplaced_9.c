@@ -55,7 +55,7 @@ float powf(float, float);
 int __cxa_guard_acquire(__int64);
 unsigned __int64 strlen(const char*);
 void SkeletalBlendCallback_ce4aa0(__int64, int, float);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_d35840();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
@@ -479,7 +479,7 @@ __attribute__((swiftcall)) void game_character_d35280(PSEUDO_X8 x8_,
           v25 = v23;
         }
         if (v25 > 0x333333333333333LL) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v26 = 5 * v25;
         v27 = fw_memory_HeapManager_Allocate(

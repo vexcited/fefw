@@ -41,7 +41,8 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
 extern char** msg_MessageManager_empty_text__ptr;
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcQuestMenu_Destructor(__int64 a1);
 __int64 ProcQuestMenu_Unknown102(__int64 a1);
@@ -113,8 +114,8 @@ extern __int64* GameData_212c780;
 extern __int64 GameData_225e7a0;
 void GameHr_167fca0(__int64, __int64, int, __int64);
 void __attribute__((noreturn)) GameRoutine_12680d0();
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_menu_anonymous_ProcQuestMenu_ShowMap(_QWORD* a1);
@@ -1143,7 +1144,7 @@ __int64 ProcQuestMenu_Unknown139(__int64 a1, __int64* a2)
       }
       if (v13 != 0) {
         if (v13 > 0x666666666666666LL) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v14 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 40 * v13, 16, 0);

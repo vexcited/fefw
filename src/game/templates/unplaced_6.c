@@ -128,11 +128,13 @@ __int64 GameHr_9ad560(_QWORD);
 
 __int64 GameHr_9b15a0(_QWORD);
 
-__int64 GameRoutine_c9c2a0(__int64);
+__int64
+_ZN4game9SingletonINS_19HubDisposFileLoaderELb0EE10InitializeEv(__int64);
 
 __int64 GameHr_db7880(__int64);
 
-__int64 GameRoutine_f8f5e0(__int64);
+__int64 _ZN4game9SingletonINS_8graphics18GameObserveInstantELb0EE10InitializeEv(
+    __int64);
 
 __int64 GameSideStoryData_12b42e0(_QWORD);
 
@@ -616,7 +618,8 @@ void game_templates_668d80()
     *v32 = (__int64)v31;
     *v31 = v33 + 2;
     v31[1] = v31 + 2;
-    GameRoutine_c9c2a0((__int64)v31);
+    _ZN4game9SingletonINS_19HubDisposFileLoaderELb0EE10InitializeEv(
+        (__int64)v31);
     v34 = (_QWORD*)fw_memory_HeapManager_Allocate(*v7, 16, 16, 0);
     *v34 = 0;
     v34[1] = 0;
@@ -1098,7 +1101,8 @@ void game_templates_668d80()
     *(_BYTE*)(v116 + 80) = 0;
     *v117 = v116;
     *(_QWORD*)v116 = v118 + 2;
-    GameRoutine_f8f5e0(v116);
+    _ZN4game9SingletonINS_8graphics18GameObserveInstantELb0EE10InitializeEv(
+        v116);
     *(_DWORD*)(*(_QWORD*)game_g_game_setting_ptr + 568LL) = 1061158912;
     fw_task_CallbackScheduler_Create(*GameData_212c5a0, "Game::PostWorldTick",
                                      70, GameHr_669da0);

@@ -58,8 +58,10 @@ extern __int64* GameData_21319e8[10];
 extern int GameData_2263c3c;
 extern int GameData_2263c40;
 void __attribute__((noreturn)) GameRoutine_1793290(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameHr_65c760(void);
 __int64 UnitTroopListMenu_178c8d0(__int64 a1, char a2);
 __int64 UnitTroopListMenu_178c920(__int64 a1, char a2);
@@ -96,8 +98,8 @@ extern __int64* GameData_212c8a0;
 extern __int64* GameData_212c998[148];
 extern __int64 GameData_21f4018[];
 extern __int64 GameData_21f4228;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD, _QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD, _QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64
 UnitTroopListMenu_1792940_alt1(_QWORD* a1,
                                __int64 a2) __asm__("UnitTroopListMenu_1792940");
@@ -118,8 +120,8 @@ UnitTroopListMenu_17932c0_alt1(__int64 result, _QWORD*, __int64,
                                char) __asm__("UnitTroopListMenu_17932c0");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameHr_19ef790(__int64*, __int64, unsigned int);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 UnitTroopListMenu_1792540(_BYTE* a1, __int64* a2, __int64 a3,
@@ -245,7 +247,7 @@ _QWORD* game_menu_UnitTroopListMenu_ApplyChangeUnit(_QWORD* result, __int64 a2)
         v9 = v7;
         v23 = v7;
         if (v21_.v22 == nullptr) {
-          GameRoutine_60a310(0, a2, v8);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, v8);
         }
         if (((*(__int64 (**)(_QWORD*, __int64*))(*v21_.v22 + 48LL))(v21_.v22,
                                                                     &v23) &
@@ -1521,7 +1523,7 @@ __int64 UnitTroopListMenu_17930e0(__int64 result, __int64* a2)
     }
     if (v22 != 0) {
       if (v22 >> 60 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v23 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v22, 16, 0);

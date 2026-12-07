@@ -13,7 +13,9 @@ __int64 Deploy_74c240(_QWORD* a1);
 __int64 Deploy_74c280(__int64 a1);
 __int64 Deploy_DeletingDestructor(_QWORD* a1);
 __int64 Deploy_747800(_QWORD*);
-__int64 GameRoutine_74c480(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 extern __int64 (*game_map_IDeploy_vtable[])();
 __int64 Deploy_747800(_QWORD* a1);
 __int64 Deploy_74c340(_QWORD* a1);
@@ -49,7 +51,9 @@ __int64 Deploy_747800(_QWORD* a1)
   __int64 v27;
 
   *a1 = game_map_IDeploy_vtable;
-  result = GameRoutine_74c480(a1 + 1342);
+  result =
+      _ZNSt3__15dequeIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+          a1 + 1342);
   v3 = a1[1337];
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v3 != 0) {

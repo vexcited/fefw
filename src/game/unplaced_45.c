@@ -5,8 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* TumbleHorse_Unknown5(__int64, long double, long double, long double);
-__attribute__((swiftcall)) void GameRoutine_15b7080(PSEUDO_X8, __int64*,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control7KeyIconEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+    PSEUDO_X8, __int64*, __int64);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD);
 __attribute__((swiftcall)) void game_1603b10(PSEUDO_X8,
@@ -15,7 +16,9 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 EmitterSet_5b66c0(_QWORD, _QWORD);
 __int64 GameHr_10bc1a0(__int64, long double, long double, long double,
                        long double, double);
-__int64 GameRoutine_14a5020(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj9EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+        _QWORD, _QWORD);
 __int64 GameHr_156ddc0(unsigned int, __int64);
 __int64 strlen_plt(_QWORD);
 float powf_plt(float, float);
@@ -48,7 +51,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void Registration_a5aca0(__int64);
 void __attribute__((noreturn)) GameRoutine_14a3c30(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void game_156c5d0(__int64, __int64, char, __n128);
 void game_d39b90(int8x8_t* result, _QWORD* a2, float a3);
 _QWORD* game_10bce10(__int64 a1, long double a2, long double a3, long double a4,
@@ -795,7 +799,9 @@ __int64 game_14a3260(__int64 result, char a2)
         }
         v56[0] = v50;
         v56[1] = strlen_plt(v50);
-        result = GameRoutine_14a5020(&GameData_224b6b0, v56);
+        result =
+            _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj9EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+                &GameData_224b6b0, v56);
         if (result == 0) {
           result = game_templates_14a51c0(&GameData_224b6b0, v56, &v53_.v53);
           v26 = v53_.v53;
@@ -872,7 +878,7 @@ __int64 game_14a3260(__int64 result, char a2)
         }
         if (v43 != 0) {
           if (v43 >> 60 != 0) {
-            GameRoutine_60a210(v29);
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(v29);
           }
           v44 = v29;
           v45 = fw_memory_HeapManager_Allocate(*v27, 16 * v43, 16, 0);
@@ -939,7 +945,9 @@ __int64 game_14a3260(__int64 result, char a2)
   }
   v53_.v53 = (__int64)v18;
   v53_.v54 = strlen_plt(v18);
-  result = GameRoutine_14a5020(&GameData_224b6b0, &v53_.v53);
+  result =
+      _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj9EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+          &GameData_224b6b0, &v53_.v53);
   if (v16 != 0) {
     v19 = result;
     if (result != 0) {
@@ -1099,7 +1107,8 @@ LABEL_19:
   v20 = *a1;
   v21 = v19;
   if (*a1 != nullptr) {
-    GameRoutine_15b7080((void*)(&v30_.v30), *a1, v15),
+    _ZN2ui6Layout10GetControlIN4game6gameui7control7KeyIconEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+        (void*)(&v30_.v30), *a1, v15),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }

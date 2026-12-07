@@ -54,7 +54,8 @@ extern __int64* GameData_212ea58;
 extern __int64* GameData_212f2e0;
 extern char GameData_2216858;
 extern int GameData_216772c;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
 void __attribute__((noreturn)) GameRoutine_705570(_QWORD);
 void __attribute__((noreturn)) GameHr_8123d0(void);
@@ -149,8 +150,10 @@ __int64 cmdbtl_party_AddTemporaryGuest_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void CmdBtlUnit_e7de70(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
                                                        _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_25ec90(_QWORD, _QWORD);
-__int64 GameRoutine_25eca0(_QWORD, _QWORD);
+__int64 _ZN2as9allocatorIcE10deallocateEPcm(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+        _QWORD, _QWORD);
 __int64 GameHr_cb2f70(__int64*, __int64, unsigned __int64);
 __int64 Unit_6ca760(__int64, _WORD*);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -214,16 +217,17 @@ __int64 std___1___shared_weak_count___release_weak_alt3(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt2(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-unsigned __int64
-GameRoutine_25eca0_alt1(__int64*, const char*) __asm__("GameRoutine_25eca0");
+unsigned __int64 GameRoutine_25eca0_alt1(__int64*, const char*) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+    "9allocatorIcEEEC2B8nn190107ILi0EEEPKc");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void CmdBtlUnit_e7ada0_alt1(__int64) __asm__("CmdBtlUnit_e7ada0");
 void CmdbtlPartyNatives_eb4500_alt2(__int64) __asm__(
     "CmdbtlPartyNatives_eb4500");
 void GameHr_81d740(__int64);
 void GameHr_ff7420(unsigned __int8**, __int64*);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_ff7720(unsigned __int8**, __int64*);
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
@@ -1899,7 +1903,8 @@ LABEL_9:
   (*(void (**)(__int64))(*(_QWORD*)v20_.v21 + v13))((__int64)v20_.v21);
 LABEL_17:
   if ((v17_.v17 & 1) != 0) {
-    GameRoutine_25ec90(v17_.v19, v17_.v17 & 0xFFFFFFFFFFFFFFFELL);
+    _ZN2as9allocatorIcE10deallocateEPcm(v17_.v19,
+                                        v17_.v17 & 0xFFFFFFFFFFFFFFFELL);
   }
   if (v22_.v22 != 0) {
     result = *(unsigned int*)(v22_.v22 + 8);

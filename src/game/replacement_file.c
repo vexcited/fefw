@@ -2,17 +2,27 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_a10aa0(_QWORD* result);
-_QWORD* GameRoutine_a12700(_QWORD* result, unsigned __int64*, __int64);
-unsigned __int128 GameRoutine_a12920(float*, unsigned __int64*, __int64*,
-                                     __int64*);
-_QWORD* GameRoutine_a12ee0(__int64, unsigned __int64, __int64*);
+_QWORD* _ZN4game8DataFileINS_15ReplacementDataES1_E6UnloadEv(_QWORD* result);
+_QWORD*
+_ZN4game8DataFileINS_15ReplacementDataES1_E6AddKeyERKNS_12HashedStringEPS1_(
+    _QWORD* result, unsigned __int64*, __int64);
+unsigned __int128
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj1EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE25__emplace_unique_key_argsImJRmRS5_EEENS8_INS_15__hash_iteratorIPNS_11__hash_nodeIS6_PvEEEEbEERKT_DpOT0_(
+    float*, unsigned __int64*, __int64*, __int64*);
+_QWORD*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game15ReplacementDataEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE28__node_insert_unique_prepareB8nn210108EmRS9_(
+    __int64, unsigned __int64, __int64*);
 __attribute__((swiftcall)) void Manager_66c4e0(PSEUDO_X8, unsigned __int8*);
-__int64* GameRoutine_60e940(__int64, unsigned __int64, int*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE28__node_insert_unique_prepareB8nn210108EmRS6_(
+    __int64, unsigned __int64, int*);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
-__int64 GameRoutine_60f380(float*, int*, int*, _QWORD*);
-__int64 GameRoutine_a130e0(__int64 result, __int64*, __int64, __int64*,
-                           __int64);
+__int64
+_ZNSt3__112__hash_tableINS_17__hash_value_typeIjmEENS_22__unordered_map_hasherIjNS_4pairIKjmEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE25__emplace_unique_key_argsIjJRS5_mEEENS4_INS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEEbEERKT_DpOT0_(
+    float*, int*, int*, _QWORD*);
+__int64
+_ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_15ReplacementDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeEl(
+    __int64 result, __int64*, __int64, __int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString(__int64 result);
 __int64 hub_AcquireTableResource(_QWORD*, __int64);
@@ -25,7 +35,7 @@ const char* hub_ResourceVariant(unsigned __int8*);
 extern __int64 GameData_212c060;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_60e910();
 void __attribute__((noreturn)) GameRoutine_60f930();
 void __attribute__((noreturn)) GameRoutine_a12eb0();
@@ -41,9 +51,11 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 strchr_alt1(const char*, int) __asm__("strchr");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_a10aa0_alt1(_QWORD*) __asm__("GameRoutine_a10aa0");
-void GameRoutine_a12700_alt1(_QWORD*, unsigned __int64*,
-                             __int64) __asm__("GameRoutine_a12700");
+void GameRoutine_a10aa0_alt1(_QWORD*) __asm__(
+    "_ZN4game8DataFileINS_15ReplacementDataES1_E6UnloadEv");
+void GameRoutine_a12700_alt1(_QWORD*, unsigned __int64*, __int64) __asm__(
+    "_ZN4game8DataFileINS_15ReplacementDataES1_E6AddKeyERKNS_"
+    "12HashedStringEPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4);
@@ -484,8 +496,8 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
                           *(_DWORD*)(v49 + 20) = v16;
                           *(_QWORD*)v49 = 0;
                           *(_QWORD*)(v49 + 8) = v48;
-                          if (GameRoutine_60e940(a1 + 160, v48,
-                                                 (int*)(v49 + 16)) != nullptr) {
+                          if (_ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE28__node_insert_unique_prepareB8nn210108EmRS6_(
+                                  a1 + 160, v48, (int*)(v49 + 16)) != nullptr) {
                             v50 = 128;
                             if (*(_QWORD*)(*v10 + 200) == 0) {
                               v50 = 56;
@@ -542,8 +554,9 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
                               v242_.v242 = (__int64)(*(_QWORD*)(a1 + 64) -
                                                      *(_QWORD*)(a1 + 56)) >>
                                            3;
-                              GameRoutine_60f380((float*)&v237_.v237, &v235,
-                                                 &v235, &v242_.v242);
+                              _ZNSt3__112__hash_tableINS_17__hash_value_typeIjmEENS_22__unordered_map_hasherIjNS_4pairIKjmEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE25__emplace_unique_key_argsIjJRS5_mEEENS4_INS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEEbEERKT_DpOT0_(
+                                  (float*)&v237_.v237, &v235, &v235,
+                                  &v242_.v242);
                               v68 = *(__int64**)(a1 + 64);
                               v67 = *(_QWORD*)(a1 + 72);
                               if ((unsigned __int64)v68 < v67) {
@@ -697,7 +710,7 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
                                     goto LABEL_146;
                                   }
                                 LABEL_382:
-                                  GameRoutine_60a210();
+                                  _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                                 }
                               LABEL_383:
                                 GameRoutine_60f930();
@@ -836,10 +849,11 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
                           v106 = *(_QWORD*)(v51 + 8);
                           if (v106 != 0) {
                             v242_.v242 = game_HashString(v106);
-                            v247 = GameRoutine_a12920(
-                                (float*)(a1 + 80),
-                                (unsigned __int64*)&v242_.v242, &v242_.v242,
-                                &v236);
+                            v247 =
+                                _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj1EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE25__emplace_unique_key_argsImJRmRS5_EEENS8_INS_15__hash_iteratorIPNS_11__hash_nodeIS6_PvEEEEbEERKT_DpOT0_(
+                                    (float*)(a1 + 80),
+                                    (unsigned __int64*)&v242_.v242, &v242_.v242,
+                                    &v236);
                             v107 = (_QWORD*)v247;
                             v108 = (char)(v247 >> 64);
                             if ((v108 & 1) == 0) {
@@ -853,10 +867,11 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
                               }
                             }
                             v242_.v242 = game_HashString(v109);
-                            v247 = GameRoutine_a12920(
-                                (float*)(a1 + 80),
-                                (unsigned __int64*)&v242_.v242, &v242_.v242,
-                                &v236);
+                            v247 =
+                                _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj1EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE25__emplace_unique_key_argsImJRmRS5_EEENS8_INS_15__hash_iteratorIPNS_11__hash_nodeIS6_PvEEEEbEERKT_DpOT0_(
+                                    (float*)(a1 + 80),
+                                    (unsigned __int64*)&v242_.v242, &v242_.v242,
+                                    &v236);
                             v111 = (_QWORD*)v247;
                             v112 = (char)(v247 >> 64);
                             if ((v112 & 1) == 0) {
@@ -951,8 +966,8 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
           if (((__int64)v131 - v130) >> 3 < 129) {
             v135 = 0;
           LABEL_259:
-            GameRoutine_a130e0(v130, v131, ((__int64)v131 - v130) >> 3, nullptr,
-                               v135);
+            _ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_15ReplacementDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeEl(
+                v130, v131, ((__int64)v131 - v130) >> 3, nullptr, v135);
           }
           else {
             v132 = ((__int64)v131 - v130) >> 3;
@@ -970,8 +985,8 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
               }
             }
             v178 = (__int64)v134;
-            GameRoutine_a130e0(v130, v131, ((__int64)v131 - v130) >> 3, v134,
-                               v132);
+            _ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_15ReplacementDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeEl(
+                v130, v131, ((__int64)v131 - v130) >> 3, v134, v132);
             v179 = 128;
             if (*(_QWORD*)(*v10 + 200) == 0) {
               v179 = 56;
@@ -1082,8 +1097,8 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
               v141[3] = v145;
               v141[2] = v143;
               v141[1] = v143;
-              if (GameRoutine_a12ee0((__int64)&v242_.v242, v143, v141 + 2) !=
-                  nullptr) {
+              if (_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game15ReplacementDataEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE28__node_insert_unique_prepareB8nn210108EmRS9_(
+                      (__int64)&v242_.v242, v143, v141 + 2) != nullptr) {
                 if (*(_QWORD*)(*v10 + 200) != 0) {
                   v144 = 128;
                 }
@@ -1223,8 +1238,8 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
             v187 = 0;
             v10 = v162;
           LABEL_310:
-            GameRoutine_a130e0(v165, v163, ((__int64)v163 - v165) >> 3, nullptr,
-                               v187);
+            _ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_15ReplacementDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeEl(
+                v165, v163, ((__int64)v163 - v165) >> 3, nullptr, v187);
           }
           else {
             v184 = ((__int64)v163 - v165) >> 3;
@@ -1243,8 +1258,8 @@ bool ReplacementFile_a11400(__int64 a1, const char* a2, __int64 a3, int a4)
               }
             }
             v188 = (__int64)v186;
-            GameRoutine_a130e0(v165, v163, ((__int64)v163 - v165) >> 3, v186,
-                               v184);
+            _ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_15ReplacementDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeEl(
+                v165, v163, ((__int64)v163 - v165) >> 3, v186, v184);
             v189 = 128;
             if (*(_QWORD*)(*v162 + 200) == 0) {
               v189 = 56;

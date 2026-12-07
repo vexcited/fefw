@@ -9,7 +9,9 @@ __int64 GameHr_10758f0(_QWORD);
 __int64 GameHr_1075d50(_QWORD, _QWORD);
 __int64 game_combat_110b040(_QWORD, _QWORD, _QWORD);
 __int64 CharacterActor_17fe9d0(__int64, __int64*, unsigned __int8*, char);
-__int64 GameRoutine_98f140(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 GameHr_a867a0(_QWORD);
 __int64 GameHr_a8c0c0(_QWORD);
 __int64 GameHr_ce3010(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -32,7 +34,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int* GameData_212ea88;
 extern int* GameData_212ed88;
 void __attribute__((noreturn)) GameRoutine_1812c90(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_98f290(_QWORD);
 __int64 PropActor_Destructor(__int64 a1);
 __int64 PropActor_1806fc0(_QWORD* a1, _QWORD* a2, char a3);
@@ -47,7 +50,9 @@ __int64 CharacterActor_18055a0(_QWORD);
 __int64 Components_a870e0(_QWORD, _QWORD);
 __int64 GameRoutine_17fc340(__int64, __int64, _QWORD*);
 __int64 GameHr_ad7390(_QWORD);
-__int64 GameRoutine_c22420(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj11EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_d3d1c0(void);
 __int64 PropActor_1807a80_alt1(_QWORD) __asm__("PropActor_1807a80");
 __int64 PropActor_1807b60_alt1(_QWORD, _QWORD) __asm__("PropActor_1807b60");
@@ -87,9 +92,12 @@ void PropActor_Unknown4(__int64 a1, long double a2, float a3);
 __attribute__((swiftcall)) void
 wld_map_c24a80_alt1(PSEUDO_X8, __int64, __int64,
                     unsigned __int64) __asm__("wld_map_c24a80");
-__int64*
-GameRoutine_c22420_alt1(_QWORD*,
-                        unsigned __int8*) __asm__("GameRoutine_c22420");
+__int64* GameRoutine_c22420_alt1(_QWORD*, unsigned __int8*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj11EEEEENS_22__"
+    "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
+    "EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_"
+    "EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_");
 __int64 GameRoutine_ce3010_alt1(__int64, __int64, __int64, unsigned int,
                                 unsigned int) __asm__("GameHr_ce3010");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -107,10 +115,12 @@ __int64 wld_Crc32_alt1(int, unsigned __int8*,
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
+void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_98f290_alt1() __asm__("GameRoutine_98f290");
 void __attribute__((noreturn)) String_60a230_alt1() __asm__("String_60a230");
@@ -425,7 +435,7 @@ __int64 PropActor_1806fc0(_QWORD* a1, _QWORD* a2, char a3)
       v22 = v20;
     }
     if (v22 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_60a210(v12);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(v12);
     }
     v23 = 3 * v22;
     v24 = fw_memory_HeapManager_Allocate(*v10, 24 * v22, 16, 0);

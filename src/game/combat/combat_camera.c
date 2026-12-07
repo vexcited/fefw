@@ -27,7 +27,8 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_1098c40(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 CombatCamera_10988a0_alt1(__int64* a1, int* a2, __int64* a3, __int64 a4,
                                   __n128 a5) __asm__("CombatCamera_10988a0");
 __attribute__((swiftcall)) void game_109da60(PSEUDO_X8, _QWORD, _QWORD, float);
@@ -72,8 +73,8 @@ extern __int64 fw_memory_g_heap_manager;
 extern int GameData_2235744;
 void __attribute__((noreturn)) GameRoutine_1098070();
 void __attribute__((noreturn)) GameRoutine_10982c0();
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 (***game_combat_CombatCamera_SubscribeSignals(__int64 a1,

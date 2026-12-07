@@ -18,7 +18,9 @@ __int64 Unit_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_747a00(__int64, __int64, __int64, __int64, char);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
 __int64 game_map_748f80(__int64, __int64, int, int, int, unsigned int*);
-__int64 GameRoutine_74cd60(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 game_map_7693e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_769b20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_76a520(_QWORD, _QWORD);
@@ -216,7 +218,9 @@ unsigned __int64 GameRoutine_11e9bc0_alt1(__int64, int,
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_682bc0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_74cd60_alt1(__int64*) __asm__("GameRoutine_74cd60");
+void GameRoutine_74cd60_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void UnitNatives_117be60(int a1, __int64 a2, char a3);
@@ -561,7 +565,8 @@ bool UnitNatives_754280(unsigned int* a1, unsigned int* a2, __int64 a3, int a4,
   v16 = *(_QWORD*)(*GameData_212ce88[0] + 10776) +
         *(_QWORD*)(*GameData_212ce88[0] + 10768);
   if (v15 == v16) {
-    GameRoutine_74cd60(v11 + 1342);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        v11 + 1342);
     v13 = v11[1343];
     v16 = v11[1347] + v11[1346];
   }
@@ -686,7 +691,8 @@ __int64 UnitNatives_754da0(__int64 result, int a2, int a3)
     v12 = *(_QWORD*)(*GameData_212ce88[0] + 10776) +
           *(_QWORD*)(*GameData_212ce88[0] + 10768);
     if (v11 == v12) {
-      GameRoutine_74cd60(v7 + 1342);
+      _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+          v7 + 1342);
       v9 = v7[1343];
       v12 = v7[1347] + v7[1346];
     }
@@ -812,7 +818,8 @@ __int64 UnitNatives_754f50(__int64 a1, __int64 a2)
         *(_QWORD*)(*GameData_212ce88[0] + 10768);
   if (v12 == v13) {
     v14 = a1;
-    GameRoutine_74cd60(v8 + 1342);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        v8 + 1342);
     v10 = v8[1343];
     a1 = v14;
     v13 = v8[1347] + v8[1346];
@@ -931,7 +938,8 @@ __int64 UnitNatives_7551a0(__int64 a1, unsigned __int8 a2)
   v10 = *(_QWORD*)(*GameData_212ce88[0] + 10776) +
         *(_QWORD*)(*GameData_212ce88[0] + 10768);
   if (v9 == v10) {
-    GameRoutine_74cd60(v5 + 1342);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        v5 + 1342);
     v7 = v5[1343];
     v10 = v5[1347] + v5[1346];
   }
@@ -1060,7 +1068,8 @@ __int64 UnitNatives_7553f0(__int64 result, int a2, int a3, char a4)
           *(_QWORD*)(*GameData_212ce88[0] + 10768);
     if (v12 == v13) {
       v14 = a4;
-      GameRoutine_74cd60(v8 + 1342);
+      _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+          v8 + 1342);
       v10 = v8[1343];
       a4 = v14;
       v13 = v8[1347] + v8[1346];

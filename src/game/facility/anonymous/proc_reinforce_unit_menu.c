@@ -10,7 +10,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212dcd0;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_2131a48;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcReinforceUnitMenu_Unknown100(__int64 a1);
 
 __int64 ProcReinforceUnitMenu_Unknown100(__int64 a1)
@@ -64,7 +65,7 @@ __int64 ProcReinforceUnitMenu_Unknown100(__int64 a1)
         v15 = v14;
       }
       if (v15 >> 61 != 0) {
-        GameRoutine_60a210(v5);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(v5);
       }
       v16 = fw_memory_g_heap_manager_ptr;
       v17 = (_QWORD*)fw_memory_HeapManager_Allocate(

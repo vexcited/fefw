@@ -3,17 +3,20 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* MenuItem_188b5e0(_QWORD* result, __int64);
-__attribute__((swiftcall)) void GameRoutine_16c7c30(PSEUDO_X8, unsigned __int64,
-                                                    __int64);
-__attribute__((swiftcall)) void GameRoutine_16c9570(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control9HelpGroupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, unsigned __int64, __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control13MenuItemMorphEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+    PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_16c96a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_16c9820(PSEUDO_X8, __int64, _QWORD**,
                                              _QWORD*, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
-__int64 GameRoutine_16c97b0(__int64 result);
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj63EEEED2B8nn210108Ev(
+    __int64 result);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 MenuItemMorph_18bd000(__int64 result, __int64*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -176,7 +179,8 @@ LABEL_6:
           } while (v18 != &GameData_21f8020 && v18 != nullptr);
           if (v18 != nullptr) {
           LABEL_21:
-            GameRoutine_16c9570((void*)((__int64*)&v66_.v66), v13, v16);
+            _ZN2ui6Layout10GetControlIN4game6gameui7control13MenuItemMorphEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+                (void*)((__int64*)&v66_.v66), v13, v16);
             v20 = v66_.v67;
             if (v66_.v67 != 0) {
               v21 = std___1___shared_weak_count_lock(v66_.v67);
@@ -250,7 +254,8 @@ LABEL_6:
               v29 = 0;
             }
           }
-          GameRoutine_16c9570((void*)((__int64*)&v66_.v66), v26, v29);
+          _ZN2ui6Layout10GetControlIN4game6gameui7control13MenuItemMorphEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+              (void*)((__int64*)&v66_.v66), v26, v29);
           v32 = 0;
         }
         else {
@@ -330,7 +335,8 @@ LABEL_6:
               std___1___shared_weak_count___release_weak(v44);
             }
           LABEL_89:
-            GameRoutine_16c97b0((__int64)&v64_.v64);
+            _ZNSt3__110shared_ptrIN4game11UnrecoveredILj63EEEED2B8nn210108Ev(
+                (__int64)&v64_.v64);
           LABEL_90:
             if (atomic_fetch_add((atomic_ullong* volatile)(v39 + 8),
                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -374,7 +380,8 @@ LABEL_6:
           std___1___shared_weak_count___release_weak(v60);
         }
       LABEL_85:
-        GameRoutine_16c97b0((__int64)&v64_.v64);
+        _ZNSt3__110shared_ptrIN4game11UnrecoveredILj63EEEED2B8nn210108Ev(
+            (__int64)&v64_.v64);
         if (v39 == 0) {
           goto LABEL_92;
         }
@@ -514,9 +521,10 @@ __int64 EquipInfoItem_MorphInfo_Unknown17(_QWORD* a1)
         v13 = *(_QWORD*)(v12 + 848);
         v14 = result;
         if (v13 != 0) {
-          result = X8CALL_X0(__int64,
-                             GameRoutine_16c7c30((void*)((__int64*)&v25_.v25),
-                                                 v13, (__int64)v22));
+          result = X8CALL_X0(
+              __int64,
+              _ZN2ui6Layout10GetControlIN4game6gameui7control9HelpGroupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)((__int64*)&v25_.v25), v13, (__int64)v22));
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -14,7 +14,9 @@ extern __int64* GameData_212e030[4];
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
 __int64 game_facility_anonymous_StayMenuItem_UpdateHelp(__int64 a1);
 _QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Dir_70ea50(PSEUDO_X8, __int16* result,
                                            __int16*);
 __int64 CorpsManager_971ee0(__int64);
@@ -313,7 +315,8 @@ LABEL_65:
   v38_.v38[1] = game_sound_PlayDecideLightSe_ptr[0];
   v43_.v43 = GameData_212d2b8 + 2;
   v43_.v44 = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(&v43_.v43, v7 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &v43_.v43, v7 + 144);
   if (v43_.v47 == &v43_.v43) {
     v33 = 4;
   }

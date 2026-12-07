@@ -38,8 +38,10 @@ extern char GameData_221fea8;
 extern char GameData_221feac;
 extern char GameData_221feb0;
 extern char GameData_221feb4;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_fccb90(void);
 __int64 MapDrawConst_fcbcc0_alt2(__int64 a1, int a2, unsigned __int8 a3,
                                  unsigned __int8 a4, __int64 a5,
@@ -73,8 +75,8 @@ float32x4_t* GameRoutine_fcabb0(__int64, float32x4_t*, int, char, char,
 long double game_7a7da0(_QWORD, _QWORD);
 unsigned __int64 HeightCellMap_1002e20(unsigned __int64 result,
                                        unsigned __int8*, int);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_74e1f0();
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_MapDrawConst_AddCellPlaneMask_alt1(
@@ -90,8 +92,8 @@ __int64 MapDrawConst_fcc820(__int64 a1, float32x4_t* a2, float32x4_t* a3,
                             unsigned __int8 a6);
 _QWORD* game_10027c0(_QWORD*, char*);
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 MapDrawConst_fcbcc0(__int64 a1, int a2, char a3, char a4, __int64 a5,
                             char a6);
 __int64 GameHr_fcabb0(long double, __int64, __int64, int, char, char, __int64,

@@ -10,8 +10,12 @@ __int64 ProcBlacksmithUnitSelectMenu_Unknown147(__int64 a1, char a2);
 __int64 BasicMenu_16e2280(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcBlacksmithUnitSelectMenu_Unknown148(__int64 a1, char a2);
 _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
-__int64 GameRoutine_15b59e0(__int64);
-__int64 GameRoutine_15b5f20(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 bool game_Unit_IsUnlocked(__int64);
 extern __int64 (*game_facility_anonymous_BlacksmithUnitGridMenuItem_vtable[])();
@@ -144,7 +148,8 @@ __int64 ProcBlacksmithUnitSelectMenu_Unknown153(_QWORD* a1, __int64 a2)
   v33_.v34 = v33_.v33;
   v33_.v33[0] = GameData_2131910[0] + 16;
   v33_.v33[1] = (__int64)&v35;
-  GameRoutine_15b5f20((__int64)v33_.v33);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v33_.v33);
   if (v33_.v34 == v33_.v33) {
     v4 = 32;
   }
@@ -166,7 +171,8 @@ LABEL_6:
     v33_.v34 = v33_.v33;
     v33_.v33[0] = GameData_2131908[0] + 16;
     v33_.v33[1] = (__int64)&v35;
-    GameRoutine_15b59e0((__int64)v33_.v33);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v33_.v33);
     if (v33_.v34 == v33_.v33) {
       v16 = 32;
     }

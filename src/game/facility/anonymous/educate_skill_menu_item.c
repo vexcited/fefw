@@ -36,7 +36,9 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 GameHr_19577f0(_QWORD, _QWORD);
 __int64 GameHr_1957ca0(_QWORD, _QWORD);
-__int64 GameRoutine_87dcb0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
@@ -272,7 +274,8 @@ __int64 game_facility_anonymous_EducateSkillMenuItem_ACall(__int64 a1)
   v7_.v8 = v7_.v7;
   v7_.v7[0] = GameData_2131b80 + 2;
   v7_.v7[1] = GameData_2131558;
-  GameRoutine_87dcb0(v7_.v7, v9_.v9);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+      v7_.v7, v9_.v9);
   if (v7_.v8 == v7_.v7) {
     v4 = 32;
   }

@@ -8,7 +8,9 @@ extern const char GameData_1ad066d[];
 __int64 ShowmanSceneDiff_Unknown4();
 _QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
                             __int64*);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* SceneCameraWorkUpdater_14559c0(float*, unsigned __int64*, __int64,
                                        _QWORD**, __int64*);
 _QWORD* SceneManager_138a920(__int64, __int64);
@@ -255,7 +257,8 @@ void game_facility_ShowmanSceneDiff_Initialize(unsigned __int64 a1)
       SpineModel_64dde0(v8, (__int64)v10, v11);
     }
     else if (((unsigned __int8)v42_.v42 & 1) != 0) {
-      GameRoutine_64df20(v8, (__int64)v42_.v44, v42_.v43);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v8, (__int64)v42_.v44, v42_.v43);
     }
     else {
       v9 = v42_.v43;
@@ -289,7 +292,8 @@ void game_facility_ShowmanSceneDiff_Initialize(unsigned __int64 a1)
     goto LABEL_34;
   }
   if ((v46[0] & 1) != 0) {
-    GameRoutine_64df20(v12, *(__int64*)&v46[16], *(unsigned __int64*)&v46[8]);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v12, *(__int64*)&v46[16], *(unsigned __int64*)&v46[8]);
     if (*(_QWORD*)(a1 + 80) == 0) {
       goto LABEL_61;
     }

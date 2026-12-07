@@ -24,12 +24,14 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void RecallUpdateFile_Unknown4();
 void RecallUpdateFile_Unknown5();
 void RecallUpdateFile_Unknown6();
-__int64 GameRoutine_693d40(__int64*, __int64*);
+__int64
+_ZNSt3__16vectorIN4game12HashedStringENS_9allocatorIS2_EEE24__emplace_back_slow_pathIJRKS2_EEEPS2_DpOT_(
+    __int64*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___next_prime(unsigned __int64);
 extern __int64 GameData_21f8fd8;
 extern int GameData_21f8fc0;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __int64* RecallUpdateFile_9ecb80(__int64* result, char a2);
 
 void RecallUpdateFile_Unknown4()
@@ -313,7 +315,7 @@ LABEL_24:
         }
       }
       if (v31 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v37 = fw_memory_HeapManager_Allocate(*v12, 8 * v31, 16, 0);
       v38 = GameData_21f8fa0;
@@ -500,7 +502,9 @@ LABEL_113:
 LABEL_101:
   v51 = GameData_21f8fd0;
   if (GameData_21f8fd0 >= (unsigned __int64)GameData_21f8fd8) {
-    result = (__int64*)GameRoutine_693d40(&GameData_21f8fc8, v3);
+    result = (__int64*)
+        _ZNSt3__16vectorIN4game12HashedStringENS_9allocatorIS2_EEE24__emplace_back_slow_pathIJRKS2_EEEPS2_DpOT_(
+            &GameData_21f8fc8, v3);
   }
   else {
     result = (__int64*)(GameData_21f8fd0 + 16);

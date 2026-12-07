@@ -11,7 +11,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f910[2];
 _QWORD* ObjectBuildMapObj_Destructor(_QWORD* result);
 bool ObjectBuildMapObj_Unknown2();
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* CharacterTrailVertex_d35160(__int64* result, _DWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_f2d770(__int64*, _QWORD*);
@@ -258,7 +260,8 @@ __int64* ObjectBuildMapObj_Unknown6(__int64* a1)
                           return SpineModel_64dde0(result, v37, v38);
                         }
                         else if ((v29 & 1) != 0) {
-                          return GameRoutine_64df20(result, v27[5], v27[4]);
+                          return _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                              result, v27[5], v27[4]);
                         }
                         else {
                           v30 = *v28;

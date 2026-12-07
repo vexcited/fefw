@@ -15,7 +15,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_UnitListSet_instance_;
 extern __int64* GameData_212dcd0;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcPerchFoodMenu_Unknown103(__int64 a1);
 __int64 ProcPerchFoodMenu_Unknown105(__int64 a1);
 __int64 ProcPerchFoodMenu_Unknown143(__int64 a1, __int64 a2, __int64 a3);
@@ -35,8 +36,8 @@ _QWORD* GameMenu_16e9cd0(__int64, __int64);
 __int64 FacilityUnitList_145e5c0(__int64***, __int64, char);
 __int64 FacilityUnitList_145e820(__int64***, __int64, char);
 __int64 GameHr_192d3d0(__int64);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 

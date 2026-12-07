@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_171aa40(PSEUDO_X8, unsigned __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control15HelpableElementEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, unsigned __int64, __int64);
 __attribute__((swiftcall)) void
 LayoutAccessor_155ed40(PSEUDO_X8, __int64*, __int64*, __int64, const char*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -42,12 +43,15 @@ extern __int64 ui_Manager_instance_;
 extern char* GameData_20aee38[11];
 extern char GameData_1a9f09e;
 unsigned __int64 strlen(const char*);
-void GameRoutine_1563f90(__int64, __int64);
-void GameRoutine_1564060(__int64*);
+void _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+    __int64, __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+    __int64*);
 void ui_1567760(const char*, unsigned int, char);
 void game_156c5d0(__int64, __int64, char);
 void game_gameui_171a220(__int64);
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void ProcCalendar_1718a60(__int64);
 void game_gameui_anonymous_1569420(__int64 a1);
 __int64 game_gameui_anonymous_171b290(_DWORD* a1, __int64 a2, const char* a3,
@@ -98,8 +102,10 @@ void game_gameui_anonymous_1569420(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
     std___1___shared_weak_count___release_weak(v6);
   }
-  GameRoutine_1564060((__int64*)(a1 + 216));
-  GameRoutine_1563f90(a1 + 192, *(_QWORD*)(a1 + 200));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      (__int64*)(a1 + 216));
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 192, *(_QWORD*)(a1 + 200));
   v7 = *(_QWORD*)(a1 + 176);
   if (v7 != 0) {
     std___1___shared_weak_count___release_weak(v7);
@@ -116,7 +122,8 @@ void game_gameui_anonymous_1569420(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 __int64 game_gameui_anonymous_171b290(_DWORD* a1, __int64 a2, const char* a3,
@@ -253,9 +260,10 @@ __int64 game_gameui_anonymous_171b290(_DWORD* a1, __int64 a2, const char* a3,
         v28 = *(_QWORD*)(a2 + 848);
         v29 = result;
         if (v28 != 0) {
-          result = X8CALL_X0(__int64,
-                             GameRoutine_171aa40((void*)((__int64*)&v36_.v36),
-                                                 v28, (__int64)v35));
+          result = X8CALL_X0(
+              __int64,
+              _ZN2ui6Layout10GetControlIN4game6gameui7control15HelpableElementEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                  (void*)((__int64*)&v36_.v36), v28, (__int64)v35));
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v29 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {

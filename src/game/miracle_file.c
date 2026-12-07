@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_66cf00(_QWORD);
-__int64 GameRoutine_66d660(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21c9760;
 extern __int64 GameData_21c9768;
@@ -22,12 +26,20 @@ extern __int64 GameData_21c97e0;
 extern __int64 GameData_21c97e8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MiracleFile_908d60_alt1(__int64 result) __asm__("MiracleFile_908d60");
-__int64 GameRoutine_66cf00_alt1(__int64*) __asm__("GameRoutine_66cf00");
-__int64 GameRoutine_66d660_alt1(__int64*) __asm__("GameRoutine_66d660");
+__int64 GameRoutine_66cf00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
+__int64 GameRoutine_66d660_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-void GameRoutine_66cf00_alt2(__int64*) __asm__("GameRoutine_66cf00");
-void GameRoutine_66d660_alt2(__int64*) __asm__("GameRoutine_66d660");
+void GameRoutine_66cf00_alt2(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
+void GameRoutine_66d660_alt2(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
+    "add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MiracleFile_908d60(__int64 a1);

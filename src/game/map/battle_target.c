@@ -18,7 +18,8 @@ extern __int64 (*GameData_1facf80[])();
 extern __int64 GameData_21c99b0;
 extern __int64 GameData_21cd158;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 bool game_map_BattleTarget_Commit_8fdae0(__int64 a1, __int64 a2);
 __int64 game_map_BattleTarget_Commit_8fdda0(__int64 a1, char a2, __int64 a3,
                                             __int64 a4, __int64 a5);
@@ -420,7 +421,7 @@ __int64 BattleTarget_8fe0e0(__int64 a1, __int64 a2)
       }
     }
   LABEL_8:
-    GameRoutine_60a310(v6, a2);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v6, a2);
   }
   v6 = *(_QWORD*)(a2 + 32);
   if (v6 == 0) {
@@ -2864,7 +2865,7 @@ __int64 game_map_BattleTarget_EachTrick_lambda0_Invoke(__int64 result,
       v3 = *(_QWORD*)(result + 48);
       v4 = v2 + 144LL * *(__int16*)(a2 + 6);
       if (v3 == 0) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       return (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v3 + 48LL))(v3, &v4);
     }

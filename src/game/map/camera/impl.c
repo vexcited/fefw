@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_gameui_anonymous_15e2a60(_QWORD);
-__int64 GameRoutine_7bb560(_QWORD);
+__int64
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameHr_8234c0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -190,7 +192,8 @@ __int64 Impl_Destructor_7c2110(__int64 a1)
     }
     *(_BYTE*)(a1 + 481) = 0;
   }
-  return GameRoutine_7bb560(a1 + 432);
+  return _ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev(
+      a1 + 432);
 }
 
 __int64 Impl_DeletingDestructor_7c21c0(__int64 a1)
@@ -221,7 +224,8 @@ __int64 Impl_DeletingDestructor_7c21c0(__int64 a1)
     }
     *(_BYTE*)(a1 + 481) = 0;
   }
-  GameRoutine_7bb560(a1 + 432);
+  _ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev(
+      a1 + 432);
   v6 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v6 = 56;

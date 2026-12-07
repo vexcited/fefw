@@ -226,7 +226,8 @@ extern __int64 GameData_2241410;
 extern char GameData_1a9f09e;
 extern int GameData_1bc43d4[];
 unsigned __int64 LegionPool_9386f0();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 Manager_130fdc0(__int64 a1);
 __int64 Manager_13122a0(__int64 result);
 _QWORD* Manager_1312e60(__int64 a1, __int64 a2);
@@ -3314,7 +3315,7 @@ _QWORD* Manager_1312e60(__int64 a1, __int64 a2)
       v81 = *v14;
       if (v78_.v79 == nullptr) {
       LABEL_34:
-        GameRoutine_60a310(),
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
             v46 = COERCE_AS(__typeof__(v46),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

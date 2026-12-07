@@ -16,7 +16,8 @@ extern __int64 (*GameData_206e7e0[])();
 extern __int64 GameData_206e7b8;
 extern __int64* GameData_212e008[9];
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 unsigned int CmdbtlUnitSelectMenu_1637be0(__int64 a1, __int64 a2);
 void CmdbtlUnitSelectMenu_1637cf0(__int64 a1);
 
@@ -59,7 +60,7 @@ CmdbtlUnitSelectMenu_1637be0(__int64 a1, __int64 a2)
       }
       v15 = v9;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
                                                                   &v15) &

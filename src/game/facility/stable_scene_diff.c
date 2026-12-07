@@ -58,8 +58,12 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void game_facility_StableSceneDiff_Initialize_lambda0_Invoke(__int64 a1);
 _QWORD* DiningSceneDiff_1413d00(float*, unsigned __int8*, __int64, __int64**,
                                 __int64*);
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void
 SceneEffectManager_1950850(PSEUDO_X8, __int64, __int64, unsigned int);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -188,7 +192,8 @@ void game_facility_StableSceneDiff_Initialize(unsigned __int64 a1, __int64 a2)
       SpineModel_64dde0(v9, (__int64)v11, v12);
     }
     else if ((v39_.v39 & 1) != 0) {
-      GameRoutine_64df20(v9, (__int64)v39_.v41, v39_.v40);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v9, (__int64)v39_.v41, v39_.v40);
     }
     else {
       v10 = v39_.v40;
@@ -222,7 +227,8 @@ void game_facility_StableSceneDiff_Initialize(unsigned __int64 a1, __int64 a2)
     goto LABEL_34;
   }
   if ((v43[0] & 1) != 0) {
-    GameRoutine_64df20(v13, *(__int64*)&v43[16], *(unsigned __int64*)&v43[8]);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v13, *(__int64*)&v43[16], *(unsigned __int64*)&v43[8]);
     if (*(_QWORD*)(a1 + 80) == 0) {
       goto LABEL_61;
     }
@@ -734,7 +740,8 @@ __int64 game_facility_StableSceneDiff_SetCamera(__int64 result)
       v10_.v11 = v10_.v10;
       v10_.v10[0] = GameData_21194b0;
       v10_.v10[1] = v3;
-      GameRoutine_14514d0(v10_.v10, (_QWORD*)(v2 + 272));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+          v10_.v10, (_QWORD*)(v2 + 272));
       if (v10_.v11 == v10_.v10) {
         v6 = 32;
       }

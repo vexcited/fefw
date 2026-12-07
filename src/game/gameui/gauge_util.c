@@ -14,8 +14,12 @@ __int64 GaugeUtil_174ffa0(__int64 a1);
 unsigned __int64 GaugeUtil_1750620();
 __int64 GaugeUtil_17530b0_alt1(__int64 a1) __asm__("GaugeUtil_17530b0");
 __int64 GaugeUtil_17535a0(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_9d5180(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __attribute__((swiftcall)) void game_80c770(PSEUDO_X8, _QWORD);
@@ -27,7 +31,8 @@ __int64 BauquetHPChange_1752840(_QWORD);
 __int64 BlnPopup_19f25b0(_QWORD, long double);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_157c220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1627860(_QWORD);
+__int64
+    _ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev(_QWORD);
 __int64 GameRoutine_174dd80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1841190(_QWORD, _QWORD);
 __int64 GameHr_1841470(_QWORD, _QWORD);
@@ -73,8 +78,9 @@ __int64 GaugeUtil_MasteryExpChangeSmall_Unknown7(__int64 a1);
 __int64 GaugeUtil_17512a0(__int64 a1, int a2);
 __int64 GaugeUtil_1752580(__int64 a1, int a2);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -85,7 +91,8 @@ BauquetHPChange_1752840_alt1(__int64) __asm__("BauquetHPChange_1752840");
 __int64 BlnPopup_19f25b0_alt1(__int64*) __asm__("BlnPopup_19f25b0");
 __int64 GameRoutine_157c220_alt1(__int64*, int, int, char,
                                  char) __asm__("GameRoutine_157c220");
-__int64 GameRoutine_1627860_alt1(__int64 result) __asm__("GameRoutine_1627860");
+__int64 GameRoutine_1627860_alt1(__int64 result) __asm__(
+    "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev");
 __int64 GameRoutine_174dd80_alt1(__int64 result, __int64*, int,
                                  int) __asm__("GameRoutine_174dd80");
 __int64 GameRoutine_174dd80_alt2(__int64 result, __int64, int,
@@ -142,11 +149,13 @@ __int64 GaugeUtil_UnitExpChangeUtil_Unknown6(__int64 result);
 __int64 GaugeUtil_ClassExpChangeUtil_Unknown5(__int64 a1);
 __int64 GaugeUtil_ClassExpChangeUtil_Unknown6(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_1114920");
+GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
+    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*,
-                        _QWORD*) __asm__("GameRoutine_9d5180");
+GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3_"
+    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64* Util_1580bf0_alt1(__int64* result, __int64, unsigned int, char, char,
                            char, char, char) __asm__("Util_1580bf0");
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");

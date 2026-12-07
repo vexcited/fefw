@@ -50,7 +50,8 @@ extern __int64 GameData_20b33d8;
 extern __int64 game_g_game_setting;
 extern __int64 ui_Manager_instance_;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 CorpsPoolMenu_Unknown8(__int64 a1, char a2);
 __int64 game_gmap_anonymous_CorpsPoolMenu_OnInit_closure_Invoke(__int64 result,
                                                                 _QWORD* a2,
@@ -99,8 +100,8 @@ __int64 game_menu_BasicMenu_Unknown16de4d0_alt1(__int64) __asm__(
     "game_menu_BasicMenu_Unknown16de4d0");
 __int64 game_menu_PageTab_Move_alt1(int*, int,
                                     char) __asm__("game_menu_PageTab_Move");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab(__int64 a1, int a2, char a3);
 __int64 CorpsPoolMenu_Unknown148(__int64 a1, unsigned __int8 a2);
 __int64 MultiMenu_1788690(_QWORD*, char);

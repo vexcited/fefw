@@ -4,7 +4,9 @@
 
 __int64 game_facility_1450260(_QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(__int64 result, __int64);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_facility_ReleaseGroups(void);
@@ -33,14 +35,18 @@ __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
 __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void
 game_facility_anonymous_ProcOpeningCameraWork_SetConversationCamera_closure_Invoke(
     PSEUDO_X8 x8_);
 void ProcOpeningCameraWork_DeletingDestructor(__int64* a1);
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 (*GameData_211b418[])();
@@ -91,7 +97,8 @@ void game_facility_anonymous_ProcOpeningCameraWork_SetConversationCamera()
       v6_.v7 = v6_.v6;
       v8_.v9 = v8_.v8;
       v8_.v8[0] = GameData_211b418;
-      GameRoutine_14514d0(v8_.v8, (_QWORD*)(v1 + 272));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+          v8_.v8, (_QWORD*)(v1 + 272));
       if (v8_.v9 == v8_.v8) {
         v4 = 32;
       }
@@ -209,7 +216,8 @@ __int64 ProcOpeningCameraWork_Destructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister(v3);
-  return GameRoutine_658c00(a1 - 8);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 8);
 }
 
 void ProcOpeningCameraWork_DeletingDestructor(__int64* a1)

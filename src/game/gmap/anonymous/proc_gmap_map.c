@@ -58,7 +58,8 @@ extern __int64 (*GameData_202d4c8[])();
 extern __int64* GameData_212c790;
 extern __int64* GameData_2130e60;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 char* ProcGmapMap_1687160(char* result, char* a2, unsigned __int64 a3,
                           __int64* a4);
 long double ProcGmapMap_1689c20(__int64 a1, __int64 a2, int* a3);
@@ -78,7 +79,8 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 GameData_225e7a0;
 extern __int64 game_map_MapColorPalette_g_texture_archives;
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void ProcGmapMap_Destructor(__int64 a1);
 _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -1419,7 +1421,8 @@ void ProcGmapMap_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 __int64* ProcGmapMap_Unknown3(__int64 a1)
@@ -1840,7 +1843,7 @@ __int64* ProcGmapMap_Unknown3(__int64 a1)
         v4 = *(_QWORD*)(a1 + 336);
         *(_BYTE*)(a1 + 409) = 1;
         if (v4 == 0) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
       }
       else {
@@ -3031,7 +3034,7 @@ LABEL_4:
     if (*(_QWORD*)*v15 == a2) {
       v44 = (_QWORD*)*v15;
       if (v41_.v43 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(unsigned __int64*, _QWORD**))(*v41_.v43 + 48))(v41_.v43,
                                                                   &v44);

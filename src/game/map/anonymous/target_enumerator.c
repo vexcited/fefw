@@ -48,8 +48,9 @@ extern __int64* GameData_212d000[2];
 extern __int64* game_g_empty_item_ptr;
 extern unsigned __int8 GameData_1b41abf[17];
 int* GameRoutine_74db00(unsigned int, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 void __attribute__((noreturn)) GameRoutine_77fcf0(void);
 __int64 game_map_anonymous_TargetEnumerator_Shoot(__int64 a1, __int64 a2,
                                                   __int64 a3);
@@ -136,10 +137,10 @@ extern __int64 (*GameData_1f97800[])();
 extern __int64* GameData_212c878[6];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern int GameData_21d9740;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2(_QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 TargetEnumerator_77e300(__int64 a1, _DWORD* a2, __int64* a3);
 __int64 game_map_anonymous_TargetEnumerator_CanSubTarget(__int64 a1, char* a2);
 __int64 game_map_anonymous_TargetEnumerator_Cannon_closure_Invoke_alt1(
@@ -503,7 +504,7 @@ __int64 game_map_anonymous_TargetEnumerator_Shoot_closure_Invoke(__int64 a1,
   v8 = *a2;
   v7 = v4;
   if (v5 == 0) {
-    GameRoutine_60a310(0, a2, a3, a4);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3, a4);
   }
   return (*(__int64 (**)(__int64, int*, int*))(*(_QWORD*)v5 + 48LL))(v5, &v8,
                                                                      &v7);

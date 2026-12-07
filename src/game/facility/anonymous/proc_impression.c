@@ -20,7 +20,8 @@ extern __int64 GameData_21f4000;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern __int64* GameData_21311d8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 _QWORD* game_facility_anonymous_ProcImpression_ResetMotion(__int64 a1);
 unsigned __int64 game_facility_anonymous_ProcImpression_HideMob(__int64 a1);
 __int64 ProcImpression_14312d0(__int64 result);
@@ -29,7 +30,9 @@ game_facility_anonymous_ProcImpression_PrepareCamera_closure_Invoke(
     PSEUDO_X8 x8_);
 __int64 ProcImpression_1432340();
 void ProcImpression_1432370();
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void TheaterWatchArgs_13db060(PSEUDO_X8, __int64,
                                                          int);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
@@ -43,7 +46,9 @@ __int64 game_facility_ReleaseGroups();
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__n128 GameRoutine_658c00(_QWORD*);
+__n128
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD*);
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -65,8 +70,8 @@ extern __int64 GameData_21ec7b8;
 extern __int64 game_ProcFadeView_instance_;
 extern int GameData_2241730;
 void GameRoutine_1958ed0(__int64, __int64);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 (***game_facility_anonymous_ProcImpression_PlayMobMotion(__int64 a1))();
 __n128 game_facility_anonymous_ProcImpression_PrepareCamera(__n128 result);
 __int64 ProcImpression_1431480_alt1(__int64 a1,
@@ -113,7 +118,9 @@ void game_facility_anonymous_ProcImpression_PlayMobMotion_closure_Invoke(
 extern __int64 (*ProcImpression_14320f0_ptr[])();
 extern __int64 (*ProcImpression_1432930_ptr[])();
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcImpression_DeletingDestructor_1432200(__int64 a1);
 void ProcImpression_DeletingDestructor_1432640(_QWORD* a1);
 void ProcImpression_14327f0(__int64 a1);
@@ -166,7 +173,7 @@ _QWORD* game_facility_anonymous_ProcImpression_ResetMotion(__int64 a1)
     v9 = v13_.v14;
     if (v13_.v14 == nullptr) {
     LABEL_21:
-      GameRoutine_60a310(v9);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v9);
     }
     (*(void (**)(_QWORD*, __int64))(*v13_.v14 + 48LL))(
         v13_.v14, *(_QWORD*)(v6 + 168) + v8);
@@ -466,7 +473,8 @@ __n128 game_facility_anonymous_ProcImpression_PrepareCamera(__n128 result)
       f.v8 = f.v7;
       f.v10 = f.v9;
       f.v9[0] = GameData_203c3d8;
-      GameRoutine_14514d0(f.v9, (_QWORD*)(v2 + 272));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+          f.v9, (_QWORD*)(v2 + 272));
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
       if (f.v10 == f.v9) {
@@ -965,7 +973,8 @@ LABEL_12:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00((_QWORD*)(a1 + 88));
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (_QWORD*)(a1 + 88));
 }
 
 void ProcImpression_DeletingDestructor_1432200(__int64 a1)
@@ -1124,7 +1133,8 @@ LABEL_12:
     *((_WORD*)a1 - 36) &= ~0x100u;
   }
   game_ProcInst_Unregister(v2);
-  return GameRoutine_658c00(a1 - 15);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 15);
 }
 
 void ProcImpression_DeletingDestructor_1432640(_QWORD* a1)
@@ -1271,7 +1281,8 @@ LABEL_12:
     *((_WORD*)a1 - 36) &= ~0x100u;
   }
   game_ProcInst_Unregister(v2);
-  return GameRoutine_658c00(a1 - 15);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 15);
 }
 
 void ProcImpression_1432a40(_QWORD* a1)

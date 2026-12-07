@@ -5,8 +5,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64* GameHr_10aa000(__int64* result, _QWORD*);
-__int64* GameRoutine_1152360(_QWORD*, unsigned __int8*);
-__int64* GameRoutine_1152500(_QWORD*, unsigned __int8*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, unsigned __int8*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj17EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, unsigned __int8*);
 __int64 EveryFrameProc_10aa5e0(__int64, __int64, float);
 __int64 GameHr_112ea40(__int64, _BYTE*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -252,8 +256,10 @@ __int64 game_evt_demo_1156900(__int64 a1)
         v23 = (v22 & 8) != 0 ? 2 : 3;
         if ((v23 & v22) == 0) {
           if (*GameData_212fc38[0] != 0) {
-            v28 = GameRoutine_1152360((_QWORD*)(*GameData_212fc38[0] + 560),
-                                      (unsigned __int8*)&v87_.v87);
+            v28 =
+                _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+                    (_QWORD*)(*GameData_212fc38[0] + 560),
+                    (unsigned __int8*)&v87_.v87);
             if (v28 != nullptr) {
               v29 = v28[5];
               if (v29 != 0) {
@@ -290,8 +296,10 @@ __int64 game_evt_demo_1156900(__int64 a1)
       if (*GameData_212fc38[0] == 0) {
         goto LABEL_117;
       }
-      v24 = GameRoutine_1152360((_QWORD*)(*GameData_212fc38[0] + 560),
-                                (unsigned __int8*)&v87_.v87);
+      v24 =
+          _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+              (_QWORD*)(*GameData_212fc38[0] + 560),
+              (unsigned __int8*)&v87_.v87);
       if (v24 == nullptr) {
         goto LABEL_117;
       }
@@ -305,8 +313,9 @@ __int64 game_evt_demo_1156900(__int64 a1)
       if (*v21 == 0) {
         goto LABEL_117;
       }
-      v26 = GameRoutine_1152360((_QWORD*)(*v21 + 560),
-                                (unsigned __int8*)&v87_.v87);
+      v26 =
+          _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+              (_QWORD*)(*v21 + 560), (unsigned __int8*)&v87_.v87);
       if (v26 == nullptr) {
         goto LABEL_117;
       }
@@ -566,8 +575,10 @@ __int64* game_evt_demo_115b9e0(__int64 a1)
         v12 = 0x0.0p+0f;
       }
     LABEL_24:
-      result = GameRoutine_1152500((_QWORD*)(*GameData_212fc38[0] + 608),
-                                   (unsigned __int8*)v17_.v17);
+      result =
+          _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj17EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+              (_QWORD*)(*GameData_212fc38[0] + 608),
+              (unsigned __int8*)v17_.v17);
       if (result != nullptr) {
         v14 = result[5];
         if (v14 == 0) {

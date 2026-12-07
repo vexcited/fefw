@@ -14,7 +14,9 @@ extern __int64 GameData_226dcb0;
 __int64
 game_facility_anonymous_DivinationVisitorMenuItem_ACall_closure_Invoke();
 _QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 extern __int64 (*GameData_211b298[])();
 extern __int64 (*GameData_211b318[])();
 extern __int64 (*game_sound_PlayDecideLightSe_ptr[6])();
@@ -100,7 +102,8 @@ LABEL_18:
   v12_.v12[1] = game_sound_PlayDecideLightSe_ptr[0];
   v14_.v14[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   v14_.v14[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(v14_.v14, (_QWORD*)(v3 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v14_.v14, (_QWORD*)(v3 + 1152));
   if (v14_.v15 == v14_.v14) {
     v8 = 32;
   }

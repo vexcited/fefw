@@ -17,8 +17,10 @@ extern __int64 GameData_22416c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_hub_ProgressEventView_instance_;
 extern __int64* GameData_212d728[2];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_888610(_QWORD);
 _QWORD* game_gmap_ProcGmapShow_DisposAfterShow_alt1(_QWORD* result) __asm__(
     "game_gmap_ProcGmapShow_DisposAfterShow");
@@ -30,8 +32,8 @@ __int64 game_gmap_1347b30(__int64, __int64, __int64);
 unsigned int* game_gmap_SpotMgr_FindSpot_alt1(unsigned int* result) __asm__(
     "game_gmap_SpotMgr_FindSpot");
 void TroopMgr_13485a0_alt1(__int64) __asm__("TroopMgr_13485a0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_gmap_ProcGmapShow_DisposAfterShow(__int64 a1);
@@ -221,7 +223,7 @@ __int64 game_gmap_ProcGmapShow_DisposAfterShow_closure_Invoke(__int64 result,
       }
       if (v13 != 0) {
         if (v13 >> 61 != 0) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v14 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v13, 16, 0);

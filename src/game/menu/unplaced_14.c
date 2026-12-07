@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_8ea9a0(__int64, unsigned __int64*);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
@@ -59,8 +61,9 @@ __int64* game_menu_1630850(__int64* result)
         result = SpineModel_64dde0((__int64*)(v2 + 8), v8, v9);
       }
       else if ((v3 & 1) != 0) {
-        result = GameRoutine_64df20((_QWORD*)(v2 + 8), *(_QWORD*)(v1 + 24),
-                                    *(_QWORD*)(v1 + 16));
+        result =
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                (_QWORD*)(v2 + 8), *(_QWORD*)(v1 + 24), *(_QWORD*)(v1 + 16));
       }
       else {
         v4 = *(_QWORD*)(v1 + 8);

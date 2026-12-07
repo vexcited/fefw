@@ -17,7 +17,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_game_setting;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874500(_QWORD);
 __int64 TalkMenu_Unknown57(__int64 a1, __int64* a2);
 __int64 TalkMenu_Unknown58(__int64 a1, __int64* a2);
@@ -30,7 +31,8 @@ __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 extern __int64 (*GameData_20aa910[])();
 extern __int64 GameData_20aa8e8;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 TalkMenu_Unknown11(__int64 a1, int a2, char a3);
 __int64 TalkMenu_Unknown12(__int64 a1, int a2, char a3);
 _QWORD* game_facility_anonymous_TalkMenu_CheckFirstSelect(_QWORD* result);
@@ -44,8 +46,8 @@ __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 TalkMenu_Unknown57(__int64 a1, __int64* a2)
 {
@@ -90,7 +92,7 @@ __int64 TalkMenu_Unknown57(__int64 a1, __int64* a2)
     }
     if (v14 != 0) {
       if (v14 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v15 = result;
       v16 = fw_memory_HeapManager_Allocate(
@@ -167,7 +169,7 @@ __int64 TalkMenu_Unknown58(__int64 a1, __int64* a2)
     }
     if (v14 != 0) {
       if (v14 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v15 = result;
       v16 = fw_memory_HeapManager_Allocate(

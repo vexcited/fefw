@@ -20,8 +20,10 @@ extern __int64 GameData_21a60d8;
 extern __int64 GameData_21c9ac0;
 extern __int64 GameData_21c9ac8;
 extern __int64 GameData_21caab0;
-__int64 GameRoutine_1014c50(_QWORD);
-__attribute__((swiftcall)) void GameRoutine_15733c0(PSEUDO_X8, _QWORD, _QWORD);
+__int64 _ZN6cspine10SpineModel13AsyncArgumentD2Ev(_QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10StatusItemEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16dd8b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_18515e0(_QWORD);
@@ -38,17 +40,18 @@ __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
-__int64 GameRoutine_540(_QWORD, _QWORD, _QWORD);
+__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
-__int64 GameRoutine_716d80(_QWORD, _QWORD);
-__int64 GameRoutine_7a7dc0(const char*, ...);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
+__int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
+__int64 _ZN4game4util6FormatEPKcz(const char*, ...);
 __int64 game_8224a0(_QWORD);
 __int64 GameHr_8c9820(_QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void
-GameRoutine_15733c0_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_15733c0");
+GameRoutine_15733c0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10StatusItemEEENSt"
+    "3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 GameRoutine_188df50_alt1(__int64*, unsigned int*, char,
                                  char) __asm__("StatusItem_188df50");
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -253,7 +256,7 @@ __int64 GameHr_17fd3a0(__int64 result, __int64 a2, __int64 a3)
     a2 = v27;
     a3 = v26;
     if (v28 != 0) {
-      *v4 = GameRoutine_540(0, "ModelModule", 11);
+      *v4 = _ZN3wld5Crc32EjPKcm(0, "ModelModule", 11);
       __cxa_guard_release_plt(GameData_212df10);
       result = v29;
       a2 = v27;
@@ -342,7 +345,8 @@ __int64 GameHr_181e5c0()
   if (GameData_21caab0 == 0) {
     return 0;
   }
-  result = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v0);
+  result = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+      *(_QWORD*)(GameData_21caab0 + 48), v0);
   if (result != 0) {
     return *(unsigned __int8*)(result + 32);
   }
@@ -358,7 +362,8 @@ __int64 GameHr_181e7e0()
   if (GameData_21caab0 == 0) {
     return 0;
   }
-  result = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v0);
+  result = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+      *(_QWORD*)(GameData_21caab0 + 48), v0);
   if (result != 0) {
     return *(unsigned __int8*)(result + 32);
   }
@@ -374,7 +379,8 @@ __int64 GameHr_181fe70()
   if (GameData_21caab0 == 0) {
     return 0;
   }
-  result = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v0);
+  result = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+      *(_QWORD*)(GameData_21caab0 + 48), v0);
   if (result != 0) {
     return *(unsigned __int8*)(result + 32);
   }
@@ -390,7 +396,8 @@ __int64 GameHr_1820090()
   if (GameData_21caab0 == 0) {
     return 0;
   }
-  result = GameRoutine_65c580(*(_QWORD*)(GameData_21caab0 + 48), v0);
+  result = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+      *(_QWORD*)(GameData_21caab0 + 48), v0);
   if (result != 0) {
     return *(unsigned __int8*)(result + 32);
   }
@@ -413,7 +420,7 @@ __int64 GameHr_18206c0(__int64 a1, int* a2)
     v4 = v3;
   }
   v5 = game_8224a0(5);
-  return GameRoutine_716d80(v5, v4);
+  return _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(v5, v4);
 }
 
 void GameHr_1839f80(__int64 a1, _DWORD* a2, int a3)

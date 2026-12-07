@@ -4,7 +4,9 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
-__attribute__((swiftcall)) void GameRoutine_159e180(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(__int64);
 __int64 ControlCreator_13633c0(__int64);
 __int64 GameHr_156d490(_QWORD);
@@ -108,7 +110,8 @@ __int64 PageTab_16e6880(__int64 a1, int a2, unsigned int a3, unsigned int a4)
   *(_BYTE*)(a1 + 112) = GameHr_156d490(v9);
   v27[0] = "L_ArrowL";
   v27[1] = 8;
-  GameRoutine_159e180((void*)&v28_.v28, v9, v27);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)&v28_.v28, v9, v27);
   if (v28_.v29 != 0) {
     v16 = std___1___shared_weak_count_lock(v28_.v29);
     v17 = v28_.v28;
@@ -135,7 +138,8 @@ __int64 PageTab_16e6880(__int64 a1, int a2, unsigned int a3, unsigned int a4)
   }
   v27[0] = "L_ArrowR";
   v27[1] = 8;
-  GameRoutine_159e180((void*)&v28_.v28, v9, v27);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)&v28_.v28, v9, v27);
   if (v28_.v29 != 0) {
     v20 = std___1___shared_weak_count_lock(v28_.v29);
     v21 = v28_.v28;

@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BuildThread_Unknown2(_QWORD);
-__int64 GameRoutine_6266f0(_QWORD);
-__int64 GameRoutine_626830(_QWORD);
-__int64 GameRoutine_626970(_QWORD);
-__int64 GameRoutine_626ab0(_QWORD);
+__int64 _Z20GamePoolOwner_6266f0m(_QWORD);
+__int64 _Z20GamePoolOwner_626830m(_QWORD);
+__int64 _Z20GamePoolOwner_626970m(_QWORD);
+__int64 _Z20GamePoolOwner_626ab0m(_QWORD);
 __int64 Registration_6260e0(__int64 result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
@@ -24,10 +24,10 @@ __int64 GamePoolOwners_626600(_QWORD* a1)
   *a1 = GameData_1f8e518;
   Registration_6260e0((__int64)a1);
   GameData_21a60b8 = 0;
-  GameRoutine_6266f0(a1 + 642);
-  GameRoutine_626830(a1 + 633);
-  GameRoutine_626970(a1 + 624);
-  GameRoutine_626ab0(a1 + 615);
+  _Z20GamePoolOwner_6266f0m(a1 + 642);
+  _Z20GamePoolOwner_626830m(a1 + 633);
+  _Z20GamePoolOwner_626970m(a1 + 624);
+  _Z20GamePoolOwner_626ab0m(a1 + 615);
   nn_os_FinalizeMutex(a1 + 611);
   nn_os_FinalizeMutex(a1 + 607);
   nn_os_FinalizeMutex(a1 + 603);

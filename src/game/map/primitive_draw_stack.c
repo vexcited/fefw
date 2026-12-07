@@ -36,8 +36,10 @@ extern __int64* GameData_212f878;
 extern int GameData_21cd118;
 extern int GameData_221fde0;
 extern int GameData_22230f4;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_f52800(void);
 void __attribute__((noreturn)) GameRoutine_f52820(void);
 void PrimitiveDrawStack_Destructor(_QWORD* a1);
@@ -82,8 +84,8 @@ __int64 memmove(_QWORD, _QWORD, _QWORD);
 _QWORD* PrimitiveDrawStack_f533a0_alt1(
     _QWORD* result, _QWORD*, unsigned __int64, __int64,
     signed __int64) __asm__("PrimitiveDrawStack_f533a0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
                                  __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -93,8 +95,8 @@ __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_f52800_alt1() __asm__("GameRoutine_f52800");
 void __attribute__((noreturn))
@@ -474,7 +476,7 @@ __int64* PrimitiveDrawStack_f51fa0(__int64* result, __int64 a2, __int64 a3)
           v24[0] = 1;
           if (v22 == 0) {
           LABEL_19:
-            GameRoutine_60a310(v22, a2, a3);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v22, a2, a3);
           }
           (*(void (**)(__int64, __int64, char*))(*(_QWORD*)v22 + 48LL))(
               v22, v21 + v20, v24);

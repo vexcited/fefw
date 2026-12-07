@@ -68,9 +68,11 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1585490(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1843470(_QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
 __int64 GameHr_92b980(_QWORD, _QWORD, long double);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_932360(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -107,7 +109,9 @@ GameRoutine_1843470_alt1(__int64,
                          unsigned __int8) __asm__("GameRoutine_1843470");
 __int64 GameRoutine_92b980_alt1(__int64,
                                 unsigned __int8) __asm__("GameHr_92b980");
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 GameRoutine_932360_alt1(unsigned __int8*,
                                 __int64*) __asm__("GameHr_932360");
 __int64 Manager_136a920_alt1(__int64, __int64, int, unsigned int,
@@ -131,7 +135,10 @@ extern char GameData_1a9f09e;
 unsigned __int8* Unit_931120_alt1(unsigned __int8*) __asm__("Unit_931120");
 void GameHr_1585490(__int64*, unsigned __int16*, char);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(

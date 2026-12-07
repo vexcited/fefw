@@ -28,7 +28,9 @@ __int64 EquipMenuItem_UnitItem_15cc1a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 EquipMenuItem_UnitItem_15cc380(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 EquipMenuItem_UnitItem_15cc5d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_15969c0(__int64*, const char*);
-__int64 GameRoutine_15b59e0(_QWORD);
+__int64
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        _QWORD);
 __int64 GameHr_15de9d0(_QWORD, _QWORD);
 __int64 GameHr_15dea90(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_16eb960(_QWORD, _QWORD);
@@ -383,7 +385,8 @@ __int64 game_menu_anonymous_15cb140(__int64 a1)
           v117_.v118 = v117_.v117;
           v117_.v117[0] = GameData_2131908[0] + 16;
           v117_.v117[1] = &v119;
-          GameRoutine_15b59e0(v117_.v117);
+          _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+              v117_.v117);
           if (v117_.v118 == v117_.v117) {
             v54 = 32;
           }

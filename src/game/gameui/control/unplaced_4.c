@@ -4,8 +4,9 @@
 
 _QWORD* MenuItemMorphName_18bb1d0(__int64);
 _QWORD* MenuItemMorphSkill_18bb8b0(_QWORD*);
-__attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void Layout_1363f00(PSEUDO_X8, __int64, __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
@@ -107,7 +108,8 @@ __int64 game_gameui_control_1897520(__int64 a1)
   GameHr_157e0f0((__int64)v2, "MID_BtlMenu_Gambit", "MID_Sys_Remaining");
   v29_.v29 = "L_MenuItem_Name";
   v29_.v30 = 15;
-  GameRoutine_15d4100((void*)(&v27_.v27), (__int64*)(a1 + 88), &v29_.v29);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v27_.v27), (__int64*)(a1 + 88), &v29_.v29);
   v3 = (__int64*)fw_memory_g_heap_manager_ptr;
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       40, 16, 0);
@@ -134,7 +136,8 @@ __int64 game_gameui_control_1897520(__int64 a1)
   }
   v27_.v27 = "L_MenuItem_Gambit";
   v27_.v28 = 17;
-  GameRoutine_15d4100((void*)(&v29_.v29), (__int64*)(a1 + 88), &v27_.v27);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v29_.v29), (__int64*)(a1 + 88), &v27_.v27);
   v8 = fw_memory_HeapManager_Allocate(*v3, 40, 16, 0);
   v9 = v29_.v29;
   v10 = v29_.v30;
@@ -898,7 +901,8 @@ __int64 game_gameui_control_18bbf20(__int64 a1)
 LABEL_43:
   v61_.v61 = "L_MenuItem_Name";
   v61_.v62 = 15;
-  GameRoutine_15d4100((void*)(&v63_.v63), (__int64*)(a1 + 88), &v61_.v61);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v63_.v63), (__int64*)(a1 + 88), &v61_.v61);
   v20 = (__int64*)fw_memory_g_heap_manager_ptr;
   v21 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        56, 16, 0);
@@ -977,7 +981,8 @@ LABEL_43:
   }
   v63_.v63 = "L_MenuItem_Attack00";
   v63_.v64 = 19;
-  GameRoutine_15d4100((void*)(&v61_.v61), (__int64*)(a1 + 88), &v63_.v63);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v61_.v61), (__int64*)(a1 + 88), &v63_.v63);
   v35 = fw_memory_HeapManager_Allocate(*v20, 40, 16, 0);
   v36 = v61_.v62;
   v37 = v35;
@@ -1002,7 +1007,8 @@ LABEL_43:
   }
   v63_.v63 = "L_MenuItem_Attack01";
   v63_.v64 = 19;
-  GameRoutine_15d4100((void*)(&v61_.v61), (__int64*)(a1 + 88), &v63_.v63);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v61_.v61), (__int64*)(a1 + 88), &v63_.v63);
   v39 = fw_memory_HeapManager_Allocate(*v20, 40, 16, 0);
   v40 = v61_.v62;
   v41 = v39;
@@ -1027,7 +1033,8 @@ LABEL_43:
   }
   v61_.v61 = "L_MenuItem_Morph";
   v61_.v62 = 16;
-  GameRoutine_15d4100((void*)(&v63_.v63), (__int64*)(a1 + 88), &v61_.v61);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v63_.v63), (__int64*)(a1 + 88), &v61_.v61);
   v43 = fw_memory_HeapManager_Allocate(*v20, 56, 16, 0);
   v44 = v63_.v63;
   v45 = v63_.v64;

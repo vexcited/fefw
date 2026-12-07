@@ -22,7 +22,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __attribute__((swiftcall)) void
 game_facility_SceneCameraCharaViewerController_CommitBlend_lambda0_Invoke(
     PSEUDO_X8 x8_, __int64 a1);
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_facility_148da00(PSEUDO_X8, char* result,
                                                       char*, char*, char*);
 __attribute__((swiftcall)) void
@@ -778,7 +780,8 @@ LABEL_163:
     fr.v129_.v132 = (char**)&fr.v129_.v129;
     fr.v129_.v129 = GameData_2043458;
     fr.v129_.v130 = (char*)a1;
-    GameRoutine_14514d0(&fr.v129_.v129, (_QWORD*)(a2 + 272));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+        &fr.v129_.v129, (_QWORD*)(a2 + 272));
     if (fr.v129_.v132 == (char**)&fr.v129_.v129) {
       v120 = 32;
     LABEL_171:

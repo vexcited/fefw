@@ -33,8 +33,10 @@ void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60abc0(_QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_65a940(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
+__int64 _ZN4game8ProcInst10UnregisterEv(_QWORD);
 __int64 GameHr_667c80(_QWORD);
 __int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 GameHr_876a40(_QWORD, _QWORD);
@@ -44,7 +46,9 @@ __int64 GameRoutine_e273d0(_QWORD);
 __int64 GameRoutine_e28380(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_e291a0(_QWORD, _QWORD);
 __int64 GameHr_e29460(_QWORD, _QWORD);
-__int64 GameRoutine_e299e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
+        _QWORD, _QWORD);
 __int64 ProcCmdBtlSeq_e665e0(__int64 result);
 __int64 GameRoutine_e7da80(double);
 __int64 GameRoutine_ff7720(_QWORD, _QWORD);
@@ -62,8 +66,11 @@ __int64* GameRoutine_e29460_alt1(__int64* result,
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
 __int64 GameHr_e291a0(__int64*, __int64);
 __int64 GameRoutine_108cfd0_alt1(int) __asm__("game_108cfd0");
-__int64 GameRoutine_e299e0_alt1(__int64,
-                                unsigned __int8*) __asm__("GameRoutine_e299e0");
+__int64 GameRoutine_e299e0_alt1(__int64, unsigned __int8*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
+    "traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_19__map_"
+    "value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_"
+    "EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_d71160(__int64*, __int64, __int64, int);
@@ -1163,8 +1170,9 @@ LABEL_18:
   if ((*(_WORD*)(a1 + 136) & 0x100) != 0) {
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
-  GameRoutine_65a940(a1);
-  return GameRoutine_658c00(a1 + 88);
+  _ZN4game8ProcInst10UnregisterEv(a1);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 void GameHr_e7aab0(__int64 a1, char a2)

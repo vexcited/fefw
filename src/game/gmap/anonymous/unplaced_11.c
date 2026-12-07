@@ -6,7 +6,8 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20b3448[])();
 extern __int64* GameData_212e008[9];
 extern __int64 GameData_20b33d8;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 bool game_gmap_anonymous_1728dd0(__int64 a1);
 __int64 game_gmap_anonymous_1728e00(__int64 a1, __int64 a2);
 
@@ -54,7 +55,7 @@ __int64 game_gmap_anonymous_1728e00(__int64 a1, __int64 a2)
       }
       v15 = v9;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
                                                                   &v15) &

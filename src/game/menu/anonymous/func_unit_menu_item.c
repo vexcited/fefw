@@ -22,7 +22,7 @@ __int64 FuncUnitMenuItem_Unknown3(__int64 a1);
 __int64 FuncUnitMenuItem_Unknown25(_DWORD* a1);
 unsigned __int64 FuncUnitMenuItem_Unknown70_alt1(
     __int64 a1, __int64 a2) __asm__("FuncUnitMenuItem_Unknown70");
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 game_sound_PlayCursorLeftSe(void);
 __int64 game_sound_PlayCursorRightSe(void);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -32,7 +32,9 @@ struct PseudoSret snd_play_ff2d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  double, float);
 __int64 FuncUnitMenuItem_e96b70(__int64 a1);
 __int64 FuncUnitMenuItem_e96c50(__int64 a1);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64
 game_sound_PlayCursorLeftSe_alt1() __asm__("game_sound_PlayCursorLeftSe");
 __int64

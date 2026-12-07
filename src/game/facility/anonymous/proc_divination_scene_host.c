@@ -8,7 +8,9 @@ __int64 GameRoutine_138a920(_QWORD, _QWORD);
 __int64 GameHr_14877f0(_QWORD, _QWORD);
 __int64 GameRoutine_1958ed0(__int64 result, __int64);
 __int64 GameRoutine_19688e0(_QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_facility_ReleaseGroups(void);
@@ -150,7 +152,9 @@ void GameRoutine_1967f30_alt1(__int64) __asm__("GameRoutine_1967f30");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcDivinationSceneHost_19677c0(__int64 a1);
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 SceneCharacter_1401ce0(__int64, _QWORD*);
 __int64 game_facility_14107c0(__int64, __int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -188,7 +192,9 @@ extern char GameData_1aefb8d_alt1[] __asm__("GameData_1aefb8d");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void FacilitySceneBase_1958ed0(__int64, __int64);
 void GameHr_19513c0(unsigned __int8*);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void ProcDivinationSceneHost_1967f30(__int64);
 void SceneCharacter_1401b10_alt1(__int64, _QWORD*,
@@ -247,7 +253,8 @@ void game_facility_anonymous_ProcDivinationSceneHost_PrepareScene()
       v6_.v7 = v6_.v6;
       v8_.v9 = v8_.v8;
       v8_.v8[0] = GameData_211a1f8;
-      GameRoutine_14514d0(v8_.v8, (_QWORD*)(v1 + 272));
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+          v8_.v8, (_QWORD*)(v1 + 272));
       if (v8_.v9 == v8_.v8) {
         v4 = 32;
       }

@@ -8,7 +8,9 @@ __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
         _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -639,7 +641,8 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                       v70 = f_.v123 & 1;
                     }
                     else if (v70 != 0) {
-                      GameRoutine_64df20(&f_.v116, f_.v125, f_.v124);
+                      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                          &f_.v116, f_.v125, f_.v124);
                       v70 = 1;
                     }
                     else {
@@ -666,7 +669,8 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                       SpineModel_64dde0(&f_.v116, v73, v76);
                     }
                     else if ((f_.v126 & 1) != 0) {
-                      GameRoutine_64df20(&f_.v116, f_.v128, f_.v127);
+                      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                          &f_.v116, f_.v128, f_.v127);
                     }
                     else {
                       f_.v116 = f_.v126;
@@ -701,7 +705,8 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                   }
                   else if ((f_.v126 & 1) != 0) {
                     v30 =
-                        GameRoutine_64df20(&f_.v116, f_.v128, f_.v127);
+                        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                            &f_.v116, f_.v128, f_.v127);
                     v75 = 1.0f;
                     if (v70 == 0) {
                       goto LABEL_222;
@@ -870,7 +875,9 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
                     result = SpineModel_64dde0(result, v100, v101);
                   }
                   else if ((f_.v116 & 1) != 0) {
-                    result = GameRoutine_64df20(result, f_.v118, f_.v117);
+                    result =
+                        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                            result, f_.v118, f_.v117);
                   }
                   else {
                     v99 = f_.v117;

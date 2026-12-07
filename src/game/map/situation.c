@@ -78,8 +78,9 @@ extern __int64* GameData_212dea8;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_1f96158[3];
 extern int GameData_21d87f8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 Situation_763930(unsigned int a1, float a2);
 bool Situation_763a00(__int64 a1);
 __int64 Situation_764060(__int64 a1, __int64 a2);
@@ -122,8 +123,8 @@ extern __int64 GameData_21d1fe8;
 extern __int64 GameData_21d1ff0;
 extern __int64 game_ProcFadeView_instance_;
 extern int GameData_21d9728;
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 Situation_763a80(__int64 a1, __int64 a2);
 __int64 Situation_763c20(__int64 a1, __int64 a2);
 float Situation_764490();
@@ -140,8 +141,8 @@ __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
 char* GameHr_7626c0(unsigned __int8*);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt2() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt2() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 char* Situation_763df0(__int64 a1);
@@ -2144,7 +2145,7 @@ __int64 Situation_7671b0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
       }
     }
   }
-  GameRoutine_60a310(v5, a2, a3, a4);
+  _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v5, a2, a3, a4);
 }
 
 __int64 game_map_Situation_GetWinRuleName_lambda0_Invoke(__int64 a1,

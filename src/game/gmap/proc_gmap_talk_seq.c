@@ -32,7 +32,9 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString32(__int64 result);
 __int64 game_ProcInst_Register(__int64);
 __int64 game_ProcInst_Unregister(__int64 result);
-__n128 GameRoutine_658c00(_QWORD*);
+__n128
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 bool SpotMgr_1333de0(__int64);
 extern _UNKNOWN GameData_216de68;
@@ -64,7 +66,9 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
                                           __int64*) __asm__("GameHr_1130770");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcGmapTalkSeq_Destructor(__int64 a1);

@@ -95,8 +95,9 @@ void llvm_libcxx_21_libcxx_include___functional_106a7f0(float, float, float);
 void game_character_10cd6a0(_QWORD*, char*, float, float);
 void GameHr_110bd40(__int64);
 void GameHr_e56ec0(__int64, _QWORD*, __int64, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_e58e80();
 void __attribute__((noreturn)) GameRoutine_e58ea0();
 void __cxa_guard_release(__int64);
@@ -500,7 +501,7 @@ void game_combat_e566a0(__int64 a1, __int64 a2, int a3)
     }
     if (v59 >> 60 != 0) {
     LABEL_108:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v60 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          16 * v59, 16, 0);
@@ -1466,7 +1467,7 @@ float game_combat_106aaf0(__int64 a1, float result)
     }
     v11 = *(_QWORD*)(a1 + 112);
     if (v11 == 0) {
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s0", "=w")),
           v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(float, "s0", "=w")),
           v37 = COERCE_AS(__typeof__(v37), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -1694,7 +1695,7 @@ __int64 game_combat_106c820(_QWORD* a1, __int64 a2)
                 v27, &v28);
           }
         LABEL_58:
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
       }
     }
@@ -1828,7 +1829,7 @@ __int64 game_combat_106ca40(_QWORD* a1, __int64 a2)
                 *(_QWORD*)v27 + 48LL))(v27, &v29, &v28);
           }
         LABEL_58:
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
       }
     }
@@ -1894,7 +1895,7 @@ __int64 game_combat_106cca0(_QWORD* a1, __int64 a2)
                 v15, &v16);
           }
         LABEL_30:
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
       }
     }

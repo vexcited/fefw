@@ -2,12 +2,20 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1397b10(_QWORD);
-__int64 GameRoutine_13987f0(_QWORD);
-__int64 GameRoutine_13995b0(_QWORD);
-__int64 GameRoutine_13b0580(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13b35a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13b65c0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game9SingletonINS_23FacilitySceneCameraFileELb0EE10InitializeEv(_QWORD);
+__int64
+    _ZN4game9SingletonINS_29FacilitySceneCameraMotionFileELb0EE10InitializeEv(
+        _QWORD);
+__int64 _ZN4game9SingletonINS_27FacilitySceneCameraWorkFileELb0EE10InitializeEv(
+    _QWORD);
+__int64 _ZN4game8DataFileINS_23FacilitySceneCameraDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8DataFileINS_29FacilitySceneCameraMotionDataES1_E4LoadEPKcS4_b(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE4LoadEPKcS5_b(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern _DWORD* GameData_2131100;
@@ -30,12 +38,13 @@ __int64 CameraGroup_Unknown4_alt1() __asm__("CameraGroup_Unknown4");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-bool GameRoutine_13b0580_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13b0580");
-bool GameRoutine_13b35a0_alt1(_QWORD*, const char*, __int64,
-                              int) __asm__("GameRoutine_13b35a0");
-bool GameRoutine_13b65c0_alt1(_QWORD*, const char*, __int64,
-                              char) __asm__("GameRoutine_13b65c0");
+bool GameRoutine_13b0580_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_23FacilitySceneCameraDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13b35a0_alt1(_QWORD*, const char*, __int64, int) __asm__(
+    "_ZN4game8DataFileINS_29FacilitySceneCameraMotionDataES1_E4LoadEPKcS4_b");
+bool GameRoutine_13b65c0_alt1(_QWORD*, const char*, __int64, char) __asm__(
+    "_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_"
+    "27FacilitySceneCameraWorkDataEE4LoadEPKcS5_b");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CameraGroup_Unknown4();
@@ -118,7 +127,7 @@ void CameraGroup_Unknown4()
   *v3 = (__int64)v2;
   *v2 = v5 + 2;
   v2[1] = v5 + 8;
-  GameRoutine_1397b10(v2);
+  _ZN4game9SingletonINS_23FacilitySceneCameraFileELb0EE10InitializeEv(v2);
   if (*v3 != 0) {
     v6 = *v3 + 8;
   }
@@ -172,7 +181,7 @@ void CameraGroup_Unknown4()
   *v9 = (__int64)v8;
   *v8 = v11 + 2;
   v8[1] = v11 + 8;
-  GameRoutine_13987f0(v8);
+  _ZN4game9SingletonINS_29FacilitySceneCameraMotionFileELb0EE10InitializeEv(v8);
   if (*v9 != 0) {
     v12 = *v9 + 8;
   }
@@ -229,7 +238,7 @@ void CameraGroup_Unknown4()
   *v16 = (__int64)v15;
   *v15 = v18 + 2;
   v15[1] = v18 + 8;
-  GameRoutine_13995b0(v15);
+  _ZN4game9SingletonINS_27FacilitySceneCameraWorkFileELb0EE10InitializeEv(v15);
   if (*v16 != 0) {
     v19 = *v16 + 8;
   }

@@ -12,7 +12,8 @@ extern _UNKNOWN* GameData_1f50948;
 extern _UNKNOWN GameData_2216780;
 __int64 GameHr_e5fde0();
 extern __int64 GameData_22197e0;
-__int64 GameRoutine_e6c570();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj24EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 game_cmdbtl_anonymous_e68144()
 {
   return GameHr_2b0((__int64)GameHr_e5fde0, (__int64)&GameData_2216780,
@@ -21,8 +22,10 @@ __int64 game_cmdbtl_anonymous_e68144()
 
 __int64 game_cmdbtl_anonymous_e6d954()
 {
-  return GameHr_2b0((__int64)GameRoutine_e6c570, (__int64)&GameData_22197e0,
-                    (__int64)&GameData_1f50948);
+  return GameHr_2b0(
+      (__int64)
+          _ZNSt3__16vectorIPN4game11UnrecoveredILj24EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+      (__int64)&GameData_22197e0, (__int64)&GameData_1f50948);
 }
 
 __int64 game_cmdbtl_anonymous_ebf720(__int64 result)

@@ -6,9 +6,15 @@ struct PseudoSret {
   _QWORD words[3];
 };
 _QWORD* BasicMenuCursor_16ddbe0(_QWORD* result);
-_QWORD* GameRoutine_167f6d0(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_87dcb0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64, int, int, int,
                                                   const char**, const char**,
                                                   const char**, __int64);
@@ -100,7 +106,7 @@ void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
 void GameHr_1647b80(__int64, const char**);
 void GameHr_1957ca0(int, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_15f67f0(_QWORD* a1);
@@ -189,7 +195,8 @@ LABEL_18:
   f_.v12[1] = game_sound_PlayDecideLightSe_ptr[0];
   f_.v15[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   f_.v15[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(f_.v15, (_QWORD*)(v3 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v15, (_QWORD*)(v3 + 1152));
   if (f_.v16 == f_.v15) {
     v8 = 32;
   }
@@ -591,7 +598,8 @@ __int64 game_facility_1668700(__int64 a1)
           v40_.v40[1] = (const char*)game_sound_PlayDecideSe_ptr[0];
           v42_.v42[0] = (const char*)(GameData_212d2b8 + 2);
           v42_.v42[1] = (const char*)game_sound_PlayDecideSe_ptr[0];
-          GameRoutine_654050(v42_.v42, v26 + 144);
+          _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+              v42_.v42, v26 + 144);
           if (v42_.v45 == v42_.v42) {
             v33 = 32;
           }
@@ -745,7 +753,8 @@ LABEL_19:
   f_.v11[1] = game_sound_PlayDecideSe_ptr[0];
   f_.v14[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   f_.v14[1] = game_sound_PlayDecideSe_ptr[0];
-  GameRoutine_654050(f_.v14, (_QWORD*)(v3 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v14, (_QWORD*)(v3 + 1152));
   if (f_.v15 == f_.v14) {
     v7 = 32;
   }
@@ -804,7 +813,8 @@ __int64 game_facility_16bca00(__int64 a1)
   v15_.v16 = v15_.v15;
   v15_.v15[0] = GameData_208db18;
   v15_.v15[1] = GameData_21314a8;
-  GameRoutine_87dcb0(v15_.v15, v10_.v10);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+      v15_.v15, v10_.v10);
   if (v15_.v16 == v15_.v15) {
     v2 = 32;
   }
@@ -915,7 +925,8 @@ __int64 game_facility_16bd230(__int64 a1)
   v15_.v16 = v15_.v15;
   v15_.v15[0] = (__int64 (*)())GameData_208db18;
   v15_.v15[1] = GameData_2131540[0];
-  GameRoutine_87dcb0(v15_.v15, v10_.v10);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+      v15_.v15, v10_.v10);
   if (v15_.v16 == v15_.v15) {
     v2 = 32;
   }
@@ -1044,7 +1055,7 @@ __int64 game_facility_16c16b0(__int64 a1)
         v10 = v9;
       }
       if (v10 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v11 = fw_memory_g_heap_manager_ptr;
       v12 = (_QWORD*)fw_memory_HeapManager_Allocate(
@@ -1075,7 +1086,8 @@ __int64 game_facility_16c16b0(__int64 a1)
   memset(v19_.v19, 0, sizeof(v19_.v19));
   v24_.v24[0] = GameData_2090aa8;
   v24_.v25 = v24_.v24;
-  GameRoutine_87dcb0(v24_.v24, v19_.v19);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+      v24_.v24, v19_.v19);
   if (v24_.v25 == v24_.v24) {
     v14 = 32;
   }
@@ -1160,7 +1172,8 @@ __int64 game_facility_16d8990(__int64 a1, char** a2)
   v9_.v9[0] = GameData_209a608;
   v9_.v10 = v9_.v9;
   v11_.v11[0] = (const char*)GameData_209a608;
-  GameRoutine_654050(v11_.v11, (_QWORD*)(v4 + 1200));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v11_.v11, (_QWORD*)(v4 + 1200));
   if (v11_.v12 == v11_.v11) {
     v6 = 32;
     goto LABEL_7;
@@ -1230,7 +1243,8 @@ __int64 game_facility_18235f0(__int64 a1)
   v25_.v26 = v25_.v25;
   v25_.v25[0] = (__int64 (*)())(GameData_2131b80 + 2);
   v25_.v25[1] = GameData_2131548[0];
-  GameRoutine_87dcb0(v25_.v25, v20_.v20);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj6EEEEE4swapB8nn210108ERS7_(
+      v25_.v25, v20_.v20);
   if (v25_.v26 == v25_.v25) {
     v2 = 32;
   }
@@ -1390,7 +1404,8 @@ _QWORD* game_facility_1874140(_QWORD* a1)
     v14_.v14[0] = GameData_20f76c0;
     v14_.v14[1] = a1;
     v14_.v15 = v14_.v14;
-    GameRoutine_167f6d0(v14_.v14, v12_.v12);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj49EEEEE4swapB8nn210108ERS7_(
+        v14_.v14, v12_.v12);
     if (v14_.v15 == v14_.v14) {
       v7 = 32;
     }
@@ -1550,7 +1565,8 @@ LABEL_27:
   f_.v21[1] = game_sound_PlayDecideLightSe_ptr[0];
   f_.v26 = GameData_212d2b8 + 2;
   f_.v27 = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(&f_.v26, v5 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &f_.v26, v5 + 144);
   if (f_.v28 == &f_.v26) {
     v10 = 4;
   }
@@ -1673,7 +1689,8 @@ LABEL_18:
   f_.v12[1] = game_sound_PlayDecideLightSe_ptr[0];
   f_.v15[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   f_.v15[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(f_.v15, (_QWORD*)(v3 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v15, (_QWORD*)(v3 + 1152));
   if (f_.v16 == f_.v15) {
     v8 = 32;
   }

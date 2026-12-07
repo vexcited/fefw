@@ -18,7 +18,8 @@ extern __int64 (*game_map_MapTargetSelector_vtable[])();
 extern __int64 GameData_21c99b0;
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212d1f8[2];
-void __attribute__((noreturn)) GameRoutine_60a310(void);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 __int64
 game_map_MapDrawTargetSelectInfo_GetHash_lambda0_Invoke(__int64 result,
                                                         unsigned __int16* a2);
@@ -37,8 +38,8 @@ __int64 game_UnitItemList_Find_70f780_alt1(unsigned __int16*, __int64) __asm__(
 extern __int64 (*GameData_20043e8[])();
 extern __int64 (*GameData_2004468[])();
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
                                                            _DWORD* a2);
 
@@ -433,7 +434,7 @@ __int64 game_map_MapDrawTargetSelectInfo_EachTargetItem_lambda0_Invoke(
     if ((result & 1) != 0) {
       v8 = *(_QWORD*)(*(_QWORD*)(v7 + 16) + 32LL);
       if (v8 == 0) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       return (*(__int64 (**)(__int64, unsigned __int16*))(*(_QWORD*)v8 + 48LL))(
           v8, a2);

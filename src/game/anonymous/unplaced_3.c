@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_19bb9c0(__int64);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_16050d0(PSEUDO_X8, unsigned int);
 __attribute__((swiftcall)) void game_16051a0(PSEUDO_X8, unsigned int);
 __int64* GameHr_6380e0(__int64, __int64**);
@@ -1817,7 +1819,8 @@ LABEL_186:
     v111 = (unsigned __int64)v189_.v190;
     v110 = (__int64)v189_.v191;
   LABEL_215:
-    GameRoutine_64df20(&v192_.v192, v110, v111);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        &v192_.v192, v110, v111);
     goto LABEL_255;
   }
   if (((unsigned __int8)v219_.v219 & 1) != 0) {

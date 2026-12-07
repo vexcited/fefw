@@ -18,8 +18,10 @@ extern __int64 (*game_menu_MultiMenu_vtable)();
 extern __int64 GameData_21f3ff8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_UnitListSet_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64
 IndividualMenu_Unknown50_alt1(__int64 a1,
@@ -77,8 +79,8 @@ void game_facility_IndividualMenu_Run_lambda1_Invoke(__int64 a1, __int64 a2,
                                                      int* a3);
 __int64 game_facility_IndividualMenu_Run_lambda0_Invoke(__int64 a1, __int64 a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
 void IndividualMenu_Unknown50(__int64 a1, __int64* a2);
@@ -118,8 +120,8 @@ extern char** msg_MessageManager_empty_text__ptr;
 extern int GameData_226b86c;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void GameHr_a51e10(__int64, unsigned int, int, int);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     __int64 a1, int a2, __int64 a3, __int64 a4))();
 
@@ -703,7 +705,7 @@ __int64 IndividualMenu_Unknown35(__int64 a1)
     LABEL_26:
       v29 = **v16;
       if (v28 == nullptr) {
-        GameRoutine_60a310(0, v11);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v11);
       }
       ((void (*)(__int64 (***)(), __int64*))(*v28)[6])(v28, &v29);
     }

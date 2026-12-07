@@ -4,7 +4,8 @@
 
 __int64 game_facility_187c960(__int64 result, __int64, unsigned __int16*);
 __int64 GameHr_2b0(_QWORD);
-__int64 GameRoutine_6ed500();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -20,7 +21,8 @@ extern __int64 GameData_21ca348;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64* GameData_212c878[6];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 game_facility_BlacksmithMenuUtil_CanRefine(unsigned __int16* a1,
                                                    __int64 a2);
 unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result,
@@ -32,8 +34,8 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 extern _UNKNOWN* GameData_1f50948;
 
@@ -98,9 +100,10 @@ __int64 game_facility_BlacksmithMenuUtil_CanRefine(unsigned __int16* a1,
             GameData_21ca320 = 0;
             GameData_21ca328 = 0;
             GameData_21ca318 = 0;
-            GameRoutine_2b0_alt1((__int64)GameRoutine_6ed500,
-                                 (__int64)&GameData_21ca318,
-                                 (__int64)&GameData_1f50948);
+            GameRoutine_2b0_alt1(
+                (__int64)
+                    _ZNSt3__16vectorIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+                (__int64)&GameData_21ca318, (__int64)&GameData_1f50948);
             __cxa_guard_release_alt1((__int64)&GameData_21ca350);
           }
           v14 = *(_QWORD*)(*(_QWORD*)v6 + 528LL);
@@ -193,9 +196,10 @@ unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result,
         GameData_21ca320 = 0;
         GameData_21ca328 = 0;
         GameData_21ca318 = 0;
-        GameRoutine_2b0_alt1((__int64)GameRoutine_6ed500,
-                             (__int64)&GameData_21ca318,
-                             (__int64)&GameData_1f50948);
+        GameRoutine_2b0_alt1(
+            (__int64)
+                _ZNSt3__16vectorIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+            (__int64)&GameData_21ca318, (__int64)&GameData_1f50948);
         __cxa_guard_release_alt1((__int64)&GameData_21ca350);
       }
       v13 = *(_QWORD*)(*(_QWORD*)v4 + 528LL);

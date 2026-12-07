@@ -12,7 +12,9 @@ extern __int64 game_ProcGameSkipView_instance_;
 __int64 game_facility_BanquetSceneDiff_StartCameraWork_lambda0_Invoke();
 _QWORD* DiningSceneDiff_1413d00(float*, unsigned __int8*, __int64, __int64**,
                                 __int64*);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
@@ -238,7 +240,8 @@ __n128 game_facility_BanquetSceneDiff_Initialize(unsigned __int64 a1,
                              PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
     else if (((unsigned __int8)v42_.v42 & 1) != 0) {
-      GameRoutine_64df20(v9, (__int64)v42_.v44, v42_.v43),
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v9, (__int64)v42_.v44, v42_.v43),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
@@ -276,8 +279,8 @@ __n128 game_facility_BanquetSceneDiff_Initialize(unsigned __int64 a1,
     goto LABEL_34;
   }
   if ((v46_.v46 & 1) != 0) {
-    GameRoutine_64df20(v13, (__int64)v46_.v47,
-                       *((unsigned __int64*)&v46_.v46 + 1)),
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v13, (__int64)v46_.v47, *((unsigned __int64*)&v46_.v46 + 1)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     if (*(_QWORD*)(a1 + 80) == 0) {

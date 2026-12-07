@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_fc9320();
-__int64 GameRoutine_fc9ec0();
+__int64 _Z15GameStub_fc9ec0v();
 __int64 GameHr_fc9ee0();
 __int64 GameHr_fca040();
 __int64 GameHr_fca180();
@@ -15,7 +15,7 @@ __int64 GameHr_fca5b0();
 __int64 GameHr_fca5c0();
 __int64 GameHr_fca710();
 __int64 GameHr_fca7e0();
-__int64 GameRoutine_fca8b0();
+__int64 _Z15GameStub_fca8b0v();
 __int64 Manager_d54e40(__int64 result);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 ShowmanSeqBase_fc97d0();
@@ -517,7 +517,7 @@ __int64 game_fc8790(__int64 a1)
     GameData_222d300 = 0;
     GameData_222d308 = 15;
     GameData_222d310 = 0;
-    GameData_222d318 = (__int64)GameRoutine_fc9ec0;
+    GameData_222d318 = (__int64)_Z15GameStub_fc9ec0v;
     GameData_222d320 = 0;
     GameData_222d328 = 0;
     GameData_222d330 = 0;
@@ -893,7 +893,7 @@ __int64 game_fc8790(__int64 a1)
     GameData_222df40 = 0;
     GameData_222df48 = 15;
     GameData_222df50 = 0;
-    GameData_222df58 = (__int64)GameRoutine_fc9ec0;
+    GameData_222df58 = (__int64)_Z15GameStub_fc9ec0v;
     GameData_222df60 = 0;
     GameData_222df68 = 0;
     GameData_222df70 = 0;
@@ -930,7 +930,7 @@ __int64 game_fc8790(__int64 a1)
     GameData_222e058 = 0;
     GameData_222e050 = 0;
     GameData_222dce8 = 6;
-    GameData_222de98 = (__int64)GameRoutine_fca8b0;
+    GameData_222de98 = (__int64)_Z15GameStub_fca8b0v;
     GameData_222dd18 = (__int64)GameHr_fca7e0;
     GameData_222ded8 = (__int64)game_facility_anonymous_fca8c0;
     GameData_222da50 = (__int64)game_hub_d856f0_ptr_212dd38[0];

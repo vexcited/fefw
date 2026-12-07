@@ -54,7 +54,8 @@ extern int GameData_2220608;
 extern int GameData_2220618;
 extern int GameData_2220648;
 extern int GameData_2220658;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 ItemSupport_f2e0a0(__int64 a1, __int64 a2);
 __int64 ItemSupport_f2e1b0(__int64 a1, __int64 a2);
 void game_hub_ItemSupport_TryAutoEquipReloadCheck_alt1(
@@ -67,8 +68,8 @@ game_UnitItemList_EachItem_alt1(_WORD* result,
                                 __int64) __asm__("game_UnitItemList_EachItem");
 __int64 game_hub_Character_RebuildAppearance_alt1(__int64) __asm__(
     "game_hub_Character_RebuildAppearance");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_hub_ItemSupport_TryAutoEquipReloadCheck(__int64 a1, __int64 a2,
                                                   __int64 a3);
 

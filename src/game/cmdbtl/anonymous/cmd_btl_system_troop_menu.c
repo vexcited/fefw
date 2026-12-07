@@ -20,7 +20,8 @@ extern __int64 GameData_21c9608;
 extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 CmdBtlSystemTroopMenu_Unknown101(__int64 a1);
 __int64 CmdBtlSystemTroopMenu_Unknown109(__int64 a1);
 __int64 CmdBtlSystemTroopMenu_Unknown112(__int64 a1, __int64 a2);
@@ -40,7 +41,8 @@ extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr[])();
 extern __int64 GameData_225ca88;
 extern __int64 game_g_game_setting;
 void __attribute__((noreturn)) GameRoutine_163b3a0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
 __int64
 game_cmdbtl_anonymous_CmdBtlSystemTroopMenu_CmdBtlSystemTroopMenu(__int64 a1);
@@ -69,10 +71,11 @@ __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __int64 CmdBtlSystemTroopMenu_CmdBtlSystemSortieMenuItem_ACall(__int64 a1);
 __int64 GameRoutine_17859d0_alt1(__int64, char,
                                  _QWORD*) __asm__("game_map_anonymous_17859d0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
-__int64 GameRoutine_1638d20(__int64 result, __int64*, __int64 (**)(__int64),
-                            __int64, char);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+__int64
+_ZNSt3__111__introsortINS_17_ClassicAlgPolicyERPFbPN4game11UnrecoveredILj201EEES5_EPS5_Lb0EEEvT1_SA_T0_NS_15iterator_traitsISA_E15difference_typeEb(
+    __int64 result, __int64*, __int64 (**)(__int64), __int64, char);
 __int64 memmove(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_210d278[])();
 extern __int64 (*GameData_210d2f8[])();
@@ -95,8 +98,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
 GameRoutine_163b3a0_alt1() __asm__("GameRoutine_163b3a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 
 void CmdBtlSystemTroopMenu_Destructor(_QWORD* a1)
 {
@@ -715,8 +718,9 @@ LABEL_13:
 LABEL_14:
   v50_.v50[0] = (__int64 (*)(__int64))GameData_21319a8;
   if (v52_.v52 != v52_.v53) {
-    GameRoutine_1638d20((__int64)v52_.v52, v52_.v53, v50_.v50,
-                        (2 * __clz(v52_.v53 - v52_.v52)) ^ 0x7E, 1);
+    _ZNSt3__111__introsortINS_17_ClassicAlgPolicyERPFbPN4game11UnrecoveredILj201EEES5_EPS5_Lb0EEEvT1_SA_T0_NS_15iterator_traitsISA_E15difference_typeEb(
+        (__int64)v52_.v52, v52_.v53, v50_.v50,
+        (2 * __clz(v52_.v53 - v52_.v52)) ^ 0x7E, 1);
   }
   v12 = v5 + 552960;
   v13 = GameData_21ca310;

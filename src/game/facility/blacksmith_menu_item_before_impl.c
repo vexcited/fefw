@@ -4,7 +4,8 @@
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameHr_2b0(_QWORD, __int64, __int64);
-__int64 GameRoutine_6ed500();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 __cxa_guard_acquire(_QWORD, _QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -91,8 +92,9 @@ __int64 BlacksmithMenuItemBefore_1878850(__int64 a1, int* a2)
       GameData_21ca320 = 0;
       GameData_21ca328 = 0;
       GameData_21ca318 = 0;
-      GameHr_2b0(GameRoutine_6ed500, (__int64)&GameData_21ca318,
-                 (__int64)&GameData_1f50948);
+      GameHr_2b0(
+          _ZNSt3__16vectorIPN4game11UnrecoveredILj5EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+          (__int64)&GameData_21ca318, (__int64)&GameData_1f50948);
       __cxa_guard_release(&GameData_21ca350);
       v10 = v17;
       v8 = v18;

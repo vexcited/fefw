@@ -7,7 +7,9 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212d448[9];
 __int64 CustomModifier_Auto_Unknown3(__int64 a1);
 __int64 GameHr_10be300(_QWORD, _QWORD);
-__int64 GameRoutine_18c8060(_QWORD);
+__int64
+    _ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+        _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -28,7 +30,9 @@ extern __int64 GameData_2235e68;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 __int64 CustomModifier_Auto_110c660(__int64 a1);
 float CustomModifier_Auto_Unknown4(__int64 a1);
-__int64 GameRoutine_18c8060_alt1(__int64) __asm__("GameRoutine_18c8060");
+__int64 GameRoutine_18c8060_alt1(__int64) __asm__(
+    "_ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__"
+    "18functionIFvPT_EEE");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 bool GameRoutine_10bfbf0_alt1(float32x4_t*) __asm__("game_10bfbf0");

@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void Seq_11326e0(PSEUDO_X8, __int64);
 
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 
 __int64 memory_a19f00(__int64 result, __int64);
 

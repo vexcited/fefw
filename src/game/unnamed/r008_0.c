@@ -46,27 +46,31 @@ extern __int64 GameData_2258ba8;
 extern __int64 GameData_2264c50;
 extern __int64 GameData_2265ee0;
 extern __int64 GameData_2265ef8;
-__int64 GameRoutine_10c830(_QWORD, double);
-__int64 GameRoutine_10cb00(_QWORD, _QWORD);
-__int64 GameRoutine_10cff0(_QWORD);
-__int64 GameRoutine_1120d0(_QWORD);
-__int64 GameRoutine_112290(_QWORD);
+__int64 _ZN3snd4FadeC2Ef(_QWORD, double);
+__int64 _ZN3snd4FadeC2EPKc(_QWORD, _QWORD);
+__int64 _ZN3snd4FadeD2Ev(_QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle7isValidEv(_QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD);
 __int64 Camera_1314ca0(_QWORD);
 __int64 GameRoutine_1314db0(_QWORD);
 __int64 game_gmap_1317f10(_QWORD, _QWORD);
 __int64 GameHr_13261c0(_QWORD);
-__int64 GameRoutine_13305c0(_QWORD, _QWORD);
-__int64 GameRoutine_13367a0(_QWORD, _QWORD);
-__int64 GameRoutine_1336ba0(void);
+__int64 _ZN4game4gmap7SpotMgr14GetCurrentSpotEv(_QWORD, _QWORD);
+__int64
+    _ZN4game4gmap7SpotMgr18EachSpotAttachmentENS_23GmapSpotAttachmentConst4KindERKNSt3__18functionIFvPNS0_4SpotEEEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4gmap7SpotMgr12OnStartPhaseEv(void);
 __int64 TroopMgr_1345be0(void);
 __int64 GameRoutine_13461e0(_QWORD);
-__int64 GameRoutine_1349680(_QWORD);
+__int64 _ZN4game4gmap8TroopMgr10CountTroopERKNSt3__18functionIFbPNS0_5TroopEEEE(
+    _QWORD);
 __int64 GameRoutine_134a4a0(_QWORD);
 __int64 GameHr_1353fb0(_QWORD, _QWORD, _QWORD);
 bool GameRoutine_145c270(__int64, __int64);
 __int64 GameRoutine_1460900(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_147a7c0(_QWORD, _QWORD);
-__int64 GameRoutine_1488900();
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj31EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 game_1488fb0(_QWORD, _QWORD);
 __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14a1b00(__int64*, float);
@@ -75,7 +79,7 @@ _QWORD* game_gmap_1539fc0(__int64, __int64);
 __int64 GameHr_1545000(_QWORD);
 __int64 GameRoutine_155d280(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_155f480(_QWORD, _QWORD);
+__int64 _ZN2ui14LayoutAccessor8FindPaneEPKc(_QWORD, _QWORD);
 __int64 GameRoutine_1562b50(_QWORD, _QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 GameRoutine_159a5c0(__int64 result, char);
@@ -104,13 +108,13 @@ float GameRoutine_58e030(_QWORD);
 __int64 GameRoutine_58fac0(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
-__int64 GameRoutine_716d80(_QWORD, _QWORD);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
+__int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameRoutine_81a540(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_8679c0(void);
 __int64 GameHr_867df0(__int64);
-__int64 GameRoutine_9b9250(void);
+__int64 _ZN2nn4ui2d4Pane24GetRuntimeTypeInfoStaticEv(void);
 __int64 GameRoutine_a2c820(void);
 __int64 GameRoutine_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_c73b90(_QWORD);
@@ -692,9 +696,10 @@ __int64 GameHr_1488580(__int64 result, unsigned __int8 a2)
       v11 = __cxa_guard_acquire((__int64)&GameData_224ae08);
       result = v10;
       if (v11 != 0) {
-        GameRoutine_2b0_alt1((__int64)GameRoutine_1488900,
-                             (__int64)&GameData_224adf0,
-                             (__int64)&GameData_1f50948);
+        GameRoutine_2b0_alt1(
+            (__int64)
+                _ZNSt3__16vectorIPN4game11UnrecoveredILj31EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+            (__int64)&GameData_224adf0, (__int64)&GameData_1f50948);
         __cxa_guard_release((__int64)&GameData_224ae08);
         result = v10;
       }
@@ -2116,8 +2121,8 @@ __int64 GameHr_152d9a0()
   _QWORD v1[2];
 
   v1[1] = &GameData_1a9e43e;
-  v1[0] = GameRoutine_7a86e0(&GameData_1a9e43e);
-  return GameRoutine_716d80(v1, 1);
+  v1[0] = _ZN4game10HashStringEPKc(&GameData_1a9e43e);
+  return _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(v1, 1);
 }
 
 void GameHr_1535c20()

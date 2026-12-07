@@ -8,7 +8,8 @@ __int64 Impl_13261c0(_QWORD);
 __int64 Impl_13262e0(_QWORD);
 extern __int64 (*GameData_210f310[])();
 extern __int64 GameData_21c96e8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1);
 __int64
 game_gmap_GmapShopGuideTopMenu_HasShopGuide_lambda0_Invoke(__int64 result,
@@ -18,8 +19,8 @@ __int64 GameRoutine_1902180_alt1(__int64,
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 Impl_13262e0_alt1(__int64) __asm__("Impl_13262e0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1)
 {

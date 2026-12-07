@@ -71,8 +71,10 @@ __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                   _QWORD);
 __attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
                                             _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_64aa00(_QWORD);
 void __attribute__((noreturn)) GameRoutine_740050(void);
 void __attribute__((noreturn)) GameRoutine_8f2260(void);
@@ -187,8 +189,8 @@ extern char GameData_21f6120;
 extern char GameData_21f6138;
 extern char GameData_21f6150;
 extern char GameData_21f6168;
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_64aa00_alt1() __asm__("GameRoutine_64aa00");
 void __attribute__((noreturn)) GameRoutine_8f2240();
@@ -206,7 +208,9 @@ game_GameConverge_Impl_RouteInfo_ResetReceived_closure_Invoke(__int64 a1,
 __int64
 game_GameConverge_Impl_CommitEndBind_closure_Invoke(__int64 result,
                                                     unsigned __int8* a2);
-__int64* GameRoutine_60eb40(__int64* result, unsigned __int64);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE11__do_rehashILb1EEEvm(
+    __int64* result, unsigned __int64);
 __int64 std___1___next_prime(_QWORD);
 // The emplace returns the node in x0 and whether it was inserted in x1.
 unsigned __int128 GameConverge_8ef040(__int64 a1, unsigned int* a2, int* a3,
@@ -224,8 +228,8 @@ bool RidePool_93cc20_alt1(_QWORD*, __int64) __asm__("RidePool_93cc20");
 float* GameUnitRecord_130b1a0(float* result, int, __int64);
 void GameRecord_99d700(__int64, unsigned int, __int64);
 void RidePool_93bb80_alt1(__int64) __asm__("RidePool_93bb80");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 game_GameConverge_Impl_CommonInfo_Merge_alt3(__int64 a1, char a2,
@@ -933,7 +937,7 @@ __int64 game_GameConverge_Impl_Commit(__int64 result, __int64* a2)
       LABEL_6:
         v61 = *((_DWORD*)v4 + 5);
         if (v60 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         ((void (*)(__int64 (***)()))(*v60)[6])(v60);
       }
@@ -2940,7 +2944,8 @@ LABEL_23:
       if (v23 < v6) {
       LABEL_35:
         v26 = result;
-        GameRoutine_60eb40((__int64*)a1, v23);
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE11__do_rehashILb1EEEvm(
+            (__int64*)a1, v23);
         result = v26;
       }
     }
@@ -5479,7 +5484,7 @@ __int64 game_GameConverge_Impl_EachCompleted_closure_Invoke(__int64 result,
     v3 = *(_QWORD*)(result + 64);
     v4[0] = *a2;
     if (v3 == 0) {
-      GameRoutine_60a310(0, a2);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
     }
     return (*(__int64 (**)(__int64, _BYTE*))(*(_QWORD*)v3 + 48LL))(v3, v4);
   }

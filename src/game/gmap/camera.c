@@ -21,8 +21,10 @@ snd_play_ff2d0_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                     double, float) __asm__("snd_play_ff2d0");
 __int64* game_8224a0(unsigned __int8);
 __int64 Cursor_734a80(_QWORD, _QWORD);
-__int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_112180_alt1(_QWORD, _QWORD) __asm__("GameRoutine_112180");
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
+__int64
+    GameRoutine_112180_alt1(_QWORD,
+                            _QWORD) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 GameHr_13176d0(__int64, long double, double, long double);
 __int64 GameHr_190240(__int64);
 __int64 GameRoutine_190240_alt1(_QWORD) __asm__("GameHr_190240");
@@ -2987,7 +2989,7 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4)
         snd_Fade_Destroy_Fade_alt1(v38),
             v16 =
                 COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
-        GameRoutine_112180(a1 + 896, (__int64)v37),
+        _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 896, (__int64)v37),
             v16 =
                 COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
         v34 = snd_fnd_WeakHandle_get(a1 + 896),

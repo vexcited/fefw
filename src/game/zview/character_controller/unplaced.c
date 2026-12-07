@@ -30,7 +30,8 @@ game_zview_vec2 game_zview_ceef60(__int64);
 int __cxa_guard_acquire(__int64);
 typedef __int64 GameAlign_22110ac __attribute__((aligned(4)));
 extern GameAlign_22110ac GameData_22110ac;
-void GameRoutine_7d6200(__int64*, _DWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _DWORD*);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 float game_zview_character_controller_d40ea0(__int64 a1);
@@ -777,7 +778,8 @@ float game_zview_character_controller_d40ea0(__int64 a1)
                 }
               } while (v129 != v127);
               if (v128 < 2) {
-                GameRoutine_7d6200((__int64*)(v13 + 144), &v198_.v198),
+                _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+                    (__int64*)(v13 + 144), &v198_.v198),
                     result = COERCE_AS(__typeof__(result),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                     v0 = COERCE_AS(

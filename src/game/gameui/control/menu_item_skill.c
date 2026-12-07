@@ -81,8 +81,12 @@ __int64 MenuItemSkill_189c0a0_alt1(_QWORD* a1, char a2,
                                    int a3) __asm__("MenuItemSkill_189c0a0");
 __int64 MenuItemSkill_189c1c0_alt1(_QWORD* a1, char a2,
                                    int a3) __asm__("MenuItemSkill_189c1c0");
-__int64 GameRoutine_1563f90(_QWORD, _QWORD);
-__int64 GameRoutine_1564060(_QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+        _QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
@@ -147,10 +151,21 @@ unsigned __int64 game_842cb0(_DWORD*, _QWORD*);
 void AsyncLoadThumbImage_18999e0(__int64);
 void AsyncLoadThumbImage_189ac20(__int64, unsigned int);
 void AsyncLoadThumbImage_189adc0(__int64, int, int);
-void GameRoutine_1563f90_alt1(__int64, __int64) __asm__("GameRoutine_1563f90");
-void GameRoutine_1564060_alt1(__int64*) __asm__("GameRoutine_1564060");
+void GameRoutine_1563f90_alt1(__int64, __int64) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
+    "traitsIcEENS_9allocatorIcEEEENS_10shared_"
+    "ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_"
+    "4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_"
+    "nodeISD_PvEE");
+void GameRoutine_1564060_alt1(__int64*) __asm__(
+    "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
+    "11char_traitsIcEENS_9allocatorIcEEEENS_10shared_"
+    "ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_"
+    "SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_"
+    "SJ_SH_Lb1EEENS5_ISG_EEED2Ev");
 void game_156c5d0(__int64, __int64, char);
-void GameRoutine_66dd60(__int64*, unsigned __int64, _DWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+    __int64*, unsigned __int64, _DWORD*);
 void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -725,8 +740,10 @@ __int64 MenuItemSkill_1899480(__int64 a1, unsigned int a2, char a3, char a4)
             (*(void (**)(__int64))(*(_QWORD*)v34 + 16LL))(v34);
             std___1___shared_weak_count___release_weak(v34);
           }
-          GameRoutine_1564060(v37_.v42);
-          GameRoutine_1563f90(&v37_.v40, v37_.v41[0]);
+          _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+              v37_.v42);
+          _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+              &v37_.v40, v37_.v41[0]);
           result = v37_.v38;
           if (v37_.v38 != 0) {
             return std___1___shared_weak_count___release_weak(v37_.v38);
@@ -1770,7 +1787,8 @@ LABEL_10:
           v44 = (v107_.v108 - v107_.v107) >> 2;
           if (v42 + 1 > v44) {
             v111 = 0;
-            GameRoutine_66dd60((__int64*)&v107_.v107, v42 + 1 - v44, &v111);
+            _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+                (__int64*)&v107_.v107, v42 + 1 - v44, &v111);
             v36 = v107_.v107;
             v37 = (unsigned int)v42;
             v38 = *(_DWORD*)&v107_.v107[4 * (unsigned int)v42];

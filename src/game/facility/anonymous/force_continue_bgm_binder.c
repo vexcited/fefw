@@ -16,8 +16,9 @@ extern __int64 (*GameData_20430e0[])();
 _QWORD* ForceContinueBGMBinder_1488be0(_QWORD* result);
 __int64 ForceContinueBGMBinder_Destructor(__int64 result);
 __int64 ForceContinueBGMBinder_DeletingDestructor_1488ce0(__int64 result);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_1488900();
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj31EEENS_9allocatorIS4_EEED2B8nn210108Ev();
 __int64 GameHr_1488940(_QWORD, _QWORD);
 __int64 GameHr_2b0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -37,7 +38,9 @@ extern char GameData_1a9f09e;
 __int64 ForceContinueBGMBinder_1487e00(__int64 a1, __int64 a2, __int64 a3);
 __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1487fc0(PSEUDO_X8 x8_, __int64 a1, unsigned __int8 a2);
-_QWORD** GameRoutine_1403e20(_QWORD** result, __int64, _QWORD*);
+_QWORD**
+_ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE(
+    _QWORD** result, __int64, _QWORD*);
 __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8,
                                                                __int64);
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
@@ -378,7 +381,9 @@ LABEL_14:
     v12 = (_QWORD*)a2[1];
     LANES128(v14_.v14).n128_u64[0] = 0;
     LANES128(v16_.v16).n128_u64[0] = (unsigned __int64)&v14_.v14;
-    result = (__int64)GameRoutine_1403e20(&v16_.v16, (__int64)&v16_.v16, v12);
+    result = (__int64)
+        _ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE(
+            &v16_.v16, (__int64)&v16_.v16, v12);
     v13 = LANES128(v14_.v14).n128_u64[0];
     if (LANES128(v14_.v14).n128_u64[0] != 0 &&
         *(_DWORD*)((char*)((_UNKNOWN*)0x60LL) +
@@ -420,9 +425,10 @@ __int64 ForceContinueBGMBinder_1488300(__int64 a1, __int64* a2,
                               memory_order_acquire) &
          1) == 0 &&
         __cxa_guard_acquire_alt1((__int64)&GameData_224ae08) != 0) {
-      GameRoutine_2b0_alt1((__int64)GameRoutine_1488900,
-                           (__int64)&GameData_224adf0,
-                           (__int64)&GameData_1f50948);
+      GameRoutine_2b0_alt1(
+          (__int64)
+              _ZNSt3__16vectorIPN4game11UnrecoveredILj31EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+          (__int64)&GameData_224adf0, (__int64)&GameData_1f50948);
       __cxa_guard_release_alt1((__int64)&GameData_224ae08);
     }
     v9 = a1 + 24LL * a3;

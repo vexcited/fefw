@@ -5,14 +5,17 @@
 #pragma GCC visibility push(hidden)
 int __cxa_guard_acquire_plt(__int64);
 void __cxa_guard_release_plt(__int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __attribute__((swiftcall)) void collision_6725f0(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64, float);
 
 _QWORD* CharacterBuilder_1083780(__int64, _BYTE*);
-_QWORD* GameRoutine_17db4d0(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 __attribute__((swiftcall)) void CharacterSound_1095750(PSEUDO_X8, __int64,
                                                        __int64, __int64, float);
 __attribute__((swiftcall)) void
@@ -959,7 +962,8 @@ void game_character_107add0(__int64 a1, __int64 a2)
     goto LABEL_7;
   }
 LABEL_8:
-  GameRoutine_17db4d0((__int64*)(v17 + 224), &v19_.v19);
+  _ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+      (__int64*)(v17 + 224), &v19_.v19);
   if (v19_.v20 != 0) {
     std___1___shared_weak_count___release_weak(v19_.v20);
   }
@@ -2428,7 +2432,7 @@ game_character_1085a10(PSEUDO_X8 x8_, __int64 a1, float32x4_t* a2,
     *(_QWORD*)&v31 = v10;
     v32_.v32 = GameData_21a6180;
     if (v23 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     (*(void (**)(__int64, __int128*, __int128*, __int128*))(
         *(_QWORD*)v23 + 48LL))(v23, &v41_.v41, &v32_.v32, &v31);

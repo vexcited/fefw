@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameSituation_9067c0(_QWORD, _QWORD);
 __int64 GameHr_94c420(_QWORD);
@@ -85,7 +85,9 @@ _QWORD* game_menu_BasicMenu_Unknown69_alt1(_QWORD*) __asm__(
     "game_menu_BasicMenu_Unknown69");
 _QWORD* game_menu_BasicMenu_Unknown72_alt1(_QWORD*) __asm__(
     "game_menu_BasicMenu_Unknown72");
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 game_sound_PlayCursorHorizontalSe_alt1() __asm__(
     "game_sound_PlayCursorHorizontalSe");
 __int64

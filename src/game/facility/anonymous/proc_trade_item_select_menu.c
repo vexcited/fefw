@@ -18,7 +18,8 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20a4b80[];
 extern char* GameData_20a4bb8[];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void* ProcTradeItemSelectMenu_Unknown67(__int64 a1);
 __int64 ProcTradeItemSelectMenu_Unknown85_alt1(__int64 a1) __asm__(
     "ProcTradeItemSelectMenu_Unknown85");
@@ -98,7 +99,8 @@ extern __int64 (*GameData_20a4a00[])();
 extern __int64 (*game_facility_EmptyShopItemMenuItem_vtable[])();
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 game_gameui_MenuAnimator_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874500(void);
 __n128 ProcTradeItemSelectMenu_Unknown88(__int64 a1, __n128 result);
 __int64 game_facility_anonymous_ProcTradeItemSelectMenu_AddItemList(__int64 a1);
@@ -119,8 +121,8 @@ bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19ef8e0");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
                               void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void ProcTradeItemSelectMenu_Unknown85(__int64 a1);
 __int64 ProcTradeItemSelectMenu_Unknown148(__int64 a1, int a2, char a3);
 bool game_facility_anonymous_ProcTradeItemSelectMenu_SortAndFilter_closure_Invoke_1700340(
@@ -136,8 +138,8 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

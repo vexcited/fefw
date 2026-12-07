@@ -24,7 +24,8 @@ extern __int64* GameData_2131a90[6];
 extern char GameData_21759d0;
 extern char GameData_2264530;
 void game_menu_1798540(__int64, __int64, __int64, __int64*, char, char);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 UnitMakeBodySelectMenu_Unknown57_alt1(
     __int64 result, __int64 a2) __asm__("UnitMakeBodySelectMenu_Unknown57");
 __int64 UnitMakeBodySelectMenu_Unknown85(__int64 a1, long double a2);
@@ -43,8 +44,8 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_menu_BasicMenu_Unknown57_alt1(__int64, __int64*) __asm__(
     "game_menu_BasicMenu_Unknown57");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

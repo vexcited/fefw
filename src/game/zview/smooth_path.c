@@ -36,7 +36,7 @@ extern __int64* GameData_212f028[5];
 extern __int64 fw_memory_g_heap_manager;
 float** SmoothPath_d93540_alt2(float** result, float**, float**,
                                unsigned int) __asm__("SmoothPath_d93540");
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_d95550();
 void __attribute__((noreturn))
 GameRoutine_d95570_alt1() __asm__("GameRoutine_d95570");
@@ -47,7 +47,9 @@ _QWORD* SmoothPath_d928a0(__int64 a1);
 float** SmoothPath_d92a40_alt2(float** result) __asm__("SmoothPath_d92a40");
 _QWORD* GameHr_6b4ef0(__int64*, _QWORD*, int8x16_t*);
 __int64 GameHr_6b50a0(_QWORD*);
-__int64 GameRoutine_6b71e0(__int64*);
+__int64
+_ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 __int64 GfxLoader_c48320(__int64 result, __int64*);
 __int64 WayPointBase_d964b0(__int64);
 __int64 strlen(_QWORD);
@@ -77,7 +79,9 @@ unsigned int* game_6b7f00_alt1(unsigned int*, unsigned __int64, unsigned int*,
                                __int64, __int64*) __asm__("game_6b7f00");
 void GameRoutine_6b4ef0_alt1(__int64*, __int64) __asm__("GameHr_6b4ef0");
 void GameRoutine_6b50a0_alt1(__int64*) __asm__("GameHr_6b50a0");
-void GameRoutine_6b71e0_alt1(__int64*) __asm__("GameRoutine_6b71e0");
+void GameRoutine_6b71e0_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
 void GfxLoader_c48320_alt1(_QWORD*, __int64*) __asm__("GfxLoader_c48320");
 void game_zview_d95860_alt1(__int64*) __asm__("game_zview_d95860");
 void SmoothPath_d92a40(__int64 a1);
@@ -354,7 +358,7 @@ __int64 SmoothPath_d92360(__int64* a1, int a2)
         goto LABEL_62;
       }
     LABEL_73:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_72:
     GameRoutine_d95550();
@@ -2483,7 +2487,7 @@ LABEL_25:
   }
   if (v20 > 0xAAAAAAAAAAAAAAALL) {
   LABEL_170:
-    GameRoutine_60a210(),
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v48 = COERCE_AS(__typeof__(v48),

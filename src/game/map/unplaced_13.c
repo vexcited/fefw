@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1243630(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj39EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 GameHr_12adb70(unsigned __int8, unsigned int);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
@@ -20,7 +22,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_1242b60(__int64, __int64, unsigned int, __int64);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 void __attribute__((noreturn)) GameRoutine_12439b0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_map_history_anonymous_1243060(__int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_map_103cfe0(__int64 a1);
@@ -332,7 +334,8 @@ __int64 game_map_123f980(__int64 result)
       game_map_history_anonymous_1243060(v1 + 584, v2);
       f_.v38[0] = GameData_201c9b0;
       f_.v39 = f_.v38;
-      GameRoutine_1243630(f_.v38, f_.v36);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj39EEEEE4swapB8nn210108ERS7_(
+          f_.v38, f_.v36);
       if (f_.v39 == f_.v38) {
         v8 = 32;
       }
@@ -355,7 +358,8 @@ __int64 game_map_123f980(__int64 result)
     f_.v38[0] = GameData_201ca40;
     f_.v38[1] = v1;
     f_.v39 = f_.v38;
-    GameRoutine_1243630(f_.v38, f_.v36);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj39EEEEE4swapB8nn210108ERS7_(
+        f_.v38, f_.v36);
     if (f_.v39 == f_.v38) {
       v9 = 32;
     }
@@ -417,7 +421,7 @@ __int64 game_map_123f980(__int64 result)
           }
           if (v27 != 0) {
             if (v27 >> 61 != 0) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v28 = fw_memory_HeapManager_Allocate(*v22, 8 * v27, 16, 0);
           }

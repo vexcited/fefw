@@ -8,7 +8,9 @@ __int64 GameRoutine_167f810(__int64, int, __int64, __int64, int, __int64);
 __int64 GameRoutine_16dd280(void);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 GameRoutine_64dde0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d5d770(_QWORD, _QWORD);
 __int64 game_dbced0(_QWORD, _QWORD);
 __int64 GameRoutine_f2a950(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -52,10 +54,12 @@ extern __int64* GameData_212cc68[58];
 extern __int64* GameData_2131b38;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) GameRoutine_12680d0(long double);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcGmapExWarpList_1690440(__int64 result);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 __int64* ProcGmapWarpList_f2a950(__int64, __int64, __int64*, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 BasicMenu_16dd280(_QWORD*);
@@ -280,7 +284,7 @@ LABEL_14:
               }
               if (v44 != 0) {
                 if (v44 >> 61 != 0) {
-                  GameRoutine_60a210(v34);
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v(v34);
                 }
                 v45 = v34;
                 v46 = fw_memory_HeapManager_Allocate(*v5, 8 * v44, 16, 0);

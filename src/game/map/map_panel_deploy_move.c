@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1045980(_QWORD);
-__int64 GameRoutine_1045ac0(_QWORD);
+__int64 _Z22GameMapDestroy_1045980m(_QWORD);
+__int64 _Z22GameMapDestroy_1045ac0m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*game_map_MapPanelDeployMove_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -86,8 +86,8 @@ float Unit_6c7fa0_alt1(__int64, _OWORD*) __asm__("Unit_6c7fa0");
 float32x4_t*
 GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_1045980_alt1(_QWORD*) __asm__("GameRoutine_1045980");
-void GameRoutine_1045ac0_alt1(_QWORD*) __asm__("GameRoutine_1045ac0");
+void GameRoutine_1045980_alt1(_QWORD*) __asm__("_Z22GameMapDestroy_1045980m");
+void GameRoutine_1045ac0_alt1(_QWORD*) __asm__("_Z22GameMapDestroy_1045ac0m");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -1527,9 +1527,9 @@ __int64 MapPanelDeployMove_Destructor(_QWORD* a1)
     nn_mem_StandardAllocator_Free_alt2(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v4, v2);
   }
-  GameRoutine_1045980(a1[9]);
-  GameRoutine_1045ac0(a1[6]);
-  return GameRoutine_1045ac0(a1[3]);
+  _Z22GameMapDestroy_1045980m(a1[9]);
+  _Z22GameMapDestroy_1045ac0m(a1[6]);
+  return _Z22GameMapDestroy_1045ac0m(a1[3]);
 }
 
 void MapPanelDeployMove_DeletingDestructor(__int64 a1)

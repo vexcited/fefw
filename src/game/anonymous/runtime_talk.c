@@ -14,8 +14,10 @@ extern __int64 (**game_GameReliance_Impl_Data_vtable_ptr)();
 extern __int64 (*GameData_1faacc8[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_8cf5b0(void);
 __int64 game_anonymous_RuntimeTalk_GetCondition(__int64 a1, __int64 a2);
 __int64 game_anonymous_RuntimeTalk_GetCondition_closure_Invoke_alt1(
@@ -32,10 +34,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_8cf5b0_alt1() __asm__("GameRoutine_8cf5b0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

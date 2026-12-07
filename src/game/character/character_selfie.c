@@ -16,13 +16,19 @@ __n128 CharacterSelfie_Destructor(_QWORD* a1);
 __int64 CharacterSelfie_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "CharacterSelfie_DeletingDestructor");
 void CharacterSelfie_10a6ac0(__int64 a1);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_66b000(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 __int64 CharacterBuilder_1084400_alt1(__int64 result,
                                       int) __asm__("CharacterBuilder_1084400");
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
 __int64 CharacterBuilder_1085070(__int64, _BYTE*);
-__int64 GameRoutine_18c8060(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_ConvertToTimeSpan(_QWORD, long double);
 __int64 strcmp(_QWORD, _QWORD);
@@ -200,7 +206,8 @@ __n128 game_character_CharacterSelfie_Start(__int64 a1, char a2, __int64* a3)
       if (LANES128(result).n128_f32[0] > 0x1.0000000000000p-1f) {
         v38_.v41 = v38_.v40;
         v38_.v40[0] = (__int64)(GameData_21320e8 + 2);
-        GameRoutine_18c8060((__int64)v38_.v40),
+        _ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__18functionIFvPT_EEE(
+            (__int64)v38_.v40),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
         if (v38_.v41 == v38_.v40) {
@@ -346,7 +353,8 @@ LABEL_17:
               v38_.v40[0] = (__int64)GameData_2008580;
               v38_.v40[1] = a1;
               v38_.v41 = v38_.v40;
-              GameRoutine_654050(v38_.v40, v35),
+              _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+                  v38_.v40, v35),
                   result = COERCE_AS(__typeof__(result),
                                      PSEUDO_REGISTER(__n128, "v0", "=w"));
               if (v38_.v41 == v38_.v40) {
@@ -383,7 +391,8 @@ LABEL_17:
                         result = COERCE_AS(__typeof__(result),
                                            PSEUDO_REGISTER(__n128, "v0", "=w"));
                   }
-                  GameRoutine_66b000(&GameData_21c9668, &v38_.v38),
+                  _ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj2EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+                      &GameData_21c9668, &v38_.v38),
                       result = COERCE_AS(__typeof__(result),
                                          PSEUDO_REGISTER(__n128, "v0", "=w"));
                   if (v38_.v39 != 0) {

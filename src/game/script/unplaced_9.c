@@ -11,7 +11,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 GameData_21f4cc0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void CmdBtlParty_e734e0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_e77e10();
 void game_script_e73e20(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -89,7 +89,7 @@ void game_script_e74040(__int64 a1, _QWORD* a2)
       v13 = v11;
     }
     if (v13 >> 60 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v14 = fw_memory_g_heap_manager_ptr;
     v15 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

@@ -17,7 +17,7 @@ float game_map_CursorDrawInfo_GetHeightTop(__int64, int, int, int, int,
                                            __int64);
 unsigned __int64 HeightCellMap_1003040(unsigned __int64 result,
                                        unsigned __int8*, int, int);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_74e1f0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_singleton_fe96c0(__int64 a1);
@@ -46,7 +46,8 @@ extern __int64 game_map_UnitFlags_instance_;
 extern char GameData_1a9f09e;
 extern int* game_map_history_g_record_alloc_retries_ptr[39];
 unsigned __int64 game_12a5280();
-void GameRoutine_60eb40(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 void game_singleton_12262c0(__int64 a1);
 
 void game_singleton_fe96c0(__int64 a1)
@@ -346,7 +347,7 @@ void game_singleton_fe96c0(__int64 a1)
                       v64 = v62;
                     }
                     if (v64 >> 62 != 0) {
-                      GameRoutine_60a210(),
+                      _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                           v10 = COERCE_AS(__typeof__(v10),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
                           v26 = COERCE_AS(__typeof__(v26),
@@ -555,7 +556,8 @@ void game_singleton_12262c0(__int64 a1)
   *(_QWORD*)(v18 + 8) = v20;
   *(_QWORD*)(v18 + 16) = v20;
   *(_QWORD*)(v18 + 24) = v20 + 24576;
-  GameRoutine_60eb40((__int64*)(v18 + 32), 0x400u);
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeIjiEENS_22__unordered_map_hasherIjNS_4pairIKjiEENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS6_SA_S8_Lb1EEENS_9allocatorIS6_EEE11__do_rehashILb1EEEvm(
+      (__int64*)(v18 + 32), 0x400u);
   v21 = *v2;
   GameData_22407a8 = v18;
   v22 = (_QWORD*)fw_memory_HeapManager_Allocate(v21, 264, 16, 0);

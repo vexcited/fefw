@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_9b8890(_QWORD*);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -22,15 +24,18 @@ extern __int64 ui_Manager_instance_;
 __int64
 game_anonymous_ProcLoadingSeq_UpdateByCurrentTips_closure_Invoke(__int64 a1,
                                                                  __int64* a2);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* TutorialFile_97ffe0(__int64);
 _QWORD* TutorialFile_980100(__int64);
 _QWORD* ui_LayoutAccessor_Setup_155dda0(__int64*, __int64*);
 __attribute__((swiftcall)) void GameRoutine_1366bd0(PSEUDO_X8, __int64, __int64,
                                                     __int64);
 __attribute__((swiftcall)) void GameRoutine_97f5e0(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
-                                                   _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64* result,
                                                   int);
 __attribute__((swiftcall)) void TutorialFile_97fb60(PSEUDO_X8, __int64);
@@ -191,7 +196,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void TextBoxEx_188ab20_alt1(__int64, __int64) __asm__("TextBoxEx_188ab20");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -200,7 +207,7 @@ void game_anonymous_ProcLoadingSeq_UpdateByCurrentTips(_QWORD* a1);
 void ProcLoadingSeq_Destructor(__int64 a1);
 void ProcLoadingSeq_DeletingDestructor(__int64 a1);
 extern _UNKNOWN* GameData_1f50948;
-__int64 GameRoutine_9b8480();
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj1EEEED2B8nn210108Ev();
 extern __int64 (*GameData_212d888)();
 
 __int64 ProcLoadingSeq_9b80e0(__int64 result)
@@ -662,7 +669,8 @@ LABEL_17:
     goto LABEL_30;
   }
   if ((v58_.v58 & 1) != 0) {
-    GameRoutine_64df20(v16, (__int64)v58_.v60, v58_.v59);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v16, (__int64)v58_.v60, v58_.v59);
     if ((v58_.v58 & 1) == 0) {
       goto LABEL_34;
     }
@@ -712,7 +720,8 @@ LABEL_34:
     goto LABEL_47;
   }
   if ((v58_.v58 & 1) != 0) {
-    GameRoutine_64df20(a1 + 28, (__int64)v58_.v60, v58_.v59);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        a1 + 28, (__int64)v58_.v60, v58_.v59);
     if ((v58_.v58 & 1) == 0) {
       goto LABEL_51;
     }
@@ -798,7 +807,8 @@ LABEL_70:
   }
   v65_.v65 = (__int64)"L_Tips_Info";
   v65_.v66 = 11;
-  GameRoutine_9b8fe0((void*)(&v58_.v58), &GameData_21f7fb0, &v65_.v65);
+  _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+      (void*)(&v58_.v58), &GameData_21f7fb0, &v65_.v65);
   if (v58_.v59 != 0) {
     v32 = std___1___shared_weak_count_lock_alt1(v58_.v59);
     v33 = v58_.v58;
@@ -1315,8 +1325,9 @@ __int64 ProcLoadingSeq_9b9b60()
   GameData_21f7f70 = 0;
   GameData_21f7f78 = 0;
   GameData_21f7f68 = 0;
-  GameHr_2b0((__int64)GameRoutine_9b8480, (__int64)&GameData_21f7fa0,
-             (__int64)&GameData_1f50948);
+  GameHr_2b0(
+      (__int64)_ZNSt3__110shared_ptrIN4game11UnrecoveredILj1EEEED2B8nn210108Ev,
+      (__int64)&GameData_21f7fa0, (__int64)&GameData_1f50948);
   GameData_21f7fd0 = 0;
   GameData_21f7fb0 = 0;
   GameData_21f7fb8 = 0;

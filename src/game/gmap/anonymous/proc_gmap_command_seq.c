@@ -25,7 +25,9 @@ __int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 GameHr_17bcf90(_QWORD);
 __int64 game_19a0e60(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_70e880(_QWORD, _QWORD);
 __int64 GameRoutine_70ea50(_QWORD, _QWORD);
 __int64 GameRoutine_81a540(_QWORD, _QWORD, _QWORD);
@@ -1781,7 +1783,8 @@ __int64 ProcGmapCommandSeq_14b1d80(__int64 a1)
   result = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v5);
   if (result != 0) {
     v3_.v4 = nullptr;
-    GameRoutine_6680e0(v3_.v3, result + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v3_.v3, result + 1248);
     result = (__int64)v3_.v4;
     if (v3_.v4 == v3_.v3) {
       v2 = 32;

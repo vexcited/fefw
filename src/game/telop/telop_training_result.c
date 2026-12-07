@@ -51,7 +51,7 @@ void GameHr_1763e20(__int64*, _QWORD*, __int64, __int64, const char*);
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_177f890();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_688200();
 void __attribute__((noreturn)) GameRoutine_6c1f60();
 void __attribute__((noreturn)) GameRoutine_6e5a20();
@@ -497,7 +497,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
             if (v27 != 0) {
               if (v27 >> 62 != 0) {
               LABEL_213:
-                GameRoutine_60a210();
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v();
               }
               v28 = fw_memory_HeapManager_Allocate(*v13, 4 * v27, 16, 0);
             }

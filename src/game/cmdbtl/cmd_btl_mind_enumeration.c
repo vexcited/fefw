@@ -9,7 +9,9 @@ extern __int64 (*game_cmdbtl_CmdBtlMindEnumeration_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* CmdBtlMindEnumeration_Destructor_alt1(_QWORD* result) __asm__(
     "CmdBtlMindEnumeration_Destructor");
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 extern __int64 (*GameData_1fed660[])();
 extern __int64 (*game_ProcInst_vtable[])();
@@ -90,7 +92,7 @@ extern __int64 GameData_212f5c8[2];
 extern __int64 fw_memory_g_heap_manager;
 void game_cmdbtl_ea9100(__int64, _QWORD*, _QWORD*, unsigned __int64, __n128);
 void MindBtlInfo_edb740(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 GameRoutine_ea6540_alt1() __asm__("GameRoutine_ea6540");
 void __attribute__((noreturn)) GameRoutine_ea94a0();
@@ -1194,7 +1196,7 @@ LABEL_143:
       }
       if (v144 >> 61 != 0) {
       LABEL_296:
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v142 = (__int64*)fw_memory_g_heap_manager_ptr;
       v145 = (_QWORD*)(fw_memory_HeapManager_Allocate_alt1(
@@ -3026,7 +3028,8 @@ LABEL_6:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 #pragma GCC visibility pop

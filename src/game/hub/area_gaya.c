@@ -7,10 +7,12 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int128 GameData_1a831c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_da89a0();
 float32x4_t* AreaGaya_ff8f70(float32x4_t* result, __int64* a2, __int64** a3);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_hub_e1a340(PSEUDO_X8, _QWORD*, _QWORD*,
                                                 __int128*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -104,7 +106,7 @@ float32x4_t* AreaGaya_ff8f70(float32x4_t* result, __int64* a2, __int64** a3)
             }
             if (v20 != 0) {
               if (v20 >> 61 != 0) {
-                GameRoutine_60a210();
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v();
               }
               v21 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v20, 16, 0);
@@ -278,7 +280,8 @@ void AreaGaya_ff9140(_QWORD* a1, __int128* a2)
       SpineModel_64dde0(v11, (__int64)v18, v19);
     }
     else if ((v12 & 1) != 0) {
-      GameRoutine_64df20(v11, *((_QWORD*)a2 + 7), *((_QWORD*)a2 + 6));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v11, *((_QWORD*)a2 + 7), *((_QWORD*)a2 + 6));
     }
     else {
       v13 = *((_QWORD*)a2 + 6);
@@ -487,7 +490,7 @@ LABEL_42:
     }
     if (v60 >> 60 != 0) {
     LABEL_84:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v61 = fw_memory_HeapManager_Allocate(*v4, 16 * v60, 16, 0);
     v62 = (__int64*)(v61 + v56);

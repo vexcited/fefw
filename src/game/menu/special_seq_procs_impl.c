@@ -6,7 +6,9 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_e91980(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -20,7 +22,8 @@ extern __int64 game_TransporterConst_List_instance_;
 extern int GameData_222e468;
 extern int game_script_hub_talk_g_choice_menu_result;
 struct PseudoSret GameRoutine_febfc0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 SpecialSeqProcs_fdf8e0(__int64 a1);
 __int64 SpecialSeqProcs_fdfb40(__int64 result);
 __int64 SpecialSeqProcs_fdfdc0(__int64 result);
@@ -222,7 +225,7 @@ _QWORD* SpecialSeqProcs_fe14a0(_QWORD* result, __int64 a2)
     a2 = *(_QWORD*)(v5 + 8) + v7;
     if (*(_WORD*)(a2 + 2) != 0) {
       if (v11_.v12 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, (__int64)a2);
     }
@@ -284,7 +287,8 @@ __int64 SpecialSeqProcs_fe1600(__int64 a1)
   result = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v5);
   if (result != 0) {
     v3_.v4 = nullptr;
-    GameRoutine_6680e0(v3_.v3, result + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v3_.v3, result + 1248);
     result = (__int64)v3_.v4;
     if (v3_.v4 == v3_.v3) {
       v2 = 32;
@@ -383,7 +387,8 @@ __int64 SpecialSeqProcs_fe2ba0(__int64 a1)
   result = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v5);
   if (result != 0) {
     v3_.v4 = nullptr;
-    GameRoutine_6680e0(v3_.v3, result + 1248);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v3_.v3, result + 1248);
     result = (__int64)v3_.v4;
     if (v3_.v4 == v3_.v3) {
       v2 = 32;

@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 _BYTE* TheaterSceneDiff_1424140(_QWORD* a1, _QWORD* a2, _QWORD* a3);
@@ -77,9 +79,10 @@ void GameRoutine_19513c0_alt1(unsigned __int8*) __asm__("GameRoutine_19513c0");
 void TheaterSceneDiff_1424140_alt1(_QWORD*, __int64*, __int64*) __asm__(
     "TheaterSceneDiff_1424140");
 void __attribute__((noreturn)) GameRoutine_13eb280(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 __n128 game_facility_TheaterSceneDiff_Initialize_1423e60_alt1(
     float* a1,
@@ -323,7 +326,8 @@ _BYTE* TheaterSceneDiff_1424140(_QWORD* a1, _QWORD* a2, _QWORD* a3)
       SpineModel_64dde0(v4, v12, v13);
     }
     else if ((v6 & 1) != 0) {
-      GameRoutine_64df20(v4, a2[2], a2[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v4, a2[2], a2[1]);
     }
     else {
       v7 = *a2;
@@ -361,7 +365,9 @@ _BYTE* TheaterSceneDiff_1424140(_QWORD* a1, _QWORD* a2, _QWORD* a3)
     goto LABEL_25;
   }
   if ((v15 & 1) != 0) {
-    result = (_BYTE*)GameRoutine_64df20(result, a3[2], a3[1]);
+    result = (_BYTE*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            result, a3[2], a3[1]);
     if (a1[10] == 0) {
       return result;
     }

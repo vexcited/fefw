@@ -13,7 +13,9 @@ extern __int64 GameData_212dc48[5];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void game_hub_Object_EnableHitAttack(__int64, __int64);
 __int64 game_hub_ObjectControllerDestroyBase_InitializeImpl(__int64 a1);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_hub_e00100(PSEUDO_X8, _QWORD, _QWORD,
                                                 _QWORD, float);
 __attribute__((swiftcall)) void game_hub_e01240(PSEUDO_X8, _QWORD*, __int64);
@@ -472,8 +474,8 @@ LABEL_26:
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           }
           else if ((v34 & 1) != 0) {
-            GameRoutine_64df20(&v46_.v46, *(_QWORD*)(v4 + 40),
-                               *(_QWORD*)(v4 + 32)),
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                &v46_.v46, *(_QWORD*)(v4 + 40), *(_QWORD*)(v4 + 32)),
                 v32 =
                     COERCE_AS(__typeof__(v32),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

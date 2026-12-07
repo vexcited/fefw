@@ -5,7 +5,7 @@
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_77fcf0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_evt_11dd290(_QWORD* a1, __int64 a2);
@@ -152,7 +152,7 @@ void game_evt_11dd290(_QWORD* a1, __int64 a2)
         goto LABEL_30;
       }
     LABEL_37:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_36:
     GameRoutine_77fcf0();

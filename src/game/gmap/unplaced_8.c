@@ -26,7 +26,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 float Camera_1315570(__int64);
 float32x4_t* gfxa_1994460(float32x4_t* result);
 unsigned __int64 strlen(const char*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_996680();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -67,7 +67,7 @@ char* game_gmap_9964e0(char** a1, __int64 a2)
     v5 = v3;
   }
   if (v5 > 0x1D77B654B82C33LL) {
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v7 = fw_memory_g_heap_manager_ptr;
   v8 = 2224 * v5;

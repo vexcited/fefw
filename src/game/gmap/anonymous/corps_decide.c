@@ -27,7 +27,9 @@ extern __int64 (*GameData_20b62e8[])();
 __int64 CorpsDecide_Unknown141(__int64 a1);
 __int64 MultiMenuSequence_1787b80(__int64);
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 extern __int64 (*GameData_20b6068[])();
 extern __int64 (*GameData_20b61e8[])();
 extern __int64 (*game_sound_PlayDecideSe_ptr[7])();
@@ -148,7 +150,8 @@ LABEL_18:
   v11_.v11[1] = game_sound_PlayDecideSe_ptr[0];
   v14_.v14[0] = GameData_212d2b8 + 2;
   v14_.v14[1] = game_sound_PlayDecideSe_ptr[0];
-  GameRoutine_654050(v14_.v14, (_QWORD*)(v1 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v14_.v14, (_QWORD*)(v1 + 1152));
   if (v14_.v15 == v14_.v14) {
     v6 = 32;
   }
@@ -275,7 +278,8 @@ LABEL_18:
   v11_.v11[1] = game_sound_PlayDecideSe_ptr[0];
   v14_.v14[0] = GameData_212d2b8 + 2;
   v14_.v14[1] = game_sound_PlayDecideSe_ptr[0];
-  GameRoutine_654050(v14_.v14, (_QWORD*)(v1 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v14_.v14, (_QWORD*)(v1 + 1152));
   if (v14_.v15 == v14_.v14) {
     v6 = 32;
   }

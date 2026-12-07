@@ -18,8 +18,9 @@ __int64 RouteMenuItem_166e450(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 __int64 game_menu_anonymous_RouteMenuItem_ACall_closure_Invoke(__int64 a1);
 __int64 game_menu_anonymous_RouteMenuItem_ACall_closure0_Invoke(__int64 a1);
 __int64 game_menu_anonymous_RouteMenuItem_ACall_closure1_Invoke();
-__attribute__((swiftcall)) void GameRoutine_9d5180(PSEUDO_X8, __int64*,
-                                                   _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_158a7c0(unsigned __int8);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -207,7 +208,8 @@ LABEL_20:
 LABEL_27:
   v46_.v46[0] = "L_Lv";
   v46_.v46[1] = 4;
-  GameRoutine_9d5180((void*)(&v43_.v43), v22, v46_.v46);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v43_.v43), v22, v46_.v46);
   if (v43_.v44 == 0) {
     goto LABEL_35;
   }

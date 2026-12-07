@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 extern __int64 (*GameData_20c4c88[])();
 extern __int64 (*GameData_20c4d08[])();
@@ -108,7 +110,8 @@ LABEL_27:
   f_.v16[1] = game_sound_PlayDecideSe_ptr[0];
   f_.v19[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   f_.v19[1] = game_sound_PlayDecideSe_ptr[0];
-  GameRoutine_654050(f_.v19, (_QWORD*)(v6 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v19, (_QWORD*)(v6 + 1152));
   if (f_.v20 == f_.v19) {
     v11 = 32;
     goto LABEL_31;

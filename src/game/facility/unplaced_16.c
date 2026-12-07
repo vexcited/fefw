@@ -3,8 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_13fa790(__int64, const char**, __int64, __int64, __int64);
-_QWORD* GameRoutine_16ae640(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj50EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(__int64);
@@ -192,7 +196,8 @@ LABEL_34:
   f_.v36[1] = game_sound_PlayDecideLightSe_ptr[0];
   f_.v39 = (__int64 (**)(void))(GameData_212d2b8 + 2);
   f_.v40 = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(&f_.v39, v11 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      &f_.v39, v11 + 144);
   if (f_.v42 == &f_.v39) {
     v15 = 4;
   }
@@ -285,7 +290,8 @@ LABEL_44:
   f_.v39 = GameData_20e2148;
   f_.v40 = (__int64 (*)())v18;
   f_.v42 = &f_.v39;
-  GameRoutine_16ae640(&f_.v39, v11 + 190);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj50EEEEE4swapB8nn210108ERS7_(
+      &f_.v39, v11 + 190);
   if (f_.v42 == &f_.v39) {
     v30 = 4;
   }

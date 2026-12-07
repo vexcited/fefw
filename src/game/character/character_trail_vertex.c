@@ -6,7 +6,8 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a78a90(_QWORD);
 __int64* CharacterTrailVertex_d35160(__int64* result, _DWORD* a2);
 __attribute__((swiftcall)) void math_Quat_Slerp(PSEUDO_X8, _QWORD, _QWORD);
@@ -64,7 +65,7 @@ __int64* CharacterTrailVertex_d35160(__int64* result, _DWORD* a2)
     }
     if (v11 != 0) {
       if (v11 >> 62 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v12 = a2;
       v13 = fw_memory_HeapManager_Allocate(

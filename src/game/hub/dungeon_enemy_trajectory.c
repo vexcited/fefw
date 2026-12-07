@@ -9,7 +9,7 @@ __n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 DungeonEnemyTrajectory_fa03f0(__int64 a1, char a2);
 __attribute__((swiftcall)) void DungeonController_f5f960(PSEUDO_X8);
 __int64** GameHr_14a1940(__int64** result, float);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_14a17c0(__int64*, float32x4_t);
 __int64 GameRoutine_14a1b00(__int64*, float);
 __int64 GameRoutine_14a3920(__int64 result);
@@ -904,7 +904,7 @@ LABEL_190:
     v164_.v164 = 0;
     v164_.v165 = 0x2000;
   }
-  GameRoutine_112180(a1 + 24, (__int64)&v164_.v164);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 24, (__int64)&v164_.v164);
   if ((v161_.v161 & 1) != 0 && v161_.v163 != nullptr) {
     v134 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -956,7 +956,7 @@ LABEL_190:
     v164_.v164 = 0;
     v164_.v165 = 0x2000;
   }
-  GameRoutine_112180(a1 + 48, (__int64)&v164_.v164);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 48, (__int64)&v164_.v164);
   if ((v161_.v161 & 1) != 0 && v161_.v163 != nullptr) {
     v141 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -1008,7 +1008,7 @@ LABEL_190:
     v164_.v164 = 0;
     v164_.v165 = 0x2000;
   }
-  GameRoutine_112180(a1 + 72, (__int64)&v164_.v164);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 72, (__int64)&v164_.v164);
   if ((v161_.v161 & 1) != 0 && v161_.v163 != nullptr) {
     v148 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -1062,7 +1062,7 @@ LABEL_264:
     v164_.v164 = 0;
     v164_.v165 = 0x2000;
   }
-  GameRoutine_112180(a1 + 96, (__int64)&v164_.v164);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 96, (__int64)&v164_.v164);
   if ((v161_.v161 & 1) != 0 && v161_.v163 != nullptr) {
     v155 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

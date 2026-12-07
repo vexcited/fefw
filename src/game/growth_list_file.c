@@ -17,8 +17,9 @@ __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_201f8a8[])();
 extern __int64 (*GameData_201f938[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_67afd0();
 __int64 game_GrowthListFile_GetJob(__int64* a1, __int64 a2, char a3);
 __attribute__((swiftcall)) void
@@ -90,7 +91,7 @@ __int64 game_GrowthListFile_GetJob(__int64* a1, __int64 a2, char a3)
       v13 = GrowthListFile_12814c0(v11);
       v25 = v13;
       if (v22_.v24 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       if ((((__int64 (*)(__int64 (***)(void), __int64*))(*v22_.v24)[6])(
                v22_.v24, &v25) &
@@ -232,7 +233,7 @@ game_GrowthListFile_GetJobChanges(PSEUDO_X8 x8_, __int64* a1, unsigned int a2,
         v17 = GrowthListFile_12814c0(v15);
         v39 = v17;
         if (v36_.v38 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         if ((((__int64 (*)(__int64 (***)(void), __int64*))(*v36_.v38)[6])(
                  v36_.v38, &v39) &
@@ -263,7 +264,7 @@ game_GrowthListFile_GetJobChanges(PSEUDO_X8 x8_, __int64* a1, unsigned int a2,
         }
         if (v23 != 0) {
           if (v23 >> 61 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v24 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v23, 16, 0);

@@ -8,7 +8,9 @@ __int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_1827b90(_QWORD);
 __int64 GameRoutine_182aaa0(__int64, char);
 __int64 game_map_MapUnitInfo_CloseSimple(__int64, char);
-__int64 GameRoutine_826140(_QWORD, _QWORD);
+__int64
+    _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj31EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
+        _QWORD, _QWORD);
 __int64 MapBattleHUD_Destructor(_QWORD);
 __int64 MapOnMapInfo_1601bf0(_QWORD);
 __int64 MapSkillInfo_17ce880(_QWORD);
@@ -49,7 +51,8 @@ extern __int64* GameData_212d570[7];
 extern __int64* GameData_212d578[6];
 extern __int64* GameData_212d580[5];
 extern int GameData_21ed07c;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_826080(void);
 __int64 MapInfo_Destructor(_QWORD* a1);
 __int64 MapInfo_824950(__int64 result, _BYTE* a2);
@@ -855,7 +858,8 @@ LABEL_44:
       a1[6] = v22 + 8;
       v95 = v29;
     LABEL_50:
-      GameRoutine_826140(v4 + 5, &v95);
+      _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj31EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
+          v4 + 5, &v95);
     LABEL_109:
       v22 = (char*)v4[6];
       v28 = v4[10] + v4[9];
@@ -1119,7 +1123,7 @@ LABEL_44:
       }
     }
   LABEL_128:
-    GameRoutine_60a210(a1);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
   }
 
 LABEL_110:
@@ -1245,7 +1249,7 @@ __int64* MapInfo_8258e0(__int64* result, __int64* a2)
     }
     if (v12 != 0) {
       if (v12 > 0x1555555555555555LL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v13 = a2;
       v14 = fw_memory_HeapManager_Allocate(

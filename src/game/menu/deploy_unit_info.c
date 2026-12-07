@@ -26,7 +26,8 @@ extern __int64 (*game_menu_anonymous_EquipInfoItem_AnimalInfo_vtable[])();
 extern __int64 (*game_menu_anonymous_EquipInfoItem_LegionInfo_vtable[])();
 unsigned __int64 EquipUnitSelectMenuItem_16d25e0(__int64, __int64, char*,
                                                  __int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 _QWORD* DeployUnitInfo_Unknown137(__int64* a1, unsigned int a2);
 
 _QWORD* DeployUnitInfo_Unknown137(__int64* a1, unsigned int a2)
@@ -217,7 +218,7 @@ _QWORD* DeployUnitInfo_Unknown137(__int64* a1, unsigned int a2)
                   104LL) == 9) {
       if (v31_.v34 == nullptr) {
       LABEL_22:
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(_QWORD*, __int64))(*v31_.v34 + 48LL))(v31_.v34, v24 + v25);
       v28 = *v27;

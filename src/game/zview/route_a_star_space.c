@@ -42,9 +42,10 @@ bool game_zview_d17160(float, __int64, __int64, float32x4_t*, float32x4_t*);
 extern __int64 (*GameData_1fdd4b0[])();
 extern __int64* GameData_212ebd0[3];
 extern __int64 GameData_21d96b8;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_d73a90(long double);
 void __attribute__((noreturn)) GameRoutine_d73ab0();
 __int64 game_zview_RouteAStarSpace_ConnectNodes(__int64 result);

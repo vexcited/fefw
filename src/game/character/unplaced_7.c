@@ -10,7 +10,8 @@ extern _UNKNOWN* GameData_212c558;
 extern _UNKNOWN GameData_21a6190;
 extern __int128 GameData_21a6180;
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release(__int64);
 __attribute__((swiftcall)) void
 game_character_1085da0(PSEUDO_X8 x8_, __int64 a1, float32x4_t* a2,
@@ -101,7 +102,7 @@ game_character_1085da0(PSEUDO_X8 x8_, __int64 a1, float32x4_t* a2,
     LANES128(v27).n128_u64[0] = v10;
     v31 = COERCE_AS(float32x4_t, GameData_21a6180);
     if (v20 == 0) {
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     (*(void (**)(__int64, float32x4_t*, float32x4_t*, float32x4_t*))(
         *(_QWORD*)v20 + 48LL))(v20, &v28_.v28, &v31, &v27);

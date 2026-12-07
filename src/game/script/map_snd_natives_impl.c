@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -342,7 +342,7 @@ LABEL_19:
   *(_QWORD*)(v16 + 152) = 0;
   *(_QWORD*)v16 = anonymous_SeWaitProc_vtable;
   *(_DWORD*)(v16 + 160) = 0x2000;
-  GameRoutine_112180(v16 + 152, a1);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(v16 + 152, a1);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21c6868,
                             memory_order_acquire) &
        1) == 0 &&

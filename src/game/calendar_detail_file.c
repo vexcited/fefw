@@ -23,7 +23,8 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 extern __int64 GameData_21c9c98;
 void __attribute__((noreturn)) GameRoutine_12cc9b0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 unsigned __int64 CalendarDetailFile_12c7260_alt1(
     unsigned __int64 result) __asm__("CalendarDetailFile_12c7260");
@@ -40,8 +41,8 @@ std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
 void GameHr_12d65a0(__int64*);
 void __attribute__((noreturn))
 GameRoutine_12cc9b0_alt1() __asm__("GameRoutine_12cc9b0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

@@ -11,7 +11,8 @@ __int64 FacilityDialogueFile_196e860(unsigned int, __int64, __int64);
 __int64 FacilityUtil_948fc0(__int64 result, int, int);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
 __int64 game_facility_anonymous_ProcReaction_142fb10();
-__int64 GameRoutine_1431300();
+__int64
+_ZN4game21ProcJumpableSingletonINS_8facility12_GLOBAL__N_114ProcImpressionENS2_15ImpressionLabelEE9ApplyJumpEv();
 __int64 ProcConversation_14960a0();
 __int64 GameHr_17b95c0(__int64 result, __int16*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -735,7 +736,7 @@ __int64 game_facility_141b960(__int64 a1);
 __int64 game_facility_1428180(__int64 a1);
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 GameData_2246c98;
-__int64 GameRoutine_145c260();
+__int64 _Z16GameStub_145c260m();
 
 __int64 game_facility_929c20(__int64 a1)
 {
@@ -1842,7 +1843,8 @@ __int64 game_facility_142de10(__int64 a1, __int64 a2)
     GameData_2245340 = (__int64)game_facility_anonymous_14317b0;
     GameData_2245040 = (__int64)GameData_212c720;
     GameData_2245080 = (__int64)ProcImpression_14312d0;
-    GameData_22450c0 = (__int64)GameRoutine_1431300;
+    GameData_22450c0 = (__int64)
+        _ZN4game21ProcJumpableSingletonINS_8facility12_GLOBAL__N_114ProcImpressionENS2_15ImpressionLabelEE9ApplyJumpEv;
     GameData_22450f0 = 2;
     GameData_22451f0 = 2;
     GameData_2245210 = 2;
@@ -1929,7 +1931,7 @@ __int64 game_facility_142de10(__int64 a1, __int64 a2)
 
 __int64 game_facility_1461c14()
 {
-  return GameHr_2b0((__int64)GameRoutine_145c260, (__int64)&GameData_2246c98,
+  return GameHr_2b0((__int64)_Z16GameStub_145c260m, (__int64)&GameData_2246c98,
                     (__int64)&GameData_1f50948);
 }
 

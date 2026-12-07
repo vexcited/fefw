@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_747800(_QWORD);
-__int64 GameRoutine_74c480(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_201f148[])();
 extern __int64 GameData_2240090;
@@ -14,7 +16,9 @@ __int64 AiDeploy_1274c20_alt1(__int64 a1) __asm__("AiDeploy_1274c20");
 __int64 game_map_748f80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_749500(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_74b3c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_74cd60(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 AIDeploy_1274c80_alt1(__int64 result, __int64 a2, unsigned int a3,
                               _DWORD* a4) __asm__("AIDeploy_1274c80");
 __int64 AIDeploy_1274e10_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
@@ -31,8 +35,12 @@ void Deploy_747800(_QWORD*);
 void GameHr_749500(__int64, __int64, int*);
 void GameRoutine_74b3c0_alt1(_QWORD*, __int64,
                              _DWORD*) __asm__("GameHr_74b3c0");
-void GameRoutine_74c480_alt1(__int64*) __asm__("GameRoutine_74c480");
-void GameRoutine_74cd60_alt1(__int64*) __asm__("GameRoutine_74cd60");
+void GameRoutine_74c480_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
+void GameRoutine_74cd60_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AIDeploy_Destructor(_QWORD* a1);

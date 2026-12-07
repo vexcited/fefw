@@ -31,7 +31,8 @@ __int64 GameHubData_dba5a0(__int64* a1, __int64 a2);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameHr_65c760(_QWORD);
 __int64 GameHubData_dbbb20(__int64* a1, __int64 a2);
 __int64 GameHubData_dbbd40_alt3(_QWORD* a1,
@@ -48,7 +49,9 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
 __int64 GameHubData_Unknown9_alt1(__int64 a1, __int64* a2,
                                   int a3) __asm__("GameHubData_Unknown9");
 __attribute__((swiftcall)) void LocatorDispos_db1e20(PSEUDO_X8, char* result);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_eb63d0();
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -74,8 +77,9 @@ __int64 GameHubData_db8640_alt1(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 __int64 GameHubData_db89d0_alt1(__int64 a1, char* a2, __int64 a3, __int64 a4,
                                 __int64 a5,
                                 __int64 a6) __asm__("GameHubData_db89d0");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 _QWORD* Manager_66cc20_alt1(__int64*, _QWORD*) __asm__("Manager_66cc20");
 __attribute__((swiftcall)) void
 LocatorDispos_db1e20_alt1(PSEUDO_X8,
@@ -103,8 +107,8 @@ __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameRoutine_65d6c0_alt1(_QWORD*) __asm__("GameHr_65d6c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(

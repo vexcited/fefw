@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BattleSide_Destructor(_QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_80e6f0(_QWORD, _QWORD);
 __int64 GameHr_80e800(_QWORD);
 __int64 MapInfo_825790(_QWORD*);
@@ -62,7 +64,8 @@ extern __int64 GameData_21cd108;
 extern __int64 GameData_21cd140;
 extern __int64 GameData_21ed0a0;
 extern __int64 GameData_22400f8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 void game_6e8720(__int64, __int64);
 __int64
 ProcMapSeqMind_760d00_alt1(long double a1) __asm__("ProcMapSeqMind_760d00");
@@ -77,8 +80,8 @@ void GameRoutine_122e9c0_alt1(_QWORD*) __asm__("GameHr_122e9c0");
 void GameRoutine_122f000_alt1(_QWORD*) __asm__("GameHr_122f000");
 void Image_72a260_alt1(__int64) __asm__("Image_72a260");
 void Image_72b080_alt1(__int64) __asm__("Image_72b080");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ProcMapSeqMind_760d00();
 
 __int64 ProcMapSeqMind_760d00()
@@ -704,7 +707,8 @@ __int64 ProcMapSeqMind_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 ProcMapSeqMind_Unknown18()

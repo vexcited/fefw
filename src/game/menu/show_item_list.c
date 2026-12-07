@@ -3,8 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 ObeliskDestinyMenuItem_1a06cc0(__int64, char*, char*);
 __int64 Se_80e330(_QWORD, _QWORD);
 __int64 ShowItemList_1a084d0_alt1(_QWORD,
@@ -45,7 +47,10 @@ extern __int64 (
     *game_menu_ShowItemList_CreateBindResult_lambda0_Destructor_ptr[])();
 extern __int64 (
     *game_menu_ShowItemList_CreateBindResult_lambda1_Destructor_ptr[])();
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_menu_ShowItemList_CreateBindResult_lambda0_Destructor(__int64 a1);
@@ -377,7 +382,7 @@ __int64 ShowItemList_1a084d0(__int64 a1, __int64* a2)
   *(_QWORD*)(v12 + 16) = 0;
   *(_QWORD*)(v12 + 24) = 0;
   *(_QWORD*)(v12 + 32) = 0;
-  result = GameRoutine_930b90(v12 - 24, a2 + 9);
+  result = _ZN4game4Unit9VariablesaSERKS1_(v12 - 24, a2 + 9);
   v14 = a2[17];
   *(_DWORD*)(v12 + 48) = *((_DWORD*)a2 + 36);
   *(_QWORD*)(v12 + 40) = v14;

@@ -56,7 +56,8 @@ __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64* game_map_MapRandom_instance__ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 ProcMapSeqSkill_91b020(__int16 a1, __int64 a2);
 
 void ProcMapSeqSkill_91a4d0(__int64 a1)
@@ -671,7 +672,7 @@ __int64 ProcMapSeqSkill_91b020(__int16 a1, __int64 a2)
         }
       }
     LABEL_21:
-      GameRoutine_60a310();
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
     }
     nn_os_LockMutex((__int64)&game_g_random_mutex);
     v10 = game_map_MapRandom_instance__ptr[0];

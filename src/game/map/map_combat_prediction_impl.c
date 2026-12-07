@@ -3,13 +3,17 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_6c9ab0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_950d50(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1f0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(void);
+void __attribute__((noreturn))
+_ZNSt3__120__throw_length_errorB8nn210108EPKc(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn)) GameRoutine_705570(void);
 __int64 MapCombatPrediction_19f2a10(__int64 a1, __int64 a2, __int64* a3);
 _QWORD* MapCombatPrediction_19f34f0_alt1(
@@ -23,9 +27,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool Unit_6c9ab0(_QWORD*, _DWORD*, unsigned __int16*);
-void GameRoutine_950d50_alt1(__int64*, _QWORD*) __asm__("GameRoutine_950d50");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_950d50_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -323,7 +329,7 @@ void MapCombatPrediction_19f3700(__int64* a1)
 
 void __attribute__((noreturn)) MapCombatPrediction_19f3a70()
 {
-  GameRoutine_60a1f0("vector");
+  _ZNSt3__120__throw_length_errorB8nn210108EPKc("vector");
 }
 
 #pragma GCC visibility pop

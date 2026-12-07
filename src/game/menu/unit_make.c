@@ -11,15 +11,21 @@ __int64 GameRoutine_14a3920(__int64);
 __int64 GameHr_155ca60(_QWORD);
 __int64 GameRoutine_155e140(_QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1563f90(_QWORD, _QWORD);
-__int64 GameRoutine_1564060(_QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+        _QWORD);
 __int64 GameRoutine_1630a00(_QWORD*);
 __int64 GameRoutine_16337a0();
 __int64 GameRoutine_179c320(_QWORD, _QWORD);
 __int64 GameRoutine_19170a0(_QWORD, _QWORD, _QWORD);
 __int64 spine_1917400(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 GameRoutine_7d1480(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -121,7 +127,9 @@ __int64 UnitMake_1630620(__int64 a1);
 __int64 UnitMake_1630d20(__int64 result, char a2);
 __int64 UnitMake_16328c0(__int64 result);
 __int64 UnitMake_16337a0(__int64 a1);
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 game_menu_16497b0(__int64, __int64);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
 extern __int64 game_GameGlobalData_unknown_;
@@ -573,7 +581,8 @@ __int64 UnitMake_1630780(__int64 a1)
   v3 = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, (__int64)&v6);
   if (v3 != 0) {
     v7_.v8 = nullptr;
-    GameRoutine_6680e0(v7_.v7, (_QWORD*)(v3 + 1248));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v7_.v7, (_QWORD*)(v3 + 1248));
     if (v7_.v8 == v7_.v7) {
       v4 = 32;
       goto LABEL_11;
@@ -1167,8 +1176,10 @@ LABEL_56:
     (*(void (**)(__int64))(*(_QWORD*)v28 + 16LL))(v28);
     std___1___shared_weak_count___release_weak(v28);
   }
-  GameRoutine_1564060(a1 + 464);
-  GameRoutine_1563f90(a1 + 440, *(_QWORD*)(a1 + 448));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      a1 + 464);
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 440, *(_QWORD*)(a1 + 448));
   v29 = *(_QWORD*)(a1 + 424);
   if (v29 != 0) {
     std___1___shared_weak_count___release_weak(v29);
@@ -1180,8 +1191,10 @@ LABEL_56:
     (*(void (**)(__int64))(*(_QWORD*)v30 + 16LL))(v30);
     std___1___shared_weak_count___release_weak(v30);
   }
-  GameRoutine_1564060(a1 + 360);
-  GameRoutine_1563f90(a1 + 336, *(_QWORD*)(a1 + 344));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      a1 + 360);
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 336, *(_QWORD*)(a1 + 344));
   v31 = *(_QWORD*)(a1 + 320);
   if (v31 != 0) {
     std___1___shared_weak_count___release_weak(v31);
@@ -1204,7 +1217,8 @@ LABEL_56:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 UnitMake_Unknown12(__int64 result)

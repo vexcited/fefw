@@ -27,7 +27,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_gameui_1590740(__int64*, int, int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 GameData_21c9608;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_740050();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_menu_anonymous_ProcCmdBtlEquipUnitSelectMenu_CreateBind_closure_Invoke(
@@ -267,7 +267,7 @@ void game_menu_anonymous_ProcCmdBtlEquipUnitSelectMenu_CreateBind_closure_Invoke
         }
         if (v12 != 0) {
           if (v12 >> 61 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v13 = fw_memory_HeapManager_Allocate_alt1(*v5, 8 * v12, 16, 0);
         }

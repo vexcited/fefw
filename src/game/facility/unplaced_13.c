@@ -6,7 +6,9 @@ struct PseudoSret {
   _QWORD words[3];
 };
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_facility_140cba0(PSEUDO_X8, __int64,
                                                       float32x4_t*);
 __attribute__((swiftcall)) void game_facility_140d5c0(PSEUDO_X8, __int64);
@@ -313,8 +315,8 @@ LABEL_58:
       v38 = LANES128(v48_.v48).n128_u8[0];
     }
     else if ((LANES128(v48_.v48).n128_u8[0] & 1) != 0) {
-      GameRoutine_64df20(v37, (__int64)v48_.v49,
-                         LANES128(v48_.v48).n128_u64[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v37, (__int64)v48_.v49, LANES128(v48_.v48).n128_u64[1]);
     }
     else {
       *v37 = v48_.v48;

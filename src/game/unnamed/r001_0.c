@@ -42,12 +42,15 @@ __int64 _ZN2nn6detail21UnexpectedDefaultImplEv_plt(long double, float,
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_59ed60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_603640(_QWORD);
-__int64 GameRoutine_682780(_QWORD);
+__int64 _Z15GameStub_603640j(_QWORD);
+__int64 _ZN4game7GetHeroEh(_QWORD);
 __int64 GameHr_689100(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_6ea8c0(_QWORD, long double);
-__int64 GameRoutine_6ead60(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
+__int64 _ZN4game8UnitPool4FindERKPKNS_10PersonDataERKNS_9ForceMaskE(_QWORD,
+                                                                    _QWORD);
 __int64 game_6f1f10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_6f20e0(_QWORD, _QWORD);
 __int64 GameRoutine_72a260(_QWORD);
@@ -73,7 +76,7 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 _DWORD* GameHr_5d76e0(float* a1, unsigned __int64 a2);
 void GameHr_660820(__int64 a1, __int64 a2);
 _QWORD* Image_72b6c0(_QWORD*);
-__int64 GameRoutine_603640_alt1(int) __asm__("GameRoutine_603640");
+__int64 GameRoutine_603640_alt1(int) __asm__("_Z15GameStub_603640j");
 __int64 Image_72b4a0(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 int strncmp(const char*, const char*, unsigned __int64);
@@ -94,8 +97,9 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64*, unsigned __int64*,
                                           const char*, unsigned __int64,
                                           __int64 (***)(), __int64, __int64,
                                           __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 bool GameHr_631e00(long double a1, long double a2);
 
 __int64 GameHr_597240(__int64 a1, __int64 a2, int a3, __int64 a4, __int64 a5,
@@ -1427,7 +1431,7 @@ __int64 GameHr_6648e0(__int64 result)
     if (GameData_21eea58 != 0) {
       *(_BYTE*)(GameData_21eea58 + 32) = 1;
     }
-    v4 = GameRoutine_682780(9);
+    v4 = _ZN4game7GetHeroEh(9);
     if (v4 != 0) {
       for (i = v4; i != 0; i = *(_QWORD*)(i + 624)) {
         v6 = i;
@@ -1439,7 +1443,8 @@ __int64 GameHr_6648e0(__int64 result)
         }
         v14 = v7;
         v13 = 241;
-        v8 = GameRoutine_6ead60(&v14, &v13);
+        v8 = _ZN4game8UnitPool4FindERKPKNS_10PersonDataERKNS_9ForceMaskE(&v14,
+                                                                         &v13);
         if (v8 != 0) {
           v9 = (__int64*)(v8 + 2104);
         LABEL_19:
@@ -1886,7 +1891,9 @@ __int64 GameHr_6c3050(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   else {
     *(_WORD*)(a1 + 1920) = 0;
   }
-  result = GameRoutine_6e3b50(a1 + 1896, *(_QWORD*)(a1 + 1904));
+  result =
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          a1 + 1896, *(_QWORD*)(a1 + 1904));
   *(_QWORD*)(a1 + 1976) = 0;
   *(_QWORD*)(a1 + 2000) = 0;
   *(_QWORD*)(a1 + 1912) = 0;
@@ -2918,7 +2925,7 @@ __int64 GameHr_7394a0(__int64 a1, long double a2)
   v3 = GameData_212cfd0[0];
   v4 = *GameData_212cfd0[0];
   if (*(_BYTE*)(*GameData_212cfd0[0] + 8) != 0) {
-    v5 = GameRoutine_6ea8c0(*GameData_212cfd0[0] + 8, a2);
+    v5 = _ZN4game8UnitPool3GetERKh(*GameData_212cfd0[0] + 8, a2);
     if (v5 != 0) {
       v6 = *(char*)(v5 + 585);
       *(_DWORD*)(v4 + 12) = *(char*)(v5 + 584);
@@ -2934,7 +2941,7 @@ __int64 GameHr_7394a0(__int64 a1, long double a2)
   if (*(_BYTE*)result == 0) {
     goto LABEL_32;
   }
-  result = GameRoutine_6ea8c0(result, v9);
+  result = _ZN4game8UnitPool3GetERKh(result, v9);
   if (result == 0) {
     goto LABEL_32;
   }

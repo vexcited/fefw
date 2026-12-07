@@ -12,7 +12,8 @@ __int64 CmdBtlSkipInput_1006910(__int64 result);
 
 __int64 Dialog_1649e50(__int64 result, const char*, char, char);
 
-__int64 GameRoutine_14c4c80();
+__int64
+_ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_115ProcGmapGateSeqENS2_5LabelEE9ApplyJumpEv();
 
 __int64 GameHr_14c4fc0();
 
@@ -656,7 +657,8 @@ LABEL_13:
       GameData_224ea90 = 0;
       GameData_224ea98 = (__int64)game_gmap_14c4e70;
       GameData_224e950 = 0;
-      GameData_224e958 = (__int64)GameRoutine_14c4c80;
+      GameData_224e958 = (__int64)
+          _ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_115ProcGmapGateSeqENS2_5LabelEE9ApplyJumpEv;
       GameData_224ea48 = 13;
       GameData_224ea88 = 13;
       GameData_224eac8 = 13;

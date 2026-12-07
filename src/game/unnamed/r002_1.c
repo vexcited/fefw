@@ -20,9 +20,9 @@ __int64 strcmp_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
-__int64 GameRoutine_65c580(_QWORD, _QWORD);
-__int64 GameRoutine_716d80(_QWORD, _QWORD);
-__int64 GameRoutine_7a86e0(_QWORD, _QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
+__int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD, _QWORD);
 float Height_7c4d10(__int64, float, float);
 __int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_90c9e0(_QWORD);
@@ -110,7 +110,7 @@ __int64 GameHr_90dac0(__int64 a1, __int64 a2)
     *(_DWORD*)(a1 + 104) = (v8 - v13) & ~((v8 - (int)v13) >> 31);
   }
   v15[1] = &GameData_1af8f9c;
-  result = GameRoutine_7a86e0(&GameData_1af8f9c, v13);
+  result = _ZN4game10HashStringEPKc(&GameData_1af8f9c, v13);
   v15[0] = result;
   if (GameData_21caab0 != 0) {
     return GameVariable_828dc0(*(_QWORD*)(GameData_21caab0 + 48), v15, 1);

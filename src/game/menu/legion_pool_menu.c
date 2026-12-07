@@ -44,8 +44,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-__attribute__((swiftcall)) void GameRoutine_1612340(PSEUDO_X8, __int64*,
-                                                    __int64*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control14MenuItemLegionEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, __int64*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 FloatingHelp_18af980(__int64, __int64*);
@@ -66,8 +67,9 @@ __int64 LegionPoolMenu_Unknown94(__int64 a1);
 bool game_menu_LegionPoolMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
                                                            __int64* a2,
                                                            __int64* a3);
-__attribute__((swiftcall)) void GameRoutine_15b71b0(PSEUDO_X8, __int64,
-                                                    __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 game_menu_PageTab_SetupImage(int*, __int64, __int64, unsigned int,
                                      unsigned int, unsigned int);
@@ -250,7 +252,8 @@ LABEL_6:
     v8 = *v4;
     v9 = v7;
     if (v8 != nullptr) {
-      GameRoutine_15b71b0((void*)(&v49_.v49), (__int64)v8, (__int64)&v47_.v47);
+      _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+          (void*)(&v49_.v49), (__int64)v8, (__int64)&v47_.v47);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -283,8 +286,8 @@ LABEL_6:
     v15 = *v11;
     v16 = v14;
     if (v15 != nullptr) {
-      GameRoutine_15b71b0((void*)((__int64*)&v47_.v47), (__int64)v15,
-                          (__int64)&v45_.v45);
+      _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+          (void*)((__int64*)&v47_.v47), (__int64)v15, (__int64)&v45_.v45);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -317,8 +320,8 @@ LABEL_6:
     v22 = *v18;
     v23 = v21;
     if (v22 != nullptr) {
-      GameRoutine_15b71b0((void*)((__int64*)&v45_.v45), (__int64)v22,
-                          (__int64)v56);
+      _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+          (void*)((__int64*)&v45_.v45), (__int64)v22, (__int64)v56);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v23 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -700,7 +703,8 @@ LABEL_12:
 LABEL_23:
   v17[0] = (__int64)"L_UnitEquipInfo/L_LegionInfo";
   v17[1] = 28;
-  GameRoutine_1612340((void*)(&f_.v22), (__int64*)(a1 + 848), v17);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control14MenuItemLegionEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&f_.v22), (__int64*)(a1 + 848), v17);
   result = f_.v23;
   if (f_.v23 == 0) {
     return;

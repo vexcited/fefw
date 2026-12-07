@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_fa4400(_QWORD);
+__int64 _Z21GameMapDestroy_fa4400m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_map_MapPanelSortie_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -64,7 +64,7 @@ __int64* GameRoutine_64dfe0_alt1(__int64* result,
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 game_map_fa3d40(__int64**, __int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_fa4400_alt1(_QWORD*) __asm__("GameRoutine_fa4400");
+void GameRoutine_fa4400_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_fa4400m");
 void PrimitiveDrawStack_f51430_alt1(__int64, __int64) __asm__(
     "PrimitiveDrawStack_f51430");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -1232,10 +1232,10 @@ void MapPanelSortie_fa3940(_QWORD* a1, __int64 a2)
 __int64 MapPanelSortie_Destructor(_QWORD* a1)
 {
   *a1 = game_map_MapPanelSortie_vtable;
-  GameRoutine_fa4400(a1[12]);
-  GameRoutine_fa4400(a1[9]);
-  GameRoutine_fa4400(a1[6]);
-  return GameRoutine_fa4400(a1[3]);
+  _Z21GameMapDestroy_fa4400m(a1[12]);
+  _Z21GameMapDestroy_fa4400m(a1[9]);
+  _Z21GameMapDestroy_fa4400m(a1[6]);
+  return _Z21GameMapDestroy_fa4400m(a1[3]);
 }
 
 void MapPanelSortie_DeletingDestructor(__int64 a1)

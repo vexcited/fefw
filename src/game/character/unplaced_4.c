@@ -18,7 +18,8 @@ extern _UNKNOWN GameData_21a6190;
 extern __int128 GameData_1a83610;
 extern __int128 GameData_21a6180;
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release(__int64);
 __int64 game_character_10fd8d0(_QWORD* a1, float32x4_t* a2, float32x4_t* a3,
                                float32x4_t* a4, float32x4_t* a5, _DWORD* a6);
@@ -889,7 +890,7 @@ game_character_1116460(PSEUDO_X8 x8_, __int128* a1, __int64 a2, float* a3,
   v9 = *(_QWORD*)(a2 + 32);
   if (v9 == 0) {
   LABEL_307:
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   result = (__int64)X8CALL_X0(
       _QWORD*,

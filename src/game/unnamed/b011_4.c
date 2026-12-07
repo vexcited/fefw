@@ -36,7 +36,7 @@ void __attribute__((noreturn)) String_60a1d0(_QWORD);
 
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 
 __int64 GameRoutine_d9d380(_QWORD, _QWORD, _QWORD);
 
@@ -434,7 +434,7 @@ unsigned __int64 GameHr_d9d380(__int64 a1, unsigned int a2, __int64 a3)
   else {
     v5 = a3 + 1;
   }
-  result = GameRoutine_7a86e0(v5);
+  result = _ZN4game10HashStringEPKc(v5);
   if (result != 0) {
     v7 = *(_QWORD*)(GameData_22127b0 + 96);
     if (v7 != 0 && *(_QWORD*)(GameData_22127b0 + 112) != 0) {

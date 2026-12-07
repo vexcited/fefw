@@ -27,7 +27,8 @@ extern __int64 (*GameData_1ffba90[])();
 extern __int64* GameData_212ea58;
 extern __int64* GameData_212f4e8[2];
 extern int GameData_221beb0;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 int8x16_t* ProcReinforceIsmStart_fb27e0();
 
 int8x16_t* ProcReinforceIsmStart_fb27e0()
@@ -377,7 +378,7 @@ LABEL_46:
                                     memory_order_relaxed);
         }
         if (v82_.v83 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(_QWORD*, __int64 (***)(void)))(*v82_.v83 + 48LL))(
             v82_.v83, &v88_.v88);

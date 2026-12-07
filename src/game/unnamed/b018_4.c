@@ -138,7 +138,7 @@ void GameHr_1418aa0();
 
 __int64 game_facility_141ff70();
 
-__int64 GameRoutine_1420000();
+__int64 _Z16GameStub_1420000m();
 
 __int64 GameHr_1420010();
 
@@ -148,9 +148,9 @@ __int64 __cxa_guard_release_plt(_QWORD);
 
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_65a7c0(_QWORD);
+__int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
 
-__int64 GameRoutine_7a8520(_QWORD);
+__int64 _ZN4game12HashString32EPKc(_QWORD);
 
 __int64 GameHr_141fb90(__int64 a1)
 {
@@ -191,7 +191,7 @@ __int64 GameHr_141fb90(__int64 a1)
     GameData_2243800 = 0;
     GameData_2243818 = 3;
     GameData_2243860 = 0;
-    GameData_2243868 = (__int64)GameRoutine_1420000;
+    GameData_2243868 = (__int64)_Z16GameStub_1420000m;
     GameData_2243808 = 0;
     GameData_2243810 = 0;
     GameData_2243840 = 0;
@@ -256,7 +256,7 @@ __int64 GameHr_141fb90(__int64 a1)
   *(_QWORD*)(v4 + 80) = 0;
   *(_QWORD*)v4 = v5 + 16;
   *(_QWORD*)(v4 + 8) = 0;
-  GameRoutine_65a7c0(v4);
+  _ZN4game8ProcInst8RegisterEv(v4);
   v7 = GameData_2132488;
   *(_BYTE*)(v4 + 160) = 0;
   *(_BYTE*)(v4 + 164) = 0;
@@ -288,7 +288,7 @@ __int64 GameHr_141fb90(__int64 a1)
   *(_QWORD*)(a1 + 40) = v4;
   *(_QWORD*)(v4 + 24) = "ProcStayScene";
   *(_QWORD*)(v4 + 32) = a1;
-  *(_DWORD*)(v4 + 140) = GameRoutine_7a8520("ProcStayScene");
+  *(_DWORD*)(v4 + 140) = _ZN4game12HashString32EPKc("ProcStayScene");
   *(_QWORD*)(v4 + 8) = &GameData_2243798;
   *(_QWORD*)(v4 + 16) = &GameData_2243798;
   *(_QWORD*)(v4 + 64) = 0;

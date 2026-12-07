@@ -4,8 +4,8 @@
 
 __int64 GameManager_a34a90(__int64, const char*, _DWORD*);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_5c02b0(_QWORD, _QWORD);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 snd_a33060(__int64, int, int, unsigned __int8, const char*,
                    const char*);
 extern __int64* game_sound_g_game_sound_ptr[5];
@@ -50,11 +50,11 @@ __int64 game_5de630(int* a1, _QWORD* a2, __int64 a3)
     }
   }
   v14 = a3;
-  GameRoutine_5c02b0(0, 2048);
-  GameRoutine_5c02c0(
+  _Z15GameStub_5c02b0v(0, 2048);
+  _Z15GameStub_5c02c0v(
       "TemporaryBuffer Allocation Failed. Allocation size : %d Byte.\n", v14);
-  GameRoutine_5c02c0("Current TemporaryBuffer Allocation : %d/%d.\n",
-                     *(_QWORD*)&a1[2 * *a1 + 4], *((_QWORD*)a1 + 5));
+  _Z15GameStub_5c02c0v("Current TemporaryBuffer Allocation : %d/%d.\n",
+                       *(_QWORD*)&a1[2 * *a1 + 4], *((_QWORD*)a1 + 5));
   return 0;
 }
 

@@ -15,9 +15,15 @@ __int64 ActionAttack_DeletingDestructor(_QWORD* a1);
 __int64 ActionAttack_Unknown2_alt1(_QWORD* a1) __asm__("ActionAttack_Unknown2");
 __int64 ActionAttack_Unknown7(__int64 result);
 __int64 GameRoutine_1061280(__int64 result, unsigned __int8, int, __int64);
-__int64 GameRoutine_1063460(_QWORD, _QWORD);
-__int64 GameRoutine_10635c0(_QWORD, _QWORD);
-__int64 GameRoutine_1063720(_QWORD, _QWORD);
+__int64
+    _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj15EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj16EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj41EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_10b64f0(_QWORD, _QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -27,14 +33,17 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64* GameData_212d448[9];
 struct PseudoSret GameRoutine_10691b0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_1063f60(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 char** ActionAttack_1063100_alt2(char** result) __asm__("ActionAttack_1063100");
 float game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1);
 float game_combat_ActionAttack_OnEnter_lambda2_CloneInto(__int64 a1,
                                                          __int64 a2);
 __int64 game_combat_ActionAttack_OnEnter_lambda3_Invoke_alt1(__int64 a1);
 __int64 game_combat_ActionAttack_OnEnter_lambda4_Invoke(__int64 a1);
-__int64 GameRoutine_106aeb0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj31EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_d2b5f0(_QWORD);
 __int64 game_combat_ActionAttack_OnEnter_lambda2_Clone_alt1(__int64) __asm__(
     "game_combat_ActionAttack_OnEnter_lambda2_Clone");
@@ -77,9 +86,10 @@ extern __int64 GameData_212d4f0[2];
 float game_combat_109acb0(_QWORD, _QWORD);
 void ActionAttack_1061280_alt1(__int64, unsigned __int8, int, __int64,
                                long double) __asm__("ActionAttack_1061280");
-void __attribute__((noreturn)) GameRoutine_60a310(void);
 void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD) __asm__("GameRoutine_60a310");
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ActionAttack_Unknown5(__int64 a1);
 __int64 ActionAttack_1061280(__int64 result, unsigned __int8 a2, int a3,
                              __int64 a4);
@@ -93,11 +103,17 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_1063460_alt1(__int64*, _QWORD*) __asm__("GameRoutine_1063460");
-void GameRoutine_10635c0_alt1(__int64*, _QWORD*) __asm__("GameRoutine_10635c0");
-void GameRoutine_1063720_alt1(__int64*, _QWORD*) __asm__("GameRoutine_1063720");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_1063460_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj15EEENS_9allocatorIS5_"
+    "EEE13emplace_frontIJRS5_EEEvDpOT_");
+void GameRoutine_10635c0_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj16EEENS_9allocatorIS5_"
+    "EEE13emplace_frontIJRS5_EEEvDpOT_");
+void GameRoutine_1063720_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj41EEENS_9allocatorIS5_"
+    "EEE12emplace_backIJRS5_EEEvDpOT_");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ActionAttack_Unknown2(_QWORD* a1);
@@ -593,7 +609,7 @@ LABEL_65:
         v199_.v199[0] = v6;
         v56 = *(_QWORD*)(v54 + 64);
         if (v56 == 0) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v56 + 48LL))(v56, v199_.v199);
         if ((*(_DWORD*)v54 & 0x80000000) != 0) {

@@ -11,14 +11,17 @@ extern __int64 (*GameData_2101d50[])();
 extern __int64 (*game_gameui_control_MenuItemAnimal_vtable[])();
 extern __int64 (*ui_control_MenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
 __int64*
 MenuItemAnimal_18952e0_alt2(__int64* result) __asm__("MenuItemAnimal_18952e0");
 __int64
 MenuItemAnimal_Destructor_alt1(_QWORD* a1) __asm__("MenuItemAnimal_Destructor");
 __attribute__((swiftcall)) void Element_1885a60(PSEUDO_X8, _QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_15d4100(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 Element_1885bc0(_QWORD, _QWORD);
 __int64 ui_control_18855c0(__int64 result, _QWORD*);
 __int64 GameRoutine_18ae4d0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -35,8 +38,9 @@ __int64
 MenuItemAnimal_1895910_alt1(__int64 result,
                             __int64* a2) __asm__("MenuItemAnimal_1895910");
 __attribute__((swiftcall)) void
-GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_15d4100");
+GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEE"
+    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64 Element_1885bc0_alt1(__int64, __int64*) __asm__("Element_1885bc0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -78,8 +82,8 @@ void Util_157f4e0(__int64*, __int64, __int64);
 void MenuItemAnimal_18952e0_alt1(__int64*) __asm__("MenuItemAnimal_18952e0");
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

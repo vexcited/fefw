@@ -8,7 +8,9 @@ __int64 game_111ef70(_QWORD, const char*, ...);
 __int64 GameHr_111f130(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_111f220(_QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_111f310(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_111f3e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_65f7a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_65f9a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6616e0(_QWORD, _QWORD);
@@ -24,7 +26,8 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ee68[4];
 extern int GameData_220f8d0;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_combat_PhotoSpots_PhotoSpots(_QWORD* a1);
 _QWORD* PhotoSpots_Destructor(_QWORD* result);
 __int64 game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke_alt1(
@@ -47,8 +50,8 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 void GameRoutine_111f220_alt1(__int64, const char*, float*,
                               float) __asm__("GameHr_111f220");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke(__int64 a1, __int64 a2);
@@ -90,7 +93,8 @@ __int64 game_combat_PhotoSpots_PhotoSpots(_QWORD* a1)
   v6_.v7 = v6_.v6;
   v8_.v8[0] = GameData_1fdb9c8;
   v8_.v8[1] = a1;
-  GameRoutine_111f3e0(v8_.v8, v2 + 16);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
+      v8_.v8, v2 + 16);
   if (v8_.v9 == v8_.v8) {
     v3 = 32;
   }

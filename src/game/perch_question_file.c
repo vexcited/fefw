@@ -15,7 +15,7 @@ extern __int64* GameData_212ccf0[41];
 extern __int64 GameData_224adc0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_224add0;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void PerchQuestionFile_Unknown4();
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
@@ -335,7 +335,7 @@ void PerchQuestionFile_Unknown4()
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v33 = fw_memory_HeapManager_Allocate(*v22, 8 * primeEm, 16, 0);
     v34 = GameData_224adb0;

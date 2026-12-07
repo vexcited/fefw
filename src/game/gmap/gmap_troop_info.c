@@ -12,7 +12,8 @@ __int64 game_gmap_1655e80(__int64);
 extern __int64 (*GameData_2075e48[])();
 extern __int64* GameData_212c790;
 extern __int64 GameData_22416c0;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_gmap_GmapTroopInfo_Setup(__int64 a1, __int64* a2);
 
 __int64 game_gmap_GmapTroopInfo_Setup(__int64 a1, __int64* a2)
@@ -176,7 +177,7 @@ LABEL_11:
     if (*v21 == v14) {
       v40 = *v17;
       if (v37_.v38 == nullptr) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(_QWORD*, __int64*))(*v37_.v38 + 48LL))(v37_.v38, &v40);
     }

@@ -32,7 +32,8 @@ float GameRoutine_e9f200_alt1(_QWORD) __asm__("game_e9f200");
 float game_combat_e401e0(float*, float*);
 float game_combat_e401e0_alt1(_QWORD, _QWORD) __asm__("game_combat_e401e0");
 void CombatLegionManager_e2ddb0(__int64, __int64, __int64);
-void GameRoutine_e3b650(__int64*, _QWORD*);
+void _ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64*, _QWORD*);
 void game_e9f200(__int64);
 __int64 LegionStateBattleFighter_e3a100(__int64 a1);
 unsigned __int64 LegionStateBattleFighter_e3ae20(__int64 a1, unsigned int** a2,
@@ -2050,7 +2051,8 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     }
     do {
       if ((LegionStateBattleFighter_e3b0b0(a1, *(_DWORD*)v13) & 1) != 0) {
-        GameRoutine_e3b650(&f_.v34, v13);
+        _ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+            &f_.v34, v13);
       }
       ++v13;
     } while (v13 != v14);
@@ -2102,7 +2104,8 @@ void LegionStateBattleFighter_Unknown3(__int64 a1)
     }
     do {
       if ((LegionStateBattleFighter_e3b0b0(a1, *(_DWORD*)v31) & 1) != 0) {
-        GameRoutine_e3b650(&f_.v34, v31);
+        _ZNSt3__16vectorIN4game16UnrecoveredValueILj5ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+            &f_.v34, v31);
       }
       ++v31;
     } while (v31 != v32);

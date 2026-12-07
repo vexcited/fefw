@@ -11,7 +11,7 @@ __int64 GameHr_634d80(__int64, __int64);
 __int64 GameRoutine_ce5d20(__int64, __int64, __int64, __int64, unsigned __int64,
                            char);
 __int64 GameHr_ce6740(__int64, __int64);
-__int64 GameRoutine_ecb40(void);
+__int64 _Z14GameStub_ecb40v(void);
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_cutscene_17ffbf0(__int64, unsigned __int64);
@@ -497,7 +497,7 @@ __int64 game_cutscene_1811840(__int64 result)
   v2 = *(_QWORD*)(GameData_21c6978 + 32);
   if (*(_QWORD*)(GameData_21c6978 + 24) == v2) {
     v3 = 0;
-    result = GameRoutine_ecb40(),
+    result = _Z14GameStub_ecb40v(),
     v40 = COERCE_AS(__typeof__(v40),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v61 = COERCE_AS(__typeof__(v61),
@@ -508,7 +508,7 @@ __int64 game_cutscene_1811840(__int64 result)
   }
   else {
     v3 = *(_QWORD*)(v2 - 8);
-    result = GameRoutine_ecb40(),
+    result = _Z14GameStub_ecb40v(),
     v40 = COERCE_AS(__typeof__(v40),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v61 = COERCE_AS(__typeof__(v61),

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 HubCharacterNatives_ceca80(_QWORD, _QWORD, _QWORD);
 __int64 game_d8cf60(_QWORD);
 __int64 MapObjectModule_a7d120(_QWORD);
@@ -1275,7 +1277,8 @@ __int64 ProcHubSeqAreaChangePlayer_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 float ProcHubSeqAreaChangePlayer_Unknown3(__int64 a1)

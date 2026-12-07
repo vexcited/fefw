@@ -5,7 +5,9 @@
 __int64 BasicMenuCursor_16de1f0(_QWORD, _QWORD, _QWORD);
 __int64 BasicMenu_16dd8b0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_717660(_QWORD);
-__int64 GameRoutine_7209e0(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj105EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 Impl_717b40(_QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -97,7 +99,8 @@ __int64 game_data_9cf4a0(__int64 a1)
   v14 = *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + GameData_212cfa0 + 8) +
         *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + GameData_212cfa0);
   if (v10 == v14) {
-    GameRoutine_7209e0(GameData_212cfa0);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj105EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        GameData_212cfa0);
     v8 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + v7);
     v14 = *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + v7 + 8) +
           *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + v7);

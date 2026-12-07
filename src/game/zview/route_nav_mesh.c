@@ -48,7 +48,8 @@ extern __int64* snd_g_fileIndex_ptr[2];
 extern __int64 GameData_220f8b0;
 extern __int64 game_script_hub_g_frame_counter;
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_fe74e0(void);
 __int64 RouteNavMesh_Destructor(__int64 a1);
 __attribute__((swiftcall)) void
@@ -102,8 +103,8 @@ dtTileCache_addBoxObstacle_alt1(__int64, _DWORD*, _DWORD*, _DWORD*,
 __int64 dtTileCache_addObstacle_alt1(__int64, _DWORD*, _DWORD*, float,
                                      float) __asm__("dtTileCache_addObstacle");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_fe74e0_alt1() __asm__("GameRoutine_fe74e0");
 void RouteNavMesh_Unknown5(_QWORD* a1);

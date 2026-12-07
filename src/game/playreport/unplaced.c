@@ -28,7 +28,8 @@ extern __int64 GameData_2240f60;
 extern __int64 game_GameModeData_instance_;
 int __cxa_guard_acquire(__int64);
 int strcmp(const char*, const char*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release(__int64);
 void nn_prepo_PlayReport_Clear(__int64);
 void game_playreport_13108c0(__int64 a1, unsigned __int64** a2);
@@ -488,7 +489,7 @@ LABEL_62:
         v62 = v42;
         v63 = v41;
         if (v45_.v48 == nullptr) {
-          GameRoutine_60a310(),
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
               v36 = COERCE_AS(__typeof__(v36),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v37 = COERCE_AS(__typeof__(v37),

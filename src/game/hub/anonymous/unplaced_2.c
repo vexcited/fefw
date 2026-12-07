@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_d8bf80();
-__int64 GameRoutine_d8c140();
+__int64
+_ZN4game21ProcJumpableSingletonINS_3hub12_GLOBAL__N_114ProcHubSeqPlayENS2_5LabelEE9ApplyJumpEv();
 __int64 GameHr_d8c2c0();
 __int64 GameHr_d8c6e0();
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
@@ -142,7 +143,8 @@ __int64 game_hub_anonymous_d8bc80(__int64 a1)
     GameData_22125a8 = 0;
     GameData_22125b0 = 0;
     GameData_22125d8 = 0;
-    GameData_22125e0 = (__int64)GameRoutine_d8c140;
+    GameData_22125e0 = (__int64)
+        _ZN4game21ProcJumpableSingletonINS_3hub12_GLOBAL__N_114ProcHubSeqPlayENS2_5LabelEE9ApplyJumpEv;
     GameData_22125b8 = 0;
     GameData_22125c0 = 0;
     GameData_22125c8 = 0;

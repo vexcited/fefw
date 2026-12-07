@@ -70,7 +70,7 @@ void GameRoutine_1038a60(__int64, _QWORD*, unsigned __int64, __int64,
 void GameRoutine_1596140(__int64, const char*);
 void LayoutAccessor_155e830(__int64*, char);
 void __attribute__((noreturn)) GameRoutine_1038a40();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __n128 QuestIconList_Unknown3_alt1(_QWORD* a1, __int64 a2,
                                    int* a3) __asm__("QuestIconList_Unknown3");
 void QuestIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
@@ -544,7 +544,7 @@ void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3)
           }
           if (v27 != 0) {
             if (v27 > v14) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v28 = fw_memory_HeapManager_Allocate_alt2(fw_memory_g_heap_manager,
                                                       88 * v27, 16, 0);

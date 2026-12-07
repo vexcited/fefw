@@ -87,7 +87,8 @@ bool GameHr_748d40(__int64, int, int);
 bool game_HasSkill(_QWORD*, _DWORD*);
 bool game_map_784840(_QWORD*, int, int, long double);
 char* GameHr_6fb960(__int64, __int64);
-char* GameRoutine_6e7840(char*, char*, char*);
+char* _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+    char*, char*, char*);
 const char* GameHr_156bee0(const char* result, __int64, __int64, __int64, char,
                            float, float);
 extern _DWORD GameData_1a82d70[4];
@@ -156,7 +157,7 @@ void game_gameui_18ae960(_QWORD*, char);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 void ProcMapSeqBattle_7b6e80(__int64, __int64, unsigned int, unsigned int,
                              float32x4_t);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_cdcc10();
 void __attribute__((noreturn)) String_60a250(const char*);
 void __cxa_guard_release(__int64);
@@ -1089,7 +1090,9 @@ __int64 game_map_7857c0(__int64 result, int* a2, int* a3, _QWORD* a4,
       }
       a5 -= v23;
       v11 -= v17;
-      v29 = (int*)GameRoutine_6e7840((char*)v18, (char*)a2, (char*)a3),
+      v29 = (int*)
+          _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
+              (char*)v18, (char*)a2, (char*)a3),
       v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v31 = v29;
       if (v23 + v17 >= a5 + v11) {
@@ -3101,7 +3104,7 @@ void game_map_f55a00(__int64 a1, unsigned __int64 a2)
     }
     if (v12 != 0) {
       if (v12 >> 60 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v13 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v12, 16, 0);

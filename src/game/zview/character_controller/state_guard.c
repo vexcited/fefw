@@ -9,7 +9,9 @@ __attribute__((swiftcall)) void GameRoutine_d56ba0(PSEUDO_X8, _QWORD, _QWORD,
 __attribute__((swiftcall)) void GameRoutine_d57000(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_cfa2a0(long double);
-__int64 GameRoutine_d47980(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+        _QWORD, _QWORD);
 __int64 GameHr_d4eca0(_QWORD, _QWORD);
 __int64 GameRoutine_edea70(__int64, float, float);
 __int64 GameRoutine_edede0(__int64, float, float, float);
@@ -38,8 +40,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ed48[5];
 void StateGuard_f4fdb0(_QWORD* a1);
 __n128 StateGuard_f4feb0_alt1(_QWORD* a1) __asm__("StateGuard_f4feb0");
-_QWORD* GameRoutine_d47980_alt1(__int64*,
-                                _QWORD*) __asm__("GameRoutine_d47980");
+_QWORD* GameRoutine_d47980_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_"
+    "9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_");
 __attribute__((swiftcall)) void game_zview_d56ba0(PSEUDO_X8, __int64, __int64,
                                                   float);
 __attribute__((swiftcall)) void game_zview_d57000(PSEUDO_X8, _QWORD, _QWORD,

@@ -6,7 +6,7 @@ _QWORD* GameHr_16d88b0(__int64, __int64, const char*, __int64, __int64,
                        __int64);
 _QWORD* GameHr_9d1500(__int64, __int64, const char*, __int64, __int64, __int64);
 _QWORD* ObeliskDestinyMenuItem_1a06060(_QWORD* result, int*, char);
-__int64 GameRoutine_930b90(__int64, __int64);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 extern __int64 (*GameData_209a688[])();
 extern __int64 (*GameData_209a808[])();
 extern __int64 (*GameData_209bb68[])();
@@ -17,7 +17,8 @@ extern __int64* GameData_212ceb0;
 extern __int64* GameData_212dcd0;
 extern __int64* game_g_empty_item_ptr;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_6e3b50(__int64, _QWORD*);
+void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_16d8030(__int64 a1);
 __int64 game_facility_16da080(__int64 a1);
@@ -144,7 +145,8 @@ LABEL_16:
   f_.v35 = nullptr;
   f_.v30 = &f_.v31;
   f_.v31 = nullptr;
-  GameRoutine_930b90((__int64)&f_.v28, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&f_.v28,
+                                  (__int64)GameData_212c8b0[0]);
   v14 = *(_DWORD*)(v10 + 8);
   f_.v37 = 0;
   f_.v36 = v14;
@@ -158,7 +160,8 @@ LABEL_16:
   else {
     LOWORD(f_.v33) = 0;
   }
-  GameRoutine_6e3b50((__int64)&f_.v30, f_.v31);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v30, f_.v31);
   f_.v31 = nullptr;
   f_.v32 = 0;
   f_.v30 = &f_.v31;
@@ -177,7 +180,8 @@ LABEL_16:
   else {
     v15 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&f_.v30, v15);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v30, v15);
   v17 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*v9 + 64) +
                               8LL * (*(_DWORD*)(a1 + 96) & 0xFFF)) +
                    24LL);
@@ -198,7 +202,8 @@ LABEL_16:
   f_.v35 = nullptr;
   f_.v30 = &f_.v31;
   f_.v31 = nullptr;
-  GameRoutine_930b90((__int64)&f_.v28, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&f_.v28,
+                                  (__int64)GameData_212c8b0[0]);
   v19 = *(_DWORD*)(v17 + 12);
   f_.v37 = 0;
   f_.v36 = v19;
@@ -212,7 +217,8 @@ LABEL_16:
   else {
     LOWORD(f_.v33) = 0;
   }
-  GameRoutine_6e3b50((__int64)&f_.v30, f_.v31);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v30, f_.v31);
   f_.v31 = nullptr;
   f_.v32 = 0;
   f_.v30 = &f_.v31;
@@ -231,7 +237,8 @@ LABEL_16:
   else {
     v20 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&f_.v30, v20);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v30, v20);
   v22 = *(_QWORD*)(*v9 + 64);
   if ((*(_DWORD*)(*(_QWORD*)(*(_QWORD*)(v22 +
                                         8LL * (*(_DWORD*)(a1 + 96) & 0xFFF)) +
@@ -271,7 +278,8 @@ LABEL_16:
   f_.v35 = nullptr;
   f_.v30 = &f_.v31;
   f_.v31 = nullptr;
-  GameRoutine_930b90((__int64)&f_.v28, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&f_.v28,
+                                  (__int64)GameData_212c8b0[0]);
   f_.v36 = 0;
   f_.v37 = v23;
   ObeliskDestinyMenuItem_1a06060(v4 + 193, (int*)f_.v27, 0);
@@ -284,7 +292,8 @@ LABEL_16:
   else {
     LOWORD(f_.v33) = 0;
   }
-  GameRoutine_6e3b50((__int64)&f_.v30, f_.v31);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v30, f_.v31);
   f_.v31 = nullptr;
   f_.v32 = 0;
   f_.v30 = &f_.v31;
@@ -303,7 +312,8 @@ LABEL_16:
   else {
     v25 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&f_.v30, v25);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v30, v25);
   return 12;
 }
 
@@ -417,7 +427,8 @@ LABEL_16:
   f_.v27 = nullptr;
   f_.v22 = &f_.v23;
   f_.v23 = nullptr;
-  GameRoutine_930b90((__int64)&f_.v20, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&f_.v20,
+                                  (__int64)GameData_212c8b0[0]);
   v12 = *(_DWORD*)(a1 + 96);
   f_.v29 = 0;
   f_.v28 = v12;
@@ -431,7 +442,8 @@ LABEL_16:
   else {
     LOWORD(f_.v25) = 0;
   }
-  GameRoutine_6e3b50((__int64)&f_.v22, f_.v23);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v22, f_.v23);
   f_.v23 = nullptr;
   f_.v24 = 0;
   f_.v22 = &f_.v23;
@@ -450,7 +462,8 @@ LABEL_16:
   else {
     v13 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&f_.v22, v13);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v22, v13);
   v15 = *(unsigned __int16*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                                         8LL * (*(_DWORD*)(a1 + 96) & 0xFFF)) +
                              752LL);
@@ -471,7 +484,8 @@ LABEL_16:
   f_.v27 = nullptr;
   f_.v22 = &f_.v23;
   f_.v23 = nullptr;
-  GameRoutine_930b90((__int64)&f_.v20, (__int64)GameData_212c8b0[0]);
+  _ZN4game4Unit9VariablesaSERKS1_((__int64)&f_.v20,
+                                  (__int64)GameData_212c8b0[0]);
   f_.v28 = 0;
   f_.v29 = v15;
   ObeliskDestinyMenuItem_1a06060(v4 + 193, (int*)f_.v19, 0);
@@ -484,7 +498,8 @@ LABEL_16:
   else {
     LOWORD(f_.v25) = 0;
   }
-  GameRoutine_6e3b50((__int64)&f_.v22, f_.v23);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v22, f_.v23);
   f_.v23 = nullptr;
   f_.v24 = 0;
   f_.v22 = &f_.v23;
@@ -503,7 +518,8 @@ LABEL_16:
   else {
     v17 = nullptr;
   }
-  GameRoutine_6e3b50((__int64)&f_.v22, v17);
+  _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+      (__int64)&f_.v22, v17);
   return 12;
 }
 

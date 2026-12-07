@@ -12,10 +12,10 @@ extern __int16* GameData_21344c0[16];
 __int64 snd_1056a0(__int64, __int64, __int64, ...);
 __int64 snd_106040(void);
 struct PseudoSret GameRoutine_10df70(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_112290(_QWORD, float);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD, float);
 __int64 GameRoutine_118df0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_118ff0(_QWORD);
+__int64 _Z15GameStub_118ff0m(_QWORD);
 __int64 GameRoutine_1678f0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
@@ -34,17 +34,22 @@ __int64 GameHr_2a7520(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a7620(_QWORD);
 __int64 GameHr_2a76e0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a36650(void);
-__int64 GameRoutine_a3a260(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a3a3a0(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void timeline_c3e0(PSEUDO_X8, _QWORD, _QWORD, _BYTE*,
                                               _QWORD);
-_QWORD* GameRoutine_a3a3a0_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_a3a3a0");
+_QWORD* GameRoutine_a3a3a0_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__"
+    "assign_no_aliasILb1EEERS7_PKcm");
 __attribute__((swiftcall)) void snd_190340(PSEUDO_X8, unsigned __int8*,
                                            unsigned int, int);
-__int64*
-GameRoutine_a3a260_alt1(__int64*, __int64,
-                        unsigned __int64) __asm__("GameRoutine_a3a260");
+__int64* GameRoutine_a3a260_alt1(__int64*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__"
+    "assign_no_aliasILb0EEERS7_PKcm");
 __int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
 extern __int64* snd_g_memory_ptr[2];
 int strcmp(const char*, const char*);
@@ -57,7 +62,9 @@ __attribute__((swiftcall)) void FileManager_10df70(PSEUDO_X8, __int64, __int64,
 __int64 Crc32List_118df0(__int64, __int64, __int64, __int64, __int64);
 __int64 GameHr_1678f0(__int64, __int64, __int64, int, int);
 __int64 GameRoutine_106040_alt1(__int64, _QWORD*) __asm__("snd_106040");
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 GameRoutine_190200_alt1(__int64, char*) __asm__("GameHr_190200");
 __int64 memset(__int64, int, unsigned __int64);
 __int64 nn_os_LockMutex(__int64);
@@ -193,19 +200,19 @@ __int64 GameHr_105c80(__int64 a1, const char* a2, char* a3, const char* a4)
       snd_1056a0(v45 + 24, 256, (__int64)"%s.bfsar", a4);
       snd_1056a0(v45 + 48, 256, (__int64)"%s.bin", a4);
       snd_1056a0(v45 + 72, 256, (__int64)"%s.fsid.bin", a4);
-      v46 = GameRoutine_118ff0(*(_QWORD*)(a1 + 32));
+      v46 = _Z15GameStub_118ff0m(*(_QWORD*)(a1 + 32));
       v47 = GameRoutine_190240_alt1(v45 + 24);
       FileManager_10df70((void*)((__int64)v55), v46, v47, 0x20u);
       GameRoutine_112180_alt1(v45 + 96, (__int64)v55);
       v48 = snd_fnd_WeakHandle_get(v45 + 96);
       (*(void (**)(__int64))(*(_QWORD*)v48 + 40LL))(v48);
-      v49 = GameRoutine_118ff0(*(_QWORD*)(a1 + 32));
+      v49 = _Z15GameStub_118ff0m(*(_QWORD*)(a1 + 32));
       v50 = GameRoutine_190240_alt1(v45 + 48);
       FileManager_10df70((void*)((__int64)v55), v49, v50, 0x20u);
       GameRoutine_112180_alt1(v45 + 112, (__int64)v55);
       v51 = snd_fnd_WeakHandle_get(v45 + 112);
       (*(void (**)(__int64))(*(_QWORD*)v51 + 40LL))(v51);
-      v52 = GameRoutine_118ff0(*(_QWORD*)(a1 + 32));
+      v52 = _Z15GameStub_118ff0m(*(_QWORD*)(a1 + 32));
       v53 = GameRoutine_190240_alt1(v45 + 72);
       FileManager_10df70((void*)((__int64)v55), v52, v53, 0x20u);
       GameRoutine_112180_alt1(v45 + 128, (__int64)v55);

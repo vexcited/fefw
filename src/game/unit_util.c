@@ -23,7 +23,8 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_TransporterConst_List_instance_;
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 UnitUtil_1211e40(__int64 result);
 __int64 UnitUtil_1212140(unsigned __int64 a1);
 __int64 UnitUtil_12122d0(__int64* a1);
@@ -91,9 +92,9 @@ extern int GameData_21ee228;
 unsigned int* TroopMgr_1346380();
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) GameRoutine_89d1c0();
 __attribute__((swiftcall)) void
 game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
@@ -339,7 +340,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
                   if (v33 != 0) {
                     if (v33 >> 61 != 0) {
                     LABEL_134:
-                      GameRoutine_60a210();
+                      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                     }
                     v34 = fw_memory_HeapManager_Allocate(
                         *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v33, 16, 0);
@@ -1862,7 +1863,7 @@ __int64 UnitUtil_1213180(__int64 result, __int64 a2)
             v19 = *(_QWORD*)(*(_QWORD*)(v9 + 64) + 8LL * (*v7 & 0xFFF));
             if (v11 == 0) {
             LABEL_10:
-              GameRoutine_60a310(v11, a2);
+              _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v11, a2);
             }
             result = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v11 + 48LL))(
                 v11, &v19);
@@ -2222,7 +2223,7 @@ __int64 game_UnitUtil_UniqueMap_Commit_lambda0_Invoke_1216570(__int64 result,
       ((1LL << *(_BYTE*)(v4 + 72)) & 0xE01F) != 0) {
     v5 = *(_QWORD**)(*(_QWORD*)(result + 16) + 32LL);
     if (v5 == nullptr) {
-      GameRoutine_60a310(result, a2);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(result, a2);
     }
     v6 = *(_QWORD*)(result + 8);
     result = (__int64)X8CALL_X0(
@@ -2267,7 +2268,7 @@ __int64 game_UnitUtil_UniqueMap_Commit_lambda1_Invoke(__int64 result,
         ((1LL << *(_BYTE*)(v3 + 72)) & 0xE01F) != 0) {
       v4 = *(_QWORD**)(*(_QWORD*)(result + 16) + 32LL);
       if (v4 == nullptr) {
-        GameRoutine_60a310(result, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(result, a2);
       }
       v5 = *(_QWORD*)(result + 8);
       result = (__int64)X8CALL_X0(

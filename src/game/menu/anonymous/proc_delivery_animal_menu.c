@@ -8,13 +8,17 @@ struct PseudoSret {
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_171e560(_QWORD);
-__int64 GameRoutine_171e690(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 __int64 game_menu_AnimalPoolMenu_OnInit(__int64*);
 __int64 GameRoutine_1862ec0(_QWORD, _QWORD);
 __int64 GameHr_19efcc0(_QWORD, _QWORD);
 __int64 GameHr_1a06b90(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
-__int64 GameRoutine_930b90(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
+__int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_9d0620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -80,7 +84,8 @@ extern __int64* game_g_empty_item_ptr;
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 game_gameui_MenuAnimator_instance_;
 struct PseudoSret LayoutAccessor_1560070(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874500(void);
 __int64 ProcDeliveryAnimalMenu_Unknown57(__int64 a1, __int64* a2);
 void ProcDeliveryAnimalMenu_Unknown85_alt1(__int64 a1) __asm__(
@@ -94,7 +99,9 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_171e560_alt1(__int64) __asm__("GameRoutine_171e560");
 __int64 GameRoutine_1862240_alt1(__int64, __int64) __asm__("game_menu_1862240");
-__int64 GameRoutine_930b90_alt1(__int64, __int64) __asm__("GameRoutine_930b90");
+__int64
+GameRoutine_930b90_alt1(__int64,
+                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64
@@ -117,8 +124,13 @@ char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_157a1e0_alt1(__int64*, unsigned int*, unsigned __int8, char,
                               char, char, char) __asm__("game_gameui_157a1e0");
-void GameRoutine_171e690_alt1(__int64*, _QWORD*) __asm__("GameRoutine_171e690");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_171e690_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 void ObeliskDestinyMenuItem_1a06b90(_QWORD*, __int64, int);
@@ -151,8 +163,8 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt2(
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 void LayoutAccessor_1562060_alt2(__int64*, const char*,
                                  const char*) __asm__("LayoutAccessor_1562060");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");

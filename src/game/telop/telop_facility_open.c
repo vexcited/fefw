@@ -10,9 +10,12 @@ extern __int64 game_g_game_setting;
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 TelopFacilityOpen_Unknown37(_QWORD* a1);
 __int64 TelopFacilityOpen_Unknown43(__int64 a1);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_1388320(PSEUDO_X8, __int64,
-                                                    __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
@@ -171,7 +174,8 @@ void TelopFacilityOpen_Unknown33(__int64* a1)
     LODWORD(v64_.v64) = *(_DWORD*)(v5 - 16);
     if (&v64_.v64 != (__int64*)(v5 - 16)) {
       if ((*(_BYTE*)(v5 - 8) & 1) != 0) {
-        GameRoutine_64df20(&v64_.v65, *(_QWORD*)(v5 + 8), *(_QWORD*)v5);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            &v64_.v65, *(_QWORD*)(v5 + 8), *(_QWORD*)v5);
       }
       else {
         v6 = *(_QWORD*)(v5 - 8);
@@ -315,7 +319,8 @@ LABEL_28:
       LODWORD(v64_.v64) = *(_DWORD*)v29;
       if (v29 != &v64_.v64) {
         if ((*(_BYTE*)v31 & 1) != 0) {
-          GameRoutine_64df20(&v64_.v65, v29[3], v29[2]);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+              &v64_.v65, v29[3], v29[2]);
         }
         else {
           v32 = *v31;
@@ -554,7 +559,8 @@ LABEL_28:
       v56 = *v53;
       v57 = v55;
       if (v56 != 0) {
-        GameRoutine_1388320((void*)(&v64_.v64), v56, (__int64)&v73_.v73);
+        _ZN2ui6Layout10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+            (void*)(&v64_.v64), v56, (__int64)&v73_.v73);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v57 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -26,7 +26,7 @@ __int64 game_6c6ec0(__int64);
 
 __int64 game_Unit_AutoGrowMasteryLevel(__int64, __int64*);
 
-__int64 GameRoutine_6d2380(_QWORD);
+__int64 _ZN4game4Unit13Unknown6d2380Ev(_QWORD);
 
 __int64 game_6e4de0(_QWORD);
 
@@ -171,7 +171,7 @@ LABEL_18:
   game_6e5480(v27_.v27);
   GameHr_6c3050(a1, v11, v12, v13, v14, v15);
   game_Unit_AutoGrowMasteryLevel(a1, v27_.v27);
-  result = GameRoutine_6d2380(a1);
+  result = _ZN4game4Unit13Unknown6d2380Ev(a1);
   v17 = *(_DWORD*)(a1 + 416);
   if ((v17 & 0x10000000) == 0) {
     *(_DWORD*)(a1 + 416) = v17 | 0x10000000;

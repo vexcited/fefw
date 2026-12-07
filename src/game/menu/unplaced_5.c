@@ -52,7 +52,8 @@ unsigned __int64 strlen(const char*);
 void* game_97b2f0(__int64);
 void GameHr_a51e10(__int64, unsigned int, int, int);
 void game_156c5d0(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void game_templates_156e100(__int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -125,7 +126,7 @@ __int64 game_menu_16e4480(__int64* a1, __int64* a2, __int64* a3, __int64 a4)
       }
     }
   LABEL_16:
-    GameRoutine_60a310();
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
   }
   v16 = *(_QWORD*)(a4 + 32);
   v23 = *a2;

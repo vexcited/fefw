@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_1685230(PSEUDO_X8);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+__attribute__((swiftcall)) void
+    _ZN2ui6Layout10GetControlIN4game6gameui7control13GmapTroopInfoEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void Layout_1685360(PSEUDO_X8, __int64, _QWORD**,
@@ -56,7 +60,7 @@ void GameHr_16832b0(_QWORD*, __int64, __int64, __int64, const char*);
 void __attribute__((noreturn)) GameRoutine_12680d0();
 void __attribute__((noreturn)) GameRoutine_16834f0();
 void __attribute__((noreturn)) GameRoutine_1683510();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void game_templates_167fe20(__int64, __int64);
 void llvm_libcxx_21_libcxx_include___vector_1683540(__int64*, __int64*,
@@ -986,7 +990,7 @@ LABEL_44:
             goto LABEL_76;
           }
         LABEL_431:
-          GameRoutine_60a210(),
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
               v246 = COERCE_AS(__typeof__(v246),
                                PSEUDO_REGISTER(__n128, "v0", "=w")),
               v7 = COERCE_AS(__typeof__(v7),
@@ -1207,7 +1211,8 @@ LABEL_44:
         v148 = *v144;
         v149 = v147;
         if (v148 != 0) {
-          GameRoutine_1685230((void*)((__int64*)&v284_.v284)),
+          _ZN2ui6Layout10GetControlIN4game6gameui7control13GmapTroopInfoEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+              (void*)((__int64*)&v284_.v284)),
               v246 = COERCE_AS(__typeof__(v246),
                                PSEUDO_REGISTER(__n128, "v0", "=w")),
               v7 = COERCE_AS(__typeof__(v7),
@@ -1300,7 +1305,8 @@ LABEL_44:
                   v165 = *v162;
                   v166 = v164;
                   if (v165 != 0) {
-                    GameRoutine_1685230((void*)((__int64*)&v280_.v280)),
+                    _ZN2ui6Layout10GetControlIN4game6gameui7control13GmapTroopInfoEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+                        (void*)((__int64*)&v280_.v280)),
                         v246 = COERCE_AS(__typeof__(v246),
                                          PSEUDO_REGISTER(__n128, "v0", "=w")),
                         v7 = COERCE_AS(__typeof__(v7),
@@ -1410,7 +1416,8 @@ LABEL_44:
         v160 = *v156;
         v161 = v159;
         if (v160 != 0) {
-          GameRoutine_1685230((void*)((__int64*)&v284_.v284)),
+          _ZN2ui6Layout10GetControlIN4game6gameui7control13GmapTroopInfoEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+              (void*)((__int64*)&v284_.v284)),
               v246 = COERCE_AS(__typeof__(v246),
                                PSEUDO_REGISTER(__n128, "v0", "=w")),
               v7 = COERCE_AS(__typeof__(v7),
@@ -1918,7 +1925,8 @@ LABEL_244:
                                  PSEUDO_REGISTER(__n128, "v1", "=w"));
             }
             else if (((unsigned __int8)v284_.v284 & 1) != 0) {
-              GameRoutine_64df20(v212, (__int64)v284_.v286, v284_.v285),
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                  v212, (__int64)v284_.v286, v284_.v285),
                   v246 = COERCE_AS(__typeof__(v246),
                                    PSEUDO_REGISTER(__n128, "v0", "=w")),
                   v7 = COERCE_AS(__typeof__(v7),
@@ -2161,7 +2169,8 @@ LABEL_358:
                                    PSEUDO_REGISTER(__n128, "v1", "=w"));
               }
               else if (((unsigned __int8)v284_.v284 & 1) != 0) {
-                GameRoutine_64df20(v250, (__int64)v284_.v286, v284_.v285),
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                    v250, (__int64)v284_.v286, v284_.v285),
                     v246 = COERCE_AS(__typeof__(v246),
                                      PSEUDO_REGISTER(__n128, "v0", "=w")),
                     v7 = COERCE_AS(__typeof__(v7),

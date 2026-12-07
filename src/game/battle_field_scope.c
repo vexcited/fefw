@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6bebe0(_QWORD);
+__int64 _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(_QWORD);
 __int64 MapTerrainFile_6b38a0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_BattleFieldScope_vtable[])();
@@ -18,7 +18,8 @@ __int64 BattleFieldScope_Destructor(__int64 result)
 
   *(_QWORD*)result = game_BattleFieldScope_vtable;
   if (*(_BYTE*)(result + 16) == 1) {
-    v1 = GameRoutine_6bebe0(GameData_21ca260 + 8);
+    v1 = _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(
+        GameData_21ca260 + 8);
     MapTerrainFile_6b38a0(v1);
     (*(void (**)(__int64))(*(_QWORD*)GameData_21ca260 + 24LL))(
         GameData_21ca260);
@@ -46,7 +47,8 @@ __int64 BattleFieldScope_DeletingDestructor(__int64 a1)
 
   *(_QWORD*)a1 = game_BattleFieldScope_vtable;
   if (*(_BYTE*)(a1 + 16) == 1) {
-    v2 = GameRoutine_6bebe0(GameData_21ca260 + 8);
+    v2 = _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(
+        GameData_21ca260 + 8);
     MapTerrainFile_6b38a0(v2);
     (*(void (**)(__int64))(*(_QWORD*)GameData_21ca260 + 24LL))(
         GameData_21ca260);

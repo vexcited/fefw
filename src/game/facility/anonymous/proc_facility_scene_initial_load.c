@@ -12,7 +12,8 @@ extern __int64 (
 extern __int64 GameData_212dce8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_2241730;
-void GameRoutine_658c00(__int64*);
+void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void ProcFacilitySceneInitialLoad_Destructor_1959ba0(__int64 a1);
 void ProcFacilitySceneInitialLoad_DeletingDestructor(__int64 a1);
@@ -64,7 +65,8 @@ void ProcFacilitySceneInitialLoad_Destructor_1959ba0(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
 }
 
 void ProcFacilitySceneInitialLoad_DeletingDestructor(__int64 a1)
@@ -114,7 +116,8 @@ void ProcFacilitySceneInitialLoad_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00((__int64*)(a1 + 88));
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      (__int64*)(a1 + 88));
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v9 = 56;
@@ -171,7 +174,8 @@ void ProcFacilitySceneInitialLoad_Destructor_1959e00(_QWORD* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister(v2);
-  GameRoutine_658c00(a1 - 8);
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 - 8);
 }
 
 #pragma GCC visibility pop

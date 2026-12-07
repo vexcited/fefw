@@ -22,7 +22,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212ce98[2];
 void __attribute__((noreturn)) GameRoutine_1200020(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 _BYTE* AISupportSkillScope_11fef70(_BYTE* result);
 bool AISupportSkillScope_11ff4a0(_DWORD* a1, int* a2);
 __int64* AISupportSkillScope_11ff880(__int64* result, int a2, int a3);
@@ -789,7 +790,7 @@ __int64* AISupportSkillScope_11ff880(__int64* result, int a2, int a3)
     }
     if (v12 != 0) {
       if (v12 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v13 = a2;
       v14 = a3;

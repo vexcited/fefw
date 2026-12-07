@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60dfc0(_QWORD);
-__int64 GameRoutine_60e360(_QWORD);
+__int64 _ZN4game8DataFileINS_19GroundAttributeDataES1_ED2Ev(_QWORD);
+__int64 _ZN4game8DataFileINS_19GroundAttributeDataES1_E6UnloadEv(_QWORD);
 __int64 game_HashString(_QWORD);
 extern _UNKNOWN GameData_1a94a43;
 extern __int64 (*GameData_1f8e180[])();
@@ -24,7 +24,7 @@ extern __int64* GameData_212c048;
 extern __int64 GameData_21a5468;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21a5478;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void GroundAttributeFile_Unknown4();
 
 __int64 GroundAttributeFile_Destructor(_QWORD* a1)
@@ -35,8 +35,8 @@ __int64 GroundAttributeFile_Destructor(_QWORD* a1)
   *a1 = GameData_1f8e180;
   a1[1] = GameData_1f8e1b0;
   v2 = a1 + 1;
-  GameRoutine_60e360(a1 + 1);
-  result = GameRoutine_60dfc0(v2);
+  _ZN4game8DataFileINS_19GroundAttributeDataES1_E6UnloadEv(a1 + 1);
+  result = _ZN4game8DataFileINS_19GroundAttributeDataES1_ED2Ev(v2);
   *a1 = GameData_1f8e200;
   if ((_QWORD*)GameData_21a5480 == a1) {
     GameData_21a5480 = 0;
@@ -561,7 +561,7 @@ void GroundAttributeFile_Unknown4()
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v38 = fw_memory_g_heap_manager_ptr;
     v39 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

@@ -5,7 +5,7 @@
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_6f26d0();
 __int64 game_ItemSeqConst_List_Copy_lambda0_Invoke(__int64 result, _QWORD* a2);
 
@@ -51,7 +51,7 @@ __int64 game_ItemSeqConst_List_Copy_lambda0_Invoke(__int64 result, _QWORD* a2)
       v11 = v10;
     }
     if (v11 >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v12 = fw_memory_g_heap_manager_ptr;
     result = fw_memory_HeapManager_Allocate(

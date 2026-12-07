@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ActionTick_Unknown6(__int64 a1);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_combat_ActionTick_vtable[])();
@@ -22,7 +23,7 @@ __int64 ActionTick_Unknown6(__int64 a1)
 
   v2 = *(_QWORD*)(a1 + 112);
   if (v2 == 0) {
-    GameRoutine_60a310(0);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
   }
   result = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 48LL))(v2);
   if ((result & 1) == 0) {

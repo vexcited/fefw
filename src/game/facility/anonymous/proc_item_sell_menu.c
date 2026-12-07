@@ -12,7 +12,8 @@ __int64 game_menu_BasicMenu_Unknown16defa0(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcItemSellMenu_Destructor(__int64 a1);
 __int64 ProcItemSellMenu_DeletingDestructor(__int64 a1);
@@ -533,7 +534,7 @@ __int64 ProcItemSellMenu_Unknown160(__int64 a1, __int64* a2)
     }
     if (v11 != 0) {
       if (v11 > 0x666666666666666LL) {
-        GameRoutine_60a210(a1);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
       }
       v12 = a1;
       v13 = fw_memory_HeapManager_Allocate(

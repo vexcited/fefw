@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, _QWORD*);
 __int64* game_821090(int);
 __int64 Dialog_16499c0(__int64 result);
@@ -171,7 +175,8 @@ _QWORD* game_menu_1631660(_QWORD* result, char a2, char a3)
 LABEL_28:
   v19_.v20 = nullptr;
 LABEL_29:
-  GameRoutine_654050(v19_.v19, v17_.v17);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v19_.v19, v17_.v17);
   if (v19_.v20 == v19_.v19) {
     v11 = 32;
   }
@@ -306,7 +311,8 @@ void game_menu_16497b0(__int64 a1, char* a2)
         v25_.v26 = v16;
         *v16 = GameData_2073988;
         v16[1] = v12;
-        GameRoutine_654050(v25_.v25, (_QWORD*)(a1 + 1152));
+        _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+            v25_.v25, (_QWORD*)(a1 + 1152));
         if (v25_.v26 != v25_.v25) {
           if (v25_.v26 == nullptr) {
             goto LABEL_21;
@@ -337,7 +343,8 @@ void game_menu_16497b0(__int64 a1, char* a2)
   }
   v25_.v25[0] = GameData_2073a08;
   v25_.v26 = v25_.v25;
-  GameRoutine_654050(v25_.v25, (_QWORD*)(a1 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v25_.v25, (_QWORD*)(a1 + 1152));
   if (v25_.v26 == v25_.v25) {
     v8 = 32;
   }
@@ -431,7 +438,8 @@ __int64 game_menu_16a15d0(__int64 a1)
   v3 = game_menu_Dialog__CreateBind_game_menu_Dialog(v2, (__int64)f_.v13);
   if (v3 != 0) {
     f_.v17 = nullptr;
-    GameRoutine_6680e0(f_.v16, (_QWORD*)(v3 + 1248));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        f_.v16, (_QWORD*)(v3 + 1248));
     if (f_.v17 == f_.v16) {
       v4 = 32;
       goto LABEL_11;
@@ -474,7 +482,8 @@ __int64 game_menu_1711fe0(__int64 a1, char** a2)
   v8_.v8[0] = GameData_20acd68;
   v8_.v9 = v8_.v8;
   v10_.v10[0] = (const char*)GameData_20acd68;
-  GameRoutine_654050(v10_.v10, (_QWORD*)(v4 + 1200));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v10_.v10, (_QWORD*)(v4 + 1200));
   if (v10_.v11 == v10_.v10) {
     v5 = 32;
     goto LABEL_7;
@@ -583,7 +592,8 @@ LABEL_18:
   v14_.v14[1] = game_sound_PlayDecideLightSe_ptr[0];
   v16_.v16[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   v16_.v16[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(v16_.v16, (_QWORD*)(v4 + 1152));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v16_.v16, (_QWORD*)(v4 + 1152));
   if (v16_.v17 == v16_.v16) {
     v10 = 32;
   }
@@ -663,7 +673,8 @@ __int64 game_menu_178c760(_QWORD* a1)
   v13_.v14 = v13_.v13;
   v15_.v16 = v15_.v15;
   v15_.v15[0] = (__int64)GameData_20c9348;
-  GameRoutine_654050(v15_.v15, a1 + 36);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v15_.v15, a1 + 36);
   if (v15_.v16 == v15_.v15) {
     v10 = 32;
   }
@@ -704,7 +715,8 @@ void game_menu_17a6290()
 
   if (game_gameui_Footer_instance_ != 0) {
     v1_.v2 = nullptr;
-    GameRoutine_654050(v1_.v1, (_QWORD*)(game_gameui_Footer_instance_ + 448));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        v1_.v1, (_QWORD*)(game_gameui_Footer_instance_ + 448));
     if (v1_.v2 == v1_.v1) {
       v0 = 32;
     }
@@ -815,7 +827,8 @@ __int64 game_menu_184c900(__int64 a1)
       return 12;
     }
     f_.v32 = nullptr;
-    GameRoutine_6680e0(&f_.v29, (_QWORD*)(v10 + 1248));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        &f_.v29, (_QWORD*)(v10 + 1248));
     v11 = f_.v32;
     if (f_.v32 != (__int64*)&f_.v29) {
     LABEL_19:

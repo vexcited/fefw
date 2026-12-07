@@ -5,7 +5,8 @@
 extern __int64 GameData_21c6960;
 extern __int64 GameData_21c6968;
 extern __int64 GameData_21c6970;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ProcManager_659d40(__int64 result);
 
 __int64 ProcManager_659d40(__int64 result)
@@ -94,7 +95,7 @@ LABEL_20:
   v12 = v9;
   if (v3 == 0) {
   LABEL_29:
-    GameRoutine_60a310(v3);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v3);
   }
   result = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v3 + 48LL))(v3, &v12);
   v10 = 1;

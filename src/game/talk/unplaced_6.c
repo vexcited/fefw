@@ -7,8 +7,12 @@ __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 extern __int64* game_talk_g_window_layout_ptr[5];
 __int64 game_talk_1135940(__int64 result);
 _QWORD* GameHr_163b8a0(__int64);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Manager_a4fd20(PSEUDO_X8, __int64, __int64,
                                                __int64, char);
 __attribute__((swiftcall)) void Manager_a50e90(PSEUDO_X8, __int64, __int64);
@@ -468,8 +472,9 @@ void game_talk_1135ee0(__int64 a1)
                                         v102);
                     }
                     else if (((unsigned __int8)v167_.v167 & 1) != 0) {
-                      GameRoutine_64df20(&v172_.v172, (__int64)v167_.v169,
-                                         (unsigned __int64)v167_.v168);
+                      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                          &v172_.v172, (__int64)v167_.v169,
+                          (unsigned __int64)v167_.v168);
                     }
                     else {
                       v172_.v172 = v167_.v167;
@@ -557,8 +562,9 @@ void game_talk_1135ee0(__int64 a1)
                   v116 = 0;
                 }
                 else if (((unsigned __int8)v167_.v167 & 1) != 0) {
-                  GameRoutine_64df20(&v172_.v172, (__int64)v167_.v169,
-                                     (unsigned __int64)v167_.v168);
+                  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                      &v172_.v172, (__int64)v167_.v169,
+                      (unsigned __int64)v167_.v168);
                   v116 = 0;
                 }
                 else {
@@ -626,7 +632,8 @@ void game_talk_1135ee0(__int64 a1)
               SpineModel_64dde0(v106, (__int64)v120, v121);
             }
             else if (((unsigned __int8)v172_.v172 & 1) != 0) {
-              GameRoutine_64df20(v106, (__int64)v172_.v174, v172_.v173);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                  v106, (__int64)v172_.v174, v172_.v173);
             }
             else {
               v107 = v172_.v173;
@@ -831,7 +838,8 @@ void game_talk_1135ee0(__int64 a1)
                                                                  (__int64)v171);
             if (v165 != 0) {
               v167_.v170 = nullptr;
-              GameRoutine_6680e0(&v167_.v167, (_QWORD*)(v165 + 1248));
+              _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+                  &v167_.v167, (_QWORD*)(v165 + 1248));
               if (v167_.v170 == &v167_.v167) {
                 v166 = 32;
                 goto LABEL_376;

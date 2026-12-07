@@ -26,8 +26,10 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e030[4];
 extern __int64* GameData_212e0c8[6];
 void GameRoutine_1786b20(_QWORD*);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 MultiMenuSequence_1786fb0(_QWORD* a1, __int64* a2);
 __int64 MultiMenuSequence_17871c0(__int64 result, unsigned int a2, int a3);
@@ -74,8 +76,8 @@ void MultiMenuSequence_1786b20_alt1(_QWORD* a1) __asm__(
     "MultiMenuSequence_1786b20");
 __attribute__((swiftcall)) void MultiMenuSequence_1786e90(PSEUDO_X8 x8_,
                                                           __int64 a1);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 GameRoutine_1553130_alt1(__int64 result) __asm__("GameHr_1553130");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
@@ -334,7 +336,7 @@ __int64 MultiMenuSequence_1786fb0(_QWORD* a1, __int64* a2)
       }
       if (v15 != 0) {
         if (v15 > 0x666666666666666LL) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v16 = result;
         v17 = fw_memory_HeapManager_Allocate(

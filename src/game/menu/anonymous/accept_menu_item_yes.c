@@ -17,7 +17,9 @@ __int64 AcceptMenuItem_Yes_Unknown25(__int64 a1);
 bool AcceptMenuItem_Yes_Unknown58(__int64 a1);
 __int64 GameHr_162aea0(_QWORD, _QWORD);
 __int64 GameHr_187d070(__int64, __int64);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 GameHr_717fc0(_QWORD, _QWORD);
 __int64 GameHr_8679c0(_QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
@@ -289,7 +291,8 @@ game_menu_anonymous_AcceptMenuItem_Yes_ACall_closure1_Invoke(__int64 a1,
     result = game_menu_Dialog__CreateBind_game_menu_Dialog(v2, &v8);
     if (result != 0) {
       v5_.v7 = nullptr;
-      GameRoutine_6680e0(&v5_.v5, result + 1248);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+          &v5_.v5, result + 1248);
       result = (__int64)v5_.v7;
       if (v5_.v7 == &v5_.v5) {
         v4 = 32;

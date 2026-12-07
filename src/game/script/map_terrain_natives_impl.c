@@ -57,7 +57,9 @@ __int64 map_terrain_SetTargetByCircle(int a1, int a2, unsigned int a3,
 unsigned __int64 map_terrain_SetTargetByPid(int a1, int a2, __int64 a3);
 unsigned __int64 map_terrain_SetTargetBySid(int a1, int a2, __int64 a3);
 void map_terrain_UpdateTrickForContinue();
-__int64 GameRoutine_25eca0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+        _QWORD, _QWORD);
 extern __int64* GameData_212c930;
 extern __int64* GameData_212ce98[2];
 extern char GameData_1a9f09e;
@@ -99,7 +101,8 @@ __attribute__((swiftcall)) void map_terrain_GetCoveredTID(PSEUDO_X8 x8_, int a1,
     v10 = &GameData_1a9f09e;
   }
   {
-    GameRoutine_25eca0(a3, v10);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+        a3, v10);
     return;
   }
 }
@@ -204,7 +207,8 @@ __attribute__((swiftcall)) void map_terrain_GetCostId(PSEUDO_X8 x8_, int a1,
     v7 = &GameData_1a9f09e;
   }
   {
-    GameRoutine_25eca0(a3, v7);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8nn190107ILi0EEEPKc(
+        a3, v7);
     return;
   }
 }

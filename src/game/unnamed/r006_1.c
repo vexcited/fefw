@@ -16,11 +16,11 @@ extern __int64 GameData_22336e0;
 __int64 GameHr_11970a0(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
-__int64 GameRoutine_540(_QWORD, _QWORD, _QWORD);
+__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6eac40(_QWORD);
-__int64 GameRoutine_7a86e0(_QWORD);
+__int64 _ZN4game8UnitPool4FindERKPKNS_10PersonDataE(_QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 GameRoutine_7d1480(_QWORD, long double);
 __int64 GameRoutine_7e7620(_QWORD, _QWORD);
 __int64 GameRoutine_7e7b20(_QWORD, _QWORD);
@@ -382,7 +382,7 @@ bool GameHr_118a5a0(_BOOL8 result)
         v12 = __cxa_guard_acquire_plt(&GameData_220f858);
         v1 = v13;
         if (v12 != 0) {
-          GameData_220f854 = GameRoutine_540(0, "CharacterAnimator", 17);
+          GameData_220f854 = _ZN3wld5Crc32EjPKcm(0, "CharacterAnimator", 17);
           __cxa_guard_release_plt(&GameData_220f858);
           v1 = v13;
         }

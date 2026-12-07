@@ -7,7 +7,9 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_734b40(_QWORD, _QWORD);
+__int64
+    _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj21EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
+        _QWORD, _QWORD);
 __int64 GameRoutine_7bfc60(_QWORD, _QWORD);
 __int64 game_singleton_fe96c0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -26,7 +28,8 @@ extern __int64* GameData_212cfc0[10];
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void Cursor_730b20(__int64 a1, int a2, int a3);
 void Cursor_730cb0(__int64 a1, char* a2);
 void Cursor_730e40(__int64 a1, __int64 a2);
@@ -86,7 +89,8 @@ extern __int64 GameData_21eea38;
 extern __int64 GameData_2258178;
 float GameHr_1552870();
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
@@ -535,7 +539,9 @@ float* Cursor_731180(float* result)
       *((_QWORD*)v2 + 25) = v6 + 8;
       *(_QWORD*)&v82 = v15;
     LABEL_14:
-      result = (float*)GameRoutine_734b40(v2 + 48, &v82);
+      result = (float*)
+          _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj21EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
+              v2 + 48, &v82);
     LABEL_73:
       v6 = *((char**)v2 + 25);
       v14 = *((_QWORD*)v2 + 29) + *((_QWORD*)v2 + 28);
@@ -818,7 +824,7 @@ float* Cursor_731180(float* result)
       }
     }
   LABEL_88:
-    GameRoutine_60a210(result);
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
   }
   return result;
 }
@@ -2479,7 +2485,7 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
           goto LABEL_459;
         }
       LABEL_487:
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
     LABEL_317:
       v158 = v279_.v281;

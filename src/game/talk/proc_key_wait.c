@@ -17,7 +17,7 @@ _BYTE* ProcInst_657a50(__int64, char);
 _QWORD* ProcInst_657b80(_QWORD* result, int);
 __int64* game_8224a0(unsigned __int8);
 __int64 GameHr_810e50();
-__int64 GameRoutine_820990();
+__int64 _Z15GameStub_820990v();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString32(__int64 result);
@@ -277,7 +277,7 @@ LABEL_63:
   else {
     v22 = *(_DWORD*)(v12 + 952);
     if ((v22 & 1) == 0 &&
-        ((v22 & 2) == 0 || (unsigned int)GameRoutine_820990() == 1)) {
+        ((v22 & 2) == 0 || (unsigned int)_Z15GameStub_820990v() == 1)) {
       goto LABEL_67;
     }
     game_sound_PlayTalkSendSe();

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1572980(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12UnitInfoClanEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 AsyncLoadThumbImage_18ba690(_QWORD, _QWORD);
 __int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_136afb0(_QWORD, _QWORD, const char*);
@@ -24,8 +26,9 @@ __int64
 ProcRouteMenu_Unknown84_alt1(__int64 a1) __asm__("ProcRouteMenu_Unknown84");
 __int64 ProcRouteMenu_Unknown88(_QWORD* a1);
 __attribute__((swiftcall)) void
-GameRoutine_1572980_alt1(PSEUDO_X8, __int64*,
-                         __int64*) __asm__("GameRoutine_1572980");
+GameRoutine_1572980_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12UnitInfoClanEEEN"
+    "St3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __int64
 GameRoutine_16cd870_alt1(_DWORD*) __asm__("EquipUnitSelectMenu_16cd870");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -151,7 +154,8 @@ __int64 ProcRouteMenu_Unknown88(_QWORD* a1)
   v4 = (*(__int64 (**)(_QWORD*))(*a1 + 1152LL))(a1);
   v10[0] = "L_Clan";
   v10[1] = 6;
-  GameRoutine_1572980((void*)&v11_.v11, v4, v10);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12UnitInfoClanEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)&v11_.v11, v4, v10);
   if (v11_.v12 != 0) {
     v5 = std___1___shared_weak_count_lock(v11_.v12);
     v6 = v11_.v11;

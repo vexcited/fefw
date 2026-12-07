@@ -7,7 +7,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 game_zview_d24440(float, __int64, __int64, float32x4_t*, float32x4_t*,
                           __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_cf38d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void game_zview_d24620(PSEUDO_X8 x8_, __int64 a1,
@@ -217,7 +217,7 @@ __attribute__((swiftcall)) void game_zview_d24620(PSEUDO_X8 x8_, __int64 a1,
                 a6[1] = (__int64)v20;
                 a6[2] = v28;
                 *a6 = v26;
-                GameRoutine_60a210();
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v();
               }
               v36 = fw_memory_HeapManager_Allocate(*v27, 8 * v35, 16, 0);
             }

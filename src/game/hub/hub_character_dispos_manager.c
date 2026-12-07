@@ -26,7 +26,9 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 bool nn_g3d_5eb5c0(__int64, float32x4_t*);
-char** GameRoutine_d5ffa0(char** result, __int64, __int64, unsigned __int64);
+char**
+_ZNSt3__16vectorIPN4game11UnrecoveredILj9EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+    char** result, __int64, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_21a6130;
 extern __int128 GameData_1a83850;
@@ -824,8 +826,8 @@ __int64 HubCharacterDisposManager_d5da40(__int64 a1, __int64 a2, __int64 a3)
       LABEL_75:
         v128_.v130 = v26;
       LABEL_79:
-        GameRoutine_d5ffa0(v132_.v132, v141_.v150, v141_.v151,
-                           (v141_.v151 - v141_.v150) >> 3);
+        _ZNSt3__16vectorIPN4game11UnrecoveredILj9EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
+            v132_.v132, v141_.v150, v141_.v151, (v141_.v151 - v141_.v150) >> 3);
         v132_.v133 = v141_.v153;
         v132_.v134 = v141_.v154;
         goto LABEL_80;

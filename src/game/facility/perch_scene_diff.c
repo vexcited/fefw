@@ -2,10 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD** GameRoutine_13fdbc0(_QWORD** result, __int64, _QWORD*);
+_QWORD**
+_ZNK3wld6search12ModuleFinderINS0_15MapObjectModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD** result, __int64, _QWORD*);
 _QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
                             __int64*);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* SceneManager_138a920(__int64, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
@@ -236,8 +240,8 @@ void game_facility_PerchSceneDiff_Initialize(__int64 a1, __int64 a2)
       SpineModel_64dde0(v9, (__int64)v11, v12);
     }
     else if ((v46_.v46 & 1) != 0) {
-      GameRoutine_64df20(v9, (__int64)v46_.v47,
-                         *((unsigned __int64*)&v46_.v46 + 1));
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v9, (__int64)v46_.v47, *((unsigned __int64*)&v46_.v46 + 1));
     }
     else {
       v10 = *((_QWORD*)&v46_.v46 + 1);
@@ -271,7 +275,8 @@ void game_facility_PerchSceneDiff_Initialize(__int64 a1, __int64 a2)
     goto LABEL_34;
   }
   if ((v49[0] & 1) != 0) {
-    GameRoutine_64df20(v13, *(__int64*)&v49[16], *(unsigned __int64*)&v49[8]);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v13, *(__int64*)&v49[16], *(unsigned __int64*)&v49[8]);
     if (*(_QWORD*)(a1 + 80) == 0) {
       goto LABEL_61;
     }
@@ -1084,7 +1089,8 @@ LABEL_18:
     v13 = *(_QWORD**)(v4 + 8);
     v17[0] = 0;
     v15_.v15[0] = v17;
-    GameRoutine_13fdbc0(v15_.v15, (__int64)v15_.v15, v13);
+    _ZNK3wld6search12ModuleFinderINS0_15MapObjectModuleEEclERKS3_PKNS0_4NodeE(
+        v15_.v15, (__int64)v15_.v15, v13);
     v14 = v17[0];
     if (v17[0] != 0) {
       *((_BYTE*)((_UNKNOWN*)0x9CLL) + v17[0]) = 1;

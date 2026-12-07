@@ -7,7 +7,9 @@ __int64 GameRoutine_178cae0(_QWORD);
 __int64 GameHr_17aad00(_QWORD, __int64);
 __int64 llvm_libcxx_21_libcxx_include___functional_17b1f70(__int64, __int64);
 __int64 GameRoutine_17b6720(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8,
                                                     unsigned __int8);
@@ -36,7 +38,8 @@ extern __int64 game_g_game_setting_ptr;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_2130240[8];
 extern __int64* GameData_2131a10[5];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 InventoryUnitTroopListMenu_17b5ac0_alt1(_QWORD* a1) __asm__(
     "InventoryUnitTroopListMenu_17b5ac0");
 __int64 InventoryUnitTroopListMenu_17b5cb0(_QWORD* a1);
@@ -70,8 +73,9 @@ game_menu_anonymous_InventoryUnitTroopListMenu_CreateSubMenu_closure_Invoke_17b6
 __int64
 game_menu_anonymous_InventoryUnitTroopListMenu_CreateSubMenu_closure_Invoke_17b6f10(
     __int64 result, __int64 a2, _BYTE* a3);
-_QWORD* GameRoutine_654050_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_654050");
+_QWORD* GameRoutine_654050_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_");
 _QWORD* game_menu_UnitTroopListMenu_ApplyChangeUnit(_QWORD* result);
 __int64 BasicMenu_16e2860(__int64 result, char);
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
@@ -83,8 +87,8 @@ bool GameRoutine_17b6720_alt1(_QWORD*, __int64,
                               char) __asm__("GameRoutine_17b6720");
 void GameRoutine_17b1f70_alt1(__int64, __int64) __asm__(
     "llvm_libcxx_21_libcxx_include___functional_17b1f70");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 _QWORD* InventoryUnitTroopListMenu_17b5ac0(_QWORD* a1);
 unsigned __int8 InventoryUnitTroopListMenu_17b5f20_alt2(_QWORD* a1);
 __int64 GameHr_17b1d00(__int64, __int64, __int64*, __int64, __int64, char, char,

@@ -7,7 +7,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_history_anonymous_1241580_alt1(
@@ -208,7 +208,7 @@ LABEL_22:
     }
     if (v37 != 0) {
       if (v37 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v38 = fw_memory_HeapManager_Allocate(*v15, 8 * v37, 16, 0);
     }
@@ -315,7 +315,7 @@ void game_map_history_anonymous_1241580(__int64 a1, unsigned __int64 a2)
     }
   }
   if (primeEm >> 61 != 0) {
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v5 = fw_memory_g_heap_manager_ptr;
   v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

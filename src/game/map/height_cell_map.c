@@ -9,7 +9,8 @@ extern __int64 (*GameData_20004f8[])();
 extern __int64 (*GameData_2000588[])();
 extern __int64 (*GameData_2000608[])();
 extern __int64* GameData_212f878;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 _QWORD* game_map_HeightCellMap_Commit(__int64 a1);
 float* game_map_HeightCellMap_Commit_lambda0_Invoke(__int64 a1, __int64* a2);
 void game_map_HeightCellMap_Commit_lambda1_Invoke(__int64 a1, _BYTE* a2);
@@ -18,12 +19,12 @@ bool HeightCellMap_1002b40(_QWORD* a1, char* a2, float* a3);
 float HeightCellMap_1002e20(unsigned __int64 a1, unsigned __int8* a2, int a3);
 float HeightCellMap_1003040(unsigned __int64 a1, unsigned __int8* a2, int a3,
                             int a4);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___next_prime(unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* HeightCellMap_1003260(__int64 a1, unsigned __int64* a2, __int64 a3,
                               __int64** a4);
@@ -734,7 +735,7 @@ LABEL_23:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v25 = result;
     v26 = fw_memory_HeapManager_Allocate(*v14, 8 * primeEm, 16, 0);

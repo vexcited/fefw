@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6e3b50(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+        _QWORD, _QWORD);
 __int64 game_menu_Dialog_Destroy_Dialog(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -61,7 +63,8 @@ __int64 ItemDiscardDialog_DeletingDestructor(__int64 a1)
       else {
         *(_WORD*)(v5 - 8) = 0;
       }
-      GameRoutine_6e3b50(v5 - 32, *(_QWORD*)(v5 - 24));
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          v5 - 32, *(_QWORD*)(v5 - 24));
       v9 = *(_BYTE*)(v5 - 8);
       *(_QWORD*)(v5 - 24) = 0;
       *(_QWORD*)(v5 - 16) = 0;
@@ -82,7 +85,8 @@ __int64 ItemDiscardDialog_DeletingDestructor(__int64 a1)
       else {
         v6 = 0;
       }
-      GameRoutine_6e3b50(v5 - 32, v6);
+      _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+          v5 - 32, v6);
       v7 = v5 - 72;
       v5 -= 112;
     } while (v7 != v1);

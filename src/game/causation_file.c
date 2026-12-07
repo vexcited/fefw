@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_9ddae0(_QWORD, _QWORD);
-__int64 GameRoutine_9ddee0(_QWORD);
-__int64 GameRoutine_9de4c0(_QWORD);
+__int64 _ZN4game8DataFileINS_13CausationDataES1_E6UnloadEv(_QWORD);
+__int64 _ZN4game8DataFileINS_13CausationDataES1_ED2Ev(_QWORD);
 __int64 game_9e1220(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_PrefixedLabel_Set(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -31,7 +31,8 @@ extern __int64 GameData_21f84b8;
 extern __int64 GameData_21f84c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21f8568;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 _QWORD* game_CausationFile_EachFlag(__int64 a1);
 __int64 CausationFile_Unknown4();
 __int64 CausationFile_Unknown5_alt1() __asm__("CausationFile_Unknown5");
@@ -78,15 +79,17 @@ extern char GameData_21f8530;
 extern char GameData_21f8548;
 __int64 CausationFile_9dbdc0(__int64 result);
 bool CausationFile_9dc200(__int64 a1);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64
 game_PrefixedLabel_Set_alt1(__int64, const char*,
                             const char*) __asm__("game_PrefixedLabel_Set");
 extern char GameData_1ab3d3e_alt1[] __asm__("GameData_1ab3d3e");
 extern char GameData_1af1597_alt1[] __asm__("GameData_1af1597");
-void GameRoutine_9ddee0_alt1(_QWORD*) __asm__("GameRoutine_9ddee0");
-void GameRoutine_9de4c0_alt1(_QWORD*) __asm__("GameRoutine_9de4c0");
+void GameRoutine_9ddee0_alt1(_QWORD*) __asm__(
+    "_ZN4game8DataFileINS_13CausationDataES1_E6UnloadEv");
+void GameRoutine_9de4c0_alt1(_QWORD*) __asm__(
+    "_ZN4game8DataFileINS_13CausationDataES1_ED2Ev");
 void GameRoutine_9e1220_alt1(__int64, unsigned __int8*, char*,
                              _QWORD*) __asm__("game_9e1220");
 void game_9ddae0(__int64*, unsigned __int64);
@@ -838,8 +841,8 @@ __int64 CausationFile_Destructor(_QWORD* a1)
   *(a1 - 1) = GameData_1fb99d8;
   v2 = a1 - 1;
   *a1 = GameData_1fb9a08;
-  GameRoutine_9ddee0(a1);
-  result = GameRoutine_9de4c0(a1);
+  _ZN4game8DataFileINS_13CausationDataES1_E6UnloadEv(a1);
+  result = _ZN4game8DataFileINS_13CausationDataES1_ED2Ev(a1);
   *v2 = GameData_1fb9aa8;
   if ((_QWORD*)GameData_21c9ca8 == v2) {
     GameData_21c9ca8 = 0;
@@ -877,7 +880,7 @@ __int64 game_CausationFile_EachFlag_lambda0_Invoke(__int64 a1,
 
   v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL);
   if (v2 == 0) {
-    GameRoutine_60a310((unsigned __int8)v2);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v2);
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v2 + 48LL))(
       v2, GameData_21f84a0 + 40LL * *a2);
@@ -890,7 +893,7 @@ __int64 game_CausationFile_EachFlag_lambda1_Invoke(__int64 a1,
 
   v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL);
   if (v2 == 0) {
-    GameRoutine_60a310((unsigned __int8)v2);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v2);
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v2 + 48LL))(
       v2, GameData_21f84b8 + 40LL * *a2);

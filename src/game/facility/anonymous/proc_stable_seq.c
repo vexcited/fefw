@@ -11,7 +11,9 @@ _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 __int64 FacilityUnitList_145d160(__int64*, __int64);
 __int64 GameHr_1953c40(__int64);
 __int64 GameHr_1954030(__int64, __int64);
-__int64 GameRoutine_6e3b50(__int64 result, _QWORD*);
+__int64
+_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
+    __int64 result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 bool RidePool_93cc20(_QWORD*, __int64);
@@ -22,7 +24,7 @@ extern __int64 GameData_21f42d0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_UnitListSet_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __int64 game_facility_anonymous_ProcStableSeq_ReadyInstructionMind_alt1(
     __int64 a1) __asm__("game_facility_anonymous_ProcStableSeq_"
                         "ReadyInstructionMind");
@@ -32,7 +34,10 @@ _QWORD*
 game_UnitPool_Find_6ead60_alt1(__int64*,
                                int*) __asm__("game_UnitPool_Find_6ead60");
 __int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameHr_1953c40");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__("GameRoutine_6e3b50");
+void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+    "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
+    "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
+    "nodeIS2_PvEE");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_facility_anonymous_ProcStableSeq_ReadyInstructionMind(__int64 a1);
@@ -101,7 +106,7 @@ void game_facility_anonymous_ProcStableSeq_ReadyInstructionMind(__int64 a1)
         v10 = v9;
       }
       if (v10 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v11 = v4;
       v12 = fw_memory_g_heap_manager_ptr;
