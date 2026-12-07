@@ -1,7 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_84620();
+__int64 opus_packet_get_samples_per_frame_plt();
 
 __int64 opus_decoder_68420(__int64 result, __int64 a2, __int64 a3, int a4,
                            unsigned int a5, __int16* a6, int a7);
@@ -34,7 +34,7 @@ __int64 opus_decoder_67ec0(__int64 a1, _BYTE* a2, int a3)
   else {
     v5 = 1;
   }
-  v6 = GameRoutine_84620(a2, v3) * v5;
+  v6 = opus_packet_get_samples_per_frame_plt(a2, v3) * v5;
   if ((int)(25 * v6) <= (int)(3 * v3)) {
     return v6;
   }

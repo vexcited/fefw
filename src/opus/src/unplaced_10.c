@@ -1,18 +1,18 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_25350();
-__int64 GameRoutine_2b090();
+__int64 celt_decoder_get_size();
+__int64 celt_encoder_get_size();
 __int64 GameRoutine_66220();
-__int64 GameRoutine_6eea0();
-__int64 GameRoutine_82ce0();
-__int64 GameRoutine_84620();
-__int64 GameRoutine_84630();
-__int64 GameRoutine_84640();
-__int64 GameRoutine_84680();
-__int64 GameRoutine_4f810();
-__int64 GameRoutine_527c0();
-__int64 GameRoutine_750e0();
+__int64 opus_repacketizer_out_range_impl();
+__int64 memset_plt();
+__int64 opus_packet_get_samples_per_frame_plt();
+__int64 opus_decoder_get_size_plt();
+__int64 opus_decoder_init_plt();
+__int64 opus_packet_get_nb_frames_plt();
+__int64 silk_Get_Decoder_Size();
+__int64 silk_Get_Encoder_Size();
+__int64 validate_layout();
 
 __int64 opus_667f0(int a1);
 __int64 opus_68710(int a1);
@@ -34,11 +34,11 @@ __int64 opus_667f0(int a1)
     return 0;
   }
   v3 = 0;
-  if ((unsigned int)GameRoutine_4f810(&v3) != 0) {
+  if ((unsigned int)silk_Get_Decoder_Size(&v3) != 0) {
     return 0;
   }
   v3 = (v3 + 7) & 0xFFFFFFF8;
-  return (unsigned int)GameRoutine_25350(a1) + v3 + 80;
+  return (unsigned int)celt_decoder_get_size(a1) + v3 + 80;
 }
 
 __int64 opus_68710(int a1)
@@ -49,11 +49,11 @@ __int64 opus_68710(int a1)
     return 0;
   }
   v3 = 0;
-  if ((unsigned int)GameRoutine_527c0(&v3) != 0) {
+  if ((unsigned int)silk_Get_Encoder_Size(&v3) != 0) {
     return 0;
   }
   v3 = (v3 + 7) & 0xFFFFFFF8;
-  return (unsigned int)GameRoutine_2b090(a1) + 16224 + v3;
+  return (unsigned int)celt_encoder_get_size(a1) + 16224 + v3;
 }
 
 __int64 opus_6f660(unsigned __int8* a1, int a2)
@@ -77,11 +77,11 @@ __int64 opus_6f660(unsigned __int8* a1, int a2)
   if (a2 < 1) {
     return 0xFFFFFFFFLL;
   }
-  GameRoutine_82ce0((__int64)v11_.v11, 0, 0x1F0u);
+  memset_plt((__int64)v11_.v11, 0, 0x1F0u);
   v11_.v11[0] = *a1;
-  v6 = GameRoutine_84620(a1, 8000);
+  v6 = opus_packet_get_samples_per_frame_plt(a1, 8000);
   v14_.v15 = v6;
-  v7 = GameRoutine_84680(a1, (unsigned int)a2);
+  v7 = opus_packet_get_nb_frames_plt(a1, (unsigned int)a2);
   if (v7 < 1) {
     return 4294967292LL;
   }
@@ -102,7 +102,7 @@ __int64 opus_6f660(unsigned __int8* a1, int a2)
     v10 = v11_.v12 + v8;
     v11_.v12 += v8;
   }
-  return GameRoutine_6eea0(v11_.v11, 0, v10, a1, a2, 0, 0);
+  return opus_repacketizer_out_range_impl(v11_.v11, 0, v10, a1, a2, 0, 0);
 }
 
 __int64 unplaced_10_6f780(unsigned __int8* a1, int a2, int a3, int a4)
@@ -191,7 +191,7 @@ __int64 opus_6f8a0(unsigned __int8* a1, int a2, int a3)
   v22_.v22[0] = 0;
   memset(v21, 0, sizeof(v21));
   v18_.v20 = 0;
-  GameRoutine_82ce0((__int64)v16_.v16, 0, 0x1F0u);
+  memset_plt((__int64)v16_.v16, 0, 0x1F0u);
   v8 = 0;
   v9 = a1;
   while (1) {
@@ -213,15 +213,15 @@ __int64 opus_6f8a0(unsigned __int8* a1, int a2, int a3)
       if ((*v9 ^ (unsigned int)(unsigned __int8)v16_.v16[0]) > 3) {
         return 4294967292LL;
       }
-      v13 = GameRoutine_84680(v9, (unsigned int)v18_.v20);
+      v13 = opus_packet_get_nb_frames_plt(v9, (unsigned int)v18_.v20);
       if (v13 < 1) {
         return 4294967292LL;
       }
     }
     else {
       v16_.v16[0] = *v9;
-      v18_.v19 = GameRoutine_84620(v9, 8000);
-      v13 = GameRoutine_84680(v9, v12);
+      v18_.v19 = opus_packet_get_samples_per_frame_plt(v9, 8000);
+      v13 = opus_packet_get_nb_frames_plt(v9, v12);
       if (v13 < 1) {
         return 4294967292LL;
       }
@@ -244,7 +244,7 @@ __int64 opus_6f8a0(unsigned __int8* a1, int a2, int a3)
       v15 = v16_.v17 + v14;
       v16_.v17 += v14;
     }
-    result = GameRoutine_6eea0(v16_.v16, 0, v15, a1, v7, v10, 0);
+    result = opus_repacketizer_out_range_impl(v16_.v16, 0, v15, a1, v7, v10, 0);
     if ((result & 0x80000000) == 0) {
       a1 += (unsigned int)result;
       v8 += result;
@@ -312,19 +312,19 @@ __int64 opus_752e0(unsigned int* a1, unsigned int a2, unsigned int a3, int a4,
       v10 = -v13;
       if ((a3 & 7) == 0) {
       LABEL_15:
-        if ((unsigned int)GameRoutine_750e0(a1) == 0) {
+        if ((unsigned int)validate_layout(a1) == 0) {
           return 0xFFFFFFFFLL;
         }
         v19 = a1 + 68;
-        v20 = GameRoutine_84630(2);
-        v21 = GameRoutine_84630(1);
+        v20 = opus_decoder_get_size_plt(2);
+        v21 = opus_decoder_get_size_plt(1);
         if ((int)a1[2] < 1) {
           v22 = 0;
           if ((int)a1[1] > 0) {
           LABEL_21:
             v24 = (int)((v21 + 7) & 0xFFFFFFF8);
             do {
-              result = GameRoutine_84640(v19, a2, 1);
+              result = opus_decoder_init_plt(v19, a2, 1);
               if ((_DWORD)result != 0) {
                 break;
               }
@@ -340,7 +340,7 @@ __int64 opus_752e0(unsigned int* a1, unsigned int a2, unsigned int a3, int a4,
           v22 = 0;
           v23 = (int)((v20 + 7) & 0xFFFFFFF8);
           while (1) {
-            result = GameRoutine_84640(v19, a2, 2);
+            result = opus_decoder_init_plt(v19, a2, 2);
             if ((_DWORD)result != 0) {
               break;
             }
