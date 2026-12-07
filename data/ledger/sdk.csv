@@ -2177,7 +2177,7 @@ b5e60,56,verified,src/nnmusl/thread/tls_dtors.c,__nnmusl_run_thread_dtors
 b5f40,64,verified,src/nnmusl/thread/tls_dtors.c,__nnmusl_call_tls_dtors_for_module
 b6060,224,verified,src/nnmusl/thread/tls_dtors.c,__nnmusl_get_number_uncalled_tls_dtors
 b6140,4,verified,src/nnmusl/nnmusl_libc_forwarders.cpp,__nnmusl_get_tls_dtors_status
-b6160,1408,verified,src/nnmusl/unplaced_2.c,nnmusl_b6160
+b6160,1644,verified,src/nnmusl/unplaced_2.c,nnmusl_b6160
 b6a20,140,verified,src/nnmusl/unplaced_2.c,nnmusl_b6a20
 b6ac0,136,verified,src/nn/unnamed/s000_0.c,SdkHr_b6ac0
 b6e00,768,verified,src/nnmusl/unplaced_2.c,nnmusl_b6e00
@@ -13167,7 +13167,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 39b850,8,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec20CProgramConfig_ResetEPNS0_14CProgramConfigE
 39b860,48,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec19CProgramConfig_InitEPNS0_14CProgramConfigE
 39b890,16,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec22CProgramConfig_IsValidEPKNS0_14CProgramConfigE
-39b8a0,4896,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_CProgramConfig_Read
+39b8a0,5504,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_CProgramConfig_Read
 39cf40,564,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec22CProgramConfig_CompareEPKNS0_14CProgramConfigES3_
 39d1a0,1268,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec25CProgramConfig_GetDefaultEPNS0_14CProgramConfigEj
 39d740,368,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec28CProgramConfig_LookupElementEPNS0_14CProgramConfigEjjjPhP18AUDIO_CHANNEL_TYPES3_S3_P14MP4_ELEMENT_IDS6_
@@ -14348,7 +14348,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 41e2c0,1036,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e2c0
 41e840,320,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e840
 41e9a0,684,verified,src/nn/fontll/itype/fs_cff_args_impl.c,loadGlyph
-41efe0,5540,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_41efe0
+41efe0,5800,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_41efe0
 420a50,492,verified,src/nn/fontll/itype/fs_cff_args_impl.c,cff_GridFit
 420c40,40,verified,src/nn/fontll/itype/fs_cff_args.c,int_arg
 420c70,40,verified,src/nn/fontll/itype/fs_cff_args.c,fract_arg
@@ -15028,7 +15028,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 462040,124,verified,src/nn/fs/fs_save_data_for_application.cpp,_ZN2nn2fs26GetCacheStorageTargetMediaEPNS0_23CacheStorageTargetMediaENS_3ncm13ApplicationIdE
 4620c0,392,verified,src/nn/fs/fs_save_data_for_application.cpp,_ZN2nn2fs12_GLOBAL__N_130GetCacheStorageTargetMediaImplEPNS0_23CacheStorageTargetMediaENS_3ncm13ApplicationIdE
 462250,168,verified,src/nn/fs/fs_save_data_for_application_impl.c,nn_fs_EnsureApplicationCacheStorage_462250
-462300,400,verified,src/nn/fs/fs_save_data_for_application_impl.c,fs_save_data_for_application_462300
+462300,512,verified,src/nn/fs/fs_save_data_for_application_impl.c,fs_save_data_for_application_462300
 462550,168,verified,src/nn/fs/fs_save_data_for_application_impl.c,nn_fs_EnsureApplicationCacheStorage_462550
 462600,288,verified,src/nn/fs/fs_save_data_for_application_impl.c,nn_fs_CreateApplicationCacheStorage
 462720,124,verified,src/nn/fs/fs_save_data_for_application.cpp,_ZN2nn2fs23CleanUpTemporaryStorageEv
@@ -22399,8 +22399,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5c7860,48,verified,src/nn/ssl/detail/ssl_builtin_list.cpp,_ZN2nn3ssl6detail11BuiltInList3endEv
 5c7890,24,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10ConnectionC2Ev
 5c78b0,4,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10ConnectionD2Ev
-5c78c0,172,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection6CreateEPNS0_7ContextE
-5c7a30,136,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection7DestroyEv
+5c78c0,324,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection6CreateEPNS0_7ContextE
+5c7a30,184,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection7DestroyEv
 5c7b00,172,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection19SetSocketDescriptorEi
 5c7bb0,200,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection11SetHostNameEPKcj
 5c7c80,128,verified,src/nn/ssl/ssl_connection.cpp,_ZN2nn3ssl10Connection15SetVerifyOptionENS1_12VerifyOptionE
@@ -32446,7 +32446,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7bba20,244,verified,src/musl/src/math/tanl.c,tanl
 7bbb30,32,verified,src/musl/src/math/tgammaf.c,tgammaf
 7bbb50,276,verified,src/musl/src/math/truncl.c,truncl
-7bbc80,352,verified,src/musl/src/unplaced.c,__memcpy_aarch64
+7bbc80,496,verified,src/musl/src/unplaced.c,__memcpy_aarch64
 7bbec0,356,verified,src/musl/src/unplaced.c,__memcpy_aarch64_simd
 7bc070,12,verified,src/musl/src/fenv/fenv.c,fegetround
 7bc07c,24,verified,src/musl/src/fenv/fenv.c,__fesetround
