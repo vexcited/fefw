@@ -10923,7 +10923,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 27ea50,12,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util10MixBusLine13StartMixCycleEi
 27ea60,128,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util10MixBusLine17MixInputInterfaceEPNS1_17MixBusLineScratchEiPNS1_15MixBusInterfaceEff
 27eaf0,272,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util10MixBusLine16MixInputJunctionEPNS1_17MixBusLineScratchEiPNS1_14MixBusJunctionEff
-27ec00,328,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util9MixSignalEPNS1_18MixBusSignalBufferEPKS2_ibff
+27ec00,512,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util9MixSignalEPNS1_18MixBusSignalBufferEPKS2_ibff
 27ee20,316,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util10MixBusLine12StopMixCycleEPNS1_17MixBusLineScratchEi
 27ef80,120,verified,src/nn/audio/mix_bus_line.cpp,_ZN2nn5audio4util10MixBusLine26RunCompleteBusLineMixCycleEPNS1_17MixBusLineScratchEiff
 27f000,20,verified,src/nn/audio/mix_bus.cpp,_ZN2nn5audio4util12MixBusMatrix10InitializeEv
@@ -17342,7 +17342,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4dc770,32,verified,src/nn/movie/detail/movie_media_muxer_impl.cpp,_ZN2nn5movie6detail14MediaMuxerImpl19ReleaseMuxerMessageEPNS1_7MessageE
 4dc790,32,verified,src/nn/movie/detail/movie_media_muxer_impl.cpp,_ZN2nn5movie6detail14MediaMuxerImpl8AllocateEmm
 4dc7c0,176,verified,src/nn/movie/detail/movie_media_muxer_impl.cpp,_ZN2nn5movie6detail21MediaMuxerThreadEntryEPv
-4dc8e0,60,verified,src/nn/movie/detail/movie_media_muxer_impl.cpp,_ZN2nn5movie6detail14MediaMuxerImpl20MediaMuxerThreadLoopEv
+4dc8e0,112,verified,src/nn/movie/detail/movie_media_muxer_impl.cpp,_ZN2nn5movie6detail14MediaMuxerImpl20MediaMuxerThreadLoopEv
 4dc980,104,verified,src/nn/movie/detail/unplaced.c,nn_movie_detail_4dc980
 4dc9f0,92,verified,src/nn/movie/detail/unplaced.c,nn_movie_detail_4dc9f0
 4dca50,96,verified,src/nn/movie/detail/unplaced.c,nn_movie_detail_4dca50
@@ -19443,7 +19443,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 56df70,32,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZN8nandroid3ID38Iterator4nextEv
 56df90,432,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID38Iterator5getIDEPNS_7String8E
 56e140,76,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID38Iterator9getStringEPNS_7String8ES3_
-56e1a0,1148,verified,src/nandroid/libstagefright/id3/ID3_impl.c,nandroid_ID3_Iterator_getstring
+56e1a0,1264,verified,src/nandroid/libstagefright/id3/ID3_impl.c,nandroid_ID3_Iterator_getstring
 56e710,44,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID38Iterator15getHeaderLengthEv
 56e740,112,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID38Iterator7getDataEPm
 56e7c0,756,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID311getAlbumArtEPmPNS_7String8E
@@ -20218,7 +20218,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 591960,8,verified,src/nn/nifm/nifm_api_network_connection.cpp,_ZN2nn4nifm4ScanEPKsi
 591970,16,verified,src/nn/nifm/nifm_api_network_connection.cpp,_ZN2nn4nifm4ScanENS0_17RequirementPresetE
 591980,136,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm18GetAllowedChannelsEPsPii
-591a20,172,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm11GetScanDataEPNS0_15AccessPointDataEPii
+591a20,264,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm11GetScanDataEPNS0_15AccessPointDataEPii
 591b30,112,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm25ConfirmSystemAvailabilityEv
 591ba0,152,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm22BindTelemetryInfoEventEPNS_2os15SystemEventTypeENS1_14EventClearModeE
 591c40,124,verified,src/nn/nifm/nifm_api.cpp,_ZN2nn4nifm17GetTelemetoryInfoEPNS0_15TelemetryInfoV2E
@@ -25267,7 +25267,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 64ced0,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_64ced0m
 64cee0,4,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_64cee0v
 64cef0,132,verified,src/nvidia/unplaced_9.c,nvidia_64cef0
-64cf80,632,verified,src/nvidia/unplaced_23.c,nvidia_64cf80
+64cf80,716,verified,src/nvidia/unplaced_23.c,nvidia_64cf80
 64d260,216,verified,src/nvidia/unplaced_9.c,nvidia_64d260
 64d350,1104,verified,src/nvidia/unplaced_49.c,nvidia_64d350
 64d7a0,404,verified,src/nvidia/unplaced_9.c,nvidia_64d7a0
@@ -25321,7 +25321,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 650060,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_650060m
 650070,12,verified,src/nn/unnamed/u000_1.c,SdkHr_650070
 650080,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_650080mj
-6500a0,1540,verified,src/nn/unplaced_3.c,nn_6500a0
+6500a0,1564,verified,src/nn/unplaced_3.c,nn_6500a0
 650730,700,verified,src/nn/unplaced_16.c,nn_650730
 6509f0,20,verified,src/nn/unnamed/u000_1.c,SdkHr_6509f0
 650a10,288,verified,src/nn/unnamed/s003_2.c,SdkHr_650a10
@@ -26987,7 +26987,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6734c0,116,verified,src/nn/unnamed/s004_0.c,SdkHr_6734c0
 673540,232,verified,src/nn/unplaced_15.c,nn_673540
 673630,20,verified,src/nn/unnamed/u000_2.c,SdkHr_673630
-673660,316,verified,src/nn/unnamed/s004_0.c,SdkHr_673660
+673660,412,verified,src/nn/unnamed/s004_0.c,SdkHr_673660
 673810,116,verified,src/nn/unnamed/s004_0.c,SdkHr_673810
 6738a0,336,verified,src/nn/unnamed/s004_0.c,SdkHr_6738a0
 673a60,324,verified,src/nn/unnamed/s004_0.c,SdkHr_673a60
