@@ -4759,7 +4759,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 14d5d0,28,verified,src/nn/nlibsdk/nlib_stubs.cpp,nnmem_nlib_yield
 14d5f0,216,verified,src/nn/nlibsdk/nlib_os.cpp,nnmem_nlib_sleep
 14d6d0,16,verified,src/nn/nlibsdk/nlib_stubs.cpp,nnmem_nlib_mempagesize
-14d6e0,1240,verified,src/nn/nlibsdk/nlib_misc.cpp,nnmem_nlib_virtual_alloc
+14d6e0,1376,verified,src/nn/nlibsdk/nlib_misc.cpp,nnmem_nlib_virtual_alloc
 14dce0,36,verified,src/nn/nlibsdk/nlib_misc.cpp,_ZN12_GLOBAL__N_120InitializeMemoryModeEv
 14dd10,188,verified,src/nn/nlibsdk/nlib_misc.cpp,nnmem_nlib_virtual_free
 14ddd0,288,verified,src/nn/nlibsdk/nlib_misc.cpp,nnmem_nlib_physical_alloc
@@ -5928,7 +5928,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 17c360,292,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectImpl
 17c490,8,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_HipcManagerImpl
 17c4a0,256,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_ConvertCurrentObjectToDomain
-17c5a0,136,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CopyFromCurrentDomain
+17c5a0,300,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CopyFromCurrentDomain
 17c6e0,8,verified,src/nn/sdk_trivial_wrappers.cpp,_Z14SdkStub_17c6e0mm
 17c6f0,20,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_QueryPointerBufferSize
 17c710,92,verified,src/nn/sf/v1/hipc_server_session_manager_with_domain.c,nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectEx
@@ -12100,7 +12100,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 314b30,192,verified,src/opus/src/opus_encoder.c,hp_cutoff
 314c00,576,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_314c00
 314e50,244,verified,src/opus/src/opus_encoder.c,compute_silk_rate_for_hybrid
-314f80,916,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_314f80
+314f80,980,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_314f80
 315380,1260,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_315380
 315a00,692,verified,src/opus/src/opus_encoder.c,decide_dtx_mode
 315d00,172,verified,src/opus/src/opus_encoder.c,opus_encode_float
@@ -13219,7 +13219,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3a3d60,64,verified,src/fdk-aac/libMpegTPDec/src/tpdec_lib.cpp,_ZN2nn5codec24transportDec_CrcStartRegEPNS0_12TRANSPORTDECEi
 3a3da0,60,verified,src/fdk-aac/libMpegTPDec/src/tpdec_lib.cpp,_ZN2nn5codec22transportDec_CrcEndRegEPNS0_12TRANSPORTDECEi
 3a3de0,108,verified,src/fdk-aac/libMpegTPDec/src/tpdec_lib.cpp,_ZN2nn5codec21transportDec_CrcCheckEPNS0_12TRANSPORTDECE
-3a3e60,2260,verified,src/fdk-aac/libMpegTPDec/src/unplaced.c,fdk_aac_libMpegTPDec_src_3a3e60
+3a3e60,2340,verified,src/fdk-aac/libMpegTPDec/src/unplaced.c,fdk_aac_libMpegTPDec_src_3a3e60
 3a48e0,456,verified,src/fdk-aac/libMpegTPEnc/src/tpenc_adif.cpp,_ZN2nn5codec22adifWrite_EncodeHeaderEPNS0_9ADIF_INFOEPNS0_13FDK_BITSTREAMEi
 3a4c20,48,verified,src/fdk-aac/libMpegTPEnc/src/tpenc_adif.cpp,_ZN2nn5codec23adifWrite_GetHeaderBitsEPNS0_9ADIF_INFOE
 3a4c50,24,verified,src/fdk-aac/libMpegTPEnc/src/tpenc_adts.cpp,_ZN2nn5codec21adtsWrite_CrcStartRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
@@ -14537,7 +14537,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 438e60,460,verified,src/nn/fontll/itype/fsglue_impl.c,compose_trans
 439030,256,verified,src/nn/fontll/itype/fsglue_impl.c,init_phantom_points
 4396d0,60,verified,src/nn/fontll/itype/unplaced_8.c,nn_fontll_itype_4396d0
-439720,1736,verified,src/nn/fontll/itype/fsglue_impl.c,apply_transformation
+439720,1884,verified,src/nn/fontll/itype/fsglue_impl.c,apply_transformation
 439ee0,972,verified,src/nn/fontll/itype/unplaced_7.c,nn_fontll_itype_439ee0
 43a340,1140,verified,src/nn/fontll/itype/fsglue_impl.c,do_hints
 43a7c0,112,verified,src/nn/fontll/itype/fsglue_impl.c,fsglue_43a7c0
@@ -19444,7 +19444,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 56e1a0,1148,verified,src/nandroid/libstagefright/id3/ID3_impl.c,nandroid_ID3_Iterator_getstring
 56e710,44,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID38Iterator15getHeaderLengthEv
 56e740,112,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID38Iterator7getDataEPm
-56e7c0,424,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID311getAlbumArtEPmPNS_7String8E
+56e7c0,756,verified,src/nandroid/libstagefright/id3/ID3.cpp,_ZNK8nandroid3ID311getAlbumArtEPmPNS_7String8E
 56ead0,16,verified,src/nn/sdk_trivial_more.cpp,_Z14SdkStub_56ead0mmmm
 56eae0,68,verified,src/nandroid/libstagefright/unplaced.c,nandroid_libstagefright_56eae0
 56eb30,36,verified,src/nandroid/libstagefright/foundation/ABitReader.cpp,_ZN8nandroid10ABitReaderC2EPKhm
@@ -32901,7 +32901,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7e3d60,296,verified,src/llvm-libcxx/libcxx/src/string.cpp,_ZNSt3__110to_wstringEd
 7e3ee0,288,verified,src/llvm-libcxx/libcxx/src/string.cpp,_ZNSt3__110to_wstringEe
 7e4000,64,verified,src/llvm-libcxx/libcxx/src/unplaced_2.c,llvmlibcxx_libcxx_7e4000
-7e4040,260,verified,src/llvm-libcxx/libcxx/src/string_impl.c,std___1_anonymous_as_integer_helper
+7e4040,264,verified,src/llvm-libcxx/libcxx/src/string_impl.c,std___1_anonymous_as_integer_helper
 7e4264,44,verified,src/llvm-libcxx/libcxx/src/string_impl.c,string_7e4264
 7e4290,64,verified,src/llvm-libcxx/libcxx/src/string_impl.c,string_7e4290
 7e42f0,52,verified,src/llvm-libcxx/libcxx/src/future.cpp,_ZNSt12length_errorC2B8ne180100EPKc
@@ -33534,7 +33534,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8072d0,320,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8072d0
 807414,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_807414
 807430,184,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE17__get_weekdaynameERiRS4_S4_RjRKNS_5ctypeIcEE
-8074f0,152,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8074f0
+8074f0,308,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8074f0
 807628,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_807628
 807640,172,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE15__get_monthnameERiRS4_S4_RjRKNS_5ctypeIcEE
 8076f0,148,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8076f0
@@ -33562,7 +33562,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8091c0,320,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8091c0
 809304,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_809304
 809320,184,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE17__get_weekdaynameERiRS4_S4_RjRKNS_5ctypeIwEE
-8093e0,152,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8093e0
+8093e0,308,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8093e0
 809518,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_809518
 809530,172,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE15__get_monthnameERiRS4_S4_RjRKNS_5ctypeIwEE
 8095e0,148,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8095e0
