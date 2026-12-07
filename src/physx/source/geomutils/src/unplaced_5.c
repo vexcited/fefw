@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 physx_Cm_RadixSortBuffered_Sort_3ea180(__int64 result, __int64, int);
 __int64 physx_source_geomutils_src_515ac0(__int64* a1, unsigned int* a2,
                                           unsigned int a3, __int64 a4,
@@ -1001,7 +1001,7 @@ LABEL_251:
     if ((_DWORD)v237 != 0) {
       v239 = result;
       v240 = v8;
-      GameRoutine_1a0b950(a1[24], a4, v237);
+      memcpy_plt(a1[24], a4, v237);
       v8 = v240;
       result = v239;
     }

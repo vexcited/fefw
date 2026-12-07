@@ -4,14 +4,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a0cd30(_QWORD);
+__int64 abs_plt(_QWORD);
 __int64 PxGetBroadcastAllocator(_QWORD);
 __int64 physx_Gu_EdgeList_Destroy_EdgeList(_QWORD);
 __n128 GameRoutine_362560(__int64, int, __int64, __int64, unsigned int);
 extern _UNKNOWN* GameData_2135e78;
 extern __int64 (*GameData_1f88468)();
 extern __int64 (*physx_TriangleMeshBuilder_Destroy_TriangleMeshBuilder_ptr)();
-void GameRoutine_3f2da0();
+void GameHr_3f2da0();
 __int64 physx_source_geomutils_src_cooking_54c110(__int64 a1);
 __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                                                   unsigned int a3);
@@ -43,7 +43,7 @@ __int64 physx_source_geomutils_src_cooking_54c110(__int64 a1)
       *(_QWORD*)(a1 + 440) = 0;
     }
   }
-  result = ((__int64 (*)(__int64))GameRoutine_3f2da0)(v2);
+  result = ((__int64 (*)(__int64))GameHr_3f2da0)(v2);
   v8 = *(_QWORD*)(a1 + 8);
   *(_QWORD*)a1 = &physx_TriangleMeshBuilder_Destroy_TriangleMeshBuilder_ptr;
   if (v8 != 0) {

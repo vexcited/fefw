@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a0ccb0();
+__int64 fabsf_plt();
 __int64 physx_source_geomutils_src_3edfc0(__int64 a1, float32x4_t* a2);
 float GameRoutine_1a0ccb0_alt1(float);
 __int64 physx_source_geomutils_src_3ee120(__int64 a1, float32x4_t* a2);

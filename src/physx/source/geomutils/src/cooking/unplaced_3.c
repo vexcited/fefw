@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_53b660(__int64, __int64, float*, unsigned int,
+__int64 GameHr_53b660(__int64, __int64, float*, unsigned int,
                            unsigned int*, float*);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 local_QuickHull_buildHull(__int64);
@@ -161,7 +161,7 @@ __int64 physx_source_geomutils_src_cooking_538140(_QWORD* a1)
   v10 = *(_DWORD*)(v6 + 8);
   v9 = *(unsigned int*)(v6 + 12);
   if ((*(_WORD*)(v6 + 48) & 0x100) != 0) {
-    if ((GameRoutine_53b660((__int64)a1, v9, v8, v10, &v118, v5) & 1) == 0) {
+    if ((GameHr_53b660((__int64)a1, v9, v8, v10, &v118, v5) & 1) == 0) {
       goto LABEL_5;
     }
   }

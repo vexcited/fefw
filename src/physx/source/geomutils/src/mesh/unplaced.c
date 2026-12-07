@@ -4,15 +4,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_4a1f80(float*, float*, float*, float*, float*, float*,
+__int64 GameHr_4a1f80(float*, float*, float*, float*, float*, float*,
                            float*, _BYTE*, float, float);
-__int64 GameRoutine_4a5700(float*, float*, float*, float*, float*, float*,
+__int64 GameHr_4a5700(float*, float*, float*, float*, float*, float*,
                            float*, _BYTE*, float, float);
-float GameRoutine_1a0a010(float);
-float GameRoutine_1a0ccb0(float);
-void GameRoutine_4a2290(float*, float*, float*, float*, float*, float*, float*,
+float sqrtf_plt(float);
+float fabsf_plt(float);
+void GameHr_4a2290(float*, float*, float*, float*, float*, float*, float*,
                         float*, float, float, _BYTE*);
-void GameRoutine_4a5a10(float*, float*, float*, float*, float*, float*, float*,
+void GameHr_4a5a10(float*, float*, float*, float*, float*, float*, float*,
                         float*, float, float, _BYTE*);
 __int64 physx_source_geomutils_src_mesh_4a1740(__int64 a1, unsigned int a2);
 __int64 physx_source_geomutils_src_mesh_4a4dc0(__int64 a1, unsigned int a2,
@@ -413,7 +413,7 @@ __int64 physx_source_geomutils_src_mesh_4a1740(__int64 a1, unsigned int a2)
     v61 = f_.v200;
     v62 = &f_.v191;
   }
-  v63 = GameRoutine_4a1f80((float*)a1, v59, v60, v61, v62, (float*)(a1 + 72),
+  v63 = GameHr_4a1f80((float*)a1, v59, v60, v61, v62, (float*)(a1 + 72),
                            &f_.v204, f_.v203, *(float*)(a1 + 296), f_.v179);
   v65 = f_.v175;
   v64 = f_.v177;
@@ -451,7 +451,7 @@ __int64 physx_source_geomutils_src_mesh_4a1740(__int64 a1, unsigned int a2)
       f_.v142 = v78;
       v83 = v74;
       f_.v136 = v73;
-      GameRoutine_4a2290((float*)a1, f_.v201, f_.v198, f_.v200, f_.v197,
+      GameHr_4a2290((float*)a1, f_.v201, f_.v198, f_.v200, f_.v197,
                          f_.v190, (float*)(a1 + 72), &f_.v204, f_.v138, f_.v179,
                          f_.v203);
       v73 = f_.v136;
@@ -506,7 +506,7 @@ __int64 physx_source_geomutils_src_mesh_4a1740(__int64 a1, unsigned int a2)
       f_.v157 = v86;
       f_.v151 = v84;
       f_.v153 = v87;
-      GameRoutine_4a2290((float*)a1, f_.v200, f_.v197, f_.v202, f_.v199,
+      GameHr_4a2290((float*)a1, f_.v200, f_.v197, f_.v202, f_.v199,
                          f_.v189, (float*)(a1 + 72), &f_.v204, f_.v138, f_.v179,
                          f_.v203);
       v84 = f_.v151;
@@ -556,7 +556,7 @@ __int64 physx_source_geomutils_src_mesh_4a1740(__int64 a1, unsigned int a2)
     f_.v182 = v93;
     f_.v176 = v100;
     f_.v178 = v103;
-    GameRoutine_4a2290((float*)a1, f_.v202, f_.v199, f_.v201, f_.v198, f_.v188,
+    GameHr_4a2290((float*)a1, f_.v202, f_.v199, f_.v201, f_.v198, f_.v188,
                        (float*)(a1 + 72), &f_.v204, f_.v138, v110, f_.v203);
     v100 = f_.v176;
     v103 = f_.v178;
@@ -590,7 +590,7 @@ __int64 physx_source_geomutils_src_mesh_4a1740(__int64 a1, unsigned int a2)
       goto LABEL_51;
     }
   LABEL_34:
-    v120 = GameRoutine_1a0a010(
+    v120 = sqrtf_plt(
         (float)((float)(PSEUDO_UNFUSED(v117 * v117)) + (float)(v116 * v116)) +
         (float)(v118 * v118));
     if (!(v120 > 0x0.0p+0f)) {
@@ -613,7 +613,7 @@ LABEL_51:
     return 0;
   }
   v119 = f_.v204;
-  v120 = GameRoutine_1a0a010(
+  v120 = sqrtf_plt(
       (float)((float)(PSEUDO_UNFUSED(v117 * v117)) + (float)(v116 * v116)) +
       (float)(v118 * v118));
   if (v120 > 0x0.0p+0f) {
@@ -624,7 +624,7 @@ LABEL_51:
     v118 = v118 * v121;
   }
 LABEL_36:
-  v122 = GameRoutine_1a0ccb0(
+  v122 = fabsf_plt(
       (float)((float)(PSEUDO_UNFUSED(v117 * *(float*)(a1 + 76))) +
               (float)(v116 * *(float*)(a1 + 72))) +
       (float)(v118 * *(float*)(a1 + 80)));
@@ -1190,7 +1190,7 @@ __int64 physx_source_geomutils_src_mesh_4a4dc0(__int64 a1, unsigned int a2,
     v62 = v218_.v219;
     v63 = &v210_.v210;
   }
-  v64 = GameRoutine_4a5700((float*)a1, v60, v61, v62, v63, (float*)(a1 + 260),
+  v64 = GameHr_4a5700((float*)a1, v60, v61, v62, v63, (float*)(a1 + 260),
                            &v222_.v223, v222_.v222, *(float*)(a1 + 520), v198);
   v66 = v194;
   v65 = v196;
@@ -1237,7 +1237,7 @@ __int64 physx_source_geomutils_src_mesh_4a4dc0(__int64 a1, unsigned int a2,
       v161 = v79;
       v84 = v75;
       v155 = v74;
-      GameRoutine_4a5a10((float*)a1, v220_.v220, v216_.v217, v218_.v219,
+      GameHr_4a5a10((float*)a1, v220_.v220, v216_.v217, v218_.v219,
                          v216_.v216, v208_.v209, (float*)(a1 + 260),
                          &v222_.v223, v157, v198, v222_.v222);
       v74 = v155;
@@ -1301,7 +1301,7 @@ __int64 physx_source_geomutils_src_mesh_4a4dc0(__int64 a1, unsigned int a2,
       v172 = v88;
       v174 = v91;
       v170 = v85;
-      GameRoutine_4a5a10((float*)a1, v218_.v219, v216_.v216, v220_.v221,
+      GameHr_4a5a10((float*)a1, v218_.v219, v216_.v216, v220_.v221,
                          v218_.v218, v208_.v208, (float*)(a1 + 260),
                          &v222_.v223, v157, v198, v222_.v222);
       v85 = v170;
@@ -1360,7 +1360,7 @@ __int64 physx_source_geomutils_src_mesh_4a4dc0(__int64 a1, unsigned int a2,
     v201 = v94;
     v195 = v101;
     v197 = v104;
-    GameRoutine_4a5a10((float*)a1, v220_.v221, v218_.v218, v220_.v220,
+    GameHr_4a5a10((float*)a1, v220_.v221, v218_.v218, v220_.v220,
                        v216_.v217, v206_.v207, (float*)(a1 + 260), &v222_.v223,
                        v157, v111, v222_.v222);
     v101 = v195;
@@ -1395,7 +1395,7 @@ __int64 physx_source_geomutils_src_mesh_4a4dc0(__int64 a1, unsigned int a2,
       goto LABEL_52;
     }
   LABEL_34:
-    v121 = GameRoutine_1a0a010(
+    v121 = sqrtf_plt(
         (float)((float)(PSEUDO_UNFUSED(v118 * v118)) + (float)(v117 * v117)) +
         (float)(v119 * v119));
     if (!(v121 > 0x0.0p+0f)) {
@@ -1418,7 +1418,7 @@ LABEL_52:
     return 0;
   }
   v120 = v222_.v223;
-  v121 = GameRoutine_1a0a010(
+  v121 = sqrtf_plt(
       (float)((float)(PSEUDO_UNFUSED(v118 * v118)) + (float)(v117 * v117)) +
       (float)(v119 * v119));
   if (v121 > 0x0.0p+0f) {
@@ -1429,7 +1429,7 @@ LABEL_52:
     v119 = v119 * v122;
   }
 LABEL_36:
-  v123 = GameRoutine_1a0ccb0(
+  v123 = fabsf_plt(
       (float)((float)(PSEUDO_UNFUSED(v118 * *(float*)(a1 + 264))) +
               (float)(v117 * *(float*)(a1 + 260))) +
       (float)(v119 * *(float*)(a1 + 268)));

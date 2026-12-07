@@ -14,15 +14,15 @@ typedef struct {
   PxResidual velocityIterationResidual;
 } PxResiduals;
 
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 physx_Cm_FlushPool_allocateNotThreadSafe(__int64, int, unsigned int);
 __int64 physx_PxGeometryQuery_computeGeomBounds(__int64);
 __int64 physx_Pxstrnicmp(__int64);
 __int64 physx_Sc_getArticulationSim(__int64, unsigned int);
 extern __int64 (*physx_PxLightCpuTask_Destroy_PxLightCpuTask_ptr_1f87a50[])();
 extern __int64 (*physx_PxLightCpuTask_Destroy_PxLightCpuTask_ptr_1f87b08[])();
-float GameRoutine_1a0a010(float);
+float sqrtf_plt(float);
 void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 PxGetFoundation();
@@ -175,7 +175,7 @@ __int64 physx_source_simulationcontroller_src_312bd0(__int64 a1, __int64* a2)
   result = physx_Dy_FeatherstoneArticulation_getCacheDataSize(
       v4, *(_DWORD*)(a1 + 32));
   if ((_DWORD)result != 0) {
-    return GameRoutine_1a0ba50(*a2, 0, (unsigned int)result);
+    return memset_plt(*a2, 0, (unsigned int)result);
   }
   return result;
 }
@@ -244,7 +244,7 @@ __int64 physx_source_simulationcontroller_src_389eb0(__int64 result, __int64 a2,
       }
       v6 = a3;
     LABEL_12:
-      result = GameRoutine_1a0b950(v10, a2, v6);
+      result = memcpy_plt(v10, a2, v6);
       goto LABEL_13;
     }
     v5 = a2;
@@ -516,7 +516,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
               if (v33 != 0) {
                 v35 = (unsigned int)(4 * v34);
                 if ((_DWORD)v35 != 0) {
-                  GameRoutine_1a0b950(v32, v33, v35);
+                  memcpy_plt(v32, v33, v35);
                   v34 = *(_DWORD*)(v14 + 96);
                 }
                 if ((v34 & 0x80000000) == 0 && *(_QWORD*)(v14 + 88) != 0) {
@@ -528,7 +528,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
               }
               v36 = (unsigned int)(4 * (v31 - v34));
               if ((_DWORD)v36 != 0) {
-                GameRoutine_1a0ba50(v27 + 4LL * (v34 & 0x7FFFFFFF), 0, v36);
+                memset_plt(v27 + 4LL * (v34 & 0x7FFFFFFF), 0, v36);
               }
               *(_QWORD*)(v14 + 88) = v27;
               *(_DWORD*)(v14 + 96) = v31;
@@ -687,7 +687,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         }
         v63 = 0x0.0p+0f;
         if ((v62 & 4) == 0) {
-          v64 = GameRoutine_1a0a010(
+          v64 = sqrtf_plt(
               (float)((float)(PSEUDO_UNFUSED(*(float*)(v61 + 68) *
                                              *(float*)(v61 + 68))) +
                       (float)(*(float*)(v61 + 64) * *(float*)(v61 + 64))) +
@@ -695,7 +695,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
           v61 = *(_QWORD*)(v60 + 152);
           v63 = v55 * v64;
         }
-        v65 = GameRoutine_1a0a010(
+        v65 = sqrtf_plt(
             (float)((float)(PSEUDO_UNFUSED(*(float*)(v61 + 84) *
                                            *(float*)(v61 + 84))) +
                     (float)(*(float*)(v61 + 80) * *(float*)(v61 + 80))) +
@@ -738,7 +738,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         *(float*)(v59 + 4 * v75) =
             (float)(PSEUDO_UNFUSED(
                 v70 *
-                GameRoutine_1a0a010((float)((float)(PSEUDO_UNFUSED(v78 * v78)) +
+                sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v78 * v78)) +
                                             (float)(v77 * v77)) +
                                     (float)(v79 * v79)))) +
             (float)(v63 + *(float*)(*(_QWORD*)(v74 + 16) + 28LL));
@@ -755,7 +755,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         v83 = (float)(v82[3] - *v82) * 0x1.0000000000000p-1f;
         v84 = (float)(v82[4] - v82[1]) * 0x1.0000000000000p-1f;
         v85 = (float)(v82[5] - v82[2]) * 0x1.0000000000000p-1f;
-        v86 = GameRoutine_1a0a010(
+        v86 = sqrtf_plt(
             (float)((float)(PSEUDO_UNFUSED(v84 * v84)) + (float)(v83 * v83)) +
             (float)(v85 * v85));
         v87 = *(_QWORD*)(v80 + 16);
@@ -767,7 +767,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         v91 = (float)(v90[3] - *v90) * 0x1.0000000000000p-1f;
         v92 = (float)(v90[4] - v90[1]) * 0x1.0000000000000p-1f;
         v93 = (float)(v90[5] - v90[2]) * 0x1.0000000000000p-1f;
-        v94 = GameRoutine_1a0a010(
+        v94 = sqrtf_plt(
             (float)((float)(PSEUDO_UNFUSED(v92 * v92)) + (float)(v91 * v91)) +
             (float)(v93 * v93));
         v95 = *(_QWORD*)(v88 + 16);
@@ -779,7 +779,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         v99 = (float)(v98[3] - *v98) * 0x1.0000000000000p-1f;
         v100 = (float)(v98[4] - v98[1]) * 0x1.0000000000000p-1f;
         v101 = (float)(v98[5] - v98[2]) * 0x1.0000000000000p-1f;
-        v102 = GameRoutine_1a0a010(
+        v102 = sqrtf_plt(
             (float)((float)(PSEUDO_UNFUSED(v100 * v100)) + (float)(v99 * v99)) +
             (float)(v101 * v101));
         v103 = *(_QWORD*)(v96 + 16);
@@ -795,7 +795,7 @@ void physx_source_simulationcontroller_src_3d72e0(__int64 a1, _QWORD* a2)
         v71 += 4;
         *(float*)(v59 + 4 * v105) =
             (float)(PSEUDO_UNFUSED(
-                v70 * GameRoutine_1a0a010(
+                v70 * sqrtf_plt(
                           (float)((float)(PSEUDO_UNFUSED(v108 * v108)) +
                                   (float)(v107 * v107)) +
                           (float)(v109 * v109)))) +

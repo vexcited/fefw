@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2e9310();
+__int64 GameHr_2e9310();
 __int64 PxGetFoundation();
 __int64 physx_NpScene_fetchResultsPostContactCallbacks(__int64);
 __int64 physx_Sc_BroadphaseManager_fireOutOfBoundsCallbacks(__int64*, __int64,
@@ -11,7 +11,7 @@ __int64 physx_Sc_Scene_endSimulation(__int64);
 __int64 physx_Sc_Scene_fireBrokenConstraintCallbacks(__int64 result);
 __int64 physx_Sc_Scene_fireQueuedContactCallbacks(__int64 result);
 __int64 physx_Sc_Scene_fireTriggerCallbacks(__int64 result);
-bool GameRoutine_55bac0(__int64, unsigned int);
+bool GameHr_55bac0(__int64, unsigned int);
 __int64 physx_NpScene_fetchResults(__int64 a1, int a2, _DWORD* a3);
 __int64 physx_source_physx_src_2e95e0(unsigned int a1, __int64 a2);
 
@@ -29,7 +29,7 @@ __int64 physx_NpScene_fetchResults(__int64 a1, int a2, _DWORD* a3)
         (__int64)"PxScene::fetchResults: fetchResults() called illegally! It "
                  "must be called after advance() or simulate()");
   }
-  if (!GameRoutine_55bac0(*(_QWORD*)(a1 + 624), a2 << 31 >> 31)) {
+  if (!GameHr_55bac0(*(_QWORD*)(a1 + 624), a2 << 31 >> 31)) {
     return 0;
   }
   physx_Sc_Scene_endSimulation(a1 + 1120);
@@ -39,7 +39,7 @@ __int64 physx_NpScene_fetchResults(__int64 a1, int a2, _DWORD* a3)
   if ((physx_Sc_BroadphaseManager_fireOutOfBoundsCallbacks(
            (__int64*)(a1 + 1136), v6, v7) &
        1) != 0) {
-    GameRoutine_2e9310();
+    GameHr_2e9310();
   }
   physx_Sc_Scene_fireBrokenConstraintCallbacks(a1 + 1120);
   physx_Sc_Scene_fireTriggerCallbacks(a1 + 1120);

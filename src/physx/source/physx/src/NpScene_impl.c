@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2d8750(_QWORD, _QWORD);
+__int64 GameHr_2d8750(_QWORD, _QWORD);
 __int64 GameRoutine_2d8e40(__int64, __int64, __int64);
 __int64 GameRoutine_2d91a0(__int64, __int64, __int64);
 __int64 GameRoutine_2e7920(__int64*, unsigned int);
@@ -12,12 +12,12 @@ __int64 GameRoutine_2e8060(__int64*, unsigned int);
 __int64 GameRoutine_2e8200(__int64*, unsigned int);
 __int64 GameRoutine_55b720(__int64);
 __int64 GameRoutine_55b760(_QWORD);
-__int64 GameRoutine_55b770(__int64*);
+__int64 game_55b770(__int64*);
 __int64 GameRoutine_55b9a0(_QWORD);
-__int64 GameRoutine_55b9b0(__int64);
-__int64 GameRoutine_55bf60();
-__int64 GameRoutine_55bfb0(_QWORD);
-__int64 GameRoutine_55bfc0(_QWORD, _QWORD);
+__int64 GameHr_55b9b0(__int64);
+__int64 GameHr_55bf60();
+__int64 GameHr_55bfb0(_QWORD);
+__int64 GameHr_55bfc0(_QWORD, _QWORD);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 PxGetFoundation();
 __int64 physx_NpSceneQueries_NpSceneQueries(_QWORD*, __int64, __int64, __int64);
@@ -36,7 +36,7 @@ __int64 physx_NpScene_NpScene(__int64 a1, __int64 a2, __int64 a3);
 __int64 physx_NpScene_addActorInternal(__int64 a1, __int64 a2, __int64 a3);
 __int64 physx_NpScene_unlockRead(__int64 a1);
 __int64 physx_NpScene_applySoftBodyData(__int64 a1);
-__int64 GameRoutine_2f32c0(_QWORD, _QWORD);
+__int64 GameHr_2f32c0(_QWORD, _QWORD);
 __int64 PxGetBroadcastAllocator_alt1(_QWORD) __asm__("PxGetBroadcastAllocator");
 __int64 physx_NpScene_applyParticleBufferData(__int64 a1);
 _DWORD* physx_PxTempAllocator_allocate(__int64, __int64, __int64, unsigned int);
@@ -220,7 +220,7 @@ __int64 physx_NpScene_NpScene(__int64 a1, __int64 a2, __int64 a3)
       "include\\foundation/PxSync.h",
       94);
   *(_QWORD*)(a1 + 624) = v38;
-  v39 = GameRoutine_55b9b0(v38);
+  v39 = GameHr_55b9b0(v38);
   v40 = (unsigned int)GameRoutine_55b9a0(v39);
   v41 = PxGetBroadcastAllocator(v63);
   if (v63[0] != 0) {
@@ -238,7 +238,7 @@ __int64 physx_NpScene_NpScene(__int64 a1, __int64 a2, __int64 a3)
       "include\\foundation/PxSync.h",
       94);
   *(_QWORD*)(a1 + 632) = v43;
-  v44 = GameRoutine_55b9b0(v43);
+  v44 = GameHr_55b9b0(v43);
   v45 = (unsigned int)GameRoutine_55b9a0(v44);
   v46 = PxGetBroadcastAllocator(v64);
   if (v64[0] != 0) {
@@ -256,7 +256,7 @@ __int64 physx_NpScene_NpScene(__int64 a1, __int64 a2, __int64 a3)
       "include\\foundation/PxSync.h",
       94);
   *(_QWORD*)(a1 + 640) = v48;
-  GameRoutine_55b9b0(v48);
+  GameHr_55b9b0(v48);
   *(_QWORD*)(a1 + 688) = 0;
   *(_QWORD*)(a1 + 696) = 0;
   *(_DWORD*)(a1 + 652) = 1;
@@ -311,7 +311,7 @@ __int64 physx_NpScene_NpScene(__int64 a1, __int64 a2, __int64 a3)
   *(_DWORD*)(a1 + 1012) = 0;
   *(_DWORD*)(a1 + 1016) = 0;
   *(_QWORD*)(a1 + 1024) = 0;
-  GameRoutine_55b770((__int64*)(a1 + 1032));
+  game_55b770((__int64*)(a1 + 1032));
   *(_DWORD*)(a1 + 1040) = 0;
   *(_QWORD*)(a1 + 1048) = 0;
   *(_QWORD*)(a1 + 1056) = 0;
@@ -356,7 +356,7 @@ __int64 physx_NpScene_NpScene(__int64 a1, __int64 a2, __int64 a3)
   *(_DWORD*)(a1 + 36) = *(_DWORD*)(a2 + 4);
   *(_QWORD*)(a1 + 656) = *(_QWORD*)(a1 + 5768);
   *(_QWORD*)(a1 + 664) = *(_QWORD*)(a1 + 5776);
-  result = GameRoutine_55bf60();
+  result = GameHr_55bf60();
   *(_DWORD*)(a1 + 1020) = result;
   return result;
 }
@@ -777,14 +777,14 @@ __int64 physx_NpScene_unlockRead(__int64 a1)
   int v3;
   __int64 result;
 
-  v2 = GameRoutine_55bfb0(*(unsigned int*)(a1 + 1020));
+  v2 = GameHr_55bfb0(*(unsigned int*)(a1 + 1020));
   if (BYTE2(v2) == 0) {
-    return GameRoutine_2d8750(
+    return GameHr_2d8750(
         3508, "PxScene::unlockRead() called without matching call to "
               "PxScene::lockRead(), behaviour will be undefined.");
   }
   v3 = (unsigned __int8)(BYTE2(v2) - 1);
-  result = GameRoutine_55bfc0(
+  result = GameHr_55bfc0(
       *(unsigned int*)(a1 + 1020),
       v2 & 0xFF00FFFF |
           ((unsigned __int64)(unsigned __int8)(BYTE2(v2) - 1) << 16));
@@ -835,7 +835,7 @@ __int64 physx_NpScene_applyParticleBufferData(__int64 a1)
         *(_QWORD*)v3 + 16LL))(
         v3, 16, v4, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpScene.cpp",
         3738);
-    GameRoutine_2f32c0(v5, a1);
+    GameHr_2f32c0(v5, a1);
     *(_QWORD*)(a1 + 6048) = v5;
     return v5;
   }

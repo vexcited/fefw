@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2f3390(unsigned int, __int64);
+__int64 physx_source_physx_src_2f3390(unsigned int, __int64);
 __int64 PxGetFoundation();
 __int64 physx_source_physx_src_2f33e0(__int64 a1, __int64 a2, __int64 a3,
                                       __int64 a4, __int64 a5, __int64 a6,
@@ -47,13 +47,13 @@ __int64 physx_source_physx_src_2f33e0(__int64 a1, __int64 a2, __int64 a3,
                                                         a2, a3, a4, a5, a6, a7);
     }
     else {
-      return GameRoutine_2f3390(
+      return physx_source_physx_src_2f3390(
           0x56u, (__int64)"PxDirectGPUAPI::setRigidDynamicData(): data and/or "
                           "gpuIndices has to be valid pointer.");
     }
   }
   else {
-    return GameRoutine_2f3390(
+    return physx_source_physx_src_2f3390(
         0x53u, (__int64)"PxDirectGPUAPI::setRigidDynamicData(): it is illegal "
                         "to call this function if the scene is not con"
                         "figured for direct-GPU access or the direct-GPU API "
@@ -86,13 +86,13 @@ __int64 physx_source_physx_src_2f3470(__int64 a1, __int64 a2, __int64 a3,
                                                         a2, a3, a4, a5, a6, a7);
     }
     else {
-      return GameRoutine_2f3390(
+      return physx_source_physx_src_2f3390(
           0x64u, (__int64)"PxDirectGPUAPI::getArticulationData(): data and/or "
                           "gpuIndices has to be valid pointer.");
     }
   }
   else {
-    return GameRoutine_2f3390(
+    return physx_source_physx_src_2f3390(
         0x61u, (__int64)"PxDirectGPUAPI::getArticulationData(): it is illegal "
                         "to call this function if the scene is not con"
                         "figured for direct-GPU access or the direct-GPU API "
@@ -125,13 +125,13 @@ __int64 physx_source_physx_src_2f3500(__int64 a1, __int64 a2, __int64 a3,
                                                         a2, a3, a4, a5, a6, a7);
     }
     else {
-      return GameRoutine_2f3390(
+      return physx_source_physx_src_2f3390(
           0x72u, (__int64)"PxDirectGPUAPI::setArticulationData(): data and/or "
                           "gpuIndices has to be valid pointer.");
     }
   }
   else {
-    return GameRoutine_2f3390(
+    return physx_source_physx_src_2f3390(
         0x6Fu, (__int64)"PxDirectGPUAPI::setArticulationData(): it is illegal "
                         "to call this function if the scene is not con"
                         "figured for direct-GPU access or the direct-GPU API "
@@ -163,13 +163,13 @@ __int64 physx_source_physx_src_2f3590(__int64 a1, __int64 a2, __int64 a3,
           *(_QWORD*)(v4 + 1488), a2, a3, a4, a5, a6, a7);
     }
     else {
-      return GameRoutine_2f3390(
+      return physx_source_physx_src_2f3390(
           0x81u, (__int64)"PxDirectGPUAPI::computeArticulationData(): data "
                           "and/or gpuIndices has to be valid pointer.");
     }
   }
   else {
-    return GameRoutine_2f3390(
+    return physx_source_physx_src_2f3390(
         0x7Du, (__int64)"PxDirectGPUAPI::computeArticulationData(): it is "
                         "illegal to call this function if the scene is not"
                         " configured for direct-GPU access or the direct-GPU "
@@ -200,13 +200,13 @@ __int64 physx_source_physx_src_2f3630(__int64 a1, __int64 a2, __int64 a3,
           *(_QWORD*)(v3 + 1488), a2, a3, a4, a5, a6);
     }
     else {
-      return GameRoutine_2f3390(
+      return physx_source_physx_src_2f3390(
           0x8Fu, (__int64)"PxDirectGPUAPI::copyContactData(): data and/or "
                           "numContactPairs has to be valid pointer.");
     }
   }
   else {
-    return GameRoutine_2f3390(
+    return physx_source_physx_src_2f3390(
         0x8Cu, (__int64)"PxDirectGPUAPI::copyContactData(): it is illegal to "
                         "call this function if the scene is not configu"
                         "red for direct-GPU access or the direct-GPU API has "
@@ -239,13 +239,13 @@ __int64 physx_source_physx_src_2f36c0(__int64 a1, __int64 a2, __int64 a3,
                                             a5, a6, a7, a8, a9);
     }
     else {
-      return GameRoutine_2f3390(
+      return physx_source_physx_src_2f3390(
           0x9Du, (__int64)"PxDirectGPUAPI::evaluateSDFDistances(): pointer "
                           "arguments have to be valid pointers.");
     }
   }
   else {
-    return GameRoutine_2f3390(
+    return physx_source_physx_src_2f3390(
         0x9Au, (__int64)"PxDirectGPUAPI::evaluateSDFDistances(): it is illegal "
                         "to call this function if the scene is not co"
                         "nfigured for direct-GPU access or the direct-GPU API "

@@ -17,9 +17,9 @@ float physx_source_simulationcontroller_src_312a20(__int64 a1);
 __int64* physx_source_simulationcontroller_src_386600(__int64* result,
                                                       __int64 a2, char a3);
 __int64 physx_source_simulationcontroller_src_3893d0();
-__int64 GameRoutine_1a09fb0(float);
-float GameRoutine_1a0a010(_QWORD);
-long double GameRoutine_1a09fc0(float);
+__int64 sinf_plt(float);
+float sqrtf_plt(_QWORD);
+long double cosf_plt(float);
 __int64 GameRoutine_386590(void);
 extern __int64 GameData_21a35c8;
 __int64 physx_source_simulationcontroller_src_37b5b0(__int64 result, float a2);

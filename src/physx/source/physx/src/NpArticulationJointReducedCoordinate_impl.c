@@ -4,16 +4,16 @@
 
 #pragma GCC visibility push(hidden)
 
-_BYTE* GameRoutine_3107f0(__int64, unsigned int, float);
-_BYTE* GameRoutine_310860(__int64, unsigned int, float);
+_BYTE* GameHr_3107f0(__int64, unsigned int, float);
+_BYTE* GameHr_310860(__int64, unsigned int, float);
 __attribute__((swiftcall)) void physx_NpScene_getFlags(PSEUDO_X8,
                                                        __int64 result);
 __int64*
 physx_NpArticulationReducedCoordinate_autoWakeInternal(__int64* result);
-__int64 GameRoutine_3105f0(__int64 result, float*);
-__int64 GameRoutine_3106f0(__int64 result, float*);
-__int64 GameRoutine_310bf0(__int64, float);
-__int64 GameRoutine_311070(_QWORD, _QWORD);
+__int64 GameHr_3105f0(__int64 result, float*);
+__int64 GameHr_3106f0(__int64 result, float*);
+__int64 GameHr_310bf0(__int64, float);
+__int64 GameHr_311070(_QWORD, _QWORD);
 __int64 PxGetFoundation();
 __int64 PxGetFoundation_alt1(_QWORD, _QWORD) __asm__("PxGetFoundation");
 __int64 physx_NpArticulationLink_getArticulation(_QWORD);
@@ -52,7 +52,7 @@ __int64 physx_NpArticulationJointReducedCoordinate_setFrictionParams(__int64 a1,
 
   v2 = *(_QWORD*)(a1 + 24);
   if (v2 == 0 || *(_BYTE*)(v2 + 1002) != 1) {
-    return GameRoutine_310bf0(a1 + 48, a2);
+    return GameHr_310bf0(a1 + 48, a2);
   }
   v3 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -109,7 +109,7 @@ _BYTE* physx_NpArticulationJointReducedCoordinate_setDriveTarget(
         *(_QWORD*)(a1 + 432));
     physx_NpArticulationReducedCoordinate_autoWakeInternal(v12);
   }
-  return GameRoutine_3107f0(a1 + 48, a2, a4);
+  return GameHr_3107f0(a1 + 48, a2, a4);
 }
 
 _BYTE* physx_NpArticulationJointReducedCoordinate_setDriveVelocity(
@@ -156,7 +156,7 @@ _BYTE* physx_NpArticulationJointReducedCoordinate_setDriveVelocity(
         *(_QWORD*)(a1 + 432));
     physx_NpArticulationReducedCoordinate_autoWakeInternal(v12);
   }
-  return GameRoutine_310860(a1 + 48, a2, a4);
+  return GameHr_310860(a1 + 48, a2, a4);
 }
 
 __int64 physx_NpArticulationJointReducedCoordinate_setArmature(__int64 a1,
@@ -190,7 +190,7 @@ __int64 physx_NpArticulationJointReducedCoordinate_setArmature(__int64 a1,
       result = *(_QWORD*)(result + 352);
       *(float*)(v6 + 4LL * (unsigned int)a2) = a3;
       if (result != 0) {
-        result = GameRoutine_311070(result, a2);
+        result = GameHr_311070(result, a2);
       }
       v8 = **(_BYTE***)(v7 + 360);
       if (v8 != nullptr && v8[148] == 1) {
@@ -373,7 +373,7 @@ __int64 physx_NpArticulationJointReducedCoordinate_setParentPose(__int64 result,
                                          (float)(v11 * v21)))) +
                        (float)(v16 * v15)) -
                (float)(v12 * v23);
-      return GameRoutine_3105f0(v3 + 48, v24);
+      return GameHr_3105f0(v3 + 48, v24);
     }
   }
   return result;
@@ -555,7 +555,7 @@ __int64 physx_NpArticulationJointReducedCoordinate_setChildPose(__int64 a1,
                                        (float)(v12 * v22)))) +
                      (float)(v17 * v16)) -
              (float)(v13 * v24);
-    return GameRoutine_3106f0(a1 + 48, v25);
+    return GameHr_3106f0(a1 + 48, v25);
   }
 }
 

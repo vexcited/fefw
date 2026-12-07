@@ -12,7 +12,7 @@ extern char GameData_1a9f09e;
 __int64 physx_TriangleMeshBuilder_createSharedEdgeData(__int64 result, char a2,
                                                        char a3);
 __int64 physx_source_geomutils_src_cooking_549420(unsigned int a1, __int64 a2);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 void __attribute__((noreturn)) physx_source_geomutils_src_cooking_548780();
 
 void __attribute__((noreturn)) physx_source_geomutils_src_cooking_548780()
@@ -113,7 +113,7 @@ __int64 physx_TriangleMeshBuilder_createSharedEdgeData(__int64 result, char a2,
         "GuCookingTriangleMesh.cpp",
         274);
     *(_QWORD*)(*(_QWORD*)(v4 + 24) + 288LL) = v9;
-    GameRoutine_1a0ba50(v9, 0, v6);
+    memset_plt(v9, 0, v6);
     v5 = *(_QWORD*)(v4 + 24);
   }
   else {
@@ -221,7 +221,7 @@ LABEL_34:
       v25 = 0;
     }
     *(_QWORD*)(*(_QWORD*)(v4 + 24) + 280LL) = v25;
-    result = GameRoutine_1a0ba50(v25, -1, 12 * v6);
+    result = memset_plt(v25, -1, 12 * v6);
     v26 = *(int**)(v4 + 8);
     v27 = *v26;
     if (*v26 != 0) {

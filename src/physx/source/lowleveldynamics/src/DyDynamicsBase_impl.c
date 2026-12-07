@@ -4,8 +4,8 @@
 
 __int64 GameRoutine_55b720(__int64);
 __int64 GameRoutine_55b760(_QWORD);
-__int64 GameRoutine_55bfe0(__int64 result);
-__int64 GameRoutine_55c0e0(_QWORD);
+__int64 GameHr_55bfe0(__int64 result);
+__int64 GameHr_55c0e0(_QWORD);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 extern _UNKNOWN* GameData_2135840;
 extern _UNKNOWN GameData_1f85028;
@@ -20,9 +20,9 @@ __int64 GameRoutine_366d80(__int64 result, unsigned int);
 __int64 GameRoutine_366ea0(__int64 result, unsigned int);
 __int64 GameRoutine_366fa0(__int64 result, unsigned int);
 __int64 GameRoutine_3670a0(__int64 result, unsigned int);
-__int64 GameRoutine_55c0a0(__int64*);
+__int64 GameHr_55c0a0(__int64*);
 __int64 physx_Dy_ThreadContext_reset(__int64 result);
-void GameRoutine_55c000(__int64*, _QWORD*);
+void GameHr_55c000(__int64*, _QWORD*);
 void physx_source_lowleveldynamics_src_366600(__int64 a1);
 __int64 physx_source_lowleveldynamics_src_366670(__int64 a1, _DWORD* a2,
                                                  int a3);
@@ -115,7 +115,7 @@ __int64 physx_Dy_DynamicsContextBase_DynamicsContextBase(
   *(_QWORD*)(a1 + 460) = 0;
   *(_QWORD*)(a1 + 468) = 0;
   *(_QWORD*)a1 = &GameData_1f85028;
-  v23 = (unsigned int)GameRoutine_55c0e0(v22);
+  v23 = (unsigned int)GameHr_55c0e0(v22);
   v24 = PxGetBroadcastAllocator(v29);
   if (v29[0] != 0) {
     v25 = "static const char "
@@ -132,7 +132,7 @@ __int64 physx_Dy_DynamicsContextBase_DynamicsContextBase(
       "include\\foundation/PxSList.h",
       93);
   *(_QWORD*)(a1 + 480) = v26;
-  result = GameRoutine_55bfe0(v26);
+  result = GameHr_55bfe0(v26);
   *(_QWORD*)(a1 + 488) = a2;
   *(_QWORD*)(a1 + 496) = a6;
   *(_QWORD*)(a1 + 504) = a3;
@@ -168,7 +168,7 @@ void physx_source_lowleveldynamics_src_366600(__int64 a1)
   _QWORD* v5;
   _QWORD* v6;
 
-  v2 = (_QWORD*)GameRoutine_55c0a0(*(__int64**)(a1 + 480));
+  v2 = (_QWORD*)GameHr_55c0a0(*(__int64**)(a1 + 480));
   if (v2 != nullptr) {
     v3 = v2;
     do {
@@ -179,7 +179,7 @@ void physx_source_lowleveldynamics_src_366600(__int64 a1)
     v5 = v3;
     do {
       v6 = (_QWORD*)*v5;
-      GameRoutine_55c000(*(__int64**)(a1 + 480), v5);
+      GameHr_55c000(*(__int64**)(a1 + 480), v5);
       v5 = v6;
     } while (v6 != nullptr);
   }

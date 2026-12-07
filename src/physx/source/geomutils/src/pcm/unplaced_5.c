@@ -12,7 +12,7 @@ bool physx_Gu_MultiplePersistentContactManifold_addManifoldContactsToContactBuff
 extern __int128 GameData_1a82dc0;
 extern __int128 GameData_1a82f20;
 extern __int64 (*physx_Gu_OverlapReport_Destroy_OverlapReport_ptr_1f89b48[])();
-float GameRoutine_1a0ccb0(float);
+float fabsf_plt(float);
 float32x2_t physx_Gu_SinglePersistentContactManifold_refreshContactPoints(
     __int64, float32x4_t*, float32x2_t*);
 int32x2_t physx_Gu_PCMMeshContactGeneration_PCMMeshContactGeneration(
@@ -462,8 +462,8 @@ bool physx_source_geomutils_src_pcm_4dce40(
     v74 = *(float*)(a2 + 20);
     v260_.v262 = *(_QWORD*)(a2 + 8);
     v260_.v263 = a2;
-    GameRoutine_1a0ccb0(v74);
-    GameRoutine_1a0ccb0(*(float*)(a2 + 24));
+    fabsf_plt(v74);
+    fabsf_plt(*(float*)(a2 + 24));
     v75 = *(float*)(a2 + 16);
     v76 = *(float*)(a2 + 20);
     v78 = LANES128(*(a3)).n128_f32[2];
@@ -719,18 +719,18 @@ bool physx_source_geomutils_src_pcm_4dce40(
                                         LANES64(v159).n64_f32[0]))))) +
                         (float)(LANES64(v150).n64_f32[0] * v155)) +
                 (float)(LANES64(v143).n64_f32[0] * v162));
-    v172 = GameRoutine_1a0ccb0(
+    v172 = fabsf_plt(
         v166 *
         (float)((float)(0x1.0000000000000p+0f - LANES64(v152).n64_f32[1]) -
                 LANES64(v150).n64_f32[1]));
-    v173 = v172 + GameRoutine_1a0ccb0(v167);
-    v174 = v173 + GameRoutine_1a0ccb0(v169);
-    v175 = GameRoutine_1a0ccb0(v171);
-    v176 = v175 + GameRoutine_1a0ccb0(v168);
-    v177 = v176 + GameRoutine_1a0ccb0(v170);
-    v178 = GameRoutine_1a0ccb0(v237);
-    v179 = v178 + GameRoutine_1a0ccb0(v236);
-    v180 = v179 + GameRoutine_1a0ccb0(v238);
+    v173 = v172 + fabsf_plt(v167);
+    v174 = v173 + fabsf_plt(v169);
+    v175 = fabsf_plt(v171);
+    v176 = v175 + fabsf_plt(v168);
+    v177 = v176 + fabsf_plt(v170);
+    v178 = fabsf_plt(v237);
+    v179 = v178 + fabsf_plt(v236);
+    v180 = v179 + fabsf_plt(v238);
     *(float*)&v269_.v269 = v163 - v174;
     *((float*)&v269_.v269 + 1) = v165 - v177;
     v269_.v270 = v239 - v180;

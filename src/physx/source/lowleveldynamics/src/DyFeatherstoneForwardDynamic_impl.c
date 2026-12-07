@@ -38,11 +38,11 @@ float physx_Dy_FeatherstoneArticulation_computeArticulatedSpatialInertiaAndZ_Non
 int8x16_t
 physx_Dy_FeatherstoneArticulation_computeArticulatedSpatialInertiaAndZ_NonSeparated_alt4(
     __int64 a1, int32x2_t* a2, _QWORD* a3);
-__int64 GameRoutine_1a09fb0(float);
-float GameRoutine_1a0a010(_QWORD);
-float GameRoutine_1a0ab40(float, float);
-float GameRoutine_1a0ccb0(float);
-long double GameRoutine_1a09fc0(float);
+__int64 sinf_plt(float);
+float sqrtf_plt(_QWORD);
+float atan2f_plt(float, float);
+float fabsf_plt(float);
+long double cosf_plt(float);
 float physx_Dy_FeatherstoneArticulation_computeArticulatedSpatialInertiaAndZ_NonSeparated();
 
 float physx_Dy_FeatherstoneArticulation_computeArticulatedSpatialInertiaAndZ_NonSeparated()
@@ -1554,7 +1554,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                     (float)(v42 * v46)) +
             (float)(v40 * v45);
       ++v16;
-      v63 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(a1),
+      v63 = 0x1.0000000000000p+0f / sqrtf_plt(a1),
       v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
       v139 = COERCE_AS(__typeof__(v139),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1635,7 +1635,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v240 = v94;
             v206 = v95;
             v156 = v97;
-            v204 = GameRoutine_1a0a010(a1),
+            v204 = sqrtf_plt(a1),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -1648,7 +1648,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                 COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(float, "s0", "=w")),
             v29 = COERCE_AS(__typeof__(v29),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-            v158 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v157),
+            v158 = 0x1.0000000000000p+0f / sqrtf_plt(v157),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -1664,7 +1664,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v159 = v99 * v158;
             v160 = v101 * v158;
             v205 = v100 * v158;
-            GameRoutine_1a09fb0(v204 * 0x1.0000000000000p-1f),
+            sinf_plt(v204 * 0x1.0000000000000p-1f),
                 v137 = COERCE_AS(__typeof__(v137),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v139 =
@@ -1681,7 +1681,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                     COERCE_AS(__typeof__(v29),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
             v162 = v161;
-            v102 = GameRoutine_1a09fc0(v204 * 0x1.0000000000000p-1f),
+            v102 = cosf_plt(v204 * 0x1.0000000000000p-1f),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -1745,7 +1745,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                                  (float)(v166 * v43)) +
                          (float)(v163 * v42)) +
                  (float)(v165 * v40);
-          v171 = v106 / GameRoutine_1a0a010(a1),
+          v171 = v106 / sqrtf_plt(a1),
           v137 =
               COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
           v139 = COERCE_AS(__typeof__(v139),
@@ -1805,7 +1805,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v184 = v47;
             v185 = v173;
             v186 = v174;
-            v187 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(a1),
+            v187 = 0x1.0000000000000p+0f / sqrtf_plt(a1),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -1821,8 +1821,8 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v177 = v185 * v187;
             v181 = v186 * v187;
             v182 = v175 * v187;
-            if (GameRoutine_1a0ccb0(v176) >= 0x1.5798ee0000000p-27f) {
-              v188 = GameRoutine_1a0ab40(v178 * v187, v176),
+            if (fabsf_plt(v176) >= 0x1.5798ee0000000p-27f) {
+              v188 = atan2f_plt(v178 * v187, v176),
               v137 = COERCE_AS(__typeof__(v137),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v139 = COERCE_AS(__typeof__(v139),
@@ -2028,7 +2028,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             (float)(PSEUDO_UNFUSED(v214 * *(float*)(a3 + 4 * v76)));
       v26 = v25 * -0x1.0000000000000p-1f;
       *(float*)(a4 + 4 * v76) = v25;
-      GameRoutine_1a09fb0(v25 * -0x1.0000000000000p-1f),
+      sinf_plt(v25 * -0x1.0000000000000p-1f),
           v137 =
               COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
           v139 = COERCE_AS(__typeof__(v139),
@@ -2041,7 +2041,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
           v29 = COERCE_AS(__typeof__(v29),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       v28 = v27;
-      v30 = GameRoutine_1a09fc0(v26),
+      v30 = cosf_plt(v26),
       v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
       v139 = COERCE_AS(__typeof__(v139),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2084,7 +2084,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                             (float)(PSEUDO_UNFUSED(v32 * v85))) -
                     (float)(v33 * v84)) -
             (float)(v34 * v22);
-      v39 = GameRoutine_1a0a010(v29),
+      v39 = sqrtf_plt(v29),
       v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
       v139 = COERCE_AS(__typeof__(v139),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2162,7 +2162,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
         v135 = v121 * -0x1.0000000000000p-1f;
         *(float*)(a4 + 4 * v76) = v121;
         v136 = (float*)(v134 + 24LL * (unsigned int)v76);
-        GameRoutine_1a09fb0(v121 * -0x1.0000000000000p-1f),
+        sinf_plt(v121 * -0x1.0000000000000p-1f),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -2176,7 +2176,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v29 = COERCE_AS(__typeof__(v29),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
         v138 = v137;
-        v140 = GameRoutine_1a09fc0(v135),
+        v140 = cosf_plt(v135),
         v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
         v139 = COERCE_AS(__typeof__(v139),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2218,7 +2218,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                                (float)(PSEUDO_UNFUSED(v142 * v85))) -
                        (float)(v143 * v84)) -
                (float)(v144 * v123);
-        v149 = GameRoutine_1a0a010(v139),
+        v149 = sqrtf_plt(v139),
         v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
         v139 = COERCE_AS(__typeof__(v139),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r")),

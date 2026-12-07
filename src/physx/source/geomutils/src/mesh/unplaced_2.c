@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-float GameRoutine_1a0ccb0(float);
+float fabsf_plt(float);
 __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
                                                char a3);
 
@@ -376,16 +376,16 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
   else {
     v47 = v42;
   }
-  v48 = GameRoutine_1a0ccb0(v37);
+  v48 = fabsf_plt(v37);
   v49 = *(float*)(a1 + 448);
   v50 =
-      (float)(PSEUDO_UNFUSED(GameRoutine_1a0ccb0(v38) * *(float*)(a1 + 452))) +
+      (float)(PSEUDO_UNFUSED(fabsf_plt(v38) * *(float*)(a1 + 452))) +
       (float)(v48 * v49);
-  v51 = v50 + (float)(GameRoutine_1a0ccb0(v39) * *(float*)(a1 + 456));
+  v51 = v50 + (float)(fabsf_plt(v39) * *(float*)(a1 + 456));
   v52 = v51 - v46;
   v53 = (float)-v51 - v47;
   v55 = (float)(v51 - v46) >= 0x0.0p+0f & v53 <= 0x0.0p+0f;
-  if (GameRoutine_1a0ccb0(v41) >= 0x1.0c6f7a0000000p-20f) {
+  if (fabsf_plt(v41) >= 0x1.0c6f7a0000000p-20f) {
     v58 = (float)(-0x1.0000000000000p+0f / v41) * v53;
     v59 = (float)(-0x1.0000000000000p+0f / v41) * v52;
     if (v58 >= v59) {
@@ -435,7 +435,7 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
   v68 = (float)-v66 - v65;
   v70 = (float)(v66 - v64) >= 0x0.0p+0f & v68 <= 0x0.0p+0f;
   v71 = v202;
-  if (GameRoutine_1a0ccb0(v210) >= 0x1.0c6f7a0000000p-20f) {
+  if (fabsf_plt(v210) >= 0x1.0c6f7a0000000p-20f) {
     v72 = -(float)(v62 * v68);
     v73 = -(float)(v62 * v67);
     if (v72 >= v73) {
@@ -483,7 +483,7 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
   v80 = v79 - v77;
   v81 = (float)-v79 - v78;
   v83 = (float)(v79 - v77) >= 0x0.0p+0f & v81 <= 0x0.0p+0f;
-  if (GameRoutine_1a0ccb0(v208) >= 0x1.0c6f7a0000000p-20f) {
+  if (fabsf_plt(v208) >= 0x1.0c6f7a0000000p-20f) {
     v85 = -(float)(v76 * v81);
     v86 = -(float)(v76 * v80);
     result = 0;
@@ -534,7 +534,7 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
   v93 = v92 - v91;
   v94 = (float)-v92 - v89;
   v95 = (float)(v92 - v91) >= 0x0.0p+0f & v94 <= 0x0.0p+0f;
-  if (GameRoutine_1a0ccb0(v203) < 0x1.0c6f7a0000000p-20f) {
+  if (fabsf_plt(v203) < 0x1.0c6f7a0000000p-20f) {
     v96 = *(float*)&v209;
     if (!v95) {
       return 0;
@@ -626,19 +626,19 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
         else {
           v116 = v111;
         }
-        v117 = GameRoutine_1a0ccb0(0x0.0p+0f);
+        v117 = fabsf_plt(0x0.0p+0f);
         v118 = *(float*)(a1 + 448);
-        v119 = (float)(PSEUDO_UNFUSED(GameRoutine_1a0ccb0(-v110) *
+        v119 = (float)(PSEUDO_UNFUSED(fabsf_plt(-v110) *
                                       *(float*)(a1 + 452))) +
                (float)(v117 * v118);
-        v120 = v119 + (float)(GameRoutine_1a0ccb0(v109) * *(float*)(a1 + 456));
+        v120 = v119 + (float)(fabsf_plt(v109) * *(float*)(a1 + 456));
         v121 = (float)-v120 - v116;
         v122 = v120 - v115;
         v123 = v122 >= 0x0.0p+0f & v121 <= 0x0.0p+0f;
         v124 = (float)((float)(v210 * 0x0.0p+0f) -
                        (float)(PSEUDO_UNFUSED(v110 * v208))) +
                (float)(v203 * v109);
-        if (GameRoutine_1a0ccb0(v124) >= 0x1.0c6f7a0000000p-20f) {
+        if (fabsf_plt(v124) >= 0x1.0c6f7a0000000p-20f) {
           v140 = (float)(-0x1.0000000000000p+0f / v124) * v121;
           v141 = (float)(-0x1.0000000000000p+0f / v124) * v122;
           if (v140 >= v141) {
@@ -705,20 +705,20 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
           else {
             v131 = v126;
           }
-          v132 = GameRoutine_1a0ccb0(v110);
+          v132 = fabsf_plt(v110);
           v133 = *(float*)(a1 + 448);
-          v134 = (float)(PSEUDO_UNFUSED(GameRoutine_1a0ccb0(0x0.0p+0f) *
+          v134 = (float)(PSEUDO_UNFUSED(fabsf_plt(0x0.0p+0f) *
                                         *(float*)(a1 + 452))) +
                  (float)(v132 * v133);
           v135 =
-              v134 + (float)(GameRoutine_1a0ccb0(-v125) * *(float*)(a1 + 456));
+              v134 + (float)(fabsf_plt(-v125) * *(float*)(a1 + 456));
           v136 = (float)-v135 - v131;
           v137 = v135 - v130;
           v138 = (float)(v135 - v130) >= 0x0.0p+0f & v136 <= 0x0.0p+0f;
           v139 = (float)((float)(PSEUDO_UNFUSED(v208 * 0x0.0p+0f)) +
                          (float)(v210 * v110)) -
                  (float)(v203 * v125);
-          if (GameRoutine_1a0ccb0(v139) >= 0x1.0c6f7a0000000p-20f) {
+          if (fabsf_plt(v139) >= 0x1.0c6f7a0000000p-20f) {
             v30 = v200;
             v71 = v202;
             v146 = (float)(-0x1.0000000000000p+0f / v139) * v136;
@@ -819,20 +819,20 @@ __int64 physx_source_geomutils_src_mesh_4ab960(__int64 a1, unsigned int a2,
         else {
           v157 = v152;
         }
-        v158 = GameRoutine_1a0ccb0(-v109);
+        v158 = fabsf_plt(-v109);
         v159 = *(float*)(a1 + 448);
-        v160 = (float)(PSEUDO_UNFUSED(GameRoutine_1a0ccb0(v125) *
+        v160 = (float)(PSEUDO_UNFUSED(fabsf_plt(v125) *
                                       *(float*)(a1 + 452))) +
                (float)(v158 * v159);
         v161 = v160 +
-               (float)(GameRoutine_1a0ccb0(0x0.0p+0f) * *(float*)(a1 + 456));
+               (float)(fabsf_plt(0x0.0p+0f) * *(float*)(a1 + 456));
         v162 = (float)-v161 - v157;
         v163 = v161 - v156;
         v164 = (float)(v161 - v156) >= 0x0.0p+0f & v162 <= 0x0.0p+0f;
         v165 = (float)((float)(PSEUDO_UNFUSED(v208 * v125)) -
                        (float)(v210 * v109)) +
                (float)(v203 * 0x0.0p+0f);
-        if (GameRoutine_1a0ccb0(v165) >= 0x1.0c6f7a0000000p-20f) {
+        if (fabsf_plt(v165) >= 0x1.0c6f7a0000000p-20f) {
           v56 = v206;
           v57 = v207;
           v166 = (float)(-0x1.0000000000000p+0f / v165) * v162;

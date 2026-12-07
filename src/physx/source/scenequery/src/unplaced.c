@@ -11,7 +11,7 @@ __int64 physx_Sq_BVHCompoundPruner_updateMapping(__int64 result, unsigned int,
 __int64
 physx_Sq_CompoundTree_updateObjectAfterManualBoundsUpdates(__int64,
                                                            unsigned int);
-float GameRoutine_1a0ccb0(float);
+float fabsf_plt(float);
 __int64 physx_source_scenequery_src_3083a0(__int64 result, int a2,
                                            unsigned int a3);
 __int64 physx_source_scenequery_src_308470(__int64 a1, unsigned int a2);
@@ -193,16 +193,16 @@ __int64 physx_source_scenequery_src_308470(__int64 a1, unsigned int a2)
   v66 = v22 * (float)((float)(0x1.0000000000000p+0f - v34) - v30);
   v67 = v4[11] + v37;
   v52 =
-      GameRoutine_1a0ccb0(LANES128(v13).n128_f32[0] *
+      fabsf_plt(LANES128(v13).n128_f32[0] *
                           (float)((float)(0x1.0000000000000p+0f - v30) - v36));
-  v53 = v52 + GameRoutine_1a0ccb0(v49);
-  v54 = v53 + GameRoutine_1a0ccb0(v48);
-  v55 = GameRoutine_1a0ccb0(v50);
-  v56 = v55 + GameRoutine_1a0ccb0(v51);
-  v57 = v56 + GameRoutine_1a0ccb0(v46);
-  v58 = GameRoutine_1a0ccb0(v47);
-  v59 = v58 + GameRoutine_1a0ccb0(v45);
-  v60 = GameRoutine_1a0ccb0(v66);
+  v53 = v52 + fabsf_plt(v49);
+  v54 = v53 + fabsf_plt(v48);
+  v55 = fabsf_plt(v50);
+  v56 = v55 + fabsf_plt(v51);
+  v57 = v56 + fabsf_plt(v46);
+  v58 = fabsf_plt(v47);
+  v59 = v58 + fabsf_plt(v45);
+  v60 = fabsf_plt(v66);
   v61 = *(_QWORD*)(a1 + 176);
   v62 = v59 + v60;
   v63 = (float*)(v61 + 24LL * a2);

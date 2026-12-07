@@ -7,11 +7,11 @@
 __attribute__((swiftcall)) void physx_Gu_getPlane(PSEUDO_X8, float*);
 __int64 physx_Cm_FastVertex2ShapeScaling_init(__int64 result, __int64,
                                               int32x4_t*);
-float GameRoutine_4223a0(float*, __int64, float*, float*);
+float game_4223a0(float*, __int64, float*, float*);
 __int64 sweepConvex_PlaneGeom(float a1, float a2, __int64 a3, float* a4,
                               __int64 a5, float* a6, float* a7, __int64 a8,
                               __int16* a9);
-__int64 GameRoutine_3edfc0(__int64, float32x4_t*);
+__int64 physx_source_geomutils_src_3edfc0(__int64, float32x4_t*);
 __int64 physx_Gu_closestPtPointTetrahedron_47eed0(__int64 result, __int128*,
                                                   __int128*, int*);
 extern __int128 GameData_1a82dd0;
@@ -172,7 +172,7 @@ __int64 sweepConvex_PlaneGeom(float a1, float a2, __int64 a3, float* a4,
         if (!(v56 > 0x0.0p+0f)) {
           if ((v10 & 0x200) != 0) {
             *(_WORD*)(a8 + 4) = 3;
-            GameRoutine_4223a0(v63_.v63, a5, a6, (float*)a8);
+            game_4223a0(v63_.v63, a5, a6, (float*)a8);
           }
           else {
             v22 = 1;
@@ -590,7 +590,7 @@ bool sweepBox_ConvexGeom_414880(__int64 a1, __int64 a2, int8x16_t* a3,
           .n64_u32[0];
   v255_.v261 = v37;
   v40 = *(float32x4_t*)(LANES128(v10[10]).n128_u64[0] +
-                        12LL * (unsigned int)GameRoutine_3edfc0((__int64)v10,
+                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v10,
                                                                 &v255_.v261));
   v41 = (const float*)(*(_QWORD*)(a2 + 8) + 24LL);
   v42 = vmulq_n_f32(v10[3], LANES128(v40).n128_f32[0]);
@@ -776,7 +776,7 @@ bool sweepBox_ConvexGeom_414880(__int64 a1, __int64 a2, int8x16_t* a3,
             .n64_u32[0];
     v255_.v267[0] = v83;
     v85 = *(float32x4_t*)(LANES128(v66[10]).n128_u64[0] +
-                          12LL * (unsigned int)GameRoutine_3edfc0((__int64)v66,
+                          12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v66,
                                                                   v255_.v267));
     v86 = v252;
     v87 = vmulq_n_f32(v66[3], LANES128(v85).n128_f32[0]);
@@ -870,7 +870,7 @@ bool sweepBox_ConvexGeom_414880(__int64 a1, __int64 a2, int8x16_t* a3,
         v255_.v267[0] = v110;
         PSEUDO_LOW_LANE64(v54, n64_u64, LANES64(v57).n64_u64[0]);
         v112 = *(float32x4_t*)(LANES128(v104[10]).n128_u64[0] +
-                               12LL * (unsigned int)GameRoutine_3edfc0(
+                               12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
                                           (__int64)v104, v255_.v267));
         v113 = vmulq_n_f32(v104[3], LANES128(v112).n128_f32[0]);
         v114 = vmulq_lane_f32(
@@ -1956,7 +1956,7 @@ bool physx_Gu_gjkRaycast(float32x4_t* a1, __int64 a2, int8x16_t* a3,
   v268_.v274 = v43;
   PSEUDO_LOW_LANE64(v46, n64_u64, 0);
   v47 = *(float32x4_t*)(LANES128(v10[10]).n128_u64[0] +
-                        12LL * (unsigned int)GameRoutine_3edfc0((__int64)v10,
+                        12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v10,
                                                                 &v268_.v274));
   v48 = (const float*)(LANES128(*(a1)).n128_u64[1] + 24);
   v49 = vmulq_n_f32(v10[3], LANES128(v47).n128_f32[0]);
@@ -2150,7 +2150,7 @@ bool physx_Gu_gjkRaycast(float32x4_t* a1, __int64 a2, int8x16_t* a3,
             .n64_u32[0];
     v268_.v280[0] = v96;
     v98 = *(float32x4_t*)(LANES128(v72[10]).n128_u64[0] +
-                          12LL * (unsigned int)GameRoutine_3edfc0((__int64)v72,
+                          12LL * (unsigned int)physx_source_geomutils_src_3edfc0((__int64)v72,
                                                                   v268_.v280));
     v99 = v265;
     v100 = vmulq_n_f32(v72[3], LANES128(v98).n128_f32[0]);
@@ -2246,7 +2246,7 @@ bool physx_Gu_gjkRaycast(float32x4_t* a1, __int64 a2, int8x16_t* a3,
         v268_.v280[0] = v123;
         PSEUDO_LOW_LANE64(v60, n64_u64, LANES64(v63).n64_u64[0]);
         v125 = *(float32x4_t*)(LANES128(v117[10]).n128_u64[0] +
-                               12LL * (unsigned int)GameRoutine_3edfc0(
+                               12LL * (unsigned int)physx_source_geomutils_src_3edfc0(
                                           (__int64)v117, v268_.v280));
         v126 = vmulq_n_f32(v117[3], LANES128(v125).n128_f32[0]);
         v127 = vmulq_lane_f32(

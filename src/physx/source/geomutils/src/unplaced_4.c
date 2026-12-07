@@ -17,8 +17,8 @@ bool physx_Gu_HeightFieldUtil_getTriangle(__int64, float*, float*,
                                           char, char);
 extern __int64 (*MeshMTDGenerationCallback_processHit_ptr[])();
 extern __int64 (*physx_Gu_intersectOBB_RTREE_ptr_1f88980[2])();
-float GameRoutine_1a0a010(float);
-float GameRoutine_1a0ccb0(float);
+float sqrtf_plt(float);
+float fabsf_plt(float);
 float physx_Gu_computeVertexSpaceOBB(__int64, __int64, __int64, __int64);
 void physx_Gu_computeBoxAroundCapsule(float*, float*);
 __int64 physx_source_geomutils_src_41bf20(__int64 a1, int32x4_t* a2, __int64 a3,
@@ -1197,8 +1197,8 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
   v185[3] = a1;
   LANES64(v186).n64_u64[0] =
       LANES64_OF(vdup_lane_s32(*(int32x2_t*)&a6, 0)).n64_u64[0];
-  GameRoutine_1a0ccb0(*(float*)(a1 + 20));
-  GameRoutine_1a0ccb0(*(float*)(a1 + 24));
+  fabsf_plt(*(float*)(a1 + 20));
+  fabsf_plt(*(float*)(a1 + 24));
   v9 = *(float*)(a1 + 16);
   v10 = *(float*)(a1 + 20);
   v11 = 0x1.0000000000000p+0f;
@@ -1261,7 +1261,7 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
         v22 = v163_.v169 + v163_.v165;
       }
     }
-    v23 = 0x1.0000000000000p-1f / GameRoutine_1a0a010(v19);
+    v23 = 0x1.0000000000000p-1f / sqrtf_plt(v19);
     v160 = v163_.v172;
     v24 = v20 * v23;
     v25 = v18 * v23;
@@ -1291,15 +1291,15 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
     v47 = (float)(v33 + v36) * v163_.v177;
     v48 = (float)(v35 - v34) * v163_.v177;
     v152 = (float)(v40 - v30) * v163_.v177;
-    v49 = GameRoutine_1a0ccb0(v41 * v163_.v175);
-    v50 = v49 + GameRoutine_1a0ccb0(v45);
-    v51 = v50 + GameRoutine_1a0ccb0(v47);
-    v52 = GameRoutine_1a0ccb0(v43);
-    v53 = v52 + GameRoutine_1a0ccb0(v44);
-    v54 = v53 + GameRoutine_1a0ccb0(v48);
-    v55 = GameRoutine_1a0ccb0(v154);
-    v56 = v55 + GameRoutine_1a0ccb0(v46);
-    v57 = v56 + GameRoutine_1a0ccb0(v152);
+    v49 = fabsf_plt(v41 * v163_.v175);
+    v50 = v49 + fabsf_plt(v45);
+    v51 = v50 + fabsf_plt(v47);
+    v52 = fabsf_plt(v43);
+    v53 = v52 + fabsf_plt(v44);
+    v54 = v53 + fabsf_plt(v48);
+    v55 = fabsf_plt(v154);
+    v56 = v55 + fabsf_plt(v46);
+    v57 = v56 + fabsf_plt(v152);
     v58 = v42 - v57;
     *(float*)&v59 = v42 + v57;
     v178[2] = v58;

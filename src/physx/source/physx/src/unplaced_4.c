@@ -6,32 +6,32 @@
 
 __attribute__((swiftcall)) void
 physx_NpArticulationLink_getGlobalPose(PSEUDO_X8, __int64, __int64);
-float GameRoutine_1a09fb0(float);
-float GameRoutine_1a09fc0(float);
+float sinf_plt(float);
+float cosf_plt(float);
 __int64 physx_source_physx_src_2f19f0(__int64 result, __int64 a2);
 __attribute__((swiftcall)) void
 physx_NpArticulationLink_getGlobalPose_alt1(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void physx_NpScene_getFlags(PSEUDO_X8,
                                                        __int64 result);
-__int64 GameRoutine_2d8750(unsigned int, __int64);
-__int64 GameRoutine_2d8df0(unsigned int, __int64);
-__int64 GameRoutine_2de160(unsigned int);
-__int64 GameRoutine_3102c0(_QWORD*);
-__int64 GameRoutine_3102e0(__int64*, __int64);
+__int64 GameHr_2d8750(unsigned int, __int64);
+__int64 physx_source_physx_src_2d8df0(unsigned int, __int64);
+__int64 GameHr_2de160(unsigned int);
+__int64 physx_source_simulationcontroller_src_3102c0(_QWORD*);
+__int64 physx_source_simulationcontroller_src_3102e0(__int64*, __int64);
 __int64 GameRoutine_310380(__int64*, __int64, __int64);
 __int64 GameRoutine_310390(__int64*);
-__int64 GameRoutine_3103a0(__int64*, __int64, char);
+__int64 physx_source_simulationcontroller_src_3103a0(__int64*, __int64, char);
 __int64 GameRoutine_3103c0(__int64*, __int64, char);
 __int64 GameRoutine_3103e0(__int64*, __int64);
-__int64 GameRoutine_3103f0(__int64*, __int64);
+__int64 physx_source_simulationcontroller_src_3103f0(__int64*, __int64);
 __int64 GameRoutine_310400(__int64*, __int64);
 __int64 GameRoutine_310410(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_3104d0(_QWORD*);
-__int64 GameRoutine_38df50(__int64 result, unsigned __int8, unsigned __int8,
+__int64 physx_source_simulationcontroller_src_3104d0(_QWORD*);
+__int64 physx_source_simulationcontroller_src_38df50(__int64 result, unsigned __int8, unsigned __int8,
                            _BYTE*);
-__int64 GameRoutine_3d7b70(__int64);
-__int64 GameRoutine_3d7b90(__int64);
-__int64 GameRoutine_3d7ba0(__int64 result, float);
+__int64 physx_source_simulationcontroller_src_3d7b70(__int64);
+__int64 physx_source_simulationcontroller_src_3d7b90(__int64);
+__int64 physx_source_simulationcontroller_src_3d7ba0(__int64 result, float);
 __int64 PxGetFoundation();
 __int64 physx_NpActor_onActorRelease(__int64);
 __int64 physx_NpArticulationReducedCoordinate_setGlobalPose(__int64);
@@ -47,8 +47,8 @@ __int64 physx_source_simulationcontroller_src_389eb0(__int64 result, __int64,
                                                      unsigned int);
 extern _UNKNOWN* GameData_2135580;
 extern _UNKNOWN GameData_1f83c90;
-float GameRoutine_1a0a010(float);
-float GameRoutine_3d7bb0(__int64);
+float sqrtf_plt(float);
+float physx_source_simulationcontroller_src_3d7bb0(__int64);
 __int64 physx_source_physx_src_2d8830(__int64 a1, __int64 a2);
 float physx_source_physx_src_2d89a0(__int64 a1, __int64 a2);
 float physx_source_physx_src_2d8a20(__int64 a1, float a2);
@@ -115,10 +115,10 @@ __int64 physx_source_physx_src_2d8830(__int64 a1, __int64 a2)
   __int64 v6;
 
   if (*(_BYTE*)(a1 + 1043) == 1) {
-    return GameRoutine_2de160(0xB5Cu);
+    return GameHr_2de160(0xB5Cu);
   }
   if (*(_DWORD*)(a1 + 5788) != 2) {
-    return GameRoutine_2d8750(
+    return GameHr_2d8750(
         0xB63u, (__int64)"PxScene::advance: advance() called illegally! "
                          "advance() needed to be called after fetchCollision()"
                          " and before fetchResult()!!");
@@ -244,7 +244,7 @@ __int64 physx_source_physx_src_2d8c20(__int64 a1, __int64 a2, __int64 a3)
   }
   else if (*(_QWORD*)(a2 + *((_QWORD*)GameData_2135580 +
                              *(unsigned __int16*)(a2 + 8))) != 0) {
-    return GameRoutine_2d8750(
+    return GameHr_2d8750(
         0x1FAu, (__int64)"PxScene::addActor(): Actor already assigned to a "
                          "scene. Call will be ignored!");
   }
@@ -260,7 +260,7 @@ __int64 physx_source_physx_src_2d9ca0(__int64 a1, __int64 a2)
                                            *(_DWORD*)(a2 + 80), a2);
   }
   else {
-    return GameRoutine_2d8df0(0x248u,
+    return physx_source_physx_src_2d8df0(0x248u,
                               (__int64)"PxScene::addActors(): Provided pruning "
                                        "structure is not valid.");
   }
@@ -320,7 +320,7 @@ __int64 physx_source_physx_src_2dcda0(__int64 a1, __int64 a2)
 
 __int64 physx_source_physx_src_2dcdf0(__int64 a1)
 {
-  return GameRoutine_3d7b70(a1 + 1120);
+  return physx_source_simulationcontroller_src_3d7b70(a1 + 1120);
 }
 
 __int64 physx_source_physx_src_2dce00(__int64 result, __int64 a2)
@@ -358,7 +358,7 @@ __int64 physx_source_physx_src_2dce60(__int64 a1, int a2)
 
 __int64 physx_source_physx_src_2dceb0(__int64 a1)
 {
-  return GameRoutine_3d7b90(a1 + 1120);
+  return physx_source_simulationcontroller_src_3d7b90(a1 + 1120);
 }
 
 __int64 physx_source_physx_src_2dcec0(__int64 result, float a2)
@@ -388,7 +388,7 @@ __int64 physx_source_physx_src_2dcf30(__int64 a1, float a2)
   __int64 v2;
 
   if (*(_BYTE*)(a1 + 1002) != 1) {
-    return GameRoutine_3d7ba0(a1 + 1120, a2);
+    return physx_source_simulationcontroller_src_3d7ba0(a1 + 1120, a2);
   }
   v2 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -402,7 +402,7 @@ float physx_source_physx_src_2dcf80(__int64 a1)
 {
 
 #pragma clang fp contract(off)
-  return GameRoutine_3d7bb0(a1 + 1120);
+  return physx_source_simulationcontroller_src_3d7bb0(a1 + 1120);
 }
 
 __int64 physx_source_physx_src_2dcf90(__int64 a1)
@@ -451,7 +451,7 @@ __int64 physx_source_physx_src_2de3d0(__int64 a1, unsigned __int8 a2,
   __int64 v4;
 
   if (*(_BYTE*)(a1 + 1002) != 1) {
-    return GameRoutine_38df50(a1 + 1120, a2, a3, a4);
+    return physx_source_simulationcontroller_src_38df50(a1 + 1120, a2, a3, a4);
   }
   v4 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -521,13 +521,13 @@ __int64 physx_source_physx_src_2de510(__int64 a1, int a2, float a3)
       return 1;
     }
     else {
-      return GameRoutine_2d8df0(0xC8Au,
+      return physx_source_physx_src_2d8df0(0xC8Au,
                                 (__int64)"setVisualizationParameter: value "
                                          "must be larger or equal to 0.");
     }
   }
   else {
-    return GameRoutine_2d8df0(
+    return physx_source_physx_src_2d8df0(
         0xC88u, (__int64)"setVisualizationParameter: parameter out of range.");
   }
 }
@@ -666,7 +666,7 @@ __int64 physx_source_physx_src_2df680(__int64 a1, __int64 a2, __int64 a3,
                                                         a2, a3, a4, a5, a6, a7);
     }
     else {
-      return GameRoutine_2d8750(
+      return GameHr_2d8750(
           0xE90u, (__int64)"PxScene::applyParticleBufferData(): it is illegal "
                            "to call this function if the scene is not conf"
                            "igured for direct-GPU access or the direct-GPU API "
@@ -674,7 +674,7 @@ __int64 physx_source_physx_src_2df680(__int64 a1, __int64 a2, __int64 a3,
     }
   }
   else {
-    return GameRoutine_2d8750(
+    return GameHr_2d8750(
         0xE8Au, (__int64)"PxScene::applyParticleBufferData, indices and/or "
                          "flags has to be valid pointer.");
   }
@@ -1097,10 +1097,10 @@ __int64 physx_source_physx_src_2f19f0(__int64 result, __int64 a2)
       v123 = v24;
       v125 = v25;
       v145_.v150 = v151_.v156;
-      v32 = GameRoutine_1a09fb0(-0x1.921fb60000000p-1f),
+      v32 = sinf_plt(-0x1.921fb60000000p-1f),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v33 = GameRoutine_1a09fc0(-0x1.921fb60000000p-1f),
+      v33 = cosf_plt(-0x1.921fb60000000p-1f),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v34 = *(__int64 (**)(__int64, __int64, float, float, float, float, float,
@@ -1156,10 +1156,10 @@ __int64 physx_source_physx_src_2f19f0(__int64 result, __int64 a2)
       v120 = v47;
       v121 = v48;
       v145_.v150 = v151_.v156;
-      v53 = GameRoutine_1a09fb0(0x1.921fb60000000p-1f),
+      v53 = sinf_plt(0x1.921fb60000000p-1f),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v54 = GameRoutine_1a09fc0(0x1.921fb60000000p-1f),
+      v54 = cosf_plt(0x1.921fb60000000p-1f),
       v7 = COERCE_AS(__typeof__(v7),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v55 = *(__int64 (**)(__int64, __int64, float, float, float, float, float,
@@ -1341,12 +1341,12 @@ __int64 physx_source_physx_src_2f19f0(__int64 result, __int64 a2)
 
 __int64 physx_source_physx_src_2f3ef0(__int64 a1)
 {
-  return GameRoutine_3102c0((_QWORD*)(a1 + 40));
+  return physx_source_simulationcontroller_src_3102c0((_QWORD*)(a1 + 40));
 }
 
 __int64 physx_source_physx_src_2f3f00(__int64 a1, __int64 a2)
 {
-  return GameRoutine_3102e0((__int64*)(a1 + 40), a2);
+  return physx_source_simulationcontroller_src_3102e0((__int64*)(a1 + 40), a2);
 }
 
 __int64 physx_source_physx_src_2f4230(__int64 a1, __int64 a2, __int64 a3)
@@ -1381,7 +1381,7 @@ __int64 physx_source_physx_src_2f42a0(__int64 a1, __int64 a2)
 
   v2 = *(_QWORD*)(a1 + 24);
   if (v2 == 0 || *(_BYTE*)(v2 + 1002) != 1) {
-    return GameRoutine_3103a0((__int64*)(a1 + 40), a2, 0);
+    return physx_source_simulationcontroller_src_3103a0((__int64*)(a1 + 40), a2, 0);
   }
   v3 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -1402,7 +1402,7 @@ __int64 physx_source_physx_src_2f4300(__int64 a1, __int64 a2)
 
   v2 = *(_QWORD*)(a1 + 24);
   if (v2 == 0 || *(_BYTE*)(v2 + 1002) != 1) {
-    return GameRoutine_3103a0((__int64*)(a1 + 40), a2, 1);
+    return physx_source_simulationcontroller_src_3103a0((__int64*)(a1 + 40), a2, 1);
   }
   v3 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -1485,7 +1485,7 @@ __int64 physx_source_physx_src_2f4480(__int64 a1, __int64 a2)
 
   v1 = *(_QWORD*)(a1 + 24);
   if (v1 == 0 || *(_BYTE*)(v1 + 1002) != 1) {
-    return GameRoutine_3103f0((__int64*)(a1 + 40), a2);
+    return physx_source_simulationcontroller_src_3103f0((__int64*)(a1 + 40), a2);
   }
   v2 = PxGetFoundation();
   return (*(__int64 (**)(__int64, __int64, const char*, __int64, const char*))(
@@ -1541,7 +1541,7 @@ __int64 physx_source_physx_src_2f4540(__int64 a1, __int64 a2, __int64 a3,
 
 __int64 physx_source_physx_src_2f4ba0(__int64 a1)
 {
-  return GameRoutine_3104d0((_QWORD*)(a1 + 40));
+  return physx_source_simulationcontroller_src_3104d0((_QWORD*)(a1 + 40));
 }
 
 __int64 physx_source_physx_src_2f4bb0(__int64 a1, float* a2, char a3)
@@ -1653,7 +1653,7 @@ __int64 physx_source_physx_src_2fa5a0(__int64 a1, float* a2, char a3)
     }
   }
   v10 = 0x1.0000000000000p+0f /
-        GameRoutine_1a0a010(
+        sqrtf_plt(
             (float)((float)((float)(PSEUDO_UNFUSED(a2[1] * a2[1])) +
                             (float)(*a2 * *a2)) +
                     (float)(a2[2] * a2[2])) +

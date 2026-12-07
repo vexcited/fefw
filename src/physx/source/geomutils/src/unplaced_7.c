@@ -33,9 +33,9 @@ __int64 physx_Gu_makeConvexShape(__int64, __int64, __int64);
 bool physx_source_geomutils_src_4685c0(__int64 a1, __int64 a2, float* a3,
                                        __int64 a4, float* a5, __int64 a6,
                                        __int64 a7);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-float GameRoutine_1a0a010(float);
-float GameRoutine_1a0ccb0(float);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+float sqrtf_plt(float);
+float fabsf_plt(float);
 __attribute__((swiftcall)) void
 physx_source_geomutils_src_406f70(PSEUDO_X8 x8_);
 __attribute__((swiftcall)) void
@@ -179,7 +179,7 @@ physx_source_geomutils_src_407000(PSEUDO_X8 x8_, float* a1, float* a2)
   v15 = (float)((float)(PSEUDO_UNFUSED(v10 * v10)) + (float)(v11 * v11)) +
         (float)(v12 * v12);
   if (v15 > 0x0.0p+0f) {
-    v16 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v15);
+    v16 = 0x1.0000000000000p+0f / sqrtf_plt(v15);
     v9 = v11 * v16;
     v13 = v10 * v16;
     v14 = v12 * v16;
@@ -232,7 +232,7 @@ physx_source_geomutils_src_4070f0(PSEUDO_X8 x8_, float* a1, float* a2)
     v10 = 0x0.0p+0f;
   }
   else {
-    v8 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v6);
+    v8 = 0x1.0000000000000p+0f / sqrtf_plt(v6);
     v9 = v8 * a1[1];
     v10 = v8 * a1[2];
     if ((float)(*a1 * v8) < 0x0.0p+0f) {
@@ -243,15 +243,15 @@ physx_source_geomutils_src_4070f0(PSEUDO_X8 x8_, float* a1, float* a2)
     }
   }
   v12 = v4 * 0x1.0000000000000p-1f;
-  if (GameRoutine_1a0ccb0(v9) >= 0x1.4f8b580000000p-17f ||
-      GameRoutine_1a0ccb0(v10) >= 0x1.4f8b580000000p-17f) {
+  if (fabsf_plt(v9) >= 0x1.4f8b580000000p-17f ||
+      fabsf_plt(v10) >= 0x1.4f8b580000000p-17f) {
     v15 = v12 * v11;
     v16 = 0x0.0p+0f;
     v17 = 0x0.0p+0f;
     v18 = 0x0.0p+0f;
     v19 = (float)(PSEUDO_UNFUSED(v9 * v9)) + (float)(v10 * v10);
     if (v19 > 0x0.0p+0f) {
-      v20 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v19);
+      v20 = 0x1.0000000000000p+0f / sqrtf_plt(v19);
       v18 = v20 * 0x0.0p+0f;
       v17 = v9 * v20;
       v16 = v10 * v20;
@@ -295,7 +295,7 @@ physx_source_geomutils_src_407240(PSEUDO_X8 x8_, float* a1, float* a2)
   v4 = *a2;
   v3 = a2[1];
   v7 = v3 /
-       GameRoutine_1a0a010((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
+       sqrtf_plt((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
   v8 = 0x0.0p+0f;
   v9 = 0x0.0p+0f;
   v10 = 0x0.0p+0f;
@@ -303,21 +303,21 @@ physx_source_geomutils_src_407240(PSEUDO_X8 x8_, float* a1, float* a2)
         (float)(a1[2] * a1[2]);
   v12 = 0x0.0p+0f;
   if (v11 > 0x0.0p+0f) {
-    v13 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v11);
+    v13 = 0x1.0000000000000p+0f / sqrtf_plt(v11);
     v9 = v13 * a1[1];
     v12 = *a1 * v13;
     v10 = v13 * a1[2];
   }
   v14 = v4 * 0x1.0000000000000p-1f;
   if (v12 <= v7) {
-    if (GameRoutine_1a0ccb0(v9) >= 0x1.4f8b580000000p-17f ||
-        GameRoutine_1a0ccb0(v10) >= 0x1.4f8b580000000p-17f) {
+    if (fabsf_plt(v9) >= 0x1.4f8b580000000p-17f ||
+        fabsf_plt(v10) >= 0x1.4f8b580000000p-17f) {
       v15 = 0x0.0p+0f;
       v16 = 0x0.0p+0f;
       v17 = 0x0.0p+0f;
       v18 = (float)(PSEUDO_UNFUSED(v9 * v9)) + (float)(v10 * v10);
       if (v18 > 0x0.0p+0f) {
-        v19 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v18);
+        v19 = 0x1.0000000000000p+0f / sqrtf_plt(v18);
         v17 = v19 * 0x0.0p+0f;
         v16 = v9 * v19;
         v15 = v10 * v19;
@@ -423,7 +423,7 @@ physx_source_geomutils_src_4073a0(PSEUDO_X8 x8_, float* a1, __int64 a2)
     unsigned __int8 v81;
   } v72_;
 
-  GameRoutine_1a0b950((__int64)&v72_.v72, a2, 0x28u);
+  memcpy_plt((__int64)&v72_.v72, a2, 0x28u);
   v5 = v72_.v72;
   v6 = 0x0.0p+0f;
   if (v72_.v72 == nullptr | v72_.v80 == 0) {
@@ -480,7 +480,7 @@ physx_source_geomutils_src_4073a0(PSEUDO_X8 x8_, float* a1, __int64 a2)
                               (float)(PSEUDO_UNFUSED(v72_.v77 * v22))) *
                       v72_.v79))) +
           (float)(v72_.v78 * v23);
-    v27 = GameRoutine_1a0a010(
+    v27 = sqrtf_plt(
         (float)((float)(PSEUDO_UNFUSED(v25 * v25)) + (float)(v24 * v24)) +
         (float)(v26 * v26));
     v8 = 0x0.0p+0f;
@@ -725,7 +725,7 @@ physx_source_geomutils_src_409ed0(PSEUDO_X8 x8_, float* a1, float* a2)
   v15 = (float)((float)(PSEUDO_UNFUSED(v10 * v10)) + (float)(v11 * v11)) +
         (float)(v12 * v12);
   if (v15 > 0x0.0p+0f) {
-    v16 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v15);
+    v16 = 0x1.0000000000000p+0f / sqrtf_plt(v15);
     v9 = v11 * v16;
     v13 = v10 * v16;
     v14 = v12 * v16;
@@ -778,7 +778,7 @@ physx_source_geomutils_src_409fc0(PSEUDO_X8 x8_, float* a1, float* a2)
     v10 = 0x0.0p+0f;
   }
   else {
-    v8 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v6);
+    v8 = 0x1.0000000000000p+0f / sqrtf_plt(v6);
     v9 = v8 * a1[1];
     v10 = v8 * a1[2];
     if ((float)(*a1 * v8) < 0x0.0p+0f) {
@@ -789,15 +789,15 @@ physx_source_geomutils_src_409fc0(PSEUDO_X8 x8_, float* a1, float* a2)
     }
   }
   v12 = v4 * 0x1.0000000000000p-1f;
-  if (GameRoutine_1a0ccb0(v9) >= 0x1.4f8b580000000p-17f ||
-      GameRoutine_1a0ccb0(v10) >= 0x1.4f8b580000000p-17f) {
+  if (fabsf_plt(v9) >= 0x1.4f8b580000000p-17f ||
+      fabsf_plt(v10) >= 0x1.4f8b580000000p-17f) {
     v15 = v12 * v11;
     v16 = 0x0.0p+0f;
     v17 = 0x0.0p+0f;
     v18 = 0x0.0p+0f;
     v19 = (float)(PSEUDO_UNFUSED(v9 * v9)) + (float)(v10 * v10);
     if (v19 > 0x0.0p+0f) {
-      v20 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v19);
+      v20 = 0x1.0000000000000p+0f / sqrtf_plt(v19);
       v18 = v20 * 0x0.0p+0f;
       v17 = v9 * v20;
       v16 = v10 * v20;
@@ -841,7 +841,7 @@ physx_source_geomutils_src_40a110(PSEUDO_X8 x8_, float* a1, float* a2)
   v4 = *a2;
   v3 = a2[1];
   v7 = v3 /
-       GameRoutine_1a0a010((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
+       sqrtf_plt((float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4));
   v8 = 0x0.0p+0f;
   v9 = 0x0.0p+0f;
   v10 = 0x0.0p+0f;
@@ -849,21 +849,21 @@ physx_source_geomutils_src_40a110(PSEUDO_X8 x8_, float* a1, float* a2)
         (float)(a1[2] * a1[2]);
   v12 = 0x0.0p+0f;
   if (v11 > 0x0.0p+0f) {
-    v13 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v11);
+    v13 = 0x1.0000000000000p+0f / sqrtf_plt(v11);
     v9 = v13 * a1[1];
     v12 = *a1 * v13;
     v10 = v13 * a1[2];
   }
   v14 = v4 * 0x1.0000000000000p-1f;
   if (v12 <= v7) {
-    if (GameRoutine_1a0ccb0(v9) >= 0x1.4f8b580000000p-17f ||
-        GameRoutine_1a0ccb0(v10) >= 0x1.4f8b580000000p-17f) {
+    if (fabsf_plt(v9) >= 0x1.4f8b580000000p-17f ||
+        fabsf_plt(v10) >= 0x1.4f8b580000000p-17f) {
       v15 = 0x0.0p+0f;
       v16 = 0x0.0p+0f;
       v17 = 0x0.0p+0f;
       v18 = (float)(PSEUDO_UNFUSED(v9 * v9)) + (float)(v10 * v10);
       if (v18 > 0x0.0p+0f) {
-        v19 = 0x1.0000000000000p+0f / GameRoutine_1a0a010(v18);
+        v19 = 0x1.0000000000000p+0f / sqrtf_plt(v18);
         v17 = v19 * 0x0.0p+0f;
         v16 = v9 * v19;
         v15 = v10 * v19;
@@ -969,7 +969,7 @@ physx_source_geomutils_src_40a280(PSEUDO_X8 x8_, float* a1, __int64 a2)
     unsigned __int8 v81;
   } v72_;
 
-  GameRoutine_1a0b950((__int64)&v72_.v72, a2, 0x28u);
+  memcpy_plt((__int64)&v72_.v72, a2, 0x28u);
   v5 = v72_.v72;
   v6 = 0x0.0p+0f;
   if (v72_.v72 == nullptr | v72_.v80 == 0) {
@@ -1026,7 +1026,7 @@ physx_source_geomutils_src_40a280(PSEUDO_X8 x8_, float* a1, __int64 a2)
                               (float)(PSEUDO_UNFUSED(v72_.v77 * v22))) *
                       v72_.v79))) +
           (float)(v72_.v78 * v23);
-    v27 = GameRoutine_1a0a010(
+    v27 = sqrtf_plt(
         (float)((float)(PSEUDO_UNFUSED(v25 * v25)) + (float)(v24 * v24)) +
         (float)(v26 * v26));
     v8 = 0x0.0p+0f;

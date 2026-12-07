@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void physx_NpScene_getFlags(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_2d0970(_QWORD, _QWORD);
+__int64 GameHr_2d0970(_QWORD, _QWORD);
 __int64 GameRoutine_2d18c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PxGetFoundation(_QWORD);
 __int64 physx_Sc_BodyCore_isSleeping(_QWORD, long double);

@@ -7,18 +7,18 @@
 __attribute__((swiftcall)) void
     physx_Dy_computeSphericalJointPositions_347300(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
-float GameRoutine_1a09fb0(float);
-float GameRoutine_1a09fc0(float);
-float GameRoutine_1a0a010(float);
-float GameRoutine_1a0ab40(float, float);
-float GameRoutine_1a0ccb0(float);
+float sinf_plt(float);
+float cosf_plt(float);
+float sqrtf_plt(float);
+float atan2f_plt(float, float);
+float fabsf_plt(float);
 __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
     PSEUDO_X8 x8_, __int64 a1, unsigned int a2, __int64 a3, unsigned int* a4,
     __int64 a5, float* a6, float* a7, __int64 a8, float a10, __int64 a11,
     float* a12);
 __attribute__((swiftcall)) void physx_Dy_SpatialMatrix_getInverse(PSEUDO_X8,
                                                                   float*);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_2e9a80(__int64, _QWORD*);
 __int64 GameRoutine_33f400(__int64, _QWORD*);
 __int64 PxGetBroadcastAllocator(_BYTE*);
@@ -34,13 +34,13 @@ __int64 physx_PxGeometryQuery_computeGeomBounds(__int64);
 __int64 physx_Pxstrnicmp(__int64);
 __int64 physx_source_lowleveldynamics_src_32d400(__int64, __int64, __int64*);
 extern char GameData_1a9f09e;
-float GameRoutine_335480(__int64, __int64, _QWORD*);
+float GameHr_335480(__int64, __int64, _QWORD*);
 float physx_Dy_FeatherstoneArticulation_computeCompositeSpatialInertiaAndZAForceInv(
     __int64, __int64, __int64);
 int8x16_t
 physx_Dy_FeatherstoneArticulation_computeArticulatedSpatialInertiaAndZ_NonSeparated(
     __int64, int32x2_t*, _QWORD*);
-void GameRoutine_335780(__int64, __int64, __int64);
+void GameHr_335780(__int64, __int64, __int64);
 void physx_Dy_FeatherstoneArticulation_computeLinkVelocities(__int64, __int64,
                                                              int**);
 void physx_Dy_FeatherstoneArticulation_computeSpatialInertia(__int64, __int64);
@@ -336,8 +336,8 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
       v34 = v33 * -0x1.0000000000000p-1f;
       *(float*)(a11 + 4 * v19) = v33;
       v163 = v25;
-      v35 = GameRoutine_1a09fb0(v33 * -0x1.0000000000000p-1f);
-      v36 = GameRoutine_1a09fc0(v34);
+      v35 = sinf_plt(v33 * -0x1.0000000000000p-1f);
+      v36 = cosf_plt(v34);
       v37 = v36 < 0x0.0p+0f;
       if (v36 < 0x0.0p+0f) {
         v36 = -v36;
@@ -371,7 +371,7 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
                     (float)(v39 * v21)) -
             (float)(v40 * v22);
       v45 = 0x1.0000000000000p+0f /
-            GameRoutine_1a0a010(
+            sqrtf_plt(
                 (float)((float)((float)(PSEUDO_UNFUSED(v42 * v42)) +
                                 (float)(v41 * v41)) +
                         (float)(v43 * v43)) +
@@ -436,7 +436,7 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
       v150 = v67;
       v151 = v69;
       v152 = v70;
-      v76 = GameRoutine_1a0a010(
+      v76 = sqrtf_plt(
           (float)((float)(PSEUDO_UNFUSED(v73 * v73)) + (float)(v74 * v74)) +
           (float)(v75 * v75));
       if (v76 > 0x0.0p+0f) {
@@ -454,8 +454,8 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
       }
       else {
         v78 = v77 * 0x1.0000000000000p-1f;
-        v79 = GameRoutine_1a09fb0(v77 * 0x1.0000000000000p-1f);
-        v80 = GameRoutine_1a09fc0(v78);
+        v79 = sinf_plt(v77 * 0x1.0000000000000p-1f);
+        v80 = cosf_plt(v78);
         v81 = a1;
         v82 = (float)(PSEUDO_UNFUSED(v151 * (float)(v75 * v79))) +
               (float)(v80 * v152);
@@ -517,14 +517,14 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
         v154 = v97;
         v157 = v96;
         v111 = 0x1.0000000000000p+0f /
-               GameRoutine_1a0a010((float)((float)(PSEUDO_UNFUSED(v97 * v97)) +
+               sqrtf_plt((float)((float)(PSEUDO_UNFUSED(v97 * v97)) +
                                            (float)(v96 * v96)) +
                                    (float)(v98 * v98));
         v105 = v98 * v111;
         v155 = v154 * v111;
         v158 = v157 * v111;
-        if (!(GameRoutine_1a0ccb0(v99) < 0x1.5798ee0000000p-27f)) {
-          v112 = GameRoutine_1a0ab40(v101 * v111, v99);
+        if (!(fabsf_plt(v99) < 0x1.5798ee0000000p-27f)) {
+          v112 = atan2f_plt(v101 * v111, v99);
           v103 = v112 + v112;
         }
         else {
@@ -673,7 +673,7 @@ LABEL_48:
          (float)(v130 * v15);
   v135 =
       0x1.0000000000000p+0f /
-      GameRoutine_1a0a010((float)((float)((float)(PSEUDO_UNFUSED(v132 * v132)) +
+      sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v132 * v132)) +
                                           (float)(v131 * v131)) +
                                   (float)(v133 * v133)) +
                           (float)(v134 * v134));
@@ -1643,7 +1643,7 @@ LABEL_32:
       v66 = 0;
     }
     v83_.v91 = a3[4] + v66;
-    GameRoutine_335780(v39, v40 + 128, (__int64)&v83_.v83);
+    GameHr_335780(v39, v40 + 128, (__int64)&v83_.v83);
     if (v65 != 0) {
       v67 = (_DWORD*)a3[4];
       *(_DWORD*)v67 = *(_DWORD*)v38;
@@ -1656,7 +1656,7 @@ LABEL_32:
   }
   else {
     v83_.v91 = a3[10];
-    GameRoutine_335780(v39, v40 + 128, (__int64)&v83_.v83);
+    GameHr_335780(v39, v40 + 128, (__int64)&v83_.v83);
   }
   v68 = *(_QWORD*)(v9 + 24);
   if (v68 <= (unsigned __int64)v38 &&
@@ -1912,7 +1912,7 @@ void physx_source_lowleveldynamics_src_3380c0(__int64 a1, _QWORD* a2, char a3)
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v30 = COERCE_AS(__typeof__(v30),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335480(v27, a1 + 128, v49_.v49),
+    GameHr_335480(v27, a1 + 128, v49_.v49),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v19 = COERCE_AS(__typeof__(v19),
@@ -1943,7 +1943,7 @@ void physx_source_lowleveldynamics_src_3380c0(__int64 a1, _QWORD* a2, char a3)
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v30 = COERCE_AS(__typeof__(v30),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335780(v30, a1 + 128, (__int64)v49_.v49),
+    GameHr_335780(v30, a1 + 128, (__int64)v49_.v49),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v19 = COERCE_AS(__typeof__(v19),
@@ -2047,7 +2047,7 @@ void physx_source_lowleveldynamics_src_3380c0(__int64 a1, _QWORD* a2, char a3)
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v30 = COERCE_AS(__typeof__(v30),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335480(v17, a1 + 128, v49_.v49),
+    GameHr_335480(v17, a1 + 128, v49_.v49),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v19 = COERCE_AS(__typeof__(v19),
@@ -2516,7 +2516,7 @@ LABEL_9:
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v71 = (unsigned int)(32 * *(int*)(a1 + 936));
     if ((_DWORD)v71 != 0) {
-      GameRoutine_1a0ba50(v109_.v110, 0, v71),
+      memset_plt(v109_.v110, 0, v71),
           v72 = COERCE_AS(__typeof__(v72),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v74 = COERCE_AS(__typeof__(v74),
@@ -2532,7 +2532,7 @@ LABEL_9:
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v75 = COERCE_AS(__typeof__(v75),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335480(v72, a1 + 128, v109_.v109),
+    GameHr_335480(v72, a1 + 128, v109_.v109),
         v72 = COERCE_AS(__typeof__(v72),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v74 = COERCE_AS(__typeof__(v74),
@@ -2547,7 +2547,7 @@ LABEL_9:
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v75 = COERCE_AS(__typeof__(v75),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335780(v75, a1 + 128, (__int64)v109_.v109),
+    GameHr_335780(v75, a1 + 128, (__int64)v109_.v109),
         v72 = COERCE_AS(__typeof__(v72),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v74 = COERCE_AS(__typeof__(v74),
@@ -2840,7 +2840,7 @@ void physx_source_lowleveldynamics_src_338b20(__int64 a1, _QWORD* a2)
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     v24 = (unsigned int)(32 * *(int*)(a1 + 936));
     if ((_DWORD)v24 != 0) {
-      GameRoutine_1a0ba50(v34_.v35, 0, v24),
+      memset_plt(v34_.v35, 0, v24),
           v25 = COERCE_AS(__typeof__(v25),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v27 = COERCE_AS(__typeof__(v27),
@@ -2856,7 +2856,7 @@ void physx_source_lowleveldynamics_src_338b20(__int64 a1, _QWORD* a2)
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335480(v25, a1 + 128, v34_.v34),
+    GameHr_335480(v25, a1 + 128, v34_.v34),
         v25 = COERCE_AS(__typeof__(v25),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v27 = COERCE_AS(__typeof__(v27),
@@ -2871,7 +2871,7 @@ void physx_source_lowleveldynamics_src_338b20(__int64 a1, _QWORD* a2)
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_335780(v28, a1 + 128, (__int64)v34_.v34),
+    GameHr_335780(v28, a1 + 128, (__int64)v34_.v34),
         v25 = COERCE_AS(__typeof__(v25),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v27 = COERCE_AS(__typeof__(v27),
@@ -3870,8 +3870,8 @@ __int64 physx_source_lowleveldynamics_src_36f220(__int64 a1, _DWORD* a2,
   } v148_;
   __int64 v150;
 
-  GameRoutine_1a0ba50((__int64)v148_.v148, 0, 0x80u);
-  result = GameRoutine_1a0ba50((__int64)v145_.v145, 0, 0x80u);
+  memset_plt((__int64)v148_.v148, 0, 0x80u);
+  result = memset_plt((__int64)v145_.v145, 0, 0x80u);
   v9 = *(_BYTE*)(a1 + 149);
   v10 = *(_DWORD*)(a1 + 172);
   v11 = a4 + 12288;

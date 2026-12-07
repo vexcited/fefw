@@ -12,7 +12,7 @@ __n128 physx_PxGeometryQuery_computeGeomBounds(_QWORD);
 extern __int64 (*GameData_1f88218_alt1[])() __asm__("GameData_1f88218");
 extern __int64 (*GameData_1f88278_alt1[])() __asm__("GameData_1f88278");
 extern __int64 (*GameData_1f882d8_alt1[])() __asm__("GameData_1f882d8");
-float GameRoutine_312a20(__int64);
+float physx_source_simulationcontroller_src_312a20(__int64);
 void physx_Sc_Scene_beforeSolver(__int64 a1, _QWORD* a2);
 
 void physx_Sc_Scene_beforeSolver(__int64 a1, _QWORD* a2)
@@ -301,7 +301,7 @@ LABEL_5:
           do {
             v30 = physx_Sc_getArticulationSim(
                 v28 + 224, *(_QWORD*)(*(_QWORD*)(v25 + 40) + 8 * v29));
-            GameRoutine_312a20(v30);
+            physx_source_simulationcontroller_src_312a20(v30);
             ++v29;
           } while (v29 < *(unsigned int*)(v25 + 48));
         }
