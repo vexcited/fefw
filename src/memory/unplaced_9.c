@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_633980(_QWORD* result, __int64*);
+_QWORD* GameHr_633980(_QWORD* result, __int64*);
 __attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
                                                    unsigned int);
-__int64 GameRoutine_1a09c60(__int64, int, unsigned __int64);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_631820(__int64);
-__int64 GameRoutine_632cd0(__int64, __int64);
+__int64 memchr_plt(__int64, int, unsigned __int64);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_631820(__int64);
+__int64 GameHr_632cd0(__int64, __int64);
 __int64 fs_635a60(__int64, __int64*, char, char, __int64, __int64);
 __int64 fs_Manager_createFileAsync_fs_BntxFile(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -25,7 +25,7 @@ extern __int64 GameData_21fdd00;
 extern __int64 GameData_22416e0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void TelopSequence_13755a0(__int64*);
 void __attribute__((noreturn)) GameRoutine_60a310();
@@ -92,7 +92,7 @@ void memory_a48da0(__int64 a1, char* a2)
     *(_BYTE*)(a1 + 16) = 1;
     return;
   }
-  v4 = GameRoutine_1a09c70(a2),
+  v4 = strlen_plt(a2),
   v17 = COERCE_AS(__typeof__(v17),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   f_.v37[0] = (__int64)a2;
@@ -125,7 +125,7 @@ void memory_a48da0(__int64 a1, char* a2)
   v6 = (char*)&f_.v34 + 1;
   if (v4 != 0) {
   LABEL_11:
-    GameRoutine_1a0b950((__int64)v6, (__int64)a2, v5),
+    memcpy_plt((__int64)v6, (__int64)a2, v5),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
@@ -193,16 +193,16 @@ LABEL_30:
   GameRoutine_632da0((void*)((__int64*)&f_.v40), v16, f_.v39),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_633980((_QWORD*)v16, (__int64*)&f_.v40),
+  GameHr_633980((_QWORD*)v16, (__int64*)&f_.v40),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_632cd0(v15, v16),
+  GameHr_632cd0(v15, v16),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_631820(v16),
+  GameHr_631820(v16),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   nn_os_AcquireWriteLock(v16 + 696),
@@ -427,7 +427,7 @@ void memory_1376ce0(__int64 a1)
     v12 = v9;
     v13 = (__int64)v10;
     while (1) {
-      v14 = (const char*)GameRoutine_1a09c60(v13, 76, v12 - 21);
+      v14 = (const char*)memchr_plt(v13, 76, v12 - 21);
       if (v14 == nullptr) {
         goto LABEL_26;
       }
@@ -487,7 +487,7 @@ void memory_1376ce0(__int64 a1)
         v23 = (char*)&f_.v54 + 7;
       }
       if (v9 != 0) {
-        GameRoutine_1a0b940((__int64)v23, (__int64)v10, v9);
+        memmove_plt((__int64)v23, (__int64)v10, v9);
       }
       v23[v9] = 0;
       if (v21 != 0 && v6 != 0) {
@@ -525,7 +525,7 @@ void memory_1376ce0(__int64 a1)
       v29 = v26;
       v30 = (__int64)v27;
       while (1) {
-        v31 = GameRoutine_1a09c60(v30, 46, v29 - 4);
+        v31 = memchr_plt(v30, 46, v29 - 4);
         if (v31 == 0) {
           goto LABEL_64;
         }
@@ -607,7 +607,7 @@ void memory_1376ce0(__int64 a1)
             else {
               v43 = (char*)&f_.v49 + 1;
             }
-            v44 = GameRoutine_1a09c70(v43);
+            v44 = strlen_plt(v43);
             f_.v52 = (__int64)v43;
             f_.v53 = v44;
             f_.v54 = 0;
@@ -632,7 +632,7 @@ void memory_1376ce0(__int64 a1)
           return;
         }
       }
-      GameRoutine_1a0b940((__int64)v35, (__int64)v27, v26);
+      memmove_plt((__int64)v35, (__int64)v27, v26);
       goto LABEL_73;
     }
   LABEL_99:

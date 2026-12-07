@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_58dbb0(__int64 result, _QWORD*);
+__int64 GameHr_58dbb0(__int64 result, _QWORD*);
 float TextBox_59d550(__int64, __int64);
 _FLOAT2 ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void memory_1909fd0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5);
@@ -40,7 +40,7 @@ void memory_1909fd0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5)
           ((vcvts_n_s64_f32(*(float*)(a5 + 260), 6u) & 0x7FFF) << 48) |
           vcvts_n_u64_f32(*(float*)(a5 + 248), 6u) & 0x7FFF |
           ((vcvts_n_u64_f32(*(float*)(a5 + 252), 6u) & 0x7FFF) << 15);
-    GameRoutine_58dbb0(a5, &v19);
+    GameHr_58dbb0(a5, &v19);
     size = ui_text_190a0c0(&v18_.v18, (__int64)v17, &v16, (_QWORD*)a5,
                            *(_QWORD*)(a5 + 216));
     v6 = size.f[0];

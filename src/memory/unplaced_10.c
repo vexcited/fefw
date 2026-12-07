@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2afd90(unsigned int);
+__int64 GameHr_2afd90(unsigned int);
 void nn_detail_UnexpectedDefaultImpl();
 __int64 memory_179cc0(__int64 a1);
 __int64 nn_audio_AddCompressor_1a0bf10(__int64, __int64, __int64, int);
@@ -22,7 +22,7 @@ __int64 memory_179cc0(__int64 a1)
   int v2;
   int v3;
 
-  v2 = GameRoutine_2afd90(*(_DWORD*)(a1 + 96));
+  v2 = GameHr_2afd90(*(_DWORD*)(a1 + 96));
   v3 = *(_DWORD*)(a1 + 28);
   if (v3 == 0) {
     return 4LL * (int)(32000 * v2);
@@ -47,7 +47,7 @@ __int64 memory_179d20(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD))
   if ((*(_BYTE*)(a1 + 24) & 1) != 0) {
     return 0;
   }
-  v7 = GameRoutine_2afd90(*(_DWORD*)(a1 + 96));
+  v7 = GameHr_2afd90(*(_DWORD*)(a1 + 96));
   if (*(_DWORD*)(a1 + 28) >= 2u) {
     goto LABEL_10;
   }

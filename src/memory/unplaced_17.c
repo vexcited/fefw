@@ -4,8 +4,8 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
-__int64 GameRoutine_17b92d0(_QWORD, _QWORD, long double);
-__int64 GameRoutine_a07d60(_QWORD, _QWORD, long double);
+__int64 GameHr_17b92d0(_QWORD, _QWORD, long double);
+__int64 game_unnamed_a07d60(_QWORD, _QWORD, long double);
 __int64 GmapSituation_14db2f0(_QWORD, long double);
 __int64 GmapSpotInfoSetterForGmap_1657240(_QWORD, long double);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
@@ -343,7 +343,7 @@ LABEL_60:
     if (LANES128(a1[365]).n128_u32[0] != v49) {
       LANES128(a1[365]).n128_u32[0] = v49;
       if (game_hub_ProgressEventView_instance_ != 0) {
-        GameRoutine_17b92d0(game_hub_ProgressEventView_instance_, 1, v46);
+        GameHr_17b92d0(game_hub_ProgressEventView_instance_, 1, v46);
       }
     }
   }
@@ -478,7 +478,7 @@ LABEL_119:
   *(__n128*)&v71 = ui_LayoutAccessor_SetPaneVisible(
       LANES128(a1[1]).n128_u64[0], "N_Command", (v70 & 8) != 0);
   if ((v70 & 8) != 0) {
-    GameRoutine_a07d60(&LANES128(a1[358]).n128_i8[8],
+    game_unnamed_a07d60(&LANES128(a1[358]).n128_i8[8],
                        (char*)&LANES128(a1[366]).n128_f64[1] + 4, v71);
   }
   v72 = LANES128(a1[366]).n128_u32[0];

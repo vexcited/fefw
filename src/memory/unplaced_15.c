@@ -39,8 +39,8 @@ extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float CmdBtlCameraCutBase_e82510(__int64, __int64);
 float CmdBtlCameraCutBase_e82b40(__int64, _QWORD*);
 int __cxa_guard_acquire(__int64);
-void GameRoutine_d7a400(_QWORD*, __int64);
-void GameRoutine_edec80(__int64*, _QWORD*);
+void GameHr_d7a400(_QWORD*, __int64);
+void GameHr_edec80(__int64*, _QWORD*);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void memory_e20800(__int64 a1, __int64* a2);
@@ -144,7 +144,7 @@ void memory_e20800(__int64 a1, __int64* a2)
   *(_QWORD*)a1 = v4 + 2;
   *(_QWORD*)(a1 + 12) = 0x3F8000003F800000LL;
   *(_QWORD*)(a1 + 20) = 0x3F8000003E19999ALL;
-  GameRoutine_d7a400(*(_QWORD**)GameData_212ebc0[0], a1),
+  GameHr_d7a400(*(_QWORD**)GameData_212ebc0[0], a1),
       v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v0", "=w"));
   *(_QWORD*)(a1 + 48) = 0;
   *(_QWORD*)(a1 + 56) = 0;
@@ -494,7 +494,7 @@ void memory_e20800(__int64 a1, __int64* a2)
     f_.v80[0] = 0x3DA3D70A3DA3D70ALL;
     *((_QWORD*)&v71 + 1) = LODWORD(v70);
     f_.v81 = v71;
-    GameRoutine_edec80((__int64*)(v63 + 8), f_.v80),
+    GameHr_edec80((__int64*)(v63 + 8), f_.v80),
         v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
 }
