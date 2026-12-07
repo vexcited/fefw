@@ -5,10 +5,10 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1917fb0(_QWORD, _QWORD);
-__int64 GameRoutine_604020(_QWORD);
+__int64 game_1917fb0(_QWORD, _QWORD);
+__int64 GameHr_604020(_QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ad5280(_QWORD);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -24,9 +24,9 @@ void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 cspine_1911b00_alt1(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                             __int64 a5, __int64 a6) __asm__("cspine_1911b00");
 __int64 cspine_1919480(__int64 a1, __int64 a2, unsigned __int64 a3);
-_QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameRoutine_604020");
+_QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
 _QWORD* GameRoutine_ad5000_alt1(_QWORD*, __int64, unsigned __int64,
-                                int) __asm__("GameRoutine_ad5000");
+                                int) __asm__("GameHr_ad5000");
 __attribute__((swiftcall)) void gfx_shader_Archive_CreateShader_alt1(
     PSEUDO_X8, __int64*, __int64, unsigned __int64, __int64,
     unsigned __int64) __asm__("gfx_shader_Archive_CreateShader");
@@ -35,7 +35,7 @@ __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void GameRoutine_1917fb0_alt1(__int64*,
-                              unsigned __int64) __asm__("GameRoutine_1917fb0");
+                              unsigned __int64) __asm__("game_1917fb0");
 __int64 cspine_1911b00(__int64 a1);
 
 __int64 cspine_1911b00(__int64 a1)

@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_19119d0(__int64 result);
 __int64 GameRoutine_1912fc0(void);
-__int64 GameRoutine_19e10(_QWORD);
+__int64 GameHr_19e10(_QWORD);
 __int64 GameRoutine_604050(_QWORD);
 __int64 GameRoutine_606500(_QWORD);
 __int64 cspine_SpineModel_AsyncArgument_Destroy_AsyncArgument(_QWORD);
@@ -20,8 +20,8 @@ __int64 SpineModel_1912d60(_QWORD* a1);
 __int64 SpineModel_1912dc0(_QWORD* a1);
 __int64 GameRoutine_4e7c0(_QWORD);
 __int64 GameRoutine_4e940(void);
-__int64 GameRoutine_6040f0(_QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_6040f0(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 SpineModel_19119d0(__int64 result);
 __int64 cspine_SpineModel_AsyncArgument_Assign(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -32,7 +32,7 @@ extern __int64* game_g_frame_clock_ptr[3];
 __int64 SpineModel_19119d0(__int64 result);
 bool SpineModel_1912e70(__int64 a1, __int64 a2);
 __int64 SpineModel_1912fc0_alt1(__int64 a1) __asm__("SpineModel_1912fc0");
-__int64 GameRoutine_5fb900(_QWORD);
+__int64 GameHr_5fb900(_QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 std___1___hash_memory(_QWORD, _QWORD);
 extern _UNKNOWN** GameData_212e4d8[2];
@@ -48,7 +48,7 @@ __int64 cspine_SpineModel_Draw_lambda0_Invoke(_QWORD* a1, __int64* a2);
 _QWORD* SpineModel_1919040(_QWORD* a1, _QWORD* a2);
 void cspine_SpineModel_buildModel_lambda1_Invoke(__int64 a1, __int64 a2);
 void cspine_SpineModel_buildModel_lambda2_Invoke(__int64 a1, __int64 a2);
-__int64 GameRoutine_1efd0(_QWORD, _QWORD);
+__int64 GameHr_1efd0(_QWORD, _QWORD);
 __int64 spine_RTTI_isExactly(_QWORD, _QWORD);
 __int64 spine_Slot_getAttachment(_QWORD);
 __int64 spine_VertexAttachment_getWorldVerticesLength(_QWORD);
@@ -56,7 +56,7 @@ extern _UNKNOWN GameData_2177268;
 extern _UNKNOWN GameData_2177278;
 extern __int64* GameData_21322b8[2];
 extern char GameData_1a9f09e;
-void GameRoutine_1bc10();
+void RegionAttachment_1bc10();
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64* SpineModel_190e620(__int64* result, _QWORD* a2, __int64* a3,
                             _QWORD* a4);
@@ -72,10 +72,10 @@ _QWORD* cspine_SpineModel_Draw_lambda0_Destroy(_QWORD* a1);
 _QWORD* GameRoutine_4e940_alt1(_QWORD* result) __asm__("GameRoutine_4e940");
 __int64* cspine_SpineModel_AsyncArgument_Assign_alt1(
     __int64* result, __int64) __asm__("cspine_SpineModel_AsyncArgument_Assign");
-__int64 GameRoutine_19e10_alt1() __asm__("GameRoutine_19e10");
+__int64 GameRoutine_19e10_alt1() __asm__("GameHr_19e10");
 __int64 GameRoutine_4e7c0_alt1(__int64) __asm__("GameRoutine_4e7c0");
-__int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameRoutine_6040f0");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -239,22 +239,22 @@ __int64 SpineModel_19119d0(__int64 result)
   v1 = *(_QWORD*)(result + 136);
   v2 = result;
   if (v1 != 0) {
-    result = GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    result = GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
   }
   v3 = *(_QWORD*)(v2 + 144);
   *(_QWORD*)(v2 + 136) = 0;
   if (v3 != 0) {
-    result = GameRoutine_634d80(*(_QWORD*)(v3 + 8), v3);
+    result = GameHr_634d80(*(_QWORD*)(v3 + 8), v3);
   }
   v4 = *(_QWORD*)(v2 + 152);
   *(_QWORD*)(v2 + 144) = 0;
   if (v4 != 0) {
-    result = GameRoutine_634d80(*(_QWORD*)(v4 + 8), v4);
+    result = GameHr_634d80(*(_QWORD*)(v4 + 8), v4);
   }
   v5 = *(_QWORD*)(v2 + 160);
   *(_QWORD*)(v2 + 152) = 0;
   if (v5 != 0) {
-    result = GameRoutine_634d80(*(_QWORD*)(v5 + 8), v5);
+    result = GameHr_634d80(*(_QWORD*)(v5 + 8), v5);
   }
   v6 = *(_BYTE*)(v2 + 16);
   *(_QWORD*)(v2 + 160) = 0;
@@ -867,7 +867,7 @@ __int64 SpineModel_1912d60(_QWORD* a1)
   a1[1] = 0;
   if (v1 != 0) {
     v2 = a1;
-    v3 = GameRoutine_19e10(a1);
+    v3 = GameHr_19e10(a1);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
         v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
     a1 = v2;
@@ -886,7 +886,7 @@ __int64 SpineModel_1912dc0(_QWORD* a1)
   a1[1] = 0;
   if (v1 != 0) {
     v2 = a1;
-    v3 = GameRoutine_19e10(a1);
+    v3 = GameHr_19e10(a1);
     (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
         v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
     a1 = v2;
@@ -1131,7 +1131,7 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
     v34_.v34[0] = GameData_21322b8[0] + 2;
     v34_.v34[1] = 6;
     v34_.v35 = "Render";
-    v5 = GameRoutine_1efd0(v3, v34_.v34);
+    v5 = GameHr_1efd0(v3, v34_.v34);
     v6 = spine_Slot_getAttachment(v5);
     if (v6 != 0) {
       v7 = v6;
@@ -1145,7 +1145,7 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
         if (v10 <= 3) {
           v13 = a2[3];
           a2[2] = 8;
-          v14 = GameRoutine_19e10(v9);
+          v14 = GameHr_19e10(v9);
           v15 = (*(__int64 (**)(__int64, __int64, __int64, const char*,
                                 __int64))(*(_QWORD*)v14 + 32LL))(
               v14, v13, 256, "/Program/Externals/Spine/include\\spine/Vector.h",
@@ -1166,7 +1166,7 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
           } while (v11 < a2[1]);
         }
         v6 = ((__int64 (*)(__int64, __int64, _QWORD, _QWORD,
-                           __int64))GameRoutine_1bc10)(v7, v5, a2[3], 0, 8);
+                           __int64))RegionAttachment_1bc10)(v7, v5, a2[3], 0, 8);
       }
       else {
         v18 = (*(__int64 (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
@@ -1187,7 +1187,7 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
               v25 = v24;
             }
             a2[2] = v25;
-            v26 = GameRoutine_19e10(v19);
+            v26 = GameHr_19e10(v19);
             v27 = (*(__int64 (**)(__int64, __int64, __int64, const char*,
                                   __int64))(*(_QWORD*)v26 + 32LL))(
                 v26, v23, 32LL * v25,
@@ -1217,7 +1217,7 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
     v31 = v34_.v35;
     v34_.v34[0] = v4;
     if (v34_.v35 != nullptr && (v36 & 1) != 0) {
-      v32 = GameRoutine_19e10(v6);
+      v32 = GameHr_19e10(v6);
       (*(void (**)(__int64, const char*, const char*, __int64))(*(_QWORD*)v32 +
                                                                 40LL))(
           v32, v31, "/Program/Externals/Spine/include\\spine/SpineString.h",
@@ -1667,7 +1667,7 @@ __int64 cspine_SpineModel_Draw_lambda0_Invoke(_QWORD* a1, __int64* a2)
   (*(void (**)(__int64, _QWORD, __int64, __int64))GameData_2132328[0])(
       v3 + 8, 0, v9, v11);
   (*(void (**)(__int64, __int64))GameData_212e888[0])(v3 + 8, v4 + 944);
-  v12 = GameRoutine_5fb900(*(_QWORD*)(**(_QWORD**)(v4 + 976) + 136LL));
+  v12 = GameHr_5fb900(*(_QWORD*)(**(_QWORD**)(v4 + 976) + 136LL));
   (*(void (**)(__int64, _QWORD, __int64))GameData_2132330[0])(
       v3 + 8, *(_QWORD*)(v12 + 8), 3);
   v13 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v4 + 272) + 48LL))(

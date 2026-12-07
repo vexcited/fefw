@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10(void);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_19e10(void);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -88,11 +88,11 @@ __int64 SpineExtensionEx_Unknown6(__int64 a1, __int64 a2, _DWORD* a3)
       *(_QWORD*)v5 + 56LL))(v5, v4, v6, 255);
   v8 = *(_QWORD*)(v7 + 576);
   v9 = v7;
-  v10 = GameRoutine_19e10();
+  v10 = GameHr_19e10();
   v11 = (*(__int64 (**)(__int64, __int64, _QWORD, _QWORD))(
       *(_QWORD*)v10 + 16LL))(v10, v8, 0, 0);
   memcpy(v11, *(_QWORD*)(v9 + 592), v8);
-  GameRoutine_634d80(*(_QWORD*)(v9 + 8), v9);
+  GameHr_634d80(*(_QWORD*)(v9 + 8), v9);
   *a3 = v8;
   return v11;
 }

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19e10();
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 GameHr_19e10();
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -154,7 +154,7 @@ LABEL_21:
     memmove((__int64)v15, (__int64)v11, v14);
   }
   v15[v14] = 0;
-  GameRoutine_1a09ce0((__int64)&f_.v52, ".bntx", 5u);
+  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&f_.v52, ".bntx", 5u);
   v17 = *(const char**)(a2 + 56);
   if ((f_.v52 & 1) != 0) {
     v18 = f_.v54;
@@ -164,7 +164,7 @@ LABEL_21:
   }
   if (v17 != v18) {
     if (v17 != nullptr && (*(_BYTE*)(a2 + 64) & 1) != 0) {
-      v19 = GameRoutine_19e10();
+      v19 = GameHr_19e10();
       (*(void (**)(__int64, const char*, const char*, __int64))(*(_QWORD*)v19 +
                                                                 40LL))(
           v19, v17, "/Program/Externals/Spine/include\\spine/SpineString.h",
@@ -173,7 +173,7 @@ LABEL_21:
     if (v18 != nullptr) {
       v20 = strlen(v18);
       *(_QWORD*)(a2 + 48) = v20;
-      v21 = GameRoutine_19e10();
+      v21 = GameHr_19e10();
       v22 = (*(__int64 (**)(__int64, unsigned __int64, const char*, __int64))(
           *(_QWORD*)v21 + 24LL))(
           v21, v20 + 1, "/Program/Externals/Spine/include\\spine/SpineString.h",
@@ -266,7 +266,7 @@ LABEL_58:
   }
   if (v38 != v39) {
     if (v38 != nullptr && (*(_BYTE*)(a2 + 32) & 1) != 0) {
-      v40 = GameRoutine_19e10();
+      v40 = GameHr_19e10();
       (*(void (**)(__int64, const char*, const char*, __int64))(*(_QWORD*)v40 +
                                                                 40LL))(
           v40, v38, "/Program/Externals/Spine/include\\spine/SpineString.h",
@@ -275,7 +275,7 @@ LABEL_58:
     if (v39 != nullptr) {
       v41 = strlen(v39);
       *(_QWORD*)(a2 + 16) = v41;
-      v42 = GameRoutine_19e10();
+      v42 = GameHr_19e10();
       v43 = (*(__int64 (**)(__int64, unsigned __int64, const char*, __int64))(
           *(_QWORD*)v42 + 24LL))(
           v42, v41 + 1, "/Program/Externals/Spine/include\\spine/SpineString.h",
