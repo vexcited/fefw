@@ -5,14 +5,14 @@
 _QWORD* GameRoutine_5d610(_QWORD* result, _QWORD*);
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 _QWORD* gxc_GpuMemory_GpuMemory_5d4d0(_QWORD* result);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
-__int64 GameRoutine_5eb740(int*);
-__int64 GameRoutine_5ec0b0(__int64, __int64);
-__int64 GameRoutine_5ec100(__int64*, __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
+__int64 nn_g3d_5eb740(int*);
+__int64 GameHr_5ec0b0(__int64, __int64);
+__int64 GameHr_5ec100(__int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
-bool GameRoutine_5ebbe0(__int64*, __int64*, __int64, unsigned __int64);
-bool GameRoutine_5ecce0(__int64, __int64, __int64, __int64, unsigned __int64);
+bool GameHr_5ebbe0(__int64*, __int64*, __int64, unsigned __int64);
+bool GameHr_5ecce0(__int64, __int64, __int64, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_212c2a0;
 extern __int128 GameData_1a837f0;
 extern __int64 (*GameData_211d528[])();
@@ -373,7 +373,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
         v41 = (unsigned __int64)v21 - v39;
         v42 = v3;
         v43 = &v30[-v41];
-        GameRoutine_1a0b950((__int64)&v30[-v41], v39, v41);
+        memcpy_plt((__int64)&v30[-v41], v39, v41);
         v42[53] = (__int64)v43;
         v42[54] = v33;
         v3 = v42;
@@ -432,7 +432,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
       v74 = fw_memory_HeapManager_Allocate(*v7, v73, 16, 0);
       v75 = v74;
       if ((_DWORD)v16 != 0) {
-        GameRoutine_1a0ba50(v74, 0,
+        memset_plt(v74, 0,
                             112 * ((((112 * v72 - 112) >> 4) *
                                     (unsigned __int128)0x2492492492492493uLL) >>
                                    64) +
@@ -456,10 +456,10 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
         v80 = 0;
         do {
           v81 = *(_QWORD*)(v14 + 176);
-          v82 = GameRoutine_5ec0b0(v81 + v78, v108 + 568);
+          v82 = GameHr_5ec0b0(v81 + v78, v108 + 568);
           v79 = ((v79 + v82 - 1) & -v82) +
-                GameRoutine_5ec100((__int64*)(v81 + v78), v108 + 568);
-          v83 = GameRoutine_5ec0b0(v81 + v78, v108 + 568);
+                GameHr_5ec100((__int64*)(v81 + v78), v108 + 568);
+          v83 = GameHr_5ec0b0(v81 + v78, v108 + 568);
           v78 += 112;
           if (v80 <= v83) {
             v80 = v83;
@@ -524,7 +524,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
                   v109_.v109[1] = 0x100000002LL;
                   v109_.v111 = 1;
                   v109_.v112 = 192;
-                  GameRoutine_5eb740((int*)v109_.v109);
+                  nn_g3d_5eb740((int*)v109_.v109);
                   v89 = v3[44];
                   v90 = (v109_.v113 + 15) & 0xFFFFFFFFFFFFFFF0LL;
                   v91 = *((_DWORD*)v3 + 34);
@@ -538,11 +538,11 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
                   v94 = (__int64*)(v89 + 112LL * (v87 + (int)v85 * v91));
                   v95 = (*(__int64 (**)(__int64, unsigned __int64*, __int64*))(
                       *(_QWORD*)v92 + 48LL))(v92, &v148, &v147);
-                  GameRoutine_5ebbe0(v94, v109_.v109, v95, v90);
-                  v96 = GameRoutine_5ec0b0((__int64)v94, v108 + 568);
+                  GameHr_5ebbe0(v94, v109_.v109, v95, v90);
+                  v96 = GameHr_5ec0b0((__int64)v94, v108 + 568);
                   v97 = (v86 + v96 - 1) & -v96;
-                  v98 = GameRoutine_5ec100(v94, v108 + 568);
-                  GameRoutine_5ecce0((__int64)v94, v108 + 568, v107 + 12880,
+                  v98 = GameHr_5ec100(v94, v108 + 568);
+                  GameHr_5ecce0((__int64)v94, v108 + 568, v107 + 12880,
                                      v97 + v106, v98);
                   v84 = *((_DWORD*)v93 + 34);
                   v86 = v97 + v98;
@@ -613,7 +613,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
       v67 = v3;
       v68 = v3[57] - v66;
       v69 = v62 - v68;
-      GameRoutine_1a0b950(v62 - v68, v66, v68);
+      memcpy_plt(v62 - v68, v66, v68);
       v67[56] = v69;
       v67[57] = v63;
       v3 = v67;

@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5ecdc0(_QWORD, _QWORD);
+__int64 GameHr_5ecdc0(_QWORD, _QWORD);
 __int64 gxc_GpuMemory_Destroy_GpuMemory(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -15,9 +15,9 @@ extern __int64* game_g_frame_clock_ptr[3];
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
 __int64
 InstanceModel_Destructor_alt1(__int64 a1) __asm__("InstanceModel_Destructor");
-__attribute__((swiftcall)) void GameRoutine_53bd0(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, _QWORD);
 __int64 ElementRenderer_a74470(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5de60(_QWORD, _QWORD);
+__int64 GameHr_5de60(_QWORD, _QWORD);
 __int64 GameRoutine_a73760(void);
 __int64 Material_add560(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,10 +55,10 @@ _QWORD* GameRoutine_a73760_alt1(__int64*,
 _QWORD* gxc_GpuMemory_Destroy_GpuMemory_alt1(_QWORD* result) __asm__(
     "gxc_GpuMemory_Destroy_GpuMemory");
 __attribute__((swiftcall)) void
-GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("GameRoutine_53bd0");
-__int64 GameRoutine_5de60_alt1(_QWORD*, __int64) __asm__("GameRoutine_5de60");
+GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53bd0");
+__int64 GameRoutine_5de60_alt1(_QWORD*, __int64) __asm__("GameHr_5de60");
 __int64 GameRoutine_5ecdc0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_5ecdc0");
+                                __int64) __asm__("GameHr_5ecdc0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

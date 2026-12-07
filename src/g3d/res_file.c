@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_a934d0(_QWORD, _QWORD);
-__int64 GameRoutine_ad7390(_QWORD);
-__int64 GameRoutine_ad8640(_QWORD);
-__int64 GameRoutine_ad8980(__int64 result);
+__int64 GameHr_ad7390(_QWORD);
+__int64 GameHr_ad8640(_QWORD);
+__int64 GameHr_ad8980(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fbf780[])();
@@ -18,7 +18,7 @@ __int64 g3d_ResFile_prepareAsyncLoading_lambda0_Invoke(__int64 result);
 __int64 g3d_ResFile_prepareAsyncLoading_lambda1_Invoke(__int64 a1);
 _QWORD* GameRoutine_adb3c0(float*, unsigned __int8*, char*);
 __int64* GameRoutine_adb120(__int64* result, unsigned __int64);
-__int64 GameRoutine_adac20(__int64 result);
+__int64 GameHr_adac20(__int64 result);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -58,7 +58,7 @@ std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_adac20_alt1(_QWORD*) __asm__("GameRoutine_adac20");
+void GameRoutine_adac20_alt1(_QWORD*) __asm__("GameHr_adac20");
 void GameRoutine_adb120_alt1(__int64*,
                              unsigned __int64) __asm__("GameRoutine_adb120");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -2678,16 +2678,16 @@ __int64 g3d_ResFile_prepareAsyncLoading_lambda0_Invoke(__int64 result)
 
   v1 = *(_QWORD*)(result + 8);
   if ((*(_BYTE*)(v1 + 164) & 1) == 0) {
-    result = GameRoutine_ad7390(*(_QWORD*)(result + 8));
+    result = GameHr_ad7390(*(_QWORD*)(result + 8));
     if ((result & 1) != 0) {
       if (*(_QWORD*)(v1 + 16) != 0) {
         GameRoutine_ad7640((_QWORD*)v1);
-        result = GameRoutine_ad8640(v1);
+        result = GameHr_ad8640(v1);
       }
       *(_BYTE*)(v1 + 164) = 1;
       v2 = atomic_load((unsigned int*)(v1 + 160));
       if (v2 == 0) {
-        return GameRoutine_ad8980(v1);
+        return GameHr_ad8980(v1);
       }
     }
   }
@@ -2704,7 +2704,7 @@ __int64 g3d_ResFile_prepareAsyncLoading_lambda1_Invoke(__int64 a1)
   if (*(_BYTE*)(result + 164) == 1) {
     v2 = atomic_load((unsigned int*)(result + 160));
     if (v2 == 0) {
-      return GameRoutine_ad8980(result);
+      return GameHr_ad8980(result);
     }
   }
   return result;
