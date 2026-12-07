@@ -1033,7 +1033,8 @@ __int64 CombatCamera_1097a60(__int64 result, float a2)
   __int64 v47;
   unsigned __int64 v48;
   int v49;
-  __int64 (*v50)(unsigned __int64);
+  float32x4x4_t (*v50)(unsigned __int64);
+  float32x4x4_t rows_;
   float32x4_t v51;
   float32x4_t v52;
   float32x4_t v53;
@@ -1143,24 +1144,29 @@ __int64 CombatCamera_1097a60(__int64 result, float a2)
             v49 = *(_DWORD*)(v46 + 288);
             *(_BYTE*)(v46 + 256) = 1;
             *(_DWORD*)(v46 + 252) = v49;
-            v50 = *(__int64 (**)(unsigned __int64))(*(_QWORD*)v36 + 16LL);
+            v50 = *(float32x4x4_t(**)(unsigned __int64))(*(_QWORD*)v36 + 16LL);
             v58 = *(float32x4_t*)(*(_QWORD*)(result + 24) + 48LL);
-            result = v50(v36);
+            // Slot 16 returns the view matrix rows in q0 to q3, and the
+            // function hands back the x0 the slot left.
+            rows_ = v50(v36),
+            result = COERCE_AS(__typeof__(result),
+                               PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+            v51 = rows_.val[0];
+            v52 = rows_.val[1];
+            v53 = rows_.val[2];
+            v54 = rows_.val[3];
             if (*(_BYTE*)(v46 + 256) == 1) {
               v55 = v58;
               *(_BYTE*)(v46 + 256) = 1;
               v56 = vaddq_f32(
                   v54,
-                  vmlaq_laneq_f32(
-                      vmlaq_lane_f32(
-                          vmulq_n_f32(v51, LANES128(v55).n128_f32[0]), v52,
-                          COERCE_AS(float32x2_t, LANES128(v55).n128_u64[0]), 1),
-                      v53, v55, 2));
-              LANES128(v56).n128_f32[0] = 5.0f;
-              if (LANES128(v56).n128_f32[2] <= -5.0f) {
-                LANES128(v56).n128_f32[0] = -LANES128(v56).n128_f32[2];
-              }
-              *(_DWORD*)(v46 + 252) = LANES128(v56).n128_u32[0];
+                  vfmaq_laneq_f32(vfmaq_laneq_f32(vmulq_laneq_f32(v51, v55, 0),
+                                                  v52, v55, 1),
+                                  v53, v55, 2));
+              // A NaN depth keeps the negated value, as the fcsel does.
+              *(float*)(v46 + 252) = LANES128(v56).n128_f32[2] > -5.0f
+                                         ? 5.0f
+                                         : -LANES128(v56).n128_f32[2];
             }
           }
         }
