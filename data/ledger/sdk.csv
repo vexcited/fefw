@@ -13,7 +13,7 @@ address,size,status,source,name
 590,340,verified,src/nn/crypto/aes128_cbc.cpp,_ZN2nn6crypto16EncryptAes128CbcEPvmPKvmS3_mS3_m
 6f0,460,verified,src/nn/crypto/aes128_ccm.cpp,_ZN2nn6crypto16DecryptAes128CcmEPvmS1_mPKvmS3_mS3_mS3_mm
 8c0,592,verified,src/nn/crypto/aes128_ccm.cpp,_ZN2nn6crypto6detail11CcmModeImplINS0_12AesEncryptorILm16EEEE10InitializeEPKS4_PKvmllm
-b20,148,verified,src/nn/crypto/aes128_ctr.cpp,_ZN2nn6crypto6detail11CtrModeImplINS0_12AesEncryptorILm16EEEE16IncrementCounterEv
+b20,196,verified,src/nn/crypto/aes128_ctr.cpp,_ZN2nn6crypto6detail11CtrModeImplINS0_12AesEncryptorILm16EEEE16IncrementCounterEv
 c20,24,verified,src/nn/crypto/aes128_ccm.cpp,_ZN2nn6crypto6detail11CcmModeImplINS0_12AesEncryptorILm16EEEE12EncryptBlockEPvPKvS8_
 c40,744,verified,src/nn/crypto/aes128_ctr.cpp,_ZN2nn6crypto6detail11CtrModeImplINS0_12AesEncryptorILm16EEEE6UpdateEPvmPKvm
 f60,356,verified,src/nn/crypto/aes128_ccm.cpp,_ZN2nn6crypto6detail11CcmModeImplINS0_12AesEncryptorILm16EEEE6GetMacEPvm
@@ -4238,7 +4238,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 12c700,168,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem26ShouldPerformCoalescedReadERKNS1_10FileRegionES5_
 12c7c0,448,verified,src/nn/fs/fs_file_data_cache_system_impl.c,nn_fs_detail_FileDataCacheSystem_DoCache
 12cb60,280,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem5PurgeEPNS0_8IStorageE
-12cc80,2568,verified,src/nn/fs/fs_file_data_cache_system_impl.c,nn_fs_detail_FileDataCacheSystem_DoCacheForce
+12cc80,2616,verified,src/nn/fs/fs_file_data_cache_system_impl.c,nn_fs_detail_FileDataCacheSystem_DoCacheForce
 12d730,68,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem16ReserveFreePagesEPNS0_8IStorageElm
 12d780,208,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem23ReturnBackReservedPagesEPvm
 12d860,400,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem16CommitCachePagesEPNS0_8IStorageEPvlm
@@ -4736,7 +4736,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 14a000,1440,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail11FormatFloatIcEEPT_S4_S4_jiid
 14a740,148,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail10ParseWidthIwEENS1_9FieldSpecEPPKT_Pji
 14a7e0,148,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail14ParsePrecisionIwEENS1_9FieldSpecEPPKT_i
-14a880,124,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail11ParseLengthIwEEiPPKT_
+14a880,248,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail11ParseLengthIwEEiPPKT_
 14a980,656,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail15FormatCharacterIwEEvPPT_S4_jii
 14ac40,1144,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail12FormatStringIwcEEvPPT_S4_jiiPKT0_
 14b0c0,796,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail12FormatStringIwwEEvPPT_S4_jiiPKT0_
@@ -15287,7 +15287,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4764b0,184,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc23CompleteFinishMovieFileEPNS_6capsrv21ApplicationAlbumEntryEPNS0_10MovieLayerERKNS_2sf8InBufferES9_NS_5album9ImageSizeE
 476570,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc14AbortMovieFileEPNS0_10MovieLayerE
 4765c0,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc19CheckMovieFileErrorEPNS0_10MovieLayerE
-476610,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc22EncodeMovieAudioSampleEPmPNS0_10MovieLayerEPKvm
+476610,156,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc22EncodeMovieAudioSampleEPmPNS0_10MovieLayerEPKvm
 4766b0,188,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc35InitializeFinishMovieFileReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
 476770,4,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc33FinalizeFinishMovieFileReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
 476780,188,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc36InitializeMovieAudioEncodeReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
@@ -17028,7 +17028,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4cbd90,272,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl25GetTrackConfigurationSizeEPmi
 4cbed0,284,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl21GetTrackConfigurationEPvmi
 4cc020,164,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl5StartEv
-4cc0d0,164,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl4StopEv
+4cc0d0,428,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl4StopEv
 4cc280,168,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl23GetSampleAvailableEventEPPNS_2os15SystemEventTypeEi
 4cc330,92,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl21GetSeekCompletedEventEPPNS_2os15SystemEventTypeE
 4cc390,252,verified,src/nn/movie/detail/movie_media_extractor_impl.cpp,_ZN2nn5movie6detail18MediaExtractorImpl6SeekToElNS0_8SeekModeE
@@ -17582,7 +17582,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4ecb70,220,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid14MPEG4Extractor25adjustRawDefaultFrameSizeEv
 4ecc50,1704,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid14MPEG4Extractor39updateAudioTrackInfoFromESDS_MPEG4AudioEPKvm
 4ed4e0,104,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid2spINS_4heif9ItemTableEEaSEPS2_
-4ed550,1472,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid14MPEG4Extractor19parseITunesMetaDataElm
+4ed550,1588,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid14MPEG4Extractor19parseITunesMetaDataElm
 4edb90,148,verified,src/nandroid/extractors/mp4/MPEG4Extractor_impl.c,MPEG4Extractor_4edb90
 4edc40,708,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid14MPEG4Extractor14parseQTMetaKeyElm
 4edf30,680,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid14MPEG4Extractor14parseColorInfoElm
@@ -27165,7 +27165,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 687fa0,232,verified,src/nn/unnamed/s004_1.c,SdkHr_687fa0
 688090,732,verified,src/nn/unnamed/t002_0.c,SdkHr_688090
 688370,16,verified,src/nn/unnamed/u000_2.c,SdkHr_688370
-688380,164,verified,src/nn/unnamed/s004_1.c,SdkHr_688380
+688380,268,verified,src/nn/unnamed/s004_1.c,SdkHr_688380
 6884a0,540,verified,src/nn/unnamed/s004_2.c,SdkHr_6884a0
 6886c0,892,verified,src/nn/unplaced_4.c,nn_6886c0
 688a40,272,verified,src/nn/unplaced_4.c,nn_688a40
@@ -27321,7 +27321,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 69e000,40,verified,src/nn/unnamed/s004_1.c,SdkHr_69e000
 69e030,212,verified,src/nn/unplaced_4.c,nn_69e030
 69e110,124,verified,src/nn/unnamed/s004_1.c,SdkHr_69e110
-69e1a0,920,verified,src/nn/unnamed/s004_1.c,SdkHr_69e1a0
+69e1a0,1024,verified,src/nn/unnamed/s004_1.c,SdkHr_69e1a0
 69e5d0,20,verified,src/nn/unnamed/u000_2.c,SdkHr_69e5d0
 69e5f0,612,verified,src/nn/unnamed/s004_1.c,SdkHr_69e5f0
 69e860,28,verified,src/nn/unnamed/s004_1.c,SdkHr_69e860
@@ -27330,7 +27330,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 69e8e0,44,verified,src/nn/unnamed/s004_1.c,SdkHr_69e8e0
 69e910,96,verified,src/nn/unnamed/s004_1.c,SdkHr_69e910
 69e970,460,verified,src/nn/unplaced_19.c,nn_69e970
-69eb40,440,verified,src/nn/unnamed/s004_1.c,SdkHr_69eb40
+69eb40,536,verified,src/nn/unnamed/s004_1.c,SdkHr_69eb40
 69ed80,180,disputed,src/nn/unnamed/s004_1.c,SdkHr_69ed80
 69ee50,180,verified,src/nn/unplaced_21.c,nn_69ee50
 69ef10,188,verified,src/nn/unplaced_21.c,nn_69ef10
@@ -30834,7 +30834,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 751cc0,3060,verified,src/nerd_gillette_internal/otete/jaimev1/unplaced.c,nerd_gillette_internal_otete_jaimev1_EncodeFullSilhouetteROK
 752960,2972,verified,src/nerd_gillette_internal/otete/jaimev1/unplaced.c,nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK
 7535c0,4,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_7535c0v
-7535e0,3076,verified,src/nerd_gillette_internal/otete/jaimev1/unplaced.c,nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteImplROK
+7535e0,3088,verified,src/nerd_gillette_internal/otete/jaimev1/unplaced.c,nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteImplROK
 754280,140,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_GetReverseSymmetricSegment
 754310,216,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_GetSymmetricEquivalentSegments
 754400,360,verified,src/nerd_gillette_internal/otete/jaimev2/unplaced.c,nerd_gillette_internal_otete_jaimev2_IdentifyCluster
@@ -33537,7 +33537,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8074f0,308,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8074f0
 807628,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_807628
 807640,172,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE15__get_monthnameERiRS4_S4_RjRKNS_5ctypeIcEE
-8076f0,148,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8076f0
+8076f0,256,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8076f0
 8077f4,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_8077f4
 807810,100,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE10__get_yearERiRS4_S4_RjRKNS_5ctypeIcEE
 807880,76,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE6do_getES4_S4_RNS_8ios_baseERjP2tmcc
@@ -33565,7 +33565,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8093e0,308,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8093e0
 809518,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_809518
 809530,172,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE15__get_monthnameERiRS4_S4_RjRKNS_5ctypeIwEE
-8095e0,148,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8095e0
+8095e0,256,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8095e0
 8096e4,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_8096e4
 809700,100,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE10__get_yearERiRS4_S4_RjRKNS_5ctypeIwEE
 809770,76,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE6do_getES4_S4_RNS_8ios_baseERjP2tmcc
