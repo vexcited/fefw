@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_192f90(_QWORD);
+__int64 GameHr_192f90(_QWORD);
 __int64 GameRoutine_25ec90(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 GameData_212bfd8;
@@ -21,7 +21,7 @@ __int64 Variable_DeletingDestructor(__int64 a1)
   v2 = *(_DWORD*)(a1 + 32);
   v3 = fw_memory_g_heap_manager_ptr;
   if (v2 == 7) {
-    GameRoutine_192f90(*(_QWORD*)(a1 + 8));
+    GameHr_192f90(*(_QWORD*)(a1 + 8));
   }
   else {
     if (v2 != 4) {

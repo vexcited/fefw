@@ -4,14 +4,14 @@
 
 _QWORD* as_string_string_25ed50(_QWORD* result, __int64*);
 __int64 GameRoutine_6565d0(__int64);
-__int64 GameRoutine_6565f0(__int64 result);
+__int64 GameHr_6565f0(__int64 result);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) VariableAssign_62dc60();
 void __attribute__((noreturn)) game_hub_cdcc30();
 __attribute__((swiftcall)) void
 as_string_25f180(PSEUDO_X8 x8_, unsigned __int8* a1, unsigned int a2, int a3);
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_6565f0_alt1(__int64) __asm__("GameRoutine_6565f0");
+void GameRoutine_6565f0_alt1(__int64) __asm__("GameHr_6565f0");
 __attribute__((swiftcall)) void
 
 as_string_25f180(PSEUDO_X8 x8_, unsigned __int8* a1, unsigned int a2, int a3)

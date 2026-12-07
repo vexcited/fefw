@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09c60(__int64, int, unsigned __int64);
-__int64 GameRoutine_1a0a890(const char*, __int64, int);
+__int64 memchr_plt(__int64, int, unsigned __int64);
+__int64 strtol_plt(const char*, __int64, int);
 __int64 ProcHubSeqEnter_918ce0(__int64*, __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fdee00[14])();
 extern __int64 (*GameData_1fdee38[7])();
-float GameRoutine_1a0ac90(const char*, __int64);
+float strtof_plt(const char*, __int64);
 void as_d9bc80(__int64 a1, __int64* a2, __int64* a3);
 
 void as_d9bc80(__int64 a1, __int64* a2, __int64* a3)
@@ -75,9 +75,9 @@ void as_d9bc80(__int64 a1, __int64* a2, __int64* a3)
         else {
           v16 = (const char*)(v10 + 1);
         }
-        v17 = GameRoutine_1a09c60((__int64)v16, 46, v14);
+        v17 = memchr_plt((__int64)v16, 46, v14);
         if (v17 != 0 & v17 - (_QWORD)v16 != -1) {
-          v19 = GameRoutine_1a0ac90(v16, (__int64)&v35_.v35);
+          v19 = strtof_plt(v16, (__int64)&v35_.v35);
           if (*v35_.v35 == 0) {
             v26 = 3;
             *(float*)&v35_.v35 = v19;
@@ -92,7 +92,7 @@ void as_d9bc80(__int64 a1, __int64* a2, __int64* a3)
         else {
           v20 = (const char*)(v10 + 1);
         }
-        v21 = GameRoutine_1a0a890(v20, (__int64)&v35_.v35, 10);
+        v21 = strtol_plt(v20, (__int64)&v35_.v35, 10);
         if (*v35_.v35 != 0) {
           v22 = *v10;
           v23 = v22 >> 1;

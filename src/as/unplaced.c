@@ -16,10 +16,10 @@ __int64 CScriptBuilder_Build(__int64);
 __int64 CScriptBuilder_CScriptBuilder(_QWORD*);
 __int64 CScriptBuilder_GetModule(_QWORD);
 __int64 CScriptBuilder_StartNewModule(_QWORD*, __int64, __int64);
-__int64 GameRoutine_192f90(__int64);
+__int64 GameHr_192f90(__int64);
 __int64 GameRoutine_194210(_QWORD);
 __int64 GameRoutine_25ec90(_QWORD, _QWORD);
-__int64 GameRoutine_607dc0(__int64);
+__int64 GameHr_607dc0(__int64);
 __int64 Manager_62a740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 as_Variable_setVariable(_QWORD, _QWORD);
 __int64 as_string_c_str(_QWORD);
@@ -61,7 +61,7 @@ extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-__attribute__((swiftcall)) void GameRoutine_62a940(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void as_62a940(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD,
                                                    _DWORD, _QWORD);
@@ -69,7 +69,7 @@ __attribute__((swiftcall)) void Manager_629620(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void Manager_62b060(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                _QWORD);
-void GameRoutine_1a1460();
+void angelscript_add_on_scriptbuilder_1a1460();
 __int64 as_607560(__int64 a1);
 __int64 as_607d20(__int64 a1);
 _QWORD* as_c78080(float a1);
@@ -273,7 +273,7 @@ __int64 as_607560(__int64 a1)
                    f_.v79, *(_QWORD*)as_g_engine_ptr[0], a1 + 56) &
                0x80000000) != 0) {
           LABEL_67:
-            GameRoutine_607dc0((__int64)f_.v79),
+            GameHr_607dc0((__int64)f_.v79),
                 v67 = COERCE_AS(__typeof__(v67),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
             v70 = 0;
@@ -338,11 +338,11 @@ __int64 as_607560(__int64 a1)
              0x80000000) != 0) {
           goto LABEL_67;
         }
-        ((void (*)(_QWORD*, const char*))GameRoutine_1a1460)(f_.v79,
+        ((void (*)(_QWORD*, const char*))angelscript_add_on_scriptbuilder_1a1460)(f_.v79,
                                                              "AS_SCRIPT"),
             v67 =
                 COERCE_AS(__typeof__(v67), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        ((void (*)(_QWORD*, const char*))GameRoutine_1a1460)(f_.v79,
+        ((void (*)(_QWORD*, const char*))angelscript_add_on_scriptbuilder_1a1460)(f_.v79,
                                                              "_MSC_VER"),
             v67 =
                 COERCE_AS(__typeof__(v67), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -364,7 +364,7 @@ __int64 as_607560(__int64 a1)
         GameData_21a5450 = a1;
         if ((CScriptBuilder_Build((__int64)f_.v79) & 0x80000000) == 0) {
         LABEL_44:
-          GameRoutine_607dc0((__int64)f_.v79),
+          GameHr_607dc0((__int64)f_.v79),
               v67 = COERCE_AS(__typeof__(v67),
                               PSEUDO_REGISTER(__n128, "v0", "=w"));
           goto LABEL_45;
@@ -609,7 +609,7 @@ _QWORD* as_c78080(float a1)
     }
     v9 = *(_DWORD*)(v8 + 1176);
     if (v9 == 7) {
-      GameRoutine_192f90(*(_QWORD*)(v8 + 1152));
+      GameHr_192f90(*(_QWORD*)(v8 + 1152));
     }
     else {
       if (v9 != 4) {
@@ -725,7 +725,7 @@ LABEL_15:
             v33 = *(float*)(v29 + 1152);
             goto LABEL_56;
           }
-          GameRoutine_192f90(*(_QWORD*)(v29 + 1152));
+          GameHr_192f90(*(_QWORD*)(v29 + 1152));
         }
         v33 = 0x0.0p+0f;
         *(_QWORD*)(v29 + 1152) = 0;
@@ -1107,7 +1107,7 @@ as_c7a950(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
                                as_g_thread_info) +
                      4384);
     v74 = (*(__int64 (**)(__int64))(*(_QWORD*)v73 + 472LL))(v73);
-    GameRoutine_62a940((void*)(&v157_.v157), v66, v65 + 56, &v160, v67, v68,
+    as_62a940((void*)(&v157_.v157), v66, v65 + 56, &v160, v67, v68,
                        v69, v159, (unsigned int)v70, *(_DWORD*)(v74 + 2116), 2);
     v55 = v157_.v157;
     v56 = v157_.v158;
@@ -1588,7 +1588,7 @@ bool as_c81590()
     goto LABEL_14;
   }
   if (v7 == 7) {
-    GameRoutine_192f90(*(_QWORD*)(v6 + 1752));
+    GameHr_192f90(*(_QWORD*)(v6 + 1752));
   LABEL_14:
     v10 = 0x0.0p+0f;
     *(_QWORD*)(v6 + 1752) = 0;

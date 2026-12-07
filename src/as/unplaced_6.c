@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void Manager_6297a0(PSEUDO_X8, __int64 result,
 __attribute__((swiftcall)) void as_629480(PSEUDO_X8, __int64 result);
 __int64* VariableAssign_62da90(__int64*, __int64, unsigned __int64);
 __int64 GameHr_62ddc0(__int64, __int64);
-__int64 GameRoutine_2b0(__int64, __int64, __int64);
+__int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 Registration_629e60(__int64 result);
 __int64 as_string_c_str(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -69,7 +69,7 @@ int sprintf(__int64, const char*, ...);
 int sscanf(const char*, const char*, ...);
 int strcmp(const char*, const char*);
 unsigned __int64 strlen(const char*);
-void GameRoutine_606c30(__int64);
+void GameHr_606c30(__int64);
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -79,7 +79,7 @@ __int64 as_c788e0(__int64 a1, __int64* a2, __int64* a3, __int64* a4,
                   __int64* a5, __int64* a6, __int64* a7, __int64* a8,
                   __int64* a9, __int64* a10, __int64* a11);
 extern _UNKNOWN* GameData_1f50948;
-__int64 GameRoutine_c790c0();
+__int64 as_c790c0();
 
 __attribute__((swiftcall)) void as_628be0(PSEUDO_X8 x8_, __int64 a1, char* a2,
                                           char a3, char a4)
@@ -473,7 +473,7 @@ LABEL_50:
   *(_QWORD*)(v31 + 24) = v35;
   (*(void (**)(_QWORD*))(*v35 + 32LL))(v35);
   if ((*(__int64 (**)(_QWORD))(*(_QWORD*)*v34 + 48LL))(*v34) == 0) {
-    GameRoutine_606c30(v30 + 10720LL * v29);
+    GameHr_606c30(v30 + 10720LL * v29);
     (**(void (***)(__int64))v31)(v30 + 10720LL * v29);
     v48 = (v31 - *(_QWORD*)(a1 + 5000)) / 0x29E0uLL;
     nn_os_LockMutex(a1 + 5024);
@@ -697,7 +697,7 @@ __int64 as_c788e0(__int64 a1, __int64* a2, __int64* a3, __int64* a4,
       ConstructString_25ee20(&GameData_2204738);
       ConstructString_25ee20(&GameData_2204750);
       ConstructString_25ee20(&GameData_2204768);
-      GameRoutine_2b0((__int64)GameRoutine_c790c0, 0,
+      GameHr_2b0((__int64)as_c790c0, 0,
                       (__int64)&GameData_1f50948);
       __cxa_guard_release((__int64)&GameData_2204780);
       a2 = v88;

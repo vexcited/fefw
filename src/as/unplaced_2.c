@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_c77cb0(float);
+_QWORD* GameHr_c77cb0(float);
 _QWORD* as_c78080(float);
-__int64 GameRoutine_c7a680();
-__int64 GameRoutine_c81410();
+__int64 GameHr_c7a680();
+__int64 GameHr_c81410();
 __int64 as_assert();
 __int64 as_assertmsg(int, int, int, int, int, int, int, int, __int64, __int64,
                      __int64);
@@ -641,7 +641,7 @@ const char* as_c79250()
   GameData_22036d8 = (__int64)as_next_frame;
   GameData_22036f8 = 2;
   GameData_2203710 = (__int64)&GameData_1a9f09e;
-  GameData_2203718 = (__int64)GameRoutine_c77cb0;
+  GameData_2203718 = (__int64)GameHr_c77cb0;
   GameData_2203720 = 0;
   GameData_2203728 = 0;
   GameData_2203730 = 0;
@@ -876,7 +876,7 @@ const char* as_c79250()
   GameData_2204a90 = (__int64)"void clear_parent(as::ContextHandle handle)";
   GameData_2204a98 = (__int64)&GameData_2204a20;
   GameData_2204aa0 = (__int64)&GameData_1a9f09e;
-  GameData_2204aa8 = (__int64)GameRoutine_c7a680;
+  GameData_2204aa8 = (__int64)GameHr_c7a680;
   GameData_2204ac0 = 0;
   GameData_2204ab0 = 0;
   GameData_2204ab8 = 0;
@@ -1163,7 +1163,7 @@ const char* as_c79250()
   GameData_2205350 = (__int64)"int run_ctrl(int flg)";
   GameData_2205358 = (__int64)&GameData_22052e0;
   GameData_2205360 = (__int64)&GameData_1a9f09e;
-  GameData_2205368 = (__int64)GameRoutine_c81410;
+  GameData_2205368 = (__int64)GameHr_c81410;
   GameData_2205380 = 0;
   GameData_2205370 = 0;
   GameData_2205378 = 0;

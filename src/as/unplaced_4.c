@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_d9b060(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void Manager_d9b060(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
 __attribute__((swiftcall)) void Manager_d9b420(PSEUDO_X8, _QWORD*,
@@ -30,7 +30,7 @@ bool as_d9af70(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, unsigned int a5)
     __int64 v12;
   } v11_;
 
-  GameRoutine_d9b060((void*)(v11_.v11), a1, "void", 4, a2, a3, a4, a5);
+  Manager_d9b060((void*)(v11_.v11), a1, "void", 4, a2, a3, a4, a5);
   Manager_d9b420((void*)(v10), a1, (unsigned __int8*)v11_.v11);
   v7 = v10[0];
   v6 = v10[1];
@@ -71,7 +71,7 @@ __attribute__((swiftcall)) void as_d9b900(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
     char* v19;
   } v17_;
 
-  GameRoutine_d9b060((void*)(&v17_.v17), a1, a2, a3, a4, a5, a6, a7);
+  Manager_d9b060((void*)(&v17_.v17), a1, a2, a3, a4, a5, a6, a7);
   Manager_d9ba20((void*)(a9), a1, (unsigned __int8*)&v17_.v17, a6);
   if (a8 == &v17_.v17) {
     goto LABEL_13;

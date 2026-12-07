@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19449a0(_QWORD, _QWORD);
-__int64 GameRoutine_607560(__int64);
-__int64 GameRoutine_607f20(__int64 result);
+__int64 Executor_19449a0(_QWORD, _QWORD);
+__int64 as_607560(__int64);
+__int64 GameHr_607f20(__int64 result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_os_DestroyThread(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -30,7 +30,7 @@ __int64 BuildThread_Unknown2(__int64 a1)
   atomic_exchange((atomic_uchar* volatile)(a1 + 496), 1u);
   nn_os_WaitThread(a1 + 32);
   *(_BYTE*)(a1 + 480) = 0;
-  GameRoutine_19449a0(GameData_226b920, *(_QWORD*)(a1 + 8));
+  Executor_19449a0(GameData_226b920, *(_QWORD*)(a1 + 8));
   *(_QWORD*)(a1 + 8) = 0;
   result = nn_os_DestroyThread(a1 + 32);
   v3 = *(_QWORD*)(a1 + 24);
@@ -103,7 +103,7 @@ __int64 BuildThread_Unknown4(__int64 a1)
           if (*(_BYTE*)(v7 + 4785) == 1) {
             nn_os_LockMutex(v7 + 4824);
           }
-          GameRoutine_607f20(i);
+          GameHr_607f20(i);
           v7 = *(_QWORD*)(a1 + 488);
           if (*(_BYTE*)(v7 + 4785) == 1) {
             nn_os_UnlockMutex(v7 + 4824);
@@ -135,7 +135,7 @@ __int64 BuildThread_Unknown4(__int64 a1)
               if (*(_BYTE*)(v10 + 4785) == 1) {
                 nn_os_LockMutex(v10 + 4824);
               }
-              GameRoutine_607560(v9);
+              as_607560(v9);
               v11 = *(_QWORD*)(a1 + 488);
               if (*(_BYTE*)(v11 + 4785) == 1) {
                 nn_os_UnlockMutex(v11 + 4824);
