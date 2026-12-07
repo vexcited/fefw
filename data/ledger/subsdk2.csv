@@ -30,7 +30,6 @@ ea0,596,verified,src/movie/movie_audio_decoder.cpp,_ZN5movie12AudioDecoder18Regi
 1420,44,verified,src/movie/movie_audio_decoder.cpp,_ZN5movie12AudioDecoder17GetThreadCoreMaskEv
 1450,72,verified,src/movie/movie_audio_decoder.cpp,_ZN5movie12AudioDecoder17SetThreadPriorityEi
 14a0,44,verified,src/movie/movie_audio_decoder.cpp,_ZN5movie12AudioDecoder17GetThreadPriorityEv
-14d0,20,verified,src/movie/unnamed/p000_0.c,MovieHr_14d0
 14f0,28,verified,src/movie/unnamed/p000_0.c,MovieHr_14f0
 1510,24,verified,src/movie/unnamed/p000_0.c,MovieHr_1510
 1530,524,verified,src/nn/movie/detail/movie_heap.cpp,_ZN2nn5movie6detail14AllocateMemoryEmPNS1_13AllocatorInfoE
@@ -977,7 +976,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 7c120,88,verified,src/movie/unnamed/p000_0.c,MovieHr_7c120
 7c180,728,verified,src/movie/unnamed/p000_0.c,MovieHr_7c180
 7c480,976,disputed,src/opus/src/unplaced_9.c,opus_src_7c480
-7d020,2908,verified,src/movie/unnamed/p000_0.c,MovieHr_7d020
+7d020,3128,verified,src/movie/unnamed/p000_0.c,MovieHr_7d020
 7de20,176,verified,src/movie/unnamed/p000_0.c,MovieHr_7de20
 7dee0,716,verified,src/movie/unnamed/p000_0.c,MovieHr_7dee0
 7e1c0,76,verified,src/movie/unnamed/p000_0.c,MovieHr_7e1c0

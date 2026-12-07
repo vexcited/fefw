@@ -24,9 +24,9 @@ extern __int64 MovieData_d0010;
 void __attribute__((noreturn)) MovieRoutine_14f0(_QWORD);
 __int64 MovieRoutine_340(_QWORD, _QWORD, _QWORD);
 __int64 MovieRoutine_4eef0(__int64, _DWORD*);
-__int64 MovieRoutine_4f690(_QWORD);
+__int64 MovieRoutine_4f690(_QWORD, __int64);
 __int64 MovieRoutine_5abc0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 MovieRoutine_652a0(_QWORD, _QWORD);
+__int64 MovieRoutine_652a0(_QWORD, _QWORD, int, int);
 _QWORD* MovieRoutine_79fe0(_QWORD* result, __int64);
 __int64 MovieRoutine_7a0b0(int*, int);
 __int64 MovieRoutine_7a2e0(__int64 result, int);
@@ -35,8 +35,6 @@ _QWORD* MovieRoutine_7ac60(_QWORD* result);
 __int64 MovieRoutine_7ad00(__int64, __int64);
 __int64 MovieRoutine_7c120(__int64 result);
 __int64 MovieRoutine_7c180(_QWORD*, __int64, __int64);
-__int64 MovieRoutine_7c480(_QWORD, _QWORD);
-__int64 MovieRoutine_7de20(_QWORD, _QWORD, _QWORD);
 __int64 MovieRoutine_7dee0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MovieRoutine_7e1c0(__int64 result);
 __int64 MovieRoutine_7e220(__int64, __int64, __int64);
@@ -86,8 +84,6 @@ void MovieHr_270() { __udf(0x8003u); }
 __int64 MovieHr_2b0() { return 0xFFFFFFFFLL; }
 
 void MovieHr_340() { ; }
-
-void __attribute__((noreturn)) MovieHr_14d0() { MovieRoutine_14f0("vector"); }
 
 void __attribute__((noreturn)) MovieHr_14f0(const char* a1)
 {
@@ -927,8 +923,8 @@ __int64 MovieHr_4a340(__int64 a1, __int64 a2, int a3, __int64 a4, __int64 a5,
   v360_.v368 = a6;
   v360_.v367 = a5;
   v360_.v387 = a3;
-  v360_.v424 = (int*)((char*)&v360_.v360 -
-                      ((56LL * (int)a24 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+  v360_.v424 = (int*)((char*)__builtin_alloca((56LL * (int)a24 + 15) &
+                                              0xFFFFFFFFFFFFFFF0LL));
   result = memset_plt((__int64)v360_.v424, 0, 56LL * (int)a24);
   v31 = (int)a24;
   if (a19 >= 1) {
@@ -2135,14 +2131,14 @@ __int64 MovieHr_4f080(__int64 a1, _DWORD* a2, int a3, int a4, int a5)
       return 0;
     }
     else {
-      return MovieRoutine_4f690(a1);
+      return MovieRoutine_4f690(a1, *(int*)(a1 + 4576));
     }
   }
   v10 = MovieRoutine_4eef0(a1, a2);
   if (a5 == 0) {
     a5 = v10;
   }
-  v11 = MovieRoutine_4f690(a1);
+  v11 = MovieRoutine_4f690(a1, a5);
   v12 = a2[6];
   v13 = v11;
   if (v12 != *(_DWORD*)(a1 + 4612)) {
@@ -2386,7 +2382,7 @@ LABEL_57:
 }
 
 __int64 MovieHr_5d1c0(__int64 a1, __int64 a2, unsigned int a3, unsigned int* a4,
-                      unsigned int* a5, int* a6)
+                      unsigned int* a5, int* a6, int a7)
 {
   __int64 v6;
   unsigned int v10;
@@ -2972,7 +2968,7 @@ LABEL_12:
     v224 = v45;
     v132 = v20;
     v222 = v28;
-    v133 = MovieRoutine_652a0(result, v45);
+    v133 = MovieRoutine_652a0(result, v45, a2, a7);
     v134 = v232;
     v135 = v224;
     v20 = v132;

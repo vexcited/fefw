@@ -253,7 +253,7 @@ __int64 opus_silk_4cf80(__int64 a1, __int64 a2)
   v228_.v231[2] = v6;
   v228_.v231[3] = v7;
   v8 = 2LL * (v7 + (v2 >> 1));
-  v9 = (__int16*)((char*)&v228_.v228 - ((v8 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+  v9 = (__int16*)((char*)__builtin_alloca((v8 + 15) & 0xFFFFFFFFFFFFFFF0LL));
   memset_plt((__int64)v9, 0, v8);
   silk_ana_filt_bank_1(a2, (int*)(a1 + 36), v9, &v9[v7], v2);
   silk_ana_filt_bank_1((__int64)v9, (int*)(a1 + 44), v9, &v9[v6], v2 >> 1);
