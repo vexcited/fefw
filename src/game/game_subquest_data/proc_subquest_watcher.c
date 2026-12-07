@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1257620(__int64 result, char);
-__int64 GameRoutine_715440(_QWORD);
+__int64 GameSubquestData_1257620(__int64 result, char);
+__int64 GameHr_715440(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 extern __int64 GameData_212c6c8;
@@ -55,7 +55,7 @@ __int64 ProcSubquestWatcher_Unknown3(__int64 result)
     *(_QWORD*)(result + 152) = v4;
   }
   if (*GameData_212c770[0] != 0) {
-    result = GameRoutine_715440(result);
+    result = GameHr_715440(result);
     v5 = *(_DWORD*)(v1 + 164) != result;
   }
   else {
@@ -88,7 +88,7 @@ __int64 ProcSubquestWatcher_Unknown3(__int64 result)
         }
         v13 += 8;
         if (v14 == v13) {
-          result = GameRoutine_1257620((__int64)v10, 0);
+          result = GameSubquestData_1257620((__int64)v10, 0);
           break;
         }
       }
@@ -97,13 +97,13 @@ __int64 ProcSubquestWatcher_Unknown3(__int64 result)
   }
   if ((v3 & 1) != 0) {
     v15 = (__int64*)v7[15];
-    for (i = (__int64*)v7[16]; v15 != i; result = GameRoutine_1257620(v17, 0)) {
+    for (i = (__int64*)v7[16]; v15 != i; result = GameSubquestData_1257620(v17, 0)) {
       v17 = *v15++;
     }
   }
   if (v5) {
     v18 = (__int64*)v7[18];
-    for (j = (__int64*)v7[19]; v18 != j; result = GameRoutine_1257620(v20, 0)) {
+    for (j = (__int64*)v7[19]; v18 != j; result = GameSubquestData_1257620(v20, 0)) {
       v20 = *v18++;
     }
   }
