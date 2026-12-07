@@ -2831,7 +2831,7 @@ da7c0,100,verified,src/nn/fs/unplaced.c,nn_fs_da7c0
 da830,8,verified,src/nn/sdk_trivial.cpp,_Z13SdkStub_da830m
 da840,168,verified,src/nn/fs/unplaced.c,nn_fs_da840
 da8f0,168,verified,src/nn/fs/unplaced.c,nn_fs_da8f0
-da9a0,664,verified,src/nn/fs/unplaced.c,nn_fs_da9a0
+da9a0,676,verified,src/nn/fs/unplaced.c,nn_fs_da9a0
 dad00,492,verified,src/nn/fs/unplaced.c,nn_fs_dad00
 daf00,412,verified,src/nn/fs/unplaced.c,nn_fs_daf00
 db130,492,disputed,src/nn/fs/unplaced.c,nn_fs_db130
@@ -14374,7 +14374,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 427480,6184,verified,src/nn/fontll/itype/unplaced.c,Soften
 429280,3652,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
 42a3e0,3356,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
-42b3e0,2264,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap8
+42b3e0,2300,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap8
 42bde0,1000,verified,src/nn/fontll/itype/unplaced.c,pixelbold_embedded_graymap
 42c1e0,76,verified,src/nn/fontll/itype/fs_file.c,FS_open
 42c230,52,verified,src/nn/fontll/itype/fs_file.c,FS_close
@@ -15284,13 +15284,13 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 476330,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc20GetVideoNativeWindowEPPvPNS0_10MovieLayerE
 4763b0,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc14StartMovieFileEPNS0_10MovieLayerERKNS0_27OffscreenRecordingParameterE
 476460,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc22RequestFinishMovieFileEPNS0_10MovieLayerE
-4764b0,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc23CompleteFinishMovieFileEPNS_6capsrv21ApplicationAlbumEntryEPNS0_10MovieLayerERKNS_2sf8InBufferES9_NS_5album9ImageSizeE
+4764b0,184,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc23CompleteFinishMovieFileEPNS_6capsrv21ApplicationAlbumEntryEPNS0_10MovieLayerERKNS_2sf8InBufferES9_NS_5album9ImageSizeE
 476570,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc14AbortMovieFileEPNS0_10MovieLayerE
 4765c0,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc19CheckMovieFileErrorEPNS0_10MovieLayerE
 476610,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc22EncodeMovieAudioSampleEPmPNS0_10MovieLayerEPKvm
-4766b0,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc35InitializeFinishMovieFileReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
+4766b0,188,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc35InitializeFinishMovieFileReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
 476770,4,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc33FinalizeFinishMovieFileReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
-476780,40,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc36InitializeMovieAudioEncodeReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
+476780,188,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc36InitializeMovieAudioEncodeReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
 476840,4,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc34FinalizeMovieAudioEncodeReadyEventEPNS_2os15SystemEventTypeEPNS0_10MovieLayerE
 476850,28,verified,src/nn/sdk_trivial_wrappers.cpp,_Z14SdkStub_476850m
 476870,96,verified,src/nn/grc/grc_movie_api.cpp,_ZN2nn3grc24InitializeForMovieWriterEONS_2sf13SharedPointerINS_6grcsrv12IMovieWriterEEE
@@ -19966,7 +19966,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 587790,436,verified,src/nn/sf/cmif/client/cmif_client_extra_message.cpp,_ZN2nn2sf4hipc6client18Hipc2ProxyKindBaseILNS1_6detail11MessageTypeE6EE7ProcessILb0EJNS0_4cmif6client6detail6OutRawIjEENSA_6BufferILj6EEENSD_ILj5EEENSA_5InRawIjEENSA_14InRawReferenceINSA_7RawDataILm20ELm4EEEEEEEENS_6ResultEPKNS6_14ProxyKindStateEDpNT0_9ParameterEi
 587950,144,verified,src/nn/ngc/ngc_service.cpp,_GLOBAL__sub_I_ngc_service.cpp
 5879e0,76,verified,src/nn/ngc/ngc_service.cpp,_ZN2nn3ngc6detail18GetLanguageSettingEb
-587a30,788,verified,src/nn/ngc/ngc_service.cpp,_ZN2nn3ngc6detail12_GLOBAL__N_125ConvertLanguageCodeToMaskENS_8settings12LanguageCodeE
+587a30,932,verified,src/nn/ngc/ngc_service.cpp,_ZN2nn3ngc6detail12_GLOBAL__N_125ConvertLanguageCodeToMaskENS_8settings12LanguageCodeE
 587de0,176,verified,src/nn/ngc/ngc_service.cpp,_ZN2nn3ngc6detail12_GLOBAL__N_118IsSameLanguageCodeERKNS_8settings12LanguageCodeES6_
 587e90,388,verified,src/nn/nifm/detail/nifm_request_client.cpp,_ZN2nn4nifm6detail13RequestClientC2ENS0_17RequirementPresetENS_2os14EventClearModeE
 588050,96,verified,src/nn/nifm/detail/nifm_request_client.cpp,_ZN2nn4nifm6detail13RequestClientD2Ev
@@ -24335,7 +24335,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 61ec40,572,verified,src/nvidia/unplaced_3.c,nvidia_61ec40
 61ee80,1060,verified,src/nvidia/unplaced_3.c,nvidia_61ee80
 61f2b0,88,verified,src/nvidia/unplaced_3.c,nvidia_61f2b0
-61f3b0,2968,verified,src/nvidia/unplaced_3.c,nvidia_61f3b0
+61f3b0,3032,verified,src/nvidia/unplaced_3.c,nvidia_61f3b0
 620430,636,verified,src/nvidia/unplaced_3.c,nvidia_620430
 6207a0,204,verified,src/nvidia/unplaced_3.c,nvidia_6207a0
 620870,608,verified,src/nvidia/unplaced_3.c,nvidia_620870
@@ -32363,7 +32363,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b7010,20,verified,src/musl/src/math/finite.c,finite
 7b7030,20,verified,src/musl/src/math/finitef.c,finitef
 7b7050,292,verified,src/musl/src/math/floorl.c,floorl
-7b7180,688,verified,src/musl/src/math/fmal.c,fmal
+7b7180,1048,verified,src/musl/src/math/fmal.c,fmal
 7b75a0,280,verified,src/musl/src/math/fmal_impl.c,dd_mul
 7b76c0,104,verified,src/musl/src/math/fmal_impl.c,fmal_7b76c0
 7b7730,176,verified,src/musl/src/math/fmal_impl.c,add_adjusted
