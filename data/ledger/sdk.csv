@@ -4743,7 +4743,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 14b3e0,1432,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail11FormatFloatIwEEPT_S4_S4_jiid
 14bb00,148,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail10ParseWidthIDsEENS1_9FieldSpecEPPKT_Pji
 14bba0,148,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail14ParsePrecisionIDsEENS1_9FieldSpecEPPKT_i
-14bc40,72,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail11ParseLengthIDsEEiPPKT_
+14bc40,248,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail11ParseLengthIDsEEiPPKT_
 14bd40,656,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail15FormatCharacterIDsEEvPPT_S4_jii
 14c000,1144,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail12FormatStringIDscEEvPPT_S4_jiiPKT0_
 14c480,1100,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk6detail12FormatStringIDsDsEEvPPT_S4_jiiPKT0_
@@ -6409,9 +6409,9 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 190b10,4,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail5CloseEi
 190b20,572,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SysctlEPimPvPmS3_m
 190d70,204,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12SendMsgNoMemEiPKNS0_6MsgHdrENS0_7MsgFlagE
-190e40,1968,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail13SendMMsgNoMemEiPNS0_7MMsgHdrEmNS0_7MsgFlagE
+190e40,1972,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail13SendMMsgNoMemEiPNS0_7MMsgHdrEmNS0_7MsgFlagE
 191750,232,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12RecvMsgNoMemEiPNS0_6MsgHdrENS0_7MsgFlagE
-191840,1376,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail13RecvMMsgNoMemEiPNS0_7MMsgHdrEmNS0_7MsgFlagEPNS_8TimeSpanE
+191840,1844,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail13RecvMMsgNoMemEiPNS0_7MMsgHdrEmNS0_7MsgFlagEPNS_8TimeSpanE
 1921e0,408,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail15DuplicateSocketEim
 192390,1204,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail11NoSfEventFdEv
 192850,444,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail18NoSfEventFdTriggerEi
@@ -13162,7 +13162,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 39a7f0,24,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec20adtsRead_CrcStartRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
 39a810,20,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec18adtsRead_CrcEndRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
 39a830,72,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec17adtsRead_CrcCheckEPNS0_11STRUCT_ADTSE
-39a880,3400,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts_impl.c,nn_codec_adtsRead_DecodeHeader
+39a880,3524,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts_impl.c,nn_codec_adtsRead_DecodeHeader
 39b7e0,108,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec30adtsRead_GetRawDataBlockLengthEPNS0_11STRUCT_ADTSEi
 39b850,8,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec20CProgramConfig_ResetEPNS0_14CProgramConfigE
 39b860,48,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec19CProgramConfig_InitEPNS0_14CProgramConfigE
@@ -14345,7 +14345,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 41dee0,172,verified,src/nn/fontll/itype/fs_cff_args_impl.c,getFDindex
 41e040,224,verified,src/nn/fontll/itype/fs_cff_args_impl.c,resetCIDdicts
 41e120,248,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e120
-41e2c0,1036,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e2c0
+41e2c0,1124,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e2c0
 41e840,320,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e840
 41e9a0,684,verified,src/nn/fontll/itype/fs_cff_args_impl.c,loadGlyph
 41efe0,5800,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_41efe0
@@ -18626,7 +18626,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 537720,140,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6StreamD0Ev
 5377b0,176,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream5flushEPNS0_9SyncEventE
 537860,1216,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream8parsePESEPNS_10ABitReaderEPNS0_9SyncEventE
-537d40,1152,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream13onPayloadDataEjmmjPKhmiPNS0_9SyncEventE
+537d40,1416,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream13onPayloadDataEjmmjPKhmiPNS0_9SyncEventE
 538340,332,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream23getPesScramblingControlEPNS_10ABitReaderEPi
 538490,696,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,nandroid_ATSParser_Stream_addAudioPresentations
 538860,184,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream13getSourceTypeEv
@@ -18653,7 +18653,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 539eb0,72,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid2spINS_9ATSParser10PSISectionEE5clearEv
 539f00,468,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser20parseAdaptationFieldEPNS_10ABitReaderEjPj
 53a0e0,124,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser9updatePCREjmm
-53a160,764,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser9getSourceENS0_10SourceTypeE
+53a160,784,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser9getSourceENS0_10SourceTypeE
 53a4c0,96,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZNK8nandroid9ATSParser9hasSourceENS0_10SourceTypeE
 53a520,56,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser23PTSTimeDeltaEstablishedEv
 53a560,192,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser17getFirstPTSTimeUsEv
@@ -31178,7 +31178,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 767030,116,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay33GetGuestAudioStreamFreeFrameCountENS0_7GuestIdE
 7670b0,116,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay35GetGuestAudioStreamFilledFrameCountENS0_7GuestIdE
 767130,8,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay31OpenSessionWithMatchmakeSupportEPNS0_11SessionInfoERKNS0_15MatchmakeConfigE
-767140,1556,verified,src/nn/streamplay/streamplay_api_impl.c,nn_streamplay_OpenSessionWithMatchmakeSupport_767140
+767140,1612,verified,src/nn/streamplay/streamplay_api_impl.c,nn_streamplay_OpenSessionWithMatchmakeSupport_767140
 767820,32,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay52SetLayerNextHdrStandardContentLuminanceRangeMetadataENS0_7GuestIdEtt
 767840,32,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay52SetLayerNextHdrExtendedContentLuminanceRangeMetadataENS0_7GuestIdEtt
 767860,196,verified,src/nn/streamplay/streamplay_api.cpp,_ZN2nn10streamplay16GetGuestNicknameEPNS_7account8NicknameENS0_7GuestIdE
@@ -33531,7 +33531,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8071f0,8,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE13do_date_orderEv
 807200,64,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE11do_get_timeES4_S4_RNS_8ios_baseERjP2tm
 807240,136,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE11do_get_dateES4_S4_RNS_8ios_baseERjP2tm
-8072d0,152,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8072d0
+8072d0,320,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8072d0
 807414,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_807414
 807430,184,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEE17__get_weekdaynameERiRS4_S4_RjRKNS_5ctypeIcEE
 8074f0,152,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8074f0
@@ -33559,7 +33559,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8090c0,8,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE13do_date_orderEv
 8090d0,84,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE11do_get_timeES4_S4_RNS_8ios_baseERjP2tm
 809130,140,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE11do_get_dateES4_S4_RNS_8ios_baseERjP2tm
-8091c0,152,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8091c0
+8091c0,320,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8091c0
 809304,24,verified,src/llvm-libcxx/libcxx/src/locale_impl.c,locale_809304
 809320,184,verified,src/llvm-libcxx/libcxx/src/locale.cpp,_ZNKSt3__18time_getIwNS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEE17__get_weekdaynameERiRS4_S4_RjRKNS_5ctypeIwEE
 8093e0,152,verified,src/llvm-libcxx/libcxx/src/unplaced_4.c,llvm_libcxx_libcxx_src_8093e0
