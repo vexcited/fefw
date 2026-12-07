@@ -205,14 +205,7 @@ __int64 NgxRoutine_be820(void);
 __int64 NgxRoutine_bf010_alt1(void);
 void _Unwind_Resume_plt_alt1(__int64);
 void __cxa_free_exception_plt();
-void __attribute__((noreturn))
-unplaced_17_bbecc(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
-                  __int64 a6, __int64 a7, __int64 a8, __int64 a9, __int64 a10);
-void __attribute__((noreturn))
-unplaced_17_bc6dc(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
-                  __int64 a6, __int64 a7, __int64 a8, __int64 a9, __int64 a10);
 __int64 unplaced_17_be80c(__int64 a1);
-__int64 unplaced_17_beffc(__int64 a1);
 
 __int64 nvidia_1b0(unsigned __int64 a1)
 {
@@ -2820,21 +2813,6 @@ void __attribute__((noreturn)) nvidia_bbecc(__int64 a1, __int64 a2, __int64 a3,
   __udf(0);
 }
 
-void __attribute__((noreturn))
-
-unplaced_17_bbecc(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
-                  __int64 a6, __int64 a7, __int64 a8, __int64 a9, __int64 a10)
-{
-  _QWORD* v10;
-  __int64 v11;
-
-  NgxRoutine_db240(&a10);
-  *v10 = v11;
-  NgxRoutine_db240(v10 + 1);
-  _Unwind_Resume_plt_alt1(a1);
-  __udf(0);
-}
-
 __int64 nvidia_bc340(__int64 a1, unsigned int a2)
 {
   unsigned int v3;
@@ -2922,21 +2900,6 @@ void __attribute__((noreturn)) nvidia_bc6dc(__int64 a1, __int64 a2, __int64 a3,
   *v10 = v11;
   NgxRoutine_db240(v10 + 1);
   _Unwind_Resume_plt(a1);
-  __udf(0);
-}
-
-void __attribute__((noreturn))
-
-unplaced_17_bc6dc(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
-                  __int64 a6, __int64 a7, __int64 a8, __int64 a9, __int64 a10)
-{
-  _QWORD* v10;
-  __int64 v11;
-
-  NgxRoutine_db240(&a10);
-  *v10 = v11;
-  NgxRoutine_db240(v10 + 1);
-  _Unwind_Resume_plt_alt1(a1);
   __udf(0);
 }
 
@@ -3186,14 +3149,6 @@ __int64 nvidia_beffc(__int64 a1)
   std_exception_Destroy_exception_plt();
   v3 = _Unwind_Resume_plt(a1);
   return NgxRoutine_bf010(v3);
-}
-
-__int64 unplaced_17_beffc(__int64 a1)
-{
-
-  std_exception_Destroy_exception_plt();
-  _Unwind_Resume_plt_alt1(a1);
-  return NgxRoutine_bf010_alt1();
 }
 
 void __attribute__((noreturn)) nvidia_bf080(__int64 a1)
