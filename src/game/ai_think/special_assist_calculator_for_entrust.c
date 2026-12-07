@@ -5,7 +5,7 @@
 __int64 SpecialAssistCalculatorForEntrust_Destructor(__int64 a1, int a2,
                                                      int a3);
 __int64 AIThink_129d080(__int64 result, __int64, int, __int64, int, int);
-__int64 GameRoutine_747df0(__int64, int, int, unsigned __int8);
+__int64 GameHr_747df0(__int64, int, int, unsigned __int8);
 __int64 game_Unit_GetJob(__int64);
 __int64 game_Unit_GetParam(__int64, __int64, int);
 bool game_HasActiveSkill_843420(_DWORD*, __int64);
@@ -1145,7 +1145,7 @@ void game_ai_think_129bb80(__int64 a1, __int64 a2)
                   v98 =
                       *(unsigned __int8*)(*(_QWORD*)GameData_21306a0[0] + v112 +
                                           5440) != 255 &&
-                      (unsigned int)GameRoutine_747df0(
+                      (unsigned int)GameHr_747df0(
                           *(_QWORD*)GameData_21306a0[0] + 5376LL, v96, v91,
                           *(_BYTE*)(*(_QWORD*)GameData_21306a0[0] + 5381LL)) !=
                           255;
