@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1386f80(__int64);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_173e750(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_155e830(_QWORD, _QWORD);
+__int64 game_gameui_173e750(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18d0ec0(_QWORD);
-__int64 GameRoutine_18d1b90(_QWORD);
+__int64 MoviePlayer_18d1b90(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
@@ -51,7 +51,7 @@ __int64 TelopCutInMovie_Unknown32(__int64 result)
        v6 == 0 || (*(_BYTE*)(v3 - 7) & 1) != 0 ||
            (*(_BYTE*)(v3 - 6) & 1) != 0 ||
            (result = GameRoutine_18d0ec0(GameData_2265ea0 + 144)) != 0 &&
-               ((result = GameRoutine_18d1b90(*(_QWORD*)(result + 40))) & 1) !=
+               ((result = MoviePlayer_18d1b90(*(_QWORD*)(result + 40))) & 1) !=
                    0)) {
     v7 = *(unsigned __int8**)(v1 + 16);
     if (v7 != nullptr) {
@@ -72,7 +72,7 @@ __int64 TelopCutInMovie_Unknown33(__int64 a1)
   __int64 result;
   __int64 v3;
 
-  GameRoutine_155e830(a1 + 168, 0);
+  LayoutAccessor_155e830(a1 + 168, 0);
   result = ui_LayoutAccessor_FindPane(a1 + 168, "Movie");
   if (result != 0) {
     result =
@@ -84,7 +84,7 @@ __int64 TelopCutInMovie_Unknown33(__int64 a1)
       else {
         v3 = a1 + 825;
       }
-      return GameRoutine_173e750(a1, v3, result, 0, 0);
+      return game_gameui_173e750(a1, v3, result, 0, 0);
     }
   }
   return result;

@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_136afb0(_QWORD, _QWORD, const char*);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1760e40(__int64, unsigned int);
-__int64 GameRoutine_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136afb0(_QWORD, _QWORD, const char*);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_telop_1760e40(__int64, unsigned int);
+__int64 GameHr_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_67ed20(_QWORD);
-__int64 GameRoutine_974b60(_QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_67ed20(_QWORD);
+__int64 GameHr_974b60(_QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strcmp(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
@@ -24,14 +24,14 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 __int64 TelopScoutSuccessResult_Unknown57(__int64 a1);
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
-__int64 GameRoutine_887920(_QWORD, _QWORD);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1ab1fcb;
 __int64
 game_telop_TelopScoutSuccessResult_CreateBind_lambda1_Invoke(__int64 a1,
                                                              __int64* a2);
-__int64 GameRoutine_1374b10(_QWORD, _QWORD);
-__int64 GameRoutine_1378190(_QWORD, _QWORD);
+__int64 GameHr_1374b10(_QWORD, _QWORD);
+__int64 GameHr_1378190(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,9 +55,9 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_ProcInst_Register_alt1(__int64) __asm__("game_ProcInst_Register");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void GameRoutine_1374b10_alt1(__int64, int) __asm__("GameRoutine_1374b10");
+void GameRoutine_1374b10_alt1(__int64, int) __asm__("GameHr_1374b10");
 void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameRoutine_1378190");
+                              const char*) __asm__("GameHr_1378190");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void game_telop_TelopScoutSuccessResult_CreateBind_lambda0_Invoke(__int64 a1,
                                                                   __int64* a2);
@@ -100,7 +100,7 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
     __int64 v34;
   } v19_;
 
-  v2 = GameRoutine_1760e40(a1, 0xEu);
+  v2 = game_telop_1760e40(a1, 0xEu);
   v3 = msg_MessageManager_instance__ptr[0];
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3 &&
@@ -110,7 +110,7 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
   }
   else {
     v4 = *(_DWORD*)(a1 + 1176);
-    v5 = GameRoutine_67ed20(*(_QWORD*)(a1 + 1168));
+    v5 = GameHr_67ed20(*(_QWORD*)(a1 + 1168));
     if (v5 != 0) {
       v6 = v5;
     }
@@ -145,19 +145,19 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
   v19_.v34 = 8;
   v19_.v20 = -65529;
   v19_.v21 = -65528;
-  v9 = GameRoutine_a4dbe0(v8, v7, 0, v19_.v19);
+  v9 = task_a4dbe0(v8, v7, 0, v19_.v19);
   if (v9 != 0) {
     v10 = v9;
     v11 = ui_LayoutAccessor_FindTextBox(v2, "T_Txt");
     if (v11 != 0) {
-      GameRoutine_156c5d0(v11, v10, 0);
+      game_156c5d0(v11, v10, 0);
     }
   }
   v12 = ui_LayoutAccessor_FindPane(v2, "Face");
   if (v12 != 0) {
     v12 = __dynamic_cast(v12, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  GameRoutine_1840a20(v12, 0, *(_QWORD*)(a1 + 1168), 6, 1);
+  GameHr_1840a20(v12, 0, *(_QWORD*)(a1 + 1168), 6, 1);
   result = ui_LayoutAccessor_FindPane(v2, "Clan");
   if (result != 0) {
     result =
@@ -180,7 +180,7 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
     v17 = *(_QWORD**)(v16 + 336);
     if (v17 != nullptr) {
       while (v17[10] != 0) {
-        result = GameRoutine_974b60(v17[3]);
+        result = GameHr_974b60(v17[3]);
         if ((result & 1) == 0) {
           break;
         }
@@ -190,9 +190,9 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
         v18 = (_BYTE*)v17[6];
         if (v18 != nullptr && *v18 != 0) {
           result =
-              GameRoutine_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v18);
+              Manager_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v18);
           if ((result & 1) != 0) {
-            return GameRoutine_136a920(ui_Manager_instance_ + 1264, v14, 0, 5,
+            return Manager_136a920(ui_Manager_instance_ + 1264, v14, 0, 5,
                                        v17[6]);
           }
         }
@@ -449,8 +449,8 @@ game_telop_TelopScoutSuccessResult_CreateBind_lambda1_Invoke(__int64 a1,
   } v4_;
 
   v2 = *a2;
-  GameRoutine_887920(&v4_.v4, &GameData_1ab1fcb);
-  return GameRoutine_162aea0(v2, &v4_.v4);
+  GameHr_887920(&v4_.v4, &GameData_1ab1fcb);
+  return GameHr_162aea0(v2, &v4_.v4);
 }
 
 #pragma GCC visibility pop

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1378190(__int64, __int64);
-__int64 GameRoutine_1553220(_QWORD);
+__int64 GameHr_1378190(__int64, __int64);
+__int64 GameHr_1553220(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
@@ -37,11 +37,11 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 void GameHr_8679c0();
 void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameRoutine_1378190");
+                              const char*) __asm__("GameHr_1378190");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameRoutine_1553220");
+__int64 GameRoutine_1553220_alt1(__int64 result) __asm__("GameHr_1553220");
 __int64 LayoutAccessor_155ca60_alt1(__int64) __asm__("LayoutAccessor_155ca60");
 __int64 LayoutAccessor_155e140_alt1(__int64*) __asm__("LayoutAccessor_155e140");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(

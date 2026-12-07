@@ -4,12 +4,12 @@
 
 _QWORD* TelopParts_17cd840(__int64*, __int64*);
 _QWORD* TelopParts_17cdaa0(_QWORD* result, __int64*);
-__int64 GameRoutine_1374b10(__int64 result, int);
-__int64 GameRoutine_16ae340(__int64*, __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 GameHr_1374b10(__int64 result, int);
+__int64 GameHr_16ae340(__int64*, __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_6ed030(__int64);
-__int64 GameRoutine_90dc20(__int64, unsigned __int64*);
+__int64 GameHr_6ed030(__int64);
+__int64 GameHr_90dc20(__int64, unsigned __int64*);
 __int64 GameRoutine_930b90(__int64, __int64);
 __int64 ProcList_9bd480(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -43,7 +43,7 @@ extern __int64 GameData_2131678;
 extern __int64 GameData_2131d08[25];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void GameRoutine_1378190(__int64, const char*);
+void GameHr_1378190(__int64, const char*);
 void GameRoutine_6e3b50(__int64, _QWORD*);
 void Se_80e330(__int64, const char*);
 void TelopParts_17cbd60(__int64);
@@ -180,7 +180,7 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1200, 16, 0);
-  GameRoutine_1a0ba50(v5 + 144, 0, 0x420u);
+  memset_plt(v5 + 144, 0, 0x420u);
   v6 = GameData_212c608[0];
   *(_QWORD*)(v5 + 88) = 0;
   *(_QWORD*)(v5 + 96) = 0;
@@ -410,9 +410,9 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
     v18 = (char*)(v5 + 297);
   }
   strcpy(v18, "Common_TlpResult");
-  GameRoutine_1374b10(v5, 2);
+  GameHr_1374b10(v5, 2);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v5, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v5, "SE_SYS_Telop_Mini_Out");
   *(_BYTE*)(v5 + 337) = 1;
   Se_80e330(v5, "FF_Quest_Clear");
   Se_80e330(v5, "SE_SYS_Telop_Clear");
@@ -489,7 +489,7 @@ __int64 game_telop_176f020(__int64 a1, __int64* a2)
         v45_.v55 = 0x100000000LL;
         v45_.v56 = -1;
         if (v35 >= *(_QWORD*)(v5 + 1192)) {
-          v38 = GameRoutine_16ae340((__int64*)(v5 + 1176), (__int64)&v45_.v45);
+          v38 = GameHr_16ae340((__int64*)(v5 + 1176), (__int64)&v45_.v45);
         }
         else {
           v36 = v45_.v45;
@@ -596,7 +596,7 @@ __int64 game_telop_176fc00(__int64 a1, __int64 a2)
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1176, 16, 0);
-  GameRoutine_1a0ba50(v5 + 144, 0, 0x408u);
+  memset_plt(v5 + 144, 0, 0x408u);
   v6 = GameData_212c608[0];
   *(_QWORD*)(v5 + 88) = 0;
   *(_QWORD*)(v5 + 96) = 0;
@@ -823,9 +823,9 @@ __int64 game_telop_176fc00(__int64 a1, __int64 a2)
     v18 = (char*)(v5 + 297);
   }
   strcpy(v18, "Common_TlpResult");
-  GameRoutine_1374b10(v5, 2);
+  GameHr_1374b10(v5, 2);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v5, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v5, "SE_SYS_Telop_Mini_Out");
   return v5;
 }
 
@@ -889,9 +889,9 @@ __int64 game_telop_1770b60(__int64 a1, __int64 a2)
       v9 = (char*)(v2 + 297);
     }
     strcpy(v9, "Common_TlpResult");
-    GameRoutine_1374b10(v2, 2);
+    GameHr_1374b10(v2, 2);
     Se_80e330(v2, "SE_SYS_Telop_Mini_In");
-    GameRoutine_1378190(v2, "SE_SYS_Telop_Mini_Out");
+    GameHr_1378190(v2, "SE_SYS_Telop_Mini_Out");
     *(_QWORD*)(v2 + 1168) = a2;
   }
   return v2;
@@ -927,7 +927,7 @@ __int64 game_telop_1772480(__int64 a1, __int64 a2)
   }
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 48LL))(a2);
   v5 = game_GameModeData_instance_;
-  v6 = GameRoutine_90dc20(game_GameModeData_instance_ + 152,
+  v6 = GameHr_90dc20(game_GameModeData_instance_ + 152,
                           *(unsigned __int64**)(v4 + 112));
   if ((v6 & 0x80000000) != 0 || a1 == 0) {
     return 0;
@@ -937,7 +937,7 @@ __int64 game_telop_1772480(__int64 a1, __int64 a2)
   v9 = (__int64*)fw_memory_g_heap_manager_ptr;
   v10 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        1344, 16, 0);
-  GameRoutine_1a0ba50(v10 + 144, 0, 0x4B0u);
+  memset_plt(v10 + 144, 0, 0x4B0u);
   v11 = GameData_212c608[0];
   *(_QWORD*)(v10 + 88) = 0;
   *(_QWORD*)(v10 + 96) = 0;
@@ -1180,9 +1180,9 @@ __int64 game_telop_1772480(__int64 a1, __int64 a2)
     v25 = (char*)(v10 + 297);
   }
   strcpy(v25, "Common_TlpResult");
-  GameRoutine_1374b10(v10, 2);
+  GameHr_1374b10(v10, 2);
   Se_80e330(v10, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v10, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v10, "SE_SYS_Telop_Mini_Out");
   *(_QWORD*)(v10 + 1168) = a2;
   *(_QWORD*)(v10 + 1176) = v8 + 32 * v21;
   return v10;
@@ -1218,7 +1218,7 @@ __int64 game_telop_1773410(__int64 a1, __int64 a2)
   }
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 48LL))(a2);
   v5 = game_GameModeData_instance_;
-  v6 = GameRoutine_90dc20(game_GameModeData_instance_ + 152,
+  v6 = GameHr_90dc20(game_GameModeData_instance_ + 152,
                           *(unsigned __int64**)(v4 + 112));
   if ((v6 & 0x80000000) != 0 || a1 == 0) {
     return 0;
@@ -1228,7 +1228,7 @@ __int64 game_telop_1773410(__int64 a1, __int64 a2)
   v9 = (__int64*)fw_memory_g_heap_manager_ptr;
   v10 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        1344, 16, 0);
-  GameRoutine_1a0ba50(v10 + 144, 0, 0x4B0u);
+  memset_plt(v10 + 144, 0, 0x4B0u);
   v11 = GameData_212c608[0];
   *(_QWORD*)(v10 + 88) = 0;
   *(_QWORD*)(v10 + 96) = 0;
@@ -1471,9 +1471,9 @@ __int64 game_telop_1773410(__int64 a1, __int64 a2)
     v25 = (char*)(v10 + 297);
   }
   strcpy(v25, "Common_TlpResult");
-  GameRoutine_1374b10(v10, 2);
+  GameHr_1374b10(v10, 2);
   Se_80e330(v10, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v10, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v10, "SE_SYS_Telop_Mini_Out");
   *(_QWORD*)(v10 + 1168) = a2;
   *(_QWORD*)(v10 + 1176) = v8 + 32 * v21;
   return v10;
@@ -1503,7 +1503,7 @@ __int64 game_telop_1773940(__int64 a1, __int64 a2)
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1176, 16, 0);
-  GameRoutine_1a0ba50(v5 + 144, 0, 0x408u);
+  memset_plt(v5 + 144, 0, 0x408u);
   v6 = GameData_212c608[0];
   *(_QWORD*)(v5 + 88) = 0;
   *(_QWORD*)(v5 + 96) = 0;
@@ -1730,9 +1730,9 @@ __int64 game_telop_1773940(__int64 a1, __int64 a2)
     v18 = (char*)(v5 + 297);
   }
   strcpy(v18, "Common_TlpResult");
-  GameRoutine_1374b10(v5, 2);
+  GameHr_1374b10(v5, 2);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v5, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v5, "SE_SYS_Telop_Mini_Out");
   return v5;
 }
 
@@ -1760,7 +1760,7 @@ __int64 game_telop_1776e00(__int64 a1, __int64 a2)
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1176, 16, 0);
-  GameRoutine_1a0ba50(v5 + 144, 0, 0x408u);
+  memset_plt(v5 + 144, 0, 0x408u);
   v6 = GameData_212c608[0];
   *(_QWORD*)(v5 + 88) = 0;
   *(_QWORD*)(v5 + 96) = 0;
@@ -1987,9 +1987,9 @@ __int64 game_telop_1776e00(__int64 a1, __int64 a2)
     v18 = (char*)(v5 + 297);
   }
   strcpy(v18, "Common_TlpResult");
-  GameRoutine_1374b10(v5, 2);
+  GameHr_1374b10(v5, 2);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v5, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v5, "SE_SYS_Telop_Mini_Out");
   *(_QWORD*)(v5 + 1168) = a2;
   return v5;
 }
@@ -2018,7 +2018,7 @@ __int64 game_telop_1777bf0(__int64 a1, __int64 a2)
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1176, 16, 0);
-  GameRoutine_1a0ba50(v5 + 144, 0, 0x408u);
+  memset_plt(v5 + 144, 0, 0x408u);
   v6 = GameData_212c608[0];
   *(_QWORD*)(v5 + 88) = 0;
   *(_QWORD*)(v5 + 96) = 0;
@@ -2245,9 +2245,9 @@ __int64 game_telop_1777bf0(__int64 a1, __int64 a2)
     v18 = (char*)(v5 + 297);
   }
   strcpy(v18, "Common_TlpResult");
-  GameRoutine_1374b10(v5, 2);
+  GameHr_1374b10(v5, 2);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v5, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v5, "SE_SYS_Telop_Mini_Out");
   *(_QWORD*)(v5 + 1168) = a2;
   return v5;
 }
@@ -2303,7 +2303,7 @@ void game_telop_17cc6d0(__int64* a1, __int64 a2)
   LODWORD(v8_.v8[0]) = 5;
   GameRoutine_60a020((__int64)v20_.v20, v3);
   GameRoutine_60a020((__int64)v17, "MID_Sys_Result_Msg_SendTransport");
-  v5 = (const char*)GameRoutine_6ed030(a2);
+  v5 = (const char*)GameHr_6ed030(a2);
   GameRoutine_60a020((__int64)v18_.v18, v5);
   v6 = a1[206];
   if (v6 >= a1[207]) {

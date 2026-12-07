@@ -19,7 +19,7 @@ __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_174dbb0(__int64, int);
 __int64 GameHr_717fc0(unsigned __int64*, int);
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_932360(unsigned __int8*, __int64*);
+__int64 GameHr_932360(unsigned __int8*, __int64*);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 StatusClass_189dc40(__int64 result, _QWORD* a2, int a3, unsigned int a4,
                             char a5, float a6);
@@ -48,7 +48,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 bool game_97e570(unsigned __int8*, __int64*, const char*, const char*);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 const char* game_HashString32(const char* result);
 extern _QWORD game_g_shared_system_skills_ptr;
@@ -1979,7 +1979,7 @@ __int64 game_telop_17644e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
         v60_.v79 = 0;
         v60_.v64 = -65529;
         v60_.v65 = -65528;
-        v22 = GameRoutine_a4dbe0(v21, v18, 0, &v60_.v60);
+        v22 = task_a4dbe0(v21, v18, 0, &v60_.v60);
       }
       else {
         v22 = (char*)*v13;
@@ -2980,7 +2980,7 @@ __int64 game_telop_17685e0(__int64 a1, __int64 a2, unsigned __int8* a3)
   }
   *(_QWORD*)(v7 + 1208) =
       *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                 8LL * (*(_DWORD*)GameRoutine_932360(a3, v40) & 0xFFF));
+                 8LL * (*(_DWORD*)GameHr_932360(a3, v40) & 0xFFF));
   if (a2 == 0) {
     goto LABEL_31;
   }
@@ -5317,7 +5317,7 @@ __int64 game_telop_176d060(__int64 a1, _BYTE* a2, const char* a3,
   v29_.v47 = 8;
   v29_.v33 = -65529;
   v29_.v34 = -65528;
-  v27 = GameRoutine_a4dbe0(v26, a3, 0, &v29_.v29);
+  v27 = task_a4dbe0(v26, a3, 0, &v29_.v29);
   GameRoutine_60a020(v9 + 1176, v27);
   Se_80e330(v9, "SE_SYS_Telop_NoticeNewAction");
   return v9;

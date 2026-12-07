@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1762890(__int64, unsigned int);
-__int64 GameRoutine_1763ac0(__int64, signed int, unsigned int);
+__int64 game_telop_1762890(__int64, unsigned int);
+__int64 TelopResult_1763ac0(__int64, signed int, unsigned int);
 extern __int64 GameData_21f8118;
 extern __int64 GameData_21f8120;
 extern __int64 game_GameModeData_instance_;
@@ -38,7 +38,7 @@ __int64 TelopReconstructionResult_Unknown57(__int64 result)
   v1 = *(_QWORD*)(result + 1168);
   v2 = result;
   if (*(_WORD*)(v1 + 64) != 0) {
-    result = GameRoutine_1762890(result, *(unsigned __int16*)(v1 + 64));
+    result = game_telop_1762890(result, *(unsigned __int16*)(v1 + 64));
     v1 = *(_QWORD*)(v2 + 1168);
   }
   v3 = *(unsigned __int16*)(v1 + 66);
@@ -105,7 +105,7 @@ __int64 TelopReconstructionResult_Unknown57(__int64 result)
     else {
       v9 = 0;
     }
-    return GameRoutine_1763ac0(v2, v9, v3);
+    return TelopResult_1763ac0(v2, v9, v3);
   }
   return result;
 }

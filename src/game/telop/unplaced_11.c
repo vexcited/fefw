@@ -5,11 +5,11 @@
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
-__int64 GameRoutine_1745960(__int64*, __int64);
-__int64 GameRoutine_1840740(__int64, unsigned int, __int64, unsigned __int8,
+__int64 GameHr_1745960(__int64*, __int64);
+__int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8,
                             char);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_9a58b0(_QWORD*);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 GameHr_9a58b0(_QWORD*);
 __int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
                           unsigned int);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -21,7 +21,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_67ed20(_QWORD*);
+char* GameHr_67ed20(_QWORD*);
 char* game_util_Format(const char*, ...);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -35,10 +35,10 @@ extern __int64 GameData_21d9988;
 extern __int64 GameData_21d9990;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char** GameData_212e998;
-int GameRoutine_1a09bf0(__int64, const char*, ...);
-int GameRoutine_1a09d30(const char*, const char*);
+int sprintf_plt(__int64, const char*, ...);
+int strcmp_plt(const char*, const char*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void TelopBattleExp_1743280(__int64);
 void __attribute__((noreturn)) GameRoutine_1745d60();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -435,7 +435,7 @@ LABEL_19:
       }
       goto LABEL_46;
     }
-    v38 = GameRoutine_1745960((__int64*)(v2 + 1328), (__int64)&f_.v154);
+    v38 = GameHr_1745960((__int64*)(v2 + 1328), (__int64)&f_.v154);
   LABEL_50:
     *(_QWORD*)(v2 + 1336) = v38;
     v45 = *(_BYTE**)(v2 + 1368);
@@ -472,7 +472,7 @@ LABEL_19:
       v58 = (unsigned __int64)&v45[-v49];
       v50[v56] = v47;
       v48 = (__int64)&v50[v56 + 1];
-      GameRoutine_1a0b950(v56, v49, v58);
+      memcpy_plt(v56, v49, v58);
       v54[170] = v56;
       v2 = (__int64)v54;
       v54[171] = v48;
@@ -882,7 +882,7 @@ LABEL_19:
     }
   }
   else {
-    v127 = GameRoutine_67ed20(*(_QWORD**)(v63 + 392));
+    v127 = GameHr_67ed20(*(_QWORD**)(v63 + 392));
     if (v127 == nullptr) {
       goto LABEL_216;
     }
@@ -890,25 +890,25 @@ LABEL_19:
   v128 =
       ui_LayoutAccessor_FindTextBox((__int64*)(v2 + 168), (__int64)"T_Lv_Name");
   if (v128 != 0) {
-    GameRoutine_156c5d0(v128, (__int64)v127, 0);
+    game_156c5d0(v128, (__int64)v127, 0);
   }
 LABEL_216:
   v129 = ui_LayoutAccessor_FindPane((__int64*)(v2 + 168), (__int64)"IconFace");
   if (v129 != 0) {
     v129 = __dynamic_cast(v129, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  v130 = GameRoutine_1840740(v129, 0, *(_QWORD*)(v2 + 824), 6u, 1);
+  v130 = GameHr_1840740(v129, 0, *(_QWORD*)(v2 + 824), 6u, 1);
   ui_LayoutAccessor_SetPaneVisible(v2 + 168, (__int64)"IconFace", v130 & 1);
-  GameRoutine_1a09bf0((__int64)&f_.v154, "L_MasteryLv%02d", 0);
+  sprintf_plt((__int64)&f_.v154, "L_MasteryLv%02d", 0);
   v131 = LayoutAccessor_155fbe0((__int64*)(v2 + 168), (const char*)&f_.v154);
   LayoutAccessor_155e830((__int64)v131, 0);
-  GameRoutine_1a09bf0((__int64)&f_.v154, "L_MasteryLv%02d", 1);
+  sprintf_plt((__int64)&f_.v154, "L_MasteryLv%02d", 1);
   v132 = LayoutAccessor_155fbe0((__int64*)(v2 + 168), (const char*)&f_.v154);
   LayoutAccessor_155e830((__int64)v132, 0);
-  GameRoutine_1a09bf0((__int64)&f_.v154, "L_MasteryLv%02d", 2);
+  sprintf_plt((__int64)&f_.v154, "L_MasteryLv%02d", 2);
   v133 = LayoutAccessor_155fbe0((__int64*)(v2 + 168), (const char*)&f_.v154);
   LayoutAccessor_155e830((__int64)v133, 0);
-  GameRoutine_1a09bf0((__int64)&f_.v154, "L_MasteryLv%02d", 3);
+  sprintf_plt((__int64)&f_.v154, "L_MasteryLv%02d", 3);
   v134 = LayoutAccessor_155fbe0((__int64*)(v2 + 168), (const char*)&f_.v154);
   LayoutAccessor_155e830((__int64)v134, 0);
   ui_LayoutAccessor_SetPaneVisible(v2 + 168, (__int64)"N_Animal_IO",
@@ -923,7 +923,7 @@ LABEL_216:
     while (1) {
       v142 = (v138 + v140) >> 1;
       v143 = (const char**)(v137 + 336LL * v142);
-      v144 = GameRoutine_1a09d30(*v143, "UI_Deco_StatusUP");
+      v144 = strcmp_plt(*v143, "UI_Deco_StatusUP");
       if (v144 == 0) {
         break;
       }
@@ -943,7 +943,7 @@ LABEL_216:
   else {
     v143 = (const char**)GameData_212e998;
   }
-  v145 = GameRoutine_9a58b0(v143);
+  v145 = GameHr_9a58b0(v143);
   nn_vfx_bc6f60(v135, v145);
   TelopBattleExp_1743280(v2);
 }

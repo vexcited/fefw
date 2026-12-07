@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_1760e40(_QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 game_telop_1760e40(_QWORD, _QWORD);
 __int64 game_telop_TelopResult_Destroy_TelopResult(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_telop_TelopSkillLearn_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
-void GameRoutine_17644e0(_QWORD*, __int64, __int64, __int64);
+void game_telop_17644e0(_QWORD*, __int64, __int64, __int64);
 void TelopReinforceSkill_Unknown57(__int64 a1);
 __int64 TelopReinforceSkill_DeletingDestructor(_QWORD* a1);
 
@@ -20,12 +20,12 @@ void TelopReinforceSkill_Unknown57(__int64 a1)
   __int16 v4;
   _QWORD v5[6];
 
-  v2 = (_QWORD*)GameRoutine_1760e40(a1, 19);
-  GameRoutine_1562cf0(v2, "ArrowOff");
+  v2 = (_QWORD*)game_telop_1760e40(a1, 19);
+  LayoutAccessor_1562cf0(v2, "ArrowOff");
   v3 = *(_QWORD*)(a1 + 1168);
   v4 = *(_DWORD*)(a1 + 1232);
   v5[4] = 0;
-  GameRoutine_17644e0(
+  game_telop_17644e0(
       v2, v3,
       *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (v4 & 0xFFF)),
       (__int64)v5);

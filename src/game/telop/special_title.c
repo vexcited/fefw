@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
-__int64 GameRoutine_14a1520(_QWORD, _QWORD);
+__int64 GameHr_14a1390(_QWORD, _QWORD);
+__int64 GameHr_14a1520(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 TelopReliance_1386f80(_QWORD);
 __int64 TelopSequence_1375be0(_QWORD*);
@@ -29,8 +29,8 @@ __int64 SpecialTitle_Destructor_1796470_alt1(__int64 a1) __asm__(
     "SpecialTitle_Destructor_1796470");
 __int64 SpecialTitle_DeletingDestructor_1796550_alt1(__int64 a1) __asm__(
     "SpecialTitle_DeletingDestructor_1796550");
-__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameRoutine_14a1390");
-__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameRoutine_14a1520");
+__int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameHr_14a1390");
+__int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameHr_14a1520");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64* Manager_bc6460(_QWORD*, __int64, char);

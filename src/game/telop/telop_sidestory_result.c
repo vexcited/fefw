@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1762890(__int64, unsigned int);
-__int64 GameRoutine_1762a50(__int64 result, __int64*);
-__int64 GameRoutine_1762ef0(__int64, __int64);
-__int64 GameRoutine_1763ac0(__int64, signed int, unsigned int);
+__int64 game_telop_1762890(__int64, unsigned int);
+__int64 GameHr_1762a50(__int64 result, __int64*);
+__int64 game_telop_1762ef0(__int64, __int64);
+__int64 TelopResult_1763ac0(__int64, signed int, unsigned int);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_930b90(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -112,7 +112,7 @@ __int64 TelopSidestoryResult_Unknown57(__int64 result)
       *(_WORD*)(v9 + 56) = *(_WORD*)(v11 + 104);
     } while (v2 + v7 != v1);
     v42[1] = v6 + v7;
-    GameRoutine_1762a50(v3, v42);
+    GameHr_1762a50(v3, v42);
     do {
       v14 = v6 + v7;
       v15 = *(_BYTE*)(v6 + v7 - 48);
@@ -159,12 +159,12 @@ __int64 TelopSidestoryResult_Unknown57(__int64 result)
   }
   v21 = **(_QWORD**)(v3 + 1168);
   if (*(_WORD*)(v21 + 336) != 0) {
-    result = GameRoutine_1762890(v3, *(unsigned __int16*)(v21 + 336));
+    result = game_telop_1762890(v3, *(unsigned __int16*)(v21 + 336));
     v21 = **(_QWORD**)(v3 + 1168);
   }
   v22 = *(_QWORD*)(v21 + 368);
   if (v22 != 0) {
-    result = GameRoutine_1762ef0(v3, v22);
+    result = game_telop_1762ef0(v3, v22);
     v21 = **(_QWORD**)(v3 + 1168);
   }
   v23 = *(unsigned __int8*)(v21 + 338);
@@ -231,7 +231,7 @@ __int64 TelopSidestoryResult_Unknown57(__int64 result)
     else {
       v29 = 0;
     }
-    return GameRoutine_1763ac0(v3, v29, v23);
+    return TelopResult_1763ac0(v3, v29, v23);
   }
   return result;
 }

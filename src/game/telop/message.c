@@ -5,15 +5,15 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1138e00(_QWORD, _QWORD);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1374b10(_QWORD, _QWORD);
-__int64 GameRoutine_1378190(_QWORD, _QWORD);
+__int64 GameHr_1138e00(_QWORD, _QWORD);
+__int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1374b10(_QWORD, _QWORD);
+__int64 GameHr_1378190(_QWORD, _QWORD);
 __int64 GameRoutine_16fa6a0(_QWORD, _QWORD);
 __int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6ed030(_QWORD);
-__int64 GameRoutine_931120(_QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_6ed030(_QWORD);
+__int64 Unit_931120(_QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 HistoryLogInfo_6fb810(_QWORD);
 __int64 Manager_66cc20(__int64*, _QWORD*);
 __int64 Se_80e330(_QWORD, _QWORD);
@@ -336,11 +336,11 @@ __int64 game_telop_Message_SetCommon(__int64 a1, unsigned __int8* a2)
     v19 = (char*)(v5 + 297);
   }
   strcpy(v19, "Common_TlpMessage");
-  GameRoutine_1374b10(v5, 2);
+  GameHr_1374b10(v5, 2);
   *(_BYTE*)(v5 + 338) = 1;
   TelopSequence_1374cc0(v5, 0);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
-  GameRoutine_1378190(v5, "SE_SYS_Telop_Mini_Out");
+  GameHr_1378190(v5, "SE_SYS_Telop_Mini_Out");
   *(_DWORD*)(v5 + 824) = *((_DWORD*)a2 + 12);
   if (v18 == a2) {
   LABEL_28:
@@ -376,12 +376,12 @@ __int64 game_telop_Message_SetCommon(__int64 a1, unsigned __int8* a2)
       goto LABEL_36;
     }
   LABEL_29:
-    v27 = GameRoutine_6ed030(v22);
+    v27 = GameHr_6ed030(v22);
     v28 = *(__int64**)(v5 + 864);
     v29 = *(_QWORD*)(v5 + 872);
     v76_.v76[0] = v27;
     if ((unsigned __int64)v28 >= v29) {
-      v34 = GameRoutine_1138e00(v5 + 856, v76_.v76);
+      v34 = GameHr_1138e00(v5 + 856, v76_.v76);
     LABEL_48:
       v42 = GameData_20a28c0;
     LABEL_63:
@@ -438,7 +438,7 @@ LABEL_36:
     v37 = *(_QWORD*)(v5 + 872);
     v76_.v76[0] = v35;
     if ((unsigned __int64)v36 >= v37) {
-      v34 = GameRoutine_1138e00(v5 + 856, v76_.v76);
+      v34 = GameHr_1138e00(v5 + 856, v76_.v76);
     LABEL_62:
       v42 = GameData_20a2940;
       goto LABEL_63;
@@ -487,12 +487,12 @@ LABEL_36:
                                       120LL) +
                            (v63 << 6));
     v43 = *(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) + 8LL * *v64);
-    v65 = GameRoutine_931120(v64);
+    v65 = Unit_931120(v64);
     v66 = *(__int64**)(v5 + 864);
     v67 = *(_QWORD*)(v5 + 872);
     v76_.v76[0] = v65;
     if ((unsigned __int64)v66 >= v67) {
-      v74 = GameRoutine_1138e00(v5 + 856, v76_.v76);
+      v74 = GameHr_1138e00(v5 + 856, v76_.v76);
     LABEL_100:
       *(_QWORD*)(v5 + 864) = v74;
       v73 = GameData_20a2a40;
@@ -549,7 +549,7 @@ LABEL_36:
   v76_.v76[3] = 0xFFFF0006FFFF0005LL;
   v76_.v90 = 8;
   v76_.v77 = (_QWORD*)0xFFFF0008FFFF0007LL;
-  v46 = GameRoutine_a4dbe0(v45, v44, 0, v76_.v76);
+  v46 = task_a4dbe0(v45, v44, 0, v76_.v76);
   v47 = *(__int64**)(v5 + 864);
   v48 = *(_QWORD*)(v5 + 872);
   v76_.v76[0] = v46;
@@ -585,7 +585,7 @@ LABEL_36:
     v71 = (__int64)(v47 + 3);
     goto LABEL_92;
   }
-  v71 = GameRoutine_1138e00(v5 + 856, v76_.v76);
+  v71 = GameHr_1138e00(v5 + 856, v76_.v76);
 LABEL_92:
   *(_QWORD*)(v5 + 864) = v71;
   v73 = GameData_20a29c0;
@@ -1122,7 +1122,7 @@ __int64 game_telop_Message_SetCommon_lambda0_Invoke(__int64 a1, __int64* a2)
   else {
     v12 = 0;
   }
-  return GameRoutine_136a920(ui_Manager_instance_ + 1264, v3, 0, 2, v12);
+  return Manager_136a920(ui_Manager_instance_ + 1264, v3, 0, 2, v12);
 }
 
 __int64 game_telop_Message_SetCommon_lambda2_Invoke(__int64 a1, __int64* a2)
@@ -1143,7 +1143,7 @@ __int64 game_telop_Message_SetCommon_lambda2_Invoke(__int64 a1, __int64* a2)
     v6 =
         (char*)*(&GameData_20a2ab0 + (unsigned __int8)(*(_BYTE*)(v2 + 32) - 1));
   }
-  return GameRoutine_136a920(ui_Manager_instance_ + 1264, v3, 0, 2, v6);
+  return Manager_136a920(ui_Manager_instance_ + 1264, v3, 0, 2, v6);
 }
 
 __int64 game_telop_Message_SetCommon_lambda3_Invoke(__int64 a1, __int64* a2)
@@ -1164,7 +1164,7 @@ __int64 game_telop_Message_SetCommon_lambda3_Invoke(__int64 a1, __int64* a2)
     v6 =
         (char*)*(&GameData_20a2ab0 + (unsigned __int8)(*(_BYTE*)(v2 + 32) - 1));
   }
-  return GameRoutine_136a920(ui_Manager_instance_ + 1264, v3, 0, 2, v6);
+  return Manager_136a920(ui_Manager_instance_ + 1264, v3, 0, 2, v6);
 }
 
 #pragma GCC visibility pop

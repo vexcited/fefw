@@ -10,19 +10,19 @@ __int64 TelopNoticeNewAction_DeletingDestructor(__int64 a1);
 __attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
                                                    const char**);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64 EmbeddedImage_1889fc0(__int64, _BYTE*);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 game_17356e0(__int64*, const char*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_190a0c0(float*, __int64, float*, _QWORD*, __int64);
+void game_156c5d0(__int64, __int64, char);
+void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void TextBoxEx_188ab20(__int64, const char*);
 __int64 TelopNoticeNewAction_Unknown57(__int64 a1);
 
@@ -102,12 +102,12 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
     else {
       v4 = a1 + 1177;
     }
-    v5 = GameRoutine_1760e40(a1, 0);
+    v5 = game_telop_1760e40(a1, 0);
     v6 = v5;
     if (v4 != 0) {
       v7 = ui_LayoutAccessor_FindTextBox(v5, "L_Txt/T_Txt");
       if (v7 != 0) {
-        GameRoutine_156c5d0(v7, v4, 0);
+        game_156c5d0(v7, v4, 0);
       }
     }
     v8 = ui_LayoutAccessor_FindTextBox(v6, "L_Txt/T_Txt");
@@ -115,7 +115,7 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
       v9 = v8;
       v10 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v6, "L_Txt/T_Txt");
       if (v10 != nullptr) {
-        GameRoutine_190a0c0((float*)&v38_.v38, (__int64)v37, v58, v10, v10[27]);
+        ui_text_190a0c0((float*)&v38_.v38, (__int64)v37, v58, v10, v10[27]);
         v11 = v37[0];
       }
       else {
@@ -127,7 +127,7 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
     }
     return game_17356e0(v6, "L_Txt");
   }
-  v12 = GameRoutine_1760e40(a1, 0);
+  v12 = game_telop_1760e40(a1, 0);
   v37[0] = "L_Txt";
   v37[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
   GameRoutine_9b8fe0((void*)(&v38_.v38), v12, v37);
@@ -173,7 +173,7 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
           v38_.v57 = 0;
           v38_.v42 = -65529;
           v38_.v43 = -65528;
-          v21 = GameRoutine_a4dbe0(v25, v26, 0, &v38_.v38);
+          v21 = task_a4dbe0(v25, v26, 0, &v38_.v38);
         }
         else {
           v21 = *v19;
@@ -224,7 +224,7 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
         v32 = v31;
         v33 = (_QWORD*)ui_LayoutAccessor_FindTextBox(v12, "L_Txt/T_Txt");
         if (v33 != nullptr) {
-          GameRoutine_190a0c0((float*)&v38_.v38, (__int64)v37, v58, v33,
+          ui_text_190a0c0((float*)&v38_.v38, (__int64)v37, v58, v33,
                               v33[27]);
           v34 = v37[0];
         }

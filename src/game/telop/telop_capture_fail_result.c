@@ -22,7 +22,7 @@ void TelopCaptureFailResult_DeletingDestructor(_QWORD* a1);
 __attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
                                                    const char**);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64 EmbeddedImage_1889bf0(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -50,7 +50,7 @@ __int64 TelopCaptureFailResult_Unknown57(__int64 a1)
     __int64 v13;
   } v12_;
 
-  v2 = GameRoutine_1760e40(a1, 0);
+  v2 = game_telop_1760e40(a1, 0);
   v11[0] = "L_Txt";
   v11[1] = ((_BYTE*)0x4LL + 1);
   GameRoutine_9b8fe0((void*)(&v12_.v12), v2, v11);

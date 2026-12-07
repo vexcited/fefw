@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_174e4e0(__int64, int);
+__int64 GaugeUtil_174e4e0(__int64, int);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 extern __int64 game_g_game_setting;
 extern __int64* game_g_frame_clock_ptr[3];
@@ -26,7 +26,7 @@ extern __int64* GameData_212c890[3];
 extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64 game_RelianceCheck_unknown_;
 extern char GameData_1a9f09e;
-void GameRoutine_174e040(__int64, __int64*, __int64, __int64, unsigned int);
+void GaugeUtil_174e040(__int64, __int64*, __int64, __int64, unsigned int);
 __int64 TelopPerchPerfect_Unknown33_alt1(_QWORD* a1) __asm__(
     "TelopPerchPerfect_Unknown33");
 _QWORD* GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
@@ -42,7 +42,7 @@ unsigned __int128 Manager_bc6460_alt1_pair(_QWORD*, __int64,
 __int64
 ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
 __int64 GameRoutine_174e040_alt1(__int64 result, __int64*, __int64, __int64,
-                                 unsigned int) __asm__("GameRoutine_174e040");
+                                 unsigned int) __asm__("GaugeUtil_174e040");
 __int64 game_14a3920(__int64 result);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 game_telop_1764a60(__int64*, __int64);
@@ -600,7 +600,7 @@ __int64 TelopPerchPerfect_Unknown43(__int64 a1)
     v4 = 0;
   }
   else {
-    v4 = GameRoutine_174e4e0(a1 + 832, 1) ^ 1;
+    v4 = GaugeUtil_174e4e0(a1 + 832, 1) ^ 1;
   }
   return v4 & 1;
 }

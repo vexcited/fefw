@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a0a690(const char*, int);
-__int64 GameRoutine_1a0b940(__int64, __int64, unsigned __int64);
+__int64 strchr_plt(const char*, int);
+__int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 ProcList_9bd480(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -14,7 +14,7 @@ extern __int64 (*GameData_20c2720[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_telop_177ba70(__int64 a1, unsigned __int64 a2, char a3);
@@ -70,12 +70,12 @@ __int64 game_telop_177ba70(__int64 a1, unsigned __int64 a2, char a3)
     v5 = *(const char**)(a2 + 8);
     v6 = a1;
     if (v5 != nullptr) {
-      v7 = GameRoutine_1a0a690(*(const char**)(a2 + 8), 95);
+      v7 = strchr_plt(*(const char**)(a2 + 8), 95);
       if (v7 != 0) {
         v5 = (const char*)(v7 + 1);
       }
     }
-    v8 = GameRoutine_1a09c70(v5);
+    v8 = strlen_plt(v5);
     if (v8 >= 0xFFFFFFFFFFFFFFF7LL) {
       goto LABEL_72;
     }
@@ -152,7 +152,7 @@ __int64 game_telop_177ba70(__int64 a1, unsigned __int64 a2, char a3)
             v23 = (char*)(v19 + 13);
           }
           if (v16 != 0) {
-            GameRoutine_1a0b940((__int64)v23, (__int64)v15, v16);
+            memmove_plt((__int64)v23, (__int64)v15, v16);
           }
           v23[v16] = 0;
           if ((f_.v37 & 1) != 0) {
@@ -206,7 +206,7 @@ __int64 game_telop_177ba70(__int64 a1, unsigned __int64 a2, char a3)
         String_60a1d0();
       }
     }
-    GameRoutine_1a0b940((__int64)v10, (__int64)v5, v9);
+    memmove_plt((__int64)v10, (__int64)v5, v9);
     goto LABEL_17;
   }
   v11 = 0;

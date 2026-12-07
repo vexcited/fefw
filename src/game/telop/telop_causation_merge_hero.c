@@ -26,7 +26,7 @@ __int64 game_HashString32(__int64 result);
 extern _UNKNOWN GameData_216de68;
 extern __int64 GameData_21ec7b8;
 extern __int64 fw_memory_g_heap_manager;
-unsigned __int64 GameRoutine_1130770(__int64, char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, char*, __int64*);
 void LayoutAccessor_1562680(__int64*, __int64, float);
 __int64 TelopCausationMergeHero_Unknown36(__int64 a1);
 __attribute__((swiftcall)) void
@@ -121,7 +121,7 @@ __int64 TelopCausationMergeHero_Unknown36(__int64 a1)
       v4 = "MID_LGV_LG00_099_CausationMarged_Keep_m01";
     }
     v5 = fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 1376, 16, 0);
-    GameRoutine_1130770(v5, v4, nullptr);
+    GameHr_1130770(v5, v4, nullptr);
     v6 = *(_QWORD*)(a1 + 40);
     if (v6 != 0) {
       *(_QWORD*)(v6 + 48) = v5;

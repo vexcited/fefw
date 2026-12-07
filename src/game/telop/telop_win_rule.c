@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_15730d0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -26,18 +26,18 @@ extern __int64 (*GameData_20329e0[])();
 extern __int64 (*GameData_2032a60[])();
 extern __int64 GameData_21ca2f8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned int* GameRoutine_190a0c0(unsigned int* result, __int64, float*,
+unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*,
                                   _QWORD*, __int64);
-void GameRoutine_137ab20(__int64, __int64, __int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_telop_137ab20(__int64, __int64, __int64);
+void game_156c5d0(__int64, __int64, char);
 __n128 game_telop_TelopWinRule_OnBuild_alt1(__int64 a1) __asm__(
     "game_telop_TelopWinRule_OnBuild");
 __int64 game_telop_TelopWinRule_OnBuild_lambda0_Invoke(__int64 result,
                                                        __int64* a2);
 void GameRoutine_137ab20_alt1(__int64, __int64,
-                              int) __asm__("GameRoutine_137ab20");
+                              int) __asm__("game_telop_137ab20");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("GameRoutine_190a0c0");
+                              __int64) __asm__("ui_text_190a0c0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_telop_TelopWinRule_OnBuild(__int64 a1);
@@ -99,7 +99,7 @@ void game_telop_TelopWinRule_OnBuild(__int64 a1)
   if (v2 != 0) {
     v3 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168), (__int64)"T_Win");
     if (v3 != 0) {
-      GameRoutine_156c5d0(v3, v2, 0);
+      game_156c5d0(v3, v2, 0);
     }
   }
   if ((*(_BYTE*)(a1 + 856) & 1) != 0) {
@@ -111,7 +111,7 @@ void game_telop_TelopWinRule_OnBuild(__int64 a1)
   if (v4 != 0) {
     v5 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168), (__int64)"T_Lose");
     if (v5 != 0) {
-      GameRoutine_156c5d0(v5, v4, 0);
+      game_156c5d0(v5, v4, 0);
     }
   }
   v6 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168), (__int64)"T_Win");
@@ -293,7 +293,7 @@ LABEL_17:
   if (v13 != 0) {
     v13 = __dynamic_cast(v13, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  v14 = GameRoutine_1840740(v13, 0, v3, 6, 1);
+  v14 = GameHr_1840740(v13, 0, v3, 6, 1);
   result = LayoutAccessor_155e830(v7, v14 & 1);
   if ((v14 & 1) != 0) {
     v15 = *(int*)((char*)((int*)0x24LL) + game_g_shared_system_skills_ptr) &
@@ -381,7 +381,7 @@ LABEL_17:
   if (v13 != 0) {
     v13 = __dynamic_cast(v13, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  GameRoutine_1840740(v13, 0, v3, 6, 1);
+  GameHr_1840740(v13, 0, v3, 6, 1);
   ui_LayoutAccessor_SetPaneVisible(v7, "IconStrong", 0);
   result = LayoutAccessor_15730d0(v7, v3);
   ++**(_DWORD**)(v5 + 16);

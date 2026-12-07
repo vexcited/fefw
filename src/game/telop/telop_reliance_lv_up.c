@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1378190(__int64, __int64);
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
+__int64 GameHr_1378190(__int64, __int64);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
 __int64 GameRoutine_8679c0(_QWORD);
-__int64 GameRoutine_887920(_QWORD, _QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Se_80e330(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -45,7 +45,7 @@ __int64 game_ProcInst_Register_alt1(__int64) __asm__("game_ProcInst_Register");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void GameHr_8679c0();
 void GameRoutine_1378190_alt1(__int64,
-                              const char*) __asm__("GameRoutine_1378190");
+                              const char*) __asm__("GameHr_1378190");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -55,7 +55,7 @@ _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
 __attribute__((swiftcall)) void game_telop_1376180(PSEUDO_X8, __int64*,
                                                    __int64);
-__int64* GameRoutine_8c9820(__int64, __int64, unsigned __int8);
+__int64* GameHr_8c9820(__int64, __int64, unsigned __int8);
 __int64* game_821090(int);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
@@ -64,7 +64,7 @@ __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
 __int64 GameRoutine_137ec40(__int64 result);
-__int64 GameRoutine_1735a70(__int64*, __int64, __int64);
+__int64 GameHr_1735a70(__int64*, __int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 _ZN4game12Unknown8c9b80Ev(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -77,7 +77,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64 (***GameData_212dae8)();
 extern __int64* GameData_212d670[3];
@@ -87,7 +87,7 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212cf70[7];
 extern char** msg_MessageManager_empty_text__ptr;
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void TextBoxEx_188ab20(__int64, const char*);
 __int64 TelopRelianceLvUp_Unknown33(__int64 a1);
 
@@ -287,7 +287,7 @@ __int64 TelopRelianceLvUp_Unknown33(__int64 a1)
 
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-  GameRoutine_1735a70((__int64*)(a1 + 168), (__int64)"T_Title",
+  GameHr_1735a70((__int64*)(a1 + 168), (__int64)"T_Title",
                       (__int64)"MID_Sys_LevelUp"),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
@@ -439,7 +439,7 @@ LABEL_19:
   v54_.v56 = (__int64*)0xFFFF0006FFFF0005LL;
   v54_.v70 = 8;
   v54_.v57 = (__int64*)0xFFFF0008FFFF0007LL;
-  v27 = GameRoutine_a4dbe0(v26, "MID_Sys_Reliance_Notification_LvUp_Units", 0,
+  v27 = task_a4dbe0(v26, "MID_Sys_Reliance_Notification_LvUp_Units", 0,
                            v54_.v54),
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
@@ -449,7 +449,7 @@ LABEL_19:
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     if (v29 != 0) {
-      GameRoutine_156c5d0(v29, v28, 0),
+      game_156c5d0(v29, v28, 0),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     }
@@ -465,19 +465,19 @@ LABEL_19:
   v54_.v54[0] = v31;
   v54_.v54[1] = v32;
   if (v31 != 0 && v32 != 0) {
-    v54_.v55 = GameRoutine_8c9820(v31, v32, 0),
+    v54_.v55 = GameHr_8c9820(v31, v32, 0),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    v54_.v56 = GameRoutine_8c9820(v31, v32, 1u),
+    v54_.v56 = GameHr_8c9820(v31, v32, 1u),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    v54_.v57 = GameRoutine_8c9820(v31, v32, 2u),
+    v54_.v57 = GameHr_8c9820(v31, v32, 2u),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    v54_.v58 = (__int64)GameRoutine_8c9820(v31, v32, 3u),
+    v54_.v58 = (__int64)GameHr_8c9820(v31, v32, 3u),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    v54_.v59 = (__int64)GameRoutine_8c9820(v31, v32, 4u),
+    v54_.v59 = (__int64)GameHr_8c9820(v31, v32, 4u),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     v74_.v74 = 0;
@@ -885,8 +885,8 @@ __int64 game_telop_TelopRelianceLvUp_CreateBind_lambda1_Invoke(__int64 a1,
   } v4_;
 
   v2 = *a2;
-  GameRoutine_887920(&v4_.v4, &GameData_1a86e00);
-  return GameRoutine_162aea0(v2, &v4_.v4);
+  GameHr_887920(&v4_.v4, &GameData_1a86e00);
+  return GameHr_162aea0(v2, &v4_.v4);
 }
 
 #pragma GCC visibility pop

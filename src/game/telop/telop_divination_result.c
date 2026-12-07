@@ -4,8 +4,8 @@
 
 __attribute__((swiftcall)) void GameRoutine_188aa00(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_1760e40(__int64, unsigned int);
-__int64 GameRoutine_1762890(__int64, unsigned int);
+__int64 game_telop_1760e40(__int64, unsigned int);
+__int64 game_telop_1762890(__int64, unsigned int);
 __int64 GameRoutine_1889ae0(_QWORD, _QWORD);
 __int64 GameRoutine_188ab20(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
@@ -20,7 +20,7 @@ GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*,
                         _QWORD*) __asm__("GameRoutine_9b8fe0");
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
 __int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("GameRoutine_1760e40");
+                                  unsigned int) __asm__("game_telop_1760e40");
 __int64 EmbeddedImage_1889ae0(__int64, __int64);
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");

@@ -4,14 +4,14 @@
 
 _DWORD* ListResultMenuBase_1754800(__int64);
 __int64 GameRoutine_7fa250(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_8c4ee0(_QWORD);
+__int64 GameHr_8c4ee0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_20bb360;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64* GameData_212e008[9];
 _DWORD* IndividualResultMenu_Unknown138(__int64 a1, char a2);
 __int64 GameHr_7fa250(__int64, __int64*, __int64);
-bool GameRoutine_8c4ee0_alt1(__int64) __asm__("GameRoutine_8c4ee0");
+bool GameRoutine_8c4ee0_alt1(__int64) __asm__("GameHr_8c4ee0");
 
 _DWORD* IndividualResultMenu_Unknown138(__int64 a1, char a2)
 {

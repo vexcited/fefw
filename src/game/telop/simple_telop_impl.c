@@ -30,8 +30,8 @@ __int64 SimpleTelopImpl_17c9980(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
-__int64 GameRoutine_17ca800(_QWORD);
-__int64 GameRoutine_17ca960(_QWORD, _QWORD);
+__int64 game_telop_17ca800(_QWORD);
+__int64 game_telop_17ca960(_QWORD, _QWORD);
 __int64 LayoutAccessor_155ea30(_QWORD);
 __int64 TelopParts_17cbd60_alt1(_QWORD,
                                 long double) __asm__("TelopParts_17cbd60");
@@ -44,9 +44,9 @@ extern __int64 GameData_21f8018;
 extern __int64 GameData_2203490;
 extern __int64 GameData_225ca88;
 extern __int64 game_ProcFadeView_instance_;
-float GameRoutine_618640(_QWORD, double, double);
+float task_618640(_QWORD, double, double);
 void SimpleTelopImpl_Unknown2(__int64 a1);
-__int64 GameRoutine_17ca800_alt1(__int64 result) __asm__("GameRoutine_17ca800");
+__int64 GameRoutine_17ca800_alt1(__int64 result) __asm__("game_telop_17ca800");
 __int64 LayoutAccessor_155ea30_alt1(__int64*) __asm__("LayoutAccessor_155ea30");
 __int64 TelopParts_17cdc40_alt1(__int64,
                                 __int64*) __asm__("TelopParts_17cdc40");
@@ -55,10 +55,10 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("GameRoutine_618640");
+                              float) __asm__("task_618640");
 float ui_LayoutAccessor_SetTranslate_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_SetTranslate");
-void GameRoutine_17ca960_alt1(__int64, __int64) __asm__("GameRoutine_17ca960");
+void GameRoutine_17ca960_alt1(__int64, __int64) __asm__("game_telop_17ca960");
 void TelopParts_17cbd60_alt2(__int64) __asm__("TelopParts_17cbd60");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __attribute__((swiftcall)) void GameHr_1366ac0(PSEUDO_X8, __int64, __int64);

@@ -7,14 +7,14 @@ __attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
                                                    const char**);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64* GameRoutine_6f4cd0(__int64* result, __int64, __int64,
                             unsigned __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_67ed20(_QWORD*);
-__int64 GameRoutine_18899f0(__int64);
+__int64 ui_control_18899f0(__int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 InfoTitle_18b9480(__int64, unsigned int*, _QWORD*, _DWORD*);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
@@ -328,7 +328,7 @@ __int64 game_telop_1762890(__int64 a1, int a2)
     __int64 v14;
   } v13_;
 
-  v3 = GameRoutine_1760e40(a1, 0);
+  v3 = game_telop_1760e40(a1, 0);
   v12[0] = "L_Txt";
   v12[1] = ((_BYTE*)0x4LL + 1);
   GameRoutine_9b8fe0((void*)(&v13_.v13), v3, v12);
@@ -369,7 +369,7 @@ __int64 game_telop_1762890(__int64 a1, int a2)
           if ((Manager_136a920(ui_Manager_instance_ + 1264, v9, 0, 7u,
                                "IconStock_Gold") &
                1) != 0) {
-            GameRoutine_18899f0((__int64)v8);
+            ui_control_18899f0((__int64)v8);
           }
         }
         result = (*(__int64 (**)(_QWORD*, __int64))(*v8 + 40LL))(v8, 1);
@@ -421,7 +421,7 @@ __int64 game_telop_1762ce0(__int64 a1, __int64 a2, int a3, const char* a4)
   } v25_;
   float v27;
 
-  v7 = GameRoutine_1760e40(a1, 0x13u);
+  v7 = game_telop_1760e40(a1, 0x13u);
   v24[0] = "L_Txt";
   v24[1] = ((_BYTE*)0x4LL + 1);
   GameRoutine_9b8fe0((void*)(&v25_.v25), v7, v24);

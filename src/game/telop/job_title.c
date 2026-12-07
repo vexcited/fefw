@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1386f80(_QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_675980(_QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_675980(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPriority(_QWORD, _QWORD);
@@ -29,12 +29,12 @@ __int64 JobTitle_Unknown33(__int64 a1)
   ui_LayoutAccessor_SetPriority(a1 + 168, 1090);
   v2 = *(_QWORD*)(a1 + 832);
   v5 = *(_QWORD*)(a1 + 840);
-  result = GameRoutine_675980(v2, &v5);
+  result = GameHr_675980(v2, &v5);
   if (result != 0) {
     v4 = result;
     result = ui_LayoutAccessor_FindTextBox(a1 + 168, "T_Txt");
     if (result != 0) {
-      return GameRoutine_156c5d0(result, v4, 0);
+      return game_156c5d0(result, v4, 0);
     }
   }
   return result;

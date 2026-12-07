@@ -10,18 +10,18 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212d690;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_156c910(__int64, __int64, int, ...);
+void game_156c5d0(__int64, __int64, char);
+void game_156c910(__int64, __int64, int, ...);
 __int64 TelopReminder_Unknown33(__int64 a1);
 __int64 GameRoutine_156c910_alt1(__int64 result, const char*, int,
-                                 ...) __asm__("GameRoutine_156c910");
+                                 ...) __asm__("game_156c910");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -88,14 +88,14 @@ __int64 TelopReminder_Unknown33(__int64 a1)
       v17_.v34 = 8;
       v17_.v20 = -65529;
       v17_.v21 = -65528;
-      v4 = GameRoutine_a4dbe0(v3, "MID_Sys_FreeAction_BattlePrepare_Start", 0,
+      v4 = task_a4dbe0(v3, "MID_Sys_FreeAction_BattlePrepare_Start", 0,
                               &v17_.v17[0]);
       if (v4 != nullptr) {
         v5 = (__int64)v4;
         v6 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168),
                                            (__int64)"T_Title");
         if (v6 != 0) {
-          GameRoutine_156c5d0(v6, v5, 0);
+          game_156c5d0(v6, v5, 0);
         }
       }
       LayoutAccessor_1562cf0_alt1(a1 + 168, "Type_Part2");
@@ -125,7 +125,7 @@ __int64 TelopReminder_Unknown33(__int64 a1)
   if (v9 != nullptr) {
     v10 = ui_LayoutAccessor_FindTextBox(v2, (__int64)"T_Limit_Date");
     if (v10 != 0) {
-      GameRoutine_156c5d0(v10, (__int64)v9, 0);
+      game_156c5d0(v10, (__int64)v9, 0);
       v8 = v17_.v17[0] & 1;
     }
   }

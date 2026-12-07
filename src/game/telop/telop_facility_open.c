@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1563280(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_173fe30(__int64);
+__int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_173fe30(__int64);
 __int64 GameRoutine_18eeb40(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 extern __int64 game_g_game_setting;
@@ -16,7 +16,7 @@ __attribute__((swiftcall)) void GameRoutine_1388320(PSEUDO_X8, __int64,
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
-__int64 GameRoutine_1595700(__int64*, unsigned int*, unsigned __int8*);
+__int64 GameHr_1595700(__int64*, unsigned int*, unsigned __int8*);
 __int64 GameRoutine_ee3920(__int64*, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -187,7 +187,7 @@ void TelopFacilityOpen_Unknown33(__int64* a1)
             (unsigned int)((unsigned __int64)(v73_.v74 - v73_.v73) >> 4));
     v9 = LayoutAccessor_155fbe0_alt1(a1 + 21, v8);
     v10 = v5 + 16;
-    GameRoutine_1595700(v9, (unsigned int*)&v64_.v64,
+    GameHr_1595700(v9, (unsigned int*)&v64_.v64,
                         (unsigned __int8*)(v5 + 16));
     v11 = v73_.v74;
     if ((unsigned __int64)v73_.v74 < v73_.v75) {
@@ -594,8 +594,8 @@ __int64 TelopFacilityOpen_Unknown37(_QWORD* a1)
 
   GameRoutine_18eeb40(a1[103]);
   v2 = (*(__int64 (**)(_QWORD*))(*a1 + 208LL))(a1);
-  if (a1[99] != 0 && (GameRoutine_173fe30(a1[99]) & 1) != 0 ||
-      (GameRoutine_1563280(a1 + 21, v2, 0) & 1) != 0) {
+  if (a1[99] != 0 && (GameHr_173fe30(a1[99]) & 1) != 0 ||
+      (LayoutAccessor_1563280(a1 + 21, v2, 0) & 1) != 0) {
     v3 = 0;
   }
   else {

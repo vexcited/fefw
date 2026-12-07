@@ -13,8 +13,8 @@ __int64 TelopTrainingResult_Unknown43(__int64 a1);
 __int64 GaugeUtil_1750310(__int64, int);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
-__int64* GameRoutine_17618b0(__int64);
+__int64* game_telop_1760e40(__int64, unsigned int);
+__int64* GameHr_17618b0(__int64);
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1763740(_QWORD*, __int64**, char);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
@@ -35,7 +35,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN GameData_1afed0f;
 extern __int64* GameData_212d670[3];
@@ -49,7 +49,7 @@ extern char** msg_MessageManager_empty_text__ptr;
 void* game_97b2f0(__int64);
 void GameHr_1763e20(__int64*, _QWORD*, __int64, __int64, const char*);
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_177f890();
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_688200();
@@ -547,7 +547,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
     v33 = v189;
     v34 = 0;
     v196 = (v32 >> 2) & 0x7FFFFFFF;
-    v198 = GameRoutine_1760e40(v186, 8u);
+    v198 = game_telop_1760e40(v186, 8u);
     while (1) {
       v35 = game_util_Format("L_Mastery%02d", v34);
       LayoutAccessor_1560070((void*)(&v205_.v205), v198, v35);
@@ -590,13 +590,13 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
         *((_QWORD*)&v207 + 1) = 0xFFFF0006FFFF0005LL;
         v221 = 8;
         v208 = 0xFFFF0008FFFF0007LL;
-        v102 = GameRoutine_a4dbe0(v101, "MID_Sys_Result_Msg_Skill_EXP_Up", 0,
+        v102 = task_a4dbe0(v101, "MID_Sys_Result_Msg_Skill_EXP_Up", 0,
                                   &tag_);
         if (v102 != nullptr) {
           v103 = (__int64)v102;
           v104 = ui_LayoutAccessor_FindTextBox(v198, (__int64)"T_Txt");
           if (v104 != 0) {
-            GameRoutine_156c5d0(v104, v103, 0);
+            game_156c5d0(v104, v103, 0);
           }
         }
         v105 = ui_LayoutAccessor_FindPane(v198, (__int64)"Face");
@@ -953,7 +953,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
     goto LABEL_77;
   }
 LABEL_138:
-  v113 = GameRoutine_1760e40((__int64)v3, 0x12u);
+  v113 = game_telop_1760e40((__int64)v3, 0x12u);
   v115 = *(_QWORD*)(v12 + 16);
   v114 = *(_QWORD*)(v12 + 24);
   v116 = v113;
@@ -1006,12 +1006,12 @@ LABEL_138:
   *((_QWORD*)&v207 + 1) = 0xFFFF0006FFFF0005LL;
   v221 = 8;
   v208 = 0xFFFF0008FFFF0007LL;
-  v127 = GameRoutine_a4dbe0(v126, v125, 0, &tag_);
+  v127 = task_a4dbe0(v126, v125, 0, &tag_);
   if (v127 != nullptr) {
     v128 = (__int64)v127;
     v129 = ui_LayoutAccessor_FindTextBox(v116, (__int64)"T_Txt");
     if (v129 != 0) {
-      GameRoutine_156c5d0(v129, v128, 0);
+      game_156c5d0(v129, v128, 0);
     }
   }
   if ((int)v118 <= 0) {
@@ -1182,7 +1182,7 @@ LABEL_138:
   }
   nn_mem_StandardAllocator_Free_alt1(v167 + v168, (__int64)v166);
 LABEL_194:
-  v169 = GameRoutine_17618b0((__int64)v3);
+  v169 = GameHr_17618b0((__int64)v3);
   v170 = v133 - (char*)v162;
   v171 = (__int64)v162;
   if (v170 < 9) {

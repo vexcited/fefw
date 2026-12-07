@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1386f80(_QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPriority(_QWORD, _QWORD);
@@ -37,7 +37,7 @@ __int64 EventLocation_Unknown33(__int64 a1)
   if (v3 != nullptr) {
     result = ui_LayoutAccessor_FindTextBox(a1 + 168, "T_Title");
     if (result != 0) {
-      result = GameRoutine_156c5d0(result, v3, 0);
+      result = game_156c5d0(result, v3, 0);
     }
   }
   if ((GameData_2263c08 & 1) != 0) {
@@ -49,7 +49,7 @@ __int64 EventLocation_Unknown33(__int64 a1)
   if (v4 != nullptr) {
     result = ui_LayoutAccessor_FindTextBox(a1 + 168, "T_Time");
     if (result != 0) {
-      return GameRoutine_156c5d0(result, v4, 0);
+      return game_156c5d0(result, v4, 0);
     }
   }
   return result;

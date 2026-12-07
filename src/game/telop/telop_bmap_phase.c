@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_137b260(__int64);
-__int64 GameRoutine_80c680(_QWORD);
+__int64 game_80c680(_QWORD);
 __int64 TelopBmapPhase_Unknown35(__int64 a1);
 __int64 ControlCreator_13633c0(__int64);
-__int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_155f760(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ui_155f760(_QWORD, _QWORD, _QWORD);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
 unsigned __int128 Manager_bc6460_alt1_pair(_QWORD*, __int64,
                                            char) __asm__("Manager_bc6460");
@@ -20,7 +20,7 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern char GameData_1a9f09e;
 __int64 TelopBmapPhase_137b260(__int64 a1);
 _QWORD* Se_80e330(__int64, __int64);
-__int64 GameRoutine_137aea0(__int64, __int64, __int64);
+__int64 GameHr_137aea0(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString32(__int64 result);
 __int64 game_ProcInst_Register(__int64);
@@ -198,7 +198,7 @@ __int64 TelopBmapPhase_137b260(__int64 a1)
         if (v14 == 0) {
           goto LABEL_26;
         }
-        v15 = (int32x4_t*)GameRoutine_155f760(a1 + 168, v14, "Lct_Eff");
+        v15 = (int32x4_t*)ui_155f760(a1 + 168, v14, "Lct_Eff");
         v77 = 0;
         if (v15 != nullptr) {
           LODWORD(v16) = LANES128_OF(vdupq_laneq_s32(v15[7], 3)).n128_u32[0];
@@ -238,7 +238,7 @@ __int64 TelopBmapPhase_137b260(__int64 a1)
           v26 = (__typeof__(v26))(unsigned long long)pair_;
           v27 = (__typeof__(v27))(unsigned long long)(pair_ >> 64);
         }
-        GameRoutine_14a10d0(&v79_.v79, v26, v27, &GameData_1a9f09e);
+        GameHr_14a10d0(&v79_.v79, v26, v27, &GameData_1a9f09e);
         v28 = v79_.v79;
         v29 = v79_.v80;
         if (v79_.v80 != 0) {
@@ -380,7 +380,7 @@ __int64 TelopBmapPhase_137b260(__int64 a1)
           v55 = (__typeof__(v55))(unsigned long long)pair_;
           v56 = (__typeof__(v56))(unsigned long long)(pair_ >> 64);
         }
-        result = GameRoutine_14a10d0(&v79_.v79, v55, v56, &GameData_1a9f09e);
+        result = GameHr_14a10d0(&v79_.v79, v55, v56, &GameData_1a9f09e);
         v58 = v79_.v79;
         v59 = v79_.v80;
         if (v79_.v80 != 0) {
@@ -770,7 +770,7 @@ __int64 TelopBmapPhase_137bb90(__int64 a1, unsigned __int8 a2, int a3, int a4)
       v24 = "Player";
     }
   LABEL_21:
-    GameRoutine_137aea0(v7, (__int64)v25, (__int64)v24);
+    GameHr_137aea0(v7, (__int64)v25, (__int64)v24);
     *(_DWORD*)(v7 + 872) = a3;
     *(_DWORD*)(v7 + 876) = a4;
     if (a3 < 0) {
@@ -793,7 +793,7 @@ __int64 TelopBmapPhase_137bb90(__int64 a1, unsigned __int8 a2, int a3, int a4)
 __int64 TelopBmapPhase_Unknown35(__int64 a1)
 {
   GameRoutine_137b260(a1);
-  return GameRoutine_80c680(*(unsigned __int8*)(a1 + 912));
+  return game_80c680(*(unsigned __int8*)(a1 + 912));
 }
 
 __int64 TelopBmapPhase_137c090(__int64 a1, char a2, char a3)
@@ -1054,7 +1054,7 @@ __int64 TelopBmapPhase_137c090(__int64 a1, char a2, char a3)
   else {
     v24 = GameData_2032c50[(unsigned __int8)(a2 - 1)];
   }
-  GameRoutine_137aea0(v6, (__int64)v23, (__int64)v24);
+  GameHr_137aea0(v6, (__int64)v23, (__int64)v24);
   if ((a3 & 1) != 0) {
     v25 = "SE_SYS_GMAP_Telop_TurnStart";
   }

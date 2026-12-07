@@ -7,8 +7,8 @@ __attribute__((swiftcall)) void game_telop_1376180(PSEUDO_X8, const char***,
                                                    __int64);
 __int64 Alignment_56b600(__int64);
 __int64 ControlCreator_13633c0(__int64);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TextBoxEx_188ab20(_QWORD, _QWORD);
 __int64 game_821090(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -90,12 +90,12 @@ __int64 TelopRelianceKnow_Unknown33(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v3 = GameRoutine_a4dbe0(v2, "MID_Sys_Known_NewBond", 0, &v23_.v23);
+  v3 = task_a4dbe0(v2, "MID_Sys_Known_NewBond", 0, &v23_.v23);
   if (v3 != 0) {
     v4 = v3;
     v5 = ui_LayoutAccessor_FindTextBox(a1 + 168, "T_Title");
     if (v5 != 0) {
-      GameRoutine_156c5d0(v5, v4, 0);
+      game_156c5d0(v5, v4, 0);
     }
   }
   v21 = ui_LayoutAccessor_FindAlignment(a1 + 168, "A_Title");

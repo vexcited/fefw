@@ -5,8 +5,8 @@
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* Se_80e330(__int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -14,8 +14,8 @@ __int64 game_HashString(__int64 result);
 __int64 game_HashString32(__int64 result);
 __int64 game_ProcInst_Register(__int64);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
-__n128 GameRoutine_1378190(__int64, __int64);
-__n128 GameRoutine_1a0ba50(_QWORD, _QWORD, _QWORD);
+__n128 GameHr_1378190(__int64, __int64);
+__n128 memset_plt(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1a86f9b;
 extern _UNKNOWN GameData_1aa9d31;
@@ -30,7 +30,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern char GameData_1a9f09e;
-void GameRoutine_8679c0();
+void GameHr_8679c0();
 void __attribute__((noreturn)) String_60a1d0();
 __int64 game_telop_1377920(__int64 a1, __int64 a2);
 
@@ -133,7 +133,7 @@ __int64 game_telop_1377920(__int64 a1, __int64 a2)
   v5 = (__int64*)fw_memory_g_heap_manager_ptr;
   v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       896, 16, 0);
-  GameRoutine_1a0ba50(v6 + 144, 0, 752);
+  memset_plt(v6 + 144, 0, 752);
   v10 = GameData_212c608[0];
   *(_QWORD*)(v6 + 88) = 0;
   *(_QWORD*)(v6 + 96) = 0;
@@ -331,7 +331,7 @@ __int64 game_telop_1377920(__int64 a1, __int64 a2)
     }
   }
   *(_DWORD*)(v6 + 320) = 2;
-  GameRoutine_8679c0();
+  GameHr_8679c0();
   v33 = game_ProcGameSkipView_instance_;
   if (game_ProcGameSkipView_instance_ != 0) {
     v34 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156);
@@ -377,7 +377,7 @@ __int64 game_telop_1377920(__int64 a1, __int64 a2)
   else {
     v44 = &GameData_1a9f09e;
   }
-  v45 = GameRoutine_1a09c70(v44);
+  v45 = strlen_plt(v44);
   if (v45 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();
   }
@@ -399,7 +399,7 @@ __int64 game_telop_1377920(__int64 a1, __int64 a2)
   v47 = (char*)&v67_.v67 + 1;
   if (v45 != 0) {
   LABEL_55:
-    GameRoutine_1a0b940(v47, v44, v46);
+    memmove_plt(v47, v44, v46);
   }
   *((_BYTE*)v46 + (_QWORD)v47) = 0;
   v49 = (__int64*)(v6 + 848);
@@ -529,7 +529,7 @@ LABEL_85:
       v64 = "SE_SYS_Telop_PrepareBattle_Out";
     }
   }
-  GameRoutine_1378190(v6, (__int64)v64);
+  GameHr_1378190(v6, (__int64)v64);
   if ((v67_.v67 & 1) != 0 && v67_.v69 != nullptr) {
     v66 = 128;
     if (*(_QWORD*)(*v5 + 200) == 0) {

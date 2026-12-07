@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1763ac0(__int64, signed int, unsigned int);
-__int64 GameRoutine_1768fe0(__int64);
+__int64 TelopResult_1763ac0(__int64, signed int, unsigned int);
+__int64 game_telop_1768fe0(__int64);
 __int64 game_telop_TelopResult_Destroy_TelopResult(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_telop_TelopGetItemResult_vtable[])();
@@ -14,7 +14,7 @@ extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
 extern int GameData_21f8110;
 extern int GameData_21f8130;
-void GameRoutine_1761b30(__int64, int, char, _QWORD*, __int64, _QWORD*,
+void GameHr_1761b30(__int64, int, char, _QWORD*, __int64, _QWORD*,
                          _QWORD*);
 void TelopDestroyMiasmaResult_Unknown56(__int64 a1);
 __int64 TelopDestroyMiasmaResult_Unknown57(__int64 a1);
@@ -35,7 +35,7 @@ void TelopDestroyMiasmaResult_Unknown56(__int64 a1)
   v2[1] = 11;
   v1[0] = "Type_Common";
   v1[1] = 11;
-  GameRoutine_1761b30(a1, 0, 1, v4, (__int64)v3, v2, v1);
+  GameHr_1761b30(a1, 0, 1, v4, (__int64)v3, v2, v1);
 }
 
 __int64 TelopDestroyMiasmaResult_Unknown57(__int64 a1)
@@ -61,7 +61,7 @@ __int64 TelopDestroyMiasmaResult_Unknown57(__int64 a1)
   unsigned __int64 v20;
   signed int v21;
 
-  result = GameRoutine_1768fe0(a1);
+  result = game_telop_1768fe0(a1);
   v3 = *(_DWORD*)(a1 + 1216);
   if (v3 >= 1) {
     if (game_GameModeData_instance_ != 0) {
@@ -126,7 +126,7 @@ __int64 TelopDestroyMiasmaResult_Unknown57(__int64 a1)
     else {
       v9 = 0;
     }
-    return GameRoutine_1763ac0(a1, v9, v3);
+    return TelopResult_1763ac0(a1, v9, v3);
   }
   return result;
 }

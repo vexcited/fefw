@@ -8,7 +8,7 @@ __int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
 __int64 GameRoutine_1562f00(_QWORD, _QWORD);
 __int64 GameRoutine_1563030(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1756170(_QWORD, _QWORD);
 __int64 GameRoutine_1756280(void);
 __int64 GameRoutine_17565c0(void);
@@ -50,8 +50,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 BlnPopup_19f25b0(_QWORD, long double);
 __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_14a3920(long double);
-__int64 GameRoutine_155f760(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
+__int64 ui_155f760(_QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_174dbb0(__int64, int);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 Manager_bc6460(_QWORD, _QWORD, _QWORD);
@@ -76,7 +76,7 @@ unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_155f760_alt1(__int64, __int64,
-                                 const char*) __asm__("GameRoutine_155f760");
+                                 const char*) __asm__("ui_155f760");
 __int64 game_14a3920(__int64 result);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
@@ -94,7 +94,7 @@ GameRoutine_1572840_alt1(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1756170(__int64, __int64);
-__int64 GameRoutine_1750020(__int64, __int64*, __int64, char, signed int,
+__int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
                             unsigned int);
 __int64 StatusLV_18a2ed0(__int64*, unsigned int, unsigned int, int, int, float,
                          float);
@@ -105,7 +105,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 extern __int64 ui_LayoutAccessor_empty_;
 void GameRoutine_156c910_alt1(__int64 result, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 __int64 ExpMenuItem_Unknown17(__int64 a1);
 __int64 ExpMenuItem_Unknown71(__int64 a1);
 __attribute__((swiftcall)) void
@@ -127,7 +127,7 @@ unsigned __int64 GameHr_1562680_alt1(unsigned __int64 result, char*,
                                      float) __asm__("GameHr_1562680");
 void* game_97b2f0(__int64);
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void StatusLV_18a30a0(__int64*, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -303,7 +303,7 @@ LABEL_6:
   if (v14_.v15 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v14_.v15 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_1750020(a1 + 248, v16, v9, 12, v4, v10);
+    GaugeUtil_1750020(a1 + 248, v16, v9, 12, v4, v10);
     std___1___shared_weak_count___release_weak_alt2(v11);
     result = v14_.v15;
     if (v14_.v15 == 0) {
@@ -311,7 +311,7 @@ LABEL_6:
     }
     return std___1___shared_weak_count___release_weak_alt2(result);
   }
-  GameRoutine_1750020(a1 + 248, v16, v9, 12, v4, v10);
+  GaugeUtil_1750020(a1 + 248, v16, v9, 12, v4, v10);
   result = v14_.v15;
   if (v14_.v15 != 0) {
     return std___1___shared_weak_count___release_weak_alt2(result);

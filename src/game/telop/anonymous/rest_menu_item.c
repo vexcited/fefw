@@ -41,7 +41,7 @@ extern __int64* GameData_212d678[2];
 extern __int64 ui_Manager_instance_;
 void* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 RestMenuItem_Unknown55(__int64 a1);
 __int64 GaugeUtil_1752580(__int64, int);
 unsigned __int64 GameHr_1562680_alt1(unsigned __int64 result, char*,
@@ -57,7 +57,7 @@ __attribute__((swiftcall)) void game_gmap_BanquetManager_GetTaste(PSEUDO_X8,
 __int64 BanquetManager_96a680(__int64, __int64, __int64*);
 __int64 BanquetManager_96af60(__int64, __int64, __int64, unsigned __int8**);
 __int64 BanquetManager_96b520(__int64, __int64, __int64, unsigned __int8**);
-__int64 GameRoutine_1753970(__int64, int);
+__int64 GameHr_1753970(__int64, int);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
@@ -180,7 +180,7 @@ LABEL_10:
     game_gmap_BanquetManager_GetFood((void*)(v57), a2);
     game_gmap_BanquetManager_GetTaste((void*)((__int64*)v56), a2);
     v15 = (_QWORD*)fw_memory_HeapManager_Allocate(*v14, 1072, 16, 0);
-    GameRoutine_1753970((__int64)v15, a3);
+    GameHr_1753970((__int64)v15, a3);
     *v15 = game_telop_RestListResultMenu_vtable;
     v15[22] = game_menu_MenuInput_InputUnknown00_ptr_20bb818;
     ProcInst_657850((__int64)v15, (__int64)GameData_212c730,
@@ -659,7 +659,7 @@ __int64 RestMenuItem_Unknown55(__int64 a1)
       }
       v9 = ui_LayoutAccessor_FindTextBox(v3, "T_Txt");
       if (v9 != 0) {
-        GameRoutine_156c5d0(v9, (__int64)v8, 0);
+        game_156c5d0(v9, (__int64)v8, 0);
       }
       goto LABEL_12;
     }

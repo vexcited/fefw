@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_1750310(__int64, int);
 __int64 GameRoutine_1758480(_QWORD, _QWORD);
-__int64 GameRoutine_1758970(_QWORD, _QWORD);
+__int64 game_telop_1758970(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64 (*game_gameui_GaugeUtil_ExpChange_vtable[])();
@@ -21,7 +21,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 BlnPopup_19f25b0(_QWORD, long double);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
+__int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_174d800(__int64, float, float);
 __int64 GameRoutine_174dbb0(__int64, int);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -57,7 +57,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_1758970_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1758970");
+                                 __int64) __asm__("game_telop_1758970");
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GaugeUtil_1750310(__int64, int);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -77,17 +77,17 @@ __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-bool GameRoutine_8c4ee0(__int64);
+bool GameHr_8c4ee0(__int64);
 extern __int64* GameData_212d678[2];
 extern __int64 ui_Manager_instance_;
 extern char* GameData_20bb378[4];
 extern char GameData_1a9f09e;
 void* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void GameRoutine_156c910_alt1(__int64 result, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
-void GameRoutine_157cb40(__int64*, int, const char*, const char*, unsigned int,
+                              ...) __asm__("game_156c910");
+void game_gameui_157cb40(__int64*, int, const char*, const char*, unsigned int,
                          char);
 void IndividualMenuItem_1758480_alt1(__int64, unsigned int) __asm__(
     "IndividualMenuItem_1758480");
@@ -403,7 +403,7 @@ LABEL_6:
   }
   v8 = ui_LayoutAccessor_FindTextBox(v4, "T_Txt");
   if (v8 != 0) {
-    GameRoutine_156c5d0(v8, (__int64)v7, 0);
+    game_156c5d0(v8, (__int64)v7, 0);
   }
 LABEL_16:
   LOWORD(v71[0]) = 0;
@@ -519,7 +519,7 @@ LABEL_16:
       (__int64)v4, "L_Gold",
       (signed __int32)*(_DWORD*)(*(_QWORD*)(a1 + 408) + 24LL) > 0);
   v36 = LayoutAccessor_155fbe0_alt1(v4, "L_Gold");
-  GameRoutine_157cb40(v36, 0, "Icon", "T_Num",
+  game_gameui_157cb40(v36, 0, "Icon", "T_Num",
                       *(_DWORD*)(*(_QWORD*)(a1 + 408) + 24LL), 1);
   v37 = *(_DWORD*)(a1 + 120);
   v38 = 0;
@@ -691,7 +691,7 @@ void IndividualMenuItem_Unknown72(__int64 a1)
   __int64 i;
   bool v5;
 
-  if (GameRoutine_8c4ee0(a1 + 416)) {
+  if (GameHr_8c4ee0(a1 + 416)) {
     if (*(float*)(a1 + 112) != 0x0.0p+0f) {
       IndividualMenuItem_1758480_alt1(a1, 1u);
     }
@@ -757,7 +757,7 @@ __int64 IndividualMenuItem_Unknown75(__int64 result)
     result = GameRoutine_1758480(result, 2);
   }
   if (*(float*)(v1 + 240) != 0.0) {
-    result = GameRoutine_1758970(v1, 2);
+    result = game_telop_1758970(v1, 2);
   }
   v3 = *(_QWORD*)(v1 + 360);
   for (i = *(_QWORD*)(v1 + 368); v3 != i; v3 += 160) {

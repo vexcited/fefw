@@ -4,10 +4,10 @@
 
 __int64 GameRoutine_1386f80(__int64);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_174f240(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_174f600(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 GaugeUtil_174f240(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GaugeUtil_174f600(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
@@ -32,7 +32,7 @@ TelopHonorExp_Destructor_alt1(__int64 a1) __asm__("TelopHonorExp_Destructor");
 _QWORD* ui_LayoutAccessor_Setup_155dda0_alt1(_QWORD*, _QWORD*) __asm__(
     "ui_LayoutAccessor_Setup_155dda0");
 __int64 GameRoutine_174f240_alt1(_QWORD*, __int64*, signed int,
-                                 unsigned int) __asm__("GameRoutine_174f240");
+                                 unsigned int) __asm__("GaugeUtil_174f240");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -44,9 +44,9 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              char) __asm__("game_156c5d0");
 void TelopReliance_1386f80(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -192,7 +192,7 @@ __int64 TelopHonorExp_Unknown43(__int64 a1)
   float v5;
   float v6;
 
-  if ((GameRoutine_174f600(a1 + 840, 1) & 1) != 0) {
+  if ((GaugeUtil_174f600(a1 + 840, 1) & 1) != 0) {
     v2 = 0;
   }
   else {

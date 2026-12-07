@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_155ca60(_QWORD);
+__int64 GameHr_155ca60(_QWORD);
 __int64 GameRoutine_1745960(__int64*, __int64);
-__int64 GameRoutine_1750020(_QWORD*, __int64*, __int64, char, signed int,
+__int64 GaugeUtil_1750020(_QWORD*, __int64*, __int64, char, signed int,
                             unsigned int);
 __int64 GameRoutine_1750310(__int64, int);
 __int64 GameRoutine_6704c0(_QWORD, _QWORD);
@@ -38,7 +38,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1745960(__int64*, __int64);
 __int64 GameRoutine_1750020_alt1(__int64, __int64*, __int64, char, signed int,
-                                 unsigned int) __asm__("GameRoutine_1750020");
+                                 unsigned int) __asm__("GaugeUtil_1750020");
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
