@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19449a0(_QWORD, _QWORD);
+__int64 Executor_19449a0(_QWORD, _QWORD);
 __int64 nn_hid_VibrationNode_Update(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_os_DestroyThread(_QWORD);
@@ -30,7 +30,7 @@ __int64 NodeThread_Unknown2(__int64 a1)
   atomic_exchange((atomic_uchar* volatile)(a1 + 481), 1u);
   nn_os_WaitThread(a1 + 32);
   *(_BYTE*)(a1 + 480) = 0;
-  GameRoutine_19449a0(GameData_226b920, *(_QWORD*)(a1 + 8));
+  Executor_19449a0(GameData_226b920, *(_QWORD*)(a1 + 8));
   *(_QWORD*)(a1 + 8) = 0;
   nn_os_DestroyThread(a1 + 32);
   v2 = *(_QWORD*)(a1 + 24);
