@@ -1762,7 +1762,7 @@ a9a70,96,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async
 a9ad0,252,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionScheduler17WorkItemMultiWait7WaitAnyEPNS1_15GroupWaitHolderE
 a9bd0,288,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionScheduler17WorkItemMultiWait10TryWaitAnyEPNS1_15GroupWaitHolderE
 a9cf0,160,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionSchedulerC2EPNS_14MemoryResourceE
-a9d90,112,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionSchedulerD2Ev
+a9d90,140,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionSchedulerD2Ev
 a9e60,128,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionScheduler7IsEmptyEv
 a9ef0,324,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionScheduler14CreateWorkItemENSt3__110shared_ptrINS0_10ExecutableEEENS0_17CancellationTokenENS0_16ExecutionBlockerE
 aa040,232,verified,src/nn/async/detail/async_execution_scheduler.cpp,_ZN2nn5async6detail18ExecutionScheduler15DestroyWorkItemEPNS2_8WorkItemE
@@ -6396,7 +6396,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 18e5a0,1408,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiP6fd_setS3_S3_P7timeval
 18eed0,696,verified,src/nn/socket/detail/socket_api_client_impl.c,nn_socket_detail_Ioctl
 18f1a0,456,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_115GetIoctlBuffersEjPvmPS3_Pm
-18f3e0,480,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_119RestoreIoctlBuffersEjPPvPmi
+18f3e0,564,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_119RestoreIoctlBuffersEjPPvPmi
 18f620,512,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail5IoctlEiNS_4util7BitPackIjNS_4anif17IoctlRequestFieldEEEPvm
 18f840,976,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail4PollEPNS0_6PollFdEmi
 18fc60,976,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail4PollEP6pollfdmi
@@ -32583,7 +32583,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7d0300,496,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0300
 7d0530,264,verified,src/llvm-libcxx/libcxx/src/unplaced_6.c,llvm_libcxx_libcxx_src_7d0530
 7d0680,152,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0680
-7d1080,792,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1080
+7d1080,796,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1080
 7d1420,1032,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1420
 7d18c0,628,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d18c0
 7d1b60,268,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1b60
