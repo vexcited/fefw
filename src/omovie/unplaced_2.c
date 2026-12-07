@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void GameRoutine_18d0d60(PSEUDO_X8, _QWORD* result,
                                                     _QWORD*);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_18d1570(__int64);
+void GameHr_18d1570(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 omovie_18d0c60(_QWORD* a1, __int64* a2);
 
@@ -35,7 +35,7 @@ __int64 omovie_18d0c60(_QWORD* a1, __int64* a2)
       v5 = *(_QWORD*)(v3 + 40);
       *(_QWORD*)(v3 + 40) = 0;
       if (v5 != 0) {
-        GameRoutine_18d1570(v5);
+        GameHr_18d1570(v5);
         v6 = 128;
         if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
           v6 = 56;

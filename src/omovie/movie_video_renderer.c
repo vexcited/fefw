@@ -12,7 +12,7 @@ __int64 MovieVideoRenderer_18cf220(__int64 a1, unsigned __int64 a2,
 void omovie_MovieVideoRenderer_Initialize_lambda0_Invoke(__int64 a1, _WORD* a2);
 __attribute__((swiftcall)) void GameRoutine_53b30(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void GameRoutine_53bd0(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void GameRoutine_53c20(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void spine_cpp_src_spine_53c20(PSEUDO_X8, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern _UNKNOWN** GameData_2132150;
 extern __int64 (*GameData_2108ec8[])();
@@ -23,16 +23,16 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MovieVideoRenderer_18ce740(__int64 a1, int a2, int a3);
 void nn_diag_detail_AbortImpl_1a0a590_alt1() __asm__(
     "nn_diag_detail_AbortImpl_1a0a590");
-_QWORD* GameRoutine_ad5000(_QWORD*, __int64, unsigned __int64, int);
+_QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
 __attribute__((swiftcall)) void spine_cpp_src_spine_53b30(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8, __int64);
 __int64 GameHr_ad5280(_QWORD*);
-__int64 GameRoutine_5de60(_QWORD*, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, float*);
+__int64 GameHr_5de60(_QWORD*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, float*);
 __int64 game_615760(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*GameData_2108e48[])();
@@ -160,13 +160,13 @@ __int64 omovie_MovieVideoRenderer_Initialize(__int64 a1, __int64 a2,
                       __typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   *(_QWORD*)(a1 + 168) = v12;
-  GameRoutine_5de60((_QWORD*)(a1 + 160), *(_QWORD*)(a1 + 176)),
+  GameHr_5de60((_QWORD*)(a1 + 160), *(_QWORD*)(a1 + 176)),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v19_.v22 = &v19_.v19;
   memset(v23, 0, sizeof(v23));
   v19_.v19 = GameData_2108e48;
-  GameRoutine_5fc230((__int64)v23),
+  GameHr_5fc230((__int64)v23),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v19_.v22 != nullptr) {
@@ -174,7 +174,7 @@ __int64 omovie_MovieVideoRenderer_Initialize(__int64 a1, __int64 a2,
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_604060(a1 + 536, (__int64*)(game_g_frame_clock + 568),
+  game_604060(a1 + 536, (__int64*)(game_g_frame_clock + 568),
                      (float*)v23),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -224,7 +224,7 @@ __int64 omovie_MovieVideoRenderer_Initialize(__int64 a1, __int64 a2,
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_ad5000(*(_QWORD**)(a1 + 664), (__int64)"use_yuv", 7u, 1),
+  GameHr_ad5000(*(_QWORD**)(a1 + 664), (__int64)"use_yuv", 7u, 1),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   result = GameHr_ad5280(*(_QWORD**)(a1 + 664)),
@@ -935,7 +935,7 @@ __int64 MovieVideoRenderer_18ce740(__int64 a1, int a2, int a3)
   v88 = *(_QWORD*)(*(_QWORD*)(*v6 + 552) + 16LL);
   v112_.v114[8] = 1;
   v112_.v116 = v88;
-  GameRoutine_53c20((void*)(&v117), (__int64)&v112_.v112);
+  spine_cpp_src_spine_53c20((void*)(&v117), (__int64)&v112_.v112);
   v89 = v117;
   v90 = *(_QWORD*)(a1 + 112);
   v117 = 0;
@@ -958,7 +958,7 @@ __int64 MovieVideoRenderer_18ce740(__int64 a1, int a2, int a3)
   v92 = *(_QWORD*)(*(_QWORD*)(*v6 + 552) + 16LL);
   v112_.v114[8] = 1;
   v112_.v116 = v92;
-  GameRoutine_53c20((void*)(&v117), (__int64)&v112_.v112);
+  spine_cpp_src_spine_53c20((void*)(&v117), (__int64)&v112_.v112);
   v93 = v117;
   v94 = *(_QWORD*)(a1 + 120);
   v117 = 0;
@@ -1051,7 +1051,7 @@ LABEL_29:
   v112_.v116 = *(_QWORD*)(v109 + 16);
   v112_.v114[8] = 1;
   v112_.v114[10] = 1;
-  GameRoutine_53c20((void*)(&v117), (__int64)&v112_.v112);
+  spine_cpp_src_spine_53c20((void*)(&v117), (__int64)&v112_.v112);
   v110 = v117;
   result = *(_QWORD*)(a1 + 128);
   v117 = 0;

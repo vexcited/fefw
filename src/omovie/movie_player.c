@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Executor_19449a0(_QWORD, _QWORD);
-__int64 GameRoutine_18cd240(__int64);
+__int64 GameHr_18cd240(__int64);
 __int64 MoviePlayer_18d2d60_alt1(_QWORD, _QWORD) __asm__("MoviePlayer_18d2d60");
 __int64 MoviePlayer_18d2e60_alt1(_QWORD) __asm__("MoviePlayer_18d2e60");
 __int64 movie_VideoDecoder_Flush(_QWORD);
@@ -72,7 +72,7 @@ void omovie_MoviePlayer_PrepareMovie_lambda0_Unknown1(__int64 a1);
 __int64* MovieVideoRenderer_18cf080(__int64, int, int, int);
 __int64 GameHr_18cd1a0(__int64);
 __int64 GameHr_18cddf0(__int64, _QWORD*, __int64*, __int64);
-__int64 GameRoutine_18cc7c0(__int64, __int64, __int64, int, int, __int64,
+__int64 GameHr_18cc7c0(__int64, __int64, __int64, int, int, __int64,
                             __int64, __int64, int, int, int);
 __int64 MovieEventHandler_18cb930(_QWORD*, __int64, __int64);
 __int64 MovieEventHandler_18cbd60(_QWORD*, __int64, __int64);
@@ -534,7 +534,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
         nn_diag_detail_AbortImpl_1a0a590();
       }
       result =
-          GameRoutine_18cc7c0(a1 + 3096, a1 + 3968, a1 + 2400,
+          GameHr_18cc7c0(a1 + 3096, a1 + 3968, a1 + 2400,
                               *(_DWORD*)(a1 + 3928), *(_DWORD*)(a1 + 2388),
                               a1 + 4048, a1 + 4736, a1, SHIDWORD(v36), v36, 4);
       if ((_DWORD)result != 0) {
@@ -927,7 +927,7 @@ __int64 omovie_MoviePlayer_Play_lambda1_Invoke(__int64 result)
     v1[681] = 1;
     if (v1[4864] == 1) {
       if (v1[680] != 1 ||
-          (_DWORD)(result = GameRoutine_18cd240((__int64)(v1 + 3096))) == 0 &&
+          (_DWORD)(result = GameHr_18cd240((__int64)(v1 + 3096))) == 0 &&
               (_DWORD)(result = movie_VideoDecoder_Flush(v1 + 2400)) == 0) {
         result = nn_movie_MediaExtractor_SeekTo(v1 + 3968, 0, 0);
         if ((_DWORD)result == 0 && (v1[680] & 1) != 0) {

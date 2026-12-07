@@ -21,7 +21,7 @@ __int64 nn_os_SleepThread(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 extern __int64 (*GameData_21a4eb0)(__int64, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_18ce260();
+void MovieVideoRenderer_18ce260();
 void __attribute__((noreturn)) GameRoutine_18cda20(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 __int64 omovie_18cd4a0(__int64 a1, __int64 a2);
@@ -260,7 +260,7 @@ LABEL_11:
           if (v57 != 0 && (v54[0] & 1) == 0) {
             v34 = *(_QWORD*)(a1 + 568);
             ((void (*)(__int64, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                       __int64))GameRoutine_18ce260)(
+                       __int64))MovieVideoRenderer_18ce260)(
                 v34, *(unsigned int*)(v34 + 16), *(unsigned int*)(v34 + 24), 0,
                 *(unsigned int*)(v34 + 16),
                 (unsigned int)(*(_DWORD*)(v34 + 24) * *(_DWORD*)(v34 + 16)),
