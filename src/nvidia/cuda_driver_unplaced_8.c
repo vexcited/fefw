@@ -3,7 +3,7 @@
 #include "decomp/pseudo_float.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_98340();
+__int64 CudaDriverHr_98340();
 
 _DWORD* CudaDriverRoutine_1a28d0(unsigned int);
 _DWORD* CudaDriverRoutine_1abf10(_DWORD*, unsigned __int64, unsigned int);
@@ -2040,7 +2040,7 @@ __int64 cuda_driver_128f20(unsigned __int64 a1, __int64 a2, __int64 a3,
 __int64 cuda_driver_unplaced_8_129430(__int64 a1, __int64 a2)
 {
   if (a2 != 2) {
-    GameRoutine_98340(a1);
+    CudaDriverHr_98340(a1);
   }
   return 0;
 }
