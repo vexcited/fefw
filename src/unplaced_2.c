@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09be0(__int64, const char*);
-__int64 GameRoutine_1a0a670(__int64, const char*);
+__int64 strcpy_plt(__int64, const char*);
+__int64 strcat_plt(__int64, const char*);
 __int64 nn_fs_Commit(const char*);
 __int64 nn_fs_DeleteFile(const char*);
 extern char GameData_1a9f09e;
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 __int64 _657220(__int64 a1, char* a2);
 
 __int64 _657220(__int64 a1, char* a2)
@@ -54,9 +54,9 @@ __int64 _657220(__int64 a1, char* a2)
   else {
     v14 = &GameData_1a9f09e;
   }
-  GameRoutine_1a09be0((__int64)v17, v14);
-  strcpy((char*)v17 + GameRoutine_1a09c70((const char*)v17), ":/");
-  GameRoutine_1a0a670((__int64)v17, a2);
+  strcpy_plt((__int64)v17, v14);
+  strcpy((char*)v17 + strlen_plt((const char*)v17), ":/");
+  strcat_plt((__int64)v17, a2);
   result = nn_fs_DeleteFile((const char*)v17);
   if ((_DWORD)result == 0 && (*(_BYTE*)(a1 + 80) & 1) != 0) {
     if ((*(_BYTE*)(a1 + 56) & 1) != 0) {

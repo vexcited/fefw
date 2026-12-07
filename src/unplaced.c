@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09be0(_QWORD, _QWORD);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a0a670(_QWORD, _QWORD);
+__int64 strcpy_plt(_QWORD, _QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 strcat_plt(_QWORD, _QWORD);
 __int64 nn_fs_DeleteFile(_QWORD);
 extern char GameData_1a9f09e;
 __int64 _657350(__int64 a1, __int64 a2);
@@ -49,9 +49,9 @@ __int64 _657350(__int64 a1, __int64 a2)
   else {
     v12 = &GameData_1a9f09e;
   }
-  GameRoutine_1a09be0(v14, v12);
-  strcpy((char*)v14 + GameRoutine_1a09c70(v14), ":/");
-  GameRoutine_1a0a670(v14, a2);
+  strcpy_plt(v14, v12);
+  strcpy((char*)v14 + strlen_plt(v14), ":/");
+  strcat_plt(v14, a2);
   return nn_fs_DeleteFile(v14);
 }
 
