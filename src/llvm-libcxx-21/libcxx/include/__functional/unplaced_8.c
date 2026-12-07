@@ -8,8 +8,12 @@ __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_a738c0(__int64, __int64, int);
 __int64 GameHr_a73d40(__int64 result, __int64);
 __int64 gfx_render_a73e50(__int64 result, __int64);
-__int64 GameRoutine_b50b10(__int64*, const char*, __int64);
-__int64 GameRoutine_b50c60(__int64*, const char*, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj105EEENS0_15UnrecoveredDescILj105EEEEEPT_PKcRKT0_(
+    __int64*, const char*, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
+    __int64*, const char*, __int64);
 __int64 ResourceBuilder_b71ec0(__int64, __int64, _QWORD*, __int64);
 __int64 ResourceBuilder_b72830(_QWORD*, __int64, _QWORD*);
 __int64 SpotMgr_132ffa0(unsigned int*);
@@ -122,9 +126,13 @@ __int64 llvm_libcxx_21_libcxx_include___functional_ba71f0(__int64 a1,
   f_.v22[0] = 0x400000000LL;
   f_.v22[2] = 0x100000001LL;
   f_.v23 = 1;
-  v20[1] = GameRoutine_b50c60(a3, "SighaMapMask", (__int64)f_.v22);
+  v20[1] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
+          a3, "SighaMapMask", (__int64)f_.v22);
   DWORDn(f_.v22[0], sizeof(f_.v22[0]) / 4 - 1) = 20;
-  result = GameRoutine_b50b10(a3, "SightMapComposite", (__int64)f_.v22);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj105EEENS0_15UnrecoveredDescILj105EEEEEPT_PKcRKT0_(
+          a3, "SightMapComposite", (__int64)f_.v22);
   *v20 = result;
   return result;
 }

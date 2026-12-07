@@ -3,14 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 __int64 std___1___libcpp_verbose_abort(const char*, ...);
-void __attribute__((noreturn)) GameRoutine_60a1f0(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__120__throw_length_errorB8nn210108EPKc(_QWORD);
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a230();
 void __attribute__((noreturn)) String_60a250(const char* a1);
 
 void __attribute__((noreturn)) String_60a1d0()
 {
-  GameRoutine_60a1f0("basic_string");
+  _ZNSt3__120__throw_length_errorB8nn210108EPKc("basic_string");
 }
 
 void __attribute__((noreturn)) String_60a230()

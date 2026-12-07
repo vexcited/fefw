@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_289fa0(__int64);
-__int64 GameRoutine_2b4940(_QWORD);
-__int64 GameRoutine_2b4a10(_QWORD);
+__int64 _Z15GameStub_2b4940v(_QWORD);
+__int64 _Z15GameStub_2b4a10v(_QWORD);
 __int64 GameHr_2b4a20(_QWORD);
 __int64 SoundVoiceNX_14e360(_QWORD, _QWORD);
 __int64 nn_os_FinalizeMessageQueue(_QWORD);
@@ -15,7 +15,7 @@ __int64 nn_os_JamMessageQueue(_QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 extern __int64 GameData_2135418[3];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 SoundThread_Destructor(_QWORD* a1);
 __int64 SoundThread_2a1da0(__int64* a1);
 __int64 SoundThread_2a1de0_alt1(__int64 result) __asm__("SoundThread_2a1de0");
@@ -30,8 +30,8 @@ __int64 SoundThread_289fa0(__int64 a1);
 __int64 BaseNx_28b1a0(_QWORD);
 __int64 BaseNx_2a1860(void);
 __int64 BaseNx_2a18e0(_QWORD);
-__int64 GameRoutine_289fe0(_QWORD);
-__int64 GameRoutine_28b220(_QWORD, _QWORD);
+__int64 _Z15GameStub_289fe0m(_QWORD);
+__int64 _Z15GameStub_28b220m(_QWORD, _QWORD);
 __int64 GameRoutine_2a0ec0(_QWORD);
 __int64 GameRoutine_2a2020(__int64, int);
 __int64 GameHr_2ab960(_QWORD, _QWORD);
@@ -173,7 +173,7 @@ __int64 SoundThread_Destructor(_QWORD* a1)
   nn_os_FinalizeMutex(a1 + 109);
   nn_os_FinalizeMutex(a1 + 105);
   nn_os_FinalizeMessageQueue(a1 + 63);
-  return GameRoutine_2b4940(a1 + 1);
+  return _Z15GameStub_2b4940v(a1 + 1);
 }
 
 __int64 SoundThread_2a1c90(__int64 a1, int a2, __int64 a3, __int64 a4,
@@ -232,7 +232,7 @@ _DWORD* SoundThread_2a1de0(_DWORD* result)
       v2 = SoundVoiceNX_14e360_alt2();
       SoundThread_289fa0((__int64)v2);
     }
-    GameRoutine_2b4a10(v1 + 8);
+    _Z15GameStub_2b4a10v(v1 + 8);
     result = GameRoutine_2b4a20_alt1((_DWORD*)(v1 + 8));
     *(_DWORD*)(v1 + 1048) = 0;
     *(_BYTE*)(v1 + 1052) = 0;
@@ -793,7 +793,7 @@ __int64 SoundThread_Unknown2(__int64 a1)
     (*(void (**)(__int64))(a1 + 1112))(a1 + 1328);
     while (1) {
       v20 = SoundVoiceNX_14e360_alt2();
-      v21 = GameRoutine_28b220(v20, 100000000);
+      v21 = _Z15GameStub_28b220m(v20, 100000000);
       v22 = (atomic_uint*)(a1 + 1424);
       if ((v21 & 1) != 0) {
         break;
@@ -855,7 +855,7 @@ __int64 SoundThread_Unknown2(__int64 a1)
     (*(void (**)(__int64))(a1 + 1112))(a1 + 1264);
     *(_QWORD*)(a1 + 1432) = *(_QWORD*)(a1 + 1440);
     v8 = SoundVoiceNX_14e360_alt2();
-    v9 = GameRoutine_289fe0(v8);
+    v9 = _Z15GameStub_289fe0m(v8);
     v10 = *(void (**)(__int64))(a1 + 1112);
     *(_QWORD*)(a1 + 1440) = v9;
     v10(a1 + 1272);
@@ -891,8 +891,8 @@ void SoundThread_DeletingDestructor(_QWORD* a1)
   nn_os_FinalizeMutex(a1 + 109);
   nn_os_FinalizeMutex(a1 + 105);
   nn_os_FinalizeMessageQueue(a1 + 63);
-  GameRoutine_2b4940(a1 + 1);
-  GameRoutine_651250(a1, 0x5A8u);
+  _Z15GameStub_2b4940v(a1 + 1);
+  _ZdlPvm(a1, 0x5A8u);
 }
 
 #pragma GCC visibility pop

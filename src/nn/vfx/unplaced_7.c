@@ -9,7 +9,7 @@ __int64 CalculateAllocatedSizeHeap_5c78c0(__int64, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_5dec60(unsigned __int8*);
 __int64 GameHr_5fcb50(__int64);
-__int64 GameRoutine_5fcb70(_QWORD);
+__int64 _Z15GameStub_5fcb70v(_QWORD);
 __int64 GameHr_5fcb80(__int64 result, __int64, __int64);
 extern _DWORD GameData_1a82cf0[4];
 extern _DWORD GameData_1a82d60[4];
@@ -1189,7 +1189,7 @@ LABEL_145:
     memcpy_plt(result + v189, *(_QWORD*)(a1 + 16), 0x750u);
     v208 = *(_QWORD*)(a1 + 32);
     GameHr_5fcb80(v208, *(_QWORD*)(a1 + 40), 1872);
-    result = GameRoutine_5fcb70(v208);
+    result = _Z15GameStub_5fcb70v(v208);
   }
   if (*(_QWORD*)(a1 + 824) != 0) {
     v209 = *(_QWORD*)(a1 + 48);
@@ -1228,7 +1228,7 @@ LABEL_145:
       v211[13] = v222;
       v225 = *(_QWORD*)(a1 + 32);
       GameHr_5fcb80(v225, *(_QWORD*)(a1 + 48), 128);
-      result = GameRoutine_5fcb70(v225);
+      result = _Z15GameStub_5fcb70v(v225);
     }
   }
   if (*(_QWORD*)(a1 + 768) != 0) {
@@ -1238,7 +1238,7 @@ LABEL_145:
       memcpy_plt(result + v226, *(_QWORD*)(a1 + 768), *(_QWORD*)(a1 + 776));
       v227 = *(_QWORD*)(a1 + 32);
       GameHr_5fcb80(v227, *(_QWORD*)(a1 + 56), *(_QWORD*)(a1 + 776));
-      result = GameRoutine_5fcb70(v227);
+      result = _Z15GameStub_5fcb70v(v227);
     }
   }
   if (*(_BYTE*)(a1 + 3) == 1) {
@@ -1411,7 +1411,7 @@ LABEL_145:
       }
       v252 = *(_QWORD*)(a1 + 32);
       GameHr_5fcb80(v252, *(_QWORD*)(a1 + 64), 288);
-      return GameRoutine_5fcb70(v252);
+      return _Z15GameStub_5fcb70v(v252);
     }
   }
   return result;

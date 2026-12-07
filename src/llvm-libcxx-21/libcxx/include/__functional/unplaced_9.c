@@ -6,8 +6,12 @@ _QWORD* MapAnimModule_c08ee0(__int64, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 CharacterSound_1095750(PSEUDO_X8, __int64, const char*, long double);
 __int64* EntityObject_817440(__int64);
-__int64* GameRoutine_c0b080(_QWORD*, __int64*);
-__int64* GameRoutine_c0b220(_QWORD*, __int64*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, __int64*);
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+    _QWORD*, __int64*);
 __int64 MapAnimModule_c08540(__int64, __int64, __int64, unsigned int, float);
 __int64 MapAnimModule_c09040(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -84,14 +88,17 @@ __int64 llvm_libcxx_21_libcxx_include___functional_817140(__int64 a1,
           (MapAnimModule_c09040((__int64)v3, (__int64)"Done", 4u) & 1) == 0) {
         v22[0] = (__int64)"Done";
         v22[1] = 4;
-        v7 = GameRoutine_c0b080(v3 + 8, v22);
+        v7 =
+            _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+                v3 + 8, v22);
         if (v7 == nullptr ||
             (v7[8] == 0 ? (v8 = v7[9] == 0) : (v8 = false),
              v8 ? (v9 = v7[10] == 0) : (v9 = false),
              v9 ? (v10 = v7[11] == 0) : (v10 = false), v10 && v7[12] == 0)) {
           v22[0] = (__int64)"Done";
           v22[1] = 4;
-          if (GameRoutine_c0b220(v3 + 13, v22) == nullptr) {
+          if (_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+                  v3 + 13, v22) == nullptr) {
             return 1;
           }
         }
@@ -116,14 +123,17 @@ __int64 llvm_libcxx_21_libcxx_include___functional_817140(__int64 a1,
       (MapAnimModule_c09040((__int64)v3, (__int64)"Done", 4u) & 1) == 0) {
     v22[0] = (__int64)"Done";
     v22[1] = 4;
-    v14 = GameRoutine_c0b080(v3 + 8, v22);
+    v14 =
+        _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+            v3 + 8, v22);
     if (v14 == nullptr ||
         (v14[8] == 0 ? (v15 = v14[9] == 0) : (v15 = false),
          v15 ? (v16 = v14[10] == 0) : (v16 = false),
          v16 ? (v17 = v14[11] == 0) : (v17 = false), v17 && v14[12] == 0)) {
       v22[0] = (__int64)"Done";
       v22[1] = 4;
-      if (GameRoutine_c0b220(v3 + 13, v22) == nullptr) {
+      if (_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
+              v3 + 13, v22) == nullptr) {
         return 1;
       }
     }

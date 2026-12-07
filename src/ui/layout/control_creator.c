@@ -5,7 +5,7 @@
 __int64 DrawInfo_576900(_QWORD, _QWORD);
 __int64 DrawInfo_576950(_QWORD);
 __int64 DrawInfo_5769a0(_QWORD, _QWORD);
-__int64 GameRoutine_1363060();
+__int64 _Z16GameStub_1363060m();
 __int64 GameRoutine_136b660(_QWORD, _QWORD);
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_55db20(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -34,7 +34,8 @@ extern __int64* GameData_2130ea0;
 extern __int64* game_g_frame_clock_ptr[3];
 extern int GameData_22416f8;
 extern int* GameData_2132268[2];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ControlCreator_1362940(__int64 a1);
 __int64 ControlCreator_1362b00(_QWORD* a1, __int64 a2);
 __int64 ControlCreator_1362b40(__int64 result);
@@ -71,8 +72,8 @@ __int64 Pane_5902c0_alt1(__int64 result, __int64,
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void Pane_58f7c0_alt1(__int64, __int64, char) __asm__("Pane_58f7c0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -340,7 +341,7 @@ __int64 ControlCreator_1362b40(__int64 result)
     ControlCreator_136b660_alt1((__int64*)(ui_Manager_instance_ + 1264),
                                 v1 + 80);
     MultiArcResourceAccessor_Unknown4_alt1(v1 + 80,
-                                           (__int64)GameRoutine_1363060, 0);
+                                           (__int64)_Z16GameStub_1363060m, 0);
     result = MultiArcResourceAccessor_Unknown7_alt1(v1 + 80, v2 + 568);
     v18 = *(__int64**)(v1 + 56);
     v19 = *(__int64**)(v1 + 64);

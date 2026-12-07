@@ -6,8 +6,8 @@ _BYTE* ControlCreator_1363080(_BYTE* result, unsigned int);
 __int64 ControlCreator_1362b40(__int64 result);
 __int64 GameRoutine_13636c0(__int64 result);
 __int64 GameHr_1369840(_QWORD);
-__int64 GameRoutine_606390(_QWORD);
-__int64 GameRoutine_606500(_QWORD);
+__int64 _Z15GameStub_606390v(_QWORD);
+__int64 _Z15GameStub_606500v(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
@@ -168,8 +168,8 @@ LABEL_32:
             if (v22 != 0) {
               (*(void (**)(__int64))(*(_QWORD*)v22 + 8LL))(v22);
             }
-            GameRoutine_606500(v21 + 58);
-            GameRoutine_606390(v21 + 4);
+            _Z15GameStub_606500v(v21 + 58);
+            _Z15GameStub_606390v(v21 + 4);
             v23 = *((_QWORD*)v21 + 1);
             *((_QWORD*)v21 + 1) = 0;
             if (v23 != 0) {
@@ -203,8 +203,8 @@ LABEL_56:
         if (v28 != 0) {
           (*(void (**)(__int64))(*(_QWORD*)v28 + 8LL))(v28);
         }
-        GameRoutine_606500(v26 + 232);
-        GameRoutine_606390(v26 + 16);
+        _Z15GameStub_606500v(v26 + 232);
+        _Z15GameStub_606390v(v26 + 16);
         v29 = *(_QWORD*)(v26 + 8);
         *(_QWORD*)(v26 + 8) = 0;
         if (v29 != 0) {

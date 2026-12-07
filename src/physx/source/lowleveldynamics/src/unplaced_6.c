@@ -19,8 +19,12 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
 __attribute__((swiftcall)) void physx_Dy_SpatialMatrix_getInverse(PSEUDO_X8,
                                                                   float*);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 GameRoutine_2e9a80(__int64, _QWORD*);
-__int64 GameRoutine_33f400(__int64, _QWORD*);
+__int64
+_ZN5physx7PxArrayIPhNS_21PxReflectionAllocatorIS1_EEE15growAndPushBackERKS1_(
+    __int64, _QWORD*);
+__int64
+_ZN5physx7PxArrayIPNS_2Dy19BlockBasedAllocator14AllocationPageENS_21PxReflectionAllocatorIS4_EEE15growAndPushBackERKS4_(
+    __int64, _QWORD*);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 PxGetFoundation();
 __int64 physx_Dy_FeatherstoneArticulation_allocateScratchSpatialData(
@@ -1544,7 +1548,8 @@ void physx_source_lowleveldynamics_src_337a60(__int64 a1, float* a2, _QWORD* a3,
     v42 = *(_DWORD*)(v9 + 20);
     v83_.v83 = v38;
     if ((v42 & 0x7FFFFFFFu) <= (unsigned int)v36) {
-      GameRoutine_2e9a80(v9 + 8, &v83_.v83);
+      _ZN5physx7PxArrayIPhNS_21PxReflectionAllocatorIS1_EEE15growAndPushBackERKS1_(
+          v9 + 8, &v83_.v83);
       v38 = v83_.v83;
       v39 = physx_PxGeometryQuery_computeGeomBounds(*(_QWORD*)v9);
       v40 = a1;
@@ -2387,7 +2392,8 @@ void physx_source_lowleveldynamics_src_338480(__int64 a1, _QWORD* a2)
     v16 = *(_DWORD*)(v4 + 20);
     v107_.v107 = v14;
     if ((v16 & 0x7FFFFFFFu) <= (unsigned int)v11) {
-      GameRoutine_2e9a80(v4 + 8, &v107_.v107),
+      _ZN5physx7PxArrayIPhNS_21PxReflectionAllocatorIS1_EEE15growAndPushBackERKS1_(
+          v4 + 8, &v107_.v107),
           v72 = COERCE_AS(__typeof__(v72),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v74 = COERCE_AS(__typeof__(v74),
@@ -3022,7 +3028,8 @@ __int64 physx_source_lowleveldynamics_src_33f0f0(__int64 a1, int a2)
     *(_DWORD*)(v14 + 0x8000) = 0;
     v15 = *(unsigned int*)(a1 + 24);
     if ((*(_DWORD*)(a1 + 28) & 0x7FFFFFFFu) <= (unsigned int)v15) {
-      GameRoutine_33f400(a1 + 16, v3);
+      _ZN5physx7PxArrayIPNS_2Dy19BlockBasedAllocator14AllocationPageENS_21PxReflectionAllocatorIS4_EEE15growAndPushBackERKS4_(
+          a1 + 16, v3);
       v16 = *(_DWORD*)(a1 + 24);
     }
     else {

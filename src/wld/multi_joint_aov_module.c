@@ -11,7 +11,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MultiJointAOVModule_Destructor_alt1(__int64 a1) __asm__(
     "MultiJointAOVModule_Destructor");
 __int64 MultiJointAovModule_a71220(__int64 result, _QWORD* a2);
-_QWORD* GameRoutine_a710d0(__int64*, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+    __int64*, _QWORD*);
 __int64 GameRoutine_19a7490(__int64);
 __int64 GameHr_c35c00(__int64 result, float*, __int64, char);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -31,7 +33,7 @@ extern __int64 (*GameData_1fd1da8[])();
 extern __int64 GameData_212c638;
 extern int* GameData_212df08;
 float32x4_t gfx_render_b3bca0(float*, float32x4_t*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_c35be0();
 void __attribute__((noreturn)) GameRoutine_c36b60();
 void __attribute__((noreturn)) GameRoutine_c36b80();
@@ -473,8 +475,8 @@ LABEL_10:
                       v121 = *(_QWORD*)(a1 + 56);
                       v122 = v120;
                       if (v121 != 0) {
-                        GameRoutine_a710d0((__int64*)(v121 + 264),
-                                           (_QWORD*)(a1 + 72));
+                        _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+                            (__int64*)(v121 + 264), (_QWORD*)(a1 + 72));
                       }
                       if (atomic_fetch_add((atomic_ullong* volatile)(v122 + 8),
                                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -557,7 +559,7 @@ LABEL_10:
                   }
                   if (v78 >> 60 != 0) {
                   LABEL_106:
-                    GameRoutine_60a210();
+                    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
                   }
                   v79 = fw_memory_HeapManager_Allocate(
                       *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v78, 16, 0);
@@ -1161,7 +1163,7 @@ void MultiJointAOVModule_Unknown7(__int64 a1)
           }
           if (v22 != 0) {
             if (v22 >> 61 != 0) {
-              GameRoutine_60a210(),
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                   v17 = COERCE_AS(__typeof__(v17),
                                   PSEUDO_REGISTER(__n128, "v1", "=w"));
             }

@@ -6,7 +6,7 @@ __int64 GameHr_2a6df0(_QWORD);
 __int64 GameHr_2a70d0(_QWORD, _QWORD);
 __int64 GameHr_2a7620(_QWORD);
 __int64 GameHr_2a76e0(__int64);
-__int64 GameRoutine_2a9e00(_QWORD);
+__int64 _Z15GameStub_2a9e00m(_QWORD);
 unsigned __int64 GameHr_2a5720(unsigned __int64 result, int);
 unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
                                    unsigned __int64 a3);
@@ -46,7 +46,7 @@ unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
         if (*(_DWORD*)(v10 + v5 - 64) != 3) {
           v12 = *(_QWORD*)(v11 - 116);
           v13 = *(_QWORD*)(v11 - 100);
-          v14 = GameRoutine_2a9e00(*(_QWORD*)(v10 + 400));
+          v14 = _Z15GameStub_2a9e00m(*(_QWORD*)(v10 + 400));
           result = GameHr_2a5720(v13, v14);
           if (a2 <= v12 + result && a3 >= *(_QWORD*)(v11 - 116)) {
             goto LABEL_4;
@@ -57,7 +57,7 @@ unsigned __int64 Disposer_Unknown2(unsigned __int64 result, unsigned __int64 a2,
         if (*(_DWORD*)(v15 + v5) != 3) {
           v17 = *(_QWORD*)(v16 - 52);
           v18 = *(_QWORD*)(v16 - 36);
-          v19 = GameRoutine_2a9e00(*(_QWORD*)(v15 + 400));
+          v19 = _Z15GameStub_2a9e00m(*(_QWORD*)(v15 + 400));
           result = GameHr_2a5720(v18, v19);
           if (a2 <= v17 + result && a3 >= *(_QWORD*)(v16 - 52)) {
           LABEL_4:

@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2af380(_QWORD);
+__int64 _Z15GameStub_2af380v(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 extern __int64 GameData_2134718[24];
 extern __int64* snd_g_memory_ptr[2];
@@ -137,7 +137,7 @@ __int64 FxFFT_Destructor(_QWORD* a1)
   if (v20 != 0) {
     (*(void (**)(__int64, _QWORD))(*(_QWORD*)*v4 + 24LL))(*v4, (_QWORD)v20);
   }
-  return GameRoutine_2af380(a1);
+  return _Z15GameStub_2af380v(a1);
 }
 
 __int64 FxFFT_Unknown5(__int64 result, __int64 a2, int* a3)

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_19e10();
-__int64 GameRoutine_3df80(_QWORD, _QWORD);
-__int64 GameRoutine_4e800(__int64, __int64, unsigned int);
+__int64 _ZN5spine12SkeletonData13findAnimationERKNS_6StringE(_QWORD, _QWORD);
+__int64 _ZN5spine11SpineObjectnwEmPKci(__int64, __int64, unsigned int);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 spine_AnimationState_setCurrent(__int64, unsigned __int64, __int64,
                                         char);
@@ -144,7 +144,7 @@ __int64 spine_11800(__int64* a1, unsigned __int64 a2, __int64 a3, char a4)
   v15 = a4 & 1;
   if (v14 == 0) {
   LABEL_8:
-    v16 = GameRoutine_4e800(
+    v16 = _ZN5spine11SpineObjectnwEmPKci(
         272, (__int64)"/Program/Externals/Spine/include\\spine/Pool.h", 0x39u);
     spine_TrackEntry_TrackEntry(v16);
     goto LABEL_19;

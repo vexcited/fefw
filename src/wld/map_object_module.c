@@ -23,7 +23,8 @@ extern __int64 (*wld_MapObjectModule_vtable[])();
 extern __int64 GameData_21fdde0;
 extern __int64 GameData_21fdde8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a5dcd0(_QWORD);
 __int64 MapObjectModule_Destructor(__int64 result);
 __int64 MapObjectModule_a7d220(__int64 result);
@@ -52,8 +53,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameHr_a5aca0(__int64);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_a5dcd0_alt1() __asm__("GameRoutine_a5dcd0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -63,7 +64,9 @@ __int64* MapObjectModule_a7dcc0(__int64 a1);
 extern _QWORD GameData_21fdd90_alt1[] __asm__("GameData_21fdd90");
 void GameHr_a5cc60(_QWORD*, unsigned __int8**);
 void MapObjectModule_a7d780(__int64 a1);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* Manager_66cc20(__int64*, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -786,7 +789,8 @@ void MapObjectModule_a7d8a0(__int64 a1, _QWORD* a2)
       SpineModel_64dde0((__int64*)(a1 + 248), v25, v26);
     }
     else if ((v15 & 1) != 0) {
-      GameRoutine_64df20((_QWORD*)(a1 + 248), a2[2], a2[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          (_QWORD*)(a1 + 248), a2[2], a2[1]);
     }
     else {
       v16 = *a2;

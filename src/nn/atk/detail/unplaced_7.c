@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_283c20(_QWORD);
-bool GameRoutine_283cd0(__int64);
+__int64 _Z15GameStub_283c20m(_QWORD);
+bool _Z15GameStub_283cd0m(__int64);
 extern __int64 (*nn_atk_detail_driver_OpusDecoderImpl_vtable[])();
 extern __int64 (*nn_atk_detail_driver_OpusDecoder_vtable[])();
 extern __int64 (*nn_codec_OpusDecoder_vtable[])();
@@ -66,11 +66,11 @@ __int64 nn_atk_detail_2a9ac0(__int64 a1, __int64 a2)
   if (result == 0) {
     return result;
   }
-  result = ((__int64 (*)(__int64))GameRoutine_283cd0)(result);
+  result = ((__int64 (*)(__int64))_Z15GameStub_283cd0m)(result);
   if (a2 == 0 || (result & 1) == 0) {
     return result;
   }
-  v49 = GameRoutine_283c20(*(_QWORD*)(a1 + 352));
+  v49 = _Z15GameStub_283c20m(*(_QWORD*)(a1 + 352));
   result = a1;
   v50 = a2;
   v2 = *(unsigned __int8*)(a2 + 192);

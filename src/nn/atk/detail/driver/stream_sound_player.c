@@ -12,7 +12,7 @@ __int64 GameHr_29bb30(_QWORD);
 __int64 GameHr_29bb80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_29bd80(_QWORD);
 __int64 GameHr_29df20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_29e5b0(_QWORD);
+__int64 _Z15GameStub_29e5b0m(_QWORD);
 __int64 GameHr_29e740(_QWORD, __int64);
 __int64 GameHr_29e780(_QWORD);
 __int64 StreamSoundPrefetchFileReader_Destructor(_QWORD);
@@ -117,13 +117,13 @@ __int64 BaseNx_2a83b0(__int64 result, int);
 __int64 BaseNx_2a9930(__int64, unsigned int, __int64);
 __int64 BaseNx_2a9ba0(__int64, __int64);
 __int64 GameHr_283930(__int64);
-__int64 GameRoutine_283ab0(_QWORD);
-__int64 GameRoutine_283c30(_QWORD);
-__int64 GameRoutine_283c60(_QWORD);
-__int64 GameRoutine_2a8ae0(_QWORD, _QWORD);
+__int64 _Z15GameStub_283ab0m(_QWORD);
+__int64 _Z15GameStub_283c30m(_QWORD);
+__int64 _Z15GameStub_283c60m(_QWORD);
+__int64 _Z15GameStub_2a8ae0mm(_QWORD, _QWORD);
 __int64 nn_atk_detail_2a9ac0(__int64, __int64);
 __int64 nn_atk_detail_2a9b20(__int64, __int64);
-__int64 GameRoutine_2a9ec0(_QWORD, _QWORD);
+__int64 _Z15GameStub_2a9ec0mj(_QWORD, _QWORD);
 __int64 nn_detail_UnexpectedDefaultImpl(_QWORD);
 __int64 rcContext_doStopTimer_283cf0(_QWORD);
 void BaseNx_2a99e0(__int64, __int64);
@@ -156,7 +156,7 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt2(__int64) __asm__("nn_os_UnlockMutex");
 extern __int16 GameData_219d138;
 __int64 StreamSoundPlayer_298260(__int64 a1, __int64 a2);
-void GameRoutine_6512d0(__int64);
+void _ZdlPvmSt11align_val_t(__int64);
 void StreamSoundPlayer_DeletingDestructor_2977f0(_QWORD* a1);
 void StreamSoundPlayer_DeletingDestructor_297830(__int64 a1);
 __int64 BaseNx_29e640_alt1(__int64) __asm__("BaseNx_29e640");
@@ -190,7 +190,7 @@ __int64 StreamSoundPlayer_Destructor(_QWORD* a1)
 void StreamSoundPlayer_DeletingDestructor_2977f0(_QWORD* a1)
 {
   StreamSoundPlayer_Destructor(a1);
-  GameRoutine_6512d0((__int64)a1);
+  _ZdlPvmSt11align_val_t((__int64)a1);
 }
 
 void StreamSoundPlayer_DeletingDestructor_297830(__int64 a1)
@@ -199,7 +199,7 @@ void StreamSoundPlayer_DeletingDestructor_297830(__int64 a1)
 
   v1 = a1 - 200;
   StreamSoundPlayer_Destructor((_QWORD*)(a1 - 200));
-  GameRoutine_6512d0(v1);
+  _ZdlPvmSt11align_val_t(v1);
 }
 
 __int64 StreamSoundPlayer_Unknown2(__int64 a1, __int64 a2, __int64 a3)
@@ -1217,7 +1217,7 @@ __int64 StreamSoundPlayer_2987b0(__int64 a1, __int64 a2)
         *(_BYTE*)(a1 + 369) = StreamSoundPrefetchFileReader_29e940(v19) & 1;
         v9 = *(_QWORD*)(a1 + 256);
         if (v9 != 0 && (GameHr_29df20(v9 + 896, v19, a1 + 320) & 1) != 0) {
-          if ((GameRoutine_29e5b0(*(_QWORD*)(a1 + 256) + 896LL) & 1) != 0) {
+          if ((_Z15GameStub_29e5b0m(*(_QWORD*)(a1 + 256) + 896LL) & 1) != 0) {
             goto LABEL_10;
           }
           (*(void (**)(__int64, _QWORD))(*(_QWORD*)a1 + 56LL))(a1, 0);
@@ -3158,7 +3158,7 @@ __int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2, double a3,
           v83 = *(unsigned __int8*)(a2 + 24);
           if (v83 == 2) {
             if ((_DWORD)v78 == 1) {
-              GameRoutine_2a9ec0(v82, 2);
+              _Z15GameStub_2a9ec0mj(v82, 2);
               v126_.v132 = v118_.v124;
               v126_.v133 = v118_.v125;
               v126_.v131 = v118_.v123;
@@ -3179,7 +3179,7 @@ __int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2, double a3,
               if ((_DWORD)v78 != 0) {
                 goto LABEL_41;
               }
-              GameRoutine_2a9ec0(v82, 1);
+              _Z15GameStub_2a9ec0mj(v82, 1);
               v126_.v131 = v118_.v123;
               v126_.v132 = v118_.v124;
               v126_.v133 = v118_.v125;
@@ -3189,7 +3189,7 @@ __int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2, double a3,
               v126_.v126 = v118_.v118;
               v126_.v127 = v118_.v119;
             }
-            result = GameRoutine_2a8ae0(v82, &v126_.v126);
+            result = _Z15GameStub_2a8ae0mm(v82, &v126_.v126);
             v117 = *(_QWORD*)(v10 + 184);
             if (v117 != 0) {
               result = StreamSoundPlayer_29af00(result, v117, v82, v78,
@@ -3197,13 +3197,13 @@ __int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2, double a3,
             }
           }
           else if (v83 == 1) {
-            GameRoutine_2a9ec0(v82, 0);
-            GameRoutine_2a8ae0(v82, &v118_.v118);
+            _Z15GameStub_2a9ec0mj(v82, 0);
+            _Z15GameStub_2a8ae0mm(v82, &v118_.v118);
             result = *(_QWORD*)(v10 + 184);
             if (result != 0) {
-              v84 = GameRoutine_283ab0(result);
+              v84 = _Z15GameStub_283ab0m(result);
               BaseNx_2a99e0(v82, v84);
-              v85 = GameRoutine_283c30(*(_QWORD*)(v10 + 184));
+              v85 = _Z15GameStub_283c30m(*(_QWORD*)(v10 + 184));
               nn_atk_detail_2a9ac0(v82, v85);
               v86 = rcContext_doStopTimer_283cf0(*(_QWORD*)(v10 + 184));
               BaseNx_2a9ba0(v82, v86);
@@ -3330,11 +3330,11 @@ __int64 StreamSoundPlayer_29af00(__int64 a1, __int64 a2, __int64 a3, int a4,
     __int64 v40;
   } v26_;
 
-  v9 = GameRoutine_283ab0(a2);
+  v9 = _Z15GameStub_283ab0m(a2);
   BaseNx_2a99e0(a3, v9);
   v10 = rcContext_doStopTimer_283cf0(a2);
   BaseNx_2a9ba0(a3, v10);
-  if (GameRoutine_283c30(a2) != 0) {
+  if (_Z15GameStub_283c30m(a2) != 0) {
     v26_.v39 = 0;
     v26_.v40 = 0;
     v26_.v37 = 0;
@@ -3350,7 +3350,7 @@ __int64 StreamSoundPlayer_29af00(__int64 a1, __int64 a2, __int64 a3, int a4,
     v26_.v28 = (__typeof__(v26_.v28)){0};
     v26_.v26 = 0;
     memset(v26_.v27, 0, sizeof(v26_.v27));
-    v11 = GameRoutine_283c60(a2);
+    v11 = _Z15GameStub_283c60m(a2);
     memcpy_alt1((__int64)&v26_.v26, v11, 0xC0u);
     if (a4 == 1 && a5 == 1) {
       v12 = v26_.v34[1];
@@ -3374,10 +3374,10 @@ __int64 StreamSoundPlayer_29af00(__int64 a1, __int64 a2, __int64 a3, int a4,
       v26_.v33 = v26_.v40;
       v26_.v40 = 0;
     }
-    v14 = GameRoutine_283c30(a2);
+    v14 = _Z15GameStub_283c30m(a2);
     return nn_atk_detail_2a9b20(a3, v14);
   }
-  v16 = GameRoutine_283c30(a2);
+  v16 = _Z15GameStub_283c30m(a2);
   nn_atk_detail_2a9ac0(a3, v16);
   result = GameHr_283930(a2);
   if ((int)result < 1) {

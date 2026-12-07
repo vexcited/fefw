@@ -23,7 +23,7 @@ float atan2f_plt(float, float);
 void GameHr_1943530(_QWORD*, int);
 void LODAdjuster_a9b870(_QWORD*);
 void LODAdjuster_a9bd00(__int64*, unsigned __int64, _QWORD*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) GameRoutine_66df80();
 void __attribute__((noreturn)) GameRoutine_a9bcd0();

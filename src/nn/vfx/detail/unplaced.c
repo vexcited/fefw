@@ -4,9 +4,9 @@
 
 __int64 BufferAllocator_5b4450(_QWORD, _QWORD, _QWORD);
 __int64 CalculateAllocatedSizeHeap_5b7620(_QWORD*, __int64);
-__int64 GameRoutine_5b4770(_QWORD, _QWORD);
-__int64 GameRoutine_5c02b0(_QWORD, _QWORD);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5b4770mj(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameHr_5d24a0(_QWORD);
 __int64 GameHr_5d2520(_QWORD, _QWORD);
 __int64 GameHr_5d2530(_QWORD, _QWORD);
@@ -15,7 +15,7 @@ extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;
 extern __int128 GameData_1a837f0;
-int* GameRoutine_5c52e0();
+int* _Z15GameStub_5c52e0v();
 __int64 nn_vfx_detail_5b4f80(__int64 a1, int a2, int a3, int a4, int a5, int a6,
                              __int64 a7);
 int* nn_vfx_detail_5b5240(__int64 a1);
@@ -47,7 +47,7 @@ __int64 nn_vfx_detail_5b4f80(__int64 a1, int a2, int a3, int a4, int a5, int a6,
   v7 = *(_QWORD**)(a1 + 32);
   v8 = *(_QWORD*)(v7[19] + 8LL * a4);
   if (v8 == 0 || (*(_BYTE*)(v8 + 9) & 1) == 0) {
-    GameRoutine_5c02c0(
+    _Z15GameStub_5c02c0v(
         "The Resource is not found in VfxSystem. ResourceId : %d.\n", a4);
     return 0;
   }
@@ -65,9 +65,9 @@ __int64 nn_vfx_detail_5b4f80(__int64 a1, int a2, int a3, int a4, int a5, int a6,
       goto LABEL_10;
     }
   LABEL_8:
-    GameRoutine_5c02c0("The EmitterSet is not found in this resource. "
-                       "EmitterSet Id : %d. ResourceId : %d\n",
-                       a2, a4);
+    _Z15GameStub_5c02c0v("The EmitterSet is not found in this resource. "
+                         "EmitterSet Id : %d. ResourceId : %d\n",
+                         a2, a4);
     return 0;
   }
   *(_QWORD*)(a1 + 568) = v10;
@@ -94,7 +94,7 @@ LABEL_10:
           }
         }
       LABEL_19:
-        GameRoutine_5c02c0("EmitterResource Setup Failed.\n");
+        _Z15GameStub_5c02c0v("EmitterResource Setup Failed.\n");
         return 0;
       }
     LABEL_12:
@@ -205,7 +205,7 @@ int* nn_vfx_detail_5b5240(__int64 a1)
   __int128 v14;
 
   *(_DWORD*)(a1 + 364) = **(_DWORD**)(a1 + 568);
-  result = GameRoutine_5c52e0();
+  result = _Z15GameStub_5c52e0v();
   v3 = result[2];
   v4 = result[3];
   v5 = *result ^ (*result << 11);
@@ -338,14 +338,14 @@ unsigned __int8* nn_vfx_detail_5b5430(_QWORD* a1, __int64 a2, int a3,
         *((_QWORD*)v11 + 124) = v22 + 88LL * (unsigned int)v21 + 2272;
       }
       else {
-        GameRoutine_5c02c0(
+        _Z15GameStub_5c02c0v(
             "CustomAction Callback is not established. CustomActionID : %d\n",
             v20);
       }
     }
     else {
       *((_QWORD*)v11 + 15) = a1;
-      GameRoutine_5c02b0(v11, 16);
+      _Z15GameStub_5c02b0v(v11, 16);
     }
     goto LABEL_18;
   }
@@ -355,7 +355,7 @@ unsigned __int8* nn_vfx_detail_5b5430(_QWORD* a1, __int64 a2, int a3,
     v18 = v16 + 88LL * (unsigned int)v17 + 2272;
     goto LABEL_9;
   }
-  GameRoutine_5c02c0(
+  _Z15GameStub_5c02c0v(
       "CustomShader Callback is not established. CustomShaderID : %d\n", v15);
   v20 = *(_DWORD*)(*(_QWORD*)(a2 + 16) + 2400LL);
   v21 = (unsigned int)(v20 - 1);
@@ -366,7 +366,7 @@ LABEL_18:
   if ((nn_5b2f80((__int64)v11, *a1, (__int64)a1, a2, a3, a1[60], a4) & 1) !=
       0) {
     GameHr_5d2520(a1[4], v11);
-    GameRoutine_5b4770(v11, *(unsigned int*)(*(_QWORD*)(a2 + 16) + 1892LL));
+    _Z15GameStub_5b4770mj(v11, *(unsigned int*)(*(_QWORD*)(a2 + 16) + 1892LL));
     v23 = *v11;
     *((_DWORD*)v11 + 8) = a5;
     if (v23 != 0) {
@@ -422,7 +422,7 @@ LABEL_18:
   }
   v27 = v11[6];
   if (v11[6] != 0) {
-    GameRoutine_5c02c0("Emitter Initialize Failed.\n");
+    _Z15GameStub_5c02c0v("Emitter Initialize Failed.\n");
   }
   BufferAllocator_5b4450(v11, *a1, v27 == 0);
   GameHr_5d2530(a1[4], v11);

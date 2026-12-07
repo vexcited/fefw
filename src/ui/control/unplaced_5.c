@@ -4,7 +4,9 @@
 
 _QWORD* Element_1886290(__int64, const char**);
 __attribute__((swiftcall)) void Element_1885a60(PSEUDO_X8, _QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_9d52c0(PSEUDO_X8, __int64, __int64);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+    PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void Layout_1363f00(PSEUDO_X8, __int64, __int64);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64* ui_control_18883e0(__int64, unsigned __int8*, char*);
@@ -73,9 +75,10 @@ extern __int64 GameData_21f1dc0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
-void GameRoutine_d9e4e0(__int64*, unsigned __int64);
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj42EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
 void __attribute__((noreturn)) GameRoutine_16176c0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 ui_control_8b76c0();
@@ -193,7 +196,8 @@ void ui_control_1885260(__int64 a1, __int64 a2)
   if (v4 == 1) {
     v4 = 2;
   LABEL_17:
-    GameRoutine_d9e4e0((__int64*)a1, v4);
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj42EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+        (__int64*)a1, v4);
     goto LABEL_18;
   }
   if ((v4 & (v4 - 1)) != 0) {
@@ -387,7 +391,7 @@ void ui_control_18855c0(_QWORD* a1, _QWORD* a2)
         v30 = v28;
       }
       if (v30 >> 60 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v31 = fw_memory_g_heap_manager_ptr;
       v32 = fw_memory_HeapManager_Allocate(
@@ -561,7 +565,8 @@ __int64 ui_control_188d7a0(__int64* a1)
       } while (v17 != v5 && v17 != nullptr);
       if (v17 != nullptr) {
       LABEL_72:
-        GameRoutine_9d52c0((void*)((__int64*)&v36_.v36), a1[10], (__int64)v16);
+        _ZN2ui6Layout10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+            (void*)((__int64*)&v36_.v36), a1[10], (__int64)v16);
         v19 = v36_.v36;
         v20 = v36_.v37;
         v21 = a1[138];

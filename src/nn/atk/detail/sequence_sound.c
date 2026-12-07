@@ -11,7 +11,7 @@ __int64 GameHr_2a1860(_QWORD, _QWORD);
 __int64 SequenceSoundPlayer_Destructor(_QWORD);
 extern __int64 (*nn_atk_detail_BasicSound_vtable[])(void);
 extern __int64* GameData_2135320[3];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 SequenceSound_Unknown3(__int64 a1, unsigned __int64 a2, __int64 a3,
                                __int64 a4, __int64 a5, __int64 a6);
 __int64 SequenceSound_Unknown4(__int64 result);
@@ -292,7 +292,7 @@ void SequenceSound_Unknown2(_QWORD* a1)
 {
   *a1 = GameData_2135320[0] + 2;
   SequenceSoundPlayer_Destructor(a1 + 73);
-  GameRoutine_651250(a1, 0x5F8u);
+  _ZdlPvm(a1, 0x5F8u);
 }
 
 bool SequenceSound_Unknown5(_BYTE* a1)

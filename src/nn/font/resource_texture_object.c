@@ -5,14 +5,14 @@
 __int64 GameHr_55d690(__int64, __int64, __int16, __int16, __int16, __int16,
                       char);
 extern __int64* GameData_2135fb8[3];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 void ResourceTextureObject_DeletingDestructor(_QWORD* a1);
 
 void ResourceTextureObject_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_2135fb8[0] + 2;
   GameHr_55d690((__int64)a1, 0, 12, 0, 0, 0, 1);
-  GameRoutine_651250(a1, 0x30u);
+  _ZdlPvm(a1, 0x30u);
 }
 
 #pragma GCC visibility pop

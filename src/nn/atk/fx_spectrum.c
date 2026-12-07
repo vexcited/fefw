@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2af380(_QWORD);
+__int64 _Z15GameStub_2af380v(_QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -21,7 +21,7 @@ __int64 FxSpectrum_Destructor_16f7c0(_QWORD* a1)
 {
   *a1 = GameData_2134798[0] + 16;
   nn_os_FinalizeMutex(a1 + 4111);
-  return GameRoutine_2af380(a1);
+  return _Z15GameStub_2af380v(a1);
 }
 
 __int64 FxSpectrum_Unknown5(__int64 a1, __int64 a2, int* a3)

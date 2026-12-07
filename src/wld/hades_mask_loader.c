@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_a934d0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fd2ca0[])();
@@ -80,7 +82,8 @@ __int64 wld_HadesMaskLoader_HadesMaskLoader(__int64 a1, __int64 a2, __int64 a3,
     v12[1] = 0;
     v22_.v22[0] = GameData_1fd2ca0;
     v22_.v22[1] = a1;
-    GameRoutine_a934d0(v22_.v22, v12 + 4);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+        v22_.v22, v12 + 4);
     if (v22_.v23 == v22_.v22) {
       v14 = 32;
     }

@@ -5,12 +5,12 @@
 _QWORD* GameRoutine_29bac0(__int64);
 _QWORD* GameHr_2a86a0(_QWORD* result, __int64, __int64, __int64);
 _QWORD* GameHr_2b9620(_QWORD* result, __int64, __int64, __int64, int, int);
-__int64 GameRoutine_283c20(_QWORD);
+__int64 _Z15GameStub_283c20m(_QWORD);
 __int64 GameHr_283cc0(__int64, __int64);
 __int64 SoundThread_2a1ed0(__int64);
 __int64 GameHr_2a4b00(char**, char*, char*, __int64);
 __int64 nn_codec_GetOpusDecoderWorkBufferSize(_QWORD, _QWORD);
-bool GameRoutine_283cd0(__int64);
+bool _Z15GameStub_283cd0m(__int64);
 extern _QWORD GameData_21a3560[6];
 extern _UNKNOWN GameData_21a3518;
 extern _UNKNOWN GameData_21a3548;
@@ -52,9 +52,9 @@ __int64 nn_atk_detail_2a9b20(_QWORD* a1, __int64 a2, __int64 a3)
 
   result = a1[44];
   if (result != 0) {
-    result = ((__int64 (*)(__int64))GameRoutine_283cd0)(result);
+    result = ((__int64 (*)(__int64))_Z15GameStub_283cd0m)(result);
     if (a2 != 0 && (result & 1) != 0) {
-      v7 = GameRoutine_283c20(a1[44]);
+      v7 = _Z15GameStub_283c20m(a1[44]);
       if (a3 != 0) {
         v8 = a3;
       }

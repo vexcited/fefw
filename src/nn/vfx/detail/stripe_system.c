@@ -4,11 +4,11 @@
 
 extern __int64 GameData_2136458;
 __int64 StripeSystem_Destructor(__int64 a1);
-__int64 GameRoutine_5b3d60(__int64, unsigned int, __int64);
-__int64 GameRoutine_5c02b0(_QWORD, _QWORD);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5b3d60mjm(__int64, unsigned int, __int64);
+__int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameHr_5df100(__int64, unsigned int);
-__int64 GameRoutine_5df110(_QWORD, long double, long double);
+__int64 _Z15GameStub_5df110v(_QWORD, long double, long double);
 __int64 GameHr_5fcc40(__int64, int, int, int);
 __int64 GameHr_5fdcb0(__int64 result, int);
 __int64 GameHr_5fdce0(__int64 result, unsigned int);
@@ -22,7 +22,7 @@ __n128 GameHr_5c02d0(__int64, char);
 extern __int64 GameData_2136480[2];
 extern __int64 GameData_21a3a20;
 float GameRoutine_5cacd0(_OWORD*, float32x4_t*, __int64, int, int, float);
-void* GameRoutine_5dfd10();
+void* _Z15GameStub_5dfd10v();
 void game_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
                  float*);
 void game_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
@@ -163,7 +163,7 @@ __int64 StripeSystem_5c9d00(__int64* a1)
           *(_BYTE*)(v43 + 16) = 0;
           *(_DWORD*)(v43 + 36) = v48 * v49;
           if (v48 != 0) {
-            if ((GameRoutine_5b3d60(v41, *(_DWORD*)(v42 + 24), 80LL * v48) &
+            if ((_Z15GameStub_5b3d60mjm(v41, *(_DWORD*)(v42 + 24), 80LL * v48) &
                  1) != 0) {
               *(_BYTE*)(v43 + 16) = 1;
               return 1;
@@ -172,8 +172,8 @@ __int64 StripeSystem_5c9d00(__int64* a1)
               return 1;
             }
           }
-          GameRoutine_5c02b0(*a1, 0x10000);
-          GameRoutine_5c02c0("[Stripe] Memory Allocate Error!! : %d\n", 56);
+          _Z15GameStub_5c02b0v(*a1, 0x10000);
+          _Z15GameStub_5c02c0v("[Stripe] Memory Allocate Error!! : %d\n", 56);
         }
         return 0;
       }
@@ -470,19 +470,19 @@ __int64 StripeSystem_5ca340(__int64 a1)
 
   v1 = *(int8x16_t**)(a1 + 8);
   if (v1 == nullptr) {
-    return GameRoutine_5c02c0("Stripe instance is null\n");
+    return _Z15GameStub_5c02c0v("Stripe instance is null\n");
   }
   if ((LANES128(v1[8]).n128_u8[4] & 1) == 0) {
-    return GameRoutine_5c02c0("Stripe instance is not used\n");
+    return _Z15GameStub_5c02c0v("Stripe instance is not used\n");
   }
   v2 = *(_QWORD*)(*(_QWORD*)(a1 + 16) + 1048LL);
   if (v2 == 0) {
-    return GameRoutine_5c02c0("EmitterPluginUserData is empty\n");
+    return _Z15GameStub_5c02c0v("EmitterPluginUserData is empty\n");
   }
   if ((*(_BYTE*)(v2 + 16) & 1) != 0) {
     return StripeSystem_5caf20(GameData_21a3a20, a1, v1);
   }
-  return GameRoutine_5c02c0("Vertex buffer for stripe has not allocated\n");
+  return _Z15GameStub_5c02c0v("Vertex buffer for stripe has not allocated\n");
 }
 
 __int64 StripeSystem_Destructor(__int64 a1)
@@ -1027,7 +1027,7 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
       }
       v10 = v15;
     } while (v3 != 0);
-    GameRoutine_5df110(a2 + 1960, v7, v8),
+    _Z15GameStub_5df110v(a2 + 1960, v7, v8),
         v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
   }
 }
@@ -1314,7 +1314,7 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     GameHr_5fe120(a2, v23, 5u, v57, 288);
   }
   v24 = *(_DWORD*)(a4 + 24);
-  v25 = (unsigned int*)GameRoutine_5dfd10();
+  v25 = (unsigned int*)_Z15GameStub_5dfd10v();
   if (v24 != -1) {
     GameHr_5fe0a0(a2, v24, 5u, v25 + 152,
                   (unsigned int*)(*(_QWORD*)(a1 + 8) + 40LL));

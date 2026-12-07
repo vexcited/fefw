@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_190020(_QWORD, _QWORD);
-__int64 GameRoutine_1905a40(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 extern __int16* snd_g_groupMutex_ptr[12];
@@ -31,7 +33,8 @@ __attribute__((swiftcall)) void GroupCtrl_ecb80(PSEUDO_X8 x8_)
     v6 = *(_BYTE*)(v4 + 24);
     v5 = (__int64*)(v4 + 24);
     if ((v6 & 1) != 0) {
-      GameRoutine_1905a40(a1, v5[2], v5[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+          a1, v5[2], v5[1]);
     }
     else {
       v7 = *v5;

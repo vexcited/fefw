@@ -13,11 +13,11 @@ __int64 GameHr_1383a10(__int64, int);
 __int64 GameHr_17cc7d0(__int64, const char*, const char*, char, const char*,
                        char);
 
-__int64 GameRoutine_12e1980();
+__int64 _Z16GameStub_12e1980m();
 
 __int64 GameHr_18e4620(__int64 result, __int64);
 
-__int64 GameRoutine_91afe0();
+__int64 _Z15GameStub_91afe0m();
 
 __int64 GmapExploreInfo_135c2e0(__int64, __int64, char);
 
@@ -433,7 +433,7 @@ int __cxa_guard_acquire(__int64);
 
 unsigned int* GameHr_714df0();
 
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
 void __attribute__((noreturn)) GameRoutine_b0ac30();
 
@@ -501,7 +501,8 @@ extern __int64 GameData_1fbc8f0;
 
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 
 __int64 llvm_libcxx_21_libcxx_include___vector_a092a0(__int64 a1);
 
@@ -701,7 +702,7 @@ LABEL_38:
     GameData_21f3d40 = 0;
     GameData_21f3d60 = 0;
     GameData_21f3d68 = (__int64)ProcMapSeqSkill_91a5f0;
-    GameData_21f3f28 = (__int64)GameRoutine_91afe0;
+    GameData_21f3f28 = (__int64)_Z15GameStub_91afe0m;
     GameData_21f3d48 = 0;
     GameData_21f3d50 = 0;
     GameData_21f3d70 = 0;
@@ -969,7 +970,7 @@ __int64 llvm_libcxx_21_libcxx_include___vector_a092a0(__int64 a1)
         v23 = v22;
         v35 = v22;
         if (v32_.v34 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         if ((((__int64 (*)(__int64 (***)(void), __int64*))(*v32_.v34)[6])(
                  v32_.v34, &v35) &
@@ -1230,7 +1231,7 @@ LABEL_14:
         v24 = v23;
         v39 = v23;
         if (v36_.v38 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         if ((((__int64 (*)(__int64 (***)(void), __int64*))(*v36_.v38)[6])(
                  v36_.v38, &v39) &
@@ -1435,7 +1436,7 @@ void llvm_libcxx_21_libcxx_include___vector_12e06e0(__int64 a1)
         GameData_2240df0 = 0;
         GameData_2240de0 = 0;
         GameData_2240e20 = 0;
-        GameData_2240e28 = (__int64)GameRoutine_12e1980;
+        GameData_2240e28 = (__int64)_Z16GameStub_12e1980m;
         GameData_2240e30 = 0;
         GameData_2240e38 = 0;
         GameData_2240e40 = 0;
@@ -2186,7 +2187,7 @@ LABEL_37:
               if (v155 != 0) {
                 if (v155 >> 61 != 0) {
                 LABEL_224:
-                  GameRoutine_60a210(),
+                  _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                       v133 = COERCE_AS(
                           __typeof__(v133),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 GameHr_1647b80(__int64, const char**);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -53,7 +55,8 @@ __int64 ui_game_13fa850(__int64 a1, char** a2)
   f_.v10[0] = GameData_20378d0;
   f_.v11 = f_.v10;
   f_.v12[0] = (const char*)GameData_20378d0;
-  GameRoutine_654050(f_.v12, (_QWORD*)(v4 + 1200));
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v12, (_QWORD*)(v4 + 1200));
   if (f_.v13 == f_.v12) {
     v7 = 32;
     goto LABEL_7;

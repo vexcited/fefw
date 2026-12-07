@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-void GameRoutine_2afd50(void);
+void _Z15GameStub_2afd50v(void);
 __int64 GameHr_2afd90(__int64, __int64);
 __int64 SoundVoiceNX_14e360(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -66,7 +66,7 @@ void* SoundVoiceNX_14e360_alt2();
 __int64 EffectI3dl2Reverb_2b14e0(__int64 result, float a2);
 void EffectI3dl2Reverb_Destructor();
 
-void EffectI3dl2Reverb_Destructor() { GameRoutine_2afd50(); }
+void EffectI3dl2Reverb_Destructor() { _Z15GameStub_2afd50v(); }
 
 __int64 EffectI3dl2Reverb_Unknown2(__int64 a1)
 {

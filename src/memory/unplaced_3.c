@@ -20,7 +20,7 @@ extern __int64 GameData_226b908;
 extern __int64 GameData_226b910;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a71b20();
 void __attribute__((noreturn)) GameRoutine_a71b40();
 void __cxa_guard_release(__int64);
@@ -407,7 +407,7 @@ void memory_a6eb40(int* a1, __int64 a2, int* a3)
         }
         if (v36 != 0) {
           if (v36 > 0xCCCCCCCCCCCCCCCLL) {
-            GameRoutine_60a210(),
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                 v30 =
                     COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(unsigned long long, "x8", "=r"));

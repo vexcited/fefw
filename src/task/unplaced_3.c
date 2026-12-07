@@ -4,9 +4,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17e3cb0();
+__int64 _Z16GameStub_17e3cb0v();
 extern _UNKNOWN* GameData_1f50948;
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void task_17d8560(PSEUDO_X8, int, __int64, _QWORD*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 CScriptArray_At_1971f0(__int64, unsigned int);
@@ -1855,7 +1857,8 @@ __attribute__((swiftcall)) void task_17d8b50(PSEUDO_X8 x8_, int a1, __int64 a2)
         SpineModel_64dde0(a3, v13, v8);
       }
       else if ((v7 & 1) != 0) {
-        GameRoutine_64df20(a3, v6[2], v6[1]);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            a3, v6[2], v6[1]);
       }
       else {
         v10 = *v6;
@@ -1927,7 +1930,8 @@ __attribute__((swiftcall)) void task_17d8c30(PSEUDO_X8 x8_, int a1, __int64 a2)
         SpineModel_64dde0(a3, v15, v10);
       }
       else if ((v7 & 1) != 0) {
-        GameRoutine_64df20(a3, v9[2], v8);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            a3, v9[2], v8);
       }
       else {
         v12 = *v9;
@@ -1992,7 +1996,8 @@ __attribute__((swiftcall)) void task_17d8d20(PSEUDO_X8 x8_, int a1, __int64 a2)
         SpineModel_64dde0(a3, v14, v9);
       }
       else if ((v6 & 1) != 0) {
-        GameRoutine_64df20(a3, v8[2], v7);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            a3, v8[2], v7);
       }
       else {
         v11 = *v8;
@@ -2263,13 +2268,13 @@ __int64 task_17e45e0()
   GameData_2265f00 = GameData_212d288[0] + 16;
   GameData_2265f08 = 0;
   nn_os_InitializeLightEvent(&GameData_22660d0, 0, 1);
-  GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660d0,
+  GameHr_2b0((__int64)_Z16GameStub_17e3cb0v, (__int64)&GameData_22660d0,
              (__int64)&GameData_1f50948);
   nn_os_InitializeLightEvent(&GameData_22660dc, 0, 1);
-  GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660dc,
+  GameHr_2b0((__int64)_Z16GameStub_17e3cb0v, (__int64)&GameData_22660dc,
              (__int64)&GameData_1f50948);
   nn_os_InitializeLightEvent(&GameData_22660e8, 0, 1);
-  return GameHr_2b0((__int64)GameRoutine_17e3cb0, (__int64)&GameData_22660e8,
+  return GameHr_2b0((__int64)_Z16GameStub_17e3cb0v, (__int64)&GameData_22660e8,
                     (__int64)&GameData_1f50948);
 }
 

@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_44d00(_QWORD* result, unsigned __int64, __int64*);
-_QWORD* GameRoutine_44e40(_QWORD* result, unsigned __int64, __int64*);
+_QWORD* _ZN5spine6VectorIPNS_9EventDataEE7setSizeEmRKS2_(_QWORD* result,
+                                                         unsigned __int64,
+                                                         __int64*);
+_QWORD* _ZN5spine6VectorIPNS_9AnimationEE7setSizeEmRKS2_(_QWORD* result,
+                                                         unsigned __int64,
+                                                         __int64*);
 _QWORD* SkeletonJson_3e980(_QWORD* result);
 _QWORD* spine_Json_Json(_QWORD* result, __int64);
 _QWORD* spine_MeshAttachment_setParentMesh(_QWORD* result, __int64);
@@ -11,10 +15,12 @@ _QWORD* spine_MeshAttachment_updateRegion(_QWORD* result);
 __int64 GameHr_19e10();
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 GameRoutine_44c80(__int64 result, unsigned __int64);
-__int64 GameRoutine_44dd0(__int64 result, unsigned __int64);
-__int64 GameRoutine_4e7c0(__int64);
-__int64 GameRoutine_4e800(__int64, __int64, unsigned int);
+__int64 _ZN5spine6VectorIPNS_9EventDataEE14ensureCapacityEm(__int64 result,
+                                                            unsigned __int64);
+__int64 _ZN5spine6VectorIPNS_9AnimationEE14ensureCapacityEm(__int64 result,
+                                                            unsigned __int64);
+__int64 _ZN5spine11SpineObjectnwEm(__int64);
+__int64 _ZN5spine11SpineObjectnwEmPKci(__int64, __int64, unsigned int);
 __int64 String_Destructor(__int64);
 __int64 __assert_fail();
 __int64 spine_BoneData_BoneData(__int64 result, int, __int64, __int64);
@@ -65,10 +71,10 @@ unsigned __int64 strlen_plt(const char*);
 unsigned __int64 strtoul_plt(const char*, __int64, int);
 unsigned __int64 spine_String_String(unsigned __int64 result, const char*, char,
                                      char);
-void GameRoutine_3dce0();
-void GameRoutine_3e060();
-void GameRoutine_3e140();
-void GameRoutine_3e220();
+void _ZN5spine12SkeletonData8findSlotERKNS_6StringE();
+void _ZN5spine12SkeletonData16findIkConstraintERKNS_6StringE();
+void _ZN5spine12SkeletonData23findTransformConstraintERKNS_6StringE();
+void _ZN5spine12SkeletonData18findPathConstraintERKNS_6StringE();
 void spine_SlotData_SlotData(__int64, int, __int64, __int64);
 float* spine_cpp_src_spine_3ecc0(__int64 a1, __int64 a2);
 __int64 GameRoutine_4d190_alt1(__int64, __int64);
@@ -882,7 +888,7 @@ float* spine_cpp_src_spine_3ecc0(__int64 a1, __int64 a2)
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
   *(_QWORD*)(v4 + 24) = 0;
-  v9 = (_QWORD*)GameRoutine_4e800(
+  v9 = (_QWORD*)_ZN5spine11SpineObjectnwEmPKci(
       56, (__int64)"/Program/Externals/Spine/src/spine/SkeletonJson.cpp",
       0x8Cu),
   v328 = COERCE_AS(__typeof__(v328),
@@ -890,7 +896,7 @@ float* spine_cpp_src_spine_3ecc0(__int64 a1, __int64 a2)
   spine_Json_Json(v9, a2),
       v328 = COERCE_AS(__typeof__(v328),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v10 = (float*)GameRoutine_4e800(
+  v10 = (float*)_ZN5spine11SpineObjectnwEmPKci(
       488, (__int64)"/Program/Externals/Spine/src/spine/SkeletonJson.cpp",
       0x93u),
   v328 = COERCE_AS(__typeof__(v328),
@@ -1367,7 +1373,7 @@ float* spine_cpp_src_spine_3ecc0(__int64 a1, __int64 a2)
       else {
         v80 = 0;
       }
-      v82 = GameRoutine_4e800(
+      v82 = _ZN5spine11SpineObjectnwEmPKci(
           120, (__int64)"/Program/Externals/Spine/src/spine/SkeletonJson.cpp",
           0xBBu),
       v328 = COERCE_AS(__typeof__(v328),
@@ -1716,7 +1722,7 @@ LABEL_83:
         v674 = (__int64)v653;
         goto LABEL_697;
       }
-      v115 = GameRoutine_4e800(
+      v115 = _ZN5spine11SpineObjectnwEmPKci(
           152, (__int64)"/Program/Externals/Spine/src/spine/SkeletonJson.cpp",
           0xEDu),
       v328 = COERCE_AS(__typeof__(v328),
@@ -2110,10 +2116,11 @@ LABEL_146:
             v222 = GameData_21322b8[0] + 2;
             f_.v751 = GameData_21322b8[0] + 2;
             while (1) {
-              v223 = GameRoutine_4e800(152,
-                                       (__int64)"/Program/Externals/Spine/src/"
-                                                "spine/SkeletonJson.cpp",
-                                       0x148u),
+              v223 = _ZN5spine11SpineObjectnwEmPKci(
+                  152,
+                  (__int64)"/Program/Externals/Spine/src/"
+                           "spine/SkeletonJson.cpp",
+                  0x148u),
               v328 = COERCE_AS(__typeof__(v328),
                                PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
               v224 =
@@ -2666,11 +2673,11 @@ LABEL_146:
                   v274 = GameData_21322b8[0] + 2;
                   f_.v752 = GameData_21322b8[0] + 2;
                   while (1) {
-                    v275 =
-                        GameRoutine_4e800(136,
-                                          (__int64)"/Program/Externals/Spine/"
-                                                   "src/spine/SkeletonJson.cpp",
-                                          0x17Fu),
+                    v275 = _ZN5spine11SpineObjectnwEmPKci(
+                        136,
+                        (__int64)"/Program/Externals/Spine/"
+                                 "src/spine/SkeletonJson.cpp",
+                        0x17Fu),
                     v328 = COERCE_AS(
                         __typeof__(v328),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3006,7 +3013,8 @@ LABEL_146:
                       f_.v763 = nullptr;
                     }
                     v274 = f_.v752;
-                    v311 = ((__int64 (*)(float*, __int64**))GameRoutine_3dce0)(
+                    v311 = ((__int64 (*)(float*, __int64**))
+                                _ZN5spine12SkeletonData8findSlotERKNS_6StringE)(
                         v291, &f_.v761),
                     v328 = COERCE_AS(
                         __typeof__(v328),
@@ -3385,15 +3393,15 @@ LABEL_146:
                   }
                   v676 = f_.v765;
                   v677 = v675;
-                  GameRoutine_44c80((__int64)(f_.v765 + 36),
-                                    *(int*)(v675 + 28)),
+                  _ZN5spine6VectorIPNS_9EventDataEE14ensureCapacityEm(
+                      (__int64)(f_.v765 + 36), *(int*)(v675 + 28)),
                       v328 = COERCE_AS(
                           __typeof__(v328),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
                   v678 = *(int*)(v677 + 28);
                   f_.v761 = nullptr;
-                  GameRoutine_44d00((_QWORD*)v676 + 18, v678,
-                                    (__int64*)&f_.v761),
+                  _ZN5spine6VectorIPNS_9EventDataEE7setSizeEmRKS2_(
+                      (_QWORD*)v676 + 18, v678, (__int64*)&f_.v761),
                       v328 = COERCE_AS(
                           __typeof__(v328),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3404,11 +3412,11 @@ LABEL_146:
                   v680 = 0;
                   v681 = GameData_21322b8[0] + 2;
                   while (1) {
-                    v682 =
-                        GameRoutine_4e800(120,
-                                          (__int64)"/Program/Externals/Spine/"
-                                                   "src/spine/SkeletonJson.cpp",
-                                          0x2EBu),
+                    v682 = _ZN5spine11SpineObjectnwEmPKci(
+                        120,
+                        (__int64)"/Program/Externals/Spine/"
+                                 "src/spine/SkeletonJson.cpp",
+                        0x2EBu),
                     v328 = COERCE_AS(
                         __typeof__(v328),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3683,7 +3691,7 @@ LABEL_146:
                         f_.v744 = GameData_21322b8[0] + 2;
                         while (1) {
                           f_.v746 = v337;
-                          v339 = GameRoutine_4e800(
+                          v339 = _ZN5spine11SpineObjectnwEmPKci(
                               144,
                               (__int64)"/Program/Externals/Spine/src/spine/"
                                        "SkeletonJson.cpp",
@@ -3988,8 +3996,10 @@ LABEL_146:
                                   f_.v762 = 0;
                                   f_.v763 = nullptr;
                                 }
-                                v388 = ((__int64 (*)(float*, __int64**))
-                                            GameRoutine_3e140)(v161, &f_.v761),
+                                v388 =
+                                    ((__int64 (*)(float*, __int64**))
+                                         _ZN5spine12SkeletonData23findTransformConstraintERKNS_6StringE)(
+                                        v161, &f_.v761),
                                 v328 = COERCE_AS(
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
@@ -4270,8 +4280,10 @@ LABEL_146:
                                   f_.v762 = 0;
                                   f_.v763 = nullptr;
                                 }
-                                v406 = ((__int64 (*)(float*, __int64**))
-                                            GameRoutine_3e220)(v161, &f_.v761),
+                                v406 =
+                                    ((__int64 (*)(float*, __int64**))
+                                         _ZN5spine12SkeletonData18findPathConstraintERKNS_6StringE)(
+                                        v161, &f_.v761),
                                 v328 = COERCE_AS(
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
@@ -4459,8 +4471,10 @@ LABEL_146:
                                   f_.v762 = 0;
                                   f_.v763 = nullptr;
                                 }
-                                v425 = ((__int64 (*)(float*, __int64**))
-                                            GameRoutine_3dce0)(v161, &f_.v761),
+                                v425 =
+                                    ((__int64 (*)(float*, __int64**))
+                                         _ZN5spine12SkeletonData8findSlotERKNS_6StringE)(
+                                        v161, &f_.v761),
                                 v328 = COERCE_AS(
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
@@ -5104,9 +5118,10 @@ LABEL_146:
                                                 PSEUDO_REGISTER(
                                                     unsigned long long, "x1",
                                                     "=r"));
-                                        v604 = ((__int64 (*)(float*, __int64**))
-                                                    GameRoutine_3dce0)(
-                                            f_.v765, &f_.v761),
+                                        v604 =
+                                            ((__int64 (*)(float*, __int64**))
+                                                 _ZN5spine12SkeletonData8findSlotERKNS_6StringE)(
+                                                f_.v765, &f_.v761),
                                         v328 = COERCE_AS(
                                             __typeof__(v328),
                                             PSEUDO_REGISTER(unsigned long long,
@@ -5415,7 +5430,8 @@ LABEL_146:
                                                       "=r"));
                                   if (v436 != 0) {
                                     v437 = v436;
-                                    v438 = (_DWORD*)GameRoutine_4e7c0(64),
+                                    v438 =
+                                        (_DWORD*)_ZN5spine11SpineObjectnwEm(64),
                                     v328 = COERCE_AS(
                                         __typeof__(v328),
                                         PSEUDO_REGISTER(unsigned long long,
@@ -5716,7 +5732,7 @@ LABEL_146:
                                         __typeof__(v328),
                                         PSEUDO_REGISTER(unsigned long long,
                                                         "x1", "=r"));
-                                    v488 = GameRoutine_4e800(
+                                    v488 = _ZN5spine11SpineObjectnwEmPKci(
                                         96,
                                         (__int64)"/Program/Externals/Spine/src/"
                                                  "spine/SkeletonJson.cpp",
@@ -6257,7 +6273,7 @@ LABEL_146:
                                                             "x1", "=r"));
                               if (v440 != 0) {
                                 v441 = v440;
-                                v442 = (_DWORD*)GameRoutine_4e7c0(64),
+                                v442 = (_DWORD*)_ZN5spine11SpineObjectnwEm(64),
                                 v328 = COERCE_AS(
                                     __typeof__(v328),
                                     PSEUDO_REGISTER(unsigned long long, "x1",
@@ -6716,8 +6732,10 @@ LABEL_146:
                             f_.v762 = 0;
                             f_.v763 = nullptr;
                           }
-                          v370 = ((__int64 (*)(float*, __int64**))
-                                      GameRoutine_3e060)(v161, &f_.v761),
+                          v370 =
+                              ((__int64 (*)(float*, __int64**))
+                                   _ZN5spine12SkeletonData16findIkConstraintERKNS_6StringE)(
+                                  v161, &f_.v761),
                           v328 = COERCE_AS(
                               __typeof__(v328),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -6871,7 +6889,7 @@ LABEL_146:
   v171 = GameData_21322b8[0] + 2;
   f_.v750 = GameData_21322b8[0] + 2;
   while (1) {
-    v172 = GameRoutine_4e800(
+    v172 = _ZN5spine11SpineObjectnwEmPKci(
         112, (__int64)"/Program/Externals/Spine/src/spine/SkeletonJson.cpp",
         0x11Bu),
     v328 = COERCE_AS(__typeof__(v328),
@@ -7228,12 +7246,14 @@ LABEL_664:
   v707 = f_.v765;
   if (v706 != 0) {
     v708 = v706;
-    GameRoutine_44dd0((__int64)(f_.v765 + 44), *(int*)(v706 + 28)),
+    _ZN5spine6VectorIPNS_9AnimationEE14ensureCapacityEm((__int64)(f_.v765 + 44),
+                                                        *(int*)(v706 + 28)),
         v328 = COERCE_AS(__typeof__(v328),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v709 = *(int*)(v708 + 28);
     f_.v761 = nullptr;
-    GameRoutine_44e40((_QWORD*)v707 + 22, v709, (__int64*)&f_.v761),
+    _ZN5spine6VectorIPNS_9AnimationEE7setSizeEmRKS2_((_QWORD*)v707 + 22, v709,
+                                                     (__int64*)&f_.v761),
         v328 = COERCE_AS(__typeof__(v328),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v710 = *(_QWORD*)(v708 + 16);

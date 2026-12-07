@@ -10,7 +10,7 @@ __int64 memset(__int64, int, unsigned __int64);
 bool GameHr_ad7390(_QWORD*);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_66df80();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void
@@ -120,7 +120,7 @@ llvm_libcxx_21_libcxx_include___memory_a97000(PSEUDO_X8 x8_, _QWORD* a1, int a2)
           v34[1] = v17;
           v34[2] = v13;
           *v34 = v16;
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v24 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v23, 16, 0);

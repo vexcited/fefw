@@ -7,7 +7,7 @@ __int64 AnimTransformBasic_56e6c0(_QWORD);
 __int64 AnimTransformBasic_570f40(_QWORD);
 __int64 AnimTransformBasic_570f60(_QWORD);
 __int64 GameHr_56e670(_QWORD);
-__int64 GameRoutine_56e690(__int64, __int64);
+__int64 _Z15GameStub_56e690mh(__int64, __int64);
 __int64 GameHr_578d60(__int64, __int64);
 __int64 GameHr_5825a0(__int64 result, float);
 __int64 GameHr_5825c0(__int64);
@@ -38,7 +38,7 @@ __int64 AnimatorEx_Unknown4(__int64 a1, __int64 a2)
   __int64 v7;
 
   // The flag byte arrives in x1 and goes on to the base call unchanged.
-  result = GameRoutine_56e690(a1, a2);
+  result = _Z15GameStub_56e690mh(a1, a2);
   if ((a2 & 1) != 0) {
     if (*(_QWORD*)(a1 + 80) == a1 + 72) {
       v5 = *(_QWORD*)(*(_QWORD*)(a1 + 88) + 96LL);

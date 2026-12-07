@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_19449a0(_QWORD, _QWORD);
-__int64 GameRoutine_20();
+__int64 _Z11GameStub_20v();
 __int64 nn_account_CloseUser(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_DestroyThread(_QWORD);
@@ -16,7 +16,8 @@ extern __int64 (*save_Task_vtable[])();
 extern __int64 GameData_226b920;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 Task_Unknown2_alt1(__int64 a1) __asm__("Task_Unknown2");
 __int64 Task_Unknown4(__int64 a1);
 __int64 GameHr_656f20(_QWORD, _QWORD, _QWORD);
@@ -55,7 +56,9 @@ __int64 nn_fs_DeleteFile_alt1(const char*) __asm__("nn_fs_DeleteFile");
 __int64 strcat_alt1(__int64, const char*) __asm__("strcat");
 __int64 strcpy_alt1(__int64, const char*) __asm__("strcpy");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -82,8 +85,8 @@ __int64 save_Task_GetSize(__int64 a1, __int64 a2);
 __int64 save_Task_Write(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 void save_Task_DeleteNoCommit(__int64 a1, char* a2);
 __int64 Executor_19449a0(_QWORD*, __int64);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void Task_Unknown2(__int64 a1);
 extern __int64 (*GameData_2109638[])();
 __int64 save_Task_SetSize(__int64 a1, __int64 a2);
@@ -289,7 +292,8 @@ __int64 save_Task_Mount(__int64 a1)
   f.v8[0] = GameData_2109338;
   f.v8[1] = a1;
   f.v9 = f.v8;
-  GameRoutine_654050(f.v8, v2);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v8, v2);
   if (f.v9 == f.v8) {
     v3 = 32;
   }
@@ -410,7 +414,8 @@ void save_Task_Open(__int64 a1, __int64 a2, char a3)
   v12[4] = 0;
   v12[5] = 0;
   f_.v28 = (_QWORD*)(*(__int64 (**)(_DWORD*))(v13 + 16))(v9);
-  GameRoutine_654050(f_.v27, v14);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v27, v14);
   if (f_.v28 == f_.v27) {
     v15 = 32;
     goto LABEL_17;
@@ -468,7 +473,8 @@ __int64 save_Task_Close(__int64 a1)
   f.v8[0] = GameData_21094b8;
   f.v8[1] = a1;
   f.v9 = f.v8;
-  GameRoutine_654050(f.v8, v2);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v8, v2);
   if (f.v9 == f.v8) {
     v3 = 32;
   }
@@ -524,7 +530,8 @@ __int64 save_Task_CloseNoCommit(__int64 a1)
   f.v8[0] = GameData_2109538;
   f.v8[1] = a1;
   f.v9 = f.v8;
-  GameRoutine_654050(f.v8, v2);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v8, v2);
   if (f.v9 == f.v8) {
     v3 = 32;
   }
@@ -580,7 +587,8 @@ __int64 save_Task_Commit(__int64 a1)
   f.v8[0] = GameData_21095b8;
   f.v8[1] = a1;
   f.v9 = f.v8;
-  GameRoutine_654050(f.v8, v2);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v8, v2);
   if (f.v9 == f.v8) {
     v3 = 32;
   }
@@ -649,7 +657,8 @@ __int64 save_Task_SetSize(__int64 a1, __int64 a2)
   f_.v14[0] = GameData_2109638;
   f_.v14[1] = v4;
   f_.v14[2] = v5;
-  GameRoutine_654050(f_.v14, v3);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v14, v3);
   if (f_.v15 == f_.v14) {
     v7 = 32;
   }
@@ -716,7 +725,8 @@ __int64 save_Task_GetSize(__int64 a1, __int64 a2)
   f.v14[0] = GameData_21096b8;
   f.v14[1] = v4;
   f.v14[2] = v5;
-  GameRoutine_654050(f.v14, v3);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v14, v3);
   if (f.v15 == f.v14) {
     v7 = 32;
   }
@@ -787,7 +797,8 @@ __int64 save_Task_Write(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   v12[2] = v14;
   v12[3] = v15;
   v12[4] = v16;
-  GameRoutine_654050(v19_.v19, v10);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v19_.v19, v10);
   if (v19_.v20 == v19_.v19) {
     v17 = 32;
     goto LABEL_5;
@@ -889,7 +900,8 @@ void save_Task_Delete(__int64 a1, char* a2)
   v10[4] = 0;
   v10[5] = 0;
   f.v24 = (_QWORD*)(*(__int64 (**)(_QWORD*))(v11 + 16))(v8);
-  GameRoutine_654050(f.v23, v12);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v23, v12);
   if (f.v24 == f.v23) {
     v13 = 32;
     goto LABEL_14;
@@ -996,7 +1008,8 @@ void save_Task_DeleteNoCommit(__int64 a1, char* a2)
   v10[4] = 0;
   v10[5] = 0;
   f.v24 = (_QWORD*)(*(__int64 (**)(_QWORD*))(v11 + 16))(v8);
-  GameRoutine_654050(f.v23, v12);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f.v23, v12);
   if (f.v24 == f.v23) {
     v13 = 32;
     goto LABEL_14;
@@ -1428,7 +1441,7 @@ __int64 save_Task_Func_lambda0_Invoke(__int64 result)
     v2 = *(_QWORD*)(result + 64);
     v3 = *(_QWORD*)(v1 + 792);
     if (v2 == 0) {
-      GameRoutine_60a310(0);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
     }
     return (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v2 + 48LL))(v2, &v3);
   }

@@ -3,8 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16de1f0(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_6e5a40(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_720280(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj104EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -76,7 +80,8 @@ __int64 task_199a900(__int64 a1)
   *(_QWORD*)(v2 + 656) = 4;
   *(_QWORD*)(v2 + 792) = *(_QWORD*)(v2 + 784);
   *(_QWORD*)(v2 + 816) = *(_QWORD*)(v2 + 808);
-  GameRoutine_6e5a40(v2 + 784, 5, &v23_.v23);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+      v2 + 784, 5, &v23_.v23);
   v7 = *(_QWORD*)(v2 + 816);
   v8 = *(_QWORD*)(v2 + 808);
   LODWORD(v23_.v23) = 0;
@@ -88,7 +93,8 @@ __int64 task_199a900(__int64 a1)
     }
   }
   else {
-    GameRoutine_6e5a40(v2 + 808, 5 - v10, &v23_.v23);
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        v2 + 808, 5 - v10, &v23_.v23);
   }
   v11 = GameData_212cf98[0];
   *(_QWORD*)v2 = ProcObeliskDepositoryLegionMenu_Destructor_ptr;
@@ -106,7 +112,8 @@ __int64 task_199a900(__int64 a1)
   v18 = *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + v11 + 8) +
         *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + v11);
   if (v14 == v18) {
-    GameRoutine_720280(v11);
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj104EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        v11);
     v12 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + v11);
     v18 = *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + v11 + 8) +
           *(_QWORD*)((char*)((_UNKNOWN*)0x20LL) + v11);

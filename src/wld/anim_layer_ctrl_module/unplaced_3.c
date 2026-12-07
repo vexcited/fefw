@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_a79c60(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj11EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 wld_anim_layer_ctrl_module_ce4740(__int64 a1, __int64 a2);
 
 __int64 wld_anim_layer_ctrl_module_ce4740(__int64 a1, __int64 a2)
@@ -60,7 +62,8 @@ LABEL_4:
         (_QWORD*)(*(__int64 (**)(__int64))(*(_QWORD*)v4 + 16LL))((__int64)v4);
   }
 LABEL_10:
-  GameRoutine_a79c60(v11_.v11, v5);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj11EEEEE4swapB8nn210108ERS7_(
+      v11_.v11, v5);
   if (v11_.v12 == v11_.v11) {
     v6 = 32;
   }

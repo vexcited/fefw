@@ -5,7 +5,7 @@
 __int64 nn_os_FinalizeMutex(_QWORD);
 extern __int64 snd_g_memory;
 extern __int64* GameData_2134578[26];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 List_Destructor_1215a0(_QWORD* a1);
 void List_DeletingDestructor_121600(_QWORD* a1);
 
@@ -35,7 +35,7 @@ void List_DeletingDestructor_121600(_QWORD* a1)
     a1[1] = 0;
   }
   nn_os_FinalizeMutex(a1 + 3);
-  GameRoutine_651250(a1, 0x38u);
+  _ZdlPvm(a1, 0x38u);
 }
 
 #pragma GCC visibility pop

@@ -22,9 +22,9 @@ float physx_Dy_setupComplexLimit(unsigned __int64 a1, __int64 a2,
                                  unsigned int a3, float* a4, __int64 a5,
                                  __int64 a6, float a7, float a8, float a9,
                                  float a10);
-__attribute__((swiftcall)) void GameRoutine_330100(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD,
-                                                   _QWORD);
+__attribute__((swiftcall)) void
+    _ZN5physx2Dy24FeatherstoneArticulation37solveInternalJointConstraintRecursiveERKNS0_28InternalConstraintSolverDataEjRKNS_2Cm14SpatialVectorFERjS9_(
+        PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 float physx_Dy_solveStaticConstraint(__int64, float*, float*, float*, _DWORD*,
                                      __int128*, char, __int64, float, float,
                                      long double, double, double, double,
@@ -1137,8 +1137,9 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
     v76 = *(_DWORD*)(v16 + 4);
     if ((v113 & 1) != 0 || v71 == 1) {
       do {
-        GameRoutine_330100((void*)(&v116_.v116), a1, v123_.v123, v76,
-                           &v131_.v131, &v122, &v121);
+        _ZN5physx2Dy24FeatherstoneArticulation37solveInternalJointConstraintRecursiveERKNS0_28InternalConstraintSolverDataEjRKNS_2Cm14SpatialVectorFERjS9_(
+            (void*)(&v116_.v116), a1, v123_.v123, v76, &v131_.v131, &v122,
+            &v121);
         --v75;
         ++v76;
         v72 = v116_.v117 + v72;
@@ -1158,8 +1159,9 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
       v80 = *(float*)&v131_.v134;
       do {
         v112 = v78;
-        GameRoutine_330100((void*)(&v116_.v116), a1, v123_.v123, v76,
-                           &v131_.v131, &v122, &v121);
+        _ZN5physx2Dy24FeatherstoneArticulation37solveInternalJointConstraintRecursiveERKNS0_28InternalConstraintSolverDataEjRKNS_2Cm14SpatialVectorFERjS9_(
+            (void*)(&v116_.v116), a1, v123_.v123, v76, &v131_.v131, &v122,
+            &v121);
         v81 = *(float*)(a1 + 1108);
         v82 = *(float*)(a1 + 1096);
         --v75;

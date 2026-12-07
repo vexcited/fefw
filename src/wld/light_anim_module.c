@@ -44,7 +44,7 @@ void LightAnimModule_c60200(__int64** a1);
 __int64 GameHr_c60380(char**, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_c53620();
 __int64 LightAnimModule_c5f0c0(__int64 a1, __int64* a2);
 
@@ -457,7 +457,7 @@ __int64 LightAnimModule_c5f0c0(__int64 a1, __int64* a2)
           }
           if (v50 >> 60 != 0) {
           LABEL_141:
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v51 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v50, 16, 0);

@@ -1,7 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
-__int64 GameRoutine_105c00();
+__int64 _Z21CudaDriverStub_105c00m();
 
 __int64 CudaDriverRoutine_df060(__int64);
 __int64 CudaDriverStub_12dd30(_QWORD);
@@ -807,7 +807,7 @@ __int64 nvidia_50960(__int64 a1)
   if (a1 == 0) {
     return 400;
   }
-  GameRoutine_105c00();
+  _Z21CudaDriverStub_105c00m();
   return 0;
 }
 

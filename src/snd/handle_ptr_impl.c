@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_1905a40(_QWORD, _QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 snd_Voice_hasFeature(_QWORD, _QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD, float);
 extern __int64 snd_g_memory;
@@ -17,10 +19,12 @@ __int64* HandlePtr_111880(__int64* result, _QWORD* a2);
 _QWORD* HandlePtr_111c00(__int64 a1, __int64 a2);
 __int64* HandlePtr_111d60(__int64* result, _QWORD* a2);
 __int64* HandlePtr_111ee0(__int64* result);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
 __int64
-GameRoutine_1905a40_alt1(__int64*, __int64,
-                         unsigned __int64) __asm__("GameRoutine_1905a40");
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 GameRoutine_1905a40_alt1(__int64*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__"
+    "init_copy_ctor_externalEPKcm");
 void __attribute__((noreturn))
 GameRoutine_1119d0_alt1() __asm__("GameRoutine_1119d0");
 __int64 HandlePtr_1116c0(__int64* a1, __int64 a2);
@@ -285,8 +289,9 @@ _QWORD* HandlePtr_111c00(__int64 a1, __int64 a2)
   *(_DWORD*)a1 = *(_DWORD*)a2;
   result = (_QWORD*)(a1 + 8);
   if ((*(_BYTE*)(a2 + 8) & 1) != 0) {
-    result = (_QWORD*)GameRoutine_1905a40(result, *(_QWORD*)(a2 + 24),
-                                          *(_QWORD*)(a2 + 16));
+    result = (_QWORD*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+            result, *(_QWORD*)(a2 + 24), *(_QWORD*)(a2 + 16));
     *(_QWORD*)(a1 + 40) = 0;
     *(_QWORD*)(a1 + 48) = 0;
     *(_QWORD*)(a1 + 32) = 0;
@@ -326,7 +331,8 @@ _QWORD* HandlePtr_111c00(__int64 a1, __int64 a2)
     v16 = (__int64*)(v7 + v11);
     v17 = (_QWORD*)(v10 + v11);
     if ((*(_BYTE*)(v7 + v11) & 1) != 0) {
-      GameRoutine_1905a40(v17, v16[2], v16[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+          v17, v16[2], v16[1]);
     }
     else {
       v18 = *v16;
@@ -342,7 +348,7 @@ _QWORD* HandlePtr_111c00(__int64 a1, __int64 a2)
     v14 = v10 + v11 + 32;
     *(_DWORD*)(v14 + 8) = 0x2000;
     *(_DWORD*)(v14 - 8) = v13;
-    result = (_QWORD*)GameRoutine_112180(v14, v7 + v11 + 32);
+    result = (_QWORD*)_ZN3snd3fnd10WeakHandleaSERKS1_(v14, v7 + v11 + 32);
     v15 = *(_QWORD*)(v7 + v11 + 56);
     v11 += 64;
     *(_QWORD*)(v14 + 16) = *(_QWORD*)(v12 + 48);

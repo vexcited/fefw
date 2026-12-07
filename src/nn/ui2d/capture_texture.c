@@ -12,14 +12,14 @@ __int64 GameHr_5fc390(_QWORD);
 __int64 GameHr_5fc420(_QWORD);
 __int64 Pane_58e560(void);
 __int64 Pane_58e6c0(__int64, __int64);
-float GameRoutine_59fbe0(_QWORD);
+float _Z15GameStub_59fbe0m(_QWORD);
 void CaptureTexture_5815d0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                            __int64 a5, char a6);
 __int64 CaptureTexture_Unknown3(__int64 a1, __int64 a2);
 __int64 CaptureTexture_Unknown4(__int64 a1, __int64 a2, __int64* a3);
 __int64 CaptureTexture_Unknown5(__int64 a1, __int64 a2);
 __int64 CaptureTexture_Unknown9(__int64 result);
-__int64 GameRoutine_575d70(__int64);
+__int64 _Z15GameStub_575d70m(__int64);
 extern __int64 (*nn_ui2d_CaptureTexture_vtable[])();
 __int64 CaptureTexture_DeletingDestructor(_QWORD* a1);
 __int64 GameHr_5fc4d0(__int64 result);
@@ -63,7 +63,7 @@ __int64 CaptureTexture_5816b0(float32x2_t* a1, __int64 a2, __int64 a3,
 __int64 CaptureTexture_DeletingDestructor(_QWORD* a1)
 {
   *a1 = nn_ui2d_CaptureTexture_vtable;
-  return GameRoutine_575d70((__int64)a1);
+  return _Z15GameStub_575d70m((__int64)a1);
 }
 
 void CaptureTexture_5815d0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -100,7 +100,7 @@ LABEL_5:
   *(_DWORD*)(a1 + 68) = *(unsigned __int16*)(a4 + 32);
   *(_OWORD*)(a1 + 80) = *(_OWORD*)(a4 + 16);
   *(_DWORD*)(a1 + 64) = *(unsigned __int16*)(a4 + 36);
-  v8 = GameRoutine_59fbe0(a4);
+  v8 = _Z15GameStub_59fbe0m(a4);
   v9 = *(_WORD*)(a1 + 104);
   *(float*)(a1 + 40) = v8;
   if ((v9 & 0x12) != 0) {

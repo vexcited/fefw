@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_606010(_QWORD);
+__int64 _Z15GameStub_606010v(_QWORD);
 __int64 GameRoutine_606190(_QWORD, _QWORD);
-__int64 GameRoutine_606680(_QWORD);
+__int64 _Z15GameStub_606680v(_QWORD);
 __int64 GameRoutine_606770(_QWORD, _QWORD);
 extern _UNKNOWN** GameData_2130ef8;
 extern __int64* GameData_2130f00[5];
 extern __int64* GameData_21361d0[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 RenderTargetTextureInfo_Unknown3(__int64 a1, __int64 a2);
 __int64 RenderTargetTextureInfo_DeletingDestructor(_QWORD* a1);
 void RenderTargetTextureInfo_Unknown2(_QWORD* a1);
@@ -39,16 +39,16 @@ __int64 RenderTargetTextureInfo_Unknown3(__int64 a1, __int64 a2)
 __int64 RenderTargetTextureInfo_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_21361d0[0] + 2;
-  GameRoutine_606010(a1 + 17);
-  return GameRoutine_606680(a1 + 8);
+  _Z15GameStub_606010v(a1 + 17);
+  return _Z15GameStub_606680v(a1 + 8);
 }
 
 void RenderTargetTextureInfo_Unknown2(_QWORD* a1)
 {
   *a1 = GameData_21361d0[0] + 2;
-  GameRoutine_606010(a1 + 17);
-  GameRoutine_606680(a1 + 8);
-  GameRoutine_651250(a1, 0xD8u);
+  _Z15GameStub_606010v(a1 + 17);
+  _Z15GameStub_606680v(a1 + 8);
+  _ZdlPvm(a1, 0xD8u);
 }
 
 __int64 RenderTargetTextureInfo_606190(__int64 result)

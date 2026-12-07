@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15b59e0(__int64);
-__int64 GameRoutine_15b5f20(__int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
+__int64
+_ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+    __int64);
 __int64 game_UnitPool_GetFirst(int*);
 bool game_19f0540(_QWORD*, _QWORD*);
 extern __int64* GameData_212ea58;
@@ -43,7 +47,8 @@ __int64 ui_game_15b7370()
   v3_.v4 = v3_.v3;
   v3_.v3[0] = GameData_2131910[0] + 16;
   v3_.v3[1] = &v5;
-  GameRoutine_15b5f20((__int64)v3_.v3);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v3_.v3);
   if (v3_.v4 == v3_.v3) {
     v0 = 32;
     goto LABEL_8;
@@ -86,7 +91,8 @@ __int64 ui_game_15b74b0()
     v5_.v6 = v5_.v5;
     v5_.v5[0] = GameData_2131908[0] + 16;
     v5_.v5[1] = &v7;
-    GameRoutine_15b59e0((__int64)v5_.v5);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v5_.v5);
     if (v5_.v6 == v5_.v5) {
       v1 = 32;
     }
@@ -111,7 +117,8 @@ LABEL_13:
   v5_.v6 = v5_.v5;
   v5_.v5[0] = GameData_2131910[0] + 16;
   v5_.v5[1] = &v7;
-  GameRoutine_15b5f20((__int64)v5_.v5);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v5_.v5);
   if (v5_.v6 == v5_.v5) {
     v2 = 32;
   }
@@ -252,7 +259,8 @@ bool ui_game_15b7a20(__int64 a1)
   v3_.v4 = v3_.v3;
   v3_.v3[0] = GameData_2131910[0] + 16;
   v3_.v3[1] = &v5;
-  GameRoutine_15b5f20((__int64)v3_.v3);
+  _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+      (__int64)v3_.v3);
   if (v3_.v4 == v3_.v3) {
     v1 = 32;
   }
@@ -323,7 +331,8 @@ __int64 ui_game_15b7b80(__int64 a1)
     v19_.v20 = v19_.v19;
     v19_.v19[0] = GameData_2131908[0] + 16;
     v19_.v19[1] = &v21;
-    GameRoutine_15b59e0((__int64)v19_.v19);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v19_.v19);
     if (v19_.v20 == v19_.v19) {
       v4 = 32;
     }
@@ -343,7 +352,8 @@ __int64 ui_game_15b7b80(__int64 a1)
     v19_.v20 = v19_.v19;
     v19_.v19[0] = GameData_2131910[0] + 16;
     v19_.v19[1] = &v21;
-    GameRoutine_15b5f20((__int64)v19_.v19);
+    _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
+        (__int64)v19_.v19);
     if (v19_.v20 == v19_.v19) {
       v16 = 32;
     }

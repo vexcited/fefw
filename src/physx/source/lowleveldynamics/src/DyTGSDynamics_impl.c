@@ -4,7 +4,9 @@
 
 __int64 GameHr_3328d0(__int64, unsigned int, unsigned int, unsigned int, float,
                       float, float, float);
-__int64 GameRoutine_3b87a0(__int64 result, unsigned int);
+__int64
+_ZN5physx7PxArrayINS_2Cm14SpatialVectorFENS_21PxReflectionAllocatorIS2_EEE19resizeUninitializedEj(
+    __int64 result, unsigned int);
 __int64
 physx_Dy_FeatherstoneArticulation_concludeInternalConstraints(__int64 result,
                                                               char);
@@ -251,7 +253,8 @@ void physx_Dy_DynamicsTGSContext_iterativeSolveIsland(__int64 a1, __int64 a2,
           v25 = 72 * v23;
           do {
             v26 = *(_QWORD*)(v11 + 1096) + v24;
-            GameRoutine_3b87a0(v11 + 1016, *(unsigned __int8*)(v26 + 64));
+            _ZN5physx7PxArrayINS_2Cm14SpatialVectorFENS_21PxReflectionAllocatorIS2_EEE19resizeUninitializedEj(
+                v11 + 1016, *(unsigned __int8*)(v26 + 64));
             physx_Dy_FeatherstoneArticulation_applyTgsSubstepForces(
                 (__int64*)v26, *(float**)(v11 + 1016), a8);
             v24 += 72;
@@ -333,7 +336,8 @@ LABEL_54:
       v54 = 72 * v52;
       do {
         v55 = *(_QWORD*)(v11 + 1096) + v53;
-        GameRoutine_3b87a0(v11 + 1016, *(unsigned __int8*)(v55 + 64));
+        _ZN5physx7PxArrayINS_2Cm14SpatialVectorFENS_21PxReflectionAllocatorIS2_EEE19resizeUninitializedEj(
+            v11 + 1016, *(unsigned __int8*)(v55 + 64));
         physx_Dy_FeatherstoneArticulation_applyTgsSubstepForces(
             (__int64*)v55, *(float**)(v11 + 1016), a8);
         v53 += 72;

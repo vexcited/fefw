@@ -4,7 +4,7 @@
 
 __int64 GameHr_126000(_QWORD);
 __int64 GameHr_190020(_QWORD, _QWORD);
-__int64 GameRoutine_a1efd0(__int64);
+__int64 _Z15GameStub_a1efd0v(__int64);
 __int64 GameRoutine_e0b20(__int64, __int64, __int64, __int64);
 __int64 Env_e1c50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Wind_e59d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -83,7 +83,7 @@ _QWORD* GameAlloc_e22b0(__int64 a1)
   v3 = *(unsigned __int16*)(a1 + 34);
   nn_os_UnlockMutex_alt1(a1 + 40);
   if (v2 >= v3) {
-    GameRoutine_a1efd0(a1 + 40);
+    _Z15GameStub_a1efd0v(a1 + 40);
     nn_diag_detail_AbortImpl_1a0a590_alt1();
   }
   v4 = *(unsigned __int16*)(a1 + 32);
@@ -372,7 +372,7 @@ __int64 GameAlloc_e5eb0(__int64 a1)
   v3 = *(unsigned __int16*)(a1 + 34);
   nn_os_UnlockMutex_alt1(a1 + 40);
   if (v2 >= v3) {
-    GameRoutine_a1efd0(a1 + 40);
+    _Z15GameStub_a1efd0v(a1 + 40);
     nn_diag_detail_AbortImpl_1a0a590_alt1();
   }
   v4 = *(unsigned __int16*)(a1 + 32);

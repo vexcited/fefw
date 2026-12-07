@@ -6,11 +6,13 @@ _DWORD* GameHr_5d76e0(float*, unsigned __int64);
 __int64* nn_vfx_5d7520(__int64* result, __int64*, __int64*, __int64*);
 __int64* nn_vfx_5d7840(__int64, unsigned __int64);
 __int64* nn_vfx_5d7e00(__int64*, __int64*, __int64*, __int64);
-__int64 GameRoutine_5b3d60(__int64, unsigned int, __int64);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5b3d60mjm(__int64, unsigned int, __int64);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameHr_5c8ac0(__int64, __int64);
 __int64 nn_vfx_5c8fa0(__int64);
-__int64 GameRoutine_5d3fc0(__int64 result, _QWORD*, __int64, __int64, char);
+__int64
+_ZNSt3__111__introsortINS_17_ClassicAlgPolicyERN4game10KeyGreaterEPNS2_21UnrecoveredKeyedValueILj200EEELb0EEEvT1_S8_T0_NS_15iterator_traitsIS8_E15difference_typeEb(
+    __int64 result, _QWORD*, __int64, __int64, char);
 __int64 GameHr_5db340(__int64 result, __int64, __int64, __int64);
 __int64 game_604160(__int64, __int64*, char*);
 __int64 RectDrawer_5fcbc0(__int64, __int64*);
@@ -384,7 +386,7 @@ __int64 nn_vfx_5c8480(_QWORD* a1, __int64 a2, __int64 a3)
               if (v79 != *(_DWORD*)(v73 + 16LL * (int)(v72 >> 4) + 8)) {
               LABEL_99:
                 v74 = v48;
-                GameRoutine_5c02c0(
+                _Z15GameStub_5c02c0v(
                     "%s.fmdb : A format of _u1 is different from _uo of the "
                     "particle shape.\n",
                     (const char*)(*(_QWORD*)(v4[2] + 8LL) + 2LL));
@@ -944,9 +946,11 @@ __int64 nn_vfx_5d3080(__int64 result, int a2, __int64 a3, int a4,
       }
       v39 = result;
       v41 = a7 & 1;
-      result = GameRoutine_5d3fc0(
-          *(_QWORD*)(v37 + 2504), (_QWORD*)(*(_QWORD*)(v37 + 2504) + 16 * v38),
-          (__int64)&v51_.v51, (2 * __clz(v38)) ^ 0x7E, 1);
+      result =
+          _ZNSt3__111__introsortINS_17_ClassicAlgPolicyERN4game10KeyGreaterEPNS2_21UnrecoveredKeyedValueILj200EEELb0EEEvT1_S8_T0_NS_15iterator_traitsIS8_E15difference_typeEb(
+              *(_QWORD*)(v37 + 2504),
+              (_QWORD*)(*(_QWORD*)(v37 + 2504) + 16 * v38), (__int64)&v51_.v51,
+              (2 * __clz(v38)) ^ 0x7E, 1);
       if (a2 >= (signed __int32)*(_DWORD*)(v39 + 8)) {
         v48 = 0;
         if (*(int*)(v37 + 2512) < 1) {
@@ -1108,9 +1112,10 @@ __int64 nn_vfx_5d3420(__int64 result, int a2, __int64 a3, char a4, __int64 a5)
   v6 = *(int*)(v5 + 2512);
   if ((_DWORD)v6 != 0) {
     v7 = result;
-    result = GameRoutine_5d3fc0(*(_QWORD*)(v5 + 2504),
-                                (_QWORD*)(*(_QWORD*)(v5 + 2504) + 16 * v6),
-                                (__int64)&v19, (2 * __clz(v6)) ^ 0x7E, 1);
+    result =
+        _ZNSt3__111__introsortINS_17_ClassicAlgPolicyERN4game10KeyGreaterEPNS2_21UnrecoveredKeyedValueILj200EEELb0EEEvT1_S8_T0_NS_15iterator_traitsIS8_E15difference_typeEb(
+            *(_QWORD*)(v5 + 2504), (_QWORD*)(*(_QWORD*)(v5 + 2504) + 16 * v6),
+            (__int64)&v19, (2 * __clz(v6)) ^ 0x7E, 1);
     if (a2 >= (signed __int32)*(_DWORD*)(v7 + 8)) {
       v16 = 0;
       if (*(int*)(v5 + 2512) < 1) {
@@ -3331,7 +3336,7 @@ __int64 nn_vfx_5db740(__int64* a1)
     }
     else {
       v11 = *(_QWORD*)(v9 + 1048);
-      v12 = GameRoutine_5b3d60(
+      v12 = _Z15GameStub_5b3d60mjm(
           v9, *(_DWORD*)(*(_QWORD*)GameData_21364a0[0] + 32LL), v10);
       result = 1;
       if ((v12 & 1) != 0) {

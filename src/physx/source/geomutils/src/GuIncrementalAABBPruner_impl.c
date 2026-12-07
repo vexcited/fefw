@@ -2,13 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_308180(_QWORD, __int64);
+__int64
+_ZN5physx7PxArrayIPNS_2Gu23IncrementalAABBTreeNodeENS_21PxReflectionAllocatorIS3_EEE19resizeUninitializedEj(
+    _QWORD, __int64);
 __int64 PxGetBroadcastAllocator(_QWORD);
 __int64 physx_Gu_IncrementalAABBTree_IncrementalAABBTree(__int64);
 __int64 physx_Gu_IncrementalAABBTree_build(_QWORD, _QWORD, _QWORD);
 __int64 physx_Gu_IncrementalAABBPruner_fullRebuildAABBTree(__int64 result);
-__int64 GameRoutine_308180_alt1(__int64 result,
-                                unsigned int) __asm__("GameRoutine_308180");
+__int64 GameRoutine_308180_alt1(__int64 result, unsigned int) __asm__(
+    "_ZN5physx7PxArrayIPNS_2Gu23IncrementalAABBTreeNodeENS_"
+    "21PxReflectionAllocatorIS3_EEE19resizeUninitializedEj");
 __int64 PxGetBroadcastAllocator_alt1(_BYTE*) __asm__("PxGetBroadcastAllocator");
 __int64 physx_Gu_IncrementalAABBTree_IncrementalAABBTree_alt1(__int64) __asm__(
     "physx_Gu_IncrementalAABBTree_IncrementalAABBTree");
@@ -46,7 +49,8 @@ __int64 physx_Gu_IncrementalAABBPruner_fullRebuildAABBTree(__int64 result)
       v5 = v3 | (v3 >> 1) | ((v3 | (v3 >> 1)) >> 2);
       v6 = v5 | (v5 >> 4) | ((v5 | (v5 >> 4)) >> 8);
       if ((v6 | HIWORD(v6)) + 1 > *(_DWORD*)(result + 104)) {
-        GameRoutine_308180(result + 96, ((v6 | HIWORD(v6)) + 1));
+        _ZN5physx7PxArrayIPNS_2Gu23IncrementalAABBTreeNodeENS_21PxReflectionAllocatorIS3_EEE19resizeUninitializedEj(
+            result + 96, ((v6 | HIWORD(v6)) + 1));
       }
       v7 = PxGetBroadcastAllocator(&v12_.v12);
       if ((_BYTE)v12_.v12 != 0) {

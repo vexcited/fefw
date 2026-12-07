@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5340f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_534140(_QWORD, _QWORD);
+__int64 _ZL11outputErrorILi4EEbiPKc(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZL11outputErrorILi2EEbiPKc(_QWORD, _QWORD);
 __int64 PxGetFoundation(_QWORD);
 __int64 physx_ConvexMeshBuilder_build(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 physx_ConvexMeshBuilder_checkExtentRadiusRatio(_QWORD);
@@ -11,7 +11,7 @@ __int64 physx_PxSDFDesc_isValid(_QWORD);
 __int64 cookConvexMeshInternal(__int64 a1, __int64* a2, __int64 a3, __int64 a4,
                                _DWORD* a5);
 __int64 GameHr_55c0f0(__int64);
-__int64 GameRoutine_55c120(_BYTE*);
+__int64 _Z15GameStub_55c120v(_BYTE*);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 physx_ConvexMeshBuilder_ConvexMeshBuilder(__int64, unsigned __int8);
 __int64 physx_ConvexMeshBuilder_Destroy_ConvexMeshBuilder(__int64);
@@ -212,15 +212,16 @@ LABEL_23:
   }
   if (HIDWORD(v41_.v42) < 0x100) {
     if (HIDWORD(v41_.v44) >= 0x100) {
-      v30 = GameRoutine_5340f0(101,
-                               "Cooking::cookConvexMesh: user-provided hull "
-                               "must have less than 256 faces!",
-                               a3, a4, a5);
+      v30 = _ZL11outputErrorILi4EEbiPKc(
+          101,
+          "Cooking::cookConvexMesh: user-provided hull "
+          "must have less than 256 faces!",
+          a3, a4, a5);
       return v30 & 1;
     }
     if (*(_BYTE*)(a1 + 14) == 1) {
       if (HIDWORD(v41_.v42) >= 0x41) {
-        v30 = GameRoutine_5340f0(
+        v30 = _ZL11outputErrorILi4EEbiPKc(
             106,
             "Cooking::cookConvexMesh: GPU-compatible user-provided hull must "
             "have less than 65 vertices!",
@@ -228,7 +229,7 @@ LABEL_23:
         return v30 & 1;
       }
       if (HIDWORD(v41_.v44) >= 0x41) {
-        v30 = GameRoutine_5340f0(
+        v30 = _ZL11outputErrorILi4EEbiPKc(
             109,
             "Cooking::cookConvexMesh: GPU-compatible user-provided hull must "
             "have less than 65 faces!",
@@ -251,7 +252,7 @@ LABEL_23:
       if (*(_BYTE*)(v32 + 14) == 1) {
         v35 = physx_ConvexMeshBuilder_checkExtentRadiusRatio(v33);
         if ((v35 & 1) == 0) {
-          GameRoutine_534140(v35, v36);
+          _ZL11outputErrorILi2EEbiPKc(v35, v36);
           v34 = 4;
         }
       }
@@ -265,10 +266,11 @@ LABEL_23:
     v30 = 0;
     return v30 & 1;
   }
-  v30 = GameRoutine_5340f0(98,
-                           "Cooking::cookConvexMesh: user-provided hull must "
-                           "have less than 256 vertices!",
-                           a3, a4, a5);
+  v30 = _ZL11outputErrorILi4EEbiPKc(
+      98,
+      "Cooking::cookConvexMesh: user-provided hull must "
+      "have less than 256 vertices!",
+      a3, a4, a5);
   return v30 & 1;
 }
 
@@ -375,7 +377,7 @@ __int64 physx_source_geomutils_src_cooking_533ef0(
     v19 = 0;
   }
   physx_ConvexMeshBuilder_Destroy_ConvexMeshBuilder((__int64)v23);
-  GameRoutine_55c120(v27);
+  _Z15GameStub_55c120v(v27);
   return v19;
 }
 

@@ -2,10 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* Registration_6064e0(_QWORD* result);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_606500(_QWORD);
+__int64 _Z15GameStub_606500v(_QWORD);
 __int64 cspine_1911b00(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -21,7 +23,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 int memcmp(__int64, __int64, unsigned __int64);
 void GameHr_1916980(__int64*, _QWORD*);
 void __attribute__((noreturn)) GameRoutine_190c900();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a250(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -95,7 +97,7 @@ __attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8 x8_, __int64* a1,
         v19 = v17;
       }
       if (v19 >> 60 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v20 = fw_memory_HeapManager_Allocate(*v6, 16 * v19, 16, 0);
       v21 = (__int64*)(v20 + v16);
@@ -198,7 +200,7 @@ __attribute__((swiftcall)) void spine_190bd20(PSEUDO_X8 x8_, __int64* a1,
         v18 = v16;
       }
       if (v18 >> 60 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v19 = fw_memory_HeapManager_Allocate(*v6, 16 * v18, 16, 0);
       v20 = (__int64*)(v19 + v15);
@@ -348,7 +350,7 @@ LABEL_11:
         nn_mem_StandardAllocator_Free(*(_QWORD*)v22 + v26, v25);
       }
     }
-    GameRoutine_606500(v24 + 16);
+    _Z15GameStub_606500v(v24 + 16);
     v27 = 128;
     if (*(_QWORD*)(*(_QWORD*)v22 + 200LL) == 0) {
       v27 = 56;
@@ -498,7 +500,8 @@ LABEL_24:
     }
     else if ((v4 & 1) != 0) {
       v20 = result;
-      GameRoutine_64df20(result, a2[2], v5);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          result, a2[2], v5);
       return v20;
     }
     else {

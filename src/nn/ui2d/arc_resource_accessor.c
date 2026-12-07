@@ -6,18 +6,18 @@ __int64 ArchiveHandle_Destructor(_QWORD);
 __int64 nn_ui2d_575420(__int64, __int64);
 __int64 GameRoutine_575670(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_575980(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576c10(_QWORD);
+__int64 _Z15GameStub_576c10v(_QWORD);
 __int64 GameHr_576c20(__int64, __int64);
 __int64 GameHr_576ce0(_QWORD, _QWORD);
 __int64 GameHr_576d40(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576ec0(__int64, __int64, __int64);
 __int64 GameHr_576f40(__int64, __int64, __int64);
-__int64 GameRoutine_597120(_QWORD);
-__int64 GameRoutine_597ad0(_QWORD);
+__int64 _Z15GameStub_597120v(_QWORD);
+__int64 _Z15GameStub_597ad0v(_QWORD);
 __int64 GameHr_597ae0(_QWORD, _QWORD);
 __int64 GameHr_597b70(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_597c80(_QWORD, _QWORD);
-__int64 GameRoutine_59e0f0(_QWORD);
+__int64 _Z15GameStub_59e0f0v(_QWORD);
 __int64 GameHr_59e100(_QWORD, _QWORD);
 __int64 GameHr_59e1c0(_QWORD, _QWORD);
 __int64 GameHr_59e5a0(_QWORD, _QWORD, _QWORD);
@@ -64,11 +64,11 @@ __int64 nn_ui2d_573860_alt1(__int64, __int64, int,
 __int64 ArcResourceAccessor_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_2136140[0] + 2;
-  GameRoutine_597ad0(a1 + 35);
-  GameRoutine_59e0f0(a1 + 33);
-  GameRoutine_576c10(a1 + 31);
+  _Z15GameStub_597ad0v(a1 + 35);
+  _Z15GameStub_59e0f0v(a1 + 33);
+  _Z15GameStub_576c10v(a1 + 31);
   ArchiveHandle_Destructor(a1 + 1);
-  return GameRoutine_597120(a1);
+  return _Z15GameStub_597120v(a1);
 }
 
 _QWORD* ArcResourceAccessor_Unknown7(_QWORD* a1, __int64 a2)

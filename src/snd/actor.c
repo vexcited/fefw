@@ -9,10 +9,10 @@ __int64 Actor_102150_alt1(_QWORD, _QWORD, _QWORD,
                           _QWORD) __asm__("Actor_102150");
 __int64 Crc32List_11e6a0(_QWORD, _QWORD);
 __int64 GameRoutine_101a70(__int64);
-__int64 GameRoutine_10d050(_QWORD, _QWORD);
-__int64 GameRoutine_119040(_QWORD);
-__int64 GameRoutine_119060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_119080(_QWORD);
+__int64 _ZN3snd4FadeaSERKS0_(_QWORD, _QWORD);
+__int64 _Z15GameStub_119040v(_QWORD);
+__int64 _Z15GameStub_119060v(_QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_119080m(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -36,8 +36,9 @@ float snd_FadeRandom_getValue(_QWORD);
 float snd_Fade_getValue(_QWORD);
 float snd_Param_calcVolume_126ad0(_QWORD, __int64*);
 long double snd_fnd_calcDistance_fec10(float, float, float, float);
-void GameRoutine_651250(void*, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void _ZdlPvm(void*, unsigned __int64);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void Actor_DeletingDestructor_101be0(__int64 a1);
 __int64 Actor_101c40(__int64 result, float a2);
 __int64 Actor_101e80(__int64 a1, __int64 a2);
@@ -88,8 +89,8 @@ __attribute__((swiftcall)) void Actor_Unknown14(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void Actor_Unknown135(PSEUDO_X8 x8_, __int64 a1);
 void Actor_Unknown24(__int64 a1);
 __int64 Crc32List_11e6a0_alt1(__int64, int) __asm__("Crc32List_11e6a0");
-__int64 GameRoutine_119040_alt1() __asm__("GameRoutine_119040");
-__int64 GameRoutine_119060_alt1() __asm__("GameRoutine_119060");
+__int64 GameRoutine_119040_alt1() __asm__("_Z15GameStub_119040v");
+__int64 GameRoutine_119060_alt1() __asm__("_Z15GameStub_119060v");
 __int64 snd_Manager_stopImpl_alt1(__int64, __int64,
                                   __int64) __asm__("snd_Manager_stopImpl");
 __int64 snd_fnd_WeakHandle_set_alt1(__int64,
@@ -99,8 +100,8 @@ float Listener_112b10_alt1(__int64) __asm__("Listener_112b10");
 float snd_fnd_normalizeAngle_alt1(float result) __asm__(
     "snd_fnd_normalizeAngle");
 float snd_fnd_rotate_alt1(float*, float*, float) __asm__("snd_fnd_rotate");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 Param_Destructor(_QWORD*);
 __int64 nn_os_FinalizeMutex(__int64);
 __int64 snd_HandlePtr_unregisterHandle(__int64 result);
@@ -151,7 +152,7 @@ __int64 Actor_Destructor_101a70(__int64 a1)
 void Actor_DeletingDestructor_101be0(__int64 a1)
 {
   GameRoutine_101a70(a1 - 5592);
-  GameRoutine_651250((void*)(a1 - 5592), 0x1688u);
+  _ZdlPvm((void*)(a1 - 5592), 0x1688u);
 }
 
 __int64 Actor_101c40(__int64 result, float a2)
@@ -292,21 +293,21 @@ __int64 Actor_101e80(__int64 a1, __int64 a2)
   __int64 v24;
 
   *(_QWORD*)a1 = *(_QWORD*)a2;
-  GameRoutine_10d050(a1 + 8, a2 + 8);
-  GameRoutine_10d050(a1 + 208, a2 + 208);
-  GameRoutine_10d050(a1 + 408, a2 + 408);
-  GameRoutine_10d050(a1 + 608, a2 + 608);
-  GameRoutine_10d050(a1 + 808, a2 + 808);
-  GameRoutine_10d050(a1 + 1008, a2 + 1008);
+  _ZN3snd4FadeaSERKS0_(a1 + 8, a2 + 8);
+  _ZN3snd4FadeaSERKS0_(a1 + 208, a2 + 208);
+  _ZN3snd4FadeaSERKS0_(a1 + 408, a2 + 408);
+  _ZN3snd4FadeaSERKS0_(a1 + 608, a2 + 608);
+  _ZN3snd4FadeaSERKS0_(a1 + 808, a2 + 808);
+  _ZN3snd4FadeaSERKS0_(a1 + 1008, a2 + 1008);
   *(_DWORD*)(a1 + 1208) = *(_DWORD*)(a2 + 1208);
-  GameRoutine_10d050(a1 + 1216, a2 + 1216);
-  GameRoutine_10d050(a1 + 1416, a2 + 1416);
-  GameRoutine_10d050(a1 + 1616, a2 + 1616);
-  GameRoutine_10d050(a1 + 1816, a2 + 1816);
-  GameRoutine_10d050(a1 + 2016, a2 + 2016);
-  GameRoutine_10d050(a1 + 2216, a2 + 2216);
-  GameRoutine_10d050(a1 + 2416, a2 + 2416);
-  GameRoutine_10d050(a1 + 2616, a2 + 2616);
+  _ZN3snd4FadeaSERKS0_(a1 + 1216, a2 + 1216);
+  _ZN3snd4FadeaSERKS0_(a1 + 1416, a2 + 1416);
+  _ZN3snd4FadeaSERKS0_(a1 + 1616, a2 + 1616);
+  _ZN3snd4FadeaSERKS0_(a1 + 1816, a2 + 1816);
+  _ZN3snd4FadeaSERKS0_(a1 + 2016, a2 + 2016);
+  _ZN3snd4FadeaSERKS0_(a1 + 2216, a2 + 2216);
+  _ZN3snd4FadeaSERKS0_(a1 + 2416, a2 + 2416);
+  _ZN3snd4FadeaSERKS0_(a1 + 2616, a2 + 2616);
   *(_DWORD*)(a1 + 2824) = *(_DWORD*)(a2 + 2824);
   *(_DWORD*)(a1 + 2828) = *(_DWORD*)(a2 + 2828);
   *(_DWORD*)(a1 + 2832) = *(_DWORD*)(a2 + 2832);
@@ -320,15 +321,15 @@ __int64 Actor_101e80(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 2880) = v6;
   *(_QWORD*)(a1 + 2872) = v5;
   *(_QWORD*)(a1 + 2864) = v4;
-  GameRoutine_10d050(a1 + 2896, a2 + 2896);
+  _ZN3snd4FadeaSERKS0_(a1 + 2896, a2 + 2896);
   v7 = *(_QWORD*)(a2 + 3104);
   *(_QWORD*)(a1 + 3096) = *(_QWORD*)(a2 + 3096);
   *(_QWORD*)(a1 + 3104) = v7;
-  GameRoutine_10d050(a1 + 3112, a2 + 3112);
+  _ZN3snd4FadeaSERKS0_(a1 + 3112, a2 + 3112);
   v8 = *(_QWORD*)(a2 + 3320);
   *(_QWORD*)(a1 + 3312) = *(_QWORD*)(a2 + 3312);
   *(_QWORD*)(a1 + 3320) = v8;
-  GameRoutine_10d050(a1 + 3328, a2 + 3328);
+  _ZN3snd4FadeaSERKS0_(a1 + 3328, a2 + 3328);
   v9 = *(_QWORD*)(a2 + 3528);
   *(_QWORD*)(a1 + 3536) = *(_QWORD*)(a2 + 3536);
   *(_QWORD*)(a1 + 3528) = v9;
@@ -357,14 +358,14 @@ __int64 Actor_101e80(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 3576) = v16;
   *(_QWORD*)(a1 + 3568) = *(_QWORD*)(a2 + 3568);
   *(_QWORD*)(a1 + 3672) = *(_QWORD*)(a2 + 3672);
-  GameRoutine_10d050(a1 + 3680, a2 + 3680);
-  GameRoutine_10d050(a1 + 3880, a2 + 3880);
-  GameRoutine_10d050(a1 + 4080, a2 + 4080);
-  GameRoutine_10d050(a1 + 4280, a2 + 4280);
-  GameRoutine_10d050(a1 + 4480, a2 + 4480);
-  GameRoutine_10d050(a1 + 4680, a2 + 4680);
-  GameRoutine_10d050(a1 + 4880, a2 + 4880);
-  GameRoutine_10d050(a1 + 5080, a2 + 5080);
+  _ZN3snd4FadeaSERKS0_(a1 + 3680, a2 + 3680);
+  _ZN3snd4FadeaSERKS0_(a1 + 3880, a2 + 3880);
+  _ZN3snd4FadeaSERKS0_(a1 + 4080, a2 + 4080);
+  _ZN3snd4FadeaSERKS0_(a1 + 4280, a2 + 4280);
+  _ZN3snd4FadeaSERKS0_(a1 + 4480, a2 + 4480);
+  _ZN3snd4FadeaSERKS0_(a1 + 4680, a2 + 4680);
+  _ZN3snd4FadeaSERKS0_(a1 + 4880, a2 + 4880);
+  _ZN3snd4FadeaSERKS0_(a1 + 5080, a2 + 5080);
   memcpy(a1 + 5280, a2 + 5280, 192);
   *(_QWORD*)(a1 + 5472) = *(_QWORD*)(a2 + 5472);
   v20 = *(_QWORD*)(a2 + 5488);
@@ -1186,7 +1187,7 @@ __int64 Actor_Unknown30(__int64 result, __int64 a2)
     }
     v7 = v4[4];
     v4[704] = v4[703];
-    v8 = GameRoutine_119080(v7);
+    v8 = _Z15GameStub_119080m(v7);
     v9 = *v6;
     v10 = (*(__int64 (**)(_QWORD))(*(_QWORD*)v4[703] + 32LL))(v4[703]);
     v11 = (*(__int64 (**)(__int64, _QWORD, _QWORD))(*(_QWORD*)v9 + 472LL))(
@@ -1246,7 +1247,7 @@ __int64 Actor_Unknown31(__int64 result, __int64 a2)
     }
     v6 = *(_QWORD*)(v4 + 32);
     *(_QWORD*)(v4 + 5632) = *(_QWORD*)(v4 + 5624);
-    v7 = GameRoutine_119080(v6),
+    v7 = _Z15GameStub_119080m(v6),
     v16 = COERCE_AS(__typeof__(v16),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v17 = COERCE_AS(__typeof__(v17),

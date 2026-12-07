@@ -5,14 +5,14 @@
 __int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a0de0(_QWORD, _QWORD);
 __int64 GameHr_2a0e80(_QWORD, _QWORD);
-__int64 GameRoutine_2a0eb0(_QWORD, _QWORD);
+__int64 _Z15GameStub_2a0eb0mm(_QWORD, _QWORD);
 __int64 GameHr_2a1860(void);
 __int64 GameRoutine_2af400(__int64, __int64, __int64, __int64 (***)(_QWORD));
 __int64 GameRoutine_2af520(__int64, __int64);
 __int64 GameHr_2af880(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2af890(__int64 result);
 __int64 GameHr_2afc50(__int64 result);
-__int64 GameRoutine_2afdd0(_QWORD);
+__int64 _Z15GameStub_2afdd0m(_QWORD);
 __int64 SoundVoiceNX_14e360(_QWORD);
 __int64 nn_detail_UnexpectedDefaultImpl(_QWORD, _QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
@@ -21,7 +21,7 @@ __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 extern _UNKNOWN GameData_1f80740;
 extern __int64* GameData_2134b60;
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 FinalMix_DeletingDestructor(__int64 a1);
 __int64 FinalMix_Unknown3(__int64 result, unsigned int a2);
 __int64 FinalMix_Unknown5(__int64 a1);
@@ -170,7 +170,7 @@ void FinalMix_Unknown12(_QWORD* a1)
 {
   *a1 = GameData_2134b60 + 2;
   nn_os_FinalizeMutex(a1 + 1);
-  GameRoutine_651250(a1, 0x68u);
+  _ZdlPvm(a1, 0x68u);
 }
 
 _QWORD* FinalMix_2b4fd0(_QWORD* result, __int64 a2, __int64 a3)
@@ -538,7 +538,7 @@ __int64 FinalMix_2b5680(__int64 a1, __int64 a2, int a3, __int64 a4, __int64 a5)
   void* v10;
   __int64 v11;
 
-  if ((unsigned int)GameRoutine_2afdd0(a2) >= 2) {
+  if ((unsigned int)_Z15GameStub_2afdd0m(a2) >= 2) {
     nn_detail_UnexpectedDefaultImpl_alt1();
   }
   v10 = BaseNx_2a1860();
@@ -585,7 +585,7 @@ __int64 FinalMix_2b57c0(__int64 a1, __int64 a2, int a3)
   *(_QWORD*)(v7 + 56) = a1;
   *(_DWORD*)(v7 + 8) = 73;
   GameHr_2a0e80(v6, v7);
-  v8 = GameRoutine_2a0eb0(v6, 1);
+  v8 = _Z15GameStub_2a0eb0mm(v6, 1);
   GameHr_2a0de0(v6, v8);
   return 1;
 }
@@ -603,7 +603,7 @@ __int64 FinalMix_2b5850(__int64 a1, __int64 a2, int a3)
   *(_QWORD*)(v7 + 56) = a1;
   *(_DWORD*)(v7 + 8) = 74;
   GameHr_2a0e80(v6, v7);
-  v8 = GameRoutine_2a0eb0(v6, 1);
+  v8 = _Z15GameStub_2a0eb0mm(v6, 1);
   GameHr_2a0de0(v6, v8);
   return 1;
 }
@@ -620,7 +620,7 @@ __int64 FinalMix_2b58e0(__int64 a1, int a2)
   *(_QWORD*)(v5 + 56) = a1;
   *(_DWORD*)(v5 + 8) = 76;
   GameHr_2a0e80(v4, v5);
-  v6 = GameRoutine_2a0eb0(v4, 1);
+  v6 = _Z15GameStub_2a0eb0mm(v4, 1);
   GameHr_2a0de0(v4, v6);
   return 1;
 }
@@ -759,14 +759,14 @@ __int64 FinalMix_Unknown13(_QWORD* a1, _QWORD* a2, unsigned int a3, __int64 a4,
     if (v11 != 48000) {
       return result;
     }
-    result = GameRoutine_2afdd0(a2);
+    result = _Z15GameStub_2afdd0m(a2);
     if ((_DWORD)result != 1) {
       return result;
     }
     goto LABEL_6;
   }
   v12 = result;
-  result = GameRoutine_2afdd0(a2);
+  result = _Z15GameStub_2afdd0m(a2);
   if ((_DWORD)result != 0) {
     v11 = *(_DWORD*)(v12 + 1552);
     goto LABEL_4;

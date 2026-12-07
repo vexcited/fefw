@@ -19,7 +19,7 @@ __n128 nn_os_UnlockMutex(_QWORD);
 extern __int64 snd_target_s_platform;
 extern __int64* GameData_21348c0[12];
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 FxSpectrumNX_Destructor(_QWORD* a1);
 void FxSpectrumNX_153d20(__int64 a1);
 __int64 FxSpectrumNX_Unknown9(_QWORD* a1);
@@ -104,7 +104,7 @@ __int64 FxSpectrumNX_Destructor(_QWORD* a1)
 void FxSpectrumNX_153d20(__int64 a1)
 {
   FxSpectrumNX_Destructor(a1 - 5592);
-  GameRoutine_651250((void*)(a1 - 5592), 0x1A40u);
+  _ZdlPvm((void*)(a1 - 5592), 0x1A40u);
 }
 
 __int64 FxSpectrumNX_Unknown9(_QWORD* a1)

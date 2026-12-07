@@ -43,7 +43,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a99370();
 __int64* LODModule_a991b0_alt2(__int64* result, unsigned __int64 a2, __int64 a3,
                                __int64 a4, __int64 a5,
@@ -1623,7 +1623,7 @@ void LODModule_a991b0(__int64* a1, unsigned __int64 a2)
     }
     if (v10 != 0) {
       if (v10 >= 0x5555555555555556LL) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v11 = a2;
       v12 = fw_memory_HeapManager_Allocate_alt1(

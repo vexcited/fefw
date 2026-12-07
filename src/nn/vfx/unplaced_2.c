@@ -4,7 +4,7 @@
 
 __int64 CalculateAllocatedSizeHeap_5c7020(
     __int64 result, __int64 (*)(__int64*, _QWORD, __int64), __int64);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameRoutine_5d5380(__int64 result, float*, __int64, __int64, char,
                            long double);
 __int64 GameHr_5ded20(_DWORD*, __int64, __int64);
@@ -175,7 +175,7 @@ bool nn_vfx_5d39a0(__int64 a1, __int64* a2, int* a3, float32x4_t* a4, int a5,
   v7 = LANES128(a4[2]).n128_i32[2];
   v8 = *(_DWORD*)(a1 + 4792);
   if (v7 > v8) {
-    GameRoutine_5c02c0(
+    _Z15GameStub_5c02c0v(
         "Particle sort has failed. More buffer size is needed. \n");
     *a2 = 0;
     *a3 = 0;

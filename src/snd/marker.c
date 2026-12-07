@@ -4,7 +4,7 @@
 
 extern __int64 (*snd_Marker_vtable[])();
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 void Marker_DeletingDestructor(_QWORD* a1);
 
 void Marker_DeletingDestructor(_QWORD* a1)
@@ -19,7 +19,7 @@ void Marker_DeletingDestructor(_QWORD* a1)
         (void*)*(_QWORD**)snd_g_memory_ptr[0], *snd_g_memory_ptr[0], a1[3]);
     a1 = v1;
   }
-  GameRoutine_651250(a1, 0x28u);
+  _ZdlPvm(a1, 0x28u);
 }
 
 #pragma GCC visibility pop

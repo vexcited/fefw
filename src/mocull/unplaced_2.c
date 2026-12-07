@@ -8,7 +8,7 @@ __int64 memset(__int64, int, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_1943370();
 void __attribute__((noreturn)) GameRoutine_1943390();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void mocull_1942c80(__int64 a1, int a2, int a3, unsigned int a4);
 
@@ -260,7 +260,7 @@ void mocull_1942c80(__int64 a1, int a2, int a3, unsigned int a4)
       goto LABEL_55;
     }
   LABEL_64:
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   if (v29 < v30) {
     *(_QWORD*)(a1 + 72) = v25 + 24LL * (unsigned int)v29;

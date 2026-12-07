@@ -8,7 +8,9 @@ __int64 GameHr_198e190(_QWORD, _QWORD);
 __int64 GameHr_198e2c0(_QWORD);
 __int64 GameHr_198f8e0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a81a70(_QWORD, _QWORD);
 __int64 ObjectBuildCreate_c23160(_QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
@@ -23,13 +25,15 @@ extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_198e2a0(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke_alt1(
     __int64 result,
     __int64* a2) __asm__("wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 ElfFile_631220_alt1(__int64*, const char*) __asm__("ElfFile_631220");
@@ -55,14 +59,16 @@ void GameRoutine_198f8e0_alt1(_QWORD*) __asm__("GameHr_198f8e0");
 void ObjectBuildCreate_c23160_alt1(__int64) __asm__("ObjectBuildCreate_c23160");
 void __attribute__((noreturn))
 GameRoutine_198e2a0_alt1() __asm__("GameRoutine_198e2a0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
                                                          __int64* a2);
-_QWORD* GameRoutine_a934d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 fs_Manager_createFileAsync_fs_ElfFile(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*GameData_1fbf780[])();
@@ -116,7 +122,8 @@ __int64 wld_map_ObjectEffectLoader_LoadAsync(__int64 a1, __int64 a2,
   v17_.v17[0] = GameData_211d728;
   v17_.v17[1] = a1;
   v17_.v20 = v17_.v17;
-  GameRoutine_a934d0(v17_.v17, v9);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+      v17_.v17, v9);
   if (v17_.v20 == v17_.v17) {
     v10 = 32;
     goto LABEL_10;

@@ -4,7 +4,7 @@
 
 extern __int64* GameData_2134c08[2];
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 _QWORD* MixBuffer_Destructor(_QWORD* result);
 void MixBuffer_DeletingDestructor(_QWORD* a1);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -988,7 +988,7 @@ void MixBuffer_DeletingDestructor(_QWORD* a1)
     a1[4] = 0;
     (*(void (**)(__int64, __int64))(*(_QWORD*)v7 + 24LL))(v7, (__int64)v8);
   }
-  GameRoutine_651250(a1, 0x38u);
+  _ZdlPvm(a1, 0x38u);
 }
 
 #pragma GCC visibility pop

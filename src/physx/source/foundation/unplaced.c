@@ -7,7 +7,7 @@ __int64 physx_Pxstrnicmp(__int64);
 __int64 physx_Pxvsnprintf(__int64, __int64, __int64, _QWORD*);
 extern __int64 (*GameData_1f8a4c0)();
 extern __int64 GameData_21a3678;
-void GameRoutine_651250(__int64);
+void _ZdlPvm(__int64);
 __int64 physx_source_foundation_55a9c0(__int64 a1, unsigned int a2, __int64 a3,
                                        unsigned int a4, __int64 a5, _QWORD* a6);
 void __attribute__((noreturn)) physx_source_foundation_55b320();
@@ -71,7 +71,7 @@ void physx_source_foundation_55b330(__int64 a1)
                                       24LL))(GameData_21a3678 + 24, v2);
     }
   }
-  GameRoutine_651250(a1);
+  _ZdlPvm(a1);
 }
 
 __int64 physx_source_foundation_55b3c0(__int64 result)

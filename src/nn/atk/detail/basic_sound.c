@@ -5,8 +5,8 @@
 __int64 ExternalSoundPlayer_282c70(_QWORD, _QWORD);
 __int64 GameRoutine_27c5a0(__int64 result, __int64);
 __int64 GameRoutine_27c8a0(_QWORD, _QWORD);
-__int64 GameRoutine_283d50(_QWORD);
-bool GameRoutine_283920(_QWORD*);
+__int64 _Z15GameStub_283d50m(_QWORD);
+bool _Z15GameStub_283920m(_QWORD*);
 __int64 GameHr_283930(__int64);
 void GameHr_2839d0();
 void GameRoutine_283a90();
@@ -60,7 +60,7 @@ __int64 BasicSound_Unknown3_alt1(__int64 a1, unsigned __int64 a2, __int64 a3,
                                  __int64 a4, __int64 a5,
                                  __int64 a6) __asm__("BasicSound_Unknown3");
 __int64 nn_atk_detail_281160(__int64);
-__int64 GameRoutine_283aa0(__int64);
+__int64 _Z15GameStub_283aa0m(__int64);
 __int64 BasicSound_280a00(__int64 a1);
 __int64* SoundArchivePlayer_27bd30(__int64* result);
 __int64 BaseNx_2837a0_alt1(__int64*) __asm__("BaseNx_2837a0");
@@ -758,7 +758,7 @@ __int64 BasicSound_280a00(__int64 a1)
           v67r_.v67_.v70 = -1;
           *(_DWORD*)v67r_.v71_.v71 = 1065353216;
           if (v19 != 0) {
-            v19 = GameRoutine_283aa0(v19);
+            v19 = _Z15GameStub_283aa0m(v19);
             v67r_.v71_.v72 = v19;
             if (v19 != 0 && *(int*)(v19 + 8) >= 1) {
               v20 = 0;
@@ -1069,7 +1069,7 @@ float BasicSound_281ac0(__int64 a1)
   result = 0.0;
   if (*(_BYTE*)(a1 + 266) != 2) {
     v3 = *(_QWORD*)(a1 + 464);
-    if (v3 != 0 && (GameRoutine_283d50(v3) & 1) != 0 &&
+    if (v3 != 0 && (_Z15GameStub_283d50m(v3) & 1) != 0 &&
         *(_DWORD*)(a1 + 328) == 1 && (v4 = *(_QWORD*)(a1 + 320)) != 0 &&
         (*(int (**)(_QWORD))(*(_QWORD*)v4 + 16LL))(*(_QWORD*)(a1 + 320)) >= 1) {
       v5 = 0;
@@ -1646,7 +1646,7 @@ __int64 BasicSound_282520(__int64 a1, unsigned int a2, _DWORD* a3)
   v6[101] = a3[4];
   v6[102] = a3[5];
   if (result != 0) {
-    result = ((__int64 (*)(_QWORD*))GameRoutine_283920)((_QWORD*)result);
+    result = ((__int64 (*)(_QWORD*))_Z15GameStub_283920m)((_QWORD*)result);
     if ((result & 1) != 0) {
       result = GameHr_283930(*(_QWORD*)(a1 + 464));
       if ((int)result >= 1) {

@@ -7,8 +7,8 @@
 __attribute__((swiftcall)) void Manager_1181f0(PSEUDO_X8, __int64 result, int);
 __attribute__((swiftcall)) void snd_Env_getListenerPosition(PSEUDO_X8);
 __int64 Crc32List_1163b0();
-__int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_119010(_QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
+__int64 _Z15GameStub_119010m(_QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
@@ -63,7 +63,7 @@ float snd_fnd_calcDistance_fec10(float, float, float, float);
 float snd_fnd_moveByAngle(float*, float*, float, float);
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_651250(__int64);
+void _ZdlPvm(__int64);
 void Env_de920(__int64 a1, __int64 a2);
 __int64 Env_e1c50(__int64 a1, _BYTE* a2, const char* a3, char* a4,
                   const char* a5, __int64 a6, __int64 a7);
@@ -301,7 +301,7 @@ void Env_de340(__int64 a1, __int64 a2)
               if (*(_DWORD*)(*v28 + 32) == 10) {
                 if (v39 == v30) {
                   v36 = Crc32List_1163b0();
-                  v37 = GameRoutine_119010(v36);
+                  v37 = _Z15GameStub_119010m(v36);
                   v38 = 0;
                   *(_DWORD*)(v37 + 1456) = *(_DWORD*)(*v28 + 168);
                   v39 = *v28;
@@ -1042,7 +1042,8 @@ LABEL_35:
                                  0x0.0p+0f, 0x1.0000000000000p+0f),
                       v8 = COERCE_AS(__typeof__(v8),
                                      PSEUDO_REGISTER(float, "s0", "=w"));
-                  GameRoutine_112180(*v53 + 40, (__int64)&v152_.v152),
+                  _ZN3snd3fnd10WeakHandleaSERKS1_(*v53 + 40,
+                                                  (__int64)&v152_.v152),
                       v8 = COERCE_AS(__typeof__(v8),
                                      PSEUDO_REGISTER(float, "s0", "=w"));
                   snd_Fade_Destroy_Fade(&v145_.v145),
@@ -1244,7 +1245,7 @@ LABEL_35:
               v8 =
                   COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
           if (((__int64)v144[0] & 1) != 0) {
-            GameRoutine_651250((__int64)v144[2]),
+            _ZdlPvm((__int64)v144[2]),
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(float, "s0", "=w"));
             if (!snd_BGM_equals((__int64)&v152_.v152, &GameData_1a9f09e)) {
@@ -1275,7 +1276,7 @@ LABEL_35:
                              0x0.0p+0f, 0x1.0000000000000p+0f),
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(float, "s0", "=w"));
-            GameRoutine_112180(*v53 + 40, (__int64)v150_.v150),
+            _ZN3snd3fnd10WeakHandleaSERKS1_(*v53 + 40, (__int64)v150_.v150),
                 v8 = COERCE_AS(__typeof__(v8),
                                PSEUDO_REGISTER(float, "s0", "=w"));
             snd_Fade_Destroy_Fade(&v145_.v145),
@@ -1369,7 +1370,7 @@ LABEL_35:
                            0x1.0000000000000p+0f),
               v8 =
                   COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
-          GameRoutine_112180(*v53 + 40, (__int64)&v152_.v152),
+          _ZN3snd3fnd10WeakHandleaSERKS1_(*v53 + 40, (__int64)&v152_.v152),
               v8 =
                   COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(float, "s0", "=w"));
           snd_Fade_Destroy_Fade(&v145_.v145),
@@ -1596,7 +1597,7 @@ LABEL_12:
   }
 LABEL_19:
   (*(void (**)(__int64, unsigned __int8*))(*(_QWORD*)a7 + 16LL))(a7, v61);
-  GameRoutine_112180(a7 + 104, a8);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a7 + 104, a8);
   v20 = *(_DWORD*)(a7 + 32);
   *(_DWORD*)(a7 + 144) = 0;
   *(_BYTE*)(a7 + 148) = 0;
@@ -1679,7 +1680,7 @@ LABEL_43:
     snd_playDirectAt_ffa30((void*)&v54_.v54, (__int64)"Env", (__int64)v51,
                            (__int64)&v56_.v56, a9, 0, 0x10001u, 0,
                            0x1.9000000000000p+6f, 0x1.0000000000000p+0f);
-    GameRoutine_112180(a7 + 40, (__int64)&v54_.v54);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(a7 + 40, (__int64)&v54_.v54);
     v52 = snd_fnd_WeakHandle_get(a7 + 40);
     if (v52 == 0) {
       goto LABEL_69;
@@ -1699,7 +1700,7 @@ LABEL_43:
   }
   snd_playDirect_ff6f0((void*)&v56_.v56, (__int64)"Env", (__int64)v39, a9, 0,
                        0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f);
-  GameRoutine_112180(a7 + 40, (__int64)&v56_.v56);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a7 + 40, (__int64)&v56_.v56);
   v40 = snd_fnd_WeakHandle_get(a7 + 40);
   if (v40 != 0) {
     v41 = v40;
@@ -1718,7 +1719,7 @@ LABEL_69:
   *(_BYTE*)(a7 + 155) = 1;
   if (((__int64)v59_.v59[0] & 1) != 0) {
   LABEL_70:
-    GameRoutine_651250((__int64)v59_.v60);
+    _ZdlPvm((__int64)v59_.v60);
   }
 LABEL_27:
   v22 = (_QWORD*)a2[5];
@@ -3018,7 +3019,7 @@ LABEL_68:
       (void*)(v58), *(_QWORD*)snd_g_proxy_ptr[0], v15);
   GameHr_190120(&v59_.v59, (unsigned __int8*)v58);
   if (((__int64)v58[0] & 1) != 0) {
-    GameRoutine_651250((__int64)v58[2]);
+    _ZdlPvm((__int64)v58[2]);
     if ((v59_.v59 & 1) != 0) {
       v49 = v59_.v60;
     }
@@ -3249,7 +3250,7 @@ __int64 Env_e25a0(__int64 a1, __int64 a2)
               snd_play_ff2d0((void*)(handle), (__int64)"Env", v19,
                              (__int64)v31_.v31, 0, 0x10001u, 0, 0x0.0p+0f,
                              0x1.0000000000000p+0f);
-              GameRoutine_112180(*v12 + 40, (__int64)v29_.v29);
+              _ZN3snd3fnd10WeakHandleaSERKS1_(*v12 + 40, (__int64)v29_.v29);
               snd_Fade_Destroy_Fade(v31_.v31);
               v20 = snd_fnd_WeakHandle_get(*v12 + 40);
               if (v20 != 0) {
@@ -3277,7 +3278,7 @@ __int64 Env_e25a0(__int64 a1, __int64 a2)
                                (__int64)v29_.v29, (__int64)v31_.v31, 0,
                                0x10001u, 0, 0x1.9000000000000p+6f,
                                0x1.0000000000000p+0f);
-              GameRoutine_112180(*v12 + 40, (__int64)v28);
+              _ZN3snd3fnd10WeakHandleaSERKS1_(*v12 + 40, (__int64)v28);
               snd_Fade_Destroy_Fade(v31_.v31);
               v24 = snd_fnd_WeakHandle_get(*v12 + 40);
               if (v24 != 0) {

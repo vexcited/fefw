@@ -25,7 +25,8 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* eft_g_effectSystem_ptr[3];
 extern char** GameData_212e998;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void __attribute__((noreturn)) GameRoutine_bc84c0(_QWORD);
 __int64 Config_bc4f00(__int64 a1, unsigned int a2, unsigned int a3);
@@ -61,8 +62,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_bc84c0_alt1() __asm__("GameRoutine_bc84c0");
 void Config_bc56a0(__int64 a1, int a2, __int64* a3);

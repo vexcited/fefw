@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2af380(_QWORD);
+__int64 _Z15GameStub_2af380v(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 extern __int64 GameData_2134768[14];
 extern __int64* snd_g_memory_ptr[2];
@@ -40,7 +40,7 @@ __int64 FxMultiBridge_Destructor_179330(_QWORD* a1)
     a1[14] = v5;
     (*(void (**)(__int64, __int64))(*(_QWORD*)v6 + 24LL))(v6, (__int64)v5);
   }
-  return GameRoutine_2af380(a1);
+  return _Z15GameStub_2af380v(a1);
 }
 
 __int64 FxMultiBridge_Unknown5(__int64 a1, __int64 a2, _DWORD* a3)

@@ -10,7 +10,7 @@ __int64 GameHr_5e8370(__int64 result, __int64);
 __int64 nn_g3d_5eb740(int*);
 __int64 nn_g3d_5f8490(_OWORD*, float*);
 __int64 GameHr_5fcb50(_QWORD);
-__int64 GameRoutine_5fcb70(_QWORD);
+__int64 _Z15GameStub_5fcb70v(_QWORD);
 __int64 GameHr_5fcb80(_QWORD, _QWORD, _QWORD);
 __int64 Model_5fa4a0(__int64 result);
 extern _UNKNOWN* GameData_2135448;
@@ -567,7 +567,7 @@ _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2)
       LABEL_14:
         v59 = 9 * v28;
         GameHr_5fcb80(v3[8] + 72 * v28, 0, v3[9]);
-        return (_QWORD*)GameRoutine_5fcb70(v3[8] + 8 * v59);
+        return (_QWORD*)_Z15GameStub_5fcb70v(v3[8] + 8 * v59);
       }
     }
     v29 = v26 + v27;

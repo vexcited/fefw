@@ -3,8 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* Troop_133e4e0(__int64);
-__attribute__((swiftcall)) void GameRoutine_159e180(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 Alignment_56b600(__int64 result);
@@ -55,7 +56,8 @@ extern int GameData_21f8110;
 extern int GameData_21f8130;
 float LayoutAccessor_155d940(__int64*);
 void game_156c5d0(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void game_gameui_157cb40(__int64*, int, __int64, __int64, unsigned int, char);
 void ui_1565800(char* a1, __int64 a2, char a3, int a4, int a5);
 
@@ -392,7 +394,7 @@ LABEL_62:
             if (v42 != nullptr) {
               v105 = v45;
               if (*v37 == 0) {
-                GameRoutine_60a310();
+                _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
               }
               v46 = v5;
               v47 = v39;
@@ -791,7 +793,8 @@ __int64 ui_1572370(__int64* a1, char a2)
 
   v10[0] = "L_ArrowL";
   v10[1] = 8;
-  GameRoutine_159e180((void*)(&v11_.v11), a1, v10);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v11_.v11), a1, v10);
   if (v11_.v12 != 0) {
     v4 = std___1___shared_weak_count_lock(v11_.v12);
     v5 = v11_.v11;
@@ -815,7 +818,8 @@ __int64 ui_1572370(__int64* a1, char a2)
 LABEL_12:
   v10[0] = "L_ArrowR";
   v10[1] = 8;
-  GameRoutine_159e180((void*)(&v11_.v11), a1, v10);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v11_.v11), a1, v10);
   result = v11_.v12;
   if (v11_.v12 == 0) {
     return result;

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_633980(_QWORD* result, __int64*);
-__attribute__((swiftcall)) void GameRoutine_632da0(PSEUDO_X8, __int64,
-                                                   unsigned int);
+__attribute__((swiftcall)) void
+_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj(PSEUDO_X8, __int64, unsigned int);
 __int64 memchr_plt(__int64, int, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -28,7 +28,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 strlen_plt(const char*);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void TelopSequence_13755a0(__int64*);
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void memory_a48da0(__int64 a1, char* a2);
@@ -190,7 +191,8 @@ LABEL_30:
   if ((v18 & 1) == 0) {
     goto LABEL_59;
   }
-  GameRoutine_632da0((void*)((__int64*)&f_.v40), v16, f_.v39),
+  _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj((void*)((__int64*)&f_.v40), v16,
+                                                f_.v39),
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   GameHr_633980((_QWORD*)v16, (__int64*)&f_.v40),
@@ -218,7 +220,7 @@ LABEL_30:
     v46 = (__int64)v21;
     if (f_.v45 == nullptr) {
     LABEL_65:
-      GameRoutine_60a310(),
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
           v17 = COERCE_AS(__typeof__(v17),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

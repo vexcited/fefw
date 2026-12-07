@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_651190(__int64);
-void GameRoutine_651250(__int64);
+__int64 _Znwm(__int64);
+void _ZdlPvm(__int64);
 void __attribute__((noreturn)) GameHr_4c20(__int64);
 __int64 timeline_5fa0(unsigned int* a1, unsigned __int64 a2);
 void __attribute__((noreturn)) timeline_6118(__int64 a1);
@@ -61,7 +61,7 @@ LABEL_12:
     }
     goto LABEL_18;
   }
-  v2 = GameRoutine_651190(232);
+  v2 = _Znwm(232);
   *(_QWORD*)(v2 + 224) = 0;
   *((_QWORD*)a1 + 2) = v2;
   *(_OWORD*)v2 = (__typeof__(*(_OWORD*)v2)){0};
@@ -82,7 +82,7 @@ LABEL_12:
   LABEL_16:
     while ((unsigned __int64)((16LL << v4) - 0x2000000000000000LL) >=
            0xE000000000000001LL) {
-      v9 = GameRoutine_651190(128LL << v4);
+      v9 = _Znwm(128LL << v4);
       v10 = v2 + 8 * v4++;
       *(_QWORD*)(v10 + 8) = v9;
       if (v7 == v4) {
@@ -91,7 +91,7 @@ LABEL_12:
     }
     if (v4 > *(_QWORD*)v2) {
       do {
-        GameRoutine_651250(*(_QWORD*)(v2 + 8 * v4));
+        _ZdlPvm(*(_QWORD*)(v2 + 8 * v4));
         v11 = *((unsigned __int64**)a1 + 2);
         *(_QWORD*)(v2 + 8 * v4--) = 0;
       } while (v4 > *v11);

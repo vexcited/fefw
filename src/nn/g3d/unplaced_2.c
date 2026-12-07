@@ -7,7 +7,7 @@
 __int64 CameraAnimObj_5e9560(__int64 result, __int64, __int64);
 __int64 nn_g3d_5f8490(_OWORD*, float*);
 __int64 GameHr_5fcb50(__int64);
-__int64 GameRoutine_5fcb70(_QWORD);
+__int64 _Z15GameStub_5fcb70v(_QWORD);
 __int64 GameHr_5fcb80(__int64 result);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int128 GameData_1a829d0;
@@ -93,7 +93,7 @@ __int64 nn_g3d_5ed6f0(__int64 result, int a2, int32x4_t* a3, int a4)
     memcpy_alt1((__int64)&v9[4], v5[10],
                 (v5[11] << 30 >> 30) & 0xFFFFFFFFFFFFFFFCLL);
     GameHr_5fcb80(v6);
-    return GameRoutine_5fcb70(v6);
+    return _Z15GameStub_5fcb70v(v6);
   }
   return result;
 }

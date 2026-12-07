@@ -4,10 +4,10 @@
 
 __int64 BasicSound_282750(_QWORD, _QWORD);
 __int64 GameRoutine_276ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_277230(_QWORD, _QWORD);
+__int64 _Z15GameStub_277230mm(_QWORD, _QWORD);
 __int64 GameHr_278790(_QWORD, _QWORD);
 __int64 GameHr_278ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_27a290(__int64);
+__int64 _Z15GameStub_27a290m(__int64);
 __int64 Sound3DManager_278080(_QWORD);
 __int64 SoundActor_278380(_QWORD);
 __int64 SoundActor_Destructor(_QWORD);
@@ -16,7 +16,7 @@ __int64 SoundActor_Unknown7(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 extern __int64* GameData_2135018[6];
 __int64 Sound3DActor_Destructor(__int64 a1);
 void Sound3DActor_DeletingDestructor(__int64 a1);
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 Sound3DActor_Unknown5_alt1(__int64 a1, __int64* a2, unsigned int a3,
                                    __int64 a4,
                                    __int64 a5) __asm__("Sound3DActor_Unknown5");
@@ -52,7 +52,7 @@ __int64 Sound3DActor_Destructor(__int64 a1)
   *(_QWORD*)a1 = v2;
   if ((v3 & 1) == 0) {
     v5 = 0;
-    GameRoutine_277230(&v5, a1);
+    _Z15GameStub_277230mm(&v5, a1);
     GameRoutine_276ce0(a1, v5, 0);
     SoundActor_278380(a1);
     *(_QWORD*)(a1 + 216) = 0;
@@ -65,7 +65,7 @@ __int64 Sound3DActor_Destructor(__int64 a1)
 void Sound3DActor_DeletingDestructor(__int64 a1)
 {
   Sound3DActor_Destructor(a1);
-  GameRoutine_651250((void*)a1, 0x120u);
+  _ZdlPvm((void*)a1, 0x120u);
 }
 
 __int64 Sound3DActor_276ce0(_QWORD* a1, __int64 a2, char a3)
@@ -264,7 +264,7 @@ __int64 Sound3DActor_276fe0(__int64 a1, __int64* a2, unsigned int a3,
       v14 = SoundArchivePlayer_27a2a0(v11, a4);
     }
     else {
-      v14 = GameRoutine_27a290(v11);
+      v14 = _Z15GameStub_27a290m(v11);
     }
     v15 = v14;
     LODWORD(v20_.v21) = 0;

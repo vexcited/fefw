@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_b25d70();
-__int64 GameRoutine_b25e60();
+__int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj4EEEED2B8nn210108Ev();
+__int64 _Z15GameStub_b25e60m();
 __int64 RoundedNonuniformSpline_Construct();
 __int64 math_RoundedNonuniformSpline_opAssign();
 __int64 math_bezier__b27250();
@@ -2614,7 +2614,8 @@ __int64* math_b2ddf0()
   GameData_21ff618 = 0x400000000LL;
   GameData_21ff628 = (__int64)"math";
   GameData_21ff630 = (__int64)"RoundedNonuniformSpline";
-  GameData_21ff638 = (__int64)GameRoutine_b25d70;
+  GameData_21ff638 =
+      (__int64)_ZNSt3__110shared_ptrIN4game11UnrecoveredILj4EEEED2B8nn210108Ev;
   GameData_21ff640 = 0;
   GameData_21ff648 = 0;
   GameData_21ff650 = 0;
@@ -2698,7 +2699,7 @@ __int64* math_b2ddf0()
   GameData_21ff878 = 0;
   GameData_21ff888 = 3;
   GameData_21ff898 = 3;
-  GameData_21ff868 = (__int64)GameRoutine_b25e60;
+  GameData_21ff868 = (__int64)_Z15GameStub_b25e60m;
   GameData_21ff890 = (__int64)"f32 getDistance(void)";
   v5 = GameData_212bf40[0];
   GameData_21ff8a8 = (__int64)"math";

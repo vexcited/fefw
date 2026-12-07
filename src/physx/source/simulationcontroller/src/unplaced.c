@@ -20,7 +20,7 @@ __int64 physx_source_simulationcontroller_src_3893d0();
 __int64 sinf_plt(float);
 float sqrtf_plt(_QWORD);
 long double cosf_plt(float);
-__int64 GameRoutine_386590(void);
+__int64 _Z15GameStub_386590v(void);
 extern __int64 GameData_21a35c8;
 __int64 physx_source_simulationcontroller_src_37b5b0(__int64 result, float a2);
 __int64 physx_source_simulationcontroller_src_386540();
@@ -745,7 +745,7 @@ __int64 physx_source_simulationcontroller_src_386540()
 {
   __int64 result;
 
-  result = GameRoutine_386590();
+  result = _Z15GameStub_386590v();
   GameData_21a35c8 = 0;
   return result;
 }

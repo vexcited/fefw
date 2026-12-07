@@ -7,15 +7,19 @@ struct PseudoSret {
 };
 __int64 GameManager_a223a0(_QWORD);
 __int64 snd_10ec00(_QWORD*, _DWORD*);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_119000(_QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
+__int64 _Z15GameStub_119000m(_QWORD);
 __int64 GameHr_127be0(__int64 result, long double);
 __int64 Voice_143b80(__int64 result, const char*);
 __int64 GameRoutine_145700(_QWORD, long double);
 __int64 GameHr_190020(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
-__int64 GameRoutine_a3a260(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a3a3a0(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_f05e0(_QWORD, _QWORD);
 __int64 GameHr_f1b80(__int64 result, unsigned __int8*);
 __int64 GameRoutine_f3540(void);
@@ -45,7 +49,7 @@ extern __int64* snd_g_memory_ptr[2];
 extern __int64* snd_s_target_ptr;
 long double Crc32List_11ec20(_QWORD, _QWORD, _QWORD);
 struct PseudoSret snd_130790(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 void __attribute__((noreturn)) GameRoutine_a36650(_QWORD, _QWORD);
 __int64 SeqVoice_Destructor(__int64 a1);
 __int64 SeqVoice_128ab0(__int64 result, __int64 a2, char a3, float a4);
@@ -62,8 +66,9 @@ unsigned __int64* SeqVoice_f3540(__int64 a1);
 __int64 GameRoutine_12e0c0(_QWORD, _QWORD);
 __int64 SeqVoice_Unknown93(__int64 a1);
 _BYTE* snd_fnd_calcCrc32Reverse(_BYTE* result, int);
-_QWORD* GameRoutine_a3a3a0_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_a3a3a0");
+_QWORD* GameRoutine_a3a3a0_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__"
+    "assign_no_aliasILb1EEERS7_PKcm");
 __attribute__((swiftcall)) void Manager_1181f0(PSEUDO_X8, __int64 result, int);
 __attribute__((swiftcall)) void
 Manager_11ea40(PSEUDO_X8, __int64 result, __int64, unsigned int, unsigned int);
@@ -73,16 +78,18 @@ SeqVoice_1305a0_alt1(PSEUDO_X8, __int64, int, __int64, __int64, _DWORD*,
 __attribute__((swiftcall)) void snd_11b6e0(PSEUDO_X8, __int64 result, __int64,
                                            __int64, _DWORD*, __int64, __int64,
                                            __int64, __int64);
-__int64*
-GameRoutine_a3a260_alt1(__int64*, __int64,
-                        unsigned __int64) __asm__("GameRoutine_a3a260");
+__int64* GameRoutine_a3a260_alt1(__int64*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__"
+    "assign_no_aliasILb0EEERS7_PKcm");
 __int64 Actor_101c40(__int64 result, float);
 __int64 Crc32List_1212c0(__int64, unsigned __int8*);
 __int64 Crc32List_128050(__int64);
 __int64 Crc32List_f05e0(__int64, unsigned __int8*);
 __int64 Crc32List_f2ce0(__int64, __int64, __int64*, char*);
-__int64 GameRoutine_10d050(__int64, __int64);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64 _ZN3snd4FadeaSERKS0_(__int64, __int64);
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 snd_126f60(_QWORD*, __int64);
 __int64 GameRoutine_127be0_alt1(__int64 result) __asm__("GameHr_127be0");
 __int64 SeqVoice_Unknown97(__int64 result);
@@ -741,7 +748,7 @@ __int64 SeqVoice_128ab0(__int64 result, __int64 a2, char a3, float a4)
 void SeqVoice_128e80(__int64 a1)
 {
   SeqVoice_Destructor(a1 - 5592);
-  GameRoutine_651250((void*)(a1 - 5592), 0x17E8u);
+  _ZdlPvm((void*)(a1 - 5592), 0x17E8u);
 }
 
 __int64 SeqVoice_Unknown96(__int64 a1, char a2)
@@ -2068,7 +2075,7 @@ __int64 SeqVoice_12b600(__int64 result)
                           *(_QWORD*)(*(_QWORD*)(v3 + 6096) + 48LL) +
                               104LL * v18,
                           (_DWORD*)&v16, 0);
-          GameRoutine_112180(*(_QWORD*)(v3 + 6104), v17);
+          _ZN3snd3fnd10WeakHandleaSERKS1_(*(_QWORD*)(v3 + 6104), v17);
           v4 = v16;
           *(float*)(v3 + 5788) = v16;
         }
@@ -2500,7 +2507,7 @@ __attribute__((swiftcall)) void SeqVoice_1305a0(PSEUDO_X8 x8_, __int64 a1,
   v27_.v28 = 0x3F80000000000000LL;
   v27_.v29 = 0x1000100000000LL;
   *(_DWORD*)((char*)v27_.v30 + 7) = 0;
-  GameRoutine_10d050((__int64)v27_.v27, (__int64)&v25_.v25),
+  _ZN3snd4FadeaSERKS0_((__int64)v27_.v27, (__int64)&v25_.v25),
       v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s0", "=w"));
   v27_.v28 = 0x3F80000000000000LL;
   BYTE4(v27_.v30[0]) = v12;
@@ -2559,7 +2566,7 @@ __int64 SeqVoice_Unknown16(__int64 a1)
         snd_s_target, *(unsigned int*)(a1 + 5768), *(unsigned int*)(a1 + 5772),
         *(_QWORD*)(a1 + 5776));
     if ((result & 1) != 0) {
-      v3 = (_QWORD*)GameRoutine_119000(*(_QWORD*)(a1 + 32));
+      v3 = (_QWORD*)_Z15GameStub_119000m(*(_QWORD*)(a1 + 32));
       result = snd_10ec00(v3, (_DWORD*)(a1 + 5704));
       *(_QWORD*)(a1 + 5672) = result;
       *(_BYTE*)(a1 + 5900) = 1;

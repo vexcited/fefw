@@ -17,7 +17,7 @@ __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Fade_Fade_10c830(_QWORD);
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 void WavePlayer_184480(__int64);
 void WavePlayer_186800(__int64, __int64, __int64*);
 __int64 WaveStreamPlayer_Destructor(__int64 a1);
@@ -36,7 +36,7 @@ __int64 WaveStreamPlayer_Destructor(__int64 a1)
 void WaveStreamPlayer_189ee0(__int64 a1)
 {
   WaveStreamPlayer_Destructor(a1 - 5552);
-  GameRoutine_651250((void*)(a1 - 5552), 0x2B98u);
+  _ZdlPvm((void*)(a1 - 5552), 0x2B98u);
 }
 
 __int64 WaveStreamPlayer_189f20(__int64 result)

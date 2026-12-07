@@ -8,7 +8,7 @@ __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_190af20();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void ui_text_19083e0(__int64 a1, unsigned __int64 a2, unsigned __int64 a3,
                      _QWORD* a4);
@@ -250,7 +250,7 @@ LABEL_64:
   if (v35 != 0) {
     if (v35 >> 60 != 0) {
     LABEL_93:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v36 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          16 * v35, 16, 0);

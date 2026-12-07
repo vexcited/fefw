@@ -14,7 +14,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 
 void* snd_data_getMuseumData(int);
 
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
 void __attribute__((noreturn)) GameRoutine_a36670();
 
@@ -127,7 +127,7 @@ __attribute__((swiftcall)) void snd_a35e20(PSEUDO_X8 x8_, __int64 a1)
         }
         if (v23 >> 59 != 0) {
           *v33 = v7;
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v24 = v10;
         v34 = 32 * v23;

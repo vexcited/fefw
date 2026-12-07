@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CScriptArray_Reserve(_QWORD, _QWORD);
-__int64 GameRoutine_25ec90(_QWORD, _QWORD);
+__int64 _ZN2as9allocatorIcE10deallocateEPcm(_QWORD, _QWORD);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_2199c60;
 extern __int64 GameData_2199c70;
@@ -55,8 +55,8 @@ __int64 FxBase_1a5180()
   __int64 result;
 
   if ((GameData_2199d38 & 1) != 0) {
-    result = GameRoutine_25ec90(GameData_2199d48,
-                                GameData_2199d38 & 0xFFFFFFFFFFFFFFFELL);
+    result = _ZN2as9allocatorIcE10deallocateEPcm(
+        GameData_2199d48, GameData_2199d38 & 0xFFFFFFFFFFFFFFFELL);
     if ((GameData_2199d20 & 1) == 0) {
     LABEL_3:
       if ((GameData_2199d08 & 1) == 0) {
@@ -68,8 +68,8 @@ __int64 FxBase_1a5180()
   else if ((GameData_2199d20 & 1) == 0) {
     goto LABEL_3;
   }
-  result = GameRoutine_25ec90(GameData_2199d30,
-                              GameData_2199d20 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199d30, GameData_2199d20 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199d08 & 1) == 0) {
   LABEL_4:
     if ((GameData_2199cf0 & 1) == 0) {
@@ -79,8 +79,8 @@ __int64 FxBase_1a5180()
   }
 
 LABEL_14:
-  result = GameRoutine_25ec90(GameData_2199d18,
-                              GameData_2199d08 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199d18, GameData_2199d08 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199cf0 & 1) == 0) {
   LABEL_5:
     if ((GameData_2199cd8 & 1) == 0) {
@@ -90,8 +90,8 @@ LABEL_14:
   }
 
 LABEL_15:
-  result = GameRoutine_25ec90(GameData_2199d00,
-                              GameData_2199cf0 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199d00, GameData_2199cf0 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199cd8 & 1) == 0) {
   LABEL_6:
     if ((GameData_2199cc0 & 1) == 0) {
@@ -101,8 +101,8 @@ LABEL_15:
   }
 
 LABEL_16:
-  result = GameRoutine_25ec90(GameData_2199ce8,
-                              GameData_2199cd8 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199ce8, GameData_2199cd8 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199cc0 & 1) == 0) {
   LABEL_7:
     if ((GameData_2199ca8 & 1) == 0) {
@@ -112,8 +112,8 @@ LABEL_16:
   }
 
 LABEL_17:
-  result = GameRoutine_25ec90(GameData_2199cd0,
-                              GameData_2199cc0 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199cd0, GameData_2199cc0 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199ca8 & 1) == 0) {
   LABEL_8:
     if ((GameData_2199c90 & 1) == 0) {
@@ -123,8 +123,8 @@ LABEL_17:
   }
 
 LABEL_18:
-  result = GameRoutine_25ec90(GameData_2199cb8,
-                              GameData_2199ca8 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199cb8, GameData_2199ca8 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199c90 & 1) == 0) {
   LABEL_9:
     if ((GameData_2199c78 & 1) == 0) {
@@ -134,23 +134,23 @@ LABEL_18:
   }
 
 LABEL_19:
-  result = GameRoutine_25ec90(GameData_2199ca0,
-                              GameData_2199c90 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199ca0, GameData_2199c90 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199c78 & 1) == 0) {
   LABEL_10:
     if ((GameData_2199c60 & 1) == 0) {
       return result;
     }
-    return GameRoutine_25ec90(GameData_2199c70,
-                              GameData_2199c60 & 0xFFFFFFFFFFFFFFFELL);
+    return _ZN2as9allocatorIcE10deallocateEPcm(
+        GameData_2199c70, GameData_2199c60 & 0xFFFFFFFFFFFFFFFELL);
   }
 
 LABEL_20:
-  result = GameRoutine_25ec90(GameData_2199c88,
-                              GameData_2199c78 & 0xFFFFFFFFFFFFFFFELL);
+  result = _ZN2as9allocatorIcE10deallocateEPcm(
+      GameData_2199c88, GameData_2199c78 & 0xFFFFFFFFFFFFFFFELL);
   if ((GameData_2199c60 & 1) != 0) {
-    return GameRoutine_25ec90(GameData_2199c70,
-                              GameData_2199c60 & 0xFFFFFFFFFFFFFFFELL);
+    return _ZN2as9allocatorIcE10deallocateEPcm(
+        GameData_2199c70, GameData_2199c60 & 0xFFFFFFFFFFFFFFFELL);
   }
   return result;
 }

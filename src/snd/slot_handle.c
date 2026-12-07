@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 snd_SlotHandle_opAssign(__int64 a1, __int64 a2);
 
 __int64 snd_SlotHandle_opAssign(__int64 a1, __int64 a2)
 {
-  GameRoutine_112180(a1, a2);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a1, a2);
   return a1;
 }
 

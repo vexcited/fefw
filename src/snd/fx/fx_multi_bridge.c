@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 FxBase_1679b0(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -12,7 +12,7 @@ __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 snd_fnd_WeakHandle_reset(_QWORD);
 extern __int64* GameData_21343a8[2];
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 FxMultiBridge_Destructor_178880(_QWORD* a1);
 void FxMultiBridge_178a80(__int64 a1);
 __int64 FxMultiBridge_mainUnlocked(__int64 a1);
@@ -78,7 +78,7 @@ __int64 FxMultiBridge_Destructor_178880(_QWORD* a1)
 void FxMultiBridge_178a80(__int64 a1)
 {
   FxMultiBridge_Destructor_178880(a1 - 5592);
-  GameRoutine_651250((void*)(a1 - 5592), 0x1668u);
+  _ZdlPvm((void*)(a1 - 5592), 0x1668u);
 }
 
 __int64 FxMultiBridge_mainUnlocked(__int64 a1)
@@ -162,7 +162,7 @@ __int64 FxMultiBridge_Unknown24(_QWORD* a1, __int64 a2)
           goto LABEL_6;
         }
       }
-      GameRoutine_112180(a1[710] + v7, a2);
+      _ZN3snd3fnd10WeakHandleaSERKS1_(a1[710] + v7, a2);
       v9 = 1;
     }
     nn_os_UnlockMutex(a1 + 713);
@@ -213,7 +213,7 @@ __int64 FxMultiBridge_Unknown25(__int64 a1, __int64 a2)
       v10 = v5 + 16;
       do {
         ++v6;
-        GameRoutine_112180(v9 + v10 - 16, v9 + v10);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v9 + v10 - 16, v9 + v10);
         v8 = *(_QWORD*)(a1 + 5688);
         v9 = *(_QWORD*)(a1 + 5680);
         v10 += 16;

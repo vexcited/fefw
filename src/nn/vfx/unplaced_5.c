@@ -8,17 +8,17 @@ __int64 GameHr_5ded80(__int64, __int64*, __int64, int, __int64);
 
 __int64 GameHr_5fc7e0(__int64*, __int64);
 
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 
 __int64 GameHr_5c7e20(__int64);
 
 __int64 GameHr_5c7ea0(__int64, __int64, __int64);
 
-__int64 GameRoutine_5fc180(_QWORD);
+__int64 _Z15GameStub_5fc180m(_QWORD);
 
 __int64 GameHr_5fcb50(__int64);
 
-__int64 GameRoutine_5fcb70(_QWORD);
+__int64 _Z15GameStub_5fcb70v(_QWORD);
 
 __int64 GameHr_5fcb80(__int64 result);
 

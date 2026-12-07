@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_bf2be0(_QWORD* result, _QWORD*);
-_QWORD* GameRoutine_bf2ee0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj14EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj15EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 memchr_plt(__int64, int, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -181,7 +185,8 @@ __int64 wld_bf25c0(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4, char a5)
                 f_.v46[0] = GameData_1fd0cf8;
                 f_.v46[1] = v32;
                 f_.v49 = f_.v46;
-                GameRoutine_bf2ee0(f_.v46, v26 + 12);
+                _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj15EEEEE4swapB8nn210108ERS7_(
+                    f_.v46, v26 + 12);
                 if (f_.v49 == f_.v46) {
                   v36 = 32;
                 LABEL_54:
@@ -216,7 +221,8 @@ __int64 wld_bf25c0(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4, char a5)
               f_.v46[0] = GameData_1fd0d88;
               f_.v46[1] = v32;
               f_.v49 = f_.v46;
-              GameRoutine_bf2ee0(f_.v46, v35);
+              _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj15EEEEE4swapB8nn210108ERS7_(
+                  f_.v46, v35);
               if (f_.v49 == f_.v46) {
                 v37 = 32;
               }
@@ -234,7 +240,8 @@ __int64 wld_bf25c0(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4, char a5)
               f_.v49 = f_.v46;
               f_.v46[0] = GameData_1fd0e08;
               f_.v46[1] = a1;
-              GameRoutine_bf2be0(f_.v46, v14 + 66);
+              _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj14EEEEE4swapB8nn210108ERS7_(
+                  f_.v46, v14 + 66);
               if (f_.v49 == f_.v46) {
                 v38 = 32;
               LABEL_67:
@@ -297,7 +304,8 @@ LABEL_31:
   f_.v49 = f_.v46;
   f_.v46[0] = GameData_1fd0e88;
   f_.v46[1] = a1;
-  GameRoutine_bf2be0(f_.v46, v14 + 66);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj14EEEEE4swapB8nn210108ERS7_(
+      f_.v46, v14 + 66);
   if (f_.v49 == f_.v46) {
     v29 = 32;
     goto LABEL_35;

@@ -7,7 +7,7 @@ __int64 BaseNx_278b50(__int64, unsigned int, __int64);
 __int64 BaseNx_2888d0(__int64 result, __int64, char);
 __int64 BaseNx_288b50(__int64, unsigned int);
 __int64 BaseNx_2ae880(__int64*);
-__int64 GameRoutine_27ba20(__int64, __int64);
+__int64 _Z15GameStub_27ba20mm(__int64, __int64);
 __int64 GameHr_2adfb0(__int64);
 __int64 SoundArchivePlayer_2a5660(__int64, unsigned int, __int64, __int64);
 __int64 WaveSound_2ac1a0(__int64, __int64, __int64, __int64*, char);
@@ -360,7 +360,7 @@ __int64 nn_atk_2aed70(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
       }
     }
   }
-  v32 = GameRoutine_27ba20(a3, *((unsigned int*)(a6)));
+  v32 = _Z15GameStub_27ba20mm(a3, *((unsigned int*)(a6)));
   v33 = *(_DWORD*)(a5 + 280);
   v50_.v51 = v32;
   LODWORD(v50_.v50) = v33;

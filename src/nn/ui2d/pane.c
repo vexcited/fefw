@@ -8,12 +8,12 @@ __int64 GameHr_5716e0(_QWORD, _QWORD);
 __int64 GameHr_577d40(_QWORD, _QWORD);
 __int64 GameHr_579180(__int64);
 __int64 GameHr_5791a0(__int64);
-__int64 GameRoutine_58c820(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_58c850(void);
+__int64 _Z15GameStub_58c820mmm(_QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_58c850v(void);
 __int64 GameHr_5904e0(_QWORD);
 __int64 GameHr_5915c0(_QWORD, _QWORD);
-__int64 GameRoutine_591740(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_591750(_QWORD, _QWORD);
+__int64 _Z15GameStub_591740v(_QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_591750v(_QWORD, _QWORD);
 __int64 GameHr_591d60(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5997c0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -83,7 +83,7 @@ __int64* Pane_591760(__int64*, __int64);
 __int64* nn_ui2d_detail_DynamicRenderingTexture_GetRuntimeTypeInfoStatic();
 __int64 DynamicRenderingTexture_576260(char*, __int64, _DWORD*, _DWORD*, int,
                                        __int64);
-__int64 GameRoutine_57d040(__int64, __int64, int, int, __int64);
+__int64 _Z15GameStub_57d040mmmmm(__int64, __int64, int, int, __int64);
 __int64 GameHr_599ef0(__int64 result, __int64);
 __int64 GameHr_59ed60(int*, int, __int64, __int64);
 __int64 LayoutEx_57ac40(__int64);
@@ -624,7 +624,7 @@ __int64 Pane_58e480(__int64 a1, __int64 a2, __int64 a3)
 
   if ((*(_BYTE*)(a1 + 98) & 2) != 0) {
     v9 = *(_QWORD*)(a1 + 168);
-    result = GameRoutine_591740(
+    result = _Z15GameStub_591740v(
         *(_QWORD*)(v9 + 12 +
                    (unsigned int)(*(_DWORD*)(v9 + 12 +
                                              *(unsigned int*)(v9 + 16) + 4 +
@@ -693,7 +693,7 @@ __int64 Pane_58e5e0(__int64 a1, __int64 a2)
 
   if ((*(_BYTE*)(a1 + 98) & 2) != 0) {
     v7 = *(_QWORD*)(a1 + 168);
-    result = GameRoutine_591750(
+    result = _Z15GameStub_591750v(
         *(_QWORD*)(v7 + 12 +
                    (unsigned int)(*(_DWORD*)(v7 + 12 +
                                              *(unsigned int*)(v7 + 16) + 4 +
@@ -2199,7 +2199,7 @@ __int64 Pane_590280(__int64 a1, __int64 a2, __int64 a3)
   __int64 v5;
 
   v5 = GameHr_577d40(*(_QWORD*)(a3 + 184), 1);
-  return GameRoutine_58c820(a2, a3, v5);
+  return _Z15GameStub_58c820mmm(a2, a3, v5);
 }
 
 __int64 Pane_5902c0(__int64 result, __int64 a2, __int64 a3)
@@ -2366,7 +2366,7 @@ __int64 Pane_590f00(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5)
 
   if (a4 != 0) {
     v16 = 1;
-    v6 = GameRoutine_57d040(a3, a2, 1263747405, 1, (__int64)&v16);
+    v6 = _Z15GameStub_57d040mmmmm(a3, a2, 1263747405, 1, (__int64)&v16);
     *(_QWORD*)(a1 + 536) = v6;
     v7 = &v16;
     v8 = *(int**)(v6 + 56);
@@ -2378,7 +2378,7 @@ __int64 Pane_590f00(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5)
       goto LABEL_6;
     }
     v15 = 8;
-    v10 = GameRoutine_57d040(a3, a2, 1213420100, 1, (__int64)&v15);
+    v10 = _Z15GameStub_57d040mmmmm(a3, a2, 1213420100, 1, (__int64)&v15);
     *(_QWORD*)(a1 + 536) = v10;
     v7 = &v15;
     v8 = *(int**)(v10 + 56);
@@ -2561,7 +2561,7 @@ __int64 Pane_590fe0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
       if (v17 == 0) {
       LABEL_53:
         v67 = 1;
-        v63 = GameRoutine_57d040(a5, a4, 1263747405, 1, (__int64)&v67);
+        v63 = _Z15GameStub_57d040mmmmm(a5, a4, 1263747405, 1, (__int64)&v67);
         *(_QWORD*)(a1 + 536) = v63;
         v41 = GameHr_59ed60(*(int**)(v63 + 56), 1263747405, 1, (__int64)&v67);
         *(_DWORD*)(a1 + 544) = v41;

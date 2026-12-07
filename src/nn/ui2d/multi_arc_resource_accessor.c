@@ -10,7 +10,7 @@ __int64 GameHr_573070(__int64, __int64, __int64, unsigned int, __int64,
 __int64 GameRoutine_574580(_QWORD, _QWORD);
 __int64 GameRoutine_575670(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5756e0(_QWORD, _QWORD);
-__int64 GameRoutine_576c10(_QWORD);
+__int64 _Z15GameStub_576c10v(_QWORD);
 __int64 GameHr_576c20(_QWORD, __int64);
 __int64 GameHr_576ce0(_QWORD, _QWORD);
 __int64 GameHr_576d40(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -18,12 +18,12 @@ __int64 GameHr_576ec0(_QWORD, __int64, __int64);
 __int64 GameHr_576f40(_QWORD, __int64, __int64);
 __int64 GameHr_579180(_QWORD);
 __int64 GameHr_5791a0(_QWORD);
-__int64 GameRoutine_597120(_QWORD);
-__int64 GameRoutine_597ad0(_QWORD);
+__int64 _Z15GameStub_597120v(_QWORD);
+__int64 _Z15GameStub_597ad0v(_QWORD);
 __int64 GameHr_597ae0(_QWORD, _QWORD);
 __int64 GameHr_597b70(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_597c80(_QWORD, _QWORD);
-__int64 GameRoutine_59e0f0(_QWORD);
+__int64 _Z15GameStub_59e0f0v(_QWORD);
 __int64 GameHr_59e100(_QWORD, _QWORD);
 __int64 GameHr_59e1c0(_QWORD, _QWORD);
 __int64 GameHr_59e5a0(_QWORD, _QWORD, _QWORD);
@@ -81,10 +81,10 @@ __attribute__((noinline)) void MultiArcResourceAccessor_597230(__int64 a1);
 __int64 MultiArcResourceAccessor_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_2136148 + 2;
-  GameRoutine_597ad0(a1 + 7);
-  GameRoutine_59e0f0(a1 + 5);
-  GameRoutine_576c10(a1 + 3);
-  return GameRoutine_597120(a1);
+  _Z15GameStub_597ad0v(a1 + 7);
+  _Z15GameStub_59e0f0v(a1 + 5);
+  _Z15GameStub_576c10v(a1 + 3);
+  return _Z15GameStub_597120v(a1);
 }
 
 void MultiArcResourceAccessor_Unknown7(__int64 a1, __int64 a2)

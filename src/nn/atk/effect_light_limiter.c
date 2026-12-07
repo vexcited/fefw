@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-void GameRoutine_2afd50(void);
+void _Z15GameStub_2afd50v(void);
 __int64 GameRoutine_2afd90(__int64, __int64);
 __int64 SoundVoiceNX_14e360(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -40,7 +40,7 @@ void nn_detail_UnexpectedDefaultImpl_alt1() __asm__(
 __int64 EffectLightLimiter_Unknown2(__int64 a1);
 void EffectLightLimiter_Destructor();
 
-void EffectLightLimiter_Destructor() { GameRoutine_2afd50(); }
+void EffectLightLimiter_Destructor() { _Z15GameStub_2afd50v(); }
 
 __int64 EffectLightLimiter_Unknown2(__int64 a1)
 {

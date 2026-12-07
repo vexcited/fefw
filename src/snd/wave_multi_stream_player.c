@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 snd_17c140(_QWORD*);
-__int64 GameRoutine_17edc0(_QWORD);
-__int64 GameRoutine_180060(_QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle4castINS_16WaveStreamPlayerEEEPT_v(_QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle4castIKNS_16WaveStreamPlayerEEEPT_v(_QWORD);
 __int64 WavePlayer_186740(__int64, int, int*, _DWORD*);
 __int64 WavePlayer_184430(_QWORD);
 __int64 WaveReader_188ee0(__int64);
@@ -54,9 +54,12 @@ __int64 WaveMultiStreamPlayer_18a4e0(__int64 a1, int a2);
 __int64 WaveMultiStreamPlayer_18a920(__int64 a1);
 __int64 WaveMultiStreamPlayer_Unknown201(__int64 a1);
 __int64 WaveMultiStreamPlayer_Unknown202(__int64 a1);
-__int64* GameRoutine_180060_alt1(__int64) __asm__("GameRoutine_180060");
+__int64* GameRoutine_180060_alt1(__int64) __asm__(
+    "_ZNK3snd3fnd10WeakHandle4castIKNS_16WaveStreamPlayerEEEPT_v");
 double WaveMultiStreamPlayer_1809e0(__int64 a1, int a2);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64
@@ -314,7 +317,7 @@ __int64 WaveMultiStreamPlayer_17fce0(__int64* a1, __int64 a2)
     v15 = v13 + 16 * v12;
     *(_QWORD*)v14 = 0;
     *(_DWORD*)(v14 + 8) = 0x2000;
-    GameRoutine_112180(v14, a2);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v14, a2);
     v16 = *a1;
     v17 = a1[1];
     v5 = v14 + 16;
@@ -325,7 +328,7 @@ __int64 WaveMultiStreamPlayer_17fce0(__int64* a1, __int64 a2)
       do {
         *(_QWORD*)v20 = 0;
         *(_DWORD*)(v20 + 8) = 0x2000;
-        GameRoutine_112180(v20, v16);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v20, v16);
         v16 += 16;
         v20 += 16;
       } while (v16 != v17);
@@ -341,7 +344,7 @@ __int64 WaveMultiStreamPlayer_17fce0(__int64* a1, __int64 a2)
   else {
     *(_QWORD*)v3 = 0;
     *(_DWORD*)(v3 + 8) = 0x2000;
-    GameRoutine_112180(v3, a2);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v3, a2);
     v5 = v3 + 16;
   }
   a1[1] = v5;
@@ -363,7 +366,7 @@ __int64 WaveMultiStreamPlayer_1804a0(__int64 a1)
   v3 = 0;
   v4 = 0;
   while (1) {
-    v5 = GameRoutine_180060(v1 + v3);
+    v5 = _ZNK3snd3fnd10WeakHandle4castIKNS_16WaveStreamPlayerEEEPT_v(v1 + v3);
     if (v5 != 0) {
       v6 = v5;
       if (((*(__int64 (**)(__int64))(*(_QWORD*)v5 + 1272LL))(v5) & 1) != 0 &&
@@ -388,7 +391,8 @@ __int64 WaveMultiStreamPlayer_180660(__int64 a1, int a2, unsigned int a3)
 
   v3 = *(_QWORD*)(a1 + 11160);
   if (a2 < (unsigned __int64)((*(_QWORD*)(a1 + 11168) - v3) >> 4) &&
-      (v5 = GameRoutine_180060(v3 + 16LL * a2)) != 0) {
+      (v5 = _ZNK3snd3fnd10WeakHandle4castIKNS_16WaveStreamPlayerEEEPT_v(
+           v3 + 16LL * a2)) != 0) {
     return (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)v5 + 1424LL))(v5, a3);
   }
   else {
@@ -412,7 +416,8 @@ __int64 WaveMultiStreamPlayer_180720(__int64 a1, int a2, int a3, __int64 a4,
   __int64 v23;
 
   nn_os_LockMutex(a1 + 11512);
-  v12 = GameRoutine_17edc0(*(_QWORD*)(a1 + 11160) + 16LL * a2);
+  v12 = _ZNK3snd3fnd10WeakHandle4castINS_16WaveStreamPlayerEEEPT_v(
+      *(_QWORD*)(a1 + 11160) + 16LL * a2);
   if (v12 == 0) {
     goto LABEL_31;
   }
@@ -431,7 +436,7 @@ __int64 WaveMultiStreamPlayer_180720(__int64 a1, int a2, int a3, __int64 a4,
   v15 = 0;
   v16 = 0;
   while (1) {
-    v17 = GameRoutine_17edc0(v13 + v15);
+    v17 = _ZNK3snd3fnd10WeakHandle4castINS_16WaveStreamPlayerEEEPT_v(v13 + v15);
     if (v17 != 0) {
       v18 = v17;
       if (((*(__int64 (**)(__int64))(*(_QWORD*)v17 + 1272LL))(v17) & 1) != 0 &&
@@ -534,7 +539,9 @@ _QWORD* WaveMultiStreamPlayer_180a30(_QWORD* result, int a2, __int64 a3)
 
   v3 = result[1395];
   if (a2 < (unsigned __int64)((result[1396] - v3) >> 4)) {
-    result = (_QWORD*)GameRoutine_17edc0(v3 + 16LL * a2);
+    result =
+        (_QWORD*)_ZNK3snd3fnd10WeakHandle4castINS_16WaveStreamPlayerEEEPT_v(
+            v3 + 16LL * a2);
     if (result != nullptr) {
       return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + 1488LL))(
           result, a3);
@@ -550,7 +557,8 @@ __int64 WaveMultiStreamPlayer_180a90(__int64 a1, int a2)
 
   v2 = *(_QWORD*)(a1 + 11160);
   if (a2 < (unsigned __int64)((*(_QWORD*)(a1 + 11168) - v2) >> 4) &&
-      (v3 = GameRoutine_180060(v2 + 16LL * a2)) != 0) {
+      (v3 = _ZNK3snd3fnd10WeakHandle4castIKNS_16WaveStreamPlayerEEEPT_v(
+           v2 + 16LL * a2)) != 0) {
     return (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 1496LL))(v3);
   }
   else {
@@ -565,7 +573,9 @@ _QWORD* WaveMultiStreamPlayer_180ae0(_QWORD* result, int a2, unsigned int a3,
 
   v5 = result[1395];
   if (a2 < (unsigned __int64)((result[1396] - v5) >> 4)) {
-    result = (_QWORD*)GameRoutine_17edc0(v5 + 16LL * a2);
+    result =
+        (_QWORD*)_ZNK3snd3fnd10WeakHandle4castINS_16WaveStreamPlayerEEEPT_v(
+            v5 + 16LL * a2);
     if (result != nullptr) {
       return (_QWORD*)(*(__int64 (**)(_QWORD*, _QWORD, _QWORD, __int64))(
           *result + 1232LL))(result, a3, a4, a5);

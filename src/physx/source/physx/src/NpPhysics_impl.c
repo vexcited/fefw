@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64* physx_NpFactory_createMaterial(__int64, float, float, float);
-__int64 GameRoutine_2bcc00(__int64 result);
+__int64 _ZN5physx17NpMaterialManagerINS_10NpMaterialEE6resizeEv(__int64 result);
 __int64 PxGetFoundation();
 __int64 physx_NpScene_addMaterial(__int64 result, __int64);
 __int64 physx_Pxstrnicmp(_QWORD);
@@ -47,7 +47,7 @@ __int64 physx_source_physx_src_2bb600(__int64 a1, __int64 a2)
       if (v6 <= 0xFFFE) {
       LABEL_4:
         if (*(_DWORD*)(a1 + 64) <= v6) {
-          GameRoutine_2bcc00(a1 + 32);
+          _ZN5physx17NpMaterialManagerINS_10NpMaterialEE6resizeEv(a1 + 32);
         }
         v7 = *(_QWORD*)(a1 + 56);
         *(_WORD*)(v2 + 56) = v6;

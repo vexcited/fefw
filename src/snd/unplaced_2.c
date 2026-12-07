@@ -18,9 +18,11 @@ __int64 Crc32List_11d340(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                          float, float, float);
 __int64 Data_f6c20(_QWORD, _QWORD, long double);
 __int64 Data_f6cc0(_QWORD);
-__int64 GameRoutine_10d050(__int64, __int64);
-__int64 GameRoutine_112180(__int64, __int64);
-__int64 GameRoutine_112180_alt1(_QWORD, _QWORD) __asm__("GameRoutine_112180");
+__int64 _ZN3snd4FadeaSERKS0_(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
+__int64
+    GameRoutine_112180_alt1(_QWORD,
+                            _QWORD) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 snd_11cdf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float, float,
                    float);
 __int64 GameHr_13ed60(_QWORD, _QWORD);
@@ -513,7 +515,7 @@ __int64* snd_178f40(__int64* result, unsigned __int64 a2)
         do {
           *(_QWORD*)v24 = 0;
           *(_DWORD*)(v24 + 8) = 0x2000;
-          result = (__int64*)GameRoutine_112180(v24, v21);
+          result = (__int64*)_ZN3snd3fnd10WeakHandleaSERKS1_(v24, v21);
           v21 += 16;
           v24 += 16;
         } while (v21 != v22);
@@ -892,7 +894,7 @@ __int64 snd_a290c0(__int64 result, __int64 a2, __int64 a3, unsigned int a4,
       a4 = math_624e60((__int64)v14, (__int64)GameData_212c300, v14);
       if ((int)a4 >= 1) {
         snd_Fade_Fade_10cb00((__int64)v14, "FadeTime_BGM_Hub_In");
-        GameRoutine_10d050((__int64)v15, (__int64)v14);
+        _ZN3snd4FadeaSERKS0_((__int64)v15, (__int64)v14);
         snd_Fade_Destroy_Fade_alt1(v14);
       }
       goto LABEL_15;

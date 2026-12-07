@@ -30,7 +30,7 @@ extern _UNKNOWN* GameData_21358b8;
 extern _UNKNOWN* GameData_21358c0;
 extern _UNKNOWN* GameData_21358c8;
 long double GameHr_3696c0(unsigned int, __int64, __int64);
-void GameRoutine_55bec0();
+void _Z15GameStub_55bec0v();
 __int64 physx_source_lowleveldynamics_src_32d400(__int64 a1, __int64 a2,
                                                  __int64* a3);
 __int64 physx_source_lowleveldynamics_src_33c600(__int64 a1, unsigned int a2,
@@ -4297,7 +4297,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
           v27 = 30000;
           while (v7[33] < v187) {
             if (--v27 == 0) {
-              GameRoutine_55bec0();
+              _Z15GameStub_55bec0v();
               v27 = 10000;
             }
           }
@@ -4318,7 +4318,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
               v30 = 30000;
               while (v7[29] < v21) {
                 if (--v30 == 0) {
-                  GameRoutine_55bec0();
+                  _Z15GameStub_55bec0v();
                   v30 = 10000;
                 }
               }
@@ -4441,7 +4441,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
           v51 = 30000;
           while (v7[29] < v21) {
             if (--v51 == 0) {
-              GameRoutine_55bec0();
+              _Z15GameStub_55bec0v();
               v51 = 10000;
             }
           }
@@ -4525,7 +4525,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
     v61 = 30000;
     while (v7[33] < v176) {
       if (--v61 == 0) {
-        GameRoutine_55bec0();
+        _Z15GameStub_55bec0v();
         v61 = 10000;
       }
     }
@@ -4535,7 +4535,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
     v63 = 30000;
     while (v7[29] < v208) {
       if (--v63 == 0) {
-        GameRoutine_55bec0();
+        _Z15GameStub_55bec0v();
         v63 = 10000;
       }
     }
@@ -4619,7 +4619,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
     v78 = 30000;
     while (v7[31] < v59 + v171) {
       if (--v78 == 0) {
-        GameRoutine_55bec0();
+        _Z15GameStub_55bec0v();
         v77 = v191;
         v78 = 10000;
       }
@@ -4648,7 +4648,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
       v84 = 30000;
       while (v7[33] < v177) {
         if (--v84 == 0) {
-          GameRoutine_55bec0();
+          _Z15GameStub_55bec0v();
           v84 = 10000;
         }
       }
@@ -4669,7 +4669,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
           v89 = 30000;
           while (v7[29] < v209) {
             if (--v89 == 0) {
-              GameRoutine_55bec0();
+              _Z15GameStub_55bec0v();
               v89 = 10000;
             }
           }
@@ -4790,7 +4790,7 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
       v111 = 30000;
       while (v7[29] < v208) {
         if (--v111 == 0) {
-          GameRoutine_55bec0();
+          _Z15GameStub_55bec0v();
           v111 = 10000;
         }
       }
@@ -4863,7 +4863,7 @@ LABEL_183:
     v121 = 30000;
     while (v7[33] < v176) {
       if (--v121 == 0) {
-        GameRoutine_55bec0();
+        _Z15GameStub_55bec0v();
         v121 = 10000;
       }
     }
@@ -4885,7 +4885,7 @@ LABEL_183:
         v127 = 30000;
         while (v7[29] < v76) {
           if (--v127 == 0) {
-            GameRoutine_55bec0();
+            _Z15GameStub_55bec0v();
             v127 = 10000;
           }
         }
@@ -5006,7 +5006,7 @@ LABEL_226:
     v150 = 30000;
     while (v7[29] < v76) {
       if (--v150 == 0) {
-        GameRoutine_55bec0();
+        _Z15GameStub_55bec0v();
         v150 = 10000;
       }
     }
@@ -5065,7 +5065,7 @@ LABEL_226:
     v160 = 30000;
     while (v7[33] < v226) {
       if (--v160 == 0) {
-        GameRoutine_55bec0();
+        _Z15GameStub_55bec0v();
         v160 = 10000;
       }
     }

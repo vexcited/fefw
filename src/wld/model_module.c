@@ -27,7 +27,7 @@ __int64 ModelModule_a7f2a0_alt1(__int64 a1, __int64* a2, int a3,
 extern _UNKNOWN* GameData_212c2a0;
 extern __int128 GameData_1a82ea0;
 extern __int128 GameData_1a82f20;
-long double GameRoutine_5e3aa0(_QWORD, _QWORD);
+long double _Z15GameStub_5e3aa0m(_QWORD, _QWORD);
 void Model_a64140(__int64, long double);
 void Model_a64b80(__int64, long double);
 void ModelModule_Unknown6(__int64 a1, long double a2);
@@ -286,8 +286,8 @@ void ModelModule_Unknown6(__int64 a1, long double a2)
         do {
           v39 = v10;
           v40 = v9;
-          v14 = GameRoutine_5e3aa0(&LANES128(v8[8]).n128_i8[8],
-                                   LANES128(v7[26]).n128_u64[1] + v11);
+          v14 = _Z15GameStub_5e3aa0m(&LANES128(v8[8]).n128_i8[8],
+                                     LANES128(v7[26]).n128_u64[1] + v11);
           Model_a64b80((__int64)v8, v14);
           v15 = (_QWORD*)LANES128(v7[8]).n128_u64[0];
           ++v13;
@@ -308,7 +308,7 @@ void ModelModule_Unknown6(__int64 a1, long double a2)
       }
       v7[3] = v9;
       v7[4] = v10;
-      v35 = GameRoutine_5e3aa0(&LANES128(v8[8]).n128_i8[8], GameData_212c2a0);
+      v35 = _Z15GameStub_5e3aa0m(&LANES128(v8[8]).n128_i8[8], GameData_212c2a0);
       Model_a64b80((__int64)v8, v35);
     }
   }

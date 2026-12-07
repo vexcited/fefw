@@ -6,7 +6,7 @@ __int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a0cc0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a0e80(_QWORD, _QWORD);
 __int64 GameHr_2a18e0(_QWORD);
-__int64 GameRoutine_2a5790(_QWORD, _QWORD);
+__int64 _Z15GameStub_2a5790v(_QWORD, _QWORD);
 bool PlayerHeap_284190(_QWORD* a1, __int64 a2, __int64 a3);
 __int64 PlayerHeap_284200(_QWORD* a1);
 __int64 PlayerHeap_Unknown2(__int64 a1, __int64 a2);
@@ -18,7 +18,7 @@ bool PlayerHeap_284190(_QWORD* a1, __int64 a2, __int64 a3)
   unsigned __int64 v6;
   unsigned __int64 v7;
 
-  GameRoutine_2a5790(a2, a3);
+  _Z15GameStub_2a5790v(a2, a3);
   v6 = a2 + a3;
   v7 = (a2 + 4095) & 0xFFFFFFFFFFFFF000LL;
   if (a2 + a3 >= v7) {

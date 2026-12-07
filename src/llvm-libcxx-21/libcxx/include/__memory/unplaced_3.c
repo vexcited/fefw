@@ -4,7 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_14514d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_facility_anonymous_1432cd0(PSEUDO_X8,
                                                                 float);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
@@ -527,7 +529,8 @@ LABEL_85:
     v82 = *(_QWORD*)(v78 + 40);
     v79[4] = *(_QWORD*)(v78 + 32);
     v79[5] = v82;
-    GameRoutine_14514d0(f_.v87, (_QWORD*)(a2 + 272));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210108ERS7_(
+        f_.v87, (_QWORD*)(a2 + 272));
     if (f_.v88 == f_.v87) {
       v83 = 32;
     }

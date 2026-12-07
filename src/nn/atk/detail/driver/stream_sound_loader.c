@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_28b750(_QWORD, _QWORD);
+__int64 _Z15GameStub_28b750v(_QWORD, _QWORD);
 __int64 GameHr_29e4f0(__int64, __int64, __int64);
-__int64 GameRoutine_29e590(_QWORD, _QWORD);
+__int64 _Z15GameStub_29e590mm(_QWORD, _QWORD);
 __int64 GameHr_29e5a0(__int64 result, __int64);
 __int64 GameHr_2b8d40(__int64 result, _QWORD*, _QWORD*, __int64, _QWORD*);
 __int64 StreamHeaderLoadTask_29db80(__int64 result, __int64);
@@ -168,7 +168,7 @@ __int64 StreamSoundLoader_29d180(__int64 a1, __int64 a2, __int64 a3, int a4,
   }
 LABEL_25:
   v49 = v16 - v15;
-  GameRoutine_29e590(a1 + 896, *(_QWORD*)(*(_QWORD*)(a1 + 48) + 16LL));
+  _Z15GameStub_29e590mm(a1 + 896, *(_QWORD*)(*(_QWORD*)(a1 + 48) + 16LL));
   *(_BYTE*)(a1 + 832) = 1;
   v50 = a7;
   v51 = a4;
@@ -278,7 +278,7 @@ LABEL_29:
     if (*(int*)(a1 + 80) >= 1) {
       v37 = 0;
       do {
-        GameRoutine_28b750(*(_QWORD*)(a3 + 8 * v37++), 2 * v35);
+        _Z15GameStub_28b750v(*(_QWORD*)(a3 + 8 * v37++), 2 * v35);
       } while (v37 < *(int*)(a1 + 80));
     }
     if ((*(_BYTE*)(*(_QWORD*)(a1 + 48) + 8LL) & 1) == 0) {

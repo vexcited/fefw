@@ -12,7 +12,7 @@ __int64 nn_os_UnlockMutex(_QWORD);
 extern _UNKNOWN GameData_1f80740;
 extern __int64 GameData_2135520[5];
 extern __int64* GameData_2134b60;
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 SubMix_Unknown4(__int64 a1, int a2);
 __int64 SubMix_Unknown5(__int64 a1);
 __int64 SubMix_Unknown7(__int64 a1);
@@ -706,7 +706,7 @@ void SubMix_Unknown12(_QWORD* a1)
   nn_os_FinalizeMutex(a1 + 23);
   *a1 = GameData_2134b60 + 2;
   nn_os_FinalizeMutex(a1 + 1);
-  GameRoutine_651250(a1, 0x100u);
+  _ZdlPvm(a1, 0x100u);
 }
 
 #pragma GCC visibility pop

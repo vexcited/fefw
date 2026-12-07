@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_16d1510(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -17,9 +19,10 @@ __attribute__((swiftcall)) void Element_1885dc0(PSEUDO_X8 x8_, __int64 result,
                                                 _QWORD* a2);
 __attribute__((swiftcall)) void Element_1886020(PSEUDO_X8 x8_, _QWORD* result,
                                                 __int64 a2);
-__attribute__((swiftcall)) void
-GameRoutine_16d1510_alt1(PSEUDO_X8, __int64,
-                         __int64) __asm__("GameRoutine_16d1510");
+__attribute__((swiftcall)) void GameRoutine_16d1510_alt1(
+    PSEUDO_X8, __int64,
+    __int64) __asm__("_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__"
+                     "18weak_ptrIT_EEPN2nn4ui2d4PaneE");
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(

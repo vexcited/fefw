@@ -7,8 +7,8 @@
 __int64 DrawInfo_5769c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1363800(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_579280(_QWORD, _QWORD);
-__int64 GameRoutine_57c640(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_59d3b0(_QWORD);
+__int64 _Z15GameStub_57c640mmmm(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_59d3b0m(_QWORD);
 __int64 GameHr_5fc660(_QWORD, _QWORD);
 __int64 GameHr_5fc6a0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutEx_5791a0(_QWORD);
@@ -78,7 +78,7 @@ extern __int64* GameData_212dfc8;
 extern __int64* GameData_212fc60[4];
 extern __int64 GameData_2130ec0[2];
 extern __int64 ui_Manager_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __int64 Layout_13636c0(__int64 result);
 __attribute__((swiftcall)) void
 Layout_1363e00(PSEUDO_X8 x8_, unsigned __int64 result, _QWORD* a2);
@@ -207,7 +207,7 @@ __int64* Layout_1363220(__int64* result)
         if (result != nullptr) {
         LABEL_36:
           v25 = v9;
-          result = (__int64*)GameRoutine_59d3b0(v9);
+          result = (__int64*)_Z15GameStub_59d3b0m(v9);
           v24[0] = result;
           if (result != nullptr) {
             v11 = GameData_212eb78[0];
@@ -1009,8 +1009,8 @@ __int64 ui_Layout_Draw_lambda0_Invoke(__int64 a1, _QWORD* a2, __int64 a3,
   if ((unsigned int)LayoutEx_57d060(v5 + 152) != 0) {
     GameHr_5fc660(v5 + 1984, *a5);
     DrawInfo_5769c0(v5 + 256, v5 + 1984, v6, v7);
-    GameRoutine_57c640(v5 + 152, *game_g_frame_clock_ptr[0] + 568, v5 + 256,
-                       v11);
+    _Z15GameStub_57c640mmmm(v5 + 152, *game_g_frame_clock_ptr[0] + 568,
+                            v5 + 256, v11);
     DrawInfo_5769c0(v5 + 256, v5 + 1984, (unsigned int)(int)*(float*)(v5 + 192),
                     (unsigned int)(int)*(float*)(v5 + 196));
     (*(void (**)(_QWORD, _QWORD, _QWORD))(*(_QWORD*)*a2 + 96LL))(*a2, *a5,
@@ -1208,7 +1208,7 @@ LABEL_25:
       }
     }
     if (v28 >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v30 = fw_memory_HeapManager_Allocate_alt1(*v17, 8 * v28, 16, 0);
     v31 = *(_QWORD*)a1;

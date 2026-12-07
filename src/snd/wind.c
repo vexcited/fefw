@@ -7,7 +7,7 @@
 __attribute__((swiftcall)) void Manager_1181f0(PSEUDO_X8, __int64 result, int);
 __attribute__((swiftcall)) void snd_Wind_getListenerPosition(PSEUDO_X8);
 __int64 Crc32List_1163b0();
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_190240(__int64);
 __int64 snd_a2af20(__int64, __int64, const char*, ...);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -97,7 +97,7 @@ __int64 Wind_e5340(__int64 result, char* a2, char* a3, char* a4, __int64 a5,
   }
 LABEL_10:
   (*(void (**)(__int64, unsigned __int8*))(*(_QWORD*)a5 + 16LL))(a5, v30);
-  GameRoutine_112180(a5 + 104, a6);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a5 + 104, a6);
   *(_DWORD*)(a5 + 120) = 0;
   *(_BYTE*)(a5 + 124) = 0;
   *(_DWORD*)(a5 + 128) = 1;
@@ -534,7 +534,7 @@ void Wind_e60d0(__int64 a1, __int64* a2)
       snd_playAt_ff5f0((void*)(handle), (__int64)"wind", v12,
                        (__int64)(a2 + 17), (__int64)v47, 0, 0x10001u, 0,
                        0x0.0p+0f, 0x1.0000000000000p+0f);
-      GameRoutine_112180((__int64)(a2 + 5), (__int64)v48);
+      _ZN3snd3fnd10WeakHandleaSERKS1_((__int64)(a2 + 5), (__int64)v48);
       snd_Fade_Destroy_Fade(v47);
       v13 = snd_fnd_WeakHandle_get((__int64)(a2 + 5));
       if (v13 != 0) {
@@ -667,7 +667,7 @@ LABEL_36:
     snd_playAt_ff5f0((void*)(handle), (__int64)"wind", v42, (__int64)(a2 + 17),
                      (__int64)v47, 0, 0x10001u, 0, 0x0.0p+0f,
                      0x1.0000000000000p+0f);
-    GameRoutine_112180((__int64)(a2 + 5), (__int64)v48);
+    _ZN3snd3fnd10WeakHandleaSERKS1_((__int64)(a2 + 5), (__int64)v48);
     snd_Fade_Destroy_Fade(v47);
     v43 = snd_fnd_WeakHandle_get((__int64)(a2 + 5));
     if (v43 != 0) {

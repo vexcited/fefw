@@ -36,7 +36,7 @@ int __cxa_guard_acquire(__int64);
 void BattleInfoStatus_19ad4e0(__int64);
 void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_183d430();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __cxa_guard_release(__int64);
 void game_183ba60(int**, int, int, char, unsigned __int8, unsigned __int8, int,
                   int, unsigned int, unsigned int, char, char, char, int);
@@ -1514,7 +1514,7 @@ __int64 ui_1837780(__int64* a1, char a2)
               }
               if (v93 >> 59 != 0) {
               LABEL_472:
-                GameRoutine_60a210(),
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v(),
                     v19 = COERCE_AS(
                         __typeof__(v19),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));

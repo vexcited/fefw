@@ -10,8 +10,8 @@ typedef struct {
 } nn_ui2d_mtx34;
 
 __int64 GameHr_597b70(__int64, _BYTE*, char);
-__int64 GameRoutine_59ed50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_59ed50v(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                             _QWORD, _QWORD, _QWORD);
 __int64 nn_ui2d_575670_alt1(__int64, unsigned int*,
                             unsigned int) __asm__("nn_ui2d_575670");
 __int64 nn_ui2d_5756e0(__int64, const char*);
@@ -391,8 +391,8 @@ __int64 nn_ui2d_572660(_QWORD* a1, __int64 a2)
               v7 = (char*)&f_.v39;
             }
             v8 = GameHr_597b70((__int64)(a1 + 20), v7, 1);
-            GameRoutine_59ed50(v8, a2, v33, v6, a1[26], v33 - v34 + a1[27],
-                               a1[28], 3, f_.v39);
+            _Z15GameStub_59ed50v(v8, a2, v33, v6, a1[26], v33 - v34 + a1[27],
+                                 a1[28], 3, f_.v39);
           }
           goto LABEL_4;
         }

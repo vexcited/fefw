@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_19e10(void);
-__int64 GameRoutine_4e860(_QWORD);
+__int64 _ZN5spine11SpineObjectdlEPv(_QWORD);
 __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD);
 extern __int64 (*spine_String_vtable[])();
 extern __int64* GameData_21322b8[2];
@@ -116,7 +116,7 @@ __int64 String_DeletingDestructor(__int64 a1)
         v3, v2, "/Program/Externals/Spine/include\\spine/SpineString.h", 206);
   }
   spine_SpineObject_Destroy_SpineObject_4e8a0(a1);
-  return GameRoutine_4e860(a1);
+  return _ZN5spine11SpineObjectdlEPv(a1);
 }
 
 #pragma GCC visibility pop

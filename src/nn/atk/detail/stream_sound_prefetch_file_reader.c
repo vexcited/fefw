@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_29ec30(__int64);
-__int64 GameRoutine_29ec40(_QWORD);
+__int64 _Z15GameStub_29ec30m(__int64);
+__int64 _Z15GameStub_29ec40v(_QWORD);
 __int64 StreamHeaderLoadTask_296900(__int64);
 __int64 StreamHeaderLoadTask_296940(__int64);
 __int64 StreamHeaderLoadTask_2969e0(__int64);
@@ -177,8 +177,8 @@ __int64 StreamSoundPrefetchFileReader_29ea40(__int64 a1, __int64 a2,
   v4 = *(_QWORD*)(a1 + 24) + 20LL * a3;
   *(_DWORD*)a2 = *(_DWORD*)(v4 + 4);
   *(_DWORD*)(a2 + 4) = *(_DWORD*)(v4 + 8);
-  v5 = GameRoutine_29ec30(v4 + 4);
-  *(_QWORD*)(a2 + 8) = GameRoutine_29ec40(v5);
+  v5 = _Z15GameStub_29ec30m(v4 + 4);
+  *(_QWORD*)(a2 + 8) = _Z15GameStub_29ec40v(v5);
   return 1;
 }
 

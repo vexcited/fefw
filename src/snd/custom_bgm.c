@@ -9,7 +9,7 @@ extern __int64* game_sound_g_game_sound_ptr[5];
 __int64 CustomBGM_requestPlay(__int64 a1, __int64 a2, __int64 a3,
                               unsigned int a4, float a5, float a6);
 __attribute__((swiftcall)) void snd_BGM_getFirstHandle(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_10d050(_QWORD, _QWORD);
+__int64 _ZN3snd4FadeaSERKS0_(_QWORD, _QWORD);
 __int64 snd_BGM_checkFinished(_QWORD);
 __int64 snd_BGM_isAnyDelayed(_QWORD);
 __int64 snd_BGM_stop_d9070(_QWORD, _QWORD, _QWORD);
@@ -54,8 +54,8 @@ __int64* GameManager_a223a0(__int64);
 __int64* GameVariable_82e7c0(unsigned __int8, int);
 __int64 GameHr_a360a0(__int64 result, unsigned __int8*);
 __int64 GameHr_10ebc0(__int64 result);
-__int64 GameRoutine_119000(_QWORD);
-__int64 GameRoutine_183040(_QWORD, _QWORD);
+__int64 _Z15GameStub_119000m(_QWORD);
+__int64 _Z15GameStub_183040mj(_QWORD, _QWORD);
 __int64 game_Force_Find(__int64*, __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 snd_BGM_requestNext(__int64, char*, __int64, __int64);
@@ -711,7 +711,7 @@ __int64 CustomBGM_requestNext(__int64 a1, const char* a2, __int64 a3,
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
         v44 = COERCE_AS(__typeof__(v44),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    v65 = GameRoutine_119000(GameData_2265eb0),
+    v65 = _Z15GameStub_119000m(GameData_2265eb0),
     v34 = COERCE_AS(__typeof__(v34),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
@@ -744,7 +744,7 @@ __int64 CustomBGM_requestNext(__int64 a1, const char* a2, __int64 a3,
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
       v44 = COERCE_AS(__typeof__(v44),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-      GameRoutine_183040(v67, 0),
+      _Z15GameStub_183040mj(v67, 0),
           v34 = COERCE_AS(__typeof__(v34),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
           v44 = COERCE_AS(__typeof__(v44),
@@ -837,7 +837,7 @@ __int64 CustomBGM_requestNext(__int64 a1, const char* a2, __int64 a3,
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    GameRoutine_183040(v69, 0),
+    _Z15GameStub_183040mj(v69, 0),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
         v44 = COERCE_AS(__typeof__(v44),
@@ -864,7 +864,7 @@ __int64 CustomBGM_requestNext(__int64 a1, const char* a2, __int64 a3,
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    GameRoutine_183040(v71, 0),
+    _Z15GameStub_183040mj(v71, 0),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
         v44 = COERCE_AS(__typeof__(v44),
@@ -891,7 +891,7 @@ __int64 CustomBGM_requestNext(__int64 a1, const char* a2, __int64 a3,
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    GameRoutine_183040(v73, 0),
+    _Z15GameStub_183040mj(v73, 0),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
         v44 = COERCE_AS(__typeof__(v44),
@@ -995,13 +995,13 @@ __int64 CustomBGM_stop(__int64 a1, __int64 a2, char a3)
   snd_Fade_Fade_10cd70(v7, a2);
   if (*(_BYTE*)(game_sound_g_game_sound + 601) == 1) {
     snd_Fade_Fade_10cb00(v6, "FadeTime_AllSounds_Skip_Out");
-    GameRoutine_10d050(v7, v6);
+    _ZN3snd4FadeaSERKS0_(v7, v6);
     snd_Fade_Destroy_Fade(v6);
     if ((snd_BGM_checkFinished(a1) & 1) == 0 ||
         (snd_BGM_isAnyDelayed(a1) & 1) != 0 ||
         snd_BGM_getFirstPlayerVolume(a1) == 0.0f) {
       snd_Fade_Fade_10c830(v6, 0.0f);
-      GameRoutine_10d050(v7, v6);
+      _ZN3snd4FadeaSERKS0_(v7, v6);
       snd_Fade_Destroy_Fade(v6);
     }
   }

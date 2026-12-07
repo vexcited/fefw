@@ -8,10 +8,12 @@ __int64* snd_data_ee440(__int64*, char*);
 __int64 Crc32List_1163b0();
 __int64 Data_edfe0(__int64*, __int64);
 __int64 FileManager_10e2c0(__int64, __int64, __int64, unsigned int);
-__int64 GameRoutine_118ff0(_QWORD);
-__int64 GameRoutine_1905a40(__int64*, __int64, unsigned __int64);
+__int64 _Z15GameStub_118ff0m(_QWORD);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+    __int64*, __int64, unsigned __int64);
 __int64 snd_a2af20(__int64, __int64, const char*, ...);
-__int64 GameRoutine_ed4a0(__int64);
+__int64 _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(__int64);
 __int64 snd_data_ee200(__int64*, char*);
 __int64 snd_fnd_WeakHandle_get(__int64);
 __int64 strstr(_QWORD, _QWORD);
@@ -213,12 +215,13 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
     v16 = (__int64*)*v7;
     v17 = v5;
     v18 = Crc32List_1163b0();
-    v19 = GameRoutine_118ff0(v18);
+    v19 = _Z15GameStub_118ff0m(v18);
     FileManager_10e040((void*)((__int64)&v129_.v129), v19, (__int64)v3, 0x40u);
     Data_edfe0(v16, (__int64)&v129_.v129);
     v20 = snd_fnd_WeakHandle_get(*(_QWORD*)(*v7 + 8) - 16LL);
     (*(void (**)(__int64))(*(_QWORD*)v20 + 48LL))(v20);
-    v21 = GameRoutine_ed4a0(*(_QWORD*)(*v7 + 8) - 16LL);
+    v21 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+        *(_QWORD*)(*v7 + 8) - 16LL);
     v22 = (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v21 + 120LL))(
         v21, "snd::data::s_disposDataList");
     if (v22 == 0 || (v23 = v22, *(int*)(v22 + 8) < 1)) {
@@ -232,7 +235,8 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
       else {
         GameHr_190020(&v129_.v129, &GameData_1a9f09e);
         if ((v129_.v129 & 1) != 0) {
-          GameRoutine_1905a40(v62, v129_.v131, v129_.v130);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+              v62, v129_.v131, v129_.v130);
           if ((v129_.v129 & 1) != 0) {
             (*(void (**)(__int64, __int64))(*(_QWORD*)*v17 + 24LL))(*v17,
                                                                     v129_.v131);
@@ -400,7 +404,7 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
   v11 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v5 + 16LL))(
       *v5, 0x10000, 32);
   v12 = Crc32List_1163b0();
-  v13 = FileManager_10e2c0(GameRoutine_118ff0(v12), (__int64)v3, v11, 0x100u);
+  v13 = FileManager_10e2c0(_Z15GameStub_118ff0m(v12), (__int64)v3, v11, 0x100u);
   if (v13 >= 1) {
     v14 = 0;
     v15 = (unsigned int)v13;
@@ -419,13 +423,14 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
         }
         v67 = (__int64*)*v7;
         v68 = Crc32List_1163b0();
-        v69 = GameRoutine_118ff0(v68);
+        v69 = _Z15GameStub_118ff0m(v68);
         FileManager_10e040((void*)((__int64)&v126_.v126), v69,
                            (__int64)&v129_.v129, 0x40u);
         Data_edfe0(v67, (__int64)&v126_.v126);
         v70 = snd_fnd_WeakHandle_get(*(_QWORD*)(*v7 + 8) - 16LL);
         (*(void (**)(__int64))(*(_QWORD*)v70 + 48LL))(v70);
-        v71 = GameRoutine_ed4a0(*(_QWORD*)(*v7 + 8) - 16LL);
+        v71 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+            *(_QWORD*)(*v7 + 8) - 16LL);
         v72 = (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v71 + 120LL))(
             v71, "snd::data::s_disposDataList");
         if (v72 != 0) {
@@ -602,7 +607,8 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
           else {
             GameHr_190020(&v132_.v132, (char*)&v126_.v126);
             if ((v132_.v132 & 1) != 0) {
-              GameRoutine_1905a40(v122, v132_.v134, v132_.v133);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+                  v122, v132_.v134, v132_.v133);
               if ((v132_.v132 & 1) != 0) {
                 (*(void (**)(__int64, __int64))(*(_QWORD*)*v5 + 24LL))(
                     *v5, v132_.v134);
@@ -633,7 +639,8 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
             GameHr_190020(&v126_.v126, &GameData_1a9f09e);
             v3 = v125;
             if ((v126_.v126 & 1) != 0) {
-              GameRoutine_1905a40(v116, v126_.v128, v126_.v127);
+              _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+                  v116, v126_.v128, v126_.v127);
               if ((v126_.v126 & 1) != 0) {
                 (*(void (**)(__int64, __int64))(*(_QWORD*)*v5 + 24LL))(
                     *v5, v126_.v128);
@@ -841,8 +848,8 @@ __int64 snd_data_ef600(__int64 result, char a2)
       v11 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v5 + 16LL))(
           *v5, 0x10000, 32);
       v12 = Crc32List_1163b0();
-      v13 =
-          FileManager_10e2c0(GameRoutine_118ff0(v12), (__int64)v3, v11, 0x100u);
+      v13 = FileManager_10e2c0(_Z15GameStub_118ff0m(v12), (__int64)v3, v11,
+                               0x100u);
       if (v13 >= 1) {
         v14 = 0;
         v15 = (unsigned int)v13;
@@ -866,13 +873,14 @@ __int64 snd_data_ef600(__int64 result, char a2)
             }
             v82 = (__int64*)*v7;
             v83 = Crc32List_1163b0();
-            v84 = GameRoutine_118ff0(v83);
+            v84 = _Z15GameStub_118ff0m(v83);
             FileManager_10e040((void*)((__int64)v150), v84, (__int64)v151,
                                0x40u);
             Data_edfe0(v82, (__int64)v150);
             v85 = snd_fnd_WeakHandle_get(*(_QWORD*)(*v7 + 8) - 16LL);
             (*(void (**)(__int64))(*(_QWORD*)v85 + 48LL))(v85);
-            v86 = GameRoutine_ed4a0(*(_QWORD*)(*v7 + 8) - 16LL);
+            v86 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+                *(_QWORD*)(*v7 + 8) - 16LL);
             v87 = (*(__int64 (**)(__int64, const char*))(
                 *(_QWORD*)v86 + 120LL))(v86, "snd::data::s_groupDataList");
             if (v87 != 0) {
@@ -933,8 +941,8 @@ __int64 snd_data_ef600(__int64 result, char a2)
                 }
               }
             }
-            v107 =
-                GameRoutine_ed4a0(*(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
+            v107 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+                *(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
             v108 =
                 (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v107 + 120LL))(
                     v107, "snd::data::s_userGroupDataList");
@@ -996,8 +1004,8 @@ __int64 snd_data_ef600(__int64 result, char a2)
                 }
               }
             }
-            v128 =
-                GameRoutine_ed4a0(*(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
+            v128 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+                *(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
             v129 =
                 (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v128 + 120LL))(
                     v128, "snd::data::s_addSoundArcDataList");
@@ -1073,12 +1081,13 @@ __int64 snd_data_ef600(__int64 result, char a2)
     else {
       v16 = (__int64*)*v7;
       v17 = Crc32List_1163b0();
-      v18 = GameRoutine_118ff0(v17);
+      v18 = _Z15GameStub_118ff0m(v17);
       FileManager_10e040((void*)((__int64)v151), v18, (__int64)v3, 0x40u);
       Data_edfe0(v16, (__int64)v151);
       v19 = snd_fnd_WeakHandle_get(*(_QWORD*)(*v7 + 8) - 16LL);
       (*(void (**)(__int64))(*(_QWORD*)v19 + 48LL))(v19);
-      v20 = GameRoutine_ed4a0(*(_QWORD*)(*v7 + 8) - 16LL);
+      v20 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+          *(_QWORD*)(*v7 + 8) - 16LL);
       v21 = (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v20 + 120LL))(
           v20, "snd::data::s_groupDataList");
       if (v21 != 0) {
@@ -1147,7 +1156,8 @@ __int64 snd_data_ef600(__int64 result, char a2)
         }
       }
     LABEL_23:
-      v41 = GameRoutine_ed4a0(*(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
+      v41 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+          *(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
       v42 = (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v41 + 120LL))(
           v41, "snd::data::s_userGroupDataList");
       if (v42 != 0) {
@@ -1210,7 +1220,8 @@ __int64 snd_data_ef600(__int64 result, char a2)
           } while (v44 < *(int*)(v43 + 8));
         }
       }
-      v62 = GameRoutine_ed4a0(*(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
+      v62 = _ZNK3snd3fnd10WeakHandle4castINS_13TargetElfFileEEEPT_v(
+          *(_QWORD*)(*GameData_21341d0[0] + 8) - 16LL);
       result = (*(__int64 (**)(__int64, const char*))(*(_QWORD*)v62 + 120LL))(
           v62, "snd::data::s_addSoundArcDataList");
       if (result != 0) {

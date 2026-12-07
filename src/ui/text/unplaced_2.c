@@ -17,15 +17,15 @@ __attribute__((swiftcall)) void TextTagProcessor_1908f00(PSEUDO_X8, __int64,
 __attribute__((swiftcall)) void TextTagProcessor_19091a0(PSEUDO_X8, __int64,
                                                          __int64);
 
-__int64 GameRoutine_1905b00();
+__int64 _Z16GameStub_1905b00v();
 
 __int64 GameHr_1905b10();
 
-__int64 GameRoutine_1905b80();
+__int64 _Z16GameStub_1905b80v();
 
-__int64 GameRoutine_5662e0(_QWORD);
+__int64 _Z15GameStub_5662e0v(_QWORD);
 
-__int64 GameRoutine_59d3b0(_QWORD);
+__int64 _Z15GameStub_59d3b0m(_QWORD);
 
 __int64 GameHr_a488a0(__int64*, __int64);
 
@@ -156,7 +156,7 @@ _FLOAT2 ui_text_190a0c0(float* a1, __int64 a2, float* a3, _QWORD* a4,
     return (_FLOAT2){0};
   }
   v6 = a4;
-  if (GameRoutine_59d3b0(a4) == 0) {
+  if (_Z15GameStub_59d3b0m(a4) == 0) {
     return (_FLOAT2){0};
   }
   v10 = *(_QWORD*)((char*)v6 + 201);
@@ -166,7 +166,7 @@ _FLOAT2 ui_text_190a0c0(float* a1, __int64 a2, float* a3, _QWORD* a4,
   v13 = vcvts_n_f32_s64((__int64)(2 * v10) >> 49, 6u);
   v72 = v13;
   v14 = (__int64*)*GameData_212eb78[0];
-  v15 = GameRoutine_59d3b0(v6);
+  v15 = _Z15GameStub_59d3b0m(v6);
   v16 = GameHr_a488a0(v14, v15);
   if (v16 != 0 && (v17 = *(_QWORD*)(v16 + 8)) != 0) {
     v18 = *(_QWORD*)(v17 + 20);
@@ -174,9 +174,9 @@ _FLOAT2 ui_text_190a0c0(float* a1, __int64 a2, float* a3, _QWORD* a4,
   else {
     v18 = 0;
   }
-  v19 = GameRoutine_59d3b0(v6);
+  v19 = _Z15GameStub_59d3b0m(v6);
   v20 = (float)(*(int (**)(__int64))(*(_QWORD*)v19 + 32LL))(v19);
-  v21 = GameRoutine_59d3b0(v6);
+  v21 = _Z15GameStub_59d3b0m(v6);
   v22 = (*(__int64 (**)(__int64))(*(_QWORD*)v21 + 40LL))(v21);
   v23 = (float)(unsigned int)v18;
   v24 = v11 * v20;
@@ -237,8 +237,8 @@ _FLOAT2 ui_text_190a0c0(float* a1, __int64 a2, float* a3, _QWORD* a4,
     v74 = *(_QWORD*)v71;
     *a1 = *(float*)&v39_.v52 - *(float*)&v39_.v51;
     a1[1] = v30;
-    GameRoutine_5662e0(&v39_.v39);
-    GameRoutine_5662e0(&v56_.v56);
+    _Z15GameStub_5662e0v(&v39_.v39);
+    _Z15GameStub_5662e0v(&v56_.v56);
     if (Pane_58fac0((__int64)v6, "SkipAdjustSmallFont") != nullptr) {
       v31 = *(float*)&GameData_2175a00;
     }

@@ -36,7 +36,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 
 extern __int64 game_UnitListSet_instance_;
 
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 
 __int64 llvm_libcxx_21_libcxx_include___functional_104020(__int64 result,
                                                           __int64 a2);

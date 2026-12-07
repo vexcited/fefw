@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _BYTE* GameRoutine_5b75e0(_BYTE* result, __int64);
-__int64 GameRoutine_5b6b00(_QWORD, _QWORD);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5b6b00m(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameRoutine_5c96e0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5c9b40(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5deed0(_QWORD, _QWORD, _QWORD);
@@ -34,10 +34,10 @@ __int64 Resource_5c9b40(__int64 result, __int64 a2, __int64 a3);
 __int64 GameHr_5c7e20(__int64);
 __int64 GameHr_5c7ea0(__int64, __int64, __int64);
 __int64 GameHr_5ded80(__int64, __int64*, __int64, int, __int64);
-__int64 GameRoutine_5fc180(_QWORD);
+__int64 _Z15GameStub_5fc180m(_QWORD);
 __int64 GameHr_5fc7e0(__int64*, __int64);
 __int64 GameHr_5fcb50(__int64);
-__int64 GameRoutine_5fcb70(_QWORD);
+__int64 _Z15GameStub_5fcb70v(_QWORD);
 __int64 GameHr_5fcb80(__int64 result);
 __int64 RectDrawer_5fcbc0(__int64, __int64*);
 extern __int64 GameData_2136448[3];
@@ -89,7 +89,7 @@ __int64 Resource_5c6100(__int64 a1, __int64 a2)
     }
     goto LABEL_3;
   }
-  GameRoutine_5c02c0(
+  _Z15GameStub_5c02c0v(
       "Heap is not set in the argument of the resource destruction method.");
   if (*(_QWORD*)(a1 + 1336) != 0) {
   LABEL_3:
@@ -164,7 +164,7 @@ LABEL_4:
         v22 = 56 * v16;
         do {
           v23 = *(_QWORD*)(v19 + v22 + 24);
-          GameRoutine_5b6b00(v23 + v20, *(_QWORD*)(a1 + 16));
+          _Z15GameStub_5b6b00m(v23 + v20, *(_QWORD*)(a1 + 16));
           GameRoutine_5b75e0((_BYTE*)(v23 + v20), *(_QWORD*)(a1 + 16));
           v19 = *(_QWORD*)(a1 + 88);
           ++v21;
@@ -413,7 +413,7 @@ __int64 Resource_5c65e0(__int64 result, __int64 a2)
   v22 = *(__int64**)(v3 + 16);
   v32[0] = 0;
   v32[1] = 0;
-  GameRoutine_5fc180(v32);
+  _Z15GameStub_5fc180m(v32);
   HIDWORD(v32[0]) = 4;
   v23 = GameHr_5fc7e0(v22, (__int64)v32);
   v24 = 0;
@@ -455,7 +455,7 @@ __int64 Resource_5c65e0(__int64 result, __int64 a2)
           break;
         }
       LABEL_28:
-        GameRoutine_5c02c0("Faild to initialize primitive: Index %d \n", v30);
+        _Z15GameStub_5c02c0v("Faild to initialize primitive: Index %d \n", v30);
         v31 = (unsigned int)v20[3];
         if ((_DWORD)v31 == -1) {
           goto LABEL_31;
@@ -465,7 +465,7 @@ __int64 Resource_5c65e0(__int64 result, __int64 a2)
   }
 LABEL_31:
   GameHr_5fcb80(v3 + 672);
-  return GameRoutine_5fcb70(v3 + 672);
+  return _Z15GameStub_5fcb70v(v3 + 672);
 }
 
 __int64 Resource_5c8c60(__int64 result)

@@ -4,8 +4,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_40b780(__int64, __int64, __int64, __int64, __int64, __int64,
-                           __int64, __int64, __int64);
+__int64
+_ZN5physx2Gu14gjkPenetrationINS0_11LocalConvexINS0_8CapsuleVEEENS2_INS0_4BoxVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSK_RhRNS0_9GjkOutputE(
+    __int64, __int64, __int64, __int64, __int64, __int64, __int64, __int64,
+    __int64);
 __int64
 physx_Gu_PersistentContactManifold_addManifoldContactsToContactBuffer_4fba60(
     __int64 result, __int64, __int128*, float32x4_t*, float32x4_t*,
@@ -851,11 +853,12 @@ LABEL_14:
   v187 = (__typeof__(v187)){0};
   v188 = (__typeof__(v188)){0};
   v189_.v189[0] = (__typeof__(v189_.v189[0])){0};
-  v96 = GameRoutine_40b780(
-      (__int64)v192, (__int64)v191, (__int64)&v186, (__int64)&v217, 1,
-      (__int64)LANES128(v15[4]).n128_i64 + 3,
-      (__int64)LANES128(v15[4]).n128_i64 + 7,
-      (__int64)LANES128(v15[4]).n128_i64 + 2, (__int64)&v187);
+  v96 =
+      _ZN5physx2Gu14gjkPenetrationINS0_11LocalConvexINS0_8CapsuleVEEENS2_INS0_4BoxVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSK_RhRNS0_9GjkOutputE(
+          (__int64)v192, (__int64)v191, (__int64)&v186, (__int64)&v217, 1,
+          (__int64)LANES128(v15[4]).n128_i64 + 3,
+          (__int64)LANES128(v15[4]).n128_i64 + 7,
+          (__int64)LANES128(v15[4]).n128_i64 + 2, (__int64)&v187);
   v184_.v185 = 0;
   if (v96 != 0) {
     if (v96 == 2) {

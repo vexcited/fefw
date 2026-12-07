@@ -34,11 +34,15 @@ void Listener_112bd0(__int64 a1, float a2, float a3, float a4);
 __int64 Listener_112d70(__int64 a1, __int64 a2);
 __int64 Listener_Unknown8();
 __int64 Listener_Destructor_alt1(_QWORD) __asm__("Listener_Destructor");
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 void Listener_DeletingDestructor(__int64 a1);
 _QWORD* ConstructString_1901f0(_QWORD* result);
-_QWORD* GameRoutine_a3a3a0(_QWORD*, __int64, unsigned __int64);
-__int64* GameRoutine_a3a260(__int64*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+__int64*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+    __int64*, __int64, unsigned __int64);
 __int64 TargetFile_a392e0(__int64, __int64, ...);
 __int64 Listener_112c20(__int64 a1, int* a2);
 float Listener_112ab0(__int64 result);
@@ -72,7 +76,7 @@ __int64 Listener_Destructor(__int64 a1)
 void Listener_DeletingDestructor(__int64 a1)
 {
   Listener_Destructor_alt1(a1 - 5592);
-  GameRoutine_651250((void*)(a1 - 5592), 0x1688u);
+  _ZdlPvm((void*)(a1 - 5592), 0x1688u);
 }
 
 float Listener_112890(__int64 a1, float a2)
@@ -310,8 +314,9 @@ __int64 Listener_112c20(__int64 a1, int* a2)
   else {
     if ((*(_BYTE*)(v4 + 1544) & 1) == 0) {
       if ((v13_.v13 & 1) != 0) {
-        result = (__int64)GameRoutine_a3a3a0((_QWORD*)(v4 + 1544),
-                                             (__int64)v13_.v15, v13_.v14);
+        result = (__int64)
+            _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+                (_QWORD*)(v4 + 1544), (__int64)v13_.v15, v13_.v14);
         if ((v13_.v13 & 1) == 0) {
           goto LABEL_17;
         }
@@ -339,8 +344,9 @@ __int64 Listener_112c20(__int64 a1, int* a2)
     else {
       v12 = (unsigned __int64)(unsigned __int8)v13_.v13 >> 1;
     }
-    result =
-        (__int64)GameRoutine_a3a260((__int64*)(v4 + 1544), (__int64)v11, v12);
+    result = (__int64)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+            (__int64*)(v4 + 1544), (__int64)v11, v12);
     if ((v13_.v13 & 1) != 0) {
     LABEL_16:
       result = (*(__int64 (**)(_QWORD, char*))(**(_QWORD**)snd_g_memory_ptr[0] +

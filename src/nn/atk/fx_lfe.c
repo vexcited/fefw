@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_176350(_QWORD);
-__int64 GameRoutine_2af380(_QWORD);
+__int64 _Z15GameStub_2af380v(_QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -45,7 +45,7 @@ __int64 FxLFE_Destructor(_QWORD* a1)
     (**v5)(v5);
     (*(void (**)(__int64, void (***)(_QWORD)))(*(_QWORD*)*v4 + 24LL))(*v4, v5);
   }
-  return GameRoutine_2af380(a1);
+  return _Z15GameStub_2af380v(a1);
 }
 
 float* FxLFE_Unknown5(float* result, __int64 a2, int* a3)

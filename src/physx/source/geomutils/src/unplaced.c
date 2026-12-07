@@ -4,7 +4,9 @@
 
 _QWORD* physx_Gu_NodeAllocator_NodeAllocator(_QWORD* result);
 _QWORD* physx_Gu_NodeAllocator_getBiNode(__int64);
-__int64 GameRoutine_42d900(__int64 result, unsigned int, __int64*);
+__int64
+_ZN5physx7PxArrayINS_2Gu7BVHNodeENS_21PxReflectionAllocatorIS2_EEE6resizeEjRKS2_(
+    __int64 result, unsigned int, __int64*);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 physx_Gu_NodeAllocator_Destroy_NodeAllocator(__int64);
 __int64 physx_Gu_buildAABBTree(unsigned int*, __int64*, int*);
@@ -475,7 +477,8 @@ __int64 physx_source_geomutils_src_50e140(int a1, __int64 a2, __int64* a3)
     v9 = PxGetBroadcastAllocator(nullptr);
     (*(void (**)(__int64, __int64))(*(_QWORD*)v9 + 24LL))(v9, v7);
   }
-  GameRoutine_42d900((__int64)a3, v70, v64_.v64);
+  _ZN5physx7PxArrayINS_2Gu7BVHNodeENS_21PxReflectionAllocatorIS2_EEE6resizeEjRKS2_(
+      (__int64)a3, v70, v64_.v64);
   v10 = v67_.v69;
   if (v67_.v69 != 0) {
     v11 = v67_.v68;

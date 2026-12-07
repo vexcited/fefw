@@ -7,7 +7,7 @@
 extern __int64 GameData_21364a8;
 __int64 SuperStripeSystem_Destructor(__int64 a1);
 __int64 GameHr_5df100(__int64, unsigned int);
-__int64 GameRoutine_5df110(_QWORD, long double);
+__int64 _Z15GameStub_5df110v(_QWORD, long double);
 __n128 GameHr_5c02d0(__int64, char);
 extern __int64* GameData_21364f0[4];
 float GameRoutine_5d0cd0(_OWORD*, float32x4_t*, __int64, int, int, float);
@@ -223,7 +223,7 @@ __int64 SuperStripeSystem_5ce190(__int64 a1, __int64 a2, float32x4_t* a3)
   else {
     v26 = SuperStripeSystem_5cfd20_alt1(v24, v25, a3, v3, v7, 0.0);
   }
-  return GameRoutine_5df110(*(_QWORD*)(a2 + 16) + 1960LL, v26);
+  return _Z15GameStub_5df110v(*(_QWORD*)(a2 + 16) + 1960LL, v26);
 }
 
 void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
@@ -865,7 +865,7 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
       v8 = v30;
     } while (v3 != 0);
   LABEL_21:
-    GameRoutine_5df110(a2 + 1960, v7);
+    _Z15GameStub_5df110v(a2 + 1960, v7);
   }
 }
 

@@ -41,7 +41,7 @@ unsigned __int64 Value_2640(_QWORD*, __int64, unsigned __int64);
 
 unsigned __int64 Value_b210(__int64, __int64, unsigned __int64);
 
-void GameRoutine_651310(__int64);
+void _ZdaPv(__int64);
 
 __int64 timeline_4c1c();
 
@@ -400,7 +400,7 @@ LABEL_32:
     *(_QWORD*)(v28 + 16) = v48;
     *(_BYTE*)(v28 + 24) = v49;
     *(_DWORD*)v28 = 15;
-    GameRoutine_651310(v30);
+    _ZdaPv(v30);
     a1 = (__int64)v27;
   LABEL_69:
     v41 = *(_QWORD*)(a1 + 16);
@@ -423,13 +423,13 @@ LABEL_32:
     goto LABEL_65;
   }
   if (v46 != 0 || *v11 == nullptr || *((_DWORD*)*v11 + 15) == 0) {
-    GameRoutine_651310(v30);
+    _ZdaPv(v30);
     a3 = v28;
     a1 = (__int64)v27;
     a2 = v26;
     goto LABEL_73;
   }
-  GameRoutine_651310(v30);
+  _ZdaPv(v30);
   a3 = v28;
   a1 = (__int64)v27;
   a2 = v26;
@@ -751,7 +751,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
                     *(_DWORD*)a3 = -1;
                     *(_DWORD*)(*(_QWORD*)(a1 + 16) +
                                8LL * *(_QWORD*)(a1 + 24)) = 5;
-                    GameRoutine_651310(v68);
+                    _ZdaPv(v68);
                     return 0xFFFFFFFFLL;
                   }
                   v77 = *(_QWORD*)(a3 + 8);
@@ -771,7 +771,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
                   }
                   *(_QWORD*)(a3 + 16) = v80;
                   *(_BYTE*)(a3 + 24) = v81;
-                  GameRoutine_651310(v68);
+                  _ZdaPv(v68);
                   result = 4;
                   goto LABEL_268;
                 }

@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int16* LayoutPaneFactory_599ea0(__int16* result);
-__int64 GameRoutine_599f10(_QWORD);
+__int64 _Z15GameStub_599f10v(_QWORD);
 extern _UNKNOWN* GameData_2135448;
 extern __int128 GameData_1a82dc0;
 _QWORD* nn_ui2d_58a150(_QWORD* result, __int64 a2, float32x4_t* a3, float* a4,
@@ -242,7 +242,7 @@ _QWORD* nn_ui2d_58a150(_QWORD* result, __int64 a2, float32x4_t* a3, float* a4,
                                        -0x1.0000000000000p-1f)) +
                        -0x1.0000000000000p+0f) +
                0x1.0000000000000p+0f;
-        result = (_QWORD*)GameRoutine_599f10(v139);
+        result = (_QWORD*)_Z15GameStub_599f10v(v139);
         v75 = *(float32x4_t*)(a2 + 128);
         v76 = *(float32x4_t*)(a2 + 144);
         LANES128(v77).n128_u64[0] = 0;

@@ -4,18 +4,28 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_400c80(__int64, __int64, __int64);
-__int64 GameRoutine_461810(__int64, __int64, __int64);
-__int64 GameRoutine_461ae0(__int64 result, float*);
+__int64
+_ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEEC2ERNS1_6ConvexIS3_EES7_(
+    __int64, __int64, __int64);
+__int64
+_ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEEC2ERNS1_6ConvexIS3_EES7_(
+    __int64, __int64, __int64);
+__int64
+_ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEE8addPointERKNS_7PxVec3TIfEE(
+    __int64 result, float*);
 __int64 physx_Gu_ConvexShape_contactFace(float*, float*, float*, float*,
                                          __int64);
 __int64 physx_Gu_FaceClipper_clipNxN(__int64);
 __int64 physx_Gu_makeConvexShape(__int64, __int64, __int64);
-float GameRoutine_400af0(int**, int*, int*);
-float GameRoutine_401960(__int64, float*);
-float GameRoutine_461fa0(__int64, float*, float*);
+float _ZN5physx2Gu9RefGjkEpa6ConvexINS0_11ConvexShapeEEC2ERKS3_RKNS_12PxTransformTIfEE(
+    int**, int*, int*);
+float _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE8addPointERKNS_7PxVec3TIfEE(
+    __int64, float*);
+float _ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEE13computePointsERNS_7PxVec3TIfEES7_(
+    __int64, float*, float*);
 float sqrtf();
-void GameRoutine_400df0(__int64);
+void _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE14computeClosestEv(
+    __int64);
 void physx_Gu_FaceClipper_clip2x2(__int64);
 bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
                                            __int64 a4, float* a5, __int64 a6,
@@ -303,19 +313,22 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
   physx_Gu_makeConvexShape(a2, (__int64)v184, (__int64)v178_.v178),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
   v26 = v20 + (float)(v181_.v182 + v178_.v179);
-  GameRoutine_400af0((int**)&v191_.v191, (int*)v181_.v181, v183),
+  _ZN5physx2Gu9RefGjkEpa6ConvexINS0_11ConvexShapeEEC2ERKS3_RKNS_12PxTransformTIfEE(
+      (int**)&v191_.v191, (int*)v181_.v181, v183),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
-  GameRoutine_400af0((int**)v231_.v231, (int*)v178_.v178, v180),
+  _ZN5physx2Gu9RefGjkEpa6ConvexINS0_11ConvexShapeEEC2ERKS3_RKNS_12PxTransformTIfEE(
+      (int**)v231_.v231, (int*)v178_.v178, v180),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
-  GameRoutine_400c80((__int64)&v223_.v223, (__int64)&v191_.v191,
-                     (__int64)v231_.v231),
+  _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEEC2ERNS1_6ConvexIS3_EES7_(
+      (__int64)&v223_.v223, (__int64)&v191_.v191, (__int64)v231_.v231),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
   v27 = v223_.v223[101];
   if (v27 >= *(float*)(v223_.v224 + 404)) {
     v27 = *(float*)(v223_.v224 + 404);
   }
   v28 = v27 * 0x1.47ae140000000p-7f;
-  GameRoutine_400df0((__int64)&v223_.v223),
+  _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE14computeClosestEv(
+      (__int64)&v223_.v223),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
   v31 = sqrtf(),
   v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -342,7 +355,9 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
       v188_.v188 = -v34;
       v188_.v189 = -v33;
       v188_.v190 = -v35;
-      v37 = GameRoutine_401960((__int64)&v223_.v223, &v188_.v188),
+      v37 =
+          _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE8addPointERKNS_7PxVec3TIfEE(
+              (__int64)&v223_.v223, &v188_.v188),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
       if (v37 >= (float)(v32 - v28)) {
         break;
@@ -351,7 +366,8 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
         v32 = 0x1.fffffe0000000p+127f;
         goto LABEL_71;
       }
-      GameRoutine_400df0((__int64)&v223_.v223),
+      _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE14computeClosestEv(
+          (__int64)&v223_.v223),
           v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
       v32 = sqrtf(),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -445,12 +461,14 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
     goto LABEL_70;
   }
 LABEL_10:
-  GameRoutine_400af0((int**)v231_.v231, (int*)v181_.v181, v183),
+  _ZN5physx2Gu9RefGjkEpa6ConvexINS0_11ConvexShapeEEC2ERKS3_RKNS_12PxTransformTIfEE(
+      (int**)v231_.v231, (int*)v181_.v181, v183),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
-  GameRoutine_400af0((int**)&v223_.v223, (int*)v178_.v178, v180),
+  _ZN5physx2Gu9RefGjkEpa6ConvexINS0_11ConvexShapeEEC2ERKS3_RKNS_12PxTransformTIfEE(
+      (int**)&v223_.v223, (int*)v178_.v178, v180),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
-  GameRoutine_461810((__int64)&v191_.v191, (__int64)v231_.v231,
-                     (__int64)&v223_.v223),
+  _ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEEC2ERNS1_6ConvexIS3_EES7_(
+      (__int64)&v191_.v191, (__int64)v231_.v231, (__int64)&v223_.v223),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
   v39 = v191_.v210;
   if (v191_.v210 != 0) {
@@ -577,7 +595,8 @@ LABEL_10:
       v188_.v188 = v68;
       v188_.v189 = v69;
       v188_.v190 = v70;
-      GameRoutine_461ae0((__int64)&v191_.v191, &v188_.v188),
+      _ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEE8addPointERKNS_7PxVec3TIfEE(
+          (__int64)&v191_.v191, &v188_.v188),
           v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
       if (v73 >= (float)(v71 - v41)) {
         break;
@@ -587,7 +606,8 @@ LABEL_10:
         goto LABEL_14;
       }
     }
-    GameRoutine_461fa0((__int64)&v191_.v191, v187, v186),
+    _ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEE13computePointsERNS_7PxVec3TIfEES7_(
+        (__int64)&v191_.v191, v187, v186),
         v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
     v28 = v187[0];
     v7 = v187[1];

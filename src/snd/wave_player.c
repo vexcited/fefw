@@ -18,7 +18,7 @@ __int64 snd_HandlePtr_unregisterHandle(_QWORD);
 extern __int64* GameData_2134248[3];
 extern __int64* GameData_2134c48[10];
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 WavePlayer_Destructor(_QWORD* a1);
 void WavePlayer_183da0(__int64 a1);
 __int64 WavePlayer_1843e0(__int64 result);
@@ -48,7 +48,7 @@ __int64 WavePlayer_184a90_alt1(__int64 result, __int64 a2, int a3, __int64 a4,
                                float* a7) __asm__("WavePlayer_184a90");
 __int64 WavePlayer_187420(__int64 result, int a2, int a3);
 __attribute__((swiftcall)) void Manager_120450(PSEUDO_X8, __int64, __int64);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_17bcd0(__int64, __int64);
 __int64 snd_fnd_WeakHandle_isValid(__int64*);
 __int64 snd_fnd_WeakHandle_set(__int64, __int64);
@@ -115,7 +115,7 @@ __int64 WavePlayer_17bc10(__int64 a1)
     v4_.v4 = 0;
     v4_.v5 = 0x2000;
     snd_fnd_WeakHandle_set((__int64)&v4_.v4, v3 + 5592);
-    GameRoutine_112180(a1 + 256, (__int64)&v4_.v4);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 256, (__int64)&v4_.v4);
     Manager_120450((void*)((__int64)&v4_.v4), *(_QWORD*)(a1 + 8), v3);
     return GameHr_17bcd0(a1, v3);
   }
@@ -374,7 +374,7 @@ __int64 WavePlayer_Destructor(_QWORD* a1)
 void WavePlayer_183da0(__int64 a1)
 {
   WavePlayer_Destructor(a1 - 5552);
-  GameRoutine_651250((void*)(a1 - 5552), 0x2B98u);
+  _ZdlPvm((void*)(a1 - 5552), 0x2B98u);
 }
 
 __int64 WavePlayer_1843e0(__int64 result)

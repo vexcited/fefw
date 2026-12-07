@@ -7,7 +7,9 @@
 __int64 abs_plt(_QWORD);
 __int64 PxGetBroadcastAllocator(_QWORD);
 __int64 physx_Gu_EdgeList_Destroy_EdgeList(_QWORD);
-__n128 GameRoutine_362560(__int64, int, __int64, __int64, unsigned int);
+__n128
+_ZN5physx6PxSortIjNS_6PxLessIjEENS_21PxReflectionAllocatorIjEEEEvPT_jRKT0_RKT1_j(
+    __int64, int, __int64, __int64, unsigned int);
 extern _UNKNOWN* GameData_2135e78;
 extern __int64 (*GameData_1f88468)();
 extern __int64 (*physx_TriangleMeshBuilder_Destroy_TriangleMeshBuilder_ptr)();

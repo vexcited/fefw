@@ -8,7 +8,8 @@ __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*wld_Object_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_98f290(void);
 _QWORD* Object_Destructor_a8a960(_QWORD* result);
 __int64 Object_a8ade0(__int64 result);
@@ -51,8 +52,8 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void Components_a87260_alt2(__int64, __int64, int) __asm__("Components_a87260");
 void Object_a8ade0_alt1(__int64) __asm__("Object_a8ade0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_a89030_alt1() __asm__("GameRoutine_a89030");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -1012,7 +1013,7 @@ LABEL_38:
           if (v72 != 0) {
             if (v72 >> 61 != 0) {
             LABEL_125:
-              GameRoutine_60a210(result);
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
             }
             v73 = fw_memory_HeapManager_Allocate(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v72, 16, 0);

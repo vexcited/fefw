@@ -8,7 +8,7 @@ __int64 DrawInfo_576a20(_QWORD, _QWORD);
 __int64 GameHr_579180(_QWORD);
 __int64 GameHr_5791a0(_QWORD);
 __int64 GameHr_58c1e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_58c810(_QWORD, _QWORD);
+__int64 _Z15GameStub_58c810mm(_QWORD, _QWORD);
 __int64 DynamicRenderingTexture_Unknown3(__int64 a1, __int64 a2);
 __int64 DynamicRenderingTexture_575e30(__int64 result);
 __int64 DynamicRenderingTexture_575e40(__int64 a1);
@@ -411,7 +411,7 @@ __int64 DynamicRenderingTexture_576440(__int64 a1, __int64 a2, __int64 a3)
 {
   if ((DrawInfo_576a40(a2, *(_QWORD*)(a3 + 32), *(unsigned __int16*)(a3 + 74)) &
        1) != 0) {
-    GameRoutine_58c810(a3, a1);
+    _Z15GameStub_58c810mm(a3, a1);
   }
   DrawInfo_576a20(a2, a1);
   return GameHr_58c1e0(a3, a1, a2);

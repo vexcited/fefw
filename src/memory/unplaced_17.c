@@ -41,7 +41,8 @@ extern __int64 game_GameGlobalData_unknown_;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_hub_ProgressEventView_instance_;
 long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 float memory_17bc5a0(float32x4_t* a1);
 
 float memory_17bc5a0(float32x4_t* a1)
@@ -307,7 +308,7 @@ float memory_17bc5a0(float32x4_t* a1)
       v39 = v79_.v80;
       v40 -= 120;
       if (v79_.v80 == nullptr) {
-        GameRoutine_60a310(0, v42);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v42);
       }
     }
     if (v79_.v80 == &v79_.v79) {

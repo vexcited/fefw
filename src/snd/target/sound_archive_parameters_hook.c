@@ -5,7 +5,7 @@
 extern __int64 (*snd_target_SoundArchiveParametersHook_vtable[])();
 extern __int64 snd_g_memory;
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 SoundArchiveParametersHook_Unknown14(__int64 a1, int a2, __int64 a3);
 _QWORD* SoundArchiveParametersHook_Destructor(_QWORD* result);
 void SoundArchiveParametersHook_DeletingDestructor(_QWORD* a1);
@@ -62,7 +62,7 @@ void SoundArchiveParametersHook_DeletingDestructor(_QWORD* a1)
         (void*)*(_QWORD**)snd_g_memory_ptr[0], *snd_g_memory_ptr[0], v1);
     a1 = v2;
   }
-  GameRoutine_651250(a1, 0x40u);
+  _ZdlPvm(a1, 0x40u);
 }
 
 #pragma GCC visibility pop

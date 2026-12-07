@@ -30,7 +30,7 @@ _DWORD* BasicSound_281a40(_DWORD* result);
 _DWORD* StreamSound_Unknown10(__int64 a1);
 __int64 StreamSoundPlayer_Destructor_alt1(_QWORD*) __asm__(
     "StreamSoundPlayer_Destructor");
-void GameRoutine_6512d0(__int64);
+void _ZdlPvmSt11align_val_t(__int64);
 void StreamSound_Unknown2(_QWORD* a1);
 
 __int64 StreamSound_Unknown3(__int64 a1, unsigned __int64 a2, __int64 a3,
@@ -1259,7 +1259,7 @@ void StreamSound_Unknown2(_QWORD* a1)
 {
   *a1 = GameData_21353b0[0] + 2;
   StreamSoundPlayer_Destructor_alt1(a1 + 96);
-  GameRoutine_6512d0((__int64)a1);
+  _ZdlPvmSt11align_val_t((__int64)a1);
 }
 
 #pragma GCC visibility pop

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_286260(_QWORD, _QWORD);
+__int64 _Z15GameStub_286260mm(_QWORD, _QWORD);
 __int64 SoundArchiveLoader_Destructor(_QWORD);
 extern __int64* GameData_2135270;
 __int64 PlayerHeapDataManager_Destructor(__int64 a1);
@@ -28,7 +28,7 @@ __int64 PlayerHeapDataManager_Destructor(__int64 a1)
   *(_QWORD*)a1 = v1;
   if ((v3 & 1) == 0) {
     *(_WORD*)(a1 + 704) = 256;
-    GameRoutine_286260(a1 + 24, 0);
+    _Z15GameStub_286260mm(a1 + 24, 0);
   }
   return SoundArchiveLoader_Destructor(v2);
 }
@@ -40,7 +40,7 @@ __int64 PlayerHeapDataManager_291500(__int64 result)
 
   if ((*(_BYTE*)(result + 705) & 1) == 0) {
     *(_WORD*)(result + 704) = 256;
-    return GameRoutine_286260(result + 24, 0);
+    return _Z15GameStub_286260mm(result + 24, 0);
   }
   return result;
 }
@@ -67,7 +67,7 @@ __int64 PlayerHeapDataManager_2915a0(__int64 result, __int64 a2)
     *(_DWORD*)(result + 672) = -1;
     *(_DWORD*)(result + 688) = -1;
     *(_QWORD*)(result + 696) = 0;
-    return GameRoutine_286260(result + 24, a2);
+    return _Z15GameStub_286260mm(result + 24, a2);
   }
   return result;
 }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 snd_a2af20(__int64, __int64, const char*, ...);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -62,7 +62,7 @@ __attribute__((swiftcall)) void snd_a2fe30(PSEUDO_X8 x8_, __int64 a1,
   if (a3 == nullptr || *a3 == 0) {
     *(_QWORD*)a9 = 0;
     *(_DWORD*)(a9 + 8) = 0x2000;
-    GameRoutine_112180(a9, (__int64)a2);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(a9, (__int64)a2);
     return;
   }
   GameRoutine_60a020(a1 + 3048, a3);
@@ -144,7 +144,7 @@ LABEL_16:
     }
     snd_play_ff2d0((void*)(handle), (__int64)"overall_ambient", (__int64)v33,
                    a7, 0, 0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f);
-    GameRoutine_112180((__int64)a2, (__int64)v32);
+    _ZN3snd3fnd10WeakHandleaSERKS1_((__int64)a2, (__int64)v32);
     if ((snd_fnd_WeakHandle_isValid(a2) & 1) != 0) {
       v28 = snd_fnd_WeakHandle_get((__int64)a2);
       (*(void (**)(__int64, __int64))(*(_QWORD*)(v28 - 5592) + 632LL))(
@@ -153,7 +153,7 @@ LABEL_16:
   }
   *(_QWORD*)a9 = 0;
   *(_DWORD*)(a9 + 8) = 0x2000;
-  GameRoutine_112180(a9, (__int64)a2);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(a9, (__int64)a2);
   if ((v23 & 1) != 0 && v34_.v36 != nullptr) {
     v29 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

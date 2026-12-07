@@ -7,9 +7,9 @@ __int64 BufferAllocator_5b4b20(__int64, __int64, __int64);
 __int64 BufferAllocator_5b4d20(__int64 result, __int64, char);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 GameHr_5c0280(__int64, __int64, __int64);
-__int64 GameRoutine_5c02b0(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
 __int64 GameHr_5c02d0(__int64, char);
-__int64 GameRoutine_5fc180(_QWORD);
+__int64 _Z15GameStub_5fc180m(_QWORD);
 __int64 GameHr_5fc7e0(__int64*, __int64);
 __int64 nn_5b3d80(__int64, __int64);
 long double nn_5b4190(__int64);
@@ -156,7 +156,7 @@ LABEL_3:
   if (v7 == 0) {
     v7 = nn_5b3d80((__int64)a1, a3);
     if (v7 == 0) {
-      GameRoutine_5c02b0(a1, 2);
+      _Z15GameStub_5c02b0v(a1, 2);
       return 0;
     }
   }
@@ -192,7 +192,7 @@ LABEL_3:
   else {
     v14 = v13;
   }
-  GameRoutine_5fc180(v113);
+  _Z15GameStub_5fc180m(v113);
   HIDWORD(v113[0]) = 68;
   v15 = GameHr_5fc7e0(a2, (__int64)v113);
   v16 = 16LL * v14;

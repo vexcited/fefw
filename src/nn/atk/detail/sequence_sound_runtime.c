@@ -6,11 +6,11 @@ _QWORD* SequenceSoundPlayer_291220(_QWORD* result, __int64);
 __int64 BaseNx_278690(__int64, unsigned int);
 __int64 BaseNx_2832c0(unsigned int*, char);
 __int64 BaseNx_2a1b90(_QWORD);
-__int64 GameRoutine_27ba20(_QWORD, _QWORD);
+__int64 _Z15GameStub_27ba20mm(_QWORD, _QWORD);
 __int64 MmlParser_28d400(__int64, unsigned int, unsigned int*);
 __int64 GameHr_290a80(_QWORD);
-__int64 GameRoutine_2912d0(_QWORD);
-__int64 GameRoutine_2912e0(_QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_2912d0m(_QWORD);
+__int64 _Z15GameStub_2912e0m(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a4d20(_QWORD);
 __int64 SequenceNoteOnCallback_291fa0(_QWORD);
 __int64 SequenceNoteOnCallback_292160(_QWORD, _QWORD);
@@ -195,7 +195,7 @@ __int64 SequenceSoundRuntime_292c10(__int64 a1, __int64 a2, __int64 a3,
     goto LABEL_7;
   }
 LABEL_9:
-  v19 = GameRoutine_27ba20(a5, *a6);
+  v19 = _Z15GameStub_27ba20mm(a5, *a6);
   *(_QWORD*)a2 = v19;
   if (a7 != nullptr) {
     v20 = *a7;
@@ -207,10 +207,10 @@ LABEL_9:
     SequenceSoundPlayer_291220(v24, v19);
     v21 = a7[1];
     if (v21 != 0) {
-      if ((GameRoutine_2912e0(v24, v21, a2 + 8) & 1) == 0) {
+      if ((_Z15GameStub_2912e0m(v24, v21, a2 + 8) & 1) == 0) {
         return 16;
       }
-      v22 = GameRoutine_2912d0(v24);
+      v22 = _Z15GameStub_2912d0m(v24);
       *(_DWORD*)(a2 + 8) =
           MmlParser_28d400(v22, *(_DWORD*)(a2 + 8), (unsigned int*)(a2 + 12));
     }

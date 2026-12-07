@@ -4,7 +4,9 @@
 
 __attribute__((swiftcall)) void physx_NpScene_getFlags(PSEUDO_X8, _QWORD);
 __int64 GameHr_2d0970(_QWORD, _QWORD);
-__int64 GameRoutine_2d18c0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN5physx19NpRigidBodyTemplateINS_14PxRigidDynamicEE15addSpatialForceEPKNS_7PxVec3TIfEES6_NS_11PxForceMode4EnumE(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PxGetFoundation(_QWORD);
 __int64 physx_Sc_BodyCore_isSleeping(_QWORD, long double);
 __int64 physx_Sc_BodyCore_setWakeCounter(_QWORD, _QWORD, long double);

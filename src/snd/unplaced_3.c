@@ -2,16 +2,20 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void snd_BGM_getFirstHandle(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void wld_map_c21180(PSEUDO_X8, __int64, unsigned int,
                                                __int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* snd_data_getAnimeSoundData(int);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_190200(__int64, char*);
 __int64 GameHr_190240(__int64);
-__int64 GameRoutine_1905a40(__int64*, __int64, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+    __int64*, __int64, unsigned __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 snd_BGM_getFirstName(__int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -136,8 +140,8 @@ void snd_a30190(__int64 a1, __int64 a2, __int64 a3)
           SpineModel_64dde0(&v42_.v42, v21, v19);
         }
         else if ((*(_BYTE*)(a1 + 3104) & 1) != 0) {
-          GameRoutine_64df20(&v42_.v42, *(_QWORD*)(a1 + 3120),
-                             *(_QWORD*)(a1 + 3112));
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+              &v42_.v42, *(_QWORD*)(a1 + 3120), *(_QWORD*)(a1 + 3112));
         }
         else {
           v20 = *(_QWORD*)(a1 + 3112);
@@ -486,7 +490,8 @@ void snd_1905280(unsigned __int64* a1)
       v66_.v67 = 0x2000;
       v59_.v61 = *v15;
       if ((v70_.v70 & 1) != 0) {
-        GameRoutine_1905a40(v59_.v59, (__int64)v70_.v72, v70_.v71);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
+            v59_.v59, (__int64)v70_.v72, v70_.v71);
       }
       else {
         v59_.v59[0] = v70_.v70;
@@ -514,7 +519,7 @@ void snd_1905280(unsigned __int64* a1)
         *(float*)(v31 + 32) = v59_.v65;
         *(_QWORD*)(v31 + 16) = v18;
         *(_QWORD*)(v31 + 24) = v19;
-        GameRoutine_112180(v31 + 40, (__int64)&v66_.v66);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v31 + 40, (__int64)&v66_.v66);
         v20 = v31 + 56;
       }
       else {
@@ -549,7 +554,7 @@ void snd_1905280(unsigned __int64* a1)
         *(float*)(v39 + 32) = v43;
         *(_QWORD*)(v39 + 16) = v42;
         *(_QWORD*)(v39 + 24) = v41;
-        GameRoutine_112180(v39 + 40, (__int64)&v66_.v66);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v39 + 40, (__int64)&v66_.v66);
         v46 = v16 + 2;
         v45 = v16[2];
         v44 = v46[1];
@@ -568,7 +573,7 @@ void snd_1905280(unsigned __int64* a1)
             *(_DWORD*)(v52 - 8) = v51;
             *(_QWORD*)(v52 - 24) = v49;
             *(_QWORD*)(v52 - 16) = v50;
-            GameRoutine_112180(v52, v45 + 40);
+            _ZN3snd3fnd10WeakHandleaSERKS1_(v52, v45 + 40);
             v45 += 56LL;
             v48 = v52 + 16;
           } while (v45 != v44);

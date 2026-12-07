@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e8510(_QWORD, _QWORD);
+__int64 _ZN3snd4Game9setEffectEPKc(_QWORD, _QWORD);
 __int64 as_string_c_str(_QWORD);
 extern __int64 as_g_script_manager;
 extern __int64 as_g_thread_info;
@@ -21,7 +21,7 @@ _QWORD* snd_effect_Setup(__int64 a1)
 
   v1 = game_sound_g_game_sound;
   v2 = as_string_c_str(a1);
-  GameRoutine_e8510(v1, v2);
+  _ZN3snd4Game9setEffectEPKc(v1, v2);
   v3 = as_g_script_manager;
   v4 = *(
       _QWORD*)(v3 +

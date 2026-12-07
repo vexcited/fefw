@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_5b2ba0(__int64);
-__int64 GameRoutine_5c02b0(_QWORD, _QWORD);
-__int64 GameRoutine_5c02c0(_QWORD);
+__int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02c0v(_QWORD);
 __int64 GameHr_5c55e0(__int64 result, int);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;
 bool nn_5b3210(unsigned __int8*, __int64, __int64);
-int* GameRoutine_5c52e0();
+int* _Z15GameStub_5c52e0v();
 __int64 nn_5b2f80(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5,
                   __int64 a6, __int64 a7);
 
@@ -62,11 +62,11 @@ __int64 nn_5b2f80(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5,
   *(_OWORD*)(a1 + 944) = (__typeof__(*(_OWORD*)(a1 + 944))){0};
   if (*(_BYTE*)(a4 + 4) == 1 && *(_BYTE*)(*(_QWORD*)(a4 + 16) + 2020LL) == 0 &&
       *(_QWORD*)(a4 + 824) != 0 && (*(_DWORD*)(a4 + 816) & 0xFFFFFFFE) == 2) {
-    GameRoutine_5c02c0("Lightweight child emitter and history based stripe "
-                       "cannot be combined.\n"),
+    _Z15GameStub_5c02c0v("Lightweight child emitter and history based stripe "
+                         "cannot be combined.\n"),
         v22 = COERCE_AS(__typeof__(v22),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    GameRoutine_5c02b0(a1, 0x20000),
+    _Z15GameStub_5c02b0v(a1, 0x20000),
         v22 = COERCE_AS(__typeof__(v22),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     goto LABEL_20;
@@ -100,7 +100,7 @@ __int64 nn_5b2f80(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5,
   *(_DWORD*)(a1 + 64) = -1;
   *(_WORD*)(a1 + 1724) = 256;
   *(_BYTE*)(a1 + 10) = 1;
-  v15 = GameRoutine_5c52e0(),
+  v15 = _Z15GameStub_5c52e0v(),
   v22 = COERCE_AS(__typeof__(v22),
                   PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v16 = *(_QWORD*)(a1 + 160);

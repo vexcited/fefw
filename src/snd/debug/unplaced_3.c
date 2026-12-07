@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameHr_a46540(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -251,7 +253,8 @@ LABEL_13:
       goto LABEL_33;
     }
   LABEL_25:
-    GameRoutine_64df20(&v41_.v41, (__int64)v38_.v40, v38_.v39);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        &v41_.v41, (__int64)v38_.v40, v38_.v39);
     if ((v38_.v38 & 1) != 0) {
       goto LABEL_29;
     }

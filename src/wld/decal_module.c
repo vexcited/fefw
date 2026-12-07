@@ -20,7 +20,8 @@ extern __int64 (*GameData_1fc0ff0[])();
 extern __int64 (*wld_DecalModule_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a932b0(void);
 void __attribute__((noreturn)) GameRoutine_a932f0(void);
 __int64 DecalModule_Destructor(_QWORD* a1);
@@ -344,7 +345,7 @@ __int64* DecalModule_a92840(__int64* result, _QWORD* a2)
     }
     if (v13 != 0) {
       if (v13 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v14 = a2;
       v15 = fw_memory_HeapManager_Allocate(
@@ -859,7 +860,7 @@ LABEL_16:
     }
     if (v15 != 0) {
       if (v15 >> 61 != 0) {
-        GameRoutine_60a210(a1);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(a1);
       }
       v16 = a1;
       v17 = a2;

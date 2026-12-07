@@ -6,9 +6,9 @@ _QWORD* WaveMultiStreamPlayer_180a30(_QWORD* result, int, __int64);
 _QWORD* WaveMultiStreamPlayer_180ae0(_QWORD* result, int, unsigned int,
                                      unsigned int, __int64);
 __int64 Crc32List_11ec20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameRoutine_145700(_QWORD);
-__int64 GameRoutine_182d20(_QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle4castINS_21WaveMultiStreamPlayerEEEPT_v(_QWORD);
 __int64 GameHr_f7060(_QWORD);
 __int64 WaveMultiStreamPlayer_1804a0(__int64);
 __int64 WaveMultiStreamPlayer_180660(__int64, int, unsigned int);
@@ -56,7 +56,9 @@ __attribute__((swiftcall)) void
 Manager_11ea40(PSEUDO_X8, __int64 result, __int64, unsigned int, unsigned int);
 __int64 Actor_101c40(__int64 result, float);
 __int64 Crc32List_11ed40(__int64, int*);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 GameRoutine_180c80(_QWORD, _QWORD);
 __int64 Voice_1449c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 WavePlayer_187420_alt1(__int64 result, int,
@@ -84,7 +86,8 @@ __int64 WaveMultiVoice_Unknown21(__int64 a1);
 _QWORD* snd_WaveMultiStreamPlayer_setVariable_alt1(
     _QWORD* result, int, __int64,
     float) __asm__("snd_WaveMultiStreamPlayer_setVariable");
-__int64* GameRoutine_182d20_alt1(__int64) __asm__("GameRoutine_182d20");
+__int64* GameRoutine_182d20_alt1(__int64) __asm__(
+    "_ZNK3snd3fnd10WeakHandle4castINS_21WaveMultiStreamPlayerEEEPT_v");
 __int64 GameHr_180c80(__int64, __int64);
 __int64 Voice_1449c0_alt1(_QWORD*, __int64, __int64, __int64,
                           __int64) __asm__("Voice_1449c0");

@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_18d0d60(PSEUDO_X8, _QWORD* result,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj13EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
+    PSEUDO_X8, _QWORD* result, _QWORD*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_18d1570(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -26,7 +27,8 @@ __int64 omovie_18d0c60(_QWORD* a1, __int64* a2)
   } v11_;
 
   v2 = *a2;
-  GameRoutine_18d0d60((void*)((__int64)&v11_.v11), a1, a2);
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj13EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
+      (void*)((__int64)&v11_.v11), a1, a2);
   v3 = v11_.v11;
   v11_.v11 = 0;
   if (v3 != 0) {

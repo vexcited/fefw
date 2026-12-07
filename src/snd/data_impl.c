@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 extern __int64 GameData_2178de0;
 extern __int64 GameData_2178de8;
 extern __int64* snd_g_memory_ptr[2];
@@ -63,7 +63,7 @@ __int64 Data_edfe0(__int64* a1, __int64 a2)
     v15 = v13 + 16 * v12;
     *(_QWORD*)v14 = 0;
     *(_DWORD*)(v14 + 8) = 0x2000;
-    GameRoutine_112180(v14, a2);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v14, a2);
     v16 = *a1;
     v17 = a1[1];
     v5 = v14 + 16;
@@ -74,7 +74,7 @@ __int64 Data_edfe0(__int64* a1, __int64 a2)
       do {
         *(_QWORD*)v20 = 0;
         *(_DWORD*)(v20 + 8) = 0x2000;
-        GameRoutine_112180(v20, v16);
+        _ZN3snd3fnd10WeakHandleaSERKS1_(v20, v16);
         v16 += 16;
         v20 += 16;
       } while (v16 != v17);
@@ -90,7 +90,7 @@ __int64 Data_edfe0(__int64* a1, __int64 a2)
   else {
     *(_QWORD*)v3 = 0;
     *(_DWORD*)(v3 + 8) = 0x2000;
-    GameRoutine_112180(v3, a2);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v3, a2);
     v5 = v3 + 16;
   }
   a1[1] = v5;

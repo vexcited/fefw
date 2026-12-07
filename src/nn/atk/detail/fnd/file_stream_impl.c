@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2b3520(__int64);
+__int64 _Z15GameStub_2b3520m(__int64);
 __int64 GameRoutine_2b3860(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b3f60(_QWORD);
 __int64 GameHr_2b3fb0(_QWORD);
@@ -209,7 +209,7 @@ __int64 FileStreamImpl_2b3740(__int64 a1, __int64 a2, __int64 a3, int* a4)
   int v10;
   __int64 v12;
 
-  GameRoutine_2b3520(a1);
+  _Z15GameStub_2b3520m(a1);
   v8 = *(_QWORD*)(a1 + 8);
   v9 = *(_QWORD*)(a1 + 32);
   v12 = 0;
@@ -236,7 +236,7 @@ __int64 FileStreamImpl_2b37d0(_QWORD* a1, __int64 a2, __int64 a3, int* a4)
   int v10;
   int v12;
 
-  GameRoutine_2b3520((__int64)a1);
+  _Z15GameStub_2b3520m((__int64)a1);
   v8 = a1[1];
   v9 = a1[4];
   v12 = 0;

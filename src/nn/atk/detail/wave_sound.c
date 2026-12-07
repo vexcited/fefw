@@ -10,13 +10,13 @@ __int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a0e80(_QWORD, _QWORD);
 __int64 GameHr_2a1860(void);
 __int64 GameHr_2a1b90(_QWORD);
-__int64 GameRoutine_2a2000(_QWORD);
-__int64 GameRoutine_2a2010(_QWORD);
+__int64 _Z15GameStub_2a2000m(_QWORD);
+__int64 _Z15GameStub_2a2010m(_QWORD);
 __int64 GameRoutine_2acf30(_QWORD);
 __int64 WaveSoundPlayer_2ad6b0(_QWORD, _QWORD);
 extern __int64 (*nn_atk_detail_BasicSound_vtable[])();
 extern __int64 GameData_2135490[4];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 WaveSound_Unknown3(__int64 a1, unsigned __int64 a2, __int64 a3);
 __int64 WaveSound_Unknown4(__int64 result, __int64 a2);
 __int64 WaveSound_2ac1a0_alt1(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
@@ -412,10 +412,10 @@ __int64 WaveSound_2ac660(__int64 a1, char a2)
     return 0;
   }
   v4 = GameHr_2a1b90(a1);
-  GameRoutine_2a2000(v4);
+  _Z15GameStub_2a2000m(v4);
   v5 = WaveSoundPlayer_2ad6b0(a1 + 592, a2 & 1);
   v6 = GameHr_2a1b90(v5);
-  GameRoutine_2a2010(v6);
+  _Z15GameStub_2a2010m(v6);
   return v5;
 }
 
@@ -434,7 +434,7 @@ void WaveSound_Unknown2(_QWORD* a1)
 {
   *a1 = GameData_2135490[0] + 16;
   GameRoutine_2acf30(a1 + 74);
-  GameRoutine_651250(a1, 0x408u);
+  _ZdlPvm(a1, 0x408u);
 }
 
 bool WaveSound_Unknown5(_BYTE* a1)

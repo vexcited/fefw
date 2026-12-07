@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 _QWORD* llvm_libcxx_21_libcxx_include___vector_d9e140(float*, unsigned __int8*,
                                                       __int64, __int64**);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -33,7 +35,7 @@ extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_gameui_footer_animations_;
 float LayoutAccessor_15638b0(__int64*, const char*, char);
 unsigned __int64 strlen_plt(const char*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_874520();
 void __attribute__((noreturn)) String_60a1d0();
 void game_templates_156e100(__int64*);
@@ -189,7 +191,7 @@ void ui_1566440(__int64 a1, char a2)
       }
       if (v16 != 0) {
         if (v16 > 0x666666666666666LL) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v17 = fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 40 * v16,
                                              16, 0);
@@ -325,7 +327,8 @@ void ui_1566440(__int64 a1, char a2)
             if (v58 != &f_.v82) {
               if ((*(_BYTE*)v58 & 1) == 0) {
                 if ((f_.v82 & 1) != 0) {
-                  GameRoutine_64df20(v58, (__int64)f_.v84, f_.v83);
+                  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                      v58, (__int64)f_.v84, f_.v83);
                   if ((f_.v79 & 1) == 0) {
                     goto LABEL_93;
                   }
@@ -448,7 +451,8 @@ void ui_1566440(__int64 a1, char a2)
             if (v67 != &f_.v82) {
               if ((*(_BYTE*)v67 & 1) == 0) {
                 if ((f_.v82 & 1) != 0) {
-                  GameRoutine_64df20(v67, (__int64)f_.v84, f_.v83);
+                  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+                      v67, (__int64)f_.v84, f_.v83);
                   if ((f_.v79 & 1) != 0) {
                     goto LABEL_123;
                   }

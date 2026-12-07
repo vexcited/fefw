@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_277cf0(_QWORD, float);
-__int64 GameRoutine_277d00(_QWORD, float);
-__int64 GameRoutine_277d10(_QWORD, float);
-__int64 GameRoutine_277d20(_QWORD, float);
-__int64 GameRoutine_277d30(_QWORD, float);
+__int64 _Z15GameStub_277cf0mf(_QWORD, float);
+__int64 _Z15GameStub_277d00mf(_QWORD, float);
+__int64 _Z15GameStub_277d10mf(_QWORD, float);
+__int64 _Z15GameStub_277d20mf(_QWORD, float);
+__int64 _Z15GameStub_277d30mf(_QWORD, float);
 __int64 GameHr_2a1b90(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
@@ -79,7 +79,7 @@ __n128 Sound3DListenerNX_Unknown2(__int64 a1, float a2)
 
   v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
-  v5 = GameRoutine_277d20(*(_QWORD*)(a1 + 16), a2);
+  v5 = _Z15GameStub_277d20mf(*(_QWORD*)(a1 + 16), a2);
   v6 = GameHr_2a1b90(v5);
   return nn_os_UnlockMutex(v6 + 840);
 }
@@ -92,7 +92,7 @@ __n128 Sound3DListenerNX_Unknown3(__int64 a1, float a2)
 
   v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
-  v5 = GameRoutine_277d30(*(_QWORD*)(a1 + 16), a2);
+  v5 = _Z15GameStub_277d30mf(*(_QWORD*)(a1 + 16), a2);
   v6 = GameHr_2a1b90(v5);
   return nn_os_UnlockMutex(v6 + 840);
 }
@@ -105,7 +105,7 @@ __n128 Sound3DListenerNX_Unknown4(__int64 a1, float a2)
 
   v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
-  v5 = GameRoutine_277cf0(*(_QWORD*)(a1 + 16), a2);
+  v5 = _Z15GameStub_277cf0mf(*(_QWORD*)(a1 + 16), a2);
   v6 = GameHr_2a1b90(v5);
   return nn_os_UnlockMutex(v6 + 840);
 }
@@ -118,7 +118,7 @@ __n128 Sound3DListenerNX_Unknown5(__int64 a1, float a2)
 
   v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
-  v5 = GameRoutine_277d00(*(_QWORD*)(a1 + 16), a2);
+  v5 = _Z15GameStub_277d00mf(*(_QWORD*)(a1 + 16), a2);
   v6 = GameHr_2a1b90(v5);
   return nn_os_UnlockMutex(v6 + 840);
 }
@@ -131,7 +131,7 @@ __n128 Sound3DListenerNX_Unknown6(__int64 a1, float a2)
 
   v4 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v4 + 840);
-  v5 = GameRoutine_277d10(*(_QWORD*)(a1 + 16), a2);
+  v5 = _Z15GameStub_277d10mf(*(_QWORD*)(a1 + 16), a2);
   v6 = GameHr_2a1b90(v5);
   return nn_os_UnlockMutex(v6 + 840);
 }

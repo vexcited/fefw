@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1679b0(_QWORD*);
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 void FxBase_167ab0(__int64 a1);
 __int64 snd_HandlePtr_unregisterHandle(_QWORD);
 __int64 snd_Obj_Destroy_Obj_126190(_QWORD*);
@@ -30,7 +30,7 @@ __int64 FxBase_1679b0(_QWORD* a1)
 void FxBase_167ab0(__int64 a1)
 {
   GameRoutine_1679b0((_QWORD*)(a1 - 5592));
-  GameRoutine_651250((void*)(a1 - 5592), 0x1630u);
+  _ZdlPvm((void*)(a1 - 5592), 0x1630u);
 }
 
 #pragma GCC visibility pop

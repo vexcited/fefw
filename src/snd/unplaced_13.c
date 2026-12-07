@@ -7,7 +7,7 @@
 __attribute__((swiftcall)) void
 SeqVoice_1305a0(PSEUDO_X8, __int64, int, __int64, __int64, _DWORD*, char);
 __int64 Crc32List_1212c0(__int64, unsigned __int8*);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_13fd90(__int64 result);
 __int64 VibVoice_1420e0(__int64 result);
 __int64 Voice_145cc0(__int64, __int64);
@@ -176,7 +176,7 @@ __int64 snd_129560(__int64 result)
               104LL * *(unsigned __int8*)(*(_QWORD*)v9 + *(int*)(v9 + 28)),
           (_DWORD*)(v2 + 5788), 0),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w"));
-      GameRoutine_112180(*(_QWORD*)(v2 + 6104), (__int64)v13),
+      _ZN3snd3fnd10WeakHandleaSERKS1_(*(_QWORD*)(v2 + 6104), (__int64)v13),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w"));
     }
     *(_DWORD*)(v2 + 5792) = 8;

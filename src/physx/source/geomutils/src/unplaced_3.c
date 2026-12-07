@@ -4,8 +4,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_417e00(__int64, __int64, __int64, __int64, __int64, __int64,
-                           __int64, __int64, __int64);
+__int64
+_ZN5physx2Gu14gjkPenetrationINS0_11LocalConvexINS0_8CapsuleVEEENS2_INS0_11ConvexHullVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSK_RhRNS0_9GjkOutputE(
+    __int64, __int64, __int64, __int64, __int64, __int64, __int64, __int64,
+    __int64);
 __int64 physx_Gu_epaPenetration(__int64, __int64*, unsigned __int8*,
                                 unsigned __int8*, unsigned int, char, __int64,
                                 double);
@@ -133,10 +135,11 @@ bool physx_source_geomutils_src_412160(float32x4_t* a1, __int64* a2,
       v50_.v53 = v34;
       v49[0] = (char*)GameData_2135c58 + 16;
       v49[1] = v21;
-      if ((unsigned int)GameRoutine_417e00(
-              (__int64)v50_.v50, (__int64)v49, (__int64)a3, (__int64)&v62, 0,
-              (__int64)v60_.v61, (__int64)v60_.v60, (__int64)v56_.v59,
-              (__int64)v56_.v56) == 5 &&
+      if ((unsigned int)
+                  _ZN5physx2Gu14gjkPenetrationINS0_11LocalConvexINS0_8CapsuleVEEENS2_INS0_11ConvexHullVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSK_RhRNS0_9GjkOutputE(
+                      (__int64)v50_.v50, (__int64)v49, (__int64)a3,
+                      (__int64)&v62, 0, (__int64)v60_.v61, (__int64)v60_.v60,
+                      (__int64)v56_.v59, (__int64)v56_.v56) == 5 &&
           (unsigned int)physx_Gu_epaPenetration(
               (__int64)a1, a2, v60_.v61, v60_.v60, (unsigned __int8)v56_.v59[0],
               0, (__int64)v56_.v56, 0x1.000003f800000p-7) -

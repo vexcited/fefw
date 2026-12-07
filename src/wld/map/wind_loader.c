@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_a934d0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void Layout_c1d100(PSEUDO_X8, __int64 result,
                                               unsigned __int64, __int64,
                                               unsigned __int64);
@@ -21,7 +23,8 @@ __int64 memset(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-bool GameRoutine_c05690(_QWORD*, __int64);
+bool _Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+    _QWORD*, __int64);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern __int128 GameData_1a83440;
 extern __int64 (*GameData_1fbf780[])();
@@ -48,7 +51,9 @@ __int64 GameRoutine_2020_alt1(_QWORD, _QWORD) __asm__("GameRoutine_2020");
 __int64 GameRoutine_21c0_alt1(_QWORD, _QWORD) __asm__("GameRoutine_21c0");
 __int64 GameRoutine_60a060_alt1(_QWORD, _QWORD,
                                 _QWORD) __asm__("GameRoutine_60a060");
-__int64 GameRoutine_c05690_alt1(_QWORD, _QWORD) __asm__("GameRoutine_c05690");
+__int64 GameRoutine_c05690_alt1(_QWORD, _QWORD) __asm__(
+    "_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
 __int64 Value_2500_alt1(_QWORD, _QWORD, _QWORD) __asm__("Value_2500");
 __int64 WindLoader_c734b0_alt1(_QWORD, _QWORD) __asm__("WindLoader_c734b0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -76,7 +81,9 @@ unsigned __int64 Value_2500_alt2(__int64*, __int64,
 void WindLoader_c734b0_alt2(__int64**, __int64*) __asm__("WindLoader_c734b0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-bool GameRoutine_c05690_alt2(__int64**, __int64) __asm__("GameRoutine_c05690");
+bool GameRoutine_c05690_alt2(__int64**, __int64) __asm__(
+    "_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_"
+    "traitsIcEENS1_9allocatorIcEEEE");
 void WindLoader_c72c80_alt1(_QWORD*, __int64, unsigned __int64, __int64,
                             unsigned __int64) __asm__("WindLoader_c72c80");
 void wld_map_WindLoader_create(int8x16_t* a1, __int64 a2, unsigned __int64 a3,
@@ -164,7 +171,8 @@ void wld_map_WindLoader_create(int8x16_t* a1, __int64 a2, unsigned __int64 a3,
   v50_.v50 = GameData_1fd2c20;
   v50_.v51 = (unsigned __int64)a1;
   v50_.v54 = (__int64*)&v50_.v50;
-  GameRoutine_a934d0(&v50_.v50, v13);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+      &v50_.v50, v13);
   if (v50_.v54 == (__int64*)&v50_.v50) {
     v14 = 32;
     goto LABEL_8;
@@ -851,7 +859,8 @@ __int64 wld_map_WindLoader_create_lambda0_Invoke(__int64 result, __int64* a2)
     v44_.v47 = v4 + 2;
     *(_DWORD*)((char*)&v44_.v44 + 1) = 1936876918;
     HIDWORD(v44_.v44) = 1852795251;
-    if (GameRoutine_c05690(&v37, (__int64)&v44_.v44)) {
+    if (_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
+            &v37, (__int64)&v44_.v44)) {
       timeline_21c0(v37, (unsigned int*)v44_.v47);
     }
     if ((v44_.v44 & 1) != 0 && v44_.v46 != nullptr) {

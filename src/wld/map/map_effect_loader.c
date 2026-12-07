@@ -18,7 +18,9 @@ __int64 GameHr_18df040(_QWORD);
 __int64 GameHr_198de80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_198e090(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 GameHr_a81a70(_QWORD, _QWORD);
 __int64 AnimLayerCtrlModule_ce4320(_QWORD, _QWORD, _QWORD);
 __int64 ObjectBuildCreate_c23160(_QWORD);
@@ -30,7 +32,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn)) GameRoutine_198de60(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_66df80(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
@@ -529,7 +532,8 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           v160_.v176 = v157_.v159;
           goto LABEL_50;
         }
-        GameRoutine_64df20(&v160_.v174, v157_.v159, v157_.v158);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            &v160_.v174, v157_.v159, v157_.v158);
         if ((v157_.v157 & 1) != 0) {
           goto LABEL_46;
         }
@@ -600,7 +604,8 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           v160_.v179 = v157_.v159;
           goto LABEL_78;
         }
-        GameRoutine_64df20(&v160_.v177, v157_.v159, v157_.v158);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            &v160_.v177, v157_.v159, v157_.v158);
         if ((v157_.v157 & 1) != 0) {
           goto LABEL_74;
         }
@@ -671,7 +676,8 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           v160_.v182 = v157_.v159;
           goto LABEL_106;
         }
-        GameRoutine_64df20(&v160_.v180, v157_.v159, v157_.v158);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            &v160_.v180, v157_.v159, v157_.v158);
         if ((v157_.v157 & 1) != 0) {
           goto LABEL_102;
         }
@@ -742,7 +748,8 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           v160_.v185 = v157_.v159;
           goto LABEL_134;
         }
-        GameRoutine_64df20(&v160_.v183, v157_.v159, v157_.v158);
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            &v160_.v183, v157_.v159, v157_.v158);
         if ((v157_.v157 & 1) != 0) {
           goto LABEL_130;
         }
@@ -806,7 +813,8 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           }
         }
         else if ((v157_.v157 & 1) != 0) {
-          GameRoutine_64df20(&v160_.v186, v157_.v159, v157_.v158);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+              &v160_.v186, v157_.v159, v157_.v158);
           if ((v157_.v157 & 1) != 0) {
             goto LABEL_158;
           }
@@ -954,7 +962,7 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
             if (v100 != 0) {
               if (v100 >> 62 != 0) {
               LABEL_313:
-                GameRoutine_60a210(result);
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
               }
               v101 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v100, 16, 0);

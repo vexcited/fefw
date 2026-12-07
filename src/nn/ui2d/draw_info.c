@@ -25,7 +25,7 @@ long double DrawInfo_576b20(__int64 a1, __int64 a2);
 long double DrawInfo_576b40(__int64 a1, __int64 a2);
 __int64* DrawInfo_Destructor();
 __int64 GameHr_5fcb50(_QWORD);
-__int64 GameRoutine_5fcb70(_QWORD);
+__int64 _Z15GameStub_5fcb70v(_QWORD);
 extern _UNKNOWN** GameData_2136818[3];
 extern _UNKNOWN** GameData_2136820[2];
 extern _UNKNOWN** GameData_2136828;
@@ -74,7 +74,7 @@ __int64 DrawInfo_55dc90(__int64 result)
     v2 = *(_QWORD*)(result + 8);
     v3 = result;
     if (v2 != 0) {
-      result = GameRoutine_5fcb70(v2 + 72LL * v1);
+      result = _Z15GameStub_5fcb70v(v2 + 72LL * v1);
     }
     *(_QWORD*)(v3 + 56) = 0;
     *(_DWORD*)(v3 + 44) = -1;

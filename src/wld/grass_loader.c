@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a934d0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1fd1508[])();
@@ -12,7 +14,9 @@ extern __int64* GameData_212e340[2];
 __int64 wld_GrassLoader_GrassLoader(__int64 a1, __int64 a2, __int64 a3,
                                     __int64 a4);
 _QWORD* GameRoutine_ad69c0(_QWORD*);
-_QWORD* GameRoutine_c032b0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+    _QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, __int64, unsigned __int64,
                                            __int64);
 __int64 ElfFile_631220(__int64*, __int64);
@@ -27,7 +31,7 @@ __int64 strlen(_QWORD);
 __int64 wld_map_Layout_Internal_LoadMapModelFile(__int64, __int64,
                                                  unsigned __int64, char);
 extern _UNKNOWN GameData_1fd1588;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_c05650();
 void __attribute__((noreturn)) GameRoutine_c05670();
 __int64 wld_GrassLoader_GrassLoader_lambda0_Invoke_alt1(
@@ -41,7 +45,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_ad69c0(_QWORD*);
-void GameRoutine_c032b0_alt1(__int64*, _QWORD*) __asm__("GameRoutine_c032b0");
+void GameRoutine_c032b0_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_"
+    "9allocatorIS5_EEE9push_backB8nn210108EOS5_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2);
@@ -84,7 +90,8 @@ __int64 wld_GrassLoader_GrassLoader(__int64 a1, __int64 a2, __int64 a3,
   v7[1] = 0;
   v15_.v15[0] = GameData_1fd1508;
   v15_.v15[1] = a1;
-  GameRoutine_a934d0(v15_.v15, v7 + 4);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+      v15_.v15, v7 + 4);
   if (v15_.v16 == v15_.v15) {
     v9 = 32;
   }
@@ -299,7 +306,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
           }
           if (v39 >> 60 != 0) {
           LABEL_72:
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v40 = v29;
           v41 = fw_memory_HeapManager_Allocate_alt1(*v21, 16 * v39, 16, 0);

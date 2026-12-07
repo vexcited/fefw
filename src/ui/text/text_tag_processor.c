@@ -11,7 +11,7 @@ __int64 GameHr_1909c50(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_55c2c0(_QWORD);
 __int64 GameHr_561000(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_561100(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5612a0(void);
+__int64 _Z15GameStub_5612a0v(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(long double, double);
@@ -20,7 +20,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 float GameHr_55c240(_QWORD);
 float GameHr_55c280(_QWORD);
 void __attribute__((noreturn)) GameRoutine_190af40(void);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 TextTagProcessor_Unknown6(__int64 a1, _DWORD** a2);
 __int64 TextTagProcessor_Unknown4_alt1(
     _QWORD* a1, __int64 a2, __int64* a3,
@@ -44,14 +45,14 @@ void GameHr_1909ba0(__int64, __int64, __int64, __int64);
 void TextTagProcessor_1909c50(__int64, unsigned int, __int64);
 void __attribute__((noreturn))
 GameRoutine_190af40_alt1() __asm__("GameRoutine_190af40");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 TextTagProcessor_Unknown4_alt2(_QWORD* a1, __int64 a2, __int64 a3,
                                        int a4);
-__int64 GameRoutine_560fc0(_QWORD);
-__int64 GameRoutine_5662e0(_QWORD);
+__int64 _Z15GameStub_560fc0v(_QWORD);
+__int64 _Z15GameStub_5662e0v(_QWORD);
 extern __int64 (*GameData_210fc28[])();
 extern __int64 (*GameData_210fcc8[])();
 extern __int64 (*GameData_210fd68[])();
@@ -66,7 +67,7 @@ __attribute__((swiftcall)) void
 TextTagProcessor_1908f00(PSEUDO_X8 x8_, __int64 a1, __int64 a2);
 __attribute__((swiftcall)) void
 TextTagProcessor_19091a0(PSEUDO_X8 x8_, __int64 a1, __int64 a2);
-__int64 GameRoutine_1905b00();
+__int64 _Z16GameStub_1905b00v();
 extern __int64 (*GameData_210fb78[])();
 __attribute__((swiftcall)) void
 TextTagProcessor_19089c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2);
@@ -172,8 +173,8 @@ LABEL_16:
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v12, v11);
     }
   }
-  GameRoutine_5662e0(a1 + 8);
-  return GameRoutine_560fc0(a1);
+  _Z15GameStub_5662e0v(a1 + 8);
+  return _Z15GameStub_560fc0v(a1);
 }
 
 __attribute__((swiftcall)) void TextTagProcessor_19089c0(PSEUDO_X8 x8_,
@@ -236,7 +237,7 @@ __attribute__((swiftcall)) void TextTagProcessor_19089c0(PSEUDO_X8 x8_,
     }
   LABEL_11:
     v19_.v19[0] = GameData_210fb78;
-    v19_.v19[1] = GameRoutine_1905b00;
+    v19_.v19[1] = _Z16GameStub_1905b00v;
     v8 = v19_.v19;
     v19_.v20 = v19_.v19;
   LABEL_12:
@@ -980,7 +981,7 @@ __int64 TextTagProcessor_Unknown6(__int64 a1, _DWORD** a2)
   else {
     *(_WORD*)(a1 + 152) = 0;
   }
-  return GameRoutine_5612a0();
+  return _Z15GameStub_5612a0v();
 }
 
 __int64 TextTagProcessor_Unknown4(_QWORD* a1, __int64 a2, __int64* a3,

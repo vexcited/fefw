@@ -4,8 +4,8 @@
 
 __attribute__((swiftcall)) void game_283950(PSEUDO_X8, __int64 result, int);
 __int64 GameHr_283930(__int64);
-__int64 GameRoutine_283ab0(_QWORD);
-__int64 GameRoutine_283c30(_QWORD);
+__int64 _Z15GameStub_283ab0m(_QWORD);
+__int64 _Z15GameStub_283c30m(_QWORD);
 __int64 GameHr_2a6940(__int64 result, char, float);
 __int64 GameHr_2a6950(__int64, __int64, _QWORD*);
 __int64 GameHr_2a69b0(__int64, __int64);
@@ -373,8 +373,8 @@ LABEL_8:
     v71 = *(_QWORD*)(v7 + 600);
     v72 = *(_QWORD*)(v71 + 184);
     if (v72 != 0) {
-      GameHr_2a69b0(v6, GameRoutine_283ab0(v72));
-      nn_atk_detail_2a69c0(v6, GameRoutine_283c30(v72));
+      GameHr_2a69b0(v6, _Z15GameStub_283ab0m(v72));
+      nn_atk_detail_2a69c0(v6, _Z15GameStub_283c30m(v72));
       v73 = rcContext_doStopTimer_283cf0(v72);
       GameHr_2a69d0(v6, v73);
       result = GameHr_283930(v72);

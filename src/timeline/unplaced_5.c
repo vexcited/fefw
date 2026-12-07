@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_651190(__int64);
+__int64 _Znwm(__int64);
 __int64 timeline_b940(unsigned int**);
 unsigned __int128
 GameRoutine_b940_pair(unsigned int**) __asm__("timeline_b940");
@@ -12,7 +12,7 @@ __int64 memset(__int64, int, unsigned __int64);
 extern unsigned int GameData_1b37d88[29];
 unsigned int* timeline_cca0(unsigned int* result, unsigned __int64,
                             unsigned int*, __int64);
-void GameRoutine_651250(__int64);
+void _ZdlPvm(__int64);
 void __attribute__((noreturn)) GameHr_4c20(__int64);
 unsigned __int64 timeline_b600(unsigned __int8** a1);
 unsigned __int64 timeline_b6b0(unsigned __int8** a1);
@@ -840,11 +840,11 @@ LABEL_95:
   v57 = v62_.v64;
   if (v62_.v64 != nullptr) {
     for (i = *(_QWORD*)v62_.v64; i != 0; --i) {
-      GameRoutine_651250(v57[i]);
+      _ZdlPvm(v57[i]);
       v57 = v62_.v64;
       *((_QWORD*)v62_.v64 + i) = 0;
     }
-    GameRoutine_651250((__int64)v57);
+    _ZdlPvm((__int64)v57);
   }
 }
 
@@ -898,7 +898,7 @@ LABEL_12:
     }
     goto LABEL_18;
   }
-  v2 = GameRoutine_651190(232);
+  v2 = _Znwm(232);
   *(_QWORD*)(v2 + 224) = 0;
   *((_QWORD*)a1 + 2) = v2;
   *(_OWORD*)v2 = (__typeof__(*(_OWORD*)v2)){0};
@@ -919,7 +919,7 @@ LABEL_12:
   LABEL_16:
     while ((unsigned __int64)((16LL << v4) - 0x1000000000000000LL) >=
            0xF000000000000001LL) {
-      v9 = GameRoutine_651190(256LL << v4);
+      v9 = _Znwm(256LL << v4);
       v10 = v2 + 8 * v4++;
       *(_QWORD*)(v10 + 8) = v9;
       if (v7 == v4) {
@@ -928,7 +928,7 @@ LABEL_12:
     }
     if (v4 > *(_QWORD*)v2) {
       do {
-        GameRoutine_651250(*(_QWORD*)(v2 + 8 * v4));
+        _ZdlPvm(*(_QWORD*)(v2 + 8 * v4));
         v11 = *((unsigned __int64**)a1 + 2);
         *(_QWORD*)(v2 + 8 * v4--) = 0;
       } while (v4 > *v11);
@@ -992,7 +992,7 @@ LABEL_12:
     }
     goto LABEL_18;
   }
-  v2 = GameRoutine_651190(232);
+  v2 = _Znwm(232);
   *(_QWORD*)(v2 + 224) = 0;
   *((_QWORD*)a1 + 2) = v2;
   *(_OWORD*)v2 = (__typeof__(*(_OWORD*)v2)){0};
@@ -1013,7 +1013,7 @@ LABEL_12:
   LABEL_16:
     while ((unsigned __int64)((16LL << v4) - 0x2000000000000000LL) >=
            0xE000000000000001LL) {
-      v9 = GameRoutine_651190(128LL << v4);
+      v9 = _Znwm(128LL << v4);
       v10 = v2 + 8 * v4++;
       *(_QWORD*)(v10 + 8) = v9;
       if (v7 == v4) {
@@ -1022,7 +1022,7 @@ LABEL_12:
     }
     if (v4 > *(_QWORD*)v2) {
       do {
-        GameRoutine_651250(*(_QWORD*)(v2 + 8 * v4));
+        _ZdlPvm(*(_QWORD*)(v2 + 8 * v4));
         v11 = *((unsigned __int64**)a1 + 2);
         *(_QWORD*)(v2 + 8 * v4--) = 0;
       } while (v4 > *v11);

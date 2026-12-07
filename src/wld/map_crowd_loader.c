@@ -5,7 +5,9 @@
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a934d0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
@@ -18,8 +20,9 @@ void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 wld_MapCrowdLoader_MapCrowdLoader_alt1(
     unsigned __int64 a1, __int64 a2,
     unsigned __int64 a3) __asm__("wld_MapCrowdLoader_MapCrowdLoader");
-_QWORD* GameRoutine_a934d0_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_a934d0");
+_QWORD* GameRoutine_a934d0_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_");
 __int64 GameRoutine_1a09ce0_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"

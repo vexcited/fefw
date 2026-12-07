@@ -26,8 +26,8 @@ extern __int128 GameData_1a837d0;
 extern __int64 (*nn_nlib_MemoryInputStream_vtable[])();
 extern __int64 GameData_212c060;
 unsigned __int64 Value_2640(_QWORD*, __int64, unsigned __int64);
-void GameRoutine_651250(void*);
-void GameRoutine_651310(void*);
+void _ZdlPvm(void*);
+void _ZdaPv(void*);
 int8x16_t* timeline_1460(unsigned __int64 a1, unsigned __int64* a2,
                          int8x16_t* a3, unsigned __int64 a4);
 __int64 timeline_18e0(double* a1, unsigned __int8** a2, unsigned __int8* a3,
@@ -1366,9 +1366,9 @@ __int64 timeline_7910(__int64 a1, int8x16_t* a2)
         v9[4] = v18;
         return 0;
       }
-      GameRoutine_651250(v9);
+      _ZdlPvm(v9);
     }
-    GameRoutine_651310(v7);
+    _ZdaPv(v7);
   }
   return 12;
 }

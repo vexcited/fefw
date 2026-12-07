@@ -7,7 +7,8 @@ __int64 game_14a15e0(_DWORD*);
 __int64 GameHr_14a16a0(_QWORD, _QWORD, float);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64* ObjectGroup_c25a40(__int64* result, _QWORD* a2);
 __int64 ObjectGroup_c25d60(__int64 a1, __int64 a2);
 __int64 GameHr_c26680(_QWORD, _QWORD);
@@ -24,7 +25,7 @@ __int64 std___1___hash_memory(__int64, unsigned __int64);
 __int64 std___1___next_prime(unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 int memcmp(__int64, __int64, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* ObjectGroup_c25ea0(__int64 a1, unsigned __int8* a2, __int64* a3);
 
@@ -355,7 +356,7 @@ __int64 ObjectGroup_c25d60(__int64 a1, __int64 a2)
   }
   v4 = *(_QWORD*)(a1 + 32);
   if (v4 == 0) {
-    GameRoutine_60a310(0);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
   }
   v5 = (*(__int64 (**)(__int64, _DWORD**))(*(_QWORD*)v4 + 48LL))(v4, &v9_.v9);
   if ((v5 & 1) != 0) {
@@ -614,7 +615,7 @@ LABEL_41:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v38 = fw_memory_HeapManager_Allocate(*v25, 8 * primeEm, 16, 0);
     v39 = *(_QWORD*)a1;

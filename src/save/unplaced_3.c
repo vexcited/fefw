@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_os_SendLightMessageQueue(__int64, unsigned __int64);
 extern __int64 (*GameData_2109938[])();
@@ -106,7 +108,8 @@ LABEL_10:
   v10[4] = 0;
   v10[5] = 0;
   v22_.v23 = (_QWORD*)(*(__int64 (**)(__int64))(v11 + 16))(v9);
-  GameRoutine_654050(v22_.v22, v12);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v22_.v22, v12);
   if (v22_.v23 == v22_.v22) {
     v13 = 32;
   }

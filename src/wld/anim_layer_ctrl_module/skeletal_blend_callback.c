@@ -12,7 +12,9 @@ __attribute__((swiftcall)) void GameRoutine_d2b700(PSEUDO_X8, _QWORD);
 __int64 AnimCtrlModule_a78450(_QWORD, _QWORD);
 __int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(_QWORD, _QWORD,
                                                            _QWORD);
-__int64 GameRoutine_c3b000(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 AnimLayerCtrlModule_ce4320(_QWORD, _QWORD, _QWORD);
 __int64 AnimLayerCtrlModule_ce5320(_QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -21,7 +23,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6e5a20(void);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_ce5850(void);
@@ -37,9 +40,12 @@ float SkeletalBlendCallback_ce4db0(__int64 a1, int a2, long double a3);
 __int64 SkeletalBlendCallback_ce4ec0(__int64 result, int a2, float a3);
 _QWORD* GameRoutine_ce5320_alt1(_QWORD* result,
                                 __int64*) __asm__("AnimLayerCtrlModule_ce5320");
-__int64*
-GameRoutine_c3b000_alt1(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_c3b000");
+__int64* GameRoutine_c3b000_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj3ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -48,8 +54,8 @@ int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_ce4320_alt1(__int64*, unsigned __int64,
                              char) __asm__("AnimLayerCtrlModule_ce4320");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
 void __attribute__((noreturn))

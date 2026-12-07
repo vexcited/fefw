@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_18b120(_QWORD*, __int64);
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_17ea40(__int64, __int64);
 __int64 GameHr_188860(_QWORD*, __int64);
 __int64 GameHr_189e50(_QWORD*, __int64);
@@ -356,7 +356,7 @@ __int64 snd_10ede0(_QWORD* a1, char* a2)
     GameHr_190200(v15, &GameData_1a9f09e);
     v33_.v33 = 0;
     v33_.v34 = 0x2000;
-    GameRoutine_112180(v15 + 24, (__int64)&v33_.v33);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v15 + 24, (__int64)&v33_.v33);
     *(_DWORD*)(v15 + 40) = 0;
     *(_BYTE*)(v15 + 44) = 0;
     v17 = (__int64*)a1[2];

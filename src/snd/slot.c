@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Crc32List_11ed40(__int64, int*);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_119040(_QWORD);
-__int64 GameRoutine_119060(_QWORD, _QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
+__int64 _Z15GameStub_119040v(_QWORD);
+__int64 _Z15GameStub_119060v(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_190020(_QWORD, _QWORD);
-__int64 GameRoutine_651190(unsigned __int64);
+__int64 _Znwm(unsigned __int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
@@ -90,8 +90,9 @@ extern __int64* GameData_2134678;
 extern __int64* GameData_2134688[2];
 extern __int64* snd_g_memory_ptr[2];
 float snd_Fade_Fade_10cd70(_QWORD, _QWORD);
-void GameRoutine_651250(void*, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void _ZdlPvm(void*, unsigned __int64);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 Slot_Destructor(__int64 a1);
 void Slot_1327c0(__int64 a1);
 __int64 Slot_Unknown6(__int64 result);
@@ -227,7 +228,7 @@ __int64 snd_Slot_countActiveVoice_lambda1_Invoke(__int64 a1, _QWORD** a2);
 __int64 snd_Slot_countActiveVoice_lambda2_Invoke_alt1(
     __int64 a1, _QWORD* a2) __asm__("snd_Slot_countActiveVoice_lambda2_Invoke");
 __int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
-__int64 GameRoutine_651190_alt1(__int64) __asm__("GameRoutine_651190");
+__int64 GameRoutine_651190_alt1(__int64) __asm__("_Znwm");
 __int64 snd_Fade_Destroy_Fade_alt2(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 bool snd_Voice_hasSends(__int64);
 extern __int64 (*GameData_1f58f78[])();
@@ -251,15 +252,17 @@ extern __int64 (*GameData_1f597f8[])();
 extern __int64 snd_g_proxy;
 extern __int64 snd_g_proxy_ptr[2];
 void snd_133ba0(__int64, __int64, __int64, __int64, __int64);
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 snd_Slot_checkPriority_1340a0(__int64 a1, __int64 a2);
 __int64 snd_Slot_checkPriority_134880(__int64 a1, __int64 a2);
 __int64 snd_Slot_checkPriority_135040(__int64 a1, __int64 a2);
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
-__int64 GameRoutine_119040_alt1() __asm__("GameRoutine_119040");
-__int64 GameRoutine_119060_alt1() __asm__("GameRoutine_119060");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 GameRoutine_119040_alt1() __asm__("_Z15GameStub_119040v");
+__int64 GameRoutine_119060_alt1() __asm__("_Z15GameStub_119060v");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64
@@ -534,7 +537,7 @@ LABEL_35:
 void Slot_1327c0(__int64 a1)
 {
   Slot_Destructor(a1 - 5592);
-  GameRoutine_651250((void*)(a1 - 5592), 0x1758u);
+  _ZdlPvm((void*)(a1 - 5592), 0x1758u);
 }
 
 __int64 Slot_Unknown6(__int64 result)
@@ -4517,7 +4520,7 @@ __n128 Slot_1360a0(_QWORD** a1, __int64 a2, char a3)
   nn_os_LockMutex(a1 + 743);
   snd_Fade_Fade_10cd70(v24, a2);
   v25 = a3;
-  v7 = (_BYTE*)GameRoutine_651190(0xD8u);
+  v7 = (_BYTE*)_Znwm(0xD8u);
   *(_QWORD*)v7 = GameData_1f5a178;
   *(float*)&v8 = snd_Fade_Fade_10cd70(v7 + 8, v24);
   v7[208] = v25;
@@ -4535,7 +4538,7 @@ __n128 Slot_1360a0(_QWORD** a1, __int64 a2, char a3)
   snd_Fade_Destroy_Fade(v24);
   snd_Fade_Fade_10cd70(v22, a2);
   v23 = v6;
-  v11 = (_BYTE*)GameRoutine_651190(0xD8u);
+  v11 = (_BYTE*)_Znwm(0xD8u);
   *(_QWORD*)v11 = GameData_1f5a1f8;
   *(float*)&v12 = snd_Fade_Fade_10cd70(v11 + 8, v22);
   v11[208] = v23;
@@ -4553,7 +4556,7 @@ __n128 Slot_1360a0(_QWORD** a1, __int64 a2, char a3)
   snd_Fade_Destroy_Fade(v22);
   snd_Fade_Fade_10cd70(v20, a2);
   v21 = v6;
-  v15 = (_BYTE*)GameRoutine_651190(0xD8u);
+  v15 = (_BYTE*)_Znwm(0xD8u);
   *(_QWORD*)v15 = GameData_1f5a278;
   *(float*)&v16 = snd_Fade_Fade_10cd70(v15 + 8, v20);
   v15[208] = v21;
@@ -4593,7 +4596,7 @@ __n128 Slot_136280(_QWORD** a1, __int64 a2)
 
   nn_os_LockMutex(a1 + 743);
   snd_Fade_Fade_10cd70(v19, a2);
-  v4 = GameRoutine_651190(0xD0u);
+  v4 = _Znwm(0xD0u);
   *(_QWORD*)v4 = GameData_1f5a2f8;
   *(float*)&v5 = snd_Fade_Fade_10cd70(v4 + 8, v19);
   v6 = *a1[727];
@@ -4609,7 +4612,7 @@ __n128 Slot_136280(_QWORD** a1, __int64 a2)
   (*(void (**)(__int64, long double))(*(_QWORD*)v4 + 40LL))(v4, v5);
   snd_Fade_Destroy_Fade(v19);
   snd_Fade_Fade_10cd70(v18, a2);
-  v8 = GameRoutine_651190(0xD0u);
+  v8 = _Znwm(0xD0u);
   *(_QWORD*)v8 = GameData_1f5a378;
   *(float*)&v9 = snd_Fade_Fade_10cd70(v8 + 8, v18);
   v10 = *a1[732];
@@ -4625,7 +4628,7 @@ __n128 Slot_136280(_QWORD** a1, __int64 a2)
   (*(void (**)(__int64, long double))(*(_QWORD*)v8 + 40LL))(v8, v9);
   snd_Fade_Destroy_Fade(v18);
   snd_Fade_Fade_10cd70(v17, a2);
-  v12 = GameRoutine_651190(0xD0u);
+  v12 = _Znwm(0xD0u);
   *(_QWORD*)v12 = GameData_1f5a3f8;
   *(float*)&v13 = snd_Fade_Fade_10cd70(v12 + 8, v17);
   v14 = *a1[737];
@@ -4664,7 +4667,7 @@ __n128 Slot_136440(_QWORD** a1, __int64 a2)
 
   nn_os_LockMutex(a1 + 743);
   snd_Fade_Fade_10cd70(v19, a2);
-  v4 = GameRoutine_651190(0xD0u);
+  v4 = _Znwm(0xD0u);
   *(_QWORD*)v4 = GameData_1f5a478;
   *(float*)&v5 = snd_Fade_Fade_10cd70(v4 + 8, v19);
   v6 = *a1[727];
@@ -4680,7 +4683,7 @@ __n128 Slot_136440(_QWORD** a1, __int64 a2)
   (*(void (**)(__int64, long double))(*(_QWORD*)v4 + 40LL))(v4, v5);
   snd_Fade_Destroy_Fade(v19);
   snd_Fade_Fade_10cd70(v18, a2);
-  v8 = GameRoutine_651190(0xD0u);
+  v8 = _Znwm(0xD0u);
   *(_QWORD*)v8 = GameData_1f5a4f8;
   *(float*)&v9 = snd_Fade_Fade_10cd70(v8 + 8, v18);
   v10 = *a1[732];
@@ -4696,7 +4699,7 @@ __n128 Slot_136440(_QWORD** a1, __int64 a2)
   (*(void (**)(__int64, long double))(*(_QWORD*)v8 + 40LL))(v8, v9);
   snd_Fade_Destroy_Fade(v18);
   snd_Fade_Fade_10cd70(v17, a2);
-  v12 = GameRoutine_651190(0xD0u);
+  v12 = _Znwm(0xD0u);
   *(_QWORD*)v12 = GameData_1f5a578;
   *(float*)&v13 = snd_Fade_Fade_10cd70(v12 + 8, v17);
   v14 = *a1[737];
@@ -4735,7 +4738,7 @@ __n128 Slot_136600(_QWORD** a1, __int64 a2)
 
   nn_os_LockMutex(a1 + 743);
   snd_Fade_Fade_10cd70(v19, a2);
-  v4 = GameRoutine_651190(0xD0u);
+  v4 = _Znwm(0xD0u);
   *(_QWORD*)v4 = GameData_1f5a5f8;
   *(float*)&v5 = snd_Fade_Fade_10cd70(v4 + 8, v19);
   v6 = *a1[727];
@@ -4751,7 +4754,7 @@ __n128 Slot_136600(_QWORD** a1, __int64 a2)
   (*(void (**)(__int64, long double))(*(_QWORD*)v4 + 40LL))(v4, v5);
   snd_Fade_Destroy_Fade(v19);
   snd_Fade_Fade_10cd70(v18, a2);
-  v8 = GameRoutine_651190(0xD0u);
+  v8 = _Znwm(0xD0u);
   *(_QWORD*)v8 = GameData_1f5a678;
   *(float*)&v9 = snd_Fade_Fade_10cd70(v8 + 8, v18);
   v10 = *a1[732];
@@ -4767,7 +4770,7 @@ __n128 Slot_136600(_QWORD** a1, __int64 a2)
   (*(void (**)(__int64, long double))(*(_QWORD*)v8 + 40LL))(v8, v9);
   snd_Fade_Destroy_Fade(v18);
   snd_Fade_Fade_10cd70(v17, a2);
-  v12 = GameRoutine_651190(0xD0u);
+  v12 = _Znwm(0xD0u);
   *(_QWORD*)v12 = GameData_1f5a6f8;
   *(float*)&v13 = snd_Fade_Fade_10cd70(v12 + 8, v17);
   v14 = *a1[737];
@@ -4807,7 +4810,7 @@ void Slot_1367c0(_QWORD** a1, __int64 a2, float a3)
   nn_os_LockMutex(a1 + 743);
   *(float*)&v19[50] = a3;
   snd_Fade_Fade_10cd70(v20, a2);
-  v6 = (float*)GameRoutine_651190(0xD8u);
+  v6 = (float*)_Znwm(0xD8u);
   *(_QWORD*)v6 = GameData_1f5a778;
   v6[2] = a3;
   *(float*)&v7 = snd_Fade_Fade_10cd70(v6 + 4, v20);
@@ -4825,7 +4828,7 @@ void Slot_1367c0(_QWORD** a1, __int64 a2, float a3)
   snd_Fade_Destroy_Fade(v20);
   *(float*)&v18[50] = a3;
   snd_Fade_Fade_10cd70(v19, a2);
-  v10 = (float*)GameRoutine_651190(0xD8u);
+  v10 = (float*)_Znwm(0xD8u);
   *(_QWORD*)v10 = GameData_1f5a7f8;
   v10[2] = a3;
   *(float*)&v11 = snd_Fade_Fade_10cd70(v10 + 4, v19);
@@ -4842,7 +4845,7 @@ void Slot_1367c0(_QWORD** a1, __int64 a2, float a3)
   (*(void (**)(float*, long double))(*(_QWORD*)v10 + 40LL))(v10, v11);
   snd_Fade_Destroy_Fade(v19);
   snd_Fade_Fade_10cd70(v18, a2);
-  v14 = (float*)GameRoutine_651190(0xD8u);
+  v14 = (float*)_Znwm(0xD8u);
   *(_QWORD*)v14 = GameData_1f5a878;
   v14[2] = a3;
   *(float*)&v15 = snd_Fade_Fade_10cd70(v14 + 4, v18);
@@ -6547,7 +6550,7 @@ __int64 snd_Slot_mute_lambda0_Clone(__int64 a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_651190(0xD8u);
+  v2 = _Znwm(0xD8u);
   *(_QWORD*)v2 = GameData_1f5a178;
   snd_Fade_Fade_10cd70(v2 + 8, a1 + 8);
   *(_BYTE*)(v2 + 208) = *(_BYTE*)(a1 + 208);
@@ -6573,7 +6576,7 @@ __int64 snd_Slot_mute_lambda1_Clone(__int64 a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_651190(0xD8u);
+  v2 = _Znwm(0xD8u);
   *(_QWORD*)v2 = GameData_1f5a1f8;
   snd_Fade_Fade_10cd70(v2 + 8, a1 + 8);
   *(_BYTE*)(v2 + 208) = *(_BYTE*)(a1 + 208);
@@ -6599,7 +6602,7 @@ __int64 snd_Slot_mute_lambda2_Clone(__int64 a1)
 {
   __int64 v2;
 
-  v2 = GameRoutine_651190(0xD8u);
+  v2 = _Znwm(0xD8u);
   *(_QWORD*)v2 = GameData_1f5a278;
   snd_Fade_Fade_10cd70(v2 + 8, a1 + 8);
   *(_BYTE*)(v2 + 208) = *(_BYTE*)(a1 + 208);
@@ -6694,7 +6697,7 @@ void snd_Slot_silent_lambda0_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_1f5a778;
   snd_Fade_Destroy_Fade(a1 + 2);
-  GameRoutine_651250(a1, 0xD8u);
+  _ZdlPvm(a1, 0xD8u);
 }
 
 __int64 snd_Slot_silent_lambda0_Clone(__int64 a1)
@@ -6703,7 +6706,7 @@ __int64 snd_Slot_silent_lambda0_Clone(__int64 a1)
   int v3;
   __int64 v4;
 
-  v2 = GameRoutine_651190(0xD8u);
+  v2 = _Znwm(0xD8u);
   v3 = *(_DWORD*)(a1 + 8);
   v4 = v2;
   *(_QWORD*)v2 = GameData_1f5a778;
@@ -6734,7 +6737,7 @@ void snd_Slot_silent_lambda1_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_1f5a7f8;
   snd_Fade_Destroy_Fade(a1 + 2);
-  GameRoutine_651250(a1, 0xD8u);
+  _ZdlPvm(a1, 0xD8u);
 }
 
 __int64 snd_Slot_silent_lambda1_Clone(__int64 a1)
@@ -6743,7 +6746,7 @@ __int64 snd_Slot_silent_lambda1_Clone(__int64 a1)
   int v3;
   __int64 v4;
 
-  v2 = GameRoutine_651190(0xD8u);
+  v2 = _Znwm(0xD8u);
   v3 = *(_DWORD*)(a1 + 8);
   v4 = v2;
   *(_QWORD*)v2 = GameData_1f5a7f8;
@@ -6774,7 +6777,7 @@ void snd_Slot_silent_lambda2_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_1f5a878;
   snd_Fade_Destroy_Fade(a1 + 2);
-  GameRoutine_651250(a1, 0xD8u);
+  _ZdlPvm(a1, 0xD8u);
 }
 
 __int64 snd_Slot_silent_lambda2_Clone(__int64 a1)
@@ -6783,7 +6786,7 @@ __int64 snd_Slot_silent_lambda2_Clone(__int64 a1)
   int v3;
   __int64 v4;
 
-  v2 = GameRoutine_651190(0xD8u);
+  v2 = _Znwm(0xD8u);
   v3 = *(_DWORD*)(a1 + 8);
   v4 = v2;
   *(_QWORD*)v2 = GameData_1f5a878;

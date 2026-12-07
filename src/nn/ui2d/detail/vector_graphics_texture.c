@@ -4,7 +4,7 @@
 
 __int64 DrawInfo_5768f0(_QWORD);
 __int64 DrawInfo_576aa0(_QWORD, _QWORD);
-__int64 GameRoutine_575d70(_QWORD);
+__int64 _Z15GameStub_575d70m(_QWORD);
 __int64 GameHr_5791a0(__int64);
 __int64 GameHr_5ace30(__int64);
 __int64 GameHr_5ace60(__int64, _QWORD*, __int64, __int64, __int64*, __int64,
@@ -16,9 +16,9 @@ __int64 GameHr_5fc280(_QWORD);
 __int64 GameHr_5fc380(_QWORD);
 __int64 GameHr_5fc390(_QWORD);
 __int64 GameHr_5fdc90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6054b0(_QWORD);
+__int64 _Z15GameStub_6054b0v(_QWORD);
 __int64 GameHr_605680(_QWORD, _QWORD);
-__int64 GameRoutine_6067a0(_QWORD);
+__int64 _Z15GameStub_6067a0v(_QWORD);
 __int64 GameHr_606870(_QWORD);
 __int64 nn_util_SNPrintf(_QWORD, _QWORD, const char*, ...);
 extern _DWORD GameData_1b14098[3];
@@ -49,9 +49,9 @@ __int64 GameRoutine_5fc390_alt1(__int64 result) __asm__("GameHr_5fc390");
 __int64 VectorGraphicsTexture_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_2136390 + 2;
-  GameRoutine_6067a0(a1 + 47);
+  _Z15GameStub_6067a0v(a1 + 47);
   GameHr_5ace30((__int64)(a1 + 4));
-  return GameRoutine_575d70(a1);
+  return _Z15GameStub_575d70m(a1);
 }
 
 __int64 VectorGraphicsTexture_5ada40(__int64 a1, _QWORD* a2, __int64 a3,
@@ -95,7 +95,7 @@ __int64 VectorGraphicsTexture_5adbb0(_QWORD* a1, __int64 a2)
     GameHr_605680(v4, a2);
     v5 = a1[57];
     if (v5 != 0) {
-      GameRoutine_6054b0(a1[57]);
+      _Z15GameStub_6054b0v(a1[57]);
       GameHr_5791a0(v5);
     }
     a1[57] = 0;

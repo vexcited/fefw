@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5fca00(_QWORD);
+__int64 _Z15GameStub_5fca00v(_QWORD);
 __int64 RectDrawer_5fcb10(_QWORD, _QWORD);
-__int64 GameRoutine_5fe300(_QWORD);
+__int64 _Z15GameStub_5fe300v(_QWORD);
 __int64 GameHr_5fe3b0(_QWORD, _QWORD);
 extern __int64* GameData_21363f0;
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 BufferAllocator_Unknown2(__int64 a1, __int64 a2);
 __int64 BufferAllocator_5b4d20(__int64 result, __int64 a2, char a3);
 __int64 BufferAllocator_5b4e20(__int64 result);
@@ -20,8 +20,8 @@ __int64 BufferAllocator_5b2c60(__int64 result);
 __int64 BufferAllocator_5b2ef0(__int64 result);
 __int64 BufferAllocator_5b56a0(__int64 a1, __int64 a2);
 __int64 BufferAllocator_5b57b0(__int64 a1);
-__int64 GameRoutine_5c02b0(_QWORD, _QWORD);
-__int64 GameRoutine_5c02c0(const char*, ...);
+__int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
+__int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 BufferAllocator_5b4b20(__int64 a1, __int64 a2, __int64 a3);
 
 __int64 BufferAllocator_5b2c60(__int64 result)
@@ -291,7 +291,7 @@ __int64 BufferAllocator_5b4b20(__int64 a1, __int64 a2, __int64 a3)
 
   v3 = *(unsigned int*)(a1 + 436);
   if ((int)v3 <= (signed __int32)*(_DWORD*)(a1 + 432)) {
-    GameRoutine_5c02c0("GpuBuffer management domain is lacking. \n");
+    _Z15GameStub_5c02c0v("GpuBuffer management domain is lacking. \n");
     return 0;
   }
   v4 = *(_QWORD*)(a1 + 464);
@@ -339,11 +339,11 @@ __int64 BufferAllocator_5b4b20(__int64 a1, __int64 a2, __int64 a3)
     v18 = (v12 + v14) & v13;
     if (*(_QWORD*)(a1 + 368) + *(_QWORD*)(a1 + 376) - v18 < a2) {
       v19 = a2;
-      GameRoutine_5c02b0(0, 4096);
-      GameRoutine_5c02c0(
+      _Z15GameStub_5c02b0v(0, 4096);
+      _Z15GameStub_5c02c0v(
           "GpuBuffer Allocation Failed. Allocated size : %d Byte.\n", v19);
-      GameRoutine_5c02c0("Current GpuBuffer Allocation : %d/%d.\n",
-                         *(_QWORD*)(a1 + 440), *(_QWORD*)(a1 + 376));
+      _Z15GameStub_5c02c0v("Current GpuBuffer Allocation : %d/%d.\n",
+                           *(_QWORD*)(a1 + 440), *(_QWORD*)(a1 + 376));
       return 0;
     }
     v22 = *(_QWORD*)(v4 + 24);
@@ -500,16 +500,16 @@ __int64 BufferAllocator_5b4e20(__int64 result)
 __int64 BufferAllocator_Destructor(_QWORD* a1)
 {
   *a1 = GameData_21363f0 + 2;
-  GameRoutine_5fe300(a1 + 10);
-  return GameRoutine_5fca00(a1 + 1);
+  _Z15GameStub_5fe300v(a1 + 10);
+  return _Z15GameStub_5fca00v(a1 + 1);
 }
 
 void BufferAllocator_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_21363f0 + 2;
-  GameRoutine_5fe300(a1 + 10);
-  GameRoutine_5fca00(a1 + 1);
-  GameRoutine_651250(a1, 0x1E8u);
+  _Z15GameStub_5fe300v(a1 + 10);
+  _Z15GameStub_5fca00v(a1 + 1);
+  _ZdlPvm(a1, 0x1E8u);
 }
 
 __int64 BufferAllocator_5b56a0(__int64 a1, __int64 a2)

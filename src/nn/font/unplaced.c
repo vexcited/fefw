@@ -4,15 +4,15 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_561430(_QWORD* result);
+_QWORD* _Z15GameStub_561430m(_QWORD* result);
 __attribute__((swiftcall)) void Font_55d700(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void Font_55d7a0(PSEUDO_X8, __int64);
-__int64 GameRoutine_561450(_QWORD);
+__int64 _Z15GameStub_561450v(_QWORD);
 __int64 GameHr_561490(__int64, int, float*);
 __int64 GameHr_561590(__int64, __int64, float*, int);
 __int64 GameHr_565fe0(__int64);
-__int64 GameRoutine_5662e0(_QWORD, long double);
-__int64 GameRoutine_567cd0(_QWORD, long double);
+__int64 _Z15GameStub_5662e0v(_QWORD, long double);
+__int64 _Z15GameStub_567cd0v(_QWORD, long double);
 __int64 TextBox_567d30(__int64 result);
 double TextBox_567d60(_QWORD*, unsigned __int64, int);
 extern __int64* GameData_2135f38[2];
@@ -174,7 +174,7 @@ __attribute__((noinline)) __int64 nn_font_569bc0(__int64 a1, int a2, float* a3,
   v31 = *(_QWORD*)(v30 + 88);
   *((float*)&v48_.v49 + 1) = v28 / (float)v29;
   *(float*)&v48_.v50 = *((float*)&v48_.v49 + 1);
-  GameRoutine_561430(&v65);
+  _Z15GameStub_561430m(&v65);
   v65 = GameData_2135f38[0] + 2;
   *(_QWORD*)(*(_QWORD*)a3 + 88LL) = &v65;
   v32 = TextBox_567d60(*(_QWORD**)a3, (unsigned __int64)v13, v26);
@@ -182,7 +182,7 @@ __attribute__((noinline)) __int64 nn_font_569bc0(__int64 a1, int a2, float* a3,
   *(_QWORD*)(*(_QWORD*)a3 + 88LL) = v31;
   v34 = TextBox_567d60(&v48_.v48, (unsigned __int64)(v15 + 6), v27);
   v35 = *(float*)&v34;
-  GameRoutine_561450(&v65);
+  _Z15GameStub_561450v(&v65);
   v36 = v33 - v35;
   if ((float)(v33 - v35) > 0x0.0p+0f) {
     v37 = v36 / (float)(unsigned int)(v27 + 1);
@@ -229,7 +229,7 @@ LABEL_16:
   }
   *(float*)&v47 =
       TextBox_568750((__int64)&v48_.v48, (unsigned __int64)(v15 + 6), v27);
-  GameRoutine_567cd0(&v48_.v48, v47);
+  _Z15GameStub_567cd0v(&v48_.v48, v47);
   return 0;
 }
 
@@ -1247,7 +1247,7 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
           if ((float)(*((float*)&f_.v157 + 1) - *(float*)&f_.v150) <=
               *(float*)&v53) {
           LABEL_63:
-            GameRoutine_5662e0(&f_.v155, v53),
+            _Z15GameStub_5662e0v(&f_.v155, v53),
                 v83 = COERCE_AS(__typeof__(v83),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
           LABEL_64:
@@ -1301,7 +1301,7 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
                   v81 = z_;
                 }
                 v82 = *((float*)&f_.v139 + 1) - *((float*)&f_.v138 + 1);
-                GameRoutine_5662e0(&f_.v155, v81),
+                _Z15GameStub_5662e0v(&f_.v155, v81),
                     v83 = COERCE_AS(__typeof__(v83),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 (*(void (**)(__int64, __int64))(**(_QWORD**)(a1 + 88) + 40LL))(
@@ -1361,7 +1361,7 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
                   v121 = z_;
                 }
                 v122 = *(float*)&f_.v139 - *(float*)&f_.v138;
-                GameRoutine_5662e0(&f_.v155, v121),
+                _Z15GameStub_5662e0v(&f_.v155, v121),
                     v83 = COERCE_AS(__typeof__(v83),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 *(float*)(a1 + 20) =
@@ -1407,7 +1407,7 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
                   v94 = z_;
                 }
                 v95 = *(float*)&f_.v139 - *(float*)&f_.v138;
-                GameRoutine_5662e0(&f_.v155, v94),
+                _Z15GameStub_5662e0v(&f_.v155, v94),
                     v83 = COERCE_AS(__typeof__(v83),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v96 = v20 * 0x1.0000000000000p-1f;
@@ -1456,7 +1456,7 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
           }
           DWORDn(f_.v152, sizeof(f_.v152) / 4 - 1) = 0;
           f_.v144 = v37;
-          GameRoutine_5662e0(&f_.v155, v53),
+          _Z15GameStub_5662e0v(&f_.v155, v53),
               v83 = COERCE_AS(__typeof__(v83),
                               PSEUDO_REGISTER(float, "s0", "=w"));
         LABEL_24:
@@ -1979,7 +1979,7 @@ __int64 nn_font_567fe0(__int64 a1, float* a2, unsigned __int64* a3, int a4)
           break;
         }
         v82_.v82 = v23;
-        GameRoutine_567cd0(v66_.v66, v49);
+        _Z15GameStub_567cd0v(v66_.v66, v49);
         v20 = v82_.v82;
         v29 = 10;
         v21 = 1;
@@ -1987,7 +1987,7 @@ __int64 nn_font_567fe0(__int64 a1, float* a2, unsigned __int64* a3, int a4)
           goto LABEL_5;
         }
       }
-      GameRoutine_567cd0(v66_.v66, v49);
+      _Z15GameStub_567cd0v(v66_.v66, v49);
     LABEL_71:
       v50 = (*(__int64 (**)(_QWORD, float*, _QWORD*, _QWORD))(
           **(_QWORD**)(a1 + 88) + 32LL))(*(_QWORD*)(a1 + 88), &v79, v82_.v85,

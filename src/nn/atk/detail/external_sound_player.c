@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_281e60(_QWORD, _QWORD);
-__int64 GameRoutine_281e70(_QWORD, _QWORD);
-__int64 GameRoutine_281e80(_QWORD, _QWORD);
+__int64 _Z15GameStub_281e60m(_QWORD, _QWORD);
+__int64 _Z15GameStub_281e70mm(_QWORD, _QWORD);
+__int64 _Z15GameStub_281e80m(_QWORD, _QWORD);
 extern __int64* GameData_2135260[3];
 _QWORD* ExternalSoundPlayer_Destructor(_QWORD* result);
 __int64 ExternalSoundPlayer_282bc0(__int64 result, __int64 a2);
@@ -27,7 +27,7 @@ _QWORD* ExternalSoundPlayer_Destructor(_QWORD* result)
     v3 = result;
     do {
       v4 = (_QWORD*)v2[1];
-      result = (_QWORD*)GameRoutine_281e80(v2 - 66, v3);
+      result = (_QWORD*)_Z15GameStub_281e80m(v2 - 66, v3);
       v2 = v4;
     } while (v4 != v1);
   }
@@ -50,14 +50,14 @@ __int64 ExternalSoundPlayer_282bc0(__int64 result, __int64 a2)
     do {
       v6 = (__int64*)v2[1];
       if (*(v2 - 61) == a2) {
-        GameRoutine_281e60(v2 - 66, a2);
+        _Z15GameStub_281e60m(v2 - 66, a2);
         v7 = (__int64*)v2[1];
         v8 = *v7;
         *(_QWORD*)(*v2 + 8) = v7;
         *v7 = *v2;
         *(_QWORD*)(v8 + 8) = v2;
         *v2 = v8;
-        result = GameRoutine_281e80(v2 - 66, v5);
+        result = _Z15GameStub_281e80m(v2 - 66, v5);
       }
       v2 = v6;
     } while (v6 != (__int64*)v3);
@@ -78,7 +78,7 @@ __int64 ExternalSoundPlayer_282c70(__int64 a1, __int64 a2)
     *(_QWORD*)(v3 + 8) = a2 + 528;
     *(_QWORD*)(a2 + 528) = v3;
   }
-  return GameRoutine_281e80(a2, a1);
+  return _Z15GameStub_281e80m(a2, a1);
 }
 
 __int64 ExternalSoundPlayer_282cc0(__int64 a1, __int64 a2)
@@ -163,7 +163,7 @@ __int64 ExternalSoundPlayer_282cc0(__int64 a1, __int64 a2)
   *(_QWORD*)(v17 + 8) = v3;
   *(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) = a2 + 528;
   *(_QWORD*)(a1 + 8) = v17;
-  GameRoutine_281e70(a2, a1);
+  _Z15GameStub_281e70mm(a2, a1);
   return 1;
 }
 

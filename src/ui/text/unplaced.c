@@ -10,15 +10,15 @@ __attribute__((swiftcall)) void GameRoutine_1908f00(PSEUDO_X8, __int64,
                                                     __int64);
 __attribute__((swiftcall)) void GameRoutine_19091a0(PSEUDO_X8, __int64,
                                                     __int64);
-__int64 GameRoutine_1905b00();
+__int64 _Z16GameStub_1905b00v();
 __int64 GameHr_1905b10();
 __int64 GameRoutine_1905b70();
-__int64 GameRoutine_1905b80();
+__int64 _Z16GameStub_1905b80v();
 __int64 ui_text_19083e0(__int64, unsigned __int64, unsigned __int64, __int64,
                         __int64, __int64);
 __int64 GameHr_55c190(_QWORD, float, float);
-__int64 GameRoutine_5662e0(_QWORD);
-__int64 GameRoutine_59d3b0(_QWORD);
+__int64 _Z15GameStub_5662e0v(_QWORD);
+__int64 _Z15GameStub_59d3b0m(_QWORD);
 __int64 TextBox_566290(_QWORD);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_210fb78[])();
@@ -62,7 +62,7 @@ __int64 ui_text_190a4b0(_QWORD** a1, unsigned int a2, unsigned int a3)
   } v14_;
   _QWORD v16[13];
 
-  result = GameRoutine_59d3b0(**a1);
+  result = _Z15GameStub_59d3b0m(**a1);
   v7 = *(_QWORD*)(GameData_2265ec0 + 8LL * a3);
   if (v7 != 0) {
     v7 = *(_QWORD*)(v7 + 16);
@@ -94,8 +94,8 @@ __int64 ui_text_190a4b0(_QWORD** a1, unsigned int a2, unsigned int a3)
     }
     *(float*)a1[5] = v13 * *(float*)a1[5];
     *(float*)a1[6] = v13 * *(float*)a1[6];
-    GameRoutine_5662e0(v14_.v14);
-    return GameRoutine_5662e0(v16);
+    _Z15GameStub_5662e0v(v14_.v14);
+    return _Z15GameStub_5662e0v(v16);
   }
   return result;
 }
@@ -136,7 +136,7 @@ __int64 ui_text_190a640(__int64 a1)
   } v19_;
 
   v17_.v17[0] = GameData_210fb78;
-  v17_.v17[1] = GameRoutine_1905b00;
+  v17_.v17[1] = _Z16GameStub_1905b00v;
   v17_.v18 = v17_.v17;
   TextTagProcessor_19089c0((void*)((__int64)v19_.v19), a1, (__int64)v17_.v17);
   if (v19_.v20 == v19_.v19) {
@@ -214,7 +214,7 @@ LABEL_26:
   (*(void (**)(__int64))(*v17_.v18 + v7))((__int64)v17_.v18);
 LABEL_31:
   v17_.v17[0] = GameData_210fd68;
-  v17_.v17[1] = GameRoutine_1905b80;
+  v17_.v17[1] = _Z16GameStub_1905b80v;
   v17_.v18 = v17_.v17;
   TextTagProcessor_19091a0((void*)((__int64)v11_.v11), a1, (__int64)v17_.v17);
   if (v11_.v12 == v11_.v11) {

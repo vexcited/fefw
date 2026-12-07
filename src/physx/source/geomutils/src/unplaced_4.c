@@ -4,9 +4,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_41c990(PSEUDO_X8, int32x4_t*,
-                                                   __int64);
-__int64 GameRoutine_304f00(__int64 result, unsigned int);
+__attribute__((swiftcall)) void
+_ZN5physxmlERKNS_12PxTransformTIfEERKNS_11PxMeshScaleE(PSEUDO_X8, int32x4_t*,
+                                                       __int64);
+__int64
+_ZN5physx7PxArrayIjNS_21PxReflectionAllocatorIjEEE8recreateEj(__int64 result,
+                                                              unsigned int);
 __int64 PxGetBroadcastAllocator(_BYTE*);
 __int64 midPhaseQuery(__int64, __int64, __int64, __int64, double);
 __int64 physx_Gu_PCMCapsuleVsMeshContactGeneration_processTriangle_4e0c50(
@@ -228,11 +231,13 @@ __int64 physx_source_geomutils_src_41bf20(__int64 a1, int32x4_t* a2, __int64 a3,
   *(float*)&a6 = *(float*)&a6 * 0x1.2666660000000p+0f;
   LANES64(v177).n64_u64[0] =
       LANES64_OF(vdup_lane_s32(*(int32x2_t*)&a6, 0)).n64_u64[0];
-  GameRoutine_41c990((void*)((__int64)v176), a2, a1 + 8);
+  _ZN5physxmlERKNS_12PxTransformTIfEERKNS_11PxMeshScaleE((void*)((__int64)v176),
+                                                         a2, a1 + 8);
   v172 = 0;
   v170_.v170 = 0;
   v170_.v171 = 0;
-  GameRoutine_304f00((__int64)&v170_.v170, 0x80u);
+  _ZN5physx7PxArrayIjNS_21PxReflectionAllocatorIjEEE8recreateEj(
+      (__int64)&v170_.v170, 0x80u);
   v11 = *(int32x4_t*)(a3 + 48);
   v10 = *(int8x16_t*)(a3 + 64);
   v12 = (__typeof__(v12)){0};
@@ -1208,7 +1213,8 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
   *(float*)v185 = 0x1.0000000000000p+0f / v10;
   *((float*)v185 + 1) = 0x1.0000000000000p+0f / v9;
   *(float*)&v185[1] = 0x1.0000000000000p+0f / *(float*)(a1 + 24);
-  GameRoutine_304f00((__int64)&v179_.v179, 0x80u);
+  _ZN5physx7PxArrayIjNS_21PxReflectionAllocatorIjEEE8recreateEj(
+      (__int64)&v179_.v179, 0x80u);
   v13 = *(int32x4_t*)(a3 + 48);
   v12 = *(int8x16_t*)(a3 + 64);
   v14 = (__typeof__(v14)){0};

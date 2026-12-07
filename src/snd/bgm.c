@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_112180(__int64, __int64);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 snd_BGM_getBeat(__int64, __int64, int);
 __int64 snd_BGM_resumeMuteAll(__int64 result, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -371,7 +371,7 @@ __int64 BGM_d5640(__int64 a1)
         snd_play_ff2d0((void*)(handle), (__int64)"BGM_Bridge", v59,
                        (__int64)v68_.v68, 0, 0x10001u, 0, 0x0.0p+0f,
                        0x1.0000000000000p+0f);
-        GameRoutine_112180((__int64)&v66_.v66, (__int64)&v65);
+        _ZN3snd3fnd10WeakHandleaSERKS1_((__int64)&v66_.v66, (__int64)&v65);
         snd_Fade_Destroy_Fade(v68_.v68);
       }
       result = snd_fnd_WeakHandle_isValid(&v66_.v66);

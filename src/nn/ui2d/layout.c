@@ -4,8 +4,8 @@
 
 __int64 AnimTransformBasic_5714e0(_QWORD, _QWORD);
 __int64 DrawInfo_5768c0(_QWORD, _QWORD);
-__int64 GameRoutine_5768e0(_QWORD);
-__int64 GameRoutine_57d4c0(_QWORD);
+__int64 _Z15GameStub_5768e0m(_QWORD);
+__int64 _Z15GameStub_57d4c0v(_QWORD);
 __int64 GameHr_5a0090(void);
 __int64 GameHr_5fdcb0(_QWORD, _QWORD);
 __int64 GameHr_5fdce0(_QWORD, _QWORD);
@@ -931,7 +931,7 @@ __int64 Layout_57c660(__int64 result, __int64 a2, __int64 a3, __int64 a4,
       }
     }
     *(_BYTE*)(a3 + 404) &= ~0x10u;
-    return GameRoutine_5768e0(a3);
+    return _Z15GameStub_5768e0m(a3);
   }
   return result;
 }
@@ -1043,7 +1043,7 @@ __int64 Layout_57d420(__int64 result)
     v2 = 0;
     v3 = 0;
     do {
-      result = GameRoutine_57d4c0(*(_QWORD*)(v1 + 32) + v2);
+      result = _Z15GameStub_57d4c0v(*(_QWORD*)(v1 + 32) + v2);
       ++v3;
       v2 += 104;
     } while (v3 < *(int*)(v1 + 28));

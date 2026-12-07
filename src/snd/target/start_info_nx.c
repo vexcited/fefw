@@ -6,7 +6,7 @@ __int64 snd_fnd_WeakHandle_get(_QWORD, float);
 extern __int64 (*snd_target_StartInfoNX_vtable[])();
 extern __int64 snd_target_s_platform;
 extern __int64* snd_g_memory_ptr[2];
-void GameRoutine_651250(void*, unsigned __int64);
+void _ZdlPvm(void*, unsigned __int64);
 __int64 StartInfoNX_Unknown3(__int64 result, int a2);
 __int64 StartInfoNX_Unknown4(__int64 result);
 __int64 StartInfoNX_Unknown8(__int64 a1);
@@ -18,15 +18,19 @@ __int64 StartInfoNX_Destructor(__int64 result);
 void StartInfoNX_DeletingDestructor(_QWORD* a1);
 __int64 StartInfoNX_Unknown14(__int64 result);
 _BYTE* GameHr_190120(_BYTE* result, unsigned __int8*);
-_QWORD* GameRoutine_a3a3a0(_QWORD*, __int64, unsigned __int64);
-__int64* GameRoutine_a3a260(__int64*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+__int64*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+    __int64*, __int64, unsigned __int64);
 __int64 GameHr_190240(__int64);
-__int64 GameRoutine_651190(__int64);
+__int64 _Znwm(__int64);
 __int64 GameRoutine_a392e0(__int64, __int64, ...);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 snd_g_proxy_ptr[2];
-void GameRoutine_651250_alt1(void*) __asm__("GameRoutine_651250");
+void GameRoutine_651250_alt1(void*) __asm__("_ZdlPvm");
 void __attribute__((noreturn)) String_60a1d0();
 __int64 StartInfoNX_Unknown16(__int64* a1);
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
@@ -304,7 +308,7 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
       else {
         v13 = (v10 | 7) + 1;
       }
-      v12 = (char*)GameRoutine_651190(v13);
+      v12 = (char*)_Znwm(v13);
       v21_.v21[1] = v11;
       v21_.v22 = v12;
       v21_.v21[0] = v13 | 1;
@@ -343,7 +347,8 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
           else {
             v18 = (unsigned __int64)(unsigned __int8)v24_.v24 >> 1;
           }
-          GameRoutine_a3a260(a1 + 47, (__int64)v17, v18);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+              a1 + 47, (__int64)v17, v18);
           if ((v24_.v24 & 1) != 0) {
             goto LABEL_26;
           }
@@ -362,7 +367,8 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
                                          24LL))(*snd_g_memory_ptr[0], v24_.v26);
             goto LABEL_27;
           }
-          GameRoutine_a3a3a0(a1 + 47, (__int64)v24_.v26, v24_.v25);
+          _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+              a1 + 47, (__int64)v24_.v26, v24_.v25);
           if ((v24_.v24 & 1) != 0) {
             goto LABEL_26;
           }
@@ -414,7 +420,7 @@ void StartInfoNX_DeletingDestructor(_QWORD* a1)
         (void*)*(_QWORD**)snd_g_memory_ptr[0], *snd_g_memory_ptr[0], a1[49]);
     a1 = v1;
   }
-  GameRoutine_651250(a1, 0x190u);
+  _ZdlPvm(a1, 0x190u);
 }
 
 #pragma GCC visibility pop

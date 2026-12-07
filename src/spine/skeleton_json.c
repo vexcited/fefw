@@ -9,7 +9,7 @@ extern __int64 (*GameData_1f51898[])();
 extern __int64* GameData_21322b8[2];
 extern __int64* GameData_2132b08[13];
 __int64 SkeletonJson_Destructor(__int64 a1);
-__int64 GameRoutine_4e860(_QWORD);
+__int64 _ZN5spine11SpineObjectdlEPv(_QWORD);
 _QWORD* SkeletonJson_3e980(_QWORD* result);
 __int64 GameRoutine_4e860_alt1(__int64);
 __int64 spine_3ea80(__int64 a1);
@@ -150,7 +150,7 @@ _QWORD* SkeletonJson_3e980(_QWORD* result)
                         "/Program/Externals/Spine/include\\spine/Vector.h", 162,
                         "operator[]");
     SkeletonJson_Destructor(v10);
-    return (_QWORD*)GameRoutine_4e860(v10);
+    return (_QWORD*)_ZN5spine11SpineObjectdlEPv(v10);
   }
   return result;
 }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2af380(_QWORD);
+__int64 _Z15GameStub_2af380v(_QWORD);
 __int64 nn_diag_detail_AbortImpl_1a0a590(_QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -68,7 +68,7 @@ __int64 FxPCMPlayer_Destructor(_QWORD* a1)
     (*(void (**)(__int64, __int64))(*(_QWORD*)v9 + 24LL))(v9, (__int64)v10);
   }
   nn_os_FinalizeMutex(a1 + 25);
-  return GameRoutine_2af380(a1);
+  return _Z15GameStub_2af380v(a1);
 }
 
 __int64 FxPCMPlayer_Unknown5(__int64 result, __int64 a2, int* a3)

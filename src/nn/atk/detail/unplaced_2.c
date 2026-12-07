@@ -16,10 +16,10 @@ __int64 BaseNx_2a83b0(__int64 result, int);
 __int64 BaseNx_2a9930(__int64, unsigned int, __int64);
 __int64 BaseNx_2a9ba0(__int64, __int64);
 __int64 GameHr_283930(__int64);
-__int64 GameRoutine_283ab0(__int64);
-__int64 GameRoutine_283c20(__int64);
+__int64 _Z15GameStub_283ab0m(__int64);
+__int64 _Z15GameStub_283c20m(__int64);
 __int64 GameHr_2a3600(__int64 result, int);
-__int64 GameRoutine_2a8ae0(__int64, __int64);
+__int64 _Z15GameStub_2a8ae0mm(__int64, __int64);
 __int64 nn_atk_detail_2a9ac0(__int64, __int64);
 __int64 nn_audio_GetRequiredBufferSizeForCircularBufferSink();
 __int64 nn_detail_UnexpectedDefaultImpl();
@@ -419,16 +419,16 @@ __int64 nn_atk_detail_2a5b40(__int64 result, int a2, int a3)
       BaseNx_2a82d0(*(_QWORD*)(v5 + 400), *(unsigned __int8*)(v5 + 198),
                     *(float*)(v5 + 212));
       BaseNx_2a83b0(*(_QWORD*)(v5 + 400), *(_DWORD*)(v5 + 216));
-      GameRoutine_2a8ae0(*(_QWORD*)(v5 + 400), (__int64)v94_.v94);
+      _Z15GameStub_2a8ae0mm(*(_QWORD*)(v5 + 400), (__int64)v94_.v94);
       result = *(_QWORD*)(v5 + 304);
       if (result == 0) {
         goto LABEL_85;
       }
       v58 = *(_QWORD*)(v5 + 400);
-      v59 = GameRoutine_283ab0(result);
+      v59 = _Z15GameStub_283ab0m(result);
       BaseNx_2a99e0(v58, v59);
       v60 = *(_QWORD*)(v5 + 400);
-      v61 = GameRoutine_283c20(*(_QWORD*)(v5 + 304));
+      v61 = _Z15GameStub_283c20m(*(_QWORD*)(v5 + 304));
       nn_atk_detail_2a9ac0(v60, v61);
       v62 = *(_QWORD*)(v5 + 400);
       v63 = rcContext_doStartTimer_283ce0(*(_QWORD*)(v5 + 304));

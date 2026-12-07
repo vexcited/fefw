@@ -6,7 +6,7 @@ __int64 DeviceChild_53d60(__int64, unsigned int*);
 __int64 GameHr_5ceb0(_QWORD*, __int64);
 __int64 GameHr_5df00(_QWORD*, unsigned int*);
 __int64 GameHr_19e10();
-__int64 GameRoutine_651190(__int64);
+__int64 _Znwm(__int64);
 __int64 NvnDescriptorPool_57720(__int64, int*);
 __int64 __assert_fail(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 gxc_56ce0(__int64, unsigned int*);
@@ -152,7 +152,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53930(PSEUDO_X8 x8_,
   _QWORD* v4;
   __int64 result;
 
-  v4 = (_QWORD*)GameRoutine_651190(12312);
+  v4 = (_QWORD*)_Znwm(12312);
   GameHr_5ceb0(v4, a1);
   result = gxc_DeviceChild_SetDevice((__int64)v4);
   *a2 = v4;
@@ -169,7 +169,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_539a0(PSEUDO_X8 x8_,
   _QWORD* v4;
   __int64 result;
 
-  v4 = (_QWORD*)GameRoutine_651190(12304);
+  v4 = (_QWORD*)_Znwm(12304);
   result = gxc_NvnQueue_NvnQueue(v4, a1);
   *a2 = v4;
   {
@@ -185,7 +185,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_539f0(PSEUDO_X8 x8_,
   _QWORD* v4;
   __int64 result;
 
-  v4 = (_QWORD*)GameRoutine_651190(720);
+  v4 = (_QWORD*)_Znwm(720);
   result = GameHr_5df00(v4, a1);
   *a2 = v4;
   {
@@ -201,7 +201,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53a40(PSEUDO_X8 x8_,
   __int64 v4;
   __int64 result;
 
-  v4 = GameRoutine_651190(432);
+  v4 = _Znwm(432);
   result = gxc_NvnCommandList_NvnCommandList(v4, a1);
   *a2 = v4;
   {
@@ -216,7 +216,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53a90(PSEUDO_X8 x8_)
   _QWORD* v2;
   __int64 result;
 
-  v2 = (_QWORD*)GameRoutine_651190(72);
+  v2 = (_QWORD*)_Znwm(72);
   result = gxc_NvnSemaphore_NvnSemaphore(v2);
   *a1 = v2;
   {
@@ -231,7 +231,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53ae0(PSEUDO_X8 x8_)
   _QWORD* v2;
   __int64 result;
 
-  v2 = (_QWORD*)GameRoutine_651190(80);
+  v2 = (_QWORD*)_Znwm(80);
   result = gxc_NvnFence_NvnFence(v2);
   *a1 = v2;
   {
@@ -247,7 +247,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53b30(PSEUDO_X8 x8_,
   __int64 v4;
   __int64 result;
 
-  v4 = GameRoutine_651190(352);
+  v4 = _Znwm(352);
   result = gxc_NvnGpuMemoryPool_NvnGpuMemoryPool(v4, a1);
   *a2 = v4;
   {
@@ -263,7 +263,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53b80(PSEUDO_X8 x8_,
   __int64 v4;
   __int64 result;
 
-  v4 = GameRoutine_651190(248);
+  v4 = _Znwm(248);
   result = NvnDescriptorPool_57720(v4, a1);
   *a2 = v4;
   {
@@ -279,7 +279,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53bd0(PSEUDO_X8 x8_,
   __int64 v4;
   __int64 result;
 
-  v4 = GameRoutine_651190(128);
+  v4 = _Znwm(128);
   result = gxc_NvnGpuBuffer_NvnGpuBuffer(v4, a1);
   *a2 = v4;
   {
@@ -295,7 +295,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53c20(PSEUDO_X8 x8_,
   __int64 v4;
   __int64 result;
 
-  v4 = GameRoutine_651190(144);
+  v4 = _Znwm(144);
   result = DeviceChild_53d60(v4, a1);
   *a2 = v4;
   {
@@ -311,7 +311,7 @@ __attribute__((swiftcall)) void spine_cpp_src_spine_53c70(PSEUDO_X8 x8_,
   __int64 v4;
   __int64 result;
 
-  v4 = GameRoutine_651190(112);
+  v4 = _Znwm(112);
   result = gxc_56ce0(v4, a1);
   *a2 = v4;
   {
