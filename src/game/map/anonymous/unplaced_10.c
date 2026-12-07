@@ -11,7 +11,7 @@ __int64 BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 __int64 Cursor_730ff0(__int64, float*);
-__int64 GameRoutine_1271480(__int64 result, int*);
+__int64 GameHr_1271480(__int64 result, int*);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 __int64 Trick_7d5160(__int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -1173,7 +1173,7 @@ __int64 game_map_anonymous_126e520(__int64 result, char a2)
             v149 = 4;
           LABEL_173:
             *(_DWORD*)(v6 + 356) = *(_DWORD*)(v6 + 356) & 0xFFFFFFFB | v149;
-            result = GameRoutine_1271480(
+            result = GameHr_1271480(
                 v6, (int*)(v89 + ((__int64)*(int*)(v6 + 1776) << 6) + 328));
             *(_BYTE*)(*GameData_212cfc0[0] + 24) = 1;
             return result;

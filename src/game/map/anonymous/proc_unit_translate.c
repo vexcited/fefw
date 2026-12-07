@@ -5,7 +5,7 @@
 __int64 CharacterBuilder_1084780(_QWORD);
 __int64 Cursor_734a80(__int64, __int64*);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_7435e0();
+__int64 GameHr_7435e0();
 __int64 Image_72a260(_QWORD);
 __int64 Image_72b4a0(_QWORD);
 __int64 Image_72b6c0(_QWORD);
@@ -19,7 +19,7 @@ extern __int64 GameData_21ca300;
 extern __int64 GameData_21cd100;
 extern __int64 game_ProcGameSkipView_instance_;
 float Unit_6c7fa0(__int64, __int64);
-void GameRoutine_6c7cb0(__int64, __int64, __int64);
+void GameHr_6c7cb0(__int64, __int64, __int64);
 __int64 ProcUnitTranslate_Destructor(__int64 a1);
 __int64 ProcUnitTranslate_Unknown2(__int64 result);
 
@@ -52,7 +52,7 @@ __int64 ProcUnitTranslate_Destructor(__int64 a1)
     v3 = *(_DWORD*)(a1 + 164);
     *(_BYTE*)(v1 + 584) = v4;
     *(_BYTE*)(v1 + 585) = v3;
-    GameRoutine_6c7cb0(v1, (unsigned int)(char)v4, (unsigned int)(char)v3);
+    GameHr_6c7cb0(v1, (unsigned int)(char)v4, (unsigned int)(char)v3);
     v5 = *(_QWORD*)(v1 + 8);
     if (v5 != 0) {
       v6 = *(char*)(v5 + 584);
@@ -155,7 +155,7 @@ __int64 ProcUnitTranslate_Unknown2(__int64 result)
       v6 = 0x1.e000000000000p+5f /
            (float)*(int*)(*game_g_frame_clock_ptr[0] + 476);
     }
-    result = GameRoutine_7435e0();
+    result = GameHr_7435e0();
     v7 = 0x1.0000000000000p+1f;
     v8 = LANES128(v2[10]).n128_f32[3];
     if ((result & 1) == 0) {

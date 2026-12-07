@@ -12,7 +12,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int64 GameRoutine_1571860(__int64*, __int64, char, char, char, char);
-__int64 GameRoutine_1572370(_QWORD, _QWORD);
+__int64 ui_1572370(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 ProcTransitionAnim_156af20(__int64, int, int, __int64*, __int64,
                                    __int64);
@@ -33,7 +33,7 @@ __int64 MapTradeTargetInfo_Unknown84_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("GameRoutine_1572370");
+__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");

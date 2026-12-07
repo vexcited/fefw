@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Alignment_56b600(__int64);
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_155ea30(_QWORD);
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
@@ -61,10 +61,10 @@ __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 ControlCreator_13633c0(__int64);
-__int64 GameRoutine_1841190(__int64, unsigned __int8);
-__int64 GameRoutine_68e2e0(__int64);
-__int64 GameRoutine_68e750(__int64);
-__int64 GameRoutine_7a83a0(__int64 result, int);
+__int64 GameHr_1841190(__int64, unsigned __int8);
+__int64 GameHr_68e2e0(__int64);
+__int64 GameHr_68e750(__int64);
+__int64 GameHr_7a83a0(__int64 result, int);
 __int64 IconGimmick_18cae30(__int64*, unsigned int);
 __int64 LayoutAccessor_155e830_alt1(__int64 result, char);
 __int64 LayoutAccessor_155ea30_alt1(__int64*);
@@ -120,9 +120,9 @@ extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
 extern const char GameData_1af737a[];
 float ui_LayoutAccessor_SetPaneTranslate(__int64*, __int64, __int64);
-int GameRoutine_1a09d30(const char*, const char*);
+int strcmp_plt(const char*, const char*);
 int __cxa_guard_acquire(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 unsigned __int64 game_853060(unsigned __int64 result, int*, __int64, char);
 unsigned int* MapTerrainInfo_1824db0_alt1(__int64);
 void Image_72af70(_QWORD*);
@@ -172,7 +172,7 @@ __int64 MapTerrainInfo_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 5);
+  LayoutAccessor_155e140(a1 + 5);
   v4 = a1[48];
   v5 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v4 != 0) {
@@ -234,7 +234,7 @@ __int64 MapTerrainInfo_Destructor(_QWORD* a1)
     }
     nn_mem_StandardAllocator_Free(v21 + v22, v20);
   }
-  GameRoutine_155e140(a1 + 5);
+  LayoutAccessor_155e140(a1 + 5);
   v23 = a1[17];
   if (v23 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v23 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -843,7 +843,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
       v3 = v10;
     }
     v13 = 2LL * (unsigned int)v3;
-    v14 = GameRoutine_68e750(
+    v14 = GameHr_68e750(
         *(_QWORD*)(*(_QWORD*)(*GameData_212c930 + 64) +
                    8LL * *(unsigned __int16*)(v11 + v13 + 8))),
     v342 = COERCE_AS(__typeof__(v342), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -865,7 +865,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
         (v20 = (*(__int64 (**)(__int64))(*(_QWORD*)v19 + 224LL))(v19)) == 0) {
       v20 = **(_QWORD**)(*GameData_212c930 + 64);
     }
-    v21 = GameRoutine_68e750(v20),
+    v21 = GameHr_68e750(v20),
     v342 = COERCE_AS(__typeof__(v342), PSEUDO_REGISTER(float, "s1", "=w")),
     v343 = COERCE_AS(__typeof__(v343), PSEUDO_REGISTER(float, "s2", "=w")),
     v345 = COERCE_AS(__typeof__(v345), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -2046,7 +2046,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
       v206 = 0;
     }
     else {
-      v206 = GameRoutine_7a83a0(v204, (v205 - v204) & 0xFFFFFFFC),
+      v206 = GameHr_7a83a0(v204, (v205 - v204) & 0xFFFFFFFC),
       v342 = COERCE_AS(__typeof__(v342), PSEUDO_REGISTER(float, "s1", "=w")),
       v343 = COERCE_AS(__typeof__(v343), PSEUDO_REGISTER(float, "s2", "=w")),
       v345 = COERCE_AS(__typeof__(v345), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -2059,7 +2059,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
         goto LABEL_251;
       }
     }
-    else if (v206 == (unsigned int)GameRoutine_7a83a0(v207, (v208 - v207) &
+    else if (v206 == (unsigned int)GameHr_7a83a0(v207, (v208 - v207) &
                                                                 0xFFFFFFFC)) {
     LABEL_251:
       v94 = 0;
@@ -2586,7 +2586,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
                   v346 = COERCE_AS(__typeof__(v346),
                                    PSEUDO_REGISTER(float, "s1", "=w"));
                 }
-                GameRoutine_1841190(v428, 5u),
+                GameHr_1841190(v428, 5u),
                     v342 = COERCE_AS(__typeof__(v342),
                                      PSEUDO_REGISTER(float, "s1", "=w")),
                     v343 = COERCE_AS(__typeof__(v343),
@@ -2619,7 +2619,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
                 }
                 v366 = 6;
               LABEL_527:
-                GameRoutine_1841190(v365, v366),
+                GameHr_1841190(v365, v366),
                     v342 = COERCE_AS(__typeof__(v342),
                                      PSEUDO_REGISTER(float, "s1", "=w")),
                     v343 = COERCE_AS(__typeof__(v343),
@@ -3429,7 +3429,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
                                      PSEUDO_REGISTER(float, "s2", "=w")),
                     v346 = COERCE_AS(__typeof__(v346),
                                      PSEUDO_REGISTER(float, "s1", "=w"));
-                v306 = GameRoutine_68e2e0(v437),
+                v306 = GameHr_68e2e0(v437),
                 v342 = COERCE_AS(__typeof__(v342),
                                  PSEUDO_REGISTER(float, "s1", "=w")),
                 v343 = COERCE_AS(__typeof__(v343),
@@ -4170,7 +4170,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
                                      PSEUDO_REGISTER(float, "s1", "=w"));
                 goto LABEL_468;
               }
-              if (GameRoutine_1a09d30(*(const char**)(v437 + 8),
+              if (strcmp_plt(*(const char**)(v437 + 8),
                                       GameData_1af737a) != 0) {
                 v299 = "MID_Sys_NoWalkingEntry";
               }
@@ -4305,7 +4305,7 @@ void MapTerrainInfo_1824f40(int a1, int a2, char a3)
       v343 = COERCE_AS(__typeof__(v343), PSEUDO_REGISTER(float, "s2", "=w")),
       v345 = COERCE_AS(__typeof__(v345), PSEUDO_REGISTER(float, "s2", "=w")),
       v346 = COERCE_AS(__typeof__(v346), PSEUDO_REGISTER(float, "s1", "=w"));
-      v446_.v447 = GameRoutine_1a09c70(v446_.v446),
+      v446_.v447 = strlen_plt(v446_.v446),
       v342 = COERCE_AS(__typeof__(v342), PSEUDO_REGISTER(float, "s1", "=w")),
       v343 = COERCE_AS(__typeof__(v343), PSEUDO_REGISTER(float, "s2", "=w")),
       v345 = COERCE_AS(__typeof__(v345), PSEUDO_REGISTER(float, "s2", "=w")),

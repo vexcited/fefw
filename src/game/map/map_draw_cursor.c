@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f0a0d0(__int64, int);
+__int64 GameHr_f0a0d0(__int64, int);
 __int64 GameRoutine_f1e9a0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -45,7 +45,7 @@ bool MapDrawCursor_Unknown6(__int64 a1)
   v2 = GameData_212d020[0];
   v3 = *(_QWORD*)GameData_212d020[0];
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 40LL))(a1);
-  if ((GameRoutine_f0a0d0(v3, v4) & 1) == 0) {
+  if ((GameHr_f0a0d0(v3, v4) & 1) == 0) {
     return false;
   }
   v5 = *(_QWORD*)v2;

@@ -12,7 +12,7 @@ __int64 MapPanelRoute_DeletingDestructor(_QWORD* a1);
 extern __int64 (*game_map_RouteMeshData_vtable[])();
 extern __int64* GameData_212f8b0[14];
 _QWORD* MapPanelRoute_f1cba0(_QWORD* result);
-__int64* GameRoutine_64dfe0(__int64* result, __int64*);
+__int64* GameHr_64dfe0(__int64* result, __int64*);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 GameRoutine_f1c4a0(__int64**, __int64);
 __int64 GameRoutine_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
@@ -36,7 +36,7 @@ extern __int64* GameData_212cfd8[7];
 extern __int64 GameData_212d020[5];
 extern __int64 GameData_21a60e0;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 unsigned __int64 HeightCellMap_1002e20(unsigned __int64 result,
                                        unsigned __int8*, int);
 void MapPanelRoute_Unknown3(__int64 a1);
@@ -1054,7 +1054,7 @@ LABEL_189:
       LANES128(v106[15]).n128_f32[0] = v114 + LANES128(v106[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v118 + 40))(v106 + 3),
           v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w"));
-      GameRoutine_f54fe0(v106 + 3),
+      game_map_f54fe0(v106 + 3),
           v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w"));
       v119 = (float32x4_t*)LANES128(*(v106)).n128_u64[1];
       if ((LANES128(v106[17]).n128_u8[0] & 1) != 0 ||
@@ -1093,7 +1093,7 @@ LABEL_189:
         }
         v122 = *(__int64**)(v1 + 24);
         --*(_QWORD*)(v1 + 32);
-        GameRoutine_64dfe0(v122, (__int64*)v106),
+        GameHr_64dfe0(v122, (__int64*)v106),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w"));
         v123 = LANES128(v106[19]).n128_i64[0];

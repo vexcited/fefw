@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -15,8 +15,8 @@ __int64 SkillParts_Destructor(_QWORD* a1)
   __int64 result;
 
   *a1 = game_map_MapSkillInfo_SkillParts_vtable;
-  GameRoutine_155e140(a1 + 1);
-  GameRoutine_155e140(a1 + 1);
+  LayoutAccessor_155e140(a1 + 1);
+  LayoutAccessor_155e140(a1 + 1);
   v2 = a1[13];
   if (v2 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

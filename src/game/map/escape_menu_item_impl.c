@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_778140(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 VTarget_778140(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
 extern __int64 (*game_map_anonymous_DirectSkillMenuItem_vtable[])();
@@ -224,7 +224,7 @@ __int64 EscapeMenuItem_19f6a70(__int64 a1, __int64 a2)
 
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 608LL))(a1);
   v5 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 568LL))(a1);
-  v6 = GameRoutine_778140(a2, v5, v4, 0);
+  v6 = VTarget_778140(a2, v5, v4, 0);
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a2 + 24LL))(v6) & 1) == 0 ||
       *(_DWORD*)(a2 + 12348) != 1) {
     return 0;

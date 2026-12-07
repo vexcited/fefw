@@ -8,7 +8,7 @@ __int64 std___1___next_prime(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_65c760();
+void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_history_anonymous_1241580_alt1(
     __int64*, unsigned __int64) __asm__("game_map_history_anonymous_1241580");
@@ -194,7 +194,7 @@ LABEL_22:
     v34 = (signed __int64)v31 - *(_QWORD*)a1;
     v35 = (v34 >> 3) + 1;
     if (v35 >> 61 != 0) {
-      GameRoutine_65c760();
+      GameHr_65c760();
     }
     v36 = v30 - v33;
     if (v36 >> 2 > v35) {

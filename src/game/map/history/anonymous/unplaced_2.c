@@ -7,7 +7,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_65c760();
+void __attribute__((noreturn)) GameHr_65c760();
 void game_map_history_anonymous_1241580(__int64, unsigned __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_map_history_anonymous_1243060(__int64 a1, __int64 a2);
@@ -264,7 +264,7 @@ void game_map_history_anonymous_1243060(__int64 a1, __int64 a2)
         v56 = (signed __int64)v53 - *(_QWORD*)a1;
         v57 = (v56 >> 3) + 1;
         if (v57 >> 61 != 0) {
-          GameRoutine_65c760();
+          GameHr_65c760();
         }
         v58 = v52 - v55;
         if (v58 >> 2 > v57) {

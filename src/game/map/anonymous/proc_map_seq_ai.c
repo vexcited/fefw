@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_11ef240(_QWORD);
-__int64 GameRoutine_1566440(_QWORD, _QWORD);
-__int64 GameRoutine_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_1567280(_QWORD, _QWORD);
+__int64 GameHr_11ef240(_QWORD);
+__int64 ui_1566440(_QWORD, _QWORD);
+__int64 GameHr_1567000(_QWORD, _QWORD);
+__int64 ui_1567280(_QWORD, _QWORD);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_743a00(_QWORD);
+__int64 GameHr_743a00(_QWORD);
 __int64 MapInfo_825790(_QWORD*);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -68,7 +68,7 @@ __int64 ProcMapSeqAI_Destructor(__int64 a1)
   *(_QWORD*)a1 = game_map_anonymous_ProcMapSeqAI_vtable;
   if (*(_BYTE*)(a1 + 220) == 1) {
     if (game_gameui_Footer_instance_ != 0) {
-      GameRoutine_1567000(game_gameui_Footer_instance_, 0);
+      GameHr_1567000(game_gameui_Footer_instance_, 0);
     }
     *(_BYTE*)(a1 + 220) = 0;
   }
@@ -79,7 +79,7 @@ __int64 ProcMapSeqAI_Destructor(__int64 a1)
     v5 = v3[2];
     v3[2] = 0;
     if (v5 != 0) {
-      GameRoutine_11ef240(v5);
+      GameHr_11ef240(v5);
       v6 = 128;
       if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
         v6 = 56;
@@ -113,7 +113,7 @@ __int64 ProcMapSeqAI_Destructor(__int64 a1)
     *(_BYTE*)(v10 + 25) = 0;
   }
   *(_DWORD*)(v10 + 20) = v11 & 0x9FFFFFFF;
-  GameRoutine_743a00(*GameData_212cfd0[0]);
+  GameHr_743a00(*GameData_212cfd0[0]);
   v12 = *GameData_212cfd8[0];
   *(_DWORD*)(v12 + 168) = 1;
   *(_DWORD*)(v12 + 196) = 0;
@@ -215,7 +215,7 @@ __int64 ProcMapSeqAI_Unknown3(__int64 result)
     if (*(_BYTE*)(result + 220) == 1) {
       if (game_gameui_Footer_instance_ != 0) {
         v3 = result;
-        GameRoutine_1567000(game_gameui_Footer_instance_, 0);
+        GameHr_1567000(game_gameui_Footer_instance_, 0);
         result = v3;
       }
       *(_BYTE*)(result + 220) = 0;
@@ -223,8 +223,8 @@ __int64 ProcMapSeqAI_Unknown3(__int64 result)
   }
   else if ((*(_BYTE*)(result + 220) & 1) == 0) {
     v4 = result;
-    GameRoutine_1566440(result + 152, 0);
-    result = GameRoutine_1567280(v4 + 152, "Wait");
+    ui_1566440(result + 152, 0);
+    result = ui_1567280(v4 + 152, "Wait");
     *(_BYTE*)(v4 + 220) = 1;
   }
   return result;

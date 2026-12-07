@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_12297e0(__int64, int);
-__int64 GameRoutine_1272780(_QWORD, _QWORD);
-__int64 GameRoutine_159da00(_QWORD, _QWORD, _QWORD);
+__int64 game_map_history_12297e0(__int64, int);
+__int64 GameHr_1272780(_QWORD, _QWORD);
+__int64 game_159da00(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -26,7 +26,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void GameRoutine_159da00_alt1(__int64*, unsigned int,
-                              unsigned int) __asm__("GameRoutine_159da00");
+                              unsigned int) __asm__("game_159da00");
 
 __int64 HistoryMenu_126fe90(__int64 a1)
 {
@@ -177,11 +177,11 @@ __int64 HistoryMenu_1270740(__int64 a1)
   if (*GameData_21309c8[0] != 0) {
     v3 = *(_DWORD*)(a1 + ((__int64)((*(_DWORD*)(a1 + 1600) + 5) % 11) << 6) +
                     896);
-    v4 = GameRoutine_12297e0(*GameData_21309c8[0], v3);
+    v4 = game_map_history_12297e0(*GameData_21309c8[0], v3);
     if (v3 >= 1 && v4 != 0) {
       for (i = v3 + 1; i >= 2; --i) {
         v6 = i - 2;
-        v9 = GameRoutine_12297e0(v2, i - 2);
+        v9 = game_map_history_12297e0(v2, i - 2);
         if (v9 == 0) {
           break;
         }
@@ -190,13 +190,13 @@ __int64 HistoryMenu_1270740(__int64 a1)
             *(_BYTE*)(*(__int64 (**)(_BYTE*))(*(_QWORD*)v10 + 56LL))(v10) ==
                 1 &&
             v10[18] == 0) {
-          return GameRoutine_1272780(a1 - 176, v6 & (unsigned int)~(v6 >> 31));
+          return GameHr_1272780(a1 - 176, v6 & (unsigned int)~(v6 >> 31));
         }
       }
     }
   }
   v6 = -1;
-  return GameRoutine_1272780(a1 - 176, v6 & (unsigned int)~(v6 >> 31));
+  return GameHr_1272780(a1 - 176, v6 & (unsigned int)~(v6 >> 31));
 }
 
 #pragma GCC visibility pop

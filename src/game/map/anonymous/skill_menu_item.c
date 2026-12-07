@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157e3a0(__int64*, unsigned int*, unsigned int, __int64);
+__int64 game_gameui_157e3a0(__int64*, unsigned int*, unsigned int, __int64);
 __int64 GameRoutine_159d390(__int64, _DWORD*, char);
 __int64 MapUnitCommandSkillMenu_15bdea0();
 __int64 Pane_58f8a0(_QWORD, _QWORD, _QWORD);
@@ -28,8 +28,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 void Util_157e3a0(__int64*, unsigned int*, unsigned int, __int64);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_77aca0(__int64, __int16, __int16);
-__int64 GameRoutine_f09ca0(_QWORD*, __int64);
+__int64 game_map_VTarget_EnumerateSubTarget_77aca0(__int64, __int16, __int16);
+__int64 GameHr_f09ca0(_QWORD*, __int64);
 __int64 VTarget_779120(__int64);
 extern __int64* GameData_212c880[5];
 extern __int64 GameData_21cd0e8;
@@ -74,7 +74,7 @@ void SkillMenuItem_OnSelect(__int64 a1)
   }
   (*(void (**)(__int64))(*(_QWORD*)a1 + v2))((__int64)a1);
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 568LL))(a1) & 1) != 0 &&
-      (GameRoutine_77aca0(GameData_21cd0e8 + 8,
+      (game_map_VTarget_EnumerateSubTarget_77aca0(GameData_21cd0e8 + 8,
                           *(_DWORD*)(GameData_21cd108 + 12),
                           *(_DWORD*)(GameData_21cd108 + 16)),
        v3 = VTarget_779120(GameData_21cd0e8 + 8),
@@ -108,7 +108,7 @@ void SkillMenuItem_OnSelect(__int64 a1)
     v8_.v14 = *(_BYTE*)(GameData_21cd108 + 20);
     v8_.v17 = 26;
     strcpy(v18_.v18, "SkillMenuItem");
-    GameRoutine_f09ca0((_QWORD*)GameData_21cd120, (__int64)&v8_.v8);
+    GameHr_f09ca0((_QWORD*)GameData_21cd120, (__int64)&v8_.v8);
     if ((v8_.v17 & 1) != 0 && v18_.v19 != 0) {
       v7 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

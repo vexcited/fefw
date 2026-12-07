@@ -19,14 +19,14 @@ __int64 Impl_DeletingDestructor_1286dc0_alt1(_QWORD* a1) __asm__(
     "Impl_DeletingDestructor_1286dc0");
 __int64
 Impl_Destructor_12a72c0_alt1(__int64 result) __asm__("Impl_Destructor_12a72c0");
-__int64 GameRoutine_12274e0(__int64 result, __int64*);
-__int64 GameRoutine_1235300(_QWORD);
-__int64 GameRoutine_123e8c0(_QWORD);
-__int64 GameRoutine_123eae0(void);
-__int64 GameRoutine_1241280(__int64 result, unsigned __int64, int, int);
-__int64 GameRoutine_1242460(_QWORD*, unsigned __int64);
-__int64 GameRoutine_1285760(_QWORD, _QWORD);
-__int64 GameRoutine_12a5400(_QWORD*, __int64);
+__int64 GameHr_12274e0(__int64 result, __int64*);
+__int64 GameHr_1235300(_QWORD);
+__int64 GameHr_123e8c0(_QWORD);
+__int64 GameHr_123eae0(void);
+__int64 game_map_history_anonymous_1241280(__int64 result, unsigned __int64, int, int);
+__int64 GameHr_1242460(_QWORD*, unsigned __int64);
+__int64 GameHr_1285760(_QWORD, _QWORD);
+__int64 GameHr_12a5400(_QWORD*, __int64);
 __int64 Impl_12a6e80_alt1(_QWORD) __asm__("Impl_12a6e80");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
@@ -51,7 +51,7 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn)) GameRoutine_12a6f80(void);
 void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_65c760(_QWORD);
+void __attribute__((noreturn)) GameHr_65c760(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
 __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2);
 _QWORD* Impl_1235480(_QWORD* result);
@@ -91,14 +91,14 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void Impl_12a6fa0(__int64* a1, const char* a2, char a3, char a4, int a5);
 __int64
 GameRoutine_12274e0_alt1(__int64 result,
-                         unsigned __int64*) __asm__("GameRoutine_12274e0");
+                         unsigned __int64*) __asm__("GameHr_12274e0");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void __attribute__((noreturn))
-GameRoutine_65c760_alt1() __asm__("GameRoutine_65c760");
+GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void Impl_12439e0(__int64 a1, __int64 a2, unsigned int a3);
 void Impl_Destructor_1243e00(_QWORD* a1);
 void Impl_Destructor_1286cc0(_QWORD* a1);
@@ -127,9 +127,9 @@ __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2)
     v4 = game_script_map_obj_g_object_records;
     if (game_script_map_obj_g_object_records == 0) {
     LABEL_13:
-      v8 = GameRoutine_1285760(a1, a2);
-      v9 = GameRoutine_1235300(v8);
-      result = GameRoutine_123e8c0(v9);
+      v8 = GameHr_1285760(a1, a2);
+      v9 = GameHr_1235300(v8);
+      result = GameHr_123e8c0(v9);
       *((_DWORD*)v2 + 3) = 0;
       *(_QWORD*)((char*)v2 + 828) = 0;
       *((_BYTE*)v2 + 8) = 1;
@@ -167,7 +167,7 @@ __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2)
     a1 = (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*a1 + v7))(a1, a2);
     goto LABEL_12;
   }
-  result = GameRoutine_123eae0();
+  result = GameHr_123eae0();
 LABEL_14:
   *((_BYTE*)v2 + 9) = 0;
   return result;
@@ -198,7 +198,7 @@ __int64 game_map_history_anonymous_Impl_Deserialize_lambda1_Invoke(
   v3 = *(_QWORD*)(a1 + 8);
   v4 = *a2;
   v5 = *a3;
-  result = GameRoutine_1242460((_QWORD*)(v3 + 456), *a2);
+  result = GameHr_1242460((_QWORD*)(v3 + 456), *a2);
   if ((result & 1) != 0) {
     if (v5 == 1) {
       v7 = v3 + 520;
@@ -215,7 +215,7 @@ __int64 game_map_history_anonymous_Impl_Deserialize_lambda1_Invoke(
       v8 = v4;
       v9 = 0;
     }
-    GameRoutine_1241280(v7, v8, v9, 0);
+    game_map_history_anonymous_1241280(v7, v8, v9, 0);
     v11[0] = v4;
     v11[1] = &GameData_1a9f09e;
     result = game_GameVariableTable_Find(
@@ -1012,7 +1012,7 @@ __int64 game_map_history_anonymous_Impl_RegisterAll_lambda0_Invoke(__int64 a1,
       (_DWORD)(result = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 72LL))(a2)) !=
           0) {
     v5 = (*(__int64 (**)(__int64))(*(_QWORD*)a2 + 24LL))(a2);
-    return GameRoutine_12a5400(v2, v5);
+    return GameHr_12a5400(v2, v5);
   }
   return result;
 }

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_17826a0(__int64, __int64);
-__int64 GameRoutine_871660(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_17826a0(__int64, __int64);
+__int64 game_map_MapSortieMenu_CreateBattleStartDialog(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
@@ -178,7 +178,7 @@ __int64 MapSortieTroopMenu_Unknown109(_QWORD* a1)
   if (v6 == nullptr) {
     v6 = a1;
   }
-  GameRoutine_17826a0(v6[4], v5);
+  GameHr_17826a0(v6[4], v5);
   return 8;
 }
 
@@ -197,7 +197,7 @@ __int64 MapSortieTroopMenu_Unknown112(__int64 a1)
   if (v1 != 0) {
     a1 = v1;
   }
-  v2 = GameRoutine_871660(a1, v5_.v5);
+  v2 = game_map_MapSortieMenu_CreateBattleStartDialog(a1, v5_.v5);
   if (v5_.v6 == v5_.v5) {
     v3 = 32;
   }
@@ -280,7 +280,7 @@ __int64 MapSortieTroopMenu_Unknown128(__int64 a1)
       *(_DWORD*)(v8 + 96) = 0;
       *(_QWORD*)v8 = game_map_anonymous_MapSortieMenuItem_vtable;
       *(_QWORD*)(v8 + 8) = 0;
-      result = GameRoutine_16e0c00(a1, v8);
+      result = BasicMenuCursor_16e0c00(a1, v8);
       if (v4 == 0) {
         break;
       }

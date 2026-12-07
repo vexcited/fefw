@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_75d120(_QWORD, _QWORD);
+__int64 GameHr_75d120(_QWORD, _QWORD);
 __int64 GameRoutine_822180(void);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -19,7 +19,7 @@ extern __int64 GameData_21ec9b8;
 extern __int64 GameData_21ec9c8;
 extern __int64 GameData_21ec9d0;
 extern __int64 fw_memory_g_heap_manager;
-void GameRoutine_821570();
+void game_821570();
 void ProcEventBattle_822180();
 
 __int64 ProcEventBattle_Destructor(__int64 a1)
@@ -63,7 +63,7 @@ __int64 ProcEventBattle_Unknown2(__int64 a1)
   int v6;
   bool v7;
 
-  result = GameRoutine_75d120(a1, 1);
+  result = GameHr_75d120(a1, 1);
   v3 = *(unsigned __int8**)(a1 + 16);
   if (v3 != nullptr) {
     v4 = *v3;
@@ -159,7 +159,7 @@ void ProcEventBattle_822180()
       GameData_21ec9b8 = v12 - 8;
     }
   }
-  GameRoutine_821570();
+  game_821570();
 }
 
 #pragma GCC visibility pop

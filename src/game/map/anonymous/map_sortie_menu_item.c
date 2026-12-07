@@ -6,14 +6,14 @@ extern __int64 GameData_21ca240;
 extern __int64 GameData_21ca248;
 extern __int64 GameData_21ca310;
 bool MapSortieMenuItem_Unknown89();
-__int64 GameRoutine_1784360(__int64, _QWORD*, __int64);
+__int64 game_map_anonymous_1784360(__int64, _QWORD*, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_178cf10(__int64);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(__int64 result);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 extern __int64* GameData_212d670[3];
 extern __int64 GameData_212d690;
-void GameRoutine_156c910(__int64 result, const char*, int, ...);
+void game_156c910(__int64 result, const char*, int, ...);
 __int64 MapSortieMenuItem_ACall(_QWORD* a1);
 
 __int64 MapSortieMenuItem_ACall(_QWORD* a1)
@@ -34,7 +34,7 @@ __int64 MapSortieMenuItem_ACall(_QWORD* a1)
   else {
     v5 = a1[1];
   }
-  if ((GameRoutine_1784360(v5, a1, v3) & 1) == 0) {
+  if ((game_map_anonymous_1784360(v5, a1, v3) & 1) == 0) {
     return 1;
   }
   game_menu_178cf10((__int64)a1);
@@ -55,7 +55,7 @@ __int64 MapSortieMenuItem_ACall(_QWORD* a1)
   if (result != 0) {
     result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
     if (result != 0) {
-      GameRoutine_156c910(result, "%d", 1, v8);
+      game_156c910(result, "%d", 1, v8);
       return 0;
     }
   }

@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
+__int64 ui_1567590(_QWORD, _QWORD);
 __int64 GameRoutine_15d2000(__int64, __int64, __int64);
 __int64 GameRoutine_15d2830(__int64, unsigned __int16*, __int64);
-__int64 GameRoutine_f09ca0(void);
+__int64 GameHr_f09ca0(void);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 GameData_212d020[5];
@@ -18,8 +18,8 @@ extern __int64* game_g_empty_item_ptr;
 __int64 MapUnitCommandAttackMenu_161eea0(__int64 a1);
 __int64 MapUnitCommandAttackMenu_161eec0(__int64 a1);
 __int64 GameRoutine_1567590_alt1(__int64 result,
-                                 char) __asm__("GameRoutine_1567590");
-__int64 GameRoutine_f09ca0_alt1(_QWORD*, __int64) __asm__("GameRoutine_f09ca0");
+                                 char) __asm__("ui_1567590");
+__int64 GameRoutine_f09ca0_alt1(_QWORD*, __int64) __asm__("GameHr_f09ca0");
 __int64 game_gameui_anonymous_15d2000(__int64, __int64, __int64);
 __int64 game_gameui_anonymous_15d2830(__int64, __int64, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(

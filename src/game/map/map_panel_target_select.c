@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_74e080(_QWORD, _QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_74e080(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f8b0[14];
@@ -19,7 +19,7 @@ __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_map_f54910(__int64);
-char** GameRoutine_f155c0(char** result, char*, char*, unsigned __int64);
+char** GameHr_f155c0(char** result, char*, char*, unsigned __int64);
 void __attribute__((noreturn)) String_60a250(const char*);
 __int64 MapPanelTargetSelect_f176c0(__int64** a1, __int64 a2);
 __int64 DeployData_f25050(__int64);
@@ -37,7 +37,7 @@ extern __int64 (*GameData_1ff2490[])();
 extern __int64 GameData_212d020[5];
 extern __int64 GameData_212d038[2];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -45,7 +45,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void game_map_MapPanelTargetSelect_UpdateTarget(__int64 a1);
 extern _UNKNOWN* GameData_212c958;
 extern __int64 GameData_221fdd8;
-void GameRoutine_f172c0(float, __int64, _QWORD*, __int64);
+void game_map_f172c0(float, __int64, _QWORD*, __int64);
 void MapPanelTargetSelect_Unknown4(__int64 a1);
 __int64 GameRoutine_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                            __int64);
@@ -485,7 +485,7 @@ void MapPanelTargetSelect_Unknown4(__int64 a1)
   LANES128(v7).n128_u64[1] = LANES128(v5).n128_u64[0];
   v10_.v11 = v7;
   v10_.v12 = v6;
-  GameRoutine_f172c0(0x1.0000000000000p+0f, a1, (_QWORD*)(a1 + 16),
+  game_map_f172c0(0x1.0000000000000p+0f, a1, (_QWORD*)(a1 + 16),
                      (__int64)v10_.v10);
   if ((v10_.v10[0] & 1) != 0 && v10_.v10[2] != 0) {
     v9 = 128;
@@ -621,7 +621,7 @@ LABEL_20:
   *(_QWORD*)(v10 + 136) = *(_QWORD*)(a2 + 88);
   *(_QWORD*)(v10 + 128) = *(_QWORD*)(a2 + 80);
   if (v10 + 48 != a2) {
-    GameRoutine_f155c0(
+    GameHr_f155c0(
         (char**)(v10 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
         (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
     CharacterController_d42d20(
@@ -820,7 +820,7 @@ _QWORD* MapPanelTargetSelect_f17c00(_QWORD* a1, _QWORD* a2)
   }
   v7 = a1[1];
   --a1[2];
-  GameRoutine_64dfe0(v7, a2);
+  GameHr_64dfe0(v7, a2);
   v8 = a2[21];
   a2[6] = GameData_212f8b0[0] + 2;
   v9 = fw_memory_g_heap_manager_ptr;
@@ -876,7 +876,7 @@ __int64 game_map_MapPanelTargetSelect_UpdateTarget_lambda0_Invoke(__int64 a1,
 
   v2 = *(_QWORD*)(a1 + 8);
   v4 = *(unsigned __int16*)(a2 + 1);
-  return GameRoutine_74e080(v2, &v4);
+  return GameHr_74e080(v2, &v4);
 }
 
 __int64 game_map_MapPanelTargetSelect_UpdateTarget_lambda1_Invoke(__int64 a1,

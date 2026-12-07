@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7dbc20(unsigned __int64, int);
-__int64 GameRoutine_7dbdd0(__int64);
+__int64 GameHr_7dbc20(unsigned __int64, int);
+__int64 GameHr_7dbdd0(__int64);
 __int64 GameRoutine_9a28e0(_QWORD);
 __int64 Situation_764060(void);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -219,7 +219,7 @@ __int64 BonusExpList_7ffec0(__int64* a1, __int64 a2)
       while (1) {
         v42_.v42 = *(_QWORD*)v5;
         LODWORD(v42_.v43) = *(_DWORD*)(v5 + 8);
-        v14 = GameRoutine_7dbdd0(a2);
+        v14 = GameHr_7dbdd0(a2);
         v15 = *(_QWORD*)(a2 + 440);
         if (v14 >= 0x1F4) {
           v16 = 500;
@@ -303,7 +303,7 @@ __int64 BonusExpList_7ffec0(__int64* a1, __int64 a2)
         }
       LABEL_10:
         v10 = v42_.v42 & 0xFE03FE00007FFFFELL | (unsigned int)(v16 << 23);
-        v11 = GameRoutine_7dbc20(
+        v11 = GameHr_7dbc20(
             GameData_21d99e8,
             (unsigned int)(unsigned __int8)(*(_DWORD*)v5 >> 15) - v9);
         if (v11 >= 0x1F4) {

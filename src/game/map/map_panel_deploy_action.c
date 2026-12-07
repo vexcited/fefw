@@ -4,12 +4,12 @@
 
 __attribute__((swiftcall)) void GameRoutine_f256b0(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD, _QWORD);
-__int64 GameRoutine_1049ba0(_QWORD, _QWORD);
-__int64 GameRoutine_845840(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f097d0(__int64);
-__int64 GameRoutine_f16a70(_QWORD);
-__int64 GameRoutine_f25920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f43b80(_QWORD);
+__int64 GameHr_1049ba0(_QWORD, _QWORD);
+__int64 GameHr_845840(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_f097d0(__int64);
+__int64 MassMeshGroup_f16a70(_QWORD);
+__int64 GameHr_f25920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MassMeshData_Destructor(_QWORD);
 __int64 GameRoutine_f445e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD, _QWORD);
 __int64 GameRoutine_f44f60(_QWORD);
@@ -39,9 +39,9 @@ DeployData_f256b0(PSEUDO_X8, __int64, unsigned int, unsigned int, unsigned int);
 __int64* GameHr_fbb8a0(unsigned int, unsigned int, __int64);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_845840_alt1(_QWORD*, __int16,
-                                __int16) __asm__("GameRoutine_845840");
+                                __int16) __asm__("GameHr_845840");
 __int64 GameRoutine_f25920_alt1(__int64, int, int, unsigned int,
-                                __int16) __asm__("GameRoutine_f25920");
+                                __int16) __asm__("GameHr_f25920");
 __int64 MapPanelDeployAction_1049ba0(__int64, __int64);
 __int64 MassMeshData_f445e0(__int64, int, unsigned int, unsigned int, char,
                             char, __int64, char);
@@ -978,7 +978,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
         v29 = *(_QWORD*)(*v3 + 248);
         v30 = *(_QWORD*)(*v3 + 256);
         while (v29 != v30) {
-          v46 = GameRoutine_f097d0(*v3),
+          v46 = GameHr_f097d0(*v3),
           v40 = COERCE_AS(__typeof__(v40),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v42 = COERCE_AS(__typeof__(v42),
@@ -1009,7 +1009,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
             v34 = *v3;
             v35 = *v32;
             v36 = v32[1];
-            v37 = GameRoutine_f097d0(*v3),
+            v37 = GameHr_f097d0(*v3),
             v40 = COERCE_AS(__typeof__(v40),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v42 = COERCE_AS(__typeof__(v42),
@@ -1192,11 +1192,11 @@ __int64 MapPanelDeployAction_Destructor(_QWORD* a1)
   *a1 = game_map_MapPanelDeployAction_vtable;
   MapDrawTargetSelectInfo_Destructor(a1 + 62);
   a1[2] = game_map_MassMeshGroup_vtable;
-  GameRoutine_f43b80(a1 + 16);
-  GameRoutine_f16a70(a1[13]);
-  GameRoutine_f16a70(a1[10]);
-  GameRoutine_f16a70(a1[7]);
-  return GameRoutine_f16a70(a1[4]);
+  MassMeshData_Destructor(a1 + 16);
+  MassMeshGroup_f16a70(a1[13]);
+  MassMeshGroup_f16a70(a1[10]);
+  MassMeshGroup_f16a70(a1[7]);
+  return MassMeshGroup_f16a70(a1[4]);
 }
 
 __int64 MapPanelDeployAction_DeletingDestructor(_QWORD* a1)
@@ -1206,11 +1206,11 @@ __int64 MapPanelDeployAction_DeletingDestructor(_QWORD* a1)
   *a1 = game_map_MapPanelDeployAction_vtable;
   MapDrawTargetSelectInfo_Destructor(a1 + 62);
   a1[2] = game_map_MassMeshGroup_vtable;
-  GameRoutine_f43b80(a1 + 16);
-  GameRoutine_f16a70(a1[13]);
-  GameRoutine_f16a70(a1[10]);
-  GameRoutine_f16a70(a1[7]);
-  GameRoutine_f16a70(a1[4]);
+  MassMeshData_Destructor(a1 + 16);
+  MassMeshGroup_f16a70(a1[13]);
+  MassMeshGroup_f16a70(a1[10]);
+  MassMeshGroup_f16a70(a1[7]);
+  MassMeshGroup_f16a70(a1[4]);
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

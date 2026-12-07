@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_74e080(_QWORD, _QWORD);
+__int64 GameHr_74e080(_QWORD, _QWORD);
 __int64
 game_map_MapPanelTargetSelectSub_UpdateTarget_lambda0_Invoke(__int64 a1,
                                                              __int64 a2);
@@ -35,8 +35,8 @@ extern __int64 GameData_212d038[2];
 extern __int64 GameData_221fdd8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
-void GameRoutine_f172c0(float, __int64, _QWORD*, __int64);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
+void game_map_f172c0(float, __int64, _QWORD*, __int64);
 void __attribute__((noreturn)) String_60a250(const char*);
 void game_map_MapPanelTargetSelectSub_UpdateTarget(__int64 a1);
 __n128 MapPanelTargetSelectSub_Unknown4_alt1(__int64 a1) __asm__(
@@ -51,7 +51,7 @@ __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 GameRoutine_f172c0_alt1(float, __int64, _QWORD*,
-                                __int64) __asm__("GameRoutine_f172c0");
+                                __int64) __asm__("game_map_f172c0");
 __int64 MapPanelTargetSelect_f176c0(__int64**, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -412,7 +412,7 @@ LABEL_78:
       v55 = LANES128(v46[3]).n128_u64[0];
       LANES128(v46[15]).n128_f32[0] = v51 + LANES128(v46[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v55 + 40))(v46 + 3);
-      GameRoutine_f54fe0(v46 + 3);
+      game_map_f54fe0(v46 + 3);
       if ((LANES128(v46[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v46[17]).n128_f32[1] > 0x0.0p+0f) {
         v56 = (__int64*)LANES128(*(v46)).n128_u64[1];
@@ -520,7 +520,7 @@ __int64 game_map_MapPanelTargetSelectSub_UpdateTarget_lambda0_Invoke(__int64 a1,
 
   v2 = *(_QWORD*)(a1 + 8);
   v4 = *(unsigned __int16*)(a2 + 1);
-  return GameRoutine_74e080(v2, &v4);
+  return GameHr_74e080(v2, &v4);
 }
 
 __int64 game_map_MapPanelTargetSelectSub_UpdateTarget_lambda1_Invoke(__int64 a1,

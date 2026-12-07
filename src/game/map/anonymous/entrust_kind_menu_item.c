@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_828dc0(__int64, __int64, int);
+__int64 GameVariable_828dc0(__int64, __int64, int);
 __int64 game_HashString(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1ab7db8;
 extern __int64 GameData_21ca2f8;
@@ -39,7 +39,7 @@ __int64 EntrustKindMenuItem_ACall(__int64 a1, __int64 a2)
   v3[1] = &GameData_1ab7db8;
   v3[0] = game_HashString(&GameData_1ab7db8, a2);
   if (game_GameModeData_instance_ != 0) {
-    GameRoutine_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48),
+    GameVariable_828dc0(*(_QWORD*)(game_GameModeData_instance_ + 48),
                        (__int64)v3, 1);
   }
   return 7;

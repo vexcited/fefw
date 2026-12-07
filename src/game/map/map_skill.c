@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7c91c0(__int64, int, int, __int64, __int64);
+__int64 game_map_7c91c0(__int64, int, int, __int64, __int64);
 __int64 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern _UNKNOWN game_g_random_mutex;
@@ -89,7 +89,7 @@ void game_map_MapSkill_TryPutTerrain_lambda0_Invoke_9129a0(__int64 a1, int* a2,
   v20 = 0;
   v21 = *GameData_212cfb8[0];
   do {
-    v22 = GameRoutine_7c91c0(*(_QWORD*)(v21 + 16), v4, v6, v7,
+    v22 = game_map_7c91c0(*(_QWORD*)(v21 + 16), v4, v6, v7,
                              *(_QWORD*)(*(_QWORD*)(v17 + 664) + v19));
     --v18;
     v19 += 16;
@@ -174,7 +174,7 @@ void game_map_MapSkill_TryPutTerrain_lambda0_Invoke_912c40(__int64 a1,
   v19 = 0;
   v20 = *GameData_212cfb8[0];
   do {
-    v21 = GameRoutine_7c91c0(*(_QWORD*)(v20 + 16), v3, v5, v6,
+    v21 = game_map_7c91c0(*(_QWORD*)(v20 + 16), v3, v5, v6,
                              *(_QWORD*)(*(_QWORD*)(v16 + 664) + v18));
     --v17;
     v18 += 16;

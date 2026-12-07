@@ -10,7 +10,7 @@ extern __int64 (*game_map_MapPanelDanger_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MapPanelDanger_Destructor(_QWORD* a1);
 __int64 MapPanelDanger_DeletingDestructor(_QWORD* a1);
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
 extern __int64* GameData_212ce90[3];
 extern __int64* GameData_212ce98[2];
 extern __int64* GameData_212f8b0[14];
@@ -21,7 +21,7 @@ bool game_map_MapPanelDanger_UpdateMeshDanger_lambda0_Invoke(__int64 a1,
 __int64 game_map_MapPanelDanger_UpdateMeshDanger_lambda1_Invoke(__int64 a1,
                                                                 _DWORD* a2,
                                                                 _DWORD* a3);
-__attribute__((swiftcall)) void GameRoutine_f0ea80(PSEUDO_X8, __int64 result);
+__attribute__((swiftcall)) void game_map_f0ea80(PSEUDO_X8, __int64 result);
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -29,8 +29,8 @@ __int64 CharacterController_d42d20_alt1(
     __int64 result, char*, char*,
     unsigned __int64) __asm__("CharacterController_d42d20");
 __int64 DangerCursorMeshData_Unknown4(_QWORD);
-__int64 GameRoutine_f155c0(_QWORD);
-__int64 GameRoutine_f54fe0(_QWORD);
+__int64 GameHr_f155c0(_QWORD);
+__int64 game_map_f54fe0(_QWORD);
 __int64 GameRoutine_fcabb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
 __int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -56,7 +56,7 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 char** GameRoutine_f155c0_alt1(char** result, char*, char*,
-                               unsigned __int64) __asm__("GameRoutine_f155c0");
+                               unsigned __int64) __asm__("GameHr_f155c0");
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c958;
 extern _UNKNOWN GameData_21a6130;
@@ -85,12 +85,12 @@ String_60a250_alt1(const char*) __asm__("String_60a250");
 void game_map_MapPanelDanger_UpdateMeshDanger(__int64 a1);
 __int64 MapPanelDanger_f14660(__int64** a1, __int64 a2);
 __attribute__((swiftcall)) void
-GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("GameRoutine_f0ea80");
+GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
-                                 __int64*) __asm__("GameRoutine_64dfe0");
+                                 __int64*) __asm__("GameHr_64dfe0");
 __int64*
 GameRoutine_f155c0_alt2(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameRoutine_f155c0");
+                        unsigned __int64) __asm__("GameHr_f155c0");
 __int64 GameHr_fcabb0(long double, __int64, __int64, int, char, char, __int64,
                       __int64);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
@@ -101,7 +101,7 @@ __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("GameRoutine_f54fe0");
+GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 long double game_map_f54d00_alt1(__int64) __asm__("game_map_f54d00");
 unsigned __int64 DangerCursorMeshData_Unknown4_alt1(__int64) __asm__(
@@ -3131,7 +3131,7 @@ _QWORD* MapPanelDanger_f15340(_QWORD* a1, _QWORD* a2)
   }
   v7 = a1[1];
   --a1[2];
-  GameRoutine_64dfe0(v7, a2);
+  GameHr_64dfe0(v7, a2);
   v8 = a2[21];
   a2[6] = GameData_212f8b0[0] + 2;
   v9 = fw_memory_g_heap_manager_ptr;

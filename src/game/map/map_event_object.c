@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1195900(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1196940(_QWORD);
-__int64 GameRoutine_12274e0(_QWORD, _QWORD);
+__int64 game_1195900(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1196940(_QWORD);
+__int64 GameHr_12274e0(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD, _QWORD);
@@ -21,10 +21,10 @@ _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
 _QWORD* GameVariable_826e40(__int64, unsigned int, unsigned __int64*, int, int,
                             int, int, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_123ee60(__int64 result, unsigned __int64*);
-__int64 GameRoutine_123efa0(unsigned __int64*);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_62cf40(__int64, __int64, __int64);
+__int64 GameHr_123ee60(__int64 result, unsigned __int64*);
+__int64 GameHr_123efa0(unsigned __int64*);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_62cf40(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -41,21 +41,21 @@ MapEventObject_c8c4c0_alt1(__int64 a1,
                            __int64* a2) __asm__("MapEventObject_c8c4c0");
 __int64 GameRoutine_1195900_alt1(__int64, __int64, __int64, unsigned __int64,
                                  __int64*,
-                                 __int64) __asm__("GameRoutine_1195900");
+                                 __int64) __asm__("game_1195900");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_1196940_alt1(_QWORD*) __asm__("GameRoutine_1196940");
+void GameRoutine_1196940_alt1(_QWORD*) __asm__("GameHr_1196940");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64
 GameRoutine_12274e0_alt1(__int64 result,
-                         unsigned __int64*) __asm__("GameRoutine_12274e0");
+                         unsigned __int64*) __asm__("GameHr_12274e0");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 void MapEventObject_c8c4c0(__int64 a1, __int64* a2);
 
@@ -238,7 +238,7 @@ void MapEventObject_c8c4c0(__int64 a1, __int64* a2)
       else {
         v29 = (char*)v49_.v49 + 1;
       }
-      v30 = GameRoutine_62cf40(*as_g_script_manager_ptr, v26 + 16,
+      v30 = GameHr_62cf40(*as_g_script_manager_ptr, v26 + 16,
                                (__int64)v29) != 0;
       if ((v49_.v49[0] & 1) == 0) {
         goto LABEL_54;
@@ -321,7 +321,7 @@ void MapEventObject_c8c4c0(__int64 a1, __int64* a2)
                             (unsigned __int64*)&v51_.v51, 0, 0, 0, 99999, 0);
         if (GameData_22400f8 == 0 || *(_BYTE*)(GameData_22400f8 + 8) != 1 ||
             (*(_BYTE*)(GameData_22400f8 + 9) & 1) != 0 || v51_.v51 == 0 ||
-            (GameRoutine_123efa0((unsigned __int64*)&v51_.v51) & 1) != 0) {
+            (GameHr_123efa0((unsigned __int64*)&v51_.v51) & 1) != 0) {
           goto LABEL_106;
         }
         v42 = GameData_2240178;
@@ -375,7 +375,7 @@ void MapEventObject_c8c4c0(__int64 a1, __int64* a2)
           }
         }
       LABEL_103:
-        GameRoutine_123ee60(1, (unsigned __int64*)&v51_.v51);
+        GameHr_123ee60(1, (unsigned __int64*)&v51_.v51);
         v42 = GameData_2240178;
       LABEL_104:
         if (v42 != 0) {

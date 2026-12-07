@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_773420(__int64, __int64, long double);
-__int64 GameRoutine_775580(__int64 (**)(), __int64, _QWORD*, long double);
+__int64 game_map_775580(__int64 (**)(), __int64, _QWORD*, long double);
 __int64 GameRoutine_777700(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_7807a0(__int64, _WORD*, int, int, __int64);
-__int64 GameRoutine_844d10(_QWORD, _QWORD, _QWORD);
+__int64 game_map_anonymous_7807a0(__int64, _WORD*, int, int, __int64);
+__int64 GameHr_844d10(_QWORD, _QWORD, _QWORD);
 __int64 MapUtil_753570(int, int);
 __int64 MapUtil_756080(__int64, __int64, unsigned int, unsigned int, _BYTE*);
 __int64 Unit_6c9cf0(_QWORD, _QWORD);
@@ -75,7 +75,7 @@ __int64 game_map_ITarget_EachTarget_lambda1_Invoke_782210(__int64 a1,
                                                           __int64 a3,
                                                           __int64 a4);
 __int64* game_UnitPool_Get_alt2(_BYTE*) __asm__("game_UnitPool_Get");
-__int64 GameRoutine_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
+__int64 GameHr_757f60(__int64 result, _DWORD*, unsigned int, unsigned int,
                            __int64);
 __int64 MapUtil_753570_alt1(_QWORD, _QWORD) __asm__("MapUtil_753570");
 __int64 MapUtil_753920(_QWORD, _QWORD, _QWORD);
@@ -4213,7 +4213,7 @@ __int64 game_map_ITarget_EnumerateSubTarget_lambda2_Invoke(__int64 a1, int* a2,
     LODWORD(v8) = *(_WORD*)(v8 + 16) & 0xFFF;
   }
   v10 = v8;
-  result = GameRoutine_7807a0(v7, &v10, v5, v6, a1 + 32);
+  result = game_map_anonymous_7807a0(v7, &v10, v5, v6, a1 + 32);
   **(_BYTE**)(a1 + 80) |= result & 1;
   return result;
 }
@@ -4249,7 +4249,7 @@ __int64 game_map_ITarget_EachSelectable_lambda0_Invoke(__int64 a1, __int64 a2)
   else {
     v13 = 0;
   }
-  result = GameRoutine_844d10(a2, v13, v4);
+  result = GameHr_844d10(a2, v13, v4);
   if ((result & 1) != 0) {
   LABEL_3:
     v9 = *(_QWORD*)(*(_QWORD*)(a1 + 16) + 32LL);
@@ -4320,7 +4320,7 @@ __int64 game_map_ITarget_EachTarget_lambda1_Invoke_7820b0(__int64 a1,
   v7_.v8 = v7_.v7;
   v7_.v7[0] = GameData_1f97f00;
   v7_.v7[1] = v4;
-  GameRoutine_775580(v3, a2, v7_.v7, a3);
+  game_map_775580(v3, a2, v7_.v7, a3);
   result = (__int64)v7_.v8;
   if (v7_.v8 == v7_.v7) {
     v6 = 32;

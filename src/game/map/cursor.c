@@ -9,7 +9,7 @@ struct PseudoSret {
 };
 __int64 GameRoutine_734b40(_QWORD, _QWORD);
 __int64 GameRoutine_7bfc60(_QWORD, _QWORD);
-__int64 GameRoutine_fe96c0(_QWORD);
+__int64 game_singleton_fe96c0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -67,7 +67,7 @@ __attribute__((swiftcall)) void Camera_7c13a0(PSEUDO_X8, __int64, int8x16_t*);
 __int64* Vector_650640();
 __int64* game_8224a0(unsigned __int8);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_747df0(__int64, int, int, unsigned __int8);
+__int64 GameHr_747df0(__int64, int, int, unsigned __int8);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
@@ -152,7 +152,7 @@ void Cursor_730b20(__int64 a1, int a2, int a3)
       v13 = 1;
     }
     *(_BYTE*)(v8 + 80) = v13;
-    GameRoutine_fe96c0(v8);
+    game_singleton_fe96c0(v8);
     if (GameData_21cd140 != 0) {
       v14 = *(_QWORD*)(v8 + 24);
       v15 = *(_QWORD*)(GameData_21cd140 + 432);
@@ -226,7 +226,7 @@ void Cursor_730cb0(__int64 a1, char* a2)
       v13 = 1;
     }
     *(_BYTE*)(v8 + 80) = v13;
-    GameRoutine_fe96c0(v8);
+    game_singleton_fe96c0(v8);
     if (GameData_21cd140 != 0) {
       v14 = *(_QWORD*)(v8 + 24);
       v15 = *(_QWORD*)(GameData_21cd140 + 432);
@@ -888,7 +888,7 @@ void Cursor_7317c0(__int64 a1)
         v12 = 1;
       }
       *(_BYTE*)(v7 + 80) = v12;
-      GameRoutine_fe96c0(v7);
+      game_singleton_fe96c0(v7);
       if (GameData_21cd140 != 0) {
         v13 = *(_QWORD*)(v7 + 24);
         v14 = *(_QWORD*)(GameData_21cd140 + 432);
@@ -2044,7 +2044,7 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                   v130 = (unsigned int)v130;
                 }
                 if (*(unsigned __int8*)(v129 + v130 + 64) != 255 &&
-                    (unsigned int)GameRoutine_747df0(
+                    (unsigned int)GameHr_747df0(
                         v129, v128, v123, *(_BYTE*)(v129 + 5)) != 255) {
                   v131 = *(char**)(a2 + 600);
                   for (i = *(char**)(a2 + 608); v131 != i;
@@ -2164,7 +2164,7 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                         v262 = (unsigned int)v262;
                       }
                       if (*(unsigned __int8*)(v261 + v262 + 64) != 255 &&
-                          (unsigned int)GameRoutine_747df0(
+                          (unsigned int)GameHr_747df0(
                               v261, v253, v254, *(_BYTE*)(v261 + 5)) != 255) {
                         v263 = *(_DWORD*)(a2 + 592);
                         v264 = (float)((float)((float)(v253 + 256) *

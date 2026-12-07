@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7d5160(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_7d5160(_QWORD, _QWORD);
 extern __int64 GameData_22400f8;
 extern __int64* GameData_212cfb8[11];
 __int64 ProcUpdate_Unknown2(__int64 a1);
@@ -15,7 +15,7 @@ __int64 ProcUpdate_Unknown2(__int64 a1)
   bool v5;
   int v6;
 
-  result = GameRoutine_7d5160(*(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
+  result = llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
   if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
       (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
     *(_DWORD*)(GameData_22400f8 + 12) |= 0x402u;

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_178a2c0(__int64, __int64*);
-__int64 GameRoutine_871660(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 GameHr_178a2c0(__int64, __int64*);
+__int64 game_map_MapSortieMenu_CreateBattleStartDialog(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -37,7 +37,7 @@ __int64 SortieUnitSelectMenu_Unknown112(__int64 a1)
   if (v1 != 0) {
     a1 = v1;
   }
-  v2 = GameRoutine_871660(a1, v5_.v5);
+  v2 = game_map_MapSortieMenu_CreateBattleStartDialog(a1, v5_.v5);
   if (v5_.v6 == v5_.v5) {
     v3 = 32;
   }
@@ -119,7 +119,7 @@ __int64 SortieUnitSelectMenu_Unknown128(__int64 a1)
       *(_QWORD*)(v8 + 88) = v7;
       *(_QWORD*)v8 = game_map_anonymous_SortieUnitMenuItem_vtable;
       *(_QWORD*)(v8 + 8) = 0;
-      result = GameRoutine_16e0c00(a1, v8);
+      result = BasicMenuCursor_16e0c00(a1, v8);
       if (v4 == 0) {
         break;
       }
@@ -182,7 +182,7 @@ __int64 SortieUnitSelectMenu_Unknown139(__int64 a1, __int64* a2)
   unsigned __int64 v30;
   __int64 v31;
 
-  GameRoutine_178a2c0(a1, a2);
+  GameHr_178a2c0(a1, a2);
   result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 192LL))(a1);
   v5 = a2[1];
   v6 = a2[2];

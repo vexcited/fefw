@@ -5,7 +5,7 @@
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 GameData_2131d50[16];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_17869d0(__int64);
+void GameHr_17869d0(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void MapTroopSequence_DeletingDestructor(_QWORD* a1);
 
@@ -51,7 +51,7 @@ LABEL_8:
     }
     nn_mem_StandardAllocator_Free(v8 + v9, v6);
   }
-  GameRoutine_17869d0((__int64)a1);
+  GameHr_17869d0((__int64)a1);
   v10 = 128;
   if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
     v10 = 56;

@@ -53,11 +53,11 @@ extern __int64 ui_LayoutAccessor_empty_;
 
 extern char* GameData_201ed98[4];
 
-void GameRoutine_156c910(__int64, const char*, int, ...);
+void game_156c910(__int64, const char*, int, ...);
 
-void GameRoutine_1593b00(__int64, char);
+void GameHr_1593b00(__int64, char);
 
-void GameRoutine_159da00(__int64*, unsigned int, unsigned int);
+void game_159da00(__int64*, unsigned int, unsigned int);
 
 void LayoutAccessor_1562060(__int64*, __int64, const char*);
 
@@ -163,7 +163,7 @@ LABEL_21:
       else {
         v15 = v14;
       }
-      GameRoutine_159da00(v11, 5u, v15);
+      game_159da00(v11, 5u, v15);
       if (atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);

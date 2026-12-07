@@ -23,8 +23,8 @@ __attribute__((swiftcall)) void MapSystemMap_1a01880(PSEUDO_X8, _QWORD, _QWORD,
 __int64* game_map_1a01b50(float, float, __int64, __int64**, const char*, _BYTE*,
                           __int64);
 __int64 GameHr_1a01a00(float, float, float, __int64, __int64, const char*);
-__int64 GameRoutine_1841300(__int64, unsigned __int8);
-__int64 GameRoutine_6b9520(_QWORD*);
+__int64 GameHr_1841300(__int64, unsigned __int8);
+__int64 GameHr_6b9520(_QWORD*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated_alt1(
@@ -1007,7 +1007,7 @@ void game_map_MapHintMap_BuildUnits_lambda0_Invoke(__int64 a1, __int64** a2)
               ((__int64)(*(_QWORD*)(v4 + 136) - *(_QWORD*)(v4 + 128)) >> 3)) {
         goto LABEL_5;
       }
-      v84 = GameRoutine_6b9520((_QWORD*)v7);
+      v84 = GameHr_6b9520((_QWORD*)v7);
       if (v39 != 0) {
         v85 = v84;
         if (v84 != 0) {
@@ -1080,7 +1080,7 @@ void game_map_MapHintMap_BuildUnits_lambda0_Invoke(__int64 a1, __int64** a2)
                           *(_BYTE*)(v127 + 88) = v129;
                           *(_DWORD*)(v127 + 80) = v130;
                           *(_DWORD*)(v127 + 84) = v130;
-                          GameRoutine_1841300(v127, *(_BYTE*)(v85 + 72));
+                          GameHr_1841300(v127, *(_BYTE*)(v85 + 72));
                         }
                       }
                       v131 = ui_LayoutAccessor_FindPane_alt1(v124,

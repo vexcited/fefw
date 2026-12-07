@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_80a5b0(_QWORD);
-__int64 GameRoutine_cf5c00(_QWORD);
+__int64 game_80a5b0(_QWORD);
+__int64 CharacterModel_cf5c00(_QWORD);
 __int64 game_map_zv_CrowdCharacter_TryZviewBuild_lambda1_Invoke(__int64 a1,
                                                                 __int64 a2);
 __attribute__((swiftcall)) void CharacterModel_cf7a40(PSEUDO_X8, _QWORD);
@@ -15,9 +15,9 @@ __int64 CharacterBuilder_1083840(_QWORD, long double);
 __int64 CharacterModel_1070320(_QWORD, _QWORD);
 __int64
 CrowdCharacter_10315c0_alt1(__int64 result) __asm__("CrowdCharacter_10315c0");
-__int64 GameRoutine_a7c6a0(_QWORD);
-__int64 GameRoutine_cef860(__int64*, __int64);
-__int64 GameRoutine_cf16c0(__int64, __int64, __int64);
+__int64 GameHr_a7c6a0(_QWORD);
+__int64 GameHr_cef860(__int64*, __int64);
+__int64 GameHr_cf16c0(__int64, __int64, __int64);
 __int64 HubCharacterNatives_cee710(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    float);
 __int64 HubCharacterNatives_cee990(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -50,7 +50,7 @@ extern __int64 GameData_21d9d68;
 extern __int64 GameData_21d9d70;
 extern char GameData_21d9d78;
 extern int GameData_21d9d7c;
-float GameRoutine_d1cbc0(_QWORD, _QWORD);
+float GameHr_d1cbc0(_QWORD, _QWORD);
 void CharacterRotate_d519c0(int8x16_t*);
 void CrowdCharacter_10315c0(int32x2_t* a1);
 void CrowdCharacter_10317a0(__int64 a1);
@@ -63,7 +63,7 @@ CharacterModel_1070320_alt1(__int64,
 __attribute__((swiftcall)) void
     CharacterModel_cf7a40_alt1(PSEUDO_X8) __asm__("CharacterModel_cf7a40");
 __int64 GameRoutine_a7c6a0_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_a7c6a0");
+                                __int64) __asm__("GameHr_a7c6a0");
 __int64
 HubCharacterNatives_cee710_alt1(__int64, int, __int64, __int64, __int64,
                                 float) __asm__("HubCharacterNatives_cee710");
@@ -72,7 +72,7 @@ HubCharacterNatives_cee990_alt1(__int64, int, int, __int64, __int64, __int64,
                                 float) __asm__("HubCharacterNatives_cee990");
 __n128 nn_os_UnlockMutex_alt1(_QWORD) __asm__("nn_os_UnlockMutex");
 double GameRoutine_d1cbc0_alt1(__int64, int,
-                               long double) __asm__("GameRoutine_d1cbc0");
+                               long double) __asm__("GameHr_d1cbc0");
 void CharacterBuilder_1083840_alt1(__int64) __asm__("CharacterBuilder_1083840");
 void CrowdCharacter_10315c0_alt2(__int64) __asm__("CrowdCharacter_10315c0");
 
@@ -116,7 +116,7 @@ void CrowdCharacter_10315c0(int32x2_t* a1)
   v7 = *GameData_212eba8[0];
   v21_.v21[0] = GameData_2002f90;
   v21_.v21[1] = a1;
-  v8 = (__int64*)GameRoutine_cf16c0(v7, (__int64)v21_.v21, 0x1000008000LL);
+  v8 = (__int64*)GameHr_cf16c0(v7, (__int64)v21_.v21, 0x1000008000LL);
   LANES64(a1[4]).n64_u64[0] = (unsigned __int64)v8;
   if (v21_.v22 == v21_.v21) {
     v9 = 32;
@@ -135,7 +135,7 @@ LABEL_8:
   v10 = v8[52];
   v19_.v20 = v19_.v19;
   if (v11 >= v10) {
-    v12 = GameRoutine_cef860(v8 + 50, (__int64)v19_.v19);
+    v12 = GameHr_cef860(v8 + 50, (__int64)v19_.v19);
   }
   else {
     *(_QWORD*)(v11 + 32) = v11;
@@ -553,7 +553,7 @@ __int64 game_map_zv_CrowdCharacter_TryZviewBuild_lambda1_Invoke(__int64 a1,
   *(_DWORD*)(v3 + 192) = 0;
   *(_BYTE*)(v3 + 196) = 1;
   *(_BYTE*)(v3 + 369) = 1;
-  v5 = GameRoutine_cf5c00(v4);
+  v5 = CharacterModel_cf5c00(v4);
   v6 = *(_QWORD*)(v2 + 328);
   v7 = *(float*)(v6 + 192);
   if (v7 < 0.0) {
@@ -562,7 +562,7 @@ __int64 game_map_zv_CrowdCharacter_TryZviewBuild_lambda1_Invoke(__int64 a1,
   *(float*)(v6 + 192) = v7;
   v8 = *(_QWORD*)(v2 + 328);
   *(_DWORD*)(v8 + 176) = 1065353216;
-  result = GameRoutine_80a5b0(v5);
+  result = game_80a5b0(v5);
   if ((result & 1) != 0) {
     v10 = *(_DWORD*)(v8 + 176);
     *(_DWORD*)(v8 + 192) = 0;

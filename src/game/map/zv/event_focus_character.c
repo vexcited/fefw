@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_d1fdc0(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_cf12a0(_QWORD);
+__int64 GameHr_cf12a0(_QWORD);
 __int64 GameRoutine_cf3760(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d196c0(_QWORD, _QWORD, float);
+__int64 memory_d196c0(_QWORD, _QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -29,10 +29,10 @@ _QWORD* EventFocusCharacter_e5f1b0_alt1(_QWORD* result) __asm__(
     "EventFocusCharacter_e5f1b0");
 __attribute__((swiftcall)) void game_zview_d1fdc0(PSEUDO_X8, __int64);
 __int64 GameRoutine_d196c0_alt1(__int64 result, char,
-                                float) __asm__("GameRoutine_d196c0");
+                                float) __asm__("memory_d196c0");
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-char** GameRoutine_cf12a0_alt1(char** result) __asm__("GameRoutine_cf12a0");
+char** GameRoutine_cf12a0_alt1(char** result) __asm__("GameHr_cf12a0");
 char** GameRoutine_cf3760_alt1(char** result, __int64, __int64,
                                unsigned __int64) __asm__("GameRoutine_cf3760");
 __int64 EventFocusCharacter_e5f1b0(__int64 result);
@@ -45,7 +45,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_cf12a0_alt2(_QWORD*) __asm__("GameRoutine_cf12a0");
+void GameRoutine_cf12a0_alt2(_QWORD*) __asm__("GameHr_cf12a0");
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
 void __attribute__((noreturn))

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1015560(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
+__int64 GameHr_1015560(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -23,7 +23,7 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 Alignment_56b600(__int64 result);
 __int64 AsyncLoadThumbImage_18b6b40(__int64 result, int, __int64, int*);
 __int64 BattleSide_7a17c0(__int64, _WORD*, unsigned __int8);
-__int64 GameRoutine_183a3e0(__int64 result, int*, __int64, char);
+__int64 game_183a3e0(__int64 result, int*, __int64, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -75,7 +75,7 @@ __int64 BattleInfoWindowBase_DeletingDestructor(_QWORD* a1)
   *a1 = game_map_BattleInfoWindowBase_vtable;
   v3 = fw_memory_g_heap_manager_ptr;
   if (v1 != 0) {
-    GameRoutine_1015560(v1);
+    GameHr_1015560(v1);
     v4 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v4 = 56;
@@ -84,7 +84,7 @@ __int64 BattleInfoWindowBase_DeletingDestructor(_QWORD* a1)
     v5 = a1[18];
     a1[18] = 0;
     if (v5 != 0) {
-      GameRoutine_1015560(v5);
+      GameHr_1015560(v5);
       v6 = 128;
       if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
         v6 = 56;
@@ -95,7 +95,7 @@ __int64 BattleInfoWindowBase_DeletingDestructor(_QWORD* a1)
   v7 = a1[17];
   a1[17] = 0;
   if (v7 != 0) {
-    GameRoutine_1015560(v7);
+    GameHr_1015560(v7);
     v8 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v8 = 56;
@@ -104,7 +104,7 @@ __int64 BattleInfoWindowBase_DeletingDestructor(_QWORD* a1)
     v9 = a1[17];
     a1[17] = 0;
     if (v9 != 0) {
-      GameRoutine_1015560(v9);
+      GameHr_1015560(v9);
       v10 = 128;
       if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
         v10 = 56;
@@ -112,7 +112,7 @@ __int64 BattleInfoWindowBase_DeletingDestructor(_QWORD* a1)
       nn_mem_StandardAllocator_Free(*(_QWORD*)v3 + v10, v9);
     }
   }
-  GameRoutine_155e140(a1 + 3);
+  LayoutAccessor_155e140(a1 + 3);
   v11 = a1[15];
   if (v11 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -533,7 +533,7 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
           v47 = v163_.v163;
           v46 = (int*)v163_.v164;
           if (v163_.v163 != v163_.v164) {
-            GameRoutine_183a3e0(
+            game_183a3e0(
                 (__int64)v163_.v163, (int*)v163_.v164,
                 (2 * __clz((v163_.v164 - v163_.v163) >> 2)) ^ 0x7E, 1);
             v47 = v163_.v163;

@@ -15,7 +15,7 @@ extern __int64 GameData_21d96b8;
 __int64 Zoom_d2f6f0(__int64 result);
 _QWORD* HubCharacterNatives_ceca80(_QWORD* result, __int64, char);
 __int64 GameRoutine_ceecc0(_QWORD, _QWORD);
-__int64 GameRoutine_cfd8e0(__int64 result, char);
+__int64 GameHr_cfd8e0(__int64 result, char);
 __int64 GameRoutine_e5f420(_QWORD, _QWORD);
 __int64 HubCharacterNatives_cea6b0(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -213,7 +213,7 @@ _QWORD* game_map_Zoom_CreateZoomSeq_lambda1_Invoke(__int64 a1, __int64* a2)
   if ((v3 & 0x8000) != 0) {
     v4 = *(_QWORD*)(v2 + 16);
     *(_BYTE*)(v4 + 288) = 1;
-    GameRoutine_cfd8e0(v4 + 136, 1);
+    GameHr_cfd8e0(v4 + 136, 1);
   LABEL_6:
     v6 = 0;
     GameRoutine_ceecc0(v2 + 344, &v6);

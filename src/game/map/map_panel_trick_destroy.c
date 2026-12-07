@@ -9,7 +9,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MapPanelTrickDestroy_Destructor(_QWORD* a1);
 __int64 MapPanelTrickDestroy_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "MapPanelTrickDestroy_DeletingDestructor");
-__int64 GameRoutine_74e080(_QWORD, _QWORD);
+__int64 GameHr_74e080(_QWORD, _QWORD);
 __int64 game_map_MapPanelTrickDestroy_UpdateTarget_lambda0_Invoke_alt1(
     __int64 a1, _DWORD* a2, _DWORD* a3) __asm__("game_map_MapPanelTrickDestroy_"
                                                 "UpdateTarget_lambda0_Invoke");
@@ -17,9 +17,9 @@ __int64 game_map_MapPanelTrickDestroy_UpdateTarget_lambda1_Invoke(__int64 a1,
                                                                   _DWORD* a2,
                                                                   _DWORD* a3);
 __int64 CharacterController_d42d20(_QWORD);
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_f155c0(_QWORD);
-__int64 GameRoutine_f54fe0(_QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_f155c0(_QWORD);
+__int64 game_map_f54fe0(_QWORD);
 __int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
 __int64 MapDrawConst_fcbcc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -51,17 +51,17 @@ void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
 void __attribute__((noreturn)) GameRoutine_74e1f0(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1);
-_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameRoutine_74e080");
+_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameHr_74e080");
 _BYTE* game_map_MapPanelTrickDestroy_UpdateTarget_lambda0_Invoke(__int64 a1,
                                                                  _DWORD* a2,
                                                                  _DWORD* a3);
 _BYTE* MapPanelRage_f1a700_alt1(__int64*,
                                 __int64) __asm__("MapPanelRage_f1a700");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
-                                 __int64*) __asm__("GameRoutine_64dfe0");
+                                 __int64*) __asm__("GameHr_64dfe0");
 __int64*
 GameRoutine_f155c0_alt1(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameRoutine_f155c0");
+                        unsigned __int64) __asm__("GameHr_f155c0");
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
@@ -77,7 +77,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_map_f54910_alt1(__int64) __asm__("game_map_f54910");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("GameRoutine_f54fe0");
+GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_103d5c0_alt1(_QWORD*) __asm__("GameRoutine_103d5c0");
 void __attribute__((noreturn))

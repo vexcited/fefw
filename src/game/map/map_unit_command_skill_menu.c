@@ -5,10 +5,10 @@
 __int64 GameRoutine_155e140(__int64*);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_15bd960(__int64, char, __int64);
-__int64 GameRoutine_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d2e20(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18aff60(_QWORD, _QWORD);
+__int64 GameHr_15bd960(__int64, char, __int64);
+__int64 game_gameui_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15d2e20(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(_QWORD, _QWORD);
 __int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_84f8a0(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
@@ -65,7 +65,7 @@ __int64 ui_LayoutAccessor_FindPartsLayout(__int64*, __int64);
 __n128 GameRoutine_1563f90_alt1(__int64,
                                 __int64) __asm__("GameRoutine_1563f90");
 __n128 GameRoutine_1564060_alt1(__int64*) __asm__("GameRoutine_1564060");
-__n128 GameRoutine_16ca2e0(__int64*);
+__n128 game_menu_BelongingMenu_OnInit(__int64*);
 __n128 LayoutAccessor_155e140(__int64*);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -83,7 +83,7 @@ extern __int64* GameData_212cfd0[8];
 extern __int64* GameData_212cff0[4];
 extern __int64* game_g_empty_item_ptr;
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
-void GameRoutine_157e310(__int64*, unsigned __int8);
+void game_gameui_157e310(__int64*, unsigned __int8);
 void MapUnitCommandSkillMenu_15bd960(__int64, char, __int64);
 void __attribute__((noreturn)) GameRoutine_60a310();
 __n128 MapUnitCommandSkillMenu_Unknown84_alt1(__int64 a1) __asm__(
@@ -98,7 +98,7 @@ _QWORD* ui_LayoutAccessor_Setup_155dea0_alt1(_QWORD*, _QWORD*, __int64) __asm__(
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 __int64 BelongingMenu_16ca580_alt1(__int64) __asm__("BelongingMenu_16ca580");
-__int64 GameRoutine_16ca2e0_alt1(__int64*) __asm__("GameRoutine_16ca2e0");
+__int64 GameRoutine_16ca2e0_alt1(__int64*) __asm__("game_menu_BelongingMenu_OnInit");
 __int64 LayoutAccessor_155e140_alt1(__int64*) __asm__("LayoutAccessor_155e140");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
@@ -225,7 +225,7 @@ __int64 MapUnitCommandSkillMenu_Unknown84(__int64 a1)
   (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
   std___1___shared_weak_count___release_weak_alt2(v3);
 LABEL_13:
-  GameRoutine_157e310(&v11_.v11, *(_BYTE*)(a1 + 1184));
+  game_gameui_157e310(&v11_.v11, *(_BYTE*)(a1 + 1184));
   BelongingMenu_16ca580_alt1(a1);
   v22_.v23 = nullptr;
   v20_.v20[0] = GameData_2053398;
@@ -324,7 +324,7 @@ __int64 MapUnitCommandSkillMenu_Unknown88(__int64 a1)
       v3 = result;
       if (*GameData_212ea58 != 0) {
         v4 = MapUnitCommandSkillMenu_15bdea0();
-        return GameRoutine_15d2e20(a1 + 1064, v3 + 84, v4);
+        return GameHr_15d2e20(a1 + 1064, v3 + 84, v4);
       }
       else {
         v5 = *(
@@ -333,7 +333,7 @@ __int64 MapUnitCommandSkillMenu_Unknown88(__int64 a1)
                                                 0xFFF)) +
                               104LL);
         v6 = MapUnitCommandSkillMenu_15bdea0();
-        return GameRoutine_15d2c40(a1 + 1064, v3 + 84, v5, v6, 0, 0);
+        return game_gameui_15d2c40(a1 + 1064, v3 + 84, v5, v6, 0, 0);
       }
     }
   }
@@ -440,7 +440,7 @@ __int64 MapUnitCommandSkillMenu_Unknown114(__int64 a1)
        (*(_BYTE*)(*(_QWORD*)GameData_212d8b0[0] + 256LL) & 1) == 0) &&
       (GameData_21cd128 == 0 || *(_QWORD*)(GameData_21cd128 + 96) ==
                                     *(_QWORD*)(GameData_21cd128 + 88)) &&
-      (v3[0] = 0, v3[1] = 0, (GameRoutine_18aff60(a1, v3) & 1) != 0)) {
+      (v3[0] = 0, v3[1] = 0, (game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(a1, v3) & 1) != 0)) {
     return 13;
   }
   else {
@@ -822,7 +822,7 @@ LABEL_9:
   }
   v17 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        1200, 16, 0);
-  GameRoutine_15bd960(v17, a2, *(_QWORD*)(v12 + 16));
+  GameHr_15bd960(v17, a2, *(_QWORD*)(v12 + 16));
   GameRoutine_657850(v17, GameData_212c730, "MapUnitCommandSkillMenu", 1, a1);
   v18 = *(_QWORD*)(v12 + 16);
   v35 = (_QWORD*)v17;

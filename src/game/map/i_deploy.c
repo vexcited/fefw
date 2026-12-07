@@ -4,8 +4,8 @@
 
 __int64 game_map_IDeploy_FillSkill_lambda0_Invoke(__int64 result, __int64 a2);
 __int64 game_map_IDeploy_FillSkill_lambda1_Invoke(__int64 result, __int64 a2);
-_QWORD* GameRoutine_74d660(__int64, int, char, char);
-__int64 GameRoutine_68e840(__int64, _QWORD*);
+_QWORD* GameHr_74d660(__int64, int, char, char);
+__int64 GameHr_68e840(__int64, _QWORD*);
 __int64 GameRoutine_748580(__int64, unsigned __int8);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 char** GameRoutine_7fb7c0(char** result, __int64, __int64, unsigned __int64);
@@ -22,7 +22,7 @@ __int64*
 GameRoutine_7fb7c0_alt1(__int64* result, __int64, __int64,
                         unsigned __int64) __asm__("GameRoutine_7fb7c0");
 __int64 GameRoutine_74d660_alt1(__int64, int, char,
-                                char) __asm__("GameRoutine_74d660");
+                                char) __asm__("GameHr_74d660");
 __int64 game_map_748580(__int64, unsigned __int8);
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 IDeploy_7480e0(__int64 a1, int a2, int a3, int* a4);
@@ -113,7 +113,7 @@ __int64 IDeploy_7480e0(__int64 a1, int a2, int a3, int* a4)
         goto LABEL_17;
       }
     }
-    v13 = GameRoutine_68e840(v19, (_QWORD*)(v10 + 24));
+    v13 = GameHr_68e840(v19, (_QWORD*)(v10 + 24));
     if (v13 == 0) {
       goto LABEL_17;
     }

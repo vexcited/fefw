@@ -11,23 +11,23 @@ __int64 MapPanelDeployMove_Destructor(_QWORD* a1);
 __int64 MapPanelDeployMove_DeletingDestructor_alt1(
     _QWORD* a1,
     long double a2) __asm__("MapPanelDeployMove_DeletingDestructor");
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_f097d0(_QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_f097d0(_QWORD);
 extern __int64 GameData_212d020[5];
 extern __int64* GameData_212f8b0[14];
 _QWORD* MapPanelDeployMove_1045c00_alt2(_QWORD* a1, _QWORD* a2) __asm__(
     "MapPanelDeployMove_1045c00");
 bool game_map_MapPanelDeployMove_UpdateMesh_lambda0_Invoke(__int64 a1, int* a2,
                                                            int* a3);
-__attribute__((swiftcall)) void GameRoutine_f0ea80(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void game_map_f0ea80(PSEUDO_X8, _QWORD);
 __int64* fw_containers_BalanceAfterInsert_alt1(
     __int64* result, __int64*) __asm__("fw_containers_BalanceAfterInsert");
 __int64 CharacterController_d42d20(_QWORD);
 __int64 CharacterController_d42d20_alt1(
     __int64 result, char*, char*,
     unsigned __int64) __asm__("CharacterController_d42d20");
-__int64 GameRoutine_f155c0(_QWORD);
-__int64 GameRoutine_f54fe0(_QWORD);
+__int64 GameHr_f155c0(_QWORD);
+__int64 game_map_f54fe0(_QWORD);
 __int64 GameRoutine_fcabb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
 __int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -52,7 +52,7 @@ __int64 game_map_f54910_alt1(__int64) __asm__("game_map_f54910");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 char** GameRoutine_f155c0_alt1(char** result, char*, char*, unsigned __int64,
-                               long double) __asm__("GameRoutine_f155c0");
+                               long double) __asm__("GameHr_f155c0");
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c958;
 extern _UNKNOWN GameData_21a6130;
@@ -68,16 +68,16 @@ __int64 game_map_MapPanelDeployMove_UpdateMesh_alt1(__int64 result) __asm__(
     "game_map_MapPanelDeployMove_UpdateMesh");
 __int64 MapPanelDeployMove_10452a0(__int64** a1, __int64 a2);
 __attribute__((swiftcall)) void
-GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("GameRoutine_f0ea80");
+GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
-                                 __int64*) __asm__("GameRoutine_64dfe0");
+                                 __int64*) __asm__("GameHr_64dfe0");
 __int64*
 GameRoutine_f155c0_alt2(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameRoutine_f155c0");
+                        unsigned __int64) __asm__("GameHr_f155c0");
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                       __int64);
-__int64 GameRoutine_f097d0_alt1(__int64) __asm__("GameRoutine_f097d0");
+__int64 GameRoutine_f097d0_alt1(__int64) __asm__("GameHr_f097d0");
 __int64 MapDrawConst_fcbcc0_alt1(__int64, int, unsigned __int8, unsigned __int8,
                                  __int64, char) __asm__("MapDrawConst_fcbcc0");
 __int64 MapDrawConst_fcc4f0_alt1(__int64, __int64, int, float32x4_t*, __int64,
@@ -85,7 +85,7 @@ __int64 MapDrawConst_fcc4f0_alt1(__int64, __int64, int, float32x4_t*, __int64,
 __int64 game_Unit_IsImmobile_alt1(__int64) __asm__("game_Unit_IsImmobile");
 float Unit_6c7fa0_alt1(__int64, _OWORD*) __asm__("Unit_6c7fa0");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("GameRoutine_f54fe0");
+GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_1045980_alt1(_QWORD*) __asm__("GameRoutine_1045980");
 void GameRoutine_1045ac0_alt1(_QWORD*) __asm__("GameRoutine_1045ac0");
@@ -1661,7 +1661,7 @@ bool game_map_MapPanelDeployMove_UpdateMesh_lambda0_Invoke(__int64 a1, int* a2,
   v3 = *a2;
   v4 = *a3;
   v5 = *(_QWORD*)GameData_212d020[0];
-  return GameRoutine_f097d0(*(_QWORD*)GameData_212d020[0]) != 0 &&
+  return GameHr_f097d0(*(_QWORD*)GameData_212d020[0]) != 0 &&
          (game_Unit_IsImmobile_alt1(
               PSEUDO_REGISTER(unsigned long long, "x0", "=r")) &
           1) == 0 &&

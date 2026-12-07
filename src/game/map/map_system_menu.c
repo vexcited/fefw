@@ -8,7 +8,7 @@ __int64 GameRoutine_1a006e0(__int64, __int64, __int64*, __int64*, float);
 __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock();
 extern __int64 game_script_hub_g_frame_counter;
-float GameRoutine_16df380(__int64);
+float game_menu_16df380(__int64);
 __int64 MapSystemMenu_Unknown3(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -101,7 +101,7 @@ __int64 MapSystemMenu_Unknown3(__int64 a1)
     std___1___shared_weak_count___release_weak_alt2(v2);
   }
 LABEL_21:
-  v6 = GameRoutine_16df380(a1);
+  v6 = game_menu_16df380(a1);
   (*(void (**)(__int64, float))(*(_QWORD*)a1 + 712LL))(a1, v6);
   v7 = *(_QWORD**)(a1 + 232);
   v8 = *(_QWORD**)(a1 + 240);

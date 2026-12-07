@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6cb490(_QWORD);
-__int64 GameRoutine_8224a0(_QWORD);
+__int64 Unit_6cb490(_QWORD);
+__int64 game_8224a0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 GameData_22400f8;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_map_UnitFlags_instance_;
 __int64 ProcUnitBurstAdd_Unknown26(__int64 a1);
-__int64 GameRoutine_961420(__int64, _BYTE**, __int64);
+__int64 GameHr_961420(__int64, _BYTE**, __int64);
 __int64 MapBattleHUD_18c53e0(__int64 result, char);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
 extern _QWORD game_g_shared_system_skills_ptr;
@@ -60,7 +60,7 @@ __int64 ProcUnitBurstAdd_Unknown24(__int64 a1)
   if (v2 != nullptr) {
     v8 = *(_QWORD*)(a1 + 152);
     v11 = v2;
-    GameRoutine_961420(a1, &v11, v8),
+    GameHr_961420(a1, &v11, v8),
         v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(float, "s0", "=w"));
   }
   result = MapBattleHUD_18c53e0(*(_QWORD*)(a1 + 152), 0),
@@ -85,7 +85,7 @@ __int64 ProcUnitBurstAdd_Unknown26(__int64 a1)
   __int64 v13;
   __int64 v14;
 
-  GameRoutine_6cb490(*(_QWORD*)(a1 + 152));
+  Unit_6cb490(*(_QWORD*)(a1 + 152));
   v2 = *(_QWORD*)(a1 + 152);
   v3 = *(_DWORD*)(v2 + 2176);
   if (v3 <= -1) {
@@ -98,7 +98,7 @@ __int64 ProcUnitBurstAdd_Unknown26(__int64 a1)
     v4 = 99999;
   }
   *(_DWORD*)(v2 + 2176) = v4;
-  result = GameRoutine_8224a0(26);
+  result = game_8224a0(26);
   if (game_GameModeData_instance_ != 0 &&
       (result = game_GameVariableTable_Find(
            *(_QWORD*)(game_GameModeData_instance_ + 48), result)) != 0) {

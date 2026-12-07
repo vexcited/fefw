@@ -36,10 +36,10 @@ __int64 TrickEntity_Unknown75(__int64 a1, int a2, int a3, char a4);
 __int64 TrickEntity_Unknown92(__int64 a1, __int64 a2);
 __int64 TrickEntity_Unknown95(__int64 a1, __int64 a2, __int64 a3);
 __int64 TrickEntity_Unknown97(_QWORD* a1);
-__int64 GameRoutine_74e080(_QWORD, _QWORD);
+__int64 GameHr_74e080(_QWORD, _QWORD);
 __int64 TrickEntity_7cbc00_alt1(__int64 result,
                                 __int64 a2) __asm__("TrickEntity_7cbc00");
-__int64 GameRoutine_7d5160(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_7d5160(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TrickEntity_7d16a0_alt1(_QWORD) __asm__("TrickEntity_7d16a0");
 __int64 __cxa_guard_acquire(_QWORD);
@@ -172,7 +172,7 @@ __int64 game_map_anonymous_TrickEntity_EachObject_closure_Invoke(__int64 a1,
                                                                  int* a2,
                                                                  int* a3);
 __int64 Trick_7d5160(__int64, char);
-_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameRoutine_74e080");
+_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameHr_74e080");
 __int64 ProcInst_657850_alt1(__int64, __int64, __int64, char,
                              __int64) __asm__("ProcInst_657850");
 __int64 Unit_6c8a80(__int64 result, int, int, __int64);
@@ -296,7 +296,7 @@ __int64 game_map_anonymous_TrickEntity_TryRepair(__int64 a1, __int64 a2,
   (*(void (**)(__int64))(*v11_.v12 + v10))((__int64)v11_.v12);
 LABEL_10:
   if (GameData_21d9958 == 0) {
-    GameRoutine_7d5160(*(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
+    llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*GameData_212cfb8[0] + 16), 1);
     if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
         (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
       *(_DWORD*)(GameData_22400f8 + 12) |= 0x402u;
@@ -4067,7 +4067,7 @@ _QWORD* game_map_anonymous_TrickEntity_TryCancel(_QWORD* result, int a2,
     (*(void (**)(void*))(*(_QWORD*)v47[4] + v30))((void*)v47[4]);
   LABEL_35:
     if (GameData_21d9958 == 0) {
-      GameRoutine_7d5160(*(_QWORD*)(*v7 + 16), 1);
+      llvm_libcxx_21_libcxx_include___functional_7d5160(*(_QWORD*)(*v7 + 16), 1);
       v31 = *GameData_21309c8[0];
       if (*GameData_21309c8[0] != 0 && *(_BYTE*)(v31 + 8) == 1 &&
           (*(_BYTE*)(v31 + 9) & 1) == 0) {

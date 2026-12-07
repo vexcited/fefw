@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e2a60(_QWORD);
+__int64 game_gameui_anonymous_15e2a60(_QWORD);
 __int64 GameRoutine_7bb560(_QWORD);
-__int64 GameRoutine_8234c0(_QWORD);
+__int64 GameHr_8234c0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
@@ -179,8 +179,8 @@ __int64 Impl_Destructor_7c2110(__int64 a1)
     snd_Fade_Destroy_Fade(v7);
     v2 = snd_fnd_WeakHandle_reset(a1 + 416);
   }
-  v3 = GameRoutine_8234c0(v2);
-  GameRoutine_15e2a60(v3);
+  v3 = GameHr_8234c0(v2);
+  game_gameui_anonymous_15e2a60(v3);
   if (*(_BYTE*)(a1 + 481) != 0) {
     v4 = GameData_21c9648;
     v5 = *(_DWORD*)(GameData_21c9648 + 16) - 1;
@@ -210,8 +210,8 @@ __int64 Impl_DeletingDestructor_7c21c0(__int64 a1)
     snd_Fade_Destroy_Fade(v8);
     v2 = snd_fnd_WeakHandle_reset(a1 + 416);
   }
-  v3 = GameRoutine_8234c0(v2);
-  GameRoutine_15e2a60(v3);
+  v3 = GameHr_8234c0(v2);
+  game_gameui_anonymous_15e2a60(v3);
   if (*(_BYTE*)(a1 + 481) != 0) {
     v4 = GameData_21c9648;
     v5 = *(_DWORD*)(GameData_21c9648 + 16) - 1;

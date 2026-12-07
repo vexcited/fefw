@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_136ac50(__int64, __int64, __int64);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(__int64, const char*, unsigned __int64);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 ui_Manager_instance_;
@@ -45,7 +45,7 @@ void ThirdChip_SetIcon(__int64 a1, __int64 a2)
   v28_.v27 = 12;
   strcpy(v28_.v28, "_Third");
   if (*(_BYTE*)(a1 + 76) == 1) {
-    GameRoutine_1a09ce0((__int64)&v28_.v27, "Strong", 6u);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)&v28_.v27, "Strong", 6u);
   }
   v4 = *(_DWORD*)(*(_QWORD*)(a1 + 40) + 592LL);
   if (v4 < 2) {
@@ -62,7 +62,7 @@ void ThirdChip_SetIcon(__int64 a1, __int64 a2)
     else {
       v19 = (unsigned __int64)v28_.v27 >> 1;
     }
-    GameRoutine_1a09ce0((__int64)v26, v18, v19);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, v18, v19);
     if (a2 != 0) {
       if ((v26[0] & 1) != 0) {
         v20 = (_BYTE*)v26[2];
@@ -91,7 +91,7 @@ void ThirdChip_SetIcon(__int64 a1, __int64 a2)
     else {
       v6 = (unsigned __int64)v28_.v27 >> 1;
     }
-    GameRoutine_1a09ce0((__int64)v26, v5, v6);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, v5, v6);
     if (a2 != 0) {
       if ((v26[0] & 1) != 0) {
         v7 = (_BYTE*)v26[2];
@@ -134,7 +134,7 @@ void ThirdChip_SetIcon(__int64 a1, __int64 a2)
     else {
       v13 = (unsigned __int64)v28_.v27 >> 1;
     }
-    GameRoutine_1a09ce0((__int64)v26, v12, v13);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt((__int64)v26, v12, v13);
     if (a2 != 0) {
       if ((v26[0] & 1) != 0) {
         v14 = (_BYTE*)v26[2];

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
 __int64 MapPanelRage_f1a700_alt1(_QWORD, _QWORD) __asm__("MapPanelRage_f1a700");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -36,7 +36,7 @@ extern __int64 (*GameData_1ff26e0[])();
 extern __int64* GameData_212f878;
 extern __int64 GameData_212d018[6];
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 void MapDrawConst_fcc360(__int64, __int64);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 __int64 MapPanelRage_Unknown3(__int64 result);
@@ -48,7 +48,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_map_f54910(__int64);
-char** GameRoutine_f155c0(char** result, char*, char*, unsigned __int64);
+char** GameHr_f155c0(char** result, char*, char*, unsigned __int64);
 extern __int64* GameData_212f8d8[9];
 void __attribute__((noreturn)) String_60a250(const char*);
 __int64 MapPanelRage_f1a220(__int64** a1, __int64 a2);
@@ -218,7 +218,7 @@ LABEL_31:
       v22 = LANES128(v15[3]).n128_u64[0];
       LANES128(v15[15]).n128_f32[0] = v18 + LANES128(v15[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v22 + 40))(v15 + 3);
-      GameRoutine_f54fe0(v15 + 3);
+      game_map_f54fe0(v15 + 3);
       if ((LANES128(v15[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v15[17]).n128_f32[1] > 0x0.0p+0f) {
         v23 = (_QWORD*)LANES128(*(v15)).n128_u64[1];
@@ -273,7 +273,7 @@ LABEL_31:
       v32 = LANES128(v25[3]).n128_u64[0];
       LANES128(v25[15]).n128_f32[0] = v28 + LANES128(v25[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v32 + 40))(v25 + 3);
-      GameRoutine_f54fe0(v25 + 3);
+      game_map_f54fe0(v25 + 3);
       if ((LANES128(v25[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v25[17]).n128_f32[1] > 0x0.0p+0f) {
         v33 = (_QWORD*)LANES128(*(v25)).n128_u64[1];
@@ -771,7 +771,7 @@ _QWORD* MapPanelRage_f19840(_QWORD* a1, _QWORD* a2)
   }
   v7 = a1[1];
   --a1[2];
-  GameRoutine_64dfe0(v7, a2);
+  GameHr_64dfe0(v7, a2);
   v8 = a2[21];
   a2[6] = GameData_212f8b0[0] + 2;
   v9 = fw_memory_g_heap_manager_ptr;
@@ -947,7 +947,7 @@ LABEL_20:
   *(_QWORD*)(v11 + 136) = *(_QWORD*)(a2 + 88);
   *(_QWORD*)(v11 + 128) = *(_QWORD*)(a2 + 80);
   if (v11 + 48 != a2) {
-    GameRoutine_f155c0(
+    GameHr_f155c0(
         (char**)(v11 + 144), *(char**)(a2 + 96), *(char**)(a2 + 104),
         (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
     CharacterController_d42d20(

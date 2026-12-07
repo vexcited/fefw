@@ -4,9 +4,9 @@
 
 __int64 GameRoutine_15792c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD, _QWORD);
-__int64 GameRoutine_15de630(char, __int64, unsigned int);
-__int64 GameRoutine_777be0(_QWORD);
-__int64 GameRoutine_778140(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15de630(char, __int64, unsigned int);
+__int64 GameHr_777be0(_QWORD);
+__int64 VTarget_778140(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD, long double,
                                long double);
@@ -303,7 +303,7 @@ __int64 TargetMenuItem_1621000(__int64 a1)
   if ((UnitItem_6e8bc0(*(_QWORD*)(a1 + 88) + 8LL * *(int*)(a1 + 40) + 828,
                        *(_QWORD*)(a1 + 88)) &
        1) != 0) {
-    GameRoutine_15de630(1, *(_QWORD*)(a1 + 88), *(_DWORD*)(a1 + 40));
+    GameHr_15de630(1, *(_QWORD*)(a1 + 88), *(_DWORD*)(a1 + 40));
     v2 = 2;
     v3 = (_BYTE*)(*(_QWORD*)(a1 + 88) + 847LL);
     v4 = *GameData_212c878[0];
@@ -380,12 +380,12 @@ __int64 TargetMenuItem_1621130(__int64 result, unsigned int a2)
   }
   v6 = *(unsigned __int8*)(v2 + 20);
   if (*(_BYTE*)(v2 + 20) == 0) {
-    return GameRoutine_777be0(v4 + 8);
+    return GameHr_777be0(v4 + 8);
   }
   v8 = result;
   if (((*(__int64 (**)(__int64))(*(_QWORD*)result + 464LL))(result) & 1) == 0) {
     v4 = *v3;
-    return GameRoutine_777be0(v4 + 8);
+    return GameHr_777be0(v4 + 8);
   }
   if ((UnitItem_6e8bc0(*(_QWORD*)(v8 + 88) + 8LL * (int)a2 + 828,
                        *(_QWORD*)(v8 + 88)) &
@@ -399,7 +399,7 @@ __int64 TargetMenuItem_1621130(__int64 result, unsigned int a2)
   if (v10 == 0) {
     v4 = *v3;
     *(_DWORD*)(*v3 + 48) &= 0xFFFFF000;
-    return GameRoutine_777be0(v4 + 8);
+    return GameHr_777be0(v4 + 8);
   }
   v11 = *(_QWORD*)(v10 + 192);
   v12 = *(unsigned __int8*)(v10 + 72);
@@ -445,7 +445,7 @@ LABEL_21:
   else {
     v21 = *(_QWORD*)(*(_QWORD*)(*GameData_212cfb8[0] + 16) + 8LL) + 144LL * v20;
   }
-  GameRoutine_778140(v9 + 8, *(_QWORD*)(v8 + 88), v6, 0);
+  VTarget_778140(v9 + 8, *(_QWORD*)(v8 + 88), v6, 0);
   if (v14 == 0) {
     *(_DWORD*)(v9 + 48) &= 0xFFFFF000;
     if (v21 != 0) {

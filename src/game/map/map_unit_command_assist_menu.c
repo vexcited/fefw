@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
+__int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_map_anonymous_TargetMenuAssistItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -57,7 +57,7 @@ __int64 MapUnitCommandAssistMenu_Unknown146(__int64 a1, __int64 a2, int a3,
   if (v13) {
     v15 = game_g_empty_item_ptr;
   }
-  GameRoutine_6e8bc0(v15, v8);
+  UnitItem_6e8bc0(v15, v8);
   v10 = *v9;
   result = (__int64)v14;
   *v14 = game_map_anonymous_TargetMenuAssistItem_vtable;

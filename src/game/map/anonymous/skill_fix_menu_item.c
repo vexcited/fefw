@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157e3a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_157e3a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 ui_LayoutAccessor_empty_;
@@ -170,7 +170,7 @@ __int64 SkillFixMenuItem_Unknown55(_QWORD* a1)
     std___1___shared_weak_count___release_weak(v4);
     v6 = v8;
     if (v8 != nullptr) {
-      return GameRoutine_157e3a0(v6, a1 + 12, 2, a1[11]);
+      return game_gameui_157e3a0(v6, a1 + 12, 2, a1[11]);
     }
     goto LABEL_5;
   }
@@ -178,7 +178,7 @@ __int64 SkillFixMenuItem_Unknown55(_QWORD* a1)
   LABEL_5:
     v6 = &ui_LayoutAccessor_empty_;
   }
-  return GameRoutine_157e3a0(v6, a1 + 12, 2, a1[11]);
+  return game_gameui_157e3a0(v6, a1 + 12, 2, a1[11]);
 }
 
 #pragma GCC visibility pop

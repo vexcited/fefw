@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6c9cf0(_QWORD, _QWORD);
-__int64 GameRoutine_752850(void);
+__int64 Unit_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Unit_6c9cf0(_QWORD, _QWORD);
+__int64 GameHr_752850(void);
 __int64 GameRoutine_788a40(void);
-__int64 GameRoutine_f0a0d0(__int64, int);
+__int64 GameHr_f0a0d0(__int64, int);
 __int64 GameRoutine_f235c0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
@@ -35,7 +35,7 @@ __int64 game_map_MapDrawTargetLine_UpdateMesh_lambda1_Invoke(__int64 a1,
                                                              _DWORD* a2,
                                                              _DWORD* a3);
 __int64* GameRoutine_752850_alt1(unsigned int, unsigned int,
-                                 unsigned __int8) __asm__("GameRoutine_752850");
+                                 unsigned __int8) __asm__("GameHr_752850");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_UnitPool_GetFirst(int*);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -58,10 +58,10 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void game_80c7f0(PSEUDO_X8, __int64 result);
 __attribute__((swiftcall)) void game_map_fe9ec0(PSEUDO_X8, __int64);
-__int64* GameRoutine_64dfe0(__int64* result, __int64*);
+__int64* GameHr_64dfe0(__int64* result, __int64*);
 __int64* GameRoutine_752850_alt2(int, int,
-                                 unsigned __int8) __asm__("GameRoutine_752850");
-__int64* GameRoutine_f155c0(__int64* result, char*, char*, unsigned __int64);
+                                 unsigned __int8) __asm__("GameHr_752850");
+__int64* GameHr_f155c0(__int64* result, char*, char*, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
 __int64 CharacterController_d42d20(__int64 result, char*, char*,
@@ -96,7 +96,7 @@ float Height_7c4d10(__int64, float, float);
 float Unit_6c7fa0(__int64, _OWORD*);
 float game_map_CursorDrawInfo_GetHeightTop(__int64, int, int, int, int,
                                            __int64);
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 long double MapDrawConst_fcc280(__int64, unsigned int**);
@@ -569,7 +569,7 @@ bool MapDrawTargetLine_f21470(__int64 a1, __int64 a2)
     v11_.v11[0] = GameData_1f94310;
     v11_.v11[1] = v8;
     v11_.v11[2] = &v13;
-    GameRoutine_6c8a80(a2, v6, v7, v11_.v11);
+    Unit_6c8a80(a2, v6, v7, v11_.v11);
     if (v11_.v12 == v11_.v11) {
       v9 = 32;
     }
@@ -587,7 +587,7 @@ bool MapDrawTargetLine_f21470(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*v11_.v12 + v9))((__int64)v11_.v12);
     goto LABEL_10;
   }
-  if ((GameRoutine_6c9cf0(a1, a2) & 1) == 0) {
+  if ((Unit_6c9cf0(a1, a2) & 1) == 0) {
     return false;
   }
   return *(_QWORD*)(a2 + 2200) != 0;
@@ -1741,7 +1741,7 @@ LABEL_116:
     *(_OWORD*)(v115 + 96) = v124;
     *(_OWORD*)(v115 + 112) = v125;
     if ((__int128*)(v115 + 48) != &v238_.v238) {
-      GameRoutine_f155c0((__int64*)(v115 + 144), v238_.v245, v238_.v246,
+      GameHr_f155c0((__int64*)(v115 + 144), v238_.v245, v238_.v246,
                          (v238_.v246 - v238_.v245) >> 6),
           v104 =
               COERCE_AS(__typeof__(v104), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -2135,7 +2135,7 @@ LABEL_272:
                 COERCE_AS(__typeof__(v104), PSEUDO_REGISTER(float, "s0", "=w")),
             v64 =
                 COERCE_AS(__typeof__(v64), PSEUDO_REGISTER(float, "s0", "=w"));
-        GameRoutine_f54fe0(v186 + 3),
+        game_map_f54fe0(v186 + 3),
             v104 =
                 COERCE_AS(__typeof__(v104), PSEUDO_REGISTER(float, "s0", "=w")),
             v64 =
@@ -2177,7 +2177,7 @@ LABEL_272:
           }
           v198 = *(__int64**)(v183 + 8);
           --*(_QWORD*)(v183 + 16);
-          GameRoutine_64dfe0(v198, (__int64*)v186),
+          GameHr_64dfe0(v198, (__int64*)v186),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v64 = COERCE_AS(__typeof__(v64),
@@ -2622,7 +2622,7 @@ bool MapDrawTargetLine_Unknown6(__int64 a1)
   v2 = GameData_212d020[0];
   v3 = *(_QWORD*)GameData_212d020[0];
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 40LL))(a1);
-  if ((GameRoutine_f0a0d0(v3, v4) & 1) == 0) {
+  if ((GameHr_f0a0d0(v3, v4) & 1) == 0) {
     return false;
   }
   v5 = *(_QWORD*)v2;

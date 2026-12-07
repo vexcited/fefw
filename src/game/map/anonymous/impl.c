@@ -17,7 +17,7 @@ __int64* GameRoutine_7d6200(__int64* result, _DWORD*);
 __int64* GameRoutine_c22420(_QWORD*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_8151a0(__int64*, __int64, unsigned int);
+__int64 GameHr_8151a0(__int64*, __int64, unsigned int);
 __int64 GameRoutine_818500(float*, unsigned int*, __int64, _DWORD**);
 __int64 ObjectBuildCreate_c21540(__int64, int, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -1010,8 +1010,8 @@ LABEL_210:
   v142 = *(_QWORD*)(v0 + 8);
   if (*(_QWORD*)v0 != v142) {
     do {
-      GameRoutine_8151a0((__int64*)v0, v141, 1u);
-      GameRoutine_8151a0((__int64*)v0, v141, 2u);
+      GameHr_8151a0((__int64*)v0, v141, 1u);
+      GameHr_8151a0((__int64*)v0, v141, 2u);
       v141 += 176;
     } while (v141 != v142);
   }

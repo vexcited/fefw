@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_157b5c0(__int64 result, unsigned __int16*);
+__int64 GameHr_157b5c0(__int64 result, unsigned __int16*);
 extern __int64 game_g_empty_item;
 extern __int64* GameData_212c878[6];
 __int64 ExchangeMenuItem_Unknown58(__int64 a1);
@@ -229,7 +229,7 @@ __int64 ExchangeMenuItem_Unknown58(__int64 a1)
     return 0;
   }
   else {
-    return GameRoutine_157b5c0(v2, (unsigned __int16*)v3);
+    return GameHr_157b5c0(v2, (unsigned __int16*)v3);
   }
 }
 

@@ -12,7 +12,7 @@ extern __int64 (*GameData_1f9a580[])();
 extern __int64* GameData_212fac8[2];
 extern __int64 game_GameModeData_instance_;
 __int64 game_map_anonymous_ProcMapSeqZoomIn_ZoomInStart(__int64* a1);
-__int64 GameRoutine_758bc0(float);
+__int64 GameHr_758bc0(float);
 __int64 Manager_d2ee80();
 __int64 game_GameView_Update();
 __int64 game_zview_ced840(_QWORD*);
@@ -109,7 +109,7 @@ void game_map_anonymous_ProcMapSeqZoomIn_ZoomInStart_closure_Invoke(__int64 a1,
   if (*a2 < 0x1.0000000000000p-1f) {
     v3 = *a2;
   }
-  GameRoutine_758bc0(v3);
+  GameHr_758bc0(v3);
   v4 = (_DWORD*)GameData_212d168;
   v5 = *GameData_212d168;
   if (v2 >= 0x1.0000000000000p-1f) {

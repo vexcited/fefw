@@ -13,8 +13,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __n128 MapDrawOutlineBmap_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "MapDrawOutlineBmap_DeletingDestructor");
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f155c0(_QWORD, char*, char*, unsigned __int64);
-__int64 GameRoutine_f59e80(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_f155c0(_QWORD, char*, char*, unsigned __int64);
+__int64 GameHr_f59e80(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2);
 void GameRoutine_f59d40_alt1(_QWORD*) __asm__("GameRoutine_f59d40");
@@ -22,7 +22,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapDrawOutlineBmap_DeletingDestructor(__int64 a1);
 __attribute__((swiftcall)) void game_fcb000(PSEUDO_X8, _QWORD, _QWORD);
-__int64* GameRoutine_64dfe0(__int64* result, __int64*);
+__int64* GameHr_64dfe0(__int64* result, __int64*);
 __int64* game_8224a0(unsigned __int8);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                       __int64);
@@ -49,7 +49,7 @@ extern char GameData_221fea8;
 extern char GameData_221feac;
 extern char GameData_221feb0;
 extern char GameData_221feb4;
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 long double game_map_f54d00(__int64);
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
@@ -1070,7 +1070,7 @@ void MapDrawOutlineBmap_Unknown3(__int64 a1)
       v184 = LANES128(v174[3]).n128_u64[0];
       LANES128(v174[15]).n128_f32[0] = v180 + LANES128(v174[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v184 + 40))(v174 + 3);
-      GameRoutine_f54fe0(v174 + 3);
+      game_map_f54fe0(v174 + 3);
       v185 = (float32x4_t*)LANES128(*(v174)).n128_u64[1];
       if ((LANES128(v174[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v174[17]).n128_f32[1] > 0x0.0p+0f) {
@@ -1108,7 +1108,7 @@ void MapDrawOutlineBmap_Unknown3(__int64 a1)
         }
         v188 = *(__int64**)(v1 + 24);
         --*(_QWORD*)(v1 + 32);
-        GameRoutine_64dfe0(v188, (__int64*)v174);
+        GameHr_64dfe0(v188, (__int64*)v174);
         v189 = LANES128(v174[10]).n128_i64[1];
         LANES128(v174[3]).n128_u64[0] = (unsigned __int64)v176;
         if (v189 != 0) {
@@ -1201,7 +1201,7 @@ __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2)
   if (v5 == 0) {
   LABEL_12:
     v23 = &v22;
-    v9 = GameRoutine_f59e80(a1, &v22, &v23);
+    v9 = GameHr_f59e80(a1, &v22, &v23);
     v10 = v9;
     *(_DWORD*)(v9 + 56) = *(_QWORD*)(a2 + 8);
     *(_DWORD*)(v9 + 60) = *(_DWORD*)(a2 + 12);
@@ -1212,7 +1212,7 @@ __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2)
     *(_QWORD*)(v9 + 136) = *(_QWORD*)(a2 + 88);
     *(_QWORD*)(v9 + 128) = *(_QWORD*)(a2 + 80);
     if (v9 + 48 != a2) {
-      GameRoutine_f155c0(
+      GameHr_f155c0(
           v9 + 144, *(char**)(a2 + 96), *(char**)(a2 + 104),
           (__int64)(*(_QWORD*)(a2 + 104) - *(_QWORD*)(a2 + 96)) >> 6);
       CharacterController_d42d20(
@@ -1245,7 +1245,7 @@ __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2)
     *(_DWORD*)(v10 + 288) = v15;
     *(_QWORD*)(v10 + 272) = v17;
     *(_QWORD*)(v10 + 296) = *(_QWORD*)(a2 + 248);
-    v5 = GameRoutine_f59e80(a1, &v22, &v23);
+    v5 = GameHr_f59e80(a1, &v22, &v23);
     *(_BYTE*)(v5 + 272) = 1;
     v18 = v5 + 48;
     v19 = *(_QWORD*)(v5 + 48);

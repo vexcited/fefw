@@ -62,10 +62,10 @@ extern int GameData_21ec900;
 extern int GameData_21ec930;
 extern int GameData_21ec940;
 __int64 EntityObject_Unknown24(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_7c41f0(__int64, int, int);
-__int64 GameRoutine_74df60(_QWORD, _QWORD);
+_QWORD* Height_7c41f0(__int64, int, int);
+__int64 GameHr_74df60(_QWORD, _QWORD);
 __int64 GameRoutine_816820(_QWORD, _QWORD);
-__int64 GameRoutine_f09600(void);
+__int64 GameHr_f09600(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*GameData_1f9a470[])();
@@ -88,7 +88,7 @@ __attribute__((swiftcall)) void MapObjectModule_a7d410(PSEUDO_X8,
 __int64* GameRoutine_c0b080(_QWORD*, _QWORD*);
 __int64* GameRoutine_c0b220(_QWORD*, _QWORD*);
 __int64 GameRoutine_8162a0(__int64, __int64);
-__int64 GameRoutine_989ea0(__int64 result, int, __int64);
+__int64 game_989ea0(__int64 result, int, __int64);
 __int64 MapAnimModule_c08540(__int64, __int64, __int64, unsigned int, float);
 __int64 MapAnimModule_c09040(__int64, __int64, __int64);
 __int64 MapAnimModule_c09200(__int64 result, int, float);
@@ -108,9 +108,9 @@ __int64 EntityObject_816d70(__int64 a1);
 __int64* EntityObject_817440(__int64 a1);
 __int64* EntityObject_817560(__int64 a1);
 void EntityObject_ProcState_Unknown2(__int64 a1);
-__int64 GameRoutine_f09600_alt1(__int64) __asm__("GameRoutine_f09600");
+__int64 GameRoutine_f09600_alt1(__int64) __asm__("GameHr_f09600");
 int* GameRoutine_74df60_alt1(int* result,
-                             __int64) __asm__("GameRoutine_74df60");
+                             __int64) __asm__("GameHr_74df60");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -292,7 +292,7 @@ void EntityObject_Unknown25(__int64* a1, int a2)
                         v6 + 160, *((float*)&v7 + 3)))
                 .n128_f32[3] != 0x1.0000000000000p+0f) {
     LABEL_13:
-      GameRoutine_989ea0(a1[7], a2, a1[8]);
+      game_989ea0(a1[7], a2, a1[8]);
       v8 = a1[8];
       v10_.v11 = a2;
       v10_.v10 = GameData_1f9de40;
@@ -601,7 +601,7 @@ _DWORD* EntityObject_816a10(__int64 a1, int* a2, int* a3)
   v4 = *a2;
   v5 = *a3;
   if ((int)result[15406] < 1) {
-    return GameRoutine_7c41f0((__int64)result, v4, v5);
+    return Height_7c41f0((__int64)result, v4, v5);
   }
   v6 = result[15368];
   v7 = result[15369];
@@ -691,7 +691,7 @@ __int64 EntityObject_816d70(__int64 a1)
   } v11_;
 
   v1 = *(_QWORD*)(a1 + 152);
-  GameRoutine_989ea0(*(_QWORD*)(v1 + 56), *(_DWORD*)(v1 + 96),
+  game_989ea0(*(_QWORD*)(v1 + 56), *(_DWORD*)(v1 + 96),
                      *(_QWORD*)(v1 + 64));
   v2 = *(_DWORD*)(v1 + 96);
   v3 = *(_QWORD*)(v1 + 64);

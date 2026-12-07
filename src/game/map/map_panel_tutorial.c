@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_74e080(_QWORD, _QWORD);
+__int64 GameHr_74e080(_QWORD, _QWORD);
 __int64 GameRoutine_f4c840(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1ff5668[])();
@@ -25,10 +25,10 @@ __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, double, float);
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_f155c0(_QWORD);
-__int64 GameRoutine_f54fe0(_QWORD);
-__int64 GameRoutine_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_f155c0(_QWORD);
+__int64 game_map_f54fe0(_QWORD);
+__int64 GameHr_fcacb0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
 __int64 MapDrawConst_fcbcc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -55,7 +55,7 @@ extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void MapPanelTutorial_Unknown3(__int64 a1);
-_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameRoutine_74e080");
+_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameHr_74e080");
 _BYTE* game_map_MapPanelTutorial_UpdateTarget_lambda0_Invoke_f4cbc0(__int64 a1,
                                                                     int* a2,
                                                                     int* a3);
@@ -334,7 +334,7 @@ LABEL_22:
     LABEL_38:
       ((__int64 (*)(void*))(*v116)[v25])((void*)v116);
     }
-    GameRoutine_fcacb0(v1, &v117, 1, v22, v23, v24, GameData_212c958);
+    GameHr_fcacb0(v1, &v117, 1, v22, v23, v24, GameData_212c958);
     if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
                               memory_order_acquire) &
          1) == 0 &&
@@ -476,7 +476,7 @@ LABEL_22:
     *(_OWORD*)(v39 + 96) = v48;
     *(_OWORD*)(v39 + 112) = v49;
     if ((__int64 (***)())(v39 + 48) != &v117) {
-      GameRoutine_f155c0(v39 + 144);
+      GameHr_f155c0(v39 + 144);
       CharacterController_d42d20(v39 + 168, v127, v128, (v128 - v127) >> 4);
     }
     v51 = v129;
@@ -594,7 +594,7 @@ LABEL_22:
         *((float*)&v137 + 1) = v68;
         *(float*)&v133 = v66 + *(float*)&v133;
         ((void (*)(__int64 (***)()))v117[5])(&v117);
-        GameRoutine_f54fe0(&v117);
+        game_map_f54fe0(&v117);
         v18 = v129;
         if ((v108 & 1) != 0) {
           LODWORD(v18) = v129;
@@ -705,7 +705,7 @@ LABEL_116:
       v88 = *((_QWORD*)v76 + 6);
       v76[60] = v84 + v76[60];
       (*(void (**)(_QWORD*))(v88 + 40))((_QWORD*)v76 + 6);
-      GameRoutine_f54fe0(v76 + 12);
+      game_map_f54fe0(v76 + 12);
       v89 = *((float**)v76 + 1);
       if ((*(_BYTE*)&v76[68] & 1) != 0 || v76[69] > 0.0) {
         if (v89 != nullptr) {
@@ -742,7 +742,7 @@ LABEL_116:
         }
         v92 = *(_QWORD*)(v1 + 24);
         --*(_QWORD*)(v1 + 32);
-        GameRoutine_64dfe0(v92, v76);
+        GameHr_64dfe0(v92, v76);
         v94 = *((_QWORD*)v76 + 21);
         *((_QWORD*)v76 + 6) = v80;
         if (v94 != 0) {

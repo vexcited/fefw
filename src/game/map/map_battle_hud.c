@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 __int64 GameRoutine_18c5620_alt1(__int64, __int64, __int64,
-                                 char) __asm__("GameRoutine_18c5620");
+                                 char) __asm__("game_map_18c5620");
 __int64 GameRoutine_18c57d0_alt1(__int64, __int64, __int64,
-                                 char) __asm__("GameRoutine_18c57d0");
+                                 char) __asm__("game_map_18c57d0");
 __int64 GameRoutine_18c5980_alt1(__int64, int*, char, int, int, char,
-                                 char) __asm__("GameRoutine_18c5980");
+                                 char) __asm__("game_map_18c5980");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 _DWORD* Unit_6cbb60_alt1(__int64) __asm__("Unit_6cbb60");
@@ -25,7 +25,7 @@ extern __int64 GameData_21ed098;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_226b670;
 __int64 MapBattleHUD_Destructor(_QWORD* a1);
-__int64 GameRoutine_18c0480(__int64, int);
+__int64 game_gameui_control_18c0480(__int64, int);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_18c70b0(void);
@@ -35,13 +35,13 @@ MapBattleHUD_18c47d0_alt1(__int64* result) __asm__("MapBattleHUD_18c47d0");
 __int64 game_map_MapBattleHUD_DamagePopupFactory_lambda9_Invoke(__int64 a1,
                                                                 __int64* a2);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_18c5620(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18c57d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18c5980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_map_18c5620(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_18c57d0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_18c5980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                             _QWORD);
-__int64 GameRoutine_18c5f30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_18c5f30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18c5f30_alt1(__int64, __int64, char, int, int,
-                                 char) __asm__("GameRoutine_18c5f30");
+                                 char) __asm__("game_map_18c5f30");
 __int64 GameRoutine_18c8580(void);
 __int64 Pane_58dee0(_QWORD, _QWORD);
 __int64 Pane_58df60(_QWORD, _QWORD);
@@ -140,7 +140,7 @@ __int64 Pane_58dee0_alt2(__int64 result, __int64);
 __int64 Pane_58df60_alt2(__int64 result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 __int64 std___1___shared_weak_count_lock_alt2(__int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
+unsigned __int64 strlen_plt(const char*);
 void ui_ILayoutControl_UpdatePath_alt2(__int64);
 
 __int64 MapBattleHUD_Destructor(_QWORD* a1)
@@ -1301,7 +1301,7 @@ float MapBattleHUD_18c5bc0(__int64 a1, char a2)
             v17 = game_HasSkill(a1 + 1744, &v26) & 1;
           }
         }
-        GameRoutine_18c5f30(v15, v25, v17, v3 - v14, v3, a2 & 1);
+        game_map_18c5f30(v15, v25, v17, v3 - v14, v3, a2 & 1);
         return (float)((float)(unsigned int)-v14 * 0x1.99999a0000000p-4f) +
                1.0f;
       }
@@ -1329,7 +1329,7 @@ float MapBattleHUD_18c5bc0(__int64 a1, char a2)
           v20 = game_HasSkill(a1 + 1744, &v26) & 1;
         }
       }
-      GameRoutine_18c5f30(v18, v25, v20, 12, 0, a2 & 1);
+      game_map_18c5f30(v18, v25, v20, 12, 0, a2 & 1);
       return 2.0f;
     }
     return v2;
@@ -1354,7 +1354,7 @@ float MapBattleHUD_18c5bc0(__int64 a1, char a2)
         v23 = game_HasSkill(a1 + 1744, &v26) & 1;
       }
     }
-    GameRoutine_18c5f30(v21, v25, v23, *(unsigned __int8*)(a1 + 499), 0,
+    game_map_18c5f30(v21, v25, v23, *(unsigned __int8*)(a1 + 499), 0,
                         a2 & 1);
   }
   return v2;
@@ -1588,7 +1588,7 @@ LABEL_21:
   v24 = v21[1];
   if (v24 != 0) {
     v25 = (const char*)(*(_QWORD*)(v24 + 24) + 176LL);
-    v26 = GameRoutine_1a09c70(v25);
+    v26 = strlen_plt(v25);
     v21[2] = v25;
     v21[3] = v26;
     ui_ILayoutControl_UpdatePath_alt2((__int64)v21);
@@ -1610,7 +1610,7 @@ __int64 game_map_MapBattleHUD_DamagePopupFactory_lambda9_Invoke(__int64 a1,
   else {
     v4 = -1;
   }
-  return GameRoutine_18c0480(v3, v4);
+  return game_gameui_control_18c0480(v3, v4);
 }
 
 #pragma GCC visibility pop

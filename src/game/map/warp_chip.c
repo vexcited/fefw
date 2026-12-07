@@ -19,17 +19,17 @@ __int64 WarpChip_1126c40_alt2(__int64 a1, __int64* a2,
                               char a3) __asm__("WarpChip_1126c40");
 __int64 WarpChip_Unknown2(__int64 a1, __int64* a2, unsigned int a3);
 __int64 WarpChip_DeletingDestructor(__int64 a1);
-__int64 GameRoutine_1126110(__int64, __int64*);
-__int64 GameRoutine_1126210(__int64, __int64*);
+__int64 GameHr_1126110(__int64, __int64*);
+__int64 GameHr_1126210(__int64, __int64*);
 __int64 WarpChip_1126c40_alt1(_QWORD, _QWORD,
                               _QWORD) __asm__("WarpChip_1126c40");
 __int64 WarpChip_1126960(__int64 result, __int64* a2, int a3, int a4);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* GameRoutine_1126110_alt1(__int64,
-                                  __int64**) __asm__("GameRoutine_1126110");
+                                  __int64**) __asm__("GameHr_1126110");
 __int64* GameRoutine_1126210_alt1(__int64,
-                                  __int64**) __asm__("GameRoutine_1126210");
+                                  __int64**) __asm__("GameHr_1126210");
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 WarpArrow_Update(float32x2_t*, __int64*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -146,7 +146,7 @@ __int64 WarpChip_1126960(__int64 result, __int64* a2, int a3, int a4)
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 16), 1u,
                                     memory_order_relaxed);
         LABEL_21:
-          GameRoutine_1126110(v14, v15);
+          GameHr_1126110(v14, v15);
           result = std___1___shared_weak_count___release_weak(v13);
         LABEL_24:
           a4 = v10;
@@ -156,7 +156,7 @@ __int64 WarpChip_1126960(__int64 result, __int64* a2, int a3, int a4)
         v16 = v5 + 40;
         v17 = v35;
       }
-      result = GameRoutine_1126110(v16, v17);
+      result = GameHr_1126110(v16, v17);
       goto LABEL_24;
     }
   }
@@ -184,11 +184,11 @@ LABEL_25:
       if (v24 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v24 + 16), 1u,
                                   memory_order_relaxed);
-        GameRoutine_1126210(v5 + 40, v33);
+        GameHr_1126210(v5 + 40, v33);
         std___1___shared_weak_count___release_weak(v24);
       }
       else {
-        GameRoutine_1126210(v5 + 40, v33);
+        GameHr_1126210(v5 + 40, v33);
       }
       v25 = *(_QWORD*)(v5 + 112);
       v26 = a2[1];
@@ -211,11 +211,11 @@ LABEL_25:
       if (v29 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v29 + 16), 1u,
                                   memory_order_relaxed);
-        GameRoutine_1126210(v27 + 40, v31);
+        GameHr_1126210(v27 + 40, v31);
         return std___1___shared_weak_count___release_weak(v29);
       }
       else {
-        return GameRoutine_1126210(v27 + 40, v31);
+        return GameHr_1126210(v27 + 40, v31);
       }
     }
   }

@@ -13,11 +13,11 @@ _QWORD* GameRoutine_f9f5c0(_QWORD*, _QWORD*);
 _QWORD* game_10027c0(_QWORD*, char*);
 __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);
-__int64 GameRoutine_f9f740(__int64**, unsigned __int64*, _QWORD**);
+__int64 GameHr_f9f740(__int64**, unsigned __int64*, _QWORD**);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_map_f54910(__int64);
-char** GameRoutine_f155c0(char** result, char*, char*, unsigned __int64,
+char** GameHr_f155c0(char** result, char*, char*, unsigned __int64,
                           long double);
 extern _UNKNOWN* GameData_212c958;
 extern _UNKNOWN GameData_21a60e8;
@@ -28,7 +28,7 @@ extern __int64* GameData_212f8b0[14];
 extern __int64 GameData_212d020[5];
 extern __int64 GameData_21a60e0;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 float32x4_t* MeshData_f555a0(float32x4_t* result, float32x4_t*,
                              unsigned __int64*, unsigned __int64*);
 long double game_map_f54d00(__int64);
@@ -49,7 +49,7 @@ void MapDrawOutlineGrid_Unknown4(_QWORD* a1);
 __int64* GameHr_f9f5c0(__int64**, __int64*);
 __int64*
 GameRoutine_f155c0_alt1(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameRoutine_f155c0");
+                        unsigned __int64) __asm__("GameHr_f155c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_f9f480_alt1(_QWORD*) __asm__("GameRoutine_f9f480");
 void MeshData_f555a0_alt1(float32x4_t*, float32x4_t*, unsigned __int64*,
@@ -321,7 +321,7 @@ void MapDrawOutlineGrid_Unknown3(__int64 a1)
     if (v26 == 0) {
     LABEL_53:
       v99[0] = &v98;
-      v30 = GameRoutine_f9f740((__int64**)v22, &v98, v99);
+      v30 = GameHr_f9f740((__int64**)v22, &v98, v99);
       v31 = v30;
       *(_QWORD*)(v30 + 56) = LANES128(v79_.v79[0]).n128_u64[1];
       v32 = v79_.v79[2];
@@ -367,7 +367,7 @@ void MapDrawOutlineGrid_Unknown3(__int64 a1)
       *(_QWORD*)(v31 + 256) = v45;
       *(_QWORD*)(v31 + 264) = v46;
       v99[0] = &v98;
-      v26 = GameRoutine_f9f740((__int64**)v22, &v98, v99);
+      v26 = GameHr_f9f740((__int64**)v22, &v98, v99);
       *(_BYTE*)(v26 + 272) = 1;
       v47 = v26 + 48;
       v48 = *(_QWORD*)(v26 + 48);
@@ -497,7 +497,7 @@ LABEL_81:
       v65 = LANES128(v57[3]).n128_u64[0];
       LANES128(v57[15]).n128_f32[0] = v61 + LANES128(v57[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v65 + 40))(v57 + 3);
-      GameRoutine_f54fe0(v57 + 3);
+      game_map_f54fe0(v57 + 3);
       if ((LANES128(v57[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v57[17]).n128_f32[1] > 0x0.0p+0f) {
         v66 = (__int64*)LANES128(*(v57)).n128_u64[1];
@@ -552,7 +552,7 @@ LABEL_81:
       v76 = LANES128(v68[3]).n128_u64[0];
       LANES128(v68[15]).n128_f32[0] = v72 + LANES128(v68[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v76 + 40))(v68 + 3);
-      GameRoutine_f54fe0(v68 + 3);
+      game_map_f54fe0(v68 + 3);
       if ((LANES128(v68[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v68[17]).n128_f32[1] > 0x0.0p+0f) {
         v77 = (__int64*)LANES128(*(v68)).n128_u64[1];

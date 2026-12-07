@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64* game_8224a0(unsigned __int8);
-__int64 GameRoutine_961420(__int64, _BYTE**, __int64);
+__int64 GameHr_961420(__int64, _BYTE**, __int64);
 __int64 MapBattleHUD_18c53e0(__int64 result, char);
 __int64 Unit_6cb490(__int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -63,7 +63,7 @@ void ProcUnitBlazeOff_Unknown24(__int64 a1)
   if (v2 != nullptr) {
     v8 = *(_QWORD*)(a1 + 152);
     v15 = v2;
-    GameRoutine_961420(a1, &v15, v8),
+    GameHr_961420(a1, &v15, v8),
         v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(float, "s0", "=w"));
   }
   v9 = game_g_shared_system_skills_ptr;

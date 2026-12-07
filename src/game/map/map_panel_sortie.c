@@ -11,7 +11,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 MapPanelSortie_Destructor(_QWORD* a1);
 __int64 MapPanelSortie_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "MapPanelSortie_DeletingDestructor");
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
 extern __int64* GameData_212f8b0[14];
 _DWORD** game_map_MapPanelSortie_UpdateSortie_lambda1_Invoke(_DWORD** result,
                                                              _DWORD* a2,
@@ -45,7 +45,7 @@ extern __int64 GameData_212d018[6];
 extern __int64 GameData_212d020[5];
 extern __int64 GameData_21ca310;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float32x4_t* GameRoutine_f54fe0(float32x4_t* result);
+float32x4_t* game_map_f54fe0(float32x4_t* result);
 float32x4_t* GameRoutine_fcabb0(__int64, float32x4_t*, int, char, char,
                                 unsigned __int64*, unsigned __int64*);
 float32x4_t* game_fcb290(__int64, float32x4_t*, int, int, int, int,
@@ -60,7 +60,7 @@ __int64 game_map_MapPanelSortie_UpdateSortie_lambda0_Invoke_alt1(
     __int64 a1, int* a2, int* a3,
     int* a4) __asm__("game_map_MapPanelSortie_UpdateSortie_lambda0_Invoke");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
-                                 __int64*) __asm__("GameRoutine_64dfe0");
+                                 __int64*) __asm__("GameHr_64dfe0");
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 game_map_fa3d40(__int64**, __int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
@@ -674,7 +674,7 @@ LABEL_121:
       v82 = LANES128(v74[3]).n128_u64[0];
       LANES128(v74[15]).n128_f32[0] = v78 + LANES128(v74[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v82 + 40))(v74 + 3);
-      GameRoutine_f54fe0(v74 + 3);
+      game_map_f54fe0(v74 + 3);
       if ((LANES128(v74[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v74[17]).n128_f32[1] > 0x0.0p+0f) {
         v83 = (__int64*)LANES128(*(v74)).n128_u64[1];
@@ -727,7 +727,7 @@ LABEL_121:
       v91 = LANES128(v84[3]).n128_u64[0];
       LANES128(v84[15]).n128_f32[0] = v87 + LANES128(v84[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v91 + 40))(v84 + 3);
-      GameRoutine_f54fe0(v84 + 3);
+      game_map_f54fe0(v84 + 3);
       if ((LANES128(v84[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v84[17]).n128_f32[1] > 0x0.0p+0f) {
         v92 = (__int64*)LANES128(*(v84)).n128_u64[1];
@@ -780,7 +780,7 @@ LABEL_121:
       v100 = LANES128(v93[3]).n128_u64[0];
       LANES128(v93[15]).n128_f32[0] = v96 + LANES128(v93[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v100 + 40))(v93 + 3);
-      GameRoutine_f54fe0(v93 + 3);
+      game_map_f54fe0(v93 + 3);
       if ((LANES128(v93[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v93[17]).n128_f32[1] > 0x0.0p+0f) {
         v101 = (__int64*)LANES128(*(v93)).n128_u64[1];
@@ -835,7 +835,7 @@ LABEL_121:
       v111 = LANES128(v103[3]).n128_u64[0];
       LANES128(v103[15]).n128_f32[0] = v107 + LANES128(v103[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v111 + 40))(v103 + 3);
-      GameRoutine_f54fe0(v103 + 3);
+      game_map_f54fe0(v103 + 3);
       if ((LANES128(v103[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v103[17]).n128_f32[1] > 0x0.0p+0f) {
         v112 = (__int64*)LANES128(*(v103)).n128_u64[1];

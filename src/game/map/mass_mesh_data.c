@@ -5,10 +5,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 MassMeshData_f44c80(__int64 result);
-__int64 GameRoutine_64dfe0(_QWORD, _QWORD);
-__int64 GameRoutine_f2f3e0(_QWORD);
+__int64 GameHr_64dfe0(_QWORD, _QWORD);
+__int64 GameHr_f2f3e0(_QWORD);
 __int64 GameRoutine_f45440(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f54fe0(_QWORD);
+__int64 game_map_f54fe0(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -28,7 +28,7 @@ __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_map_f54910(_QWORD);
-__n128 GameRoutine_f0ea60(__n128 result, double, float);
+__n128 game_map_f0ea60(__n128 result, double, float);
 extern _UNKNOWN* GameData_212c2a0;
 extern _UNKNOWN GameData_21a55c0;
 extern __int128 GameData_21a5580;
@@ -41,12 +41,12 @@ long double MapDrawConst_fcc280(__int64, unsigned int**);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 void MassMeshData_f45440(__int64 a1, _QWORD* a2, __int64 a3);
 __int64* MassMeshData_f45860(__int64** a1, unsigned __int64* a2, _QWORD** a3);
-__attribute__((swiftcall)) void GameRoutine_f0ea80(PSEUDO_X8, __int64 result);
-__attribute__((swiftcall)) void GameRoutine_f30a90(PSEUDO_X8, float32x4_t*);
+__attribute__((swiftcall)) void game_map_f0ea80(PSEUDO_X8, __int64 result);
+__attribute__((swiftcall)) void game_f30a90(PSEUDO_X8, float32x4_t*);
 __attribute__((swiftcall)) void MapDrawConst_fcb470(PSEUDO_X8, __int64, int,
                                                     int, int);
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_f155c0(_QWORD);
+__int64 GameHr_f155c0(_QWORD);
 __int64 GameRoutine_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 MassMeshData_f45860_alt1(_QWORD, _QWORD,
                                  _QWORD) __asm__("MassMeshData_f45860");
@@ -63,17 +63,17 @@ __int64 MassMeshData_f445e0(__int64 a1, int a2, unsigned int a3,
 __int64 MassMeshData_f449c0_alt1(__int64 a1,
                                  __int64 a2) __asm__("MassMeshData_f449c0");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
-                                 __int64*) __asm__("GameRoutine_64dfe0");
+                                 __int64*) __asm__("GameHr_64dfe0");
 __int64
 MassMeshData_Destructor_alt1(_QWORD*) __asm__("MassMeshData_Destructor");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("GameRoutine_f54fe0");
+GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 float32x4_t*
 MassMeshData_f44f60_alt2(float32x4_t* result) __asm__("MassMeshData_f44f60");
 __attribute__((swiftcall)) void
-GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("GameRoutine_f0ea80");
+GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 MassMeshData_f45440_alt1(__int64, _QWORD*,
                                  __int64) __asm__("MassMeshData_f45440");
@@ -84,11 +84,11 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 void MassMeshData_f45180(_QWORD* a1);
 __int64*
 GameRoutine_f155c0_alt1(__int64* result, char*, char*,
-                        unsigned __int64) __asm__("GameRoutine_f155c0");
+                        unsigned __int64) __asm__("GameHr_f155c0");
 __int64 CharacterController_d42d20_alt1(
     __int64 result, char*, char*,
     unsigned __int64) __asm__("CharacterController_d42d20");
-__int64 GameRoutine_f2f3e0_alt1(__int64 result) __asm__("GameRoutine_f2f3e0");
+__int64 GameRoutine_f2f3e0_alt1(__int64 result) __asm__("GameHr_f2f3e0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -403,7 +403,7 @@ __int64 MassMeshData_f445e0(__int64 a1, int a2, unsigned int a3,
     v47 = COERCE_AS(float32x4_t, GameData_21a55a0);
     v48 = COERCE_AS(float32x4_t, GameData_21a55b0);
     MapDrawConst_fcb470((void*)(v51), a1, a3, a4, 1);
-    GameRoutine_f30a90((void*)(v49_.v49), v51);
+    game_f30a90((void*)(v49_.v49), v51);
     v54.val[1] = v49_.v50;
     LANES128(v54.val[1]).n128_u32[3] = 0;
     v29 = LANES64_OF(
@@ -1213,7 +1213,7 @@ void MassMeshData_f45440(__int64 a1, _QWORD* a2, __int64 a3)
   v17 = MapDrawConst_fcc280(a1, v53),
   v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(double, "d1", "=w")),
   v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(__n128, "v1", "=w"));
-  v19 = GameRoutine_f0ea60(*(__n128*)&v17, v18, 0x1.0000000000000p+0f),
+  v19 = game_map_f0ea60(*(__n128*)&v17, v18, 0x1.0000000000000p+0f),
   v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(double, "d1", "=w")),
   v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(__n128, "v1", "=w"));
   v20 = *(float*)(a3 + 44);

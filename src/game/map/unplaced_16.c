@@ -27,7 +27,7 @@ extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float GameRoutine_1a0a550(float, float);
+float powf_plt(float, float);
 float Unit_6c7fa0(__int64, __int64);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -433,7 +433,7 @@ __int64 game_map_f1da00(float32x4_t* a1)
 LABEL_55:
   v52 = v3 * 0x1.0aef000000000p+4f;
   v53 = vfmaq_n_f32(v43[3], vsubq_f32(v43[4], v43[3]),
-                    GameRoutine_1a0a550(v47, 0x1.0000000000000p-1f));
+                    powf_plt(v47, 0x1.0000000000000p-1f));
   LANES128(a1[6]).n128_u64[0] = LANES128(v53).n128_u64[0];
   v54 = a1[6];
   LANES128(v54).n128_u64[1] = LANES128(v53).n128_u32[2];

@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
+__int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameRoutine_19aa980(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -33,8 +33,8 @@ __int64 MapScoreInfo_19aad80(__int64 result);
 __int64 MapScoreInfo_Unknown5(__int64 result);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 MapScoreInfo_DeletingDestructor(__int64 result);
-__int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1840a20(__int64, unsigned int, __int64*, unsigned __int8,
+__int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8,
                             char);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -67,8 +67,8 @@ __int64 MapScoreInfo_Destructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 5);
-  GameRoutine_155e140(a1 + 5);
+  LayoutAccessor_155e140(a1 + 5);
+  LayoutAccessor_155e140(a1 + 5);
   v4 = a1[17];
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -245,7 +245,7 @@ __int64 MapScoreInfo_19aa980(__int64 a1, char a2)
           result = __dynamic_cast(result, GameData_212d670[0],
                                   GameData_212d678[0], 0);
           if (result != 0) {
-            result = GameRoutine_1840a20(
+            result = GameHr_1840a20(
                 result, 0,
                 game_GameModeData_instance_ != 0
                     ? *(__int64**)(game_GameModeData_instance_ + 96)
@@ -360,7 +360,7 @@ LABEL_24:
             result = __dynamic_cast(result, GameData_212d670[0],
                                     GameData_212d678[0], 0);
             if (result != 0) {
-              return GameRoutine_1840740(result, 0, v15, 6, 1);
+              return GameHr_1840740(result, 0, v15, 6, 1);
             }
           }
         }
@@ -428,7 +428,7 @@ __int64 MapScoreInfo_19aad80(__int64 result)
     else {
       v4 = "Forces_2";
     }
-    GameRoutine_1562680(v3, v4, 1.0);
+    GameHr_1562680(v3, v4, 1.0);
     score = 0;
     if (game_GameModeData_instance_ != 0) {
       found = game_GameVariableTable_Find(
@@ -442,7 +442,7 @@ __int64 MapScoreInfo_19aad80(__int64 result)
     if (result != 0) {
       result = __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
       if (result != 0) {
-        result = GameRoutine_156c910(result, "%d", 1, score);
+        result = game_156c910(result, "%d", 1, score);
       }
     }
     if ((*(_BYTE*)(v2 + 144) & 1) == 0) {
@@ -460,7 +460,7 @@ __int64 MapScoreInfo_19aad80(__int64 result)
         result =
             __dynamic_cast(result, GameData_212d670[0], GameData_212d690, 0);
         if (result != 0) {
-          return GameRoutine_156c910(result, "%d", 1, score);
+          return game_156c910(result, "%d", 1, score);
         }
       }
     }

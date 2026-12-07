@@ -9,7 +9,7 @@ extern __int64 (*GameData_1ffebf8[])();
 extern __int64 GameData_212d020[5];
 extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
-float GameRoutine_1003040(_QWORD, _QWORD, _QWORD, _QWORD);
+float HeightCellMap_1003040(_QWORD, _QWORD, _QWORD, _QWORD);
 float game_map_CursorDrawInfo_GetHeightTop(__int64 a1, int a2, int a3,
                                            unsigned int a4, unsigned int a5,
                                            __int64 a6);
@@ -66,7 +66,7 @@ float game_map_CursorDrawInfo_GetHeightTop(__int64 a1, int a2, int a3,
   BYTE1(v43) = a3;
   v7 = *(_QWORD*)GameData_212d020[0];
   HIWORD(v43) = 0;
-  v8 = GameRoutine_1003040(*(_QWORD*)(v7 + 8) + 72LL, &v43, a4, a5);
+  v8 = HeightCellMap_1003040(*(_QWORD*)(v7 + 8) + 72LL, &v43, a4, a5);
   v9 = 2.5f;
   if (a6 != 0 && *(_QWORD*)(a6 + 392) != 0 &&
       (*(_BYTE*)(a6 + 417) & 0x1C) == 0 &&

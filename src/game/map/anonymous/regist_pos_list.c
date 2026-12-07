@@ -7,7 +7,7 @@ __int64 game_map_anonymous_RegistPosList_Search(__int64*, __int64, __int64, int,
 __int64 game_map_anonymous_RegistPosList_Search_closure_Invoke(__int64 result,
                                                                _DWORD* a2,
                                                                _DWORD* a3);
-_BYTE* GameRoutine_74e080(_QWORD*, __int64);
+_BYTE* GameHr_74e080(_QWORD*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_Dir_EachOffset(__int64);
 extern __int64 (*GameData_1f9b828[])();
@@ -85,7 +85,7 @@ __int64 game_map_anonymous_RegistPosList_Search(__int64* a1, __int64 a2,
     v22_.v22[0] = a4;
     v22_.v22[1] = a5;
     v22_.v23 = 0;
-    GameRoutine_74e080(a1, (__int64)v22_.v22);
+    GameHr_74e080(a1, (__int64)v22_.v22);
   }
   v20 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);

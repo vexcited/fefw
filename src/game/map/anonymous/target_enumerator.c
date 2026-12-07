@@ -4,7 +4,7 @@
 
 __int64 GameRoutine_6c9540(_QWORD, _QWORD);
 __int64 GameRoutine_6c9ab0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_84edc0(_QWORD, _QWORD);
+__int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
 __int64 ITarget_776720(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapUtil_753570(int, int);
 __int64 MapUtil_753bb0(__int64 result);
@@ -91,7 +91,7 @@ __int64 game_map_anonymous_TargetEnumerator_CanEnter_closure_Invoke(
 bool TargetEnumerator_780410(_BYTE* a1, __int64 a2, __int16 a3, unsigned int a4,
                              unsigned int a5);
 bool GameRoutine_77e300(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_844d10(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_844d10(_QWORD, _QWORD, _QWORD);
 __int64
 game_map_anonymous_TargetEnumerator_Attack_closure_Invoke_77c810(__int64 result,
                                                                  _DWORD* a2);
@@ -116,8 +116,8 @@ game_map_anonymous_TargetEnumerator_SummonTarget_closure_Invoke(__int64 a1,
 __attribute__((swiftcall)) void
 game_90e4c0(PSEUDO_X8, _DWORD*, __int64, __int64, int, unsigned int, int, int);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-bool GameRoutine_6fc510(__int64);
-__int64 GameRoutine_757ed0(__int64 result, _DWORD*, unsigned int, unsigned int);
+bool GameHr_6fc510(__int64);
+__int64 GameHr_757ed0(__int64 result, _DWORD*, unsigned int, unsigned int);
 __int64 ITarget_775580(_BYTE*, char*, __int64);
 __int64 MapUtil_753920(_QWORD, _QWORD, _QWORD);
 bool UnitSkillList_843de0(_DWORD*, __int64, __int64);
@@ -129,7 +129,7 @@ __int64 game_Unit_GetParam(__int64, __int64, __int64);
 __int64 game_Unit_IsFriend(__int64, __int64);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
-bool GameRoutine_6fc7a0(__int64, _QWORD*);
+bool GameHr_6fc7a0(__int64, _QWORD*);
 bool game_HasActiveSkill_843420(_DWORD*, __int64);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64 (*GameData_1f97800[])();
@@ -175,8 +175,8 @@ game_map_anonymous_TargetEnumerator_AssistSkill_closure_Invoke(__int64 a1,
 __int64
 game_map_anonymous_TargetEnumerator_Cannon_closure_Invoke(__int64 result,
                                                           int* a2, int* a3);
-__int64 GameRoutine_77b1a0(__int64);
-__int64 GameRoutine_845bc0(__int64, __int64);
+__int64 GameHr_77b1a0(__int64);
+__int64 GameHr_845bc0(__int64, __int64);
 __int64 game_map_775580(__int64 (**)(), char*, _QWORD*);
 extern __int64 (*GameData_1f98190[])();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
@@ -336,15 +336,15 @@ __int64 TargetEnumerator_77a9c0(__int64 a1, char* a2)
     else {
       if (v30_.v31 == nullptr) {
       LABEL_40:
-        GameRoutine_77b1a0(a1);
-        return GameRoutine_845bc0(a1 + 12400, a1) & 1;
+        GameHr_77b1a0(a1);
+        return GameHr_845bc0(a1 + 12400, a1) & 1;
       }
       v28 = 40;
     }
     (*(void (**)(__int64))(*v30_.v31 + v28))((__int64)v30_.v31);
     goto LABEL_40;
   }
-  return GameRoutine_845bc0(a1 + 12400, a1) & 1;
+  return GameHr_845bc0(a1 + 12400, a1) & 1;
 }
 
 __int64 game_map_anonymous_TargetEnumerator_Shoot(__int64 a1, __int64 a2,
@@ -756,7 +756,7 @@ LABEL_28:
     v22 = v20;
   }
   v23 = *v22;
-  LODWORD(v13) = GameRoutine_84edc0(v10 + 1744, v21 + 8) + v23;
+  LODWORD(v13) = game_UnitSkillList_GetRangeAddImpl(v10 + 1744, v21 + 8) + v23;
 LABEL_32:
   v24 = *(_DWORD*)(v10 + 592);
   if ((unsigned int)(v24 * v24) < 2) {
@@ -1656,7 +1656,7 @@ __int64 TargetEnumerator_77e300(__int64 a1, _DWORD* a2, __int64* a3)
         if (v22 != nullptr && (*v16 & 0xFFF) != 0) {
           v23 = v22;
           v24 = *(_QWORD*)(*(_QWORD*)(*v12 + 64) + 8LL * (*v16 & 0xFFF));
-          if ((GameRoutine_6fc510(v24) & 1) == 0) {
+          if ((GameHr_6fc510(v24) & 1) == 0) {
             if (*(_BYTE*)(v24 + 273) == 0 ||
                 ((v25 =
                       *(_QWORD*)(*(_QWORD*)(*v12 + 64) + 8 * (*v16 & 0xFFFLL)),
@@ -1666,7 +1666,7 @@ __int64 TargetEnumerator_77e300(__int64 a1, _DWORD* a2, __int64* a3)
                      ? (v28 = 0)
                      : (v28 = (*v16 >> 19) & 0x1F),
                  (int)(v28 - ((*v16 >> 12) & 0x7F) + v27) >= 1)) {
-              if (GameRoutine_6fc7a0(v24, v23 + 218) &&
+              if (GameHr_6fc7a0(v24, v23 + 218) &&
                   (PSEUDO_OPAQUE(TargetEnumerator_77e300(a1, v16, v57)) & 1) !=
                       0) {
                 goto LABEL_68;
@@ -1769,7 +1769,7 @@ __int64 TargetEnumerator_77e300(__int64 a1, _DWORD* a2, __int64* a3)
     else {
       v48 = nullptr;
     }
-    return GameRoutine_757ed0((__int64)v48, a2, *(_DWORD*)(a1 + 12),
+    return GameHr_757ed0((__int64)v48, a2, *(_DWORD*)(a1 + 12),
                               *(_DWORD*)(a1 + 16));
   case 0x1E:
     if (*v7 != 0) {
@@ -2217,7 +2217,7 @@ game_map_anonymous_TargetEnumerator_CanSubTarget_closure_Invoke(__int64 a1,
     else {
       v10 = 0;
     }
-    result = GameRoutine_844d10(a2, v10, *(_QWORD*)(v2 + 8));
+    result = GameHr_844d10(a2, v10, *(_QWORD*)(v2 + 8));
   }
   **(_BYTE**)(a1 + 8) |= result & 1;
   return result;

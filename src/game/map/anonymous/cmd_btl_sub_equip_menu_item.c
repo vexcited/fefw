@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e7d890(_QWORD);
+__int64 CmdBtlUnit_e7d890(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_2203490;
@@ -72,7 +72,7 @@ LABEL_9:
     }
   }
   else {
-    result = GameRoutine_e7d890(v8);
+    result = CmdBtlUnit_e7d890(v8);
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {

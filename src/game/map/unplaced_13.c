@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_1243630(_QWORD* result, _QWORD*);
-__int64 GameRoutine_12adb70(unsigned __int8, unsigned int);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
+__int64 GameHr_12adb70(unsigned __int8, unsigned int);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -17,7 +17,7 @@ extern __int64* GameData_212f878;
 extern __int64 GameData_212d018[6];
 extern __int64 GameData_2240178;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void GameRoutine_1242b60(__int64, __int64, unsigned int, __int64);
+void GameHr_1242b60(__int64, __int64, unsigned int, __int64);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 void __attribute__((noreturn)) GameRoutine_12439b0();
 void __attribute__((noreturn)) GameRoutine_60a210();
@@ -381,10 +381,10 @@ __int64 game_map_123f980(__int64 result)
     do {
       v13 = *(int*)(v2 + 20);
       *(_DWORD*)(v2 + 20) = v13 + 1;
-      v14 = GameRoutine_12adb70(v7,
+      v14 = GameHr_12adb70(v7,
                                 *(unsigned __int8*)(*(_QWORD*)(v2 + 8) + v13));
       if (v14 <= 0xBu) {
-        GameRoutine_1242b60(v11 + 32LL * v14, v2, v7, (__int64)f_.v36);
+        GameHr_1242b60(v11 + 32LL * v14, v2, v7, (__int64)f_.v36);
       }
       else {
         v15 = fw_memory_HeapManager_Allocate(*v12, 32, 16, 0);
@@ -393,7 +393,7 @@ __int64 game_map_123f980(__int64 result)
         *(_QWORD*)(v15 + 8) = v16;
         *(_QWORD*)(v15 + 16) = v16;
         *(_QWORD*)(v15 + 24) = v16 + 256;
-        GameRoutine_1242b60(v15, v2, v7, (__int64)f_.v36);
+        GameHr_1242b60(v15, v2, v7, (__int64)f_.v36);
         v18 = *(__int64**)(v1 + 400);
         v17 = *(_QWORD*)(v1 + 408);
         if ((unsigned __int64)v18 >= v17) {
@@ -430,7 +430,7 @@ __int64 game_map_123f980(__int64 result)
           v31 = (__int64)&v23[v28 + -8 * v24];
           *(_QWORD*)&v23[v28] = v15;
           v19 = (__int64)&v23[v28 + 8];
-          GameRoutine_1a0b950(v31, v20, v30);
+          memcpy_plt(v31, v20, v30);
           v1 = (__int64)v21;
           v21[49] = v31;
           v21[50] = v19;

@@ -6,7 +6,7 @@ __int64* game_UnitPool_Get(_BYTE*);
 __int64 GameHr_1083840(__int64 result);
 __int64 GameHr_78e5d0(__int64);
 __int64 GameHr_a15d40(__int64 result);
-__int64 GameRoutine_a7c6a0(__int64 result, __int64);
+__int64 GameHr_a7c6a0(__int64 result, __int64);
 __int64 ITarget_7730f0(__int64);
 __int64 MapCombatPrediction_19f2a10(__int64, __int64, __int64*);
 __int64 ProcMapSeqTargetSelect_78ece0(__int64);
@@ -33,7 +33,7 @@ extern __int64 GameData_21d3f58;
 extern __int64 GameData_21f1e08;
 int* GameHr_a158e0(_QWORD*, int, int, char, char);
 void BattleInfoWindow_183fa50();
-void GameRoutine_18ae960(_QWORD*, char);
+void game_gameui_18ae960(_QWORD*, char);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_map_anonymous_78ee60(__int64 a1, char a2, char a3);
 bool game_map_anonymous_78f220(__int64 a1, int* a2, unsigned __int16* a3,
@@ -211,7 +211,7 @@ LABEL_27:
   if (GameData_21d3f58 != 0) {
     *(_BYTE*)(GameData_21d3f58 + 296) = 1;
     if (GameData_21f1e08 != 0) {
-      GameRoutine_18ae960((_QWORD*)GameData_21f1e08, 0);
+      game_gameui_18ae960((_QWORD*)GameData_21f1e08, 0);
     }
   }
 LABEL_30:
@@ -226,7 +226,7 @@ LABEL_30:
     if (GameData_21f1e08 == 0) {
       return result;
     }
-    GameRoutine_18ae960((_QWORD*)GameData_21f1e08, 0);
+    game_gameui_18ae960((_QWORD*)GameData_21f1e08, 0);
   }
   return 0;
 }
@@ -432,7 +432,7 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2, double a3)
             *(_DWORD*)(v14 + 128) = v15 | 0x20;
             *((_QWORD*)&v17 + 1) = LODWORD(v19);
             *(_OWORD*)(v14 + 112) = v17;
-            GameRoutine_a7c6a0(v16, v14);
+            GameHr_a7c6a0(v16, v14);
           } while (v12 != v13);
         }
         GameHr_1083840(v3);

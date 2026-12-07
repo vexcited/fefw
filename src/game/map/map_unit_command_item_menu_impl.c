@@ -4,8 +4,8 @@
 
 __int64 GameRoutine_1563f90(_QWORD, _QWORD);
 __int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_1566440(__int64 result, char);
-__int64 GameRoutine_1567590(__int64 result, char);
+__int64 ui_1566440(__int64 result, char);
+__int64 ui_1567590(__int64 result, char);
 __int64 LayoutAccessor_155e140(__int64*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);
@@ -23,7 +23,7 @@ __int64 MapUnitCommandItemMenu_15c0710(_QWORD* a1);
 __int64 MapUnitCommandItemMenu_15c0880(_QWORD* a1);
 __int64 game_menu_BasicMenu_Unknown96_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown96");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("GameRoutine_1566440");
+void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -55,7 +55,7 @@ __int64 MapUnitCommandItemMenu_15c0610(_QWORD* a1, __int64 a2)
   else {
     v9 = 1;
   }
-  return GameRoutine_1567590((__int64)"StatusChange", v9);
+  return ui_1567590((__int64)"StatusChange", v9);
 }
 
 __int64 MapUnitCommandItemMenu_15c0710(_QWORD* a1)
@@ -118,7 +118,7 @@ __int64 MapUnitCommandItemMenu_15c0710(_QWORD* a1)
   else {
     v10 = 1;
   }
-  return GameRoutine_1567590((__int64)"StatusChange", v10);
+  return ui_1567590((__int64)"StatusChange", v10);
 }
 
 __int64 MapUnitCommandItemMenu_15c0880(_QWORD* a1)

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_9a4d20(_QWORD, _QWORD);
+__int64 ProcLoadWait_9a4d20(_QWORD, _QWORD);
 __int64 Situation_763690(__int64);
 __int64 Situation_763930(unsigned int, float);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
@@ -82,7 +82,7 @@ __int64 ProcRain_Unknown18(float a1)
     v3_.v3 = 8;
     strcpy(v3_.v4, "Rain");
   }
-  GameRoutine_9a4d20(2, &v3_.v3);
+  ProcLoadWait_9a4d20(2, &v3_.v3);
   return Situation_763930(1u, a1);
 }
 

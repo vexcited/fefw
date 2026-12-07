@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_178b670(__int64, __int64*);
+__int64 GameHr_178b670(__int64, __int64*);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -14,7 +14,7 @@ void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 MapSortieTroopSequence_Unknown50(__int64 a1, __int64* a2);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 GameData_2131d50[16];
-void GameRoutine_17869d0(__int64);
+void GameHr_17869d0(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapSortieTroopSequence_DeletingDestructor(_QWORD* a1);
@@ -61,7 +61,7 @@ LABEL_8:
     }
     nn_mem_StandardAllocator_Free_alt1(v8 + v9, v6);
   }
-  GameRoutine_17869d0((__int64)a1);
+  GameHr_17869d0((__int64)a1);
   v10 = 128;
   if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
     v10 = 56;
@@ -97,7 +97,7 @@ __int64 MapSortieTroopSequence_Unknown50(__int64 a1, __int64* a2)
   unsigned __int64 v26;
   __int64 v27;
 
-  result = GameRoutine_178b670(a1, a2);
+  result = GameHr_178b670(a1, a2);
   v4 = a2[1];
   v5 = a2[2];
   if (v4 >= v5) {

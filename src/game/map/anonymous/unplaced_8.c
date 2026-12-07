@@ -10,7 +10,7 @@ __int64 TargetEnumerator_77e300(__int64, _WORD*, __int64);
 __int64 TargetEnumerator_77eea0(__int64, __int64, __int16);
 __int64 TargetEnumerator_77f010(__int64, char*);
 __int64 Trick_7d2180(__int64, unsigned int, unsigned int, __int64);
-bool GameRoutine_6fc380(__int64);
+bool GameHr_6fc380(__int64);
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212ce90[3];
 extern __int64* GameData_212ce98[2];
@@ -173,7 +173,7 @@ LABEL_10:
                 if (((*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v37 +
                                                          280LL))(v37, unit) &
                      1) != 0 &&
-                        GameRoutine_6fc380(
+                        GameHr_6fc380(
                             *(_QWORD*)(*(_QWORD*)(*v11 + 64) +
                                        8LL * (*(_DWORD*)a2 & 0xFFF))) ||
                     ((*(__int64 (**)(__int64, __int64))(*(_QWORD*)v37 + 296LL))(

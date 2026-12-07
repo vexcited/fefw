@@ -16,7 +16,7 @@ __int64
 game_map_CmdBtlUnitCommandItemMenu_AddItemList_lambda1_Invoke(__int64 result,
                                                               int* a2);
 __int64* MapUnitCommandItemMenu_15c0b80();
-__int64 GameRoutine_6c6da0(__int64);
+__int64 GameHr_6c6da0(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -91,7 +91,7 @@ __int64* game_map_CmdBtlUnitCommandItemMenu_AddItemList(_QWORD* a1)
     if ((v6 & 0x10000000) == 0) {
       *(_DWORD*)(v3 + 416) = v6 | 0x10000000;
       game_6c51e0(v3);
-      GameRoutine_6c6da0(v3);
+      GameHr_6c6da0(v3);
       game_6c6ec0(v3);
       *(_DWORD*)(v3 + 416) &= ~0x10000000u;
     }

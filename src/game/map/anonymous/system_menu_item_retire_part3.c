@@ -5,10 +5,10 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_156e270(_QWORD);
-__int64 GameRoutine_16499c0(_QWORD);
-__int64 GameRoutine_1649e50(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_templates_156e270(_QWORD);
+__int64 Dialog_16499c0(_QWORD);
+__int64 Dialog_1649e50(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MapSortieMenu_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 strlen(_QWORD);
 extern __int64 (*GameData_1fa5798[])();
@@ -16,11 +16,11 @@ extern __int64 (*GameData_1fa5818[])();
 extern __int64 GameData_21eea40;
 extern __int64 GameData_21eea48;
 extern __int64 game_GameModeData_instance_;
-__attribute__((swiftcall)) void GameRoutine_878ea0(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, _QWORD);
 bool SystemMenuItem_RetirePart3_Unknown58();
 __int64 SystemMenuItem_RetirePart3_Unknown25(__int64 a1);
-__int64 GameRoutine_879610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_dbce10(_QWORD, _QWORD);
+__int64 game_879610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_dbce10(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64 GameData_212c6a0[3];
@@ -50,7 +50,7 @@ bool SystemMenuItem_RetirePart3_Unknown58()
     v2 = (const char*)game_util_Format("%s_%s_%d", "Part", "Ism", 3);
     v4[0] = game_util_Format("%s/%s", "000", v2);
     v4[1] = strlen(v4[0]);
-    GameRoutine_878ea0((void*)(&v5_.v5), v4);
+    GameHr_878ea0((void*)(&v5_.v5), v4);
     if ((_BYTE)v5_.v5 != 0 && (v5_.v6 & 0x40) == 0 &&
         game_GameModeData_instance_ != 0 &&
         HIDWORD(v5_.v5) == *(_DWORD*)(game_GameModeData_instance_ + 8) &&
@@ -141,7 +141,7 @@ LABEL_7:
   v4 = (const char*)game_util_Format("%s_%s_%d", "Part", "Ism", 3);
   v14_.v14[0] = game_util_Format("%s/%s", "000", v4);
   v14_.v14[1] = strlen(v14_.v14[0]);
-  GameRoutine_878ea0((void*)(v17_.v17), v14_.v14);
+  GameHr_878ea0((void*)(v17_.v17), v14_.v14);
   if (LOBYTE(v17_.v17[0]) == 0 || (v17_.v19 & 0x40) != 0 ||
       game_GameModeData_instance_ == 0 ||
       HIDWORD(v17_.v17[0]) != *(_DWORD*)(game_GameModeData_instance_ + 8) ||
@@ -158,7 +158,7 @@ LABEL_7:
   v14_.v15 = v14_.v14;
   v14_.v14[0] = GameData_1fa5818;
   v12_.v12[0] = GameData_1fa5818;
-  v6 = GameRoutine_871860(v5, &v16, v17_.v17, v14_.v14, v12_.v12);
+  v6 = MapSortieMenu_871860(v5, &v16, v17_.v17, v14_.v14, v12_.v12);
   if (v12_.v13 == v12_.v12) {
     v7 = 32;
   }
@@ -192,9 +192,9 @@ LABEL_25:
   LABEL_29:
     (*(void (**)(__int64))(*v17_.v18 + v10))((__int64)v17_.v18);
   }
-  v11 = GameRoutine_16499c0(v6);
-  if ((GameRoutine_156e270(v11) & 1) == 0) {
-    GameRoutine_1649e50(
+  v11 = Dialog_16499c0(v6);
+  if ((game_templates_156e270(v11) & 1) == 0) {
+    Dialog_1649e50(
         v6, "MID_Restart_ReturnObelisk_Part3_Chapter1_Annotation", 1, 0);
   }
   return 12;
@@ -219,10 +219,10 @@ game_map_anonymous_SystemMenuItem_RetirePart3_ACall_closure_Invoke(__int64 a1)
   else {
     v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL);
   }
-  if ((GameRoutine_879610(v2, 6, 9, 3, 0) & 1) == 0) {
+  if ((game_879610(v2, 6, 9, 3, 0) & 1) == 0) {
     return 1;
   }
-  GameRoutine_dbce10(*(_QWORD*)GameData_212c6a0[0], 1);
+  GameHr_dbce10(*(_QWORD*)GameData_212c6a0[0], 1);
   snd_Fade_Fade_10c830(v5, 0.0f);
   snd_play_ff2d0((void*)(&v4_.v4), "SE_SYS_Decide_H_Light",
                  "SE_SYS_Decide_H_Light", v5, 0, 65537, 0, 0.0f, 1.0f);

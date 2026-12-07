@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1212820(_QWORD);
+__int64 GameHr_1212820(_QWORD);
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
 __int64 GameRoutine_6e91b0(_QWORD, _QWORD);
@@ -639,7 +639,7 @@ LABEL_36:
           ((unsigned int)*(unsigned __int8*)(v32 + 72) - 5 < 2 ||
            ((v33 = *(_DWORD*)(v32 + 336)) & 1) != 0 ||
            (v33 & 2) != 0 &&
-               (v38 = *v31, (unsigned int)GameRoutine_1212820(&v38) == 1))) {
+               (v38 = *v31, (unsigned int)GameHr_1212820(&v38) == 1))) {
     v34 = false;
   }
   else {

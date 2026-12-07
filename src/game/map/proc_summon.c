@@ -4,8 +4,8 @@
 
 __int64 CharacterBuilder_1084780(void);
 __int64 Cursor_734a80(__int64, __int64*);
-__int64 GameRoutine_12272a0(_QWORD, _QWORD);
-__int64 GameRoutine_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_12272a0(_QWORD, _QWORD);
+__int64 GameHr_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 UnitActor_81ba20(_QWORD);
 __int64 Unit_6ca760(_QWORD, _QWORD);
 __int64 game_6d7270(__int64, __int64, int);
@@ -35,14 +35,14 @@ __int64 game_map_ProcSummon_CreateUnit_closure_Invoke(__int64 a1, __int64* a2,
                                                       long double a3,
                                                       long double a4);
 __int64 GameRoutine_6c47b0_alt1(__int64, _BYTE*, char,
-                                char) __asm__("GameRoutine_6c47b0");
+                                char) __asm__("GameHr_6c47b0");
 __int64 UnitActor_8194d0_alt1(__int64 result) __asm__("UnitActor_8194d0");
 __int64 Unit_6ca760_alt1(__int64, _DWORD*) __asm__("Unit_6ca760");
 bool game_HasSkill_alt1(_QWORD*, _DWORD*) __asm__("game_HasSkill");
 float Unit_6c7fa0_alt1(__int64, _OWORD*) __asm__("Unit_6c7fa0");
 long double UnitActor_81ba20_alt1(__int64) __asm__("UnitActor_81ba20");
 void CharacterBuilder_1084780_alt1(__int64) __asm__("CharacterBuilder_1084780");
-void GameRoutine_12272a0_alt1(__int64, __int64) __asm__("GameRoutine_12272a0");
+void GameRoutine_12272a0_alt1(__int64, __int64) __asm__("GameHr_12272a0");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void game_6d7270_alt1(unsigned __int64, __int64, int) __asm__("game_6d7270");

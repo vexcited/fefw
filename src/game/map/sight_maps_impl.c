@@ -10,7 +10,7 @@ extern __int64 GameData_21c6978;
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* SightMapsImpl_Destructor(_QWORD* result);
 __int64 SightMapsImpl_DeletingDestructor(_QWORD* a1);
-__int64 GameRoutine_6c7cb0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_6c7cb0(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 extern _DWORD game_script_hub_schedule_kHourCycles[24];
 extern __int64 GameData_21ca310;
@@ -19,9 +19,9 @@ extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 extern __int64* GameData_212ce90[3];
 extern __int64* GameData_212ce98[2];
-float GameRoutine_764490(_QWORD);
+float Situation_764490(_QWORD);
 __int64 SightMapsImpl_Unknown5(__int64 result);
-_DWORD* GameRoutine_72dcc0(_DWORD* result, _DWORD*);
+_DWORD* GameHr_72dcc0(_DWORD* result, _DWORD*);
 __int64 game_68e4c0(__int64, _QWORD*);
 __int64 game_68e930(__int64 result, __int64);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
@@ -284,8 +284,8 @@ _DWORD* SightMapsImpl_Unknown4(_DWORD* result)
           v47 = v71 + 1;
         } while (v71 + 1 != v69);
       }
-      GameRoutine_72dcc0(v68 + 2, v68 + 98);
-      GameRoutine_72dcc0(v68 + 98, v68 + 2);
+      GameHr_72dcc0(v68 + 2, v68 + 98);
+      GameHr_72dcc0(v68 + 98, v68 + 2);
       v4 = v68;
       *((_QWORD*)v68 + 47) = -1;
       *((_QWORD*)v68 + 48) = -1;
@@ -636,7 +636,7 @@ __int64 SightMapsImpl_Unknown5(__int64 result)
                 if ((v39 != 0) != ((*(_QWORD*)(v40 + 8 * (v32 >> 6) + 8) &
                                     (1LL << v32)) != 0)) {
                   if ((v30 & 1) == 0) {
-                    *(float*)v36 = GameRoutine_764490(v1);
+                    *(float*)v36 = Situation_764490(v1);
                     *(_BYTE*)(v36 + 4) = 1;
                     v40 = *(_QWORD*)(*(_QWORD*)(v2 + 536) + 24LL);
                   }
@@ -692,7 +692,7 @@ __int64 SightMapsImpl_Unknown5(__int64 result)
         }
       }
       v25 = v22;
-      result = GameRoutine_6c7cb0(result, (unsigned int)*(char*)(result + 584),
+      result = GameHr_6c7cb0(result, (unsigned int)*(char*)(result + 584),
                                   (unsigned int)*(char*)(result + 585));
       if (v25 != 0) {
         result = v25;
@@ -721,7 +721,7 @@ __int64 SightMapsImpl_Unknown5(__int64 result)
               v26 = 0;
             }
           }
-          GameRoutine_6c7cb0(result, (unsigned int)*(char*)(result + 584),
+          GameHr_6c7cb0(result, (unsigned int)*(char*)(result + 584),
                              (unsigned int)*(char*)(result + 585));
           result = v26;
         } while (v26 != 0);

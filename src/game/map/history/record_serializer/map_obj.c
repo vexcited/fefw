@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_8129a0(_QWORD, _QWORD);
-__int64 GameRoutine_812b00(_QWORD);
+__int64 game_map_8129a0(_QWORD, _QWORD);
+__int64 game_map_812b00(_QWORD);
 extern __int64 game_script_map_obj_g_object_records;
 __int64 MapObj_Destructor(__int64 a1, __int64 a2);
 
@@ -63,11 +63,11 @@ __int64 MapObj_Destructor(__int64 a1, __int64 a2)
           else {
             v21 = v12 - 24;
           }
-          v13 = GameRoutine_812b00(v21);
+          v13 = game_map_812b00(v21);
         }
         else {
           v13 =
-              GameRoutine_8129a0((unsigned int)*(v12 - 1), (unsigned int)*v12);
+              game_map_8129a0((unsigned int)*(v12 - 1), (unsigned int)*v12);
         }
         v14 = v13;
         v15 = (*(__int64 (**)(__int64))(*(_QWORD*)v13 + 64LL))(v13);

@@ -20,7 +20,7 @@ __int64 GameRoutine_14a3920(__int64 result);
 __int64 game_100f680(_QWORD*);
 extern _UNKNOWN* GameData_212c188;
 float powf(float, float);
-long double GameRoutine_a7f140(__int64, __int64, __int64);
+long double wld_a7f140(__int64, __int64, __int64);
 __n128 InfoCursorBottomImpl_100de20(__int64 a1);
 __attribute__((swiftcall)) void InfoCursorBottomImpl_100e7d0(PSEUDO_X8 x8_,
                                                              __int64 a1);
@@ -44,13 +44,13 @@ extern char GameData_1a9f09e;
 __int64 InfoCursorBottomImpl_100e280(__int64 result, __int128* a2,
                                      int32x2_t a3);
 _QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
-__attribute__((swiftcall)) void GameRoutine_a6ea10(PSEUDO_X8, __int64, int);
+__attribute__((swiftcall)) void memory_a6ea10(PSEUDO_X8, __int64, int);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 AnimCtrlModule_a77840(__int64, _QWORD*, unsigned int);
 __int64 Components_a870e0(__int64*, char);
 __int64 GameHr_f7fd20(__int64, __int64, int*);
 __int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameRoutine_a8c380(__int64, _QWORD*);
+__int64 GameHr_a8c380(__int64, _QWORD*);
 __int64 LocatorModule_a7bee0(__int64, const char*);
 __int64 MapAnimModule_c09f40(__int64, _QWORD*);
 __int64 ResFile_5e5f00(__int64);
@@ -59,7 +59,7 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-bool GameRoutine_ad7390(_QWORD*);
+bool GameHr_ad7390(_QWORD*);
 extern _UNKNOWN* GameData_212df28;
 extern _UNKNOWN* GameData_212ea08;
 extern __int64 (*GameData_20014d0[])();
@@ -70,7 +70,7 @@ extern int* GameData_212ea00;
 int __cxa_guard_acquire(__int64);
 unsigned __int64 strlen(const char*);
 void GameRoutine_98f140(__int64*, _QWORD*);
-void GameRoutine_a8c0c0(__int64);
+void GameHr_a8c0c0(__int64);
 void __attribute__((noreturn)) GameRoutine_60a210();
 void __attribute__((noreturn)) GameRoutine_98f290();
 void __cxa_guard_release(__int64);
@@ -162,7 +162,7 @@ void game_map_InfoCursorBottomImpl_CreateModel(__int64* a1, unsigned int a2)
       0);
   v5 = *a1;
   a1[1] = v4;
-  GameRoutine_a8c380(v4, *(_QWORD**)(v5 + 8));
+  GameHr_a8c380(v4, *(_QWORD**)(v5 + 8));
   v6 = a1[1];
   v7 = a2;
   v8 = (&GameData_2001480)[2 * a2];
@@ -375,18 +375,18 @@ LABEL_53:
   }
 LABEL_57:
   *(_QWORD*)(v19 + 560) = v53;
-  GameRoutine_a8c0c0(v19);
+  GameHr_a8c0c0(v19);
   *(_BYTE*)(v19 + 576) = 1;
   nn_os_UnlockMutex((__int64)GameData_212df28);
   a1[4] = v23;
   v65 = *(_QWORD*)(v13 + 24);
-  if (*(_BYTE*)(v65 + 165) == 1 && GameRoutine_ad7390(*(_QWORD**)(v13 + 24))) {
+  if (*(_BYTE*)(v65 + 165) == 1 && GameHr_ad7390(*(_QWORD**)(v13 + 24))) {
     v66 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v65 + 8) + 592LL));
   }
   else {
     v66 = 0;
   }
-  GameRoutine_a6ea10((void*)(v76), v66, 0);
+  memory_a6ea10((void*)(v76), v66, 0);
   AnimCtrlModule_a77840(a1[3], v76, 0);
   if ((v76[0] & 1) != 0 && v76[2] != 0) {
     v67 = 128;
@@ -1660,7 +1660,7 @@ void InfoCursorBottomImpl_100eaa0(__int64* a1)
   }
   v42 = (_DWORD*)a1[5];
   if (*(_QWORD*)v42 != 0 && *(_DWORD*)(*(_QWORD*)v42 + 16LL) == v42[2]) {
-    GameRoutine_a7f140(a1[2], (__int64)v53, (__int64)"Export"),
+    wld_a7f140(a1[2], (__int64)v53, (__int64)"Export"),
         v43 = COERCE_AS(__typeof__(v43),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     if ((v43 & 1) != 0) {

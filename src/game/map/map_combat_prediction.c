@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_19f2a10(__int64, __int64, __int64*);
-__int64 GameRoutine_19f4d00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_84edc0(_QWORD, _QWORD);
+__int64 MapCombatPrediction_19f2a10(__int64, __int64, __int64*);
+__int64 game_map_19f4d00(_QWORD, _QWORD, _QWORD);
+__int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
 __int64 GameRoutine_a157e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21c99b0;
 extern __int64 GameData_21c99b8;
@@ -18,7 +18,7 @@ MapCombatPrediction_Value MapCombatPrediction_Unknown5(__int64 a1);
 __int64 MapCombatPrediction_a157e0(_QWORD* a1, int a2, int a3, int a4,
                                    __int64 a5);
 __int64 GameRoutine_19f4d00_alt1(__int64, int*,
-                                 _DWORD**) __asm__("GameRoutine_19f4d00");
+                                 _DWORD**) __asm__("game_map_19f4d00");
 
 __int64 MapCombatPrediction_a157e0(_QWORD* a1, int a2, int a3, int a4,
                                    __int64 a5)
@@ -178,7 +178,7 @@ __int64 MapCombatPrediction_Unknown4(__int64 result)
           v43 = v3[10];
           v44 = v3[11];
           v46[0] = (__int64)&v47;
-          result = GameRoutine_19f4d00(v3 + 17, &v47, v46);
+          result = game_map_19f4d00(v3 + 17, &v47, v46);
           v45 = v47;
           *(_QWORD*)(result + 24) = v43;
           *(_QWORD*)(result + 32) = v44;
@@ -221,7 +221,7 @@ __int64 MapCombatPrediction_Unknown4(__int64 result)
       v9 = *v41;
       v11 = v40 + 8;
     }
-    result = GameRoutine_84edc0(v10, v11);
+    result = game_UnitSkillList_GetRangeAddImpl(v10, v11);
   LABEL_66:
     v42 = result + v9;
     v47 = v8;
@@ -244,7 +244,7 @@ __int64 MapCombatPrediction_Unknown4(__int64 result)
     v20 = (_QWORD*)v3[15];
     v46[0] = v17;
     v46[1] = v16;
-    v21 = GameRoutine_19f2a10((__int64)v3, v15, v46);
+    v21 = MapCombatPrediction_19f2a10((__int64)v3, v15, v46);
     result = GameRoutine_a157e0(v20, v18, v19, v21, v16);
     if ((result & 1) == 0) {
       goto LABEL_12;
@@ -312,7 +312,7 @@ __int64 MapCombatPrediction_Unknown4(__int64 result)
   LABEL_11:
     v47 = v14;
     v46[0] = (__int64)&v47;
-    result = GameRoutine_19f4d00(v3 + 17, &v47, v46);
+    result = game_map_19f4d00(v3 + 17, &v47, v46);
     *(_QWORD*)(result + 24) = v17;
     *(_QWORD*)(result + 32) = v16;
   LABEL_12:

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_1593b00(_QWORD, _QWORD);
+__int64 GameHr_1593b00(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_21cd130;
@@ -39,7 +39,7 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 float ui_LayoutAccessor_GetPaneSize(__int64*, __int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 __int64 HistoryMenuItem_Draw(__int64 a1);
 
@@ -246,7 +246,7 @@ LABEL_11:
     v71 = COERCE_AS(__typeof__(v71), PSEUDO_REGISTER(float, "s1", "=w")),
     v78 = COERCE_AS(__typeof__(v78), PSEUDO_REGISTER(float, "s1", "=w"));
     if (v17 != 0) {
-      GameRoutine_156c5d0(v17, v16, 0),
+      game_156c5d0(v17, v16, 0),
           v71 = COERCE_AS(__typeof__(v71), PSEUDO_REGISTER(float, "s1", "=w")),
           v78 = COERCE_AS(__typeof__(v78), PSEUDO_REGISTER(float, "s1", "=w"));
     }
@@ -836,7 +836,7 @@ __int64 HistoryMenuItem_OnSelect(__int64 a1)
   }
 
 LABEL_8:
-  GameRoutine_1593b00(
+  GameHr_1593b00(
       v7, *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) +
                                          8LL * *(int*)(a1 + 84) + 1784) +
                               12LL));
@@ -867,7 +867,7 @@ LABEL_8:
   }
 
 LABEL_13:
-  result = GameRoutine_1562680(v12, "In", 1.0);
+  result = GameHr_1562680(v12, "In", 1.0);
   *(_BYTE*)(a1 + 88) = 1;
   return result;
 }

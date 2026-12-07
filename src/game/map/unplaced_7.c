@@ -7,9 +7,9 @@
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 GameHr_c8b5a0(__int64, unsigned int, __int64, unsigned int,
                       unsigned int, unsigned int, unsigned int);
-__int64 GameRoutine_78d0e0();
-__int64 GameRoutine_845bc0(__int64, __int64);
-__int64 GameRoutine_f098f0(__int64 result, __int64*, char);
+__int64 GameHr_78d0e0();
+__int64 GameHr_845bc0(__int64, __int64);
+__int64 GameHr_f098f0(__int64 result, __int64*, char);
 __int64 ProcMapSeqTargetSelect_78f500(__int64);
 __int64 Situation_7653d0();
 __int64 UnitActor_81ab40(__int64, float, float);
@@ -931,7 +931,7 @@ __int64 game_map_7890a0(__int64 a1, double a2, double a3, double a4,
 
   v10 = *(_DWORD*)(*(_QWORD*)game_g_game_setting_ptr + 952LL);
   if ((v10 & 1) != 0) {
-    if ((GameRoutine_78d0e0() & 1) == 0) {
+    if ((GameHr_78d0e0() & 1) == 0) {
       snd_Fade_Fade_10c830((__int64)v25, 0x0.0p+0f);
       snd_play_ff2d0((void*)(handle), (__int64)"SE_SYS_NG",
                      (__int64)"SE_SYS_NG", (__int64)v25, 0, 0x10001u, 0,
@@ -991,7 +991,7 @@ __int64 game_map_7890a0(__int64 a1, double a2, double a3, double a4,
                  (__int64)"SE_SYS_Cursor_Target", (__int64)v25, 0, 0x10001u, 0,
                  0x0.0p+0f, 0x1.0000000000000p+0f);
   snd_Fade_Destroy_Fade(v25);
-  GameRoutine_78d0e0();
+  GameHr_78d0e0();
   result = GameData_21cd120;
   if (GameData_21cd120 == 0) {
     return result;
@@ -1029,7 +1029,7 @@ LABEL_30:
     }
     v24 = (unsigned int)(*(_DWORD*)(v22 + 32) - 5) < 2;
   }
-  return GameRoutine_f098f0(GameData_21cd120, v21, v24);
+  return GameHr_f098f0(GameData_21cd120, v21, v24);
 }
 
 __int64 game_map_78c350(__int64 a1, double a2, double a3, double a4,
@@ -1140,7 +1140,7 @@ __int64 game_map_78c350(__int64 a1, double a2, double a3, double a4,
       snd_Fade_Destroy_Fade(v36);
       v13 = *v12;
       v14 = GameData_212cff0[0];
-      result = GameRoutine_845bc0(*GameData_212cff0[0] + 12408,
+      result = GameHr_845bc0(*GameData_212cff0[0] + 12408,
                                   *GameData_212cff0[0] + 8);
       if ((result & 1) != 0) {
         v15 = *(_QWORD*)(*v14 + 24712);

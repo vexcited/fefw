@@ -20,7 +20,7 @@ extern __int64 game_map_UnitFlags_instance_;
 extern __int64 game_menu_UnitGridSelectMenu_listeners_;
 void EffectConst_961740(__int64, const char**, __int64, char);
 void EffectConst_9619a0(__int64, const char**, __int64, char);
-void GameRoutine_17869d0(__int64);
+void GameHr_17869d0(__int64);
 void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_map_anonymous_76f770(__int64 result);
@@ -230,7 +230,7 @@ LABEL_8:
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v7,
                                   v6);
   }
-  GameRoutine_17869d0((__int64)a1);
+  GameHr_17869d0((__int64)a1);
 }
 
 void game_map_anonymous_1783960(_QWORD* a1)

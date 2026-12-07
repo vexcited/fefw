@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_743fc0(_QWORD, _QWORD);
+__int64 Mind_743fc0(_QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
 extern __int64 GameData_21cf830;
 extern __int64* GameData_212cfd0[8];
@@ -28,7 +28,7 @@ __int64 SubUseMenuItem_Unknown71(__int64 a1)
   __int16 v7;
 
   v2 = GameData_212cfd0[0];
-  result = GameRoutine_743fc0(*GameData_212cfd0[0], *(_QWORD*)(a1 + 144));
+  result = Mind_743fc0(*GameData_212cfd0[0], *(_QWORD*)(a1 + 144));
   v4 = *v2;
   v5 = *(unsigned int*)(a1 + 40);
   *(_DWORD*)(*v2 + 40) = v5;

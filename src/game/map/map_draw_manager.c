@@ -69,15 +69,15 @@ __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 Components_a870e0(_QWORD, _QWORD);
 __int64 GameRoutine_101c1b0(_QWORD);
 __int64 GameRoutine_1046e40(_QWORD);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_ad69c0(_QWORD);
-__int64 GameRoutine_f097d0(_QWORD);
-__int64 GameRoutine_f0a0d0(_QWORD, _QWORD);
-__int64 GameRoutine_f0af90(_QWORD, _QWORD);
-__int64 GameRoutine_f1cdd0(_QWORD);
-__int64 GameRoutine_f23ea0(_QWORD);
-__int64 GameRoutine_f25920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_f097d0(_QWORD);
+__int64 GameHr_f0a0d0(_QWORD, _QWORD);
+__int64 GameHr_f0af90(_QWORD, _QWORD);
+__int64 GameHr_f1cdd0(_QWORD);
+__int64 GameHr_f23ea0(_QWORD);
+__int64 GameHr_f25920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_101c320(_QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_map_100bdf0(_QWORD, _QWORD, _QWORD);
@@ -154,13 +154,13 @@ __int64 MapDrawManager_f02ec0_alt1(__int64 a1, __int64 a2, __int64 a3,
 __int64
 MapDrawManager_f0a3f0_alt1(__int64 a1, unsigned int a2,
                            unsigned int a3) __asm__("MapDrawManager_f0a3f0");
-__int64 GameRoutine_1551d30(_QWORD);
-__int64 GameRoutine_ad7390(void);
-__int64 GameRoutine_f06500(_QWORD, long double);
+__int64 GameHr_1551d30(_QWORD);
+__int64 GameHr_ad7390(void);
+__int64 GameHr_f06500(_QWORD, long double);
 __int64 GameRoutine_f067f0(_QWORD);
-__int64 GameRoutine_f06b60(_QWORD);
-__int64 GameRoutine_f2ffc0(_QWORD);
-__int64 GameRoutine_f515e0(_QWORD);
+__int64 GameHr_f06b60(_QWORD);
+__int64 GameHr_f2ffc0(_QWORD);
+__int64 game_map_f515e0(_QWORD);
 __int64 game_10221c0(_QWORD);
 __int64 game_f30440(_QWORD);
 __int64 game_map_1048e00(_QWORD);
@@ -177,16 +177,16 @@ extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void game_map_f06e20(__int64);
 void game_map_MapDrawManager_UpdateTrickDangerMapPos();
-__int64 GameRoutine_f097d0_alt1(__int64) __asm__("GameRoutine_f097d0");
-__int64 GameRoutine_f0a0d0_alt1(__int64, int) __asm__("GameRoutine_f0a0d0");
+__int64 GameRoutine_f097d0_alt1(__int64) __asm__("GameHr_f097d0");
+__int64 GameRoutine_f0a0d0_alt1(__int64, int) __asm__("GameHr_f0a0d0");
 __int64 GameRoutine_f25920_alt1(__int64, int, int, unsigned int,
-                                __int16) __asm__("GameRoutine_f25920");
+                                __int16) __asm__("GameHr_f25920");
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_f23ea0_alt1(__int64) __asm__("GameRoutine_f23ea0");
+bool GameRoutine_f23ea0_alt1(__int64) __asm__("GameHr_f23ea0");
 __int64 MapDrawManager_f0a3f0(__int64 a1, int a2, int a3);
 _DWORD* game_f30440_alt1(__int64) __asm__("game_f30440");
 __attribute__((swiftcall)) void g3d_ada070_alt1(PSEUDO_X8, __int64, __int64,
@@ -196,14 +196,14 @@ __int64 GameHr_101c1b0(__int64*);
 __int64 GameHr_1046e40(__int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameHr_f067f0(__int64 result);
-__int64 GameRoutine_1551d30_alt1() __asm__("GameRoutine_1551d30");
+__int64 GameRoutine_1551d30_alt1() __asm__("GameHr_1551d30");
 __int64
 GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
-__int64 GameRoutine_f06b60_alt1(__int64) __asm__("GameRoutine_f06b60");
+                         unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_f06b60_alt1(__int64) __asm__("GameHr_f06b60");
 __int64 GameRoutine_f0af90_alt1(__int64*,
-                                _QWORD*) __asm__("GameRoutine_f0af90");
-__int64 GameRoutine_f1cdd0_alt1(__int64) __asm__("GameRoutine_f1cdd0");
+                                _QWORD*) __asm__("GameHr_f0af90");
+__int64 GameRoutine_f1cdd0_alt1(__int64) __asm__("GameHr_f1cdd0");
 __int64 ProcManager_659d40_alt1(__int64 result) __asm__("ProcManager_659d40");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -215,13 +215,13 @@ __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 nn_os_InitializeMutex_alt1(__int64, bool,
                                    int) __asm__("nn_os_InitializeMutex");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameRoutine_ad7390");
+bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
 char* GameRoutine_60a060_alt1(char*, __int64,
                               unsigned __int64) __asm__("GameRoutine_60a060");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_ad69c0(_QWORD*);
-void GameRoutine_f06500_alt1(_QWORD*) __asm__("GameRoutine_f06500");
-void GameRoutine_f2ffc0_alt1(_QWORD*) __asm__("GameRoutine_f2ffc0");
+void GameRoutine_f06500_alt1(_QWORD*) __asm__("GameHr_f06500");
+void GameRoutine_f2ffc0_alt1(_QWORD*) __asm__("GameHr_f2ffc0");
 void PrimitiveDrawStack_f515e0(__int64);
 void __attribute__((noreturn))
 GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");

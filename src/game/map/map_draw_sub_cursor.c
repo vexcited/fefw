@@ -16,7 +16,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void MapDrawSubCursor_DeletingDestructor(_QWORD* a1);
 _QWORD* game_10027c0(_QWORD*, char*);
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameRoutine_100d7e0(__int64, float);
+__int64 game_map_100d7e0(__int64, float);
 __int64 InfoCursorBottomImpl_100de20(__int64 result);
 __int64 InfoCursorBottomImpl_100e5d0(__int64 result, int);
 __int64 MapUtil_753570(int, int);
@@ -32,7 +32,7 @@ extern __int64 GameData_21cd0f0;
 extern __int64 GameData_21cd120;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float InfoCursorBottomImpl_100e0f0(_QWORD*);
-void GameRoutine_f28ee0(__int64*, int*);
+void GameHr_f28ee0(__int64*, int*);
 void InfoCursorBottomImpl_100d310(__int64);
 void InfoCursorBottomImpl_100dff0(_QWORD*, long double);
 void __attribute__((noreturn)) GameRoutine_101ce30();
@@ -272,7 +272,7 @@ void MapDrawSubCursor_Unknown4(__int64 a1)
                          1) != 0) ||
                        ((*(__int64 (**)(__int64))(*(_QWORD*)v62 + 288LL))(v62) &
                         1) != 0)) {
-                GameRoutine_f28ee0(&v80_.v80, (int*)v16);
+                GameHr_f28ee0(&v80_.v80, (int*)v16);
               }
             }
             --v14;
@@ -462,7 +462,7 @@ LABEL_46:
     InfoCursorBottomImpl_100de20(v49);
     *(float*)(*v40 + 192) = v44;
     InfoCursorBottomImpl_100e5d0(*v40, 0);
-    GameRoutine_100d7e0(*v40, v34);
+    game_map_100d7e0(*v40, v34);
     ++v32;
   } while (v32 != 64);
   if (v11 != 0) {

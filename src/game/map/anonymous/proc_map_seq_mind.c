@@ -4,8 +4,8 @@
 
 __int64 BattleSide_Destructor(_QWORD);
 __int64 GameRoutine_658c00(_QWORD);
-__int64 GameRoutine_80e6f0(_QWORD, _QWORD);
-__int64 GameRoutine_80e800(_QWORD);
+__int64 game_80e6f0(_QWORD, _QWORD);
+__int64 GameHr_80e800(_QWORD);
 __int64 MapInfo_825790(_QWORD*);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -27,9 +27,9 @@ __int64 ProcMapSeqMind_Destructor(__int64 a1);
 __int64 ProcMapSeqMind_Unknown18();
 __int64 ProcMapSeqMind_Unknown5();
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-__int64 GameRoutine_122e9c0(_QWORD);
-__int64 GameRoutine_122f000(_QWORD);
-__int64 GameRoutine_6c6da0(__int64);
+__int64 GameHr_122e9c0(_QWORD);
+__int64 GameHr_122f000(_QWORD);
+__int64 GameHr_6c6da0(__int64);
 __int64 Image_72a260(_QWORD);
 __int64 Image_72b080(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 Image_72b4a0(_QWORD);
@@ -47,7 +47,7 @@ __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 game_UnitItemList_Sort(__int64, unsigned int, int);
 __int64 game_UnitPool_Get(_QWORD, long double);
 __int64 game_Unit_RemoveItem(__int64, unsigned int);
-bool GameRoutine_7ca050(__int64, int, int, unsigned __int8);
+bool GameHr_7ca050(__int64, int, int, unsigned __int8);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64 (*GameData_1f95a78[])();
 extern __int64 (*GameData_1fb24f8[])();
@@ -73,8 +73,8 @@ __int64 Image_72b4a0_alt1(__int64) __asm__("Image_72b4a0");
 __int64 Unit_6cd120_alt1(__int64, char, unsigned int*) __asm__("Unit_6cd120");
 __int64 Unit_6cef00_alt1(__int64, __int64) __asm__("Unit_6cef00");
 __int64 game_9903e0_alt1(__int64 result) __asm__("game_9903e0");
-void GameRoutine_122e9c0_alt1(_QWORD*) __asm__("GameRoutine_122e9c0");
-void GameRoutine_122f000_alt1(_QWORD*) __asm__("GameRoutine_122f000");
+void GameRoutine_122e9c0_alt1(_QWORD*) __asm__("GameHr_122e9c0");
+void GameRoutine_122f000_alt1(_QWORD*) __asm__("GameHr_122f000");
 void Image_72a260_alt1(__int64) __asm__("Image_72a260");
 void Image_72b080_alt1(__int64) __asm__("Image_72b080");
 void __attribute__((noreturn))
@@ -341,7 +341,7 @@ __int64 ProcMapSeqMind_7610e0(__int64 result)
                           (__int64)game_vstring_kEmpty_ptr[0],
                           (__int64)game_vstring_kEmpty_ptr[0]);
                       if (result != 0) {
-                        GameRoutine_7ca050(*v13, v11, v12, 4u);
+                        GameHr_7ca050(*v13, v11, v12, 4u);
                         result = Trick_7d5160(*(_QWORD*)(*v13 + 16), 1);
                         *(_QWORD*)(*v1 + 12672) |= 0x20000uLL;
                         if (GameData_22400f8 != 0 &&
@@ -530,7 +530,7 @@ void ProcMapSeqMind_761760()
       if ((v43 & 0x10000000) == 0) {
         *(_DWORD*)(v9 + 416) = v43 | 0x10000000;
         game_6c51e0(v9);
-        GameRoutine_6c6da0(v9);
+        GameHr_6c6da0(v9);
         game_6c6ec0(v9);
         *(_DWORD*)(v9 + 416) &= ~0x10000000u;
       }
@@ -591,7 +591,7 @@ void ProcMapSeqMind_761760()
                     if ((v46 & 0x10000000) == 0) {
                       *(_DWORD*)(v26 + 416) = v46 | 0x10000000;
                       game_6c51e0(v26);
-                      GameRoutine_6c6da0(v26);
+                      GameHr_6c6da0(v26);
                       game_6c6ec0(v26);
                       *(_DWORD*)(v26 + 416) &= ~0x10000000u;
                     }
@@ -724,9 +724,9 @@ __int64 ProcMapSeqMind_Unknown18()
   else {
     v1 = 0;
   }
-  v2 = GameRoutine_80e6f0(
+  v2 = game_80e6f0(
       *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v0), v1);
-  return GameRoutine_80e800(v2);
+  return GameHr_80e800(v2);
 }
 
 __int64 ProcMapSeqMind_Unknown5()
@@ -746,9 +746,9 @@ __int64 ProcMapSeqMind_Unknown5()
   else {
     v1 = 0;
   }
-  v2 = GameRoutine_80e6f0(
+  v2 = game_80e6f0(
       *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v0), v1);
-  return GameRoutine_80e800(v2);
+  return GameHr_80e800(v2);
 }
 
 #pragma GCC visibility pop

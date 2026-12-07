@@ -5,21 +5,21 @@
 #pragma GCC visibility push(hidden)
 extern __int64 (*GameData_1f91568[])();
 extern __int64 GameData_21ca2e8;
-__int64 GameRoutine_6c8a80(__int64 result, int, int, __int64);
+__int64 Unit_6c8a80(__int64 result, int, int, __int64);
 
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1600a80(__int64);
-__int64 GameRoutine_18c4dd0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18c63a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18c6550(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1993840(_QWORD);
-__int64 GameRoutine_1994460(_QWORD);
+__int64 MapOnMapInfo_1600a80(__int64);
+__int64 game_map_MapBattleHUD_DamagePopupFactory(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_18c63a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_18c6550(_QWORD, _QWORD, _QWORD);
+__int64 gfxa_1993840(_QWORD);
+__int64 gfxa_1994460(_QWORD);
 __int64 GameRoutine_6fb960(_QWORD, _QWORD);
-__int64 GameRoutine_965080(_QWORD);
-__int64 GameRoutine_965ec0(_QWORD);
-__int64 GameRoutine_9acba0(_QWORD);
+__int64 GameHr_965080(_QWORD);
+__int64 EffectConst_965ec0(_QWORD);
+__int64 GameHr_9acba0(_QWORD);
 __int64 GameRoutine_9acc80(_QWORD);
 __int64 MapDrawer_8084c0_alt1(_QWORD) __asm__("MapDrawer_8084c0");
 __int64 MapOnMapInfo_16012a0(__int64);
@@ -62,7 +62,7 @@ void MapDrawer_8084c0(__int64 a1);
 __int64 MapDrawer_808650(__int64 a1, __int64 a2, int a3);
 __int64 MapDrawer_808760(__int64 a1, __int64 a2, _DWORD* a3);
 __int64 MapDrawer_8089c0(__int64 a1, __int64 a2, unsigned int a3);
-__int64 GameRoutine_965220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float);
+__int64 game_map_965220(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float);
 bool MapUtil_7536a0(_QWORD);
 bool game_HasSkill(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD, _QWORD);
@@ -74,7 +74,7 @@ void game_map_MapDrawer_DrawMap_lambda1_Invoke_alt1(
     __int64 a1,
     _QWORD* a2) __asm__("game_map_MapDrawer_DrawMap_lambda1_Invoke");
 _DWORD* GameRoutine_18c63a0_alt1(__int64, int*, __int64, __int64,
-                                 char) __asm__("GameRoutine_18c63a0");
+                                 char) __asm__("game_map_18c63a0");
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
@@ -87,7 +87,7 @@ bool MapUtil_7536a0_alt1(_BOOL8 result) __asm__("MapUtil_7536a0");
 bool game_HasSkill_alt1(_QWORD*, _DWORD*) __asm__("game_HasSkill");
 char* GameHr_6fb960(__int64, __int64);
 void GameRoutine_965220_alt1(__int64, unsigned int, unsigned int, unsigned int,
-                             _QWORD*, float) __asm__("GameRoutine_965220");
+                             _QWORD*, float) __asm__("game_map_965220");
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -172,7 +172,7 @@ __int64 game_map_MapDrawer_DrawMap()
   }
   *(_QWORD*)(*(_QWORD*)(v4 + 8 * (v7 >> 9)) + 8 * (v7 & 0x1FF)) = v5;
   ++GameData_21f6090;
-  GameRoutine_1993840(**v5);
+  gfxa_1993840(**v5);
   v8 = (__int64**********)**v5;
   *((_DWORD*)v8 + 4351) = 1;
   v9 = *v8;
@@ -202,14 +202,14 @@ __int64 game_map_MapDrawer_DrawMap()
   *((_OWORD*)v20 + 1163) = GameData_1a83610;
   *((_OWORD*)v20 + 1164) = GameData_1a83090;
   *((_OWORD*)v20 + 1165) = GameData_1a83540;
-  v22 = GameRoutine_1994460(v21);
+  v22 = gfxa_1994460(v21);
   if (GameData_21d92e0 == 1) {
     v35[0] = 0xBE800000BE800000LL;
     v35[1] = 0xBE8000003FA00000LL;
     v35[2] = 0x3FA000003FA00000LL;
     v35[3] = 0x3FA00000BE800000LL;
     v35[4] = 0x3F0000003F000000LL;
-    GameRoutine_1993840(**v5);
+    gfxa_1993840(**v5);
     v23 = **v5;
     *((_DWORD*)v23 + 4327) = 1;
     v24 = *v23;
@@ -220,7 +220,7 @@ __int64 game_map_MapDrawer_DrawMap()
     v27 = *v26;
     *((_DWORD*)v26 + 4329) = 1;
     v28 = (_QWORD*)PrimitiveDrawManager_19935e0(v27, "Bmap_UnitShadow", 15, 0);
-    GameRoutine_1994460(*v28);
+    gfxa_1994460(*v28);
     v33_.v33[0] = GameData_1f9d508;
     v33_.v33[1] = v5;
     v33_.v34 = v33_.v33;
@@ -238,7 +238,7 @@ __int64 game_map_MapDrawer_DrawMap()
     (*(void (**)(void*))(*v33_.v34 + v29))(v33_.v34);
   LABEL_21:
     PrimitiveDrawManager_1994180(**v5);
-    GameRoutine_965080(&GameData_21da4a0);
+    GameHr_965080(&GameData_21da4a0);
     v33_.v33[0] = GameData_1f9d598;
     v33_.v34 = v33_.v33;
     MapDrawer_8084c0_alt1(v33_.v33);
@@ -248,7 +248,7 @@ __int64 game_map_MapDrawer_DrawMap()
     else {
       if (v33_.v34 == nullptr) {
       LABEL_26:
-        v22 = GameRoutine_965ec0(&GameData_21da4a0);
+        v22 = EffectConst_965ec0(&GameData_21da4a0);
         goto LABEL_27;
       }
       v30 = 40;
@@ -257,9 +257,9 @@ __int64 game_map_MapDrawer_DrawMap()
     goto LABEL_26;
   }
 LABEL_27:
-  GameRoutine_9acba0(v22);
+  GameHr_9acba0(v22);
   if (GameData_21ed080 != 0) {
-    GameRoutine_1600a80(GameData_21ed080);
+    MapOnMapInfo_1600a80(GameData_21ed080);
   }
   if (GameData_21d92e0 == 1) {
     v33_.v33[0] = GameData_1f9d618;
@@ -427,7 +427,7 @@ LABEL_10:
   if ((v5 & 1) == 0) {
     UnitActor_81d430((void*)(v12), a2);
     if (GameData_21ed098 != 0) {
-      GameRoutine_18c4dd0(GameData_21ed098, v12, (unsigned int)-a3, 0);
+      game_map_MapBattleHUD_DamagePopupFactory(GameData_21ed098, v12, (unsigned int)-a3, 0);
     }
     if (a1 != 0) {
       if (game_ProcGameSkipView_instance_ == 0 ||
@@ -609,7 +609,7 @@ LABEL_10:
   if ((v4 & 1) == 0) {
     UnitActor_81d430((void*)(v12), a2);
     if (GameData_21ed098 != 0) {
-      GameRoutine_18c6550(GameData_21ed098, v12, a3);
+      game_map_18c6550(GameData_21ed098, v12, a3);
     }
     if (a1 != 0) {
       if (game_ProcGameSkipView_instance_ == 0 ||
@@ -925,7 +925,7 @@ __int64 (***game_map_MapDrawer_DrawMap_lambda0_Invoke(__int64 a1, __int64* a2,
   v117_.v117 = GameData_1f91568;
   v117_.v118 = &v117_.v120;
   v116 = v4;
-  GameRoutine_6c8a80(v3, *(char*)(v3 + 584), *(char*)(v3 + 585),
+  Unit_6c8a80(v3, *(char*)(v3 + 584), *(char*)(v3 + 585),
                      (__int64)&v117_.v117);
   result = v117_.v119;
   if (v117_.v119 == &v117_.v117) {

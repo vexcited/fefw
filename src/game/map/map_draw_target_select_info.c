@@ -6,10 +6,10 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 (*game_map_MapDrawTargetSelectInfo_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* MapDrawTargetSelectInfo_Destructor(_QWORD* result, long double a2);
-__int64 GameRoutine_1049fa0(_QWORD, _QWORD);
-__int64 GameRoutine_6c9ab0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1049fa0(_QWORD, _QWORD);
+__int64 Unit_6c9ab0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_773420(_QWORD, _QWORD);
-__int64 GameRoutine_842b40(_QWORD, _QWORD);
+__int64 GameHr_842b40(_QWORD, _QWORD);
 __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 __int64 game_UnitItemList_Find_70f780(_QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
@@ -31,7 +31,7 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill_lambda0_Invoke(
 _WORD* game_UnitItemList_EachItem(_WORD* result, __int64);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_1049fa0_alt1(__int64*,
-                                 __int64) __asm__("GameRoutine_1049fa0");
+                                 __int64) __asm__("GameHr_1049fa0");
 __int64 ITarget_773420(__int64*, __int64);
 __int64 game_UnitItemList_Find_70f780_alt1(unsigned __int16*, __int64) __asm__(
     "game_UnitItemList_Find_70f780");
@@ -458,9 +458,9 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill_lambda0_Invoke(
     v4 = *(_QWORD*)(*(_QWORD*)(result + 16) + 16LL);
     v5 = **(_DWORD**)(result + 24);
     v8 = 0;
-    GameRoutine_842b40(&v8, *(_QWORD*)(*(_QWORD*)(GameData_21c99b0 + 64) +
+    GameHr_842b40(&v8, *(_QWORD*)(*(_QWORD*)(GameData_21c99b0 + 64) +
                                        8LL * (v5 & 0xFFF)));
-    result = GameRoutine_6c9ab0(v4, &v8, a2);
+    result = Unit_6c9ab0(v4, &v8, a2);
     if ((result & 1) == 0) {
       v6 = *(_QWORD*)(v3 + 8);
       if (*(_BYTE*)(v6 + 8) == 1) {

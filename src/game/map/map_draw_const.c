@@ -10,8 +10,8 @@ extern _UNKNOWN* GameData_212c2f8;
 extern __int128 GameData_21a5670;
 extern _UNKNOWN GameData_21a5680;
 float GameRoutine_1002e20(unsigned __int64 a1, unsigned __int8* a2, int a3);
-int GameRoutine_1a09fd0(__int64);
-void GameRoutine_1a09fe0(__int64);
+int __cxa_guard_acquire_plt(__int64);
+void __cxa_guard_release_plt(__int64);
 
 // The low and high bound come back in q0 and q1.
 typedef struct {
@@ -1404,7 +1404,7 @@ __attribute__((swiftcall)) void MapDrawConst_fcb470(PSEUDO_X8 x8_,
     v36 = v12;
     v37 = v11;
     v35 = v13;
-    v33 = GameRoutine_1a09fd0((__int64)&GameData_21a5680);
+    v33 = __cxa_guard_acquire_plt((__int64)&GameData_21a5680);
     v13 = v35;
     v12 = v36;
     v11 = v37;
@@ -1413,7 +1413,7 @@ __attribute__((swiftcall)) void MapDrawConst_fcb470(PSEUDO_X8 x8_,
       v34 = *((_QWORD*)GameData_212c2f8 + 1);
       *(_QWORD*)&GameData_21a5670 = *(_QWORD*)GameData_212c2f8;
       *((_QWORD*)&GameData_21a5670 + 1) = v34;
-      GameRoutine_1a09fe0((__int64)&GameData_21a5680);
+      __cxa_guard_release_plt((__int64)&GameData_21a5680);
       v13 = v35;
       v12 = v36;
       v11 = v37;

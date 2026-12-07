@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64dfe0(__int64*, __int64*);
+__int64 GameHr_64dfe0(__int64*, __int64*);
 __int64 GameRoutine_658c00(_QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -75,7 +75,7 @@ __int64 ProcUnitDamage_Destructor(__int64 a1)
         game_map_Action_targets_ = (__int64)v9;
       }
       --game_script_unit_g_damage_sequence;
-      GameRoutine_64dfe0((__int64*)v17, (__int64*)v3);
+      GameHr_64dfe0((__int64*)v17, (__int64*)v3);
       v12 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v12 = 56;

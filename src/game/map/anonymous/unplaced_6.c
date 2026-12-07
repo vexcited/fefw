@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_156c910(__int64 result, const char*, int, ...);
+__int64 game_156c910(__int64 result, const char*, int, ...);
 __int64 LayoutAccessor_1562060(__int64 result, __int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_1586840(__int64*, char);
@@ -18,7 +18,7 @@ extern __int64* GameData_212d670[3];
 extern __int64 GameData_212d690;
 extern __int64 GameData_21ca310;
 extern char* GameData_201ed98[4];
-void GameRoutine_1593b00(__int64, char);
+void GameHr_1593b00(__int64, char);
 __int64 game_map_anonymous_1271640(__int64 a1);
 
 __int64 game_map_anonymous_1271640(__int64 a1)
@@ -49,13 +49,13 @@ __int64 game_map_anonymous_1271640(__int64 a1)
     v3 = GameData_201ed98[v2];
   }
   LayoutAccessor_1562060(a1 + 848, (__int64)"T_PhaseName", (__int64)v3);
-  GameRoutine_1593b00(a1 + 848, *(_BYTE*)(a1 + 1876));
+  GameHr_1593b00(a1 + 848, *(_BYTE*)(a1 + 1876));
   v4 = *(_DWORD*)(a1 + 1872);
   v5 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 848), (__int64)"T_Num");
   if (v5 != 0) {
     v6 = __dynamic_cast(v5, GameData_212d670[0], GameData_212d690, 0);
     if (v6 != 0) {
-      GameRoutine_156c910(v6, "%d", 1, v4);
+      game_156c910(v6, "%d", 1, v4);
     }
   }
   LayoutAccessor_1560070((void*)(&v15_.v15), (__int64*)(a1 + 848), "L_Unit");

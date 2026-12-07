@@ -8,7 +8,7 @@ __int64* GameRoutine_60eb40(__int64* result, unsigned __int64);
 __int64 Cursor_730ff0(__int64, float*);
 __int64 EffectConst_961520(__int64*, __int64, __int64*, int, char, float,
                            float);
-__int64 GameRoutine_9a48c0(__int64 result, __int64**);
+__int64 GameHr_9a48c0(__int64 result, __int64**);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -380,7 +380,7 @@ void game_map_anonymous_966e80(float32x4_t* a1, __n128 a2)
   }
   EffectConst_961520((__int64*)&v56, v10, (__int64*)&a1[10], 5, 0,
                      0x1.0000000000000p+0f, 0x0.0p+0f);
-  GameRoutine_9a48c0((__int64)a1, (__int64**)&v56);
+  GameHr_9a48c0((__int64)a1, (__int64**)&v56);
   v11 = LANES128(v56).n128_i64[1];
   v12 = LANES128(v56).n128_u64[0];
   v13 = a1 + 17;
@@ -735,7 +735,7 @@ void game_map_anonymous_9683a0(float32x4_t* a1, __n128 a2)
   }
   EffectConst_961520((__int64*)&v53, v10, (__int64*)&a1[11], 5, 0,
                      0x1.0000000000000p+0f, 0x0.0p+0f);
-  GameRoutine_9a48c0((__int64)a1, (__int64**)&v53);
+  GameHr_9a48c0((__int64)a1, (__int64**)&v53);
   v11 = LANES128(v53).n128_i64[1];
   v12 = LANES128(v53).n128_u64[0];
   v13 = a1 + 19;

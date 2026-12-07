@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f09ca0(_QWORD*, __int64);
+__int64 GameHr_f09ca0(_QWORD*, __int64);
 __int64 TargetMenuItem_1621130(__int64 result, int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 bool UnitItem_6e8bc0(unsigned __int16*, __int64);
@@ -134,7 +134,7 @@ void TargetMenuItem_1620a20(__int64 a1)
     }
     v20_.v27 = 28;
     strcpy(v28_.v28, "TargetMenuItem");
-    GameRoutine_f09ca0((_QWORD*)GameData_21cd120, (__int64)v20_.v20);
+    GameHr_f09ca0((_QWORD*)GameData_21cd120, (__int64)v20_.v20);
     if ((v20_.v27 & 1) != 0 && v28_.v29 != 0) {
       v19 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

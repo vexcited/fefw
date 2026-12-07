@@ -7,8 +7,8 @@
 _QWORD* GameRoutine_f533a0_alt1(_QWORD* result, _QWORD*, unsigned __int64,
                                 __int64,
                                 signed __int64) __asm__("GameRoutine_f533a0");
-__int64 GameRoutine_1994460(_QWORD);
-__int64 GameRoutine_1a09d20(_QWORD, _QWORD);
+__int64 gfxa_1994460(_QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 GameRoutine_f533a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PrimitiveDrawManager_19935e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -85,7 +85,7 @@ _QWORD* PrimitiveDrawStack_f533a0_alt1(
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("GameRoutine_1a09d20");
+                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -636,7 +636,7 @@ __int64 PrimitiveDrawStack_f52120(__int64 a1, char a2, int a3)
   }
   v25 = *v23;
   *((_DWORD*)v23 + 4325) = v24;
-  return GameRoutine_1994460(v25);
+  return gfxa_1994460(v25);
 }
 
 __int64 PrimitiveDrawStack_f52360(__int64 result, _QWORD* a2, unsigned int a3,
@@ -725,7 +725,7 @@ __int64 PrimitiveDrawStack_f52360(__int64 result, _QWORD* a2, unsigned int a3,
       v26 = (float*)*v25;
       v27 = *(_QWORD*)v26;
       v26[4340] = v16;
-      result = GameRoutine_1994460(v27);
+      result = gfxa_1994460(v27);
     }
     goto LABEL_33;
   }

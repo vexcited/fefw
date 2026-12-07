@@ -8,8 +8,8 @@ extern __int64 (*game_map_Trick_Impl_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 Impl_Destructor_7cbf80(_QWORD* a1);
 _QWORD* game_map_Trick_Impl_UpdateLink(_QWORD*);
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memcpy_plt(__int64, __int64, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*GameData_1f9b928[])();
 extern __int64* GameData_212ce98[2];
@@ -74,8 +74,8 @@ _QWORD* game_map_trick_7cb620(__int64 a1, __int64 a2, int a3)
   }
   *(_QWORD*)(a1 + 40) = v4;
   *(_BYTE*)(a1 + 92848) = 0;
-  GameRoutine_1a0ba50(a1 + 104, 255, 0x4800u);
-  GameRoutine_1a0ba50(*(_QWORD*)(*GameData_212ce98[0] + 48) + 8LL, 0, 0x800u);
+  memset_plt(a1 + 104, 255, 0x4800u);
+  memset_plt(*(_QWORD*)(*GameData_212ce98[0] + 48) + 8LL, 0, 0x800u);
   if (a3 == 4) {
     v9 = *(int*)(a2 + 20);
     v10 = *(_QWORD*)(a2 + 8);
@@ -143,7 +143,7 @@ _QWORD* game_map_trick_7cb620(__int64 a1, __int64 a2, int a3)
                 v30 = (__int64)&v22[v27 + -8 * v23];
                 *(_QWORD*)&v22[v27] = v18;
                 v31 = (__int64)&v22[v27 + 8];
-                GameRoutine_1a0b950(v30, v21, v29);
+                memcpy_plt(v30, v21, v29);
                 *(_QWORD*)(a1 + 32) = v30;
                 *(_QWORD*)(a1 + 40) = v31;
                 *(_QWORD*)(a1 + 48) = v28;
@@ -174,7 +174,7 @@ _QWORD* game_map_trick_7cb620(__int64 a1, __int64 a2, int a3)
       } while (v13 != v12);
     }
   }
-  GameRoutine_1a0ba50(a1 + 104, 255, 0x4800u);
+  memset_plt(a1 + 104, 255, 0x4800u);
   v33 = *(_QWORD**)(a1 + 32);
   v34 = *(_QWORD**)(a1 + 40);
   v35 = v41_.v41;

@@ -21,9 +21,9 @@ extern __int64 (*game_map_anonymous_ProcUnitFollow_vtable[])();
 extern __int64 GameData_21ca300;
 extern __int64 GameData_21cd100;
 float Unit_6c7fa0(__int64, __int64);
-void GameRoutine_6c7cb0(__int64, __int64, __int64);
+void GameHr_6c7cb0(__int64, __int64, __int64);
 __int64 ProcUnitFollow_Destructor(__int64 a1, long double a2);
-__int64 GameRoutine_7435e0(_QWORD, long double);
+__int64 GameHr_7435e0(_QWORD, long double);
 __int64 Height_7c4d10(_QWORD, long double, float);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 snd_setPosition_100510(_QWORD, _QWORD);
@@ -67,7 +67,7 @@ __int64 ProcUnitFollow_Destructor(__int64 a1, long double a2)
   if (v2 != 0) {
     *(_BYTE*)(v2 + 584) = v4;
     *(_BYTE*)(v2 + 585) = v5;
-    GameRoutine_6c7cb0(v2, (unsigned int)v4, (unsigned int)v5);
+    GameHr_6c7cb0(v2, (unsigned int)v4, (unsigned int)v5);
     v6 = *(_QWORD*)(v2 + 8);
     if (v6 != 0) {
       v7 = *(char*)(v6 + 584);
@@ -244,7 +244,7 @@ void ProcUnitFollow_Unknown2(__int64 a1, long double a2)
         v6 = 0x1.e000000000000p+5 /
              (float)*(int*)(*game_g_frame_clock_ptr[0] + 476);
       }
-      v7 = GameRoutine_7435e0(a1, a2),
+      v7 = GameHr_7435e0(a1, a2),
       v70 = COERCE_AS(__typeof__(v70), PSEUDO_REGISTER(float, "s0", "=w"));
       LODWORD(v9) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+1));
       if ((v7 & 1) == 0) {

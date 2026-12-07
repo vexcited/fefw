@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_6fc510(_QWORD);
-__int64 GameRoutine_6fc7a0(_QWORD, _QWORD);
-__int64 GameRoutine_6fc960(_QWORD, _QWORD);
+__int64 GameHr_6fc510(_QWORD);
+__int64 GameHr_6fc7a0(_QWORD, _QWORD);
+__int64 GameHr_6fc960(_QWORD, _QWORD);
 __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_EachItem(_QWORD, _QWORD);
@@ -63,74 +63,74 @@ __attribute__((swiftcall)) void MapUtil_752e60(PSEUDO_X8, __int64 result,
 __int64* game_8224a0(unsigned __int8);
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 BattleUtil_7a9bf0(__int64, char, char);
-__int64 GameRoutine_1120520();
-__int64 GameRoutine_11206a0();
-__int64 GameRoutine_790080(_QWORD);
-__int64 GameRoutine_7ae5a0();
-__int64 GameRoutine_7ae9a0();
-__int64 GameRoutine_7ae9c0();
-__int64 GameRoutine_7aeaa0();
-__int64 GameRoutine_7aeb00();
-__int64 GameRoutine_7af0c0();
-__int64 GameRoutine_7af120();
-__int64 GameRoutine_7afa60();
-__int64 GameRoutine_7afbe0();
-__int64 GameRoutine_7afc60();
-__int64 GameRoutine_7afca0();
-__int64 GameRoutine_7afdb0();
-__int64 GameRoutine_7afdf0();
+__int64 GameHr_1120520();
+__int64 GameHr_11206a0();
+__int64 GameHr_790080(_QWORD);
+__int64 GameHr_7ae5a0();
+__int64 GameHr_7ae9a0();
+__int64 GameHr_7ae9c0();
+__int64 GameHr_7aeaa0();
+__int64 GameHr_7aeb00();
+__int64 GameHr_7af0c0();
+__int64 game_map_7af120();
+__int64 GameHr_7afa60();
+__int64 GameHr_7afbe0();
+__int64 GameHr_7afc60();
+__int64 GameHr_7afca0();
+__int64 GameHr_7afdb0();
+__int64 GameHr_7afdf0();
 __int64 GameRoutine_7b00b0();
-__int64 GameRoutine_7b00c0();
+__int64 GameHr_7b00c0();
 __int64 GameRoutine_7b0210();
-__int64 GameRoutine_7b0670();
-__int64 GameRoutine_7b0700();
-__int64 GameRoutine_7b11a0();
-__int64 GameRoutine_7b11b0();
-__int64 GameRoutine_7b1220();
-__int64 GameRoutine_7b13d0();
-__int64 GameRoutine_7b18a0();
-__int64 GameRoutine_7b1f30();
-__int64 GameRoutine_7b20c0();
-__int64 GameRoutine_7b2860();
-__int64 GameRoutine_7b2870();
-__int64 GameRoutine_7b2960();
-__int64 GameRoutine_7b2c20();
-__int64 GameRoutine_7b2c80();
-__int64 GameRoutine_7b2dc0();
-__int64 GameRoutine_7b2e60();
-__int64 GameRoutine_7b2ed0();
-__int64 GameRoutine_7b3050();
-__int64 GameRoutine_7b3870();
-__int64 GameRoutine_7b3ac0();
-__int64 GameRoutine_7b3bb0();
-__int64 GameRoutine_7b3ef0();
-__int64 GameRoutine_7b3f20();
-__int64 GameRoutine_7b4200();
-__int64 GameRoutine_7b4390();
-__int64 GameRoutine_7b43b0();
-__int64 GameRoutine_7b44d0();
+__int64 GameHr_7b0670();
+__int64 game_map_7b0700();
+__int64 GameHr_7b11a0();
+__int64 GameHr_7b11b0();
+__int64 game_map_7b1220();
+__int64 GameHr_7b13d0();
+__int64 GameHr_7b18a0();
+__int64 GameHr_7b1f30();
+__int64 GameHr_7b20c0();
+__int64 GameHr_7b2860();
+__int64 GameHr_7b2870();
+__int64 GameHr_7b2960();
+__int64 GameHr_7b2c20();
+__int64 GameHr_7b2c80();
+__int64 GameHr_7b2dc0();
+__int64 GameHr_7b2e60();
+__int64 GameHr_7b2ed0();
+__int64 GameHr_7b3050();
+__int64 GameHr_7b3870();
+__int64 GameHr_7b3ac0();
+__int64 GameHr_7b3bb0();
+__int64 GameHr_7b3ef0();
+__int64 GameHr_7b3f20();
+__int64 GameHr_7b4200();
+__int64 GameHr_7b4390();
+__int64 GameHr_7b43b0();
+__int64 GameHr_7b44d0();
 __int64 GameRoutine_7b4550();
-__int64 GameRoutine_7b47b0();
-__int64 GameRoutine_7b4a20();
-__int64 GameRoutine_7b4a30();
-__int64 GameRoutine_7b4a90();
-__int64 GameRoutine_7b5630();
-__int64 GameRoutine_7b5870();
+__int64 GameHr_7b47b0();
+__int64 GameHr_7b4a20();
+__int64 GameHr_7b4a30();
+__int64 GameHr_7b4a90();
+__int64 GameHr_7b5630();
+__int64 GameHr_7b5870();
 __int64 GameRoutine_7b5890();
-__int64 GameRoutine_7b58a0();
-__int64 GameRoutine_7b5a10();
+__int64 GameHr_7b58a0();
+__int64 GameHr_7b5a10();
 __int64 GameRoutine_7b5ac0();
-__int64 GameRoutine_7b5ad0();
-__int64 GameRoutine_7b5b00();
-__int64 GameRoutine_7b5bd0();
-__int64 GameRoutine_7b5c80();
-__int64 GameRoutine_7b5d70();
-__int64 GameRoutine_7b5e20();
-__int64 GameRoutine_7b5e30();
+__int64 GameHr_7b5ad0();
+__int64 GameHr_7b5b00();
+__int64 GameHr_7b5bd0();
+__int64 GameHr_7b5c80();
+__int64 GameHr_7b5d70();
+__int64 GameHr_7b5e20();
+__int64 GameHr_7b5e30();
 __int64 GameRoutine_7b60e0();
-__int64 GameRoutine_7b62c0();
-__int64 GameRoutine_7b6310();
-__int64 GameRoutine_8517e0(__int64 result, int*, __int64, char);
+__int64 GameHr_7b62c0();
+__int64 GameHr_7b6310();
+__int64 GameHr_8517e0(__int64 result, int*, __int64, char);
 __int64 MapInfo_825040(_QWORD, _QWORD);
 __int64 Mind_743fc0(__int64, char*);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
@@ -1420,11 +1420,11 @@ extern int GameData_21d8710;
 extern int GameData_21d8720;
 extern int GameData_21d8750;
 extern int GameData_21d8760;
-float GameRoutine_1120420(__int64, char, float);
-float GameRoutine_618640(int, float result, float, float, float);
+float game_1120420(__int64, char, float);
+float task_618640(int, float result, float, float, float);
 float Height_7c4d10(__int64, float, float);
 float Unit_6c7fa0(__int64, _OWORD*);
-void GameRoutine_821a20();
+void GameHr_821a20();
 void __attribute__((noreturn)) GameRoutine_60a210(void);
 void __attribute__((noreturn)) GameRoutine_688200(void);
 int* game_map_BattleUtil_GetFactorSkill(__int64 a1);
@@ -2146,7 +2146,7 @@ LABEL_75:
     }
   }
   if (result != v136) {
-    return (int*)GameRoutine_8517e0((__int64)result, v136,
+    return (int*)GameHr_8517e0((__int64)result, v136,
                                     (2 * __clz(v138 >> 2)) ^ 0x7E, 1);
   }
   return result;
@@ -2687,7 +2687,7 @@ void BattleUtil_7a96a0(float a1)
       v11 = v11 + -0x1.6666680000000p-1f;
       v13 = v2;
     LABEL_26:
-      v6 = GameRoutine_618640(11, v13, v12, v11, 0x1.3333340000000p-2f);
+      v6 = task_618640(11, v13, v12, v11, 0x1.3333340000000p-2f);
       goto LABEL_9;
     }
     v6 = v2;
@@ -2846,7 +2846,7 @@ __int64 BattleUtil_7a98a0(__int64 a1, char* a2, __int64 a3, int a4)
       *(_QWORD*)(v4 + 8) = 0;
       game_ProcInst_Register(v4);
       *(_QWORD*)v4 = game_map_ProcEventBattle_vtable;
-      GameRoutine_821a20();
+      GameHr_821a20();
       if ((unsigned int)(a4 - 1) <= 1) {
         v22 = game_8224a0(0);
         game_VariableManager_SetFlag((__int64)v22, a4);
@@ -3021,7 +3021,7 @@ __attribute__((swiftcall)) void BattleUtil_7aa190(PSEUDO_X8 x8_, __int64 a1,
   if (*v7 != 0) {
     Height_7c4d10(*(_QWORD*)(*v7 + 61456), v39, v41);
   }
-  v16 = GameRoutine_1120520();
+  v16 = GameHr_1120520();
   if (v16 == 0) {
     v27 = (float)((float)((float)(unsigned int)(a2 + 256) *
                           0x1.4000000000000p+2f) +
@@ -3065,7 +3065,7 @@ __attribute__((swiftcall)) void BattleUtil_7aa190(PSEUDO_X8 x8_, __int64 a1,
                      COERCE_AS(float32x2_t, LANES128(v20).n128_u64[0]))))
           .n64_u32[0];
   v21 = BattleUtil_7a9bf0(a1, a2, a3);
-  v25 = vmulq_n_f32(vsubq_f32(v36, v38), GameRoutine_1120420(v17, v21, v42));
+  v25 = vmulq_n_f32(vsubq_f32(v36, v38), game_1120420(v17, v21, v42));
   LANES128(v25).n128_u32[3] = 0;
   v26 = vaddq_f32(v38, v25);
 LABEL_17:
@@ -3124,7 +3124,7 @@ float BattleUtil_7aa490(__int64 a1, char a2, char a3)
     if (GameData_21ca2e8 != 0) {
       Height_7c4d10(*(_QWORD*)(GameData_21ca2e8 + 61456), v10, v11);
     }
-    v12 = GameRoutine_11206a0();
+    v12 = GameHr_11206a0();
     if (v12 != 0) {
       v13 = v12;
       LANES128(v14).n128_u32[1] = 0;
@@ -3145,7 +3145,7 @@ float BattleUtil_7aa490(__int64 a1, char a2, char a3)
                          COERCE_AS(float32x2_t, LANES128(v15).n128_u64[0]))))
               .n64_u32[0];
       v16 = BattleUtil_7a9bf0(a1, a2, a3);
-      return 0x1.0000000000000p+0f - GameRoutine_1120420(v13, v16, v23);
+      return 0x1.0000000000000p+0f - game_1120420(v13, v16, v23);
     }
   }
   return v3;
@@ -3566,7 +3566,7 @@ __int64 game_map_BattleUtil_EachFactorSkill_lambda1_Invoke(__int64 result,
     v6 = GameData_212c880[0];
     v7 =
         *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (*a2 & 0xFFF));
-    result = GameRoutine_6fc510(v7);
+    result = GameHr_6fc510(v7);
     if ((result & 1) == 0) {
       if (*(_BYTE*)(v7 + 273) == 0 ||
           ((v8 = *(_QWORD*)(*(_QWORD*)(*v6 + 64) + 8 * (*a2 & 0xFFFLL)),
@@ -3575,9 +3575,9 @@ __int64 game_map_BattleUtil_EachFactorSkill_lambda1_Invoke(__int64 result,
                ? (v11 = 0)
                : (v11 = (*a2 >> 19) & 0x1F),
            (int)(v11 - ((*a2 >> 12) & 0x7F) + v10) >= 1)) {
-        result = GameRoutine_6fc7a0(v7, v3);
+        result = GameHr_6fc7a0(v7, v3);
         if ((result & 1) != 0) {
-          result = GameRoutine_6fc960(v7, v2);
+          result = GameHr_6fc960(v7, v2);
           if ((result & 1) != 0) {
             v14 = *(_QWORD*)(v5 + 64);
             if (v14 == 0) {
@@ -3727,7 +3727,7 @@ __int64 game_map_BattleUtil_GetRevengeSkill_lambda0_Invoke(__int64 result,
     v5 = GameData_212c880[0];
     v6 =
         *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (*a2 & 0xFFF));
-    result = GameRoutine_6fc510(v6);
+    result = GameHr_6fc510(v6);
     if ((result & 1) == 0) {
       if (*(_BYTE*)(v6 + 273) == 0 ||
           ((v7 = *(_QWORD*)(*(_QWORD*)(*v5 + 64) + 8 * (*a2 & 0xFFFLL)),
@@ -3736,7 +3736,7 @@ __int64 game_map_BattleUtil_GetRevengeSkill_lambda0_Invoke(__int64 result,
                ? (v10 = 0)
                : (v10 = (*a2 >> 19) & 0x1F),
            (int)(v10 - ((*a2 >> 12) & 0x7F) + v9) >= 1)) {
-        result = GameRoutine_6fc7a0(v6, v2 + 1744);
+        result = GameHr_6fc7a0(v6, v2 + 1744);
         if ((result & 1) != 0) {
           **(_QWORD**)(v4 + 16) =
               *(_QWORD*)(*(_QWORD*)(*v5 + 64) + 8LL * (*a2 & 0xFFF));
@@ -3805,43 +3805,43 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
       (unsigned int)__cxa_guard_acquire(&GameData_21d8770) != 0) {
     GameData_21d7830 = 13;
     GameData_21d6238 = 0;
-    GameData_21d6240 = (__int64)GameRoutine_7ae5a0;
+    GameData_21d6240 = (__int64)GameHr_7ae5a0;
     GameData_21d6d68 = 0;
     GameData_21d6d60 = 0;
     GameData_21d6d78 = 0;
     GameData_21d75f0 = 13;
     GameData_21d6378 = 0;
-    GameData_21d6380 = (__int64)GameRoutine_7aeb00;
+    GameData_21d6380 = (__int64)GameHr_7aeb00;
     GameData_21d65b0 = 12;
     GameData_21d7870 = 13;
     GameData_21d6278 = 0;
-    GameData_21d6280 = (__int64)GameRoutine_7ae9a0;
+    GameData_21d6280 = (__int64)GameHr_7ae9a0;
     GameData_21d63b8 = 0;
-    GameData_21d63c0 = (__int64)GameRoutine_7af0c0;
+    GameData_21d63c0 = (__int64)GameHr_7af0c0;
     GameData_21d6610 = 1;
-    GameData_21d7880 = (__int64)GameRoutine_7b3870;
+    GameData_21d7880 = (__int64)GameHr_7b3870;
     GameData_21d62b8 = 0;
-    GameData_21d62c0 = (__int64)GameRoutine_7ae9c0;
+    GameData_21d62c0 = (__int64)GameHr_7ae9c0;
     GameData_21d63f8 = 0;
-    GameData_21d6400 = (__int64)GameRoutine_7af120;
+    GameData_21d6400 = (__int64)game_map_7af120;
     GameData_21d6b50 = 5;
     GameData_21d78b0 = 13;
     GameData_21d62f8 = 0;
-    GameData_21d6300 = (__int64)GameRoutine_7aeaa0;
-    GameData_21d6480 = (__int64)GameRoutine_7afbe0;
+    GameData_21d6300 = (__int64)GameHr_7aeaa0;
+    GameData_21d6480 = (__int64)GameHr_7afbe0;
     GameData_21d6950 = 4;
-    GameData_21d78c0 = (__int64)GameRoutine_7b3ac0;
+    GameData_21d78c0 = (__int64)GameHr_7b3ac0;
     GameData_21d64f0 = 3;
     GameData_21d6810 = 3;
     GameData_21d69c0 = (__int64)GameRoutine_7b00b0;
     GameData_21d78f0 = 13;
-    GameData_21d6a00 = (__int64)GameRoutine_7b00c0;
-    GameData_21d6440 = (__int64)GameRoutine_7afa60;
+    GameData_21d6a00 = (__int64)GameHr_7b00c0;
+    GameData_21d6440 = (__int64)GameHr_7afa60;
     GameData_21d6a40 = (__int64)GameRoutine_7b0210;
-    GameData_21d7900 = (__int64)GameRoutine_7b3bb0;
-    GameData_21d7840 = (__int64)GameRoutine_7afa60;
+    GameData_21d7900 = (__int64)GameHr_7b3bb0;
+    GameData_21d7840 = (__int64)GameHr_7afa60;
     GameData_21d6a80 = (__int64)ProcMapSeqBattle_7b0220;
-    GameData_21d6ac0 = (__int64)GameRoutine_7b0670;
+    GameData_21d6ac0 = (__int64)GameHr_7b0670;
     GameData_21d6c80 = (__int64)ProcMapSeqBattle_7b0220;
     GameData_21d77f0 = 13;
     GameData_21d6230 = 13;
@@ -3879,27 +3879,27 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d6790 = 5;
     GameData_21d7e30 = 13;
     GameData_21d6bc0 = (__int64)ProcMapSeqBattle_7b06d0;
-    GameData_21d6c00 = (__int64)GameRoutine_7b0700;
+    GameData_21d6c00 = (__int64)game_map_7b0700;
     GameData_21d6690 = 4;
     GameData_21d7df0 = 13;
-    GameData_21d6c40 = (__int64)GameRoutine_7b11a0;
+    GameData_21d6c40 = (__int64)GameHr_7b11a0;
     GameData_21d6590 = 3;
-    GameData_21d6b80 = (__int64)GameRoutine_7afdf0;
-    GameData_21d6cc0 = (__int64)GameRoutine_7b11b0;
+    GameData_21d6b80 = (__int64)GameHr_7afdf0;
+    GameData_21d6cc0 = (__int64)GameHr_7b11b0;
     GameData_21d7e00 = (__int64)game_map_anonymous_7b4560;
-    GameData_21d6840 = (__int64)GameRoutine_7afc60;
+    GameData_21d6840 = (__int64)GameHr_7afc60;
     GameData_21d6d50 = 6;
-    GameData_21d6880 = (__int64)GameRoutine_7afca0;
+    GameData_21d6880 = (__int64)GameHr_7afca0;
     GameData_21d7d70 = 13;
-    GameData_21d6d80 = (__int64)GameRoutine_7b1220;
-    GameData_21d68c0 = (__int64)GameRoutine_7afdb0;
+    GameData_21d6d80 = (__int64)game_map_7b1220;
+    GameData_21d68c0 = (__int64)GameHr_7afdb0;
     GameData_21d6e10 = 10;
     GameData_21d62f0 = 13;
     GameData_21d6350 = 13;
     GameData_21d6370 = 13;
     GameData_21d7db0 = 13;
-    GameData_21d6980 = (__int64)GameRoutine_7afdf0;
-    GameData_21d6e80 = (__int64)GameRoutine_7b13d0;
+    GameData_21d6980 = (__int64)GameHr_7afdf0;
+    GameData_21d6e80 = (__int64)GameHr_7b13d0;
     GameData_21d6ec0 = (__int64)ProcMapSeqBattle_7b1520;
     GameData_21d7dc0 = (__int64)GameRoutine_7b4550;
     GameData_21d6f40 = (__int64)ProcMapSeqBattle_7b16f0;
@@ -3910,19 +3910,19 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d6b30 = 2;
     GameData_21d6d30 = 2;
     GameData_21d6da0 = 0;
-    GameData_21d7d80 = (__int64)GameRoutine_7b44d0;
+    GameData_21d7d80 = (__int64)GameHr_7b44d0;
     GameData_21d7690 = 15;
-    GameData_21d7940 = (__int64)GameRoutine_7b3ef0;
+    GameData_21d7940 = (__int64)GameHr_7b3ef0;
     GameData_21d7970 = 2;
     GameData_21d79b0 = 13;
-    GameData_21d7a40 = (__int64)GameRoutine_7b4200;
-    GameData_21d79c0 = (__int64)GameRoutine_7b3f20;
+    GameData_21d7a40 = (__int64)GameHr_7b4200;
+    GameData_21d79c0 = (__int64)GameHr_7b3f20;
     GameData_21d79f0 = 13;
     GameData_21d7f30 = 13;
     GameData_21d7f40 = (__int64)game_map_anonymous_7b4800;
     GameData_21d7d30 = 13;
     GameData_21d7ef0 = 14;
-    GameData_21d7f00 = (__int64)GameRoutine_7b47b0;
+    GameData_21d7f00 = (__int64)GameHr_7b47b0;
     GameData_21d7eb0 = 2;
     GameData_21d6430 = 13;
     GameData_21d6470 = 13;
@@ -3959,7 +3959,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d6cb0 = 13;
     GameData_21d6d70 = 13;
     GameData_21d6dc8 = 0;
-    GameData_21d7c80 = (__int64)GameRoutine_7b43b0;
+    GameData_21d7c80 = (__int64)GameHr_7b43b0;
     GameData_21d6290 = 0;
     GameData_21d6298 = 0;
     GameData_21d62a0 = 0;
@@ -4036,7 +4036,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d6560 = 0;
     GameData_21d6568 = 0;
     GameData_21d6588 = 0;
-    GameData_21d7bc0 = (__int64)GameRoutine_7b4390;
+    GameData_21d7bc0 = (__int64)GameHr_7b4390;
     GameData_21d6580 = 0;
     GameData_21d6578 = 0;
     GameData_21d6598 = 0;
@@ -4302,7 +4302,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7e20 = 0;
     GameData_21d7e28 = 0;
     GameData_21d7e38 = 0;
-    GameData_21d7e40 = (__int64)GameRoutine_7b2dc0;
+    GameData_21d7e40 = (__int64)GameHr_7b2dc0;
     GameData_21d7e48 = 0;
     GameData_21d7dc8 = 0;
     GameData_21d7dd0 = 0;
@@ -4316,7 +4316,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7da0 = 0;
     GameData_21d7da8 = 0;
     GameData_21d7db8 = 0;
-    GameData_21d7d40 = (__int64)GameRoutine_7b2960;
+    GameData_21d7d40 = (__int64)GameHr_7b2960;
     GameData_21d7d48 = 0;
     GameData_21d7d50 = 0;
     GameData_21d7d58 = 0;
@@ -4324,7 +4324,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7d68 = 0;
     GameData_21d7d78 = 0;
     GameData_21d7cf8 = 0;
-    GameData_21d7d00 = (__int64)GameRoutine_7b20c0;
+    GameData_21d7d00 = (__int64)GameHr_7b20c0;
     GameData_21d7d08 = 0;
     GameData_21d7d10 = 0;
     GameData_21d7d18 = 0;
@@ -4373,9 +4373,9 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7b60 = 0;
     GameData_21d7b68 = 0;
     GameData_21d7b78 = 0;
-    GameData_21d7b80 = (__int64)GameRoutine_7b2e60;
+    GameData_21d7b80 = (__int64)GameHr_7b2e60;
     GameData_21d7af8 = 0;
-    GameData_21d7b00 = (__int64)GameRoutine_7b2c20;
+    GameData_21d7b00 = (__int64)GameHr_7b2c20;
     GameData_21d7b08 = 0;
     GameData_21d7b10 = 0;
     GameData_21d7b18 = 0;
@@ -4383,7 +4383,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7b28 = 0;
     GameData_21d7b30 = 13;
     GameData_21d7b38 = 0;
-    GameData_21d7b40 = (__int64)GameRoutine_7b2c80;
+    GameData_21d7b40 = (__int64)GameHr_7b2c80;
     GameData_21d7a90 = 8;
     GameData_21d7a98 = 0;
     GameData_21d7aa0 = 0;
@@ -4480,7 +4480,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7800 = (__int64)game_map_anonymous_7b3130;
     GameData_21d7780 = (__int64)GameData_212c710[0];
     GameData_21d77b0 = 13;
-    GameData_21d77c0 = (__int64)GameRoutine_7b3050;
+    GameData_21d77c0 = (__int64)GameHr_7b3050;
     GameData_21d7740 = (__int64)game_map_anonymous_7b2f00;
     GameData_21d7770 = 8;
     GameData_21d77c8 = 0;
@@ -4516,7 +4516,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7700 = (__int64)GameData_212d278;
     GameData_21d7730 = 14;
     GameData_21d76b0 = 13;
-    GameData_21d76c0 = (__int64)GameRoutine_7b2ed0;
+    GameData_21d76c0 = (__int64)GameHr_7b2ed0;
     GameData_21d7710 = 0;
     GameData_21d7718 = 0;
     GameData_21d7720 = 0;
@@ -4543,18 +4543,18 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7678 = 0;
     GameData_21d7680 = 0;
     GameData_21d7688 = 0;
-    GameData_21d7600 = (__int64)GameRoutine_7b2e60;
+    GameData_21d7600 = (__int64)GameHr_7b2e60;
     GameData_21d7630 = 12;
     GameData_21d7100 = (__int64)game_map_anonymous_ProcMapSeqBattle_RushEnd;
     GameData_21d7080 = (__int64)game_map_anonymous_ProcMapSeqBattle_RushCommit;
-    GameData_21d7040 = (__int64)GameRoutine_7b18a0;
+    GameData_21d7040 = (__int64)GameHr_7b18a0;
     GameData_21d6fd0 = 11;
     GameData_21d7f70 = 13;
-    GameData_21d7f80 = (__int64)GameRoutine_7b4a20;
+    GameData_21d7f80 = (__int64)GameHr_7b4a20;
     GameData_21d7fb0 = 13;
-    GameData_21d7fc0 = (__int64)GameRoutine_7b4a30;
+    GameData_21d7fc0 = (__int64)GameHr_7b4a30;
     GameData_21d7ff0 = 14;
-    GameData_21d8000 = (__int64)GameRoutine_7b4a90;
+    GameData_21d8000 = (__int64)GameHr_7b4a90;
     GameData_21d8030 = 13;
     GameData_21d8040 = (__int64)game_map_anonymous_7b4b00;
     GameData_21d8070 = 26;
@@ -4562,7 +4562,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d80f0 = 13;
     GameData_21d8100 = (__int64)game_map_anonymous_7b5500;
     GameData_21d8130 = 13;
-    GameData_21d8140 = (__int64)GameRoutine_7b5630;
+    GameData_21d8140 = (__int64)GameHr_7b5630;
     GameData_21d8170 = 13;
     GameData_21d8180 = (__int64)game_map_anonymous_7b5740;
     GameData_21d81b0 = 26;
@@ -4581,14 +4581,14 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7598 = 0;
     GameData_21d7198 = 0;
     GameData_21d71a0 = 0;
-    GameData_21d7540 = (__int64)GameRoutine_7b2c20;
+    GameData_21d7540 = (__int64)GameHr_7b2c20;
     GameData_21d7570 = 13;
     GameData_21d75b0 = 13;
     GameData_21d74f0 = 13;
     GameData_21d75a0 = 0;
     GameData_21d75a8 = 0;
     GameData_21d75b8 = 0;
-    GameData_21d75c0 = (__int64)GameRoutine_7b2dc0;
+    GameData_21d75c0 = (__int64)GameHr_7b2dc0;
     GameData_21d75c8 = 0;
     GameData_21d75d0 = 0;
     GameData_21d75d8 = 0;
@@ -4600,15 +4600,15 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7560 = 0;
     GameData_21d7568 = 0;
     GameData_21d7578 = 0;
-    GameData_21d7580 = (__int64)GameRoutine_7b2c80;
+    GameData_21d7580 = (__int64)GameHr_7b2c80;
     GameData_21d74e8 = 0;
-    GameData_21d7400 = (__int64)GameRoutine_7b20c0;
+    GameData_21d7400 = (__int64)GameHr_7b20c0;
     GameData_21d74b0 = 25;
     GameData_21d7470 = 13;
-    GameData_21d7480 = (__int64)GameRoutine_7b2870;
+    GameData_21d7480 = (__int64)GameHr_7b2870;
     GameData_21d7430 = 13;
-    GameData_21d7500 = (__int64)GameRoutine_7b2960;
-    GameData_21d7440 = (__int64)GameRoutine_7b2860;
+    GameData_21d7500 = (__int64)GameHr_7b2960;
+    GameData_21d7440 = (__int64)GameHr_7b2860;
     GameData_21d7530 = 13;
     GameData_21d73b0 = 13;
     GameData_21d74f8 = 0;
@@ -4673,32 +4673,32 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7350 = 7;
     GameData_21d7280 = (__int64)game_map_anonymous_7b1e60;
     GameData_21d72b0 = 13;
-    GameData_21d72c0 = (__int64)GameRoutine_7b1f30;
+    GameData_21d72c0 = (__int64)GameHr_7b1f30;
     GameData_21d7230 = 2;
     GameData_21d8230 = 13;
-    GameData_21d8240 = (__int64)GameRoutine_7b5870;
+    GameData_21d8240 = (__int64)GameHr_7b5870;
     GameData_21d8270 = 13;
     GameData_21d8280 = (__int64)GameRoutine_7b5890;
     GameData_21d82b0 = 13;
-    GameData_21d82c0 = (__int64)GameRoutine_7b58a0;
+    GameData_21d82c0 = (__int64)GameHr_7b58a0;
     GameData_21d82f0 = 14;
-    GameData_21d8300 = (__int64)GameRoutine_7b5a10;
+    GameData_21d8300 = (__int64)GameHr_7b5a10;
     GameData_21d8330 = 13;
     GameData_21d8340 = (__int64)GameRoutine_7b5ac0;
     GameData_21d8370 = 13;
-    GameData_21d8380 = (__int64)GameRoutine_7b5ad0;
+    GameData_21d8380 = (__int64)GameHr_7b5ad0;
     GameData_21d83b0 = 13;
-    GameData_21d83c0 = (__int64)GameRoutine_7b5b00;
+    GameData_21d83c0 = (__int64)GameHr_7b5b00;
     GameData_21d83f0 = 13;
-    GameData_21d8400 = (__int64)GameRoutine_7b5bd0;
+    GameData_21d8400 = (__int64)GameHr_7b5bd0;
     GameData_21d8430 = 13;
     GameData_21d8440 = (__int64)ProcMapSeqBattle_7b5c20;
     GameData_21d8470 = 13;
-    GameData_21d8480 = (__int64)GameRoutine_7b5c80;
+    GameData_21d8480 = (__int64)GameHr_7b5c80;
     GameData_21d84b0 = 13;
-    GameData_21d84c0 = (__int64)GameRoutine_7b5d70;
+    GameData_21d84c0 = (__int64)GameHr_7b5d70;
     GameData_21d84f0 = 13;
-    GameData_21d8500 = (__int64)GameRoutine_7b5e20;
+    GameData_21d8500 = (__int64)GameHr_7b5e20;
     GameData_21d8530 = 14;
     GameData_21d7278 = 0;
     GameData_21d72c8 = 0;
@@ -4712,18 +4712,18 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7290 = 0;
     GameData_21d7298 = 0;
     GameData_21d7250 = 14;
-    GameData_21d8540 = (__int64)GameRoutine_7b5e30;
+    GameData_21d8540 = (__int64)GameHr_7b5e30;
     GameData_21d8570 = 13;
     GameData_21d8580 = (__int64)GameRoutine_7b60e0;
     GameData_21d85b0 = 13;
     GameData_21d85c0 = (__int64)game_map_anonymous_ProcMapSeqBattle_TryNotice;
     GameData_21d85f0 = 13;
-    GameData_21d8600 = (__int64)GameRoutine_7b62c0;
+    GameData_21d8600 = (__int64)GameHr_7b62c0;
     GameData_21d8630 = 26;
     GameData_21d8670 = 2;
     GameData_21d86b0 = 25;
     GameData_21d86f0 = 13;
-    GameData_21d8700 = (__int64)GameRoutine_7b6310;
+    GameData_21d8700 = (__int64)GameHr_7b6310;
     GameData_21d72a0 = 0;
     GameData_21d72a8 = 0;
     GameData_21d72b8 = 0;
@@ -5027,8 +5027,8 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
   *(_QWORD*)v5 = game_map_anonymous_ProcMapSeqBattle_vtable;
   *(_QWORD*)(v5 + 152) = ProcMapSeqBattle_Destructor_7ba8e0_ptr;
   *(_QWORD*)(v5 + 160) = GameData_1f99bf8;
-  GameRoutine_790080(v5 + 176);
-  GameRoutine_790080(v5 + 11488);
+  GameHr_790080(v5 + 176);
+  GameHr_790080(v5 + 11488);
   *(_QWORD*)(v5 + 22872) = 0;
   *(_QWORD*)(v5 + 22864) = 0;
   *(_QWORD*)(v5 + 22856) = 0;

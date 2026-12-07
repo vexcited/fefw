@@ -20,14 +20,14 @@ __int64 MapCharacter_9daac0(__int64 result, unsigned int a2);
 __int64 game_map_MapCharacter_Create_lambda0_Invoke(__int64 a1, float* a2);
 __int64 game_map_MapCharacter_SetForce_lambda0_Invoke(__int64 result,
                                                       __int64 a2);
-__attribute__((swiftcall)) void GameRoutine_622ac0(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, _QWORD);
 __int64 CharacterAppearance_10735d0(__int64);
 __int64 CharacterBuilder_1083840(__int64 result);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 GameRoutine_10784f0(__int64, int, __int64);
-__int64 GameRoutine_10aa280(__int64, __int64, __int64, float);
-__int64 GameRoutine_a7c6a0(__int64 result, __int64);
-__int64 GameRoutine_a867a0(__int64 result);
+__int64 GameHr_10784f0(__int64, int, __int64);
+__int64 llvm_libcxx_21_libcxx_include___functional_10aa280(__int64, __int64, __int64, float);
+__int64 GameHr_a7c6a0(__int64 result, __int64);
+__int64 GameHr_a867a0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 game_character_CharacterAppearance_Setup(unsigned __int64, char**);
@@ -142,7 +142,7 @@ __int64 MapCharacter_9da6e0(__int64 a1, char** a2, int a3)
         GameData_22400f8 == 0 || *(unsigned __int8*)(GameData_22400f8 + 8) != 2;
   }
   if (*(_QWORD*)(a1 + 8) != 0) {
-    GameRoutine_a867a0(a1 + 8);
+    GameHr_a867a0(a1 + 8);
     *(_QWORD*)(a1 + 16) = 0;
     *(_QWORD*)(a1 + 24) = 0;
     *(_BYTE*)(a1 + 32) = 9;
@@ -163,7 +163,7 @@ __int64 MapCharacter_9da6e0(__int64 a1, char** a2, int a3)
   v22_.v22[1] = a1;
   v22_.v23 = v22_.v22;
   *(_QWORD*)(a1 + 8) =
-      GameRoutine_10784f0((__int64)&v24_.v24, a3, (__int64)v22_.v22);
+      GameHr_10784f0((__int64)&v24_.v24, a3, (__int64)v22_.v22);
   if (v22_.v23 == v22_.v22) {
     v19 = 32;
     goto LABEL_23;
@@ -263,7 +263,7 @@ __int64 MapCharacter_9da8e0(__int64 result, float a2)
       LANES128(v2[21]).n128_f32[3] = v13;
       LANES128(v2[21]).n128_u32[2] = LANES128(v12).n128_u32[2];
       LANES128(v2[18]).n128_u32[2] |= 1u;
-      GameRoutine_622ac0((void*)(v21), &v20);
+      math_622ac0((void*)(v21), &v20);
       v18 = v21[1];
       LANES128(v2[20]).n128_u64[0] = v21[0];
       v19 = v2[20];
@@ -495,7 +495,7 @@ void game_map_MapCharacter_Create_lambda0_Invoke_9dad40(__int64 a1, __int64* a2,
         *(_DWORD*)(v16 + 128) = v17 | 0x20;
         *((_QWORD*)&v19 + 1) = LODWORD(v48);
         *(_OWORD*)(v16 + 112) = v19;
-        GameRoutine_a7c6a0(v18, v16);
+        GameHr_a7c6a0(v18, v16);
       } while (v14 != v15);
     }
     CharacterBuilder_1083840(v4);
@@ -656,7 +656,7 @@ LABEL_30:
     v51_.v51[2] = v40;
     v51_.v51[3] = v41;
     v51_.v52 = v51_.v51;
-    GameRoutine_10aa280(0, (__int64)v51_.v51, (__int64)v49_.v49,
+    llvm_libcxx_21_libcxx_include___functional_10aa280(0, (__int64)v51_.v51, (__int64)v49_.v49,
                         0x1.0000000000000p-1f);
     if (v49_.v50 == v49_.v49) {
       v42 = 32;

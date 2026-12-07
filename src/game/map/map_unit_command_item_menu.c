@@ -20,7 +20,7 @@ __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8);
 __int64 MapUnitCommandItemMenu_16e2be0(__int64 a1);
 __int64 BasicMenu_16e25a0(_QWORD, _QWORD);
-__int64 GameRoutine_15de630(_QWORD);
+__int64 GameHr_15de630(_QWORD);
 __int64 MapUnitInfo_1828ef0(_QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
     _QWORD, _QWORD, _QWORD,
@@ -55,7 +55,7 @@ MapUnitCommandItemMenu_15c0b80_alt1() __asm__("MapUnitCommandItemMenu_15c0b80");
 __int64 BasicMenu_16e25a0_alt1(__int64 result,
                                char) __asm__("BasicMenu_16e25a0");
 __int64 GameRoutine_15de630_alt1(char, __int64,
-                                 unsigned int) __asm__("GameRoutine_15de630");
+                                 unsigned int) __asm__("GameHr_15de630");
 __int64 MapUnitInfo_1828ef0_alt1(__int64 result,
                                  __int64) __asm__("MapUnitInfo_1828ef0");
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");

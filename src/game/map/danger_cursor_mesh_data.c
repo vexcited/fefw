@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f0f310(__int64 result, __int64);
+__int64 GameHr_f0f310(__int64 result, __int64);
 __int64 game_Unit_GetJob(_QWORD);
 unsigned __int64 DangerCursorMeshData_Unknown4(__int64 a1);
 
@@ -43,7 +43,7 @@ unsigned __int64 DangerCursorMeshData_Unknown4(__int64 a1)
   v11 = (*(unsigned __int8*)(a1 + 256) - 0x61C8864680B583EBLL + (v8 << 12) +
          (v8 >> 4)) ^
         v8;
-  GameRoutine_f0f310((__int64)&v11, v7);
+  GameHr_f0f310((__int64)&v11, v7);
   v9 = 0x9E3779B97F4BBB5ELL;
   if (*(_BYTE*)(a1 + 280) != 0) {
     v9 = 0x9E3779B97F4B6254LL;
