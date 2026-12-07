@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_12b3d60(__int64 result);
+__int64 GameHr_12b3d60(__int64 result);
 __int64 game_HashString(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
 extern __int64 GameData_212c6c8;
@@ -62,7 +62,7 @@ __int64 ProcSideStoryWatcher_Unknown3(__int64 result)
         if (v7 != v8) {
           do {
             v9 = *v7++;
-            result = GameRoutine_12b3d60(v9);
+            result = GameHr_12b3d60(v9);
           } while (v7 != v8);
           v2 = (_QWORD*)*v1;
           v3 = game_gmap_GmapClock_instance_;
