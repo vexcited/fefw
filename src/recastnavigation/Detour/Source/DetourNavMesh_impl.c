@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_2678e0(float*, __int64, int);
-float GameRoutine_2663e0(_QWORD*, __int64, __int64, float*, char);
+__int64 GameHr_2678e0(float*, __int64, int);
+float recastnavigation_Detour_Source_2663e0(_QWORD*, __int64, __int64, float*, char);
 float dtClosestHeightPointTriangle(float*, float*, float*, float*, float*);
 __int64 dtNavMesh_getPolyHeight(__int64 a1, _QWORD* a2, __int64 a3, float* a4,
                                 float* a5);
@@ -161,7 +161,7 @@ LABEL_12:
     v30 = a2[5];
     __asm__ volatile("" ::"r"(v30));
   }
-  v5 = GameRoutine_2678e0(a4, (__int64)v49, v7),
+  v5 = GameHr_2678e0(a4, (__int64)v49, v7),
   v44 = COERCE_AS(__typeof__(v44),
                   PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
   v45 = COERCE_AS(__typeof__(v45),
@@ -172,7 +172,7 @@ LABEL_12:
   v31 = v30 + 12LL * (unsigned int)((unsigned __int64)(a3 - v29) >> 5);
   if (*(_BYTE*)(v31 + 9) == 0) {
   LABEL_26:
-    GameRoutine_2663e0(a2, a3, (__int64)a4, v48, 0),
+    recastnavigation_Detour_Source_2663e0(a2, a3, (__int64)a4, v48, 0),
         v44 = COERCE_AS(__typeof__(v44),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v45 = COERCE_AS(__typeof__(v45),
