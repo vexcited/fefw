@@ -279,8 +279,9 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
     _QWORD v26[4];
     _QWORD* v27;
   } v26_;
-  __int64 (**v28)();
+  // The std::function the original keeps at sp+0x30, its __f_ at +0x20.
   struct {
+    __int64 (**v28)();
     _BYTE v29[24];
     __int64* v30;
     __int64 v31;
@@ -296,12 +297,12 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
   LOBYTE(v33_.v33) = 0;
   v33_.v34 = 0;
   v4 = v2[2];
-  v28 = GameData_20043e8;
+  v29_.v28 = GameData_20043e8;
   *(_QWORD*)v29_.v29 = &v33_.v33;
   *(_QWORD*)&v29_.v29[8] = v2;
   *(_QWORD*)&v29_.v29[16] = a2;
-  v29_.v30 = (__int64*)&v28;
-  game_UnitItemList_EachItem((_WORD*)(v4 + 828), (__int64)&v28);
+  v29_.v30 = (__int64*)&v29_.v28;
+  game_UnitItemList_EachItem((_WORD*)(v4 + 828), (__int64)&v29_.v28);
   v5 = (_WORD*)(v4 + 876);
   for (i = 24; i != 0; --i) {
     if (*v5 != 0) {
@@ -313,7 +314,7 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
     v5 += 4;
   }
   result = (__int64)v29_.v30;
-  if (v29_.v30 == (__int64*)&v28) {
+  if (v29_.v30 == (__int64*)&v29_.v28) {
     v8 = 32;
   }
   else {
@@ -333,7 +334,7 @@ LABEL_11:
   v29_.v32 = 0;
   *(_DWORD*)&v29_.v29[12] = 0;
   *(_QWORD*)&v29_.v29[4] = 0;
-  v28 = game_map_MapTargetSelector_vtable;
+  v29_.v28 = game_map_MapTargetSelector_vtable;
   HIDWORD(v29_.v31) = -1;
   if (v9 != 0) {
     v10 = *(unsigned __int8*)(v9 + 2088);
@@ -379,7 +380,7 @@ LABEL_11:
   v26_.v26[0] = GameData_2004468;
   v26_.v26[1] = v2;
   v26_.v27 = v26_.v26;
-  ITarget_773420((__int64*)&v28, (__int64)v26_.v26);
+  ITarget_773420((__int64*)&v29_.v28, (__int64)v26_.v26);
   if (v26_.v27 == v26_.v26) {
     v20 = 32;
     goto LABEL_27;
@@ -391,7 +392,7 @@ LABEL_11:
   }
   v21 = v2[4];
   if (v21 >= v2[5]) {
-    result = GameRoutine_1049fa0_alt1(v2 + 3, (__int64)&v28);
+    result = GameRoutine_1049fa0_alt1(v2 + 3, (__int64)&v29_.v28);
   }
   else {
     result = v21 + 56;
