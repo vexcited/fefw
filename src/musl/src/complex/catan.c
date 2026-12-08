@@ -60,7 +60,6 @@
 
 #include "libm.h"
 
-#define MAXNUM 1.0e308
 
 static const double DP1 = 3.14159265160560607910E0;
 static const double DP2 = 1.98418714791870343106E-9;
@@ -91,30 +90,17 @@ double complex catan(double complex z)
 	x = creal(z);
 	y = cimag(z);
 
-        if (x == 0.0 && !(y <= 1.0)) {
-          goto ovrf;
-        }
-
-        x2 = x * x;
+	x2 = x * x;
 	a = 1.0 - x2 - (y * y);
-	if (a == 0.0)
-		goto ovrf;
 
 	t = 0.5 * atan2(2.0 * x, a);
 	w = _redupi(t);
 
 	t = y - 1.0;
 	a = x2 + (t * t);
-	if (a == 0.0)
-		goto ovrf;
 
 	t = y + 1.0;
-	a = (x2 + t * t)/a;
-	w = w + (0.25 * log(a)) * I;
-	return w;
-
-ovrf:
-	// FIXME
-	w = MAXNUM + MAXNUM * I;
+	a = (x2 + (t * t))/a;
+	w = CMPLX(w, 0.25 * log(a));
 	return w;
 }
