@@ -31434,7 +31434,7 @@ a65700,588,verified,src/g3d/model.c,Model_Unknown15
 a65960,1496,verified,src/g3d/model.c,Model_a65960
 a66020,92,verified,src/g3d/model_draw.cpp,_ZNK3g3d5Model13IsPassEnabledEii
 a66080,284,verified,src/g3d/model.c,Model_a66080
-a661a0,1128,verified,src/g3d/unplaced_5.c,g3d_a661a0
+a661a0,1100,verified,src/g3d/unplaced_5.c,g3d_a661a0
 a66700,436,verified,src/g3d/model.c,Model_a66700
 a66980,748,verified,src/g3d/model.c,Model_a66980
 a66d00,396,verified,src/g3d/model.c,Model_a66d00
