@@ -16729,7 +16729,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5c11f0,808,verified,src/game/unplaced_13.c,game_5c11f0
 5c1520,1232,verified,src/game/unplaced_9.c,game_5c1520
 5c19f0,596,verified,src/game/unplaced_9.c,game_5c19f0
-5c1c50,1316,disputed,src/game/unplaced_9.c,game_5c1c50
+5c1c50,1196,disputed,src/game/unplaced_9.c,game_5c1c50
 5c2180,1320,verified,src/game/unplaced_23.c,game_5c2180
 5c26c0,1544,verified,src/game/unplaced_9.c,game_5c26c0
 5c2d00,1364,verified,src/game/unplaced_9.c,game_5c2d00
@@ -17219,7 +17219,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5f3f20,892,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f3f20
 5f42a0,156,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f42a0
 5f4340,532,disputed,src/nn/g3d/unplaced_6.c,nn_g3d_5f4340
-5f4620,492,disputed,src/nn/g3d/unplaced_2.c,nn_g3d_5f4620
+5f4620,660,disputed,src/nn/g3d/unplaced_2.c,nn_g3d_5f4620
 5f48c0,480,verified,src/nn/g3d/unplaced.c,nn_g3d_5f48c0
 5f4aa0,428,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f4aa0
 5f4c60,956,verified,src/nn/g3d/unplaced_12.c,nn_g3d_5f4c60
@@ -20337,12 +20337,12 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 73c0e0,572,verified,src/game/map/dispos.c,game_map_Dispos_GetSortiePos
 73c460,416,verified,src/game/unnamed/b005_1.c,GameHr_73c460
 73c610,424,verified,src/game/unnamed/e001_1.c,GameHr_73c610
-73c7c0,672,disputed,src/game/map/unplaced.c,game_map_73c7c0
+73c7c0,672,verified,src/game/map/unplaced.c,game_map_73c7c0
 73ca80,1524,verified,src/game/unnamed/e001_1.c,GameHr_73ca80
 73d420,992,verified,src/game/unnamed/b005_1.c,GameHr_73d420
 73d860,972,verified,src/game/unnamed/b005_2.c,GameHr_73d860
 73dc80,1504,verified,src/game/unnamed/b005_1.c,GameHr_73dc80
-73e2a0,4648,disputed,src/game/map/anonymous/unplaced.c,game_map_anonymous_73e2a0
+73e2a0,4596,disputed,src/game/map/anonymous/unplaced.c,game_map_anonymous_73e2a0
 73f640,140,verified,src/game/unnamed/b005_1.c,GameHr_73f640
 73f960,96,verified,src/game/unnamed/b005_1.c,GameHr_73f960
 73fa90,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::CanDispos(game::map::DisposArgs const&, game::BitFlagMask<game::map::DisposConst::Flag> const&)::$_0, void (game::TerrainData const*)>::deleting destructor"
@@ -20370,7 +20370,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 740ac0,488,verified,src/game/unplaced_13.c,game_740ac0
 740d00,888,verified,src/game/unplaced_13.c,game_740d00
 7410c0,368,verified,src/game/templates/algorithm.cpp,_ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPPN4game11UnrecoveredILj3EEES6_EENS_4pairIT0_S8_EES8_S8_T1_
-741260,988,disputed,src/game/unplaced.c,game_741260
+741260,1008,verified,src/game/unplaced.c,game_741260
 741670,4,verified,src/memory/new_delete.cpp,complete destructor at 0x741670
 741680,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::CreateEncountReinforce(std::__1::vector<game::gmap::Troop*, std::__1::allocator<game::gmap::Troop*>> const&, int)::$_0, void (game::Unit*)>::deleting destructor"
 7416b0,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::CreateEncountReinforce(std::__1::vector<game::gmap::Troop*, std::__1::allocator<game::gmap::Troop*>> const&, int)::$_0, void (game::Unit*)>::__clone()"
@@ -21407,7 +21407,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 78a0a0,7868,verified,src/game/map/unplaced_3.c,game_map_78a0a0
 78c0d0,24,verified,src/game/unnamed/r001_1.c,GameHr_78c0d0
 78c100,536,verified,src/game/map/unplaced.c,game_map_78c100
-78c350,924,disputed,src/game/map/unplaced_7.c,game_map_78c350
+78c350,556,disputed,src/game/map/unplaced_7.c,game_map_78c350
 78c700,572,verified,src/game/map/unplaced.c,game_map_78c700
 78c950,528,verified,src/game/unnamed/e001_1.c,GameHr_78c950
 78cb60,1408,verified,src/game/unnamed/e001_1.c,GameHr_78cb60
@@ -23352,11 +23352,11 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 817100,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::PlayAnim(game::ObjectInfoState)::'lambda'(wld::MapAnimModule*), bool (wld::MapAnimModule*)>::__clone(__base*)"
 817120,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::PlayAnim(game::ObjectInfoState)::'lambda'(wld::MapAnimModule*), bool (wld::MapAnimModule*)>::destroy()"
 817130,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::PlayAnim(game::ObjectInfoState)::'lambda'(wld::MapAnimModule*), bool (wld::MapAnimModule*)>::destroy_deallocate()"
-817140,720,disputed,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_9.c,llvm_libcxx_21_libcxx_include___functional_817140
+817140,720,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_9.c,llvm_libcxx_21_libcxx_include___functional_817140
 817410,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::PlayAnim(game::ObjectInfoState)::'lambda'(wld::MapAnimModule*), bool (wld::MapAnimModule*)>::target(std::type_info const&)"
 817430,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::PlayAnim(game::ObjectInfoState)::'lambda'(wld::MapAnimModule*), bool (wld::MapAnimModule*)>::target_type()"
-817440,284,disputed,src/game/map/anonymous/entity_object.c,EntityObject_817440
-817560,288,disputed,src/game/map/anonymous/entity_object.c,EntityObject_817560
+817440,284,verified,src/game/map/anonymous/entity_object.c,EntityObject_817440
+817560,288,verified,src/game/map/anonymous/entity_object.c,EntityObject_817560
 817680,124,verified,src/game/map/map_object.cpp,_ZN4game3map12_GLOBAL__N_112EntityObject9ProcStateD0Ev
 817700,392,verified,src/game/map/anonymous/entity_object.c,EntityObject_ProcState_Unknown2
 8178c0,616,verified,src/game/map/map_object.cpp,_ZN4game3map12_GLOBAL__N_112EntityObject11CommitAlphaEv
@@ -30635,7 +30635,7 @@ a2bd50,328,verified,src/snd/game_manager.c,GameManager_a2bd50
 a2bea0,664,verified,src/snd/unplaced.c,snd_a2bea0
 a2c3b0,308,verified,src/snd/game_manager.c,GameManager_a2c3b0
 a2c4f0,492,verified,src/game/unnamed/e003_1.c,GameHr_a2c4f0
-a2c6e0,312,disputed,src/game/unnamed/e003_1.c,GameHr_a2c6e0
+a2c6e0,312,verified,src/game/unnamed/e003_1.c,GameHr_a2c6e0
 a2c820,224,verified,src/snd/game_manager.c,GameManager_a2c820
 a2c910,176,verified,src/game/unnamed/e003_1.c,GameHr_a2c910
 a2c9c0,232,verified,src/snd/unplaced.c,snd_a2c9c0
@@ -30659,14 +30659,14 @@ a2f490,264,verified,src/snd/game_manager.c,GameManager_a2f490
 a2f5a0,180,verified,src/game/unnamed/e003_1.c,GameHr_a2f5a0
 a2f660,508,disputed,src/game/unnamed/e003_1.c,GameHr_a2f660
 a2f880,192,verified,src/game/unnamed/e003_2.c,GameHr_a2f880
-a2f940,356,disputed,src/game/unnamed/e003_3.c,GameHr_a2f940
+a2f940,356,verified,src/game/unnamed/e003_3.c,GameHr_a2f940
 a2fab0,376,verified,src/snd/unplaced.c,snd_a2fab0
 a2fc30,512,verified,src/snd/unplaced.c,snd_a2fc30
 a2fe30,852,verified,src/snd/unplaced_4.c,snd_a2fe30
 a30190,1296,verified,src/snd/unplaced_3.c,snd_a30190
 a306d0,204,verified,src/snd/unplaced.c,snd_a306d0
 a307a0,276,verified,src/snd/unplaced.c,snd_a307a0
-a308c0,148,disputed,src/game/unnamed/e003_3.c,GameHr_a308c0
+a308c0,148,verified,src/game/unnamed/e003_3.c,GameHr_a308c0
 a30960,336,verified,src/snd/unplaced.c,snd_a30960
 a30ab0,144,verified,src/snd/game_manager.c,GameManager_a30ab0
 a30b40,288,verified,src/snd/game_manager.c,GameManager_a30b40
@@ -31297,7 +31297,7 @@ a542c0,312,verified,src/game/unnamed/b008_3.c,GameHr_a542c0
 a54400,44,verified,src/game/unnamed/b008_2.c,GameHr_a54400
 a54440,3224,verified,src/game/templates/unplaced_4.c,game_templates_a54440
 a55600,980,verified,src/game/unnamed/b008_2.c,GameHr_a55600
-a55a00,2948,disputed,src/game/templates/unplaced_3.c,game_templates_a55a00
+a55a00,2956,disputed,src/game/templates/unplaced_3.c,game_templates_a55a00
 a56600,1092,verified,src/game/templates/unplaced_4.c,game_templates_a56600
 a56ac0,1040,verified,src/game/templates/unplaced_3.c,game_templates_a56ac0
 a56ee0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -31711,7 +31711,7 @@ a7f9d0,32,verified,src/game/unnamed/b009_0.c,GameHr_a7f9d0
 a7f9f0,44,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_a7f9f0m
 a7fa20,112,verified,src/game/unnamed/b009_0.c,GameHr_a7fa20
 a7fa90,32,verified,src/game/unnamed/b009_0.c,GameHr_a7fa90
-a7fab0,292,disputed,src/wld/unplaced.c,wld_a7fab0
+a7fab0,292,verified,src/wld/unplaced.c,wld_a7fab0
 a7fbe0,196,verified,src/wld/camera.cpp,_ZN3wld6CameraD2Ev
 a7fcc0,216,verified,src/wld/camera.c,Camera_DeletingDestructor_a7fcc0
 a7fda0,300,verified,src/wld/unplaced.c,wld_a7fda0
@@ -31932,7 +31932,7 @@ a99370,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vect
 a993a0,1340,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_a993a0
 a99910,288,verified,src/game/unnamed/b009_0.c,GameHr_a99910
 a99a40,508,verified,src/game/unnamed/b009_0.c,GameHr_a99a40
-a99c80,2284,disputed,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_a99c80
+a99c80,1612,disputed,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_a99c80
 a9a7e0,340,verified,src/game/unnamed/b009_0.c,GameHr_a9a7e0
 a9a960,728,verified,src/game/unnamed/b009_0.c,GameHr_a9a960
 a9ac50,516,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_a9ac50
@@ -36558,7 +36558,7 @@ bd3fe0,1600,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_2.c,llv
 bd47b0,412,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_bd47b0
 bd49d0,1844,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_bd49d0
 bd5130,56,verified,src/game/unnamed/b010_0.c,GameHr_bd5130
-bd5170,2020,disputed,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_bd5170
+bd5170,2476,disputed,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_11.c,llvm_libcxx_21_libcxx_include___vector_bd5170
 bd62d0,1096,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_bd62d0
 bd6740,2880,verified,src/game/unnamed/r003_3.c,GameHr_bd6740
 bd7520,12,verified,src/game/unnamed/v000_1.c,GameHr_bd7520
@@ -39881,7 +39881,7 @@ d0e140,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd0e140
 d0e1a0,664,verified,src/game/unnamed/b011_0.c,GameHr_d0e1a0
 d0e440,644,verified,src/game/zview/unplaced.c,game_zview_d0e440
 d0e6d0,1120,verified,src/game/zview/unplaced.c,game_zview_d0e6d0
-d0eb60,6032,disputed,src/game/zview/unplaced_12.c,game_zview_d0eb60
+d0eb60,6936,disputed,src/game/zview/unplaced_12.c,game_zview_d0eb60
 d11e20,1628,verified,src/game/zview/unplaced.c,game_zview_d11e20
 d12560,300,verified,src/game/unnamed/b011_0.c,GameHr_d12560
 d12690,248,verified,src/game/zview/unplaced_18.c,game_zview_d12690
@@ -40063,7 +40063,7 @@ d25650,4,verified,src/game/game_trivial.cpp,_Z15GameStub_d25650v
 d25660,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd25660
 d256b0,540,verified,src/game/zview/input.c,Input_Destructor
 d258d0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd258d0
-d25920,836,verified,src/game/unnamed/b011_0.c,GameHr_d25920
+d25920,836,disputed,src/game/unnamed/b011_0.c,GameHr_d25920
 d25cc0,1236,verified,src/game/unplaced_10.c,game_d25cc0
 d26240,848,verified,src/game/unplaced_16.c,game_d26240
 d26b60,976,verified,src/game/unplaced_10.c,game_d26b60
@@ -40218,7 +40218,7 @@ d32b20,592,verified,src/game/zview/camera_state_first_person.c,CameraStateFirstP
 d32de0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_d32de0v
 d32e00,272,verified,src/game/zview/character_look_to.c,CharacterLookTo_Destructor
 d32f20,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd32f20
-d32f80,1764,disputed,src/game/zview/unplaced.c,game_zview_d32f80
+d32f80,1980,disputed,src/game/zview/unplaced.c,game_zview_d32f80
 d33890,100,verified,src/game/unnamed/b011_0.c,GameHr_d33890
 d33900,384,verified,src/game/zview/unplaced_9.c,game_zview_d33900
 d33ac0,676,verified,src/game/zview/unplaced_6.c,game_zview_d33ac0
@@ -40242,7 +40242,7 @@ d35b60,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd35b60
 d35bc0,324,verified,src/game/unnamed/e004_0.c,GameHr_d35bc0
 d35d20,264,verified,src/game/unnamed/b011_0.c,GameHr_d35d20
 d35e40,592,verified,src/game/unnamed/b011_0.c,GameHr_d35e40
-d360c0,756,disputed,src/game/combat/unplaced.c,game_combat_d360c0
+d360c0,836,verified,src/game/combat/unplaced.c,game_combat_d360c0
 d36420,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat10PhotoSpotsELb0EE10InitializeEv
 d36430,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat10PhotoSpotsELb0EE8FinalizeEv
 d36440,5844,verified,src/game/unnamed/b028_0.c,GameHr_d36440
@@ -40658,7 +40658,7 @@ d596d0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd596d0
 d59720,1460,verified,src/game/hub/area_event.c,AreaEvent_d59720
 d59dc0,400,verified,src/game/unnamed/b011_1.c,GameHr_d59dc0
 d59fd0,580,verified,src/game/unnamed/unplaced_1.c,game_unnamed_d59fd0
-d5a220,824,disputed,src/game/hub/area_event.c,AreaEvent_d5a220
+d5a220,116,disputed,src/game/hub/area_event.c,AreaEvent_d5a220
 d5a560,1464,verified,src/game/unnamed/b011_2.c,GameHr_d5a560
 d5ab80,420,verified,src/game/unnamed/b011_1.c,GameHr_d5ab80
 d5ad30,268,verified,src/game/unnamed/b011_1.c,GameHr_d5ad30
@@ -47105,7 +47105,7 @@ f5bb00,972,verified,src/game/unplaced_4.c,game_f5bb00
 f5bf10,580,verified,src/game/unnamed/b013_2.c,GameHr_f5bf10
 f5c190,528,verified,src/game/unnamed/b013_2.c,GameHr_f5c190
 f5c3e0,8,verified,src/game/game_trivial_thunks2.cpp,_Z15GameStub_f5c3e0m
-f5c3f0,844,disputed,src/game/unnamed/b013_2.c,GameHr_f5c3f0
+f5c3f0,844,verified,src/game/unnamed/b013_2.c,GameHr_f5c3f0
 f5c790,520,verified,src/game/unnamed/b013_2.c,GameHr_f5c790
 f5c9d0,124,verified,src/game/proc/plain_procs.cpp,_ZN4game6cmdbtl12_GLOBAL__N_127ProcCmdBtlSeqLinkRelocationD0Ev
 f5ca50,928,verified,src/game/unnamed/b013_2.c,GameHr_f5ca50
@@ -47677,7 +47677,7 @@ f8d660,540,verified,src/game/hub/anonymous/unplaced.c,game_hub_anonymous_f8d660
 f8d8a0,568,verified,src/game/hub/anonymous/unplaced.c,game_hub_anonymous_f8d8a0
 f8dae0,284,verified,src/game/unnamed/e005_4.c,GameHr_f8dae0
 f8dc00,936,verified,src/game/hub/anonymous/unplaced_4.c,game_hub_anonymous_f8dc00
-f8dfb0,112,disputed,src/game/unnamed/b014_0.c,GameHr_f8dfb0
+f8dfb0,112,verified,src/game/unnamed/b014_0.c,GameHr_f8dfb0
 f8e020,116,verified,src/game/unnamed/b014_0.c,GameHr_f8e020
 f8e0a0,440,verified,src/game/hub/anonymous/unplaced.c,game_hub_anonymous_f8e0a0
 f8e400,368,verified,src/game/unnamed/b014_0.c,GameHr_f8e400
@@ -50534,7 +50534,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10650e0,600,verified,src/game/unnamed/e006_2.c,GameHr_10650e0
 1065370,1064,disputed,src/game/combat/unplaced_7.c,game_combat_1065370
 10657e0,516,verified,src/game/unnamed/e006_2.c,GameHr_10657e0
-1065a00,164,disputed,src/game/combat/unplaced.c,game_combat_1065a00
+1065a00,980,verified,src/game/combat/unplaced.c,game_combat_1065a00
 1065e00,452,verified,src/game/combat/action_damage_core.c,game_combat_ActionDamageCore_DoDie
 1065ff0,844,verified,src/game/unnamed/e006_2.c,GameHr_1065ff0
 1066390,208,verified,src/game/combat/action_damage_wait.c,ActionDamageWait_Unknown5
@@ -50741,7 +50741,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1079d90,128,verified,src/game/character/character_animator.c,CharacterAnimator_1079d90
 1079e10,392,verified,src/game/character/character_animator.c,CharacterAnimator_1079e10
 1079fe0,484,verified,src/game/character/character_animator.c,CharacterAnimator_1079fe0
-107a200,112,disputed,src/game/character/character_animator.c,CharacterAnimator_107a200
+107a200,240,verified,src/game/character/character_animator.c,CharacterAnimator_107a200
 107a320,784,verified,src/game/character/character_animator.c,CharacterAnimator_Unknown5
 107a6f0,208,verified,src/game/character/character_animator.c,CharacterAnimator_107a6f0
 107a7e0,132,verified,src/game/character/character_animator.c,CharacterAnimator_107a7e0
@@ -50771,7 +50771,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 107dca0,992,verified,src/game/character/character_builder.c,CharacterBuilder_107dca0
 107e090,172,verified,src/game/character/character_builder.c,CharacterBuilder_107e090
 107e140,548,verified,src/game/character/character_builder.c,CharacterBuilder_107e140
-107e380,2056,disputed,src/game/character/character_builder.c,CharacterBuilder_Unknown5
+107e380,2056,verified,src/game/character/character_builder.c,CharacterBuilder_Unknown5
 107ec40,11072,verified,src/game/character/unplaced_8.c,game_character_107ec40
 10821f0,204,verified,src/game/unnamed/e006_2.c,GameHr_10821f0
 10822e0,200,verified,src/game/character/character_builder.c,game_character_CharacterBuilder_LateUpdate
@@ -51781,7 +51781,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10cecd0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterObservable::CharacterObservable(wld::Object&)::$_2, void (game::character::SignalRoot*)>::__clone(__base*)"
 10cecf0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterObservable::CharacterObservable(wld::Object&)::$_2, void (game::character::SignalRoot*)>::destroy()"
 10ced00,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterObservable::CharacterObservable(wld::Object&)::$_2, void (game::character::SignalRoot*)>::destroy_deallocate()"
-10ced10,1844,disputed,src/game/character/character_observable.c,game_character_CharacterObservable_CharacterObservable_lambda2_Invoke
+10ced10,1680,disputed,src/game/character/character_observable.c,game_character_CharacterObservable_CharacterObservable_lambda2_Invoke
 10cf4f0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterObservable::CharacterObservable(wld::Object&)::$_2, void (game::character::SignalRoot*)>::target(std::type_info const&)"
 10cf510,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterObservable::CharacterObservable(wld::Object&)::$_2, void (game::character::SignalRoot*)>::target_type()"
 10cf520,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterObservable::CharacterObservable(wld::Object&)::$_3, void (game::character::SignalRoot*)>::deleting destructor"
@@ -52103,7 +52103,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10d8370,84,verified,src/game/combat/action_arts.c,ActionArts_Unknown6
 10d83e0,792,verified,src/game/combat/action_arts.c,ActionArts_Unknown7
 10d8720,260,verified,src/game/unnamed/e006_2.c,GameHr_10d8720
-10d8910,396,disputed,src/game/combat/action_raze_blaze.c,ActionRazeBlaze_Unknown5
+10d8910,464,verified,src/game/combat/action_raze_blaze.c,ActionRazeBlaze_Unknown5
 10d8b10,116,verified,src/game/combat/action_raze_blaze.c,ActionRazeBlaze_Unknown6
 10d8ba0,244,verified,src/game/combat/action_passive_skill.c,ActionPassiveSkill_Unknown5
 10d8ca0,264,verified,src/game/combat/action_passive_skill.c,ActionPassiveSkill_Unknown6
@@ -52816,7 +52816,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1101d50,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatCharacterObserver::CombatCharacterObserver(game::combat::CombatCharacter&)::$_0, void (game::character::Signal_Camera const*)>::__clone(__base*)"
 1101d70,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatCharacterObserver::CombatCharacterObserver(game::combat::CombatCharacter&)::$_0, void (game::character::Signal_Camera const*)>::destroy()"
 1101d80,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatCharacterObserver::CombatCharacterObserver(game::combat::CombatCharacter&)::$_0, void (game::character::Signal_Camera const*)>::destroy_deallocate()"
-1101d90,2100,disputed,src/game/combat/combat_character_observer.c,game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda0_Invoke
+1101d90,2084,disputed,src/game/combat/combat_character_observer.c,game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda0_Invoke
 1102640,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatCharacterObserver::CombatCharacterObserver(game::combat::CombatCharacter&)::$_0, void (game::character::Signal_Camera const*)>::target(std::type_info const&)"
 1102660,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatCharacterObserver::CombatCharacterObserver(game::combat::CombatCharacter&)::$_0, void (game::character::Signal_Camera const*)>::target_type()"
 1102670,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -53745,10 +53745,10 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1154ff0,256,verified,src/game/unnamed/b016_1.c,GameHr_1154ff0
 1155100,364,verified,src/game/evt/demo/unplaced.c,game_evt_demo_1155100
 1155280,16,verified,src/game/unnamed/v000_2.c,GameHr_1155280
-1155290,292,disputed,src/game/evt/demo/unplaced.c,game_evt_demo_1155290
+1155290,292,verified,src/game/evt/demo/unplaced.c,game_evt_demo_1155290
 11553d0,16,verified,src/game/unnamed/v000_2.c,GameHr_11553d0
-11553e0,292,disputed,src/game/evt/demo/unplaced.c,game_evt_demo_11553e0
-1155520,192,disputed,src/game/unnamed/b016_1.c,GameHr_1155520
+11553e0,292,verified,src/game/evt/demo/unplaced.c,game_evt_demo_11553e0
+1155520,192,verified,src/game/unnamed/b016_1.c,GameHr_1155520
 11555e0,272,verified,src/game/unnamed/b016_1.c,GameHr_11555e0
 1155700,1528,verified,src/game/evt/demo/unplaced.c,game_evt_demo_1155700
 1155ed0,548,verified,src/game/evt/demo/unplaced.c,game_evt_demo_1155ed0
@@ -58572,7 +58572,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12db260,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x12db260
 12db2b0,84,verified,src/game/game_trivial_deleting.cpp,_Z16GameStub_12db2b0m
 12db310,548,verified,src/game/game_calendar.c,GameCalendar_12db310
-12db540,4724,disputed,src/game/unplaced_26.c,game_12db540
+12db540,5136,verified,src/game/unplaced_26.c,game_12db540
 12dd100,248,verified,src/game/unnamed/b017_2.c,GameHr_12dd100
 12dd260,252,verified,src/game/unnamed/b017_2.c,GameHr_12dd260
 12dd380,332,verified,src/game/unnamed/b017_2.c,GameHr_12dd380
@@ -60084,7 +60084,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13407e0,252,disputed,src/game/unnamed/r007_0.c,GameHr_13407e0
 13408e0,504,verified,src/game/gmap/unplaced.c,game_gmap_13408e0
 1340b20,368,verified,src/game/unnamed/b018_1.c,GameHr_1340b20
-1340cb0,920,disputed,src/game/gmap/unplaced.c,game_gmap_1340cb0
+1340cb0,920,verified,src/game/gmap/unplaced.c,game_gmap_1340cb0
 13410a0,520,verified,src/game/gmap/unplaced.c,game_gmap_13410a0
 13412c0,880,verified,src/game/gmap/unplaced_12.c,game_gmap_13412c0
 1341640,1128,verified,src/game/unnamed/b018_2.c,GameHr_1341640
@@ -64872,7 +64872,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1499250,92,verified,src/game/facility/theater_act_func_caller.c,TheaterActFuncCaller_Unknown4
 14992c0,272,verified,src/game/facility/unplaced_5.c,game_facility_14992c0
 14993d0,124,verified,src/game/facility/theater_act_func_caller.c,TheaterActFuncCaller_14993d0
-1499450,120,disputed,src/game/facility/unplaced.c,game_facility_1499450
+1499450,120,verified,src/game/facility/unplaced.c,game_facility_1499450
 14994e0,252,verified,src/game/facility/unplaced_5.c,game_facility_14994e0
 14995e0,308,verified,src/game/facility/unplaced.c,game_facility_14995e0
 1499720,1080,verified,src/game/unnamed/b019_1.c,GameHr_1499720
@@ -65032,7 +65032,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14a5ee0,1372,verified,src/eft/model_emitter.c,ModelEmitter_Unknown2
 14a64e0,36,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter9Unknown07Ev
 14a6510,188,verified,src/eft/model_emitter.cpp,_ZN3eft12ModelEmitter9Unknown08Ev
-14a65e0,700,verified,src/eft/model_emitter.c,ModelEmitter_Unknown3
+14a65e0,620,disputed,src/eft/model_emitter.c,ModelEmitter_Unknown3
 14a68b0,40,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter4HideEv
 14a68e0,40,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter4ShowEv
 14a6910,8,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter9Unknown12Ev
@@ -65266,7 +65266,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14b5f00,200,verified,src/game/gmap/proc_troop_action.c,ProcTroopAction_DeletingDestructor
 14b5fe0,1332,verified,src/game/gmap/proc_troop_action.c,ProcTroopAction_14b5fe0
 14b6540,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-14b6560,1152,disputed,src/game/gmap/unplaced.c,game_gmap_14b6560
+14b6560,676,disputed,src/game/gmap/unplaced.c,game_gmap_14b6560
 14b6a30,992,verified,src/game/gmap/blade_resonance.c,BladeResonance_Unknown2
 14b6e10,416,verified,src/game/gmap/blade_resonance.c,BladeResonance_Unknown3
 14b6fc0,564,verified,src/game/gmap/blade_resonance.c,BladeResonance_14b6fc0
@@ -71181,7 +71181,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 164e430,344,verified,src/game/menu/exchange_num_dialog.c,game_menu_ExchangeNumDialog_CreateBindExchange_lambda0_Invoke
 164e590,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::ExchangeNumDialog::CreateBindExchange(game::ProcInst*, int, int, int, char const*, char const*, std::__1::function<void (game::menu::DialogMenuItem*, int)> const&, std::__1::function<int (game::menu::DialogMenuItem*)> const&, std::__1::function<int (game::menu::DialogMenuItem*)> const&, std::__1::function<int (game::menu::DialogMenuItem*)> const&)::$_0, int (game::menu::DialogMenuItem*)>::target(std::type_info const&)"
 164e5b0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::ExchangeNumDialog::CreateBindExchange(game::ProcInst*, int, int, int, char const*, char const*, std::__1::function<void (game::menu::DialogMenuItem*, int)> const&, std::__1::function<int (game::menu::DialogMenuItem*)> const&, std::__1::function<int (game::menu::DialogMenuItem*)> const&, std::__1::function<int (game::menu::DialogMenuItem*)> const&)::$_0, int (game::menu::DialogMenuItem*)>::target_type()"
-164e5c0,1132,disputed,src/game/menu/dialog.c,game_menu_Dialog__CreateBind_game_menu_CorpsSelectDialog
+164e5c0,1232,verified,src/game/menu/dialog.c,game_menu_Dialog__CreateBind_game_menu_CorpsSelectDialog
 164ebc0,192,verified,src/game/menu/corps_select_dialog.c,CorpsSelectDialog_Unknown128
 164ec80,120,verified,src/game/menu/corps_select_dialog.c,game_menu_CorpsSelectDialog_SortAndFilter
 164ed20,108,verified,src/game/menu/corps_select_dialog.c,CorpsSelectDialog_Unknown100
@@ -76761,7 +76761,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1747200,672,verified,src/game/telop/telop_level_up.c,TelopLevelUp_Unknown35
 1747500,1276,verified,src/game/telop/telop_level_up.c,TelopLevelUp_Unknown36
 1747aa0,908,verified,src/game/telop/telop_level_up.c,TelopLevelUp_Unknown39
-1747ec0,552,disputed,src/game/telop/telop_level_up.c,TelopLevelUp_Unknown2
+1747ec0,552,verified,src/game/telop/telop_level_up.c,TelopLevelUp_Unknown2
 17480f0,12,verified,src/game/telop/telop_misc.cpp,_ZN4game5telop12TelopLevelUp9Unknown45Ev
 1748100,448,verified,src/game/telop/telop_level_up.c,TelopLevelUp_Unknown46
 17482c0,144,verified,src/game/telop/telop_misc.cpp,_ZN4game5telop12TelopLevelUp9Unknown50Ev
@@ -76782,7 +76782,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 174b620,152,verified,src/game/telop/telop_status_change.c,TelopStatusChange_Unknown34
 174b6c0,180,verified,src/game/telop/telop_status_change.c,TelopStatusChange_Unknown35
 174b780,168,verified,src/game/telop/telop_status_change.c,TelopStatusChange_Unknown39
-174b840,528,disputed,src/game/telop/telop_status_change.c,TelopStatusChange_Unknown2
+174b840,528,verified,src/game/telop/telop_status_change.c,TelopStatusChange_Unknown2
 174ba50,12,verified,src/game/telop/telop_misc.cpp,_ZN4game5telop17TelopStatusChange9Unknown45Ev
 174ba60,448,verified,src/game/telop/telop_status_change.c,TelopStatusChange_Unknown46
 174bc20,164,verified,src/game/telop/telop_status_change.c,TelopStatusChange_Destructor
@@ -78017,7 +78017,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 179fd20,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitMakeBodySelectMenu::MoveToLR(int, bool)::$_0, bool (game::menu::UnitMakeMenuItem*)>::target_type()"
 179fd30,376,verified,src/game/menu/unplaced_5.c,game_menu_179fd30
 179fec0,480,verified,src/game/menu/unplaced.c,game_menu_179fec0
-17a0100,524,disputed,src/game/unnamed/b023_2.c,GameHr_17a0100
+17a0100,192,disputed,src/game/unnamed/b023_2.c,GameHr_17a0100
 17a0340,376,verified,src/game/unnamed/b023_2.c,GameHr_17a0340
 17a0500,760,verified,src/game/unnamed/b023_2.c,GameHr_17a0500
 17a0810,164,verified,src/game/unnamed/b023_2.c,GameHr_17a0810
@@ -80003,7 +80003,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1802e00,472,verified,src/game/cutscene/field_actor.c,FieldActor_1802e00
 1802fe0,312,verified,src/game/cutscene/field_actor.c,FieldActor_1802fe0
 1803120,236,verified,src/game/cutscene/field_actor.c,FieldActor_Unknown3
-1803220,2148,disputed,src/game/cutscene/field_actor.c,FieldActor_Unknown4
+1803220,2500,verified,src/game/cutscene/field_actor.c,FieldActor_Unknown4
 1803d60,928,verified,src/game/cutscene/field_actor.c,FieldActor_Unknown6
 1804110,52,verified,src/game/cutscene/field_actor.c,FieldActor_Unknown9
 1804160,1068,verified,src/game/cutscene/character_actor.c,CharacterActor_Destructor
@@ -80014,7 +80014,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18055a0,212,verified,src/game/cutscene/character_actor.c,CharacterActor_18055a0
 1805680,972,verified,src/game/cutscene/character_actor.c,CharacterActor_1805680
 1805a60,20,verified,src/game/cutscene/character_actor.c,CharacterActor_Unknown3
-1805a80,2596,disputed,src/game/cutscene/character_actor.c,CharacterActor_Unknown4
+1805a80,3352,verified,src/game/cutscene/character_actor.c,CharacterActor_Unknown4
 1806800,920,verified,src/game/cutscene/character_actor.c,CharacterActor_Unknown7
 1806ba0,288,verified,src/game/cutscene/character_actor.c,CharacterActor_Unknown9
 1806ce0,600,verified,src/game/cutscene/prop_actor.c,PropActor_Destructor
