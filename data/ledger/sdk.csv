@@ -17694,7 +17694,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4f6640,112,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE12do_constructEPvm
 4f66c0,120,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE10do_destroyEPvm
 4f6740,140,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE7do_copyEPvPKvm
-4f67e0,136,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE8do_splatEPvPKvm
+4f67e0,136,disputed,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE8do_splatEPvPKvm
 4f6880,228,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE15do_move_forwardEPvPKvm
 4f6980,180,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid6VectorINS_11MPEG4Source6SampleEE16do_move_backwardEPvPKvm
 4f6a50,12,verified,src/nandroid/libmedia/BufferingSettings.cpp,_ZN8nandroid17BufferingSettingsC2Ev
@@ -31588,7 +31588,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7796a0,4,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,putchar
 7797b0,288,verified,src/nnmusl/stdio/swprintf.c,swprintf
 7798e0,308,verified,src/nnmusl/stdio/unplaced.c,nnmusl_stdio_7798e0
-779a20,908,disputed,src/nnmusl/stdio/vfscanf.c,vfscanf
+779a20,2536,disputed,src/nnmusl/stdio/vfscanf.c,vfscanf
 77a8c0,200,verified,src/musl/src/temp/__randname.c,__randname
 77a990,4,verified,src/libc/quick_exit.cpp,LockQuickExitState
 77a9a0,4,verified,src/libc/quick_exit.cpp,UnlockQuickExitState
@@ -31669,7 +31669,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 789110,648,verified,src/nnmusl/stdio/vfprintf.c,pop_arg
 7893a0,164,verified,src/musl/src/stdio/vfprintf.c,pad
 78bf20,244,verified,src/nnmusl/stdio/vfwprintf.c,vfwprintf
-78c020,1904,verified,src/musl/src/stdio/vfwprintf.c,wprintf_core
+78c020,1648,verified,src/musl/src/stdio/vfwprintf.c,wprintf_core
 78ca90,676,verified,src/musl/src/stdio/vfprintf.c,pop_arg
 78cd40,800,verified,src/nnmusl/stdio/vfwprintf.c,pad
 78d070,180,verified,src/nnmusl/nnmusl_strtof.cpp,strtof
@@ -34770,6 +34770,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 854920,88,verified,src/compiler-rt-18.1.8/lib/builtins/floatunditf.c,__floatunditf
 854980,92,verified,src/compiler-rt-18.1.8/lib/builtins/floatunsitf.c,__floatunsitf
 8549e0,972,verified,src/compiler-rt-18.1.8/lib/builtins/unplaced.c,compilerrt1818_lib_builtins_8549e0
+854fd0,980,verified,src/compiler-rt-18.1.8/lib/builtins/multf3.c,__multf3
 855490,24,verified,src/compiler-rt-18.1.8/lib/builtins/subtf3.c,__subtf3
 8554b0,124,verified,src/compiler-rt-18.1.8/lib/builtins/trunctfdf2.c,__trunctfdf2
 855690,396,verified,src/compiler-rt-18.1.8/lib/builtins/trunctfsf2.c,__trunctfsf2

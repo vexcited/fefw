@@ -33761,7 +33761,7 @@ b60f30,316,verified,src/gfx/flow/resource_builder.cpp,_ZN3gfx4flow15ResourceBuil
 b61080,1796,verified,src/gfx/flow/resource_builder_impl.c,ResourceBuilder_b61080
 b617c0,548,verified,src/gfxa/task_effect_decal.c,TaskEffectDecal_b617c0
 b619f0,184,verified,src/gfx/flow/resource_builder_impl.c,ResourceBuilder_b619f0
-b61ab0,692,verified,src/gfxa/task_effect_decal.c,TaskEffectDecal_b61ab0
+b61ab0,772,verified,src/gfxa/task_effect_decal.c,TaskEffectDecal_b61ab0
 b61dc0,740,verified,src/gfx/flow/resource_builder_impl.c,ResourceBuilder_b61dc0
 b620c0,740,verified,src/gfxa/task_effect_decal.c,TaskEffectDecal_b620c0
 b623b0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskEffectDecal::Impl::Impl(gfx::Manager&)::$_0, void (nn::gfx::SamplerInfo&)>::deleting destructor"
@@ -42610,7 +42610,7 @@ e16af0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_e16af0v
 e16b00,4,verified,src/game/game_trivial.cpp,_Z15GameStub_e16b00v
 e16b10,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe16b10
 e16b40,12,verified,src/game/hub/character_controller_autonomy.c,CharacterControllerAutonomy_StateFollow_Unknown2
-e16b60,204,verified,src/game/hub/character_controller_autonomy.c,CharacterControllerAutonomy_StateFollow_Unknown3
+e16b60,180,verified,src/game/hub/character_controller_autonomy.c,CharacterControllerAutonomy_StateFollow_Unknown3
 e16dc0,2816,verified,src/game/hub/unplaced_13.c,game_hub_e16dc0
 e17940,376,verified,src/game/hub/character_controller_autonomy/state_follow.c,StateFollow_Unknown5
 e17ac0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe17ac0
@@ -46465,7 +46465,7 @@ f2c0b0,204,verified,src/game/unnamed/b013_1.c,GameHr_f2c0b0
 f2c180,124,verified,src/game/hub/hub_procs.cpp,_ZN4game3hub12_GLOBAL__N_115ProcExitFadeOutD0Ev
 f2c200,136,verified,src/game/proc/unread_proc_singletons.cpp,_ZN4game21ProcJumpableSingletonINS_3hub12_GLOBAL__N_114ProcHubSeqExitENS2_5LabelEED2Ev
 f2c290,180,verified,src/game/proc/unread_proc_singletons.cpp,_ZN4game3hub12_GLOBAL__N_114ProcHubSeqExitD0Ev
-f2c360,776,verified,src/game/hub/anonymous/proc_hub_seq_exit.c,ProcHubSeqExit_Unknown3
+f2c360,744,verified,src/game/hub/anonymous/proc_hub_seq_exit.c,ProcHubSeqExit_Unknown3
 f2c670,180,verified,src/game/proc/unread_proc_singletons.cpp,_ZN4game21ProcJumpableSingletonINS_3hub12_GLOBAL__N_114ProcHubSeqExitENS2_5LabelEED0Ev
 f2c730,28,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_f2c730v
 f2c750,168,verified,src/game/hub/object_build_base.c,ObjectBuildBase_Destructor
@@ -47832,7 +47832,7 @@ f9d200,16,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_f9d200v
 f9d220,1492,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_CharaSetupPos
 f9d810,568,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9d810
 f9da60,480,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9da60
-f9dc40,420,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9dc40
+f9dc40,420,disputed,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9dc40
 f9ddf0,388,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9ddf0
 f9df80,204,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9df80
 f9e050,8,verified,src/game/game_trivial_thunks2.cpp,_Z15GameStub_f9e050m
@@ -51711,7 +51711,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10c8530,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::CharacterControllerEnemy::CharacterControllerEnemy(game::hub::Character*)::$_2, void (game::zview::CharacterAction::ExecutionCallbackType)>::target_type()"
 10c8540,140,verified,src/game/hub/character_controller_mob.c,CharacterControllerMob_Destructor
 10c85d0,172,verified,src/game/hub/character_controller_mob.c,CharacterControllerMob_DeletingDestructor
-10c8680,888,verified,src/game/hub/character_controller_mob.c,CharacterControllerMob_Unknown2
+10c8680,856,verified,src/game/hub/character_controller_mob.c,CharacterControllerMob_Unknown2
 10c8a10,284,verified,src/game/hub/character_controller_player.c,game_hub_CharacterControllerPlayer_CharacterControllerPlayer
 10c8b60,652,verified,src/game/hub/character_controller_player.c,CharacterControllerPlayer_Destructor
 10c8e20,312,verified,src/game/hub/character_controller_player.c,CharacterControllerPlayer_10c8e20
