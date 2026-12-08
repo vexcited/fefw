@@ -1996,11 +1996,11 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 76480,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_76480v
 76490,60,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_76490
 764d0,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_764d0v
-764e0,68,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_764e0
+764e0,68,disputed,src/nvidia/unnamed/c001_0.c,CudaDriverHr_764e0
 76530,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_76530v
 76540,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_76540v
 76550,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_76550v
-76560,72,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_76560
+76560,72,disputed,src/nvidia/unnamed/c001_0.c,CudaDriverHr_76560
 765b0,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_765b0v
 765c0,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_765c0v
 765d0,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_765d0v
@@ -2181,7 +2181,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 86bf0,120,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_86bf0
 86c70,148,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_86c70
 86d10,136,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_86d10
-86da0,132,verified,src/nvidia/unnamed/c001_0.c,CudaDriverHr_86da0
+86da0,132,disputed,src/nvidia/unnamed/c001_0.c,CudaDriverHr_86da0
 86e30,80,verified,src/nvidia/cuda_driver_helpers.cpp,_Z23CudaDriverRoutine_86e30m
 86e80,16,verified,src/nvidia/cuda_driver_stubs_forwarders.cpp,_Z20CudaDriverStub_86e80m
 86e90,20,verified,src/nvidia/unnamed/w000_0.c,CudaDriverHr_86e90
@@ -3384,7 +3384,7 @@ f7de0,260,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_f7de0
 f7ef0,88,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_f7ef0
 f7f50,232,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_f7f50
 f8040,76,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_f8040
-f8090,200,verified,src/nvidia/unnamed/o000_1.c,CudaDriverHr_f8090
+f8090,200,disputed,src/nvidia/unnamed/o000_1.c,CudaDriverHr_f8090
 f8460,236,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_f8460
 f8550,180,verified,src/nvidia/unnamed/c002_3.c,CudaDriverHr_f8550
 f8620,2096,verified,src/nvidia/cuda_driver_unplaced_6.c,cuda_driver_f8620

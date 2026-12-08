@@ -31665,7 +31665,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 787ec0,84,verified,src/musl/src/regex/tre-mem.c,__tre_mem_destroy
 787f20,312,verified,src/musl/src/regex/tre-mem.c,__tre_mem_alloc_impl
 788060,368,verified,src/nnmusl/stdio/vfprintf.c,vfprintf
-7881e0,2012,verified,src/nnmusl/stdio/vfprintf.c,printf_core
+7881e0,1824,verified,src/nnmusl/stdio/vfprintf.c,printf_core
 789110,648,verified,src/nnmusl/stdio/vfprintf.c,pop_arg
 7893a0,164,verified,src/musl/src/stdio/vfprintf.c,pad
 78bf20,244,verified,src/nnmusl/stdio/vfwprintf.c,vfwprintf
@@ -31703,7 +31703,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 78ed70,44,verified,src/musl/src/complex/cacosf.c,cacosf
 78eda0,60,verified,src/musl/src/complex/cacosh_impl.c,cacosh
 78ede0,60,verified,src/musl/src/complex/cacoshf_impl.c,cacoshf
-78ee20,144,verified,src/musl/src/complex/cacoshl_impl.c,cacoshl
+78ee20,144,disputed,src/musl/src/complex/cacoshl_impl.c,cacoshl
 78eeb0,80,verified,src/musl/src/complex/cacosl.c,cacosl
 78ef00,16,verified,src/musl/src/complex/carg.c,carg
 78ef10,16,verified,src/musl/src/complex/cargf.c,cargf
@@ -31713,7 +31713,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 78f000,48,verified,src/musl/src/complex/casinh.c,casinh
 78f030,48,verified,src/musl/src/complex/casinhf.c,casinhf
 78f060,88,verified,src/musl/src/complex/casinhl.c,casinhl
-78f0c0,188,verified,src/musl/src/complex/casinl.c,casinl
+78f0c0,188,disputed,src/musl/src/complex/casinl.c,casinl
 78f180,184,verified,src/musl/src/complex/catan.c,catan
 78f240,204,verified,src/musl/src/complex/catanf.c,catanf
 78f310,48,verified,src/musl/src/complex/catanh.c,catanh
@@ -32214,7 +32214,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7aa120,436,verified,src/nnmusl/math/cosf.c,cosf
 7aa390,104,verified,src/nnmusl/math/sincosf_reduce.c,__sincosf_reduce_large
 7aa400,340,verified,src/musl/src/math/erf.c,erf
-7aa560,904,verified,src/musl/src/math/erf_impl.c,erfc2_7aa560
+7aa560,904,disputed,src/musl/src/math/erf_impl.c,erfc2_7aa560
 7aa9a0,384,verified,src/musl/src/math/erf.c,erfc
 7aab20,352,verified,src/nnmusl/math/exp.c,exp
 7aac80,396,verified,src/nnmusl/math/exp.c,__exp_dd
