@@ -50,14 +50,17 @@ __int64 (***gfxa_TaskCharaSceneBuffers_Impl_Impl(__int64* a1, __int64 a2))()
   struct {
     __int64 v12;
     int v13;
+    char gap12_[12];
   } v12_;
   struct {
     __int64 v14;
     int v15;
+    char gap12_[12];
   } v14_;
   struct {
     __int64 v16;
     int v17;
+    char gap12_[12];
   } v16_;
   struct {
     _QWORD v18[2];

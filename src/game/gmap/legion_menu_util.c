@@ -14,7 +14,7 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
@@ -153,7 +153,7 @@ LABEL_6:
   v60_.v61 = v60_.v60;
   v54[2] = v8;
   v68_.v68[0] = "{}_{:02}";
-  v68_.v68[1] = "";
+  v68_.v68[1] = (__typeof__(v68_.v68[1]))((const char*)v68_.v68[0] + 8);
   v68_.v70 = 0;
   v68_.v71 = 2;
   v62_.v64 = (const char*)v54;
@@ -365,7 +365,7 @@ LABEL_62:
   v55_.v58 = (__int64 (*)())0xFFFF0006FFFF0005LL;
   v60_.v60[12] = 8;
   v55_.v59 = 0xFFFF0008FFFF0007LL;
-  v45 = GameRoutine_a4dbe0(v44, "MID_Menu_Own", 0);
+  v45 = GameRoutine_a4dbe0(v44, "MID_Menu_Own", 0, &v55_.v55);
   if (v45 != nullptr) {
     v46 = (__int64)v45;
     v47 = ui_LayoutAccessor_FindTextBox(v43, (__int64)"T_State");

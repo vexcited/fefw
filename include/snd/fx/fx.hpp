@@ -448,6 +448,7 @@ public:
   void destroy() override;
   void mainUnlocked() override;
   void** getRegistry() override;
+  void updateFx(float ms) override;
   void enable() override;
   void disable() override;
   bool isRemovable() const override;

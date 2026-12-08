@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdBtlUnit_e7ada0(_QWORD);
-__int64 CmdBtlWindow_17c8500(void);
+__int64 CmdBtlWindow_17c8500(__int64);
 __int64 CmdBtlWindow_17c8620(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CmdbtlPartyNatives_e73d00(_QWORD);
-__int64 GameRoutine_17c1f00(void);
+__int64 GameRoutine_17c1f00(__int64);
 __int64 GameRoutine_17c2620(void);
 __int64 GameRoutine_17c89c0(_QWORD);
 __int64 GameRoutine_e734e0(_QWORD);
@@ -123,6 +123,7 @@ __int64 game_cmdbtl_anonymous_ProcSeqStock_StockCamera(__int64 a1)
     _QWORD v24[4];
     _QWORD* v25;
   } v24_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     _QWORD* v26;
     __int64 v27;
@@ -138,6 +139,7 @@ __int64 game_cmdbtl_anonymous_ProcSeqStock_StockCamera(__int64 a1)
     char gap145_[3];
     int v34;
     char v35;
+    char gap89_[111];
   } v26_;
 
   v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(float, "s0", "=w"));
@@ -539,7 +541,7 @@ float ProcSeqStock_f4add0(__int64 a1)
 
   v2 = GameData_212f5c0[0];
   if (*GameData_212ea58 != 0 && *(_QWORD*)GameData_212f5c0[0] != 0) {
-    if ((GameRoutine_17c1f00(), *(_QWORD*)v2 != 0) &&
+    if ((GameRoutine_17c1f00(*(_QWORD*)v2), *(_QWORD*)v2 != 0) &&
             (*(_BYTE*)(*(_QWORD*)v2 + 296LL) & 1 |
              (*(_DWORD*)(*(_QWORD*)v2 + 360LL) == 5)) != 0 &&
             *(float*)(a1 + 164) >= 1.5f ||
@@ -585,7 +587,7 @@ __int64 ProcSeqStock_f4aee0(__int64 a1)
   }
   result = GameData_22190b8;
   if (GameData_22190b8 != 0) {
-    result = CmdBtlWindow_17c8500();
+    result = CmdBtlWindow_17c8500(GameData_22190b8);
   }
   if (GameData_22197d8 != 0) {
     *(_BYTE*)(GameData_22197d8 + 348) = 0;

@@ -140,6 +140,12 @@ struct SharedMemoryClientStorage {
   alignas(SharedMemoryClient) char storage[sizeof(SharedMemoryClient)];
   bool isInitialized;
 
+  ~SharedMemoryClientStorage() {
+    if (isInitialized) {
+      (*this)->~SharedMemoryClient();
+    }
+  }
+
   SharedMemoryClient* operator->() {
     return reinterpret_cast<SharedMemoryClient*>(storage);
   }

@@ -53,6 +53,13 @@ class VideoDecoderEventManager {
 public:
   using Callback = nn::gsdrv::function::TTrivialInplaceFunctor<void(), 16, 8>;
 
+  // The callback pauses the manager while Loop holds the mutex, so the
+  // constructor of the decoder at 0x2990 makes it recursive.
+  VideoDecoderEventManager() {
+    nn::os::InitializeMutex(&m_Mutex, true, 0);
+    nn::os::InitializeConditionVariable(&m_ResumeCondition);
+  }
+
   void Initialize();
   void Finalize();
   void RegisterImpl(Callback callback);

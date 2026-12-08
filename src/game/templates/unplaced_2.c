@@ -1438,23 +1438,24 @@ void game_templates_14a4360(__int64 a1)
     __int64 v61[2];
     const char* v62;
   } v61_;
-  __int64 v63;
+  // The listener position and a string share one record in the frame.
   struct {
+    __int64 v63;
     __int64 v64;
     const char* v65;
-  } v64_;
+  } v63_;
   struct {
     float32x4_t v66;
     char gap64_[8];
     _QWORD* v67;
   } v66_;
 
-  snd_getListenerPosition_1007f0((__int64)&v63, (__int64)&v63 + 4,
-                                 (__int64)&v64_.v64);
-  LANES128(v2).n128_u64[0] = v63;
+  snd_getListenerPosition_1007f0((__int64)&v63_.v63, (__int64)&v63_.v63 + 4,
+                                 (__int64)&v63_.v64);
+  LANES128(v2).n128_u64[0] = v63_.v63;
   v4 = *(__int64**)a1;
   v3 = *(__int64**)(a1 + 8);
-  LANES128(v2).n128_u64[1] = (unsigned int)v64_.v64;
+  LANES128(v2).n128_u64[1] = (unsigned int)v63_.v64;
   v66_.v66 = v2;
   if (v4 != v3) {
     while (1) {
@@ -1572,18 +1573,18 @@ LABEL_25:
       v23 = v22 + 2;
       v24 = v22;
       if ((v22[2] & 1) != 0) {
-        fw_text_String_CopyTerminated(&v63, v22[4], v22[3]);
+        fw_text_String_CopyTerminated(&v63_.v63, v22[4], v22[3]);
       }
       else {
         v25 = v22[3];
-        v63 = *v23;
-        v64_.v64 = v25;
-        v64_.v65 = (const char*)v22[4];
+        v63_.v63 = *v23;
+        v63_.v64 = v25;
+        v63_.v65 = (const char*)v22[4];
       }
       v26 = *(__int64**)a1;
       v27 = *(__int64**)(a1 + 8);
-      if ((v63 & 1) != 0) {
-        fw_text_String_CopyTerminated(v61_.v61, (__int64)v64_.v65, v64_.v64);
+      if ((v63_.v63 & 1) != 0) {
+        fw_text_String_CopyTerminated(v61_.v61, (__int64)v63_.v65, v63_.v64);
         if (v26 != v27) {
           while (1) {
           LABEL_52:
@@ -1627,9 +1628,9 @@ LABEL_25:
         }
       }
       else {
-        v61_.v61[0] = v63;
-        v61_.v61[1] = v64_.v64;
-        v61_.v62 = v64_.v65;
+        v61_.v61[0] = v63_.v63;
+        v61_.v61[1] = v63_.v64;
+        v61_.v62 = v63_.v65;
         if (v26 != v27) {
           goto LABEL_52;
         }
@@ -1646,7 +1647,7 @@ LABEL_25:
       if (v26 == *(__int64**)(a1 + 8)) {
         break;
       }
-      if ((v63 & 1) != 0) {
+      if ((v63_.v63 & 1) != 0) {
         goto LABEL_112;
       }
     LABEL_44:
@@ -1754,17 +1755,17 @@ LABEL_25:
     }
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v50,
                                   (__int64)v24);
-    if ((v63 & 1) == 0) {
+    if ((v63_.v63 & 1) == 0) {
       goto LABEL_44;
     }
   LABEL_112:
-    if (v64_.v65 != nullptr) {
+    if (v63_.v65 != nullptr) {
       v51 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v51 = 56;
       }
       nn_mem_StandardAllocator_Free(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v51, (__int64)v64_.v65);
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v51, (__int64)v63_.v65);
     }
     goto LABEL_44;
   }

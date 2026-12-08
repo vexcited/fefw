@@ -73,7 +73,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __n128 std___1___shared_weak_count___release_weak_alt2() __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
@@ -136,8 +136,8 @@ void game_facility_anonymous_ProcTheaterUI_CreateBindChoice(__int64 a1,
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 char* GameHr_67ed20(_QWORD*);
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
+                              void*) __asm__("GameRoutine_a4dbe0");
 __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2);
 
 __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
@@ -227,7 +227,8 @@ __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
         v17_.v35 = 8;
         v17_.v21 = -65529;
         v17_.v22 = -65528;
-        v10 = GameRoutine_a4dbe0_alt1(v9, "MID_TheaterAct_Recovery_Message", 0);
+        v10 = GameRoutine_a4dbe0_alt1(v9, "MID_TheaterAct_Recovery_Message", 0,
+                                      &v17_.v17);
         if (v10 != nullptr) {
           v11 = (__int64)v10;
           v12 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Txt");
@@ -585,7 +586,8 @@ LABEL_47:
   if (v96_.v97 != nullptr) {
     if (v96_.v97 == v96_.v96) {
       *(_QWORD*)(v40 + 1104) = v40 + 1072;
-      (*(void (**)(_QWORD*))(*v56 + 24LL))(v56);
+      (*(void (**)(_QWORD*, __int64))(*v56 + 24LL))(
+          v56, (__int64)(v40 + 1072));
     }
     else {
       *(_QWORD*)(v40 + 1104) =

@@ -78,9 +78,12 @@ __int64 InfoMenuItem_Unknown25(__int64 a1)
   __int64 v39;
   __int64 v40;
   __int64 v41;
-  __int64 v42;
-  int v43;
-  __int64 v44;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v42;
+    int v43;
+    __int64 v44;
+  } v42_;
 
   v2 = *(_QWORD*)(a1 + 8);
   if (v2 == 0) {
@@ -107,17 +110,17 @@ __int64 InfoMenuItem_Unknown25(__int64 a1)
   }
   if ((*(_BYTE*)(a1 + 82) & 1) != 0) {
     v9 = *(_QWORD*)(a1 + 8);
-    v42 = a1;
-    v44 = 0;
+    v42_.v42 = a1;
+    v42_.v44 = 0;
     v10 = *(_QWORD*)(v9 + 152);
-    v43 = 1;
+    v42_.v43 = 1;
     if (v10 != 0) {
       v11 = v10;
     }
     else {
       v11 = v9;
     }
-    v12 = (_QWORD*)GameRoutine_16eb960_alt1(v11, &v42);
+    v12 = (_QWORD*)GameRoutine_16eb960_alt1(v11, &v42_.v42);
     v13 = (__int64*)fw_memory_g_heap_manager_ptr;
     v14 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 176, 16, 0);

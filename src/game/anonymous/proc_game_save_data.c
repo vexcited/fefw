@@ -247,8 +247,10 @@ __int64 game_anonymous_ProcGameSaveData_DeleteTask(__int64 result, __int64 a2)
   unsigned __int8* v4;
   int v5;
   __int64 v6;
-  _QWORD v7[4];
-  _QWORD* v8;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } v7_;
 
   v2 = *(unsigned __int8**)(result + 160);
   v3 = *(unsigned __int8**)(result + 168);
@@ -264,29 +266,29 @@ __int64 game_anonymous_ProcGameSaveData_DeleteTask(__int64 result, __int64 a2)
         return result;
       }
     }
-    v7[0] = GameData_1fa5e10;
-    v7[1] = result;
-    v8 = v7;
+    v7_.v7[0] = GameData_1fa5e10;
+    v7_.v7[1] = result;
+    v7_.v8 = v7_.v7;
     do {
       if (*v2 == 6) {
-        if (v8 == nullptr) {
+        if (v7_.v8 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        (*(void (**)(_QWORD*, unsigned __int8*))(*v8 + 48LL))(v8, v2);
+        (*(void (**)(_QWORD*, unsigned __int8*))(*v7_.v8 + 48LL))(v7_.v8, v2);
       }
       v2 += 32;
     } while (v2 != v3);
-    result = (__int64)v8;
-    if (v8 == v7) {
+    result = (__int64)v7_.v8;
+    if (v7_.v8 == v7_.v7) {
       v6 = 32;
     }
     else {
-      if (v8 == nullptr) {
+      if (v7_.v8 == nullptr) {
         return result;
       }
       v6 = 40;
     }
-    return (*(__int64 (**)(_QWORD*, __int64))(*v8 + v6))(v8, a2);
+    return (*(__int64 (**)(_QWORD*, __int64))(*v7_.v8 + v6))(v7_.v8, a2);
   }
   return result;
 }
@@ -298,8 +300,10 @@ __int64 game_anonymous_ProcGameSaveData_DisposeTask(__int64 result, __int64 a2)
   unsigned __int8* v4;
   int v5;
   __int64 v6;
-  _QWORD v7[4];
-  _QWORD* v8;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } v7_;
 
   v2 = *(unsigned __int8**)(result + 160);
   v3 = *(unsigned __int8**)(result + 168);
@@ -315,29 +319,29 @@ __int64 game_anonymous_ProcGameSaveData_DisposeTask(__int64 result, __int64 a2)
         return result;
       }
     }
-    v7[0] = GameData_1fa5e90;
-    v7[1] = result;
-    v8 = v7;
+    v7_.v7[0] = GameData_1fa5e90;
+    v7_.v7[1] = result;
+    v7_.v8 = v7_.v7;
     do {
       if (*v2 == 7) {
-        if (v8 == nullptr) {
+        if (v7_.v8 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        (*(void (**)(_QWORD*, unsigned __int8*))(*v8 + 48LL))(v8, v2);
+        (*(void (**)(_QWORD*, unsigned __int8*))(*v7_.v8 + 48LL))(v7_.v8, v2);
       }
       v2 += 32;
     } while (v2 != v3);
-    result = (__int64)v8;
-    if (v8 == v7) {
+    result = (__int64)v7_.v8;
+    if (v7_.v8 == v7_.v7) {
       v6 = 32;
     }
     else {
-      if (v8 == nullptr) {
+      if (v7_.v8 == nullptr) {
         return result;
       }
       v6 = 40;
     }
-    return (*(__int64 (**)(_QWORD*, __int64))(*v8 + v6))(v8, a2);
+    return (*(__int64 (**)(_QWORD*, __int64))(*v7_.v8 + v6))(v7_.v8, a2);
   }
   return result;
 }
@@ -349,8 +353,10 @@ __int64 game_anonymous_ProcGameSaveData_SkippedTask(__int64 result, __int64 a2)
   unsigned __int8* v4;
   int v5;
   __int64 v6;
-  _QWORD v7[4];
-  _QWORD* v8;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } v7_;
 
   v2 = *(unsigned __int8**)(result + 160);
   v3 = *(unsigned __int8**)(result + 168);
@@ -366,29 +372,29 @@ __int64 game_anonymous_ProcGameSaveData_SkippedTask(__int64 result, __int64 a2)
         return result;
       }
     }
-    v7[0] = GameData_1fa5fa0;
-    v7[1] = result;
-    v8 = v7;
+    v7_.v7[0] = GameData_1fa5fa0;
+    v7_.v7[1] = result;
+    v7_.v8 = v7_.v7;
     do {
       if (*v2 == 8) {
-        if (v8 == nullptr) {
+        if (v7_.v8 == nullptr) {
           GameRoutine_60a310(0, a2);
         }
-        (*(void (**)(_QWORD*, unsigned __int8*))(*v8 + 48LL))(v8, v2);
+        (*(void (**)(_QWORD*, unsigned __int8*))(*v7_.v8 + 48LL))(v7_.v8, v2);
       }
       v2 += 32;
     } while (v2 != v3);
-    result = (__int64)v8;
-    if (v8 == v7) {
+    result = (__int64)v7_.v8;
+    if (v7_.v8 == v7_.v7) {
       v6 = 32;
     }
     else {
-      if (v8 == nullptr) {
+      if (v7_.v8 == nullptr) {
         return result;
       }
       v6 = 40;
     }
-    return (*(__int64 (**)(_QWORD*, __int64))(*v8 + v6))(v8, a2);
+    return (*(__int64 (**)(_QWORD*, __int64))(*v7_.v8 + v6))(v7_.v8, a2);
   }
   return result;
 }

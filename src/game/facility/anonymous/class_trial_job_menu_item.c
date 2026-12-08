@@ -16,7 +16,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212e348;
@@ -150,7 +150,7 @@ __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1)
         v27_.v45 = 8;
         v27_.v31 = -65529;
         v27_.v32 = -65528;
-        v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Unknown", 0);
+        v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Unknown", 0, &v27_.v27);
         if (v6 != nullptr) {
           v7 = (__int64)v6;
           v8 = ui_LayoutAccessor_FindTextBox(v3, "T_Txt");

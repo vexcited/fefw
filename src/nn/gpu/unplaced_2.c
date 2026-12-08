@@ -173,8 +173,9 @@ __int64 nn_gpu_46d6e0(void* this_)
           v10_.v12 = 0;
           v10_.v10[0] = 0;
           v10_.v10[1] = 0;
-          result = nn_util_SNPrintf_plt(v10_.v10, 256,
-                                        "[hMem=%X] cpu=[%llX-%llX] %s", v7);
+          result = nn_util_SNPrintf_plt(
+              v10_.v10, 256, "[hMem=%X] cpu=[%llX-%llX] %s", v7, *v6,
+              *v6 + v6[1] - 1, *((_BYTE*)v6 + 32) != 0 ? "C" : "_");
           if ((unsigned int)result <= 0xFE) {
             break;
           }

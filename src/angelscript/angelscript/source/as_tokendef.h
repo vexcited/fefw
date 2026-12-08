@@ -175,6 +175,16 @@ enum eTokenType
 	ttNamespace,           // namespace
 	ttMixin,               // mixin
 	ttAuto,                // auto
+	// The game adds these nine keywords, which moves try and catch to 118.
+	ttDefine,              // define
+	ttIfdef,               // ifdef
+	ttIfndef,              // ifndef
+	ttExported,            // exported
+	ttConvert,             // convert
+	ttPublic,              // public
+	ttSurvey,              // survey
+	ttGlobal,              // global
+	ttUsing,               // using
 	ttTry,                 // try
 	ttCatch                // catch
 };
@@ -242,6 +252,8 @@ sTokenWord const tokenWords[] =
 	asTokenDef("!="        , ttNotEqual),
 	asTokenDef("!is"       , ttNotIs),
 	asTokenDef("@"         , ttHandle),
+	// The game reads ref as a handle.
+	asTokenDef("ref"       , ttHandle),
 	asTokenDef("and"       , ttAnd),
 	asTokenDef("auto"      , ttAuto),
 	asTokenDef("bool"      , ttBool),
@@ -297,6 +309,15 @@ sTokenWord const tokenWords[] =
 	asTokenDef("void"      , ttVoid),
 	asTokenDef("while"     , ttWhile),
 	asTokenDef("xor"       , ttXor),
+	asTokenDef("define"    , ttDefine),
+	asTokenDef("ifdef"     , ttIfdef),
+	asTokenDef("ifndef"    , ttIfndef),
+	asTokenDef("exported"  , ttExported),
+	asTokenDef("convert"   , ttConvert),
+	asTokenDef("public"    , ttPublic),
+	asTokenDef("survey"    , ttSurvey),
+	asTokenDef("global"    , ttGlobal),
+	asTokenDef("using"     , ttUsing),
 };
 
 const unsigned int numTokenWords = sizeof(tokenWords)/sizeof(sTokenWord);

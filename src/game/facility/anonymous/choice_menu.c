@@ -6,7 +6,7 @@ _QWORD* GameRoutine_1114ca0(_QWORD* result);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_159e2c0(_QWORD, _QWORD);
-__int64 GameRoutine_16df7a0(void);
+__int64 GameRoutine_16df7a0(__int64);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -382,8 +382,10 @@ _QWORD* game_facility_anonymous_ChoiceMenu_CheckFirstSelect(_QWORD* result)
   __int64 v7;
   __int64 v8;
   __int64 v9;
-  _QWORD v10[4];
-  _QWORD* v11;
+  struct {
+    _QWORD v10[4];
+    _QWORD* v11;
+  } v10_;
   __int64 v12;
 
   if (result[42] != 0) {
@@ -392,9 +394,9 @@ _QWORD* game_facility_anonymous_ChoiceMenu_CheckFirstSelect(_QWORD* result)
   v1 = result;
   v3 = result[29];
   v2 = result[30];
-  v4 = v10;
-  v10[0] = GameData_200f7e0;
-  v11 = v10;
+  v4 = v10_.v10;
+  v10_.v10[0] = GameData_200f7e0;
+  v10_.v11 = v10_.v10;
   if (v2 == v3) {
     goto LABEL_13;
   }
@@ -408,11 +410,12 @@ _QWORD* game_facility_anonymous_ChoiceMenu_CheckFirstSelect(_QWORD* result)
         goto LABEL_4;
       }
       v12 = v8;
-      if (v11 == nullptr) {
+      if (v10_.v11 == nullptr) {
         GameRoutine_60a310(0);
       }
-      if (((*(__int64 (**)(_QWORD*, __int64*))(*v11 + 48LL))(v11, &v12) & 1) !=
-          0) {
+      if (((*(__int64 (**)(_QWORD*, __int64*))(*v10_.v11 + 48LL))(v10_.v11,
+                                                                  &v12) &
+           1) != 0) {
         break;
       }
       v3 = v1[29];
@@ -421,9 +424,9 @@ _QWORD* game_facility_anonymous_ChoiceMenu_CheckFirstSelect(_QWORD* result)
   LABEL_4:
     ++v5;
   } while (v5 < (v2 - v3) >> 3);
-  v4 = v11;
-  if (v11 != v10) {
-    if (v11 != nullptr) {
+  v4 = v10_.v11;
+  if (v10_.v11 != v10_.v10) {
+    if (v10_.v11 != nullptr) {
       v9 = 40;
       goto LABEL_14;
     }
@@ -516,7 +519,7 @@ __int64 ChoiceMenu_Unknown2_1115140(__int64 result)
 
   v1 = *(_QWORD*)(result + 1056);
   if (v1 == 0 || !(*(float*)(v1 + 36) >= *(float*)(v1 + 32))) {
-    return GameRoutine_16df7a0();
+    return GameRoutine_16df7a0(result);
   }
   return result;
 }
@@ -528,14 +531,13 @@ __int64 ChoiceMenu_Unknown85(__int64 a1)
   __int64 v4;
   int v5;
   __int64 result;
-  struct {
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
     __int64 v7;
     __int64 v8;
-  } v7_;
-  struct {
     __int64 v9;
     __int64 v10;
-  } v9_;
+  } v7_;
   struct {
     __int64 v11;
     __int64 v12;
@@ -569,11 +571,11 @@ __int64 ChoiceMenu_Unknown85(__int64 a1)
   if (v11_.v12 != 0) {
     std___1___shared_weak_count___release_weak_alt1(v11_.v12);
   }
-  LayoutAccessor_1560070((void*)(&v9_.v9), (__int64*)(a1 + 952),
+  LayoutAccessor_1560070((void*)(&v7_.v9), (__int64*)(a1 + 952),
                          "L_Arrow/L_Arrow_R");
-  GameRoutine_159e2c0_alt1((__int64)&v9_.v9, 0);
-  if (v9_.v10 != 0) {
-    std___1___shared_weak_count___release_weak_alt1(v9_.v10);
+  GameRoutine_159e2c0_alt1((__int64)&v7_.v9, 0);
+  if (v7_.v10 != 0) {
+    std___1___shared_weak_count___release_weak_alt1(v7_.v10);
   }
   LayoutAccessor_1560070((void*)(&v7_.v7), (__int64*)(a1 + 952),
                          "L_Arrow/L_Arrow_D");

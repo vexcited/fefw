@@ -35,8 +35,11 @@ __int64 FixedMenuItem_Unknown6()
   char v18;
   __int64 v19;
   char v20;
-  __int64 v22;
-  __int64 v23;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v22;
+    __int64 v23;
+  } v22_;
 
   v0 = GameData_2203490;
   v1 = *(_QWORD*)(GameData_2203490 + 640);
@@ -113,20 +116,20 @@ LABEL_17:
     v17 = *(_QWORD*)(v14 + 88);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v15 + 16), 1u,
                               memory_order_relaxed);
-    v22 = 0;
-    v23 = std___1___shared_weak_count_lock(v17);
-    if (v23 != 0) {
-      v22 = v16;
+    v22_.v22 = 0;
+    v22_.v23 = std___1___shared_weak_count_lock(v17);
+    if (v22_.v23 != 0) {
+      v22_.v22 = v16;
     }
     std___1___shared_weak_count___release_weak(v15);
   }
   else {
-    v22 = 0;
-    v23 = 0;
+    v22_.v22 = 0;
+    v22_.v23 = 0;
   }
-  v18 = GameRoutine_e774a0(v8, &v22);
-  v19 = v23;
-  if (v23 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v23 + 8),
+  v18 = GameRoutine_e774a0(v8, &v22_.v22);
+  v19 = v22_.v23;
+  if (v22_.v23 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v22_.v23 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     v20 = v18;
     (*(void (**)(__int64))(*(_QWORD*)v19 + 16LL))(v19);

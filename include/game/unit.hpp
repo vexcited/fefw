@@ -5,6 +5,7 @@
 #include <functional>
 #include <map>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "game/interpolator.hpp"
@@ -43,9 +44,13 @@ private:
 
 struct JobData;
 struct PersonData;
+struct SkillData;
 
 struct Data;
 struct HashedString;
+
+template<typename T>
+class DataRefList;
 
 // A skill row index in its low 12 bits.
 struct SkillKey {
@@ -66,6 +71,13 @@ struct SkillKey {
 // global offset table.
 extern const SkillKey g_system_skills[];
 [[gnu::visibility("default")]] extern const SkillKey g_shared_system_skills[];
+
+// The skills of the proficiencies, sword, lance, axe, bow, brawl, black magic,
+// white magic, an unset slot, infantry, cavalry, armor, flying and command.
+[[gnu::visibility("default")]] extern const SkillKey g_proficiency_skills[];
+
+// The skill kinds 2 to 6 and 9, set by a static constructor of the skills.
+[[gnu::visibility("default")]] extern uint16_t g_indirect_skill_kinds;
 
 // An item owned by a unit, keyed by the item row index. The accessors that
 // read the row are defined in unit_item.hpp.
@@ -122,6 +134,9 @@ public:
 
   // Looks the item up by its name, the item stays empty when it is unknown.
   void Assign(const HashedString& name);
+
+  // Holds one of the item, an item of type 17 rolls its level.
+  void Set(uint16_t index);
 
   void SetDiscarded(bool discarded) {
     flags_ = (flags_ & ~kFlagDiscarded) | (discarded ? kFlagDiscarded : 0);
@@ -559,6 +574,9 @@ public:
 
   // The AI sequences, each with four arguments.
   struct [[gnu::packed]] SequenceArg {
+    // Parses a name such as FORCE_ENEMY, an unknown one leaves type 0.
+    void Set(const std::string_view& text);
+
     uint32_t type : 8;
     int32_t unknown : 8;
     int32_t x : 8;
@@ -582,8 +600,6 @@ public:
   int GetZ() const {
     return z_;
   }
-
-  bool IsDone() const;
 
   const JobData* GetBaseJob() const {
     return job_;
@@ -725,6 +741,19 @@ public:
 
     void Unknown84fac0(Unit* unit);
     void Unknown84e240(const SkillList& base);
+    void Unknown84e640();
+    void Unknown84e760();
+
+    // Adds a skill, returning whether the list changed. A linked skill also
+    // adds the skills it links to, and replaces a weaker one of its group.
+    bool Add(const SkillKey& key, bool linked);
+
+    // These add without links, then update the masks if the list changed.
+    bool AddAll(const DataRefList<SkillData>& skills);
+    bool AddSources(const SkillList& other, bool linked);
+
+    // The masks hold the union of a few fields of the source skills.
+    void UpdateMasks();
 
     // Moves the bit of a skill to another, keeping the count of set bits.
     void MoveBit(const SkillKey& from, const SkillKey& to);
@@ -762,8 +791,10 @@ public:
     void Clear() {
       sources.clear();
       count = 0;
-      unknown_50_[0] = 0;
-      unknown_50_[1] = 0;
+      kinds = 0;
+      unknown_52_ = 0;
+      unknown_54_ = 0;
+      categories = 0;
       skills.clear();
     }
 
@@ -772,7 +803,10 @@ public:
     uint8_t unknown_1c_[0x4];
     std::vector<uint32_t> sources;
     std::vector<uint32_t> levels;
-    uint64_t unknown_50_[2];
+    uint16_t kinds;
+    uint16_t unknown_52_;
+    uint32_t unknown_54_;
+    uint64_t categories;
   };
 
   const SkillList& GetSkillList(int index) const {

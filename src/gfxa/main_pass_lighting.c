@@ -1635,13 +1635,18 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda1_Invoke(__int64 a1,
   __int64* v13;
   _QWORD* v14;
   _QWORD* v15;
-  char v17[4];
-  unsigned __int64 v18;
-  int v19;
-  int v20;
-  __int64 v21;
-  unsigned __int64 v22;
-  int v23;
+  // The capsule AO setting passed to the task is one record.
+  struct __attribute__((packed, aligned(16))) {
+    char v17[4];
+    unsigned __int64 v18;
+    int v19;
+    int v20;
+    char gap20_[4];
+    __int64 v21;
+    unsigned __int64 v22;
+    int v23;
+    char gap44_[4];
+  } v17_;
 
   {
     v3 = *(__int64**)(a1 + 8);
@@ -1651,7 +1656,7 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda1_Invoke(__int64 a1,
     v5 = *v3;
     __asm__ volatile("" ::"r"(v5));
   }
-  v17[0] = 1;
+  v17_.v17[0] = 1;
   {
     v6 = (__int64*)v3[22];
     __asm__ volatile("" ::"r"(v6));
@@ -1674,7 +1679,7 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda1_Invoke(__int64 a1,
   }
   v11 = v10;
   v12 = v10 >> 63;
-  v18 = v10;
+  v17_.v18 = v10;
   {
     v13 = (__int64*)v3[15];
     __asm__ volatile("" ::"r"(v13));
@@ -1687,18 +1692,18 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda1_Invoke(__int64 a1,
     v14 = *(_QWORD**)(a2 + 8);
     __asm__ volatile("" ::"r"(v14));
   }
-  v19 = v11 / 2;
-  v20 = (HIDWORD(v18) + (int)v12) >> 1;
+  v17_.v19 = v11 / 2;
+  v17_.v20 = (HIDWORD(v17_.v18) + (int)v12) >> 1;
   {
-    v21 = *v13;
-    __asm__ volatile("" ::"r"(v21));
+    v17_.v21 = *v13;
+    __asm__ volatile("" ::"r"(v17_.v21));
   }
   {
-    v22 = 0xCCCCCCCCCCCCCCCDLL * ((v13[1] - v21) >> 4);
-    __asm__ volatile("" ::"r"(v22));
+    v17_.v22 = 0xCCCCCCCCCCCCCCCDLL * ((v13[1] - v17_.v21) >> 4);
+    __asm__ volatile("" ::"r"(v17_.v22));
   }
-  v23 = 1065353216;
-  return TaskCapsuleAO_18dff40(v6, v15, v14, a3, (__int64)v17);
+  v17_.v23 = 1065353216;
+  return TaskCapsuleAO_18dff40(v6, v15, v14, a3, (__int64)v17_.v17);
 }
 
 __int64 gfxa_MainPassLighting_SetupLightingPass_lambda1_Invoke(__int64 a1,

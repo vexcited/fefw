@@ -178,6 +178,18 @@ public:
     Lookup();
   }
 
+  // An unnamed reference takes the first row of the file.
+  [[gnu::always_inline]] void ResolveOrFirst() {
+    auto* file = DataFileOf<T>::type::GetInstance();
+    T* data = file->At(0);
+
+    if (name_ != nullptr && name_[0] != '\0') {
+      data = file->Find(name_);
+    }
+
+    data_ = data;
+  }
+
   const char* name_;
   T* data_;
 
@@ -226,11 +238,66 @@ public:
     }
   }
 
+  size_t size() const {
+    return count_;
+  }
+
+  const DataRef<T>& operator[](size_t index) const {
+    return references_[index];
+  }
+
+  const DataRef<T>* begin() const {
+    return references_;
+  }
+
+  const DataRef<T>* end() const {
+    return references_ + count_;
+  }
+
 private:
+  template<typename>
+  friend class DataRefLists;
+
   uint16_t count_;
   uint8_t type_;
   unsigned char unknown_03[5];
   DataRef<T>* references_;
+};
+
+// A list of reference lists. Neither the file nor the inner lists are checked,
+// and an unresolved name keeps its list.
+template<typename T>
+class DataRefLists {
+public:
+  [[gnu::noinline]] void Resolve() {
+    if (type_ != DataRefList<T>::kReferenceType) {
+      return;
+    }
+
+    for (size_t i = 0; i < count_; ++i) {
+      DataRefList<T>& list = lists_[i];
+
+      for (size_t j = 0; j < list.count_; ++j) {
+        DataRef<T>& reference = list.references_[j];
+
+        if (reference.name_ == nullptr) {
+          continue;
+        }
+
+        auto* file = DataFileOf<T>::type::GetInstance();
+
+        if (T* data = file->Find(reference.name_)) {
+          reference.data_ = data;
+        }
+      }
+    }
+  }
+
+private:
+  uint16_t count_;
+  uint8_t type_;
+  unsigned char unknown_03[5];
+  DataRefList<T>* lists_;
 };
 
 namespace {
@@ -621,6 +688,15 @@ public:
   [[gnu::always_inline]] T* Find(const char* name) const {
     const HashedString key(name);
 
+    if (key.hash == 0) {
+      return nullptr;
+    }
+
+    const auto found = items_by_hash_.find(key);
+    return found == items_by_hash_.end() ? nullptr : found->second;
+  }
+
+  [[gnu::always_inline]] T* Find(const HashedString& key) const {
     if (key.hash == 0) {
       return nullptr;
     }

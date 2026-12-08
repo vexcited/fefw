@@ -82,15 +82,21 @@ public:
     uint32_t index;
   };
 
+  // A node out of any list is linked to itself.
   struct ListNode {
-    ListNode* prev;
-    ListNode* next;
+    ListNode* prev = this;
+    ListNode* next = this;
   };
 
   struct AcquiredFrame {
     ListNode link;
-    size_t index;
-    Frame* frame;
+    size_t index = 0;
+    Frame* frame = nullptr;
+  };
+
+  struct BufferRequirements {
+    size_t size;
+    size_t alignment;
   };
 
   enum State : int32_t {
@@ -114,7 +120,7 @@ public:
   MovieResult RegisterVideoFrame(VideoFrame** frames, int count);
   MovieResult AcquireVideoFrame(VideoFrame** pOutFrame, int* pOutCount);
   MovieResult ReleaseVideoFrame(VideoFrame* frame);
-  size_t CalculateBufferRequirements(
+  BufferRequirements CalculateBufferRequirements(
     const nn::movie::MediaProperty* property) const;
 
   void HandleSyncPoint();
@@ -141,7 +147,7 @@ public:
   size_t m_FrameCount = 0;
   FixedQueue<Frame*, FrameCountMax> m_DecodingFrames;
   FixedQueue<Frame*, FrameCountMax> m_DecodedFrames;
-  ListNode m_AcquiredFrames = {&m_AcquiredFrames, &m_AcquiredFrames};
+  ListNode m_AcquiredFrames;
   AcquiredFrame m_AcquiredFramePool[FrameCountMax];
   // One bit per pool entry, set while the entry is in use.
   size_t m_AcquiredBitmapCount = 1;
@@ -151,10 +157,13 @@ public:
   bool m_IsRemoteMemoryEnabled = false;
   int32_t m_Width = 0;
   int32_t m_Height = 0;
-  int32_t m_Reserved[2] = {};
+  // The layout of the last decoded image, a change signals the format
+  // changed event.
+  int32_t m_Stride = 0;
+  int32_t m_AlignedHeight = 0;
   size_t m_InputBufferSize = 0;
   nn::Result m_LastResult = {};
-  nn::os::SdkMutexType m_Mutex = {};
+  mutable nn::os::SdkMutexType m_Mutex = {};
   State m_State = State_None;
 };
 

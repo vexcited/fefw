@@ -19,8 +19,6 @@ using timesrv::detail::service::ISystemClock;
 using timesrv::detail::service::ITimeZoneService;
 
 sf::SharedPointer<IStaticService> g_pStaticService;
-sf::SharedPointer<ITimeZoneService> g_pTimeZoneService;
-detail::SharedMemoryClientStorage g_SharedMemoryClient;
 
 namespace {
 
@@ -43,6 +41,14 @@ sf::SharedPointer<ISystemClock> g_pStandardLocalSystemClock;
 sf::SharedPointer<ISystemClock> g_pStandardNetworkSystemClock;
 sf::SharedPointer<ISystemClock> g_pEphemeralNetworkSystemClock;
 sf::SharedPointer<ISteadyClock> g_pStandardSteadyClock;
+
+}
+
+// The original registers the clocks between these two services.
+sf::SharedPointer<ITimeZoneService> g_pTimeZoneService;
+detail::SharedMemoryClientStorage g_SharedMemoryClient;
+
+namespace {
 
 detail::service::StaticServiceProviderClient& GetServiceProvider() {
   static detail::service::StaticServiceProviderClient s_Provider;

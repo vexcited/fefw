@@ -21,39 +21,47 @@ AbortSpecifier AlwaysReturnResultHandler(Result) {
 
 class FsContextManager {
 public:
-  FsContextManager()
-    : m_DefaultContext(DefaultResultHandler),
-      m_AutoAbortDisabledContext(AlwaysReturnResultHandler) {
+  FsContextManager() {
     NN_FS_ABORT_UNLESS_RESULT_SUCCESS(
       os::SdkAllocateTlsSlot(&m_TlsSlot, nullptr));
   }
 
-  const FsContext* GetCurrentThreadContext() const {
-    const FsContext* context =
-      reinterpret_cast<const FsContext*>(os::GetTlsValue(m_TlsSlot));
-    return context != nullptr ? context : &m_DefaultContext;
+  ~FsContextManager() {
+    os::FreeTlsSlot(m_TlsSlot);
   }
+
+  const FsContext* GetCurrentThreadContext() const;
 
   void SetCurrentThreadContext(const FsContext* context) {
     os::SetTlsValue(m_TlsSlot, reinterpret_cast<uintptr_t>(context));
   }
 
-  void SetDefaultResultHandler(ResultHandler handler) {
-    m_DefaultContext.SetHandler(handler != nullptr ? handler :
-      DefaultResultHandler);
-  }
-
-  const FsContext* GetAutoAbortDisabledContext() const {
-    return &m_AutoAbortDisabledContext;
-  }
+  void SetDefaultResultHandler(ResultHandler handler);
+  const FsContext* GetAutoAbortDisabledContext() const;
 
 private:
   os::TlsSlot m_TlsSlot;
-  FsContext m_DefaultContext;
-  FsContext m_AutoAbortDisabledContext;
 };
 
+// The two contexts are globals of their own, built after the slot.
 FsContextManager g_ContextManager;
+FsContext g_DefaultContext(DefaultResultHandler);
+FsContext g_AutoAbortDisabledContext(AlwaysReturnResultHandler);
+
+const FsContext* FsContextManager::GetCurrentThreadContext() const {
+  const FsContext* context =
+    reinterpret_cast<const FsContext*>(os::GetTlsValue(m_TlsSlot));
+  return context != nullptr ? context : &g_DefaultContext;
+}
+
+void FsContextManager::SetDefaultResultHandler(ResultHandler handler) {
+  g_DefaultContext.SetHandler(handler != nullptr ? handler :
+    DefaultResultHandler);
+}
+
+const FsContext* FsContextManager::GetAutoAbortDisabledContext() const {
+  return &g_AutoAbortDisabledContext;
+}
 
 }
 

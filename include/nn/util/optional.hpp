@@ -34,7 +34,14 @@ public:
     m_HasValue = true;
   }
 
-  ~optional() {}
+  // The SDK destructor destroys an engaged value.
+  ~optional() {
+    if constexpr (!std::is_trivially_destructible_v<T>) {
+      if (m_HasValue) {
+        m_Value.~T();
+      }
+    }
+  }
 
   optional& operator=(const T& value) {
     if constexpr (std::is_trivially_copyable_v<T>) {

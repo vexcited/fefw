@@ -21,7 +21,7 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(void);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern _UNKNOWN game_g_random_mutex;
 extern __int64* GameData_212c878[6];
@@ -303,7 +303,7 @@ __int64 game_gameui_anonymous_15d2540(__int64* a1, unsigned __int16* a2,
     v23_.v23[3] = 0xFFFF0006FFFF0005LL;
     v23_.v37 = 8;
     v23_.v24 = (_QWORD*)0xFFFF0008FFFF0007LL;
-    v10 = GameRoutine_a4dbe0(v9, "MID_Sys_ValueEmpty", 0);
+    v10 = GameRoutine_a4dbe0(v9, "MID_Sys_ValueEmpty", 0, v23_.v23);
     if (v10 != nullptr) {
       v11 = (__int64)v10;
       v12 = ui_LayoutAccessor_FindTextBox(a1, (__int64)"T_StockNum");

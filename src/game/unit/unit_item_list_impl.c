@@ -141,58 +141,64 @@ void* UnitItemList_70fee0(__int64 a1)
   __int64 v9;
   void* result;
   __int64 v11;
-  _QWORD v12[4];
-  _QWORD* v13;
-  _QWORD v14[4];
-  _QWORD* v15;
-  _QWORD v16[4];
-  _QWORD* v17;
+  struct {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
+  struct {
+    _QWORD v14[4];
+    _QWORD* v15;
+  } v14_;
+  struct {
+    _QWORD v16[4];
+    _QWORD* v17;
+  } v16_;
   __int64 v18;
 
-  v13 = v12;
-  v12[0] = GameData_1f92f08;
-  v12[1] = &v18;
-  v17 = v16;
-  v14[0] = GameData_1f93088;
-  v14[1] = v12;
-  v15 = v14;
-  v16[2] = v14;
+  v12_.v13 = v12_.v12;
+  v12_.v12[0] = GameData_1f92f08;
+  v12_.v12[1] = &v18;
+  v16_.v17 = v16_.v16;
+  v14_.v14[0] = GameData_1f93088;
+  v14_.v14[1] = v12_.v12;
+  v14_.v15 = v14_.v14;
+  v16_.v16[2] = v14_.v14;
   v18 = *game_g_empty_item_ptr;
-  v16[0] = GameData_1f92f88;
-  v16[1] = 13;
-  game_UnitItemList_EachItem(a1, v16);
-  if (v17 == v16) {
+  v16_.v16[0] = GameData_1f92f88;
+  v16_.v16[1] = 13;
+  game_UnitItemList_EachItem(a1, v16_.v16);
+  if (v16_.v17 == v16_.v16) {
     v1 = 32;
   }
   else {
-    if (v17 == nullptr) {
+    if (v16_.v17 == nullptr) {
       goto LABEL_6;
     }
     v1 = 40;
   }
-  (*(void (**)(__int64))(*v17 + v1))((__int64)v17);
+  (*(void (**)(__int64))(*v16_.v17 + v1))((__int64)v16_.v17);
 
 LABEL_6:
-  if (v15 == v14) {
+  if (v14_.v15 == v14_.v14) {
     v2 = 32;
   }
   else {
-    if (v15 == nullptr) {
+    if (v14_.v15 == nullptr) {
       goto LABEL_11;
     }
     v2 = 40;
   }
-  (*(void (**)(__int64))(*v15 + v2))((__int64)v15);
+  (*(void (**)(__int64))(*v14_.v15 + v2))((__int64)v14_.v15);
 
 LABEL_11:
-  if (v13 == v12) {
+  if (v12_.v13 == v12_.v12) {
     v3 = 32;
     goto LABEL_15;
   }
-  if (v13 != nullptr) {
+  if (v12_.v13 != nullptr) {
     v3 = 40;
   LABEL_15:
-    (*(void (**)(__int64))(*v13 + v3))((__int64)v13);
+    (*(void (**)(__int64))(*v12_.v13 + v3))((__int64)v12_.v13);
   }
   v4 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                              8LL * (unsigned __int16)v18) +

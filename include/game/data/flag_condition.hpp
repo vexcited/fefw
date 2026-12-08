@@ -38,9 +38,18 @@ public:
       key.text = text;
     }
 
+    Term(const HashedString& key, bool expected)
+      : key(key), expected(expected) {}
+
     HashedString key;
     bool expected;
   };
+
+  FlagCondition() = default;
+
+  explicit FlagCondition(const NameList& names) {
+    Append(names);
+  }
 
   [[gnu::noinline]] FlagCondition& Append(const NameList& names) {
     const size_t count = names.count;
@@ -57,6 +66,12 @@ public:
       keys_.emplace_back(Local<HashedString>{term.key});
     }
 
+    return *this;
+  }
+
+  FlagCondition& Add(const Term& term) {
+    terms_.push_back(term);
+    keys_.emplace_back(Local<HashedString>{term.key});
     return *this;
   }
 
@@ -117,6 +132,11 @@ public:
     }
 
     return *this;
+  }
+
+  void Clear() {
+    conditions_.clear();
+    keys_.clear();
   }
 
 private:

@@ -164,10 +164,14 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
   _QWORD* v15;
   _BYTE* v16;
   __int64 v17;
-  _BYTE v18[32];
-  _BYTE* v19;
-  _BYTE v20[32];
-  _BYTE* v21;
+  struct {
+    _BYTE v18[32];
+    _BYTE* v19;
+  } v18_;
+  struct {
+    _BYTE v20[32];
+    _BYTE* v21;
+  } v20_;
 
   v8 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v9 = fw_memory_HeapManager_Allocate_alt1(
@@ -193,14 +197,14 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
   v10 = *(_QWORD*)(a3 + 32);
   if (v10 != 0) {
     if (v10 == a3) {
-      v19 = v18;
-      (*(void (**)(__int64, _BYTE*))(*(_QWORD*)v10 + 24LL))(v10, v18);
+      v18_.v19 = v18_.v18;
+      (*(void (**)(__int64, _BYTE*))(*(_QWORD*)v10 + 24LL))(v10, v18_.v18);
       v12 = v9;
-      v11 = v19;
+      v11 = v18_.v19;
     }
     else {
       v11 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
-      v19 = v11;
+      v18_.v19 = v11;
       v12 = v9;
     }
     v15 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(*v8, 80, 16, 0);
@@ -208,9 +212,10 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
     v15[2] = v12;
     *v15 = GameData_1fc2718;
     if (v11 != nullptr) {
-      if (v11 == v18) {
+      if (v11 == v18_.v18) {
         v15[8] = v15 + 4;
-        (*(void (**)(_BYTE*))(*(_QWORD*)v11 + 24LL))(v11);
+        (*(void (**)(_BYTE*, _QWORD))(*(_QWORD*)v11 + 24LL))(v11,
+                                                             (_QWORD)(v15 + 4));
       }
       else {
         v15[8] = (*(__int64 (**)(_BYTE*))(*(_QWORD*)v11 + 16LL))(v11);
@@ -219,21 +224,21 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
     else {
       v15[8] = 0;
     }
-    v21 = v16;
-    GameRoutine_ad6d20_alt1(v9, a1, a2, v20);
-    if (v21 == v20) {
+    v20_.v21 = v16;
+    GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+    if (v20_.v21 == v20_.v20) {
       v17 = 32;
     }
     else {
-      if (v21 == nullptr) {
+      if (v20_.v21 == nullptr) {
         goto LABEL_17;
       }
       v17 = 40;
     }
-    (*(void (**)(__int64))(*(_QWORD*)v21 + v17))((__int64)v21);
+    (*(void (**)(__int64))(*(_QWORD*)v20_.v21 + v17))((__int64)v20_.v21);
   LABEL_17:
-    result = v19;
-    if (v19 != v18) {
+    result = v18_.v19;
+    if (v18_.v19 != v18_.v18) {
       goto LABEL_18;
     }
   LABEL_5:
@@ -243,10 +248,10 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
       return;
     }
   }
-  v21 = nullptr;
-  GameRoutine_ad6d20_alt1(v9, a1, a2, v20);
-  result = v21;
-  if (v21 == v20) {
+  v20_.v21 = nullptr;
+  GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+  result = v20_.v21;
+  if (v20_.v21 == v20_.v20) {
     goto LABEL_5;
   }
 LABEL_18:
@@ -280,10 +285,14 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
   _QWORD* v15;
   _BYTE* v16;
   __int64 v17;
-  _BYTE v18[32];
-  _BYTE* v19;
-  _BYTE v20[32];
-  _BYTE* v21;
+  struct {
+    _BYTE v18[32];
+    _BYTE* v19;
+  } v18_;
+  struct {
+    _BYTE v20[32];
+    _BYTE* v21;
+  } v20_;
 
   v8 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v9 = fw_memory_HeapManager_Allocate_alt1(
@@ -309,14 +318,14 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
   v10 = *(_QWORD*)(a3 + 32);
   if (v10 != 0) {
     if (v10 == a3) {
-      v19 = v18;
-      (*(void (**)(__int64, _BYTE*))(*(_QWORD*)v10 + 24LL))(v10, v18);
+      v18_.v19 = v18_.v18;
+      (*(void (**)(__int64, _BYTE*))(*(_QWORD*)v10 + 24LL))(v10, v18_.v18);
       v12 = v9;
-      v11 = v19;
+      v11 = v18_.v19;
     }
     else {
       v11 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
-      v19 = v11;
+      v18_.v19 = v11;
       v12 = v9;
     }
     v15 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(*v8, 80, 16, 0);
@@ -324,9 +333,10 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
     v15[2] = v12;
     *v15 = GameData_1fc2818;
     if (v11 != nullptr) {
-      if (v11 == v18) {
+      if (v11 == v18_.v18) {
         v15[8] = v15 + 4;
-        (*(void (**)(_BYTE*))(*(_QWORD*)v11 + 24LL))(v11);
+        (*(void (**)(_BYTE*, _QWORD))(*(_QWORD*)v11 + 24LL))(v11,
+                                                             (_QWORD)(v15 + 4));
       }
       else {
         v15[8] = (*(__int64 (**)(_BYTE*))(*(_QWORD*)v11 + 16LL))(v11);
@@ -335,21 +345,21 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
     else {
       v15[8] = 0;
     }
-    v21 = v16;
-    GameRoutine_ad6d20_alt1(v9, a1, a2, v20);
-    if (v21 == v20) {
+    v20_.v21 = v16;
+    GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+    if (v20_.v21 == v20_.v20) {
       v17 = 32;
     }
     else {
-      if (v21 == nullptr) {
+      if (v20_.v21 == nullptr) {
         goto LABEL_17;
       }
       v17 = 40;
     }
-    (*(void (**)(__int64))(*(_QWORD*)v21 + v17))((__int64)v21);
+    (*(void (**)(__int64))(*(_QWORD*)v20_.v21 + v17))((__int64)v20_.v21);
   LABEL_17:
-    result = v19;
-    if (v19 != v18) {
+    result = v18_.v19;
+    if (v18_.v19 != v18_.v18) {
       goto LABEL_18;
     }
   LABEL_5:
@@ -359,10 +369,10 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
       return;
     }
   }
-  v21 = nullptr;
-  GameRoutine_ad6d20_alt1(v9, a1, a2, v20);
-  result = v21;
-  if (v21 == v20) {
+  v20_.v21 = nullptr;
+  GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+  result = v20_.v21;
+  if (v20_.v21 == v20_.v20) {
     goto LABEL_5;
   }
 LABEL_18:

@@ -199,7 +199,7 @@ void SetVideoDecoderInitializeByRemoteMemoryEnabled(VideoDecoder* decoder,
 
 size_t CalculateVideoDecoderBufferRequirements(const VideoDecoder* decoder,
   const nn::movie::MediaProperty* property) {
-  return decoder->m_pImpl->CalculateBufferRequirements(property);
+  return decoder->m_pImpl->CalculateBufferRequirements(property).size;
 }
 
 void SetVideoDecoderDonatedMemory(VideoDecoder* decoder, void* memory,

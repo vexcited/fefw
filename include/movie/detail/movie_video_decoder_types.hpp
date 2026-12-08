@@ -76,7 +76,7 @@ void AcquireDecoderOutputBuffer(uint32_t* pOutIndex,
   nn::gs::NativeSyncHandle* pOutSyncHandle, VideoDecoderTypes* decoder);
 void ReleaseDecoderOutputBuffer(VideoDecoderTypes* decoder, uint32_t index,
   nn::gs::NativeSyncHandle syncHandle);
-void GetDecoderOutputBufferProperties(uint16_t* pOutWidth,
+nn::Result GetDecoderOutputBufferProperties(uint16_t* pOutWidth,
   uint16_t* pOutHeight, uint16_t* pOutStride, uint16_t* pOutAlignedHeight,
   nn::TimeSpan* pOutTimeStamp, bool* pOutIsEndOfStream,
   VideoDecoderTypes* decoder, uint32_t index);

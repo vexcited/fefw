@@ -6,6 +6,7 @@
 #include "game/facility/scene_base.hpp"
 #include "game/game_mode_data.hpp"
 #include "game/map/image.hpp"
+#include "game/map/map_random.hpp"
 #include "game/map/map_singletons.hpp"
 #include "game/map/situation.hpp"
 #include "game/map/stream.hpp"
@@ -42,11 +43,6 @@ public:
   void Serialize(Stream& stream) const;
 };
 
-class Random {
-public:
-  void Serialize(Stream& stream) const;
-};
-
 class AIValueFlags : public Singleton<AIValueFlags> {
 public:
   void Serialize(Stream& stream) const;
@@ -77,19 +73,6 @@ private:
 
   uint8_t unknown_00_[0x8];
   Entry units_[256];
-};
-
-class MapRandom {
-public:
-  static MapRandom instance_;
-
-  const Random& GetRandom() const {
-    return random_;
-  }
-
-private:
-  uint8_t unknown_00_[0x10];
-  Random random_;
 };
 
 namespace history {

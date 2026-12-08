@@ -79,7 +79,7 @@ bool game_facility_anonymous_ProcObeliskDepositoryLegionMenu_SortAndFilter_closu
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_211e8b8[4];
@@ -319,7 +319,7 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1)
   v23_.v23 = GameData_212e348 + 2;
   v23_.v24 = 0xFFFF0001FFFF0000LL;
   v23_.v41 = 8;
-  v9 = GameRoutine_a4dbe0(v7, v5, 0);
+  v9 = GameRoutine_a4dbe0(v7, v5, 0, &v23_.v23);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 =
@@ -348,7 +348,7 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v13 = GameRoutine_a4dbe0(v12, &GameData_1a9f09e, 0);
+  v13 = GameRoutine_a4dbe0(v12, &GameData_1a9f09e, 0, &v23_.v23);
   if (v13 != nullptr) {
     v14 = (__int64)v13;
     v15 =
@@ -377,7 +377,7 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v17 = GameRoutine_a4dbe0(v16, "MID_Sys_Fragment", 0);
+  v17 = GameRoutine_a4dbe0(v16, "MID_Sys_Fragment", 0, &v23_.v23);
   if (v17 != nullptr) {
     v18 = (__int64)v17;
     v19 =
@@ -444,15 +444,17 @@ game_facility_anonymous_ProcObeliskDepositoryLegionMenu_OnUnbindImpl(_QWORD* a1)
   __int64 v9;
   __int64 v10;
   __int64 result;
-  _QWORD v12[4];
-  _QWORD* v13;
+  struct {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
   __int64 v14;
 
   v3 = a1[29];
   v2 = a1[30];
-  v4 = v12;
-  v12[0] = GameData_211e058;
-  v13 = v12;
+  v4 = v12_.v12;
+  v12_.v12[0] = GameData_211e058;
+  v12_.v13 = v12_.v12;
   if (v2 == v3) {
     goto LABEL_12;
   }
@@ -466,11 +468,12 @@ game_facility_anonymous_ProcObeliskDepositoryLegionMenu_OnUnbindImpl(_QWORD* a1)
         goto LABEL_3;
       }
       v14 = v8;
-      if (v13 == nullptr) {
+      if (v12_.v13 == nullptr) {
         GameRoutine_60a310(0, v9);
       }
-      if (((*(__int64 (**)(_QWORD*, __int64*))(*v13 + 48LL))(v13, &v14) & 1) !=
-          0) {
+      if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
+                                                                  &v14) &
+           1) != 0) {
         break;
       }
       v3 = a1[29];
@@ -479,9 +482,9 @@ game_facility_anonymous_ProcObeliskDepositoryLegionMenu_OnUnbindImpl(_QWORD* a1)
   LABEL_3:
     ++v5;
   } while (v5 < (v2 - v3) >> 3);
-  v4 = v13;
-  if (v13 != v12) {
-    if (v13 != nullptr) {
+  v4 = v12_.v13;
+  if (v12_.v13 != v12_.v12) {
+    if (v12_.v13 != nullptr) {
       v10 = 40;
       goto LABEL_13;
     }
@@ -673,6 +676,7 @@ bool game_facility_anonymous_ProcObeliskDepositoryLegionMenu_SortAndFilter_closu
     int v35;
     int v36;
     char v37;
+    char gap21_[7];
   } v32_;
   struct {
     __int64* v38;
@@ -682,6 +686,7 @@ bool game_facility_anonymous_ProcObeliskDepositoryLegionMenu_SortAndFilter_closu
     int v41;
     int v42;
     char v43;
+    char gap21_[7];
   } v38_;
 
   v3 = *a2;

@@ -318,7 +318,8 @@ LABEL_31:
   }
   v66 = *(_QWORD*)(v27 + 24);
   *(_QWORD*)(v27 + 40) = v84;
-  (*(void (**)(__int64))(*(_QWORD*)v66 + 24LL))(v66);
+  (*(void (**)(_QWORD*, __int64))(*(_QWORD*)v66 + 24LL))(
+      v66, (__int64)(v84));
   (*(void (**)(_QWORD, __int64))(**(_QWORD**)(v27 + 24) + 96LL))(
       *(_QWORD*)(v27 + 24), a4);
   v67 = (*(__int64 (**)(__int64))(*(_QWORD*)as_g_thread_info + 72LL))(

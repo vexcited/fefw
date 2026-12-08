@@ -29,24 +29,27 @@ _QWORD* GameHr_178e880(__int64 a1)
   _QWORD* v2;
   __int64 v3;
   __int64 v4;
-  __int64 v6;
-  __int64 v7;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v6;
+    __int64 v7;
+  } v6_;
 
   v2 = (_QWORD*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 1184, 16, 0);
   v3 = *(_QWORD*)(a1 + 208);
-  v6 = 0;
-  v7 = 0;
+  v6_.v6 = 0;
+  v6_.v7 = 0;
   if (v3 != 0) {
     v4 = GameRoutine_1a0a0c0(v3);
-    v7 = v4;
+    v6_.v7 = v4;
     if (v4 != 0) {
-      v6 = *(_QWORD*)(a1 + 200);
+      v6_.v6 = *(_QWORD*)(a1 + 200);
     }
   }
   else {
     v4 = 0;
   }
-  GameRoutine_178bfa0((__int64)v2, a1, &v6);
+  GameRoutine_178bfa0((__int64)v2, a1, &v6_.v6);
   *v2 = GameData_20c7cf0;
   v2[22] = GameData_20c8238;
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),

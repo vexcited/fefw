@@ -48,7 +48,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char);
+char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 void GameRoutine_156c5d0(__int64, __int64, char);
@@ -149,7 +149,7 @@ __int64 ProcObeliskClearMergeMenu_Unknown85(__int64 a1)
       v9_.v27 = 8;
       v9_.v13 = -65529;
       v9_.v14 = -65528;
-      v6 = GameRoutine_a4dbe0(v5, "MID_Sys_SkillLv", 0);
+      v6 = GameRoutine_a4dbe0(v5, "MID_Sys_SkillLv", 0, &v9_.v9);
       if (v6 != nullptr) {
         v7 = (__int64)v6;
         v8 = ui_LayoutAccessor_FindTextBox(v3, (__int64)"T_Title");
@@ -242,52 +242,58 @@ __int64 ProcObeliskClearMergeMenu_Unknown100(__int64 a1)
   __int64 v1;
   __int64 v2;
   __int64 v3;
-  _QWORD v5[4];
-  _QWORD* v6;
-  _QWORD v7[4];
-  _QWORD* v8;
-  _QWORD v9[4];
-  _QWORD* v10;
+  struct {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } v7_;
+  struct {
+    _QWORD v9[4];
+    _QWORD* v10;
+  } v9_;
   const char* v11;
 
   v11 = "MID_SysMenu_Progress_Confirm";
-  v9[0] = GameData_1ffc230;
-  v6 = v5;
-  v10 = v9;
-  v8 = v7;
-  v7[0] = GameData_1ffc2b0;
-  v5[0] = GameData_1ffc2b0;
-  MapSortieMenu_871860(a1, &v11, v9, v7, v5);
-  if (v6 == v5) {
+  v9_.v9[0] = GameData_1ffc230;
+  v5_.v6 = v5_.v5;
+  v9_.v10 = v9_.v9;
+  v7_.v8 = v7_.v7;
+  v7_.v7[0] = GameData_1ffc2b0;
+  v5_.v5[0] = GameData_1ffc2b0;
+  MapSortieMenu_871860(a1, &v11, v9_.v9, v7_.v7, v5_.v5);
+  if (v5_.v6 == v5_.v5) {
     v1 = 32;
   }
   else {
-    if (v6 == nullptr) {
+    if (v5_.v6 == nullptr) {
       goto LABEL_6;
     }
     v1 = 40;
   }
-  (*(void (**)(__int64))(*v6 + v1))((__int64)v6);
+  (*(void (**)(__int64))(*v5_.v6 + v1))((__int64)v5_.v6);
 LABEL_6:
-  if (v8 == v7) {
+  if (v7_.v8 == v7_.v7) {
     v2 = 32;
   }
   else {
-    if (v8 == nullptr) {
+    if (v7_.v8 == nullptr) {
       goto LABEL_11;
     }
     v2 = 40;
   }
-  (*(void (**)(__int64))(*v8 + v2))((__int64)v8);
+  (*(void (**)(__int64))(*v7_.v8 + v2))((__int64)v7_.v8);
 LABEL_11:
-  if (v10 == v9) {
+  if (v9_.v10 == v9_.v9) {
     v3 = 32;
     goto LABEL_15;
   }
-  if (v10 != nullptr) {
+  if (v9_.v10 != nullptr) {
     v3 = 40;
   LABEL_15:
-    (*(void (**)(__int64))(*v10 + v3))((__int64)v10);
+    (*(void (**)(__int64))(*v9_.v10 + v3))((__int64)v9_.v10);
   }
   return 12;
 }
@@ -297,52 +303,58 @@ __int64 ProcObeliskClearMergeMenu_Unknown101(__int64 a1)
   __int64 v1;
   __int64 v2;
   __int64 v3;
-  _QWORD v5[4];
-  _QWORD* v6;
-  _QWORD v7[4];
-  _QWORD* v8;
-  _QWORD v9[4];
-  _QWORD* v10;
+  struct {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } v7_;
+  struct {
+    _QWORD v9[4];
+    _QWORD* v10;
+  } v9_;
   const char* v11;
 
   v11 = "MID_SysMenu_Progress_Confirm";
-  v9[0] = GameData_1ffc230;
-  v6 = v5;
-  v10 = v9;
-  v8 = v7;
-  v7[0] = GameData_1ffc2b0;
-  v5[0] = GameData_1ffc2b0;
-  MapSortieMenu_871860(a1, &v11, v9, v7, v5);
-  if (v6 == v5) {
+  v9_.v9[0] = GameData_1ffc230;
+  v5_.v6 = v5_.v5;
+  v9_.v10 = v9_.v9;
+  v7_.v8 = v7_.v7;
+  v7_.v7[0] = GameData_1ffc2b0;
+  v5_.v5[0] = GameData_1ffc2b0;
+  MapSortieMenu_871860(a1, &v11, v9_.v9, v7_.v7, v5_.v5);
+  if (v5_.v6 == v5_.v5) {
     v1 = 32;
   }
   else {
-    if (v6 == nullptr) {
+    if (v5_.v6 == nullptr) {
       goto LABEL_6;
     }
     v1 = 40;
   }
-  (*(void (**)(__int64))(*v6 + v1))((__int64)v6);
+  (*(void (**)(__int64))(*v5_.v6 + v1))((__int64)v5_.v6);
 LABEL_6:
-  if (v8 == v7) {
+  if (v7_.v8 == v7_.v7) {
     v2 = 32;
   }
   else {
-    if (v8 == nullptr) {
+    if (v7_.v8 == nullptr) {
       goto LABEL_11;
     }
     v2 = 40;
   }
-  (*(void (**)(__int64))(*v8 + v2))((__int64)v8);
+  (*(void (**)(__int64))(*v7_.v8 + v2))((__int64)v7_.v8);
 LABEL_11:
-  if (v10 == v9) {
+  if (v9_.v10 == v9_.v9) {
     v3 = 32;
     goto LABEL_15;
   }
-  if (v10 != nullptr) {
+  if (v9_.v10 != nullptr) {
     v3 = 40;
   LABEL_15:
-    (*(void (**)(__int64))(*v10 + v3))((__int64)v10);
+    (*(void (**)(__int64))(*v9_.v10 + v3))((__int64)v9_.v10);
   }
   return 12;
 }

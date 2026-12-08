@@ -27,6 +27,10 @@ public:
   void Finalize();
   void ReadBuffer(void* buffer) const;
 
+  nn::codec::VideoDecoderImagePoolType* GetPool() {
+    return &m_Pool;
+  }
+
 private:
   nn::codec::VideoDecoderImagePoolType m_Pool;
   uint64_t m_Reserved;

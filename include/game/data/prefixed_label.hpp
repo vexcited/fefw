@@ -26,6 +26,11 @@ public:
     return *this;
   }
 
+  PrefixedLabel& Set(const char* text) {
+    Assign(text);
+    return *this;
+  }
+
   void Clear() {
     key_ = HashedString();
     text_.clear();

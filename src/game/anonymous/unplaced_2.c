@@ -1537,9 +1537,11 @@ __int64 game_anonymous_19b6150(__int64 a1)
   __int64 v9;
   __int64 v10;
   __int64* v11;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     __int64* v13;
     __int64 v14;
+    char gap16_[184];
   } v13_;
   unsigned int v15;
 

@@ -39,12 +39,6 @@ struct JobRow : RowReader<JobData> {
   }
 };
 
-// Jobs whose link at 0x18 holds a mount at 0x458 keep their mounted form.
-struct JobLink {
-  uint8_t unknown_00_[0x458];
-  const void* mount;
-};
-
 bool IsMountFixed(const JobData* job) {
   return JobRow::Read<const JobLink*>(job, 0x18)->mount != nullptr;
 }

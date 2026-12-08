@@ -16,11 +16,15 @@ struct SoundOption {
   bool isArchiveEnabled(const char* name);
 };
 
+// What the lookup gives back, 56 bytes it writes through x8.
 struct LanguageInfo {
   std::string name;
   uint8_t reserved0[12];
   int value;
+  uint8_t reserved1[16];
 };
+
+static_assert(sizeof(LanguageInfo) == 0x38);
 
 class FileIndex {
 public:

@@ -222,6 +222,8 @@ extern void (*pfnc_nvnSamplerPoolFinalize)(NVNsamplerPool* pool);
 extern void (*pfnc_nvnTextureFinalize)(NVNtexture* texture);
 extern void (*pfnc_nvnTextureSetDebugLabel)(NVNtexture* texture,
   const char* label);
+extern void (*pfnc_nvnTextureViewSetFormat)(NVNtextureView* view,
+  int format);
 
 using NVNdebugCallback = void (*)(int source, int type, int id, int severity,
   const char* message, void* userData);
@@ -577,6 +579,10 @@ inline void nvnTextureFinalize(NVNtexture* texture) {
 
 inline void nvnTextureSetDebugLabel(NVNtexture* texture, const char* label) {
   pfnc_nvnTextureSetDebugLabel(texture, label);
+}
+
+inline void nvnTextureViewSetFormat(NVNtextureView* view, int format) {
+  pfnc_nvnTextureViewSetFormat(view, format);
 }
 
 inline void nvnDeviceBuilderSetDefaults(NVNdeviceBuilder* builder) {

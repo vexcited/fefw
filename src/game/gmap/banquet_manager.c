@@ -61,7 +61,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-__int64 game_Unit_GetParam(__int64);
+__int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParam_alt1(_QWORD, _QWORD,
                                 _QWORD) __asm__("game_Unit_GetParam");
 __int64 game_Unit_OnHpChanged(_QWORD);
@@ -166,7 +166,7 @@ __int64 BanquetManager_96a420(__int64 a1, __int64 a2)
       v7 = BanquetManager_96af60(a1, v6, (__int64)v28, v27);
       v8 = *(__int16*)(v6 + 492);
       LOBYTE(v32_.v32) = 0;
-      v9 = v7 + v8 - game_Unit_GetParam(v6);
+      v9 = v7 + v8 - game_Unit_GetParam(v6, (_QWORD)&(unsigned char){0}, 1);
       if (v9 < v5) {
         v5 = v9;
       }
@@ -222,7 +222,7 @@ __int64 BanquetManager_96a420(__int64 a1, __int64 a2)
       v18 = *v14++;
       LOBYTE(v32_.v32) = 0;
       v19 = v16 + *(__int16*)(v18 + 492);
-      v20 = v19 - game_Unit_GetParam(v18);
+      v20 = v19 - game_Unit_GetParam(v18, (_QWORD)&(unsigned char){0}, 1);
       if (v20 < v17) {
         v17 = v20;
       }
@@ -1764,7 +1764,7 @@ bool game_gmap_BanquetManager_Exec(__int64 a1, __int64 a2)
         v13 = *(__int16*)(v10 + 492);
         LOBYTE(v28_.v28[0]) = 0;
         v14 = v11 + v13;
-        v15 = game_Unit_GetParam(v10);
+        v15 = game_Unit_GetParam(v10, (_QWORD)&(unsigned char){0}, 1);
         if (*(_WORD*)(v10 + 494) != 0 && v14 != *(__int16*)(v10 + 494)) {
           *(_WORD*)(v10 + 494) = 0;
         }
@@ -2192,8 +2192,10 @@ __int64 game_gmap_BanquetManager_GetUnits_lambda1_Invoke(__int64 a1,
   __int64 v9;
   __int64 v10;
   __int64 v11;
-  _QWORD v12[4];
-  _QWORD* v13;
+  struct {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
 
   result = *a2;
   v4 = *(_QWORD*)(*GameData_212c790 + 8);
@@ -2238,21 +2240,21 @@ __int64 game_gmap_BanquetManager_GetUnits_lambda1_Invoke(__int64 a1,
   }
 LABEL_15:
   v10 = *(_QWORD*)(a1 + 8);
-  v13 = v12;
-  v12[0] = GameData_1fb0900;
-  v12[1] = v10;
-  Troop_133ed80(result, v12);
-  result = (__int64)v13;
-  if (v13 == v12) {
+  v12_.v13 = v12_.v12;
+  v12_.v12[0] = GameData_1fb0900;
+  v12_.v12[1] = v10;
+  Troop_133ed80(result, v12_.v12);
+  result = (__int64)v12_.v13;
+  if (v12_.v13 == v12_.v12) {
     v11 = 32;
   }
   else {
-    if (v13 == nullptr) {
+    if (v12_.v13 == nullptr) {
       return result;
     }
     v11 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v13 + v11))((__int64)v13);
+  return (*(__int64 (**)(__int64))(*v12_.v13 + v11))((__int64)v12_.v13);
 }
 
 __int64 game_gmap_BanquetManager_Exec_lambda0_Invoke(__int64 a1,

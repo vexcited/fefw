@@ -627,7 +627,8 @@ _QWORD* game_TransporterConst_List_Impl_EachData(_QWORD* result, __int64 a2,
             if (v12_.v14 == nullptr) {
               goto LABEL_21;
             }
-            (*(void (**)(_QWORD*))(*v12_.v14 + 48LL))(v12_.v14);
+            (*(void (**)(_QWORD*, __int64))(*v12_.v14 + 48LL))(v12_.v14,
+                (__int64)a2);
           }
           v5 += 12;
           if (v6 == v5) {
@@ -654,7 +655,8 @@ _QWORD* game_TransporterConst_List_Impl_EachData(_QWORD* result, __int64 a2,
             LABEL_21:
               GameRoutine_60a310_alt1();
             }
-            (*(void (**)(_QWORD*))(*v12_.v14 + 48LL))(v12_.v14);
+            (*(void (**)(_QWORD*, __int64))(*v12_.v14 + 48LL))(v12_.v14,
+                (__int64)a2);
           }
           ++v8;
           v10 += 12;
@@ -1044,23 +1046,27 @@ __int64 TransporterConst_89cc80(unsigned __int8 a1, __int64 a2)
   __int64 v7;
   __int64 v8;
   __int64 v9;
-  _QWORD v11[4];
-  _QWORD* v12;
-  _QWORD v13[4];
-  _QWORD* v14;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
+  struct {
+    _QWORD v13[4];
+    _QWORD* v14;
+  } v13_;
   unsigned int v15;
 
   v15 = 0;
   v2 = *(_QWORD*)(game_TransporterConst_List_instance_ + 8);
-  v11[0] = GameData_1fa7ec0;
-  v11[1] = &v15;
+  v11_.v11[0] = GameData_1fa7ec0;
+  v11_.v11[1] = &v15;
   v3 = a1;
-  v4 = v13;
-  v12 = v11;
-  v13[2] = v11;
-  v13[0] = GameData_1fa80c0;
-  v13[1] = v3;
-  v14 = v13;
+  v4 = v13_.v13;
+  v11_.v12 = v11_.v11;
+  v13_.v13[2] = v11_.v11;
+  v13_.v13[0] = GameData_1fa80c0;
+  v13_.v13[1] = v3;
+  v13_.v14 = v13_.v13;
   v5 = *(unsigned int*)(v2 + 80);
   if ((int)v5 < 1) {
     goto LABEL_10;
@@ -1070,34 +1076,34 @@ __int64 TransporterConst_89cc80(unsigned __int8 a1, __int64 a2)
   do {
     a2 = *(_QWORD*)(v2 + 8) + v6;
     if (*(_WORD*)(a2 + 2) != 0) {
-      if (v14 == nullptr) {
+      if (v13_.v14 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      (*(void (**)(_QWORD*))(*v14 + 48LL))(v14);
+      (*(void (**)(_QWORD*))(*v13_.v14 + 48LL))(v13_.v14);
     }
     v6 += 12;
   } while (v7 != v6);
-  v4 = v14;
-  if (v14 == v13) {
+  v4 = v13_.v14;
+  if (v13_.v14 == v13_.v13) {
   LABEL_10:
     v8 = 32;
   }
   else {
-    if (v14 == nullptr) {
+    if (v13_.v14 == nullptr) {
       goto LABEL_12;
     }
     v8 = 40;
   }
   (*(void (**)(_QWORD*, __int64))(*v4 + v8))(v4, a2);
 LABEL_12:
-  if (v12 == v11) {
+  if (v11_.v12 == v11_.v11) {
     v9 = 32;
     goto LABEL_16;
   }
-  if (v12 != nullptr) {
+  if (v11_.v12 != nullptr) {
     v9 = 40;
   LABEL_16:
-    (*(void (**)(_QWORD*, __int64))(*v12 + v9))(v12, a2);
+    (*(void (**)(_QWORD*, __int64))(*v11_.v12 + v9))(v11_.v12, a2);
   }
   return v15;
 }
@@ -1108,26 +1114,28 @@ __int64 game_TransporterConst_List_Impl_GetStock(unsigned __int16* a1)
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  _QWORD v6[4];
-  _QWORD* v7;
+  struct {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
   unsigned int v8;
 
   v8 = 0;
   v1 = *a1;
   v2 = *(_QWORD*)(game_TransporterConst_List_instance_ + 8);
   v3 = *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8 * v1);
-  v7 = v6;
-  v6[0] = GameData_1fa7f40;
-  v6[1] = &v8;
-  game_TransporterConst_List_Impl_EachData_alt1(v2, v3, v6);
-  if (v7 == v6) {
+  v6_.v7 = v6_.v6;
+  v6_.v6[0] = GameData_1fa7f40;
+  v6_.v6[1] = &v8;
+  game_TransporterConst_List_Impl_EachData_alt1(v2, v3, v6_.v6);
+  if (v6_.v7 == v6_.v6) {
     v4 = 32;
     goto LABEL_5;
   }
-  if (v7 != nullptr) {
+  if (v6_.v7 != nullptr) {
     v4 = 40;
   LABEL_5:
-    (*(void (**)(__int64))(*v7 + v4))((__int64)v7);
+    (*(void (**)(__int64))(*v6_.v7 + v4))((__int64)v6_.v7);
   }
   return v8;
 }
@@ -1483,8 +1491,10 @@ void game_TransporterConst_List_Impl_UpdateMerge_closure_Invoke(
   unsigned __int64* v5;
   float* v6;
   _QWORD* v8;
-  unsigned __int64 v9[4];
-  unsigned __int64* v10;
+  struct {
+    unsigned __int64 v9[4];
+    unsigned __int64* v10;
+  } v9_;
 
   v4 = *(
       _QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * a2[2]) +
@@ -1495,15 +1505,15 @@ void game_TransporterConst_List_Impl_UpdateMerge_closure_Invoke(
       0) {
     v5 = *(unsigned __int64**)(v4 + 600);
     if (v5 != nullptr) {
-      v9[2] = v2;
-      v9[3] = v3;
+      v9_.v9[2] = v2;
+      v9_.v9[3] = v3;
       v6 = *(float**)(a1 + 8);
-      v9[0] = *v5;
-      v10 = v9;
-      v8 = game_89d820(v6, v9, (__int64)std___1_piecewise_construct_ptr,
-                       (__int64**)&v10);
-      LODWORD(v10) = *a2;
-      GameRoutine_6e5900_alt1(v8 + 3, &v10);
+      v9_.v9[0] = *v5;
+      v9_.v10 = v9_.v9;
+      v8 = game_89d820(v6, v9_.v9, (__int64)std___1_piecewise_construct_ptr,
+                       (__int64**)&v9_.v10);
+      LODWORD(v9_.v10) = *a2;
+      GameRoutine_6e5900_alt1(v8 + 3, &v9_.v10);
     }
   }
 }

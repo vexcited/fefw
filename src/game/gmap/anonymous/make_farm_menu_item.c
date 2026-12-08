@@ -49,12 +49,18 @@ __int64 game_gmap_anonymous_MakeFarmMenuItem_ACall(__int64 a1)
   __int64 v22;
   unsigned int v23;
   __int64* v24;
-  _QWORD v25[4];
-  _QWORD* v26;
-  _QWORD v27[4];
-  _QWORD* v28;
-  _QWORD v29[4];
-  _QWORD* v30;
+  struct {
+    _QWORD v25[4];
+    _QWORD* v26;
+  } v25_;
+  struct {
+    _QWORD v27[4];
+    _QWORD* v28;
+  } v27_;
+  struct {
+    _QWORD v29[4];
+    _QWORD* v30;
+  } v29_;
   const char* v31;
 
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1) & 1) == 0) {
@@ -103,54 +109,55 @@ LABEL_10:
   v15 = Impl_13261c0(*(_QWORD*)v6);
   v16 = *(_QWORD*)(a1 + 8);
   v17 = "MID_Gmap_MakeFarm_Confirm";
-  v26 = v25;
+  v25_.v26 = v25_.v25;
   if (v15 == 14) {
     v17 = "MID_Gmap_ReMakeFarm_Confirm";
   }
   v31 = v17;
-  v29[0] = GameData_20941e8;
-  v29[1] = a1;
+  v29_.v29[0] = GameData_20941e8;
+  v29_.v29[1] = a1;
   if (*(_QWORD*)(v16 + 152) != 0) {
     v18 = *(_QWORD*)(v16 + 152);
   }
   else {
     v18 = v16;
   }
-  v30 = v29;
-  v28 = v27;
-  v27[0] = GameData_2094268;
-  v25[0] = GameData_2094268;
-  v19 = ProcObeliskDepositoryRideMenu_9d0620(v18, &v31, v29, v27, v25);
-  if (v26 == v25) {
+  v29_.v30 = v29_.v29;
+  v27_.v28 = v27_.v27;
+  v27_.v27[0] = GameData_2094268;
+  v25_.v25[0] = GameData_2094268;
+  v19 = ProcObeliskDepositoryRideMenu_9d0620(v18, &v31, v29_.v29, v27_.v27,
+                                             v25_.v25);
+  if (v25_.v26 == v25_.v25) {
     v20 = 32;
   }
   else {
-    if (v26 == nullptr) {
+    if (v25_.v26 == nullptr) {
       goto LABEL_27;
     }
     v20 = 40;
   }
-  (*(void (**)(__int64))(*v26 + v20))((__int64)v26);
+  (*(void (**)(__int64))(*v25_.v26 + v20))((__int64)v25_.v26);
 LABEL_27:
-  if (v28 == v27) {
+  if (v27_.v28 == v27_.v27) {
     v21 = 32;
   }
   else {
-    if (v28 == nullptr) {
+    if (v27_.v28 == nullptr) {
       goto LABEL_32;
     }
     v21 = 40;
   }
-  (*(void (**)(__int64))(*v28 + v21))((__int64)v28);
+  (*(void (**)(__int64))(*v27_.v28 + v21))((__int64)v27_.v28);
 LABEL_32:
-  if (v30 == v29) {
+  if (v29_.v30 == v29_.v29) {
     v22 = 32;
     goto LABEL_36;
   }
-  if (v30 != nullptr) {
+  if (v29_.v30 != nullptr) {
     v22 = 40;
   LABEL_36:
-    (*(void (**)(__int64))(*v30 + v22))((__int64)v30);
+    (*(void (**)(__int64))(*v29_.v30 + v22))((__int64)v29_.v30);
   }
   v23 = *(_DWORD*)(a1 + 40);
   if ((v23 & 0x80000000) != 0) {

@@ -17,7 +17,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char);
+char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212c780;
 extern __int64* GameData_212ceb0;
 extern __int64* GameData_212e348;
@@ -185,7 +185,8 @@ void LegionDialog_Unknown135(__int64 a1)
         v64_.v64 = (__int64)(GameData_212e348 + 2);
         v64_.v65 = (char*)0xFFFF0001FFFF0000LL;
         v64_.v82 = 8;
-        v16 = GameRoutine_a4dbe0(v14, "MID_LegionDispatchMenu_Deployed", 0);
+        v16 = GameRoutine_a4dbe0(v14, "MID_LegionDispatchMenu_Deployed", 0,
+                                 &v64_.v64);
         if (v16 != nullptr) {
           v17 = (__int64)v16;
           v18 = ui_LayoutAccessor_FindTextBox(v6, "T_Title");
@@ -213,7 +214,7 @@ void LegionDialog_Unknown135(__int64 a1)
         v64_.v64 = (__int64)v15;
         v64_.v65 = (char*)0xFFFF0001FFFF0000LL;
         v64_.v82 = 8;
-        v20 = GameRoutine_a4dbe0(v19, "MID_Menu_Own", 0);
+        v20 = GameRoutine_a4dbe0(v19, "MID_Menu_Own", 0, &v64_.v64);
         if (v20 == nullptr) {
           goto LABEL_34;
         }
@@ -267,7 +268,7 @@ void LegionDialog_Unknown135(__int64 a1)
           v64_.v82 = 8;
           v64_.v68 = -65529;
           v64_.v69 = -65528;
-          v31 = GameRoutine_a4dbe0(v30, v29, 0);
+          v31 = GameRoutine_a4dbe0(v30, v29, 0, &v64_.v64);
           if (v31 != nullptr) {
             v32 = (__int64)v31;
             v33 = ui_LayoutAccessor_FindTextBox(v6, "T_Help");
@@ -310,7 +311,7 @@ void LegionDialog_Unknown135(__int64 a1)
         v64_.v82 = 8;
         v64_.v68 = -65529;
         v64_.v69 = -65528;
-        v25 = GameRoutine_a4dbe0(v24, v11, 0);
+        v25 = GameRoutine_a4dbe0(v24, v11, 0, &v64_.v64);
         if (v25 == nullptr) {
           goto LABEL_34;
         }
@@ -477,7 +478,7 @@ LABEL_52:
       v64_.v82 = 8;
       v64_.v68 = -65529;
       v64_.v69 = -65528;
-      v58 = GameRoutine_a4dbe0(v57, "MID_Shop_Aquisition", 0);
+      v58 = GameRoutine_a4dbe0(v57, "MID_Shop_Aquisition", 0, &v64_.v64);
       if (v58 != nullptr) {
         v59 = (__int64)v58;
         v60 = ui_LayoutAccessor_FindTextBox(v37, "T_Txt");

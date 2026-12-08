@@ -12,7 +12,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_IsVibrationEnabled(_QWORD);
-__int64 game_menu_BasicMenu_Unknown16defa0(void);
+__int64 game_menu_BasicMenu_Unknown16defa0(__int64);
 __int64 game_menu_SubMenu_Unknown96(void);
 extern _UNKNOWN GameData_1a96902;
 extern __int64 (*game_menu_anonymous_SubArtsMenuItem_vtable[])();
@@ -180,7 +180,8 @@ __int64 UnitSubMenu_Unknown128(__int64 result)
     if (v11 != 0) {
       if (v11 == v1 + 1152) {
         *(_QWORD*)(v10 + 192) = v10 + 160;
-        (*(void (**)(__int64))(*(_QWORD*)v11 + 24LL))(v11);
+        (*(void (**)(_QWORD*, __int64))(*(_QWORD*)v11 + 24LL))(
+            v11, (__int64)(v10 + 160));
       }
       else {
         *(_QWORD*)(v10 + 192) =
@@ -334,7 +335,7 @@ __int64 UnitSubMenu_Unknown142(__int64 a1, __int64 a2)
       }
     }
   }
-  return game_menu_BasicMenu_Unknown16defa0();
+  return game_menu_BasicMenu_Unknown16defa0(a1);
 }
 
 #pragma GCC visibility pop

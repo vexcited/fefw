@@ -245,8 +245,11 @@ __n128 GameHr_f91fa0(__int64 a1)
   __int64 v17;
   __n128 result;
   __int64 v19;
-  __int64 v20;
-  __int64 v21;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v20;
+    __int64 v21;
+  } v20_;
 
   v2 = (_QWORD**)GameData_212dbf0[0];
   v3 = *(_QWORD*)GameData_212dbf0[0];
@@ -305,13 +308,13 @@ LABEL_9:
   *((_QWORD*)&v15 + 1) = DWORD2(v9);
   *(_OWORD*)(v7 + 32) = v12;
   *(_OWORD*)(v7 + 48) = v15;
-  v20 = v7 + 32;
-  v21 = v7;
+  v20_.v20 = v7 + 32;
+  v20_.v21 = v7;
   v17 = *(_QWORD*)GameData_212dc38[0];
   atomic_fetch_add_explicit(v11, 1u, memory_order_relaxed);
-  GameRoutine_d1ff20(v17, &v20, 1);
-  v19 = v21;
-  if (v21 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v21 + 8),
+  GameRoutine_d1ff20(v17, &v20_.v20, 1);
+  v19 = v20_.v21;
+  if (v20_.v21 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v20_.v21 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v19 + 16LL))(v19);
     result = GameRoutine_1a09c50(v19);
