@@ -35124,7 +35124,7 @@ ba01d0,584,verified,src/gfx/flow/task_pass_nodes_impl.c,TaskPassNodes_ba01d0
 ba0420,1396,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupPostProcessPass2
 ba09c0,1140,verified,src/gfx/flow/task_pass_nodes_impl.c,TaskPassNodes_ba09c0
 ba0e40,1924,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupPostProcessPass4
-ba1640,1352,verified,src/gfxa/unplaced_7.c,gfxa_ba1640
+ba1640,4336,verified,src/gfxa/unplaced_7.c,gfxa_ba1640
 ba2a10,1132,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupPreDoFPass
 ba2e90,576,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupDLSSPass
 ba30e0,536,verified,src/gfxa/main_pass_image_process.c,gfxa_MainPassImageProcess_SetupDepthUpscalePass
@@ -36846,7 +36846,7 @@ c00c50,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 c00c60,88,verified,src/game/templates/smart_pointer.cpp,_ZNSt3__110shared_ptrIN4game11UnrecoveredILj5EEEED2B8nn210108Ev
 c00cc0,276,verified,src/wld/grass_loader.c,wld_GrassLoader_GrassLoader
 c00de0,340,verified,src/game/unnamed/b010_0.c,GameHr_c00de0
-c00fc0,5120,verified,src/wld/unplaced_8.c,wld_c00fc0
+c00fc0,5936,verified,src/wld/unplaced_8.c,wld_c00fc0
 c032b0,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 c03400,3892,verified,src/wld/unplaced_4.c,wld_c03400
 c04760,1120,verified,src/wld/grass_module.c,GrassModule_Destructor
@@ -49515,7 +49515,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10118b0,424,verified,src/game/cmdbtl/unplaced_10.c,game_cmdbtl_10118b0
 1011a60,476,verified,src/game/cmdbtl/field.c,Field_Destructor
 1011c40,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1011c40
-1011ca0,144,verified,src/memory/unplaced_7.c,memory_1011ca0
+1011ca0,176,verified,src/memory/unplaced_7.c,memory_1011ca0
 1012ce0,236,verified,src/game/cmdbtl/field.c,Field_1012ce0
 1012de0,296,verified,src/game/cmdbtl/field.c,Field_1012de0
 1012f40,316,verified,src/game/cmdbtl/field.c,Field_1012f40
@@ -57838,7 +57838,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1290d40,1356,verified,src/game/unplaced_7.c,game_1290d40
 1291360,1488,verified,src/game/ai_think.c,game_AIThink_GetSpecialEnhancementScore
 1292300,1400,verified,src/game/unnamed/b017_3.c,GameHr_1292300
-1292980,2452,verified,src/game/unnamed/r007_0.c,GameHr_1292980
+1292980,3036,verified,src/game/unnamed/r007_0.c,GameHr_1292980
 1294280,1408,verified,src/game/unnamed/b017_3.c,GameHr_1294280
 12948a0,1456,verified,src/game/unnamed/b017_1.c,GameHr_12948a0
 1294f20,1984,verified,src/game/unplaced_7.c,game_1294f20

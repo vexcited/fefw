@@ -7502,8 +7502,9 @@ __int64 GameHr_5db970(__int64 result)
     if (v1 != 0) {
       *(_BYTE*)(v1 + 32) = 0;
       v2 = result;
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)(*(_QWORD*)result + 2088LL) +
-                                         24LL))(*(_QWORD*)result + 2088LL);
+      result = (*(__int64 (**)(__int64, __int64))(
+          *(_QWORD*)(*(_QWORD*)result + 2088LL) + 24LL))(
+          *(_QWORD*)result + 2088LL, v1);
       *(_QWORD*)(*(_QWORD*)v2 + 1048LL) = 0;
     }
   }
