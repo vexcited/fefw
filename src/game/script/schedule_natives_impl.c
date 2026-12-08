@@ -129,7 +129,7 @@ void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 ScheduleNatives_86a070(__int64 a1, int a2, long double a3);
+__int64 ScheduleNatives_86a070(__int64 a1, int a2);
 _QWORD* ScheduleNatives_11c0b80(unsigned __int8* a1, __int64 a2, char a3,
                                 char a4, __int64 a5);
 
@@ -310,10 +310,11 @@ __int64 ScheduleNatives_869ec0()
   return 1;
 }
 
-__int64 ScheduleNatives_86a070(__int64 a1, int a2, long double a3)
+__int64 ScheduleNatives_86a070(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  long double a3;
   int v5;
   int v6;
   float v7;

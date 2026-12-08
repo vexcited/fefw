@@ -82,8 +82,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
 float powf(float, float);
-float32x4_t game_templates_a56ac0(_BYTE*, float32x4_t result, long double,
-                                  long double, long double);
+float32x4_t game_templates_a56ac0(_BYTE*, long double, long double,
+                                  long double);
 int* GameHr_15a8170(int* result, int*, int*, int*);
 int memcmp(__int64, __int64, unsigned __int64);
 int8x16_t* llvm_libcxx_21_libcxx_include___vector_a57200(int8x16_t* result,
@@ -502,7 +502,7 @@ void llvm_libcxx_21_libcxx_include___vector_a58fe0(
         v24 = *(_BYTE**)(a1 + 8);
       }
       while (v23 != v24) {
-        a5 = game_templates_a56ac0(v23, a5, a6, a7, a8);
+        a5 = game_templates_a56ac0(v23, a6, a7, a8);
         v23 += 176;
       }
       *(_BYTE*)(a1 + 37) = 0;
@@ -529,7 +529,7 @@ void llvm_libcxx_21_libcxx_include___vector_a58fe0(
                                 *(float*)(a1 + 28), *(float*)(a1 + 32),
                                 *(double*)&a8, COERCE_AS(double, a9), a10);
         }
-        a5 = game_templates_a56ac0((_BYTE*)v10, a5, a6, a7, a8);
+        a5 = game_templates_a56ac0((_BYTE*)v10, a6, a7, a8);
         v10 += 176;
       } while (v10 != v11);
     }

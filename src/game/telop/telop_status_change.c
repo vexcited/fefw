@@ -18,7 +18,7 @@ __int64 TelopStatusChange_Unknown34(__int64 a1);
 __int64 TelopStatusChange_Unknown35(__int64 result);
 __int64 TelopStatusChange_Unknown39_alt1(
     __int64 result, long double a2) __asm__("TelopStatusChange_Unknown39");
-__int64 TelopStatusChange_Unknown2(__int64 a1, long double a2);
+__int64 TelopStatusChange_Unknown2(__int64 a1);
 __int64 TelopStatusChange_Destructor_alt1(__int64 a1) __asm__(
     "TelopStatusChange_Destructor");
 __int64 TelopStatusChange_DeletingDestructor_alt1(__int64 a1) __asm__(
@@ -934,8 +934,9 @@ unsigned __int64 TelopStatusChange_Unknown39(unsigned __int64 result)
   return result;
 }
 
-__int64 TelopStatusChange_Unknown2(__int64 a1, long double a2)
+__int64 TelopStatusChange_Unknown2(__int64 a1)
 {
+  long double a2;
   __int64 v3;
   __int64 v4;
   int v5;

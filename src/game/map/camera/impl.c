@@ -19,16 +19,16 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 Impl_Destructor_7c2110(__int64 a1);
 __int64 Impl_DeletingDestructor_7c21c0(__int64 a1);
 __int64 Camera_7c0d80(__int64);
-__int64 game_map_camera_7c1bb0(__int64 a1, __int64 a2, long double a3,
-                               long double a4);
+__int64 game_map_camera_7c1bb0(__int64 a1, __int64 a2);
 
-__int64 game_map_camera_7c1bb0(__int64 a1, __int64 a2, long double a3,
-                               long double a4)
+__int64 game_map_camera_7c1bb0(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(on)
 
 #pragma clang fp contract(off)
+  long double a3;
+  long double a4;
   __int64 v4;
   __int64 v5;
   int v8;

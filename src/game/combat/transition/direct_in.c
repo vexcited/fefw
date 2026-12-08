@@ -12,7 +12,7 @@ __int64 game_809ba0(__int64 a1, float a2);
 __int64 game_809dc0(_QWORD, _QWORD, long double);
 extern _UNKNOWN* GameData_212c960;
 extern __int64 game_ProcFadeView_instance_;
-__int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(long double a1);
+__int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(void);
 __int64 game_combat_transition_DirectIn_Schedule_closure1_Invoke();
 __int64 CombatLegionManager_e2cca0();
 __int64 GameHr_106e1a0(__int64 result);
@@ -133,8 +133,9 @@ LABEL_17:
 
 float DirectIn_Unknown19() { return 0.4; }
 
-__int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(long double a1)
+__int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(void)
 {
+  long double a1;
   __int64 result;
 
   result = game_ProcFadeView_instance_;

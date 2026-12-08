@@ -6,7 +6,7 @@
 
 void GameHr_5e7fc0(__int64, __int64, long double);
 void GameHr_5e8060(__int64, __int64, __int64, long double);
-float CameraAnimObj_Unknown3(__int64 a1, long double a2);
+float CameraAnimObj_Unknown3(__int64 a1);
 extern _UNKNOWN* GameData_2135448;
 extern _UNKNOWN GameData_1b328fc;
 extern __int64 (**ModelAnimObj_Destructor_ptr_ptr)();
@@ -31,9 +31,7 @@ extern __int128 GameData_1a82940;
 extern __int128 GameData_1a83510;
 int8x16_t CameraAnimObj_5e57f0(int8x16_t* a1, int a2, long double a3,
                                long double a4, float a5);
-__int64 CameraAnimObj_5e64c0(int32x4_t* a1, __int64 a2, double a3, double a4,
-                             int32x4_t a5, double a6, double a7,
-                             float32x4_t a8);
+__int64 CameraAnimObj_5e64c0(int32x4_t* a1, __int64 a2, int32x4_t a5);
 
 float CameraAnimObj_5e4270(__int64 a1, __int64 a2, float a3)
 {
@@ -763,9 +761,13 @@ __int64 CameraAnimObj_5e6430(__int64 a1, __int64 a2)
   return 24;
 }
 
-__int64 CameraAnimObj_5e64c0(int32x4_t* a1, __int64 a2, double a3, double a4,
-                             int32x4_t a5, double a6, double a7, float32x4_t a8)
+__int64 CameraAnimObj_5e64c0(int32x4_t* a1, __int64 a2, int32x4_t a5)
 {
+  double a3;
+  double a4;
+  double a6;
+  double a7;
+  float32x4_t a8;
   int8x16_t v8;
   int8x16_t v9;
   int8x16_t v10;
@@ -1091,8 +1093,9 @@ void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
   }
 }
 
-float CameraAnimObj_Unknown3(__int64 a1, long double a2)
+float CameraAnimObj_Unknown3(__int64 a1)
 {
+  long double a2;
   int v2;
   _DWORD* v5;
 

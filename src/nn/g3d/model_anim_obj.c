@@ -43,7 +43,7 @@ void ModelAnimObj_Unknown45(__int64* a1, __int64 a2, float a3);
 void ModelAnimObj_Unknown47(__int64* a1, __int64 a2, float a3);
 void CameraAnimObj_5e9680(__int64, __int64, long double);
 void CameraAnimObj_5e9780(__int64, __int64, __int64, long double);
-void ModelAnimObj_Unknown17(__int64 a1, long double a2);
+void ModelAnimObj_Unknown17(__int64 a1);
 
 float ModelAnimObj_Destructor(__int64* a1, __int64 a2, float a3)
 {
@@ -452,12 +452,13 @@ __int64 ModelAnimObj_Unknown13(__int64 result, __int64 a2)
   return result;
 }
 
-void ModelAnimObj_Unknown17(__int64 a1, long double a2)
+void ModelAnimObj_Unknown17(__int64 a1)
 {
 
 #pragma clang fp contract(on)
 
 #pragma clang fp contract(off)
+  long double a2;
   __int64 v2;
   __int64 v3;
   int v5;

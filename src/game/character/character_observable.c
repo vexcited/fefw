@@ -88,7 +88,7 @@ __int64 game_character_CharacterObservable_CharacterObservable_lambda17_Invoke(
 float game_character_CharacterObservable_CharacterObservable_lambda18_Invoke(
     __int64 a1, __int64 a2);
 void game_character_CharacterObservable_CharacterObservable_lambda20_Invoke(
-    long double a1, __int64 a2, __int64* a3);
+    __int64 a2, __int64* a3);
 __int64 game_character_CharacterObservable_CharacterObservable_lambda21_Invoke(
     __int64 result, __int64* a2);
 __int64 game_character_CharacterObservable_CharacterObservable_lambda22_Invoke(
@@ -5552,8 +5552,9 @@ __int64 game_character_CharacterObservable_CharacterObservable_lambda19_Invoke(
 }
 
 void game_character_CharacterObservable_CharacterObservable_lambda20_Invoke(
-    long double a1, __int64 a2, __int64* a3)
+    __int64 a2, __int64* a3)
 {
+  long double a1;
   __int64 v3;
   int v4;
   __int64 v5;

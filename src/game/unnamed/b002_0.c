@@ -328,7 +328,7 @@ __int64 GameHr_2a4c20(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 __int64 GameHr_2a65e0(__int64 result, __int64 a2, __int64 a3, char a4);
 __int64 GameHr_2a7d60(__int64 result);
 __int64 GameHr_2a9f40(__int64 result, __int64 a2, __int64 a3, __int64 a4);
-__int64 GameHr_2ab100(__int64 a1, __int64 a2, int a3, long double a4);
+__int64 GameHr_2ab100(__int64 a1, __int64 a2, int a3);
 __int64 GameHr_2ab220(__int64 result, int a2);
 __int64 GameHr_2ab3c0(__int64 a1, __int64 a2);
 __int64 GameHr_2ab690(__int64 result);
@@ -4142,10 +4142,11 @@ __int64 GameHr_2aad50(__int64 result, int a2)
   return result;
 }
 
-__int64 GameHr_2ab100(__int64 a1, __int64 a2, int a3, long double a4)
+__int64 GameHr_2ab100(__int64 a1, __int64 a2, int a3)
 {
 
 #pragma clang fp contract(off)
+  long double a4;
   __int64 v5;
   float v8;
   long double v9;

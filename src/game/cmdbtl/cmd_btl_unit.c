@@ -178,7 +178,7 @@ float CharacterAnimator_1079580_alt1(__int64, int, float, float, float) __asm__(
     "CharacterAnimator_1079580");
 float game_edf4a0();
 void CmdBtlUnit_e7ca80_alt1(__int64, float) __asm__("CmdBtlUnit_e7ca80");
-void GameHr_81d740(__int64, long double);
+void GameHr_81d740(__int64);
 void __attribute__((noreturn))
 GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
 void CmdBtlUnit_e7ada0(__int64 a1);
@@ -3389,7 +3389,7 @@ void CmdBtlUnit_e7d890(__int64 a1, long double a2)
 
   *(_WORD*)(*(_QWORD*)(a1 + 16) + 20LL) |= 1u;
   if (*(_QWORD*)(a1 + 424) == *(_QWORD*)(a1 + 416)) {
-    GameHr_81d740(*(_QWORD*)(a1 + 16), a2);
+    GameHr_81d740(*(_QWORD*)(a1 + 16));
     v4 = *(_QWORD*)(a1 + 320);
     if (v4 == 0) {
       goto LABEL_11;

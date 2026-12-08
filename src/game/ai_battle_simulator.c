@@ -22,7 +22,7 @@ extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64 GameData_21ca2f8;
 float sinf(float);
 void AIBattleSimulator_11fbe50(__int64 a1, int a2);
-__int64 AIBattleSimulator_11fc220(__int64 a1, long double a2);
+__int64 AIBattleSimulator_11fc220(__int64 a1);
 __int64 AIThink_11fc900(__int64, int, __int64, __int64);
 __int64 AIBattleSimulator_11fc8f0(__int64 a1, int a2, __int64 a3, __int64 a4);
 __int64 AIBattleSimulator_11fd3c0(__int64 a1, int a2, __int64 a3, __int64 a4);
@@ -264,10 +264,11 @@ float AiBattleSimulator_11fc090(__int64 a1, unsigned int a2)
   return result;
 }
 
-__int64 AIBattleSimulator_11fc220(__int64 a1, long double a2)
+__int64 AIBattleSimulator_11fc220(__int64 a1)
 {
 
 #pragma clang fp contract(on)
+  long double a2;
 
   float v2;
   float v3;

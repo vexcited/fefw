@@ -286,8 +286,7 @@ __int64 GameHr_58c960(__int64 a1, __int64 a2, __int64 a3, _BYTE* a4,
                       __int64 a5);
 __int64 RectDrawer_5fd5f0(__int64, unsigned int, _QWORD*, __int64, __int64);
 __int64 GameHr_578310(__int64 a1, __int64 a2);
-float GameHr_58ac80(__int64 a1, __int64 a2, float a3, float a4, float a5,
-                    double a6, float a7, float a8, float a9);
+float GameHr_58ac80(__int64 a1, __int64 a2);
 
 __int64 GameHr_576f40(__int64 result, __int64 a2, __int64 a3)
 {
@@ -5939,11 +5938,17 @@ __int64 GameHr_58aa70(__int64 result, __int64 a2, __int64 a3)
   return result;
 }
 
-float GameHr_58ac80(__int64 a1, __int64 a2, float a3, float a4, float a5,
-                    double a6, float a7, float a8, float a9)
+float GameHr_58ac80(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
+  float a4;
+  float a5;
+  double a6;
+  float a7;
+  float a8;
+  float a9;
   unsigned int v9;
   __int64 v10;
   unsigned __int64 v11;

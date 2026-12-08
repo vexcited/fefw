@@ -197,7 +197,7 @@ void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 GameHr_11de730(unsigned __int8* a1, int a2);
-__int64 GameHr_13407e0(__int64 result, long double a2, long double a3);
+__int64 GameHr_13407e0(__int64 result);
 _QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
     "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
     "no_aliasILb1EEERS5_PKcm");
@@ -3724,10 +3724,12 @@ __int64 GameHr_1329ff0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_13407e0(__int64 result, long double a2, long double a3)
+__int64 GameHr_13407e0(__int64 result)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
+  long double a3;
   float v6;
   __int64 v7;
   int v8;

@@ -61,7 +61,7 @@ void game_combat_1065a00(_BYTE*);
 void game_combat_ActionDamageCore_DoDie(__int64*);
 void game_combat_1064730_alt1(__int64 a1, int* a2, char a3, char a4,
                               _QWORD* a5) __asm__("game_combat_1064730");
-float game_combat_1068a00(__int64 a1, float result);
+float game_combat_1068a00(__int64 a1);
 __attribute__((swiftcall)) void game_combat_1068f80(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8 x8_,
                                                     _QWORD* result, __n128 a3);
@@ -338,8 +338,9 @@ LABEL_7:
   }
 }
 
-float game_combat_1068a00(__int64 a1, float result)
+float game_combat_1068a00(__int64 a1)
 {
+  float result;
   __int64 v2;
   __int64 v3;
   __int64 v4;
@@ -1085,7 +1086,7 @@ void game_combat_1069600(__int64 a1, float a2)
     v77 = v53[8];
     LANES128(v77).n128_u64[1] = LANES128(v76).n128_u32[2];
     v53[8] = v77;
-    game_combat_1068a00(a1, LANES128(v76).n128_f32[0]);
+    game_combat_1068a00(a1);
   }
 }
 

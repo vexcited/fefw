@@ -5189,8 +5189,9 @@ LABEL_156:
   }
 }
 
-__int64 GameHr_d95720(__int64 a1, long double a2, long double a3)
+__int64 GameHr_d95720(__int64 a1, long double a2)
 {
+  long double a3;
   float v3;
   __int64 v5;
   unsigned __int64 v6;

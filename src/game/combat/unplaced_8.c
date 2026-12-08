@@ -42,7 +42,7 @@ void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void std___1_locale_Destroy_locale(__int64);
 __attribute__((swiftcall)) void game_combat_e36910(PSEUDO_X8 x8_, __int64 a1);
-void game_combat_e3f8b0(_QWORD* a1, double a2, double a3, double a4, double a5);
+void game_combat_e3f8b0(_QWORD* a1);
 
 __attribute__((swiftcall)) void game_combat_e36910(PSEUDO_X8 x8_, __int64 a1)
 {
@@ -242,8 +242,12 @@ LABEL_19:
   }
 }
 
-void game_combat_e3f8b0(_QWORD* a1, double a2, double a3, double a4, double a5)
+void game_combat_e3f8b0(_QWORD* a1)
 {
+  double a2;
+  double a3;
+  double a4;
+  double a5;
   __int64 v5;
   float32x4_t* v7;
   __int64 v8;

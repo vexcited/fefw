@@ -51,7 +51,7 @@ float fmodf(float, float);
 _QWORD* map_camera_MoveWait();
 __int64 map_camera_GetRoll();
 void map_camera_SetRoll(int a1);
-float map_camera_GetTilt(float a1);
+float map_camera_GetTilt(void);
 extern __int64 game_ProcFadeView_instance_;
 void map_camera_StartShake(unsigned int a1);
 
@@ -295,8 +295,9 @@ void map_camera_SetRoll(int a1)
   }
 }
 
-float map_camera_GetTilt(float a1)
+float map_camera_GetTilt(void)
 {
+  float a1;
   __int64 v1;
   __int64 v2;
   float v3;

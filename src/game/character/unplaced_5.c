@@ -34,7 +34,7 @@ extern int* GameData_212df08;
 extern int* GameData_212ed88;
 extern int GameData_2235720;
 float game_character_1117fb0(__int128*, int8x16_t*, float);
-float SkeletalBlendCallback_ce4db0(__int64, int, long double);
+float SkeletalBlendCallback_ce4db0(__int64, int);
 int __cxa_guard_acquire(__int64);
 void GameHr_a5aca0(__int64);
 void GameHr_1118720(__int64*, _QWORD*);
@@ -91,10 +91,10 @@ void game_character_10b3d80(__int64 a1)
                                  *(_QWORD*)(a1 + 32) + 136LL, 3,
                                  0x1.5555560000000p-3f),
           v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-      *(float*)&v4 = SkeletalBlendCallback_ce4db0(*(_QWORD*)(a1 + 16), 2, v3),
+      *(float*)&v4 = SkeletalBlendCallback_ce4db0(*(_QWORD*)(a1 + 16), 2),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v5 = *(float*)&v4;
-      v6 = SkeletalBlendCallback_ce4db0(*(_QWORD*)(a1 + 16), 3, v4),
+      v6 = SkeletalBlendCallback_ce4db0(*(_QWORD*)(a1 + 16), 3),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v7 = *(_QWORD*)(a1 + 16);
       v8 = a1;

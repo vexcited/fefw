@@ -52,8 +52,7 @@ extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83510;
 extern __int128 GameData_1a83610;
 float32x4_t InstanceModel_19862d0(__int64 a1, int a2, float32x4_t* a3,
-                                  float32x4_t* a4, float32x4_t* a5,
-                                  float32x4_t result);
+                                  float32x4_t* a4, float32x4_t* a5);
 _QWORD* GameRoutine_a73760_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj1EEEEENS_"
     "9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_");
@@ -668,9 +667,9 @@ void InstanceModel_Destructor(__int64 a1)
 }
 
 float32x4_t InstanceModel_19862d0(__int64 a1, int a2, float32x4_t* a3,
-                                  float32x4_t* a4, float32x4_t* a5,
-                                  float32x4_t result)
+                                  float32x4_t* a4, float32x4_t* a5)
 {
+  float32x4_t result;
   float32x4_t* v6;
   float32x4_t v7;
   int8x16_t v8;

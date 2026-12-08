@@ -734,7 +734,7 @@ __attribute__((swiftcall)) void snd_a307a0(PSEUDO_X8 x8_, __int64 unused_int0,
                                            _BYTE* a1, __int64 a2);
 
 __attribute__((swiftcall)) void snd_a30960(PSEUDO_X8 x8_, __int64 unused_int0,
-                                           _BYTE* a1, long double a3);
+                                           _BYTE* a1);
 
 __int64 snd_a30c60(__int64 a1);
 
@@ -9748,8 +9748,9 @@ __attribute__((swiftcall)) void snd_a307a0(PSEUDO_X8 x8_, __int64 unused_int0,
 }
 
 __attribute__((swiftcall)) void snd_a30960(PSEUDO_X8 x8_, __int64 unused_int0,
-                                           _BYTE* a1, long double a3)
+                                           _BYTE* a1)
 {
+  long double a3;
   _QWORD* a2 = (_QWORD*)PSEUDO_X8_VALUE(x8_);
   long double v5;
   __int64 v6;

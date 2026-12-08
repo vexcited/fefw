@@ -43,11 +43,10 @@ __int64 nn_vfx_5c9380(__int64 a1, __int64* a2, __int64 a3, __int64 a4, char a5);
 __int64 nn_vfx_5c97d0(__int64 a1, int a2);
 __int64 nn_vfx_5c9940(__int64 a1, __int64* a2, __int64 a3, __int64 a4);
 __int64 nn_vfx_5d3080(__int64 result, int a2, __int64 a3, int a4,
-                      unsigned int a5, char a6, char a7, __int64 a8, double a9,
-                      float32x4_t a10);
+                      unsigned int a5, char a6, char a7, __int64 a8);
 __int64* nn_vfx_5d6100(__int64 a1, unsigned __int64 a2);
 __int64 nn_vfx_5d6ac0(__int64 result, float* a2, __int64 a3, __int64 a4,
-                      char a5, long double a6);
+                      char a5);
 float* nn_vfx_5d8dd0(float* result, float* a2, float* a3, float* a4);
 __int64 nn_vfx_5d9c60(__int64 result, float* a2, __int64 a3, __int64 a4,
                       char a5);
@@ -55,8 +54,7 @@ bool nn_vfx_5dae20_alt2(float* a1, __int64* a2, __int64 a3);
 float* nn_vfx_5db520(float* result, __int64 a2, __int64 a3, __int64 a4);
 __int64 nn_vfx_5db740(__int64* a1);
 bool nn_vfx_5dae20(float* a1, float* a2);
-__int64 nn_vfx_5d3320(__int64 result, int a2, int a3, int a4, double a5,
-                      float32x4_t a6);
+__int64 nn_vfx_5d3320(__int64 result, int a2, int a3, int a4);
 __int64 nn_vfx_5d3420(__int64 result, int a2, __int64 a3, char a4, __int64 a5);
 
 __int64 nn_vfx_5c8480(_QWORD* a1, __int64 a2, __int64 a3)
@@ -825,11 +823,12 @@ __int64 nn_vfx_5c9940(__int64 a1, __int64* a2, __int64 a3, __int64 a4)
 }
 
 __int64 nn_vfx_5d3080(__int64 result, int a2, __int64 a3, int a4,
-                      unsigned int a5, char a6, char a7, __int64 a8, double a9,
-                      float32x4_t a10)
+                      unsigned int a5, char a6, char a7, __int64 a8)
 {
 
 #pragma clang fp contract(off)
+  double a9;
+  float32x4_t a10;
   float32x4_t* v10;
   _QWORD* v15;
   __int64 v16;
@@ -1035,11 +1034,12 @@ __int64 nn_vfx_5d3080(__int64 result, int a2, __int64 a3, int a4,
   return result;
 }
 
-__int64 nn_vfx_5d3320(__int64 result, int a2, int a3, int a4, double a5,
-                      float32x4_t a6)
+__int64 nn_vfx_5d3320(__int64 result, int a2, int a3, int a4)
 {
 
 #pragma clang fp contract(off)
+  double a5;
+  float32x4_t a6;
   float32x4_t* v6;
   __int64 v7;
   float32x4_t v8;
@@ -1263,10 +1263,11 @@ LABEL_19:
 }
 
 __int64 nn_vfx_5d6ac0(__int64 result, float* a2, __int64 a3, __int64 a4,
-                      char a5, long double a6)
+                      char a5)
 {
 
 #pragma clang fp contract(off)
+  long double a6;
   __int64 v9;
   __int64 v10;
   __int64 v11;
@@ -1726,7 +1727,7 @@ LABEL_3:
     v11 = v12 + 1;
     if (!v63) {
     LABEL_119:
-      result = nn_vfx_5d6ac0(v9, (float*)v59, a3, -v12, a5 & 1, v60),
+      result = nn_vfx_5d6ac0(v9, (float*)v59, a3, -v12, a5 & 1),
       v60 = COERCE_AS(__typeof__(v60), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v61 = COERCE_AS(__typeof__(v61),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

@@ -46,8 +46,7 @@ __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t*, float32x2_t*,
                                                    float32x2_t*, float32x2_t*,
-                                                   float*, float*, double,
-                                                   double, long double);
+                                                   float*, float*);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_21a6130;
 extern __int128 GameData_21a6120;
@@ -494,11 +493,8 @@ __int64 JostleManager_ea0220(__int64** a1, __int64 a2, float* a3, _BYTE* a4,
             v107 = vld2_f32((const float*)&v98);
             LANES64(v101).n64_u64[0] = (unsigned __int64)v107.val[0];
             LANES64(v102).n64_u64[0] = LANES64(v33).n64_u64[0];
-            llvm_libcxx_21_libcxx_include___vector_a57070(
-                &v104, &v103, &v102, &v101, &v100, &v99,
-                LANES64(v107.val[0]).n64_f64[0],
-                LANES64(v107.val[1]).n64_f64[0],
-                *(long double*)((char*)&v108 + 8)),
+            llvm_libcxx_21_libcxx_include___vector_a57070(&v104, &v103, &v102,
+                                                          &v101, &v100, &v99),
                 v46 = COERCE_AS(__typeof__(v46),
                                 PSEUDO_REGISTER(float, "s0", "=w")),
                 v53 = COERCE_AS(__typeof__(v53),

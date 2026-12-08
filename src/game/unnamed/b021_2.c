@@ -285,7 +285,7 @@ __int64 LayoutAccessor_1563280(__int64*, __int64, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Manager_136afb0(__int64, unsigned int, _BYTE*);
 __int64 PageTab_16e6880(__int64, int, int, int);
-__int64 UnitMakeCamera_179b570(__int64, int8x16_t, int8x16_t);
+__int64 UnitMakeCamera_179b570(__int64);
 __int64 UnitMakeCamera_179ba60(__int64 result);
 __int64 UnitMakeCamera_179bb70(__int64 result);
 __int64 UnitMake_16325f0(__int64 result, char, char);
@@ -2696,7 +2696,7 @@ LABEL_8:
     PSEUDO_LOW_LANE128(v7, n128_f32, 0x1.2c00000000000p+8f);
   }
   *(_DWORD*)(v5 + 212) = LANES128(v7).n128_u32[0];
-  UnitMakeCamera_179b570(v5, v7, v8);
+  UnitMakeCamera_179b570(v5);
   v9 = *(int*)(a1 + 152);
   v13_.v13 = 0;
   v13_.v14 = 0;

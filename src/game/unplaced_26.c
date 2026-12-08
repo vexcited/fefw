@@ -762,7 +762,7 @@ void GameHr_dbce10(__int64, int);
 void GameSideStoryData_12b5480(__int64, __int64*, __int64, __int64);
 void Material_addcc0(__int64, __int64, __int64*);
 void Material_ade2c0(_QWORD*);
-void Pane_58e740(__int64, __int64, __int64, char, long double);
+void Pane_58e740(__int64, __int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_12dffb0();
 void __attribute__((noreturn)) GameRoutine_12e0660();
 void __attribute__((noreturn)) GameRoutine_12e0680();
@@ -1047,7 +1047,7 @@ _QWORD* game_5812d0(__int64 a1, __int64 a2, __int64 a3, char a4)
   if ((v32 & 2) == 0) {
     *(_DWORD*)(a3 + 24) = 1065353216;
   }
-  Pane_58e740(a1, a2, a3, a4 & 1, v29);
+  Pane_58e740(a1, a2, a3, a4 & 1);
   if ((*(_BYTE*)(a1 + 88) & 2) == 0) {
     *(_DWORD*)(a3 + 24) = v33;
   }

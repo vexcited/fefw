@@ -511,7 +511,7 @@ unsigned __int64 GameRoutine_887920_alt1(_QWORD*,
 unsigned __int64 game_19a0e60(__int64);
 unsigned int* game_gmap_SpotMgr_FindSpot_alt2(unsigned int* result) __asm__(
     "game_gmap_SpotMgr_FindSpot");
-void GameGmapData_13601b0_alt1(long double) __asm__("GameGmapData_13601b0");
+void GameGmapData_13601b0_alt1(void) __asm__("GameGmapData_13601b0");
 void GameGmapData_13602c0(__int64);
 void GameHr_8679c0();
 void GameRoutine_17bcf90_alt2() __asm__("GameHr_17bcf90");
@@ -827,7 +827,7 @@ __int64 game_gmap_ProcGmapSeq_Initialize(__int64 a1)
   *v23 = v25 + 2;
   v23[1] = 0;
   v26 = GameRoutine_1535b30_alt1();
-  GameGmapData_13601b0_alt1(v26);
+  GameGmapData_13601b0_alt1();
   GameRoutine_1553130_alt1(11);
   v28 = GameData_212c790;
   if (GameData_21eea58 == 0 || *(_BYTE*)(GameData_21eea58 + 32) != 1) {

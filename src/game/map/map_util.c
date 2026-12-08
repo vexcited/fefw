@@ -175,7 +175,7 @@ void snd_Fade_Fade_10c830(__int64, float);
 float MapUtil_752d30(int8x16_t* a1, int8x16_t* a2);
 __int64 MapUtil_755860(__int64 result);
 __int64 MapUtil_755a10(__int64 result);
-__int64 MapUtil_75f320(__int64 a1, long double a2);
+__int64 MapUtil_75f320(__int64 a1);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 MapUtil_753260(__int64 a1, unsigned int a2, int a3, __int64 a4);
@@ -3909,8 +3909,9 @@ LABEL_49:
   }
 }
 
-__int64 MapUtil_75f320(__int64 a1, long double a2)
+__int64 MapUtil_75f320(__int64 a1)
 {
+  long double a2;
   __int64* v3;
   __int64 result;
   __int64 v5;

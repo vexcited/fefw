@@ -126,9 +126,7 @@ __int64 _Z15GameStub_2a9ec0mj(_QWORD, _QWORD);
 __int64 nn_detail_UnexpectedDefaultImpl(_QWORD);
 __int64 rcContext_doStopTimer_283cf0(_QWORD);
 void BaseNx_2a99e0(__int64, __int64);
-__int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2, double a3,
-                                 float a4, double a5, double a6, float a7,
-                                 float a8);
+__int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2);
 __int64 StreamSoundPlayer_29af00(__int64 a1, __int64 a2, __int64 a3, int a4,
                                  int a5);
 _QWORD* BaseNx_2aa3e0_alt1(_QWORD*, int, unsigned int, __int64,
@@ -2867,12 +2865,16 @@ LABEL_99:
   return result;
 }
 
-__int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2, double a3,
-                                 float a4, double a5, double a6, float a7,
-                                 float a8)
+__int64 StreamSoundPlayer_29a8e0(__int64 result, __int64 a2)
 {
 
 #pragma clang fp contract(off)
+  double a3;
+  float a4;
+  double a5;
+  double a6;
+  float a7;
+  float a8;
   unsigned int v8;
   __int64 v10;
   char v11;

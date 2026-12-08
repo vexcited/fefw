@@ -92,7 +92,7 @@ __int64 Mind_746340(__int64 a1, char a2);
 __int64 Mind_746a00(__int64 result, unsigned int a2);
 _QWORD* game_map_Mind_SetTargetList(__int64 a1, _QWORD* a2, __int64 a3,
                                     __int64 a4);
-__int64 Mind_746c60(__int64 a1, char a2, long double a3);
+__int64 Mind_746c60(__int64 a1, char a2);
 __int64 Mind_746f00(__int64 a1);
 __int64 Mind_747180(__int64 a1);
 _QWORD* game_Unit_LevelUpSkill(_QWORD* result, unsigned int*);
@@ -137,7 +137,7 @@ extern __int64* GameData_21309c8[5];
 extern __int64 GameData_212d0d0[2];
 float Unit_6c7fa0(__int64, __int64);
 __int64 Mind_744480(__int64 a1, long double a2);
-__int64 Mind_744b00(__int64 a1, long double a2);
+__int64 Mind_744b00(__int64 a1);
 __int64 Mind_7456c0(__int64 result, unsigned int* a2);
 __int64 Mind_746720(__int64 a1, __int64 a2);
 __int64* Mind_746890(__int64 a1);
@@ -665,14 +665,14 @@ __int64 Mind_744480(__int64 a1, long double a2)
 
   v2 = *(_QWORD*)(a1 + 12688);
   for (i = *(_QWORD*)(a1 + 12680); v2 != i; i = *(_QWORD*)(a1 + 12680)) {
-    if ((Mind_744b00(a1, a2) & 0xFE) != 0xC) {
+    if ((Mind_744b00(a1) & 0xFE) != 0xC) {
       return 0;
     }
     v5 = *(_QWORD*)(a1 + 12688);
     if (v5 == *(_QWORD*)(a1 + 12680) || (*(_BYTE*)(v5 - 40) & 0xFE) != 0xC) {
       return 0;
     }
-    Mind_744b00(a1, a2);
+    Mind_744b00(a1);
     v2 = *(_QWORD*)(a1 + 12688);
   }
   if (*(_BYTE*)(a1 + 8) != 0) {
@@ -863,8 +863,9 @@ __int64 Mind_7447b0(__int64 result)
   return (__int64)ProcDispos_744860(v2);
 }
 
-__int64 Mind_744b00(__int64 a1, long double a2)
+__int64 Mind_744b00(__int64 a1)
 {
+  long double a2;
   _BYTE* v2;
   __int64 result;
   __int64 v5;
@@ -2827,8 +2828,9 @@ _QWORD* game_map_Mind_SetTargetList(__int64 a1, _QWORD* a2, __int64 a3,
                                                                      a2);
 }
 
-__int64 Mind_746c60(__int64 a1, char a2, long double a3)
+__int64 Mind_746c60(__int64 a1, char a2)
 {
+  long double a3;
   __int64 v4;
   int v5;
   __int64 v6;

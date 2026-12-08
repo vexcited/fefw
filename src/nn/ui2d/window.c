@@ -98,9 +98,9 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 extern _UNKNOWN* GameData_21363b8;
 extern _UNKNOWN* GameData_21363c0;
 float Pane_58e030(__int64);
-void Window_5af420(__int64 a1, char* a2, float a3);
-void Window_5af7e0(__int64 a1, char* a2, float a3);
-void Window_5afb30(__int64 a1, __int64 a2, float a3);
+void Window_5af420(__int64 a1, char* a2);
+void Window_5af7e0(__int64 a1, char* a2);
+void Window_5afb30(__int64 a1, __int64 a2);
 __int64 Window_5b1600(__int64 a1, __int64 a2, __int64 a3, __int64 a4, float* a5,
                       unsigned int a6);
 
@@ -454,10 +454,11 @@ __int64 Window_Unknown26(__int64 a1, _QWORD* a2, __int64 a3, char a4)
   return result;
 }
 
-void Window_5af420(__int64 a1, char* a2, float a3)
+void Window_5af420(__int64 a1, char* a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
   float v5;
   float v6;
   float v7;
@@ -748,10 +749,11 @@ LABEL_8:
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s1", "=w"));
 }
 
-void Window_5af7e0(__int64 a1, char* a2, float a3)
+void Window_5af7e0(__int64 a1, char* a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
   char v3;
   float v6;
   float v7;
@@ -1003,10 +1005,11 @@ void Window_5af7e0(__int64 a1, char* a2, float a3)
   }
 }
 
-void Window_5afb30(__int64 a1, __int64 a2, float a3)
+void Window_5afb30(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
   float v3;
   char v6;
   float v7;

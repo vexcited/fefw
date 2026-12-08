@@ -7,15 +7,17 @@
 __int64 GameHr_e40be0(_QWORD, _QWORD);
 __int64 LegionStackMoveTo_Unknown4(__int64 a1);
 bool LegionStackMoveTo_Unknown5(__int64 a1);
-void LegionStackMoveTo_Unknown2(__int64 a1, double a2, double a3, double a4,
-                                double a5);
+void LegionStackMoveTo_Unknown2(__int64 a1);
 void game_combat_e3f8b0(_QWORD*);
 
-void LegionStackMoveTo_Unknown2(__int64 a1, double a2, double a3, double a4,
-                                double a5)
+void LegionStackMoveTo_Unknown2(__int64 a1)
 {
 
 #pragma clang fp contract(on)
+  double a2;
+  double a3;
+  double a4;
+  double a5;
 
   __int64 v6;
   float v7;

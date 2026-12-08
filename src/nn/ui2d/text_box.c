@@ -117,8 +117,7 @@ __int64 TextBox_Unknown37(_QWORD* a1, __int64 a2, __int64* a3, __int64 a4,
                           __int64 a5);
 __int64 TextBox_59b8f0(__int64 a1, int* a2);
 void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4);
-__n128 TextBox_59bde0(__int64 a1, __int64 a2, float a3, float a4, float a5,
-                      double a6, float a7, float a8, double a9, float a10);
+__n128 TextBox_59bde0(__int64 a1, __int64 a2);
 
 __int64 TextBox_Unknown37(_QWORD* a1, __int64 a2, __int64* a3, __int64 a4,
                           __int64 a5)
@@ -921,11 +920,18 @@ __attribute__((swiftcall)) void TextBox_Unknown45(PSEUDO_X8 x8_, __int64 a1)
   }
 }
 
-__n128 TextBox_59bde0(__int64 a1, __int64 a2, float a3, float a4, float a5,
-                      double a6, float a7, float a8, double a9, float a10)
+__n128 TextBox_59bde0(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
+  float a4;
+  float a5;
+  double a6;
+  float a7;
+  float a8;
+  double a9;
+  float a10;
   __int64 v10;
   __n128 result;
   float v12;

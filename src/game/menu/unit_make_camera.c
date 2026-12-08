@@ -35,7 +35,7 @@ extern _UNKNOWN* GameData_212c190;
 extern __int128 GameData_1a82a90;
 extern __int128 GameData_1a835f0;
 extern __int64 GameData_225d4e8;
-__int64 UnitMakeCamera_179b570(__int64 a1, int8x16_t a2, int8x16_t a3);
+__int64 UnitMakeCamera_179b570(__int64 a1);
 void UnitMakeCamera_179ba60_alt1(__int64 a1) __asm__("UnitMakeCamera_179ba60");
 void UnitMakeCamera_179bb70_alt1(__int64 a1) __asm__("UnitMakeCamera_179bb70");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
@@ -64,8 +64,10 @@ __int64 UnitMakeCamera_179be60(__int64 a1);
 void UnitMakeCamera_Destructor(__int64 a1);
 void UnitMakeCamera_DeletingDestructor(__int64 a1);
 
-__int64 UnitMakeCamera_179b570(__int64 a1, int8x16_t a2, int8x16_t a3)
+__int64 UnitMakeCamera_179b570(__int64 a1)
 {
+  int8x16_t a2;
+  int8x16_t a3;
   int v3;
   int8x16_t v4;
   int8x16_t v5;

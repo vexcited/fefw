@@ -931,10 +931,11 @@ float GameHr_310130(__int64 a1)
   return result;
 }
 
-void GameHr_335480(float result, __int64 a2, __int64 a3, _QWORD* a4)
+void GameHr_335480(__int64 a2, __int64 a3, _QWORD* a4)
 {
 
 #pragma clang fp contract(off)
+  float result;
   _QWORD* v4;
   __int64 v5;
   __int64 v6;

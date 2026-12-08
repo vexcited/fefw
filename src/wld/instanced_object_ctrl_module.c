@@ -23,7 +23,7 @@ __int64 InstancedObjectCtrlModule_193b8a0_alt1(
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 float32x4_t InstanceModel_19862d0(__int64, int, float32x4_t*, float32x4_t*,
-                                  float32x4_t*, float32x4_t result);
+                                  float32x4_t*);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void InstancedObjectCtrlModule_Unknown7(_QWORD* a1, long double a2);
@@ -145,8 +145,8 @@ void InstancedObjectCtrlModule_Unknown7(_QWORD* a1, long double a2)
             *(_BYTE*)(v11 + 141) = 1;
           }
         }
-        *(float32x4_t*)&a2 = InstanceModel_19862d0(
-            v11, v10, *v13 + 22, *v13 + 20, *v13 + 19, *(float32x4_t*)&a2);
+        *(float32x4_t*)&a2 =
+            InstanceModel_19862d0(v11, v10, *v13 + 22, *v13 + 20, *v13 + 19);
       }
       ++v10;
     } while (v10 != v12);

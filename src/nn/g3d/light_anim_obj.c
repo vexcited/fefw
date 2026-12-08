@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-float LightAnimObj_Unknown3(__int64 a1, long double a2);
+float LightAnimObj_Unknown3(__int64 a1);
 __int64 GameHr_5e53f0(__int64, __int64, long double);
 float GameHr_5e52c0(__int64, __int64, long double);
 void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3);
@@ -100,8 +100,9 @@ void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
   } while (v11 != 0);
 }
 
-float LightAnimObj_Unknown3(__int64 a1, long double a2)
+float LightAnimObj_Unknown3(__int64 a1)
 {
+  long double a2;
   int v2;
   _DWORD* v5;
 

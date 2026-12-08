@@ -882,9 +882,9 @@ __int64 game_809ba0(__int64 a1, float a2);
 __int64 game_809dc0(__int64 a1, _QWORD* a2, long double a3);
 void game_80a2a0(float a1);
 bool game_80a5b0();
-__int64 game_80a680(__int64 result, __n128 a2);
-__int64 game_80a760(int a1, long double a2);
-__int64 game_80a790(int a1, long double a2);
+__int64 game_80a680(__int64 result);
+__int64 game_80a760(int a1);
+__int64 game_80a790(int a1);
 __attribute__((swiftcall)) void game_80c770(PSEUDO_X8 x8_, __int64 result);
 __attribute__((swiftcall)) void game_80c7f0(PSEUDO_X8 x8_, __int64 result);
 __int64 game_80cdc0();
@@ -9125,10 +9125,11 @@ bool game_80a5b0()
                  .n128_f32[3] == 0x1.0000000000000p+0f;
 }
 
-__int64 game_80a680(__int64 result, __n128 a2)
+__int64 game_80a680(__int64 result)
 {
 
 #pragma clang fp contract(off)
+  __n128 a2;
   __int64 v2;
   float v3;
   unsigned __int64 v4;
@@ -9169,10 +9170,11 @@ __int64 game_80a680(__int64 result, __n128 a2)
   return result;
 }
 
-__int64 game_80a760(int a1, long double a2)
+__int64 game_80a760(int a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   __int64 result;
 
   result = game_ProcFadeView_instance_;
@@ -9184,10 +9186,11 @@ __int64 game_80a760(int a1, long double a2)
   return result;
 }
 
-__int64 game_80a790(int a1, long double a2)
+__int64 game_80a790(int a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   __int64 result;
 
   result = game_ProcFadeView_instance_;

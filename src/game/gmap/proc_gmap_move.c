@@ -52,7 +52,7 @@ _QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
 __int64 Cursor_734a80(_QWORD, _QWORD);
 __int64 GameRoutine_1130770(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1317f10(float32x4_t*, float32x4_t*);
-__int64 GameRoutine_13407e0(__int64 result, long double, long double);
+__int64 GameRoutine_13407e0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(_QWORD, _QWORD);
 extern _UNKNOWN GameData_216de68;
@@ -65,7 +65,7 @@ void game_gmap_133f280(__int64);
 __int64 ProcGmapMove_1549b00(__int64 result);
 __int64 ProcGmapMove_1549f60(__int64 a1, __int64 a2);
 __int64 game_gmap_ProcGmapMove_CheckContinueMove_closure0_Invoke(__int64 a1);
-__int64 ProcGmapMove_154ac20(__int64 a1, __n128 a2, long double a3);
+__int64 ProcGmapMove_154ac20(__int64 a1);
 void ProcGmapMove_154b040();
 __int64 GameRoutine_17bcf90(_QWORD);
 __int64 SpotMgr_1333f20(_QWORD);
@@ -588,16 +588,18 @@ void game_gmap_ProcGmapMove_CheckContinueMove(__int64 a1)
   __int64 v335;
   __int64* v336;
   unsigned __int64 v337;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     float32x4_t v338;
     __int64 v339;
     char gap56_[8];
     float32x4_t* v340;
+    char gap40_[160];
   } v338_;
   struct {
     _QWORD v341[4];
     _QWORD* v342;
-  } v341_;
+  } v341_ __attribute__((aligned(16)));
   struct {
     __int64 (**v343)();
     __int64 (*v344)();
@@ -2906,10 +2908,12 @@ LABEL_22:
   return 3;
 }
 
-__int64 ProcGmapMove_154ac20(__int64 a1, __n128 a2, long double a3)
+__int64 ProcGmapMove_154ac20(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  __n128 a2;
+  long double a3;
   int v4;
   int v5;
   unsigned __int64 v6;
@@ -2997,7 +3001,7 @@ __int64 ProcGmapMove_154ac20(__int64 a1, __n128 a2, long double a3)
         }
       }
     LABEL_36:
-      result = GameRoutine_13407e0(result, *(long double*)&a2, a3);
+      result = GameRoutine_13407e0(result);
       v15 = *(unsigned __int8**)(a1 + 16);
       if (v15 != nullptr) {
       LABEL_37:

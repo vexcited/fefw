@@ -13,8 +13,8 @@ bool Camera_1315550();
 bool Camera_1315680();
 __int64 Camera_13156b0();
 __int64 Camera_13156f0();
-__int64 Camera_1315960(__int64 a1, long double a2, long double a3);
-__int64 Camera_Unknown7(long double a1, long double a2, __int64 a3, __int64 a4);
+__int64 Camera_1315960(__int64 a1);
+__int64 Camera_Unknown7(__int64 a3, __int64 a4);
 __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                     double, float) __asm__("snd_play_ff2d0");
@@ -1439,8 +1439,10 @@ LABEL_24:
   return result;
 }
 
-__int64 Camera_1315960(__int64 a1, long double a2, long double a3)
+__int64 Camera_1315960(__int64 a1)
 {
+  long double a2;
+  long double a3;
   __int64 v3;
   int v5;
   __int64 v6;
@@ -2645,8 +2647,10 @@ LABEL_13:
   *(_BYTE*)(*(_QWORD*)(a2 + 8) + v31) = HIBYTE(v27);
 }
 
-__int64 Camera_Unknown7(long double a1, long double a2, __int64 a3, __int64 a4)
+__int64 Camera_Unknown7(__int64 a3, __int64 a4)
 {
+  long double a1;
+  long double a2;
   __int64 v4;
   __int64 v5;
   __int64 v7;

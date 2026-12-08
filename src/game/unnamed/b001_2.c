@@ -4189,9 +4189,10 @@ __int64 GameHr_28b600(__int64 result, __int64 a2, float a3)
   return result;
 }
 
-__int64 GameHr_28b6d0(__int64 a1, int a2, int a3, int a4, long double a5,
-                      long double a6, long double a7)
+__int64 GameHr_28b6d0(__int64 a1, int a2, int a3, int a4, long double a5)
 {
+  long double a6;
+  long double a7;
   __int64 v7;
   __int64 v9;
   __int64 v11;

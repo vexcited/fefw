@@ -391,7 +391,7 @@ __int64 game_gmap_888560(__int64 a1);
 float32x4_t* game_gmap_1318260();
 __int64 game_gmap_1319ce0(__int64 result);
 __int64 game_gmap_1319f40_alt1(__int64 result) __asm__("game_gmap_1319f40");
-float game_gmap_131a870(float32x4_t* a1, double a2, double a3, long double a4);
+float game_gmap_131a870(float32x4_t* a1, double a2, double a3);
 __int64 game_gmap_1327670(float32x4_t* a1, float32x4_t* a2);
 __attribute__((swiftcall)) void game_gmap_13288f0(PSEUDO_X8 x8_, __int64 a1,
                                                   __int16* a2);
@@ -439,7 +439,7 @@ __n128 game_gmap_151fdd0_alt1(__int64 a1, __int64 a2,
 _BYTE* game_gmap_1520240_alt1(__int64 a1, __int64 a2,
                               char a3) __asm__("game_gmap_1520240");
 __int64 game_gmap_1520ea0(__int64 a1);
-__int64 game_gmap_1522160(__int64 result, long double a2);
+__int64 game_gmap_1522160(__int64 result);
 void game_gmap_15230c0_alt1(__int64 a1,
                             long double a2) __asm__("game_gmap_15230c0");
 __int64 game_gmap_1523240(__int64 result);
@@ -1498,8 +1498,9 @@ LABEL_133:
   }
 }
 
-float game_gmap_131a870(float32x4_t* a1, double a2, double a3, long double a4)
+float game_gmap_131a870(float32x4_t* a1, double a2, double a3)
 {
+  long double a4;
   float v5;
   float v6;
   float v7;
@@ -7366,8 +7367,9 @@ LABEL_18:
   return result;
 }
 
-__int64 game_gmap_1522160(__int64 result, long double a2)
+__int64 game_gmap_1522160(__int64 result)
 {
+  long double a2;
   __int64 v2;
   __int64* v3;
   __int64* i;

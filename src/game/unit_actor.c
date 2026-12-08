@@ -190,11 +190,10 @@ __int64 UnitActor_81a540(__int64 a1, unsigned int a2, __int64 a3);
 __int64 UnitActor_81a990(__int64 a1);
 __int64 UnitActor_81ab40(__int64 a1, float a2, float a3);
 float UnitActor_81b3c0(__int64 a1);
-__attribute__((swiftcall)) void UnitActor_81b460(PSEUDO_X8 x8_, float a2,
-                                                 double a3);
+__attribute__((swiftcall)) void UnitActor_81b460(PSEUDO_X8 x8_, float a2);
 __int64 UnitActor_81b5a0(__int64 a1, __int64 a2, float a3);
 __int64 UnitActor_81b740_alt1(__int64 a1) __asm__("UnitActor_81b740");
-long double UnitActor_81ba20(__int64 a1, long double result);
+long double UnitActor_81ba20(__int64 a1);
 __int64 game_UnitActor_SetZViewWeight(__int64 result, float a2, double a3);
 __attribute__((swiftcall)) void UnitActor_81d2c0(PSEUDO_X8 x8_, __int64 a1);
 __int64 UnitActor_81d880(__int64 a1, long double a2, long double a3);
@@ -207,9 +206,8 @@ __int64 game_UnitActor_CreateLegionCharacter_lambda0_Invoke(__int64 a1,
                                                             long double a3);
 __int64 (***game_UnitActor_UpdateShine_lambda0_Invoke(__int64 a1,
                                                       __int64 (****a2)()))();
-__int64 game_UnitActor_SetZViewWeight_lambda0_Invoke(__int64 result, __int64 a2,
-                                                     double a3, double a4,
-                                                     double a5);
+__int64 game_UnitActor_SetZViewWeight_lambda0_Invoke(__int64 result,
+                                                     __int64 a2);
 void game_UnitActor_CommitViewMode_lambda0_Invoke(__int64 a1, _QWORD** a2);
 __int64*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj10EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
@@ -633,7 +631,7 @@ __int64 UnitActor_819a50(__int64 a1)
                 COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v13 =
                 COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        UnitActor_81ba20(a1, v11),
+        UnitActor_81ba20(a1),
             v11 =
                 COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v13 =
@@ -662,7 +660,7 @@ __int64 UnitActor_819a50(__int64 a1)
     v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v0", "=w"));
     *(_BYTE*)(*(_QWORD*)(a1 + 232) + 289LL) = *(float*)&v13 != 0x0.0p+0f && v15;
   }
-  UnitActor_81ba20(a1, v13),
+  UnitActor_81ba20(a1),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v16 = *(_QWORD*)(a1 + 8);
@@ -1956,9 +1954,9 @@ float UnitActor_81b3c0(__int64 a1)
   return v2;
 }
 
-__attribute__((swiftcall)) void UnitActor_81b460(PSEUDO_X8 x8_, float a2,
-                                                 double a3)
+__attribute__((swiftcall)) void UnitActor_81b460(PSEUDO_X8 x8_, float a2)
 {
+  double a3;
   float32x4_t* a1 = (float32x4_t*)PSEUDO_X8_VALUE(x8_);
   float v3;
   float v4;
@@ -2382,12 +2380,13 @@ __int64 UnitActor_81b840(__int64 result)
   return result;
 }
 
-long double UnitActor_81ba20(__int64 a1, long double result)
+long double UnitActor_81ba20(__int64 a1)
 {
 
 #pragma clang fp contract(on)
 
 #pragma clang fp contract(off)
+  long double result;
   __int64 v2;
   float v4;
   float v5;
@@ -4121,7 +4120,7 @@ void UnitActor_81d540(__int64 a1, long double a2)
         (game_UnitActor_TryReload((_QWORD*)a1) & 1) != 0) {
       *(_WORD*)(a1 + 20) &= ~1u;
     }
-    UnitActor_81ba20(a1, a2);
+    UnitActor_81ba20(a1);
     UnitActor_81b840(a1);
     game_UnitActor_UpdateAlpha(a1);
     UnitActor_81bdc0(a1);
@@ -4214,7 +4213,7 @@ __int64 UnitActor_81d880(__int64 a1, long double a2, long double a3)
           *((_QWORD*)&v13 + 1) = v33;
           *(_OWORD*)v37_.v37 = v13;
           Cursor_734a80(a1 + 48, v37_.v37);
-          UnitActor_81ba20(a1, v14);
+          UnitActor_81ba20(a1);
         }
       }
       if (*(_QWORD*)(a1 + 264) != 0) {
@@ -5720,10 +5719,11 @@ LABEL_28:
   return 1;
 }
 
-__int64 game_UnitActor_SetZViewWeight_lambda0_Invoke(__int64 result, __int64 a2,
-                                                     double a3, double a4,
-                                                     double a5)
+__int64 game_UnitActor_SetZViewWeight_lambda0_Invoke(__int64 result, __int64 a2)
 {
+  double a3;
+  double a4;
+  double a5;
   _QWORD* v5;
   float v6;
   __int64 v7;

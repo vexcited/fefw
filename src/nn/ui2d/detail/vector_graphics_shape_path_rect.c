@@ -24,7 +24,7 @@ extern _UNKNOWN* GameData_2135448;
 double VectorGraphicsShapePathRect_5a5320(float* a1, double** a2, _DWORD* a3);
 __int64 VectorGraphicsShapePathRect_Unknown13(float* a1, double** a2, int* a3,
                                               _DWORD** a4, _DWORD* a5,
-                                              __int64 a6, long double a7);
+                                              __int64 a6);
 
 void VectorGraphicsShapePathRect_Unknown5(__int64 a1, float a2)
 {
@@ -432,10 +432,11 @@ LABEL_46:
 
 __int64 VectorGraphicsShapePathRect_Unknown13(float* a1, double** a2, int* a3,
                                               _DWORD** a4, _DWORD* a5,
-                                              __int64 a6, long double a7)
+                                              __int64 a6)
 {
 
 #pragma clang fp contract(off)
+  long double a7;
   float v7;
   int v8;
   float32x2_t* v9;

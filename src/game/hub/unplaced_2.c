@@ -80,7 +80,7 @@ __int64 GameHr_67f460(__int64);
 __int64 GameHr_cacc00(_QWORD);
 __int64 GameHr_cae2c0(_QWORD, _QWORD);
 __int64 GameHr_cfd8e0(__int64 result, char);
-__int64 game_hub_d6b220(__int64, float32x4_t*, double);
+__int64 game_hub_d6b220(__int64, float32x4_t*);
 __int64 GameHr_d8ce40(__int64 result);
 __int64 GameHr_db0f70(__int64 result);
 __int64 GameHr_db0fa0(__int64, __int64);
@@ -746,11 +746,10 @@ game_hub_fb6f80_alt1(__int64 a1,
 __int64 game_hub_1001800_alt1(__int64 result) __asm__("game_hub_1001800");
 __n128 game_hub_1001960();
 __int64 game_hub_1001a00();
-void game_hub_1001b60(float32x4_t* a1, __n128 result);
+void game_hub_1001b60(float32x4_t* a1);
 __n128 game_hub_1001d00(__int64 a1);
 void game_hub_102d900(__int64 a1);
-__n128 game_hub_1035650(__int64 a1, __int64 a2, __int64 a3, float* a4,
-                        __n128 result);
+__n128 game_hub_1035650(__int64 a1, __int64 a2, __int64 a3, float* a4);
 __attribute__((swiftcall)) void game_hub_10c3a70(PSEUDO_X8 x8_, __int64 a1);
 float32x2_t game_hub_10c3b70(_QWORD* a1);
 __attribute__((swiftcall)) void LocatorDispos_db1f30(PSEUDO_X8,
@@ -2012,7 +2011,7 @@ __int64 game_hub_f71fc0(__int64 a1, float32x4_t* a2, unsigned __int8* a3)
   game_hub_f724a0((void*)(&v12_.v12), a1, &v10_.v10, a3);
   if (v12_.v12 != 0 && *(float*)(v12_.v12 + 260) > 0x0.0p+0f &&
       (LODWORD(v4) = *(_DWORD*)(v12_.v12 + 264), *(float*)&v4 > 0x0.0p+0f) &&
-      (game_hub_d6b220(v12_.v12, a2, v4) & 1) != 0) {
+      (game_hub_d6b220(v12_.v12, a2) & 1) != 0) {
     result = 1;
     v8 = v12_.v13;
     if (v12_.v13 == 0) {
@@ -11218,10 +11217,11 @@ __int64 game_hub_1001a00()
                      0x1.47ae140000000p-8f, 0x1.0000000000000p+0f);
 }
 
-void game_hub_1001b60(float32x4_t* a1, __n128 result)
+void game_hub_1001b60(float32x4_t* a1)
 {
 
 #pragma clang fp contract(off)
+  __n128 result;
   __int64 v2;
   float32x4_t v3;
   __int64 v4;
@@ -12117,9 +12117,9 @@ LABEL_111:
   return v25;
 }
 
-__n128 game_hub_1035650(__int64 a1, __int64 a2, __int64 a3, float* a4,
-                        __n128 result)
+__n128 game_hub_1035650(__int64 a1, __int64 a2, __int64 a3, float* a4)
 {
+  __n128 result;
   float v5;
   float v7;
   float v8;

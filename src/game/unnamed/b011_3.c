@@ -45,8 +45,9 @@ __int64 GameHr_f482e0(__int64);
 
 __int64 StateGuard_f4f8b0(_QWORD, _QWORD, _QWORD);
 
-__int64 GameHr_d13680(__int64 a1, _QWORD* a2, char a3, long double a4)
+__int64 GameHr_d13680(__int64 a1, _QWORD* a2, char a3)
 {
+  long double a4;
   __int64 result;
   __int64 v5;
   __int64 v6;
@@ -219,8 +220,9 @@ __int64 GameHr_da7580(__int64 a1)
   return GameHr_f482e0(v8);
 }
 
-__int64 GameHr_daa180(__int64 a1, int* a2, long double a3)
+__int64 GameHr_daa180(__int64 a1, int* a2)
 {
+  long double a3;
   __int64 v3;
   unsigned int v4;
   int v6;

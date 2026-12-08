@@ -35,8 +35,8 @@ __int64 SkeletalBlendCallback_ce45a0(__int64 a1, __int64 a2);
 _QWORD* SkeletalBlendCallback_ce4aa0_alt1(
     _QWORD* result, int a2, float a3) __asm__("SkeletalBlendCallback_ce4aa0");
 void SkeletalBlendCallback_ce4b70(__int64 a1, int a2, long double a3);
-float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2, long double a3);
-float SkeletalBlendCallback_ce4db0(__int64 a1, int a2, long double a3);
+float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2);
+float SkeletalBlendCallback_ce4db0(__int64 a1, int a2);
 __int64 SkeletalBlendCallback_ce4ec0(__int64 result, int a2, float a3);
 _QWORD* GameRoutine_ce5320_alt1(_QWORD* result,
                                 __int64*) __asm__("AnimLayerCtrlModule_ce5320");
@@ -800,8 +800,9 @@ LABEL_10:
   }
 }
 
-float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2, long double a3)
+float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2)
 {
+  long double a3;
   __int64 v3;
   __int64* v4;
   __int64 v5;
@@ -871,8 +872,9 @@ LABEL_10:
   return *(float*)&a3;
 }
 
-float SkeletalBlendCallback_ce4db0(__int64 a1, int a2, long double a3)
+float SkeletalBlendCallback_ce4db0(__int64 a1, int a2)
 {
+  long double a3;
   __int64 v3;
   __int64* v4;
   __int64 v5;

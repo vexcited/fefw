@@ -42,8 +42,7 @@ __n128 CombatLegionManager_e2cca0_alt1(_QWORD) __asm__(
     "CombatLegionManager_e2cca0");
 extern _UNKNOWN* GameData_212c960;
 float powf(long double, float);
-__int64
-game_combat_anonymous_CmdBtlZoomIn_Schedule_closure_Invoke(long double a1);
+__int64 game_combat_anonymous_CmdBtlZoomIn_Schedule_closure_Invoke(void);
 __int64
 game_combat_anonymous_CmdBtlZoomIn_Schedule_closure5_Invoke(__int64 result);
 void game_combat_anonymous_CmdBtlZoomIn_Schedule_closure6_Invoke(
@@ -362,8 +361,9 @@ LABEL_69:
 
 __int64
 
-game_combat_anonymous_CmdBtlZoomIn_Schedule_closure_Invoke(long double a1)
+game_combat_anonymous_CmdBtlZoomIn_Schedule_closure_Invoke(void)
 {
+  long double a1;
   __int64 result;
 
   result = game_ProcFadeView_instance_;

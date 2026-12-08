@@ -58,7 +58,7 @@ __int64 GameHr_867df0(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_d38e30(_QWORD);
 char* GameHr_e37f80(signed __int64*, char*, char*);
-void game_combat_e3f8b0(_QWORD*, double, double, double, double);
+void game_combat_e3f8b0(_QWORD*);
 __attribute__((swiftcall)) void GameRoutine_e4c790(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 __int64 GameHr_e5ccc0(void);
@@ -100,8 +100,7 @@ int __cxa_guard_acquire(__int64);
 __int64 memcmp(__int64, __int64, unsigned __int64);
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void CharacterFacialController_10b2280(__int64, unsigned int, float);
-void GameRoutine_e3f8b0_alt1(_QWORD*, double,
-                             double) __asm__("game_combat_e3f8b0");
+void GameRoutine_e3f8b0_alt1(_QWORD*) __asm__("game_combat_e3f8b0");
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
@@ -462,7 +461,7 @@ __int64 GameHr_e4bf40(__int64 result)
           *(_QWORD*)(v37 + 88) = 0;
           *(_QWORD*)(v37 + 24) = __PAIR64__(LODWORD(v39), LODWORD(v38));
           *(_QWORD*)(v37 + 16) = __PAIR64__(LODWORD(v39), LODWORD(v38));
-          GameRoutine_e3f8b0_alt1(v40, v38, v39),
+          GameRoutine_e3f8b0_alt1(v40),
               v89 = COERCE_AS(__typeof__(v89),
                               PSEUDO_REGISTER(__n128, "v0", "=w"));
         }

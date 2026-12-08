@@ -55,7 +55,7 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_cmdbtl_ea5e20(__int64 result, __int64*, __int64*,
                            unsigned __int64);
-__int64 game_hub_d6b220(__int64, float32x4_t*, double, double);
+__int64 game_hub_d6b220(__int64, float32x4_t*);
 __int64 game_hub_dfb3f0(_QWORD*);
 __int64 game_hub_f71cb0(__int64, int);
 __int64 game_hub_f71fc0(__int64, __int64, __int64);
@@ -5245,9 +5245,7 @@ LABEL_18:
           if (*(float*)(*(_QWORD*)v20 + 276LL) > 0x0.0p+0f) {
             PSEUDO_LOW_LANE128(v22, n128_u32, *(_DWORD*)(v23 + 280));
             if (LANES128(v22).n128_f32[0] > 0x0.0p+0f &&
-                (game_hub_d6b220(v23 + 16, &v225_.v225,
-                                 LANES128(v22).n128_f64[0], v19) &
-                 1) != 0) {
+                (game_hub_d6b220(v23 + 16, &v225_.v225) & 1) != 0) {
               goto LABEL_24;
             }
           }

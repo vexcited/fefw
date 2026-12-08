@@ -8,7 +8,7 @@ _QWORD* game_character_IKSlopeQuadrupedal_IKSlopeQuadrupedal(_QWORD* result,
 __attribute__((swiftcall)) void math_622ac0(PSEUDO_X8, float32x2_t*);
 __int64 CharacterTrailModule_d3d630(_QWORD*, __int64*, __int64, int);
 __int64 GameRoutine_109d740(__int64 result, __int64, _QWORD*, unsigned int);
-__int64 GameRoutine_2b0();
+__int64 GameRoutine_2b0(__int64, __int64, __int64);
 __int64 GameRoutine_fc5020(__int64 result, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_109d2e0(__int64 result, __int64, const char*, __int64,
@@ -29,8 +29,7 @@ extern __int64* GameData_212c838;
 extern __int64 GameData_212d270;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_2235720;
-float GameRoutine_5eaef0(__int64, float32x4_t*, float, float, float, float,
-                         double, double);
+float GameRoutine_5eaef0(__int64, float32x4_t*, float, float, float, float);
 int __cxa_guard_acquire(__int64);
 void GameRoutine_10e33a0(__int64*, _QWORD*);
 void GameRoutine_112ca50(__int64);
@@ -42,7 +41,8 @@ void gfxa_b40ac0(__int64, _QWORD*);
 __int64 memory_a60de0(__int64 result);
 void memory_b40670(__int64 a1, _QWORD* a2);
 __int64 memory_10e1fe0(__int64 result);
-float GameRoutine_5eaef0_alt1();
+extern _UNKNOWN* GameData_1f50948;
+extern __int64 (*GameData_212c848[2])();
 
 __int64 memory_a60de0(__int64 result)
 {
@@ -98,7 +98,8 @@ __int64 memory_a60de0(__int64 result)
         *(_UNKNOWN**)((char*)((_UNKNOWN**)0x38LL) + (_QWORD)v3) =
             (_UNKNOWN*)1065353216;
         game_14a0820(GameData_212c838);
-        GameRoutine_2b0();
+        GameRoutine_2b0((__int64)GameData_212c848[0], (__int64)GameData_212c838,
+                        (__int64)&GameData_1f50948);
         __cxa_guard_release((__int64)GameData_212c840);
         v3 = GameData_212c838;
       }
@@ -127,8 +128,9 @@ __int64 memory_a60de0(__int64 result)
     else {
       v6(v5, 8, 0);
       v12 = *(float32x4_t**)(v1 + 8);
-      (*(void (**)(__int64))(**(_QWORD**)(*(_QWORD*)(v1 + 24) + 16LL) + 176LL))(
-          *(_QWORD*)(*(_QWORD*)(v1 + 24) + 16LL));
+      (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
+          **(_QWORD**)(*(_QWORD*)(v1 + 24) + 16LL) + 176LL))(
+          (void*)&v28_, *(_QWORD*)(*(_QWORD*)(v1 + 24) + 16LL));
       v13 = v28_.v30;
       LANES128(v14).n128_u64[0] = v28_.v29;
       LANES128(v14).n128_u64[1] = v28_.v30;
@@ -152,8 +154,9 @@ __int64 memory_a60de0(__int64 result)
         v12[19] = v17;
       }
       v18 = *(_QWORD*)(v1 + 8);
-      (*(void (**)(__int64))(**(_QWORD**)(*(_QWORD*)(v1 + 24) + 16LL) + 176LL))(
-          *(_QWORD*)(*(_QWORD*)(v1 + 24) + 16LL));
+      (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
+          **(_QWORD**)(*(_QWORD*)(v1 + 24) + 16LL) + 176LL))(
+          (void*)&v28_, *(_QWORD*)(*(_QWORD*)(v1 + 24) + 16LL));
       v19 = v28_.v28;
       v27 = v28_.v28;
       if (COERCE_FLOAT(*(_OWORD*)(v18 + 336)) != *(float*)&v28_.v28 |
@@ -193,144 +196,317 @@ __int64 memory_a60de0(__int64 result)
 
 void memory_b40670(__int64 a1, _QWORD* a2)
 {
-  __int64 v2;
-  int v3;
-  __int64 v6;
-  __int64 v7;
-  __int64 v8;
   __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
+  int v10;
   __int64 v13;
-  float* v14;
+  __int64 v14;
   __int64 v15;
-  float v16;
-  float v17;
-  unsigned int v18;
-  float v19;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 v19;
   float v20;
+  float v21;
+  float v22;
+  float v23;
+  float v24;
+  float v25;
+  float32x4_t v26;
+  int8x16_t v27;
+  float32x4_t v28;
+  int8x16_t v29;
+  float32x4_t v30;
+  __int64 v31;
+  float32x4_t v32;
+  float32x4_t v33;
+  float32x4_t v34;
+  float32x4_t v35;
+  float32x4_t v36;
+  float32x4_t v37;
+  float32x4_t v38;
+  int32x4_t v39;
+  int32x4_t v40;
+  int32x4_t v41;
+  int8x16_t v42;
+  int8x16_t v43;
+  int8x16_t v44;
+  float32x4_t v45;
+  float32x4_t v46;
+  float32x4_t v47;
+  unsigned __int64 v48;
+  unsigned __int64 v49;
+  int8x16_t v50;
+  int8x16_t v51;
+  int8x16_t v52;
+  float32x4_t v53;
+  int8x16_t v54;
+  int8x16_t v55;
+  __int64 v56;
+  float* v57;
+  __int64 v58;
+  float v59;
+  float v60;
+  unsigned int v61;
+  float v62;
+  float v63;
+  float32x4_t v64[4];
 
-  v2 = *(_QWORD*)(a1 + 32);
-  if (*(_BYTE*)(v2 + 48) != 1) {
+  v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+  v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+  v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+  v9 = *(_QWORD*)(a1 + 32);
+  if (*(_BYTE*)(v9 + 48) != 1) {
     return;
   }
-  v3 = *(_DWORD*)(v2 + 304);
-  v6 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 13224LL);
-  if (v3 == -1) {
-    v9 = 0;
-    v8 = *(_QWORD*)(v6 + 48);
-    v10 = *(_QWORD*)(v6 + 56);
-    if (v10 == 0) {
+  v10 = *(_DWORD*)(v9 + 304);
+  v13 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 13224LL);
+  if (v10 == -1) {
+    v16 = 0;
+    v15 = *(_QWORD*)(v13 + 48);
+    v17 = *(_QWORD*)(v13 + 56);
+    if (v17 == 0) {
       goto LABEL_8;
     }
     goto LABEL_7;
   }
-  v7 = v6 + 1560LL * v3;
-  v8 = *(_QWORD*)(v7 + 1752);
-  v9 = *(_QWORD*)(v7 + 1760);
-  if (v9 != 0) {
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 8), 1u,
+  v14 = v13 + 1560LL * v10;
+  v15 = *(_QWORD*)(v14 + 1752);
+  v16 = *(_QWORD*)(v14 + 1760);
+  if (v16 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v16 + 8), 1u,
                               memory_order_relaxed);
   }
-  v10 = v9;
-  if (v8 == 0) {
-    v8 = *(_QWORD*)(v6 + 48);
-    v10 = *(_QWORD*)(v6 + 56);
-    if (v10 == 0) {
+  v17 = v16;
+  if (v15 == 0) {
+    v15 = *(_QWORD*)(v13 + 48);
+    v17 = *(_QWORD*)(v13 + 56);
+    if (v17 == 0) {
     LABEL_8:
-      if (v9 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
-                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
-        (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
-        std___1___shared_weak_count___release_weak(v9);
+      if (v16 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
+                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16),
+            v24 =
+                COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+            v27 =
+                COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+            v29 =
+                COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+        std___1___shared_weak_count___release_weak(v16),
+            v24 =
+                COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+            v27 =
+                COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+            v29 =
+                COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
       }
       goto LABEL_11;
     }
   LABEL_7:
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v10 + 8), 1u,
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v17 + 8), 1u,
                               memory_order_relaxed);
     goto LABEL_8;
   }
 LABEL_11:
-  v11 = *(_QWORD*)(a1 + 24);
-  *(_QWORD*)(a1 + 16) = v8;
-  *(_QWORD*)(a1 + 24) = v10;
-  if (v11 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
+  v18 = *(_QWORD*)(a1 + 24);
+  *(_QWORD*)(a1 + 16) = v15;
+  *(_QWORD*)(a1 + 24) = v17;
+  if (v18 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v18 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
-    std___1___shared_weak_count___release_weak(v11);
+    (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18),
+        v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+        v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+        v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+    std___1___shared_weak_count___release_weak(v18),
+        v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+        v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+        v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
   }
-  v12 = *(_QWORD*)(a1 + 56);
-  (*(void (**)(__int64))(*(_QWORD*)v12 + 72LL))(v12);
-  (*(void (**)(__int64))(*(_QWORD*)v12 + 56LL))(v12);
-  (*(void (**)(__int64))(*(_QWORD*)v12 + 64LL))(v12);
-  (*(void (**)(__int64))(*(_QWORD*)v12 + 80LL))(v12);
-  (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
-  GameRoutine_5eaef0_alt1();
+  v19 = *(_QWORD*)(a1 + 56);
+  v20 = (*(float (**)(__int64))(*(_QWORD*)v19 + 72LL))(v19),
+  v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+  v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+  v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+  v21 = (*(float (**)(__int64))(*(_QWORD*)v19 + 56LL))(v19),
+  v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+  v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+  v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+  v22 = (*(float (**)(__int64))(*(_QWORD*)v19 + 64LL))(v19),
+  v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+  v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+  v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+  v23 = (*(float (**)(__int64))(*(_QWORD*)v19 + 80LL))(v19),
+  v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+  v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+  v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+  v25 = v24;
+  {
+    float32x4x4_t rows_ =
+        ((float32x4x4_t (*)(__int64)) * (_QWORD*)(*(_QWORD*)v19 + 16LL))(v19);
+
+    *(long double*)&v26 =
+        COERCE_AS(__typeof__(*(long double*)&v26), rows_.val[0]);
+    v27 = COERCE_AS(__typeof__(v27), rows_.val[1]);
+    v29 = COERCE_AS(__typeof__(v29), rows_.val[2]);
+    v53 = COERCE_AS(__typeof__(v53), rows_.val[3]);
+    v24 = COERCE_AS(__typeof__(v24), rows_.val[1]);
+  }
+  LANES128(v28).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v27, COERCE_AS(int8x8_t, 0xB0A090807060504LL)))
+          .n64_u64[0];
+  *(int8x8_t*)&LANES128(v28).n128_i8[8] =
+      vqtbl1_s8(v27, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
+  LANES128(v30).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v29, COERCE_AS(int8x8_t, 0x30201000B0A0908LL)))
+          .n64_u64[0];
+  v31 = *(_QWORD*)(a1 + 72) + 16LL;
+  *(int8x8_t*)&LANES128(v30).n128_i8[8] =
+      vqtbl1_s8(v29, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
+  v32 = vmulq_f32(vmulq_f32(v26, v28), v30);
+  LANES128(v30).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v27, COERCE_AS(int8x8_t, 0x30201000B0A0908LL)))
+          .n64_u64[0];
+  *(int8x8_t*)&LANES128(v30).n128_i8[8] =
+      vqtbl1_s8(v27, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
+  LANES128(v33).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v29, COERCE_AS(int8x8_t, 0xB0A090807060504LL)))
+          .n64_u64[0];
+  *(int8x8_t*)&LANES128(v33).n128_i8[8] =
+      vqtbl1_s8(v29, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
+  v34 = vsubq_f32(v32, vmulq_f32(vmulq_f32(v26, v30), v33));
+  LANES128(v34).n128_u64[0] = LANES128_OF(vpaddq_f32(v34, v34)).n128_u64[0];
+  v35 = vaddq_f32(
+      vdupq_lane_s32(COERCE_AS(int32x2_t, LANES128(v34).n128_u64[0]), 0),
+      vdupq_lane_s32(COERCE_AS(int32x2_t, LANES128(v34).n128_u64[0]), 1));
+  v36 = vrecpeq_f32(v35);
+  v37 = vmulq_f32(v36, vrecpsq_f32(v36, v35));
+  v38 = vmulq_f32(v37, vrecpsq_f32(v37, v35));
+  v39 = vzip1q_s32(v26, v29);
+  v40 = vzip2q_s32(v26, v29);
+  v41 = vzip1q_s32(v27, COERCE_AS(int32x4_t, 0));
+  v42 = vzip2q_s32(v39, v41);
+  v43 = vzip1q_s32(v40, vzip2q_s32(v27, COERCE_AS(int32x4_t, 0)));
+  v44 = vzip1q_s32(v39, v41);
+  LANES128(v45).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v42, COERCE_AS(int8x8_t, 0xB0A090807060504LL)))
+          .n64_u64[0];
+  LANES128(v27).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v43, COERCE_AS(int8x8_t, 0x30201000B0A0908LL)))
+          .n64_u64[0];
+  LANES128(v46).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v43, COERCE_AS(int8x8_t, 0xB0A090807060504LL)))
+          .n64_u64[0];
+  LANES128(v47).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v44, COERCE_AS(int8x8_t, 0xB0A090807060504LL)))
+          .n64_u64[0];
+  *(int8x8_t*)&LANES128(v45).n128_i8[8] =
+      vqtbl1_s8(v42, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
+  v48 = LANES64_OF(vqtbl1_s8(v43, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL)))
+            .n64_u64[0];
+  v49 = LANES64_OF(vqtbl1_s8(v44, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL)))
+            .n64_u64[0];
+  *(int8x8_t*)&LANES128(v46).n128_i8[8] =
+      vqtbl1_s8(v43, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
+  LANES128(v43).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v42, COERCE_AS(int8x8_t, 0x30201000B0A0908LL)))
+          .n64_u64[0];
+  LANES128(v27).n128_u64[1] = v48;
+  LANES128(v28).n128_u64[0] =
+      LANES64_OF(vqtbl1_s8(v44, COERCE_AS(int8x8_t, 0x30201000B0A0908LL)))
+          .n64_u64[0];
+  LANES128(v47).n128_u64[1] = v49;
+  *(int8x8_t*)&LANES128(v43).n128_i8[8] =
+      vqtbl1_s8(v42, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
+  *(int8x8_t*)&LANES128(v28).n128_i8[8] =
+      vqtbl1_s8(v44, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
+  v50 = vmulq_f32(v38, vmlsq_f32(vmulq_f32(v45, v27), v43, v46));
+  v51 = vmulq_f32(v38, vmlsq_f32(vmulq_f32(v46, v28), v27, v47));
+  v52 = vmulq_f32(v38, vmlsq_f32(vmulq_f32(v43, v47), v28, v45));
+  v54 = vmlsq_laneq_f32(
+      vmlsq_lane_f32(vmulq_n_f32(vnegq_f32(v50), LANES128(v53).n128_f32[0]),
+                     v51, COERCE_AS(float32x2_t, LANES128(v53).n128_u64[0]), 1),
+      v52, v53, 2);
+  v55 = vceqzq_f32(v35);
+  v64[0] = vbicq_s8(v50, v55);
+  v64[1] = vbicq_s8(v51, v55);
+  v64[2] = vbicq_s8(v52, v55);
+  v64[3] = vbicq_s8(v54, v55);
+  GameRoutine_5eaef0(v31, v64, v20, v23 / v25, v21, v22),
+      v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+      v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+      v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
   *(_QWORD*)(*(_QWORD*)(a1 + 464) + 32LL) = 0xFFFFFFFF00000000LL;
-  v13 = *(_QWORD*)(*(_QWORD*)(a1 + 32) + 288LL);
-  v14 = *(float**)(v13 + 736);
-  v15 = *(_QWORD*)(v13 + 744);
-  if (v15 != 0) {
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v15 + 8), 1u,
+  v56 = *(_QWORD*)(*(_QWORD*)(a1 + 32) + 288LL);
+  v57 = *(float**)(v56 + 736);
+  v58 = *(_QWORD*)(v56 + 744);
+  if (v58 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v58 + 8), 1u,
                               memory_order_relaxed);
   }
-  v16 = *(float*)(a1 + 520);
+  v59 = *(float*)(a1 + 520);
   *(_QWORD*)(a1 + 524) = 7;
-  v17 = *v14;
-  if (*v14 > v16) {
-    v18 = 0;
+  v60 = *v57;
+  if (*v57 > v59) {
+    v61 = 0;
   LABEL_34:
-    *(_DWORD*)(a1 + 528) = v18;
-    *(_DWORD*)(a1 + 524) = ((_BYTE)v18 - 1) & 7;
-    v19 = v14[((_BYTE)v18 - 1) & 7];
-    v17 = v14[v18];
+    *(_DWORD*)(a1 + 528) = v61;
+    *(_DWORD*)(a1 + 524) = ((_BYTE)v61 - 1) & 7;
+    v62 = v57[((_BYTE)v61 - 1) & 7];
+    v60 = v57[v61];
     goto LABEL_35;
   }
-  if (v14[1] > v16) {
-    v18 = 1;
+  if (v57[1] > v59) {
+    v61 = 1;
     goto LABEL_34;
   }
-  if (v14[2] > v16) {
-    v18 = 2;
+  if (v57[2] > v59) {
+    v61 = 2;
     goto LABEL_34;
   }
-  if (v14[3] > v16) {
-    v18 = 3;
+  if (v57[3] > v59) {
+    v61 = 3;
     goto LABEL_34;
   }
-  if (v14[4] > v16) {
-    v18 = 4;
+  if (v57[4] > v59) {
+    v61 = 4;
     goto LABEL_34;
   }
-  if (v14[5] > v16) {
-    v18 = 5;
+  if (v57[5] > v59) {
+    v61 = 5;
     goto LABEL_34;
   }
-  if (v14[6] > v16) {
-    v18 = 6;
+  if (v57[6] > v59) {
+    v61 = 6;
     goto LABEL_34;
   }
-  v19 = v14[7];
-  if (v19 > v16) {
-    v18 = 7;
+  v62 = v57[7];
+  if (v62 > v59) {
+    v61 = 7;
     goto LABEL_34;
   }
 LABEL_35:
-  v20 = v16 - v19;
-  if (v19 > v17) {
-    v17 = v17 + 0x1.8000000000000p+4f;
+  v63 = v59 - v62;
+  if (v62 > v60) {
+    v60 = v60 + 0x1.8000000000000p+4f;
   }
-  if (v20 < 0x0.0p+0f) {
-    v20 = v20 + 0x1.8000000000000p+4f;
+  if (v63 < 0x0.0p+0f) {
+    v63 = v63 + 0x1.8000000000000p+4f;
   }
-  *(float*)(a1 + 532) = v20 / (float)(v17 - v19);
-  if (v15 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v15 + 8),
+  *(float*)(a1 + 532) = v63 / (float)(v60 - v62);
+  if (v58 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v58 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v15 + 16LL))(v15);
-    std___1___shared_weak_count___release_weak(v15);
+    (*(void (**)(__int64))(*(_QWORD*)v58 + 16LL))(v58),
+        v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+        v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+        v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
+    std___1___shared_weak_count___release_weak(v58),
+        v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+        v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+        v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
   }
-  gfxa_b40ac0(a1, a2);
+  gfxa_b40ac0(a1, a2),
+      v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s1", "=w")),
+      v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v1", "=w")),
+      v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(__n128, "v2", "=w"));
 }
 
 __int64 memory_10e1fe0(__int64 result)
@@ -558,6 +734,7 @@ LABEL_17:
               }
               (*((void (**)(__int64))v41 + 1))((__int64)v40);
             LABEL_79:
+              (void)*(volatile __int64*)(*(_QWORD*)(v2 + 32) + 8);
               v42 = *(_QWORD*)(*(_QWORD*)(v2 + 40) + 72LL);
               v43 = *(_QWORD*)(v4 + 48);
               v44 = *(_QWORD*)(v4 + 56);

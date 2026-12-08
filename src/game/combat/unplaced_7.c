@@ -9,7 +9,7 @@ __attribute__((swiftcall)) void game_combat_106b310(PSEUDO_X8, float*, float*,
                                                     float result);
 __int64 CharacterAppearance_10743e0(__int64);
 __int64 CinematicZoom_10e0fc0(__int64 result);
-__int64 CombatSequenceImpl_10d4560(__int64 result, int*, float, long double);
+__int64 CombatSequenceImpl_10d4560(__int64 result, int*, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_21d8778;
@@ -245,8 +245,7 @@ void game_combat_1065370(int** a1, double a2, long double a3)
             }
           }
         LABEL_75:
-          CombatSequenceImpl_10d4560(GameData_21ec7b0 + 136, *a1, *(float*)&v5,
-                                     a3);
+          CombatSequenceImpl_10d4560(GameData_21ec7b0 + 136, *a1, *(float*)&v5);
           return;
         }
       }

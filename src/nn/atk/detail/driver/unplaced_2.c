@@ -17,14 +17,17 @@ __int64 nn_atk_detail_2a69c0(__int64, __int64);
 __int64 rcContext_doStopTimer_283cf0(_QWORD);
 float GameHr_2a69d0(__int64, __int64);
 void nn_detail_UnexpectedDefaultImpl();
-__int64 nn_atk_detail_driver_294440(__int64 result, double a2, double a3,
-                                    float a4, long double a5, long double a6);
+__int64 nn_atk_detail_driver_294440(__int64 result);
 
-__int64 nn_atk_detail_driver_294440(__int64 result, double a2, double a3,
-                                    float a4, long double a5, long double a6)
+__int64 nn_atk_detail_driver_294440(__int64 result)
 {
 
 #pragma clang fp contract(off)
+  double a2;
+  double a3;
+  float a4;
+  long double a5;
+  long double a6;
   __int64 v6;
   __int64 v7;
   int v8;

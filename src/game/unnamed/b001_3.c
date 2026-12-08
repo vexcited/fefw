@@ -113,8 +113,7 @@ __int64 GameHr_2940e0(_QWORD, _QWORD);
 __int64 GameHr_294180(_QWORD);
 __int64 GameHr_2941c0(_QWORD);
 __int64 MmlSequenceTrack_294260(_QWORD, _QWORD);
-__int64 nn_atk_detail_driver_294440(__int64 result, double, double, float,
-                                    long double, long double);
+__int64 nn_atk_detail_driver_294440(__int64 result);
 bool GameRoutine_296660(__int64);
 bool GameRoutine_2966c0(__int64);
 __int64 GameRoutine_2967e0(__int64);
@@ -1034,7 +1033,7 @@ __int64 GameHr_294ce0(__int64 result, int a2, double a3, double a4, float a5,
   v7 = result;
   if (a2 > 1) {
     if (a2 == 2) {
-      result = nn_atk_detail_driver_294440(result, a3, a4, a5, a6, a7);
+      result = nn_atk_detail_driver_294440(result);
       v10 = *(_QWORD*)(v7 + 608);
       if (v10 != 0) {
         do {

@@ -15,7 +15,7 @@ extern __int64 (*wld_ModelModule_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
 __int64 ModelModule_Destructor(__int64 a1);
-__int64 ModelModule_Unknown7(__int64 result, long double a2);
+__int64 ModelModule_Unknown7(__int64 result);
 __int64 g3d_instance_model_19850c0(_QWORD, _QWORD, _QWORD);
 __int64 Scene_a70a20(_QWORD, _QWORD);
 __int64 Scene_a70ec0(_QWORD, _QWORD);
@@ -43,7 +43,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 float32x4_t InstanceModel_19862d0(__int64, int, float32x4_t*, float32x4_t*,
-                                  float32x4_t*, float32x4_t result);
+                                  float32x4_t*);
 void ModelModule_a7f2a0(__int64 a1, __int64* a2, int a3, float32x4_t* a4,
                         char a5);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -411,8 +411,9 @@ void ModelModule_Unknown6(__int64 a1, long double a2)
   }
 }
 
-__int64 ModelModule_Unknown7(__int64 result, long double a2)
+__int64 ModelModule_Unknown7(__int64 result)
 {
+  long double a2;
   __int64 v2;
   float v3;
   __int64 v4;
@@ -807,7 +808,7 @@ LABEL_8:
                      COERCE_UNSIGNED_INT(v32 * 0x1.1df46a0000000p-6f));
       LANES128(v35).n128_u64[1] = LANES128(v30).n128_u32[0];
       v38 = v35;
-      InstanceModel_19862d0(v31, v28++, &v36, &v38, &v37, v30);
+      InstanceModel_19862d0(v31, v28++, &v36, &v38, &v37);
     } while (v27 != v28);
   }
 }

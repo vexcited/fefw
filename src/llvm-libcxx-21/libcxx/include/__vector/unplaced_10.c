@@ -51,14 +51,14 @@ void __attribute__((noreturn)) GameRoutine_64aa00();
 void __attribute__((noreturn)) String_60a1d0();
 void llvm_libcxx_21_libcxx_include___vector_a598e0(__int64, __int64*, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-bool llvm_libcxx_21_libcxx_include___vector_a57070(
-    float32x2_t* a1, float32x2_t* a2, float32x2_t* a3, float32x2_t* a4,
-    float* a5, float* a6, double a7, double a8, long double a9, double a10,
-    double a11, float32x4_t a12, float32x4_t a13);
+bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
+                                                   float32x2_t* a2,
+                                                   float32x2_t* a3,
+                                                   float32x2_t* a4, float* a5,
+                                                   float* a6);
 int8x16_t* llvm_libcxx_21_libcxx_include___vector_a57200(int8x16_t* result,
                                                          float32x4_t* a2,
-                                                         float a3, double a4,
-                                                         double a5, double a6);
+                                                         float a3);
 void llvm_libcxx_21_libcxx_include___vector_a59220(__int64* a1, __int64 a2,
                                                    unsigned __int64 a3,
                                                    char a4);
@@ -73,11 +73,19 @@ __attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b35580(
     char a5, _QWORD* a6);
 __int64 llvm_libcxx_21_libcxx_include___vector_bd7540(__int64 result);
 
-bool llvm_libcxx_21_libcxx_include___vector_a57070(
-    float32x2_t* a1, float32x2_t* a2, float32x2_t* a3, float32x2_t* a4,
-    float* a5, float* a6, double a7, double a8, long double a9, double a10,
-    double a11, float32x4_t a12, float32x4_t a13)
+bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
+                                                   float32x2_t* a2,
+                                                   float32x2_t* a3,
+                                                   float32x2_t* a4, float* a5,
+                                                   float* a6)
 {
+  double a7;
+  double a8;
+  long double a9;
+  double a10;
+  double a11;
+  float32x4_t a12;
+  float32x4_t a13;
   float32x2_t v13;
   float v14;
   float32x2_t v15;
@@ -246,9 +254,11 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(
 
 int8x16_t* llvm_libcxx_21_libcxx_include___vector_a57200(int8x16_t* result,
                                                          float32x4_t* a2,
-                                                         float a3, double a4,
-                                                         double a5, double a6)
+                                                         float a3)
 {
+  double a4;
+  double a5;
+  double a6;
   float v6;
   float v7;
   float v8;

@@ -107,7 +107,7 @@ void CombatCamera_1097a60(float32x4_t*, float);
 void game_combat_1068b40(__int64, char);
 void GameHr_111f220(__int64, __int64, float*, float);
 void GameHr_d2a680(__int64, __int64*, float);
-void game_combat_e3f8b0(_QWORD*, double, double);
+void game_combat_e3f8b0(_QWORD*);
 void game_unnamed_e9f860();
 void Registration_a5aca0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
@@ -130,11 +130,8 @@ void game_combat_e44050(float32x4_t* a1);
 __int64 game_combat_e446a0(int32x2_t* a1);
 int32x2_t* game_combat_e447d0(int32x2_t* result);
 void game_combat_e449b0(__int64 a1);
-void game_combat_e44cd0_alt1(__int64 a1, long double a2);
-__int64 game_combat_e45210_alt2(__int64 result, long double a2, long double a3,
-                                double a4, long double a5, long double a6,
-                                long double a7,
-                                long double a8) __asm__("game_combat_e45210");
+void game_combat_e44cd0_alt1(__int64 a1);
+__int64 game_combat_e45210_alt2(__int64 result) __asm__("game_combat_e45210");
 void game_combat_1065a00(_BYTE* a1, __n128 a2);
 float game_combat_106aff0(__int64 a1);
 __int64 game_combat_106b2c0(__int64 a1, float a2);
@@ -206,9 +203,7 @@ void game_combat_110b040(__int64 a1, __int64 a2, __int64* a3);
 _QWORD* game_combat_110b5a0(__int64 a1, unsigned __int8* a2, char* a3);
 __int64 GameHr_e40f80_alt1(_QWORD, _QWORD) __asm__("GameHr_e40f80");
 __int64 GameHr_e412a0_alt1(_QWORD, _QWORD, _QWORD) __asm__("GameHr_e412a0");
-__int64 game_combat_e45210(__int64 result, long double a2, long double a3,
-                           double a4, long double a5, long double a6,
-                           long double a7, long double a8);
+__int64 game_combat_e45210(__int64 result);
 __int64 memchr_plt(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 strncat_plt(_QWORD, _QWORD, _QWORD);
@@ -217,7 +212,7 @@ float fmodf_plt(float, float);
 __int64 game_ff0ea0_alt1(_DWORD*, float32x4_t*, float32x4_t*, __int64*, float);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
 float game_e9f200(__int64 result);
-__int64 game_combat_e44cd0(__int64 a1, long double a2);
+__int64 game_combat_e44cd0(__int64 a1);
 
 __int64 game_combat_d360c0(__int64 a1, unsigned int a2, __int64* a3)
 {
@@ -1171,8 +1166,7 @@ void game_combat_e3f310(_QWORD* a1)
                 .n64_u64[0];
         *(_QWORD*)(v21 + 16) = LANES128(v22).n128_u64[0];
         *(_QWORD*)(v21 + 24) = LANES128(v22).n128_u64[0];
-        game_combat_e3f8b0(v23, LANES128(v22).n128_f64[0],
-                           LANES64(v24).n64_f64[0]),
+        game_combat_e3f8b0(v23),
             v36 =
                 COERCE_AS(__typeof__(v36), PSEUDO_REGISTER(float, "s0", "=w"));
       }
@@ -1250,7 +1244,7 @@ void game_combat_e3f310(_QWORD* a1)
     *(_QWORD*)(v38 + 88) = 0;
     *(_QWORD*)(v38 + 24) = __PAIR64__(LODWORD(v40), LODWORD(v39));
     *(_QWORD*)(v38 + 16) = __PAIR64__(LODWORD(v40), LODWORD(v39));
-    game_combat_e3f8b0(v41, v39, v40),
+    game_combat_e3f8b0(v41),
         v36 = COERCE_AS(__typeof__(v36), PSEUDO_REGISTER(float, "s0", "=w"));
   }
 }
@@ -2455,7 +2449,7 @@ __int64 game_combat_e446a0(int32x2_t* a1)
       LANES64(a1[14]).n64_u32[1] = 0;
     }
   LABEL_22:
-    game_combat_e44cd0_alt1((__int64)a1, v2),
+    game_combat_e44cd0_alt1((__int64)a1),
         v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
     result = game_combat_e45210_alt1((__int64)a1),
     v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -2791,8 +2785,9 @@ LABEL_39:
   }
 }
 
-__int64 game_combat_e44cd0(__int64 a1, long double a2)
+__int64 game_combat_e44cd0(__int64 a1)
 {
+  long double a2;
   __int64* v3;
   __int64 v4;
   __int64 v5;
@@ -3168,10 +3163,15 @@ LABEL_65:
   return result;
 }
 
-__int64 game_combat_e45210(__int64 result, long double a2, long double a3,
-                           double a4, long double a5, long double a6,
-                           long double a7, long double a8)
+__int64 game_combat_e45210(__int64 result)
 {
+  long double a2;
+  long double a3;
+  double a4;
+  long double a5;
+  long double a6;
+  long double a7;
+  long double a8;
   __int64 v8;
   __int64 v9;
   __int64 v10;

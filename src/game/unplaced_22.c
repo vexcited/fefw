@@ -87,8 +87,7 @@ __int64 UnitNatives_1187e60();
 __int64 VolunteerArgs_948220(__int16*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
-__int64 game_55c3a0(__int64 result, __int64, float, double, float, double,
-                    float);
+__int64 game_55c3a0(__int64 result, __int64, float);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_GetHero(unsigned __int8);
 __int64 game_HashString(__int64 result);
@@ -4719,8 +4718,7 @@ void game_d8ec60(__int64);
 void game_hub_e08150(__int64, __int64, const char**);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_1b0(unsigned __int64 a1);
-float game_55c300(__int64 a1, __int64 a2, float a3, double a4, float a5,
-                  double a6, float a7);
+float game_55c300(__int64 a1, __int64 a2);
 __int64 game_70efc0();
 float game_7c2010(float a1);
 void game_821570();
@@ -4763,9 +4761,13 @@ __int64 game_1b0(unsigned __int64 a1)
       *(__int64 (**)(void))a1))(a1);
 }
 
-float game_55c300(__int64 a1, __int64 a2, float a3, double a4, float a5,
-                  double a6, float a7)
+float game_55c300(__int64 a1, __int64 a2)
 {
+  float a3;
+  double a4;
+  float a5;
+  double a6;
+  float a7;
   float v8;
   float v9;
   float v10;
@@ -4796,7 +4798,7 @@ float game_55c300(__int64 a1, __int64 a2, float a3, double a4, float a5,
     LODWORD(z_) = *(_DWORD*)(a1 + 20);
     a4 = z_;
   }
-  game_55c3a0(a1, a2, v9 + *(float*)&a4, a4, a5, a6, a7);
+  game_55c3a0(a1, a2, v9 + *(float*)&a4);
   *(float*)(a1 + 20) = v8 + *(float*)(a1 + 20);
   return v8;
 }

@@ -401,8 +401,8 @@ __int64 Window_58a130(__int64, __int64);
 __int64 Window_58bda0(__int64 result, __int64);
 float Pane_58e030(__int64);
 long double DrawInfo_576b40(__int64, __int64);
-void Pane_58e740(__int64, __int64, __int64, char, long double);
-void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4, long double a5);
+void Pane_58e740(__int64, __int64, __int64, char);
+void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4);
 __int64 GameHr_5a18c0_alt1(__int64 a1, __int64 (*a2)(__int64, _QWORD),
                            __int64 a3, float* a4, _DWORD* a5, __int64 a6,
                            __int64 (*a7)(__int64*, char*, __int64, __int64),
@@ -2741,8 +2741,9 @@ __int64 GameHr_594ee0(__int64 result, __int64 a2)
   return result;
 }
 
-void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4, long double a5)
+void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4)
 {
+  long double a5;
   int v7;
   __int64 v8;
   _DWORD* v9;
@@ -2818,7 +2819,7 @@ void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4, long double a5)
   v38 = COERCE_AS(__typeof__(v38), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v65 = COERCE_AS(__typeof__(v65), PSEUDO_REGISTER(float, "s1", "=w")),
   v72 = COERCE_AS(__typeof__(v72), PSEUDO_REGISTER(float, "s1", "=w"));
-  Pane_58e740(a1, a2, a3, a4, a5),
+  Pane_58e740(a1, a2, a3, a4),
       v38 = COERCE_AS(__typeof__(v38), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v65 = COERCE_AS(__typeof__(v65), PSEUDO_REGISTER(float, "s1", "=w")),
       v72 = COERCE_AS(__typeof__(v72), PSEUDO_REGISTER(float, "s1", "=w"));

@@ -15,8 +15,8 @@ __int64 game_109f1e0(__int64, _BYTE*, long double, long double, long double,
                      long double, double);
 extern int GameData_21d87e8;
 extern int GameData_2235720;
-float SkeletalBlendCallback_ce4ca0(__int64, int, long double);
-float SkeletalBlendCallback_ce4db0(__int64, int, long double);
+float SkeletalBlendCallback_ce4ca0(__int64, int);
+float SkeletalBlendCallback_ce4db0(__int64, int);
 void CharacterWeaponAnimator_Unknown7(_QWORD* a1, double a2, double a3,
                                       long double a4, long double a5,
                                       double a6);
@@ -98,9 +98,8 @@ void CharacterWeaponAnimator_Unknown7(_QWORD* a1, double a2, double a3,
       if (v20 != 0 && *(_QWORD*)(v20 + 8) != -1 && (v21 = a1[5]) != 0) {
         if ((*(_BYTE*)(v21 + 341) & 1) != 0) {
           v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-              unsigned int,
-              (float)(SkeletalBlendCallback_ce4ca0(a1[7], 0, v11))));
-          if (*(float*)&v22 >= SkeletalBlendCallback_ce4db0(v10[7], 0, v22)) {
+              unsigned int, (float)(SkeletalBlendCallback_ce4ca0(a1[7], 0))));
+          if (*(float*)&v22 >= SkeletalBlendCallback_ce4db0(v10[7], 0)) {
             v23 = v10[7];
             v24 = v10;
             if (v23 != 0) {

@@ -12,7 +12,7 @@ __n128 GameHr_5c02d0(__int64, char);
 extern __int64* GameData_21364f0[4];
 long double SuperStripeSystem_5cfd20(long double result, __int64, __int64,
                                      __int64, __int64, __int64);
-__int64 SuperStripeSystem_5cd920(__int64 a1, double a2, long double a3);
+__int64 SuperStripeSystem_5cd920(__int64 a1);
 void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
                               __int64 a5, __int64 a6);
 void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2);
@@ -38,10 +38,12 @@ float SuperStripeSystem_5d0cd0_alt1(_OWORD*, float32x4_t*, __int64, int, int,
 float SuperStripeSystem_5d0cd0_alt2(_OWORD*, float32x4_t*, __int64, int, int,
                                     float);
 
-__int64 SuperStripeSystem_5cd920(__int64 a1, double a2, long double a3)
+__int64 SuperStripeSystem_5cd920(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  double a2;
+  long double a3;
   float32x4_t* v4;
   int8x16_t* v6;
   _QWORD* v7;

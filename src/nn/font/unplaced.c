@@ -31,12 +31,12 @@ float nn_font_568880_alt1(__int64 a1, unsigned __int64 a2, int a3, int a4,
                           _DWORD* a5, __int64 a6);
 __int64 nn_font_5697e0(__int64 a1, int a2, float* a3);
 __int64 nn_font_569bc0(__int64 a1, int a2, float* a3, __int64 a4);
-float GameRoutine_55c300_alt1(__int64, __int64, float) __asm__("game_55c300");
-float game_55c300(__int64, __int64, float);
+float GameRoutine_55c300_alt1(__int64, __int64) __asm__("game_55c300");
+float game_55c300(__int64, __int64);
 __int64 GameRoutine_5662e0_alt1(_QWORD);
 __int64 GameRoutine_567cd0_alt1(_QWORD);
 float GameRoutine_5691c0_alt1(__int64, float*, float*, __int64, unsigned int);
-float game_55c300_alt1(__int64, __int64, float, double);
+float game_55c300_alt1(__int64, __int64);
 float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
                      __int64 a6);
 
@@ -1560,7 +1560,7 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
              (float)(PSEUDO_UNFUSED(*(float*)(a1 + 16) *
                                     (float)(-SWORD2(f_.v159) - v104)));
       *(float*)(a1 + 24) = v106;
-      game_55c300_alt1(a1, (__int64)&f_.v155, v106, v105),
+      game_55c300_alt1(a1, (__int64)&f_.v155),
           v83 = COERCE_AS(__typeof__(v83), PSEUDO_REGISTER(float, "s0", "=w"));
       *(_DWORD*)(a1 + 24) = v54;
       DWORDn(f_.v152, sizeof(f_.v152) / 4 - 1) = v35;
@@ -2672,7 +2672,7 @@ float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
              (float)(PSEUDO_UNFUSED(*(float*)(a1 + 16) *
                                     (float)(-SWORD2(v143_.v158) - v104)));
       *(float*)(a1 + 24) = v106;
-      game_55c300_alt1(a1, (__int64)&v143_.v154, v106, v105),
+      game_55c300_alt1(a1, (__int64)&v143_.v154),
           v84 = COERCE_AS(__typeof__(v84), PSEUDO_REGISTER(float, "s0", "=w"));
       *(_DWORD*)(a1 + 24) = v56;
       DWORDn(v143_.v151, sizeof(v143_.v151) / 4 - 1) = v37;

@@ -9,7 +9,7 @@ void nn_ui2d_58b740(__int64, __int64, __int64, unsigned __int16);
 float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
                      float* a5, float* a6);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 nn_ui2d_58b5a0(__int64 result, float*, float);
+__int64 nn_ui2d_58b5a0(__int64 result, float*);
 
 float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
                      float* a5, float* a6)
@@ -101,7 +101,7 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
     }
     *(float*)(v12 + 284) = v18;
   }
-  v19 = nn_ui2d_58b5a0(a1, (float*)v12, v18),
+  v19 = nn_ui2d_58b5a0(a1, (float*)v12),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w"));
   {
     v20 = *(float32x4_t*)(a2 + 80);

@@ -13,14 +13,15 @@ extern __int64 (*game_map_anonymous_ProcUnitFade_vtable[])();
 extern __int64 GameData_21cd100;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
-__int64 ProcUnitFade_Destructor(__int64 a1, long double a2, long double a3);
-__int64 ProcUnitFade_DeletingDestructor(__int64 a1, long double a2,
-                                        long double a3);
+__int64 ProcUnitFade_Destructor(__int64 a1);
+__int64 ProcUnitFade_DeletingDestructor(__int64 a1);
 __int64 ProcUnitFade_770930(__int64 a1);
 bool ProcUnitFade_Unknown18(__int64 a1);
 
-__int64 ProcUnitFade_Destructor(__int64 a1, long double a2, long double a3)
+__int64 ProcUnitFade_Destructor(__int64 a1)
 {
+  long double a2;
+  long double a3;
   __int64 v3;
   int v5;
   __int64 v6;
@@ -87,9 +88,10 @@ LABEL_9:
       a1 + 88);
 }
 
-__int64 ProcUnitFade_DeletingDestructor(__int64 a1, long double a2,
-                                        long double a3)
+__int64 ProcUnitFade_DeletingDestructor(__int64 a1)
 {
+  long double a2;
+  long double a3;
   __int64 v3;
   int v5;
   __int64 v6;

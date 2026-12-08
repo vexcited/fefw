@@ -20,31 +20,38 @@ int32x2_t physx_Gu_PCMMeshContactGeneration_PCMMeshContactGeneration(
     __int64);
 void physx_Gu_HeightFieldUtil_overlapAABBTriangles(__int64, float*, __int64,
                                                    unsigned int);
-bool physx_source_geomutils_src_pcm_4dce40(
-    __int64 a1, __int64 a2, int8x16_t* a3, int32x4_t* a4, int32x2_t* a5,
-    __int64* a6, __int64 a7, double a8, double a9, double a10, double a11,
-    float32x4_t a12, double a13, double a14, float32x4_t a15);
+bool physx_source_geomutils_src_pcm_4dce40(__int64 a1, __int64 a2,
+                                           int8x16_t* a3, int32x4_t* a4,
+                                           int32x2_t* a5, __int64* a6,
+                                           __int64 a7);
 __int64 physx_source_geomutils_src_pcm_5017e0(__int64 result, __int64 a2);
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;
 extern __int128 GameData_1a837f0;
 extern __int128 GameData_1a83930;
-__int64 physx_source_geomutils_src_pcm_4f1e20(
-    __int64 a1, _DWORD* a2, _DWORD* a3, float32x4_t* a4, float32x2_t* a5,
-    double a6, double a7, double a8, double a9, float32x4_t a10, double a11,
-    double a12, float32x4_t a13, __int64 a14, __int64 a15);
-__int64 physx_source_geomutils_src_pcm_4f70c0(__int64 a1, double a2,
-                                              float32x2_t a3, __int64 a4,
+__int64 physx_source_geomutils_src_pcm_4f1e20(__int64 a1, _DWORD* a2,
+                                              _DWORD* a3, float32x4_t* a4,
+                                              float32x2_t* a5, __int64 a14,
+                                              __int64 a15);
+__int64 physx_source_geomutils_src_pcm_4f70c0(__int64 a1, __int64 a4,
                                               float32x4_t* a5, float32x4_t* a6,
                                               int32x2_t* a7, __int64 a8,
                                               __int64 a9);
 
-bool physx_source_geomutils_src_pcm_4dce40(
-    __int64 a1, __int64 a2, int8x16_t* a3, int32x4_t* a4, int32x2_t* a5,
-    __int64* a6, __int64 a7, double a8, double a9, double a10, double a11,
-    float32x4_t a12, double a13, double a14, float32x4_t a15)
+bool physx_source_geomutils_src_pcm_4dce40(__int64 a1, __int64 a2,
+                                           int8x16_t* a3, int32x4_t* a4,
+                                           int32x2_t* a5, __int64* a6,
+                                           __int64 a7)
 {
+  double a8;
+  double a9;
+  double a10;
+  double a11;
+  float32x4_t a12;
+  double a13;
+  double a14;
+  float32x4_t a15;
   int8x16_t v15;
   float32x4_t v17;
   int8x16_t v18;
@@ -1032,11 +1039,19 @@ bool physx_source_geomutils_src_pcm_4dce40(
       v21, a7, v266, v265, &v268);
 }
 
-__int64 physx_source_geomutils_src_pcm_4f1e20(
-    __int64 a1, _DWORD* a2, _DWORD* a3, float32x4_t* a4, float32x2_t* a5,
-    double a6, double a7, double a8, double a9, float32x4_t a10, double a11,
-    double a12, float32x4_t a13, __int64 a14, __int64 a15)
+__int64 physx_source_geomutils_src_pcm_4f1e20(__int64 a1, _DWORD* a2,
+                                              _DWORD* a3, float32x4_t* a4,
+                                              float32x2_t* a5, __int64 a14,
+                                              __int64 a15)
 {
+  double a6;
+  double a7;
+  double a8;
+  double a9;
+  float32x4_t a10;
+  double a11;
+  double a12;
+  float32x4_t a13;
   float32x4_t v15;
   int32x4_t v16;
   int32x4_t v17;
@@ -1421,12 +1436,13 @@ __int64 physx_source_geomutils_src_pcm_4f1e20(
   return v38 & 1;
 }
 
-__int64 physx_source_geomutils_src_pcm_4f70c0(__int64 a1, double a2,
-                                              float32x2_t a3, __int64 a4,
+__int64 physx_source_geomutils_src_pcm_4f70c0(__int64 a1, __int64 a4,
                                               float32x4_t* a5, float32x4_t* a6,
                                               int32x2_t* a7, __int64 a8,
                                               __int64 a9)
 {
+  double a2;
+  float32x2_t a3;
   int8x16_t v9;
   float32x4_t v10;
   float32x4_t v11;
@@ -1728,11 +1744,13 @@ __int64 physx_source_geomutils_src_pcm_5017e0(__int64 result, __int64 a2)
 
 __int64 physx_source_geomutils_src_pcm_4f21f0(__int64 a1, __int64 a2,
                                               _DWORD* a3, int32x4_t* a4,
-                                              float32x2_t* a5, float32x4_t a6,
-                                              double a7, double a8,
-                                              float32x4_t a9, __int64 a10,
+                                              float32x2_t* a5, __int64 a10,
                                               __int64 a11)
 {
+  float32x4_t a6;
+  double a7;
+  double a8;
+  float32x4_t a9;
   int8x16_t v11;
   int8x8_t v12;
   float32x4_t v13;
@@ -2011,10 +2029,11 @@ __int64 physx_source_geomutils_src_pcm_4f21f0(__int64 a1, __int64 a2,
 
 __int64 physx_source_geomutils_src_pcm_4f71f0(__int64 a1, __int64 a2,
                                               _DWORD* a3, _DWORD* a4,
-                                              float32x2_t* a5, float32x4_t a6,
-                                              float32x4_t a7, __int64 a8,
+                                              float32x2_t* a5, __int64 a8,
                                               __int64 a9)
 {
+  float32x4_t a6;
+  float32x4_t a7;
   float v9;
   float32x4_t v10;
   float32x4_t v11;

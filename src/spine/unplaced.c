@@ -34,8 +34,7 @@ void std___1_locale_Destroy_locale(__int64);
 __int64 spine_190b990(__int64 result, char a2);
 __int64 spine_190c180(__int64 result);
 void spine_19171d0(__int64 a1, __int64 a2, int8x16_t* a3, char a4, char a5);
-long double spine_1917380(__int64 a1, __int64 a2, _BYTE* a3, char a4, char a5,
-                          float a6, double a7, float a8, float a9, float a10);
+long double spine_1917380(__int64 a1, __int64 a2, _BYTE* a3, char a4, char a5);
 __int64 spine_1917700(__int64 a1, unsigned __int8* a2, unsigned int a3);
 
 __int64 spine_190b990(__int64 result, char a2)
@@ -515,11 +514,15 @@ void spine_19171d0(__int64 a1, __int64 a2, int8x16_t* a3, char a4, char a5)
   }
 }
 
-long double spine_1917380(__int64 a1, __int64 a2, _BYTE* a3, char a4, char a5,
-                          float a6, double a7, float a8, float a9, float a10)
+long double spine_1917380(__int64 a1, __int64 a2, _BYTE* a3, char a4, char a5)
 {
 
 #pragma clang fp contract(off)
+  float a6;
+  double a7;
+  float a8;
+  float a9;
+  float a10;
   int8x16_t v10;
   long double result;
   int8x16_t v12;

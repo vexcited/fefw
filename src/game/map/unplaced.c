@@ -1049,19 +1049,19 @@ __int64 game_map_76c260(__int64 a1, __int64 a2);
 __int64 game_map_76ccf0(__int64 a1, __int64 a2, int a3, int a4, int a5, int a6);
 void game_map_7823c0(int* a1, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
                      __int64 a6);
-bool game_map_782c60(_QWORD* a1, int a2, int a3, long double a4);
+bool game_map_782c60(_QWORD* a1, int a2, int a3);
 void game_map_7832e0_alt2(int* a1, unsigned int* a2, _QWORD* a3,
                           unsigned __int64 a4, unsigned int* a5,
                           long double a6) __asm__("game_map_7832e0");
 void game_map_783fa0(int* a1, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
                      __int64 a6);
-bool game_map_784840(_QWORD* a1, int a2, int a3, long double a4);
+bool game_map_784840(_QWORD* a1, int a2, int a3);
 void game_map_784ec0_alt2(int* a1, unsigned int* a2, _QWORD* a3,
                           unsigned __int64 a4, unsigned int* a5,
                           long double a6) __asm__("game_map_784ec0");
 void game_map_785b80(int* a1, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
                      __int64 a6);
-bool game_map_786420(_QWORD* a1, int a2, int a3, long double a4);
+bool game_map_786420(_QWORD* a1, int a2, int a3);
 void game_map_786aa0_alt2(int* a1, unsigned int* a2, _QWORD* a3,
                           unsigned __int64 a4, unsigned int* a5,
                           long double a6) __asm__("game_map_786aa0");
@@ -8502,8 +8502,9 @@ void game_map_7823c0(int* a1, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
   }
 }
 
-bool game_map_782c60(_QWORD* a1, int a2, int a3, long double a4)
+bool game_map_782c60(_QWORD* a1, int a2, int a3)
 {
+  long double a4;
   __int64 v4;
   int v5;
   int v6;
@@ -10130,8 +10131,9 @@ void game_map_783fa0(int* a1, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
   }
 }
 
-bool game_map_784840(_QWORD* a1, int a2, int a3, long double a4)
+bool game_map_784840(_QWORD* a1, int a2, int a3)
 {
+  long double a4;
   __int64 v4;
   int v5;
   int v6;
@@ -11758,8 +11760,9 @@ void game_map_785b80(int* a1, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
   }
 }
 
-bool game_map_786420(_QWORD* a1, int a2, int a3, long double a4)
+bool game_map_786420(_QWORD* a1, int a2, int a3)
 {
+  long double a4;
   __int64 v4;
   int v5;
   int v6;

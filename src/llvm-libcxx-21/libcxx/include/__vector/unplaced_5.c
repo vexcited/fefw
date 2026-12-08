@@ -70,8 +70,8 @@ void game_1052fc0(_QWORD*, const char*, unsigned __int64);
 void llvm_libcxx_21_libcxx_include___vector_d3ade0(__int64 a1, __int64 a2,
                                                    __int64 a3, __int64 a4,
                                                    __int64 a5);
-__attribute__((swiftcall)) void
-CharacterTrailVertex_d35280(PSEUDO_X8, __int64*, long double, long double);
+__attribute__((swiftcall)) void CharacterTrailVertex_d35280(PSEUDO_X8,
+                                                            __int64*);
 
 void llvm_libcxx_21_libcxx_include___vector_d3ade0(__int64 a1, __int64 a2,
                                                    __int64 a3, __int64 a4,
@@ -595,8 +595,7 @@ LABEL_51:
                               PSEUDO_REGISTER(__n128, "v1", "=w"));
           f_.v121 = v63;
         }
-        CharacterTrailVertex_d35280((void*)(&f_.v117), (__int64*)&f_.v120, v56,
-                                    v57),
+        CharacterTrailVertex_d35280((void*)(&f_.v117), (__int64*)&f_.v120),
             v56 =
                 COERCE_AS(__typeof__(v56), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v57 =

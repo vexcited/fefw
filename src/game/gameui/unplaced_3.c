@@ -155,7 +155,7 @@ __int64 game_gameui_1599e20();
 void game_gameui_15d9250(__int64* a1, __int64 a2);
 void game_gameui_1718860(__int64 a1, const char* a2);
 __int64 game_gameui_17aa8e0(__int64 a1);
-__int64 game_gameui_17ba570(long double a1, long double a2);
+__int64 game_gameui_17ba570(void);
 __int64 game_gameui_18a2660(_QWORD* a1, __int64 a2, __int64 a3);
 void game_gameui_18a2880(__int64* a1);
 void game_gameui_19adee0(_QWORD* a1);
@@ -1799,10 +1799,12 @@ __int64 game_gameui_17aa8e0(__int64 a1)
   return LayoutAccessor_155e830((__int64)v2, 0);
 }
 
-__int64 game_gameui_17ba570(long double a1, long double a2)
+__int64 game_gameui_17ba570(void)
 {
 
 #pragma clang fp contract(off)
+  long double a1;
+  long double a2;
   __int64 result;
   char v3;
 

@@ -4,12 +4,13 @@
 
 extern _UNKNOWN* GameData_212ea38;
 float powf(float, float);
-__int64 game_character_bd87d0(float a1, __int64 a2, __int64 a3, _BYTE* a4);
+__int64 game_character_bd87d0(__int64 a2, __int64 a3, _BYTE* a4);
 
-__int64 game_character_bd87d0(float a1, __int64 a2, __int64 a3, _BYTE* a4)
+__int64 game_character_bd87d0(__int64 a2, __int64 a3, _BYTE* a4)
 {
 
 #pragma clang fp contract(off)
+  float a1;
   float v6;
   float v7;
   float v8;

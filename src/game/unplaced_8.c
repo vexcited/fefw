@@ -413,8 +413,7 @@ extern char GameData_1bf68f2;
 extern int GameData_1bf6fb0[];
 float cosf(float);
 float sinf(float);
-long double spine_1917380(__int64, __int64, _BYTE*, char, char, float, double,
-                          float, float, float);
+long double spine_1917380(__int64, __int64, _BYTE*, char, char);
 long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 long double spine_MathUtil_clamp(float, double, float);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
@@ -459,8 +458,7 @@ __attribute__((swiftcall)) void game_18c9a10(PSEUDO_X8 x8_, __int64 a1,
                                              __int64 a2, __int64 a3);
 __int64 game_18ca380(__int64 a1, float a2);
 __int64 game_18ca430(__int64 a1);
-__int64 game_191b920(__int64 result, _BYTE* a2, _BYTE* a3, float a4, float a5,
-                     float a6, float a7);
+__int64 game_191b920(__int64 result, _BYTE* a2, _BYTE* a3);
 __int64 game_191c8b0(__int64 a1, __int64 a2);
 __int64 game_191cb10(__int64 a1, __int64 a2);
 __int64 game_191cd20(__int64 a1, __int64 a2);
@@ -4815,9 +4813,12 @@ __int64 game_18ca430(__int64 a1)
   return result;
 }
 
-__int64 game_191b920(__int64 result, _BYTE* a2, _BYTE* a3, float a4, float a5,
-                     float a6, float a7)
+__int64 game_191b920(__int64 result, _BYTE* a2, _BYTE* a3)
 {
+  float a4;
+  float a5;
+  float a6;
+  float a7;
   __int64 v7;
   int8x16_t v8;
   unsigned int v9;

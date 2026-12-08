@@ -107,7 +107,7 @@ void IKFoot_10e4480_alt1(__int64*, unsigned __int64) __asm__("IKFoot_10e4480");
 void __attribute__((noreturn)) GameRoutine_10e5410();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3);
-float IKFoot_Unknown3(__int64 a1, float32x4_t a2);
+float IKFoot_Unknown3(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
@@ -1154,8 +1154,9 @@ __int64 IKFoot_Destructor(_QWORD* a1)
   return result;
 }
 
-float IKFoot_Unknown3(__int64 a1, float32x4_t a2)
+float IKFoot_Unknown3(__int64 a1)
 {
+  float32x4_t a2;
   float v2;
   float32x4_t* v3;
   float v4;

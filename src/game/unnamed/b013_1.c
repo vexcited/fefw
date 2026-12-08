@@ -1630,7 +1630,7 @@ __int64 game_809dc0(__int64, _QWORD*, float);
 extern _UNKNOWN* GameData_212c958;
 extern _UNKNOWN* GameData_212c960;
 extern __int64 game_ProcFadeView_instance_;
-void GameHr_f3e950(__n128 a1);
+void GameHr_f3e950(void);
 
 __int64 GameHr_eaacb0(__int64 a1)
 {
@@ -10158,12 +10158,13 @@ void GameHr_f3dd40()
   }
 }
 
-void GameHr_f3e950(__n128 a1)
+void GameHr_f3e950(void)
 {
 
 #pragma clang fp contract(on)
 
 #pragma clang fp contract(off)
+  __n128 a1;
   int v1;
   int v2;
   unsigned __int64 v3;

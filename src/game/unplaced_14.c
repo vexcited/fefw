@@ -1362,8 +1362,7 @@ unsigned __int64 game_18edba0(__int64 a1);
 void game_18eeb40(__int64 a1);
 void game_18f3260(__int64 a1, __int64 a2, int a3);
 __int64 game_1919ef0();
-__int64 game_191ba20(__int64 result, _BYTE* a2, float a3, double a4, float a5,
-                     float a6, float a7);
+__int64 game_191ba20(__int64 result, _BYTE* a2);
 __int64 game_191d030(__int64 a1, __int64 a2);
 __int64 game_191d050(__int64 a1, __int64 a2);
 void game_191d680(__int64 a1, char a2);
@@ -18078,11 +18077,15 @@ LABEL_10:
   return result;
 }
 
-__int64 game_191ba20(__int64 result, _BYTE* a2, float a3, double a4, float a5,
-                     float a6, float a7)
+__int64 game_191ba20(__int64 result, _BYTE* a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
+  double a4;
+  float a5;
+  float a6;
+  float a7;
   int8x16_t v7;
   int8x16_t v8;
 

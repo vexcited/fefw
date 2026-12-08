@@ -41,7 +41,7 @@ float powf(float, float);
 float32x4_t
 math_Mtx43_SetRotate_alt1(float32x4_t*,
                           float32x4_t*) __asm__("math_Mtx43_SetRotate");
-float IKChariot_Unknown3(__int64 a1, float result);
+float IKChariot_Unknown3(__int64 a1);
 void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3);
 void game_character_IKChariot_IKChariot_lambda2_Invoke(__int64 a1, __int64 a2,
                                                        int8x16_t** a3);
@@ -285,8 +285,9 @@ void game_character_IKChariot_IKChariot(__int64 a1, _QWORD* a2, __int64 a3)
   }
 }
 
-float IKChariot_Unknown3(__int64 a1, float result)
+float IKChariot_Unknown3(__int64 a1)
 {
+  float result;
   __int64 v2;
   __int64 v5;
   float* v6;

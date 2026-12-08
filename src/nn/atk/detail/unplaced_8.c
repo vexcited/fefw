@@ -28,7 +28,7 @@ float GameHr_2a3520(__int64, int);
 typedef __int64 GameAlign_21a359c __attribute__((aligned(4)));
 extern GameAlign_21a359c GameData_21a359c;
 __int64 nn_atk_detail_293bd0(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
-float nn_atk_detail_2a3850(__int64 a1, int a2, float result, float a4);
+float nn_atk_detail_2a3850(__int64 a1, int a2);
 float nn_atk_detail_2a38f0(__int64 a1);
 __int64 nn_atk_detail_2b9950();
 
@@ -163,10 +163,12 @@ __int64 nn_atk_detail_293bd0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   return result;
 }
 
-float nn_atk_detail_2a3850(__int64 a1, int a2, float result, float a4)
+float nn_atk_detail_2a3850(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
+  float a4;
   unsigned int v4;
   unsigned int v5;
   unsigned int v6;

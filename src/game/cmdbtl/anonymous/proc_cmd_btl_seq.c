@@ -240,7 +240,7 @@ void ProcCmdBtlSeq_e65480(__int64 a1);
 __int64 game_809dc0(__int64, _QWORD*, float);
 extern _UNKNOWN* GameData_212c960;
 extern __int64 game_ProcFadeView_instance_;
-__int64 ProcCmdBtlSeq_e66220(__n128 a1);
+__int64 ProcCmdBtlSeq_e66220(void);
 
 const char* ProcCmdBtlSeq_e64090(__int64 a1)
 {
@@ -2256,12 +2256,13 @@ void ProcCmdBtlSeq_e661c0()
   }
 }
 
-__int64 ProcCmdBtlSeq_e66220(__n128 a1)
+__int64 ProcCmdBtlSeq_e66220(void)
 {
 
 #pragma clang fp contract(on)
 
 #pragma clang fp contract(off)
+  __n128 a1;
   __int64 v1;
   unsigned __int64 v2;
   __n128* v3;

@@ -22,7 +22,7 @@ __int64 TelopLevelUp_Unknown36(__int64 a1);
 __int64
 TelopLevelUp_Unknown39_alt1(__int64 result,
                             long double a2) __asm__("TelopLevelUp_Unknown39");
-__int64 TelopLevelUp_Unknown2(__int64 a1, long double a2);
+__int64 TelopLevelUp_Unknown2(__int64 a1);
 __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
@@ -1517,8 +1517,9 @@ LABEL_49:
   return result;
 }
 
-__int64 TelopLevelUp_Unknown2(__int64 a1, long double a2)
+__int64 TelopLevelUp_Unknown2(__int64 a1)
 {
+  long double a2;
   __int64 v3;
   __int64 v4;
   int v5;

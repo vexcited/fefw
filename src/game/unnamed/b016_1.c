@@ -3731,16 +3731,18 @@ LABEL_19:
   return v7;
 }
 
-__int64 GameHr_11547a0(double a1)
+__int64 GameHr_11547a0(void)
 {
+  double a1;
   if (GameData_21ec7b8 != 0) {
     GameHr_113d7d0(GameData_21ec7b8 + 216, a1);
   }
   return 0;
 }
 
-__int64 GameHr_1154ff0(__int64 a1, long double a2)
+__int64 GameHr_1154ff0(__int64 a1)
 {
+  long double a2;
   int v2;
   int v3;
   __int64 v4;

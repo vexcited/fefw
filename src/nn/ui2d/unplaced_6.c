@@ -9,16 +9,14 @@ float nn_ui2d_58b2b0(__int64, __int64, __int64, unsigned int, _DWORD*, _DWORD*);
 float nn_ui2d_589760_alt1(__int64 a1, __int64 a2, float a3, float a4, float a5,
                           float a6, float a7, float a8, float a9, __int64 a10,
                           unsigned int a11, _DWORD* a12, _DWORD* a13);
-__int64 nn_ui2d_58b5a0(__int64 result, float* a2, float a3, float a4, float a5,
-                       double a6, float a7, float a8);
-__int64 nn_ui2d_5ae910(__int64 result, unsigned __int16* a2, float a3);
+__int64 nn_ui2d_58b5a0(__int64 result, float* a2);
+__int64 nn_ui2d_5ae910(__int64 result, unsigned __int16* a2);
 _QWORD* nn_ui2d_58a150(_QWORD* result, __int64, float32x4_t*, float*, __int64,
                        unsigned int);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 Material_58a8a0(__int64 result, __int64, __int64, signed int);
 __int64 nn_ui2d_589ac0(__int64 result, __int64 a2, float32x4_t* a3, float* a4);
-float GameHr_58ac80(__int64, __int64, float, float, float, double, float, float,
-                    float);
+float GameHr_58ac80(__int64, __int64);
 float nn_ui2d_589760(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
                      _DWORD* a5, _DWORD* a6, float a7, float a8, float a9,
                      double a10, float a11, float a12, float a13);
@@ -72,7 +70,7 @@ float nn_ui2d_589760(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
   v13 = *(_DWORD*)(a1 + 20);
   if ((v13 & 0x30000) != 0) {
     if ((v13 & 0x10000) != 0) {
-      return GameHr_58ac80(a1, a2, a7, a8, a9, a10, a11, a12, a13);
+      return GameHr_58ac80(a1, a2);
     }
     else {
       return nn_ui2d_58b2b0(a1, a2, a3, a4, a5, a6);
@@ -602,11 +600,16 @@ __int64 nn_ui2d_589ac0(__int64 result, __int64 a2, float32x4_t* a3, float* a4)
   return result;
 }
 
-__int64 nn_ui2d_58b5a0(__int64 result, float* a2, float a3, float a4, float a5,
-                       double a6, float a7, float a8)
+__int64 nn_ui2d_58b5a0(__int64 result, float* a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
+  float a4;
+  float a5;
+  double a6;
+  float a7;
+  float a8;
   unsigned int v8;
   float v9;
   float v10;
@@ -725,10 +728,11 @@ LABEL_6:
   return result;
 }
 
-__int64 nn_ui2d_5ae910(__int64 result, unsigned __int16* a2, float a3)
+__int64 nn_ui2d_5ae910(__int64 result, unsigned __int16* a2)
 {
 
 #pragma clang fp contract(off)
+  float a3;
   int v3;
   int v4;
   bool v5;

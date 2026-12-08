@@ -451,7 +451,7 @@ __attribute__((swiftcall)) void TransporterConst_89bc40(PSEUDO_X8, __int64,
 
 __int64* GameRoutine_11fe0c0_alt1(__int64, __int64) __asm__("GameHr_11fe0c0");
 
-__int64 AIBattleSimulator_11fc220(__int64, long double);
+__int64 AIBattleSimulator_11fc220(__int64);
 
 __int64 AiInterferenceSimulator_128e230(__int64, __int64);
 
@@ -3995,7 +3995,7 @@ bool GameHr_12ac240(__int64 a1, __int64 a2)
     v24 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
         unsigned int,
         (float)(AiBattleSimulator_11fc090((__int64)v94_.v94, 1u))));
-    AIBattleSimulator_11fc220((__int64)v94_.v94, v24);
+    AIBattleSimulator_11fc220((__int64)v94_.v94);
     v25 = v15;
     v26 = (_QWORD*)*v15;
     v27 = *(_DWORD*)(a1 + 16);

@@ -45,7 +45,7 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
 void __attribute__((noreturn)) GameRoutine_74e1f0(void);
 __int64 ITarget_772f60(__int64 a1, __int64 a2);
 __int64 ITarget_7730f0(__int64 a1);
-_QWORD* ITarget_773300(__int64 a1, long double a2);
+_QWORD* ITarget_773300(__int64 a1);
 __int64 game_map_ITarget_Enumerate(__int64 a1, long double a2);
 __int64 ITarget_776720_alt1(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                             _DWORD* a5, __int64 a6) __asm__("ITarget_776720");
@@ -68,8 +68,7 @@ __int64 game_map_ITarget_EachSelectable_lambda1_Invoke(__int64 a1, __int64 a2);
 __int64 game_map_ITarget_EachTarget_lambda0_Invoke(__int64 a1, __int64 a2,
                                                    __int64 a3, __int64 a4);
 __int64 game_map_ITarget_EachTarget_lambda1_Invoke_7820b0(__int64 a1,
-                                                          __int64 a2,
-                                                          long double a3);
+                                                          __int64 a2);
 __int64 game_map_ITarget_EachTarget_lambda1_Invoke_782210(__int64 a1,
                                                           __int64 a2,
                                                           __int64 a3,
@@ -371,8 +370,9 @@ LABEL_5:
   }
 }
 
-_QWORD* ITarget_773300(__int64 a1, long double a2)
+_QWORD* ITarget_773300(__int64 a1)
 {
+  long double a2;
   __int64 v3;
   int v4;
   _QWORD* result;
@@ -4304,9 +4304,9 @@ __int64 game_map_ITarget_EachTarget_lambda0_Invoke(__int64 a1, __int64 a2,
 }
 
 __int64 game_map_ITarget_EachTarget_lambda1_Invoke_7820b0(__int64 a1,
-                                                          __int64 a2,
-                                                          long double a3)
+                                                          __int64 a2)
 {
+  long double a3;
   __int64 (**v3)();
   __int64 v4;
   __int64 result;

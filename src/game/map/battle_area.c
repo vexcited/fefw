@@ -125,8 +125,7 @@ extern __int64* GameData_212cfb8[11];
 extern __int64 GameData_212c060;
 extern __int64 GameData_21ca2e8;
 float Height_7c4d10(__int64, float, float);
-float32x4_t GameRoutine_8bce30(float32x2_t*, double, double, long double,
-                               double, long double, long double);
+float32x4_t GameRoutine_8bce30(float32x2_t*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_74e1f0();
 __int64 BattleArea_8b9f80(__int64 a1, __int64 a2, double a3, double a4,
@@ -138,12 +137,10 @@ _QWORD* game_map_BattleArea_CreateBorder_alt1(
 void BattleArea_8bd540(__int64 a1, char a2);
 float32x4_t game_map_BattleArea_Impl_OpenImpl_closure_Invoke(
     __int64 a1, unsigned __int32* a2, unsigned __int32* a3,
-    unsigned __int32* a4, unsigned __int32* a5, double a6, double a7,
-    long double a8, double a9, long double a10, long double a11);
+    unsigned __int32* a4, unsigned __int32* a5);
 float32x4_t game_map_BattleArea_Impl_OpenPos_closure_Invoke(
     __int64 a1, unsigned __int32* a2, unsigned __int32* a3,
-    unsigned __int32* a4, unsigned __int32* a5, double a6, double a7,
-    long double a8, double a9, long double a10, long double a11);
+    unsigned __int32* a4, unsigned __int32* a5);
 char* BattleArea_8bde20(char* result, char* a2, _DWORD* a3, unsigned __int64 a4,
                         char* a5, __int64 a6);
 char* BattleArea_8bf520(char* result, char* a2, char* a3, __int64 a4,
@@ -172,9 +169,7 @@ extern __int128 GameData_1a83090;
 extern __int64 GameData_21cd108;
 extern __int64 GameData_21cd140;
 float fmodf(float, float);
-float32x4_t BattleArea_8bce30(float32x2_t* a1, double a2, double a3,
-                              long double a4, double a5, long double a6,
-                              long double a7);
+float32x4_t BattleArea_8bce30(float32x2_t* a1);
 __int64 GameRoutine_1a09d20_alt1(unsigned __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
@@ -191,8 +186,7 @@ void Registration_a5aca0_alt1(__int64);
 void __cxa_guard_release_alt1(__int64);
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 void __attribute__((noreturn)) GameRoutine_60a310_alt1();
-float BattleArea_8bce30_alt1(float32x2_t*, double, double, long double, double,
-                             long double, long double);
+float BattleArea_8bce30_alt1(float32x2_t*);
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_212e358[2])();
 
@@ -1486,8 +1480,7 @@ LABEL_214:
         v272 = *(_WORD*)(v9 + 248) | 4;
       LABEL_405:
         *(_WORD*)(v9 + 248) = v272;
-        BattleArea_8bce30_alt1((float32x2_t*)v9, *(double*)&v20, v19, a5, a6,
-                               a7, a8);
+        BattleArea_8bce30_alt1((float32x2_t*)v9);
         goto LABEL_406;
       }
       v153 = 5;
@@ -3249,10 +3242,14 @@ LABEL_14:
   return 0;
 }
 
-float32x4_t BattleArea_8bce30(float32x2_t* a1, double a2, double a3,
-                              long double a4, double a5, long double a6,
-                              long double a7)
+float32x4_t BattleArea_8bce30(float32x2_t* a1)
 {
+  double a2;
+  double a3;
+  long double a4;
+  double a5;
+  long double a6;
+  long double a7;
   signed __int32 v7;
   signed __int32 v8;
   unsigned __int32 v9;
@@ -3995,11 +3992,16 @@ __int64 game_map_BattleArea_Impl_Expand_closure_Invoke(__int64 a1, _DWORD* a2)
 
 float32x4_t game_map_BattleArea_Impl_OpenImpl_closure_Invoke(
     __int64 a1, unsigned __int32* a2, unsigned __int32* a3,
-    unsigned __int32* a4, unsigned __int32* a5, double a6, double a7,
-    long double a8, double a9, long double a10, long double a11)
+    unsigned __int32* a4, unsigned __int32* a5)
 {
 
 #pragma clang fp contract(off)
+  double a6;
+  double a7;
+  long double a8;
+  double a9;
+  long double a10;
+  long double a11;
   unsigned __int32 v11;
   unsigned __int32 v12;
   unsigned __int32 v13;
@@ -4019,7 +4021,7 @@ float32x4_t game_map_BattleArea_Impl_OpenImpl_closure_Invoke(
   LANES64(v15[16]).n64_u32[1] = v12;
   LANES64(v15[17]).n64_u32[0] = v13;
   LANES64(v15[17]).n64_u32[1] = v14;
-  return GameRoutine_8bce30(v15, a6, a7, a8, a9, a10, a11);
+  return GameRoutine_8bce30(v15);
 }
 
 __int64 game_map_BattleArea_Impl_TrySplit_closure_Invoke(__int64 result,
@@ -4064,11 +4066,16 @@ __int64 game_map_BattleArea_Impl_TrySplit_closure0_Invoke(__int64 result,
 
 float32x4_t game_map_BattleArea_Impl_OpenPos_closure_Invoke(
     __int64 a1, unsigned __int32* a2, unsigned __int32* a3,
-    unsigned __int32* a4, unsigned __int32* a5, double a6, double a7,
-    long double a8, double a9, long double a10, long double a11)
+    unsigned __int32* a4, unsigned __int32* a5)
 {
 
 #pragma clang fp contract(off)
+  double a6;
+  double a7;
+  long double a8;
+  double a9;
+  long double a10;
+  long double a11;
   unsigned __int32 v11;
   unsigned __int32 v12;
   unsigned __int32 v13;
@@ -4088,7 +4095,7 @@ float32x4_t game_map_BattleArea_Impl_OpenPos_closure_Invoke(
   LANES64(v15[16]).n64_u32[1] = v12;
   LANES64(v15[17]).n64_u32[0] = v13;
   LANES64(v15[17]).n64_u32[1] = v14;
-  return GameRoutine_8bce30(v15, a6, a7, a8, a9, a10, a11);
+  return GameRoutine_8bce30(v15);
 }
 
 char* BattleArea_8bde20(char* result, char* a2, _DWORD* a3, unsigned __int64 a4,

@@ -108,7 +108,7 @@ void game_combat_e566a0(__int64 a1, __int64 a2, int a3);
 __int64 game_combat_1067540(__int64 a1, __int64 a2, int a3);
 void game_combat_10685c0(_QWORD* a1);
 __attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8 x8_, __int64 a1);
-float game_combat_106aaf0(__int64 a1, float result);
+float game_combat_106aaf0(__int64 a1);
 __int64 game_combat_106c820(_QWORD* a1, __int64 a2);
 __int64 game_combat_106ca40(_QWORD* a1, __int64 a2);
 __int64 game_combat_106cca0(_QWORD* a1, __int64 a2);
@@ -1312,8 +1312,9 @@ __attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8 x8_, __int64 a1)
   }
 }
 
-float game_combat_106aaf0(__int64 a1, float result)
+float game_combat_106aaf0(__int64 a1)
 {
+  float result;
   int v2;
   __int64 v3;
   __int64 v4;

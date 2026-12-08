@@ -141,12 +141,11 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void CombatSequenceImpl_Destructor(__int64 a1);
 extern __int64 GameData_21d8778;
 float GameHr_10a00a0(float, long double, float);
-__int64 CombatSequenceImpl_10d4560(__int64 result, int* a2, float a3,
-                                   long double a4);
+__int64 CombatSequenceImpl_10d4560(__int64 result, int* a2, float a3);
 
-__int64 CombatSequenceImpl_10d4560(__int64 result, int* a2, float a3,
-                                   long double a4)
+__int64 CombatSequenceImpl_10d4560(__int64 result, int* a2, float a3)
 {
+  long double a4;
   int v4;
   __int64 v6;
   __int64 v8;

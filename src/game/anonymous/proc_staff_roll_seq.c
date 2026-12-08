@@ -3004,9 +3004,10 @@ __int64 ProcStaffRollSeq_ActorDrawObj_Unknown6(__int64 a1)
   return result;
 }
 
-void ProcStaffRollSeq_19c2030(__int64 a1, float a2, long double a3)
+void ProcStaffRollSeq_19c2030(__int64 a1, float a2)
 {
 #pragma clang fp contract(off)
+  long double a3;
   int v3;
   unsigned __int64 v4;
   unsigned __int64 v5;

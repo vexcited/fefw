@@ -49,7 +49,7 @@ void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 float CharacterAnimator_1079580(__int64 a1, int a2, long double a3, float a4,
                                 float a5);
-float CharacterAnimator_107a200(__int64 a1, long double a2);
+float CharacterAnimator_107a200(__int64 a1);
 __n128 CharacterAnimator_Destructor_alt1(__int64 a1) __asm__(
     "CharacterAnimator_Destructor");
 __attribute__((swiftcall)) void
@@ -786,10 +786,11 @@ LABEL_26:
   }
 }
 
-float CharacterAnimator_107a200(__int64 a1, long double a2)
+float CharacterAnimator_107a200(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   __int64 v2;
   __int64 v3;
   __int64* v4;

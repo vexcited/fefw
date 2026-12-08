@@ -29,8 +29,8 @@ float fmodf_plt(float, float);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 float game_combat_110daa0(__int64 a1, int8x16_t* a2, __int64 a3,
-                          float32x4_t* a4, __int64 a5, double a6, int64x2_t a7,
-                          double a8, int64x2_t a9);
+                          float32x4_t* a4, __int64 a5, int64x2_t a7,
+                          int64x2_t a9);
 
 float CustomModifier_Projectile_Unknown4(__int64 a1, long double a2)
 {
@@ -259,9 +259,11 @@ float CustomModifier_Projectile_Unknown4(__int64 a1, long double a2)
 }
 
 float game_combat_110daa0(__int64 a1, int8x16_t* a2, __int64 a3,
-                          float32x4_t* a4, __int64 a5, double a6, int64x2_t a7,
-                          double a8, int64x2_t a9)
+                          float32x4_t* a4, __int64 a5, int64x2_t a7,
+                          int64x2_t a9)
 {
+  double a6;
+  double a8;
   float32x4_t v9;
   float v10;
   float v11;

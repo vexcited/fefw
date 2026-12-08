@@ -3,10 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 WaitRelease_cfa2a0(__int64 result, long double);
-__int64 WaitStick_Unknown4(__int64 result, long double a2);
+__int64 WaitStick_Unknown4(__int64 result);
 
-__int64 WaitStick_Unknown4(__int64 result, long double a2)
+__int64 WaitStick_Unknown4(__int64 result)
 {
+  long double a2;
   __int64 v2;
 
   v2 = *(_QWORD*)(result + 8);

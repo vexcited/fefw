@@ -18,16 +18,16 @@ __int64 GameHr_5d3880(__int64 result, __int64);
 int32x4_t game_5bbed0(float, float, __int64, float32x4_t*);
 void GameHr_5b9c80(__int64, __int64);
 __int64 EmitterSet_5b5c70(__int64 a1, float32x4_t* a2, __int64 a3, char a4,
-                          __int64 (*a5)(__int64*), long double a6);
+                          __int64 (*a5)(__int64*));
 __int64 EmitterSet_5b6250_alt1(__int64 result, __int64 a2, int a3, int a4,
                                char a5, __int64 a6, __int64 (*a7)(_QWORD*),
                                __int64 (*a8)(_QWORD*));
 float32x4_t EmitterSet_5b6560(__int64 a1, float32x4_t* a2);
 __int64 BufferAllocator_5b4450(__int64, __int64, char);
 __int64 BufferAllocator_5b56a0(__int64, __int64);
-__int64 EmitterSet_5b5c70_alt1(__int64, __int64, __int64, char,
-                               __int64 (*)(__int64*),
-                               long double) __asm__("EmitterSet_5b5c70");
+__int64
+EmitterSet_5b5c70_alt1(__int64, __int64, __int64, char,
+                       __int64 (*)(__int64*)) __asm__("EmitterSet_5b5c70");
 __int64 EmitterSet_5b6440(__int64 result, __int64);
 __int64 GameHr_5d2530(__int64, __int64);
 __int64 EmitterSet_5b58c0(__int64 result, unsigned int a2, char a3,
@@ -136,7 +136,7 @@ __int64 EmitterSet_5b58c0(__int64 result, unsigned int a2, char a3,
       }
     }
     v39 = v14;
-    result = EmitterSet_5b5c70_alt1(v10, v16, a2, a3 & 1, a4, a5);
+    result = EmitterSet_5b5c70_alt1(v10, v16, a2, a3 & 1, a4);
     v17 = *(_QWORD*)(v16 + 568);
     *(_BYTE*)(v16 + 5) = result;
     *(_BYTE*)(v16 + 4) = 0;
@@ -156,7 +156,7 @@ __int64 EmitterSet_5b58c0(__int64 result, unsigned int a2, char a3,
       while (1) {
         while (1) {
           v22 = *(_QWORD*)(v20 + 128);
-          result = EmitterSet_5b5c70_alt1(v10, v20, a2, a3 & 1, a4, a5);
+          result = EmitterSet_5b5c70_alt1(v10, v20, a2, a3 & 1, a4);
           *(_BYTE*)(v20 + 5) = v18;
           if ((_DWORD)result != 0) {
             break;
@@ -281,10 +281,11 @@ LABEL_53:
 }
 
 __int64 EmitterSet_5b5c70(__int64 a1, float32x4_t* a2, __int64 a3, char a4,
-                          __int64 (*a5)(__int64*), long double a6)
+                          __int64 (*a5)(__int64*))
 {
 
 #pragma clang fp contract(off)
+  long double a6;
   int v8;
   char v9;
   int v10;

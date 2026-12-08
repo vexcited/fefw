@@ -28,16 +28,22 @@ extern _UNKNOWN* GameData_2135c98;
 extern _UNKNOWN* GameData_2135df0;
 extern _UNKNOWN* GameData_2135df8;
 extern __int128 GameData_1a82dd0;
-__int64 physx_source_geomutils_src_pcm_4d9000(
-    __int64 a1, _DWORD* a2, int8x8_t* a3, float32x4_t* a4, int32x2_t* a5,
-    float32x4_t** a6, float32x4_t* a7, __int64 a8, double a9, double a10,
-    double a11, double a12, float32x4_t a13, float32x4_t a14);
+__int64 physx_source_geomutils_src_pcm_4d9000(__int64 a1, _DWORD* a2,
+                                              int8x8_t* a3, float32x4_t* a4,
+                                              int32x2_t* a5, float32x4_t** a6,
+                                              float32x4_t* a7, __int64 a8);
 
-__int64 physx_source_geomutils_src_pcm_4d9000(
-    __int64 a1, _DWORD* a2, int8x8_t* a3, float32x4_t* a4, int32x2_t* a5,
-    float32x4_t** a6, float32x4_t* a7, __int64 a8, double a9, double a10,
-    double a11, double a12, float32x4_t a13, float32x4_t a14)
+__int64 physx_source_geomutils_src_pcm_4d9000(__int64 a1, _DWORD* a2,
+                                              int8x8_t* a3, float32x4_t* a4,
+                                              int32x2_t* a5, float32x4_t** a6,
+                                              float32x4_t* a7, __int64 a8)
 {
+  double a9;
+  double a10;
+  double a11;
+  double a12;
+  float32x4_t a13;
+  float32x4_t a14;
   unsigned __int64 v14;
   float32x4_t* v15;
   int8x16_t v19;

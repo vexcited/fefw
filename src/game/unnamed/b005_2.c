@@ -3274,8 +3274,10 @@ __int64 GameHr_767580(__int64 a1, char a2)
                          (__int64)&GameData_1a89034, 1, a1);
 }
 
-__int64 GameHr_767730(unsigned __int8* a1, long double a2, long double a3)
+__int64 GameHr_767730(unsigned __int8* a1)
 {
+  long double a2;
+  long double a3;
   int v3;
   unsigned __int8* v5;
 

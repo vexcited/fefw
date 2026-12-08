@@ -76,7 +76,6 @@ __attribute__((swiftcall)) void MagicInst_10a43c0(PSEUDO_X8 x8_, int a1,
                                                   float32x4_t* a3, int a4,
                                                   float a6, float a7);
 __attribute__((swiftcall)) void MagicInst_10a4bf0(PSEUDO_X8 x8_, int8x16_t* a1,
-                                                  double unused_float0,
                                                   int32x4_t a3);
 void MagicInst_10a4d70(unsigned int* a1);
 __n128 MagicInst_10a4fe0(__int64 a1, int a2);
@@ -2756,9 +2755,9 @@ __attribute__((swiftcall)) void MagicInst_10a43c0(PSEUDO_X8 x8_, int a1,
 }
 
 __attribute__((swiftcall)) void MagicInst_10a4bf0(PSEUDO_X8 x8_, int8x16_t* a1,
-                                                  double unused_float0,
                                                   int32x4_t a3)
 {
+  double unused_float0;
   float32x4_t* a2 = (float32x4_t*)PSEUDO_X8_VALUE(x8_);
   int8x16_t v3;
   float32x4_t v4;

@@ -21,8 +21,8 @@ __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 extern __int64 game_g_game_setting_ptr;
 __int64 ProcGameOverMenu_Unknown2_alt1(__int64 a1, long double a2) __asm__(
     "ProcGameOverMenu_Unknown2");
-__int64 ProcGameOverMenu_Unknown57(__int64 result, long double a2);
-__int64 ProcGameOverMenu_Unknown84(__int64 a1, long double a2);
+__int64 ProcGameOverMenu_Unknown57(__int64 result);
+__int64 ProcGameOverMenu_Unknown84(__int64 a1);
 bool ProcGameOverMenu_Unknown124(__int64 a1, long double a2);
 __int64 ProcGameOverMenu_Unknown132(__int64 result);
 __int64 GameRoutine_173afe0(_QWORD, _QWORD);
@@ -292,8 +292,9 @@ __int64 ProcGameOverMenu_Unknown2(__int64 a1)
   return BasicMenu_16df7a0(a1);
 }
 
-__int64 ProcGameOverMenu_Unknown57(__int64 result, long double a2)
+__int64 ProcGameOverMenu_Unknown57(__int64 result)
 {
+  long double a2;
   if ((*(_BYTE*)(result + 1116) & 1) == 0) {
     a2 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
@@ -302,8 +303,9 @@ __int64 ProcGameOverMenu_Unknown57(__int64 result, long double a2)
   return result;
 }
 
-__int64 ProcGameOverMenu_Unknown84(__int64 a1, long double a2)
+__int64 ProcGameOverMenu_Unknown84(__int64 a1)
 {
+  long double a2;
   a2 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   GameRoutine_1562680(a1 + 952, "In", COERCE_AS(float, a2));

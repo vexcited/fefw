@@ -14,7 +14,7 @@ extern __int64* GameData_212ed48[5];
 float GameRoutine_d48540(__int64, long double);
 float StateActionBase_Unknown5(__int64, long double);
 __int64 StateDamage_Unknown5(__int64 a1, long double a2);
-void StateDamage_Unknown4(__int64 a1, long double a2);
+void StateDamage_Unknown4(__int64 a1);
 _QWORD* StateDamage_Destructor(_QWORD* result);
 __int64 StateDamage_DeletingDestructor(_QWORD* a1);
 __int64 StateDamage_Unknown2(__int64 result);
@@ -43,8 +43,9 @@ __int64 StateDamage_Unknown5(__int64 a1, long double a2)
   return StateActionBase_d48970(v4, 0.4f);
 }
 
-void StateDamage_Unknown4(__int64 a1, long double a2)
+void StateDamage_Unknown4(__int64 a1)
 {
+  long double a2;
   long double v3;
   __int64 v4;
   int v5;

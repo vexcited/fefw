@@ -73,7 +73,7 @@ __int64 game_HashString_alt2(__int64 result) __asm__("game_HashString");
 float Camera_1315570_alt1(__int64, double,
                           long double) __asm__("Camera_1315570");
 __attribute__((swiftcall)) void TroopActor_Unknown4(PSEUDO_X8 x8_, __int64 a1,
-                                                    double a3, long double a4);
+                                                    double a3);
 __int64 GameRoutine_bd7f40_alt1(__int64 result, char) __asm__("GameHr_bd7f40");
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
@@ -111,8 +111,9 @@ __int64 TroopActor_Unknown2(__int64 a1)
 }
 
 __attribute__((swiftcall)) void TroopActor_Unknown4(PSEUDO_X8 x8_, __int64 a1,
-                                                    double a3, long double a4)
+                                                    double a3)
 {
+  long double a4;
   float32x4_t* a2 = (float32x4_t*)PSEUDO_X8_VALUE(x8_);
   float v6;
   float v7;

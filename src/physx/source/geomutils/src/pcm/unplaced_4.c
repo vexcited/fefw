@@ -9,18 +9,20 @@ float32x2_t physx_Gu_distanceSegmentSegmentSquared_47bce0(
     float32x4_t*, float32x4_t*, float32x4_t*, float32x4_t*, _QWORD*, _QWORD*);
 __int64 physx_source_geomutils_src_pcm_4d9c80(__int64 a1, __int64 a2,
                                               int32x4_t* a3, int32x4_t* a4,
-                                              unsigned __int64* a5, double a6,
-                                              double a7, double a8, double a9,
-                                              float32x4_t a10, float32x4_t a11,
-                                              __int64 a12, __int64 a13);
+                                              unsigned __int64* a5, __int64 a12,
+                                              __int64 a13);
 
 __int64 physx_source_geomutils_src_pcm_4d9c80(__int64 a1, __int64 a2,
                                               int32x4_t* a3, int32x4_t* a4,
-                                              unsigned __int64* a5, double a6,
-                                              double a7, double a8, double a9,
-                                              float32x4_t a10, float32x4_t a11,
-                                              __int64 a12, __int64 a13)
+                                              unsigned __int64* a5, __int64 a12,
+                                              __int64 a13)
 {
+  double a6;
+  double a7;
+  double a8;
+  double a9;
+  float32x4_t a10;
+  float32x4_t a11;
   unsigned __int64 v13;
   int8x16_t v14;
   int8x16_t v15;

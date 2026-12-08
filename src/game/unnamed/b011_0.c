@@ -284,7 +284,7 @@ __int64 GameHr_cee4a0(__int64 a1);
 _QWORD* GameHr_cefbb0(_QWORD* result, _QWORD* a2);
 void GameHr_cf2500(_QWORD* a1, __int64 a2);
 __int64 GameHr_d191a0(__int64 result);
-double GameHr_d1cbc0(__int64 a1, int a2, long double a3);
+double GameHr_d1cbc0(__int64 a1, int a2);
 __int64* GameHr_d1cf60(__int64 a1, int a2);
 float GameHr_d20650(__int64 a1, int a2);
 void GameHr_d23780(__int64 a1, __int64 a2, __int64 a3, __int64 a4, float a5);
@@ -6755,10 +6755,11 @@ LABEL_32:
   return v18 != 0 && (*(_BYTE*)(v18 + 169) & 1) != 0;
 }
 
-double GameHr_d1cbc0(__int64 a1, int a2, long double a3)
+double GameHr_d1cbc0(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  long double a3;
   unsigned int v4;
   __int64 v5;
   unsigned __int64 v6;

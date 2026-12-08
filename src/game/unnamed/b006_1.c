@@ -661,7 +661,7 @@ extern __int64 game_sound_g_game_sound;
 int __cxa_guard_acquire(__int64);
 int strcmp(const char*, const char*);
 __int64 strcmp_alt1(const char*, const char*) __asm__("strcmp");
-long double UnitActor_81ba20(__int64, long double result);
+long double UnitActor_81ba20(__int64);
 unsigned __int64 strlen(const char*);
 void GameRoutine_10758f0_alt1(__int64) __asm__("GameHr_10758f0");
 void GameRoutine_7fe910_alt1(__int64*,
@@ -677,7 +677,7 @@ GameRoutine_83a160_alt1() __asm__("GameRoutine_83a160");
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 GameHr_7c2820(__int64 a1, float a2);
+__int64 GameHr_7c2820(__int64 a1);
 __int64 GameHr_7c5ed0(__int64 a1, char a2);
 __int64 GameHr_7c6120(__int64 a1);
 __int64 GameHr_7e74e0(__int64 a1);
@@ -688,7 +688,7 @@ __int64 GameHr_809990(__int64 a1);
 __int64 GameHr_809ce0(long double a1);
 void GameHr_80a0c0();
 __int64 GameHr_8107e0(__int64 result);
-void GameHr_81d740(__int64 a1, long double a2);
+void GameHr_81d740(__int64 a1);
 __int64 GameHr_829ca0(__int64 a1);
 __int64 GameHr_8308a0(__int64 a1, __int64 a2, __int16* a3);
 __int64 GameHr_8309a0(__int64 a1, __int64 a2, __int16* a3);
@@ -1026,12 +1026,13 @@ __int64 GameHr_7b5e30(__int64 result)
   return result;
 }
 
-__int64 GameHr_7c2820(__int64 a1, float a2)
+__int64 GameHr_7c2820(__int64 a1)
 {
 
 #pragma clang fp contract(on)
 
 #pragma clang fp contract(off)
+  float a2;
   __int64 v3;
   float v4;
   float v5;
@@ -4276,8 +4277,9 @@ __int64 GameHr_80a7c0(__int64 result)
   return result;
 }
 
-__int64 GameHr_80a8d0(int a1, long double a2)
+__int64 GameHr_80a8d0(int a1)
 {
+  long double a2;
   __int64 result;
 
   result = GameData_21ec550;
@@ -5701,10 +5703,11 @@ __int64 GameHr_818ec0(_QWORD* a1)
   return result;
 }
 
-void GameHr_81d740(__int64 a1, long double a2)
+void GameHr_81d740(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   float v2;
   float v3;
   float v5;
@@ -5744,7 +5747,7 @@ void GameHr_81d740(__int64 a1, long double a2)
       (game_UnitActor_TryReload((_QWORD*)a1) & 1) != 0) {
     *(_WORD*)(a1 + 20) &= ~1u;
   }
-  UnitActor_81ba20(a1, a2);
+  UnitActor_81ba20(a1);
   UnitActor_81b840(a1);
   game_UnitActor_UpdateAlpha(a1);
   UnitActor_81bdc0(a1);

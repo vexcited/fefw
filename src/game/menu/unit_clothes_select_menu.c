@@ -6,7 +6,7 @@ __int64 UnitMakeCamera_179ba60(__int64 result, long double);
 __int64 UnitMakeCamera_179bb70(__int64 result, long double);
 extern __int64 GameData_225d4f0;
 extern __int64 GameData_2264528;
-__int64 UnitClothesSelectMenu_Unknown102(long double a1);
+__int64 UnitClothesSelectMenu_Unknown102(void);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                float, float);
@@ -16,8 +16,9 @@ __n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_225d4e8;
 __int64 UnitClothesSelectMenu_Unknown112();
 
-__int64 UnitClothesSelectMenu_Unknown102(long double a1)
+__int64 UnitClothesSelectMenu_Unknown102(void)
 {
+  long double a1;
   if (GameData_2264528 != 0) {
     return 0;
   }

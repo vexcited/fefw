@@ -31,18 +31,18 @@ extern char GameData_2216280;
 extern char GameData_2216281[7];
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
-__int64 game_hub_d6b220(__int64 a1, float32x4_t* a2, double a3, double a4,
-                        double a5);
-__attribute__((swiftcall)) void
-game_hub_d6d640(PSEUDO_X8 x8_, __int64 a1, double unused_float0, double a3);
+__int64 game_hub_d6b220(__int64 a1, float32x4_t* a2);
+__attribute__((swiftcall)) void game_hub_d6d640(PSEUDO_X8 x8_, __int64 a1);
 __int64 game_hub_e24660();
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 GameData_212dd70;
 __int64 GameHr_e245c0();
 
-__int64 game_hub_d6b220(__int64 a1, float32x4_t* a2, double a3, double a4,
-                        double a5)
+__int64 game_hub_d6b220(__int64 a1, float32x4_t* a2)
 {
+  double a3;
+  double a4;
+  double a5;
   float32x4_t v7;
   float v8;
   float32x4_t v9;
@@ -574,9 +574,10 @@ __int64 game_hub_d6b220(__int64 a1, float32x4_t* a2, double a3, double a4,
   return 0;
 }
 
-__attribute__((swiftcall)) void game_hub_d6d640(PSEUDO_X8 x8_, __int64 a1,
-                                                double unused_float0, double a3)
+__attribute__((swiftcall)) void game_hub_d6d640(PSEUDO_X8 x8_, __int64 a1)
 {
+  double unused_float0;
+  double a3;
   float32x4_t* a2 = (float32x4_t*)PSEUDO_X8_VALUE(x8_);
   float32x4_t v3;
   double v6;

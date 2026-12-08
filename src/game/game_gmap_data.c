@@ -38,7 +38,7 @@ extern int GameData_22416a0;
 __int64 GameGmapData_Destructor(_QWORD* a1);
 __int64 GameGmapData_135fe20();
 __int64 GameGmapData_1360000(__int64 result, __int64 a2, char a3);
-void GameGmapData_13601b0(long double a1, long double a2);
+void GameGmapData_13601b0(void);
 __int64 GameGmapData_Unknown6(__int64 a1);
 __int64 GameGmapData_1360570(__int64 a1);
 __int64 GameGmapData_Unknown8_alt1(__int64 a1,
@@ -287,8 +287,10 @@ LABEL_11:
       *(_QWORD*)(*(_QWORD*)GameData_212c7a0[0] + 16LL));
 }
 
-void GameGmapData_13601b0(long double a1, long double a2)
+void GameGmapData_13601b0(void)
 {
+  long double a1;
+  long double a2;
   __int64 v2;
   __int64 v3;
   __int64 v4;

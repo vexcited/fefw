@@ -7,17 +7,16 @@ __int64 physx_Dy_FeatherstoneArticulation_getCentroidalMomentumMatrix(_QWORD);
 __attribute__((swiftcall)) void
 physx_NpArticulationReducedCoordinate_computeArticulationCOM(PSEUDO_X8 x8_,
                                                              __int64 a1,
-                                                             __int64 a2,
-                                                             float result);
+                                                             __int64 a2);
 _QWORD* physx_NpArticulationReducedCoordinate_computeCentroidalMomentumMatrix(
     __int64 a1, __int64 a2);
 __attribute__((swiftcall)) void
 
 physx_NpArticulationReducedCoordinate_computeArticulationCOM(PSEUDO_X8 x8_,
                                                              __int64 a1,
-                                                             __int64 a2,
-                                                             float result)
+                                                             __int64 a2)
 {
+  float result;
   __int64 a3 = (__int64)PSEUDO_X8_VALUE(x8_);
   __int64 v4;
   __int64 v6;

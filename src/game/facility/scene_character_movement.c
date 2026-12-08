@@ -24,7 +24,7 @@ __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8 x8_,
 __attribute__((swiftcall)) void SceneCharacterMovement_14179e0(PSEUDO_X8 x8_,
                                                                __int64 result);
 __int64 SceneCharacterMovement_1417e70(__int64 result, char a2);
-void SceneCharacterMovement_Unknown3(__int64 a1, long double a2);
+void SceneCharacterMovement_Unknown3(__int64 a1);
 
 __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8 x8_,
                                                                __int64 a1)
@@ -498,8 +498,9 @@ __int64 SceneCharacterMovement_1417e70(__int64 result, char a2)
   return result;
 }
 
-void SceneCharacterMovement_Unknown3(__int64 a1, long double a2)
+void SceneCharacterMovement_Unknown3(__int64 a1)
 {
+  long double a2;
   char v2;
   float32x4_t* v4;
   unsigned __int64 v5;

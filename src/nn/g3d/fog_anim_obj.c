@@ -4,7 +4,7 @@
 
 void GameRoutine_5e83a0(__int64, __int64, long double);
 void GameRoutine_5e8440(__int64, __int64, __int64, long double);
-float FogAnimObj_Unknown3(__int64 a1, long double a2);
+float FogAnimObj_Unknown3(__int64 a1);
 float GameHr_5e52c0(__int64, __int64, long double);
 void FogAnimObj_5e83a0(__int64 a1, __int64 a2, long double a3);
 void FogAnimObj_5e8440(__int64 a1, __int64 a2, __int64 a3, long double a4);
@@ -58,8 +58,9 @@ void FogAnimObj_5e8440(__int64 a1, __int64 a2, __int64 a3, long double a4)
   }
 }
 
-float FogAnimObj_Unknown3(__int64 a1, long double a2)
+float FogAnimObj_Unknown3(__int64 a1)
 {
+  long double a2;
   int v2;
   _DWORD* v5;
 

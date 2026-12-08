@@ -26,7 +26,7 @@ __int64 WavePlayer_184430(__int64 result);
 void WavePlayer_184480(__int64 a1);
 __int64 WavePlayer_184510(_DWORD* a1);
 __int64 WavePlayer_184f20(_QWORD* a1);
-float WavePlayer_184f70(float result, __int64 a2, __int64 a3);
+float WavePlayer_184f70(__int64 a2, __int64 a3);
 void WavePlayer_186800(__int64 a1, __int64 a2, __int64* a3);
 __int64 WavePlayer_186880(__int64 a1, int a2);
 float WavePlayer_Unknown201(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -68,8 +68,8 @@ __int64 snd_HandlePtr_registerHandle_alt1(__int64) __asm__(
 __int64
 snd_coef_BiQuadCoef_process_alt1(__int64, unsigned int,
                                  int) __asm__("snd_coef_BiQuadCoef_process");
-float WavePlayer_184a90(__int64 a1, __int64 a2, int a3, float result,
-                        __int64 a5, int a6, __int64 a7, float* a8);
+float WavePlayer_184a90(__int64 a1, __int64 a2, int a3, __int64 a5, int a6,
+                        __int64 a7, float* a8);
 __int64 WavePlayer_186740(__int64 a1, int a2, int* a3, _DWORD* a4);
 __int64 BaseNx_278ad0(__int64, unsigned int, __int64);
 __int64 BaseNx_288c90(char);
@@ -459,11 +459,12 @@ __int64 WavePlayer_184510(_DWORD* a1)
   return result;
 }
 
-float WavePlayer_184a90(__int64 a1, __int64 a2, int a3, float result,
-                        __int64 a5, int a6, __int64 a7, float* a8)
+float WavePlayer_184a90(__int64 a1, __int64 a2, int a3, __int64 a5, int a6,
+                        __int64 a7, float* a8)
 {
 
 #pragma clang fp contract(off)
+  float result;
   __int64 v10;
   int v11;
   int v12;
@@ -757,7 +758,7 @@ LABEL_45:
   v74_.v85 = v67;
   v74_.v88 = v68;
   v74_.v89 = v69;
-  return WavePlayer_184f70(v68, v50, (__int64)&v74_.v74);
+  return WavePlayer_184f70(v50, (__int64)&v74_.v74);
 }
 
 __int64 WavePlayer_184f20(_QWORD* a1)
@@ -773,8 +774,9 @@ __int64 WavePlayer_184f20(_QWORD* a1)
   return (*(__int64 (**)(_QWORD*))(*a1 + v3))(a1);
 }
 
-float WavePlayer_184f70(float result, __int64 a2, __int64 a3)
+float WavePlayer_184f70(__int64 a2, __int64 a3)
 {
+  float result;
   unsigned int v3;
   float v4;
   float v5;

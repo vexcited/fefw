@@ -15,11 +15,8 @@ __int64 game_ea3620(__int64 result, char, int, double, long double, long double,
                     long double);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__int64 game_combat_GambitVisibitlity_Run_lambda0_Invoke(__int64 a1, __int64 a2,
-                                                         double a3,
-                                                         long double a4,
-                                                         long double a5,
-                                                         long double a6);
+__int64 game_combat_GambitVisibitlity_Run_lambda0_Invoke(__int64 a1,
+                                                         __int64 a2);
 
 __int64 game_combat_GambitVisibitlity_Run(__int64 a1)
 {
@@ -54,14 +51,14 @@ __attribute__((swiftcall)) void GambitVisibitlity_Unknown3(PSEUDO_X8 x8_)
   strcpy(a1 + 1, "Visibitlity");
 }
 
-__int64 game_combat_GambitVisibitlity_Run_lambda0_Invoke(__int64 a1, __int64 a2,
-                                                         double a3,
-                                                         long double a4,
-                                                         long double a5,
-                                                         long double a6)
+__int64 game_combat_GambitVisibitlity_Run_lambda0_Invoke(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
+  double a3;
+  long double a4;
+  long double a5;
+  long double a6;
   __int64 v6;
   __int64 v7;
   __int64 v8;

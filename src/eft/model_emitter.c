@@ -25,7 +25,7 @@ extern __int64 (*eft_ClampCurve_ptr)();
 __int64 ModelEmitter_14a5a10(__int64 a1, long double a2);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
 float32x4_t game_bcfba0(float32x4_t*);
-__int64 ModelEmitter_Unknown3(float32x4_t* a1, long double a2);
+__int64 ModelEmitter_Unknown3(float32x4_t* a1);
 __attribute__((swiftcall)) void
 GameRoutine_a6e580_alt1(PSEUDO_X8, _QWORD*,
                         const char*) __asm__("memory_a6e580");
@@ -576,10 +576,11 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
   *(_BYTE*)(v81 + 466) = 0;
 }
 
-__int64 ModelEmitter_Unknown3(float32x4_t* a1, long double a2)
+__int64 ModelEmitter_Unknown3(float32x4_t* a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   float v3;
   unsigned __int64 v4;
   unsigned __int64 v5;

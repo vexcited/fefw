@@ -327,7 +327,7 @@ __attribute__((swiftcall)) void game_zview_d13080(PSEUDO_X8 x8_,
                                                   float* a2, char a3, float a5,
                                                   float a6, float a7);
 __int64 game_zview_d13480(__int64 a1, float a2);
-__int64 game_zview_d13880(__int64 a1, float* a2, long double a3);
+__int64 game_zview_d13880(__int64 a1, float* a2);
 float game_zview_d15c20(__int64 a1, __int64 a2);
 __attribute__((swiftcall)) void
 game_zview_d163f0(PSEUDO_X8 x8_, __int64 unused_int0, float32x4_t* a1,
@@ -340,7 +340,7 @@ bool game_zview_d17160(float a1, __int64 a2, __int64 a3, float32x4_t* a4,
                        float32x4_t* a5);
 __int64 game_zview_d1d920_alt1(__int64 a1) __asm__("game_zview_d1d920");
 void game_zview_d1dfd0(float32x4_t* a1);
-__int64 game_zview_d1e580(__int64 result, long double a2);
+__int64 game_zview_d1e580(__int64 result);
 void game_zview_d1ed40(float32x4_t* a1);
 void game_zview_d1f7d0(__int64 a1, __int64 a2);
 __attribute__((swiftcall)) void game_zview_d1fdc0(PSEUDO_X8 x8_, __int64 a1);
@@ -3306,8 +3306,9 @@ LABEL_6:
   return 0;
 }
 
-__int64 game_zview_d13880(__int64 a1, float* a2, long double a3)
+__int64 game_zview_d13880(__int64 a1, float* a2)
 {
+  long double a3;
   float v3;
   float v4;
   float v6;
@@ -5127,8 +5128,9 @@ LABEL_57:
   }
 }
 
-__int64 game_zview_d1e580(__int64 result, long double a2)
+__int64 game_zview_d1e580(__int64 result)
 {
+  long double a2;
   int v2;
   int v3;
   __int64 v4;
@@ -6512,7 +6514,7 @@ void game_zview_d1ff20(float32x4_t* a1, unsigned __int64* a2, char a3)
       LANES128(a1[56]).n128_u8[8] = 1;
     }
   }
-  game_zview_d1e580((__int64)a1, v11);
+  game_zview_d1e580((__int64)a1);
   game_zview_d1ed40(a1);
   v24 = v25_.v26;
   if (v25_.v26 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v25_.v26 + 8),
@@ -6823,7 +6825,7 @@ void game_zview_d20430(float32x4_t* a1, unsigned __int64* a2, char a3)
       LANES128(a1[56]).n128_u8[8] = 1;
     }
   }
-  game_zview_d1e580((__int64)a1, v8);
+  game_zview_d1e580((__int64)a1);
   game_zview_d1ed40(a1);
   v24 = v25_.v26;
   if (v25_.v26 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v25_.v26 + 8),

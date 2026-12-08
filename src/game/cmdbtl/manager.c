@@ -138,8 +138,7 @@ __int64 game_cmdbtl_Manager_PostSeqAttack_lambda0_Invoke(__int64 a1,
 __int64 game_cmdbtl_Manager_OnRunEventManager_lambda0_Invoke(__int64 a1,
                                                              __int64* a2);
 __int64 game_cmdbtl_Manager_OnEndEventManager_lambda0_Invoke(__int64 a1,
-                                                             __int64* a2,
-                                                             long double a3);
+                                                             __int64* a2);
 _QWORD*
 CmdbtlPartyNatives_e9a800_alt1(_QWORD*,
                                __int64) __asm__("CmdbtlPartyNatives_e9a800");
@@ -236,7 +235,7 @@ CmdbtlPartyNatives_e9ba00_alt1(__int64, __int64, unsigned int, unsigned __int8,
                                __int64*,
                                float) __asm__("CmdbtlPartyNatives_e9ba00");
 extern __int64 (*GameData_1fed138[])();
-__int64 game_cmdbtl_Manager_OnEndEventManager(__int64 a1, long double a2);
+__int64 game_cmdbtl_Manager_OnEndEventManager(__int64 a1);
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
@@ -286,10 +285,11 @@ __int64 Manager_e63720()
   return result;
 }
 
-__int64 game_cmdbtl_Manager_OnEndEventManager(__int64 a1, long double a2)
+__int64 game_cmdbtl_Manager_OnEndEventManager(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   __int64* v3;
   __int64 v4;
   unsigned int v5;
@@ -3389,9 +3389,9 @@ __int64 game_cmdbtl_Manager_OnRunEventManager_lambda0_Invoke(__int64 a1,
 }
 
 __int64 game_cmdbtl_Manager_OnEndEventManager_lambda0_Invoke(__int64 a1,
-                                                             __int64* a2,
-                                                             long double a3)
+                                                             __int64* a2)
 {
+  long double a3;
   __int64 v3;
   __int64 v4;
   __int64 result;

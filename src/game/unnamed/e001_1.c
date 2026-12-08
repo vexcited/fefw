@@ -7437,8 +7437,9 @@ __int64 GameHr_7397a0(__int64 a1)
   return game_map_19f5240(a1);
 }
 
-_BYTE* GameHr_7398c0(__int64 a1, long double a2)
+_BYTE* GameHr_7398c0(__int64 a1)
 {
+  long double a2;
   __int64* v3;
   _BYTE* result;
   _BYTE* v5;

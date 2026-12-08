@@ -112,7 +112,7 @@ game_combat_LegionGambit_MakeTimeline_Area_lambda1_Invoke(PSEUDO_X8 x8_,
 __int64
 CombatLegionGroup_e58ae0_alt1(__int64, __int64,
                               __int64) __asm__("CombatLegionGroup_e58ae0");
-void game_combat_e3f8b0(_QWORD*, double, double, double, double);
+void game_combat_e3f8b0(_QWORD*);
 __int64 game_combat_LegionGambit_MakeTimeline_InvisibleEnemy_lambda0_Invoke(
     __int64 a1, __int64* a2, int* a3);
 float game_combat_LegionGambit_MakeTimeline_Assault_lambda1_Invoke(__int64 a1,
@@ -1344,8 +1344,7 @@ LABEL_34:
   LANES128(v31[1]).n128_u32[2] = LANES128(v33).n128_u32[0];
   LANES128(v31[1]).n128_u32[0] = LANES128(v33).n128_u32[0];
   LANES128(v31[1]).n128_u32[1] = LANES128(v33).n128_u32[2];
-  game_combat_e3f8b0(v35, LANES128(v33).n128_f64[0], LANES128(v34).n128_f64[0],
-                     v7, v32);
+  game_combat_e3f8b0(v35);
 LABEL_38:
   (void)*(volatile __int64*)(*(_QWORD*)(v5 + 48) + 8);
   result = *(_QWORD*)(*(_QWORD*)(v5 + 56) + 104LL);

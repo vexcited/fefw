@@ -94,7 +94,7 @@ extern __int64 (*GameData_212e3a8)();
 extern __int64 (*g3d_Model_WorldCallback_vtable[])();
 extern char GameData_1a8d697[10];
 extern char GameData_1ae5cc1[15];
-float32x4_t nn_g3d_5ecf20(_QWORD*, __int64, int, float32x4_t result);
+float32x4_t nn_g3d_5ecf20(_QWORD*, __int64, int);
 float32x4_t nn_g3d_5ed500(_QWORD*, __int64, int);
 void __attribute__((noreturn)) GameRoutine_a675d0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a675f0(_QWORD);
@@ -3654,7 +3654,7 @@ void Model_a64b80(__int64 a1, long double a2)
       v40 = v11;
       v23 = (_QWORD*)(*(_QWORD*)(a1 + 176) + 112 * v13);
       if (*(_BYTE*)(*v23 + 90LL) != 0) {
-        nn_g3d_5ecf20(v23, v22, 0, *(float32x4_t*)&a2),
+        nn_g3d_5ecf20(v23, v22, 0),
             v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
         v14 = (float32x4_t*)v23[7];
         v15 = *v14;

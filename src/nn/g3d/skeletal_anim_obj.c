@@ -21,12 +21,12 @@ extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 float GameRoutine_5f6ef0(float, float, float, float);
 float sqrtf_plt(float);
-float SkeletalAnimObj_5f6770(__int64 a1, int a2, float result);
-float SkeletalAnimObj_5f6870(__int64 a1, int a2, float result);
-float SkeletalAnimObj_5f6950(__int64 a1, int a2, float result);
-float SkeletalAnimObj_5f6ab0(__int64 a1, int a2, float result);
-float SkeletalAnimObj_5f6c10(__int64 a1, int a2, float result);
-float SkeletalAnimObj_5f6da0(__int64 a1, int a2, float result);
+float SkeletalAnimObj_5f6770(__int64 a1, int a2);
+float SkeletalAnimObj_5f6870(__int64 a1, int a2);
+float SkeletalAnimObj_5f6950(__int64 a1, int a2);
+float SkeletalAnimObj_5f6ab0(__int64 a1, int a2);
+float SkeletalAnimObj_5f6c10(__int64 a1, int a2);
+float SkeletalAnimObj_5f6da0(__int64 a1, int a2);
 float SkeletalAnimObj_5f7690(float* a1, float a2, float a3, float a4);
 __int64
 MaterialAnimObj_5dfe60_alt1(__int64 result,
@@ -565,10 +565,11 @@ float SkeletalAnimObj_Unknown3(__int64 a1, __int64 a2)
   return result;
 }
 
-float SkeletalAnimObj_5f6770(__int64 a1, int a2, float result)
+float SkeletalAnimObj_5f6770(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
   int v3;
   unsigned __int64 v4;
   float v5;
@@ -613,10 +614,11 @@ float SkeletalAnimObj_5f6770(__int64 a1, int a2, float result)
   return result;
 }
 
-float SkeletalAnimObj_5f6870(__int64 a1, int a2, float result)
+float SkeletalAnimObj_5f6870(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
   int v3;
   unsigned __int64 v4;
   float v5;
@@ -682,10 +684,11 @@ float SkeletalAnimObj_5f6870(__int64 a1, int a2, float result)
   return result;
 }
 
-float SkeletalAnimObj_5f6950(__int64 a1, int a2, float result)
+float SkeletalAnimObj_5f6950(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
   int v3;
   unsigned __int64 v4;
   float v5;
@@ -754,10 +757,11 @@ float SkeletalAnimObj_5f6950(__int64 a1, int a2, float result)
   return result;
 }
 
-float SkeletalAnimObj_5f6ab0(__int64 a1, int a2, float result)
+float SkeletalAnimObj_5f6ab0(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
   int v3;
   unsigned __int64 v4;
   __int64 v5;
@@ -847,10 +851,11 @@ LABEL_17:
   return result;
 }
 
-float SkeletalAnimObj_5f6c10(__int64 a1, int a2, float result)
+float SkeletalAnimObj_5f6c10(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
   int v3;
   unsigned __int64 v4;
   float* v5;
@@ -917,10 +922,11 @@ float SkeletalAnimObj_5f6c10(__int64 a1, int a2, float result)
   return result;
 }
 
-float SkeletalAnimObj_5f6da0(__int64 a1, int a2, float result)
+float SkeletalAnimObj_5f6da0(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  float result;
   int v3;
   unsigned __int64 v4;
   float v5;

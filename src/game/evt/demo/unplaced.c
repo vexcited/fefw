@@ -49,7 +49,7 @@ __int64 GameHr_11555e0(__int64);
 __int64 GameHr_1159ac0(__int64);
 __int64 GameHr_1159be0(__int64);
 __int64 GameHr_11c4800(__int64 result, float, float);
-__int64 game_11cb1c0(__int64 result, long double);
+__int64 game_11cb1c0(__int64 result);
 __int64 game_telop_175e8f0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(

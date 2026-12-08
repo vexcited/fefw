@@ -310,7 +310,7 @@ unsigned __int64 game_hub_Character_BuildZviewChara_lambda1_Invoke(__int64 a1,
                                                                    __int64* a2);
 __int64
 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj6EEEED2B8nn210108Ev(__int64 result);
-bool game_hub_d5ae40(__int64, float32x4_t*, __int64, double, double);
+bool game_hub_d5ae40(__int64, float32x4_t*, __int64, double);
 extern __int64 GameData_21ec7c0;
 extern __int64 GameData_21f3cb8;
 extern __int64 game_ProcGameSkipView_instance_;
@@ -2791,8 +2791,6 @@ __int64 Character_caf760(__int64 a1)
               // The callee reads the upper halves, which `fmov s` cleared.
               v24 = game_hub_d5ae40(
                   v17, &f_.v26, 0x143700000LL,
-                  COERCE_AS(double, (unsigned long long)LANES128(v23)
-                                        .n128_u32[0]),
                   COERCE_AS(double, (unsigned long long)LANES128(v19)
                                         .n128_u32[0]));
               v15 = a1;

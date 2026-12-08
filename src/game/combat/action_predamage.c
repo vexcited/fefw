@@ -22,7 +22,7 @@ __int64 nn_os_ConvertToTimeSpan(_QWORD);
 extern __int64* GameData_212d448[9];
 extern __int64 game_script_hub_g_frame_counter;
 float CharacterAnimator_1079580(__int64, int, float, float, float);
-float CharacterAnimator_107a200(__int64, long double);
+float CharacterAnimator_107a200(__int64);
 void ActionPredamage_Unknown6(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");

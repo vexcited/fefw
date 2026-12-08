@@ -228,7 +228,7 @@ __int64 Seq_1131620_alt1(__int64 a1, _BYTE* a2,
 __int64 Seq_1131cc0_alt1(__int64 a1, __int64 a2) __asm__("Seq_1131cc0");
 __attribute__((swiftcall)) void Seq_11326e0(PSEUDO_X8 x8_, __int64 a1);
 void Seq_11331c0(__int64 a1);
-void Seq_Unknown3_1133970(__int64 a1, double a2, double a3, long double a4);
+void Seq_Unknown3_1133970(__int64 a1);
 void Seq_11347c0(__int64 a1);
 void Seq_1134ae0(__int64 a1, __int64 a2);
 __int64 Seq_1135380(__int64 a1);
@@ -3192,10 +3192,13 @@ __int64 Seq_1133880(__int64 a1)
   return result;
 }
 
-void Seq_Unknown3_1133970(__int64 a1, double a2, double a3, long double a4)
+void Seq_Unknown3_1133970(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  double a2;
+  double a3;
+  long double a4;
   float v5;
   float v6;
   bool v7;

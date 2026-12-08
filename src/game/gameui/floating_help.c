@@ -65,8 +65,7 @@ bool FloatingHelp_18b1ac0(_QWORD* a1, __int64* a2);
 __int64
 game_gameui_FloatingHelp_UpdateTargetElements_lambda1_Invoke(__int64 a1,
                                                              _QWORD* a2);
-_QWORD* GameRoutine_18ae160(unsigned int, __int64, _QWORD*, _QWORD*, __int64*,
-                            long double);
+_QWORD* GameRoutine_18ae160(unsigned int, __int64, _QWORD*, _QWORD*, __int64*);
 __int64 GameRoutine_18ac620_alt1(_QWORD,
                                  _QWORD) __asm__("FloatingHelp_18ac620");
 __int64 ProcHelp_18b0790();
@@ -183,7 +182,7 @@ __int64 FloatingHelp_18ac620(__int64 a1, __int64 a2);
 void FloatingHelp_18acaf0(__int64 a1, char a2);
 __int64 FloatingHelp_18ade60(__int64* a1);
 void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
-                          __int64* a5, long double a6);
+                          __int64* a5);
 __int64 FloatingHelp_18ae4d0(__int64 a1, _QWORD* a2, unsigned int a3);
 _QWORD* FloatingHelp_18af980(__int64 a1, __int64* a2);
 __int64 game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(__int64 result,
@@ -1241,8 +1240,9 @@ void FloatingHelp_18ae010(__int64* a1, _QWORD* a2)
 }
 
 void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
-                          __int64* a5, long double a6)
+                          __int64* a5)
 {
+  long double a6;
   __int64 v11;
   float v12;
   float v13;

@@ -6427,8 +6427,9 @@ void GameHr_f8d3e0(__int64 a1)
   }
 }
 
-__int64 GameHr_f8dfb0(long double a1)
+__int64 GameHr_f8dfb0(void)
 {
+  long double a1;
   int v1;
   int v2;
   __int64 result;
@@ -10840,8 +10841,9 @@ __int64 GameHr_fb09b0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_fb0d20(long double a1)
+__int64 GameHr_fb0d20(void)
 {
+  long double a1;
   __int64 result;
   __int64 v2;
   __int64 v3;

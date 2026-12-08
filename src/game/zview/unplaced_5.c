@@ -7,14 +7,13 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_cdcc10();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3,
-                             double a4);
+__int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3);
 
-__int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3,
-                             double a4)
+__int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3)
 {
 
 #pragma clang fp contract(off)
+  double a4;
   __int64** v5;
   unsigned __int64 v6;
   __int64* v7;

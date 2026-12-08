@@ -35,8 +35,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 float powf_plt(float, float);
 float fmodf_plt(float, float);
 float acosf_plt(float);
-float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
-                  double);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float);
 float32x4_t game_10d95c0(__int64);
 int __cxa_guard_acquire(__int64);
 long double game_10d9a00(__int64);
@@ -2249,8 +2248,7 @@ void llvm_libcxx_21_libcxx_include___functional_bf4660(__int64 a1, __int64 a2)
   v797_.v799 = vbicq_s8(v46, v49);
   v797_.v800 = vbicq_s8(v47, v49);
   v797_.v801 = vbicq_s8(v48, v49);
-  game_5eaef0((__int64)v797_.v852, &v797_.v798, v18, v19, v20, v21,
-              LANES128(v797_.v798).n128_f64[0], LANES128(v33).n128_f64[0]),
+  game_5eaef0((__int64)v797_.v852, &v797_.v798, v18, v19, v20, v21),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s1", "=w")),

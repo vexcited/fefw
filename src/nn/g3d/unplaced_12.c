@@ -8,7 +8,7 @@ __int64 ResFile_5e8ba0(__int64 result, _QWORD*);
 extern __int128 GameData_1a83210;
 extern __int128 GameData_1a83520;
 __int64 nn_g3d_5eb740(int* a1);
-float32x4_t nn_g3d_5ecf20(_QWORD* a1, __int64 a2, int a3, float32x4_t result);
+float32x4_t nn_g3d_5ecf20(_QWORD* a1, __int64 a2, int a3);
 __int64 nn_g3d_5f4c60(__int64 result);
 
 __int64 nn_g3d_5eb740(int* a1)
@@ -354,8 +354,9 @@ LABEL_12:
   return result;
 }
 
-float32x4_t nn_g3d_5ecf20(_QWORD* a1, __int64 a2, int a3, float32x4_t result)
+float32x4_t nn_g3d_5ecf20(_QWORD* a1, __int64 a2, int a3)
 {
+  float32x4_t result;
   __int64 v4;
   __int64 v5;
   __int64 v6;

@@ -9,7 +9,7 @@ __int64 ShapeAnimObj_Unknown4(__int64 a1, __int64 a2);
 __int64 ShapeAnimObj_5ea620(__int64 a1, __int64 a2, __int64 a3);
 void ShapeAnimObj_Unknown2(__int64 a1);
 __int64 ShapeAnimObj_Unknown5(__int64 a1, _QWORD* a2);
-void ShapeAnimObj_Unknown3(__int64 a1, long double a2);
+void ShapeAnimObj_Unknown3(__int64 a1);
 __int64 ShapeAnimObj_Unknown7(__int64 result, __int64 a2);
 float GameHr_5e52c0(__int64, __int64, long double);
 void ShapeAnimObj_5e9180(__int64 a1, float* a2, unsigned __int8* a3,
@@ -557,8 +557,9 @@ void ShapeAnimObj_Unknown6(__int64 a1, __int64 a2)
   }
 }
 
-void ShapeAnimObj_Unknown3(__int64 a1, long double a2)
+void ShapeAnimObj_Unknown3(__int64 a1)
 {
+  long double a2;
   float v2;
   int v3;
   __int64 v4;

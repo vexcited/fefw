@@ -837,7 +837,7 @@ __attribute__((swiftcall)) void game_113f5c0(PSEUDO_X8 x8_, unsigned __int8* a1,
                                              const char* a2, float a4);
 void game_11956a0(__int64 a1);
 void game_11c2f00(__int64 a1, __int64 a2, unsigned __int64 a3, float a4);
-void game_11cb1c0(__int64 a1, long double a2);
+void game_11cb1c0(__int64 a1);
 __int64 game_120e900();
 void game_127a2c0(__int64 a1);
 __int64 game_1281f00(__int64 a1, int a2, unsigned int a3, unsigned int a4);
@@ -26163,8 +26163,9 @@ LABEL_56:
   }
 }
 
-void game_11cb1c0(__int64 a1, long double a2)
+void game_11cb1c0(__int64 a1)
 {
+  long double a2;
   _DWORD* v2;
   __int64 v4;
   __int64 v5;

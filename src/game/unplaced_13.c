@@ -49,7 +49,7 @@ __int64* game_820d50(int);
 __int64* game_8224a0(unsigned __int8);
 __int64* game_8aef60(__int64*, unsigned __int16*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
-__int64 AIBattleSimulator_11fc220(__int64, long double);
+__int64 AIBattleSimulator_11fc220(__int64);
 __int64 AIThink_11f6e20(__int64, _DWORD*);
 __int64 AIThink_11f73f0(_DWORD*, __int64, __int64, __int64);
 __int64 AIThink_1223580(_QWORD*);
@@ -837,12 +837,16 @@ __int64 game_159e2c0(__int64 a1, char a2);
 __int64 game_159e540(__int64 a1);
 __int64 game_15fc3b0(__int64 a1, _QWORD* a2, __int64 a3);
 void game_156d210(__int64 a1, int a2, __int16 a3);
-__int64 game_55c3a0(__int64 result, __int64 a2, float a3, double a4, double a5,
-                    double a6, double a7, double a8, double a9);
+__int64 game_55c3a0(__int64 result, __int64 a2, float a3);
 
-__int64 game_55c3a0(__int64 result, __int64 a2, float a3, double a4, double a5,
-                    double a6, double a7, double a8, double a9)
+__int64 game_55c3a0(__int64 result, __int64 a2, float a3)
 {
+  double a4;
+  double a5;
+  double a6;
+  double a7;
+  double a8;
+  double a9;
   unsigned int v10;
   float v11;
   float v12;
@@ -13228,7 +13232,7 @@ bool game_11fdbc0(__int64 a1, __int64 a2)
           v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v1", "=w"));
       *(float*)&v30 = AiBattleSimulator_11fc090((__int64)v52_.v52, 1u),
       v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v1", "=w"));
-      AIBattleSimulator_11fc220((__int64)v52_.v52, v30),
+      AIBattleSimulator_11fc220((__int64)v52_.v52),
           v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v1", "=w"));
       if (!v40 ||
           v52_.v62 >= 1 && (*(float*)& v4 = v52_.v63, v52_.v63 > 0x0.0p+0f)) {

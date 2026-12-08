@@ -38,7 +38,7 @@ void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_map_anonymous_78ee60(__int64 a1, char a2, char a3);
 bool game_map_anonymous_78f220(__int64 a1, int* a2, unsigned __int16* a3,
                                __int64 a4);
-__int64 game_map_anonymous_7cdfe0(__int64 result, float a2, double a3);
+__int64 game_map_anonymous_7cdfe0(__int64 result, float a2);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 __int64 ui_LayoutAccessor_SetAlpha(__int64 result, char);
@@ -363,8 +363,9 @@ LABEL_29:
   return a3 != nullptr;
 }
 
-__int64 game_map_anonymous_7cdfe0(__int64 result, float a2, double a3)
+__int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
 {
+  double a3;
   __int64 v3;
   __int64 v5;
   __int64 v6;

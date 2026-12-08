@@ -170,7 +170,7 @@ __attribute__((swiftcall)) void CharacterModel_d1a2a0(PSEUDO_X8 x8_,
                                                       _QWORD* result, int a2);
 __attribute__((swiftcall)) void CharacterModel_d1b660(PSEUDO_X8 x8_,
                                                       __int64 result);
-void CharacterModel_d1b800(__int64 a1, long double a2);
+void CharacterModel_d1b800(__int64 a1);
 _QWORD* game_zview_dac700(__int64*, _QWORD*);
 __attribute__((swiftcall)) void
 GameRoutine_edf510_alt1(PSEUDO_X8, __int64) __asm__("game_edf510");
@@ -3884,8 +3884,9 @@ __attribute__((swiftcall)) void CharacterModel_d1b660(PSEUDO_X8 x8_,
   }
 }
 
-void CharacterModel_d1b800(__int64 a1, long double a2)
+void CharacterModel_d1b800(__int64 a1)
 {
+  long double a2;
   __int64 v2;
   __int64 v3;
   _QWORD* v4;

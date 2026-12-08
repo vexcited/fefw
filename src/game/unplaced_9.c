@@ -1487,7 +1487,7 @@ void __attribute__((noreturn)) GameRoutine_670440();
 void __attribute__((noreturn)) GameRoutine_670c40(void);
 void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn)) String_60a230(void);
-void game_5bc1d0_alt1(__int64, __int64, int, double) __asm__("game_5bc1d0");
+void game_5bc1d0_alt1(__int64, __int64, int) __asm__("game_5bc1d0");
 void game_5c0ec0_alt1(__int64, float32x2_t*, __int64, __int64, int,
                       float) __asm__("game_5c0ec0");
 void game_5c1c50_alt1(float, double, double, double, float32x4_t, double,
@@ -1497,15 +1497,13 @@ void game_5c1c50_alt1(float, double, double, double, float32x4_t, double,
 void game_5c3e70_alt1(__int64, __int128*, __int64, _DWORD*, float32x2_t*,
                       float) __asm__("game_5c3e70");
 void snd_Fade_Fade_10c830(__int64, float);
-float game_55ca90(__int64 a1, float32x4_t* a2, float32x2_t* a3, __int64 a4,
-                  float result);
+float game_55ca90(__int64 a1, float32x4_t* a2, float32x2_t* a3, __int64 a4);
 void game_5b99a0(__int64 a1, float* a2, float* a3, float* a4, __int64 a5,
                  __int64 a6, char a7, float a8);
 __int64 game_5b9d90(__int64 a1, __int64 a2);
 void game_5bb1a0(__int64 a1, int32x4_t* a2, double a3, double a4, double a5,
                  double a6, double a7, double a8, float32x4_t a9);
-void game_5bc1d0(__int64 a1, __int64 a2, int a3, double a4, double a5,
-                 long double a6);
+void game_5bc1d0(__int64 a1, __int64 a2, int a3);
 __int64 game_5bc5c0(__int64 a1, _BYTE* a2, __int64 a3, signed int a4, int a5,
                     float32x4_t* a6);
 __int64 game_5bca40(__int64 a1, __int64 a2, int a3, __int64 a4, __int64 a5,
@@ -1529,8 +1527,8 @@ bool game_5bf7f0(__int64 a1, float32x4_t* a2, __int64 a3, __int64 a4,
                  __int64 a5, float* a6, float a7);
 float32x4_t game_5bf870(float32x4_t* a1, float32x4_t* a2, __int64 a3,
                         __int64 a4, __int64 a5, float* a6);
-float32x4_t game_5bf9f0(int8x16_t* a1, float32x4_t* a2, __int64 a3, double a4,
-                        long double a5, __int64 a6, __int64 a7, float* a8);
+float32x4_t game_5bf9f0(int8x16_t* a1, float32x4_t* a2, __int64 a3, __int64 a6,
+                        __int64 a7, float* a8);
 bool game_5bfbf0(_OWORD* a1, _OWORD* a2, __int64 a3, __int64 a4, __int64 a5,
                  __int64 a6);
 bool game_5bfc60(_OWORD* a1, _OWORD* a2, __int64 a3, int a4, float a5,
@@ -1576,8 +1574,7 @@ __int64 game_5ddd40(__int64 a1, __int64 a2, unsigned int a3, __int64 a4,
                     __int64 a5);
 int* game_5de570(int* result);
 float32x4_t game_5df170(float32x4_t* a1, float32x4_t* a2, int32x4_t* a3,
-                        __int64 a4, int a5, double a6, double a7, double a8,
-                        double a9, double a10);
+                        __int64 a4, int a5);
 float game_5df5f0(int* a1, float32x4_t* a2, float a3, float a4, float a5);
 __int64 game_615300(__int64 a1, _QWORD* a2, int* a3);
 __int64 game_615760(__int64 a1, __int64 a2);
@@ -1625,9 +1622,9 @@ extern _UNKNOWN* GameData_1f50948;
 __int64 _Z15GameStub_7bafd0v();
 extern __int64 (*GameData_212c848[2])();
 
-float game_55ca90(__int64 a1, float32x4_t* a2, float32x2_t* a3, __int64 a4,
-                  float result)
+float game_55ca90(__int64 a1, float32x4_t* a2, float32x2_t* a3, __int64 a4)
 {
+  float result;
   float32x4_t* v5;
   float32x4_t v6;
   float32x4_t v7;
@@ -3590,11 +3587,13 @@ LABEL_8:
   }
 }
 
-void game_5bc1d0(__int64 a1, __int64 a2, int a3, double a4, double a5,
-                 long double a6)
+void game_5bc1d0(__int64 a1, __int64 a2, int a3)
 {
 
 #pragma clang fp contract(off)
+  double a4;
+  double a5;
+  long double a6;
   __int64 v6;
   __int64 v7;
   _QWORD* v8;
@@ -4018,7 +4017,7 @@ LABEL_14:
       LODWORD(v31) = v34[2];
       v35[2] = LODWORD(v31);
       if (*(_QWORD*)(a3 + 1352) != 0) {
-        game_5bc1d0_alt1(v45, a3, v22, v31);
+        game_5bc1d0_alt1(v45, a3, v22);
       }
       if (a6 != nullptr) {
         v36 = LANES128(a6[5]).n128_u64[0];
@@ -6888,9 +6887,11 @@ float32x4_t game_5bf870(float32x4_t* a1, float32x4_t* a2, __int64 a3,
   return result;
 }
 
-float32x4_t game_5bf9f0(int8x16_t* a1, float32x4_t* a2, __int64 a3, double a4,
-                        long double a5, __int64 a6, __int64 a7, float* a8)
+float32x4_t game_5bf9f0(int8x16_t* a1, float32x4_t* a2, __int64 a3, __int64 a6,
+                        __int64 a7, float* a8)
 {
+  double a4;
+  long double a5;
   float* v8;
   float v9;
   float v10;
@@ -11552,9 +11553,13 @@ int* game_5de570(int* result)
 }
 
 float32x4_t game_5df170(float32x4_t* a1, float32x4_t* a2, int32x4_t* a3,
-                        __int64 a4, int a5, double a6, double a7, double a8,
-                        double a9, double a10)
+                        __int64 a4, int a5)
 {
+  double a6;
+  double a7;
+  double a8;
+  double a9;
+  double a10;
   __int64 v13;
   float32x4_t v14;
   int32x4_t v15;

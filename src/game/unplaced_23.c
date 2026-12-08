@@ -2702,8 +2702,8 @@ __attribute__((swiftcall)) void game_108e3e0(PSEUDO_X8 x8_, __int64 a1,
                                              char* a2, char* a3, int a4,
                                              char a5, float a7_bits_);
 __int64 game_109e190(float32x4_t* a1, int8x16_t* a2);
-void game_1107040(float32x4_t* a1, _DWORD* a2, double a3, int32x2_t a4);
-void game_11073c0(float32x4_t* a1, _DWORD* a2, double a3, int32x2_t a4);
+void game_1107040(float32x4_t* a1, _DWORD* a2, int32x2_t a4);
+void game_11073c0(float32x4_t* a1, _DWORD* a2, int32x2_t a4);
 __int64 game_111ef70(__int64 a1, __int64 a2, ...);
 __int64 game_11c4a00(__int64 result, __int64 a2, float a3);
 bool game_1214620(_DWORD* a1, int* a2);
@@ -8811,10 +8811,11 @@ __int64 game_109e190(float32x4_t* a1, int8x16_t* a2)
   return 1;
 }
 
-void game_1107040(float32x4_t* a1, _DWORD* a2, double a3, int32x2_t a4)
+void game_1107040(float32x4_t* a1, _DWORD* a2, int32x2_t a4)
 {
 
 #pragma clang fp contract(off)
+  double a3;
   float32x4_t v6;
   __int64 v7;
   __int64 v8;
@@ -8925,10 +8926,11 @@ void game_1107040(float32x4_t* a1, _DWORD* a2, double a3, int32x2_t a4)
   }
 }
 
-void game_11073c0(float32x4_t* a1, _DWORD* a2, double a3, int32x2_t a4)
+void game_11073c0(float32x4_t* a1, _DWORD* a2, int32x2_t a4)
 {
 
 #pragma clang fp contract(off)
+  double a3;
   float32x4_t v6;
   __int64 v7;
   __int64 v8;

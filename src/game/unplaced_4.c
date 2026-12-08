@@ -329,8 +329,7 @@ extern char GameData_2262914;
 extern int GameData_2167728;
 extern int GameData_21d92e0;
 extern int GameData_21ed528;
-float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
-                  double);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float);
 float HeightCellMap_1002e20(_QWORD, _QWORD, _QWORD);
 float atan2f(long double, float);
 float atan2f_alt1(float, float) __asm__("atan2f");
@@ -2487,8 +2486,7 @@ void game_f30440(__int64 a1)
   v69[1] = vbicq_s8(v35, v39);
   v69[2] = vbicq_s8(v36, v39);
   v69[3] = vbicq_s8(v38, v39);
-  game_5eaef0((__int64)v70, v69, v5, v8, v9, v10, LANES128(v38).n128_f64[0],
-              *(double*)&v33),
+  game_5eaef0((__int64)v70, v69, v5, v8, v9, v10),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s1", "=w"));

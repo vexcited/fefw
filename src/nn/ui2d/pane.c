@@ -103,7 +103,7 @@ extern __int64 GameData_21a3980;
 float Pane_592dd0(__int64*, float*);
 long double cosf(float);
 __attribute__((swiftcall)) void Pane_58dfa0(PSEUDO_X8 x8_, __int64 a1);
-void Pane_58e740(__int64 a1, __int64 a2, __int64 a3, char a4, long double a5);
+void Pane_58e740(__int64 a1, __int64 a2, __int64 a3, char a4);
 float32x4_t Pane_58fe20(__int64* a1, float32x4_t* a2, __int64 a3);
 __int64 Pane_58ffc0(__int64* a1, __int64 a2);
 __int64 Pane_590f00(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5);
@@ -748,8 +748,9 @@ __int64 Pane_58e6c0(__int64 result, __int64 a2)
   return result;
 }
 
-void Pane_58e740(__int64 a1, __int64 a2, __int64 a3, char a4, long double a5)
+void Pane_58e740(__int64 a1, __int64 a2, __int64 a3, char a4)
 {
+  long double a5;
   char v5;
   float32x2_t* v9;
   int v10;

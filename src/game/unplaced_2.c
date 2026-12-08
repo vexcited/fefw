@@ -728,7 +728,7 @@ float GameHr_143f400(unsigned __int64*);
 float fmodf(float, float);
 int* GameHr_8767a0(int* result);
 int* GameHr_8c6dc0(int* result, int*, _QWORD*, unsigned __int64, int*);
-long double UnitActor_81ba20(__int64, long double result);
+long double UnitActor_81ba20(__int64);
 unsigned __int64 GameHr_887920(_QWORD*, __int64);
 void* game_90f590_alt1(__int64, _DWORD*, __int16, __int16,
                        unsigned int) __asm__("game_90f590");

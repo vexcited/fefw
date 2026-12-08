@@ -31,7 +31,7 @@ float physx_Dy_solveStaticConstraint(__int64, float*, float*, float*, _DWORD*,
                                      long double, char);
 float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
     __int64 a1, char a2, char a3, char a4, float a5, float a6, long double a7,
-    double a8, double a9, double a10, long double a11);
+    double a8);
 __attribute__((swiftcall)) void
 
 physx_Dy_FeatherstoneArticulation_pxcFsGetVelocity(PSEUDO_X8 x8_, __int64 a1,
@@ -830,8 +830,11 @@ float physx_Dy_setupComplexLimit(unsigned __int64 a1, __int64 a2,
 
 float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
     __int64 a1, char a2, char a3, char a4, float a5, float a6, long double a7,
-    double a8, double a9, double a10, long double a11)
+    double a8)
 {
+  double a9;
+  double a10;
+  long double a11;
   int* v11;
   char* v12;
   int* v15;

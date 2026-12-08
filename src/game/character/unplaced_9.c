@@ -62,9 +62,7 @@ void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3);
 __attribute__((swiftcall)) void game_character_d35280(PSEUDO_X8 x8_,
-                                                      __int64* a1,
-                                                      long double a3,
-                                                      long double a4);
+                                                      __int64* a1);
 void game_character_d3c540(__int64 a1);
 void game_character_10bda00(__int64 a1);
 
@@ -379,12 +377,12 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
 }
 
 __attribute__((swiftcall)) void game_character_d35280(PSEUDO_X8 x8_,
-                                                      __int64* a1,
-                                                      long double a3,
-                                                      long double a4)
+                                                      __int64* a1)
 {
 
 #pragma clang fp contract(off)
+  long double a3;
+  long double a4;
   __int64* a2 = (__int64*)PSEUDO_X8_VALUE(x8_);
   __int64 v5;
   __int64 v6;

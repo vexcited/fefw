@@ -22,27 +22,20 @@ void CameraAnimObj_5e9780(__int64, __int64, __int64, long double);
 __int64 nn_g3d_5ed6f0(__int64 result, int a2, int32x4_t* a3, int a4);
 __int64 nn_g3d_5ef0a0(__int64 result, __int64 a2);
 __int64 nn_g3d_5ef450(__int64 result, __int64 a2);
-void nn_g3d_5ef800(__int64 a1, long double a2);
-void nn_g3d_5f0040(__int64 a1, long double a2);
+void nn_g3d_5ef800(__int64 a1);
+void nn_g3d_5f0040(__int64 a1);
 int8x8_t nn_g3d_5f3f20(__int64 a1, float32x4_t* a2, int8x16_t* a3,
                        int8x16_t* a4);
 __n128 nn_g3d_5f42a0(__int64 a1, float32x4_t* a2, int8x16_t* a3, int8x16_t* a4);
 __int64 nn_g3d_5f4620(__int64 result, float32x4_t* a2);
 __int64* nn_g3d_5f4aa0(__int64* result, __int64 a2);
-float32x2_t nn_g3d_5f5100(__int64 a1, __int64 a2, __int64 a3, double a4,
-                          long double a5);
-float32x2_t nn_g3d_5f5400(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5);
-float32x2_t nn_g3d_5f55c0(__int64 a1, __int64 a2, __int64 a3, double a4,
-                          long double a5);
-float32x2_t nn_g3d_5f5760(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5);
-float32x2_t nn_g3d_5f5900(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5);
-float32x2_t nn_g3d_5f5c70(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5);
-float32x2_t nn_g3d_5f5e30(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5);
+float32x2_t nn_g3d_5f5100(__int64 a1, __int64 a2, __int64 a3);
+float32x2_t nn_g3d_5f5400(__int64 a1, __int64 a2, float32x2_t* a3);
+float32x2_t nn_g3d_5f55c0(__int64 a1, __int64 a2, __int64 a3);
+float32x2_t nn_g3d_5f5760(__int64 a1, __int64 a2, float32x2_t* a3);
+float32x2_t nn_g3d_5f5900(__int64 a1, __int64 a2, float32x2_t* a3);
+float32x2_t nn_g3d_5f5c70(__int64 a1, __int64 a2, float32x2_t* a3);
+float32x2_t nn_g3d_5f5e30(__int64 a1, __int64 a2, float32x2_t* a3);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 
 __int64 nn_g3d_5ed6f0(__int64 result, int a2, int32x4_t* a3, int a4)
@@ -396,8 +389,9 @@ __int64 nn_g3d_5ef450(__int64 result, __int64 a2)
   return result;
 }
 
-void nn_g3d_5ef800(__int64 a1, long double a2)
+void nn_g3d_5ef800(__int64 a1)
 {
+  long double a2;
   int v2;
   int v4;
   __int64 v5;
@@ -612,8 +606,9 @@ void nn_g3d_5ef800(__int64 a1, long double a2)
   }
 }
 
-void nn_g3d_5f0040(__int64 a1, long double a2)
+void nn_g3d_5f0040(__int64 a1)
 {
+  long double a2;
   __int64 v2;
   __int64 v3;
   int v5;
@@ -1869,9 +1864,10 @@ __int64* nn_g3d_5f4aa0(__int64* result, __int64 a2)
   return result;
 }
 
-float32x2_t nn_g3d_5f5100(__int64 a1, __int64 a2, __int64 a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f5100(__int64 a1, __int64 a2, __int64 a3)
 {
+  double a4;
+  long double a5;
   float32x4_t v5;
   float32x4_t v6;
   float32x4_t v7;
@@ -1963,9 +1959,10 @@ float32x2_t nn_g3d_5f5100(__int64 a1, __int64 a2, __int64 a3, double a4,
   return result;
 }
 
-float32x2_t nn_g3d_5f5400(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f5400(__int64 a1, __int64 a2, float32x2_t* a3)
 {
+  double a4;
+  long double a5;
   float32x4_t v8;
   float32x4_t v9;
   int8x16_t v10;
@@ -2067,9 +2064,10 @@ float32x2_t nn_g3d_5f5400(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   return result;
 }
 
-float32x2_t nn_g3d_5f55c0(__int64 a1, __int64 a2, __int64 a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f55c0(__int64 a1, __int64 a2, __int64 a3)
 {
+  double a4;
+  long double a5;
   float v5;
   unsigned __int64 v6;
   float v10;
@@ -2168,9 +2166,10 @@ float32x2_t nn_g3d_5f55c0(__int64 a1, __int64 a2, __int64 a3, double a4,
   return result;
 }
 
-float32x2_t nn_g3d_5f5760(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f5760(__int64 a1, __int64 a2, float32x2_t* a3)
 {
+  double a4;
+  long double a5;
   float v5;
   unsigned __int64 v6;
   float v10;
@@ -2269,9 +2268,10 @@ float32x2_t nn_g3d_5f5760(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   return result;
 }
 
-float32x2_t nn_g3d_5f5900(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f5900(__int64 a1, __int64 a2, float32x2_t* a3)
 {
+  double a4;
+  long double a5;
   float v5;
   unsigned __int64 v6;
   float v10;
@@ -2377,9 +2377,10 @@ float32x2_t nn_g3d_5f5900(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   return result;
 }
 
-float32x2_t nn_g3d_5f5c70(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f5c70(__int64 a1, __int64 a2, float32x2_t* a3)
 {
+  double a4;
+  long double a5;
   float v5;
   unsigned __int64 v6;
   float v10;
@@ -2483,9 +2484,10 @@ float32x2_t nn_g3d_5f5c70(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
   return result;
 }
 
-float32x2_t nn_g3d_5f5e30(__int64 a1, __int64 a2, float32x2_t* a3, double a4,
-                          long double a5)
+float32x2_t nn_g3d_5f5e30(__int64 a1, __int64 a2, float32x2_t* a3)
 {
+  double a4;
+  long double a5;
   float v5;
   unsigned __int64 v6;
   float v10;

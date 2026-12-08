@@ -267,8 +267,7 @@ float CmdBtlCameraCutBase_e82b40(__int64, _QWORD*);
 float CmdBtlUnit_e7d750(_QWORD*);
 float powf_plt(float, float);
 float atan2f_plt(float, float);
-float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
-                  double);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float);
 float game_10a2940(__int64);
 float32x4_t* MagicInst_10a3950(float32x4_t* result, float32x4_t*, float32x4_t*);
 unsigned __int64 strlen_plt(const char*);

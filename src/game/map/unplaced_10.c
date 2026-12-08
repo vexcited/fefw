@@ -189,8 +189,7 @@ extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_map_MapColorPalette_g_texture_archives;
 extern __int64 ui_Manager_instance_;
-float game_5eaef0(__int64, float32x4_t*, float, float, float, float, double,
-                  double);
+float game_5eaef0(__int64, float32x4_t*, float, float, float, float);
 float GameHr_9a2630(float*, float*, char, char);
 float Height_7c4d10(__int64, float, float);
 float Unit_6c7fa0(__int64, __int64);
@@ -4684,8 +4683,7 @@ void game_map_f515e0(__int64 a1)
   v115_.v116 = vbicq_s8(v47, v51);
   v115_.v117 = vbicq_s8(v48, v51);
   v115_.v118 = vbicq_s8(v50, v51);
-  game_5eaef0((__int64)&v85_.v85, &v115_.v115, v17, v20, v21, v22,
-              LANES128(v50).n128_f64[0], *(double*)&v45),
+  game_5eaef0((__int64)&v85_.v85, &v115_.v115, v17, v20, v21, v22),
       v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s1", "=w")),
       v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v2", "=w")),

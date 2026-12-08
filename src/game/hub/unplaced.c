@@ -653,7 +653,7 @@ __attribute__((swiftcall)) void game_hub_cb9480(PSEUDO_X8 x8_, __int64 a1,
 
 __int64 game_hub_cb9a30(__int64 result);
 
-__int64 game_hub_cb9e40(__int64 result, double a2, double a3);
+__int64 game_hub_cb9e40(__int64 result);
 
 void __attribute__((noreturn)) game_hub_cdcc30();
 
@@ -668,10 +668,9 @@ __attribute__((swiftcall)) void game_hub_cdf420(PSEUDO_X8 x8_, __int64 a1,
                                                 __int64 a2, float a4, float a5,
                                                 float a6);
 
-bool game_hub_d5ae40(__int64 a1, float32x4_t* a2, __int64 a3, double a4);
+bool game_hub_d5ae40(__int64 a1, float32x4_t* a2, __int64 a3);
 
-double game_hub_d5b190(__int64 a1, float32x4_t* a2, char a3, float a4,
-                       double a5);
+double game_hub_d5b190(__int64 a1, float32x4_t* a2, char a3, float a4);
 
 bool game_hub_d5b4e0(__int64 a1);
 
@@ -689,7 +688,7 @@ __attribute__((swiftcall)) void game_hub_d6ae60(PSEUDO_X8 x8_, float* a1,
 
 __int64 game_hub_d6b900(__int64 result, double a2, double a3);
 
-float32x4_t* game_hub_d6d160(__int64 a1, int a2, double a3);
+float32x4_t* game_hub_d6d160(__int64 a1, int a2);
 
 __attribute__((swiftcall)) void game_hub_d6fba0(PSEUDO_X8 x8_, __int64 a1,
                                                 __int64 a2, unsigned __int64 a3,
@@ -3424,10 +3423,12 @@ LABEL_40:
   return result;
 }
 
-__int64 game_hub_cb9e40(__int64 result, double a2, double a3)
+__int64 game_hub_cb9e40(__int64 result)
 {
 
 #pragma clang fp contract(off)
+  double a2;
+  double a3;
   __int64* v3;
   __int64* v4;
   __int64* v5;
@@ -3971,8 +3972,9 @@ LABEL_21:
   }
 }
 
-bool game_hub_d5ae40(__int64 a1, float32x4_t* a2, __int64 a3, double a4)
+bool game_hub_d5ae40(__int64 a1, float32x4_t* a2, __int64 a3)
 {
+  double a4;
   float v5;
   float32x4_t v6;
   float32x4_t v7;
@@ -4178,9 +4180,9 @@ bool game_hub_d5ae40(__int64 a1, float32x4_t* a2, __int64 a3, double a4)
   return v39 <= (float)(v5 * 0x1.0000000000000p-1f);
 }
 
-double game_hub_d5b190(__int64 a1, float32x4_t* a2, char a3, float a4,
-                       double a5)
+double game_hub_d5b190(__int64 a1, float32x4_t* a2, char a3, float a4)
 {
+  double a5;
   float32x4_t v10;
   float32x4_t v11;
   float32x4_t v12;
@@ -5571,8 +5573,9 @@ LABEL_11:
   return result;
 }
 
-float32x4_t* game_hub_d6d160(__int64 a1, int a2, double a3)
+float32x4_t* game_hub_d6d160(__int64 a1, int a2)
 {
+  double a3;
   float32x4_t v6;
   double v7;
   double v8;

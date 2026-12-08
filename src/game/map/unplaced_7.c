@@ -23,8 +23,8 @@ __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int,
                                                unsigned int, int, float, float);
-bool game_map_782c60(_QWORD*, int, int, long double);
-bool game_map_786420(_QWORD*, int, int, long double);
+bool game_map_782c60(_QWORD*, int, int);
+bool game_map_786420(_QWORD*, int, int);
 bool game_map_Cursor_Impl_Tick(__int64*, __int64, double, double, double,
                                long double, long double, long double,
                                long double, long double);
@@ -515,7 +515,7 @@ __int64 game_map_783be0(__int64 result, int* a2, int* a3, _QWORD* a4,
             v26 = &a3[v25 >> 1];
             v28 = *v26;
             v27 = v26 + 1;
-            if (game_map_782c60(v52, v28, *v18, a9)) {
+            if (game_map_782c60(v52, v28, *v18)) {
               a3 = v27;
               v25 += ~(v25 >> 1);
             }
@@ -542,7 +542,7 @@ __int64 game_map_783be0(__int64 result, int* a2, int* a3, _QWORD* a4,
             v20 = &v18[v19 >> 1];
             v22 = *v20;
             v21 = v20 + 1;
-            if (game_map_782c60(a4, *a3, v22, a9)) {
+            if (game_map_782c60(a4, *a3, v22)) {
               v19 >>= 1;
             }
             else {
@@ -758,7 +758,7 @@ __int64 game_map_7873a0(__int64 result, int* a2, int* a3, _QWORD* a4,
             v26 = &a3[v25 >> 1];
             v28 = *v26;
             v27 = v26 + 1;
-            if (game_map_786420(v52, v28, *v18, a9)) {
+            if (game_map_786420(v52, v28, *v18)) {
               a3 = v27;
               v25 += ~(v25 >> 1);
             }
@@ -785,7 +785,7 @@ __int64 game_map_7873a0(__int64 result, int* a2, int* a3, _QWORD* a4,
             v20 = &v18[v19 >> 1];
             v22 = *v20;
             v21 = v20 + 1;
-            if (game_map_786420(a4, *a3, v22, a9)) {
+            if (game_map_786420(a4, *a3, v22)) {
               v19 >>= 1;
             }
             else {

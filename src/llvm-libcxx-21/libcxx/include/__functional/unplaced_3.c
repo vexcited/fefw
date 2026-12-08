@@ -190,7 +190,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8, __int64, unsigned __int16*,
 __int64* GameHr_b3f6c0(_QWORD*, const char*);
 __int64* GameHr_b3f800(_QWORD*, const char*);
 __int64* game_820d50(int);
-__int64 AIBattleSimulator_11fc220(__int64, long double);
+__int64 AIBattleSimulator_11fc220(__int64);
 __int64 AISupportSkillScope_11ff9b0(__int64, __int64*, __int64, __int64);
 __int64 AiInterferenceSimulator_128e230(__int64, __int64);
 __int64 BasicMenu_16dd8b0(__int64, int, int);
@@ -5728,7 +5728,7 @@ __int64 llvm_libcxx_21_libcxx_include___functional_11f1320(__int64 result,
                 COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(__n128, "v0", "=w"));
         *(float*)&v38 = AiBattleSimulator_11fc090((__int64)v79_.v79, 1u),
         v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        AIBattleSimulator_11fc220((__int64)v79_.v79, v38),
+        AIBattleSimulator_11fc220((__int64)v79_.v79),
             v25 =
                 COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(__n128, "v0", "=w"));
         if (**(_BYTE**)(v6 + 32) != 1 ||

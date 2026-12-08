@@ -7,8 +7,7 @@ __int64 CalculateAllocatedSizeHeap_5c7020(
 __int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameHr_5ded20(_DWORD*, __int64, __int64);
 __int64 GameHr_bc3cf0();
-__int64 nn_vfx_5d6ac0(__int64 result, float*, __int64, __int64, char,
-                      long double);
+__int64 nn_vfx_5d6ac0(__int64 result, float*, __int64, __int64, char);
 __int64 nn_vfx_5d8200(__int64 result, float*, __int64, __int64, char);
 __int64 nn_vfx_5d9c60(__int64 result, float*, __int64, __int64, char);
 bool GameHr_5d23a0(__int64, __int64, __int64, unsigned int, char, __int64);
@@ -209,7 +208,7 @@ bool nn_vfx_5d39a0(__int64 a1, __int64* a2, int* a3, float32x4_t* a4, int a5,
           }
           if (v15 != 0) {
             nn_vfx_5d6ac0(*a2, (float*)(*a2 + 8LL * v15), (__int64)&v45_.v46,
-                          (2 * __clz((unsigned long long)(v15))) ^ 0x7E, 1, a7);
+                          (2 * __clz((unsigned long long)(v15))) ^ 0x7E, 1);
           }
         }
       }

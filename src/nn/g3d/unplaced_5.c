@@ -14,8 +14,8 @@ extern __int128 GameData_1a83520;
 extern __int128 GameData_1a837f0;
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int a2, float32x4_t a3,
                          float a4);
-float32x4_t nn_g3d_5f8900(__int64 a1, float32x4_t* a2, float32x4_t result);
-float32x4_t nn_g3d_5f9040(__int64 a1, float32x4_t* a2, float32x4_t result);
+float32x4_t nn_g3d_5f8900(__int64 a1, float32x4_t* a2);
+float32x4_t nn_g3d_5f9040(__int64 a1, float32x4_t* a2);
 float32x4_t nn_g3d_5f9b20(__int64 a1, float32x4_t* a2, float32x4_t result);
 
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int a2, float32x4_t a3,
@@ -600,8 +600,9 @@ int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int a2, float32x4_t a3,
   return result;
 }
 
-float32x4_t nn_g3d_5f8900(__int64 a1, float32x4_t* a2, float32x4_t result)
+float32x4_t nn_g3d_5f8900(__int64 a1, float32x4_t* a2)
 {
+  float32x4_t result;
   float32x4_t* v3;
   __int64 v4;
   unsigned int v5;
@@ -870,8 +871,9 @@ LABEL_26:
   return result;
 }
 
-float32x4_t nn_g3d_5f9040(__int64 a1, float32x4_t* a2, float32x4_t result)
+float32x4_t nn_g3d_5f9040(__int64 a1, float32x4_t* a2)
 {
+  float32x4_t result;
   float32x4_t* v3;
   float32x4_t* v4;
   unsigned int v5;

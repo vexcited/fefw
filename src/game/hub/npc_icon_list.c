@@ -20,7 +20,7 @@ __int64 NpcIconList_Unknown2_alt1(__int64 a1,
                                   _QWORD* a2) __asm__("NpcIconList_Unknown2");
 __int64 NpcIconList_Unknown3(__int64 result, __int64 a2);
 __int64 NpcIconList_Destructor(_QWORD* a1);
-__n128 game_hub_1035650(__int64, __int64, __int64, float*, __n128 result);
+__n128 game_hub_1035650(__int64, __int64, __int64, float*);
 extern __int64 GameData_212dc38[7];
 float fmodf(float, float);
 void NpcIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
@@ -1710,7 +1710,7 @@ void NpcIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
       }
       v19 = *a3;
       if (*a3 == 1) {
-        game_hub_1035650(a1, v16, (__int64)&v27, a4, v15);
+        game_hub_1035650(a1, v16, (__int64)&v27, a4);
         v19 = *a3;
       }
       if (v19 == 0 && (*(_BYTE*)(v16 + 88) & 1) != 0) {

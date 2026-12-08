@@ -2081,8 +2081,9 @@ __int64 GameHr_39efb0(__int64 a1)
   return a1 + 248;
 }
 
-float GameHr_52b0c0(__int64 a1, float* a2, float result)
+float GameHr_52b0c0(__int64 a1, float* a2)
 {
+  float result;
   __int64 v3;
   int v4;
   float* v5;

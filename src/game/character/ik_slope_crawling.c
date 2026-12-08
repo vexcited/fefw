@@ -24,7 +24,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void IKSlopeCrawling_DeletingDestructor(__int64 a1);
 __attribute__((swiftcall)) void GameHr_1086020(PSEUDO_X8, __int64, __int128*,
-                                               __int64, float*, int, float);
+                                               __int64, float*, int);
 __int128* Vector_650e70();
 __int64 game_character_10fd8d0(_QWORD*, float32x4_t*, float32x4_t*,
                                float32x4_t*, float32x4_t*, _DWORD*);
@@ -36,7 +36,7 @@ int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_character_10fd340(unsigned __int64*, float32x4_t*);
 __n128 game_character_IKSlopeCrawling_IKSlopeCrawling_lambda0_Invoke(
-    __int64 a1, __n128 result, __int64 a3, __int64* a4);
+    __int64 a1, __int64 a3, __int64* a4);
 
 __attribute__((swiftcall)) void IKSlopeCrawling_10fd7d0(PSEUDO_X8 x8_,
                                                         float32x4_t* result)
@@ -142,8 +142,9 @@ void IKSlopeCrawling_DeletingDestructor(__int64 a1)
 }
 
 __n128 game_character_IKSlopeCrawling_IKSlopeCrawling_lambda0_Invoke(
-    __int64 a1, __n128 result, __int64 a3, __int64* a4)
+    __int64 a1, __int64 a3, __int64* a4)
 {
+  __n128 result;
   __int64 v4;
   __int64 v5;
   _QWORD* v6;
@@ -242,7 +243,7 @@ __n128 game_character_IKSlopeCrawling_IKSlopeCrawling_lambda0_Invoke(
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 8), 1u,
                                     memory_order_relaxed);
           GameHr_1086020((void*)(&v73_.v73), v13, (__int128*)(v10 + 304), 0,
-                         nullptr, 0, *(float*)(*(_QWORD*)(v11 + 11792) + 40LL));
+                         nullptr, 0);
           v75 = v73_.v74;
           game_character_10fd340(LANES128(v76).n128_u64, &v75);
           if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
@@ -253,8 +254,7 @@ __n128 game_character_IKSlopeCrawling_IKSlopeCrawling_lambda0_Invoke(
         }
         else {
           GameHr_1086020((void*)(&v73_.v73), *(_QWORD*)(v4 + 56),
-                         (__int128*)(v10 + 304), 0, nullptr, 0,
-                         *(float*)(*(_QWORD*)(v11 + 11792) + 40LL));
+                         (__int128*)(v10 + 304), 0, nullptr, 0);
           v75 = v73_.v74;
           game_character_10fd340(LANES128(v76).n128_u64, &v75);
         }

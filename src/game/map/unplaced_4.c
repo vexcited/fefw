@@ -32,7 +32,7 @@ __int64 AsyncLoadThumbImage_18c0e20(__int64 result, __int64, __int64);
 __int64 AsyncLoadThumbImage_18c0f50(__int64 result, __int64, __int64);
 __int64 BattleInfo_79d030(__int64);
 __int64 BattleSide_79e950(__int64 result, __int64);
-__int64 Camera_7bfee0(__int64, float, float);
+__int64 Camera_7bfee0(__int64, float);
 __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);
 __int64 CombatHudWindow_1832b70(__int64, unsigned int, char);
@@ -84,7 +84,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 bool BattleSide_7a11b0(__int64);
 bool GameHr_748d40(__int64, int, int);
 bool game_HasSkill(_QWORD*, _DWORD*);
-bool game_map_784840(_QWORD*, int, int, long double);
+bool game_map_784840(_QWORD*, int, int);
 char* GameHr_6fb960(__int64, __int64);
 char* _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
     char*, char*, char*);
@@ -1047,7 +1047,7 @@ __int64 game_map_7857c0(__int64 result, int* a2, int* a3, _QWORD* a4,
             v26 = &a3[v25 >> 1];
             v28 = *v26;
             v27 = v26 + 1;
-            if (game_map_784840(v52, v28, *v18, a9)) {
+            if (game_map_784840(v52, v28, *v18)) {
               a3 = v27;
               v25 += ~(v25 >> 1);
             }
@@ -1074,7 +1074,7 @@ __int64 game_map_7857c0(__int64 result, int* a2, int* a3, _QWORD* a4,
             v20 = &v18[v19 >> 1];
             v22 = *v20;
             v21 = v20 + 1;
-            if (game_map_784840(a4, *a3, v22, a9)) {
+            if (game_map_784840(a4, *a3, v22)) {
               v19 >>= 1;
             }
             else {
@@ -2165,7 +2165,7 @@ LABEL_216:
         v146 = *(float*)(v142 + 88);
       }
       if (v141 < (float)((float)(v146 - v144) / (float)(v145 - v144))) {
-        Camera_7bfee0(*(_QWORD*)(v140 + 432), v141, v145 - v144),
+        Camera_7bfee0(*(_QWORD*)(v140 + 432), v141),
             v146 =
                 COERCE_AS(__typeof__(v146), PSEUDO_REGISTER(float, "s0", "=w"));
         v140 = *v103;

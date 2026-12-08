@@ -116,9 +116,7 @@ void game_character_CharacterAppearance_Setup_alt1(
 void CombatLegionGroup_e57880(_QWORD* a1);
 __int64 GameHr_1083840(__int64 result);
 __int64 GameHr_a7c6a0(__int64 result, __int64);
-__int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(double a1,
-                                                                  double a2,
-                                                                  __int64 a3,
+__int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(__int64 a3,
                                                                   __int64* a4);
 __attribute__((swiftcall)) void
 
@@ -1966,13 +1964,13 @@ LABEL_6:
   return v15;
 }
 
-__int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(double a1,
-                                                                  double a2,
-                                                                  __int64 a3,
+__int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(__int64 a3,
                                                                   __int64* a4)
 {
 
 #pragma clang fp contract(off)
+  double a1;
+  double a2;
   __int64 v4;
   __int64 v5;
   float32x4_t* v6;

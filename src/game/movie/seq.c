@@ -273,7 +273,7 @@ __n128
 Seq_Destructor_11cc420_alt1(__int64 a1) __asm__("Seq_Destructor_11cc420");
 __int64 Seq_11cc900(__int64 result);
 __int64 Seq_11cd420_alt1(__int64 a1) __asm__("Seq_11cd420");
-void Seq_11cd790(__int64 a1, __n128 a2);
+void Seq_11cd790(__int64 a1);
 __int64 Seq_11ce520_alt1(__int64 a1, long double a2) __asm__("Seq_11ce520");
 void game_movie_Seq_Tick_BgmCtrl(__int64 a1);
 __int64 Seq_11cf560(__int64 a1, __int64 a2);
@@ -1676,8 +1676,9 @@ LABEL_37:
   }
 }
 
-void Seq_11cd790(__int64 a1, __n128 a2)
+void Seq_11cd790(__int64 a1)
 {
+  __n128 a2;
   unsigned __int64 v3;
   _BYTE* v4;
   __int64 v5;

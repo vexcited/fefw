@@ -7,7 +7,7 @@
 __int64 GameRoutine_7bb6c0(_QWORD);
 __int64 GameRoutine_7c2820(_QWORD);
 __int64 GameRoutine_7c2a10(_QWORD);
-__int64 GameRoutine_7c1bb0(__int64, __int64, long double, long double);
+__int64 GameRoutine_7c1bb0(__int64, __int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
@@ -30,10 +30,10 @@ __int64 Camera_Destructor_7bea00(_QWORD* a1);
 __int64 Camera_7beb20(_QWORD* a1);
 __int64 Camera_DeletingDestructor_7bec40(_QWORD* a1);
 __int64 Camera_7bed80(_QWORD* a1);
-__int64 Camera_7bfee0(__int64 a1, float a2, float a3, float a4);
-float Camera_7c0c90(__int64 a1, float a2);
+__int64 Camera_7bfee0(__int64 a1, float a2);
+float Camera_7c0c90(__int64 a1);
 __int64 Camera_7c0d80(__int64 a1);
-__int64 Camera_Unknown9(__int64 a1, __int64 a2, long double a3, long double a4);
+__int64 Camera_Unknown9(__int64 a1, __int64 a2);
 __int64 GameRoutine_15e1e60(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_734a80(_QWORD, _QWORD);
 __int64 GameRoutine_8232c0(_QWORD);
@@ -1532,8 +1532,10 @@ __int64 Camera_7bfc60(__int64 a1, __int128* a2)
   return result;
 }
 
-__int64 Camera_7bfee0(__int64 a1, float a2, float a3, float a4)
+__int64 Camera_7bfee0(__int64 a1, float a2)
 {
+  float a3;
+  float a4;
   __int64 v5;
   float v6;
   float v7;
@@ -1893,8 +1895,9 @@ __int64 Camera_7c04c0(__int64 a1, __int128* a2)
   return result;
 }
 
-float Camera_7c0c90(__int64 a1, float a2)
+float Camera_7c0c90(__int64 a1)
 {
+  float a2;
   __int64 v3;
   float v4;
   float v5;
@@ -2844,9 +2847,11 @@ __int64 Camera_Unknown2_7c1a10(__int64 result, __int64 a2)
   return result;
 }
 
-__int64 Camera_Unknown9(__int64 a1, __int64 a2, long double a3, long double a4)
+__int64 Camera_Unknown9(__int64 a1, __int64 a2)
 {
-  return GameRoutine_7c1bb0(*(_QWORD*)(a1 + 432), a2, a3, a4);
+  long double a3;
+  long double a4;
+  return GameRoutine_7c1bb0(*(_QWORD*)(a1 + 432), a2);
 }
 
 __int64 game_map_Camera_Impl_Impl_closure0_Invoke(__int64 a1, char* a2)

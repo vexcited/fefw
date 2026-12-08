@@ -43,7 +43,7 @@ game_hub_anonymous_ProcHubSeqObeliskCleared_CallAchievementDialog_closure0_Invok
     __int64 a1, __int64* a2);
 extern __int64 GameData_21f3ca0;
 extern __int64 game_script_hub_g_frame_counter;
-float ProcHubSeqObeliskCleared_Unknown3(__int64 a1, float result);
+float ProcHubSeqObeliskCleared_Unknown3(__int64 a1);
 void GameHr_cdeee0(__int64 result, __int64);
 void ProcHubSeqObeliskCleared_fba200();
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -346,10 +346,11 @@ void ProcHubSeqObeliskCleared_DeletingDestructor(__int64 a1)
   nn_mem_StandardAllocator_Free_alt1(*(_QWORD*)v3 + v6, a1);
 }
 
-float ProcHubSeqObeliskCleared_Unknown3(__int64 a1, float result)
+float ProcHubSeqObeliskCleared_Unknown3(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  float result;
   float v2;
   __int64 v3;
 

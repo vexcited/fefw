@@ -71,8 +71,7 @@ __int64
 HubCharacterNatives_cee990_alt1(__int64, int, int, __int64, __int64, __int64,
                                 float) __asm__("HubCharacterNatives_cee990");
 __n128 nn_os_UnlockMutex_alt1(_QWORD) __asm__("nn_os_UnlockMutex");
-double GameRoutine_d1cbc0_alt1(__int64, int,
-                               long double) __asm__("GameHr_d1cbc0");
+double GameRoutine_d1cbc0_alt1(__int64, int) __asm__("GameHr_d1cbc0");
 void CharacterBuilder_1083840_alt1(__int64) __asm__("CharacterBuilder_1083840");
 void CrowdCharacter_10315c0_alt2(__int64) __asm__("CrowdCharacter_10315c0");
 
@@ -381,7 +380,7 @@ void CrowdCharacter_10317a0(__int64 a1)
               LABEL_45:
                 v47 = GameRoutine_d1cbc0_alt1(
                     *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 32) + 8LL) + 344LL),
-                    v36, v40),
+                    v36),
                 v40 = COERCE_AS(__typeof__(v40),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
                 *(float*)(a1 + 68) =

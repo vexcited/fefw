@@ -17,13 +17,12 @@ extern __int128 GameData_1a83510;
 extern __int128 GameData_1a837f0;
 extern __int64* GameData_2134fd0[5];
 __int64 nn_g3d_5f8720(__int64 result, float32x4_t* a2);
-float32x4_t nn_g3d_5f8c60(__int64 a1, float32x4_t* a2, float32x4_t result);
+float32x4_t nn_g3d_5f8c60(__int64 a1, float32x4_t* a2);
 __int64 nn_g3d_5f9420(__int64 result, float32x4_t* a2);
 float32x4_t nn_g3d_5f96c0(__int64 a1, float32x4_t* a2, float32x4_t result);
 void nn_g3d_5f9fe0_alt1(__int64 a1, float32x4_t* a2,
                         float32x4_t result) __asm__("nn_g3d_5f9fe0");
-_WORD* nn_g3d_5fa6a0(_WORD* result, double a2, double a3, double a4, double a5,
-                     double a6, double a7, double a8, double a9);
+_WORD* nn_g3d_5fa6a0(_WORD* result);
 __int64 nn_g3d_5fb140(__int64 a1, __int64 a2);
 __int64 nn_g3d_5fb980(__int64 a1, __int64 a2);
 __int64 nn_g3d_5fbf30(__int64* a1, _QWORD* a2, int a3);
@@ -186,10 +185,11 @@ __int64 nn_g3d_5f8720(__int64 result, float32x4_t* a2)
   return result;
 }
 
-float32x4_t nn_g3d_5f8c60(__int64 a1, float32x4_t* a2, float32x4_t result)
+float32x4_t nn_g3d_5f8c60(__int64 a1, float32x4_t* a2)
 {
 
 #pragma clang fp contract(on)
+  float32x4_t result;
 
   float32x4_t* v3;
   __int64 v4;
@@ -1410,11 +1410,18 @@ LABEL_33:
   return;
 }
 
-_WORD* nn_g3d_5fa6a0(_WORD* result, double a2, double a3, double a4, double a5,
-                     double a6, double a7, double a8, double a9)
+_WORD* nn_g3d_5fa6a0(_WORD* result)
 {
 
 #pragma clang fp contract(on)
+  double a2;
+  double a3;
+  double a4;
+  double a5;
+  double a6;
+  double a7;
+  double a8;
+  double a9;
 
   int32x2_t v9;
   int32x2_t v10;

@@ -49,7 +49,7 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 void __attribute__((noreturn)) GameRoutine_64aa00(_QWORD);
 __int64 Hub_1199510_alt1(__int64 a1, __int64 a2) __asm__("Hub_1199510");
 __int64 Hub_1199600(__int64 a1, __int64* a2, char a3);
-__int64 Hub_1199720(double a1);
+__int64 Hub_1199720(void);
 __int64 game_talk_Hub_DisableLookAt_alt1(__int64 a1, __int64 a2) __asm__(
     "game_talk_Hub_DisableLookAt");
 __int64 Hub_1199bc0(__int64 a1, __int64 a2);
@@ -1717,8 +1717,9 @@ __int64 Hub_1199600(__int64 a1, __int64* a2, char a3)
   return v6 & 1;
 }
 
-__int64 Hub_1199720(double a1)
+__int64 Hub_1199720(void)
 {
+  double a1;
   if (GameData_21ec7b8 != 0) {
     GameHr_113d7d0(GameData_21ec7b8 + 216, a1);
   }

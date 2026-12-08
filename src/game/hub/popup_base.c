@@ -17,7 +17,7 @@ __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
 __int64 GameRoutine_cbe160(__int64 result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-double game_hub_d5b190(__int64, float32x4_t*, char, float, double);
+double game_hub_d5b190(__int64, float32x4_t*, char, float);
 extern _UNKNOWN* as_g_context_slots_ptr;
 extern __int64 (*GameData_1fd4a98[])();
 extern __int64 GameData_212dbc8[7];
@@ -295,8 +295,7 @@ LABEL_42:
                        COERCE_AS(float32x2_t, LANES128(v38).n128_u64[0]),
                        COERCE_AS(float32x2_t, LANES128(v38).n128_u64[0]))))
             .n64_u32[0];
-    v40 = game_hub_d5b190(v29, v65_.v68, 0, LANES128(v15[2]).n128_f32[0],
-                          LANES64(v39).n64_f64[0]);
+    v40 = game_hub_d5b190(v29, v65_.v68, 0, LANES128(v15[2]).n128_f32[0]);
     v41 = v58;
     if (vabds_f32(v23, v58) >= 0x1.0000000000000p+0f) {
       v43 = *(float*)&v40 > 0x1.0400000000000p+7f & v34 != 0;

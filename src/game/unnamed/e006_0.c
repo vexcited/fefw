@@ -1464,9 +1464,9 @@ __int64 GameHr_1085140(__int64 result, const char* a2)
 
 __attribute__((swiftcall)) void GameHr_1086020(PSEUDO_X8 x8_, __int64 a1,
                                                __int64 a2, __int64 a3,
-                                               __int64 a4, unsigned int a5,
-                                               float a6)
+                                               __int64 a4, unsigned int a5)
 {
+  float a6;
   __int64 a7 = (__int64)PSEUDO_X8_VALUE(x8_);
   __int64 v6;
   struct {

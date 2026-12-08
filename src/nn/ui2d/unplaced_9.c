@@ -6,8 +6,7 @@
 
 _OWORD* GameHr_59fb40(_OWORD* result, __int64);
 __int64 Pane_58e3b0(__int64);
-__n128 TextBox_59bde0(__int64, __int64, float, float, float, double, float,
-                      float, double, float);
+__n128 TextBox_59bde0(__int64, __int64);
 extern __int128 GameData_1a82dc0;
 extern __int128 GameData_1a82dd0;
 extern __int128 GameData_1a83090;
@@ -808,10 +807,7 @@ LABEL_4:
     v46_.v49 = v24;
     v54_.v54[0] = &v46_.v46;
   }
-  *(__n128*)&v27 =
-      TextBox_59bde0(a1, (__int64)v54_.v54, v24, v20, LANES128(v21).n128_f32[0],
-                     v12, 0x1.0000000000000p+0f, LANES128(v22).n128_f32[0],
-                     LANES128(v23).n128_f64[0], 0x0.0p+0f),
+  *(__n128*)&v27 = TextBox_59bde0(a1, (__int64)v54_.v54),
   v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s1", "=w"));
   v28 = *(_BYTE*)(a1 + 98);
   v43_.v45 = (__typeof__(v43_.v45)){0};

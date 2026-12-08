@@ -28,7 +28,7 @@ void game_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
 void game_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
                  float*);
 __int64 StripeSystem_5c9d00(__int64* a1);
-bool StripeSystem_5ca220(__int64 a1, double a2, long double a3);
+bool StripeSystem_5ca220(__int64 a1);
 void StripeSystem_5caa80(float a1, float a2, __int64 a3, __int64 a4, __int64 a5,
                          __int64 a6);
 void StripeSystem_5cb940(__int64 a1, __int64 a2);
@@ -384,10 +384,12 @@ __int64 StripeSystem_5c9d00(__int64* a1)
   return result;
 }
 
-bool StripeSystem_5ca220(__int64 a1, double a2, long double a3)
+bool StripeSystem_5ca220(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  double a2;
+  long double a3;
   _QWORD* v3;
   __int64 v4;
   int v5;

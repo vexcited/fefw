@@ -24,7 +24,7 @@ __int64 GameHr_5e53f0(__int64, __int64, long double);
 __int64 MaterialAnimObj_5e75c0(__int64 result, __int64, __int16*, __int64,
                                float);
 void GameHr_5e7340(__int64, __int64, __int64, __int64, float);
-void MaterialAnimObj_5e1980(__int64 a1, __int64 a2, int a3, long double a4);
+void MaterialAnimObj_5e1980(__int64 a1, __int64 a2, int a3);
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 __int64 MaterialAnimObj_5e1080(__int64 a1, __int64 a2, __int64 a3, int a4);
@@ -722,10 +722,11 @@ float MaterialAnimObj_Unknown3(__int64 a1)
   return result;
 }
 
-void MaterialAnimObj_5e1980(__int64 a1, __int64 a2, int a3, long double a4)
+void MaterialAnimObj_5e1980(__int64 a1, __int64 a2, int a3)
 {
 
 #pragma clang fp contract(off)
+  long double a4;
   float v7;
   __int64 v8;
   _DWORD* v10;

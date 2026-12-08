@@ -19,8 +19,8 @@ extern __int64 game_g_game_setting;
 extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64* game_g_frame_clock_ptr[3];
 extern char** GameData_212e998;
-__int64 TelopBattleExp_Unknown35(__int64 result, long double a2);
-__int64 TelopBattleExp_Unknown39(__int64 result, long double a2);
+__int64 TelopBattleExp_Unknown35(__int64 result);
+__int64 TelopBattleExp_Unknown39(__int64 result);
 __int64 TelopBattleExp_Unknown34(__int64 a1);
 __int64 TelopBattleExp_Unknown37(__int64 a1);
 __int64 TelopBattleExp_1744940(__int64 result);
@@ -1428,8 +1428,9 @@ LABEL_289:
   }
 }
 
-__int64 TelopBattleExp_Unknown35(__int64 result, long double a2)
+__int64 TelopBattleExp_Unknown35(__int64 result)
 {
+  long double a2;
   if (*(_BYTE*)(result + 928) == 1) {
     a2 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
@@ -1438,8 +1439,9 @@ __int64 TelopBattleExp_Unknown35(__int64 result, long double a2)
   return result;
 }
 
-__int64 TelopBattleExp_Unknown39(__int64 result, long double a2)
+__int64 TelopBattleExp_Unknown39(__int64 result)
 {
+  long double a2;
   if (*(_BYTE*)(result + 928) == 1) {
     a2 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));

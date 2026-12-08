@@ -96,7 +96,7 @@ __int64 GameHr_cae2c0(__int64, __int64*);
 
 __int64 GameHr_d6aa20(__int64);
 
-__int64 game_hub_d6b220(__int64, float32x4_t*, double, double, double);
+__int64 game_hub_d6b220(__int64, float32x4_t*);
 
 __int64 GameHr_e22430(__int64, __int64*);
 
@@ -3203,11 +3203,8 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
               }
               v215 = v99;
               v225 = v68;
-              if ((game_hub_d6b220((__int64)&v253_.v253, &v235_.v235,
-                                   LANES128(v102).n128_f64[0],
-                                   LANES128(v103).n128_f64[0],
-                                   LANES128(v100).n128_f64[0]) &
-                   1) == 0) {
+              if ((game_hub_d6b220((__int64)&v253_.v253, &v235_.v235) & 1) ==
+                  0) {
                 goto LABEL_76;
               }
               v230_.v231 = 0;

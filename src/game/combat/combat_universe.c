@@ -91,7 +91,7 @@ CombatLegionManager_e2fc00_alt1(__int64*, __int64*, __int64,
 __int64 game_combat_d360c0_alt1(__int64, int,
                                 __int64*) __asm__("game_combat_d360c0");
 float GameRoutine_110daa0_alt1(__int64, int8x16_t*, __int64, float32x4_t*,
-                               __int64, double) __asm__("game_combat_110daa0");
+                               __int64) __asm__("game_combat_110daa0");
 float game_combat_1068a00(__int64);
 void __attribute__((noreturn))
 GameRoutine_d38e30_alt1() __asm__("GameRoutine_d38e30");
@@ -1373,8 +1373,7 @@ void CombatUniverse_10ddb30(_QWORD* a1)
         LANES128(v78).n128_u32[0] = v40[28];
         LANES128(v78).n128_u64[1] = v42;
         LANES128(v78).n128_u32[1] = LANES128(v79).n128_u32[1];
-        v44 = GameRoutine_110daa0_alt1(v39 + 104LL * v33, &v79, v43, &v78, v43,
-                                       v34);
+        v44 = GameRoutine_110daa0_alt1(v39 + 104LL * v33, &v79, v43, &v78, v43);
         if (v44 != 0x0.0p+0f) {
           v45 = v44;
           game_combat_1069600(v16, v44);

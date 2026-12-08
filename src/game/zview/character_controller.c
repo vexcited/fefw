@@ -138,8 +138,7 @@ __int64 wmemchr(void);
 __n128 nn_os_LockMutex(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt2(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-double GameRoutine_d1cbc0_alt1(__int64, int,
-                               long double) __asm__("GameHr_d1cbc0");
+double GameRoutine_d1cbc0_alt1(__int64, int) __asm__("GameHr_d1cbc0");
 double GameRoutine_d1cbc0_alt2(__int64, int) __asm__("GameHr_d1cbc0");
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -234,7 +233,7 @@ float atan2f_alt3(float, float) __asm__("atan2f");
 void CharacterController_StateJump_Unknown5(__int64 a1);
 __int64 CharacterModel_d198c0_alt1(_QWORD*, float32x2_t*, char,
                                    char) __asm__("CharacterModel_d198c0");
-double GameHr_d1cbc0(__int64, int, long double);
+double GameHr_d1cbc0(__int64, int);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 Manager_6326c0_alt1(__int64*,
                                      const char*) __asm__("Manager_6326c0");
@@ -276,7 +275,7 @@ bool llvm_libcxx_21_libcxx_include___memory_d2d4e0(__int64);
 extern __int64 (*eft_ClampCurve_ptr)();
 unsigned __int64 GameHr_d2b5f0(__int64);
 void CharacterController_d48660(__int64 a1, unsigned __int32 a2, int* a3);
-float CharacterController_StateGuard_Start_Unknown4(__int64 a1, long double a2);
+float CharacterController_StateGuard_Start_Unknown4(__int64 a1);
 float CharacterController_d40750(__int64 a1, __int64 a2, __int64 a3,
                                  __int64 a4);
 __int64 game_zview_d24980(__int64, __int64, float32x4_t*, float32x4_t*,
@@ -3497,7 +3496,7 @@ void CharacterController_d3f410(__int64 a1, int a2, long double a3)
     v21 = GameHr_d1cbc0(
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 8LL) +
                    344LL),
-        2360843, a3);
+        2360843);
     *(float*)&v21 = *(float*)&v21 / 0x1.e000000000000p+5f;
     v22 = *(_QWORD*)(a1 + 8);
     *(_DWORD*)(a1 + 160) = LODWORD(v21);
@@ -8341,10 +8340,11 @@ LABEL_29:
   }
 }
 
-float CharacterController_StateGuard_Start_Unknown4(__int64 a1, long double a2)
+float CharacterController_StateGuard_Start_Unknown4(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   double v3;
   __int64 v4;
   float result;
@@ -8354,7 +8354,7 @@ float CharacterController_StateGuard_Start_Unknown4(__int64 a1, long double a2)
                                        8LL) +
                             8LL) +
                  344LL),
-      501870813, a2);
+      501870813);
   if (*(float*)(a1 + 16) >= (float)(*(float*)&v3 / 0x1.e000000000000p+5f)) {
     v4 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 120LL);
     if (*(_BYTE*)(v4 + 12) != 1 || *(_DWORD*)(v4 + 8) != 2) {
