@@ -79,28 +79,31 @@ game_hub_d99f80(__attribute__((swift_indirect_result)) void* x8_, __int64 a1)
   __int64 v55;
   __int64 v56;
   struct {
-    __int64 v57;
-    unsigned __int64 v58;
-  } v57_;
-  _BYTE* v59;
-  struct {
-    _QWORD v60[2];
-    __int64 v61;
-  } v60_;
-  struct {
-    __int64 v62;
-    unsigned __int64 v63;
-  } v62_;
-  _BYTE* v64;
+    unsigned __int8* v68;
+    unsigned __int8* v69;
+    unsigned __int8* v70;
+  } v68_;
   struct {
     __int64 v65;
     unsigned __int64 v66;
     char* v67;
   } v65_;
-  unsigned __int8* v68;
-  unsigned __int8* v69;
+  struct {
+    __int64 v62;
+    unsigned __int64 v63;
+    _BYTE* v64;
+  } v62_;
+  struct {
+    _QWORD v60[2];
+    __int64 v61;
+  } v60_;
+  struct {
+    __int64 v57;
+    unsigned __int64 v58;
+    _BYTE* v59;
+  } v57_;
 
-  HubScript_d99940((void*)(&v68), a1);
+  HubScript_d99940((void*)(&v68_), a1);
   if ((*(_BYTE*)(GameData_21f3d10 + 88) & 1) != 0) {
     fw_text_String_CopyTerminated(&v65_.v65, *(_QWORD*)(GameData_21f3d10 + 104),
                                   *(_QWORD*)(GameData_21f3d10 + 96));
@@ -117,13 +120,13 @@ game_hub_d99f80(__attribute__((swift_indirect_result)) void* x8_, __int64 a1)
   *a2 = 0;
   LOWORD(v62_.v62) = 0;
   result = GameHr_7a8220(a2, &v62_.v62);
-  if ((v62_.v62 & 1) != 0 && v64 != nullptr) {
+  if ((v62_.v62 & 1) != 0 && v62_.v64 != nullptr) {
     v6 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v6 = 56;
     }
     result = nn_mem_StandardAllocator_Free(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v6, v64);
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v6, v62_.v64);
   }
   if ((v65_.v65 & 1) != 0) {
     v7 = v65_.v66;
@@ -152,14 +155,14 @@ game_hub_d99f80(__attribute__((swift_indirect_result)) void* x8_, __int64 a1)
     v12 = (_BYTE*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, v11,
                                                  16, 0);
     v62_.v63 = v7 + 1;
-    v64 = v12;
+    v62_.v64 = v12;
     v62_.v62 = v11 | 1;
     *v12 = 95;
     v10 = v12 + 1;
   }
   else {
     v62_.v63 = 0;
-    v64 = nullptr;
+    v62_.v64 = nullptr;
     v10 = (char*)&v62_.v62 + 2;
     v62_.v62 = (unsigned __int8)(2 * v9);
     BYTE1(v62_.v62) = 95;
@@ -171,17 +174,17 @@ game_hub_d99f80(__attribute__((swift_indirect_result)) void* x8_, __int64 a1)
 LABEL_24:
   v10[v7] = 0;
   result = GameHr_7a8220(a2, &v62_.v62);
-  if ((v62_.v62 & 1) != 0 && v64 != nullptr) {
+  if ((v62_.v62 & 1) != 0 && v62_.v64 != nullptr) {
     v13 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v13 = 56;
     }
     result = nn_mem_StandardAllocator_Free(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v13, v64);
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v13, v62_.v64);
   }
-  v14 = v68;
-  v15 = v69;
-  if (v68 != v69) {
+  v14 = v68_.v68;
+  v15 = v68_.v69;
+  if (v68_.v68 != v68_.v69) {
     v16 = (_QWORD*)fw_memory_g_heap_manager_ptr;
     do {
       v17 = *v14;
@@ -212,7 +215,7 @@ LABEL_24:
         }
         v25 = (_BYTE*)fw_memory_HeapManager_Allocate(*v16, v24, 16, 0);
         v62_.v63 = v20 + 1;
-        v64 = v25;
+        v62_.v64 = v25;
         *v25 = 95;
         v23 = v25 + 1;
         v62_.v62 = v24 | 1;
@@ -220,7 +223,7 @@ LABEL_24:
       else {
         v23 = (char*)&v62_.v62 + 2;
         v62_.v63 = 0;
-        v64 = nullptr;
+        v62_.v64 = nullptr;
         v62_.v62 = 24320;
         LOBYTE(v62_.v62) = 2 * v22;
         if (v20 == 0) {
@@ -231,12 +234,12 @@ LABEL_24:
     LABEL_47:
       v23[v20] = 0;
       result = GameHr_7a8220(a2, &v62_.v62);
-      if ((v62_.v62 & 1) != 0 && v64 != nullptr) {
+      if ((v62_.v62 & 1) != 0 && v62_.v64 != nullptr) {
         v26 = 128;
         if (*(_QWORD*)(*v16 + 200LL) == 0) {
           v26 = 56;
         }
-        result = nn_mem_StandardAllocator_Free(*v16 + v26, v64);
+        result = nn_mem_StandardAllocator_Free(*v16 + v26, v62_.v64);
       }
       if ((v65_.v65 & 1) != 0) {
         v27 = v65_.v66;
@@ -263,7 +266,7 @@ LABEL_24:
         }
         v32 = (_BYTE*)fw_memory_HeapManager_Allocate(*v16, v31, 16, 0);
         v57_.v58 = v27 + 1;
-        v59 = v32;
+        v57_.v59 = v32;
         *v32 = 95;
         v30 = v32 + 1;
         v57_.v57 = v31 | 1;
@@ -271,7 +274,7 @@ LABEL_24:
       else {
         v30 = (char*)&v57_.v57 + 2;
         v57_.v58 = 0;
-        v59 = nullptr;
+        v57_.v59 = nullptr;
         v57_.v57 = 24320;
         LOBYTE(v57_.v57) = 2 * v29;
         if (v27 == 0) {
@@ -315,17 +318,17 @@ LABEL_24:
       v43 = (_BYTE*)v42[2];
       v62_.v62 = *v42;
       v62_.v63 = v44;
-      v64 = v43;
+      v62_.v64 = v43;
       v42[1] = 0;
       v42[2] = 0;
       *v42 = 0;
       result = GameHr_7a8220(a2, &v62_.v62);
-      if ((v62_.v62 & 1) != 0 && v64 != nullptr) {
+      if ((v62_.v62 & 1) != 0 && v62_.v64 != nullptr) {
         v45 = 128;
         if (*(_QWORD*)(*v16 + 200LL) == 0) {
           v45 = 56;
         }
-        result = nn_mem_StandardAllocator_Free(*v16 + v45, v64);
+        result = nn_mem_StandardAllocator_Free(*v16 + v45, v62_.v64);
       }
       if ((v60_.v60[0] & 1) != 0 && v60_.v61 != 0) {
         v46 = 128;
@@ -334,12 +337,12 @@ LABEL_24:
         }
         result = nn_mem_StandardAllocator_Free(*v16 + v46, v60_.v61);
       }
-      if ((v57_.v57 & 1) != 0 && v59 != nullptr) {
+      if ((v57_.v57 & 1) != 0 && v57_.v59 != nullptr) {
         v47 = 128;
         if (*(_QWORD*)(*v16 + 200LL) == 0) {
           v47 = 56;
         }
-        result = nn_mem_StandardAllocator_Free(*v16 + v47, v59);
+        result = nn_mem_StandardAllocator_Free(*v16 + v47, v57_.v59);
       }
       v14 = v33 + 23;
     } while (v14 != v15);
@@ -352,13 +355,13 @@ LABEL_24:
     result = nn_mem_StandardAllocator_Free(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v48, v65_.v67);
   }
-  v49 = v68;
-  if (v68 != nullptr) {
-    v50 = v69;
-    if (v68 == v69) {
+  v49 = v68_.v68;
+  if (v68_.v68 != nullptr) {
+    v50 = v68_.v69;
+    if (v68_.v68 == v68_.v69) {
       goto LABEL_104;
     }
-    v51 = v69;
+    v51 = v68_.v69;
     v52 = fw_memory_g_heap_manager_ptr;
     do {
       v53 = *(v51 - 24);
@@ -377,9 +380,9 @@ LABEL_24:
       }
       v50 = v51;
     } while (v51 != v49);
-    v69 = v49;
-    v49 = v68;
-    if (v68 != nullptr) {
+    v68_.v69 = v49;
+    v49 = v68_.v68;
+    if (v68_.v68 != nullptr) {
     LABEL_104:
       v56 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
