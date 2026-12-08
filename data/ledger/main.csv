@@ -18947,7 +18947,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6b5410,72,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Unknown2
 6b5460,12,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Unknown3
 6b5480,264,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Unknown4
-6b55a0,344,verified,src/game/unnamed/e001_1.c,GameHr_6b55a0
+6b55a0,1252,verified,src/game/unnamed/e001_1.c,GameHr_6b55a0
 6b63a0,500,verified,src/game/unnamed/e001_1.c,GameHr_6b63a0
 6b6600,500,verified,src/game/unnamed/e001_1.c,GameHr_6b6600
 6b6860,504,verified,src/game/unnamed/e001_1.c,GameHr_6b6860
@@ -44895,7 +44895,7 @@ ea5e20,652,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_ea5e20
 ea60e0,1044,verified,src/game/unnamed/b013_0.c,GameHr_ea60e0
 ea6540,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 ea6560,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-ea6580,5480,verified,src/game/unnamed/b028_0.c,GameHr_ea6580
+ea6580,5416,verified,src/game/unnamed/b028_0.c,GameHr_ea6580
 ea86a0,256,verified,src/game/cmdbtl/unplaced_3.c,game_cmdbtl_ea86a0
 ea87c0,1372,verified,src/game/cmdbtl/unplaced_3.c,game_cmdbtl_ea87c0
 ea8da0,840,verified,src/game/unnamed/b013_0.c,GameHr_ea8da0
@@ -47564,7 +47564,7 @@ f83d40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 f83d50,56,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIPN4game11UnrecoveredILj26EEENS_9allocatorIS4_EEED2B8nn210108Ev
 f83d90,132,verified,src/game/map/trick_target_mesh_data.c,TrickTargetMeshData_ResetMatrix
 f83e20,4,verified,src/game/map/map_draw.cpp,_ZN4game3map19MapPanelTrickTarget10InitializeEv
-f83e40,2384,verified,src/game/map/map_panel_trick_target.c,game_map_MapPanelTrickTarget_UpdateTarget
+f83e40,2456,verified,src/game/map/map_panel_trick_target.c,game_map_MapPanelTrickTarget_UpdateTarget
 f85440,832,verified,src/game/map/map_panel_trick_target.c,MapPanelTrickTarget_Unknown4
 f85860,680,verified,src/game/unnamed/b014_1.c,GameHr_f85860
 f85b60,260,verified,src/game/map/mesh_data.cpp,_ZN4game3map19TrickTargetMeshDataD0Ev
@@ -49862,7 +49862,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1031f40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::zv::CrowdCharacter::TryZviewBuild()::$_1, void (game::zview::Character*)>::target_type()"
 1031f60,228,verified,src/game/map/zv/crowd_manager.c,CrowdManager_Destructor
 1032060,244,verified,src/game/map/zv/crowd_manager.c,CrowdManager_DeletingDestructor
-1032160,1656,verified,src/game/unplaced_20.c,game_1032160
+1032160,1672,verified,src/game/unplaced_20.c,game_1032160
 10332b0,724,verified,src/game/unplaced_5.c,game_10332b0
 10335a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 10335c0,16,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::map::zv::CrowdCharacter, std::__1::allocator<game::map::zv::CrowdCharacter>>::destructor"
@@ -49872,7 +49872,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1033670,452,verified,src/game/unnamed/b014_3.c,GameHr_1033670
 1033840,392,verified,src/game/unnamed/b014_2.c,GameHr_1033840
 10339f0,124,verified,src/game/hub/hub_procs.cpp,_ZN4game3hub12_GLOBAL__N_113BuildSceneSeqD0Ev
-1033a80,1492,verified,src/game/hub/npc_icon_list.c,game_hub_1033a80
+1033a80,3472,verified,src/game/hub/npc_icon_list.c,game_hub_1033a80
 1034c40,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::(anonymous namespace)::UpdateMastery(game::Unit*)::$_0, void (game::UnitItem const&)>::deleting destructor"
 1034c70,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::(anonymous namespace)::UpdateMastery(game::Unit*)::$_0, void (game::UnitItem const&)>::__clone()"
 1034cc0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::(anonymous namespace)::UpdateMastery(game::Unit*)::$_0, void (game::UnitItem const&)>::__clone(__base*)"
@@ -49929,7 +49929,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 103bdb0,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_5zview5SoundELb0EED0Ev
 103be10,132,verified,src/game/map/trick_destroy_mesh_data.c,TrickDestroyMeshData_ResetMatrix
 103bea0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_103bea0v
-103bec0,1080,verified,src/game/map/map_panel_trick_destroy.c,game_map_MapPanelTrickDestroy_UpdateTarget
+103bec0,1296,verified,src/game/map/map_panel_trick_destroy.c,game_map_MapPanelTrickDestroy_UpdateTarget
 103cfe0,828,verified,src/game/map/unplaced_13.c,game_map_103cfe0
 103d400,260,verified,src/game/map/mesh_data.cpp,_ZN4game3map20TrickDestroyMeshDataD0Ev
 103d510,20,verified,src/game/map/map_panel_trick_destroy.c,MapPanelTrickDestroy_Destructor
@@ -70121,7 +70121,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 160bc10,8,verified,src/game/menu/proc_unit_info_full.cpp,_ZThn1056_N4game4menu12_GLOBAL__N_116ProcUnitInfoFull13ImplUnknown10Ev
 160bc20,312,verified,src/ui/game/control_lookup.cpp,_ZN2ui14LayoutAccessor10GetControlINS_7control8MenuItemEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE
 160bd60,192,verified,src/ui/unplaced_2.c,ui_160bd60
-160be20,18128,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_160be20
+160be20,18152,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_160be20
 1611100,300,verified,src/ui/game/control_lookup.cpp,_ZN2ui6Layout10GetControlINS_7control8MenuItemEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE
 1611230,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::Unit const*), bool (game::Unit*)>::deleting destructor"
 1611260,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::Unit const*), bool (game::Unit*)>::__clone()"
