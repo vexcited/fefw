@@ -27,7 +27,7 @@ __int64 snd_Fade_Fade_10cb00(_QWORD, _QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 snd_fnd_calcCrc32(_QWORD, _QWORD);
-__int64 snd_startSlotVolume_100b50(_QWORD, _QWORD, long double);
+__int64 snd_startSlotVolume_100b50(_QWORD, _QWORD, float);
 __int64
 snd_startSlotVolume_100b50_alt1(int*, __int64,
                                 float) __asm__("snd_startSlotVolume_100b50");
@@ -181,8 +181,8 @@ __int64 GmapSound_1530270(__int64 a1)
     if (v15 == 1 && (v16 & 1) == 0) {
       v23 = snd_fnd_calcCrc32("ENV_VolControl", 0);
       snd_Fade_Fade_10cb00(v22, "FadeTime_ENV_Gmap_HdsZone_In");
-      *(_QWORD*)&v17 = 0;
-      snd_startSlotVolume_100b50(&v23, v22, v17);
+      v17 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
+      snd_startSlotVolume_100b50(&v23, v22, COERCE_AS(float, v17));
       snd_Fade_Destroy_Fade(v22);
       v18 = *(_QWORD*)(*v4 + 16);
       LOBYTE(v15) = *(_BYTE*)(v18 + 173);
@@ -191,8 +191,9 @@ __int64 GmapSound_1530270(__int64 a1)
     if ((v15 & 1) == 0 && (v16 & 1) != 0) {
       v23 = snd_fnd_calcCrc32("ENV_VolControl", 0);
       snd_Fade_Fade_10cb00(v22, "FadeTime_ENV_Gmap_HdsZone_Out");
-      LODWORD(v19) = COERCE_UNSIGNED_INT((float)(1.0));
-      snd_startSlotVolume_100b50(&v23, v22, v19);
+      v19 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+      snd_startSlotVolume_100b50(&v23, v22, COERCE_AS(float, v19));
       snd_Fade_Destroy_Fade(v22);
     }
     return game_gmap_GmapSound_Impl_HadesAtmos_getBgmVolumeTarget_alt1(a1 + 40);

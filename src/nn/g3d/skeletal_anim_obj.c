@@ -500,7 +500,7 @@ __int64 SkeletalAnimObj_Unknown6(__int64 a1, __int64 a2)
   v4 = *(_WORD*)(a1 + 96);
   *(_QWORD*)(a1 + 136) = v2;
   *(_WORD*)(a1 + 96) = v4 | 1;
-  LODWORD(v5) = 2139095040;
+  v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(2139095040));
   v7 = *(_DWORD*)(a1 + 56);
   v6 = *(_DWORD*)(a1 + 60);
   if (v6 >= 1) {

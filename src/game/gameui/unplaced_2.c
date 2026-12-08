@@ -11,7 +11,7 @@ __int64 ControlCreator_13633c0(void);
 __int64 GameHr_1326a40(_QWORD);
 __int64 game_156c5d0(__int64, __int64, char);
 __int64 game_156c910(__int64 result, const char*, int, ...);
-__int64 GameHr_174d580(_QWORD, _QWORD, _QWORD, long double);
+__int64 GameHr_174d580(_QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_1841dc0(__int64 result, unsigned int, __int64);
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -243,15 +243,17 @@ __int64 game_gameui_1590440(__int64 result, __int64** a2)
       v29[0] = v25;
       v29[1] = v23;
       if (v23 != 0) {
-        *(float*)&v24 = v16;
+        v24 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v16)));
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v23 + 16), 1u,
                                   memory_order_relaxed);
-        GameHr_174d580(v29, "Gauge", 5, v24);
+        GameHr_174d580(v29, "Gauge", 5, COERCE_AS(float, v24));
         std___1___shared_weak_count___release_weak(v23);
         goto LABEL_35;
       }
-      *(float*)&v24 = v16;
-      GameHr_174d580(v29, "Gauge", 5, v24);
+      v24 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v16)));
+      GameHr_174d580(v29, "Gauge", 5, COERCE_AS(float, v24));
     }
     else if (v23 != 0) {
     LABEL_35:

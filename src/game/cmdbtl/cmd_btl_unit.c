@@ -32,7 +32,7 @@ __int64 GameRoutine_ff7420(_QWORD, _QWORD);
 __int64 Manager_66cc20(_QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
 __int64 UnitActor_81d740(_QWORD);
-__int64 UnitItem_6e8bc0(_QWORD);
+__int64 UnitItem_6e8bc0(_QWORD, __int64);
 __int64 Unit_6ca760(_QWORD, _QWORD);
 __int64 Unit_6cb080(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -1155,7 +1155,9 @@ void CmdBtlUnit_e7a740(__int64 a1, __int64 a2, double a3, double a4)
     }
     v26 = -1054720718;
   LABEL_20:
-    LODWORD(v23) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+    v23 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(-0x1.0000000000000p+0f))));
     LANES128(v7).n128_f32[0] = CharacterAnimator_1079580(
         v20, v26, v23, -0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
     v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -4219,7 +4221,7 @@ __int64 game_cmdbtl_CmdBtlUnit_FindLinkItem(__int64 a1, __int64 a2)
   if (v4 != nullptr) {
     if (v4 == v11_.v11) {
       v5[8] = v5 + 4;
-      (*(void (**)(_BYTE*))(*(_QWORD*)v4 + 24LL))(v4);
+      (*(void (**)(_BYTE*, _QWORD))(*(_QWORD*)v4 + 24LL))(v4, (_QWORD)(v5 + 4));
     }
     else {
       v5[8] = v4;
@@ -4458,6 +4460,7 @@ game_cmdbtl_CmdBtlUnit_GetLinkItem_Attack_lambda0_Invoke(__int64 a1,
 {
   unsigned __int8* v2;
   unsigned int v3;
+  __int64 v4;
   unsigned __int16* v6;
   char v7;
 
@@ -4469,15 +4472,16 @@ game_cmdbtl_CmdBtlUnit_GetLinkItem_Attack_lambda0_Invoke(__int64 a1,
   if (v3 > 7 || v2[73] != 1) {
     return 0;
   }
+  v4 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL);
   if (v3 - 5 <= 1) {
     if ((*((_DWORD*)a2 + 1) & 0xF) * (unsigned int)v2[87] - 1 >=
             *((unsigned __int8*)a2 + 2) &&
         (*((_BYTE*)a2 + 3) & 0x20) == 0) {
       v6 = a2;
-      v7 = game_Unit_Unknown6c90c0(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL));
+      v7 = game_Unit_Unknown6c90c0(v4);
       a2 = v6;
       if ((v7 & 1) != 0) {
-        return UnitItem_6e8bc0(a2);
+        return UnitItem_6e8bc0(a2, v4);
       }
     }
     return 0;
@@ -4485,7 +4489,7 @@ game_cmdbtl_CmdBtlUnit_GetLinkItem_Attack_lambda0_Invoke(__int64 a1,
   if ((*((_BYTE*)a2 + 3) & 0x20) != 0) {
     return 0;
   }
-  return UnitItem_6e8bc0(a2);
+  return UnitItem_6e8bc0(a2, v4);
 }
 
 #pragma GCC visibility pop

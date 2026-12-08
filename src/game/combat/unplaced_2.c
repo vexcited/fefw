@@ -291,7 +291,9 @@ LABEL_41:
     (void)*(volatile __int64*)(v36 + 8);
   }
   std___1___shared_weak_count___release_weak_alt1(v36);
-  LODWORD(v41) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+  v41 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+          (float)(-0x1.0000000000000p+0f))));
   CharacterAnimator_1079580(v37[46], *((_DWORD*)*a1 + 17), v41,
                             -0x1.0000000000000p+0f, 0x1.0000000000000p+0f);
 LABEL_7:
@@ -1759,8 +1761,11 @@ LABEL_144:
       v161 = (float32x2_t*)CharacterModel_1070c00_alt1(v88, 3101391517LL);
       v162 = *(long double*)LANES64(v161[8]).n64_u64;
       v93 = fabsf(*(float*)&v162) < 0x1.0000000000000p-23f;
-      *(_QWORD*)&v162 = 0x3400000034000000LL;
-      *(float*)&v163 = fabsf(COERCE_FLOAT(LANES64(v161[9]).n64_u64[0]));
+      v162 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned long long)(0x3400000034000000LL));
+      v163 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(fabsf(COERCE_FLOAT(LANES64(v161[9]).n64_u64[0])))));
       if (v93 && *(float*)&v163 < 0x1.0000000000000p-23f) {
         goto LABEL_272;
       }
@@ -1904,8 +1909,11 @@ LABEL_144:
       v232 = (float32x2_t*)CharacterModel_1070c00_alt1(v72, 3101391523LL);
       v233 = *(long double*)LANES64(v232[8]).n64_u64;
       v93 = fabsf(*(float*)&v233) < 0x1.0000000000000p-23f;
-      *(_QWORD*)&v233 = 0x3400000034000000LL;
-      *(float*)&v234 = fabsf(COERCE_FLOAT(LANES64(v232[9]).n64_u64[0]));
+      v233 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned long long)(0x3400000034000000LL));
+      v234 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(fabsf(COERCE_FLOAT(LANES64(v232[9]).n64_u64[0])))));
       if (v93 && *(float*)&v234 < 0x1.0000000000000p-23f) {
         goto LABEL_272;
       }
@@ -2051,8 +2059,11 @@ LABEL_144:
     v90 = (float32x2_t*)CharacterModel_1070c00_alt1(v78, 232551549);
     v91 = *(long double*)LANES64(v90[8]).n64_u64;
     v93 = fabsf(*(float*)&v91) < 0x1.0000000000000p-23f;
-    *(_QWORD*)&v91 = 0x3400000034000000LL;
-    *(float*)&v92 = fabsf(COERCE_FLOAT(LANES64(v90[9]).n64_u64[0]));
+    v91 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned long long)(0x3400000034000000LL));
+    v92 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(fabsf(COERCE_FLOAT(LANES64(v90[9]).n64_u64[0])))));
     v93 = v93 && *(float*)&v92 < 0x1.0000000000000p-23f;
     if (v93) {
       v63 = 232551549;
@@ -2201,8 +2212,11 @@ LABEL_144:
     v199 = (float32x2_t*)CharacterModel_1070c00_alt1(v67, 232551565);
     v200 = *(long double*)LANES64(v199[8]).n64_u64;
     v93 = fabsf(*(float*)&v200) < 0x1.0000000000000p-23f;
-    *(_QWORD*)&v200 = 0x3400000034000000LL;
-    *(float*)&v201 = fabsf(COERCE_FLOAT(LANES64(v199[9]).n64_u64[0]));
+    v200 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned long long)(0x3400000034000000LL));
+    v201 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(fabsf(COERCE_FLOAT(LANES64(v199[9]).n64_u64[0])))));
     if (v93 && *(float*)&v201 < 0x1.0000000000000p-23f) {
       goto LABEL_272;
     }
@@ -2348,8 +2362,10 @@ LABEL_144:
   v125 = (float32x2_t*)CharacterModel_1070c00_alt1(v83, 232551559);
   v126 = *(long double*)LANES64(v125[8]).n64_u64;
   v93 = fabsf(*(float*)&v126) < 0x1.0000000000000p-23f;
-  *(_QWORD*)&v126 = 0x3400000034000000LL;
-  *(float*)&v127 = fabsf(COERCE_FLOAT(LANES64(v125[9]).n64_u64[0]));
+  v126 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(0x3400000034000000LL));
+  v127 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(fabsf(COERCE_FLOAT(LANES64(v125[9]).n64_u64[0])))));
   if (v93 && *(float*)&v127 < 0x1.0000000000000p-23f) {
     goto LABEL_272;
   }

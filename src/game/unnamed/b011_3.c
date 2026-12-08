@@ -66,7 +66,8 @@ __int64 GameHr_d13680(__int64 a1, _QWORD* a2, char a3, long double a4)
     v5 = *a2;
     *(_QWORD*)(result + 88) = *(_QWORD*)(*a2 + 40LL);
     *(_DWORD*)(result + 96) = *(_DWORD*)(v5 + 208);
-    LODWORD(a4) = *(_DWORD*)(v5 + 212);
+    a4 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(v5 + 212)));
     v6 = *(_QWORD*)(result + 8);
     *(_DWORD*)(result + 100) = LODWORD(a4);
     if ((*(_BYTE*)(v6 + 848) & 1) == 0) {
@@ -286,7 +287,8 @@ __int64 GameHr_daa180(__int64 a1, int* a2, long double a3)
   if (v16 != 0) {
     *(_QWORD*)(v16 + 88) = *(_QWORD*)(a1 + 136);
     *(_DWORD*)(v16 + 96) = *(_DWORD*)(a1 + 128);
-    LODWORD(a3) = *(_DWORD*)(a1 + 132);
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 132)));
     *(_DWORD*)(v16 + 100) = LODWORD(a3);
     v17 = *(_QWORD*)(v16 + 8);
     if ((*(_BYTE*)(v17 + 848) & 1) == 0) {

@@ -46,10 +46,10 @@ __int64 ObeliskCausationMenuItem_ACall(__int64 a1);
 __int64 ObeliskCausationMenuItem_IsActive(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 game_9dc300(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_21f84b8;
 __int64 ObeliskCausationMenuItem_PlayChangeSe(__int64 a1);
 __int64 game_facility_anonymous_ObeliskCausationMenuItem_ACall_closure_Invoke(

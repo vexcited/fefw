@@ -1308,7 +1308,8 @@ __int64 GameHr_5f60c0(__int64 result, unsigned int* a2, float a3)
     v3 = result;
     *(_DWORD*)(result + 12) &= ~4u;
     (*(void (**)(unsigned int*))(*(_QWORD*)a2 + 24LL))(a2);
-    *(float*)&v6 = a3;
+    v6 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a3)));
     return (
         *((__int64 (**)(__int64, unsigned int*, long double))GameData_21365f0 +
           12 * (*(_QWORD*)(v3 + 24) != 0) +
@@ -3451,13 +3452,15 @@ __int64 GameHr_5fdb80(__int64 a1, __int64 a2, unsigned int a3, int a4, float a5)
                                              v7);
   if (a4 == 3) {
     v12 = *(_QWORD*)(a1 + 208);
-    *(float*)&v11 = a5;
+    v11 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
     v13 = 1;
     goto LABEL_7;
   }
   if (a4 == 2) {
     v12 = *(_QWORD*)(a1 + 208);
-    *(float*)&v11 = a5;
+    v11 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
     v13 = 0;
   LABEL_7:
     v16 = (__int64 (*)(__int64, __int64, __int64, __int64,
@@ -3470,7 +3473,8 @@ __int64 GameHr_5fdb80(__int64 a1, __int64 a2, unsigned int a3, int a4, float a5)
     nn_detail_UnexpectedDefaultImpl();
   }
   v12 = *(_QWORD*)(a1 + 208);
-  *(float*)&v11 = a5;
+  v11 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
   v13 = 1;
   v14 = a3;
   v15 = 0;

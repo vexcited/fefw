@@ -161,9 +161,12 @@ __int64 CombatSequenceImpl_10d4560(__int64 result, int* a2, float a3,
     }
     else {
       v8 = result;
-      *(float*)&a4 = (float)a2[3LL * a2[3] + 26] / (float)a2[3LL * a2[3] + 24];
+      a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)((float)a2[3LL * a2[3] + 26] / (float)a2[3LL * a2[3] + 24])));
       if ((v4 & 0x44) != 0) {
-        *(float*)&a4 = *(float*)&a4 + 0x1.3333340000000p-2f;
+        a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(*(float*)&a4 + 0x1.3333340000000p-2f)));
       }
       v9 = GameHr_10a00a0(*(float*)(GameData_21d8778 + 72), a4,
                           *(float*)(GameData_21d8778 + 76));
@@ -894,8 +897,9 @@ void CombatSequenceImpl_10d5ea0(__int64 a1)
               }
               if (v24 != 0 && (v7 & 1) != 0 &&
                   CharacterAnimator_107aaa0(v20[46], v24)) {
-                LODWORD(v25) =
-                    COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+                v25 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                        (float)(-0x1.0000000000000p+0f))));
                 CharacterAnimator_1079580(v20[46], v24, v25,
                                           -0x1.0000000000000p+0f,
                                           0x1.0000000000000p+0f);

@@ -10,7 +10,7 @@ extern __int64 ui_LayoutAccessor_empty_;
 __int64 EquipMenuItem_SkillPool_Unknown55(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameHr_15deb50(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 SkillChangeMenu_15b8900(_QWORD);
@@ -19,7 +19,7 @@ __int64 Unit_6cc9e0(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitSkillList_GetMaxValue(_QWORD, _QWORD);
 __int64 game_Unit_Unknown6c4610(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 EquipMenuItem_SkillPool_ACall(__int64 a1);
 
 __int64 EquipMenuItem_SkillPool_ACall(__int64 a1)

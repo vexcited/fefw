@@ -22,7 +22,7 @@ __int64 snd_data_getMuseumData(_QWORD);
 __int64 snd_data_getMuseumDataCount(void);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64 snd_fnd_calcCrc32(_QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_212c638;
 extern __int64 game_sound_g_game_sound;
 extern int GameData_21759f0;
@@ -33,8 +33,7 @@ __int64 GameManager_a360a0_alt1(__int64 result,
                                 __int64) __asm__("GameManager_a360a0");
 __int64 snd_BGM_isStoppingNow_alt1(__int64) __asm__("snd_BGM_isStoppingNow");
 __int64 snd_BGM_start_alt1(__int64 result, __int64, __int64, __int64,
-                           unsigned int, long double,
-                           long double) __asm__("snd_BGM_start");
+                           unsigned int, float, float) __asm__("snd_BGM_start");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __int64
 snd_data_getMuseumDataCount_alt1() __asm__("snd_data_getMuseumDataCount");
@@ -127,7 +126,7 @@ __int64 CustomBGM_update(__int64 a1)
       if ((*(float (**)(__int64))(*(_QWORD*)(v3 - 5552) + 104LL))(v3 - 5552) ==
           0.0) {
         LODWORD(v5) = 1140457472;
-        snd_Fade_Fade_10c830(v40, v5);
+        snd_Fade_Fade_10c830(v40, COERCE_AS(float, v5));
         (*(void (**)(__int64, _QWORD*, float))(*(_QWORD*)(v4 - 5552) + 112LL))(
             v4 - 5552, v40, 1.0);
         snd_Fade_Destroy_Fade(v40);
@@ -361,12 +360,15 @@ __int64 CustomBGM_requestPlay(__int64 a1, __int64 a2, __int64 a3,
 
   result = snd_BGM_isStoppingNow_alt1(a1);
   if ((result & 1) == 0) {
-    *(float*)&v13 = a5;
-    *(float*)&v14 = a6;
+    v13 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
+    v14 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a6)));
     memset(&v15_.v15[1], 0, 48);
     v15_.v15[0] = a2;
     v15_.v16 = 1;
-    snd_BGM_start_alt1(a1, (__int64)v15_.v15, a3, a4, 0xFFFFFFFF, v13, v14);
+    snd_BGM_start_alt1(a1, (__int64)v15_.v15, a3, a4, 0xFFFFFFFF,
+                       COERCE_AS(float, v13), COERCE_AS(float, v14));
     return GameManager_a360a0_alt1(*game_sound_g_game_sound_ptr[0], a2);
   }
   return result;

@@ -80,7 +80,7 @@ __int64 PropActor_Unknown9(__int64 result, __int64 a2);
 __attribute__((swiftcall)) void wld_map_c24a80(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD);
 __int64 game_cutscene_AnimPlayer_PlayMaterialAnim(__int64 result, __int64,
-                                                  _QWORD*, long double);
+                                                  _QWORD*, float);
 double cos(double);
 double sin(double);
 extern _UNKNOWN GameData_1a0d058;
@@ -124,7 +124,7 @@ void __attribute__((noreturn)) String_60a230_alt1() __asm__("String_60a230");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_cutscene_AnimPlayer_PlayMaterialAnim_alt1(
     __int64*, __int64, _QWORD*,
-    long double) __asm__("game_cutscene_AnimPlayer_PlayMaterialAnim");
+    float) __asm__("game_cutscene_AnimPlayer_PlayMaterialAnim");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 PropActor_1807b60(__int64 a1, __int64* a2);
@@ -1414,13 +1414,14 @@ void PropActor_Unknown4(__int64 a1, long double a2, float a3)
     }
     v18 = *(_QWORD*)(a1 + 144);
     if (v18 != 0) {
-      *(float*)&a2 = a3 - v16;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(a3 - v16)));
       game_cutscene_AnimPlayer_PlayMaterialAnim_alt1(
           (__int64*)(a1 + 152), v18,
           (_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 24) + 24LL * *(int*)(a1 + 176) +
                                16) +
                     8LL),
-          a2);
+          COERCE_AS(float, a2));
     }
   }
   v19 = *(_QWORD*)(a1 + 96);

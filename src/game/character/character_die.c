@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterDie_Unknown5(__int64 a1);
-__int64 GameHr_10fec60(_QWORD, long double);
+__int64 GameHr_10fec60(_QWORD, float);
 __int64 ProcManager_10ff3b0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -145,8 +145,8 @@ __int64 game_character_CharacterDie_CharacterDie_lambda0_Invoke(__int64 a1,
     }
     v6 = 0;
   LABEL_20:
-    *(_QWORD*)&a2 = 0;
-    return GameHr_10fec60(v6, a2);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
+    return GameHr_10fec60(v6, COERCE_AS(float, a2));
   }
   if ((v8 & 0x20) != 0) {
     goto LABEL_20;
@@ -168,8 +168,8 @@ __int64 game_character_CharacterDie_CharacterDie_lambda0_Invoke(__int64 a1,
           (GameData_21ec7b0 == 0 ||
            (v14 = *(_QWORD*)(GameData_21ec7b0 + 8)) == 0 || (v9 & 1) != 0 ||
            (*(_DWORD*)(v14 + 112) & 0x10000000) == 0)) {
-        LODWORD(a2) = 1055846127;
-        return GameHr_10fec60(v6, a2);
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1055846127));
+        return GameHr_10fec60(v6, COERCE_AS(float, a2));
       }
     }
   }

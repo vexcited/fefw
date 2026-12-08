@@ -22,7 +22,7 @@ __int64 GameHr_5fd940(__int64, __int64, __int64, float, float, float, float);
 __int64 GameHr_5fdcb0(__int64 result, int);
 __int64 GameHr_5fdce0(__int64 result, unsigned int);
 __int64 nn_ui2d_detail_5a86e0(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4);
-float nn_ui2d_5a3700_alt1(unsigned __int16*, long double);
+float nn_ui2d_5a3700_alt1(unsigned __int16*, float);
 __int64 nn_ui2d_detail_5a7540(__int64 result, __int64 a2, float32x4_t* a3,
                               float32x4_t* a4, float a5);
 float32x4_t nn_ui2d_detail_5a8380(long double a1, __int64 a2, float32x4_t* a3,
@@ -382,11 +382,13 @@ float32x4_t nn_ui2d_detail_5a8380(long double a1, __int64 a2, float32x4_t* a3,
   }
 LABEL_17:
   *(float*)&a1 = v5;
-  v20 = nn_ui2d_5a3700_alt1(a4 + 16, a1);
-  *(float*)&v21 = v5;
-  v22 = nn_ui2d_5a3700_alt1(a4 + 24, v21);
-  *(float*)&v23 = v5;
-  v24 = nn_ui2d_5a3700_alt1(a4 + 40, v23);
+  v20 = nn_ui2d_5a3700_alt1(a4 + 16, COERCE_AS(float, a1));
+  v21 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v5)));
+  v22 = nn_ui2d_5a3700_alt1(a4 + 24, COERCE_AS(float, v21));
+  v23 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v5)));
+  v24 = nn_ui2d_5a3700_alt1(a4 + 40, COERCE_AS(float, v23));
   v25 = *a4;
   v26 = v25 - 2;
   if (v25 >= 2) {

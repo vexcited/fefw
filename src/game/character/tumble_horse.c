@@ -17,10 +17,10 @@ void* game_1070860(__int64, int);
 _BYTE* TumbleHorse_10bc820(__int64 a1, unsigned int a2);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, double);
+__int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, float);
 __int64 CharacterAnimator_1079e10(__int64);
 __int64 GameHr_2b0(__int64, __int64, __int64);
-__int64 WallCollisionModule_1106720(float*, float*, float*, double, double,
+__int64 WallCollisionModule_1106720(float*, float*, float*, float, float,
                                     float);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -229,7 +229,9 @@ LABEL_10:
         }
         goto LABEL_27;
       }
-      LODWORD(v27) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      v27 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       CharacterAnimator_1079580(v20, 0, v27, -0x1.0000000000000p+0f,
                                 0x1.0000000000000p+0f);
     }
@@ -338,8 +340,8 @@ LABEL_48:
                     COERCE_AS(int32x2_t,
                               LANES128_OF(vextq_s8(v42, v42, 8u)).n128_u64[0])))
           .n64_u64[0];
-  WallCollisionModule_1106720(v51, (float*)&v52, nullptr, *(double*)&v41, v14,
-                              *(float*)(a1 + 96));
+  WallCollisionModule_1106720(v51, (float*)&v52, nullptr, *(float*)&v41,
+                              COERCE_AS(float, v14), *(float*)(a1 + 96));
   LANES128(v43).n128_u64[0] = LODWORD(v51[0]) | 0xC2C8000000000000LL;
   v44 = *(float32x4_t**)(a1 + 8);
   LANES128(v45).n128_u64[0] = LODWORD(v51[0]) | 0x4348000000000000LL;

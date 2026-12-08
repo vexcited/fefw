@@ -10034,7 +10034,8 @@ LABEL_45:
       v39 = (_QWORD*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager,
                                                     32, 16, 0);
       v40 = v85_.v88;
-      *(float*)&v31 = v85_.v89;
+      v31 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v85_.v89)));
       v36 = v39;
       *v39 = 0;
       v39[1] = v33;
@@ -10065,7 +10066,8 @@ LABEL_45:
           goto LABEL_93;
         }
         if (v44 < v32) {
-          *(float*)&v31 = v85_.v89;
+          v31 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(v85_.v89)));
           LANES128(v30).n128_f32[0] = (float)v85_.v88 / v85_.v89;
           v46 = vcvtps_u64_f32(LANES128(v30).n128_f32[0]);
           if (v32 < 3 || (v32 & (v32 - 1)) != 0) {

@@ -60,7 +60,7 @@ __int64 Impl_1328460(_QWORD);
 __int64 Impl_13287c0(_QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Material_576fc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                        double);
+                        float);
 __attribute__((swiftcall)) void Pane_58dfa0(PSEUDO_X8, __int64);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 Registration_6492e0(__int64, __int64, _QWORD*, __int64, int);

@@ -2982,7 +2982,8 @@ __int64 Model_a64140(__int64 result, long double a2)
           v134 = 0;
           v135 = 0;
           v136 = 112 * v133;
-          *(_QWORD*)&a2 = 0xB0A090807060504LL;
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned long long)(0xB0A090807060504LL));
           v137 = *(_QWORD*)(*(_QWORD*)(result + 280) + 32LL);
           do {
             v147 = *(_QWORD*)(result + 176);
@@ -3419,7 +3420,8 @@ LABEL_48:
         v223 = 0;
         v224 = 0;
         v225 = 112 * v222;
-        *(_QWORD*)&a2 = 0xB0A090807060504LL;
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned long long)(0xB0A090807060504LL));
         v226 = *(_QWORD*)(*(_QWORD*)(v4 + 280) + 32LL);
         do {
           v236 = *(_QWORD*)(v4 + 176);

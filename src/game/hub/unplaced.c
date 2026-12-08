@@ -68,7 +68,7 @@ __attribute__((swiftcall)) void math_Mtx43_MakeRotation(PSEUDO_X8, _QWORD);
 
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 
 __int64** game_8aef60(__int64**, unsigned __int16*, __n128);
 
@@ -352,7 +352,7 @@ __n128 nn_os_LockMutex(_QWORD);
 
 __n128 nn_os_UnlockMutex(_QWORD);
 
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");

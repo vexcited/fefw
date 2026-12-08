@@ -112,12 +112,14 @@ void game_combat_1065370(int** a1, double a2, long double a3)
           v39 = (float)*(int*)(GameData_21d8778 + 88) * 0x1.1111120000000p-6f;
         }
         else {
-          *(float*)&a3 =
-              (float)((float)v4[3 * v4[3] + 26] / (float)v4[3 * v4[3] + 24]) +
-              0x1.3333340000000p-2f;
+          a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)((float)((float)v4[3 * v4[3] + 26] /
+                                            (float)v4[3 * v4[3] + 24]) +
+                                    0x1.3333340000000p-2f)));
           if ((v37 & 0x44) == 0) {
-            *(float*)&a3 =
-                (float)v4[3 * v4[3] + 26] / (float)v4[3 * v4[3] + 24];
+            a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int, (float)((float)v4[3 * v4[3] + 26] /
+                                      (float)v4[3 * v4[3] + 24])));
           }
           v39 =
               (float)(PSEUDO_UNFUSED((float)*(int*)(v38 + 80) *

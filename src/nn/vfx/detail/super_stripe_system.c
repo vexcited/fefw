@@ -25,7 +25,7 @@ float game_5c0500(float32x4_t*, float32x2_t*, float32x2_t*, float32x2_t*,
                   float32x2_t*, float);
 long double
 SuperStripeSystem_5cfd20_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                              double) __asm__("SuperStripeSystem_5cfd20");
+                              float) __asm__("SuperStripeSystem_5cfd20");
 void game_5c2d00(long double, long double, __int64, int8x16_t*, __int64,
                  float*);
 void game_5c38e0(long double, long double, __int64, int8x16_t*, __int64,
@@ -76,11 +76,15 @@ __int64 SuperStripeSystem_5cd920(__int64 a1, double a2, long double a3)
   v10 = v7[19];
   v23 = *(long double*)(v7[62] + 16LL * *(int*)(a1 + 32));
   v9 = v23;
-  LODWORD(a3) = *(_DWORD*)(a1 + 24);
-  LODWORD(v9) = *(_DWORD*)(a1 + 28);
+  a3 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 24)));
+  v9 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 28)));
   game_5c2d00(v9, a3, v10, v6, v8, (float*)&v23);
-  LODWORD(v12) = *(_DWORD*)(a1 + 24);
-  LODWORD(v11) = *(_DWORD*)(a1 + 28);
+  v12 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 24)));
+  v11 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 28)));
   game_5c38e0(v11, v12, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 152LL), v4 + 1,
               *(_QWORD*)(*(_QWORD*)(a1 + 16) + 568LL), (float*)&v23);
   v13 = *v4;
@@ -175,12 +179,16 @@ __int64 SuperStripeSystem_5ce190(__int64 a1, __int64 a2, float32x4_t* a3)
   v12 = v10[71];
   v29 = *(long double*)(v10[62] + 16LL * *(int*)(a2 + 32));
   v13 = v29;
-  LODWORD(v14) = *(_DWORD*)(a2 + 24);
-  LODWORD(v13) = *(_DWORD*)(a2 + 28);
+  v14 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
+  v13 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 28)));
   game_5c2d00(v13, v14, v11, a3, v12, (float*)&v29),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  LODWORD(v16) = *(_DWORD*)(a2 + 24);
-  LODWORD(v15) = *(_DWORD*)(a2 + 28);
+  v16 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
+  v15 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 28)));
   game_5c38e0(v15, v16, *(_QWORD*)(*(_QWORD*)(a2 + 16) + 152LL), a3 + 1,
               *(_QWORD*)(*(_QWORD*)(a2 + 16) + 568LL), (float*)&v29),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -821,7 +829,8 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
           *(_DWORD*)(v15 + 112) = --v18;
         }
         v12 = v9 + 80LL * (int)((unsigned int)v17 * (unsigned int)v16);
-        *(float*)&v7 = (float)(*(_DWORD*)(v15 + 116) - v18);
+        v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)((float)(*(_DWORD*)(v15 + 116) - v18))));
         v13 = *(_DWORD*)(v5 + 40);
         if (v13 != 0) {
           SuperStripeSystem_5d0320(*(float*)&v7 * (float)(v13 + 1), v6, v12,

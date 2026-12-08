@@ -19,7 +19,7 @@ __int64 BgmEncountMenuItem_OnSelect(__int64 a1);
 __int64 BgmEncountMenuItem_IsActive(__int64 a1);
 __int64 BgmEncountMenuItem_1675e00_alt1(_QWORD) __asm__(
     "BgmEncountMenuItem_1675e00");
-__int64 GameManager_a2f940(_QWORD, _QWORD, _QWORD, _QWORD, double);
+__int64 GameManager_a2f940(_QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 GameManager_a31720(_QWORD, _QWORD);
 __int64 GameManager_a31a20(_QWORD);
 __int64 ui_1572370(_QWORD, _QWORD);
@@ -33,7 +33,7 @@ __int64 snd_data_getMuseumData(_QWORD);
 __int64 snd_data_getMuseumDataCount(long double);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneTranslate(_QWORD, _QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 snd_fnd_calcCrc32(_QWORD, _QWORD);
 __n128 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN GameData_1aa49c1;

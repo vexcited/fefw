@@ -79,7 +79,7 @@ void ActionRazeBlaze_Unknown5(__int64 a1, __n128 a2)
         v12 = *(_QWORD*)(v10 + 11608);
       }
       v15 = CharacterModel_1071880(v12, v7, *(long double*)&a2);
-      *(_QWORD*)&v16 = 0;
+      v16 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       CharacterAnimator_1079580(v8, v15, v16, -0x1.0000000000000p+0f,
                                 0x1.0000000000000p+0f);
       (void)*(volatile __int64*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) +

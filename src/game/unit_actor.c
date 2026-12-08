@@ -321,9 +321,9 @@ __int64 UnitActor_819160(__int64 a1)
   if (v4 == 1) {
     v5 = *(_QWORD*)(a1 + 112);
     v6 = a1 + 112;
-    *(_QWORD*)&v2 = 0;
+    v2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_6:
-    *(_QWORD*)&v3 = 0;
+    v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_7:
     (*(void (**)(__int64, long double, long double))(v5 + 24))(v6, v2, v3);
     *(_QWORD*)(a1 + 120) = 0;
@@ -331,8 +331,9 @@ __int64 UnitActor_819160(__int64 a1)
     goto LABEL_8;
   }
   if (*(float*)(a1 + 120) > 0.0) {
-    LODWORD(v2) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112));
+    v2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112))));
     v5 = *(_QWORD*)(a1 + 112);
     v6 = a1 + 112;
     goto LABEL_6;
@@ -340,10 +341,11 @@ __int64 UnitActor_819160(__int64 a1)
   if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(a1 + 112) + 8LL))(
            a1 + 112, &v18, a1 + 144) &
        1) != 0) {
-    LODWORD(v2) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112));
+    v2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 112) + 16LL))(a1 + 112))));
     v5 = *(_QWORD*)(a1 + 112);
-    LODWORD(v3) = v18;
+    v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v18));
     v6 = a1 + 112;
     goto LABEL_7;
   }
@@ -352,9 +354,11 @@ LABEL_8:
   if (*(_BYTE*)(a1 + 176) == 1) {
     v9 = *(_QWORD*)(a1 + 152);
     v10 = a1 + 152;
-    LODWORD(v7) = COERCE_UNSIGNED_INT((float)(1.0));
+    v7 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   LABEL_12:
-    LODWORD(v8) = COERCE_UNSIGNED_INT((float)(1.0));
+    v8 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   LABEL_13:
     (*(void (**)(__int64, long double, long double))(v9 + 24))(v10, v7, v8);
     *(_QWORD*)(a1 + 160) = 0;
@@ -362,8 +366,9 @@ LABEL_8:
     goto LABEL_14;
   }
   if (*(float*)(a1 + 160) > 0.0) {
-    LODWORD(v7) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152));
+    v7 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152))));
     v9 = *(_QWORD*)(a1 + 152);
     v10 = a1 + 152;
     goto LABEL_12;
@@ -371,10 +376,11 @@ LABEL_8:
   if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(a1 + 152) + 8LL))(
            a1 + 152, &v18, a1 + 184) &
        1) != 0) {
-    LODWORD(v7) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152));
+    v7 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152))));
     v9 = *(_QWORD*)(a1 + 152);
-    LODWORD(v8) = v18;
+    v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v18));
     v10 = a1 + 152;
     goto LABEL_13;
   }
@@ -383,14 +389,17 @@ LABEL_14:
   if (*(_BYTE*)(a1 + 216) == 1) {
     v13 = *(_QWORD*)(a1 + 192);
     v14 = a1 + 192;
-    LODWORD(v11) = COERCE_UNSIGNED_INT((float)(1.0));
+    v11 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   LABEL_18:
-    LODWORD(v12) = COERCE_UNSIGNED_INT((float)(1.0));
+    v12 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
     goto LABEL_19;
   }
   if (*(float*)(a1 + 200) > 0.0) {
-    LODWORD(v11) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
+    v11 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192))));
     v13 = *(_QWORD*)(a1 + 192);
     v14 = a1 + 192;
     goto LABEL_18;
@@ -398,10 +407,11 @@ LABEL_14:
   result = (*(__int64 (**)(__int64, int*, __int64))(
       *(_QWORD*)(a1 + 192) + 8LL))(a1 + 192, &v18, a1 + 224);
   if ((result & 1) != 0) {
-    LODWORD(v11) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
+    v11 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192))));
     v13 = *(_QWORD*)(a1 + 192);
-    LODWORD(v12) = v18;
+    v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v18));
     v14 = a1 + 192;
   LABEL_19:
     result = (*(__int64 (**)(__int64, long double, long double))(v13 + 24))(
@@ -4056,9 +4066,12 @@ void UnitActor_81d540(__int64 a1, long double a2)
       *(_BYTE*)(a1 + 73) = 0;
       if (v5 < v4) {
         v6 = a1 + 48;
-        *(float*)&a2 = v5 + (**(float (***)(__int64))(a1 + 48))(a1 + 48);
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(v5 + (**(float (***)(__int64))(a1 + 48))(a1 + 48))));
         if (*(float*)(a1 + 56) < *(float*)&a2) {
-          LODWORD(a2) = *(_DWORD*)(v6 + 8);
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(*(_DWORD*)(v6 + 8)));
         }
         *(_DWORD*)(a1 + 60) = LODWORD(a2);
       }
@@ -4066,9 +4079,12 @@ void UnitActor_81d540(__int64 a1, long double a2)
       v8 = *(float*)(a1 + 124);
       *(_BYTE*)(a1 + 137) = 0;
       if (v8 < v7) {
-        *(float*)&a2 = v8 + (**(float (***)(__int64))(a1 + 112))(a1 + 112);
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(v8 + (**(float (***)(__int64))(a1 + 112))(a1 + 112))));
         if (*(float*)(a1 + 120) < *(float*)&a2) {
-          LODWORD(a2) = *(_DWORD*)(a1 + 120);
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 120)));
         }
         *(_DWORD*)(a1 + 124) = LODWORD(a2);
       }
@@ -4076,19 +4092,26 @@ void UnitActor_81d540(__int64 a1, long double a2)
       v10 = *(float*)(a1 + 164);
       *(_BYTE*)(a1 + 177) = 0;
       if (v10 < v9) {
-        *(float*)&a2 = v10 + (**(float (***)(__int64))(a1 + 152))(a1 + 152);
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(v10 + (**(float (***)(__int64))(a1 + 152))(a1 + 152))));
         if (*(float*)(a1 + 160) < *(float*)&a2) {
-          LODWORD(a2) = *(_DWORD*)(a1 + 160);
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 160)));
         }
         *(_DWORD*)(a1 + 164) = LODWORD(a2);
       }
-      LODWORD(a2) = *(_DWORD*)(a1 + 200);
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 200)));
       v11 = *(float*)(a1 + 204);
       *(_BYTE*)(a1 + 217) = 0;
       if (v11 < *(float*)&a2) {
-        *(float*)&a2 = v11 + (**(float (***)(__int64))(a1 + 192))(a1 + 192);
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(v11 + (**(float (***)(__int64))(a1 + 192))(a1 + 192))));
         if (*(float*)(a1 + 200) < *(float*)&a2) {
-          LODWORD(a2) = *(_DWORD*)(a1 + 200);
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 200)));
         }
         *(_DWORD*)(a1 + 204) = LODWORD(a2);
       }
@@ -4225,16 +4248,19 @@ __int64 UnitActor_81d880(__int64 a1, long double a2, long double a3)
   LODWORD(v37_.v37[0]) = 1065353216;
   if (*(_BYTE*)(a1 + 216) == 1) {
     v21 = *(_QWORD*)(a1 + 192);
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   LABEL_25:
-    LODWORD(a3) = COERCE_UNSIGNED_INT((float)(1.0));
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
     (*(void (**)(__int64, long double, long double))(v21 + 24))(a1 + 192, a2,
                                                                 a3);
     goto LABEL_26;
   }
   if (*(float*)(a1 + 200) > 0.0) {
-    LODWORD(a2) = COERCE_UNSIGNED_INT(
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192))));
     v21 = *(_QWORD*)(a1 + 192);
     goto LABEL_25;
   }
@@ -4243,9 +4269,10 @@ __int64 UnitActor_81d880(__int64 a1, long double a2, long double a3)
   if ((result & 1) == 0) {
     return result;
   }
-  LODWORD(v28) = COERCE_UNSIGNED_INT(
-      (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192));
-  LODWORD(v27) = v37_.v37[0];
+  v28 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+          (*(float (**)(__int64))(*(_QWORD*)(a1 + 192) + 16LL))(a1 + 192))));
+  v27 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v37_.v37[0]));
   (*(void (**)(__int64, long double, long double))(*(_QWORD*)(a1 + 192) +
                                                    24LL))(a1 + 192, v28, v27);
 LABEL_26:
@@ -5075,7 +5102,8 @@ __int64 game_UnitActor_CreateLegionCharacter_lambda0_Invoke(__int64 a1,
   if (*(_BYTE*)(v20 + 288) != 0) {
     *(_BYTE*)(v20 + 288) = 0;
   }
-  LODWORD(a3) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+  a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+      (float)(-0x1.0000000000000p+0f))));
   CharacterAnimator_1079580_alt1(*(_QWORD*)(v4 + 72), 119788728, a3,
                                  -0x1.0000000000000p+0f, 0x1.0000000000000p+0f);
   v22 = *(float*)(v3 + 24);

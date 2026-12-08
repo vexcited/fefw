@@ -2412,20 +2412,24 @@ __int64 GameHr_13176d0(__int64 a1, long double a2, double a3, long double a4)
     (*(void (**)(__int64))(*v4 + 16))(a1 + 656);
   }
   else {
-    LODWORD(a2) = *(_DWORD*)(a1 + 688);
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 688)));
   }
   v6 = 1.0;
   v7 = 0.0;
   v8 = *(_DWORD*)(a1 + 960);
-  LODWORD(a4) = COERCE_UNSIGNED_INT((float)(0.75));
+  a4 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.75))));
   if (*(float*)&a2 <= 1.0) {
     v6 = *(float*)&a2;
   }
   if (*(float*)&a2 >= 0.0) {
-    *(float*)&a2 = v6;
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v6)));
   }
   else {
-    *(float*)&a2 = 0.0;
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(0.0)));
   }
   v9 = 0.15f;
   v14 = LODWORD(a2);

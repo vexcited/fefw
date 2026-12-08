@@ -125,7 +125,7 @@ extern char* SdkData_e72bf0;
 extern char* SdkData_e72c00;
 extern int SdkData_c75b38[];
 float exp2f_plt(float);
-float log10f_plt(long double);
+float log10f_plt(float);
 float nvidia_621720_alt1(float) __asm__("nvidia_621720");
 float powf_plt_alt1(float, float) __asm__("powf_plt");
 long double powf_plt(float, float);
@@ -8771,26 +8771,33 @@ long double nvidia_621720(float a1)
   v31[2] = 0x4080000040800000LL;
   v2 = exp2f_plt(-0x1.e000000000000p+3f) * 0x1.70a3d80000000p-3f;
   v3 = exp2f_plt(0x1.2000000000000p+4f);
-  *(float*)&v4 = a1;
+  v4 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a1)));
   if (a1 <= 0x0.0p+0f) {
-    *(float*)&v4 = exp2f_plt(-0x1.c000000000000p+3f);
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(exp2f_plt(-0x1.c000000000000p+3f))));
   }
-  v5 = log10f_plt(v4);
-  *(float*)&v6 = v2;
-  if (v5 <= log10f_plt(v6)) {
+  v5 = log10f_plt(COERCE_AS(float, v4));
+  v6 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v2)));
+  if (v5 <= log10f_plt(COERCE_AS(float, v6))) {
     v16 = 953267991;
   }
   else {
-    *(float*)&v7 = v2;
-    if (v5 > log10f_plt(v7)) {
-      LODWORD(v8) = 1043878380;
-      if (v5 < log10f_plt(v8)) {
-        *(float*)&v8 = v2;
-        v9 = (float)(v5 - log10f_plt(v8)) * 0x1.8000000000000p+1f;
-        LODWORD(v10) = 1043878380;
-        v11 = log10f_plt(v10);
-        *(float*)&v12 = v2;
-        v13 = v9 / (float)(v11 - log10f_plt(v12));
+    v7 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v2)));
+    if (v5 > log10f_plt(COERCE_AS(float, v7))) {
+      v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1043878380));
+      if (v5 < log10f_plt(COERCE_AS(float, v8))) {
+        v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v2)));
+        v9 = (float)(v5 - log10f_plt(COERCE_AS(float, v8))) *
+             0x1.8000000000000p+1f;
+        v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1043878380));
+        v11 = log10f_plt(COERCE_AS(float, v10));
+        v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v2)));
+        v13 = v9 / (float)(v11 - log10f_plt(COERCE_AS(float, v12)));
         if (v13 >= -0x1.0000000000000p+31f) {
           if (v13 <= 0x1.fffffffc00000p+30) {
             v14 = (int)v13 & ~((int)v13 >> 31);
@@ -8832,16 +8839,19 @@ long double nvidia_621720(float a1)
       }
     }
     v2 = v3 * 0x1.70a3d80000000p-3f;
-    LODWORD(v8) = 1043878380;
-    if (v5 >= log10f_plt(v8)) {
-      *(float*)&v7 = v3 * 0x1.70a3d80000000p-3f;
-      if (v5 < log10f_plt(v7)) {
-        LODWORD(v7) = 1043878380;
-        v17 = (float)(v5 - log10f_plt(v7)) * 0x1.8000000000000p+1f;
-        *(float*)&v18 = v3 * 0x1.70a3d80000000p-3f;
-        v19 = log10f_plt(v18);
-        LODWORD(v20) = 1043878380;
-        v21 = v17 / (float)(v19 - log10f_plt(v20));
+    v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1043878380));
+    if (v5 >= log10f_plt(COERCE_AS(float, v8))) {
+      v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v3 * 0x1.70a3d80000000p-3f)));
+      if (v5 < log10f_plt(COERCE_AS(float, v7))) {
+        v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1043878380));
+        v17 = (float)(v5 - log10f_plt(COERCE_AS(float, v7))) *
+              0x1.8000000000000p+1f;
+        v18 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v3 * 0x1.70a3d80000000p-3f)));
+        v19 = log10f_plt(COERCE_AS(float, v18));
+        v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1043878380));
+        v21 = v17 / (float)(v19 - log10f_plt(COERCE_AS(float, v20)));
         if (v21 >= -0x1.0000000000000p+31f) {
           if (v21 <= 0x1.fffffffc00000p+30) {
             v22 = (int)v21 & ~((int)v21 >> 31);
@@ -8867,10 +8877,11 @@ long double nvidia_621720(float a1)
     }
     v16 = 1176256512;
   }
-  LODWORD(v7) = v16;
-  v23 = log10f_plt(v7);
-  *(float*)&v24 = v2;
-  v25 = (float)(v23 + (float)(log10f_plt(v24) * -0x0.0p+0f)) +
+  v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v16));
+  v23 = log10f_plt(COERCE_AS(float, v7));
+  v24 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v2)));
+  v25 = (float)(v23 + (float)(log10f_plt(COERCE_AS(float, v24)) * -0x0.0p+0f)) +
         (float)(v5 * 0x0.0p+0f);
   return powf_plt(0x1.4000000000000p+3f, v25);
 }
@@ -9169,153 +9180,157 @@ float nvidia_621a20(__int64 a1, __int64 a2, float a3, float a4, float a5,
   v22 = a6 * v21;
   v23 = *(_DWORD*)(a2 + 92);
   *(float*)(a1 + 92) = v22;
-  LODWORD(v24) = v23;
-  v25 = log10f_plt(v24);
-  LODWORD(v26) = *(_DWORD*)(a2 + 84);
-  v27 = v25 - log10f_plt(v26);
-  *(float*)&v28 = v22;
-  v29 = log10f_plt(v28);
+  v24 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v25 = log10f_plt(COERCE_AS(float, v24));
+  v26 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 84)));
+  v27 = v25 - log10f_plt(COERCE_AS(float, v26));
+  v28 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v22)));
+  v29 = log10f_plt(COERCE_AS(float, v28));
   v30 = *(_DWORD*)(a1 + 84);
   v31 = v29;
-  LODWORD(v32) = v30;
-  v33 = v27 / (float)(v31 - log10f_plt(v32));
+  v32 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v33 = v27 / (float)(v31 - log10f_plt(COERCE_AS(float, v32)));
   v34 = *(float*)a1;
-  LODWORD(v35) = v30;
-  v36 = (float)(v34 - log10f_plt(v35)) / v33;
-  LODWORD(v37) = v30;
-  v38 = log10f_plt(v37) + v36;
+  v35 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v36 = (float)(v34 - log10f_plt(COERCE_AS(float, v35))) / v33;
+  v37 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v38 = log10f_plt(COERCE_AS(float, v37)) + v36;
   v39 = *(float*)(a1 + 4);
   *(float*)a1 = v38;
-  LODWORD(v40) = v30;
-  v41 = (float)(v39 - log10f_plt(v40)) / v33;
-  LODWORD(v42) = v30;
-  v43 = log10f_plt(v42) + v41;
+  v40 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v41 = (float)(v39 - log10f_plt(COERCE_AS(float, v40))) / v33;
+  v42 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v43 = log10f_plt(COERCE_AS(float, v42)) + v41;
   v44 = *(float*)(a1 + 8);
   *(float*)(a1 + 4) = v43;
-  LODWORD(v45) = v30;
-  v46 = (float)(v44 - log10f_plt(v45)) / v33;
-  LODWORD(v47) = v30;
-  v48 = log10f_plt(v47) + v46;
+  v45 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v46 = (float)(v44 - log10f_plt(COERCE_AS(float, v45))) / v33;
+  v47 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v48 = log10f_plt(COERCE_AS(float, v47)) + v46;
   v49 = *(float*)(a1 + 12);
   *(float*)(a1 + 8) = v48;
-  LODWORD(v50) = v30;
-  v51 = (float)(v49 - log10f_plt(v50)) / v33;
-  LODWORD(v52) = v30;
-  v53 = log10f_plt(v52) + v51;
+  v50 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v51 = (float)(v49 - log10f_plt(COERCE_AS(float, v50))) / v33;
+  v52 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v53 = log10f_plt(COERCE_AS(float, v52)) + v51;
   v54 = *(float*)(a1 + 16);
   *(float*)(a1 + 12) = v53;
-  LODWORD(v55) = v30;
-  v56 = (float)(v54 - log10f_plt(v55)) / v33;
-  LODWORD(v57) = v30;
-  v58 = log10f_plt(v57) + v56;
+  v55 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v56 = (float)(v54 - log10f_plt(COERCE_AS(float, v55))) / v33;
+  v57 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v58 = log10f_plt(COERCE_AS(float, v57)) + v56;
   v59 = *(float*)(a1 + 20);
   *(float*)(a1 + 16) = v58;
-  LODWORD(v60) = v30;
-  v61 = (float)(v59 - log10f_plt(v60)) / v33;
-  LODWORD(v62) = v30;
-  v63 = log10f_plt(v62) + v61;
+  v60 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v61 = (float)(v59 - log10f_plt(COERCE_AS(float, v60))) / v33;
+  v62 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v63 = log10f_plt(COERCE_AS(float, v62)) + v61;
   v64 = *(float*)(a1 + 24);
   *(float*)(a1 + 20) = v63;
-  LODWORD(v65) = v30;
-  v66 = (float)(v64 - log10f_plt(v65)) / v33;
-  LODWORD(v67) = v30;
-  v68 = log10f_plt(v67) + v66;
+  v65 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v66 = (float)(v64 - log10f_plt(COERCE_AS(float, v65))) / v33;
+  v67 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v68 = log10f_plt(COERCE_AS(float, v67)) + v66;
   v69 = *(float*)(a1 + 28);
   *(float*)(a1 + 24) = v68;
-  LODWORD(v70) = v30;
-  v71 = (float)(v69 - log10f_plt(v70)) / v33;
-  LODWORD(v72) = v30;
-  v73 = log10f_plt(v72) + v71;
+  v70 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v71 = (float)(v69 - log10f_plt(COERCE_AS(float, v70))) / v33;
+  v72 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v73 = log10f_plt(COERCE_AS(float, v72)) + v71;
   v74 = *(float*)(a1 + 32);
   *(float*)(a1 + 28) = v73;
-  LODWORD(v75) = v30;
-  v76 = (float)(v74 - log10f_plt(v75)) / v33;
-  LODWORD(v77) = v30;
-  v78 = log10f_plt(v77) + v76;
+  v75 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v76 = (float)(v74 - log10f_plt(COERCE_AS(float, v75))) / v33;
+  v77 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v78 = log10f_plt(COERCE_AS(float, v77)) + v76;
   v79 = *(float*)(a1 + 36);
   *(float*)(a1 + 32) = v78;
-  LODWORD(v80) = v30;
-  v81 = (float)(v79 - log10f_plt(v80)) / v33;
-  LODWORD(v82) = v30;
-  v261 = log10f_plt(v82) + v81;
+  v80 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v81 = (float)(v79 - log10f_plt(COERCE_AS(float, v80))) / v33;
+  v82 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v30));
+  v261 = log10f_plt(COERCE_AS(float, v82)) + v81;
   *(float*)(a1 + 36) = v261;
-  LODWORD(v83) = *(_DWORD*)(a2 + 100);
-  v84 = log10f_plt(v83);
-  LODWORD(v85) = v23;
-  v86 = v84 - log10f_plt(v85);
-  LODWORD(v87) = *(_DWORD*)(a1 + 100);
-  v88 = log10f_plt(v87);
+  v83 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 100)));
+  v84 = log10f_plt(COERCE_AS(float, v83));
+  v85 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v86 = v84 - log10f_plt(COERCE_AS(float, v85));
+  v87 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 100)));
+  v88 = log10f_plt(COERCE_AS(float, v87));
   v89 = *(_DWORD*)(a1 + 92);
   v90 = v88;
-  LODWORD(v91) = v89;
-  v92 = v90 - log10f_plt(v91);
+  v91 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v92 = v90 - log10f_plt(COERCE_AS(float, v91));
   v93 = *(float*)(a1 + 40);
   v94 = v86 / v92;
-  LODWORD(v95) = v23;
-  v96 = (float)(v93 - log10f_plt(v95)) / v94;
-  LODWORD(v97) = v89;
-  v98 = v96 + log10f_plt(v97);
+  v95 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v96 = (float)(v93 - log10f_plt(COERCE_AS(float, v95))) / v94;
+  v97 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v98 = v96 + log10f_plt(COERCE_AS(float, v97));
   v99 = *(float*)(a1 + 44);
   v260 = v98;
   *(float*)(a1 + 40) = v98;
-  LODWORD(v100) = v23;
-  v101 = (float)(v99 - log10f_plt(v100)) / v94;
-  LODWORD(v102) = v89;
-  v103 = v101 + log10f_plt(v102);
+  v100 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v101 = (float)(v99 - log10f_plt(COERCE_AS(float, v100))) / v94;
+  v102 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v103 = v101 + log10f_plt(COERCE_AS(float, v102));
   v104 = *(float*)(a1 + 48);
-  LODWORD(v105) = v23;
+  v105 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
   *(float*)(a1 + 44) = v103;
-  v106 = (float)(v104 - log10f_plt(v105)) / v94;
-  LODWORD(v107) = v89;
-  v108 = v106 + log10f_plt(v107);
+  v106 = (float)(v104 - log10f_plt(COERCE_AS(float, v105))) / v94;
+  v107 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v108 = v106 + log10f_plt(COERCE_AS(float, v107));
   v109 = *(float*)(a1 + 52);
-  LODWORD(v110) = v23;
+  v110 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
   *(float*)(a1 + 48) = v108;
-  v111 = (float)(v109 - log10f_plt(v110)) / v94;
-  LODWORD(v112) = v89;
-  v113 = log10f_plt(v112);
+  v111 = (float)(v109 - log10f_plt(COERCE_AS(float, v110))) / v94;
+  v112 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v113 = log10f_plt(COERCE_AS(float, v112));
   v114 = *(float*)(a1 + 56);
   v262 = v111 + v113;
   *(float*)(a1 + 52) = v111 + v113;
-  LODWORD(v115) = v23;
-  v116 = (float)(v114 - log10f_plt(v115)) / v94;
-  LODWORD(v117) = v89;
-  v118 = v116 + log10f_plt(v117);
+  v115 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v116 = (float)(v114 - log10f_plt(COERCE_AS(float, v115))) / v94;
+  v117 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v118 = v116 + log10f_plt(COERCE_AS(float, v117));
   v119 = *(float*)(a1 + 60);
   v263 = v118;
   *(float*)(a1 + 56) = v118;
-  LODWORD(v120) = v23;
-  v121 = (float)(v119 - log10f_plt(v120)) / v94;
-  LODWORD(v122) = v89;
-  v123 = v121 + log10f_plt(v122);
+  v120 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v121 = (float)(v119 - log10f_plt(COERCE_AS(float, v120))) / v94;
+  v122 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v123 = v121 + log10f_plt(COERCE_AS(float, v122));
   v124 = *(float*)(a1 + 64);
   v264 = v123;
   *(float*)(a1 + 60) = v123;
-  LODWORD(v125) = v23;
-  v126 = (float)(v124 - log10f_plt(v125)) / v94;
-  LODWORD(v127) = v89;
-  v128 = v126 + log10f_plt(v127);
+  v125 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v126 = (float)(v124 - log10f_plt(COERCE_AS(float, v125))) / v94;
+  v127 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v128 = v126 + log10f_plt(COERCE_AS(float, v127));
   v129 = *(float*)(a1 + 68);
   v265 = v128;
   *(float*)(a1 + 64) = v128;
-  LODWORD(v130) = v23;
-  v131 = (float)(v129 - log10f_plt(v130)) / v94;
-  LODWORD(v132) = v89;
-  v133 = v131 + log10f_plt(v132);
+  v130 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v131 = (float)(v129 - log10f_plt(COERCE_AS(float, v130))) / v94;
+  v132 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v133 = v131 + log10f_plt(COERCE_AS(float, v132));
   v134 = *(float*)(a1 + 72);
   v266 = v133;
   *(float*)(a1 + 68) = v133;
-  LODWORD(v135) = v23;
-  v136 = (float)(v134 - log10f_plt(v135)) / v94;
-  LODWORD(v137) = v89;
-  v138 = v136 + log10f_plt(v137);
+  v135 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v136 = (float)(v134 - log10f_plt(COERCE_AS(float, v135))) / v94;
+  v137 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v138 = v136 + log10f_plt(COERCE_AS(float, v137));
   v139 = *(float*)(a1 + 76);
   v267 = v138;
   *(float*)(a1 + 72) = v138;
-  LODWORD(v140) = v23;
-  v141 = (float)(v139 - log10f_plt(v140)) / v94;
-  LODWORD(v142) = v89;
-  v143 = v141 + log10f_plt(v142);
+  v140 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+  v141 = (float)(v139 - log10f_plt(COERCE_AS(float, v140))) / v94;
+  v142 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v89));
+  v143 = v141 + log10f_plt(COERCE_AS(float, v142));
   v144 = *(_DWORD*)(a1 + 88);
   v268 = v143;
   *(float*)(a1 + 76) = v143;
@@ -9324,14 +9339,16 @@ float nvidia_621a20(__int64 a1, __int64 a2, float a3, float a4, float a5,
   v147 =
       (float)((float)(v145 * 0.5) + (float)(v146 * 0.5)) + (float)(v261 * 0.0);
   v259 = (float)(v146 - v145) + (float)(v261 * 0.0);
-  LODWORD(v148) = v144;
-  v149 = log10f_plt(v148);
-  LODWORD(v150) = *(_DWORD*)(a1 + 80);
-  v151 = 1.0 / (float)(v149 - log10f_plt(v150));
-  LODWORD(v152) = *(_DWORD*)(a1 + 96);
-  v153 = log10f_plt(v152);
-  LODWORD(v154) = v144;
-  v155 = v153 - log10f_plt(v154);
+  v148 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v144));
+  v149 = log10f_plt(COERCE_AS(float, v148));
+  v150 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 80)));
+  v151 = 1.0 / (float)(v149 - log10f_plt(COERCE_AS(float, v150)));
+  v152 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 96)));
+  v153 = log10f_plt(COERCE_AS(float, v152));
+  v154 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v144));
+  v155 = v153 - log10f_plt(COERCE_AS(float, v154));
   v156 = v264;
   v157 = (float)(v259 * v151) / (float)(1.0 / v155);
   v158 =

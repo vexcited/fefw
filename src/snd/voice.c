@@ -15,7 +15,7 @@ __int64 GameHr_f7060(_QWORD);
 __int64 Obj_1261b0(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 VoiceBase_Destructor(_QWORD);
 __int64 Voice_145920_alt1(_QWORD) __asm__("Voice_145920");
-__int64 Voice_145f60(_QWORD, _QWORD, _QWORD, double);
+__int64 Voice_145f60(_QWORD, _QWORD, _QWORD, float);
 __int64 nn_os_InitializeMutex(_QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 snd_Fade_CtrlTypeAHDSR_setState(_QWORD, _QWORD);
@@ -163,7 +163,7 @@ __int64 Voice_1494e0(__int64 a1);
 __int64 Voice_149580(__int64 a1);
 __int64 Actor_101c40(__int64 result, float);
 __int64 Crc32List_11ed40(__int64, int*);
-__int64 snd_FadeRandom_start(__int64 result, double, float, float, float);
+__int64 snd_FadeRandom_start(__int64 result, float, float, float, float);
 extern __int64 snd_g_frameCount_ptr;
 bool Voice_1471b0(__int64 a1);
 __int64 Voice_145cc0(__int64 a1, __int64 a2);
@@ -893,7 +893,7 @@ void Voice_143d90(_QWORD* a1, __int64 a2)
     (*(void (**)(__int64, _QWORD, _QWORD))(*(_QWORD*)snd_s_target + 320LL))(
         snd_s_target, *((unsigned int*)a1 + 1442), *((unsigned int*)a1 + 1443));
   }
-  LODWORD(v5) = 0;
+  v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(0));
   if ((*((_BYTE*)v2 + 1799) & 1) == 0) {
     v6 = a1[706];
     if (*(float*)(v6 + 428) >= 0x0.0p+0f &&
@@ -919,17 +919,19 @@ void Voice_143d90(_QWORD* a1, __int64 a2)
       a1 + 5, *(float*)(a1[706] + 312LL), *(float*)(a1[706] + 316LL));
   v11 = a1[706];
   PSEUDO_LOW_LANE128(v10, n128_u32, *(_DWORD*)(v11 + 320));
-  snd_FadeRandom_start((__int64)(a1 + 368), LANES128(v10).n128_f64[0],
+  snd_FadeRandom_start((__int64)(a1 + 368), LANES128(v10).n128_f32[0],
                        *(float*)(v11 + 324), *(float*)(v11 + 328),
                        *(float*)(v11 + 332));
   v12 = a1[706];
   LODWORD(v13) = *(_DWORD*)(v12 + 336);
-  snd_FadeRandom_start((__int64)(a1 + 395), v13, *(float*)(v12 + 340),
-                       *(float*)(v12 + 344), *(float*)(v12 + 348));
+  snd_FadeRandom_start((__int64)(a1 + 395), COERCE_AS(float, v13),
+                       *(float*)(v12 + 340), *(float*)(v12 + 344),
+                       *(float*)(v12 + 348));
   v14 = a1[706];
   LODWORD(v15) = *(_DWORD*)(v14 + 352);
-  snd_FadeRandom_start((__int64)(a1 + 422), v15, *(float*)(v14 + 356),
-                       *(float*)(v14 + 360), *(float*)(v14 + 364));
+  snd_FadeRandom_start((__int64)(a1 + 422), COERCE_AS(float, v15),
+                       *(float*)(v14 + 356), *(float*)(v14 + 360),
+                       *(float*)(v14 + 364));
   snd_Fade_Fade_10c830_alt1((__int64)&v75_.v75, 0x0.0p+0f);
   (*(void (**)(_QWORD*, __int64*, double))(a1[5] + 160LL))(a1 + 5, &v75_.v75,
                                                            0x0.0p+0);
@@ -965,11 +967,11 @@ void Voice_143d90(_QWORD* a1, __int64 a2)
   else {
     v25 = 2;
   }
-  LODWORD(v19) = v24[65];
-  LODWORD(v20) = v24[66];
-  LODWORD(v21) = v24[67];
-  LODWORD(v22) = v24[68];
-  LODWORD(v23) = v24[69];
+  v19 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24[65]));
+  v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24[66]));
+  v21 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24[67]));
+  v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24[68]));
+  v23 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24[69]));
   (*(void (**)(_QWORD*, __int64, long double, long double, long double,
                long double, long double))(*v8 + 408LL))(a1 + 5, v25, v19, v20,
                                                         v21, v22, v23);

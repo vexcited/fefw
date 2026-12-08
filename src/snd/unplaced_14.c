@@ -43,7 +43,7 @@ __int64 snd_getDefineInt(_QWORD);
 __int64 snd_getUnknown10(_QWORD);
 __int64 snd_startSlotFadeVolume_100ca0(_QWORD, _QWORD, float);
 __int64 snd_stopKind(_QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern _QWORD GameData_1fbdbc8[10];
 extern __int64 (*GameData_1fbdda0[])();
 extern __int64 (*GameData_1fbe680[])();
@@ -564,7 +564,9 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
           }
           LODWORD(v75) = 1128792064;
           *((_QWORD*)&v79 + 1) =
-              LANES128_OF(snd_Fade_Fade_10c830(&v209_.v222, v75)).n128_u64[1];
+              LANES128_OF(
+                  snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v75)))
+                  .n128_u64[1];
           v77 = *(_QWORD*)(v76 - 5552);
           v78 = v76 - 5552;
           *(_QWORD*)&v79 = 0;
@@ -572,7 +574,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
         else {
           *(__n128*)&v79 = snd_Fade_Fade_10c830(&v209_.v222, 0.0);
           v77 = *(_QWORD*)(v76 - 5552);
-          LODWORD(v79) = 1.0;
+          v79 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
           v78 = v76 - 5552;
         }
         (*(void (**)(__int64, __int64 (***)(), long double))(v77 + 272))(
@@ -591,9 +593,10 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
             goto LABEL_212;
           }
           LODWORD(v75) = 1148846080;
-          *(__n128*)&v82 = snd_Fade_Fade_10c830(&v209_.v222, v75);
+          *(__n128*)&v82 =
+              snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v75));
           v80 = *(_QWORD*)(v76 - 5552);
-          LODWORD(v82) = 1.0;
+          v82 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
           v81 = v76 - 5552;
         }
         (*(void (**)(__int64, __int64 (***)(), long double))(v80 + 288))(
@@ -612,7 +615,9 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
           }
           LODWORD(v84) = 1128792064;
           *((_QWORD*)&v88 + 1) =
-              LANES128_OF(snd_Fade_Fade_10c830(&v209_.v222, v84)).n128_u64[1];
+              LANES128_OF(
+                  snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v84)))
+                  .n128_u64[1];
           v86 = *(_QWORD*)(v85 - 5552);
           v87 = v85 - 5552;
           *(_QWORD*)&v88 = 0;
@@ -620,7 +625,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
         else {
           *(__n128*)&v88 = snd_Fade_Fade_10c830(&v209_.v222, 0.0);
           v86 = *(_QWORD*)(v85 - 5552);
-          LODWORD(v88) = 1.0;
+          v88 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
           v87 = v85 - 5552;
         }
         (*(void (**)(__int64, __int64 (***)(), long double))(v86 + 272))(
@@ -639,9 +644,10 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
             goto LABEL_223;
           }
           LODWORD(v84) = 1148846080;
-          *(__n128*)&v91 = snd_Fade_Fade_10c830(&v209_.v222, v84);
+          *(__n128*)&v91 =
+              snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v84));
           v89 = *(_QWORD*)(v85 - 5552);
-          LODWORD(v91) = 1.0;
+          v91 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
           v90 = v85 - 5552;
         }
         (*(void (**)(__int64, __int64 (***)(), long double))(v89 + 288))(
@@ -661,7 +667,9 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
           }
           LODWORD(v93) = 1128792064;
           *((_QWORD*)&v97 + 1) =
-              LANES128_OF(snd_Fade_Fade_10c830(&v209_.v222, v93)).n128_u64[1];
+              LANES128_OF(
+                  snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v93)))
+                  .n128_u64[1];
           v95 = *(_QWORD*)(v94 - 5552);
           v96 = v94 - 5552;
           *(_QWORD*)&v97 = 0;
@@ -669,7 +677,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
         else {
           *(__n128*)&v97 = snd_Fade_Fade_10c830(&v209_.v222, 0.0);
           v95 = *(_QWORD*)(v94 - 5552);
-          LODWORD(v97) = 1.0;
+          v97 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
           v96 = v94 - 5552;
         }
         (*(void (**)(__int64, __int64 (***)(), long double))(v95 + 272))(
@@ -688,9 +696,10 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
             goto LABEL_236;
           }
           LODWORD(v93) = 1148846080;
-          *(__n128*)&v100 = snd_Fade_Fade_10c830(&v209_.v222, v93);
+          *(__n128*)&v100 =
+              snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v93));
           v98 = *(_QWORD*)(v94 - 5552);
-          LODWORD(v100) = 1.0;
+          v100 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
           v99 = v94 - 5552;
         }
         (*(void (**)(__int64, __int64 (***)(), long double))(v98 + 288))(
@@ -851,7 +860,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
             v166 = snd_Fade_Fade_10c830(&v209_.v222, 0.0);
             LANES128(v166).n128_f32[0] = v165;
             *(__n128*)&v167 =
-                snd_Fade_Fade_10c830(&v209_.v211, LANES128(v166).n128_f64[0]);
+                snd_Fade_Fade_10c830(&v209_.v211, LANES128(v166).n128_f32[0]);
             WaveMultiVoice_183050(v162, (unsigned int)v140, v164, &v209_.v222,
                                   &v209_.v211, 0, v167);
             snd_Fade_Destroy_Fade(&v209_.v211);
@@ -882,7 +891,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
                 v175 = snd_Fade_Fade_10c830(&v209_.v222, 0.0);
                 LANES128(v175).n128_f32[0] = v174;
                 *(__n128*)&v176 = snd_Fade_Fade_10c830(
-                    &v209_.v211, LANES128(v175).n128_f64[0]);
+                    &v209_.v211, LANES128(v175).n128_f32[0]);
                 WaveMultiVoice_183050(v171, (unsigned int)v140, v173,
                                       &v209_.v222, &v209_.v211, 0, v176);
                 snd_Fade_Destroy_Fade(&v209_.v211);
@@ -912,7 +921,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
             v183 = snd_Fade_Fade_10c830(&v209_.v222, 0.0);
             LANES128(v183).n128_f32[0] = v182;
             *(__n128*)&v184 =
-                snd_Fade_Fade_10c830(&v209_.v211, LANES128(v183).n128_f64[0]);
+                snd_Fade_Fade_10c830(&v209_.v211, LANES128(v183).n128_f32[0]);
             WaveMultiVoice_183050(v179, (unsigned int)v140, v181, &v209_.v222,
                                   &v209_.v211, 0, v184);
             snd_Fade_Destroy_Fade(&v209_.v211);
@@ -938,16 +947,19 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
                 LODWORD(v187) = 1128792064;
                 if (*((_BYTE*)v1 + 95) == 1) {
                   *((_QWORD*)&v191 + 1) =
-                      LANES128_OF(snd_Fade_Fade_10c830(&v209_.v222, v187))
+                      LANES128_OF(snd_Fade_Fade_10c830(&v209_.v222,
+                                                       COERCE_AS(float, v187)))
                           .n128_u64[1];
                   v189 = *(_QWORD*)(v188 - 5552);
                   v190 = v188 - 5552;
                   *(_QWORD*)&v191 = 0;
                 }
                 else {
-                  *(__n128*)&v191 = snd_Fade_Fade_10c830(&v209_.v222, v187);
+                  *(__n128*)&v191 =
+                      snd_Fade_Fade_10c830(&v209_.v222, COERCE_AS(float, v187));
                   v189 = *(_QWORD*)(v188 - 5552);
-                  LODWORD(v191) = 1.0;
+                  v191 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(1.0));
                   v190 = v188 - 5552;
                 }
                 (*(void (**)(__int64, __int64 (***)(), long double))(
@@ -1177,10 +1189,11 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
                         v134 = *((unsigned __int8*)v1 + 2600);
                       }
                       *(float*)&v133 = v131;
-                      v135 = snd_Fade_Fade_10c830(&v209_.v222, v133);
+                      v135 = snd_Fade_Fade_10c830(&v209_.v222,
+                                                  COERCE_AS(float, v133));
                       LANES128(v135).n128_f32[0] = v132;
                       *(__n128*)&v136 = snd_Fade_Fade_10c830(
-                          &v209_.v211, LANES128(v135).n128_f64[0]);
+                          &v209_.v211, LANES128(v135).n128_f32[0]);
                       v137 = WaveMultiVoice_183050(
                           v128, v134, (unsigned int)(v130 + 12000), &v209_.v222,
                           &v209_.v211, (unsigned int)(v130 + 12000), v136);

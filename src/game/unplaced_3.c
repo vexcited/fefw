@@ -547,7 +547,7 @@ extern int GameData_22167bc;
 extern int GameData_22167c0;
 float** GameHr_d72160(float** result, float**, float**, float**, float**);
 float GameHr_1551e60();
-float atan2f(long double, float);
+float atan2f(float, float);
 float fmodf(float, float);
 float game_ede020(_QWORD*);
 float powf(float, float);
@@ -4888,17 +4888,19 @@ bool game_d74600(float* a1, float* a2, int* a3, float a4)
   v12 = *a2;
   v11 = a2[1];
   v13 = v11 - a1[1];
-  *(float*)&v10 = *a2 - *a1;
+  v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*a2 - *a1)));
   v14 = (float)(PSEUDO_UNFUSED(v13 * v13)) +
         (float)(*(float*)&v10 * *(float*)&v10);
   v15 = 0x0.0p+0f;
   if (v14 > 0x0.0p+0f) {
     if (*(float*)&v10 != 0x0.0p+0f || v13 != 0x0.0p+0f) {
       v16 = sqrtf(v14);
-      *(float*)&v10 = *(float*)&v10 / v16;
+      v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(float*)&v10 / v16)));
       v13 = v13 / v16;
     }
-    v15 = atan2f(v10, v13);
+    v15 = atan2f(COERCE_AS(float, v10), v13);
   }
   v17 = fmodf(v15, 0x1.921fb60000000p+2f);
   v18 = v17 + 0x0.0p+0f;

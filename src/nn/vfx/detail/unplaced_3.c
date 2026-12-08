@@ -162,13 +162,17 @@ __int64 nn_vfx_detail_5caf20(__int64 a1, __int64 a2, int8x16_t* a3)
   v12 = v10[71];
   v131 = *(long double*)(v10[62] + 16LL * *(int*)(a2 + 32));
   v13 = v131;
-  LODWORD(v14) = *(_DWORD*)(a2 + 24);
-  LODWORD(v13) = *(_DWORD*)(a2 + 28);
+  v14 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
+  v13 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 28)));
   game_5c2d00(v13, v14, v11, a3, v12, (float*)&v131),
       v34 = COERCE_AS(__typeof__(v34),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  LODWORD(v16) = *(_DWORD*)(a2 + 24);
-  LODWORD(v15) = *(_DWORD*)(a2 + 28);
+  v16 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
+  v15 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 28)));
   game_5c38e0(v15, v16, *(_QWORD*)(*(_QWORD*)(a2 + 16) + 152LL), a3 + 1,
               *(_QWORD*)(*(_QWORD*)(a2 + 16) + 568LL), (float*)&v131),
       v34 = COERCE_AS(__typeof__(v34),
@@ -487,7 +491,8 @@ LABEL_17:
   }
 LABEL_33:
   v86 = LANES128(a3[7]).n128_i32[0];
-  LODWORD(v38) = *(_DWORD*)(v7 + 20);
+  v38 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v7 + 20)));
   LANES128(v58).n128_f32[0] = (float)v86;
   if (*(float*)&v38 > (float)v86) {
     LANES128(a3[7]).n128_u32[0] = ++v86;
@@ -501,7 +506,8 @@ LABEL_35:
   v102 = (float32x4_t*)LANES128(v101[3]).n128_u64[0];
   v38 = *(long double*)v102;
   v58 = vsubq_f32(*v101, *v102);
-  LODWORD(v38) = *(_DWORD*)(v7 + 40);
+  v38 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v7 + 40)));
   LANES128(v58).n128_u32[3] = 0;
   if (*(float*)&v38 > 0.0) {
     if (LANES128(a3[7]).n128_f32[3] >= 0x1.0000000000000p+1) {
@@ -605,7 +611,8 @@ LABEL_44:
   v109 = *(unsigned __int8*)(v108 + 1884);
   v110 = *(unsigned __int8*)(v108 + 1878);
   if (v109 != 0) {
-    LODWORD(v38) = *(_DWORD*)(v3 + 116);
+    v38 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(v3 + 116)));
   }
   if (v110 != 0) {
     *(float*)&v38 = *(float*)&v38 * *(float*)(v3 + 112);

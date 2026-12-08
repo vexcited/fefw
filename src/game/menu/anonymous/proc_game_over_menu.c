@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ControlCreator_13633c0(void);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
+__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameRoutine_1563280(_QWORD, _QWORD, _QWORD, long double);
 __int64 GameRoutine_15636c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_15638b0(_QWORD, _QWORD, _QWORD);
@@ -295,16 +295,18 @@ __int64 ProcGameOverMenu_Unknown2(__int64 a1)
 __int64 ProcGameOverMenu_Unknown57(__int64 result, long double a2)
 {
   if ((*(_BYTE*)(result + 1116) & 1) == 0) {
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-    return GameRoutine_1562680(result + 848, "In", a2);
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+    return GameRoutine_1562680(result + 848, "In", COERCE_AS(float, a2));
   }
   return result;
 }
 
 __int64 ProcGameOverMenu_Unknown84(__int64 a1, long double a2)
 {
-  LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-  GameRoutine_1562680(a1 + 952, "In", a2);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+  GameRoutine_1562680(a1 + 952, "In", COERCE_AS(float, a2));
   GameRoutine_15638b0(a1 + 952, "In", 0);
   return GameRoutine_15636c0(a1 + 952, "In", 0);
 }

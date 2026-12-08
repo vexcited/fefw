@@ -152,7 +152,7 @@ extern int GameData_2235720;
 float* CharacterBuilder_1083840(float* result);
 float GameHr_11055e0(_QWORD*);
 float GameHr_10a00a0(float, long double, float);
-float powf_plt(long double, float);
+float powf_plt(float, float);
 int strcmp_plt(const char*, const char*);
 unsigned __int64 strlen_plt(const char*);
 unsigned int* CharacterLookAt_10b7fc0(__int64);
@@ -4473,17 +4473,23 @@ void game_character_10fbc10(float32x4_t* a1)
                  COERCE_AS(float32x2_t, LODWORD(v20))));
     *(float32x2_t*)&v20 = vpadd_f32(*(float32x2_t*)&v20, *(float32x2_t*)&v20);
     v22 = sqrtf(LANES128(v14).n128_f32[0] + *(float*)&v20);
-    *(float*)&v20 = v22;
-    *(float*)&v23 = GameHr_10a00a0(*(float*)(*(_QWORD*)v3 + 292LL), v20,
-                                   *(float*)(*(_QWORD*)v3 + 296LL));
-    *(float*)&v23 = *(float*)&v23 * *(float*)&v23;
+    v20 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v22)));
+    v23 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(GameHr_10a00a0(*(float*)(*(_QWORD*)v3 + 292LL), v20,
+                               *(float*)(*(_QWORD*)v3 + 296LL)))));
+    v23 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(float*)&v23 * *(float*)&v23)));
     if (!(*(float*)&v23 <= 0.0)) {
       v12 = 1.0;
       if (!(*(float*)&v23 >= 1.0)) {
         v12 = 0.0;
         if (!(v8 <= 0.0)) {
-          *(float*)&v23 = 1.0 - *(float*)&v23;
-          v12 = 1.0 - powf_plt(v23, v8 * 0x1.df851e0000000p+4);
+          v23 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(1.0 - *(float*)&v23)));
+          v12 =
+              1.0 - powf_plt(COERCE_AS(float, v23), v8 * 0x1.df851e0000000p+4);
         }
       }
     }
@@ -4930,7 +4936,8 @@ void game_character_10fbc10(float32x4_t* a1)
   else {
     v85 = v73;
   }
-  LODWORD(v68) = *(_DWORD*)(*(_QWORD*)v3 + 208LL);
+  v68 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(*(_QWORD*)v3 + 208LL)));
   if (*(float*)&v68 <= 0.0) {
     goto LABEL_61;
   }
@@ -4945,8 +4952,9 @@ void game_character_10fbc10(float32x4_t* a1)
   }
   else {
     v145 = *(float32x4_t*)(v9 + 320);
-    *(float*)&v68 = 1.0 - *(float*)&v68;
-    v86 = 1.0 - powf_plt(v68, v8 * 0x1.df851e0000000p+4);
+    v68 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(1.0 - *(float*)&v68)));
+    v86 = 1.0 - powf_plt(COERCE_AS(float, v68), v8 * 0x1.df851e0000000p+4);
     v87 = (float*)&a1[3];
     if (v86 <= 0.0) {
       v85 = LANES128(a1[3]).n128_f32[0];

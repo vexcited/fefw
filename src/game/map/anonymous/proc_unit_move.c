@@ -261,7 +261,7 @@ _QWORD* ProcUnitMove_Destructor(__int64 a1)
     LODWORD(v56[0]) = 0;
     if (*(_BYTE*)(v26 + 176) == 1) {
       v27 = *(_QWORD*)(v26 + 152);
-      *(_QWORD*)&v22 = 0;
+      v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     }
     else {
       if (*(float*)(v26 + 160) <= 0x0.0p+0f) {
@@ -275,7 +275,7 @@ _QWORD* ProcUnitMove_Destructor(__int64 a1)
                 COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v42 =
                 COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        LODWORD(v41) = v56[0];
+        v41 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v56[0]));
         (*(void (**)(__int64, long double, long double))(
             *(_QWORD*)(v26 + 152) + 24LL))(v26 + 152, v42, v41),
             v22 =
@@ -289,7 +289,7 @@ _QWORD* ProcUnitMove_Destructor(__int64 a1)
           v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v27 = *(_QWORD*)(v26 + 152);
     }
-    *(_QWORD*)&v23 = 0;
+    v23 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     (*(void (**)(__int64, long double, long double))(v27 + 24))(v26 + 152, v22,
                                                                 v23),
         v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -739,10 +739,13 @@ LABEL_53:
   v49 = COERCE_AS(__typeof__(v49), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v50 = *(_QWORD*)(v47 + 264);
   if (v50 != 0) {
-    LODWORD(v49) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+    v49 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(0x1.0000000000000p+0f))));
     v51 = *(_QWORD*)(v50 + 304);
     if ((v48 & 1) != 0) {
-      *(float*)&v49 = 0x1.0000000000000p+1f;
+      v49 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x1.0000000000000p+1f)));
     }
     *(_DWORD*)(v51 + 12) = LODWORD(v49);
   }

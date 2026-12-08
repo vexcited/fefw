@@ -402,7 +402,8 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
   if ((result & 1) != 0) {
     v11 = *(_QWORD*)(a1 + 48);
     *(float*)&v9 = *((float*)a3 + 66) / *(float*)(v11 + 40);
-    *(float*)&v10 = *((float*)a3 + 67) / *(float*)(v11 + 44);
+    v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*((float*)a3 + 67) / *(float*)(v11 + 44))));
     if (*(float*)&v9 != COERCE_FLOAT(*(_QWORD*)(a1 + 96)) ||
         *(float*)&v10 != COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 96)))) {
       *((float*)&v9 + 1) = *((float*)a3 + 67) / *(float*)(v11 + 44);
@@ -515,9 +516,12 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
     v70 = v29;
     v56 = a3[27];
     (*(void (**)(__int64, __int64*))(*(_QWORD*)v23 + 96LL))(v23, &v58);
-    *(_QWORD*)&v33 = *(_QWORD*)(a1 + 96);
+    v33 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 + 96)));
     v32 = *(float*)&v58 * *(float*)&v33;
-    *(float*)&v33 = vmuls_lane_f32(*((float*)&v58 + 1), *(float32x2_t*)&v33, 1);
+    v33 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(vmuls_lane_f32(*((float*)&v58 + 1), *(float32x2_t*)&v33, 1))));
     if ((int)v32 <= 1) {
       v34 = 1;
     }
@@ -530,7 +534,8 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
     else {
       v35 = (int)*(float*)&v33;
     }
-    *(float*)&v33 = (float)v34;
+    v33 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)((float)v34)));
     GameHr_5a0070(&v59_.v59, &v65_.v65, v33, (float)v35);
     DrawInfo_5769c0(a3, *(_QWORD*)(*(_QWORD*)(a1 + 32) + 24LL), v34, v35);
     v36 = v59_.v61;

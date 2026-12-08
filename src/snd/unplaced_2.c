@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void snd_BGM_getFirstHandle(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
-                                                 _QWORD, double, float);
+                                                 _QWORD, float, float);
 __int64 Crc32List_119b10(_QWORD);
 __int64 Crc32List_11a480(__int64);
 __int64 Crc32List_11cae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float,

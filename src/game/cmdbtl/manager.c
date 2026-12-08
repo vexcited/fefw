@@ -43,7 +43,7 @@ __int64 Manager_e9a300(__int64 a1);
 __int64 CmdBtlCombatWindow_17c4450(_QWORD, _QWORD);
 __int64 CmdBtlUnit_e79c10(__int64 result, int a2);
 __int64 CmdBtlUnit_e7c280(_QWORD);
-__int64 CmdBtlUnit_e7ca80(_QWORD, double);
+__int64 CmdBtlUnit_e7ca80(_QWORD, float);
 __int64 CmdBtlUnit_e7d620(_QWORD);
 __int64 CmdBtlUnit_e7e180(_QWORD);
 __int64 CmdbtlPartyNatives_e9ba00(__int64, __int64, unsigned int,
@@ -53,8 +53,8 @@ __int64 GameHr_1624b10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CmdBtlWindow_17c8240(_QWORD);
 __int64 game_cmdbtl_CmdBtlUnit_CreateCharacter(__int64 result);
 __int64 CmdBtlUnit_e7b0a0(__int64 result, long double);
-__int64 CmdBtlUnit_e7c3f0(_QWORD, _QWORD, _QWORD, long double);
-__int64 CmdBtlUnit_e7c6f0(_QWORD, _QWORD, double);
+__int64 CmdBtlUnit_e7c3f0(_QWORD, _QWORD, _QWORD, float);
+__int64 CmdBtlUnit_e7c6f0(_QWORD, _QWORD, float);
 __int64 game_e81260(__int64);
 __int64 GameRoutine_e9c3f0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_ec1530(_QWORD);
@@ -231,9 +231,10 @@ __int64 MindBtlInfo_edb660_alt1(__int64) __asm__("MindBtlInfo_edb660");
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo(__int64, __int64, int);
-__int64 CmdbtlPartyNatives_e9ba00_alt1(
-    __int64, __int64, unsigned int, unsigned __int8, __int64*,
-    long double) __asm__("CmdbtlPartyNatives_e9ba00");
+__int64
+CmdbtlPartyNatives_e9ba00_alt1(__int64, __int64, unsigned int, unsigned __int8,
+                               __int64*,
+                               float) __asm__("CmdbtlPartyNatives_e9ba00");
 extern __int64 (*GameData_1fed138[])();
 __int64 game_cmdbtl_Manager_OnEndEventManager(__int64 a1, long double a2);
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -318,18 +319,20 @@ __int64 game_cmdbtl_Manager_OnEndEventManager(__int64 a1, long double a2)
   if (v5 != 0) {
     v11_.v11 = 0;
     v11_.v12 = 0;
-    LODWORD(a2) = 1053609165;
-    CmdbtlPartyNatives_e9ba00_alt1(v4, a1, v5, 0, &v11_.v11, a2);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1053609165));
+    CmdbtlPartyNatives_e9ba00_alt1(v4, a1, v5, 0, &v11_.v11,
+                                   COERCE_AS(float, a2));
     if (v11_.v12 != 0) {
       std___1___shared_weak_count___release_weak_alt3(v11_.v12);
     }
     v6 = 1;
   }
   else {
-    *(_QWORD*)&a2 = 0;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     v13_.v13 = 0;
     v13_.v14 = 0;
-    v7 = CmdbtlPartyNatives_e9ba00_alt1(v4, a1, 0, 0, &v13_.v13, a2);
+    v7 = CmdbtlPartyNatives_e9ba00_alt1(v4, a1, 0, 0, &v13_.v13,
+                                        COERCE_AS(float, a2));
     if (v13_.v14 != 0) {
       std___1___shared_weak_count___release_weak_alt3(v13_.v14);
     }
@@ -3397,11 +3400,12 @@ __int64 game_cmdbtl_Manager_OnEndEventManager_lambda0_Invoke(__int64 a1,
   v4 = a2[1];
   *a2 = 0;
   a2[1] = 0;
-  LODWORD(a3) = 1051260355;
+  a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1051260355));
   if (*(_BYTE*)(a1 + 8) == 0) {
-    *(float*)&a3 = 0.0;
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(0.0)));
   }
-  result = CmdBtlUnit_e7c3f0(v3, 0, 0, a3);
+  result = CmdBtlUnit_e7c3f0(v3, 0, 0, COERCE_AS(float, a3));
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);

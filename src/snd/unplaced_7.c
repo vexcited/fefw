@@ -1126,7 +1126,7 @@ __int64 snd_126f60(_QWORD* a1, __int64 a2)
       a1 + 5, *(unsigned int*)(a1[706] + 188LL));
   v14 = *(_DWORD*)(a1[706] + 260LL);
   v15 = !snd_Voice_hasFeature22((__int64)a1);
-  LODWORD(v16) = v14;
+  v16 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v14));
   if (v15) {
     v17 = 0;
   }

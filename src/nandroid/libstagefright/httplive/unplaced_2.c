@@ -18,7 +18,7 @@ __int64 nandroid_AString_c_str_plt(__int64);
 __int64 nandroid_LiveSession_cancelBandwidthSwitch_plt(__int64, bool);
 __int64 nandroid_M3UParser_getTypeURI_plt(__int64, unsigned __int64,
                                           const char*, __int64);
-__int64 nandroid_PlaylistFetcher_pauseAsync_plt(long double);
+__int64 nandroid_PlaylistFetcher_pauseAsync_plt(float);
 __int64 nandroid_PlaylistFetcher_stopAsync_plt(__int64, bool);
 __int64 nandroid_RefBase_decStrong_plt(__int64, __int64);
 __int64 nandroid_RefBase_incStrong_plt(__int64, __int64);
@@ -168,9 +168,9 @@ __int64 nandroid_libstagefright_httplive_524680(void* this_, __int64 a2,
       if ((v14 & 4) != 0 && (SdkRoutine_86f350(v18, (__int64)v61) & 1) != 0) {
         v17 |= 4u;
         v14 &= ~4u;
-        *(_QWORD*)&v20 = 0;
+        v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       LABEL_41:
-        nandroid_PlaylistFetcher_pauseAsync_plt(v20);
+        nandroid_PlaylistFetcher_pauseAsync_plt(COERCE_AS(float, v20));
         goto LABEL_13;
       }
       v22 = *(_QWORD*)(v19 + 24);
@@ -181,7 +181,7 @@ __int64 nandroid_libstagefright_httplive_524680(void* this_, __int64 a2,
         v23 = 0;
       }
       if ((a4 & 1) != 0 || v23 == 0) {
-        *(_QWORD*)&v20 = 0;
+        v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         if (v21 == 0) {
           goto LABEL_41;
         }
@@ -194,7 +194,7 @@ __int64 nandroid_libstagefright_httplive_524680(void* this_, __int64 a2,
           v24 = v21;
         }
         if ((v24 & 1) == 0) {
-          *(_QWORD*)&v20 = 0;
+          v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
           if ((*(_DWORD*)(v22 + 148) & v14) != 0) {
             v25 = *((_QWORD*)this_ + 64);
             if (v25 < 1 || (v26 = *((_QWORD*)this_ + 63)) >= v25 ||

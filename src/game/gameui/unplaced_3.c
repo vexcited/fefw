@@ -1806,7 +1806,7 @@ __int64 game_gameui_17ba570(long double a1, long double a2)
   __int64 result;
   char v3;
 
-  *(_QWORD*)&a1 = 0;
+  a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   result = GameHr_809fd0(0, a1, a2);
   if (game_ProcFadeView_instance_ != 0) {
     v3 = *(_BYTE*)(game_ProcFadeView_instance_ + 480);

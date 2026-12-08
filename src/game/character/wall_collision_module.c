@@ -41,7 +41,7 @@ extern int* GameData_212deb0;
 float WallCollisionModule_Unknown5(__int64 a1, double a2, double a3);
 __attribute__((swiftcall)) void
     GameRoutine_1085a10_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 WallCollisionModule_1106720_alt2(float*, float*, float*, double, double,
+__int64 WallCollisionModule_1106720_alt2(float*, float*, float*, float, float,
                                          float);
 int __cxa_guard_acquire_alt2(__int64);
 void __cxa_guard_release_alt2(__int64);
@@ -273,7 +273,8 @@ float WallCollisionModule_Unknown5(__int64 a1, double a2, double a3)
     else {
       v13 = nullptr;
     }
-    WallCollisionModule_1106720_alt2((float*)&v63, (float*)&v66, v13, v7, a3,
+    WallCollisionModule_1106720_alt2((float*)&v63, (float*)&v66, v13,
+                                     COERCE_AS(float, v7), COERCE_AS(float, a3),
                                      *(float*)(a1 + 48));
     v14 = v61;
     v15 = DWORDn(v63, sizeof(v63) / 4 - 1);

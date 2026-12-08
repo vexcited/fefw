@@ -83,7 +83,7 @@ void GameHr_a2f940(__int64 a1, __int64 a2, _BYTE* a3, char a4, float a5)
   *v14 = 0;
   if (*a3 != 0) {
   LABEL_17:
-    *(_QWORD*)&v11 = 0;
+    v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     _ZN3snd4FadeC2Ef(v17, v11);
     snd_a290c0(a1, (__int64)a3, (__int64)v17, 0, 0, a5);
     *(__n128*)&v15 = _ZN3snd4FadeD2Ev(v17);
@@ -106,7 +106,7 @@ __int64 GameHr_a308c0(__int64 a1, __int64 a2, char a3, int a4, int a5, int a6,
   __int64 result;
 
   v8 = LODWORD(a7);
-  *(_QWORD*)&a7 = 0;
+  a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   _ZN3snd4FadeC2Ef(a1, a7);
   *(_QWORD*)(a1 + 232) = 0;
   *(_QWORD*)(a1 + 216) = 0;

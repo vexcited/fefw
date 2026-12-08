@@ -229,7 +229,9 @@ void FieldUnit_1015950(__int64 a1, long double a2)
   if (v19 != 0) {
     v20 = *(_QWORD*)(v19 + 72);
     if (v20 != 0) {
-      LODWORD(a2) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       CharacterAnimator_1079580(v20, *(_DWORD*)(a1 + 68), a2,
                                 -0x1.0000000000000p+0f, 0x1.0000000000000p+0f);
       v19 = *(_QWORD*)(a1 + 32);

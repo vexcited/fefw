@@ -471,9 +471,10 @@ float game_combat_110ac10(__int64 a1, float result)
     v13 = *(_QWORD*)(a1 + 8);
     if (*(_DWORD*)(v13 + 648) == 3) {
       *(_BYTE*)(a1 + 32) = 1;
-      *(float*)&v14 =
-          X8CALL_S0(float, game_combat_10690a0((void*)((__int64)&v40),
-                                               *(_QWORD*)(v13 + 808)));
+      v14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(X8CALL_S0(float, game_combat_10690a0(
+                                                     (void*)((__int64)&v40),
+                                                     *(_QWORD*)(v13 + 808))))));
       if (GameData_21ec7b0 == 0 ||
           (v15 = *(_QWORD*)(GameData_21ec7b0 + 8)) == 0 ||
           (~*(_DWORD*)(v15 + 112) & 0x28000) != 0) {

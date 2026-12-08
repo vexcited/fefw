@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void Quat_624bc0(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromAxisAngle(PSEUDO_X8, _QWORD,
                                                         float);
 __attribute__((swiftcall)) void math_Quat_Slerp(PSEUDO_X8, _QWORD, _QWORD,
-                                                long double);
+                                                float);
 unsigned int wld_Crc32(int, const char*, unsigned __int64);
 __int64 gfx_render_b3aee0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -1032,7 +1032,7 @@ LABEL_18:
             }
             v313 = COERCE_AS(float32x4_t, GameData_21a5670);
           LABEL_55:
-            math_Quat_Slerp((void*)(&v312), &v314, &v313, a4);
+            math_Quat_Slerp((void*)(&v312), &v314, &v313, COERCE_AS(float, a4));
             LANES128(v113).n128_u32[1] = v282;
             v110 = v287;
             v112 = vextq_s8(v278, v278, 8u);
@@ -1559,8 +1559,8 @@ LABEL_18:
                   v310 = GameData_21a5670;
                 LABEL_85:
                   LANES128(v112).n128_f32[0] = a5;
-                  math_Quat_Slerp(
-                    (void*)(&v309), &v311, &v310, *(long double*)&v112);
+                  math_Quat_Slerp((void*)(&v309), &v311, &v310,
+                                  COERCE_AS(float, *(long double*)&v112));
                   LANES128(v162).n128_u64[0] = 0;
                   LANES128(v163).n128_u64[0] =
                     LANES64_OF(vqtbl1_s8(COERCE_AS(int8x16_t, GameData_1a83090),
@@ -2254,7 +2254,8 @@ LABEL_18:
                         LABEL_117:
                           LANES128(v184).n128_f32[0] = a5;
                           math_Quat_Slerp(
-                            (void*)(v316), &v308, &v307, *(long double*)&v184);
+                              (void*)(v316), &v308, &v307,
+                              COERCE_AS(float, *(long double*)&v184));
                           v229 = v316[0];
                           v230 = vmulq_f32(
                             v316[0], COERCE_AS(float32x4_t, GameData_1a829d0));

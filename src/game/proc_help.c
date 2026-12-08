@@ -16,13 +16,13 @@ __int64 ProcHelp_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcHelp_DeletingDestructor");
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameHr_1553130(_QWORD);
 __int64 GameHr_18a56f0(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212d8a8[4];
 extern __int64 game_g_game_setting;

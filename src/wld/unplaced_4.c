@@ -128,7 +128,7 @@ int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 long double GameHr_14a1a30(__int64);
 long double game_14a1af0(__int64);
-long double asin(long double, long double);
+long double asin(double, long double);
 long double atan2(double, double);
 unsigned __int64 Value_2500(__int64*, __int64, unsigned __int64);
 unsigned __int64 strlen(const char*);
@@ -533,7 +533,8 @@ long double wld_a7ad80(float32x4_t* a1, float32x4_t* a2, __int64 a3)
   *((_QWORD*)&v49 + 1) = LANES128(v128).n128_u64[1];
   v47 = vmuls_lane_f32(-LANES128(v128).n128_f32[0], v128, 2) +
         (float)(LANES128(v128).n128_f32[1] * LANES128(v128).n128_f32[3]);
-  *(_QWORD*)&v48 = -0x1.0000000000000p+0;
+  v48 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(-0x1.0000000000000p+0));
   *(double*)&v49 = v47 + v47;
   if (*(double*)&v49 > 0x1.0000000000000p+0) {
     *(double*)&v49 = 0x1.0000000000000p+0;
@@ -541,11 +542,13 @@ long double wld_a7ad80(float32x4_t* a1, float32x4_t* a2, __int64 a3)
   if (*(double*)&v49 < -0x1.0000000000000p+0) {
     *(double*)&v49 = -0x1.0000000000000p+0;
   }
-  v50 = asin(v49, v48);
+  v50 = asin(COERCE_AS(double, v49), v48);
   v51 = *(double*)&v50;
-  *(float*)&v50 =
-      vmuls_lane_f32(LANES128(v128).n128_f32[0],
-                     COERCE_AS(float32x2_t, LANES128(v128).n128_u64[0]), 1);
+  v50 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(vmuls_lane_f32(LANES128(v128).n128_f32[0],
+                             COERCE_AS(float32x2_t, LANES128(v128).n128_u64[0]),
+                             1))));
   v52 = atan2((float)(*(float*)&v50 + (float)(LANES128(v128).n128_f32[2] *
                                               LANES128(v128).n128_f32[3])) +
                   (float)(*(float*)&v50 + (float)(LANES128(v128).n128_f32[2] *
@@ -555,7 +558,8 @@ long double wld_a7ad80(float32x4_t* a1, float32x4_t* a2, __int64 a3)
                   0x1.0000000000000p+0);
   LANES128(a1[14]).n128_f32[0] = v46;
   LANES128(a1[14]).n128_f32[1] = v51;
-  *(float*)&v52 = *(double*)&v52;
+  v52 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(double*)&v52)));
   v53 = a1[14];
   LANES128(v53).n128_u64[1] = LODWORD(v52);
   a1[14] = v53;
@@ -744,7 +748,8 @@ LABEL_21:
     *((_QWORD*)&v97 + 1) = LANES128(v128).n128_u64[1];
     v95 = vmuls_lane_f32(-LANES128(v128).n128_f32[0], v128, 2) +
           (float)(LANES128(v128).n128_f32[1] * LANES128(v128).n128_f32[3]);
-    *(_QWORD*)&v96 = -0x1.0000000000000p+0;
+    v96 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned long long)(-0x1.0000000000000p+0));
     *(double*)&v97 = v95 + v95;
     if (*(double*)&v97 > 0x1.0000000000000p+0) {
       *(double*)&v97 = 0x1.0000000000000p+0;
@@ -752,11 +757,13 @@ LABEL_21:
     if (*(double*)&v97 < -0x1.0000000000000p+0) {
       *(double*)&v97 = -0x1.0000000000000p+0;
     }
-    v98 = asin(v97, v96);
+    v98 = asin(COERCE_AS(double, v97), v96);
     v99 = *(double*)&v98;
-    *(float*)&v98 =
-        vmuls_lane_f32(LANES128(v128).n128_f32[0],
-                       COERCE_AS(float32x2_t, LANES128(v128).n128_u64[0]), 1);
+    v98 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(vmuls_lane_f32(
+            LANES128(v128).n128_f32[0],
+            COERCE_AS(float32x2_t, LANES128(v128).n128_u64[0]), 1))));
     v100 =
         atan2((float)(*(float*)&v98 + (float)(LANES128(v128).n128_f32[2] *
                                               LANES128(v128).n128_f32[3])) +
@@ -767,7 +774,8 @@ LABEL_21:
                   0x1.0000000000000p+0);
     LANES128(a1[21]).n128_f32[0] = v94;
     LANES128(a1[21]).n128_f32[1] = v99;
-    *(float*)&v100 = *(double*)&v100;
+    v100 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(double*)&v100)));
     v101 = a1[21];
     LANES128(v101).n128_u64[1] = LODWORD(v100);
     a1[21] = v101;

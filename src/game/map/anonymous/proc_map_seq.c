@@ -33,7 +33,7 @@ __int64 game_ProcInst_Unregister(_QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Fade_Fade_10c910(_QWORD, _QWORD);
-__int64 snd_startSlotVolume_100b50(_QWORD, _QWORD, long double);
+__int64 snd_startSlotVolume_100b50(_QWORD, _QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern _DWORD GameData_21d925c[32];
@@ -254,12 +254,15 @@ LABEL_23:
   if (*game_sound_g_game_sound_ptr[0] != 0) {
     *(_DWORD*)(v19 + 2480) = 0;
     snd_Fade_Fade_10c910(v29, 125);
-    LODWORD(v20) = COERCE_UNSIGNED_INT((float)(1.0));
+    v20 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
     if (*(_DWORD*)(v19 + 2752) == 1 && *(int*)(v19 + 2480) >= 1) {
-      *(float*)&v20 =
-          snd_getDefineValue("SetVolume_SE_Bmap_FootStep", 1.0) / 100.0;
+      v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(snd_getDefineValue("SetVolume_SE_Bmap_FootStep", 1.0) /
+                  100.0)));
     }
-    snd_startSlotVolume_100b50(&GameData_21fa960, v29, v20);
+    snd_startSlotVolume_100b50(&GameData_21fa960, v29, COERCE_AS(float, v20));
     snd_Fade_Destroy_Fade(v29);
   }
   v22 = *(_QWORD*)(a1 + 248);

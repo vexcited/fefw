@@ -1746,10 +1746,12 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
       LODWORD(a8) = -1102263091;
       v68 = v64 + COERCE_FLOAT(*(_QWORD*)(a1 + 160));
       if (v68 <= 0x1.99999a0000000p-3f) {
-        *(float*)&a7 = v68;
+        a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v68)));
       }
       else {
-        *(float*)&a7 = 0x1.99999a0000000p-3f;
+        a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(0x1.99999a0000000p-3f)));
       }
       v69 = v67 + COERCE_FLOAT(HIDWORD(*(_QWORD*)(a1 + 160)));
       if (v68 >= -0x1.99999a0000000p-3f) {
@@ -2297,20 +2299,22 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
       LODWORD(v115) = COERCE_UNSIGNED_INT((float)(0x1.4000000000000p+2f));
       v218 = 0;
       v219 = 0;
-      LODWORD(a9) = -996147200;
+      a9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(-996147200));
       v220 = 0x1.0000000000000p+12f;
       *(float*)&a6 =
           (float)((float)((float)(v157 + 256) * 0x1.4000000000000p+2f) +
                   0x1.4000000000000p+1f) +
           -0x1.4000000000000p+10f;
-      *(float*)&a10 =
-          (float)((float)((float)(v181 | 0x100) * 0x1.4000000000000p+2f) +
-                  0x1.4000000000000p+1f) +
-          -0x1.4000000000000p+10f;
-      *(float*)&a7 =
-          (float)((float)((float)(v119 + 256) * 0x1.4000000000000p+2f) +
-                  0x1.4000000000000p+1f) +
-          -0x1.4000000000000p+10f;
+      a10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)((float)((float)((float)(v181 | 0x100) *
+                                                0x1.4000000000000p+2f) +
+                                        0x1.4000000000000p+1f) +
+                                -0x1.4000000000000p+10f)));
+      a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)((float)((float)((float)(v119 + 256) * 0x1.4000000000000p+2f) +
+                          0x1.4000000000000p+1f) +
+                  -0x1.4000000000000p+10f)));
       a8 = a6;
       *((float*)&a8 + 1) = *(float*)&a7;
       do {

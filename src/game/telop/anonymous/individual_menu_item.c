@@ -709,7 +709,8 @@ void IndividualMenuItem_Unknown72(__int64 a1)
       GaugeUtil_1750310(v3, 1);
     }
   }
-  LODWORD(v2) = *(_DWORD*)(a1 + 88);
+  v2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 88)));
   v5 = *(_DWORD*)(a1 + 84) == 2 || *(float*)&v2 < 0x1.0000000000000p+3f;
   if (!v5 &&
       ((*(__int64 (**)(__int64, long double))(*(_QWORD*)a1 + 584LL))(a1, v2) &

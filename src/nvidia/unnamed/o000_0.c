@@ -1555,7 +1555,8 @@ __int64 CudaDriverHr_c16a0(__int64 a1, long double a2)
   if (v7 > *(_DWORD*)(a1 + 124)) {
     return 0;
   }
-  *(_QWORD*)&a2 = *(_QWORD*)(a1 + 104);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 + 104)));
   while (1) {
     *(int32x2_t*)&a2 =
         vmax_s32(vshr_n_s32(*(int32x2_t*)&a2, 1u), (int32x2_t)0x100000001LL);
@@ -1605,7 +1606,8 @@ __int64 CudaDriverHr_c1920(__int64 a1, long double a2)
       return 0;
     }
   }
-  *(_QWORD*)&a2 = *(_QWORD*)(a1 + 104);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 + 104)));
   while (1) {
     *(int32x2_t*)&a2 =
         vmax_s32(vshr_n_s32(*(int32x2_t*)&a2, 1u), (int32x2_t)0x100000001LL);
@@ -1697,7 +1699,8 @@ __int64 CudaDriverHr_c1e40(__int64 a1, long double a2)
   if (v2 > *(_DWORD*)(a1 + 124)) {
     return 0;
   }
-  *(_QWORD*)&a2 = *(_QWORD*)(a1 + 104);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 + 104)));
   while (1) {
     *(int32x2_t*)&a2 =
         vmax_s32(vshr_n_s32(*(int32x2_t*)&a2, 1u), (int32x2_t)0x100000001LL);

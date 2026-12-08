@@ -102,7 +102,7 @@ extern __int64* NgxData_952b20[10];
 extern __int64* NgxData_952b28[9];
 extern __int64* NgxData_952b30[8];
 extern __int64* NgxData_952b38[7];
-long double fminf_plt(float, long double);
+long double fminf_plt(float, float);
 void __attribute__((noreturn)) NgxRoutine_27cf0();
 void __attribute__((noreturn)) nvidia_dlss_rel_source_common_33410();
 __int64 nvidia_dlss_rel_source_features_dlaa_5ea70(__int64 a1);
@@ -844,13 +844,17 @@ __int64 nvidia_dlss_rel_source_features_dlaa_624d0(_QWORD* a1, __int64 a2,
     if ((*(unsigned int (**)(__int64, _QWORD))(*(_QWORD*)v14 + 240LL))(
             v14, a1[36]) == 0) {
       v32 = v17;
-      *(_QWORD*)&v19 = 0x4200000042000000LL;
+      v19 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned long long)(0x4200000042000000LL));
       v20 = fminf_plt(
-          ceilf((float)((float)v15 / (float)v12) * 0x1.0000000000000p+5f), v19);
-      *(_QWORD*)&v21 = 0x4200000042000000LL;
+          ceilf((float)((float)v15 / (float)v12) * 0x1.0000000000000p+5f),
+          COERCE_AS(float, v19));
+      v21 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned long long)(0x4200000042000000LL));
       v22 = *(float*)&v20 + 0x1.8000000000000p+2f;
       v23 = fminf_plt(
-          ceilf((float)((float)v16 / (float)v13) * 0x1.0000000000000p+5f), v21);
+          ceilf((float)((float)v16 / (float)v13) * 0x1.0000000000000p+5f),
+          COERCE_AS(float, v21));
       v24 = *(_DWORD*)(a4 + 512);
       v25 = *(_DWORD*)(a4 + 516);
       v26 = v34_.v51;
@@ -876,7 +880,8 @@ __int64 nvidia_dlss_rel_source_features_dlaa_624d0(_QWORD* a1, __int64 a2,
       v34_.v34[3] = 0x1.0000000000000p+0f / (float)v25;
       v34_.v37 = 0x1.0000000000000p+0f / v34_.v35;
       v34_.v38 = 0x1.0000000000000p+0f / v34_.v36;
-      LODWORD(v23) = *(_DWORD*)(v33 + 72);
+      v23 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(v33 + 72)));
       v30 = v34_.v51[44];
       v34_.v46 = 953267991;
       v34_.v44 = LODWORD(v23);

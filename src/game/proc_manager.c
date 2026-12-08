@@ -37,7 +37,7 @@ game_ProcManager_FindByClass_game_character_EvaporatorImpl_alt1() __asm__(
 __attribute__((swiftcall)) void game_10f8f00(PSEUDO_X8, unsigned __int8*, char);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64 Camera_7c04c0(__int64, __int128*);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);

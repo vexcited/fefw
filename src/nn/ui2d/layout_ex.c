@@ -513,8 +513,9 @@ LABEL_30:
     }
     v52_.v52 = 0;
     v52_.v53 = nullptr;
-    *(float*)&v38 = Layout_57d260((__int64)&v52_.v52, (__int64)v25, v37, v36,
-                                  (float*)(a4 + 76));
+    v38 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(Layout_57d260((__int64)&v52_.v52, (__int64)v25,
+                                            v37, v36, (float*)(a4 + 76)))));
     if ((*(_DWORD*)(a6 + 148) & 0x80000000) != 0) {
       v49 = (unsigned int)v52_.v52;
       if ((int)v52_.v52 >= 1) {

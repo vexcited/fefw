@@ -1707,7 +1707,9 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v103 = v162 * v205;
           }
           else {
-            LODWORD(v102) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+            v102 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                    (float)(0x1.0000000000000p+0f))));
             v103 = 0x0.0p+0f;
             v104 = 0x0.0p+0f;
             v105 = 0x0.0p+0f;
@@ -2054,7 +2056,8 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
       v31 = *(float*)&v30 < 0x0.0p+0f;
       v227 = v88;
       if (*(float*)&v30 < 0x0.0p+0f) {
-        *(float*)&v30 = -*(float*)&v30;
+        v30 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(-*(float*)&v30)));
       }
       v32 = v28 * *v24;
       v33 = v28 * v24[1];
@@ -2188,7 +2191,8 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
         v141 = *(float*)&v140 < 0x0.0p+0f;
         if (*(float*)&v140 < 0x0.0p+0f) {
-          *(float*)&v140 = -*(float*)&v140;
+          v140 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(-*(float*)&v140)));
         }
         v142 = v138 * *v136;
         v143 = v138 * v136[1];

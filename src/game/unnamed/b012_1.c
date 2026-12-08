@@ -5140,7 +5140,7 @@ __int64 GameHr_e422a0(__int64 a1, long double a2, long double a3, float a4)
   __int64 v36;
 
   v4 = *(float*)&a3;
-  LODWORD(a3) = 0;
+  a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(0));
   DWORD1(a3) = LODWORD(a2);
   v7 = GameRoutine_e406e0(a1, 2, a2, a3);
   v8 = *(_QWORD*)(a1 + 16);

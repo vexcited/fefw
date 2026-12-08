@@ -3248,7 +3248,7 @@ __int64 CharacterBuilder_Unknown5(__int64 a1)
       else {
         v30 = v9;
       }
-      *(_QWORD*)&v27 = 0;
+      v27 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       *(float*)&v22 =
           CharacterAnimator_1079580(*(_QWORD*)(a1 + 72), v29, v27, v28, v30),
       v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v0", "=w"));

@@ -591,7 +591,8 @@ __int64 VectorGraphicsShapePathRect_Unknown13(float* a1, double** a2, int* a3,
     if (v48 > v47) {
       v48 = a1[13] * 0x1.0000000000000p-1f;
     }
-    *(float*)&a7 = (float)(v46 - v48) + a1[10];
+    a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)((float)(v46 - v48) + a1[10])));
     *(_DWORD*)v45 = LODWORD(a7);
     *((float*)(*a2)++ + 1) = v44 - (float)(v47 - v48);
     v49 = *a3 + 1;
@@ -609,7 +610,9 @@ __int64 VectorGraphicsShapePathRect_Unknown13(float* a1, double** a2, int* a3,
     v16 = v49 - v8;
   }
   else {
-    *(double*)&a7 = VectorGraphicsShapePathRect_5a5320(a1, a2, a3);
+    a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+        unsigned long long,
+        (double)(VectorGraphicsShapePathRect_5a5320(a1, a2, a3))));
     v16 = *a3 - v8;
     if ((*(_WORD*)(*((_QWORD*)a1 + 4) + 4LL) & 2) != 0) {
       *(float32x2_t*)&a7 = COERCE_AS(float32x2_t, LANES64(*(v9)).n64_u64[0]);

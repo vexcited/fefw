@@ -22,11 +22,11 @@ __int64 SystemMenuItem_RetirePart3_Unknown25(__int64 a1);
 __int64 game_879610(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_dbce10(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_212c6a0[3];
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64
 game_map_anonymous_SystemMenuItem_RetirePart3_ACall_closure_Invoke(__int64 a1);
 

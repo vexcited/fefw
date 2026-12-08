@@ -72,12 +72,12 @@ __attribute__((swiftcall)) void
     game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 EmptyShopMenuItem_Buy_186b2c0(__int64*);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 game_TransporterConst_List_instance__ptr[6];

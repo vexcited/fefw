@@ -272,7 +272,7 @@ float GameHr_d14710(__int64);
 float GameHr_d1fae0(_QWORD);
 float GameRoutine_d1fae0_alt1() __asm__("GameHr_d1fae0");
 float Unit_6c7fa0(__int64, __int64);
-float atan2f(long double, float);
+float atan2f(float, float);
 float cosf(float);
 float fmodf_alt1(float, float) __asm__("fmodf");
 float game_ede020(_QWORD*);
@@ -3344,15 +3344,17 @@ __int64 game_zview_d13880(__int64 a1, float* a2, long double a3)
   v4 = *a2;
   v3 = a2[1];
   v6 = (float)(PSEUDO_UNFUSED(v3 * v3)) + (float)(v4 * v4);
-  *(_QWORD*)&a3 = 0;
+  a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   if (v6 > 0x0.0p+0f) {
     if (v4 != 0x0.0p+0f || v3 != 0x0.0p+0f) {
       v7 = sqrtf(v6);
       v4 = v4 / v7;
       v3 = v3 / v7;
     }
-    *(float*)&a3 = v4;
-    *(float*)&a3 = atan2f(a3, v3);
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v4)));
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(atan2f(COERCE_AS(float, a3), v3))));
   }
   v8 = **(float**)(*(_QWORD*)(a1 + 8) + 144LL);
   if (*(_QWORD*)(a1 + 856) != 0) {
@@ -3364,7 +3366,7 @@ __int64 game_zview_d13880(__int64 a1, float* a2, long double a3)
       v10 = LODWORD(a3);
       (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
       std___1___shared_weak_count___release_weak(v9);
-      LODWORD(a3) = v10;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v10));
     }
   }
   v11 = *(int8x16_t**)(a1 + 488);
@@ -5192,7 +5194,8 @@ __int64 game_zview_d1e580(__int64 result, long double a2)
   *(_DWORD*)(result + 952) = v2;
   LOBYTE(v2) = *(_BYTE*)(result + 876);
   *(_DWORD*)(result + 940) = v3;
-  LODWORD(a2) = *(_DWORD*)(result + 868);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(result + 868)));
   *(_BYTE*)(result + 956) = v2;
   v5 = *(_DWORD*)(result + 848);
   *(_DWORD*)(result + 944) = LODWORD(a2);
@@ -5202,7 +5205,8 @@ __int64 game_zview_d1e580(__int64 result, long double a2)
   *(_BYTE*)(result + 936) = *(_BYTE*)(result + 860);
   v6 = *(_QWORD*)(result + 1160);
   if (v6 != 0) {
-    LODWORD(a2) = *(_DWORD*)(*(_QWORD*)(v6 + 928) + 92LL);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*(
+        _DWORD*)(*(_QWORD*)(v6 + 928) + 92LL)));
     *(_BYTE*)(result + 1124) = 1;
     *(_DWORD*)(result + 1120) = LODWORD(a2);
   }
@@ -5350,13 +5354,15 @@ LABEL_24:
     case 1:
       v41 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 992, 16, 0);
-      *(double*)&a2 = game_zview_d209a0(v41);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+          unsigned long long, (double)(game_zview_d209a0(v41))));
       v42 = GameData_212edb8[0];
       break;
     case 2:
       v41 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 1136, 16, 0);
-      *(double*)&a2 = game_zview_d209a0(v41);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+          unsigned long long, (double)(game_zview_d209a0(v41))));
       *(_QWORD*)(v41 + 996) = 0x3F8000003C23D70ALL;
       *(_QWORD*)(v41 + 1004) = 0;
       *(_QWORD*)(v41 + 1012) = 0x3F8000003F800000LL;
@@ -5381,7 +5387,8 @@ LABEL_24:
     case 3:
       v41 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 1008, 16, 0);
-      *(double*)&a2 = game_zview_d209a0(v41);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+          unsigned long long, (double)(game_zview_d209a0(v41))));
       v42 = GameData_212edc8[0];
       *(_BYTE*)(v41 + 992) = 0;
       break;
@@ -5394,7 +5401,8 @@ LABEL_24:
     if (v40 == 6) {
       v41 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 1040, 16, 0);
-      *(double*)&a2 = game_zview_d209a0(v41);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+          unsigned long long, (double)(game_zview_d209a0(v41))));
       v42 = GameData_212edd8[0];
       *(_BYTE*)(v41 + 992) = 0;
       *(_QWORD*)(v41 + 1008) = 0;
@@ -5407,7 +5415,8 @@ LABEL_24:
       }
       v41 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 992, 16, 0);
-      *(double*)&a2 = game_zview_d209a0(v41);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+          unsigned long long, (double)(game_zview_d209a0(v41))));
       v42 = GameData_212ede8[0];
     }
     goto LABEL_40;
@@ -5415,7 +5424,8 @@ LABEL_24:
   if (v40 != 4) {
     v41 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          992, 16, 0);
-    *(double*)&a2 = game_zview_d209a0(v41);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+        unsigned long long, (double)(game_zview_d209a0(v41))));
     v42 = GameData_212ede0[0];
   LABEL_40:
     *(_QWORD*)v41 = v42 + 2;
@@ -5423,7 +5433,8 @@ LABEL_24:
   }
   v41 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        1328, 16, 0);
-  *(double*)&a2 = game_zview_d209a0(v41);
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+      unsigned long long, (double)(game_zview_d209a0(v41))));
   *(_BYTE*)(v41 + 1060) = 1;
   v43 = GameData_212edd0[0];
   *(_QWORD*)(v41 + 992) = 0;
@@ -6074,7 +6085,8 @@ LABEL_57:
   }
   wld_a7fda0_alt1((__int64)&a1[1], v102);
   if (v100 > 0x0.0p+0f && v100 < 0x1.0000000000000p+0f) {
-    *(float*)&v103 = v100;
+    v103 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v100)));
     wld_a7fed0(a1 + 1, (__int64)&a1[26], v101, v103, v100);
   }
   if (!(v100 < 0x1.0000000000000p+0f)) {
@@ -6444,7 +6456,8 @@ void game_zview_d1ff20(float32x4_t* a1, unsigned __int64* a2, char a3)
   v9 = v25_.v25;
   v10 = *(_DWORD*)(v8 + 40);
   HIDWORD(v25_.v27) = *(_DWORD*)(v8 + 36);
-  LODWORD(v11) = *(_DWORD*)(v8 + 44);
+  v11 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v8 + 44)));
   *(_BYTE*)(v25_.v25 + 64) = *(_BYTE*)(v8 + 52);
   LODWORD(v8) = LANES128(a1[65]).n128_u32[2];
   v25_.v29 = __PAIR64__(LODWORD(v11), v10);
@@ -6751,7 +6764,8 @@ void game_zview_d20430(float32x4_t* a1, unsigned __int64* a2, char a3)
   game_zview_d1fdc0((void*)((__int64)&v25_.v25), (__int64)a1);
   BYTE4(v25_.v30) = 0;
   LODWORD(v25_.v27) = 6;
-  LODWORD(v8) = *(_DWORD*)(*a2 + 40);
+  v8 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(*a2 + 40)));
   v9 = *(_DWORD*)(*a2 + 44);
   LOBYTE(v25_.v28) = 1;
   v10 = LANES128(a1[65]).n128_i32[2];
@@ -8557,7 +8571,8 @@ void game_zview_d32f80(__int64 a1, double a2, double a3, long double a4,
     v28 = 0;
     goto LABEL_140;
   }
-  LODWORD(a4) = COERCE_UNSIGNED_INT((float)(0x1.e000000000000p+2f));
+  a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+      (float)(0x1.e000000000000p+2f))));
   v28 = 0;
   v40 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 16LL);
   v41 = *(float*)(v40 + 292);
@@ -11308,8 +11323,9 @@ __int64 game_zview_d57520(__int64 result, __int64 a2, char a3, float32x4_t* a4)
                   }
                   v21 = *(long double*)&GameData_1a83610;
                   v24_.v24 = GameData_1a83610;
-                  LODWORD(v21) =
-                      COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+                  v21 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                          (float)(0x1.0000000000000p+0f))));
                   result =
                       X8CALL_X0(__int64, game_108dd30((void*)x8_handle_, result,
                                                       (__int64)v20, v11, v12,

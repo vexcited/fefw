@@ -640,7 +640,7 @@ int memcmp(__int64, __int64, unsigned __int64);
 int sprintf(__int64, const char*, ...);
 int strcmp(const char*, const char*);
 int strncmp(const char*, const char*, unsigned __int64);
-long double asin(long double);
+long double asin(double);
 long double atan2(double, double);
 unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 unsigned __int64 Manager_6326c0(__int64*, const char*);
@@ -20982,27 +20982,38 @@ __attribute__((swiftcall)) void game_f30a90(PSEUDO_X8 x8_, float32x4_t* a1)
                       -0x1.0000000000000p+1 +
                   0x1.0000000000000p+0);
   *((_QWORD*)&v61 + 1) = LANES128(v94).n128_u64[1];
-  *(float*)&v62 = *(double*)&v62;
+  v62 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(double*)&v62)));
   v88 = v62;
-  *(float*)&v62 = vmuls_lane_f32(-LANES128(v94).n128_f32[0], v94, 2);
+  v62 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(vmuls_lane_f32(-LANES128(v94).n128_f32[0], v94, 2))));
   *(_QWORD*)&v61 = -0x1.0000000000000p+0;
-  *(double*)&v62 =
-      (double)(float)(*(float*)&v62 +
-                      (float)(*(float*)&v41 * LANES128(v94).n128_f32[3])) +
-      (double)(float)(*(float*)&v62 +
-                      (float)(*(float*)&v41 * LANES128(v94).n128_f32[3]));
+  v62 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+      unsigned long long,
+      (double)((double)(float)(*(float*)&v62 +
+                               (float)(*(float*)&v41 *
+                                       LANES128(v94).n128_f32[3])) +
+               (double)(float)(*(float*)&v62 +
+                               (float)(*(float*)&v41 *
+                                       LANES128(v94).n128_f32[3])))));
   if (*(double*)&v62 > 0x1.0000000000000p+0) {
-    *(double*)&v62 = 0x1.0000000000000p+0;
+    v62 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+        unsigned long long, (double)(0x1.0000000000000p+0)));
   }
   if (*(double*)&v62 < -0x1.0000000000000p+0) {
-    *(double*)&v62 = -0x1.0000000000000p+0;
+    v62 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+        unsigned long long, (double)(-0x1.0000000000000p+0)));
   }
-  v63 = asin(v62);
-  *(float*)&v63 = *(double*)&v63;
+  v63 = asin(COERCE_AS(double, v62));
+  v63 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(double*)&v63)));
   v84 = LODWORD(v63);
-  *(float*)&v63 =
-      vmuls_lane_f32(LANES128(v94).n128_f32[0],
-                     COERCE_AS(float32x2_t, LANES128(v94).n128_u64[0]), 1);
+  v63 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(vmuls_lane_f32(LANES128(v94).n128_f32[0],
+                             COERCE_AS(float32x2_t, LANES128(v94).n128_u64[0]),
+                             1))));
   v64 = atan2((double)(float)(*(float*)&v63 +
                               (float)(v59 * LANES128(v94).n128_f32[3])) +
                   (double)(float)(*(float*)&v63 +
@@ -21011,7 +21022,8 @@ __attribute__((swiftcall)) void game_f30a90(PSEUDO_X8 x8_, float32x4_t* a1)
                       -0x1.0000000000000p+1 +
                   0x1.0000000000000p+0);
   v65 = *(float32x4_t*)&v88;
-  *(float*)&v64 = *(double*)&v64;
+  v64 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(double*)&v64)));
   LANES128(v65).n128_u32[1] = v84;
   LANES128(v65).n128_u32[2] = LODWORD(v64);
   result = vmulq_f32(v65, vdupq_n_s32(0x42652EE1u));
@@ -26325,11 +26337,11 @@ void game_11cb1c0(__int64 a1, long double a2)
   if (v2 == nullptr) {
     return;
   }
-  LODWORD(a2) = v2[13];
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v2[13]));
   v146 = a2;
-  LODWORD(a2) = v2[14];
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v2[14]));
   v145 = a2;
-  LODWORD(a2) = v2[15];
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v2[15]));
   v4 = *(_QWORD*)(a1 + 56);
   v144 = a2;
   if (v4 != 0) {

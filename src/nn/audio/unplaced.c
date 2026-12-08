@@ -5893,12 +5893,13 @@ __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
     }
   }
   else {
-    *(_QWORD*)&a5 = 0.5;
+    a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0.5));
     *v11 = (*a2 + a2[(int)v7]) * 0.5;
-    *(double*)&a6 = (*a2 - a2[(int)v7]) * 0.5;
+    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+        unsigned long long, (double)((*a2 - a2[(int)v7]) * 0.5)));
     v11[1] = *(double*)&a6;
     if ((int)v7 >= 4) {
-      *(_QWORD*)&a6 = -0.5;
+      a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(-0.5));
       v34 = &a2[(int)v7 - 1];
       v35 = (__int64)(int)(v7 + ((unsigned int)v7 >> 31)) >> 1;
       v36 = (unsigned int)v7 >> 2;

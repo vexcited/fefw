@@ -157,9 +157,10 @@ void ActionDamageWait_Unknown7(__int64 a1)
     v35 = *(_DWORD*)(v2 + 96);
     __asm__ volatile("" ::"r"(v35));
     if ((v1 & 0x180) == 0 && (v35 & 0xFFFFFFFE) != 2) {
-      *(float*)&v5 =
-          X8CALL_S0(float, game_combat_10690a0((void*)((__int64)&v34),
-                                               *(_QWORD*)(v2 + 808)));
+      v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(X8CALL_S0(float, game_combat_10690a0(
+                                                     (void*)((__int64)&v34),
+                                                     *(_QWORD*)(v2 + 808))))));
       if (GameData_21ec7b0 == 0 ||
           (v6 = *(_QWORD*)(GameData_21ec7b0 + 8)) == 0 ||
           (~*(_DWORD*)(v6 + 112) & 0x28000) != 0) {

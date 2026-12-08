@@ -126,7 +126,8 @@ __int64 EmitterSet_5b58c0(__int64 result, unsigned int a2, char a3,
           (*(_DWORD*)(v16 + 40) | *(_DWORD*)(v10 + 604)) != 0) {
         break;
       }
-      *(float*)&a5 = v7 + *(float*)(v16 + 68);
+      a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v7 + *(float*)(v16 + 68))));
       *(_DWORD*)(v16 + 68) = LODWORD(a5);
       ++*(_DWORD*)(v10 + 380);
       v15 |= *(unsigned __int8*)(v16 + 1532);

@@ -438,7 +438,8 @@ float nn_audio_server_23bac0()
         LABEL_41:
           v66 = (float)v45;
         LABEL_43:
-          *(float*)&v4 = v66 * *(float*)(v39 + 64);
+          v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(v66 * *(float*)(v39 + 64))));
           *(_DWORD*)(v41 + 4) = (unsigned int)*(float*)&v4;
           *(_DWORD*)(v39 + 36) += (unsigned int)*(float*)&v4;
           return *(float*)&v4;

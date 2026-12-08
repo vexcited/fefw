@@ -58,7 +58,7 @@ _QWORD* map_snd_WaitSe(__int64 a1);
 __int64 as_string_c_str(_QWORD);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __attribute__((swiftcall)) void map_snd_PlaySe(PSEUDO_X8 x8_, __int64 a1,
                                                unsigned int a2);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");

@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, __int64, __int64,
                                            __int64);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64* game_map_InfoCursorBottomImpl_CreateModel(__int64*, unsigned int);
 __int64* GameHr_1141380(__int64* result, __int64*);
 __int64* game_UnitPool_Get(_BYTE*);
@@ -54,7 +54,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strlen(_QWORD);
 __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_212c540;

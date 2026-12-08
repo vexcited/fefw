@@ -31,7 +31,7 @@ __attribute__((swiftcall)) void snd_a307a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
                                            long double);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64*
 _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm24ELm8EEENS_9allocatorIS3_EEE8__appendEm(
     __int64* result, unsigned __int64);
@@ -136,7 +136,7 @@ __int64 MapTransition_823980(_QWORD, _QWORD);
 __int64 Situation_7647e0(_QWORD, _QWORD);
 __int64 TelopParts_17ccc20(_QWORD, _QWORD, _QWORD);
 __int64 Trick_7ca860(_QWORD);
-__int64 UnitActor_81ab40(_QWORD, long double, double);
+__int64 UnitActor_81ab40(_QWORD, float, float);
 __int64 UnitConst_8f7920(__int64, __int64);
 __int64 UnitItemList_713480(unsigned __int16*);
 __int64 UnitSkillList_84cc00(_QWORD, _QWORD, _QWORD);
@@ -223,7 +223,7 @@ __int64 strcmp(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 strstr(_QWORD, _QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 snd_Fade_Fade_10cb00(__int64, unsigned __int8*);
 bool GameHr_7fcd20(__int64, __int64);
 bool GameHr_800de0(__int64, unsigned __int8);
@@ -7852,21 +7852,25 @@ _QWORD* game_741260(_QWORD* result, const char* a2, int a3)
           if (v31 > 5) {
             if (*(unsigned __int8*)(v26 + 57) > 8u) {
               if (v31 == 9) {
-                LODWORD(v30) = 1124532224;
+                v30 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(1124532224));
                 goto LABEL_40;
               }
               if (v31 == 12) {
-                LODWORD(v30) = 1110704128;
+                v30 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(1110704128));
                 goto LABEL_40;
               }
             }
             else {
               if (v31 == 6) {
-                LODWORD(v30) = 1134395392;
+                v30 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(1134395392));
                 goto LABEL_40;
               }
               if (v31 == 8) {
-                LODWORD(v30) = 1119092736;
+                v30 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(1119092736));
                 goto LABEL_40;
               }
             }
@@ -7910,21 +7914,24 @@ _QWORD* game_741260(_QWORD* result, const char* a2, int a3)
                 }
                 goto LABEL_14;
               }
-              LODWORD(v30) = 1127481344;
+              v30 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(1127481344));
             LABEL_40:
-              UnitActor_81ab40(v28, v30, 0.0);
+              UnitActor_81ab40(v28, COERCE_AS(float, v30), 0.0);
               goto LABEL_41;
             }
             if (v31 == 2) {
-              LODWORD(v30) = 1132920832;
+              v30 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(1132920832));
               goto LABEL_40;
             }
             if (v31 == 3) {
-              LODWORD(v30) = 1130430464;
+              v30 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(1130430464));
               goto LABEL_40;
             }
           }
-          *(_QWORD*)&v30 = 0;
+          v30 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
           goto LABEL_40;
         }
       }
@@ -8930,13 +8937,14 @@ __int64 game_809dc0(__int64 a1, _QWORD* a2, long double a3)
 
   v3 = LODWORD(a3);
   v6 = a1 + ((unsigned __int64)*(unsigned __int8*)(a1 + 480) << 6);
-  LODWORD(a3) = *(_DWORD*)(v6 + 172);
+  a3 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v6 + 172)));
   v7 = (__int64*)(v6 + 160);
   if (*(float*)&a3 == *(float*)(v6 + 168)) {
     *(__n128*)&a3 = ((__n128 (*)(__int64)) * (_QWORD*)(*v7 + 16))(v6 + 160);
-    LODWORD(a3) = DWORD3(a3);
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(a3)));
     if (*((float*)&a3 + 3) == 0x0.0p+0f) {
-      *(_QWORD*)&v10 = *a2;
+      v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(*a2));
       LANES64(v8).n64_u64[0] = a2[1];
       v9 = *((unsigned __int8*)v7 + 24);
       LANES64(v8).n64_f32[1] = vmuls_lane_f32(0x0.0p+0f, v8, 1);
@@ -9075,7 +9083,8 @@ void game_80a2a0(float a1)
         v11 = *(long double*)(v10 + 48);
       }
       v13 = v11;
-      *(float*)&v11 = a1;
+      v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(a1)));
       game_809dc0(v1, &v13, v11),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -9148,7 +9157,8 @@ __int64 game_80a680(__int64 result, __n128 a2)
         v6 = *(long double*)(v5 + 48);
       }
       v7 = v6;
-      *(float*)&v6 = v3;
+      v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v3)));
       return game_809dc0(v2, &v7, v6);
     }
     else {
@@ -9167,7 +9177,8 @@ __int64 game_80a760(int a1, long double a2)
 
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    *(float*)&a2 = (float)a1 / 0x1.f400000000000p+9f;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)((float)a1 / 0x1.f400000000000p+9f)));
     return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, a2);
   }
   return result;
@@ -9181,7 +9192,8 @@ __int64 game_80a790(int a1, long double a2)
 
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    *(float*)&a2 = (float)a1 / 0x1.f400000000000p+9f;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)((float)a1 / 0x1.f400000000000p+9f)));
     return game_809dc0(game_ProcFadeView_instance_, GameData_212c958, a2);
   }
   return result;
@@ -9737,7 +9749,7 @@ __attribute__((swiftcall)) void game_810a70(PSEUDO_X8 x8_, __int64 result,
         if (((1 << v6) & 0x36) != 0) {
           if (*a2 == 86 && a2[1] == 95) {
             v11 = *game_sound_g_game_sound_ptr[0];
-            *(__n128*)&v12 = snd_Fade_Fade_10c830(v19, v8);
+            *(__n128*)&v12 = snd_Fade_Fade_10c830(v19, COERCE_AS(float, v8));
             snd_a307a0((void*)(v20), v11, a2, v19, v12);
             _ZN3snd3fnd10WeakHandleaSERKS1_(a3, v20);
             snd_Fade_Destroy_Fade(v19);
@@ -9750,7 +9762,7 @@ __attribute__((swiftcall)) void game_810a70(PSEUDO_X8 x8_, __int64 result,
             }
           }
           else {
-            snd_Fade_Fade_10c830(v19, v8);
+            snd_Fade_Fade_10c830(v19, COERCE_AS(float, v8));
             snd_play_ff2d0((void*)(v20), a2, a2, v19, 0, 65537, 0, 0.0, 1.0);
             _ZN3snd3fnd10WeakHandleaSERKS1_(a3, v20);
             snd_Fade_Destroy_Fade(v19);
@@ -9764,7 +9776,7 @@ __attribute__((swiftcall)) void game_810a70(PSEUDO_X8 x8_, __int64 result,
         }
         else if (v6 == 3) {
           v15 = *game_sound_g_game_sound_ptr[0];
-          *(__n128*)&v16 = snd_Fade_Fade_10c830(v19, v8);
+          *(__n128*)&v16 = snd_Fade_Fade_10c830(v19, COERCE_AS(float, v8));
           snd_a306d0((void*)(v20), v15, a2, v19, v16);
           _ZN3snd3fnd10WeakHandleaSERKS1_(a3, v20);
           snd_Fade_Destroy_Fade(v19);

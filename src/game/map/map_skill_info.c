@@ -45,15 +45,15 @@ __int64 MapSkillInfo_17cf0c0(__int64 a1, _QWORD* a2);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
-                                                 _QWORD, double, float);
+                                                 _QWORD, float, float);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 game_map_17cece0(__int64, __int64, char, char, __int64);
 __int64 game_map_18c63a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6fb960(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64* GameData_212d1e0[2];
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_21ed098;

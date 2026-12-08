@@ -8,11 +8,11 @@ __int64 game_facility_ShopSelectMenu_RCall_lambda0_Invoke(__int64 a1,
                                                           _QWORD* a2);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameRoutine_15dff80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_UnitUtil_GetNext(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*GameData_20f7540[])();
 extern __int64 (*GameData_20f75c0[])();
 __int64 game_facility_ShopSelectMenu_LCall(_QWORD* a1);

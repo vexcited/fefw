@@ -250,9 +250,11 @@ LABEL_10:
         v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(__n128, "v0", "=w"));
         v10 = v38;
         v12 = vsubq_f32(*(float32x4_t*)&v38, v37);
-        *(float*)&v10 =
-            vmuls_lane_f32(LANES128(v12).n128_f32[2], v12, 2) +
-            (float)(LANES128(v12).n128_f32[0] * LANES128(v12).n128_f32[0]);
+        v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(vmuls_lane_f32(LANES128(v12).n128_f32[2], v12, 2) +
+                    (float)(LANES128(v12).n128_f32[0] *
+                            LANES128(v12).n128_f32[0]))));
         if (!(*(float*)&v10 < 0x1.0000000000000p-4f)) {
           v13 = 0x0.0p+0f;
           if (LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, 1065353216LL),

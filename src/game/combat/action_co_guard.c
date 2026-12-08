@@ -58,9 +58,11 @@ float ActionCoGuard_Unknown5(__int64 a1)
   *(int32x2_t*)&v6 = vzip1_s32(*(int32x2_t*)&v8, *(int32x2_t*)&v6);
   v37 = *(_QWORD*)&v6;
   v5 = v4 - *(float*)(v2 + 44);
-  *(float*)&v6 = *(float*)&v8 - *(float*)(v2 + 40);
+  v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(float*)&v8 - *(float*)(v2 + 40))));
   v7 = (float)(v5 * v5) + (float)(*(float*)&v6 * *(float*)&v6);
-  *(float*)&v8 = sqrtf(v7);
+  v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(sqrtf(v7))));
   if (!(v7 < 0x1.0000000000000p-23)) {
     v10 = *(float*)&v6 * (float)(1.0 / *(float*)&v8);
     v9 = v5 * (float)(1.0 / *(float*)&v8);
@@ -69,10 +71,11 @@ float ActionCoGuard_Unknown5(__int64 a1)
     v9 = 1.0;
     v10 = 0.0;
   }
-  *(float*)&v6 =
-      (float)(v9 * *(float*)(v2 + 52)) + (float)(*(float*)(v2 + 48) * v10);
+  v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)((float)(v9 * *(float*)(v2 + 52)) +
+                            (float)(*(float*)(v2 + 48) * v10))));
   v11 = *(float*)&v8 < 3.0;
-  LODWORD(v8) = -1084479242;
+  v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(-1084479242));
   v11 = v11 && *(float*)&v6 < -0x1.b851ec0000000p-1;
   if (v11) {
     v24 = *(_QWORD*)(v2 + 808);

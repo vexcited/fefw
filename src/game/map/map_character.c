@@ -608,7 +608,9 @@ LABEL_17:
 LABEL_73:
   if (*(_QWORD*)(v33 + 8LL * *((int*)v45 + 5)) != 0) {
   LABEL_72:
-    LODWORD(v28) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+    v28 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(-0x1.0000000000000p+0f))));
     CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)(v5 + 16) + 72LL), v24, v28,
                               -0x1.0000000000000p+0f, 0x1.0000000000000p+0f);
   }

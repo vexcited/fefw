@@ -157,7 +157,7 @@ __int64 GameRoutine_12370c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_127be60(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1566d90(_QWORD, _QWORD);
 __int64 GameRoutine_1567000(_QWORD, _QWORD);
-__int64 GameRoutine_1828ef0(void);
+__int64 GameRoutine_1828ef0(__int64, __int64);
 __int64 GameRoutine_183e450(void);
 __int64 GameRoutine_1a09c50(_QWORD);
 __int64 GameRoutine_1a09c70(_QWORD);
@@ -202,7 +202,7 @@ __int64 GameRoutine_6dd190(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6ddb60(_QWORD);
 __int64 GameRoutine_6ddce0(__int64);
 __int64 GameRoutine_6e0810(__int64 result);
-__int64 GameRoutine_6e31a0(void);
+__int64 GameRoutine_6e31a0(__int64, __int64, char);
 __int64 GameRoutine_6e36c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_6e3b50(_QWORD, _QWORD);
 __int64 GameRoutine_6e4890(int*, int*, int*, _QWORD*);
@@ -250,7 +250,7 @@ __int64 GameRoutine_7450c0(__int64);
 __int64 GameRoutine_7456c0(__int64 result, _DWORD*);
 __int64 GameRoutine_745a40(__int64);
 __int64 GameRoutine_745e80(__int64);
-__int64 GameRoutine_746f00(void);
+__int64 GameRoutine_746f00(__int64);
 __int64 GameRoutine_747060(__int64);
 __int64 GameRoutine_747180(__int64);
 __int64 GameRoutine_747b10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -296,9 +296,9 @@ __int64 GameRoutine_7c6120(_QWORD);
 __int64 GameRoutine_7c9f00(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_7fc7e0(_QWORD, _QWORD);
 __int64 GameRoutine_808760(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_81aee0(_QWORD, double);
+__int64 GameRoutine_81aee0(_QWORD, float);
 __int64 GameRoutine_81b5a0(_QWORD, _QWORD, float);
-__int64 GameRoutine_81cf00(float);
+__int64 GameRoutine_81cf00(__int64, float);
 __int64 GameRoutine_8206b0(_QWORD);
 __int64 GameRoutine_821840(_QWORD);
 __int64 GameRoutine_8224a0(_QWORD);
@@ -326,10 +326,11 @@ __int64 GameRoutine_90cd80(_QWORD);
 __int64 GameRoutine_90d5a0(_QWORD);
 __int64 GameRoutine_93bb80(_QWORD);
 __int64 GameRoutine_961420(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_975940(void);
+__int64 GameRoutine_975940(__int64);
+__int64 GameRoutine_975940_alt1(__int64) __asm__("GameRoutine_975940");
 __int64 GameRoutine_99d540(_QWORD);
 __int64 GameRoutine_9a28e0(_QWORD);
-__int64 GameRoutine_9a5560(void);
+__int64 GameRoutine_9a5560(__int64, __int64);
 __int64 GameRoutine_c8b5a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD);
 __int64 GameRoutine_7402a0_alt1(__int64 result, __int64, unsigned __int64,
@@ -471,7 +472,8 @@ extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn)) GameRoutine_74e1f0_alt1();
 void game_map_75a370_alt1(__int64*, __int64*, __int64*, _QWORD*);
 void game_map_75b490_alt1(__int64*, __int64*, __int64*, __int64*);
-void game_map_7c0910(__int64, __int64);
+float game_map_7c0910(__int64, __int64, bool);
+float game_map_7c0910_alt1(__int64, __int64, bool) __asm__("game_map_7c0910");
 __int64 GameHr_74e220(__int64 result, int* a2, char* a3, unsigned __int64 a4);
 
 __int64 GameHr_6d5d00(__int64 a1, unsigned __int8* a2, __int64 a3, __int64 a4,
@@ -682,15 +684,17 @@ _QWORD* GameHr_6d7e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   __int64* v19;
   __int64 v20;
   __int64 v21;
-  _QWORD v22[4];
-  _QWORD* v23;
+  struct {
+    _QWORD v22[4];
+    _QWORD* v23;
+  } v22_;
 
   if ((unsigned __int8)a2 == 1) {
-    result = v22;
-    v22[0] = GameData_1f91be8;
-    v22[1] = a3;
+    result = v22_.v22;
+    v22_.v22[0] = GameData_1f91be8;
+    v22_.v22[1] = a3;
     v6 = *(_BYTE*)(a1 + 1344);
-    v23 = v22;
+    v22_.v23 = v22_.v22;
     if ((v6 & 2) != 0) {
       v7 = *(_QWORD*)(a1 + 1304);
       v8 = *(_QWORD*)(a1 + 1296);
@@ -703,11 +707,12 @@ _QWORD* GameHr_6d7e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
           if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(v12 + 64) +
                                    8LL * (*(_DWORD*)(v8 + v9) & 0xFFF)) +
                         104LL) == 1) {
-            v13 = v23;
-            if (v23 == nullptr) {
+            v13 = v22_.v23;
+            if (v22_.v23 == nullptr) {
               goto LABEL_23;
             }
-            (*(void (**)(_QWORD*, __int64))(*v23 + 48LL))(v23, v8 + v9);
+            (*(void (**)(_QWORD*, __int64))(*v22_.v23 + 48LL))(v22_.v23,
+                                                               v8 + v9);
             v12 = *v11;
             v7 = *(_QWORD*)(a1 + 1304);
             v8 = *(_QWORD*)(a1 + 1296);
@@ -726,10 +731,10 @@ _QWORD* GameHr_6d7e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
     return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v21))(result,
                                                                        a2);
   }
-  result = v22;
-  v23 = v22;
-  v22[0] = GameData_1f91c68;
-  v22[1] = a3;
+  result = v22_.v22;
+  v22_.v23 = v22_.v22;
+  v22_.v22[0] = GameData_1f91c68;
+  v22_.v22[1] = a3;
   if ((*(_WORD*)(a1 + 1824) & (unsigned __int16)(1 << a2)) == 0) {
     goto LABEL_20;
   }
@@ -737,7 +742,7 @@ _QWORD* GameHr_6d7e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   v15 = *(_QWORD*)(a1 + 1776);
   if ((int)((unsigned __int64)(v14 - v15) >> 2) < 1) {
   LABEL_19:
-    result = v22;
+    result = v22_.v22;
     goto LABEL_20;
   }
   v16 = (unsigned __int16)(1 << a2);
@@ -750,12 +755,12 @@ _QWORD* GameHr_6d7e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
                                       8LL * (*(_DWORD*)(v15 + v17) & 0xFFF)) +
                            104LL)) &
          1) != 0) {
-      v13 = v23;
-      if (v23 == nullptr) {
+      v13 = v22_.v23;
+      if (v22_.v23 == nullptr) {
       LABEL_23:
         GameRoutine_60a310(v13, a2, a3, a4);
       }
-      (*(void (**)(_QWORD*, __int64))(*v23 + 48LL))(v23, v15 + v17);
+      (*(void (**)(_QWORD*, __int64))(*v22_.v23 + 48LL))(v22_.v23, v15 + v17);
       v20 = *v19;
       v14 = *(_QWORD*)(a1 + 1784);
       v15 = *(_QWORD*)(a1 + 1776);
@@ -764,11 +769,11 @@ _QWORD* GameHr_6d7e80(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
     v17 += 4;
   } while (v18 < (int)((unsigned __int64)(v14 - v15) >> 2));
 LABEL_16:
-  result = v23;
-  if (v23 == v22) {
+  result = v22_.v23;
+  if (v22_.v23 == v22_.v22) {
     goto LABEL_20;
   }
-  if (v23 == nullptr) {
+  if (v22_.v23 == nullptr) {
     return result;
   }
   v21 = 40;
@@ -819,7 +824,7 @@ __int64 GameHr_6e2ce0(__int64 a1, __int64 a2, char a3)
   _BYTE v47[4];
   _BYTE v48[4];
 
-  v6 = GameRoutine_6e31a0();
+  v6 = GameRoutine_6e31a0(a1, a2, a3);
   if ((v6 & 1) != 0) {
     if ((a3 & 1) != 0) {
       v7 = *(_QWORD*)(a1 + 400);
@@ -2327,7 +2332,7 @@ __int64 GameHr_7381a0()
     v3 = *(_DWORD*)(v1 + 416) & 0xFFFEFFFF;
   }
   else {
-    result = GameRoutine_746f00();
+    result = GameRoutine_746f00(result);
     if ((result & 1) != 0) {
       v2 = 0x10000;
     }
@@ -2429,7 +2434,8 @@ __int64 GameHr_739370(__int64 a1)
   *(_BYTE*)(*GameData_212d560[0] + 224) = 1;
   if (GameData_21cf840 != 0 && *(int*)(GameData_21cf840 + 16) <= 0) {
     *(_BYTE*)(GameData_21cf840 + 360) = 1;
-    GameRoutine_1828ef0();
+    GameRoutine_1828ef0((GameData_21cf840),
+                        (*(_QWORD*)(GameData_21cf840 + 160)));
   }
   if (*(_BYTE*)(GameData_21cd108 + 8) != 0) {
     v2 = GameRoutine_6ea8c0(GameData_21cd108 + 8);
@@ -7328,7 +7334,7 @@ __int64 GameHr_758bc0(float a1)
       v12 = *(_QWORD*)(result + 440);
       if (v12 == 0 || (v13 = *(unsigned __int8*)(v12 + 16)) > 8) {
       LABEL_11:
-        result = GameRoutine_81cf00(a1);
+        result = GameRoutine_81cf00(result, a1);
         goto LABEL_12;
       }
       v14 = 24LL * (unsigned int)v13 + 556024;
@@ -7349,8 +7355,9 @@ __int64 GameHr_758bc0(float a1)
     while (1) {
       do {
         v4 = v3;
-        GameRoutine_81cf00(a1);
+        GameRoutine_81cf00(result, a1);
         v3 = *(_QWORD*)(v4 + 432);
+        result = v4;
       } while (v3 != 0);
       v5 = *(_QWORD*)(v4 + 440);
       if (v5 == 0) {
@@ -7973,7 +7980,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             }
             if (v11 == 2) {
               v76 = *v10;
-              game_map_7c0910(*a3, *(a2 - 1)),
+              game_map_7c0910_alt1(*a3, *(a2 - 1), 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -8071,7 +8078,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v78 = v77;
-              game_map_7c0910(*a3, v76),
+              game_map_7c0910_alt1(*a3, v76, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -8187,7 +8194,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v88 = *v85;
                   v87 = v85[1];
                   v85 = v81;
-                  game_map_7c0910(*a3, v87),
+                  game_map_7c0910_alt1(*a3, v87, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -8285,7 +8292,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                       v98 = COERCE_AS(__typeof__(v98),
                                       PSEUDO_REGISTER(float, "s0", "=w"));
                   v90 = v89;
-                  game_map_7c0910(*a3, v88),
+                  game_map_7c0910_alt1(*a3, v88, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -8394,7 +8401,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         goto LABEL_73;
                       }
                       v95 = *(__int64*)((char*)v10 + v94 - 8);
-                      game_map_7c0910(*a3, v92),
+                      game_map_7c0910_alt1(*a3, v92, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -8492,7 +8499,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                           v98 = COERCE_AS(__typeof__(v98),
                                           PSEUDO_REGISTER(float, "s0", "=w"));
                       v97 = v96;
-                      game_map_7c0910(*a3, v95),
+                      game_map_7c0910_alt1(*a3, v95, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -8606,7 +8613,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v149 = *a1;
                 v148 = a1[1];
                 a1 = v81;
-                game_map_7c0910(*a3, v148),
+                game_map_7c0910(*a3, v148, 1),
                     v104 = COERCE_AS(__typeof__(v104),
                                      PSEUDO_REGISTER(float, "s0", "=w")),
                     v106 = COERCE_AS(__typeof__(v106),
@@ -8704,7 +8711,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                     v98 = COERCE_AS(__typeof__(v98),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v151 = v150;
-                game_map_7c0910(*a3, v149),
+                game_map_7c0910_alt1(*a3, v149, 1),
                     v104 = COERCE_AS(__typeof__(v104),
                                      PSEUDO_REGISTER(float, "s0", "=w")),
                     v106 = COERCE_AS(__typeof__(v106),
@@ -8809,7 +8816,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                     v156 = *--v154;
                     v157 = *(v155 - 2);
                     *v155 = v156;
-                    game_map_7c0910(*a3, v153),
+                    game_map_7c0910_alt1(*a3, v153, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -8907,7 +8914,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v159 = v158;
-                    game_map_7c0910(*a3, v157),
+                    game_map_7c0910_alt1(*a3, v157, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -9024,7 +9031,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v102 = &a1[v101];
                   if (2 * v99 + 2 < v11) {
                     v103 = v102[1];
-                    game_map_7c0910(*a3, *v102),
+                    game_map_7c0910_alt1(*a3, *v102, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -9122,7 +9129,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v105 = v104;
-                    game_map_7c0910(*a3, v103),
+                    game_map_7c0910_alt1(*a3, v103, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -9226,7 +9233,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   }
                   v107 = &a1[v100];
                   v108 = *v107;
-                  game_map_7c0910(*a3, *v102),
+                  game_map_7c0910_alt1(*a3, *v102, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -9324,7 +9331,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                       v98 = COERCE_AS(__typeof__(v98),
                                       PSEUDO_REGISTER(float, "s0", "=w"));
                   v110 = v109;
-                  game_map_7c0910(*a3, v108),
+                  game_map_7c0910_alt1(*a3, v108, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -9434,7 +9441,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                       v101 = (2 * v101) | 1;
                       if (v117 < v11) {
                         v118 = v102[1];
-                        game_map_7c0910(*a3, *v102),
+                        game_map_7c0910_alt1(*a3, *v102, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -9550,7 +9557,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                             v98 = COERCE_AS(__typeof__(v98),
                                             PSEUDO_REGISTER(float, "s0", "=w"));
                         v120 = v119;
-                        game_map_7c0910(*a3, v118),
+                        game_map_7c0910_alt1(*a3, v118, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -9670,7 +9677,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                           v101 = v117;
                         }
                       }
-                      game_map_7c0910(*a3, *v102),
+                      game_map_7c0910_alt1(*a3, *v102, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -9768,7 +9775,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                           v98 = COERCE_AS(__typeof__(v98),
                                           PSEUDO_REGISTER(float, "s0", "=w"));
                       v114 = v113;
-                      game_map_7c0910(*a3, v112),
+                      game_map_7c0910_alt1(*a3, v112, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -9887,7 +9894,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   if (v128 < v11) {
                     v130 = v126[2];
                     v129 = v126 + 2;
-                    game_map_7c0910(*a3, *(v129 - 1)),
+                    game_map_7c0910_alt1(*a3, *(v129 - 1), 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -9985,7 +9992,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v132 = v131;
-                    game_map_7c0910(*a3, v130),
+                    game_map_7c0910_alt1(*a3, v130, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -10105,7 +10112,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                     v137 = v136 >> 1;
                     v138 = *v125;
                     v139 = &a1[v136 >> 1];
-                    game_map_7c0910(*a3, *v139),
+                    game_map_7c0910_alt1(*a3, *v139, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -10203,7 +10210,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v141 = v140;
-                    game_map_7c0910(*a3, v138),
+                    game_map_7c0910_alt1(*a3, v138, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -10310,7 +10317,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         }
                         v137 = (v137 - 1) >> 1;
                         v139 = &a1[v137];
-                        game_map_7c0910(*a3, *v139),
+                        game_map_7c0910_alt1(*a3, *v139, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -10426,7 +10433,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                             v98 = COERCE_AS(__typeof__(v98),
                                             PSEUDO_REGISTER(float, "s0", "=w"));
                         v146 = v145;
-                        game_map_7c0910(*a3, v143),
+                        game_map_7c0910_alt1(*a3, v143, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -10954,7 +10961,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           }
         LABEL_15:
           v14 = *a1;
-          game_map_7c0910(*a3, *(a1 - 1)),
+          game_map_7c0910(*a3, *(a1 - 1), 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -11052,7 +11059,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               v98 = COERCE_AS(__typeof__(v98),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v16 = v15;
-          game_map_7c0910(*a3, v14),
+          game_map_7c0910_alt1(*a3, v14, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -11154,7 +11161,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           }
           v47 = *a1;
           v48 = *v165;
-          game_map_7c0910(*a3, *a1),
+          game_map_7c0910(*a3, *a1, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -11252,7 +11259,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               v98 = COERCE_AS(__typeof__(v98),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v50 = v49;
-          game_map_7c0910(*a3, v48),
+          game_map_7c0910_alt1(*a3, v48, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -11358,7 +11365,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               }
               ++v56;
               v57 = *v10;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -11456,7 +11463,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v59 = v58;
-              game_map_7c0910(*a3, v57),
+              game_map_7c0910_alt1(*a3, v57, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -11560,7 +11567,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             do {
               v52 = v10[1];
               ++v10;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -11658,7 +11665,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v54 = v53;
-              game_map_7c0910(*a3, v52),
+              game_map_7c0910_alt1(*a3, v52, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -11762,7 +11769,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             v61 = a2;
             do {
               v62 = *--v61;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -11860,7 +11867,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v64 = v63;
-              game_map_7c0910(*a3, v62),
+              game_map_7c0910_alt1(*a3, v62, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -11966,7 +11973,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             do {
               v67 = v10[1];
               ++v10;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -12064,7 +12071,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v69 = v68;
-              game_map_7c0910(*a3, v67),
+              game_map_7c0910_alt1(*a3, v67, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -12164,7 +12171,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             } while (v69 <= v70);
             do {
               v71 = *--v61;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -12262,7 +12269,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v73 = v72;
-              game_map_7c0910(*a3, v71),
+              game_map_7c0910_alt1(*a3, v71, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -12473,7 +12480,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
         v18 = *a1;
         v19 = 0;
         do {
-          game_map_7c0910(*a3, a1[v19 + 1]),
+          game_map_7c0910(*a3, a1[v19 + 1], 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -12571,7 +12578,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               v98 = COERCE_AS(__typeof__(v98),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v21 = v20;
-          game_map_7c0910(*a3, v18),
+          game_map_7c0910_alt1(*a3, v18, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -12678,7 +12685,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               break;
             }
             v29 = *--a2;
-            game_map_7c0910(*a3, v29),
+            game_map_7c0910_alt1(*a3, v29, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -12776,7 +12783,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v31 = v30;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -12878,7 +12885,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
         else {
           do {
             v25 = *--a2;
-            game_map_7c0910(*a3, v25),
+            game_map_7c0910_alt1(*a3, v25, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -12976,7 +12983,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v27 = v26;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -13093,7 +13100,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           do {
             v36 = v33[1];
             ++v33;
-            game_map_7c0910(*a3, v36),
+            game_map_7c0910_alt1(*a3, v36, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -13191,7 +13198,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v38 = v37;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -13291,7 +13298,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           } while (v38 > v39);
           do {
             v40 = *--v34;
-            game_map_7c0910(*a3, v40),
+            game_map_7c0910_alt1(*a3, v40, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -13389,7 +13396,7 @@ void GameHr_759860(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v42 = v41;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -14196,7 +14203,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             }
             if (v11 == 2) {
               v76 = *v10;
-              game_map_7c0910(*a3, *(a2 - 1)),
+              game_map_7c0910_alt1(*a3, *(a2 - 1), 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -14294,7 +14301,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v78 = v77;
-              game_map_7c0910(*a3, v76),
+              game_map_7c0910_alt1(*a3, v76, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -14410,7 +14417,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v88 = *v85;
                   v87 = v85[1];
                   v85 = v81;
-                  game_map_7c0910(*a3, v87),
+                  game_map_7c0910_alt1(*a3, v87, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -14508,7 +14515,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                       v98 = COERCE_AS(__typeof__(v98),
                                       PSEUDO_REGISTER(float, "s0", "=w"));
                   v90 = v89;
-                  game_map_7c0910(*a3, v88),
+                  game_map_7c0910_alt1(*a3, v88, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -14617,7 +14624,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         goto LABEL_73;
                       }
                       v95 = *(__int64*)((char*)v10 + v94 - 8);
-                      game_map_7c0910(*a3, v92),
+                      game_map_7c0910_alt1(*a3, v92, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -14715,7 +14722,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                           v98 = COERCE_AS(__typeof__(v98),
                                           PSEUDO_REGISTER(float, "s0", "=w"));
                       v97 = v96;
-                      game_map_7c0910(*a3, v95),
+                      game_map_7c0910_alt1(*a3, v95, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -14829,7 +14836,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v149 = *a1;
                 v148 = a1[1];
                 a1 = v81;
-                game_map_7c0910(*a3, v148),
+                game_map_7c0910(*a3, v148, 1),
                     v104 = COERCE_AS(__typeof__(v104),
                                      PSEUDO_REGISTER(float, "s0", "=w")),
                     v106 = COERCE_AS(__typeof__(v106),
@@ -14927,7 +14934,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                     v98 = COERCE_AS(__typeof__(v98),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v151 = v150;
-                game_map_7c0910(*a3, v149),
+                game_map_7c0910_alt1(*a3, v149, 1),
                     v104 = COERCE_AS(__typeof__(v104),
                                      PSEUDO_REGISTER(float, "s0", "=w")),
                     v106 = COERCE_AS(__typeof__(v106),
@@ -15032,7 +15039,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                     v156 = *--v154;
                     v157 = *(v155 - 2);
                     *v155 = v156;
-                    game_map_7c0910(*a3, v153),
+                    game_map_7c0910_alt1(*a3, v153, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -15130,7 +15137,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v159 = v158;
-                    game_map_7c0910(*a3, v157),
+                    game_map_7c0910_alt1(*a3, v157, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -15247,7 +15254,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v102 = &a1[v101];
                   if (2 * v99 + 2 < v11) {
                     v103 = v102[1];
-                    game_map_7c0910(*a3, *v102),
+                    game_map_7c0910_alt1(*a3, *v102, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -15345,7 +15352,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v105 = v104;
-                    game_map_7c0910(*a3, v103),
+                    game_map_7c0910_alt1(*a3, v103, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -15449,7 +15456,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   }
                   v107 = &a1[v100];
                   v108 = *v107;
-                  game_map_7c0910(*a3, *v102),
+                  game_map_7c0910_alt1(*a3, *v102, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -15547,7 +15554,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                       v98 = COERCE_AS(__typeof__(v98),
                                       PSEUDO_REGISTER(float, "s0", "=w"));
                   v110 = v109;
-                  game_map_7c0910(*a3, v108),
+                  game_map_7c0910_alt1(*a3, v108, 1),
                       v104 = COERCE_AS(__typeof__(v104),
                                        PSEUDO_REGISTER(float, "s0", "=w")),
                       v106 = COERCE_AS(__typeof__(v106),
@@ -15657,7 +15664,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                       v101 = (2 * v101) | 1;
                       if (v117 < v11) {
                         v118 = v102[1];
-                        game_map_7c0910(*a3, *v102),
+                        game_map_7c0910_alt1(*a3, *v102, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -15773,7 +15780,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                             v98 = COERCE_AS(__typeof__(v98),
                                             PSEUDO_REGISTER(float, "s0", "=w"));
                         v120 = v119;
-                        game_map_7c0910(*a3, v118),
+                        game_map_7c0910_alt1(*a3, v118, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -15893,7 +15900,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                           v101 = v117;
                         }
                       }
-                      game_map_7c0910(*a3, *v102),
+                      game_map_7c0910_alt1(*a3, *v102, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -15991,7 +15998,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                           v98 = COERCE_AS(__typeof__(v98),
                                           PSEUDO_REGISTER(float, "s0", "=w"));
                       v114 = v113;
-                      game_map_7c0910(*a3, v112),
+                      game_map_7c0910_alt1(*a3, v112, 1),
                           v104 = COERCE_AS(__typeof__(v104),
                                            PSEUDO_REGISTER(float, "s0", "=w")),
                           v106 = COERCE_AS(__typeof__(v106),
@@ -16110,7 +16117,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   if (v128 < v11) {
                     v130 = v126[2];
                     v129 = v126 + 2;
-                    game_map_7c0910(*a3, *(v129 - 1)),
+                    game_map_7c0910_alt1(*a3, *(v129 - 1), 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -16208,7 +16215,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v132 = v131;
-                    game_map_7c0910(*a3, v130),
+                    game_map_7c0910_alt1(*a3, v130, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -16328,7 +16335,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                     v137 = v136 >> 1;
                     v138 = *v125;
                     v139 = &a1[v136 >> 1];
-                    game_map_7c0910(*a3, *v139),
+                    game_map_7c0910_alt1(*a3, *v139, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -16426,7 +16433,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         v98 = COERCE_AS(__typeof__(v98),
                                         PSEUDO_REGISTER(float, "s0", "=w"));
                     v141 = v140;
-                    game_map_7c0910(*a3, v138),
+                    game_map_7c0910_alt1(*a3, v138, 1),
                         v104 = COERCE_AS(__typeof__(v104),
                                          PSEUDO_REGISTER(float, "s0", "=w")),
                         v106 = COERCE_AS(__typeof__(v106),
@@ -16533,7 +16540,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                         }
                         v137 = (v137 - 1) >> 1;
                         v139 = &a1[v137];
-                        game_map_7c0910(*a3, *v139),
+                        game_map_7c0910_alt1(*a3, *v139, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -16649,7 +16656,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                             v98 = COERCE_AS(__typeof__(v98),
                                             PSEUDO_REGISTER(float, "s0", "=w"));
                         v146 = v145;
-                        game_map_7c0910(*a3, v143),
+                        game_map_7c0910_alt1(*a3, v143, 1),
                             v104 =
                                 COERCE_AS(__typeof__(v104),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
@@ -17177,7 +17184,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           }
         LABEL_15:
           v14 = *a1;
-          game_map_7c0910(*a3, *(a1 - 1)),
+          game_map_7c0910(*a3, *(a1 - 1), 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -17275,7 +17282,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               v98 = COERCE_AS(__typeof__(v98),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v16 = v15;
-          game_map_7c0910(*a3, v14),
+          game_map_7c0910_alt1(*a3, v14, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -17377,7 +17384,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           }
           v47 = *a1;
           v48 = *v165;
-          game_map_7c0910(*a3, *a1),
+          game_map_7c0910(*a3, *a1, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -17475,7 +17482,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               v98 = COERCE_AS(__typeof__(v98),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v50 = v49;
-          game_map_7c0910(*a3, v48),
+          game_map_7c0910_alt1(*a3, v48, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -17581,7 +17588,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               }
               ++v56;
               v57 = *v10;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -17679,7 +17686,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v59 = v58;
-              game_map_7c0910(*a3, v57),
+              game_map_7c0910_alt1(*a3, v57, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -17783,7 +17790,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             do {
               v52 = v10[1];
               ++v10;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -17881,7 +17888,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v54 = v53;
-              game_map_7c0910(*a3, v52),
+              game_map_7c0910_alt1(*a3, v52, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -17985,7 +17992,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             v61 = a2;
             do {
               v62 = *--v61;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -18083,7 +18090,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v64 = v63;
-              game_map_7c0910(*a3, v62),
+              game_map_7c0910_alt1(*a3, v62, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -18189,7 +18196,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             do {
               v67 = v10[1];
               ++v10;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -18287,7 +18294,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v69 = v68;
-              game_map_7c0910(*a3, v67),
+              game_map_7c0910_alt1(*a3, v67, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -18387,7 +18394,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
             } while (v69 >= v70);
             do {
               v71 = *--v61;
-              game_map_7c0910(*a3, v47),
+              game_map_7c0910_alt1(*a3, v47, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -18485,7 +18492,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                   v98 = COERCE_AS(__typeof__(v98),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v73 = v72;
-              game_map_7c0910(*a3, v71),
+              game_map_7c0910_alt1(*a3, v71, 1),
                   v104 = COERCE_AS(__typeof__(v104),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v106 = COERCE_AS(__typeof__(v106),
@@ -18696,7 +18703,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
         v18 = *a1;
         v19 = 0;
         do {
-          game_map_7c0910(*a3, a1[v19 + 1]),
+          game_map_7c0910(*a3, a1[v19 + 1], 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -18794,7 +18801,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               v98 = COERCE_AS(__typeof__(v98),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v21 = v20;
-          game_map_7c0910(*a3, v18),
+          game_map_7c0910_alt1(*a3, v18, 1),
               v104 = COERCE_AS(__typeof__(v104),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v106 = COERCE_AS(__typeof__(v106),
@@ -18901,7 +18908,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
               break;
             }
             v29 = *--a2;
-            game_map_7c0910(*a3, v29),
+            game_map_7c0910_alt1(*a3, v29, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -18999,7 +19006,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v31 = v30;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -19101,7 +19108,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
         else {
           do {
             v25 = *--a2;
-            game_map_7c0910(*a3, v25),
+            game_map_7c0910_alt1(*a3, v25, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -19199,7 +19206,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v27 = v26;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -19316,7 +19323,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           do {
             v36 = v33[1];
             ++v33;
-            game_map_7c0910(*a3, v36),
+            game_map_7c0910_alt1(*a3, v36, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -19414,7 +19421,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v38 = v37;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -19514,7 +19521,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
           } while (v38 < v39);
           do {
             v40 = *--v34;
-            game_map_7c0910(*a3, v40),
+            game_map_7c0910_alt1(*a3, v40, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -19612,7 +19619,7 @@ void GameHr_75a980(__int64* a1, __int64* a2, __int64* a3, __int64 a4, char a5)
                 v98 = COERCE_AS(__typeof__(v98),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
             v42 = v41;
-            game_map_7c0910(*a3, v18),
+            game_map_7c0910_alt1(*a3, v18, 1),
                 v104 = COERCE_AS(__typeof__(v104),
                                  PSEUDO_REGISTER(float, "s0", "=w")),
                 v106 = COERCE_AS(__typeof__(v106),
@@ -20737,7 +20744,9 @@ __int64 GameHr_760470(__int64 result)
   }
   v5 = *(_QWORD*)(v4 + 16);
   if (v5 != 0 && *(_QWORD*)(v5 + 96) != 0) {
-    if ((v6 = result, result = GameRoutine_9a5560(), GameData_21ee240 == 0) ||
+    if ((v6 = result,
+         result = GameRoutine_9a5560(result, (*(_QWORD*)(v5 + 96))),
+         GameData_21ee240 == 0) ||
         *(_BYTE*)(GameData_21ee240 + 152) != 3 ||
         (((v7 = *(_DWORD*)(GameData_21ee240 + 156)) & 8) != 0 ? (v8 = 2)
                                                               : (v8 = 3),
@@ -21165,9 +21174,10 @@ __int64 GameHr_7614e0()
             v7 = *(_QWORD*)(result + 392);
             if (v7 != 0) {
               if (*(_QWORD*)(*(_QWORD*)(v5 + 392) + 288LL) != 0 &&
-                  (v8 = GameRoutine_975940()) != 0 &&
+                  (v8 = GameRoutine_975940_alt1(
+                       (*(_QWORD*)(*(_QWORD*)(v5 + 392) + 288LL)))) != 0 &&
                   (v9 = v8, *(_QWORD*)(v7 + 288) != 0) &&
-                  (v10 = GameRoutine_975940()) != 0 &&
+                  (v10 = GameRoutine_975940(*(_QWORD*)(v7 + 288))) != 0 &&
                   (v11 = *(unsigned __int16*)(v9 + 312),
                    *(_WORD*)(v9 + 312) != 0)) {
                 v12 = "Cheer_Senior";

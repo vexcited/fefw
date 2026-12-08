@@ -9,7 +9,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 VolumeVoiceMenuItem_OnDeselect(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameHr_1678440(_QWORD);
 __int64 GameHr_181b920(_QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
@@ -17,7 +17,7 @@ __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
 __int64 game_sound_PlayGaugeLeftSe(void);
 __int64 game_sound_PlayGaugeRightSe(void);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_21f49b8;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_g_game_setting;

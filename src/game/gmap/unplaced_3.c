@@ -1587,10 +1587,10 @@ LABEL_50:
   v51 = *(float*)GameData_212ea30;
   v111 = powf(*(float*)&v108, *(float*)GameData_212ea30);
   v52 = v108;
-  LODWORD(v52) = DWORD1(v108);
+  v52 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD1(v108)));
   v104 = powf(*(float*)&v52, v51);
   v53 = v108;
-  LODWORD(v53) = DWORD2(v108);
+  v53 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD2(v108)));
   *(float*)&v54 = powf(*(float*)&v53, v51);
   v55 = *v47 + 400;
   HIDWORD(v54) = LANES64_OF(vdup_laneq_s32(*(int32x4_t*)&v108, 3)).n64_u32[0];
@@ -1601,17 +1601,23 @@ LABEL_50:
   v112 = v56;
   v59 = *(float32x4_t*)(v55 + v49);
   v60 = vsubq_f32(*(float32x4_t*)&v58, v59);
-  *(float*)&v58 = LANES128(v59).n128_f32[0] +
-                  (float)(PSEUDO_UNFUSED(v57 * LANES128(v60).n128_f32[0]));
+  v58 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(LANES128(v59).n128_f32[0] +
+              (float)(PSEUDO_UNFUSED(v57 * LANES128(v60).n128_f32[0])))));
   v61 =
       COERCE_FLOAT(HIDWORD(*(_QWORD*)(v55 + v49))) +
       vmuls_lane_f32(v57, COERCE_AS(float32x2_t, LANES128(v60).n128_u64[0]), 1);
   v62 = COERCE_FLOAT(*(_QWORD*)(v55 + v49 + 8)) + vmuls_lane_f32(v57, v60, 2);
   *(float*)&v105 = LANES128(v59).n128_f32[3] + vmuls_lane_f32(v57, v60, 3);
-  LODWORD(v108) = COERCE_UNSIGNED_INT(powf(*(float*)&v58, v51));
-  *(float*)&v63 = v61;
+  v108 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+          powf(*(float*)&v58, v51))));
+  v63 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v61)));
   v102 = powf(*(float*)&v63, v51);
-  *(float*)&v64 = v62;
+  v64 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v62)));
   *(float*)&v65 = powf(*(float*)&v64, v51);
   *(_QWORD*)&v66 = __PAIR64__(LODWORD(v102), LODWORD(v108));
   v67 = *(_QWORD*)(GameData_21c96e8 + 8);
@@ -1701,10 +1707,10 @@ LABEL_102:
     v110 = *(long double*)(*v47 + 256);
     v113 = powf(*(float*)&v110, v51);
     v82 = v110;
-    LODWORD(v82) = DWORD1(v110);
+    v82 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD1(v110)));
     v106 = powf(*(float*)&v82, v51);
     v83 = v110;
-    LODWORD(v83) = DWORD2(v110);
+    v83 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD2(v110)));
     *(float*)&v84 = powf(*(float*)&v83, v51);
     HIDWORD(v84) = LANES64_OF(vdup_laneq_s32(*(int32x4_t*)&v110, 3)).n64_u32[0];
     LANES128(v85).n128_u64[0] = __PAIR64__(LODWORD(v106), LODWORD(v113));
@@ -1714,17 +1720,23 @@ LABEL_102:
     v88 = *(float32x4_t*)(*v47 + 464);
     v87 = *(long double*)(*v47 + 480);
     v89 = vsubq_f32(*(float32x4_t*)&v87, v88);
-    *(float*)&v87 = LANES128(v88).n128_f32[0] +
-                    (float)(PSEUDO_UNFUSED(v86 * LANES128(v89).n128_f32[0]));
+    v87 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(LANES128(v88).n128_f32[0] +
+                (float)(PSEUDO_UNFUSED(v86 * LANES128(v89).n128_f32[0])))));
     v90 = COERCE_FLOAT(HIDWORD(*(_QWORD*)(*v47 + 464))) +
           vmuls_lane_f32(v86, COERCE_AS(float32x2_t, LANES128(v89).n128_u64[0]),
                          1);
     v91 = COERCE_FLOAT(*(_QWORD*)(*v47 + 472)) + vmuls_lane_f32(v86, v89, 2);
     *(float*)&v107 = LANES128(v88).n128_f32[3] + vmuls_lane_f32(v86, v89, 3);
-    LODWORD(v110) = COERCE_UNSIGNED_INT(powf(*(float*)&v87, v51));
-    *(float*)&v92 = v90;
+    v110 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            powf(*(float*)&v87, v51))));
+    v92 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v90)));
     v103 = powf(*(float*)&v92, v51);
-    *(float*)&v93 = v91;
+    v93 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v91)));
     *(float*)&v94 = powf(*(float*)&v93, v51);
     *(_QWORD*)&v95 = __PAIR64__(LODWORD(v103), LODWORD(v110));
     *((_QWORD*)&v95 + 1) = __PAIR64__(v107, v94);

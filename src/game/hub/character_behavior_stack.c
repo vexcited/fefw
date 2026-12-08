@@ -35,7 +35,7 @@ __int64 CharacterController_d42740(_QWORD*, float32x4_t**, int*);
 extern __int128 GameData_1a82f60;
 extern __int128 GameData_1a832d0;
 extern __int64* GameData_212ee30[4];
-float atan2f(long double, float);
+float atan2f(float, float);
 float32x4_t* CharacterBehaviorStack_df6260_alt1(
     float32x4_t* result, __int64*) __asm__("CharacterBehaviorStack_df6260");
 void CharacterRotate_d519c0(int8x16_t*);
@@ -874,7 +874,7 @@ void CharacterBehaviorStack_StackEvasion_Destructor(float32x4_t* a1)
     LANES128(v3).n128_f32[0] = LANES128(v3).n128_f32[0] / v6;
     v4 = LANES128(v3).n128_f32[2] / v6;
   }
-  v7 = atan2f(*(long double*)&v3, v4);
+  v7 = atan2f(COERCE_AS(float, *(long double*)&v3), v4);
   v2 =
       *(float32x4_t**)(*(_QWORD*)(*(_QWORD*)(LANES128(a1[1]).n128_u64[0] + 16) +
                                   24LL) +

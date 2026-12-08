@@ -234,7 +234,7 @@ void VibVoice_13f5c0(__int64 a1, __int64 a2)
       a1 + 40, *(unsigned int*)(*(_QWORD*)(a1 + 5648) + 188LL));
   v15 = *(_DWORD*)(*(_QWORD*)(a1 + 5648) + 260LL);
   v16 = !snd_Voice_hasFeature22(a1);
-  LODWORD(v17) = v15;
+  v17 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v15));
   if (v16) {
     v18 = 0;
   }

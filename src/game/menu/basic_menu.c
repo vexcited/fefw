@@ -2657,18 +2657,18 @@ void BasicMenu_16e2ca0(_QWORD* a1)
     v17 = a1[107];
     if (v17 != 0) {
       LOBYTE(v3) = *(_QWORD*)(v17 + 8) != -1;
-      *(_QWORD*)&v12 = 0;
+      v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       if (v10 == 0) {
         return;
       }
       goto LABEL_28;
     }
   LABEL_30:
-    *(_QWORD*)&v12 = 0;
+    v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     return;
   }
 LABEL_23:
-  *(_QWORD*)&v12 = 0;
+  v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   if (v10 != 0) {
   LABEL_28:
     if (((unsigned __int8)v3 & 1) != 0) {

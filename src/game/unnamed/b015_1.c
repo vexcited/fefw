@@ -1088,7 +1088,8 @@ __int64* GameHr_109fee0(__int64* result, long double a2, float a3)
       }
       if (v7 != 0.0) {
         while (1) {
-          LODWORD(a2) = *(_DWORD*)v3;
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(*(_DWORD*)v3));
           v9 = *(float*)(v3 + 4);
           if (!(v9 < 0.0)) {
             v11 = v6 <= v9 && *(float*)&a2 < v6;

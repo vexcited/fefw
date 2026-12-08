@@ -147,10 +147,15 @@ __int64 CharacterIllusion_1103440(__int64 a1, _QWORD* a2)
   __int64 v14;
   __int64 v15;
   __int64 v16;
-  __int64 v17;
-  __int64 v18;
-  _QWORD v19[4];
-  _QWORD* v20;
+  // The shared pointer, its object then its control block.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v17;
+    __int64 v18;
+  } v17_;
+  struct {
+    _QWORD v19[4];
+    _QWORD* v20;
+  } v19_;
 
   *(_QWORD*)a1 = 0;
   *(_QWORD*)(a1 + 8) = 0;
@@ -205,29 +210,29 @@ __int64 CharacterIllusion_1103440(__int64 a1, _QWORD* a2)
   *(_QWORD*)(a1 + 376) = 0;
   *(_QWORD*)(a1 + 384) = 0;
   v4 = a2[50];
-  v17 = a2[49];
-  v18 = v4;
+  v17_.v17 = a2[49];
+  v17_.v18 = v4;
   if (v4 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                               memory_order_relaxed);
   }
-  v19[2] = a2;
-  v19[0] = GameData_200eaf0;
-  v19[1] = a1;
-  v20 = v19;
-  v5 = GameRoutine_10784f0(&v17, 64, v19);
-  if (v20 == v19) {
+  v19_.v19[2] = a2;
+  v19_.v19[0] = GameData_200eaf0;
+  v19_.v19[1] = a1;
+  v19_.v20 = v19_.v19;
+  v5 = GameRoutine_10784f0(&v17_.v17, 64, v19_.v19);
+  if (v19_.v20 == v19_.v19) {
     v6 = 32;
     goto LABEL_7;
   }
-  if (v20 != nullptr) {
+  if (v19_.v20 != nullptr) {
     v6 = 40;
   LABEL_7:
-    (*(void (**)(_QWORD*))(*v20 + v6))(v20);
+    (*(void (**)(_QWORD*))(*v19_.v20 + v6))(v19_.v20);
   }
-  v7 = v18;
-  if (v18 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v18 + 8),
-                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
+  v7 = v17_.v18;
+  if (v17_.v18 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v17_.v18 + 8),
+                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
     std___1___shared_weak_count___release_weak(v7);
   }
@@ -256,34 +261,34 @@ __int64 CharacterIllusion_1103440(__int64 a1, _QWORD* a2)
     return result;
   }
   *(_DWORD*)(v14 + 348) = 0;
-  LODWORD(v19[1]) = 0;
-  v19[0] = GameData_20076d8;
-  v20 = v19;
-  CharacterBuilder_1083e90(v14, v19);
-  if (v20 == v19) {
+  LODWORD(v19_.v19[1]) = 0;
+  v19_.v19[0] = GameData_20076d8;
+  v19_.v20 = v19_.v19;
+  CharacterBuilder_1083e90(v14, v19_.v19);
+  if (v19_.v20 == v19_.v19) {
     v15 = 32;
     goto LABEL_19;
   }
-  if (v20 != nullptr) {
+  if (v19_.v20 != nullptr) {
     v15 = 40;
   LABEL_19:
-    (*(void (**)(_QWORD*))(*v20 + v15))(v20);
+    (*(void (**)(_QWORD*))(*v19_.v20 + v15))(v19_.v20);
   }
-  LODWORD(v19[1]) = 0;
-  v19[0] = GameData_2007758;
-  v20 = v19;
-  CharacterBuilder_1083e90(v14, v19);
-  result = (__int64)v20;
-  if (v20 == v19) {
+  LODWORD(v19_.v19[1]) = 0;
+  v19_.v19[0] = GameData_2007758;
+  v19_.v20 = v19_.v19;
+  CharacterBuilder_1083e90(v14, v19_.v19);
+  result = (__int64)v19_.v20;
+  if (v19_.v20 == v19_.v19) {
     v16 = 32;
   }
   else {
-    if (v20 == nullptr) {
+    if (v19_.v20 == nullptr) {
       return result;
     }
     v16 = 40;
   }
-  return (*(__int64 (**)(_QWORD*))(*v20 + v16))(v20);
+  return (*(__int64 (**)(_QWORD*))(*v19_.v20 + v16))(v19_.v20);
 }
 
 __int64 CharacterIllusion_11036e0(__int64 result)
@@ -450,7 +455,8 @@ __int64 (***CharacterIllusion_Unknown5(__int64 (***result)(), double a2,
        0x1.f400000000000p+9f;
   do {
     v7 = *v3;
-    LODWORD(a3) = *((_DWORD*)*v3 + 101);
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*((_DWORD*)*v3 + 101)));
     if (*(float*)&a3 > 0x0.0p+0f) {
       v8 = GameRoutine_10a00a0(0x0.0p+0f, a3, *((float*)v7 + 100));
       game_character_1084940_alt1(*((_QWORD*)v7 + 1), 0,

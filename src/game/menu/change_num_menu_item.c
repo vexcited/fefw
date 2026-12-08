@@ -25,12 +25,12 @@ __int64 ChangeNumMenuItem_17119f0(__int64 a1, char a2);
 __int64 ChangeNumMenuItem_Unknown72(__int64 a1, int a2);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64
     ChangeNumMenuItem_17119f0_alt1(_QWORD,
                                    _QWORD) __asm__("ChangeNumMenuItem_17119f0");
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 ChangeNumMenuItem_17118b0(_DWORD* a1, char a2);
 __int64 ChangeNumMenuItem_1711bd0(_DWORD* a1, char a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,

@@ -895,8 +895,10 @@ __int64 ProcTroopAction_14b5c40(__int64 result, float32x4_t*** a2)
       nn_os_UnlockMutex((__int64)&game_g_random_mutex);
       v34 = cosf((float)((float)(v12 & 7) * 0x1.921fb60000000p+2f) *
                  0x1.0000000000000p-3f);
-      *(float*)&v13 = sinf((float)((float)(v12 & 7) * 0x1.921fb60000000p+2f) *
-                           0x1.0000000000000p-3f);
+      v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(sinf((float)((float)(v12 & 7) * 0x1.921fb60000000p+2f) *
+                       0x1.0000000000000p-3f))));
       *(_QWORD*)&v14 = LODWORD(v34);
       *((_QWORD*)&v14 + 1) = LODWORD(v13);
       v35 = *(float32x4_t*)&v14;

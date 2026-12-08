@@ -891,7 +891,8 @@ float* game_zview_d15100(float* a1, char a2, double a3, double a4, double a5,
                                                (float)(v30 * v30))) *
                             (float)(v30 * v30)) +
                     0x1.0000000000000p+0f);
-        LODWORD(a9) = *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v26);
+        a9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*(
+            _DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v26)));
         v58 =
             v54 *
             (float)((float)((float)-(
@@ -1113,7 +1114,8 @@ LABEL_35:
     v77 = v74;
   }
   v78 = (float)(PSEUDO_UNFUSED(v70 * v76)) + (float)(v69 * v77);
-  LODWORD(a9) = *(_DWORD*)(v56 + 528);
+  a9 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v56 + 528)));
   v79 = *(float*)(*(_QWORD*)(*(_QWORD*)a1 + 144LL) + 4LL) +
         -0x1.0000000000000p-1f;
   v80 = (float)(*(float*)&a9 + *(float*)(v11 + 528)) +

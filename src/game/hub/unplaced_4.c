@@ -1671,7 +1671,8 @@ void game_hub_d977e0(_QWORD* a1)
       v6 = a1[2];
       v7 = v3;
       if (v6 != 0) {
-        LODWORD(v4) = *(_DWORD*)(v6 + 32);
+        v4 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(v6 + 32)));
         GameHr_d95720((void*)x8_handle_, *(_QWORD*)v6, v4);
         v8 = (float32x4_t*)a1[1];
         game_zview_d12d30(*(_QWORD*)(LANES128(v8[1]).n128_u64[1] + 16),

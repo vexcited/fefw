@@ -1768,7 +1768,8 @@ void game_map_anonymous_76ea20(__int64 a1)
            ((unsigned __int64)*(unsigned __int8*)(game_ProcFadeView_instance_ +
                                                   480)
             << 6);
-      LODWORD(v3) = *(_DWORD*)(v7 + 168);
+      v3 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(v7 + 168)));
       if (*(float*)(v7 + 172) == *(float*)&v3) {
         (*(void (**)(unsigned __int64))(*(_QWORD*)(v7 + 160) + 16LL))(v7 + 160),
             v11 =
@@ -1802,7 +1803,7 @@ void game_map_anonymous_76ea20(__int64 a1)
       v9 = *(_QWORD*)(v4 + 152);
       *(_QWORD*)&v2 = 0;
     LABEL_19:
-      *(_QWORD*)&v3 = 0;
+      v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       (*(void (**)(__int64, long double, long double))(v9 + 24))(v4 + 152, v2,
                                                                  v3),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -1829,7 +1830,7 @@ void game_map_anonymous_76ea20(__int64 a1)
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v1", "=w"));
-      LODWORD(v10) = v12;
+      v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v12));
       (*(void (**)(__int64, long double, long double))(
           *(_QWORD*)(v4 + 152) + 24LL))(v4 + 152, v11, v10),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),

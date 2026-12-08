@@ -26,7 +26,7 @@ float Unit_6c7fa0(__int64, __int64);
 void GameHr_6c7cb0(__int64, __int64, __int64);
 __int64 ProcUnitFollow_Destructor(__int64 a1, long double a2);
 __int64 GameHr_7435e0(_QWORD, long double);
-__int64 Height_7c4d10(_QWORD, long double, float);
+__int64 Height_7c4d10(_QWORD, float, float);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 snd_setPosition_100510(_QWORD, _QWORD);
 extern _UNKNOWN* GameData_212cf50;
@@ -249,9 +249,12 @@ void ProcUnitFollow_Unknown2(__int64 a1, long double a2)
       }
       v7 = GameHr_7435e0(a1, a2),
       v70 = COERCE_AS(__typeof__(v70), PSEUDO_REGISTER(float, "s0", "=w"));
-      LODWORD(v9) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+1));
+      v9 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(0x1.0000000000000p+1))));
       if ((v7 & 1) == 0) {
-        *(float*)&v9 = 0x1.0000000000000p+0;
+        v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(0x1.0000000000000p+0)));
       }
       v10 = *(float*)(v2 + 360) +
             (float)((float)(*(float*)&v9 * v6) * 0x1.4000000000000p-1);
@@ -364,15 +367,17 @@ void ProcUnitFollow_Unknown2(__int64 a1, long double a2)
                       0x1.4000000000000p+1) +
               -0x1.4000000000000p+10;
         if (*GameData_212ce80[0] != 0) {
-          *(float*)&v9 =
-              (float)((float)((float)(v16 + 256) * 0x1.4000000000000p+2) +
-                      0x1.4000000000000p+1) +
-              -0x1.4000000000000p+10;
+          v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)((float)((float)((float)(v16 + 256) *
+                                                    0x1.4000000000000p+2) +
+                                            0x1.4000000000000p+1) +
+                                    -0x1.4000000000000p+10)));
           v74 = v8;
           v76 = (float)((float)((float)(v28 + 256) * 0x1.4000000000000p+2) +
                         0x1.4000000000000p+1) +
                 -0x1.4000000000000p+10;
-          Height_7c4d10(*(_QWORD*)(*GameData_212ce80[0] + 61456), v9, v42),
+          Height_7c4d10(*(_QWORD*)(*GameData_212ce80[0] + 61456),
+                        COERCE_AS(float, v9), v42),
               v70 = COERCE_AS(__typeof__(v70),
                               PSEUDO_REGISTER(float, "s0", "=w"));
           v8 = v74;
@@ -381,7 +386,7 @@ void ProcUnitFollow_Unknown2(__int64 a1, long double a2)
           v15 = *(_DWORD*)(v2 + 308);
         }
         else {
-          *(_QWORD*)&v9 = 0;
+          v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         }
         LANES128(v44).n128_u32[3] = 0;
         v43 = v13 + 1;
@@ -464,16 +469,20 @@ void ProcUnitFollow_Unknown2(__int64 a1, long double a2)
                           0x1.4000000000000p+1) +
                   -0x1.4000000000000p+10;
             if (*v41 != 0) {
-              *(float*)&v9 =
-                  (float)((float)((float)(v15 + 256) * 0x1.4000000000000p+2) +
-                          0x1.4000000000000p+1) +
-                  -0x1.4000000000000p+10;
+              v9 =
+                  COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                      unsigned int,
+                      (float)((float)((float)((float)(v15 + 256) *
+                                              0x1.4000000000000p+2) +
+                                      0x1.4000000000000p+1) +
+                              -0x1.4000000000000p+10)));
               v75 = v44;
               v77 = (float)((float)((float)(v56 + 256) * 0x1.4000000000000p+2) +
                             0x1.4000000000000p+1) +
                     -0x1.4000000000000p+10;
               v73 = v8;
-              Height_7c4d10(*(_QWORD*)(*v41 + 61456), v9, v69),
+              Height_7c4d10(*(_QWORD*)(*v41 + 61456), COERCE_AS(float, v9),
+                            v69),
                   v70 = COERCE_AS(__typeof__(v70),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
               v44 = v75;

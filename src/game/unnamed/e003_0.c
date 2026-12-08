@@ -189,7 +189,9 @@ __int64 GameHr_a31610(__int64 a1, __int64 a2)
   _BYTE* v14;
   _QWORD v15[2];
 
-  *(float*)&v4 = _ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8));
+  v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(_ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8)))));
   if (*(float*)&v4 > 0.0) {
     *(_DWORD*)(a1 + 2892) = LODWORD(v4);
   }

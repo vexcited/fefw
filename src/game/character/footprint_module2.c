@@ -836,12 +836,14 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
                       0x1.0000000000000p+0),
       v38 = COERCE_AS(__typeof__(v38),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&v22 = *(double*)&v22;
+      v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(double*)&v22)));
       v43 = LODWORD(v22);
       *((_QWORD*)&v25 + 1) = LANES128(v48).n128_u64[1];
       v23 = vmuls_lane_f32(-LANES128(v48).n128_f32[0], v48, 2) +
             (float)(LANES128(v48).n128_f32[1] * LANES128(v48).n128_f32[3]);
-      *(_QWORD*)&v24 = -0x1.0000000000000p+0;
+      v24 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned long long)(-0x1.0000000000000p+0));
       *(double*)&v25 = v23 + v23;
       if (*(double*)&v25 > 0x1.0000000000000p+0) {
         *(double*)&v25 = 0x1.0000000000000p+0;
@@ -852,11 +854,14 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
       *(double*)&v26 = asin(*(double*)&v25),
       v38 = COERCE_AS(__typeof__(v38),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&v26 = *(double*)&v26;
+      v26 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(double*)&v26)));
       v42 = LODWORD(v26);
-      *(float*)&v26 =
-          vmuls_lane_f32(LANES128(v48).n128_f32[0],
-                         COERCE_AS(float32x2_t, LANES128(v48).n128_u64[0]), 1);
+      v26 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(vmuls_lane_f32(
+              LANES128(v48).n128_f32[0],
+              COERCE_AS(float32x2_t, LANES128(v48).n128_u64[0]), 1))));
       v27 =
           atan2((float)(*(float*)&v26 + (float)(LANES128(v48).n128_f32[2] *
                                                 LANES128(v48).n128_f32[3])) +
@@ -867,7 +872,8 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
                     0x1.0000000000000p+0),
       v38 = COERCE_AS(__typeof__(v38),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      *(float*)&v27 = *(double*)&v27;
+      v27 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(double*)&v27)));
       LANES128(v28).n128_u64[0] = __PAIR64__(v42, v43);
       LANES128(v28).n128_u64[1] = LODWORD(v27);
       v44 = vmulq_f32(v28, vdupq_n_s32(0x42652EE1u));

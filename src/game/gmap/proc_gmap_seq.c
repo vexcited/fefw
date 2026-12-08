@@ -1626,8 +1626,9 @@ float ProcGmapSeq_8804e0(__int64 a1, long double a2, double a3, long double a4,
         game_14a3920(v40);
       }
     }
-    *(float*)&a2 =
-        GameRoutine_17bc5a0_alt1(*(float32x4_t**)(*GameData_212d728[0] + 8));
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(GameRoutine_17bc5a0_alt1(
+                          *(float32x4_t**)(*GameData_212d728[0] + 8)))));
   }
   return *(float*)&a2;
 }
@@ -6667,8 +6668,9 @@ void ProcGmapSeq_885b00(__n128 a1)
                 v17 = *(long double*)(v16 + 48);
               }
               v23_.v23 = v17;
-              LODWORD(v17) =
-                  COERCE_UNSIGNED_INT((float)(0x1.0000000000000p-1f));
+              v17 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                      (float)(0x1.0000000000000p-1f))));
               game_809dc0(v14, &v23_.v23, v17),
                   v17 = COERCE_AS(__typeof__(v17),
                                   PSEUDO_REGISTER(__n128, "v0", "=w"));

@@ -23,8 +23,7 @@ float32x4_t nn_ui2d_detail_5a8380(float, __int64, float32x4_t*,
 void VectorGraphicsLayer_Unknown6_alt1(
     __int64 a1, __int64 a2, float32x4_t* a3,
     float a4) __asm__("VectorGraphicsLayer_Unknown6");
-float nn_ui2d_5a3700_alt1(unsigned __int16*,
-                          long double) __asm__("nn_ui2d_5a3700");
+float nn_ui2d_5a3700_alt1(unsigned __int16*, float) __asm__("nn_ui2d_5a3700");
 float32x4_t
 nn_ui2d_detail_5a8380_alt1(long double, __int64, float32x4_t*,
                            unsigned __int16*) __asm__("nn_ui2d_detail_5a8380");
@@ -206,9 +205,10 @@ void VectorGraphicsLayer_Unknown6(__int64 a1, __int64 a2, float32x4_t* a3,
     *(_BYTE*)(a1 + 28) = 1;
     *(float32x4_t*)&v9 = nn_ui2d_detail_5a8380_alt1(
         a4, a1, &v27_.v27, (unsigned __int16*)(v4 + 8));
-    *(float*)&v9 = v5;
+    v9 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v5)));
     v10 = nn_ui2d_5a3700_alt1((unsigned __int16*)(*(_QWORD*)(a1 + 40) + 104LL),
-                              v9);
+                              COERCE_AS(float, v9));
     v11 = *(_QWORD*)(a1 + 56);
     v12 = *(float32x4_t**)(a1 + 32);
     if (v11 != 0) {

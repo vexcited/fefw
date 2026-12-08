@@ -15454,7 +15454,8 @@ __int64 AIThink_12198a0(__int64* a1, int a2, unsigned __int64 a3,
   v98_.v102 = 0;
   v98_.v107 = v121[0];
   if (game_AIThink_GetAttackResult((int*)&v98_.v98, &v90_.v90)) {
-    LODWORD(v14) = HIDWORD(v90_.v93);
+    v14 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(HIDWORD(v90_.v93)));
     if (*((float*)&v90_.v93 + 1) >= 0x1.6666660000000p-1f) {
       if (v119_.v120 == v119_.v119) {
         v15 = 32;
@@ -17857,8 +17858,9 @@ void AIThink_121d220(__int64 a1, __int64 a2, int a3)
             AIBattleSimulator_11fbe50((__int64)(v13 + 464), 0);
             AIBattleSimulator_11fbe50((__int64)(v13 + 464), 1);
             AiBattleSimulator_11fc090_alt1((__int64)(v13 + 464), 0);
-            *(float*)&v31 =
-                AiBattleSimulator_11fc090_alt1((__int64)(v13 + 464), 1u);
+            v31 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int, (float)(AiBattleSimulator_11fc090_alt1(
+                                  (__int64)(v13 + 464), 1u))));
             AIBattleSimulator_11fc220((__int64)(v13 + 464), v31);
             v32 = *(unsigned __int16*)(v27 + 828);
             if (*(_WORD*)(v27 + 828) != 0) {
@@ -21441,9 +21443,11 @@ __int64 AIThink_1223860(__int64 a1, __int64 a2)
   }
   v67 = v21;
   if ((game_HasSkill_alt1(v44_.v47, &v67) & 1) == 0) {
-    *(float*)&v22 = v44_.v58;
+    v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v44_.v58)));
     if (v44_.v58 > 0x0.0p+0f) {
-      *(float*)&v22 = v44_.v57;
+      v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v44_.v57)));
       if (v44_.v57 < 0x1.0000000000000p-1f) {
         v23 = v44_.v56;
         v24 = v44_.v47[60];
@@ -21462,9 +21466,11 @@ __int64 AIThink_1223860(__int64 a1, __int64 a2)
               v28 = v44_.v58 / (float)(unsigned int)v26;
             }
             v29 = v27 < 0x0.0p+0f;
-            *(_QWORD*)&v22 = 0;
+            v22 =
+                COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
             if (!v29) {
-              *(float*)&v22 = v28;
+              v22 = COERCE_LONG_DOUBLE((
+                  unsigned __int128)(unsigned int)COERCE_AS(unsigned int, v28));
             }
             goto LABEL_21;
           }
@@ -21477,7 +21483,7 @@ __int64 AIThink_1223860(__int64 a1, __int64 a2)
             goto LABEL_9;
           }
         }
-        *(_QWORD*)&v22 = 0;
+        v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       LABEL_21:
         v31 = v60[0];
         v9 = 1;
@@ -26184,8 +26190,11 @@ void game_AIThink_GambitAttackCore_lambda1_Invoke(__int64 a1, _DWORD* a2)
                         AIBattleSimulator_11fbe50((__int64)v186, 0);
                         AIBattleSimulator_11fbe50((__int64)v186, 1);
                         AiBattleSimulator_11fc090_alt1((__int64)v186, 0);
-                        *(float*)&v106 =
-                            AiBattleSimulator_11fc090_alt1((__int64)v186, 1u);
+                        v106 = COERCE_LONG_DOUBLE(
+                            (unsigned __int128)(unsigned int)COERCE_AS(
+                                unsigned int,
+                                (float)(AiBattleSimulator_11fc090_alt1(
+                                    (__int64)v186, 1u))));
                         AIBattleSimulator_11fc220((__int64)v186, v106);
                         if (!v152 ||
                             v193_.v196 >= 1 && v193_.v197 > 0x0.0p+0f) {
@@ -27484,7 +27493,8 @@ LABEL_48:
     if (v72 != 0 && (game_UnitItemList_Find_70f780_alt1(
                          (unsigned __int16*)(v113_.v113 + 828), v72) &
                      0x80000000) != 0) {
-      LODWORD(v16) = *(_DWORD*)&v113_.v115[12];
+      v16 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)&v113_.v115[12]));
       if (*(float*)&v113_.v115[12] < 0x1.6666660000000p-1f) {
         v13 = 0;
         goto LABEL_64;
@@ -30659,7 +30669,10 @@ bool AIThink_1299cc0(__int64 a1)
                   AIBattleSimulator_11fbe50(a1 + 48, 0);
                   AIBattleSimulator_11fbe50(a1 + 48, 1);
                   AiBattleSimulator_11fc090_alt1(a1 + 48, 0);
-                  *(float*)&v47 = AiBattleSimulator_11fc090_alt1(a1 + 48, 1u);
+                  v47 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)COERCE_AS(
+                          unsigned int, (float)(AiBattleSimulator_11fc090_alt1(
+                                            a1 + 48, 1u))));
                   AIBattleSimulator_11fc220(a1 + 48, v47);
                   if (*(_BYTE*)(a1 + 28) != 1 ||
                       *(int*)(a1 + 16320) >= 1 &&
@@ -36018,9 +36031,12 @@ __int64 game_AIThink_ActionArtsAttack_lambda1_Invoke(__int64 result, _DWORD* a2)
                                                                 1);
                                       AiBattleSimulator_11fc090_alt1(
                                           (__int64)v123, 0);
-                                      *(float*)&v65 =
-                                          AiBattleSimulator_11fc090_alt1(
-                                              (__int64)v123, 1u);
+                                      v65 = COERCE_LONG_DOUBLE(
+                                          (unsigned __int128)(unsigned int)
+                                              COERCE_AS(
+                                                  unsigned int,
+                                                  (float)(AiBattleSimulator_11fc090_alt1(
+                                                      (__int64)v123, 1u))));
                                       AIBattleSimulator_11fc220((__int64)v123,
                                                                 v65);
                                       if (!v102 || v130_.v133 >= 1 &&

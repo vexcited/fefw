@@ -394,7 +394,8 @@ __int64 BaseNX_1572a0(__int64 a1)
         if (v15 >= 16667) {
           v16 = v15 + 16667;
           do {
-            LODWORD(v14) = 1099257348;
+            v14 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(1099257348));
             snd_Manager_updateVoice((__int64**)v1, v14);
             Crc32List_1170c0(v1);
             Crc32List_1168a0((__int64**)v1);
@@ -4646,7 +4647,8 @@ float BaseNX_calcSound3DPan(__int64 a1, int* a2, float a3, float a4, float a5)
                 COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s0", "=w"));
         v20 = v61_.v63 == 1;
         v21 = 0x1.0000000000000p+0f;
-        *(float*)&v12 = v61_.v62;
+        v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v61_.v62)));
         if (v61_.v62 != 0x1.0000000000000p+0f) {
           goto LABEL_59;
         }
@@ -4672,7 +4674,7 @@ float BaseNX_calcSound3DPan(__int64 a1, int* a2, float a3, float a4, float a5)
   }
   v18 = *(_DWORD*)(v11 + 336);
   v19 = *(float*)(v11 + 340);
-  *(_QWORD*)&v12 = 0;
+  v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   if (v18 < -9999) {
     v20 = 1;
   }

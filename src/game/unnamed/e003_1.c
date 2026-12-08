@@ -301,7 +301,7 @@ void GameHr_a2c6e0(__int64 a1, __int64 a2, _BYTE* a3, long double a4)
          (_QWORD*)(*(_QWORD*)a1 + 128LL))(a1, a2);
   GameManager_a2bd50(a1, a2, 0, v18);
   if (a3 != nullptr && *a3 != 0) {
-    *(_QWORD*)&v19 = 0;
+    v19 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     _ZN3snd4FadeC2Ef(v20, v19);
     snd_a290c0(a1, (__int64)a3, (__int64)v20, 0, 0, v7);
     _ZN3snd4FadeD2Ev(v20);
@@ -318,15 +318,17 @@ __n128 GameHr_a2c910(_DWORD* a1, __int64 a2)
   _BYTE v8[200];
 
   _ZN3snd4FadeC2ERKS0_(v8, a2);
-  *(float*)&v3 = _ZNK3snd4Fade7getTimeEv(v8);
+  v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(_ZNK3snd4Fade7getTimeEv(v8))));
   if (*(float*)&v3 < 0.0) {
-    LODWORD(v3) = 1148846080;
+    v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1148846080));
     _ZN3snd4FadeC2Ef(v7, v3);
     _ZN3snd4FadeaSERKS0_(v8, v7);
     *(__n128*)&v3 = _ZN3snd4FadeD2Ev(v7);
   }
   GameManager_a2adb0(a1, v8, v3);
-  *(float*)&v4 = _ZNK3snd4Fade7getTimeEv(v8);
+  v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(_ZNK3snd4Fade7getTimeEv(v8))));
   _ZN3snd4FadeC2Ef(v7, v4);
   (*(void (**)(_DWORD*, _BYTE*))(*(_QWORD*)a1 + 72LL))(a1, v7);
   _ZN3snd4FadeD2Ev(v7);
@@ -502,7 +504,9 @@ _QWORD* GameHr_a2e490(__int64 a1, __int64 a2, char a3)
   int v36;
   _QWORD v37[25];
 
-  *(float*)&v6 = _ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8));
+  v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(_ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8)))));
   if (*(float*)&v6 > 0.0) {
     *(_DWORD*)(a1 + 2892) = LODWORD(v6);
   }
@@ -581,7 +585,8 @@ _QWORD* GameHr_a2e490(__int64 a1, __int64 a2, char a3)
       }
       *v26 = 0;
     }
-    *(float*)&v27 = _ZNK3snd4Fade7getTimeEv(a2);
+    v27 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(_ZNK3snd4Fade7getTimeEv(a2))));
     _ZN3snd4FadeC2Ef(v37, v27);
     GameHr_a2c910((_DWORD*)a1, (__int64)v37);
     *(__n128*)&v28 = _ZN3snd4FadeD2Ev(v37);
@@ -742,7 +747,9 @@ void GameHr_a2f660(__int64 a1)
     char* v31;
   } f_;
 
-  *(float*)&v2 = _ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8));
+  v2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(_ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8)))));
   if (*(float*)&v2 > 0.0) {
     *(_DWORD*)(a1 + 2964) = LODWORD(v2);
   }

@@ -926,7 +926,8 @@ game_evt_demo_CharacterWork_CharacterWork_lambda0_Invoke_11c6440(
         }
       LABEL_45:
         *(_DWORD*)(v8 + 392) = *GameData_212d280;
-        *(float*)&v31 = game_11c4de0(v8, 0, 0x0.0p+0f);
+        v31 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(game_11c4de0(v8, 0, 0x0.0p+0f))));
         v32 = v3[15];
         v33 = *(_QWORD*)(v32 + 152);
         v34 = *(_QWORD*)(v32 + 160);

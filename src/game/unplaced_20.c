@@ -4514,20 +4514,24 @@ LABEL_53:
     goto LABEL_70;
   }
 LABEL_71:
-  *(float*)&v66 = game_combat_e401e0((float*)&v107, (float*)a1 + 11);
+  v66 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(game_combat_e401e0((float*)&v107, (float*)a1 + 11))));
   if (*(float*)&v66 != 0x0.0p+0f) {
     v67 = v11 * 0x1.0000000000000p+2f;
     if (!(*(float*)&v66 < 0x0.0p+0f)) {
-      *(float*)&v66 = *(float*)&v66 - v67;
+      v66 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(float*)&v66 - v67)));
       if (!(*(float*)&v66 < 0x0.0p+0f)) {
         goto LABEL_77;
       }
       goto LABEL_76;
     }
-    *(float*)&v66 = v67 + *(float*)&v66;
+    v66 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v67 + *(float*)&v66)));
     if (*(float*)&v66 > 0x0.0p+0f) {
     LABEL_76:
-      *(_QWORD*)&v66 = 0;
+      v66 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     }
   }
 LABEL_77:
@@ -4604,7 +4608,9 @@ LABEL_82:
     if (!(v78 > 2)) {
       switch (v78) {
       case 0:
-        LODWORD(v66) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+        v66 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(-0x1.0000000000000p+0f))));
         v86 = -0x1.0000000000000p+0f;
         v87 = 501870813;
         v88 = 0x1.0000000000000p+0f;
@@ -4619,7 +4625,9 @@ LABEL_82:
         goto LABEL_110;
       }
       v88 = *(float*)&v85;
-      LODWORD(v66) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      v66 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       v86 = -0x1.0000000000000p+0f;
       v87 = 387327021;
       goto LABEL_109;
@@ -4674,7 +4682,9 @@ LABEL_82:
         v95 = -873265715;
       }
       v96 = CharacterModel_1071880(v83, v95);
-      LODWORD(v66) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      v66 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       v86 = -0x1.0000000000000p+0f;
       v87 = v96;
       v77 = v82;
@@ -4682,14 +4692,18 @@ LABEL_82:
       goto LABEL_109;
     }
     if (v78 == 5) {
-      LODWORD(v66) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      v66 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       v86 = -0x1.0000000000000p+0f;
       v87 = 869686455;
       v88 = 0x1.0000000000000p+0f;
       goto LABEL_109;
     }
     if (v78 == 7) {
-      LODWORD(v66) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      v66 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       v86 = -0x1.0000000000000p+0f;
       v87 = -2109400973;
       v88 = 0x1.0000000000000p+0f;

@@ -462,7 +462,7 @@ void nn_g3d_5ef800(__int64 a1, long double a2)
         v34 = v33 + v29;
         v35 = *(unsigned __int8*)(v33 + v29 + 46);
         if ((*(_DWORD*)(*(_QWORD*)(a1 + 88) + 4 * v30) & 0x40000000) == 0) {
-          LODWORD(a2) = v4;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v4));
           if ((*(_BYTE*)(v34 + 41) & 0xE0) != 0) {
             v36 = *(_QWORD*)(v33 + v29 + 16) +
                   4LL * *(unsigned __int8*)(v33 + v29 + 47);
@@ -542,7 +542,7 @@ void nn_g3d_5ef800(__int64 a1, long double a2)
       if ((*(_DWORD*)(*(_QWORD*)(a1 + 88) + 4 * v9) & 0x40000000) == 0) {
         v11 = *(_QWORD*)(a1 + 112);
         v12 = v11 + v8;
-        LODWORD(a2) = v4;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v4));
         if ((*(_BYTE*)(v11 + v8 + 41) & 0xE0) != 0) {
           v13 = *(_QWORD*)(v11 + v8 + 16) +
                 4LL * *(unsigned __int8*)(v11 + v8 + 47);
@@ -808,7 +808,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
             *(_DWORD*)(v90 + 40) = *(_DWORD*)(v94 + 8);
             *(_QWORD*)(v90 + 32) = v95;
           }
-          LODWORD(a2) = v5;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
           v96 = *(_QWORD*)(v81 + v78 + 16) +
                 4LL * *(unsigned __int8*)(v81 + v78 + 47);
           v97 = *(_QWORD*)v96;
@@ -876,7 +876,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
                              0x700000);
         }
         else {
-          LODWORD(a2) = v5;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
           v133 = *(_QWORD*)(v81 + v78 + 16) +
                  4LL * *(unsigned __int8*)(v81 + v78 + 47);
           v134 = *(_QWORD*)v133;
@@ -959,7 +959,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
           *(_DWORD*)(v90 + 40) = *((_DWORD*)v131 + 2);
           *(_QWORD*)(v90 + 32) = v132;
         }
-        LODWORD(a2) = v5;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
         CameraAnimObj_5e9780(v83, v90, *(_QWORD*)(a1 + 48) + 12 * v80, a2);
         ((void (*)(__int64, _QWORD))SkeletalAnimObj_5f6770_ptr
              [3 * ((unsigned __int8)*(_DWORD*)(*(_QWORD*)(a1 + 136) + 4LL) >>
@@ -970,7 +970,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
         goto LABEL_33;
       }
     LABEL_32:
-      LODWORD(a2) = v5;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
       CameraAnimObj_5e9780(v83, v90, *(_QWORD*)(a1 + 48) + 12 * v80, a2);
     LABEL_33:
       v80 += v85;
@@ -988,7 +988,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
     v112 = v81 + v78;
     v90 = v2 + 48 * v79;
     if ((*(_BYTE*)(v112 + 41) & 0xE0) != 0) {
-      LODWORD(a2) = v5;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
       v113 = *(_QWORD*)(v112 + 16) + 4LL * *(unsigned __int8*)(v112 + 47);
       v114 = *(_QWORD*)v113;
       *(_DWORD*)(v90 + 24) = *(_DWORD*)(v113 + 8);
@@ -1089,7 +1089,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
             *(_DWORD*)(v18 + 40) = *(_DWORD*)(v23 + 8);
             *(_QWORD*)(v18 + 32) = v24;
           }
-          LODWORD(a2) = v5;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
           v25 = *(_QWORD*)(v10 + v8 - 31) + 4LL * *(unsigned __int8*)(v10 + v8);
           v26 = *(_QWORD*)v25;
           *(_DWORD*)(v18 + 24) = *(_DWORD*)(v25 + 8);
@@ -1155,7 +1155,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
                              0x700000);
         }
         else {
-          LODWORD(a2) = v5;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
           v62 = *(_QWORD*)(v10 + v8 - 31) + 4LL * *(unsigned __int8*)(v10 + v8);
           v63 = *(_QWORD*)v62;
           *(_DWORD*)(v18 + 24) = *(_DWORD*)(v62 + 8);
@@ -1235,7 +1235,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
           *(_DWORD*)(v18 + 40) = *((_DWORD*)v60 + 2);
           *(_QWORD*)(v18 + 32) = v61;
         }
-        LODWORD(a2) = v5;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
         CameraAnimObj_5e9680(v12, v18, a2);
         ((void (*)(__int64, _QWORD))SkeletalAnimObj_5f6770_ptr
              [3 * ((unsigned __int8)*(_DWORD*)(*(_QWORD*)(a1 + 136) + 4LL) >>
@@ -1246,7 +1246,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
         goto LABEL_8;
       }
     LABEL_7:
-      LODWORD(a2) = v5;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
       CameraAnimObj_5e9680(v12, v18, a2);
     LABEL_8:
       ++v9;
@@ -1263,7 +1263,7 @@ void nn_g3d_5f0040(__int64 a1, long double a2)
     v41 = (unsigned __int8*)(v10 + v8);
     v18 = v2 + 48 * v9;
     if ((*(v41 - 6) & 0xE0) != 0) {
-      LODWORD(a2) = v5;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
       v42 = *(_QWORD*)(v41 - 31) + 4LL * *v41;
       v43 = *(_QWORD*)v42;
       *(_DWORD*)(v18 + 24) = *(_DWORD*)(v42 + 8);

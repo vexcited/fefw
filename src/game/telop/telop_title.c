@@ -25,7 +25,7 @@ __int64 TelopTitle_Unknown12(__int64 result);
 __attribute__((swiftcall)) void snd_a30960(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameRoutine_112180(_QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);

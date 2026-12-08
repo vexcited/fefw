@@ -1293,7 +1293,8 @@ void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
     v12 = *(float*)(v11 + 124);
     v13 = *(float*)(v11 + 140);
     Pane_58dfa0((void*)((float*)&v47_.v47), v11);
-    *(float*)&a6 = v12 + *(float*)&v47_.v47;
+    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v12 + *(float*)&v47_.v47)));
     v14 = v12 + *(float*)&v47_.v48;
     *(float*)&v47_.v47 = v12 + *(float*)&v47_.v47;
     *((float*)&v47_.v47 + 1) = v13 + *((float*)&v47_.v47 + 1);
@@ -1301,7 +1302,7 @@ void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
     *((float*)&v47_.v48 + 1) = v13 + *((float*)&v47_.v48 + 1);
   }
   else {
-    *(_QWORD*)&a6 = 0;
+    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     v14 = 0x0.0p+0f;
     v47_.v47 = 0;
     v47_.v48 = 0;
@@ -1318,7 +1319,7 @@ void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
     v20 = v16 + *(float*)&v45_.v46;
     v21 = v17 + *((float*)&v45_.v46 + 1);
     v14 = *(float*)&v47_.v48;
-    LODWORD(a6) = v47_.v47;
+    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v47_.v47));
     *(float*)&v45_.v46 = v16 + *(float*)&v45_.v46;
     *((float*)&v45_.v46 + 1) = v17 + *((float*)&v45_.v46 + 1);
   }
@@ -1335,9 +1336,11 @@ void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
           0x0.0p+0f) {
     return;
   }
-  *(float*)&a6 = v20 - v18;
+  a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(v20 - v18)));
   if ((float)(v20 - v18) == 0x0.0p+0f) {
-    *(float*)&a6 = v21 - v19;
+    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v21 - v19)));
     if ((float)(v21 - v19) == 0x0.0p+0f) {
       return;
     }
@@ -1355,12 +1358,13 @@ void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
         v31 = v29 + *((float*)&v43_.v43 + 1);
         *(float*)&v43_.v43 = v28 + *(float*)&v43_.v43;
         *((float*)&v43_.v43 + 1) = v29 + *((float*)&v43_.v43 + 1);
-        *(float*)&a6 = v28 + *(float*)&v43_.v44;
+        a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v28 + *(float*)&v43_.v44)));
         *(float*)&v43_.v44 = v28 + *(float*)&v43_.v44;
         *((float*)&v43_.v44 + 1) = v29 + *((float*)&v43_.v44 + 1);
       }
       else {
-        *(_QWORD*)&a6 = 0;
+        a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         v31 = 0x0.0p+0f;
         v43_.v43 = 0;
         v43_.v44 = 0;
@@ -1384,10 +1388,11 @@ void FloatingHelp_18ae160(unsigned int a1, __int64 a2, _QWORD* a3, _QWORD* a4,
         LABEL_42:
           *(float32x2_t*)&a6 = vsub_f32(v34, v35);
           LANES64(v39).n64_u64[0] = LANES64_OF(vsub_f32(v36, v35)).n64_u64[0];
-          *(float*)&a6 =
-              LANES64_OF(vmul_f32(*(float32x2_t*)&a6, *(float32x2_t*)&a6))
-                  .n64_f32[1] +
-              (float)(*(float*)&a6 * *(float*)&a6);
+          a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(LANES64_OF(vmul_f32(*(float32x2_t*)&a6,
+                                                        *(float32x2_t*)&a6))
+                                        .n64_f32[1] +
+                                    (float)(*(float*)&a6 * *(float*)&a6))));
           if (!((float)(LANES64_OF(vmul_f32(v39, v39)).n64_f32[1] +
                         (float)(LANES64(v39).n64_f32[0] *
                                 LANES64(v39).n64_f32[0])) < *(float*)&a6)) {

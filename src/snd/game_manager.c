@@ -67,11 +67,11 @@ __int64 snd_resetBusVolume(_QWORD);
 __int64 snd_resetBuses(_QWORD);
 __int64 snd_setListenerSurround_100980(_QWORD);
 __int64 snd_setVibrationSurround_101640(_QWORD);
-__int64 snd_startBgmVolume(_QWORD, double);
+__int64 snd_startBgmVolume(_QWORD, float);
 __int64 snd_startMasterVolume(_QWORD, float);
-__int64 snd_startSeVolume(_QWORD, double);
+__int64 snd_startSeVolume(_QWORD, float);
 __int64 snd_startVolume_1006d0(_QWORD, _QWORD, _QWORD, float);
-__int64 snd_stopBuses(_QWORD, _QWORD, double);
+__int64 snd_stopBuses(_QWORD, _QWORD, float);
 __int64 snprintf(_QWORD, _QWORD, const char*, ...);
 __int64 strcmp(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -8926,7 +8926,7 @@ LABEL_110:
       if (!snd_Param_isEnvelopeReleased(v2 + 40)) {
         snd_Fade_Fade_10cb00((__int64)&f_.v54, "FadeTime_AllSounds_Skip_Out");
         v4 = *(_QWORD*)v2;
-        *(_QWORD*)&v5 = 0;
+        v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         v6 = v2;
         v7 = 0;
         goto LABEL_4;
@@ -8934,7 +8934,7 @@ LABEL_110:
     LABEL_3:
       snd_Fade_Fade_10cb00((__int64)&f_.v54, "FadeTime_AllSounds_Skip_Out");
       v4 = *(_QWORD*)v2;
-      *(_QWORD*)&v5 = 0;
+      v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       v6 = v2;
       v7 = 1;
     LABEL_4:

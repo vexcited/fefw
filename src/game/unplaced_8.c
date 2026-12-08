@@ -14,7 +14,7 @@ game_195ba40_alt1(__attribute__((swift_indirect_result)) void*,
                   __int64 result) __asm__("game_195ba40");
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameHr_1650a00(_QWORD, _QWORD, _QWORD);
 __int64 game_1650cc0(__int64, __int64);
@@ -96,7 +96,7 @@ __int64 ui_LayoutAccessor_FindPartsLayout(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPriority(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_Setup_155dda0(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_Setup_155dea0(_QWORD, _QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");

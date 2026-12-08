@@ -640,7 +640,7 @@ _QWORD* game_10bce10(__int64 a1, long double a2, long double a3, long double a4,
     LANES128(v34).n128_u64[0] = LANES128(v33).n128_u32[1];
     *((_QWORD*)&v35 + 1) = LANES128(v33).n128_u32[1];
     v45 = v35;
-    LODWORD(v35) = -1027080192;
+    v35 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(-1027080192));
     DWORD1(v36) = -1027080192;
     *((_QWORD*)&v36 + 1) = LANES128(v33).n128_u32[1];
     v44 = v36;

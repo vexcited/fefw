@@ -4674,12 +4674,15 @@ __int64 GameHr_108a260(__int64 result, __int64 a2)
                 v14 = *v10;
                 v10 += 2;
                 v15 = strlen_plt(v13);
-                LODWORD(v16) = *(_DWORD*)(v2 + 32);
+                v16 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(*(_DWORD*)(v2 + 32)));
                 v17 = v15;
                 v24 = powf_plt(v16, v12);
-                LODWORD(v18) = *(_DWORD*)(v2 + 36);
+                v18 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(*(_DWORD*)(v2 + 36)));
                 v23 = powf_plt(v18, v12);
-                LODWORD(v19) = *(_DWORD*)(v2 + 40);
+                v19 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(*(_DWORD*)(v2 + 40)));
                 v20 = powf_plt(v19, v12);
                 *(_QWORD*)&v21 = __PAIR64__(LODWORD(v23), LODWORD(v24));
                 *((float*)&v21 + 2) = v20;

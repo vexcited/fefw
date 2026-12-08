@@ -2577,7 +2577,8 @@ __int64 nvidia_213a60(unsigned int* a1)
     v19 = 37;
     goto LABEL_21;
   }
-  *(_QWORD*)&v12 = 0xFFFFFFFFLL;
+  v12 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0xFFFFFFFFLL));
   v13 = (int*)(v5 + 4);
   v14 = 0;
   v15 = v11;
@@ -2699,7 +2700,8 @@ __int64 nvidia_213c20(unsigned int* a1)
     v19 = 37;
     goto LABEL_21;
   }
-  *(_QWORD*)&v12 = 0xFFFFFFFFLL;
+  v12 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0xFFFFFFFFLL));
   v13 = v5 + 8;
   v14 = 0;
   v15 = v11;

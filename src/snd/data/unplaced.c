@@ -3762,7 +3762,8 @@ void snd_data_f8400(char** result, unsigned __int64 a2, long double a3)
       v26 = (__int64)*result;
       v27 = (char*)(v17 + *result - v24);
       do {
-        *(float*)&a3 = GameHr_f8bc0((__int64)v27, v26);
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(GameHr_f8bc0((__int64)v27, v26))));
         v26 += 152;
         v27 += 152;
       } while ((char*)v26 != v24);

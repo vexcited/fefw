@@ -39,7 +39,7 @@ void ShapeAnimObj_5e9180(__int64 a1, float* a2, unsigned __int8* a3,
     do {
       v10 = *a3++;
       if (v10 != 255 && *v9 != -1) {
-        LODWORD(a4) = v5;
+        a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
         vc[0] = 0x7F800000;
         vc[1] = 0;
         vc[2] = 0;
@@ -67,7 +67,7 @@ void ShapeAnimObj_5e9260(__int64 a1, float* a2, unsigned __int8* a3, __int64 a5,
     do {
       v10 = *a3++;
       if (v10 != 255 && *v9 != -1) {
-        LODWORD(a4) = v5;
+        a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
         *a2 =
             GameHr_5e52c0(*(_QWORD*)(a1 + 8) + 48LL * *v9, a5 + 12LL * *v9, a4);
       }
@@ -584,7 +584,8 @@ void ShapeAnimObj_Unknown3(__int64 a1, long double a2)
         v14 = 0;
         do {
           if ((*(_BYTE*)(*(_QWORD*)(a1 + 88) + v14 + 3) & 0x40) == 0) {
-            *(float*)&a2 = v2;
+            a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int, (float)(v2)));
             v15 = *(_QWORD*)(*(_QWORD*)(a1 + 104) + 40LL) + v13;
             ShapeAnimObj_5e9260(
                 v15 - 36, (float*)(v6 + 4LL * *(int*)(v15 + 4)),
@@ -602,7 +603,8 @@ void ShapeAnimObj_Unknown3(__int64 a1, long double a2)
       v10 = 0;
       do {
         if ((*(_BYTE*)(*(_QWORD*)(a1 + 88) + v10 + 3) & 0x40) == 0) {
-          *(float*)&a2 = v2;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(v2)));
           v11 = (int*)(*(_QWORD*)(*(_QWORD*)(a1 + 104) + 40LL) + v9);
           ShapeAnimObj_5e9180((__int64)(v11 - 10), (float*)(v6 + 4LL * *v11),
                               (unsigned __int8*)(*(_QWORD*)(a1 + 128) + *v11),

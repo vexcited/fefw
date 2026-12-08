@@ -18,9 +18,9 @@ __int64 TalkOtherClanMenuItem_Unknown25(__int64 a1);
 __int64 TalkOtherClanMenuItem_Unknown55(_QWORD* a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 TalkOtherClanMenuItem_19e1c70();
 
 __int64 TalkOtherClanMenuItem_Unknown25(__int64 a1)

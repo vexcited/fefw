@@ -309,7 +309,7 @@ _QWORD* CharacterController_d48b40_alt3(_QWORD* a1, __int64 a2, float a3,
 typedef __int64 GameAlign_22110ac __attribute__((aligned(4)));
 extern GameAlign_22110ac GameData_22110ac_alt5;
 extern _UNALIGNED_INT64 GameData_22110ac_alt6;
-float GameRoutine_1a0ab40_alt1(long double, float);
+float GameRoutine_1a0ab40_alt1(float, float);
 _QWORD* CharacterController_d48b40(_QWORD* a1, __int64 a2, long double a3,
                                    float a4, float a5);
 typedef __int64 GameAlign_22110ac __attribute__((aligned(4)));
@@ -6141,7 +6141,8 @@ void CharacterController_StateAttack_Unknown4(__int64 a1)
   int v57;
 
   GameRoutine_d48540(a1);
-  LODWORD(v2) = *(_DWORD*)(a1 + 80);
+  v2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 80)));
   if (!(*(float*)&v2 >= *(float*)(a1 + 356))) {
     CharacterController_d449c0_alt1(a1, v2);
     if ((*(_BYTE*)(a1 + 369) & 1) != 0) {
@@ -7378,12 +7379,12 @@ _QWORD* CharacterController_d48b40(_QWORD* a1, __int64 a2, long double a3,
     v53 = a4;
     v54 = LODWORD(a3);
     v55 = __cxa_guard_acquire(&GameData_22110b8);
-    LODWORD(a3) = v54;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v54));
     a4 = v53;
     if (v55 != 0) {
       GameData_22110ac_alt6 = 0;
       __cxa_guard_release(&GameData_22110b8);
-      LODWORD(a3) = v54;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v54));
       a4 = v53;
     }
   }
@@ -7398,13 +7399,13 @@ _QWORD* CharacterController_d48b40(_QWORD* a1, __int64 a2, long double a3,
     v61 = v10;
     v58 = __cxa_guard_acquire(&GameData_22110b8);
     v10 = v61;
-    LODWORD(a3) = v57;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v57));
     a4 = v56;
     if (v58 != 0) {
       GameData_22110ac_alt6 = 0;
       __cxa_guard_release(&GameData_22110b8);
       v10 = v61;
-      LODWORD(a3) = v57;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v57));
       a4 = v56;
     }
   }
@@ -7483,8 +7484,9 @@ _QWORD* CharacterController_d48b40(_QWORD* a1, __int64 a2, long double a3,
       v26 = *(float*)&a3;
       v27 = a4;
     }
-    *(float*)&a3 = v26;
-    v22 = GameRoutine_1a0ab40_alt1(a3, v27);
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v26)));
+    v22 = GameRoutine_1a0ab40_alt1(COERCE_AS(float, a3), v27);
   }
   v34 = fw_memory_HeapManager_Allocate_alt2(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
@@ -8270,14 +8272,17 @@ void CharacterController_StateGuard_Unknown4(__int64 a1)
         if (v8 != 0x0.0p+0f || v9 != 0x0.0p+0f) {
           v10 = sqrtf((float)(PSEUDO_UNFUSED(v9 * v9)) + (float)(v8 * v8));
           v11 = v9 / v10;
-          *(float*)&v2 = v8 / v10;
+          v2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(v8 / v10)));
           v12 = (float)(PSEUDO_UNFUSED(v11 * v11)) +
                 (float)(*(float*)&v2 * *(float*)&v2);
           v13 = 0x0.0p+0f;
           if (v12 > 0x0.0p+0f) {
             if (*(float*)&v2 != 0x0.0p+0f || v11 != 0x0.0p+0f) {
               v14 = sqrtf(v12);
-              *(float*)&v2 = *(float*)&v2 / v14;
+              v2 =
+                  COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                      unsigned int, (float)(*(float*)&v2 / v14)));
               v11 = v11 / v14;
             }
             v15 = atan2f_alt2(v2, v11);
@@ -8561,18 +8566,22 @@ void CharacterController_StateRepelled_Unknown3(__int64 a1)
   CharacterController_d48660_alt2(a1, 0xE9D685A7, &v56_.v56);
   v2 = *(_QWORD*)(a1 + 8);
   v3 = 0x0.0p+0f;
-  LODWORD(v4) = *(_DWORD*)(v2 + 820);
+  v4 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v2 + 820)));
   if (*(float*)&v4 < 0x1.99999a0000000p-3f) {
-    *(float*)&v4 = 0x1.99999a0000000p-3f;
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(0x1.99999a0000000p-3f)));
   }
   *(_DWORD*)(v2 + 820) = LODWORD(v4);
-  LODWORD(v4) = *(_DWORD*)(a1 + 88);
+  v4 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 88)));
   v5 = *(float*)(a1 + 92);
   v6 = (float)(PSEUDO_UNFUSED(v5 * v5)) + (float)(*(float*)&v4 * *(float*)&v4);
   if (v6 > 0x0.0p+0f) {
     if (*(float*)&v4 != 0x0.0p+0f || v5 != 0x0.0p+0f) {
       v7 = sqrtf(v6);
-      *(float*)&v4 = *(float*)&v4 / v7;
+      v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(float*)&v4 / v7)));
       v5 = v5 / v7;
     }
     v3 = atan2f_alt2(v4, v5);

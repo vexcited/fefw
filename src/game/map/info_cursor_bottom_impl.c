@@ -12,8 +12,8 @@ void InfoCursorBottomImpl_100d6e0(__int64 a1);
 void InfoCursorBottomImpl_100dff0(_QWORD* a1, long double a2);
 float InfoCursorBottomImpl_100e0f0(_QWORD* a1);
 __n128 InfoCursorBottomImpl_100e5d0(__int64 a1, int a2, __n128 result);
-__attribute__((swiftcall)) void
-math_Quat_FromYawPitchRoll(PSEUDO_X8, long double, float, float);
+__attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
+                                                           float, float);
 __int64 game_100f680(_QWORD*);
 extern _UNKNOWN* GameData_212c188;
 float powf(float, float);
@@ -1389,7 +1389,9 @@ __attribute__((swiftcall)) void InfoCursorBottomImpl_100e7d0(PSEUDO_X8 x8_,
   _QWORD* result;
 
   v3 = 1.0;
-  *(float*)&v4 = powf(1.0 - *(float*)(a1 + 208), 0x1.99999a0000000p-1);
+  v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(powf(1.0 - *(float*)(a1 + 208), 0x1.99999a0000000p-1))));
   v5 = (float)(*(float*)&v4 + -0x1.4ccccc0000000p-1) / 0x1.6666680000000p-2;
   if (v5 <= 1.0) {
     v6 = (float)(*(float*)&v4 + -0x1.4ccccc0000000p-1) / 0x1.6666680000000p-2;
@@ -1467,16 +1469,20 @@ LABEL_20:
               1.0);
   v16 = fabsf(v15);
   v17 = v15 < 0.0;
-  LODWORD(v4) = COERCE_UNSIGNED_INT((float)(-1.0));
+  v4 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(-1.0))));
   v18 = v16 * 0.5;
   if (v17) {
-    *(float*)&v4 = 1.0;
+    v4 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(1.0)));
   }
-  *(float*)&v4 = (float)(1.0 - (float)((float)(v18 * *(float*)&v4) + 0.5)) *
-                 0x1.921fb60000000p+0;
-  result =
-      (math_Quat_FromYawPitchRoll((void*)((_QWORD*)(a2 + 16)), v4, 0.0, 0.0),
-       (void*)((_QWORD*)(a2 + 16)));
+  v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)((float)(1.0 - (float)((float)(v18 * *(float*)&v4) + 0.5)) *
+              0x1.921fb60000000p+0)));
+  result = (math_Quat_FromYawPitchRoll((void*)((_QWORD*)(a2 + 16)),
+                                       COERCE_AS(float, v4), 0.0, 0.0),
+            (void*)((_QWORD*)(a2 + 16)));
   *(float*)a2 = v14;
   {
     result;

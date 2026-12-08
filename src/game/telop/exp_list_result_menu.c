@@ -10,7 +10,7 @@ extern __int64 game_ProcGameSkipView_instance_;
 extern __int64* GameData_212e008[9];
 _DWORD* ExpListResultMenu_Unknown138(__int64 a1, char a2);
 __int64 BasicMenu_16dd280(_QWORD*);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __n128 game_gameui_anonymous_ProcGameUIFade_In(_QWORD, _QWORD, _QWORD, _QWORD,
                                                _QWORD, _QWORD);
 __int64 ExpListResultMenu_Unknown96(__int64 a1, __n128 a2);
@@ -36,7 +36,8 @@ __int64 ExpListResultMenu_Unknown96(__int64 a1, __n128 a2)
       a2 = game_gameui_anonymous_ProcGameUIFade_In(v3, v5, v6, v7, 1, a1);
     }
     LANES128(a2).n128_f32[0] = 1.0;
-    LayoutAccessor_1562680(a1 + 848, "In", *(long double*)&a2);
+    LayoutAccessor_1562680(a1 + 848, "In",
+                           COERCE_AS(float, *(long double*)&a2));
     *(_BYTE*)(a1 + 1120) = 0;
   }
   return (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a1 + 1104LL))(a1, 0);

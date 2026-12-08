@@ -8,7 +8,7 @@ __int64 snd_fnd_WeakHandle_get(_QWORD, long double);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __attribute__((swiftcall)) void snd_play_ff3e0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               _QWORD, double, float);
+                                               _QWORD, float, float);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _DWORD* GameData_212d168;

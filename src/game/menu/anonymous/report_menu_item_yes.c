@@ -19,11 +19,11 @@ __int64 game_menu_anonymous_ReportMenuItem_Yes_ACall_closure_Invoke_187f810(
     __int64 a1, __int64* a2);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 ProcList_9bd480(_QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*GameData_20fb6d8[])();
 extern __int64 (*GameData_20fb758[])();
 __int64 ReportMenuItem_Yes_187f3c0(__int64 a1);

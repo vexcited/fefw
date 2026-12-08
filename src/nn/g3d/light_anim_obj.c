@@ -43,7 +43,7 @@ void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3)
   v9 = v7 - v6;
   v10 = (16LL * v6) | (32LL * v6);
   do {
-    LODWORD(a3) = v3;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v3));
     v11 = *(_QWORD*)(a1 + 16) + v10;
     v12 = *(unsigned int*)(v11 + 20);
     v10 += 48;
@@ -90,7 +90,7 @@ void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
   v12 = a3 + 12LL * v8;
   v13 = (16LL * v8) | (32LL * v8);
   do {
-    LODWORD(a4) = v4;
+    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v4));
     v14 = *(_QWORD*)(a1 + 16) + v13;
     v15 = *(unsigned int*)(v14 + 20);
     v13 += 48;
@@ -105,7 +105,8 @@ float LightAnimObj_Unknown3(__int64 a1, long double a2)
   int v2;
   _DWORD* v5;
 
-  LODWORD(a2) = **(_DWORD**)(a1 + 8);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(**(_DWORD**)(a1 + 8)));
   if (*(float*)(a1 + 64) != *(float*)&a2) {
     v2 = *(_DWORD*)(a1 + 60);
     if (v2 >= 1 && v2 <= *(int*)(a1 + 56)) {
@@ -116,7 +117,7 @@ float LightAnimObj_Unknown3(__int64 a1, long double a2)
       LightAnimObj_5e81c0(*(_QWORD*)(a1 + 96), *(_DWORD**)(a1 + 72), a2);
     }
     v5 = *(_DWORD**)(a1 + 8);
-    LODWORD(a2) = *v5;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*v5));
     *(_DWORD*)(a1 + 64) = *v5;
   }
   return *(float*)&a2;

@@ -385,7 +385,7 @@ void physx_source_physx_src_2ed6a0(__int64 a1, __int64 a2, __int64 a3,
                               PSEUDO_REGISTER(double, "d2", "=w"));
         }
         else {
-          *(_QWORD*)&v23 = 0;
+          v23 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
           {
             __typeof__(a8) z_ = (__typeof__(a8)){0};
             LODWORD(z_) = 1065395159;

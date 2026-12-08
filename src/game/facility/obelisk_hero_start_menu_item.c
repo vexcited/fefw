@@ -12,12 +12,12 @@ game_facility_ObeliskHeroStartMenuItem_CreateConfirmDialog_lambda0_Invoke(
     __int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 ProcList_9bd480(_QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 strlen(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 bool game_879ce0(__int64, _QWORD*, __int64);
 char* game_util_Format(const char*, ...);
 extern _BYTE GameData_225d6e8[12];

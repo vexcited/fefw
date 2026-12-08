@@ -380,13 +380,16 @@ void Cursor_f56980(int8x16_t* a1)
   }
   LANES128(a1[18]).n128_f32[2] = v20;
   v21 = fabsf(v19);
-  *(float*)&v6 = v12 + v21;
+  v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(v12 + v21)));
   *(float*)&v11 = v12 - v21;
   if (*(float*)&v6 > v9) {
-    *(float*)&v6 = v9;
+    v6 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v9)));
   }
   if (!(v12 < v9)) {
-    *(float*)&v6 = v12;
+    v6 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v12)));
   }
   if (*(float*)&v11 < v9) {
     *(float*)&v11 = v9;

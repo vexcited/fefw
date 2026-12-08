@@ -272,9 +272,9 @@ __int64 game_map_ProcSummon_CreateUnit_closure_Invoke(__int64 a1, __int64* a2,
   LODWORD(v41) = 0;
   if (*(_BYTE*)(v4 + 176) == 1) {
     v6 = *(_QWORD*)(v4 + 152);
-    *(_QWORD*)&a3 = 0;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_5:
-    *(_QWORD*)&a4 = 0;
+    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     result = (*(__int64 (**)(__int64, long double, long double))(v6 + 24))(
         v4 + 152, a3, a4),
     v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(__n128, "v0", "=w"));
@@ -292,7 +292,7 @@ __int64 game_map_ProcSummon_CreateUnit_closure_Invoke(__int64 a1, __int64* a2,
   if ((result & 1) != 0) {
     (*(void (**)(__int64))(*(_QWORD*)(v4 + 152) + 16LL))(v4 + 152),
         v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    LODWORD(v30) = v41;
+    v30 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v41));
     result = (*(__int64 (**)(__int64, long double, long double))(
         *(_QWORD*)(v4 + 152) + 24LL))(v4 + 152, v31, v30),
     v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(__n128, "v0", "=w"));

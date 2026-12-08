@@ -348,7 +348,8 @@ void game_cutscene_AnimPlayer_PlayMaterialAnim(__int64* a1, __int64 a2,
               AnimLayerCtrlModule_ce3880_alt1(v9, (__int64)v128_.v128, 0),
                   v41 = COERCE_AS(__typeof__(v41),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
-              *(float*)&v37 = v12;
+              v37 = COERCE_LONG_DOUBLE((
+                  unsigned __int128)(unsigned int)COERCE_AS(unsigned int, v12));
               SkeletalBlendCallback_ce4b70_alt1(v9, 0, v37),
                   v41 = COERCE_AS(__typeof__(v41),
                                   PSEUDO_REGISTER(float, "s0", "=w"));

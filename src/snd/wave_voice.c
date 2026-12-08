@@ -200,7 +200,7 @@ __int64 WaveVoice_18d880(__int64 a1, __int64 a2)
                                     *(float*)(*(_QWORD*)(a1 + 5648) + 276LL));
   v9 = *(_DWORD*)(*(_QWORD*)(a1 + 5648) + 260LL);
   v10 = !snd_Voice_hasFeature22(a1);
-  LODWORD(v11) = v9;
+  v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v9));
   if (v10) {
     v12 = 0;
   }

@@ -70,7 +70,7 @@ __int64 std___1___shared_weak_count___release_weak_alt2(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __n128 GameRoutine_14a1390_alt1(_QWORD*, char) __asm__("GameHr_14a1390");
 __n128 GameHr_14a1520(_QWORD*, char);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");
 extern _UNKNOWN* GameData_212c540;

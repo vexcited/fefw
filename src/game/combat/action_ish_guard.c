@@ -55,7 +55,9 @@ void ActionIshGuard_Unknown6(__int64 a1, long double a2)
       *(_QWORD*)(v7 + 32) = *(_QWORD*)&v15;
       v9 = *(_OWORD*)(v7 + 32);
       *((_QWORD*)&v9 + 1) = DWORD2(v8);
-      LODWORD(v8) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+      v8 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(-0x1.0000000000000p+0f))));
       *(_OWORD*)(v7 + 32) = v9;
       CharacterAnimator_1079580(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL),
                                 -1193575777, v8, -0x1.0000000000000p+0f,
@@ -66,7 +68,9 @@ void ActionIshGuard_Unknown6(__int64 a1, long double a2)
         if (v11 == -574916402 ||
             v11 != (unsigned int)game_108c8a0(*(_DWORD*)(v10 + 120))) {
           if ((CharacterAnimator_1079e10(v10) & 1) != 0) {
-            LODWORD(v12) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+            v12 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                    (float)(-0x1.0000000000000p+0f))));
             CharacterAnimator_1079580(v10, 1817091785, v12,
                                       -0x1.0000000000000p+0f,
                                       0x1.0000000000000p+0f);

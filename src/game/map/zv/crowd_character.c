@@ -420,10 +420,11 @@ void CrowdCharacter_10317a0(__int64 a1)
             *(__n128*)&v40 = nn_os_UnlockMutex_alt1(&game_g_random_mutex),
             v40 =
                 COERCE_AS(__typeof__(v40), PSEUDO_REGISTER(__n128, "v0", "=w"));
-            *(float*)&v40 = fminf(
-                fmaxf((float)(unsigned __int16)v46 / 0x1.fffe000000000p+15f,
-                      0x0.0p+0f),
-                0x1.0000000000000p+0f);
+            v40 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int, (float)(fminf(fmaxf((float)(unsigned __int16)v46 /
+                                                      0x1.fffe000000000p+15f,
+                                                  0x0.0p+0f),
+                                            0x1.0000000000000p+0f))));
             v41 = (float)(*(float*)&v40 * 0x1.f333340000000p+1f) +
                   0x1.99999a0000000p-4f;
             goto LABEL_45;

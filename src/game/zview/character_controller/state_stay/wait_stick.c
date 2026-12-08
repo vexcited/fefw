@@ -10,10 +10,11 @@ __int64 WaitStick_Unknown4(__int64 result, long double a2)
   __int64 v2;
 
   v2 = *(_QWORD*)(result + 8);
-  *(float*)&a2 = (float)(*(float*)(*(_QWORD*)(v2 + 8) + 628LL) *
-                         *(float*)(*(_QWORD*)(v2 + 8) + 628LL)) +
-                 (float)(*(float*)(*(_QWORD*)(v2 + 8) + 624LL) *
-                         *(float*)(*(_QWORD*)(v2 + 8) + 624LL));
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)((float)(*(float*)(*(_QWORD*)(v2 + 8) + 628LL) *
+                                    *(float*)(*(_QWORD*)(v2 + 8) + 628LL)) +
+                            (float)(*(float*)(*(_QWORD*)(v2 + 8) + 624LL) *
+                                    *(float*)(*(_QWORD*)(v2 + 8) + 624LL)))));
   if (*(float*)&a2 <= 0.0) {
     result = *(_QWORD*)(v2 + 24);
     if (*(_BYTE*)(result + 12) != 1 || *(_DWORD*)(result + 8) != 1) {

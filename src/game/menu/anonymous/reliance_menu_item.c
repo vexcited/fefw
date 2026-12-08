@@ -17,12 +17,12 @@ __int64 RelianceMenuItem_Unknown58(__int64 a1);
 __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameHr_1789b00(_QWORD);
 __int64 game_821090(_QWORD);
 __int64 game_anonymous_RuntimeTalk_GetCondition(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 RelianceMenuItem_PlayDecideSe(__int64 result);
 __int64* game_821090_alt1(int) __asm__("game_821090");
 __int64 GameRoutine_15b7b80_alt1(__int64) __asm__("ui_game_15b7b80");

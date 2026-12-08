@@ -23,9 +23,9 @@ game_facility_ItemShopSelectMenu_IsEnableSwitchItemInfoDetail_lambda0_Invoke(
     __int64 a1, _QWORD* a2);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 ItemShopSelectMenu_1874440(__int64 a1, int a2);
 
 __int64 ItemShopSelectMenu_1874060(__int64 a1)

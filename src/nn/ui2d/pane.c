@@ -783,7 +783,9 @@ void Pane_58e740(__int64 a1, __int64 a2, __int64 a3, char a4, long double a5)
     return;
   }
   v9 = *(float32x2_t**)(a1 + 24);
-  *(float*)&a5 = *(float*)(a3 + 24) * (float)*(unsigned __int8*)(a1 + 89);
+  a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(*(float*)(a3 + 24) * (float)*(unsigned __int8*)(a1 + 89))));
   if ((*(_BYTE*)(a3 + 31) & (v9 != nullptr)) != 0) {
     v10 = (int)*(float*)&a5;
   }

@@ -295,14 +295,15 @@ void GameGmapData_13601b0(long double a1, long double a2)
   int v5;
   int v6;
 
-  LODWORD(a1) = *(_DWORD*)(*(_QWORD*)(GameData_21c96f8 + 16) + 120LL);
+  a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*(
+      _DWORD*)(*(_QWORD*)(GameData_21c96f8 + 16) + 120LL)));
   if (*(float*)&a1 >= 0.0) {
     v6 = *(_DWORD*)(*(_QWORD*)(GameData_21c96f8 + 16) + 120LL);
     v2 = *(_QWORD*)(GameData_21f1628 + 16);
     if (*(_BYTE*)(v2 + 680) == 1) {
       v3 = *(_QWORD*)(v2 + 656);
       v4 = v2 + 656;
-      LODWORD(a2) = LODWORD(a1);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a1)));
     }
     else if (*(float*)(v2 + 664) <= 0.0) {
       if (((*(__int64 (**)(__int64, int*, __int64))(
@@ -314,7 +315,7 @@ void GameGmapData_13601b0(long double a1, long double a2)
       }
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 656) + 16LL))(v2 + 656);
       v3 = *(_QWORD*)(v2 + 656);
-      LODWORD(a2) = v6;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v6));
       v4 = v2 + 656;
     }
     else {
@@ -322,7 +323,7 @@ void GameGmapData_13601b0(long double a1, long double a2)
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 656) + 16LL))(v2 + 656);
       v3 = *(_QWORD*)(v2 + 656);
       v4 = v2 + 656;
-      LODWORD(a2) = v5;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v5));
     }
     (*(void (**)(__int64, long double, long double))(v3 + 24))(v4, a1, a2);
     *(_QWORD*)(v2 + 664) = 0;

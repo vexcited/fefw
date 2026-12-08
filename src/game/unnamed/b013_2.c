@@ -6386,7 +6386,8 @@ LABEL_4:
       }
     }
     else {
-      LODWORD(v13) = COERCE_UNSIGNED_INT((float)(0.5));
+      v13 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.5))));
       result = CmdBtlUnit_e7c3f0(v11, 2, 0, v13);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
@@ -6422,7 +6423,8 @@ LABEL_4:
     v21 = _ZNSt3__119__shared_weak_count4lockEv_plt(v27);
     result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v27);
     if (v21 != 0 && v28 != 0) {
-      LODWORD(v22) = COERCE_UNSIGNED_INT((float)(0.5));
+      v22 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.5))));
       v25 = v28;
       v24 = 0;
       goto LABEL_57;
@@ -6452,7 +6454,7 @@ LABEL_4:
     }
   }
   else {
-    *(_QWORD*)&v9 = 0;
+    v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     result = CmdBtlUnit_e7c3f0(v7, 2, 256, v9);
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
@@ -6490,7 +6492,7 @@ LABEL_33:
   if (v21 == 0 || v20 == 0) {
     goto LABEL_51;
   }
-  *(_QWORD*)&v22 = 0;
+  v22 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   v24 = 256;
   v25 = v20;
 LABEL_57:

@@ -120,16 +120,20 @@ __int64 VectorGraphicsShapePathEllipse_Unknown13(__int64* a1, float32x2_t** a2,
   }
   else {
     v20 = (char*)GameData_2135448;
-    *(_QWORD*)&v17 = *((unsigned int*)a1 + 12);
-    *(float*)&v17 =
-        *((float*)a1 + 10) +
-        (float)((float)((float)(*(float*)((char*)((char*)0x400LL) +
-                                          (_QWORD)GameData_2135448) +
-                                (float)(*(float*)((char*)((_UNKNOWN*)0x408LL) +
-                                                  (_QWORD)GameData_2135448) *
-                                        0.0)) *
-                        *(float*)&v17) *
-                0.5);
+    v17 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned long long)(*((unsigned int*)a1 + 12)));
+    v17 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(*((float*)a1 + 10) +
+                (float)((float)((float)(*(float*)((char*)((char*)0x400LL) +
+                                                  (_QWORD)GameData_2135448) +
+                                        (float)(*(float*)((char*)((
+                                                              _UNKNOWN*)0x408LL) +
+                                                          (_QWORD)
+                                                              GameData_2135448) *
+                                                0.0)) *
+                                *(float*)&v17) *
+                        0.5))));
     v21 =
         *((float*)a1 + 11) +
         (float)((float)-(

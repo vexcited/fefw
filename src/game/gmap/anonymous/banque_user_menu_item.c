@@ -20,13 +20,13 @@ __int64
 game_gmap_anonymous_BanqueUserMenuItem_ACall_closure0_Invoke(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameRoutine_16eb960(_QWORD, _QWORD);
 __int64 GmapBanquetMenu_16420e0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*GameData_20711d8[])();
 extern __int64 (*GameData_2071258[])();
 extern __int64* GameData_212d640[9];
@@ -173,9 +173,17 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
   __int64 v14;
   __int64 v15;
   __int64 v16;
-  __int64 v17;
-  _QWORD v18[4];
-  _QWORD* v19;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    __int64 v17;
+    char gap8_[8];
+  } v17_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
+  struct {
+    _QWORD v18[4];
+    _QWORD* v19;
+    char gap40_[160];
+  } v18_;
 
   v1 = *a1;
   if ((*(_BYTE*)(a1[11] + 356LL) & 1) != 0) {
@@ -184,10 +192,10 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
     return 13;
   }
   if (((*(__int64 (**)(_QWORD*))(v1 + 480))(a1) & 1) != 0) {
-    snd_Fade_Fade_10c830(v18, 0.0f);
-    snd_play_ff2d0((void*)(&v17), "SE_SYS_Decide_L_Next",
-                   "SE_SYS_Decide_L_Next", v18, 0, 65537, 0, 0.0f, 1.0f);
-    snd_Fade_Destroy_Fade(v18);
+    snd_Fade_Fade_10c830(v18_.v18, 0.0f);
+    snd_play_ff2d0((void*)(&v17_.v17), "SE_SYS_Decide_L_Next",
+                   "SE_SYS_Decide_L_Next", v18_.v18, 0, 65537, 0, 0.0f, 1.0f);
+    snd_Fade_Destroy_Fade(v18_.v18);
     *(_DWORD*)(a1[11] + 356LL) |= 2u;
     v3 = a1[11];
     *(_DWORD*)(v3 + 356) |= 1u;
@@ -211,21 +219,21 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
     return 13;
   }
   v7 = a1[1];
-  v18[0] = a1;
-  *(_QWORD*)((char*)&v18[1] + 4) = 0;
+  v18_.v18[0] = a1;
+  *(_QWORD*)((char*)&v18_.v18[1] + 4) = 0;
   v8 = *(_QWORD*)(v7 + 152);
-  LODWORD(v18[1]) = 1;
+  LODWORD(v18_.v18[1]) = 1;
   if (v8 != 0) {
     v9 = v8;
   }
   else {
     v9 = v7;
   }
-  v10 = GameRoutine_16eb960(v9, v18);
+  v10 = GameRoutine_16eb960(v9, v18_.v18);
   v11 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v12 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        144, 16, 0);
-  v19 = v18;
+  v18_.v19 = v18_.v18;
   *(_DWORD*)(v12 + 40) = 0;
   *(_QWORD*)(v12 + 48) = 0;
   *(_QWORD*)(v12 + 56) = 0;
@@ -233,8 +241,8 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
   *(_QWORD*)(v12 + 72) = 0;
   *(_BYTE*)(v12 + 82) = 1;
   *(_BYTE*)(v12 + 16) = 30;
-  v18[0] = GameData_20711d8;
-  v18[1] = a1;
+  v18_.v18[0] = GameData_20711d8;
+  v18_.v18[1] = a1;
   strcpy((char*)(v12 + 17), "MID_Menu_Cancel");
   *(_WORD*)(v12 + 80) = 257;
   v13 = GameData_212d640[0];
@@ -244,16 +252,16 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
   *(_QWORD*)(v12 + 8) = 0;
   *(_QWORD*)(v12 + 128) = v12 + 96;
   BasicMenuCursor_16e0c00(v10, v12);
-  if (v19 == v18) {
+  if (v18_.v19 == v18_.v18) {
     v14 = 32;
   }
   else {
-    if (v19 == nullptr) {
+    if (v18_.v19 == nullptr) {
       goto LABEL_13;
     }
     v14 = 40;
   }
-  (*(void (**)(__int64))(*v19 + v14))((__int64)v19);
+  (*(void (**)(__int64))(*v18_.v19 + v14))((__int64)v18_.v19);
 LABEL_13:
   v15 = fw_memory_HeapManager_Allocate(*v11, 144, 16, 0);
   *(_DWORD*)(v15 + 40) = 0;
@@ -262,9 +270,9 @@ LABEL_13:
   *(_QWORD*)(v15 + 64) = 0;
   *(_QWORD*)(v15 + 72) = 0;
   *(_BYTE*)(v15 + 16) = 28;
-  v19 = v18;
-  v18[0] = GameData_2071258;
-  v18[1] = a1;
+  v18_.v19 = v18_.v18;
+  v18_.v18[0] = GameData_2071258;
+  v18_.v18[1] = a1;
   *(_QWORD*)(v15 + 96) = GameData_2071258;
   *(_QWORD*)(v15 + 104) = a1;
   strcpy((char*)(v15 + 17), "MID_Menu_Trade");
@@ -274,14 +282,14 @@ LABEL_13:
   *(_QWORD*)(v15 + 8) = 0;
   *(_QWORD*)(v15 + 128) = v15 + 96;
   BasicMenuCursor_16e0c00(v10, v15);
-  if (v19 == v18) {
+  if (v18_.v19 == v18_.v18) {
     v16 = 32;
     goto LABEL_17;
   }
-  if (v19 != nullptr) {
+  if (v18_.v19 != nullptr) {
     v16 = 40;
   LABEL_17:
-    (*(void (**)(__int64))(*v19 + v16))((__int64)v19);
+    (*(void (**)(__int64))(*v18_.v19 + v16))((__int64)v18_.v19);
   }
   return 10;
 }

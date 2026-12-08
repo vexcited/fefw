@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
-__int64 GameHr_1562680(_QWORD, _QWORD, long double);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 ui_1566440(_QWORD, _QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
@@ -124,8 +124,9 @@ __int64 UnitMakeBodySelectMenu_Unknown85(__int64 a1, long double a2)
     }
     *(_DWORD*)(a1 + 356) |= 4u;
   }
-  LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-  GameHr_1562680(a1 + 952, "Wait", a2);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+  GameHr_1562680(a1 + 952, "Wait", COERCE_AS(float, a2));
   result = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 176) + 16LL))(a1 + 176);
   v7 = *(_QWORD**)(a1 + 184);
   v8 = result;

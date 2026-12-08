@@ -141,7 +141,7 @@ __int64 mkvparser_MasteringMetadata_Parse(__int64 result, __int64 a2,
       }
       v23 = v43;
       v24 = v41;
-      *(_QWORD*)&v20 = 0;
+      v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       if (v43 < 0 || v41 != 8 && v41 != 4) {
         goto LABEL_52;
       }
@@ -149,13 +149,16 @@ __int64 mkvparser_MasteringMetadata_Parse(__int64 result, __int64 a2,
       v44[0] = 0;
       if (((*v25)(v8, v43, v41, v44, v20) & 0x80000000) != 0) {
         v27 = 1;
-        *(_QWORD*)&v20 = 0;
+        v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       }
       else {
         v26 = (LOBYTE(v44[0]) << 16) | (BYTE1(v44[0]) << 8);
         if (v24 == 4) {
-          *(double*)&v20 =
-              COERCE_FLOAT(BYTE3(v44[0]) | ((v26 | BYTE2(v44[0])) << 8));
+          v20 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned long long)COERCE_AS(
+                  unsigned long long,
+                  (double)(COERCE_FLOAT(BYTE3(v44[0]) |
+                                        ((v26 | BYTE2(v44[0])) << 8)))));
           if (COERCE__INT64(fabs(*(double*)&v20)) != 0x7FF0000000000000LL) {
             goto LABEL_23;
           }
@@ -163,13 +166,23 @@ __int64 mkvparser_MasteringMetadata_Parse(__int64 result, __int64 a2,
           v27 = 1;
         }
         else {
-          *(_QWORD*)&v20 =
-              ((unsigned __int64)BYTE6(v44[0]) << 8) |
-              ((unsigned __int64)BYTE5(v44[0]) << 16) |
-              ((((unsigned __int64)(v26 | (unsigned int)BYTE2(v44[0])) << 16) |
-                ((unsigned __int64)BYTE3(v44[0]) << 8) | BYTE4(v44[0]))
-               << 24) |
-              HIBYTE(v44[0]);
+          v20 = COERCE_LONG_DOUBLE((
+              unsigned __int128)(unsigned long long)(((unsigned __int64)BYTE6(
+                                                          v44[0])
+                                                      << 8) |
+                                                     ((unsigned __int64)BYTE5(
+                                                          v44[0])
+                                                      << 16) |
+                                                     ((((unsigned __int64)(v26 |
+                                                                           (unsigned int)BYTE2(
+                                                                               v44[0]))
+                                                        << 16) |
+                                                       ((unsigned __int64)BYTE3(
+                                                            v44[0])
+                                                        << 8) |
+                                                       BYTE4(v44[0]))
+                                                      << 24) |
+                                                     HIBYTE(v44[0])));
           if ((((unsigned __int64)BYTE6(v44[0]) << 8) |
                ((unsigned __int64)BYTE5(v44[0]) << 16) |
                ((((unsigned __int64)(v26 | (unsigned int)BYTE2(v44[0])) << 16) |
@@ -203,31 +216,44 @@ __int64 mkvparser_MasteringMetadata_Parse(__int64 result, __int64 a2,
     }
     v23 = v43;
     v24 = v41;
-    *(_QWORD*)&v20 = 0;
+    v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     if ((v43 & 0x8000000000000000LL) == 0 && (v41 == 8 || v41 == 4)) {
       v28 = *v8;
       v44[0] = 0;
       if (((*v28)(v8, v43, v41, v44, v20) & 0x80000000) != 0) {
         v30 = 1;
-        *(_QWORD*)&v20 = 0;
+        v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         goto LABEL_41;
       }
       v29 = (LOBYTE(v44[0]) << 16) | (BYTE1(v44[0]) << 8);
       if (v24 == 4) {
-        *(double*)&v20 =
-            COERCE_FLOAT(BYTE3(v44[0]) | ((v29 | BYTE2(v44[0])) << 8));
+        v20 =
+            COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+                unsigned long long,
+                (double)(COERCE_FLOAT(BYTE3(v44[0]) |
+                                      ((v29 | BYTE2(v44[0])) << 8)))));
         if (COERCE__INT64(fabs(*(double*)&v20)) != 0x7FF0000000000000LL) {
           goto LABEL_36;
         }
       }
       else {
-        *(_QWORD*)&v20 =
-            ((unsigned __int64)BYTE6(v44[0]) << 8) |
-            ((unsigned __int64)BYTE5(v44[0]) << 16) |
-            ((((unsigned __int64)(v29 | (unsigned int)BYTE2(v44[0])) << 16) |
-              ((unsigned __int64)BYTE3(v44[0]) << 8) | BYTE4(v44[0]))
-             << 24) |
-            HIBYTE(v44[0]);
+        v20 = COERCE_LONG_DOUBLE((
+            unsigned __int128)(unsigned long long)(((unsigned __int64)BYTE6(
+                                                        v44[0])
+                                                    << 8) |
+                                                   ((unsigned __int64)BYTE5(
+                                                        v44[0])
+                                                    << 16) |
+                                                   ((((unsigned __int64)(v29 |
+                                                                         (unsigned int)BYTE2(
+                                                                             v44[0]))
+                                                      << 16) |
+                                                     ((unsigned __int64)BYTE3(
+                                                          v44[0])
+                                                      << 8) |
+                                                     BYTE4(v44[0]))
+                                                    << 24) |
+                                                   HIBYTE(v44[0])));
         if ((((unsigned __int64)BYTE6(v44[0]) << 8) |
              ((unsigned __int64)BYTE5(v44[0]) << 16) |
              ((((unsigned __int64)(v29 | (unsigned int)BYTE2(v44[0])) << 16) |

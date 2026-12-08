@@ -968,7 +968,8 @@ void GameHr_2a0f40(__int64* a1)
         break;
       case 0x4F:
         v5 = SoundVoiceNX_14e360();
-        LODWORD(v6) = *((_DWORD*)i + 8);
+        v6 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*((_DWORD*)i + 8)));
         BaseNx_28b6d0((__int64)v5, *((_DWORD*)i + 6), *((_DWORD*)i + 9),
                       *((_DWORD*)i + 7), v6);
         break;

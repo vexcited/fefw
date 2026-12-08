@@ -31,7 +31,7 @@ __int64 GameVariable_828800(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 game_8224a0(_QWORD);
 __int64 snd_BGM_mute(_QWORD, long double);
-__int64 snd_BGM_playNext(_QWORD, _QWORD, _QWORD, double, float);
+__int64 snd_BGM_playNext(_QWORD, _QWORD, _QWORD, float, float);
 __int64 snd_BGM_resumeMute(_QWORD, long double);
 __int64 snd_BGM_stop_dc4e0(_QWORD, long double);
 __int64 snd_Fade_Destroy_Fade(_QWORD);

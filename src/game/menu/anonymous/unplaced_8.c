@@ -20,7 +20,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
@@ -52,7 +52,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 bool game_gameui_1591680();
 char* LayoutAccessor_1562060_alt1(char* result, __int64, const char*);
 extern _DWORD GameData_1c0f874[6];

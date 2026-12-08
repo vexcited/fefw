@@ -838,8 +838,9 @@ LABEL_180:
   }
 LABEL_244:
   if (*GameData_212d168 == 1) {
-    LODWORD(a2) = *(_DWORD*)(*(_QWORD*)(*GameData_212cfc8[0] + 432) + 404LL);
-    LODWORD(a3) = 1114636288;
+    a2 = COERCE_DOUBLE((unsigned long long)(unsigned int)(*(
+        _DWORD*)(*(_QWORD*)(*GameData_212cfc8[0] + 432) + 404LL)));
+    a3 = COERCE_DOUBLE((unsigned long long)(unsigned int)(1114636288));
     if (*(float*)&a2 >= 0x1.e000000000000p+5f && *GameData_212ce90[0] != 0 &&
         (*(_BYTE*)(*GameData_212ce90[0] + 21) & 2) == 0) {
       v51 = 9;

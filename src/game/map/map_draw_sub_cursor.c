@@ -437,8 +437,10 @@ LABEL_46:
     v79 = v37;
     v40 = *(__int64**)(a1 + 16 + 16 * v32);
     InfoCursorBottomImpl_100d310(*v40);
-    *(float*)&v41 = InfoCursorBottomImpl_100e0f0(
-        *(_QWORD**)(*(_QWORD*)(GameData_21cd120 + 4536) + 40LL));
+    v41 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(InfoCursorBottomImpl_100e0f0(
+            *(_QWORD**)(*(_QWORD*)(GameData_21cd120 + 4536) + 40LL)))));
     InfoCursorBottomImpl_100dff0((_QWORD*)*v40, v41);
     v42 = HIDWORD(v38);
     LANES128(v43).n128_u32[0] = 0;

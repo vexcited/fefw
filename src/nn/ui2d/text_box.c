@@ -1161,11 +1161,15 @@ void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4)
         v9 = a1[27];
         v10 = *((unsigned __int16*)a1 + 137);
         if (v8 != 0) {
-          *(float*)&v11 = GameHr_566df0((__int64)&v18_.v18, v9, v10, 16,
-                                        *(_DWORD**)(v8 + 8), *(_QWORD*)v8);
+          v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int,
+              (float)(GameHr_566df0((__int64)&v18_.v18, v9, v10, 16,
+                                    *(_DWORD**)(v8 + 8), *(_QWORD*)v8))));
         }
         else {
-          *(float*)&v11 = GameHr_566d50((__int64)&v18_.v18, v9, v10);
+          v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int,
+              (float)(GameHr_566d50((__int64)&v18_.v18, v9, v10))));
         }
         GameRoutine_55c5f0_alt1(&v18_.v18, v11);
         if ((*((_WORD*)a1 + 138) & 0x80) != 0) {
@@ -1196,11 +1200,15 @@ void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4)
         v13 = a1[27];
         v14 = *((unsigned __int16*)a1 + 137);
         if (v12 != 0) {
-          *(float*)&v15 = GameHr_5687f0((__int64)&v18_.v18, v13, v14, 16,
-                                        *(_DWORD**)(v12 + 8), *(_QWORD*)v12);
+          v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int,
+              (float)(GameHr_5687f0((__int64)&v18_.v18, v13, v14, 16,
+                                    *(_DWORD**)(v12 + 8), *(_QWORD*)v12))));
         }
         else {
-          *(float*)&v15 = GameHr_568750((__int64)&v18_.v18, v13, v14);
+          v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int,
+              (float)(GameHr_568750((__int64)&v18_.v18, v13, v14))));
         }
         GameRoutine_55c5f0_alt1(&v18_.v18, v15);
         if ((*((_WORD*)a1 + 138) & 0x80) != 0) {

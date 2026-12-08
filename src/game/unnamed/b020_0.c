@@ -12427,12 +12427,14 @@ void GameHr_155c5d0(__int64 a1, long double a2)
         v6 = Cursor_734120(*(unsigned int*)(a1 + 24), *(unsigned int*)(a1 + 28),
                            *(float*)(a1 + 36), v6, *(float*)(a1 + 20), v4);
       }
-      LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
       v7 = *(float*)(a1 + 48);
       v8 = 0.0;
       v9 = *(unsigned __int8*)(a1 + 32);
       if (v6 == 1.0) {
-        *(float*)&a2 = 0.0;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(0.0)));
       }
       v18 = LODWORD(a2);
       if (v9 == 1) {

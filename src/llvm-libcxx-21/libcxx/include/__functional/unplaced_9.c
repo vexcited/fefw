@@ -3,8 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* MapAnimModule_c08ee0(__int64, __int64, unsigned __int64, int);
-__attribute__((swiftcall)) void
-CharacterSound_1095750(PSEUDO_X8, __int64, const char*, long double);
+__attribute__((swiftcall)) void CharacterSound_1095750(PSEUDO_X8, __int64,
+                                                       const char*,
+                                                       float);
 __int64* EntityObject_817440(__int64);
 __int64*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
@@ -272,7 +273,8 @@ LABEL_36:
       LODWORD(z_) = v3[10];
       v18 = z_;
     }
-    CharacterSound_1095750((void*)((__int64)&v19_.v19), v7, v20, v18);
+    CharacterSound_1095750((void*)((__int64)&v19_.v19), v7, v20,
+                           COERCE_AS(float, v18));
   }
 }
 

@@ -802,7 +802,8 @@ __int64 nn_movie_detail_BaseMediaExtractor_DoSetMedia(void* this_)
   v14 = *(_QWORD*)(v11 + 8);
   if (v14 != 0) {
     v15 = nandroid_MatroskaExtractor_Sniff_plt(v14, &v48);
-    *(float*)&v16 = v48;
+    v16 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v48)));
     if (v48 <= v12) {
       v17 = v13;
     }
@@ -836,7 +837,8 @@ __int64 nn_movie_detail_BaseMediaExtractor_DoSetMedia(void* this_)
     *(_QWORD*)(*(_QWORD*)(v11 + 8) + 16LL) = SdkRoutine_4d36b0;
     *(_QWORD*)(*(_QWORD*)(v11 + 8) + 24LL) = SdkRoutine_4d36c0;
     v20 = nandroid_MatroskaExtractor_Sniff_plt(*(_QWORD*)(v11 + 8), &v48);
-    *(float*)&v16 = v48;
+    v16 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v48)));
     if (v48 <= v12) {
       v17 = v13;
     }

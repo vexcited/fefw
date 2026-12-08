@@ -9802,8 +9802,8 @@ LABEL_26:
         v24 + 40, v60, v25);
     snd_Fade_Destroy_Fade(v60);
     v26 = snd_fnd_WeakHandle_get(a1 + 24);
-    LODWORD(v27) = v21;
-    LODWORD(v28) = v22;
+    v27 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v21));
+    v28 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v22));
     if (v26 != 0) {
       v29 = v26 - 5592;
     }
@@ -9847,8 +9847,8 @@ LABEL_26:
         v33 + 40, v60, v34);
     snd_Fade_Destroy_Fade(v60);
     v35 = snd_fnd_WeakHandle_get(a1 + 48);
-    LODWORD(v36) = v21;
-    LODWORD(v37) = v22;
+    v36 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v21));
+    v37 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v22));
     if (v35 != 0) {
       v38 = v35 - 5592;
     }
@@ -9892,8 +9892,8 @@ LABEL_26:
         v42 + 40, v60, v43);
     snd_Fade_Destroy_Fade(v60);
     v44 = snd_fnd_WeakHandle_get(a1 + 72);
-    LODWORD(v45) = v21;
-    LODWORD(v46) = v22;
+    v45 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v21));
+    v46 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v22));
     if (v44 != 0) {
       v47 = v44 - 5592;
     }
@@ -9939,8 +9939,8 @@ LABEL_87:
         v51 + 40, v60, v52);
     snd_Fade_Destroy_Fade(v60);
     v53 = snd_fnd_WeakHandle_get(a1 + 96);
-    LODWORD(v54) = v21;
-    LODWORD(v55) = v22;
+    v54 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v21));
+    v55 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v22));
     if (v53 != 0) {
       v56 = v53 - 5592;
     }

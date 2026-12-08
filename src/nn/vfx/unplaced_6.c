@@ -431,8 +431,10 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
   *((_QWORD*)&v18 + 1) = *(unsigned int*)(v5 + 1580);
   v374 = v18;
   v375 = v17;
-  LODWORD(v18) = *(_DWORD*)(v5 + 1620);
-  LODWORD(v17) = *(_DWORD*)(a2 + 24);
+  v18 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v5 + 1620)));
+  v17 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
   game_5c26c0(v18, *(float*)(a2 + 28), v17, v14, &v373, v15, (float*)&v375,
               (float*)(v5 + 1056), (float*)&v374);
   {
@@ -450,14 +452,16 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
   }
   v23 = *(long double*)(*(_QWORD*)(v19 + 496) + 16LL * *(int*)(a2 + 32));
   *((_QWORD*)&v20 + 1) = *(unsigned int*)(v19 + 1592);
-  LODWORD(v25) = *(_DWORD*)(a2 + 24);
+  v25 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
   {
     v24 = *(float*)(a2 + 28);
     __asm__ volatile("" ::"w"(v24));
   }
   v374 = v20;
   v375 = v23;
-  LODWORD(v20) = *(_DWORD*)(v19 + 1632);
+  v20 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v19 + 1632)));
   game_5c32a0(v20, v24, v25, v21, &v372, v22, (float*)&v375,
               (float*)(v19 + 1072), (float*)&v374);
   if ((a5 & 1) == 0) {

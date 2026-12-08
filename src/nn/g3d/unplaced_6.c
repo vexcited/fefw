@@ -361,7 +361,8 @@ void nn_g3d_5f2340(__int64* a1, __int64 a2, long double a3, double a4,
           else {
             LANES128(v20).n128_u64[0] =
                 *(unsigned __int64*)((char*)LANES128(*(v9)).n128_u64 + 4);
-            *(_QWORD*)&a6 = v28;
+            a6 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned long long)(v28));
             v21 = LANES128(v19[4]).n128_u32[0];
             LANES128(v20).n128_u64[1] = LANES128(*(v9)).n128_u32[3];
             a5 = *(long double*)&v19[1];

@@ -39,7 +39,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_5eab0(_QWORD, _QWORD, _QWORD);
 __int64 nvidia_dlss_rel_source_features_dlaa_602f0(__int64, _QWORD*);
 __int64 nvidia_dlss_rel_source_features_dlaa_7d1e0(float);
 const char* nvidia_dlss_rel_source_a3620(int, _QWORD*);
-double log2_plt(long double);
+double log2_plt(double);
 extern _UNKNOWN NgxData_2b6acb8;
 extern _UNKNOWN NgxData_2b6acc0;
 extern _UNKNOWN NgxData_2b6acc8;
@@ -799,11 +799,12 @@ __int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
   *(_DWORD*)(a2 + 112) = a3[7] & 0xFFFFFF7F;
   v10 = *a3;
   *(_DWORD*)(a2 + 116) = *a3;
-  *(double*)&a5 = (double)v10;
+  a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+      unsigned long long, (double)((double)v10)));
   *(_DWORD*)(a2 + 120) = a3[1];
   *(_BYTE*)(a2 + 144) = a3[9] != 0;
   *(_DWORD*)(a2 + 128) = a3[8];
-  v11 = log2_plt(a5),
+  v11 = log2_plt(COERCE_AS(double, a5)),
   v101 = COERCE_AS(__typeof__(v101),
                    PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
   v102 = COERCE_AS(__typeof__(v102),

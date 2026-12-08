@@ -310,10 +310,11 @@ LABEL_8:
   f_.v133 = v53;
   v54 = (float)v51 / 0x1.fc00000000000p+6f;
   v55 = (float)(char)v44 / 0x1.f800000000000p+5f;
-  *(_QWORD*)&a5 = 0;
+  a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   f_.v134 = v54;
   if (v55 >= 0x0.0p+0f) {
-    *(float*)&a5 = (float)(char)v44 / 0x1.f800000000000p+5f;
+    a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)((float)(char)v44 / 0x1.f800000000000p+5f)));
   }
   if (v55 <= 0x1.0000000000000p+1f) {
     v56 = *(float*)&a5;

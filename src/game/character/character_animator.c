@@ -209,7 +209,9 @@ LABEL_32:
   }
   if (a2 == 119788728 && (v16 = *(_DWORD*)(a1 + 112)) != 0) {
     if (*(float*)&a3 == 0x0.0p+0f) {
-      LODWORD(a3) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+      a3 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(0x1.0000000000000p+0f))));
     }
   }
   else {
@@ -352,7 +354,8 @@ LABEL_87:
   }
   v31 = (__int64)v30;
   AnimLayerCtrlModule_ce3880_alt2(v15, (__int64)v30, 1);
-  *(float*)&v32 = v9 * 0x1.e000000000000p+5f;
+  v32 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(v9 * 0x1.e000000000000p+5f)));
   SkeletalBlendCallback_ce4b70_alt2(v15, 1, v32);
   v33 = *(_QWORD*)(v15 + 32);
   if (*(_BYTE*)(v33 + 124) == 1) {
@@ -381,7 +384,8 @@ LABEL_87:
   }
   if (*(_BYTE*)(a1 + 157) == 1) {
     AnimLayerCtrlModule_ce3880_alt2(v15, v31, 0);
-    *(float*)&v38 = v9 * 0x1.e000000000000p+5f;
+    v38 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v9 * 0x1.e000000000000p+5f)));
     SkeletalBlendCallback_ce4b70_alt2(v15, 0, v38);
     v39 = *(_QWORD*)(v15 + 32);
     if (*(_BYTE*)(v39 + 52) == 1) {
@@ -424,7 +428,8 @@ LABEL_87:
   v47 = game_1070860(v29, v16);
   if (v47 != nullptr) {
     AnimLayerCtrlModule_ce3880_alt2(v45, (__int64)v47, 1);
-    *(float*)&v48 = v9 * 0x1.e000000000000p+5f;
+    v48 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v9 * 0x1.e000000000000p+5f)));
     SkeletalBlendCallback_ce4b70_alt2(v45, 1, v48);
     v49 = *(_QWORD*)(v45 + 32);
     if (*(_BYTE*)(v49 + 124) == 1) {
@@ -795,7 +800,7 @@ float CharacterAnimator_107a200(__int64 a1, long double a2)
   float* v9;
 
   v2 = *(_QWORD*)(a1 + 96);
-  *(_QWORD*)&a2 = 0;
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   if (v2 == 0) {
     return *(float*)&a2;
   }
@@ -822,7 +827,8 @@ float CharacterAnimator_107a200(__int64 a1, long double a2)
       if (v8 != 0) {
         v9 = *(float**)(v8 + 16);
         if (v9 != nullptr) {
-          *(float*)&a2 = *v9 * 0x1.1111120000000p-6f;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(*v9 * 0x1.1111120000000p-6f)));
         }
       }
       return *(float*)&a2;
@@ -840,7 +846,7 @@ float CharacterAnimator_107a200(__int64 a1, long double a2)
   }
   (*(void (**)(__int64, long double))(*(_QWORD*)v5 + 16LL))(v5, a2);
   std___1___shared_weak_count___release_weak(v5);
-  LODWORD(a2) = 0;
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(0));
   if (v6 != 0) {
     goto LABEL_15;
   }

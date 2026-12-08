@@ -5,9 +5,9 @@
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8);
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
-                                                 _QWORD, double, float);
+                                                 _QWORD, float, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*snd_Vec3_vtable[])();
 __attribute__((swiftcall)) void game_sound_80e4d0(PSEUDO_X8 x8_, _QWORD* result,
                                                   __int64 a2);

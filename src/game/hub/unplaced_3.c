@@ -3749,7 +3749,8 @@ __int64 game_hub_d97c00(_QWORD* a1, char a2)
       v7 = a1[2];
       v8 = result;
       if (v7 != 0) {
-        LODWORD(v5) = *(_DWORD*)(v7 + 32);
+        v5 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(v7 + 32)));
         GameRoutine_d95720((void*)&v65_, *(_QWORD*)v7, v5);
         v9 = a1[1];
         v60_.v63 = 0;

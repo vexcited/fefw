@@ -1308,7 +1308,8 @@ void wld_map_MapEffectPlacer_PlaceTagged(_QWORD* a1, __int64 a2, __int64 a3,
       }
       v19 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 296, 16, 0);
-      *(float*)&v20 = a4;
+      v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(a4)));
       *(_QWORD*)(v19 + 8) = 0;
       *(_QWORD*)(v19 + 16) = 0;
       *(_QWORD*)v19 = v16;

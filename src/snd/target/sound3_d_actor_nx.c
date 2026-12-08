@@ -249,7 +249,7 @@ __int64 Sound3DActorNX_Unknown5(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
            *(_QWORD*)(a2 + 16)) &
        1) != 0) {
     v12 = *(_DWORD**)(a4 + 5648);
-    LODWORD(v11) = v12[107];
+    v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v12[107]));
     v13 = v12[104];
     if (v12[106] == 1) {
       v14 = 1;

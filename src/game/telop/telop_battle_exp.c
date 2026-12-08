@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Config_bc7060(_QWORD, _QWORD);
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
+__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameHr_173fe30(__int64);
 __int64 GameRoutine_1743280(__int64);
 __int64 GameHr_9a58b0(_QWORD);
@@ -1431,8 +1431,9 @@ LABEL_289:
 __int64 TelopBattleExp_Unknown35(__int64 result, long double a2)
 {
   if (*(_BYTE*)(result + 928) == 1) {
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-    return GameRoutine_1562680(result + 168, "Animal_In", a2);
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+    return GameRoutine_1562680(result + 168, "Animal_In", COERCE_AS(float, a2));
   }
   return result;
 }
@@ -1440,8 +1441,10 @@ __int64 TelopBattleExp_Unknown35(__int64 result, long double a2)
 __int64 TelopBattleExp_Unknown39(__int64 result, long double a2)
 {
   if (*(_BYTE*)(result + 928) == 1) {
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-    return GameRoutine_1562680(result + 168, "Animal_Out", a2);
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+    return GameRoutine_1562680(result + 168, "Animal_Out",
+                               COERCE_AS(float, a2));
   }
   return result;
 }

@@ -1161,7 +1161,8 @@ LABEL_14:
       v12 = *(float*)(v11 + 36);
       v14 = *(float*)(v11 + 48);
       if (v12 >= v13) {
-        LODWORD(v4) = *(_DWORD*)(v11 + 44);
+        v4 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(v11 + 44)));
       }
       else {
         v15 = *(_DWORD*)(v11 + 52);
@@ -1174,7 +1175,9 @@ LABEL_14:
         v19 = *(float*)(v11 + 40);
         v20 = *(float*)(v11 + 44);
         *(float*)(v11 + 36) = v18;
-        *(float*)&v4 = Cursor_734120(v15, v16, v19, v20, v18, v13);
+        v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(Cursor_734120(v15, v16, v19, v20, v18, v13))));
       }
       *(_DWORD*)(v11 + 48) = LODWORD(v4);
       if (*(float*)&v4 != v14) {
@@ -1189,7 +1192,8 @@ LABEL_14:
                    104LL * (int)v22) == 0 ||
         (CharacterAnimator_1079e10(*(_QWORD*)(a1 + 80)) & 1) != 0 ||
         (*(_BYTE*)(a1 + 52) & 1) != 0) {
-      LODWORD(v4) = *(_DWORD*)(a1 + 60);
+      v4 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 60)));
       if (*(float*)&v4 <= 0x0.0p+0f ||
           (v23 = *(_QWORD*)(a1 + 16), LODWORD(v4) = *(_DWORD*)(v23 + 36),
            *(float*)&v4 >= *(float*)(v23 + 32))) {

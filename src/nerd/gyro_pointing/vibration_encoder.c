@@ -2,14 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 nerd_Butterworth_DoInit_plt(_QWORD, _QWORD, _QWORD, long double,
-                                    long double);
+__int64 nerd_Butterworth_DoInit_plt(_QWORD, _QWORD, _QWORD, double, double);
 __int64 nerd_VibrationDecoder_GenerateChunk_plt(_QWORD, _QWORD, _QWORD);
 __int64 nerd_VibrationDecoder_Init_plt(_QWORD, _QWORD);
 __int64 nerd_VibrationEncoder_ExtractBand_plt(_QWORD, _QWORD, _QWORD, _QWORD,
                                               _QWORD);
-__int64 nerd_VibrationEncoder_Init_plt(_QWORD, long double, float, float,
-                                       float);
+__int64 nerd_VibrationEncoder_Init_plt(_QWORD, float, float, float, float);
 __int64 nerd_VibrationEncoder_Init_6d14e0(void* this_, unsigned int a2,
                                           long double a3, long double a4,
                                           float a5, float a6, unsigned int a7);
@@ -54,7 +52,9 @@ __int64 nerd_VibrationEncoder_Init_6d14e0(void* this_, unsigned int a2,
         v12 = a6 <= *(float*)&a4;
         *((_DWORD*)this_ + 410) = (unsigned __int16)a7 / 0xC8u;
         v13 = *(float*)&a4;
-        *(double*)&a4 = *(float*)&a3;
+        a4 =
+            COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+                unsigned long long, (double)(*(float*)&a3)));
         *((_DWORD*)this_ + 406) = a2;
         *((_DWORD*)this_ + 407) = a7;
         *((_DWORD*)this_ + 408) = v9;
@@ -71,18 +71,32 @@ __int64 nerd_VibrationEncoder_Init_6d14e0(void* this_, unsigned int a2,
         *((_QWORD*)this_ + 196) = 0;
         *((_DWORD*)this_ + 394) = 0;
         *((_DWORD*)this_ + 409) = v19;
-        *(double*)&a3 = (double)a7;
-        result = nerd_Butterworth_DoInit_plt((char*)this_ + 384, 6, 1, a3, a4);
+        a3 =
+            COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+                unsigned long long, (double)((double)a7)));
+        result = nerd_Butterworth_DoInit_plt((char*)this_ + 384, 6, 1,
+                                             COERCE_AS(double, a3),
+                                             COERCE_AS(double, a4));
         if ((_DWORD)result == 0) {
           v22 = *((_DWORD*)v18 + 409) != 0 ? a7 : a2;
-          *(double*)&v20 = (double)v22;
-          *(double*)&v21 = v13;
-          result = nerd_Butterworth_DoInit_plt(v18, 6, 0, v20, v21);
+          v20 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned long long)COERCE_AS(
+                  unsigned long long, (double)((double)v22)));
+          v21 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned long long)COERCE_AS(
+                  unsigned long long, (double)(v13)));
+          result = nerd_Butterworth_DoInit_plt(
+              v18, 6, 0, COERCE_AS(double, v20), COERCE_AS(double, v21));
           if ((_DWORD)result == 0) {
-            *(double*)&v24 = a5;
-            *(double*)&v23 = v11;
-            result =
-                nerd_Butterworth_DoInit_plt((char*)v18 + 1176, 6, 1, v23, v24);
+            v24 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned long long)COERCE_AS(
+                    unsigned long long, (double)(a5)));
+            v23 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned long long)COERCE_AS(
+                    unsigned long long, (double)(v11)));
+            result = nerd_Butterworth_DoInit_plt((char*)v18 + 1176, 6, 1,
+                                                 COERCE_AS(double, v23),
+                                                 COERCE_AS(double, v24));
             if ((_DWORD)result == 0) {
               if (*((_DWORD*)v18 + 409) == 1) {
                 v27 = a2;
@@ -90,10 +104,15 @@ __int64 nerd_VibrationEncoder_Init_6d14e0(void* this_, unsigned int a2,
               else {
                 v27 = a7;
               }
-              *(double*)&v25 = (double)v27;
-              *(double*)&v26 = a6;
-              result =
-                  nerd_Butterworth_DoInit_plt((char*)v18 + 792, 6, 0, v25, v26);
+              v25 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned long long)COERCE_AS(
+                      unsigned long long, (double)((double)v27)));
+              v26 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned long long)COERCE_AS(
+                      unsigned long long, (double)(a6)));
+              result = nerd_Butterworth_DoInit_plt((char*)v18 + 792, 6, 0,
+                                                   COERCE_AS(double, v25),
+                                                   COERCE_AS(double, v26));
               if ((_DWORD)result == 0) {
                 return nerd_VibrationDecoder_Init_plt((char*)v18 + 1584, a7);
               }
@@ -110,10 +129,11 @@ __int64 nerd_VibrationEncoder_Init_6d16e0(void* this_, long double a2)
 {
 
 #pragma clang fp contract(off)
-  *(_QWORD*)&a2 = 0x4300000043000000LL;
-  return nerd_VibrationEncoder_Init_plt(this_, a2, 0x1.9000000000000p+7f,
-                                        0x1.0000000000000p+8f,
-                                        0x1.9000000000000p+8f);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(0x4300000043000000LL));
+  return nerd_VibrationEncoder_Init_plt(
+      this_, COERCE_AS(float, a2), 0x1.9000000000000p+7f, 0x1.0000000000000p+8f,
+      0x1.9000000000000p+8f);
 }
 
 __int64 nerd_VibrationEncoder_ProcessChunk(__int64 a1, __int64 a2, float* a3)

@@ -1219,12 +1219,14 @@ __int64 SdkHr_657b60(__int64 result, _QWORD* a2, int a3, __int64 a4,
         v12 = *(_QWORD*)(a4 + 16);
         if ((unsigned __int64)(v11 + 1) <= v12) {
           *(_QWORD*)(a4 + 8) = v11 + 1;
-          *(double*)&a5 = *v11;
+          a5 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned long long)COERCE_AS(
+                  unsigned long long, (double)(*v11)));
         }
         else {
           *(_QWORD*)(a4 + 8) = v12;
           *(_BYTE*)(a4 + 24) = 1;
-          *(_QWORD*)&a5 = 0;
+          a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         }
         v13 =
             SdkRoutine_858b30(*(_QWORD*)(v8 + 8), *(_QWORD*)(v8 + 16), *a2, a5);
@@ -1257,10 +1259,11 @@ __int64 SdkHr_657b60(__int64 result, _QWORD* a2, int a3, __int64 a4,
     v16 = *(_QWORD*)(a4 + 16);
     if ((unsigned __int64)(v15 + 1) <= v16) {
       *(_QWORD*)(a4 + 8) = v15 + 1;
-      *(double*)&a5 = *v15;
+      a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
+          unsigned long long, (double)(*v15)));
     }
     else {
-      *(_QWORD*)&a5 = 0;
+      a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       *(_QWORD*)(a4 + 8) = v16;
       *(_BYTE*)(a4 + 24) = 1;
     }

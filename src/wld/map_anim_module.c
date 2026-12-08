@@ -1629,14 +1629,14 @@ __int64 MapAnimModule_c09420(__int64 result, int a2, long double a3)
       a2 = v35;
       v32 = v31;
       result = v36;
-      LODWORD(a3) = v29;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v29));
       v3 = v30;
       if (v32 != 0) {
         *v5 = wld_Crc32_alt1(0, "AnimCtrlModule", 0xEu);
         __cxa_guard_release(GameData_212ea90);
         a2 = v35;
         result = v36;
-        LODWORD(a3) = v29;
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v29));
         v3 = v30;
       }
     }
@@ -1662,7 +1662,7 @@ __int64 MapAnimModule_c09420(__int64 result, int a2, long double a3)
                 v17 = (*(float (**)(_QWORD, long double, float, float))(
                     v13 + 16))(*(_QWORD*)(v13 + 24), a3, *(float*)(v13 + 4),
                                *(float*)(v13 + 8));
-                LODWORD(a3) = v14;
+                a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v14));
                 a2 = v16;
                 result = v15;
                 *(float*)v13 = v17;
@@ -1685,12 +1685,12 @@ __int64 MapAnimModule_c09420(__int64 result, int a2, long double a3)
       v33 = LODWORD(a3);
       v34 = v18;
       result = __cxa_guard_acquire(GameData_212eaa0);
-      LODWORD(a3) = v33;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v33));
       v18 = v34;
       if ((_DWORD)result != 0) {
         *v20 = wld_Crc32_alt1(0, "MaterialAnimModule", 0x12u);
         result = __cxa_guard_release(GameData_212eaa0);
-        LODWORD(a3) = v33;
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v33));
         v18 = v34;
       }
     }
@@ -2045,11 +2045,13 @@ __int64 MapAnimModule_Unknown5(__int64 result)
         if ((*(_BYTE*)(v3 + 352) & 1 | ((*(_BYTE*)(v3 + 344) & 1) == 0)) != 0) {
           v4 = 248;
         }
-        *(float*)&v2 =
-            (float)((float)((float)((float)*(int*)(v3 + v4 + 40) / 60.0) +
-                            (float)*(int*)(v3 + v4 + 36)) +
-                    (float)((float)*(int*)(v3 + v4 + 44) / 3600.0)) *
-            100.0;
+        v2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)((float)((float)((float)((float)*(int*)(v3 + v4 + 40) /
+                                            60.0) +
+                                    (float)*(int*)(v3 + v4 + 36)) +
+                            (float)((float)*(int*)(v3 + v4 + 44) / 3600.0)) *
+                    100.0)));
         return MapAnimModule_c09420(v1, 0, v2);
       }
     }

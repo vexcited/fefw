@@ -3470,7 +3470,8 @@ __int64 nn_g3d_5f6180(__int64 result, unsigned __int16* a2, __int64 a3,
       v23 = (_QWORD*)v9;
       v24 = 0;
       memset(v61, 0, sizeof(v61));
-      *(float*)&v13 = 0x1.0000000000000p+0f - a4;
+      v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x1.0000000000000p+0f - a4)));
       v25 = *((_QWORD*)v14 + 9);
       v26 = fabsf(a4);
       v65 = v18;
@@ -3527,11 +3528,13 @@ __int64 nn_g3d_5f6180(__int64 result, unsigned __int16* a2, __int64 a3,
                   v62_.v63 = 1065353216;
                   (*(void (**)(__int64, _DWORD*))(*(_QWORD*)v34 + 16LL))(
                       v34, v62_.v62);
-                  LODWORD(v13) = v62_.v63;
+                  v13 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(v62_.v63));
                 }
                 else {
-                  LODWORD(v13) =
-                      COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+                  v13 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                          (float)(0x1.0000000000000p+0f))));
                 }
                 (*((void (**)(_QWORD*, _QWORD, __int128*, _QWORD,
                               long double))nn_g3d_5f33e0_ptr_ptr +
@@ -3575,14 +3578,17 @@ __int64 nn_g3d_5f6180(__int64 result, unsigned __int16* a2, __int64 a3,
                   v43 = *((_DWORD*)v23 + 3);
                   v44 = v61[0];
                   v45 = v23[3];
-                  *(float*)&v13 = a4;
+                  v13 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int,
+                                                                 (float)(a4)));
                   *((_DWORD*)v23 + 3) = v43 & 0xFFFFFFFB;
                   if (v45 != 0) {
                     *(_QWORD*)&v56_.v56 = 0;
                     *((_QWORD*)&v56_.v56 + 1) = __PAIR64__(LODWORD(a4), v28);
                     (*(void (**)(__int64, __int128*, float))(
                         *(_QWORD*)v45 + 16LL))(v45, &v56_.v56, a4);
-                    LODWORD(v13) = DWORD3(v56_.v56);
+                    v13 = COERCE_LONG_DOUBLE(
+                        (unsigned __int128)(unsigned int)(DWORD3(v56_.v56)));
                   }
                   result = (*((__int64 (**)(_QWORD*, _QWORD, _DWORD*, _QWORD,
                                             long double))nn_g3d_5f33e0_ptr_ptr +

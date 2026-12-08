@@ -12419,7 +12419,8 @@ __int64 gfxa_18e0a40(__int64* a1, float* a2)
                                          *(_OWORD*)LANES64((*v14)[8]).n64_u64)),
                     v90, (*v14)[8], 1),
                 v89, *(float32x4_t*)LANES64((*v14)[8]).n64_u64, 2)));
-        LODWORD(v16) = DWORD2(v16);
+        v16 =
+            COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD2(v16)));
         if (*((float*)&v16 + 2) >= (float)-a2[5]) {
           v17 = LANES64(v15[10]).n64_u64[0];
           if (LANES64(v15[11]).n64_u64[0] != v17) {

@@ -3209,7 +3209,8 @@ void Seq_Unknown3_1133970(__int64 a1, double a2, double a3, long double a4)
     v7 = v5 == 0x0.0p+0f;
     v8 = v5 < 0x0.0p+0f;
     v9 = 0x1.0b33320000000p+4f;
-    *(float*)&a4 = v6 * 0x1.f400000000000p+9f;
+    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v6 * 0x1.f400000000000p+9f)));
     if (!v8 && !v7) {
       v9 = *(float*)&a4;
     }

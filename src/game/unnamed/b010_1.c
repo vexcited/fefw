@@ -4085,7 +4085,8 @@ __int64 GameHr_c172a0(__int64 a1, __int64* a2, __int64* a3, unsigned int* a4)
   v6 = (__int64*)fw_memory_g_heap_manager_ptr;
   v7 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       104, 16, 0);
-  *(float*)&v8 = wld_c0ed40(v7, a1, *a2, *a3, *a4);
+  v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(wld_c0ed40(v7, a1, *a2, *a3, *a4))));
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2203500,
                             memory_order_acquire) &
        1) == 0 &&

@@ -1667,7 +1667,9 @@ __int64 nvidia_dlss_rel_source_features_dlaa_61540(__int64 a1, __int64 a2,
     v158 = v36 * v43;
   }
   v44 = *(_DWORD*)(a4 + 512);
-  LODWORD(v40) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+1f));
+  v40 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+          (float)(0x1.0000000000000p+1f))));
   v45 = -1160773630;
   v46 = *(_DWORD*)(a4 + 516);
   v47 = 572;

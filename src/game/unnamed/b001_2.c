@@ -4197,19 +4197,24 @@ __int64 GameHr_28b6d0(__int64 a1, int a2, int a3, int a4, long double a5,
   __int64 v11;
   __int64 result;
 
-  *(_QWORD*)&a6 = 0xC3000000C3000000LL;
-  *(_QWORD*)&a7 = 0x4300000043000000LL;
+  a6 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(0xC3000000C3000000LL));
+  a7 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(0x4300000043000000LL));
   v7 = *(_QWORD*)(a1 + 1488);
   v9 = (unsigned int)(a2 + 1);
   v11 = v7 + ((__int64)a4 << 8);
   if (!(*(float*)&a5 < -128.0)) {
-    *(float*)&a6 = *(float*)&a5;
+    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(float*)&a5)));
   }
   if (!(*(float*)&a5 > 128.0)) {
-    *(float*)&a5 = *(float*)&a6;
+    a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(float*)&a6)));
   }
   else {
-    *(float*)&a5 = 128.0;
+    a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(128.0)));
   }
   result = GameHr_2b7850(v11, v9, a3, *(float*)&a5);
   if (a3 == 0) {

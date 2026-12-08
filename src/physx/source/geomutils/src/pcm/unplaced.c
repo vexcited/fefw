@@ -70,7 +70,8 @@ __int64 physx_source_geomutils_src_pcm_4d9a60(
   v43_.v43[6] = v46;
   v43_.v44 = 1;
   *(_OWORD*)&v46[4] = GameData_1a83090;
-  *(float*)&v23 = a9;
+  v23 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a9)));
   v43_.v45 = a2;
   v24 = *a8;
   v25 = a1;

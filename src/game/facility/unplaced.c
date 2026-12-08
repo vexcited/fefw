@@ -34,7 +34,7 @@ __attribute__((swiftcall)) void game_facility_14078d0(PSEUDO_X8, _QWORD*,
                                                       float*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int16* FacilitySceneBase_1958ed0(__int16* result, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* game_821090(int);
@@ -80,7 +80,7 @@ __int64 GameRoutine_b3aee0(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 RelianceCheck_19a7f00(_QWORD, _QWORD, _QWORD);
 __int64 RidePool_93cc20(_QWORD, _QWORD);
-__int64 SceneCharacter_14019b0(_QWORD, long double);
+__int64 SceneCharacter_14019b0(_QWORD, float);
 __int64 SceneManager_138e200(_QWORD, _QWORD);
 __int64 UnitUtil_15e0640(__int64, __int64, int, int, char);
 __int64 Vector_650e70(_QWORD);
@@ -131,7 +131,7 @@ __n128 game_facility_144fa20_alt1(_QWORD, float,
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 nn_os_UnlockMutex(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
     "std___1___shared_weak_count___release_weak");
 bool GameHr_822320(unsigned int);
@@ -6887,14 +6887,15 @@ __int64 game_facility_1499450(__int64* a1, __int64 a2, long double a3)
   if (*v11 != 0) {
     if (*v11 == 102) {
       if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v11) != 0) {
-        *(float*)&a3 = 0.0;
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(0.0)));
       }
-      return SceneCharacter_14019b0(a2, a3);
+      return SceneCharacter_14019b0(a2, COERCE_AS(float, a3));
     }
   LABEL_12:
-    *(_QWORD*)&a3 = 0;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   }
-  return SceneCharacter_14019b0(a2, a3);
+  return SceneCharacter_14019b0(a2, COERCE_AS(float, a3));
 }
 
 __attribute__((swiftcall)) void game_facility_14995e0(PSEUDO_X8 x8_, __int64 a1,

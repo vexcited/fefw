@@ -62,12 +62,12 @@ __int64
 game_cmdbtl_anonymous_CmdBtlSystemTroopMenu_PlusCall_closure_Invoke(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 CmdBtlSystemSortieMenuItem_Unknown89(_QWORD);
 __int64 game_menu_178cf10(_QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 CmdBtlSystemTroopMenu_CmdBtlSystemSortieMenuItem_ACall(__int64 a1);
 __int64 GameRoutine_17859d0_alt1(__int64, char,
                                  _QWORD*) __asm__("game_map_anonymous_17859d0");

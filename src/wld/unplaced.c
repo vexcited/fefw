@@ -10116,7 +10116,9 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                     .n64_u64[0];
             if (!(LANES64_OF(vpadd_f32(v319, v319)).n64_f32[0] <
                   0x1.0000000000000p-23f)) {
-              LODWORD(v24) = LANES64(v318[2]).n64_u32[0];
+              v24 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(LANES64(v318[2])
+                                                        .n64_u32[0]));
               v320 = LANES64(v318[1]).n64_u64[0];
               v585 = v316;
               DWORD1(v24) = LANES64(v318[2]).n64_u32[1];
@@ -10302,15 +10304,20 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                         v386 = sin(v593 * 0.5);
                         v388 = cos_alt1(v387, v597 * 0.5);
                         *(double*)&v372 = sin(v597 * 0.5);
-                        *(double*)&v378 = v382 * v386 * v388 -
-                                          *(double*)&v372 * (v383 * v385);
+                        v378 = COERCE_LONG_DOUBLE(
+                            (unsigned __int128)(unsigned long long)COERCE_AS(
+                                unsigned long long,
+                                (double)(v382 * v386 * v388 -
+                                         *(double*)&v372 * (v383 * v385))));
                         *(double*)&v379 =
                             v383 * v386 * *(double*)&v372 + v382 * v385 * v388;
                         v389 =
                             v383 * v386 * v388 + v382 * v385 * *(double*)&v372;
                         *(double*)&v372 = v383 * v385 * v388 -
                                           *(double*)&v372 * (v382 * v386);
-                        *(float*)&v378 = *(double*)&v378;
+                        v378 = COERCE_LONG_DOUBLE(
+                            (unsigned __int128)(unsigned int)COERCE_AS(
+                                unsigned int, (float)(*(double*)&v378)));
                         v390 = v389;
                         *(float*)&v379 = *(double*)&v379;
                         *(float*)&v372 = *(double*)&v372;
@@ -10332,9 +10339,15 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                           LANES128(v370[18]).n128_u32[2] = v394 | 1;
                         }
                       }
-                      LODWORD(v378) = LANES64(v318[5]).n64_u32[0];
-                      LODWORD(v379) = LANES64(v318[5]).n64_u32[1];
-                      LODWORD(v372) = LANES64(v318[6]).n64_u32[0];
+                      v378 = COERCE_LONG_DOUBLE(
+                          (unsigned __int128)(unsigned int)(LANES64(v318[5])
+                                                                .n64_u32[0]));
+                      v379 = COERCE_LONG_DOUBLE(
+                          (unsigned __int128)(unsigned int)(LANES64(v318[5])
+                                                                .n64_u32[1]));
+                      v372 = COERCE_LONG_DOUBLE(
+                          (unsigned __int128)(unsigned int)(LANES64(v318[6])
+                                                                .n64_u32[0]));
                       LANES128(v395).n128_u64[0] = LANES64(v318[5]).n64_u64[0];
                       LANES128(v395).n128_u64[1] = LODWORD(v372);
                       v396 = vsubq_f32(v370[22], v395);
@@ -10750,15 +10763,20 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                         v490 = sin(v594 * 0.5);
                         v492 = cos_alt1(v491, v598 * 0.5);
                         *(double*)&v476 = sin(v598 * 0.5);
-                        *(double*)&v482 = v486 * v490 * v492 -
-                                          *(double*)&v476 * (v487 * v489);
+                        v482 = COERCE_LONG_DOUBLE(
+                            (unsigned __int128)(unsigned long long)COERCE_AS(
+                                unsigned long long,
+                                (double)(v486 * v490 * v492 -
+                                         *(double*)&v476 * (v487 * v489))));
                         *(double*)&v483 =
                             v487 * v490 * *(double*)&v476 + v486 * v489 * v492;
                         v493 =
                             v487 * v490 * v492 + v486 * v489 * *(double*)&v476;
                         *(double*)&v476 = v487 * v489 * v492 -
                                           *(double*)&v476 * (v486 * v490);
-                        *(float*)&v482 = *(double*)&v482;
+                        v482 = COERCE_LONG_DOUBLE(
+                            (unsigned __int128)(unsigned int)COERCE_AS(
+                                unsigned int, (float)(*(double*)&v482)));
                         v494 = v493;
                         *(float*)&v483 = *(double*)&v483;
                         *(float*)&v476 = *(double*)&v476;
@@ -10779,9 +10797,15 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                           *(_DWORD*)(v474 + 296) = v498 | 1;
                         }
                       }
-                      LODWORD(v482) = LANES64(v318[5]).n64_u32[0];
-                      LODWORD(v483) = LANES64(v318[5]).n64_u32[1];
-                      LODWORD(v476) = LANES64(v318[6]).n64_u32[0];
+                      v482 = COERCE_LONG_DOUBLE(
+                          (unsigned __int128)(unsigned int)(LANES64(v318[5])
+                                                                .n64_u32[0]));
+                      v483 = COERCE_LONG_DOUBLE(
+                          (unsigned __int128)(unsigned int)(LANES64(v318[5])
+                                                                .n64_u32[1]));
+                      v476 = COERCE_LONG_DOUBLE(
+                          (unsigned __int128)(unsigned int)(LANES64(v318[6])
+                                                                .n64_u32[0]));
                       LANES128(v499).n128_u64[0] = LANES64(v318[5]).n64_u64[0];
                       LANES128(v499).n128_u64[1] = LODWORD(v476);
                       v500 = vsubq_f32(*(float32x4_t*)(v474 + 352), v499);

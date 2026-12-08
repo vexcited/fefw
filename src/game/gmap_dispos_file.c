@@ -276,9 +276,13 @@ void GmapDisposFile_Unknown4(long double a1)
               v64[1] = v55;
               v64[2] = v55;
               v64[3] = 0;
-              *(float*)&v47 = (float)(v65 + 1);
+              v47 =
+                  COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                      unsigned int, (float)((float)(v65 + 1))));
               if (v56 == 0 || (float)(v66 * (float)v56) < *(float*)&v47) {
-                *(float*)&v47 = *(float*)&v47 / v66;
+                v47 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)COERCE_AS(
+                        unsigned int, (float)(*(float*)&v47 / v66)));
                 v67 = (v56 & (v56 - 1)) != 0;
                 if (v56 < 3) {
                   v67 = true;
@@ -303,7 +307,9 @@ void GmapDisposFile_Unknown4(long double a1)
                   goto LABEL_150;
                 }
                 if (v70 < v56) {
-                  *(float*)&v47 = (float)v82_.v85 / v82_.v86;
+                  v47 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)COERCE_AS(
+                          unsigned int, (float)((float)v82_.v85 / v82_.v86)));
                   v72 = vcvtps_u64_f32(*(float*)&v47);
                   if (v56 < 3 || (v56 & (v56 - 1)) != 0) {
                     v72 = std___1___next_prime(v72);

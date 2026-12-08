@@ -40,7 +40,7 @@ game_facility_anonymous_ProcObeliskResumeMenu_ACall_closure_Invoke(__int64 a1);
 __int64 GameHr_158a7c0(_QWORD);
 __int64 GameHr_1840e20(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 LayoutAccessor_15744f0(_QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskResumeMenu_17276f0_alt1(_QWORD, _QWORD, _QWORD) __asm__(
@@ -1234,14 +1234,15 @@ LABEL_17:
   }
   ProcObeliskResumeMenu_1727070_alt1(a1, v24);
   game_159e7c0(a1 + 848, (unsigned int)a2 >> 31);
-  LODWORD(v25) = COERCE_UNSIGNED_INT((float)(1.0));
+  v25 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   if (a2 >= 0) {
     v26 = "In_L";
   }
   else {
     v26 = "In_R";
   }
-  LayoutAccessor_1562680(a1 + 848, v26, v25);
+  LayoutAccessor_1562680(a1 + 848, v26, COERCE_AS(float, v25));
   v28 = *(unsigned int*)(a1 + 1076);
   v29 = *(_QWORD*)(a1 + 1088);
   if ((int)v28 < (unsigned __int64)((*(_QWORD*)(a1 + 1096) - v29) >> 2)) {

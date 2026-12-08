@@ -139,7 +139,7 @@ __int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(long double a1)
 
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    LODWORD(a1) = 1045220557;
+    a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1045220557));
     return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, a1);
   }
   return result;

@@ -310,9 +310,9 @@ __int64 nn_audio_ResetAuxBufferStatistics(_QWORD);
 __int64 nn_audio_ResetCaptureLostSampleCount(_QWORD);
 __int64 nn_audio_SetCaptureInput(_QWORD, void*, int);
 __int64 nn_audio_SetVoiceBiquadFilterParameter(_QWORD, _QWORD, _QWORD);
-__int64 nn_audio_SetVoicePitch(_QWORD, long double, long double, long double);
+__int64 nn_audio_SetVoicePitch(_QWORD, float, long double, long double);
 __int64 nn_audio_SetVoicePlayState(_QWORD, _QWORD);
-__int64 nn_audio_SetVoiceVolume(_QWORD, long double);
+__int64 nn_audio_SetVoiceVolume(_QWORD, float);
 __int64 nn_audio_WriteAuxReturnBuffer(_QWORD, _QWORD, _QWORD);
 extern __int64 (
     *nn_atk_detail_driver_WaveSoundLoader_FreePlayerHeapTask_vtable[])();
@@ -4170,25 +4170,33 @@ __int64 GameHr_2ab100(__int64 a1, __int64 a2, int a3, long double a4)
   v5 = a1 + 32;
   v8 = fminf(*(float*)a2, 0x1.0000000000000p+7f);
   if (*(float*)a2 >= -0x1.0000000000000p+7f) {
-    *(float*)&a4 = v8;
+    a4 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v8)));
   }
   else {
-    *(float*)&a4 = -0x1.0000000000000p+7f;
+    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(-0x1.0000000000000p+7f)));
   }
-  nn_audio_SetVoiceVolume(v5, a4);
-  LODWORD(v9) = *(_DWORD*)(a2 + 4);
-  LODWORD(v10) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+4f));
-  LODWORD(v11) = 1031798784;
+  nn_audio_SetVoiceVolume(v5, COERCE_AS(float, a4));
+  v9 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 4)));
+  v10 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+          (float)(0x1.0000000000000p+4f))));
+  v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1031798784));
   if (*(float*)&v9 >= 0x1.0000000000000p-4f) {
-    LODWORD(v11) = *(_DWORD*)(a2 + 4);
+    v11 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 4)));
   }
   if (*(float*)&v9 <= 0x1.0000000000000p+4f) {
-    *(float*)&v9 = *(float*)&v11;
+    v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(float*)&v11)));
   }
   else {
-    *(float*)&v9 = 0x1.0000000000000p+4f;
+    v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(0x1.0000000000000p+4f)));
   }
-  nn_audio_SetVoicePitch(a1 + 32, v9, v11, v10);
+  nn_audio_SetVoicePitch(a1 + 32, COERCE_AS(float, v9), v11, v10);
   v12 = *(_WORD*)(a2 + 10);
   v22_.v22[0] = 0;
   v22_.v22[1] = v12;

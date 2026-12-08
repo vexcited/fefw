@@ -13,7 +13,7 @@ __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 snd_fnd_WeakHandle_reset(_QWORD);
 __int64 snd_stop_ffc40(_QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*GameData_1f99e80[])();
 extern __int64 (*GameData_1f99eb0[])();
 extern __int64 (*GameData_1f99f40[])();
@@ -58,7 +58,7 @@ __int64 game_map_Camera_Impl_Impl_closure_Invoke_7c25a0(__int64 result,
 bool game_map_Camera_Impl_Impl_closure_Invoke_7c2710(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 Camera_7bfd40(_QWORD, _QWORD, float);
 __int64 Camera_7c23c0_alt1(_QWORD) __asm__("Camera_7c23c0");
 __int64 GameRoutine_112180(_QWORD, _QWORD);
@@ -303,9 +303,9 @@ LABEL_6:
   LODWORD(v38_.v38[0]) = 0;
   if (v18 == 1) {
     v19 = *v9;
-    *(_QWORD*)&v16 = 0;
+    v16 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_10:
-    *(_QWORD*)&v17 = 0;
+    v17 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_11:
     (*(void (**)(__int64*, long double, long double))(v19 + 24))(v9, v16, v17);
     *(_QWORD*)(a1 + 104) = 0;
@@ -322,7 +322,7 @@ LABEL_6:
        1) != 0) {
     (*(void (**)(__int64*))(*v9 + 16))(v9);
     v19 = *v9;
-    LODWORD(v17) = v38_.v38[0];
+    v17 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v38_.v38[0]));
     goto LABEL_11;
   }
 
@@ -330,9 +330,11 @@ LABEL_12:
   LODWORD(v38_.v38[0]) = 1065353216;
   if (*(_BYTE*)(a1 + 160) == 1) {
     v22 = *v10;
-    LODWORD(v20) = COERCE_UNSIGNED_INT((float)(1.0));
+    v20 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   LABEL_16:
-    LODWORD(v21) = COERCE_UNSIGNED_INT((float)(1.0));
+    v21 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
     goto LABEL_17;
   }
   if (*(float*)(a1 + 144) > 0.0) {
@@ -345,7 +347,7 @@ LABEL_12:
        1) != 0) {
     (*(void (**)(__int64*))(*v10 + 16))(v10);
     v22 = *v10;
-    LODWORD(v21) = v38_.v38[0];
+    v21 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v38_.v38[0]));
   LABEL_17:
     (*(void (**)(__int64*, long double, long double))(v22 + 24))(v10, v20, v21);
     *(_QWORD*)(a1 + 144) = 0;
@@ -1235,7 +1237,7 @@ LABEL_161:
                          v68, 0, 65537, 0, 0.0, 1.0);
           snd_Fade_Destroy_Fade(v68);
           LODWORD(v66) = 1148846080;
-          snd_Fade_Fade_10c830(v68, v66);
+          snd_Fade_Fade_10c830(v68, COERCE_AS(float, v66));
           snd_startVolume_ffe30(v67, v68, 0x1.3333340000000p-2);
           snd_Fade_Destroy_Fade(v68);
           result = GameRoutine_112180(a1 + 416, v67);
@@ -2288,9 +2290,9 @@ LABEL_8:
           .n64_u64[0];
   *(int8x8_t*)&LANES128(v25).n128_i8[8] =
       vqtbl1_s8(v20, COERCE_AS(int8x8_t, 0xB0A090803020100LL));
-  v26 = vmlsq_f32(vmlaq_f32(v24, COERCE_AS(float32x4_t, GameData_1a83800),
-                            vmulq_f32(v19, v23)),
-                  v25, v22);
+  v26 = PSEUDO_FMLSQ(vmlaq_f32(v24, COERCE_AS(float32x4_t, GameData_1a83800),
+                               vmulq_f32(v19, v23)),
+                     v25, v22);
   LANES128(v27).n128_u64[0] = LANES128(v17).n128_u64[0];
   LANES128(v18).n128_u64[0] =
       LANES64_OF(vqtbl1_s8(COERCE_AS(int8x16_t,
@@ -2329,12 +2331,12 @@ LABEL_8:
           .n64_u64[0];
   *(int8x8_t*)&LANES128(result).n128_i8[8] =
       vqtbl1_s8(v26, COERCE_AS(int8x8_t, 0xB0A090803020100LL));
-  v30 = vmlsq_f32(vmlaq_f32(vmlaq_f32(vmulq_f32(v18, v26),
-                                      COERCE_AS(float32x4_t, GameData_1a83800),
-                                      vmulq_f32(v27, v28)),
-                            COERCE_AS(float32x4_t, GameData_1a83800),
-                            vmulq_f32(v25, v16)),
-                  result, v20);
+  v30 = PSEUDO_FMLSQ(
+      vmlaq_f32(vmlaq_f32(vmulq_f32(v18, v26),
+                          COERCE_AS(float32x4_t, GameData_1a83800),
+                          vmulq_f32(v27, v28)),
+                COERCE_AS(float32x4_t, GameData_1a83800), vmulq_f32(v25, v16)),
+      result, v20);
   LANES128(v30).n128_u32[3] = 0;
   *a3 = v30;
   {

@@ -3738,17 +3738,18 @@ __int64 GameHr_13407e0(__int64 result, long double a2, long double a3)
 
   v6 = *(float*)(result + 272);
   if (*(float*)(result + 276) != v6) {
-    *(_QWORD*)&a2 = 0;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     v7 = result;
     v8 = *(unsigned __int8*)(result + 288);
     if (*(_BYTE*)(result + 546) == 0) {
-      *(float*)&a2 = 0x1.0000000000000p+0f;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x1.0000000000000p+0f)));
     }
     v12 = LODWORD(a2);
     if (v8 == 1) {
       v9 = *(_QWORD*)(result + 264);
       v10 = result + 264;
-      LODWORD(a3) = LODWORD(a2);
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a2)));
     }
     else if (v6 <= 0x0.0p+0f) {
       result = (*(__int64 (**)(__int64, int*, __int64))(
@@ -3758,7 +3759,7 @@ __int64 GameHr_13407e0(__int64 result, long double a2, long double a3)
       }
       (*(void (**)(__int64))(*(_QWORD*)(v7 + 264) + 16LL))(v7 + 264);
       v9 = *(_QWORD*)(v7 + 264);
-      LODWORD(a3) = v12;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v12));
       v10 = v7 + 264;
     }
     else {
@@ -3766,7 +3767,7 @@ __int64 GameHr_13407e0(__int64 result, long double a2, long double a3)
       (*(void (**)(__int64))(*(_QWORD*)(result + 264) + 16LL))(result + 264);
       v9 = *(_QWORD*)(v7 + 264);
       v10 = v7 + 264;
-      LODWORD(a3) = v11;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v11));
     }
     result = (*(__int64 (**)(__int64, long double, long double))(v9 + 24))(
         v10, a2, a3);

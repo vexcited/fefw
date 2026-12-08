@@ -37,7 +37,7 @@ __int64 snd_stop_ffc40(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 char* task_a4dbe0(__int64, const char*, char, void*);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 char* game_util_Format(const char*, ...);
@@ -98,7 +98,7 @@ _QWORD* game_menu_1789cf0(__int64);
 __attribute__((swiftcall)) void GameHr_878ea0(PSEUDO_X8, const char**);
 __attribute__((swiftcall)) void snd_play_ff2d0_alt1(PSEUDO_X8, _QWORD, _QWORD,
                                                     _QWORD, _QWORD, _QWORD,
-                                                    _QWORD, double, float);
+                                                    _QWORD, float, float);
 __int64* LegionPool_9377a0(__int64, __int64, unsigned int);
 __int64* game_820d50(int);
 __int64* game_UnitPool_Get(_BYTE*);

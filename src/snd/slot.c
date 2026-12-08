@@ -4522,7 +4522,8 @@ __n128 Slot_1360a0(_QWORD** a1, __int64 a2, char a3)
   v25 = a3;
   v7 = (_BYTE*)_Znwm(0xD8u);
   *(_QWORD*)v7 = GameData_1f5a178;
-  *(float*)&v8 = snd_Fade_Fade_10cd70(v7 + 8, v24);
+  v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v7 + 8, v24))));
   v7[208] = v25;
   v9 = *a1[727];
   if (v9 != 0) {
@@ -4540,7 +4541,8 @@ __n128 Slot_1360a0(_QWORD** a1, __int64 a2, char a3)
   v23 = v6;
   v11 = (_BYTE*)_Znwm(0xD8u);
   *(_QWORD*)v11 = GameData_1f5a1f8;
-  *(float*)&v12 = snd_Fade_Fade_10cd70(v11 + 8, v22);
+  v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v11 + 8, v22))));
   v11[208] = v23;
   v13 = *a1[732];
   if (v13 != 0) {
@@ -4558,7 +4560,8 @@ __n128 Slot_1360a0(_QWORD** a1, __int64 a2, char a3)
   v21 = v6;
   v15 = (_BYTE*)_Znwm(0xD8u);
   *(_QWORD*)v15 = GameData_1f5a278;
-  *(float*)&v16 = snd_Fade_Fade_10cd70(v15 + 8, v20);
+  v16 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v15 + 8, v20))));
   v15[208] = v21;
   v17 = *a1[737];
   if (v17 != 0) {
@@ -4598,7 +4601,8 @@ __n128 Slot_136280(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v19, a2);
   v4 = _Znwm(0xD0u);
   *(_QWORD*)v4 = GameData_1f5a2f8;
-  *(float*)&v5 = snd_Fade_Fade_10cd70(v4 + 8, v19);
+  v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v4 + 8, v19))));
   v6 = *a1[727];
   if (v6 != 0) {
     do {
@@ -4614,7 +4618,8 @@ __n128 Slot_136280(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v18, a2);
   v8 = _Znwm(0xD0u);
   *(_QWORD*)v8 = GameData_1f5a378;
-  *(float*)&v9 = snd_Fade_Fade_10cd70(v8 + 8, v18);
+  v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v8 + 8, v18))));
   v10 = *a1[732];
   if (v10 != 0) {
     do {
@@ -4630,7 +4635,8 @@ __n128 Slot_136280(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v17, a2);
   v12 = _Znwm(0xD0u);
   *(_QWORD*)v12 = GameData_1f5a3f8;
-  *(float*)&v13 = snd_Fade_Fade_10cd70(v12 + 8, v17);
+  v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v12 + 8, v17))));
   v14 = *a1[737];
   if (v14 != 0) {
     do {
@@ -4669,7 +4675,8 @@ __n128 Slot_136440(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v19, a2);
   v4 = _Znwm(0xD0u);
   *(_QWORD*)v4 = GameData_1f5a478;
-  *(float*)&v5 = snd_Fade_Fade_10cd70(v4 + 8, v19);
+  v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v4 + 8, v19))));
   v6 = *a1[727];
   if (v6 != 0) {
     do {
@@ -4685,7 +4692,8 @@ __n128 Slot_136440(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v18, a2);
   v8 = _Znwm(0xD0u);
   *(_QWORD*)v8 = GameData_1f5a4f8;
-  *(float*)&v9 = snd_Fade_Fade_10cd70(v8 + 8, v18);
+  v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v8 + 8, v18))));
   v10 = *a1[732];
   if (v10 != 0) {
     do {
@@ -4701,7 +4709,8 @@ __n128 Slot_136440(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v17, a2);
   v12 = _Znwm(0xD0u);
   *(_QWORD*)v12 = GameData_1f5a578;
-  *(float*)&v13 = snd_Fade_Fade_10cd70(v12 + 8, v17);
+  v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v12 + 8, v17))));
   v14 = *a1[737];
   if (v14 != 0) {
     do {
@@ -4740,7 +4749,8 @@ __n128 Slot_136600(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v19, a2);
   v4 = _Znwm(0xD0u);
   *(_QWORD*)v4 = GameData_1f5a5f8;
-  *(float*)&v5 = snd_Fade_Fade_10cd70(v4 + 8, v19);
+  v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v4 + 8, v19))));
   v6 = *a1[727];
   if (v6 != 0) {
     do {
@@ -4756,7 +4766,8 @@ __n128 Slot_136600(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v18, a2);
   v8 = _Znwm(0xD0u);
   *(_QWORD*)v8 = GameData_1f5a678;
-  *(float*)&v9 = snd_Fade_Fade_10cd70(v8 + 8, v18);
+  v9 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v8 + 8, v18))));
   v10 = *a1[732];
   if (v10 != 0) {
     do {
@@ -4772,7 +4783,8 @@ __n128 Slot_136600(_QWORD** a1, __int64 a2)
   snd_Fade_Fade_10cd70(v17, a2);
   v12 = _Znwm(0xD0u);
   *(_QWORD*)v12 = GameData_1f5a6f8;
-  *(float*)&v13 = snd_Fade_Fade_10cd70(v12 + 8, v17);
+  v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v12 + 8, v17))));
   v14 = *a1[737];
   if (v14 != 0) {
     do {
@@ -4813,7 +4825,8 @@ void Slot_1367c0(_QWORD** a1, __int64 a2, float a3)
   v6 = (float*)_Znwm(0xD8u);
   *(_QWORD*)v6 = GameData_1f5a778;
   v6[2] = a3;
-  *(float*)&v7 = snd_Fade_Fade_10cd70(v6 + 4, v20);
+  v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v6 + 4, v20))));
   v8 = *a1[727];
   if (v8 != 0) {
     do {
@@ -4831,7 +4844,8 @@ void Slot_1367c0(_QWORD** a1, __int64 a2, float a3)
   v10 = (float*)_Znwm(0xD8u);
   *(_QWORD*)v10 = GameData_1f5a7f8;
   v10[2] = a3;
-  *(float*)&v11 = snd_Fade_Fade_10cd70(v10 + 4, v19);
+  v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v10 + 4, v19))));
   v12 = *a1[732];
   if (v12 != 0) {
     do {
@@ -4848,7 +4862,8 @@ void Slot_1367c0(_QWORD** a1, __int64 a2, float a3)
   v14 = (float*)_Znwm(0xD8u);
   *(_QWORD*)v14 = GameData_1f5a878;
   v14[2] = a3;
-  *(float*)&v15 = snd_Fade_Fade_10cd70(v14 + 4, v18);
+  v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(snd_Fade_Fade_10cd70(v14 + 4, v18))));
   v16 = *a1[737];
   if (v16 != 0) {
     do {

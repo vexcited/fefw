@@ -2532,7 +2532,9 @@ void FieldActor_Unknown4(__int64 a1, long double a2, float a3)
         v61 = game_g_frame_clock_ptr[0];
         if (*(_BYTE*)(v60 + 24) == 1) {
           v62 = *(_OWORD*)(v60 + 32);
-          LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+          a2 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                  (float)(0x1.0000000000000p+0f))));
           v63 = *(float*)(v60 + 8);
           *(_QWORD*)&v111_.v111 = v60 + 32;
           *((_QWORD*)&v111_.v111 + 1) = __PAIR64__(LODWORD(a3), LODWORD(v63));
@@ -2540,7 +2542,9 @@ void FieldActor_Unknown4(__int64 a1, long double a2, float a3)
             v64 = a3 - v63;
             *(_QWORD*)&a2 = 0;
             if (!(v64 <= 0x0.0p+0f)) {
-              LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+              a2 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                      (float)(0x1.0000000000000p+0f))));
               if (!(v64 >= *((float*)&v62 + 1))) {
                 v65 = (int)*(float*)&v62 - 1;
                 if (v65 > 2) {
@@ -2577,7 +2581,7 @@ void FieldActor_Unknown4(__int64 a1, long double a2, float a3)
               std___1___shared_weak_count___release_weak_alt2(v73),
                   v89 = COERCE_AS(__typeof__(v89),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
-              LODWORD(a2) = v75;
+              a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v75));
             }
           }
           else {

@@ -988,7 +988,8 @@ void game_zview_d1c510(__int64 a1, long double a2)
               v12 = *(_QWORD*)(v11 + 16);
               if (v12 != 0 &&
                   *(__int64 (**)(void))(v12 + 16) == eft_ClampCurve_ptr) {
-                LODWORD(a2) = *(_DWORD*)(v12 + 8);
+                a2 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(*(_DWORD*)(v12 + 8)));
                 SkeletalBlendCallback_ce4b70(v5, 1, a2);
                 *(_BYTE*)(a1 + 382) = 0;
               }
@@ -1115,17 +1116,22 @@ LABEL_47:
                                           1u, memory_order_relaxed);
               }
               if (v33 != nullptr) {
-                *(_QWORD*)&v25 = *(_QWORD*)(a1 + 304);
+                v25 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 +
+                                                                       304)));
                 LANES64(v34).n64_u64[0] =
                     LANES64_OF(vceq_f32(v33[11], *(float32x2_t*)&v25))
                         .n64_u64[0];
                 if ((LANES64(v34).n64_u8[0] & 1) == 0 ||
                     (LANES64(v34).n64_u8[4] & 1) == 0) {
                   LANES64(v33[11]).n64_u32[0] = LODWORD(v25);
-                  LODWORD(v25) = *(_DWORD*)(a1 + 308);
+                  v25 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 308)));
                   LANES64(v33[11]).n64_u32[1] = LODWORD(v25);
                   Graph_d29060(v33, v25, LANES64(v34).n64_f64[0]);
-                  *(_QWORD*)&v25 = *(_QWORD*)(a1 + 304);
+                  v25 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 +
+                                                                         304)));
                 }
                 LANES64(v33[12]).n64_u32[0] = LODWORD(v25);
                 LANES64(v33[12]).n64_u32[1] = *(_DWORD*)(a1 + 308);
@@ -1150,17 +1156,22 @@ LABEL_47:
                                           1u, memory_order_relaxed);
               }
               if (v39 != nullptr) {
-                *(_QWORD*)&v25 = *(_QWORD*)(a1 + 304);
+                v25 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 +
+                                                                       304)));
                 LANES64(v40).n64_u64[0] =
                     LANES64_OF(vceq_f32(v39[11], *(float32x2_t*)&v25))
                         .n64_u64[0];
                 if ((LANES64(v40).n64_u8[0] & 1) == 0 ||
                     (LANES64(v40).n64_u8[4] & 1) == 0) {
                   LANES64(v39[11]).n64_u32[0] = LODWORD(v25);
-                  LODWORD(v25) = *(_DWORD*)(a1 + 308);
+                  v25 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 308)));
                   LANES64(v39[11]).n64_u32[1] = LODWORD(v25);
                   Graph_d29060(v39, v25, LANES64(v40).n64_f64[0]);
-                  *(_QWORD*)&v25 = *(_QWORD*)(a1 + 304);
+                  v25 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 +
+                                                                         304)));
                 }
                 LANES64(v39[12]).n64_u32[0] = LODWORD(v25);
                 LANES64(v39[12]).n64_u32[1] = *(_DWORD*)(a1 + 308);

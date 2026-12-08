@@ -28,7 +28,7 @@ __int64 SubMix_Unknown11(_QWORD* a1);
 void SubMix_Unknown12(_QWORD* a1);
 __int64 SubMix_2af700(__int64 result, __int64 a2);
 __int64 SubMix_2b79b0(__int64 a1, int a2);
-__int64 nn_audio_SetSubMixVolume(_QWORD, long double, long double);
+__int64 nn_audio_SetSubMixVolume(_QWORD, float, long double);
 __n128 BaseNx_2b72e0(__int64, int, int, unsigned int, unsigned int);
 __n128 nn_os_UnlockMutex_alt1(_QWORD) __asm__("nn_os_UnlockMutex");
 void SubMix_2b6e40(__int64 a1, int a2);
@@ -238,14 +238,15 @@ LABEL_47:
   *((_QWORD*)&v42 + 1) =
       LANES128_OF(nn_os_UnlockMutex_alt1(a1 + 184)).n128_u64[1];
   *(_QWORD*)&v42 = 0xC3000000C3000000LL;
-  *(_QWORD*)&v43 = 0x4300000043000000LL;
+  v43 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(0x4300000043000000LL));
   if (v39 >= -0x1.0000000000000p+7f) {
     *(float*)&v42 = v39;
   }
   if (v39 > 0x1.0000000000000p+7f) {
     *(float*)&v42 = 0x1.0000000000000p+7f;
   }
-  nn_audio_SetSubMixVolume(a1 + 88, v42, v43);
+  nn_audio_SetSubMixVolume(a1 + 88, COERCE_AS(float, v42), v43);
 }
 
 __int64 SubMix_Unknown4(__int64 a1, int a2)

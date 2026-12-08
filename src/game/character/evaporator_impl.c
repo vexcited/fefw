@@ -19,7 +19,7 @@ _BYTE* ProcInst_657a50(__int64, char);
 __attribute__((swiftcall)) void
 game_108d130(PSEUDO_X8, __int64, char*, float32x4_t*, __int64*, long double);
 __attribute__((swiftcall)) void game_10f8f00(PSEUDO_X8, unsigned __int8*, char);
-__int64* GameHr_109fee0(__int64* result, float, long double);
+__int64* GameHr_109fee0(__int64* result, float, float);
 __int64 CmdBtlZoomIn_10a04e0(__int64*, float*, float*, __int64);
 __int64 RuntimeBuffer_8924a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
@@ -322,8 +322,9 @@ float EvaporatorImpl_Unknown3(__int64 a1, double a2, long double a3)
                  0x1.0aef000000000p+4f) *
          0x1.0624de0000000p-10f;
     v9 = *(float*)(a1 + 208);
-    *(float*)&a3 = v9 + v8;
-    GameHr_109fee0((__int64*)(a1 + 184), v9, a3),
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v9 + v8)));
+    GameHr_109fee0((__int64*)(a1 + 184), v9, COERCE_AS(float, a3)),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w"));
     result = v8 + *(float*)(a1 + 208);
@@ -638,8 +639,9 @@ void game_character_EvaporatorImpl_Start_closure_Invoke(__int64 a1)
               LODWORD(v49) = 0;
               *((float*)&v49 + 1) =
                   *(float*)(v46 + 324) * 0x1.ca5dc20000000p+5f;
-              LODWORD(v45) =
-                  COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+              v45 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                      (float)(0x1.0000000000000p+0f))));
               v79 = v49;
               game_108d130_alt1((void*)(&v65_.v65), v47, v48,
                                 (float32x4_t*)&v64, (__int64*)&v79, v45);

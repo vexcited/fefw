@@ -3992,7 +3992,9 @@ bool GameHr_12ac240(__int64 a1, __int64 a2)
     AIBattleSimulator_11fbe50((__int64)v94_.v94, 0);
     AIBattleSimulator_11fbe50((__int64)v94_.v94, 1);
     AiBattleSimulator_11fc090((__int64)v94_.v94, 0);
-    *(float*)&v24 = AiBattleSimulator_11fc090((__int64)v94_.v94, 1u);
+    v24 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(AiBattleSimulator_11fc090((__int64)v94_.v94, 1u))));
     AIBattleSimulator_11fc220((__int64)v94_.v94, v24);
     v25 = v15;
     v26 = (_QWORD*)*v15;

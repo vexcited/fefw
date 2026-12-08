@@ -36,11 +36,11 @@ bool game_facility_anonymous_ProcObeliskDestinyMenu_SortAndFilter_closure_Invoke
     __int64 a1, __int64* a2, __int64* a3);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 game_menu_16497b0(_QWORD, _QWORD);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*GameData_2116200[])();
 extern __int64 (*GameData_2116280[])();
 __int64 game_facility_anonymous_ProcObeliskDestinyMenu_ZLCall(__int64 a1);

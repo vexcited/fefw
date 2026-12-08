@@ -59,7 +59,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void DungeonRouteReport_f60360(__int64* a1);
 float powf_plt(float, float);
-float atan2f_plt(long double, float);
+float atan2f_plt(float, float);
 
 void DungeonRouteReport_f60360(__int64* a1)
 {
@@ -794,12 +794,14 @@ void game_hub_DungeonRouteReport_Update_lambda1_Invoke(__int64 a1, __int64 a2,
                 LANES128(v83).n128_u64[1] = LANES128(v82).n128_u32[2];
                 v21[2] = v83;
                 LANES128(v21[3]).n128_f32[0] =
-                    (float)(atan2f_plt(*(long double*)&v79,
+                    (float)(atan2f_plt(COERCE_AS(float, *(long double*)&v79),
                                        LANES128(v79).n128_f32[2]) *
                             0x1.ca5dc20000000p+5f) +
                     0x1.6800000000000p+7f;
-                LODWORD(v84) = LANES128(f_.v90).n128_u32[1];
-                v85 = atan2f_plt(v84,
+                v84 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(LANES128(f_.v90)
+                                                          .n128_u32[1]));
+                v85 = atan2f_plt(COERCE_AS(float, v84),
                                  sqrtf(vmuls_lane_f32(v81, f_.v90, 2) +
                                        (float)(LANES128(f_.v90).n128_f32[0] *
                                                LANES128(f_.v90).n128_f32[0]))) *

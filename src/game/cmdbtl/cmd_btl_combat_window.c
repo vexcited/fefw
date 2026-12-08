@@ -70,7 +70,7 @@ __int64 CmdBtlCombatWindow_Unknown29(__int64 a1);
 __int64 CmdBtlCombatWindow_17c4c00(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 CmdBtlCombatWindow_17c2ec0_alt1(_QWORD, _QWORD) __asm__(
     "CmdBtlCombatWindow_17c2ec0");
 __int64 CmdBtlCombatWindow_17c3300_alt1(_QWORD, _QWORD) __asm__(
@@ -83,8 +83,8 @@ __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameRoutine_17c2c40(_QWORD, long double);
 __int64 ui_1839420(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
-__int64 LayoutAccessor_1562f00(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
+__int64 LayoutAccessor_1562f00(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563030(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
@@ -92,7 +92,7 @@ __int64 LayoutAccessor_15636c0(_QWORD, _QWORD, _QWORD, float);
 __int64 game_sound_Stop(_QWORD, long double);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_stop_ffc40(_QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_212f5c0[3];
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
@@ -454,7 +454,7 @@ __int64 CmdBtlCombatWindow_17c1f00(__int64 result, long double a2)
       else {
         a2 = *(long double*)(v5 + 208);
       }
-      LODWORD(a2) = DWORD3(a2);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(a2)));
       if (*((float*)&a2 + 3) != 1.0) {
       LABEL_20:
         if ((*(_BYTE*)(v2 + 296) & 1) == 0) {
@@ -467,7 +467,7 @@ __int64 CmdBtlCombatWindow_17c1f00(__int64 result, long double a2)
       *(__n128*)&a2 = ((__n128 (*)(unsigned __int64, float)) *
                        (_QWORD*)(*(_QWORD*)(v5 + 160) + 16LL))(
           v5 + 160, *((float*)&a2 + 3));
-      LODWORD(a2) = DWORD3(a2);
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(a2)));
       v6 = (_BYTE*)(v2 + 296);
       if (*((float*)&a2 + 3) != 1.0) {
         if ((*v6 & 1) != 0) {
@@ -494,7 +494,8 @@ __int64 CmdBtlCombatWindow_17c1f00(__int64 result, long double a2)
               GameRoutine_17c2c40(v2, a2);
               *(_DWORD*)(v2 + 352) = -1;
             }
-            LODWORD(a2) = *(_DWORD*)(v2 + 356);
+            a2 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(*(_DWORD*)(v2 + 356)));
             if (*(float*)&a2 >= 0x1.4000000000000p+5) {
               CmdBtlCombatWindow_17c33f0_alt1(v2, 3, a2);
             }
@@ -631,11 +632,13 @@ void CmdBtlCombatWindow_Unknown4(__int64 a1)
         v5 = a1 + 24;
         v6 = (*(__int64 (**)(__int64, __int64, float))(*(_QWORD*)a1 + 224LL))(
             a1, 1, v4);
-        LODWORD(v7) = COERCE_UNSIGNED_INT((float)(1.0));
+        v7 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(1.0))));
         v8 = v6;
-        LayoutAccessor_1562680(v5, v6, v7);
+        LayoutAccessor_1562680(v5, v6, COERCE_AS(float, v7));
         v9 = LayoutAccessor_15638b0(v5, v8, 0);
-        LayoutAccessor_1562f00(v5, v8, v9);
+        LayoutAccessor_1562f00(v5, v8, COERCE_AS(float, v9));
         LayoutAccessor_1563030(v5, v8, 0);
       }
     }
@@ -711,9 +714,9 @@ __int64 CmdBtlCombatWindow_17c2410(__int64 result, unsigned __int64 a2,
     }
   }
   v13 = LayoutAccessor_155fbe0(v5 + 24, "L_PlayerHP_Gauge");
-  *(_QWORD*)&v14 = 0;
+  v14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   v15 = v13;
-  LayoutAccessor_1562680(v13, "GaugeSize", v14);
+  LayoutAccessor_1562680(v13, "GaugeSize", COERCE_AS(float, v14));
   v16 = LayoutAccessor_15638b0_alt2((__int64*)v15, "GaugeSize", 0);
   if ((int)a3 >= 320) {
     v17 = 320;

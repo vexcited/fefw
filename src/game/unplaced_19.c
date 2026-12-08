@@ -806,7 +806,9 @@ __int64 game_5dbbc0(__int64 result, float32x4_t* a2)
       v335 = COERCE_AS(__typeof__(v335),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       v9 = LANES128(a2[35]).n128_i64[1];
-      LODWORD(v10) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+      v10 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(0x1.0000000000000p+0f))));
       v11 = v362;
       v12 = *(_QWORD*)(v9 + 16);
       v14 = v344[4];

@@ -35,7 +35,8 @@ long double ThrownStraight_Unknown10(__int64 a1)
   float32x4_t v15;
   long double v16;
 
-  LODWORD(result) = *(_DWORD*)(a1 + 128);
+  result = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 128)));
   if (*(float*)&result > 0x1.4000000000000p+3f) {
     v4 = *(_QWORD*)(a1 + 56);
     if (v4 != 0) {

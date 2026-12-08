@@ -32,9 +32,10 @@ extern __int64 game_ProcFadeView_instance_;
 __int64
 CmdBtlSkipInput_1006e20_alt1(__int64 result,
                              __n128 a2) __asm__("CmdBtlSkipInput_1006e20");
-__int64 CmdbtlPartyNatives_e9ba00_alt1(
-    __int64, __int64, unsigned int, unsigned __int8, __int64*,
-    long double) __asm__("CmdbtlPartyNatives_e9ba00");
+__int64
+CmdbtlPartyNatives_e9ba00_alt1(__int64, __int64, unsigned int, unsigned __int8,
+                               __int64*,
+                               float) __asm__("CmdbtlPartyNatives_e9ba00");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void GameRoutine_100b790_alt2(__int64) __asm__("GameHr_100b790");
@@ -179,7 +180,7 @@ void CmdBtlSkipInput_1006e20(__int64 a1, long double a2)
           v11_.v11 = 0;
           v11_.v12 = 0;
           CmdbtlPartyNatives_e9ba00_alt1(*GameData_212ea58, 0, 0, 1u, &v11_.v11,
-                                         a2);
+                                         COERCE_AS(float, a2));
           if (v11_.v12 != 0) {
             std___1___shared_weak_count___release_weak_alt1(v11_.v12);
           }

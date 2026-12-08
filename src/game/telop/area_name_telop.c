@@ -19,12 +19,12 @@ __int64 AreaNameTelop_DeletingDestructor_1782540(__int64 a1);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 bool AreaNameTelop_1782140(__int64 a1);
 
 bool AreaNameTelop_1782140(__int64 a1)
@@ -50,8 +50,9 @@ bool AreaNameTelop_1782140(__int64 a1)
     LayoutAccessor_1562060(v1 + 168, "T_Title", v2);
     *(_DWORD*)(v1 + 832) = 1;
     LayoutAccessor_155e830(v1 + 168, 1);
-    LODWORD(v3) = COERCE_UNSIGNED_INT((float)(1.0));
-    LayoutAccessor_1562680(v1 + 168, "In", v3);
+    v3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+    LayoutAccessor_1562680(v1 + 168, "In", COERCE_AS(float, v3));
     snd_Fade_Fade_10c830(v6, 0.0);
     snd_play_ff2d0((void*)(&v5_.v5), "SE_SYS_Telop_AreaTelop",
                    "SE_SYS_Telop_AreaTelop", v6, 0, 65537, 0, 0.0, 1.0);

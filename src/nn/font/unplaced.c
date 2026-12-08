@@ -225,8 +225,9 @@ LABEL_16:
       *((float*)&v48_.v50 + 1) = v46 + *((float*)&v48_.v50 + 1);
     }
   }
-  *(float*)&v47 =
-      TextBox_568750((__int64)&v48_.v48, (unsigned __int64)(v15 + 6), v27);
+  v47 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(TextBox_568750((__int64)&v48_.v48,
+                                           (unsigned __int64)(v15 + 6), v27))));
   _Z15GameStub_567cd0v(&v48_.v48, v47);
   return 0;
 }
@@ -1235,13 +1236,14 @@ float nn_font_566e80(__int64 a1, unsigned __int64 a2, int a3, int a4,
           if (*(float*)&f_.v137 <= *(float*)&f_.v136) {
             goto LABEL_63;
           }
-          *(_QWORD*)&v53 = 0;
+          v53 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
           if ((int)v36 < f_.v135) {
             __typeof__(v53) z_ = (__typeof__(v53)){0};
             LODWORD(z_) = *(_DWORD*)(a6 + 4LL * (int)v36);
             v53 = z_;
           }
-          *(float*)&v53 = *(float*)(a1 + 60) + *(float*)&v53;
+          v53 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(*(float*)(a1 + 60) + *(float*)&v53)));
           if ((float)(*((float*)&f_.v157 + 1) - *(float*)&f_.v150) <=
               *(float*)&v53) {
           LABEL_63:
@@ -1967,11 +1969,13 @@ __int64 nn_font_567fe0(__int64 a1, float* a2, unsigned __int64* a3, int a4)
         v66_.v66[1] = v48;
         (*(void (**)(__int64, __int64*, _QWORD*, _QWORD))(
             *(_QWORD*)v43 + 32LL))(v43, &v64_.v64, v78, v29);
-        LODWORD(v49) = v64_.v65;
+        v49 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v64_.v65));
         if (*(float*)&v64_.v65 <= *(float*)&v64_.v64) {
           break;
         }
-        *(float*)&v49 = *((float*)&v66_.v67 + 1) - *(float*)&v82_.v85[3];
+        v49 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int,
+            (float)(*((float*)&v66_.v67 + 1) - *(float*)&v82_.v85[3])));
         if ((float)(*((float*)&v66_.v67 + 1) - *(float*)&v82_.v85[3]) <=
             *(float*)(a1 + 60)) {
           break;

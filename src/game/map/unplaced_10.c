@@ -2461,13 +2461,15 @@ __int64 game_map_7a9bf0(__int64 a1, char a2, char a3)
       (float)((float)((float)(unsigned int)(a2 + 256) * 0x1.4000000000000p+2f) +
               0x1.4000000000000p+1f) +
       -0x1.4000000000000p+10f;
-  *(float*)&v10 =
-      (float)((float)(unsigned int)(a3 + 256) * 0x1.4000000000000p+2f) +
-      0x1.4000000000000p+1f;
+  v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)((float)((float)(unsigned int)(a3 + 256) * 0x1.4000000000000p+2f) +
+              0x1.4000000000000p+1f)));
   v11 = *(float*)&v10 + -0x1.4000000000000p+10f;
   if (GameData_21ca2e8 != 0) {
-    *(float*)&v10 =
-        Height_7c4d10(*(_QWORD*)(GameData_21ca2e8 + 61456), v9, v11);
+    v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)(Height_7c4d10(*(_QWORD*)(GameData_21ca2e8 + 61456), v9, v11))));
   }
   v12 = *(_QWORD**)(GameData_21cd140 + 432);
   v13 = v12[2];

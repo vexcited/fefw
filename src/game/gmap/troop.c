@@ -14,8 +14,8 @@ __int64 GameSideStoryData_12b50c0(_QWORD, _QWORD);
 __int64 SpotMgr_132ffa0(_QWORD);
 __int64 TroopMgr_996180(_QWORD, _QWORD);
 __int64 UnitActor_81ae00(_QWORD, long double);
-__int64 UnitActor_81aee0(_QWORD, double);
-__int64 UnitActor_81b040(_QWORD, double);
+__int64 UnitActor_81aee0(_QWORD, float);
+__int64 UnitActor_81b040(_QWORD, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_gmap_SpotMgr_GetCurrentSpot(_QWORD);
@@ -470,7 +470,7 @@ __int64 Troop_133e8b0(__int64 result, __n128 a2, long double a3)
           v21 = result + 264;
           LANES128(a2).n128_u64[0] = 0;
         LABEL_42:
-          *(_QWORD*)&a3 = 0;
+          a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         LABEL_43:
           result = (*(__int64 (**)(__int64, long double, long double))(
               v19 + 24))(v21, *(long double*)&a2, a3);
@@ -495,7 +495,7 @@ __int64 Troop_133e8b0(__int64 result, __n128 a2, long double a3)
           return result;
         }
         (*(void (**)(__int64))(*(_QWORD*)(v20 + 264) + 16LL))(v20 + 264);
-        LODWORD(a3) = v25;
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v25));
       LABEL_55:
         v19 = *(_QWORD*)(v20 + 264);
         v21 = v20 + 264;
@@ -553,7 +553,8 @@ __int64 Troop_133e8b0(__int64 result, __n128 a2, long double a3)
       v20 = result;
       v23 = result + 264;
     LABEL_50:
-      LODWORD(a3) = COERCE_UNSIGNED_INT((float)(1.0));
+      a3 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
       result = (*(__int64 (**)(__int64, long double, long double))(v22 + 24))(
           v23, *(long double*)&a2, a3);
       goto LABEL_51;
@@ -570,7 +571,7 @@ __int64 Troop_133e8b0(__int64 result, __n128 a2, long double a3)
         *(_QWORD*)(result + 264) + 8LL))(result + 264, &v24, result + 296);
     if ((result & 1) != 0) {
       (*(void (**)(__int64))(*(_QWORD*)(v20 + 264) + 16LL))(v20 + 264);
-      LODWORD(a3) = v24;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24));
       goto LABEL_55;
     }
   }
@@ -1111,7 +1112,8 @@ LABEL_16:
             v22 = *(_QWORD*)(a1 + 264);
             *(_QWORD*)&v14 = 0;
           LABEL_49:
-            *(_QWORD*)&v15 = 0;
+            v15 =
+                COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
             (*(void (**)(__int64, long double, long double))(v22 + 24))(
                 a1 + 264, v14, v15),
                 v14 = COERCE_AS(__typeof__(v14),
@@ -1251,7 +1253,7 @@ LABEL_16:
                               PSEUDO_REGISTER(__n128, "v0", "=w"));
           v24 = *(_QWORD*)(a1 + 264);
         }
-        *(_QWORD*)&v15 = 0;
+        v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         (*(void (**)(__int64, long double, long double))(v24 + 24))(a1 + 264,
                                                                     v14, v15),
             v14 =
@@ -1349,7 +1351,7 @@ LABEL_75:
         v38 = *(_QWORD*)(a1 + 264);
         *(_QWORD*)&a2 = 0;
       LABEL_96:
-        *(_QWORD*)&a3 = 0;
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         (*(void (**)(__int64, long double, long double))(v38 + 24))(a1 + 264,
                                                                     a2, a3),
             v14 =
@@ -1482,7 +1484,7 @@ LABEL_75:
           v64 = COERCE_AS(__typeof__(v64), PSEUDO_REGISTER(__n128, "v0", "=w"));
       v40 = *(_QWORD*)(a1 + 264);
     }
-    *(_QWORD*)&a3 = 0;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     (*(void (**)(__int64, long double, long double))(v40 + 24))(a1 + 264, a2,
                                                                 a3),
         v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -1558,7 +1560,7 @@ LABEL_104:
       v54 = *(_QWORD*)(a1 + 264);
       *(_QWORD*)&a2 = 0;
     LABEL_137:
-      *(_QWORD*)&a3 = 0;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       (*(void (**)(__int64, long double, long double))(v54 + 24))(a1 + 264, a2,
                                                                   a3),
           v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -2042,7 +2044,7 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
             v13 = a1 + 264;
             LANES128(a2).n128_u64[0] = 0;
           LABEL_27:
-            *(_QWORD*)&a3 = 0;
+            a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
           LABEL_36:
             (*(void (**)(__int64, long double, long double))(v12 + 24))(
                 v13, *(long double*)&a2, a3);
@@ -2060,7 +2062,7 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
             return GameHr_14a1520(a1 + 656, 1);
           }
           (*(void (**)(__int64))(*(_QWORD*)(a1 + 264) + 16LL))(a1 + 264);
-          LODWORD(a3) = v17;
+          a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v17));
         LABEL_35:
           v12 = *(_QWORD*)(a1 + 264);
           v13 = a1 + 264;
@@ -2080,13 +2082,15 @@ __int64 Troop_1342fe0(__int64 a1, __n128 a2, long double a3)
               return GameHr_14a1520(a1 + 656, 1);
             }
             (*(void (**)(__int64))(*(_QWORD*)(a1 + 264) + 16LL))(a1 + 264);
-            LODWORD(a3) = v16;
+            a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v16));
             goto LABEL_35;
           }
           (*(void (**)(__int64))(*(_QWORD*)(a1 + 264) + 16LL))(a1 + 264);
           v14 = *(_QWORD*)(a1 + 264);
         }
-        LODWORD(a3) = COERCE_UNSIGNED_INT((float)(1.0));
+        a3 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(1.0))));
         (*(void (**)(__int64, long double, long double))(v14 + 24))(
             a1 + 264, *(long double*)&a2, a3);
       LABEL_37:

@@ -82,7 +82,9 @@ __n128 ActionWaitIshGuard_Unknown7(__int64 a1, __n128 result)
           *(_DWORD*)(v16 + 52) = LANES128(v10[3]).n128_u32[1];
           if ((CharacterAnimator_1079e10(LANES128(v10[23]).n128_i64[0]) & 1) !=
               0) {
-            LODWORD(v17) = COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
+            v17 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                    (float)(-0x1.0000000000000p+0f))));
             CharacterAnimator_1079580(LANES128(v10[23]).n128_i64[0],
                                       -2109400973, v17, -0x1.0000000000000p+0f,
                                       0x1.0000000000000p+0f);

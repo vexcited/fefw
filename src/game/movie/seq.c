@@ -1728,7 +1728,8 @@ void Seq_11cd790(__int64 a1, __n128 a2)
         v8 = *(long double*)(v7 + 48);
       }
       v9 = v8;
-      LODWORD(v8) = COERCE_UNSIGNED_INT((float)(0.5));
+      v8 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.5))));
       game_809dc0(v5, &v9, v8);
     }
     else {
@@ -2902,7 +2903,8 @@ void game_movie_Seq_Tick_BgmCtrl_lambda0_Invoke(__int64 a1, _QWORD** a2)
     v9 = v2[5];
     v8 = v2 + 5;
     v7 = v9;
-    *(float*)&v10 = -v6;
+    v10 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(-v6)));
   LABEL_7:
     (*(void (**)(_QWORD*, _QWORD*, long double))(v7 + 256))(v8, v16, v10);
     snd_Fade_Destroy_Fade_alt1(v16);
@@ -2911,7 +2913,7 @@ void game_movie_Seq_Tick_BgmCtrl_lambda0_Invoke(__int64 a1, _QWORD** a2)
     }
     snd_Fade_Fade_10c830_alt1((__int64)v16, 0x1.9000000000000p+6f);
     v13 = *v8;
-    *(_QWORD*)&v14 = 0;
+    v14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     goto LABEL_11;
   }
   if (v4 < (float)(v5 + -0x1.2c00000000000p+8f)) {
@@ -2923,7 +2925,8 @@ void game_movie_Seq_Tick_BgmCtrl_lambda0_Invoke(__int64 a1, _QWORD** a2)
     v12 = v2[5];
     v8 = v2 + 5;
     v7 = v12;
-    *(float*)&v10 = v11;
+    v10 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v11)));
     goto LABEL_7;
   }
   snd_Fade_Fade_10c830_alt1((__int64)v16, 0x1.9000000000000p+6f);
@@ -2936,7 +2939,9 @@ void game_movie_Seq_Tick_BgmCtrl_lambda0_Invoke(__int64 a1, _QWORD** a2)
   }
   snd_Fade_Fade_10c830_alt1((__int64)v16, 0x1.f400000000000p+8f);
   v13 = *v8;
-  LODWORD(v14) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+  v14 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+          (float)(0x1.0000000000000p+0f))));
 LABEL_11:
   (*(void (**)(_QWORD*, _QWORD*, long double))(v13 + 96))(v8, v16, v14);
   snd_Fade_Destroy_Fade_alt1(v16);

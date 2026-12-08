@@ -91,7 +91,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_IsPaneVisible(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 __n128 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 char* task_a4dbe0(__int64, _BYTE*, char, void*);
@@ -141,9 +141,8 @@ __int64 GameRoutine_a4dbe0_alt1(_QWORD, _QWORD, _QWORD,
                                 _QWORD) __asm__("task_a4dbe0");
 __int64 LayoutAccessor_1562060_alt1(_QWORD, _QWORD,
                                     _QWORD) __asm__("LayoutAccessor_1562060");
-__int64
-LayoutAccessor_1562680_alt1(_QWORD, _QWORD,
-                            long double) __asm__("LayoutAccessor_1562680");
+__int64 LayoutAccessor_1562680_alt1(_QWORD, _QWORD,
+                                    float) __asm__("LayoutAccessor_1562680");
 __int64 ProcObeliskMemorySoundMenu_16abc40_alt1(_QWORD) __asm__(
     "ProcObeliskMemorySoundMenu_16abc40");
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt2(_QWORD) __asm__(
@@ -153,7 +152,7 @@ __int64 game_menu_PageTab_Update(_QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
 __int64
 snd_startSlotVolume_100b50_alt1(_QWORD, _QWORD,
-                                double) __asm__("snd_startSlotVolume_100b50");
+                                float) __asm__("snd_startSlotVolume_100b50");
 __n128 snd_fnd_calcCrc32_alt1(_QWORD, _QWORD) __asm__("snd_fnd_calcCrc32");
 extern __int64* GameData_212e348;
 __attribute__((swiftcall)) void snd_BGM_getFirstHandle(PSEUDO_X8, _QWORD);
@@ -805,10 +804,10 @@ LABEL_9:
             v15 = snd_fnd_calcCrc32_alt1("BGM", 0);
             LODWORD(v50) = v16;
             LANES128(v15).n128_u32[0] = 1140457472;
-            v17 = snd_Fade_Fade_10c830(v35_.v35, LANES128(v15).n128_f64[0]);
+            v17 = snd_Fade_Fade_10c830(v35_.v35, LANES128(v15).n128_f32[0]);
             LANES128(v17).n128_f32[0] = 2.0;
             snd_startSlotVolume_100b50_alt1(&v50, v35_.v35,
-                                            LANES128(v17).n128_f64[0]);
+                                            LANES128(v17).n128_f32[0]);
             snd_Fade_Destroy_Fade(v35_.v35);
           }
           else {
@@ -819,10 +818,10 @@ LABEL_9:
             v21 = snd_fnd_calcCrc32_alt1("BGM", 0);
             LODWORD(v50) = v22;
             LANES128(v21).n128_u32[0] = 1140457472;
-            v23 = snd_Fade_Fade_10c830(v35_.v35, LANES128(v21).n128_f64[0]);
+            v23 = snd_Fade_Fade_10c830(v35_.v35, LANES128(v21).n128_f32[0]);
             LANES128(v23).n128_f32[0] = 1.0;
             snd_startSlotVolume_100b50_alt1(&v50, v35_.v35,
-                                            LANES128(v23).n128_f64[0]);
+                                            LANES128(v23).n128_f32[0]);
             snd_Fade_Destroy_Fade(v35_.v35);
             snd_BGM_getFirstHandle((void*)(v35_.v35), *(_QWORD*)(*v12 + 8));
             v24 = snd_fnd_WeakHandle_get(v35_.v35);
@@ -834,10 +833,15 @@ LABEL_9:
         }
         *(_DWORD*)(a1 + 1248) = 1;
         if (v4 == 0) {
-          LODWORD(v8) = COERCE_UNSIGNED_INT((float)(1.0));
-          LayoutAccessor_1562680_alt1(a1 + 848, "Info_In", v8);
-          LODWORD(v25) = COERCE_UNSIGNED_INT((float)(1.0));
-          LayoutAccessor_1562680_alt1(a1 + 848, "Wait", v25);
+          v8 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                  (float)(1.0))));
+          LayoutAccessor_1562680_alt1(a1 + 848, "Info_In",
+                                      COERCE_AS(float, v8));
+          v25 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                  (float)(1.0))));
+          LayoutAccessor_1562680_alt1(a1 + 848, "Wait", COERCE_AS(float, v25));
         }
         v26 = (*(__int64 (**)(__int64))(*(_QWORD*)v6 + 24LL))(v6);
         LayoutAccessor_1562060_alt1(a1 + 848, "T_SoundTitle", v26);

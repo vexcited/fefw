@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_1562680(_QWORD, _QWORD, long double);
+__int64 GameHr_1562680(_QWORD, _QWORD, float);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -285,14 +285,16 @@ __int64 UnitMenuItem_PlayCursorAnimation(__int64 a1)
             v6 = v9 != 0 && *(_DWORD*)(v9 + 32) != 0;
           }
         }
-        LODWORD(v7) = COERCE_UNSIGNED_INT((float)(1.0));
+        v7 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(1.0))));
         if (((v8 != 0) & v6) != 0) {
           v10 = "Select_Clear_On";
         }
         else {
           v10 = "Select_Clear_Off";
         }
-        result = GameHr_1562680(v3, v10, v7);
+        result = GameHr_1562680(v3, v10, COERCE_AS(float, v7));
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

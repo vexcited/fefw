@@ -40,7 +40,7 @@ extern __int64* GameData_212ea58;
 extern __int64* game_g_frame_clock_ptr[3];
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 CmdbtlDemoNatives_f636a0(__int64 result);
 __int64 CmdbtlDemoNatives_f63940(__int64 a1);
 __int64 CmdbtlDemoNatives_f63a30(__int64 a1);

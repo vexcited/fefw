@@ -148,7 +148,7 @@ void MapUtil_75eec0(__int64 a1);
 __int64 GameHr_76bcd0(_QWORD, _QWORD, _QWORD, float);
 __int64 Image_72a260(__int64);
 __int64 Mind_743fc0(_QWORD, _QWORD);
-__int64 UnitActor_81ab40(_QWORD, long double, double);
+__int64 UnitActor_81ab40(_QWORD, float, float);
 __int64 Unit_6cd120(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Get_alt1(_QWORD,
                                long double) __asm__("game_UnitPool_Get");
@@ -4022,7 +4022,7 @@ __int64 MapUtil_75f320(__int64 a1, long double a2)
     if (!((float)(vmuls_lane_f32(LANES128(v15).n128_f32[2], v15, 2) +
                   (float)(LANES128(v15).n128_f32[0] *
                           LANES128(v15).n128_f32[0])) < 0.0625)) {
-      *(_QWORD*)&v14 = 0;
+      v14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       if (LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, 1065353216LL),
                                COERCE_AS(float32x2_t, 1065353216LL)))
               .n64_f32[0] > 0.0) {
@@ -4075,13 +4075,15 @@ __int64 MapUtil_75f320(__int64 a1, long double a2)
                         COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
           if (LANES128_OF(vmlsq_f32(vmulq_f32(v23, v24), v15, v25))
                   .n128_f32[1] < 0.0) {
-            *(float*)&v14 = -*(float*)&v14;
+            v14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int, (float)(-*(float*)&v14)));
           }
-          *(float*)&v14 = *(float*)&v14 * 0x1.ca5dcp+5f;
+          v14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(*(float*)&v14 * 0x1.ca5dcp+5f)));
         }
       }
       LANES128(v15).n128_f32[0] = -1.0;
-      UnitActor_81ab40(v5, v14, LANES128(v15).n128_f64[0]);
+      UnitActor_81ab40(v5, COERCE_AS(float, v14), LANES128(v15).n128_f32[0]);
     }
     result = GameHr_76bcd0(a1, v5, 2605753723LL, 1.0);
     v26 = *(_QWORD*)(a1 + 8);

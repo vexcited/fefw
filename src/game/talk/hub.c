@@ -1751,7 +1751,7 @@ bool Hub_1199760(long double a1, __int64 a2, __int64* a3, char a4)
     if (v6 != 0) {
       v7 = *(_QWORD*)(v4 + 40);
       v8 = v4 + 25;
-      *(_QWORD*)&v17 = 0;
+      v17 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       if ((v5 & 1) != 0) {
         v9 = v7;
       }
@@ -1850,7 +1850,8 @@ bool Hub_11998d0(long double a1, __int64 a2, __int64* a3, char a4)
       else {
         v9 = v8;
       }
-      *(float*)&a1 = strtof(v9, &v13);
+      a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(strtof(v9, &v13))));
       if (*v13 == 0) {
       LABEL_12:
         v10 = game_ProcFadeView_instance_;
@@ -1863,12 +1864,14 @@ bool Hub_11998d0(long double a1, __int64 a2, __int64* a3, char a4)
       }
       if (*v13 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v13) != 0) {
-          *(float*)&a1 = 0.5;
+          a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(0.5)));
         }
         goto LABEL_12;
       }
     }
-    LODWORD(a1) = COERCE_UNSIGNED_INT((float)(0.5));
+    a1 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.5))));
     v10 = game_ProcFadeView_instance_;
     if (game_ProcFadeView_instance_ == 0) {
       return true;

@@ -2975,7 +2975,8 @@ long double GameHr_5b4550(__int64 a1, float* a2)
   *a2 = v6;
   v7 = *(float*)(a1 + 100) * v6;
   *a2 = v7;
-  *(float*)&result = *(float*)(*(_QWORD*)(a1 + 120) + 84LL) * v7;
+  result = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(float*)(*(_QWORD*)(a1 + 120) + 84LL) * v7)));
   *a2 = *(float*)&result;
   if (*(_BYTE*)(*(_QWORD*)(a1 + 160) + 1880LL) != 0) {
     return nn_5b4190(a1);
@@ -10248,7 +10249,8 @@ float GameHr_5e52c0(__int64 a1, __int64 a3, long double a2)
       v8 = v2 - *(float*)&a2;
       v7 = (v9 >> 8) & 3;
       if (v7 == 0) {
-        LODWORD(a2) = *(_DWORD*)(a1 + 24);
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 24)));
         return v4 + (float)((*((float (**)(__int64, __int64,
                                            long double))GameData_2136540 +
                                6 * ((unsigned __int8)v9 >> 4) +
@@ -10259,7 +10261,8 @@ float GameHr_5e52c0(__int64 a1, __int64 a3, long double a2)
     else {
       v7 = (v9 >> 12) & 3;
       if (v7 == 0) {
-        LODWORD(a2) = *(_DWORD*)(a1 + 28);
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 28)));
         return v4 + (float)((*((float (**)(__int64, __int64,
                                            long double))GameData_2136540 +
                                6 * ((unsigned __int8)v9 >> 4) +
@@ -10286,9 +10289,11 @@ float GameHr_5e52c0(__int64 a1, __int64 a3, long double a2)
       v13 = 1;
     }
     v15 = v3 - v11;
-    *(float*)&a2 = v2 + v11;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v2 + v11)));
     if (v13 != v6 <= 0.0) {
-      *(float*)&a2 = v15;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v15)));
     }
   }
   else {

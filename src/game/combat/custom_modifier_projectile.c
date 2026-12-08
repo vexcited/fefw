@@ -144,9 +144,13 @@ float CustomModifier_Projectile_Unknown4(__int64 a1, long double a2)
             if (v21 != 0) {
               v22 = (float32x4_t*)v16[18];
               if (*(_QWORD*)(v21 + 8) != -1 && v22 != nullptr) {
-                LODWORD(a2) = LANES128(v22[26]).n128_u32[2];
+                a2 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(LANES128(v22[26])
+                                                          .n128_u32[2]));
                 if (*(float*)&a2 >= 0x0.0p+0f) {
-                  LODWORD(a2) = LANES128(v22[26]).n128_u32[1];
+                  a2 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(LANES128(v22[26])
+                                                            .n128_u32[1]));
                   if (*(float*)&a2 >= 0x0.0p+0f) {
                     if (*(_DWORD*)(a1 + 16) != 0) {
                       v24 = *(float32x4_t*)(a1 + 32);

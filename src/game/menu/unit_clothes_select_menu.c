@@ -9,10 +9,10 @@ extern __int64 GameData_2264528;
 __int64 UnitClothesSelectMenu_Unknown102(long double a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 game_menu_1631660(_QWORD, char, char);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 GameData_225d4e8;
 __int64 UnitClothesSelectMenu_Unknown112();
 

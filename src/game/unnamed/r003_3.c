@@ -490,10 +490,12 @@ LABEL_20:
     v73 += 2;
     v76 = *v75;
     if (GameData_2167620 != 0) {
-      *(float*)&v11 = 0x1.0000000000000p+0f;
+      v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x1.0000000000000p+0f)));
     }
     else {
-      *(float*)&v11 = 0x0.0p+0f;
+      v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x0.0p+0f)));
     }
     (*(void (**)(__int64*, const char*, __int64, float))(v76 + 16))(
         v75, "Game_RimScale", 13, *(float*)&v11);

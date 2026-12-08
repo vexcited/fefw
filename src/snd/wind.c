@@ -516,7 +516,8 @@ void Wind_e60d0(__int64 a1, __int64* a2)
   v6 = v5 != 0 ? v5 - 5592 : 0LL;
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
       *(_QWORD*)(v6 + 40) + 1048LL))((void*)(v49_.v49), v6 + 40);
-  *(float*)&v7 = v49_.v50;
+  v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(v49_.v50)));
   if (v49_.v50 <= -0x1.86a0000000000p+16f || *((_DWORD*)a2 + 8) == 13) {
     return;
   }

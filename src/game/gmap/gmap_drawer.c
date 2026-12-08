@@ -16,7 +16,7 @@ extern __int64 GameData_2241420;
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 GmapDrawer_Unknown3(__int64 result);
 __attribute__((swiftcall)) void SpotMgr_1332660(PSEUDO_X8, _QWORD);
-__int64 game_gmap_135bd70(_QWORD, double, long double);
+__int64 game_gmap_135bd70(_QWORD, float, long double);
 __int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameHr_14b8e30(_QWORD);
 __int64 game_gmap_1541940(_QWORD, _QWORD);
@@ -6211,7 +6211,11 @@ LABEL_8:
                                   v411);
                                 v419 = v1533;
                               }
-                              LODWORD(v420) = LANES128(v419).n128_u32[2];
+                              v420 = COERCE_LONG_DOUBLE((
+                                  unsigned __int128)(unsigned int)(LANES128(
+                                                                       v419)
+                                                                       .n128_u32
+                                                                           [2]));
                               if (LANES128(v419).n128_f32[2] > 0.0 ||
                                 LANES128(v419).n128_f32[0] < 0.0 ||
                                 (LODWORD(v420) = 1156579328,

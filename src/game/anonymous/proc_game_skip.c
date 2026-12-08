@@ -276,7 +276,9 @@ LABEL_27:
       v33[0] = *(_QWORD*)(a1 + 160);
       v33[1] = v25;
       if (game_ProcFadeView_instance_ != 0) {
-        LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p-2f));
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(0x1.0000000000000p-2f))));
         v26 = a1;
         game_809dc0(game_ProcFadeView_instance_, v33, a2);
         a1 = v26;

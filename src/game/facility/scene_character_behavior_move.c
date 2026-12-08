@@ -27,7 +27,7 @@ extern __int128 GameData_21a61a0;
 extern __int64* GameData_2131328;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float atan2f(long double, float);
+float atan2f(float, float);
 void SceneCharacter_1401180(__int64, float);
 void __attribute__((noreturn)) GameHr_8123d0(void);
 void __attribute__((noreturn))
@@ -321,7 +321,8 @@ void SceneCharacterBehaviorMove_Unknown4(float32x4_t* a1)
   }
   v13 = *(long double*)&a1[5];
   v12 = vsubq_f32(*(float32x4_t*)&v13, v10[1]);
-  LODWORD(v13) = LANES128(v12).n128_u32[2];
+  v13 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(LANES128(v12).n128_u32[2]));
   if (LANES128(v12).n128_f32[0] != 0.0 ||
       (v14 = 0.0, LANES128(v12).n128_f32[2] != 0.0)) {
     LANES64(v15).n64_u64[0] =
@@ -339,12 +340,13 @@ void SceneCharacterBehaviorMove_Unknown4(float32x4_t* a1)
     v19 = COERCE_LONG_DOUBLE(vbicq_s8(
         vmulq_f32(v12, vmulq_f32(v18, vrsqrtsq_f32(v18, vmulq_f32(v16, v18)))),
         vceqzq_f32(v16)));
-    LANES128(v12).n128_f32[0] = atan2f(v19, *((float*)&v19 + 2));
-    LODWORD(v13) = 1113927392;
+    LANES128(v12).n128_f32[0] =
+        atan2f(COERCE_AS(float, v19), *((float*)&v19 + 2));
+    v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1113927392));
     v14 = LANES128(v12).n128_f32[0] * 0x1.ca5dc00000000p+5;
     if ((float)(LANES128(v12).n128_f32[0] * 0x1.ca5dc00000000p+5) <
         -0x1.6800000000000p+7) {
-      LODWORD(v13) = -1020002304;
+      v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(-1020002304));
       do {
         v14 = v14 + 0x1.6800000000000p+8;
       } while (v14 < -0x1.6800000000000p+7);
@@ -352,7 +354,7 @@ void SceneCharacterBehaviorMove_Unknown4(float32x4_t* a1)
     LANES128(v12).n128_u32[0] = 1127481344;
     if (v14 >= 0x1.6800000000000p+7) {
       LANES128(v12).n128_u32[0] = -1011613696;
-      LODWORD(v13) = 1127481344;
+      v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1127481344));
       do {
         v14 = v14 + -0x1.6800000000000p+8;
       } while (v14 >= 0x1.6800000000000p+7);

@@ -8,8 +8,8 @@ __int64 _Z15GameStub_5df110v(_QWORD, long double, long double);
 __int64 SuperStripeSystem_5d0320(float, __int64, __int64, __int64, __int64,
                                  __int64);
 extern __int64* GameData_21364f0[4];
-long double nn_vfx_5cfd20(long double result, __int64, __int64, __int64,
-                          __int64, __int64);
+long double nn_vfx_5cfd20(float result, __int64, __int64, __int64, __int64,
+                          __int64);
 void nn_vfx_5d0a40(__int64 a1, __int64 a2);
 
 void nn_vfx_5d0a40(__int64 a1, __int64 a2)
@@ -103,7 +103,8 @@ void nn_vfx_5d0a40(__int64 a1, __int64 a2)
           *(_DWORD*)(v15 + 112) = --v18;
         }
         v12 = v9 + 80LL * (v17 * v16);
-        *(float*)&v7 = (float)(*(int*)(v15 + 116) - v18);
+        v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)((float)(*(int*)(v15 + 116) - v18))));
         v13 = *(_DWORD*)(v5 + 40);
         if (v13 != 0) {
           v6 = SuperStripeSystem_5d0320(*(float*)&v7 * (float)(v13 + 1), v6,
@@ -115,7 +116,7 @@ void nn_vfx_5d0a40(__int64 a1, __int64 a2)
           }
         }
         else {
-          v7 = nn_vfx_5cfd20(v7, v6, v12, v15, a2, v5);
+          v7 = nn_vfx_5cfd20(COERCE_AS(float, v7), v6, v12, v15, a2, v5);
           v10 = v15;
           v8 = v30;
           if (v3 == 0) {

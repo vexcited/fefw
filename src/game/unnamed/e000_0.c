@@ -3121,8 +3121,10 @@ float GameHr_3328d0(__int64 a1, unsigned int a2, unsigned int a3, char a4,
   *(__n128*)&v22 =
       _ZN5physx2Dy24FeatherstoneArticulation34solveInternalMimicJointConstraintsEffbbf(
           a1, a2, a3, a5, a6, a8);
-  *(float*)&v22 = a5;
-  *(float*)&v23 = a6;
+  v22 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
+  v23 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a6)));
   return physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
       a1, a2, a3, a4, v22, v23, a7, a8);
 }

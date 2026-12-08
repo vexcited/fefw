@@ -295,7 +295,7 @@ __int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
 
 __int64 _ZN2ui14LayoutAccessor11FindTextBoxEPKc(_QWORD, _QWORD);
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
+__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 
 __int64 GameRoutine_1563380(_QWORD, _QWORD, _QWORD);
 
@@ -928,8 +928,9 @@ __int64 GameHr_173bc80(__int64 a1, int a2)
   (*(void (**)(__int64))(*(_QWORD*)a1 + 1024LL))(a1);
   (*(void (**)(__int64))(*(_QWORD*)a1 + 1032LL))(a1);
   BasicMenuCursor_16de600(a1);
-  LODWORD(v12) = COERCE_UNSIGNED_INT((float)(1.0));
-  GameRoutine_1562680(a1 + 952, "In", v12);
+  v12 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+  GameRoutine_1562680(a1 + 952, "In", COERCE_AS(float, v12));
   *(_BYTE*)(a1 + 1128) = 1;
   if (*(_DWORD*)(a1 + 1120) != 0) {
     _ZN4game4menu9BasicMenu14Unknown16de2e0Eb(a1, 1);

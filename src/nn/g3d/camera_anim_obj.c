@@ -1026,7 +1026,7 @@ void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
     v10 = v3 - v8;
     v11 = (16LL * v8) | (32LL * v8);
     do {
-      LODWORD(a3) = v6;
+      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v6));
       v12 = *(_QWORD*)(a1 + 8) + v11;
       v13 = *(unsigned int*)(v12 + 20);
       v11 += 48;
@@ -1080,7 +1080,7 @@ void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
     v13 = a3 + 12LL * v9;
     v14 = (16LL * v9) | (32LL * v9);
     do {
-      LODWORD(a4) = v7;
+      a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v7));
       v15 = *(_QWORD*)(a1 + 8) + v14;
       v16 = *(unsigned int*)(v15 + 20);
       v14 += 48;
@@ -1096,7 +1096,8 @@ float CameraAnimObj_Unknown3(__int64 a1, long double a2)
   int v2;
   _DWORD* v5;
 
-  LODWORD(a2) = **(_DWORD**)(a1 + 8);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(**(_DWORD**)(a1 + 8)));
   if (*(float*)(a1 + 64) != *(float*)&a2) {
     v2 = *(_DWORD*)(a1 + 60);
     if (v2 >= 1 && v2 <= *(int*)(a1 + 56)) {
@@ -1107,7 +1108,7 @@ float CameraAnimObj_Unknown3(__int64 a1, long double a2)
       GameHr_5e7fc0(*(_QWORD*)(a1 + 96), *(_QWORD*)(a1 + 72), a2);
     }
     v5 = *(_DWORD**)(a1 + 8);
-    LODWORD(a2) = *v5;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*v5));
     *(_DWORD*)(a1 + 64) = *v5;
   }
   return *(float*)&a2;

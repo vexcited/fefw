@@ -564,7 +564,8 @@ void SceneCharacterMovement_Unknown3(__int64 a1, long double a2)
           return;
         }
       LABEL_26:
-        LODWORD(a2) = *(_DWORD*)(a1 + 36);
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 36)));
         v24 = *(float32x4_t**)(*(_QWORD*)(a1 + 8) + 8LL);
         v25 = vdupq_lane_s32(*(int32x2_t*)&a2, 0);
         LANES128(v25).n128_u32[3] = 0;

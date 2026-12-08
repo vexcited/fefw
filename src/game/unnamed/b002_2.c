@@ -7586,7 +7586,8 @@ float GameHr_566d50(__int64 a1, unsigned __int64 a2, unsigned int a3)
   v16_.v16[0] = *(_QWORD*)a1;
   v16_.v16[1] = v11;
   v12 = nn_font_566e80(v16_.v16, a2, a3, 0, nullptr, 0);
-  LODWORD(v13) = HIDWORD(v16_.v17);
+  v13 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(HIDWORD(v16_.v17)));
   v14 = v16_.v18;
   *(_DWORD*)(a1 + 20) = HIDWORD(v16_.v17);
   *(_DWORD*)(a1 + 24) = v14;
@@ -7647,7 +7648,8 @@ float GameHr_566df0(__int64 a1, unsigned __int64 a2, unsigned int a3, int a4,
   v19_.v19[0] = *(_QWORD*)a1;
   v19_.v19[1] = v14;
   v15 = nn_font_566e80(v19_.v19, a2, a3, a4, a5, a6);
-  LODWORD(v16) = HIDWORD(v19_.v20);
+  v16 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(HIDWORD(v19_.v20)));
   v17 = v19_.v21;
   *(_DWORD*)(a1 + 20) = HIDWORD(v19_.v20);
   *(_DWORD*)(a1 + 24) = v17;
@@ -7981,7 +7983,8 @@ float GameHr_568750(__int64 a1, unsigned __int64 a2, unsigned int a3)
   v16_.v16[0] = *(_QWORD*)a1;
   v16_.v16[1] = v11;
   v12 = nn_font_568880(v16_.v16, a2, a3, 0, nullptr, 0);
-  LODWORD(v13) = HIDWORD(v16_.v17);
+  v13 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(HIDWORD(v16_.v17)));
   v14 = v16_.v18;
   *(_DWORD*)(a1 + 20) = HIDWORD(v16_.v17);
   *(_DWORD*)(a1 + 24) = v14;
@@ -8042,7 +8045,8 @@ float GameHr_5687f0(__int64 a1, unsigned __int64 a2, unsigned int a3, int a4,
   v19_.v19[0] = *(_QWORD*)a1;
   v19_.v19[1] = v14;
   v15 = nn_font_568880(v19_.v19, a2, a3, a4, a5, a6);
-  LODWORD(v16) = HIDWORD(v19_.v20);
+  v16 =
+      COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(HIDWORD(v19_.v20)));
   v17 = v19_.v21;
   *(_DWORD*)(a1 + 20) = HIDWORD(v19_.v20);
   *(_DWORD*)(a1 + 24) = v17;

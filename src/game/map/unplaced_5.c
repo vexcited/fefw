@@ -2762,9 +2762,11 @@ __int64 game_map_fb01c0(__int64 a1)
                   v44 = 0x0.0p+0f;
                 }
                 *(float*)(a1 + 276) = v44 - v37;
-                *(float*)&v45 =
-                    CharacterAnimator_1079580(v28, v26, -0x1.0000000000000p+0f,
-                                              v37, 0x1.0000000000000p+0f);
+                v45 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)COERCE_AS(
+                        unsigned int, (float)(CharacterAnimator_1079580(
+                                          v28, v26, -0x1.0000000000000p+0f, v37,
+                                          0x1.0000000000000p+0f))));
                 if ((int)v26 > 603384299) {
                   if ((v26 - 603384300 > 0x12 ||
                        ((1 << (v26 + 20)) & 0x40007) == 0) &&

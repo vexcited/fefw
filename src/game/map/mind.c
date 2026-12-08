@@ -69,7 +69,7 @@ extern __int64* GameData_212d1f8[2];
 extern int GameData_21cfa68;
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
@@ -105,7 +105,6 @@ __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 GameHr_74b220(_QWORD*, __int64, unsigned int, unsigned int, int);
 __int64 MapUnitInfo_1828ef0_alt1(__int64 result,
                                  __int64) __asm__("MapUnitInfo_1828ef0");
-__int64 Mind_744b00_alt1(_QWORD) __asm__("Mind_744b00");
 __int64 UnitActor_81a990(_QWORD);
 __int64 UnitActor_81ba20(_QWORD);
 __int64 Unit_6c9ef0(_QWORD);
@@ -666,14 +665,14 @@ __int64 Mind_744480(__int64 a1, long double a2)
 
   v2 = *(_QWORD*)(a1 + 12688);
   for (i = *(_QWORD*)(a1 + 12680); v2 != i; i = *(_QWORD*)(a1 + 12680)) {
-    if ((Mind_744b00_alt1(a1) & 0xFE) != 0xC) {
+    if ((Mind_744b00(a1, a2) & 0xFE) != 0xC) {
       return 0;
     }
     v5 = *(_QWORD*)(a1 + 12688);
     if (v5 == *(_QWORD*)(a1 + 12680) || (*(_BYTE*)(v5 - 40) & 0xFE) != 0xC) {
       return 0;
     }
-    Mind_744b00_alt1(a1);
+    Mind_744b00(a1, a2);
     v2 = *(_QWORD*)(a1 + 12688);
   }
   if (*(_BYTE*)(a1 + 8) != 0) {

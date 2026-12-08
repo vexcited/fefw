@@ -11,7 +11,7 @@ __int64 GameHr_1841190(_QWORD, _QWORD);
 __int64 GameHr_1841470(_QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 TelopParts_17cbd60(_QWORD, long double);
 __int64 TelopParts_17cd840(_QWORD, _QWORD);
@@ -139,14 +139,15 @@ __n128 game_telop_1764a60(__int64 a1, __int64 a2)
       game_156c5d0(v12, v11, 0);
     }
   }
-  LODWORD(v10) = COERCE_UNSIGNED_INT((float)(1.0));
+  v10 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   if (*(_QWORD*)(a2 + 8) != 0) {
     v13 = "Select2";
   }
   else {
     v13 = "Select1";
   }
-  LayoutAccessor_1562680(a1, v13, v10);
+  LayoutAccessor_1562680(a1, v13, COERCE_AS(float, v10));
   LayoutAccessor_1562cf0(a1, "Reliance2");
   v14 = game_HashString(&GameData_1a90b0d);
   if (v14 == 0) {

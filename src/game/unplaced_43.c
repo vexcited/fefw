@@ -183,7 +183,7 @@ extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_hub_ProcHubSeqView_instance_;
 extern char GameData_1a9f09e;
 long double atan2_plt(double, double);
-long double asin_plt(long double, long double);
+long double asin_plt(double, long double);
 unsigned __int64 strlen_plt(const char*);
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 void AIDeploy_1274f90(_QWORD*, __int64, unsigned int, _DWORD*);
@@ -324,7 +324,8 @@ void game_e5d3b0(__int64 a1, __int64 a2, int8x16_t* a3, __int64 a4)
   v13 =
       vmuls_lane_f32(-LANES128(v26_.v26).n128_f32[0], v26_.v26, 2) +
       (float)(LANES128(v26_.v26).n128_f32[1] * LANES128(v26_.v26).n128_f32[3]);
-  *(_QWORD*)&v14 = -0x1.0000000000000p+0;
+  v14 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(-0x1.0000000000000p+0));
   *(double*)&v15 = v13 + v13;
   if (*(double*)&v15 > 0x1.0000000000000p+0) {
     *(double*)&v15 = 0x1.0000000000000p+0;
@@ -332,11 +333,13 @@ void game_e5d3b0(__int64 a1, __int64 a2, int8x16_t* a3, __int64 a4)
   if (*(double*)&v15 < -0x1.0000000000000p+0) {
     *(double*)&v15 = -0x1.0000000000000p+0;
   }
-  v16 = asin_plt(v15, v14);
+  v16 = asin_plt(COERCE_AS(double, v15), v14);
   v17 = *(double*)&v16;
-  *(float*)&v16 =
-      vmuls_lane_f32(LANES128(v26_.v26).n128_f32[0],
-                     COERCE_AS(float32x2_t, LANES128(v26_.v26).n128_u64[0]), 1);
+  v16 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(vmuls_lane_f32(
+          LANES128(v26_.v26).n128_f32[0],
+          COERCE_AS(float32x2_t, LANES128(v26_.v26).n128_u64[0]), 1))));
   v18 = atan2_plt(
       (float)(*(float*)&v16 + (float)(LANES128(v26_.v26).n128_f32[2] *
                                       LANES128(v26_.v26).n128_f32[3])) +

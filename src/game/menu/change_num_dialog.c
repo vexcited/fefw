@@ -5,7 +5,7 @@
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 GameRoutine_16477d0(__int64, __int64, __int64, __int64);
 __int64 GameRoutine_1711fe0(__int64, char**);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
@@ -13,7 +13,7 @@ __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*GameData_20acde8[])();
 extern __int64 (*game_menu_ChangeNumMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

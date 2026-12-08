@@ -12,7 +12,7 @@ __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 snd_fnd_WeakHandle_reset(_QWORD);
 __int64 snd_stop_ffc40(_QWORD, _QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 (*game_map_Camera_Impl_vtable[])();
 extern __int64 GameData_21c9648;
 extern __int64 fw_memory_g_heap_manager_ptr;

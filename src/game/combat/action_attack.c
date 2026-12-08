@@ -47,7 +47,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda2_Clone_alt1(__int64) __asm__(
 extern __int64 GameData_2235e30;
 __int64 game_combat_ActionAttack_OnEnter_lambda2_Invoke(__int64 result,
                                                         __int64* a2);
-__attribute__((swiftcall)) void game_combat_10901b0(PSEUDO_X8, _QWORD, double);
+__attribute__((swiftcall)) void game_combat_10901b0(PSEUDO_X8, _QWORD, float);
 __attribute__((swiftcall)) void
 game_combat_10901b0_alt1(PSEUDO_X8, float32x4_t*,
                          float) __asm__("game_combat_10901b0");

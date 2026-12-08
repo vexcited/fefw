@@ -563,7 +563,9 @@ void wld_map_c15dc0(__int64 a1, __int64 a2, __int64 a3, __int64* a4)
           nn_os_LockMutex((__int64)GameData_212df28);
           v89 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 104, 16, 0);
-          *(float*)&v90 = wld_c0ed40(v89, a1, (__int64)&v150_.v150, v88);
+          v90 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int,
+              (float)(wld_c0ed40(v89, a1, (__int64)&v150_.v150, v88))));
           if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2203500,
                                     memory_order_acquire) &
                1) == 0 &&

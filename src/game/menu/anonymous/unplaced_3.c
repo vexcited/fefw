@@ -652,7 +652,7 @@ void game_menu_anonymous_16758d0(__int64 a1, __int64 a2)
         else {
           v2 = 0x1.0000000000000p+0f;
         }
-        LODWORD(v7) = 1068708659;
+        v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1068708659));
         v24 = *(_DWORD*)a1 + 1;
         if (v12 == 0x0.0p+0f) {
           v25 = 0x1.6666660000000p+0f;

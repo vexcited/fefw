@@ -5739,8 +5739,10 @@ LABEL_9:
   else {
     v17 = v12;
   }
-  LODWORD(a6) = *((_DWORD*)a1 + 10);
-  LODWORD(a7) = *((_DWORD*)a1 + 11);
+  a6 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*((_DWORD*)a1 + 10)));
+  a7 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*((_DWORD*)a1 + 11)));
   v18 = (unsigned int)X8CALL_X0(
       _QWORD*,
       (*(__attribute__((swiftcall)) void (**)(

@@ -3030,7 +3030,8 @@ void ProcStaffRollSeq_19c2030(__int64 a1, float a2, long double a3)
   if ((*(_BYTE*)(a1 + 8) & 1) == 0) {
     v4 = *(unsigned __int8*)(a1 + 120);
     v5 = *(_QWORD*)(a1 + 128);
-    *(float*)&a3 = a2 + *(float*)(a1 + 92);
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(a2 + *(float*)(a1 + 92))));
     if ((v4 & 1) == 0) {
       v5 = v4 >> 1;
     }

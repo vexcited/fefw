@@ -18,7 +18,7 @@ __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Wind_mute(_QWORD, _QWORD, long double);
 __int64 snd_Wind_resumeMute(_QWORD, _QWORD, long double);
 __int64 strlen(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64* GameData_212e030[4];
 extern __int64* GameData_212e090[13];
 extern __int64* GameData_212e348;

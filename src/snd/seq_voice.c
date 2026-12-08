@@ -1909,7 +1909,8 @@ __int64 SeqVoice_12b0e0(__int64 result)
         }
       }
     }
-    *(float*)&v30 = v38_.v60;
+    v30 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v38_.v60)));
     if (!(v38_.v60 <= *(float*)(v2 + 5788))) {
       *(float*)(v2 + 5788) = v38_.v60;
       v36 = snd_g_memory_ptr[0];

@@ -620,7 +620,7 @@ _ZNSt3__16vectorIPN4game11UnrecoveredILj7EEENS_9allocatorIS4_EEED2B8nn210108Ev()
 __int64 Situation_763930(_QWORD, float);
 void __attribute__((noreturn)) GameRoutine_7674c0(void);
 __int64 _Z15GameStub_767790v();
-__int64 GameRoutine_7677a0(_QWORD, long double, long double, float);
+__int64 GameRoutine_7677a0(_QWORD, float, float, float);
 __int64 game_map_76c260(__int64, __int64);
 __int64 _Z15GameStub_76e850m();
 __int64 _Z15GameStub_76e860m();
@@ -3282,14 +3282,16 @@ __int64 GameHr_767730(unsigned __int8* a1, long double a2, long double a3)
   v3 = a1[192];
   v5 = a1 + 152;
   if (v3 == 1) {
-    *(_QWORD*)&a2 = 0;
-    LODWORD(a3) = COERCE_UNSIGNED_INT((float)(1.0));
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   }
   else {
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
-    *(_QWORD*)&a3 = 0;
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   }
-  GameRoutine_7677a0(v5, a2, a3, 1.0);
+  GameRoutine_7677a0(v5, COERCE_AS(float, a2), COERCE_AS(float, a3), 1.0);
   return (*(__int64 (**)(unsigned __int8*, _QWORD))(*(_QWORD*)a1 + 152LL))(
       a1, a1[192]);
 }
@@ -3564,16 +3566,19 @@ __int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4,
                ? (v9 = 2)
                : (v9 = 3),
            (v9 & v8) == 0)) {
-    LODWORD(a5) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+    a5 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(0x1.0000000000000p+0f))));
     DWORD1(a6) = 0;
     v21 = *(unsigned __int8*)(a2 + 176);
     if ((a4 & 1) != 0) {
-      *(float*)&a5 = 0x0.0p+0f;
+      a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x0.0p+0f)));
     }
     v27 = LODWORD(a5);
     if (v21 == 1) {
       v22 = *(_QWORD*)(a2 + 152);
-      LODWORD(a6) = LODWORD(a5);
+      a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a5)));
     LABEL_25:
       v23 = a2 + 152;
     LABEL_28:
@@ -3589,7 +3594,7 @@ __int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4,
       (*(void (**)(__int64))(*(_QWORD*)(a2 + 152) + 16LL))(a2 + 152);
       v22 = *(_QWORD*)(a2 + 152);
       v23 = a2 + 152;
-      LODWORD(a6) = v24;
+      a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v24));
       goto LABEL_28;
     }
     if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(a2 + 152) + 8LL))(
@@ -3597,7 +3602,7 @@ __int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4,
          1) != 0) {
       (*(void (**)(__int64))(*(_QWORD*)(a2 + 152) + 16LL))(a2 + 152);
       v22 = *(_QWORD*)(a2 + 152);
-      LODWORD(a6) = v27;
+      a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v27));
       goto LABEL_25;
     }
     return 0;

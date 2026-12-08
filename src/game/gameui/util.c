@@ -209,7 +209,7 @@ __int64 game_gameui_15a19e0(__int64, __int64, __int64, __int64);
 __int64 llvm_libcxx_21_libcxx_include___vector_15a73c0(__int64 result, int*,
                                                        __int64, char);
 __int64 GameHr_1651740(_QWORD*);
-__int64 GameHr_174d580(_QWORD, _QWORD, _QWORD, long double);
+__int64 GameHr_174d580(_QWORD, _QWORD, _QWORD, float);
 __int64 GameRoutine_1840740_alt1(__int64, unsigned int, __int64,
                                  unsigned __int8,
                                  char) __asm__("GameRoutine_1840740");
@@ -8161,7 +8161,8 @@ LABEL_14:
   }
   v24 = GameHr_8ca410(a2);
   v25 = GameHr_8ca500(a2);
-  LODWORD(v26) = COERCE_UNSIGNED_INT((float)(1.0));
+  v26 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   if (v25 >= 1) {
     v27 = v25 - v24;
     if (v25 != v24) {
@@ -8175,10 +8176,11 @@ LABEL_14:
       if (v27 < v29) {
         v29 = v25 - v24;
       }
-      *(float*)&v26 = (float)v29 / (float)v27;
+      v26 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)((float)v29 / (float)v27)));
     }
   }
-  GameHr_174d580(&v32_.v32, "GaugeUp", 7, v26);
+  GameHr_174d580(&v32_.v32, "GaugeUp", 7, COERCE_AS(float, v26));
   if (v32_.v33 != 0) {
     std___1___shared_weak_count___release_weak(v32_.v33);
   }
@@ -10770,7 +10772,9 @@ __int64* Util_1580bf0(__int64* result, __int64 a2, unsigned int a3, char a4,
           v37 = *(unsigned __int16*)(a2 + 2LL * (unsigned __int8)a3 + 514);
           ui_LayoutAccessor_SetPaneVisible(v15, "L_Gauge", 1);
           LayoutAccessor_1560070((void*)(&v57_.v57), v15, (__int64)"L_Gauge");
-          LODWORD(v38) = COERCE_UNSIGNED_INT((float)(1.0));
+          v38 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                  (float)(1.0))));
           if (v36 >= 1) {
             v39 = v36 - v32;
             if (v36 != v32) {
@@ -10784,10 +10788,12 @@ __int64* Util_1580bf0(__int64* result, __int64 a2, unsigned int a3, char a4,
               if (v39 < v41) {
                 v41 = v36 - v32;
               }
-              *(float*)&v38 = (float)v41 / (float)v39;
+              v38 =
+                  COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                      unsigned int, (float)((float)v41 / (float)v39)));
             }
           }
-          GameHr_174d580(&v57_.v57, "GaugeUp", 7, v38);
+          GameHr_174d580(&v57_.v57, "GaugeUp", 7, COERCE_AS(float, v38));
           v33 = v56;
           if (v57_.v58 != 0) {
             std___1___shared_weak_count___release_weak(v57_.v58);

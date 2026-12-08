@@ -1171,7 +1171,7 @@ __int64 ProcLoadingSeq_Unknown4(__int64 a1, long double a2)
     }
     GameData_21c9699 = 1;
   }
-  *(_QWORD*)&a2 = 0;
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   GameHr_809fd0(4, a2);
   v4 = game_ProcGameSkipView_instance_;
   if (game_ProcGameSkipView_instance_ != 0) {

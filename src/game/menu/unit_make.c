@@ -91,7 +91,7 @@ __int64 snd_fnd_WeakHandle_isValid(_QWORD);
 __int64 snd_stop_ffc40(_QWORD, _QWORD, long double);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern _BYTE GameData_1abbaec[];
 extern _BYTE GameData_1af6361[];
 extern _UNKNOWN* GameData_212c540;

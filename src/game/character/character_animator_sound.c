@@ -4,7 +4,7 @@
 
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_stop_ffc40(_QWORD, _QWORD, long double);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 __int64* CharacterAnimatorSound_10f7300(__int64* result);
 __int64 CharacterAnimatorSound_10f7520(__int64* a1, __int64 a2, __int64 a3);
@@ -31,7 +31,7 @@ game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda1_Invoke(
     __int64 result);
 __attribute__((swiftcall)) void
 CharacterSound_1095750(__attribute__((swift_indirect_result)) void*,
-                       __int64 result, char*, __int64, long double);
+                       __int64 result, char*, __int64, float);
 __attribute__((swiftcall)) void
 CharacterSound_1095a00(__attribute__((swift_indirect_result)) void*, _QWORD*,
                        unsigned __int8*, const char*, __int64);
@@ -48,8 +48,8 @@ __int64 snd_isMuted(__int64*);
 __int64 snd_mute(__int64*, __int64);
 __attribute__((swiftcall)) void snd_playAt_ff4e0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
-                                                 long double, float, float,
-                                                 double, float);
+                                                 float, float, float, float,
+                                                 float);
 __int64 snd_resumeMute(__int64*, __int64);
 __int64 strstr(_QWORD, _QWORD);
 extern char GameData_1a9f09e;
@@ -1114,8 +1114,8 @@ game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda0_Invoke(
         HIDWORD(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 304LL));
     LODWORD(v12) = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 312LL);
     snd_Fade_Fade_10c830(v37, 0.0);
-    snd_playAt_ff4e0((void*)v31, &GameData_1a9f09e, v8, v37, 0, 65537, 0, v30,
-                     v11, v12, 0.0, 1.0);
+    snd_playAt_ff4e0((void*)v31, &GameData_1a9f09e, v8, v37, 0, 65537, 0,
+                     COERCE_AS(float, v30), v11, v12, 0.0, 1.0);
     snd_Fade_Destroy_Fade(v37);
     result = _ZN3snd3fnd10WeakHandleaSERKS1_(&v35_.v35, v31);
     v39 = 4;
@@ -1153,9 +1153,10 @@ game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda0_Invoke(
     else {
       v23 = (char*)v37 + 1;
     }
-    LODWORD(v22) = *(_DWORD*)(v2 + 56);
+    v22 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(v2 + 56)));
     CharacterSound_1095750((void*)((__int64)&v32_.v32), (__int64)v16, v23, 0,
-                           v22);
+                           COERCE_AS(float, v22));
     if ((v37[0] & 1) != 0 && ((char*)v37[2]) != nullptr) {
       v24 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

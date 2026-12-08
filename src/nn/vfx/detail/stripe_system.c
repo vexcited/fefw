@@ -421,11 +421,15 @@ bool StripeSystem_5ca220(__int64 a1, double a2, long double a3)
       v12 = v3[19];
       v25 = *(long double*)(v3[62] + 16LL * *(int*)(a1 + 32));
       v11 = v25;
-      LODWORD(a3) = *(_DWORD*)(a1 + 24);
-      LODWORD(v11) = *(_DWORD*)(a1 + 28);
+      a3 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 24)));
+      v11 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 28)));
       game_5c2d00(v11, a3, v12, v10, v8, (float*)&v25);
-      LODWORD(v14) = *(_DWORD*)(a1 + 24);
-      LODWORD(v13) = *(_DWORD*)(a1 + 28);
+      v14 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 24)));
+      v13 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 28)));
       game_5c38e0(v13, v14, *(_QWORD*)(*(_QWORD*)(a1 + 16) + 152LL), v7 + 1,
                   *(_QWORD*)(*(_QWORD*)(a1 + 16) + 568LL), (float*)&v25);
       v15 = *v7;
@@ -895,17 +899,22 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
         if (v24 == 0) {
           v22 = 0x1.0000000000000p+0f;
         }
-        *(float*)&v8 = v22 * *(float*)(a2 + 112);
+        v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v22 * *(float*)(a2 + 112))));
         if (v25 == 0) {
-          *(float*)&v8 = v22;
+          v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(v22)));
         }
-        *(float*)&v7 = (float)(unsigned int)v19;
+        v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)((float)(unsigned int)v19)));
         if (*(float*)(v5 + 16) == 0x0.0p+0f) {
           if ((unsigned int)v19 >= 3) {
             v26 = *(_QWORD*)(v15 + 88);
             v27 = 0;
-            *(float*)&v7 = 0x1.0000000000000p+0f /
-                           (float)(*(float*)&v7 + -0x1.0000000000000p+0f);
+            v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int,
+                (float)(0x1.0000000000000p+0f /
+                        (float)(*(float*)&v7 + -0x1.0000000000000p+0f))));
             v28 = v43 + 80LL * v21;
             do {
               v29 = *(_QWORD*)(v26 + 48);
@@ -977,7 +986,10 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
             } while (v27 != (v19 & 0x7FFFFFFE));
             if ((v19 & 1) != 0) {
               v38 = *(float32x4_t**)(v26 + 48);
-              *(float*)&v7 = *(float*)&v7 * (float)(unsigned int)v27;
+              v7 =
+                  COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                      unsigned int,
+                      (float)(*(float*)&v7 * (float)(unsigned int)v27)));
               v39 = *v38;
               v40 = v38[1];
               v41 = v38[2];
@@ -1004,7 +1016,10 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
               *(_DWORD*)(v28 - 136) = LANES128(v40).n128_u32[2];
               *(_DWORD*)(v28 - 56) = LANES128(v40).n128_u32[2];
               v42 = -(float)(LANES128(v39).n128_f32[3] * *(float*)&v8);
-              *(float*)&v8 = vmuls_lane_f32(*(float*)&v8, v39, 3);
+              v8 =
+                  COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                      unsigned int,
+                      (float)(vmuls_lane_f32(*(float*)&v8, v39, 3))));
               *(_DWORD*)(v28 - 72) = LANES128(v39).n128_u32[2];
               *(_DWORD*)(v28 - 40) = LANES128(v41).n128_u32[2];
               *(_DWORD*)(v28 - 148) = LODWORD(v8);

@@ -25,7 +25,7 @@ __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-__int64 snd_BGM_startActorVolumeAll(_QWORD, _QWORD, double);
+__int64 snd_BGM_startActorVolumeAll(_QWORD, _QWORD, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 snd_Fade_Fade_10cb00(_QWORD, _QWORD);

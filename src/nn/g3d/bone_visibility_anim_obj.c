@@ -214,7 +214,8 @@ __int64 BoneVisibilityAnimObj_Unknown3(__int64 result, long double a2)
           v14 = *(_QWORD*)(v5 + 120);
           v15 = *(int*)(v14 + 4 * v12 + 20);
           if ((*(_DWORD*)(*(_QWORD*)(v5 + 88) + 4 * v15) & 0x40000000) == 0) {
-            *(float*)&a2 = v2;
+            a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+                unsigned int, (float)(v2)));
             result = GameRoutine_5e53f0_alt1(v14 + v11,
                                              *(_QWORD*)(v5 + 48) + v12, a2);
             *(_DWORD*)(v4 + 4LL * ((int)v15 >> 5)) =
@@ -233,7 +234,8 @@ __int64 BoneVisibilityAnimObj_Unknown3(__int64 result, long double a2)
         result = *(_QWORD*)(v5 + 120) + v8;
         v10 = *(int*)(result + 20);
         if ((*(_DWORD*)(*(_QWORD*)(v5 + 88) + 4 * v10) & 0x40000000) == 0) {
-          *(float*)&a2 = v2;
+          a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(v2)));
           vc[0] = 0x7F800000;
           vc[1] = 0;
           vc[2] = 0;

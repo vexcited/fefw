@@ -51,7 +51,7 @@ extern __int64* GameData_212f428[26];
 extern __int64 fw_memory_g_heap_manager_ptr;
 float game_e9f360(__int64 result);
 int __cxa_guard_acquire(__int64);
-long double asin_plt(long double);
+long double asin_plt(double);
 unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
                                unsigned __int64);
 void game_unnamed_ce6d60();
@@ -1251,7 +1251,8 @@ LABEL_20:
   v57 = vmuls_lane_f32(-*(float*)&v59, *(float32x4_t*)&v59, 2) +
         (float)(COERCE_FLOAT(HIDWORD(LANES128(a1[12]).n128_u64[0])) *
                 *((float*)&v59 + 3));
-  *(_QWORD*)&v58 = -0x1.0000000000000p+0;
+  v58 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned long long)(-0x1.0000000000000p+0));
   *(double*)&v59 = v57 + v57;
   if (*(double*)&v59 > 0x1.0000000000000p+0) {
     *(double*)&v59 = 0x1.0000000000000p+0;
@@ -1259,13 +1260,16 @@ LABEL_20:
   if (*(double*)&v59 < -0x1.0000000000000p+0) {
     *(double*)&v59 = -0x1.0000000000000p+0;
   }
-  v60 = asin_plt(v59);
+  v60 = asin_plt(COERCE_AS(double, v59));
   v61 = a1[12];
-  *(float*)&v60 = *(double*)&v60;
+  v60 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(double*)&v60)));
   v86 = LODWORD(v60);
-  *(float*)&v60 =
-      vmuls_lane_f32(LANES128(v61).n128_f32[0],
-                     COERCE_AS(float32x2_t, LANES128(v61).n128_u64[0]), 1);
+  v60 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(vmuls_lane_f32(LANES128(v61).n128_f32[0],
+                             COERCE_AS(float32x2_t, LANES128(v61).n128_u64[0]),
+                             1))));
   v62 =
       atan2_plt((float)(*(float*)&v60 + (float)(LANES128(v61).n128_f32[2] *
                                                 LANES128(v61).n128_f32[3])) +

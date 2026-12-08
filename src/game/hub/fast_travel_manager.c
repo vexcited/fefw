@@ -3079,7 +3079,8 @@ void game_hub_FastTravelManager_RefreshTravelList_lambda2_Invoke(__int64 a1,
               memory_order_relaxed);
         }
         *(_OWORD*)(v41 + 40) = v43;
-        *(float*)&v44 = GameHr_d90d90(v41 + 64, v7);
+        v44 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(GameHr_d90d90(v41 + 64, v7))));
         v45 = *(_QWORD**)(v6 + 40);
         v46 = (__int64*)v45[4];
         v47 = v45[5];

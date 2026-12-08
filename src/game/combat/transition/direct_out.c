@@ -7,7 +7,7 @@ extern __int64 (*GameData_200dee8[])();
 extern __int64 (*GameData_200df68[])();
 __int64 DirectOut_Unknown18(__int64* a1);
 __int64 GameRoutine_758bc0(_QWORD, float);
-__int64 GameRoutine_7a96a0(double);
+__int64 GameRoutine_7a96a0(float);
 __int64 GameRoutine_809ba0(__int64, float);
 __int64 game_GameView_Update(_QWORD);
 __n128 CombatLegionManager_e2cca0(_QWORD);

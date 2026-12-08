@@ -31,17 +31,19 @@ __int64 ProcUnitFade_Destructor(__int64 a1, long double a2, long double a3)
   int v12;
 
   v3 = *(_QWORD*)(a1 + 152);
-  LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   DWORD1(a3) = 0;
   *(_QWORD*)a1 = game_map_anonymous_ProcUnitFade_vtable;
   v5 = *(unsigned __int8*)(v3 + 176);
   if (*(_BYTE*)(a1 + 160) != 0) {
-    *(float*)&a2 = 0.0;
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(0.0)));
   }
   v12 = LODWORD(a2);
   if (v5 == 1) {
     v6 = *(_QWORD*)(v3 + 152);
-    LODWORD(a3) = LODWORD(a2);
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a2)));
   LABEL_5:
     v7 = v3 + 152;
   LABEL_8:
@@ -56,7 +58,7 @@ __int64 ProcUnitFade_Destructor(__int64 a1, long double a2, long double a3)
     (*(void (**)(__int64))(*(_QWORD*)(v3 + 152) + 16LL))(v3 + 152);
     v6 = *(_QWORD*)(v3 + 152);
     v7 = v3 + 152;
-    LODWORD(a3) = v8;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v8));
     goto LABEL_8;
   }
   if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(v3 + 152) + 8LL))(
@@ -64,7 +66,7 @@ __int64 ProcUnitFade_Destructor(__int64 a1, long double a2, long double a3)
        1) != 0) {
     (*(void (**)(__int64))(*(_QWORD*)(v3 + 152) + 16LL))(v3 + 152);
     v6 = *(_QWORD*)(v3 + 152);
-    LODWORD(a3) = v12;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v12));
     goto LABEL_5;
   }
 
@@ -99,17 +101,19 @@ __int64 ProcUnitFade_DeletingDestructor(__int64 a1, long double a2,
   int v13;
 
   v3 = *(_QWORD*)(a1 + 152);
-  LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
   DWORD1(a3) = 0;
   *(_QWORD*)a1 = game_map_anonymous_ProcUnitFade_vtable;
   v5 = *(unsigned __int8*)(v3 + 176);
   if (*(_BYTE*)(a1 + 160) != 0) {
-    *(float*)&a2 = 0.0;
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(0.0)));
   }
   v13 = LODWORD(a2);
   if (v5 == 1) {
     v6 = *(_QWORD*)(v3 + 152);
-    LODWORD(a3) = LODWORD(a2);
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a2)));
   LABEL_5:
     v7 = v3 + 152;
   LABEL_8:
@@ -124,7 +128,7 @@ __int64 ProcUnitFade_DeletingDestructor(__int64 a1, long double a2,
     (*(void (**)(__int64))(*(_QWORD*)(v3 + 152) + 16LL))(v3 + 152);
     v6 = *(_QWORD*)(v3 + 152);
     v7 = v3 + 152;
-    LODWORD(a3) = v8;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v8));
     goto LABEL_8;
   }
   if (((*(__int64 (**)(__int64, int*, __int64))(*(_QWORD*)(v3 + 152) + 8LL))(
@@ -132,7 +136,7 @@ __int64 ProcUnitFade_DeletingDestructor(__int64 a1, long double a2,
        1) != 0) {
     (*(void (**)(__int64))(*(_QWORD*)(v3 + 152) + 16LL))(v3 + 152);
     v6 = *(_QWORD*)(v3 + 152);
-    LODWORD(a3) = v13;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v13));
     goto LABEL_5;
   }
 

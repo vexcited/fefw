@@ -3296,7 +3296,8 @@ void Alignment_56dd00(float32x4_t* a1, float* a2, float* a3, float32x4_t* a4)
             v44, vmlaq_f32(vfmaq_n_f32(v46, v42, v16 * 0x1.0000000000000p-1f),
                            COERCE_AS(float32x4_t, 0), v43));
         LANES128(v50).n128_u32[0] = LANES128(v50).n128_u32[1];
-        LODWORD(v51) = DWORD1(v51);
+        v51 =
+            COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD1(v51)));
         v52 = LANES128(v48).n128_f32[1];
         if (!(LANES128(v48).n128_f32[1] < -0x1.fffffe0000000p+127f)) {
           v47 = LANES128(v48).n128_f32[1];

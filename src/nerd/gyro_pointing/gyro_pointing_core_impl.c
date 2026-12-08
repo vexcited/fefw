@@ -1007,9 +1007,11 @@ nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration(
       v12 = (float)((float)((float)((float)(v26 * v10) * v3) + 0x0.0p+0f) +
                     (float)((float)(v27 * v10) * v4)) +
             (float)((float)(v28 * v10) * v5);
-      *(float*)&v18 = *(float*)&v15 *
-                      (float)((float)((float)(v28 * v10) * v3) -
-                              (float)(PSEUDO_UNFUSED(v5 * (float)(v26 * v10))));
+      v18 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(*(float*)&v15 *
+                  (float)((float)((float)(v28 * v10) * v3) -
+                          (float)(PSEUDO_UNFUSED(v5 * (float)(v26 * v10)))))));
       *(float*)&v14 =
           (float)((float)(PSEUDO_UNFUSED((float)(v26 * v10) * v12)) -
                   (float)(PSEUDO_UNFUSED(v3 * v11))) -
@@ -1024,23 +1026,31 @@ nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration(
               *(float*)&v15 *
               (float)((float)((float)(v26 * v10) * v4) -
                       (float)(PSEUDO_UNFUSED(v3 * (float)(v27 * v10))))));
-      *(float*)&v15 =
-          0x1.0000000000000p+1f /
-          (float)((float)(PSEUDO_UNFUSED(*(float*)&v15 * *(float*)&v15)) + v11);
+      v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x1.0000000000000p+1f /
+                                (float)((float)(PSEUDO_UNFUSED(*(float*)&v15 *
+                                                               *(float*)&v15)) +
+                                        v11))));
       *(float*)&v14 = *(float*)&v15 * *(float*)&v14;
-      *(float*)&v18 =
-          *(float*)&v15 *
-          (float)((float)((float)(PSEUDO_UNFUSED((float)(v27 * v10) * v12)) -
-                          (float)(PSEUDO_UNFUSED(v4 * v11))) -
-                  *(float*)&v18);
-      *(float*)&v15 = *(float*)&v15 * *(float*)&v13;
+      v18 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(*(float*)&v15 *
+                  (float)((float)((float)(PSEUDO_UNFUSED((float)(v27 * v10) *
+                                                         v12)) -
+                                  (float)(PSEUDO_UNFUSED(v4 * v11))) -
+                          *(float*)&v18))));
+      v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(float*)&v15 * *(float*)&v13)));
       *(float*)&v13 = v3 + *(float*)&v14;
       *(float*)&v14 = v4 + *(float*)&v18;
-      *(float*)&v18 = v24[14];
-      *(float*)&v15 = v5 + *(float*)&v15;
+      v18 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v24[14])));
+      v15 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v5 + *(float*)&v15)));
       v16 = *(float*)&v18 * v24[2];
       v17 = *(float*)&v18 * v24[3];
-      *(float*)&v18 = *(float*)&v18 * v24[4];
+      v18 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(*(float*)&v18 * v24[4])));
       v3 = v16 + *(float*)&v13;
       v4 = *(float*)&v14 + v17;
       v5 = *(float*)&v15 + *(float*)&v18;
@@ -8893,10 +8903,12 @@ __int64 nerd_gyro_pointing_GyroPointingCore_ResetHeading(__int64 result,
                 (float)(*(float*)&a4 * 0x0.0p+0f));
   v11 = 0x1.0000000000000p+1f /
         (float)((float)(PSEUDO_UNFUSED(*(float*)&a5 * *(float*)&a5)) + v5);
-  LODWORD(a5) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+  a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+      (float)(0x1.0000000000000p+0f))));
   *(float*)&a3 = v11 * (float)(v9 + v7);
-  *(float*)&a2 =
-      (float)(PSEUDO_UNFUSED(v11 * (float)(v10 + v8))) + 0x1.0000000000000p+0f;
+  a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)((float)(PSEUDO_UNFUSED(v11 * (float)(v10 + v8))) +
+                            0x1.0000000000000p+0f)));
   v21[0] = *(float*)&a3 + 0x0.0p+0f;
   v21[1] = *(float*)&a2;
   if (*(float*)&a3 != 0x0.0p+0f || *(float*)&a2 != 0x0.0p+0f) {

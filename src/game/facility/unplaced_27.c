@@ -4,7 +4,7 @@
 
 _QWORD* game_facility_1415980(_QWORD* result);
 __attribute__((swiftcall)) void MagicInst_10a43c0(PSEUDO_X8, _QWORD, _QWORD,
-                                                  _QWORD, _QWORD, long double);
+                                                  _QWORD, _QWORD, float);
 __attribute__((swiftcall)) void SceneCharacterLookAt_14164a0(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8,
                                                                _QWORD);
@@ -366,7 +366,8 @@ float game_facility_1415ec0(__int64 a1)
         *(float*)&v35 = v52;
       }
       *(_DWORD*)(a1 + 28) = LODWORD(v35);
-      MagicInst_10a43c0((void*)(&v76), v53, &v75, v74, v54, v35);
+      MagicInst_10a43c0((void*)(&v76), v53, &v75, v74, v54,
+                        COERCE_AS(float, v35));
       v58 = v76;
     }
     *(_QWORD*)(a1 + 64) = LANES128(v58).n128_u64[0];
@@ -389,7 +390,8 @@ float game_facility_1415ec0(__int64 a1)
         *(float*)&v36 = v64;
       }
       else {
-        LODWORD(v36) = *(_DWORD*)(a1 + 104);
+        v36 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 104)));
       }
       v65 = *(float*)(a1 + 112);
       v66 = *(float*)(a1 + 116);

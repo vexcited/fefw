@@ -1495,7 +1495,8 @@ LABEL_203:
   v149 = *(float*)(a1 + 624);
   v150 = fabsf(v109 * v110);
   v151 = (float)(PSEUDO_UNFUSED(v148 * v148)) + (float)(v149 * v149);
-  *(float*)&v25 = __builtin_elementwise_sqrt((float)(v140));
+  v25 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(__builtin_elementwise_sqrt((float)(v140)))));
   v152 = __builtin_elementwise_sqrt((float)(v151));
   if (v152 > *(float*)&v25) {
     v153 = v152 - v150;
@@ -1584,8 +1585,9 @@ LABEL_209:
   PSEUDO_LOW_LANE128(v24, n128_f32,
                      (float)(PSEUDO_UNFUSED(v137 * v137)) +
                          (float)(*(float*)&v21 * *(float*)&v21));
-  *(float*)&v25 =
-      __builtin_elementwise_sqrt((float)(LANES128(v24).n128_f32[0]));
+  v25 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(__builtin_elementwise_sqrt((float)(LANES128(v24).n128_f32[0])))));
   if (LANES128(v24).n128_f32[0] > 0x0.0p+0f) {
     goto LABEL_216;
   }
@@ -2010,8 +2012,10 @@ LABEL_302:
               }
               if ((float)(LANES128(v22).n128_f32[1] - *(float*)(v253 + 552)) <=
                   LANES128(v23).n128_f32[1]) {
-                *(float*)&v25 =
-                    LANES128(v23).n128_f32[1] - *(float*)(v242 + 552);
+                v25 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)COERCE_AS(
+                        unsigned int, (float)(LANES128(v23).n128_f32[1] -
+                                              *(float*)(v242 + 552))));
                 if (!(!(LANES128(v22).n128_f32[1] >= *(float*)&v25))) {
                   v22 = vsubq_f32(v22, v23);
                   PSEUDO_LOW_LANE128(v24, n128_u32, *(_DWORD*)(v253 + 528));
@@ -2278,10 +2282,12 @@ LABEL_468:
       PSEUDO_LOW_LANE128(v24, n128_u32, LANES128(v23).n128_u32[2]);
       v498 = v498 + LANES128(v23).n128_f32[0];
       v497 = v497 + LANES128(v23).n128_f32[2];
-      *(float*)&v25 = __builtin_elementwise_sqrt(
-          (float)(vmuls_lane_f32(LANES128(v23).n128_f32[2], v23, 2) +
-                  (float)(LANES128(v23).n128_f32[0] *
-                          LANES128(v23).n128_f32[0])));
+      v25 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(__builtin_elementwise_sqrt(
+              (float)(vmuls_lane_f32(LANES128(v23).n128_f32[2], v23, 2) +
+                      (float)(LANES128(v23).n128_f32[0] *
+                              LANES128(v23).n128_f32[0]))))));
       if (LANES128(v22).n128_f32[0] < *(float*)&v25) {
         LANES128(v22).n128_f32[0] = *(float*)&v25;
       }

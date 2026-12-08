@@ -37,7 +37,7 @@ extern __int64* GameData_2130088[8];
 extern char* GameData_200c5a8[3];
 extern char* GameData_200c5b8;
 extern int* GameData_212df08;
-float powf(long double, float);
+float powf(float, float);
 float32x4_t game_10d95c0(__int64);
 long double game_10d9a00(__int64);
 void game_10d9020(_QWORD*, __int64, __int64*);
@@ -381,7 +381,8 @@ void IKLeftArm_Unknown4(__int64 a1)
                 *(float32x4_t*)(*(_QWORD*)(*(_QWORD*)(a1 + 96) - 24LL) + 48LL);
             v10 = a1;
             LANES128(v7).n128_f32[0] = 1.0 - LANES128(v7).n128_f32[0];
-            v11 = 1.0 - powf(*(long double*)&v7, v9 * 0x1.df851e0000000p+4);
+            v11 = 1.0 - powf(COERCE_AS(float, *(long double*)&v7),
+                             v9 * 0x1.df851e0000000p+4);
             if (!(v11 <= 0.0)) {
               v12 = !(v11 >= 1.0);
               v13 = v4 + (float)((float)(v5 - v4) * v11);

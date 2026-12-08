@@ -475,7 +475,8 @@ __int64 ModelModule_Unknown7(__int64 result, long double a2)
     v13 = 56 * v10 + 49;
     do {
       v14 = v7 + v13;
-      LODWORD(a2) = *(_DWORD*)(v7 + v13 - 37);
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(v7 + v13 - 37)));
       if (*(float*)&a2 != v8) {
         v15 = *(float*)(v14 - 49);
         v16 = *(float*)(v14 - 25);
@@ -489,7 +490,8 @@ __int64 ModelModule_Unknown7(__int64 result, long double a2)
                !v18) ||
               ((*(_DWORD*)(v7 + v13 - 33) ^ *(_DWORD*)(v7 + v13 - 9)) &
                0x3FLL) != 0;
-        *(float*)&a2 = v8;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v8)));
         *(_BYTE*)(v7 + v13) = v19;
       }
       if (((*(_DWORD*)(v14 - 33) ^ (unsigned int)v9) & 0x3FLL) != 0) {
@@ -508,16 +510,21 @@ __int64 ModelModule_Unknown7(__int64 result, long double a2)
                                  24LL * (int)(*(_DWORD*)(v2 + 176) + (int)v10));
           if (*(_BYTE*)(v7 + v13) == 1) {
             v23 = *(_QWORD*)(v7 + v13 - 41);
-            LODWORD(a2) = *(_DWORD*)(v22 - 45);
+            a2 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(*(_DWORD*)(v22 - 45)));
             *(_QWORD*)(v22 - 25) = *(_QWORD*)(v7 + v13 - 49);
             v24 = *(_QWORD*)(v7 + v13 - 33);
             *(_QWORD*)(v22 - 17) = v23;
             *(_QWORD*)(v22 - 9) = v24;
             v25 = true;
             if (*(float*)&a2 >= 1.0) {
-              LODWORD(a2) = *(_DWORD*)(v22 - 41);
+              a2 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(*(_DWORD*)(v22 - 41)));
               if (*(float*)&a2 <= 0.0) {
-                *(float*)&a2 = fminf(*(float*)(v22 - 49), *(float*)(v22 - 37));
+                a2 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)COERCE_AS(
+                        unsigned int, (float)(fminf(*(float*)(v22 - 49),
+                                                    *(float*)(v22 - 37)))));
                 v25 = *(float*)&a2 < 1.0;
               }
             }

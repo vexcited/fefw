@@ -211,7 +211,7 @@ __int64 GameRoutine_155e830(_QWORD, _QWORD);
 
 __int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
+__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 
@@ -570,9 +570,10 @@ __int64 GameHr_1782210(__int64 result, long double a2)
     *(float*)(result + 864) = v5;
     if (v5 <= 0.0) {
       *(_DWORD*)(result + 864) = 0;
-      LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
       *(_DWORD*)(result + 832) = 3;
-      return GameRoutine_1562680(result + 168, "Out", a2);
+      return GameRoutine_1562680(result + 168, "Out", COERCE_AS(float, a2));
     }
     break;
   case 1:

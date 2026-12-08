@@ -746,7 +746,8 @@ void MaterialAnimObj_5e1980(__int64 a1, __int64 a2, int a3, long double a4)
         *(_QWORD*)(a1 + 48) + 12LL * *(unsigned __int16*)(a2 + 42), v7);
   }
   if (*(__int16*)(a2 + 46) != -1) {
-    *(float*)&a4 = v7;
+    a4 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v7)));
     if (*(unsigned __int16*)(a2 + 46) != 0xFFFF) {
       v10 =
           (_DWORD*)(*(_QWORD*)(a1 + 72) + 4LL * *(unsigned __int16*)(a2 + 44));

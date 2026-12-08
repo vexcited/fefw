@@ -1901,7 +1901,8 @@ void MaterialAnimModule_Unknown5(__int64 a1)
                                                                   v390);
                   v83 = *((__int64**)v72 + 5);
                   v84 = v390[0];
-                  LODWORD(v85) = *(_DWORD*)(v49 + 24);
+                  v85 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(*(_DWORD*)(v49 + 24)));
                   v87 = *v83;
                   v86 = v83[1];
                   v88 = v86 - *v83;
@@ -2080,7 +2081,8 @@ void MaterialAnimModule_Unknown5(__int64 a1)
                   }
                   else {
                     v178 = *v72;
-                    *(_QWORD*)&v85 = v84;
+                    v85 = COERCE_LONG_DOUBLE(
+                        (unsigned __int128)(unsigned long long)(v84));
                     if ((v178 & 1) != 0) {
                       v179 = *((unsigned __int8**)v72 + 2);
                     }
@@ -2132,7 +2134,8 @@ void MaterialAnimModule_Unknown5(__int64 a1)
                   }
                   else {
                     v148 = *v72;
-                    LODWORD(v120) = v390[0];
+                    v120 = COERCE_LONG_DOUBLE(
+                        (unsigned __int128)(unsigned int)(v390[0]));
                     if ((v148 & 1) != 0) {
                       v149 = *((unsigned __int8**)v72 + 2);
                     }
@@ -2734,7 +2737,8 @@ LABEL_362:
             v242 = v240[1];
             v244 = v242 - *v240;
             if (v242 == *v240) {
-              LODWORD(v239) = v390[0];
+              v239 = COERCE_LONG_DOUBLE(
+                  (unsigned __int128)(unsigned int)(v390[0]));
               goto LABEL_500;
             }
             if (v244 != 12) {
@@ -2749,13 +2753,15 @@ LABEL_362:
                 ++v298;
                 v300 += 12;
                 if (v299 == v298) {
-                  LODWORD(v239) = *(_DWORD*)(v242 - 8);
+                  v239 = COERCE_LONG_DOUBLE(
+                      (unsigned __int128)(unsigned int)(*(_DWORD*)(v242 - 8)));
                   goto LABEL_500;
                 }
               }
               if (v298 != 0) {
                 v306 = *(float*)(v300 - 12);
-                LODWORD(v239) = *(_DWORD*)(v300 + 4);
+                v239 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(*(_DWORD*)(v300 + 4)));
                 if (vabds_f32(v301, v306) >= 0x1.0000000000000p-23f) {
                   v307 = *(float*)(v300 - 8);
                   v308 = *(_DWORD*)(v300 + 8);
@@ -2913,7 +2919,8 @@ LABEL_362:
                 goto LABEL_527;
               }
             }
-            LODWORD(v239) = *(_DWORD*)(v243 + 4);
+            v239 = COERCE_LONG_DOUBLE(
+                (unsigned __int128)(unsigned int)(*(_DWORD*)(v243 + 4)));
             goto LABEL_500;
           }
           break;

@@ -3247,13 +3247,13 @@ __int64 game_map_anonymous_TrickEntity_TryBroken_closure_Invoke(__int64 a1,
     else {
       v4 = *(long double*)(v7 + 208);
     }
-    LODWORD(v4) = DWORD3(v4);
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v4)));
     if (*((float*)&v4 + 3) == 0x1.0000000000000p+0f) {
       *(__n128*)&v4 = ((__n128 (*)(unsigned __int64, float)) *
                        (_QWORD*)(*(_QWORD*)(v7 + 160) + 16LL))(
           v7 + 160, *((float*)&v4 + 3)),
       v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
-      LODWORD(v4) = DWORD3(v4);
+      v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v4)));
       if (*((float*)&v4 + 3) == 0x1.0000000000000p+0f || v2 == 0) {
         goto LABEL_17;
       }
@@ -3382,12 +3382,12 @@ __int64 game_map_anonymous_TrickEntity_TryRepair_closure_Invoke(__int64 a1,
     else {
       v4 = *(long double*)(v7 + 208);
     }
-    LODWORD(v4) = DWORD3(v4);
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v4)));
     if (*((float*)&v4 + 3) == 1.0) {
       *(__n128*)&v4 = ((__n128 (*)(unsigned __int64, float)) *
                        (_QWORD*)(*(_QWORD*)(v7 + 160) + 16LL))(
           v7 + 160, *((float*)&v4 + 3));
-      LODWORD(v4) = DWORD3(v4);
+      v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v4)));
       if (*((float*)&v4 + 3) == 1.0 || v2 == 0) {
         goto LABEL_17;
       }
@@ -3545,13 +3545,13 @@ __int64 game_map_anonymous_TrickEntity_TryDone_closure_Invoke(__int64 a1,
     else {
       v8 = *(long double*)(v11 + 208);
     }
-    LODWORD(v8) = DWORD3(v8);
+    v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v8)));
     if (*((float*)&v8 + 3) == 0x1.0000000000000p+0f) {
       *(__n128*)&v8 = ((__n128 (*)(unsigned __int64, float)) *
                        (_QWORD*)(*(_QWORD*)(v11 + 160) + 16LL))(
           v11 + 160, *((float*)&v8 + 3)),
       v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v0", "=w"));
-      LODWORD(v8) = DWORD3(v8);
+      v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v8)));
       if (*((float*)&v8 + 3) == 0x1.0000000000000p+0f || v2 == 0) {
         goto LABEL_24;
       }
@@ -3709,12 +3709,12 @@ __int64 game_map_anonymous_TrickEntity_TryDone_closure0_Invoke(__int64 a1,
     else {
       v8 = *(long double*)(v11 + 208);
     }
-    LODWORD(v8) = DWORD3(v8);
+    v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v8)));
     if (*((float*)&v8 + 3) == 1.0) {
       *(__n128*)&v8 = ((__n128 (*)(unsigned __int64, float)) *
                        (_QWORD*)(*(_QWORD*)(v11 + 160) + 16LL))(
           v11 + 160, *((float*)&v8 + 3));
-      LODWORD(v8) = DWORD3(v8);
+      v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v8)));
       if (*((float*)&v8 + 3) == 1.0 || v2 == 0) {
         goto LABEL_24;
       }
@@ -3841,13 +3841,13 @@ __int64 game_map_anonymous_TrickEntity_TryCancel_closure_Invoke(__int64 a1,
     else {
       v4 = *(long double*)(v7 + 208);
     }
-    LODWORD(v4) = DWORD3(v4);
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v4)));
     if (*((float*)&v4 + 3) == 0x1.0000000000000p+0f) {
       *(__n128*)&v4 = ((__n128 (*)(unsigned __int64, float)) *
                        (_QWORD*)(*(_QWORD*)(v7 + 160) + 16LL))(
           v7 + 160, *((float*)&v4 + 3)),
       v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
-      LODWORD(v4) = DWORD3(v4);
+      v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(DWORD3(v4)));
       if (*((float*)&v4 + 3) == 0x1.0000000000000p+0f || v2 == 0) {
         goto LABEL_17;
       }

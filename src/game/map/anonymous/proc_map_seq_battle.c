@@ -3704,9 +3704,13 @@ __n128 ProcMapSeqBattle_Unknown19(__int64 a1, long double a2, long double a3)
   if (*(_BYTE*)(v4 + 160) == 1) {
     v5 = *(_QWORD*)(v4 + 136);
     v6 = v4 + 136;
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(0x1.0000000000000p+0f))));
   LABEL_5:
-    LODWORD(a3) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(0x1.0000000000000p+0f))));
     goto LABEL_6;
   }
   if (*(float*)(v4 + 144) > 0x0.0p+0f) {
@@ -3724,7 +3728,7 @@ __n128 ProcMapSeqBattle_Unknown19(__int64 a1, long double a2, long double a3)
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     v5 = *(_QWORD*)(v4 + 136);
-    LODWORD(a3) = v10;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v10));
     v6 = v4 + 136;
   LABEL_6:
     (*(void (**)(__int64, long double, long double))(v5 + 24))(v6, a2, a3),
@@ -4290,9 +4294,13 @@ __int64 ProcMapSeqBattle_Unknown4(__int64 a1, long double a2, long double a3)
   if (*(_BYTE*)(v5 + 160) == 1) {
     v6 = *(_QWORD*)(v5 + 136);
     v7 = v5 + 136;
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(0x1.0000000000000p+0f))));
   LABEL_5:
-    LODWORD(a3) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+    a3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            (float)(0x1.0000000000000p+0f))));
     goto LABEL_6;
   }
   if (*(float*)(v5 + 144) > 0x0.0p+0f) {
@@ -4306,7 +4314,7 @@ __int64 ProcMapSeqBattle_Unknown4(__int64 a1, long double a2, long double a3)
        1) != 0) {
     (*(void (**)(__int64))(*(_QWORD*)(v5 + 136) + 16LL))(v5 + 136);
     v6 = *(_QWORD*)(v5 + 136);
-    LODWORD(a3) = v11;
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v11));
     v7 = v5 + 136;
   LABEL_6:
     (*(void (**)(__int64, long double, long double))(v6 + 24))(v7, a2, a3);

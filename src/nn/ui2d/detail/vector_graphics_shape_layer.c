@@ -65,8 +65,7 @@ void VectorGraphicsShapeLayer_Unknown6_alt1(
     float a4) __asm__("VectorGraphicsShapeLayer_Unknown6");
 __int64 acosf_alt1(double) __asm__("acosf");
 extern _UNKNOWN* GameData_2135448;
-float nn_ui2d_5a3700_alt1(unsigned __int16*,
-                          long double) __asm__("nn_ui2d_5a3700");
+float nn_ui2d_5a3700_alt1(unsigned __int16*, float) __asm__("nn_ui2d_5a3700");
 void VectorGraphicsShapeLayer_5aa110(__int64 a1, _QWORD** a2, _DWORD** a3,
                                      __int64 a4, float32x2_t* a5, char a6,
                                      int a7, long double a8);
@@ -802,8 +801,8 @@ void VectorGraphicsShapeLayer_5aa110(__int64 a1, _QWORD** a2, _DWORD** a3,
         LANES64_OF(
             vsub_f32(v39, COERCE_AS(float32x2_t, LANES64(*(a5)).n64_u64[0])))
             .n64_u64[0];
-    v21 =
-        nn_ui2d_5a3700_alt1((unsigned __int16*)(*(_QWORD*)(a4 + 8) + 32LL), a8);
+    v21 = nn_ui2d_5a3700_alt1((unsigned __int16*)(*(_QWORD*)(a4 + 8) + 32LL),
+                              COERCE_AS(float, a8));
     LANES64(v22).n64_u64[0] = LANES64_OF(vmul_f32(v20, v20)).n64_u64[0];
     if (!(LANES64_OF(vsqrt_f32(vpadd_f32(v22, v22))).n64_f32[0] <
           (float)(v21 * *(float*)a4))) {

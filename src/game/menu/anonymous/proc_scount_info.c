@@ -57,7 +57,7 @@ __int64 GameHr_975940(__int64);
 bool GameSituation_906560(_QWORD, _QWORD, long double);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1572ac0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MenuItemLegionName_1896cc0(_QWORD, long double);
@@ -390,8 +390,9 @@ LABEL_20:
       *(__n128*)&v24 = std___1___shared_weak_count___release_weak(v158_.v159);
     }
     if (v23 != 0 && v25 != nullptr) {
-      LODWORD(v24) = COERCE_UNSIGNED_INT((float)(1.0));
-      LayoutAccessor_1562680(v25, v22, v24);
+      v24 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+      LayoutAccessor_1562680(v25, v22, COERCE_AS(float, v24));
     }
     else if (v23 == 0) {
       goto LABEL_51;

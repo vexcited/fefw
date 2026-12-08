@@ -34,7 +34,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameHr_93eed0(_QWORD);
 __int64 GameHr_93f040(_QWORD, _QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1563c50(_QWORD, _QWORD, _QWORD, float);
@@ -1532,11 +1532,14 @@ __int64 TelopLevelUp_Unknown2(__int64 a1, long double a2)
   v3 = game_g_game_setting_ptr;
   v4 = GameData_22736d0;
   if ((*(_BYTE*)(*(_QWORD*)game_g_game_setting_ptr + 944LL) & 0xB) != 0) {
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(8.0));
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(8.0))));
     if (GameData_22736d0 != 0 && *(_DWORD*)(GameData_22736d0 + 624) != 0) {
       if ((LayoutAccessor_155ea30(GameData_22736d0 + 168) & 1) != 0 &&
           *(_DWORD*)(v4 + 624) == 1) {
-        LODWORD(a2) = COERCE_UNSIGNED_INT((float)(8.0));
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(8.0))));
         goto LABEL_21;
       }
       GameRoutine_155e830(v4 + 168, 1);
@@ -1548,17 +1551,21 @@ __int64 TelopLevelUp_Unknown2(__int64 a1, long double a2)
         LayoutAccessor_155d940(v4 + 272);
         v5 = 1;
       }
-      LODWORD(a2) = COERCE_UNSIGNED_INT((float)(8.0));
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(8.0))));
     LABEL_20:
       *(_DWORD*)(v4 + 624) = v5;
     }
   }
   else {
-    LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
     if (GameData_22736d0 != 0 && *(_DWORD*)(GameData_22736d0 + 624) != 2) {
       if ((LayoutAccessor_155ea30(GameData_22736d0 + 168) & 1) == 0 &&
           *(_DWORD*)(v4 + 624) == 1) {
-        LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(1.0))));
         goto LABEL_21;
       }
       GameHr_155cda0(v4 + 272, "Out", 0);
@@ -1570,7 +1577,8 @@ __int64 TelopLevelUp_Unknown2(__int64 a1, long double a2)
         GameRoutine_155e830(v4 + 168, 0);
         v5 = 1;
       }
-      LODWORD(a2) = COERCE_UNSIGNED_INT((float)(1.0));
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
       goto LABEL_20;
     }
   }
@@ -2150,7 +2158,7 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
             v28 = v29;
           }
         }
-        LODWORD(a2) = v26;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v26));
       }
       else {
         v28 = &ui_LayoutAccessor_empty_;
@@ -2359,7 +2367,9 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
               goto LABEL_222;
             }
           }
-          LODWORD(v63) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0));
+          v63 = COERCE_LONG_DOUBLE(
+              (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                  (float)(0x1.0000000000000p+0))));
           if (*(_BYTE*)(a1 + 384) != 0) {
             v64 = v56;
           }
@@ -2367,7 +2377,7 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
             v64 = v55;
           }
           v65 = v139;
-          LayoutAccessor_1562680(v139, v64, v63);
+          LayoutAccessor_1562680(v139, v64, COERCE_AS(float, v63));
           if ((v54 & 1) != 0) {
             snd_Fade_Fade_10c830(&v144_.v144, 0.0);
             snd_play_ff2d0((void*)(&v142_.v142), "SE_SYS_Parameter_Down",
@@ -2491,7 +2501,8 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
               }
               v88 = ui_LayoutAccessor_FindPane(v139, "Lct_Eff");
               if (v88 != 0) {
-                LODWORD(v89) = *(_DWORD*)(v88 + 124);
+                v89 = COERCE_LONG_DOUBLE(
+                    (unsigned __int128)(unsigned int)(*(_DWORD*)(v88 + 124)));
                 DWORD1(v89) = *(_DWORD*)(v88 + 140);
               }
               else {
@@ -2739,8 +2750,11 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
                                     v144_.v145);
                           }
                           if (v135 != 0 && v137 != 0) {
-                            LODWORD(v136) = COERCE_UNSIGNED_INT((float)(1.0));
-                            LayoutAccessor_1562680(v137, v130, v136);
+                            v136 = COERCE_LONG_DOUBLE((
+                                unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                                (float)(1.0))));
+                            LayoutAccessor_1562680(v137, v130,
+                                                   COERCE_AS(float, v136));
                           LABEL_283:
                             if (atomic_fetch_add(
                                     (atomic_ullong* volatile)(v135 + 8),
@@ -2830,7 +2844,7 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
           v15 = v16;
         }
       }
-      LODWORD(a2) = v13;
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v13));
     }
     else {
       v15 = &ui_LayoutAccessor_empty_;
@@ -2881,7 +2895,9 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
         else {
           v9 = &ui_LayoutAccessor_empty_;
         }
-        LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0));
+        a2 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+                (float)(0x1.0000000000000p+0))));
         goto LABEL_22;
       }
       *(_DWORD*)(a1 + 16) = 4;
@@ -2912,9 +2928,11 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
       else {
         v9 = &ui_LayoutAccessor_empty_;
       }
-      LODWORD(a2) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0));
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+              (float)(0x1.0000000000000p+0))));
     LABEL_22:
-      LayoutAccessor_1562680(v9, "Change", a2);
+      LayoutAccessor_1562680(v9, "Change", COERCE_AS(float, a2));
       return;
     }
     *(_DWORD*)(a1 + 16) = 4;

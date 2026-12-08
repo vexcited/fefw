@@ -127,10 +127,12 @@ __int64 ModelEmitter_14a5a10(__int64 a1, long double a2)
       }
       *(float*)(v13 + 12) = v14;
       v21 = *(_QWORD*)(v12 + 16);
-      *(float*)&a2 =
-          (*(float (**)(_QWORD, __int64, float, float, float))(v21 + 16))(
-              *(_QWORD*)(v21 + 24), v8, *(float*)v21 + *(float*)(v21 + 12),
-              *(float*)(v21 + 4), *(float*)(v21 + 8));
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)((*(float (**)(_QWORD, __int64, float, float, float))(
+              v21 + 16))(*(_QWORD*)(v21 + 24), v8,
+                         *(float*)v21 + *(float*)(v21 + 12), *(float*)(v21 + 4),
+                         *(float*)(v21 + 8)))));
       *(_DWORD*)v21 = LODWORD(a2);
     }
     *(_BYTE*)(*(_QWORD*)a1 + 504LL) = 1;
@@ -637,7 +639,8 @@ __int64 ModelEmitter_Unknown3(float32x4_t* a1, long double a2)
   if (v8 == v9) {
     goto LABEL_33;
   }
-  LODWORD(a2) = *(_DWORD*)(v4 + 16);
+  a2 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v4 + 16)));
   do {
     v10 = *v8++;
     *(_DWORD*)(v10 + 100) = LODWORD(a2);

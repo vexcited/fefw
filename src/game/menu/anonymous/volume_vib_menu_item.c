@@ -4,11 +4,11 @@
 
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 game_sound_PlayGaugeLeftSe(void);
 __int64 game_sound_PlayGaugeRightSe(void);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 extern __int64 game_sound_g_game_sound;
 __int64 VolumeVibMenuItem_PlayCursorSe();
 __int64 VolumeVibMenuItem_PlayPageSe();

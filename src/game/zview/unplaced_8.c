@@ -8,7 +8,7 @@ __int64 CharacterModel_cf4c10(__int64);
 __int64 CharacterModel_cf5a50(__int64);
 __int64 CharacterModel_cf5c00(__int64);
 __int64 CharacterModel_cf67d0(__int64 result);
-__int64 CharacterModel_cf6940(__int64, long double, double);
+__int64 CharacterModel_cf6940(__int64, double, double);
 __int64 GameHr_cf6d00(__int64);
 __int64 GameHr_d60750(__int64 result);
 __int64 HubCharacterNatives_cf7940(__int64);
@@ -1092,10 +1092,14 @@ __int64 game_zview_cf7590(__int64 a1, float32x4_t* a2, float32x4_t* a3,
             .n64_u64[0];
     goto LABEL_18;
   }
-  LODWORD(a5) = LANES128_OF(((__n128 (*)(unsigned __int64, float)) *
-                             (_QWORD*)(*(_QWORD*)(v13 + 160) + 16LL))(
-                                v13 + 160, *((float*)&v14 + 3)))
-                    .n128_u32[3];
+  a5 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(LANES128_OF(
+                                            ((__n128 (*)(unsigned __int64,
+                                                         float)) *
+                                             (_QWORD*)(*(_QWORD*)(v13 + 160) +
+                                                       16LL))(
+                                                v13 + 160, *((float*)&v14 + 3)))
+                                            .n128_u32[3]));
   v15 = vsubq_f32(*a2, v32);
   a4 = vmulq_f32(v15, v15);
   LANES128(a4).n128_u64[0] =
@@ -1121,7 +1125,8 @@ __int64 game_zview_cf7590(__int64 a1, float32x4_t* a2, float32x4_t* a3,
     goto LABEL_26;
   }
 LABEL_18:
-  LODWORD(a5) = COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
+  a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+      (float)(0x1.0000000000000p+0f))));
   if (LANES128(a4).n128_f32[0] > 0x1.0000000000000p+0f) {
   LABEL_26:
     if ((*(_BYTE*)(a1 + 226) & 1) == 0) {
@@ -1211,7 +1216,8 @@ LABEL_28:
       *(_BYTE*)(a1 + 226) = 0;
     }
   }
-  return CharacterModel_cf6940(a1, *(long double*)&a4, *(double*)&a5);
+  return CharacterModel_cf6940(a1, COERCE_AS(double, *(long double*)&a4),
+                               *(double*)&a5);
 }
 
 #pragma GCC visibility pop

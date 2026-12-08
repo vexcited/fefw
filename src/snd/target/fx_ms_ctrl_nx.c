@@ -32,10 +32,11 @@ void FxMSCtrlNX_updateFx(__int64 a1)
     if (v2 != 0) {
       v4 = *(_DWORD*)(a1 + 5696);
       if (v4 >= -99) {
-        *(_QWORD*)&v3 = 0;
+        v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
         v5 = v2;
         if (*(_DWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 16LL) + 104LL) > v4) {
-          *(float*)&v3 = 1.0;
+          v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(1.0)));
         }
         (*(void (**)(__int64, long double))(*(_QWORD*)v2 + 192LL))(v2, v3);
         v2 = v5;

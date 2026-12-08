@@ -1481,8 +1481,10 @@ __int64* llvm_libcxx_21_libcxx_include___vector_bd49d0(__int64* result)
         *((_QWORD*)&v41 + 1) = *(unsigned int*)(v27 + 1580);
         f_.v120 = v41;
         v121 = v40;
-        LODWORD(v41) = *(_DWORD*)(v27 + 1620);
-        LODWORD(v40) = *((_DWORD*)v4 + 6);
+        v41 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(v27 + 1620)));
+        v40 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*((_DWORD*)v4 + 6)));
         game_5c26c0(v41, *((float*)v4 + 7), v40, v38, &f_.v110, v39,
                     (float*)&v121, (float*)(v27 + 1056), (float*)&f_.v120),
             v68 =

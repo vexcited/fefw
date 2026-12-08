@@ -33,14 +33,13 @@ extern __int64 GameData_2258178;
 extern __int64 game_GameModeData_instance_;
 void game_menu_anonymous_CalibrationDialog_Tick_alt1(__int64 a1) __asm__(
     "game_menu_anonymous_CalibrationDialog_Tick");
-__int64 GameRoutine_155da20(__int64 result, long double);
+__int64 GameRoutine_155da20(__int64 result, float);
 __int64 GameRoutine_156bee0(__int64 result, __int64, __int64, __int64, char,
                             float, float);
 __int64 LayoutAccessor_155c910(__int64, __int64*);
 __int64 LayoutAccessor_155cda0(__int64 result, __int64, char*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64, long double);
-__int64 ui_LayoutAccessor_SetPaneSize(__int64 result, __int64, long double,
-                                      float);
+__int64 ui_LayoutAccessor_SetPaneSize(__int64 result, __int64, float, float);
 float ui_LayoutAccessor_GetPaneSize(__int64*, __int64);
 void GameRoutine_1648c60(__int64, long double);
 __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2);
@@ -119,11 +118,13 @@ __int64 game_menu_anonymous_CalibrationDialog_Tick(__int64 result)
     _QWORD v26[4];
     _QWORD* v27;
   } v26_;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
     unsigned __int64 v28;
     __int64 v29;
     char gap64_[16];
     unsigned __int64* v30;
+    char gap40_[160];
   } v28_;
   const char* v31;
 
@@ -256,7 +257,8 @@ __int64 game_menu_anonymous_CalibrationDialog_Tick(__int64 result)
         if (v26_.v27 != nullptr) {
           if (v26_.v27 == v26_.v26) {
             v28_.v30 = &v28_.v28;
-            (*(void (**)(__int64))(*v26_.v27 + 24LL))((__int64)v26_.v27);
+            (*(void (**)(__int64, __int64))(*v26_.v27 + 24LL))(
+                (__int64)v26_.v27, (__int64)(&v28_.v28));
           }
           else {
             v28_.v30 = (unsigned __int64*)(*(__int64 (**)(__int64))(
@@ -457,11 +459,12 @@ __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2)
   GameRoutine_1648c60(a1, a2);
   LayoutAccessor_155c910(a1 + 1504, (__int64*)(a1 + 848));
   LayoutAccessor_155cda0(a1 + 1504, (__int64)"Gauge", nullptr);
-  *(_QWORD*)&v4 = 0;
+  v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   v5 = 0x0.0p+0f;
-  GameRoutine_155da20(a1 + 1504, v4);
-  *(float*)&v7 =
-      ui_LayoutAccessor_GetPaneSize((__int64*)(a1 + 848), (__int64)"A_Txt");
+  GameRoutine_155da20(a1 + 1504, COERCE_AS(float, v4));
+  v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(ui_LayoutAccessor_GetPaneSize((__int64*)(a1 + 848),
+                                                          (__int64)"A_Txt"))));
   v8 = LODWORD(v7);
   v9 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 848), (__int64)"A_Txt", v7);
   v15[0] = 0;
@@ -489,8 +492,9 @@ __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2)
       v5 = vabds_f32(*((float*)&v13 + 1), *((float*)&v14 + 1));
     }
   }
-  LODWORD(v10) = v8;
-  return ui_LayoutAccessor_SetPaneSize(a1 + 848, (__int64)"A_Txt", v10, v5);
+  v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v8));
+  return ui_LayoutAccessor_SetPaneSize(a1 + 848, (__int64)"A_Txt",
+                                       COERCE_AS(float, v10), v5);
 }
 
 #pragma GCC visibility pop

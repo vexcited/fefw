@@ -11,9 +11,9 @@ __int64 GmapSpotInfoSetterForGmap_1657240(_QWORD, long double);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 bool LayoutAccessor_155ea30(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
-__int64 LayoutAccessor_1562f00(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562f00(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563030(_QWORD, _QWORD, _QWORD);
 __int64 TroopMgr_13460a0(_QWORD);
 __int64 game_19a0e60(_QWORD, long double);
@@ -278,15 +278,16 @@ float memory_17bc5a0(float32x4_t* a1)
   else if (LANES128(a1[364]).n128_u8[8] == 1) {
     if ((LayoutAccessor_155ea30(LANES128(a1[1]).n128_u64[0]) & 1) != 0 &&
         (LANES128(a1[366]).n128_u8[0] & 0x10) != 0) {
-      LODWORD(v33) = 1.0;
-      LayoutAccessor_1562680(LANES128(a1[1]).n128_u64[0], "Out", v33);
+      v33 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
+      LayoutAccessor_1562680(LANES128(a1[1]).n128_u64[0], "Out",
+                             COERCE_AS(float, v33));
     }
     else {
       v34 = LANES128(a1[1]).n128_u64[0];
-      LODWORD(v33) = 1.0;
-      LayoutAccessor_1562680(v34, "Out", v33);
+      v33 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
+      LayoutAccessor_1562680(v34, "Out", COERCE_AS(float, v33));
       v35 = LayoutAccessor_15638b0(v34, "Out", 0);
-      LayoutAccessor_1562f00(v34, "Out", v35);
+      LayoutAccessor_1562f00(v34, "Out", COERCE_AS(float, v35));
       LayoutAccessor_1563030(v34, "Out", 0);
     }
     LANES128(a1[364]).n128_u8[8] = 0;

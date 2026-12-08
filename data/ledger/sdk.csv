@@ -8963,7 +8963,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f12a0,28,verified,src/nn/audio/device_session_coordinator.cpp,_ZN2nn5audio6detail24DeviceSessionCoordinator3GetEv
 1f12c0,12,verified,src/nn/audio/device_session_coordinator.cpp,_ZN2nn5audio6detail27GetDeviceSessionCoordinatorEv
 1f12d0,12,verified,src/nn/audio/device_session_coordinator.cpp,_ZN2nn5audio6detail44GetIsUsbAudioDeviceOutputDeviceVolumeEnabledEv
-1f12e0,24,verified,src/nn/audio/unplaced.c,nn_audio_1f12e0
+1f12e0,24,disputed,src/nn/audio/unplaced.c,nn_audio_1f12e0
 1f1300,92,verified,src/nn/audio/server/audio_renderer_manager_impl.cpp,_ZN2nn5audio6server24AudioRendererManagerImpl15AudioDeviceImplC2EPS2_RNS_6applet20AppletResourceUserIdEj
 1f1360,72,verified,src/nn/audio/server/audio_renderer_manager_impl.cpp,_ZN2nn5audio6server24AudioRendererManagerImpl15AudioDeviceImplD2Ev
 1f13b0,72,verified,src/nn/audio/server/audio_renderer_manager_impl.cpp,_ZN2nn5audio6server24AudioRendererManagerImpl15AudioDeviceImpl27ListAudioDeviceNameInternalERKNS_2sf9OutBufferENS4_3OutIivEE
@@ -9035,7 +9035,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f2660,2648,verified,src/nn/audio/unplaced.c,nn_audio_detail_InitializeFftWorkBufferCommon
 1f31e0,1200,verified,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessComplexDoubleCommon
 1f36e0,772,disputed,src/nn/audio/unplaced.c,nn_audio_1f36e0
-1f3a00,596,disputed,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessRealDoubleCommon
+1f3a00,432,disputed,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessRealDoubleCommon
 1f3c60,16,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util10RoundInt32El
 1f3c70,16,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util13MulInt32Int32Eii
 1f3c80,12,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util10RoundInt16Ei
@@ -18374,7 +18374,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 524260,76,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession16isBandwidthValidERKNS0_13BandwidthItemE
 5242b0,24,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession15SortByBandwidthEPKNS0_13BandwidthItemES3_
 5242d0,912,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession10addFetcherEPKcb
-524680,1144,verified,src/nandroid/libstagefright/httplive/unplaced_2.c,nandroid_libstagefright_httplive_524680
+524680,1452,verified,src/nandroid/libstagefright/httplive/unplaced_2.c,nandroid_libstagefright_httplive_524680
 524ce0,24,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession19cancelPollBufferingEv
 524d00,52,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession16UriIsSameAsIndexERKNS_7AStringEib
 524d40,336,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession29getPacketSourceForStreamIndexEmb
@@ -26147,7 +26147,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 657150,84,verified,src/nn/unplaced_3.c,nn_657150
 6571b0,8,verified,src/nn/unnamed/u000_1.c,SdkHr_6571b0
 6571c0,1748,verified,src/nn/unnamed/s003_2.c,SdkHr_6571c0
-657b60,376,verified,src/nn/unnamed/s900_0.c,SdkHr_657b60
+657b60,352,disputed,src/nn/unnamed/s900_0.c,SdkHr_657b60
 657d30,484,verified,src/nn/unplaced_8.c,nn_657d30
 657f20,112,verified,src/nn/unnamed/s003_3.c,SdkHr_657f20
 657f90,52,verified,src/nn/unnamed/s003_2.c,SdkHr_657f90
@@ -30236,8 +30236,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 704a60,1392,verified,src/math/symmetric_inverse.cpp,fw::math::InverseSymmetricFixed27
 7050a0,1348,verified,src/math/symmetric_inverse.cpp,fw::math::CholeskyFixed27
 705650,8,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore21SetProcessingTimestepENS_4Unit12BaseQuantityIfNSt3__15ratioILl0ELl1EEEJS6_S6_NS5_ILl1ELl1EEES6_EEE
-705660,2964,disputed,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_FeedImuSampleNoUpdate
-706280,756,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration
+705660,3072,disputed,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_FeedImuSampleNoUpdate
+706280,756,disputed,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration
 706580,128,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore14GetOrientationEv
 706600,8,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore17GetIntegrityStateEv
 706610,24,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore21UpdateIfEnoughSamplesEv
@@ -30280,7 +30280,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7158f0,380,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore15LoadKalmanStateERKNS0_9SaveStateENS_4Unit12BaseQuantityIfNSt3__15ratioILl0ELl1EEEJS9_S9_NS8_ILl1ELl1EEES9_EEEbbbbb
 715a70,56,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore28SetGyroscopeBiasInitialGuessERKNS_14linear_algebra7LVectorINS_4Unit12BaseQuantityIfNSt3__15ratioILl0ELl1EEEJS8_S8_NS7_ILln1ELl1EEES8_EEELl3ELb0ENS2_11LVectorType5DenseEEE
 715ab0,372,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_ResetHeadingCovariance
-715c30,348,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_ResetHeading
+715c30,348,disputed,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_ResetHeading
 715db0,160,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore35SnapStableOrientationToBestEstimateEv
 715e60,280,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore8ResetAllEv
 715fa0,248,verified,src/math/kalman_reset.cpp,_ZN2fw4math16LookupStateIndexEPNS0_8IndexMapEPKm

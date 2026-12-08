@@ -13,7 +13,7 @@ __int64 EffectConst_961740(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 EffectConst_9619a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapDrawer_808650(_QWORD, _QWORD, _QWORD);
 __int64 MapDrawer_808760(__int64, __int64, _DWORD*);
-__int64 UnitActor_81b190(_QWORD, double);
+__int64 UnitActor_81b190(_QWORD, float);
 __int64 UnitItemList_710300(_QWORD, _QWORD);
 __int64 Unit_6ca760(_QWORD, _QWORD);
 __int64 Unit_6cb080(_QWORD, _QWORD);

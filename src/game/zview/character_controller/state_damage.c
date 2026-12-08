@@ -51,7 +51,8 @@ void StateDamage_Unknown4(__int64 a1, long double a2)
   int v7;
 
   GameRoutine_d48540(a1, a2);
-  LODWORD(v3) = *(_DWORD*)(a1 + 80);
+  v3 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 80)));
   if (*(float*)&v3 >= *(float*)(*(_QWORD*)(a1 + 96) + 136LL)) {
     v7 = 8;
     if ((GameHr_daa180(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 32LL),
@@ -59,7 +60,8 @@ void StateDamage_Unknown4(__int64 a1, long double a2)
          1) != 0) {
       return;
     }
-    LODWORD(v3) = *(_DWORD*)(a1 + 80);
+    v3 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 80)));
   }
   if (*(float*)&v3 >= *(float*)(a1 + 112)) {
     v4 = *(_QWORD*)(a1 + 8);

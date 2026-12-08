@@ -6,9 +6,9 @@ const char* ReportMenuItem_DisguiseYes_Unknown3(__int64 a1);
 bool ReportMenuItem_DisguiseYes_Unknown58(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 ReportMenuItem_DisguiseYes_Unknown25(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*game_menu_BasicMenuItem_vtable[])();

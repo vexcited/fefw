@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Seq_114da80(_QWORD, _QWORD, _QWORD, float, float, float, float, float,
-                    float, long double);
-__int64 Seq_114dda0(_QWORD, _QWORD, _QWORD, float, float, long double);
+                    float, float);
+__int64 Seq_114dda0(_QWORD, _QWORD, _QWORD, float, float, float);
 extern __int64* GameData_212d460[6];
 extern __int64* GameData_212fc38[2];
 extern __int64 game_ProcGameSkipView_instance_;
@@ -189,26 +189,36 @@ __int64 game_evt_demo_115d330(__int64 a1, long double a2, double a3, double a4,
   v28 = 1.0;
 LABEL_48:
   if (v17 <= 0x1.4b5dcc0000000p-5) {
-    *(float*)&a2 = v17 / 0x1.9d70a40000000p+3;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v17 / 0x1.9d70a40000000p+3)));
   }
   else {
-    *(float*)&a2 = (float)(v17 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0;
-    *(float*)&a2 = powf(a2, 0x1.3333340000000p+1);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(v17 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0)));
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(powf(a2, 0x1.3333340000000p+1))));
   }
   v76 = LODWORD(a2);
   if (v12 <= 0x1.4b5dcc0000000p-5) {
-    *(float*)&a2 = v12 / 0x1.9d70a40000000p+3;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v12 / 0x1.9d70a40000000p+3)));
   }
   else {
-    *(float*)&a2 = (float)(v12 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0;
-    *(float*)&a2 = powf(a2, 0x1.3333340000000p+1);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(v12 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0)));
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(powf(a2, 0x1.3333340000000p+1))));
   }
   v74 = LODWORD(a2);
   if (v28 <= 0x1.4b5dcc0000000p-5) {
     v29 = v28 / 0x1.9d70a40000000p+3;
   }
   else {
-    *(float*)&a2 = (float)(v28 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(v28 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0)));
     v29 = powf(a2, 0x1.3333340000000p+1);
   }
   v30 = *(_QWORD*)(a1 + 120);
@@ -421,24 +431,28 @@ LABEL_48:
     else {
       v72 = v71;
     }
-    LODWORD(a8) = COERCE_UNSIGNED_INT(strtof(v72, &v80));
+    a8 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            strtof(v72, &v80))));
     if (*v80 != 0) {
       if (*v80 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
-          *(float*)&a8 = 0.0;
+          a8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(0.0)));
         }
       }
       else {
-        *(_QWORD*)&a8 = 0;
+        a8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       }
     }
     v51 = v78;
   }
   else {
-    *(_QWORD*)&a8 = 0;
+    a8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   }
   v79 = v51;
-  Seq_114da80(*GameData_212fc38[0], 1, &v79, v36, v43, v39, v55, v61, v67, a8);
+  Seq_114da80(*GameData_212fc38[0], 1, &v79, v36, v43, v39, v55, v61, v67,
+              COERCE_AS(float, a8));
   return 0;
 }
 
@@ -652,26 +666,37 @@ __int64 game_evt_demo_115de00(__int64 a1, long double a2, double a3,
   v36 = 1.0;
 LABEL_76:
   if (v25 <= 0x1.4b5dcc0000000p-5) {
-    *(float*)&a2 = v25 / 0x1.9d70a40000000p+3;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v25 / 0x1.9d70a40000000p+3)));
   }
   else {
-    *(float*)&a2 = (float)(v25 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0;
-    *(float*)&a2 = powf(a2, 0x1.3333340000000p+1);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(v25 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0)));
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(powf(a2, 0x1.3333340000000p+1))));
   }
   v47 = LODWORD(a2);
   if (v21 <= 0x1.4b5dcc0000000p-5) {
-    *(float*)&a4 = v21 / 0x1.9d70a40000000p+3;
+    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(v21 / 0x1.9d70a40000000p+3)));
   }
   else {
-    *(float*)&a2 = (float)(v21 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0;
-    LODWORD(a4) = COERCE_UNSIGNED_INT(powf(a2, 0x1.3333340000000p+1));
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(v21 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0)));
+    a4 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            powf(a2, 0x1.3333340000000p+1))));
   }
   if (v36 <= 0x1.4b5dcc0000000p-5) {
     v37 = v36 / 0x1.9d70a40000000p+3;
   }
   else {
     v46 = a4;
-    *(float*)&a2 = (float)(v36 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0;
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(v36 + 0x1.c28f5c0000000p-5) / 0x1.0e147a0000000p+0)));
     v37 = powf(a2, 0x1.3333340000000p+1);
     a4 = v46;
   }
@@ -696,24 +721,27 @@ LABEL_76:
     else {
       v44 = v43;
     }
-    LODWORD(a4) = COERCE_UNSIGNED_INT(strtof(v44, &v50));
+    a4 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
+            strtof(v44, &v50))));
     if (*v50 != 0) {
       if (*v50 == 102) {
         if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
-          *(float*)&a4 = 0.0;
+          a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)(0.0)));
         }
       }
       else {
-        *(_QWORD*)&a4 = 0;
+        a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
       }
     }
     v41 = v48;
   }
   else {
-    *(_QWORD*)&a4 = 0;
+    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   }
   v49 = v41;
-  Seq_114dda0(*GameData_212fc38[0], 1, &v49, v12, v18, a4);
+  Seq_114dda0(*GameData_212fc38[0], 1, &v49, v12, v18, COERCE_AS(float, a4));
   return 0;
 }
 

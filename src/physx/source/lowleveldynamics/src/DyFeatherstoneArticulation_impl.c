@@ -975,7 +975,7 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
   v114 = v11;
   v23 = *v12;
   v24 = *(unsigned int**)(a1 + 880);
-  *(_QWORD*)&a7 = 0;
+  a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   v25 = 0x0.0p+0f;
   v26 = 0x0.0p+0f;
   v27 = 0x0.0p+0f;
@@ -1037,12 +1037,14 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
     v53 = *(float*)(a1 + 1180);
     v131_.v131 = __PAIR64__(LODWORD(v26), LODWORD(v27));
     *(float*)&v131_.v132 = v25;
-    *(float*)&a7 = (float)((float)((float)-(float)(PSEUDO_UNFUSED(v32 * v38)) -
-                                   (float)(v40 * v31)) -
-                           (float)(v36 * v46)) +
-                   (float)((float)((float)-(float)(PSEUDO_UNFUSED(v34 * v53)) -
-                                   (float)(PSEUDO_UNFUSED(v33 * v52))) -
-                           (float)(PSEUDO_UNFUSED(v41 * *(float*)(a1 + 1192))));
+    a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)((float)((float)-(float)(PSEUDO_UNFUSED(v32 * v38)) -
+                                (float)(v40 * v31)) -
+                        (float)(v36 * v46)) +
+                (float)((float)((float)-(float)(PSEUDO_UNFUSED(v34 * v53)) -
+                                (float)(PSEUDO_UNFUSED(v33 * v52))) -
+                        (float)(PSEUDO_UNFUSED(v41 * *(float*)(a1 + 1192)))))));
     v30 = v47 + (float)((float)(v50 - (float)(PSEUDO_UNFUSED(v33 * v51))) -
                         (float)(PSEUDO_UNFUSED(v41 * *(float*)(a1 + 1196))));
     v54 = (float)((float)-(float)(PSEUDO_UNFUSED(v34 * v48)) -
@@ -1056,12 +1058,14 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
           v54;
     *(float*)&v131_.v134 = v17;
   }
-  LODWORD(a11) = *(_DWORD*)(v28 + 16);
+  a11 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(*(_DWORD*)(v28 + 16)));
   v55 = v27 + *(float*)v28;
   *(float*)&a9 = v26 + *(float*)(v28 + 4);
   v56 = *v15;
   *(float*)&a10 = v25 + *(float*)(v28 + 8);
-  *(float*)&a7 = *(float*)&a7 + *(float*)&a11;
+  a7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int, (float)(*(float*)&a7 + *(float*)&a11)));
   v57 = v30 + *(float*)(v28 + 20);
   v135[3] = 0x0.0p+0f;
   v135[7] = 0x0.0p+0f;

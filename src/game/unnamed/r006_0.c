@@ -107,7 +107,7 @@ __int64
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 
 __attribute__((swiftcall)) void GameRoutine_810a70(PSEUDO_X8, _QWORD, _QWORD,
-                                                   long double);
+                                                   float);
 
 __int64 GameHr_eaec10(_QWORD, _QWORD);
 
@@ -2222,7 +2222,8 @@ __int64 GameHr_113a660(__int64 a1, __int64 a2)
     v10 = (char**)&v21_.v22;
   }
   v11 = GameHr_113c310(v9);
-  *(float*)&v12 = v8;
+  v12 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v8)));
   v13 = v11;
   if ((*(_BYTE*)v9 & 1) != 0) {
     v14 = *v10;
@@ -2230,7 +2231,7 @@ __int64 GameHr_113a660(__int64 a1, __int64 a2)
   else {
     v14 = (char*)v9 + 1;
   }
-  GameRoutine_810a70((void*)v25, v11, v14, v12);
+  GameRoutine_810a70((void*)v25, v11, v14, COERCE_AS(float, v12));
   if (v13 == 2) {
     v23_.v23 = 0;
     v15 = *GameData_212d460[0];

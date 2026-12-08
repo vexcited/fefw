@@ -5201,33 +5201,40 @@ __int64 GameHr_d95720(__int64 a1, long double a2, long double a3)
   float v11;
 
   v3 = *(float*)(a1 + 8);
-  *(_QWORD*)&a3 = 0;
+  a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   if ((*(_BYTE*)(a1 + 12) & 1) != 0) {
     if (v3 != 0.0) {
       while (*(float*)&a2 < 0.0) {
-        *(float*)&a2 = v3 + *(float*)&a2;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v3 + *(float*)&a2)));
       }
       if (*(float*)&a2 >= v3) {
-        *(_QWORD*)&a3 = LODWORD(a2);
+        a3 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned long long)(LODWORD(a2)));
         do {
-          *(float*)&a3 = (float)(0.0 - v3) + *(float*)&a3;
+          a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+              unsigned int, (float)((float)(0.0 - v3) + *(float*)&a3)));
         } while (*(float*)&a3 >= v3);
       }
       else {
-        LODWORD(a3) = LODWORD(a2);
+        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a2)));
       }
     }
   }
   else {
-    *(float*)&a2 = fmaxf(*(float*)&a2, 0.0);
-    *(float*)&a3 = fminf(*(float*)&a2, v3);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(fmaxf(*(float*)&a2, 0.0))));
+    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(fminf(*(float*)&a2, v3))));
   }
   v5 = *(_QWORD*)(a1 + 16);
   v6 = (unsigned __int64)(*(_QWORD*)(a1 + 24) - v5) >> 3;
   if ((int)v6 < 2) {
   LABEL_16:
-    *(float*)&a2 = (float)(*(int (**)(__int64, long double, long double))(
-        *(_QWORD*)a1 + 24LL))(a1, a2, a3);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int,
+        (float)((float)(*(int (**)(__int64, long double, long double))(
+            *(_QWORD*)a1 + 24LL))(a1, a2, a3))));
   }
   else {
     v7 = (unsigned int)(v6 - 1);
@@ -5246,12 +5253,15 @@ __int64 GameHr_d95720(__int64 a1, long double a2, long double a3)
         goto LABEL_16;
       }
     }
-    *(float*)&a2 = *(v8 - 2);
+    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(v8 - 2))));
     v11 = v10 - v9;
     if (v11 > 0.0) {
-      *(float*)&a2 =
-          *(float*)&a2 + (float)((float)(*v8 - *(float*)&a2) *
-                                 (float)((float)(*(float*)&a3 - v9) / v11));
+      a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(*(float*)&a2 +
+                  (float)((float)(*v8 - *(float*)&a2) *
+                          (float)((float)(*(float*)&a3 - v9) / v11)))));
     }
   }
   return (*(__int64 (**)(__int64, long double))(*(_QWORD*)a1 + 16LL))(a1, a2);

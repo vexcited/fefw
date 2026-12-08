@@ -39,14 +39,14 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 game_gameui_anonymous_15d2540(__int64*, _WORD*, __int64);
 __int64 game_gameui_anonymous_15d2540_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "game_gameui_anonymous_15d2540");
 __int64 game_menu_BasicMenu_Unknown96(__int64 result);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 GameRoutine_1567590_alt1(__int64, char) __asm__("ui_1567590");
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 UnitItemMenu_Unknown75(__int64 a1, int a2);

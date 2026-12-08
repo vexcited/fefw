@@ -287,7 +287,8 @@ __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure0_Invoke(__int64 a1)
   (*(void (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 152LL))(*(_QWORD*)(a1 + 8));
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    *(float*)&v1 = *(float*)&v1 * 0.6f;
+    v1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+        unsigned int, (float)(*(float*)&v1 * 0.6f)));
     return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, v1);
   }
   return result;

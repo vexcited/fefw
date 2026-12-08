@@ -368,7 +368,7 @@ __int64 StateAttack_d45200(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
   result = GameRoutine_60a060(a1 + 128, a2, a3);
   v10 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(a1 + 152) = *a4;
-  LODWORD(v11) = a4[1];
+  v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(a4[1]));
   *(_DWORD*)(a1 + 156) = LODWORD(v11);
   if ((*(_BYTE*)(v10 + 848) & 1) == 0) {
     *(_DWORD*)(v10 + 32) = 4;

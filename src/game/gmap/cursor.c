@@ -185,9 +185,11 @@ LABEL_25:
   v38 = 1090519040;
   if (*(_BYTE*)(v3 + 152) == 1) {
     v26 = *(_QWORD*)v7;
-    LODWORD(v24) = COERCE_UNSIGNED_INT((float)(8.0));
+    v24 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(8.0))));
   LABEL_29:
-    LODWORD(v25) = COERCE_UNSIGNED_INT((float)(8.0));
+    v25 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(8.0))));
     goto LABEL_30;
   }
   v27 = *v6;
@@ -201,7 +203,7 @@ LABEL_25:
        1) != 0) {
     (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v3 + 128);
     v26 = *(_QWORD*)v7;
-    LODWORD(v25) = v38;
+    v25 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v38));
   LABEL_30:
     (*(void (**)(__int64, long double, long double))(v26 + 24))(v3 + 128, v24,
                                                                 v25);

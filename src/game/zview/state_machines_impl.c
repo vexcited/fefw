@@ -580,25 +580,30 @@ __int64 StateMachines_e32f40(__int64 a1, float* a2, __int64 a3)
       v9 = *(_QWORD*)(v3 + 136);
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
                                 memory_order_relaxed);
-      *(float*)&v10 = fmaxf(game_e9f200(v9), 0.6f);
+      v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(fmaxf(game_e9f200(v9), 0.6f))));
       v11 = *(float*)(v8 + 88);
       v12 = (*(_BYTE*)(v8 + 92) & (v11 < *(float*)&v10)) == 0;
       add = atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                              0xFFFFFFFFFFFFFFFFLL);
       if (!v12) {
-        *(float*)&v10 = v11;
+        v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(v11)));
       }
       if (add == 0) {
         v14 = LODWORD(v10);
         (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
         std___1___shared_weak_count___release_weak(v7);
-        LODWORD(v10) = v14;
+        v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v14));
       }
     }
     else {
-      *(float*)&v10 = fmaxf(game_e9f200(*(_QWORD*)(v3 + 136)), 0.6f);
+      v10 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int,
+          (float)(fmaxf(game_e9f200(*(_QWORD*)(v3 + 136)), 0.6f))));
       if ((*(_BYTE*)(v8 + 92) & (*(float*)(v8 + 88) < *(float*)&v10)) != 0) {
-        LODWORD(v10) = *(_DWORD*)(v8 + 88);
+        v10 = COERCE_LONG_DOUBLE(
+            (unsigned __int128)(unsigned int)(*(_DWORD*)(v8 + 88)));
       }
     }
     v15 = *(_QWORD*)(GameData_22162a8 + 32);

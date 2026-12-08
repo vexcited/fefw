@@ -315,10 +315,12 @@ void game_templates_a55a00(__int64 a1, __int64* a2, unsigned __int8 a3, char a4,
       goto LABEL_18;
     }
     if (LANES128(v12[6]).n128_u8[12] != 0) {
-      LODWORD(a11) = LANES128(v12[7]).n128_u32[1];
+      a11 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(LANES128(v12[7]).n128_u32[1]));
     }
     else {
-      *(float*)&a11 = v18;
+      a11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(v18)));
     }
     if (LANES128(v12[6]).n128_u8[12] != 0) {
       v28 = &LANES128(v12[7]).n128_f32[3];
@@ -558,7 +560,8 @@ void game_templates_a55a00(__int64 a1, __int64* a2, unsigned __int8 a3, char a4,
           v78 = v163;
         }
       }
-      *(float*)&a11 = 0x1.0000000000000p+0f / v75;
+      a11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+          unsigned int, (float)(0x1.0000000000000p+0f / v75)));
       v176 = vmulq_n_f32(
           vfmaq_laneq_f32(
               vfmaq_lane_f32(vmulq_n_f32(v77, *(float*)&GameData_21a6160), v76,

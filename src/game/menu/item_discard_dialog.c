@@ -24,9 +24,9 @@ _QWORD* game_menu_ItemDiscardDialog_CreateBind_lambda0_CloneInto(_QWORD* result,
 __int64 game_menu_ItemDiscardDialog_CreateBind_lambda0_Invoke(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
-                                               double, float);
+                                               float, float);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 snd_Fade_Fade_10c830(_QWORD, double);
+__n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 game_menu_ItemDiscardDialog_CreateBind_lambda2_Invoke(__int64 a1);
 
 __int64 ItemDiscardDialog_DeletingDestructor(__int64 a1)

@@ -107,8 +107,8 @@ void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a250(const char*);
 void __attribute__((noreturn)) fs_60a230();
 void game_templates_a55a00(__int64, __int64, unsigned __int8, char,
-                           float32x4_t*, float, float, float, double,
-                           long double, long double);
+                           float32x4_t*, float, float, float, double, double,
+                           long double);
 void llvm_libcxx_21_libcxx_include___vector_15ab030_alt1(
     _QWORD*, _QWORD*, _QWORD*, _QWORD*,
     _QWORD*) __asm__("llvm_libcxx_21_libcxx_include___vector_15ab030");
@@ -493,7 +493,7 @@ void llvm_libcxx_21_libcxx_include___vector_a58fe0(
               game_templates_a55a00(v27, a2, *(_BYTE*)(a1 + 36), a4 & 1, a3,
                                     v12 * *(float*)(a1 + 24),
                                     *(float*)(a1 + 28), *(float*)(a1 + 32),
-                                    *(double*)&a8, a9, a10);
+                                    *(double*)&a8, COERCE_AS(double, a9), a10);
               v27 += 176;
             } while (v27 != v28);
           }
@@ -527,7 +527,7 @@ void llvm_libcxx_21_libcxx_include___vector_a58fe0(
           game_templates_a55a00(v10, a2, *(_BYTE*)(a1 + 36), a4 & 1, a3,
                                 v12 * LANES128(a5).n128_f32[0],
                                 *(float*)(a1 + 28), *(float*)(a1 + 32),
-                                *(double*)&a8, a9, a10);
+                                *(double*)&a8, COERCE_AS(double, a9), a10);
         }
         a5 = game_templates_a56ac0((_BYTE*)v10, a5, a6, a7, a8);
         v10 += 176;

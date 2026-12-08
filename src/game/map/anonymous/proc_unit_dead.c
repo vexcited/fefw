@@ -338,7 +338,8 @@ void ProcUnitDead_76ef60(__int64 a1, __int64 a2)
             ((unsigned __int64)*(unsigned __int8*)(game_ProcFadeView_instance_ +
                                                    480)
              << 6);
-      LODWORD(v13) = *(_DWORD*)(v17 + 168);
+      v13 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(v17 + 168)));
       if (*(float*)(v17 + 172) == *(float*)&v13) {
         (*(void (**)(unsigned __int64))(*(_QWORD*)(v17 + 160) + 16LL))(v17 +
                                                                        160),
@@ -409,7 +410,8 @@ void ProcUnitDead_76ef60(__int64 a1, __int64 a2)
             ((unsigned __int64)*(unsigned __int8*)(game_ProcFadeView_instance_ +
                                                    480)
              << 6);
-      LODWORD(v13) = *(_DWORD*)(v21 + 168);
+      v13 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(*(_DWORD*)(v21 + 168)));
       if (*(float*)(v21 + 172) == *(float*)&v13) {
         (*(void (**)(unsigned __int64))(*(_QWORD*)(v21 + 160) + 16LL))(v21 +
                                                                        160),
@@ -440,7 +442,7 @@ void ProcUnitDead_76ef60(__int64 a1, __int64 a2)
     v33 = *(_QWORD*)(v14 + 152);
     LANES128(v12).n128_u64[0] = 0;
   LABEL_79:
-    *(_QWORD*)&v13 = 0;
+    v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     (*(void (**)(__int64, long double, long double))(v33 + 24))(
         v14 + 152, *(long double*)&v12, v13),
         v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v1", "=w")),
@@ -464,7 +466,7 @@ void ProcUnitDead_76ef60(__int64 a1, __int64 a2)
     (*(void (**)(__int64))(*(_QWORD*)(v14 + 152) + 16LL))(v14 + 152),
         v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v35 = COERCE_AS(__typeof__(v35), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    LODWORD(v34) = v36[0];
+    v34 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v36[0]));
     (*(void (**)(__int64, long double, long double))(
         *(_QWORD*)(v14 + 152) + 24LL))(v14 + 152, v35, v34),
         v13 = COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v1", "=w")),

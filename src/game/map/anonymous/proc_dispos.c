@@ -534,7 +534,7 @@ __int64 ProcDispos_741ee0(__int64 result)
       (*(void (**)(__int64))(*(_QWORD*)(v7 + 152) + 16LL))(v7 + 152),
           v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v0", "=w"));
-      LODWORD(v8) = v10;
+      v8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v10));
       (*(void (**)(__int64, long double, long double))(*(_QWORD*)(v7 + 152) +
                                                        24LL))(v7 + 152, v9, v8),
           v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -555,9 +555,9 @@ __int64 ProcDispos_741ee0(__int64 result)
       }
     }
     v3 = *(_QWORD*)(v7 + 152);
-    *(_QWORD*)&v4 = 0;
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_4:
-    *(_QWORD*)&v6 = 0;
+    v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     (*(void (**)(__int64, long double, long double))(v3 + 24))(v7 + 152, v4,
                                                                v6),
         v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -1084,9 +1084,9 @@ __int64 game_map_anonymous_ProcDispos_Calculate_closure_Invoke(__int64 a1,
   v36 = a2[3];
   if (*(_BYTE*)(v36 + 176) == 1) {
     v37 = *(_QWORD*)(v36 + 152);
-    *(_QWORD*)&v12 = 0;
+    v12 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   LABEL_22:
-    *(_QWORD*)&v13 = 0;
+    v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     (*(void (**)(__int64, long double, long double))(v37 + 24))(v36 + 152, v12,
                                                                 v13);
   LABEL_23:
@@ -1104,7 +1104,7 @@ __int64 game_map_anonymous_ProcDispos_Calculate_closure_Invoke(__int64 a1,
            v36 + 152, &v57_.v57, v36 + 184) &
        1) != 0) {
     (*(void (**)(__int64))(*(_QWORD*)(v36 + 152) + 16LL))(v36 + 152);
-    LODWORD(v55) = v57_.v57;
+    v55 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v57_.v57));
     (*(void (**)(__int64, long double, long double))(
         *(_QWORD*)(v36 + 152) + 24LL))(v36 + 152, v56, v55);
     goto LABEL_23;

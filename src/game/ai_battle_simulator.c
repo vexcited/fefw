@@ -392,7 +392,8 @@ LABEL_7:
     if (*(_BYTE*)(*(_QWORD*)(a1 + 456) + 16LL) != 0) {
       if (*(_BYTE*)(GameData_21ca2f8 + 24) != 0 || v25 != 3) {
       LABEL_16:
-        *(float*)&a2 = *v7;
+        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+            unsigned int, (float)(*v7)));
         v30 = *v11;
         v31 = *(_QWORD*)(a1 + 4464);
         v32 = (int)(float)(*v7 * 0x1.9000000000000p+6f);
@@ -471,7 +472,8 @@ LABEL_7:
       (v35 = *(unsigned __int8*)(a1 + 2002)) == 2) {
     v49 = *v11;
     v50 = *(_QWORD*)(a1 + 4464);
-    *(float*)&a2 = *v7;
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(*v7)));
     v51 = (int)(float)(*v7 * 0x1.9000000000000p+6f);
     if (*v7 < 0x1.3333340000000p-2f) {
       v51 = 0;

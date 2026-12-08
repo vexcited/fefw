@@ -13,7 +13,7 @@ extern __int64 (*game_gameui_anonymous_ProcBindInOut_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcBindInOut_Destructor(__int64 a1);
 __int64 ProcBindInOut_DeletingDestructor(__int64 a1);
-__int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
+__int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -116,11 +116,12 @@ void ProcBindInOut_1737bc0(__int64 a1, __int64 a2, __int64* a3, __int64 a4,
       *(_QWORD*)v13 = v17 + 16;
       *(_QWORD*)(v13 + 8) = 0;
       *(__n128*)&v18 = game_ProcInst_Register(v13);
-      LODWORD(v18) = COERCE_UNSIGNED_INT((float)(1.0));
+      v18 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
       v16[19] = a2;
       v16[20] = a5;
       *v16 = game_gameui_anonymous_ProcInOut_vtable;
-      LayoutAccessor_1562680(a2, "IO", v18);
+      LayoutAccessor_1562680(a2, "IO", COERCE_AS(float, v18));
       v16[21] = v15;
       v16[22] = v14;
       *v16 = game_gameui_anonymous_ProcBindInOut_vtable;

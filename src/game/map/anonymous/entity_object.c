@@ -857,7 +857,7 @@ __int64* EntityObject_817440(__int64 a1)
             _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
                 (_QWORD*)(a1 + 104), v5)) != nullptr)) {
     MapAnimModule_c08540(a1, (__int64)"Done", 4, 0, 0x0.0p+0f);
-    *(_QWORD*)&v4 = 0;
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     MapAnimModule_c09420(a1, 0, v4);
     MapAnimModule_c09200(a1, 0, 0x0.0p+0f);
   LABEL_11:
@@ -894,12 +894,12 @@ __int64* EntityObject_817560(__int64 a1)
             _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj6EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
                 (_QWORD*)(a1 + 104), v6)) != nullptr)) {
     MapAnimModule_c08540(a1, (__int64)"Done", 4, 0, 0x0.0p+0f);
-    *(_QWORD*)&v4 = 0;
+    v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     MapAnimModule_c09420(a1, 0, v4);
     MapAnimModule_c09200(a1, 0, 0x0.0p+0f);
   LABEL_11:
     MapAnimModule_c09200(a1, 0, -0x1.0000000000000p+0f);
-    *(_QWORD*)&v5 = 0;
+    v5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
     return (__int64*)MapAnimModule_c09420(a1, 0, v5);
   }
   return result;
