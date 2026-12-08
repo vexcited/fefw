@@ -31719,7 +31719,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 78f310,48,verified,src/musl/src/complex/catanh.c,catanh
 78f340,48,verified,src/musl/src/complex/catanhf.c,catanhf
 78f370,88,verified,src/musl/src/complex/catanhl.c,catanhl
-78f3d0,452,verified,src/musl/src/complex/catanl_impl.c,catanl
+78f3d0,452,verified,src/musl/src/complex/catanl.c,catanl
 78f5a0,16,verified,src/musl/src/complex/ccos.c,ccos
 78f5b0,16,verified,src/musl/src/complex/ccosf.c,ccosf
 78f5c0,584,verified,src/musl/src/complex/ccosh.c,ccosh
@@ -32035,7 +32035,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7a13e0,256,verified,src/musl/src/stdio/fputws.c,fputws_unlocked
 7a14e0,288,verified,src/nnmusl/stdio/fread.c,fread_unlocked
 7a1600,108,verified,src/musl/src/stdio/fscanf.c,fscanf
-7a1670,232,verified,src/musl/src/stdio/fseek_impl.c,__fseeko_unlocked
+7a1670,232,verified,src/musl/src/stdio/fseek.c,__fseeko_unlocked
 7a1760,268,verified,src/musl/src/stdio/unplaced.c,musl_src_stdio_7a1760
 7a1870,4,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,fseek
 7a1880,12,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,fsetpos
@@ -32155,7 +32155,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7a7060,180,verified,src/musl/src/string/strspn.c,strspn
 7a7120,268,verified,src/musl/src/string/strstr.c,strstr
 7a7640,148,verified,src/musl/src/string/strtok.c,strtok
-7a76e0,308,verified,src/musl/src/string/strverscmp_impl.c,strverscmp
+7a76e0,308,verified,src/musl/src/string/strverscmp.c,strverscmp
 7a7840,232,verified,src/musl/src/string/swab.c,swab
 7a7940,52,verified,src/musl/src/string/wcpcpy.c,wcpcpy
 7a7980,68,verified,src/musl/src/string/wcpncpy.c,wcpncpy

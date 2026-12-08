@@ -60,6 +60,7 @@
 
 #include "libm.h"
 
+#define MAXNUM 1.0e308
 
 static const double DP1 = 3.14159265160560607910E0;
 static const double DP2 = 1.98418714791870343106E-9;
@@ -100,7 +101,7 @@ double complex catan(double complex z)
 	a = x2 + (t * t);
 
 	t = y + 1.0;
-	a = (x2 + (t * t))/a;
+	a = (x2 + t * t)/a;
 	w = CMPLX(w, 0.25 * log(a));
 	return w;
 }

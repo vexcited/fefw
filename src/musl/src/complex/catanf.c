@@ -55,6 +55,7 @@
 
 #include "libm.h"
 
+#define MAXNUMF 1.0e38F
 
 static const double DP1 = 3.140625;
 static const double DP2 = 9.67502593994140625E-4;
