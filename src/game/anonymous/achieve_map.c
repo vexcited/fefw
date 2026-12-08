@@ -98,7 +98,7 @@ unsigned __int64 AchieveMap_9af240(unsigned __int64 result, int* a2, int* a3);
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
-void GameHr_9b2000(_QWORD*, __int64*);
+void GameHr_9b2000(_QWORD*, __int64*, __int64);
 
 unsigned __int64 AchieveMap_9aec80(unsigned __int64 result, int* a2, int* a3)
 {
@@ -799,29 +799,31 @@ __int64 game_anonymous_AchieveMap_Build_closure_Invoke_9b2db0(__int64 a1,
   __int64 v3;
   __int64 result;
   __int64 v5;
-  _QWORD v6[4];
-  _QWORD* v7;
+  struct {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
   char v8;
 
   v2 = *a2;
   v3 = *(_QWORD*)(a1 + 8);
-  v7 = v6;
+  v6_.v7 = v6_.v6;
   v8 = v2;
-  v6[0] = GameData_1fb3608;
-  v6[1] = v3;
-  v6[2] = &v8;
-  GameRoutine_70cdd0(v6);
-  result = (__int64)v7;
-  if (v7 == v6) {
+  v6_.v6[0] = GameData_1fb3608;
+  v6_.v6[1] = v3;
+  v6_.v6[2] = &v8;
+  GameRoutine_70cdd0(v6_.v6);
+  result = (__int64)v6_.v7;
+  if (v6_.v7 == v6_.v6) {
     v5 = 32;
   }
   else {
-    if (v7 == nullptr) {
+    if (v6_.v7 == nullptr) {
       return result;
     }
     v5 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v7 + v5))((__int64)v7);
+  return (*(__int64 (**)(__int64))(*v6_.v7 + v5))((__int64)v6_.v7);
 }
 
 __int64
@@ -876,7 +878,7 @@ game_anonymous_AchieveMap_Build_closure_Invoke_9b2f20(__int64 result,
     v11_.v11[1] = v2;
     v11_.v12 = v11_.v11;
     v11_.v11[2] = v9;
-    GameHr_9b2000(v2, (__int64*)v4);
+    GameHr_9b2000(v2, (__int64*)v4, (__int64)v11_.v11);
     result = (__int64)v11_.v12;
     if (v11_.v12 == v11_.v11) {
       v10 = 32;
@@ -911,12 +913,12 @@ __int64 game_anonymous_AchieveMap_GetMasteryCount(__int64 a1)
   __int64 v16;
   __int64 v17;
   __int64 v18;
+  char v22;
+  unsigned int v21;
   struct {
     _QWORD v19[4];
     _QWORD* v20;
-  } v19_;
-  unsigned int v21;
-  char v22;
+  } __attribute__((aligned(16))) v19_;
 
   v1 = *(_QWORD**)(a1 + 8);
   v2 = *(unsigned __int8*)(a1 + 16);

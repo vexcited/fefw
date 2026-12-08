@@ -581,6 +581,7 @@ __int64 CharacterTrailModule_Destructor(__int64 a1)
   if (v2 != 0) {
     v3 = *(_QWORD*)(a1 + 56);
     if (*(_QWORD*)(v2 + 8) != -1 && v3 != 0) {
+      (void)*(volatile __int64*)(v2 + 8);
       v5 = *(_DWORD*)(a1 + 192);
       if (v5 != 0) {
         v6 = *(_QWORD*)(v3 + 72);
@@ -1343,7 +1344,8 @@ __int64 CharacterTrailModule_d3daa0(__int64* a1, int* a2, __int64* a3,
     LABEL_13:
       if (v20 == a4) {
         *(_QWORD*)(v17 + 64) = v17 + 32;
-        (*(void (**)(__int64))(*(_QWORD*)v20 + 24LL))(v20);
+        (*(void (**)(_QWORD*, __int64))(*(_QWORD*)v20 + 24LL))(
+            v20, (__int64)(v17 + 32));
         if (v19 == 0) {
           goto LABEL_19;
         }
@@ -1435,8 +1437,8 @@ __int64* CharacterTrailModule_d3dce0(__int64* result, _QWORD* a2)
       if (v10 != 0) {
         if (v8 + 32 == v10) {
           *(_QWORD*)(v9 + 64) = v9 + 32;
-          (*(void (**)(_QWORD))(**(_QWORD**)(v8 + 64) + 24LL))(
-              *(_QWORD*)(v8 + 64));
+          (*(void (**)(_QWORD, _QWORD))(**(_QWORD**)(v8 + 64) + 24LL))(
+              *(_QWORD*)(v8 + 64), (_QWORD)(v9 + 32));
         }
         else {
           *(_QWORD*)(v9 + 64) = v10;

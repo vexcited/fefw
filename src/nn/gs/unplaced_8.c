@@ -281,7 +281,6 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
     __int64 v66;
     __int64 v67;
   } f_;
-  char v68[16];
 
   result = COERCE_AS(__typeof__(result),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -338,7 +337,8 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
   f_.v62 = 10;
   f_.v63 = 192;
   f_.v67 = 256;
-  nn_gs_47f8a0((__int64)f_.v19, v68, (__int64)f_.v18, 6, 1),
+  // The sort ends right after the 13 entries.
+  nn_gs_47f8a0((__int64)f_.v19, (char*)f_.v19 + 0x138, (__int64)f_.v18, 6, 1),
       result = COERCE_AS(__typeof__(result),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
       v8 = COERCE_AS(__typeof__(v8),

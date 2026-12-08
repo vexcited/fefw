@@ -4,7 +4,7 @@
 
 __int64* GameRoutine_6380e0(__int64, __int64**);
 __int64 nn_fs_GetEntryType(__int64, const char*);
-void GameRoutine_6381e0();
+void __attribute__((noreturn)) fs_638220();
 void std___1_locale_Destroy_locale(__int64);
 __int64 fs_637ec0(__int64 a1, __int64 a2, __int64 a3);
 
@@ -63,14 +63,14 @@ __int64 fs_637ec0(__int64 a1, __int64 a2, __int64 a3)
     v28_.v32 = v34;
     v28_.v33 = v14;
     v28_.v30 = 0;
-    v28_.v31 = &GameRoutine_6381e0;
+    v28_.v31 = &fs_638220;
     v34[0] = 767;
     v34[1] = 0;
     v24_.v25 = 0;
     v22_.v22[0] = 0;
     v22_.v23 = 0;
     v24_.v24[0] = "{}:/{}.zst";
-    v24_.v24[1] = "";
+    v24_.v24[1] = (__typeof__(v24_.v24[1]))((const char*)v24_.v24[0] + 10);
     v15_.v16 = v8;
     v15_.v17 = v9;
     v24_.v26 = 0;
@@ -102,14 +102,14 @@ __int64 fs_637ec0(__int64 a1, __int64 a2, __int64 a3)
     v28_.v32 = v34;
     v28_.v33 = v14;
     v28_.v30 = 0;
-    v28_.v31 = &GameRoutine_6381e0;
+    v28_.v31 = &fs_638220;
     v34[0] = 767;
     v34[1] = 0;
     v24_.v25 = 0;
     v22_.v22[0] = 0;
     v22_.v23 = 0;
-    v24_.v24[0] = "ram/Externals/Spine/src/spine/RegionAttachment.cpp";
-    v24_.v24[1] = "ternals/Spine/src/spine/RegionAttachment.cpp";
+    v24_.v24[0] = "{}:/{}";
+    v24_.v24[1] = (__typeof__(v24_.v24[1]))((const char*)v24_.v24[0] + 6);
     v15_.v16 = v11;
     v15_.v17 = v12;
     v24_.v26 = 0;

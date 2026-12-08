@@ -7,8 +7,8 @@ __int64 ArcResourceAccessor_573580(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 __int64 GameRoutine_6313f0(__int64, __int64, _BYTE*, __int64*, __int64, int*);
 __int64 GameRoutine_631820(__int64);
 __int64 GameRoutine_632cd0(_QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD);
-__int64 GameRoutine_636000(_QWORD);
+__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameRoutine_636000(_QWORD, unsigned __int64);
 __int64 GameRoutine_66b770(_QWORD*, __int64, _BYTE*, __int64*, __int64);
 __int64 GameRoutine_a535e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a53bc0(_QWORD, _QWORD);
@@ -70,6 +70,7 @@ unsigned __int64 Manager_6326c0(__int64* a1, __int64 a2);
 unsigned __int64 Manager_632780(__int64 a1);
 __int64 Manager_6328c0(__int64 a1, int a2);
 __int64 Manager_632a80(__int64 a1);
+__int64 fs_Manager_a51b80(__int64, __int64);
 __int64 Manager_ThreadExecutor_Unknown4(__int64 a1);
 __int64 Manager_ThreadExecutor_Unknown3(_QWORD* a1);
 _QWORD* fs_Manager_createFileAsync_fs_File_closure_CloneInto(_QWORD* result,
@@ -636,7 +637,7 @@ __int64 Manager_632a80(__int64 a1)
     do {
       v21 = *(_QWORD*)v20;
       v20 += 8;
-      GameRoutine_634d80(*(_QWORD*)(v21 + 8));
+      GameRoutine_634d80(*(_QWORD*)(v21 + 8), v21);
     } while (v20 != v6);
   }
   if (v5 != nullptr) {
@@ -2585,7 +2586,7 @@ __int64 fs_Manager_createFileAsync_fs_File(__int64 a1, __int64 a2)
   __int64 v20;
 
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                 (unsigned long long)(a2));
   nn_os_LockMutex(a1 + 4456),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -3645,7 +3646,8 @@ __int64 Manager_a4b6c0(_QWORD* a1, char a2)
     v100[1] = v30;
     v100[2] = v26;
     v114_.v114[0] = (unsigned __int64)"{}:/Msg/{}";
-    v114_.v114[1] = (unsigned __int64)"";
+    v114_.v114[1] =
+        (__typeof__(v114_.v114[1]))((const char*)v114_.v114[0] + 10);
     v114_.v116 = 0;
     v114_.v117 = 2;
     v108_.v109 = 2;
@@ -4712,156 +4714,7 @@ __attribute__((swiftcall)) void Manager_a50e90(PSEUDO_X8 x8_, __int64 a1,
 
 __int64 fs_Manager_createFileSync_msg_ProjectFile(__int64 a1)
 {
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  int v7;
-  int v8;
-  __int64 v9;
-  int v10;
-  __int64* v11;
-  __int64 v12;
-  __int64 v13;
-  _DWORD* v14;
-  unsigned int v15;
-  unsigned int v16;
-  _BYTE* v17;
-  unsigned __int64 v18;
-  __int64 v19;
-  _QWORD* v20;
-  unsigned __int64 v21;
-  unsigned __int64 v22;
-  __int64 v23;
-  __int64 v24;
-  unsigned __int64 v25;
-  bool v26;
-  unsigned __int64 v27;
-  __int64 v28;
-  unsigned __int64 v29;
-  __int64 v30;
-  __int64 v31;
-  __int64 v32;
-  char v34[48];
-
-  v4 = *msg_MessageManager_instance__ptr[0] + 14600;
-  v5 = *(_QWORD*)(a1 + 800);
-  v6 = a1;
-  v7 = *(_DWORD*)(v5 + 36);
-  if (v7 != -1) {
-    v8 = **(_DWORD**)(*(_QWORD*)(v5 + 24) + 24LL * v7);
-    if (v8 >= 1) {
-      v9 = v4;
-      v10 = 0;
-      v11 = (__int64*)fw_memory_g_heap_manager_ptr;
-      while (1) {
-        v13 = *(_QWORD*)(*(_QWORD*)(v6 + 800) + 24LL) +
-              24LL * *(int*)(*(_QWORD*)(v6 + 800) + 32LL);
-        v14 = *(_DWORD**)v13;
-        v15 = *(_DWORD*)(v13 + 12);
-        v16 = (8 * *v14) | 4;
-        if (v16 < v15) {
-          break;
-        }
-      LABEL_7:
-        if (++v10 == v8) {
-          goto LABEL_35;
-        }
-      }
-      while (1) {
-        v17 = (char*)v14 + v16;
-        v18 = (unsigned __int8)*v17;
-        if (*(_DWORD*)&v17[v18 + 1] == v10) {
-          break;
-        }
-        v16 += v18 + 5;
-        if (v16 >= v15) {
-          goto LABEL_7;
-        }
-      }
-      if (*v17 != 0) {
-        memcpy_alt1((__int64)v34, (__int64)v14 + v16 + 1, v18);
-      }
-      v19 = *v11;
-      v34[v18] = 0;
-      v20 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(v19, 48, 16, 0);
-      *v20 = 0;
-      v20[1] = 0;
-      v21 = strlen_alt1(v34);
-      if (v21 >= 0xFFFFFFFFFFFFFFF7LL) {
-        String_60a1d0();
-      }
-      v22 = v21;
-      if (v21 >= 0x17) {
-        if ((v21 | 7) == 0x17) {
-          v24 = 26;
-        }
-        else {
-          v24 = (v21 | 7) + 1;
-        }
-        v23 = fw_memory_HeapManager_Allocate_alt1(*v11, v24, 16, 0);
-        v20[3] = v22;
-        v20[4] = v23;
-        v20[2] = v24 | 1;
-      }
-      else {
-        v23 = (__int64)v20 + 17;
-        *((_BYTE*)v20 + 16) = 2 * v21;
-        if (v21 == 0) {
-        LABEL_23:
-          *(_BYTE*)(v23 + v22) = 0;
-          v20[5] = v6;
-          v25 = *((unsigned __int8*)v20 + 16);
-          v26 = (v25 & 1) == 0;
-          v27 = v25 >> 1;
-          if (v26) {
-            v28 = (__int64)v20 + 17;
-          }
-          else {
-            v28 = v20[4];
-          }
-          if (v26) {
-            v29 = v27;
-          }
-          else {
-            v29 = v20[3];
-          }
-          v20[1] = std___1___hash_memory_alt1(v28, v29);
-          v11 = &fw_memory_g_heap_manager;
-          if ((llvm_libcxx_21_libcxx_include___functional_a53bc0(v9 + 48,
-                                                                 (__int64)v20) &
-               1) == 0) {
-            if ((v20[2] & 1) != 0) {
-              v30 = v20[4];
-              if (v30 != 0) {
-                v31 = 128;
-                if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {
-                  v31 = 56;
-                }
-                nn_mem_StandardAllocator_Free_alt4(
-                    fw_memory_g_heap_manager + v31, v30);
-              }
-            }
-            v12 = 128;
-            if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {
-              v12 = 56;
-            }
-            nn_mem_StandardAllocator_Free_alt4(fw_memory_g_heap_manager + v12,
-                                               (__int64)v20);
-          }
-          goto LABEL_7;
-        }
-      }
-      memcpy_alt1(v23, (__int64)v34, v22);
-      goto LABEL_23;
-    }
-  }
-LABEL_35:
-  v32 = *(_QWORD*)(v6 + 8);
-  nn_os_LockMutex_alt1(v32 + 4456);
-  nn_os_AcquireWriteLock_alt1(v6 + 696);
-  *(_DWORD*)(v6 + 656) |= 4u;
-  nn_os_ReleaseWriteLock_alt1(v6 + 696);
-  return nn_os_UnlockMutex_alt2(v32 + 4456);
+  return fs_Manager_a51b80(*msg_MessageManager_instance__ptr[0] + 14600, a1);
 }
 
 __int64 Manager_a527c0(__int64 result, __int64 a2)
@@ -4901,8 +4754,7 @@ __int64 Manager_a527c0(__int64 result, __int64 a2)
   __int64 v35;
   __int64 v36;
   __int64 v37;
-  _QWORD v38[2];
-  char* v39;
+  _QWORD v38[3];
 
   if (a2 == 0) {
     return result;
@@ -5011,7 +4863,7 @@ LABEL_13:
     v29 = (char*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v30, 16, 0);
     v38[1] = v27;
-    v39 = v29;
+    v38[2] = (_QWORD)v29;
     v38[0] = v30 | 1;
   }
   else {
@@ -5025,12 +4877,12 @@ LABEL_13:
 LABEL_36:
   v29[v27] = 0;
   result = GameRoutine_7a8220(v3, v38);
-  if ((v38[0] & 1) != 0 && v39 != nullptr) {
+  if ((v38[0] & 1) != 0 && v38[2] != 0) {
     v31 = 128;
     if (*(_QWORD*)(*v28 + 200LL) == 0) {
       v31 = 56;
     }
-    result = nn_mem_StandardAllocator_Free_alt1(*v28 + v31, (_QWORD)(v39));
+    result = nn_mem_StandardAllocator_Free_alt1(*v28 + v31, v38[2]);
   }
   v32 = *v16;
   v33 = (__int64*)(v3 + 32);
@@ -5223,7 +5075,7 @@ __int64 fs_Manager_createFileAsync_fs_ElfFile(__int64 a1, __int64 a2)
   __int64 v20;
 
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                 (unsigned long long)(a2));
   nn_os_LockMutex(a1 + 4456),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -5706,8 +5558,11 @@ _QWORD* fs_Manager_createFileAsync_fs_GfxFile_closure_Invoke(__int64 a1,
   __int64 v9;
   __int64 v10;
   __int64* v11;
-  __int64 v13;
-  __int64 v14;
+  // The weak pointer 6313f0 reads, its object then its count.
+  struct {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
   int v15;
 
   v2 = *(_QWORD*)(a1 + 16);
@@ -5722,8 +5577,8 @@ _QWORD* fs_Manager_createFileAsync_fs_GfxFile_closure_Invoke(__int64 a1,
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
     v15 = 0;
-    v13 = v8;
-    v14 = v9;
+    v13_.v13 = v8;
+    v13_.v14 = v9;
     v10 = **(_QWORD**)(a1 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
@@ -5731,13 +5586,13 @@ _QWORD* fs_Manager_createFileAsync_fs_GfxFile_closure_Invoke(__int64 a1,
   else {
     v11 = *(__int64**)(a1 + 8);
     v15 = 0;
-    v13 = v8;
-    v14 = 0;
+    v13_.v13 = v8;
+    v13_.v14 = 0;
     v10 = *v11;
   }
-  GameRoutine_6313f0(v5, v2, v4, &v13, v10, &v15);
-  if (v14 != 0) {
-    std___1___shared_weak_count___release_weak(v14);
+  GameRoutine_6313f0(v5, v2, v4, &v13_.v13, v10, &v15);
+  if (v13_.v14 != 0) {
+    std___1___shared_weak_count___release_weak(v13_.v14);
   }
   *v7 = fs_GfxFile_vtable;
   if (v9 != 0) {
@@ -5873,8 +5728,11 @@ _QWORD* fs_Manager_createFileAsync_ui_Ui2dArcFile_closure_Invoke(__int64 a1,
   __int64 v9;
   __int64 v10;
   __int64* v11;
-  __int64 v13;
-  __int64 v14;
+  // The weak pointer 6313f0 reads, its object then its count.
+  struct {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
   int v15;
 
   v2 = *(_QWORD*)(a1 + 16);
@@ -5889,8 +5747,8 @@ _QWORD* fs_Manager_createFileAsync_ui_Ui2dArcFile_closure_Invoke(__int64 a1,
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
     v15 = 0;
-    v13 = v8;
-    v14 = v9;
+    v13_.v13 = v8;
+    v13_.v14 = v9;
     v10 = **(_QWORD**)(a1 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
@@ -5898,13 +5756,13 @@ _QWORD* fs_Manager_createFileAsync_ui_Ui2dArcFile_closure_Invoke(__int64 a1,
   else {
     v11 = *(__int64**)(a1 + 8);
     v15 = 0;
-    v13 = v8;
-    v14 = 0;
+    v13_.v13 = v8;
+    v13_.v14 = 0;
     v10 = *v11;
   }
-  GameRoutine_6313f0(v5, v2, v4, &v13, v10, &v15);
-  if (v14 != 0) {
-    std___1___shared_weak_count___release_weak(v14);
+  GameRoutine_6313f0(v5, v2, v4, &v13_.v13, v10, &v15);
+  if (v13_.v14 != 0) {
+    std___1___shared_weak_count___release_weak(v13_.v14);
   }
   *v7 = ui_Ui2dArcFile_vtable;
   if (v9 != 0) {
@@ -5919,7 +5777,7 @@ __int64 Manager_136a710(__int64 result, unsigned int a2)
 
   v2 = (_QWORD*)(result + 376LL * a2);
   if (*v2 != 0) {
-    result = GameRoutine_636000(*(_QWORD*)(*v2 + 8LL));
+    result = GameRoutine_636000(*(_QWORD*)(*v2 + 8LL), *v2);
     if (v2[31] == 0) {
       ArcResourceAccessor_573580(v2 + 1, *(_QWORD*)(*v2 + 592LL), ".", 0, 0, 0);
       LayoutArchive_5725c0(v2 + 2, *game_g_frame_clock_ptr[0] + 568);
@@ -5956,7 +5814,7 @@ __int64 fs_Manager_createFileAsync_ui_IconManager_Ui2dIconArcFile(__int64 a1,
   __int64 v20;
 
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                 (unsigned long long)(a2));
   nn_os_LockMutex_alt1(a1 + 4456),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -6268,7 +6126,7 @@ __int64 Manager_136ad70(__int64 a1, __int64 a2, int a3, unsigned int a4,
   v22_.v22[1] = 256;
   v26_.v27 = v26_.v26;
   v34_.v34[0] = "{}_{}";
-  v34_.v34[1] = "";
+  v34_.v34[1] = (__typeof__(v34_.v34[1]))((const char*)v34_.v34[0] + 5);
   v34_.v36 = 0;
   v34_.v37 = 2;
   v28_.v30 = (char*)v21;
@@ -6467,7 +6325,7 @@ __int64 Manager_136b110(__int64 a1, unsigned int a2, char* a3)
   v17_.v17[1] = 256;
   v21_.v22 = v21_.v21;
   v29_.v29[0] = "{}_{}";
-  v29_.v29[1] = "";
+  v29_.v29[1] = (__typeof__(v29_.v29[1]))((const char*)v29_.v29[0] + 5);
   v29_.v31 = 0;
   v29_.v32 = 2;
   v23_.v25 = v16;
@@ -6744,8 +6602,11 @@ fs_Manager_createFileAsync_ui_IconManager_Ui2dIconArcFile_closure_Invoke(
   __int64 v9;
   __int64 v10;
   __int64* v11;
-  __int64 v13;
-  __int64 v14;
+  // The weak pointer, its object then its control block.
+  struct {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
   int v15;
 
   v2 = *(_QWORD*)(a1 + 16);
@@ -6763,21 +6624,21 @@ fs_Manager_createFileAsync_ui_IconManager_Ui2dIconArcFile_closure_Invoke(
     v10 = **(_QWORD**)(a1 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
-    v13 = v8;
-    v14 = v9;
+    v13_.v13 = v8;
+    v13_.v14 = v9;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
   }
   else {
     v11 = *(__int64**)(a1 + 8);
     v15 = 0;
-    v13 = v8;
-    v14 = 0;
+    v13_.v13 = v8;
+    v13_.v14 = 0;
     v10 = *v11;
   }
-  GameRoutine_6313f0_alt1(v5, v2, v4, &v13, v10, &v15);
-  if (v14 != 0) {
-    std___1___shared_weak_count___release_weak(v14);
+  GameRoutine_6313f0_alt1(v5, v2, v4, &v13_.v13, v10, &v15);
+  if (v13_.v14 != 0) {
+    std___1___shared_weak_count___release_weak(v13_.v14);
   }
   *v7 = ui_Ui2dArcFile_vtable;
   if (v9 != 0) {
@@ -6817,7 +6678,7 @@ __int64 fs_Manager_createFileAsync_fs_BntxFile(__int64 a1, __int64 a2)
   __int64 v20;
 
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                 (unsigned long long)(a2));
   nn_os_LockMutex_alt1(a1 + 4456),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -6926,8 +6787,11 @@ _QWORD* fs_Manager_createFileAsync_fs_BntxFile_closure_Invoke(__int64 a1,
   __int64 v9;
   __int64 v10;
   __int64* v11;
-  __int64 v13;
-  __int64 v14;
+  // The weak pointer 6313f0 reads, its object then its count.
+  struct {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
   int v15;
 
   v2 = *(_QWORD*)(a1 + 16);
@@ -6945,21 +6809,21 @@ _QWORD* fs_Manager_createFileAsync_fs_BntxFile_closure_Invoke(__int64 a1,
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
     v15 = 0;
-    v13 = v8;
-    v14 = v9;
+    v13_.v13 = v8;
+    v13_.v14 = v9;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
   }
   else {
     v11 = *(__int64**)(a1 + 8);
     v15 = 0;
-    v13 = v8;
-    v14 = 0;
+    v13_.v13 = v8;
+    v13_.v14 = 0;
     v10 = *v11;
   }
-  GameRoutine_6313f0(v5, v2, v4, &v13, v10, &v15);
-  if (v14 != 0) {
-    std___1___shared_weak_count___release_weak(v14);
+  GameRoutine_6313f0(v5, v2, v4, &v13_.v13, v10, &v15);
+  if (v13_.v14 != 0) {
+    std___1___shared_weak_count___release_weak(v13_.v14);
   }
   *v7 = fs_GfxFile_vtable;
   if (v9 != 0) {
@@ -7305,8 +7169,11 @@ _QWORD* fs_Manager_createFileAsync_fs_ShaderFile_closure_Invoke(__int64 a1,
   __int64 v9;
   __int64 v10;
   __int64* v11;
-  __int64 v13;
-  __int64 v14;
+  // The weak pointer 6313f0 reads, its object then its count.
+  struct {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
   int v15;
 
   v2 = *(_QWORD*)(a1 + 16);
@@ -7324,21 +7191,21 @@ _QWORD* fs_Manager_createFileAsync_fs_ShaderFile_closure_Invoke(__int64 a1,
     v10 = **(_QWORD**)(a1 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
-    v13 = v8;
-    v14 = v9;
+    v13_.v13 = v8;
+    v13_.v14 = v9;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
   }
   else {
     v11 = *(__int64**)(a1 + 8);
     v15 = 0;
-    v13 = v8;
-    v14 = 0;
+    v13_.v13 = v8;
+    v13_.v14 = 0;
     v10 = *v11;
   }
-  GameRoutine_6313f0(v5, v2, v4, &v13, v10, &v15);
-  if (v14 != 0) {
-    std___1___shared_weak_count___release_weak(v14);
+  GameRoutine_6313f0(v5, v2, v4, &v13_.v13, v10, &v15);
+  if (v13_.v14 != 0) {
+    std___1___shared_weak_count___release_weak(v13_.v14);
   }
   *v7 = fs_GfxFile_vtable;
   if (v9 != 0) {
@@ -7365,8 +7232,11 @@ _QWORD* fs_Manager_createFileAsync_fs_ResFile_closure_Invoke(__int64 a1,
   __int64 v10;
   __int64* v11;
   __int64* v12;
-  __int64 v14;
-  __int64 v15;
+  // The weak pointer 6313f0 reads, its object then its count.
+  struct {
+    __int64 v14;
+    __int64 v15;
+  } v14_;
   int v16;
 
   v2 = *(_QWORD*)(a1 + 16);
@@ -7384,21 +7254,21 @@ _QWORD* fs_Manager_createFileAsync_fs_ResFile_closure_Invoke(__int64 a1,
     v10 = **(_QWORD**)(a1 + 8);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
-    v14 = v8;
-    v15 = v9;
+    v14_.v14 = v8;
+    v14_.v15 = v9;
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                               memory_order_relaxed);
   }
   else {
     v11 = *(__int64**)(a1 + 8);
     v16 = 0;
-    v14 = v8;
-    v15 = 0;
+    v14_.v14 = v8;
+    v14_.v15 = 0;
     v10 = *v11;
   }
-  GameRoutine_6313f0(v5, v2, v4, &v14, v10, &v16);
-  if (v15 != 0) {
-    std___1___shared_weak_count___release_weak(v15);
+  GameRoutine_6313f0(v5, v2, v4, &v14_.v14, v10, &v16);
+  if (v14_.v15 != 0) {
+    std___1___shared_weak_count___release_weak(v14_.v15);
   }
   *v7 = fs_GfxFile_vtable;
   if (v9 != 0) {
@@ -7526,7 +7396,7 @@ __int64 fs_Manager_createFileAsync_fs_PropertyFile(__int64 a1, __int64 a2)
   __int64 v20;
 
   v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+                 (unsigned long long)(a2));
   nn_os_LockMutex_alt1(a1 + 4456),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

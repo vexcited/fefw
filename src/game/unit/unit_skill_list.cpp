@@ -7,18 +7,6 @@ namespace game {
 
 namespace {
 
-// The link of a skill row lists the skill sets that enable or block it.
-struct SkillLink {
-  uint8_t unknown_00_[0x320];
-  std::vector<Unit::SkillList> required;
-  std::vector<Unit::SkillList> blocked;
-  // Checked against a second list, such as the skills of a partner.
-  std::vector<Unit::SkillList> partner_required;
-  std::vector<Unit::SkillList> partner_blocked;
-  uint8_t unknown_380_[0xe2];
-  uint8_t mode;
-};
-
 struct JobRow : RowReader<JobData> {};
 
 struct SkillRowEx : SkillRow {
@@ -327,7 +315,7 @@ bool Unit::SkillList::Replace(const SkillKey& from, const SkillKey& to) {
 
 // Bit masks of the kinds and categories in the list skip the search.
 int Unit::SkillList::FindKind(uint8_t kind) const {
-  if ((static_cast<uint16_t>(unknown_50_[0]) >> kind & 1) == 0) {
+  if ((kinds >> kind & 1) == 0) {
     return -1;
   }
 
@@ -340,7 +328,7 @@ int Unit::SkillList::FindKind(uint8_t kind) const {
 }
 
 int Unit::SkillList::FindCategory(uint8_t category) const {
-  if ((unknown_50_[1] >> category & 1) == 0) {
+  if ((categories >> category & 1) == 0) {
     return -1;
   }
 

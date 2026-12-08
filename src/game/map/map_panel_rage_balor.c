@@ -560,31 +560,33 @@ __int64 game_map_MapPanelRageBalor_UpdateRage_lambda0_Invoke_feb2a0(__int64 a1,
   __int64 v4;
   __int64 result;
   __int64 v6;
-  _QWORD v7[4];
-  _QWORD* v8;
   __int64 v9;
+  struct {
+    _QWORD v7[4];
+    _QWORD* v8;
+  } __attribute__((aligned(16))) v7_;
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *(_QWORD*)(a1 + 16);
   v4 = *a2;
-  v7[0] = GameData_1ffed50;
-  v7[1] = &v9;
-  v8 = v7;
+  v7_.v7[0] = GameData_1ffed50;
+  v7_.v7[1] = &v9;
+  v7_.v8 = v7_.v7;
   v9 = v4;
-  v7[2] = v2;
-  v7[3] = v3;
-  (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v4 + 744LL))(v4, v7);
-  result = (__int64)v8;
-  if (v8 == v7) {
+  v7_.v7[2] = v2;
+  v7_.v7[3] = v3;
+  (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v4 + 744LL))(v4, v7_.v7);
+  result = (__int64)v7_.v8;
+  if (v7_.v8 == v7_.v7) {
     v6 = 32;
   }
   else {
-    if (v8 == nullptr) {
+    if (v7_.v8 == nullptr) {
       return result;
     }
     v6 = 40;
   }
-  return (*(__int64 (**)(__int64))(*v8 + v6))((__int64)v8);
+  return (*(__int64 (**)(__int64))(*v7_.v8 + v6))((__int64)v7_.v8);
 }
 
 _BYTE* game_map_MapPanelRageBalor_UpdateRage_lambda0_Invoke_feb430(__int64 a1,
