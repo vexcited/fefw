@@ -31620,10 +31620,10 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 77ad30,36,verified,src/nnmusl/nnmusl_threads_rand48.cpp,tss_set
 77ad60,32,verified,src/nnmusl/unplaced.c,nnmusl_77ad60
 77ad80,32,verified,src/nnmusl/nnmusl_libc_misc.cpp,__tm_to_tzname
-77ada0,116,verified,src/musl/src/time/strftime_impl.c,__strftime_fmt_1
+77ada0,116,verified,src/musl/src/time/strftime.c,__strftime_fmt_1
 77b320,308,verified,src/musl/src/time/strftime.c,week_num
 77b500,156,verified,src/musl/src/time/strftime.c,strftime_l
-77b810,80,verified,src/musl/src/time/strftime.c,strftime
+77b810,80,disputed,src/musl/src/time/strftime.c,strftime
 77b860,4,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,getpid
 77b870,64,verified,src/musl/src/fenv/__flt_rounds.c,__flt_rounds
 77b8b0,20,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,fesetround
@@ -31649,7 +31649,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7827e0,268,verified,src/musl/src/regex/regcomp.c,tre_stack_push_int
 782900,264,verified,src/musl/src/regex/regcomp.c,tre_stack_push_voidptr
 782a20,780,verified,src/musl/src/regex/regcomp.c,parse_atom
-783b00,180,verified,src/musl/src/regex/regcomp_impl.c,tre_ast_new_iter
+783b00,180,verified,src/musl/src/regex/regcomp.c,tre_ast_new_iter
 783bc0,24,verified,src/musl/src/regex/regcomp.c,tre_compare_lit
 783be0,284,verified,src/musl/src/regex/regcomp.c,tre_add_tag_left
 783d00,284,verified,src/musl/src/regex/regcomp.c,tre_add_tag_right
@@ -31764,7 +31764,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 791110,88,verified,src/musl/src/complex/ctanl.c,ctanl
 791170,12,verified,src/musl/src/crypt/crypt.c,crypt
 791180,376,verified,src/musl/src/crypt/unplaced_2.c,musl_src_crypt_791180
-791330,148,verified,src/musl/src/crypt/crypt_blowfish_impl.c,BF_crypt
+791330,148,verified,src/musl/src/crypt/crypt_blowfish.c,BF_crypt
 791840,336,verified,src/musl/src/crypt/crypt_blowfish.c,BF_set_key
 791990,192,verified,src/musl/src/crypt/crypt_blowfish.c,BF_decode
 791e20,912,verified,src/musl/src/crypt/crypt_blowfish.c,BF_encrypt
@@ -31895,7 +31895,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 79acb0,920,verified,src/musl/src/locale/newlocale_impl.c,newlocale
 79b050,68,verified,src/musl/src/locale/pleval.c,__pleval
 79b0a0,140,verified,src/musl/src/locale/pleval.c,evalexpr
-79b160,348,verified,src/musl/src/locale/pleval_impl.c,evalbinop
+79b160,348,verified,src/musl/src/locale/pleval.c,evalbinop
 79b3c0,320,verified,src/musl/src/locale/pleval.c,evalprim
 79b550,4,verified,src/musl/src/locale/strcoll.c,strcoll_l
 79b560,52,verified,src/nnmusl/nnmusl_collate.cpp,strcoll
@@ -32076,7 +32076,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7a2c80,132,verified,src/musl/src/stdio/vdprintf.c,vdprintf
 7a3970,68,verified,src/musl/src/stdio/vprintf.c,vprintf
 7a39c0,224,verified,src/musl/src/stdio/vsnprintf.c,vsnprintf
-7a3ab0,172,verified,src/musl/src/stdio/vsnprintf_impl.c,sn_write
+7a3ab0,172,verified,src/musl/src/stdio/vsnprintf.c,sn_write
 7a3b60,64,verified,src/musl/src/stdio/vsprintf.c,vsprintf
 7a3ba0,132,verified,src/musl/src/stdio/vsscanf.c,vsscanf
 7a3c30,136,verified,src/nn/unnamed/s005_0.c,SdkHr_7a3c30
@@ -32228,7 +32228,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7ab840,120,verified,src/musl/src/math/ilogbf.c,ilogbf
 7ab900,96,disputed,src/musl/src/math/ilogbl.c,ilogbl
 7aba20,304,verified,src/musl/src/math/j0.c,j0
-7abb50,588,verified,src/musl/src/math/j0_impl.c,common
+7abb50,588,verified,src/musl/src/math/j0.c,common
 7abdc0,564,verified,src/nnmusl/math/j0.c,y0
 7ac000,324,verified,src/musl/src/math/j0f.c,j0f
 7ac150,620,verified,src/musl/src/math/unplaced_2.c,musl_src_math_7ac150
@@ -32355,7 +32355,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b6920,32,verified,src/nnmusl/nnmusl_math_ld.c,erfcl
 7b6940,112,verified,src/musl/src/math/exp10.c,pow10
 7b69f0,116,verified,src/musl/src/math/exp10f.c,pow10f
-7b6ab0,208,verified,src/musl/src/math/exp10l_impl.c,pow10l
+7b6ab0,208,verified,src/musl/src/math/exp10l.c,pow10l
 7b6b80,172,verified,src/nnmusl/math/exp2f.c,exp2f
 7b6c30,696,verified,src/musl/src/math/exp2l.c,exp2l
 7b6f10,32,verified,src/nnmusl/nnmusl_math_ld.c,expl
@@ -32366,10 +32366,10 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b7030,20,verified,src/musl/src/math/finitef.c,finitef
 7b7050,292,verified,src/musl/src/math/floorl.c,floorl
 7b7180,1048,verified,src/musl/src/math/fmal.c,fmal
-7b75a0,280,verified,src/musl/src/math/fmal_impl.c,dd_mul
-7b76c0,104,verified,src/musl/src/math/fmal_impl.c,fmal_7b76c0
-7b7730,176,verified,src/musl/src/math/fmal_impl.c,add_adjusted
-7b77e0,224,verified,src/musl/src/math/fmal_impl.c,add_and_denormalize
+7b75a0,280,verified,src/musl/src/math/fmal.c,dd_mul
+7b76c0,104,verified,src/musl/src/math/fmal.c,dd_add
+7b7730,176,verified,src/musl/src/math/fmal.c,add_adjusted
+7b77e0,224,verified,src/musl/src/math/fmal.c,add_and_denormalize
 7b78c0,152,verified,src/musl/src/math/fmaxl.c,fmaxl
 7b7960,156,verified,src/musl/src/math/fminl.c,fminl
 7b7a00,368,verified,src/musl/src/math/fmod.c,fmod
@@ -32422,7 +32422,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b9a80,632,verified,src/musl/src/math/remquo.c,remquo
 7b9d20,600,verified,src/musl/src/math/remquof.c,remquof
 7ba3e0,172,verified,src/musl/src/math/rintl.c,rintl
-7ba490,332,verified,src/musl/src/math/roundl_impl.c,roundl
+7ba490,332,verified,src/musl/src/math/roundl.c,roundl
 7ba5e0,128,verified,src/musl/src/math/scalb.c,scalb
 7ba700,128,verified,src/musl/src/math/scalbf.c,scalbf
 7ba820,28,verified,src/musl/src/math/scalbln.c,scalbln
