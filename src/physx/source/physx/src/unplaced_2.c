@@ -5,8 +5,7 @@
 _DWORD* physx_PxTempAllocator_allocate(__int64, __int64, __int64, unsigned int);
 extern _UNKNOWN* GameData_2135580;
 extern __int64 (**computeStaticWorldAABB_ptr_ptr)();
-float getSQGlobalPose(__int64, int32x4_t*, __int64, float32x4_t, double, double,
-                      float32x4_t, double, double, float32x4_t);
+float getSQGlobalPose(__int64, int32x4_t*, __int64);
 void physx_Gu_computeBounds(__int64, __int64, int32x4_t*, long double,
                             long double, double, long double);
 void physx_PxTempAllocator_deallocate(__int64, __int64);
@@ -377,8 +376,7 @@ void physx_source_physx_src_2ed6a0(__int64 a1, __int64 a2, __int64 a3,
                    v35 = COERCE_AS(__typeof__(v35),
                                    PSEUDO_REGISTER(double, "d2", "=w"));
           }
-          getSQGlobalPose((__int64)v76_.v76, (int32x4_t*)v28, a3 + v22, v36,
-                          LANES128(v34).n128_f64[0], v35, v31, a11, a12, a13),
+          getSQGlobalPose((__int64)v76_.v76, (int32x4_t*)v28, a3 + v22),
               v31 = COERCE_AS(__typeof__(v31),
                               PSEUDO_REGISTER(__n128, "v3", "=w")),
               v35 = COERCE_AS(__typeof__(v35),

@@ -9,7 +9,7 @@ __int64 _ZN2ui14LayoutAccessor11SetPriorityEi(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
-__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD, double);
+__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 float task_618640(_QWORD, float, float, float, float);
 __int64 Dir_70df40(_QWORD, _QWORD);
 __int64 game_character_1084940(__int64 result, char, float);

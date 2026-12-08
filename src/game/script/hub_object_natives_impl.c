@@ -16,7 +16,7 @@ __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
-__int64 wld_Crc32(_QWORD, _QWORD, _QWORD, float, float);
+__int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212d308;
 extern __int64 (*GameData_1fe20f0[])();
 extern __int64 (*game_hub_ObjectControllerDone_vtable[])();

@@ -11,7 +11,7 @@ __int64
 _ZN5physx7PxArrayIjNS_21PxReflectionAllocatorIjEEE8recreateEj(__int64 result,
                                                               unsigned int);
 __int64 PxGetBroadcastAllocator(_BYTE*);
-__int64 midPhaseQuery(__int64, __int64, __int64, __int64, double);
+__int64 midPhaseQuery(__int64, __int64, __int64, __int64);
 __int64 physx_Gu_PCMCapsuleVsMeshContactGeneration_processTriangle_4e0c50(
     float32x4_t*, unsigned int, float32x4_t*, float32x2_t*, char, __int64,
     __int64);
@@ -1315,7 +1315,7 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
     v178[3] = v160 + v51;
     v178[4] = v157 + v54;
     midPhaseQuery((__int64)v185, (__int64)a2, (__int64)v178,
-                  (__int64)&v179_.v179, v59);
+                  (__int64)&v179_.v179);
     v60 = (unsigned int)v179_.v180;
     if ((_DWORD)v179_.v180 == 0 || (unsigned int)(v179_.v180 + 31) < 0x20) {
       goto LABEL_78;

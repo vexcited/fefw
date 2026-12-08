@@ -47,7 +47,7 @@ __int64 game_9903e0(_QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 game_UnitItemList_Sort(__int64, unsigned int, int);
-__int64 game_UnitPool_Get(_QWORD, long double);
+__int64 game_UnitPool_Get(_QWORD);
 __int64 game_Unit_RemoveItem(__int64, unsigned int);
 bool GameHr_7ca050(__int64, int, int, unsigned __int8);
 extern _QWORD game_g_shared_system_skills_ptr;

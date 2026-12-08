@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__n128 snd_Fade_CtrlTypeAHDSR_CtrlTypeAHDSR_10d3b0(_QWORD, long double);
+__n128 snd_Fade_CtrlTypeAHDSR_CtrlTypeAHDSR_10d3b0(_QWORD);
 __n128 snd_Fade_Fade_10ca00(_QWORD, float, float);
 extern __int64 GameData_212e2d8;
 void Obj_126230(__int64 a1);
@@ -50,7 +50,7 @@ void Obj_126230(__int64 a1)
   *(_QWORD*)(a1 + 3544) = 0;
   *(_QWORD*)(a1 + 3536) = 0;
   *(_QWORD*)(a1 + 3528) = 0;
-  snd_Fade_CtrlTypeAHDSR_CtrlTypeAHDSR_10d3b0(a1 + 3552, v3);
+  snd_Fade_CtrlTypeAHDSR_CtrlTypeAHDSR_10d3b0(a1 + 3552);
   *(_QWORD*)(a1 + 3672) = 1065353216;
   snd_Fade_Fade_10ca00(a1 + 3680, 0.0, 0.0);
   snd_Fade_Fade_10ca00(a1 + 3880, 0.0, 0.0);

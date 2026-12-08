@@ -23,7 +23,7 @@ __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 bool UnitItem_6e8e50(unsigned __int16*, __int64);
 __int64 GameRoutine_6e8e50_wide(unsigned __int16*,
                                 __int64) __asm__("UnitItem_6e8e50");
-__int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD);
 __int64 GameHr_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcMapSeqTargetSelect_78e5d0(_QWORD);
 __int64 MapInfo_825040(_QWORD, _QWORD);

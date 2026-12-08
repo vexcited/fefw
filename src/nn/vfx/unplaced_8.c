@@ -4,7 +4,7 @@
 
 __int64 GameHr_5c02d0(_QWORD, _QWORD);
 __int64 GameHr_5df100(_QWORD, _QWORD);
-__int64 _Z15GameStub_5df110v(_QWORD, long double, long double);
+__int64 _Z15GameStub_5df110v(_QWORD);
 __int64 SuperStripeSystem_5d0320(float, __int64, __int64, __int64, __int64,
                                  __int64);
 extern __int64* GameData_21364f0[4];
@@ -143,7 +143,7 @@ void nn_vfx_5d0a40(__int64 a1, __int64 a2)
       v8 = v30;
     } while (v3 != 0);
   LABEL_21:
-    _Z15GameStub_5df110v(a2 + 1960, v7, v14);
+    _Z15GameStub_5df110v(a2 + 1960);
   }
 }
 

@@ -209,7 +209,7 @@ __int64 Unit_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game4Unit9EquipItemEi(_QWORD, _QWORD);
 __int64 _ZNK4game4Unit8GetParamERKhi(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_6e9fa0(void);
-__int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD);
 __int64 _ZN4game8UnitPool4FindERKPKNS_10PersonDataERKNS_9ForceMaskE(_QWORD,
                                                                     _QWORD);
 __int64
@@ -7476,7 +7476,7 @@ _BYTE* GameHr_7398c0(__int64 a1)
   v3 = GameData_212cfd0[0];
   result = (_BYTE*)(*GameData_212cfd0[0] + 8);
   if (*result != 0) {
-    result = (_BYTE*)_ZN4game8UnitPool3GetERKh(result, a2);
+    result = (_BYTE*)_ZN4game8UnitPool3GetERKh(result);
     if (result != nullptr) {
       v5 = result;
       if ((Mind_744480(*v3) & 1) != 0) {

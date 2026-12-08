@@ -27,8 +27,7 @@ __attribute__((swiftcall)) void
         PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 float physx_Dy_solveStaticConstraint(__int64, float*, float*, float*, _DWORD*,
                                      __int128*, char, __int64, float, float,
-                                     long double, double, double, double,
-                                     long double, char);
+                                     char);
 float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
     __int64 a1, char a2, char a3, char a4, float a5, float a6, long double a7,
     double a8);
@@ -1099,7 +1098,7 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
       physx_Dy_solveStaticConstraint(
           *(_QWORD*)(a1 + 1248) + ((unsigned __int64)v60 << 6), v135,
           (float*)&v127_.v127, (float*)&v131_.v131, v58, v59, a3 & 1, a1 + v61,
-          v22, v29, a7, a8, a9, a10, a11, v62);
+          v22, v29, v62);
       --v56;
       v60 = v63;
     } while (v56 != 0);
@@ -1120,7 +1119,7 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
       physx_Dy_solveStaticConstraint(
           *(_QWORD*)(a1 + 1232) + ((unsigned __int64)v68 << 6), v135,
           (float*)&v127_.v127, (float*)&v131_.v131, v65, v66, a3 & 1, a1 + v67,
-          v22, v29, a7, a8, a9, a10, a11, (a2 ^ 1) & 1);
+          v22, v29, (a2 ^ 1) & 1);
       --v64;
       v68 = v69;
     } while (v64 != 0);

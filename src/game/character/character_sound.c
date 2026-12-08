@@ -54,7 +54,7 @@ extern __int64 GameData_22336e0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21d92e0;
-float snd_getDefineValue(_QWORD, long double);
+float snd_getDefineValue(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) String_60a230(_QWORD);
 __attribute__((swiftcall)) void

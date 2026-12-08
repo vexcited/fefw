@@ -26,8 +26,7 @@ __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
-__int64 game_UnitPool_Get_alt1(_QWORD,
-                               long double) __asm__("game_UnitPool_Get");
+__int64 game_UnitPool_Get_alt1(_QWORD) __asm__("game_UnitPool_Get");
 __int64 game_Unit_CanSwitchMount(_QWORD);
 __int64 game_Unit_EquipFirstWeapon(_QWORD);
 __int64 game_Unit_EquipItem_6d8f40(_QWORD, _QWORD);
@@ -676,7 +675,7 @@ __int64 Mind_744480(__int64 a1, long double a2)
     v2 = *(_QWORD*)(a1 + 12688);
   }
   if (*(_BYTE*)(a1 + 8) != 0) {
-    v6 = game_UnitPool_Get_alt1(a1 + 8, a2);
+    v6 = game_UnitPool_Get_alt1(a1 + 8);
     if (v6 != 0) {
       v7 = *(_DWORD*)(a1 + 28);
       v8 = v6;
@@ -929,7 +928,7 @@ __int64 Mind_744b00(__int64 a1)
 
   v2 = (_BYTE*)(a1 + 8);
   if (*(_BYTE*)(a1 + 8) != 0) {
-    result = game_UnitPool_Get_alt1(a1 + 8, a2);
+    result = game_UnitPool_Get_alt1(a1 + 8);
     if (result == 0) {
       return result;
     }
@@ -1046,13 +1045,13 @@ __int64 Mind_744b00(__int64 a1)
     LABEL_47:
       if (*v2 != 0) {
         v31 = *(_BYTE*)(v5 - 40);
-        v32 = game_UnitPool_Get_alt1(v2, v17);
+        v32 = game_UnitPool_Get_alt1(v2);
         if ((v31 & 0xFE) == 0xC && v32 != 0) {
           game_Unit_ToggleMount(v32);
         }
         if (*v2 != 0) {
           v35 = *(_QWORD*)(v5 - 16);
-          v36 = game_UnitPool_Get_alt1(v2, v33);
+          v36 = game_UnitPool_Get_alt1(v2);
           if (v35 != 0) {
             v38 = v36;
             if (v36 != 0) {
@@ -1068,7 +1067,7 @@ __int64 Mind_744b00(__int64 a1)
           }
           if (*v2 != 0) {
             v42 = *(_QWORD*)(v5 - 24);
-            v43 = game_UnitPool_Get_alt1(v2, v37);
+            v43 = game_UnitPool_Get_alt1(v2);
             if (v43 != 0) {
               v44 = v43;
               if (v42 != 0) {
@@ -2860,7 +2859,7 @@ __int64 Mind_746c60(__int64 a1, char a2)
     return 0;
   }
   v6 = a1;
-  result = game_UnitPool_Get_alt1(v4, a3);
+  result = game_UnitPool_Get_alt1(v4);
   if (result != 0) {
     if (GameData_21cf840 == 0) {
       return 0;

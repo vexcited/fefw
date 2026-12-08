@@ -205,7 +205,7 @@ __int64 GameHr_102e7c0(_QWORD);
 void __attribute__((noreturn)) GameRoutine_102f250(_QWORD);
 __int64 _ZN3snd4FadeC2EPKc(_QWORD, _QWORD);
 __int64 _ZN3snd4FadeD2Ev(_QWORD);
-__int64 _ZN4game4gmap7SpotMgr8FindSpotEPKNS_12GmapSpotDataE(long double);
+__int64 _ZN4game4gmap7SpotMgr8FindSpotEPKNS_12GmapSpotDataE(void);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 GameHr_16247c0(__int64, int, char);
 __int64 game_menu_1789cf0(_QWORD);

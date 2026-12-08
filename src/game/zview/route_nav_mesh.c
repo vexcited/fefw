@@ -31,7 +31,7 @@ __int64 dtNavMeshQuery_findStraightPath(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                         _DWORD);
 __int64 dtTileCache_addBoxObstacle(_QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 dtTileCache_addObstacle(_QWORD, _QWORD, _QWORD, float, float);
-__int64 dtTileCache_update(_QWORD, _QWORD, _QWORD, double);
+__int64 dtTileCache_update(_QWORD, _QWORD, _QWORD);
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);

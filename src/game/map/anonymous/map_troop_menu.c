@@ -35,8 +35,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
 __int64 GameRoutine_1593d90(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
-__int64 game_UnitPool_Count_alt1(_QWORD,
-                                 long double) __asm__("game_UnitPool_Count");
+__int64 game_UnitPool_Count_alt1(_QWORD) __asm__("game_UnitPool_Count");
 __int64 game_gameui_1593c60(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 std___1___shared_weak_count___release_weak();

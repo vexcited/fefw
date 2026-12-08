@@ -70,7 +70,7 @@ __int64
     _ZN5physx2Dy24FeatherstoneArticulation12saveVelocityEPS1_PNS_2Cm14SpatialVectorFE(
         _QWORD, _QWORD);
 __int64 _ZN5physx2Dy24FeatherstoneArticulation28writebackInternalConstraintsEb(
-    _QWORD, _QWORD, float);
+    _QWORD, _QWORD);
 float GameHr_3328d0(__int64, unsigned int, unsigned int, char, float, float,
                     float, float);
 __int64 _ZN5physx2Sc9RigidCoreC2ENS_11PxActorType4EnumE(_QWORD, int);

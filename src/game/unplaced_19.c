@@ -67,7 +67,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameHr_5766a0(__int64, const char*);
 __int64 GameHr_5df100(__int64, unsigned int);
-__int64 _Z15GameStub_5df110v(_QWORD, long double);
+__int64 _Z15GameStub_5df110v(_QWORD);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 GameHr_64be60();
 __int64 GameHr_6c3980(__int64 result, __int64);
@@ -840,7 +840,7 @@ __int64 game_5dbbc0(__int64 result, float32x4_t* a2)
       v25 = v14 != 0;
       v27 = v14 == 0 && v22 > 1 && !v21;
       if (!v27 && (v14 < 1 || v362 < 3)) {
-        return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8], v10);
+        return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8]);
       }
       v29 = (unsigned int)(v362 - 1);
       v356 = (__typeof__(v356)){0};
@@ -1798,8 +1798,7 @@ __int64 game_5dbbc0(__int64 result, float32x4_t* a2)
                   v283 = v65;
                 LABEL_210:
                   if (v362 <= 1) {
-                    return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8],
-                                                v10);
+                    return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8]);
                   }
                   v357 = (__typeof__(v357)){0};
                   v356 = (__typeof__(v356)){0};
@@ -1918,8 +1917,7 @@ __int64 game_5dbbc0(__int64 result, float32x4_t* a2)
                           __typeof__(v335),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
                     }
-                    return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8],
-                                                v10);
+                    return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8]);
                   }
                   v324 = (__typeof__(v324)){0};
                   v325 = *(int*)(v358 + 8 * v11 - 12);
@@ -1986,8 +1984,8 @@ __int64 game_5dbbc0(__int64 result, float32x4_t* a2)
                       *(float*)(v337 + 28) = v338;
                       *(float*)(v337 + 108) = v338;
                       *v4 += 2;
-                      return _Z15GameStub_5df110v(&LANES128(a2[122]).n128_i8[8],
-                                                  v10);
+                      return _Z15GameStub_5df110v(
+                          &LANES128(a2[122]).n128_i8[8]);
                     }
                     LANES128(v330).n128_u64[0] =
                         *v327 | ((unsigned __int64)*v328 << 32);

@@ -58,8 +58,7 @@ __int64 UnitActor_81ba20(_QWORD);
 __int64 VTarget_779120(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD*, unsigned int*);
-__int64 game_UnitPool_Get_alt1(_QWORD,
-                               long double) __asm__("game_UnitPool_Get");
+__int64 game_UnitPool_Get_alt1(_QWORD) __asm__("game_UnitPool_Get");
 __int64 game_Unit_UpdateHpState(__int64);
 __int64 game_map_752480(unsigned int, unsigned int, char);
 __int64 game_menu_anonymous_ProcMouseGuide_ProcMouseGuide(__int64, char, int);

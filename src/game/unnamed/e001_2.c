@@ -17,7 +17,7 @@ extern __int64 GameData_21caab0;
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 GameHr_6b6860(__int64);
 __int64 GameHr_6b6ee0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 _ZN4game8UnitPool3GetERKh(_QWORD, long double);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD);
 __int64 GameHr_71e5c0(_QWORD);
 __int64 Image_72a260(_QWORD);
 __int64 Image_72b4a0(_QWORD);

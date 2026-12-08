@@ -2126,7 +2126,7 @@ __int64
     _ZN11dtTileCache4initEPK17dtTileCacheParamsP16dtTileCacheAllocP21dtTileCacheCompressorP22dtTileCacheMeshProcess(
         _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN11dtTileCache7addTileEPhihPj(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 _ZN11dtTileCache6updateEfP9dtNavMeshPb(_QWORD, _QWORD, _QWORD, double);
+__int64 _ZN11dtTileCache6updateEfP9dtNavMeshPb(_QWORD, _QWORD, _QWORD);
 __int64 _ZN11dtTileCache16buildNavMeshTileEjP9dtNavMesh(_QWORD);
 __int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD);
@@ -5904,7 +5904,7 @@ __int64 GameHr_fe7900(__int64 result, float a2)
   if (v4[4] != 0 && v4[3] != 0) {
     _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v4 + 40);
     *(float*)&v7 = a2;
-    _ZN11dtTileCache6updateEfP9dtNavMeshPb(v4[3], v4[4], 0, v7);
+    _ZN11dtTileCache6updateEfP9dtNavMeshPb(v4[3], v4[4], 0);
     return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v4 + 40);
   }
   return result;

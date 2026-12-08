@@ -89,7 +89,7 @@ __int64 LayoutAccessor_1563030(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_15636c0(_QWORD, _QWORD, _QWORD, float);
-__int64 game_sound_Stop(_QWORD, long double);
+__int64 game_sound_Stop(_QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_stop_ffc40(_QWORD, _QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
@@ -507,7 +507,7 @@ __int64 CmdBtlCombatWindow_17c1f00(__int64 result, long double a2)
               *(_DWORD*)(v2 + 324) == *(_DWORD*)(v2 + 328) &&
               *(_DWORD*)(v2 + 312) == *(_DWORD*)(v2 + 316)) {
             if ((*(_BYTE*)(v2 + 349) & 1) == 0) {
-              game_sound_Stop(v2 + 280, a2);
+              game_sound_Stop(v2 + 280);
             }
             v8 = (__int64*)(v2 + 356);
             v9 = 0x400000000LL;

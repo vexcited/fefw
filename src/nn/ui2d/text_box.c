@@ -91,8 +91,7 @@ void TextBox_59d960(__int64 a1, __int64 a2, float a3);
 float TextBox_59de80(unsigned __int64 result, float* a2, __int64 a3);
 _QWORD* GameHr_5664a0(_QWORD* result, int*, unsigned __int64, int);
 _QWORD* GameHr_567ea0(_QWORD* result, int*, unsigned __int64, int);
-__int64 GameRoutine_55c5f0_alt1(_QWORD,
-                                long double) __asm__("_Z15GameStub_55c5f0v");
+__int64 GameRoutine_55c5f0_alt1(_QWORD) __asm__("_Z15GameStub_55c5f0v");
 __int64 LayoutPaneFactory_59f870(__int64*, unsigned int, __int64);
 __int64 Pane_58e740(__int64 result, __int64, __int64, char);
 __int64 TextBox_55c5e0(__int64 result);
@@ -1177,7 +1176,7 @@ void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4)
               unsigned int,
               (float)(GameHr_566d50((__int64)&v18_.v18, v9, v10))));
         }
-        GameRoutine_55c5f0_alt1(&v18_.v18, v11);
+        GameRoutine_55c5f0_alt1(&v18_.v18);
         if ((*((_WORD*)a1 + 138) & 0x80) != 0) {
           TextBox_59c560((unsigned __int64)a1, v18_.v29);
         }
@@ -1216,7 +1215,7 @@ void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4)
               unsigned int,
               (float)(GameHr_568750((__int64)&v18_.v18, v13, v14))));
         }
-        GameRoutine_55c5f0_alt1(&v18_.v18, v15);
+        GameRoutine_55c5f0_alt1(&v18_.v18);
         if ((*((_WORD*)a1 + 138) & 0x80) != 0) {
           TextBox_59c8e0((unsigned __int64)a1, v18_.v29);
         }

@@ -20,8 +20,7 @@ __int64 MapUtil_753570(int, int);
 __int64 MapUtil_753570_alt1(_QWORD, _QWORD) __asm__("MapUtil_753570");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
-__int64 game_UnitPool_Get_alt1(_QWORD,
-                               long double) __asm__("game_UnitPool_Get");
+__int64 game_UnitPool_Get_alt1(_QWORD) __asm__("game_UnitPool_Get");
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1b47d78;

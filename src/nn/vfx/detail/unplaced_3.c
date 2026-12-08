@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_5df100(_QWORD, _QWORD);
-__int64 _Z15GameStub_5df110v(_QWORD, long double, long double);
+__int64 _Z15GameStub_5df110v(_QWORD);
 void StripeSystem_5caa80(float, float, __int64, __int64, __int64, __int64);
 extern __int128 GameData_1a83610;
 float32x4_t game_5c05c0(float32x4_t*, float32x2_t*, float32x4_t*, float);
@@ -499,8 +499,7 @@ LABEL_33:
   }
 LABEL_35:
   if (v86 < 2) {
-    return _Z15GameStub_5df110v(*(_QWORD*)(a2 + 16) + 1960LL,
-                                *(long double*)&v58, v38);
+    return _Z15GameStub_5df110v(*(_QWORD*)(a2 + 16) + 1960LL);
   }
   v101 = *(float32x4_t**)(LANES128(a3[5]).n128_u64[1] + 48);
   v102 = (float32x4_t*)LANES128(v101[3]).n128_u64[0];
@@ -673,8 +672,7 @@ LABEL_44:
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
-  return _Z15GameStub_5df110v(*(_QWORD*)(a2 + 16) + 1960LL, *(long double*)&v58,
-                              v38);
+  return _Z15GameStub_5df110v(*(_QWORD*)(a2 + 16) + 1960LL);
 }
 
 #pragma GCC visibility pop

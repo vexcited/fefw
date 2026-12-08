@@ -66,7 +66,7 @@ extern __int64* as_g_script_manager_ptr;
 extern __int64* game_sound_g_game_sound_ptr[5];
 extern int GameData_21d92dc;
 extern int GameData_21fa960;
-float snd_getDefineValue(_QWORD, float);
+float snd_getDefineValue(_QWORD);
 __int64 ProcMapSeq_Destructor(__int64 a1);
 __int64 ProcMapSeq_Unknown12(__int64 result);
 __int64 ProcMapSeq_Unknown20(__int64 a1, __int64 a2);
@@ -259,8 +259,7 @@ LABEL_23:
     if (*(_DWORD*)(v19 + 2752) == 1 && *(int*)(v19 + 2480) >= 1) {
       v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
           unsigned int,
-          (float)(snd_getDefineValue("SetVolume_SE_Bmap_FootStep", 1.0) /
-                  100.0)));
+          (float)(snd_getDefineValue("SetVolume_SE_Bmap_FootStep") / 100.0)));
     }
     snd_startSlotVolume_100b50(&GameData_21fa960, v29, COERCE_AS(float, v20));
     snd_Fade_Destroy_Fade(v29);

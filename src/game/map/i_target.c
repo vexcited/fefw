@@ -12,8 +12,7 @@ __int64 Unit_6c9cf0(_QWORD, _QWORD);
 __int64 Unit_6cbdc0(_QWORD*, _DWORD*, unsigned __int16*, int);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Get(_QWORD);
-__int64 game_UnitPool_Get_alt1(_QWORD,
-                               long double) __asm__("game_UnitPool_Get");
+__int64 game_UnitPool_Get_alt1(_QWORD) __asm__("game_UnitPool_Get");
 __int64 game_Unit_GetJob(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -390,7 +389,7 @@ _QWORD* ITarget_773300(__int64 a1)
   if (v4 == 0) {
     return nullptr;
   }
-  result = (_QWORD*)game_UnitPool_Get_alt1(v3, a2);
+  result = (_QWORD*)game_UnitPool_Get_alt1(v3);
   if (result == nullptr) {
     return result;
   }

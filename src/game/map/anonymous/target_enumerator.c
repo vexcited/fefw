@@ -120,8 +120,7 @@ __int64 ITarget_775580(_BYTE*, char*, __int64);
 __int64 MapUtil_753920(_QWORD, _QWORD, _QWORD);
 bool UnitSkillList_843de0(_DWORD*, __int64, __int64);
 __int64 Unit_6c9cf0_alt1(__int64, __int64) __asm__("Unit_6c9cf0");
-__int64 game_UnitPool_Get_alt2(_QWORD,
-                               long double) __asm__("game_UnitPool_Get");
+__int64 game_UnitPool_Get_alt2(_QWORD) __asm__("game_UnitPool_Get");
 __int64 game_Unit_GetMaxPollution(_QWORD*);
 __int64 game_Unit_GetParam(__int64, __int64, __int64);
 __int64 game_Unit_IsFriend(__int64, __int64);

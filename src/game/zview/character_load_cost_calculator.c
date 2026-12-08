@@ -12,7 +12,7 @@ __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 wld_Crc32(_QWORD, _QWORD, _QWORD, double);
+__int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* GameData_212df10;
 extern int* GameData_212df08;
 float CharacterLoadCostCalculator_170f460(__int64 a1);

@@ -8,7 +8,7 @@ __int64 _Z15GameStub_5b3d60mjm(__int64, unsigned int, __int64);
 __int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
 __int64 _Z15GameStub_5c02c0v(const char*, ...);
 __int64 GameHr_5df100(__int64, unsigned int);
-__int64 _Z15GameStub_5df110v(_QWORD, long double, long double);
+__int64 _Z15GameStub_5df110v(_QWORD);
 __int64 GameHr_5fcc40(__int64, int, int, int);
 __int64 GameHr_5fdcb0(__int64 result, int);
 __int64 GameHr_5fdce0(__int64 result, unsigned int);
@@ -1044,7 +1044,7 @@ void StripeSystem_5cb940(__int64 a1, __int64 a2)
       }
       v10 = v15;
     } while (v3 != 0);
-    _Z15GameStub_5df110v(a2 + 1960, v7, v8),
+    _Z15GameStub_5df110v(a2 + 1960),
         v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
   }
 }

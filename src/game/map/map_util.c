@@ -150,8 +150,7 @@ __int64 Image_72a260(__int64);
 __int64 Mind_743fc0(_QWORD, _QWORD);
 __int64 UnitActor_81ab40(_QWORD, float, float);
 __int64 Unit_6cd120(_QWORD, _QWORD, _QWORD);
-__int64 game_UnitPool_Get_alt1(_QWORD,
-                               long double) __asm__("game_UnitPool_Get");
+__int64 game_UnitPool_Get_alt1(_QWORD) __asm__("game_UnitPool_Get");
 __int64 game_map_Mind_UpdateSubTarget(__int64 result);
 __int64 math_Vec3_Angle_alt1(_QWORD, _QWORD) __asm__("math_Vec3_Angle");
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -3953,7 +3952,7 @@ __int64 MapUtil_75f320(__int64 a1)
   if (*(_BYTE*)result == 0) {
     return result;
   }
-  result = game_UnitPool_Get_alt1(result, a2);
+  result = game_UnitPool_Get_alt1(result);
   if (result == 0) {
     return result;
   }
