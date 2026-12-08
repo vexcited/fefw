@@ -1032,8 +1032,7 @@ void FieldActor_1801f00(__int64 a1, _QWORD* a2)
     __int64 v105;
     __int64 v106;
     __int16 v107;
-  } v91_;
-  struct {
+    char gap258_[22];
     __int16 v108;
     char gap282_[6];
     __int64 v109;
@@ -1041,7 +1040,8 @@ void FieldActor_1801f00(__int64 a1, _QWORD* a2)
     __int16 v111;
     char gap306_[22];
     __int16 v112;
-  } v108_;
+    char gap330_[22];
+  } v91_;
 
   v4 = *a2;
   v3 = a2[1];
@@ -1102,9 +1102,9 @@ void FieldActor_1801f00(__int64 a1, _QWORD* a2)
   v19 = *(_QWORD*)GameData_212c540;
   v18 = *((_QWORD*)GameData_212c540 + 1);
   v91_.v107 = 0;
-  v108_.v108 = 0;
-  v108_.v111 = 0;
-  v108_.v112 = 0;
+  v91_.v108 = 0;
+  v91_.v111 = 0;
+  v91_.v112 = 0;
   v91_.v105 = v19;
   v91_.v106 = v18;
   v20 = *(unsigned __int8*)v16;
@@ -1324,13 +1324,13 @@ LABEL_93:
     v91_.v100 = 1;
   }
   v91_.v99 = 1021;
-  if ((v108_.v108 & 1) != 0) {
-    v108_.v109 = 8;
-    v52 = v108_.v110;
+  if ((v91_.v108 & 1) != 0) {
+    v91_.v109 = 8;
+    v52 = v91_.v110;
   }
   else {
-    v52 = (char*)&v108_.v108 + 1;
-    LOBYTE(v108_.v108) = 16;
+    v52 = (char*)&v91_.v108 + 1;
+    LOBYTE(v91_.v108) = 16;
   }
   strcpy(v52, "CutScene");
   v53 = a2[1];
