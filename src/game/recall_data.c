@@ -302,9 +302,11 @@ __int64 game_RecallData_SetAlreadyReadImpl(__int64 a1, __int64 a2)
                         }
                         v21 = v80;
                         if (v80 != nullptr) {
-                          (*(void (**)(_QWORD*, __int64))(*v80 + 48LL))(
-                              v80,
-                              *(_QWORD*)(v48 + 176) + 40LL * *((int*)v49 + 6));
+                          (*(void (**)(_QWORD*, __int64, __int64))(
+                              *v80 + 48LL))(v80,
+                                            *(_QWORD*)(v48 + 176) +
+                                                40LL * *((int*)v49 + 6),
+                                            v57[3]);
                           break;
                         }
                       LABEL_165:
@@ -442,8 +444,8 @@ __int64 game_RecallData_SetAlreadyReadImpl(__int64 a1, __int64 a2)
       if (v80 == nullptr) {
         goto LABEL_165;
       }
-      (*(void (**)(_QWORD*, __int64))(*v80 + 48LL))(
-          v80, *(_QWORD*)(v9 + 176) + 40LL * *((int*)v10 + 6));
+      (*(void (**)(_QWORD*, __int64, __int64))(*v80 + 48LL))(
+          v80, *(_QWORD*)(v9 + 176) + 40LL * *((int*)v10 + 6), v18[3]);
     }
   LABEL_7:
     v10 = (__int64**)*v10;

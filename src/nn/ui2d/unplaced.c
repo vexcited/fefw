@@ -32,8 +32,6 @@ float acosf(float);
 float powf(float, float);
 float cosf(float);
 void* LayoutEx_579130(void* result, void*, __int64);
-void GameRoutine_6a48();
-void GameRoutine_ea44();
 __int64 nn_ui2d_575420(__int64 a1, __int64 a2);
 __int64 nn_ui2d_5756e0_alt1(__int64 a1, _BYTE* a2, __int64 a3, __int64 a4,
                             __int64 a5, __int64 a6, __int64 a7,
@@ -1016,7 +1014,7 @@ int* nn_ui2d_5a0280(int* result, int* a2, __int64 a3,
       v20 = 59980;
       v21 = 27212;
       v22 = 59976;
-      result = (_DWORD*)&GameRoutine_6a48;
+      result = (_DWORD*)0x6A48;
       v23 = 59972;
       v24 = 27204;
       v25 = 59968;
@@ -1457,7 +1455,7 @@ int* nn_ui2d_5a0c60(int* result, int* a2, __int64 a3,
       v21 = 27212;
       v22 = 59976;
       v23 = 27208;
-      result = (_DWORD*)&GameRoutine_ea44;
+      result = (_DWORD*)0xEA44;
       v24 = 27204;
       v25 = 59968;
       v26 = 27200;

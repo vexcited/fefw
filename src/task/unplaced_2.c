@@ -17,7 +17,6 @@ extern __int128 GameData_1a82d20;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void GameRoutine_358c();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void std___1_locale_Destroy_locale(__int64);
@@ -165,7 +164,7 @@ LABEL_12:
   v35_.v37 = 0;
   v35_.v38 = 3;
   v32[2] = v25;
-  v32[3] = (_QWORD*)(&GameRoutine_358c + 1);
+  v32[3] = (_QWORD*)0x358D;
   v32[0] = v26_.v26;
   v32[1] = (_QWORD*)(((_UNKNOWN*)0x0LL) + 3);
   GameRoutine_6380e0((__int64)v35_.v35, v32);

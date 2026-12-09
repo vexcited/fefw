@@ -2262,62 +2262,66 @@ void game_telop_17cc6d0(__int64* a1, __int64 a2)
   unsigned __int64 v6;
   _QWORD* v7;
   struct {
-    __int64 v8[3];
-    int v9;
-    char gap36_[4];
-    __int64 v10;
-    __int64 v11;
-    __int16 v12;
-    char gap58_[6];
-    __int64 v13;
-    __int64 v14;
-    _QWORD v15[2];
-    __int16 v16;
-  } v8_;
-  _WORD v17[12];
-  struct {
-    _BYTE v18[51];
-    char gap195_[1];
-    int v19;
-  } v18_;
-  struct {
-    _DWORD v20[8];
-    __int16 v21;
-  } v20_;
+    struct {
+      __int64 v8[3];
+      int v9;
+      char gap36_[4];
+      __int64 v10;
+      __int64 v11;
+      __int16 v12;
+      char gap58_[6];
+      __int64 v13;
+      __int64 v14;
+      _QWORD v15[2];
+      __int16 v16;
+    } v8_;
+    char gap60_[16];
+    _WORD v17[12];
+    struct {
+      _BYTE v18[51];
+      char gap195_[1];
+      int v19;
+    } v18_;
+    struct {
+      _DWORD v20[8];
+      __int16 v21;
+    } v20_;
+    char gape4_[20];
+  } r_;
 
   v3 = *(const char**)(a2 + 8);
-  v8_.v9 = 0;
-  v8_.v8[1] = 0;
-  v8_.v8[2] = 0;
-  v8_.v12 = 15;
-  v8_.v10 = 0;
-  v8_.v11 = 0;
-  v8_.v16 = 0;
-  v17[0] = 0;
-  v8_.v13 = 0;
-  v8_.v14 = 0;
-  v8_.v15[0] = 0;
-  *(_QWORD*)((char*)v8_.v15 + 7) = 0;
-  memset(v18_.v18, 0, sizeof(v18_.v18));
-  LOWORD(v20_.v20[0]) = 0;
-  v20_.v20[6] = 0;
-  v20_.v21 = 0;
-  v18_.v19 = -1;
-  LODWORD(v8_.v8[0]) = 5;
-  GameRoutine_60a020((__int64)v20_.v20, v3);
-  GameRoutine_60a020((__int64)v17, "MID_Sys_Result_Msg_SendTransport");
+  r_.v8_.v9 = 0;
+  r_.v8_.v8[1] = 0;
+  r_.v8_.v8[2] = 0;
+  r_.v8_.v12 = 15;
+  r_.v8_.v10 = 0;
+  r_.v8_.v11 = 0;
+  r_.v8_.v16 = 0;
+  r_.v17[0] = 0;
+  r_.v8_.v13 = 0;
+  r_.v8_.v14 = 0;
+  r_.v8_.v15[0] = 0;
+  *(_QWORD*)((char*)r_.v8_.v15 + 7) = 0;
+  memset(r_.v18_.v18, 0, sizeof(r_.v18_.v18));
+  LOWORD(r_.v20_.v20[0]) = 0;
+  r_.v20_.v20[6] = 0;
+  r_.v20_.v21 = 0;
+  r_.v18_.v19 = -1;
+  LODWORD(r_.v8_.v8[0]) = 5;
+  GameRoutine_60a020((__int64)r_.v20_.v20, v3);
+  GameRoutine_60a020((__int64)r_.v17, "MID_Sys_Result_Msg_SendTransport");
   v5 = (const char*)GameHr_6ed030(a2);
-  GameRoutine_60a020((__int64)v18_.v18, v5);
+  GameRoutine_60a020((__int64)r_.v18_.v18, v5);
   v6 = a1[206];
   if (v6 >= a1[207]) {
-    v7 = TelopParts_17cd840(a1 + 205, v8_.v8);
+    v7 = TelopParts_17cd840(a1 + 205, r_.v8_.v8);
   }
   else {
-    TelopParts_17cdaa0((_QWORD*)a1[206], v8_.v8);
+    TelopParts_17cdaa0((_QWORD*)a1[206], r_.v8_.v8);
     v7 = (_QWORD*)(v6 + 248);
   }
   a1[206] = (__int64)v7;
-  TelopParts_17cbd60((__int64)v8_.v8);
+  TelopParts_17cbd60((__int64)r_.v8_.v8);
 }
 
 #pragma GCC visibility pop

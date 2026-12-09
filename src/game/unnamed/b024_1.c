@@ -2115,60 +2115,63 @@ void GameHr_17ccb10(__int64* a1, const char* a2, int a3, const char* a4)
   _QWORD* v7;
   __int64 v8;
   struct {
-    __int64 v9[3];
-    int v10;
-    char gap36_[4];
-    __int64 v11;
-    __int64 v12;
-    __int16 v13;
-    char gap58_[6];
-    __int64 v14;
-    __int64 v15;
-    _QWORD v16[2];
-  } v9_;
-  _WORD v17[12];
-  struct {
-    _WORD v18[38];
-    int v19;
-    __int16 v20;
-    char gap202_[22];
-    int v21;
-    char gap228_[4];
-    __int16 v22;
-  } v18_;
+    struct {
+      __int64 v9[3];
+      int v10;
+      char gap36_[4];
+      __int64 v11;
+      __int64 v12;
+      __int16 v13;
+      char gap58_[6];
+      __int64 v14;
+      __int64 v15;
+      _QWORD v16[2];
+    } v9_;
+    _WORD v17[12];
+    struct {
+      _WORD v18[38];
+      int v19;
+      __int16 v20;
+      char gap202_[22];
+      int v21;
+      char gap228_[4];
+      __int16 v22;
+    } v18_;
+    char gape4_[20];
+  } r_;
 
-  v9_.v10 = 0;
-  v9_.v9[1] = 0;
-  v9_.v9[2] = 0;
-  v9_.v13 = 15;
-  v9_.v11 = 0;
-  v9_.v12 = 0;
-  v17[0] = 0;
-  v18_.v18[0] = 0;
-  v9_.v14 = 0;
-  v9_.v15 = 0;
-  v9_.v16[0] = 0;
-  *(_QWORD*)((char*)v9_.v16 + 7) = 0;
-  __builtin_memset(&v18_.v18[12], 0, 51);
-  v18_.v20 = 0;
-  v18_.v21 = 0;
-  v18_.v22 = 0;
-  v18_.v19 = -1;
-  LODWORD(v9_.v9[0]) = 8;
-  GameRoutine_60a020_alt1((__int64)v17, a2);
-  GameRoutine_60a020_alt1((__int64)v18_.v18, a4);
+  r_.v9_.v10 = 0;
+  r_.v9_.v9[1] = 0;
+  r_.v9_.v9[2] = 0;
+  r_.v9_.v13 = 15;
+  r_.v9_.v11 = 0;
+  r_.v9_.v12 = 0;
+  r_.v17[0] = 0;
+  r_.v18_.v18[0] = 0;
+  r_.v9_.v14 = 0;
+  r_.v9_.v15 = 0;
+  r_.v9_.v16[0] = 0;
+  *(_QWORD*)((char*)r_.v9_.v16 + 7) = 0;
+  __builtin_memset(&r_.v18_.v18[12], 0, 51);
+  r_.v18_.v20 = 0;
+  r_.v18_.v21 = 0;
+  r_.v18_.v22 = 0;
+  r_.v18_.v19 = -1;
+  LODWORD(r_.v9_.v9[0]) = 8;
+  GameRoutine_60a020_alt1((__int64)r_.v17, a2);
+  GameRoutine_60a020_alt1((__int64)r_.v18_.v18, a4);
   v7 = (_QWORD*)a1[206];
-  v18_.v21 = a3;
-  v18_.v18[36] = 257;
+  r_.v18_.v21 = a3;
+  r_.v18_.v18[36] = 257;
   if ((unsigned __int64)v7 >= a1[207]) {
-    v8 = TelopParts_17cd840(a1 + 205, (__int64)v9_.v9);
+    v8 = TelopParts_17cd840(a1 + 205, (__int64)r_.v9_.v9);
   }
   else {
-    TelopParts_17cdaa0(v7, v9_.v9);
+    TelopParts_17cdaa0(v7, r_.v9_.v9);
     v8 = (__int64)(v7 + 31);
   }
   a1[206] = v8;
-  TelopParts_17cbd60((__int64)v9_.v9);
+  TelopParts_17cbd60((__int64)r_.v9_.v9);
 }
 
 __int64 GameHr_17ccc20(__int64 result, char a2, char a3)

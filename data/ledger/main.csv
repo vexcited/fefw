@@ -77130,10 +77130,10 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 176df00,1220,verified,src/game/telop/unplaced_5.c,game_telop_176df00
 176e3e0,116,verified,src/game/telop/telop_results.cpp,_ZN4game5telop17TelopNoticeNewJob9Unknown56Ev
 176e460,952,verified,src/game/telop/telop_subquest_result.c,game_telop_TelopSubquestResult_CreateBind
-176e820,232,verified,src/game/telop/unplaced_14.c,game_telop_176e820
+176e820,256,verified,src/game/telop/unplaced_14.c,game_telop_176e820
 176e920,112,verified,src/game/telop/telop_results.cpp,_ZN4game5telop19TelopSubquestResult9Unknown56Ev
 176e9a0,1544,verified,src/game/telop/telop_subquest_result.c,TelopSubquestResult_Unknown57
-176f020,1864,verified,src/game/telop/unplaced_14.c,game_telop_176f020
+176f020,1932,verified,src/game/telop/unplaced_14.c,game_telop_176f020
 176f810,112,verified,src/game/telop/telop_results.cpp,_ZN4game5telop20TelopSidestoryResult9Unknown56Ev
 176f880,812,verified,src/game/telop/telop_sidestory_result.c,TelopSidestoryResult_Unknown57
 176fc00,1132,verified,src/game/telop/unplaced_14.c,game_telop_176fc00
@@ -78541,7 +78541,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17b4ce0,16,verified,src/game/menu/unit_troop_sequence.cpp,_ZN4game4menu26InventoryUnitTroopSequence9Unknown46Ev
 17b4d00,552,verified,src/game/unnamed/b024_1.c,GameHr_17b4d00
 17b5050,372,verified,src/game/unnamed/b024_0.c,GameHr_17b5050
-17b51e0,668,verified,src/game/unnamed/b024_1.c,GameHr_17b51e0
+17b51e0,692,verified,src/game/unnamed/b024_1.c,GameHr_17b51e0
 17b55e0,208,verified,src/game/menu/unit_troop_sequence.cpp,_ZN4game4menu26InventoryUnitTroopSequenceD0Ev
 17b56b0,12,verified,src/game/menu/unit_troop_sequence.cpp,_ZN4game4menu26InventoryUnitTroopSequence13ImplUnknown03Ev
 17b56c0,12,verified,src/game/menu/unit_troop_sequence.cpp,_ZN4game4menu26InventoryUnitTroopSequence13ImplUnknown05Ev
@@ -79927,7 +79927,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17ff8a0,416,verified,src/game/cutscene/character_actor.c,CharacterActor_17ff8a0
 17ffa60,392,verified,src/game/cutscene/unplaced.c,game_cutscene_17ffa60
 17ffbf0,212,verified,src/game/cutscene/unplaced.c,game_cutscene_17ffbf0
-17ffcd0,276,verified,src/game/unnamed/b024_1.c,GameHr_17ffcd0
+17ffcd0,372,verified,src/game/unnamed/b024_1.c,GameHr_17ffcd0
 17ffe50,96,verified,src/game/cutscene/unplaced.c,game_cutscene_17ffe50
 17ffec0,352,verified,src/game/cutscene/unplaced_2.c,game_cutscene_17ffec0
 1800020,352,verified,src/game/cutscene/unplaced_2.c,game_cutscene_1800020
