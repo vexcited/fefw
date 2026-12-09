@@ -1876,7 +1876,7 @@ f4860,624,verified,src/snd/data/unplaced.c,snd_data_f4860
 f4ae0,100,verified,src/game/unnamed/b000_0.c,GameHr_f4ae0
 f4b50,100,verified,src/game/unnamed/b000_0.c,GameHr_f4b50
 f4bc0,68,verified,src/game/unnamed/b000_0.c,GameHr_f4bc0
-f4c20,308,verified,src/snd/data/unplaced.c,snd_data_f4c20
+f4c20,580,verified,src/snd/data/unplaced.c,snd_data_f4c20
 f5690,176,verified,src/game/unnamed/b000_0.c,GameHr_f5690
 f5740,124,verified,src/game/unnamed/b000_0.c,GameHr_f5740
 f57c0,140,verified,src/game/unnamed/b000_0.c,GameHr_f57c0
@@ -30485,7 +30485,7 @@ a19a80,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 a19aa0,632,verified,src/game/templates/hash_table.cpp,_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj22EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm
 a19d40,344,verified,src/game/game_global_skill.c,GameGlobalSkill_Destructor
 a19ea0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xa19ea0
-a19f00,2484,verified,src/memory/unplaced_5.c,memory_a19f00
+a19f00,2564,verified,src/memory/unplaced_5.c,memory_a19f00
 a1b100,228,verified,src/snd/voice_root_registry_impl.c,VoiceRootRegistry_a1b100
 a1b200,332,verified,src/game/unnamed/b008_1.c,GameHr_a1b200
 a1b360,216,verified,src/snd/unplaced_2.c,snd_a1b360
@@ -48743,7 +48743,7 @@ fd56c0,48,verified,src/game/unnamed/b014_0.c,GameHr_fd56c0
 fd5700,396,verified,src/game/telop/telop_facility_open_impl.c,TelopFacilityOpen_fd5700
 fd58a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 fd58c0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-fd58e0,2420,verified,src/game/unplaced_4.c,game_fd58e0
+fd58e0,2464,verified,src/game/unplaced_4.c,game_fd58e0
 fd6b40,620,verified,src/game/unnamed/b014_0.c,GameHr_fd6b40
 fd6db0,436,verified,src/game/unnamed/b014_0.c,GameHr_fd6db0
 fd6f70,564,verified,src/game/unnamed/b014_0.c,GameHr_fd6f70
@@ -85329,7 +85329,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1905ba0,648,verified,src/game/unnamed/b026_0.c,GameHr_1905ba0
 1905e40,1084,verified,src/game/unnamed/b026_0.c,GameHr_1905e40
 1906290,260,verified,src/ui/text/text_selector.c,TextSelector_Unknown2
-19063a0,2044,verified,src/ui/text/text_selector.c,TextSelector_19063a0
+19063a0,2332,verified,src/ui/text/text_selector.c,TextSelector_19063a0
 1907320,56,verified,src/ui/text/text_selector.c,TextSelector_Destructor
 1907360,112,verified,src/ui/text/text_selector.c,TextSelector_Unknown4
 19073e0,1868,verified,src/ui/text/text_selector.c,TextSelector_19073e0
