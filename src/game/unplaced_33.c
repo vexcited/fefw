@@ -90,7 +90,9 @@ __attribute__((swiftcall)) void game_111df40(PSEUDO_X8 x8_, __int64 a1,
   __int128 v76;
   int8x16_t v77;
   __int64 v78;
-  struct {
+  // One record in the original frame, the probe record of 11182e0 at +0x30
+  // keeps its 8 byte word at +0x44 and its result index at +0x68.
+  struct __attribute__((packed, aligned(16))) {
     int8x16_t v79;
     char gap16_[12];
     float v80;
@@ -105,8 +107,8 @@ __attribute__((swiftcall)) void game_111df40(PSEUDO_X8 x8_, __int64 a1,
     __int64 v89;
     __int64 v90;
     __int64 v91;
+    __int64 v92;
   } f_;
-  __int64 v92;
 
   v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s0", "=w"));
   v4 = a1 + 32;
@@ -321,12 +323,12 @@ __attribute__((swiftcall)) void game_111df40(PSEUDO_X8 x8_, __int64 a1,
       f_.v89 = 0;
       f_.v90 = 0;
       f_.v91 = 0;
-      v92 = 0;
+      f_.v92 = 0;
       *((_QWORD*)&v76 + 1) = LODWORD(v75);
       f_.v85 = v76;
       game_character_11182e0(&f_.v85),
           v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s0", "=w"));
-      v77 = *(int8x16_t*)(f_.v89 + 48LL * (int)v92);
+      v77 = *(int8x16_t*)(f_.v89 + 48LL * (int)f_.v92);
       f_.v90 = f_.v89;
       f_.v79 = v77;
       v78 = 128;
