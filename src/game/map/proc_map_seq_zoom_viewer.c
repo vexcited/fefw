@@ -17,7 +17,7 @@ __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155ea30(_QWORD);
 __int64 MapInfo_825790(_QWORD*);
 __int64 MapUnitInfo_182aaa0(_QWORD, _QWORD);
-__int64 TrickEntity_7d1480(_QWORD, long double);
+__int64 TrickEntity_7d1480(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -196,15 +196,17 @@ __int64 game_map_ProcMapSeqZoomViewer_ViewerZoomIn(__int64 a1)
   _QWORD* v26;
   _QWORD* v27;
   _QWORD* v28;
-  long double v29;
   __int64 v30;
   _QWORD* v31;
   struct {
     _QWORD v33[4];
     _QWORD* v34;
   } v33_;
-  _QWORD* v35;
-  _QWORD* v36;
+  // The shared_ptr handed to 10784f0, its control word follows the pointer.
+  struct {
+    _QWORD* v35;
+    _QWORD* v36;
+  } v35_;
   // One record in the original frame.
   struct __attribute__((packed, aligned(16))) {
     _QWORD v37[48];
@@ -446,12 +448,12 @@ LABEL_42:
   *v26 = GameData_212d3c8[0] + 2;
   v26[1] = 0;
   CharacterAppearance_10735d0(v26 + 3);
-  v35 = v27;
-  v36 = v28;
+  v35_.v35 = v27;
+  v35_.v36 = v28;
   game_character_CharacterAppearance_Setup(v27, v37_.v37);
   v33_.v33[0] = GameData_1ffb888;
   v33_.v34 = v33_.v33;
-  *(_QWORD*)(a1 + 232) = GameHr_10784f0(&v35, 0x2000, v33_.v33);
+  *(_QWORD*)(a1 + 232) = GameHr_10784f0(&v35_.v35, 0x2000, v33_.v33);
   if (v33_.v34 == v33_.v33) {
     v30 = 32;
   LABEL_49:
@@ -461,13 +463,14 @@ LABEL_42:
     v30 = 40;
     goto LABEL_49;
   }
-  v31 = v36;
-  if (v36 != nullptr && atomic_fetch_add((atomic_ullong* volatile)(v36 + 1),
-                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+  v31 = v35_.v36;
+  if (v35_.v36 != nullptr &&
+      atomic_fetch_add((atomic_ullong* volatile)(v35_.v36 + 1),
+                       0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(_QWORD*))(*v31 + 16LL))(v31);
-    *(__n128*)&v29 = std___1___shared_weak_count___release_weak(v31);
+    std___1___shared_weak_count___release_weak(v31);
   }
-  return TrickEntity_7d1480(v37_.v37, v29);
+  return TrickEntity_7d1480((_QWORD)v37_.v37);
 }
 
 void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
