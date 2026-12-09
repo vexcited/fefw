@@ -528,6 +528,7 @@ __int64 MapUnitCommandSkillMenu_15be0e0(__int64 a1, char a2)
     char gap104_[8];
     __int64 v53;
     __int64 v54;
+    char gap128_[8];
   } v48_;
 
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;

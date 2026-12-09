@@ -203,12 +203,19 @@ LABEL_10:
         return 0;
       }
       v23 = *(__int64**)(a5 + 32);
+      f_.v44 = 0;
+      f_.v50 = 0;
+      f_.v48 = 0;
+      f_.v45 = a3;
+      f_.v46 = a4;
+      f_.v49 = -1;
+      f_.v47 = 9;
       if (v23 == nullptr) {
         goto LABEL_61;
       }
       v34 = *v23;
     LABEL_40:
-      (*(void (**)(__int64))(v34 + 48))((__int64)v23);
+      (*(void (**)(__int64, char*))(v34 + 48))((__int64)v23, &f_.v44);
       return 1;
     }
   }

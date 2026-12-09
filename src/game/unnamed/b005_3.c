@@ -737,7 +737,7 @@ __int64 GameHr_77d760(__int64 a1, int* a2, int a3, int a4, __int64 a5, int a6,
       LABEL_173:
         v117 = *v54;
       LABEL_195:
-        (*(void (**)(__int64))(v117 + 48))((__int64)v54),
+        (*(void (**)(__int64, char*))(v117 + 48))((__int64)v54, &v141_.v137),
             v54 = COERCE_AS(__typeof__(v54),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
         LOBYTE(v23) = 1;

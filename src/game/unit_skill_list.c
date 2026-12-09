@@ -2460,7 +2460,8 @@ __int64 game_UnitSkillList_EachIndirectSkill_lambda0_Invoke(__int64 a1,
       _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)result,
                                                        a2, a3);
     }
-    return (*(__int64 (**)(__int64))(*(_QWORD*)result + 48LL))(result);
+    return (*(__int64 (**)(__int64, _DWORD*))(*(_QWORD*)result + 48LL))(result,
+                                                                        a2);
   }
   return result;
 }
