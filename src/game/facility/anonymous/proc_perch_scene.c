@@ -2824,7 +2824,6 @@ __int64 ProcPerchScene_15efd70(__int64 a1)
 
 unsigned __int64 ProcPerchScene_15f0160()
 {
-  _QWORD handle[2];
   unsigned __int64 result;
   unsigned __int64 v1;
   unsigned __int64 v3;
@@ -2886,7 +2885,7 @@ unsigned __int64 ProcPerchScene_15f0160()
                   v10 = *(_QWORD*)(v9 + 32);
                   if (v10 != 0) {
                     snd_Fade_Fade_10c830_alt1((__int64)v13, 0x0.0p+0f);
-                    snd_play_ff2d0_alt1((void*)(handle), v10, v10, (__int64)v13,
+                    snd_play_ff2d0_alt1((void*)(&v11_.v11), v10, v10, (__int64)v13,
                                         0, 0x10001u, 0, 0x0.0p+0f,
                                         0x1.0000000000000p+0f);
                     snd_Fade_Destroy_Fade_alt1(v13);

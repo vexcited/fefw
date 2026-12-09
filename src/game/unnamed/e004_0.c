@@ -5965,7 +5965,6 @@ __int64 GameHr_e4cbb0(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   __int64 v4;
   __int64 v5;
   struct {
@@ -5989,7 +5988,7 @@ __int64 GameHr_e4cbb0(__int64 a1, __int64 a2)
   }
   if (v5 != 0) {
     snd_Fade_Fade_10c830((__int64)v9, 0x0.0p+0f);
-    snd_play_ff2d0((void*)(handle), v5, v5, (__int64)v9, 0, 0x10001u, 0,
+    snd_play_ff2d0((void*)(&v7_.v7), v5, v5, (__int64)v9, 0, 0x10001u, 0,
                    0x0.0p+0f, 0x1.0000000000000p+0f);
     snd_Fade_Destroy_Fade(v9);
   }

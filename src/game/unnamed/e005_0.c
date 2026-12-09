@@ -3473,14 +3473,13 @@ LABEL_3:
 
 void GameHr_10009e0(__int64 a1)
 {
-  _QWORD handle[2];
   char v2[15];
   _BYTE v3[16];
   _QWORD v4[25];
 
   strcpy(v2, "BGM_EVT_Act1_B");
   snd_Fade_Fade_10c830((__int64)v4, 0x0.0p+0f);
-  snd_play_ff2d0((void*)(handle), (__int64)v2, (__int64)v2, (__int64)v4, 0,
+  snd_play_ff2d0((void*)(v3), (__int64)v2, (__int64)v2, (__int64)v4, 0,
                  0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f);
   snd_Fade_Destroy_Fade(v4);
   GameRoutine_112180_alt1(a1 + 216, (__int64)v3);

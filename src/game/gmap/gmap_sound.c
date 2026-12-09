@@ -378,7 +378,6 @@ __int64 GmapSound_15309d0(__int64 a1)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   char* v2;
   __int64 v3;
   __int64 v4;
@@ -412,7 +411,7 @@ __int64 GmapSound_15309d0(__int64 a1)
   }
   if (v4 != 0) {
     snd_Fade_Fade_10c830_alt1((__int64)v8, 0x0.0p+0f);
-    snd_play_ff2d0_alt1((void*)(handle), v4, v4, (__int64)v8, 0, 0x10001u, 0,
+    snd_play_ff2d0_alt1((void*)(&v6_.v6), v4, v4, (__int64)v8, 0, 0x10001u, 0,
                         0x0.0p+0f, 0x1.0000000000000p+0f);
     snd_Fade_Destroy_Fade_alt1(v8);
   }
@@ -425,7 +424,6 @@ __int64 GmapSound_15309d0(__int64 a1)
 
 __int64 GmapSound_1530b00(__int64 result, __int64 a2)
 {
-  _QWORD handle[2];
   __int64 v3;
   char* v4;
   char v5;
@@ -474,7 +472,7 @@ __int64 GmapSound_1530b00(__int64 result, __int64 a2)
         v11_.v12 = v8[1];
         v11_.v11[0] = GameData_212d1e0[0] + 2;
         snd_Fade_Fade_10c830_alt1((__int64)v11_.v13, 0x0.0p+0f);
-        snd_playAt_ff5f0_alt1((void*)(handle), v7, v7, (__int64)v11_.v11,
+        snd_playAt_ff5f0_alt1((void*)(&v9_.v9), v7, v7, (__int64)v11_.v11,
                               (__int64)v11_.v13, 0, 0x10001u, 0, 0x0.0p+0f,
                               0x1.0000000000000p+0f);
         snd_Fade_Destroy_Fade_alt1(v11_.v13);

@@ -2771,7 +2771,6 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   float v4;
   float v6;
   __int64* v7;
@@ -2984,7 +2983,7 @@ __int64 Camera_1317300(__int64 a1, long double a2, double a3, long double a4)
         snd_Fade_Fade_10c830_alt1((__int64)v38, 0x0.0p+0f),
             v16 =
                 COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s0", "=w"));
-        snd_play_ff2d0((void*)(handle), (__int64)"SE_SYS_Zoom_Move",
+        snd_play_ff2d0((void*)(v37), (__int64)"SE_SYS_Zoom_Move",
                        (__int64)"SE_SYS_Zoom_Move", (__int64)v38, 0, 0x10001u,
                        0, 0x0.0p+0f, 0x1.0000000000000p+0f),
             v16 =

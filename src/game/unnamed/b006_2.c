@@ -10552,155 +10552,37 @@ __int64 GameHr_85a3c0(__int64 result, __int64 a2, __int64 a3)
   return result;
 }
 
+extern _QWORD GameData_1b45718[];
+
+// Each of the ten tables at 0x8 + 0x18 * i picks the entry of a2, or the
+// shared empty entry, and hands it to the callback when it holds a name.
 __int64 GameHr_85a540(__int64 result, unsigned int a2, __int64 a3)
 {
   _QWORD* v3;
-  unsigned __int64 v5;
-  __int64 v6;
-  __int64 v7;
   _QWORD* v8;
   __int64 v9;
   __int64 v10;
   __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  __int64 v14;
-  __int64 v15;
-  __int64 v16;
-  __int64 v17;
-  __int64 v18;
-  __int64 v19;
-  __int64 v20;
-  __int64 v21;
-  __int64 v22;
-  __int64 v23;
-  __int64 v24;
-  __int64 v25;
-  __int64 v26;
-  __int64 v27;
+  int i;
 
   v3 = *(_QWORD**)(result + 24);
-  v5 = a2;
-  v6 = v3[1];
-  v7 = v3[2] - v6;
-  if (v7 != 0) {
-    v8 = (_QWORD*)(v6 + 8 * (a2 % (unsigned __int64)(v7 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
+  for (i = 0; i < 10; i++) {
+    v10 = v3[1 + 3 * i];
+    v11 = v3[2 + 3 * i] - v10;
+    if (v11 != 0) {
+      v8 = (_QWORD*)(v10 + 8 * (a2 % (unsigned __int64)(v11 >> 3)));
     }
-  }
-  v10 = v3[4];
-  v11 = v3[5] - v10;
-  if (v11 != 0) {
-    v8 = (_QWORD*)(v10 + 8 * (v5 % (v11 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
+    else {
+      v8 = (_QWORD*)GameData_1b45718;
     }
-  }
-  v12 = v3[7];
-  v13 = v3[8] - v12;
-  if (v13 != 0) {
-    v8 = (_QWORD*)(v12 + 8 * (v5 % (v13 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
+    if (*v8 == 0 || *(_BYTE*)*v8 == 0) {
+      continue;
     }
-  }
-  v14 = v3[10];
-  v15 = v3[11] - v14;
-  if (v15 != 0) {
-    v8 = (_QWORD*)(v14 + 8 * (v5 % (v15 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-    }
-  }
-  v16 = v3[13];
-  v17 = v3[14] - v16;
-  if (v17 != 0) {
-    v8 = (_QWORD*)(v16 + 8 * (v5 % (v17 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-    }
-  }
-  v18 = v3[16];
-  v19 = v3[17] - v18;
-  if (v19 != 0) {
-    v8 = (_QWORD*)(v18 + 8 * (v5 % (v19 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-    }
-  }
-  v20 = v3[19];
-  v21 = v3[20] - v20;
-  if (v21 != 0) {
-    v8 = (_QWORD*)(v20 + 8 * (v5 % (v21 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-    }
-  }
-  v22 = v3[22];
-  v23 = v3[23] - v22;
-  if (v23 != 0) {
-    v8 = (_QWORD*)(v22 + 8 * (v5 % (v23 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-    }
-  }
-  v24 = v3[25];
-  v25 = v3[26] - v24;
-  if (v25 != 0) {
-    v8 = (_QWORD*)(v24 + 8 * (v5 % (v25 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 == 0) {
-        goto LABEL_72;
-      }
-      result = (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-    }
-  }
-  v26 = v3[28];
-  v27 = v3[29] - v26;
-  if (v27 != 0) {
-    v8 = (_QWORD*)(v26 + 8 * (v5 % (v27 >> 3)));
-    if (*v8 != 0 && *(_BYTE*)*v8 != 0) {
-      v9 = *(_QWORD*)(a3 + 32);
-      if (v9 != 0) {
-        return (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 48LL))(v9);
-      }
-    LABEL_72:
+    v9 = *(_QWORD*)(a3 + 32);
+    if (v9 == 0) {
       _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v9, v8, a3);
     }
+    result = (*(__int64 (**)(__int64, _QWORD*))(*(_QWORD*)v9 + 48LL))(v9, v8);
   }
   return result;
 }

@@ -372,7 +372,6 @@ void game_hub_anonymous_da7680()
 
 void game_hub_anonymous_f8dc00(__int64 a1)
 {
-  _QWORD handle[2];
   __int64 v2;
   char* v3;
   __int64 v4;
@@ -421,7 +420,7 @@ void game_hub_anonymous_f8dc00(__int64 a1)
   snd_Fade_Fade_10c830((__int64)v34, 0x0.0p+0f),
       v18 = COERCE_AS(__typeof__(v18),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  snd_play_ff2d0((void*)(handle), (__int64)v3, (__int64)v3, (__int64)v34, 0,
+  snd_play_ff2d0((void*)(v31), (__int64)v3, (__int64)v3, (__int64)v34, 0,
                  0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f),
       v18 = COERCE_AS(__typeof__(v18),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

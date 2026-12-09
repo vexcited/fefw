@@ -2267,7 +2267,6 @@ void MapDrawTargetLine_Unknown4(__int64 a1)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   __int64 v2;
   __int64 v3;
   __int64 v4;
@@ -2473,7 +2472,7 @@ LABEL_27:
         snd_Fade_Fade_10c830((__int64)&v52_.v52, 0x0.0p+0f),
             v30 =
                 COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(__n128, "v1", "=w"));
-        snd_play_ff2d0((void*)(handle), v20, v20, (__int64)&v52_.v52, 0,
+        snd_play_ff2d0((void*)(&v49_.v49), v20, v20, (__int64)&v52_.v52, 0,
                        0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f),
             v30 =
                 COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(__n128, "v1", "=w"));

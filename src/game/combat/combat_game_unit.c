@@ -6,7 +6,7 @@ __int64 AssetTableFile_7e9d00(_QWORD, _QWORD, _QWORD);
 __int64 CharacterAppearance_10735d0(_QWORD);
 __int64 game_character_CharacterAppearance_Setup(unsigned __int64, char**);
 __int64 GameHr_10784f0(__int64, int, __int64);
-__int64 TrickEntity_7d1480(_QWORD, long double);
+__int64 TrickEntity_7d1480(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -62,7 +62,6 @@ __int64 game_combat_CombatGameUnit_CreateInvisibleMan(__int64 result)
   unsigned __int64 v8;
   _QWORD* v9;
   __int64 v10;
-  long double v11;
   _QWORD* v12;
   __int64 v13;
   _QWORD* v14;
@@ -70,8 +69,11 @@ __int64 game_combat_CombatGameUnit_CreateInvisibleMan(__int64 result)
     _QWORD v15[4];
     _QWORD* v16;
   } v15_;
-  unsigned __int64 v17;
-  _QWORD* v18;
+  // The shared_ptr handed to 10784f0, its control word follows the pointer.
+  struct {
+    unsigned __int64 v17;
+    _QWORD* v18;
+  } v17_;
   struct {
     char* v19[48];
     int v20;
@@ -141,13 +143,13 @@ __int64 game_combat_CombatGameUnit_CreateInvisibleMan(__int64 result)
   *v7 = GameData_212d3c8[0] + 2;
   v7[1] = 0;
   CharacterAppearance_10735d0(v7 + 3);
-  v17 = v8;
-  v18 = v9;
+  v17_.v17 = v8;
+  v17_.v18 = v9;
   game_character_CharacterAppearance_Setup(v8, v19_.v19);
   v15_.v15[0] = GameData_2007a08;
   v15_.v15[1] = v3;
   v15_.v16 = v15_.v15;
-  v10 = GameHr_10784f0((__int64)&v17, 512, (__int64)v15_.v15);
+  v10 = GameHr_10784f0((__int64)&v17_.v17, 512, (__int64)v15_.v15);
   v12 = v15_.v16;
   *(_QWORD*)(v3 + 24) = v10;
   if (v12 == v15_.v15) {
@@ -167,13 +169,14 @@ __int64 game_combat_CombatGameUnit_CreateInvisibleMan(__int64 result)
     *(_QWORD*)(v10 + 272) = 12;
     *(_BYTE*)(v3 + 32) = 1;
   }
-  v14 = v18;
-  if (v18 != nullptr && atomic_fetch_add((atomic_ullong* volatile)(v18 + 1),
-                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+  v14 = v17_.v18;
+  if (v17_.v18 != nullptr &&
+      atomic_fetch_add((atomic_ullong* volatile)(v17_.v18 + 1),
+                       0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(_QWORD*))(*v14 + 16LL))(v14);
-    *(__n128*)&v11 = std___1___shared_weak_count___release_weak(v14);
+    std___1___shared_weak_count___release_weak(v14);
   }
-  return TrickEntity_7d1480(v19_.v19, v11);
+  return TrickEntity_7d1480((_QWORD)v19_.v19);
 }
 
 __int64 game_combat_CombatGameUnit_CreateIshPhantom(__int64 a1)
@@ -189,7 +192,6 @@ __int64 game_combat_CombatGameUnit_CreateIshPhantom(__int64 a1)
   unsigned __int64 v10;
   _QWORD* v11;
   __int64 v12;
-  long double v13;
   _QWORD* v14;
   __int64 v15;
   _QWORD* v16;
@@ -197,8 +199,11 @@ __int64 game_combat_CombatGameUnit_CreateIshPhantom(__int64 a1)
     _QWORD v18[4];
     _QWORD* v19;
   } v18_;
-  unsigned __int64 v20;
-  _QWORD* v21;
+  // The shared_ptr handed to 10784f0, its control word follows the pointer.
+  struct {
+    unsigned __int64 v20;
+    _QWORD* v21;
+  } v20_;
   struct {
     char* v22[48];
     int v23;
@@ -270,13 +275,13 @@ LABEL_12:
   *v9 = GameData_212d3c8[0] + 2;
   v9[1] = 0;
   CharacterAppearance_10735d0(v9 + 3);
-  v20 = v10;
-  v21 = v11;
+  v20_.v20 = v10;
+  v20_.v21 = v11;
   game_character_CharacterAppearance_Setup(v10, v22_.v22);
   v18_.v19 = v18_.v18;
   v18_.v18[0] = GameData_2007a88;
   v18_.v18[1] = a1;
-  v12 = GameHr_10784f0((__int64)&v20, 2048, (__int64)v18_.v18);
+  v12 = GameHr_10784f0((__int64)&v20_.v20, 2048, (__int64)v18_.v18);
   v14 = v18_.v19;
   *(_QWORD*)(a1 + 24) = v12;
   if (v14 == v18_.v18) {
@@ -292,13 +297,14 @@ LABEL_12:
   strcpy((char*)(v12 + 16), "IshPhantom");
   *(_QWORD*)(v12 + 272) = 10;
   *(_BYTE*)(a1 + 32) = 1;
-  v16 = v21;
-  if (v21 != nullptr && atomic_fetch_add((atomic_ullong* volatile)(v21 + 1),
-                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+  v16 = v20_.v21;
+  if (v20_.v21 != nullptr &&
+      atomic_fetch_add((atomic_ullong* volatile)(v20_.v21 + 1),
+                       0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(_QWORD*))(*v16 + 16LL))(v16);
-    *(__n128*)&v13 = std___1___shared_weak_count___release_weak(v16);
+    std___1___shared_weak_count___release_weak(v16);
   }
-  return TrickEntity_7d1480(v22_.v22, v13);
+  return TrickEntity_7d1480((_QWORD)v22_.v22);
 }
 
 __int64 game_combat_CombatGameUnit_CreateInvisibleMan_lambda0_Invoke(__int64 a1,

@@ -6619,7 +6619,6 @@ __int64 game_1374320(__int64 a1)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   __int64 v2;
   int v3;
   const char* v4;
@@ -6679,7 +6678,7 @@ __int64 game_1374320(__int64 a1)
     }
     if (v7 != 0) {
       snd_Fade_Fade_10c830((__int64)v29, 0x0.0p+0f);
-      snd_play_ff2d0((void*)(handle), v7, v7, (__int64)v29, 0, 0x10001u, 0,
+      snd_play_ff2d0((void*)(&v27_.v27), v7, v7, (__int64)v29, 0, 0x10001u, 0,
                      0x0.0p+0f, 0x1.0000000000000p+0f);
       snd_Fade_Destroy_Fade(v29);
     }
@@ -6699,7 +6698,7 @@ __int64 game_1374320(__int64 a1)
     }
     if (v10 != 0) {
       snd_Fade_Fade_10c830((__int64)v29, 0x0.0p+0f);
-      snd_play_ff2d0((void*)(handle), v10, v10, (__int64)v29, 0, 0x10001u, 0,
+      snd_play_ff2d0((void*)(&v27_.v27), v10, v10, (__int64)v29, 0, 0x10001u, 0,
                      0x0.0p+0f, 0x1.0000000000000p+0f);
       snd_Fade_Destroy_Fade(v29);
     }
@@ -10162,7 +10161,6 @@ LABEL_30:
 
 __int64 game_1488fb0(__int64 result, __int64 a2)
 {
-  _QWORD handle[2];
   __int64 v2;
   __int64 v3;
   unsigned int v4;
@@ -10254,8 +10252,8 @@ __int64 game_1488fb0(__int64 result, __int64 a2)
       if (v25 != nullptr) {
         v26 = (__int64)v25;
         snd_Fade_Fade_10c830((__int64)v29, 0x0.0p+0f);
-        snd_play_ff2d0((void*)(handle), v26, v26, (__int64)v29, 0, 0x10001u, 0,
-                       0x0.0p+0f, 0x1.0000000000000p+0f);
+        snd_play_ff2d0((void*)(&v27_.v27), v26, v26, (__int64)v29, 0, 0x10001u,
+                       0, 0x0.0p+0f, 0x1.0000000000000p+0f);
         snd_Fade_Destroy_Fade(v29);
       }
       else {

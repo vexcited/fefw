@@ -2806,7 +2806,6 @@ __int64 game_812030(__int64 result, char a2)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   _QWORD* v3;
   const char* v4;
   float v5;
@@ -2844,7 +2843,7 @@ __int64 game_812030(__int64 result, char a2)
       if ((a2 & 1) == 0) {
         v5 = 0x0.0p+0f;
       }
-      snd_play_ff2d0((void*)(handle), (__int64)v4, (__int64)v4, (__int64)v7, 0,
+      snd_play_ff2d0((void*)(v6), (__int64)v4, (__int64)v4, (__int64)v7, 0,
                      0x10001u, 0, v5, 0x1.0000000000000p+0f);
       _ZN3snd3fnd10WeakHandleaSERKS1_((__int64)&GameData_21ec798, (__int64)v6);
       return snd_Fade_Destroy_Fade(v7);

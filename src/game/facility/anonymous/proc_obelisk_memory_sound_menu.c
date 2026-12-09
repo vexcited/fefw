@@ -1326,7 +1326,6 @@ LABEL_33:
 
 __int64 ProcObeliskMemorySoundMenu_Unknown146()
 {
-  _QWORD handle[2];
   __int64 result;
   struct {
     __int64 v1;
@@ -1343,7 +1342,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown146()
     snd_Fade_Fade_10c830_alt1((__int64)v4, 0x0.0p+0f),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    snd_play_ff2d0_alt1((void*)(handle), (__int64)"VIB_Cursor_Medium",
+    snd_play_ff2d0_alt1((void*)(v3), (__int64)"VIB_Cursor_Medium",
                         (__int64)"VIB_Cursor_Medium", (__int64)v4, 0, 0x10001u,
                         0, 0x0.0p+0f, 0x1.0000000000000p+0f),
         result = COERCE_AS(__typeof__(result),
@@ -1358,7 +1357,6 @@ __int64 ProcObeliskMemorySoundMenu_Unknown146()
 
 __int64 ProcObeliskMemorySoundMenu_Unknown147()
 {
-  _QWORD handle[2];
   __int64 result;
   struct {
     __int64 v1;
@@ -1375,7 +1373,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown147()
     snd_Fade_Fade_10c830_alt1((__int64)v4, 0x0.0p+0f),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    snd_play_ff2d0_alt1((void*)(handle), (__int64)"VIB_List_Right",
+    snd_play_ff2d0_alt1((void*)(v3), (__int64)"VIB_List_Right",
                         (__int64)"VIB_List_Right", (__int64)v4, 0, 0x10001u, 0,
                         0x0.0p+0f, 0x1.0000000000000p+0f),
         result = COERCE_AS(__typeof__(result),
@@ -1390,7 +1388,6 @@ __int64 ProcObeliskMemorySoundMenu_Unknown147()
 
 __int64 ProcObeliskMemorySoundMenu_Unknown148()
 {
-  _QWORD handle[2];
   __int64 result;
   struct {
     __int64 v1;
@@ -1407,7 +1404,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown148()
     snd_Fade_Fade_10c830_alt1((__int64)v4, 0x0.0p+0f),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    snd_play_ff2d0_alt1((void*)(handle), (__int64)"VIB_List_Left",
+    snd_play_ff2d0_alt1((void*)(v3), (__int64)"VIB_List_Left",
                         (__int64)"VIB_List_Left", (__int64)v4, 0, 0x10001u, 0,
                         0x0.0p+0f, 0x1.0000000000000p+0f),
         result = COERCE_AS(__typeof__(result),
@@ -1432,7 +1429,6 @@ __int64 ProcObeliskMemorySoundMenu_Unknown8(__int64 a1, unsigned int a2)
 
 __int64 ProcObeliskMemorySoundMenu_Unknown18()
 {
-  _QWORD handle[2];
   __int64 result;
   struct {
     __int64 v1;
@@ -1449,7 +1445,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown18()
     snd_Fade_Fade_10c830_alt1((__int64)v4, 0x0.0p+0f),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    snd_play_ff2d0_alt1((void*)(handle), (__int64)"VIB_Cursor_Medium",
+    snd_play_ff2d0_alt1((void*)(v3), (__int64)"VIB_Cursor_Medium",
                         (__int64)"VIB_Cursor_Medium", (__int64)v4, 0, 0x10001u,
                         0, 0x0.0p+0f, 0x1.0000000000000p+0f),
         result = COERCE_AS(__typeof__(result),
@@ -1464,7 +1460,6 @@ __int64 ProcObeliskMemorySoundMenu_Unknown18()
 
 __int64 ProcObeliskMemorySoundMenu_Unknown21()
 {
-  _QWORD handle[2];
   __int64 result;
   struct {
     __int64 v1;
@@ -1481,7 +1476,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown21()
     snd_Fade_Fade_10c830_alt1((__int64)v4, 0x0.0p+0f),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    snd_play_ff2d0_alt1((void*)(handle), (__int64)"VIB_List_Left",
+    snd_play_ff2d0_alt1((void*)(v3), (__int64)"VIB_List_Left",
                         (__int64)"VIB_List_Left", (__int64)v4, 0, 0x10001u, 0,
                         0x0.0p+0f, 0x1.0000000000000p+0f),
         result = COERCE_AS(__typeof__(result),
@@ -1496,7 +1491,6 @@ __int64 ProcObeliskMemorySoundMenu_Unknown21()
 
 __int64 ProcObeliskMemorySoundMenu_Unknown22()
 {
-  _QWORD handle[2];
   __int64 result;
   struct {
     __int64 v1;
@@ -1513,7 +1507,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown22()
     snd_Fade_Fade_10c830_alt1((__int64)v4, 0x0.0p+0f),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    snd_play_ff2d0_alt1((void*)(handle), (__int64)"VIB_List_Right",
+    snd_play_ff2d0_alt1((void*)(v3), (__int64)"VIB_List_Right",
                         (__int64)"VIB_List_Right", (__int64)v4, 0, 0x10001u, 0,
                         0x0.0p+0f, 0x1.0000000000000p+0f),
         result = COERCE_AS(__typeof__(result),
