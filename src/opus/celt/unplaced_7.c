@@ -19,8 +19,8 @@ __int64 opus_celt_2e02c0(_DWORD* a1, unsigned int a2)
   v2 = a1[8];
   if (a2 < 0x101) {
     v4 = __clz((unsigned int)(a2 & -a2));
-    v5 = ((unsigned int)SdkData_e877c0[a2 >> ((-v4) & 63)] *
-          (unsigned __int64)(v2 >> ((~v4) & 63))) >>
+    v5 = ((unsigned int)SdkData_e877c0[a2 >> ((-v4) & 31)] *
+          (unsigned __int64)(v2 >> ((~v4) & 31))) >>
          32;
     if (v2 - a2 * (int)v5 < a2) {
       v3 = v5;
