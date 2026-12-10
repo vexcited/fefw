@@ -85554,7 +85554,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 191a150,24,verified,src/game/unnamed/b026_0.c,GameHr_191a150
 191a170,232,verified,src/game/spine_build_argument.c,SpineBuildArgument_Unknown16
 191a260,68,verified,src/game/spine_build_argument.c,SpineBuildArgument_Unknown17
-191a2b0,2116,verified,src/game/spine_build_callback.c,SpineBuildCallback_Unknown2
+191a2b0,1676,verified,src/game/spine_build_callback.c,SpineBuildCallback_Unknown2
 191ab90,704,verified,src/game/unplaced_12.c,game_191ab90
 191ae50,312,verified,src/game/unnamed/b026_0.c,GameHr_191ae50
 191afe0,12,verified,src/game/unnamed/v000_3.c,GameHr_191afe0
