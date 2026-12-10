@@ -23,7 +23,8 @@ float _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE8addPointERKNS_7PxV
     __int64, float*);
 float _ZN5physx2Gu9RefGjkEpa8EpaDepthINS0_11ConvexShapeEE13computePointsERNS_7PxVec3TIfEES7_(
     __int64, float*, float*);
-float sqrtf();
+// The GJK loop calls sqrtf through its thunk, never inline.
+float sqrtf_plt(float);
 void _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE14computeClosestEv(
     __int64);
 void physx_Gu_FaceClipper_clip2x2(__int64);
@@ -330,7 +331,10 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
   _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE14computeClosestEv(
       (__int64)&v223_.v223),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
-  v31 = sqrtf(),
+  v31 = sqrtf_plt(
+      (float)((float)((float)(PSEUDO_UNFUSED(v223_.v229 * v223_.v229)) +
+                      (float)(v223_.v228 * v223_.v228)) +
+              (float)(v223_.v230 * v223_.v230))),
   v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
   v175 = v23;
   v176 = v22;
@@ -346,7 +350,11 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
       if ((float)((float)((float)(PSEUDO_UNFUSED(v223_.v229 * v223_.v229)) +
                           (float)(v223_.v228 * v223_.v228)) +
                   (float)(v223_.v230 * v223_.v230)) > 0x0.0p+0f) {
-        v36 = 0x1.0000000000000p+0f / sqrtf(),
+        v36 = 0x1.0000000000000p+0f /
+              sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v223_.v229 *
+                                                               v223_.v229)) +
+                                        (float)(v223_.v228 * v223_.v228)) +
+                                (float)(v223_.v230 * v223_.v230))),
         v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
         v34 = v223_.v228 * v36;
         v33 = v36 * v223_.v229;
@@ -369,7 +377,10 @@ bool physx_Gu_contactConvexCoreHeightfield(__int64 a1, __int64 a2, __int64 a3,
       _ZN5physx2Gu9RefGjkEpa11GjkDistanceINS0_11ConvexShapeEE14computeClosestEv(
           (__int64)&v223_.v223),
           v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
-      v32 = sqrtf(),
+      v32 = sqrtf_plt(
+          (float)((float)((float)(PSEUDO_UNFUSED(v223_.v229 * v223_.v229)) +
+                          (float)(v223_.v228 * v223_.v228)) +
+                  (float)(v223_.v230 * v223_.v230))),
       v73 = COERCE_AS(__typeof__(v73), PSEUDO_REGISTER(float, "s0", "=w"));
       if (v32 < v28) {
         goto LABEL_10;
