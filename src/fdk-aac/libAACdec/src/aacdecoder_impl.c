@@ -457,7 +457,7 @@ __int64 nn_codec_CAacDecoder_AncDataParse(__int64 result, unsigned int* a2,
             if (v17 > 7) {
               goto LABEL_21;
             }
-            v16 = v18 << (8 - v17);
+            v16 = v18 << ((8 - v17) & 31);
             *a2 = v16;
             a2[1] = 0;
             --v14;
@@ -472,7 +472,7 @@ __int64 nn_codec_CAacDecoder_AncDataParse(__int64 result, unsigned int* a2,
             v23 = v17 - 8;
             a2[1] = v23;
             --v14;
-            *(_BYTE*)(*(_QWORD*)v5 + v7++) = (v18 >> v23) & v15;
+            *(_BYTE*)(*(_QWORD*)v5 + v7++) = (v18 >> (v23 & 31)) & v15;
             if (v14 == 0) {
             LABEL_22:
               v24 = *(int*)(v5 + 44);

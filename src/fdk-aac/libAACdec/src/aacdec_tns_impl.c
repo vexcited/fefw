@@ -52,7 +52,7 @@ __int64 nn_codec_CTns_ReadDataPresentFlag(__int64 result, __int64 a2)
   }
   v11 = v4 - 1;
   v3[1] = v11;
-  v12 = v6 >> v11;
+  v12 = v6 >> (v11 & 31);
 LABEL_8:
   *(_BYTE*)(a2 + 608) = v12 & v5;
   return result;
@@ -254,7 +254,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
         LABEL_33:
           v25 = a3;
           v26 = v19 - 1;
-          v27 = v20 >> v26;
+          v27 = v20 >> (v26 & 31);
           a1[1] = v26;
         }
         else {
@@ -291,7 +291,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
           LABEL_43:
             v37 = v30 - v8;
             a1[1] = v37;
-            v36 = v31 >> v37;
+            v36 = v31 >> (v37 & 31);
           }
           else {
             v36 = v31 << (v8 - v30);
@@ -331,7 +331,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
           LABEL_54:
             v48 = v41 - v7;
             a1[1] = v48;
-            v47 = v42 >> v48;
+            v47 = v42 >> (v48 & 31);
           }
           else {
             v47 = v42 << (v7 - v41);
@@ -368,7 +368,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
             LABEL_65:
               v57 = v51 - 1;
               a1[1] = v57;
-              v58 = v52 >> v57;
+              v58 = v52 >> (v57 & 31);
             }
             else {
               v58 = 2 * v52;
@@ -403,7 +403,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
             LABEL_75:
               v66 = v60 - 1;
               a1[1] = v66;
-              v67 = v61 >> v66;
+              v67 = v61 >> (v66 & 31);
             }
             else {
               v67 = 2 * v61;
@@ -462,7 +462,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
               break;
             }
             v74 = v78 - v79;
-            v75 = v73 >> v74;
+            v75 = v73 >> (v74 & 31);
             a1[1] = v74;
             goto LABEL_79;
           }
@@ -489,7 +489,7 @@ __int64 nn_codec_CTns_Read(unsigned int* a1, _BYTE* a2, __int64 a3)
   LABEL_22:
     v17 = v10 - v6;
     a1[1] = v17;
-    v16 = v11 >> v17;
+    v16 = v11 >> (v17 & 31);
     goto LABEL_23;
   }
   return 0;

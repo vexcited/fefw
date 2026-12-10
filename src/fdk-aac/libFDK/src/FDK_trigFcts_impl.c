@@ -29,15 +29,15 @@ __int64 nn_codec_fixp_cos_sin(__int64 this_, char a2, _DWORD* a3, int* a4,
   int v22;
 
   v5 = ((unsigned __int64)(683565276LL * (int)this_) >> 31) & 0xFFFFFFFE;
-  v6 = v5 >> (21 - a2);
+  v6 = v5 >> ((21 - a2) & 31);
   if (v6 >= 0) {
-    LOWORD(v7) = v5 >> (21 - a2);
+    LOWORD(v7) = v5 >> ((21 - a2) & 31);
   }
   else {
     v7 = -v6;
   }
   v8 = v7 & 0x3FF;
-  v9 = 1686629713LL * (v5 & (unsigned int)~(-1 << (21 - a2)));
+  v9 = 1686629713LL * (v5 & (unsigned int)~(-1 << ((21 - a2) & 31)));
   v10 = v6 + 512;
   if (v8 > 0x200) {
     v8 = 1024 - v8;

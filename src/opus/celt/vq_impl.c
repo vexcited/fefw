@@ -137,8 +137,8 @@ __int64 op_pvq_search_c(__int64 result, int a2, int a3, __int64 a4, __int64 a5,
             v13 = v29 <= 0xF;
             v31 = 15 - v29;
             v32 = v29 << 10;
-            v33 = v28 >> v30;
-            v34 = v28 << v31;
+            v33 = v28 >> (v30 & 31);
+            v34 = v28 << (v31 & 31);
             if (!v13) {
               v34 = v33;
             }
@@ -180,8 +180,8 @@ __int64 op_pvq_search_c(__int64 result, int a2, int a3, __int64 a4, __int64 a5,
             v13 = v19 <= 0xF;
             v21 = 15 - v19;
             v22 = v19 << 10;
-            v23 = v38 >> v20;
-            v24 = v38 << v21;
+            v23 = v38 >> (v20 & 31);
+            v24 = v38 << (v21 & 31);
             if (!v13) {
               v24 = v23;
             }
@@ -227,8 +227,8 @@ __int64 op_pvq_search_c(__int64 result, int a2, int a3, __int64 a4, __int64 a5,
           v13 = v11 <= 0xF;
           v14 = 15 - v11;
           v15 = v11 << 10;
-          v16 = v10 >> v12;
-          v17 = v10 << v14;
+          v16 = v10 >> (v12 & 31);
+          v17 = v10 << (v14 & 31);
           if (!v13) {
             v17 = v16;
           }

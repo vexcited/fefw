@@ -810,21 +810,24 @@ int* nn_codec_FDKsbrEnc_frameInfoGenerator(int* a1, unsigned __int8* a2,
         switch (v32) {
         case 4:
           v33 = v18 - 8;
-          if ((unsigned int)(v18 - 8) <= 0xA && ((0x583u >> v33) & 1) != 0) {
+          if ((unsigned int)(v18 - 8) <= 0xA &&
+              ((0x583u >> (v33 & 31)) & 1) != 0) {
             v34 = &SdkData_e63048;
             goto LABEL_114;
           }
           break;
         case 2:
           v33 = v18 - 8;
-          if ((unsigned int)(v18 - 8) <= 0xA && ((0x583u >> v33) & 1) != 0) {
+          if ((unsigned int)(v18 - 8) <= 0xA &&
+              ((0x583u >> (v33 & 31)) & 1) != 0) {
             v34 = &SdkData_e62ff0;
             goto LABEL_114;
           }
           break;
         case 1:
           v33 = v18 - 8;
-          if ((unsigned int)(v18 - 8) <= 0xA && ((0x583u >> v33) & 1) != 0) {
+          if ((unsigned int)(v18 - 8) <= 0xA &&
+              ((0x583u >> (v33 & 31)) & 1) != 0) {
             v34 = &SdkData_e62f98;
           LABEL_114:
             nn_codec_FDKmemcpy_plt(result, v34[v33], 68);

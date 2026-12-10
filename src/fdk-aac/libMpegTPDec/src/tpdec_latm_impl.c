@@ -92,7 +92,7 @@ __int64 nn_codec_CLatmDemux_Read(unsigned int* a1, __int64 a2, int a3,
   }
   v25 = v16 - 1;
   a1[1] = v25;
-  v26 = (v18 >> v25) & v17;
+  v26 = (v18 >> (v25 & 31)) & v17;
   *(_BYTE*)(a2 + 44) = v26;
   if ((_BYTE)v26 == 0) {
   LABEL_15:
@@ -207,7 +207,7 @@ LABEL_9:
       v11 -= 8;
       a1[1] = v11;
       --v16;
-      v15 = v14 & (v5 >> v11) | (v15 << 8);
+      v15 = v14 & (v5 >> (v11 & 31)) | (v15 << 8);
       if (v16 == 0) {
         return v15;
       }

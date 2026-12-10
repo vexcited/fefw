@@ -60,7 +60,7 @@ __int64 nn_codec_CJointStereo_Read(unsigned int* a1, unsigned __int8* a2,
     *a1 = v13 | v14;
     v8 = v15 + v12;
     if (v8 <= 1) {
-      v16 = v10 << (2 - v8);
+      v16 = v10 << ((2 - v8) & 31);
       *(_QWORD*)a1 = v16;
       goto LABEL_9;
     }
@@ -70,7 +70,7 @@ __int64 nn_codec_CJointStereo_Read(unsigned int* a1, unsigned __int8* a2,
   }
   v17 = v8 - 2;
   a1[1] = v17;
-  v16 = v10 >> v17;
+  v16 = v10 >> (v17 & 31);
 LABEL_9:
   v18 = a2 + 1;
   *a2 = v16 & v9;
@@ -94,7 +94,7 @@ LABEL_9:
           v26 = *a1;
         LABEL_17:
           v27 = v29 - 1;
-          v28 = v26 >> v27;
+          v28 = v26 >> (v27 & 31);
           a1[1] = v27;
           goto LABEL_18;
         }

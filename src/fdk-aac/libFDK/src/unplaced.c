@@ -299,7 +299,7 @@ LABEL_9:
       if (HIDWORD(v117) + v36 > 7) {
         goto LABEL_32;
       }
-      v32 = v33 << (8 - v31);
+      v32 = v33 << ((8 - v31) & 31);
       v31 = 0;
       v117 = v32;
     LABEL_25:

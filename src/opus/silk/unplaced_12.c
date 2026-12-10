@@ -315,18 +315,18 @@ __int64 opus_silk_2f4420(__int64 a1, int* a2, __int64 a3, int a4)
         ((0x1FFFFFFF / (v40 << (v42 - 1) >> 16)) << 16);
   v45 = 16 - v42;
   v46 = v42 - 16;
-  v47 = (int)0x80000000 >> v46;
-  v48 = v44 >> v45;
-  if (v44 > (int)0x80000000 >> v46) {
+  v47 = (int)0x80000000 >> (v46 & 31);
+  v48 = v44 >> (v45 & 31);
+  if (v44 > (int)0x80000000 >> (v46 & 31)) {
     v47 = v44;
   }
-  if (v44 <= (int)(0x7FFFFFFFu >> v46)) {
+  if (v44 <= (int)(0x7FFFFFFFu >> (v46 & 31))) {
     v49 = v47;
   }
   else {
-    v49 = 0x7FFFFFFFu >> v46;
+    v49 = 0x7FFFFFFFu >> (v46 & 31);
   }
-  v50 = v49 << v46;
+  v50 = v49 << (v46 & 31);
   if (v43 != 0) {
     v51 = v48;
   }

@@ -1140,19 +1140,20 @@ __int64 opus_src_694e0(int* a1, __int64 a2, int a3, _BYTE* a4, int a5, int a6,
             v202 = v200[3];
             __asm__ volatile("" ::"r"(v202));
           }
-          v203 = ((unsigned int)(v200[1] * v200[1]) >> v196) +
-                 ((unsigned int)(*v200 * *v200) >> v196) +
-                 ((unsigned int)(*(v200 - 1) * *(v200 - 1)) >> v196) +
-                 ((unsigned int)(*(v200 - 2) * *(v200 - 2)) >> v196) +
-                 ((unsigned int)(*(v200 - 3) * *(v200 - 3)) >> v196) +
-                 ((unsigned int)(*(v200 - 4) * *(v200 - 4)) >> v196) + v199;
+          v203 = ((unsigned int)(v200[1] * v200[1]) >> (v196 & 31)) +
+                 ((unsigned int)(*v200 * *v200) >> (v196 & 31)) +
+                 ((unsigned int)(*(v200 - 1) * *(v200 - 1)) >> (v196 & 31)) +
+                 ((unsigned int)(*(v200 - 2) * *(v200 - 2)) >> (v196 & 31)) +
+                 ((unsigned int)(*(v200 - 3) * *(v200 - 3)) >> (v196 & 31)) +
+                 ((unsigned int)(*(v200 - 4) * *(v200 - 4)) >> (v196 & 31)) +
+                 v199;
           {
             v204 = v200[2];
             __asm__ volatile("" ::"r"(v204));
           }
           v200 += 8;
-          v199 = ((unsigned int)(v202 * v202) >> v196) +
-                 ((unsigned int)(v204 * v204) >> v196) + v203;
+          v199 = ((unsigned int)(v202 * v202) >> (v196 & 31)) +
+                 ((unsigned int)(v204 * v204) >> (v196 & 31)) + v203;
         } while (-(__int64)(v62 & 0x7FFFFFF8) != v201);
         v198 = -v201;
       }
@@ -1168,11 +1169,11 @@ __int64 opus_src_694e0(int* a1, __int64 a2, int a3, _BYTE* a4, int a5, int a6,
             __asm__ volatile("" ::"r"(v206));
           }
           --v197;
-          v199 += (unsigned int)(v206 * v206) >> v196;
+          v199 += (unsigned int)(v206 * v206) >> (v196 & 31);
         } while (v197 != 0);
       }
     }
-    LODWORD(v61) = (v199 / v62) << v196;
+    LODWORD(v61) = (v199 / v62) << (v196 & 31);
     goto LABEL_441;
   }
   if (v59 != 0) {

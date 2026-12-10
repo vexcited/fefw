@@ -68,7 +68,7 @@ __int64 nn_codec_CPns_Read(__int64 result, unsigned int* a2, __int64* a3,
         a5 = v28;
         a7 = v27;
         a6 = v26;
-        v33 = v25 << (9 - v23);
+        v33 = v25 << ((9 - v23) & 31);
         *(_QWORD*)a2 = v33;
       LABEL_23:
         *(_BYTE*)(v9 + 140) = 1;
@@ -84,7 +84,7 @@ __int64 nn_codec_CPns_Read(__int64 result, unsigned int* a2, __int64* a3,
       v25 = *a2;
     }
     v34 = v23 - 9;
-    v33 = v25 >> v34;
+    v33 = v25 >> (v34 & 31);
     a2[1] = v34;
     goto LABEL_23;
   }
@@ -123,7 +123,7 @@ __int64 nn_codec_CPns_Read(__int64 result, unsigned int* a2, __int64* a3,
     if (v13 > 1) {
       goto LABEL_4;
     }
-    v20 = v14 << (2 - v13);
+    v20 = v14 << ((2 - v13) & 31);
     v13 = 0;
     *a2 = v20;
     a2[1] = 0;

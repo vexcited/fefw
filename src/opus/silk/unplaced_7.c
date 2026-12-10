@@ -383,24 +383,6 @@ __int64 opus_silk_488e0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v365;
   __int64 v366;
   int v367;
-  __int64 v369;
-  __int64 v370;
-  __int64 v371;
-  __int64 v372;
-  __int64 v373;
-  __int64 v374;
-  __int64 v375;
-  __int64 v376;
-  __int64 v377;
-  __int64 v378;
-  __int64 v379;
-  __int64 v380;
-  __int64 v381;
-  __int64 v382;
-  __int64 v383;
-  __int64 v384;
-  __int64 v385;
-  __int64 v386;
   struct {
     __int64 v387;
     __int64 v388;
@@ -463,7 +445,7 @@ __int64 opus_silk_488e0(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4,
   v387_.v403 = a4;
   v387_.v421 = v15;
   v20 = 1300LL * (int)v16;
-  v21 = (char*)&v387_.v387 - ((v20 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v21 = (char*)__builtin_alloca((v20 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt((__int64)v21, 0, v20);
   v387_.v419 = a3;
   if ((int)v16 >= 1) {
@@ -897,37 +879,19 @@ LABEL_45:
     __asm__ volatile("" ::"r"(v97));
   }
   v98 = 4LL * v97;
-  v99 = (char*)&v387_.v387 - ((v98 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v99 = (char*)__builtin_alloca((v98 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt((__int64)v99, 0, v98);
   v100 = 2LL * v97;
-  v101 = (char*)&v387_.v387 - ((v100 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v101 = (char*)__builtin_alloca((v100 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt((__int64)v101, 0, v100);
-  v102 = (char*)&v387_.v387 - ((4 * v79 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  v102 = (char*)__builtin_alloca((4 * v79 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt((__int64)v102, 0, 4 * v79);
-  v387_.v411 = &v387_.v387 - 20;
+  // delayedGain_Q10, DECISION_DELAY words below the other buffers.
+  v387_.v411 = (__int64*)__builtin_alloca(160);
   *(_DWORD*)(a2 + 4336) = v96;
   *(_DWORD*)(a2 + 4332) = v96;
   v103 = a2 + 2 * v96;
-  v385 = 0;
-  v386 = 0;
-  v383 = 0;
-  v384 = 0;
-  v381 = 0;
-  v382 = 0;
-  v379 = 0;
-  v380 = 0;
-  v377 = 0;
-  v378 = 0;
-  v375 = 0;
-  v376 = 0;
-  v373 = 0;
-  v374 = 0;
-  v371 = 0;
-  v372 = 0;
-  v369 = 0;
-  v370 = 0;
-  *(&v387_.v387 - 20) = 0;
-  *(&v387_.v387 - 19) = 0;
+  __builtin_memset(v387_.v411, 0, 160);
   if ((int)v19[1145] >= 1) {
     v104 = a2 + 1280;
     v105 = 0;
@@ -1058,18 +1022,18 @@ LABEL_45:
           ((0x1FFFFFFF / ((int)(v135 << (v136 - 1)) >> 16)) << 16);
       v138 = 15 - v136;
       v139 = v136 - 15;
-      v140 = (int)0x80000000 >> v139;
-      v141 = v137 >> v138;
-      if (v137 > (int)0x80000000 >> v139) {
+      v140 = (int)0x80000000 >> (v139 & 31);
+      v141 = v137 >> (v138 & 31);
+      if (v137 > (int)0x80000000 >> (v139 & 31)) {
         v140 = v137;
       }
-      if (v137 <= (int)(0x7FFFFFFFu >> v139)) {
+      if (v137 <= (int)(0x7FFFFFFFu >> (v139 & 31))) {
         v142 = v140;
       }
       else {
-        v142 = 0x7FFFFFFFu >> v139;
+        v142 = 0x7FFFFFFFu >> (v139 & 31);
       }
-      v143 = v142 << v139;
+      v143 = v142 << (v139 & 31);
       if (v132 < 0x20000) {
         v144 = v143;
       }
@@ -1312,22 +1276,22 @@ LABEL_45:
           v200 = v199 >> (v196 + 13);
         }
         v201 = -13 - v196;
-        v202 = (int)0x80000000 >> (-13 - v196);
+        v202 = (int)0x80000000 >> ((-13 - v196) & 31);
         if (v202 <= v199) {
           v202 = v199;
         }
-        if ((int)(0x7FFFFFFFu >> (-13 - v196)) >= v199) {
+        if ((int)(0x7FFFFFFFu >> ((-13 - v196) & 31)) >= v199) {
           v203 = v202;
         }
         else {
-          v203 = 0x7FFFFFFFu >> (-13 - v196);
+          v203 = 0x7FFFFFFFu >> ((-13 - v196) & 31);
         }
         v242 = v196 <= -14;
         {
           v204 = v19[1148];
           __asm__ volatile("" ::"r"(v204));
         }
-        v205 = v203 << v201;
+        v205 = v203 << (v201 & 31);
         if (!v242) {
           v205 = v200;
         }
@@ -1626,13 +1590,12 @@ LABEL_45:
         v121 = *(_DWORD*)(v387_.v409 + 4 * v105);
         __asm__ volatile("" ::"r"(v121));
       }
-      LODWORD(v380) = v106;
       v122 = v387_.v422;
       opus_silk_4a340(a2, (__int64)v21, v115, v107, v387_.v422, v103,
                       (__int64)v99, (__int64)v387_.v411, v128,
                       (__int16*)(v387_.v414 + 10 * v105),
                       (__int16*)(v387_.v415 + 48 * v105), v387_.v421, v190,
-                      v120, v121, v132, v387_.v406, v387_.v412, v145, v380,
+                      v120, v121, v132, v387_.v406, v387_.v412, v145, v106,
                       v116, v118, v119, v133, &v387_.v423, v113);
       v107 = (__int64)v387_.v416;
       {

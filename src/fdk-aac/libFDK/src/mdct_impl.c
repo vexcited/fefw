@@ -200,7 +200,7 @@ __int64 nn_codec_imdct_block(__int64* a1, _DWORD* a2, __int64 a3, __int64 a4,
   v14 = a2;
   v15 = a1;
   v16 = __clz(a7);
-  v17 = a7 >> (29 - v16);
+  v17 = a7 >> ((29 - v16) & 31);
   if (a12 != 0) {
     v18 = ((unsigned __int64)(1431655765LL * a12) >> 31) & 0xFFFFFFFE;
   }

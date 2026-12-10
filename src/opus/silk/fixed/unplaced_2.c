@@ -2258,17 +2258,17 @@ unsigned int opus_silk_fixed_5f5e0(__int64 a1, __int64 a2, __int64 a3,
   else {
     v30 = v29 >> (v28 + 13);
   }
-  v31 = (int)0x80000000 >> (-13 - v28);
+  v31 = (int)0x80000000 >> ((-13 - v28) & 31);
   if (v31 <= v29) {
     v31 = v29;
   }
-  if ((int)(0x7FFFFFFFu >> (-13 - v28)) >= v29) {
+  if ((int)(0x7FFFFFFFu >> ((-13 - v28) & 31)) >= v29) {
     v32 = v31;
   }
   else {
-    v32 = 0x7FFFFFFFu >> (-13 - v28);
+    v32 = 0x7FFFFFFFu >> ((-13 - v28) & 31);
   }
-  v33 = v32 << (-13 - v28);
+  v33 = v32 << ((-13 - v28) & 31);
   if (v28 > -14) {
     v33 = v30;
   }
@@ -2557,7 +2557,7 @@ LABEL_28:
     v31 = __clz(v30);
     v32 = v31 - 1;
     v33 = v25 - v31;
-    v34 = v28 << v32;
+    v34 = v28 << (v32 & 31);
     v35 = (0x1FFFFFFF / (v34 >> 16) * (__int64)v26) >> 16;
     v36 =
         ((unsigned __int64)(0x1FFFFFFF / (v34 >> 16) *
@@ -2574,17 +2574,17 @@ LABEL_28:
     else {
       v37 = v36 >> (v33 + 15);
     }
-    v38 = (int)0x80000000 >> (-15 - v33);
+    v38 = (int)0x80000000 >> ((-15 - v33) & 31);
     if (v38 <= v36) {
       v38 = v36;
     }
-    if ((int)(0x7FFFFFFFu >> (-15 - v33)) >= v36) {
+    if ((int)(0x7FFFFFFFu >> ((-15 - v33) & 31)) >= v36) {
       v39 = v38;
     }
     else {
-      v39 = 0x7FFFFFFFu >> (-15 - v33);
+      v39 = 0x7FFFFFFFu >> ((-15 - v33) & 31);
     }
-    v40 = v39 << (-15 - v33);
+    v40 = v39 << ((-15 - v33) & 31);
     if (v33 > -16) {
       v40 = v37;
     }
@@ -2691,17 +2691,17 @@ LABEL_48:
   }
   else {
     v65 = -15 - v61;
-    v66 = (int)0x80000000 >> v65;
-    if ((int)0x80000000 >> v65 <= v64) {
+    v66 = (int)0x80000000 >> (v65 & 31);
+    if ((int)0x80000000 >> (v65 & 31) <= v64) {
       v66 = v64;
     }
-    if ((int)(0x7FFFFFFFu >> v65) >= v64) {
+    if ((int)(0x7FFFFFFFu >> (v65 & 31)) >= v64) {
       v67 = v66;
     }
     else {
-      v67 = 0x7FFFFFFFu >> v65;
+      v67 = 0x7FFFFFFFu >> (v65 & 31);
     }
-    v49 = v67 << v65;
+    v49 = v67 << (v65 & 31);
   }
 LABEL_72:
   opus_silk_fixed_5ef40(a1, &v72_.v72, (__int64)v44, v49);

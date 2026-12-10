@@ -53,7 +53,7 @@ __int64 nn_codec_FDKreadBits(int* a1, unsigned int a2)
   LABEL_8:
     v13 = v4 - a2;
     a1[1] = v13;
-    v12 = v6 >> v13;
+    v12 = v6 >> (v13 & 31);
     return v12 & v5;
   }
   v7 = nn_codec_FDK_getValidBits_plt(a1 + 2);
@@ -182,7 +182,7 @@ __int64 aacdec_drc_33a720(__int64 a1, unsigned int* a2, unsigned int* a3,
     *a2 = v20 | v21;
     v15 = v22 + v19;
     if (v15 <= 3) {
-      v23 = v17 << (4 - v15);
+      v23 = v17 << ((4 - v15) & 31);
       *a2 = v23;
       a2[1] = 0;
       v14 = SdkData_e87a50[0];
@@ -258,7 +258,7 @@ __int64 aacdec_drc_33a720(__int64 a1, unsigned int* a2, unsigned int* a3,
   }
   v28 = v15 - 4;
   a2[1] = v28;
-  v24 = (v17 >> v28) & v16;
+  v24 = (v17 >> (v28 & 31)) & v16;
   v25 = *a3 - 4;
   *a3 = v25;
   if (v24 > 10) {
@@ -315,7 +315,7 @@ LABEL_22:
           LABEL_56:
             v41 -= 8;
             a2[1] = v41;
-            if (((v33 >> v41) & v43) != 0xA5) {
+            if (((v33 >> (v41 & 31)) & v43) != 0xA5) {
               goto LABEL_64;
             }
           }
@@ -364,7 +364,7 @@ LABEL_22:
       *a2 = v54 | v55;
       v34 = v56 + v53;
       if (v34 <= 3) {
-        v57 = v35 << (4 - v34);
+        v57 = v35 << ((4 - v34) & 31);
         *(_QWORD*)a2 = v57;
       LABEL_71:
         *a3 -= 4;
@@ -393,14 +393,14 @@ LABEL_22:
             *a2 = v68 | v69;
             v65 = v70 + v67;
             if (v65 <= 7) {
-              v63 = v61 << (8 - v65);
+              v63 = v61 << ((8 - v65) & 31);
               *(_QWORD*)a2 = v63;
               goto LABEL_76;
             }
           }
           v62 = v65 - 8;
           a2[1] = v62;
-          v63 = v61 >> v62;
+          v63 = v61 >> (v62 & 31);
         LABEL_76:
           v64 = v63 & v59;
           v60 += v64;
@@ -418,7 +418,7 @@ LABEL_22:
     }
     v58 = v34 - 4;
     a2[1] = v58;
-    v57 = v35 >> v58;
+    v57 = v35 >> (v58 & 31);
     goto LABEL_71;
   }
   if (v24 != 3 || a6 != 0 || (*(_BYTE*)(a1 + 68) & 0x40) == 0) {
@@ -654,8 +654,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
     v13 = v6;
     v14 = SdkData_e87a50[0];
     v15 = a2[1];
-    v16 = *(_DWORD*)((char*)SdkData_e87a50[0] +
-                     (unsigned __int64)(*(_BYTE**)0x20LL));
+    v16 = *(_DWORD*)((char*)SdkData_e87a50[0] + 0x20);
     if (v15 < 9) {
       v24 = nn_codec_FDK_getValidBits_plt(a2 + 2);
       if (31 - a2[1] >= v24) {
@@ -672,7 +671,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
       v15 = v28 + v25;
       if (v15 < 8) {
         v11 = 8;
-        v29 = (_DWORD)v17 << (8 - v15);
+        v29 = (_DWORD)v17 << ((8 - v15) & 31);
         *a2 = v29;
         a2[1] = 0;
         if ((v29 & v16) != 0xBC) {
@@ -693,7 +692,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
         *a2 = v17;
         v30 = v35 + v32;
         if (v30 <= 7) {
-          *(_QWORD*)a2 = (unsigned int)((_DWORD)v17 << (8 - v30));
+          *(_QWORD*)a2 = (unsigned int)((_DWORD)v17 << ((8 - v30) & 31));
         LABEL_34:
           v37 = nn_codec_FDK_getValidBits_plt(a2 + 2);
           if (31 - a2[1] >= v37) {
@@ -710,7 +709,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
           v36 = v41 + v38;
           if (v36 <= 2) {
             v42 = *(_DWORD*)((char*)((__int64*)0x4LL) + (_QWORD)v14);
-            *(_QWORD*)a2 = (unsigned int)((_DWORD)v17 << (3 - v36));
+            *(_QWORD*)a2 = (unsigned int)((_DWORD)v17 << ((3 - v36) & 31));
           LABEL_40:
             v44 = nn_codec_FDK_getValidBits_plt(a2 + 2);
             if (31 - a2[1] >= v44) {
@@ -845,7 +844,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
                         else {
                           v100 = 16 - v81;
                           v81 = 0;
-                          v17 = (unsigned int)((_DWORD)v17 << v100);
+                          v17 = (unsigned int)((_DWORD)v17 << (v100 & 31));
                           *a2 = v17;
                         }
                         v11 += 16;
@@ -870,7 +869,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
                         else {
                           v106 = 16 - v81;
                           v81 = 0;
-                          v17 = (unsigned int)((_DWORD)v17 << v106);
+                          v17 = (unsigned int)((_DWORD)v17 << (v106 & 31));
                           *a2 = v17;
                         }
                         v11 += 16;
@@ -909,7 +908,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
                     if (v87 + v84 <= 7) {
                       v88 = 8 - v81;
                       v81 = 0;
-                      v17 = (unsigned int)((_DWORD)v17 << v88);
+                      v17 = (unsigned int)((_DWORD)v17 << (v88 & 31));
                       *(_QWORD*)a2 = (unsigned int)v17;
                       v11 = 32;
                       if (v68 == 0) {
@@ -934,7 +933,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
                       else {
                         v94 = 16 - v81;
                         v81 = 0;
-                        v17 = (unsigned int)((_DWORD)v17 << v94);
+                        v17 = (unsigned int)((_DWORD)v17 << (v94 & 31));
                         *a2 = v17;
                       }
                       v11 += 16;
@@ -946,7 +945,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
                 LABEL_75:
                   v74 = v67 - 1;
                   a2[1] = v74;
-                  v75 = ((unsigned int)v17 >> v74) & v42;
+                  v75 = ((unsigned int)v17 >> (v74 & 31)) & v42;
                   if (v74 > 1) {
                     goto LABEL_82;
                   }
@@ -955,7 +954,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
               LABEL_68:
                 v67 = v61 - 1;
                 a2[1] = v67;
-                v68 = ((unsigned int)v17 >> v67) & v42;
+                v68 = ((unsigned int)v17 >> (v67 & 31)) & v42;
                 if (v67 > 1) {
                   goto LABEL_75;
                 }
@@ -972,7 +971,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
           LABEL_44:
             v49 = v43 - 1;
             a2[1] = v49;
-            v50 = ((unsigned int)v17 >> v49) & v42;
+            v50 = ((unsigned int)v17 >> (v49 & 31)) & v42;
             if (v49 > 1) {
               goto LABEL_61;
             }
@@ -1001,7 +1000,7 @@ __int64 nn_codec_aacDecoder_drcMarkPayload(__int64 a1, unsigned int* a2, int a3)
     }
     v30 = v15 - 8;
     a2[1] = v30;
-    if ((((unsigned int)v17 >> v30) & v16) != 0xBC) {
+    if ((((unsigned int)v17 >> (v30 & 31)) & v16) != 0xBC) {
       return 8;
     }
     if (v30 > 8) {
@@ -1029,7 +1028,7 @@ LABEL_4:
   LABEL_16:
     v23 = v8 - 1;
     a2[1] = v23;
-    if ((((unsigned int)v10 >> v23) & v9) == 0) {
+    if ((((unsigned int)v10 >> (v23 & 31)) & v9) == 0) {
       v11 = 4;
       if (v23 > 1) {
         goto LABEL_129;
@@ -1087,7 +1086,7 @@ LABEL_49:
     goto LABEL_125;
   }
   v11 = 12;
-  *(_QWORD*)a2 = (unsigned int)((_DWORD)v10 << (8 - v23));
+  *(_QWORD*)a2 = (unsigned int)((_DWORD)v10 << ((8 - v23) & 31));
 LABEL_125:
   v107 = nn_codec_FDK_getValidBits_plt(a2 + 2);
   if (31 - a2[1] >= v107) {
@@ -1120,7 +1119,7 @@ LABEL_125:
       *a2 = v10;
       v112 = v117 + v114;
       if (v112 <= 6) {
-        *(_QWORD*)a2 = (unsigned int)((_DWORD)v10 << (7 - v112));
+        *(_QWORD*)a2 = (unsigned int)((_DWORD)v10 << ((7 - v112) & 31));
         v11 += 8;
         goto LABEL_146;
       }
@@ -1157,7 +1156,7 @@ LABEL_125:
           v112 = v123 + v120;
           if (v112 <= 6) {
             v11 += 8;
-            *(_QWORD*)a2 = (unsigned int)((_DWORD)v10 << (7 - v112));
+            *(_QWORD*)a2 = (unsigned int)((_DWORD)v10 << ((7 - v112) & 31));
             goto LABEL_146;
           }
         LABEL_152:
@@ -1196,7 +1195,7 @@ LABEL_125:
 LABEL_129:
   v112 = v23 - 1;
   a2[1] = v112;
-  if ((((unsigned int)v10 >> v112) & v9) != 0) {
+  if ((((unsigned int)v10 >> (v112 & 31)) & v9) != 0) {
     if (v112 > 7) {
       goto LABEL_138;
     }
@@ -1224,7 +1223,7 @@ LABEL_155:
   LABEL_159:
     v134 = v112 - 1;
     a2[1] = v134;
-    if ((((unsigned int)v10 >> v134) & v9) != 0) {
+    if ((((unsigned int)v10 >> (v134 & 31)) & v9) != 0) {
       v135 = *(_DWORD*)((char*)((__int64*)0xCLL) + (_QWORD)v7 + 4);
       if (v134 > 4) {
         goto LABEL_171;
@@ -1255,7 +1254,7 @@ LABEL_155:
     *a2 = v10;
     v134 = v141 + v138;
     if (v134 <= 3) {
-      v142 = (_DWORD)v10 << (4 - v134);
+      v142 = (_DWORD)v10 << ((4 - v134) & 31);
       *a2 = v142;
       a2[1] = 0;
       v136 = v142 & v135 | 1;
@@ -1275,7 +1274,7 @@ LABEL_155:
       v143 = v148 + v145;
       if (v148 + v145 <= 3) {
         v134 = 0;
-        v10 = (unsigned int)((_DWORD)v10 << (4 - v143));
+        v10 = (unsigned int)((_DWORD)v10 << ((4 - v143) & 31));
         *(_QWORD*)a2 = (unsigned int)v10;
         if (v136 < 1) {
           goto LABEL_177;
@@ -1318,7 +1317,7 @@ LABEL_155:
         }
         v155 = 8 - v134;
         v134 = 0;
-        v10 = (unsigned int)((_DWORD)v10 << v155);
+        v10 = (unsigned int)((_DWORD)v10 << (v155 & 31));
         *(_QWORD*)a2 = (unsigned int)v10;
       }
     LABEL_188:
@@ -1394,7 +1393,7 @@ LABEL_199:
   }
   v167 = 8 - v161;
   v161 = 0;
-  v10 = (unsigned int)((_DWORD)v10 << v167);
+  v10 = (unsigned int)((_DWORD)v10 << (v167 & 31));
   *a2 = v10;
 LABEL_205:
   v11 += 8;
@@ -1428,7 +1427,7 @@ LABEL_207:
     }
     v174 = 8 - v161;
     v161 = 0;
-    v10 = (unsigned int)((_DWORD)v10 << v174);
+    v10 = (unsigned int)((_DWORD)v10 << (v174 & 31));
     *(_QWORD*)a2 = (unsigned int)v10;
   }
 LABEL_215:
@@ -1934,7 +1933,7 @@ LABEL_106:
         }
       }
       else {
-        v89 = *(v82 - 2) >> v88;
+        v89 = *(v82 - 2) >> (v88 & 31);
         *(v82 - 2) = v89;
         v90 = *((_DWORD*)v81 - 1);
         v24 = __OFSUB__((_DWORD)v44, v90);
@@ -1943,7 +1942,7 @@ LABEL_106:
           goto LABEL_126;
         }
       }
-      v92 = *(v82 - 1) >> v91;
+      v92 = *(v82 - 1) >> (v91 & 31);
       *(v82 - 1) = v92;
       v93 = v44 - *(_DWORD*)v81;
       if ((int)v44 <= (signed __int32)*(_DWORD*)v81) {
@@ -1970,7 +1969,7 @@ LABEL_106:
       }
     LABEL_110:
       result = (unsigned int)v82[1];
-      v83 = (int)result >> v96;
+      v83 = (int)result >> (v96 & 31);
       v82[1] = v83;
     LABEL_111:
       v80 -= 4;
@@ -2010,7 +2009,7 @@ LABEL_106:
           goto LABEL_144;
         }
       }
-      v101 = *v99 >> v103;
+      v101 = *v99 >> (v103 & 31);
       *v99++ = v101;
       if (v101 != 0x40000000) {
         v79 = 1;

@@ -1185,41 +1185,41 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
           v249 = v223 + v247 + 1025;
           v250 = *((__int16*)v116 + v223 + (int)v247 + 1024);
           v251 = *((__int16*)v116 + v223 + (int)v247 + 1026);
-          v252 = (unsigned int)(v250 * v250) >> v225;
+          v252 = (unsigned int)(v250 * v250) >> (v225 & 31);
           v253 = v226 + v247;
           v247 += 8;
           v254 = v252 + v227;
           v255 = *((__int16*)v116 + v249);
           v256 = *((__int16*)v116 + v253 + 1025);
           v257 = *((__int16*)v116 + v253 + 1024);
-          v258 = ((unsigned int)(v251 * v251) >> v225) +
-                 ((unsigned int)(v255 * v255) >> v225);
+          v258 = ((unsigned int)(v251 * v251) >> (v225 & 31)) +
+                 ((unsigned int)(v255 * v255) >> (v225 & 31));
           v259 = *((__int16*)v116 + v253 + 1026);
           v260 = v258 + v254;
           v261 = *((__int16*)v116 + v253 + 1027);
           v262 = *((__int16*)v116 + v248 + 1028);
-          v263 = ((unsigned int)(v259 * v259) >> v225) +
-                 ((unsigned int)(v256 * v256) >> v225);
+          v263 = ((unsigned int)(v259 * v259) >> (v225 & 31)) +
+                 ((unsigned int)(v256 * v256) >> (v225 & 31));
           v264 = *((__int16*)v116 + v248 + 1027);
-          v265 = v263 + ((unsigned int)(v257 * v257) >> v225) + v228;
-          v266 = ((unsigned int)(v262 * v262) >> v225) +
-                 ((unsigned int)(v264 * v264) >> v225);
+          v265 = v263 + ((unsigned int)(v257 * v257) >> (v225 & 31)) + v228;
+          v266 = ((unsigned int)(v262 * v262) >> (v225 & 31)) +
+                 ((unsigned int)(v264 * v264) >> (v225 & 31));
           v267 = *((__int16*)v116 + v253 + 1028);
           v268 = *((__int16*)v116 + v248 + 1029);
-          v269 = ((unsigned int)(v268 * v268) >> v225) + v266;
+          v269 = ((unsigned int)(v268 * v268) >> (v225 & 31)) + v266;
           v270 = *((__int16*)v116 + v253 + 1029);
           v271 = v269 + v260;
           v272 = *((__int16*)v116 + v248 + 1030);
           v273 = *((__int16*)v116 + v248 + 1031);
-          v274 = ((unsigned int)(v270 * v270) >> v225) +
-                 ((unsigned int)(v267 * v267) >> v225) +
-                 ((unsigned int)(v261 * v261) >> v225);
+          v274 = ((unsigned int)(v270 * v270) >> (v225 & 31)) +
+                 ((unsigned int)(v267 * v267) >> (v225 & 31)) +
+                 ((unsigned int)(v261 * v261) >> (v225 & 31));
           v275 = *((__int16*)v116 + v253 + 1030);
           v276 = *((__int16*)v116 + v253 + 1031);
-          v227 = ((unsigned int)(v273 * v273) >> v225) +
-                 ((unsigned int)(v272 * v272) >> v225) + v271;
-          v228 = ((unsigned int)(v276 * v276) >> v225) +
-                 ((unsigned int)(v275 * v275) >> v225) + v274 + v265;
+          v227 = ((unsigned int)(v273 * v273) >> (v225 & 31)) +
+                 ((unsigned int)(v272 * v272) >> (v225 & 31)) + v271;
+          v228 = ((unsigned int)(v276 * v276) >> (v225 & 31)) +
+                 ((unsigned int)(v275 * v275) >> (v225 & 31)) + v274 + v265;
         } while (v224 != v247);
       }
       else {
@@ -1234,9 +1234,9 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
         do {
           v280 = *((__int16*)v116 + v278++);
           --v279;
-          v227 += (unsigned int)(v280 * v280) >> v225;
+          v227 += (unsigned int)(v280 * v280) >> (v225 & 31);
           v281 = *((__int16*)v116 + v277++);
-          v228 += (unsigned int)(v281 * v281) >> v225;
+          v228 += (unsigned int)(v281 * v281) >> (v225 & 31);
         } while (v279 != 0);
       }
     LABEL_278:

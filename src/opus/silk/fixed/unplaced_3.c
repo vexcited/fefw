@@ -583,7 +583,7 @@ __int64 opus_silk_fixed_64800(__int64 a1, int* a2, int a3)
         else {
           v43 = v41;
         }
-        v44 = v43 << (2 - v37);
+        v44 = v43 << ((2 - v37) & 31);
         if (v37 > 1) {
           v44 = v42;
         }

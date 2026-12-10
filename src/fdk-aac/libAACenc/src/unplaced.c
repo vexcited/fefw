@@ -163,7 +163,7 @@ __int64 fdk_aac_libAACenc_src_388420(unsigned int* a1, _BYTE* a2, __int64 a3,
   LABEL_23:
     v38 = v19 - 2;
     a1[1] = v38;
-    v39 = (v21 >> v38) & v20;
+    v39 = (v21 >> (v38 & 31)) & v20;
     {
       v28 = *(_DWORD*)((char*)(*(void*(*)[1])0x18LL) + (_QWORD)v18);
       __asm__ volatile("" ::"r"(v28));
@@ -178,7 +178,7 @@ __int64 fdk_aac_libAACenc_src_388420(unsigned int* a1, _BYTE* a2, __int64 a3,
     }
     goto LABEL_17;
   }
-  v27 = v21 << (2 - v19);
+  v27 = v21 << ((2 - v19) & 31);
   *a1 = v27;
   a1[1] = 0;
   LOBYTE(v27) = v27 & v20;
@@ -221,7 +221,7 @@ LABEL_17:
   *a1 = v32 | v33;
   v29 = v34 + v31;
   if (v29 <= 5) {
-    v36 = v35 << (6 - v29);
+    v36 = v35 << ((6 - v29) & 31);
     *a1 = v36;
     a1[1] = 0;
     LOBYTE(v37) = v36 & v28;
@@ -235,7 +235,7 @@ LABEL_17:
 LABEL_25:
   v40 = v29 - 6;
   a1[1] = v40;
-  LOBYTE(v37) = (v35 >> v40) & v28;
+  LOBYTE(v37) = (v35 >> (v40 & 31)) & v28;
   a2[2] = v37;
   v37 = (unsigned __int8)v37;
   if ((unsigned __int8)v37 >= v5) {
@@ -282,7 +282,7 @@ LABEL_26:
       *a1 = v51 | v52;
       v47 = v53 + v50;
       if (v47 <= 4) {
-        v54 = v48 << (5 - v47);
+        v54 = v48 << ((5 - v47) & 31);
         *a1 = v54;
         a1[1] = 0;
         {
@@ -312,7 +312,7 @@ LABEL_26:
       v55 = &a2[v44];
       __asm__ volatile("" ::"r"(v55));
     }
-    a2[v44 + 3] = (v48 >> v63) & v42;
+    a2[v44 + 3] = (v48 >> (v63 & 31)) & v42;
     {
       v56 = a1[1];
       __asm__ volatile("" ::"r"(v56));
@@ -347,14 +347,14 @@ LABEL_26:
     *a1 = v59 | v60;
     v56 = v61 + v58;
     if (v56 <= 3) {
-      v45 = v62 << (4 - v56);
+      v45 = v62 << ((4 - v56) & 31);
       *(_QWORD*)a1 = v45;
       goto LABEL_28;
     }
   LABEL_43:
     v64 = v56 - 4;
     a1[1] = v64;
-    v45 = v62 >> v64;
+    v45 = v62 >> (v64 & 31);
   LABEL_28:
     a2[v44 + 7] = v45 & v43;
     v41 += (unsigned __int8)v55[3];
@@ -528,7 +528,7 @@ __int64 fdk_aac_libAACenc_src_39a0c0(__int64 a1, __int64 a2, unsigned int* a3)
   v17 = SdkData_e87a50[0];
   a3[1] = v16;
   v18 = *(_DWORD*)&(*(_BYTE(*)[4])0x20LL)[(_QWORD)v17];
-  if (((v10 >> v16) & v18) != 0x41) {
+  if (((v10 >> (v16 & 31)) & v18) != 0x41) {
     return 258;
   }
   if (v16 <= 8) {
@@ -550,7 +550,7 @@ __int64 fdk_aac_libAACenc_src_39a0c0(__int64 a1, __int64 a2, unsigned int* a3)
     *a3 = v21 | v22;
     v16 = v23 + v20;
     if (v16 < 8) {
-      v24 = v10 << (8 - v16);
+      v24 = v10 << ((8 - v16) & 31);
       *a3 = v24;
       a3[1] = 0;
       if ((v24 & v18) != 0x44) {
@@ -561,7 +561,7 @@ __int64 fdk_aac_libAACenc_src_39a0c0(__int64 a1, __int64 a2, unsigned int* a3)
   }
   v8 = v16 - 8;
   a3[1] = v8;
-  if (((v10 >> v8) & v18) != 0x44) {
+  if (((v10 >> (v8 & 31)) & v18) != 0x44) {
     return 258;
   }
   if (v8 <= 8) {
@@ -590,13 +590,13 @@ __int64 fdk_aac_libAACenc_src_39a0c0(__int64 a1, __int64 a2, unsigned int* a3)
       goto LABEL_26;
     }
   LABEL_11:
-    *(_QWORD*)a3 = v10 << (8 - v8);
+    *(_QWORD*)a3 = v10 << ((8 - v8) & 31);
     return 258;
   }
 LABEL_26:
   v30 = v8 - 8;
   a3[1] = v30;
-  if (((v10 >> v30) & v18) != 0x49) {
+  if (((v10 >> (v30 & 31)) & v18) != 0x49) {
     return 258;
   }
   if (v30 <= 8) {
@@ -618,7 +618,7 @@ LABEL_26:
     *a3 = v33 | v34;
     v30 = v35 + v32;
     if (v30 < 8) {
-      v36 = v10 << (8 - v30);
+      v36 = v10 << ((8 - v30) & 31);
       *a3 = v36;
       a3[1] = 0;
       if ((v36 & v18) == 0x46) {
@@ -633,7 +633,7 @@ LABEL_26:
   }
   v38 = v30 - 8;
   a3[1] = v38;
-  if (((v10 >> v38) & v18) != 0x46) {
+  if (((v10 >> (v38 & 31)) & v18) != 0x46) {
     return 258;
   }
   {
@@ -643,7 +643,7 @@ LABEL_26:
   if (v38 > 1) {
   LABEL_40:
     v44 = v38 - 1;
-    v45 = v10 >> v44;
+    v45 = v10 >> (v44 & 31);
     a3[1] = v44;
     goto LABEL_44;
   }
@@ -727,7 +727,7 @@ LABEL_44:
   }
   v54 = v47 - 1;
   a3[1] = v54;
-  *(_BYTE*)(a1 + 9) = (v48 >> v54) & v37;
+  *(_BYTE*)(a1 + 9) = (v48 >> (v54 & 31)) & v37;
   {
     v55 = a3[1];
     __asm__ volatile("" ::"r"(v55));
@@ -778,7 +778,7 @@ LABEL_55:
 LABEL_59:
   v63 = v55 - 1;
   a3[1] = v63;
-  *(_BYTE*)(a1 + 10) = (v56 >> v63) & v37;
+  *(_BYTE*)(a1 + 10) = (v56 >> (v63 & 31)) & v37;
   {
     v64 = a3[1];
     __asm__ volatile("" ::"r"(v64));
@@ -834,7 +834,7 @@ LABEL_62:
 LABEL_66:
   v72 = v64 - 1;
   a3[1] = v72;
-  v73 = (v65 >> v72) & v37;
+  v73 = (v65 >> (v72 & 31)) & v37;
   {
     v74 = *(_DWORD*)((char*)((char*)0x40LL) + (_QWORD)v17);
     __asm__ volatile("" ::"r"(v74));
@@ -874,14 +874,14 @@ LABEL_69:
   *a3 = v80 | v81;
   v75 = v82 + v79;
   if (v75 <= 0xF) {
-    v83 = v76 << (16 - v75);
+    v83 = v76 << ((16 - v75) & 31);
     *(_QWORD*)a3 = v83;
     goto LABEL_75;
   }
 LABEL_74:
   v84 = v75 - 16;
   a3[1] = v84;
-  v83 = v76 >> v84;
+  v83 = v76 >> (v84 & 31);
 LABEL_75:
   v85 = v83 & v74;
   {
@@ -915,7 +915,7 @@ LABEL_75:
     *a3 = v91 | v92;
     v87 = v93 + v90;
     if (v87 <= 6) {
-      v94 = v88 << (7 - v87);
+      v94 = v88 << ((7 - v87) & 31);
       *(_QWORD*)a3 = v94;
       goto LABEL_83;
     }
@@ -928,7 +928,7 @@ LABEL_75:
   }
   v95 = v87 - 7;
   a3[1] = v95;
-  v94 = v88 >> v95;
+  v94 = v88 >> (v95 & 31);
 LABEL_83:
   {
     v96 = *(_DWORD*)((char*)((__int64*)0xCLL) + (_QWORD)v17 + 4);
@@ -947,7 +947,7 @@ LABEL_83:
   LABEL_90:
     v105 = v97 - 4;
     a3[1] = v105;
-    v104 = v98 >> v105;
+    v104 = v98 >> (v105 & 31);
     goto LABEL_91;
   }
   v99 = nn_codec_FDK_getValidBits_plt((__int64)(a3 + 2));
@@ -973,7 +973,7 @@ LABEL_83:
   if (v97 > 3) {
     goto LABEL_90;
   }
-  v104 = v98 << (4 - v97);
+  v104 = v98 << ((4 - v97) & 31);
   *(_QWORD*)a3 = v104;
 LABEL_91:
   {

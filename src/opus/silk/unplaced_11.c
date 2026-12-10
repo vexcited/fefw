@@ -229,7 +229,7 @@ __int64 opus_silk_46a80(char* a1, __int16* a2, __int16* a3, __int64 a4, int a5,
             v53 = v48 + 29;
             v54 = -8 - v48;
             v55 = v50 * (__int64)v52;
-            v56 = (int)0x80000000 >> v54;
+            v56 = (int)0x80000000 >> (v54 & 31);
             v57 = (v55 >> 16) + v51;
             v58 = v57 >> v47;
             if (v53 >= 0x35) {
@@ -238,16 +238,16 @@ __int64 opus_silk_46a80(char* a1, __int16* a2, __int16* a3, __int64 a4, int a5,
             if (v56 <= v57) {
               v56 = v57;
             }
-            if ((int)(0x7FFFFFFFu >> v54) >= v57) {
+            if ((int)(0x7FFFFFFFu >> (v54 & 31)) >= v57) {
               v59 = v56;
             }
             else {
-              v59 = 0x7FFFFFFFu >> v54;
+              v59 = 0x7FFFFFFFu >> (v54 & 31);
             }
             v60 = v53 > 0x14;
             v61 = *v39;
             v39 += 2;
-            v62 = v59 << v54;
+            v62 = v59 << (v54 & 31);
             v64 = *v33;
             v33 += 2;
             v63 = v64;

@@ -141,7 +141,7 @@ __int64 denormalise_bands(__int64 a1, __int64 a2, int* a3, __int64 a4, int a5,
       LABEL_34:
         v35 = *v22++;
         ++v24;
-        *v21++ = (int)(v31 * v35) >> v30;
+        *v21++ = (int)(v31 * v35) >> (v30 & 31);
       } while (v24 < v27);
     LABEL_16:
       ++v19;
@@ -1123,10 +1123,10 @@ __int64 quant_all_bands(unsigned int a1, __int64 a2, int a3, __int64 a4,
           v139 = v138 - 17;
           v138 = 17 - v138;
           v140 = v137 >> 15 == 0;
-          LODWORD(v141) = v133 >> v138;
-          v142 = v133 << v139;
-          v143 = v134 >> v138;
-          LODWORD(v144) = v134 << v139;
+          LODWORD(v141) = v133 >> (v138 & 31);
+          v142 = v133 << (v139 & 31);
+          v143 = v134 >> (v138 & 31);
+          LODWORD(v144) = v134 << (v139 & 31);
           v145 = *((unsigned int*)v267_.v321 + 7);
           if (v140) {
             v141 = v142;

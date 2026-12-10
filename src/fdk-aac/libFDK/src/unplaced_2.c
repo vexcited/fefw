@@ -27,15 +27,15 @@ unsigned __int64 fdk_aac_libFDK_src_36d0d0(void* this_, char a2)
   int v18;
 
   v2 = ((unsigned __int64)(683565276LL * (int)this_) >> 31) & 0xFFFFFFFE;
-  v3 = v2 >> (21 - a2);
+  v3 = v2 >> ((21 - a2) & 31);
   if (v3 >= 0) {
-    LOWORD(v4) = v2 >> (21 - a2);
+    LOWORD(v4) = v2 >> ((21 - a2) & 31);
   }
   else {
     v4 = -v3;
   }
   v5 = v4 & 0x3FF;
-  v6 = 1686629713LL * (v2 & (unsigned int)~(-1 << (21 - a2)));
+  v6 = 1686629713LL * (v2 & (unsigned int)~(-1 << ((21 - a2) & 31)));
   v7 = v3 + 512;
   if (v5 > 0x200) {
     v5 = 1024 - v5;
@@ -95,15 +95,15 @@ unsigned __int64 fdk_aac_libFDK_src_36d1a0(void* this_, char a2)
   int v17;
 
   v2 = ((unsigned __int64)(683565276LL * (int)this_) >> 31) & 0xFFFFFFFE;
-  v3 = v2 >> (21 - a2);
+  v3 = v2 >> ((21 - a2) & 31);
   if (v3 >= 0) {
-    LOWORD(v4) = v2 >> (21 - a2);
+    LOWORD(v4) = v2 >> ((21 - a2) & 31);
   }
   else {
     v4 = -v3;
   }
   v5 = v4 & 0x3FF;
-  v6 = 1686629713LL * (v2 & (unsigned int)~(-1 << (21 - a2)));
+  v6 = 1686629713LL * (v2 & (unsigned int)~(-1 << ((21 - a2) & 31)));
   v7 = v3 + 512;
   if (v5 > 0x200) {
     v5 = 1024 - v5;

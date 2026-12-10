@@ -43,7 +43,7 @@ __int64 fdk_aac_libMpegTPDec_src_3a2440(int* a1)
       if (v4 > 7) {
         break;
       }
-      v5 = v7 << (8 - v4);
+      v5 = v7 << ((8 - v4) & 31);
       v4 = 0;
       *a1 = v5;
       a1[1] = 0;

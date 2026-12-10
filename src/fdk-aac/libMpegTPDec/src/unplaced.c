@@ -39,14 +39,13 @@ __int64 fdk_aac_libMpegTPDec_src_3a1220(__int64 a1, int* a2, int a3)
 
   nn_codec_FDKcrcReset_plt(a1);
   v6 = a2[1];
-  v7 = *(_DWORD*)((char*)SdkData_e87a50[0] +
-                  (unsigned __int64)(*(_BYTE**)0x20LL));
+  v7 = *(_DWORD*)((char*)SdkData_e87a50[0] + 0x20);
   if (v6 >= 9) {
     v8 = *a2;
   LABEL_8:
     v15 = v6 - 8;
     a2[1] = v15;
-    v14 = v8 >> v15;
+    v14 = v8 >> (v15 & 31);
     goto LABEL_9;
   }
   v9 = nn_codec_FDK_getValidBits_plt((__int64)(a2 + 2));
@@ -65,7 +64,7 @@ __int64 fdk_aac_libMpegTPDec_src_3a1220(__int64 a1, int* a2, int a3)
   if (v6 > 7) {
     goto LABEL_8;
   }
-  v14 = v8 << (8 - v6);
+  v14 = v8 << ((8 - v6) & 31);
   *(_QWORD*)a2 = v14;
 LABEL_9:
   *(_WORD*)(a1 + 80) = v14 & v7;
@@ -145,7 +144,7 @@ __int64 fdk_aac_libMpegTPDec_src_3a3650(int* a1)
       a1[14] = v22 | v23;
       v13 = v24 + v21;
       if (v13 <= 0xF) {
-        v25 = v15 << (16 - v13);
+        v25 = v15 << ((16 - v13) & 31);
         *((_QWORD*)a1 + 7) = v25;
       LABEL_32:
         *((_WORD*)a1 + 140) = v25 & v14;
@@ -174,7 +173,7 @@ __int64 fdk_aac_libMpegTPDec_src_3a3650(int* a1)
     }
     v26 = v13 - 16;
     a1[15] = v26;
-    v25 = v15 >> v26;
+    v25 = v15 >> (v26 & 31);
     goto LABEL_32;
   }
   if (v1 != 10) {
@@ -360,8 +359,7 @@ __int64 fdk_aac_libMpegTPDec_src_3a3e60(__int64 a1, unsigned int* a2)
   v72 = 0;
   v73 = -1;
   v11 = ~(-1 << v7);
-  v12 = *(_DWORD*)((char*)SdkData_e87a50[0] +
-                   (unsigned __int64)(*(_BYTE**)0x20LL));
+  v12 = *(_DWORD*)((char*)SdkData_e87a50[0] + 0x20);
   while (1) {
     v77 = v8;
     if (*(_DWORD*)(a1 + 104) == 0) {
@@ -581,7 +579,7 @@ LABEL_23:
     LABEL_32:
       v25 = v17 - v7;
       *(_DWORD*)(a1 + 60) = v25;
-      v26 = (v19 >> v25) & v18;
+      v26 = (v19 >> (v25 & 31)) & v18;
       if ((*(_BYTE*)(a1 + 1416) & 1) == 0) {
       LABEL_33:
         if (v26 != v6) {
@@ -603,7 +601,7 @@ LABEL_23:
               v25 -= 8;
               *(_DWORD*)(a1 + 60) = v25;
               v15 -= 8;
-              v26 = (v19 >> v25) & v12 | v11 & (v26 << 8);
+              v26 = (v19 >> (v25 & 31)) & v12 | v11 & (v26 << 8);
               if (v15 < v9) {
                 goto LABEL_43;
               }

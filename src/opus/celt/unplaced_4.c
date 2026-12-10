@@ -666,7 +666,7 @@ bool opus_celt_2ffe0(__int64 a1, unsigned int a2, int a3, _WORD* a4, _DWORD* a5,
     LABEL_141:
       v102 = (_WORD*)v11 + v99;
       for (j = v60; j != 0; --j) {
-        *v102 = (unsigned __int16)*v102 << v98;
+        *v102 = (unsigned __int16)*v102 << (v98 & 31);
         ++v102;
       }
       goto LABEL_143;
@@ -675,14 +675,14 @@ bool opus_celt_2ffe0(__int64 a1, unsigned int a2, int a3, _WORD* a4, _DWORD* a5,
     v101 = 0;
     do {
       v101 -= 8;
-      *(v100 - 4) = (unsigned __int16)*(v100 - 4) << v98;
-      *(v100 - 3) = (unsigned __int16)*(v100 - 3) << v98;
-      *(v100 - 2) = (unsigned __int16)*(v100 - 2) << v98;
-      *(v100 - 1) = (unsigned __int16)*(v100 - 1) << v98;
-      *v100 = (unsigned __int16)*v100 << v98;
-      v100[1] = (unsigned __int16)v100[1] << v98;
-      v100[2] = (unsigned __int16)v100[2] << v98;
-      v100[3] = (unsigned __int16)v100[3] << v98;
+      *(v100 - 4) = (unsigned __int16)*(v100 - 4) << (v98 & 31);
+      *(v100 - 3) = (unsigned __int16)*(v100 - 3) << (v98 & 31);
+      *(v100 - 2) = (unsigned __int16)*(v100 - 2) << (v98 & 31);
+      *(v100 - 1) = (unsigned __int16)*(v100 - 1) << (v98 & 31);
+      *v100 = (unsigned __int16)*v100 << (v98 & 31);
+      v100[1] = (unsigned __int16)v100[1] << (v98 & 31);
+      v100[2] = (unsigned __int16)v100[2] << (v98 & 31);
+      v100[3] = (unsigned __int16)v100[3] << (v98 & 31);
       v100 += 8;
     } while (v21 != v101);
     v99 = -v101;

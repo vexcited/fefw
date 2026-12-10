@@ -84,13 +84,13 @@ __int64 fdk_aac_libAACdec_src_33ff30(__int64 result, __int64 a2)
   LABEL_15:
     v16 = v6 - 14;
     v3[1] = v16;
-    v14 = (v8 >> v16) & v7;
+    v14 = (v8 >> (v16 & 31)) & v7;
     if ((unsigned int)(v4 - 2) >= 2 && v4 != 0) {
       goto LABEL_11;
     }
     goto LABEL_20;
   }
-  v13 = v8 << (14 - v6);
+  v13 = v8 << ((14 - v6) & 31);
   *v3 = v13;
   v3[1] = 0;
   v14 = v13 & v7;
@@ -156,14 +156,14 @@ LABEL_24:
   LABEL_32:
     v27 = v19 - 6;
     v3[1] = v27;
-    v25 = (v20 >> v27) & v18;
+    v25 = (v20 >> (v27 & 31)) & v18;
     v26 = (char)v25;
     if ((unsigned int)(char)v25 <= 0x31) {
       goto LABEL_35;
     }
     goto LABEL_33;
   }
-  v25 = v20 << (6 - v19);
+  v25 = v20 << ((6 - v19) & 31);
   *v3 = v25;
   v3[1] = 0;
   LOBYTE(v25) = v25 & v18;
@@ -331,14 +331,14 @@ __int64 fdk_aac_libAACdec_src_35f650(unsigned int* a1, _BYTE* a2, __int64 a3,
     *a1 = v19 | v20;
     v7 = v21 + v18;
     if (v7 <= 1) {
-      v22 = v10 << (2 - v7);
+      v22 = v10 << ((2 - v7) & 31);
       *(_QWORD*)a1 = v22;
       goto LABEL_19;
     }
   LABEL_18:
     v23 = v7 - 2;
     *v8 = v23;
-    v22 = v10 >> v23;
+    v22 = v10 >> (v23 & 31);
   LABEL_19:
     a2[11] = v22 & v9;
     {
@@ -393,7 +393,7 @@ __int64 fdk_aac_libAACdec_src_35f650(unsigned int* a1, _BYTE* a2, __int64 a3,
       }
     }
     v32 = v24 - 1;
-    v33 = v26 >> v32;
+    v33 = v26 >> (v32 & 31);
     *v8 = v32;
     goto LABEL_26;
   }
@@ -443,7 +443,7 @@ LABEL_34:
       *a1 = v42 | v43;
       v37 = v44 + v41;
       if (v37 <= 6) {
-        v45 = v39 << (7 - v37);
+        v45 = v39 << ((7 - v37) & 31);
         *a1 = v45;
         a1[1] = 0;
         LOBYTE(v45) = v45 & v38;
@@ -465,7 +465,7 @@ LABEL_34:
     }
     v53 = v37 - 7;
     a1[1] = v53;
-    v45 = (v39 >> v53) & v38;
+    v45 = (v39 >> (v53 & 31)) & v38;
     v46 = 1;
     a2[8] = 0;
     *a2 = 1;
@@ -632,7 +632,7 @@ LABEL_34:
       if (v64 != 0) {
         v65 = v64 - 1;
         a1[1] = v65;
-        if ((v55 & (v63 >> v65)) == 0) {
+        if ((v55 & (v63 >> (v65 & 31))) == 0) {
           goto LABEL_39;
         }
       }
@@ -651,7 +651,7 @@ LABEL_34:
       }
       v57 = v54 - 1;
       a1[1] = v57;
-      if ((v55 & (v56 >> v57)) == 0) {
+      if ((v55 & (v56 >> (v57 & 31))) == 0) {
         goto LABEL_39;
       }
     }

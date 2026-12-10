@@ -127,7 +127,7 @@ LABEL_8:
       if (v12 > 1) {
         goto LABEL_15;
       }
-      v20 = v13 << (2 - v12);
+      v20 = v13 << ((2 - v12) & 31);
       v12 = 0;
       *a2 = v20;
       a2[1] = 0;
@@ -191,7 +191,7 @@ LABEL_8:
       if (v24 > 1) {
         goto LABEL_27;
       }
-      v32 = v25 << (2 - v24);
+      v32 = v25 << ((2 - v24) & 31);
       v24 = 0;
       *a2 = v32;
       a2[1] = 0;
@@ -643,7 +643,7 @@ __int64 nn_codec_CBlock_ReadSectionData(unsigned int* a1, __int64 a2,
       LABEL_40:
         v39 = v21 - v10;
         a1[1] = v39;
-        v46 = (v15 >> v39) & v33;
+        v46 = (v15 >> (v39 & 31)) & v33;
         if (v46 != v12) {
         LABEL_39:
           v45 = 0;
@@ -677,7 +677,7 @@ __int64 nn_codec_CBlock_ReadSectionData(unsigned int* a1, __int64 a2,
           }
           v39 -= v10;
           a1[1] = v39;
-          v46 = (v15 >> v39) & v33;
+          v46 = (v15 >> (v39 & 31)) & v33;
           v45 += v12;
           if (v46 != v12) {
             goto LABEL_49;
@@ -942,7 +942,7 @@ __int64 nn_codec_CBlock_ReadSpectralData(int* a1, __int64* a2, _QWORD* a3,
                 if (v31 > 1) {
                   goto LABEL_25;
                 }
-                v39 = v32 << (2 - v31);
+                v39 = v32 << ((2 - v31) & 31);
                 v31 = 0;
                 *a1 = v39;
                 a1[1] = 0;
@@ -1057,7 +1057,7 @@ __int64 nn_codec_CBlock_ReadSpectralData(int* a1, __int64* a2, _QWORD* a3,
                         v10 = v99;
                       LABEL_50:
                         v51 = v43 - 1;
-                        v52 = v44 >> v51;
+                        v52 = v44 >> (v51 & 31);
                         a1[1] = v51;
                       }
                       else {

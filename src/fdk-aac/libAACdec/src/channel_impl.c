@@ -139,8 +139,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
   v21 = 0;
   v84 = *(_DWORD*)((char*)SdkData_e87a50[0] +
                    (unsigned __int64)((__int64*)0x4LL));
-  v80 = *(_DWORD*)((char*)SdkData_e87a50[0] +
-                   (unsigned __int64)(*(_BYTE**)0x20LL));
+  v80 = *(_DWORD*)((char*)SdkData_e87a50[0] + 0x20);
   v79 = *(_DWORD*)((char*)SdkData_e87a50[0] +
                    (unsigned __int64)((__int64*)0xCLL) + 4);
   v88 = -1;
@@ -168,7 +167,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
         v26 = v46 + v43;
         if (v26 <= 3) {
           v11 = v85;
-          v47 = v27 << (4 - v26);
+          v47 = v27 << ((4 - v26) & 31);
           *(_QWORD*)a1 = v47;
           goto LABEL_101;
         }
@@ -178,7 +177,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
         v27 = *a1;
       }
       v73 = v26 - 4;
-      v47 = v27 >> v73;
+      v47 = v27 >> (v73 & 31);
       a1[1] = v73;
     LABEL_101:
       *(_BYTE*)(*a2 + 44LL) = v47 & v79;
@@ -192,7 +191,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
         v32 = *a1;
       LABEL_80:
         v59 = v31 - 1;
-        v60 = v32 >> v59;
+        v60 = v32 >> (v59 & 31);
         a1[1] = v59;
         goto LABEL_81;
       }
@@ -242,7 +241,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
         v28 = v52 + v49;
         if (v28 <= 7) {
           v11 = v85;
-          v53 = v29 << (8 - v28);
+          v53 = v29 << ((8 - v28) & 31);
           *(_QWORD*)a1 = v53;
           goto LABEL_105;
         }
@@ -252,7 +251,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
         v29 = *a1;
       }
       v74 = v28 - 8;
-      v53 = v29 >> v74;
+      v53 = v29 >> (v74 & 31);
       a1[1] = v74;
     LABEL_105:
       *(_BYTE*)(*(_QWORD*)(a2[v21] + 216LL) + 1251LL) = v53 & v80;
@@ -312,7 +311,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
       LABEL_88:
         v66 = v33 - 1;
         a1[1] = v66;
-        if (((v34 >> v66) & v84) != 0) {
+        if (((v34 >> (v66 & 31)) & v84) != 0) {
           goto LABEL_123;
         }
         goto LABEL_11;
@@ -406,7 +405,7 @@ __int64 nn_codec_CChannelElement_Read(unsigned int* a1, _QWORD* a2, __int64 a3,
       LABEL_95:
         v72 = v38 - 1;
         a1[1] = v72;
-        if (((v39 >> v72) & v84) != 0) {
+        if (((v39 >> (v72 & 31)) & v84) != 0) {
           goto LABEL_110;
         }
         goto LABEL_11;
