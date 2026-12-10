@@ -165,7 +165,7 @@ void MenuItem_188b0e0(_QWORD* a1, __int64 a2, __int64 a3)
   a1[130] = a1 + 130;
   a1[131] = a1 + 130;
   v7[0] = "Name";
-  v7[1] = (_BYTE*)(*(_WORD**)0x4LL);
+  v7[1] = (const char*)4;
   v4 = Element_1886290_alt1((__int64)a1, v7);
   if ((atomic_load_explicit((atomic_uchar* volatile)GameData_2130ea8,
                             memory_order_acquire) &
