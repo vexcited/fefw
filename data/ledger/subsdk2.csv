@@ -552,7 +552,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 18530,92,verified,src/movie/detail/movie_task_queue.cpp,_ZN5movie6detail9TaskQueue16HandleAsyncErrorENS_11MovieResultE
 185a0,516,verified,src/movie/detail/movie_task_queue_impl.c,movie_detail_TaskQueue_NotifyOfThreadEvent
 187d0,176,verified,src/movie/detail/movie_task_queue.cpp,_ZN5movie6detail9TaskQueue19GetNextTaskToInvokeEv
-18900,736,verified,src/movie/detail/movie_task_queue_impl.c,movie_detail_TaskQueue_ProcessEvents
+18900,744,verified,src/movie/detail/movie_task_queue_impl.c,movie_detail_TaskQueue_ProcessEvents
 18c20,820,verified,src/movie/detail/movie_task_queue_impl.c,movie_detail_TaskQueue_TaskQueueSocketHandlerThreadBody
 18f60,372,verified,src/movie/detail/movie_task_queue_impl.c,movie_detail_TaskQueue_ProcessEventRegistration
 19160,252,verified,src/movie/detail/movie_task_queue_impl.c,movie_detail_TaskQueue_ProcessEventUnregistration
@@ -703,7 +703,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 333a0,2752,disputed,src/opus/celt/celt_encoder_impl2.c,tf_analysis
 34060,1376,verified,src/opus/celt/celt_encoder.c,alloc_trim_analysis
 34f60,144,verified,src/opus/celt/celt_encoder.c,opus_custom_encoder_ctl
-35700,732,verified,src/opus/celt/unplaced_8.c,opus_celt_35700
+35700,840,disputed,src/opus/celt/unplaced_8.c,opus_celt_35700
 35cc0,852,verified,src/opus/celt/celt_lpc_impl.c,celt_fir_c
 360c0,460,verified,src/opus/celt/celt_lpc.c,xcorr_kernel_c
 36a60,1620,verified,src/opus/celt/celt_lpc_impl.c,_celt_autocorr
@@ -796,7 +796,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 4f690,380,verified,src/opus/silk/unplaced_2.c,opus_silk_4f690
 4f810,16,verified,src/opus/silk/dec_API.c,silk_Get_Decoder_Size
 4f820,60,verified,src/opus/silk/dec_API_impl.c,silk_InitDecoder
-4f860,628,verified,src/opus/silk/dec_API_impl.c,silk_Decode
+4f860,628,disputed,src/opus/silk/dec_API_impl.c,silk_Decode
 50640,2952,disputed,src/opus/silk/unplaced_2.c,opus_silk_50640
 51580,500,disputed,src/opus/silk/unplaced_7.c,opus_silk_51580
 51780,672,verified,src/opus/silk/decode_indices.c,silk_decode_indices
