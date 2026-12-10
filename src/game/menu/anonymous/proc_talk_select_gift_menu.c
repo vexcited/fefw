@@ -209,7 +209,7 @@ __int64 ProcTalkSelectGiftMenu_Unknown128(_QWORD* a1)
           if (v22_.v24 == nullptr) {
             goto LABEL_27;
           }
-          (*(void (**)(_QWORD*))(*v22_.v24 + 48LL))(v22_.v24),
+          (*(void (**)(_QWORD*, __int64))(*v22_.v24 + 48LL))(v22_.v24, v3),
               v3 = COERCE_AS(__typeof__(v3),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
@@ -247,7 +247,7 @@ __int64 ProcTalkSelectGiftMenu_Unknown128(_QWORD* a1)
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      (*(void (**)(_QWORD*))(*v22_.v24 + 48LL))(v22_.v24),
+      (*(void (**)(_QWORD*, __int64))(*v22_.v24 + 48LL))(v22_.v24, v3),
           v3 = COERCE_AS(__typeof__(v3),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

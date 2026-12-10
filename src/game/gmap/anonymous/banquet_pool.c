@@ -254,7 +254,7 @@ __int64 BanquetPool_Unknown128(__int64 a1)
             v4 = COERCE_AS(__typeof__(v4),
                            PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
       }
-      (*(void (**)(_QWORD*))(*v18_.v19 + 48LL))(v18_.v19),
+      (*(void (**)(_QWORD*, __int64))(*v18_.v19 + 48LL))(v18_.v19, v3),
           v3 = COERCE_AS(__typeof__(v3),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v4 = COERCE_AS(__typeof__(v4),

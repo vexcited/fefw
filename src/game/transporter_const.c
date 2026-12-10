@@ -1079,7 +1079,7 @@ __int64 TransporterConst_89cc80(unsigned __int8 a1, __int64 a2)
       if (v13_.v14 == nullptr) {
         GameRoutine_60a310(0, a2);
       }
-      (*(void (**)(_QWORD*))(*v13_.v14 + 48LL))(v13_.v14);
+      (*(void (**)(_QWORD*, __int64))(*v13_.v14 + 48LL))(v13_.v14, a2);
     }
     v6 += 12;
   } while (v7 != v6);

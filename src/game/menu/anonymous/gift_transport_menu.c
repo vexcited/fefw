@@ -189,7 +189,7 @@ _QWORD* GiftTransportMenu_Unknown128(__int64 a1)
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      (*(void (**)(_QWORD*))(*v12_.v13 + 48LL))(v12_.v13),
+      (*(void (**)(_QWORD*, __int64))(*v12_.v13 + 48LL))(v12_.v13, v3),
           v3 = COERCE_AS(__typeof__(v3),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

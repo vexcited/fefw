@@ -2948,7 +2948,7 @@ LABEL_72:
       if (v59_.v60 == nullptr) {
         GameRoutine_60a310_alt2(0, v26);
       }
-      (*(void (**)(_QWORD*))(*v59_.v60 + 48LL))(v59_.v60);
+      (*(void (**)(_QWORD*, __int64))(*v59_.v60 + 48LL))(v59_.v60, v26);
     }
     v49 += 12;
   } while (v50 != v49);

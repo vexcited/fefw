@@ -1092,7 +1092,7 @@ __int64 FacilityUtil_9494a0(__int64 a1, __int64 a2)
       if (v12_.v13 == nullptr) {
         _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
-      (*(void (**)(_QWORD*))(*v12_.v13 + 48LL))(v12_.v13);
+      (*(void (**)(_QWORD*, __int64))(*v12_.v13 + 48LL))(v12_.v13, a2);
     }
     v5 += 12;
   } while (v6 != v5);
@@ -1284,7 +1284,7 @@ LABEL_12:
             v22 = COERCE_AS(__typeof__(v22),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      (*(void (**)(unsigned __int64*))(*v30_.v33 + 48))(v30_.v33),
+      (*(void (**)(unsigned __int64*, __int64))(*v30_.v33 + 48))(v30_.v33, v10),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v22 = COERCE_AS(__typeof__(v22),

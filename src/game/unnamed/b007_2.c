@@ -9508,7 +9508,7 @@ __int64 GameHr_94b860(__int64 a1, __int64 a2)
       if (v12_.v13 == nullptr) {
         _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
-      (*(void (**)(_QWORD*))(*v12_.v13 + 48LL))(v12_.v13);
+      (*(void (**)(_QWORD*, __int64))(*v12_.v13 + 48LL))(v12_.v13, a2);
     }
     v5 += 12;
   } while (v6 != v5);

@@ -11783,7 +11783,7 @@ __int64 GameHr_1261500(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
               if (v27 == nullptr) {
                 goto LABEL_30;
               }
-              (*(void (**)(_QWORD*))(*v27 + 48LL))(v27);
+              (*(void (**)(_QWORD*, __int64))(*v27 + 48LL))(v27, a2);
             }
             v14 += 12;
           } while (v15 != v14);
@@ -11820,7 +11820,7 @@ __int64 GameHr_1261500(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
               LABEL_30:
                 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v16, a2);
               }
-              (*(void (**)(_QWORD*))(*v27 + 48LL))(v27);
+              (*(void (**)(_QWORD*, __int64))(*v27 + 48LL))(v27, a2);
             }
             ++v20;
             v22 += 12;

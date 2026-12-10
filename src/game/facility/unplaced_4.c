@@ -2611,6 +2611,7 @@ __int64 game_facility_187c960(__int64 result, __int64 a2, unsigned __int16* a3)
   __int64 v6;
   __int64* v7;
   __int64* v8;
+  int v9;
 
   v3 = result;
   v4 = **(unsigned __int8**)result;
@@ -2621,7 +2622,8 @@ __int64 game_facility_187c960(__int64 result, __int64 a2, unsigned __int16* a3)
       v5 = *(__int64**)(*(_QWORD*)(v3 + 8) + 32LL);
       if (v5 != nullptr) {
         v6 = *v5;
-        return (*(__int64 (**)(__int64))(v6 + 48))((__int64)v5);
+        v9 = (int)a2;
+        return (*(__int64 (**)(__int64, int*))(v6 + 48))((__int64)v5, &v9);
       }
       goto LABEL_19;
     }
@@ -2636,7 +2638,8 @@ __int64 game_facility_187c960(__int64 result, __int64 a2, unsigned __int16* a3)
         v8 = *(__int64**)(*(_QWORD*)(result + 8) + 32LL);
         if (v8 != nullptr) {
           v6 = *v8;
-          return (*(__int64 (**)(__int64))(v6 + 48))((__int64)v8);
+          v9 = (int)a2;
+          return (*(__int64 (**)(__int64, int*))(v6 + 48))((__int64)v8, &v9);
         }
         goto LABEL_19;
       }
@@ -2653,7 +2656,8 @@ __int64 game_facility_187c960(__int64 result, __int64 a2, unsigned __int16* a3)
     v7 = *(__int64**)(*(_QWORD*)(result + 8) + 32LL);
     if (v7 != nullptr) {
       v6 = *v7;
-      return (*(__int64 (**)(__int64))(v6 + 48))((__int64)v7);
+      v9 = (int)a2;
+      return (*(__int64 (**)(__int64, int*))(v6 + 48))((__int64)v7, &v9);
     }
   LABEL_19:
     _ZNSt3__125__throw_bad_function_callB8nn210108Ev();

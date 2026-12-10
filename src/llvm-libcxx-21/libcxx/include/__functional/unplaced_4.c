@@ -3907,7 +3907,7 @@ __int64 llvm_libcxx_21_libcxx_include___functional_16c4ea0(__int64 a1,
               v11 = COERCE_AS(__typeof__(v11),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
-        (*(void (**)(unsigned __int64*))(*v26_.v29 + 48))(v26_.v29),
+        (*(void (**)(unsigned __int64*, __int64))(*v26_.v29 + 48))(v26_.v29, v11),
             v11 = COERCE_AS(__typeof__(v11),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

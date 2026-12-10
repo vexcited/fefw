@@ -1269,7 +1269,7 @@ __int64 game_facility_94b560(__int64 a1, __int64 a2)
             v17 = COERCE_AS(__typeof__(v17),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
-      (*(void (**)(unsigned __int64*))(*v26_.v29 + 48))(v26_.v29),
+      (*(void (**)(unsigned __int64*, __int64))(*v26_.v29 + 48))(v26_.v29, a2),
           v17 = COERCE_AS(__typeof__(v17),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

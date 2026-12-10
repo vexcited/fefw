@@ -1194,7 +1194,7 @@ __int64 game_gmap_16c3940(__int64 a1)
               v6 = COERCE_AS(__typeof__(v6),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
-        (*(void (**)(unsigned __int64*))(*v21_.v24 + 48))(v21_.v24),
+        (*(void (**)(unsigned __int64*, __int64))(*v21_.v24 + 48))(v21_.v24, v6),
             v6 = COERCE_AS(__typeof__(v6),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
