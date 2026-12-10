@@ -324,7 +324,7 @@ __int64 silk_encode_frame_FIX(int* a1, int* a2, __int64* a3, unsigned int a4,
   v17 = v174_.v204[1148];
   v174_.v200 = v174_.v204 + 1188;
   v18 = 2LL * (v16 + v174_.v204[1149] + (int)v17);
-  v19 = &v174_.v174[-((v18 + 15) & 0xFFFFFFFFFFFFFFF0LL)];
+  v19 = (_BYTE*)__builtin_alloca((v18 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt(v19, 0, v18);
   v20 = (__int64)v174_.v189;
   opus_silk_fixed_5f5e0((__int64)v15, (__int64)v227, (__int64)v19,
@@ -400,8 +400,9 @@ __int64 silk_encode_frame_FIX(int* a1, int* a2, __int64* a3, unsigned int a4,
   v174_.v175 = (unsigned __int8)v174_.v205[690];
   v174_.v184 = v15[1446];
   v174_.v185 = v39;
-  v174_.v179 = &v174_.v174[-1280];
-  memset_plt(&v174_.v174[-1280], 0, 1275);
+  // ec_buf_copy, allocated below res_pitch.
+  v174_.v179 = (_BYTE*)__builtin_alloca(1280);
+  memset_plt(v174_.v179, 0, 1275);
   v40 = v32;
   LOWORD(v41) = 256;
   v174_.v198 = 0;

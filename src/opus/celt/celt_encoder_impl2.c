@@ -2872,30 +2872,31 @@ LABEL_502:
   v425 = 4 * v214;
   v426 = v214;
   v427 = (4 * v214 + 15) & 0xFFFFFFFFFFFFFFF0LL;
-  memset_plt(&v802_.v802[-v427], 0, v425);
-  v428 = &v802_.v802[-v427];
-  memset_plt(&v802_.v802[-v427], 0, v425);
-  memset_plt(&v802_.v802[-v427], 0, v425);
+  // offsets, importance and spread_weight, each below the previous one.
+  v866_.v866 = (char*)__builtin_alloca(v427);
+  memset_plt(v866_.v866, 0, v425);
+  v428 = (_DWORD*)__builtin_alloca(v427);
+  memset_plt(v428, 0, v425);
+  v802_.v860 = (__int64)__builtin_alloca(v427);
+  memset_plt((void*)v802_.v860, 0, v425);
   v429 = (__int64*)v802_.v864;
   v430 = *((_DWORD*)v247 + 16);
   v431 = *((_DWORD*)v247 + 12);
   v432 = *((_DWORD*)v247 + 14);
   v799 = *((_QWORD*)v802_.v864 + 7);
-  v802_.v860 = (__int64)&v802_.v802[-v427];
   v433 = v426;
   v434 = (__int64)v802_.v855;
   v801 = v422;
   v435 = v802_.v859;
   v436 = (int)v802_.v850;
-  v866_.v866 = &v802_.v802[-v427];
   v437 = v802_.v838;
   v802_.v810 = MovieRoutine_314e0(
       (__int64)v802_.v840, (__int64)v802_.v865, v433, (unsigned int)v802_.v855,
-      v212, v802_.v858, (__int64)&v802_.v802[-v427], v430, v799,
+      v212, v802_.v858, (__int64)v866_.v866, v430, v799,
       (int)v802_.v850, v431, v432, (__int64)v802_.v863, v802_.v859, v802_.v838,
       (int*)&v870 + 1, v801, (__int64)v802_.v861, v802_.v837,
-      (__int64)&v802_.v802[-v427], (__int64)&v802_.v802[-v427]);
-  v438 = &v802_.v802[-v427];
+      (__int64)v428, v802_.v860);
+  v438 = (_BYTE*)__builtin_alloca(v427);
   v802_.v827 = v425;
   memset_plt(v438, 0, v425);
   v802_.v849 = v438;
@@ -3962,12 +3963,12 @@ LABEL_879:
 LABEL_883:
   v688 = v802_.v827;
   v689 = (v802_.v827 + 15) & 0xFFFFFFFFFFFFFFF0LL;
-  v802_.v865 = &v802_.v802[-v689];
-  memset_plt(&v802_.v802[-v689], 0, v802_.v827);
-  v802_.v861 = &v802_.v802[-v689];
-  memset_plt(&v802_.v802[-v689], 0, v688);
-  v802_.v863 = (unsigned __int16*)&v802_.v802[-v689];
-  memset_plt(&v802_.v802[-v689], 0, v688);
+  v802_.v865 = (_BYTE*)__builtin_alloca(v689);
+  memset_plt(v802_.v865, 0, v802_.v827);
+  v802_.v861 = (_BYTE*)__builtin_alloca(v689);
+  memset_plt(v802_.v861, 0, v688);
+  v802_.v863 = (unsigned __int16*)__builtin_alloca(v689);
+  memset_plt(v802_.v863, 0, v688);
   LODWORD(v689) = v630 << 6;
   v802_.v847 = v630;
   v690 = ec_tell_frac((__int64)v629);
