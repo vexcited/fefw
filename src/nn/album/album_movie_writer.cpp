@@ -93,15 +93,11 @@ class ScopedTransferMemory {
   os::TransferMemoryType m_TransferMemory;
 };
 
-struct MovieWriterState {
-  bool isInitialized;
-  alignas(4) bool isRunning;
-  sf::SharedPointer<grcsrv::IMovieWriterService> service;
-  RecursiveMutex mutex;
-};
-
 uint8_t g_MovieWriterHeader[MovieWriterHeaderSize];
-MovieWriterState g_MovieWriter;
+bool g_IsMovieWriterInitialized;
+alignas(4) bool g_IsMovieWriterRunning;
+sf::SharedPointer<grcsrv::IMovieWriterService> g_MovieWriterService;
+RecursiveMutex g_MovieWriterMutex;
 bool g_IsMovieWriterErrorConversionEnabled = true;
 
 [[gnu::always_inline]] inline Result ConvertMovieWriterResult(
@@ -113,8 +109,8 @@ bool g_IsMovieWriterErrorConversionEnabled = true;
 }
 
 [[gnu::always_inline]] inline void ResetMovieWriter() {
-  g_MovieWriter.isInitialized = false;
-  g_MovieWriter.service.Reset();
+  g_IsMovieWriterInitialized = false;
+  g_MovieWriterService.Reset();
 }
 
 }
@@ -132,8 +128,8 @@ size_t GetMovieWriterRequiredWorkMemoryAlignment() {
 bool IsMovieWriterInitialized() {
   bool isInitialized;
   const auto impl = [&]() {
-    LockGuard lock(g_MovieWriter.mutex);
-    isInitialized = g_MovieWriter.isInitialized;
+    LockGuard lock(g_MovieWriterMutex);
+    isInitialized = g_IsMovieWriterInitialized;
   };
   NN_ALBUM_DETAIL_ACCESS_LOG_VOID(impl(), "");
   return isInitialized;
@@ -142,8 +138,8 @@ bool IsMovieWriterInitialized() {
 bool IsMovieWriterRunning() {
   bool isRunning;
   const auto impl = [&]() {
-    LockGuard lock(g_MovieWriter.mutex);
-    isRunning = g_MovieWriter.isInitialized && g_MovieWriter.isRunning;
+    LockGuard lock(g_MovieWriterMutex);
+    isRunning = g_IsMovieWriterInitialized && g_IsMovieWriterRunning;
   };
   NN_ALBUM_DETAIL_ACCESS_LOG_VOID(impl(), "");
   return isRunning;
@@ -153,7 +149,7 @@ inline auto MakeInitializeMovieWriterImpl(void* pWorkMemory,
   size_t workMemorySize) {
   return [=]() -> Result {
     for (;;) {
-      LockGuard lock(g_MovieWriter.mutex);
+      LockGuard lock(g_MovieWriterMutex);
       ScopedTransferMemory transferMemory;
       NN_ABORT_UNLESS_RESULT_SUCCESS(os::CreateTransferMemory(
         transferMemory.Get(), pWorkMemory, workMemorySize,
@@ -179,10 +175,10 @@ inline auto MakeInitializeMovieWriterImpl(void* pWorkMemory,
         movieWriter->SetShimLibraryVersion(capsrv::GetShimLibraryVersion())));
       NN_ABORT_UNLESS_RESULT_SUCCESS(grc::InitializeForMovieWriter(
         static_cast<sf::SharedPointer<grcsrv::IMovieWriter>&&>(movieWriter)));
-      g_MovieWriter.isInitialized = true;
-      g_MovieWriter.isRunning = false;
+      g_IsMovieWriterInitialized = true;
+      g_IsMovieWriterRunning = false;
       NN_RESULT_DO(ConvertMovieWriterResult(Result{0}));
-      g_MovieWriter.service = service;
+      g_MovieWriterService = service;
       return Result{0};
     }
   };
@@ -198,16 +194,16 @@ Result InitializeMovieWriter(void* pWorkMemory, size_t workMemorySize) {
 
 void FinalizeMovieWriter() {
   const auto impl = []() {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     bool isInitialized;
     {
-      LockGuard innerLock(g_MovieWriter.mutex);
-      isInitialized = g_MovieWriter.isInitialized;
+      LockGuard innerLock(g_MovieWriterMutex);
+      isInitialized = g_IsMovieWriterInitialized;
     }
     if (isInitialized) {
-      g_MovieWriter.isInitialized = false;
+      g_IsMovieWriterInitialized = false;
       grc::FinalizeForMovieWriter();
-      g_MovieWriter.service.Reset();
+      g_MovieWriterService.Reset();
     }
   };
   NN_ALBUM_DETAIL_ACCESS_LOG_VOID(impl(), "");
@@ -216,7 +212,7 @@ void FinalizeMovieWriter() {
 Result PrecheckToStartMovieWriter(size_t size) {
   Result result;
   const auto impl = [&]() -> Result {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     g_LibraryState.EnsureAlbumAvailable();
     return ConvertCapsrvResult(
       capsrv::PrecheckToCreateContentsForApplication(ContentsMovie, size));
@@ -228,13 +224,13 @@ Result PrecheckToStartMovieWriter(size_t size) {
 Result StartMovieWriter(const MovieWriterMovieParameter& parameter) {
   Result result;
   const auto impl = [=]() -> Result {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     grc::MovieWriterParameter grcParameter;
     memcpy(&grcParameter, &parameter, sizeof(grcParameter));
     const Result startResult = ConvertMovieWriterResult(
       grc::StartMovieWriter(grcParameter));
     if (startResult.IsSuccess()) {
-      g_MovieWriter.isRunning = true;
+      g_IsMovieWriterRunning = true;
       memset(g_MovieWriterHeader, 0, sizeof(g_MovieWriterHeader));
     }
     return startResult;
@@ -247,7 +243,7 @@ Result WriteMp4DataToMovieWriter(size_t offset, const void* pData,
   size_t size) {
   Result result;
   const auto impl = [&]() -> Result {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     size_t currentOffset = offset;
     const char* pCurrent = static_cast<const char*>(pData);
     size_t remaining = size;
@@ -276,7 +272,7 @@ Result FinishMovieWriter(AlbumFileEntry* pOutEntry, const void* pUserData,
   ImageSize imageSize) {
   Result result;
   const auto impl = [=]() -> Result {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     Result finishResult = ConvertMovieWriterResult(grc::WriteMp4Data(0,
       g_MovieWriterHeader, sizeof(g_MovieWriterHeader)));
     if (finishResult.IsFailure()) {
@@ -289,7 +285,7 @@ Result FinishMovieWriter(AlbumFileEntry* pOutEntry, const void* pUserData,
         sf::InBuffer(pUserData, userDataSize),
         sf::InBuffer(pImageData, imageDataSize), imageSize);
       if (finishResult.IsSuccess()) {
-        g_MovieWriter.isRunning = false;
+        g_IsMovieWriterRunning = false;
         if (pOutEntry != nullptr) {
           *pOutEntry = ConvertAlbumEntry::ConvertToAlbum(entry);
         }
@@ -309,7 +305,7 @@ Result FinishMovieWriter(AlbumFileEntry* pOutEntry, const void* pUserData,
 
 void AbortMovieWriter() {
   const auto impl = []() {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     NN_ABORT_UNLESS_RESULT_SUCCESS(grc::AbortMovieWriter());
     ResetMovieWriter();
   };
@@ -319,7 +315,7 @@ void AbortMovieWriter() {
 Result CheckMovieWriterError() {
   Result result;
   const auto impl = []() -> Result {
-    LockGuard lock(g_MovieWriter.mutex);
+    LockGuard lock(g_MovieWriterMutex);
     return ConvertMovieWriterResult(grc::CheckMovieWriterError());
   };
   NN_ALBUM_DETAIL_ACCESS_LOG(result, impl(), "");

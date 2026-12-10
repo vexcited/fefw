@@ -7376,7 +7376,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1b5390,12,verified,src/nn/account/detail/account_initialization.cpp,_ZN2nn7account6detail39GetAccountServiceObjectForSystemServiceEv
 1b53a0,12,verified,src/nn/account/detail/account_initialization.cpp,_ZN2nn7account6detail56GetAccountServiceObjectForSystemServiceWithProfileEditorEv
 1b53b0,12,verified,src/nn/account/detail/account_initialization.cpp,_ZN2nn7account6detail39GetAccountServiceObjectForAdministratorEv
-1b53c0,68,verified,src/nn/account/detail/unplaced.c,nn_account_detail_1b53c0
+1b53c0,68,verified,src/nn/account/detail/account_initialization.cpp,_GLOBAL__sub_I_account_initialization.cpp
 1b5410,400,verified,src/nn/account/detail/account_object_holder_impl.c,nn_account_detail_ObjectHolder_ObjectHolder
 1b55a0,136,verified,src/nn/account/detail/account_object_holder_impl.c,nn_account_detail_ObjectHolder_Destroy_ObjectHolder
 1b5630,104,verified,src/nn/account/detail/account_object_holder.cpp,_ZN2nn7account6detail12ObjectHolder7ReleaseEv
@@ -7770,7 +7770,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1c4530,8,verified,src/nn/album/album_movie_writer_parameter.cpp,_ZN2nn5album25MovieWriterMovieParameter20SetAudioChannelCountEi
 1c4540,8,verified,src/nn/album/album_movie_writer_parameter.cpp,_ZN2nn5album25MovieWriterMovieParameter20SetAudioSampleFormatENS_5audio12SampleFormatE
 1c4560,404,disputed,src/nn/album/album_movie_writer.cpp,_ZZN2nn5album29MakeInitializeMovieWriterImplEPvmENKUlvE_clEv
-1c4930,24,verified,src/nn/album/unplaced.c,nn_album_1c4930
+1c4930,24,verified,src/nn/album/album_movie_writer.cpp,_GLOBAL__sub_I_album_movie_writer.cpp
 1c4950,504,verified,src/nn/album/album_screenshot.cpp,_ZN2nn5album14SaveScreenshotEPKvmNS0_9ImageSizeENS0_17AlbumReportOptionE
 1c4b50,540,verified,src/nn/album/album_screenshot.cpp,_ZN2nn5album14SaveScreenshotEPKvmNS0_9ImageSizeENS0_16ImageOrientationENS0_17AlbumReportOptionE
 1c4d70,180,verified,src/nn/album/album_screenshot.cpp,_ZN2nn5album21SaveCurrentScreenshotENS0_17AlbumReportOptionE
@@ -8963,7 +8963,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f12a0,28,verified,src/nn/audio/device_session_coordinator.cpp,_ZN2nn5audio6detail24DeviceSessionCoordinator3GetEv
 1f12c0,12,verified,src/nn/audio/device_session_coordinator.cpp,_ZN2nn5audio6detail27GetDeviceSessionCoordinatorEv
 1f12d0,12,verified,src/nn/audio/device_session_coordinator.cpp,_ZN2nn5audio6detail44GetIsUsbAudioDeviceOutputDeviceVolumeEnabledEv
-1f12e0,24,disputed,src/nn/audio/unplaced.c,nn_audio_1f12e0
+1f12e0,24,verified,src/nn/audio/device_session_coordinator.cpp,_GLOBAL__sub_I_device_session_coordinator.cpp
 1f1300,92,verified,src/nn/audio/server/audio_renderer_manager_impl.cpp,_ZN2nn5audio6server24AudioRendererManagerImpl15AudioDeviceImplC2EPS2_RNS_6applet20AppletResourceUserIdEj
 1f1360,72,verified,src/nn/audio/server/audio_renderer_manager_impl.cpp,_ZN2nn5audio6server24AudioRendererManagerImpl15AudioDeviceImplD2Ev
 1f13b0,72,verified,src/nn/audio/server/audio_renderer_manager_impl.cpp,_ZN2nn5audio6server24AudioRendererManagerImpl15AudioDeviceImpl27ListAudioDeviceNameInternalERKNS_2sf9OutBufferENS4_3OutIivEE
@@ -13793,7 +13793,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3fe610,248,verified,src/nn/ec/ec_shop_impl.cpp,_ZN2nn2ec6detail33ShowShopPreinstallInformationImplENS1_10LaunchModeERKNS_7account3UidENS0_8SourceIdE
 3fe710,248,verified,src/nn/ec/ec_shop_impl.cpp,_ZN2nn2ec6detail26ShowShopRedownloadListImplENS1_10LaunchModeERKNS_7account3UidENS0_8SourceIdE
 3fe810,248,verified,src/nn/ec/ec_shop_impl.cpp,_ZN2nn2ec6detail36ShowShopDigitalBundleInformationImplENS1_10LaunchModeERKNS_7account3UidENS0_8SourceIdE
-3fe910,12,verified,src/nn/sdk_trivial_forwarders.cpp,_Z14SdkStub_3fe910v
+3fe910,12,verified,src/nn/ec/ec_shop_impl.cpp,_GLOBAL__sub_I_ec_shop_impl.cpp
 3fe920,360,verified,src/nn/ec/ec_shop_service_access_server_impl.c,nn_ec_detail_ShopServiceAccessServer_ToResult
 3fef90,76,verified,src/nn/ec/ec_shop_service_access_server.cpp,_ZN2nn2ec6detail23ShopServiceAccessServer5ProxyC2Ev
 3fefe0,148,verified,src/nn/ec/ec_shop_service_access_server.cpp,_ZN2nn2ec6detail23ShopServiceAccessServer5ProxyD2Ev
@@ -22493,7 +22493,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5cb370,124,verified,src/nn/ssl/ssl_api.cpp,_ZN2nn3ssl12_GLOBAL__N_16SslApi8FinalizeEv
 5cb3f0,4,verified,src/nn/ssl/ssl_api.cpp,_ZN2nn3ssl21GetSslResultFromValueEPNS_6ResultEPKcj
 5cb400,160,verified,src/nn/ssl/ssl_api.cpp,_ZN2nn3ssl12_GLOBAL__N_16SslApi10InitializeEv
-5cb4a0,28,verified,src/nn/sdk_trivial_more.cpp,_Z14SdkStub_5cb4a0v
+5cb4a0,28,verified,src/nn/ssl/ssl_api.cpp,_GLOBAL__sub_I_ssl_api.cpp
 5cb4c0,12,verified,src/nn/ssl/detail/ssl_builtin_data.cpp,_ZN2nn3ssl6detail12Sha256DigestC2Ev
 5cb4d0,40,verified,src/nn/ssl/detail/ssl_builtin_data.cpp,_ZNK2nn3ssl6detail12Sha256DigesteqERKS2_
 5cb500,28,verified,src/nn/ssl/detail/ssl_builtin_data.cpp,_ZN2nn3ssl6detail15BuiltinDataInfoC2EjNS2_17BuiltinDataStatusEPKcPNS1_17BuiltinDataLoaderERKNS1_12Sha256DigestE
