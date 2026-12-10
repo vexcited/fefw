@@ -194,13 +194,13 @@ __int64 nn_codec_371fb0(void* this_, int a2, int a3, int a4, _DWORD* a5,
   else {
     v7 = 0;
   }
-  v8 = a3 << v7;
+  v8 = a3 << (v7 & 31);
   v9 = a4 - v7 + a2;
   v10 = v9 < 1;
   v11 = ((unsigned __int64)(v8 * (__int64)(int)this_) >> 31) & 0xFFFFFFFE;
-  v12 = v11 >> ((~(_BYTE)v9) & 63);
-  v13 = v11 >> ((-(char)v9) & 63);
-  v14 = (v11 - (v12 << ((~(_BYTE)v9) & 63))) << v9;
+  v12 = v11 >> ((~(_BYTE)v9) & 31);
+  v13 = v11 >> ((-(char)v9) & 31);
+  v14 = (v11 - (v12 << ((~(_BYTE)v9) & 31))) << (v9 & 31);
   if (v9 >= 1) {
     v15 = v12 + 1;
   }
