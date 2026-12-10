@@ -11948,7 +11948,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2e65c0,212,verified,src/opus/celt/quant_bands.c,unquant_fine_energy
 2e66c0,416,verified,src/opus/celt/quant_bands.c,unquant_energy_finalise
 2e6880,1216,verified,src/opus/celt/vq_impl.c,op_pvq_search_c
-2e6d80,4676,verified,src/opus/celt/vq_impl.c,vq_2e6d80
+2e6d80,692,verified,src/opus/celt/vq_impl.c,vq_2e6d80
 2e8b40,716,verified,src/opus/celt/vq.c,alg_quant
 2e8e80,724,verified,src/opus/celt/vq.c,alg_unquant
 2e9180,348,verified,src/opus/celt/vq.c,renormalise_vector
