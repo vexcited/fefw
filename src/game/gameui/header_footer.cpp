@@ -106,9 +106,14 @@ private:
   std::string help_;
   uint8_t unknown_220_[0x10];
   Key keys_[8];
+  // Honor stock animation, 1 once a level up shows, 2 while it slides out
+  // and 3 while it slides back in.
+  int32_t stock_state_ = 0;
+  // MenuAnimator handle of that animation.
+  int64_t stock_animation_ = -1;
 };
 
-static_assert(sizeof(ProcHeader) == 0x530);
+static_assert(sizeof(ProcHeader) == 0x540);
 
 [[gnu::used]] ProcHeader::ProcHeader() = default;
 

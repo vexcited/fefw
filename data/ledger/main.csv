@@ -67364,6 +67364,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1568830,12,verified,src/game/gameui/header_footer.cpp,_ZN4game6gameui12_GLOBAL__N_110ProcHeader9Unknown18Ev
 1568840,12,verified,src/game/gameui/header_footer.cpp,_ZN4game6gameui12_GLOBAL__N_110ProcHeader9Unknown19Ev
 1568850,116,verified,src/game/gameui/header_footer.cpp,_ZN4game6gameui12_GLOBAL__N_110ProcHeader9Unknown20Ev
+15688e0,2768,verified,src/game/gameui/header_footer_impl.c,_ZN4game6gameui12_GLOBAL__N_110ProcHeader9Unknown21Ev
 1569410,4,verified,src/game/gameui/header_footer.cpp,_ZN4game6gameui12_GLOBAL__N_110ProcHeader9Unknown22Ev
 1569420,324,verified,src/game/gameui/anonymous/unplaced_2.c,game_gameui_anonymous_1569420
 1569590,4,verified,src/game/unnamed/v000_2.c,GameHr_1569590
