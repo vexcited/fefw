@@ -204,7 +204,7 @@ __int64 GameHr_12e29a0(_QWORD);
 __int64 SpotMgr_13304c0(_QWORD);
 __int64 GameHr_14a1390(_QWORD, _QWORD, long double);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17363e0(_QWORD, _QWORD, _QWORD);
+__int64 ProcPopup_ShowOnOff(_QWORD, _QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 strlen_plt(_QWORD);
 unsigned int memcmp_plt(_QWORD, _QWORD, _QWORD);
@@ -2005,7 +2005,7 @@ __int64 GameHr_11d0d00(__int64 a1, char a2)
        (v7 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
             *(_QWORD*)(GameData_21caab0 + 48), v6)) != 0 &&
        *(_DWORD*)(v7 + 32) == 1;
-  return GameRoutine_17363e0(0, v10, v8);
+  return ProcPopup_ShowOnOff(0, v10, v8);
 }
 
 __int64 GameHr_11d0dc0(__int64 a1)

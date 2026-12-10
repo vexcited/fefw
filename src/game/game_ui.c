@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_17363e0(_QWORD, _QWORD, _QWORD);
+__int64 ProcPopup_ShowOnOff(_QWORD, _QWORD, _QWORD);
 __int64 FloatingHelp_18acaf0(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
@@ -1102,7 +1102,7 @@ _QWORD* game_GameUI_Setup_lambda2_Invoke()
   snd_Fade_Destroy_Fade(v4);
   v4[0] = "MID_Mouse_Notice";
   v4[1] = 16;
-  GameRoutine_17363e0(1, v4, 1);
+  ProcPopup_ShowOnOff(1, v4, 1);
   result = (_QWORD*)FloatingHelp_18acaf0(*(_QWORD*)GameData_212d8b0[0], 1);
   if (game_gameui_Footer_instance_ != 0) {
     result = *(_QWORD**)(game_gameui_Footer_instance_ + 480);
@@ -1142,7 +1142,7 @@ _QWORD* game_GameUI_Setup_lambda3_Invoke()
   snd_Fade_Destroy_Fade(v4);
   v4[0] = "MID_Mouse_Notice";
   v4[1] = 16;
-  GameRoutine_17363e0(1, v4, 0);
+  ProcPopup_ShowOnOff(1, v4, 0);
   result = (_QWORD*)FloatingHelp_18acaf0(*(_QWORD*)GameData_212d8b0[0], 0);
   if (game_gameui_Footer_instance_ != 0) {
     result = *(_QWORD**)(game_gameui_Footer_instance_ + 480);
