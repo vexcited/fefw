@@ -12353,13 +12353,13 @@ __int64 game_10e88f0(__int64 result, unsigned int a2)
   __int64 v23;
   __int64 v24;
   struct {
-    __int64 v25[2];
-    char* v26;
-  } v25_;
-  struct {
     __int64 v27;
     __int64 v28;
   } v27_;
+  struct {
+    __int64 v25[2];
+    char* v26;
+  } v25_;
 
   v2 = *(_QWORD*)(result + 16) + 72LL * a2;
   v3 = *(_QWORD*)(v2 + 232);
@@ -17508,38 +17508,38 @@ __n128 game_112cfc0(__int64* a1, unsigned __int8** a2, __int64 a3)
   __int64 v43;
   __int64 v44;
   struct {
-    unsigned __int8* v45;
-    unsigned __int8* v46;
-    unsigned __int8* v47;
-  } v45_;
-  struct {
-    __int64 v48[2];
-    __int64 v49;
-  } v48_;
-  struct {
-    unsigned __int8* v50;
-    unsigned __int8* v51;
-    unsigned __int8* v52;
-  } v50_;
-  struct {
-    __int64 v53[2];
-    __int64 v54;
-  } v53_;
-  struct {
-    __int64 v55;
-    unsigned __int64 v56;
-    char* v57;
-  } v55_;
+    __int64 v61;
+    unsigned __int64 v62;
+    char* v63;
+  } v61_;
   struct {
     __int64 v58;
     __int64 v59;
     char* v60;
   } v58_;
   struct {
-    __int64 v61;
-    unsigned __int64 v62;
-    char* v63;
-  } v61_;
+    __int64 v55;
+    unsigned __int64 v56;
+    char* v57;
+  } v55_;
+  struct {
+    __int64 v53[2];
+    __int64 v54;
+  } v53_;
+  struct {
+    unsigned __int8* v50;
+    unsigned __int8* v51;
+    unsigned __int8* v52;
+  } v50_;
+  struct {
+    __int64 v48[2];
+    __int64 v49;
+  } v48_;
+  struct {
+    unsigned __int8* v45;
+    unsigned __int8* v46;
+    unsigned __int8* v47;
+  } v45_;
 
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v4 = *a2;
