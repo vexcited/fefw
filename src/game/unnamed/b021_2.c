@@ -7437,6 +7437,7 @@ __int64 GameHr_165f4c0(__int64 a1, int* a2, __int64 a3)
   int8x16_t v109;
   float v110;
   float32x4_t v111;
+  float length;
   float v112;
   float32x4_t v113;
   struct {
@@ -8364,18 +8365,19 @@ LABEL_17:
                                         .n128_u64[0]),
                           COERCE_AS(float32x2_t, LANES128(v109).n128_u64[0])))
                       .n64_u64[0];
+              length = LANES64_OF(vsqrt_f32(vpadd_f32(
+                                COERCE_AS(float32x2_t,
+                                          LANES128(v109).n128_u64[0]),
+                                COERCE_AS(float32x2_t,
+                                          LANES128(v109).n128_u64[0]))))
+                           .n64_f32[0];
+              // The original takes a NaN length as 0.
+              if (length != length) {
+                length = 0x0.0p+0f;
+              }
               v110 = *(float*)(a1 + 100) / *(float*)&v71;
               *(_BYTE*)(v105 + 88) |= 0x10u;
-              *(float*)(v105 + 52) =
-                  v110 /
-                  (float)(LANES64_OF(
-                              vsqrt_f32(vpadd_f32(
-                                  COERCE_AS(float32x2_t,
-                                            LANES128(v109).n128_u64[0]),
-                                  COERCE_AS(float32x2_t,
-                                            LANES128(v109).n128_u64[0]))))
-                              .n64_f32[0] /
-                          0x1.1800000000000p+7f);
+              *(float*)(v105 + 52) = v110 / (length / 0x1.1800000000000p+7f);
             }
             goto LABEL_145;
           }
