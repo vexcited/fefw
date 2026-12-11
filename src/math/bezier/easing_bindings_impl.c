@@ -41,15 +41,15 @@ float EasingBindings_619bc0(__int64 a1, float a2, float a3)
   long double v27;
 
   v4 = 0x0.0p+0f;
-  if (a3 > 0x0.0p+0f) {
+  if (!(a3 <= 0x0.0p+0f)) {
     v5 = 0x0.0p+0f;
-    if (a2 > a3) {
-      v7 = a3;
-    }
-    else {
+    if (a2 <= a3) {
       v7 = a2;
     }
-    if (a2 >= 0x0.0p+0f) {
+    else {
+      v7 = a3;
+    }
+    if (!(a2 < 0x0.0p+0f)) {
       v8 = v7;
     }
     else {
@@ -106,7 +106,7 @@ float EasingBindings_619bc0(__int64 a1, float a2, float a3)
   LABEL_22:
     v26 = CScriptArray_At_1971f0_alt1(a1, v17);
     v27 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-        unsigned int, (float)(-(float)(v5 - (float)(v11 * v15)))));
+        unsigned int, __builtin_elementwise_fma(v11, v15, -v5)));
     return (float)(v16 + (float)(task_619100(v26, v27, v21) * v21)) / v11;
   }
   return v4;

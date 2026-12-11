@@ -2095,7 +2095,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 102b40,108,verified,src/snd/actor.c,Actor_Unknown23
 102bd0,108,verified,src/snd/actor.c,Actor_Unknown96
 102c60,196,verified,src/snd/actor.c,Actor_Unknown24
-102d30,196,disputed,src/snd/actor.c,Actor_Unknown97
+102d30,196,verified,src/snd/actor.c,Actor_Unknown97
 102e00,112,verified,src/snd/actor.c,Actor_Unknown25
 102e70,108,verified,src/snd/actor.c,Actor_Unknown98
 102ee0,76,verified,src/snd/actor.c,Actor_Unknown26
@@ -17653,7 +17653,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6184e0,348,verified,src/task/unplaced_3.c,task_6184e0
 618640,2744,verified,src/task/unplaced_3.c,task_618640
 619100,2700,verified,src/task/unplaced_3.c,task_619100
-619bc0,392,disputed,src/math/bezier/easing_bindings_impl.c,EasingBindings_619bc0
+619bc0,392,verified,src/math/bezier/easing_bindings_impl.c,EasingBindings_619bc0
 619d50,4128,verified,src/math/unplaced_2.c,math_619d50
 61ad80,684,verified,src/math/unplaced_2.c,math_61ad80
 61b040,3244,verified,src/math/unplaced_2.c,math_61b040
@@ -23443,7 +23443,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 81b5a0,400,verified,src/game/unit_actor.c,UnitActor_81b5a0
 81b740,236,verified,src/game/unit_actor.c,UnitActor_81b740
 81b840,460,verified,src/game/unit_actor.c,UnitActor_81b840
-81ba20,500,disputed,src/game/unit_actor.c,UnitActor_81ba20
+81ba20,500,verified,src/game/unit_actor.c,UnitActor_81ba20
 81bc20,364,verified,src/game/unit_actor.c,game_UnitActor_UpdateAlpha
 81bdc0,544,verified,src/game/unit_actor.c,UnitActor_81bdc0
 81c000,1084,verified,src/game/unit_actor.c,UnitActor_81c000

@@ -967,9 +967,10 @@ void Actor_Unknown97(__int64 a1)
   else {
     v5 = v4;
   }
-  v6 = -(float)((float)(int)(float)(v3 * 12.0) - (float)(v3 * 12.0));
+  v6 = __builtin_elementwise_fma(v3, 12.0f,
+                                 -(float)(int)(float)(v3 * 12.0));
   v7 = snd_g_semitoneRatios[v5 + 84];
-  if (!(v6 > 0.0)) {
+  if (v6 <= 0.0) {
     if (!(v5 > -83)) {
       v9 = -83;
     }
