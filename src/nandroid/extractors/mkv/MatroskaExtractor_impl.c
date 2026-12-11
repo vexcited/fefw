@@ -17,8 +17,6 @@ __int64 AMediaFormat_setFloat_plt(_QWORD, _QWORD, float);
 __int64 AMediaFormat_setInt32_plt(_QWORD, _QWORD, _QWORD);
 __int64 AMediaFormat_setInt64_plt(_QWORD, _QWORD, _QWORD);
 __int64 AMediaFormat_setString_plt(_QWORD, _QWORD, _QWORD);
-__int64 MatroskaExtractor_4e61f0_alt1(void*, unsigned __int64) __asm__(
-    "MatroskaExtractor_4e61f0");
 __int64 MatroskaExtractor_4e6840_alt1() __asm__("MatroskaExtractor_4e6840");
 __int64
     MatroskaExtractor_4e6aa0_alt1(_QWORD, _QWORD,
@@ -107,8 +105,6 @@ __int64 nn_os_LockMutex_plt(_QWORD);
 __int64 nn_os_UnlockMutex_plt(_QWORD);
 __int64 ntohs_plt(_QWORD);
 __int64 strcmp_plt(void* this_, const char*);
-__int64 strcmp_plt_alt1(void* this_, const char*,
-                        const char*) __asm__("strcmp_plt");
 __int64 strncasecmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 strncpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 tolower_plt(_QWORD);
@@ -188,7 +184,7 @@ void MatroskaExtractor_4e54e0(__int64 a1, char a2, __int64 a3,
                               unsigned __int64 a4);
 char* MatroskaExtractor_4e5f50(unsigned int a1);
 char* MatroskaExtractor_4e6150(unsigned __int16 a1);
-__int64 MatroskaExtractor_4e61f0(void* a1, unsigned __int64 a2, const char* a3);
+__int64 MatroskaExtractor_4e61f0(void* a1, unsigned __int64 a2);
 __int64 (*nandroid_MatroskaExtractor_Sniff(__int64 a1, _DWORD* a2))();
 _QWORD* MatroskaExtractor_4e6500(_QWORD* result);
 __int64 MatroskaExtractor_4e6640(__int64 a1);
@@ -1811,7 +1807,7 @@ unsigned __int64 nandroid_MatroskaExtractor_addTracks(void* this_)
                   }
                   v40 = MatroskaExtractor_4e6150(*(_WORD*)v12);
                   if ((unsigned int)strncasecmp_plt("audio/", v40, 6) != 0 ||
-                      (MatroskaExtractor_4e61f0_alt1((void*)v40, v39) & 1) ==
+                      (MatroskaExtractor_4e61f0((void*)v40, v39) & 1) ==
                           0) {
                     goto LABEL_6;
                   }
@@ -2560,52 +2556,18 @@ char* MatroskaExtractor_4e6150(unsigned __int16 a1)
   return *(char**)v3;
 }
 
-__int64 MatroskaExtractor_4e61f0(void* a1, unsigned __int64 a2, const char* a3)
+__int64 MatroskaExtractor_4e61f0(void* a1, unsigned __int64 a2)
 {
   __int64 result;
-  const char* v6;
-  const char* v7;
-  const char* v8;
-  int v9;
 
-  v6 = COERCE_AS(__typeof__(v6),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-  v7 = COERCE_AS(__typeof__(v7),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-  v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-  result = strcmp_plt_alt1(a1, *(const char**)SdkData_e886b8[0], a3),
-  v6 = COERCE_AS(__typeof__(v6),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-  v7 = COERCE_AS(__typeof__(v7),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-  v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+  result = strcmp_plt(a1, *(const char**)SdkData_e886b8[0]);
   if (a2 > 0x31 || (_DWORD)result != 0) {
-    result = strcmp_plt_alt1(a1, *(const char**)SdkData_e886c0[0], v6),
-    v6 = COERCE_AS(__typeof__(v6),
-                   PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-    v7 = COERCE_AS(__typeof__(v7),
-                   PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-    v8 = COERCE_AS(__typeof__(v8),
-                   PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+    result = strcmp_plt(a1, *(const char**)SdkData_e886c0[0]);
     if (a2 > 0x13 || (_DWORD)result != 0) {
-      result = strcmp_plt_alt1(a1, *(const char**)SdkData_e886b0[0], v7),
-      v6 = COERCE_AS(__typeof__(v6),
-                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-      v7 = COERCE_AS(__typeof__(v7),
-                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-      v8 = COERCE_AS(__typeof__(v8),
-                     PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+      result = strcmp_plt(a1, *(const char**)SdkData_e886b0[0]);
       if (a2 > 0x1B || (_DWORD)result != 0) {
-        v9 = strcmp_plt_alt1(a1, *(const char**)SdkData_e88610[0], v8),
-        v6 = COERCE_AS(__typeof__(v6),
-                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-        v7 = COERCE_AS(__typeof__(v7),
-                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-        v8 = COERCE_AS(__typeof__(v8),
-                       PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-        return a2 > 0x1D || v9 != 0;
+        result = strcmp_plt(a1, *(const char**)SdkData_e88610[0]);
+        return a2 > 0x1D || (_DWORD)result != 0;
       }
     }
   }
