@@ -25,24 +25,7 @@ nn_util_MessagePackWriter_WriteUnsignedIntegerAutoSize_plt(__int64,
 __int64 threadName();
 extern _UNKNOWN SdkData_eae2f0;
 extern _UNKNOWN SdkData_eae2f8;
-extern __int64 (*SdkData_eae388)(_QWORD);
 extern __int64 SdkData_eae300[];
-extern __int64 SdkData_eae308;
-extern __int64 SdkData_eae310;
-extern __int64 SdkData_eae318;
-extern __int64 SdkData_eae320;
-extern __int64 SdkData_eae328;
-extern __int64 SdkData_eae330;
-extern __int64 SdkData_eae338;
-extern __int64 SdkData_eae340;
-extern __int64 SdkData_eae348;
-extern __int64 SdkData_eae350;
-extern __int64 SdkData_eae358;
-extern __int64 SdkData_eae360;
-extern __int64 SdkData_eae368;
-extern __int64 SdkData_eae370;
-extern __int64 SdkData_eae378;
-extern __int64 SdkData_eae380;
 extern char SdkData_bbbd5c;
 int __cxa_guard_acquire_plt(__int64);
 void __cxa_guard_release_plt(__int64);
@@ -50,7 +33,6 @@ void nn_detail_UnexpectedDefaultImpl_plt_857150();
 void __attribute__((noreturn)) nn_diag_ba140(void* this_, const char* a2,
                                              const char* a3);
 __int64 nn_diag_ba320(_QWORD* a1);
-extern _UNKNOWN* SdkData_eae388_alt1;
 
 __int64 nn_diag_ba320(_QWORD* a1)
 {
@@ -177,23 +159,23 @@ __int64 nn_diag_ba320(_QWORD* a1)
                             memory_order_acquire) &
        1) == 0 &&
       __cxa_guard_acquire_plt((__int64)&SdkData_eae2f8) != 0) {
-    SdkData_eae370 = 0;
-    SdkData_eae378 = 0;
-    SdkData_eae360 = 0;
-    SdkData_eae368 = 0;
-    SdkData_eae350 = 0;
-    SdkData_eae358 = 0;
-    SdkData_eae340 = 0;
-    SdkData_eae348 = 0;
-    SdkData_eae330 = 0;
-    SdkData_eae338 = 0;
-    SdkData_eae320 = 0;
-    SdkData_eae328 = 0;
-    SdkData_eae310 = 0;
-    SdkData_eae318 = 0;
+    SdkData_eae300[14] = 0;
+    SdkData_eae300[15] = 0;
+    SdkData_eae300[12] = 0;
+    SdkData_eae300[13] = 0;
+    SdkData_eae300[10] = 0;
+    SdkData_eae300[11] = 0;
+    SdkData_eae300[8] = 0;
+    SdkData_eae300[9] = 0;
+    SdkData_eae300[6] = 0;
+    SdkData_eae300[7] = 0;
+    SdkData_eae300[4] = 0;
+    SdkData_eae300[5] = 0;
+    SdkData_eae300[2] = 0;
+    SdkData_eae300[3] = 0;
     *(_OWORD*)SdkData_eae300 = (__typeof__(*(_OWORD*)SdkData_eae300)){0};
-    SdkData_eae380 = 0;
-    SdkData_eae388_alt1 = threadName;
+    SdkData_eae300[16] = 0;
+    SdkData_eae300[17] = (__int64)threadName;
     __cxa_guard_release_plt((__int64)&SdkData_eae2f8),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -205,16 +187,16 @@ __int64 nn_diag_ba320(_QWORD* a1)
   v9 = &SdkData_eae300[2 * SdkData_eae300[0] + 1];
   v10 = (16 * SdkData_eae300[0]) | 8;
   do {
-    if (v7 == *(_QWORD*)((char*)&SdkData_eae2f8 + v8 + 16)) {
+    if (v7 == *(_QWORD*)((char*)SdkData_eae300 + v8 + 8)) {
       v10 = v8 + 8;
-      v11 = (__int64*)((char*)&SdkData_eae2f8 + v8 + 16);
+      v11 = (__int64*)((char*)SdkData_eae300 + v8 + 8);
       if (v11 == v9) {
         goto LABEL_16;
       }
     LABEL_11:
       if (v10 <= 8) {
         if ((nn_util_MessagePackWriter_WriteUnsignedIntegerAutoSize_plt(
-                 (__int64)&v67_.v67, SdkData_eae310) &
+                 (__int64)&v67_.v67, SdkData_eae300[2]) &
              1) != 0) {
           goto LABEL_41;
         }
@@ -227,24 +209,24 @@ __int64 nn_diag_ba320(_QWORD* a1)
       }
       v12 = v11[1];
       v13 = v10 - 24;
-      v14 = *(_QWORD*)((char*)&SdkData_eae2f8 + v10 + 8);
+      v14 = *(_QWORD*)((char*)SdkData_eae300 + v10);
       if ((~((_BYTE)v10 - 24) & 0x70) != 0) {
         v27 = 0;
         v28 = ((unsigned __int8)((unsigned int)v13 >> 4) + 1) & 7;
         do {
-          v29 = (_QWORD*)((char*)&SdkData_eae2f8 + v10 + v27);
-          v30 = (char*)&SdkData_eae2f8 + v27;
+          v29 = (_QWORD*)((char*)SdkData_eae300 - 8 + v10 + v27);
+          v30 = (char*)SdkData_eae300 - 8 + v27;
           v27 -= 16;
           --v28;
           *((_QWORD*)v30 + 16) = *(v29 - 1);
           *((_QWORD*)v30 + 17) = *v29;
         } while (v28 != 0);
         v10 += v27;
-        v15 = (char*)&SdkData_eae2f8 + v27 + 144;
+        v15 = (char*)SdkData_eae300 + v27 + 136;
         if (v13 < 0x70) {
         LABEL_40:
-          SdkData_eae308 = v14;
-          SdkData_eae310 = v12;
+          SdkData_eae300[1] = v14;
+          SdkData_eae300[2] = v12;
           if ((nn_util_MessagePackWriter_WriteUnsignedIntegerAutoSize_plt(
                    (__int64)&v67_.v67, v12) &
                1) != 0) {
@@ -254,12 +236,12 @@ __int64 nn_diag_ba320(_QWORD* a1)
         }
       }
       else {
-        v15 = (char*)&SdkData_eae388_alt1;
+        v15 = (char*)&SdkData_eae300[17];
         if (v13 < 0x70) {
           goto LABEL_40;
         }
       }
-      v31 = (char*)&SdkData_eae2f8 + v10;
+      v31 = (char*)SdkData_eae300 - 8 + v10;
       v32 = 0;
       v33 = 8 - v10;
       do {
@@ -287,18 +269,18 @@ __int64 nn_diag_ba320(_QWORD* a1)
     }
     v8 += 16;
   } while (16 * SdkData_eae300[0] != v8);
-  v11 = (__int64*)((char*)&SdkData_eae2f8 + v10 + 8);
+  v11 = (__int64*)((char*)SdkData_eae300 + v10);
   if (v11 != v9) {
     goto LABEL_11;
   }
 LABEL_16:
-  v16 = ((__int64 (*)(__int64))SdkData_eae388_alt1)(v7),
+  v16 = ((__int64 (*)(__int64))SdkData_eae300[17])(v7),
   result = COERCE_AS(__typeof__(result),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v17 = SdkData_eae300[0];
   if (SdkData_eae300[0] == 0) {
-    SdkData_eae308 = v7;
-    SdkData_eae310 = v16;
+    SdkData_eae300[1] = v7;
+    SdkData_eae300[2] = v16;
     goto LABEL_31;
   }
   if (SdkData_eae300[0] >= 7uLL) {
@@ -306,32 +288,32 @@ LABEL_16:
   }
   v18 = 2 * v17;
   v19 = SdkData_eae300[v18];
-  SdkData_eae378 = SdkData_eae300[v18 - 1];
-  SdkData_eae380 = v19;
+  SdkData_eae300[15] = SdkData_eae300[v18 - 1];
+  SdkData_eae300[16] = v19;
   if (v18 != 2) {
     v20 = SdkData_eae300[v18 - 2];
-    SdkData_eae368 = SdkData_eae300[v18 - 3];
-    SdkData_eae370 = v20;
+    SdkData_eae300[13] = SdkData_eae300[v18 - 3];
+    SdkData_eae300[14] = v20;
     if (v18 != 4) {
       v21 = SdkData_eae300[v18 - 4];
-      SdkData_eae358 = SdkData_eae300[v18 - 5];
-      SdkData_eae360 = v21;
+      SdkData_eae300[11] = SdkData_eae300[v18 - 5];
+      SdkData_eae300[12] = v21;
       if (v18 != 6) {
         v22 = SdkData_eae300[v18 - 6];
-        SdkData_eae348 = SdkData_eae300[v18 - 7];
-        SdkData_eae350 = v22;
+        SdkData_eae300[9] = SdkData_eae300[v18 - 7];
+        SdkData_eae300[10] = v22;
         if (v18 != 8) {
           v23 = SdkData_eae300[v18 - 8];
-          SdkData_eae338 = SdkData_eae300[v18 - 9];
-          SdkData_eae340 = v23;
+          SdkData_eae300[7] = SdkData_eae300[v18 - 9];
+          SdkData_eae300[8] = v23;
           if (v18 != 10) {
             v24 = SdkData_eae300[v18 - 10];
-            SdkData_eae328 = SdkData_eae300[v18 - 11];
-            SdkData_eae330 = v24;
+            SdkData_eae300[5] = SdkData_eae300[v18 - 11];
+            SdkData_eae300[6] = v24;
             if (v18 != 12) {
               v25 = SdkData_eae300[v18 - 12];
-              SdkData_eae318 = SdkData_eae300[v18 - 13];
-              SdkData_eae320 = v25;
+              SdkData_eae300[3] = SdkData_eae300[v18 - 13];
+              SdkData_eae300[4] = v25;
             }
           }
         }
@@ -339,8 +321,8 @@ LABEL_16:
     }
   }
   v17 = SdkData_eae300[0];
-  SdkData_eae308 = v7;
-  SdkData_eae310 = v16;
+  SdkData_eae300[1] = v7;
+  SdkData_eae300[2] = v16;
   if (SdkData_eae300[0] <= 7uLL) {
   LABEL_31:
     SdkData_eae300[0] = v17 + 1;
