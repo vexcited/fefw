@@ -969,7 +969,7 @@ LABEL_6:
           (float)((float)((float)((float)v15 * 0x1.4000000000000p+2f) +
                           0x1.4000000000000p+1f) +
                   -0x1.4000000000000p+10f);
-    if (!((float)((float)(PSEUDO_UNFUSED(v18 * v18)) + (float)(v17 * v17)) <
+    if (!((float)((float)(PSEUDO_ROUNDED(v18 * v18)) + (float)(v17 * v17)) <
           0x1.4000000000000p-6f)) {
       v61 = (v14 - (v17 < -0x1.4000000000000p-6f)) &
             ~((v14 - (v17 < -0x1.4000000000000p-6f)) >> 31);
@@ -1037,7 +1037,7 @@ LABEL_6:
             v84 = v80[3];
             v86 = *v8;
             *(float*)&v87 =
-                (float)(PSEUDO_UNFUSED(v78 * 0x1.4000000000000p+2f)) +
+                (float)(PSEUDO_ROUNDED(v78 * 0x1.4000000000000p+2f)) +
                 0x0.0p+0f;
             v88 = *(_QWORD*)(*v8 + 18736);
             v89 = *(_DWORD*)(*v8 + 19200);
@@ -1145,7 +1145,7 @@ LABEL_6:
       }
       v24 = v22 * 0x1.4000000000000p+2f;
       *(float*)&v25 = v21 + 0x0.0p+0f;
-      v26 = (float)(PSEUDO_UNFUSED(v22 * 0x1.4000000000000p+2f)) + 0x0.0p+0f;
+      v26 = (float)(PSEUDO_ROUNDED(v22 * 0x1.4000000000000p+2f)) + 0x0.0p+0f;
       v27 = (unsigned int*)(*(_QWORD*)(GameData_21ca2e8 + 61448) + 20LL * v23);
       v28 = *v8;
       v30 = *v27;

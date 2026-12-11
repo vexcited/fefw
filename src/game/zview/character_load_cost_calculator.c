@@ -324,14 +324,14 @@ LABEL_16:
       }
       else {
         if (v55_.v57 == nullptr) {
-          return (float)(PSEUDO_UNFUSED((float)(0x1.0000000000000p+0f - v43) *
+          return (float)(PSEUDO_ROUNDED((float)(0x1.0000000000000p+0f - v43) *
                                         (float)v54)) +
                  (float)((float)v42 * v43);
         }
         v44 = 40;
       }
       (*(void (**)(__int64))(*v55_.v57 + v44))((__int64)v55_.v57);
-      return (float)(PSEUDO_UNFUSED((float)(0x1.0000000000000p+0f - v43) *
+      return (float)(PSEUDO_ROUNDED((float)(0x1.0000000000000p+0f - v43) *
                                     (float)v54)) +
              (float)((float)v42 * v43);
     }
