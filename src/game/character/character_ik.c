@@ -151,6 +151,9 @@ void CharacterIK_Unknown6(int8x16_t* a1)
                            COERCE_AS(float32x2_t, LANES128(v23).n128_u64[0]),
                            COERCE_AS(float32x2_t, LANES128(v23).n128_u64[0]))))
                 .n64_f32[0];
+        if (v17 != v17) {
+          v17 = 0x0.0p+0f;
+        }
         v20 = v17 / v16;
       }
       else {
@@ -331,7 +334,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
   }
   else {
     v6 = 0x1.0000000000000p+0f;
-    if (v3 < 0x1.0000000000000p+0f) {
+    if (!(v3 >= 0x1.0000000000000p+0f)) {
       v7 = a1;
       v6 = 0x1.0000000000000p+0f -
            powf_plt(0x1.0000000000000p+0f - v3, v1 * 0x1.df851e0000000p+4f),
@@ -350,9 +353,9 @@ void CharacterIK_Unknown6(int8x16_t* a1)
     v8 = 0x1.0000000000000p+0f;
   }
   LANES128(a1[4]).n128_f32[0] = v8;
-  if (v9 <= 0x0.0p+0f || v8 > 0x0.0p+0f) {
+  if (!(v9 > 0x0.0p+0f) || !(v8 <= 0x0.0p+0f)) {
     v10 = v8 > 0x0.0p+0f;
-    if (v9 > 0x0.0p+0f) {
+    if (!(v9 <= 0x0.0p+0f)) {
       v10 = false;
     }
   }
@@ -361,7 +364,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
   }
   LANES128(a1[4]).n128_u8[8] = v10;
   LANES128(a1[3]).n128_f32[3] = v8;
-  if (v8 > 0x0.0p+0f) {
+  if (!(v8 <= 0x0.0p+0f)) {
     goto LABEL_21;
   }
 }
