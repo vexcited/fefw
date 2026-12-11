@@ -4430,7 +4430,7 @@ bool game_1216b80(__int64 a1, __int64 a2, __int64 a3)
     __int64 v117[14];
     char v118;
   } v117_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v119[4];
     _QWORD* v120;
   } v119_;

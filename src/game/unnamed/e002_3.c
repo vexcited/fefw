@@ -57,7 +57,7 @@ __int64 GameHr_99c360(__int64 a1)
   unsigned int v27;
   unsigned int v28;
   unsigned int v29;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v30[4];
     _QWORD* v31;
   } v30_;

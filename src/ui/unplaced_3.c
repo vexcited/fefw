@@ -101,7 +101,7 @@ __int64 ui_1564dd0()
   unsigned int v7;
   _QWORD* v8;
   __int64 v9;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;

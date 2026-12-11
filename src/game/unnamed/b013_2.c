@@ -2341,7 +2341,7 @@ __int64 GameHr_ec0cd0(__int64 a1, __int64 a2)
     __int64 v12;
     __int64 v13;
   } v12_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v14[4];
     _QWORD* v15;
   } v14_;

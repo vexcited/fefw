@@ -179,7 +179,7 @@ __int64 GameHr_f335e0(__int64 a1)
     __int64 v21;
     __int64 v22;
   } v21_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v23[4];
     _QWORD* v24;
   } v23_;

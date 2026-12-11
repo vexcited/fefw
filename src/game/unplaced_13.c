@@ -6971,15 +6971,15 @@ void game_8c3c80(__int64 a1)
   __int64 v18;
   __int64 v19;
   __int64 v20;
-  struct {
+  struct __attribute__((aligned(16))) {
     _BYTE v21[32];
     _BYTE* v22;
   } v21_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v23[4];
     _QWORD* v24;
   } v23_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v25[4];
     _QWORD* v26;
   } v25_;
@@ -7336,7 +7336,7 @@ __int64 game_90fd20(__int64 a1, _DWORD* a2)
   _BYTE* v59;
   char v60;
   char v61;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v62[4];
     _QWORD* v63;
   } v62_;

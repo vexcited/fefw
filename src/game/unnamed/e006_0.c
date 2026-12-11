@@ -682,7 +682,7 @@ __int64 GameHr_1042360(__int64 a1)
     __int64 v21;
     __int64 v22;
   } v21_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v23[4];
     _QWORD* v24;
   } v23_;
@@ -910,15 +910,15 @@ __int64 GameHr_1049ba0(__int64 a1, __int64 a2)
   __int64 v25;
   __int64 v26;
   __int64 v27;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v28[4];
     _QWORD* v29;
   } v28_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v30[4];
     _QWORD* v31;
   } v30_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v32[4];
     _QWORD* v33;
   } v32_;

@@ -8453,7 +8453,7 @@ LABEL_24:
 bool GameHr_757ed0(_BOOL8 result, __int64 a2, __int64 a3, __int64 a4)
 {
   __int64 v4;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;

@@ -2698,7 +2698,7 @@ __int64 GameHr_7266a0(__int64 a1)
   __int64 v2;
   __int64 v4;
   int v5;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
     char gap28_[160];

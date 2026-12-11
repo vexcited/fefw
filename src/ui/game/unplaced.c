@@ -33,7 +33,7 @@ __int64 ui_game_15b7370()
 {
   __int64 v0;
   char v1;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v3[4];
     _QWORD* v4;
   } v3_;
@@ -74,7 +74,7 @@ __int64 ui_game_15b74b0()
   __int64 v1;
   __int64 v2;
   char v3;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;

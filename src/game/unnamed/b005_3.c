@@ -143,7 +143,7 @@ __int64 GameHr_77c480(__int64 a1, unsigned __int16* a2)
   __int64 v44;
   __int64 v45;
   __int64 v46;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v47[4];
     _QWORD* v48;
   } v47_;

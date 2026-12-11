@@ -770,7 +770,7 @@ __int64 UnitNatives_754f50(__int64 a1, __int64 a2)
   __int64 v30;
   __int64 v31;
   __int64 v32;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v34[4];
     _QWORD* v35;
   } v34_;
@@ -911,7 +911,7 @@ __int64 UnitNatives_7551a0(__int64 a1, unsigned __int8 a2)
   __int64 v32;
   __int64 v33;
   __int64 v34;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v36[4];
     _QWORD* v37;
   } v36_;

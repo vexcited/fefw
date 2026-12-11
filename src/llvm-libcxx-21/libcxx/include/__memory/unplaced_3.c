@@ -115,7 +115,7 @@ void llvm_libcxx_21_libcxx_include___memory_148a940(__int64 a1, __int64 a2)
   __int64 v82;
   __int64 v83;
   __int64 v84;
-  struct {
+  struct __attribute__((aligned(16))) {
     float32x4_t v85;
     int8x16_t v86;
     _QWORD v87[4];

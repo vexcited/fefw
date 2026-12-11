@@ -4035,11 +4035,11 @@ __int64 GameHr_161e8e0(__int64 a1, __int64 a2, char a3)
   unsigned __int64 v36;
   __int64 v37;
   int v38;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v39[4];
     _QWORD* v40;
   } v39_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v41[4];
     _QWORD* v42;
   } v41_;

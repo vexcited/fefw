@@ -779,7 +779,7 @@ __int64 game_128e520(__int64 a1)
   __int64 v42;
   __int64 v43;
   unsigned int v44;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v45[4];
     _QWORD* v46;
   } v45_;

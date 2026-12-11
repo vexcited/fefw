@@ -241,7 +241,7 @@ __int64 game_910280(__int64 a1, _DWORD* a2, __int64 a3)
   __int64 v44;
   _BYTE* v46;
   __int64 v47;
-  struct {
+  struct __attribute__((aligned(16))) {
     char gap0_[4];
     unsigned __int8 v48;
     char gap5_[3];

@@ -6726,7 +6726,7 @@ bool game_120d470(unsigned __int16* a1)
   __int64 v15;
   _QWORD* v16;
   __int64 v17;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v18[4];
     _QWORD* v19;
   } v18_;
@@ -6826,7 +6826,7 @@ __int64 game_120d600(unsigned __int16* a1, __int64 a2)
   int v31;
   char v32;
   __int64* v33;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v34[4];
     _QWORD* v35;
   } v34_;

@@ -1150,16 +1150,16 @@ __int64 UnitUtil_1212520(unsigned __int16* a1, __int64 a2)
   unsigned int v20;
   __int64 v21;
   unsigned int v23;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v24[4];
     _QWORD* v25;
   } v24_;
   unsigned int v26;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v27[4];
     _QWORD* v28;
   } v27_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v29[4];
     _QWORD* v30;
   } v29_;

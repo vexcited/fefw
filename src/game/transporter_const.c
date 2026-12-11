@@ -1114,7 +1114,7 @@ __int64 game_TransporterConst_List_Impl_GetStock(unsigned __int16* a1)
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
   } v6_;

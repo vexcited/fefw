@@ -5950,7 +5950,7 @@ bool game_6ecba0(__int64 a1)
   __int64 v18;
   __int64 v19;
   int v20;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v21[4];
     _QWORD* v22;
   } v21_;
@@ -9316,7 +9316,7 @@ void game_80e8e0(__int64 a1)
   _QWORD* v10;
   __int64 v11;
   // The record holds a snd::Fade, which is 0xc8 bytes.
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v12[4];
     _QWORD* v13;
     char gap40_[160];

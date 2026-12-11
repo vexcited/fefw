@@ -896,7 +896,7 @@ __int64 GameHr_ec0e30(__int64 a1, __int64 a2)
     __int64 v13;
     __int64 v14;
   } v13_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v15[4];
     _QWORD* v16;
   } v15_;
@@ -971,7 +971,7 @@ __int64 GameHr_ec1080(__int64 a1, __int64 a2)
     __int64 v15;
     __int64 v16;
   } v15_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v17[4];
     _QWORD* v18;
   } v17_;
@@ -1907,7 +1907,7 @@ __int64 GameHr_ed89e0(__int64 result)
     _QWORD* v18;
     __int64 v19;
   } v18_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v20[4];
     _QWORD* v21;
   } v20_;
@@ -2208,7 +2208,7 @@ __int64 GameHr_f321d0(__int64 a1, __int64 a2)
     __int64 v22;
     __int64 v23;
   } v22_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v24[4];
     _QWORD* v25;
   } v24_;
@@ -2550,7 +2550,7 @@ __int64 GameHr_f32c80(__int64 a1, __int64* a2)
     __int64 v32;
     __int64 v33;
   } v32_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v34[4];
     _QWORD* v35;
   } v34_;
@@ -2724,7 +2724,7 @@ __int64 GameHr_f33490(__int64 result)
     __int64 v8;
     __int64 v9;
   } v8_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;

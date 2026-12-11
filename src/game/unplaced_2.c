@@ -3004,7 +3004,7 @@ bool game_8a2260(__int64 a1)
   __int64 v52;
   _BOOL8 result;
   bool v54;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v55[4];
     _QWORD* v56;
   } v55_;
@@ -11510,7 +11510,7 @@ __int64 game_95e950(__int64 a1, __int64 a2)
   __int64 v14;
   __int64 v15;
   __int64 v16;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v17[4];
     _QWORD* v18;
   } v17_;
