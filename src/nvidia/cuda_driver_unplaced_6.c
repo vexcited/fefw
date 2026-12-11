@@ -4440,8 +4440,6 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   struct {
     long double v116;
     __int128 v117;
-  } v116_;
-  struct {
     _QWORD v118[4];
     __int128 v119;
     __int64 v120;
@@ -4453,7 +4451,7 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     __int128 v126;
     __int128 v127;
     __int128 v128;
-  } v118_;
+  } v116_;
 
   v96 = COERCE_AS(__typeof__(v96),
                   PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -4504,30 +4502,30 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     v18 = *(_QWORD*)(a1 + 32);
     v19 = *(_DWORD*)(a2 + 164);
     *(_QWORD*)&v21 = *(_QWORD*)(a2 + 156);
-    memset(v118_.v118, 0, sizeof(v118_.v118));
+    memset(v116_.v118, 0, sizeof(v116_.v118));
     *(_OWORD*)&v116_.v116 = (__typeof__(*(_OWORD*)&v116_.v116)){0};
     v116_.v117 = (__typeof__(v116_.v117)){0};
     LODWORD(v116_.v116) = 208;
     v20 = *(_DWORD*)(a2 + 176);
-    v118_.v119 = (__typeof__(v118_.v119)){0};
-    v118_.v118[0] = a1;
-    v118_.v120 = 0;
-    v118_.v122 = (__typeof__(v118_.v122)){0};
-    v118_.v121 = a2;
-    v118_.v123 = (__typeof__(v118_.v123)){0};
-    v118_.v124 = (__typeof__(v118_.v124)){0};
-    v118_.v125 = (__typeof__(v118_.v125)){0};
-    v118_.v126 = (__typeof__(v118_.v126)){0};
-    v118_.v127 = (__typeof__(v118_.v127)){0};
-    v118_.v128 = (__typeof__(v118_.v128)){0};
+    v116_.v119 = (__typeof__(v116_.v119)){0};
+    v116_.v118[0] = a1;
+    v116_.v120 = 0;
+    v116_.v122 = (__typeof__(v116_.v122)){0};
+    v116_.v121 = a2;
+    v116_.v123 = (__typeof__(v116_.v123)){0};
+    v116_.v124 = (__typeof__(v116_.v124)){0};
+    v116_.v125 = (__typeof__(v116_.v125)){0};
+    v116_.v126 = (__typeof__(v116_.v126)){0};
+    v116_.v127 = (__typeof__(v116_.v127)){0};
+    v116_.v128 = (__typeof__(v116_.v128)){0};
     *((_QWORD*)&v21 + 1) = *(_QWORD*)(a2 + 168);
     v22 = *(_OWORD*)(a2 + 180);
     *(_QWORD*)&v116_.v117 = a3;
     *((_QWORD*)&v116_.v117 + 1) = v18;
     v23 = *(_QWORD*)(a2 + 32);
-    v118_.v118[3] = __PAIR64__(v19, v20);
-    *(_QWORD*)&v118_.v119 = v23;
-    *((_QWORD*)&v118_.v119 + 1) = &v109;
+    v116_.v118[3] = __PAIR64__(v19, v20);
+    *(_QWORD*)&v116_.v119 = v23;
+    *((_QWORD*)&v116_.v119 + 1) = &v109;
     v24 = a5 & 1 | 2;
     if ((a5 & 2) == 0) {
       v24 = 1;
@@ -4535,30 +4533,30 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     if ((a5 & 3) == 0) {
       v24 = 0;
     }
-    LOBYTE(v118_.v123) = *(_BYTE*)(a2 + 206);
+    LOBYTE(v116_.v123) = *(_BYTE*)(a2 + 206);
     v25 = *(unsigned __int8*)(a2 + 227);
     *((_QWORD*)&v116_.v116 + 1) = v13;
-    DWORD2(v118_.v122) = v24;
+    DWORD2(v116_.v122) = v24;
     v26 = *(_BYTE*)(a2 + 204);
-    *(_OWORD*)&v118_.v118[1] = v21;
+    *(_OWORD*)&v116_.v118[1] = v21;
     v27 = *(_QWORD*)(a2 + 212);
-    v118_.v124 = v22;
-    DWORD1(v118_.v125) = v25;
-    BYTE8(v118_.v123) = v26;
+    v116_.v124 = v22;
+    DWORD1(v116_.v125) = v25;
+    BYTE8(v116_.v123) = v26;
     v28 = *(_DWORD*)(a2 + 220);
-    *(_QWORD*)&v118_.v128 = v27;
-    DWORD2(v118_.v128) = v28;
-    LODWORD(v118_.v125) = *(unsigned __int8*)(a2 + 226);
+    *(_QWORD*)&v116_.v128 = v27;
+    DWORD2(v116_.v128) = v28;
+    LODWORD(v116_.v125) = *(unsigned __int8*)(a2 + 226);
     if (v25 != 0) {
       v29 = *(_QWORD*)(a2 + 248);
-      *((_QWORD*)&v118_.v125 + 1) = *(_QWORD*)(a2 + 240);
-      *((_QWORD*)&v118_.v126 + 1) = v29;
+      *((_QWORD*)&v116_.v125 + 1) = *(_QWORD*)(a2 + 240);
+      *((_QWORD*)&v116_.v126 + 1) = v29;
     }
     v30 = *(_DWORD**)(a3 + 16);
     if (*v30 != 1) {
       v30 = nullptr;
     }
-    *(_QWORD*)&v118_.v127 = v30;
+    *(_QWORD*)&v116_.v127 = v30;
     cuda_driver_20b420(3u, 1u, (__int64)&v116_.v116),
         v96 = COERCE_AS(__typeof__(v96),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -5010,7 +5008,7 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       v94 = v105;
       if (*(_BYTE*)(a2 + 210) == 0) {
         v95 = *(_QWORD*)(a2 + 256);
-        v118_.v118[0] = 0;
+        v116_.v118[0] = 0;
         *(_QWORD*)&v116_.v116 = 1;
         *((_QWORD*)&v116_.v116 + 1) = v114;
         v116_.v117 = v93;
@@ -5106,13 +5104,13 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
           0) {
         *((_QWORD*)&v116_.v116 + 1) = v15;
         *(_QWORD*)&v116_.v117 = a3;
-        v118_.v118[2] = a2;
+        v116_.v118[2] = a2;
         LODWORD(v116_.v116) = 64;
         DWORD1(v116_.v116) = v31;
         *((_QWORD*)&v116_.v117 + 1) = *(_QWORD*)(a1 + 32);
         v44 = *(_QWORD*)(a2 + 32);
-        v118_.v118[0] = a1;
-        v118_.v118[1] = v44;
+        v116_.v118[0] = a1;
+        v116_.v118[1] = v44;
         cuda_driver_20b420(3u, 9u, (__int64)&v116_.v116),
             v96 = COERCE_AS(__typeof__(v96),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
