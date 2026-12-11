@@ -52172,7 +52172,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10dea20,584,verified,src/game/unnamed/e006_2.c,GameHr_10dea20
 10decc0,348,verified,src/game/unnamed/e006_2.c,GameHr_10decc0
 10dee40,300,verified,src/game/combat/unplaced_6.c,game_combat_10dee40
-10def80,180,disputed,src/game/combat/unplaced_9.c,game_combat_10def80
+10def80,2772,verified,src/game/combat/unplaced_9.c,game_combat_10def80
 10e0100,628,verified,src/game/combat/action_predamage.c,ActionPredamage_Unknown6
 10e03b0,12,verified,src/game/game_trivial.cpp,_Z16GameStub_10e03b0v
 10e03c0,192,verified,src/game/combat/action_predamage.c,ActionPredamage_DeletingDestructor_10e03c0

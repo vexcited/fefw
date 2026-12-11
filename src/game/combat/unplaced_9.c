@@ -509,7 +509,7 @@ void game_combat_10def80(_QWORD* a1)
       goto LABEL_256;
     }
     if ((unsigned int)(v4 - 232551549) <= 0x10 &&
-        ((1 << (v4 - 125)) & 0x10401) != 0) {
+        ((1 << ((v4 - 125) & 31)) & 0x10401) != 0) {
       goto LABEL_48;
     }
     if (v4 != -1193575777) {
@@ -575,7 +575,7 @@ void game_combat_10def80(_QWORD* a1)
     goto LABEL_43;
   }
   if ((unsigned int)(v4 - 232551549) <= 0x10 &&
-      ((1 << (v4 - 125)) & 0x10401) != 0) {
+      ((1 << ((v4 - 125) & 31)) & 0x10401) != 0) {
   LABEL_48:
     if (*((float*)v5 + 9) > 0x0.0p+0f) {
       v27 = a1[10];
