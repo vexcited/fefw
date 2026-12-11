@@ -147,10 +147,10 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
       v30 = v21 / v17;
       v31 = 0x1.0000000000000p+0f;
       v18 = 0x0.0p+0f;
-      if (v30 <= 0x1.0000000000000p+0f) {
+      if (!(v30 > 0x1.0000000000000p+0f)) {
         v31 = v30;
       }
-      if (v30 >= 0x0.0p+0f) {
+      if (!(v30 < 0x0.0p+0f)) {
         v14 = v31;
       }
       else {
@@ -188,7 +188,7 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
               vpadd_f32(COERCE_AS(float32x2_t, LANES128(v24).n128_u64[0]),
                         COERCE_AS(float32x2_t, LANES128(v24).n128_u64[0])))
               .n64_u64[0];
-      v26 = (float)(PSEUDO_UNFUSED((float)-LANES64(v25).n64_f32[0] *
+      v26 = (float)(PSEUDO_ROUNDED((float)-LANES64(v25).n64_f32[0] *
                                    LANES64(v25).n64_f32[0])) +
             (float)(v16 * v17);
       if (v26 == 0x0.0p+0f) {
@@ -196,10 +196,10 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
       }
       else {
         v27 = (float)((float)(LANES64(v25).n64_f32[0] * v21) -
-                      (float)(PSEUDO_UNFUSED(v17 * LANES64(v23).n64_f32[0]))) /
+                      (float)(PSEUDO_ROUNDED(v17 * LANES64(v23).n64_f32[0]))) /
               v26;
         v28 = 0x1.0000000000000p+0f;
-        if (v27 <= 0x1.0000000000000p+0f) {
+        if (!(v27 > 0x1.0000000000000p+0f)) {
           v28 = v27;
         }
         v29 = v27 < 0x0.0p+0f;
@@ -216,13 +216,13 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
         else {
           v14 = 0x1.0000000000000p+0f;
           v35 = LANES64_OF(vsub_f32(v25, v23)).n64_f32[0] / v16;
-          if (v35 <= 0x1.0000000000000p+0f) {
+          if (!(v35 > 0x1.0000000000000p+0f)) {
             v36 = v35;
           }
           else {
             v36 = 0x1.0000000000000p+0f;
           }
-          if (v35 >= 0x0.0p+0f) {
+          if (!(v35 < 0x0.0p+0f)) {
             v18 = v36;
           }
           else {
@@ -235,10 +235,10 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
         v14 = 0x0.0p+0f;
         v33 = (float)-LANES64(v23).n64_f32[0] / v16;
         v34 = 0x1.0000000000000p+0f;
-        if (v33 <= 0x1.0000000000000p+0f) {
+        if (!(v33 > 0x1.0000000000000p+0f)) {
           v34 = v33;
         }
-        if (v33 >= 0x0.0p+0f) {
+        if (!(v33 < 0x0.0p+0f)) {
           v18 = v34;
         }
         else {
