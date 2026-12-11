@@ -13,9 +13,9 @@ extern __int128 GameData_1a836a0;
 float32x4_t game_5c05c0(float32x4_t*, float32x2_t*, float32x4_t*, float);
 void game_5c2180(float, float, __int64, float32x4_t*, __int64, float32x4_t*,
                  float*);
-void game_5c26c0(long double, float, long double, __int64, float32x4_t*,
+void game_5c26c0(long double, float, float, __int64, float32x4_t*,
                  __int64, float*, float*, float*);
-void game_5c32a0(long double, float, long double, __int64, float32x4_t*,
+void game_5c32a0(long double, float, float, __int64, float32x4_t*,
                  __int64, float*, float*, float*);
 void game_5c3e70(float, __int64, __int128*, __int64, _DWORD*, float32x2_t*);
 float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5);
@@ -435,8 +435,8 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
       (unsigned __int128)(unsigned int)(*(_DWORD*)(v5 + 1620)));
   v17 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned int)(*(_DWORD*)(a2 + 24)));
-  game_5c26c0(v18, *(float*)(a2 + 28), v17, v14, &v373, v15, (float*)&v375,
-              (float*)(v5 + 1056), (float*)&v374);
+  game_5c26c0(v18, *(float*)(a2 + 28), *(float*)&v17, v14, &v373, v15,
+              (float*)&v375, (float*)(v5 + 1056), (float*)&v374);
   {
     v19 = *(_QWORD*)(a2 + 16);
     __asm__ volatile("" ::"r"(v19));
@@ -462,7 +462,7 @@ float nn_vfx_5ce320(__int64 a1, __int64 a2, __int64 a3, float* a4, char a5)
   v375 = v23;
   v20 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned int)(*(_DWORD*)(v19 + 1632)));
-  game_5c32a0(v20, v24, v25, v21, &v372, v22, (float*)&v375,
+  game_5c32a0(v20, v24, *(float*)&v25, v21, &v372, v22, (float*)&v375,
               (float*)(v19 + 1072), (float*)&v374);
   if ((a5 & 1) == 0) {
     {

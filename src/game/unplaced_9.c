@@ -1490,10 +1490,6 @@ void __attribute__((noreturn)) String_60a230(void);
 void game_5bc1d0_alt1(__int64, __int64, int) __asm__("game_5bc1d0");
 void game_5c0ec0_alt1(__int64, float32x2_t*, __int64, __int64, int,
                       float) __asm__("game_5c0ec0");
-void game_5c1c50_alt1(float, double, double, double, float32x4_t, double,
-                      float32x4_t, __int64, float32x4_t*, float32x4_t*, __int64,
-                      __int64, int32x4_t*, unsigned int, float32x4_t*,
-                      float32x4_t*) __asm__("game_5c1c50");
 void game_5c3e70_alt1(__int64, __int128*, __int64, _DWORD*, float32x2_t*,
                       float) __asm__("game_5c3e70");
 void snd_Fade_Fade_10c830(__int64, float);
@@ -1552,16 +1548,11 @@ float game_5c1520(__int64 a1, _OWORD* a2, __int64 a3, __int64 a4, int a5,
 void game_5c19f0(__int64 a1, float32x4_t* a2, __int64 a3, _QWORD* a4, int a5,
                  float a6, double a7, double a8, double a9, float32x4_t a10,
                  double a11, float32x4_t a12);
-void game_5c1c50_alt2(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
-                      float* a5, int32x4_t* a6, int a7, float32x4_t* a8,
-                      float a9, long double a10, double a11, long double a12,
-                      float32x4_t a13, long double a14, float32x4_t a15,
-                      float32x4_t* a16);
-void game_5c26c0(long double a1, float a2, long double a3, __int64 a4,
+void game_5c26c0(long double a1, float a2, float a3, __int64 a4,
                  float32x4_t* a5, __int64 a6, float* a7, float* a8, float* a9);
 void game_5c2d00(long double a1, long double a2, __int64 a3, int8x16_t* a4,
                  __int64 a5, float* a6);
-void game_5c32a0(long double a1, float a2, long double a3, __int64 a4,
+void game_5c32a0(long double a1, float a2, float a3, __int64 a4,
                  float32x4_t* a5, __int64 a6, float* a7, float* a8, float* a9);
 void game_5c3e70(float a1, __int64 a2, __int128* a3, __int64 a4, _DWORD* a5,
                  float32x2_t* a6);
@@ -1614,8 +1605,7 @@ void game_5c0ec0_alt2(__int64, float32x2_t*, __int64, __int64, int, float);
 void game_5c19f0_alt1(__int64, float32x4_t*, __int64, _QWORD*, int, float);
 void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
                  float* a5, __int64 a6, int a7, float32x4_t* a8, float a9,
-                 float32x4_t a10, double a11, long double a12, long double a13,
-                 long double a14, float32x4_t a15, float32x4_t* a16);
+                 float32x4_t* a10);
 __int64 game_unnamed_d2fa10(__int64 result, __int64);
 __int64 GameRoutine_1a0a550_alt1();
 extern _UNKNOWN* GameData_1f50948;
@@ -3065,10 +3055,8 @@ LABEL_8:
       LANES128(v41).n128_u64[0] = *(_QWORD*)v44;
       LANES128(v41).n128_u64[1] = *(unsigned int*)(v44 + 8);
       v194 = v41;
-      game_5c1c50_alt1(v35, LANES128(v41).n128_f64[1],
-                       LANES128(v25).n128_f64[0], LANES128(v28).n128_f64[0],
-                       v27, LANES128(v26).n128_f64[0], a9, v11, &v195, &v194,
-                       (__int64)&v197, (__int64)&v196, a2, v22, &v195, &v194);
+      game_5c1c50(v11, (float32x2_t*)&v195, &v194, (__int64)&v197,
+                  (float*)&v196, (__int64)a2, v22, &v195, v35, &v194);
       v45 = LANES128(v195).n128_u32[2];
       v46 = LANES128(a2[29]).n128_u64[0] + 16 * v22;
       *(_QWORD*)v46 = LANES128(v195).n128_u64[0];
@@ -3774,7 +3762,7 @@ LABEL_7:
       v48 = v31;
       v31 = COERCE_LONG_DOUBLE(
           (unsigned __int128)(unsigned int)(*(_DWORD*)(v29 + 1620)));
-      game_5c26c0(v31, v20, a6, a1, &v68, v30, (float*)&v49,
+      game_5c26c0(v31, v20, *(float*)&a6, a1, &v68, v30, (float*)&v49,
                   (float*)(v29 + 1056), (float*)&v48);
       v32 = *(_QWORD*)(a2 + 160);
       if (*(_BYTE*)(v32 + 2012) != 0) {
@@ -3799,7 +3787,7 @@ LABEL_7:
       v48 = v37;
       v37 = COERCE_LONG_DOUBLE(
           (unsigned __int128)(unsigned int)(*(_DWORD*)(v35 + 1620)));
-      game_5c32a0(v37, v20, a6, a1, &v69_.v69, v36, (float*)&v49,
+      game_5c32a0(v37, v20, *(float*)&a6, a1, &v69_.v69, v36, (float*)&v49,
                   (float*)(v35 + 1072), (float*)&v48);
       v38 = *(_QWORD*)(a2 + 160);
       if (*(_BYTE*)(v38 + 2013) != 0) {
@@ -8704,9 +8692,13 @@ LABEL_13:
 
 void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
                  float* a5, __int64 a6, int a7, float32x4_t* a8, float a9,
-                 float32x4_t a10, double a11, long double a12, long double a13,
-                 long double a14, float32x4_t a15, float32x4_t* a16)
+                 float32x4_t* a10)
 {
+  float32x4_t v69 = {0};
+  long double v70 = 0;
+  long double v71 = 0;
+  long double v72 = 0;
+  float32x4_t v73 = {0};
   __int64 v23;
   float32x4_t v24;
   float32x4_t v25;
@@ -8756,11 +8748,11 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
     unsigned __int32 v68;
   } v67_;
 
-  LANES128(a10).n128_u32[0] = *(_DWORD*)(a6 + 76);
+  LANES128(v69).n128_u32[0] = *(_DWORD*)(a6 + 76);
   v23 = *(_QWORD*)(a6 + 176);
-  v65 = LANES128(a10).n128_u64[0];
+  v65 = LANES128(v69).n128_u64[0];
   v24 = *a8;
-  v25 = vaddq_f32(*a8, vmulq_n_f32(*a16, LANES128(a10).n128_f32[0] *
+  v25 = vaddq_f32(*a8, vmulq_n_f32(*a10, LANES128(v69).n128_f32[0] *
                                              *(float*)(*(_QWORD*)(a6 + 488) +
                                                        16LL * a7 + 12)));
   LANES128(v24).n128_u32[0] = 0x1.0000000000000p+0;
@@ -8768,8 +8760,8 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
   LANES128(v25).n128_u32[0] =
       *(_DWORD*)(*(_QWORD*)(*(_QWORD*)(a6 + 568) + 24LL) + 112LL);
   if (LANES128(v25).n128_f32[0] == 0x1.0000000000000p+0) {
-    LANES128(*(a3)).n128_u64[1] = LANES128(*(a16)).n128_u64[1];
-    LANES128(*(a3)).n128_u64[0] = LANES128(*(a16)).n128_u64[0];
+    LANES128(*(a3)).n128_u64[1] = LANES128(*(a10)).n128_u64[1];
+    LANES128(*(a3)).n128_u64[0] = LANES128(*(a10)).n128_u64[0];
     LANES128(v25).n128_u32[0] = *(_DWORD*)(a6 + 1692);
     v27 = a7;
     if (!(LANES128(v25).n128_f32[0] > 0.0)) {
@@ -8782,9 +8774,9 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
     }
   }
   else {
-    v26 = powf_plt(LANES128(v25).n128_f32[0], LANES128(a10).n128_f32[0]);
-    a10 = *a16;
-    v25 = vmulq_n_f32(*a16, v26);
+    v26 = powf_plt(LANES128(v25).n128_f32[0], LANES128(v69).n128_f32[0]);
+    v69 = *a10;
+    v25 = vmulq_n_f32(*a10, v26);
     *a3 = v25;
     LANES128(v25).n128_u32[0] = *(_DWORD*)(a6 + 1692);
     v27 = a7;
@@ -8797,12 +8789,12 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
   v31 = LANES128(v25).n128_f32[0] * *(float*)(v29 + 2076);
   v32 = LANES128(v25).n128_f32[0] * *(float*)(v29 + 2080);
   if (*(_BYTE*)(v29 + 2033) == 0) {
-    a14 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(v65));
+    v72 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(v65));
     LANES128(v24).n128_f32[0] =
         COERCE_FLOAT(*a3) + (float)(*(float*)&v65 * v30);
-    a13 = COERCE_LONG_DOUBLE((
+    v71 = COERCE_LONG_DOUBLE((
         unsigned __int128)(unsigned int)(HIDWORD(LANES128(*(a3)).n128_u64[0])));
-    LANES128(a10).n128_f32[0] = *(float*)&a13 + (float)(*(float*)&v65 * v31);
+    LANES128(v69).n128_f32[0] = *(float*)&v71 + (float)(*(float*)&v65 * v31);
     LANES128(v25).n128_f32[0] = COERCE_FLOAT(LANES128(*(a3)).n128_u64[1]) +
                                 (float)(*(float*)&v65 * v32);
     goto LABEL_16;
@@ -8812,7 +8804,7 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
     v33 = *(int32x4_t*)(a6 + 912);
     v48 = *(int32x4_t*)(a6 + 928);
     v46 = vzip1q_s32(v47, v48);
-    a14 = COERCE_LONG_DOUBLE(vzip2q_s32(v47, v48));
+    v72 = COERCE_LONG_DOUBLE(vzip2q_s32(v47, v48));
     goto LABEL_15;
   }
   LANES128(v37).n128_u32[3] = 0;
@@ -8823,13 +8815,13 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
   LANES128(v37).n128_u32[0] = *v36;
   LANES128(v37).n128_u32[1] = *v34;
   LANES128(v37).n128_u32[2] = *v35;
-  LANES128(a15).n128_u32[0] = v36[1];
-  a13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v36[2]));
-  LANES128(a15).n128_u32[1] = v34[1];
-  DWORD1(a13) = v34[2];
+  LANES128(v73).n128_u32[0] = v36[1];
+  v71 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v36[2]));
+  LANES128(v73).n128_u32[1] = v34[1];
+  DWORD1(v71) = v34[2];
   v38 = vmulq_f32(v37, v37);
-  LANES128(a15).n128_u32[2] = v35[1];
-  DWORD2(a13) = v35[2];
+  LANES128(v73).n128_u32[2] = v35[1];
+  DWORD2(v71) = v35[2];
   LANES128(v38).n128_u64[0] =
       LANES64_OF(vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v38)),
                           vget_low_f32(COERCE_AS(float32x4_t, v38))))
@@ -8838,7 +8830,7 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
                        COERCE_AS(float32x2_t, LANES128(v38).n128_u64[0]),
                        COERCE_AS(float32x2_t, LANES128(v38).n128_u64[0]))))
             .n64_f32[0];
-  v40 = vmulq_f32(a15, a15);
+  v40 = vmulq_f32(v73, v73);
   LANES128(v40).n128_u64[0] =
       LANES64_OF(vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v40)),
                           vget_low_f32(COERCE_AS(float32x4_t, v40))))
@@ -8848,7 +8840,7 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
                      COERCE_AS(float32x2_t, LANES128(v40).n128_u64[0]),
                      COERCE_AS(float32x2_t, LANES128(v40).n128_u64[0]))))
           .n64_u32[0];
-  v42 = vmulq_f32(*(float32x4_t*)&a13, *(float32x4_t*)&a13);
+  v42 = vmulq_f32(*(float32x4_t*)&v71, *(float32x4_t*)&v71);
   LANES128(v42).n128_u64[0] =
       LANES64_OF(vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v42)),
                           vget_low_f32(COERCE_AS(float32x4_t, v42))))
@@ -8864,7 +8856,7 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
       goto LABEL_10;
     }
   LABEL_46:
-    v33 = vmulq_n_f32(a15, 0x1.0000000000000p+0 / v41);
+    v33 = vmulq_n_f32(v73, 0x1.0000000000000p+0 / v41);
     v45 = (__typeof__(v45)){0};
     if (!(v44 > 0.0)) {
       goto LABEL_12;
@@ -8879,31 +8871,31 @@ LABEL_10:
   v45 = (__typeof__(v45)){0};
   if (v44 > 0.0) {
   LABEL_11:
-    v45 = vmulq_n_f32(*(float32x4_t*)&a13, 0x1.0000000000000p+0 / v44);
+    v45 = vmulq_n_f32(*(float32x4_t*)&v71, 0x1.0000000000000p+0 / v44);
   }
 LABEL_12:
   v46 = vzip1q_s32(v43, v45);
-  a14 = COERCE_LONG_DOUBLE(vzip2q_s32(v43, v45));
+  v72 = COERCE_LONG_DOUBLE(vzip2q_s32(v43, v45));
 LABEL_15:
   v49 = vzip1q_s32(v33, COERCE_AS(int32x4_t, 0));
-  a15 = vzip1q_s32(v46, v49);
-  a13 = COERCE_LONG_DOUBLE(vzip2q_s32(v46, v49));
-  v50 = vfmaq_n_f32(vmulq_n_f32(a15, v30), *(float32x4_t*)&a13, v31);
-  a10 = *a3;
+  v73 = vzip1q_s32(v46, v49);
+  v71 = COERCE_LONG_DOUBLE(vzip2q_s32(v46, v49));
+  v50 = vfmaq_n_f32(vmulq_n_f32(v73, v30), *(float32x4_t*)&v71, v31);
+  v69 = *a3;
   v25 = vmulq_n_f32(
       vfmaq_n_f32(v50,
-                  vzip1q_s32(*(int32x4_t*)&a14,
+                  vzip1q_s32(*(int32x4_t*)&v72,
                              vzip2q_s32(v33, COERCE_AS(int32x4_t, 0))),
                   v32),
       *(float*)&v65);
   v24 = vaddq_f32(*a3, v25);
-  LANES128(a10).n128_u32[0] = LANES128(v24).n128_u32[1];
+  LANES128(v69).n128_u32[0] = LANES128(v24).n128_u32[1];
   LANES128(v25).n128_u32[0] = LANES128(v24).n128_u32[2];
 LABEL_16:
-  *(_QWORD*)&a12 =
-      __PAIR64__(LANES128(a10).n128_u32[0], LANES128(v24).n128_u32[0]);
-  *((_QWORD*)&a12 + 1) = LANES128(v25).n128_u32[0];
-  *(long double*)a3 = a12;
+  *(_QWORD*)&v70 =
+      __PAIR64__(LANES128(v69).n128_u32[0], LANES128(v24).n128_u32[0]);
+  *((_QWORD*)&v70 + 1) = LANES128(v25).n128_u32[0];
+  *(long double*)a3 = v70;
   v28 = *(_QWORD*)(a6 + 568);
   if (*(_BYTE*)(v28 + 3) != 1) {
     return;
@@ -8958,29 +8950,29 @@ LABEL_17:
   if ((unsigned int)a9 % *(_DWORD*)(v55 + 12) == 0) {
   LABEL_27:
     v57 = *(_WORD*)(a6 + 168);
-    a12 = COERCE_LONG_DOUBLE(
+    v70 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(LANES128(v66).n128_u32[1]));
     v58 = LANES128(v66).n128_f32[0];
     v59 = GameData_21a3a08;
     *(_WORD*)(a6 + 168) = v57 + 1;
     v60 = *a3;
     v61 = (float32x4_t*)(v59 + 16LL * (v57 & 0x1FF));
-    a10 = *v61;
-    *(float*)&a13 = COERCE_FLOAT(LANES128(*(a3)).n128_u64[1]);
-    LANES128(a10).n128_f32[0] =
+    v69 = *v61;
+    *(float*)&v71 = COERCE_FLOAT(LANES128(*(a3)).n128_u64[1]);
+    LANES128(v69).n128_f32[0] =
         COERCE_FLOAT(*a3) + (float)(COERCE_FLOAT(*v61) * v58);
     LODWORD(v62) = HIDWORD(LANES128(*(a3)).n128_u64[0]);
-    LANES128(*(a3)).n128_u32[0] = LANES128(a10).n128_u32[0];
-    LANES128(v60).n128_u32[0] = LANES128(a10).n128_u32[0];
-    LANES128(a10).n128_f32[0] =
-        v62 + (float)(LANES128(*(v61)).n128_f32[1] * *(float*)&a12);
+    LANES128(*(a3)).n128_u32[0] = LANES128(v69).n128_u32[0];
+    LANES128(v60).n128_u32[0] = LANES128(v69).n128_u32[0];
+    LANES128(v69).n128_f32[0] =
+        v62 + (float)(LANES128(*(v61)).n128_f32[1] * *(float*)&v70);
     LANES128(v24).n128_u32[0] = LANES128(v66).n128_u32[2];
-    LANES128(v60).n128_u32[1] = LANES128(a10).n128_u32[0];
+    LANES128(v60).n128_u32[1] = LANES128(v69).n128_u32[0];
     *a3 = v60;
-    LANES128(a10).n128_f32[0] =
-        *(float*)&a13 +
+    LANES128(v69).n128_f32[0] =
+        *(float*)&v71 +
         (float)(LANES128(*(v61)).n128_f32[2] * LANES128(v24).n128_f32[0]);
-    LANES128(v60).n128_f32[2] = LANES128(a10).n128_f32[0];
+    LANES128(v60).n128_f32[2] = LANES128(v69).n128_f32[0];
     LANES128(v60).n128_u32[3] = 0;
     *a3 = v60;
   }
@@ -9020,7 +9012,7 @@ LABEL_29:
   }
 }
 
-void game_5c26c0(long double a1, float a2, long double a3, __int64 a4,
+void game_5c26c0(long double a1, float a2, float a3, __int64 a4,
                  float32x4_t* a5, __int64 a6, float* a7, float* a8, float* a9)
 {
   int8x16_t v9;
@@ -9198,12 +9190,11 @@ void game_5c26c0(long double a1, float a2, long double a3, __int64 a4,
                 a1 = COERCE_LONG_DOUBLE(
                     (unsigned __int128)(unsigned int)COERCE_AS(
                         unsigned int, (float)(*(float*)&a1 * v60)));
-                a3 = COERCE_LONG_DOUBLE(
-                    (unsigned __int128)(unsigned long long)(0));
+                a3 = 0x0.0p+0f;
                 LANES128(v52).n128_u32[3] = LODWORD(a1);
                 v69 = vdupq_lane_s32(
                     COERCE_AS(int32x2_t,
-                              LANES128_OF(vcgtq_f32(*(float32x4_t*)&a3,
+                              LANES128_OF(vcgtq_f32((float32x4_t){0},
                                                     *(float32x4_t*)&a1))
                                   .n128_u64[0]),
                     0);
@@ -9260,7 +9251,7 @@ void game_5c26c0(long double a1, float a2, long double a3, __int64 a4,
                         (float)((float)(*a7 * (float)LANES128(v11).n128_u8[0]) *
                                 (float)v35),
                     (float)v35))));
-            a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v41));
+            LODWORD(a3) = v41;
             a9 = v44;
             a8 = v43;
             a6 = v42;
@@ -9357,7 +9348,7 @@ void game_5c26c0(long double a1, float a2, long double a3, __int64 a4,
           a7 = v24;
           a5 = v23;
           v29 = *(float*)&a1 / v20;
-          a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v25));
+          LODWORD(a3) = v25;
           a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v21));
           v30 = &v19[2 * v17];
           if (LANES64(v30[1]).n64_f32[1] <= v29) {
@@ -9795,7 +9786,7 @@ void game_5c2d00(long double a1, long double a2, __int64 a3, int8x16_t* a4,
   }
 }
 
-void game_5c32a0(long double a1, float a2, long double a3, __int64 a4,
+void game_5c32a0(long double a1, float a2, float a3, __int64 a4,
                  float32x4_t* a5, __int64 a6, float* a7, float* a8, float* a9)
 {
   float32x4_t v9;
@@ -9984,12 +9975,11 @@ void game_5c32a0(long double a1, float a2, long double a3, __int64 a4,
                 a1 = COERCE_LONG_DOUBLE(
                     (unsigned __int128)(unsigned int)COERCE_AS(
                         unsigned int, (float)(*(float*)&a1 * v60)));
-                a3 = COERCE_LONG_DOUBLE(
-                    (unsigned __int128)(unsigned long long)(0));
+                a3 = 0x0.0p+0f;
                 LANES128(v52).n128_u32[3] = LODWORD(a1);
                 v69 = vdupq_lane_s32(
                     COERCE_AS(int32x2_t,
-                              LANES128_OF(vcgtq_f32(*(float32x4_t*)&a3,
+                              LANES128_OF(vcgtq_f32((float32x4_t){0},
                                                     *(float32x4_t*)&a1))
                                   .n128_u64[0]),
                     0);
@@ -10047,7 +10037,7 @@ void game_5c32a0(long double a1, float a2, long double a3, __int64 a4,
                         (float)((float)(*a7 * (float)LANES128(v11).n128_u8[0]) *
                                 (float)v35),
                     (float)v35))));
-            a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v41));
+            LODWORD(a3) = v41;
             a9 = v44;
             a8 = v43;
             a6 = v42;
@@ -10144,7 +10134,7 @@ void game_5c32a0(long double a1, float a2, long double a3, __int64 a4,
           a7 = v24;
           a5 = v23;
           v29 = *(float*)&a1 / v20;
-          a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v25));
+          LODWORD(a3) = v25;
           a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v21));
           v30 = &v19[2 * v17];
           if (LANES64(v30[1]).n64_f32[1] <= v29) {
