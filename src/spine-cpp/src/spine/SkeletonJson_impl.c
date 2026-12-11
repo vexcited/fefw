@@ -96817,7 +96817,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                                                       8LL) +
                                            8LL) +
                                 44LL),
-                      *(float*)&v68),
+                      v104),
                       v100 = COERCE_AS(
                           __typeof__(v100),
                           PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -133902,7 +133902,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                                                       8LL) +
                                            8LL) +
                                 44LL),
-                      *(float*)&v232),
+                      v235),
                       v100 = COERCE_AS(
                           __typeof__(v100),
                           PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
@@ -136098,7 +136098,6 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                           __typeof__(v99),
                           PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
                   v272 = v254;
-                  v235 = *(float*)&v232;
                   v273 = v1121_.v1123;
                   v274 = *((float*)&v232 + 1);
                   if (*(_DWORD*)(v255 + 24) != v7) {
@@ -137203,8 +137202,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r"));
                 v276 = v254;
                 v272 = v254;
-                v235 = *(float*)&v232;
-                LODWORD(v1043) = v230;
+                LODWORD(v1043) = HIDWORD(v1121_.v1122);
                 (*(void (**)(_QWORD*, _QWORD, unsigned __int64, float, float,
                              float, float, float, float, float,
                              float))(*v60 + 40LL))(
@@ -137216,7 +137214,7 @@ __int64 spine_SkeletonJson_readAnimation(__int64 a1, __int64 a2, _QWORD* a3)
                                                     8LL) +
                                          8LL) +
                               44LL),
-                    *(float*)&v232),
+                    v235),
                     v100 = COERCE_AS(
                         __typeof__(v100),
                         PSEUDO_REGISTER(unsigned long long, "x6", "=r")),

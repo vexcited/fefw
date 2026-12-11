@@ -1721,6 +1721,9 @@ void SdkHr_430ca0(__int64 result)
   int v114;
   int v115;
 
+  // The error paths reach the scale below with w23 unset, as the caller left
+  // it, since the error call normally never returns.
+  v4 = (int)PSEUDO_REGISTER(__int64, "x23", "=r");
   v7 = *(_QWORD*)(result + 40);
   v8 = *(_QWORD*)(result + 64);
   v9 = result;
@@ -1770,7 +1773,7 @@ void SdkHr_430ca0(__int64 result)
               break;
             }
             v21 = v6 + 2;
-            v24 = (v23 & (3 << (14 - v6))) >> (14 - v6);
+            v24 = (v23 & (3 << ((14 - v6) & 31))) >> ((14 - v6) & 31);
             if (v6 == 14) {
               v21 = 0;
             LABEL_42:
@@ -1786,7 +1789,7 @@ void SdkHr_430ca0(__int64 result)
               if (v21 > 13) {
                 v37 = *((unsigned __int16*)v20 - 4);
                 *(_QWORD*)(v9 + 40) = v25;
-                v38 = (v37 | (unsigned int)(v23 << 16)) >> (29 - v21);
+                v38 = (v37 | (unsigned int)(v23 << 16)) >> ((29 - v21) & 31);
                 v23 = *(v20 - 2);
                 v31 = v38 & 7;
                 v39 = v25 - 1;
@@ -1797,7 +1800,7 @@ void SdkHr_430ca0(__int64 result)
               }
               else {
                 v30 = v21 + 3;
-                v31 = (v23 & (7 << (13 - v21))) >> (13 - v21);
+                v31 = (v23 & (7 << ((13 - v21) & 31))) >> ((13 - v21) & 31);
                 if (v30 == 16) {
                   *(_QWORD*)(v9 + 40) = v25;
                   v6 = 3;
@@ -1817,7 +1820,7 @@ void SdkHr_430ca0(__int64 result)
                 }
               }
               v6 = v30 + 3;
-              v32 = ((7 << (13 - v30)) & v23) >> (13 - v30);
+              v32 = ((7 << ((13 - v30) & 31)) & v23) >> ((13 - v30) & 31);
               if (v30 == 13) {
                 v6 = 0;
               LABEL_83:
@@ -1914,7 +1917,7 @@ void SdkHr_430ca0(__int64 result)
                 }
                 else {
                   v6 = v21 + 2;
-                  v29 = (v23 & (3 << (14 - v21))) >> (14 - v21);
+                  v29 = (v23 & (3 << ((14 - v21) & 31))) >> ((14 - v21) & 31);
                   if (v6 == 16) {
                     v6 = 0;
                     *(_QWORD*)(v9 + 40) = v25;
@@ -1937,14 +1940,14 @@ void SdkHr_430ca0(__int64 result)
                   if (v6 > 15) {
                     v45 = ((*((unsigned __int16*)v25 - 4) |
                             (unsigned int)(v44 << 16)) >>
-                           ~(_BYTE)v6) &
+                           (~v6 & 31)) &
                           1;
                   LABEL_110:
                     *(_QWORD*)(v9 + 40) = --v25;
                   }
                   else {
                     v35 = v6 + 1;
-                    v45 = (v44 & (1 << (15 - v6))) >> (15 - v6);
+                    v45 = (v44 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                     if (v6 == 15) {
                       v35 = 0;
                       goto LABEL_110;
@@ -1960,14 +1963,14 @@ void SdkHr_430ca0(__int64 result)
                   if (v6 > 15) {
                     v36 = ((*((unsigned __int16*)v25 - 4) |
                             (unsigned int)(v34 << 16)) >>
-                           ~(_BYTE)v6) &
+                           (~v6 & 31)) &
                           1;
                   LABEL_113:
                     *(_QWORD*)(v9 + 40) = --v25;
                   }
                   else {
                     v35 = v6 + 1;
-                    v36 = (v34 & (1 << (15 - v6))) >> (15 - v6);
+                    v36 = (v34 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                     if (v6 == 15) {
                       v35 = 0;
                       goto LABEL_113;
@@ -1991,12 +1994,12 @@ void SdkHr_430ca0(__int64 result)
                 if (v6 > 15) {
                   v77 = *((unsigned __int16*)v25 - 4);
                   *(_QWORD*)(v9 + 40) = v47;
-                  v50 = ((v77 | (unsigned int)(v48 << 16)) >> ~(_BYTE)v6) & 1;
+                  v50 = ((v77 | (unsigned int)(v48 << 16)) >> (~v6 & 31)) & 1;
                   v25 = v47;
                 }
                 else {
                   v49 = v6 + 1;
-                  v50 = (v48 & (1 << (15 - v6))) >> (15 - v6);
+                  v50 = (v48 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                   if (v6 == 15) {
                     *(_QWORD*)(v9 + 40) = v47;
                     if (v50 != 1) {
@@ -2018,14 +2021,14 @@ void SdkHr_430ca0(__int64 result)
                   if (v6 > 15) {
                     v80 = ((*((unsigned __int16*)v25 - 4) |
                             (unsigned int)(v78 << 16)) >>
-                           ~(_BYTE)v6) &
+                           (~v6 & 31)) &
                           1;
                   LABEL_151:
                     *(_QWORD*)(v9 + 40) = v47;
                   }
                   else {
                     v79 = v6 + 1;
-                    v80 = (v78 & (1 << (15 - v6))) >> (15 - v6);
+                    v80 = (v78 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                     if (v6 == 15) {
                       v79 = 0;
                       goto LABEL_151;
@@ -2062,12 +2065,12 @@ void SdkHr_430ca0(__int64 result)
                 if (v21 > 15) {
                   v33 = ((*((unsigned __int16*)v20 - 4) |
                           (unsigned int)(v23 << 16)) >>
-                         ~(_BYTE)v21) &
+                         (~v21 & 31)) &
                         1;
                   goto LABEL_61;
                 }
                 v6 = v21 + 1;
-                v33 = (v23 & (1 << (15 - v21))) >> (15 - v21);
+                v33 = (v23 & (1 << ((15 - v21) & 31))) >> ((15 - v21) & 31);
                 if (v6 == 16) {
                   v6 = 0;
                 LABEL_61:
@@ -2154,7 +2157,7 @@ void SdkHr_430ca0(__int64 result)
                 if (v21 > 15) {
                   v40 = *((unsigned __int16*)v20 - 4);
                   *(_QWORD*)(v9 + 40) = v25;
-                  if ((((v40 | (unsigned int)(v23 << 16)) >> ~(_BYTE)v21) &
+                  if ((((v40 | (unsigned int)(v23 << 16)) >> (~v21 & 31)) &
                        1) == 0) {
                     goto LABEL_130;
                   }
@@ -2164,12 +2167,12 @@ void SdkHr_430ca0(__int64 result)
                   if (v26 > 15) {
                     v28 = ((*((unsigned __int16*)v25 - 4) |
                             (unsigned int)(v66 << 16)) >>
-                           ~(_BYTE)v26) &
+                           (~v26 & 31)) &
                           1;
                   }
                   else {
                     v6 = v26 + 1;
-                    v28 = (v66 & (1 << (15 - v26))) >> (15 - v26);
+                    v28 = (v66 & (1 << ((15 - v26) & 31))) >> ((15 - v26) & 31);
                     if (v26 != 15) {
                       goto LABEL_102;
                     }
@@ -2187,14 +2190,14 @@ void SdkHr_430ca0(__int64 result)
                   if (v6 > 15) {
                     v72 = *((unsigned __int16*)v25 - 4);
                     *(_QWORD*)(v9 + 40) = v67;
-                    if ((((v72 | (unsigned int)(v68 << 16)) >> ~(_BYTE)v6) &
+                    if ((((v72 | (unsigned int)(v68 << 16)) >> (~v6 & 31)) &
                          1) == 0) {
                       goto LABEL_202;
                     }
                   }
                   else {
                     v69 = v6 + 1;
-                    v70 = (v68 & (1 << (15 - v6))) >> (15 - v6);
+                    v70 = (v68 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                     if (v6 == 15) {
                       *(_QWORD*)(v9 + 40) = v67;
                       if (v70 == 0) {
@@ -2222,7 +2225,7 @@ void SdkHr_430ca0(__int64 result)
                     goto LABEL_136;
                   }
                   v6 = v69 + 2;
-                  v71 = (v81 & (3 << (14 - v69))) >> (14 - v69);
+                  v71 = (v81 & (3 << ((14 - v69) & 31))) >> ((14 - v69) & 31);
                   if (v69 == 14) {
                     v6 = 0;
                   LABEL_136:
@@ -2238,13 +2241,13 @@ void SdkHr_430ca0(__int64 result)
                         v90 = *((unsigned __int16*)v67 - 4);
                         *(_QWORD*)(v9 + 40) = v86;
                         v89 =
-                            ((v90 | (unsigned int)(v87 << 16)) >> ~(_BYTE)v6) &
+                            ((v90 | (unsigned int)(v87 << 16)) >> (~v6 & 31)) &
                             1;
                         v67 = v86;
                         goto LABEL_153;
                       }
                       v88 = v6 + 1;
-                      v89 = (v87 & (1 << (15 - v6))) >> (15 - v6);
+                      v89 = (v87 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                       if (v6 == 15) {
                         *(_QWORD*)(v9 + 40) = v86;
                         if (v89 != 1) {
@@ -2268,12 +2271,13 @@ void SdkHr_430ca0(__int64 result)
                           if (v6 > 15) {
                             v95 = ((*((unsigned __int16*)v67 - 4) |
                                     (unsigned int)(v93 << 16)) >>
-                                   ~(_BYTE)v6) &
+                                   (~v6 & 31)) &
                                   1;
                           }
                           else {
                             v94 = v6 + 1;
-                            v95 = (v93 & (1 << (15 - v6))) >> (15 - v6);
+                            v95 = (v93 & (1 << ((15 - v6) & 31))) >>
+                                  ((15 - v6) & 31);
                             if (v6 != 15) {
                               goto LABEL_175;
                             }
@@ -2300,13 +2304,13 @@ void SdkHr_430ca0(__int64 result)
                         v91 = *((unsigned __int16*)v67 - 4);
                         *(_QWORD*)(v9 + 40) = v82;
                         v85 =
-                            ((v91 | (unsigned int)(v83 << 16)) >> ~(_BYTE)v6) &
+                            ((v91 | (unsigned int)(v83 << 16)) >> (~v6 & 31)) &
                             1;
                         v67 = v82;
                         goto LABEL_156;
                       }
                       v84 = v6 + 1;
-                      v85 = (v83 & (1 << (15 - v6))) >> (15 - v6);
+                      v85 = (v83 & (1 << ((15 - v6) & 31))) >> ((15 - v6) & 31);
                       if (v6 == 15) {
                         *(_QWORD*)(v9 + 40) = v82;
                         if (v85 != 1) {
@@ -2330,12 +2334,13 @@ void SdkHr_430ca0(__int64 result)
                           if (v6 > 15) {
                             v99 = ((*((unsigned __int16*)v67 - 4) |
                                     (unsigned int)(v97 << 16)) >>
-                                   ~(_BYTE)v6) &
+                                   (~v6 & 31)) &
                                   1;
                           }
                           else {
                             v98 = v6 + 1;
-                            v99 = (v97 & (1 << (15 - v6))) >> (15 - v6);
+                            v99 = (v97 & (1 << ((15 - v6) & 31))) >>
+                                  ((15 - v6) & 31);
                             if (v6 != 15) {
                               goto LABEL_180;
                             }
@@ -2364,7 +2369,7 @@ void SdkHr_430ca0(__int64 result)
                 }
                 else {
                   v26 = v21 + 1;
-                  v27 = (v23 & (1 << (15 - v21))) >> (15 - v21);
+                  v27 = (v23 & (1 << ((15 - v21) & 31))) >> ((15 - v21) & 31);
                   if (v26 != 16) {
                     v25 = v20;
                     if (v27 == 0) {

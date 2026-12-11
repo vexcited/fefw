@@ -1577,10 +1577,10 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                              LANES128_OF(vextq_s8(v150, v150, 8u)).n128_u64[0]),
                          COERCE_AS(float32x2_t, LANES128(v150).n128_u64[0])))
                 .n64_u64[0];
-        if (LANES64_OF(
-                vpadd_f32(COERCE_AS(float32x2_t, LANES128(v150).n128_u64[0]),
-                          COERCE_AS(float32x2_t, LANES128(v150).n128_u64[0])))
-                .n64_f32[0] > 0x0.0p+0f) {
+        if (!(LANES64_OF(
+                  vpadd_f32(COERCE_AS(float32x2_t, LANES128(v150).n128_u64[0]),
+                            COERCE_AS(float32x2_t, LANES128(v150).n128_u64[0])))
+                  .n64_f32[0] <= 0x0.0p+0f)) {
           v151 = vsubq_f32(v279_.v279, v284);
           v152 = vmulq_f32(v151, v151);
           LANES128(v152).n128_u64[0] =
@@ -1591,10 +1591,11 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                           LANES128_OF(vextq_s8(v152, v152, 8u)).n128_u64[0]),
                       COERCE_AS(float32x2_t, LANES128(v152).n128_u64[0])))
                   .n64_u64[0];
-          if (LANES64_OF(
-                  vpadd_f32(COERCE_AS(float32x2_t, LANES128(v152).n128_u64[0]),
-                            COERCE_AS(float32x2_t, LANES128(v152).n128_u64[0])))
-                  .n64_f32[0] <= 0x0.0p+0f) {
+          if (!(LANES64_OF(
+                    vpadd_f32(
+                        COERCE_AS(float32x2_t, LANES128(v152).n128_u64[0]),
+                        COERCE_AS(float32x2_t, LANES128(v152).n128_u64[0])))
+                    .n64_f32[0] > 0x0.0p+0f)) {
             v153 = *v18;
             *(_QWORD*)(v153 + 128) = LANES128(v286_.v286).n128_u64[0];
             v154 = *(_OWORD*)(v153 + 128);
@@ -1914,11 +1915,11 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                             LANES128_OF(vextq_s8(v107, v107, 8u)).n128_u64[0]),
                         COERCE_AS(float32x2_t, LANES128(v107).n128_u64[0])))
                     .n64_u64[0];
-            if (LANES64_OF(
-                    vpadd_f32(
-                        COERCE_AS(float32x2_t, LANES128(v107).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v107).n128_u64[0])))
-                    .n64_f32[0] > 0x0.0p+0f) {
+            if (!(LANES64_OF(
+                      vpadd_f32(
+                          COERCE_AS(float32x2_t, LANES128(v107).n128_u64[0]),
+                          COERCE_AS(float32x2_t, LANES128(v107).n128_u64[0])))
+                      .n64_f32[0] <= 0x0.0p+0f)) {
               v108 = vsubq_f32(v279_.v279, v284);
               v109 = vmulq_f32(v108, v108);
               LANES128(v109).n128_u64[0] =
@@ -1929,11 +1930,11 @@ unsigned __int8 game_map_Cursor_Impl_Tick(unsigned __int64 a1, __int64 a2,
                                         .n128_u64[0]),
                           COERCE_AS(float32x2_t, LANES128(v109).n128_u64[0])))
                       .n64_u64[0];
-              if (LANES64_OF(
-                      vpadd_f32(
-                          COERCE_AS(float32x2_t, LANES128(v109).n128_u64[0]),
-                          COERCE_AS(float32x2_t, LANES128(v109).n128_u64[0])))
-                      .n64_f32[0] <= 0x0.0p+0f) {
+              if (!(LANES64_OF(
+                        vpadd_f32(
+                            COERCE_AS(float32x2_t, LANES128(v109).n128_u64[0]),
+                            COERCE_AS(float32x2_t, LANES128(v109).n128_u64[0])))
+                        .n64_f32[0] > 0x0.0p+0f)) {
                 v110 = *v18;
                 *(_QWORD*)(v110 + 128) = LANES128(v286_.v286).n128_u64[0];
                 v111 = *(_OWORD*)(v110 + 128);

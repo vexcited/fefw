@@ -740,7 +740,7 @@ ff20,632,verified,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine14Animatio
 44d00,188,verified,src/spine-cpp/src/spine/SkeletonJson.cpp,_ZN5spine6VectorIPNS_9EventDataEE7setSizeEmRKS2_
 44dd0,108,verified,src/spine-cpp/src/spine/SkeletonJson.cpp,_ZN5spine6VectorIPNS_9AnimationEE14ensureCapacityEm
 44e40,188,verified,src/spine-cpp/src/spine/SkeletonJson.cpp,_ZN5spine6VectorIPNS_9AnimationEE7setSizeEmRKS2_
-44f20,15768,disputed,src/spine-cpp/src/spine/SkeletonJson_impl.c,spine_SkeletonJson_readAnimation
+44f20,21132,verified,src/spine-cpp/src/spine/SkeletonJson_impl.c,spine_SkeletonJson_readAnimation
 4b020,496,verified,src/spine-cpp/src/spine/SkeletonJson.cpp,_ZN5spine12SkeletonJson12readTimelineEPNS_4JsonEPNS_14CurveTimeline1Eff
 4b220,700,verified,src/spine-cpp/src/spine/SkeletonJson.cpp,_ZN5spine12SkeletonJson12readTimelineEPNS_4JsonEPNS_14CurveTimeline2EPKcS6_ff
 4b500,88,verified,src/spine-cpp/src/spine/SkeletonJson.cpp,_ZN5spine12SkeletonJson13findSlotIndexEPNS_12SkeletonDataERKNS_6StringENS_6VectorIPNS_8TimelineEEE
@@ -20235,7 +20235,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 731180,812,verified,src/game/map/cursor.c,Cursor_731180
 7317c0,472,verified,src/game/map/cursor.c,Cursor_7317c0
 7319a0,456,verified,src/game/map/cursor.c,Cursor_7319a0
-731b80,5980,disputed,src/game/map/cursor.c,game_map_Cursor_Impl_Tick
+731b80,6464,verified,src/game/map/cursor.c,game_map_Cursor_Impl_Tick
 7339d0,124,verified,src/game/map/cursor.c,Cursor_7339d0
 733a50,4,verified,src/game/map/cursor.cpp,_ZN4game3map6Cursor6OnBindEv
 733a60,4,verified,src/game/map/cursor.cpp,_ZThn32_N4game3map6Cursor6OnBindEv
@@ -86236,8 +86236,8 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 193cec0,252,verified,src/game/unnamed/b026_0.c,GameHr_193cec0
 193d050,104,verified,src/game/unnamed/b026_0.c,GameHr_193d050
 193d0c4,24,verified,src/mocull/unplaced_4.c,mocull_193d0c4
-193d0e0,4548,verified,src/mocull/unplaced_3.c,mocull_193d0e0
-193e500,11900,verified,src/mocull/unplaced_3.c,mocull_193e500
+193d0e0,4680,verified,src/mocull/unplaced_3.c,mocull_193d0e0
+193e500,12188,verified,src/mocull/unplaced_3.c,mocull_193e500
 19421e0,872,verified,src/mocull/unplaced.c,mocull_19421e0
 1942920,772,verified,src/mocull/build_worker.c,BuildWorker_1942920
 1942c80,1200,verified,src/mocull/unplaced_2.c,mocull_1942c80
