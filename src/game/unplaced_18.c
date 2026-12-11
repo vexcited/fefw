@@ -89,7 +89,7 @@ __int64 game_55b770(__int64* a1);
 __int64 game_5c52f0(__int64 result);
 __int64 game_bc9630(__int64 a1, int a2, _QWORD* a3, __int64 a4, __int64 a5,
                     int a6);
-float32x4_t game_bcfba0(float32x4_t* a1);
+unsigned __int8 game_bcfba0(float32x4_t* a1);
 __int64 game_17d2720();
 __int64 game_17d4c00(unsigned int a1);
 __int64 game_17e3f30();
@@ -1983,7 +1983,7 @@ LABEL_92:
   return result;
 }
 
-float32x4_t game_bcfba0(float32x4_t* a1)
+unsigned __int8 game_bcfba0(float32x4_t* a1)
 {
   int32x2_t v1;
   unsigned __int8 v2;
@@ -2069,12 +2069,15 @@ float32x4_t game_bcfba0(float32x4_t* a1)
   float32x4_t v82;
   float32x4_t v83;
   float32x4_t result;
+  unsigned __int8 dirty;
   float32x4_t v85;
   float32x4_t v86;
   float32x4_t v87;
 
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  if (LANES128(a1[8]).n128_u8[0] == 1) {
+  // The flag byte stays in w0 as the return value, callers test bit 0.
+  dirty = LANES128(a1[8]).n128_u8[0];
+  if (dirty == 1) {
     v2 = LANES128(a1[8]).n128_u8[1];
     LANES128(a1[8]).n128_u8[0] = 0;
     if ((v2 & 1) == 0) {
@@ -2383,7 +2386,7 @@ float32x4_t game_bcfba0(float32x4_t* a1)
       a1[7] = result;
     }
   }
-  return result;
+  return dirty;
 }
 
 __int64 game_17d2720()

@@ -423,7 +423,7 @@ __int64 cuda_driver_8c890(__int64 a1, __int64 a2, __int64* a3);
 __int64 cuda_driver_8c9f0(__int64 a1, __int64 a2);
 __int64 cuda_driver_8d0e0(__int64* a1, unsigned int a2);
 __int64 cuda_driver_8d620(__int64 a1, __int64 a2);
-double cuda_driver_8d730(__int64 a1);
+unsigned int cuda_driver_8d730(__int64 a1);
 __int64 cuda_driver_8e2f0(__int64 a1);
 __int64 cuda_driver_8e4d0(__int64 a1);
 __int64 cuda_driver_8e5a0(__int64 a1);
@@ -2447,12 +2447,12 @@ __int64 cuda_driver_8d620(__int64 a1, __int64 a2)
   return 1;
 }
 
-double cuda_driver_8d730(__int64 a1)
+unsigned int cuda_driver_8d730(__int64 a1)
 {
 
 #pragma clang fp contract(off)
   __int64 v2;
-  double result;
+  unsigned int result;
   _QWORD* v4;
   _QWORD* v5;
   __int64 v6;
@@ -2482,9 +2482,9 @@ double cuda_driver_8d730(__int64 a1)
   __int128 v30;
   __int64 v31;
 
-  result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(double, "d0", "=w"));
-  v2 = CudaDriverRoutine_12e510(1, 32),
-  result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(double, "d0", "=w"));
+  // Returns 2 when the node allocation fails and the 1da1b0 error otherwise.
+  result = 2;
+  v2 = CudaDriverRoutine_12e510(1, 32);
   if (v2 != 0) {
     v4 = (_QWORD*)v2;
     v5 = (_QWORD*)(v2 + 16);
@@ -2515,21 +2515,17 @@ double cuda_driver_8d730(__int64 a1)
     v28 = (__typeof__(v28)){0};
     v29 = (__typeof__(v29)){0};
     v30 = (__typeof__(v30)){0};
-    if ((unsigned int)cuda_driver_1da1b0(v6, &v7, 512, v5) != 0) {
-      CudaDriverRoutine_12e340((__int64)v4),
-          result = COERCE_AS(__typeof__(result),
-                             PSEUDO_REGISTER(double, "d0", "=w"));
+    result = cuda_driver_1da1b0(v6, &v7, 512, v5);
+    if (result != 0) {
+      CudaDriverRoutine_12e340((__int64)v4);
     }
     else {
-      cuda_driver_ef110(v4[2], 7u),
-          result = COERCE_AS(__typeof__(result),
-                             PSEUDO_REGISTER(double, "d0", "=w"));
+      cuda_driver_ef110(v4[2], 7u);
       *v4 = 0x4000000008LL;
       v4[3] = *(_QWORD*)(*(_QWORD*)(a1 + 1224) + 56LL);
       *(_QWORD*)(*(_QWORD*)(a1 + 1224) + 56LL) = v4;
       *(_DWORD*)(*(_QWORD*)(a1 + 1224) + 64LL) += 8;
       ++*(_DWORD*)(*(_QWORD*)(a1 + 1224) + 68LL);
-      *(_QWORD*)&result = 0x4000000008LL;
     }
   }
   return result;

@@ -234,7 +234,7 @@ __int64 snd_fnd_WeakHandle_isValid(__int64*);
 __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD);
 __int64 std___1___shared_weak_count_lock_alt1(_QWORD);
 __int64 wld_c03400(_QWORD*);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 __int64 GameHr_10a2760(__int64);
 char* GameRoutine_60a060(char*, __int64, unsigned __int64);
 extern _QWORD GameData_1b018e8[4];

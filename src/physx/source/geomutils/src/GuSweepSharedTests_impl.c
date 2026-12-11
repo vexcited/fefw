@@ -7,7 +7,7 @@
 __attribute__((swiftcall)) void physx_Gu_getPlane(PSEUDO_X8, float*);
 __int64 physx_Cm_FastVertex2ShapeScaling_init(__int64 result, __int64,
                                               int32x4_t*);
-float game_4223a0(float*, __int64, float*, float*);
+bool game_4223a0(float*, __int64, float*, float*);
 __int64 sweepConvex_PlaneGeom(float a1, float a2, __int64 a3, float* a4,
                               __int64 a5, float* a6, float* a7, __int64 a8,
                               __int16* a9);
@@ -172,7 +172,7 @@ __int64 sweepConvex_PlaneGeom(float a1, float a2, __int64 a3, float* a4,
         if (!(v56 > 0x0.0p+0f)) {
           if ((v10 & 0x200) != 0) {
             *(_WORD*)(a8 + 4) = 3;
-            game_4223a0(v63_.v63, a5, a6, (float*)a8);
+            v22 = game_4223a0(v63_.v63, a5, a6, (float*)a8);
           }
           else {
             v22 = 1;

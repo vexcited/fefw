@@ -18,7 +18,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
-float32x4_t game_bcfba0(float32x4_t*);
+unsigned __int8 game_bcfba0(float32x4_t*);
 void Model_a64140(__int64, long double);
 __int64 VATModelEmitter_Unknown3(__int64 a1);
 
@@ -75,9 +75,9 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
   if ((*(_BYTE*)(a1 + 466) & 1) != 0) {
     return 1;
   }
-  v5 = game_bcfba0((float32x4_t*)a1),
-  v6 = COERCE_AS(__typeof__(v6),
-                 PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+  // q0 left by the call goes on to Model_a64140 when the flag is clear.
+  v6 = game_bcfba0((float32x4_t*)a1),
+  v5 = COERCE_AS(float32x4_t, PSEUDO_REGISTER(__n128, "v0", "=w"));
   if ((v6 & 1) != 0) {
     v7 = **(float32x4_t***)(a1 + 472);
     v8 = vsubq_f32(v7[27], *(float32x4_t*)(a1 + 64));
@@ -88,10 +88,10 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
                                LANES128_OF(vextq_s8(v5, v5, 8u)).n128_u64[0]),
                      COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
             .n64_u64[0];
-    LANES128(v5).n128_u64[0] =
-        LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
-                             COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
-            .n64_u64[0];
+    v5 = vcombine_f32(
+        vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
+                  COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])),
+        vdup_n_f32(0x0.0p+0f));
     if (LANES128(v5).n128_f32[0] != 0x0.0p+0f) {
       goto LABEL_15;
     }
@@ -103,10 +103,10 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
                                LANES128_OF(vextq_s8(v5, v5, 8u)).n128_u64[0]),
                      COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
             .n64_u64[0];
-    LANES128(v5).n128_u64[0] =
-        LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
-                             COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
-            .n64_u64[0];
+    v5 = vcombine_f32(
+        vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
+                  COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])),
+        vdup_n_f32(0x0.0p+0f));
     if (LANES128(v5).n128_f32[0] != 0x0.0p+0f) {
       goto LABEL_15;
     }
@@ -118,10 +118,10 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
                                LANES128_OF(vextq_s8(v5, v5, 8u)).n128_u64[0]),
                      COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
             .n64_u64[0];
-    LANES128(v5).n128_u64[0] =
-        LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
-                             COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
-            .n64_u64[0];
+    v5 = vcombine_f32(
+        vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
+                  COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])),
+        vdup_n_f32(0x0.0p+0f));
     if (LANES128(v5).n128_f32[0] != 0x0.0p+0f ||
         (v11 = vsubq_f32(v7[30], *(float32x4_t*)(a1 + 112)),
          v5 = vmulq_f32(v11, v11),
@@ -132,11 +132,10 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
                                LANES128_OF(vextq_s8(v5, v5, 8u)).n128_u64[0]),
                      COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
                  .n64_u64[0],
-         LANES128(v5).n128_u64[0] =
-             LANES64_OF(
-                 vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
-                           COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])))
-                 .n64_u64[0],
+         v5 = vcombine_f32(
+             vpadd_f32(COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0]),
+                       COERCE_AS(float32x2_t, LANES128(v5).n128_u64[0])),
+             vdup_n_f32(0x0.0p+0f)),
          LANES128(v5).n128_f32[0] != 0x0.0p+0f)) {
     LABEL_15:
       v12 = *(_QWORD*)(a1 + 120);

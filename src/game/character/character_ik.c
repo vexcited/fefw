@@ -6,7 +6,7 @@ bool game_108cdc0(int);
 extern int GameData_21d87e8;
 __int64 game_character_CharacterIK_Startup_lambda0_Invoke(__int64 result);
 void game_character_CharacterIK_Startup_lambda1_Invoke(__int64 a1, int* a2);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 char* GameHr_10e26e0(__int64);
@@ -218,9 +218,7 @@ void CharacterIK_Unknown6(int8x16_t* a1)
     v34 = a1[10];
     LANES128(v34).n128_u64[1] = (unsigned int)v31[82];
     a1[10] = v34;
-    game_109ded0(&v54_.v54, a1 + 9, 3),
-        v36 = COERCE_AS(__typeof__(v36),
-                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+    v36 = game_109ded0(&v54_.v54, a1 + 9, 3);
     v35 = v32;
     if ((v36 & 1) != 0) {
       if ((v54_.v57 & 2) != 0 ||

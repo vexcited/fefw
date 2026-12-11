@@ -45,7 +45,7 @@ __int64 strcmp(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 strncmp(_QWORD, _QWORD, _QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak(_QWORD);

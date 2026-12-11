@@ -824,13 +824,13 @@ __int64 CudaDriverHr_115960(__int64 result)
   return result;
 }
 
-long double CudaDriverHr_117930(__int64 a1, _OWORD* a2, __int64 a3)
+__int64 CudaDriverHr_117930(__int64 a1, _OWORD* a2, __int64 a3)
 {
-  long double result;
+  __int64 result;
   __int128 v6;
 
-  if ((unsigned int)CudaDriverRoutine_117620(a1, a3) == 0) {
-    result = *(long double*)a3;
+  result = CudaDriverRoutine_117620(a1, a3);
+  if ((unsigned int)result == 0) {
     v6 = *(_OWORD*)(a3 + 16);
     *a2 = *(_OWORD*)a3;
     a2[1] = v6;

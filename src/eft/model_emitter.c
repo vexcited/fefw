@@ -24,7 +24,7 @@ __int64 Model_a64140(__int64 result, long double);
 extern __int64 (*eft_ClampCurve_ptr)();
 __int64 ModelEmitter_14a5a10(__int64 a1, long double a2);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
-float32x4_t game_bcfba0(float32x4_t*);
+unsigned __int8 game_bcfba0(float32x4_t*);
 __int64 ModelEmitter_Unknown3(float32x4_t* a1);
 __attribute__((swiftcall)) void
 GameRoutine_a6e580_alt1(PSEUDO_X8, _QWORD*,
@@ -648,9 +648,10 @@ __int64 ModelEmitter_Unknown3(float32x4_t* a1)
   } while (v8 != v9);
   if ((LANES128(a1[29]).n128_u8[2] & 1) == 0) {
   LABEL_33:
-    *(float32x4_t*)&a2 = game_bcfba0(a1),
-    v11 = COERCE_AS(__typeof__(v11),
-                    PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+    // q0 left by the call goes on to ModelEmitter_14a5a10.
+    v11 = game_bcfba0(a1),
+    *(float32x4_t*)&a2 =
+        COERCE_AS(float32x4_t, PSEUDO_REGISTER(__n128, "v0", "=w"));
     v12 = v11;
     a1 = v7;
     if ((v12 & 1) != 0) {

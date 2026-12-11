@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 extern __int64 (*GameData_20100f0[])();
 extern _UNKNOWN* GameData_212c2f0;
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 
 __int64 game_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*, float32x4_t*,
                      _DWORD*);
@@ -2427,9 +2427,7 @@ float game_character_1117fb0(__int128* a1, int8x16_t* a2, float a3)
   v29_.v31 = 0;
   v32_.v33 = (__typeof__(v32_.v33)){0};
   v32_.v32 = (__typeof__(v32_.v32)){0};
-  game_109ded0(&v32_.v32, a2, 3),
-      v7 = COERCE_AS(__typeof__(v7),
-                     PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+  v7 = game_109ded0(&v32_.v32, a2, 3);
   if ((v7 & 1) == 0) {
     PSEUDO_LOW_LANE64(v6, n64_u32, -1027080192);
     DWORD1(v9) = LANES64_OF(vdup_lane_s32(v6, 0)).n64_u32[1];

@@ -25,7 +25,7 @@ __int64 nn_os_ConvertToTimeSpan(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 strchr(_QWORD, _QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern _UNKNOWN* GameData_212c840;
 extern _UNKNOWN GameData_21a6118;
@@ -645,9 +645,9 @@ __n128 game_character_PhysicsObject_PhysicsObject_lambda0_Invoke(__int64 a1,
             v29_.v30 = 0;
             v29_.v31 = 0;
             v29_.v29 = (__typeof__(v29_.v29)){0};
-            result = game_109ded0(&v29_.v29, v12 + 19, 513),
-            v14 = COERCE_AS(__typeof__(v14),
-                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+            // q0 left by the call is the float argument of the slot 40 call.
+            v14 = game_109ded0(&v29_.v29, v12 + 19, 513),
+            result = COERCE_AS(__n128, PSEUDO_REGISTER(__n128, "v0", "=w"));
             if ((v14 & 1) != 0 && (v29_.v32 & 2) == 0) {
               v15 = (*(__int64 (**)(_QWORD, long double))(
                   **(_QWORD**)(v5 + 24) + 40LL))(*(_QWORD*)(v5 + 24),

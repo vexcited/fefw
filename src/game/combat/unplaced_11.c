@@ -26,7 +26,7 @@ __int64 GameHr_ce6740(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 double atan2_plt(double, double);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c558;

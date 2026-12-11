@@ -23,7 +23,7 @@ extern __int128 GameData_21a6120;
 extern __int128 GameData_21a6180;
 extern __int64* GameData_212d448[9];
 extern __int64 fw_memory_g_heap_manager_ptr;
-float game_110d5c0(__int64, float32x4_t*);
+bool game_110d5c0(__int64, float32x4_t*);
 float game_110d7c0(float32x4_t*, float32x4_t*, float32x4_t*, float32x4_t**,
                    float);
 int __cxa_guard_acquire(__int64);
@@ -1795,9 +1795,7 @@ LABEL_124:
     goto LABEL_134;
   }
   f_.v327 = v167;
-  game_110d5c0((__int64)&f_.v335, &f_.v333),
-      v260 = COERCE_AS(__typeof__(v260),
-                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+  v260 = game_110d5c0((__int64)&f_.v335, &f_.v333);
   if ((v260 & 1) == 0) {
     v167 = f_.v327;
     goto LABEL_134;

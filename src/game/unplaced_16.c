@@ -755,7 +755,7 @@ void snd_a2d2b0(__int64*, const char*, const char*, const char*, char, char,
 __attribute__((swiftcall)) void game_283950(PSEUDO_X8 x8_, __int64 result,
                                             int a2);
 __int64* game_386520(_QWORD* a1, _QWORD* a2, __int64* a3);
-float game_4223a0(float* a1, __int64 a2, float* a3, float* a4);
+bool game_4223a0(float* a1, __int64 a2, float* a3, float* a4);
 __int64 game_610880(unsigned __int8* a1, unsigned __int8* a2,
                     unsigned __int8* a3);
 void game_630ca0(__int64 result, __int64 a2);
@@ -829,7 +829,7 @@ __attribute__((swiftcall)) void game_109ea80(PSEUDO_X8 x8_, __int64 a1,
 long double game_10d9a00(__int64 a1);
 __attribute__((swiftcall)) void game_10f8f00(PSEUDO_X8 x8_, const char* a1,
                                              char a2);
-float game_110d5c0(__int64 a1, float32x4_t* a2);
+bool game_110d5c0(__int64 a1, float32x4_t* a2);
 __int64 game_111c720(unsigned __int8* a1);
 void game_111fd80(int8x16_t* a1, __int64* a2);
 void game_113d3c0(__int64 a1, int a2);
@@ -934,7 +934,7 @@ __int64* game_386520(_QWORD* a1, _QWORD* a2, __int64* a3)
   return a3;
 }
 
-float game_4223a0(float* a1, __int64 a2, float* a3, float* a4)
+bool game_4223a0(float* a1, __int64 a2, float* a3, float* a4)
 {
   __int64 v4;
   __int64 v8;
@@ -1116,7 +1116,7 @@ float game_4223a0(float* a1, __int64 a2, float* a3, float* a4)
   a4[2] = v54 - (float)(PSEUDO_UNFUSED(v32 * *a1));
   a4[3] = v52;
   a4[4] = result;
-  return result;
+  return 1;
 }
 
 __int64 game_610880(unsigned __int8* a1, unsigned __int8* a2,
@@ -24390,8 +24390,9 @@ __attribute__((swiftcall)) void game_10f8f00(PSEUDO_X8 x8_, const char* a1,
   }
 }
 
-float game_110d5c0(__int64 a1, float32x4_t* a2)
+bool game_110d5c0(__int64 a1, float32x4_t* a2)
 {
+  unsigned __int8 hit;
   float32x4_t v4;
   float32x4_t v5;
   float32x4_t v6;
@@ -24425,7 +24426,8 @@ float game_110d5c0(__int64 a1, float32x4_t* a2)
   LANES128(v4).n128_u64[1] = 0x4120000041200000LL;
   v20 = vaddq_f32(vmulq_f32(COERCE_AS(float32x4_t, GameData_21a6180), v4), *a2);
   collision_670c60((void*)((__int64)&v17_.v17), &v20, a2, 515);
-  if ((v17_.v18 & 1) != 0) {
+  hit = v17_.v18;
+  if ((hit & 1) != 0) {
     v5 = v17_.v17;
     LANES128(*(a2)).n128_u64[0] = LANES128(v17_.v17).n128_u64[0];
     v6 = *a2;
@@ -24456,6 +24458,7 @@ float game_110d5c0(__int64 a1, float32x4_t* a2)
     v19 = v10;
     collision_670c60((void*)((__int64)&v17_.v17), &v19, &v20, 0x100000203LL);
     if (v17_.v18 == 1) {
+      hit = 1;
       LANES128(v20).n128_u32[1] = LANES128(v17_.v17).n128_u32[1];
       v12 =
           vaddq_f32(v15, vmulq_n_f32(vsubq_f32(v20, v15),
@@ -24467,7 +24470,7 @@ float game_110d5c0(__int64 a1, float32x4_t* a2)
     --v8;
   } while (v8 != 0);
   *(float*)(a1 + 4) = LANES128(v16).n128_f32[1] + 0x1.3333340000000p-2f;
-  return LANES128(v16).n128_f32[1] + 0x1.3333340000000p-2f;
+  return hit & 1;
 }
 
 __int64 game_111c720(unsigned __int8* a1)

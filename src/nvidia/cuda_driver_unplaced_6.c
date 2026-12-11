@@ -282,7 +282,7 @@ unsigned __int8 cuda_driver_predicates_1dc880(__int64);
 unsigned __int8 cuda_driver_predicates_1dc8c0(__int64);
 unsigned __int8 cuda_driver_predicates_9ac80(__int64);
 unsigned __int8 cuda_driver_predicates_9ae50(__int64);
-double CudaDriverRoutine_8dc70(__int64, __int64, __int64, int, int);
+__int64 CudaDriverRoutine_8dc70(__int64, __int64, __int64, int, int);
 extern _BYTE CudaDriverData_4c38[8];
 extern _DWORD CudaDriverData_1432ddc;
 extern _QWORD CudaDriverData_1432130[1];
@@ -306,7 +306,7 @@ extern int CudaDriverData_14348ac;
 extern int CudaDriverData_1434ac0;
 extern int CudaDriverData_1435850;
 extern int CudaDriverData_14358d0;
-long double CudaDriverRoutine_b5030(__int64, __int64, long double*);
+__int64 CudaDriverRoutine_b5030(__int64, __int64, long double*);
 unsigned __int64* CudaDriverStub_102380(__int64, unsigned int);
 unsigned __int64* cuda_driver_checks_102c20(__int64, unsigned int,
                                             unsigned __int8);
@@ -4922,8 +4922,9 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       v86 = *(unsigned __int8*)(a2 + 204);
       v115 = v85;
       if (v86 != 0 &&
-          (CudaDriverRoutine_8dc70(v85, (__int64)v59, *(_QWORD*)(a2 + 416),
-                                   *(_DWORD*)(a2 + 424), *(_DWORD*)(a2 + 428)),
+          (v85 = CudaDriverRoutine_8dc70(v85, (__int64)v59, *(_QWORD*)(a2 + 416),
+                                         *(_DWORD*)(a2 + 424),
+                                         *(_DWORD*)(a2 + 428)),
            v87 = *(_DWORD*)(a2 + 424), v115 = v85, v87 >= 2)) {
         v88 = CudaDriverRoutine_8dcd0(v85, v59),
         v96 = COERCE_AS(__typeof__(v96),
@@ -5013,9 +5014,7 @@ __int64 cuda_driver_e6730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
         *(_QWORD*)&v116_.v116 = 1;
         *((_QWORD*)&v116_.v116 + 1) = v114;
         v116_.v117 = v93;
-        CudaDriverRoutine_b5030(v95, a3, &v116_.v116),
-            v96 = COERCE_AS(__typeof__(v96),
-                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+        v96 = CudaDriverRoutine_b5030(v95, a3, &v116_.v116);
         if (v96 != 0) {
           v31 = v96;
           goto LABEL_118;

@@ -1185,7 +1185,7 @@ unsigned __int8 game_map_BattleSide_GetHealPower(unsigned __int64 result)
       v28 = HIDWORD(v25) & 0x7FFF;
     }
     v42 = (_QWORD*)(v2 + 760 * v5);
-    v43 = BattleSide_7a0260_alt1(v3);
+    v43 = PSEUDO_OPAQUE(BattleSide_7a0260_alt1(v3));
     explicit = atomic_load_explicit((atomic_uchar* volatile)&GameData_21d40b0,
                                     memory_order_acquire);
     if ((v43 & 1) != 0) {
@@ -3457,7 +3457,7 @@ __int64 BattleSide_7a13b0(__int64 a1, int a2)
         goto LABEL_15;
       }
       v10 = *(_QWORD*)(a1 + 520);
-      if ((v9 >> 5) + 1 > (*(_QWORD*)(a1 + 528) - v10) >> 2) {
+      if ((v9 >> 5) + 1 > (__int64)(*(_QWORD*)(a1 + 528) - v10) >> 2) {
         goto LABEL_15;
       }
       if (((*(_DWORD*)(v10 + 4LL * (unsigned int)(v9 >> 5)) >>
@@ -3467,7 +3467,7 @@ __int64 BattleSide_7a13b0(__int64 a1, int a2)
       }
       v11 = *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                        8LL * (GameData_21d977c & 0xFFF));
-      if (((unsigned int)BattleSide_7a1610_alt1(a1) &
+      if (((unsigned int)PSEUDO_OPAQUE(BattleSide_7a1610_alt1(a1)) &
            (*(unsigned __int16*)(v11 + 248) ^ 0xFFFF)) != 0) {
         goto LABEL_15;
       }

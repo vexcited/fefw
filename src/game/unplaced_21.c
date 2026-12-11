@@ -6751,7 +6751,7 @@ __int64 game_19218c0(_QWORD* a1, int* a2, _QWORD* a3, int a4)
   return 1;
 }
 
-__n128 game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
+bool game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
 {
 #pragma clang fp contract(off)
   __int64 v5;
@@ -6789,6 +6789,7 @@ __n128 game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
     char gap108_[4];
     char v36;
   } v29_;
+  bool hit;
 
   if (a3 != 0) {
     v5 = a3;
@@ -6814,6 +6815,7 @@ __n128 game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
   v27 = v6;
   collision_670c60((void*)((__int64)v29_.v29), &v28, &v27, v5);
   if (v29_.v36 == 1) {
+    hit = 1;
     result = v29_.v29[0];
     v9 = v29_.v29[1];
     v10 = v29_.v33;
@@ -6855,6 +6857,7 @@ __n128 game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
     collision_670c60((void*)((__int64)v29_.v29), &v28, &v27, v5);
     if (v29_.v36 == 1) {
     LABEL_9:
+      hit = 1;
       v17 = v29_.v29[0];
       v18 = v29_.v29[1];
       v19 = v29_.v33;
@@ -6880,6 +6883,7 @@ __n128 game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
       *a1 = (__int128)result;
     }
     else {
+      hit = 0;
       PSEUDO_LOW_LANE64(v16, n64_u32, -1027080192);
       DWORD1(v24) = LANES64_OF(vdup_lane_s32(v16, 0)).n64_u32[1];
       LODWORD(v24) = *(_DWORD*)&(*a2);
@@ -6901,7 +6905,7 @@ __n128 game_109ded0(__int128* a1, int8x16_t* a2, __int64 a3)
       a1[1] = v25;
     }
   }
-  return result;
+  return hit;
 }
 
 #pragma GCC visibility pop

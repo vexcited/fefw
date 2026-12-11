@@ -889,7 +889,7 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           if ((unsigned __int64)v147_.v151 >= v147_.v152) {
             v76 = v147_.v150;
             v77 = (char*)((char*)v147_.v151 - (char*)v147_.v150);
-            v78 = v147_.v151 - v147_.v150;
+            v78 = ((__int64)v147_.v151 - (__int64)v147_.v150) >> 2;
             v79 = v78 + 1;
             if ((unsigned __int64)(v78 + 1) >> 62 != 0) {
               goto LABEL_315;

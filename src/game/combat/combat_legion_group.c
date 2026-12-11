@@ -11,7 +11,7 @@ extern __int64 fw_memory_g_heap_manager;
 _QWORD* CombatLegionGroup_Destructor_alt1(_QWORD* result) __asm__(
     "CombatLegionGroup_Destructor");
 __int64 memcmp(_QWORD, _QWORD);
-float CombatLegionGroup_e58940(__int64 a1, __int64 a2);
+unsigned __int128 CombatLegionGroup_e58940(__int64 a1, __int64 a2);
 __int64
 CombatLegionGroup_e58ae0_alt1(__int64 a1, __int64 a2,
                               __int64 a3) __asm__("CombatLegionGroup_e58ae0");
@@ -1623,7 +1623,8 @@ LABEL_18:
   }
 }
 
-float CombatLegionGroup_e58940(__int64 a1, __int64 a2)
+// Returns the count and index of a2 in x0 and the index per 10000 in x1.
+unsigned __int128 CombatLegionGroup_e58940(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
@@ -1721,7 +1722,10 @@ float CombatLegionGroup_e58940(__int64 a1, __int64 a2)
   LABEL_32:
     LODWORD(v23) = 0;
     v22 = 0;
-    return (float)((float)v22 / (float)(int)v23) * 0x1.3880000000000p+13f;
+    return __PAIR128__(
+        __builtin_llroundf((float)((float)v22 / (float)(int)v23) *
+                 0x1.3880000000000p+13f),
+        (unsigned int)v23 | (unsigned __int64)(unsigned int)v22 << 32);
   }
   v18 = *((__int64**)v2 + 3);
   v19 = *((_QWORD*)v2 + 4) - (_QWORD)v18;
@@ -1744,7 +1748,10 @@ float CombatLegionGroup_e58940(__int64 a1, __int64 a2)
     v22 = 0;
   }
   v23 = (unsigned __int64)v19 >> 4;
-  return (float)((float)v22 / (float)(int)v23) * 0x1.3880000000000p+13f;
+  return __PAIR128__(
+      __builtin_llroundf((float)((float)v22 / (float)(int)v23) *
+               0x1.3880000000000p+13f),
+      (unsigned int)v23 | (unsigned __int64)(unsigned int)v22 << 32);
 }
 
 __int64 CombatLegionGroup_e58ae0(__int64 a1, __int64 a2, unsigned __int64 a3)

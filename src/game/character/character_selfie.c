@@ -65,7 +65,7 @@ extern __int128 GameData_21a6180;
 extern __int64* GameData_212d448[9];
 extern __int64 GameData_212c638;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-float game_110d5c0(__int64, float32x4_t*);
+bool game_110d5c0(__int64, float32x4_t*);
 float powf(float, float);
 int __cxa_guard_acquire(__int64);
 long double asin(long double, long double);

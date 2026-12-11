@@ -7864,19 +7864,19 @@ __int64 CudaDriverHr_8d8a0(__int64 a1, __int64* a2, unsigned int a3)
   return CudaDriverRoutine_108070(*(_QWORD*)(a1 + 1224) + 88LL);
 }
 
-double CudaDriverHr_8dc70(__int64 a1, __int64 a2, __int64 a3, int a4, int a5)
+__int64 CudaDriverHr_8dc70(__int64 a1, __int64 a2, __int64 a3, int a4, int a5)
 {
   __int64 v7;
-  double result;
+  __int64 result;
   __int64 v9;
 
-  (*(void (**)(__int64, __int64, __int64, __int64*))(*(_QWORD*)(a2 + 64) +
-                                                     19256LL))(a1, a3, 16, &v9);
+  // The slot call result stays in x0 as the return value.
+  result = (*(__int64 (**)(__int64, __int64, __int64, __int64*))(
+      *(_QWORD*)(a2 + 64) + 19256LL))(a1, a3, 16, &v9);
   v7 = v9;
   *(_DWORD*)(v9 + 8) = a4;
   *(_DWORD*)(v7 + 12) = a5;
   *(_QWORD*)v7 = 16;
-  *(_QWORD*)&result = 16;
   return result;
 }
 

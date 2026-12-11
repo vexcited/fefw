@@ -779,7 +779,7 @@ LABEL_3:
     }
     if ((_DWORD)v74 != 0) {
       if ((unsigned int)v74 >= 8) {
-        v170 = (char*)&v375 + 6;
+        v170 = (char*)v376 - 2;
         v171 = 0;
         do {
           v171 -= 8;

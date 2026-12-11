@@ -252,7 +252,7 @@ __attribute__((swiftcall)) void math_Mtx43_MakeRotation(PSEUDO_X8,
                                                         float32x4_t*);
 __int64 CharacterBuilder_1084ce0(_QWORD*, const char*);
 __int64 game_109e190(float32x4_t*, int8x16_t*);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 double atan2_alt1(double, double) __asm__("atan2");
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN GameData_21a6130;

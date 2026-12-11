@@ -21529,7 +21529,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 799ca0,1152,verified,src/game/map/unplaced.c,game_map_799ca0
 79a120,1764,verified,src/game/map/battle_util.c,game_map_BattleUtil_GetFactorSkill
 79ae60,1168,verified,src/game/unnamed/b005_2.c,GameHr_79ae60
-79b2f0,4584,disputed,src/game/map/battle_side.c,game_map_BattleSide_GetHealPower
+79b2f0,4640,verified,src/game/map/battle_side.c,game_map_BattleSide_GetHealPower
 79c520,432,verified,src/game/unnamed/b005_2.c,GameHr_79c520
 79c6d0,280,verified,src/game/unnamed/b005_2.c,GameHr_79c6d0
 79c7f0,332,verified,src/game/unnamed/b005_2.c,GameHr_79c7f0
@@ -21559,7 +21559,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7a0e10,916,verified,src/game/map/battle_side.c,BattleSide_7a0e10
 7a11b0,188,verified,src/game/map/battle_side.c,BattleSide_7a11b0
 7a1270,316,verified,src/game/map/battle_side.c,BattleSide_7a1270
-7a13b0,584,disputed,src/game/map/battle_side.c,BattleSide_7a13b0
+7a13b0,584,verified,src/game/map/battle_side.c,BattleSide_7a13b0
 7a1610,144,verified,src/game/map/battle_side.c,BattleSide_7a1610
 7a16a0,276,verified,src/game/map/battle_side.c,BattleSide_7a16a0
 7a17c0,476,verified,src/game/map/battle_side.c,BattleSide_7a17c0
@@ -36536,7 +36536,7 @@ bceab0,140,verified,src/fs/manager.c,fs_Manager_createFileSync_fs_GfxFile_closur
 bceb40,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::GfxFile* fs::Manager::createFileSync<fs::GfxFile>(fs::Manager::CreateFileArgs const&)::'lambda'(char const*), fs::File* (char const*)>::target(std::type_info const&)"
 bceb60,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::GfxFile* fs::Manager::createFileSync<fs::GfxFile>(fs::Manager::CreateFileArgs const&)::'lambda'(char const*), fs::File* (char const*)>::target_type()"
 bceb70,28,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_bceb70v
-bceb90,2020,verified,src/game/unplaced_18.c,game_bceb90
+bceb90,1416,disputed,src/game/unplaced_18.c,game_bceb90
 bcfba0,1428,verified,src/game/unplaced_18.c,game_bcfba0
 bd0140,56,verified,src/game/unnamed/b010_0.c,GameHr_bd0140
 bd0180,672,verified,src/wld/effect_module.c,EffectModule_Destructor
@@ -36846,7 +36846,7 @@ c00c50,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 c00c60,88,verified,src/game/templates/smart_pointer.cpp,_ZNSt3__110shared_ptrIN4game11UnrecoveredILj5EEEED2B8nn210108Ev
 c00cc0,288,verified,src/wld/grass_loader.c,wld_GrassLoader_GrassLoader
 c00de0,340,verified,src/game/unnamed/b010_0.c,GameHr_c00de0
-c00fc0,5584,disputed,src/wld/unplaced_8.c,wld_c00fc0
+c00fc0,6208,verified,src/wld/unplaced_8.c,wld_c00fc0
 c032b0,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 c03400,3940,verified,src/wld/unplaced_4.c,wld_c03400
 c04760,1120,verified,src/wld/grass_module.c,GrassModule_Destructor
@@ -42611,7 +42611,7 @@ e16b00,4,verified,src/game/game_trivial.cpp,_Z15GameStub_e16b00v
 e16b10,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe16b10
 e16b40,12,verified,src/game/hub/character_controller_autonomy.c,CharacterControllerAutonomy_StateFollow_Unknown2
 e16b60,180,verified,src/game/hub/character_controller_autonomy.c,CharacterControllerAutonomy_StateFollow_Unknown3
-e16dc0,2624,disputed,src/game/hub/unplaced_13.c,game_hub_e16dc0
+e16dc0,2816,verified,src/game/hub/unplaced_13.c,game_hub_e16dc0
 e17940,376,verified,src/game/hub/character_controller_autonomy/state_follow.c,StateFollow_Unknown5
 e17ac0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe17ac0
 e17af0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_e17af0v
@@ -46277,7 +46277,7 @@ f1cdd0,376,verified,src/game/unnamed/b013_1.c,GameHr_f1cdd0
 f1cf80,656,verified,src/game/map/map_draw_cursor.c,MapDrawCursor_Unknown6
 f1d210,4,verified,src/game/map/map_draw.cpp,_ZN4game3map11MapDrawBase10InitializeEv
 f1d220,1740,verified,src/game/map/unplaced_10.c,game_map_f1d220
-f1da00,3144,disputed,src/game/map/unplaced_16.c,game_map_f1da00
+f1da00,3148,verified,src/game/map/unplaced_16.c,game_map_f1da00
 f1e780,260,verified,src/game/map/mesh_data.cpp,_ZN4game3map18CursorUnitMeshDataD0Ev
 f1e890,104,verified,src/game/map/map_draw_cursor.c,MapDrawCursor_Destructor
 f1e900,144,verified,src/game/map/map_draw_cursor.c,MapDrawCursor_DeletingDestructor
@@ -50498,7 +50498,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1063ac0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::ActionAttack::OnEnter()::$_2, void (game::character::SignalRoot*)>::__clone(__base*)"
 1063ae0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::ActionAttack::OnEnter()::$_2, void (game::character::SignalRoot*)>::destroy()"
 1063af0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::ActionAttack::OnEnter()::$_2, void (game::character::SignalRoot*)>::destroy_deallocate()"
-1063b00,956,verified,src/game/combat/action_attack.c,game_combat_ActionAttack_OnEnter_lambda2_Invoke
+1063b00,1016,verified,src/game/combat/action_attack.c,game_combat_ActionAttack_OnEnter_lambda2_Invoke
 1063f30,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::ActionAttack::OnEnter()::$_2, void (game::character::SignalRoot*)>::target(std::type_info const&)"
 1063f50,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::ActionAttack::OnEnter()::$_2, void (game::character::SignalRoot*)>::target_type()"
 1063f60,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -51578,7 +51578,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10c11c0,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub10BgmManagerELb0EE8FinalizeEv
 10c11d0,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub10BgmManagerELb0EED2Ev
 10c1210,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub10BgmManagerELb0EED0Ev
-10c1280,5528,disputed,src/game/singleton/unplaced_2.c,game_singleton_10c1280
+10c1280,5680,verified,src/game/singleton/unplaced_2.c,game_singleton_10c1280
 10c29f0,1092,verified,src/game/unplaced_11.c,game_10c29f0
 10c2e40,280,verified,src/game/combat/thrown_straight.c,ThrownStraight_Unknown10
 10c2f70,192,verified,src/game/combat/thrown_axe.c,ThrownAxe_Unknown10
@@ -52204,7 +52204,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10e1fd0,4,verified,src/memory/unplaced_19.c,memory_10e1fd0
 10e1fe0,1644,verified,src/memory/unplaced_12.c,memory_10e1fe0
 10e26e0,260,verified,src/game/unnamed/e006_0.c,GameHr_10e26e0
-10e2800,1300,verified,src/game/character/character_ik.c,CharacterIK_Unknown6
+10e2800,1228,disputed,src/game/character/character_ik.c,CharacterIK_Unknown6
 10e2d30,460,verified,src/game/character/unplaced_8.c,game_character_10e2d30
 10e2f00,240,verified,src/game/character/character_ik.c,CharacterIK_Destructor
 10e3000,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x10e3000
@@ -71359,7 +71359,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1657240,280,verified,src/game/gmap/gmap_spot_info_setter_for_gmap.c,GmapSpotInfoSetterForGmap_1657240
 1657360,128,verified,src/game/unnamed/b021_2.c,GameHr_1657360
 16573e0,9408,verified,src/game/gmap/unplaced_5.c,game_gmap_16573e0
-1659b80,3628,disputed,src/game/gmap/unplaced_5.c,game_gmap_1659b80
+1659b80,3676,verified,src/game/gmap/unplaced_5.c,game_gmap_1659b80
 165aa40,828,verified,src/game/gmap/unplaced_4.c,game_gmap_165aa40
 165ad90,416,verified,src/game/unnamed/b021_2.c,GameHr_165ad90
 165af40,344,verified,src/game/unnamed/b021_2.c,GameHr_165af40
@@ -79390,7 +79390,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17e3c94,24,verified,src/game/unplaced_30.c,game_17e3c94
 17e3cb0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_17e3cb0v
 17e3cc0,280,verified,src/game/unplaced_20.c,game_17e3cc0
-17e3f30,516,verified,src/game/unplaced_18.c,game_17e3f30
+17e3f30,492,verified,src/game/unplaced_18.c,game_17e3f30
 17e4140,148,verified,src/task/registration_impl.c,Registration_17e4140
 17e41e0,1024,verified,src/task/unplaced_3.c,task_17e41e0
 17e45e0,192,verified,src/task/unplaced_3.c,task_17e45e0
@@ -84896,7 +84896,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18e4200,876,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_18e4200
 18e4620,412,verified,src/game/unnamed/b025_2.c,GameHr_18e4620
 18e4880,1264,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_18e4880
-18e4e00,3540,disputed,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_18e4e00
+18e4e00,3712,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_2.c,llvm_libcxx_21_libcxx_include___functional_18e4e00
 18e5d60,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 18e5d80,216,verified,src/game/unnamed/b025_2.c,GameHr_18e5d80
 18e5e60,220,verified,src/game/unnamed/b025_2.c,GameHr_18e5e60
@@ -85492,8 +85492,8 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1917900,280,verified,src/spine/unplaced_2.c,spine_1917900
 1917b10,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1917b10v
 1917b20,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1917b20v
-1917b30,572,verified,src/game/unplaced_18.c,game_1917b30
-1917d70,568,verified,src/game/unplaced_18.c,game_1917d70
+1917b30,568,verified,src/game/unplaced_18.c,game_1917b30
+1917d70,564,verified,src/game/unplaced_18.c,game_1917d70
 1917fb0,344,verified,src/game/unplaced_19.c,game_1917fb0
 1918110,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 1918130,44,verified,src/game/game_trivial_misc.cpp,_Z16GameStub_1918130m
@@ -87184,7 +87184,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 198e570,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<wld::map::MapEffectLoader::LoadAsync(std::__1::span<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, 18446744073709551615ul>)::$_0, void (fs::File*)>::__clone(__base*)"
 198e590,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<wld::map::MapEffectLoader::LoadAsync(std::__1::span<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, 18446744073709551615ul>)::$_0, void (fs::File*)>::destroy()"
 198e5a0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<wld::map::MapEffectLoader::LoadAsync(std::__1::span<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, 18446744073709551615ul>)::$_0, void (fs::File*)>::destroy_deallocate()"
-198e5c0,3848,disputed,src/wld/map/map_effect_loader.c,wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke
+198e5c0,3848,verified,src/wld/map/map_effect_loader.c,wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke
 198f660,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<wld::map::MapEffectLoader::LoadAsync(std::__1::span<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, 18446744073709551615ul>)::$_0, void (fs::File*)>::target(std::type_info const&)"
 198f680,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<wld::map::MapEffectLoader::LoadAsync(std::__1::span<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, 18446744073709551615ul>)::$_0, void (fs::File*)>::target_type()"
 198f690,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<wld::map::MapEffectPlacer::PlaceCommon(wld::map::MapEffectCompiledData&, float)::$_0, void ()>::deleting destructor"

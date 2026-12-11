@@ -973,9 +973,9 @@ LABEL_27:
   v22 = LANES128(a1[1]).n128_f32[0];
   v23 = *(float*)(*(_QWORD*)(*(_QWORD*)(v21[1] + 24LL) + 8LL) + 228LL);
   v24 = fabsf(v23);
-  if (v22 > 0x0.0p+0f) {
+  if (!(v22 <= 0x0.0p+0f)) {
     v22 = v22 - v24;
-    if (v22 >= 0x0.0p+0f) {
+    if (!(v22 < 0x0.0p+0f)) {
       goto LABEL_33;
     }
   LABEL_32:
@@ -984,7 +984,7 @@ LABEL_27:
   }
   if (v22 < 0x0.0p+0f) {
     v22 = v22 + v24;
-    if (v22 > 0x0.0p+0f) {
+    if (!(v22 <= 0x0.0p+0f)) {
       goto LABEL_32;
     }
   }

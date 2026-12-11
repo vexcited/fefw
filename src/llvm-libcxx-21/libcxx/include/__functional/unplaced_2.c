@@ -2132,23 +2132,21 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
     __int64 v172;
     __int64 v173;
   } v171_;
-  // One record in the original frame.
+  // One record in the original frame, the string and its flag byte included,
+  // since GameHr_18e5d80 takes it from v177 and writes past it.
   struct __attribute__((packed, aligned(16))) {
     __int64 v174;
     unsigned __int64 v175;
     unsigned __int64 v176;
     __int64 (*v177)();
     __int64 v178;
-    char gap40_[57];
-  } v174_;
-  struct {
     __int64 v179;
     unsigned __int64 v180;
     __int64* v181;
     char v182;
-    char gap241_[231];
+    char gap65_[231];
     __int64* v183;
-  } v179_;
+  } v174_;
   struct {
     __int64* v184[2];
     __int64* v185;
@@ -2205,9 +2203,9 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
     v154_.v155 = 2;
     v187_.v187[0] = 0;
     v187_.v188 = 0;
-    v174_.v174 = (__int64)&v179_.v179;
+    v174_.v174 = (__int64)&v174_.v179;
     v174_.v175 = 256;
-    v179_.v183 = &v179_.v179;
+    v174_.v183 = &v174_.v179;
     v174_.v176 = 0;
     v174_.v177 = GameHr_64be60;
     v171_.v171 = v154_.v160;
@@ -2270,15 +2268,15 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
         v174_.v177 = v154_.v163;
         LODWORD(v174_.v178) = v154_.v164;
         if ((v165_.v165 & 1) != 0) {
-          fw_text_String_CopyTerminated(&v179_.v179, (__int64)v165_.v167,
+          fw_text_String_CopyTerminated(&v174_.v179, (__int64)v165_.v167,
                                         v165_.v166);
         }
         else {
-          v179_.v179 = v165_.v165;
-          v179_.v180 = v165_.v166;
-          v179_.v181 = (__int64*)v165_.v167;
+          v174_.v179 = v165_.v165;
+          v174_.v180 = v165_.v166;
+          v174_.v181 = (__int64*)v165_.v167;
         }
-        v179_.v182 = v165_.v168;
+        v174_.v182 = v165_.v168;
         GameHr_18e5d80((__int64)&v174_.v177);
         v39 = v11[3];
         v38 = v11[4];
@@ -2315,22 +2313,22 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
           *(_QWORD*)(v54 + 16) = v174_.v176;
           *(_QWORD*)(v54 + 24) = v56;
           *(_DWORD*)(v54 + 32) = v174_.v178;
-          if ((v179_.v179 & 1) != 0) {
+          if ((v174_.v179 & 1) != 0) {
             fw_text_String_CopyTerminated((__int64*)(v54 + 40),
-                                          (__int64)v179_.v181, v179_.v180);
+                                          (__int64)v174_.v181, v174_.v180);
             v45 = v11[2];
             v39 = v11[3];
             v46 = v39 - v45;
           }
           else {
-            v57 = v179_.v180;
-            *(_QWORD*)(v54 + 40) = v179_.v179;
+            v57 = v174_.v180;
+            *(_QWORD*)(v54 + 40) = v174_.v179;
             *(_QWORD*)(v54 + 48) = v57;
-            *(_QWORD*)(v54 + 56) = v179_.v181;
+            *(_QWORD*)(v54 + 56) = v174_.v181;
           }
           v59 = v55 + 8 * v50;
           v58 = v54 + 72;
-          *(_BYTE*)(v54 + 64) = v179_.v182;
+          *(_BYTE*)(v54 + 64) = v174_.v182;
           if (v45 != v39) {
             v60 = v45;
             v61 = v54 - v46;
@@ -2393,26 +2391,26 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
           v42 = v174_.v177;
           *(_DWORD*)(v39 + 32) = v174_.v178;
           *(_QWORD*)(v39 + 24) = v42;
-          if ((v179_.v179 & 1) != 0) {
+          if ((v174_.v179 & 1) != 0) {
             fw_text_String_CopyTerminated((__int64*)(v39 + 40),
-                                          (__int64)v179_.v181, v179_.v180);
+                                          (__int64)v174_.v181, v174_.v180);
           }
           else {
-            v43 = v179_.v179;
-            v44 = (__int64)v179_.v181;
-            *(_QWORD*)(v39 + 48) = v179_.v180;
+            v43 = v174_.v179;
+            v44 = (__int64)v174_.v181;
+            *(_QWORD*)(v39 + 48) = v174_.v180;
             *(_QWORD*)(v39 + 56) = v44;
             *(_QWORD*)(v39 + 40) = v43;
           }
           v58 = v39 + 72;
-          *(_BYTE*)(v39 + 64) = v179_.v182;
+          *(_BYTE*)(v39 + 64) = v174_.v182;
         }
         v11[3] = v58;
-        if ((v179_.v179 & 1) == 0) {
+        if ((v174_.v179 & 1) == 0) {
           goto LABEL_85;
         }
-        v34 = v179_.v181;
-        if (v179_.v181 == nullptr) {
+        v34 = v174_.v181;
+        if (v174_.v181 == nullptr) {
           goto LABEL_85;
         }
         goto LABEL_38;
@@ -2427,9 +2425,9 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
     v154_.v155 = 2;
     v187_.v187[0] = 0;
     v187_.v188 = 0;
-    v174_.v174 = (__int64)&v179_.v179;
+    v174_.v174 = (__int64)&v174_.v179;
     v174_.v175 = 256;
-    v179_.v183 = &v179_.v179;
+    v174_.v183 = &v174_.v179;
     v174_.v176 = 0;
     v174_.v177 = GameHr_64be60;
     v171_.v171 = v154_.v160;
@@ -2526,9 +2524,9 @@ __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64 a1,
   v187_.v187[0] = 0;
   v187_.v188 = 0;
   v154_.v155 = 2;
-  v174_.v174 = (__int64)&v179_.v179;
+  v174_.v174 = (__int64)&v174_.v179;
   v174_.v175 = 256;
-  v179_.v183 = &v179_.v179;
+  v174_.v183 = &v174_.v179;
   v174_.v176 = 0;
   v174_.v177 = GameHr_64be60;
   v171_.v171 = v154_.v160;
@@ -2551,7 +2549,7 @@ LABEL_25:
   if (v174_.v176 >= 0xFFFFFFFFFFFFFFF7LL) {
     goto LABEL_286;
   }
-  v31 = (__int64)v179_.v183;
+  v31 = (__int64)v174_.v183;
   if (v174_.v176 >= 0x17) {
     if ((v174_.v176 | 7) == 0x17) {
       v33 = 26;
@@ -2574,9 +2572,9 @@ LABEL_25:
   }
   memmove((__int64)v32, v31, v30);
 LABEL_36:
-  v34 = v179_.v183;
+  v34 = v174_.v183;
   v32[v30] = 0;
-  if (v34 != &v179_.v179 && v34 != nullptr) {
+  if (v34 != &v174_.v179 && v34 != nullptr) {
   LABEL_38:
     v35 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

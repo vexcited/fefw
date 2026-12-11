@@ -201,7 +201,7 @@ __int64 strcmp(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 __int64 wld_Crc32_alt1(_QWORD, _QWORD, _QWORD) __asm__("wld_Crc32");
-__n128 game_109ded0(__int128*, int8x16_t*, __int64, long double, long double,
+bool game_109ded0(__int128*, int8x16_t*, __int64, long double, long double,
                     long double, long double, double);
 __n128 game_script_10db040(int);
 __n128 game_script_10db5c0(int);

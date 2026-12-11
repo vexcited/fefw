@@ -16,7 +16,7 @@ extern __int64 GameData_2203170;
 extern __int64 GameData_2203178;
 float32x4_t EmitterSet_5b6560(__int64, float32x4_t*);
 float32x4_t gfx_render_b3bca0(float*, float32x4_t*);
-float32x4_t game_bcfba0(float32x4_t*);
+unsigned __int8 game_bcfba0(float32x4_t*);
 void __attribute__((noreturn)) GameHr_8123d0();
 __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2);
 
@@ -145,10 +145,8 @@ __int64 NormalEmitter_Unknown3(float32x4_t* a1, __int64* a2)
       *(float32x4_t*)(v11 + 320) = vmulq_f32(*(float32x4_t*)(v11 + 288), v13);
       LANES128(a1[29]).n128_u8[0] = 0;
     }
-    game_bcfba0(a1),
-        v14 = COERCE_AS(__typeof__(v14),
-                        PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-        v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v1", "=w"));
+    v14 = game_bcfba0(a1),
+    v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(__n128, "v1", "=w"));
     if ((v14 & 1) != 0) {
       v15 = eft_EmitterSetHandle_Get_5b6700(&LANES128(a1[29]).n128_u32[2]),
       v14 = COERCE_AS(__typeof__(v14),

@@ -33,7 +33,7 @@ void __attribute__((noreturn)) GameRoutine_1063f60(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 char** ActionAttack_1063100_alt2(char** result) __asm__("ActionAttack_1063100");
-float game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1);
+__int64 game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1);
 float game_combat_ActionAttack_OnEnter_lambda2_CloneInto(__int64 a1,
                                                          __int64 a2);
 __int64 game_combat_ActionAttack_OnEnter_lambda3_Invoke_alt1(__int64 a1);
@@ -2987,9 +2987,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda2_Invoke(__int64 result,
     *(float*)(v30 + 684) = (float)(v27 / 0x1.e000000000000p+5f) -
                            (float)(v28 / 0x1.e000000000000p+5f);
     *(_DWORD*)(v30 + 680) = v48;
-    game_combat_ActionAttack_OnEnter_lambda2_Clone(v40),
-        v49 = COERCE_AS(__typeof__(v49),
-                        PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
+    v49 = game_combat_ActionAttack_OnEnter_lambda2_Clone(v40);
     f_.v60 = v49;
     GameRoutine_106aeb0_alt1(f_.v59, (_QWORD*)(v30 + 688)),
         v49 = COERCE_AS(__typeof__(v49),
@@ -3010,7 +3008,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda2_Invoke(__int64 result,
   return result;
 }
 
-float game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1)
+__int64 game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -3088,7 +3086,7 @@ float game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1)
   v18 = *(_QWORD*)(a1 + 120);
   *(_QWORD*)(v3 + 112) = *(_QWORD*)(a1 + 112);
   *(_QWORD*)(v3 + 120) = v18;
-  return result;
+  return v3;
 }
 
 float game_combat_ActionAttack_OnEnter_lambda2_CloneInto(__int64 a1, __int64 a2)

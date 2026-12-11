@@ -8,7 +8,7 @@ __int128* Vector_650e70();
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_2235e30;
-float game_110d5c0(__int64, float32x4_t*);
+bool game_110d5c0(__int64, float32x4_t*);
 float CustomModifier_Projectile_Unknown4(__int64 a1, long double a2);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);

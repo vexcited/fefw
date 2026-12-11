@@ -46,7 +46,7 @@ __attribute__((swiftcall)) void snd_playAt_ff4e0(PSEUDO_X8, __int64, __int64,
                                                  unsigned int, int, float,
                                                  float, float, float, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-__n128 game_109ded0(__int128*, int8x16_t*, __int64);
+bool game_109ded0(__int128*, int8x16_t*, __int64);
 extern _DWORD* GameData_212d168;
 extern _UNKNOWN* GameData_212c2f8;
 extern _UNKNOWN* GameData_212c540;
