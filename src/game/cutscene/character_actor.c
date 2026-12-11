@@ -80,7 +80,7 @@ __int64 CharacterActor_17fede0(__int64 a1, __int64* a2, unsigned __int8* a3,
 __int64 CharacterActor_17ff8a0(__int64 result);
 __attribute__((swiftcall)) void game_cutscene_17fd5a0(PSEUDO_X8, _DWORD*);
 __int64 CharacterBuilder_1083e90(_QWORD, _QWORD);
-__int64 PostEffectActor_17fb700(_QWORD, _QWORD);
+float PostEffectActor_17fb700(__int64, __int64*);
 __int64 game_cutscene_AnimPlayer_PlayMaterialAnim(__int64 result, __int64,
                                                   _QWORD*, float);
 double cos(double);
@@ -139,8 +139,6 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 extern _DWORD GameData_1c0b528_alt1[3] __asm__("GameData_1c0b528");
-float PostEffectActor_17fb700_alt1(__int64, __int64*, long double) __asm__(
-    "PostEffectActor_17fb700");
 float task_618640(int, float result, float, float, float);
 void ObjectDissolveModule_f8e6c0(__int64);
 void game_cutscene_17fd220_alt1(float32x4_t**,
@@ -3402,8 +3400,8 @@ LABEL_20:
       }
     }
     v142_.v145 = LODWORD(a2);
-    *(float*)&a2 = PostEffectActor_17fb700_alt1((__int64)&v142_.v142,
-                                                (__int64*)(v70 + 56), a2),
+    *(float*)&a2 = PostEffectActor_17fb700((__int64)&v142_.v142,
+                                                (__int64*)(v70 + 56)),
     v130 = COERCE_AS(__typeof__(v130),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (v63 == nullptr) {
@@ -3549,28 +3547,28 @@ LABEL_110:
         }
       }
       v142_.v145 = LODWORD(a2);
-      *(float*)&v118 = PostEffectActor_17fb700_alt1((__int64)&v142_.v142,
-                                                    (__int64*)(v91 + 56), a2),
+      *(float*)&v118 = PostEffectActor_17fb700((__int64)&v142_.v142,
+                                                    (__int64*)(v91 + 56)),
       v130 = COERCE_AS(__typeof__(v130),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       LODWORD(v139_.v139) = LODWORD(v118);
-      *(float*)&v119 = PostEffectActor_17fb700_alt1((__int64)&v142_.v142,
-                                                    (__int64*)(v91 + 88), v118),
+      *(float*)&v119 = PostEffectActor_17fb700((__int64)&v142_.v142,
+                                                    (__int64*)(v91 + 88)),
       v130 = COERCE_AS(__typeof__(v130),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       HIDWORD(v139_.v139) = LODWORD(v119);
-      *(float*)&v120 = PostEffectActor_17fb700_alt1(
-          (__int64)&v142_.v142, (__int64*)(v91 + 120), v119),
+      *(float*)&v120 = PostEffectActor_17fb700(
+          (__int64)&v142_.v142, (__int64*)(v91 + 120)),
       v130 = COERCE_AS(__typeof__(v130),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       LODWORD(v139_.v140) = LODWORD(v120);
-      *(float*)&v121 = PostEffectActor_17fb700_alt1(
-          (__int64)&v142_.v142, (__int64*)(v91 + 152), v120),
+      *(float*)&v121 = PostEffectActor_17fb700(
+          (__int64)&v142_.v142, (__int64*)(v91 + 152)),
       v130 = COERCE_AS(__typeof__(v130),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       HIDWORD(v139_.v140) = LODWORD(v121);
-      v139_.v141 = PostEffectActor_17fb700_alt1((__int64)&v142_.v142,
-                                                (__int64*)(v91 + 184), v121),
+      v139_.v141 = PostEffectActor_17fb700((__int64)&v142_.v142,
+                                                (__int64*)(v91 + 184)),
       v130 = COERCE_AS(__typeof__(v130),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       if (v80 != nullptr) {
@@ -3759,8 +3757,8 @@ LABEL_145:
           }
         }
         v142_.v145 = LODWORD(a2);
-        v123 = PostEffectActor_17fb700_alt1((__int64)&v142_.v142,
-                                            (__int64*)(v111 + 72), a2),
+        v123 = PostEffectActor_17fb700((__int64)&v142_.v142,
+                                            (__int64*)(v111 + 72)),
         v130 = COERCE_AS(__typeof__(v130),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v124 = *(unsigned __int8*)(v111 + 96);
@@ -3798,14 +3796,14 @@ LABEL_145:
           *(_QWORD*)&v133 = *(_QWORD*)&v132;
           *((_QWORD*)&v133 + 1) = DWORD2(v132);
           v146_.v147 = v133;
-          *(float*)&v134 = PostEffectActor_17fb700_alt1(
-              (__int64)&v142_.v142, (__int64*)(v111 + 152), v132),
+          *(float*)&v134 = PostEffectActor_17fb700(
+              (__int64)&v142_.v142, (__int64*)(v111 + 152)),
           v130 = COERCE_AS(__typeof__(v130),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           LODWORD(v146_.v148) = LODWORD(v134);
           HIDWORD(v146_.v148) =
-              COERCE_UNSIGNED_INT(PostEffectActor_17fb700_alt1(
-                  (__int64)&v142_.v142, (__int64*)(v111 + 184), v134)),
+              COERCE_UNSIGNED_INT(PostEffectActor_17fb700(
+                  (__int64)&v142_.v142, (__int64*)(v111 + 184))),
           v130 = COERCE_AS(__typeof__(v130),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }

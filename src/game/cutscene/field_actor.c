@@ -130,7 +130,7 @@ extern _UNKNOWN* GameData_212c960;
 extern _UNKNOWN GameData_1a0d058;
 extern __int64 as_g_base_frame_counter;
 extern __int64 game_ProcFadeView_instance_;
-float PostEffectActor_17fb700(__int64, __int64*, long double);
+float PostEffectActor_17fb700(__int64, __int64*);
 float task_618640(int, float result, float, float, float);
 void GameHr_b3bdc0(__int64*, _QWORD*);
 void GameHr_b3c6a0(__int64);
@@ -2563,7 +2563,7 @@ void FieldActor_Unknown4(__int64 a1, long double a2, float a3)
           }
           v111_.v112 = LODWORD(a2);
           *(float*)&a2 = PostEffectActor_17fb700((__int64)&v111_.v111,
-                                                 (__int64*)(v60 + 56), a2),
+                                                 (__int64*)(v60 + 56)),
           v89 = COERCE_AS(__typeof__(v89), PSEUDO_REGISTER(float, "s0", "=w"));
           v71 = *(_QWORD*)(*v61 + 13224);
           v72 = *(_QWORD*)(v71 + 48);
@@ -2755,7 +2755,7 @@ void FieldActor_Unknown4(__int64 a1, long double a2, float a3)
           }
           v111_.v112 = LODWORD(a2);
           v99 = PostEffectActor_17fb700((__int64)&v111_.v111,
-                                        (__int64*)(v98 + 56), a2),
+                                        (__int64*)(v98 + 56)),
           v89 = COERCE_AS(__typeof__(v89), PSEUDO_REGISTER(float, "s0", "=w"));
         }
         v105 = *(_QWORD*)(game_g_frame_clock + 13224);

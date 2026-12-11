@@ -19,10 +19,8 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3);
 void PostEffectActor_Unknown9(__int64 a1, __int64 a2);
 _QWORD* PostEffectActor_Destructor_alt1(_QWORD* result) __asm__(
     "PostEffectActor_Destructor");
-__int64 game_cutscene_17fb4a0(_QWORD, float, float);
+float game_cutscene_17fb4a0(__int64* a1, float a2, float a3);
 void __attribute__((noreturn)) GameRoutine_1800840(long double);
-float PostEffectActor_17fb700_alt2(
-    __int64 a1, __int64* a2, long double a3) __asm__("PostEffectActor_17fb700");
 _OWORD* PostEffectActor_17fca10(_OWORD* result, float a2, float a3, float a4,
                                 float a5, float a6, float a7);
 _OWORD* PostEffectActor_17fcb90(_OWORD* result, float a2, float a3, float a4,
@@ -30,8 +28,6 @@ _OWORD* PostEffectActor_17fcb90(_OWORD* result, float a2, float a3, float a4,
 __attribute__((swiftcall)) void
 game_cutscene_17fd670(PSEUDO_X8, _QWORD*, unsigned int, unsigned int,
                       float32x2_t*, float32x4_t*, char);
-__int64 PostEffectActor_17fb700_alt1(_QWORD,
-                                     _QWORD) __asm__("PostEffectActor_17fb700");
 extern __int64 GameData_21c6978;
 float GameRoutine_618640_alt1(_QWORD, double, double) __asm__("task_618640");
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
@@ -41,8 +37,6 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 extern _DWORD GameData_1c0b528_alt1[3] __asm__("GameData_1c0b528");
-float GameRoutine_17fb4a0_alt1(__int64*, long double, long double,
-                               long double) __asm__("game_cutscene_17fb4a0");
 float GameRoutine_618640_alt2(int, float result, float, float,
                               float) __asm__("task_618640");
 void __attribute__((noreturn))
@@ -53,12 +47,10 @@ void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-float PostEffectActor_17fb700(__int64 a1, __int64* a2, long double a3,
-                              long double a4, long double a5);
+float PostEffectActor_17fb700(__int64 a1, __int64* a2);
 void PostEffectActor_Destructor(_QWORD* a1);
 
-float PostEffectActor_17fb700(__int64 a1, __int64* a2, long double a3,
-                              long double a4, long double a5)
+float PostEffectActor_17fb700(__int64 a1, __int64* a2)
 {
   __int64 v6;
   __int64 v7;
@@ -69,9 +61,7 @@ float PostEffectActor_17fb700(__int64 a1, __int64* a2, long double a3,
   float v12;
 
   if ((int)**(float**)a1 == -2) {
-    LODWORD(a3) = *(_DWORD*)(a1 + 8);
-    LODWORD(a4) = *(_DWORD*)(a1 + 12);
-    return GameRoutine_17fb4a0_alt1(a2, a3, a4, a5);
+    return game_cutscene_17fb4a0(a2, *(float*)(a1 + 8), *(float*)(a1 + 12));
   }
   v6 = *a2;
   v7 = a2[1];
@@ -831,7 +821,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           }
           v282_.v285 = *(float*)&v8;
           *(float*)&v21 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v10 + 56), v8, v12, v9),
+              (__int64)&v282_.v282, (__int64*)(v10 + 56)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -906,7 +896,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v22 = LODWORD(v21);
           *(float*)&v25 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v10 + 88), v21, v23, v24),
+              (__int64)&v282_.v282, (__int64*)(v10 + 88)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -981,7 +971,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v26 = LODWORD(v25);
           v29 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                        (__int64*)(v10 + 120), v25, v27, v28),
+                                        (__int64*)(v10 + 120)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -1793,7 +1783,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v282_.v285 = v43;
           v279 = *(long double*)(v41 + 48);
           *(float*)&v52 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v41 + 72), v279, v42, v40),
+              (__int64)&v282_.v282, (__int64*)(v41 + 72)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -1868,7 +1858,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v53 = LODWORD(v52);
           *(float*)&v56 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v41 + 104), v52, v54, v55),
+              (__int64)&v282_.v282, (__int64*)(v41 + 104)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -1943,7 +1933,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v57 = LODWORD(v56);
           *(float*)&v60 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v41 + 136), v56, v58, v59),
+              (__int64)&v282_.v282, (__int64*)(v41 + 136)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -2018,7 +2008,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v61 = LODWORD(v60);
           *(float*)&v64 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v41 + 168), v60, v62, v63),
+              (__int64)&v282_.v282, (__int64*)(v41 + 168)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -2093,7 +2083,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v65 = LODWORD(v64);
           v68 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                        (__int64*)(v41 + 200), v64, v66, v67),
+                                        (__int64*)(v41 + 200)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -2947,7 +2937,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 v281[0] = v90;
                 v281[1] = v91;
                 *(float*)&v92 = PostEffectActor_17fb700(
-                    (__int64)&v282_.v282, (__int64*)(v80 + 72), v78, v81, v79),
+                    (__int64)&v282_.v282, (__int64*)(v80 + 72)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -3038,7 +3028,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v93 = *(float*)&v92;
                 *(float*)&v96 = PostEffectActor_17fb700(
-                    (__int64)&v282_.v282, (__int64*)(v80 + 104), v92, v94, v95),
+                    (__int64)&v282_.v282, (__int64*)(v80 + 104)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -3129,7 +3119,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v97 = *(float*)&v96;
                 *(float*)&v100 = PostEffectActor_17fb700(
-                    (__int64)&v282_.v282, (__int64*)(v80 + 136), v96, v98, v99),
+                    (__int64)&v282_.v282, (__int64*)(v80 + 136)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -3220,8 +3210,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v101 = *(float*)&v100;
                 *(float*)&v104 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v80 + 168),
-                                                         v100, v102, v103),
+                                                         (__int64*)(v80 + 168)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -3312,8 +3301,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v105 = *(float*)&v104;
                 *(float*)&v108 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v80 + 200),
-                                                         v104, v106, v107),
+                                                         (__int64*)(v80 + 200)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -3404,8 +3392,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v109 = *(float*)&v108;
                 v112 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                               (__int64*)(v80 + 232), v108,
-                                               v110, v111),
+                                               (__int64*)(v80 + 232)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -4198,8 +4185,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 }
                 v282_.v285 = *(float*)&v117;
                 *(float*)&v129 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v119 + 56),
-                                                         v117, v120, v118),
+                                                         (__int64*)(v119 + 56)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -4290,8 +4276,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v130 = LODWORD(v129);
                 v133 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                               (__int64*)(v119 + 88), v129,
-                                               v131, v132),
+                                               (__int64*)(v119 + 88)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -4383,8 +4368,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 v134 = *(_BYTE*)(v119 + 112);
                 v280 = *(long double*)(v119 + 128);
                 v137 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                               (__int64*)(v119 + 152), v280,
-                                               v135, v136),
+                                               (__int64*)(v119 + 152)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -5279,7 +5263,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           }
           v282_.v285 = *(float*)&v148;
           *(float*)&v160 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v150 + 56), v148, v151, v149),
+              (__int64)&v282_.v282, (__int64*)(v150 + 56)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -5354,7 +5338,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v161 = LODWORD(v160);
           v164 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v150 + 88), v160, v162, v163),
+              (__int64)&v282_.v282, (__int64*)(v150 + 88)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -6182,8 +6166,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 v281[0] = v186;
                 v281[1] = v187;
                 *(float*)&v188 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v176 + 72),
-                                                         v174, v177, v175),
+                                                         (__int64*)(v176 + 72)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -6274,8 +6257,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v189 = *(float*)&v188;
                 *(float*)&v192 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v176 + 104),
-                                                         v188, v190, v191),
+                                                         (__int64*)(v176 + 104)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -6366,8 +6348,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v193 = *(float*)&v192;
                 *(float*)&v196 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v176 + 136),
-                                                         v192, v194, v195),
+                                                         (__int64*)(v176 + 136)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -6458,8 +6439,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v197 = *(float*)&v196;
                 *(float*)&v200 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v176 + 168),
-                                                         v196, v198, v199),
+                                                         (__int64*)(v176 + 168)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -6550,8 +6530,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v201 = *(float*)&v200;
                 *(float*)&v204 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                                         (__int64*)(v176 + 200),
-                                                         v200, v202, v203),
+                                                         (__int64*)(v176 + 200)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -6642,8 +6621,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                                 PSEUDO_REGISTER(__n128, "v2", "=w"));
                 v205 = *(float*)&v204;
                 v208 = PostEffectActor_17fb700((__int64)&v282_.v282,
-                                               (__int64*)(v176 + 232), v204,
-                                               v206, v207),
+                                               (__int64*)(v176 + 232)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -7414,7 +7392,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           }
           v282_.v285 = *(float*)&v213;
           *(float*)&v225 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v215 + 56), v213, v216, v214),
+              (__int64)&v282_.v282, (__int64*)(v215 + 56)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -7489,7 +7467,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v226 = LODWORD(v225);
           *(float*)&v229 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v215 + 88), v225, v227, v228),
+              (__int64)&v282_.v282, (__int64*)(v215 + 88)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -7564,7 +7542,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v230 = LODWORD(v229);
           *(float*)&v233 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v215 + 120), v229, v231, v232),
+              (__int64)&v282_.v282, (__int64*)(v215 + 120)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -7639,7 +7617,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
           v99 = COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(__n128, "v2", "=w"));
           v234 = LODWORD(v233);
           v237 = PostEffectActor_17fb700(
-              (__int64)&v282_.v282, (__int64*)(v215 + 152), v233, v235, v236),
+              (__int64)&v282_.v282, (__int64*)(v215 + 152)),
           v102 =
               COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v103 =
@@ -10000,15 +9978,15 @@ __int64 PostEffectActor_Unknown5(__int64 result, float a2)
           }
         }
         v63_.v66 = LODWORD(v6);
-        *(float*)&v19 = PostEffectActor_17fb700_alt2((__int64)&v63_.v63,
-                                                     (__int64*)(v7 + 56), v6),
+        *(float*)&v19 = PostEffectActor_17fb700((__int64)&v63_.v63,
+                                                     (__int64*)(v7 + 56)),
         v39 = COERCE_AS(__typeof__(v39), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v40 = COERCE_AS(__typeof__(v40), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v41 = COERCE_AS(__typeof__(v41), PSEUDO_REGISTER(__n128, "v2", "=w")),
         v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(__n128, "v3", "=w"));
         v20 = LODWORD(v19);
-        v21 = PostEffectActor_17fb700_alt2((__int64)&v63_.v63,
-                                           (__int64*)(v7 + 88), v19),
+        v21 = PostEffectActor_17fb700((__int64)&v63_.v63,
+                                           (__int64*)(v7 + 88)),
         v39 = COERCE_AS(__typeof__(v39), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v40 = COERCE_AS(__typeof__(v40), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v41 = COERCE_AS(__typeof__(v41), PSEUDO_REGISTER(__n128, "v2", "=w")),
@@ -10140,20 +10118,8 @@ __int64 PostEffectActor_Unknown5(__int64 result, float a2)
                           v42 = COERCE_AS(__typeof__(v42),
                                           PSEUDO_REGISTER(__n128, "v3", "=w"));
                     }
-                    v43 = PostEffectActor_17fb700_alt2(
-                              (__int64)&v63_.v63, (__int64*)(v7 + 120),
-                              COERCE_LONG_DOUBLE(vaddq_f32(
-                                  v42,
-                                  vfmaq_laneq_f32(
-                                      vfmaq_lane_f32(
-                                          vmulq_n_f32(v39, LANES128(v51_.v54)
-                                                               .n128_f32[0]),
-                                          v40,
-                                          COERCE_AS(
-                                              float32x2_t,
-                                              LANES128(v51_.v54).n128_u64[0]),
-                                          1),
-                                      v41, v51_.v54, 2)))) -
+                    v43 = PostEffectActor_17fb700(
+                              (__int64)&v63_.v63, (__int64*)(v7 + 120)) -
                           LANES128(v39).n128_f32[2],
                     v39 = COERCE_AS(__typeof__(v39),
                                     PSEUDO_REGISTER(__n128, "v0", "=w")),
