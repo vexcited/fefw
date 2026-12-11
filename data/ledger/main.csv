@@ -25217,7 +25217,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 883680,40,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_883680
 8836c0,408,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8836c0
 883860,64,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_883860
-8838a0,1472,disputed,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8838a0
+8838a0,1736,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8838a0
 8840d0,32,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8840d0
 884100,1372,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_884100
 8846c0,536,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8846c0
