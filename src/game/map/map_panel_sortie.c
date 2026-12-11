@@ -215,7 +215,7 @@ void game_map_MapPanelSortie_UpdateSortie(__int64 a1)
     char v122;
   } v115_;
   _QWORD v123[5];
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v124[2];
     int* v125;
     int* v126;

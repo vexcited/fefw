@@ -343,7 +343,7 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
   float v27;
   __int128 v28;
   __int128 v29;
-  struct {
+  struct __attribute__((aligned(16))) {
     float32x4_t v30;
     char gap64_[16];
     float32x4_t* v31;

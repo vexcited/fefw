@@ -896,7 +896,7 @@ void game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(__int64 a1, int a2)
   __int64 v18;
   __int64 v19;
   __int64 v20;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v21;
     char* v22;
     const char* v23;

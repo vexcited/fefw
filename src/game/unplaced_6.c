@@ -3078,7 +3078,7 @@ __int64 game_11de320(__int64 a1)
   char v10;
   __int64 v11;
   __int64 v12;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v14)();
     __int64* v15;
     char* v16;

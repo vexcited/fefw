@@ -46552,7 +46552,7 @@ f321c0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_f321c0v
 f321d0,176,verified,src/game/unnamed/e005_0.c,GameHr_f321d0
 f32820,1084,verified,src/game/cmdbtl/cmd_btl_seq_action.c,game_cmdbtl_CmdBtlSeqAction_UpdateBlazeBind
 f32c80,176,verified,src/game/unnamed/e005_0.c,GameHr_f32c80
-f32fb0,144,disputed,src/game/cmdbtl/unplaced.c,game_cmdbtl_f32fb0
+f32fb0,156,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_f32fb0
 f330c0,144,verified,src/game/unnamed/b013_1.c,GameHr_f330c0
 f33150,676,verified,src/game/unnamed/b013_1.c,GameHr_f33150
 f33400,132,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_f33400
@@ -47617,7 +47617,7 @@ f86e80,200,verified,src/game/unplaced_4.c,game_f86e80
 f86f50,260,verified,src/game/unplaced_4.c,game_f86f50
 f87060,280,verified,src/game/unnamed/b014_0.c,GameHr_f87060
 f87180,172,verified,src/game/unnamed/e005_3.c,GameHr_f87180
-f87240,456,disputed,src/game/unnamed/b014_1.c,GameHr_f87240
+f87240,468,verified,src/game/unnamed/b014_1.c,GameHr_f87240
 f875c0,588,verified,src/game/unnamed/b014_1.c,GameHr_f875c0
 f87cd0,200,disputed,src/game/unplaced_4.c,game_f87cd0
 f87ee0,1436,verified,src/game/templates/hash_table_command.cpp,_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFbRN12_GLOBAL__N_15OwnerILj0EEEEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SE_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SJ_SN_SL_Lb1EEENS5_ISJ_EEE25__emplace_unique_key_argsIS7_JRKNS_21piecewise_construct_tENS_5tupleIJOS7_EEENSX_IJEEEEEENSH_INS_15__hash_iteratorIPNS_11__hash_nodeISF_PvEEEEbEERKT_DpOT0_
@@ -73894,7 +73894,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16c6780,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::BoostFarmMenuItem::ACall()::'lambda0'(auto), int (game::menu::DialogMenuItem*)>::target(std::type_info const&)"
 16c67a0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::BoostFarmMenuItem::ACall()::'lambda0'(auto), int (game::menu::DialogMenuItem*)>::target_type()"
 16c67b0,272,verified,src/game/unnamed/b022_1.c,GameHr_16c67b0
-16c68c0,1016,disputed,src/game/menu/deploy_unit_info.c,DeployUnitInfo_Unknown137
+16c68c0,1028,verified,src/game/menu/deploy_unit_info.c,DeployUnitInfo_Unknown137
 16c6cd0,4,verified,src/game/menu/equip_unit_info.cpp,_ZN4game4menu14DeployUnitInfoD2Ev
 16c6ce0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x16c6ce0
 16c6d30,12,verified,src/game/game_trivial.cpp,_Z16GameStub_16c6d30v
@@ -75681,7 +75681,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1713800,24,verified,src/game/menu/anonymous/proc_guide_menu.c,ProcGuideMenu_Unknown10
 1713820,440,verified,src/game/menu/anonymous/proc_guide_menu.c,ProcGuideMenu_1713820
 17139e0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-1713a00,1044,disputed,src/game/menu/anonymous/proc_guide_menu.c,game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl
+1713a00,1160,disputed,src/game/menu/anonymous/proc_guide_menu.c,game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl
 1713e90,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ProcGuideMenu::CreateBindMenuImpl(game::menu::GuideTopMenu::Menu)::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::deleting destructor"
 1713ec0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ProcGuideMenu::CreateBindMenuImpl(game::menu::GuideTopMenu::Menu)::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::__clone()"
 1713f10,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ProcGuideMenu::CreateBindMenuImpl(game::menu::GuideTopMenu::Menu)::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::__clone(__base*)"
@@ -81100,7 +81100,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 182c180,16,verified,src/game/map/map_unit_info_detail.cpp,_ZN4game3map17MapUnitInfoDetail9Unknown51Ev
 182c190,84,verified,src/game/map/map_unit_info_detail.cpp,_ZN4game3map17MapUnitInfoDetail9Unknown57ERNSt3__16vectorIlNS2_9allocatorIlEEEE
 182c200,2784,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_Unknown85
-182cf20,3456,disputed,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182cf20
+182cf20,3532,disputed,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182cf20
 182e420,336,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_Unknown92
 182e580,1276,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182e580
 182ebe0,860,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182ebe0

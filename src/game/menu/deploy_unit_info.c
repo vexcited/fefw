@@ -60,7 +60,7 @@ _QWORD* DeployUnitInfo_Unknown137(__int64* a1, unsigned int a2)
   __int64 v28;
   __int64 v29;
   int v30;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v31[2];
     __int64* v32;
     __int64* v33;

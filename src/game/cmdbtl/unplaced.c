@@ -1624,7 +1624,7 @@ __n128 game_cmdbtl_f32fb0(__int64 a1)
     __int64* v10;
     __int64 v11;
   } v10_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v12)();
     __int64* v13;
     __int64** v14;

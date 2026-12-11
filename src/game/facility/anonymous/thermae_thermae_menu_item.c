@@ -212,7 +212,7 @@ __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1)
     bool v27;
     char v28;
   } v20_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v29[2];
     char v30;
     int v31;

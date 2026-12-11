@@ -734,7 +734,7 @@ void BladeResonance_14b7400(__int64 a1)
   __int64 v18;
   __int64 v19;
   __int64 v20;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v21)();
     char* v22;
     __int64 v23;

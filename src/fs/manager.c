@@ -6857,7 +6857,7 @@ __int64 fs_Manager_createFileAsync_fs_ShaderFile(__int64 a1, __int64 a2,
     __int64 v18;
     int v19;
   } v16_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     __int64* v21;
     __int64 v22;
@@ -7015,7 +7015,7 @@ __int64 fs_Manager_createFileAsync_fs_ResFile(__int64 a1, __int64 a2,
     __int64 v17;
     int v18;
   } v15_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v19)();
     __int64* v20;
     __int64 v21;

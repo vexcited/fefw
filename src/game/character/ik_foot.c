@@ -252,7 +252,7 @@ void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
   __int64 v122;
   __int64 v123;
   __int64 v124;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v125[2];
     char* v126;
     char* v127;

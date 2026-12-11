@@ -1233,7 +1233,7 @@ void MapUnitInfoDetail_182cf20(_QWORD* a1, unsigned int a2)
     __int64 v167;
   } v166_;
   const char* v168[2];
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v169)();
     _QWORD* v170;
     __int64 (***v171)();
@@ -1248,7 +1248,7 @@ void MapUnitInfoDetail_182cf20(_QWORD* a1, unsigned int a2)
     unsigned __int64 v177;
     __int64 v178;
   } v173_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v179)();
     __int64* v180;
     __int64* v181;

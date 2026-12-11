@@ -3563,7 +3563,7 @@ _QWORD* game_character_10ba960(_QWORD* result)
   __int64 v106;
   __int64 v107;
   char v108[15];
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v109)();
     __int64 v110;
     __int64 v111;

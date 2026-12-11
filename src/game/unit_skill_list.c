@@ -1617,7 +1617,7 @@ bool UnitSkillList_850100(__int64 a1, __int64 a2)
     _BYTE v131[4];
     int v132;
   } v131_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v133[2];
     _BYTE* v134;
     char gap72_[8];

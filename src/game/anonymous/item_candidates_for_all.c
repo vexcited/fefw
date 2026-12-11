@@ -364,7 +364,7 @@ void ItemCandidatesForAll_12eff40()
   } v230_;
   __int64 v232;
   __int64 v233;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v234)();
     __int64* v235;
     int v236;

@@ -186,7 +186,7 @@ __int64 ProcUnitSelectMenu_Unknown57(__int64* a1, __int64* a2)
     __int64 v46;
     __int64 v47;
   } v46_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64* v48;
     _QWORD* v49;
     unsigned __int64 v50;

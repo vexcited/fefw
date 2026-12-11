@@ -264,7 +264,7 @@ void game_menu_anonymous_ProcScountInfo_OnInit(__int64* a1)
     const char* v156;
     __int64 v157;
   } v156_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64* v158;
     unsigned __int64 v159;
     unsigned __int64 v160;

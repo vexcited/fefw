@@ -3007,7 +3007,7 @@ void LayoutAccessor_1572ac0(__int64* a1, __int64 a2, char a3, char a4)
   __int64 v38;
   __int64 v39;
   __int64 v40;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v41)();
     __int64* v42;
     int* v43;

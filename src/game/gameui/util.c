@@ -6636,7 +6636,7 @@ __int64 Util_15792c0(__int64* a1, unsigned __int16* a2, char a3, char a4,
   __int64 v61;
   char v62;
   char v63;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v64[3];
     __int64 v65;
     __int64* v66;
@@ -14331,7 +14331,7 @@ __int64 game_gameui_Util_SetStatusForClassChange(__int64 result, _QWORD* a2,
   __int64 v97;
   _QWORD* v98;
   _QWORD* v99;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v100)();
     __int64** v101;
     char** v102;
@@ -16438,7 +16438,7 @@ void game_gameui_Util_SetArtsSkillStatus(__int64* a1, _DWORD* a2, __int64 a3,
   char v17;
   __int64 v18;
   __int64 v19;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v20[3];
     char v21;
     char gap57_[7];
@@ -18404,7 +18404,7 @@ game_gameui_Util_CollectBlazeArtsInfo_159c780(PSEUDO_X8 x8_, __int64 a1)
   __int64 v41;
   __int64 v42;
   _DWORD* v43;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v44)();
     __int64* v45;
     char gap48_[16];

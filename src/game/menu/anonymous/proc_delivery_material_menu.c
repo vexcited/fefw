@@ -760,7 +760,7 @@ void game_menu_anonymous_ProcDeliveryMaterialMenu_AddItemList(_QWORD* a1)
   __int64 v17;
   __int64 v18;
   __int64 v19[3];
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v20[2];
     _QWORD* v21;
     char gap56_[8];

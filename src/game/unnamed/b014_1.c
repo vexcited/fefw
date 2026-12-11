@@ -14080,7 +14080,7 @@ __int64 GameHr_f87240(__int64 a1)
     __int64 v27;
     __int64 v28;
   } v27_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v29[2];
     __int64* v30;
     char gap40_[8];

@@ -1779,7 +1779,7 @@ __int64 game_gameui_15858a0(__int64* a1, _QWORD* a2)
     __int64 v78;
     int v79;
   } v71_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v80[2];
     char* v81;
     char gap280_[8];

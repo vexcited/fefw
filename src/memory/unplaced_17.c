@@ -125,7 +125,7 @@ float memory_17bc5a0(float32x4_t* a1)
   float result;
   unsigned __int32 v81;
   // One record in the original frame, a std::function self pointer at +0x20.
-  struct {
+  struct __attribute__((aligned(16))) {
     float32x4_t v79;
     char gap10_[16];
     float32x4_t* v80;

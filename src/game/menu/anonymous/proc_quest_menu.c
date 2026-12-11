@@ -697,7 +697,7 @@ __int64 ProcQuestMenu_Unknown128(_QWORD* a1)
     _QWORD* v63;
     __int64 v64;
   } v62_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64* v65;
     unsigned __int64 v66;
   } v65_;

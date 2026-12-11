@@ -370,13 +370,13 @@ game_facility_anonymous_ProcStableBreedingFoodMenu_SortAndFilter(__int64 a1)
   __int64 v7;
   __int64 result;
   __int64 v9;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v10)();
     char v11;
     char gap9_[23];
     __int64 (***v12)();
   } v10_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v13)();
     char v14;
     char gap57_[23];

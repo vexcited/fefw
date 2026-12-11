@@ -791,7 +791,7 @@ __int64 game_gmap_1729620(__int64 a1)
   __int64 v31;
   __int64 v32;
   int v33;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v35)();
     int* v36;
     __int64 v37;
