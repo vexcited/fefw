@@ -599,7 +599,8 @@ LABEL_127:
 LABEL_179:
   v38 = 1;
   if (v37 != 11 && v58 * v60 * v59 > (unsigned __int64)CudaDriverData_1438938) {
-    v52 = CudaDriverRoutine_1db800(*(_QWORD*)(a1 + 8LL * (v63[8] - 1) + 1360));
+    v52 = CudaDriverRoutine_1db800(
+        *(_QWORD*)(a1 + 8LL * (int)(v63[8] - 1) + 1360));
     v53 = (*(__int64 (**)(__int64, _DWORD*, _QWORD, __int64, __int64, _QWORD,
                           __int64))(*(_QWORD*)(a1 + 64) + 19112LL))(
         v62, v63, 0, a1, v52, 0, 1);
@@ -711,7 +712,8 @@ LABEL_139:
   v46 = v44;
   if ((v38 & 1) == 0) {
   LABEL_157:
-    v47 = CudaDriverRoutine_1db800(*(_QWORD*)(a1 + 8LL * (v63[8] - 1) + 1360));
+    v47 = CudaDriverRoutine_1db800(
+        *(_QWORD*)(a1 + 8LL * (int)(v63[8] - 1) + 1360));
     v62 = (*(__int64 (**)(__int64, __int64, __int64, __int64))(
         *(_QWORD*)(a1 + 64) + 19096LL))(v62, v47, 0xFFFFFFFFLL, 37);
   }
