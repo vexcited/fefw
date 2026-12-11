@@ -404,8 +404,8 @@ void Cursor_f56980(int8x16_t* a1)
   *(float*)(*(_QWORD*)GameData_212dc38[0] + 1152LL) = v18;
   v23 = (float)(*(float*)(v7 + 160) * 0x1.0aef000000000p+4f) /
         0x1.f400000000000p+9f;
-  v24 = LANES128(a1[18]).n128_f32[2] * v23;
-  v25 = v23 * LANES128(a1[18]).n128_f32[3];
+  v24 = PSEUDO_ROUNDED(LANES128(a1[18]).n128_f32[2] * v23);
+  v25 = PSEUDO_ROUNDED(v23 * LANES128(a1[18]).n128_f32[3]);
   v26 = v24 + LANES128(a1[17]).n128_f32[2];
   v27 = LANES128(a1[17]).n128_f32[3];
   LANES128(a1[17]).n128_f32[2] = v26;
