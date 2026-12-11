@@ -402,7 +402,7 @@ bool game_gmap_132a430(__int64 a1);
 __int64 game_gmap_133d680_alt1(__int64 a1, __int64 a2,
                                __int64 a3) __asm__("game_gmap_133d680");
 __int64 game_gmap_133dba0(__int64 a1, char a2, long double a3, long double a4);
-__int64 game_gmap_133de90(__int64 result, char a2, __n128 a3, long double a4);
+__int64 game_gmap_133de90(__int64 result, char a2);
 void game_gmap_133f280(__int64 a1);
 __n128 game_gmap_133fe00_alt3(__int64 a1, unsigned __int8 a2,
                               float a3) __asm__("game_gmap_133fe00");
@@ -3478,8 +3478,11 @@ LABEL_38:
   return result;
 }
 
-__int64 game_gmap_133de90(__int64 result, char a2, __n128 a3, long double a4)
+__int64 game_gmap_133de90(__int64 result, char a2)
 {
+  // v0 and v1 are scratch here, never read on entry.
+  __n128 a3;
+  long double a4;
   int v4;
   int v5;
   __int64 v6;
@@ -7475,10 +7478,10 @@ void game_gmap_15230c0(__int64 a1)
   v4 = *(long double*)(v2 + 64);
   *((_QWORD*)&v4 + 1) = LANES128(v3).n128_u32[2];
   *(long double*)(v2 + 64) = v4;
-  game_gmap_133de90(*(_QWORD*)(a1 + 152), 0, v3, v4),
+  game_gmap_133de90(*(_QWORD*)(a1 + 152), 0),
       v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(__n128, "v1", "=w"));
-  game_gmap_133de90(*(_QWORD*)(a1 + 152), 4, v5, v6),
+  game_gmap_133de90(*(_QWORD*)(a1 + 152), 4),
       v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(__n128, "v1", "=w"));
   game_gmap_anonymous_1523820_alt1(a1, 1),
@@ -8899,7 +8902,7 @@ __int64 game_gmap_152bb80(__int64 a1, __n128 a2, long double a3)
               }
             }
           }
-          result = game_gmap_133de90(*(_QWORD*)(a1 + 168), 2, v33, v34),
+          result = game_gmap_133de90(*(_QWORD*)(a1 + 168), 2),
           v20 = COERCE_AS(__typeof__(v20),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v33 = COERCE_AS(__typeof__(v33), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -8918,7 +8921,7 @@ __int64 game_gmap_152bb80(__int64 a1, __n128 a2, long double a3)
       }
     }
   }
-  result = game_gmap_133de90(*(_QWORD*)(a1 + 168), 2, a2, a3),
+  result = game_gmap_133de90(*(_QWORD*)(a1 + 168), 2),
   v20 = COERCE_AS(__typeof__(v20),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v33 = COERCE_AS(__typeof__(v33), PSEUDO_REGISTER(__n128, "v0", "=w")),

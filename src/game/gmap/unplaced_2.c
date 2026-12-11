@@ -51,7 +51,7 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD, _QWORD) __asm__(
 __int64 game_HashString(__int64 result);
 __int64 game_HashString32(_QWORD, _QWORD);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
-__int64 game_gmap_133de90(__int64 result, char, __n128, long double);
+__int64 game_gmap_133de90(__int64 result, char);
 __int64 game_gmap_1340560(_QWORD, _QWORD);
 __int64 game_gmap_1655e80(__int64);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -2823,7 +2823,7 @@ void game_gmap_15506e0(__int64 a1, __n128 a2, long double a3)
       if (*v5 != 0) {
         GameHr_995200(v6 + 112);
       }
-      game_gmap_133de90(v6, 0, a2, a3);
+      game_gmap_133de90(v6, 0);
       if (++v3 == v4) {
         goto LABEL_13;
       }
