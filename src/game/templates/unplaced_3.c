@@ -74,8 +74,7 @@ void __cxa_guard_release(__int64);
 void game_gameui_1596b00(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_templates_a55a00(__int64 a1, __int64* a2, unsigned __int8 a3, char a4,
-                           float32x4_t* a5, float a6, float a7, float a8,
-                           double a9, double a10, long double a11);
+                           float32x4_t* a5, float a6, float a7, float a8);
 float32x4_t game_templates_a56ac0(_BYTE* a1);
 float game_templates_a5e890(float a1, float a2);
 float game_templates_a5eaa0(float a1, float a2, float a3);
@@ -91,9 +90,9 @@ void game_templates_16824c0(__int64 a1);
 __int64* game_templates_17d57c0(__int64* a1, __int64** a2);
 
 void game_templates_a55a00(__int64 a1, __int64* a2, unsigned __int8 a3, char a4,
-                           float32x4_t* a5, float a6, float a7, float a8,
-                           double a9, double a10, long double a11)
+                           float32x4_t* a5, float a6, float a7, float a8)
 {
+  long double a11;
   float32x4_t* v12;
   float32x4_t* v13;
   float v16;

@@ -16432,7 +16432,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5a3c00,12,verified,src/game/unnamed/v000_1.c,GameHr_5a3c00
 5a3c10,4,verified,src/game/game_trivial.cpp,_Z15GameStub_5a3c10v
 5a3c20,100,verified,src/game/unnamed/b003_1.c,GameHr_5a3c20
-5a3ca0,572,disputed,src/nn/ui2d/detail/vector_graphics_shape_path_data.c,VectorGraphicsShapePathData_5a3ca0
+5a3ca0,828,verified,src/nn/ui2d/detail/vector_graphics_shape_path_data.c,VectorGraphicsShapePathData_5a3ca0
 5a4000,164,verified,src/game/unnamed/b003_1.c,GameHr_5a4000
 5a40b0,20,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_5a40b0m
 5a40d0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x5a40d0
@@ -21678,7 +21678,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7a91c0,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm16ELm8EEENS_9allocatorIS3_EEED2B8nn210108Ev
 7a9320,120,verified,src/game/map/battle_util.c,BattleUtil_7a9320
 7a93a0,764,verified,src/game/map/battle_util.c,game_map_BattleUtil_GetHealPower
-7a96a0,464,disputed,src/game/map/battle_util.c,BattleUtil_7a96a0
+7a96a0,464,verified,src/game/map/battle_util.c,BattleUtil_7a96a0
 7a98a0,832,verified,src/game/map/battle_util.c,BattleUtil_7a98a0
 7a9bf0,1408,verified,src/game/map/unplaced_10.c,game_map_7a9bf0
 7aa190,768,verified,src/game/map/battle_util.c,BattleUtil_7aa190
@@ -31310,7 +31310,7 @@ a583e0,416,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_l
 a58590,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 a585b0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 a585e0,2064,verified,src/game/unnamed/b008_2.c,GameHr_a585e0
-a58fe0,532,disputed,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_a58fe0
+a58fe0,532,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced.c,llvm_libcxx_21_libcxx_include___vector_a58fe0
 a59220,668,verified,src/llvm-libcxx-21/libcxx/include/__vector/unplaced_10.c,llvm_libcxx_21_libcxx_include___vector_a59220
 a594e0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 a59500,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()

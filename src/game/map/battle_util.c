@@ -2677,7 +2677,8 @@ void BattleUtil_7a96a0(float a1)
     v5 = 0;
   }
   v6 = 0x0.0p+0f;
-  if (v2 != 0x0.0p+0f && a1 <= 0x1.0000000000000p+0f && a1 >= 0x0.0p+0f) {
+  if (v2 != 0x0.0p+0f && !(a1 > 0x1.0000000000000p+0f) &&
+      !(a1 < 0x0.0p+0f)) {
     v11 = a1 + 0x0.0p+0f;
     if (a1 <= 0x1.3333340000000p-2f) {
       v13 = 0x0.0p+0f;
@@ -2724,7 +2725,7 @@ LABEL_9:
     }
     return;
   }
-  if (v6 > 0x0.0p+0f) {
+  if (!(v6 <= 0x0.0p+0f)) {
     goto LABEL_12;
   }
 LABEL_20:
