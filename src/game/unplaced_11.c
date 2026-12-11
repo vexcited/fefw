@@ -33,7 +33,6 @@ __int64 CharacterBuilder_1084780(_QWORD);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
 __int64 CmdbtlCameraNatives_ed68d0();
 __int64 CombatCamera_1097e40(__int64);
-__int64 CombatCamera_1098000(__int64, unsigned int, char, long double);
 __int64 Cursor_734a80(_QWORD, _QWORD);
 __int64 game_1096780(__int64, unsigned __int8*, char);
 __int64 GameHr_109efe0(__int64);

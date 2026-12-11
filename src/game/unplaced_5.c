@@ -59,7 +59,7 @@ __int64
 CharacterBuilder_1084a50_alt1(__int64,
                               _BYTE*) __asm__("CharacterBuilder_1084a50");
 __int64 CharacterTrailModule_d3d1c0(__int64, __int64, int*);
-__int64 CombatCamera_1098000(__int64, unsigned int, char, long double);
+__int64 CombatCamera_1098000(__int64, unsigned int, char);
 __int64 Components_a870e0(__int64*, char);
 __int64 Components_a878a0(__int64 result, __int64);
 __int64 CrowdCharacter_10315c0(__int64 result);
@@ -14192,7 +14192,6 @@ __int64 game_10f0920(__int64 a1, __n128 a2)
   __int64 v29;
   bool v30;
   int v31;
-  __n128 v32;
   __int64 v33;
   __int64 v34;
   __int64 v35;
@@ -14359,7 +14358,7 @@ LABEL_40:
           if (atomic_fetch_add((atomic_ullong* volatile)(v35 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             (*(void (**)(__int64))(*(_QWORD*)v35 + 16LL))(v35);
-            v32 = std___1___shared_weak_count___release_weak(v35);
+            std___1___shared_weak_count___release_weak(v35);
           }
         LABEL_61:
           v31 = v36;
@@ -14406,7 +14405,7 @@ LABEL_40:
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     v49 = v31;
     (*(void (**)(__int64))(*(_QWORD*)v48 + 16LL))(v48);
-    v32 = std___1___shared_weak_count___release_weak(v48);
+    std___1___shared_weak_count___release_weak(v48);
     v31 = v49;
   }
 LABEL_49:
@@ -14439,7 +14438,7 @@ LABEL_64:
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     v50 = v31;
     (*(void (**)(__int64))(*(_QWORD*)v42 + 16LL))(v42);
-    v32 = std___1___shared_weak_count___release_weak(v42);
+    std___1___shared_weak_count___release_weak(v42);
     if ((v38 & 1) != 0) {
       v26 = 0;
       v47 = 0;
@@ -14471,7 +14470,7 @@ LABEL_79:
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
     v57 = v31;
     (*(void (**)(__int64))(*(_QWORD*)v53 + 16LL))(v53);
-    v32 = std___1___shared_weak_count___release_weak(v53);
+    std___1___shared_weak_count___release_weak(v53);
     v31 = v57;
   }
 LABEL_87:
@@ -14589,7 +14588,7 @@ LABEL_87:
       v70 = *(_QWORD*)(*GameData_212d448[0] + 128);
       if (v70 != 0) {
         v80 = 0;
-        return CombatCamera_1098000(v70, v71, v80, *(long double*)&v32);
+        return CombatCamera_1098000(v70, v71, v80);
       }
     }
   }
@@ -14611,7 +14610,7 @@ LABEL_87:
       v72 = *(_DWORD*)(v82 + 96);
     LABEL_136:
       v80 = v72 != 0;
-      return CombatCamera_1098000(v70, v71, v80, *(long double*)&v32);
+      return CombatCamera_1098000(v70, v71, v80);
     }
   }
   return 0;
