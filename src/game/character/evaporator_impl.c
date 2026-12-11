@@ -17,7 +17,7 @@ __int64 EvaporatorImpl_DeletingDestructor_alt1(__int64 a1) __asm__(
     "EvaporatorImpl_DeletingDestructor");
 _BYTE* ProcInst_657a50(__int64, char);
 __attribute__((swiftcall)) void
-game_108d130(PSEUDO_X8, __int64, char*, float32x4_t*, __int64*, long double);
+game_108d130(PSEUDO_X8, __int64, char*, float32x4_t*, __int64*, float);
 __attribute__((swiftcall)) void game_10f8f00(PSEUDO_X8, unsigned __int8*, char);
 __int64* GameHr_109fee0(__int64* result, float, float);
 __int64 CmdBtlZoomIn_10a04e0(__int64*, float*, float*, __int64);
@@ -44,7 +44,7 @@ extern __int64 GameData_21ec7b0;
 __int64 game_character_EvaporatorImpl_Start_closure0_Invoke(__int64 result);
 __attribute__((swiftcall)) void
 game_108d130_alt1(PSEUDO_X8, __int64, const char*, float32x4_t*, __int64*,
-                  long double) __asm__("game_108d130");
+                  float) __asm__("game_108d130");
 __attribute__((swiftcall)) void game_10f8f00_alt1(PSEUDO_X8, const char*,
                                                   char) __asm__("game_10f8f00");
 __int64
@@ -644,7 +644,8 @@ void game_character_EvaporatorImpl_Start_closure_Invoke(__int64 a1)
                       (float)(0x1.0000000000000p+0f))));
               v79 = v49;
               game_108d130_alt1((void*)(&v65_.v65), v47, v48,
-                                (float32x4_t*)&v64, (__int64*)&v79, v45);
+                                (float32x4_t*)&v64, (__int64*)&v79,
+                                *(float*)&v45);
               v50 = v65_.v66;
               if (v65_.v66 != 0 &&
                   atomic_fetch_add((atomic_ullong* volatile)(v65_.v66 + 8),

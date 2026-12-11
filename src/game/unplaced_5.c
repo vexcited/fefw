@@ -17,7 +17,7 @@ __attribute__((swiftcall)) void game_108dd30(PSEUDO_X8, __int64, char*,
                                              float32x4_t*, float32x4_t*,
                                              int8x16_t*, long double);
 __attribute__((swiftcall)) void game_108df10(PSEUDO_X8, __int64, char*,
-                                             int8x16_t*, long double);
+                                             int8x16_t*, float);
 __attribute__((swiftcall)) void
 CharacterSound_1096110(PSEUDO_X8, __int64, char*, const char*, __int64, float);
 __attribute__((swiftcall)) void memory_a6ea10(PSEUDO_X8, __int64, int);
@@ -495,7 +495,7 @@ unsigned __int64 game_108cc80(unsigned __int64 result, int a2);
 bool game_108cee0(int a1);
 __attribute__((swiftcall)) void game_108d130(PSEUDO_X8 x8_, __int64 a1,
                                              char* a2, float32x4_t* a3,
-                                             __int64* a4, long double a6);
+                                             __int64* a4, float a6);
 __attribute__((swiftcall)) void
 game_108d920_alt1(PSEUDO_X8 x8_, _QWORD* a1, char* a2, const char* a3,
                   float a5) __asm__("game_108d920");
@@ -10525,7 +10525,7 @@ bool game_108cee0(int a1)
 
 __attribute__((swiftcall)) void game_108d130(PSEUDO_X8 x8_, __int64 a1,
                                              char* a2, float32x4_t* a3,
-                                             __int64* a4, long double a6)
+                                             __int64* a4, float a6)
 {
 
 #pragma clang fp contract(off)
@@ -10656,16 +10656,14 @@ __attribute__((swiftcall)) void game_108d130(PSEUDO_X8 x8_, __int64 a1,
         if (atomic_fetch_add((atomic_ullong* volatile)(v21 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           v22 = a1;
-          v23 = LODWORD(a6);
-          (*(void (**)(__int64, long double, long double))(*(_QWORD*)v21 +
-                                                           16LL))(
-              v21, a6, COERCE_LONG_DOUBLE((unsigned __int128)0LL)),
+          v23 = COERCE_AS(int, a6);
+          (*(void (**)(__int64))(*(_QWORD*)v21 + 16LL))(v21),
               v56 = COERCE_AS(__typeof__(v56),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           std___1___shared_weak_count___release_weak(v21),
               v56 = COERCE_AS(__typeof__(v56),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-          a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v23));
+          a6 = COERCE_AS(float, v23);
           a1 = v22;
         }
       }
@@ -12706,7 +12704,7 @@ __attribute__((swiftcall)) void game_10ea2a0(PSEUDO_X8 x8_, __int64 a1, int a2,
         v13 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
             unsigned int, (float)(a5)));
         v15 = v12;
-        game_108df10((void*)(&v25_.v25), v14, v10, v12, v13);
+        game_108df10((void*)(&v25_.v25), v14, v10, v12, *(float*)&v13);
         if (*(_QWORD*)v25_.v25 != 0 &&
             *(_DWORD*)(*(_QWORD*)v25_.v25 + 16LL) == v25_.v25[2]) {
           a4[1] = GameHr_e1cd00(a4, &v25_.v25);
@@ -12714,7 +12712,7 @@ __attribute__((swiftcall)) void game_10ea2a0(PSEUDO_X8 x8_, __int64 a1, int a2,
         if (a3 != nullptr) {
           v16 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
               unsigned int, (float)(a5)));
-          game_108df10((void*)(&v24), v14, a3, v15, v16);
+          game_108df10((void*)(&v24), v14, a3, v15, *(float*)&v16);
           if (*(_QWORD*)LANES128(v24).n128_u64[0] != 0 &&
               *(_DWORD*)(*(_QWORD*)LANES128(v24).n128_u64[0] + 16LL) ==
                   *(_DWORD*)(LANES128(v24).n128_u64[0] + 8)) {

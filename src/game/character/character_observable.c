@@ -240,12 +240,11 @@ game_character_CharacterObservable_CharacterObservable_lambda18_Invoke_10d2020(
 __attribute__((swiftcall)) void CharacterController_d47af0(PSEUDO_X8, int,
                                                            __int64);
 __attribute__((swiftcall)) void game_108d130(PSEUDO_X8, __int64, const char*,
-                                             float32x4_t*, __int64*,
-                                             long double);
+                                             float32x4_t*, __int64*, float);
 __attribute__((swiftcall)) void game_108db00(PSEUDO_X8, __int64, char*,
                                              float32x4_t*, float);
 __attribute__((swiftcall)) void game_108df10(PSEUDO_X8, __int64, const char*,
-                                             int8x16_t*, long double);
+                                             int8x16_t*, float);
 __attribute__((swiftcall)) void game_108e3e0(PSEUDO_X8, __int64, char*,
                                              const char*, int, char, float);
 __attribute__((swiftcall)) void math_Mtx43_MakeRotation(PSEUDO_X8,
@@ -1365,7 +1364,7 @@ void game_character_CharacterObservable_CharacterObservable_lambda0_Invoke(
                 }
                 v67 = vmulq_f32(v45, vdupq_n_s32(0x42652EE1u));
                 game_108d130((void*)(&v68_.v68), v47, v48, &v73_.v73,
-                             (__int64*)&v67, v46);
+                             (__int64*)&v67, *(float*)&v46);
                 v49 = *(_QWORD*)&v68_.v69[7];
                 if (*(_QWORD*)&v68_.v69[7] != 0 &&
                     atomic_fetch_add(
@@ -1834,7 +1833,7 @@ void game_character_CharacterObservable_CharacterObservable_lambda2_Invoke(
                   v40 = (const char*)(v4 + 33);
                 }
                 game_108df10((void*)(&v107_.v107), v16, v40, v19,
-                             *(long double*)&v24);
+                             *(float*)&v24);
                 goto LABEL_83;
               }
               if ((*(_BYTE*)(v4 + 32) & 1) != 0) {

@@ -11,15 +11,14 @@ CharacterSound_1096110(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, float);
 __attribute__((swiftcall)) void
 CharacterSound_10962d0(PSEUDO_X8, __int64, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_108d130(PSEUDO_X8, __int64, const char*,
-                                             float32x4_t*, __int64*,
-                                             long double);
+                                             float32x4_t*, __int64*, float);
 __attribute__((swiftcall)) void game_108db00(PSEUDO_X8, __int64, char*,
                                              float32x4_t*, float);
 __attribute__((swiftcall)) void game_108dd30(PSEUDO_X8, __int64, const char*,
                                              float32x4_t*, float32x4_t*,
                                              int8x16_t*, long double);
 __attribute__((swiftcall)) void game_108df10(PSEUDO_X8, __int64, const char*,
-                                             int8x16_t*, long double);
+                                             int8x16_t*, float);
 __attribute__((swiftcall)) void game_108e3e0(PSEUDO_X8, __int64, char*, char*,
                                              unsigned int, char, float);
 __attribute__((swiftcall)) void game_character_10b49e0(PSEUDO_X8,
@@ -1051,7 +1050,7 @@ void game_combat_10a51c0(float32x4_t* a1, float a2)
                         COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
                     game_108d130((void*)(&f_.v206), v105, v101,
                                  (float32x4_t*)(v3 + 464), v108,
-                                 *(long double*)&v107);
+                                 *(float*)&v107);
                     v110 = LANES128(f_.v206).n128_i64[1];
                     v109 = LANES128(f_.v206).n128_u64[0];
                     if (LANES128(f_.v206).n128_u64[1] == 0) {
@@ -1127,7 +1126,7 @@ void game_combat_10a51c0(float32x4_t* a1, float a2)
                       COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
                   game_108d130((void*)(&f_.v206), v105, v101,
                                (float32x4_t*)(v3 + 464), v131,
-                               *(long double*)&v130);
+                               *(float*)&v130);
                   v133 = LANES128(f_.v206).n128_i64[1];
                   v132 = LANES128(f_.v206).n128_u64[0];
                   if (LANES128(f_.v206).n128_u64[1] != 0) {
@@ -1395,7 +1394,8 @@ void game_combat_10a51c0(float32x4_t* a1, float a2)
                         COERCE_UNSIGNED_INT((float)(-0x1.0000000000000p+0f));
                     v123 = z_;
                   }
-                  game_108df10((void*)(&v203), v121, v101, &f_.v206, v123);
+                  game_108df10((void*)(&v203), v121, v101, &f_.v206,
+                               *(float*)&v123);
                   v125 = LANES128(v203).n128_i64[1];
                   v124 = LANES128(v203).n128_u64[0];
                   if (LANES128(v203).n128_u64[1] != 0) {

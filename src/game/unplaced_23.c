@@ -18,8 +18,7 @@ __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
 __attribute__((swiftcall)) void collision_671400(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __attribute__((swiftcall)) void game_108d130(PSEUDO_X8, __int64, const char*,
-                                             float32x4_t*, __int64*,
-                                             long double);
+                                             float32x4_t*, __int64*, float);
 __attribute__((swiftcall)) void math_Quat_FromEulerianAngle(PSEUDO_X8, float*);
 __int16* game_8697c0(__int16* result, char, float);
 __int64* GameHr_cb2b00(__int64* result, __int64, __int64, unsigned __int64);
@@ -8658,7 +8657,7 @@ __attribute__((swiftcall)) void game_108e3e0(PSEUDO_X8 x8_, __int64 a1,
   v26 = (__typeof__(v26)){0};
   v27 = (__typeof__(v27)){0};
   game_108d130((void*)(a6), a1, v11, &v27, (__int64*)&v26,
-               COERCE_LONG_DOUBLE((unsigned __int128)a7));
+               COERCE_AS(float, a7));
   v23 = *(_QWORD*)*a6;
   if (v23 != 0 && *(_DWORD*)(v23 + 16) == *(_DWORD*)(*a6 + 8)) {
     GameHr_108e620(a1, a6, v10, v9, a5 & 1);

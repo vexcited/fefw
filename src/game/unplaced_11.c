@@ -19,7 +19,7 @@ __attribute__((swiftcall)) void Quat_624bc0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void TransporterConst_89bd90(PSEUDO_X8, _QWORD,
                                                         _QWORD, _QWORD);
 __attribute__((swiftcall)) void
-game_108d130(PSEUDO_X8, __int64, char*, float32x4_t*, __int64*, long double);
+game_108d130(PSEUDO_X8, __int64, char*, float32x4_t*, __int64*, float);
 __attribute__((swiftcall)) void game_f31080(PSEUDO_X8, __int64, unsigned int,
                                             float32x4_t*, __int128*);
 __attribute__((swiftcall)) void game_hub_d6fba0(PSEUDO_X8, __int64, __int64,
@@ -1666,7 +1666,7 @@ __attribute__((swiftcall)) void game_108dd30(PSEUDO_X8 x8_, __int64 a1,
                                              long double a7);
 __attribute__((swiftcall)) void game_108df10(PSEUDO_X8 x8_, __int64 a1,
                                              char* a2, int8x16_t* a3,
-                                             long double a5);
+                                             float a5);
 __attribute__((swiftcall)) void
 game_108e100(PSEUDO_X8 x8_, __int64 a1, char* a2, const char* a3, float a5);
 float game_109d070();
@@ -4990,12 +4990,12 @@ __attribute__((swiftcall)) void game_108dd30(PSEUDO_X8 x8_, __int64 a1,
     LANES128(v24).n128_u64[1] = LANES128(v26).n128_u32[2];
     v31 = v24;
   }
-  game_108d130((void*)(a6), a1, a2, a3, (__int64*)&v31, a7);
+  game_108d130((void*)(a6), a1, a2, a3, (__int64*)&v31, *(float*)&a7);
 }
 
 __attribute__((swiftcall)) void
 
-game_108df10(PSEUDO_X8 x8_, __int64 a1, char* a2, int8x16_t* a3, long double a5)
+game_108df10(PSEUDO_X8 x8_, __int64 a1, char* a2, int8x16_t* a3, float a5)
 {
   _QWORD* a4 = (_QWORD*)PSEUDO_X8_VALUE(x8_);
   float32x4_t v5;
@@ -5017,6 +5017,7 @@ game_108df10(PSEUDO_X8 x8_, __int64 a1, char* a2, int8x16_t* a3, long double a5)
   long double v21;
   float32x4_t v22;
   double v23;
+  long double v33;
   float32x4_t v24;
   unsigned __int32 v25;
   long double v26;
@@ -5046,7 +5047,7 @@ game_108df10(PSEUDO_X8 x8_, __int64 a1, char* a2, int8x16_t* a3, long double a5)
     v8 = a4;
     v9 = a1;
     v10 = a2;
-    v11 = LODWORD(a5);
+    v11 = COERCE_AS(int, a5);
     math_622450((void*)(v31), &v29, &v28, &v27);
     Quat_624bc0((void*)(&v30), (__int64)v31);
     v12 = vmulq_f32(v30, COERCE_AS(float32x4_t, GameData_1a829d0));
@@ -5100,16 +5101,16 @@ game_108df10(PSEUDO_X8 x8_, __int64 a1, char* a2, int8x16_t* a3, long double a5)
         (float)(vmuls_lane_f32(
             LANES128(v30).n128_f32[0],
             COERCE_AS(float32x2_t, LANES128(v30).n128_u64[0]), 1))));
-    a5 = atan2((float)(*(float*)&v21 + (float)(LANES128(v30).n128_f32[2] *
-                                               LANES128(v30).n128_f32[3])) +
-                   (float)(*(float*)&v21 + (float)(LANES128(v30).n128_f32[2] *
-                                                   LANES128(v30).n128_f32[3])),
-               (v16 + vmuls_lane_f32(LANES128(v30).n128_f32[2], v30, 2)) *
-                       -0x1.0000000000000p+1 +
-                   0x1.0000000000000p+0);
+    v33 = atan2((float)(*(float*)&v21 + (float)(LANES128(v30).n128_f32[2] *
+                                                LANES128(v30).n128_f32[3])) +
+                    (float)(*(float*)&v21 + (float)(LANES128(v30).n128_f32[2] *
+                                                    LANES128(v30).n128_f32[3])),
+                (v16 + vmuls_lane_f32(LANES128(v30).n128_f32[2], v30, 2)) *
+                        -0x1.0000000000000p+1 +
+                    0x1.0000000000000p+0);
     v22 = *(float32x4_t*)&v26;
-    v23 = *(double*)&a5;
-    a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v11));
+    v23 = *(double*)&v33;
+    a5 = COERCE_AS(float, v11);
     a4 = v8;
     a1 = v9;
     a2 = v10;
@@ -5294,7 +5295,7 @@ LABEL_11:
   v42 = v32;
   PSEUDO_LOW_LANE128(v32, n128_f32, a5);
   game_108d130((void*)(a4), a1, a2, &v35_.v35, (__int64*)&v42,
-               *(long double*)&v32);
+               *(float*)&v32);
 }
 
 float game_109d070()
