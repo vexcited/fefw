@@ -47421,7 +47421,7 @@ f70d40,124,verified,src/game/proc/plain_procs.cpp,_ZN4game4menu12_GLOBAL__N_125S
 f70dc0,344,verified,src/game/unnamed/b013_2.c,GameHr_f70dc0
 f70f20,172,verified,src/game/hub/map_division.c,MapDivision_Destructor
 f70fd0,216,verified,src/game/hub/map_division.c,MapDivision_DeletingDestructor
-f710c0,2304,disputed,src/game/hub/unplaced_2.c,game_hub_f710c0
+f710c0,2296,disputed,src/game/hub/unplaced_2.c,game_hub_f710c0
 f71a70,148,verified,src/game/hub/unplaced_2.c,game_hub_f71a70
 f71cb0,144,verified,src/game/hub/unplaced_15.c,game_hub_f71cb0
 f71d40,640,verified,src/game/unnamed/e005_0.c,GameHr_f71d40
