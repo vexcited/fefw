@@ -2316,7 +2316,7 @@ LABEL_161:
   v141 = *(_QWORD*)(v139 + 56);
   if (v141 == 0) {
     v142 = *(_QWORD*)(*(_QWORD*)(v140 + 8) + 168LL);
-    if (!(v138 > 0.0)) {
+    if (v138 <= 0.0) {
       goto LABEL_221;
     }
     goto LABEL_212;
@@ -2328,7 +2328,7 @@ LABEL_161:
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v141 + 16LL))(v141);
     std___1___shared_weak_count___release_weak(v141);
-    if (!(v138 > 0.0)) {
+    if (v138 <= 0.0) {
       goto LABEL_221;
     }
   LABEL_212:
