@@ -25608,7 +25608,7 @@ __attribute__((swiftcall)) void game_113f5c0(PSEUDO_X8 x8_, unsigned __int8* a1,
                 COERCE_AS(__typeof__(v61), PSEUDO_REGISTER(float, "s0", "=w"));
             if (*(_BYTE*)v83_.v83 != 0) {
               if (*(_BYTE*)v83_.v83 == 102) {
-                if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v83_.v83) != 0) {
+                if (*((_BYTE*)v83_.v83 + 1) != 0) {
                   v37 = 0x0.0p+0f;
                 }
               }
@@ -25649,7 +25649,7 @@ __attribute__((swiftcall)) void game_113f5c0(PSEUDO_X8 x8_, unsigned __int8* a1,
                 COERCE_AS(__typeof__(v61), PSEUDO_REGISTER(float, "s0", "=w"));
             if (*(_BYTE*)v83_.v83 != 0) {
               if (*(_BYTE*)v83_.v83 == 102) {
-                if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v83_.v83) != 0) {
+                if (*((_BYTE*)v83_.v83 + 1) != 0) {
                   v7 = 0x0.0p+0f;
                 }
               }

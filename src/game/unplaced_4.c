@@ -5422,7 +5422,7 @@ bool game_f86d10(__int64 a1, __int64* a2, char a3)
         goto LABEL_12;
       }
       if (*(_BYTE*)v16 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v16) != 0) {
+        if (*((_BYTE*)v16 + 1) != 0) {
           v9 = 0.5f;
         }
       LABEL_12:
@@ -5516,7 +5516,7 @@ bool game_f86e80(__int64 a1, __int64* a2, char a3)
         goto LABEL_16;
       }
       if (*v12 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v12) != 0) {
+        if (*((_BYTE*)(_QWORD)v12 + 1) != 0) {
           v9 = 0.5f;
         }
         goto LABEL_12;
@@ -5578,7 +5578,7 @@ bool game_f86f50(__int64 a1, __int64* a2, char a3)
       goto LABEL_14;
     }
     if (*v14 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v14) != 0) {
+      if (*((_BYTE*)(_QWORD)v14 + 1) != 0) {
         v9 = 0.5f;
       }
       goto LABEL_14;

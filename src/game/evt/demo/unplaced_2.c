@@ -119,7 +119,7 @@ __int64 game_evt_demo_115d330(__int64 a1, long double a2, double a3, double a4,
     v17 = strtof(v16, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v17 = 1.0;
         }
       }
@@ -150,7 +150,7 @@ __int64 game_evt_demo_115d330(__int64 a1, long double a2, double a3, double a4,
     v12 = strtof(v22, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v12 = 1.0;
         }
       }
@@ -180,7 +180,7 @@ __int64 game_evt_demo_115d330(__int64 a1, long double a2, double a3, double a4,
       goto LABEL_48;
     }
     if (*v80 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+      if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
         v28 = 1.0;
       }
       goto LABEL_48;
@@ -241,7 +241,7 @@ LABEL_48:
     v36 = strtof(v35, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v36 = 0.0;
         }
       }
@@ -273,7 +273,7 @@ LABEL_48:
     v43 = strtof(v42, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v43 = 0.5;
         }
       }
@@ -304,7 +304,7 @@ LABEL_48:
     v39 = strtof(v48, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v39 = 0.5;
         }
       }
@@ -333,7 +333,7 @@ LABEL_48:
     v55 = strtof(v54, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v55 = 0.5;
         }
       }
@@ -366,7 +366,7 @@ LABEL_48:
     v61 = strtof(v60, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v61 = 0x1.99999a0000000p-3;
         }
       }
@@ -400,7 +400,7 @@ LABEL_48:
     v67 = strtof(v66, &v80);
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           v67 = 0x1.6800000000000p+6;
         }
       }
@@ -436,7 +436,7 @@ LABEL_48:
             strtof(v72, &v80))));
     if (*v80 != 0) {
       if (*v80 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v80) != 0) {
+        if (*((_BYTE*)(_QWORD)v80 + 1) != 0) {
           a8 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
               unsigned int, (float)(0.0)));
         }
@@ -533,7 +533,7 @@ __int64 game_evt_demo_115de00(__int64 a1, long double a2, double a3,
     v12 = strtof(v11, &v50);
     if (*v50 != 0) {
       if (*v50 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
+        if (*((_BYTE*)(_QWORD)v50 + 1) != 0) {
           v12 = 10.0;
         }
       }
@@ -564,7 +564,7 @@ __int64 game_evt_demo_115de00(__int64 a1, long double a2, double a3,
     v18 = strtof(v17, &v50);
     if (*v50 != 0) {
       if (*v50 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
+        if (*((_BYTE*)(_QWORD)v50 + 1) != 0) {
           v18 = 0x1.f400000000000p+9;
         }
       }
@@ -596,7 +596,7 @@ __int64 game_evt_demo_115de00(__int64 a1, long double a2, double a3,
     v25 = strtof(v24, &v50);
     if (*v50 != 0) {
       if (*v50 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
+        if (*((_BYTE*)(_QWORD)v50 + 1) != 0) {
           v25 = 1.0;
         }
       }
@@ -627,7 +627,7 @@ __int64 game_evt_demo_115de00(__int64 a1, long double a2, double a3,
     v21 = strtof(v30, &v50);
     if (*v50 != 0) {
       if (*v50 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
+        if (*((_BYTE*)(_QWORD)v50 + 1) != 0) {
           v21 = 1.0;
         }
       }
@@ -657,7 +657,7 @@ __int64 game_evt_demo_115de00(__int64 a1, long double a2, double a3,
       goto LABEL_76;
     }
     if (*v50 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
+      if (*((_BYTE*)(_QWORD)v50 + 1) != 0) {
         v36 = 1.0;
       }
       goto LABEL_76;
@@ -726,7 +726,7 @@ LABEL_76:
             strtof(v44, &v50))));
     if (*v50 != 0) {
       if (*v50 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v50) != 0) {
+        if (*((_BYTE*)(_QWORD)v50 + 1) != 0) {
           a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
               unsigned int, (float)(0.0)));
         }

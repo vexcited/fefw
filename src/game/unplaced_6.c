@@ -648,7 +648,7 @@ __int64 game_113aaa0(__int64 a1, __int64* a2)
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w"));
     if (*(_BYTE*)v19[0] != 0) {
       if (*(_BYTE*)v19[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v19[0]) != 0) {
+        if (*((_BYTE*)v19[0] + 1) != 0) {
           v11 = 0x1.0000000000000p+0f;
         }
       }
@@ -748,7 +748,7 @@ __int64 game_113ac00(__int64 a1, __int64* a2)
     v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w"));
     if (*(_BYTE*)v19[0] != 0) {
       if (*(_BYTE*)v19[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v19[0]) != 0) {
+        if (*((_BYTE*)v19[0] + 1) != 0) {
           v11 = 0x1.0000000000000p+0f;
         }
       }
@@ -1206,7 +1206,7 @@ float game_113c060(unsigned __int8* a1)
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     if (*v25 != 0) {
       if (*v25 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v25) != 0) {
+        if (*((_BYTE*)(_QWORD)v25 + 1) != 0) {
           result = 0x1.f400000000000p+8f;
         }
       }

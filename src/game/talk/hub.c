@@ -325,7 +325,7 @@ bool Hub_1197e80(__int64 a1, __int64* a2)
       goto LABEL_22;
     }
     if (*v38_.v38 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v38_.v38) != 0) {
+      if (*((_BYTE*)(_QWORD)v38_.v38 + 1) != 0) {
         v16 = -0x1.0000000000000p+0f;
       }
     LABEL_22:
@@ -621,7 +621,7 @@ __int64 Hub_11982c0(__int64 a1, __int64* a2)
       goto LABEL_22;
     }
     if (*v35_.v35 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v35_.v35) != 0) {
+      if (*((_BYTE*)(_QWORD)v35_.v35 + 1) != 0) {
         v16 = -0x1.0000000000000p+0f;
       }
     LABEL_22:
@@ -873,7 +873,7 @@ __int64 Hub_11988e0(__int64 a1, __int64* a2)
   v14 = strtof_alt1(v13, (__int64)&v51_.v51);
   if (*v51_.v51 != 0) {
     if (*v51_.v51 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v51_.v51) != 0) {
+      if (*((_BYTE*)(_QWORD)v51_.v51 + 1) != 0) {
         v14 = 0x1.0000000000000p+0f;
       }
     }
@@ -1149,7 +1149,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
     v11 = strtof_alt1(v10, (__int64)v76_.v76);
     if (*(_BYTE*)v76_.v76[0] != 0) {
       if (*(_BYTE*)v76_.v76[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+        if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
           v11 = 0x0.0p+0f;
         }
       }
@@ -1181,7 +1181,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
     v2 = strtof_alt1(v16, (__int64)v76_.v76);
     if (*(_BYTE*)v76_.v76[0] != 0) {
       if (*(_BYTE*)v76_.v76[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+        if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
           v2 = 0x0.0p+0f;
         }
       }
@@ -1211,7 +1211,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
     v23 = strtof_alt1(v22, (__int64)v76_.v76);
     if (*(_BYTE*)v76_.v76[0] != 0) {
       if (*(_BYTE*)v76_.v76[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+        if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
           v23 = 0x0.0p+0f;
         }
       }
@@ -1243,7 +1243,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
     v19 = strtof_alt1(v28, (__int64)v76_.v76);
     if (*(_BYTE*)v76_.v76[0] != 0) {
       if (*(_BYTE*)v76_.v76[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+        if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
           v19 = 0x0.0p+0f;
         }
       }
@@ -1273,7 +1273,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
     v35 = strtof_alt1(v34, (__int64)v76_.v76);
     if (*(_BYTE*)v76_.v76[0] != 0) {
       if (*(_BYTE*)v76_.v76[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+        if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
           v35 = 0x0.0p+0f;
         }
       }
@@ -1305,7 +1305,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
     v31 = strtof_alt1(v40, (__int64)v76_.v76);
     if (*(_BYTE*)v76_.v76[0] != 0) {
       if (*(_BYTE*)v76_.v76[0] == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+        if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
           v31 = 0x0.0p+0f;
         }
       }
@@ -1336,7 +1336,7 @@ __int64 game_talk_Hub_ChangeCamera(_QWORD* a1, __int64* a2)
       goto LABEL_94;
     }
     if (*(_BYTE*)v76_.v76[0] == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v76_.v76[0]) != 0) {
+      if (*((_BYTE*)v76_.v76[0] + 1) != 0) {
         v46 = 0x0.0p+0f;
       }
     LABEL_94:
@@ -1514,7 +1514,7 @@ __int64 Hub_1199260(__int64 a1, __int64* a2)
       goto LABEL_13;
     }
     if (*v22_.v22 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v22_.v22) != 0) {
+      if (*((_BYTE*)(_QWORD)v22_.v22 + 1) != 0) {
         v9 = 0.0f;
       }
     LABEL_13:
@@ -1864,7 +1864,7 @@ bool Hub_11998d0(long double a1, __int64 a2, __int64* a3, char a4)
         goto LABEL_16;
       }
       if (*v13 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v13) != 0) {
+        if (*((_BYTE*)(_QWORD)v13 + 1) != 0) {
           a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
               unsigned int, (float)(0.5)));
         }

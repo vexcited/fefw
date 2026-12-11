@@ -102,7 +102,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     v13 = strtof_plt(v12, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
+        if (*((_BYTE*)(_QWORD)v40 + 1) != 0) {
           v13 = 0x0.0p+0f;
         }
       }
@@ -133,7 +133,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     v9 = strtof_plt(v18, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
+        if (*((_BYTE*)(_QWORD)v40 + 1) != 0) {
           v9 = 0x0.0p+0f;
         }
       }
@@ -162,7 +162,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     v25 = strtof_plt(v24, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
+        if (*((_BYTE*)(_QWORD)v40 + 1) != 0) {
           v25 = 0x0.0p+0f;
         }
       }
@@ -188,7 +188,7 @@ __int64* game_evt_demo_1156100(__int64 a1)
     v21 = strtof_plt(v30, (__int64)&v40);
     if (*v40 != 0) {
       if (*v40 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v40) != 0) {
+        if (*((_BYTE*)(_QWORD)v40 + 1) != 0) {
           v21 = 0x0.0p+0f;
         }
       }

@@ -1844,7 +1844,7 @@ __attribute__((swiftcall)) void game_facility_140a6e0(PSEUDO_X8 x8_,
       v37 = strtof_alt2(v36, (__int64)&v66);
       if (*v66 != 0) {
         if (*v66 == 102) {
-          if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v66) != 0) {
+          if (*((_BYTE*)(_QWORD)v66 + 1) != 0) {
             v37 = 0x1.0000000000000p+0f;
           }
         }
@@ -1876,7 +1876,7 @@ __attribute__((swiftcall)) void game_facility_140a6e0(PSEUDO_X8 x8_,
       v44 = strtof_alt2(v43, (__int64)&v66);
       if (*v66 != 0) {
         if (*v66 == 102) {
-          if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v66) != 0) {
+          if (*((_BYTE*)(_QWORD)v66 + 1) != 0) {
             v44 = -0x1.0000000000000p+0f;
           }
         }
@@ -1907,7 +1907,7 @@ __attribute__((swiftcall)) void game_facility_140a6e0(PSEUDO_X8 x8_,
       v40 = strtof_alt2(v49, (__int64)&v66);
       if (*v66 != 0) {
         if (*v66 == 102) {
-          if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v66) != 0) {
+          if (*((_BYTE*)(_QWORD)v66 + 1) != 0) {
             v40 = -0x1.0000000000000p+0f;
           }
         }
@@ -6886,7 +6886,7 @@ __int64 game_facility_1499450(__int64* a1, __int64 a2, long double a3)
   strtof_alt1(v9, &v11);
   if (*v11 != 0) {
     if (*v11 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v11) != 0) {
+      if (*((_BYTE*)(_QWORD)v11 + 1) != 0) {
         a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
             unsigned int, (float)(0.0)));
       }

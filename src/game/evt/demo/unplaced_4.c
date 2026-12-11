@@ -210,7 +210,7 @@ __int64 game_evt_demo_1156900(__int64 a1)
     v14 = strtof(v13, (__int64)&v71_.v71);
     if (*(_BYTE*)v71_.v71 != 0) {
       if (*(_BYTE*)v71_.v71 == 102) {
-        if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v71_.v71) != 0) {
+        if (*((_BYTE*)v71_.v71 + 1) != 0) {
           v14 = 0x1.0000000000000p+0f;
         }
       }
@@ -243,7 +243,7 @@ __int64 game_evt_demo_1156900(__int64 a1)
       goto LABEL_36;
     }
     if (*(_BYTE*)v71_.v71 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + v71_.v71) != 0) {
+      if (*((_BYTE*)v71_.v71 + 1) != 0) {
         v20 = 0x0.0p+0f;
       }
     LABEL_36:
@@ -571,7 +571,7 @@ __int64* game_evt_demo_115b9e0(__int64 a1)
       goto LABEL_24;
     }
     if (*v19 == 102) {
-      if (*((_BYTE*)((_UNKNOWN*)0x0LL) + (_QWORD)v19) != 0) {
+      if (*((_BYTE*)(_QWORD)v19 + 1) != 0) {
         v12 = 0x0.0p+0f;
       }
     LABEL_24:
