@@ -19,7 +19,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
 unsigned __int8 game_bcfba0(float32x4_t*);
-void Model_a64140(__int64, long double);
+void Model_a64140(__int64);
 __int64 VATModelEmitter_Unknown3(__int64 a1);
 
 __int64 VATModelEmitter_Unknown3(__int64 a1)
@@ -75,9 +75,7 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
   if ((*(_BYTE*)(a1 + 466) & 1) != 0) {
     return 1;
   }
-  // q0 left by the call goes on to Model_a64140 when the flag is clear.
-  v6 = game_bcfba0((float32x4_t*)a1),
-  v5 = COERCE_AS(float32x4_t, PSEUDO_REGISTER(__n128, "v0", "=w"));
+  v6 = game_bcfba0((float32x4_t*)a1);
   if ((v6 & 1) != 0) {
     v7 = **(float32x4_t***)(a1 + 472);
     v8 = vsubq_f32(v7[27], *(float32x4_t*)(a1 + 64));
@@ -157,7 +155,7 @@ __int64 VATModelEmitter_Unknown3(__int64 a1)
   }
   v16 = *(_QWORD*)(a1 + 472);
   v17 = *(float*)(*(_QWORD*)(a1 + 224) + 16LL);
-  Model_a64140(*(_QWORD*)v16, *(long double*)&v5),
+  Model_a64140(*(_QWORD*)v16),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if ((*(_BYTE*)(v16 + 32) & 1) == 0) {

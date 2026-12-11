@@ -105,7 +105,7 @@ void __attribute__((noreturn)) String_60a250(_QWORD);
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 __int64 Model_a61a80(__int64 a1, _QWORD* a2);
-__int64 Model_a64140(__int64 result, long double a2);
+__int64 Model_a64140(__int64 result);
 void Model_a64b80(__int64 a1, long double a2);
 __int64 g3d_Model_CollectElements(__int64 result, __int64 a2, __int64 a3,
                                   _QWORD* a4);
@@ -2619,8 +2619,9 @@ LABEL_109:
   }
 }
 
-__int64 Model_a64140(__int64 result, long double a2)
+__int64 Model_a64140(__int64 result)
 {
+  long double a2;
   __int64 v2;
   __int64 v3;
   __int64 v4;

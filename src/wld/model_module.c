@@ -26,7 +26,7 @@ extern _UNKNOWN* GameData_212c2a0;
 extern __int128 GameData_1a82ea0;
 extern __int128 GameData_1a82f20;
 long double _Z15GameStub_5e3aa0m(_QWORD, _QWORD);
-void Model_a64140(__int64, long double);
+void Model_a64140(__int64);
 void Model_a64b80(__int64, long double);
 void ModelModule_Unknown6(__int64 a1, long double a2);
 _QWORD*
@@ -269,7 +269,7 @@ void ModelModule_Unknown6(__int64 a1, long double a2)
       if (LANES128(v7[7]).n128_u8[1] == 1) {
         LANES128(v7[26]).n128_u8[2] = 1;
       }
-      Model_a64140(LANES128(v7[8]).n128_i64[0], a2);
+      Model_a64140(LANES128(v7[8]).n128_i64[0]);
       v8 = (float32x4_t*)LANES128(v7[8]).n128_u64[0];
       if (LANES128(v7[8]).n128_i32[2] < 1) {
         v9 = COERCE_AS(float32x4_t, GameData_1a82f20);
@@ -395,7 +395,7 @@ void ModelModule_Unknown6(__int64 a1, long double a2)
     if (v34 != 0) {
       *(_DWORD*)(v34 + 36) = v33;
     }
-    Model_a64140(*(_QWORD*)(a1 + 24), v25);
+    Model_a64140(*(_QWORD*)(a1 + 24));
   }
   v36 = *(unsigned __int8*)(a1 + 20);
   if (((*(_QWORD*)(a1 + 32) != 0) | *(_BYTE*)(a1 + 169) & 1) != 0) {

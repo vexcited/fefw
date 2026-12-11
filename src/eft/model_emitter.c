@@ -20,9 +20,9 @@ __int64
 ModelEmitter_Unknown2_alt1(__int64 a1,
                            __int64* a2) __asm__("ModelEmitter_Unknown2");
 _QWORD* GameHr_a6df00(__int64);
-__int64 Model_a64140(__int64 result, long double);
+__int64 Model_a64140(__int64 result);
 extern __int64 (*eft_ClampCurve_ptr)();
-__int64 ModelEmitter_14a5a10(__int64 a1, long double a2);
+__int64 ModelEmitter_14a5a10(__int64 a1);
 _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
 unsigned __int8 game_bcfba0(float32x4_t*);
 __int64 ModelEmitter_Unknown3(float32x4_t* a1);
@@ -56,10 +56,11 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void ModelEmitter_Unknown2(__int64 a1, __int64* a2);
 __int64 GameHr_14a5be0(__int64*);
 
-__int64 ModelEmitter_14a5a10(__int64 a1, long double a2)
+__int64 ModelEmitter_14a5a10(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  long double a2;
   __int64 result;
   __int64 v3;
   __int64 v5;
@@ -137,7 +138,7 @@ __int64 ModelEmitter_14a5a10(__int64 a1, long double a2)
     }
     *(_BYTE*)(*(_QWORD*)a1 + 504LL) = 1;
   }
-  Model_a64140(*(_QWORD*)a1, a2);
+  Model_a64140(*(_QWORD*)a1);
   v22 = *(_QWORD*)(a1 + 40);
   result = true;
   if (v22 != *(_QWORD*)(a1 + 48)) {
@@ -648,10 +649,7 @@ __int64 ModelEmitter_Unknown3(float32x4_t* a1)
   } while (v8 != v9);
   if ((LANES128(a1[29]).n128_u8[2] & 1) == 0) {
   LABEL_33:
-    // q0 left by the call goes on to ModelEmitter_14a5a10.
-    v11 = game_bcfba0(a1),
-    *(float32x4_t*)&a2 =
-        COERCE_AS(float32x4_t, PSEUDO_REGISTER(__n128, "v0", "=w"));
+    v11 = game_bcfba0(a1);
     v12 = v11;
     a1 = v7;
     if ((v12 & 1) != 0) {
@@ -717,7 +715,7 @@ __int64 ModelEmitter_Unknown3(float32x4_t* a1)
       }
     }
   }
-  if ((ModelEmitter_14a5a10(LANES128(a1[29]).n128_i64[1], a2) & 1) != 0) {
+  if ((ModelEmitter_14a5a10(LANES128(a1[29]).n128_i64[1]) & 1) != 0) {
     v22 = LANES128(v7[29]).n128_u64[1];
     v23 = LANES128(v7[13]).n128_f32[3];
     v24 = *(float*)(v22 + 412);

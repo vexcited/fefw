@@ -31416,7 +31416,7 @@ a61a80,2484,verified,src/g3d/model.c,Model_a61a80
 a636e0,240,verified,src/g3d/model.c,Model_a636e0
 a63800,1708,verified,src/g3d/model.c,Model_Destructor
 a640f0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xa640f0
-a64140,2580,disputed,src/g3d/model.c,Model_a64140
+a64140,2016,disputed,src/g3d/model.c,Model_a64140
 a64b80,556,verified,src/g3d/model.c,Model_a64b80
 a64dc0,304,verified,src/g3d/model.c,Model_Unknown2
 a64f20,248,verified,src/g3d/model.c,Model_Unknown3
@@ -31695,7 +31695,7 @@ a7e300,404,verified,src/game/unnamed/b009_0.c,GameHr_a7e300
 a7e4a0,508,verified,src/game/unnamed/b009_0.c,GameHr_a7e4a0
 a7e6b0,688,verified,src/wld/model_module.c,ModelModule_Destructor
 a7e990,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xa7e990
-a7e9e0,900,disputed,src/wld/model_module.c,ModelModule_Unknown6
+a7e9e0,908,verified,src/wld/model_module.c,ModelModule_Unknown6
 a7ed80,892,verified,src/wld/model_module.c,ModelModule_Unknown7
 a7f120,24,verified,src/wld/modules.cpp,_ZN3wld11ModelModule9Unknown09Ev
 a7f140,320,verified,src/wld/model_module.c,wld_a7f140
@@ -65030,14 +65030,14 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14a52c0,304,verified,src/game/templates/unplaced_3.c,game_templates_14a52c0
 14a5400,1404,verified,src/game/templates/unplaced_4.c,game_templates_14a5400
 14a59c0,64,verified,src/game/unnamed/b019_1.c,GameHr_14a59c0
-14a5a10,452,disputed,src/eft/model_emitter.c,ModelEmitter_14a5a10
+14a5a10,452,verified,src/eft/model_emitter.c,ModelEmitter_14a5a10
 14a5be0,392,verified,src/game/unnamed/b019_1.c,GameHr_14a5be0
 14a5d90,144,verified,src/eft/model_emitter.cpp,_ZN3eft12ModelEmitterD2Ev
 14a5e20,188,verified,src/eft/model_emitter.cpp,_ZN3eft12ModelEmitterD0Ev
 14a5ee0,1372,verified,src/eft/model_emitter.c,ModelEmitter_Unknown2
 14a64e0,36,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter9Unknown07Ev
 14a6510,188,verified,src/eft/model_emitter.cpp,_ZN3eft12ModelEmitter9Unknown08Ev
-14a65e0,620,disputed,src/eft/model_emitter.c,ModelEmitter_Unknown3
+14a65e0,700,verified,src/eft/model_emitter.c,ModelEmitter_Unknown3
 14a68b0,40,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter4HideEv
 14a68e0,40,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter4ShowEv
 14a6910,8,verified,src/eft/emitter.cpp,_ZN3eft12ModelEmitter9Unknown12Ev
