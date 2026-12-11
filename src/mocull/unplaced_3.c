@@ -316,14 +316,14 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
   float32x4_t v307;
   float32x4_t v308;
   int64x2_t v309;
-  _QWORD v310[194];
-  _QWORD v311[2];
-  _QWORD v312[30];
-  struct {
-    int v313;
-    int v314;
-  } v313_;
-  _BYTE v315[12];
+  // One frame record from sp+0x250: a lane spill that runs on into the
+  // vertex array, the two 128 byte clip polygons and the 5 clip masks.
+  struct __attribute__((packed, aligned(16))) {
+    _QWORD v310[194];
+    char gap1552_[12];
+    _QWORD v311[32];
+    int v313[5];
+  } v310_;
 
   v282 = a12 / 3;
   if ((int)(a12 / 3) >= 1) {
@@ -362,7 +362,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
           v283 = v34;
         }
         else {
-          v62 = (unsigned __int32*)&v310[6 * v34 + 3] + 1;
+          v62 = (unsigned __int32*)&v310_.v310[6 * v34 + 3] + 1;
           v63 = v62 + 10;
           v64 = v62 + 11;
           LANES128(a8).n128_u32[0] = *v62;
@@ -381,7 +381,9 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
           if (v60 == 1) {
             goto LABEL_24;
           }
-          v66 = (unsigned __int32*)&v310[2 * (unsigned int)(3 * v65) + 3] + 1;
+          v66 =
+              (unsigned __int32*)&v310_.v310[2 * (unsigned int)(3 * v65) + 3] +
+              1;
           v67 = v66 + 10;
           v68 = v66 + 11;
           LANES128(a8).n128_u32[1] = *v66;
@@ -400,7 +402,9 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
           if (v60 == 2) {
             goto LABEL_24;
           }
-          v69 = (unsigned __int32*)&v310[2 * (unsigned int)(3 * v65) + 3] + 1;
+          v69 =
+              (unsigned __int32*)&v310_.v310[2 * (unsigned int)(3 * v65) + 3] +
+              1;
           v70 = v69 + 10;
           v71 = v69 + 11;
           LANES128(a8).n128_u32[2] = *v69;
@@ -421,7 +425,9 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             v283 = v65;
           }
           else {
-            v75 = (unsigned __int32*)&v310[2 * (unsigned int)(3 * v65) + 3] + 1;
+            v75 = (unsigned __int32*)&v310_
+                      .v310[2 * (unsigned int)(3 * v65) + 3] +
+                  1;
             LANES128(a8).n128_u32[3] = *v75;
             LANES128(a9).n128_u32[3] = v75[1];
             LANES128(v19).n128_u32[3] = v75[2];
@@ -632,7 +638,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
         goto LABEL_148;
       }
       v88 = 0;
-      v313_.v313 = 0;
+      v310_.v313[0] = 0;
       v89 = v73;
       if ((v36 & 1) != 0) {
         LANES128(v32).n128_u32[0] = LANES128(a15[9]).n128_u32[0];
@@ -649,9 +655,9 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
               ~vaddvq_s32(vandq_s8(vcgezq_s32(v94),
                                    COERCE_AS(int8x16_t, GameData_1a830a0)));
         v89 = v73 & ~LANES128(v32).n128_u32[0];
-        v313_.v313 = v88;
+        v310_.v313[0] = v88;
       }
-      v313_.v314 = 0;
+      v310_.v313[1] = 0;
       if ((v36 & 2) != 0) {
         v96 = vaddq_f32(v24, v27);
         v97 = vaddq_f32(v28, v31);
@@ -664,12 +670,12 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
         v95 = ~LANES128(v32).n128_u32[0] &
               ~vaddvq_s32(vandq_s8(vcgezq_s32(v99),
                                    COERCE_AS(int8x16_t, GameData_1a830a0)));
-        v313_.v314 = v95;
+        v310_.v313[1] = v95;
       }
       else {
         v95 = 0;
       }
-      *(_DWORD*)v315 = 0;
+      v310_.v313[2] = 0;
       if ((v36 & 4) != 0) {
         v111 = vsubq_f32(v27, v24);
         v112 = vsubq_f32(v31, v28);
@@ -682,7 +688,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
         v100 = ~LANES128(v32).n128_u32[0] &
                ~vaddvq_s32(vandq_s8(vcgezq_s32(v114),
                                     COERCE_AS(int8x16_t, GameData_1a830a0)));
-        *(_QWORD*)v315 = v100;
+        *(_QWORD*)&v310_.v313[2] = v100;
         if ((v36 & 8) != 0) {
         LABEL_51:
           v101 = vaddq_f32(v25, v27);
@@ -696,7 +702,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
           v105 = ~LANES128(v32).n128_u32[0] &
                  ~vaddvq_s32(vandq_s8(vcgezq_s32(v104),
                                       COERCE_AS(int8x16_t, GameData_1a830a0)));
-          *(_QWORD*)&v315[4] = v105;
+          *(_QWORD*)&v310_.v313[3] = v105;
           if ((v36 & 0x10) != 0) {
             goto LABEL_52;
           }
@@ -705,13 +711,13 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
       }
       else {
         v100 = 0;
-        *(_DWORD*)&v315[4] = 0;
+        v310_.v313[3] = 0;
         if ((v36 & 8) != 0) {
           goto LABEL_51;
         }
       }
       v105 = 0;
-      *(_DWORD*)&v315[8] = 0;
+      v310_.v313[4] = 0;
       if ((v36 & 0x10) != 0) {
       LABEL_52:
         v106 = vsubq_f32(v27, v25);
@@ -725,7 +731,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
         v110 = ~LANES128(v32).n128_u32[0] &
                ~vaddvq_s32(vandq_s8(vcgezq_s32(v109),
                                     COERCE_AS(int8x16_t, GameData_1a830a0)));
-        *(_DWORD*)&v315[8] = v110;
+        v310_.v313[4] = v110;
         goto LABEL_56;
       }
     LABEL_55:
@@ -744,18 +750,18 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             v117 = 0;
             v118 = 0;
             v309 = a9;
-            *(int64x2_t*)v310 = a8;
+            *(int64x2_t*)v310_.v310 = a8;
             {
               __typeof__(v119) z_ = (__typeof__(v119)){0};
-              LODWORD(z_) =
-                  *(_DWORD*)((unsigned __int64)v310 & 0xFFFFFFFFFFFFFFF3LL |
-                             (4LL * (v116 & 3)));
+              LODWORD(z_) = *(_DWORD*)((unsigned __int64)v310_.v310 &
+                                           0xFFFFFFFFFFFFFFF3LL |
+                                       (4LL * (v116 & 3)));
               v119 = z_;
             }
             HIDWORD(v119) =
                 *(_DWORD*)((unsigned __int64)&v309 & 0xFFFFFFFFFFFFFFF3LL |
                            (4LL * (v116 & 3)));
-            v311[0] = v119;
+            v310_.v311[0] = v119;
             {
               __typeof__(v119) z_ = (__typeof__(v119)){0};
               LODWORD(z_) =
@@ -766,7 +772,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             HIDWORD(v119) =
                 *(_DWORD*)((unsigned __int64)&v307 & 0xFFFFFFFFFFFFFFF3LL |
                            (4LL * (v116 & 3)));
-            v311[1] = v119;
+            v310_.v311[1] = v119;
             v303 = v27;
             v304 = v26;
             v305 = v25;
@@ -781,7 +787,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             HIDWORD(v119) =
                 *(_DWORD*)((unsigned __int64)&v305 & 0xFFFFFFFFFFFFFFF3LL |
                            (4LL * (v116 & 3)));
-            v312[0] = v119;
+            v310_.v311[2] = v119;
             {
               __typeof__(v119) z_ = (__typeof__(v119)){0};
               LODWORD(z_) =
@@ -792,7 +798,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             HIDWORD(v119) =
                 *(_DWORD*)((unsigned __int64)&v303 & 0xFFFFFFFFFFFFFFF3LL |
                            (4LL * (v116 & 3)));
-            v312[1] = v119;
+            v310_.v311[3] = v119;
             v299 = v31;
             v300 = v29;
             v301 = v30;
@@ -807,7 +813,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             HIDWORD(v119) =
                 *(_DWORD*)((unsigned __int64)&v301 & 0xFFFFFFFFFFFFFFF3LL |
                            (4LL * (v116 & 3)));
-            v312[2] = v119;
+            v310_.v311[4] = v119;
             LANES128(v32).n128_u32[0] =
                 *(_DWORD*)((unsigned __int64)&v300 & 0xFFFFFFFFFFFFFFF3LL |
                            (4LL * (v116 & 3)));
@@ -817,17 +823,17 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
             v115 &= v115 - 1;
             v120 = 1 << v116;
             v121 = 3;
-            v312[3] = LANES128(v32).n128_u64[0];
+            v310_.v311[5] = LANES128(v32).n128_u64[0];
             do {
-              if ((*(&v313_.v313 + v117) & v120) == 0 ||
+              if ((v310_.v313[v117] & v120) == 0 ||
                   ((v36 >> v117) & 1) == 0) {
                 goto LABEL_64;
               }
               v124 = v118 ^ 1;
-              v125 = (float32x4_t*)&v311[16 * v118];
+              v125 = (float32x4_t*)&v310_.v311[16 * v118];
               v126 = v40[v117];
               v127 = v121;
-              v128 = &v311[16 * v124];
+              v128 = &v310_.v311[16 * v124];
               v32 = v125[(unsigned int)v121 - 1];
               v129 = vmulq_f32(v126, v32);
               v130 = vpaddq_f32(v129, v129);
@@ -948,12 +954,12 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
               ++v117;
             } while (v117 != 5);
             if ((unsigned int)v121 >= 3) {
-              v158 = &v311[16 * v118];
+              v158 = &v310_.v311[16 * v118];
               v159 = 6LL * v72;
               v160 = v158[1];
-              v161 = (_QWORD*)((char*)&v310[v159 + 3] + 4);
-              v162 = (_QWORD*)((char*)&v310[v159 + 5] + 4);
-              v163 = (_QWORD*)((char*)&v310[v159 + 7] + 4);
+              v161 = (_QWORD*)((char*)&v310_.v310[v159 + 3] + 4);
+              v162 = (_QWORD*)((char*)&v310_.v310[v159 + 5] + 4);
+              v163 = (_QWORD*)((char*)&v310_.v310[v159 + 7] + 4);
               *v161 = *v158;
               v161[1] = v160;
               v164 = v158[3];
@@ -967,7 +973,7 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
                 v166 = (unsigned int)v121 - 3LL;
                 if ((unsigned int)(v121 - 4) >= 3) {
                   v168 = v166 & 0xFFFFFFFFFFFFFFFCLL;
-                  v169 = &v312[16 * v118 + 4];
+                  v169 = &v310_.v311[16 * v118 + 6];
                   v167 = 2;
                   do {
                     v170 = *(v169 - 1);
@@ -976,24 +982,24 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
                     v167 += 4;
                     v168 -= 4LL;
                     v173 = 2LL * (unsigned int)(3 * v72);
-                    v174 = (_QWORD*)((char*)&v310[v173 + 5] + 4);
+                    v174 = (_QWORD*)((char*)&v310_.v310[v173 + 5] + 4);
                     *v174 = *(v169 - 2);
                     v174[1] = v170;
                     v175 = *v158;
                     v176 = v158[1];
-                    v177 = (_QWORD*)((char*)&v310[v173 + 3] + 4);
-                    v178 = (_QWORD*)((char*)&v310[v173 + 7] + 4);
+                    v177 = (_QWORD*)((char*)&v310_.v310[v173 + 3] + 4);
+                    v178 = (_QWORD*)((char*)&v310_.v310[v173 + 7] + 4);
                     v179 = *v158;
                     *v178 = v171;
                     v178[1] = v172;
                     *v177 = v175;
                     v177[1] = v176;
                     v180 = 6LL * (((_BYTE)v72 + 1) & 0x1F);
-                    v181 = (_QWORD*)((char*)&v310[v180 + 3] + 4);
+                    v181 = (_QWORD*)((char*)&v310_.v310[v180 + 3] + 4);
                     *v181 = v175;
                     v181[1] = v176;
-                    v182 = (_QWORD*)((char*)&v310[v180 + 5] + 4);
-                    v183 = (_QWORD*)((char*)&v310[v180 + 7] + 4);
+                    v182 = (_QWORD*)((char*)&v310_.v310[v180 + 5] + 4);
+                    v183 = (_QWORD*)((char*)&v310_.v310[v180 + 7] + 4);
                     *v182 = v171;
                     v182[1] = v172;
                     v184 = v169[3];
@@ -1001,12 +1007,12 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
                     v183[1] = v184;
                     v185 = v158[1];
                     v186 = 6LL * (((_BYTE)v72 + 2) & 0x1F);
-                    v187 = (_QWORD*)((char*)&v310[v186 + 3] + 4);
+                    v187 = (_QWORD*)((char*)&v310_.v310[v186 + 3] + 4);
                     *v187 = *v158;
                     v187[1] = v185;
                     v188 = v169[3];
-                    v189 = (_QWORD*)((char*)&v310[v186 + 5] + 4);
-                    v190 = (_QWORD*)((char*)&v310[v186 + 7] + 4);
+                    v189 = (_QWORD*)((char*)&v310_.v310[v186 + 5] + 4);
+                    v190 = (_QWORD*)((char*)&v310_.v310[v186 + 7] + 4);
                     *v189 = v169[2];
                     v189[1] = v188;
                     v191 = v169[5];
@@ -1014,11 +1020,11 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
                     *v190 = v169[4];
                     v190[1] = v191;
                     v193 = 6LL * (((_BYTE)v72 + 3) & 0x1F);
-                    v194 = (_QWORD*)((char*)&v310[v193 + 3] + 4);
+                    v194 = (_QWORD*)((char*)&v310_.v310[v193 + 3] + 4);
                     *v194 = v179;
                     v194[1] = v192;
-                    v195 = (_QWORD*)((char*)&v310[v193 + 5] + 4);
-                    v196 = (_QWORD*)((char*)&v310[v193 + 7] + 4);
+                    v195 = (_QWORD*)((char*)&v310_.v310[v193 + 5] + 4);
+                    v196 = (_QWORD*)((char*)&v310_.v310[v193 + 7] + 4);
                     v72 = ((_BYTE)v72 + 4) & 0x1F;
                     v197 = v169[5];
                     *v195 = v169[4];
@@ -1035,14 +1041,14 @@ __int64 mocull_193d0e0(__int64 result, double a2, double a3, double a4,
                 }
                 v200 = v166 & 3;
                 if (v200 != 0) {
-                  v201 = &v312[16 * v118 + 2 * v167];
+                  v201 = &v310_.v311[16 * v118 + 2 * v167 + 2];
                   do {
                     v202 = v158[1];
                     --v200;
                     v203 = 2LL * (unsigned int)(3 * v72);
-                    v204 = (_QWORD*)((char*)&v310[v203 + 3] + 4);
-                    v205 = (_QWORD*)((char*)&v310[v203 + 5] + 4);
-                    v206 = (_QWORD*)((char*)&v310[v203 + 7] + 4);
+                    v204 = (_QWORD*)((char*)&v310_.v310[v203 + 3] + 4);
+                    v205 = (_QWORD*)((char*)&v310_.v310[v203 + 5] + 4);
+                    v206 = (_QWORD*)((char*)&v310_.v310[v203 + 7] + 4);
                     *v204 = *v158;
                     v204[1] = v202;
                     v207 = *(v201 - 1);
@@ -1419,8 +1425,6 @@ char* mocull_193e500(char* result, double a2, double a3, int32x4_t a4,
   int32x4_t v24;
   unsigned __int64 v25;
   float32x4_t v26;
-  unsigned __int32 v27;
-  unsigned __int64 v28;
   float32x4_t v29;
   unsigned int v30;
   char v31;
@@ -2722,9 +2726,9 @@ char* mocull_193e500(char* result, double a2, double a3, int32x4_t a4,
         LANES128(v1172.val[1]).n128_u32[0] = LANES128(v1173.val[1]).n128_u32[2];
         LANES128(v1171.val[1]).n128_u32[1] = LANES128(v1171.val[1]).n128_u32[3];
         LANES128(v1172.val[1]).n128_u64[1] = LANES128(v1171.val[1]).n128_u64[0];
-        v27 = LANES128(v1173.val[2]).n128_u32[2];
+        LANES128(v1172.val[2]).n128_u32[0] = LANES128(v1173.val[2]).n128_u32[2];
         LANES128(v1171.val[2]).n128_u32[1] = LANES128(v1171.val[2]).n128_u32[3];
-        v28 = LANES128(v1171.val[2]).n128_u64[0];
+        LANES128(v1172.val[2]).n128_u64[1] = LANES128(v1171.val[2]).n128_u64[0];
         v919 = v1172.val[2];
         v920 = v26;
       }
