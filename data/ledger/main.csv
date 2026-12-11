@@ -32252,7 +32252,7 @@ ad8640,760,verified,src/game/unnamed/b009_0.c,GameHr_ad8640
 ad8980,424,verified,src/game/unnamed/e003_0.c,GameHr_ad8980
 ad8b40,4772,verified,src/g3d/res_file.c,ResFile_ad8b40
 ada070,508,verified,src/g3d/unplaced.c,g3d_ada070
-ada270,1744,disputed,src/g3d/unplaced_5.c,g3d_ada270
+ada270,1752,verified,src/g3d/unplaced_5.c,g3d_ada270
 ada970,508,verified,src/g3d/unplaced.c,g3d_ada970
 adab70,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_out_of_range()
 adab90,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()

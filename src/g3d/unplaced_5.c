@@ -812,13 +812,12 @@ __attribute__((swiftcall)) void g3d_ada270(PSEUDO_X8 x8_, __int64 a1,
   }
   f_.v68 = nullptr;
   GameRoutine_ad6d20(v13, a1, a2, (_QWORD)f_.v67);
-  result = nullptr;
-  if (f_.v67 == nullptr) {
+  result = f_.v68;
+  if (result == f_.v67) {
     goto LABEL_5;
   }
 LABEL_16:
   if (result == nullptr) {
-    result;
     return;
   }
   v19 = 40;
