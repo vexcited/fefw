@@ -17605,10 +17605,18 @@ game_gameui_Util_CollectArtsInfoList(PSEUDO_X8 x8_, __int64 result, __int64 a2,
   __int64 v130;
   _DWORD* v131;
   _DWORD* v132;
+  __int64 v154;
+  // Two std::vector locals the lambda appends to.
   struct {
-    _QWORD v134[4];
-    _QWORD* v135;
-  } v134_;
+    _DWORD* v151;
+    _DWORD* v152;
+    __int64 v153;
+  } v151_;
+  struct {
+    _DWORD* v148;
+    _DWORD* v149;
+    __int64 v150;
+  } v148_;
   // A copy of a skill list of the unit.
   struct {
     __int64 v136;
@@ -17624,13 +17632,10 @@ game_gameui_Util_CollectArtsInfoList(PSEUDO_X8 x8_, __int64 result, __int64 a2,
     __int64 v146;
     __int64 v147;
   } v136_;
-  _DWORD* v148;
-  _DWORD* v149;
-  __int64 v150;
-  _DWORD* v151;
-  _DWORD* v152;
-  __int64 v153;
-  __int64 v154;
+  struct __attribute__((aligned(16))) {
+    _QWORD v134[4];
+    _QWORD* v135;
+  } v134_;
 
   v154 = result;
   if (result == 0) {
@@ -17643,12 +17648,12 @@ game_gameui_Util_CollectArtsInfoList(PSEUDO_X8 x8_, __int64 result, __int64 a2,
     }
   }
   v7 = result;
-  v152 = nullptr;
-  v153 = 0;
-  v150 = 0;
-  v151 = nullptr;
-  v148 = nullptr;
-  v149 = nullptr;
+  v151_.v152 = nullptr;
+  v151_.v153 = 0;
+  v148_.v150 = 0;
+  v151_.v151 = nullptr;
+  v148_.v148 = nullptr;
+  v148_.v149 = nullptr;
   v136_.v139 = 0;
   v136_.v137 = 0;
   v136_.v138 = 0;
@@ -17715,8 +17720,8 @@ LABEL_14:
     v134_.v134[0] = GameData_204ed38;
     v134_.v134[1] = &v154;
     v134_.v135 = v134_.v134;
-    v134_.v134[2] = &v151;
-    v134_.v134[3] = &v148;
+    v134_.v134[2] = &v151_;
+    v134_.v134[3] = &v148_;
     if ((v136_.v146 & 4) != 0) {
       if ((int)((unsigned __int64)(v136_.v141 - v136_.v140) >> 2) < 1) {
         result = (__int64)v134_.v134;
@@ -17751,12 +17756,12 @@ LABEL_14:
             result = (*(__int64 (**)(__int64))(*(_QWORD*)result + v21))(
                 (__int64)result);
           }
-          v23 = v151;
-          v22 = v152;
+          v23 = v151_.v151;
+          v22 = v151_.v152;
           v128 = a5;
           v127 = a4;
-          if (v151 != v152) {
-            v131 = v152;
+          if (v151_.v151 != v151_.v152) {
+            v131 = v151_.v152;
             v24 = 0;
             if ((a4 & 1) != 0) {
               v25 = nullptr;
@@ -17980,10 +17985,10 @@ LABEL_14:
           v28 = nullptr;
           v30 = 0;
         LABEL_74:
-          v55 = v148;
-          v56 = v149;
-          if (v148 != v149) {
-            v132 = v149;
+          v55 = v148_.v148;
+          v56 = v148_.v149;
+          if (v148_.v148 != v148_.v149) {
+            v132 = v148_.v149;
             if ((v127 & 1) == 0) {
               while (1) {
                 v58 = (unsigned int)*v55;
@@ -18318,23 +18323,23 @@ LABEL_171:
     result = nn_mem_StandardAllocator_Free_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v109, (_QWORD)(v136_.v136));
   }
-  if (v148 != nullptr) {
-    v149 = v148;
+  if (v148_.v148 != nullptr) {
+    v148_.v149 = v148_.v148;
     v110 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v110 = 56;
     }
     result = nn_mem_StandardAllocator_Free_alt1(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v110, (_QWORD)(v148));
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v110, (_QWORD)(v148_.v148));
   }
-  if (v151 != nullptr) {
-    v152 = v151;
+  if (v151_.v151 != nullptr) {
+    v151_.v152 = v151_.v151;
     v111 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v111 = 56;
     }
     result = nn_mem_StandardAllocator_Free_alt1(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v111, (_QWORD)(v151));
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v111, (_QWORD)(v151_.v151));
   }
   if (v19 != 0) {
     v112 = 128;
