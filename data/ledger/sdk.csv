@@ -4857,7 +4857,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 150a80,504,verified,src/nn/nlibsdk/nlib_simd.cpp,nnmem_nlib_swapendian_16_simd
 150c80,412,verified,src/nn/nlibsdk/nlib_simd.cpp,nnmem_nlib_swapendian_32_simd
 150ec0,1908,verified,src/nn/nlibsdk/unplaced.c,nnmem_nlib_memcplen
-151720,1316,disputed,src/nn/nlibsdk/unplaced.c,nnmem_nlib_sanitize_utf8
+151720,1492,verified,src/nn/nlibsdk/unplaced.c,nnmem_nlib_sanitize_utf8
 151f00,196,verified,src/nn/nlibsdk/unplaced.c,nn_nlibsdk_151f00
 151fd0,292,verified,src/nn/nlibsdk/unplaced_5.c,nn_nlibsdk_151fd0
 152150,88,verified,src/nn/nlibsdk/unplaced.c,nn_nlibsdk_152150

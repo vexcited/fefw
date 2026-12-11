@@ -22,8 +22,7 @@ __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 
 __int64 nnmem_nlib_memcplen_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 nnmem_nlib_memutf8_to_utf32char_plt(_QWORD, _QWORD, _QWORD, _QWORD,
-                                            long double);
+__int64 nnmem_nlib_memutf8_to_utf32char_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 nnmem_nlib_threadpool_notify_plt(_QWORD, _QWORD);
 
@@ -1410,8 +1409,8 @@ __int64 nnmem_nlib_sanitize_utf8(_QWORD* a1, unsigned __int64* a2,
         LANES128(v80[0]).n128_u64[0] = 0;
         v79 = 0;
         v55 = a5;
-        v56 = nnmem_nlib_memutf8_to_utf32char_plt(v80, &v79, a5 + v17, a6 - v17,
-                                                  v47);
+        v56 = nnmem_nlib_memutf8_to_utf32char_plt(v80, &v79, a5 + v17,
+                                                  a6 - v17);
         if (v56 != 84) {
           break;
         }
@@ -1440,8 +1439,8 @@ __int64 nnmem_nlib_sanitize_utf8(_QWORD* a1, unsigned __int64* a2,
       LANES128(v80[0]).n128_u64[0] = 0;
       v79 = 0;
       v55 = a5;
-      v58 = nnmem_nlib_memutf8_to_utf32char_plt(v80, &v79, a5 + v17, a6 - v17,
-                                                v47);
+      v58 = nnmem_nlib_memutf8_to_utf32char_plt(v80, &v79, a5 + v17,
+                                                a6 - v17);
       if (v58 != 84) {
         break;
       }
@@ -1458,8 +1457,8 @@ __int64 nnmem_nlib_sanitize_utf8(_QWORD* a1, unsigned __int64* a2,
       LANES128(v80[0]).n128_u64[0] = 0;
       v79 = 0;
       v55 = a5;
-      v58 = nnmem_nlib_memutf8_to_utf32char_plt(v80, &v79, a5 + v17, a6 - v17,
-                                                v47);
+      v58 = nnmem_nlib_memutf8_to_utf32char_plt(v80, &v79, a5 + v17,
+                                                a6 - v17);
       if (v58 != 84) {
         break;
       }
