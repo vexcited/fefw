@@ -1721,9 +1721,14 @@ void SdkHr_430ca0(__int64 result)
   int v114;
   int v115;
 
-  // The error paths reach the scale below with w23 unset, as the caller left
-  // it, since the error call normally never returns.
+  // The error paths reach the scale below with w20, w21, w23, w24 and w26
+  // unset, as the caller left them, since the error call normally never
+  // returns.
   v4 = (int)PSEUDO_REGISTER(__int64, "x23", "=r");
+  v1 = (unsigned int)PSEUDO_REGISTER(__int64, "x20", "=r");
+  v2 = (unsigned int)PSEUDO_REGISTER(__int64, "x21", "=r");
+  v5 = (unsigned int)PSEUDO_REGISTER(__int64, "x24", "=r");
+  v6 = (unsigned int)PSEUDO_REGISTER(__int64, "x26", "=r");
   v7 = *(_QWORD*)(result + 40);
   v8 = *(_QWORD*)(result + 64);
   v9 = result;
