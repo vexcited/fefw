@@ -76,6 +76,22 @@
     faddq_; \
   })
 
+// A two lane multiply that keeps a as Vn.
+#define PSEUDO_FMUL2(a, b) \
+  ({ \
+    float32x2_t fmul2_; \
+    __asm__("fmul %0.2s, %1.2s, %2.2s" : "=w"(fmul2_) : "w"(a), "w"(b)); \
+    fmul2_; \
+  })
+
+// A two lane multiply add that keeps n as Vn, as fmla Vd, Vn, Vm does.
+#define PSEUDO_FMLA2(d, n, m) \
+  ({ \
+    float32x2_t fmla2_ = (d); \
+    __asm__("fmla %0.2s, %1.2s, %2.2s" : "+w"(fmla2_) : "w"(n), "w"(m)); \
+    fmla2_; \
+  })
+
 // The sine and cosine polynomial over a 5 coefficient table, as the fused
 // chain the original evaluates.
 #define PSEUDO_SINCOS_POLY(t, x) \
@@ -88,6 +104,22 @@
     poly_ = __builtin_elementwise_fma(poly_, poly_x_, poly_t_[3]); \
     poly_ = __builtin_elementwise_fma(poly_, poly_x_, -poly_t_[4]); \
     __builtin_elementwise_fma(poly_, poly_x_, 1.0f); \
+  })
+
+// The arctangent polynomial over an 8 coefficient table, as the fused chain
+// with alternating signs the original evaluates.
+#define PSEUDO_ATAN_POLY(t, x) \
+  ({ \
+    const float* atan_t_ = (const float*)(t); \
+    float atan_x_ = (x); \
+    float atan_ = __builtin_elementwise_fma(atan_t_[0], atan_x_, -atan_t_[1]); \
+    atan_ = __builtin_elementwise_fma(atan_, atan_x_, atan_t_[2]); \
+    atan_ = __builtin_elementwise_fma(atan_, atan_x_, -atan_t_[3]); \
+    atan_ = __builtin_elementwise_fma(atan_, atan_x_, atan_t_[4]); \
+    atan_ = __builtin_elementwise_fma(atan_, atan_x_, -atan_t_[5]); \
+    atan_ = __builtin_elementwise_fma(atan_, atan_x_, atan_t_[6]); \
+    atan_ = __builtin_elementwise_fma(atan_, atan_x_, -atan_t_[7]); \
+    __builtin_elementwise_fma(atan_, atan_x_, 1.0f); \
   })
 
 // A scalar written to the low lane of a vector register clears the others.

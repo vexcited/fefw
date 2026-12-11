@@ -3162,7 +3162,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 128310,688,verified,src/snd/seq_voice.c,SeqVoice_128310
 1285c0,648,verified,src/snd/seq_voice.c,SeqVoice_1285c0
 128860,592,verified,src/snd/seq_voice.c,SeqVoice_Destructor
-128ab0,828,disputed,src/snd/seq_voice.c,SeqVoice_128ab0
+128ab0,828,verified,src/snd/seq_voice.c,SeqVoice_128ab0
 128df0,8,verified,src/snd/seq_voice.cpp,_ZThn40_N3snd8SeqVoiceD1Ev
 128e00,12,verified,src/snd/seq_voice.cpp,_ZThn5592_N3snd8SeqVoiceD1Ev
 128e10,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x128e10
@@ -17201,24 +17201,24 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5f1f50,608,verified,src/nn/g3d/unplaced.c,nn_g3d_5f1f50
 5f21c0,172,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown33
 5f2280,172,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown35
-5f2340,468,disputed,src/nn/g3d/unplaced_6.c,nn_g3d_5f2340
+5f2340,468,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f2340
 5f2520,492,verified,src/nn/g3d/unplaced_11.c,nn_g3d_5f2520
 5f2710,516,disputed,src/nn/g3d/unplaced.c,nn_g3d_5f2710
 5f2920,640,verified,src/nn/g3d/unplaced.c,nn_g3d_5f2920
 5f2ba0,216,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown45
 5f2ca0,216,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown47
-5f2d90,504,disputed,src/nn/g3d/unplaced.c,nn_g3d_5f2d90
+5f2d90,496,disputed,src/nn/g3d/unplaced.c,nn_g3d_5f2d90
 5f2f90,524,verified,src/nn/g3d/unplaced.c,nn_g3d_5f2f90
 5f31a0,564,verified,src/nn/g3d/unplaced.c,nn_g3d_5f31a0
 5f33e0,572,verified,src/nn/g3d/unplaced.c,nn_g3d_5f33e0
 5f3620,476,verified,src/nn/g3d/unplaced.c,nn_g3d_5f3620
 5f3800,700,verified,src/nn/g3d/unplaced.c,nn_g3d_5f3800
-5f3ac0,352,verified,src/nn/g3d/unplaced_3.c,nn_g3d_5f3ac0
+5f3ac0,356,verified,src/nn/g3d/unplaced_3.c,nn_g3d_5f3ac0
 5f3c30,348,verified,src/nn/g3d/unplaced_3.c,nn_g3d_5f3c30
 5f3d90,392,verified,src/nn/g3d/unplaced_3.c,nn_g3d_5f3d90
 5f3f20,892,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f3f20
 5f42a0,156,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f42a0
-5f4340,532,disputed,src/nn/g3d/unplaced_6.c,nn_g3d_5f4340
+5f4340,708,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f4340
 5f4620,660,disputed,src/nn/g3d/unplaced_2.c,nn_g3d_5f4620
 5f48c0,480,verified,src/nn/g3d/unplaced.c,nn_g3d_5f48c0
 5f4aa0,428,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f4aa0
@@ -17253,7 +17253,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5f6da0,336,verified,src/nn/g3d/skeletal_anim_obj.c,SkeletalAnimObj_5f6da0
 5f7690,628,disputed,src/nn/g3d/skeletal_anim_obj.c,SkeletalAnimObj_5f7690
 5f7910,1908,verified,src/nn/g3d/unplaced_5.c,nn_g3d_5f7910
-5f80f0,708,disputed,src/nn/g3d/unplaced_6.c,nn_g3d_5f80f0
+5f80f0,824,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f80f0
 5f8490,648,verified,src/nn/g3d/unplaced_7.c,nn_g3d_5f8490
 5f8720,448,verified,src/nn/g3d/unplaced_4.c,nn_g3d_5f8720
 5f8900,824,verified,src/nn/g3d/unplaced_5.c,nn_g3d_5f8900
@@ -80023,7 +80023,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1806ba0,300,verified,src/game/cutscene/character_actor.c,CharacterActor_Unknown9
 1806ce0,600,verified,src/game/cutscene/prop_actor.c,PropActor_Destructor
 1806f60,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1806f60
-1806fc0,864,disputed,src/game/cutscene/prop_actor.c,PropActor_1806fc0
+1806fc0,864,verified,src/game/cutscene/prop_actor.c,PropActor_1806fc0
 18073a0,1724,verified,src/game/cutscene/prop_actor.c,PropActor_Unknown2
 1807a80,212,verified,src/game/cutscene/prop_actor.c,PropActor_1807a80
 1807b60,968,verified,src/game/cutscene/prop_actor.c,PropActor_1807b60

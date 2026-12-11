@@ -440,7 +440,7 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
       }
       result = *(_QWORD*)(v5 + 120);
       *(float*)(v5 + 128) = a2;
-      if (a2 <= 0x1.0000000000000p-1f) {
+      if (!(a2 > 0x1.0000000000000p-1f)) {
         v18 = 0x1.0000000000000p+0f - (float)(a2 + a2);
       }
       else {

@@ -56,7 +56,7 @@ void nn_g3d_5f2520(__int64* a1, __int64 a2, float a3)
             v22 = powf_plt(*(float*)(v17 + 12), a3);
             v23 = LANES128(v18[4]).n128_f32[1];
             v24 = COERCE_AS(float32x4_t, GameData_1a837f0);
-            if (fabsf(v23) >= 0x1.0624de0000000p-10f) {
+            if (!(fabsf(v23) < 0x1.0624de0000000p-10f)) {
               v24 = *v18;
             }
             LANES128(v12).n128_u64[0] = __PAIR64__(LODWORD(v25), LODWORD(v26));

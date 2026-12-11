@@ -640,7 +640,7 @@ __int64 SeqVoice_128ab0(__int64 result, __int64 a2, char a3, float a4)
             v12 = *(_QWORD*)(v8 + 5648);
             *(float*)(v8 + 6060) = v11;
             v13 = v8 + 3600;
-            if (*(float*)(v12 + 276) <= -10000.0) {
+            if (!(*(float*)(v12 + 276) > -10000.0)) {
               snd_Fade_CtrlTypeAHDSR_setState(v13, 6);
               switch (*(_DWORD*)(*(_QWORD*)(v8 + 6088) + 8LL)) {
               case 1:

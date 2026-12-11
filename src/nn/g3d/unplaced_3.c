@@ -17,8 +17,7 @@ void nn_g3d_5f3ac0(__int64 a1, __int64 a2, __int64 a3, int a4, float32x4_t a5);
 void nn_g3d_5f3c30(__int64 a1, __int64 a2, float32x4_t* a3, int a4, float a5,
                    double a6, double a7, double a8, double a9, double a10);
 float powf_plt(float, float);
-float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float, double,
-                           double, double, double, double);
+float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float);
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int, float32x4_t, float);
 void nn_g3d_5f3d90(__int64 a1, __int64 a2, float32x4_t* a3, int a4, __n128 a5,
                    double a6, double a7, double a8, double a9, double a10);
@@ -160,13 +159,13 @@ void nn_g3d_5f3c30(__int64 a1, __int64 a2, float32x4_t* a3, int a4, float a5,
   float v25;
 
   v12 = (float32x4_t*)(a2 + 80LL * a4);
-  nn_g3d_5f80f0(v12, a3, a5, a6, a7, a8, a9, a10);
+  nn_g3d_5f80f0(v12, a3, a5);
   if ((*(_BYTE*)(a1 + 12) & 1) != 0) {
     v25 = powf(LANES128(*(a3)).n128_f32[1], a5);
     v24 = powf(LANES128(*(a3)).n128_f32[2], a5);
     v18 = powf(LANES128(*(a3)).n128_f32[3], a5);
     v19 = LANES128(v12[4]).n128_f32[1];
-    if (fabsf(v19) >= 0x1.0624de0000000p-10f) {
+    if (!(fabsf(v19) < 0x1.0624de0000000p-10f)) {
       v20 = *v12;
     }
     else {
@@ -175,7 +174,7 @@ void nn_g3d_5f3c30(__int64 a1, __int64 a2, float32x4_t* a3, int a4, float a5,
     v21 = LANES128(v12[4]).n128_u32[0];
     LANES128(v22).n128_u64[0] = __PAIR64__(LODWORD(v24), LODWORD(v25));
     LANES128(v22).n128_u64[1] = LODWORD(v18);
-    *v12 = vmulq_f32(v22, v20);
+    *v12 = PSEUDO_FMULQ(v22, v20);
     LANES128(v23).n128_u64[0] = LANES128(a3[1]).n128_u64[0];
     LANES128(v23).n128_u64[1] = LANES128(a3[1]).n128_u32[2];
     v12[1] = vaddq_f32(v12[1], vmulq_n_f32(v23, a5));
@@ -231,8 +230,7 @@ void nn_g3d_5f3d90(__int64 a1, __int64 a2, float32x4_t* a3, int a4, __n128 a5,
   v12 = (int8x16_t*)(a2 + 80LL * a4);
   v26 = *(float*)&a5;
   if ((LANES128(*(a3)).n128_u8[2] & 0x30) != 0) {
-    nn_g3d_5f80f0((float32x4_t*)(a2 + 80LL * a4), a3, *(float*)&a5, a6, a7, a8,
-                  a9, a10);
+    nn_g3d_5f80f0((float32x4_t*)(a2 + 80LL * a4), a3, *(float*)&a5);
     if ((*(_BYTE*)(a1 + 12) & 1) == 0) {
     LABEL_3:
       LANES128(v13).n128_u64[0] =

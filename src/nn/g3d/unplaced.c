@@ -56,7 +56,7 @@ float powf_alt1(float, float) __asm__("powf");
 int8x16_t* SkeletalAnimObj_5f7910(int8x16_t* result, unsigned int, float32x4_t,
                                   float);
 float powf_plt(float, float);
-float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float, double);
+float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float);
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int, float32x4_t, float);
 float GameRoutine_1a0a550_alt1(float, float);
 __int64 nn_g3d_5ed7e0(__int64 result, __int64 a2, __int64 a3, __int64 a4,
@@ -2639,7 +2639,7 @@ void nn_g3d_5f31a0(__int64* a1, __int64 a2, float a3)
       v26 = (float32x4_t*)(v5 + 80LL * v17);
       f_.v39 = f_.v42;
       if ((*(_BYTE*)(v4 + v9 + 2) & 0x30) != 0) {
-        v27 = nn_g3d_5f80f0(v26, v25, f_.v42, v24),
+        v27 = nn_g3d_5f80f0(v26, v25, f_.v42),
         v32 = COERCE_AS(__typeof__(v32),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v33 = COERCE_AS(__typeof__(v33),
@@ -2676,7 +2676,7 @@ void nn_g3d_5f31a0(__int64* a1, __int64 a2, float a3)
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           v35 = LANES128(v26[4]).n128_f32[1];
           v36 = COERCE_AS(float32x4_t, GameData_1a837f0);
-          if (fabsf(v35) >= 0x1.0624de0000000p-10f) {
+          if (!(fabsf(v35) < 0x1.0624de0000000p-10f)) {
             v36 = *v26;
           }
           LANES128(v11).n128_u64[0] =
