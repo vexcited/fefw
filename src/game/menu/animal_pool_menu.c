@@ -1641,15 +1641,15 @@ __int64 game_menu_AnimalPoolMenu_SortAndFilter(__int64 a1)
   __int64 v7;
   __int64 result;
   __int64 v9;
-  struct {
-    _QWORD v10[4];
-    _QWORD* v11;
-  } v10_;
-  struct {
+  char v16;
+  struct __attribute__((aligned(16))) {
     _QWORD v12[4];
     _QWORD* v13;
   } v12_;
-  char v16;
+  struct __attribute__((aligned(16))) {
+    _QWORD v10[4];
+    _QWORD* v11;
+  } v10_;
 
   v3 = *(_DWORD*)(a1 + 660);
   v4 = *(_QWORD*)(a1 + 672);

@@ -1681,7 +1681,7 @@ void ProcEquipUnitSelectMenu_17ad490(_BYTE* a1, __int64* a2, int a3)
   unsigned __int64 v64;
   int v65;
   __int64 v66;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v67[4];
     _QWORD* v68;
   } v67_;

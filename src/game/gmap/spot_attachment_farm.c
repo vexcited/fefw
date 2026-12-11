@@ -119,11 +119,11 @@ __int64 SpotAttachmentFarm_1515d80()
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  struct {
+  unsigned __int8 v11;
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;
-  unsigned __int8 v11;
 
   v0 = *(_QWORD*)(GameData_21c96e8 + 8);
   v1 = *(_DWORD*)(v0 + 56);

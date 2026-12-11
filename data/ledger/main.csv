@@ -27807,7 +27807,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 94cee0,264,verified,src/game/unnamed/b007_3.c,GameHr_94cee0
 94cff0,620,verified,src/game/facility/unplaced.c,game_facility_94cff0
 94d260,288,verified,src/game/facility/facility_util.c,game_facility_FacilityUtil_CalcEducateSkill
-94d380,320,disputed,src/game/unnamed/e002_1.c,GameHr_94d380
+94d380,328,verified,src/game/unnamed/e002_1.c,GameHr_94d380
 94d4e0,624,verified,src/game/unnamed/e002_1.c,GameHr_94d4e0
 94d840,552,verified,src/game/facility/facility_util.c,FacilityUtil_94d840
 94db40,508,verified,src/game/unnamed/b007_3.c,GameHr_94db40
@@ -65667,7 +65667,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14d25a0,184,verified,src/game/proc/member_procs.cpp,_ZN4game4gmap12_GLOBAL__N_119ProcSubquestDemoSeqD0Ev
 14d2660,300,verified,src/game/unnamed/b019_2.c,GameHr_14d2660
 14d27a0,264,verified,src/game/gmap/spot_attachment_slots.cpp,_ZNK4game4gmap20SpotAttachmentAnimal7GetDataEv
-14d28c0,240,disputed,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_14d28c0
+14d28c0,240,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_14d28c0
 14d29e0,220,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_14d29e0
 14d2ae0,204,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_Unknown35
 14d2bc0,92,verified,src/game/gmap/spot_attachment_slots.cpp,_ZN4game4gmap20SpotAttachmentAnimal12OnStartPhaseEv
@@ -66409,7 +66409,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1515ac0,264,verified,src/game/gmap/spot_attachment_slots.cpp,_ZNK4game4gmap18SpotAttachmentFarm13GetGrowthDataEv
 1515be0,264,verified,src/game/gmap/spot_attachment_slots.cpp,_ZNK4game4gmap18SpotAttachmentFarm7GetDataEv
 1515cf0,120,verified,src/game/gmap/spot_attachment_slots.cpp,_ZN4game4gmap18SpotAttachmentFarm9Unknown13Ev
-1515d80,240,disputed,src/game/gmap/spot_attachment_farm.c,SpotAttachmentFarm_1515d80
+1515d80,240,verified,src/game/gmap/spot_attachment_farm.c,SpotAttachmentFarm_1515d80
 1515e90,36,verified,src/game/gmap/spot_attachment.cpp,_ZN4game4gmap18SpotAttachmentFarm9Unknown05Ev
 1515ec0,1012,verified,src/game/gmap/spot_attachment_farm.c,SpotAttachmentFarm_Unknown9
 15162d0,336,verified,src/game/gmap/spot_attachment_farm.c,SpotAttachmentFarm_Unknown10
@@ -81949,7 +81949,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1855c00,256,verified,src/game/unnamed/b024_3.c,GameHr_1855c00
 1855d20,264,verified,src/game/unnamed/b024_3.c,GameHr_1855d20
 1855e60,592,verified,src/game/unnamed/b024_3.c,GameHr_1855e60
-18560c0,528,disputed,src/game/menu/anonymous/facility_temple_menu_item.c,game_menu_anonymous_FacilityTempleMenuItem_CheckVisible
+18560c0,528,verified,src/game/menu/anonymous/facility_temple_menu_item.c,game_menu_anonymous_FacilityTempleMenuItem_CheckVisible
 18562e0,12,verified,src/game/menu/system_menu_item_inventory.cpp,_ZN4game4menu23SystemMenuItem_Facility6GetMidEv
 1856300,1336,verified,src/game/menu/system_menu_item_facility.c,SystemMenuItem_Facility_Unknown25
 1856840,20,verified,src/game/menu/system_menu_item_inventory.cpp,_ZN4game4menu23SystemMenuItem_Facility8IsActiveEv
@@ -82214,7 +82214,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 185e3d0,56,verified,src/game/menu/deploy_pool_menu.cpp,_ZN4game4menu14LegionPoolMenu10Unknown145EPNS_4UnitE
 185e420,736,verified,src/game/unnamed/b025_0.c,GameHr_185e420
 185e720,48,verified,src/game/menu/deploy_pool_menu.cpp,_ZN4game4menu14LegionPoolMenu9Unknown43Eh
-185e750,212,disputed,src/game/menu/legion_pool_menu.c,game_menu_LegionPoolMenu_SortAndFilter
+185e750,220,verified,src/game/menu/legion_pool_menu.c,game_menu_LegionPoolMenu_SortAndFilter
 185e830,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x185e830
 185e880,12,verified,src/game/menu/deploy_pool_menu.cpp,_ZN4game4menu14LegionPoolMenu9Unknown33Ev
 185e890,4,verified,src/game/menu/deploy_pool_menu.cpp,_ZN4game4menu14LegionPoolMenu9Unknown75Ev
@@ -82317,7 +82317,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1862a60,644,verified,src/game/menu/animal_pool_menu.c,AnimalPoolMenu_1862a60
 1862d00,132,verified,src/game/menu/animal_pool_menu.c,AnimalPoolMenu_Unknown149
 1862d90,48,verified,src/game/menu/deploy_pool_menu.cpp,_ZN4game4menu14AnimalPoolMenu9Unknown43Eh
-1862dc0,248,disputed,src/game/menu/animal_pool_menu.c,game_menu_AnimalPoolMenu_SortAndFilter
+1862dc0,248,verified,src/game/menu/animal_pool_menu.c,game_menu_AnimalPoolMenu_SortAndFilter
 1862ec0,424,verified,src/game/menu/animal_pool_menu.c,game_menu_AnimalPoolMenu_GetSumReliance
 18631e0,1068,verified,src/game/unnamed/b025_0.c,GameHr_18631e0
 1863620,152,verified,src/game/game_trivial_shared_owners.cpp,_Z16GameStub_1863620m

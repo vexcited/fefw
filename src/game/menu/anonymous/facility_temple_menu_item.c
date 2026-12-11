@@ -31,11 +31,11 @@ __int64 game_menu_anonymous_FacilityTempleMenuItem_CheckVisible(int a1)
   __int64 v15;
   unsigned __int64* v16;
   __int64 v17;
-  struct {
+  char v20;
+  struct __attribute__((aligned(16))) {
     _QWORD v18[4];
     _QWORD* v19;
   } v18_;
-  char v20;
 
   if (a1 != 5) {
     return 0;

@@ -3669,11 +3669,11 @@ __int64 GameHr_94d380(__int64 a1, _DWORD* a2)
   __int64 v9;
   __int64 v10;
   __int64 v11;
-  struct {
+  int v15;
+  struct __attribute__((aligned(16))) {
     _QWORD v13[4];
     _QWORD* v14;
   } v13_;
-  int v15;
 
   v3 = GameData_212c880[0];
   v4 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
