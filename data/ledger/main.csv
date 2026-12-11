@@ -40097,7 +40097,7 @@ d28c30,228,verified,src/wld/unplaced.c,wld_d28c30
 d28d20,416,verified,src/wld/animctrl/graph.c,Graph_Destructor
 d28ec0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd28ec0
 d28f20,300,verified,src/game/unnamed/b011_0.c,GameHr_d28f20
-d29060,788,verified,src/wld/animctrl/graph.c,Graph_d29060
+d29060,1164,disputed,src/wld/animctrl/graph.c,Graph_d29060
 d29910,340,verified,src/game/unnamed/b011_1.c,GameHr_d29910
 d29a80,456,verified,src/game/unnamed/b011_0.c,GameHr_d29a80
 d29c80,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -40112,7 +40112,7 @@ d2a4a0,408,verified,src/game/unnamed/b011_0.c,GameHr_d2a4a0
 d2a680,580,verified,src/game/unnamed/b011_0.c,GameHr_d2a680
 d2a940,1224,verified,src/game/unnamed/b011_0.c,GameHr_d2a940
 d2ae40,292,verified,src/wld/animctrl/blend_layer.c,BlendLayer_d2ae40
-d2af80,1016,disputed,src/wld/animctrl/blend_layer.c,BlendLayer_d2af80
+d2af80,1508,verified,src/wld/animctrl/blend_layer.c,BlendLayer_d2af80
 d2b5f0,204,verified,src/game/unnamed/b011_0.c,GameHr_d2b5f0
 d2b700,244,verified,src/wld/animctrl/blend_layer.c,BlendLayer_d2b700
 d2b820,852,verified,src/wld/animctrl/blend_layer.c,BlendLayer_d2b820

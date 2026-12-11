@@ -190,7 +190,7 @@ float GameRoutine_d2d9c0_alt1(__int64, __int64, float) __asm__(
 int __cxa_guard_acquire_alt2(__int64) __asm__("__cxa_guard_acquire");
 void CharacterModel_d1a690_alt1(__int64, unsigned int, __int64, __int64,
                                 int) __asm__("CharacterModel_d1a690");
-void Graph_d29060_alt1(_QWORD*, long double, double) __asm__("Graph_d29060");
+void Graph_d29060_alt1(_QWORD*) __asm__("Graph_d29060");
 void SkeletalBlendCallback_ce4b70_alt1(__int64, int, long double) __asm__(
     "SkeletalBlendCallback_ce4b70");
 void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
@@ -4360,7 +4360,7 @@ LABEL_40:
             a2 = COERCE_LONG_DOUBLE(
                 (unsigned __int128)(unsigned int)(*(_DWORD*)(v22 + 12)));
             LANES64(v70[11]).n64_u32[1] = LODWORD(a2);
-            Graph_d29060_alt1(v70, a2, LANES64(v71).n64_f64[0]);
+            Graph_d29060_alt1(v70);
             a2 = COERCE_LONG_DOUBLE(
                 (unsigned __int128)(unsigned long long)(*(_QWORD*)(v22 + 8)));
           }
@@ -4400,7 +4400,7 @@ LABEL_40:
         a2 = COERCE_LONG_DOUBLE(
             (unsigned __int128)(unsigned int)(*(_DWORD*)(v22 + 12)));
         LANES64(v76[11]).n64_u32[1] = LODWORD(a2);
-        Graph_d29060_alt1(v76, a2, LANES64(v77).n64_f64[0]);
+        Graph_d29060_alt1(v76);
         a2 = COERCE_LONG_DOUBLE(
             (unsigned __int128)(unsigned long long)(*(_QWORD*)(v22 + 8)));
       }

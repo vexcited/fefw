@@ -10,8 +10,7 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*wld_animctrl_BlendLayer_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 BlendLayer_Destructor(__int64 result);
-_QWORD* Graph_d29060(_QWORD* result, long double, double, double, double,
-                     long double);
+_QWORD* Graph_d29060(_QWORD* result);
 __attribute__((swiftcall)) void
 BlendLayer_d2b700_alt1(PSEUDO_X8, __int64* result) __asm__("BlendLayer_d2b700");
 __int64 AnimCtrlModule_a77c00(__int64, int);
@@ -657,7 +656,7 @@ float* BlendLayer_d2af80(float* result, long double a2, double a3, double a4,
             if (*(float*)&a2 != v18 || *((float*)&a2 + 1) != *(float*)&v15) {
               *(float*)(v10 + 88) = v18;
               *(_DWORD*)(v10 + 92) = LODWORD(v15);
-              result = (float*)Graph_d29060((_QWORD*)v10, a2, a3, a4, v15, a6);
+              result = (float*)Graph_d29060((_QWORD*)v10);
             }
             if (v9 > 0.0) {
               result = (float*)GameHr_d28f20(v10, 0.5);

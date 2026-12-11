@@ -8,7 +8,7 @@ __int64 nn_os_ConvertToTimeSpan_alt1(_QWORD) __asm__("nn_os_ConvertToTimeSpan");
 extern __int64 (*GameData_212e358[2])();
 extern _UNKNOWN* GameData_1f50948;
 _QWORD* game_character_10ba960(_QWORD* result);
-_QWORD* Graph_d29060(_QWORD* result, long double, double);
+_QWORD* Graph_d29060(_QWORD* result);
 _QWORD* game_combat_e3f310_alt1(_QWORD*) __asm__("game_combat_e3f310");
 __attribute__((swiftcall)) void BlendLayer_d2b700(PSEUDO_X8, __int64* result);
 __attribute__((swiftcall)) void CombatLegionManager_e2dfe0(PSEUDO_X8, float);
@@ -175,7 +175,7 @@ void GameRoutine_d2a680_alt1(__int64, __int64**,
                              float) __asm__("GameHr_d2a680");
 void GameRoutine_e422a0_alt1(__int64, double, float,
                              float) __asm__("GameHr_e422a0");
-void Graph_d29060_alt1(_QWORD*, long double, double) __asm__("Graph_d29060");
+void Graph_d29060_alt1(_QWORD*) __asm__("Graph_d29060");
 void StateMachines_e31cc0_alt1(__int64) __asm__("StateMachines_e31cc0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_combat_e44050_alt2(__int64) __asm__("game_combat_e44050");
@@ -1816,7 +1816,7 @@ void game_combat_e436c0(__int64 a1, float32x2_t* a2, float a3)
           v7 = COERCE_LONG_DOUBLE(
               (unsigned __int128)(unsigned int)(LANES64(*(a2)).n64_u32[1]));
           LANES64(v18[11]).n64_u32[1] = LODWORD(v7);
-          Graph_d29060_alt1(v18, v7, LANES64(v19).n64_f64[0]);
+          Graph_d29060_alt1(v18);
           *(float32x2_t*)&v7 =
               COERCE_AS(float32x2_t, LANES64(*(a2)).n64_u64[0]);
         }
@@ -1886,7 +1886,7 @@ void game_combat_e436c0(__int64 a1, float32x2_t* a2, float a3)
           v22 = COERCE_LONG_DOUBLE(
               (unsigned __int128)(unsigned int)(LANES64(*(a2)).n64_u32[1]));
           LANES64(v33[11]).n64_u32[1] = LODWORD(v22);
-          Graph_d29060_alt1(v33, v22, LANES64(v34).n64_f64[0]);
+          Graph_d29060_alt1(v33);
           *(float32x2_t*)&v22 =
               COERCE_AS(float32x2_t, LANES64(*(a2)).n64_u64[0]);
         }

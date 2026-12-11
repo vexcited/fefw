@@ -68,7 +68,7 @@ unsigned __int64 strlen(const char*);
 void AnimCtrlModule_a78450(__int64*, _DWORD*);
 void CharacterModel_d1b800(float32x2_t*);
 void GameHr_d1aa20(float*, unsigned int, __int64, __int64);
-void Graph_d29060(_QWORD*, long double, double);
+void Graph_d29060(_QWORD*);
 void SkeletalBlendCallback_ce4b70(__int64, int, long double);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
@@ -1128,7 +1128,7 @@ LABEL_47:
                   v25 = COERCE_LONG_DOUBLE(
                       (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 308)));
                   LANES64(v33[11]).n64_u32[1] = LODWORD(v25);
-                  Graph_d29060(v33, v25, LANES64(v34).n64_f64[0]);
+                  Graph_d29060(v33);
                   v25 = COERCE_LONG_DOUBLE(
                       (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 +
                                                                          304)));
@@ -1168,7 +1168,7 @@ LABEL_47:
                   v25 = COERCE_LONG_DOUBLE(
                       (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 308)));
                   LANES64(v39[11]).n64_u32[1] = LODWORD(v25);
-                  Graph_d29060(v39, v25, LANES64(v40).n64_f64[0]);
+                  Graph_d29060(v39);
                   v25 = COERCE_LONG_DOUBLE(
                       (unsigned __int128)(unsigned long long)(*(_QWORD*)(a1 +
                                                                          304)));

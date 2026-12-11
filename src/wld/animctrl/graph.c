@@ -12,10 +12,8 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_d29ca0(void);
 void __attribute__((noreturn)) GameRoutine_d29cc0(long double, long double);
-_QWORD* Graph_d29060(_QWORD* result, long double a2, double a3, double a4,
-                     double a5, long double a6);
-void Graph_d29060_alt1(_QWORD*, long double, double, double, double,
-                       long double) __asm__("Graph_d29060");
+_QWORD* Graph_d29060(_QWORD* result);
+void Graph_d29060_alt1(_QWORD*) __asm__("Graph_d29060");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Graph_Destructor(_QWORD* a1, long double a2, double a3, double a4,
@@ -65,7 +63,7 @@ void Graph_Destructor(_QWORD* a1, long double a2, double a3, double a4,
   v12 = a1[8];
   a1[3] = v6;
   a1[9] = v12;
-  Graph_d29060_alt1(a1, a2, a3, a4, a5, a6);
+  Graph_d29060_alt1(a1);
   v13 = a1[8];
   if (v13 != 0) {
     v14 = *(_QWORD*)i;
@@ -121,9 +119,11 @@ void Graph_Destructor(_QWORD* a1, long double a2, double a3, double a4,
   }
 }
 
-_QWORD* Graph_d29060(_QWORD* result, long double a2, double a3, double a4,
-                     double a5, long double a6)
+_QWORD* Graph_d29060(_QWORD* result)
 {
+  // v0 and v4 are scratch here, never read on entry.
+  long double a2 = 0;
+  long double a6 = 0;
   float32x2_t** v6;
   float32x2_t* v7;
   float32x2_t* v8;
