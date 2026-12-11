@@ -179,8 +179,8 @@ __int64 GameRoutine_be2400_alt1(__int64, unsigned int*,
 __int64 gfxa_TaskCharaMask_Impl_Impl_alt1(_QWORD*, __int64) __asm__(
     "gfxa_TaskCharaMask_Impl_Impl");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-float GameRoutine_652ba0_alt1(float32x4_t*, float,
-                              float) __asm__("scene_652ba0");
+float32x4_t GameRoutine_652ba0_alt1(float32x4_t*, float,
+                                    float) __asm__("scene_652ba0");
 void GameHr_bda630(_QWORD*, __int64, unsigned __int64);
 void GameHr_bfae60(_QWORD*);
 void GameRoutine_19a5c60_alt1() __asm__(
@@ -3820,7 +3820,7 @@ LABEL_305:
             LANES128(v280).n128_u64[1] = v284;
           }
           else {
-            LANES128(v280).n128_f32[0] = GameRoutine_652ba0_alt1(
+            v280 = GameRoutine_652ba0_alt1(
                 &v570_.v570, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
             v328 = COERCE_AS(__typeof__(v328),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -3991,7 +3991,7 @@ LABEL_305:
             LANES128(v299).n128_u64[1] = v303;
           }
           else {
-            LANES128(v299).n128_f32[0] = GameRoutine_652ba0_alt1(
+            v299 = GameRoutine_652ba0_alt1(
                 v572, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
             v328 = COERCE_AS(__typeof__(v328),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -4103,7 +4103,7 @@ LABEL_305:
             LANES128(v218).n128_u64[1] = v217;
           }
           else {
-            LANES128(v218).n128_f32[0] = GameRoutine_652ba0_alt1(
+            v218 = GameRoutine_652ba0_alt1(
                 v572, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
             v328 = COERCE_AS(__typeof__(v328),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

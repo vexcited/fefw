@@ -33461,7 +33461,7 @@ b4f340,316,verified,src/gfx/flow/resource_builder.cpp,_ZN3gfx4flow15ResourceBuil
 b4f490,316,verified,src/gfx/flow/resource_builder.cpp,_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj103EEENS0_15UnrecoveredDescILj103EEEEEPT_PKcRKT0_
 b4f5e0,852,verified,src/game/unnamed/b009_1.c,GameHr_b4f5e0
 b4f9e0,232,verified,src/gfx/flow/resource_builder_impl.c,ResourceBuilder_b4f9e0
-b4fad0,2644,disputed,src/gfxa/task_character.c,gfxa_TaskCharacter_Impl_draw
+b4fad0,2444,verified,src/gfxa/task_character.c,gfxa_TaskCharacter_Impl_draw
 b50530,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskCharacter::Impl::draw(gfxa::TaskCharacter::ResInput const&, gfxa::TaskCharacter::ResOutput const&, gxc::RenderContext&, gfxa::TaskCharacter::ExecConfig const&)::$_0, bool (gfx::render::ElementRendererArgs const&)>::deleting destructor"
 b50560,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskCharacter::Impl::draw(gfxa::TaskCharacter::ResInput const&, gfxa::TaskCharacter::ResOutput const&, gxc::RenderContext&, gfxa::TaskCharacter::ExecConfig const&)::$_0, bool (gfx::render::ElementRendererArgs const&)>::__clone()"
 b505b0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskCharacter::Impl::draw(gfxa::TaskCharacter::ResInput const&, gfxa::TaskCharacter::ResOutput const&, gxc::RenderContext&, gfxa::TaskCharacter::ExecConfig const&)::$_0, bool (gfx::render::ElementRendererArgs const&)>::__clone(__base*)"

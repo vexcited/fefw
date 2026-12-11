@@ -24,7 +24,7 @@ extern int GameData_21fdeb8[];
 extern int GameData_21fdee0;
 extern int GameData_21fdf10;
 extern int GameData_21fdf14;
-float scene_652ba0(float32x4_t*, float, float);
+float32x4_t scene_652ba0(float32x4_t*, float, float);
 __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
                                      __int64* a4, __int64 a5);
 
@@ -274,7 +274,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
       LANES128(v25).n128_u64[1] = v29;
     }
     else {
-      LANES128(v25).n128_f32[0] = scene_652ba0(
+      v25 = scene_652ba0(
           &v129_.v129, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
       v100 = COERCE_AS(__typeof__(v100),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -369,7 +369,7 @@ __int64 gfxa_TaskCharacter_Impl_draw(_DWORD* a1, _QWORD* a2, _QWORD* a3,
       LANES128(v40).n128_u64[1] = v44;
     }
     else {
-      LANES128(v40).n128_f32[0] = scene_652ba0(
+      v40 = scene_652ba0(
           &v129_.v129, 0x1.0000000000000p+0f, 0x1.0000000000000p+0f),
       v100 = COERCE_AS(__typeof__(v100),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
