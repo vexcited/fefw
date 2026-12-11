@@ -174,7 +174,6 @@ unsigned int strcmp(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
 __n128 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj2EEEED2B8nn210108Ev(__int64);
-__n128 Seq_11331c0_alt1(__int64) __asm__("Seq_11331c0");
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
@@ -219,7 +218,7 @@ void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
 void __attribute__((noreturn)) GameRoutine_a89030();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
-void game_113f060(__int64, double, double, long double);
+void game_113f060(__int64);
 __int64 Seq_11311f0_alt1(__int64 a1, __int64 a2, int a3) __asm__("Seq_11311f0");
 __attribute__((swiftcall)) void Seq_1131360(PSEUDO_X8 x8_, __int64 a1,
                                             _BYTE* a2);
@@ -3196,35 +3195,25 @@ void Seq_Unknown3_1133970(__int64 a1)
 {
 
 #pragma clang fp contract(off)
-  double a2;
-  double a3;
-  long double a4;
+  float v2;
   float v5;
-  float v6;
-  bool v7;
-  bool v8;
   float v9;
 
-  LODWORD(a2) = *(_DWORD*)(a1 + 1288);
-  if (*(float*)&a2 >= 0x0.0p+0f) {
+  v2 = *(float*)(a1 + 1288);
+  if (v2 >= 0x0.0p+0f) {
     v5 = 0x1.e000000000000p+5f / (float)*(int*)(game_g_frame_clock + 476);
-    v6 = v5 * 0x1.119ce00000000p-6f;
-    v7 = v5 == 0x0.0p+0f;
-    v8 = v5 < 0x0.0p+0f;
     v9 = 0x1.0b33320000000p+4f;
-    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-        unsigned int, (float)(v6 * 0x1.f400000000000p+9f)));
-    if (!v8 && !v7) {
-      v9 = *(float*)&a4;
+    // The original selects with gt, so a NaN rate keeps the fixed step.
+    if (v5 > 0x0.0p+0f) {
+      v9 = (float)(v5 * 0x1.119ce00000000p-6f) * 0x1.f400000000000p+9f;
     }
-    *(float*)&a2 = *(float*)&a2 + v9;
-    LODWORD(a3) = *(_DWORD*)(a1 + 1292);
-    *(_DWORD*)(a1 + 1288) = LODWORD(a2);
-    if (*(float*)&a2 >= *(float*)&a3) {
-      *(_QWORD*)&a2 = LANES128_OF(Seq_11331c0_alt1(a1)).n128_u64[0];
+    v2 = v2 + v9;
+    *(float*)(a1 + 1288) = v2;
+    if (v2 >= *(float*)(a1 + 1292)) {
+      Seq_11331c0(a1);
     }
   }
-  game_113f060(a1 + 216, a2, a3, a4);
+  game_113f060(a1 + 216);
   GameHr_113d8b0(a1 + 216);
 }
 

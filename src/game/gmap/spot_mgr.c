@@ -6679,14 +6679,14 @@ __int64 game_gmap_SpotMgr_GetAroundSpot(char a1)
   __int64 v21;
   __int64 v22;
   struct {
-    _QWORD v24[4];
-    _QWORD* v25;
-  } v24_;
-  struct {
     __int64* v26;
     __int64* v27;
     __int64* v28;
   } v26_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v24[4];
+    _QWORD* v25;
+  } v24_;
 
   v2 = game_gmap_SpotMgr_GetCurrentSpot_alt2();
   v3 = (__int64*)fw_memory_g_heap_manager_ptr;

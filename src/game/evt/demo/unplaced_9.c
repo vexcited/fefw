@@ -76,7 +76,7 @@ __int64 game_evt_demo_115a360(__int64 a1)
   __int64 v49;
   __int64 v50;
   __int64 v51;
-  struct {
+  struct __attribute__((packed, aligned(8))) {
     float32x4_t v52;
     __int64 v53;
     __int64 v54;
@@ -151,9 +151,8 @@ __int64 game_evt_demo_115a360(__int64 a1)
        (v14 = strtof_plt(v13, (__int64)&f_.v59),
         *(_BYTE*)LANES128(f_.v59).n128_u64[0] != 0) &&
                (*(_BYTE*)LANES128(f_.v59).n128_u64[0] != 102 ||
-                *((_BYTE*)((_UNKNOWN*)0x0LL) + LANES128(f_.v59).n128_u64[0]) !=
-                    0) ||
-           v14 <= 0x0.0p+0f)) {
+                *((_BYTE*)LANES128(f_.v59).n128_u64[0] + 1) != 0) ||
+           !(v14 > 0x0.0p+0f))) {
     v17 = GameHr_1159ac0((__int64)&f_.v67);
     if (v17 != 0) {
       v22 = v17;

@@ -40658,7 +40658,7 @@ d596d0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd596d0
 d59720,1456,verified,src/game/hub/area_event.c,AreaEvent_d59720
 d59dc0,400,verified,src/game/unnamed/b011_1.c,GameHr_d59dc0
 d59fd0,580,verified,src/game/unnamed/unplaced_1.c,game_unnamed_d59fd0
-d5a220,116,disputed,src/game/hub/area_event.c,AreaEvent_d5a220
+d5a220,824,verified,src/game/hub/area_event.c,AreaEvent_d5a220
 d5a560,1296,verified,src/game/unnamed/b011_2.c,GameHr_d5a560
 d5ab80,420,verified,src/game/unnamed/b011_1.c,GameHr_d5ab80
 d5ad30,268,verified,src/game/unnamed/b011_1.c,GameHr_d5ad30
@@ -53418,7 +53418,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1133320,192,verified,src/game/talk/seq.c,Seq_1133320
 11333e0,1172,verified,src/game/talk/seq.c,Seq_11333e0
 1133880,232,verified,src/game/talk/seq.c,Seq_1133880
-1133970,168,disputed,src/game/talk/seq.c,Seq_Unknown3_1133970
+1133970,168,verified,src/game/talk/seq.c,Seq_Unknown3_1133970
 1133a20,176,verified,src/game/talk/seq.c,Seq_1133a20
 1133ad0,68,verified,src/game/talk/seq.c,Seq_1133ad0
 1133b20,276,verified,src/game/unnamed/r006_0.c,GameHr_1133b20
@@ -53776,7 +53776,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1159be0,272,verified,src/game/unnamed/b016_1.c,GameHr_1159be0
 1159cf0,240,verified,src/game/unnamed/b016_1.c,GameHr_1159cf0
 1159de0,568,disputed,src/game/evt/demo/unplaced.c,game_evt_demo_1159de0
-115a360,684,disputed,src/game/evt/demo/unplaced_9.c,game_evt_demo_115a360
+115a360,1244,verified,src/game/evt/demo/unplaced_9.c,game_evt_demo_115a360
 115a890,232,verified,src/game/unnamed/e006_1.c,GameHr_115a890
 115a980,100,verified,src/game/unnamed/b016_1.c,GameHr_115a980
 115aa00,1068,verified,src/game/evt/demo/unplaced.c,game_evt_demo_115aa00
@@ -59880,6 +59880,8 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1333340,1184,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333340
 1333820,192,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333820
 13338e0,236,verified,src/game/gmap/spot_mgr.c,SpotMgr_13338e0
+13339e0,300,verified,src/game/gmap/spot_mgr.c,SpotMgr_13339e0
+1333b20,72,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333b20
 1333b80,204,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333b80
 1333c60,336,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333c60
 1333de0,292,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333de0
@@ -59891,7 +59893,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1334ec0,876,verified,src/game/gmap/spot_mgr.c,SpotMgr_1334ec0
 1335280,1424,verified,src/game/gmap/spot_mgr.c,SpotMgr_1335280
 1335920,1840,verified,src/game/gmap/spot_mgr.c,SpotMgr_1335920
-13360a0,224,disputed,src/game/gmap/spot_mgr.c,game_gmap_SpotMgr_GetAroundSpot
+13360a0,236,verified,src/game/gmap/spot_mgr.c,game_gmap_SpotMgr_GetAroundSpot
 1336300,1104,verified,src/game/gmap/spot_mgr.c,SpotMgr_1336300
 13367a0,448,verified,src/game/gmap/spot_mgr.cpp,_ZN4game4gmap7SpotMgr18EachSpotAttachmentENS_23GmapSpotAttachmentConst4KindERKNSt3__18functionIFvPNS0_4SpotEEEE
 1336960,256,verified,src/game/gmap/spot_mgr.cpp,_ZN4game4gmap7SpotMgr19CountSpotAttachmentENS_23GmapSpotAttachmentConst4KindE
@@ -59900,6 +59902,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1336ca0,236,verified,src/game/gmap/spot_mgr.cpp,_ZN4game4gmap7SpotMgr10OnEndPhaseEv
 1336da0,240,verified,src/game/gmap/spot_mgr.cpp,_ZN4game4gmap7SpotMgr15OnProgressCycleEi
 1336ec0,280,verified,src/game/gmap/spot_mgr.c,SpotMgr_1336ec0
+1337000,148,verified,src/game/gmap/spot_mgr.c,SpotMgr_1337000
 13370c0,600,verified,src/game/gmap/spot_mgr.c,SpotMgr_13370c0
 1337320,80,verified,src/game/singleton/singletons.cpp,_ZN4game4gmap7SpotMgrD0Ev
 1337380,464,verified,src/game/gmap/spot_mgr/impl.c,Impl_Destructor_1337380

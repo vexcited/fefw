@@ -980,6 +980,8 @@ _QWORD* AreaEvent_d5a220(_QWORD* result, float32x4_t* a2, float32x4_t* a3)
   bool v25;
   int v26;
   int v27;
+  unsigned __int8 v41;
+  int v42;
   __int64 v28;
   __int64 v29;
   __int64 v30;
@@ -999,13 +1001,17 @@ _QWORD* AreaEvent_d5a220(_QWORD* result, float32x4_t* a2, float32x4_t* a3)
   if ((*((_BYTE*)result + 1452) & 1) == 0) {
     v3 = *((_DWORD*)result + 440);
     if ((v3 & 0x100) != 0 && game_hub_ProcHubSeqView_instance_ != 0) {
-      v4 = GameData_21f3d10 == 0 ||
-           *(_BYTE*)(game_hub_ProcHubSeqView_instance_ + 218) == 0;
-      v5 = !v4 && *(int*)(game_hub_ProcHubSeqView_instance_ + 232) <= 0;
+      // The original reads both fields before it tests the global.
+      v41 = *(_BYTE*)(game_hub_ProcHubSeqView_instance_ + 218);
+      __asm__ volatile("" ::"r"(v41));
+      v42 = *(int*)(game_hub_ProcHubSeqView_instance_ + 232);
+      __asm__ volatile("" ::"r"(v42));
+      v4 = GameData_21f3d10 == 0 || v41 == 0;
+      v5 = !v4 && v42 <= 0;
       if (v5 && (*(_BYTE*)(game_hub_ProcHubSeqView_instance_ + 240) & 1) == 0 &&
           *(_BYTE*)(game_hub_ProcHubSeqView_instance_ + 139) == 0 &&
           *(int*)(GameData_21f3d10 + 152) <= 0 &&
-          *((float*)result + 439) <= 0.0) {
+          !(*((float*)result + 439) > 0.0)) {
         if ((v3 & 0x20) == 0 ||
             (*(int*)(GameData_21f3cb8 + 32) <= 0
                  ? (v25 = *(int*)(GameData_21f3cb8 + 16) <= 0)
