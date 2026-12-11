@@ -132,7 +132,7 @@ __int64 nvidia_1da4a0(unsigned int** a1, __int64 a2, unsigned __int64 a3,
   __int64 v98;
   _QWORD* v99;
   __int64 v100;
-  bool v101;
+  unsigned __int8 v101;
   __int64 v102;
   __int64 v103;
   unsigned __int64 v104;
@@ -426,7 +426,7 @@ __int64 nvidia_1da4a0(unsigned int** a1, __int64 a2, unsigned __int64 a3,
         v101 = CudaDriverRoutine_1da060(
             v100, (_QWORD*)(*(_QWORD*)(v100 + 72) + 240LL), (_QWORD*)a2);
         v70 = v99;
-        if (!v101) {
+        if ((v101 & 1) == 0) {
           nvidia_ed630(
               (__int64)"CUDA", 0,
               (__int64)"Request is in the same page as another allocation that "
@@ -442,9 +442,10 @@ __int64 nvidia_1da4a0(unsigned int** a1, __int64 a2, unsigned __int64 a3,
         if (v69 != v70) {
           v102 = CudaDriverStub_1a4c80(v70);
           v51 = a3;
-          if (CudaDriverRoutine_1da060(v102,
-                                       (_QWORD*)(*(_QWORD*)(v102 + 72) + 240LL),
-                                       (_QWORD*)a2)) {
+          if ((CudaDriverRoutine_1da060(
+                   v102, (_QWORD*)(*(_QWORD*)(v102 + 72) + 240LL),
+                   (_QWORD*)a2) &
+               1) != 0) {
             goto LABEL_123;
           }
           nvidia_ed630(
