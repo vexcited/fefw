@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 struct PseudoSret {
@@ -3022,7 +3024,9 @@ __int64 Model_a64140(__int64 result)
                         .n64_u64[0];
                 *(int8x8_t*)&LANES128(v156).n128_i8[8] =
                     vqtbl1_s8(v152, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-                v157 = vsubq_f32(v155, vmulq_f32(vmulq_f32(v151, v154), v156));
+                v157 = vsubq_f32(
+                    v155,
+                    PSEUDO_ROUNDED(vmulq_f32(vmulq_f32(v151, v154), v156)));
                 LANES128(v157).n128_u64[0] =
                     LANES128_OF(vpaddq_f32(v157, v157)).n128_u64[0];
                 v158 = vaddq_f32(
@@ -3253,7 +3257,7 @@ __int64 Model_a64140(__int64 result)
                   .n64_u64[0];
           *(int8x8_t*)&LANES128(v70).n128_i8[8] =
               vqtbl1_s8(v66, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-          v73 = vsubq_f32(v71, vmulq_f32(v72, v70));
+          v73 = vsubq_f32(v71, PSEUDO_ROUNDED(vmulq_f32(v72, v70)));
           LANES128(v73).n128_u64[0] =
               LANES128_OF(vpaddq_f32(v73, v73)).n128_u64[0];
           v74 = vaddq_f32(
@@ -3461,7 +3465,8 @@ LABEL_48:
                       .n64_u64[0];
               *(int8x8_t*)&LANES128(v245).n128_i8[8] =
                   vqtbl1_s8(v241, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-              v246 = vsubq_f32(v244, vmulq_f32(vmulq_f32(v240, v243), v245));
+              v246 = vsubq_f32(
+                  v244, PSEUDO_ROUNDED(vmulq_f32(vmulq_f32(v240, v243), v245)));
               LANES128(v246).n128_u64[0] =
                   LANES128_OF(vpaddq_f32(v246, v246)).n128_u64[0];
               v247 = vaddq_f32(
