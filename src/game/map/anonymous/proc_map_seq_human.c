@@ -848,9 +848,8 @@ LABEL_244:
   }
   v53 = GameData_212cfc0[0];
   if (({
-        bool v_ = game_map_Cursor_Impl_Tick(
-            *(_QWORD**)(*GameData_212cfc0[0] + 48), 0, a2, a3, a4, a5, a6, a7,
-            a8, a9);
+        bool v_ = game_map_Cursor_Impl_Tick_alt1(
+            *(_QWORD**)(*GameData_212cfc0[0] + 48), 0);
         v54 = COERCE_AS(__typeof__(v54),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v_;

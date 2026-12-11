@@ -2394,8 +2394,10 @@ bool GameHr_1307960(__int64 a1, __int64 a2)
   return (GameHr_13080e0(a2, a1) & 0x80000000) == 0;
 }
 
-__int64 GameHr_13176d0(__int64 a1, long double a2, double a3, long double a4)
+__int64 GameHr_13176d0(__int64 a1)
 {
+  long double a2;
+  long double a4;
   __int64* v4;
   float v6;
   float v7;
@@ -2409,7 +2411,8 @@ __int64 GameHr_13176d0(__int64 a1, long double a2, double a3, long double a4)
 
   v4 = (__int64*)(a1 + 656);
   if (*(float*)(a1 + 668) == *(float*)(a1 + 664)) {
-    (*(void (**)(__int64))(*v4 + 16))(a1 + 656);
+    a2 = 0;
+    *(float*)&a2 = (*(float (**)(__int64))(*v4 + 16))(a1 + 656);
   }
   else {
     a2 = COERCE_LONG_DOUBLE(

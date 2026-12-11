@@ -20281,7 +20281,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7369b0,192,verified,src/game/unnamed/b005_1.c,GameHr_7369b0
 736a70,60,verified,src/game/unnamed/b005_1.c,GameHr_736a70
 736ab0,12,verified,src/game/game_trivial_thunks.cpp,_Z15GameStub_736ab0m
-736ac0,4492,disputed,src/game/map/anonymous/proc_map_seq_human.c,ProcMapSeqHuman_736ac0
+736ac0,4496,verified,src/game/map/anonymous/proc_map_seq_human.c,ProcMapSeqHuman_736ac0
 737c80,64,verified,src/game/unnamed/b005_1.c,GameHr_737c80
 737cc0,364,verified,src/game/proc/proc_singleton.cpp,_ZN4game21ProcJumpableSingletonINS_3map12_GLOBAL__N_115ProcMapSeqHumanENS1_11MapSeqHuman5LabelEE9ApplyJumpEv
 737e40,520,verified,src/game/unnamed/b005_1.c,GameHr_737e40
@@ -59254,13 +59254,13 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13150c0,864,verified,src/game/gmap/unplaced_15.c,game_gmap_13150c0
 1315450,256,verified,src/game/gmap/camera.c,Camera_1315450
 1315550,32,verified,src/game/gmap/camera.c,Camera_1315550
-1315570,264,disputed,src/game/gmap/camera.c,Camera_1315570
+1315570,264,verified,src/game/gmap/camera.c,Camera_1315570
 1315680,36,verified,src/game/gmap/camera.c,Camera_1315680
 13156b0,52,verified,src/game/gmap/camera.c,Camera_13156b0
 13156f0,52,verified,src/game/gmap/camera.c,Camera_13156f0
 1315730,548,verified,src/game/gmap/camera.c,Camera_1315730
 1315960,428,verified,src/game/gmap/camera.c,Camera_1315960
-1315b10,3588,disputed,src/game/gmap/camera.c,Camera_1315b10
+1315b10,3084,disputed,src/game/gmap/camera.c,Camera_1315b10
 1316b00,8,verified,src/game/gmap/camera.cpp,_ZNK4game4gmap6Camera10GetVersionEv
 1316b10,8,verified,src/game/gmap/enter_menu_item.cpp,_ZN4game4menu13BasicMenuItem9Unknown14Ev
 1316b20,648,verified,src/game/gmap/camera.c,Camera_Unknown6
