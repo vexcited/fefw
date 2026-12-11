@@ -1810,6 +1810,7 @@ unsigned int cuda_driver_dba40(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
       v34 = 0;
     }
     v48 = *(_QWORD*)(v5 + 24);
+    __asm__ volatile("" ::"r"(v48));
     if (*(_DWORD*)((char*)((__int64*)0x38LL) +
                    *(_QWORD*)((char*)((_UNKNOWN*)0x98LL) +
                               (_QWORD)CudaDriverData_14225e0) +
@@ -1865,6 +1866,7 @@ unsigned int cuda_driver_dba40(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
       return 0;
     }
     v65 = *(_QWORD*)(v5 + 24);
+    __asm__ volatile("" ::"r"(v65));
     if (*(_DWORD*)((char*)((__int64*)0x38LL) +
                    *(_QWORD*)((char*)((_UNKNOWN*)0x98LL) +
                               (_QWORD)CudaDriverData_14225e0) +
@@ -1898,6 +1900,7 @@ unsigned int cuda_driver_dba40(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
     }
     CudaDriverRoutine_d9140((__int64)v76, (__int64)v35);
     v64 = *(_QWORD*)(v5 + 24);
+    __asm__ volatile("" ::"r"(v64));
     if (*(_DWORD*)((char*)((__int64*)0x38LL) +
                    *(_QWORD*)((char*)((_UNKNOWN*)0x98LL) +
                               (_QWORD)CudaDriverData_14225e0) +
@@ -1994,6 +1997,7 @@ unsigned int cuda_driver_dba40(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
     goto LABEL_83;
   case 8:
     v36 = *(_QWORD*)(v5 + 24);
+    __asm__ volatile("" ::"r"(v36));
     if (*(_DWORD*)((char*)((__int64*)0x38LL) +
                    *(_QWORD*)((char*)((_UNKNOWN*)0x98LL) +
                               (_QWORD)CudaDriverData_14225e0) +
@@ -2015,6 +2019,7 @@ unsigned int cuda_driver_dba40(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
     goto LABEL_166;
   case 9:
     v39 = *(_QWORD*)(v5 + 24);
+    __asm__ volatile("" ::"r"(v39));
     if (*(_DWORD*)((char*)((__int64*)0x38LL) +
                    *(_QWORD*)((char*)((_UNKNOWN*)0x98LL) +
                               (_QWORD)CudaDriverData_14225e0) +

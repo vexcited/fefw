@@ -3104,7 +3104,7 @@ dafc0,252,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_dafc0
 db0e0,1608,disputed,src/nvidia/cuda_driver_unplaced_6.c,cuda_driver_db0e0
 db7c0,404,verified,src/nvidia/cuda_driver_unplaced_6.c,cuda_driver_db7c0
 db980,168,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_db980
-dba40,2372,disputed,src/nvidia/cuda_driver_unplaced_6.c,cuda_driver_dba40
+dba40,2372,verified,src/nvidia/cuda_driver_unplaced_6.c,cuda_driver_dba40
 dc390,352,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_dc390
 dc4f0,184,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_dc4f0
 dc5c0,520,verified,src/nvidia/unnamed/c002_0.c,CudaDriverHr_dc5c0
