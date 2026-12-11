@@ -2136,23 +2136,18 @@ LABEL_10:
   }
   v67 = *((float*)v1 + 44);
   v68 = fabsf(v63);
-  if (v67 <= 0x0.0p+0f) {
-    if (v67 >= 0x0.0p+0f) {
-      goto LABEL_74;
-    }
-    v67 = v67 + v68;
-    if (v67 <= 0x0.0p+0f) {
-      goto LABEL_74;
-    }
-  }
-  else {
+  if (v67 > 0x0.0p+0f) {
     v67 = v67 - v68;
-    if (v67 >= 0x0.0p+0f) {
-      goto LABEL_74;
+    if (v67 < 0x0.0p+0f) {
+      v67 = 0x0.0p+0f;
     }
   }
-  v67 = 0x0.0p+0f;
-LABEL_74:
+  else if (v67 < 0x0.0p+0f) {
+    v67 = v67 + v68;
+    if (v67 > 0x0.0p+0f) {
+      v67 = 0x0.0p+0f;
+    }
+  }
   *((float*)v1 + 44) = v67;
   return result;
 }

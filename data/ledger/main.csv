@@ -51625,7 +51625,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10c3fd0,2608,verified,src/game/hub/character_controller_enemy.c,game_hub_CharacterControllerEnemy_CharacterControllerEnemy
 10c4f40,824,verified,src/game/hub/character_controller_enemy.c,CharacterControllerEnemy_Destructor
 10c52e0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x10c52e0
-10c5330,1600,disputed,src/game/hub/character_controller_enemy.c,CharacterControllerEnemy_Unknown2
+10c5330,1600,verified,src/game/hub/character_controller_enemy.c,CharacterControllerEnemy_Unknown2
 10c5990,544,verified,src/game/hub/character_controller_enemy.c,CharacterControllerEnemy_10c5990
 10c5bc0,1076,verified,src/game/hub/character_controller_enemy.c,CharacterControllerEnemy_10c5bc0
 10c6000,360,verified,src/game/hub/character_controller_enemy.c,CharacterControllerEnemy_10c6000
