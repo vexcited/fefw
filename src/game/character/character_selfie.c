@@ -1065,7 +1065,7 @@ LABEL_41:
   *(double*)&v56 =
       (float)(*(float*)&v56 + (float)(v51 * LANES128(v127).n128_f32[3])) +
       (float)(*(float*)&v56 + (float)(v51 * LANES128(v127).n128_f32[3]));
-  if (!(*(double*)&v56 <= 0x1.0000000000000p+0)) {
+  if (*(double*)&v56 > 0x1.0000000000000p+0) {
     *(double*)&v56 = 0x1.0000000000000p+0;
   }
   if (*(double*)&v56 < -0x1.0000000000000p+0) {
