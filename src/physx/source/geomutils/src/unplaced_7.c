@@ -1715,10 +1715,11 @@ bool physx_source_geomutils_src_469330(__int64 a1, float* a2, __int64 a3,
   PSEUDO_LOW_LANE64(v52, n64_f32, vmuls_lane_f32(v57, v52, 1));
   PSEUDO_LOW_LANE64(v53, n64_f32, vmuls_lane_f32(v58, v53, 1));
   PSEUDO_LOW_LANE64(v16, n64_f32, -v59);
+  // The original keeps v52 as the first operand, so its NaN wins.
   v87_.v87 = (float)(LANES64(v53).n64_f32[0] +
-                     (float)(LANES64(v52).n64_f32[0] + v59)) -
+                     PSEUDO_FADDS(LANES64(v52).n64_f32[0], v59)) -
              v55;
-  v87_.v88 = (float)((float)(LANES64(v52).n64_f32[0] + v59) -
+  v87_.v88 = (float)(PSEUDO_FADDS(LANES64(v52).n64_f32[0], v59) -
                      LANES64(v53).n64_f32[0]) -
              v55;
   v60 = v59 - LANES64(v52).n64_f32[0];
