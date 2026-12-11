@@ -2138,7 +2138,7 @@ __int64 game_map_anonymous_TargetEnumerator_CanSubTarget(__int64 a1, char* a2)
   __int64 result;
   __int64 v9;
   __int64 v10;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v11[4];
     _QWORD* v12;
   } v11_;

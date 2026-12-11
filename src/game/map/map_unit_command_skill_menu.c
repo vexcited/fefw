@@ -515,7 +515,7 @@ __int64 MapUnitCommandSkillMenu_15be0e0(__int64 a1, char a2)
   int v42;
   __int16 v44[2];
   char v45;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v46[4];
     _QWORD* v47;
   } v46_;

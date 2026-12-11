@@ -905,7 +905,7 @@ __int64 game_ProcManager_FindByClass_game_character_EvaporatorImpl()
   __int64 v0;
   __int64 v1;
   __int64 result;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v3[4];
     _QWORD* v4;
   } v3_;
@@ -1719,7 +1719,7 @@ __int64* ProcManager_1193860()
 bool game_ProcManager_FindByDesc()
 {
   __int64 v0;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v2[4];
     _QWORD* v3;
   } v2_;

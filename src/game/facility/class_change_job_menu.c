@@ -1799,7 +1799,7 @@ __int64 ClassChangeJobMenu_Unknown100(__int64 a1)
   char* v50;
   __int64 v51;
   __int64 v52;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v53[4];
     _QWORD* v54;
     char gap40_[24];

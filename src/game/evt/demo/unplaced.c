@@ -2046,7 +2046,7 @@ __int64 game_evt_demo_11545e0(__int64 a1)
   __int64 v7;
   __int64* v8;
   __int64 result;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;

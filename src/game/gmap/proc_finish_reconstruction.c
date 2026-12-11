@@ -22,7 +22,7 @@ float32x4_t* game_gmap_ProcFinishReconstruction_SetCursorAtPlayer()
 #pragma clang fp contract(off)
   float32x4_t* result;
   __int64 v1;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v2[4];
     float32x4_t* v3;
     char gap40_[36];

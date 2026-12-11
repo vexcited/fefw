@@ -2837,7 +2837,7 @@ __int64 AIThink_11f6e20(__int64 a1, _DWORD* a2)
   bool v15;
   unsigned int v16;
   unsigned __int8 v17;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v19[4];
     _QWORD* v20;
   } v19_;
@@ -20189,7 +20189,7 @@ __int64 game_AIThink_EntrustMoveGimmick(__int64 a1, int a2)
   int v17;
   __int64 v18;
   __int64 v19;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v21[4];
     _QWORD* v22;
   } v21_;

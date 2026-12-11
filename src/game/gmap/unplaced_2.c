@@ -2804,7 +2804,7 @@ void game_gmap_15506e0(__int64 a1, __n128 a2, long double a3)
   _QWORD* v5;
   __int64 v6;
   __int64 v7;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v8[4];
     _QWORD* v9;
   } v8_;

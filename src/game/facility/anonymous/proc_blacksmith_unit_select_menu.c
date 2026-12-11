@@ -137,7 +137,7 @@ __int64 ProcBlacksmithUnitSelectMenu_Unknown153(_QWORD* a1, __int64 a2)
   __int64 v29;
   __int64* v30;
   __int64 v31;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v33[4];
     __int64* v34;
   } v33_;

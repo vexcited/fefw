@@ -1249,7 +1249,7 @@ __n128 Manager_e9b1b0(_QWORD* a1)
     __int64 v35;
     __int64 v36;
   } v35_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v37[4];
     _QWORD* v38;
   } v37_;
@@ -2213,7 +2213,7 @@ __n128 game_cmdbtl_Manager_FindBattleUnit(_QWORD* a1, __int64 a2, __int64 a3)
     __int64* v9;
     __int64 v10;
   } v9_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v11[4];
     _QWORD* v12;
   } v11_;
@@ -2271,7 +2271,7 @@ __int64 game_cmdbtl_Manager_IsAnyLoading()
   __int64 v5;
   _QWORD* v6;
   __int64 v7;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;

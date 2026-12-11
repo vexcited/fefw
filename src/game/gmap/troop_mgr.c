@@ -3687,7 +3687,7 @@ __int64 game_gmap_TroopMgr_CanCreateCorps()
   __int64 v1;
   char v2;
   __int64 v3;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;
@@ -5678,7 +5678,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
   char* v171;
   __int64 (****v172)();
   __int64 (**v173)();
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v174[4];
     _QWORD* v175;
   } v174_;

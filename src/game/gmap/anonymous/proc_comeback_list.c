@@ -582,11 +582,11 @@ __int64 game_gmap_anonymous_ProcComebackList_SortAndFilter(__int64 a1)
   __int64 v23;
   __int64 result;
   __int64 v25;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v26[4];
     _QWORD* v27;
   } v26_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v28[4];
     _QWORD* v29;
   } v28_;

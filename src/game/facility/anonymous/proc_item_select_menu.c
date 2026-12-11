@@ -1118,15 +1118,15 @@ _QWORD* ProcItemSelectMenu_Unknown85_1878de0(__int64 a1)
   __int64* v18;
   __int64* v20;
   __int64* v21;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v22[4];
     _QWORD* v23;
   } v22_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v24[4];
     _QWORD* v25;
   } v24_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v26[4];
     _QWORD* v27;
     __int64 v28;
@@ -1534,11 +1534,11 @@ __int64 ProcItemSelectMenu_Unknown149_1879660(__int64 a1)
   char v1;
   __int64 v2;
   __int64 v3;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v7[4];
     _QWORD* v8;
   } v7_;
@@ -1740,15 +1740,15 @@ _QWORD* ProcItemSelectMenu_Unknown85_187a700(__int64 a1)
   __int64* v17;
   __int64* v19;
   __int64* v20;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v21[4];
     _QWORD* v22;
   } v21_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v23[4];
     _QWORD* v24;
   } v23_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v25[4];
     _QWORD* v26;
     __int64 v27;
@@ -2364,11 +2364,11 @@ __int64 ProcItemSelectMenu_Unknown149_187b3c0()
 {
   __int64 v0;
   __int64 v1;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v3[4];
     _QWORD* v4;
   } v3_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;

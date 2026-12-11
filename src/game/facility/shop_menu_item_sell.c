@@ -484,7 +484,7 @@ __int64 ShopMenuItem_Sell_Unknown80(__int64 result, __int64 a2)
     int v38;
     int v39;
   } v28_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v40[4];
     _QWORD* v41;
   } v40_;

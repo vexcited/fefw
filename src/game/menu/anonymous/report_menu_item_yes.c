@@ -110,11 +110,11 @@ __int64 ReportMenuItem_Yes_Unknown25(__int64 a1)
   __int64 v27;
   __int64 v28;
   __int64 v29;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v30[4];
     _QWORD* v31;
   } v30_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v32[4];
     _QWORD* v33;
   } v32_;

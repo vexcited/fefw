@@ -163,7 +163,7 @@ __int64 game_menu_anonymous_TransporterPoolMenu_OnInit(__int64* a1)
     __int64 v9;
     __int64 v10;
   } v9_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v11[4];
     _QWORD* v12;
   } v11_;
@@ -560,7 +560,7 @@ __int64 game_menu_anonymous_TransporterPoolMenu_AddItemList(__int64 a1)
   unsigned int v47;
   unsigned int v48;
   int v49;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v50[4];
     _QWORD* v51;
   } v50_;
@@ -907,11 +907,11 @@ __int64 game_menu_anonymous_TransporterPoolMenu_SortAndFilter(__int64 a1)
   __int64 v7;
   __int64 result;
   __int64 v9;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v12[4];
     _QWORD* v13;
   } v12_;

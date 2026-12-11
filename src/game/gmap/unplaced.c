@@ -4846,7 +4846,7 @@ __int64 game_gmap_1341d60(__int64 a1, char a2)
   int v13;
   __int16 v14;
   __int64 v15;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
@@ -4947,7 +4947,7 @@ __int64 game_gmap_1341ed0(__int64 result)
   int v7;
   __int64 v8;
   __int64 v9;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;

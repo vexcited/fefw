@@ -297,7 +297,7 @@ __int64 MapOnMapInfo_15fbc40(__int64 a1, __int64 a2)
   __int64 v47;
   __int64 v48;
   __int64 result;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v50[4];
     _QWORD* v51;
   } v50_;

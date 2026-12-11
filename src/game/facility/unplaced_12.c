@@ -809,11 +809,11 @@ __int64 game_facility_1700e60(__int64 a1, __int64 a2, char a3, __int64 a4)
   _QWORD* v90;
   __int64 v91;
   __int64 v92;
-  struct {
+  struct __attribute__((aligned(16))) {
     _BYTE v94[32];
     _BYTE* v95;
   } v94_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _BYTE v96[32];
     _BYTE* v97;
   } v96_;
@@ -1381,7 +1381,7 @@ __int64 game_facility_17078c0(__int64 a1, __int64 a2)
   __int64 v24;
   __int64 v25;
   __int64 v26;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v28[4];
     __int64* v29;
   } v28_;

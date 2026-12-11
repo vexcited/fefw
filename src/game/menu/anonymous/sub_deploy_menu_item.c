@@ -147,7 +147,7 @@ __int64 SubDeployMenuItem_Unknown6(__int64 a1)
   __int64 v2;
   char v3;
   __int64 v4;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
   } v6_;

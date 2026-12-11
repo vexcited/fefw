@@ -3425,7 +3425,7 @@ void game_gameui_158dbc0(__int64* a1, _WORD* a2, __int64 a3, char a4)
   __int64 v40;
   __int64 v41;
   __int64 v42;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v43[4];
     _QWORD* v44;
   } v43_;
@@ -4093,7 +4093,7 @@ __int64 game_gameui_1590950(__int64* a1, unsigned int a2, unsigned int a3)
 bool game_gameui_1591680()
 {
   __int64 v0;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v2[4];
     _QWORD* v3;
   } v2_;
@@ -9498,7 +9498,7 @@ __int64 game_gameui_15d2a40(__int64* a1, unsigned __int16* a2)
   int v16;
   int v17;
   int v18;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v19[4];
     _QWORD* v20;
   } v19_;

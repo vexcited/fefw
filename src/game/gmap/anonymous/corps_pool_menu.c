@@ -426,11 +426,11 @@ __n128 game_gmap_anonymous_CorpsPoolMenu_SortAndFilter(__int64 a1)
   unsigned __int64 v9;
   _DWORD* v10;
   __int64 v11;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v13[4];
     _QWORD* v14;
   } v13_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v15[4];
     _QWORD* v16;
   } v15_;

@@ -200,7 +200,7 @@ void game_map_MapPanelSortie_UpdateSortie(__int64 a1)
   __int64* v112;
   __int64 v113;
   __int64 v114;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v115[4];
     _QWORD* v116;
     char gap40_[56];

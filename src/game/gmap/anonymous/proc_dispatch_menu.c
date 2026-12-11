@@ -352,11 +352,11 @@ __int64 game_gmap_anonymous_ProcDispatchMenu_SortAndFilter(__int64 a1)
   __int64 v19;
   __int64 result;
   __int64 v21;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v22[4];
     _QWORD* v23;
   } v22_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v24[4];
     _QWORD* v25;
   } v24_;

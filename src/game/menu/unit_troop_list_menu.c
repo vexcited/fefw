@@ -1410,7 +1410,7 @@ __int64 UnitTroopListMenu_1792ee0(__int64 a1)
 __int64 UnitTroopListMenu_1792f90(__int64 a1, __int64 a2)
 {
   __int64 v1;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v3[4];
     _QWORD* v4;
   } v3_;

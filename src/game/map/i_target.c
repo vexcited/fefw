@@ -3647,7 +3647,7 @@ __int64 game_map_ITarget_EachSelectable(__int64 a1, __int64 a2, __int64 a3)
   __int64 v10;
   __int64 result;
   __int64 v12;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v13[4];
     _QWORD* v14;
   } v13_;

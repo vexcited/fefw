@@ -171,7 +171,7 @@ _QWORD* Troop_133e4e0(__int64 a1)
   __int64 v16;
   int v17;
   int v18;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v19[4];
     __int64* v20;
   } v19_;
@@ -291,7 +291,7 @@ __int64 Troop_133e6e0(__int64 a1)
   int v7;
   __int16 v8;
   __int64 v9;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;
@@ -588,7 +588,7 @@ __int64 Troop_133ec20(__int64 result)
   __int16 v6;
   __int64 v7;
   __int64 v8;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;
@@ -1749,7 +1749,7 @@ __int64 Troop_1342b80(__int64 a1)
   __int64 v8;
   __int64 v9;
   __int64 result;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v11[4];
     _QWORD* v12;
   } v11_;
@@ -1845,7 +1845,7 @@ __attribute__((swiftcall)) void game_gmap_Troop_GetAmong(PSEUDO_X8 x8_,
   __int64 v10;
   __int64 v11;
   __int64 v12;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v13[4];
     _QWORD* v14;
   } v13_;

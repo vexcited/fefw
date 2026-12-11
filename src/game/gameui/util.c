@@ -14167,7 +14167,7 @@ __int64* game_gameui_Util_SetBasicStatusForUnitInfo(__int64* result, __int64 a2)
     __int64 v8;
     __int64* v9;
   } v8_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;
@@ -15687,7 +15687,7 @@ void game_gameui_Util_SetGrowthRateForUnitInfo(__int64 a1, __int64 a2)
   __int64 v27;
   __int64 v28;
   __int64* v29;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v30[4];
     _QWORD* v31;
   } v30_;
@@ -15849,7 +15849,7 @@ __attribute__((swiftcall)) void game_gameui_Util_GetNewSkillList(PSEUDO_X8 x8_,
   __int64* v24;
   __int64 v25;
   __int64 v26;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v27[4];
     _QWORD* v28;
   } v27_;
@@ -16249,7 +16249,7 @@ __attribute__((swiftcall)) void game_gameui_Util_GetNewMagicList(PSEUDO_X8 x8_,
   __int64 v36;
   __int64 v37;
   __int64 v38;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD* v39[4];
     _QWORD** v40;
   } v39_;
@@ -16508,7 +16508,7 @@ void game_gameui_Util_SetArtsSkillStatusForCompare(__int64* a1, __int64 a2,
   __int64 v10;
   __int64 v11;
   __int64 v12;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v13[4];
     _QWORD* v14;
   } v13_;
@@ -16589,7 +16589,7 @@ void game_gameui_Util_SetGambitSkillStatus(__int64* a1, _DWORD* a2, __int64 a3,
   __int64 v47;
   __int64* v48;
   __int64* v49;
-  struct {
+  struct __attribute__((aligned(16))) {
     char gap0_[32];
     _BYTE v50[32];
     _QWORD* v51;
@@ -17046,7 +17046,7 @@ game_gameui_Util_GetCorpsStatusUnitList(PSEUDO_X8 x8_, char a1, char a2, int a3)
   __int64 v77;
   unsigned int v78;
   unsigned int v79;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v80[4];
     _QWORD* v81;
   } v80_;
@@ -18684,7 +18684,7 @@ game_gameui_Util_CollectBlazeArtsInfo_159cce0(PSEUDO_X8 x8_, __int64 a1,
   __int64 v25;
   __int64 v26;
   __int64 v27;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v28[4];
     _QWORD* v29;
   } v28_;

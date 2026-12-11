@@ -5865,11 +5865,11 @@ __int64* game_map_15c0d00(_QWORD* a1)
   char v30;
   int v31;
   int v32;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v33[4];
     _QWORD* v34;
   } v33_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v35[4];
     __int64* v36;
   } v35_;
@@ -6437,7 +6437,7 @@ bool game_map_1829460(__int64 a1, __int64 a2)
   char v87;
   int v88;
   int v90;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v91[4];
     _QWORD* v92;
   } v91_;
@@ -7867,7 +7867,7 @@ __int64 game_map_19f5240(__int64 a1)
   __int64 v215;
   __int64 v216;
   int v217;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v219[4];
     _QWORD* v220;
   } v219_;

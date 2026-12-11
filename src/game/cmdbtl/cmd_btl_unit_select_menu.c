@@ -475,7 +475,7 @@ void game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce(__int64 a1)
   __int64 v47;
   __int64 v48;
   _QWORD* v49;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (*v50[4])(__int64);
     __int64 (**v51)(__int64);
   } v50_;

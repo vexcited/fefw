@@ -3479,7 +3479,7 @@ __int64 game_menu_anonymous_17b0590(int a1)
   __int64 v8;
   __int64 v9;
   __int64 v10;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v12[4];
     _QWORD* v13;
   } v12_;
@@ -3656,11 +3656,11 @@ bool game_menu_anonymous_184ef30(unsigned int a1)
   __int64 v4;
   _BOOL4 v5;
   __int64 v6;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v8[4];
     _QWORD* v9;
   } v8_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;

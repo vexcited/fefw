@@ -20463,7 +20463,7 @@ void game_map_f06e20(__int64 a1)
   _BYTE* v209;
   __int64 v210;
   __int64 v212;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v213[4];
     _QWORD* v214;
   } v213_;

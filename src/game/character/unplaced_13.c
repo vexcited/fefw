@@ -50,7 +50,7 @@ void game_character_10cd6a0(_QWORD* a1, char* a2, float a3, float a4)
   __int64 v34;
   __int64 v35;
   __int64 v36;
-  struct {
+  struct __attribute__((aligned(16))) {
     _BYTE v37[32];
     _BYTE* v38;
     char gap40_[8];
@@ -64,7 +64,7 @@ void game_character_10cd6a0(_QWORD* a1, char* a2, float a3, float a4)
     char gap88_[4];
     float v44;
   } v41_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v45[4];
     _QWORD* v46;
   } v45_;

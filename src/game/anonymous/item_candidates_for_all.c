@@ -350,15 +350,15 @@ void ItemCandidatesForAll_12eff40()
     unsigned __int8* v224;
     __int64 v225;
   } v211_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v226[4];
     _QWORD* v227;
   } v226_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v228[4];
     _QWORD* v229;
   } v228_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v230[4];
     _QWORD* v231;
   } v230_;

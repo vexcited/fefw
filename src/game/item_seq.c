@@ -524,7 +524,7 @@ __int64 game_ItemSeq_GainBind_8afdf0(__int64 a1, __int64 a2, __int64 a3)
   int v16;
   __int64 v17;
   __int64 v18;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v19[4];
     _QWORD* v20;
   } v19_;

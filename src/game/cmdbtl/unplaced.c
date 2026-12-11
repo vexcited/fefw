@@ -710,7 +710,7 @@ __int64 game_cmdbtl_e76940(__int64 a1, __int64* a2)
   __int64 i;
   __int64 v6;
   char v7;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;

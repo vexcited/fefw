@@ -1755,7 +1755,7 @@ __int64 game_gameui_15858a0(__int64* a1, _QWORD* a2)
     __int64* v62;
     __int64 v63;
   } v62_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v64[4];
     _QWORD* v65;
   } v64_;

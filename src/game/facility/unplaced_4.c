@@ -2568,7 +2568,7 @@ _QWORD* game_facility_187c870(unsigned __int16* a1, char a2, __int64 a3)
 {
   _QWORD* result;
   __int64 v5;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
   } v6_;

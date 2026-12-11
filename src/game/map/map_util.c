@@ -217,7 +217,7 @@ _QWORD* game_map_MapUtil_GetCheerUnit(__int64 a1)
   int v16;
   __int64 v17;
   __int64 v18;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v19[4];
     _QWORD* v20;
   } v19_;

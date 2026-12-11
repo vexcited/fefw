@@ -205,7 +205,7 @@ void game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList(_QWORD* a1)
   __int64 v20;
   _QWORD* v21;
   __int64 v22;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v23[4];
     _QWORD* v24;
   } v23_;

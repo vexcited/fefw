@@ -376,7 +376,7 @@ __int64 SpotAttachmentExplore_151a540()
   __int64 v5;
   __int64 v6;
   __int64 v7;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;

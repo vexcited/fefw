@@ -193,7 +193,7 @@ __int64 BonusExpList_7ffec0(__int64* a1, __int64 a2)
   int v37;
   int v38;
   signed int v39;
-  struct {
+  struct __attribute__((aligned(16))) {
     _BYTE v40[32];
     _BYTE* v41;
   } v40_;

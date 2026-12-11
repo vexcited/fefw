@@ -2575,7 +2575,7 @@ __int64 fs_Manager_createFileAsync_fs_File(__int64 a1, __int64 a2)
     __int64 v14;
     __int64 v15;
   } v14_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
@@ -5064,7 +5064,7 @@ __int64 fs_Manager_createFileAsync_fs_ElfFile(__int64 a1, __int64 a2)
     __int64 v14;
     __int64 v15;
   } v14_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
@@ -6667,7 +6667,7 @@ __int64 fs_Manager_createFileAsync_fs_BntxFile(__int64 a1, __int64 a2)
     __int64 v14;
     __int64 v15;
   } v14_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
@@ -7385,7 +7385,7 @@ __int64 fs_Manager_createFileAsync_fs_PropertyFile(__int64 a1, __int64 a2)
     __int64 v14;
     __int64 v15;
   } v14_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;

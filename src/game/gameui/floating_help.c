@@ -1068,7 +1068,7 @@ __int64 FloatingHelp_18ade60(__int64* a1)
   __int64 v5;
   __int64 v6;
   __int64 v8;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;

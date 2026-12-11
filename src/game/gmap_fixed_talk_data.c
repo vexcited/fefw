@@ -38,7 +38,7 @@ __int64 game_GmapFixedTalkData_IsCondition(__int64 a1, __int64 a2, __int64 a3)
   __int64 v19;
   __int64* v20;
   __int64 v21;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v22[4];
     _QWORD* v23;
   } v22_;

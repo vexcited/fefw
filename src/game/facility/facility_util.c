@@ -1148,12 +1148,12 @@ __int64 FacilityUtil_9495e0()
   __int64 v21;
   __int64 v22;
   __int64 v23;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v25[4];
     _QWORD* v26;
   } v25_;
   unsigned int v27;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v28[4];
     _QWORD* v29;
   } v28_;

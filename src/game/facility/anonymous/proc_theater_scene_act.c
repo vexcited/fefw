@@ -4081,7 +4081,7 @@ game_facility_anonymous_ProcTheaterSceneAct_PlaySpecialTelop(__int64 result)
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;

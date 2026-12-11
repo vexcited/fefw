@@ -307,7 +307,7 @@ __attribute__((swiftcall)) void game_gmap_BanquetManager_GetFood(PSEUDO_X8 x8_,
   __int64 v41;
   __int64 v42;
   __int64 v43;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v44[4];
     _QWORD* v45;
   } v44_;
@@ -548,7 +548,7 @@ __attribute__((swiftcall)) void game_gmap_BanquetManager_GetTaste(PSEUDO_X8 x8_,
   __int64 v41;
   __int64 v42;
   __int64 v43;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v44[4];
     _QWORD* v45;
   } v44_;

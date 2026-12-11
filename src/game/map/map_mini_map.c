@@ -791,7 +791,7 @@ __int64 MapMiniMap_18e9a40(__int64 a1)
     char* v408;
     int v409;
   } v405_;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v410[4];
     __int64* v411;
   } v410_;
