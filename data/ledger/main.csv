@@ -46452,7 +46452,7 @@ f2a8c0,136,verified,src/game/gmap/anonymous/proc_gmap_warp_list.c,ProcGmapWarpLi
 f2a950,244,verified,src/game/gmap/anonymous/proc_gmap_warp_list.c,ProcGmapWarpList_f2a950
 f2aa60,356,verified,src/game/unnamed/b013_1.c,GameHr_f2aa60
 f2abd0,16,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_f2abd0v
-f2abe0,2624,disputed,src/game/unnamed/b013_2.c,GameHr_f2abe0
+f2abe0,2624,verified,src/game/unnamed/b013_2.c,GameHr_f2abe0
 f2b7e0,364,verified,src/game/proc/unread_proc_singletons.cpp,_ZN4game21ProcJumpableSingletonINS_3hub12_GLOBAL__N_114ProcHubSeqExitENS2_5LabelEE9ApplyJumpEv
 f2b960,640,verified,src/game/unnamed/b013_1.c,GameHr_f2b960
 f2bbf0,380,verified,src/game/unnamed/b013_1.c,GameHr_f2bbf0

@@ -123,7 +123,7 @@ extern __int64 GameData_221fef0;
 extern char GameData_221fef8;
 extern __int64 GameData_2220558;
 extern int GameData_2220560;
-extern char GameData_2220564;
+extern unsigned __int8 GameData_2220564;
 extern char GameData_2222318;
 extern char GameData_2222320;
 extern __int64 GameData_2222328;
