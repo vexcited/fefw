@@ -1699,7 +1699,7 @@ a6640,84,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util14TVFormatString
 a66a0,164,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util13TFormatStringEPFvmPKciEmS2_z
 a6750,116,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util10TVSNPrintfEPcmPKcSt9__va_list
 a67d0,196,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util9TSNPrintfEPcmPKcz
-a68a0,1808,disputed,src/nn/util/unplaced_2.c,nn_util_a68a0
+a68a0,2000,verified,src/nn/util/unplaced_2.c,nn_util_a68a0
 a7120,764,verified,src/nn/util/unplaced.c,nn_util_a7120
 a7480,92,verified,src/nn/util/unplaced.c,nn_util_a7480
 a74e0,56,verified,src/nn/util/utf.cpp,_ZN2nn4util30ConvertStringUtf8ToUtf16NativeEPtiPKci

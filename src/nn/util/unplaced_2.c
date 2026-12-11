@@ -7,7 +7,7 @@ __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 nn_util_detail_ConvertToExponentStyleStringWithPoint_plt(_QWORD, _QWORD,
                                                                  _QWORD,
                                                                  double);
-double __trunctfdf2();
+double __trunctfdf2(long double);
 __int64 nn_util_a68a0(__int64 a1, int* a2, __int64 a3);
 
 __int64 nn_util_a68a0(__int64 a1, int* a2, __int64 a3)
@@ -20,6 +20,7 @@ __int64 nn_util_a68a0(__int64 a1, int* a2, __int64 a3)
   __int64 v8;
   double v9;
   double* v10;
+  long double* arg;
   char v11;
   int v12;
   int v13;
@@ -141,9 +142,13 @@ __int64 nn_util_a68a0(__int64 a1, int* a2, __int64 a3)
   if ((*((_BYTE*)a2 + 1) & 8) != 0) {
     if ((v8 & 0x80000000) == 0 ||
         (*(_DWORD*)(a3 + 28) = v8 + 16, (unsigned int)v8 > 0xFFFFFFF0)) {
-      *(_QWORD*)a3 = ((*(_QWORD*)a3 + 15LL) & 0xFFFFFFFFFFFFFFF0LL) + 16;
+      arg = (long double*)((*(_QWORD*)a3 + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+      *(_QWORD*)a3 = (__int64)arg + 16;
     }
-    v9 = __trunctfdf2();
+    else {
+      arg = (long double*)(*(_QWORD*)(a3 + 16) + v8);
+    }
+    v9 = __trunctfdf2(*arg);
     if ((*(_QWORD*)&v9 & 0x8000000000000000LL) != 0) {
       goto LABEL_12;
     }
@@ -181,9 +186,17 @@ LABEL_20:
   v13 = 1;
 LABEL_21:
   *(_DWORD*)(a1 + 52) = v13;
-  if (fabs(v9) == __builtin_inff()) {
+  if (v9 != v9 || fabs(v9) == __builtin_inff()) {
     v14 = *(_DWORD*)(a1 + 60);
-    if ((v14 & 0x400) != 0) {
+    if (v9 != v9) {
+      if ((v14 & 0x400) != 0) {
+        v15 = "NAN";
+      }
+      else {
+        v15 = "nan";
+      }
+    }
+    else if ((v14 & 0x400) != 0) {
       v15 = "INF";
     }
     else {
