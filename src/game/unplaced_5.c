@@ -687,7 +687,10 @@ float GameHr_1025be0(__int64, __int64, char);
 float game_character_10b9f40(int32x2_t*, _QWORD*, __int64, char);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
-int strncmp_alt1(const char*, const char*, unsigned __int64) __asm__("strncmp");
+// The caller returns the full x0 these leave, so they are typed 64 bit.
+unsigned __int64 strcmp_x0(const char*, const char*) __asm__("strcmp");
+unsigned __int64 strncmp_x0(const char*, const char*,
+                            unsigned __int64) __asm__("strncmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void BattleSide_Destructor_alt1(_QWORD*) __asm__("BattleSide_Destructor");
 void GameHr_1017900(__int64*, __int64*);
@@ -9010,9 +9013,9 @@ LABEL_60:
         if (*v44 == 0) {
           goto LABEL_106;
         }
-        result = strcmp_alt1(*(const char**)(*(_QWORD*)(a1 + 24) +
-                                             ((v42 - v40) << 32 >> 27) + 32),
-                             "null");
+        result = strcmp_x0(*(const char**)(*(_QWORD*)(a1 + 24) +
+                                           ((v42 - v40) << 32 >> 27) + 32),
+                           "null");
         if ((_DWORD)result == 0) {
           goto LABEL_106;
         }
@@ -9434,7 +9437,7 @@ LABEL_60:
           if ((int)result < 4) {
             goto LABEL_106;
           }
-          result = strcmp_alt1(&v44[(unsigned int)(result - 3)], "Out");
+          result = strcmp_x0(&v44[(unsigned int)(result - 3)], "Out");
           if ((_DWORD)result != 0) {
             goto LABEL_106;
           }
@@ -9451,7 +9454,7 @@ LABEL_60:
           v111 = *(v108 - 5);
           result = strstr_alt1(v111, "Start");
           if (result != 0) {
-            result = strncmp_alt1(v44, v111, result - (_QWORD)v111);
+            result = strncmp_x0(v44, v111, result - (_QWORD)v111);
             if ((_DWORD)result == 0) {
               *((_DWORD*)v110 + 3) = v107;
             }
