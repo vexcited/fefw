@@ -271,9 +271,9 @@ __int64 game_combat_d360c0(__int64 a1, unsigned int a2, __int64* a3)
   unsigned __int64 v56;
   __int64 v57;
   __int64 v58;
-  unsigned __int8 v59[12];
-  unsigned __int8 v60[12];
   unsigned __int8 v61[12];
+  unsigned __int8 v60[12];
+  unsigned __int8 v59[12];
 
   if ((a2 & 0x80000000) != 0) {
     return 0xFFFFFFFFLL;

@@ -40242,7 +40242,7 @@ d35b60,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd35b60
 d35bc0,324,verified,src/game/unnamed/e004_0.c,GameHr_d35bc0
 d35d20,264,verified,src/game/unnamed/b011_0.c,GameHr_d35d20
 d35e40,592,verified,src/game/unnamed/b011_0.c,GameHr_d35e40
-d360c0,836,disputed,src/game/combat/unplaced.c,game_combat_d360c0
+d360c0,836,verified,src/game/combat/unplaced.c,game_combat_d360c0
 d36420,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat10PhotoSpotsELb0EE10InitializeEv
 d36430,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat10PhotoSpotsELb0EE8FinalizeEv
 d36440,5844,verified,src/game/unnamed/b028_0.c,GameHr_d36440
