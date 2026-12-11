@@ -1770,18 +1770,19 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
       vqtbl1_s8(v30, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
   *(int8x8_t*)&LANES128(v12).n128_i8[8] =
       vqtbl1_s8(v31, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
-  v34 = vmlsq_f32(vmulq_f32(v32, v21), v19, v22);
-  v35 = vmulq_f32(v22, v12);
+  v34 = PSEUDO_FMLSQ(PSEUDO_FMULQ(v32, v21), v19, v22);
+  v35 = PSEUDO_FMULQ(v22, v12);
   LANES128(v22).n128_u64[0] =
       LANES64_OF(vqtbl1_s8(v31, COERCE_AS(int8x8_t, 0xB0A090807060504LL)))
           .n64_u64[0];
   *(int8x8_t*)&LANES128(v22).n128_i8[8] =
       vqtbl1_s8(v31, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-  v36 = vmulq_f32(v28, vmlsq_f32(vmulq_f32(v19, v22), v12, v32));
+  v36 = PSEUDO_FMULQ(
+      v28, PSEUDO_FMLSQ(PSEUDO_FMULQ(v19, v22), v12, v32));
   v37 = vnegq_f32(v28);
   v38 = vmlaq_lane_f32(
-      vmulq_n_f32(vmulq_f32(v34, v37), LANES128(v14).n128_f32[0]),
-      vmulq_f32(vmlsq_f32(v35, v21, v22), v37),
+      vmulq_n_f32(PSEUDO_FMULQ(v34, v37), LANES128(v14).n128_f32[0]),
+      PSEUDO_FMULQ(PSEUDO_FMLSQ(v35, v21, v22), v37),
       COERCE_AS(float32x2_t, LANES128(v14).n128_u64[0]), 1);
   v39 = vbicq_s8(v36, v27);
   result[5] = v39;
@@ -2401,15 +2402,12 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
                 vqtbl1_s8(v107, COERCE_AS(int8x8_t, 0xF0E0D0C07060504LL));
             *(int8x8_t*)&LANES128(v105).n128_i8[8] =
                 vqtbl1_s8(v107, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-            v111 = vmlsq_f32(vmulq_f32(v108, v110), v105, v109);
+            v111 = PSEUDO_FMLSQ(vmulq_f32(v108, v110), v105, v109);
             v112 = vmulq_f32(v111, v111);
             LANES128(v112).n128_u64[0] =
                 LANES64_OF(
-                    vadd_f32(
-                        COERCE_AS(
-                            float32x2_t,
-                            LANES128_OF(vextq_s8(v112, v112, 8u)).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v112).n128_u64[0])))
+                    vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v112)),
+                             vget_low_f32(COERCE_AS(float32x4_t, v112))))
                     .n64_u64[0];
             LANES128(v112).n128_u64[0] =
                 LANES64_OF(
@@ -2427,11 +2425,8 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
             v118 = vmulq_f32(*(float32x4_t*)LANES64(*(a3)).n64_u64, v117);
             LANES128(v118).n128_u64[0] =
                 LANES64_OF(
-                    vadd_f32(
-                        COERCE_AS(
-                            float32x2_t,
-                            LANES128_OF(vextq_s8(v118, v118, 8u)).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v118).n128_u64[0])))
+                    vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v118)),
+                             vget_low_f32(COERCE_AS(float32x4_t, v118))))
                     .n64_u64[0];
             LANES128(v112).n128_u64[0] = LANES128(v117).n128_u64[0];
             LANES128(v112).n128_u64[1] =
@@ -2462,15 +2457,12 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
                     .n64_u64[0];
             *(int8x8_t*)&LANES128(v120).n128_i8[8] =
                 vqtbl1_s8(v119, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-            v122 = vmlsq_f32(v121, v120, v109);
+            v122 = PSEUDO_FMLSQ(v121, v120, v109);
             v123 = vmulq_f32(v122, v122);
             LANES128(v123).n128_u64[0] =
                 LANES64_OF(
-                    vadd_f32(
-                        COERCE_AS(
-                            float32x2_t,
-                            LANES128_OF(vextq_s8(v123, v123, 8u)).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v123).n128_u64[0])))
+                    vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v123)),
+                             vget_low_f32(COERCE_AS(float32x4_t, v123))))
                     .n64_u64[0];
             LANES128(v123).n128_u64[0] =
                 LANES64_OF(
@@ -2489,11 +2481,8 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
             v127 = vmulq_f32(*(float32x4_t*)LANES64(*(a3)).n64_u64, v126);
             LANES128(v127).n128_u64[0] =
                 LANES64_OF(
-                    vadd_f32(
-                        COERCE_AS(
-                            float32x2_t,
-                            LANES128_OF(vextq_s8(v127, v127, 8u)).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v127).n128_u64[0])))
+                    vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v127)),
+                             vget_low_f32(COERCE_AS(float32x4_t, v127))))
                     .n64_u64[0];
             LODWORD(v106) =
                 LANES64_OF(
