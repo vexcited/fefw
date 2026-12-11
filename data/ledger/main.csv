@@ -76922,7 +76922,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1755620,268,verified,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown17
 1755730,1096,verified,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown55
 1755b80,820,verified,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown71
-1755ec0,336,disputed,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown72
+1755ec0,336,verified,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown72
 1756010,168,verified,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown73
 17560c0,176,verified,src/game/telop/anonymous/exp_menu_item.c,ExpMenuItem_Unknown75
 1756170,272,verified,src/game/unnamed/b023_1.c,GameHr_1756170
@@ -78024,7 +78024,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 179fd20,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitMakeBodySelectMenu::MoveToLR(int, bool)::$_0, bool (game::menu::UnitMakeMenuItem*)>::target_type()"
 179fd30,376,verified,src/game/menu/unplaced_5.c,game_menu_179fd30
 179fec0,480,verified,src/game/menu/unplaced.c,game_menu_179fec0
-17a0100,192,disputed,src/game/unnamed/b023_2.c,GameHr_17a0100
+17a0100,524,verified,src/game/unnamed/b023_2.c,GameHr_17a0100
 17a0340,416,verified,src/game/unnamed/b023_2.c,GameHr_17a0340
 17a0500,760,verified,src/game/unnamed/b023_2.c,GameHr_17a0500
 17a0810,164,verified,src/game/unnamed/b023_2.c,GameHr_17a0810

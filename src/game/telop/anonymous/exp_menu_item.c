@@ -770,7 +770,8 @@ void ExpMenuItem_Unknown72(__int64 a1, long double a2)
   case 2:
     a2 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 88)));
-    if (*(_DWORD*)(a1 + 84) != 2 && *(float*)&a2 >= 0x1.0000000000000p+3f) {
+    if (*(_DWORD*)(a1 + 84) != 2 &&
+        !(*(float*)&a2 < 0x1.0000000000000p+3f)) {
       v5 = (_DWORD*)a1;
       if (((*(__int64 (**)(__int64, long double))(*(_QWORD*)a1 + 584LL))(a1,
                                                                          a2) &
