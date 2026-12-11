@@ -132,6 +132,8 @@ float game_combat_e443d0()
       goto LABEL_19;
     }
     if (*(_DWORD*)(v0 + 84) == 4) {
+      // The original loads x0 for this call, which the callee never reads.
+      (void)*(volatile __int64*)(*(_QWORD*)(*(_QWORD*)(v0 + 8) + 64) + 8);
       CombatLegionManager_e2dfe0((void*)(v5), *(float*)(v0 + 32)),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -383,6 +385,7 @@ __int64 game_combat_e4cdb0(unsigned __int64 a1)
     __int64 v82;
     char gap120_[8];
     __int64 (***v83)();
+    char gaptail_[8];
   } f_;
 
   v2 = (__int64*)fw_memory_g_heap_manager_ptr;

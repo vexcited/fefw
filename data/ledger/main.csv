@@ -43172,7 +43172,7 @@ e4bf40,1912,verified,src/game/unnamed/b012_2.c,GameHr_e4bf40
 e4c790,292,verified,src/game/combat/legion_gambit.c,LegionGambit_e4c790
 e4c8c0,752,verified,src/game/combat/legion_gambit.c,LegionGambit_e4c8c0
 e4cbb0,244,verified,src/game/unnamed/e004_0.c,GameHr_e4cbb0
-e4cdb0,1852,disputed,src/game/combat/unplaced_11.c,game_combat_e4cdb0
+e4cdb0,1852,verified,src/game/combat/unplaced_11.c,game_combat_e4cdb0
 e4d550,1084,verified,src/game/combat/legion_gambit.c,LegionGambit_e4d550
 e4d990,1536,verified,src/game/combat/legion_gambit.c,LegionGambit_e4d990
 e4df90,280,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIN4game16UnrecoveredValueILj8ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_
