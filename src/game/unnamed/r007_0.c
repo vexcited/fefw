@@ -3753,7 +3753,7 @@ __int64 GameHr_13407e0(__int64 result)
       v10 = result + 264;
       a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(LODWORD(a2)));
     }
-    else if (v6 <= 0x0.0p+0f) {
+    else if (!(v6 > 0x0.0p+0f)) {
       result = (*(__int64 (**)(__int64, int*, __int64))(
           *(_QWORD*)(result + 264) + 8LL))(result + 264, &v12, result + 296);
       if ((result & 1) == 0) {

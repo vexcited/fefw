@@ -1235,7 +1235,7 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
         LANES128_OF(vzip2q_s32(v13, vuzp1q_s32(v13, v12))).n128_u64[0];
     LODWORD(v187_.v189) = v149;
     physx_Gu_computeBoxAroundCapsule((float*)&v187_.v187, &v163_.v163);
-    if (v163_.v171 >= 0x0.0p+0f) {
+    if (!(v163_.v171 < 0x0.0p+0f)) {
       v21 = v163_.v164 - v163_.v166;
       if (v163_.v163 >= (float)-v163_.v167) {
         v22 = v163_.v164 - v163_.v166;
@@ -1819,7 +1819,7 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
     }
     v124 = LANES64_OF(vsub_f32(v61, *(float32x2_t*)(a3 + 80))).n64_f32[0];
     v15 = *(_DWORD*)(v179_.v179 + 4LL * v158);
-    if (v124 >= 0x0.0p+0f) {
+    if (!(v124 < 0x0.0p+0f)) {
       break;
     }
     v14 = v159;

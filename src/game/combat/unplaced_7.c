@@ -131,7 +131,7 @@ void game_combat_1065370(int** a1, double a2, long double a3)
                       GameHr_10a00a0(*(float*)(GameData_21d8778 + 72), a3,
                                      *(float*)(GameData_21d8778 + 76)));
         }
-        if (v39 > 0x0.0p+0f) {
+        if (!(v39 <= 0x0.0p+0f)) {
           *(_DWORD*)(v32 + 160) = 0;
           *(float*)(v32 + 164) = v39;
           *(_DWORD*)(v32 + 168) = 0;

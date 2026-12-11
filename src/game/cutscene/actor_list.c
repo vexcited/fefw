@@ -1170,7 +1170,7 @@ LABEL_24:
   v27 = v6 + 13;
   v28 = v23;
   v31 = v24;
-  if (v26 == v25 || *(float*)(v25 - 4) <= v24) {
+  if (v26 == v25 || !(*(float*)(v25 - 4) > v24)) {
     AnimCtrlModule_a78450(v27, &v31);
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v28 + 8),

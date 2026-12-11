@@ -781,7 +781,7 @@ void game_menu_anonymous_16758d0(__int64 a1, __int64 a2)
           v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s2", "=w")),
           v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w"));
           v44 = (float)(v43 + (float)v19) - v40;
-          if (v44 >= 0x0.0p+0f) {
+          if (!(v44 < 0x0.0p+0f)) {
             v48 = v25 + (float)(v25 * (float)((float)(v44 / (float)v19) *
                                               -0x1.cccccc0000000p-1f));
             if (v48 <= 0x1.99999a0000000p-4f) {

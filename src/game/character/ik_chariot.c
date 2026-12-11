@@ -1595,7 +1595,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
           v31 = v41;
         }
       }
-      else if (v26 >= -0x1.6a09e60000000p-1f) {
+      else if (!(v26 < -0x1.6a09e60000000p-1f)) {
         v32 = (float)-v26 / v29;
         v31 = (float)(PSEUDO_UNFUSED(
                   v32 *
@@ -1696,7 +1696,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
               .n64_u64[0];
       v47 = game_1062d90((float*)&v70, (float*)&v65_.v65);
       v48 = *(float*)(*(_QWORD*)GameData_212d270 + 208LL);
-      if (v48 > 0x0.0p+0f) {
+      if (!(v48 <= 0x0.0p+0f)) {
         v49 = -(float)((float)((float)(v47 / 0x1.921fb60000000p+0f) +
                                -0x1.0000000000000p+0f) *
                        v31);
@@ -1705,7 +1705,7 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
           goto LABEL_35;
         }
         v50 = *(float*)(a1 + 32);
-        if (v50 > 0x0.0p+0f) {
+        if (!(v50 <= 0x0.0p+0f)) {
           v64 = -(float)((float)((float)(v47 / 0x1.921fb60000000p+0f) +
                                  -0x1.0000000000000p+0f) *
                          v31);

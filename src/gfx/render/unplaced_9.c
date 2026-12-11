@@ -275,7 +275,7 @@ void gfx_render_18ddc20(__int64* a1)
                           1) +
                       (float)(LANES128(v22).n128_f32[0] * *(float*)&v142[1])) +
               (float)(LANES128(v22).n128_f32[2] * *((float*)&v131 + 2)));
-  if (*(float*)&v23 < 0x0.0p+0f) {
+  if (!(*(float*)&v23 >= 0x0.0p+0f)) {
     v24 = *(float*)&v129 +
           (float)((float)(vmuls_lane_f32(
                               LANES128(v133).n128_f32[0],
@@ -320,13 +320,13 @@ void gfx_render_18ddc20(__int64* a1)
     }
   }
   v31 = *((float*)&v21 + 2);
-  if (*((float*)&v21 + 2) >= 0x0.0p+0f) {
+  if (!(*((float*)&v21 + 2) < 0x0.0p+0f)) {
     {
       __typeof__(v23) z_ = (__typeof__(v23)){0};
       LODWORD(z_) = LANES128(v136).n128_u32[1];
       v23 = z_;
     }
-    if (LANES128(v136).n128_f32[1] <= 0x0.0p+0f) {
+    if (!(LANES128(v136).n128_f32[1] > 0x0.0p+0f)) {
       v23 = COERCE_AS(__n128, vmulq_f32(v7[5], v7[5]));
       *(float32x2_t*)&v23 = vadd_f32(
           COERCE_AS(float32x2_t, LANES128_OF(vextq_s8(*(int8x16_t*)&v23,
@@ -334,7 +334,7 @@ void gfx_render_18ddc20(__int64* a1)
                                      .n128_u64[0]),
           *(float32x2_t*)&v23);
       *(float32x2_t*)&v23 = vpadd_f32(*(float32x2_t*)&v23, *(float32x2_t*)&v23);
-      if (*(float*)&v23 > 0x0.0p+0f) {
+      if (!(*(float*)&v23 <= 0x0.0p+0f)) {
         if (v3 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
                                     memory_order_relaxed);
@@ -1181,7 +1181,7 @@ void gfx_render_18de700(__int64* a1, float a2)
                           1) +
                       (float)(LANES128(v24).n128_f32[0] * *(float*)&v118[1])) +
               (float)(LANES128(v24).n128_f32[2] * *((float*)&v107 + 2)));
-  if (*(float*)&v25 < 0x0.0p+0f) {
+  if (!(*(float*)&v25 >= 0x0.0p+0f)) {
     v26 = *(float*)&v105 +
           (float)((float)(vmuls_lane_f32(
                               LANES128(v109).n128_f32[0],

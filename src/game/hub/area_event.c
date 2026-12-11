@@ -1101,8 +1101,8 @@ _QWORD* AreaEvent_d5a220(_QWORD* result, float32x4_t* a2, float32x4_t* a3)
                       v13 = a2;
                       LANES128(v24).n128_f32[0] =
                           v16 + LANES128(v36).n128_f32[0];
-                      if ((float)(v16 + LANES128(v36).n128_f32[0]) >=
-                          *(float*)&v35) {
+                      if (!((float)(v16 + LANES128(v36).n128_f32[0]) <
+                          *(float*)&v35)) {
                         goto LABEL_36;
                       }
                     }

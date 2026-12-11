@@ -2011,7 +2011,7 @@ void game_character_CharacterObservable_CharacterObservable_lambda2_Invoke(
                 v56 = 1;
                 goto LABEL_106;
               }
-              if (*(float*)(v5 + 348) <= 0x0.0p+0f ||
+              if (!(*(float*)(v5 + 348) > 0x0.0p+0f) ||
                   *(_BYTE*)(*(_QWORD*)(v5 + 8) + 289LL) != 1) {
                 return;
               }

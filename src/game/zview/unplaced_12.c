@@ -2010,8 +2010,8 @@ LABEL_302:
                 LODWORD(z_) = LANES128(v23).n128_u32[1];
                 v25 = z_;
               }
-              if ((float)(LANES128(v22).n128_f32[1] - *(float*)(v253 + 552)) <=
-                  LANES128(v23).n128_f32[1]) {
+              if (!((float)(LANES128(v22).n128_f32[1] - *(float*)(v253 + 552)) >
+                  LANES128(v23).n128_f32[1])) {
                 v25 = COERCE_LONG_DOUBLE(
                     (unsigned __int128)(unsigned int)COERCE_AS(
                         unsigned int, (float)(LANES128(v23).n128_f32[1] -

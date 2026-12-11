@@ -209,8 +209,8 @@ bool llvm_libcxx_21_libcxx_include___vector_a57070(float32x2_t* a1,
         }
       }
       v32 = v21 + (float)(LANES64(v25).n64_f32[0] * v18);
-      if (v32 >= 0x0.0p+0f) {
-        if (v32 <= v17) {
+      if (!(v32 < 0x0.0p+0f)) {
+        if (!(v32 > v17)) {
           v14 = v32 / v17;
         }
         else {

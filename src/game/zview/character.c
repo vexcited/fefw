@@ -1401,7 +1401,7 @@ __int64 game_zview_Character_Character_lambda0_Invoke(__int64 a1)
                 v17 = vsubq_f32(v13[3], v13[4]);
                 v18 = fabsf(LANES128(v17).n128_f32[0]) * 0x1.0000000000000p-1f;
                 v19 = fabsf(LANES128(v17).n128_f32[2]) * 0x1.0000000000000p-1f;
-                if (v18 >= v19) {
+                if (!(v18 < v19)) {
                   v19 = v18;
                 }
                 v20 = v19 / 0x1.69fbe80000000p+0f;

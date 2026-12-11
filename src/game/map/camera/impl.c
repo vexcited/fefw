@@ -75,7 +75,7 @@ __int64 game_map_camera_7c1bb0(__int64 a1, __int64 a2)
       a4 = z_;
     }
   }
-  else if (*(float*)(a1 + 24) <= 0x0.0p+0f) {
+  else if (!(*(float*)(a1 + 24) > 0x0.0p+0f)) {
     if (((*(__int64 (**)(__int64, int*, __int64, float))(
              *(_QWORD*)(a1 + 16) + 8LL))(a1 + 16, &v24_.v24, a1 + 48,
                                          *(float*)&v24_.v24) &

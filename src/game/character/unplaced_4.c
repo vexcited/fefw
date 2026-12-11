@@ -2486,7 +2486,7 @@ LABEL_11:
   else {
     v16 = 0x1.0000000000000p+0f;
   }
-  if (v14 >= 0x0.0p+0f) {
+  if (!(v14 < 0x0.0p+0f)) {
     v17 = v16;
   }
   else {
@@ -2554,11 +2554,11 @@ LABEL_11:
                                                (_QWORD)GameData_212c2f0 + 12)) *
                              (float)(v26 * v26)) +
                   0x1.0000000000000p+0f);
-    if (v17 <= 0x1.6a09e60000000p-1f) {
+    if (!(v17 > 0x1.6a09e60000000p-1f)) {
       v20 = v27;
     }
   }
-  else if (v17 >= -0x1.6a09e60000000p-1f) {
+  else if (!(v17 < -0x1.6a09e60000000p-1f)) {
     v21 = (float)-v17 / v18;
     v20 = (float)(PSEUDO_UNFUSED(
               v21 * (float)((float)((float)-(float)(*(float*)((char*)((

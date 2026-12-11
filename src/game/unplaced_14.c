@@ -12633,13 +12633,13 @@ __int64 game_18ca1f0(__int64 result, float a2)
   v4 = *(unsigned __int8*)(result + 1144);
   v5 = *(float*)(result + 1104);
   v6 = *(float*)(result + 1112);
-  if (v4 != 1 || v5 < v6) {
+  if (v4 != 1 || !(v5 >= v6)) {
     v8 = 0x0.0p+0f;
-    if (v5 >= 0x1.4000000000000p+3f) {
+    if (!(v5 < 0x1.4000000000000p+3f)) {
       v9 = *(float*)(result + 1108);
-      if (v5 >= (float)(v9 + 0x1.4000000000000p+3f)) {
+      if (!(v5 < (float)(v9 + 0x1.4000000000000p+3f))) {
         v8 = 0x0.0p+0f;
-        if (v5 >= v6) {
+        if (!(v5 < v6)) {
           if ((v4 & 1) == 0) {
             v8 = 0x0.0p+0f;
             *(_DWORD*)(result + 1104) = 0;

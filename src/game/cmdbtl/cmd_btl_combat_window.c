@@ -523,7 +523,7 @@ __int64 CmdBtlCombatWindow_17c1f00(__int64 result, long double a2)
         }
       LABEL_48:
         v11 = 0x1.e000000000000p+5 / (float)*(int*)(game_g_frame_clock + 476);
-        if (v11 <= 0.0) {
+        if (!(v11 > 0.0)) {
           v11 = 1.0;
         }
         *(float*)(v2 + 356) = *(float*)(v2 + 356) + v11;

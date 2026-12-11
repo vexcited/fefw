@@ -749,7 +749,7 @@ __int64 RestMenuItem_Unknown72(__int64 a1, long double a2)
     LODWORD(z_) = *(_DWORD*)(a1 + 88);
     a2 = z_;
   }
-  if (*(_DWORD*)(a1 + 84) != 2 && *(float*)&a2 >= 0x1.0000000000000p+3f) {
+  if (*(_DWORD*)(a1 + 84) != 2 && !(*(float*)&a2 < 0x1.0000000000000p+3f)) {
     result =
         (*(__int64 (**)(__int64, long double))(*(_QWORD*)a1 + 584LL))(a1, a2);
     if ((result & 1) != 0) {

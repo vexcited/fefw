@@ -6749,8 +6749,8 @@ LABEL_6:
     while (1) {
       v8 = *v15;
       v17 = *(float*)(*v15 + 40);
-      if ((float)((float)(v16 - v17) * (float)(v16 - v17)) >
-          0x1.9000000000000p+6f) {
+      if (!((float)((float)(v16 - v17) * (float)(v16 - v17)) <=
+          0x1.9000000000000p+6f)) {
         v16 = *(float*)(v9 + 88);
         if (v16 < v17) {
           if ((a1 & 1) != 0) {

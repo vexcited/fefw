@@ -700,7 +700,7 @@ __int64 CharacterTrailModule_d3c310(__int64 a1)
 
   if (*(_BYTE*)(a1 + 128) == 1) {
     v1 = *(float*)(a1 + 124);
-    if (v1 >= (float)(*(float*)(*(_QWORD*)(a1 + 24) + 8LL) / 60.0f) ||
+    if (!(v1 < (float)(*(float*)(*(_QWORD*)(a1 + 24) + 8LL) / 60.0f)) ||
         (*(_BYTE*)(a1 + 88) & 1) != 0) {
       goto LABEL_11;
     }

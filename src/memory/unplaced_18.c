@@ -2112,7 +2112,7 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
           }
           v86 = sqrtf(0x1.0000000000000p+0f - (float)(v85 * v85));
           if (v85 >= 0x0.0p+0f) {
-            if (v85 <= 0x1.6a09e60000000p-1f) {
+            if (!(v85 > 0x1.6a09e60000000p-1f)) {
               v93 = v85 / v86;
               v91 = 0x1.921fb60000000p+0f - (float)(PSEUDO_UNFUSED(
                                                 v93 *
@@ -2263,7 +2263,7 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
           }
           v98 = sqrtf(0x1.0000000000000p+0f - (float)(v97 * v97));
           if (v97 >= 0x0.0p+0f) {
-            if (v97 <= 0x1.6a09e60000000p-1f) {
+            if (!(v97 > 0x1.6a09e60000000p-1f)) {
               v100 = v97 / v98;
               v99 = 0x1.921fb60000000p+0f;
               goto LABEL_56;
@@ -2358,7 +2358,7 @@ int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64* a2,
           LANES64(v104).n64_u64[0] =
               LANES64_OF(vmul_f32(vmul_f32(v44, vrev64_s32(v53)), v80))
                   .n64_u64[0];
-          if (LANES64_OF(vpadd_f32(v104, v104)).n64_f32[0] < 0x0.0p+0f) {
+          if (!(LANES64_OF(vpadd_f32(v104, v104)).n64_f32[0] >= 0x0.0p+0f)) {
             v102 = -v102;
           }
           v129_.v134 = v102;

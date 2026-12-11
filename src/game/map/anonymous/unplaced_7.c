@@ -382,6 +382,7 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
   __int128 v17;
   float v18;
   float v19;
+  float v20;
 
   if (*(_QWORD*)(result + 112) != 0) {
     v3 = *(_QWORD*)(result + 120);
@@ -405,10 +406,12 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
                               LANES128_OF(vextq_s8(v10, v10, 8u)).n128_u64[0]),
                     COERCE_AS(float32x2_t, LANES128(v10).n128_u64[0])))
                 .n64_u64[0];
-        if (LANES64_OF(
-                vpadd_f32(COERCE_AS(float32x2_t, LANES128(v10).n128_u64[0]),
-                          COERCE_AS(float32x2_t, LANES128(v10).n128_u64[0])))
-                .n64_f32[0] != 0x0.0p+0f) {
+        v20 = LANES64_OF(
+                  vpadd_f32(COERCE_AS(float32x2_t, LANES128(v10).n128_u64[0]),
+                            COERCE_AS(float32x2_t, LANES128(v10).n128_u64[0])))
+                  .n64_f32[0];
+        // The original skips the write on a NaN distance too.
+        if (v20 < 0x0.0p+0f || v20 > 0x0.0p+0f) {
           LANES128(v7[22]).n128_u32[0] = LODWORD(a3);
           LANES128(v7[22]).n128_u32[1] = LODWORD(a3);
           v11 = v7[22];
@@ -452,7 +455,7 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
     }
     else {
       *(float*)(result + 128) = a2;
-      if (a2 <= 0x1.0000000000000p-1f) {
+      if (!(a2 > 0x1.0000000000000p-1f)) {
         v18 = 0x1.0000000000000p+0f - (float)(a2 + a2);
       }
       else {

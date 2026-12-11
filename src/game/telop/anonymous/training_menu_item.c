@@ -548,7 +548,7 @@ __int64 TrainingMenuItem_Unknown72(_DWORD* a1)
 
   result = (*(__int64 (**)(_DWORD*, _QWORD))(*(_QWORD*)a1 + 568LL))(a1, 0);
   v3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(a1[22]));
-  if (a1[21] != 2 && *(float*)&v3 >= 0x1.0000000000000p+3f) {
+  if (a1[21] != 2 && !(*(float*)&v3 < 0x1.0000000000000p+3f)) {
     result =
         (*(__int64 (**)(_DWORD*, long double))(*(_QWORD*)a1 + 584LL))(a1, v3);
     if ((result & 1) != 0) {

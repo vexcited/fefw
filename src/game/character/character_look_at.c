@@ -1171,7 +1171,7 @@ void game_character_CharacterLookAt_Startup_lambda1_Invoke(__int64 a1,
   *(int8x16_t*)(v3 + 352) = v19;
   v20 = (float)(*(float*)(v3 + 156) * LANES128(v186.val[1]).n128_f32[0]) *
         *(float*)(v3 + 104);
-  if (v20 > 0x0.0p+0f && (*(_BYTE*)(v3 + 16) & 1) != 0) {
+  if (!(v20 <= 0x0.0p+0f) && (*(_BYTE*)(v3 + 16) & 1) != 0) {
     v21 = *(_DWORD*)(v3 + 432);
     if ((unsigned int)(v21 - 2) >= 2) {
       if (v21 != 0) {
@@ -1180,7 +1180,7 @@ void game_character_CharacterLookAt_Startup_lambda1_Invoke(__int64 a1,
       else {
         PSEUDO_LOW_LANE128(v19, n128_u64, 0);
         v31 = *(float*)(*(_QWORD*)GameData_212d270 + 504LL);
-        if (v31 > 0x0.0p+0f) {
+        if (!(v31 <= 0x0.0p+0f)) {
           PSEUDO_LOW_LANE128(
               v19, n128_u32,
               COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f)));
@@ -1190,7 +1190,7 @@ void game_character_CharacterLookAt_Startup_lambda1_Invoke(__int64 a1,
                           16.68335f) /
                   0x1.f400000000000p+9f;
             PSEUDO_LOW_LANE128(v19, n128_u64, 0);
-            if (v32 > 0x0.0p+0f) {
+            if (!(v32 <= 0x0.0p+0f)) {
               PSEUDO_LOW_LANE128(v19, n128_f32,
                                  0x1.0000000000000p+0f -
                                      powf_plt(0x1.0000000000000p+0f - v31,
@@ -1270,10 +1270,10 @@ void game_character_CharacterLookAt_Startup_lambda1_Invoke(__int64 a1,
       }
       v23 = v22 * *(float*)(*(_QWORD*)GameData_212d270 + 504LL);
       PSEUDO_LOW_LANE128(v19, n128_u64, 0);
-      if (v23 > 0x0.0p+0f) {
+      if (!(v23 <= 0x0.0p+0f)) {
         PSEUDO_LOW_LANE128(v19, n128_u32,
                            COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f)));
-        if (v23 < 0x1.0000000000000p+0f) {
+        if (!(v23 >= 0x1.0000000000000p+0f)) {
           v24 =
               (float)(*(float*)(*(_QWORD*)(*(_QWORD*)(v3 + 8) + 496LL) + 16LL) *
                       16.68335f) /
@@ -1426,7 +1426,7 @@ void game_character_CharacterLookAt_Startup_lambda1_Invoke(__int64 a1,
                                                (_QWORD)GameData_212c2f0 + 12)) *
                              (float)(v62 * v62)) +
                   0x1.0000000000000p+0f);
-      if (v53 <= 0.70710677f) {
+      if (!(v53 > 0.70710677f)) {
         v57 = v63;
       }
     }

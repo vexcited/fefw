@@ -5686,7 +5686,7 @@ void game_gmap_14b6560(__int64 a1)
   v4 = *(float*)(a1 + 188);
   v5 = game_ProcGameSkipView_instance_;
   v6 = *(float*)(a1 + 184) + (float)(v2 * v3);
-  if (v6 >= v4) {
+  if (!(v6 < v4)) {
     v6 = *(float*)(a1 + 188);
   }
   *(float*)(a1 + 184) = v6;

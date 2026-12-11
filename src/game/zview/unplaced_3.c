@@ -1121,7 +1121,7 @@ LABEL_35:
   v80 = (float)(*(float*)&a9 + *(float*)(v11 + 528)) +
         (float)((float)((float)(v79 + v79) * 0x1.99999a0000000p-4f) +
                 0x1.0000000000000p+0f);
-  if (v78 <= 0x0.0p+0f) {
+  if (!(v78 > 0x0.0p+0f)) {
     *(float*)&v21 = v153;
     v82 = (float)(v24 + (float)(PSEUDO_UNFUSED(v64 * v80))) - v24;
     v83 = (float)(v153 + (float)(PSEUDO_UNFUSED(v51 * v80))) - v153;
@@ -1152,7 +1152,7 @@ LABEL_52:
   v88 = *(float*)&v85 - v14;
   *(float*)&a7 = (float)(PSEUDO_UNFUSED(v86 * v86)) + (float)(v88 * v88);
   v89 = v87 * v87;
-  if (*(float*)&a7 <= (float)(v87 * v87)) {
+  if (!(*(float*)&a7 > (float)(v87 * v87))) {
     HIDWORD(v85) = LODWORD(a6);
   }
   else {
@@ -1319,7 +1319,7 @@ LABEL_52:
     v125 = a1[29];
     v126 = a1[30];
     v127 = (float)(PSEUDO_UNFUSED(v126 * v126)) + (float)(v125 * v125);
-    if (v127 <= 0x0.0p+0f ||
+    if (!(v127 > 0x0.0p+0f) ||
         (float)((float)(PSEUDO_UNFUSED((float)(v15 - v123) *
                                        (float)(v15 - v123))) +
                 (float)((float)(v14 - v124) * (float)(v14 - v124))) >=

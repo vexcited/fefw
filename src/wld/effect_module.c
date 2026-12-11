@@ -1016,7 +1016,7 @@ LABEL_23:
       a3 = COERCE_LONG_DOUBLE(vextq_s8(*(int8x16_t*)&a2, *(int8x16_t*)&a2, 8u));
       *(float32x2_t*)&a2 = vadd_f32(*(float32x2_t*)&a3, *(float32x2_t*)&a2);
       *(float32x2_t*)&a2 = vpadd_f32(*(float32x2_t*)&a2, *(float32x2_t*)&a2);
-      if (*(float*)&a2 <= 9.0) {
+      if (!(*(float*)&a2 > 9.0)) {
       LABEL_187:
         v18 = v73;
       }

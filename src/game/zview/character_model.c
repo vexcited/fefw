@@ -882,7 +882,7 @@ __int64 game_zview_CharacterModel_UpdateOutlineBold(__int64 a1)
 LABEL_103:
   v71 = *(float*)(a1 + 400);
   v50 = fabsf(*(float*)(a1 + 228));
-  if (v71 > v17) {
+  if (!(v71 <= v17)) {
     v71 = v71 - v50;
     if (!(v71 < v17)) {
       goto LABEL_109;

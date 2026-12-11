@@ -122,7 +122,7 @@ __int64 ModelEmitter_14a5a10(__int64 a1, long double a2)
       v18 = *(float*)v13 >= v16 && v17 == eft_ClampCurve_ptr;
       if (v18 ||
           (v15 < v16 ? (v19 = v17 == eft_ClampCurve_ptr) : (v19 = true),
-           !v19 ? (v20 = (float)(v14 + v15) < v16) : (v20 = true), !v20)) {
+           !v19 ? (v20 = !((float)(v14 + v15) >= v16)) : (v20 = true), !v20)) {
         *(_WORD*)(v12 + 168) = 257;
       }
       *(float*)(v13 + 12) = v14;

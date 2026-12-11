@@ -113,7 +113,7 @@ unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
       LANES128(v27).n128_u64[0] = 0x3F0000003F000000LL;
       LANES128(v27).n128_u64[1] = 0x3F0000003F000000LL;
       v28 = vsubq_f32(vmulq_f32(v26, v27), *a3);
-      if (fabsf(LANES128(v28).n128_f32[1]) <= 0x1.cccccc0000000p+0f) {
+      if (!(fabsf(LANES128(v28).n128_f32[1]) > 0x1.cccccc0000000p+0f)) {
         v29 = LANES128(*(a3)).n128_u64[0];
         v30 = LANES128(*(a3)).n128_u64[1];
         v52 = v28;
@@ -180,7 +180,7 @@ unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
                       COERCE_AS(float32x2_t, LANES128(v47).n128_u64[0]))))
                   .n64_u32[0];
           v48 = fmodf(a4 - v45, 0x1.921fb60000000p+2f);
-          if (v48 >= 0x0.0p+0f) {
+          if (!(v48 < 0x0.0p+0f)) {
             v49 = v48 + 0x0.0p+0f;
           }
           else {
