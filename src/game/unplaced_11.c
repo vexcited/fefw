@@ -182,7 +182,7 @@ __int64 game_script_situation_rule_SetWinMID();
 __int64 game_script_variable_Entry();
 __int64 game_script_variable_Get();
 __int64 game_zview_d12d30(__int64 result, int32x2_t*, char);
-__int64 game_zview_d16b40(float, double, double, double, double, double,
+__int64 game_zview_d16b40(float, float, float, float, float, float,
                           long double, __int64, __int64, __int128*,
                           unsigned __int64*, __int64);
 __int64 hub_math_EaseInOutRate();
@@ -2907,9 +2907,9 @@ LABEL_9:
                   v48, v43);
   LANES128(v49).n128_u32[3] = 0;
   v217 = vaddq_f32(v210, v49);
-  if ((game_zview_d16b40(v216, LANES128(v48).n128_f64[1],
-                         LANES128(v49).n128_f64[0], LANES128(v43).n128_f64[0],
-                         LANES128(v46).n128_f64[0], LANES128(v41).n128_f64[0],
+  if ((game_zview_d16b40(v216, LANES128(v48).n128_f32[2],
+                         LANES128(v49).n128_f32[0], LANES128(v43).n128_f32[0],
+                         LANES128(v46).n128_f32[0], LANES128(v41).n128_f32[0],
                          v33, v36, (__int64)v220, (__int128*)&v219,
                          LANES128(v221).n128_u64, (__int64)&v217) &
        1) != 0) {
@@ -3084,9 +3084,9 @@ LABEL_15:
                   v83, v76);
   LANES128(v84).n128_u32[3] = 0;
   v217 = vaddq_f32(v221, v84);
-  if ((game_zview_d16b40(v216, LANES128(v83).n128_f64[0],
-                         LANES128(v84).n128_f64[0], LANES128(v76).n128_f64[0],
-                         LANES128(v81).n128_f64[0], LANES128(v75).n128_f64[0],
+  if ((game_zview_d16b40(v216, LANES128(v83).n128_f32[0],
+                         LANES128(v84).n128_f32[0], LANES128(v76).n128_f32[0],
+                         LANES128(v81).n128_f32[0], LANES128(v75).n128_f32[0],
                          v72, v73, (__int64)v220, (__int128*)&v219,
                          LANES128(v221).n128_u64, (__int64)&v217) &
        1) != 0) {
@@ -3256,9 +3256,9 @@ LABEL_15:
                    v118, v111);
   LANES128(v119).n128_u32[3] = 0;
   v217 = vaddq_f32(v221, v119);
-  if ((game_zview_d16b40(v216, LANES128(v118).n128_f64[0],
-                         LANES128(v119).n128_f64[0], LANES128(v111).n128_f64[0],
-                         LANES128(v116).n128_f64[0], LANES128(v110).n128_f64[0],
+  if ((game_zview_d16b40(v216, LANES128(v118).n128_f32[0],
+                         LANES128(v119).n128_f32[0], LANES128(v111).n128_f32[0],
+                         LANES128(v116).n128_f32[0], LANES128(v110).n128_f32[0],
                          v107, v108, (__int64)v220, (__int128*)&v219,
                          LANES128(v221).n128_u64, (__int64)&v217) &
        1) != 0) {
@@ -3428,9 +3428,9 @@ LABEL_15:
                    v153, v146);
   LANES128(v154).n128_u32[3] = 0;
   v217 = vaddq_f32(v221, v154);
-  if ((game_zview_d16b40(v216, LANES128(v153).n128_f64[0],
-                         LANES128(v154).n128_f64[0], LANES128(v146).n128_f64[0],
-                         LANES128(v151).n128_f64[0], LANES128(v145).n128_f64[0],
+  if ((game_zview_d16b40(v216, LANES128(v153).n128_f32[0],
+                         LANES128(v154).n128_f32[0], LANES128(v146).n128_f32[0],
+                         LANES128(v151).n128_f32[0], LANES128(v145).n128_f32[0],
                          v142, v143, (__int64)v220, (__int128*)&v219,
                          LANES128(v221).n128_u64, (__int64)&v217) &
        1) != 0) {
@@ -3600,9 +3600,9 @@ LABEL_15:
                    v188, v181);
   LANES128(v189).n128_u32[3] = 0;
   v217 = vaddq_f32(v221, v189);
-  if ((game_zview_d16b40(v216, LANES128(v188).n128_f64[0],
-                         LANES128(v189).n128_f64[0], LANES128(v181).n128_f64[0],
-                         LANES128(v186).n128_f64[0], LANES128(v180).n128_f64[0],
+  if ((game_zview_d16b40(v216, LANES128(v188).n128_f32[0],
+                         LANES128(v189).n128_f32[0], LANES128(v181).n128_f32[0],
+                         LANES128(v186).n128_f32[0], LANES128(v180).n128_f32[0],
                          v177, v178, (__int64)v220, (__int128*)&v219,
                          LANES128(v221).n128_u64, (__int64)&v217) &
        1) == 0) {

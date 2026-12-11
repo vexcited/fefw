@@ -24,7 +24,7 @@ __int64 GameHr_d78880(__int64 result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 bool game_zview_d13480(__int64, float);
 __int64 game_zview_d148e0(float32x4_t*, char);
-bool game_zview_d16b40(float, double, double, double, double, double,
+bool game_zview_d16b40(float, float, float, float, float, float,
                           long double, __int64, __int64, __int128*,
                           unsigned __int64*, __int64);
 bool game_zview_d17160(float, __int64, __int64, float32x4_t*, float32x4_t*);
@@ -1418,59 +1418,10 @@ LABEL_195:
         v144 = v141 * v141;
         v145 =
             v141 *
-            (float)((float)((float)-(
-                                float)(*(float*)((char*)((__int128*)0x10LL) +
-                                                 (_QWORD)GameData_212c190) -
-                                       (float)((float)(*(float*)((char*)((
-                                                                     _UNKNOWN**)0x8LL) +
-                                                                 (_QWORD)
-                                                                     GameData_212c190 +
-                                                                 4) +
-                                                       (float)((float)-(
-                                                                   float)(*(float*)((char*)((
-                                                                                        _UNKNOWN**)0x8LL) +
-                                                                                    (_QWORD)
-                                                                                        GameData_212c190) -
-                                                                          (float)((float)(*((float*)
-                                                                                                GameData_212c190 +
-                                                                                            1) -
-                                                                                          (float)(*(float*)
-                                                                                                      GameData_212c190 *
-                                                                                                  (float)(v141 *
-                                                                                                          v141))) *
-                                                                                  (float)(v141 *
-                                                                                          v141))) *
-                                                               (float)(v141 *
-                                                                       v141))) *
-                                               (float)(v141 * v141))) *
-                            (float)(v141 * v141)) +
-                    0x1.0000000000000p+0f);
+            PSEUDO_SINCOS_POLY(GameData_212c190, v141 * v141);
         v146 =
             v143 *
-            (float)((float)((float)-(
-                                float)(*(float*)((char*)((__int128*)0x10LL) +
-                                                 (_QWORD)GameData_212c188) -
-                                       (float)((float)(*(float*)((char*)((
-                                                                     _UNKNOWN**)0x8LL) +
-                                                                 (_QWORD)
-                                                                     GameData_212c188 +
-                                                                 4) +
-                                                       (float)((float)-(
-                                                                   float)(*(float*)((char*)((
-                                                                                        _UNKNOWN**)0x8LL) +
-                                                                                    (_QWORD)
-                                                                                        GameData_212c188) -
-                                                                          (float)((float)(*((float*)
-                                                                                                GameData_212c188 +
-                                                                                            1) -
-                                                                                          (float)(*(float*)
-                                                                                                      GameData_212c188 *
-                                                                                                  v144)) *
-                                                                                  v144)) *
-                                                               v144)) *
-                                               v144)) *
-                            v144) +
-                    0x1.0000000000000p+0f);
+            PSEUDO_SINCOS_POLY(GameData_212c188, v144);
         v147 = v137 * v145;
         v137 = (float)(PSEUDO_UNFUSED(v137 * v146)) -
                (float)(*(float*)&v21 * v145);
@@ -2642,9 +2593,9 @@ LABEL_423:
   DWORDn(f_.v550, sizeof(f_.v550) / 4 - 1) = v300;
   v301 = *v295;
   v544 = v545;
-  if ((game_zview_d16b40(v275, v273, LANES128(v226).n128_f64[0],
-                         LANES128(v22).n128_f64[0], LANES128(v23).n128_f64[0],
-                         LANES128(v24).n128_f64[0], v25, v301,
+  if ((game_zview_d16b40(v275, COERCE_FLOAT(v273), LANES128(v226).n128_f32[0],
+                         LANES128(v22).n128_f32[0], LANES128(v23).n128_f32[0],
+                         LANES128(v24).n128_f32[0], v25, v301,
                          (__int64)&f_.v548, (__int128*)&v544,
                          LANES128(f_.v546).n128_u64, (__int64)&v545) &
        1) != 0) {

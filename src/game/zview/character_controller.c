@@ -6573,65 +6573,13 @@ void CharacterController_d45840(__int64 a1, float32x2_t* a2)
   }
 LABEL_8:
   v15 = v12 * v12;
-  v16 =
-      v12 *
-      (float)((float)((float)-(
-                          float)(*(float*)((char*)((__int128*)0x10LL) +
-                                           (_QWORD)GameData_212c190) -
-                                 (float)((float)(*(float*)((char*)((
-                                                               _UNKNOWN**)0x8LL) +
-                                                           (_QWORD)
-                                                               GameData_212c190 +
-                                                           4) +
-                                                 (float)((float)-(
-                                                             float)(*(float*)((char*)((
-                                                                                  _UNKNOWN**)0x8LL) +
-                                                                              (_QWORD)
-                                                                                  GameData_212c190) -
-                                                                    (float)((float)(*((float*)
-                                                                                          GameData_212c190 +
-                                                                                      1) -
-                                                                                    (float)(*(float*)
-                                                                                                GameData_212c190 *
-                                                                                            (float)(v12 *
-                                                                                                    v12))) *
-                                                                            (float)(v12 *
-                                                                                    v12))) *
-                                                         (float)(v12 * v12))) *
-                                         (float)(v12 * v12))) *
-                      (float)(v12 * v12)) +
-              0x1.0000000000000p+0f);
-  v17 =
-      v14 *
-      (float)((float)((float)-(
-                          float)(*(float*)((char*)((__int128*)0x10LL) +
-                                           (_QWORD)GameData_212c188) -
-                                 (float)((float)(*(float*)((char*)((
-                                                               _UNKNOWN**)0x8LL) +
-                                                           (_QWORD)
-                                                               GameData_212c188 +
-                                                           4) +
-                                                 (float)((float)-(
-                                                             float)(*(float*)((char*)((
-                                                                                  _UNKNOWN**)0x8LL) +
-                                                                              (_QWORD)
-                                                                                  GameData_212c188) -
-                                                                    (float)((float)(*((float*)
-                                                                                          GameData_212c188 +
-                                                                                      1) -
-                                                                                    (float)(*(float*)
-                                                                                                GameData_212c188 *
-                                                                                            v15)) *
-                                                                            v15)) *
-                                                         v15)) *
-                                         v15)) *
-                      v15) +
-              0x1.0000000000000p+0f);
+  v16 = v12 * PSEUDO_SINCOS_POLY(GameData_212c190, v12 * v12);
+  v17 = PSEUDO_ROUNDED(v14) * PSEUDO_SINCOS_POLY(GameData_212c188, v15);
   *(float*)&v18 =
-      (float)(PSEUDO_UNFUSED(v16 * *((float*)&GameData_22110c0 + 1))) +
+      (float)(PSEUDO_ROUNDED(v16 * *((float*)&GameData_22110c0 + 1))) +
       (float)(*(float*)&GameData_22110c0 * v17);
   *(float*)&v19 =
-      (float)(PSEUDO_UNFUSED(*((float*)&GameData_22110c0 + 1) * v17)) -
+      (float)(PSEUDO_ROUNDED(*((float*)&GameData_22110c0 + 1) * v17)) -
       (float)(*(float*)&GameData_22110c0 * v16);
   LANES128(v20).n128_u64[0] = v18;
   LANES128(v20).n128_u64[1] = v19;

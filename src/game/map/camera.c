@@ -2200,68 +2200,12 @@ LABEL_8:
   v17 = vmulq_n_f32(
       v16,
       v10 *
-          (float)((float)((float)-(
-                              float)(*(float*)((char*)((__int128*)0x10LL) +
-                                               (_QWORD)GameData_212c190) -
-                                     (float)((float)(*(float*)((char*)((
-                                                                   _UNKNOWN**)0x8LL) +
-                                                               (_QWORD)
-                                                                   GameData_212c190 +
-                                                               4) +
-                                                     (float)((float)-(
-                                                                 float)(*(float*)((char*)((
-                                                                                      _UNKNOWN**)0x8LL) +
-                                                                                  (_QWORD)
-                                                                                      GameData_212c190) -
-                                                                        (float)((float)(*((float*)
-                                                                                              GameData_212c190 +
-                                                                                          1) -
-                                                                                        (float)(*(float*)
-                                                                                                    GameData_212c190 *
-                                                                                                (float)(v10 *
-                                                                                                        v10))) *
-                                                                                (float)(v10 *
-                                                                                        v10))) *
-                                                             (float)(v10 *
-                                                                     v10))) *
-                                             (float)(v10 * v10))) *
-                          (float)(v10 * v10)) +
-                  0x1.0000000000000p+0f));
+          PSEUDO_SINCOS_POLY(GameData_212c190, v10 * v10));
   v18 = v17;
   LANES128(v19).n128_u64[0] = LANES128(*(a2)).n128_u64[0];
   LANES128(v18).n128_f32[3] =
       v12 *
-      (float)((float)((float)-(
-                          float)(*(float*)((char*)((__int128*)0x10LL) +
-                                           (_QWORD)GameData_212c188) -
-                                 (float)((float)(*(float*)((char*)((
-                                                               _UNKNOWN**)0x8LL) +
-                                                           (_QWORD)
-                                                               GameData_212c188 +
-                                                           4) +
-                                                 (float)((float)-(
-                                                             float)(*(float*)((char*)((
-                                                                                  _UNKNOWN**)0x8LL) +
-                                                                              (_QWORD)
-                                                                                  GameData_212c188) -
-                                                                    (float)((float)(*((float*)
-                                                                                          GameData_212c188 +
-                                                                                      1) -
-                                                                                    (float)(*(float*)
-                                                                                                GameData_212c188 *
-                                                                                            LANES128(
-                                                                                                v15)
-                                                                                                .n128_f32
-                                                                                                    [0])) *
-                                                                            LANES128(
-                                                                                v15)
-                                                                                .n128_f32
-                                                                                    [0])) *
-                                                         LANES128(v15)
-                                                             .n128_f32[0])) *
-                                         LANES128(v15).n128_f32[0])) *
-                      LANES128(v15).n128_f32[0]) +
-              0x1.0000000000000p+0f);
+      PSEUDO_SINCOS_POLY(GameData_212c188, LANES128(v15).n128_f32[0]);
   v20 = vmulq_f32(v18, COERCE_AS(float32x4_t, GameData_1a829d0));
   LANES128(v21).n128_u64[0] =
       LANES64_OF(vqtbl1_s8(*a2, COERCE_AS(int8x8_t, 0xF0E0D0C0F0E0D0CLL)))
@@ -2335,10 +2279,11 @@ LABEL_8:
   *(int8x8_t*)&LANES128(result).n128_i8[8] =
       vqtbl1_s8(v26, COERCE_AS(int8x8_t, 0xB0A090803020100LL));
   v30 = PSEUDO_FMLSQ(
-      vmlaq_f32(vmlaq_f32(vmulq_f32(v18, v26),
-                          COERCE_AS(float32x4_t, GameData_1a83800),
-                          vmulq_f32(v27, v28)),
-                COERCE_AS(float32x4_t, GameData_1a83800), vmulq_f32(v25, v16)),
+      PSEUDO_FMLAQ(PSEUDO_FMLAQ(PSEUDO_FMULQ(v18, v26),
+                                COERCE_AS(float32x4_t, GameData_1a83800),
+                                PSEUDO_FMULQ(v27, v28)),
+                   COERCE_AS(float32x4_t, GameData_1a83800),
+                   PSEUDO_FMULQ(v25, v16)),
       result, v20);
   LANES128(v30).n128_u32[3] = 0;
   *a3 = v30;

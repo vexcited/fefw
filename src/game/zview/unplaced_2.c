@@ -44,8 +44,8 @@ float game_zview_ceb570(__int64 a1, float result);
 __int64 game_zview_ced840(_QWORD* a1);
 __int64 game_zview_cee580(_QWORD* a1);
 bool game_zview_d0bdc0(__int64 a1, int a2, __int64 a3);
-__int64 game_zview_d16b40(float a1, double a2, double a3, double a4, double a5,
-                          double a6, long double a7, __int64 a8, __int64 a9,
+__int64 game_zview_d16b40(float a1, float a2, float a3, float a4, float a5,
+                          float a6, long double a7, __int64 a8, __int64 a9,
                           __int128* a10, unsigned __int64* a11, __int64 a12);
 __int64 game_zview_dad0a0();
 __int64 fw_text_String_CopyTerminated_alt1(
@@ -772,8 +772,8 @@ bool game_zview_d0bdc0(__int64 a1, int a2, __int64 a3)
   goto LABEL_27;
 }
 
-__int64 game_zview_d16b40(float a1, double a2, double a3, double a4, double a5,
-                          double a6, long double a7, __int64 a8, __int64 a9,
+__int64 game_zview_d16b40(float a1, float a2, float a3, float a4, float a5,
+                          float a6, long double a7, __int64 a8, __int64 a9,
                           __int128* a10, unsigned __int64* a11, __int64 a12)
 {
   unsigned __int64 v12;

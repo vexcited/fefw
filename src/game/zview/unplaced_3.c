@@ -10,7 +10,7 @@ __int64 GameHr_d13780(__int64 result, __int64*, int);
 __int64 StateAttack_d45e00(__int64, _QWORD*);
 __int64 WaitRelease_cfa2a0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
-__int64 game_zview_d16b40(float, double, double, double, double, double,
+__int64 game_zview_d16b40(float, float, float, float, float, float,
                           long double, __int64, __int64, __int128*,
                           unsigned __int64*, __int64);
 __int64 game_zview_d17160(float, __int64, __int64, float32x4_t*, float32x4_t*);
@@ -1171,8 +1171,9 @@ LABEL_52:
   v91 = GameData_212ebd0[0];
   v92 =
       game_zview_d16b40(*(float*)(v56 + 528),
-                        COERCE_DOUBLE(__PAIR64__(LODWORD(v158), LODWORD(v85))),
-                        v158, a6, a7, v85, a9, *GameData_212ebd0[0], v56 + 288,
+                        COERCE_FLOAT(v85), COERCE_FLOAT(v158),
+                        COERCE_FLOAT(a6), COERCE_FLOAT(a7), COERCE_FLOAT(v85),
+                        a9, *GameData_212ebd0[0], v56 + 288,
                         (__int128*)&v160, v161, (__int64)&v160);
   LANES64(v93).n64_u64[0] =
       LANES64(vld2_f32((const float*)&v160).val[0]).n64_u64[0];

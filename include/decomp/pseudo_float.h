@@ -36,6 +36,15 @@
     fmls_; \
   })
 
+// A fused vector multiply add on the accumulator the original keeps, since
+// clang reassociates a chain of vmlaq_f32 onto another product.
+#define PSEUDO_FMLAQ(d, n, m) \
+  ({ \
+    float32x4_t fmla_ = (d); \
+    __asm__("fmla %0.4s, %1.4s, %2.4s" : "+w"(fmla_) : "w"(n), "w"(m)); \
+    fmla_; \
+  })
+
 // A scalar multiply that keeps a as Sn. Clang commutes vmuls_lane_f32 too.
 #define PSEUDO_FMULS(a, b) \
   ({ \
