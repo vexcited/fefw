@@ -797,9 +797,9 @@ void game_gmap_ProcGmapMove_CheckContinueMove(__int64 a1)
   while (1) {
     v11 = game_ProcGameSkipView_instance_;
     v12 = (float)*(int*)(a1 + 208);
-    v13 = (float)(*(float*)(*(_QWORD*)v9 + 160LL) + *(float*)(a1 + 216)) <= v12
-              ? *(float*)(*(_QWORD*)v9 + 160LL) + *(float*)(a1 + 216)
-              : (float)*(int*)(a1 + 208);
+    v13 = (float)(*(float*)(*(_QWORD*)v9 + 160LL) + *(float*)(a1 + 216)) > v12
+              ? (float)*(int*)(a1 + 208)
+              : *(float*)(*(_QWORD*)v9 + 160LL) + *(float*)(a1 + 216);
     if ((*(float*)(a1 + 216) = v13, v11 != 0) && *(_BYTE*)(v11 + 152) == 3 &&
         (((v14 = *(_DWORD*)(v11 + 156)) & 8) != 0 ? (v15 = 2) : (v15 = 3),
          (v15 & v14) == 0)) {
@@ -1016,7 +1016,7 @@ void game_gmap_ProcGmapMove_CheckContinueMove(__int64 a1)
         }
       }
       v338_.v338 = (__typeof__(v338_.v338)){0};
-      if (v32 >= 0x1.0000000000000p-1f) {
+      if (!(v32 < 0x1.0000000000000p-1f)) {
         v59 = v53[5];
         v63 = v53[6];
         v58 = v53[4];

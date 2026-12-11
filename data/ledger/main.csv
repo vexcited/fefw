@@ -20981,7 +20981,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 76fcc0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x76fcc0
 76fd10,488,verified,src/game/map/anonymous/proc_unit_follow.c,ProcUnitFollow_Destructor
 76ff00,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x76ff00
-76ff60,1636,disputed,src/game/map/anonymous/proc_unit_follow.c,ProcUnitFollow_Unknown2
+76ff60,1636,verified,src/game/map/anonymous/proc_unit_follow.c,ProcUnitFollow_Unknown2
 7705f0,4,verified,src/memory/new_delete.cpp,complete destructor at 0x7705f0
 770600,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x770600
 770630,28,verified,src/game/unnamed/b005_2.c,GameHr_770630
@@ -55604,7 +55604,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11fc220,1240,disputed,src/game/ai_battle_simulator.c,AIBattleSimulator_11fc220
 11fc720,448,verified,src/game/unplaced_22.c,game_11fc720
 11fc8f0,4,verified,src/game/ai_battle_simulator.c,AIBattleSimulator_11fc8f0
-11fc900,1964,disputed,src/game/ai_think.c,AIThink_11fc900
+11fc900,2316,verified,src/game/ai_think.c,AIThink_11fc900
 11fd3c0,24,verified,src/game/ai_battle_simulator.c,AIBattleSimulator_11fd3c0
 11fd3e0,28,verified,src/game/ai_battle_simulator.c,AIBattleSimulator_11fd3e0
 11fd400,756,verified,src/game/ai_think.c,game_AIThink_GetAttackResult
@@ -66955,7 +66955,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1546b40,1028,verified,src/game/unnamed/b020_0.c,GameHr_1546b40
 1546f80,1000,disputed,src/game/unnamed/b020_0.c,GameHr_1546f80
 1547480,512,verified,src/game/gmap/proc_gmap_move.c,ProcGmapMove_1547480
-15476a0,3152,disputed,src/game/gmap/proc_gmap_move.c,game_gmap_ProcGmapMove_CheckContinueMove
+15476a0,5632,verified,src/game/gmap/proc_gmap_move.c,game_gmap_ProcGmapMove_CheckContinueMove
 1549420,128,verified,src/game/gmap/proc_gmap_move.c,ProcGmapMove_1549420
 15494a0,364,verified,src/game/proc/proc_singleton.cpp,_ZN4game21ProcJumpableSingletonINS_4gmap12ProcGmapMoveENS1_12_GLOBAL__N_15LabelEE9ApplyJumpEv
 1549620,448,verified,src/game/gmap/proc_gmap_move.c,ProcGmapMove_1549620

@@ -4659,6 +4659,16 @@ __int64 AIThink_11fc900(__int64 a1, int a2, __int64 a3, __int64 a4)
   int v85;
   __int64 v86;
   bool v87;
+  int v122;
+  struct __attribute__((aligned(16))) {
+    _QWORD v120[4];
+    _QWORD* v121;
+  } v120_;
+  int v119;
+  struct __attribute__((aligned(16))) {
+    _QWORD v117[4];
+    _QWORD* v118;
+  } v117_;
   // One record in the original frame.
   struct __attribute__((packed, aligned(8))) {
     __int64 v88;
@@ -4698,16 +4708,6 @@ __int64 AIThink_11fc900(__int64 a1, int a2, __int64 a3, __int64 a4)
       _QWORD* v116;
     } v115_;
   } v88_;
-  struct {
-    _QWORD v117[4];
-    _QWORD* v118;
-  } v117_;
-  int v119;
-  struct {
-    _QWORD v120[4];
-    _QWORD* v121;
-  } v120_;
-  int v122;
 
   v4 = *(_QWORD*)(a1 + 8);
   v9 = game_g_shared_system_skills_ptr;
