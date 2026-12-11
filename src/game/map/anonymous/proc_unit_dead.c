@@ -36,8 +36,7 @@ void ProcUnitDead_76f5d0(__int64 a1);
 __int64 GameHr_961420(__int64, const char**, __int64);
 __int64 GameHr_11f2730(__int64 result, __int64, int);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
-__int64 GameHr_76b550(__int64, __int64, const char*, char, long double,
-                      long double);
+__int64 GameHr_76b550(__int64, __int64, const char*, char);
 __int64 UnitActor_81b040(__int64, float);
 __int64 game_15ff1c0(__int64, __int64, int);
 __int64 game_6c51e0(__int64 result);
@@ -361,7 +360,7 @@ void ProcUnitDead_76ef60(__int64 a1, __int64 a2)
       LABEL_69:
         v31 = "Bmap_Warp_Start";
       LABEL_76:
-        GameHr_76b550(a1, v14, v31, 1, *(long double*)&v12, v13),
+        GameHr_76b550(a1, v14, v31, 1),
             v13 =
                 COERCE_AS(__typeof__(v13), PSEUDO_REGISTER(__n128, "v1", "=w")),
             v35 =

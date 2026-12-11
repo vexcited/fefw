@@ -41,8 +41,7 @@ __int64 GameHr_75bac0();
 __int64 GameHr_75bbc0();
 __int64 GameHr_75bc60();
 __int64 GameHr_75bce0();
-__int64 GameHr_76b550(__int64, __int64, __int64, char, long double,
-                      long double);
+__int64 GameHr_76b550(__int64, __int64, __int64, char);
 __int64 _Z15GameStub_76e390m();
 __int64 GameHr_76e3b0();
 __int64 GameHr_76e5c0();
@@ -5948,7 +5947,7 @@ __int64 game_map_769920(__int64 a1, __int64 a2, char a3, const char* a4,
           a4 = GameData_1f970c0[(unsigned __int8)(a3 - 2)];
         }
       }
-      return GameHr_76b550(a1, a2, (__int64)a4, 0, a5, a6);
+      return GameHr_76b550(a1, a2, (__int64)a4, 0);
     }
   }
   v18 = 1065353216;
@@ -6044,24 +6043,24 @@ __int64 game_map_769b20(__int64 a1, __int64 a2, unsigned __int8 a3,
           switch (a3) {
           case 7u:
             a4 = *(const char**)(*(_QWORD*)(a2 + 392) + 672LL);
-            return GameHr_76b550(a1, a2, (__int64)a4, 1, a5, a6);
+            return GameHr_76b550(a1, a2, (__int64)a4, 1);
           case 6u:
             a4 = "Bmap_BrazeArts_ShadowBladeA_Start";
-            return GameHr_76b550(a1, a2, (__int64)a4, 1, a5, a6);
+            return GameHr_76b550(a1, a2, (__int64)a4, 1);
           case 5u:
             a4 = "Bmap_SC12_08_Summon_Start";
-            return GameHr_76b550(a1, a2, (__int64)a4, 1, a5, a6);
+            return GameHr_76b550(a1, a2, (__int64)a4, 1);
           default:
             break;
           }
         }
         else if ((unsigned int)a3 - 2 < 3) {
           a4 = "Bmap_Summon_Destory";
-          return GameHr_76b550(a1, a2, (__int64)a4, 1, a5, a6);
+          return GameHr_76b550(a1, a2, (__int64)a4, 1);
         }
         a4 = "Bmap_Warp_Start";
       }
-      return GameHr_76b550(a1, a2, (__int64)a4, 1, a5, a6);
+      return GameHr_76b550(a1, a2, (__int64)a4, 1);
     }
   }
   v14 = *(unsigned __int8*)(a2 + 176);
@@ -6161,7 +6160,7 @@ __int64 game_map_769f40(__int64 a1, __int64 a2, _DWORD* a3, long double a4,
       if (v6 != nullptr && *v6 != 0) {
         v14 = v6;
       }
-      return GameHr_76b550(a1, a2, (__int64)v14, 1, a4, a5);
+      return GameHr_76b550(a1, a2, (__int64)v14, 1);
     }
   }
   v12 = *(unsigned __int8*)(a2 + 176);

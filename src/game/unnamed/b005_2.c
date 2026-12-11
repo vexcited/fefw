@@ -748,8 +748,7 @@ extern __int64 (*game_map_anonymous_ProcWaitMotion_vtable[])();
 extern __int64 game_ProcGameSkipView_instance_;
 __int64 GameHr_767580(__int64 a1, char a2);
 __int64 GameHr_76a120(__int64 a1, __int64 a2);
-__int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4,
-                      long double a5, long double a6);
+__int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4);
 __int64 GameHr_76bcd0(__int64 a1, __int64 a2, unsigned int a3, float a4);
 __int64 GameHr_76bfe0(__int64 a1, __int64 a2);
 unsigned __int128 GameHr_79d360(_QWORD* a1);
@@ -3535,11 +3534,13 @@ __int64 GameHr_76a120(__int64 a1, __int64 a2)
                          (__int64)"ProcUnitReload", 1, a1);
 }
 
-__int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4,
-                      long double a5, long double a6)
+__int64 GameHr_76b550(__int64 a1, __int64 a2, const char* a3, char a4)
 {
 
 #pragma clang fp contract(off)
+  // v0 and v1 are scratch here, never read on entry.
+  long double a5;
+  long double a6;
   int v8;
   int v9;
   __int64 v12;
@@ -4085,25 +4086,25 @@ __int64 GameHr_76e3b0(__int64 a1, long double a2, long double a3)
     v5 = (const char*)(a1 + 177);
   }
   if (v5 != nullptr && *v5 != 0) {
-    return GameHr_76b550(a1, v3, (__int64)v5, 1, a2, a3);
+    return GameHr_76b550(a1, v3, (__int64)v5, 1);
   }
   if (*(unsigned __int8*)(a1 + 168) <= 4u) {
     if ((unsigned int)(v4 - 2) < 3) {
       v5 = "Bmap_Summon_Destory";
-      return GameHr_76b550(a1, v3, (__int64)v5, 1, a2, a3);
+      return GameHr_76b550(a1, v3, (__int64)v5, 1);
     }
   LABEL_17:
     v5 = "Bmap_Warp_Start";
-    return GameHr_76b550(a1, v3, (__int64)v5, 1, a2, a3);
+    return GameHr_76b550(a1, v3, (__int64)v5, 1);
   }
   if (v4 != 7) {
     if (v4 == 6) {
       v5 = "Bmap_BrazeArts_ShadowBladeA_Start";
-      return GameHr_76b550(a1, v3, (__int64)v5, 1, a2, a3);
+      return GameHr_76b550(a1, v3, (__int64)v5, 1);
     }
     if (v4 == 5) {
       v5 = "Bmap_SC12_08_Summon_Start";
-      return GameHr_76b550(a1, v3, (__int64)v5, 1, a2, a3);
+      return GameHr_76b550(a1, v3, (__int64)v5, 1);
     }
     goto LABEL_17;
   }
@@ -4111,7 +4112,7 @@ __int64 GameHr_76e3b0(__int64 a1, long double a2, long double a3)
       (v5 = *(const char**)(*(_QWORD*)(v3 + 392) + 672LL)) == nullptr) {
     v5 = nullptr;
   }
-  return GameHr_76b550(a1, v3, (__int64)v5, 1, a2, a3);
+  return GameHr_76b550(a1, v3, (__int64)v5, 1);
 }
 
 __int64 GameHr_76e5c0(__int64 a1, long double a2, long double a3)
@@ -4132,7 +4133,7 @@ __int64 GameHr_76e5c0(__int64 a1, long double a2, long double a3)
       v3 = GameData_1f970c0[(unsigned __int8)(*(_BYTE*)(a1 + 168) - 2)];
     }
   }
-  return GameHr_76b550(a1, *(_QWORD*)(a1 + 152), (__int64)v3, 0, a2, a3);
+  return GameHr_76b550(a1, *(_QWORD*)(a1 + 152), (__int64)v3, 0);
 }
 
 bool GameHr_76e880(__int64 a1)
@@ -4245,7 +4246,7 @@ __int64 GameHr_7709f0(__int64 a1, long double a2, long double a3)
   else {
     v5 = 0;
   }
-  return GameHr_76b550(a1, *(_QWORD*)(a1 + 152), v5, 1, a2, a3);
+  return GameHr_76b550(a1, *(_QWORD*)(a1 + 152), v5, 1);
 }
 
 __int64 GameHr_770bb0(__int64 a1, long double a2, long double a3)
@@ -4273,7 +4274,7 @@ __int64 GameHr_770bb0(__int64 a1, long double a2, long double a3)
   else {
     v6 = 0;
   }
-  GameHr_76b550(a1, *(_QWORD*)(a1 + 152), v6, 0, a2, a3);
+  GameHr_76b550(a1, *(_QWORD*)(a1 + 152), v6, 0);
   v7 = *(_QWORD*)(a1 + 152);
   v9_.v9 = 0xBF800000BF800000LL;
   v9_.v10 = 1065353216;

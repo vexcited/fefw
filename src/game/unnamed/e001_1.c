@@ -286,8 +286,8 @@ __int64 GameRoutine_637b00_alt1(__int64 result,
 __int64 GameRoutine_6b3720_alt1(__int64) __asm__("GameHr_6b3720");
 __int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameHr_6c2b50");
 __int64 GameRoutine_6e9fa0_alt1(__int64) __asm__("GameHr_6e9fa0");
-__int64 GameRoutine_76b550_alt1(__int64, __int64, __int64, char, long double,
-                                long double) __asm__("GameHr_76b550");
+__int64 GameRoutine_76b550_alt1(__int64, __int64, __int64,
+                                char) __asm__("GameHr_76b550");
 __int64 GameRoutine_78d280_alt1(__int64, __int64) __asm__("game_map_78d280");
 __int64 GameRoutine_799290_alt1(_QWORD*) __asm__("GameHr_799290");
 __int64 GameRoutine_845bc0_alt1(__int64, __int64) __asm__("GameHr_845bc0");
@@ -8541,7 +8541,7 @@ __int64 GameHr_769d60(__int64 a1, __int64 a2, _DWORD* a3, long double a4,
       if (v6 != nullptr && *v6 != 0) {
         v13 = v6;
       }
-      return GameRoutine_76b550_alt1(a1, a2, (__int64)v13, 0, a4, a5);
+      return GameRoutine_76b550_alt1(a1, a2, (__int64)v13, 0);
     }
   }
   v17 = 1065353216;

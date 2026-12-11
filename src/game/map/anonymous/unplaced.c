@@ -47,8 +47,7 @@ __int64
         _QWORD);
 __int64 IRoute_74f280(_QWORD, _QWORD);
 __int64 GameHr_76a120(_QWORD, _QWORD);
-__int64 GameHr_76b550(__int64, __int64, __int64, char, long double,
-                      long double);
+__int64 GameHr_76b550(__int64, __int64, __int64, char);
 __int64 GameHr_76bfe0(__int64, __int64);
 __int64 GameHr_7992e0(_QWORD);
 __int64
@@ -1788,8 +1787,7 @@ void game_map_anonymous_76ea20(__int64 a1)
            LODWORD(v2) = DWORD3(v2),
            *((float*)&v2 + 3) != 0x1.0000000000000p+0f)) {
       LABEL_16:
-        GameHr_76b550(a1, v4, *(_QWORD*)(*(_QWORD*)(v4 + 392) + 672LL), 1, v2,
-                      v3),
+        GameHr_76b550(a1, v4, *(_QWORD*)(*(_QWORD*)(v4 + 392) + 672LL), 1),
             v11 =
                 COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w")),
