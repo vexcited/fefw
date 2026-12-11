@@ -878,6 +878,7 @@ __int64 CameraAnimObj_5e64c0(int32x4_t* a1, __int64 a2, int32x4_t a5)
       __ROR8__(LANES128(v29).n128_u32[2] |
                    ((unsigned __int64)LANES128(v23).n128_u32[2] << 32),
                32);
+  LANES128(v26).n128_u64[1] = 0;
   v32 = vmulq_n_f32(
       vaddq_f32(vmulq_n_f32(v31, LANES128(v23).n128_f32[0]),
                 vmulq_f32(vmulq_n_f32(v26, LANES128(v29).n128_f32[0]),

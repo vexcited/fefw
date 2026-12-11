@@ -17066,7 +17066,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5e6300,220,verified,src/game/unnamed/b003_3.c,GameHr_5e6300
 5e63e0,76,verified,src/game/unnamed/b003_3.c,GameHr_5e63e0
 5e6430,136,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e6430
-5e64c0,528,disputed,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e64c0
+5e64c0,528,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e64c0
 5e6720,280,verified,src/game/unnamed/b003_3.c,GameHr_5e6720
 5e6840,524,verified,src/game/unnamed/b003_3.c,GameHr_5e6840
 5e6a60,128,verified,src/game/unnamed/b003_3.c,GameHr_5e6a60
@@ -17265,7 +17265,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5f9fe0,1172,verified,src/nn/g3d/unplaced_4.c,nn_g3d_5f9fe0
 5fa4a0,232,verified,src/game/unnamed/b004_0.c,GameHr_5fa4a0
 5fa590,268,verified,src/game/unnamed/b004_0.c,GameHr_5fa590
-5fa6a0,1044,disputed,src/nn/g3d/unplaced_4.c,nn_g3d_5fa6a0
+5fa6a0,1044,verified,src/nn/g3d/unplaced_4.c,nn_g3d_5fa6a0
 5faac0,100,verified,src/game/unnamed/b004_0.c,GameHr_5faac0
 5fab30,152,verified,src/game/unnamed/b004_0.c,GameHr_5fab30
 5fabe0,320,verified,src/game/unnamed/b004_0.c,GameHr_5fabe0
