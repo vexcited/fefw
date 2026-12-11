@@ -491,16 +491,16 @@ __int64 game_cmdbtl_CmdBtlSeqActionSkill_SkillBind_lambda1_Invoke(__int64 a1,
   int v12;
   int v13;
   float v14;
+  __int64 v19;
+  struct __attribute__((aligned(16))) {
+    _QWORD v17[4];
+    _QWORD* v18;
+  } v17_;
   // The shared pointer, its object then its control block.
   struct __attribute__((packed, aligned(16))) {
     __int64 v15;
     __int64 v16;
   } v15_;
-  struct {
-    _QWORD v17[4];
-    _QWORD* v18;
-  } v17_;
-  __int64 v19;
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *a2;
