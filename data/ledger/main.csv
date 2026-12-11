@@ -43156,7 +43156,7 @@ e43d20,4,verified,src/memory/new_delete.cpp,complete destructor at 0xe43d20
 e43d30,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe43d30
 e43d60,744,verified,src/game/combat/unplaced.c,game_combat_e43d60
 e44050,888,verified,src/game/combat/unplaced.c,game_combat_e44050
-e443d0,644,disputed,src/game/combat/unplaced_11.c,game_combat_e443d0
+e443d0,644,verified,src/game/combat/unplaced_11.c,game_combat_e443d0
 e44660,4,verified,src/memory/new_delete.cpp,complete destructor at 0xe44660
 e44670,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe44670
 e446a0,296,verified,src/game/combat/unplaced.c,game_combat_e446a0

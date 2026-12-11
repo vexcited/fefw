@@ -58,11 +58,11 @@ void game_unnamed_ce6d60();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-float game_combat_e443d0();
+__attribute__((swiftcall)) void game_combat_e443d0(PSEUDO_X8, __int64);
 __int64 game_combat_e4cdb0(unsigned __int64 a1);
 float32x4_t game_combat_10a3bd0(float32x4_t* a1);
 
-float game_combat_e443d0()
+__attribute__((swiftcall)) void game_combat_e443d0(PSEUDO_X8 x8_, __int64 a1)
 {
 
 #pragma clang fp contract(off)
@@ -100,13 +100,9 @@ float game_combat_e443d0()
   int8x16_t v32;
   __int64 v33;
 
-  result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
-  v0 = COERCE_AS(__typeof__(v0),
-                 PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-  v1 = COERCE_AS(__typeof__(v1),
-                 PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
-  v24 = COERCE_AS(__typeof__(v24),
-                  PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
+  v0 = a1;
+  v1 = (float32x4_t*)PSEUDO_X8_VALUE(x8_);
+  v24 = (__int64)v1;
   v3 = *(_QWORD**)(v0 + 88);
   v4 = v0;
   v5 = v1;
@@ -126,7 +122,7 @@ float game_combat_e443d0()
       v24 = COERCE_AS(__typeof__(v24),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
       if (v11 == 0) {
-        return result;
+        return;
       }
       v12 = *(int8x16_t*)(v11 + 48);
       goto LABEL_19;
@@ -185,7 +181,7 @@ float game_combat_e443d0()
         result = v28;
       }
       LANES128(*(v5)).n128_f32[1] = result;
-      return result;
+      return;
     }
     if (*(_BYTE*)(v0 + 64) == 1) {
       v29 = *(_QWORD*)(v0 + 56);
@@ -193,7 +189,7 @@ float game_combat_e443d0()
       LANES128(*(v5)).n128_u64[1] = v29;
       LANES128(v5[1]).n128_u8[0] = 1;
     }
-    return result;
+    return;
   }
   v6 = game_e9f360(v3[17]),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -231,7 +227,7 @@ float game_combat_e443d0()
     if (v14 != nullptr) {
       v15 = v14 + 19;
       if (v7 == 0) {
-        return result;
+        return;
       }
       goto LABEL_18;
     }
@@ -242,7 +238,7 @@ LABEL_16:
        1) != 0) {
     v15 = (float32x4_t*)&GameData_21a6120;
     if (v7 == 0) {
-      return result;
+      return;
     }
     goto LABEL_18;
   }
@@ -294,7 +290,7 @@ LABEL_16:
     *v5 = v12;
     goto LABEL_20;
   }
-  return result;
+  return;
 }
 
 __int64 game_combat_e4cdb0(unsigned __int64 a1)
