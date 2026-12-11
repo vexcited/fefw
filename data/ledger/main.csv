@@ -45441,7 +45441,7 @@ edb660,220,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edb660
 edb740,672,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edb740
 edbb00,1640,verified,src/game/cmdbtl/mind_btl_info.c,game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo
 edc200,488,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edc200
-edc800,1212,disputed,src/game/cmdbtl/unplaced_12.c,game_cmdbtl_edc800
+edc800,1212,verified,src/game/cmdbtl/unplaced_12.c,game_cmdbtl_edc800
 edd530,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj7EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 edd670,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::MindBtlInfo::CalcCmdBtlInfo(game::cmdbtl::CmdBtlInfo&, game::map::BattleInfo::Flag)::$_0::operator()(game::map::BattleSide&, game::cmdbtl::CmdBtlParty*) const::'lambda'(std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>), void (std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>)>::deleting destructor"
 edd6a0,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::MindBtlInfo::CalcCmdBtlInfo(game::cmdbtl::CmdBtlInfo&, game::map::BattleInfo::Flag)::$_0::operator()(game::map::BattleSide&, game::cmdbtl::CmdBtlParty*) const::'lambda'(std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>), void (std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>)>::__clone()"

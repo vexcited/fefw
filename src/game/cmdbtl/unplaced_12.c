@@ -726,6 +726,17 @@ __int64 game_cmdbtl_edc800(_DWORD* a1)
   __int64 v120;
   __int64 v121;
   struct {
+    __int64 (**v136)();
+    __int64 v137;
+    char gap168_[20];
+    int v138;
+  } v136_;
+  struct {
+    char* v133;
+    char* v134;
+    char* v135;
+  } v133_;
+  struct {
     __int64 (**v122)();
     __int64* v123;
     __int64 v124;
@@ -739,17 +750,6 @@ __int64 game_cmdbtl_edc800(_DWORD* a1)
     __int64 v131;
     int v132;
   } v122_;
-  struct {
-    char* v133;
-    char* v134;
-    char* v135;
-  } v133_;
-  struct {
-    __int64 (**v136)();
-    __int64 v137;
-    char gap168_[20];
-    int v138;
-  } v136_;
 
   v2 = GameData_212dec0[0];
   if ((GameHr_ec1c50(*GameData_212dec0[0]) & 1) == 0) {
@@ -804,8 +804,8 @@ LABEL_9:
   if (v10 <= 1) {
     v10 = 1;
   }
-  if ((float)((float)((float)v9[3] / (float)(unsigned int)v10) *
-              0x1.9000000000000p+6f) > v7 ||
+  if (!((float)((float)((float)v9[3] / (float)(unsigned int)v10) *
+                0x1.9000000000000p+6f) <= v7) ||
       (v11 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 32LL))(a1)) == 0 ||
       (v12 = *(_QWORD*)(v11 + 88)) == 0) {
   LABEL_95:
