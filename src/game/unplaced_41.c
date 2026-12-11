@@ -552,10 +552,11 @@ __int64 game_10be5c0(__int64 result)
     LODWORD(z_) = *(_QWORD*)(v1 + 184);
     v12 = z_;
   }
-  if ((float)((float)(PSEUDO_UNFUSED(LANES128(v13).n128_f32[2] *
-                                     LANES128(v178).n128_f32[2])) +
-              (float)(LANES128(v178).n128_f32[0] *
-                      LANES128(v13).n128_f32[0])) >= 0x0.0p+0f) {
+  // The original tests with b.pl, so a NaN dot product takes this branch.
+  if (!((float)((float)(PSEUDO_UNFUSED(LANES128(v13).n128_f32[2] *
+                                       LANES128(v178).n128_f32[2])) +
+                (float)(LANES128(v178).n128_f32[0] *
+                        LANES128(v13).n128_f32[0])) < 0x0.0p+0f)) {
     v233 = vsubq_f32(v5, v4);
     v234 = LANES128_OF(vextq_s8(v233, v233, 8u)).n128_u32[0];
     LANES128(v233).n128_u64[0] =
