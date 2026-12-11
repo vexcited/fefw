@@ -17184,7 +17184,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5efae0,1340,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown21
 5f0040,2440,disputed,src/nn/g3d/unplaced_2.c,nn_g3d_5f0040
 5f09e0,452,verified,src/nn/g3d/unplaced_8.c,nn_g3d_5f09e0
-5f0bc0,664,disputed,src/nn/g3d/unplaced_6.c,nn_g3d_5f0bc0
+5f0bc0,664,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f0bc0
 5f0e60,1024,verified,src/nn/g3d/unplaced_9.c,nn_g3d_5f0e60
 5f1260,236,verified,src/game/unnamed/b004_0.c,GameHr_5f1260
 5f1350,272,verified,src/game/unnamed/b004_0.c,GameHr_5f1350
@@ -17251,7 +17251,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5f6c10,312,verified,src/nn/g3d/skeletal_anim_obj.c,SkeletalAnimObj_5f6c10
 5f6d50,72,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown7
 5f6da0,336,verified,src/nn/g3d/skeletal_anim_obj.c,SkeletalAnimObj_5f6da0
-5f7690,628,disputed,src/nn/g3d/skeletal_anim_obj.c,SkeletalAnimObj_5f7690
+5f7690,628,verified,src/nn/g3d/skeletal_anim_obj.c,SkeletalAnimObj_5f7690
 5f7910,1908,verified,src/nn/g3d/unplaced_5.c,nn_g3d_5f7910
 5f80f0,824,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f80f0
 5f8490,648,verified,src/nn/g3d/unplaced_7.c,nn_g3d_5f8490

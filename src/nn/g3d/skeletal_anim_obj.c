@@ -1253,7 +1253,7 @@ float SkeletalAnimObj_5f7690(float* a1, float a2, float a3, float a4)
   *a1 = (float)(v40 * v39) - (float)(PSEUDO_ROUNDED(v38 * (float)(v36 * v35)));
   a1[1] =
       (float)(PSEUDO_ROUNDED(v40 * v38)) + (float)((float)(v36 * v35) * v39);
-  v42 = (float)(v37 * v35) * v38;
+  v42 = PSEUDO_ROUNDED((float)(v37 * v35) * v38);
   v43 = (float)(v41 * v38) - (float)(PSEUDO_ROUNDED(v39 * (float)(v37 * v35)));
   result = v42 + (float)(v41 * v39);
   a1[2] = v43;
