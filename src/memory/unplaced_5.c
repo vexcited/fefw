@@ -6073,7 +6073,9 @@ __int64 memory_10a2280(__int64 result)
     float32x4_t v46;
     __int64 v47;
     __int64 v48;
+    char gaptail_[48];
   } v46_;
+  _Static_assert(sizeof(v46_) == 0x50, "");
 
   v1 = *(_QWORD*)(result + 200);
   if (v1 != 0 && *(_QWORD*)(v1 + 8) != -1 && *(_QWORD*)(result + 208) != 0) {

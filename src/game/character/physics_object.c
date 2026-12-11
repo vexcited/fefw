@@ -587,7 +587,9 @@ __n128 game_character_PhysicsObject_PhysicsObject_lambda0_Invoke(__int64 a1,
     __int64 v31;
     char gap64_[17];
     char v32;
+    char gaptail_[30];
   } v29_;
+  _Static_assert(sizeof(v29_) == 0x50, "");
   struct {
     unsigned __int64 v33[3];
     int v34;

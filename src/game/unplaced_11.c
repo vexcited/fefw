@@ -7108,7 +7108,9 @@ void game_10c29f0(__int64 a1, long double a2, long double a3, long double a4,
     float32x4_t v69;
     __int64 v70;
     __int64 v71;
+    char gaptail_[48];
   } v69_;
+  _Static_assert(sizeof(v69_) == 0x50, "");
 
   if (*GameData_212d168 != 3 ||
       GameData_21ec7b0 != 0 && (v7 = *(_QWORD*)(GameData_21ec7b0 + 8)) != 0 &&

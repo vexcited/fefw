@@ -2417,7 +2417,9 @@ float game_character_1117fb0(__int128* a1, int8x16_t* a2, float a3)
     __int128* v34;
     char gap88_[8];
     char v35;
+    char gaptail_[31];
   } v32_;
+  _Static_assert(sizeof(v32_) == 0x50, "");
 
   v7 = COERCE_AS(__typeof__(v7),
                  PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

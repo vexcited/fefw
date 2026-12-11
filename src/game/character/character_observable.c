@@ -1573,7 +1573,9 @@ void game_character_CharacterObservable_CharacterObservable_lambda2_Invoke(
     float32x4_t v108;
     float32x4_t v109;
     float32x4_t v110;
+    char gaptail_[16];
   } v107_;
+  _Static_assert(sizeof(v107_) == 0x50, "");
 
   v2 = *(_QWORD*)(a1 + 8);
   v3 = *(_QWORD*)(v2 + 32);

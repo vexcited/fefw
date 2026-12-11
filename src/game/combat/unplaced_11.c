@@ -859,7 +859,9 @@ float32x4_t game_combat_10a3bd0(float32x4_t* a1)
     int8x16x2_t v96;
     __int128 v97;
     __int128 v98;
+    char gaptail_[16];
   } v96_;
+  _Static_assert(sizeof(v96_) == 0x50, "");
   float32x2_t v99;
 
   if (LANES128(a1[7]).n128_f32[2] == 0x0.0p+0f) {

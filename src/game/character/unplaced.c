@@ -2312,7 +2312,9 @@ game_character_111a1c0(PSEUDO_X8 x8_, __int64 a1, int8x16_t* a2)
     __int128 v6;
     __int64 v7;
     __int64 v8;
+    char gaptail_[48];
   } v6_;
+  _Static_assert(sizeof(v6_) == 0x50, "");
 
   v3 = *(_QWORD*)(a1 + 8);
   v6_.v7 = 0;

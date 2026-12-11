@@ -90,7 +90,9 @@ void CharacterIK_Unknown6(int8x16_t* a1)
     __int64 v56;
     char gap48_[16];
     char v57;
+    char gaptail_[31];
   } v54_;
+  _Static_assert(sizeof(v54_) == 0x50, "");
 
   v36 = COERCE_AS(__typeof__(v36),
                   PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
