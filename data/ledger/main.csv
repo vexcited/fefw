@@ -28726,7 +28726,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 995200,452,verified,src/game/unnamed/b008_0.c,GameHr_995200
 9953e0,400,verified,src/game/unplaced_2.c,game_9953e0
 995580,56,verified,src/game/gmap/troop_actor.c,TroopActor_Unknown2
-9955c0,1540,disputed,src/game/gmap/troop_actor.c,TroopActor_Unknown4
+9955c0,1540,verified,src/game/gmap/troop_actor.c,TroopActor_Unknown4
 995c00,180,verified,src/game/gmap/troop_unit_list.c,TroopUnitList_Destructor
 995cc0,200,verified,src/game/gmap/troop_unit_list.c,TroopUnitList_DeletingDestructor
 995da0,524,verified,src/game/unnamed/b008_0.c,GameHr_995da0

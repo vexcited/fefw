@@ -70,8 +70,6 @@ __int64 game_gmap_TroopActor_SetIsSilhouette(float32x4_t* a1, long double a2,
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt2(__int64 result) __asm__("game_HashString");
-float Camera_1315570_alt1(__int64, double,
-                          long double) __asm__("Camera_1315570");
 __attribute__((swiftcall)) void TroopActor_Unknown4(PSEUDO_X8 x8_, __int64 a1,
                                                     double a3);
 __int64 GameRoutine_bd7f40_alt1(__int64 result, char) __asm__("GameHr_bd7f40");
@@ -259,14 +257,14 @@ LABEL_6:
           (*(float (**)(__int64))(*(_QWORD*)(v20 + v21) + 16LL))(v20 + v21);
       a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
           unsigned int, (float)(v18 - v10)));
-      *(float*)&a3 =
-          (float)(v18 - v10) * (float)(0x1.0000000000000p+0f - *(float*)&a3);
+      *(float*)&a3 = PSEUDO_ROUNDED(
+          (float)(v18 - v10) * (float)(0x1.0000000000000p+0f - *(float*)&a3));
       v10 = v10 + *(float*)&a3;
     }
   }
   v22 = (float*)GameData_212c190;
   v23 = (float*)GameData_212c188;
-  v24 = Camera_1315570_alt1(*(_QWORD*)(*v11 + 16), a3, a4);
+  v24 = Camera_1315570(*(_QWORD*)(*v11 + 16));
   v25 = (float)(PSEUDO_UNFUSED((float)(v24 * 0x1.1df46a0000000p-6f) *
                                0x1.0000000000000p-1f)) +
         (float)(roundf((float)((float)(v24 * 0x1.1df46a0000000p-6f) *
