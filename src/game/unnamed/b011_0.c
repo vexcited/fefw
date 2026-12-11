@@ -186,7 +186,6 @@ __attribute__((swiftcall)) void CharacterModel_d1b660(PSEUDO_X8, __int64);
 __int64 GameRoutine_d1cdc0(_QWORD, _QWORD);
 __int64 CharacterAnim_d1d300(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_d1d460(void);
-__attribute__((swiftcall)) void GameRoutine_d1fdc0(PSEUDO_X8);
 __int64 game_zview_d24440(float, __int64, __int64, float32x4_t*, float32x4_t*,
                           __int64);
 __int64 GameRoutine_d24ae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);

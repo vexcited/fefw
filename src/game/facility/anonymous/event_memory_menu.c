@@ -73,8 +73,8 @@ __attribute__((swiftcall)) void
 game_facility_anonymous_EventMemoryMenu_OnInit_closure0_Invoke(PSEUDO_X8 x8_,
                                                                __int64 a1);
 __int64 game_facility_anonymous_EventMemoryMenu_ACall_closure_Invoke_19e6f40();
-__attribute__((swiftcall)) void
-    GameConst_7f8880_alt1(PSEUDO_X8) __asm__("GameConst_7f8880");
+__attribute__((swiftcall)) void GameConst_7f8880_alt1(
+    PSEUDO_X8, unsigned __int8) __asm__("GameConst_7f8880");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -2625,6 +2625,7 @@ game_facility_anonymous_EventMemoryMenu_OnInit_closure0_Invoke(PSEUDO_X8 x8_,
     __int64 v84;
     __int64 v85;
   } v67_;
+  __int64 index;
 
   v2 = *(_QWORD*)(a1 + 8);
   v4 = *(_DWORD*)(v2 + 1076);
@@ -2696,7 +2697,15 @@ game_facility_anonymous_EventMemoryMenu_OnInit_closure0_Invoke(PSEUDO_X8 x8_,
   if (v21 != 1) {
     goto LABEL_35;
   }
-  GameConst_7f8880_alt1((void*)((__int64*)&v67_.v67));
+  index = *(int*)(v2 + 1076);
+  if ((unsigned __int64)index <
+      (unsigned __int64)((__int64)(*(_QWORD*)(v2 + 1096) -
+                                   *(_QWORD*)(v2 + 1088)) >>
+                         2)) {
+    index = *(int*)(*(_QWORD*)(v2 + 1088) + 4 * index);
+  }
+  GameConst_7f8880_alt1((void*)((__int64*)&v67_.v67),
+                        *(unsigned __int8*)(*(_QWORD*)(v2 + 1328) + index));
   if (((unsigned __int8)v67_.v67 & 1) != 0) {
     v22 = v67_.v69;
   }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8);
+__attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,
                                                  _QWORD, float, float);
@@ -23,7 +23,7 @@ __attribute__((swiftcall)) void game_sound_80e4d0(PSEUDO_X8 x8_, _QWORD* result,
   _BYTE v8[200];
 
   if (a2 != 0 &&
-      (v4 = result, result = (UnitActor_81d430((void*)(v5)), (void*)(v5)),
+      (v4 = result, result = (UnitActor_81d430((void*)(v5), a2), (void*)(v5)),
        v6[1] = v5[0], v7 = v5[1], v6[0] = snd_Vec3_vtable, v4 != nullptr)) {
     snd_Fade_Fade_10c830(v8, 0.0f);
     snd_playAt_ff5f0((void*)((_QWORD*)a3), v4, v4, v6, v8, 0, 65537, 0, 0.0f,

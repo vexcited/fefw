@@ -4,7 +4,6 @@
 
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8, _QWORD, _QWORD,
                                                   _QWORD);
-__attribute__((swiftcall)) void TroopMgr_134b820(PSEUDO_X8);
 __attribute__((swiftcall)) void UnitActor_81d430(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void snd_playAt_ff5f0(PSEUDO_X8, _QWORD, _QWORD,
                                                  _QWORD, _QWORD, _QWORD, _QWORD,

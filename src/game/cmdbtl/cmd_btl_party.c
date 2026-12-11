@@ -10,7 +10,6 @@ extern __int64 (*game_cmdbtl_CmdBtlParty_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 CmdBtlParty_Destructor_alt1(__int64 a1) __asm__("CmdBtlParty_Destructor");
-__attribute__((swiftcall)) void GameRoutine_e7e340(PSEUDO_X8);
 __int64 GameReliance_8e17a0(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(

@@ -60,8 +60,8 @@ game_map_zv_CrowdCharacter_TryZviewBuild_lambda0_Invoke(PSEUDO_X8 x8_,
 _BYTE*
 CharacterModel_1070320_alt1(__int64,
                             unsigned int) __asm__("CharacterModel_1070320");
-__attribute__((swiftcall)) void
-    CharacterModel_cf7a40_alt1(PSEUDO_X8) __asm__("CharacterModel_cf7a40");
+__attribute__((swiftcall)) void CharacterModel_cf7a40_alt1(
+    PSEUDO_X8, __int64) __asm__("CharacterModel_cf7a40");
 __int64 GameRoutine_a7c6a0_alt1(__int64 result,
                                 __int64) __asm__("GameHr_a7c6a0");
 __int64
@@ -353,7 +353,8 @@ void CrowdCharacter_10317a0(__int64 a1)
                 v40 = COERCE_AS(__typeof__(v40),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
             v36 = v29[v35 % v28];
-            CharacterModel_cf7a40_alt1((void*)(&v48_.v48)),
+            CharacterModel_cf7a40_alt1((void*)(&v48_.v48),
+                                       *(_QWORD*)(*(_QWORD*)(a1 + 32) + 8LL)),
                 v40 = COERCE_AS(__typeof__(v40),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
             if (v48_.v48 != 0 &&

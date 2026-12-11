@@ -93,7 +93,9 @@ __int64 WindLoader_c72b30(_QWORD, _QWORD);
 __int64 GameRoutine_cb90b0(_QWORD, float);
 __int64 game_zview_d0e440(_QWORD, _QWORD);
 __int64 GameHr_d86560(_QWORD);
-__attribute__((swiftcall)) void _ZNK3snd3BGM14getFirstHandleEv(PSEUDO_X8);
+extern __int64 GameData_2265ef8;
+__attribute__((swiftcall)) void _ZNK3snd3BGM14getFirstHandleEv(PSEUDO_X8,
+                                                                __int64);
 __int64 GameHr_e1a6d0(_QWORD, _QWORD);
 __attribute__((swiftcall)) void collision_6725f0(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64, float);
@@ -2897,7 +2899,8 @@ __int64 GameHr_811b80()
   _BYTE v1[200];
   _QWORD v2[2];
 
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v2));
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v2),
+                                 *(_QWORD*)(GameData_2265ef8 + 8));
   result = _ZNK3snd3fnd10WeakHandle7isValidEv(v2);
   if ((result & 1) != 0) {
     _ZN3snd4FadeC2EPKc(v1, "FadeTime_BGM_Museum_BTL_XFade");
@@ -2919,7 +2922,8 @@ __int64 GameHr_811c50()
   _BYTE v1[200];
   _QWORD v2[2];
 
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v2));
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v2),
+                                 *(_QWORD*)(GameData_2265ef8 + 8));
   result = _ZNK3snd3fnd10WeakHandle7isValidEv(v2);
   if ((result & 1) != 0) {
     _ZN3snd4FadeC2EPKc(v1, "FadeTime_BGM_Museum_BTL_XFade");

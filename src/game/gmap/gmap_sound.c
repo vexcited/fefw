@@ -81,8 +81,8 @@ extern __int64 game_sound_g_game_sound;
 extern char GameData_1a9f09e;
 __int64 GmapSound_1530b00(__int64 result, __int64 a2);
 __int64 GmapSound_1530c60(__int64 result);
-__attribute__((swiftcall)) void
-    GameConst_7f8880_alt1(PSEUDO_X8) __asm__("GameConst_7f8880");
+__attribute__((swiftcall)) void GameConst_7f8880_alt1(
+    PSEUDO_X8, unsigned __int8) __asm__("GameConst_7f8880");
 __int64 GameRoutine_60a020_alt2(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
@@ -265,7 +265,8 @@ unsigned __int64 GmapSound_1530500(__int64 a1)
     v8 = 0;
     goto LABEL_19;
   }
-  GameConst_7f8880_alt1((void*)(v25_.v25));
+  GameConst_7f8880_alt1((void*)(v25_.v25),
+                        *(unsigned __int8*)(game_GameModeData_instance_ + 15));
   if ((v25_.v25[0] & 1) != 0) {
     v2 = v25_.v26;
   }

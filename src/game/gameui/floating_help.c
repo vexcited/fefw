@@ -192,7 +192,8 @@ game_gameui_FloatingHelp_UpdateTargetElements_lambda0_Invoke(__int64 a1,
                                                              _QWORD* a2);
 __int64 game_gameui_FloatingHelp_CheckNeedUpdateTargetElement_lambda0_Invoke(
     __int64 a1, _QWORD* a2);
-__attribute__((swiftcall)) void GameRoutine_16d1510_alt1(PSEUDO_X8) __asm__(
+__attribute__((swiftcall)) void GameRoutine_16d1510_alt1(
+    PSEUDO_X8, __int64, _QWORD*) __asm__(
     "_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_"
     "EEPN2nn4ui2d4PaneE");
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
@@ -1682,7 +1683,7 @@ __int64 FloatingHelp_18ae5e0(__int64 a1, float* a2)
         goto LABEL_66;
       }
     }
-    GameRoutine_16d1510_alt1((void*)((__int64*)&v36_.v36));
+    GameRoutine_16d1510_alt1((void*)((__int64*)&v36_.v36), v17, v21);
     v38_.v38 = 0;
     v38_.v39 = 0;
     if (v36_.v37 != 0) {

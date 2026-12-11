@@ -186,7 +186,8 @@ __int64 GameHr_a2f940(_QWORD, _QWORD, _QWORD, _QWORD, double);
 __int64 GameManager_a31a20(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZNK3snd3BGM13isFirstActiveEv(_QWORD);
-__attribute__((swiftcall)) void _ZNK3snd3BGM14getFirstHandleEv(PSEUDO_X8);
+__attribute__((swiftcall)) void _ZNK3snd3BGM14getFirstHandleEv(PSEUDO_X8,
+                                                                __int64);
 __int64 _ZNK3snd3BGM12getFirstNameEv(_QWORD);
 struct PseudoSret _ZNK3snd3BGM18getFirstNameStringEv(_QWORD);
 __int64 _ZN3snd3fnd9calcCrc32EPKcj(_QWORD, _QWORD);
@@ -1186,7 +1187,8 @@ __int64 GameHr_80f950(__int64 a1)
   _ZN3snd4FadeC2Ef(v13, 0.0f);
   GameHr_a2f940(v3, v13, a1, 0, 0.0f);
   _ZN3snd4FadeD2Ev(v13);
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v12));
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v12),
+                                 *(_QWORD*)(*GameData_212d468[0] + 8));
   _ZN3snd4FadeC2Ef(v13, 0.0f);
   _ZN3snd11startVolumeERKNS_3fnd10WeakHandleEiRKNS_4FadeEf(v12, 0, v13, 1.0f);
   _ZN3snd4FadeD2Ev(v13);
@@ -1437,7 +1439,8 @@ __int64 GameHr_8118f0(_DWORD* a1)
   (*(void (**)(__int64, _DWORD*, _BYTE*, _QWORD, double, float))(
       *(_QWORD*)v7 + 40LL))(v7, v11, v10, 0, 0.0, 1.0);
   _ZN3snd4FadeD2Ev(v10);
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v9));
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v9),
+                                 *(_QWORD*)(*GameData_212d468[0] + 8));
   result = _ZNK3snd3fnd10WeakHandle7isValidEv(v9);
   if ((result & 1) != 0) {
     _ZN3snd4FadeC2Ef(v10, 0.0);
@@ -1465,7 +1468,8 @@ __int64 GameHr_811a70(__int64 a1)
   (*(void (**)(__int64, __int64, _BYTE*, _QWORD, double, float))(
       *(_QWORD*)v2 + 32LL))(v2, a1, v5, 0, 0.0, 1.0);
   _ZN3snd4FadeD2Ev(v5);
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v4));
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v4),
+                                 *(_QWORD*)(*GameData_212d468[0] + 8));
   result = _ZNK3snd3fnd10WeakHandle7isValidEv(v4);
   if ((result & 1) != 0) {
     _ZN3snd4FadeC2Ef(v5, 0.0);

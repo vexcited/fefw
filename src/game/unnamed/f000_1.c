@@ -79,7 +79,8 @@ __int64 GameRoutine_ceca80(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_cf12a0(_QWORD*);
 __int64 game_d523c0(_QWORD);
 __int64 GameHr_d783a0(_QWORD, float);
-__attribute__((swiftcall)) void _ZNK3snd3BGM14getFirstHandleEv(PSEUDO_X8);
+__attribute__((swiftcall)) void _ZNK3snd3BGM14getFirstHandleEv(PSEUDO_X8,
+                                                                __int64);
 __int64 GameAlloc_e2920(_QWORD, _QWORD);
 float game_hub_efb160(__int64, __int64*);
 float game_hub_efc240(__int64, __int64*);
@@ -238,7 +239,8 @@ __int64 GameHr_80fde0(__int64 a1, __int64 a2, float* a3)
       return 0;
     }
   }
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v18));
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v18),
+                                 *(_QWORD*)(GameData_2265ef8 + 8));
   v5 = _ZNK3snd3fnd10WeakHandle3getEv(v18);
   if (v5 != 0 && (_ZNK3snd5Voice10hasFeatureEj(v5 - 5592, 14) & 1) == 0) {
     return 0;

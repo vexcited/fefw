@@ -6,7 +6,6 @@ __int64 GameHr_1262240(_QWORD*, unsigned __int16*, int);
 __int64 GameHr_12623a0(_QWORD*, __int64, int);
 __int64 DeliveryKindExecutor_Destructor(__int64 a1, unsigned __int16* a2);
 __int64 DeliveryKindExecutor_DeletingDestructor(__int64 a1, __int64 a2, int a3);
-__attribute__((swiftcall)) void TransporterConst_89cb30(PSEUDO_X8);
 __int64 DeliveryKindExecutor_12634c0_alt1(
     _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
     _QWORD) __asm__("DeliveryKindExecutor_12634c0");

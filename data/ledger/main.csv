@@ -57167,8 +57167,8 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1262c10,116,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_Destructor
 1262c90,96,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_DeletingDestructor
 1262cf0,20,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_Unknown4
-1262d20,1116,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_Unknown6
-12634c0,928,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_12634c0
+1262d20,1344,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_Unknown6
+12634c0,952,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_12634c0
 12638e0,428,verified,src/game/anonymous/delivery_kind_executor.c,DeliveryKindExecutor_12638e0
 1263ac0,888,verified,src/game/anonymous/unplaced_6.c,game_anonymous_1263ac0
 1263ea0,796,verified,src/game/anonymous/unplaced_6.c,game_anonymous_1263ea0
