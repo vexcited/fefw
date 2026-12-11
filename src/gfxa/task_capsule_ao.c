@@ -466,21 +466,21 @@ __int64 TaskCapsuleAO_18dff40(__int64* a1, _QWORD* a2, _QWORD* a3, _QWORD* a4,
       v24 = vsubq_f32(v21, v20);
       v130_.v135 = LANES64(v19[8]).n64_u64[0];
       v130_.v136 = v23;
-      v25 = LANES128(v24).n128_f32[1];
+      v25 = LANES128(v24).n128_f32[0];
       v26 = LANES64(v19[3]).n64_u64[0];
       LANES128(v130_.v130).n128_u64[0] = LANES64(v19[2]).n64_u64[0];
       LANES128(v130_.v130).n128_u64[1] = v26;
       v27 = LANES64(v19[5]).n64_u64[0];
-      if (LANES128(v24).n128_f32[1] >= LANES128(v24).n128_f32[0]) {
-        v25 = LANES128(v24).n128_f32[0];
+      if (LANES128(v24).n128_f32[1] < LANES128(v24).n128_f32[0]) {
+        v25 = LANES128(v24).n128_f32[1];
       }
       v130_.v131 = LANES64(v19[4]).n64_i64[0];
       v130_.v132 = v27;
-      if (LANES128(v24).n128_f32[2] >= v25) {
-        v28 = v25;
+      if (LANES128(v24).n128_f32[2] < v25) {
+        v28 = LANES128(v24).n128_f32[2];
       }
       else {
-        v28 = LANES128(v24).n128_f32[2];
+        v28 = v25;
       }
       v29 = COERCE_UNSIGNED_INT(v28 * 0x1.0000000000000p-1f);
       LANES128(v30).n128_u64[0] = v29 | (v29 << 32);

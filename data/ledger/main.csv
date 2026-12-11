@@ -84850,7 +84850,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18df9f0,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<gfxa::SightMapRenderParams, std::__1::allocator<gfxa::SightMapRenderParams>>::__on_zero_shared_weak()"
 18dfa20,816,verified,src/gfxa/task_capsule_ao.c,gfxa_TaskCapsuleAO_Impl_Impl
 18dfe10,304,verified,src/gfxa/task_capsule_ao.c,TaskCapsuleAO_18dfe10
-18dff40,2312,disputed,src/gfxa/task_capsule_ao.c,TaskCapsuleAO_18dff40
+18dff40,2312,verified,src/gfxa/task_capsule_ao.c,TaskCapsuleAO_18dff40
 18e0860,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskCapsuleAO::Impl::Impl(gfx::Manager&)::$_0, void (nn::gfx::SamplerInfo&)>::deleting destructor"
 18e0890,60,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskCapsuleAO::Impl::Impl(gfx::Manager&)::$_0, void (nn::gfx::SamplerInfo&)>::__clone()"
 18e08d0,16,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskCapsuleAO::Impl::Impl(gfx::Manager&)::$_0, void (nn::gfx::SamplerInfo&)>::__clone(__base*)"
