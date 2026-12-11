@@ -783,12 +783,7 @@ void CharacterRotate_d519c0(int8x16_t* a1)
   float32x4_t v9;
   float32x4_t v10;
   float32x4_t v11;
-  void* v12;
   float32x4_t v13;
-  float v14;
-  float v15;
-  float v16;
-  float v17;
   double v18;
   double v19;
   double v20;
@@ -879,56 +874,14 @@ void CharacterRotate_d519c0(int8x16_t* a1)
                          COERCE_AS(float32x4_t, GameData_1a83610)),
                vceqzq_f32(v8));
   PSEUDO_LOW_LANE128(v10, n128_f32, v6 * v6);
-  v12 = GameData_212c188;
   v13 = vmulq_n_f32(
-      v11,
-      v6 *
-          (float)((float)((float)-(
-                              float)(*(float*)((char*)((__int128*)0x10LL) +
-                                               (_QWORD)GameData_212c190) -
-                                     (float)((float)(*(float*)((char*)((
-                                                                   _UNKNOWN**)0x8LL) +
-                                                               (_QWORD)
-                                                                   GameData_212c190 +
-                                                               4) +
-                                                     (float)((float)-(
-                                                                 float)(*(float*)((char*)((
-                                                                                      _UNKNOWN**)0x8LL) +
-                                                                                  (_QWORD)
-                                                                                      GameData_212c190) -
-                                                                        (float)((float)(*((float*)
-                                                                                              GameData_212c190 +
-                                                                                          1) -
-                                                                                        (float)(*(float*)
-                                                                                                    GameData_212c190 *
-                                                                                                (float)(v6 *
-                                                                                                        v6))) *
-                                                                                (float)(v6 *
-                                                                                        v6))) *
-                                                             (float)(v6 *
-                                                                     v6))) *
-                                             (float)(v6 * v6))) *
-                          (float)(v6 * v6)) +
-                  0x1.0000000000000p+0f));
-  v14 = *((float*)GameData_212c188 + 1) -
-        (float)(*(float*)GameData_212c188 * LANES128(v10).n128_f32[0]);
+      v11, v6 * PSEUDO_SINCOS_POLY(GameData_212c190, LANES128(v10).n128_f32[0]));
   LANES128(a1[1]).n128_u64[0] = LANES128(v13).n128_u64[0];
-  v15 = *(float*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v12 + 4);
-  v16 = -(float)(*(float*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v12) -
-                 (float)(v14 * LANES128(v10).n128_f32[0]));
-  v17 = *(float*)((char*)((__int128*)0x10LL) + (_QWORD)v12);
   LANES128(a1[1]).n128_u32[2] = LANES128(v13).n128_u32[2];
+  // The original multiplies by the sign, which keeps the sign of a NaN.
+  __asm__("" : "+w"(v7));
   LANES128(a1[1]).n128_f32[3] =
-      v7 *
-      (float)((float)((float)-(
-                          float)(v17 -
-                                 (float)((float)(v15 +
-                                                 (float)(v16 *
-                                                         LANES128(v10)
-                                                             .n128_f32[0])) *
-                                         LANES128(v10).n128_f32[0])) *
-                      LANES128(v10).n128_f32[0]) +
-              0x1.0000000000000p+0f);
+      v7 * PSEUDO_SINCOS_POLY(GameData_212c188, LANES128(v10).n128_f32[0]);
   v18 = LANES128(a1[10]).n128_f32[0] * 0x1.0000000000000p-1;
   v19 = cos(v18);
   v20 = sin(v18);

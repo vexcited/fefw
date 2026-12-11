@@ -40530,7 +40530,7 @@ d50040,292,verified,src/game/unnamed/b011_1.c,GameHr_d50040
 d50180,2808,verified,src/game/unplaced_16.c,game_d50180
 d50de0,1744,verified,src/game/zview/character_rotate.c,CharacterRotate_d50de0
 d514c0,1216,verified,src/game/zview/character_rotate.c,CharacterRotate_d514c0
-d519c0,1188,disputed,src/game/zview/character_rotate.c,CharacterRotate_d519c0
+d519c0,1188,verified,src/game/zview/character_rotate.c,CharacterRotate_d519c0
 d51e80,368,verified,src/game/unnamed/b011_1.c,GameHr_d51e80
 d52000,120,verified,src/game/unnamed/b011_1.c,GameHr_d52000
 d52080,304,verified,src/game/zview/character_rotate.c,CharacterRotate_d52080
