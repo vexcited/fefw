@@ -879,7 +879,7 @@ __int64 game_7fbb60(__int64 a1, __int64 a2, unsigned __int8* a3, int a4);
 bool game_8007e0(__int64* a1, __int64 a2, char a3);
 __int64 game_800f30(__int64 a1, unsigned __int8* a2);
 __int64 game_809ba0(__int64 a1, float a2);
-__int64 game_809dc0(__int64 a1, _QWORD* a2, long double a3);
+__int64 game_809dc0(__int64 a1, _QWORD* a2, float a3_);
 void game_80a2a0(float a1);
 bool game_80a5b0();
 __int64 game_80a680(__int64 result);
@@ -8913,10 +8913,11 @@ __int64 game_809ba0(__int64 a1, float a2)
   return result;
 }
 
-__int64 game_809dc0(__int64 a1, _QWORD* a2, long double a3)
+__int64 game_809dc0(__int64 a1, _QWORD* a2, float a3_)
 {
 
 #pragma clang fp contract(off)
+  long double a3;
   unsigned __int32 v3;
   __int64 v6;
   __int64* v7;
@@ -8935,7 +8936,7 @@ __int64 game_809dc0(__int64 a1, _QWORD* a2, long double a3)
   long double v20;
   long double v21;
 
-  v3 = LODWORD(a3);
+  v3 = COERCE_AS(unsigned int, a3_);
   v6 = a1 + ((unsigned __int64)*(unsigned __int8*)(a1 + 480) << 6);
   a3 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned int)(*(_DWORD*)(v6 + 172)));
@@ -9085,13 +9086,13 @@ void game_80a2a0(float a1)
       v13 = v11;
       v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
           unsigned int, (float)(a1)));
-      game_809dc0(v1, &v13, v11),
+      game_809dc0(v1, &v13, *(float*)&v11),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
     else {
       *(float*)&v4 = a1;
-      game_809dc0(v1, GameData_212c960, v4),
+      game_809dc0(v1, GameData_212c960, *(float*)&v4),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
@@ -9160,11 +9161,11 @@ __int64 game_80a680(__int64 result)
       v7 = v6;
       v6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
           unsigned int, (float)(v3)));
-      return game_809dc0(v2, &v7, v6);
+      return game_809dc0(v2, &v7, *(float*)&v6);
     }
     else {
       LANES128(a2).n128_f32[0] = v3;
-      return game_809dc0(v2, GameData_212c960, *(long double*)&a2);
+      return game_809dc0(v2, GameData_212c960, *(float*)&a2);
     }
   }
   return result;
@@ -9181,7 +9182,8 @@ __int64 game_80a760(int a1)
   if (game_ProcFadeView_instance_ != 0) {
     a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
         unsigned int, (float)((float)a1 / 0x1.f400000000000p+9f)));
-    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, a2);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
+                       *(float*)&a2);
   }
   return result;
 }
@@ -9197,7 +9199,8 @@ __int64 game_80a790(int a1)
   if (game_ProcFadeView_instance_ != 0) {
     a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
         unsigned int, (float)((float)a1 / 0x1.f400000000000p+9f)));
-    return game_809dc0(game_ProcFadeView_instance_, GameData_212c958, a2);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c958,
+                       *(float*)&a2);
   }
   return result;
 }

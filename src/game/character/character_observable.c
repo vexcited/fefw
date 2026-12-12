@@ -26,7 +26,7 @@ __int64 CharacterIllusion_1103820(_QWORD);
 __int64 GameHr_10965c0(_QWORD, _QWORD);
 __int64 GameHr_10b5e70(__int64 result, int);
 __int64 game_809ba0(__int64 a1, float a2);
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
@@ -5592,7 +5592,7 @@ void game_character_CharacterObservable_CharacterObservable_lambda20_Invoke(
     if (game_ProcFadeView_instance_ != 0) {
       v6 = GameData_212c960;
     LABEL_7:
-      game_809dc0(v5, v6, a1);
+      game_809dc0(v5, v6, *(float*)&a1);
     }
     break;
   default:

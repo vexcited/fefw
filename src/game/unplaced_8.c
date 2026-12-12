@@ -4317,7 +4317,7 @@ __int64 game_1738db0(__int64 a1)
     else {
       v6 = (__int128*)GameData_212c960;
     }
-    a1 = game_809dc0(v1, v6, v2);
+    a1 = game_809dc0(v1, v6, *(float*)&v2);
   }
   return GameHr_80cc80(a1);
 }

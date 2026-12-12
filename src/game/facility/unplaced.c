@@ -95,7 +95,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 game_1016400(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                      float);
-__int64 game_809dc0(__int64, _QWORD*, long double);
+__int64 game_809dc0(__int64, _QWORD*, float);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -846,7 +846,7 @@ _BYTE* game_facility_92a250(__int64 a1)
         *(_QWORD*)&v3 = 0;
         v7 = (long double*)GameData_212c960;
       }
-      result = (_BYTE*)game_809dc0(v4, v7, v3),
+      result = (_BYTE*)game_809dc0(v4, v7, *(float*)&v3),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
   }

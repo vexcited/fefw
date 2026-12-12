@@ -63,7 +63,7 @@ __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64 game_ProcInst_Unregister(__int64 result);
 __int64 game_facility_ReleaseGroups();
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
@@ -646,7 +646,7 @@ __int64 ProcPerchSceneGaze_Unknown12(__int64 a1)
         *(_QWORD*)&v3 = 0;
         v7 = (long double*)GameData_212c960;
       }
-      result = game_809dc0(v4, v7, v3);
+      result = game_809dc0(v4, v7, *(float*)&v3);
     }
   }
   if ((*(_WORD*)(a1 + 136) & 1) == 0) {
@@ -796,7 +796,7 @@ __int64 ProcPerchSceneGaze_14386e0(__int64 a1)
         *(_QWORD*)&v3 = 0;
         v7 = (long double*)GameData_212c960;
       }
-      result = game_809dc0(v4, v7, v3);
+      result = game_809dc0(v4, v7, *(float*)&v3);
     }
   }
   if ((*(_WORD*)(a1 + 136) & 1) == 0) {

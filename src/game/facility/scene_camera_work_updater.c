@@ -2297,7 +2297,7 @@ __int64 game_facility_SceneCameraWorkUpdater_InitializeTickTimer_lambda0_Invoke(
       v1 = 0.5f;
       result = v3;
       v2 = GameData_212c960;
-      return game_809dc0(result, v2, v1);
+      return game_809dc0(result, v2, *(float*)&v1);
     }
     if (*(float*)(v5 + 12) == *(float*)(v5 + 8)) {
       v6 =
@@ -2315,7 +2315,7 @@ __int64 game_facility_SceneCameraWorkUpdater_InitializeTickTimer_lambda0_Invoke(
     if (game_ProcFadeView_instance_ != 0) {
       v1 = 0.5f;
       v2 = GameData_212c958;
-      return game_809dc0(result, v2, v1);
+      return game_809dc0(result, v2, *(float*)&v1);
     }
   }
   return result;

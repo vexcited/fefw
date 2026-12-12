@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_10ecb60(long double);
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64 game_GameView_Update(_QWORD);
 __n128 CombatLegionManager_e2cca0(_QWORD);
 extern _UNKNOWN* GameData_212c960;
@@ -289,7 +289,8 @@ __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure0_Invoke(__int64 a1)
   if (game_ProcFadeView_instance_ != 0) {
     v1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
         unsigned int, (float)(*(float*)&v1 * 0.6f)));
-    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, v1);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
+                       *(float*)&v1);
   }
   return result;
 }

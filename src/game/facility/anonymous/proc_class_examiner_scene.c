@@ -224,7 +224,7 @@ game_95e2c0_alt1(PSEUDO_X8, __int64 result, __int64) __asm__("game_95e2c0");
 __int64
 ProcClassTrialSeq_8b8140_alt1(__int64, __int64, __int64,
                               __int64) __asm__("ProcClassTrialSeq_8b8140");
-__int64 game_809dc0_alt1(__int64, _QWORD*, __n128) __asm__("game_809dc0");
+__int64 game_809dc0_alt1(__int64, _QWORD*, float) __asm__("game_809dc0");
 __int64
 game_VariableManager_SetFlag_alt1(__int64 result,
                                   int) __asm__("game_VariableManager_SetFlag");
@@ -2911,7 +2911,7 @@ void ProcClassExaminerScene_146ff00(__int64 a1)
         LANES128(v2).n128_u64[0] = 0;
         v6 = (__n128*)GameData_212c960;
       }
-      game_809dc0_alt1(v3, v6, v2),
+      game_809dc0_alt1(v3, v6, *(float*)&v2),
           v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
   }

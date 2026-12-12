@@ -5512,7 +5512,7 @@ bool game_f86e80(__int64 a1, __int64* a2, char a3)
         }
       LABEL_15:
         game_809dc0(game_ProcFadeView_instance_, (_QWORD*)GameData_212c960,
-                    v9);
+                    *(float*)&v9);
         goto LABEL_16;
       }
       if (*v12 == 102) {
@@ -5603,7 +5603,7 @@ LABEL_14:
     }
     v15 = (_QWORD*)GameData_212c958;
   }
-  game_809dc0(game_ProcFadeView_instance_, v15, v9);
+  game_809dc0(game_ProcFadeView_instance_, v15, *(float*)&v9);
 LABEL_22:
   if (game_ProcFadeView_instance_ != 0) {
     v12 = game_ProcFadeView_instance_ +

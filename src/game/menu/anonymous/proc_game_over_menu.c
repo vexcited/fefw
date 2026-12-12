@@ -245,10 +245,10 @@ __int64 ProcGameOverMenu_1738fd0(__int64 a1)
         v6 = *(_OWORD*)(v5 + 48);
       }
       v7 = v6;
-      return game_809dc0(v3, &v7, v2);
+      return game_809dc0(v3, &v7, *(float*)&v2);
     }
     else {
-      return game_809dc0(v3, GameData_212c960, v2);
+      return game_809dc0(v3, GameData_212c960, *(float*)&v2);
     }
   }
   return result;

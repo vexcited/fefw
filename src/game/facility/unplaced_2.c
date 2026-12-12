@@ -286,7 +286,7 @@ void game_facility_1958220(__int64 a1)
         v8 = 0.5f;
         v9 = (__int128*)GameData_212c960;
       }
-      game_809dc0(v4, v9, v8);
+      game_809dc0(v4, v9, *(float*)&v8);
     }
     goto LABEL_16;
   }

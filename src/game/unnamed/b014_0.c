@@ -2524,7 +2524,7 @@ __int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
 __int64 Impl_71f220(_QWORD);
 __int64 GameConst_7f8cc0(_QWORD, _QWORD);
 __int64 GameConst_7f8fd0(_QWORD, _QWORD);
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64 game_821090(_QWORD);
 __int64 MapInfo_825790(_QWORD*);
 __int64 GameVariable_828800(_QWORD, _QWORD, _QWORD);
@@ -6447,14 +6447,14 @@ __int64 GameHr_f8dfb0(void)
     a1 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(3.0))));
     v4 = GameData_212c958;
-    return game_809dc0(result, v4, a1);
+    return game_809dc0(result, v4, *(float*)&a1);
   }
   result = GameData_21ec550;
   if (GameData_21ec550 != 0) {
     a1 = COERCE_LONG_DOUBLE(
         (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.5))));
     v4 = GameData_212c960;
-    return game_809dc0(result, v4, a1);
+    return game_809dc0(result, v4, *(float*)&a1);
   }
   return result;
 }

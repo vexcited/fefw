@@ -181,7 +181,7 @@ __int64 GameHr_7c9850(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_7ca1f0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_7ca2d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___functional_7d5160(_QWORD, _QWORD);
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64 GameHr_82dfe0(_QWORD, _QWORD);
 __int64 GameHr_8c7910(__int64, __int64);
 __int64
@@ -3847,7 +3847,7 @@ __int64 GameHr_1155520(__int64 a1)
     if (GameData_21ec550 != 0) {
       v5 = COERCE_LONG_DOUBLE(
           (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(4.0))));
-      game_809dc0(GameData_21ec550, &v9_.v9, v5);
+      game_809dc0(GameData_21ec550, &v9_.v9, *(float*)&v5);
     }
     return 3;
   }

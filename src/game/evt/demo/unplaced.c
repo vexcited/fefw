@@ -71,7 +71,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 fw_text_String_CopyTerminated_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "fw_text_String_CopyTerminated");
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 void game_809dc0_alt1(__int64, float32x4_t*, float) __asm__("game_809dc0");
 void game_809ba0(__int64, float);
 __int64 game_810d20(__int64, float);
@@ -2845,7 +2845,7 @@ __int64 game_evt_demo_1155290(__int64 a1, long double a2)
   }
   else {
     if (game_ProcFadeView_instance_ != 0) {
-      game_809dc0(game_ProcFadeView_instance_, &v15, a2);
+      game_809dc0(game_ProcFadeView_instance_, &v15, *(float*)&a2);
     }
     return 3;
   }
@@ -2934,7 +2934,7 @@ __int64 game_evt_demo_11553e0(__int64 a1, long double a2)
   }
   else {
     if (game_ProcFadeView_instance_ != 0) {
-      game_809dc0(game_ProcFadeView_instance_, &v15, a2);
+      game_809dc0(game_ProcFadeView_instance_, &v15, *(float*)&a2);
     }
     return 3;
   }

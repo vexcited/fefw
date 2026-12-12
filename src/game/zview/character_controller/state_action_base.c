@@ -15,7 +15,7 @@ extern __int64 GameData_21d96b8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ed10[12];
 float GameRoutine_d12f00(__int64);
-unsigned __int64 GameRoutine_d2b5f0(__int64, long double);
+unsigned __int64 GameRoutine_d2b5f0(__int64);
 __int64 StateActionBase_Unknown3(__int64 result);
 float StateActionBase_Unknown5(__int64 a1, long double a2);
 __int64 StateActionBase_d48970(__int64 a1, float a2);
@@ -176,7 +176,7 @@ float StateActionBase_Unknown5(__int64 a1, long double a2)
                   344LL);
   if (*(_QWORD*)(v5 + 352) == *(_QWORD*)(a1 + 24)) {
     if ((*(_BYTE*)(v5 + 368) & 1) == 0 && (v6 = *(_QWORD*)(v5 + 168)) != 0 &&
-        ((v7 = GameRoutine_d2b5f0(*(_QWORD*)(v6 + 32) + 72LL, a2)) &
+        ((v7 = GameRoutine_d2b5f0(*(_QWORD*)(v6 + 32) + 72LL)) &
          0x100000000LL) != 0 &&
         (v8 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v6 + 24) + 72LL) +
                          104LL * (int)v7)) != 0 &&

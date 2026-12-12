@@ -148,7 +148,7 @@ __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64 game_8224a0(_QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -330,7 +330,7 @@ __int64 LayoutAccessor_1567000_alt2(__int64,
                                     char) __asm__("LayoutAccessor_1567000");
 __int64 ProcGameUIFade_15e1b80(__int64 result, unsigned int, unsigned int,
                                unsigned int, __int64);
-__int64 game_809dc0_alt1(__int64, _QWORD*, __n128) __asm__("game_809dc0");
+__int64 game_809dc0_alt1(__int64, _QWORD*, float) __asm__("game_809dc0");
 __int64 game_GameView_Update_alt1() __asm__("game_GameView_Update");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 nn_oe_SetUserInactivityDetectionTimeExtended_alt1(bool) __asm__(
@@ -1196,7 +1196,7 @@ __int64 Seq_11cc900(__int64 result)
                             *(_QWORD*)&v80 = 0;
                             v84 = (long double*)GameData_212c960;
                           }
-                          v79 = game_809dc0(v81, v84, v80);
+                          v79 = game_809dc0(v81, v84, *(float*)&v80);
                         }
                         GameHr_867df0(v79);
                         if (game_ProcGameSkipView_instance_ != 0 &&
@@ -1547,7 +1547,7 @@ void Seq_11cd420(__int64 a1)
       LANES128(v2).n128_u64[0] = 0;
       v7 = (__n128*)GameData_212c960;
     }
-    game_809dc0_alt1(v4, v7, v2),
+    game_809dc0_alt1(v4, v7, *(float*)&v2),
         v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
   if (*(_BYTE*)(a1 + 637) == 1) {
@@ -1731,11 +1731,11 @@ void Seq_11cd790(__int64 a1)
       v9 = v8;
       v8 = COERCE_LONG_DOUBLE(
           (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.5))));
-      game_809dc0(v5, &v9, v8);
+      game_809dc0(v5, &v9, *(float*)&v8);
     }
     else {
       LANES128(a2).n128_f32[0] = 0.5;
-      game_809dc0(v5, GameData_212c960, *(long double*)&a2);
+      game_809dc0(v5, GameData_212c960, *(float*)&a2);
     }
   }
 }

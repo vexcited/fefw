@@ -343,7 +343,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_809ba0(__int64, float);
-__int64 game_809dc0(__int64, _QWORD*, long double);
+__int64 game_809dc0(__int64, _QWORD*, float);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString32_alt1(__int64 result) __asm__("game_HashString32");
@@ -6563,7 +6563,7 @@ void ProcGmapSeq_885b00(__n128 a1)
                 LANES128(a1).n128_f32[0] = 0x1.0000000000000p-1f;
                 v18 = (unsigned __int64*)GameData_212c960;
               }
-              game_809dc0(v7, v18, *(long double*)&a1),
+              game_809dc0(v7, v18, *(float*)&a1),
                   v17 = COERCE_AS(__typeof__(v17),
                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
             }
@@ -6624,7 +6624,7 @@ void ProcGmapSeq_885b00(__n128 a1)
               LANES128(a1).n128_f32[0] = 0x1.0000000000000p+1f;
               v19 = (unsigned __int64*)GameData_212c960;
             }
-            game_809dc0(v11, v19, *(long double*)&a1),
+            game_809dc0(v11, v19, *(float*)&a1),
                 v17 = COERCE_AS(__typeof__(v17),
                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
           }
@@ -6668,13 +6668,13 @@ void ProcGmapSeq_885b00(__n128 a1)
               v17 = COERCE_LONG_DOUBLE(
                   (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
                       (float)(0x1.0000000000000p-1f))));
-              game_809dc0(v14, &v23_.v23, v17),
+              game_809dc0(v14, &v23_.v23, *(float*)&v17),
                   v17 = COERCE_AS(__typeof__(v17),
                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
             }
             else {
               LANES128(a1).n128_f32[0] = 0x1.0000000000000p-1f;
-              game_809dc0(v14, GameData_212c960, *(long double*)&a1),
+              game_809dc0(v14, GameData_212c960, *(float*)&a1),
                   v17 = COERCE_AS(__typeof__(v17),
                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
             }
@@ -6980,7 +6980,7 @@ void ProcGmapSeq_886a90()
         LANES128(v1).n128_f32[0] = 0x1.0000000000000p-1f;
         v5 = GameData_212c960;
       }
-      game_809dc0(v2, v5, *(long double*)&v1);
+      game_809dc0(v2, v5, *(float*)&v1);
     }
     goto LABEL_16;
   }

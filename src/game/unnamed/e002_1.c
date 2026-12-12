@@ -325,7 +325,7 @@ __int64 GameHr_80cc80();
 __int64 GameHr_80eb10(char a1);
 void GameHr_80ecf0();
 void GameHr_80fb70();
-__int64 GameHr_810670(__int64 result);
+void GameHr_810670(__int64 result);
 __int64 GameHr_8b07c0(__int64 a1, __int64 a2);
 __int64 GameHr_8b0c90(__int64 a1, __int64 a2, _WORD* a3);
 __int64 GameHr_8b8620(__int64 a1);
@@ -1340,7 +1340,7 @@ LABEL_13:
   }
 }
 
-__int64 GameHr_810670(__int64 result)
+void GameHr_810670(__int64 result)
 {
 
 #pragma clang fp contract(off)
@@ -1361,7 +1361,7 @@ __int64 GameHr_810670(__int64 result)
   __int64 v15[25];
 
   if (result == 0) {
-    return result;
+    return;
   }
   v15[0] = result;
   v1 = game_120f710(v15);
@@ -1411,7 +1411,6 @@ LABEL_10:
            (_DWORD)(result = strcmp(v9, v14)) != 0)) {
     *(_DWORD*)(v8 + 2188) = -1;
   }
-  return result;
 }
 
 __int64 GameHr_8118f0(_DWORD* a1)

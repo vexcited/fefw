@@ -98,7 +98,7 @@ __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
 __int64 GameReliance_8e18b0(__int64, _QWORD*, _QWORD*);
 __int64 GameHr_1624930(__int64 result);
 __int64 GameHr_7570a0(__int64 result, int, int, int, __int64);
-__int64 GameHr_810670(__int64 result);
+void GameHr_810670(__int64 result);
 __int64 GameRoutine_c8b5a0_alt1(__int64, unsigned int, __int64, unsigned int,
                                 unsigned int, unsigned int,
                                 unsigned int) __asm__("GameHr_c8b5a0");

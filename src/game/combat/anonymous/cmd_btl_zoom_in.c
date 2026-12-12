@@ -37,7 +37,7 @@ __int64 game_combat_anonymous_CmdBtlZoomIn_Schedule_closure3_Invoke(__int64 a1);
 __int64 game_combat_anonymous_CmdBtlZoomIn_Schedule_closure4_Invoke();
 void game_combat_anonymous_CmdBtlZoomIn_Schedule_closure8_Invoke(__int64 a1,
                                                                  float* a2);
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __n128 CombatLegionManager_e2cca0_alt1(_QWORD) __asm__(
     "CombatLegionManager_e2cca0");
 extern _UNKNOWN* GameData_212c960;
@@ -369,7 +369,8 @@ game_combat_anonymous_CmdBtlZoomIn_Schedule_closure_Invoke(void)
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
     LODWORD(a1) = 1045220557;
-    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, a1);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
+                       *(float*)&a1);
   }
   return result;
 }

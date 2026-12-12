@@ -9,7 +9,7 @@ extern __int64 (*GameData_200dda0[])();
 __int64 DirectIn_Unknown18(__int64* a1);
 __int64 WallCollisionModule_Unknown8(__int64 result);
 __int64 game_809ba0(__int64 a1, float a2);
-__int64 game_809dc0(_QWORD, _QWORD, long double);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 extern _UNKNOWN* GameData_212c960;
 extern __int64 game_ProcFadeView_instance_;
 __int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(void);
@@ -141,7 +141,8 @@ __int64 game_combat_transition_DirectIn_Schedule_closure_Invoke(void)
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
     a1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1045220557));
-    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, a1);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
+                       *(float*)&a1);
   }
   return result;
 }

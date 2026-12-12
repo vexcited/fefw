@@ -41,7 +41,7 @@ extern __int64 game_ProcFadeView_instance_;
 __int64
 ProcBanquetScene_194ec50_alt1(__int64 a1) __asm__("ProcBanquetScene_194ec50");
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
-__int64 game_809dc0_alt1(__int64, _QWORD*, __n128) __asm__("game_809dc0");
+__int64 game_809dc0_alt1(__int64, _QWORD*, float) __asm__("game_809dc0");
 void GameRoutine_1487cc0_alt1(__int64, __int64) __asm__("GameRoutine_1487cc0");
 void GameRoutine_1958ed0_alt1(__int64, __int64) __asm__("GameRoutine_1958ed0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -610,7 +610,7 @@ void ProcBanquetScene_194ec50(__int64 a1)
         LANES128(v2).n128_u64[0] = 0;
         v6 = (__n128*)GameData_212c960;
       }
-      game_809dc0_alt1(v3, v6, v2),
+      game_809dc0_alt1(v3, v6, *(float*)&v2),
           v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
   }

@@ -11,7 +11,7 @@ __int64 memcmp(_QWORD, _QWORD);
 extern __int64 GameData_212dbb8[9];
 __int64
 HubInitNatives_ff5d00_alt1(__int64 result) __asm__("HubInitNatives_ff5d00");
-__int64 HubInitNatives_ff5f00_alt1(
+void HubInitNatives_ff5f00_alt1(
     __int64 result, _QWORD* a2,
     unsigned __int8* a3) __asm__("HubInitNatives_ff5f00");
 __attribute__((swiftcall)) void
@@ -43,8 +43,7 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 __int64* HubInitNatives_ff5d00(__int64* result);
-__int64* HubInitNatives_ff5f00(__int64* result, __int64* a2,
-                               unsigned __int8* a3);
+void HubInitNatives_ff5f00(__int64* result, __int64* a2, unsigned __int8* a3);
 
 void hub_init_OverrideInitLocator(unsigned __int8* a1)
 {
@@ -512,8 +511,7 @@ __int64* HubInitNatives_ff5d00(__int64* result)
   return result;
 }
 
-__int64* HubInitNatives_ff5f00(__int64* result, __int64* a2,
-                               unsigned __int8* a3)
+void HubInitNatives_ff5f00(__int64* result, __int64* a2, unsigned __int8* a3)
 {
   __int64 v3;
   __int64 v4;
@@ -606,13 +604,12 @@ __int64* HubInitNatives_ff5f00(__int64* result, __int64* a2,
             }
             *(_QWORD*)(v3 + 16) = v8;
           }
-          result = HubInitNatives_ff5d00((__int64*)v3);
+          HubInitNatives_ff5d00((__int64*)v3);
         }
       }
       v3 += 80;
     } while (v3 != v4);
   }
-  return result;
 }
 
 #pragma GCC visibility pop

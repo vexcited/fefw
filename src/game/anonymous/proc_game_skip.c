@@ -16,7 +16,7 @@ ProcGameSkip_Destructor_alt1(__int64 a1) __asm__("ProcGameSkip_Destructor");
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_809ba0(__int64, float);
-__int64 game_809dc0(__int64, _QWORD*, long double);
+__int64 game_809dc0(__int64, _QWORD*, float);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 __int64 snd_BGM_resumeMuteAll(__int64 result, __int64);
@@ -280,7 +280,7 @@ LABEL_27:
             (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
                 (float)(0x1.0000000000000p-2f))));
         v26 = a1;
-        game_809dc0(game_ProcFadeView_instance_, v33, a2);
+        game_809dc0(game_ProcFadeView_instance_, v33, *(float*)&a2);
         a1 = v26;
       }
       v12 = 2;

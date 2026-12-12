@@ -124,7 +124,7 @@ _QWORD* ProcPerchScene_15f16f0(__int16* a1);
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
 __int64 FacilityVariable_1472720(__int64);
 __int64 GameHr_8696e0(int);
-__int64 game_809dc0_alt1(__int64, _QWORD*, __n128) __asm__("game_809dc0");
+__int64 game_809dc0_alt1(__int64, _QWORD*, float) __asm__("game_809dc0");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt2(__int64 result) __asm__("game_HashString");
@@ -3580,7 +3580,7 @@ void ProcPerchScene_15f0fe0(__int64 a1)
         LANES128(v2).n128_u64[0] = 0;
         v6 = (__n128*)GameData_212c960;
       }
-      game_809dc0_alt1(v3, v6, v2),
+      game_809dc0_alt1(v3, v6, *(float*)&v2),
           v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
   }
