@@ -103,8 +103,8 @@ __attribute__((swiftcall)) void game_zview_d56ce0(PSEUDO_X8, __int64, __int64,
                                                   float);
 __int64* GameHr_d74b60(__int64* result, float*, float);
 __int64* GameHr_d78de0();
-__int64 CharacterController_d3f410_alt1(
-    __int64 result, int, long double) __asm__("CharacterController_d3f410");
+__int64 CharacterController_d3f410_alt1(__int64 result, int) __asm__(
+    "CharacterController_d3f410");
 __int64
 CharacterController_d48660_alt2(__int64, unsigned __int32,
                                 int*) __asm__("CharacterController_d48660");
@@ -184,9 +184,8 @@ void CharacterController_StateWarpTo_Unknown4(int32x2_t* a1);
 void CharacterController_d14ce0(float* a1);
 void CharacterController_StateActionRoot_Unknown4(__int64 a1);
 _QWORD* CharacterController_StateJump_Unknown3(__int64 a1, long double a2);
-__int64* CharacterController_d3f410_alt2(
-    __int64* result, int a2,
-    long double a3) __asm__("CharacterController_d3f410");
+__int64* CharacterController_d3f410_alt2(__int64* result, int a2) __asm__(
+    "CharacterController_d3f410");
 __int64 CharacterController_StateJump_Unknown5_alt1(__int64 a1) __asm__(
     "CharacterController_StateJump_Unknown5");
 __int64 CharacterController_StateJump_Unknown4_alt1(
@@ -243,7 +242,7 @@ void game_zview_CharacterAnim_CommitReduceFlag_alt1(__int64) __asm__(
     "game_zview_CharacterAnim_CommitReduceFlag");
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-void CharacterController_d3f410(__int64 a1, int a2, long double a3);
+void CharacterController_d3f410(__int64 a1, int a2);
 __attribute__((swiftcall)) void CharacterController_d47af0(PSEUDO_X8 x8_,
                                                            int a1, __int64 a2);
 __int64
@@ -3301,7 +3300,7 @@ _QWORD* CharacterController_StateJump_Unknown3(__int64 a1, long double a2)
       a2 = ((long double (*)(__int64)) * *(_QWORD**)(v12 + 32))(v12 + 32);
     }
   }
-  CharacterController_d3f410_alt1(a1, 0, a2);
+  CharacterController_d3f410_alt1(a1, 0);
   v14 = *(_QWORD*)(a1 + 8);
   LODWORD(v15) = *(_DWORD*)(a1 + 60);
   v16 = *(float*)(a1 + 64);
@@ -3429,10 +3428,12 @@ _QWORD* CharacterController_StateJump_Unknown3(__int64 a1, long double a2)
   return result;
 }
 
-void CharacterController_d3f410(__int64 a1, int a2, long double a3)
+void CharacterController_d3f410(__int64 a1, int a2)
 {
 
 #pragma clang fp contract(off)
+  // v0 is scratch here, never read on entry.
+  long double a3 = 0;
   __int64 v3;
   unsigned int v5;
   __int64 v6;

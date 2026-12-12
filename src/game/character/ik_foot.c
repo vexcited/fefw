@@ -5,7 +5,7 @@
 __int64 GameRoutine_10e4bc0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 fw_memory_g_heap_manager_ptr;
-_QWORD* IKFoot_10e4480(_QWORD* result, unsigned __int64 a2, long double a3);
+_QWORD* IKFoot_10e4480(_QWORD* result, unsigned __int64 a2);
 __int64 game_character_IKFoot_IKFoot_lambda0_Invoke(__int64 result, int* a2);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -1019,8 +1019,10 @@ void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
   }
 }
 
-_QWORD* IKFoot_10e4480(_QWORD* result, unsigned __int64 a2, long double a3)
+_QWORD* IKFoot_10e4480(_QWORD* result, unsigned __int64 a2)
 {
+  // v0 is scratch here, never read on entry.
+  long double a3 = 0;
   __int64 v3;
   _QWORD* v4;
   unsigned __int64 v5;

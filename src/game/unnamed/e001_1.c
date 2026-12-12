@@ -380,8 +380,7 @@ _QWORD* GameHr_6b63a0(unsigned int* a1, _QWORD* a2);
 __int64 GameHr_6e9a40(__int64* a1);
 __int64 GameHr_73c610(__int64 result, __int64 a2);
 void GameHr_73ca80();
-__int64 GameHr_769d60(__int64 a1, __int64 a2, _DWORD* a3, long double a4,
-                      long double a5);
+__int64 GameHr_769d60(__int64 a1, __int64 a2, _DWORD* a3);
 _QWORD* GameHr_788c60(__int64 a1);
 __int64 GameHr_789670(__int64 result);
 _BYTE* GameHr_78cb60(__int64 a1);
@@ -8480,11 +8479,13 @@ bool GameHr_757ed0(_BOOL8 result, __int64 a2, __int64 a3, __int64 a4)
   return result;
 }
 
-__int64 GameHr_769d60(__int64 a1, __int64 a2, _DWORD* a3, long double a4,
-                      long double a5)
+__int64 GameHr_769d60(__int64 a1, __int64 a2, _DWORD* a3)
 {
 
 #pragma clang fp contract(off)
+  // v0 and v1 are scratch here, never read on entry.
+  long double a4 = 0;
+  long double a5 = 0;
   const char* v6;
   int v7;
   int v8;

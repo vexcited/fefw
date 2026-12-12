@@ -407,12 +407,11 @@ void game_gmap_133f280(__int64 a1);
 __n128 game_gmap_133fe00_alt3(__int64 a1, unsigned __int8 a2,
                               float a3) __asm__("game_gmap_133fe00");
 float32x4_t game_gmap_133ffb0(float32x4_t* a1, _QWORD* a2);
-__int64 game_gmap_13402f0(__int64 a1, char a2, char a3, __n128 a4,
-                          long double a5);
-__int64 game_gmap_1340560(__int64 result, char a2, __n128 a3, long double a4);
+__int64 game_gmap_13402f0(__int64 a1, char a2, char a3);
+__int64 game_gmap_1340560(__int64 result, char a2);
 __attribute__((swiftcall)) void
 game_gmap_13408e0(PSEUDO_X8 x8_, __int64 a1, double unused_float0, float a3);
-__int64 game_gmap_1340cb0(__int64 result, long double a2, long double a3);
+__int64 game_gmap_1340cb0(__int64 result);
 __int64 game_gmap_13410a0(__int64 result, int a2);
 void game_gmap_1341ac0(__int64 a1);
 __int64 game_gmap_1341d60(__int64 a1, char a2);
@@ -3919,9 +3918,11 @@ LABEL_10:
   return result;
 }
 
-__int64 game_gmap_13402f0(__int64 a1, char a2, char a3, __n128 a4,
-                          long double a5)
+__int64 game_gmap_13402f0(__int64 a1, char a2, char a3)
 {
+  // v0 and v1 are scratch here, never read on entry.
+  __n128 a4 = {0};
+  long double a5 = 0;
   int v5;
   int v7;
   int v8;
@@ -4064,8 +4065,11 @@ LABEL_20:
   return 1;
 }
 
-__int64 game_gmap_1340560(__int64 result, char a2, __n128 a3, long double a4)
+__int64 game_gmap_1340560(__int64 result, char a2)
 {
+  // v0 and v1 are scratch here, never read on entry.
+  __n128 a3 = {0};
+  long double a4 = 0;
   int v4;
   int v5;
   int v6;
@@ -4363,8 +4367,11 @@ LABEL_11:
   }
 }
 
-__int64 game_gmap_1340cb0(__int64 result, long double a2, long double a3)
+__int64 game_gmap_1340cb0(__int64 result)
 {
+  // v0 and v1 are scratch here, never read on entry.
+  long double a2 = 0;
+  long double a3 = 0;
   __int64 v3;
   __int64 v4;
   __int64 v5;

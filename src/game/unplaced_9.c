@@ -1497,8 +1497,7 @@ float game_55ca90(__int64 a1, float32x4_t* a2, float32x2_t* a3, __int64 a4);
 void game_5b99a0(__int64 a1, float* a2, float* a3, float* a4, __int64 a5,
                  __int64 a6, char a7, float a8);
 __int64 game_5b9d90(__int64 a1, __int64 a2);
-void game_5bb1a0(__int64 a1, int32x4_t* a2, double a3, double a4, double a5,
-                 double a6, double a7, double a8, float32x4_t a9);
+void game_5bb1a0(__int64 a1, int32x4_t* a2);
 void game_5bc1d0(__int64 a1, __int64 a2, int a3);
 __int64 game_5bc5c0(__int64 a1, _BYTE* a2, __int64 a3, signed int a4, int a5,
                     float32x4_t* a6);
@@ -2720,9 +2719,16 @@ LABEL_28:
   return result;
 }
 
-void game_5bb1a0(__int64 a1, int32x4_t* a2, double a3, double a4, double a5,
-                 double a6, double a7, double a8, float32x4_t a9)
+void game_5bb1a0(__int64 a1, int32x4_t* a2)
 {
+  // v0 to v6 are scratch here, never read on entry.
+  double a3 = 0;
+  double a4 = 0;
+  double a5 = 0;
+  double a6 = 0;
+  double a7 = 0;
+  double a8 = 0;
+  float32x4_t a9 = {0};
   unsigned __int64 v9;
   __int64 v11;
   unsigned __int64 v12;

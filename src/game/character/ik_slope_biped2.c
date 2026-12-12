@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_d2b5f0(_QWORD, double);
+__int64 GameHr_d2b5f0(_QWORD);
 __int64 strlen(_QWORD);
 __int64 strncmp(_QWORD, _QWORD, _QWORD);
 extern __int64 (*eft_ClampCurve_ptr)();
@@ -195,7 +195,7 @@ bool IKSlopeBiped2_112c3b0(_BOOL8 result, double a2)
     v2 = *(_QWORD*)(*(_QWORD*)(result + 72) + 96LL);
     result = false;
     if (v2 != 0) {
-      v3 = GameHr_d2b5f0(*(_QWORD*)(v2 + 32) + 72LL, a2);
+      v3 = GameHr_d2b5f0(*(_QWORD*)(v2 + 32) + 72LL);
       if ((v3 & 0x100000000LL) != 0) {
         v4 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v2 + 24) + 72LL) +
                         104LL * (int)v3);

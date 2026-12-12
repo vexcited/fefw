@@ -161,7 +161,7 @@ __int64 CharacterModel_cf5a50(__int64 a1);
 __int64 CharacterModel_cf5c00(__int64 a1);
 char* CharacterModel_cf5da0(__int64 a1);
 __int64 (***CharacterModel_cf67d0(__int64 (***result)()))();
-__int64 CharacterModel_cf6940(__int64 a1, double a2, double a3);
+__int64 CharacterModel_cf6940(__int64 a1);
 __attribute__((swiftcall)) void CharacterModel_cf7a40(PSEUDO_X8 x8_,
                                                       __int64 a1);
 __int64 game_zview_CharacterModel_SetActiveSignal_lambda0_Invoke(__int64 result,
@@ -1904,10 +1904,13 @@ LABEL_10:
       (__int64)v10_.v12);
 }
 
-__int64 CharacterModel_cf6940(__int64 a1, double a2, double a3)
+__int64 CharacterModel_cf6940(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  // v0 and v1 are scratch here, never read on entry.
+  double a2 = 0;
+  double a3 = 0;
   int v4;
   bool v5;
   __int64 v6;

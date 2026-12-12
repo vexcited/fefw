@@ -10182,8 +10182,10 @@ LABEL_52:
   }
 }
 
-unsigned __int64 GameHr_d2b5f0(__int64 a1, long double a2)
+unsigned __int64 GameHr_d2b5f0(__int64 a1)
 {
+  // v0 is scratch here, never read on entry.
+  long double a2 = 0;
   __int64* v2;
   __int64 v3;
   __int64 v4;

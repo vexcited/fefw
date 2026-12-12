@@ -6,7 +6,7 @@
 
 __int64 Camera_1315450(__int64 result);
 __int64 game_gmap_1317f10(float32x4_t*, float32x4_t*);
-__int64 game_gmap_1340560(__int64 result, char, __n128, long double);
+__int64 game_gmap_1340560(__int64 result, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*,
                                                           __int128*,
@@ -250,7 +250,7 @@ void game_gmap_1522f60(__int64 a1, __n128 a2, long double a3)
   v15 = COERCE_AS(__typeof__(v15), PSEUDO_REGISTER(__n128, "v3", "=w")),
   v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v0", "=w")),
   v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(__n128, "v1", "=w"));
-  game_gmap_1340560(*(_QWORD*)(a1 + 152), 0, a2, a3),
+  game_gmap_1340560(*(_QWORD*)(a1 + 152), 0),
       v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(__n128, "v2", "=w")),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v3", "=w")),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v0", "=w")),

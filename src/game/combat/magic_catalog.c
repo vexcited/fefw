@@ -15,7 +15,7 @@ __int64 MagicCatalog_109c060_alt1(_QWORD) __asm__("MagicCatalog_109c060");
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 MagicCatalog_109bf60_alt1(__int64 result,
                                   __int64 a2) __asm__("MagicCatalog_109bf60");
-__int64 MagicCatalog_109c060(__int64 result, long double a2);
+__int64 MagicCatalog_109c060(__int64 result);
 void MagicCatalog_109c060_alt2(__int64*) __asm__("MagicCatalog_109c060");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -168,8 +168,10 @@ void MagicCatalog_109bf60(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 8) = a2;
 }
 
-__int64 MagicCatalog_109c060(__int64 result, long double a2)
+__int64 MagicCatalog_109c060(__int64 result)
 {
+  // v0 is scratch here, never read on entry.
+  long double a2 = 0;
   __int64 v2;
   __int64* v3;
   __int64 v4;

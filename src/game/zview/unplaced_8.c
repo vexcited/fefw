@@ -8,7 +8,7 @@ __int64 CharacterModel_cf4c10(__int64);
 __int64 CharacterModel_cf5a50(__int64);
 __int64 CharacterModel_cf5c00(__int64);
 __int64 CharacterModel_cf67d0(__int64 result);
-__int64 CharacterModel_cf6940(__int64, double, double);
+__int64 CharacterModel_cf6940(__int64);
 __int64 GameHr_cf6d00(__int64);
 __int64 GameHr_d60750(__int64 result);
 __int64 HubCharacterNatives_cf7940(__int64);
@@ -1216,8 +1216,7 @@ LABEL_28:
       *(_BYTE*)(a1 + 226) = 0;
     }
   }
-  return CharacterModel_cf6940(a1, COERCE_AS(double, *(long double*)&a4),
-                               *(double*)&a5);
+  return CharacterModel_cf6940(a1);
 }
 
 #pragma GCC visibility pop

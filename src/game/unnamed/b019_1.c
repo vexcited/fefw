@@ -593,7 +593,7 @@ __int64 game_HashString(__int64 result);
 __int64 game_UnitUtil_GetSpotAsPlayerCorps(__int64 result);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 __int64 game_gmap_133fe00(__int64, unsigned __int8, float);
-__int64 game_gmap_1340560(__int64 result, char, __n128, long double);
+__int64 game_gmap_1340560(__int64 result, char);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 strchr(const char*, int);
@@ -10004,7 +10004,7 @@ LABEL_13:
     if (*(unsigned int**)*v10 == result) {
       v13 = *(_QWORD*)(v12 + 96);
       if (v13 != 0 && (unsigned int)*(unsigned __int8*)(v13 + 32) - 3 < 2) {
-        game_gmap_1340560(*v10, 3, a1, a2);
+        game_gmap_1340560(*v10, 3);
         v14 = *(_QWORD*)(v12 + 96);
         if (v14 != 0 && (unsigned int)*(unsigned __int8*)(v14 + 32) - 3 <= 1) {
           v15 = *(unsigned __int8*)(v14 + 131);

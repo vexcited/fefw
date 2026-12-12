@@ -89,7 +89,7 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_688200();
 _QWORD* Troop_133e4e0(__int64 a1);
 __int64 Troop_133e6e0(__int64 a1);
-__int64 Troop_133e8b0(__int64 result, __n128 a2, long double a3);
+__int64 Troop_133e8b0(__int64 result);
 __int64 Troop_133ec20(__int64 result);
 __int64 game_gmap_Troop_OnEndPhase(__int64 result);
 __int64 Troop_1342b80(__int64 a1);
@@ -384,8 +384,11 @@ __int64 Troop_133e6e0(__int64 a1)
   goto LABEL_7;
 }
 
-__int64 Troop_133e8b0(__int64 result, __n128 a2, long double a3)
+__int64 Troop_133e8b0(__int64 result)
 {
+  // v0 and v1 are scratch here, never read on entry.
+  __n128 a2 = {0};
+  long double a3 = 0;
   int v3;
   int v4;
   int v5;

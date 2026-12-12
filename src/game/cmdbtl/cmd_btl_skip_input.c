@@ -41,7 +41,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void GameRoutine_100b790_alt2(__int64) __asm__("GameHr_100b790");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-void CmdBtlSkipInput_1006e20(__int64 a1, long double a2);
+void CmdBtlSkipInput_1006e20(__int64 a1);
 __int64 AutoPlay_f82bc0(__int64, int);
 __int64 GameRoutine_100b330_alt1(__int64 result) __asm__("game_100b330");
 __int64 GameRoutine_ec1530_alt1() __asm__("GameHr_ec1530");
@@ -129,10 +129,12 @@ __int64 CmdBtlSkipInput_1006910(__int64 result)
   return result;
 }
 
-void CmdBtlSkipInput_1006e20(__int64 a1, long double a2)
+void CmdBtlSkipInput_1006e20(__int64 a1)
 {
 
 #pragma clang fp contract(off)
+  // v0 is scratch here, never read on entry.
+  long double a2 = 0;
   int v3;
   int v4;
   unsigned __int64 v5;

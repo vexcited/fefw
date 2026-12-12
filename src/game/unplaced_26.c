@@ -518,7 +518,7 @@ __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
 __int64 CharacterModel_cf5c00(__int64);
 __int64 CharacterModel_cf67d0(__int64 result);
-__int64 CharacterModel_cf6940(__int64, double);
+__int64 CharacterModel_cf6940(__int64);
 __int64 CharacterModel_cf9f80(__int64*, __int64);
 __int64 CharacterModel_d198c0(_QWORD*, float32x2_t*, char, char);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
@@ -590,7 +590,7 @@ __int64 game_14a3920(__int64 result);
 __int64 game_5b99a0(__int64 result, float*, float*, float*, __int64,
                     float32x4_t*, char, float);
 __int64 game_5b9d90(__int64, __int64);
-__int64 game_5bb1a0(_QWORD, _QWORD, double, double);
+__int64 game_5bb1a0(_QWORD, _QWORD);
 __int64 game_5c0040(long double*, _BYTE*, __int64, float);
 __int64 game_9a28e0(_QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD, _QWORD);
@@ -1747,8 +1747,7 @@ LABEL_90:
     }
   }
   else {
-    v54 = game_5bb1a0(*((_QWORD*)a2 + 19), a2, COERCE_AS(double, v55),
-                      COERCE_AS(double, v56));
+    v54 = game_5bb1a0(*((_QWORD*)a2 + 19), a2);
     v105 = *((_QWORD*)a2 + 126);
     v106 = *((_QWORD*)a2 + 124);
     v107 = *((_QWORD*)a2 + 125);
@@ -6820,7 +6819,7 @@ LABEL_126:
       *(_BYTE*)(v108 + 88) = 1;
     }
   }
-  CharacterModel_cf6940(v1, COERCE_AS(double, v94)),
+  CharacterModel_cf6940(v1),
       v94 = COERCE_AS(__typeof__(v94), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v129 = 0x1.0000000000000p+0f;
   v131 = *(__int64**)(*GameData_212eba8[0] + 88);

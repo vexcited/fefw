@@ -66,8 +66,8 @@ __int64* Manager_bc6460_alt1(_QWORD*, __int64, char) __asm__("Manager_bc6460");
 unsigned __int128 Manager_bc6460_alt1_pair(_QWORD*, __int64,
                                            char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
-__int64 game_gmap_1340560_alt1(__int64 result, char, __n128,
-                               long double) __asm__("game_gmap_1340560");
+__int64 game_gmap_1340560_alt1(__int64 result, char) __asm__(
+    "game_gmap_1340560");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
 snd_playAt_ff5f0_alt1(PSEUDO_X8, __int64, __int64, __int64, __int64,
@@ -365,7 +365,7 @@ void game_gmap_SpotAttachmentFort_OnStartPhase(__int64 a1, double a2,
     v14 = (__int64*)GameData_212c540;
     do {
       v15 = *v9;
-      game_gmap_1340560_alt1(*v9, 3, v12, a3),
+      game_gmap_1340560_alt1(*v9, 3),
           v22 = COERCE_AS(__typeof__(v22),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v16 = *(_QWORD**)(v15 + 48);

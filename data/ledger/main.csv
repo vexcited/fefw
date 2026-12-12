@@ -16678,7 +16678,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5b99a0,724,verified,src/game/unplaced_9.c,game_5b99a0
 5b9c80,264,verified,src/game/unnamed/b003_1.c,GameHr_5b9c80
 5b9d90,2736,verified,src/game/unplaced_9.c,game_5b9d90
-5ba840,2380,disputed,src/game/unplaced_26.c,game_5ba840
+5ba840,2380,verified,src/game/unplaced_26.c,game_5ba840
 5bb1a0,3348,verified,src/game/unplaced_9.c,game_5bb1a0
 5bbed0,764,verified,src/game/unplaced_40.c,game_5bbed0
 5bc1d0,1000,verified,src/game/unplaced_9.c,game_5bc1d0
@@ -21790,7 +21790,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7b12b0,276,verified,src/game/map/anonymous/proc_map_seq_battle.c,ProcMapSeqBattle_7b12b0
 7b13d0,324,verified,src/game/unnamed/b006_0.c,GameHr_7b13d0
 7b1520,248,verified,src/game/map/anonymous/proc_map_seq_battle.c,ProcMapSeqBattle_7b1520
-7b16f0,424,disputed,src/game/map/anonymous/proc_map_seq_battle.c,ProcMapSeqBattle_7b16f0
+7b16f0,424,verified,src/game/map/anonymous/proc_map_seq_battle.c,ProcMapSeqBattle_7b16f0
 7b18a0,432,verified,src/game/unnamed/e002_0.c,GameHr_7b18a0
 7b1a50,220,verified,src/game/map/anonymous/proc_map_seq_battle.c,game_map_anonymous_ProcMapSeqBattle_RushCommit
 7b1c00,176,verified,src/game/map/anonymous/proc_map_seq_battle.c,game_map_anonymous_ProcMapSeqBattle_RushEnd
@@ -39158,7 +39158,7 @@ cf67d0,344,verified,src/game/zview/character_model.c,CharacterModel_cf67d0
 cf6940,948,verified,src/game/zview/character_model.c,CharacterModel_cf6940
 cf6d00,1280,verified,src/game/unnamed/f000_2.c,GameHr_cf6d00
 cf7200,820,verified,src/game/zview/unplaced_8.c,game_zview_cf7200
-cf7590,808,disputed,src/game/zview/unplaced_8.c,game_zview_cf7590
+cf7590,808,verified,src/game/zview/unplaced_8.c,game_zview_cf7590
 cf7940,240,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cf7940
 cf7a40,252,verified,src/game/zview/character_model.c,CharacterModel_cf7a40
 cf7b40,332,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cf7b40
@@ -40312,7 +40312,7 @@ d3e100,160,verified,src/game/zview/character_controller/state_action_root.c,Stat
 d3e1e0,2956,verified,src/game/zview/character_controller.c,CharacterController_StateActionRoot_Unknown4
 d3eec0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xd3eec0
 d3eef0,36,verified,src/game/zview/character_controller/state_action_root.c,StateActionRoot_Unknown2
-d3ef20,1124,disputed,src/game/zview/character_controller.c,CharacterController_StateJump_Unknown3
+d3ef20,1124,verified,src/game/zview/character_controller.c,CharacterController_StateJump_Unknown3
 d3f410,1692,verified,src/game/zview/character_controller.c,CharacterController_d3f410
 d3fad0,888,verified,src/game/zview/character_controller.c,CharacterController_StateJump_Unknown5
 d3fe60,2264,verified,src/game/zview/character_controller.c,CharacterController_StateJump_Unknown4
@@ -49310,7 +49310,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10067f0,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::cmdbtl::RelianceTable, std::__1::allocator<game::cmdbtl::RelianceTable>>::__on_zero_shared_weak()"
 1006820,92,verified,src/game/cmdbtl/cmd_btl_skip_input.c,CmdBtlSkipInput_Destructor
 1006880,136,verified,src/game/singleton/singletons.cpp,_ZN4game6cmdbtl15CmdBtlSkipInputD0Ev
-1006910,380,disputed,src/game/cmdbtl/cmd_btl_skip_input.c,CmdBtlSkipInput_1006910
+1006910,380,verified,src/game/cmdbtl/cmd_btl_skip_input.c,CmdBtlSkipInput_1006910
 1006a90,340,verified,src/game/unnamed/b014_1.c,GameHr_1006a90
 1006bf0,324,verified,src/game/unnamed/g000_0.c,GameHr_1006bf0
 1006d40,224,verified,src/game/unnamed/b014_1.c,GameHr_1006d40
@@ -51186,7 +51186,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 109bef0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x109bef0
 109bf40,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat12MagicCatalogELb0EE10InitializeEv
 109bf50,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat12MagicCatalogELb0EE8FinalizeEv
-109bf60,76,disputed,src/game/combat/magic_catalog.c,MagicCatalog_109bf60
+109bf60,244,verified,src/game/combat/magic_catalog.c,MagicCatalog_109bf60
 109c060,976,verified,src/game/combat/magic_catalog.c,MagicCatalog_109c060
 109c460,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat12MagicCatalogELb0EED2Ev
 109c4a0,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6combat12MagicCatalogELb0EED0Ev
@@ -52229,7 +52229,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10e3390,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterIK::Startup()::$_1, void (game::character::CharacterAnimator::OnAnimChangedParams const&)>::target_type()"
 10e33a0,288,verified,src/game/unnamed/b015_2.c,GameHr_10e33a0
 10e34d0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-10e3500,792,disputed,src/game/character/ik_foot.c,game_character_IKFoot_IKFoot
+10e3500,1328,verified,src/game/character/ik_foot.c,game_character_IKFoot_IKFoot
 10e4480,208,verified,src/game/character/ik_foot.c,IKFoot_10e4480
 10e4580,344,verified,src/game/character/ik_foot.c,IKFoot_Destructor
 10e46e0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_10e46e0m
@@ -60068,7 +60068,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 133e110,76,verified,src/game/unnamed/b018_0.c,GameHr_133e110
 133e160,892,verified,src/game/gmap/unplaced_5.c,game_gmap_133e160
 133e4e0,488,verified,src/game/gmap/troop.c,Troop_133e4e0
-133e6e0,280,disputed,src/game/gmap/troop.c,Troop_133e6e0
+133e6e0,292,verified,src/game/gmap/troop.c,Troop_133e6e0
 133e8b0,840,verified,src/game/gmap/troop.c,Troop_133e8b0
 133ec20,180,verified,src/game/gmap/troop.c,Troop_133ec20
 133ed80,408,verified,src/game/gmap/troop_impl.c,Troop_133ed80
@@ -60172,7 +60172,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13461e0,344,verified,src/game/gmap/troop_mgr.c,TroopMgr_13461e0
 1346380,112,verified,src/game/gmap/troop_mgr.c,TroopMgr_1346380
 13463f0,196,verified,src/game/gmap/troop_mgr.c,TroopMgr_13463f0
-13464c0,1496,disputed,src/game/gmap/troop_mgr.c,TroopMgr_13464c0
+13464c0,1984,verified,src/game/gmap/troop_mgr.c,TroopMgr_13464c0
 1347360,924,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347360
 1347760,232,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347760
 1347860,248,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347860
@@ -60216,7 +60216,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 134cdc0,672,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_EachEncountTroop
 134d080,560,verified,src/game/gmap/troop_mgr.c,TroopMgr_134d080
 134d2b0,20,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_134d2b0m
-134d2e0,1196,disputed,src/game/gmap/troop_mgr.c,TroopMgr_134d2e0
+134d2e0,1200,disputed,src/game/gmap/troop_mgr.c,TroopMgr_134d2e0
 134e220,348,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e220
 134e390,596,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e390
 134e600,428,verified,src/game/gmap/troop_mgr.cpp,_ZN4game4gmap8TroopMgr10CountTroopEPKNS0_4SpotERKNSt3__18functionIFbPNS0_5TroopEEEE
@@ -60286,7 +60286,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1354fc0,116,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_Impl_UpdateCorps_closure_Invoke_1354fc0
 1355040,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateCorps()::'lambda'(int), void (int)>::target(std::type_info const&)"
 1355060,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateCorps()::'lambda'(int), void (int)>::target_type()"
-1355080,1052,disputed,src/game/gmap/troop_mgr.c,TroopMgr_1355080
+1355080,1928,disputed,src/game/gmap/troop_mgr.c,TroopMgr_1355080
 1355880,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateVisibleTroops()::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::deleting destructor"
 13558b0,92,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateVisibleTroops()::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::__clone()"
 1355910,40,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateVisibleTroops()::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::__clone(__base*)"
@@ -65673,7 +65673,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14d2bc0,92,verified,src/game/gmap/spot_attachment_slots.cpp,_ZN4game4gmap20SpotAttachmentAnimal12OnStartPhaseEv
 14d2c20,208,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_14d2c20
 14d2d00,544,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_14d2d00
-14d2f20,352,disputed,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_Unknown28
+14d2f20,352,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_Unknown28
 14d31c0,1072,verified,src/game/gmap/spot_attachment_animal.c,SpotAttachmentAnimal_Unknown11
 14d36c0,136,verified,src/game/gmap/spot_attachment_slots.cpp,_ZN4game4gmap20SpotAttachmentAnimal9Unknown13Ev
 14d3750,36,verified,src/game/gmap/spot_attachment.cpp,_ZN4game4gmap20SpotAttachmentAnimal9Unknown02Ev
@@ -66708,7 +66708,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 152adb0,188,verified,src/game/proc/proc_singleton.cpp,_ZN4game21ProcJumpableSingletonINS_4gmap13ProcGmapEventENS1_12_GLOBAL__N_15LabelEED0Ev
 152ae80,1140,verified,src/game/unnamed/b020_0.c,GameHr_152ae80
 152b340,920,verified,src/game/gmap/unplaced.c,game_gmap_152b340
-152b740,404,disputed,src/game/gmap/unplaced.c,game_gmap_152b740
+152b740,404,verified,src/game/gmap/unplaced.c,game_gmap_152b740
 152b900,72,verified,src/game/unnamed/b020_0.c,GameHr_152b900
 152b950,20,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_152b950m
 152b970,252,verified,src/game/gmap/unplaced.c,game_gmap_152b970

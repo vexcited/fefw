@@ -218,7 +218,7 @@ __int64 CharacterBuilder_1084780_alt1(void) __asm__("CharacterBuilder_1084780");
 __int64 Cursor_730e40(_QWORD, _QWORD);
 __int64 Cursor_734a80(__int64, __int64*);
 __int64 Cursor_734a80_alt1(_QWORD, _QWORD) __asm__("Cursor_734a80");
-__int64 GameHr_769d60(__int64, __int64, _DWORD*, long double, long double);
+__int64 GameHr_769d60(__int64, __int64, _DWORD*);
 __int64 GameHr_76a120(_QWORD, _QWORD);
 __int64 GameRoutine_76bcd0_alt1(__int64, __int64, unsigned int,
                                 float) __asm__("GameHr_76bcd0");
@@ -796,7 +796,7 @@ void ProcMapSeqBattle_7b16f0(__int64 a1, long double a2, long double a3)
   LODWORD(v7) = 0;
 LABEL_16:
   LODWORD(v21) = v7;
-  GameHr_769d60(a1, v6, &v21, a2, a3);
+  GameHr_769d60(a1, v6, &v21);
   v12 = *(_QWORD*)(a1 + 168);
   v14 = *(unsigned __int8*)(v12 + 8);
   v13 = (_BYTE*)(v12 + 8);
