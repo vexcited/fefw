@@ -1346,23 +1346,25 @@ __int64 AutoPlay_f82ee0(__int64 a1, __int64 a2)
   __int64* v12;
   __int64* v13;
   __int64 v14;
-  _QWORD v15[4];
-  _QWORD* v16;
+  struct __attribute__((aligned(16))) {
+    _QWORD v15[4];
+    _QWORD* v16;
+  } v15_;
 
   v4 = GameData_212ea58;
-  v15[0] = GameData_1fecb98;
-  v16 = v15;
-  CmdbtlPartyNatives_e9a800(*GameData_212ea58, v15);
-  if (v16 == v15) {
+  v15_.v15[0] = GameData_1fecb98;
+  v15_.v16 = v15_.v15;
+  CmdbtlPartyNatives_e9a800(*GameData_212ea58, v15_.v15);
+  if (v15_.v16 == v15_.v15) {
     v5 = 32;
   }
   else {
-    if (v16 == nullptr) {
+    if (v15_.v16 == nullptr) {
       goto LABEL_6;
     }
     v5 = 40;
   }
-  (*(void (**)(__int64))(*v16 + v5))((__int64)v16);
+  (*(void (**)(__int64))(*v15_.v16 + v5))((__int64)v15_.v16);
 LABEL_6:
   if (*(_BYTE*)(a1 + 28) != 1) {
     return 0;

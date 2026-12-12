@@ -1315,12 +1315,14 @@ __int64 game_map_history_Impl_UpdateMap(char a1)
   unsigned __int8* v35;
   __int64 v36;
   __int64 v38;
-  _QWORD v40[4];
-  _QWORD* v41;
+  struct __attribute__((aligned(16))) {
+    _QWORD v40[4];
+    _QWORD* v41;
+  } v40_;
   unsigned __int8 v42[4];
 
-  LODWORD(v40[0]) = 511;
-  v1 = game_UnitPool_GetFirst(v40);
+  LODWORD(v40_.v40[0]) = 511;
+  v1 = game_UnitPool_GetFirst(v40_.v40);
   if (v1 != 0) {
     v2 = *(_QWORD*)(v1 + 432);
     v3 = v1;
@@ -1362,8 +1364,9 @@ __int64 game_map_history_Impl_UpdateMap(char a1)
         v10 = *(unsigned __int16*)(v3 + 494);
         v11 = true;
         if (*(_QWORD*)(v3 + 392) != v9 && (*(_BYTE*)(v3 + 418) & 8) == 0) {
-          LODWORD(v40[0]) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x4LL) + v7) & 0xFFF;
-          if ((game_HasSkill(v3 + 1744, v40) & 1) != 0 && v42[0] != 9) {
+          LODWORD(v40_.v40[0]) =
+              *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x4LL) + v7) & 0xFFF;
+          if ((game_HasSkill(v3 + 1744, v40_.v40) & 1) != 0 && v42[0] != 9) {
             v11 = false;
           }
         }
@@ -1453,19 +1456,19 @@ __int64 game_map_history_Impl_UpdateMap(char a1)
       v25 = *v22;
       if (((*(__int64 (**)(_QWORD))(*(_QWORD*)*v22 + 464LL))(*v22) & 1) != 0 &&
           ((*(__int64 (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25) & 1) == 0) {
-        v40[0] = GameData_201a7d8;
-        v41 = v40;
-        (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v25 + 744LL))(v25, v40);
-        if (v41 == v40) {
+        v40_.v40[0] = GameData_201a7d8;
+        v40_.v41 = v40_.v40;
+        (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v25 + 744LL))(v25, v40_.v40);
+        if (v40_.v41 == v40_.v40) {
           v24 = 32;
         }
         else {
-          if (v41 == nullptr) {
+          if (v40_.v41 == nullptr) {
             continue;
           }
           v24 = 40;
         }
-        (*(void (**)(__int64))(*v41 + v24))((__int64)v41);
+        (*(void (**)(__int64))(*v40_.v41 + v24))((__int64)v40_.v41);
       }
     }
   }

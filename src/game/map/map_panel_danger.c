@@ -497,18 +497,19 @@ void game_map_MapPanelDanger_UpdateMeshDanger(__int64 a1)
     char gap596_[4];
     __int64 v360;
   } v341_;
-  __int64* v361;
-  unsigned __int64 v362;
-  unsigned __int64 v363;
-  unsigned __int64 v364;
-  struct {
+  struct __attribute__((aligned(16))) {
+    __int64* v361;
+    unsigned __int64 v362;
+    unsigned __int64 v363;
+    unsigned __int64 v364;
     unsigned __int64 v365[8];
     __int64 v366;
     __int64 v367;
     char gap720_[8];
     __int64 v368;
     __int64 v369;
-  } v365_;
+    char gap136_[120];
+  } v361_;
   struct {
     float32x4_t v370[5];
     __int64 v371;
@@ -641,8 +642,8 @@ void game_map_MapPanelDanger_UpdateMeshDanger(__int64 a1)
   game_map_f54910_alt1((__int64)v370_.v370);
   LANES128(v370_.v370[0]).n128_u64[0] =
       (unsigned __int64)game_map_DangerMeshData_vtable;
-  game_map_f54910_alt1((__int64)&v361);
-  v361 = (__int64*)game_map_DangerMeshData_vtable;
+  game_map_f54910_alt1((__int64)&v361_.v361);
+  v361_.v361 = (__int64*)game_map_DangerMeshData_vtable;
   game_map_f54910_alt1((__int64)v341_.v341);
   v341_.v360 = a1;
   LANES128(v341_.v341[0]).n128_u64[0] =
@@ -707,11 +708,11 @@ LABEL_8:
         v21 = 40;
         goto LABEL_26;
       }
-      game_map_f54d00_alt1((__int64)&v361);
+      game_map_f54d00_alt1((__int64)&v361_.v361);
       v10 = 1;
-      GameHr_fcacb0(a1, (__int64)&v361, 1, v12, v14, v20,
+      GameHr_fcacb0(a1, (__int64)&v361_.v361, 1, v12, v14, v20,
                     (__int64)GameData_212c958);
-      MapPanelDanger_f14660((__int64**)(a1 + 40), (__int64)&v361);
+      MapPanelDanger_f14660((__int64**)(a1 + 40), (__int64)&v361_.v361);
       if (v8 != v9) {
         goto LABEL_8;
       }
@@ -981,23 +982,23 @@ LABEL_103:
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v79, (__int64)v75);
     }
   }
-  v361 = GameData_212f8b0[0] + 2;
-  if (v365_.v368 != 0) {
-    v365_.v369 = v365_.v368;
+  v361_.v361 = GameData_212f8b0[0] + 2;
+  if (v361_.v368 != 0) {
+    v361_.v369 = v361_.v368;
     v80 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v80 = 56;
     }
     nn_mem_StandardAllocator_Free_alt2(
-        *(_QWORD*)fw_memory_g_heap_manager_ptr + v80, v365_.v368);
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v80, v361_.v368);
   }
-  v81 = v365_.v366;
-  if (v365_.v366 != 0) {
-    if (v365_.v366 == v365_.v367) {
+  v81 = v361_.v366;
+  if (v361_.v366 != 0) {
+    if (v361_.v366 == v361_.v367) {
       goto LABEL_126;
     }
-    v82 = (void (***)(_QWORD))(v365_.v367 - 64);
-    v83 = (void (***)(_QWORD))(v365_.v367 - 64);
+    v82 = (void (***)(_QWORD))(v361_.v367 - 64);
+    v83 = (void (***)(_QWORD))(v361_.v367 - 64);
     do {
       v84 = *v83;
       v83 -= 8;
@@ -1005,9 +1006,9 @@ LABEL_103:
       v144 = v82 == (void (***)(_QWORD))v81;
       v82 = v83;
     } while (!v144);
-    v365_.v367 = v81;
-    v81 = v365_.v366;
-    if (v365_.v366 != 0) {
+    v361_.v367 = v81;
+    v81 = v361_.v366;
+    if (v361_.v366 != 0) {
     LABEL_126:
       v85 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -1514,7 +1515,7 @@ LABEL_143:
         *((_QWORD*)&GameData_21a6120 + 1) = v247;
         __cxa_guard_release_alt1((__int64)&GameData_21a6130);
       }
-      GameRoutine_f0ea80_alt1((void*)((__int64)&v361), 5);
+      GameRoutine_f0ea80_alt1((void*)((__int64)&v361_.v361), 5);
       v182 = vaddq_f32(COERCE_AS(float32x4_t, GameData_21a6120),
                        COERCE_AS(float32x4_t, GameData_1a836d0));
       v328 = vaddq_f32(COERCE_AS(float32x4_t, GameData_21a6120),
@@ -1525,22 +1526,22 @@ LABEL_143:
       v319 = LANES128(v183).n128_u64[1];
       v323 = v182;
       v341_.v341[0] = v183;
-      MeshData_f555a0_alt1(v370_.v370, v341_.v341, (unsigned __int64*)&v361,
-                           v339_.v339);
+      MeshData_f555a0_alt1(v370_.v370, v341_.v341,
+                           (unsigned __int64*)&v361_.v361, v339_.v339);
       LANES128(v184).n128_u64[0] = LANES128(v328).n128_u64[0];
       LANES128(v184).n128_u64[1] = v319;
       v341_.v341[0] = v184;
-      MeshData_f555a0_alt1(v370_.v370, v341_.v341, &v362, v339_.v339);
+      MeshData_f555a0_alt1(v370_.v370, v341_.v341, &v361_.v362, v339_.v339);
       v185 = v328;
       LANES128(v185).n128_u64[1] =
           LANES128_OF(vextq_s8(v185, v185, 8u)).n128_u32[0];
       v320 = LANES128(v185).n128_u64[1];
       v341_.v341[0] = v185;
-      MeshData_f555a0_alt1(v370_.v370, v341_.v341, &v363, v339_.v339);
+      MeshData_f555a0_alt1(v370_.v370, v341_.v341, &v361_.v363, v339_.v339);
       LANES128(v186).n128_u64[0] = LANES128(v323).n128_u64[0];
       LANES128(v186).n128_u64[1] = v320;
       v341_.v341[0] = v186;
-      MeshData_f555a0_alt1(v370_.v370, v341_.v341, &v364, v339_.v339);
+      MeshData_f555a0_alt1(v370_.v370, v341_.v341, &v361_.v364, v339_.v339);
       if ((v370_.v386 & 0x100000000LL) == 0) {
         break;
       }
@@ -1909,7 +1910,7 @@ LABEL_143:
     v188 = vmulq_f32(vaddq_f32(v323, v328), v187);
     LANES128(v188).n128_u32[3] = 0;
     v341_.v341[0] = v188;
-    MeshData_f555a0_alt1(v370_.v370, v341_.v341, v365_.v365, v339_.v339);
+    MeshData_f555a0_alt1(v370_.v370, v341_.v341, v361_.v365, v339_.v339);
     goto LABEL_292;
   }
 LABEL_366:

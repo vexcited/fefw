@@ -32,10 +32,13 @@ void SceneCharacterFade_Unknown2(__int64 a1)
   int v10;
   __int64 v11;
   __int64 v12;
-  __int64 (**v13)();
-  int v14;
-  __int64 (***v15)();
   __int64 v16;
+  struct __attribute__((aligned(16))) {
+    __int64 (**v13)();
+    int v14;
+    char gap12_[20];
+    __int64 (***v15)();
+  } v13_;
 
   v1 = *(_QWORD*)(a1 + 8);
   v3 = *(_QWORD*)(v1 + 144);
@@ -47,9 +50,9 @@ void SceneCharacterFade_Unknown2(__int64 a1)
     if (v5 != 0) {
       v6 = *(_QWORD*)(v5 + 8);
       v16 = 0;
-      v13 = (__int64 (**)())&v16;
+      v13_.v13 = (__int64 (**)())&v16;
       _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
-          &v13, &v13, v6);
+          &v13_.v13, &v13_.v13, v6);
       v7 = v16;
     }
     else {
@@ -68,43 +71,43 @@ void SceneCharacterFade_Unknown2(__int64 a1)
     }
     v9 = *(_QWORD*)(v8 + 8);
     v16 = 0;
-    v13 = (__int64 (**)())&v16;
+    v13_.v13 = (__int64 (**)())&v16;
     _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
-        &v13, &v13, v9);
+        &v13_.v13, &v13_.v13, v9);
     v7 = v16;
   }
   if (v7 == 0) {
     return;
   }
   v10 = *(_DWORD*)(a1 + 16);
-  v13 = GameData_20076d8;
-  v15 = &v13;
+  v13_.v13 = GameData_20076d8;
+  v13_.v15 = &v13_.v13;
   *(_DWORD*)((char*)((_UNKNOWN*)0x15CLL) + v7) = v10;
-  v14 = v10;
-  CharacterBuilder_1083e90(v7, &v13);
-  if (v15 == &v13) {
+  v13_.v14 = v10;
+  CharacterBuilder_1083e90(v7, &v13_.v13);
+  if (v13_.v15 == &v13_.v13) {
     v11 = 4;
     goto LABEL_14;
   }
-  if (v15 != nullptr) {
+  if (v13_.v15 != nullptr) {
     v11 = 5;
   LABEL_14:
-    ((__int64 (*)(void*))(*v15)[v11])((void*)v15);
+    ((__int64 (*)(void*))(*v13_.v15)[v11])((void*)v13_.v15);
   }
-  v14 = v10;
-  v13 = GameData_2007758;
-  v15 = &v13;
-  CharacterBuilder_1083e90(v7, &v13);
-  if (v15 == &v13) {
+  v13_.v14 = v10;
+  v13_.v13 = GameData_2007758;
+  v13_.v15 = &v13_.v13;
+  CharacterBuilder_1083e90(v7, &v13_.v13);
+  if (v13_.v15 == &v13_.v13) {
     v12 = 4;
   }
   else {
-    if (v15 == nullptr) {
+    if (v13_.v15 == nullptr) {
       return;
     }
     v12 = 5;
   }
-  ((__int64 (*)(void*))(*v15)[v12])((void*)v15);
+  ((__int64 (*)(void*))(*v13_.v15)[v12])((void*)v13_.v15);
 }
 
 __int64 SceneCharacterFade_Unknown3(__int64 result)

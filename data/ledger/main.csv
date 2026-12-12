@@ -22364,8 +22364,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7cedc0,152,verified,src/game/map/trick.cpp,_ZNK4game3map12_GLOBAL__N_111TrickEntity7EachPosERKNSt3__18functionIFviiEEE
 7cee80,20,verified,src/game/map/trick.cpp,_ZN4game3map12_GLOBAL__N_111TrickEntity9Unknown94EPKNS_4UnitE
 7ceea0,1804,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown95
-7cf620,304,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown96
-7cfb20,180,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown97
+7cf620,316,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown96
+7cfb20,192,verified,src/game/map/anonymous/trick_entity.c,TrickEntity_Unknown97
 7cff70,20,verified,src/game/map/trick.cpp,_ZNK4game3map12_GLOBAL__N_111TrickEntity7HasFlagERKNS0_10TrickFlagsE
 7cff90,20,verified,src/game/map/trick.cpp,_ZN4game3map12_GLOBAL__N_111TrickEntity7AddFlagERKNS0_10TrickFlagsE
 7cffb0,20,verified,src/game/map/trick.cpp,_ZN4game3map12_GLOBAL__N_111TrickEntity10RemoveFlagERKNS0_10TrickFlagsE
@@ -25238,7 +25238,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 885840,64,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_885840
 885880,572,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_885880
 885b00,848,disputed,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_885b00
-885f00,1628,verified,src/game/unnamed/e002_0.c,GameHr_885f00
+885f00,1640,verified,src/game/unnamed/e002_0.c,GameHr_885f00
 8865e0,120,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8865e0
 8866a0,200,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8866a0
 886770,244,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_886770
@@ -46102,7 +46102,7 @@ f10ef0,584,verified,src/game/map/danger_mesh_fill_data.c,DangerMeshFillData_Rese
 f11140,276,verified,src/game/map/danger_cursor_mesh_data.c,DangerCursorMeshData_Unknown4
 f11260,1668,verified,src/game/map/unplaced_10.c,game_map_f11260
 f11900,4,verified,src/game/map/map_draw.cpp,_ZN4game3map14MapPanelDanger10InitializeEv
-f11920,6536,verified,src/game/map/map_panel_danger.c,game_map_MapPanelDanger_UpdateMeshDanger
+f11920,6528,verified,src/game/map/map_panel_danger.c,game_map_MapPanelDanger_UpdateMeshDanger
 f13d40,2220,verified,src/game/map/map_panel_danger.c,MapPanelDanger_Unknown4
 f14660,824,verified,src/game/map/map_panel_danger.c,MapPanelDanger_f14660
 f149c0,244,verified,src/game/map/mesh_data.cpp,_ZN4game3map8MeshDataD2Ev
@@ -47512,7 +47512,7 @@ f82840,524,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82840
 f82a70,332,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82a70
 f82bc0,300,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82bc0
 f82cf0,480,disputed,src/game/cmdbtl/auto_play.c,AutoPlay_f82cf0
-f82ee0,308,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82ee0
+f82ee0,320,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82ee0
 f83060,276,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f83060
 f83180,480,verified,src/game/cmdbtl/auto_play.c,game_cmdbtl_AutoPlay_CallFailedAutoPlayDialog
 f83360,436,verified,src/game/unnamed/b014_2.c,GameHr_f83360
@@ -56252,7 +56252,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12297e0,360,verified,src/game/map/history/unplaced.c,game_map_history_12297e0
 1229960,580,verified,src/game/map/history/impl.c,Impl_1229960
 122a7e0,1496,verified,src/game/unnamed/b017_0.c,GameHr_122a7e0
-122af80,1120,verified,src/game/map/history/impl.c,game_map_history_Impl_UpdateMap
+122af80,1132,verified,src/game/map/history/impl.c,game_map_history_Impl_UpdateMap
 122b460,648,verified,src/game/map/history/unplaced.c,game_map_history_122b460
 122b760,3408,verified,src/game/map/history/unplaced.c,game_map_history_122b760
 122c500,992,verified,src/game/map/history/unplaced.c,game_map_history_122c500
@@ -73106,7 +73106,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16afc20,440,verified,src/game/proc/unplaced_3.c,game_proc_16afc20
 16afdf0,440,verified,src/game/proc/unplaced_3.c,game_proc_16afdf0
 16affc0,308,verified,src/game/menu/anonymous/proc_next_seq.c,game_menu_anonymous_ProcNextSeq_CheckNextFree
-16b0100,564,verified,src/game/menu/anonymous/proc_next_seq.c,game_menu_anonymous_ProcNextSeq_CheckFree_16b0100
+16b0100,576,verified,src/game/menu/anonymous/proc_next_seq.c,game_menu_anonymous_ProcNextSeq_CheckFree_16b0100
 16b0340,44,verified,src/game/menu/anonymous/proc_next_seq.c,ProcNextSeq_16b0340
 16b0370,772,verified,src/game/menu/anonymous/proc_next_seq.c,ProcNextSeq_16b0370
 16b0680,84,verified,src/game/menu/anonymous/proc_next_seq.c,ProcNextSeq_16b0680

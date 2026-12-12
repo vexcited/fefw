@@ -219,20 +219,23 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_16b0100(void* a1)
   __int64 result;
   __int64 v11;
   struct {
-    _QWORD v12[4];
-    _QWORD* v13;
-  } v12_;
-  struct {
-    _QWORD v14[4];
-    _QWORD* v15;
-  } v14_;
-  __int64 (**v16)();
-  void* v17;
-  __int64 (***v18)();
-  struct {
     __int64 v19;
     int v20;
   } v19_;
+  struct __attribute__((aligned(16))) {
+    __int64 (**v16)();
+    void* v17;
+    char gap16_[16];
+    __int64 (***v18)();
+  } v16_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v14[4];
+    _QWORD* v15;
+  } v14_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
 
   v19_.v19 = 0;
   v19_.v20 = 0;
@@ -251,24 +254,24 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_16b0100(void* a1)
     if (v3 != 1) {
       goto LABEL_14;
     }
-    v17 = &GameData_1abbb2b;
-    v16 = (__int64 (**)())game_HashString(&GameData_1abbb2b);
+    v16_.v17 = &GameData_1abbb2b;
+    v16_.v16 = (__int64 (**)())game_HashString(&GameData_1abbb2b);
     if (game_GameModeData_instance_ != 0) {
       v4 = game_GameVariableTable_Find(
-          *(_QWORD*)(game_GameModeData_instance_ + 48), &v16);
+          *(_QWORD*)(game_GameModeData_instance_ + 48), &v16_.v16);
       if (v4 != 0 && *(_DWORD*)(v4 + 32) != 0) {
-        v17 = &GameData_1abbb2b;
-        v16 = (__int64 (**)())game_HashString(&GameData_1abbb2b);
+        v16_.v17 = &GameData_1abbb2b;
+        v16_.v16 = (__int64 (**)())game_HashString(&GameData_1abbb2b);
         if (game_GameModeData_instance_ != 0) {
           v5 = game_GameVariableTable_Find(
-              *(_QWORD*)(game_GameModeData_instance_ + 48), &v16);
+              *(_QWORD*)(game_GameModeData_instance_ + 48), &v16_.v16);
           if (v5 != 0 && *(_DWORD*)(v5 + 32) != 0) {
             v12_.v13 = nullptr;
             v6 = a1;
-            v16 = GameData_208af20;
-            v17 = a1;
+            v16_.v16 = GameData_208af20;
+            v16_.v17 = a1;
             v14_.v15 = v14_.v14;
-            v18 = &v16;
+            v16_.v18 = &v16_.v16;
             v7 = GameData_208afa0;
           LABEL_15:
             v14_.v14[0] = v7;
@@ -278,27 +281,27 @@ __int64 game_menu_anonymous_ProcNextSeq_CheckFree_16b0100(void* a1)
       LABEL_14:
         v12_.v13 = nullptr;
         v6 = a1;
-        v16 = GameData_208b020;
-        v17 = a1;
+        v16_.v16 = GameData_208b020;
+        v16_.v17 = a1;
         v14_.v15 = v14_.v14;
-        v18 = &v16;
+        v16_.v18 = &v16_.v16;
         v7 = GameData_208b0a0;
         goto LABEL_15;
       }
     }
   }
   v6 = a1;
-  v16 = GameData_208ac20;
-  v17 = a1;
+  v16_.v16 = GameData_208ac20;
+  v16_.v17 = a1;
   v14_.v14[0] = GameData_208aca0;
   v14_.v14[1] = a1;
   v12_.v13 = v12_.v12;
-  v18 = &v16;
+  v16_.v18 = &v16_.v16;
   v14_.v15 = v14_.v14;
   v12_.v12[0] = GameData_208aea0;
 LABEL_17:
   (*(void (**)(void*, __int64 (***)(), _QWORD*, _QWORD*))(
-      *(_QWORD*)a1 + 160LL))(v6, &v16, v14_.v14, v12_.v12);
+      *(_QWORD*)a1 + 160LL))(v6, &v16_.v16, v14_.v14, v12_.v12);
   if (v12_.v13 == v12_.v12) {
     v8 = 32;
   }
@@ -321,17 +324,17 @@ LABEL_22:
   }
   (*(void (**)(_QWORD*))(*v14_.v15 + v9))(v14_.v15);
 LABEL_27:
-  result = (__int64)v18;
-  if (v18 == &v16) {
+  result = (__int64)v16_.v18;
+  if (v16_.v18 == &v16_.v16) {
     v11 = 4;
   }
   else {
-    if (v18 == nullptr) {
+    if (v16_.v18 == nullptr) {
       return result;
     }
     v11 = 5;
   }
-  return ((__int64 (*)(__int64 (***)()))(*v18)[v11])(v18);
+  return ((__int64 (*)(__int64 (***)()))(*v16_.v18)[v11])(v16_.v18);
 }
 
 void ProcNextSeq_16b0340()

@@ -1526,19 +1526,22 @@ __int64 game_map_anonymous_ProcMapSeqPhase_TargetData_TryPollution(
   int v10;
   int v11;
   float v12;
-  __int64 (**v13)();
-  __int64 v14;
-  __int64 v15;
-  __int64 (***v16)();
+  struct __attribute__((aligned(16))) {
+    __int64 (**v13)();
+    __int64 v14;
+    __int64 v15;
+    __int64 v15_pad;
+    __int64 (***v16)();
+  } v13_;
 
   v3 = *(_QWORD*)(result + 152);
   v4 = *(_DWORD*)(result + 176);
-  v15 = result;
-  v13 = GameData_1fa0a80;
-  v14 = v3 + 176LL * v4;
-  v16 = &v13;
-  v5 = *(_DWORD**)(v14 + 56);
-  v6 = *(_DWORD**)(v14 + 64);
+  v13_.v15 = result;
+  v13_.v13 = GameData_1fa0a80;
+  v13_.v14 = v3 + 176LL * v4;
+  v13_.v16 = &v13_.v13;
+  v5 = *(_DWORD**)(v13_.v14 + 56);
+  v6 = *(_DWORD**)(v13_.v14 + 64);
   if (v6 == v5) {
     return result;
   }
@@ -1546,22 +1549,23 @@ __int64 game_map_anonymous_ProcMapSeqPhase_TargetData_TryPollution(
   v8 = 0;
   do {
     if (*v5 != 0) {
-      if (v16 == nullptr) {
+      if (v13_.v16 == nullptr) {
         _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
       }
-      v8 |= ((__int64 (*)(__int64 (***)(), _DWORD*))(*v16)[6])(v16, v5);
+      v8 |= ((__int64 (*)(__int64 (***)(), _DWORD*))(*v13_.v16)[6])(
+          v13_.v16, v5);
     }
     v5 += 6;
   } while (v5 != v6);
-  result = (__int64)v16;
-  if (v16 == &v13) {
+  result = (__int64)v13_.v16;
+  if (v13_.v16 == &v13_.v13) {
     v9 = 4;
     goto LABEL_11;
   }
-  if (v16 != nullptr) {
+  if (v13_.v16 != nullptr) {
     v9 = 5;
   LABEL_11:
-    result = ((__int64 (*)(__int64 (***)()))(*v16)[v9])(v16);
+    result = ((__int64 (*)(__int64 (***)()))(*v13_.v16)[v9])(v13_.v16);
   }
   if ((v8 & 1) != 0) {
     if (game_ProcGameSkipView_instance_ == 0 ||

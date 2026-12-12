@@ -4513,9 +4513,12 @@ unsigned __int64 game_GameConverge_Impl_CommitStartBind_closure_Invoke_8f17c0(
   __int64 v14;
   __int64 v15;
   __int64 v16;
-  __int64 (**v17)();
-  __int64 v18;
-  __int64 (***v19)();
+  struct __attribute__((aligned(16))) {
+    __int64 (**v17)();
+    __int64 v18;
+    char gap16_[16];
+    __int64 (***v19)();
+  } v17_;
   char v20[4];
 
   v2 = *a2;
@@ -4587,43 +4590,43 @@ LABEL_26:
   if (v12 == 0) {
     return result;
   }
-  v17 = (__int64 (**)())v9[3];
-  result = game_UnitPool_Find_6eac40(&v17);
+  v17_.v17 = (__int64 (**)())v9[3];
+  result = game_UnitPool_Find_6eac40(&v17_.v17);
   if (result != 0) {
     return result;
   }
-  v18 = SideStoryFile_12ae4c0((unsigned int)v2);
-  result = game_HashString(v18);
-  v17 = (__int64 (**)())result;
+  v17_.v18 = SideStoryFile_12ae4c0((unsigned int)v2);
+  result = game_HashString(v17_.v18);
+  v17_.v17 = (__int64 (**)())result;
   if (game_GameModeData_instance_ == 0) {
     return result;
   }
   result = game_GameVariableTable_Find(
-      *(_QWORD*)(game_GameModeData_instance_ + 48), &v17);
+      *(_QWORD*)(game_GameModeData_instance_ + 48), &v17_.v17);
   if (result == 0 || *(_DWORD*)(result + 32) == 0) {
     return result;
   }
-  v17 = GameData_1fabe10;
-  v18 = v12;
-  v19 = &v17;
+  v17_.v17 = GameData_1fabe10;
+  v17_.v18 = v12;
+  v17_.v19 = &v17_.v17;
   v14 = *(_QWORD*)(GameData_21ca310 + 56);
   v15 = *(_QWORD*)(v14 + 556216);
   if (v15 == 0) {
     v16 = 32;
-    result = (unsigned __int64)&v17;
+    result = (unsigned __int64)&v17_.v17;
     return (*(__int64 (**)(unsigned __int64, __int64))(*(_QWORD*)result + v16))(
         result, v13);
   }
   Unit_6d86a0(*(_QWORD*)(v14 + 556216), v12, 0);
   v20[0] = 6;
   game_Unit_Unknown6c46e0(v15, v20);
-  result = (unsigned __int64)v19;
-  if (v19 == &v17) {
+  result = (unsigned __int64)v17_.v19;
+  if (v17_.v19 == &v17_.v17) {
     v16 = 32;
     return (*(__int64 (**)(unsigned __int64, __int64))(*(_QWORD*)result + v16))(
         result, v13);
   }
-  if (v19 != nullptr) {
+  if (v17_.v19 != nullptr) {
     v16 = 40;
     return (*(__int64 (**)(unsigned __int64, __int64))(*(_QWORD*)result + v16))(
         result, v13);

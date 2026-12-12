@@ -550,7 +550,7 @@ void game_map_f4b620(__int64 a1)
     int v110;
   } v109_;
   char v111[16];
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v112)();
     __int64** v113;
     char gap96_[16];
@@ -581,6 +581,7 @@ void game_map_f4b620(__int64 a1)
     __int64 v134;
     __int64 v135;
     int v136;
+    char gap228_[28];
   } v115_;
   __int64* v137;
   struct {
