@@ -39248,7 +39248,7 @@ cfaf80,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 cfafd0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::CharacterModel::TryMakeObj()::$_1, void (util::PtrHolder<wld::Object>)>::__clone(__base*)"
 cfaff0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::CharacterModel::TryMakeObj()::$_1, void (util::PtrHolder<wld::Object>)>::destroy()"
 cfb000,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::CharacterModel::TryMakeObj()::$_1, void (util::PtrHolder<wld::Object>)>::destroy_deallocate()"
-cfb010,140,disputed,src/game/zview/character_model/wait_release.c,WaitRelease_cfb010
+cfb010,140,verified,src/game/zview/character_model/wait_release.c,WaitRelease_cfb010
 cfb0a0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::CharacterModel::TryMakeObj()::$_1, void (util::PtrHolder<wld::Object>)>::target(std::type_info const&)"
 cfb0c0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::CharacterModel::TryMakeObj()::$_1, void (util::PtrHolder<wld::Object>)>::target_type()"
 cfb0d0,344,verified,src/game/unnamed/b011_1.c,GameHr_cfb0d0
@@ -39892,7 +39892,7 @@ d13080,548,verified,src/game/zview/unplaced.c,game_zview_d13080
 d132c0,408,verified,src/game/unnamed/b011_0.c,GameHr_d132c0
 d13480,496,verified,src/game/zview/unplaced.c,game_zview_d13480
 d13680,244,verified,src/game/unnamed/b011_3.c,GameHr_d13680
-d13780,248,disputed,src/game/unnamed/b011_3.c,GameHr_d13780
+d13780,248,verified,src/game/unnamed/b011_3.c,GameHr_d13780
 d13880,540,verified,src/game/zview/unplaced.c,game_zview_d13880
 d13aa0,540,verified,src/game/unnamed/b011_0.c,GameHr_d13aa0
 d13cc0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()

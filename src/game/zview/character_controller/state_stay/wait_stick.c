@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 WaitRelease_cfa2a0(__int64 result, long double);
+__int64 WaitRelease_cfa2a0(__int64 result);
 __int64 WaitStick_Unknown4(__int64 result);
 
 __int64 WaitStick_Unknown4(__int64 result)
@@ -24,7 +24,7 @@ __int64 WaitStick_Unknown4(__int64 result)
     }
     if ((*(_BYTE*)(result + 96) & 1) == 0 &&
         (*(_BYTE*)(result + 97) & 1) != 0) {
-      return WaitRelease_cfa2a0(result, a2);
+      return WaitRelease_cfa2a0(result);
     }
   }
   return result;

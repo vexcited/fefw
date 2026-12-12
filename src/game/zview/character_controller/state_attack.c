@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 WaitRelease_cfa2a0(__int64 result, long double);
+__int64 WaitRelease_cfa2a0(__int64 result);
 __int64 StateActionBase_d477c0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -374,7 +374,7 @@ __int64 StateAttack_d45200(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
     *(_DWORD*)(v10 + 32) = 4;
     *(_BYTE*)(v10 + 36) = 1;
     if ((*(_BYTE*)(v10 + 112) & 1) == 0 && (*(_BYTE*)(v10 + 113) & 1) != 0) {
-      return WaitRelease_cfa2a0(v10 + 16, v11);
+      return WaitRelease_cfa2a0(v10 + 16);
     }
   }
   return result;
