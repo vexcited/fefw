@@ -2819,8 +2819,8 @@ static_assert(sizeof(TempleData) == 0x140);
 struct CmdBtlPartyMemberData : DataState<FlagConditionList> {
   void Build() {
     person_20.ResolveInline();
-    persons_30.ResolveInline();
-    persons_40.ResolveInline();
+    items_30.ResolveInline();
+    skills_40.ResolveInline();
 
     if (state == nullptr) {
       state = new FlagConditionList();
@@ -2830,8 +2830,8 @@ struct CmdBtlPartyMemberData : DataState<FlagConditionList> {
   }
 
   DataRef<PersonData> person_20;
-  DataRefList<PersonData> persons_30;
-  DataRefList<PersonData> persons_40;
+  DataRefList<ItemData> items_30;
+  DataRefList<SkillData> skills_40;
   NameListArray conditions;
   unsigned char unknown_60[0x8];
 };
