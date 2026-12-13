@@ -10,7 +10,7 @@ __int64
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
-__int64 GameHr_15bd960(__int64, char, __int64);
+__int64 MapUnitCommandSkillMenu_fn_15bd960_hr(__int64, char, __int64);
 __int64 game_gameui_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_15d2e20(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_FloatingHelp_CheckNeedUpdateTargetElement(_QWORD, _QWORD);
@@ -861,7 +861,7 @@ LABEL_9:
   }
   v17 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        1200, 16, 0);
-  GameHr_15bd960(v17, a2, *(_QWORD*)(v12 + 16));
+  MapUnitCommandSkillMenu_fn_15bd960_hr(v17, a2, *(_QWORD*)(v12 + 16));
   ProcInst_657850(v17, GameData_212c730, "MapUnitCommandSkillMenu", 1, a1);
   v18 = *(_QWORD*)(v12 + 16);
   v35 = (_QWORD*)v17;

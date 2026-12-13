@@ -2688,14 +2688,14 @@ float game_RandomSeed_GetFloat_alt1(_DWORD*,
                                     float) __asm__("game_RandomSeed_GetFloat");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameHr_a5aca0(__int64);
-void GameRoutine_f56340_alt1(__int64, int) __asm__("game_map_zv_f56340");
+void game_map_zv_f56340_rt_alt1(__int64, int) __asm__("game_map_zv_f56340");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 game_e5f420(_DWORD* a1, char* a2);
 _QWORD* game_e803d0(__int64 a1, __int64 a2);
 __int64 game_zview_d198c0(float32x2_t*, float32x2_t*, char, char);
 float powf_plt(float, float);
-__attribute__((swiftcall)) void GameRoutine_1085a10_alt1(PSEUDO_X8, _QWORD,
-                                                         _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    game_character_1085a10_rt_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 
 __int64 game_80ef70()
 {
@@ -7461,7 +7461,8 @@ LABEL_27:
   LANES128(v32).n128_u64[1] = v35;
   v162_.v162 = v75;
   v167 = v32;
-  GameRoutine_1085a10_alt1((void*)(v168_.v168), v37 + 160, &v162_.v162, &v167);
+  game_character_1085a10_rt_alt1((void*)(v168_.v168), v37 + 160, &v162_.v162,
+                                 &v167);
   v144 = v168_.v168[1];
   if (v168_.v168[1] == -0x1.9000000000000p+6f) {
     goto LABEL_127;
@@ -11199,8 +11200,8 @@ LABEL_28:
   }
   else {
     GameRoutine_e5fa20_alt1(a1);
-    GameRoutine_f56340_alt1(*(_QWORD*)(*(_QWORD*)GameData_212d028[0] + 80LL),
-                            0);
+    game_map_zv_f56340_rt_alt1(*(_QWORD*)(*(_QWORD*)GameData_212d028[0] + 80LL),
+                               0);
   }
   v18 = *((_DWORD**)a2 + 3);
   v19 = *(_QWORD*)GameData_212dc38[0];

@@ -217,8 +217,8 @@ extern __int64 GameData_22642f8;
 extern int GameData_2264300;
 extern __int64 GameData_2264308;
 extern _UNKNOWN GameData_2264310;
-__int64 GameHr_17999d0();
-__int64 GameHr_1799ce0();
+__int64 UnitMakeSelectBody_17999d0();
+__int64 UnitMakeSelectBody_1799ce0();
 __int64 UnitMakeSelectBody_1799770();
 __int64 UnitMakeSelectBody_1799a80();
 __int64 _Z16GameStub_1799760v();
@@ -1201,7 +1201,7 @@ __int64 UnitMakeCamera_17992d0(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
       GameData_22642a8 = 0;
       GameData_2264250 = 14;
       GameData_2264298 = 0;
-      GameData_22642a0 = (__int64)GameHr_1799ce0;
+      GameData_22642a0 = (__int64)UnitMakeSelectBody_1799ce0;
       GameData_22642b0 = 0;
       GameData_22642b8 = 0;
       GameData_22642c0 = 0;
@@ -1314,7 +1314,7 @@ __int64 UnitMakeCamera_17992d0(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
     GameData_22641a0 = 0;
     GameData_2264148 = 14;
     GameData_2264190 = 0;
-    GameData_2264198 = (__int64)GameHr_17999d0;
+    GameData_2264198 = (__int64)UnitMakeSelectBody_17999d0;
     GameData_22641a8 = 0;
     GameData_22641b0 = 0;
     GameData_22641b8 = 0;

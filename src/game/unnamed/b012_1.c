@@ -1306,9 +1306,9 @@ __int64 GameRoutine_12274e0_alt1(__int64 result,
                                  unsigned __int64*) __asm__("GameHr_12274e0");
 __int64 game_map_1832df0_rt_alt1(__int64, char,
                                  char) __asm__("game_map_1832df0");
-__int64 GameRoutine_19f3620_alt1(__int64, char) __asm__("game_19f3620");
-unsigned __int128 GameRoutine_19f3620_alt1_pair(__int64,
-                                                char) __asm__("game_19f3620");
+__int64 MapCombatPrediction_19f3620_alt1(__int64, char) __asm__("game_19f3620");
+unsigned __int128
+MapCombatPrediction_19f3620_alt1_pair(__int64, char) __asm__("game_19f3620");
 __int64 fw_text_String_Assign_terminated_text_alt1(
     __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 GameRoutine_65c660_alt1(_QWORD*,
@@ -9216,7 +9216,8 @@ LABEL_16:
       *(_QWORD*)(a1 + 22808) - *(_QWORD*)(a1 + 22800) >= 0x11u) {
     v2 = a1;
     v8[0] = ({
-      unsigned __int128 r_ = GameRoutine_19f3620_alt1_pair(a1 + 22792, 0);
+      unsigned __int128 r_ =
+          MapCombatPrediction_19f3620_alt1_pair(a1 + 22792, 0);
       v3 = COERCE_AS(__typeof__(v3), (unsigned long long)(r_ >> 64));
       v6 = COERCE_AS(__typeof__(v6), (unsigned long long)(r_ >> 64));
       (__int64)(unsigned long long)r_;
@@ -9241,7 +9242,7 @@ LABEL_16:
   }
   v5 = a1;
   v8[0] = ({
-    unsigned __int128 r_ = GameRoutine_19f3620_alt1_pair(a1 + 22792, 1);
+    unsigned __int128 r_ = MapCombatPrediction_19f3620_alt1_pair(a1 + 22792, 1);
     v3 = COERCE_AS(__typeof__(v3), (unsigned long long)(r_ >> 64));
     v6 = COERCE_AS(__typeof__(v6), (unsigned long long)(r_ >> 64));
     (__int64)(unsigned long long)r_;

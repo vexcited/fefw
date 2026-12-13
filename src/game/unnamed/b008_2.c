@@ -235,10 +235,12 @@ __int64 GameRoutine_55ea10_alt1(_QWORD*) __asm__("GameHr_55ea10");
 __int64 GameRoutine_5fc450_alt1(__int64 result) __asm__("GameHr_5fc450");
 __int64 GameRoutine_5fe310_alt1(__int64, _QWORD*,
                                 __int64) __asm__("GameHr_5fe310");
-__int64 GameRoutine_6063a0_alt1(__int64, __int64*, __int64, _QWORD*, __int64,
-                                __int64) __asm__("game_6063a0");
-__int64 GameRoutine_606510_alt1(__int64, __int64,
-                                unsigned __int8*) __asm__("game_606510");
+__int64 RenderTargetTextureInfo_6063a0_alt1(__int64, __int64*, __int64, _QWORD*,
+                                            __int64,
+                                            __int64) __asm__("game_6063a0");
+__int64
+RenderTargetTextureInfo_606510_alt1(__int64, __int64,
+                                    unsigned __int8*) __asm__("game_606510");
 __int64 GameRoutine_616200_alt1(__int64, __int64) __asm__("GameHr_616200");
 __int64 snd_debug_a46f30_rt_alt1(__int64) __asm__("snd_debug_a46f30");
 __int64 LayoutAccessor_1562f00(__int64 result, __int64, float);
@@ -6797,13 +6799,13 @@ __int64 GameHr_a61540(_QWORD* a1)
     v11 = 0;
     do {
       v12 = *(_QWORD*)(a1[5] + v11);
-      GameRoutine_6063a0_alt1(*(_QWORD*)(v12 + 128), (__int64*)(v4 + 568),
-                              v12 + 16,
-                              *(_QWORD**)(*(_QWORD*)(v12 + 104) + 40LL),
-                              *(_QWORD*)(*(_QWORD*)(v12 + 104) + 48LL) -
-                                  *(_QWORD*)(*(_QWORD*)(v12 + 104) + 16LL) +
-                                  **(_QWORD**)(v12 + 112) - 16LL,
-                              *(unsigned int*)(v12 + 80));
+      RenderTargetTextureInfo_6063a0_alt1(
+          *(_QWORD*)(v12 + 128), (__int64*)(v4 + 568), v12 + 16,
+          *(_QWORD**)(*(_QWORD*)(v12 + 104) + 40LL),
+          *(_QWORD*)(*(_QWORD*)(v12 + 104) + 48LL) -
+              *(_QWORD*)(*(_QWORD*)(v12 + 104) + 16LL) +
+              **(_QWORD**)(v12 + 112) - 16LL,
+          *(unsigned int*)(v12 + 80));
       v17_.v23 = 0;
       v17_.v24 = 0;
       v17_.v21 = 0;
@@ -6822,7 +6824,8 @@ __int64 GameHr_a61540(_QWORD* a1)
       v17_.v23 = *(_QWORD*)(v12 + 128);
       HIDWORD(v17_.v21) = *(_DWORD*)(v12 + 48);
       WORD1(v17_.v19) = *(_WORD*)(v12 + 22);
-      GameRoutine_606510_alt1(v15, v4 + 568, (unsigned __int8*)&v17_.v17);
+      RenderTargetTextureInfo_606510_alt1(v15, v4 + 568,
+                                          (unsigned __int8*)&v17_.v17);
       v11 += 8;
     } while (v10 != v11);
   }

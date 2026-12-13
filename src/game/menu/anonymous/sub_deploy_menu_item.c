@@ -5,8 +5,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SubDeployMenuItem_159ede0_rt(_BOOL8);
-__int64 GameHr_185d480(_QWORD, __int64);
-__int64 GameHr_1860cc0(_QWORD, __int64);
+__int64 SubDeployMenuItem_185d480_hr(_QWORD, __int64);
+__int64 SubDeployMenuItem_1860cc0_hr(_QWORD, __int64);
 __int64 SubDeployMenuItem_Unknown25(_QWORD* a1);
 __int64 SubDeployMenuItem_Unknown58(__int64 a1);
 __int64 SubDeployMenuItem_Unknown71(__int64 a1);
@@ -223,7 +223,7 @@ __int64 SubDeployMenuItem_Unknown25(_QWORD* a1)
       else {
         v7 = a1[1];
       }
-      GameHr_1860cc0(v7, (a1[18]));
+      SubDeployMenuItem_1860cc0_hr(v7, (a1[18]));
       return 9;
     }
     if (v2 == 1) {
@@ -234,7 +234,7 @@ __int64 SubDeployMenuItem_Unknown25(_QWORD* a1)
       else {
         v4 = a1[1];
       }
-      GameHr_185d480(v4, a1[18]);
+      SubDeployMenuItem_185d480_hr(v4, a1[18]);
       return 9;
     }
   }

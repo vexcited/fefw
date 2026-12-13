@@ -8,7 +8,7 @@ __int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_718280();
 __int64 Situation_7657c0_rt(_QWORD);
 __int64 GameHr_767580(_QWORD, _QWORD);
-__int64 GameRoutine_820d50(_QWORD);
+__int64 Signal_Shoot_820d50(_QWORD);
 __int64 GameVariable_fn_826e40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                _QWORD, _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
@@ -225,7 +225,7 @@ bool Situation_763a00(__int64 a1)
   __int64 v4;
 
   v2 = true;
-  v3 = GameRoutine_820d50(1);
+  v3 = Signal_Shoot_820d50(1);
   if (game_GameModeData_instance_ != 0) {
     v4 = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), v3);

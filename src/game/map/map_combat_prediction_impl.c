@@ -42,7 +42,7 @@ extern __int64* GameData_212c878[6];
 extern __int64* GameData_212c880[5];
 extern __int16* GameData_212cf08[9];
 extern __int64* GameData_212cfd0[8];
-void __attribute__((noreturn)) GameRoutine_705570();
+void __attribute__((noreturn)) std_vector_throw_length_error_705570();
 void MapCombatPrediction_19f34f0_alt2(_QWORD*, __int64, __int64);
 __int64 Mind_746340(__int64*, __int64);
 void __attribute__((noreturn))
@@ -541,7 +541,7 @@ _QWORD* MapCombatPrediction_19f2c80(_QWORD* a1, _QWORD* a2,
             v39 = ((__int64)v36 - v37) >> 3;
             v40 = v39 + 1;
             if ((unsigned __int64)(v39 + 1) >> 61 != 0) {
-              GameRoutine_705570(),
+              std_vector_throw_length_error_705570(),
                   v93 = COERCE_AS(
                       __typeof__(v93),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

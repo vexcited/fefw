@@ -7,7 +7,7 @@ __int64* Manager_bc6460(_QWORD*, __int64, char);
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_a84710(__int64);
 __int64 GameHr_7bb0a0();
-__int64 GameHr_8b5110();
+__int64 GameUI_8b5110();
 __int64 game_1919ef0();
 __int64 snd_a2a770(__int64, char);
 char* game_util_Format(const char*, ...);
@@ -68,7 +68,7 @@ __int64 game_templates_66aae0()
       (*(void (**)(_QWORD))(**(_QWORD**)(v1 + 16) + 40LL))(*(_QWORD*)(v1 + 16));
     }
   }
-  GameHr_8b5110();
+  GameUI_8b5110();
   if (*game_sound_g_game_sound_ptr[0] != 0) {
     snd_a2a770(*game_sound_g_game_sound_ptr[0], 0);
   }

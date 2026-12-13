@@ -10,7 +10,7 @@ __int64 VolumeVoiceMenuItem_OnDeselect(__int64 a1);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                float, float);
-__int64 GameHr_1678440(_QWORD);
+__int64 VolumeVoiceMenuItem_1678440_hr(_QWORD);
 __int64 GameHr_181b920(_QWORD, _QWORD);
 __int64 game_GetHero(_QWORD);
 __int64 game_UnitPool_Find_6ead60(_QWORD, _QWORD);
@@ -219,7 +219,7 @@ __int64 VolumeVoiceMenuItem_PlayCursorSe(__int64 a1)
   _QWORD v14[25];
 
   v2 = game_sound_PlayGaugeLeftSe();
-  GameHr_1678440(v2);
+  VolumeVoiceMenuItem_1678440_hr(v2);
   v3 = *(unsigned int*)(a1 + 140);
   if ((_DWORD)v3 != 0) {
     result = GameHr_181b920(v3, 0);
@@ -292,7 +292,7 @@ __int64 VolumeVoiceMenuItem_PlayPageSe(__int64 a1)
   _QWORD v14[25];
 
   v2 = game_sound_PlayGaugeRightSe();
-  GameHr_1678440(v2);
+  VolumeVoiceMenuItem_1678440_hr(v2);
   result = *(unsigned int*)(a1 + 140);
   if ((_DWORD)result == 0 || (int)(result = GameHr_181b920(result, 0)) < 10) {
     v4 = 1;

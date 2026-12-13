@@ -48,7 +48,7 @@ void SmoothPath_d930a0(__int64);
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
-void __attribute__((noreturn)) GameRoutine_d95550();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 
 void game_zview_d95860(__int64*);
 

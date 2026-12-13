@@ -98,7 +98,7 @@ __int64 AIThink_12207c0(_QWORD);
 __int64 game_map_history_12276a0(_BYTE*);
 __int64 GameRoutine_122c900(_QWORD);
 void __attribute__((noreturn)) std_vector_throw_length_error_122f7a0(void);
-__int64 GameHr_1232400(_QWORD, _QWORD, _QWORD);
+__int64 Impl_1232400_hr(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1233a00(_QWORD);
 __int64 GameHr_1234210(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1234e60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -278,8 +278,7 @@ void AIThink_1219100(__int64);
 void GameHr_1233be0(__int64**, int, int, int, int);
 void GameHr_1233f00(__int64**, int, int, int);
 void GameHr_963d60();
-void GameRoutine_1232400_alt1(_QWORD*, __int64,
-                              __int64) __asm__("GameHr_1232400");
+void Impl_1232400_rt_alt1(_QWORD*, __int64, __int64) __asm__("Impl_1232400_hr");
 void GameRoutine_65d6c0_alt1(_QWORD*) __asm__("GameHr_65d6c0");
 void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");

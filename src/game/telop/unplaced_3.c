@@ -37,11 +37,11 @@ __int64 EmbeddedImage_1889fc0(__int64, _BYTE*);
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameHr_1748c20(_QWORD*, _QWORD*, __int64*, __int64, __int64, __int64,
-                       __int64, __int64);
+__int64 TelopLevelUp_1748c20(_QWORD*, _QWORD*, __int64*, __int64, __int64,
+                             __int64, __int64, __int64);
 __int64 GameHr_1841190(__int64, unsigned __int8);
 __int64 GameHr_1841470(__int64, unsigned __int8);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_6c2b50(__int64);
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameHr_93f040(__int64 result, __int64, int);
@@ -2451,7 +2451,8 @@ __int64 game_telop_175e8f0(__int64 a1, unsigned __int8* a2, __int64* a3)
         v27 = (char*)(v21 + 273);
       }
       strcpy(v27, "Layout/Common.arc");
-      GameRoutine_60a020(v21 + 296, "Common_TlpEventLocation");
+      fw_text_String_Assign_terminated_text(v21 + 296,
+                                            "Common_TlpEventLocation");
       if (v19 != &GameData_2263bf0) {
         v28 = *(unsigned __int8*)v19;
         if ((GameData_2263bf0 & 1) != 0) {

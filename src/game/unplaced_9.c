@@ -29,8 +29,8 @@ __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 _Z15GameStub_55c140v(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_5bd950v(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_5c02b0v(_QWORD, _QWORD);
-__int64 GameHr_5cc370(__int64, _QWORD*, unsigned int, __int64, __int64,
-                      __int64);
+__int64 StripeSystem_5cc370(__int64, _QWORD*, unsigned int, __int64, __int64,
+                            __int64);
 __int64 GameHr_5cccc0(_QWORD*, __int64, __int64, __int64, __int64, __int64);
 __int64 game_5de630(int*, _QWORD*, __int64);
 __int64 _Z15GameStub_5de740v(_QWORD);
@@ -1483,8 +1483,8 @@ void Cursor_730b20(__int64, int, int);
 void game_5c2180(float, float, __int64, float32x4_t*, __int64, float32x4_t*,
                  float*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_670440();
-void __attribute__((noreturn)) GameRoutine_670c40(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_670440();
+void __attribute__((noreturn)) std_vector_throw_length_error_670c40(void);
 void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn)) String_60a230(void);
 void game_5bc1d0_alt1(__int64, __int64, int) __asm__("game_5bc1d0");
@@ -1598,7 +1598,7 @@ void game_5c1c50(__int64 a1, float32x2_t* a2, float32x4_t* a3, __int64 a4,
                  float* a5, __int64 a6, int a7, float32x4_t* a8, float a9,
                  float32x4_t* a10);
 __int64 game_unnamed_d2fa10(__int64 result, __int64);
-__int64 GameRoutine_1a0a550_alt1();
+__int64 plt_powf_alt1();
 extern _UNKNOWN* GameData_1f50948;
 __int64 _Z15GameStub_7bafd0v();
 extern __int64 (*GameData_212c848[2])();
@@ -13509,7 +13509,7 @@ __int64 game_66ed20(__int64 a1, __int64 a2, __int64 a3, int* a4,
                ((__int64)(*(_QWORD*)(a1 + 176) - (_QWORD)v13) >> 3)) {
     if (a5 > 0x2E8BA2E8BA2E8BALL) {
     LABEL_64:
-      GameRoutine_670440();
+      std_vector_throw_length_error_670440();
     }
     v14 = *(char**)(a1 + 168);
     v15 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -14025,7 +14025,7 @@ __attribute__((swiftcall)) void game_670240(PSEUDO_X8 x8_, __int64 result,
   if (a3 != 0) {
     v5 = a3;
     if (a3 >> 58 != 0) {
-      GameRoutine_670c40();
+      std_vector_throw_length_error_670c40();
     }
     v6 = (_QWORD*)result;
     v7 = a3 << 6;

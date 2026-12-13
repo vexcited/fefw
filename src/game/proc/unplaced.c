@@ -17,7 +17,7 @@ _ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_115ProcGmapGateSeqENS2_5Lab
 
 __int64 GameHr_14c4fc0();
 
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 
 __int64 Impl_1326420(_QWORD);
 
@@ -447,14 +447,15 @@ void game_proc_104cf00(__int64 a1, __n128 a2)
   if ((GameData_2216820 & 0x800000) != 0) {
     v10 = "MID_CmdBtl_RestartBattle_Annotation";
   LABEL_18:
-    GameRoutine_60a020((__int64)&v26_.v26, v10);
+    fw_text_String_Assign_terminated_text((__int64)&v26_.v26, v10);
     goto LABEL_19;
   }
   if ((GameData_2216820 & 0x400000) != 0) {
     if (game_GameModeData_instance_ != 0 &&
         *(_BYTE*)(game_GameModeData_instance_ + 12) == 1) {
-      GameRoutine_60a020((__int64)&v26_.v26,
-                         "MID_CmdBtl_RestartBattle_GmapClassic_Annotation");
+      fw_text_String_Assign_terminated_text(
+          (__int64)&v26_.v26,
+          "MID_CmdBtl_RestartBattle_GmapClassic_Annotation");
       v8 = a1;
       v25 = "MID_CmdBtl_RestartBattle_Confirm";
       v23_.v24 = v23_.v23;

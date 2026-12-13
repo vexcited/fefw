@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void game_113b050(PSEUDO_X8, const char*);
 __int64 GameHr_156ca00(__int64, const char*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -56,8 +56,8 @@ _QWORD* game_talk_112ff80(__int64 a1, const char* a2, const char* a3,
   *(_QWORD*)(v12 + 72) = 0;
   *(_QWORD*)(v12 + 48) = 0;
   *(_QWORD*)(v12 + 24) = 0;
-  GameRoutine_60a020(v12, a2);
-  GameRoutine_60a020(v12 + 24, a3);
+  fw_text_String_Assign_terminated_text(v12, a2);
+  fw_text_String_Assign_terminated_text(v12 + 24, a3);
   v13 = a4;
   v14 = (__int64*)v11;
   GameHr_156ca00(v12 + 48, v13);

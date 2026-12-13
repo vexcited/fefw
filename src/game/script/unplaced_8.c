@@ -87,7 +87,7 @@ void GameHr_15f2260(__int64);
 void Se_80e330(__int64, const char*);
 void StateMoveTo_d42860(__int64*, __int64*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_df5ca0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void game_hub_d799f0(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -881,7 +881,7 @@ void game_script_df5280(_QWORD* a1, __int64* a2, double a3)
     v26 = ((__int64)v21 - v24) >> 4;
     v27 = v26 + 1;
     if ((unsigned __int64)(v26 + 1) >> 60 != 0) {
-      GameRoutine_df5ca0();
+      std_vector_throw_length_error();
     }
     v28 = v22 - v24;
     if (v28 >> 3 > v27) {

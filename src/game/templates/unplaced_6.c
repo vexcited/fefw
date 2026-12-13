@@ -114,7 +114,7 @@ __int64 GameHr_867800(_QWORD);
 
 __int64 GameHr_876ce0(__int64);
 
-__int64 GameHr_89b540(_QWORD);
+__int64 TransporterConst_89b540(_QWORD);
 
 __int64 GameHr_8aa240(__int64);
 
@@ -1054,14 +1054,14 @@ void game_templates_668d80()
     *(_QWORD*)v105 = v106 + 2;
     *(_QWORD*)(v105 + 8) = 0;
     *(_DWORD*)(v105 + 64) = 1065353216;
-    GameHr_89b540(v105);
+    TransporterConst_89b540(v105);
     v101[2] = (__int64*)v105;
     v107 = GameData_212d808[0] + 17;
     *v101 = GameData_212d808[0] + 2;
     v101[1] = v107;
     *game_map_history_g_transporter_ptr[0] = (__int64)v101;
     *(_QWORD*)game_TransporterConst_List_instance__ptr[0] = v101 + 1;
-    v108 = GameHr_89b540(v105);
+    v108 = TransporterConst_89b540(v105);
     GameHr_9ad560(v108);
     v109 = fw_memory_HeapManager_Allocate(*v7, 304, 16, 0);
     GameHr_130d670(v109);

@@ -48,7 +48,7 @@ extern __int64 GameData_224b6b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void Registration_a5aca0(__int64);
-void __attribute__((noreturn)) GameRoutine_14a3c30(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void game_156c5d0(__int64, __int64, char, __n128);
@@ -861,7 +861,7 @@ __int64 game_14a3260(__int64 result, char a2)
         v41 = (__int64)(v28 - v26) >> 4;
         v42 = v41 + 1;
         if ((unsigned __int64)(v41 + 1) >> 60 != 0) {
-          GameRoutine_14a3c30(v29);
+          std_vector_throw_length_error(v29);
         }
         if (v37 >> 3 > v42) {
           v42 = v37 >> 3;

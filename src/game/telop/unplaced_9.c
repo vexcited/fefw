@@ -9,7 +9,7 @@ __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
                        float);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 __int64 Registration_a51f10(__int64, unsigned int, const char*);
 __int64 TextBoxEx_188ab20(__int64 result, const char*);
@@ -283,7 +283,7 @@ __int64 game_telop_1380b90(__int64 a1)
     else {
       v21 = *v18;
     }
-    GameRoutine_60a020(v11 + 14704, v21);
+    fw_text_String_Assign_terminated_text(v11 + 14704, v21);
     if ((v52_.v52 & 1) != 0 && v52_.v54 != nullptr) {
       v22 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

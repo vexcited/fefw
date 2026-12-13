@@ -517,7 +517,7 @@ extern int GameData_225e550;
 float ui_LayoutAccessor_GetPaneSize(__int64*, __int64);
 void Dialog_1648c60(__int64);
 void ui_control_18855c0(_QWORD*, _QWORD*);
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void game_gameui_157a1e0(__int64*, __int64, unsigned __int8, char, char, char,
                          char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -1729,7 +1729,7 @@ __int64 game_menu_166ed90()
   }
   if (0xAAAAAAAAAAAAAAABLL * (v150 >> 3) > 0xAAAAAAAAAAAAAAALL) {
   LABEL_72:
-    GameRoutine_64aa00();
+    std_vector_throw_length_error();
   }
   v151 = (__int64*)fw_memory_HeapManager_Allocate(*v0, v150, 16, 0);
   GameData_225e308 = (__int64)v151;

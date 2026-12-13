@@ -8,7 +8,7 @@ _QWORD* ui_LayoutAccessor_Setup_155dda0(_QWORD*, _QWORD*);
 __attribute__((swiftcall)) void GameHr_1366ac0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void MapBattleHUD_18c6be0(PSEUDO_X8, __int64);
 __int64 BattleSide_79e8e0(_QWORD*);
-__int64 GameHr_17c3f40(__int64, __int64);
+__int64 CmdBtlCombatWindow_fn_17c3f40(__int64, __int64);
 __int64 GameHr_18c6e70(__int64, __int64, __int64*, char, char);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
@@ -233,7 +233,7 @@ __int64 game_map_18357c0(__int64 a1, char a2, char a3)
         v13 = "Info_Combat_PlayerOnly";
         goto LABEL_57;
       }
-      GameHr_17c3f40((__int64)&v28_.v28, v5 + 16);
+      CmdBtlCombatWindow_fn_17c3f40((__int64)&v28_.v28, v5 + 16);
       if ((BattleSide_79e8e0(&v28_.v28) & 1) != 0) {
         v24 = *(unsigned int*)(v28_.v29 + 11256);
         if ((_DWORD)v24 != 0) {
@@ -275,7 +275,7 @@ __int64 game_map_18357c0(__int64 a1, char a2, char a3)
                                               (a3 & 1) == 0);
     }
   LABEL_20:
-    GameHr_17c3f40((__int64)&v28_.v28, v5 + 16);
+    CmdBtlCombatWindow_fn_17c3f40((__int64)&v28_.v28, v5 + 16);
     v15 = v28_.v30;
     if (v28_.v30 != 0 && *(_QWORD*)(v28_.v30 + 392) != 0) {
       goto LABEL_24;

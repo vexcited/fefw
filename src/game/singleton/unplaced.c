@@ -9,7 +9,7 @@ extern __int64 GameData_21d96b8;
 extern __int64 GameData_220b6f0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_d28710();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_singleton_d28340();
 
@@ -81,7 +81,7 @@ void game_singleton_d28340()
           v13 = ((__int64)v4 - v3) >> 5;
           v14 = v13 + 1;
           if ((unsigned __int64)(v13 + 1) >> 59 != 0) {
-            GameRoutine_d28710();
+            std_vector_throw_length_error();
           }
           v26 = v11;
           if ((__int64)(v5 - v3) >> 4 > v14) {

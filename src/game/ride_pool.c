@@ -67,7 +67,7 @@ extern char GameData_21f42c0;
 extern int GameData_21f42c4;
 __attribute__((swiftcall)) void game_93c6a0(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
                                             _QWORD);
-unsigned __int8* GameHr_932ec0(unsigned __int8* result, __int64);
+unsigned __int8* RidePool_932ec0_hr(unsigned __int8* result, __int64);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 RidePool_93bb80_alt1(__int64 a1) __asm__("RidePool_93bb80");
@@ -1415,7 +1415,7 @@ __int64 RidePool_93d360(__int64 a1, __int64 a2)
       *(_DWORD*)(a2 + 20) = v10 + 1;
       *(_BYTE*)(*(_QWORD*)(a2 + 8) + v10) = 0;
       do {
-        GameHr_932ec0((unsigned __int8*)(*(_QWORD*)(a1 + 120) + v9), a2);
+        RidePool_932ec0_hr((unsigned __int8*)(*(_QWORD*)(a1 + 120) + v9), a2);
         --v8;
         v9 += 64;
       } while (v8 != 0);

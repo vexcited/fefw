@@ -5,8 +5,8 @@
 __int64 BasicMenuCursor_16e0c00_rt(_QWORD, _QWORD);
 __int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 game_menu_anonymous_FacilityTempleMenuItem_CheckVisible(int);
-__int64 GameRoutine_820d50(_QWORD);
-__int64 GameRoutine_821090(_QWORD);
+__int64 Signal_Shoot_820d50(_QWORD);
+__int64 Signal_Shoot_821090(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);

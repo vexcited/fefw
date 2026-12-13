@@ -15,8 +15,8 @@ __int64 CharacterInputPlayer_da9a80(__int64 result, __int64 a2);
 _QWORD* CharacterInputPlayer_da9c00(_QWORD* result, __int64 a2);
 _QWORD* CharacterInputPlayer_da9d60(_QWORD* result, __int64 a2);
 _QWORD* CharacterInputPlayer_da9ec0(_QWORD* result, __int64 a2);
-__int64 GameHr_dabe80(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_dac0a0(_QWORD, _QWORD, _QWORD);
+__int64 CharacterInputPlayer_dabe80_hr(_QWORD, _QWORD, _QWORD);
+__int64 CharacterInputPlayer_dac0a0_hr(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_dac2c0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fdc498[])();
@@ -48,10 +48,10 @@ __int64 CharacterInputPlayer_d4f230(__int64 a1);
 __int64
 game_zview_CharacterInputPlayer_CharacterInputPlayer_lambda0_Invoke(__int64 a1,
                                                                     _DWORD* a2);
-__int64 GameRoutine_dabe80_alt1(__int64*, _QWORD*,
-                                __int64) __asm__("GameHr_dabe80");
-__int64 GameRoutine_dac0a0_alt1(__int64*, _QWORD*,
-                                __int64) __asm__("GameHr_dac0a0");
+__int64 CharacterInputPlayer_dabe80_rt_alt1(__int64*, _QWORD*, __int64) __asm__(
+    "CharacterInputPlayer_dabe80_hr");
+__int64 CharacterInputPlayer_dac0a0_rt_alt1(__int64*, _QWORD*, __int64) __asm__(
+    "CharacterInputPlayer_dac0a0_hr");
 __int64 GameRoutine_dac2c0_alt1(__int64*, _QWORD*,
                                 __int64) __asm__("GameHr_dac2c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -150,7 +150,8 @@ _QWORD* game_zview_CharacterInputPlayer_CharacterInputPlayer(__int64 a1,
   v7 = v6[40];
   v8 = (__int64*)v6[29];
   if ((unsigned __int64)v8 >= v6[30]) {
-    v11 = GameRoutine_dabe80_alt1(v6 + 28, v6 + 40, (__int64)v35_.v35);
+    v11 = CharacterInputPlayer_dabe80_rt_alt1(v6 + 28, v6 + 40,
+                                              (__int64)v35_.v35);
   }
   else {
     *v8 = v7;
@@ -193,7 +194,8 @@ LABEL_17:
   v16 = v6[33];
   v33_.v34 = v33_.v33;
   if ((unsigned __int64)v17 >= v16) {
-    v19 = GameRoutine_dac0a0_alt1(v6 + 31, v6 + 41, (__int64)v33_.v33);
+    v19 = CharacterInputPlayer_dac0a0_rt_alt1(v6 + 31, v6 + 41,
+                                              (__int64)v33_.v33);
   }
   else {
     *v17 = v15;

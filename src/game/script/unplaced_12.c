@@ -5,12 +5,12 @@
 __int64* GameHr_eabe20(__int64* result, __int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fee6a0[3])();
 extern __int64 (*decltype_c81af0_ptr_1fee688[6])();
 extern __int64 GameData_212d240;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_c8c1e0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void game_f86460(__int64, int, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_script_ed45e0(unsigned __int8* a1, unsigned __int8* a2,
@@ -119,7 +119,7 @@ void game_script_ed45e0(unsigned __int8* a1, unsigned __int8* a2,
   else {
     v13 = v11;
   }
-  GameRoutine_60a060((char*)&v54_.v54, v13, v12);
+  fw_text_String_Assign_explicit_length((char*)&v54_.v54, v13, v12);
   v14 = *a2;
   if ((v14 & 1) != 0) {
     v15 = *((_QWORD*)a2 + 1);
@@ -133,7 +133,7 @@ void game_script_ed45e0(unsigned __int8* a1, unsigned __int8* a2,
   else {
     v16 = (__int64)(a2 + 1);
   }
-  GameRoutine_60a060((char*)&v60_.v60, v16, v15);
+  fw_text_String_Assign_explicit_length((char*)&v60_.v60, v16, v15);
   v17 = *a3;
   if ((v17 & 1) != 0) {
     v18 = *((_QWORD*)a3 + 1);
@@ -147,7 +147,7 @@ void game_script_ed45e0(unsigned __int8* a1, unsigned __int8* a2,
   else {
     v19 = (__int64)(a3 + 1);
   }
-  GameRoutine_60a060((char*)&v63_.v63, v19, v18);
+  fw_text_String_Assign_explicit_length((char*)&v63_.v63, v19, v18);
   if (&v57_.v57 != a4) {
     GameHr_eabe20(&v57_.v57, *a4, a4[1], (a4[1] - *a4) >> 5);
   }
@@ -171,7 +171,7 @@ void game_script_ed45e0(unsigned __int8* a1, unsigned __int8* a2,
   v45_.v47 = 0;
   if (v57_.v58 != v57_.v57) {
     if (v25 < 0) {
-      GameRoutine_c8c1e0();
+      std_vector_throw_length_error();
     }
     v26 = fw_memory_HeapManager_Allocate(*v21, v57_.v58 - v57_.v57, 16, 0);
     v45_.v47 = v26;

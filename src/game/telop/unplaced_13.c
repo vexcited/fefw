@@ -9,7 +9,7 @@ _QWORD* Se_80e330(__int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 strlen_plt(_QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
@@ -482,7 +482,7 @@ LABEL_72:
       v57 = "MID_Sys_SearchAction_Start";
     }
   }
-  GameRoutine_60a020((__int64)&v67_.v67, (__int64)v57);
+  fw_text_String_Assign_terminated_text((__int64)&v67_.v67, (__int64)v57);
 LABEL_85:
   if ((*(_BYTE*)v54 & 1) != 0) {
     if ((v67_.v67 & 1) != 0) {

@@ -26,7 +26,7 @@ void GameHr_1256480(__int64*, unsigned int*);
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj43EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
 void GameSubquestData_1269cc0(__int64, unsigned __int64*, __int64*, __int64*);
-void __attribute__((noreturn)) GameRoutine_1265540();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -713,7 +713,7 @@ LABEL_89:
           v111 = v110 + 1;
           if ((unsigned __int64)(v110 + 1) >> 61 != 0) {
           LABEL_187:
-            GameRoutine_1265540();
+            std_vector_throw_length_error();
           }
           v112 = v106 - v108;
           if (v112 >> 2 > v111) {

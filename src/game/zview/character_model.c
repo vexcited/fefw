@@ -90,7 +90,7 @@ __int64 GameHr_10cbe60(__int64 result);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 memory_a19f00(__int64 result, __int64);
 __int64 GameHr_d18da0(__int64 result);
-__int64 GameHr_d19c40(_QWORD*);
+__int64 CharacterModel_d19c40_hr(_QWORD*);
 __int64 GameHr_d2c6a0(__int64 result);
 __int64 GameHr_d2cec0(_QWORD);
 __int64 GameHr_d2d5e0(_QWORD);
@@ -2134,7 +2134,7 @@ __int64 CharacterModel_cf6940(__int64 a1)
     }
   }
   GameHr_10cbe60(*(_QWORD*)(a1 + 336));
-  GameHr_d19c40(*(_QWORD**)(a1 + 344));
+  CharacterModel_d19c40_hr(*(_QWORD**)(a1 + 344));
   v37 = *(_QWORD*)(a1 + 352);
   result = GameHr_10c0490(v37, 0x100000000LL);
   v39 = *(_QWORD*)(v37 + 8);

@@ -37,7 +37,7 @@ __int64* game_UnitPool_Get(_BYTE*);
 __int64 AIThink_121a250();
 __int64 AIThink_121b950();
 __int64 CharacterBuilder_1084a50(__int64, _BYTE*);
-__int64 GameHr_11985f0();
+__int64 Hub_11985f0();
 __int64 GameHr_11f2b00(__int64, __int64, unsigned int);
 __int64 GameHr_16ae780(__int64, __int64, __int16*);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
@@ -3630,7 +3630,7 @@ void game_1197100(_QWORD* a1)
           (__int64)(a1 + 9), f_.v66, (__int64**)&f_.v67);
   f_.v69 = (__int64**)&f_.v67;
   f_.v67 = GameData_2015050;
-  f_.v68 = GameHr_11985f0;
+  f_.v68 = Hub_11985f0;
   _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj36EEEEE4swapB8nn210108ERS7_(
       &f_.v67, v28 + 6);
   if (f_.v69 == (__int64**)&f_.v67) {

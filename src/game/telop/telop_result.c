@@ -200,7 +200,7 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void TelopResult_175fce0(__int64 a1);
 
 extern _UNKNOWN GameData_1bff24c;
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text_60a020(__int64, const char*);
 __int64* LayoutAccessor_155fbe0_alt2(__int64*, const char*);
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 __int64 LayoutAccessor_1562cf0_alt3(__int64 result, const char*);
@@ -1596,7 +1596,8 @@ void TelopResult_1761ec0(__int64 a1, int a2, int a3, char a4)
       }
       LOBYTE(v35_.v35[0]) = 24;
       strcpy((char*)v35_.v35 + 1, "Type_Judge01");
-      GameRoutine_60a020((__int64)v33_.v33, "MID_Sys_Result_Headline_Good");
+      fw_text_String_Assign_terminated_text_60a020(
+          (__int64)v33_.v33, "MID_Sys_Result_Headline_Good");
       DWORD2(v31_.v31) = 825255271;
       LOBYTE(v31_.v31) = 22;
       v10 = "In_Judege01";
@@ -1604,7 +1605,8 @@ void TelopResult_1761ec0(__int64 a1, int a2, int a3, char a4)
     else {
       LOBYTE(v35_.v35[0]) = 24;
       strcpy((char*)v35_.v35 + 1, "Type_Judge00");
-      GameRoutine_60a020((__int64)v33_.v33, "MID_Sys_Result_Headline_Bad");
+      fw_text_String_Assign_terminated_text_60a020(
+          (__int64)v33_.v33, "MID_Sys_Result_Headline_Bad");
       DWORD2(v31_.v31) = 808478055;
       LOBYTE(v31_.v31) = 22;
       v10 = "In_Judege00";
@@ -1613,7 +1615,8 @@ void TelopResult_1761ec0(__int64 a1, int a2, int a3, char a4)
   else if (a2 == 2) {
     LOBYTE(v35_.v35[0]) = 24;
     strcpy((char*)v35_.v35 + 1, "Type_Judge02");
-    GameRoutine_60a020((__int64)v33_.v33, "MID_Sys_Result_Headline_Great");
+    fw_text_String_Assign_terminated_text_60a020(
+        (__int64)v33_.v33, "MID_Sys_Result_Headline_Great");
     DWORD2(v31_.v31) = 842032487;
     LOBYTE(v31_.v31) = 22;
     v10 = "In_Judege02";
@@ -1624,7 +1627,8 @@ void TelopResult_1761ec0(__int64 a1, int a2, int a3, char a4)
     }
     LOBYTE(v35_.v35[0]) = 24;
     strcpy((char*)v35_.v35 + 1, "Type_Judge03");
-    GameRoutine_60a020((__int64)v33_.v33, "MID_Sys_Result_Headline_Perfect");
+    fw_text_String_Assign_terminated_text_60a020(
+        (__int64)v33_.v33, "MID_Sys_Result_Headline_Perfect");
     DWORD2(v31_.v31) = 858809703;
     LOBYTE(v31_.v31) = 22;
     v10 = "In_Judege03";
@@ -2112,7 +2116,7 @@ __int64 TelopResult_1762ef0(__int64 a1, __int64 a2)
     else {
       v10 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020(v8 + 14704, v10);
+    fw_text_String_Assign_terminated_text_60a020(v8 + 14704, v10);
     TextBoxEx_188ab20_alt2(v6, "MID_Sys_Result_Msg_GetReward");
     TextBoxEx_188aa00_alt2((void*)(&v14_.v14), v6, 0);
     result = v14_.v15;
@@ -2296,7 +2300,8 @@ void TelopResult_1763490(__int64* a1, const char* a2, __int64 a3)
     else {
       v13 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14728, v13);
+    fw_text_String_Assign_terminated_text_60a020(
+        *msg_MessageManager_instance__ptr[0] + 14728, v13);
     v14 = *(unsigned __int8*)(a3 + 250);
     if (v14 == 46) {
       v15 = "MID_Sys_Singular_BlazeSkill";
@@ -2351,7 +2356,7 @@ void TelopResult_1763490(__int64* a1, const char* a2, __int64 a3)
     else {
       v21 = *v12;
     }
-    GameRoutine_60a020(v18 + 14704, v21);
+    fw_text_String_Assign_terminated_text_60a020(v18 + 14704, v21);
     TextBoxEx_188ab20_alt2(v6, "MID_Sys_Result_Msg_Acquired");
   LABEL_43:
     if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),

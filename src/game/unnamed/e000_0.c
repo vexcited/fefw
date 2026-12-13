@@ -214,10 +214,12 @@ __int64 GameRoutine_5fc450_alt1(__int64 result) __asm__("GameHr_5fc450");
 __int64 GameRoutine_5fe310_alt1(__int64, _QWORD*,
                                 __int64) __asm__("GameHr_5fe310");
 __int64 GameRoutine_5fe3f0_alt1(_QWORD*) __asm__("GameHr_5fe3f0");
-__int64 GameRoutine_6063a0_alt1(__int64, __int64*, __int64, _QWORD*, __int64,
-                                __int64) __asm__("game_6063a0");
-__int64 GameRoutine_606510_alt1(__int64, __int64,
-                                unsigned __int8*) __asm__("game_606510");
+__int64 RenderTargetTextureInfo_6063a0_alt1(__int64, __int64*, __int64, _QWORD*,
+                                            __int64,
+                                            __int64) __asm__("game_6063a0");
+__int64
+RenderTargetTextureInfo_606510_alt1(__int64, __int64,
+                                    unsigned __int8*) __asm__("game_606510");
 __int64 TargetFile_a392e0_rt_alt1(__int64, __int64,
                                   ...) __asm__("TargetFile_a392e0");
 __int64 GameRoutine_f6360_alt1(int*, _QWORD*) __asm__("GameHr_f6360");
@@ -3864,7 +3866,8 @@ LABEL_123:
     memset(v113, 0, v111);
     _Z15GameStub_5fe410v(a4);
     v114 = a4;
-    GameRoutine_6063a0_alt1(v12 + 7256, a2, (__int64)v218, a4, a5, a6);
+    RenderTargetTextureInfo_6063a0_alt1(v12 + 7256, a2, (__int64)v218, a4, a5,
+                                        a6);
     v115 = v164;
   }
   else {
@@ -3889,9 +3892,9 @@ LABEL_123:
     v219_.v219[2] = v111;
     GameRoutine_5fe310_alt1(v12 + 7544, a2, (__int64)v219_.v219);
     v114 = (_QWORD*)(v12 + 7544);
-    GameRoutine_6063a0_alt1(v12 + 7256, a2, (__int64)v218,
-                            (_QWORD*)(v12 + 7544), 0,
-                            (unsigned int)(v100 * v99));
+    RenderTargetTextureInfo_6063a0_alt1(v12 + 7256, a2, (__int64)v218,
+                                        (_QWORD*)(v12 + 7544), 0,
+                                        (unsigned int)(v100 * v99));
     v112 = 0;
   }
   *(_QWORD*)(v12 + 7832) = v114;
@@ -3905,8 +3908,8 @@ LABEL_123:
   *(_QWORD*)((char*)v219_.v219 + 4) = 0x201010100000201LL;
   LOBYTE(v219_.v219[0]) = 1;
   v219_.v222 = v12 + 7256;
-  GameRoutine_606510_alt1(v12 + 7472, (__int64)a2,
-                          (unsigned __int8*)v219_.v219);
+  RenderTargetTextureInfo_606510_alt1(v12 + 7472, (__int64)a2,
+                                      (unsigned __int8*)v219_.v219);
   result = nn_font_565760_rt_alt1(
       v12 + 48, *(__int64 (**)(__int64, __int64, __int64, __int64))(v115 + 8),
       *(_QWORD*)(v115 + 16), *(unsigned int*)(v163 + 156));

@@ -43,7 +43,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 BasicMenu_16dd280(_QWORD*);
 __int64 GameHr_167f810(__int64, int, __int64, __int64, int, __int64);
-__int64 GameHr_1848fe0(__int64);
+__int64 ProcQuestBoard_1848fe0_hr(__int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -73,7 +73,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 extern __int64 GameData_20e4358;
 extern __int64* GameData_212e008[9];
-__int64 GameHr_1848fe0_alt1(__int64 a1);
+__int64 ProcQuestBoard_1848fe0_hr_alt1(__int64 a1);
 __int64 game_gameui_15d4ba0_rt_alt1(__int64, __int64*, char, unsigned __int8,
                                     char) __asm__("game_gameui_15d4ba0");
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -399,7 +399,7 @@ __int64 game_menu_anonymous_ProcQuestBoard_ShowMap(__int64 a1)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     return 13;
   }
-  GameHr_1848fe0(a1),
+  ProcQuestBoard_1848fe0_hr(a1),
       v16 = COERCE_AS(__typeof__(v16),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   return 13;
@@ -603,7 +603,7 @@ __int64 ProcQuestBoard_1848600(__int64* a1)
     __int64 v19;
   } v18_;
 
-  GameHr_1848fe0_alt1((__int64)a1);
+  ProcQuestBoard_1848fe0_hr_alt1((__int64)a1);
   v2 = a1[42];
   if (v2 != 0) {
     v3 = __dynamic_cast(v2, GameData_212e008[0], &GameData_20e4358, 0);

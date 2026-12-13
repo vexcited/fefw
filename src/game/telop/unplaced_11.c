@@ -39,7 +39,7 @@ int strcmp_plt(const char*, const char*);
 void* game_97b2f0(__int64);
 void game_156c5d0(__int64, __int64, char);
 void TelopBattleExp_1743280(__int64);
-void __attribute__((noreturn)) GameRoutine_1745d60();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void nn_vfx_bc6f60(__int64, __int64);
 void game_telop_1742640(__int64 a1);
@@ -445,7 +445,7 @@ LABEL_19:
       v50 = &v45[-v49];
       v51 = (__int64)&v45[-v49 + 1];
       if (v51 < 0) {
-        GameRoutine_1745d60();
+        std_vector_throw_length_error();
       }
       v52 = v46 - v49;
       f_.v150 = v21;

@@ -8,7 +8,7 @@ __attribute__((swiftcall)) void Layout_1363f00(PSEUDO_X8, __int64, __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 LayoutEx_579180(__int64);
 __int64 LayoutEx_5791a0(__int64);

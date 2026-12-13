@@ -104,7 +104,7 @@ __int64 GameHr_1562680_alt1(__int64 result, const char*,
 __int64 GameHr_1651170(__int64);
 __int64 GameHr_1696020();
 __int64 GameHr_17b8bd0(__int64 result);
-__int64 GameHr_7e74e0(__int64);
+__int64 AssetTableFile_7e74e0(__int64);
 __int64 GameHr_1035980(__int64 result, __int64);
 __int64 game_111c720(unsigned __int8*);
 __int64 GameHr_1553130(__int64 result);
@@ -1273,11 +1273,11 @@ void LayoutAccessor_1562060(__int64*, const char*, const char*);
 void NpcIconList_Unknown4(__int64, __int64, int*, __int64, __int64);
 void QuestIconList_Unknown3(_QWORD*, __int64, int*);
 void QuestIconList_Unknown4(__int64, __int64, int*, float*, __int64);
-void __attribute__((noreturn)) GameRoutine_18f46f0();
-void __attribute__((noreturn)) GameRoutine_18f4900();
-void __attribute__((noreturn)) GameRoutine_18f4920();
-void __attribute__((noreturn)) GameRoutine_191f6c0();
-void __attribute__((noreturn)) GameRoutine_191f6e0();
+void __attribute__((noreturn)) std_vector_throw_length_error_18f46f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_18f4900();
+void __attribute__((noreturn)) std_vector_throw_length_error_18f4920();
+void __attribute__((noreturn)) std_vector_throw_length_error_191f6c0();
+void __attribute__((noreturn)) std_vector_throw_length_error_191f6e0();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __attribute__((noreturn)) String_60a1d0();
@@ -1371,7 +1371,7 @@ void game_191f280(__int64 a1, __int64 a2);
 _QWORD* game_19209f0(_QWORD* result, int* a2, _QWORD* a3);
 void game_1922c00(__int64 a1, unsigned __int8* a2);
 __int64 GameHr_14a1520(__int64*, char);
-__int64 GameHr_155cda0(__int64 result, const char*, const char*);
+__int64 LayoutAccessor_155cda0_hr(__int64 result, const char*, const char*);
 __int64 GameHr_ffccc0(int, __int64);
 __int64 game_ffc660(unsigned int, const char*);
 __int64 game_gameui_1597ab0(__int64, unsigned int, const char*, __int64, char);
@@ -13097,7 +13097,7 @@ LABEL_7:
           v17 = v13 - v16;
           v18 = 0x4EC4EC4EC4EC4EC5LL * ((__int64)(v13 - v16) >> 4) + 1;
           if (v18 > 0x13B13B13B13B13BLL) {
-            GameRoutine_18f46f0();
+            std_vector_throw_length_error_18f46f0();
           }
           v19 = 0x4EC4EC4EC4EC4EC5LL * ((__int64)(v14 - v16) >> 4);
           if (2 * v19 > v18) {
@@ -15880,7 +15880,7 @@ LABEL_158:
                 v318 = *(__int64**)(a1 + 784);
                 v319 = ((__int64)(v312 - (_QWORD)v318) >> 5) + 1;
                 if (v319 >> 59 != 0) {
-                  GameRoutine_18f4920(),
+                  std_vector_throw_length_error_18f4920(),
                       v472 = COERCE_AS(__typeof__(v472),
                                        PSEUDO_REGISTER(double, "d0", "=w"));
                 }
@@ -15917,7 +15917,7 @@ LABEL_158:
                 if (v323 != 0) {
                   if ((v323 & 0x8000000000000000LL) != 0) {
                   LABEL_980:
-                    GameRoutine_18f4900(),
+                    std_vector_throw_length_error_18f4900(),
                         v472 = COERCE_AS(__typeof__(v472),
                                          PSEUDO_REGISTER(double, "d0", "=w"));
                   }
@@ -18219,7 +18219,7 @@ void game_191d680(__int64 a1, char a2)
               v46 = (__int64)(v145 - v143) >> 5;
               v47 = v46 + 1;
               if ((unsigned __int64)(v46 + 1) >> 59 != 0) {
-                GameRoutine_191f6c0();
+                std_vector_throw_length_error_191f6c0();
               }
               if ((__int64)(v144 - v143) >> 4 > v47) {
                 v47 = (__int64)(v144 - v143) >> 4;
@@ -18675,7 +18675,7 @@ void game_191d680(__int64 a1, char a2)
             v131 = v130 + 1;
             if ((unsigned __int64)(v130 + 1) >> 60 != 0) {
             LABEL_275:
-              GameRoutine_191f6e0();
+              std_vector_throw_length_error_191f6e0();
             }
             v132 = v89 - v128;
             if (v132 >> 3 > v131) {
@@ -18877,7 +18877,7 @@ void game_191f280(__int64 a1, __int64 a2)
     std___1___shared_weak_count___release_weak(v2);
     if (v7 != 0) {
       if (v3 != nullptr) {
-        v8 = GameHr_7e74e0(a2);
+        v8 = AssetTableFile_7e74e0(a2);
         v41_.v41[0] = 0;
         v41_.v41[1] = 0;
         v41_.v42 = 0;

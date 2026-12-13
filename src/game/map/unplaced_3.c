@@ -137,7 +137,7 @@ __int64 game_map_76ad80(__int64 a1, __int64 a2, int a3, char a4, const char* a5,
 void game_map_78a0a0(__int64 a1);
 
 __int64 Cursor_730ff0_alt1(__int64, __int128*) __asm__("Cursor_730ff0");
-__int64 GameHr_78e5d0(__int64);
+__int64 ProcMapSeqTargetSelect_78e5d0_hr(__int64);
 __int64 GameHr_84cf20(__int64, __int64, char);
 __int64 GameHr_8517e0(__int64 result, int*, __int64, char);
 __int64 game_19f3620(__int64, char);
@@ -2515,7 +2515,7 @@ void game_map_78a0a0(__int64 a1)
                   }
                 }
                 *(_DWORD*)(a1 + 272) = (unsigned __int8)*v191;
-                GameHr_78e5d0(a1),
+                ProcMapSeqTargetSelect_78e5d0_hr(a1),
                     v308 = COERCE_AS(
                         __typeof__(v308),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -2539,7 +2539,7 @@ void game_map_78a0a0(__int64 a1)
               LABEL_417:
                 if ((ProcMapSeqTargetSelect_78ece0(a1) & 1) == 0) {
                   *(_DWORD*)(a1 + 272) = v328;
-                  GameHr_78e5d0(a1),
+                  ProcMapSeqTargetSelect_78e5d0_hr(a1),
                       v308 = COERCE_AS(
                           __typeof__(v308),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -2581,7 +2581,7 @@ void game_map_78a0a0(__int64 a1)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
               *(_DWORD*)(a1 + 272) = v331;
             LABEL_410:
-              GameHr_78e5d0(a1),
+              ProcMapSeqTargetSelect_78e5d0_hr(a1),
                   v308 = COERCE_AS(
                       __typeof__(v308),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -2611,7 +2611,7 @@ void game_map_78a0a0(__int64 a1)
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             *(_DWORD*)(a1 + 276) = v331;
           LABEL_416:
-            GameHr_78e5d0(a1),
+            ProcMapSeqTargetSelect_78e5d0_hr(a1),
                 v308 =
                     COERCE_AS(__typeof__(v308),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

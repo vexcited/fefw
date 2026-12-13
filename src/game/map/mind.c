@@ -103,7 +103,7 @@ __int64
 CharacterBuilder_1084780_alt1(__int64) __asm__("CharacterBuilder_1084780");
 __int64 Cursor_734a80(__int64, __int64*);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
-__int64 GameHr_74b220(_QWORD*, __int64, unsigned int, unsigned int, int);
+__int64 Mind_74b220_hr(_QWORD*, __int64, unsigned int, unsigned int, int);
 __int64 MapUnitInfo_1828ef0_alt1(__int64 result,
                                  __int64) __asm__("MapUnitInfo_1828ef0");
 __int64 UnitActor_81a990(_QWORD);
@@ -3062,8 +3062,8 @@ __int64* Mind_747060(__int64 a1)
         (v9 = 0x100000000LL, (v6 = game_UnitSkillList_GetMaxValue(
                                   (_QWORD*)(v3 + 1744), &v9)) >= 1) &&
         (v7 = v6 & ~(v6 >> 31),
-         (GameHr_74b220(*(_QWORD**)GameData_212ce88[0], v3, *(char*)(v3 + 584),
-                        *(char*)(v3 + 585), v7) &
+         (Mind_74b220_hr(*(_QWORD**)GameData_212ce88[0], v3, *(char*)(v3 + 584),
+                         *(char*)(v3 + 585), v7) &
           1) != 0)) {
       *(_DWORD*)(a1 + 24) = *(char*)(v3 + 584);
       v8 = *(char*)(v3 + 585);

@@ -25,7 +25,7 @@ __int64 ProcGameOverMenu_Unknown57(__int64 result);
 __int64 ProcGameOverMenu_Unknown84(__int64 a1);
 bool ProcGameOverMenu_Unknown124(__int64 a1, long double a2);
 __int64 ProcGameOverMenu_Unknown132(__int64 result);
-__int64 GameHr_173afe0(_QWORD, _QWORD);
+__int64 ProcGameOverMenu_173afe0_hr(_QWORD, _QWORD);
 __int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 extern __int64 (*game_menu_anonymous_GameOverMenuItem_vtable)();
 extern __int64 (*game_menu_anonymous_RestartCheckpointMenuItem_vtable[])();
@@ -1444,7 +1444,7 @@ __int64 ProcGameOverMenu_173a540(__int64 a1, __int64 a2, unsigned int a3,
     LOBYTE(v8) = 0;
   }
   *(_BYTE*)(a1 + 148) = v8;
-  result = GameHr_173afe0(a3, a4);
+  result = ProcGameOverMenu_173afe0_hr(a3, a4);
   *(_BYTE*)(a1 + 81) = result & 1;
   *(_BYTE*)(a1 + 82) =
       *(_DWORD*)(game_GameRestartData_unknown_ + 368LL * a3 + 284) != 0;
@@ -1494,7 +1494,7 @@ __int64 ProcGameOverMenu_173a670(__int64 a1, __int64 a2, unsigned int a3,
   *(_DWORD*)(a1 + 168) = 0;
   *(_DWORD*)(a1 + 172) = a4;
   *(_QWORD*)a1 = game_menu_anonymous_RestartCheckpointMenuItem_vtable;
-  result = GameHr_173afe0(a3, a4);
+  result = ProcGameOverMenu_173afe0_hr(a3, a4);
   *(_BYTE*)(a1 + 81) = result & 1;
   if (a3 > 5 || ((1 << a3) & 0x2C) == 0) {
     *(_DWORD*)(a1 + 168) = 4;

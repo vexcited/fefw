@@ -9,7 +9,7 @@ __int64 GameHr_c8b5a0(__int64, unsigned int, __int64, unsigned int,
                       unsigned int, unsigned int, unsigned int);
 __int64 GameHr_78d0e0();
 __int64 GameHr_845bc0(__int64, __int64);
-__int64 GameHr_f098f0(__int64 result, __int64*, char);
+__int64 MapDrawManager_f098f0(__int64 result, __int64*, char);
 __int64 ProcMapSeqTargetSelect_78f500(__int64);
 __int64 Situation_7653d0();
 __int64 UnitActor_81ab40(__int64, float, float);
@@ -1025,7 +1025,7 @@ LABEL_30:
     }
     v24 = (unsigned int)(*(_DWORD*)(v22 + 32) - 5) < 2;
   }
-  return GameHr_f098f0(GameData_21cd120, v21, v24);
+  return MapDrawManager_f098f0(GameData_21cd120, v21, v24);
 }
 
 __int64 game_map_78c350(__int64 a1)

@@ -105,12 +105,11 @@ extern __int64* GameData_2130ad0[8];
 extern __int64 GameData_21ca2e8;
 extern __int64 GameData_21ca2f8;
 extern __int64 GameData_21cd120;
-void GameHr_123f1e0();
+void Impl_123f1e0_hr();
 void GameHr_963d60();
 __int64**
 GameRoutine_122c900_alt1(__int64** result) __asm__("GameRoutine_122c900");
-void GameRoutine_1232400_alt1(_QWORD*, __int64,
-                              __int64) __asm__("GameHr_1232400");
+void Impl_1232400_rt_alt1(_QWORD*, __int64, __int64) __asm__("Impl_1232400_hr");
 int* GameRoutine_74df60_alt1(int* result, __int64) __asm__("GameHr_74df60");
 __int64
 MapDrawManager_f09600_rt_alt1(__int64) __asm__("MapDrawManager_f09600_hr");
@@ -1864,7 +1863,7 @@ void Impl_122a7e0(__int64 a1, int a2)
     v96_.v97 = 0;
     v96_.v98 = 0;
     v96_.v96 = 0;
-    GameRoutine_1232400_alt1(
+    Impl_1232400_rt_alt1(
         &v96_.v96,
         *(_QWORD*)(v6 +
                    8LL * (unsigned int)(v15 - 100 * ((42949673 *
@@ -2032,7 +2031,7 @@ void Impl_122a7e0(__int64 a1, int a2)
       }
     }
     v72_.v89 = v28;
-    GameHr_123f1e0(),
+    Impl_123f1e0_hr(),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v41 = COERCE_AS(__typeof__(v41),

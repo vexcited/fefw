@@ -51,7 +51,8 @@ __int64 BasicMenu_16e1f40(__int64 result, __int64, __int64);
 extern __int64 (*GameData_2070048[])();
 __int64 game_menu_TutorialMenu_SortAndFilter(__int64 a1);
 __int64 BasicMenu_16dd8b0(__int64, int, int);
-__int64 GameHr_163e360(__int64 result, unsigned __int8*, __int64, char);
+__int64 TutorialMenu_163e360_hr(__int64 result, unsigned __int8*, __int64,
+                                char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -1305,8 +1306,8 @@ __int64 TutorialMenu_Unknown128(_QWORD* a1)
   }
   else {
   LABEL_204:
-    GameHr_163e360(v67, v66, (2 * __clz((unsigned __int64)&v66[-v67])) ^ 0x7E,
-                   1);
+    TutorialMenu_163e360_hr(
+        v67, v66, (2 * __clz((unsigned __int64)&v66[-v67])) ^ 0x7E, 1);
     v77 = a1[134];
     v66 = (unsigned __int8*)a1[133];
   }

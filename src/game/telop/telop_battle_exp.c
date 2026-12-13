@@ -43,7 +43,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 BlnPopup_19f25b0(_QWORD, long double);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameHr_174da00(_QWORD, _QWORD);
+__int64 TelopBattleExp_174da00_hr(_QWORD, _QWORD);
 __int64 GameHr_174dbb0(_QWORD, _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 GaugeUtil_1750310(_QWORD, _QWORD);
@@ -1808,7 +1808,7 @@ __int64 TelopBattleExp_Unknown2(__int64 a1)
     v31 = *(_QWORD*)(a1 + 1336);
     while (v30 != v31) {
       if (((**(__int64 (***)(__int64))v30)(v30) & 1) != 0) {
-        v32 = GameHr_174da00(v30, 1);
+        v32 = TelopBattleExp_174da00_hr(v30, 1);
         v33 = *(_QWORD*)(a1 + 824);
         LOBYTE(v50[0]) = *(_BYTE*)(v30 + 144);
         game_7fbb60(v33 + 512, v33, v50, v32);

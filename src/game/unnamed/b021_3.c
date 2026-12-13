@@ -116,7 +116,7 @@ float _ZN2ui14LayoutAccessor11GetPaneSizeEPKc(_QWORD, _QWORD);
 
 __int64 _ZN2ui14LayoutAccessor8SetAlphaEh(_QWORD, _QWORD);
 
-__int64 GameRoutine_1676880(_QWORD);
+__int64 BgmCmdBtlMenuItem_1676880(_QWORD);
 
 __int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
 
@@ -1941,7 +1941,7 @@ __int64 GameHr_16716e0(__int64 result)
             v11[19] = (__int64*)v106_.v106;
             v11[20] = v102;
             v11[21] = v106_.v108;
-            GameRoutine_1676880(v11);
+            BgmCmdBtlMenuItem_1676880(v11);
             goto LABEL_6;
           }
         }

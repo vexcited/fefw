@@ -76,7 +76,7 @@ __int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 MapDrawManager_f097d0_hr(_QWORD);
 __int64 MapDrawManager_f0a0d0_hr(_QWORD, _QWORD);
 __int64 GameHr_f0af90(_QWORD, _QWORD);
-__int64 GameHr_f1cdd0(_QWORD);
+__int64 MapDrawManager_f1cdd0_hr(_QWORD);
 __int64 GameHr_f23ea0(_QWORD);
 __int64 DeployData_f25920_hr(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_101c320(_QWORD);
@@ -157,7 +157,7 @@ MapDrawManager_f0a3f0_alt1(__int64 a1, unsigned int a2,
                            unsigned int a3) __asm__("MapDrawManager_f0a3f0");
 __int64 GameHr_1551d30(_QWORD);
 __int64 ResFile_ad7390_hr(void);
-__int64 GameHr_f06500(_QWORD, long double);
+__int64 MapDrawManager_f06500_hr(_QWORD, long double);
 __int64 GameHr_f06b60(_QWORD);
 __int64 GameHr_f2ffc0(_QWORD);
 __int64 game_map_f515e0(_QWORD);
@@ -206,7 +206,8 @@ plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_al
                               "9allocatorIcEEE6appendEPKcm_plt");
 __int64 GameRoutine_f06b60_alt1(__int64) __asm__("GameHr_f06b60");
 __int64 GameRoutine_f0af90_alt1(__int64*, _QWORD*) __asm__("GameHr_f0af90");
-__int64 GameRoutine_f1cdd0_alt1(__int64) __asm__("GameHr_f1cdd0");
+__int64
+MapDrawManager_f1cdd0_rt_alt1(__int64) __asm__("MapDrawManager_f1cdd0_hr");
 __int64 ProcManager_659d40_alt1(__int64 result) __asm__("ProcManager_659d40");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -224,7 +225,7 @@ char* fw_text_String_Assign_explicit_length_alt1(
     unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_ad69c0(_QWORD*);
-void GameRoutine_f06500_alt1(_QWORD*) __asm__("GameHr_f06500");
+void MapDrawManager_f06500_rt_alt1(_QWORD*) __asm__("MapDrawManager_f06500_hr");
 void GameRoutine_f2ffc0_alt1(_QWORD*) __asm__("GameHr_f2ffc0");
 void PrimitiveDrawStack_f515e0(__int64);
 void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
@@ -1214,7 +1215,7 @@ LABEL_26:
   v55[1] = 0;
   v55[2] = 0;
   *v55 = GameData_1ff0b68;
-  GameRoutine_f1cdd0_alt1((__int64)(v55 + 4));
+  MapDrawManager_f1cdd0_rt_alt1((__int64)(v55 + 4));
   *(_QWORD*)(a1 + 4536) = v56;
   v58 = *(_QWORD*)(a1 + 4544);
   *(_QWORD*)(a1 + 4544) = v57;
@@ -4009,7 +4010,7 @@ void game_map_MapDrawManager_UpdateTrickDangerMapPos()
               v28 = *(float*)(*(_QWORD*)game_script_hub_g_frame_counter_ptr[0] +
                               160LL);
               *(_QWORD*)(v4 + 4400) = 0;
-              GameRoutine_f06500_alt1((_QWORD*)v4);
+              MapDrawManager_f06500_rt_alt1((_QWORD*)v4);
               GameRoutine_f2ffc0_alt1(*(_QWORD**)(v4 + 40));
               v29 = v4 + 4096;
               if (*(int*)(v4 + 4372) <= 0) {

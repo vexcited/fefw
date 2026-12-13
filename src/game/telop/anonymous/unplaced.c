@@ -25,7 +25,7 @@ extern __int64* GameData_212d678[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void* game_97b2f0(__int64);
 void game_156c5d0(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_6e3e20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_telop_anonymous_175a380(__int64 a1);
 
@@ -299,7 +299,7 @@ LABEL_16:
   if (v33 != v32) {
     if ((v34 & 0x8000000000000000LL) != 0) {
     LABEL_89:
-      GameRoutine_6e3e20();
+      std_vector_throw_length_error();
     }
     v35 = fw_memory_HeapManager_Allocate(*v15, v33 - v32, 16, 0);
     v36 = v35 + v34;

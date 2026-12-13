@@ -370,7 +370,7 @@ __int64 GameHr_8c3a60(__int64);
 __int64 GameHr_8e7260(_QWORD*);
 __int64 game_8ecb20(_QWORD, _QWORD);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD);
-__int64 GameHr_932ec0(_QWORD, _QWORD);
+__int64 RidePool_932ec0_hr(_QWORD, _QWORD);
 __int64 GameHr_936620(_QWORD, _QWORD);
 __int64 RidePool_93bb80(_QWORD);
 __int64 GameHr_960700(_QWORD);
@@ -480,8 +480,8 @@ int* Unit_6e6fa0_rt_alt1(int* result, int*, _QWORD*, unsigned __int64, int*,
 unsigned __int64 GameRoutine_65f3d0_alt1(unsigned __int64 result,
                                          int*) __asm__("GameHr_65f3d0");
 unsigned __int64 UnitHeroes_6d3800(__int64, int, int, char);
-unsigned __int8* GameRoutine_932ec0_alt1(unsigned __int8* result,
-                                         __int64) __asm__("GameHr_932ec0");
+unsigned __int8* RidePool_932ec0_rt_alt1(unsigned __int8* result,
+                                         __int64) __asm__("RidePool_932ec0_hr");
 unsigned int* GameRoutine_8441b0_alt1(unsigned int* result,
                                       __int64) __asm__("GameHr_8441b0");
 void AIEntrustImage_1273940();
@@ -3601,7 +3601,7 @@ void GameHr_6e0f00(__int64 a1, unsigned __int64 a2, char a3)
   }
   (*(void (**)(unsigned __int64, _QWORD))(*(_QWORD*)a2 + 8LL))(a2, 0);
   GameRoutine_8441b0_alt1((unsigned int*)(a1 + 1872), a2);
-  GameRoutine_932ec0_alt1((unsigned __int8*)(a1 + 1880), a2);
+  RidePool_932ec0_rt_alt1((unsigned __int8*)(a1 + 1880), a2);
   v122 = *(int*)(a2 + 20);
   v123 = *(unsigned __int8*)(a1 + 1944);
   *(_DWORD*)(a2 + 20) = v122 + 1;

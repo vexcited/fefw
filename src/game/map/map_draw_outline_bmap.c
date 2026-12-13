@@ -14,7 +14,7 @@ __n128 MapDrawOutlineBmap_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "MapDrawOutlineBmap_DeletingDestructor");
 __int64 CharacterController_d42d20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_f155c0(_QWORD, char*, char*, unsigned __int64);
-__int64 GameHr_f59e80(_QWORD, _QWORD, _QWORD);
+__int64 MapDrawOutlineBmap_f59e80_hr(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2);
 void GameMapDestroy_f59d40_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f59d40m");
@@ -1208,7 +1208,7 @@ __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2)
   if (v5 == 0) {
   LABEL_12:
     v23 = &v22;
-    v9 = GameHr_f59e80(a1, &v22, &v23);
+    v9 = MapDrawOutlineBmap_f59e80_hr(a1, &v22, &v23);
     v10 = v9;
     *(_DWORD*)(v9 + 56) = *(_QWORD*)(a2 + 8);
     *(_DWORD*)(v9 + 60) = *(_DWORD*)(a2 + 12);
@@ -1251,7 +1251,7 @@ __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2)
     *(_DWORD*)(v10 + 288) = v15;
     *(_QWORD*)(v10 + 272) = v17;
     *(_QWORD*)(v10 + 296) = *(_QWORD*)(a2 + 248);
-    v5 = GameHr_f59e80(a1, &v22, &v23);
+    v5 = MapDrawOutlineBmap_f59e80_hr(a1, &v22, &v23);
     *(_BYTE*)(v5 + 272) = 1;
     v18 = v5 + 48;
     v19 = *(_QWORD*)(v5 + 48);

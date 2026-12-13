@@ -167,7 +167,7 @@ __int64 std___1___shared_weak_count_lock_alt2(__int64);
 unsigned __int64 strlen_plt(const char*);
 void ui_ILayoutControl_UpdatePath_alt2(__int64);
 
-float32x4_t* GameRoutine_18c4dd0_alt1(
+float32x4_t* game_map_MapBattleHUD_DamagePopupFactory_18c4dd0_alt1(
     float32x4_t* result, float32x4_t*, int,
     int) __asm__("game_map_MapBattleHUD_DamagePopupFactory");
 __attribute__((swiftcall)) void UnitActor_81d430_alt2(PSEUDO_X8, __int64);
@@ -1699,8 +1699,8 @@ float32x4_t* MapBattleHUD_18c5140(float32x4_t* result, int a2, int a3)
     UnitActor_81d430_alt2((void*)(&v5), (__int64)result);
     result = (float32x4_t*)GameData_21ed098;
     if (GameData_21ed098 != 0) {
-      return GameRoutine_18c4dd0_alt1((float32x4_t*)GameData_21ed098, &v5, a2,
-                                      a3);
+      return game_map_MapBattleHUD_DamagePopupFactory_18c4dd0_alt1(
+          (float32x4_t*)GameData_21ed098, &v5, a2, a3);
     }
   }
   return result;

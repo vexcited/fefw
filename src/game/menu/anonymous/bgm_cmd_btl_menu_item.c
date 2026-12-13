@@ -26,7 +26,7 @@ __int64 ui_1572370(_QWORD, _QWORD);
 __int64 game_menu_anonymous_1673c10(__int64*, char);
 __int64 game_menu_anonymous_16762b0(__int64*, char, __int64);
 __int64 GameHr_1676790(_QWORD);
-__int64 GameHr_1676880(void);
+__int64 BgmCmdBtlMenuItem_1676880_hr(void);
 __int64 GameVariable_828800(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 game_8224a0(_QWORD);
@@ -56,7 +56,8 @@ __int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
 __int64 game_menu_anonymous_16762b0_rt_alt1(__int64, char, _BYTE*) __asm__(
     "game_menu_anonymous_16762b0");
 __int64 GameRoutine_1676790_alt1(__int64) __asm__("GameHr_1676790");
-__int64 GameRoutine_1676880_alt1(__int64) __asm__("GameHr_1676880");
+__int64 BgmCmdBtlMenuItem_1676880_rt_alt1(__int64) __asm__(
+    "BgmCmdBtlMenuItem_1676880_hr");
 __int64 snd_BGM_resumeMute_alt1(__int64) __asm__("snd_BGM_resumeMute");
 __int64 snd_BGM_stop_dc4e0_alt1(__int64) __asm__("snd_BGM_stop_dc4e0");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
@@ -544,7 +545,7 @@ __int64 BgmCmdBtlMenuItem_Unknown70(__int64 a1)
   v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s2", "=w"));
   v1 = *(_QWORD*)(a1 + 176);
   v2 = *(unsigned __int8*)(a1 + 184);
-  GameRoutine_1676880_alt1(a1),
+  BgmCmdBtlMenuItem_1676880_rt_alt1(a1),
       v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s1", "=w")),
       v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(float, "s2", "=w")),
       v28 = COERCE_AS(__typeof__(v28), PSEUDO_REGISTER(float, "s1", "=w")),

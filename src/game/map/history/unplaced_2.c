@@ -4,11 +4,11 @@
 
 __attribute__((swiftcall)) void
 game_map_history_LogInfo_CreateTextGeneral(PSEUDO_X8, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
-char* GameRoutine_123c840(__int64);
+char* std_function_func_op_call(__int64);
 char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_map_history__1238f10(const char*, __int64, __int64);
 char* game_map_history__1239240(const char*, __int64, __int64, __int64);
@@ -562,8 +562,9 @@ LABEL_55:
       LABEL_211:
         *v110 = 0;
         v111 = msg_MessageManager_instance__ptr[0];
-        GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704,
-                           (const char*)v159_.v159);
+        fw_text_String_Assign_terminated_text(
+            *msg_MessageManager_instance__ptr[0] + 14704,
+            (const char*)v159_.v159);
         v107 = *v111;
         v108 = "MID_RewindMsg_Mov";
         goto LABEL_232;
@@ -638,8 +639,9 @@ LABEL_55:
       }
       *v113 = 0;
       v115 = msg_MessageManager_instance__ptr[0];
-      GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704,
-                         (const char*)v159_.v159);
+      fw_text_String_Assign_terminated_text(
+          *msg_MessageManager_instance__ptr[0] + 14704,
+          (const char*)v159_.v159);
       v107 = *v115;
       v108 = "MID_RewindMsg_Wait";
       goto LABEL_232;
@@ -922,8 +924,9 @@ LABEL_55:
       }
       *v97 = 0;
       v109 = msg_MessageManager_instance__ptr[0];
-      GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704,
-                         (const char*)v159_.v159);
+      fw_text_String_Assign_terminated_text(
+          *msg_MessageManager_instance__ptr[0] + 14704,
+          (const char*)v159_.v159);
       v107 = *v109;
       v108 = "MID_RewindMsg_Secede";
       goto LABEL_232;
@@ -1065,8 +1068,9 @@ LABEL_55:
     LABEL_229:
       *v112 = 0;
       v114 = msg_MessageManager_instance__ptr[0];
-      GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704,
-                         (const char*)v159_.v159);
+      fw_text_String_Assign_terminated_text(
+          *msg_MessageManager_instance__ptr[0] + 14704,
+          (const char*)v159_.v159);
       v107 = *v114;
       v108 = "MID_RewindMsg_Open_Treasurebox";
     LABEL_232:
@@ -1148,7 +1152,7 @@ LABEL_55:
       v157_.v157[0] = GameData_201c208;
       v157_.v157[1] = a1;
       v157_.v158 = v157_.v157;
-      v40 = GameRoutine_123c840((__int64)v157_.v157);
+      v40 = std_function_func_op_call((__int64)v157_.v157);
       v41 = v159_.v159;
       v42 = 0;
       while (2) {
@@ -1214,8 +1218,9 @@ LABEL_55:
       }
       *v96 = 0;
       v106 = msg_MessageManager_instance__ptr[0];
-      GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704,
-                         (const char*)v159_.v159);
+      fw_text_String_Assign_terminated_text(
+          *msg_MessageManager_instance__ptr[0] + 14704,
+          (const char*)v159_.v159);
       v107 = *v106;
       v108 = "MID_RewindMsg_Miracle";
       goto LABEL_232;

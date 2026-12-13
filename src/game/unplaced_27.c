@@ -50,10 +50,10 @@ typedef __int64 GameAlign_21f430c __attribute__((aligned(4)));
 extern GameAlign_21f430c GameData_21f430c;
 unsigned __int64 strlen(const char*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e56b0();
-void __attribute__((noreturn)) GameRoutine_6f26d0();
-void __attribute__((noreturn)) GameRoutine_6f93f0();
-void __attribute__((noreturn)) GameRoutine_953bb0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e56b0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6f26d0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6f93f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_953bb0();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -64,7 +64,7 @@ unsigned __int64 game_a794a0_alt1(unsigned __int64 result, __int64* a2,
 void game_fbdd20(__int64 a1);
 void game_1254c80(__int64 a1);
 void __attribute__((noreturn)) game_17e3de0();
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_9750e0(__int64, __int64);
 __int64 GameHr_975520(__int64, __int64);
 __int64 GameHr_975940(__int64);
@@ -165,7 +165,7 @@ __attribute__((swiftcall)) void game_950ec0(PSEUDO_X8 x8_, __int16* a1)
               v29 = v28 + 1;
               if ((unsigned __int64)(v28 + 1) >> 61 != 0) {
                 *a2 = v27;
-                GameRoutine_953bb0();
+                std_vector_throw_length_error_953bb0();
               }
               v30 = v25 - v27;
               v31 = v3;
@@ -1270,7 +1270,8 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
   v14 = GameHr_9750e0(v5, v6);
   if (v14 > 0) {
   LABEL_48:
-    GameRoutine_60a020((__int64)v34_.v34, "SE_SYS_Telop_Reliance_Excellent");
+    fw_text_String_Assign_terminated_text((__int64)v34_.v34,
+                                          "SE_SYS_Telop_Reliance_Excellent");
     a1 = (char*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 40, 16, 0);
     v15 = 41;
@@ -1321,7 +1322,8 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
     }
     if (v24 < v26) {
     LABEL_58:
-      GameRoutine_60a020((__int64)v34_.v34, "SE_SYS_Telop_Reliance_Fair");
+      fw_text_String_Assign_terminated_text((__int64)v34_.v34,
+                                            "SE_SYS_Telop_Reliance_Fair");
       a1 = (char*)fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 32, 16, 0);
       v15 = 33;
@@ -1334,7 +1336,8 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
       goto LABEL_61;
     }
   LABEL_60:
-    GameRoutine_60a020((__int64)v34_.v34, "SE_SYS_Telop_Reliance_Good");
+    fw_text_String_Assign_terminated_text((__int64)v34_.v34,
+                                          "SE_SYS_Telop_Reliance_Good");
     a1 = (char*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 32, 16, 0);
     v15 = 33;
@@ -1347,7 +1350,8 @@ __attribute__((swiftcall)) void game_10081e0(PSEUDO_X8 x8_, char* a1)
     goto LABEL_61;
   }
 LABEL_46:
-  GameRoutine_60a020((__int64)v34_.v34, "SE_SYS_Telop_Reliance_Poor");
+  fw_text_String_Assign_terminated_text((__int64)v34_.v34,
+                                        "SE_SYS_Telop_Reliance_Poor");
   a1 = (char*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 32, 16, 0);
   v15 = 33;
@@ -1516,7 +1520,7 @@ void game_1254c80(__int64 a1)
         v13 = v12 + ((v8 >> 4) & 0x7FFFFFFF);
         if (v13 > (__int64)(*(_QWORD*)(a1 + 200) - (_QWORD)v9) >> 3) {
           if (v13 >> 61 != 0) {
-            GameRoutine_6f26d0();
+            std_vector_throw_length_error_6f26d0();
           }
           v14 = fw_memory_HeapManager_Allocate(*v3, 8 * v13, 16, 0);
           if (v9 != v10) {
@@ -1598,7 +1602,7 @@ void game_1254c80(__int64 a1)
         if (v33 > (signed __int64)(*(_QWORD*)(a1 + 224) - v31) >> 3) {
           if (v33 >> 61 != 0) {
           LABEL_92:
-            GameRoutine_6f93f0();
+            std_vector_throw_length_error_6f93f0();
           }
           v34 = fw_memory_HeapManager_Allocate(*v3, 8 * v33, 16, 0);
           v35 = v34 + v32;
@@ -1691,7 +1695,7 @@ void game_1254c80(__int64 a1)
         if (v58 > (signed __int64)(*(_QWORD*)(a1 + 248) - v56) >> 3) {
           if (v58 >> 61 != 0) {
           LABEL_93:
-            GameRoutine_6e56b0();
+            std_vector_throw_length_error_6e56b0();
           }
           v59 = fw_memory_HeapManager_Allocate(*v3, 8 * v58, 16, 0);
           v60 = v59 + v57;

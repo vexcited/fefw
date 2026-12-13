@@ -11,11 +11,11 @@ __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
     __int64, unsigned __int64, unsigned __int64, const char*, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fffa98[])();
 extern __int64 GameData_212dbb8[9];
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -187,7 +187,7 @@ LABEL_8:
   else {
     v13 = (char*)&v41_.v41 + 1;
   }
-  GameRoutine_60a020(v5 + 136, v13);
+  fw_text_String_Assign_terminated_text(v5 + 136, v13);
   v14 = *(_OWORD*)(a1 + 48);
   *(_QWORD*)(v5 + 208) = v14;
   *(_DWORD*)(v5 + 216) = DWORD2(v14);
@@ -276,7 +276,7 @@ LABEL_51:
   }
   sprintf_plt((__int64)v44, "%s::%s", v34, v35);
   sprintf_plt((__int64)v45, "%s=%s", v33, v44);
-  GameRoutine_60a020(v32, v45);
+  fw_text_String_Assign_terminated_text(v32, v45);
   v36 = *a2;
   if ((v36 & 1) != 0) {
     v37 = *((_QWORD*)a2 + 1);
@@ -290,7 +290,7 @@ LABEL_51:
   else {
     v38 = (__int64)(a2 + 1);
   }
-  GameRoutine_60a060((char*)(v5 + 848), v38, v37);
+  fw_text_String_Assign_explicit_length((char*)(v5 + 848), v38, v37);
   GameHr_d8d760((__int64)v6);
   GameHr_e07e20(v6);
   game_d8e140((__int64)v6);

@@ -19,7 +19,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 wld_c37860(__int64, __int64, unsigned __int64, __int64,
                    unsigned __int64, __int64, unsigned __int64, __int64,
                    __int64, unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) String_60a1d0();
@@ -210,23 +210,23 @@ __int64 game_templates_c1a9e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
   v33 = v20;
   v73 = v27;
   v74 = v28;
-  GameRoutine_60a060((char*)a1 + 64, v27, v28),
+  fw_text_String_Assign_explicit_length((char*)a1 + 64, v27, v28),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   v75 = v33;
-  GameRoutine_60a060((char*)v29 + 88, v33, v32),
+  fw_text_String_Assign_explicit_length((char*)v29 + 88, v33, v32),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-  GameRoutine_60a060((char*)v29 + 112, v31, v30),
+  fw_text_String_Assign_explicit_length((char*)v29 + 112, v31, v30),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-  GameRoutine_60a060((char*)v29 + 136, a13, a14),
+  fw_text_String_Assign_explicit_length((char*)v29 + 136, a13, a14),
       v40 = COERCE_AS(__typeof__(v40),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
       v50 = COERCE_AS(__typeof__(v50),

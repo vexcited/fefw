@@ -9,7 +9,7 @@ __int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1841190(_QWORD, _QWORD);
 __int64 GameHr_1841470(_QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -495,7 +495,7 @@ __int64 game_telop_17cc240(__int64 a1, __int64 a2, __int64 a3, int a4, char a5,
   v25_.v36 = a5;
   v25_.v37 = a6;
   v25_.v35 = a4;
-  GameRoutine_60a020(v25_.v50, v12);
+  fw_text_String_Assign_terminated_text(v25_.v50, v12);
   v25_.v34 = 0;
   v24[0] = 0;
   v24[1] = a2;

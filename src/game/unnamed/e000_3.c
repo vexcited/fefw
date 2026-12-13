@@ -204,7 +204,7 @@ void nn_diag_detail_AbortImpl_1a0a590();
 __int64 GameHr_1213f0(__int64 a1, char* a2, char a3, char a4, char a5);
 __int64 GameHr_128050(__int64 a1);
 
-__int64 GameHr_2b2140(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD));
+__int64 EffectReverb_Unknown3(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD));
 
 __n128 GameHr_120780(__int64 a1, __int64* a2, int a3)
 {

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameHr_17b5050(_QWORD, _QWORD, _QWORD);
+__int64 ProcCmdBtlEquipUnitSelectMenu_17b5050_hr(_QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -196,7 +196,7 @@ __int64 ProcCmdBtlEquipUnitSelectMenu_Unknown155(__int64 a1)
       v5 = *(_QWORD*)(v3 + 32);
       v6 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 544, 16, 0);
-      GameHr_17b5050(v6, a1 + 1400, v4);
+      ProcCmdBtlEquipUnitSelectMenu_17b5050_hr(v6, a1 + 1400, v4);
       return ProcInst_657850(v6, GameData_21319e0,
                              "CmdBtlInventoryUnitTroopSequence", 1, v5);
     }

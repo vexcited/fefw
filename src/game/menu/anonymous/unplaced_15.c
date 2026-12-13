@@ -16,7 +16,7 @@ __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
 __int64 BasicMenu_16e2460(_QWORD*, char, char);
 __int64 Dialog_16499c0(__int64 result);
 __int64 Dialog_1649e50(__int64 result, const char*, char, char);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 Registration_a4da40(__int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -169,7 +169,7 @@ __int64 game_menu_anonymous_1463660(__int64 a1)
                     v33 = game_GameVariableTable_Find(
                         *(_QWORD**)(game_GameModeData_instance_ + 48), v32);
                     if (v33 != 0 && *(_BYTE*)(v33 + 32) != 0) {
-                      GameRoutine_60a020(
+                      fw_text_String_Assign_terminated_text(
                           (__int64)f_.v38,
                           "MID_MiracleEquipMenu_NotTemple_Message");
                       if ((f_.v38[0] & 1) != 0) {

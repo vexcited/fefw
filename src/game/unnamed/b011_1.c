@@ -1002,7 +1002,7 @@ __int64 game_hub_d804a0(__int64);
 __int64 GameRoutine_d81e60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_d82080(_QWORD, _QWORD);
 __int64 GameRoutine_d82700(__int64);
-__int64 GameRoutine_d827e0(_QWORD);
+__int64 EventManager_d827e0(_QWORD);
 __int64 EventDispos_d83f40(_QWORD, _QWORD);
 __int64 game_hub_d85af0();
 __int64 GameHr_d86750();
@@ -12719,7 +12719,7 @@ __int64 GameHr_d82700(__int64* a1)
     } while (v1 != v2);
   }
   EventManager_cbb140(GameData_21f3c98);
-  return GameRoutine_d827e0(a1);
+  return EventManager_d827e0(a1);
 }
 
 void GameHr_d82e50(__int64 a1, __int64 a2)

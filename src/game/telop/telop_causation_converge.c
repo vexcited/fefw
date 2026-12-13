@@ -2,10 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 TelopSequence_13755a0(__int64*);
 __int64 TelopSequence_1375790(__int64 result);
-__int64 GameRoutine_1386f80(__int64);
+__int64 TelopReliance_1386f80_rt(__int64);
 __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
@@ -15,9 +16,9 @@ __int64 ProcInOutAnim_173fac0(_QWORD, _QWORD);
 __int64 GameHr_173fe30(void);
 __int64 GameHr_19a35b0(_QWORD, _QWORD);
 __int64 GameHr_5fc1f0(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_bc6460(_QWORD, _QWORD, _QWORD);
+__int64 Manager_bc6460_rt(_QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -47,7 +48,7 @@ extern char* GameData_2066090;
 extern char* GameData_20660e0[8];
 extern char** msg_MessageManager_empty_text__ptr;
 extern int GameData_1bc9de0[];
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 __int64 TelopCausationConverge_Unknown30(__int64 a1);
 __int64 TelopCausationConverge_Unknown31(__int64 result);
 __int64 TelopCausationConverge_Unknown33_alt1(__int64 a1) __asm__(
@@ -80,8 +81,9 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char) __asm__("task_a4dbe0");
+char* fw_text_String_Assign_terminated_text_alt1(char*, const char*) __asm__(
+    "fw_text_String_Assign_terminated_text");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
@@ -94,8 +96,8 @@ _QWORD* TelopCausationConverge_Unknown33_alt2(__int64 a1) __asm__(
 __int64 GameHr_14a10d0_alt1(_QWORD*, __int64, __int64,
                             __int64) __asm__("GameHr_14a10d0");
 __int64 GameHr_173f310(__int64, __int64*, char, __int64, __int64, float);
-__int64 GameRoutine_60a020_alt2(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt2(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 void TelopReliance_1386f80(__int64);
 __int64 TelopCausationConverge_Unknown33_alt3(__int64 a1);
 void TelopCausationConverge_DeletingDestructor(_QWORD* a1);
@@ -108,7 +110,7 @@ __int64 GameRoutine_173f310_alt2(__int64, __int64*, char, __int64, __int64,
 __int64 strlen_plt(_QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5fc1f0_alt2(__int64);
-__int64 GameRoutine_60a020_alt3(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text_alt3(__int64, __int64);
 __int64 LayoutAccessor_1562680(__int64 result, __int64, float);
 __int64 Pane_58f8a0_alt2(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
@@ -116,23 +118,23 @@ __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
 __int64 ui_LayoutAccessor_FindPane_alt2(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox_alt2(__int64*, __int64);
 __n128 std___1___shared_weak_count___release_weak_alt2();
-char* GameRoutine_a4dbe0_alt2(__int64, _BYTE*, char);
+char* task_a4dbe0_rt_alt2(__int64, _BYTE*, char);
 char* game_util_Format_alt2(const char*, __int64, __int64, __int64, __int64,
                             __int64, __int64, __int64, char);
 void GameRoutine_156c5d0_alt2(__int64, __int64, char);
 __n128 TelopCausationConverge_Unknown33_alt4(__int64 a1);
 __int64* Manager_bc6460_alt2(__int64, __int64, char);
-__int64 GameRoutine_1a0b940_alt1(__int64, __int64, unsigned __int64);
+__int64 plt_memmove_alt1(__int64, __int64, unsigned __int64);
 __int64 LayoutAccessor_1562680_alt1(__int64 result, const char*, float);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
-char* GameRoutine_60a020_alt4(char*, const char*);
-char* GameRoutine_a4dbe0_alt3(__int64, const char*, char);
+char* fw_text_String_Assign_terminated_text_alt4(char*, const char*);
+char* task_a4dbe0_rt_alt3(__int64, const char*, char);
 char* game_util_Format_alt3(const char*, ...);
 extern int GameData_1bc9de0_alt1[8];
-unsigned __int64 GameRoutine_1a09c70_alt1(const char*);
+unsigned __int64 plt_strlen_alt1(const char*);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 __int64 TelopCausationConverge_Unknown33(__int64 a1);
-__int64 GameRoutine_60a020_alt5(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text_alt5(__int64, const char*);
 void game_156c5d0(__int64, __int64, char);
 
 __int64 TelopCausationConverge_Unknown30(__int64 a1)
@@ -317,7 +319,7 @@ __int64 TelopCausationConverge_Unknown33(__int64 a1)
   v12 = game_util_Format_alt3("MCID_episode_%s", v11),
   v33 = COERCE_AS(__typeof__(v33),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  v13 = GameRoutine_1a09c70_alt1(v12),
+  v13 = plt_strlen_alt1(v12),
   v33 = COERCE_AS(__typeof__(v33),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v13 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -346,7 +348,7 @@ __int64 TelopCausationConverge_Unknown33(__int64 a1)
   v15 = (char*)&v40_.v40 + 1;
   if (v13 != 0) {
   LABEL_22:
-    GameRoutine_1a0b940_alt1((__int64)v15, (__int64)v12, v14),
+    plt_memmove_alt1((__int64)v15, (__int64)v12, v14),
         v33 = COERCE_AS(__typeof__(v33),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
@@ -380,7 +382,7 @@ __int64 TelopCausationConverge_Unknown33(__int64 a1)
     v43_.v45 = 0xFFFF0006FFFF0005LL;
     v43_.v59 = 8;
     v43_.v46 = 0xFFFF0008FFFF0007LL;
-    v22 = GameRoutine_a4dbe0_alt3(v21, v20, 0),
+    v22 = task_a4dbe0_rt_alt3(v21, v20, 0),
     v33 = COERCE_AS(__typeof__(v33),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
@@ -393,7 +395,7 @@ __int64 TelopCausationConverge_Unknown33(__int64 a1)
   else {
     v23 = *v19;
   }
-  GameRoutine_60a020_alt5(*v17 + 14704, v23),
+  fw_text_String_Assign_terminated_text_alt5(*v17 + 14704, v23),
       v33 = COERCE_AS(__typeof__(v33),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v24 = *v17;
@@ -415,8 +417,7 @@ __int64 TelopCausationConverge_Unknown33(__int64 a1)
   v43_.v45 = 0xFFFF0006FFFF0005LL;
   v43_.v59 = 8;
   v43_.v46 = 0xFFFF0008FFFF0007LL;
-  v25 = GameRoutine_a4dbe0_alt3(v24, "MID_Sys_Result_Msg_Causation_Established",
-                                0),
+  v25 = task_a4dbe0_rt_alt3(v24, "MID_Sys_Result_Msg_Causation_Established", 0),
   v33 = COERCE_AS(__typeof__(v33),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v25 != nullptr) {
@@ -597,7 +598,7 @@ __int64 TelopCausationConverge_Destructor(_QWORD* a1)
         (void*)v1, v1);
     a1 = v2;
   }
-  return GameRoutine_1386f80((__int64)a1);
+  return TelopReliance_1386f80_rt((__int64)a1);
 }
 
 void TelopCausationConverge_DeletingDestructor(_QWORD* a1)

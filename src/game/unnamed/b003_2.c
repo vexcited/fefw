@@ -150,7 +150,7 @@ __int64 StripeSystem_5ca400();
 __int64 StripeSystem_5ca430();
 __int64 StripeSystem_5ca4a0();
 __int64 _Z15GameStub_5ca5a0v();
-__int64 GameRoutine_5ca740(__int64, __int64);
+__int64 StripeSystem_5ca740(__int64, __int64);
 __int64 StripeSystem_5cb940(_QWORD, __int64);
 __int64 StripeSystem_5cbd40(__int64, __int64, __int64, unsigned int, __int64,
                             __int64);
@@ -316,10 +316,12 @@ __int64 GameRoutine_605910_alt1(__int64, __int64,
                                 unsigned __int8*) __asm__("GameHr_605910");
 __int64 GameRoutine_6062a0_alt1(_QWORD*, __int64*, __int64*,
                                 __int64) __asm__("GameHr_6062a0");
-__int64 GameRoutine_6063a0_alt1(__int64, __int64*, __int64, _QWORD*, __int64,
-                                __int64) __asm__("game_6063a0");
-__int64 GameRoutine_606510_alt1(__int64, __int64,
-                                unsigned __int8*) __asm__("game_606510");
+__int64 RenderTargetTextureInfo_6063a0_alt1(__int64, __int64*, __int64, _QWORD*,
+                                            __int64,
+                                            __int64) __asm__("game_6063a0");
+__int64
+RenderTargetTextureInfo_606510_alt1(__int64, __int64,
+                                    unsigned __int8*) __asm__("game_606510");
 __int64 LayoutEx_579180(__int64);
 __int64 LayoutEx_5791a0(__int64);
 __int64 Model_5e24c0(__int64 result, __int64*, _QWORD*, __int64);
@@ -7079,8 +7081,9 @@ __int64 GameHr_5df920(__int64* a1, __int64 a2)
     v11 += 4096;
   } while (v13 != 32);
   HIWORD(v33[1]) = 1;
-  GameRoutine_6063a0_alt1((__int64)&GameData_21a3bc0, a1, (__int64)v33,
-                          GameData_21a3a58_alt1, v36, GameData_21a3ca0);
+  RenderTargetTextureInfo_6063a0_alt1((__int64)&GameData_21a3bc0, a1,
+                                      (__int64)v33, GameData_21a3a58_alt1, v36,
+                                      GameData_21a3ca0);
   v22_.v27 = nullptr;
   v22_.v28 = 0;
   v22_.v25 = 0;
@@ -7093,8 +7096,8 @@ __int64 GameHr_5df920(__int64* a1, __int64 a2)
   v22_.v27 = &GameData_21a3bc0;
   LOBYTE(v22_.v22[0]) = 2;
   HIDWORD(v22_.v22[0]) = 2817;
-  GameRoutine_606510_alt1((__int64)&GameData_21a3b78, (__int64)a1,
-                          (unsigned __int8*)v22_.v22);
+  RenderTargetTextureInfo_606510_alt1((__int64)&GameData_21a3b78, (__int64)a1,
+                                      (unsigned __int8*)v22_.v22);
   v22_.v22[0] = 0;
   v22_.v22[1] = 0x2000000000LL;
   v22_.v23 = 0x2000000020LL;

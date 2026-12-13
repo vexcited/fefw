@@ -5,7 +5,7 @@
 __int64 BasicMenuCursor_16e0c00_rt(_QWORD, _QWORD);
 __int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(void);
-__int64 GameRoutine_820d50(_QWORD);
+__int64 Signal_Shoot_820d50(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 (*game_menu_InfoSubMenuItem_Dispatch_vtable[])();
@@ -36,7 +36,7 @@ __int64 SystemMenuItem_Info_1855170(__int64 a1)
   __int64 v3;
   bool v4;
 
-  v2 = GameRoutine_820d50(11);
+  v2 = Signal_Shoot_820d50(11);
   v4 = game_GameModeData_instance_ == 0 ||
        (v3 = game_GameVariableTable_Find(
             *(_QWORD*)(game_GameModeData_instance_ + 48), v2)) == 0 ||

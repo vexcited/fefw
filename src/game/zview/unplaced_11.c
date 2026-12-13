@@ -7,7 +7,7 @@ __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*GameData_1fe3568[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_e200b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 
 _QWORD* game_zview_e20380(__int64 a1);
 extern _UNKNOWN* GameData_1f50948;
@@ -37,7 +37,7 @@ _QWORD* game_zview_e20380(__int64 a1)
   v6 = v4 - v5;
   if (v4 != v5) {
     if ((v6 & 0x8000000000000000LL) != 0) {
-      GameRoutine_e200b0();
+      std_vector_throw_length_error();
     }
     v7 = fw_memory_HeapManager_Allocate(*v2, v4 - v5, 16, 0);
     v8 = v7 + v6;

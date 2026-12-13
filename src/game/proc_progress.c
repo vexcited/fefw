@@ -15,7 +15,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcGameSkipView_instance_;
 __int64 ProcProgress_Destructor(__int64 a1);
 __int64 ProcProgress_DeletingDestructor(__int64 a1);
-__int16* GameRoutine_8697c0(__int16* result, char, float);
+__int16* ScheduleNatives_8697c0(__int16* result, char, float);
 __int64 Dir_70d7a0(_QWORD);
 __int64 ScheduleNatives_869280(__int64 result, __int16*);
 extern __int64 game_gmap_GmapClock_instance_;

@@ -5,7 +5,7 @@
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 ui_1565800(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BasicMenu_16df7a0(__int64 result);
-__int64 GameHr_16e7bd0(__int64);
+__int64 ChoiceMenu_16e7bd0_hr(__int64);
 __int64 GameHr_82dfe0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(const char* a1);
@@ -417,7 +417,7 @@ __int64 ChoiceMenu_16e8140(__int64 a1, __int64* a2)
   }
   v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       1072, 16, 0);
-  GameHr_16e7bd0(v4);
+  ChoiceMenu_16e7bd0_hr(v4);
   v5 = *(_QWORD*)(a1 + 40);
   if (v5 != 0) {
     *(_QWORD*)(v5 + 48) = v4;

@@ -7,8 +7,8 @@
 __attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
                                              float32x4_t*, int8x16_t result);
 __int64* game_8224a0(unsigned __int8);
-__int64 GameHr_7e74e0(__int64);
-__int64 GameHr_7e94a0(__int64);
+__int64 AssetTableFile_7e74e0(__int64);
+__int64 AssetTableFile_7e94a0(__int64);
 __int64 game_868450(__int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
@@ -284,7 +284,7 @@ bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)
   v4 = *a2;
   if (a3 == 2) {
     if (v4 != 0) {
-      v7 = GameHr_7e74e0(*a2);
+      v7 = AssetTableFile_7e74e0(*a2);
       if (v7 == 0) {
         v8 = *(_QWORD*)(v4 + 392);
         if (v8 != 0) {
@@ -303,7 +303,7 @@ bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)
       if (v13 == 0) {
         goto LABEL_16;
       }
-      v7 = GameHr_7e94a0(a2[1]);
+      v7 = AssetTableFile_7e94a0(a2[1]);
       if (v7 == 0) {
         v9 = *(const char**)(v13 + 8);
         if (v9 != nullptr) {
@@ -338,7 +338,7 @@ bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)
     if (v14 == 0) {
       goto LABEL_18;
     }
-    v10 = GameHr_7e94a0(a2[1]);
+    v10 = AssetTableFile_7e94a0(a2[1]);
     if (v10 == 0) {
       v12 = *(const char**)(v14 + 8);
       if (v12 != nullptr) {
@@ -366,7 +366,7 @@ bool game_97e140(unsigned __int8* a1, __int64* a2, int a3, signed int a4)
     v12 = *(const char**)(v10 + 32);
     return game_anonymous_97dc00((__int64)a1, "MID_Skill_LevelUp", v12, a4);
   }
-  v10 = GameHr_7e74e0(*a2);
+  v10 = AssetTableFile_7e74e0(*a2);
   if (v10 != 0) {
     goto LABEL_15;
   }
@@ -393,7 +393,7 @@ bool game_97e2c0(__int64 a1, __int64* a2, unsigned int a3)
 
   v3 = *a2;
   if (*a2 != 0) {
-    v6 = GameHr_7e74e0(*a2);
+    v6 = AssetTableFile_7e74e0(*a2);
     if (v6 == 0) {
       v7 = *(_QWORD*)(v3 + 392);
       if (v7 != 0) {
@@ -410,7 +410,7 @@ bool game_97e2c0(__int64 a1, __int64* a2, unsigned int a3)
   if (v9 == 0) {
     goto LABEL_8;
   }
-  v6 = GameHr_7e94a0(a2[1]);
+  v6 = AssetTableFile_7e94a0(a2[1]);
   if (v6 != 0) {
   LABEL_7:
     v8 = *(const char**)(v6 + 32);

@@ -12,7 +12,7 @@ __int64 game_anonymous_RuntimeTalk_GetCondition(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_9cc3b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_menu_184d360(__int64* a1, __int64* a2);
 
@@ -97,7 +97,7 @@ void game_menu_184d360(__int64* a1, __int64* a2)
                 v19 = (signed __int64)v16 - *a2;
                 v20 = (v19 >> 3) + 1;
                 if (v20 >> 61 != 0) {
-                  GameRoutine_9cc3b0();
+                  std_vector_throw_length_error();
                 }
                 v21 = v15 - v17;
                 if (v21 >> 2 > v20) {

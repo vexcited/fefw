@@ -7,7 +7,7 @@ __attribute__((swiftcall)) void game_hub_cbbcc0(PSEUDO_X8, __int64, int,
 __attribute__((swiftcall)) void std___1_to_string_1a0abd0(PSEUDO_X8, _QWORD);
 __int64* GameHr_cb2b00(__int64* result, __int64, __int64, unsigned __int64);
 __int64 GameHr_918ce0(__int64*, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_975940(__int64);
 __int64 GameHr_d6aa20(__int64);
 __int64 game_e149a0(__int64, __int64, unsigned __int64);
@@ -31,7 +31,7 @@ void GameHr_cacc00(__int64);
 void GameRoutine_d68860(__int64, char, __int64, __int64, __int64, __int64,
                         __int64, __int64, double, double, double, double,
                         double, double, double, double, ...);
-void __attribute__((noreturn)) GameRoutine_919020();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void game_d58680(__int64, _QWORD*, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void game_script_cac400(PSEUDO_X8 x8_, __int64 a1,
@@ -242,7 +242,7 @@ __attribute__((swiftcall)) void game_script_cac400(PSEUDO_X8 x8_, __int64 a1,
     }
   }
 LABEL_26:
-  GameRoutine_60a020((__int64)w_.v82, v20);
+  fw_text_String_Assign_terminated_text((__int64)w_.v82, v20);
   LODWORD(w_.v82[3]) = v9;
   *((float*)&w_.v82[5] + 1) = v12;
   w_.v82[6] = 0x40000000;
@@ -265,7 +265,8 @@ LABEL_26:
   }
   sprintf((__int64)&v91_.v91, "%s::%s", v6, v24);
   sprintf((__int64)v75_.v75, "%s=%s", v23, (const char*)&v91_.v91);
-  GameRoutine_60a020((__int64)v79_.v79, (const char*)v75_.v75);
+  fw_text_String_Assign_terminated_text((__int64)v79_.v79,
+                                        (const char*)v75_.v75);
   v25 = (__int64*)fw_memory_g_heap_manager_ptr;
   if ((v77_.v77[0] & 1) != 0 && v77_.v78 != nullptr) {
     v26 = 128;
@@ -404,7 +405,7 @@ LABEL_26:
           v69 = v49;
           v91_.v94 = v8;
           if (v54 < 0) {
-            GameRoutine_919020();
+            std_vector_throw_length_error();
           }
           v55 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, v54, 16, 0);

@@ -8,7 +8,7 @@ __int64 BattleSide_Destructor(_QWORD);
 __int64 UnitUtil_1211e40(__int64);
 __int64 BattleInfo_795d20_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_7992e0(_QWORD);
-__int64 GameHr_799880(_QWORD, _QWORD);
+__int64 BattleInfo_fn_799880_hr(_QWORD, _QWORD);
 __int64 BattleSide_79e950(_QWORD, _QWORD);
 __int64 BattleSide_79eba0(_QWORD);
 __int64 BattleSide_7a1f40(_QWORD, _QWORD);
@@ -617,7 +617,7 @@ __int64 BattleInfo_790b00(__int64 a1, __int64 a2)
     *(_QWORD*)(a1 + 11282) = 0;
     BattleArea_8b9d00(a1 + 11296);
   }
-  GameHr_799880(a1 + 776, a2);
+  BattleInfo_fn_799880_hr(a1 + 776, a2);
   if ((*(_BYTE*)(a2 + 4) & 1) != 0) {
     *(_DWORD*)(a1 + 11276) |= 0x1000u;
   }

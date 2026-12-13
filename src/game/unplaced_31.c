@@ -54,8 +54,8 @@ __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __n128 BattleArea_8b9d00(__int64);
-char* GameRoutine_60a020(char*, const char*);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 char* task_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;
@@ -663,7 +663,7 @@ __int64 game_e149a0(__int64 a1, __int64 a2, unsigned __int64 a3)
     __int64 v113;
   } f_;
 
-  GameRoutine_60a060((char*)(a1 + 736), a2, a3);
+  fw_text_String_Assign_explicit_length((char*)(a1 + 736), a2, a3);
   v4 = (_QWORD*)GameData_212dbb8[0];
   if (*(_QWORD*)GameData_212dbb8[0] != 0) {
     v5 = *(_QWORD*)GameData_212dbb8[0] + 248LL;
@@ -1030,7 +1030,7 @@ LABEL_103:
       f_.v113 = 8;
       f_.v100 = 0xFFFF0008FFFF0007LL;
       v59 = task_a4dbe0(v57, v58, 0, &f_.v96);
-      GameRoutine_60a020((char*)&f_.v77, v59);
+      fw_text_String_Assign_terminated_text((char*)&f_.v77, v59);
     }
     v60 = *(_QWORD*)(a1 + 720);
     if (*(_BYTE*)(v60 + 80) == 1) {

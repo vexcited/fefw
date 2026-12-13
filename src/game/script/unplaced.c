@@ -1371,8 +1371,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64);
 extern __int64* GameData_212eec0[4];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void SmoothPath_Destructor(_QWORD*);
-void __attribute__((noreturn)) GameRoutine_d95550();
-void __attribute__((noreturn)) GameRoutine_d96270();
+void __attribute__((noreturn)) std_vector_throw_length_error_d95550();
+void __attribute__((noreturn)) std_vector_throw_length_error_d96270();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_script_e0d060(unsigned __int64 a1, __int64 a2, __int64 a3,
                            __int64 a4);
@@ -1572,7 +1572,7 @@ __int64 game_script_e0d060(unsigned __int64 a1, __int64 a2, __int64 a3,
                                                           : v21;
       if (v22 >> 61 != 0) {
       LABEL_137:
-        GameRoutine_d96270();
+        std_vector_throw_length_error_d96270();
       }
       v23 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v22, 16, 0);
@@ -1736,7 +1736,7 @@ __int64 game_script_e0d060(unsigned __int64 a1, __int64 a2, __int64 a3,
                                                           : v49;
       if (v50 >> 60 != 0) {
       LABEL_138:
-        GameRoutine_d95550();
+        std_vector_throw_length_error_d95550();
       }
       v51 = (_QWORD*)fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v50, 16, 0);

@@ -59,9 +59,9 @@ unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 void* game_97b2f0(__int64);
 void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e5a20();
-void __attribute__((noreturn)) GameRoutine_8875e0();
-void __attribute__((noreturn)) GameRoutine_a56ee0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error_8875e0();
+void __attribute__((noreturn)) std_vector_throw_length_error_a56ee0();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a250(const char*);
 void __cxa_guard_release(__int64);
@@ -307,7 +307,7 @@ __int64 game_templates_a54440(__int64 a1, __int64 a2, __int64 a3,
           v31 = ((__int64)v21 - v29) >> 2;
           v32 = v31 + 1;
           if ((unsigned __int64)(v31 + 1) >> 62 != 0) {
-            GameRoutine_6e5a20();
+            std_vector_throw_length_error_6e5a20();
           }
           v33 = v20 - v29;
           if (v33 >> 1 > v32) {
@@ -654,7 +654,7 @@ __int64 game_templates_a54440(__int64 a1, __int64 a2, __int64 a3,
             v87 = 1 - 0x3333333333333333LL * ((__int64)(v11 - v13) >> 5);
             if (v87 > 0x199999999999999LL) {
             LABEL_290:
-              GameRoutine_a56ee0();
+              std_vector_throw_length_error_a56ee0();
             }
             v206 = v41;
             if (0x999999999999999ALL * ((__int64)(v202 - v13) >> 5) > v87) {
@@ -2798,7 +2798,7 @@ LABEL_17:
         v38 = v33 - v34;
         v39 = ((v33 - v34) >> 3) + 1;
         if (v39 >> 61 != 0) {
-          GameRoutine_8875e0();
+          std_vector_throw_length_error_8875e0();
         }
         v40 = v35 - v34;
         if (v40 >> 2 > v39) {

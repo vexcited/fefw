@@ -21,7 +21,7 @@ extern __int64 GameData_2240178;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_1242b60(__int64, __int64, unsigned int, __int64);
 void PrimitiveDrawStack_f51430(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_12439b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_map_history_anonymous_1243060(__int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -170,7 +170,7 @@ __int64 game_map_123f980(__int64 result)
           v24 = ((__int64)v18 - v20) >> 3;
           v25 = v24 + 1;
           if ((unsigned __int64)(v24 + 1) >> 61 != 0) {
-            GameRoutine_12439b0();
+            std_vector_throw_length_error();
           }
           v26 = v17 - v20;
           if (v26 >> 2 > v25) {

@@ -7,7 +7,7 @@ _QWORD* TelopParts_17cdaa0(_QWORD* result, __int64*);
 __int64 GameHr_1374b10(__int64 result, int);
 __int64 GameHr_16ae340(__int64*, __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_6ed030(__int64);
 __int64 GameHr_90dc20(__int64, unsigned __int64*);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
@@ -2308,10 +2308,11 @@ void game_telop_17cc6d0(__int64* a1, __int64 a2)
   r_.v20_.v21 = 0;
   r_.v18_.v19 = -1;
   LODWORD(r_.v8_.v8[0]) = 5;
-  GameRoutine_60a020((__int64)r_.v20_.v20, v3);
-  GameRoutine_60a020((__int64)r_.v17, "MID_Sys_Result_Msg_SendTransport");
+  fw_text_String_Assign_terminated_text((__int64)r_.v20_.v20, v3);
+  fw_text_String_Assign_terminated_text((__int64)r_.v17,
+                                        "MID_Sys_Result_Msg_SendTransport");
   v5 = (const char*)GameHr_6ed030(a2);
-  GameRoutine_60a020((__int64)r_.v18_.v18, v5);
+  fw_text_String_Assign_terminated_text((__int64)r_.v18_.v18, v5);
   v6 = a1[206];
   if (v6 >= a1[207]) {
     v7 = TelopParts_17cd840(a1 + 205, r_.v8_.v8);

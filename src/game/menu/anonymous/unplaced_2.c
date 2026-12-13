@@ -376,7 +376,7 @@ extern int GameData_221be80;
 extern int GameData_221be90;
 _QWORD* game_menu_anonymous_e98240_alt1(__int64 a1, __int64 a2) __asm__(
     "game_menu_anonymous_e98240");
-__int64* GameRoutine_68bdf0_alt1(
+__int64* void_std_vector_assign_with_size_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj0EEENS_"
                               "9allocatorIS4_EEE18__assign_with_"
@@ -813,7 +813,7 @@ __int64 game_menu_anonymous_e98240(__int64 a1, __int64 a2)
   *(_QWORD*)(game_script_hub_talk_g_select_menu + 208) = *(_QWORD*)a2;
   v8 = v7 + 208;
   if (v8 != a2) {
-    GameRoutine_68bdf0_alt1(
+    void_std_vector_assign_with_size_alt1(
         v6 + 27, *(_QWORD*)(a2 + 8), *(_QWORD*)(a2 + 16),
         (__int64)(*(_QWORD*)(a2 + 16) - *(_QWORD*)(a2 + 8)) >> 3);
   }

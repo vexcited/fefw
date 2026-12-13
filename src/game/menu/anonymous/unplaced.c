@@ -38,7 +38,7 @@ __int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 
 __int64 GameHr_91bc00(__int64);
 
@@ -196,7 +196,7 @@ extern int game_script_hub_talk_g_choice_menu_result;
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
-void __attribute__((noreturn)) GameRoutine_688200();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 
 void __attribute__((noreturn)) String_60a1d0(void);
 
@@ -429,8 +429,8 @@ __int64 GameHr_717fc0(unsigned __int64*, int);
 __int64 GameRoutine_16477d0_alt1(__int64, const char*, __int64,
                                  __int64) __asm__("GameHr_16477d0");
 
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 
 __int64
 HubTalkNatives_e14270_alt1(__int64,
@@ -438,8 +438,8 @@ HubTalkNatives_e14270_alt1(__int64,
 
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
@@ -450,7 +450,7 @@ unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 
@@ -708,7 +708,7 @@ void game_menu_anonymous_e98b00()
       goto LABEL_26;
     }
   LABEL_35:
-    GameRoutine_688200();
+    std_vector_throw_length_error();
   }
 LABEL_26:
   if (v5 != v6) {
@@ -5487,12 +5487,12 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
       v49_.v52 = 0xFFFF0006FFFF0005LL;
       v49_.v66 = 8;
       v49_.v53 = (unsigned __int64*)0xFFFF0008FFFF0007LL;
-      v12 = GameRoutine_a4dbe0_alt1(v11, v10, 0, &v49_.v49);
+      v12 = task_a4dbe0_rt_alt1(v11, v10, 0, &v49_.v49);
     }
     else {
       v12 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020_alt1((__int64)v47_.v47, v12);
+    fw_text_String_Assign_terminated_text_alt1((__int64)v47_.v47, v12);
   }
   else {
     if (game_gmap_GmapClock_instance_ != 0) {
@@ -5533,21 +5533,22 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
     else {
       v21 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704, v21);
+    fw_text_String_Assign_terminated_text_alt1(
+        *msg_MessageManager_instance__ptr[0] + 14704, v21);
     if (v17 != nullptr) {
       v22 = v17;
     }
     else {
       v22 = *v20;
     }
-    GameRoutine_60a020_alt1(*v18 + 14728, v22);
+    fw_text_String_Assign_terminated_text_alt1(*v18 + 14728, v22);
     if (v19 != nullptr) {
       v23 = v19;
     }
     else {
       v23 = *v20;
     }
-    GameRoutine_60a020_alt1(*v18 + 14752, v23);
+    fw_text_String_Assign_terminated_text_alt1(*v18 + 14752, v23);
     v24 = *v18;
     v49_.v54 = -1;
     v49_.v55 = -1;
@@ -5567,9 +5568,9 @@ _QWORD* game_menu_anonymous_16b21a0(__int64 a1, __int64 a2, __int64 a3,
     v49_.v52 = 0xFFFF0006FFFF0005LL;
     v49_.v66 = 8;
     v49_.v53 = (unsigned __int64*)0xFFFF0008FFFF0007LL;
-    v25 = GameRoutine_a4dbe0_alt1(v24, "MID_NextSelect_Main_Free_Confirm", 0,
-                                  &v49_.v49);
-    GameRoutine_60a020_alt1((__int64)v47_.v47, v25);
+    v25 = task_a4dbe0_rt_alt1(v24, "MID_NextSelect_Main_Free_Confirm", 0,
+                              &v49_.v49);
+    fw_text_String_Assign_terminated_text_alt1((__int64)v47_.v47, v25);
     if (((__int64)v41_.v41[0] & 1) != 0 && v41_.v42 != nullptr) {
       v26 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -5714,7 +5715,7 @@ LABEL_16:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 #pragma GCC visibility pop

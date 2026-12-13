@@ -24,7 +24,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_map_UnitFlags_instance_;
 extern char GameData_1bb7384[2];
 void AIDeploy_1274f90(_QWORD*, __int64, unsigned int, _DWORD*);
-void __attribute__((noreturn)) GameRoutine_11f1220();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) game_14a150();
@@ -285,7 +285,7 @@ void game_11f1960(__int64 a1, __int64 a2)
             if (v10 >=
                 (signed __int64)(*(_QWORD*)(*(_QWORD*)(v6 + 40) + 8LL) - v12) >>
                 3) {
-              GameRoutine_11f1220();
+              std_vector_throw_out_of_range();
             }
             v13 = *(_QWORD*)(v12 + 8 * v10);
             v14 = *(unsigned __int8*)(v13 + 33);

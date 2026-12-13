@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_821090(_QWORD);
+__int64 Signal_Shoot_821090(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_ProcList_Call_9bcfa0(_QWORD, _QWORD);
 extern __int64 (*GameData_20fba30[])();
@@ -283,7 +283,7 @@ game_menu_anonymous_AcceptMenuItem_Yes_ACall_closure1_Invoke(__int64 a1,
 
   v2 = *a2;
   v8 = "LGV_XXX_Notice_Unlock_Quest_001";
-  v5_.v6 = *(_QWORD*)(GameRoutine_821090(37) + 8);
+  v5_.v6 = *(_QWORD*)(Signal_Shoot_821090(37) + 8);
   v5_.v5 = game_HashString(v5_.v6);
   result = GameHr_717fc0(&v5_.v5, 1);
   if ((result & 1) != 0) {

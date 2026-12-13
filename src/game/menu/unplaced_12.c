@@ -11,7 +11,7 @@ _BYTE* ProcInst_657a50(__int64, char);
 _QWORD* RouteMenuItem_166e340(__int64, __int64, _QWORD*, _QWORD*, _QWORD*,
                               __int64, __int64, __int64, __int64);
 _QWORD* RouteMenuItem_166e450(__int64, __int64, __int64, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 Impl_717e30(char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -89,7 +89,7 @@ extern __int64 game_g_game_setting_ptr;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_688200();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_menu_15cf5a0(__int64 a1);
 __int64 game_menu_178e950(__int64 a1, __int64 a2);
@@ -1271,14 +1271,14 @@ __int64 game_menu_166d2e0(unsigned __int64 a1)
         else {
           v60 = *v33;
         }
-        GameRoutine_60a020(*v31 + 14704, v60);
+        fw_text_String_Assign_terminated_text(*v31 + 14704, v60);
         if (v59 != nullptr) {
           v61 = v59;
         }
         else {
           v61 = *v33;
         }
-        GameRoutine_60a020(*v31 + 14728, v61);
+        fw_text_String_Assign_terminated_text(*v31 + 14728, v61);
         v62 = *v31;
         v107_.v112 = -1;
         v107_.v113 = -1;
@@ -1487,14 +1487,15 @@ __int64 game_menu_166d2e0(unsigned __int64 a1)
   else {
     v42 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v42);
+  fw_text_String_Assign_terminated_text(
+      *msg_MessageManager_instance__ptr[0] + 14704, v42);
   if (v39 != nullptr) {
     v43 = v39;
   }
   else {
     v43 = *v41;
   }
-  GameRoutine_60a020(*v40 + 14728, v43);
+  fw_text_String_Assign_terminated_text(*v40 + 14728, v43);
   v44 = *v40;
   v107_.v112 = -1;
   v107_.v113 = -1;
@@ -1819,7 +1820,7 @@ __int64 game_menu_178e950(__int64 a1, __int64 a2)
   v9 = v7 - v8;
   if (v7 != v8) {
     if ((v9 & 0x8000000000000000LL) != 0) {
-      GameRoutine_688200();
+      std_vector_throw_length_error();
     }
     v10 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          v7 - v8, 16, 0);

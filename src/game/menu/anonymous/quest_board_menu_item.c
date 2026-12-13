@@ -19,7 +19,7 @@ __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
 __int64 GameHr_717fc0(_QWORD, _QWORD);
-__int64 GameRoutine_821090(_QWORD);
+__int64 Signal_Shoot_821090(_QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
 __int64 GameSubquestData_1267be0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_1267cf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -872,7 +872,7 @@ __int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_184a830(
 
   v2 = *a2;
   v8 = "LGV_XXX_Notice_Unlock_Quest_001";
-  v5_.v6 = *(_QWORD*)(GameRoutine_821090(37) + 8);
+  v5_.v6 = *(_QWORD*)(Signal_Shoot_821090(37) + 8);
   v5_.v5 = game_HashString(v5_.v6);
   result = GameHr_717fc0(&v5_.v5, 1);
   if ((result & 1) != 0) {

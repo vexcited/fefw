@@ -8,7 +8,7 @@ struct PseudoSret {
 
 __int64 EmbeddedImage_1889d00(_QWORD, _QWORD, long double);
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 
 __int64 TextBoxEx_188ab20(_QWORD, _QWORD, long double);
 

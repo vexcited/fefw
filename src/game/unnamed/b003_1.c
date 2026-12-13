@@ -303,8 +303,9 @@ __int64 GameRoutine_6054c0_alt1(__int64, __int64,
                                 unsigned __int8*) __asm__("GameHr_6054c0");
 __int64 GameRoutine_606020_alt1(__int64 result, __int64,
                                 __int64) __asm__("GameHr_606020");
-__int64 GameRoutine_606690_alt1(__int64, __int64,
-                                unsigned __int8*) __asm__("game_606690");
+__int64
+RenderTargetTextureInfo_606690_alt1(__int64, __int64,
+                                    unsigned __int8*) __asm__("game_606690");
 __int64 GameRoutine_6067b0_alt1(__int64, __int64,
                                 unsigned __int8*) __asm__("game_6067b0");
 __int64 LayoutEx_579160(__int64, __int64);
@@ -4297,7 +4298,7 @@ __int64 GameHr_59e760(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   LOBYTE(v28_.v28) = v13;
   v28_.v29 = 0x100000000LL;
   v28_.v31 = v12;
-  GameRoutine_606690_alt1(a1 + 64, a2, (unsigned __int8*)&v28_.v28);
+  RenderTargetTextureInfo_606690_alt1(a1 + 64, a2, (unsigned __int8*)&v28_.v28);
   v24_.v26 = nullptr;
   v24_.v27 = 0;
   v24_.v24 = 0;

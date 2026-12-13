@@ -107,7 +107,7 @@ __int64 Seq_Unknown5_1137e30();
 __int64 Seq_Unknown12_1137fa0(__int64 a1);
 void Seq_Unknown10();
 __int64 GameHr_112f420(_QWORD, _QWORD);
-__int64 GameHr_113d020(_QWORD);
+__int64 Seq_113d020_hr(_QWORD);
 __int64 GameHr_14899f0(_QWORD, long double);
 __int64 GameHr_1916be0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
@@ -212,7 +212,7 @@ extern char GameData_1aad589[6];
 extern int* GameData_212fa28;
 void _ZNSt3__16vectorIN4game16UnrecoveredValueILj6ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
     __int64*, _QWORD*);
-void GameHr_113d8b0(__int64);
+void Seq_113d8b0_hr(__int64);
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
 void Seq_1132580_alt1(__int64*, _QWORD*) __asm__("Seq_1132580");
@@ -297,7 +297,7 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
-bool GameHr_113dc10(__int64, int);
+bool Seq_113dc10_hr(__int64, int);
 extern _UNKNOWN* GameData_212deb8;
 extern __int64 (*GameData_2011b20[])();
 extern int* GameData_212deb0;
@@ -338,7 +338,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 void GameHr_1139820(__int64);
-void GameRoutine_113d020_alt1(__int64) __asm__("GameHr_113d020");
+void Seq_113d020_rt_alt1(__int64) __asm__("Seq_113d020_hr");
 void GameRoutine_14899f0_alt1(__int64) __asm__("GameHr_14899f0");
 void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
@@ -752,7 +752,7 @@ void Seq_Destructor_1130ae0(__int64 a1)
   }
   game_1196c00(a1 + 536);
   GameHr_1139820(a1 + 400);
-  GameRoutine_113d020_alt1(a1 + 216);
+  Seq_113d020_rt_alt1(a1 + 216);
   v56 = *(_QWORD*)(a1 + 192);
   *(_QWORD*)(a1 + 160) = kaneko_WPHolder_vtable;
   if (v56 != 0) {
@@ -3260,7 +3260,7 @@ void Seq_Unknown3_1133970(__int64 a1)
     }
   }
   game_113f060(a1 + 216);
-  GameHr_113d8b0(a1 + 216);
+  Seq_113d8b0_hr(a1 + 216);
 }
 
 void Seq_1133a20(__int64 a1)
@@ -4347,7 +4347,7 @@ LABEL_64:
     v35 = (v34 & 8) != 0 ? 2 : 3;
     if ((v35 & v34) == 0) {
       if (*v23 != 0 && *(_BYTE*)(*v23 + 206) == 1) {
-        GameHr_113dc10(a1 + 216, v33);
+        Seq_113dc10_hr(a1 + 216, v33);
         v7 = a1;
       }
       v36 = *(unsigned __int8**)(v7 + 16);
@@ -4362,7 +4362,7 @@ LABEL_64:
     }
   }
 LABEL_78:
-  if (GameHr_113dc10(v7 + 216, v33)) {
+  if (Seq_113dc10_hr(v7 + 216, v33)) {
     if (game_ProcGameSkipView_instance_ == 0 ||
         (unsigned int)*(unsigned __int8*)(game_ProcGameSkipView_instance_ +
                                           152) -

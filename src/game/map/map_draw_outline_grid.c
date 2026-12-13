@@ -14,7 +14,7 @@ __int64 MapDrawOutlineGrid_DeletingDestructor_alt1(_QWORD* a1) __asm__(
 _QWORD* game_10027c0(_QWORD*, char*);
 __int64 CharacterController_d42d20(__int64 result, char*, char*,
                                    unsigned __int64);
-__int64 GameHr_f9f740(__int64**, unsigned __int64*, _QWORD**);
+__int64 MapDrawOutlineGrid_f9f740_hr(__int64**, unsigned __int64*, _QWORD**);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_map_f54910(__int64);
@@ -329,7 +329,7 @@ void MapDrawOutlineGrid_Unknown3(__int64 a1)
     if (v26 == 0) {
     LABEL_53:
       v99[0] = &v98;
-      v30 = GameHr_f9f740((__int64**)v22, &v98, v99);
+      v30 = MapDrawOutlineGrid_f9f740_hr((__int64**)v22, &v98, v99);
       v31 = v30;
       *(_QWORD*)(v30 + 56) = LANES128(v79_.v79[0]).n128_u64[1];
       v32 = v79_.v79[2];
@@ -375,7 +375,7 @@ void MapDrawOutlineGrid_Unknown3(__int64 a1)
       *(_QWORD*)(v31 + 256) = v45;
       *(_QWORD*)(v31 + 264) = v46;
       v99[0] = &v98;
-      v26 = GameHr_f9f740((__int64**)v22, &v98, v99);
+      v26 = MapDrawOutlineGrid_f9f740_hr((__int64**)v22, &v98, v99);
       *(_BYTE*)(v26 + 272) = 1;
       v47 = v26 + 48;
       v48 = *(_QWORD*)(v26 + 48);

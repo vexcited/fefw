@@ -19,7 +19,7 @@ bool game_menu_CorpsSelectDialog_SortAndFilter_lambda0_Invoke(__int64 a1,
 __int64 Alignment_56b600(__int64 result);
 __int64 BasicMenu_16e1f40(__int64 result, __int64, __int64);
 __int64 CorpsManager_9726e0(__int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Pane_58f8a0(__int64);
@@ -60,8 +60,8 @@ void LayoutAccessor_1562060(__int64*, __int64, _BYTE*);
 __int64 game_menu_CorpsSelectDialog_SortAndFilter(__int64 a1);
 __int64 CorpsSelectDialog_Unknown88_alt1(__int64 result) __asm__(
     "CorpsSelectDialog_Unknown88");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             unsigned int*) __asm__("LayoutAccessor_1562cf0");
@@ -74,8 +74,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 void LayoutAccessor_1562060_alt1(__int64*, const char*,
@@ -595,7 +595,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
         v93_.v96 = 0xFFFF0006FFFF0005LL;
         v93_.v110 = 8;
         v93_.v97 = (unsigned __int64*)0xFFFF0008FFFF0007LL;
-        v55 = GameRoutine_a4dbe0_alt1(v54, "MID_Sys_ValueEmpty", 0, &v93_.v93);
+        v55 = task_a4dbe0_rt_alt1(v54, "MID_Sys_ValueEmpty", 0, &v93_.v93);
         if (v55 != nullptr) {
           v56 = (__int64)v55;
           v57 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
@@ -686,7 +686,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
     v93_.v93 = (__int64 (**)(void))(GameData_212e348 + 2);
     v93_.v94 = (__int64*)0xFFFF0001FFFF0000LL;
     v93_.v110 = 8;
-    v24 = GameRoutine_a4dbe0_alt1(v22, "MID_Sys_ValueEmpty", 0, &v93_.v93);
+    v24 = task_a4dbe0_rt_alt1(v22, "MID_Sys_ValueEmpty", 0, &v93_.v93);
     if (v24 != nullptr) {
       v25 = (__int64)v24;
       v26 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952), "T_LvNum");
@@ -713,7 +713,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
     v93_.v96 = 0xFFFF0006FFFF0005LL;
     v93_.v110 = 8;
     v93_.v97 = (unsigned __int64*)0xFFFF0008FFFF0007LL;
-    v28 = GameRoutine_a4dbe0_alt1(v27, "MID_Sys_ValueEmpty", 0, &v93_.v93);
+    v28 = task_a4dbe0_rt_alt1(v27, "MID_Sys_ValueEmpty", 0, &v93_.v93);
     if (v28 != nullptr) {
       v29 = (__int64)v28;
       v30 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952), "T_HpNum");
@@ -741,7 +741,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
     v93_.v93 = (__int64 (**)(void))(GameData_212e348 + 2);
     v93_.v94 = (__int64*)0xFFFF0001FFFF0000LL;
     v93_.v110 = 8;
-    v33 = GameRoutine_a4dbe0_alt1(v31, "MID_Sys_ValueEmpty", 0, &v93_.v93);
+    v33 = task_a4dbe0_rt_alt1(v31, "MID_Sys_ValueEmpty", 0, &v93_.v93);
     if (v33 != nullptr) {
       v34 = (__int64)v33;
       v35 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
@@ -769,7 +769,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
     v93_.v96 = 0xFFFF0006FFFF0005LL;
     v93_.v110 = 8;
     v93_.v97 = (unsigned __int64*)0xFFFF0008FFFF0007LL;
-    v37 = GameRoutine_a4dbe0_alt1(v36, "MID_Sys_ValueEmpty", 0, &v93_.v93);
+    v37 = task_a4dbe0_rt_alt1(v36, "MID_Sys_ValueEmpty", 0, &v93_.v93);
     if (v37 != nullptr) {
       v38 = (__int64)v37;
       v39 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
@@ -855,7 +855,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
     v80 = "MID_Gmap_CoopsSelect_Hub_Enable";
     v81 = 11;
   }
-  GameRoutine_60a020_alt1((__int64)&v93_.v93, v80);
+  fw_text_String_Assign_terminated_text_alt1((__int64)&v93_.v93, v80);
   if (((unsigned __int8)v93_.v93 & 1) != 0) {
     v82 = (const char*)v93_.v95;
   }

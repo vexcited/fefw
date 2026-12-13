@@ -366,11 +366,13 @@ __int64 GameRoutine_5fe310_alt1(__int64, _QWORD*,
 
 __int64 GameRoutine_605ae0_alt1(unsigned __int16*) __asm__("GameHr_605ae0");
 
-__int64 GameRoutine_6063a0_alt1(__int64, __int64*, __int64, _QWORD*, __int64,
-                                __int64) __asm__("game_6063a0");
+__int64 RenderTargetTextureInfo_6063a0_alt1(__int64, __int64*, __int64, _QWORD*,
+                                            __int64,
+                                            __int64) __asm__("game_6063a0");
 
-__int64 GameRoutine_606510_alt1(__int64, __int64,
-                                unsigned __int8*) __asm__("game_606510");
+__int64
+RenderTargetTextureInfo_606510_alt1(__int64, __int64,
+                                    unsigned __int8*) __asm__("game_606510");
 
 __int64 ScalableFont_564ea0(__int64 result, unsigned int, unsigned int);
 
@@ -5667,12 +5669,13 @@ __int64 GameHr_5600a0(__int64 a1, __int64* a2, __int64 a3, __int64 a4)
     *(_QWORD*)(result + 80) = v9;
     v14 = **(_QWORD**)(result + 40);
     *(_QWORD*)(a1 + 40) = v14;
-    GameRoutine_6063a0_alt1(*(_QWORD*)(v14 + 128), a2, v14 + 16,
-                            *(_QWORD**)(*(_QWORD*)(v14 + 104) + 40LL),
-                            *(_QWORD*)(*(_QWORD*)(v14 + 104) + 48LL) -
-                                *(_QWORD*)(*(_QWORD*)(v14 + 104) + 16LL) +
-                                **(_QWORD**)(v14 + 112) - 16LL,
-                            *(unsigned int*)(v14 + 80));
+    RenderTargetTextureInfo_6063a0_alt1(
+        *(_QWORD*)(v14 + 128), a2, v14 + 16,
+        *(_QWORD**)(*(_QWORD*)(v14 + 104) + 40LL),
+        *(_QWORD*)(*(_QWORD*)(v14 + 104) + 48LL) -
+            *(_QWORD*)(*(_QWORD*)(v14 + 104) + 16LL) + **(_QWORD**)(v14 + 112) -
+            16LL,
+        *(unsigned int*)(v14 + 80));
     v18_.v24 = 0;
     v18_.v25 = 0;
     v18_.v22 = 0;
@@ -5691,8 +5694,8 @@ __int64 GameHr_5600a0(__int64 a1, __int64* a2, __int64 a3, __int64 a4)
     v18_.v24 = *(_QWORD*)(v14 + 128);
     HIDWORD(v18_.v22) = *(_DWORD*)(v14 + 48);
     WORD1(v18_.v20) = *(_WORD*)(v14 + 22);
-    return GameRoutine_606510_alt1(v17, (__int64)a2,
-                                   (unsigned __int8*)&v18_.v18);
+    return RenderTargetTextureInfo_606510_alt1(v17, (__int64)a2,
+                                               (unsigned __int8*)&v18_.v18);
   }
   return result;
 }

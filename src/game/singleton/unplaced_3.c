@@ -18,7 +18,7 @@ float game_map_CursorDrawInfo_GetHeightTop(__int64, int, int, int, int,
 unsigned __int64 HeightCellMap_1003040(unsigned __int64 result,
                                        unsigned __int8*, int, int);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_74e1f0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_singleton_fe96c0(__int64 a1);
 __int64* GameHr_122f660(__int64* result);
@@ -330,7 +330,7 @@ void game_singleton_fe96c0(__int64 a1)
                     v61 = (__int64)(v51 - v59) >> 2;
                     v62 = v61 + 1;
                     if ((unsigned __int64)(v61 + 1) >> 62 != 0) {
-                      GameRoutine_74e1f0(),
+                      std_vector_throw_length_error(),
                           v10 = COERCE_AS(__typeof__(v10),
                                           PSEUDO_REGISTER(float, "s0", "=w")),
                           v26 = COERCE_AS(__typeof__(v26),

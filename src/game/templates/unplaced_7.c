@@ -57,9 +57,9 @@ unsigned __int64 strlen_plt(const char*);
 void GameHr_1596fe0(__int64, int);
 void GameHr_1683020(__int64*);
 void GameHr_16832b0(_QWORD*, __int64, __int64, __int64, const char*);
-void __attribute__((noreturn)) GameRoutine_12680d0();
-void __attribute__((noreturn)) GameRoutine_16834f0();
-void __attribute__((noreturn)) GameRoutine_1683510();
+void __attribute__((noreturn)) std_vector_throw_length_error_12680d0();
+void __attribute__((noreturn)) std_vector_throw_length_error_16834f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_1683510();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void game_templates_167fe20(__int64, __int64);
@@ -549,7 +549,7 @@ void game_templates_1680560(__int64 a1)
       }
     }
   LABEL_433:
-    GameRoutine_12680d0(),
+    std_vector_throw_length_error_12680d0(),
         v246 = COERCE_AS(__typeof__(v246), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v1", "=w"));
@@ -842,7 +842,7 @@ LABEL_44:
           v97 = *(_QWORD**)(v284_.v287 + 256);
           v98 = 0x4EC4EC4EC4EC4EC5LL * ((__int64)(v96 - (_QWORD)v97) >> 3) + 1;
           if (v98 > 0x276276276276276LL) {
-            GameRoutine_1683510(),
+            std_vector_throw_length_error_1683510(),
                 v246 = COERCE_AS(__typeof__(v246),
                                  PSEUDO_REGISTER(__n128, "v0", "=w")),
                 v7 = COERCE_AS(__typeof__(v7),
@@ -1004,7 +1004,7 @@ LABEL_44:
         v85 = v84 + 1;
         if ((unsigned __int64)(v84 + 1) >> 60 != 0) {
         LABEL_432:
-          GameRoutine_16834f0(),
+          std_vector_throw_length_error_16834f0(),
               v246 = COERCE_AS(__typeof__(v246),
                                PSEUDO_REGISTER(__n128, "v0", "=w")),
               v7 = COERCE_AS(__typeof__(v7),

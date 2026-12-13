@@ -8,7 +8,7 @@ __int64 GameHr_181b920(int, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_207f400[35];
@@ -106,14 +106,14 @@ void game_menu_1674860(__int64 a1)
           else {
             v16 = *v12;
           }
-          GameRoutine_60a020((char*)(*v7 + 14704), v16);
+          fw_text_String_Assign_terminated_text((char*)(*v7 + 14704), v16);
           if (v15 != nullptr) {
             v17 = v15;
           }
           else {
             v17 = *v12;
           }
-          GameRoutine_60a020((char*)(*v7 + 14728), v17);
+          fw_text_String_Assign_terminated_text((char*)(*v7 + 14728), v17);
           v11 = "MID_Config_Status_Split";
           goto LABEL_32;
         }

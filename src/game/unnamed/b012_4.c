@@ -10,7 +10,7 @@ extern __int64 GameData_2216820;
 extern char GameData_2216858;
 __int64 CmdBtlInfoWindow_17c6540(_QWORD, _QWORD);
 __int64 MapCombatPrediction_19f2a10_rt(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19f3620(_QWORD, _QWORD);
+__int64 MapCombatPrediction_19f3620(_QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(__int64);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64

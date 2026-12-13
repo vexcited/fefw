@@ -16,7 +16,7 @@ __int64
 __int64 GameConverge_8ef040(float*, unsigned int*, int*, int*);
 __int64 GameHr_a15480(_QWORD*);
 __int64 GameHr_a15ec0(_QWORD);
-__int64 GameHr_a16aa0(__int64, char*, __int64, char);
+__int64 game_map_TargetMask_a16aa0_hr(__int64, char*, __int64, char);
 __int64 MapUtil_753570(_QWORD, _QWORD);
 __int64 Mind_746340(_QWORD, _QWORD);
 __int64 TargetMask_a19570(_QWORD);
@@ -671,8 +671,9 @@ LABEL_51:
   }
 LABEL_166:
   if (a1[3] != a1[4]) {
-    GameHr_a16aa0(a1[3], (char*)a1[4],
-                  (2 * __clz((__int64)(a1[4] - a1[3]) >> 2)) ^ 0x7E, 1);
+    game_map_TargetMask_a16aa0_hr(
+        a1[3], (char*)a1[4], (2 * __clz((__int64)(a1[4] - a1[3]) >> 2)) ^ 0x7E,
+        1);
   }
   if (a1[20] != 0) {
     v95 = (_QWORD*)a1[19];

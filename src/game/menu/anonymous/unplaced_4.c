@@ -12,7 +12,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void game_menu_f6be60(PSEUDO_X8, __int64, int);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_67ed20(_QWORD*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __attribute__((swiftcall)) void GameSituation_906320(PSEUDO_X8, __int64,
                                                    __int64*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -380,7 +380,8 @@ __attribute__((swiftcall)) void game_menu_anonymous_16b1fb0(PSEUDO_X8 x8_)
   v2 = (char*)v12_.v12 + 1;
   if (game_GameModeData_instance_ != 0 &&
           *(_DWORD*)(game_GameModeData_instance_ + 60) == 2 &&
-          (GameRoutine_60a020((__int64)v12_.v12, "MID_NextSelect_Main_Part2"),
+          (fw_text_String_Assign_terminated_text((__int64)v12_.v12,
+                                                 "MID_NextSelect_Main_Part2"),
            (v12_.v12[0] & 1) != 0) &&
           (v2 = (const char*)v12_.v12[2], v12_.v12[2] == 0) ||
       *v2 == 0) {

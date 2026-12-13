@@ -44,7 +44,7 @@ __int64 GameHr_136ac50(__int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_1916dd0(__int64, int, const char*, float, __int64, char);
-__int64 GameHr_7e74e0(__int64);
+__int64 AssetTableFile_7e74e0(__int64);
 __int64 GameHr_fa5670();
 __int64 GameHr_1033670(__int64, int);
 __int64 GameHr_11ddb00(__int64);
@@ -54,7 +54,7 @@ __int64 GameHr_155da20(__int64 result, float);
 __int64 ui_155f760(__int64, __int64, const char*);
 __int64 GameHr_15de630(char, __int64, unsigned int);
 __int64 GameHr_15fc1d0(__int64 result, __int64);
-__int64 GameHr_15fc630(__int64);
+__int64 MapOnMapInfo_15fc630(__int64);
 __int64 GameHr_15fedb0(__int64);
 __int64 GameHr_15ff090(__int64);
 __int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj58EEEED2B8nn210108Ev(
@@ -68,7 +68,7 @@ __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 GameHr_5766a0(__int64, const char*);
 __int64 GameHr_5df100(__int64, unsigned int);
 __int64 _Z15GameStub_5df110v(_QWORD);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_64be60();
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameHr_fa54a0();
@@ -379,11 +379,11 @@ void KeyIcon_17aa380(__int64, const char*, unsigned int);
 void MapOnMapInfo_15fbb90(_QWORD*, unsigned int);
 void SpineCaptureProcessor_191e360(_DWORD*, unsigned __int64, char);
 void UnitMastery_7fe910(__int64*, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_1918110();
+void __attribute__((noreturn)) std_vector_throw_length_error_1918110();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_fa64f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_fa64f0();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
 void __cxa_guard_release(__int64);
@@ -2783,7 +2783,7 @@ void game_fa4f80(__int64 a1, __int64 a2)
   *(_QWORD*)(v7 + 168) = 0;
   if (v10 != (_QWORD*)v9) {
     if ((v11 & 0x8000000000000000LL) != 0) {
-      GameRoutine_fa64f0();
+      std_vector_throw_length_error_fa64f0();
     }
     v12 = fw_memory_HeapManager_Allocate(*v6, (__int64)v10 - v9, 16, 0);
     *(_QWORD*)(v7 + 152) = v12;
@@ -4964,7 +4964,8 @@ __int64 game_15fc820(__int64 a1, float32x4_t* a2)
                   else {
                     v117 = "Player";
                   }
-                  GameRoutine_60a020((__int64)&v370_.v370, v117),
+                  fw_text_String_Assign_terminated_text((__int64)&v370_.v370,
+                                                        v117),
                       v14 = COERCE_AS(__typeof__(v14),
                                       PSEUDO_REGISTER(__n128, "v1", "=w")),
                       v15 = COERCE_AS(__typeof__(v15),
@@ -5676,7 +5677,7 @@ __int64 game_15fc820(__int64 a1, float32x4_t* a2)
                                   PSEUDO_REGISTER(__n128, "v3", "=w"));
               *(_BYTE*)(a1 + 2393) = v144;
             }
-            v153 = GameHr_7e74e0(v12),
+            v153 = AssetTableFile_7e74e0(v12),
             v14 =
                 COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(__n128, "v1", "=w")),
             v15 =
@@ -9090,7 +9091,7 @@ __int64 game_15fc820(__int64 a1, float32x4_t* a2)
                       v7 != *(unsigned __int8*)(a1 + 2394) ||
                       (v9 != v8) !=
                           (*(_QWORD*)(a1 + 24) != *(_QWORD*)(a1 + 32))) {
-                    GameHr_15fc630(a1),
+                    MapOnMapInfo_15fc630(a1),
                         v14 = COERCE_AS(__typeof__(v14),
                                         PSEUDO_REGISTER(__n128, "v1", "=w")),
                         v15 = COERCE_AS(__typeof__(v15),
@@ -14149,7 +14150,7 @@ LABEL_105:
       v98 = -a7;
     }
     v99 = game_util_Format("%s%d", v89, v98);
-    GameRoutine_60a020((__int64)v222_.v222, v99);
+    fw_text_String_Assign_terminated_text((__int64)v222_.v222, v99);
     v97 = game_util_Format("%d", v98);
   }
   else {
@@ -14214,7 +14215,7 @@ LABEL_105:
     v224_.v224[1] = 0xFFFF0001FFFF0000LL;
     v93 = task_a4dbe0(v91, "MID_Sys_Multiply", 0, v224_.v224);
     v94 = game_util_Format("%s%d%s%d", v86, v90, v93, a8);
-    GameRoutine_60a020((__int64)v222_.v222, v94);
+    fw_text_String_Assign_terminated_text((__int64)v222_.v222, v94);
     v224_.v225 = (const char*)0xFFFF0004FFFF0002LL;
     v224_.v226 = 0xFFFF0006FFFF0005LL;
     v224_.v229 = -1;
@@ -14241,7 +14242,7 @@ LABEL_105:
     v97 = game_util_Format("%d%s%d", v90, v96, a8);
     v68 = a12;
   }
-  GameRoutine_60a020((__int64)v220_.v220, v97);
+  fw_text_String_Assign_terminated_text((__int64)v220_.v220, v97);
   ui_LayoutAccessor_SetPaneVisible((__int64)v65, (__int64)"T_Num_Attack", 1);
   if ((v222_.v222[0] & 1) != 0) {
     v100 = v222_.v223;
@@ -14396,7 +14397,7 @@ LABEL_105:
         else {
           v149 = "MID_Sys_Attack";
         }
-        GameRoutine_60a020((__int64)v224_.v224, v149);
+        fw_text_String_Assign_terminated_text((__int64)v224_.v224, v149);
         v128 = v212[8];
       }
       else {
@@ -14713,7 +14714,7 @@ LABEL_105:
           else {
             v150 = "MID_Sys_Attack";
           }
-          GameRoutine_60a020((__int64)v224_.v224, v150);
+          fw_text_String_Assign_terminated_text((__int64)v224_.v224, v150);
           v128 = v212[7];
         }
       }
@@ -15255,7 +15256,7 @@ void game_18c9b10(__int64* a1, __int64 a2, int a3)
       else {
         v25 = "HellPoint_Sub";
       }
-      GameRoutine_60a020((__int64)&v34_.lo, v25);
+      fw_text_String_Assign_terminated_text((__int64)&v34_.lo, v25);
       v17 = 0;
       goto LABEL_25;
     }
@@ -15379,7 +15380,7 @@ void game_1917fb0(__int64* a1, unsigned __int64 a2)
     v8 = v7 >> 4;
     v9 = (v7 >> 4) + a2;
     if (v9 >> 60 != 0) {
-      GameRoutine_1918110();
+      std_vector_throw_length_error_1918110();
     }
     v10 = v2 - v6;
     v11 = fw_memory_g_heap_manager_ptr;

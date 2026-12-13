@@ -29,7 +29,7 @@ __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-bool GameHr_ad7390(_QWORD*);
+bool ResFile_ad7390(_QWORD*);
 bool GameHr_cf3580(__int64*, __int64*);
 double sin_plt(double);
 double cos_plt(double);
@@ -64,9 +64,9 @@ void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_E
 void GameHr_a8c0c0(__int64);
 void GameHr_bd6740(__int64, __int64, _QWORD*, char);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_688200();
+void __attribute__((noreturn)) std_vector_throw_length_error_688200();
 void __attribute__((noreturn)) GameHr_8123d0();
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error_98f290();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
@@ -380,7 +380,7 @@ LABEL_11:
                    48LL),
       0);
   v12 = *(_QWORD*)(v8 + 56);
-  if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 && GameHr_ad7390((_QWORD*)v12)) {
+  if (v12 != 0 && *(_BYTE*)(v12 + 165) == 1 && ResFile_ad7390((_QWORD*)v12)) {
     v13 = *(_QWORD*)(v8 + 64);
     LANES128(f_.v251[0]).n128_u64[0] = *(_QWORD*)(v8 + 56);
     LANES128(f_.v251[0]).n128_u64[1] = v13;
@@ -1336,7 +1336,7 @@ LABEL_240:
   v223 = v222 + 1;
   if ((unsigned __int64)(v222 + 1) >> 61 != 0) {
   LABEL_293:
-    GameRoutine_98f290();
+    std_vector_throw_length_error_98f290();
   }
   v224 = v218 - v220;
   if (v224 >> 2 > v223) {
@@ -1511,7 +1511,7 @@ __int64 game_singleton_17ab020(__int64 a1, int* a2, __int64 a3)
   v11 = v9 - v10;
   if (v9 != v10) {
     if ((v11 & 0x8000000000000000LL) != 0) {
-      GameRoutine_688200();
+      std_vector_throw_length_error_688200();
     }
     v12 = fw_memory_HeapManager_Allocate(*v6, v9 - v10, 16, 0);
     v13 = v12 + v11;

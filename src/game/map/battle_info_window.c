@@ -269,7 +269,7 @@ char* LayoutAccessor_1562060_alt2(char* result, __int64, const char*) __asm__(
 extern _QWORD GameData_1b017c8[4];
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64* GameData_212c880[5];
-void GameHr_1839f80(__int64, _DWORD*, int);
+void BattleInfoWindow_1839f80_hr(__int64, _DWORD*, int);
 void game_183a1a0(__int64, __int16, int);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -1625,7 +1625,8 @@ void BattleInfoWindow_1833f20(__int64* a1, int a2)
                   if (v121_.v122 != v121_.v121) {
                     v65 = 0;
                     do {
-                      GameHr_1839f80((__int64)&v111_.v111, &v106, v65++);
+                      BattleInfoWindow_1839f80_hr((__int64)&v111_.v111, &v106,
+                                                  v65++);
                     } while (v65 < (v121_.v122 - v121_.v121) >> 2);
                     v59 = v118_.v118;
                     v60 = v118_.v119;
@@ -1654,7 +1655,8 @@ void BattleInfoWindow_1833f20(__int64* a1, int a2)
                   if (v121_.v122 != v121_.v121) {
                     v75 = 0;
                     do {
-                      GameHr_1839f80((__int64)&v111_.v111, &v106, v75++);
+                      BattleInfoWindow_1839f80_hr((__int64)&v111_.v111, &v106,
+                                                  v75++);
                     } while (v75 < (v121_.v122 - v121_.v121) >> 2);
                     v59 = v118_.v118;
                     v60 = v118_.v119;

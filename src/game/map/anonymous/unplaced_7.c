@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64* game_UnitPool_Get(_BYTE*);
-__int64 GameHr_1083840(__int64 result);
-__int64 GameHr_78e5d0(__int64);
+__int64 CharacterBuilder_fn_1083840(__int64 result);
+__int64 ProcMapSeqTargetSelect_78e5d0(__int64);
 __int64 GameHr_a15d40(__int64 result);
 __int64 GameHr_a7c6a0(__int64 result, __int64);
 __int64 ITarget_7730f0(__int64);
@@ -129,7 +129,7 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
             GameHr_a7c6a0(v16, v14);
           } while (v12 != v13);
         }
-        GameHr_1083840(v3);
+        CharacterBuilder_fn_1083840(v3);
       }
       result = *(_QWORD*)(v5 + 120);
       *(float*)(v5 + 128) = a2;

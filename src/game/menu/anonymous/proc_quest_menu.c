@@ -62,7 +62,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameHr_1846260(__int64);
+__int64 ProcQuestMenu_1846260_hr(__int64);
 __int64 game_gameui_15d4ba0(__int64, __int64*, char, unsigned __int8, char);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
@@ -348,7 +348,7 @@ __int64 ProcQuestMenu_Unknown88(__int64 a1)
 
   v1 = *(__int64 (****)())(a1 + 336);
   if (v1 == nullptr || *v1 != game_menu_anonymous_MainquestMenuItem_vtable) {
-    GameHr_1846260(a1);
+    ProcQuestMenu_1846260_hr(a1);
     v3 = 0;
     goto LABEL_4;
   }
@@ -625,7 +625,7 @@ LABEL_5:
   result = game_gmap_SpotMgr_FindSpot(result);
   if (result != 0) {
     if (*(_BYTE*)(a1 + 1096) == 1) {
-      GameHr_1846260(a1);
+      ProcQuestMenu_1846260_hr(a1);
     }
     else {
       game_menu_anonymous_ProcQuestMenu_ShowMap_1845b60(a1);

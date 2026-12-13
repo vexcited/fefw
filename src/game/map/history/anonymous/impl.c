@@ -22,13 +22,13 @@ __int64 Impl_DeletingDestructor_1286dc0_alt1(_QWORD* a1) __asm__(
 __int64
 Impl_Destructor_12a72c0_alt1(__int64 result) __asm__("Impl_Destructor_12a72c0");
 __int64 GameHr_12274e0(__int64 result, __int64*);
-__int64 GameHr_1235300(_QWORD);
+__int64 Impl_1235300_hr(_QWORD);
 __int64 GameHr_123e8c0(_QWORD);
-__int64 GameHr_123eae0(void);
+__int64 Impl_123eae0_hr(void);
 __int64 game_map_history_anonymous_1241280(__int64 result, unsigned __int64,
                                            int, int);
 __int64 GameHr_1242460(_QWORD*, unsigned __int64);
-__int64 GameHr_1285760(_QWORD, _QWORD);
+__int64 Impl_1285760_hr(_QWORD, _QWORD);
 __int64 GameHr_12a5400(_QWORD*, __int64);
 __int64 Impl_12a6e80_alt1(_QWORD) __asm__("Impl_12a6e80");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -146,8 +146,8 @@ __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2)
     v4 = game_script_map_obj_g_object_records;
     if (game_script_map_obj_g_object_records == 0) {
     LABEL_13:
-      v8 = GameHr_1285760(a1, a2);
-      v9 = GameHr_1235300(v8);
+      v8 = Impl_1285760_hr(a1, a2);
+      v9 = Impl_1235300_hr(v8);
       result = GameHr_123e8c0(v9);
       *((_DWORD*)v2 + 3) = 0;
       *(_QWORD*)((char*)v2 + 828) = 0;
@@ -186,7 +186,7 @@ __int64 game_map_history_anonymous_Impl_RegisterAll(_QWORD* a1, __int64 a2)
     a1 = (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*a1 + v7))(a1, a2);
     goto LABEL_12;
   }
-  result = GameHr_123eae0();
+  result = Impl_123eae0_hr();
 LABEL_14:
   *((_BYTE*)v2 + 9) = 0;
   return result;

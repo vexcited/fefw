@@ -61,8 +61,8 @@ bool GameHr_6068e0(__int64*);
 bool _Z15GameStub_606980m(_QWORD*);
 bool GameHr_fb1e50(__int64, const char*);
 bool snd_hasSound(unsigned __int8*);
-char* GameRoutine_60a020(char*, const char*);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 const char* snd_fnd_calcCrc32Reverse(const char* result, int);
 extern _UNKNOWN* GameData_21a4400;
 extern _UNKNOWN* GameData_21a4420;
@@ -460,8 +460,8 @@ __int64 game_604160(__int64 a1, __int64* a2, __int64 a3)
     do {
       v70 = (unsigned int*)GameHr_604000(a3, v67);
       if (v70 != nullptr) {
-        GameRoutine_60a060((char*)&v129_.v129[3 * v150_.v174],
-                           *((_QWORD*)v70 + 1), *v70);
+        fw_text_String_Assign_explicit_length(
+            (char*)&v129_.v129[3 * v150_.v174], *((_QWORD*)v70 + 1), *v70);
         v71 = v150_.v174;
         v72 = &v129_.v129[3 * v150_.v174];
         if ((*(_BYTE*)v72 & 1) != 0) {
@@ -1092,7 +1092,7 @@ void game_14a20b0(__int64* a1)
                     goto LABEL_27;
                   }
                 }
-                GameRoutine_60a020(
+                fw_text_String_Assign_terminated_text(
                     (char*)a1 + 56,
                     *(const char**)(*(_QWORD*)(*a1 + 24) + 96LL)),
                     v29 = COERCE_AS(__typeof__(v29),
@@ -1127,7 +1127,7 @@ void game_14a20b0(__int64* a1)
                                        : (unsigned __int8*)a1 + 57;
                 if (!snd_hasSound(v13)) {
                 LABEL_37:
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       (char*)a1 + 56,
                       *(const char**)(*(_QWORD*)(*a1 + 24) + 96LL)),
                       v29 = COERCE_AS(__typeof__(v29),

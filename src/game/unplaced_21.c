@@ -43,7 +43,7 @@ __int64 ui_155f760(__int64, __int64, const char*);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameHr_6c6da0(__int64);
 __int64 GameHr_73a560(_QWORD*);
@@ -3232,7 +3232,7 @@ __attribute__((swiftcall)) void game_113b050(PSEUDO_X8 x8_, const char* a1)
       goto LABEL_123;
     }
     sprintf((__int64)v67, "V_%s", a1);
-    GameRoutine_60a020((__int64)&v70_.v70, v67);
+    fw_text_String_Assign_terminated_text((__int64)&v70_.v70, v67);
     if (!v17) {
       goto LABEL_117;
     }
@@ -3422,7 +3422,7 @@ __attribute__((swiftcall)) void game_113b050(PSEUDO_X8 x8_, const char* a1)
               v53 = (char*)&v64_.v64 + 1;
             }
             sprintf((__int64)v67, "V_PTV_%s_%02d", v53, v50);
-            GameRoutine_60a020((__int64)&v70_.v70, v67);
+            fw_text_String_Assign_terminated_text((__int64)&v70_.v70, v67);
             if (*v24 != 0) {
               v54 = (v70_.v70 & 1) != 0 ? (unsigned __int8*)v70_.v72
                                         : (unsigned __int8*)&v70_.v70 + 1;

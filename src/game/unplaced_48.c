@@ -6,7 +6,7 @@ _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_1562680(__int64 result, const char*, float);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -21,7 +21,7 @@ extern char* GameData_21088f8[3];
 extern char GameData_1a9f09e;
 float LayoutAccessor_15638b0(__int64*, char*, char);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_bef610();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _BYTE* game_beefc0(char** a1, __int64 a2, __int64 a3, __int64 a4,
                    unsigned int a5, unsigned int a6, __int64 a7);
@@ -254,7 +254,7 @@ LABEL_21:
   v23 = v21 - *a1;
   v24 = 1 - 0x3333333333333333LL * (v23 >> 5);
   if (v24 > 0x199999999999999LL) {
-    GameRoutine_bef610();
+    std_vector_throw_length_error();
   }
   v25 = fw_memory_g_heap_manager_ptr;
   v26 = 0xCCCCCCCCCCCCCCCDLL * ((v20 - *a1) >> 5);
@@ -545,7 +545,7 @@ void game_18c9f10(__int64 a1, char a2, int a3, int a4, char a5)
     else {
       v10 = "HellPoint_Main";
     }
-    GameRoutine_60a020((__int64)&v27_.v27, v10);
+    fw_text_String_Assign_terminated_text((__int64)&v27_.v27, v10);
     a5 = v9;
     a4 = v8;
     break;

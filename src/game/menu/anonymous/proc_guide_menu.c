@@ -185,8 +185,8 @@ _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_trai
 __int64 FacilityUtil_949cf0();
 __int64 GameHr_1843b80(__int64, char);
 __int64 GameHr_16a4d20(__int64, int, char);
-__int64 GameHr_170f8c0(__int64, char);
-__int64 GameHr_1716d90(__int64, char);
+__int64 ProcGuideMenu_170f8c0_hr(__int64, char);
+__int64 ProcGuideMenu_1716d90_hr(__int64, char);
 __int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 game_ffc660(unsigned int, const char*);
 __int64
@@ -978,7 +978,7 @@ void game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(__int64 a1, int a2)
   }
   if (a2 <= 1) {
     if (a2 != 0) {
-      if (GameHr_170f8c0(a1, *(_BYTE*)(a1 + 1071)) != 0) {
+      if (ProcGuideMenu_170f8c0_hr(a1, *(_BYTE*)(a1 + 1071)) != 0) {
         v6 = "MID_GuideMenu_Honor_Help";
         if (game_GameModeData_instance_ != 0 &&
             *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
@@ -1046,7 +1046,7 @@ void game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(__int64 a1, int a2)
     }
     goto LABEL_83;
   }
-  if (GameHr_1716d90(a1, *(_BYTE*)(a1 + 1071)) == 0) {
+  if (ProcGuideMenu_1716d90_hr(a1, *(_BYTE*)(a1 + 1071)) == 0) {
     goto LABEL_23;
   }
   v6 = "MID_GuideMenu_Calender_Help";

@@ -105,7 +105,7 @@ __int64 TelopLevelUp_1748c20_hr(_QWORD*, __int64, __int64*, __int64, __int64,
                                 __int64, __int64, __int64);
 __int64 ui_155f760(__int64, __int64, const char*);
 __int64 GameHr_1735a70(__int64*, __int64, const char*);
-__int64 GameHr_174a910(__int64);
+__int64 TelopLevelUp_174a910_hr(__int64);
 __int64 LayoutAccessor_155cda0(__int64 result, const char*, const char*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155ea30(__int64*);
@@ -442,7 +442,7 @@ LABEL_36:
   v82 = *(_DWORD*)(a1 + 1016);
   v83 = *(_DWORD*)(a1 + 1012);
   v80 = *(_DWORD*)(a1 + 1056);
-  v38 = GameHr_174a910(a1 + 928);
+  v38 = TelopLevelUp_174a910_hr(a1 + 928);
   if (v37 > 0x62 || v38 >= 1) {
     v42 = *(_QWORD*)(a1 + 824);
     v98_.v98 = v42;

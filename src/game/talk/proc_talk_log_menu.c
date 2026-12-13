@@ -82,17 +82,17 @@ void llvm_libcxx_21_libcxx_include_functional_1139a00_alt1(_QWORD*) __asm__(
     "llvm_libcxx_21_libcxx_include___functional_1139a00");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-_QWORD* GameHr_17d3100(_QWORD* result, __int64, char);
+_QWORD* ProcTalkLogMenu_17d3100_hr(_QWORD* result, __int64, char);
 __attribute__((swiftcall)) void fs_a50740(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void fs_a501f0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void GameHr_113bfb0(PSEUDO_X8, __int64);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
-__int64 GameHr_17d27a0(__int64 result, __int64);
+__int64 ProcTalkLogMenu_17d27a0_hr(__int64 result, __int64);
 __int64 GameHr_1916dd0(__int64, int, const char*, float, __int64, char);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_112ea40(__int64, _BYTE*);
 __int64 GameHr_17d2b20(__int64*, __int64*);
-__int64 GameHr_17d3040(_QWORD*);
+__int64 ProcTalkLogMenu_17d3040_hr(_QWORD*);
 __int64 game_17d3320(__int64 result, char);
 __int64 spine_190b990(__int64 result, char);
 __int64 LayoutAccessor_155ea30(__int64*);
@@ -122,7 +122,7 @@ extern char GameData_1a9f09e;
 float LayoutAccessor_15638b0(__int64*, char*, char);
 int strcmp(const char*, const char*);
 unsigned __int64 strlen(const char*);
-void GameHr_17d2c80(__int64*, __int64*);
+void ProcTalkLogMenu_17d2c80_hr(__int64*, __int64*);
 void game_156c5d0(__int64, __int64, char);
 void game_113af40(__int64, const char*);
 __int64 ProcTalkLogMenu_TalkLogMenuItem_Unknown17(__int64 a1);
@@ -1387,7 +1387,7 @@ LABEL_17:
           else {
             v22 = (__int64*)(*(_QWORD*)(v21 + 64) + 8 * v20);
           }
-          GameHr_17d3100((_QWORD*)(v12 + 1208), *v22, 0);
+          ProcTalkLogMenu_17d3100_hr((_QWORD*)(v12 + 1208), *v22, 0);
         }
       }
     }
@@ -1413,7 +1413,7 @@ LABEL_17:
     LABEL_51:
       v26 = ui_LayoutAccessor_empty__ptr[0];
     }
-    GameHr_17d2c80((__int64*)v24, v26);
+    ProcTalkLogMenu_17d2c80_hr((__int64*)v24, v26);
     v29 = *(_QWORD*)(v2 + 56);
     *(_BYTE*)(v2 + 92) = 1;
     if (v29 == 0) {
@@ -1595,7 +1595,8 @@ LABEL_74:
   if (*(_BYTE*)(v2 + 97) == 1) {
     v52 = __dynamic_cast(*(_QWORD*)(v2 + 8), GameData_212e030[0],
                          &GameData_20d9a00, 0);
-    result = GameHr_17d3040((_QWORD*)(v52 + 120LL * *(int*)(v2 + 88) + 1208));
+    result = ProcTalkLogMenu_17d3040_hr(
+        (_QWORD*)(v52 + 120LL * *(int*)(v2 + 88) + 1208));
     if ((result & 1) != 0) {
       *(_BYTE*)(v2 + 97) = 0;
     }
@@ -2183,7 +2184,7 @@ LABEL_6:
                1) == 0 &&
               (v51 = *(const char**)(v50 + 40)) != nullptr && *v51 != 0 &&
               strcmp(v51, "NoFace") != 0) {
-            GameHr_17d27a0(v36, v50);
+            ProcTalkLogMenu_17d27a0_hr(v36, v50);
             v52 = 0;
             *(_BYTE*)(a1 + 92) = 0;
           }

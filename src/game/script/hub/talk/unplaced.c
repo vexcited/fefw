@@ -8,7 +8,7 @@ _QWORD* HubTalkNatives_e13380(__int64, unsigned __int8**, _QWORD*, _QWORD*,
 __int64* GameHr_d8bae0(__int64**, unsigned __int8*, __int64, __int64**);
 __int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 __int64 game_menu_16497b0(__int64, __int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_d859a0(__int64);
 __int64
 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
@@ -488,7 +488,8 @@ LABEL_9:
     else {
       v32 = (__int64)*msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v32),
+    fw_text_String_Assign_terminated_text(
+        *msg_MessageManager_instance__ptr[0] + 14704, v32),
         v45 = COERCE_AS(__typeof__(v45),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v87 = COERCE_AS(__typeof__(v87),
@@ -499,7 +500,7 @@ LABEL_9:
     else {
       v33 = *v31;
     }
-    GameRoutine_60a020(*v28 + 14728, v33),
+    fw_text_String_Assign_terminated_text(*v28 + 14728, v33),
         v45 = COERCE_AS(__typeof__(v45),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v87 = COERCE_AS(__typeof__(v87),

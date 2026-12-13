@@ -23,8 +23,8 @@ __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_174dbb0(__int64, int);
 __int64 GameHr_717fc0(unsigned __int64*, int);
-__int64 GameRoutine_60a020(__int64, const char*);
-__int64 GameHr_932360(unsigned __int8*, __int64*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
+__int64 UnitVariables_932360(unsigned __int8*, __int64*);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 StatusClass_189dc40(__int64 result, _QWORD* a2, int a3, unsigned int a4,
                             char a5, float a6);
@@ -1510,7 +1510,7 @@ bool game_telop_175d500(__int64 a1, __int64 a2, __int64 a3, int a4,
       *(_QWORD*)(v11 + 840) = a3;
       *(_DWORD*)(v11 + 848) = 0;
     }
-    GameRoutine_60a020(v39, a5);
+    fw_text_String_Assign_terminated_text(v39, a5);
   }
   return a1 != 0;
 }
@@ -1860,7 +1860,7 @@ __int64 game_telop_17644e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
         v15 = &GameData_1a9f09e;
         v16 = v12 + 14704;
       }
-      GameRoutine_60a020(v16, v15);
+      fw_text_String_Assign_terminated_text(v16, v15);
       v17 = *(unsigned __int8*)(a3 + 250);
       if (v17 == 46) {
         v18 = "MID_Sys_Singular_BlazeSkill";
@@ -1914,7 +1914,7 @@ __int64 game_telop_17644e0(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
       else {
         v23 = *v13;
       }
-      GameRoutine_60a020(v21 + 14728, v23);
+      fw_text_String_Assign_terminated_text(v21 + 14728, v23);
       TextBoxEx_188ab20(v9, "MID_Sys_Result_Msg_Acquired_Title");
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
@@ -2320,7 +2320,7 @@ __int64 game_telop_1764d60(__int64 a1, const char* a2)
     Se_80e330(v2, "SE_SYS_Telop_Mini_In");
     GameHr_1378190(v2, "SE_SYS_Telop_Mini_Out");
     Se_80e330(v2, "SE_SYS_Telop_Result");
-    GameRoutine_60a020(v2 + 1168, a2);
+    fw_text_String_Assign_terminated_text(v2 + 1168, a2);
   }
   return v2;
 }
@@ -2893,7 +2893,7 @@ __int64 game_telop_17685e0(__int64 a1, __int64 a2, unsigned __int8* a3)
   Se_80e330(v7, "SE_SYS_Telop_SkillAcquire");
   *(_QWORD*)(v7 + 1168) = a2;
   v21 = Unit_931120(a3);
-  GameRoutine_60a020(v7 + 1176, (const char*)v21);
+  fw_text_String_Assign_terminated_text(v7 + 1176, (const char*)v21);
   v22 = *a3;
   v40[0] = 0;
   v40[1] = a2;
@@ -2904,7 +2904,7 @@ __int64 game_telop_17685e0(__int64 a1, __int64 a2, unsigned __int8* a3)
   }
   *(_QWORD*)(v7 + 1208) =
       *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
-                 8LL * (*(_DWORD*)GameHr_932360(a3, v40) & 0xFFF));
+                 8LL * (*(_DWORD*)UnitVariables_932360(a3, v40) & 0xFFF));
   if (a2 == 0) {
     goto LABEL_31;
   }
@@ -5222,7 +5222,8 @@ __int64 game_telop_176d060(__int64 a1, _BYTE* a2, const char* a3,
   else {
     v25 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v25);
+  fw_text_String_Assign_terminated_text(
+      *msg_MessageManager_instance__ptr[0] + 14704, v25);
   v26 = *v24;
   v29_.v35 = -1;
   v29_.v36 = -1;
@@ -5244,7 +5245,7 @@ __int64 game_telop_176d060(__int64 a1, _BYTE* a2, const char* a3,
   v29_.v33 = -65529;
   v29_.v34 = -65528;
   v27 = task_a4dbe0(v26, a3, 0, &v29_.v29);
-  GameRoutine_60a020(v9 + 1176, v27);
+  fw_text_String_Assign_terminated_text(v9 + 1176, v27);
   Se_80e330(v9, "SE_SYS_Telop_NoticeNewAction");
   return v9;
 }
@@ -6792,7 +6793,7 @@ __int64 game_telop_1775df0(__int64 a1, __int64 a2)
     v17 = (char*)(v5 + 273);
   }
   strcpy(v17, "Layout/Hub.arc");
-  GameRoutine_60a020(v5 + 296, "Hub_TlpResultPerchQuestion");
+  fw_text_String_Assign_terminated_text(v5 + 296, "Hub_TlpResultPerchQuestion");
   GameHr_1374b10(v5, 2);
   Se_80e330(v5, "SE_SYS_Telop_Mini_In");
   strcpy(v19, "FF_Positive5");

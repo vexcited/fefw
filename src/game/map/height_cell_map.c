@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* game_10027c0(_QWORD*, char*);
-bool GameHr_1002980(__int64, int*);
+bool HeightCellMap_1002980_hr(__int64, int*);
 extern _UNKNOWN GameData_1ba290c;
 extern __int64 (*GameData_20004f8[])();
 extern __int64 (*GameData_2000588[])();
@@ -956,49 +956,49 @@ void game_map_HeightCellMap_Commit_lambda1_Invoke(__int64 a1, _BYTE* a2)
 
   if ((a2[76] & 1) == 0) {
     v3 = 0;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[76] = 1;
     }
   }
   if ((a2[77] & 1) == 0) {
     v3 = 1;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[77] = 1;
     }
   }
   if ((a2[78] & 1) == 0) {
     v3 = 2;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[78] = 1;
     }
   }
   if ((a2[79] & 1) == 0) {
     v3 = 3;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[79] = 1;
     }
   }
   if ((a2[80] & 1) == 0) {
     v3 = 4;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[80] = 1;
     }
   }
   if ((a2[81] & 1) == 0) {
     v3 = 5;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[81] = 1;
     }
   }
   if ((a2[82] & 1) == 0) {
     v3 = 6;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[82] = 1;
     }
   }
   if ((a2[83] & 1) == 0) {
     v3 = 7;
-    if (GameHr_1002980((__int64)a2, &v3)) {
+    if (HeightCellMap_1002980_hr((__int64)a2, &v3)) {
       a2[83] = 1;
     }
   }

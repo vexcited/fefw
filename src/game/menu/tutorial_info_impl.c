@@ -55,7 +55,7 @@ __int64 TutorialInfoImpl_17e5830(__int64 result, __int64 a2, __int64 a3,
 __int64 AsyncLoadImage_17e4db0(__int64 result, const char*, char);
 __int64 EmbeddedImage_1889eb0(__int64, _BYTE*);
 extern __int64 GameData_21759e0;
-void __attribute__((noreturn)) GameRoutine_17e6d90();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 const char* Manager_a4aea0(__int64);
 void __attribute__((noreturn)) String_60a1d0();
@@ -867,7 +867,7 @@ __int64 TutorialInfoImpl_17e5d20(__int64 a1, int a2)
                                      8LL) -
                           v2) >>
                          3)) {
-    GameRoutine_17e6d90();
+    std_vector_throw_out_of_range();
   }
   v3 = *(_QWORD*)(v2 + 8LL * a2);
   v5 = *(const char**)(v3 + 72);

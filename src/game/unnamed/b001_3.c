@@ -107,7 +107,7 @@ __int64 GameHr_291150(_QWORD, _QWORD);
 __int64 GameHr_291220(_QWORD, _QWORD);
 __int64 _Z15GameStub_2912d0m(_QWORD);
 __int64 GameHr_294020(__int64);
-__int64 GameHr_2940a0(_QWORD, _QWORD, _QWORD);
+__int64 SequenceSoundPlayer_2940a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2940b0(_QWORD);
 __int64 GameHr_2940e0(_QWORD, _QWORD);
 __int64 GameHr_294180(_QWORD);

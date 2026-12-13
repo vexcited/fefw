@@ -23,7 +23,7 @@ __int64 GameHr_112cc60(__int64 result, unsigned __int8*, unsigned __int8*);
 __int64 memchr_plt(__int64, int, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0b950_alt1(_QWORD, _QWORD, _QWORD);
+__int64 plt_memcpy_alt1(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2adfb0(__int64);
 __int64 GameHr_2b0();
@@ -111,12 +111,12 @@ void GameHr_a5aca0(__int64);
 void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
     __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
-void __attribute__((noreturn)) GameRoutine_113fc50();
+void __attribute__((noreturn)) std_vector_throw_length_error_113fc50();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_892740();
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error_892740();
+void __attribute__((noreturn)) std_vector_throw_length_error_98f290();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
 void __cxa_guard_release(__int64);
@@ -1090,7 +1090,7 @@ __int64 game_10fa9e0(__int64 a1, _QWORD* a2)
       v93 = v92 + 1;
       if ((unsigned __int64)(v92 + 1) >> 61 != 0) {
       LABEL_130:
-        GameRoutine_98f290(),
+        std_vector_throw_length_error_98f290(),
             v13 = COERCE_AS(__typeof__(v13),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -1669,7 +1669,7 @@ void game_113de80(_QWORD* a1, __int64 a2, __int64** a3)
           v26 = (char*)v181 - v11;
           v27 = 0x2E8BA2E8BA2E8BA3LL * (((__int64)v181 - v11) >> 3) + 1;
           if (v27 > 0x2E8BA2E8BA2E8BALL) {
-            GameRoutine_113fc50();
+            std_vector_throw_length_error_113fc50();
           }
           if (0x5D1745D1745D1746LL * ((__int64)(v182 - v11) >> 3) > v27) {
             v27 = 0x5D1745D1745D1746LL * ((__int64)(v182 - v11) >> 3);

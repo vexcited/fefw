@@ -7,7 +7,7 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __n128 GameHr_eaea00(__int64, int, __int64*);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 char** GameHr_eabe20(char** result, __int64, __int64, unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fee6a0[3])();
 extern __int64 (*decltype_c81af0_ptr_1fee688[6])();
 extern __int64 (*game_cmdbtl_CmdBtlBattleAfterEvent_vtable[])();
@@ -15,7 +15,7 @@ extern __int64 (*game_cmdbtl_CmdBtlBattleBeforeEvent_vtable[])();
 extern __int64 (*game_cmdbtl_CmdBtlBattleTalkEvent_vtable[])();
 extern __int64 GameData_212d240;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_c8c1e0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
                           unsigned __int8* a4, __int64* a5);
 
@@ -231,7 +231,7 @@ __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
   else {
     v15 = v13;
   }
-  GameRoutine_60a060((char*)&v141_.v141, v15, v14),
+  fw_text_String_Assign_explicit_length((char*)&v141_.v141, v15, v14),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v16 = *a4;
@@ -248,7 +248,7 @@ __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
   else {
     v18 = (__int64)(a4 + 1);
   }
-  GameRoutine_60a060((char*)&v148_.v148, v18, v17),
+  fw_text_String_Assign_explicit_length((char*)&v148_.v148, v18, v17),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (&v144_.v144 != (char**)a5) {
@@ -700,7 +700,7 @@ __n128 game_script_ecea00(int a1, unsigned __int8* a2, int a3,
           goto LABEL_206;
         }
       LABEL_227:
-        GameRoutine_c8c1e0(),
+        std_vector_throw_length_error(),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
       }
