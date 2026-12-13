@@ -9606,17 +9606,6 @@ __int64 GameHr_5c0780()
   return GameHr_2b0(_Z15GameStub_5c01a0v, &GameData_21a39e8, &GameData_1f50948);
 }
 
-__int64 GameHr_5c5590()
-{
-  __int64 result;
-
-  GameHr_5c0230(GameData_21a3a08);
-  result = GameHr_5c0230(GameData_21a3a10);
-  GameData_21a3a08 = 0;
-  GameData_21a3a10 = 0;
-  return result;
-}
-
 __int64 GameHr_5c55e0(__int64 result, int a2)
 {
   int v2;

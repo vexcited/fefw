@@ -281,6 +281,14 @@ __int64
 game_hub_anonymous_ProcHubSeqEnter_RunLocalWarp_closure_Clone_alt1(__int64);
 __int64 ProcHubSeqEnter_914e40(__int64 a1);
 
+_QWORD** ProcHubSeqEnter_cb2ed0(_QWORD** result, _QWORD* a2);
+float ProcHubSeqEnter_cb2ef0(_DWORD** a1, float* a2);
+__int64 fw_text_String_CopyTerminated_60a270_alt1(_QWORD, _QWORD, _QWORD);
+_QWORD* ProcHubSeqEnter_cb2f00(_QWORD** a1, __int64* a2);
+__int64 GameRoutine_cb2f70(_QWORD, _QWORD, _QWORD);
+_QWORD* ProcHubSeqEnter_cb2f30(_QWORD** a1, __int64* a2);
+_BYTE** ProcHubSeqEnter_cb2f60(_BYTE** result, _BYTE* a2);
+
 __int64 game_hub_anonymous_ProcHubSeqEnter_RunNextTimeline(__int64 result)
 {
   __int64 v1;
@@ -3767,6 +3775,64 @@ LABEL_75:
     return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
         *(_QWORD*)GameData_212bf68 + v42, v58);
   }
+  return result;
+}
+
+_QWORD** ProcHubSeqEnter_cb2ed0(_QWORD** result, _QWORD* a2)
+{
+  **result = *a2;
+  return result;
+}
+
+float ProcHubSeqEnter_cb2ef0(_DWORD** a1, float* a2)
+{
+  float result;
+
+  result = *a2;
+  **a1 = *(_DWORD*)a2;
+  return result;
+}
+
+_QWORD* ProcHubSeqEnter_cb2f00(_QWORD** a1, __int64* a2)
+{
+  _QWORD* result;
+  __int64 v3;
+  __int64 v4;
+
+  result = *a1;
+  if ((*(_BYTE*)a2 & 1) != 0) {
+    return (_QWORD*)fw_text_String_CopyTerminated_60a270_alt1(result, a2[2],
+                                                              a2[1]);
+  }
+  v3 = *a2;
+  v4 = a2[2];
+  result[1] = a2[1];
+  result[2] = v4;
+  *result = v3;
+  return result;
+}
+
+_QWORD* ProcHubSeqEnter_cb2f30(_QWORD** a1, __int64* a2)
+{
+  _QWORD* result;
+  __int64 v3;
+  __int64 v4;
+
+  result = *a1;
+  if ((*(_BYTE*)a2 & 1) != 0) {
+    return (_QWORD*)GameRoutine_cb2f70(result, a2[2], a2[1]);
+  }
+  v3 = *a2;
+  v4 = a2[2];
+  result[1] = a2[1];
+  result[2] = v4;
+  *result = v3;
+  return result;
+}
+
+_BYTE** ProcHubSeqEnter_cb2f60(_BYTE** result, _BYTE* a2)
+{
+  **result = *a2;
   return result;
 }
 

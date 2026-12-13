@@ -732,27 +732,6 @@ float GameHr_c8c210(_DWORD** a1, float* a2)
   return result;
 }
 
-_QWORD** GameHr_cb2ed0(_QWORD** result, _QWORD* a2)
-{
-  **result = *a2;
-  return result;
-}
-
-float GameHr_cb2ef0(_DWORD** a1, float* a2)
-{
-  float result;
-
-  result = *a2;
-  **a1 = *(_DWORD*)a2;
-  return result;
-}
-
-_BYTE** GameHr_cb2f60(_BYTE** result, _BYTE* a2)
-{
-  **result = *a2;
-  return result;
-}
-
 __int64 GameHr_d0b9f0(__int64 a1, unsigned int* a2)
 {
   return (*(__int64 (**)(_QWORD))(a1 + 8))(*a2);

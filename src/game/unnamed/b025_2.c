@@ -451,10 +451,9 @@ __int64 GameHr_18cc3a0(_QWORD* a1, unsigned int a2);
 __int64 GameHr_18cc590(_QWORD* a1);
 void GameHr_18cc630(__int64 a1);
 __int64 GameHr_18cc8e0(__int64 a1);
-__int64 GameHr_18cd1a0(__int64 a1);
-__int64 GameHr_18cd240(__int64 a1);
+
 void GameHr_18cd300(__int64 a1);
-__int64 GameHr_18cddf0(__int64 a1, _QWORD* a2, __int64* a3, __int64 a4);
+
 __int64 GameHr_18cde80(__int64 a1, unsigned int a2);
 __int64 GameHr_18cdf40(__int64 result, __int64 a2);
 void GameHr_18cf3b0(_QWORD* a1);
@@ -1079,74 +1078,6 @@ void GameHr_18cb5c0(__int64 a1)
   }
 }
 
-__int64 GameHr_18cb7c0(__int64 a1)
-{
-  __int64 result;
-  int v3;
-  __int64 v4;
-  unsigned int v5;
-  __int64 v6;
-  _QWORD v7[3];
-  _QWORD v8[3];
-  struct {
-    _QWORD v9[4];
-    _QWORD* v10;
-  } v9_;
-
-  _ZN2nn2os19InitializeMultiWaitEPNS0_13MultiWaitTypeE_plt(a1);
-  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1 + 632);
-  if (*(_DWORD*)(a1 + 672) == 1) {
-    _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 632);
-    return 22;
-  }
-  _ZN2nn2os15InitializeEventEPNS0_9EventTypeEbNS0_14EventClearModeE_plt(
-      a1 + 544, 0, 1);
-  if (*(_QWORD*)(a1 + 664) == 0) {
-    v3 = *(_DWORD*)(a1 + 672);
-    *(_QWORD*)(a1 + 664) = a1 + 544;
-    *(_DWORD*)(a1 + 672) = v3 + 1;
-  }
-  _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 632);
-  v9_.v9[0] = GameData_2108dc8;
-  v9_.v9[1] = a1;
-  v9_.v10 = v9_.v9;
-  result = MovieEventHandler_18cb930(a1, a1 + 544, v9_.v9);
-  if (v9_.v10 == v9_.v9) {
-    v5 = result;
-    v4 = 32;
-  }
-  else {
-    if (v9_.v10 == nullptr) {
-      goto LABEL_10;
-    }
-    v4 = 40;
-    v5 = result;
-  }
-  (*(void (**)(_QWORD*))(*v9_.v10 + v4))(v9_.v10);
-  result = v5;
-LABEL_10:
-  if ((_DWORD)result == 0) {
-    v6 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68,
-                                               0x10000, 4096, 0);
-    *(_QWORD*)(a1 + 48) = v6;
-    if (v6 != 0) {
-      v8[2] = a1;
-      v8[0] = GameData_2131e78 + 16;
-      v8[1] = MovieEventHandler_18cbc40;
-      v7[0] = GameData_2131e70[0] + 16;
-      v7[1] = v6;
-      v7[2] = 0x10000;
-      game_unnamed_17e6ef0(a1 + 72, 8, v8, v7);
-      *(_BYTE*)(a1 + 56) = 1;
-      return 0;
-    }
-    else {
-      return 17;
-    }
-  }
-  return result;
-}
-
 __int64 GameHr_18cc2a0(__int64* a1)
 {
   __int64 v2;
@@ -1386,54 +1317,6 @@ void GameHr_18cc630(__int64 a1)
     }
     *(_BYTE*)(a1 + 765) = 1;
   }
-}
-
-__int64 GameHr_18cc7c0(__int64 a1, __int64 a2, __int64 a3, int a4, int a5,
-                       __int64 a6, __int64 a7, __int64 a8, int a9, int a10,
-                       int a11)
-{
-  _QWORD* v12;
-  __int64 v13;
-  __int64 v14;
-  _QWORD v16[3];
-  _QWORD v17[3];
-
-  *(_QWORD*)(a1 + 576) = a2;
-  *(_QWORD*)(a1 + 560) = a3;
-  *(_DWORD*)(a1 + 592) = a4;
-  *(_DWORD*)(a1 + 796) = a5;
-  *(_QWORD*)(a1 + 568) = a6;
-  *(_QWORD*)(a1 + 616) = a7;
-  *(_QWORD*)(a1 + 584) = a8;
-  *(_DWORD*)(a1 + 672) = a11;
-  *(_DWORD*)(a1 + 776) = a9;
-  *(_DWORD*)(a1 + 780) = a10;
-  if (a5 == 1) {
-    *(_QWORD*)(a1 + 800) = 0x300000001LL;
-  }
-  v12 = (_QWORD*)GameData_212bf68;
-  v13 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 2048,
-                                              4096, 0);
-  *(_QWORD*)(a1 + 480) = v13;
-  if (v13 == 0) {
-    return 17;
-  }
-  _ZN2nn2os22InitializeMessageQueueEPNS0_16MessageQueueTypeEPmm_plt(a1 + 488,
-                                                                    v13, 256);
-  v14 = fw_memory_HeapManager_Allocate_651b90(*v12, 0x10000, 4096, 0);
-  *(_QWORD*)a1 = v14;
-  if (v14 == 0) {
-    return 17;
-  }
-  v17[2] = a1;
-  v17[0] = GameData_2131e78 + 16;
-  v17[1] = GameHr_18cc8e0;
-  v16[0] = GameData_2131e70[0] + 16;
-  v16[1] = v14;
-  v16[2] = 0x10000;
-  game_unnamed_17e6ef0(a1 + 16, 7, v17, v16);
-  *(_BYTE*)(a1 + 8) = 1;
-  return 0;
 }
 
 __int64 GameHr_18cc8e0(__int64 a1)
@@ -1965,67 +1848,6 @@ __int64 GameHr_18cc8e0(__int64 a1)
   }
 }
 
-__int64 GameHr_18cd1a0(__int64 a1)
-{
-  __int64 SystemTickEv;
-  __int64 v3;
-  unsigned __int8 v4;
-  __int64 v5;
-  int v6;
-
-  nn_os_StartThread(a1 + 32);
-  SystemTickEv = nn_os_GetSystemTick();
-  v3 = nn_os_ConvertToTimeSpan(SystemTickEv) / 1000000 + 200;
-  do {
-    v4 = atomic_load((unsigned __int8*)(a1 + 9));
-    if ((v4 & 1) != 0) {
-      break;
-    }
-    nn_os_SleepThread(2000000);
-    v5 = nn_os_GetSystemTick();
-  } while (nn_os_ConvertToTimeSpan(v5) / 1000000 < v3);
-  v6 = atomic_load((unsigned __int8*)(a1 + 9));
-  if (v6 != 0) {
-    return 0;
-  }
-  else {
-    return 18;
-  }
-}
-
-__int64 GameHr_18cd240(__int64 a1)
-{
-  __int64 SystemTickEv;
-  __int64 v3;
-  unsigned __int8 v4;
-  __int64 v5;
-  int v6;
-  unsigned int v7;
-
-  nn_os_LockMutex(a1 + 640);
-  atomic_store(0, (unsigned __int8*)(a1 + 767));
-  nn_os_SendMessageQueue(a1 + 488, 0xBu);
-  SystemTickEv = nn_os_GetSystemTick();
-  v3 = nn_os_ConvertToTimeSpan(SystemTickEv) / 1000000 + 200;
-  do {
-    v4 = atomic_load((unsigned __int8*)(a1 + 767));
-    if ((v4 & 1) != 0) {
-      break;
-    }
-    nn_os_SleepThread(2000000);
-    v5 = nn_os_GetSystemTick();
-  } while (nn_os_ConvertToTimeSpan(v5) / 1000000 < v3);
-  v6 = atomic_load((unsigned __int8*)(a1 + 767));
-  if (v6 != 0) {
-    v7 = 0;
-  }
-  else {
-    v7 = 18;
-  }
-  nn_os_UnlockMutex(a1 + 640);
-  return v7;
-}
-
 void GameHr_18cd300(__int64 a1)
 {
   int SamplesEPNS0_6BufferEi;
@@ -2306,28 +2128,6 @@ __int64 GameHr_18cdc40(__int64 result)
     }
     atomic_store(0, (unsigned int*)(v2 + 12));
   }
-  return result;
-}
-
-__int64 GameHr_18cddf0(__int64 a1, _QWORD* a2, __int64* a3, __int64 a4)
-{
-  unsigned int v4;
-  __int64 v5;
-  __int64 result;
-
-  v4 = atomic_load((unsigned int*)(a1 + 12));
-  if (v4 != 1) {
-    nn_diag_detail_AbortImpl_1a0a590();
-  }
-  if (*(_DWORD*)(a1 + 56) != 0) {
-    nn_diag_detail_AbortImpl_1a0a590();
-  }
-  v5 = a1 + 8 * a4;
-  *a2 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v5 + 184) + 56LL))(
-      *(_QWORD*)(v5 + 184));
-  result = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v5 + 184) + 40LL))(
-      *(_QWORD*)(v5 + 184));
-  *a3 = result;
   return result;
 }
 

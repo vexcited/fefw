@@ -4910,42 +4910,6 @@ LABEL_42:
   return result;
 }
 
-_QWORD* GameHr_cb2f00(_QWORD** a1, __int64* a2)
-{
-  _QWORD* result;
-  __int64 v3;
-  __int64 v4;
-
-  result = *a1;
-  if ((*(_BYTE*)a2 & 1) != 0) {
-    return (_QWORD*)fw_text_String_CopyTerminated_60a270(result, a2[2], a2[1]);
-  }
-  v3 = *a2;
-  v4 = a2[2];
-  result[1] = a2[1];
-  result[2] = v4;
-  *result = v3;
-  return result;
-}
-
-_QWORD* GameHr_cb2f30(_QWORD** a1, __int64* a2)
-{
-  _QWORD* result;
-  __int64 v3;
-  __int64 v4;
-
-  result = *a1;
-  if ((*(_BYTE*)a2 & 1) != 0) {
-    return (_QWORD*)GameRoutine_cb2f70(result, a2[2], a2[1]);
-  }
-  v3 = *a2;
-  v4 = a2[2];
-  result[1] = a2[1];
-  result[2] = v4;
-  *result = v3;
-  return result;
-}
-
 __int64 GameHr_cb2f70(__int64* a1, __int64 a2, unsigned __int64 a3)
 {
   __int64 v4;
