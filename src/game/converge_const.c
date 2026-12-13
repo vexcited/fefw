@@ -526,18 +526,18 @@ __int64 (**game_ConvergeConst_Part3ItemAdjuster_CheckBeforeCommit(
   __int64 (**result)();
   __int64 v6;
   __int64 v7;
-  struct {
-    _QWORD v8[4];
-    _QWORD* v9;
-  } v8_;
-  struct {
+  __int64 v14;
+  struct __attribute__((aligned(16))) {
     __int64 (**v10)();
     __int64 v11;
     __int64* v12;
     char gap72_[8];
     __int64* v13;
   } v10_;
-  __int64 v14;
+  struct __attribute__((aligned(16))) {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
 
   v2 = *(_QWORD*)a1;
   *(_BYTE*)(a1 + 48) = 0;

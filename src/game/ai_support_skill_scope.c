@@ -82,10 +82,6 @@ __n128 game_AISupportSkillScope_Update(_BYTE* a1, unsigned int a2,
   __int64 v25;
   __int64 v26;
   struct {
-    _QWORD v27[4];
-    _QWORD* v28;
-  } v27_;
-  struct {
     __int64 v29;
     __int64 v30;
     __int64 v31;
@@ -100,6 +96,10 @@ __n128 game_AISupportSkillScope_Update(_BYTE* a1, unsigned int a2,
     __int64 v39;
     __int64 v40;
   } v29_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v27[4];
+    _QWORD* v28;
+  } v27_;
 
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v29_.v32 = 0;

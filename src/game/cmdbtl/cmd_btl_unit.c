@@ -4055,12 +4055,12 @@ __attribute__((swiftcall)) void CmdBtlUnit_e7e340(PSEUDO_X8 x8_, __int64 result,
   _QWORD* v12;
   __int64 v13;
   _QWORD* v14;
-  struct {
+  __int64 v18;
+  int v17;
+  struct __attribute__((aligned(16))) {
     _QWORD v15[4];
     _QWORD* v16;
   } v15_;
-  int v17;
-  __int64 v18;
 
   switch (a2) {
   case 2:

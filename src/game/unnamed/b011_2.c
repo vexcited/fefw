@@ -5736,20 +5736,20 @@ __int64 GameHr_d9cfa0(__int64 a1, const char* a2, __int64 a3, __int64* a4,
   __int64 v8;
   __int64 v9;
   __int64 v10;
-  struct {
-    __int64 v12;
-    unsigned int v13;
-    char gap12_[12];
-  } v12_;
+  char v18;
+  struct __attribute__((aligned(16))) {
+    _QWORD v16[4];
+    _QWORD* v17;
+  } v16_;
   struct {
     __int64 v14[2];
     __int64 v15;
   } v14_;
   struct {
-    _QWORD v16[4];
-    _QWORD* v17;
-  } v16_;
-  char v18;
+    __int64 v12;
+    unsigned int v13;
+    char gap12_[12];
+  } v12_;
 
   v5 = 1;
   v18 = 1;

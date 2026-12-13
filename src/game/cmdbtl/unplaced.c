@@ -1514,15 +1514,15 @@ game_cmdbtl_ed9ba0(PSEUDO_X8 x8_, __int64 unused_int0, __int64 a1, __int64 a2)
   __int64 v16;
   __int64 v17;
   __int64 v18;
+  __int64 v23;
+  struct __attribute__((aligned(16))) {
+    _QWORD v21[4];
+    _QWORD* v22;
+  } v21_;
   struct {
     __int64 v19;
     __int64 v20;
   } v19_;
-  struct {
-    _QWORD v21[4];
-    _QWORD* v22;
-  } v21_;
-  __int64 v23;
 
   result = COERCE_AS(__typeof__(result),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

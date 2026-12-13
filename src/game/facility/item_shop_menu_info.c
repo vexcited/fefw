@@ -60,11 +60,11 @@ void game_facility_ItemShopMenuInfo_ItemShopMenuInfo(__int64* a1, __int64 a2,
   __int64 v41;
   __int64 v42;
   __int64 v43;
-  struct {
+  __int64 v46;
+  struct __attribute__((aligned(16))) {
     _QWORD v44[4];
     _QWORD* v45;
   } v44_;
-  __int64 v46;
 
   a1[1] = 0;
   v3 = a1 + 1;

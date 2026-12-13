@@ -11087,11 +11087,11 @@ __attribute__((swiftcall)) void game_95e2c0(PSEUDO_X8 x8_, __int64 result,
   __int64 v82;
   __int16* v83;
   __int64 v84;
-  struct {
+  int v87;
+  struct __attribute__((aligned(16))) {
     _QWORD v85[4];
     _QWORD* v86;
   } v85_;
-  int v87;
 
   v4 = 1;
   if (result != 0 && a2 != 0) {

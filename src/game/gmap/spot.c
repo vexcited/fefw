@@ -170,14 +170,14 @@ __attribute__((swiftcall)) void game_gmap_Spot_GetEnemies(PSEUDO_X8 x8_,
   __int64 v16;
   __int64 v17;
   struct {
-    _QWORD v18[4];
-    _QWORD* v19;
-  } v18_;
-  struct {
     __int64 v20;
     __int64 v21;
     __int64 v22;
   } v20_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v18[4];
+    _QWORD* v19;
+  } v18_;
 
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

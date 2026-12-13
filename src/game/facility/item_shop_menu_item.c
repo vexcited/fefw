@@ -147,11 +147,11 @@ __int64 game_facility_ItemShopMenuItem_CreateDialog(__int64* a1, __int64 a2,
   __int64 v83;
   int v84;
   __int64 v85;
-  struct {
+  int v88;
+  struct __attribute__((aligned(16))) {
     _QWORD v86[4];
     _QWORD* v87;
   } v86_;
-  int v88;
 
   v4 = a1[13];
   v7 = GameHr_8a1dc0(a1[15]);
