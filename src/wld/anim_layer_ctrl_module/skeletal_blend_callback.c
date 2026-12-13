@@ -5,10 +5,10 @@
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ec38[6];
-void __attribute__((noreturn)) GameRoutine_ce5300(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_ce5300(void);
 __int64 SkeletalBlendCallback_Unknown2(__int64 result, __int64 a2);
 __int64* SkeletalBlendCallback_ce5120(__int64* result, _QWORD* a2);
-__attribute__((swiftcall)) void GameRoutine_d2b700(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void BlendLayer_d2b700_rt(PSEUDO_X8, _QWORD);
 __int64 AnimCtrlModule_a78450(_QWORD, _QWORD);
 __int64 _ZNSt3__16__sortIRNS_6__lessIffEEPfEEvT0_S5_T__plt(_QWORD, _QWORD,
                                                            _QWORD);
@@ -25,9 +25,9 @@ __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5a20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5a20(void);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ce5850(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_ce5850(void);
 __int64 SkeletalBlendCallback_ce3be0_alt1(
     __int64 result, _QWORD* a2, __int64 a3, unsigned int a4, int a5,
     float a6) __asm__("SkeletalBlendCallback_ce3be0");
@@ -38,9 +38,9 @@ void SkeletalBlendCallback_ce4b70(__int64 a1, int a2, long double a3);
 float SkeletalBlendCallback_ce4ca0(__int64 a1, int a2);
 float SkeletalBlendCallback_ce4db0(__int64 a1, int a2);
 __int64 SkeletalBlendCallback_ce4ec0(__int64 result, int a2, float a3);
-_QWORD* GameRoutine_ce5320_alt1(_QWORD* result,
-                                __int64*) __asm__("AnimLayerCtrlModule_ce5320");
-__int64* GameRoutine_c3b000_alt1(
+_QWORD* AnimLayerCtrlModule_ce5320_rt_alt1(_QWORD* result, __int64*) __asm__(
+    "AnimLayerCtrlModule_ce5320");
+__int64* void_std_vector_assign_with_size_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj3ELm4ELm4EEE"
@@ -52,14 +52,16 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_ce4320_alt1(__int64*, unsigned __int64,
-                             char) __asm__("AnimLayerCtrlModule_ce4320");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void AnimLayerCtrlModule_ce4320_rt_alt1(
+    __int64*, unsigned __int64, char) __asm__("AnimLayerCtrlModule_ce4320");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
+std_vector_throw_length_error_6e5a20_alt1() __asm__(
+    "std_vector_throw_length_error_6e5a20");
 void __attribute__((noreturn))
-GameRoutine_ce5850_alt1() __asm__("GameRoutine_ce5850");
+std_vector_throw_length_error_ce5850_alt1() __asm__(
+    "std_vector_throw_length_error_ce5850");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
@@ -289,7 +291,7 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
               v27 = (__int64)&v12[-v13] >> 2;
               v28 = v27 + 1;
               if ((unsigned __int64)(v27 + 1) >> 62 != 0) {
-                GameRoutine_6e5a20_alt1();
+                std_vector_throw_length_error_6e5a20_alt1();
               }
               if ((__int64)(v11 - v13) >> 1 > v28) {
                 v28 = (__int64)(v11 - v13) >> 1;
@@ -354,7 +356,7 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
           v39 = v35 - v34;
           v40 = ((__int64)(v35 - v34) >> 6) + 1;
           if (v40 >> 58 != 0) {
-            GameRoutine_ce5850_alt1();
+            std_vector_throw_length_error_ce5850_alt1();
           }
           v41 = v37 - v34;
           v42 = v41 >> 5;
@@ -370,7 +372,7 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
           if (v43 != 0) {
             if (v43 >> 58 != 0) {
             LABEL_114:
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v44 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, v43 << 6, 16, 0);
@@ -383,7 +385,8 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
           *(_QWORD*)(v45 + 8) = 0;
           *(_QWORD*)(v45 + 16) = 0;
           *(_QWORD*)v45 = 0;
-          GameRoutine_ce5320_alt1((_QWORD*)(v44 + v39 + 24), v77_.v77);
+          AnimLayerCtrlModule_ce5320_rt_alt1((_QWORD*)(v44 + v39 + 24),
+                                             v77_.v77);
           v47 = (__int64*)a1[11];
           v48 = (__int64*)a1[12];
           *(_QWORD*)(v45 + 48) = v77_.v78;
@@ -459,7 +462,7 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
           *(_QWORD*)(v35 + 8) = 0;
           *(_QWORD*)(v35 + 16) = 0;
           *(_QWORD*)v35 = 0;
-          GameRoutine_ce5320_alt1((_QWORD*)(v35 + 24), v77_.v77);
+          AnimLayerCtrlModule_ce5320_rt_alt1((_QWORD*)(v35 + 24), v77_.v77);
           *(_QWORD*)(v35 + 48) = v77_.v78;
           v38 = v35 + 64;
           *(_DWORD*)(v35 + 56) = v77_.v79;
@@ -481,8 +484,8 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
       }
       v61 = *(_QWORD*)(a1[3] + 40LL);
       v62 = *(unsigned __int16*)(v61 + 80);
-      GameRoutine_ce4320_alt1((__int64*)(v36 + 24),
-                              *(unsigned __int16*)(v61 + 80), 0);
+      AnimLayerCtrlModule_ce4320_rt_alt1((__int64*)(v36 + 24),
+                                         *(unsigned __int16*)(v61 + 80), 0);
       v63 = (char*)v13;
       do {
         v64 = *(int*)v63;
@@ -547,8 +550,8 @@ void SkeletalBlendCallback_ce3be0(_QWORD* a1, const char** a2, __int64 a3,
         }
       }
     LABEL_107:
-      GameRoutine_c3b000_alt1((__int64*)v36, v13, (__int64)v12,
-                              (__int64)&v12[-v13] >> 2);
+      void_std_vector_assign_with_size_alt1((__int64*)v36, v13, (__int64)v12,
+                                            (__int64)&v12[-v13] >> 2);
       v75 = v77_.v80;
       *(float*)(v36 + 52) = a6;
       *(_DWORD*)(v36 + 56) = v75;
@@ -1125,7 +1128,7 @@ __int64* SkeletalBlendCallback_ce5120(__int64* result, _QWORD* a2)
       if (v14 != v15) {
         if ((unsigned __int64)(0x6DB6DB6DB6DB6DB7LL * (v16 >> 3)) >=
             0x492492492492493LL) {
-          GameRoutine_ce5300();
+          std_vector_throw_length_error_ce5300();
         }
         v17 = (__int64*)fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, v14 - v15, 16, 0);

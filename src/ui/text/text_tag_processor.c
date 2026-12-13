@@ -17,7 +17,7 @@ char* GameHr_1905ba0(char**, char*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 float GameHr_55c240(_QWORD);
 float GameHr_55c280(_QWORD);
-void __attribute__((noreturn)) GameRoutine_190af40(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 TextTagProcessor_Unknown6(__int64 a1, _DWORD** a2);
@@ -42,8 +42,8 @@ void GameHr_1909a50(__int64, __int64, __int64, __int64);
 void GameHr_1909ba0(__int64, __int64, __int64, __int64);
 void TextTagProcessor_1909c50(__int64, unsigned int, __int64);
 void __attribute__((noreturn))
-GameRoutine_190af40_alt1() __asm__("GameRoutine_190af40");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -76,8 +76,8 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 __int64 std___1___shared_weak_count_lock_alt2(__int64);
 void TextTagProcessor_1909a50(__int64, __int64, __int64, __int64);
 void TextTagProcessor_1909ba0(__int64, __int64, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_190af40_alt2();
-void __attribute__((noreturn)) GameRoutine_60a310_alt2();
+void __attribute__((noreturn)) std_vector_throw_out_of_range_alt2();
+void __attribute__((noreturn)) std_throw_bad_function_call_alt2();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 __int64 TextTagProcessor_19094a0(_QWORD* a1, __int64 a2, int a3, __int64 a4);
 __int64 TextTagProcessor_19094a0_alt1(_QWORD*, __int64*, unsigned int, __int64);
@@ -1073,7 +1073,7 @@ __int64 TextTagProcessor_19094a0(_QWORD* a1, __int64 a2, int a3, __int64 a4)
     v10 = v62_.v63;
     *(_QWORD*)(a2 + 8) = v8;
     if (v10 == v9) {
-      GameRoutine_190af40_alt2();
+      std_vector_throw_out_of_range_alt2();
     }
     v11 = *(_QWORD*)(v9 + 8);
     v12 = *(_DWORD*)v9 == 0 | v11 == 0;
@@ -1314,7 +1314,7 @@ __int64 TextTagProcessor_19094a0(_QWORD* a1, __int64 a2, int a3, __int64 a4)
     if (a4 == 0) {
       v18 = a1[28];
       if (v18 == 0) {
-        GameRoutine_60a310_alt2();
+        std_throw_bad_function_call_alt2();
       }
       v19 = (*(__int64 (**)(__int64))(*(_QWORD*)v18 + 48LL))(v18);
       TextTagProcessor_1909c50_alt1((__int64)a1, v19, a2);

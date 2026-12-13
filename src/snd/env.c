@@ -67,7 +67,7 @@ void Env_de920(__int64 a1, __int64 a2);
 __int64 Env_e1c50(__int64 a1, _BYTE* a2, const char* a3, char* a4,
                   const char* a5, __int64 a6, __int64 a7);
 bool Env_e2d10(__int64 a1, float* a2, float* a3, float* a4);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __attribute__((swiftcall)) void
 snd_playDirectAt_ffa30(PSEUDO_X8, __int64, __int64, __int64, __int64,
                        unsigned int, unsigned int, int, float, float);
@@ -79,7 +79,7 @@ bool snd_hasSound_alt1(unsigned __int8*) __asm__("snd_hasSound");
 const char* snd_fnd_calcCrc32Reverse(const char* result, int);
 extern __int64* snd_s_target_ptr;
 unsigned __int8* snd_fnd_calcCrc32(unsigned __int8* result, int);
-void __attribute__((noreturn)) GameRoutine_e30f0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void Env_e0580(__int64 a1, _QWORD* a2, char* a3, char* a4, char* a5, char a6,
                __int64 a7, __int64 a8, __int64 a9);
 
@@ -1625,7 +1625,7 @@ LABEL_43:
     v38 = (void*)(LOBYTE(v59_.v59[0]) >> 1);
   }
   if (v38 == nullptr) {
-    GameRoutine_60a020((__int64)v59_.v59, (const char*)v61);
+    fw_text_String_Assign_terminated_text((__int64)v59_.v59, (const char*)v61);
   }
   if (***(_DWORD***)(a7 + 56) != 1) {
     v56_.v58 = 0x0.0p+0f;
@@ -1728,7 +1728,7 @@ LABEL_27:
     v25 = (__int64)v22 - v24;
     v26 = (v25 >> 3) + 1;
     if (v26 >> 61 != 0) {
-      GameRoutine_e30f0();
+      std_vector_throw_length_error();
     }
     v27 = v21 - v24;
     v28 = snd_g_memory_ptr[0];

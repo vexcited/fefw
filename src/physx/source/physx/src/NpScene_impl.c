@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_2d8750(_QWORD, _QWORD);
+__int64 physx_NpScene_2d8750_hr(_QWORD, _QWORD);
 __int64
 _ZL18doRigidActorChecksIN5physx13NpRigidStaticEEbRKT_PKNS0_2Sq16PruningStructureEPKNS0_7NpSceneE(
     __int64, __int64, __int64);
@@ -828,7 +828,7 @@ __int64 physx_NpScene_unlockRead(__int64 a1)
 
   v2 = GameHr_55bfb0(*(unsigned int*)(a1 + 1020));
   if (BYTE2(v2) == 0) {
-    return GameHr_2d8750(
+    return physx_NpScene_2d8750_hr(
         3508, "PxScene::unlockRead() called without matching call to "
               "PxScene::lockRead(), behaviour will be undefined.");
   }

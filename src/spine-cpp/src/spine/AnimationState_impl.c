@@ -18,7 +18,7 @@ float spine_Animation_getDuration(_QWORD);
 __int64 spine_AnimationState_setAnimation_alt1(__int64 a1, unsigned __int64 a2,
                                                __int64 a3, char a4);
 __int64 spine_11800(__int64* a1, unsigned __int64 a2, __int64 a3, char a4);
-__int64 GameRoutine_3df80_alt1(__int64, __int64);
+__int64 spine_SkeletonData_findAnimation_alt1(__int64, __int64);
 __int64 spine_11800_alt1(_QWORD*, unsigned __int64, __int64, char);
 __int64 spine_AnimationState_setAnimation(_QWORD* a1, unsigned __int64 a2,
                                           __int64 a3, char a4);
@@ -28,7 +28,7 @@ __int64 spine_AnimationState_setAnimation(_QWORD* a1, unsigned __int64 a2,
 {
   __int64 v7;
 
-  v7 = GameRoutine_3df80_alt1(*(_QWORD*)(a1[4] + 8LL), a3);
+  v7 = spine_SkeletonData_findAnimation_alt1(*(_QWORD*)(a1[4] + 8LL), a3);
   if (v7 == 0) {
     __assert_fail("animation != NULL",
                   "/Program/Externals/Spine/src/spine/AnimationState.cpp", 542,

@@ -7,7 +7,7 @@ extern __int64 GameData_2178de0;
 extern __int64 GameData_2178de8;
 extern __int64* snd_g_memory_ptr[2];
 void snd_data_f6760();
-void __attribute__((noreturn)) GameRoutine_ee190(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 Data_edfe0(__int64* a1, __int64 a2);
 __int64 Data_f6b70();
 __int64 Data_f6c20(int* a1, _QWORD* a2);
@@ -42,7 +42,7 @@ __int64 Data_edfe0(__int64* a1, __int64 a2)
     v6 = v3 - *a1;
     v7 = (v6 >> 4) + 1;
     if (v7 >> 60 != 0) {
-      GameRoutine_ee190();
+      std_vector_throw_length_error();
     }
     v8 = v2 - *a1;
     v10 = snd_g_memory_ptr[0];

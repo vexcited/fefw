@@ -5,11 +5,11 @@
 __int64 ConstructString_1901f0(_QWORD);
 __int64 GameHr_190240(_QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_6542d0(_QWORD, _QWORD);
+__int64 fs_Manager_createFileAsync_fs_File_6542d0(_QWORD, _QWORD);
 __int64 as_6544c0(_QWORD, _QWORD);
-__int64 GameRoutine_a392e0(_QWORD, const char*, ...);
-__int64 GameRoutine_a392e0_alt1(__int64, const char*,
-                                ...) __asm__("GameRoutine_a392e0");
+__int64 TargetFile_a392e0_rt(_QWORD, const char*, ...);
+__int64 TargetFile_a392e0_rt_alt1(__int64, const char*,
+                                  ...) __asm__("TargetFile_a392e0_rt");
 __int64 ProxySnd_179810(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_fs_CloseFile(_QWORD);
@@ -48,8 +48,8 @@ __int64*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
     __int64*, __int64, unsigned __int64);
 __int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
-__int64 GameRoutine_a392e0_alt2(__int64, __int64,
-                                ...) __asm__("GameRoutine_a392e0");
+__int64 TargetFile_a392e0_rt_alt2(__int64, __int64,
+                                  ...) __asm__("TargetFile_a392e0_rt");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_fs_GetFileSize(_QWORD, _QWORD);
@@ -58,7 +58,7 @@ __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn)) String_60a1d0();
 __int64 TargetFile_Unknown11(__int64 a1);
-_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("as_6544c0");
+_DWORD* as_6544c0_rt_alt1(__int64, __int64) __asm__("as_6544c0");
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
 __int64 nn_os_AcquireWriteLock_alt1(__int64) __asm__("nn_os_AcquireWriteLock");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -148,7 +148,7 @@ __int64 TargetFile_Unknown5(__int64 a1)
   v2 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)snd_g_proxy + 128LL))(
       snd_g_proxy);
   v3 = (const char*)GameRoutine_190240_alt1(a1 + 40);
-  GameRoutine_a392e0_alt2((__int64)v12_.v12, (__int64)"%s%s", v2, v3);
+  TargetFile_a392e0_rt_alt2((__int64)v12_.v12, (__int64)"%s%s", v2, v3);
   v4 = snd_g_proxy;
   v5 = GameRoutine_190240_alt1((__int64)v12_.v12);
   result = (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 536LL))(v4, v5);
@@ -236,7 +236,7 @@ __int64 TargetFile_Unknown6(_QWORD* a1)
   v2 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)snd_g_proxy + 128LL))(
       snd_g_proxy);
   v3 = (const char*)GameRoutine_190240_alt1((__int64)(a1 + 5));
-  GameRoutine_a392e0_alt2((__int64)v13_.v13, (__int64)"%s%s", v2, v3);
+  TargetFile_a392e0_rt_alt2((__int64)v13_.v13, (__int64)"%s%s", v2, v3);
   v4 = snd_g_proxy;
   v5 = GameRoutine_190240_alt1((__int64)v13_.v13);
   if (((*(__int64 (**)(__int64, __int64))(*(_QWORD*)v4 + 536LL))(v4, v5) & 1) !=
@@ -254,7 +254,7 @@ __int64 TargetFile_Unknown6(_QWORD* a1)
     v15_.v15[0] = v6;
     v15_.v15[1] = v8;
     v15_.v15[2] = &snd_Memory_vtable_ptr;
-    v9 = GameRoutine_6544c0_alt1(v7, (__int64)v15_.v15);
+    v9 = as_6544c0_rt_alt1(v7, (__int64)v15_.v15);
     a1[9] = v9;
     v10 = v9;
     v11 = *((_QWORD*)v9 + 1);
@@ -399,7 +399,7 @@ __int64 TargetFile_Unknown11(__int64 a1)
   v2 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)snd_g_proxy + 128LL))(
       snd_g_proxy);
   v3 = (const char*)GameRoutine_190240_alt1(a1 + 40);
-  GameRoutine_a392e0_alt2((__int64)v28_.v28, (__int64)"%s%s", v2, v3);
+  TargetFile_a392e0_rt_alt2((__int64)v28_.v28, (__int64)"%s%s", v2, v3);
   v4 = snd_g_proxy;
   v5 = GameRoutine_190240_alt1((__int64)v28_.v28);
   v6 = strlen(v5);

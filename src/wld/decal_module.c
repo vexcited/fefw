@@ -19,8 +19,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a932b0(void);
-void __attribute__((noreturn)) GameRoutine_a932f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a932b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a932f0(void);
 __int64 DecalModule_Destructor(_QWORD* a1);
 __int64* DecalModule_a92840(__int64* result, _QWORD* a2);
 __int64 DecalModule_a929a0_alt1(_QWORD* a1) __asm__("DecalModule_a929a0");
@@ -30,7 +30,7 @@ __int64 DecalModule_a933b0(__int64 a1);
 extern _UNKNOWN* GameData_212c2a0;
 _QWORD* DecalModule_Unknown6(_QWORD* result);
 void DecalModule_Unknown7(_QWORD* a1);
-__int64 GameRoutine_b362c0_alt1(
+__int64 llvm_libcxx_21_libcxx_include_vector_b362c0_alt1(
     _QWORD*, __int64, __int64,
     unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_b362c0");
 __int64 GameRoutine_b36980_alt1(_QWORD*, __int64) __asm__("GameHr_b36980");
@@ -44,7 +44,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void DecalModule_a92840_alt1(__int64*, _QWORD*) __asm__("DecalModule_a92840");
-void GameRoutine_b36540_alt1(_QWORD*, __int64) __asm__(
+void llvm_libcxx_21_libcxx_include_vector_b36540_alt1(_QWORD*, __int64) __asm__(
     "llvm_libcxx_21_libcxx_include___vector_b36540");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -179,11 +179,11 @@ __int64 DecalModule_Destructor(_QWORD* a1)
   v21 = v2[9];
   for (j = *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13424); v20 != v21;
        v20 += 56) {
-    GameRoutine_b36540_alt1(j, v20 + 24);
+    llvm_libcxx_21_libcxx_include_vector_b36540_alt1(j, v20 + 24);
   }
   v23 = v2[13];
   for (k = v2[14]; v23 != k; v23 += 24) {
-    GameRoutine_b36540_alt1(j, v23);
+    llvm_libcxx_21_libcxx_include_vector_b36540_alt1(j, v23);
   }
   v26 = v2[8];
   v25 = v2[9];
@@ -327,7 +327,7 @@ __int64* DecalModule_a92840(__int64* result, _QWORD* a2)
     v9 = (__int64)v2 - *result;
     v10 = 1 - 0x5555555555555555LL * (v9 >> 3);
     if (v10 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_a932b0();
+      std_vector_throw_length_error_a932b0();
     }
     v11 = fw_memory_g_heap_manager_ptr;
     v12 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v3 - v8) >> 3);
@@ -445,7 +445,8 @@ void DecalModule_a929a0(_QWORD* a1)
                 v14 = v12 >> 1;
                 v15 = v13 ? (__int64)v10 - 31 : *((_QWORD*)v10 - 2);
                 v16 = v13 ? v14 : *((_QWORD*)v10 - 3);
-                GameRoutine_b362c0_alt1(v9, (__int64)(v10 - 2), v15, v16);
+                llvm_libcxx_21_libcxx_include_vector_b362c0_alt1(
+                    v9, (__int64)(v10 - 2), v15, v16);
                 if (*((_QWORD*)v10 - 1) != 0 && *v10 != -1) {
                   break;
                 }
@@ -842,7 +843,7 @@ LABEL_16:
     v11 = (v3 - v2) >> 3;
     v12 = v11 + 1;
     if ((unsigned __int64)(v11 + 1) >> 61 != 0) {
-      GameRoutine_a932f0();
+      std_vector_throw_length_error_a932f0();
     }
     v13 = v8 - (_QWORD)v2;
     v14 = fw_memory_g_heap_manager_ptr;

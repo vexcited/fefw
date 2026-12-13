@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_c5f0c0(unsigned __int64, __int64*);
-__int64 GameRoutine_c60200(_QWORD);
+__int64 LightAnimModule_c5f0c0_rt(unsigned __int64, __int64*);
+__int64 LightAnimModule_c60200_rt(_QWORD);
 __int64 fmodf(float, float);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -44,7 +44,7 @@ __int64 GameHr_c60380(char**, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_c53620();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 LightAnimModule_c5f0c0(__int64 a1, __int64* a2);
 
 void LightAnimModule_c51a60(__int64 a1, int a2, float a3)
@@ -109,9 +109,9 @@ __int64 LightAnimModule_Destructor(_QWORD* a1)
 
   *a1 = wld_LightAnimModule_vtable;
   v4 = a1 + 9;
-  GameRoutine_c60200(&v4);
+  LightAnimModule_c60200_rt(&v4);
   v4 = a1 + 6;
-  result = GameRoutine_c60200(&v4);
+  result = LightAnimModule_c60200_rt(&v4);
   v3 = a1[4];
   if (v3 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -619,7 +619,7 @@ __int64 LightAnimModule_c5f0c0(__int64 a1, __int64* a2)
   *(_QWORD*)(v71 + 16) = 0;
   if ((__int64)&v5[-v67] < 0) {
   LABEL_140:
-    GameRoutine_c53620();
+    std_vector_throw_length_error();
   }
   v72 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, (__int64)&v5[-v67], 16, 0);
@@ -700,7 +700,7 @@ __int64 LightAnimModule_c5f890(unsigned __int64 a1, __int64* a2)
   if (v2 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 8), 1u,
                               memory_order_relaxed);
-    result = GameRoutine_c5f0c0(a1, v12);
+    result = LightAnimModule_c5f0c0_rt(a1, v12);
     if (atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
@@ -708,7 +708,7 @@ __int64 LightAnimModule_c5f890(unsigned __int64 a1, __int64* a2)
     }
   }
   else {
-    result = GameRoutine_c5f0c0(a1, v12);
+    result = LightAnimModule_c5f0c0_rt(a1, v12);
   }
   v6 = *(_QWORD*)(a1 + 48) != *(_QWORD*)(a1 + 56) ||
        *(_QWORD*)(a1 + 72) != *(_QWORD*)(a1 + 80);

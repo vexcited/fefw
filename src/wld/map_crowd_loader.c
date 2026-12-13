@@ -20,10 +20,11 @@ void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 wld_MapCrowdLoader_MapCrowdLoader_alt1(
     unsigned __int64 a1, __int64 a2,
     unsigned __int64 a3) __asm__("wld_MapCrowdLoader_MapCrowdLoader");
-_QWORD* GameRoutine_a934d0_alt1(_QWORD* result, _QWORD*) __asm__(
+_QWORD* std_function_value_func_swap_alt1(_QWORD* result, _QWORD*) __asm__(
     "_ZNSt3__110__function12__value_"
     "funcIFvPN4game11UnrecoveredILj12EEEEE4swapB8nn210108ERS7_");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -118,7 +119,9 @@ void wld_MapCrowdLoader_MapCrowdLoader(unsigned __int64 a1, __int64 a2,
   memmove_alt1((__int64)v6, a2, a3);
 LABEL_10:
   v6[a3] = 0;
-  v10 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v28_.v28, ".crowd", 6u);
+  v10 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v28_.v28, ".crowd", 6u);
   v12 = v10[1];
   v11 = v10[2];
   v25_.v25 = *v10;
@@ -151,7 +154,7 @@ LABEL_10:
   v28_.v28 = (__int64)GameData_1fd1908;
   v28_.v29 = a1;
   v28_.v31 = &v28_.v28;
-  GameRoutine_a934d0_alt1(&v28_.v28, v16);
+  std_function_value_func_swap_alt1(&v28_.v28, v16);
   if (v28_.v31 == &v28_.v28) {
     v17 = 32;
   }

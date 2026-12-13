@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_198c1e0(_QWORD, _QWORD, _QWORD, float);
+__int64 MapEffectPlacer_198c1e0_rt(_QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_c25240(_QWORD, _QWORD);
 __int64 GameHr_c253a0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -52,7 +52,7 @@ unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
                                            char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_98ed40(__int64);
-__int64 GameRoutine_bd16c0_alt1(_QWORD*, __int64) __asm__("wld_bd16c0");
+__int64 wld_bd16c0_rt_alt1(_QWORD*, __int64) __asm__("wld_bd16c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -167,8 +167,8 @@ __int64 wld_map_MapEffectPlacer_PlaceCommon(__int64 a1, __int64* a2, float a3)
     *(_DWORD*)(v14 + 112) = -1082130432;
     *(_QWORD*)(v14 + 24) = 0;
     v24_.v24 = v14 + 24;
-    result =
-        GameRoutine_198c1e0(a1, &v24_.v24, v15 + 288LL * (unsigned int)*v11, a3);
+    result = MapEffectPlacer_198c1e0_rt(a1, &v24_.v24,
+                                        v15 + 288LL * (unsigned int)*v11, a3);
     if ((result & 1) == 0) {
     LABEL_19:
       v21 = v24_.v25;
@@ -1043,7 +1043,7 @@ LABEL_131:
   }
   v114_.v117 = v88;
   LANES128(v114_.v118).n128_u64[0] = v90;
-  v91 = GameRoutine_bd16c0_alt1(v80, (__int64)&v114_.v114),
+  v91 = wld_bd16c0_rt_alt1(v80, (__int64)&v114_.v114),
   v107 = COERCE_AS(__typeof__(v107),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v30 = COERCE_AS(__typeof__(v30),

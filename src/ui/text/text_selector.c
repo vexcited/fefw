@@ -9,7 +9,7 @@ char* GameHr_1905ba0(char**, char*);
 extern __int64 (*ui_text_TextSelector_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212e348;
-void __attribute__((noreturn)) GameRoutine_190aaf0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 TextSelector_Unknown2(__int64 result);
 _QWORD* TextSelector_Destructor(_QWORD* result);
 __int64 TextSelector_Unknown4(__int64 a1, _QWORD* a2);
@@ -30,7 +30,7 @@ TextSelector_19063a0_alt1(PSEUDO_X8 x8_, _QWORD* result, __int64 a2, __int64 a3,
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3);
 _QWORD* GameHr_190ad40(__int64*, __int64*);
 __int64* EmbeddedImage_188a0a0_alt1(__int64,
@@ -46,7 +46,7 @@ __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 char* TextSelector_1905ba0_alt1(char**, char*) __asm__("TextSelector_1905ba0");
 void GameHr_190ab40(_QWORD*, _QWORD*, _QWORD*);
 void __attribute__((noreturn))
-GameRoutine_190aaf0_alt1() __asm__("GameRoutine_190aaf0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void TextSelector_19063a0(PSEUDO_X8 x8_, __int64* a1,
@@ -460,7 +460,7 @@ __attribute__((swiftcall)) void TextSelector_19063a0(PSEUDO_X8 x8_, __int64* a1,
           if (0xAAAAAAAAAAAAAAABLL * ((v166_.v169 - (__int64)v166_.v168) >> 3) >
               0xAAAAAAAAAAAAAAALL) {
           LABEL_348:
-            GameRoutine_190aaf0_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v58 = v29;
           v59 = fw_memory_HeapManager_Allocate_alt1(
@@ -1309,7 +1309,7 @@ bool TextSelector_19073e0(char* a1, int* a2)
           v20[4] = nullptr;
           if (v10 != v11) {
             if (0xAAAAAAAAAAAAAAABLL * (v22 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-              GameRoutine_190aaf0_alt1();
+              std_vector_throw_length_error_alt1();
             }
             v23 = fw_memory_HeapManager_Allocate_alt1(*v21, v10 - v11, 16, 0);
             v20[2] = (char*)v23;
@@ -1770,7 +1770,7 @@ char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3)
         else {
           v27 = (char*)a2;
         }
-        return GameRoutine_60a060(v27, v10 + v11, v25);
+        return fw_text_String_Assign_explicit_length(v27, v10 + v11, v25);
       }
     }
   }

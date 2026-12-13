@@ -23,7 +23,7 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 bool _Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
     _QWORD*, __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int128 GameData_1a83440;
 extern __int64 (*GameData_1fbf780[])();
 extern __int64 (*GameData_1fd2c20[])();
@@ -45,11 +45,11 @@ __int64 WindLoader_c734b0_alt3(__int64** a1,
                                __int64* a2) __asm__("WindLoader_c734b0");
 __int64 GameHr_1fa0(void);
 __int64 GameHr_1fd0(_QWORD, _QWORD);
-__int64 GameRoutine_2020_alt1(_QWORD, _QWORD) __asm__("timeline_2020");
-__int64 GameRoutine_21c0_alt1(_QWORD, _QWORD) __asm__("timeline_21c0");
-__int64 GameRoutine_60a060_alt1(_QWORD, _QWORD,
-                                _QWORD) __asm__("GameRoutine_60a060");
-__int64 GameRoutine_c05690_alt1(_QWORD, _QWORD) __asm__(
+__int64 timeline_2020_rt_alt1(_QWORD, _QWORD) __asm__("timeline_2020");
+__int64 timeline_21c0_rt_alt1(_QWORD, _QWORD) __asm__("timeline_21c0");
+__int64 fw_text_String_Assign_explicit_length_alt1(
+    _QWORD, _QWORD, _QWORD) __asm__("fw_text_String_Assign_explicit_length");
+__int64 GameStringRead_c05690_alt1(_QWORD, _QWORD) __asm__(
     "_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
 __int64 Value_2500_alt1(_QWORD, _QWORD, _QWORD) __asm__("Value_2500");
@@ -79,7 +79,7 @@ unsigned __int64 Value_2500_alt2(__int64*, __int64,
 void WindLoader_c734b0_alt2(__int64**, __int64*) __asm__("WindLoader_c734b0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-bool GameRoutine_c05690_alt2(__int64**, __int64) __asm__(
+bool GameStringRead_c05690_alt2(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
 void WindLoader_c72c80_alt1(_QWORD*, __int64, unsigned __int64, __int64,
@@ -245,7 +245,7 @@ void wld_map_WindLoader_create(int8x16_t* a1, __int64 a2, unsigned __int64 a3,
   v55_.v55 = v23;
   v55_.v56 = v50_.v51;
   v55_.v57 = v50_.v52;
-  GameRoutine_60a060((char*)v48_.v48, (__int64)v21, v22);
+  fw_text_String_Assign_explicit_length((char*)v48_.v48, (__int64)v21, v22);
   if (((unsigned __int8)v50_.v50 & 1) != 0 && v50_.v52 != nullptr) {
     v24 = 128;
     if (*(_QWORD*)(*(_QWORD*)v10 + 200LL) == 0) {
@@ -880,7 +880,8 @@ __int64 wld_map_WindLoader_create_lambda0_Invoke(__int64 result, __int64* a2)
     v10 = fw_memory_HeapManager_Allocate(*v6, SLOWORD(v43[0]), 16, 0);
     memset_alt2(v10, 0, v9);
     Value_2500_alt2((__int64*)v37, v10, v9);
-    GameRoutine_60a060((char*)&v44_.v44, v10, SLOWORD(v43[0]));
+    fw_text_String_Assign_explicit_length((char*)&v44_.v44, v10,
+                                          SLOWORD(v43[0]));
     v11 = 128;
     if (*(_QWORD*)(*v6 + 200) == 0) {
       v11 = 56;
@@ -1132,7 +1133,8 @@ void WindLoader_c734b0(__int64** a1, __int64* a2)
                                       (__int16)v59_.v59, 16, 0);
   memset_alt2(v9, 0, v8);
   Value_2500_alt2(*a1, v9, v8);
-  GameRoutine_60a060((char*)&v54_.v54, v9, (__int16)v59_.v59);
+  fw_text_String_Assign_explicit_length((char*)&v54_.v54, v9,
+                                        (__int16)v59_.v59);
   v10 = 128;
   if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {
     v10 = 56;
@@ -1211,7 +1213,8 @@ void WindLoader_c734b0(__int64** a1, __int64* a2)
                                          (__int16)v59_.v59, 16, 0);
     memset_alt2(v27, 0, v26);
     Value_2500_alt2(*a1, v27, v26);
-    GameRoutine_60a060((char*)&v54_.v54, v27, (__int16)v59_.v59);
+    fw_text_String_Assign_explicit_length((char*)&v54_.v54, v27,
+                                          (__int16)v59_.v59);
     v28 = 128;
     if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {
       v28 = 56;
@@ -1287,7 +1290,8 @@ void WindLoader_c734b0(__int64** a1, __int64* a2)
                                          (__int16)v59_.v59, 16, 0);
     memset_alt2(v42, 0, v41);
     Value_2500_alt2(*a1, v42, v41);
-    GameRoutine_60a060((char*)&v54_.v54, v42, (__int16)v59_.v59);
+    fw_text_String_Assign_explicit_length((char*)&v54_.v54, v42,
+                                          (__int16)v59_.v59);
     v43 = 128;
     if (*(_QWORD*)(fw_memory_g_heap_manager + 200) == 0) {
       v43 = 56;
@@ -1331,7 +1335,7 @@ void WindLoader_c734b0(__int64** a1, __int64* a2)
       if ((_DWORD)v59_.v59 != 0) {
         LOWORD(v54_.v54) = 0;
         v54_.v57 = &v58;
-        if (GameRoutine_c05690_alt2(a1, (__int64)&v54_.v54)) {
+        if (GameStringRead_c05690_alt2(a1, (__int64)&v54_.v54)) {
           timeline_21c0((unsigned int*)*a1, v54_.v57);
         }
         if ((v54_.v54 & 1) != 0 && v54_.v56 != nullptr) {

@@ -31,8 +31,8 @@ __int64 wld_map_Layout_Internal_LoadMapModelFile(__int64, __int64,
                                                  unsigned __int64, char);
 extern _UNKNOWN GameData_1fd1588;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_c05650();
-void __attribute__((noreturn)) GameRoutine_c05670();
+void __attribute__((noreturn)) std_vector_throw_length_error_c05650();
+void __attribute__((noreturn)) std_vector_throw_length_error_c05670();
 __int64 wld_GrassLoader_GrassLoader_lambda0_Invoke_alt1(
     __int64 result,
     __int64* a2) __asm__("wld_GrassLoader_GrassLoader_lambda0_Invoke");
@@ -44,7 +44,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_ad69c0(_QWORD*);
-void GameRoutine_c032b0_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_"
     "9allocatorIS5_EEE9push_backB8nn210108EOS5_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -235,7 +235,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
         }
         v71_.v72 = v16;
         v70 = nullptr;
-        GameRoutine_c032b0_alt1((__int64*)(v3 + 8), &v71_.v71);
+        std_vector_push_back_alt1((__int64*)(v3 + 8), &v71_.v71);
         v17 = (__int64)v71_.v72;
         if (v71_.v72 != nullptr &&
             atomic_fetch_add((atomic_ullong* volatile)(v71_.v72 + 1),
@@ -291,7 +291,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
           v36 = ((__int64)v30 - v34) >> 4;
           v37 = v36 + 1;
           if ((unsigned __int64)(v36 + 1) >> 60 != 0) {
-            GameRoutine_c05650();
+            std_vector_throw_length_error_c05650();
           }
           v38 = v31 - v34;
           if (v38 >> 3 > v37) {
@@ -350,7 +350,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
       else {
         v67_.v67 = 0;
         v67_.v68 = 0;
-        GameRoutine_c032b0_alt1((__int64*)(v3 + 8), &v67_.v67);
+        std_vector_push_back_alt1((__int64*)(v3 + 8), &v67_.v67);
         v33 = v67_.v68;
         if (v67_.v68 != 0 &&
             atomic_fetch_add((atomic_ullong* volatile)(v67_.v68 + 8),
@@ -382,7 +382,7 @@ void wld_GrassLoader_GrassLoader_lambda0_Invoke(__int64 a1, __int64* a2)
         v58 = ((__int64)v55 - v56) >> 2;
         v59 = v58 + 1;
         if ((unsigned __int64)(v58 + 1) >> 62 != 0) {
-          GameRoutine_c05670();
+          std_vector_throw_length_error_c05670();
         }
         v60 = v54 - v56;
         if (v60 >> 1 > v59) {

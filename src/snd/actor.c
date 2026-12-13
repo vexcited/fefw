@@ -88,8 +88,8 @@ __attribute__((swiftcall)) void Actor_Unknown14(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void Actor_Unknown135(PSEUDO_X8 x8_, __int64 a1);
 void Actor_Unknown24(__int64 a1);
 __int64 Crc32List_11e6a0_alt1(__int64, int) __asm__("Crc32List_11e6a0");
-__int64 GameRoutine_119040_alt1() __asm__("_Z15GameStub_119040v");
-__int64 GameRoutine_119060_alt1() __asm__("_Z15GameStub_119060v");
+__int64 GameStub_119040_alt1() __asm__("_Z15GameStub_119040v");
+__int64 GameStub_119060_alt1() __asm__("_Z15GameStub_119060v");
 __int64 snd_Manager_stopImpl_alt1(__int64, __int64,
                                   __int64) __asm__("snd_Manager_stopImpl");
 __int64 snd_fnd_WeakHandle_set_alt1(__int64,
@@ -99,7 +99,7 @@ float Listener_112b10_alt1(__int64) __asm__("Listener_112b10");
 float snd_fnd_normalizeAngle_alt1(float result) __asm__(
     "snd_fnd_normalizeAngle");
 float snd_fnd_rotate_alt1(float*, float*, float) __asm__("snd_fnd_rotate");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 Param_Destructor(_QWORD*);
 __int64 nn_os_FinalizeMutex(__int64);
@@ -1302,7 +1302,7 @@ __int64 Actor_Unknown31(__int64 result, __int64 a2)
           v17 = COERCE_AS(__typeof__(v17),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
     }
-    GameRoutine_119040_alt1(),
+    GameStub_119040_alt1(),
         v16 = COERCE_AS(__typeof__(v16),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v17 = COERCE_AS(__typeof__(v17),
@@ -1321,7 +1321,7 @@ __int64 Actor_Unknown31(__int64 result, __int64 a2)
       v24_.v24[0] = v20;
       v20 = *(_QWORD*)(v20 + 5616);
       if (v22_.v23 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v16 = COERCE_AS(__typeof__(v16),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v17 = COERCE_AS(__typeof__(v17),
@@ -1340,7 +1340,7 @@ __int64 Actor_Unknown31(__int64 result, __int64 a2)
     }
     else {
       if (v22_.v23 == nullptr) {
-        return GameRoutine_119060_alt1();
+        return GameStub_119060_alt1();
       }
       v21 = 40;
     }
@@ -1349,7 +1349,7 @@ __int64 Actor_Unknown31(__int64 result, __int64 a2)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    return GameRoutine_119060_alt1();
+    return GameStub_119060_alt1();
   }
   return result;
 }
@@ -1444,7 +1444,7 @@ _QWORD* snd_Actor_renewActorRestartVoice_lambda0_Invoke(__int64 a1, __int64* a2)
       v9 = *(_QWORD*)(v9 + 5640);
       if (v21_.v22 == nullptr) {
       LABEL_15:
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v11 = COERCE_AS(__typeof__(v11),

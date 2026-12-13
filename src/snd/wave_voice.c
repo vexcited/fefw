@@ -20,9 +20,8 @@ __int64 Actor_101c40(__int64 result, float);
 __int64 Crc32List_11ed40(__int64, int*);
 __int64 Crc32List_18d540(_QWORD, _QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
-__int64
-    GameRoutine_112180_alt1(_QWORD,
-                            _QWORD) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(_QWORD, _QWORD) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 Voice_1449c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 rand(_QWORD);
 __int64 snd_FadeRandom_start(__int64 result, float, float, float, float);

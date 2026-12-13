@@ -31,7 +31,7 @@ __int64 Value_b320(_QWORD** a1, __int64 a2, unsigned __int64 a3, __int64 a4,
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 
-__int64 GameHr_f30();
+__int64 Value_f30_hr();
 __int64 at_quick_exit_plt(_QWORD);
 __int64 Value_f20();
 extern char GameData_21770e0;
@@ -39,7 +39,7 @@ __int64 _ZN2nn4time8FinalizeEv_plt(void);
 __int64 Value_f30();
 extern int GameData_21770f8;
 extern _UNKNOWN GameData_2177108;
-__int64 GameRoutine_1000(void);
+__int64 Value_1000_rt(void);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 pthread_getspecific_plt(_QWORD);
@@ -51,12 +51,12 @@ extern _UNKNOWN GameData_214000c;
 extern _UNKNOWN GameData_2140014;
 extern _UNKNOWN GameData_214001c;
 extern char GameData_2177110;
-__int64 GameHr_f60(int a1, int a2);
+__int64 Value_f60_hr(int a1, int a2);
 __int64 pthread_cond_broadcast_plt(_QWORD);
 __int64 pthread_mutex_lock_plt(_QWORD);
 __int64 pthread_mutex_unlock_plt(_QWORD);
 __int64 Value_1050();
-__int64 GameHr_1050();
+__int64 Value_1050_hr();
 __int64 Value_10c0();
 __int64 Value_2870_alt1(__int64 result);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
@@ -1116,7 +1116,7 @@ __int64 Value_b320(_QWORD** a1, __int64 a2, unsigned __int64 a3, __int64 a4,
   }
 }
 
-__int64 Value_f20() { return at_quick_exit_plt(GameHr_f30); }
+__int64 Value_f20() { return at_quick_exit_plt(Value_f30_hr); }
 
 __int64 Value_f30()
 {
@@ -1140,7 +1140,7 @@ __int64 Value_f60(int a1, int a2)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&GameData_2177108) != 0) {
-    GameData_21770f8 = GameRoutine_1000();
+    GameData_21770f8 = Value_1000_rt();
     __cxa_guard_release_plt(&GameData_2177108);
   }
   v3 = pthread_getspecific_plt((unsigned int)GameData_21770f8);
@@ -1163,16 +1163,16 @@ __int64 Value_1000()
 
 __int64 Value_1050()
 {
-  GameHr_f60(1, 1);
+  Value_f60_hr(1, 1);
   pthread_mutex_lock_plt(&GameData_214000c);
-  GameHr_f60(1, 0);
+  Value_f60_hr(1, 0);
   GameData_2177110 = 1;
   pthread_mutex_unlock_plt(&GameData_214000c);
   pthread_cond_broadcast_plt(&GameData_2140014);
   return pthread_cond_broadcast_plt(&GameData_214001c);
 }
 
-__int64 Value_10c0() { return at_quick_exit_plt(GameHr_1050); }
+__int64 Value_10c0() { return at_quick_exit_plt(Value_1050_hr); }
 
 bool Value_28c0(__int64 a1, unsigned __int64 a2)
 {

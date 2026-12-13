@@ -26,9 +26,9 @@ _QWORD* Processing_1998de0_alt1(_QWORD* result) __asm__("Processing_1998de0");
 __int64 Processing_199a300(__int64 a1);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_19910e0_alt1(__int64) __asm__(
-    "gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects");
-__int64 GameRoutine_1999d60_alt1(__int64, __int64) __asm__("gfxa_1999d60");
+__int64 gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects_19910e0_alt1(
+    __int64) __asm__("gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects");
+__int64 gfxa_1999d60_rt_alt1(__int64, __int64) __asm__("gfxa_1999d60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -259,7 +259,7 @@ __int64 Processing_1994f10()
   v2 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 8, 16, 0);
   v3 = fw_memory_HeapManager_Allocate_alt1(*v1, 248768, 16, 0);
-  GameRoutine_1999d60_alt1(v3, v0);
+  gfxa_1999d60_rt_alt1(v3, v0);
   v4 = v3;
   *v2 = v3;
   v5 = (__int64*)game_map_MapColorPalette_g_texture_archives;
@@ -282,7 +282,7 @@ __int64 Processing_1994f10()
     nn_mem_StandardAllocator_Free_alt2(*v1 + v8, (__int64)v5);
     v4 = *(_QWORD*)game_map_MapColorPalette_g_texture_archives;
   }
-  return GameRoutine_19910e0_alt1(v4);
+  return gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects_19910e0_alt1(v4);
 }
 
 void Processing_1998de0(__int64* a1)

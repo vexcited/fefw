@@ -34,7 +34,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_6706a0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void collision_6704c0(__int64*, unsigned __int64);
 void AnimLayerCtrlModule_ce4320(__int64* a1, unsigned __int64 a2, char a3);
 _QWORD* AnimLayerCtrlModule_ce5320(_QWORD* result, __int64* a2);
@@ -385,7 +385,7 @@ void AnimLayerCtrlModule_ce4320(__int64* a1, unsigned __int64 a2, char a3)
     v27_.v29 = 0;
     v27_.v27 = nullptr;
     if ((a2 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6706a0();
+      std_vector_throw_length_error();
     }
     v9 = v5 << 7;
     if (v9 <= ((a2 + 63) & 0xFFFFFFFFFFFFFFC0LL)) {
@@ -586,7 +586,7 @@ _QWORD* AnimLayerCtrlModule_ce5320(_QWORD* result, __int64* a2)
   v2 = a2[1];
   if (v2 != 0) {
     if (v2 < 0) {
-      GameRoutine_6706a0();
+      std_vector_throw_length_error();
     }
     v3 = result;
     v5 = ((unsigned __int64)(v2 - 1) >> 6) + 1;

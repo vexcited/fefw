@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_14b730(_QWORD, _QWORD);
-__int64 GameRoutine_14b740(_QWORD, _QWORD);
+__int64 Sound3DEngineCustom_14b730_rt(_QWORD, _QWORD);
+__int64 Sound3DEngineCustom_14b740_rt(_QWORD, _QWORD);
 __int64 Sound3DEngine_Unknown4(__int64, __int64, __int64, __int64, int, char);
 __int64 Sound3DActorNX_14dc10(_QWORD, _QWORD);
 __int64 StartInfoNX_14b920(void);
@@ -41,13 +41,14 @@ __int64 Sound3DEngineCustom_Unknown4(__int64 a1, __int64 a2, __int64 a3,
     v7 = a1;
     v8 = StartInfoNX_14b920();
     v9 = Sound3DActorNX_14dc10(v8, 0);
-    v10 =
-        GameRoutine_14b730(v9 + 4016, (unsigned int)(*(_DWORD*)(a2 + 24) - 1));
+    v10 = Sound3DEngineCustom_14b730_rt(
+        v9 + 4016, (unsigned int)(*(_DWORD*)(a2 + 24) - 1));
     *(_DWORD*)(a4 + 44) = *(_DWORD*)(v10 + 4);
     *(_BYTE*)(a4 + 48) = *(_BYTE*)(v10 + 8);
     *(_BYTE*)(a4 + 49) = *(_BYTE*)(v10 + 9);
     *(_DWORD*)(a4 + 32) = *(_DWORD*)v10;
-    GameRoutine_14b740(v9 + 4016, (unsigned int)(*(_DWORD*)(a2 + 24) - 1));
+    Sound3DEngineCustom_14b740_rt(v9 + 4016,
+                                  (unsigned int)(*(_DWORD*)(a2 + 24) - 1));
     a1 = v7;
     a3 = v6;
     *(_DWORD*)(a2 + 24) = 0;

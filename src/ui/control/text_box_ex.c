@@ -5,7 +5,7 @@
 
 __int64 Format_7a7fc0(_QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
@@ -54,17 +54,17 @@ __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8 x8_,
                                                   __int64* result, int a2);
 __int64 Registration_a4da40_alt1(__int64,
                                  __int64) __asm__("Registration_a4da40");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void TextBoxEx_188ab20(__int64 a1, _BYTE* a2);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void TextBoxEx_188aec0(__int64 a1);
 char* Format_7a7fc0_alt1(char**) __asm__("Format_7a7fc0");
-char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
+char* fw_text_String_Assign_terminated_text_alt1(char*, const char*) __asm__(
+    "fw_text_String_Assign_terminated_text");
 void GameHr_a51e10(__int64, unsigned int, int, int);
-void GameRoutine_7a7e90_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm16ELm8EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 void TextBoxEx_188ac20(__int64 a1, _BYTE* a2, unsigned __int16* a3);
@@ -305,7 +305,7 @@ void TextBoxEx_188ab20(__int64 a1, _BYTE* a2)
                                   (__int64)a2);
     v6 = *(_QWORD*)(a1 + 80);
     if ((v5 & 1) != 0) {
-      v7 = GameRoutine_a4dbe0_alt1(*v4, a2, 0, &tag_);
+      v7 = task_a4dbe0_rt_alt1(*v4, a2, 0, &tag_);
     }
     else {
       v7 = &GameData_1a9f09e;
@@ -371,7 +371,7 @@ void TextBoxEx_188ac20(__int64 a1, _BYTE* a2, unsigned __int16* a3)
       v9 = *(_QWORD*)(*((_QWORD*)a3 + 1) + v8);
       v23_.v24 = 0;
       v23_.v23 = v9;
-      GameRoutine_7a7e90_alt1((__int64*)&v25_.v25, &v23_.v23);
+      std_vector_push_back_alt1((__int64*)&v25_.v25, &v23_.v23);
       v8 += 8;
     } while (v6 != v8);
     v10 = (__int64)v25_.v25;
@@ -387,7 +387,8 @@ void TextBoxEx_188ac20(__int64 a1, _BYTE* a2, unsigned __int16* a3)
           if (v12 > 7) {
             v16 = 0;
           }
-          GameRoutine_60a020_alt1((char*)(v15 + 24LL * v16 + 14704), v14);
+          fw_text_String_Assign_terminated_text_alt1(
+              (char*)(v15 + 24LL * v16 + 14704), v14);
         }
         else {
           GameHr_a51e10(v15 + 14704, v12, v25_.v25[v11], 0);
@@ -434,7 +435,7 @@ void TextBoxEx_188ac20(__int64 a1, _BYTE* a2, unsigned __int16* a3)
       v25_.v43 = 9;
       v25_.v44 = 0;
       v25_.v30 = 3;
-      v22 = GameRoutine_a4dbe0_alt1(v21, a2, 0, &v25_.v25);
+      v22 = task_a4dbe0_rt_alt1(v21, a2, 0, &v25_.v25);
     }
     else {
       v22 = &GameData_1a9f09e;

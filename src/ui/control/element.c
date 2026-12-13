@@ -19,7 +19,7 @@ __attribute__((swiftcall)) void Element_1885dc0(PSEUDO_X8 x8_, __int64 result,
                                                 _QWORD* a2);
 __attribute__((swiftcall)) void Element_1886020(PSEUDO_X8 x8_, _QWORD* result,
                                                 __int64 a2);
-__attribute__((swiftcall)) void GameRoutine_16d1510_alt1(
+__attribute__((swiftcall)) void std_weak_ptr_ui_Layout_GetControl_alt1(
     PSEUDO_X8, __int64,
     __int64) __asm__("_ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__"
                      "18weak_ptrIT_EEPN2nn4ui2d4PaneE");
@@ -90,7 +90,7 @@ __attribute__((swiftcall)) void Element_1885a60(PSEUDO_X8 x8_, _QWORD* result)
         v6 = 0;
       }
     }
-    GameRoutine_16d1510_alt1((void*)(&v12_.v12), v4, v6);
+    std_weak_ptr_ui_Layout_GetControl_alt1((void*)(&v12_.v12), v4, v6);
     v10 = v12_.v12;
     v11 = (__int64)v12_.v13;
     result = (_QWORD*)v3[38];

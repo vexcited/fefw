@@ -24,7 +24,7 @@ extern __int64 GameData_21fdde8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a5dcd0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 MapObjectModule_Destructor(__int64 result);
 __int64 MapObjectModule_a7d220(__int64 result);
 _QWORD*
@@ -32,17 +32,20 @@ MapObjectModule_a7dcc0_alt1(__int64 a1) __asm__("MapObjectModule_a7dcc0");
 __int64
 MapObjectModule_a7d120_alt1(__int64 result) __asm__("MapObjectModule_a7d120");
 __int64 MapObjectModule_Unknown5(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_a5cb20_alt1(
-    PSEUDO_X8, _QWORD, _QWORD,
-    _QWORD) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
+__attribute__((swiftcall)) void
+    llvm_libcxx_21_libcxx_include_functional_a5cb20_alt1(
+        PSEUDO_X8, _QWORD, _QWORD,
+        _QWORD) __asm__("llvm_libcxx_21_libcxx_include___functional_a5cb20");
 __int64 GameHr_66f720(__int64 result, int, char);
 __int64 Registration_a5aca0(_QWORD);
 __attribute__((swiftcall)) void MapObjectModule_a7d410(PSEUDO_X8 x8_,
                                                        __int64 result);
 __int64 MapObjectModule_a7d640(__int64 a1, __int64 a2, __int64 a3, char a4);
 __attribute__((swiftcall)) void
-GameRoutine_a5cb20_alt2(PSEUDO_X8, __int64, __int64, unsigned __int64) __asm__(
-    "llvm_libcxx_21_libcxx_include___functional_a5cb20");
+llvm_libcxx_21_libcxx_include_functional_a5cb20_alt2(
+    PSEUDO_X8, __int64, __int64,
+    unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___functional_"
+                              "a5cb20");
 __int64 GameRoutine_2b0_alt2(__int64, __int64, __int64) __asm__("GameHr_2b0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -52,10 +55,10 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameHr_a5aca0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_a5dcd0_alt1() __asm__("GameRoutine_a5dcd0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -482,8 +485,8 @@ __attribute__((swiftcall)) void MapObjectModule_a7d410(PSEUDO_X8 x8_,
       else {
         v10 = *(_QWORD*)(result + 80);
       }
-      GameRoutine_a5cb20_alt2((void*)(&v20_.v20), (__int64)&GameData_21fdd90,
-                              v9, v10);
+      llvm_libcxx_21_libcxx_include_functional_a5cb20_alt2(
+          (void*)(&v20_.v20), (__int64)&GameData_21fdd90, v9, v10);
       v11 = v20_.v20;
       v12 = v20_.v21;
       v13 = *(_QWORD*)(v6 + 184);
@@ -960,7 +963,8 @@ __int64* MapObjectModule_a7dcc0(__int64 a1)
       else {
         v11 = *((_QWORD*)v4 + 1);
       }
-      GameRoutine_a5cb20_alt2((void*)(&v35_.v35), (__int64)v6, v10, v11);
+      llvm_libcxx_21_libcxx_include_functional_a5cb20_alt2(
+          (void*)(&v35_.v35), (__int64)v6, v10, v11);
       v12 = v35_.v35;
       if (v35_.v35 != 0) {
         v13 = *(_QWORD**)(a1 + 224);
@@ -972,7 +976,7 @@ __int64* MapObjectModule_a7dcc0(__int64 a1)
           v20 = v19 >> 4;
           v21 = (v19 >> 4) + 1;
           if (v21 >> 60 != 0) {
-            GameRoutine_a5dcd0_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v22 = v14 - v17;
           v23 = v6;
@@ -987,7 +991,7 @@ __int64* MapObjectModule_a7dcc0(__int64 a1)
             v25 = v21;
           }
           if (v25 >> 60 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v26 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v25, 16, 0);

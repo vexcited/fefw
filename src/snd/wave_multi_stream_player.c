@@ -36,7 +36,7 @@ extern __int64* snd_g_memory_ptr[2];
 float snd_Fade_getTime(_QWORD);
 void WavePlayer_186800(__int64, __int64, __int64*);
 void WavePlayer_188660(__int64, _WORD*, _WORD*);
-void __attribute__((noreturn)) GameRoutine_180bf0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 WaveMultiStreamPlayer_Destructor(__int64** a1);
 void WaveMultiStreamPlayer_Unknown142(__int64 a1);
 __int64 WaveMultiStreamPlayer_Unknown155(__int64 a1, __int64 a2, char a3,
@@ -54,12 +54,12 @@ __int64 WaveMultiStreamPlayer_18a4e0(__int64 a1, int a2);
 __int64 WaveMultiStreamPlayer_18a920(__int64 a1);
 __int64 WaveMultiStreamPlayer_Unknown201(__int64 a1);
 __int64 WaveMultiStreamPlayer_Unknown202(__int64 a1);
-__int64* GameRoutine_180060_alt1(__int64) __asm__(
+__int64*
+snd_WaveStreamPlayer_const_snd_fnd_WeakHandle_cast_alt1(__int64) __asm__(
     "_ZNK3snd3fnd10WeakHandle4castIKNS_16WaveStreamPlayerEEEPT_v");
 double WaveMultiStreamPlayer_1809e0(__int64 a1, int a2);
-__int64
-GameRoutine_112180_alt1(__int64,
-                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64
@@ -248,8 +248,8 @@ __int64 WaveMultiStreamPlayer_Unknown155(__int64 a1, __int64 a2, char a3,
         v18_.v19 = 0x2000;
         v15 = v13 != 0 ? v13 + 5552 : 0LL;
         snd_fnd_WeakHandle_set_alt1((__int64)&v18_.v18, v15);
-        GameRoutine_112180_alt1(*(_QWORD*)(a1 + 11160) + v11,
-                                (__int64)&v18_.v18);
+        snd_fnd_WeakHandle_op_assign_alt1(*(_QWORD*)(a1 + 11160) + v11,
+                                          (__int64)&v18_.v18);
         if (v14 != 0) {
           break;
         }
@@ -296,7 +296,7 @@ __int64 WaveMultiStreamPlayer_17fce0(__int64* a1, __int64 a2)
     v6 = v3 - *a1;
     v7 = (v6 >> 4) + 1;
     if (v7 >> 60 != 0) {
-      GameRoutine_180bf0();
+      std_vector_throw_length_error();
     }
     v8 = v2 - *a1;
     v10 = snd_g_memory_ptr[0];
@@ -522,7 +522,7 @@ double WaveMultiStreamPlayer_1809e0(__int64 a1, int a2)
   if (a2 >= (unsigned __int64)((*(_QWORD*)(a1 + 11168) - v2) >> 4)) {
     return 0x0.0p+0;
   }
-  v3 = GameRoutine_180060_alt1(v2 + 16LL * a2),
+  v3 = snd_WaveStreamPlayer_const_snd_fnd_WeakHandle_cast_alt1(v2 + 16LL * a2),
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(double, "d0", "=w"));
   if (v3 == nullptr) {
     return 0x0.0p+0;

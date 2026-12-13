@@ -16,7 +16,7 @@ __int64 nn_os_LockMutex(_QWORD);
 __int64 strlen(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
 extern __int64 snd_target_s_platform;
-void __attribute__((noreturn)) GameRoutine_a36650(_QWORD, _QWORD);
+void __attribute__((noreturn)) snd_a36650_rt(_QWORD, _QWORD);
 __int64 SoundHandleNX_Unknown11(__int64 a1);
 __n128 SoundHandleNX_Unknown19_alt1(__int64 a1, unsigned int a2) __asm__(
     "SoundHandleNX_Unknown19");

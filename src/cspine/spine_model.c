@@ -46,7 +46,7 @@ __int64 cspine_SpineModel_Draw_lambda0_Invoke(_QWORD* a1, __int64* a2);
 _QWORD* SpineModel_1919040(_QWORD* a1, _QWORD* a2);
 void cspine_SpineModel_buildModel_lambda1_Invoke(__int64 a1, __int64 a2);
 void cspine_SpineModel_buildModel_lambda2_Invoke(__int64 a1, __int64 a2);
-__int64 GameHr_1efd0(_QWORD, _QWORD);
+__int64 spine_Skeleton_1efd0(_QWORD, _QWORD);
 __int64 spine_RTTI_isExactly(_QWORD, _QWORD);
 __int64 spine_Slot_getAttachment(_QWORD);
 __int64 spine_VertexAttachment_getWorldVerticesLength(_QWORD);
@@ -1132,7 +1132,7 @@ _QWORD* SpineModel_19160e0(__int64 a1, _QWORD* a2)
     v34_.v34[0] = GameData_21322b8[0] + 2;
     v34_.v34[1] = 6;
     v34_.v35 = "Render";
-    v5 = GameHr_1efd0(v3, v34_.v34);
+    v5 = spine_Skeleton_1efd0(v3, v34_.v34);
     v6 = spine_Slot_getAttachment(v5);
     if (v6 != 0) {
       v7 = v6;

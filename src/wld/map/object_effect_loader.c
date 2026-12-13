@@ -7,7 +7,7 @@ __int64 GameHr_18df040(_QWORD);
 __int64 GameHr_198e190(_QWORD, _QWORD);
 __int64 GameHr_198e2c0(_QWORD);
 __int64 GameHr_198f8e0(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -24,22 +24,24 @@ __int64 strlen(_QWORD);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_198e2a0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke_alt1(
     __int64 result,
     __int64* a2) __asm__("wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 ElfFile_631220_alt1(__int64*, const char*) __asm__("ElfFile_631220");
 __int64 GameRoutine_198e190_alt1(__int64, __int64*) __asm__("GameHr_198e190");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 GameRoutine_a81a70_alt1(__int64,
                                 unsigned __int64) __asm__("GameHr_a81a70");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -58,8 +60,8 @@ void GameRoutine_198e2c0_alt1(__int64*) __asm__("GameHr_198e2c0");
 void GameRoutine_198f8e0_alt1(_QWORD*) __asm__("GameHr_198f8e0");
 void ObjectBuildCreate_c23160_alt1(__int64) __asm__("ObjectBuildCreate_c23160");
 void __attribute__((noreturn))
-GameRoutine_198e2a0_alt1() __asm__("GameRoutine_198e2a0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -432,10 +434,11 @@ void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
         *((_QWORD*)&v172_.v181 + 1) = v13;
         v14 = v4 + 104 * v7;
         v172_.v199 = 0xFFFFFFFF00000002LL;
-        GameRoutine_60a020_alt1((__int64)v172_.v172, *(const char**)(v14 + 8));
+        fw_text_String_Assign_terminated_text_alt1((__int64)v172_.v172,
+                                                   *(const char**)(v14 + 8));
         v15 = *(const char**)(v14 + 64);
         if (v15 != nullptr) {
-          GameRoutine_60a020_alt1((__int64)v172_.v177, v15);
+          fw_text_String_Assign_terminated_text_alt1((__int64)v172_.v177, v15);
         }
         v16 = *(const char**)(v14 + 80);
         v17 = strlen_alt1(v16);
@@ -452,8 +455,8 @@ void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
         *(_QWORD*)&v20 = *(_QWORD*)(v14 + 48);
         *((_QWORD*)&v20 + 1) = *(unsigned int*)(v14 + 56);
         v172_.v181 = v20;
-        GameRoutine_60a020_alt1((__int64)&v172_.v174,
-                                *(const char**)(v14 + 16));
+        fw_text_String_Assign_terminated_text_alt1((__int64)&v172_.v174,
+                                                   *(const char**)(v14 + 16));
         v21 = v172_.v175;
         if ((v172_.v174 & 1) == 0) {
           v21 = (unsigned __int8)v172_.v174 >> 1;
@@ -580,7 +583,8 @@ void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
         v172_.v185 = v169_.v171;
         goto LABEL_45;
       }
-      GameRoutine_64df20_alt1(&v172_.v183, (__int64)v169_.v171, v169_.v170);
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          &v172_.v183, (__int64)v169_.v171, v169_.v170);
       if ((v169_.v169 & 1) != 0) {
       LABEL_41:
         if (v169_.v171 != nullptr) {
@@ -644,8 +648,8 @@ void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
               v172_.v188 = v169_.v171;
               goto LABEL_71;
             }
-            GameRoutine_64df20_alt1(&v172_.v186, (__int64)v169_.v171,
-                                    v169_.v170);
+            std_basic_string_std_basic_string_assign_no_alias_alt1(
+                &v172_.v186, (__int64)v169_.v171, v169_.v170);
             if ((v169_.v169 & 1) == 0) {
             LABEL_71:
               GameRoutine_18df040_alt1((char*)&v172_.v183);
@@ -829,7 +833,7 @@ void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
                   v99 = v95 - v98;
                   v100 = 1 - 0xF0F0F0F0F0F0F0FLL * ((__int64)(v95 - v98) >> 4);
                   if (v100 > 0xF0F0F0F0F0F0F0LL) {
-                    GameRoutine_198e2a0_alt1();
+                    std_vector_throw_length_error_alt1();
                   }
                   v101 = 0xF0F0F0F0F0F0F0F1LL * ((__int64)(v96 - v98) >> 4);
                   if (2 * v101 > v100) {
@@ -844,7 +848,7 @@ void wld_map_ObjectEffectLoader_LoadAsync_lambda0_Invoke(__int64 a1,
                   if (v102 != 0) {
                     if (v102 > 0xF0F0F0F0F0F0F0LL) {
                     LABEL_293:
-                      GameRoutine_60a210_alt1();
+                      std_throw_bad_array_new_length_alt1();
                     }
                     v103 = fw_memory_HeapManager_Allocate_alt1(*v10, 272 * v102,
                                                                16, 0);

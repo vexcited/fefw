@@ -6,7 +6,7 @@ __int64 GameHr_10e800(_QWORD);
 __int64 GameHr_10eb50(_QWORD, _QWORD);
 __int64 _Z15GameStub_17ca30v(_QWORD);
 __int64 _Z15GameStub_1889a0v(void);
-__int64 GameRoutine_18c820(_QWORD);
+__int64 WaveStreamReader_18c820_rt(_QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 WaveReader_188ee0(__int64);
 __int64 WaveReader_Destructor(__int64);
@@ -171,7 +171,7 @@ __int64 WaveStreamReader_Unknown5(__int64 a1)
   switch (v2) {
   case 6:
     if ((WaveReader_188ee0(a1) & 1) != 0) {
-      GameRoutine_18c820(a1);
+      WaveStreamReader_18c820_rt(a1);
     }
     else {
       WaveStreamReader_18d1e0(a1);

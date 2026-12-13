@@ -48,12 +48,13 @@ __int64 game_gmap_1341ed0(__int64);
 __int64 ProcBeforeEncountSeq_154e9c0(__int64 result);
 __int64 Troop_1342fe0(__int64);
 __int64 ProcBeforeEncountSeq_154ea40(__int64 result);
-__int64 GameRoutine_14b4cf0_alt1(__int64, unsigned int,
-                                 __int64) __asm__("GameHr_14b4cf0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+__int64
+ProcTroopAction_14b4cf0_rt_alt1(__int64, unsigned int,
+                                __int64) __asm__("ProcTroopAction_14b4cf0_hr");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_888610_alt1() __asm__("GameRoutine_888610");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 TroopMgr_134d2e0(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -509,7 +510,7 @@ void ProcBeforeEncountSeq_154eaa0(__int64* a1)
         v9 = v8 + 1;
         if ((unsigned __int64)(v8 + 1) >> 61 != 0) {
         LABEL_53:
-          GameRoutine_888610_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v10 = v35_.v37 - v35_.v35;
         if ((__int64)(v35_.v37 - v35_.v35) >> 2 > v9) {
@@ -524,7 +525,7 @@ void ProcBeforeEncountSeq_154eaa0(__int64* a1)
         if (v11 != 0) {
           if (v11 >> 61 != 0) {
           LABEL_54:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v12 = fw_memory_HeapManager_Allocate(*v3, 8 * v11, 16, 0);
         }
@@ -618,7 +619,7 @@ void ProcBeforeEncountSeq_154eaa0(__int64* a1)
       game_gmap_1522300((__int64)a1, a1[19]);
     }
   }
-  GameRoutine_14b4cf0_alt1((__int64)a1, 0, (__int64)&v35_.v35);
+  ProcTroopAction_14b4cf0_rt_alt1((__int64)a1, 0, (__int64)&v35_.v35);
   TroopMgr_134d2e0(*(_QWORD*)(GameData_21c96e8 + 8));
   if (v35_.v35 != 0) {
     v32 = *v3;

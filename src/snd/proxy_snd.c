@@ -129,7 +129,7 @@ __attribute__((swiftcall)) void
 ProxySnd_Unknown60(PSEUDO_X8 x8_, __int64 unused_int0, const char* a1);
 __int64 snd_Voice_setLabel_alt2(__int64, char*) __asm__("snd_Voice_setLabel");
 __int64* GameHr_a1efe0();
-__int64 GameRoutine_a1efd0_alt1(__int64) __asm__("_Z15GameStub_a1efd0v");
+__int64 GameStub_a1efd0_alt1(__int64) __asm__("_Z15GameStub_a1efd0v");
 __int64 ProxySnd_179780(__int64, __int64, __int64, int);
 __int64 ProxySnd_1798b0(__int64, __int64, __int64, int);
 __int64 ProxySnd_a3a490(__int64, __int64, int);
@@ -1298,7 +1298,7 @@ _QWORD* ProxySnd_Unknown64(__int64 a1, __int64 a2, __int64 a3, int a4)
   v8 = HIWORD(GameData_21fa820);
   nn_os_UnlockMutex_alt1((__int64)&GameData_21fa828);
   if (v7 >= v8) {
-    GameRoutine_a1efd0_alt1((__int64)&GameData_21fa828);
+    GameStub_a1efd0_alt1((__int64)&GameData_21fa828);
     nn_diag_detail_AbortImpl_1a0a590_alt1();
   }
   v9 = 2LL * (unsigned __int16)GameData_21fa820;
@@ -1333,7 +1333,7 @@ __int64 ProxySnd_Unknown65(__int64 a1, __int64 a2, __int64 a3, int a4)
   v8 = HIWORD(GameData_21fa870);
   nn_os_UnlockMutex_alt1((__int64)&GameData_21fa878);
   if (v7 >= v8) {
-    GameRoutine_a1efd0_alt1((__int64)&GameData_21fa878);
+    GameStub_a1efd0_alt1((__int64)&GameData_21fa878);
     nn_diag_detail_AbortImpl_1a0a590_alt1();
   }
   v9 = 2LL * (unsigned __int16)GameData_21fa870;
@@ -1443,7 +1443,7 @@ __int64 ProxySnd_Unknown69(__int64 a1, __int64 a2, int a3)
   v6 = HIWORD(GameData_21fa8c0);
   nn_os_UnlockMutex_alt1((__int64)&GameData_21fa8c8);
   if (v5 >= v6) {
-    GameRoutine_a1efd0_alt1((__int64)&GameData_21fa8c8);
+    GameStub_a1efd0_alt1((__int64)&GameData_21fa8c8);
     nn_diag_detail_AbortImpl_1a0a590_alt1();
   }
   v7 = 2LL * (unsigned __int16)GameData_21fa8c0;

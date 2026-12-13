@@ -68,7 +68,7 @@ __int64 Pane_5902c0_alt1(__int64 result, __int64,
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void Pane_58f7c0_alt1(__int64, __int64, char) __asm__("Pane_58f7c0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -285,7 +285,7 @@ __int64 ControlCreator_1362b40(__int64 result)
       v5 = *(_QWORD*)(v1 + 2352);
       v40 = v4;
       if (v5 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64, __int64*))(*(_QWORD*)v5 + 48LL))(v5, &v40);
     }

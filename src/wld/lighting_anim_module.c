@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 gfxa_c686d0(__int64, __int64);
 __int64 GameHr_c69950(__int64 result);
 __int64 GameHr_c6c4f0(_QWORD, _QWORD, _QWORD);
@@ -217,7 +217,7 @@ __int64 LightingAnimModule_c74700(__int64 a1, __int64 a2, __int64 a3, float a4)
   }
   else {
   LABEL_14:
-    GameRoutine_60a060(v7 + 256 + 24LL * (int)v8, a2, a3);
+    fw_text_String_Assign_explicit_length(v7 + 256 + 24LL * (int)v8, a2, a3);
     ++*(_DWORD*)(v7 + 352);
     GameHr_c6c4f0(v7, v7 + 136, (unsigned int)v8);
     if ((_DWORD)v8 == 0) {

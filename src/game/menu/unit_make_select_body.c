@@ -35,17 +35,17 @@ __int64 UnitMakeSelectBody_179a240(__int64 a1);
 __int64 UnitMakeSelectBody_179a4c0(__int64 a1);
 void UnitMakeSelectBody_179a880(__int64 a1, __int64 a2);
 __int64 GameHr_179af60(__int64, char, char);
-__int64 GameRoutine_179ac50_alt1(__int64, __int64,
-                                 int) __asm__("game_menu_179ac50");
+__int64 game_menu_179ac50_rt_alt1(__int64, __int64,
+                                  int) __asm__("game_menu_179ac50");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("task_618640");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+float task_618640_rt_alt1(int, float result, float, float,
+                          float) __asm__("task_618640");
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void gfx_render_b3aee0(float32x4_t*);
@@ -220,7 +220,7 @@ __int64 UnitMakeSelectBody_1799770(__int64 a1)
                       0x1.0000000000000p+0f) *
               0x1.0a3d700000000p+0f));
   v14_.v15 = v8;
-  GameRoutine_179ac50_alt1(a1, (__int64)&v14_.v14, 5);
+  game_menu_179ac50_rt_alt1(a1, (__int64)&v14_.v14, 5);
   return GameHr_179af60(v1, 1, (*(_BYTE*)(v1 + 188) & 1) == 0);
 }
 
@@ -383,7 +383,7 @@ __int64 UnitMakeSelectBody_1799a80(__int64 a1)
                       0x1.0000000000000p+0f) *
               0x1.0a3d700000000p+0f));
   v14_.v15 = v8;
-  GameRoutine_179ac50_alt1(a1, (__int64)&v14_.v14, 5);
+  game_menu_179ac50_rt_alt1(a1, (__int64)&v14_.v14, 5);
   return GameHr_179af60(v1, 1, (*(_BYTE*)(v1 + 188) & 1) == 0);
 }
 
@@ -538,7 +538,7 @@ __int64 UnitMakeSelectBody_179a240(__int64 a1)
   DWORD3(v15) = 0;
   v21_.v21 = v15;
   v21_.v22 = v14;
-  GameRoutine_179ac50_alt1(a1, (__int64)&v21_.v21, 11);
+  game_menu_179ac50_rt_alt1(a1, (__int64)&v21_.v21, 11);
   return GameHr_179af60(v1, 0, (*(_BYTE*)(v1 + 188) & 1) == 0);
 }
 
@@ -693,7 +693,7 @@ __int64 UnitMakeSelectBody_179a4c0(__int64 a1)
   DWORD3(v15) = 0;
   v23_.v23 = v15;
   v23_.v24 = v14;
-  GameRoutine_179ac50_alt1(a1, (__int64)&v23_.v23, 11);
+  game_menu_179ac50_rt_alt1(a1, (__int64)&v23_.v23, 11);
   return GameHr_179af60(v1, 0, (*(_BYTE*)(v1 + 188) & 1) == 0);
 }
 
@@ -713,7 +713,7 @@ void UnitMakeSelectBody_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void UnitMakeSelectBody_DeletingDestructor(__int64 a1)
@@ -733,7 +733,7 @@ void UnitMakeSelectBody_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v3 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v3 = 56;
@@ -784,12 +784,12 @@ void UnitMakeSelectBody_179a880(__int64 a1, __int64 a2)
     v4 = 0x1.4000000000000p+7f;
   }
   *(float*)(a1 + 184) = v4;
-  v5 = GameRoutine_618640_alt1(5, *(float*)(a2 + 36), *(float*)(a2 + 40), v4,
-                               0x1.4000000000000p+7f);
-  v6 = GameRoutine_618640_alt1(5, *(float*)(a2 + 44), *(float*)(a2 + 48),
-                               *(float*)(a1 + 184), 0x1.4000000000000p+7f);
-  v33 = GameRoutine_618640_alt1(5, *(float*)(a2 + 12), *(float*)(a2 + 20),
-                                *(float*)(a1 + 184), 0x1.4000000000000p+7f);
+  v5 = task_618640_rt_alt1(5, *(float*)(a2 + 36), *(float*)(a2 + 40), v4,
+                           0x1.4000000000000p+7f);
+  v6 = task_618640_rt_alt1(5, *(float*)(a2 + 44), *(float*)(a2 + 48),
+                           *(float*)(a1 + 184), 0x1.4000000000000p+7f);
+  v33 = task_618640_rt_alt1(5, *(float*)(a2 + 12), *(float*)(a2 + 20),
+                            *(float*)(a1 + 184), 0x1.4000000000000p+7f);
   v7 = 0x1.3851ec0000000p+0f;
   if (*(_BYTE*)a2 != 0) {
     v8 = 0x1.3d2f1a0000000p+0f;
@@ -800,16 +800,16 @@ void UnitMakeSelectBody_179a880(__int64 a1, __int64 a2)
   if (*(_BYTE*)a2 == 0) {
     v7 = 0x1.3d2f1a0000000p+0f;
   }
-  v34 = GameRoutine_618640_alt1(5, v8, v7, *(float*)(a1 + 184),
-                                0x1.4000000000000p+7f);
-  v9 = GameRoutine_618640_alt1(5, *(float*)(a2 + 16), *(float*)(a2 + 24),
-                               *(float*)(a1 + 184), 0x1.4000000000000p+7f);
+  v34 = task_618640_rt_alt1(5, v8, v7, *(float*)(a1 + 184),
+                            0x1.4000000000000p+7f);
+  v9 = task_618640_rt_alt1(5, *(float*)(a2 + 16), *(float*)(a2 + 24),
+                           *(float*)(a1 + 184), 0x1.4000000000000p+7f);
   *(_QWORD*)&v10 = __PAIR64__(LODWORD(v34), LODWORD(v33));
   v32 = v9;
   *((_QWORD*)&v10 + 1) = LODWORD(v9);
   *(_OWORD*)(*(_QWORD*)(a1 + 168) + 32LL) = v10;
-  v11 = GameRoutine_618640_alt1(5, *(float*)(a2 + 4), *(float*)(a2 + 8),
-                                *(float*)(a1 + 184), 0x1.4000000000000p+7f);
+  v11 = task_618640_rt_alt1(5, *(float*)(a2 + 4), *(float*)(a2 + 8),
+                            *(float*)(a1 + 184), 0x1.4000000000000p+7f);
   v12 = (float)(PSEUDO_UNFUSED(v11 * 0x1.1df46a0000000p-6f)) +
         (float)(roundf((float)(v11 * 0x1.1df46a0000000p-6f) *
                        0x1.45f3060000000p-3f) *
@@ -944,8 +944,8 @@ LABEL_14:
   v28 = *(_DWORD*)(v27 + 576);
   *(_BYTE*)(v27 + 544) = 1;
   *(_DWORD*)(v27 + 540) = v28;
-  v29 = GameRoutine_618640_alt1(5, *(float*)(a2 + 28), *(float*)(a2 + 32),
-                                *(float*)(a1 + 184), 0x1.4000000000000p+7f);
+  v29 = task_618640_rt_alt1(5, *(float*)(a2 + 28), *(float*)(a2 + 32),
+                            *(float*)(a1 + 184), 0x1.4000000000000p+7f);
   if (*(_BYTE*)(v27 + 544) == 1) {
     *(float*)(v27 + 540) = v29;
     *(_BYTE*)(v27 + 544) = 1;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1414a0(__int64, long double);
+__int64 VibVoice_Destructor_1414a0(__int64, long double);
 __int64 snd_Fade_CtrlTypeAHDSR_release(_QWORD, _QWORD, _QWORD, float);
 __int64 snd_Fade_CtrlTypeAHDSR_setState(_QWORD, _QWORD);
 __int64 snd_Param_isEnvelopeEnded(_QWORD);
@@ -15,7 +15,7 @@ void VibVoice_1416c0(__int64 a1, long double a2);
 __int64 VibVoice_141910(__int64 result, __int64 a2, char a3, long double a4);
 _BYTE* snd_fnd_calcCrc32Reverse(_BYTE* result, int);
 _QWORD* ConstructString_1901f0(_QWORD* result);
-_QWORD* GameHr_140190(__int64);
+_QWORD* VibVoice_140190_hr(__int64);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
     _QWORD*, __int64, unsigned __int64);
@@ -45,7 +45,7 @@ __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
     __int64*, __int64, unsigned __int64);
 __int64 snd_a2af20(__int64, __int64, const char*, ...);
-__int64 GameRoutine_a392e0(__int64, __int64, ...);
+__int64 TargetFile_a392e0_rt(__int64, __int64, ...);
 __int64 Voice_1449c0(_QWORD*, __int64, __int64, __int64, __int64);
 __int64 Voice_Destructor(__int64);
 __int64 nn_os_LockMutex(_QWORD);
@@ -100,8 +100,8 @@ __int64 VibVoice_Destructor(__int64 a1);
 __int64 VibVoice_Unknown16(__int64 result);
 float VibVoice_Unknown67(__int64 a1);
 __int64 VibVoice_1420e0(__int64 result);
-__int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
-                                ...) __asm__("snd_a2af20");
+__int64 snd_a2af20_rt_alt1(__int64, __int64, __int64,
+                           ...) __asm__("snd_a2af20");
 const char*
 snd_fnd_calcCrc32Reverse_alt1(const char* result,
                               int) __asm__("snd_fnd_calcCrc32Reverse");
@@ -496,7 +496,7 @@ __int64 VibVoice_13fe10(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v17 = (unsigned int)snd_fnd_calcCrc32Reverse(a5, 0);
   v18 = *(_QWORD*)(a1 + 32);
   v43_.v44 = v17;
-  *(_QWORD*)(a1 + 6088) = GameHr_140190(v18 + 3000);
+  *(_QWORD*)(a1 + 6088) = VibVoice_140190_hr(v18 + 3000);
   v19 = _Z15GameStub_119020m(*(_QWORD*)(a1 + 32));
   if ((GameHr_13ed60(v19, &v43_.v43) & 0x80000000) == 0) {
     v20 = *(unsigned int**)(a1 + 6088);
@@ -706,7 +706,7 @@ __int64 VibVoice_140240(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int* a5,
   *(_QWORD*)(a1 + 5592) = GameData_1f5b538;
   *(_QWORD*)(a1 + 40) = GameData_1f5b0d0;
   *(_DWORD*)(a1 + 6112) = 0x2000;
-  *(_QWORD*)(a1 + 6088) = GameHr_140190(*(_QWORD*)(a1 + 32) + 3000LL);
+  *(_QWORD*)(a1 + 6088) = VibVoice_140190_hr(*(_QWORD*)(a1 + 32) + 3000LL);
   v17 = _Z15GameStub_119020m(*(_QWORD*)(a1 + 32));
   if ((GameHr_13ed60(v17, a5) & 0x80000000) != 0) {
     v27 = Data_f6c20(a5, (_QWORD*)(a1 + 6096));
@@ -723,7 +723,7 @@ __int64 VibVoice_140240(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int* a5,
   v18[1] = v19;
   v20 = *a5;
   ConstructString_1901f0(&v67_.v67);
-  GameRoutine_a392e0((__int64)&v67_.v67, (__int64)"[ %08x:%08x ]", v20, v19);
+  TargetFile_a392e0_rt((__int64)&v67_.v67, (__int64)"[ %08x:%08x ]", v20, v19);
   v21 = *(_QWORD*)(a1 + 6088);
   v24 = *(_BYTE*)(v21 + 8);
   v23 = (__int64*)(v21 + 8);
@@ -1005,7 +1005,7 @@ __int64 VibVoice_140690(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v21 = (unsigned int)snd_fnd_calcCrc32Reverse_alt1((const char*)a5, 0);
   v22 = *(_QWORD*)(a1 + 32);
   v50_.v51 = v21;
-  *(_QWORD*)(a1 + 6088) = GameHr_140190(v22 + 3000);
+  *(_QWORD*)(a1 + 6088) = VibVoice_140190_hr(v22 + 3000);
   v23 = _Z15GameStub_119020m(*(_QWORD*)(a1 + 32));
   if ((GameHr_13ed60(v23, &v50_.v50) & 0x80000000) == 0) {
     v24 = *(unsigned int**)(a1 + 6088);
@@ -1240,7 +1240,7 @@ __int64 VibVoice_140a70(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int* a5,
   *(_QWORD*)(a1 + 5592) = v21 + 244;
   *(_QWORD*)(a1 + 40) = v21 + 103;
   *(_DWORD*)(a1 + 6112) = 0x2000;
-  *(_QWORD*)(a1 + 6088) = GameHr_140190(*(_QWORD*)(a1 + 32) + 3000LL);
+  *(_QWORD*)(a1 + 6088) = VibVoice_140190_hr(*(_QWORD*)(a1 + 32) + 3000LL);
   v22 = _Z15GameStub_119020m(*(_QWORD*)(a1 + 32));
   if ((GameHr_13ed60(v22, a5) & 0x80000000) != 0) {
     v32 = Data_f6c20(a5, (_QWORD*)(a1 + 6096));
@@ -1599,7 +1599,7 @@ __int64 VibVoice_140fe0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int* a5,
   *(_QWORD*)(a1 + 5592) = v22 + 244;
   *(_QWORD*)(a1 + 40) = v22 + 103;
   *(_DWORD*)(a1 + 6112) = 0x2000;
-  *(_QWORD*)(a1 + 6088) = GameHr_140190(*(_QWORD*)(a1 + 32) + 3000LL);
+  *(_QWORD*)(a1 + 6088) = VibVoice_140190_hr(*(_QWORD*)(a1 + 32) + 3000LL);
   v23 = _Z15GameStub_119020m(*(_QWORD*)(a1 + 32));
   if ((GameHr_13ed60(v23, a5) & 0x80000000) != 0) {
     v33 = Data_f6c20(a5, (_QWORD*)(a1 + 6096));
@@ -1616,7 +1616,7 @@ __int64 VibVoice_140fe0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int* a5,
   v24[1] = v25;
   v26 = *a5;
   ConstructString_1901f0(&v75_.v75);
-  GameRoutine_a392e0((__int64)&v75_.v75, (__int64)"[ %08x:%08x ]", v26, v25);
+  TargetFile_a392e0_rt((__int64)&v75_.v75, (__int64)"[ %08x:%08x ]", v26, v25);
   v27 = *(_QWORD*)(a1 + 6088);
   v30 = *(_BYTE*)(v27 + 8);
   v29 = (__int64*)(v27 + 8);
@@ -1908,7 +1908,7 @@ __int64 VibVoice_Destructor(__int64 a1)
 
 void VibVoice_1416c0(__int64 a1, long double a2)
 {
-  GameRoutine_1414a0(a1 - 5592, a2);
+  VibVoice_Destructor_1414a0(a1 - 5592, a2);
   _ZdlPvm((void*)(a1 - 5592), 0x1808u);
 }
 
@@ -2063,8 +2063,7 @@ __int64 VibVoice_Unknown16(__int64 result)
       v9 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)snd_g_proxy +
                                                   152LL))(snd_g_proxy);
       v10 = (const char*)GameHr_190240(*(_QWORD*)(v4 + 6088) + 8LL);
-      GameRoutine_a2af20_alt1((__int64)v14, 256, (__int64)"%s%s.bnvib.bin", v9,
-                              v10);
+      snd_a2af20_rt_alt1((__int64)v14, 256, (__int64)"%s%s.bnvib.bin", v9, v10);
       v11 = _Z15GameStub_118ff0m(*(_QWORD*)(v4 + 32));
       FileManager_10df70((void*)((__int64)v13), v11, (__int64)v14, 0x20u);
       _ZN3snd3fnd10WeakHandleaSERKS1_(v4 + 6104, (__int64)v13);

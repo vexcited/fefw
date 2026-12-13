@@ -7,7 +7,7 @@ _QWORD* Element_1886290(__int64, _QWORD*);
 __int64 Element_1884860(__int64, __int64, __int64, __int64);
 __int64 Element_1888840(__int64);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
+__int64 ui_control_1888c80_rt(__int64, __int64, __int64);
 __int64
     _ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj55EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_(
         _QWORD, _QWORD);
@@ -62,8 +62,7 @@ __int64 MenuItem_188c2d0(__int64 a1, __int64 a2);
 __int64 MenuItem_188d320_alt1(__int64* a1) __asm__("MenuItem_188d320");
 __int64 Registration_a4da40_alt1(__int64,
                                  __int64) __asm__("Registration_a4da40");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
 __int64 MenuItem_188bf10(__int64 a1, _BYTE* a2);
@@ -87,10 +86,10 @@ __int64 ui_control_1888c80(__int64, __int64, __int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void Element_1888840_alt1(__int64) __asm__("Element_1888840");
-void GameRoutine_188c4a0_alt1(__int64*, _QWORD*) __asm__(
+void void_std_split_buffer_emplace_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj55EEENS_9allocatorIS5_"
     "EEE12emplace_backIJRS5_EEEvDpOT_");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -468,7 +467,7 @@ void MenuItem_188b880(__int64 a1, __int64 a2)
           }
           if (v42 >> 61 != 0) {
           LABEL_105:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v43 = v17;
           v44 = v9;
@@ -565,7 +564,7 @@ void MenuItem_188b880(__int64 a1, __int64 a2)
     v62_.v63 = v6 + 1;
   LABEL_13:
     v68 = v15;
-    GameRoutine_188c4a0_alt1(&v62_.v62, &v68);
+    void_std_split_buffer_emplace_back_alt1(&v62_.v62, &v68);
     goto LABEL_5;
   }
   v7 = nullptr;
@@ -659,7 +658,7 @@ __int64 MenuItem_188bf10(__int64 a1, _BYTE* a2)
     v6 = *(_QWORD*)(a1 + 1032);
     v7 = v5;
     if ((v5 & 1) != 0) {
-      v8 = GameRoutine_a4dbe0_alt1(*v4, a2, 0, &tag_);
+      v8 = task_a4dbe0_rt_alt1(*v4, a2, 0, &tag_);
     }
     else {
       v8 = &GameData_1a9f09e;

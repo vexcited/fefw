@@ -43,15 +43,16 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a99370();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64* LODModule_a991b0_alt2(__int64* result, unsigned __int64 a2, __int64 a3,
                                __int64 a4, __int64 a5,
                                __int64 a6) __asm__("LODModule_a991b0");
 __int64 strlen(_QWORD);
 extern _UNKNOWN* GameData_212c3d0;
 __int64 LODModule_a98ee0(_QWORD* a1, unsigned int a2);
-_QWORD* GameRoutine_a993a0_alt1(__int64, __int64*, __int64*) __asm__(
-    "llvm_libcxx_21_libcxx_include___vector_a993a0");
+_QWORD* llvm_libcxx_21_libcxx_include_vector_a993a0_alt1(
+    __int64, __int64*,
+    __int64*) __asm__("llvm_libcxx_21_libcxx_include___vector_a993a0");
 __attribute__((swiftcall)) void LODModule_a99c80(PSEUDO_X8, int*, __int64*);
 __int64 GameRoutine_193ac30_alt1(__int64, __int64) __asm__("GameHr_193ac30");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
@@ -1297,7 +1298,8 @@ void LODModule_a98be0(__int64 a1, __int64 a2, __int64 a3, unsigned int a4)
         v10 = *(_QWORD*)(a1 + 24);
         v11 = v9;
         if (v10 != 0) {
-          GameRoutine_a993a0_alt1(a1 + 168, &v41, &v41);
+          llvm_libcxx_21_libcxx_include_vector_a993a0_alt1(a1 + 168, &v41,
+                                                           &v41);
           v12 = *(_QWORD*)(v41 + 24);
           if (*(_QWORD*)(v41 + 32) != 0) {
             v12 = *(_QWORD*)(v41 + 32);
@@ -1617,7 +1619,7 @@ void LODModule_a991b0(__int64* a1, unsigned __int64 a2)
     v6 = v3 - *a1;
     v7 = a2 - 0x5555555555555555LL * v6;
     if (v7 >= 0x5555555555555556LL) {
-      GameRoutine_a99370();
+      std_vector_throw_length_error();
     }
     v8 = fw_memory_g_heap_manager_ptr;
     v9 = 0xAAAAAAAAAAAAAAABLL * (v2 - v5);
@@ -1700,7 +1702,8 @@ __int64 LODModule_a988a0(__int64 result, __int64 a2, __int64* a3)
         if ((unsigned __int64)a3[3] >= 2) {
           v8 = result;
           v9 = v7;
-          GameRoutine_a993a0_alt1((__int64)(v4 + 21), &v28, &v28);
+          llvm_libcxx_21_libcxx_include_vector_a993a0_alt1((__int64)(v4 + 21),
+                                                           &v28, &v28);
           v10 = v9[3];
           v11 = *(int**)(v6 + 296);
           v12 = (unsigned int)v10;
@@ -1795,7 +1798,8 @@ __int64 LODModule_a98a50(__int64 result, __int64 a2)
         v4 = *(_QWORD*)(v3 + 24);
         v5 = result;
         if (v4 != 0) {
-          GameRoutine_a993a0_alt1(v3 + 168, &v24, &v24);
+          llvm_libcxx_21_libcxx_include_vector_a993a0_alt1(v3 + 168, &v24,
+                                                           &v24);
           v6 = 80;
           v7 = *(int**)(v4 + 296);
           v8 = *(_QWORD*)(v24 + 32);

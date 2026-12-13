@@ -31,7 +31,7 @@ __attribute__((swiftcall)) void FileManager_10e040(PSEUDO_X8 x8_, __int64 a1,
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 FileManager_10e120(__int64 a1, __int64 a2);
 
@@ -158,7 +158,7 @@ __int64 FileManager_10e120(__int64 a1, __int64 a2)
       v9 = *(_QWORD*)(v8 + 24);
       v15 = v8;
       if (v6 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v4 = COERCE_AS(__typeof__(v4),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v5 = COERCE_AS(__typeof__(v5),
@@ -235,7 +235,7 @@ __int64 FileManager_10e200(__int64 result, __int64 a2)
       v8 = *(_QWORD*)(v7 + 24);
       v14 = v7;
       if (v5 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v4 = COERCE_AS(__typeof__(v4),

@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_2e9310();
+__int64 physx_NpScene_2e9310_hr();
 __int64 PxGetFoundation();
 __int64 physx_NpScene_fetchResultsPostContactCallbacks(__int64);
 __int64 physx_Sc_BroadphaseManager_fireOutOfBoundsCallbacks(__int64*, __int64,
@@ -45,7 +45,7 @@ __int64 physx_NpScene_fetchResults(__int64 a1, int a2, _DWORD* a3)
   if ((physx_Sc_BroadphaseManager_fireOutOfBoundsCallbacks(
            (__int64*)(a1 + 1136), v6, v7) &
        1) != 0) {
-    GameHr_2e9310();
+    physx_NpScene_2e9310_hr();
   }
   physx_Sc_Scene_fireBrokenConstraintCallbacks(a1 + 1120);
   physx_Sc_Scene_fireTriggerCallbacks(a1 + 1120);

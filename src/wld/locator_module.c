@@ -14,7 +14,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 long double wld_a7b5b0(float32x4_t*, float32x4_t**, float32x4_t*, __int64);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a7c7a0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 LocatorModule_a7c000(_QWORD* a1, int a2);
 __int64* LocatorModule_a7c180(__int64* result, _QWORD* a2);
 long double
@@ -355,7 +355,7 @@ __int64* LocatorModule_a7c180(__int64* result, _QWORD* a2)
     v7 = (__int64)v3 - *result;
     v8 = (v7 >> 3) + 1;
     if (v8 >> 61 != 0) {
-      GameRoutine_a7c7a0();
+      std_vector_throw_length_error();
     }
     v9 = v2 - *result;
     v10 = v9 >> 2;

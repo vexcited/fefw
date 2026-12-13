@@ -15,7 +15,7 @@ __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj8EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
 __int64 GameHr_a6ca80(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a78ac0(_QWORD, _QWORD);
+__int64 AnimCtrlModule_a78ac0_rt(_QWORD, _QWORD);
 __int64 GameHr_ce5c00(_QWORD);
 __int64 game_ce5d20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -40,8 +40,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int as_g_tick_count;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a78a50(void);
-void __attribute__((noreturn)) GameRoutine_a78a70(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a50(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a70(_QWORD);
 __int64 AnimCtrlModule_Destructor(__int64 a1, long double a2);
 _QWORD* AnimCtrlModule_Unknown6(_QWORD* result);
 __int64
@@ -60,8 +60,8 @@ __int64 GameHr_ce69c0(__int64 result, float a2, float a3);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64 (*eft_ClampCurve_ptr)();
-void __attribute__((noreturn)) GameRoutine_a78a30(void);
-void __attribute__((noreturn)) GameRoutine_a78a90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a30(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a90(void);
 void AnimCtrlModule_Unknown4(_QWORD* a1);
 __int64* AnimCtrlModule_a78450(__int64* result, _DWORD* a2);
 __int64 AnimCtrlModule_a78580(_QWORD* a1, int a2);
@@ -70,7 +70,7 @@ _QWORD* wld_AnimCtrlModule_AddModel_lambda0_Clone(_QWORD* a1);
 _QWORD* wld_AnimCtrlModule_AddModel_lambda0_CloneInto(_QWORD* result,
                                                       _QWORD* a2);
 __int64 AnimCtrlModule_a78f60_alt2(_QWORD) __asm__("AnimCtrlModule_a78f60");
-void __attribute__((noreturn)) GameRoutine_a78a10(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a10(void);
 __int64* AnimCtrlModule_a78ac0_alt1(
     __int64* result, unsigned __int64 a2) __asm__("AnimCtrlModule_a78ac0");
 __int64 GameRoutine_5e0030_alt1(__int64 result, int,
@@ -88,10 +88,11 @@ void GameRoutine_a6ca80_alt1(__int64, __int64, __int64,
                              _QWORD*) __asm__("GameHr_a6ca80");
 void GameRoutine_ce5c00_alt1(__int64) __asm__("GameHr_ce5c00");
 __int64 AnimCtrlModule_a77840(__int64 a1, _QWORD* a2, int a3);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_a78a10_alt1() __asm__("GameRoutine_a78a10");
+std_vector_throw_length_error_a78a10_alt1() __asm__(
+    "std_vector_throw_length_error_a78a10");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AnimCtrlModule_a78ac0(__int64 a1, unsigned __int64 a2);
@@ -453,7 +454,7 @@ void AnimCtrlModule_Unknown4(_QWORD* a1)
       v42 = (__int64)(v40 - v41) >> 5;
       v43 = v42 + 1;
       if ((unsigned __int64)(v42 + 1) >> 59 != 0) {
-        GameRoutine_a78a30();
+        std_vector_throw_length_error_a78a30();
       }
       v44 = v39 - v41;
       v68 = v38 >= 0.0;
@@ -1307,7 +1308,7 @@ __int64 AnimCtrlModule_a77d60(_QWORD* a1, __int64 a2)
     v13 = ((__int64)v9 - v11) >> 4;
     v14 = v13 + 1;
     if ((unsigned __int64)(v13 + 1) >> 60 != 0) {
-      GameRoutine_a78a50();
+      std_vector_throw_length_error_a78a50();
     }
     v15 = v8 - v11;
     if (v15 >> 3 > v14) {
@@ -1451,7 +1452,7 @@ __int64 AnimCtrlModule_a77d60(_QWORD* a1, __int64 a2)
         v51 = (char*)v48 - v50;
         v52 = 0xAAAAAAAAAAAAAAABLL * (((__int64)v48 - v50) >> 2) + 1;
         if (v52 > 0x1555555555555555LL) {
-          GameRoutine_a78a70(v6);
+          std_vector_throw_length_error_a78a70(v6);
         }
         v53 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v49 - v50) >> 2);
         if (2 * v53 > v52) {
@@ -1655,7 +1656,7 @@ __int64* AnimCtrlModule_a78450(__int64* result, _DWORD* a2)
     v7 = (__int64)v3 - *result;
     v8 = (v7 >> 2) + 1;
     if (v8 >> 62 != 0) {
-      GameRoutine_a78a90();
+      std_vector_throw_length_error_a78a90();
     }
     v9 = v2 - v6;
     v10 = fw_memory_g_heap_manager_ptr;
@@ -1795,7 +1796,7 @@ _QWORD* AnimCtrlModule_a78700(_QWORD* result, unsigned __int64 a2,
   v6 = a2 >= v5;
   v7 = a2 - v5;
   if (v7 != 0 && v6) {
-    return (_QWORD*)GameRoutine_a78ac0(result, v7);
+    return (_QWORD*)AnimCtrlModule_a78ac0_rt(result, v7);
   }
   if (!v6) {
     v8 = *result + 104 * a2;
@@ -1962,7 +1963,7 @@ void AnimCtrlModule_a78ac0(__int64 a1, unsigned __int64 a2)
     v6 = v5 - *(_QWORD*)a1;
     v7 = a2 + 0x4EC4EC4EC4EC4EC5LL * (v6 >> 3);
     if (v7 > 0x276276276276276LL) {
-      GameRoutine_a78a10_alt1();
+      std_vector_throw_length_error_a78a10_alt1();
     }
     v8 = fw_memory_g_heap_manager_ptr;
     v9 = 0x4EC4EC4EC4EC4EC5LL * ((v2 - *(_QWORD*)a1) >> 3);
@@ -1977,7 +1978,7 @@ void AnimCtrlModule_a78ac0(__int64 a1, unsigned __int64 a2)
     }
     if (v10 != 0) {
       if (v10 > 0x276276276276276LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v11 = a2;
       v12 = fw_memory_HeapManager_Allocate_alt1(

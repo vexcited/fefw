@@ -11,7 +11,7 @@ extern __int64* GameData_2132b08[13];
 __int64 SkeletonJson_Destructor(__int64 a1);
 __int64 _ZN5spine11SpineObjectdlEPv(_QWORD);
 _QWORD* SkeletonJson_3e980(_QWORD* result);
-__int64 GameRoutine_4e860_alt1(__int64);
+__int64 spine_SpineObject_operator_delete_alt1(__int64);
 __int64 spine_3ea80(__int64 a1);
 
 __int64 SkeletonJson_Destructor(__int64 a1)
@@ -161,7 +161,7 @@ __int64 spine_3ea80(__int64 a1)
 #pragma clang fp contract(on)
 
   SkeletonJson_Destructor(a1);
-  return GameRoutine_4e860_alt1(a1);
+  return spine_SpineObject_operator_delete_alt1(a1);
 }
 
 #pragma GCC visibility pop

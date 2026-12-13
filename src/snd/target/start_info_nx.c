@@ -29,7 +29,7 @@ __int64 _Znwm(__int64);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 snd_g_proxy_ptr[2];
-void GameRoutine_651250_alt1(void*) __asm__("_ZdlPvm");
+void operator_delete_sized_alt1(void*) __asm__("_ZdlPvm");
 void __attribute__((noreturn)) String_60a1d0();
 __int64 StartInfoNX_Unknown16(__int64* a1);
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
@@ -374,7 +374,7 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
         }
       LABEL_27:
         if (((__int64)v23[0] & 1) != 0) {
-          GameRoutine_651250_alt1(v23[2]);
+          operator_delete_sized_alt1(v23[2]);
           if ((v21_.v21[0] & 1) == 0) {
             goto LABEL_30;
           }
@@ -386,7 +386,7 @@ __int64 StartInfoNX_Unknown16(__int64* a1)
           a1[8] = v19;
           return (*(__int64 (**)(__int64*, __int64))(v20 + 24))(a1, 32);
         }
-        GameRoutine_651250_alt1(v21_.v22);
+        operator_delete_sized_alt1(v21_.v22);
         goto LABEL_30;
       }
     }

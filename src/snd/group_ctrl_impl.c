@@ -28,7 +28,7 @@ extern __int64 snd_g_memory;
 extern __int64* snd_g_memory_ptr[2];
 extern __int64* snd_s_target_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_a36650(_QWORD, _QWORD);
+void __attribute__((noreturn)) snd_a36650_rt(_QWORD, _QWORD);
 __int64 GroupCtrl_ec280(__int64 a1, __int64 a2, __int64 a3);
 void GroupCtrl_ece00(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 GroupCtrl_111080_alt1(__int64 a1,

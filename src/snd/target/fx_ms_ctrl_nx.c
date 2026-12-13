@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_166160(_QWORD);
+__int64 FxMsCtrlNx_166160_rt(_QWORD);
 __int64 nn_atk_EffectAux_IsEnabled(_QWORD);
 void FxMSCtrlNX_updateFx(__int64 a1);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -28,7 +28,7 @@ void FxMSCtrlNX_updateFx(__int64 a1)
 
   if ((nn_atk_EffectAux_IsEnabled(*(_QWORD*)(*(_QWORD*)(a1 + 5624) + 16LL)) &
        1) != 0) {
-    v2 = GameRoutine_166160(a1 + 5680);
+    v2 = FxMsCtrlNx_166160_rt(a1 + 5680);
     if (v2 != 0) {
       v4 = *(_DWORD*)(a1 + 5696);
       if (v4 >= -99) {

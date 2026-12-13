@@ -4,8 +4,8 @@
 
 __int64 GameHr_276b50(_QWORD, _QWORD, _QWORD);
 __int64 Sound3DActor_277160(_QWORD, _QWORD);
-__int64 GameRoutine_277190(_QWORD);
-__int64 GameRoutine_2771b0(_QWORD, _QWORD);
+__int64 Sound3DActorNx_277190_rt(_QWORD);
+__int64 Sound3DActorNx_2771b0_rt(_QWORD, _QWORD);
 __int64 GameHr_278be0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_27cc40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a1b90(_QWORD);
@@ -28,7 +28,7 @@ __n128 Sound3DActorNX_Unknown9(__int64 a1, __int64 a2);
 __n128 Sound3DActorNX_Unknown11(__int64 a1);
 __n128 Sound3DActorNX_Unknown12(__int64 a1, int a2);
 __n128 Sound3DActorNX_Unknown14(__int64 a1);
-void __attribute__((noreturn)) GameRoutine_164010(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 Sound3DActorNx_14b560(_QWORD* a1, __int64* a2, int a3, __int64 a4);
 __int64 Sound3DActorNx_277190(__int64 result);
 __int64 Sound3DActorNx_2771b0(__int64 result, _QWORD* a2);
@@ -93,7 +93,7 @@ __int64 Sound3DActorNx_14b560(_QWORD* a1, __int64* a2, int a3, __int64 a4)
       v15 = v8 + 1;
       v16 = 0xAAAAAAAAAAAAAAALL;
       if (v15 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_164010();
+        std_vector_throw_length_error();
       }
       v19 = snd_g_memory_ptr[0];
       v20 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v11 - v5) >> 3);
@@ -439,7 +439,7 @@ __n128 Sound3DActorNX_Unknown8(__int64 a1, __int64 a2)
   v6 = *(_QWORD*)(a1 + 48);
   *((_QWORD*)&v5 + 1) = *(unsigned int*)(a2 + 16);
   v10 = v5;
-  v7 = GameRoutine_2771b0(v6, &v10);
+  v7 = Sound3DActorNx_2771b0_rt(v6, &v10);
   v8 = GameHr_2a1b90(v7);
   return nn_os_UnlockMutex(v8 + 840);
 }
@@ -494,7 +494,7 @@ __n128 Sound3DActorNX_Unknown11(__int64 a1)
 
   v2 = GameHr_2a1b90(a1);
   nn_os_LockMutex(v2 + 840);
-  v3 = GameRoutine_277190(*(_QWORD*)(a1 + 48));
+  v3 = Sound3DActorNx_277190_rt(*(_QWORD*)(a1 + 48));
   v4 = GameHr_2a1b90(v3);
   return nn_os_UnlockMutex(v4 + 840);
 }

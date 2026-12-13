@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d2ae40(_QWORD);
+__int64 BlendLayer_d2ae40_rt(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*wld_animctrl_BlendLayer_vtable[])();
@@ -28,9 +28,9 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
 extern _UNKNOWN* GameData_212c188;
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e5a20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
-GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);
 __int64 BlendLayer_d29fa0(__int64 result, int a2, float a3);
 __int64 BlendLayer_d2ae40_alt1(__int64 a1) __asm__("BlendLayer_d2ae40");
@@ -69,7 +69,7 @@ __int64 BlendLayer_Destructor(__int64 result)
   v3 = *(_QWORD*)(result + 32);
   if (v2 != v3) {
     do {
-      result = GameRoutine_d2ae40(v2);
+      result = BlendLayer_d2ae40_rt(v2);
       v2 += 56;
     } while (v2 != v3);
     v2 = *(_QWORD*)(v1 + 24);
@@ -856,7 +856,7 @@ __attribute__((swiftcall)) void BlendLayer_d2b700(PSEUDO_X8 x8_, _QWORD* result)
     v9 = v8 + 1;
     if (v8 != -1) {
       if (v9 >> 62 != 0) {
-        GameRoutine_6e5a20();
+        std_vector_throw_length_error();
       }
       result = (_QWORD*)fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v9, 16, 0);
@@ -1072,7 +1072,7 @@ __attribute__((swiftcall)) void BlendLayer_d2b820(PSEUDO_X8 x8_, __int64 a1)
         v34 = (v33 >> 2) + 1;
         if (v34 >> 62 != 0) {
         LABEL_61:
-          GameRoutine_6e5a20_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v35 = v30 - v32;
         if (v35 >> 1 > v34) {

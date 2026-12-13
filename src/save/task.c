@@ -84,7 +84,7 @@ __int64 save_Task_GetSize(__int64 a1, __int64 a2);
 __int64 save_Task_Write(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 void save_Task_DeleteNoCommit(__int64 a1, char* a2);
 __int64 Executor_19449a0(_QWORD*, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void Task_Unknown2(__int64 a1);
 extern __int64 (*GameData_2109638[])();
@@ -231,7 +231,7 @@ __int64 Task_Unknown4(__int64 a1)
     do {
       v7 = *(_QWORD*)((char*)((char*)0x20LL) + v3);
       if (v7 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64))(*(_QWORD*)v7 + 48LL))(v7);
       v8 = *(_QWORD**)((char*)((char*)0x20LL) + v3);

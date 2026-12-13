@@ -10,7 +10,7 @@ __int64 spine_SlotData_getAttachmentName(_QWORD);
 __int64 spine_Slot_setAttachment(__int64 result, __int64);
 __int64* spine_Skeleton_setSkin(__int64* result, __int64 a2);
 __int64 GameHr_19e10();
-__int64 GameHr_1eec0(_QWORD);
+__int64 spine_Skeleton_1eec0_hr(_QWORD);
 __int64 GameHr_4e000(__int64);
 __int64 spine_BoneData_getIndex(_QWORD);
 __int64 spine_BoneData_isSkinRequired(_QWORD);
@@ -426,7 +426,7 @@ __int64 spine_cpp_src_spine_1ed60(__int64 result)
     v14 = __assert_fail("inIndex < _size",
                         "/Program/Externals/Spine/include\\spine/Vector.h", 162,
                         "operator[]");
-    return GameHr_1eec0(v14);
+    return spine_Skeleton_1eec0_hr(v14);
   }
   return result;
 }

@@ -8,10 +8,10 @@ __int64
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
         _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6b7f00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c48320(_QWORD, _QWORD);
+__int64 GfxLoader_c48320_rt(_QWORD, _QWORD);
 __int64 GameHr_c6a240(_QWORD, _QWORD, _QWORD);
 __int64 LightingAnimModule_c65df0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                   _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -33,7 +33,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 unsigned __int64 wld_GfxLoader_loadFogTexture(unsigned __int64 result, __int64,
                                               __int64, __int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_c47570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 Manager_c439a0(_QWORD* a1);
 unsigned __int64 Manager_c444d0(unsigned __int64 result, int a2);
@@ -55,11 +55,13 @@ __int64* Manager_c475a0_alt1(__int64* result,
 __int64 Manager_c477c0_alt1(__int64 result) __asm__("Manager_c477c0");
 _QWORD* Manager_c47c80_alt1(_QWORD* result,
                             char** a2) __asm__("Manager_c47c80");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_1a0a680_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
     __int64, unsigned __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6insertEmPKcm_plt");
@@ -353,7 +355,9 @@ void Manager_c445f0(__int64 a1, __int64 a2, unsigned __int64 a3, __int64 a4,
     }
     memmove_alt1((__int64)v9, a4, a5);
     v9[a5] = 0;
-    v13 = (__int64*)GameRoutine_1a0a680_alt1((__int64)&v39_.v39, 0, "__", 2u);
+    v13 = (__int64*)
+        plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
+            (__int64)&v39_.v39, 0, "__", 2u);
     v15 = v13[1];
     v14 = v13[2];
     v42_.v42 = *v13;
@@ -397,8 +401,9 @@ void Manager_c445f0(__int64 a1, __int64 a2, unsigned __int64 a3, __int64 a4,
   }
   memmove_alt1((__int64)v17, a2, a3);
   v17[a3] = 0;
-  v19 = (_QWORD*)GameRoutine_1a0a680_alt1(
-      (__int64)v35_.v35, 0, "Contents:/Graphics/Settings/", 0x1Cu);
+  v19 = (_QWORD*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
+          (__int64)v35_.v35, 0, "Contents:/Graphics/Settings/", 0x1Cu);
   v21 = v19[1];
   v20 = v19[2];
   v37_.v37[0] = *v19;
@@ -419,7 +424,9 @@ void Manager_c445f0(__int64 a1, __int64 a2, unsigned __int64 a3, __int64 a4,
   else {
     v23 = (unsigned __int64)(unsigned __int8)v42_.v42 >> 1;
   }
-  v24 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)v37_.v37, v22, v23);
+  v24 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)v37_.v37, v22, v23);
   v26 = v24[1];
   v25 = v24[2];
   v39_.v39 = *v24;
@@ -428,7 +435,9 @@ void Manager_c445f0(__int64 a1, __int64 a2, unsigned __int64 a3, __int64 a4,
   v24[1] = 0;
   v24[2] = 0;
   *v24 = 0;
-  v27 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v39_.v39, ".header", 7u);
+  v27 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v39_.v39, ".header", 7u);
   v28 = *v27;
   v29 = v27[1];
   *v27 = 0;
@@ -564,7 +573,7 @@ __int64 Manager_c45700(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 
   v19 = a1;
   if (*(_BYTE*)(a1 + 224) == 1) {
-    a1 = GameRoutine_60a060(a1 + 200, a6, a7);
+    a1 = fw_text_String_Assign_explicit_length(a1 + 200, a6, a7);
     goto LABEL_13;
   }
   if (a7 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -601,7 +610,7 @@ LABEL_12:
 LABEL_13:
   v24 = a9;
   if (*(_BYTE*)(v19 + 352) == 1) {
-    a1 = GameRoutine_60a060(v19 + 328, a9, a10);
+    a1 = fw_text_String_Assign_explicit_length(v19 + 328, a9, a10);
     goto LABEL_25;
   }
   if (a10 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -637,7 +646,7 @@ LABEL_24:
 LABEL_25:
   v28 = a11;
   if (*(_BYTE*)(v19 + 384) == 1) {
-    a1 = GameRoutine_60a060(v19 + 360, a11, a12);
+    a1 = fw_text_String_Assign_explicit_length(v19 + 360, a11, a12);
     goto LABEL_37;
   }
   if (a12 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -704,7 +713,7 @@ LABEL_37:
     *(_BYTE*)(v19 + 416) = 1;
     goto LABEL_49;
   }
-  GameRoutine_60a060(v19 + 392, a13, a14);
+  fw_text_String_Assign_explicit_length(v19 + 392, a13, a14);
 
 LABEL_49:
   v36 = *(_QWORD*)v19;
@@ -1180,8 +1189,9 @@ void Manager_c46bf0(_QWORD* a1, __int64 a2, unsigned __int64 a3)
   memmove_alt1((__int64)v5, a2, a3);
 LABEL_10:
   v5[a3] = 0;
-  v9 = (_QWORD*)GameRoutine_1a0a680_alt1(
-      (__int64)v18_.v18, 0, "Contents:/Graphics/Textures/Sky/", 0x20u);
+  v9 = (_QWORD*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
+          (__int64)v18_.v18, 0, "Contents:/Graphics/Textures/Sky/", 0x20u);
   v11 = v9[1];
   v10 = v9[2];
   v20_.v20[0] = *v9;
@@ -1190,7 +1200,9 @@ LABEL_10:
   v9[1] = 0;
   v9[2] = 0;
   *v9 = 0;
-  v12 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)v20_.v20, ".bntx", 5u);
+  v12 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)v20_.v20, ".bntx", 5u);
   v13 = *v12;
   v14 = v12[1];
   *v12 = 0;
@@ -1318,7 +1330,7 @@ _QWORD* Manager_c473c0(__int64 a1, __int64* a2)
   v10 = v8 - v9;
   if (v8 != v9) {
     if (v10 < 0) {
-      GameRoutine_c47570();
+      std_vector_throw_length_error();
     }
     v11 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          v8 - v9, 16, 0);

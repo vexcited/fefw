@@ -41,7 +41,7 @@ __int64 GameHr_190200(__int64, char*);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 bool snd_hasSound_alt1(unsigned __int8*) __asm__("snd_hasSound");
-void __attribute__((noreturn)) GameRoutine_e66a0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 Wind_e5340(__int64 result, char* a2, char* a3, char* a4, __int64 a5,
                    __int64 a6);
 
@@ -110,7 +110,7 @@ LABEL_10:
     v17 = (__int64)v14 - v16;
     v18 = (v17 >> 3) + 1;
     if (v18 >> 61 != 0) {
-      GameRoutine_e66a0();
+      std_vector_throw_length_error();
     }
     v19 = v13 - v16;
     v20 = snd_g_memory_ptr[0];

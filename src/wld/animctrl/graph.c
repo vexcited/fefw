@@ -10,8 +10,9 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_d29ca0(void);
-void __attribute__((noreturn)) GameRoutine_d29cc0(long double, long double);
+void __attribute__((noreturn)) std_vector_throw_length_error_d29ca0(void);
+void __attribute__((noreturn))
+std_vector_throw_length_error_d29cc0(long double, long double);
 _QWORD* Graph_d29060(_QWORD* result);
 void Graph_d29060_alt1(_QWORD*) __asm__("Graph_d29060");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -284,7 +285,7 @@ _QWORD* Graph_d29060(_QWORD* result)
             v19 = ((__int64)v6 - v17) >> 4;
             v20 = v19 + 1;
             if ((unsigned __int64)(v19 + 1) >> 60 != 0) {
-              GameRoutine_d29ca0();
+              std_vector_throw_length_error_d29ca0();
             }
             v21 = v14 - v17;
             if (v21 >> 3 > v20) {
@@ -493,7 +494,7 @@ _QWORD* Graph_d29060(_QWORD* result)
         v82 = v45 - v44;
         v83 = v82 + 1;
         if ((unsigned __int64)(v82 + 1) >> 61 != 0) {
-          GameRoutine_d29cc0(a2, v33);
+          std_vector_throw_length_error_d29cc0(a2, v33);
         }
         if ((__int64)(v46 - (_QWORD)v44) >> 2 > v83) {
           v83 = (__int64)(v46 - (_QWORD)v44) >> 2;

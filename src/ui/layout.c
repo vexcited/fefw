@@ -115,8 +115,8 @@ struct layout_float_pair {
   float y;
 };
 struct layout_float_pair
-GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                         __int64) __asm__("ui_text_190a0c0");
+ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                        __int64) __asm__("ui_text_190a0c0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64* Layout_1363220(__int64* result);
 void Layout_1364020(_QWORD* a1, __int64 a2, __int64 a3);
@@ -379,8 +379,8 @@ void Layout_1363800(_QWORD* result, __int64* a2, __int64 a3, __int64 a4)
       return;
     }
     TextBox_59d3c0(v9, v10);
-    v28 = GameRoutine_190a0c0_alt1(v26, (__int64)v25, &v24, (_QWORD*)v9,
-                                   *(_QWORD*)(v9 + 216));
+    v28 = ui_text_190a0c0_rt_alt1(v26, (__int64)v25, &v24, (_QWORD*)v9,
+                                  *(_QWORD*)(v9 + 216));
     v16 = v28.x;
     v17 = v28.y;
     v27[0] = __PAIR64__(LODWORD(v17), LODWORD(v16));

@@ -12,9 +12,8 @@ __attribute__((swiftcall)) void FileManager_10df70(PSEUDO_X8, __int64, __int64,
                                                    unsigned int);
 __int64* VibrationGroup_13f000(__int64, __int64*);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
-__int64
-    GameRoutine_112180_alt1(_QWORD,
-                            _QWORD) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(_QWORD, _QWORD) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 _Z15GameStub_118ff0m(_QWORD);
 __int64 GameHr_13f240(_QWORD, _QWORD);
 __int64 GameHr_190200(__int64, char*);
@@ -33,7 +32,7 @@ extern __int16 GameData_2199008;
 extern __int64 snd_g_proxy_ptr[2];
 extern char GameData_1a9f09e;
 unsigned __int64 GameHr_190020(__int64*, char*);
-void __attribute__((noreturn)) GameRoutine_13efd0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) snd_a36650();
 __n128 VibrationGroup_13e780(__int64 a1, char* a2);
 __n128
@@ -41,8 +40,8 @@ VibrationGroup_13e9d0_alt1(__int64 a1,
                            const char* a2) __asm__("VibrationGroup_13e9d0");
 __int64* VibrationGroup_13eb00_alt1(__int64*) __asm__("VibrationGroup_13eb00");
 __int64 GameRoutine_13f240_alt1(__int64*, __int64) __asm__("GameHr_13f240");
-__int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
-                                ...) __asm__("snd_a2af20");
+__int64 snd_a2af20_rt_alt1(__int64, __int64, __int64,
+                           ...) __asm__("snd_a2af20");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
@@ -195,7 +194,7 @@ __n128 VibrationGroup_13e780(__int64 a1, char* a2)
       }
     }
     if (0xAAAAAAAAAAAAAAABLL * (v17 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_13efd0();
+      std_vector_throw_length_error();
     }
     v22 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v12 + 16LL))(
         *v12, v17, 32);
@@ -279,8 +278,8 @@ __int64 VibrationGroup_13e9d0(__int64 a1, const char* a2)
   v4 = VibrationGroup_13eb00_alt1((__int64*)(a1 + 8));
   v5 = (const char*)(*(__int64 (**)(_QWORD))(
       **(_QWORD**)snd_g_proxy_ptr[0] + 152LL))(*(_QWORD*)snd_g_proxy_ptr[0]);
-  GameRoutine_a2af20_alt1((__int64)v17, 256, (__int64)"%s%s.bnvib.group.bin",
-                          v5, a2);
+  snd_a2af20_rt_alt1((__int64)v17, 256, (__int64)"%s%s.bnvib.group.bin", v5,
+                     a2);
   v6 = _Z15GameStub_118ff0m(*(_QWORD*)(a1 + 56));
   FileManager_10df70((void*)((__int64)v16), v6, (__int64)v17, 0x20u);
   v7 = snd_fnd_WeakHandle_get_alt1((__int64)v16);

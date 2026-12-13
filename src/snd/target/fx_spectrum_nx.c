@@ -6,7 +6,7 @@
 
 __int64 FxSpectrum_Destructor_16f0e0(_QWORD);
 __int64 FxSpectrum_16f2e0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16f420(_QWORD);
+__int64 FxSpectrumNx_16f420_rt(_QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_atk_EffectAux_IsEnabled(_QWORD);
 __int64 nn_audio_detail_FftProcessInternalImplFloat32Complex(_QWORD, _QWORD,
@@ -121,7 +121,7 @@ __int64 FxSpectrumNX_Unknown9(_QWORD* a1)
       *(_DWORD*)(v3 + 32872) = 0;
       *(__n128*)&v4 = nn_os_UnlockMutex(v3 + 32888);
       (*(void (**)(_QWORD*, __int64, long double))(*a1 + 200LL))(a1, 1, v4);
-      return GameRoutine_16f420(a1);
+      return FxSpectrumNx_16f420_rt(a1);
     }
   }
   return result;
