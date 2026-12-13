@@ -52,6 +52,7 @@ class ExteriorFile;
 class DiffFile;
 class TerrainFile;
 class FacilitySceneCameraFile;
+class FacilitySceneCameraMotionFile;
 class RangeFile;
 class RelianceOffsetFile;
 class SkillMotionFile;
@@ -305,6 +306,11 @@ struct DataFileOf<TerrainData> {
 template<>
 struct DataFileOf<FacilitySceneCameraData> {
   using type = FacilitySceneCameraFile;
+};
+
+template<>
+struct DataFileOf<FacilitySceneCameraMotionData> {
+  using type = FacilitySceneCameraMotionFile;
 };
 
 template<>
@@ -3193,20 +3199,91 @@ struct VariableData : DataState<VariableDataState> {
 
 static_assert(sizeof(VariableData) == 0x68);
 
+extern const char* g_camera_work_default;
+[[gnu::visibility("default")]] extern const char* const
+  g_null_camera_work_name;
+
 struct FacilitySceneCameraWorkDataState {
+  struct CameraEntry {
+    const FacilitySceneCameraData* camera;
+    const char* const* name_80;
+    const char* const* name_90;
+  };
+
+  struct TimedName {
+    const char* name;
+    float time;
+  };
+
+  FacilitySceneCameraWorkDataState() : has_cameras(false) {}
+
   ~FacilitySceneCameraWorkDataState() {
     unknown_08.clear();
     unknown_20.clear();
   }
 
-  unsigned char unknown_00[0x8];
-  std::vector<const void*> unknown_08;
-  std::vector<const void*> unknown_20;
+  bool has_cameras;
+  std::vector<CameraEntry> unknown_08;
+  std::vector<TimedName> unknown_20;
 };
+
+static_assert(sizeof(FacilitySceneCameraWorkDataState) == 0x38);
 
 struct FacilitySceneCameraWorkData
   : DataState<FacilitySceneCameraWorkDataState> {
-  unsigned char unknown_20[0xb0];
+  void Build() {
+    camera_20.Resolve();
+    camera_motion_40.ResolveInline();
+    camera_50.Resolve();
+    cameras_70.ResolveInline();
+
+    if (state == nullptr) {
+      state = new FacilitySceneCameraWorkDataState();
+    }
+
+    auto Equals = [](const char* left, const char* right) {
+      if (left == nullptr || right == nullptr) {
+        return left == right;
+      }
+
+      return std::strcmp(left, right) == 0;
+    };
+
+    if (cameras_70.size() != 0) {
+      state->has_cameras = true;
+
+      for (size_t i = 0; i < cameras_70.size(); ++i) {
+        const char* const* p80 = Equals(
+          names_80.names[i], g_camera_work_default
+        )
+          ? &g_null_camera_work_name
+          : &names_80.names[i];
+        const char* const* p90 = Equals(
+          names_90.names[i], g_camera_work_default
+        )
+          ? &g_null_camera_work_name
+          : &names_90.names[i];
+        state->unknown_08.push_back({cameras_70[i].data_, p80, p90});
+      }
+    }
+
+    for (size_t i = 0; i < names_a8.count; ++i) {
+      state->unknown_20.push_back({names_a8.names[i], floats_b8.values[i]});
+    }
+  }
+
+  DataRef<FacilitySceneCameraData> camera_20;
+  unsigned char unknown_30[0x10];
+  DataRef<FacilitySceneCameraMotionData> camera_motion_40;
+  DataRef<FacilitySceneCameraData> camera_50;
+  unsigned char unknown_60[0x10];
+  DataRefList<FacilitySceneCameraData> cameras_70;
+  NameList names_80;
+  NameList names_90;
+  unsigned char unknown_a0[0x8];
+  NameList names_a8;
+  NumberList<float> floats_b8;
+  unsigned char unknown_c8[0x8];
 };
 
 static_assert(sizeof(FacilitySceneCameraWorkData) == 0xd0);

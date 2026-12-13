@@ -383,6 +383,7 @@ struct Data {
   }
 
   void TryCreateList() {}
+  void TryDeleteList() {}
 
   void Build() {}
   void Unbuild() {}
@@ -418,6 +419,13 @@ struct DataArray : Data {
         created->push_back(const_cast<U*>(element));
       });
       list = created;
+    }
+  }
+
+  void TryDeleteList() {
+    if (list != nullptr) {
+      delete list;
+      list = nullptr;
     }
   }
 
@@ -748,6 +756,19 @@ public:
     }
 
     Unbuild();
+
+    if constexpr (!std::is_same_v<T, U>) {
+      for (DataSheet* sheet : sheets_) {
+        if (!sheet->IsPatch()) {
+          continue;
+        }
+
+        for (size_t i = 0; i < sheet->GetCount(); ++i) {
+          sheet->GetItem<T>(i)->TryDeleteList();
+        }
+      }
+    }
+
     items_.clear();
     names_.clear();
     items_by_hash_.clear();
