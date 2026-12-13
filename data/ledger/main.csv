@@ -47488,7 +47488,7 @@ f7eac0,832,verified,src/game/unnamed/b014_0.c,GameHr_f7eac0
 f7ee00,664,verified,src/game/unnamed/b014_0.c,GameHr_f7ee00
 f7f0a0,36,verified,src/game/hub/popup2_d.c,Popup2D_Destructor
 f7f0d0,112,verified,src/game/hub/popup2_d.c,Popup2D_DeletingDestructor
-f7f140,1700,disputed,src/game/hub/popup2_d.c,Popup2D_Unknown2
+f7f140,1840,verified,src/game/hub/popup2_d.c,Popup2D_Unknown2
 f7f870,332,verified,src/game/hub/popup2_d.c,Popup2D_f7f870
 f7f9c0,84,verified,src/game/hub/popup2_d.c,Popup2D_Unknown8
 f7fa20,80,verified,src/game/hub/popup2_d.c,Popup2D_f7fa20
@@ -50532,7 +50532,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1064dc0,504,verified,src/game/unnamed/e006_2.c,GameHr_1064dc0
 1064fc0,284,verified,src/game/unnamed/b015_0.c,GameHr_1064fc0
 10650e0,600,verified,src/game/unnamed/e006_2.c,GameHr_10650e0
-1065370,1064,disputed,src/game/combat/unplaced_7.c,game_combat_1065370
+1065370,1064,verified,src/game/combat/unplaced_7.c,game_combat_1065370
 10657e0,516,verified,src/game/unnamed/e006_2.c,GameHr_10657e0
 1065a00,980,verified,src/game/combat/unplaced.c,game_combat_1065a00
 1065e00,488,verified,src/game/combat/action_damage_core.c,game_combat_ActionDamageCore_DoDie
@@ -60216,7 +60216,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 134cdc0,672,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_EachEncountTroop
 134d080,560,verified,src/game/gmap/troop_mgr.c,TroopMgr_134d080
 134d2b0,20,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_134d2b0m
-134d2e0,1208,disputed,src/game/gmap/troop_mgr.c,TroopMgr_134d2e0
+134d2e0,1208,verified,src/game/gmap/troop_mgr.c,TroopMgr_134d2e0
 134e220,348,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e220
 134e390,596,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e390
 134e600,428,verified,src/game/gmap/troop_mgr.cpp,_ZN4game4gmap8TroopMgr10CountTroopEPKNS0_4SpotERKNSt3__18functionIFbPNS0_5TroopEEEE
@@ -60994,7 +60994,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1381420,864,verified,src/game/unnamed/b018_3.c,GameHr_1381420
 1381840,216,verified,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown30
 1381920,100,verified,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown31
-1381990,1068,disputed,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown33
+1381990,1068,verified,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown33
 1381dc0,20,verified,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown39
 1381de0,112,verified,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown37
 1381e50,284,verified,src/game/telop/telop_causation_converge.c,TelopCausationConverge_Unknown41
@@ -61166,7 +61166,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 138a5a0,424,verified,src/game/facility/scene_manager.c,SceneManager_138a5a0
 138a760,396,verified,src/game/facility/scene_manager.c,SceneManager_138a760
 138a920,1900,verified,src/game/facility/scene_manager.c,SceneManager_138a920
-138b340,1100,disputed,src/game/facility/unplaced_26.c,game_facility_138b340
+138b340,1100,verified,src/game/facility/unplaced_26.c,game_facility_138b340
 138b7a0,164,verified,src/game/facility/scene_manager.c,SceneManager_138b7a0
 138b860,1076,verified,src/game/facility/unplaced_12.c,game_facility_138b860
 138bf00,244,verified,src/game/facility/scene_manager.c,SceneManager_138bf00
@@ -68528,7 +68528,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15c0970,84,verified,src/game/map/map_unit_command_item_menu.cpp,_ZN4game3map22MapUnitCommandItemMenu9Unknown84Ev
 15c09e0,396,verified,src/game/map/map_unit_command_item_menu.c,MapUnitCommandItemMenu_15c09e0
 15c0b80,352,verified,src/game/map/map_unit_command_item_menu.c,MapUnitCommandItemMenu_15c0b80
-15c0d00,1120,disputed,src/game/map/unplaced_10.c,game_map_15c0d00
+15c0d00,1120,verified,src/game/map/unplaced_10.c,game_map_15c0d00
 15c1160,932,verified,src/game/unnamed/b020_2.c,GameHr_15c1160
 15c1520,456,verified,src/game/unnamed/b020_2.c,GameHr_15c1520
 15c16f0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x15c16f0
@@ -71330,7 +71330,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1655ae0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::GmapUIDef::SetQuestIcon(game::gameui::Util::QuestIconSwitcher&, game::gmap::Spot const*, bool)::$_10, void (game::gameui::Util::QuestIcon&)>::target_type()"
 1655af0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_out_of_range()
 1655b20,832,verified,src/game/gmap/gmap_troop_info.c,game_gmap_GmapTroopInfo_Setup
-1655e80,1572,disputed,src/game/gmap/unplaced_2.c,game_gmap_1655e80
+1655e80,1572,verified,src/game/gmap/unplaced_2.c,game_gmap_1655e80
 1656640,1024,verified,src/game/gmap/unplaced_2.c,game_gmap_1656640
 1656a50,64,verified,src/game/unnamed/b021_2.c,GameHr_1656a50
 1656a90,772,verified,src/game/gmap/unplaced_19.c,game_gmap_1656a90
@@ -84825,7 +84825,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18dd060,424,verified,src/game/unnamed/b025_2.c,GameHr_18dd060
 18dd220,1788,verified,src/gfxa/unplaced_3.c,gfxa_18dd220
 18dd980,580,verified,src/game/unnamed/b025_2.c,GameHr_18dd980
-18ddc20,1072,disputed,src/gfx/render/unplaced_9.c,gfx_render_18ddc20
+18ddc20,2488,verified,src/gfx/render/unplaced_9.c,gfx_render_18ddc20
 18de700,2008,verified,src/gfx/render/unplaced_9.c,gfx_render_18de700
 18defc0,124,verified,src/game/unnamed/b025_2.c,GameHr_18defc0
 18df040,540,verified,src/game/unnamed/b025_2.c,GameHr_18df040

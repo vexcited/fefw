@@ -2937,25 +2937,7 @@ __int64 game_gmap_1655e80(__int64 a1)
   __int64 v80;
   __int64 v82;
   float v83;
-  _BYTE v84[4];
   struct {
-    char gap0_[8];
-    _QWORD v85[4];
-    int v86;
-    int v87;
-    __int64 v88;
-    int v89;
-    int v90;
-    __int64 v91;
-    int v92;
-    int v93;
-    __int64 v94;
-    int v95;
-    int v96;
-    __int64 v97;
-    int v98;
-    char v99;
-    char gap109_[3];
     __int64 v100;
     _BYTE* v101;
     int v102;
@@ -2974,13 +2956,33 @@ __int64 game_gmap_1655e80(__int64 a1)
     __int64 v115;
     int v116;
     char v117;
-  } f_;
+    char tail_[11];
+  } f_hi_;
+  struct {
+    _QWORD v85[4];
+    int v86;
+    int v87;
+    __int64 v88;
+    int v89;
+    int v90;
+    __int64 v91;
+    int v92;
+    int v93;
+    __int64 v94;
+    int v95;
+    int v96;
+    __int64 v97;
+    int v98;
+    char v99;
+    char gap109_[3];
+  } f_lo_;
+  _BYTE v84[4];
 
   (*(void (**)(_QWORD, __int64))(**(_QWORD**)(a1 + 16) + 40LL))(
       *(_QWORD*)(a1 + 16), 1);
   v2 = *(_QWORD*)(a1 + 16);
-  f_.v100 = 0x3F8000003F800000LL;
-  (*(void (**)(__int64, __int64*))(*(_QWORD*)v2 + 88LL))(v2, &f_.v100);
+  f_hi_.v100 = 0x3F8000003F800000LL;
+  (*(void (**)(__int64, __int64*))(*(_QWORD*)v2 + 88LL))(v2, &f_hi_.v100);
   v3 = *(_QWORD*)(a1 + 8);
   if ((*(_QWORD*)(v3 + 96) | *(_QWORD*)(v3 + 552)) != 0) {
     v4 = *(_DWORD*)(v3 + 540);
@@ -2996,16 +2998,16 @@ __int64 game_gmap_1655e80(__int64 a1)
       }
     }
     v10 = *(_QWORD*)v3;
-    v11 = &f_.v100;
-    f_.v100 = (__int64)GameData_2075d48;
-    f_.v101 = v84;
-    f_.v105 = &f_.v100;
+    v11 = &f_hi_.v100;
+    f_hi_.v100 = (__int64)GameData_2075d48;
+    f_hi_.v101 = v84;
+    f_hi_.v105 = &f_hi_.v100;
     if (v10 != 0) {
       v12 = *(_QWORD*)(GameData_21c96e8 + 8);
       v13 = *(__int64**)(v12 + 8);
       v14 = *(__int64**)(v12 + 16);
       if (v13 == v14) {
-        v11 = &f_.v100;
+        v11 = &f_hi_.v100;
       }
       else {
         do {
@@ -3026,18 +3028,18 @@ __int64 game_gmap_1655e80(__int64 a1)
             }
           }
           if (*v17 == v10) {
-            f_.v85[0] = *v13;
-            if (f_.v105 == nullptr) {
+            f_lo_.v85[0] = *v13;
+            if (f_hi_.v105 == nullptr) {
             LABEL_101:
               GameRoutine_60a310_alt2();
             }
-            (*(void (**)(__int64*, _QWORD*))(*f_.v105 + 48))(f_.v105, f_.v85);
+            (*(void (**)(__int64*, _QWORD*))(*f_hi_.v105 + 48))(f_hi_.v105, f_lo_.v85);
           }
           ++v13;
         } while (v13 != v14);
-        v11 = f_.v105;
-        if (f_.v105 != &f_.v100) {
-          if (f_.v105 != nullptr) {
+        v11 = f_hi_.v105;
+        if (f_hi_.v105 != &f_hi_.v100) {
+          if (f_hi_.v105 != nullptr) {
             v22 = 40;
           LABEL_20:
             (*(void (**)(__int64))(*v11 + v22))((__int64)v11);
@@ -3068,26 +3070,26 @@ __int64 game_gmap_1655e80(__int64 a1)
               if (v54 != 0 && *(_BYTE*)(v54 + 32) == 1) {
                 goto LABEL_52;
               }
-              f_.v101 = nullptr;
-              f_.v103 = 0;
-              f_.v104 = 0;
-              f_.v106 = 0;
-              f_.v108 = 0;
-              f_.v109 = 0;
-              f_.v111 = 0;
-              f_.v112 = 0;
-              f_.v114 = 0;
-              f_.v115 = 0;
-              f_.v116 = 0;
-              f_.v117 = 0;
-              f_.v100 = 2;
-              f_.v102 = 2;
-              f_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
-              f_.v107 = 2;
-              f_.v110 = 2;
-              f_.v113 = 2;
-              GmapUIDef_1654300((__int64)&f_.v100, v53, 0);
-              if (f_.v116 > 1) {
+              f_hi_.v101 = nullptr;
+              f_hi_.v103 = 0;
+              f_hi_.v104 = 0;
+              f_hi_.v106 = 0;
+              f_hi_.v108 = 0;
+              f_hi_.v109 = 0;
+              f_hi_.v111 = 0;
+              f_hi_.v112 = 0;
+              f_hi_.v114 = 0;
+              f_hi_.v115 = 0;
+              f_hi_.v116 = 0;
+              f_hi_.v117 = 0;
+              f_hi_.v100 = 2;
+              f_hi_.v102 = 2;
+              f_hi_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
+              f_hi_.v107 = 2;
+              f_hi_.v110 = 2;
+              f_hi_.v113 = 2;
+              GmapUIDef_1654300((__int64)&f_hi_.v100, v53, 0);
+              if (f_hi_.v116 > 1) {
               LABEL_52:
                 LayoutAccessor_1562680_alt1(*(_QWORD*)(a1 + 16) + 88LL, "In",
                                             0x1.0000000000000p+0f);
@@ -3110,53 +3112,53 @@ __int64 game_gmap_1655e80(__int64 a1)
               goto LABEL_89;
             }
             v80 = *(_QWORD*)(a1 + 16);
-            f_.v101 = nullptr;
-            f_.v103 = 0;
-            f_.v104 = 0;
-            f_.v106 = 0;
-            f_.v108 = 0;
-            f_.v109 = 0;
-            f_.v111 = 0;
-            f_.v112 = 0;
-            f_.v114 = 0;
-            f_.v115 = 0;
-            f_.v116 = 0;
-            f_.v117 = 0;
-            f_.v100 = 2;
-            f_.v102 = 2;
-            f_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
-            f_.v107 = 2;
-            f_.v110 = 2;
-            f_.v113 = 2;
-            GmapUIDef_1654300((__int64)&f_.v100, v79, 0);
-            v75 = &f_.v100;
+            f_hi_.v101 = nullptr;
+            f_hi_.v103 = 0;
+            f_hi_.v104 = 0;
+            f_hi_.v106 = 0;
+            f_hi_.v108 = 0;
+            f_hi_.v109 = 0;
+            f_hi_.v111 = 0;
+            f_hi_.v112 = 0;
+            f_hi_.v114 = 0;
+            f_hi_.v115 = 0;
+            f_hi_.v116 = 0;
+            f_hi_.v117 = 0;
+            f_hi_.v100 = 2;
+            f_hi_.v102 = 2;
+            f_hi_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
+            f_hi_.v107 = 2;
+            f_hi_.v110 = 2;
+            f_hi_.v113 = 2;
+            GmapUIDef_1654300((__int64)&f_hi_.v100, v79, 0);
+            v75 = &f_hi_.v100;
             v74 = v80;
             v76 = 0;
           }
           else {
             v49 = *(_QWORD*)(a1 + 8);
-            f_.v101 = nullptr;
-            f_.v103 = 0;
-            f_.v104 = 0;
-            f_.v106 = 0;
-            f_.v108 = 0;
-            f_.v109 = 0;
-            f_.v111 = 0;
-            f_.v112 = 0;
-            f_.v114 = 0;
-            f_.v115 = 0;
-            f_.v116 = 0;
-            f_.v117 = 0;
-            f_.v100 = 2;
-            f_.v102 = 2;
-            f_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
-            f_.v107 = 2;
-            f_.v110 = 2;
-            f_.v113 = 2;
-            GmapUIDef_1654300((__int64)&f_.v100, v49, 0);
+            f_hi_.v101 = nullptr;
+            f_hi_.v103 = 0;
+            f_hi_.v104 = 0;
+            f_hi_.v106 = 0;
+            f_hi_.v108 = 0;
+            f_hi_.v109 = 0;
+            f_hi_.v111 = 0;
+            f_hi_.v112 = 0;
+            f_hi_.v114 = 0;
+            f_hi_.v115 = 0;
+            f_hi_.v116 = 0;
+            f_hi_.v117 = 0;
+            f_hi_.v100 = 2;
+            f_hi_.v102 = 2;
+            f_hi_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
+            f_hi_.v107 = 2;
+            f_hi_.v110 = 2;
+            f_hi_.v113 = 2;
+            GmapUIDef_1654300((__int64)&f_hi_.v100, v49, 0);
             v50 = *(_DWORD*)(a1 + 40);
             if (v50 > 5 || ((1 << v50) & 0x34) == 0) {
-              if ((f_.v117 & 1) != 0 || f_.v116 >= 2) {
+              if ((f_hi_.v117 & 1) != 0 || f_hi_.v116 >= 2) {
                 LayoutAccessor_1562680_alt1(*(_QWORD*)(a1 + 16) + 88LL, "In",
                                             0x1.0000000000000p+0f);
                 v51 = 2;
@@ -3167,10 +3169,10 @@ __int64 game_gmap_1655e80(__int64 a1)
               *(_DWORD*)(a1 + 40) = v51;
               *(_DWORD*)(a1 + 44) = -1082130432;
             }
-            v64 = f_.v116 <= -1;
-            v65 = (signed __int32)*(int*)(a1 + 48) % f_.v116;
+            v64 = f_hi_.v116 <= -1;
+            v65 = (signed __int32)*(int*)(a1 + 48) % f_hi_.v116;
             v66 = (__int64*)((_UNKNOWN**)0x8LL);
-            v67 = &f_.v100 + 2 * v65;
+            v67 = &f_hi_.v100 + 2LL * v65;
             *(_DWORD*)(a1 + 48) = v65;
             v70 = *v67;
             v69 = v67 + 1;
@@ -3179,20 +3181,20 @@ __int64 game_gmap_1655e80(__int64 a1)
               v66 = v69;
             }
             v71 = *v66;
-            f_.v85[3] = 0;
-            f_.v87 = 0;
-            f_.v85[2] = 2;
-            f_.v86 = 2;
-            f_.v88 = 0;
-            f_.v90 = 0;
-            f_.v89 = 2;
-            f_.v91 = 0;
-            f_.v93 = 0;
-            f_.v92 = 2;
-            f_.v94 = 0;
-            f_.v96 = 0;
-            f_.v95 = 2;
-            f_.v97 = 0;
+            f_lo_.v85[3] = 0;
+            f_lo_.v87 = 0;
+            f_lo_.v85[2] = 2;
+            f_lo_.v86 = 2;
+            f_lo_.v88 = 0;
+            f_lo_.v90 = 0;
+            f_lo_.v89 = 2;
+            f_lo_.v91 = 0;
+            f_lo_.v93 = 0;
+            f_lo_.v92 = 2;
+            f_lo_.v94 = 0;
+            f_lo_.v96 = 0;
+            f_lo_.v95 = 2;
+            f_lo_.v97 = 0;
             if ((_DWORD)v68 != 0 | v71 == 0) {
               LOBYTE(v73) = 0;
             }
@@ -3203,12 +3205,12 @@ __int64 game_gmap_1655e80(__int64 a1)
               }
             }
             v74 = *(_QWORD*)(a1 + 16);
-            f_.v85[0] = v68;
-            f_.v85[1] = v71;
-            v75 = f_.v85;
+            f_lo_.v85[0] = v68;
+            f_lo_.v85[1] = v71;
+            v75 = f_lo_.v85;
             v76 = 1;
-            f_.v99 = v73;
-            f_.v98 = 1;
+            f_lo_.v99 = v73;
+            f_lo_.v98 = 1;
           }
           game_gameui_control_GmapTroopInfo_SetInfoPlayerOther(
               v74, (__int64)v75, v76);
@@ -3223,26 +3225,26 @@ __int64 game_gmap_1655e80(__int64 a1)
   }
 LABEL_22:
   v23 = *(_QWORD*)(a1 + 16);
-  f_.v101 = nullptr;
-  f_.v103 = 0;
-  f_.v104 = 0;
-  f_.v106 = 0;
-  f_.v108 = 0;
-  f_.v109 = 0;
-  f_.v111 = 0;
-  f_.v112 = 0;
-  f_.v114 = 0;
-  f_.v115 = 0;
-  f_.v116 = 0;
-  f_.v117 = 0;
-  f_.v100 = 2;
-  f_.v102 = 2;
-  f_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
-  f_.v107 = 2;
-  f_.v110 = 2;
-  f_.v113 = 2;
-  GmapUIDef_1654300((__int64)&f_.v100, v3, 0);
-  game_gameui_control_GmapTroopInfo_SetInfoPlayerOther(v23, (__int64)&f_.v100,
+  f_hi_.v101 = nullptr;
+  f_hi_.v103 = 0;
+  f_hi_.v104 = 0;
+  f_hi_.v106 = 0;
+  f_hi_.v108 = 0;
+  f_hi_.v109 = 0;
+  f_hi_.v111 = 0;
+  f_hi_.v112 = 0;
+  f_hi_.v114 = 0;
+  f_hi_.v115 = 0;
+  f_hi_.v116 = 0;
+  f_hi_.v117 = 0;
+  f_hi_.v100 = 2;
+  f_hi_.v102 = 2;
+  f_hi_.v105 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 2);
+  f_hi_.v107 = 2;
+  f_hi_.v110 = 2;
+  f_hi_.v113 = 2;
+  GmapUIDef_1654300((__int64)&f_hi_.v100, v3, 0);
+  game_gameui_control_GmapTroopInfo_SetInfoPlayerOther(v23, (__int64)&f_hi_.v100,
                                                        0);
   v24 = *(__int64**)(a1 + 8);
   v25 = *((_DWORD*)v24 + 135);
@@ -3264,11 +3266,11 @@ LABEL_22:
   if (*v24 != *(_QWORD*)(v30 + 96)) {
     goto LABEL_61;
   }
-  v32 = &f_.v100;
+  v32 = &f_hi_.v100;
   v84[0] = 0;
-  f_.v100 = (__int64)GameData_2075dc8;
-  f_.v101 = v84;
-  f_.v105 = &f_.v100;
+  f_hi_.v100 = (__int64)GameData_2075dc8;
+  f_hi_.v101 = v84;
+  f_hi_.v105 = &f_hi_.v100;
   if (v31 == 0) {
     goto LABEL_56;
   }
@@ -3276,7 +3278,7 @@ LABEL_22:
   v34 = *(__int64**)(v33 + 8);
   v35 = *(__int64**)(v33 + 16);
   if (v34 == v35) {
-    v32 = &f_.v100;
+    v32 = &f_hi_.v100;
   LABEL_56:
     v56 = 32;
     goto LABEL_57;
@@ -3299,19 +3301,19 @@ LABEL_22:
       }
     }
     if (*v38 == v31) {
-      f_.v85[0] = *v34;
-      if (f_.v105 == nullptr) {
+      f_lo_.v85[0] = *v34;
+      if (f_hi_.v105 == nullptr) {
         goto LABEL_101;
       }
-      (*(void (**)(__int64*, _QWORD*))(*f_.v105 + 48))(f_.v105, f_.v85);
+      (*(void (**)(__int64*, _QWORD*))(*f_hi_.v105 + 48))(f_hi_.v105, f_lo_.v85);
     }
     ++v34;
   } while (v34 != v35);
-  v32 = f_.v105;
-  if (f_.v105 == &f_.v100) {
+  v32 = f_hi_.v105;
+  if (f_hi_.v105 == &f_hi_.v100) {
     goto LABEL_56;
   }
-  if (f_.v105 != nullptr) {
+  if (f_hi_.v105 != nullptr) {
     v56 = 40;
   LABEL_57:
     (*(void (**)(__int64))(*v32 + v56))((__int64)v32);

@@ -279,8 +279,8 @@ __int64 TelopCausationConverge_Unknown33(__int64 a1)
     v4 = __dynamic_cast(v3, GameData_212d670[0], GameData_212d678[0], 0),
     v33 = COERCE_AS(__typeof__(v33),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    v5 = *(_QWORD*)(v1 + 8);
-    if (v4 != 0 & v5 != 0) {
+    v5 = *(const volatile __int64*)(v1 + 8);
+    if (v4 != 0 && v5 != 0) {
       v7 = v4;
       *(_QWORD*)(v1 + 24) = *(
           _QWORD*)(**(_QWORD**)(GameRoutine_5fc1f0_alt2(*(_QWORD*)(v5 + 592)) +

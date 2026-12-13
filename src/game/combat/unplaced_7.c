@@ -113,13 +113,13 @@ void game_combat_1065370(int** a1, double a2, long double a3)
         }
         else {
           a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-              unsigned int, (float)((float)((float)v4[3 * v4[3] + 26] /
-                                            (float)v4[3 * v4[3] + 24]) +
+              unsigned int, (float)((float)((float)v4[3LL * v4[3] + 26] /
+                                            (float)v4[3LL * v4[3] + 24]) +
                                     0x1.3333340000000p-2f)));
           if ((v37 & 0x44) == 0) {
             a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-                unsigned int, (float)((float)v4[3 * v4[3] + 26] /
-                                      (float)v4[3 * v4[3] + 24])));
+                unsigned int, (float)((float)v4[3LL * v4[3] + 26] /
+                                      (float)v4[3LL * v4[3] + 24])));
           }
           v39 =
               (float)(PSEUDO_UNFUSED((float)*(int*)(v38 + 80) *

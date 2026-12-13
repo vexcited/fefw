@@ -5677,22 +5677,24 @@ __int64 TroopMgr_134d2e0(__int64 a1)
   char* v171;
   __int64 (****v172)();
   __int64 (**v173)();
-  struct __attribute__((aligned(16))) {
-    char pad0_[28];
+  __int64 (***v198)();
+  struct {
+    char pad0_[20];
     int v199;
-    char pad1_[8];
     __int64 (***v200)();
   } v199_;
-  __int64 (***v198)();
   // The function buffer keeps its third capture at +16.
-  struct __attribute__((aligned(16))) {
+  struct {
     _QWORD v195[2];
     __int64 (**v196)();
     char gap24_[8];
     _QWORD* v197;
-    char gap40_[8];
+    char gap40_[16];
   } v195_;
-  unsigned __int8 v194;
+  struct __attribute__((aligned(4))) {
+    unsigned __int8 v194;
+    char pad_[3];
+  } v194_;
   // The four vectors the lambda fills, each one record.
   struct {
     char* v191;
@@ -5724,14 +5726,14 @@ __int64 TroopMgr_134d2e0(__int64 a1)
     __int64 v177;
     __int64 v178;
   } v176_;
-  struct __attribute__((aligned(16))) {
+  struct {
     _QWORD v174[4];
     _QWORD* v175;
   } v174_;
 
   v2 = *(__int64 (*****)())(a1 + 8);
   v1 = *(__int64 (*****)())(a1 + 16);
-  v194 = 0;
+  v194_.v194 = 0;
   v168 = v1;
   if (v2 == v1) {
     return 0;
@@ -5959,7 +5961,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
     v179_.v180 = 0;
     v179_.v181 = 0;
     v195_.v195[0] = v4;
-    v195_.v195[1] = &v194;
+    v195_.v195[1] = &v194_.v194;
     if (v34 == v35) {
       v32 = TroopMgr_1355080_alt1(v195_.v195, &v179_.v179);
       goto LABEL_76;
@@ -6322,7 +6324,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
                     v119) &
                    0x10) != 0) {
               LABEL_259:
-                v194 = 1;
+                v194_.v194 = 1;
               }
             }
           LABEL_183:
@@ -6581,7 +6583,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
   LABEL_4:
     ++v2;
   } while (v2 != v168);
-  v165 = v194;
+  v165 = v194_.v194;
   if (v5 != nullptr) {
     v166 = 128;
     if (*(_QWORD*)(*v8 + 200LL) == 0) {

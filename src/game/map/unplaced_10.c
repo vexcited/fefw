@@ -5864,17 +5864,22 @@ __int64* game_map_15c0d00(_QWORD* a1)
   bool v29;
   char v30;
   int v31;
-  int v32;
-  struct __attribute__((aligned(16))) {
-    _QWORD v33[4];
-    _QWORD* v34;
-  } v33_;
+  __int64* v38;
+  struct __attribute__((aligned(4))) {
+    char v37;
+    char pad_[3];
+  } v37_;
   struct __attribute__((aligned(16))) {
     _QWORD v35[4];
     __int64* v36;
+    char gap40_[8];
   } v35_;
-  char v37;
-  __int64* v38;
+  struct __attribute__((aligned(16))) {
+    _QWORD v33[4];
+    _QWORD* v34;
+    char gap40_[8];
+  } v33_;
+  int v32;
 
   result = MapUnitCommandItemMenu_15c0b80();
   v38 = result;
@@ -6003,14 +6008,14 @@ __int64* game_map_15c0d00(_QWORD* a1)
     *(_BYTE*)(v28 + 81) = 0;
   }
   v35_.v35[2] = a1;
-  v37 = 0;
+  v37_.v37 = 0;
   v32 = 1;
   v35_.v35[0] = GameData_2056240;
   v35_.v35[1] = &v38;
   v35_.v36 = v35_.v35;
   v33_.v33[0] = GameData_20562c0;
   v33_.v33[1] = a1;
-  v33_.v33[2] = &v37;
+  v33_.v33[2] = &v37_.v37;
   v33_.v34 = v33_.v33;
   Util_157bd60((__int64)v38, (__int64)v35_.v35, (__int64)v33_.v33, &v32);
   if (v33_.v34 == v33_.v33) {

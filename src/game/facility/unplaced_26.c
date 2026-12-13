@@ -79,13 +79,13 @@ void __attribute__((noreturn)) GameRoutine_8a54f0();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-long double game_facility_138b340(__int64 a1, __int64 a2, __int64 a3);
+void game_facility_138b340(__int64 a1, __int64 a2, __int64 a3);
 void game_facility_13fcbc0(__int64 a1, __int64 a2, __int64* a3);
 __int64 game_facility_1400c40(__int64 a1, __int64* a2, char a3, __int64 a4);
 __int64 game_facility_1868d40(_QWORD* a1);
 void game_facility_19526e0(__int64 a1, __int64 a2, float a3);
 
-long double game_facility_138b340(__int64 a1, __int64 a2, __int64 a3)
+void game_facility_138b340(__int64 a1, __int64 a2, __int64 a3)
 {
 
 #pragma clang fp contract(off)
@@ -326,7 +326,7 @@ LABEL_38:
     v42 = *(_OWORD*)(a1 + 112);
     *((_QWORD*)&v42 + 1) = DWORD2(result);
     *(_OWORD*)(a1 + 112) = v42;
-    return result;
+    return;
   }
   *(_QWORD*)(a1 + 88) = *(_QWORD*)(a2 + 232);
   v29 = *(_QWORD*)v26;
@@ -393,7 +393,6 @@ LABEL_70:
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v41,
                                   (__int64)f_.v52);
   }
-  return result;
 }
 
 void game_facility_13fcbc0(__int64 a1, __int64 a2, __int64* a3)
