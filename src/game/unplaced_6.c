@@ -6826,14 +6826,14 @@ __int64 game_120d600(unsigned __int16* a1, __int64 a2)
   int v31;
   char v32;
   __int64* v33;
-  struct __attribute__((aligned(16))) {
-    _QWORD v34[4];
-    _QWORD* v35;
-  } v34_;
   struct {
     int v38;
     char gap4_[4];
   } v38_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v34[4];
+    _QWORD* v35;
+  } v34_;
 
   v4 = *a1;
   if (*a1 == 0 || (*((_BYTE*)a1 + 3) & 8) == 0 && *((_BYTE*)a1 + 2) == 0) {

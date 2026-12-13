@@ -2082,17 +2082,21 @@ void CmdBtlUnit_e7bed0(__int64 a1, char a2)
                                LANES128_OF(vextq_s8(v21, v21, 8u)).n128_u64[0]),
                            COERCE_AS(float32x2_t, LANES128(v21).n128_u64[0])))
                   .n64_u64[0];
-          if (LANES64_OF(
-                  vpadd_f32(COERCE_AS(float32x2_t, LANES128(v21).n128_u64[0]),
-                            COERCE_AS(float32x2_t, LANES128(v21).n128_u64[0])))
-                  .n64_f32[0] != 0x0.0p+0f) {
-            LANES128(v16[19]).n128_u32[0] = LANES128(v18).n128_u32[0];
-            LANES128(v16[19]).n128_u32[1] = *(_DWORD*)(a1 + 116);
-            v22 = v16[19];
-            LANES128(v22).n128_u32[2] = *(_DWORD*)(a1 + 120);
-            LANES128(v16[18]).n128_u32[2] |= 1u;
-            LANES128(v22).n128_u64[1] = LANES128(v22).n128_u32[2];
-            v16[19] = v22;
+          {
+            float v21_sum =
+                LANES64_OF(vpadd_f32(
+                               COERCE_AS(float32x2_t, LANES128(v21).n128_u64[0]),
+                               COERCE_AS(float32x2_t, LANES128(v21).n128_u64[0])))
+                    .n64_f32[0];
+            if (v21_sum < 0x0.0p+0f || v21_sum > 0x0.0p+0f) {
+              LANES128(v16[19]).n128_u32[0] = LANES128(v18).n128_u32[0];
+              LANES128(v16[19]).n128_u32[1] = *(_DWORD*)(a1 + 116);
+              v22 = v16[19];
+              LANES128(v22).n128_u32[2] = *(_DWORD*)(a1 + 120);
+              LANES128(v16[18]).n128_u32[2] |= 1u;
+              LANES128(v22).n128_u64[1] = LANES128(v22).n128_u32[2];
+              v16[19] = v22;
+            }
           }
           LANES64(v23).n64_u64[0] =
               LANES64_OF(vmovn_s32(vmvnq_s8(vceqq_f32(v16[21], v39))))

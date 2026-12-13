@@ -375,12 +375,15 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
       LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v11).n128_u64[0]),
                            COERCE_AS(float32x2_t, LANES128(v11).n128_u64[0])))
           .n64_u64[0];
-  if (LANES128(v11).n128_f32[0] != 0x0.0p+0f) {
-    LANES128(v3[19]).n128_u64[0] = LANES128(v30_.v30).n128_u64[0];
-    v11 = v3[19];
-    LANES128(v3[18]).n128_u32[2] |= 1u;
-    LANES128(v11).n128_u64[1] = v9;
-    v3[19] = v11;
+  {
+    float v11_sum = LANES128(v11).n128_f32[0];
+    if (v11_sum < 0x0.0p+0f || v11_sum > 0x0.0p+0f) {
+      LANES128(v3[19]).n128_u64[0] = LANES128(v30_.v30).n128_u64[0];
+      v11 = v3[19];
+      LANES128(v3[18]).n128_u32[2] |= 1u;
+      LANES128(v11).n128_u64[1] = v9;
+      v3[19] = v11;
+    }
   }
   if (GameData_21ec7b0 != 0) {
     v8 = *(_QWORD*)(GameData_21ec7b0 + 8);
@@ -409,16 +412,20 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
                                LANES128_OF(vextq_s8(v17, v17, 8u)).n128_u64[0]),
                      COERCE_AS(float32x2_t, LANES128(v17).n128_u64[0])))
             .n64_u64[0];
-    if (LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v17).n128_u64[0]),
-                             COERCE_AS(float32x2_t, LANES128(v17).n128_u64[0])))
-            .n64_f32[0] != 0x0.0p+0f) {
-      LANES128(v14[22]).n128_u32[0] = LANES128(v11).n128_u32[0];
-      LANES128(v14[22]).n128_u32[1] = LANES128(v11).n128_u32[0];
-      v18 = v14[22];
-      LANES128(v14[18]).n128_u32[2] |= 1u;
-      LANES128(v18).n128_u64[1] = LANES128(v11).n128_u32[0];
-      v14[22] = v18;
-      v13 = *(_QWORD*)(a1 + 392);
+    {
+      float v17_sum =
+          LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v17).n128_u64[0]),
+                               COERCE_AS(float32x2_t, LANES128(v17).n128_u64[0])))
+              .n64_f32[0];
+      if (v17_sum < 0x0.0p+0f || v17_sum > 0x0.0p+0f) {
+        LANES128(v14[22]).n128_u32[0] = LANES128(v11).n128_u32[0];
+        LANES128(v14[22]).n128_u32[1] = LANES128(v11).n128_u32[0];
+        v18 = v14[22];
+        LANES128(v14[18]).n128_u32[2] |= 1u;
+        LANES128(v18).n128_u64[1] = LANES128(v11).n128_u32[0];
+        v14[22] = v18;
+        v13 = *(_QWORD*)(a1 + 392);
+      }
     }
     v19 = *(__int64**)(a1 + 528);
     v20 = *(__int64**)(a1 + 536);
