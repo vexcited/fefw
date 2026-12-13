@@ -14606,7 +14606,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 4ffb60,4336,verified,src/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp,_ZN5physx2Gu33MultiplePersistentContactManifold24addManifoldContactPointsEPNS0_21MeshPersistentContactEjPPNS0_15PCMContactPatchEjRK13__Float32x2_tS9_h
 501100,800,verified,src/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp,_ZN5physx2Gu33MultiplePersistentContactManifold34addManifoldContactsToContactBufferERNS_15PxContactBufferERKNS_3aos12PxTransformVE
 501460,840,verified,src/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp,_ZN5physx2Gu33MultiplePersistentContactManifold34addManifoldContactsToContactBufferERNS_15PxContactBufferERKNS_3aos12PxTransformVES7_RK13__Float32x2_t
-5017e0,472,disputed,src/physx/source/geomutils/src/pcm/unplaced_5.c,physx_source_geomutils_src_pcm_5017e0
+5017e0,472,verified,src/physx/source/geomutils/src/pcm/unplaced_5.c,physx_source_geomutils_src_pcm_5017e0
 5019e0,428,verified,src/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp,_ZNK5physx2Gu33MultiplePersistentContactManifold8toBufferEPh
 501ba0,384,verified,src/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp,_ZN5physx2Gu16addManifoldPointEPNS0_17PersistentContactERNS0_25PersistentContactManifoldERNS0_9GjkOutputERKNS_3aos15PxMatTransformVE13__Float32x2_t
 501d40,320,verified,src/physx/source/geomutils/src/pcm/GuPCMContactGenUtil.cpp,_ZN5physx2Gu8containsEP13__Float32x4_tjRKS1_S4_S4_
@@ -46981,7 +46981,7 @@ f51430,420,verified,src/game/map/primitive_draw_stack.c,PrimitiveDrawStack_f5143
 f515e0,1904,verified,src/game/map/unplaced_10.c,game_map_f515e0
 f51dc0,456,verified,src/game/map/primitive_draw_stack.c,game_map_PrimitiveDrawStack_EachDrawElementsMultiThread
 f51fa0,364,verified,src/game/map/primitive_draw_stack.c,PrimitiveDrawStack_f51fa0
-f52120,552,disputed,src/game/map/primitive_draw_stack.c,PrimitiveDrawStack_f52120
+f52120,564,verified,src/game/map/primitive_draw_stack.c,PrimitiveDrawStack_f52120
 f52360,528,verified,src/game/map/primitive_draw_stack.c,PrimitiveDrawStack_f52360
 f52570,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3map18PrimitiveDrawStackELb0EE10InitializeEv
 f52580,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3map18PrimitiveDrawStackELb0EE8FinalizeEv
@@ -47511,7 +47511,7 @@ f81f00,2188,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f81f00
 f82840,524,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82840
 f82a70,332,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82a70
 f82bc0,300,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82bc0
-f82cf0,480,disputed,src/game/cmdbtl/auto_play.c,AutoPlay_f82cf0
+f82cf0,488,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82cf0
 f82ee0,320,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f82ee0
 f83060,276,verified,src/game/cmdbtl/auto_play.c,AutoPlay_f83060
 f83180,480,verified,src/game/cmdbtl/auto_play.c,game_cmdbtl_AutoPlay_CallFailedAutoPlayDialog
@@ -60680,7 +60680,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13616c0,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_4gmap11GmapSpotPinELb0EED2Ev
 1361700,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_4gmap11GmapSpotPinELb0EED0Ev
 1361760,280,verified,src/game/unnamed/b018_0.c,GameHr_1361760
-1361880,616,disputed,src/game/singleton/unplaced_7.c,game_singleton_1361880
+1361880,616,verified,src/game/singleton/unplaced_7.c,game_singleton_1361880
 1361af0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1361af0
 1361b40,3512,verified,src/memory/unplaced_6.c,memory_1361b40
 1362930,4,verified,src/memory/new_delete.cpp,complete destructor at 0x1362930
@@ -69062,7 +69062,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15d4380,656,verified,src/game/gameui/help/sub_quest_info.c,SubQuestInfo_Destructor
 15d43a0,832,verified,src/game/gameui/help_quest_info.cpp,_ZN4game6gameui4Help13SideStoryInfoC2EPKNS_9SideStoryE
 15d4750,216,verified,src/game/gameui/help_quest_info.cpp,_ZN4game6gameui4Help13SideStoryInfo16GetFirstItemNameEv
-15d4830,520,disputed,src/game/gameui/help_quest_info_impl.c,HelpQuestInfo_15d4830
+15d4830,520,verified,src/game/gameui/help_quest_info_impl.c,HelpQuestInfo_15d4830
 15d4a40,348,verified,src/game/gameui/help_quest_info_impl.c,HelpQuestInfo_15d4a40
 15d4ba0,11608,verified,src/game/gameui/unplaced_4.c,game_gameui_15d4ba0
 15d7960,924,verified,src/game/gameui/unplaced_2.c,game_gameui_15d7960

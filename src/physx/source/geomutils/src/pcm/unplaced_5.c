@@ -1703,7 +1703,7 @@ __int64 physx_source_geomutils_src_pcm_5017e0(__int64 result, __int64 a2)
           v36 += 16;
         } while (v34 < *(unsigned int*)(v30 + 384));
       }
-      v5 = &v32[12 * v31];
+      v5 = &v32[12ULL * v31];
       v8 += 2;
       v18 += 200;
       v19 += 200;

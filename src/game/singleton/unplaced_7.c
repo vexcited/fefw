@@ -7,7 +7,7 @@ _QWORD* gxc_GpuMemory_Destroy_GpuMemory(_QWORD* result);
 __int64 _Z15GameStub_576880v(_QWORD);
 __int64 GameHr_578430(__int64);
 __int64 _Z15GameStub_606390v(_QWORD);
-__int64 _Z15GameStub_606680v(_QWORD, _QWORD);
+__int64 _Z15GameStub_606680v(_QWORD);
 __int64 MultiArcResourceAccessor_DeletingDestructor(_QWORD*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*ui_Layout_vtable[])();
@@ -121,7 +121,7 @@ __int64 game_singleton_1361880(_QWORD* a1)
       } while (v15 != a1 + 284);
     }
   }
-  _Z15GameStub_606680v(a1 + 275, v7);
+  _Z15GameStub_606680v(a1 + 275);
   _Z15GameStub_606390v(a1 + 248);
   gxc_GpuMemory_Destroy_GpuMemory(a1 + 244);
   gxc_GpuMemory_Destroy_GpuMemory(a1 + 230);

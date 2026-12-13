@@ -1266,7 +1266,7 @@ __int64 AutoPlay_f82cf0(__int64 a1, __int64 a2)
     LABEL_35:
       if ((*(_BYTE*)(GameData_21f4cc0 + 12) & 1) == 0) {
         v3 = a2;
-        v4 = AutoPlay_f83060();
+        v4 = (int)PSEUDO_OPAQUE(AutoPlay_f83060());
         a2 = v3;
         if ((v4 & 0x80000000) == 0) {
           v5 = *(_DWORD*)(a1 + 16);
@@ -1302,7 +1302,7 @@ __int64 AutoPlay_f82cf0(__int64 a1, __int64 a2)
       }
     }
   }
-  if ((AutoPlay_f82ee0(a1, a2) & 1) != 0) {
+  if ((PSEUDO_OPAQUE(AutoPlay_f82ee0(a1, a2)) & 1) != 0) {
     return 0;
   }
   v9 = GameData_21f4cc0;

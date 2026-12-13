@@ -604,7 +604,7 @@ __int64 PrimitiveDrawStack_f52120(__int64 a1, char a2, int a3)
   v18 = v17 + 2048;
   if ((a2 & 1) != 0 && v4 == 1) {
     if (((_BYTE)v17[2190] & 1) != 0) {
-      v17[2191] = (__int64*)(((_UNKNOWN**)0x8LL) + 1);
+      v17[2191] = (__int64*)9;
       v19 = (char*)v17[2192];
     }
     else {

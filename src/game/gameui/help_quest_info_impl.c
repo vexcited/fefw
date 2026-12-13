@@ -181,14 +181,14 @@ __int64 HelpQuestInfo_15d4830(__int64 a1, __int64 a2)
     char v19;
     char gapd_[3];
     int v20;
+    char v21;
   } v17_;
-  char v21;
 
   v4 = LayoutAccessor_155fbe0(a1, "L_IconQuest");
   v17_.v17 = v4;
   v17_.v19 = 0;
   v17_.v20 = 0;
-  v21 = 0;
+  v17_.v21 = 0;
   v17_.v18 = 2;
   if (a2 != 0) {
     v5 = v4;
@@ -237,7 +237,7 @@ LABEL_13:
   result = HelpQuestInfo_15d4a40(&v17_.v17, a2);
   if ((v17_.v19 & 1) == 0) {
     result = LayoutAccessor_155ea30(v17_.v17);
-    if ((result & 1) != 0 && (v21 & 1) == 0) {
+    if ((result & 1) != 0 && (v17_.v21 & 1) == 0) {
       LayoutAccessor_1562cf0(v17_.v17, "Status_Default");
       return LayoutAccessor_1562cf0(v17_.v17, "Enable");
     }
