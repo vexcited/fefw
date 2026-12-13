@@ -13093,7 +13093,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 37b550,124,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec12pcmDmx_ResetEPNS0_16PCM_DMX_INSTANCEEj
 37b5d0,368,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec15pcmDmx_SetParamEPNS0_16PCM_DMX_INSTANCEENS0_12PCMDMX_PARAMEi
 37b740,128,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec15pcmDmx_GetParamEPNS0_16PCM_DMX_INSTANCEENS0_12PCMDMX_PARAMEPi
-37b7c0,480,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_pcmDmx_Parse
+37b7c0,2256,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_pcmDmx_Parse
 37c4d0,136,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_FDKreadBit
 37c560,144,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec21pcmDmx_ReadDvbAncDataEPNS0_16PCM_DMX_INSTANCEEPhji
 37c5f0,64,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec30pcmDmx_SetMatrixMixdownFromPceEPNS0_16PCM_DMX_INSTANCEEiii
@@ -14365,7 +14365,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 422040,1128,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_422040
 4225a0,736,verified,src/nn/fontll/itype/unplaced.c,map_font
 4228c0,828,verified,src/nn/fontll/itype/unplaced.c,map_char
-422c20,808,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_422c20
+422c20,3972,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_422c20
 423c00,1396,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_423c00
 4241c0,112,verified,src/nn/fontll/itype/unplaced.c,engrave_graymap
 424820,200,verified,src/nn/fontll/itype/unplaced.c,emboss_graymap
@@ -14667,7 +14667,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4533d0,208,verified,src/nn/fontll/itype/fs_ttf.c,swap_vhea
 4534a0,1516,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_4534a0
 453b20,172,verified,src/nn/fontll/itype/unplaced_3.c,get_name
-453be0,504,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_453be0
+453be0,2692,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_453be0
 4546e0,284,verified,src/nn/fontll/itype/fs_typeset.c,TYPESET_init
 454800,124,verified,src/nn/fontll/itype/fs_typeset.c,TYPESET_clear
 4548a0,168,verified,src/nn/fontll/itype/fs_typeset.c,TYPESET_destroy
