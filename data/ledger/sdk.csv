@@ -9161,7 +9161,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f8e60,4,verified,src/ne10/modules/dsp/NE10_fft.c,ne10_fft_destroy_r2c_int16
 1f8e70,12,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.c,nnaudiodetail_ne10_fft_sizeof_c2c_float32_c
 1f8e80,140,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.c,nnaudiodetail_ne10_fft_init_c2c_float32_c
-1f8f20,2588,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.c,nnaudiodetail_ne10_fft_c2c_1d_float32_c
+1f8f20,5660,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_float32.c,nnaudiodetail_ne10_fft_c2c_1d_float32_c
 1fa5c0,16,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_generic_float32.c,nnaudiodetail_ne10_mixed_radix_generic_butterfly_float32_c
 1fbce0,16,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_generic_float32.c,nnaudiodetail_ne10_mixed_radix_generic_butterfly_inverse_float32_c
 1fbd00,2608,verified,src/nn/audio/ne10/modules/dsp/unplaced_2.c,nn_audio_ne10_modules_dsp_1fbd00
