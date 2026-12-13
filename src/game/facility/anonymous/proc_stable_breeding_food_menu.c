@@ -67,8 +67,7 @@ __int64 game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList_alt1(
     _QWORD* a1) __asm__("game_facility_anonymous_ProcStableBreedingFoodMenu_"
                         "AddItemList");
 unsigned __int16* ProcStableBreedingFoodMenu_16bfbb0(__int64 a1, int a2,
-                                                     unsigned __int8* a3,
-                                                     long double a4);
+                                                     unsigned __int8* a3);
 bool game_facility_anonymous_ProcStableBreedingFoodMenu_SortAndFilter_closure_Invoke_16c0740(
     __int64 a1, _QWORD* a2, _BYTE** a3);
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -429,8 +428,7 @@ LABEL_11:
 }
 
 unsigned __int16* ProcStableBreedingFoodMenu_16bfbb0(__int64 a1, int a2,
-                                                     unsigned __int8* a3,
-                                                     long double a4)
+                                                     unsigned __int8* a3)
 {
   __int64* v7;
   __int64 v8;
@@ -462,8 +460,8 @@ unsigned __int16* ProcStableBreedingFoodMenu_16bfbb0(__int64 a1, int a2,
   *(_DWORD*)(a1 + 40) = a2;
   *(_DWORD*)(a1 + 80) = 65793;
   v7 = GameData_212c8a0;
-  v8 = GameRoutine_92b980_alt1(
-      *(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) + 8LL * *a3), a3[1], a4);
+  v8 = GameHr_92b980(
+      *(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) + 8LL * *a3), a3[1]);
   v24 = 0;
   if (v8 != 0) {
     v9 = *(unsigned __int16*)(v8 + 16);

@@ -6346,9 +6346,8 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
   __int64 v25;
   __int64 v26;
   __int64 v27;
-  unsigned __int64 v28;
+  int v28;
   char* v29;
-  bool v30;
   unsigned __int64 v31;
   int v32;
   char v33;
@@ -6360,7 +6359,15 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
   unsigned __int64 v39;
   __int64 v40;
   struct {
-    char gap0_[8];
+    __int64 v60;
+    unsigned __int64 v61;
+    __int64 v62;
+    __int64 v63;
+    unsigned __int64 v64;
+    __int64 v65;
+  } s_;
+  struct {
+    char pre_[8];
     __int64 v42;
     __int64 v43;
     __int64 v44;
@@ -6379,21 +6386,15 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
     __int64 v57;
     __int64 v58;
     __int64 v59;
-    __int64 v60;
-    unsigned __int64 v61;
-    __int64 v62;
-    __int64 v63;
-    unsigned __int64 v64;
-    __int64 v65;
   } f_;
 
   v3 = *(int**)a2;
-  f_.v64 = 0;
-  f_.v65 = 0;
-  f_.v62 = 0;
-  f_.v63 = 0;
-  f_.v60 = 0;
-  f_.v61 = 0;
+  s_.v64 = 0;
+  s_.v65 = 0;
+  s_.v62 = 0;
+  s_.v63 = 0;
+  s_.v60 = 0;
+  s_.v61 = 0;
   v6 = *v3;
   v7 = fw_memory_g_heap_manager_ptr;
   if ((a3 & 1) != 0) {
@@ -6425,43 +6426,29 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
     f_.v42 = 0;
     f_.v43 = 0;
     UnitUtil_15e0640((__int64)&f_.v42, *v9, v6, *v10, 1);
-    if (*(&f_.v42 + 3 * **(int**)(a2 + 24) + 1) !=
-        *(&f_.v42 + 3 * **(int**)(a2 + 24))) {
+    if (*(&f_.v42 + 3LL * **(int**)(a2 + 24) + 1) !=
+        *(&f_.v42 + 3LL * **(int**)(a2 + 24))) {
       v11 = game_util_Format_alt4("L_JobIcon_Rank%d_Attr%d_%02d", v6,
                                   **(_DWORD**)(a2 + 32), **(_DWORD**)(a2 + 40));
       if (ui_LayoutAccessor_FindPane_alt3(**(__int64***)(a2 + 48),
                                           (__int64)v11) != 0) {
-        GameRoutine_60a020_alt2((__int64)&f_.v63, v11);
+        GameRoutine_60a020_alt2((__int64)&s_.v63, v11);
         v12 = false;
         v13 = 1;
-        v14 = f_.v57;
-        if (f_.v57 == 0) {
-          goto LABEL_21;
-        }
-      LABEL_17:
-        v16 = *(_QWORD*)v7;
-        f_.v58 = v14;
-        if (*(_QWORD*)(v16 + 200) != 0) {
-          v17 = 128;
-        }
-        else {
-          v17 = 56;
-        }
-        nn_mem_StandardAllocator_Free_alt4(v16 + v17, v14);
-        goto LABEL_21;
+        goto LABEL_17;
       }
     }
-    if ((f_.v60 & 1) != 0) {
-      v15 = f_.v61;
+    if ((s_.v60 & 1) != 0) {
+      v15 = s_.v61;
     }
     else {
-      v15 = (unsigned __int64)(unsigned __int8)f_.v60 >> 1;
+      v15 = (unsigned __int64)(unsigned __int8)s_.v60 >> 1;
     }
     if (v15 == 0) {
-      v28 = (unsigned __int64)(*(&f_.v42 + 3 * **(int**)(a2 + 24) + 1) -
-                               *(&f_.v42 + 3 * **(int**)(a2 + 24))) >>
-            3;
-      if ((v28 & 0x80000000) == 0) {
+      v28 = (int)((unsigned __int64)(*(&f_.v42 + 3LL * **(int**)(a2 + 24) + 1) -
+                                     *(&f_.v42 + 3LL * **(int**)(a2 + 24))) >>
+                  3);
+      if (v28 >= 0) {
         while (1) {
           v29 = game_util_Format_alt4("L_JobIcon_Rank%d_Attr%d_%02d", v6,
                                       **(_DWORD**)(a2 + 32), v28);
@@ -6469,13 +6456,11 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
                                               (__int64)v29) != 0) {
             break;
           }
-          v30 = __OFSUB__((_DWORD)v28, 1);
-          LODWORD(v28) = v28 - 1;
-          if (((v28 & 0x80000000) != 0LL) != v30) {
+          if (--v28 < 0) {
             goto LABEL_13;
           }
         }
-        GameRoutine_60a020_alt2((__int64)&f_.v60, v29);
+        GameRoutine_60a020_alt2((__int64)&s_.v60, v29);
       }
     }
   LABEL_13:
@@ -6486,11 +6471,19 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
     else {
       v12 = v6 > 5;
     }
+  LABEL_17:
     v14 = f_.v57;
-    if (f_.v57 != 0) {
-      goto LABEL_17;
+    if (v14 != 0) {
+      v16 = *(_QWORD*)v7;
+      f_.v58 = v14;
+      if (*(_QWORD*)(v16 + 200) != 0) {
+        v17 = 128;
+      }
+      else {
+        v17 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt4(v16 + v17, v14);
     }
-  LABEL_21:
     if (f_.v54 != 0) {
       v18 = *(_QWORD*)v7;
       f_.v55 = f_.v54;
@@ -6547,53 +6540,53 @@ void Util_1578f20(_QWORD* a1, __int64 a2, char a3)
       nn_mem_StandardAllocator_Free_alt4(v26 + v27, f_.v42);
     }
   } while ((v12 | v13) != 1);
-  v31 = f_.v64;
-  v32 = f_.v63 & 1;
+  v31 = s_.v64;
+  v32 = s_.v63 & 1;
   if (v32 == 0) {
-    v31 = (unsigned __int64)(unsigned __int8)f_.v63 >> 1;
+    v31 = (unsigned __int64)(unsigned __int8)s_.v63 >> 1;
   }
-  v33 = f_.v60;
+  v33 = s_.v60;
   if (v31 != 0) {
     goto LABEL_55;
   }
-  v38 = f_.v61;
-  if ((f_.v60 & 1) == 0) {
-    v38 = (unsigned __int64)(unsigned __int8)f_.v60 >> 1;
+  v38 = s_.v61;
+  if ((s_.v60 & 1) == 0) {
+    v38 = (unsigned __int64)(unsigned __int8)s_.v60 >> 1;
   }
   if (v38 == 0) {
   LABEL_55:
-    v34 = f_.v63;
-    v35 = f_.v64;
-    f_.v63 = 0;
-    f_.v64 = 0;
+    v34 = s_.v63;
+    v35 = s_.v64;
+    s_.v63 = 0;
+    s_.v64 = 0;
     *a1 = v34;
     a1[1] = v35;
-    v36 = f_.v65;
-    f_.v65 = 0;
+    v36 = s_.v65;
+    s_.v65 = 0;
     a1[2] = v36;
-    if ((v33 & 1) != 0 && f_.v62 != 0) {
+    if ((v33 & 1) != 0 && s_.v62 != 0) {
       v37 = 128;
       if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
         v37 = 56;
       }
-      nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v37, f_.v62);
-      if ((f_.v63 & 1) != 0) {
+      nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v37, s_.v62);
+      if ((s_.v63 & 1) != 0) {
       LABEL_65:
-        if (f_.v65 != 0) {
+        if (s_.v65 != 0) {
           v40 = 128;
           if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
             v40 = 56;
           }
-          nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v40, f_.v65);
+          nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v40, s_.v65);
         }
       }
     }
   }
   else {
-    v39 = f_.v61;
-    *a1 = f_.v60;
+    v39 = s_.v61;
+    *a1 = s_.v60;
     a1[1] = v39;
-    a1[2] = f_.v62;
+    a1[2] = s_.v62;
     if (v32 != 0) {
       goto LABEL_65;
     }

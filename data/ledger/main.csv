@@ -13596,7 +13596,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 407000,228,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_407000
 4070f0,324,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_4070f0
 407240,340,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_407240
-4073a0,812,disputed,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_4073a0
+4073a0,868,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_4073a0
 407730,840,verified,src/physx/source/geomutils/src/GuRaycastTests.cpp,_ZN12_GLOBAL__N_122HFTraceSegmentCallback7faceHitERKN5physx2Gu15HeightFieldUtilERKNS1_7PxVec3TIfEEjff
 407a80,1288,verified,src/physx/source/geomutils/src/GuSweepTests.cpp,_Z20sweepCapsule_BoxGeomRKN5physx10PxGeometryERKNS_12PxTransformTIfEERKNS_17PxCapsuleGeometryES6_RKNS_2Gu7CapsuleERKNS_7PxVec3TIfEEfRNS_14PxGeomSweepHitENS_7PxFlagsINS_9PxHitFlag4EnumEtEEfPNS_20PxQueryThreadContextE
 408090,548,verified,src/physx/source/geomutils/src/GuSweepTests.cpp,_ZN5physx2Gu21gjkRaycastPenetrationINS0_11LocalConvexINS0_8CapsuleVEEENS2_INS0_4BoxVEEEEEbRKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tSF_SF_RSG_RSD_SK_fb
@@ -13622,7 +13622,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 409ed0,228,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_409ed0
 409fc0,324,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_409fc0
 40a110,340,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_40a110
-40a280,812,disputed,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_40a280
+40a280,868,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_40a280
 40a610,8,verified,src/physx/source/geomutils/src/GuSweepTests.cpp,_ZZL27sweepCapsule_ConvexCoreGeomRKN5physx10PxGeometryERKNS_12PxTransformTIfEERKNS_17PxCapsuleGeometryES6_RKNS_2Gu7CapsuleERKNS_7PxVec3TIfEEfRNS_14PxGeomSweepHitENS_7PxFlagsINS_9PxHitFlag4EnumEtEEfPNS_20PxQueryThreadContextEEN14CapsuleSupportD0Ev
 40a620,8,verified,src/physx/source/geomutils/src/GuSweepTests.cpp,_ZZL27sweepCapsule_ConvexCoreGeomRKN5physx10PxGeometryERKNS_12PxTransformTIfEERKNS_17PxCapsuleGeometryES6_RKNS_2Gu7CapsuleERKNS_7PxVec3TIfEEfRNS_14PxGeomSweepHitENS_7PxFlagsINS_9PxHitFlag4EnumEtEEfPNS_20PxQueryThreadContextEENK14CapsuleSupport9getMarginEv
 40a630,32,verified,src/physx/source/geomutils/src/GuSweepTests.cpp,_ZZL27sweepCapsule_ConvexCoreGeomRKN5physx10PxGeometryERKNS_12PxTransformTIfEERKNS_17PxCapsuleGeometryES6_RKNS_2Gu7CapsuleERKNS_7PxVec3TIfEEfRNS_14PxGeomSweepHitENS_7PxFlagsINS_9PxHitFlag4EnumEtEEfPNS_20PxQueryThreadContextEENK14CapsuleSupport12supportLocalESH_
@@ -14830,7 +14830,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5255e0,960,verified,src/physx/source/geomutils/src/GuAABBPruner_impl.c,physx_Gu_AABBPruner_commit
 5259c0,112,verified,src/physx/source/geomutils/src/GuAABBPruner.cpp,_ZN5physx2Gu10AABBPruner11shiftOriginERKNS_7PxVec3TIfEE
 525a30,196,verified,src/physx/source/geomutils/src/GuAABBPruner.cpp,_ZNK5physx2Gu10AABBPruner9visualizeERNS_14PxRenderOutputEjj
-525b00,908,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_525b00
+525b00,1064,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_525b00
 525f30,376,verified,src/physx/source/geomutils/src/unplaced_7.c,physx_source_geomutils_src_525f30
 5260b0,128,verified,src/physx/source/geomutils/src/GuAABBPruner.cpp,_ZN5physx2Gu10AABBPruner5mergeEPKv
 526130,320,verified,src/physx/source/geomutils/src/GuAABBPruner.cpp,_ZNK5physx2Gu10AABBPruner15getGlobalBoundsERNS_9PxBounds3E
@@ -48663,7 +48663,7 @@ fcacb0,844,verified,src/game/unnamed/e005_0.c,GameHr_fcacb0
 fcb000,656,verified,src/game/unplaced_4.c,game_fcb000
 fcb290,468,verified,src/game/unplaced_4.c,game_fcb290
 fcb470,588,verified,src/game/map/map_draw_const.c,MapDrawConst_fcb470
-fcb6c0,776,disputed,src/game/map/map_draw_const.c,game_map_MapDrawConst_AddCellPlaneMask
+fcb6c0,1476,verified,src/game/map/map_draw_const.c,game_map_MapDrawConst_AddCellPlaneMask
 fcbcc0,1440,verified,src/game/map/map_draw_const.c,MapDrawConst_fcbcc0
 fcc280,192,verified,src/game/map/map_draw_const.c,MapDrawConst_fcc280
 fcc360,380,verified,src/game/map/map_draw_const.c,MapDrawConst_fcc360
@@ -67463,8 +67463,8 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1575f30,368,verified,src/game/unnamed/b020_2.c,GameHr_1575f30
 15760a0,324,verified,src/game/gameui/util.c,Util_15760a0
 15761f0,636,verified,src/game/gameui/util.c,Util_15761f0
-1576480,7928,verified,src/game/gameui/util.c,Util_1576480
-1578f20,792,disputed,src/game/gameui/util.c,Util_1578f20
+1576480,7824,verified,src/game/gameui/util.c,Util_1576480
+1578f20,792,verified,src/game/gameui/util.c,Util_1578f20
 15792c0,2000,verified,src/game/gameui/util.c,Util_15792c0
 1579aa0,568,verified,src/game/unnamed/b020_1.c,GameHr_1579aa0
 1579d20,684,verified,src/game/gameui/util.c,Util_1579d20
@@ -73607,7 +73607,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16bf360,80,verified,src/game/facility/anonymous/proc_stable_breeding_food_menu.c,ProcStableBreedingFoodMenu_Unknown85
 16bf3b0,220,verified,src/game/facility/anonymous/proc_stable_breeding_food_menu.c,ProcStableBreedingFoodMenu_Unknown88
 16bf490,172,verified,src/game/facility/anonymous/proc_stable_breeding_food_menu.c,ProcStableBreedingFoodMenu_Unknown101
-16bf540,816,disputed,src/game/facility/anonymous/proc_stable_breeding_food_menu.c,game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList
+16bf540,820,verified,src/game/facility/anonymous/proc_stable_breeding_food_menu.c,game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList
 16bf880,244,verified,src/game/facility/anonymous/proc_stable_breeding_food_menu.c,game_facility_anonymous_ProcStableBreedingFoodMenu_SortAndFilter
 16bf980,8,verified,src/game/facility/proc_stable_breeding_food_menu.cpp,_ZN4game8facility12_GLOBAL__N_126ProcStableBreedingFoodMenu10Unknown137Ev
 16bf990,8,verified,src/game/facility/proc_stable_breeding_food_menu.cpp,_ZN4game8facility12_GLOBAL__N_126ProcStableBreedingFoodMenu13ImplUnknown08Ev

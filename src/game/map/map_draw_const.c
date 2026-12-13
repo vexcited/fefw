@@ -94,9 +94,8 @@ void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 MapDrawConst_fcbcc0(__int64 a1, int a2, char a3, char a4, __int64 a5,
                             char a6);
-__int64 GameHr_fcabb0(long double, __int64, __int64, int, char, char, __int64,
-                      __int64);
-__int64 MapDrawConst_fcbcc0_alt3(long double, __int64, int, unsigned __int8,
+__int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
+__int64 MapDrawConst_fcbcc0_alt3(__int64, int, unsigned __int8,
                                  unsigned __int8, __int64,
                                  char) __asm__("MapDrawConst_fcbcc0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
@@ -107,10 +106,9 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_map_MapDrawConst_AddCellPlaneMask(__int64 a1, float32x4_t* a2, int a3,
-                                            int a4, int a5, __int64 a6,
-                                            long double a7);
+                                            int a4, int a5, __int64 a6);
 void MapDrawConst_fcc660(__int64* a1, __int64 a2);
-__int64 MapDrawConst_fcbcc0_alt4(long double, __int64, int, unsigned __int8,
+__int64 MapDrawConst_fcbcc0_alt4(__int64, int, unsigned __int8,
                                  unsigned __int8, __int64, char);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
@@ -120,8 +118,7 @@ void __cxa_guard_release_alt2(__int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 
 void game_map_MapDrawConst_AddCellPlaneMask(__int64 a1, float32x4_t* a2, int a3,
-                                            int a4, int a5, __int64 a6,
-                                            long double a7)
+                                            int a4, int a5, __int64 a6)
 {
 
 #pragma clang fp contract(on)
@@ -297,7 +294,7 @@ void game_map_MapDrawConst_AddCellPlaneMask(__int64 a1, float32x4_t* a2, int a3,
         v62_.v62[1] = &v64_.v64;
         v62_.v63 = v62_.v62;
         v25 = MapDrawConst_fcbcc0_alt4(
-            a7, PSEUDO_REGISTER(unsigned long long, "x0", "=r"), 1, v23, v24,
+            PSEUDO_REGISTER(unsigned long long, "x0", "=r"), 1, v23, v24,
             (__int64)v62_.v62, 0),
         v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s0", "=w"));
         v27 = (__int64)v62_.v63;
@@ -424,8 +421,8 @@ void game_map_MapDrawConst_AddCellPlaneMask(__int64 a1, float32x4_t* a2, int a3,
         v67_.v74 = v67_.v74 + 0x1.0000000000000p-12f;
         *(float*)&v26 = v67_.v74;
         // x0 still holds the last call's return.
-        a1 = GameHr_fcabb0(v26, PSEUDO_REGISTER(__int64, "x0", "=r"),
-                           (__int64)a2, 1, v29, v30, (__int64)&v67_.v67, a6),
+        a1 = GameHr_fcabb0(PSEUDO_REGISTER(__int64, "x0", "=r"), (__int64)a2, 1,
+                           v29, v30, (__int64)&v67_.v67, a6),
         v43 = COERCE_AS(__typeof__(v43), PSEUDO_REGISTER(float, "s0", "=w"));
         v22 += 4;
       } while (v22 != (unsigned __int8*)v8);

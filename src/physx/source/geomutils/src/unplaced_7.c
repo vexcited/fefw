@@ -2,6 +2,21 @@
 
 #include "decomp/pseudo_float.h"
 
+static __attribute__((always_inline)) inline float fmadd_f32(float a, float b,
+                                                             float c)
+{
+  float res;
+  __asm__("fmadd %s0, %s1, %s2, %s3" : "=w"(res) : "w"(a), "w"(b), "w"(c));
+  return res;
+}
+
+static __attribute__((always_inline)) inline float fnmul_f32(float a, float b)
+{
+  float res;
+  __asm__("fnmul %s0, %s1, %s2" : "=w"(res) : "w"(a), "w"(b));
+  return res;
+}
+
 #pragma GCC visibility push(hidden)
 
 extern _UNKNOWN* GameData_1f88920;
@@ -461,27 +476,25 @@ physx_source_geomutils_src_4073a0(PSEUDO_X8 x8_, float* a1, __int64 a2)
     v23 = (float)((float)(PSEUDO_UNFUSED(v72_.v77 * v20)) +
                   (float)(v72_.v76 * v22)) +
           (float)(v72_.v78 * v21);
-    v24 = (float)((float)(v22 * v14) -
-                  (float)(PSEUDO_UNFUSED(
-                      (float)((float)(v72_.v77 * v21) -
-                              (float)(PSEUDO_UNFUSED(v72_.v78 * v20))) *
-                      v72_.v79))) +
-          (float)(v72_.v76 * v23);
-    v25 = (float)((float)(v20 * v14) -
-                  (float)(PSEUDO_UNFUSED(
-                      (float)((float)(v72_.v78 * v22) -
-                              (float)(PSEUDO_UNFUSED(v72_.v76 * v21))) *
-                      v72_.v79))) +
-          (float)(v72_.v77 * v23);
-    v26 = (float)((float)(v21 * v14) -
-                  (float)(PSEUDO_UNFUSED(
-                      (float)((float)(v72_.v76 * v20) -
-                              (float)(PSEUDO_UNFUSED(v72_.v77 * v22))) *
-                      v72_.v79))) +
-          (float)(v72_.v78 * v23);
-    v27 = sqrtf_plt(
-        (float)((float)(PSEUDO_UNFUSED(v25 * v25)) + (float)(v24 * v24)) +
-        (float)(v26 * v26));
+    v24 = fmadd_f32(
+        v72_.v76, v23,
+        fmadd_f32(v22, v14,
+                  fnmul_f32(fmadd_f32(v72_.v77, v21,
+                                      fnmul_f32(v72_.v78, v20)),
+                            v72_.v79)));
+    v25 = fmadd_f32(
+        v72_.v77, v23,
+        fmadd_f32(v20, v14,
+                  fnmul_f32(fmadd_f32(v72_.v78, v22,
+                                      fnmul_f32(v72_.v76, v21)),
+                            v72_.v79)));
+    v26 = fmadd_f32(
+        v72_.v78, v23,
+        fmadd_f32(v21, v14,
+                  fnmul_f32(fmadd_f32(v72_.v76, v20,
+                                      fnmul_f32(v72_.v77, v22)),
+                            v72_.v79)));
+    v27 = sqrtf_plt(fmadd_f32(v26, v26, fmadd_f32(v24, v24, v25 * v25)));
     v8 = 0x0.0p+0f;
     v28 = v27 < 0x1.0000000000000p-23f;
     v9 = 0x0.0p+0f;
@@ -1006,27 +1019,25 @@ physx_source_geomutils_src_40a280(PSEUDO_X8 x8_, float* a1, __int64 a2)
     v23 = (float)((float)(PSEUDO_UNFUSED(v72_.v77 * v20)) +
                   (float)(v72_.v76 * v22)) +
           (float)(v72_.v78 * v21);
-    v24 = (float)((float)(v22 * v14) -
-                  (float)(PSEUDO_UNFUSED(
-                      (float)((float)(v72_.v77 * v21) -
-                              (float)(PSEUDO_UNFUSED(v72_.v78 * v20))) *
-                      v72_.v79))) +
-          (float)(v72_.v76 * v23);
-    v25 = (float)((float)(v20 * v14) -
-                  (float)(PSEUDO_UNFUSED(
-                      (float)((float)(v72_.v78 * v22) -
-                              (float)(PSEUDO_UNFUSED(v72_.v76 * v21))) *
-                      v72_.v79))) +
-          (float)(v72_.v77 * v23);
-    v26 = (float)((float)(v21 * v14) -
-                  (float)(PSEUDO_UNFUSED(
-                      (float)((float)(v72_.v76 * v20) -
-                              (float)(PSEUDO_UNFUSED(v72_.v77 * v22))) *
-                      v72_.v79))) +
-          (float)(v72_.v78 * v23);
-    v27 = sqrtf_plt(
-        (float)((float)(PSEUDO_UNFUSED(v25 * v25)) + (float)(v24 * v24)) +
-        (float)(v26 * v26));
+    v24 = fmadd_f32(
+        v72_.v76, v23,
+        fmadd_f32(v22, v14,
+                  fnmul_f32(fmadd_f32(v72_.v77, v21,
+                                      fnmul_f32(v72_.v78, v20)),
+                            v72_.v79)));
+    v25 = fmadd_f32(
+        v72_.v77, v23,
+        fmadd_f32(v20, v14,
+                  fnmul_f32(fmadd_f32(v72_.v78, v22,
+                                      fnmul_f32(v72_.v76, v21)),
+                            v72_.v79)));
+    v26 = fmadd_f32(
+        v72_.v78, v23,
+        fmadd_f32(v21, v14,
+                  fnmul_f32(fmadd_f32(v72_.v76, v20,
+                                      fnmul_f32(v72_.v77, v22)),
+                            v72_.v79)));
+    v27 = sqrtf_plt(fmadd_f32(v26, v26, fmadd_f32(v24, v24, v25 * v25)));
     v8 = 0x0.0p+0f;
     v28 = v27 < 0x1.0000000000000p-23f;
     v9 = 0x0.0p+0f;
