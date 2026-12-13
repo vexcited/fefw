@@ -204,6 +204,24 @@ bool ObjectBuildCreate_c1ca10(__int64, __int64, unsigned __int64);
 int memcmp_plt(__int64, __int64, unsigned __int64);
 bool Layout_c13ab0(__int64 a1, char* a2, unsigned __int64 a3);
 
+extern int GameData_22034f8;
+extern _UNKNOWN GameData_2203500;
+__int64 GroundModule_c0f0a0(__int64 result, __int64);
+__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
+__int64 Layout_c13060(__int64 result);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
+__int64 Layout_c131a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                      __int64 a5, __int64 a6, __int64 a7);
+__int64 Layout_c1bc40_alt2(_QWORD);
+__int64 _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(_QWORD);
+__int64 _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(_QWORD);
+__int64 wld_c38f00(_QWORD);
+__int64 wld_map_c1be80(_QWORD);
+__int64 Layout_c1bb50(__int64 result);
+
 __int64 Layout_c10f80(unsigned __int64 a1)
 {
   __int64 v2;
@@ -3858,6 +3876,140 @@ LABEL_327:
     (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8),
         v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(__n128, "v0", "=w"));
     return (__int64*)std___1___shared_weak_count___release_weak_alt1(v8);
+  }
+  return result;
+}
+
+__int64 Layout_c13060(__int64 result)
+{
+  __int64 v1;
+  __int64* v2;
+  __int64* i;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  int v7;
+  __int64 v8;
+  char v9;
+  _BYTE* v10;
+
+  v1 = *(_QWORD*)(result + 24);
+  v2 = *(__int64**)(v1 + 88);
+  for (i = *(__int64**)(v1 + 96); v2 != i; ++v2) {
+    v4 = *v2;
+    if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2203500,
+                              memory_order_acquire) &
+         1) == 0) {
+      result = __cxa_guard_acquire_plt(&GameData_2203500);
+      if ((_DWORD)result != 0) {
+        GameData_22034f8 = _ZN3wld5Crc32EjPKcm(0, "GroundModule", 12);
+        result = __cxa_guard_release_plt(&GameData_2203500);
+      }
+    }
+    v5 = *(_QWORD*)(v4 + 512);
+    v6 = v5;
+    while (v6 != *(_QWORD*)(v4 + 504)) {
+      v7 = *(_DWORD*)(v6 - 16);
+      v6 -= 16;
+      v5 -= 16;
+      if (v7 == GameData_22034f8) {
+        if (*(_QWORD*)(v4 + 512) != v5) {
+          v8 = *(_QWORD*)(v5 + 8);
+          if (v8 != 0) {
+            result =
+                GroundModule_c0f0a0(*(_QWORD*)(v5 + 8), *(_QWORD*)(v8 + 8));
+            if (*(_BYTE*)(v8 + 16) != 0) {
+              v9 = *(_BYTE*)(v8 + 17);
+              *(_BYTE*)(v8 + 16) = 0;
+              *(_BYTE*)(v8 + 17) = v9 | 2;
+              *(_BYTE*)(v8 + 18) |= 2u;
+              *(_BYTE*)(v8 + 19) |= 2u;
+              *(_BYTE*)(v8 + 20) |= 2u;
+              v10 = *(_BYTE**)(v8 + 8);
+              v10[632] = 0;
+              v10[664] = 0;
+              v10[696] = 0;
+              v10[728] = 0;
+              result = (*(__int64 (**)(__int64))(*(_QWORD*)v8 + 72LL))(v8);
+            }
+          }
+        }
+        break;
+      }
+    }
+  }
+  return result;
+}
+
+__int64 Layout_c131a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                      __int64 a5, __int64 a6, __int64 a7)
+{
+  __int64 v7;
+  _QWORD v9[2];
+  _QWORD v10[2];
+  _QWORD v11[2];
+
+  v7 = *(_QWORD*)(a1 + 32);
+  v11[0] = a2;
+  v11[1] = a3;
+  v10[0] = a4;
+  v10[1] = a5;
+  v9[0] = a6;
+  v9[1] = a7;
+  if (v7 == 0) {
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
+  }
+  return (*(__int64 (**)(__int64, _QWORD*, _QWORD*, _QWORD*))(
+      *(_QWORD*)v7 + 48LL))(v7, v11, v10, v9);
+}
+
+__int64 Layout_c1bb50(__int64 result)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64 v3;
+  int v4;
+  __int64 v6;
+  __int64 v7;
+  int v8;
+
+  if (*(_DWORD*)(result + 184) == 0) {
+    return result;
+  }
+  v1 = *(_QWORD*)(result + 200);
+  v2 = result;
+  if (*(_DWORD*)(v1 + 136) == 1) {
+    v3 = *(_QWORD*)(v1 + 184);
+    if (v3 != 0) {
+      _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(v3 + 696);
+      v4 = *(_DWORD*)(v3 + 656);
+      _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(v3 + 696);
+      if ((v4 & 8) == 0) {
+        goto LABEL_7;
+      }
+      wld_c38f00(v1);
+    }
+    *(_DWORD*)(v1 + 136) = 2;
+  }
+LABEL_7:
+  result = Layout_c1bc40_alt2(v2);
+  if (*(_DWORD*)(v2 + 184) == 4 && *(int*)(v2 + 188) >= 1) {
+    v6 = *(_QWORD*)(v2 + 208);
+    if (v6 == 0 || *(_DWORD*)(v6 + 136) != 1) {
+      return wld_map_c1be80(v2);
+    }
+    v7 = *(_QWORD*)(v6 + 184);
+    if (v7 != 0) {
+      _ZN2nn2os15AcquireReadLockEPNS0_20ReaderWriterLockTypeE_plt(v7 + 696);
+      v8 = *(_DWORD*)(v7 + 656);
+      _ZN2nn2os15ReleaseReadLockEPNS0_20ReaderWriterLockTypeE_plt(v7 + 696);
+      if ((v8 & 8) == 0) {
+        return wld_map_c1be80(v2);
+      }
+      wld_c38f00(v6);
+    }
+    *(_DWORD*)(v6 + 136) = 2;
+    return wld_map_c1be80(v2);
   }
   return result;
 }

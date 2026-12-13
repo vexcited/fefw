@@ -124,6 +124,30 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 void ProcHubSeqFieldKill_da3200(_QWORD* a1);
 void ProcHubSeqFieldKill_da4bc0(char a1);
 
+extern __int64 GameData_212bf68;
+__int64 GameHr_da5c00_alt1(_QWORD);
+__int64 GameHr_dbc400(_QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 ProcHubSeqFieldKill_da48a0();
+__int64 Character_caaee0(_QWORD, _QWORD, _QWORD);
+__int64 HubCharacterNatives_cea6b0(_QWORD);
+__int64 ProcHubSeqFieldKill_da4960();
+extern _UNKNOWN GameData_1a99732;
+extern __int64 GameData_21caab0;
+extern __int64 GameData_21f3cb8;
+extern __int64 GameData_21f3d10;
+extern __int64 GameData_2212270;
+extern _UNKNOWN GameData_2216780;
+extern __int64 GameData_2216828;
+extern __int64 GameData_2216830;
+extern char GameData_2216850;
+extern __int64 GameData_2265ee0;
+__int64 GameHr_667c80(_QWORD);
+__int64 GameVariable_828dc0(_QWORD, _QWORD, _QWORD);
+__int64 _ZN4game10HashStringEPKc(_QWORD);
+__int64 game_d8cf60(__int64 result);
+__int64 ProcHubSeqFieldKill_da4a70();
+
 __int64 ProcHubSeqFieldKill_da3180()
 {
   __int64 v0;
@@ -1428,6 +1452,142 @@ LABEL_18:
     *(_BYTE*)(v12 + 16) = 1;
   }
   *(float*)(*(_QWORD*)v2 + 156LL) = v13;
+}
+
+__int64 ProcHubSeqFieldKill_da48a0()
+{
+  __int64 result;
+  __int64 v1;
+  __int64* v2;
+  __int64* v3;
+  _QWORD* v4;
+  __int64 v5;
+  __int64 v6;
+  _QWORD v7[3];
+
+  result = GameHr_da5c00_alt1(v7);
+  v1 = v7[0];
+  v2 = (__int64*)v7[1];
+  if (v7[0] != v7[1]) {
+    v3 = (__int64*)v7[0];
+    v4 = (_QWORD*)GameData_212c6a0[0];
+    do {
+      v5 = *v3++;
+      result =
+          GameHr_dbc400(*v4, *(_QWORD*)(v5 + 264), *(_DWORD*)(v5 + 752) == 0);
+    } while (v3 != v2);
+  }
+  if (v1 != 0) {
+    v6 = 128;
+    if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+      v6 = 56;
+    }
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)GameData_212bf68 + v6, v1);
+  }
+  return result;
+}
+
+__int64 ProcHubSeqFieldKill_da4960()
+{
+  __int64 result;
+  __int64 v1;
+  __int64* v2;
+  __int64* v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  float v7;
+  unsigned __int8 v8;
+  __int64 v9;
+  _QWORD v10[3];
+
+  result = GameHr_da5c00_alt1(v10);
+  v1 = v10[0];
+  v2 = (__int64*)v10[1];
+  if (v10[0] != v10[1]) {
+    v3 = (__int64*)v10[0];
+    do {
+      Character_caaee0(*v3, 0, 0);
+      v4 = *(_QWORD*)(*v3 + 24);
+      *(_BYTE*)(v4 + 372) = 1;
+      *(_DWORD*)(v4 + 368) = 1;
+      result = HubCharacterNatives_cea6b0(v4);
+      *(_QWORD*)(*v3 + 1068) = 0x3F80000000000000LL;
+      v6 = *v3++;
+      v5 = v6;
+      v7 = *(float*)(v6 + 1056);
+      v8 = *(_BYTE*)(v6 + 1060);
+      *(_BYTE*)(v6 + 1060) = 1;
+      if ((v8 & (v7 > 1.0)) == 0) {
+        v7 = 1.0;
+      }
+      *(float*)(v5 + 1056) = v7;
+    } while (v3 != v2);
+  }
+  if (v1 != 0) {
+    v9 = 128;
+    if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+      v9 = 56;
+    }
+    return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)GameData_212bf68 + v9, v1);
+  }
+  return result;
+}
+
+__int64 ProcHubSeqFieldKill_da4a70()
+{
+  __int64 result;
+  __int64 v1;
+  __int64 v2;
+  _QWORD* v3;
+  __int64 v4;
+  __int64 v5;
+  _QWORD v6[2];
+
+  v6[1] = &GameData_1a99732;
+  v6[0] = _ZN4game10HashStringEPKc(&GameData_1a99732);
+  if (GameData_21caab0 != 0) {
+    GameVariable_828dc0(*(_QWORD*)(GameData_21caab0 + 48), v6, 1);
+  }
+  result = game_d8cf60(GameData_21f3cb8);
+  if (*(_DWORD*)(GameData_21f3d10 + 140) != 0) {
+    *(_DWORD*)(GameData_21f3d10 + 140) = 0;
+  }
+  if (GameData_2212270 != 0) {
+    *(_DWORD*)(GameData_2212270 + 152) = 2;
+  }
+  v1 = GameData_21c9608;
+  v2 = *(_QWORD*)(GameData_21c9608 + 904);
+  v3 = (_QWORD*)(GameData_21c9608 + 904);
+  *(_QWORD*)(GameData_21c9608 + 896) = 0;
+  if (v2 != 0) {
+    *(_QWORD*)(v1 + 912) = v2;
+    v4 = 128;
+    if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+      v4 = 56;
+    }
+    result = _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+        *(_QWORD*)GameData_212bf68 + v4, v2);
+  }
+  v3[1] = 0;
+  v3[2] = 0;
+  *v3 = 0;
+  if (GameData_2216858 == 1) {
+    if (GameData_2216850 == 1 && GameData_2216828 != 0) {
+      GameData_2216830 = GameData_2216828;
+      v5 = 128;
+      if (*(_QWORD*)(GameData_2265ee0 + 200) == 0) {
+        v5 = 56;
+      }
+      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(GameData_2265ee0 + v5,
+                                                GameData_2216828);
+    }
+    result = GameHr_667c80(&GameData_2216780);
+    GameData_2216858 = 0;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

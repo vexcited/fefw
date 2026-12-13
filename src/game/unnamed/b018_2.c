@@ -2866,31 +2866,6 @@ void GameHr_13daa20(__int64 a1)
   *(_QWORD*)(a1 + 32) = v20;
 }
 
-__int64 GameHr_13dcfa0(__int64 a1, __int64 a2)
-{
-  unsigned __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-
-  v2 = *(int*)(a1 + 264);
-  v3 = **(_QWORD**)(*(_QWORD*)(*(_QWORD*)(a1 + 208) + 40LL) + 40LL);
-  v4 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 208) + 40LL) + 40LL) +
-                  8LL) -
-       v3;
-  if ((int)v2 >= (int)((unsigned __int64)v4 >> 3)) {
-    v5 = 0;
-  }
-  else {
-    if (v2 >= v4 >> 3) {
-      GameRoutine_13eb280(a1, a2);
-    }
-    v5 = *(_QWORD*)(v3 + 8 * v2);
-  }
-  *(_QWORD*)(a1 + 272) = v5;
-  return game_13e36c0(a1 + 312, v5);
-}
-
 __int64 GameHr_13e11c0(__int64 a1)
 {
   __int64 v1;
