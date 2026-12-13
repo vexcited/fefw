@@ -2,9 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 TransporterConst_89cc80(_QWORD);
-__int64 GameRoutine_89cc80_alt1(unsigned __int8,
+__int64
+TransporterConst_89cc80_rt_alt1(unsigned __int8,
                                 __int64) __asm__("TransporterConst_89cc80");
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int16 GameData_221b408;
@@ -43,7 +44,7 @@ __int64 GiftUnitMenuItem_Unknown25(__int64 a1)
     return 1;
   }
   v2 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
-  GameRoutine_60a020(&GameData_221b408, v2);
+  fw_text_String_Assign_terminated_text(&GameData_221b408, v2);
   if (game_script_hub_talk_g_select_menu != 0) {
     *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 8;
   }
@@ -115,7 +116,7 @@ __int64 GiftUnitMenuItem_Unknown70(__int64 a1, __int64 a2)
   }
   strcpy(v3, "MID_HubMenu_Gift_Help");
   v4 = *(_QWORD*)(a1 + 88);
-  result = GameRoutine_89cc80_alt1(19, a2);
+  result = TransporterConst_89cc80_rt_alt1(19, a2);
   if (v4 == 0 || *(_QWORD*)(v4 + 272) == 0 ||
       (*(_QWORD*)((v6 = *(_QWORD*)(v4 + 24)) + 1472) != 0
            ? (v7 = game_GameModeData_instance_ == 0)
@@ -130,11 +131,11 @@ __int64 GiftUnitMenuItem_Unknown70(__int64 a1, __int64 a2)
            : (v11 = (__int16*)game_gmap_GmapClock_kDefaultTime_ptr),
        v8 > 10000 * *v11 + 100 * v11[1] + v11[2])) {
     v12 = "MID_Menu_Cause_UsedWeek";
-    return GameRoutine_60a020(a2 + 32, v12);
+    return fw_text_String_Assign_terminated_text(a2 + 32, v12);
   }
   if ((int)result <= 0) {
     v12 = *(const char**)GameData_212f6d0[0];
-    return GameRoutine_60a020(a2 + 32, v12);
+    return fw_text_String_Assign_terminated_text(a2 + 32, v12);
   }
   return result;
 }

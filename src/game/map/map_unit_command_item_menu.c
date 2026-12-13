@@ -61,7 +61,7 @@ __int64 MapUnitInfo_1828ef0_alt1(__int64 result,
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
 __int64 game_menu_BasicMenu_Unknown16defa0_alt1(float*) __asm__(
     "game_menu_BasicMenu_Unknown16defa0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
@@ -120,7 +120,7 @@ __int64 MapUnitCommandItemMenu_15c09e0(__int64 a1)
                       v11 = (_BYTE*)v10;
                       v15 = v10;
                       if (v13_.v14 == nullptr) {
-                        GameRoutine_60a310_alt1();
+                        std_throw_bad_function_call_alt1();
                       }
                       if (((*(__int64 (**)(_QWORD*, __int64*))(
                                *v13_.v14 + 48LL))(v13_.v14, &v15) &
@@ -337,7 +337,7 @@ LABEL_16:
               v16 = v15;
               v24 = v15;
               if (v22_.v23 == nullptr) {
-                GameRoutine_60a310_alt1();
+                std_throw_bad_function_call_alt1();
               }
               if (((*(__int64 (**)(_QWORD*, __int64*))(*v22_.v23 + 48LL))(
                        v22_.v23, &v24) &

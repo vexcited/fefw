@@ -11,7 +11,7 @@ __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_19aa980(_QWORD, _QWORD);
+__int64 MapScoreInfo_19aa980_rt(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
@@ -114,7 +114,8 @@ __int64 MapScoreInfo_19aa850(__int64 result)
     result = game_GameVariableTable_Find(
         *(_QWORD*)(game_GameModeData_instance_ + 48), &GameData_21d1f10);
     if (result != 0 && *(_BYTE*)(result + 32) != 0) {
-      result = GameRoutine_19aa980(v1, *(unsigned __int8*)(result + 32) == 2);
+      result =
+          MapScoreInfo_19aa980_rt(v1, *(unsigned __int8*)(result + 32) == 2);
     }
     if (game_GameModeData_instance_ != 0) {
       result = game_GameVariableTable_Find(

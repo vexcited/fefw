@@ -19,7 +19,7 @@ bool HeightCellMap_1002b40(_QWORD* a1, char* a2, float* a3);
 float HeightCellMap_1002e20(unsigned __int64 a1, unsigned __int8* a2, int a3);
 float HeightCellMap_1003040(unsigned __int64 a1, unsigned __int8* a2, int a3,
                             int a4);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___next_prime(unsigned __int64);
@@ -140,7 +140,7 @@ _QWORD* game_map_HeightCellMap_Commit(__int64 a1)
       }
       if (v15_.v16 == nullptr) {
       LABEL_24:
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
     }
     if (v15_.v16 != v15_.v15) {

@@ -17,7 +17,7 @@ __int64 game_map_BattleScenes_GetCurrentCount_lambda0_Invoke(__int64 result,
                                                              __int64 a2);
 __int64 game_map_BattleScenes_GetReverseCount_lambda0_Invoke(__int64 result,
                                                              __int64 a2);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 BattleScenes_7a7a20(__int64 a1, unsigned __int8* a2, __int64 a3);
 __int64 BattleInfo_7a3000_alt1(__int64) __asm__("BattleInfo_7a3000");
@@ -160,7 +160,7 @@ __int64 BattleScenes_7a7a20(__int64 a1, unsigned __int8* a2, __int64 a3)
       if ((unsigned int)*(unsigned __int8*)(v9 + 4) - 3 <= 1) {
         if (v12_.v13 == nullptr) {
         LABEL_20:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(_QWORD*, __int64))(*v12_.v13 + 48LL))(v12_.v13, v9);
       }

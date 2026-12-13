@@ -4,7 +4,7 @@
 
 __int64 game_menu_anonymous_16758d0(_QWORD, _QWORD);
 __int64 GameHr_1675d00(_QWORD);
-__int64 GameRoutine_1675e00(_QWORD);
+__int64 BgmEncountMenuItem_1675e00_rt(_QWORD);
 __int64 GameHr_80ca30(_QWORD);
 __int64 ListMenuItem_16734f0(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -46,9 +46,9 @@ __int64 BgmEncountMenuItem_UpCall(__int64 a1, char a2);
 __int64 BgmEncountMenuItem_DownCall(_QWORD* a1, char a2);
 __int64 BgmEncountMenuItem_Unknown70(__int64 a1);
 __int64 BgmEncountMenuItem_1675e00(__int64 a1);
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
-__int64 GameRoutine_16762b0_alt1(__int64, char,
-                                 _BYTE*) __asm__("game_menu_anonymous_16762b0");
+__int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
+__int64 game_menu_anonymous_16762b0_rt_alt1(__int64, char, _BYTE*) __asm__(
+    "game_menu_anonymous_16762b0");
 __int64 GameRoutine_1676790_alt1(__int64) __asm__("GameHr_1676790");
 __int64
 snd_data_getMuseumDataCount_alt1() __asm__("snd_data_getMuseumDataCount");
@@ -61,7 +61,8 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
 double ui_LayoutAccessor_GetPaneTranslate_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_GetPaneTranslate");
 float GameRoutine_1675fe0_alt1(_QWORD*) __asm__("GameHr_1675fe0");
-float GameRoutine_1676100_alt1(__int64) __asm__("game_menu_anonymous_1676100");
+float game_menu_anonymous_1676100_rt_alt1(__int64) __asm__(
+    "game_menu_anonymous_1676100");
 float ui_LayoutAccessor_SetPaneTranslate_alt1(
     __int64*, const char*,
     __int64) __asm__("ui_LayoutAccessor_SetPaneTranslate");
@@ -69,8 +70,8 @@ unsigned __int64 GameRoutine_1674ba0_alt1(__int64) __asm__("GameHr_1674ba0");
 unsigned __int8* snd_fnd_calcCrc32_alt1(unsigned __int8* result,
                                         int) __asm__("snd_fnd_calcCrc32");
 void* snd_data_getMuseumData_alt1(int) __asm__("snd_data_getMuseumData");
-void GameRoutine_1673c10_alt1(__int64*,
-                              char) __asm__("game_menu_anonymous_1673c10");
+void game_menu_anonymous_1673c10_rt_alt1(__int64*, char) __asm__(
+    "game_menu_anonymous_1673c10");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 __int64 game_159e7c0(_QWORD, _QWORD);
@@ -207,7 +208,7 @@ __int64 BgmEncountMenuItem_OnSelect(__int64 a1)
   else {
     GameHr_1675d00(v4);
   }
-  return GameRoutine_1675e00(a1);
+  return BgmEncountMenuItem_1675e00_rt(a1);
 }
 
 __int64 BgmEncountMenuItem_OnDeselect(__int64 a1)
@@ -250,7 +251,7 @@ __int64 BgmEncountMenuItem_OnDeselect(__int64 a1)
     if (v6 != 0) {
       v7 = v6;
       if (v4 != 0) {
-        GameRoutine_1572370_alt1(v4, 0);
+        ui_1572370_rt_alt1(v4, 0);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -260,7 +261,7 @@ __int64 BgmEncountMenuItem_OnDeselect(__int64 a1)
     }
     std___1___shared_weak_count___release_weak_alt1(v3);
   }
-  GameRoutine_1673c10_alt1((__int64*)a1, 0);
+  game_menu_anonymous_1673c10_rt_alt1((__int64*)a1, 0);
   v8 = *(_QWORD*)(a1 + 128);
   v24[0] = *(_QWORD*)(a1 + 120);
   v24[1] = v8;
@@ -324,7 +325,7 @@ __int64 BgmEncountMenuItem_OnDeselect(__int64 a1)
     v22 = "MID_Config_Sound_Default";
   }
 LABEL_35:
-  result = GameRoutine_16762b0_alt1((__int64)v25, 1, v22);
+  result = game_menu_anonymous_16762b0_rt_alt1((__int64)v25, 1, v22);
   if (v10 != 0) {
     return std___1___shared_weak_count___release_weak_alt1(v10);
   }
@@ -645,7 +646,7 @@ __int64 BgmEncountMenuItem_Unknown70(__int64 a1)
         if (v17 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v17 + 16), 1u,
                                     memory_order_relaxed);
-          v18 = GameRoutine_1676100_alt1((__int64)v46),
+          v18 = game_menu_anonymous_1676100_rt_alt1((__int64)v46),
           v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
           v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s2", "=w")),
           v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -661,7 +662,7 @@ __int64 BgmEncountMenuItem_Unknown70(__int64 a1)
                               PSEUDO_REGISTER(float, "s2", "=w"));
         }
         else {
-          v18 = GameRoutine_1676100_alt1((__int64)v46),
+          v18 = game_menu_anonymous_1676100_rt_alt1((__int64)v46),
           v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
           v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s2", "=w")),
           v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -829,7 +830,8 @@ __int64 BgmEncountMenuItem_Unknown70(__int64 a1)
           v42 = "MID_Config_Sound_Default";
         }
       LABEL_55:
-        result = GameRoutine_16762b0_alt1((__int64)v47, v29 != a1, v42),
+        result =
+            game_menu_anonymous_16762b0_rt_alt1((__int64)v47, v29 != a1, v42),
         v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
         v24 = COERCE_AS(__typeof__(v24), PSEUDO_REGISTER(float, "s2", "=w")),
         v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -900,14 +902,15 @@ __int64 BgmEncountMenuItem_1675e00(__int64 a1)
   if (v5 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 16), 1u,
                               memory_order_relaxed);
-    *(_BYTE*)(a1 + 192) = v4 < GameRoutine_1676100_alt1((__int64)v20);
+    *(_BYTE*)(a1 + 192) =
+        v4 < game_menu_anonymous_1676100_rt_alt1((__int64)v20);
     std___1___shared_weak_count___release_weak_alt1(v5);
     if (v2 == 0) {
       goto LABEL_6;
     }
     goto LABEL_5;
   }
-  *(_BYTE*)(a1 + 192) = v4 < GameRoutine_1676100_alt1((__int64)v20);
+  *(_BYTE*)(a1 + 192) = v4 < game_menu_anonymous_1676100_rt_alt1((__int64)v20);
   if (v2 != 0) {
   LABEL_5:
     std___1___shared_weak_count___release_weak_alt1(v2);
@@ -962,7 +965,7 @@ LABEL_6:
     v18 = "MID_Config_Sound_Default";
   }
 LABEL_30:
-  result = GameRoutine_16762b0_alt1((__int64)v22, 0, v18);
+  result = game_menu_anonymous_16762b0_rt_alt1((__int64)v22, 0, v18);
   if (v6 != 0) {
     return std___1___shared_weak_count___release_weak_alt1(v6);
   }

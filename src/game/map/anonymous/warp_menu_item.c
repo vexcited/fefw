@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 game_map_7ca370(_QWORD, _QWORD, _QWORD, __int64);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*msg_TagSelector_vtable[])();
@@ -66,7 +66,7 @@ __int64 WarpMenuItem_Unknown70(_BYTE* a1, __int64 a2)
           v7_.v9 = -65528;
           result = task_a4dbe0(v6, v5, 0, v7_.v7);
           if (result != 0 && (a1[96] & 1) == 0) {
-            result = GameRoutine_60a020(a2 + 8, result);
+            result = fw_text_String_Assign_terminated_text(a2 + 8, result);
             *(_BYTE*)(a2 + 76) = 1;
           }
         }

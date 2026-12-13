@@ -14,7 +14,7 @@ __int64 EffectConst_961260_alt1(__int64, _BYTE**, __int64,
                                 __n128) __asm__("EffectConst_961260");
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 GameHr_14a1240(_QWORD*, __int64, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_960f80(_QWORD);
 __int64 GameHr_962680(__int64, const char**);
 __int64 GameHr_966bd0(__int64);
@@ -91,7 +91,7 @@ _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj1EEEEENS_
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_9692a0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 EffectConst_965ec0_alt1(__int64 result) __asm__("EffectConst_965ec0");
 __int64 GameHr_14a1390(__int64*, char);
 __int64 GameHr_14a36c0(_QWORD*, __int64*, int*);
@@ -117,8 +117,8 @@ snd_playAt_ff5f0_alt1(PSEUDO_X8, __int64, __int64, __int64, __int64,
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 strstr_alt1(const char*, const char*) __asm__("strstr");
-__n128 GameRoutine_961090_alt1(__int128*, __int64, char,
-                               char) __asm__("game_templates_961090");
+__n128 game_templates_961090_rt_alt1(__int128*, __int64, char,
+                                     char) __asm__("game_templates_961090");
 extern char GameData_1a98e79_alt1[] __asm__("GameData_1a98e79");
 extern char GameData_1aa85d1_alt1[] __asm__("GameData_1aa85d1");
 extern char GameData_1ae59ad_alt1[] __asm__("GameData_1ae59ad");
@@ -500,7 +500,7 @@ void EffectConst_961740(__int64 a1, const char** a2, __int64 a3, char a4)
           else {
             v25 = 2;
           }
-          GameRoutine_961090_alt1(v29, a3, v25, 1);
+          game_templates_961090_rt_alt1(v29, a3, v25, 1);
           EffectConst_961260_alt1(a1, (_BYTE**)a2, (__int64)v29,
                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
         }
@@ -624,7 +624,7 @@ void EffectConst_9619a0(__int64 a1, const char** a2, __int64 a3, char a4)
           else {
             v25 = 2;
           }
-          GameRoutine_961090_alt1(v29, a3, v25, 0);
+          game_templates_961090_rt_alt1(v29, a3, v25, 0);
           EffectConst_961260_alt1(a1, (_BYTE**)a2, (__int64)v29,
                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
         }
@@ -1646,7 +1646,7 @@ __int64 EffectConst_963740(__int64 a1, __int64* a2, int a3, int a4)
                   PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if (result != 0) {
     v9 = result;
-    GameRoutine_60a020(result + 16, *a2),
+    fw_text_String_Assign_terminated_text(result + 16, *a2),
         v11 = COERCE_AS(__typeof__(v11),
                         PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
         v12 = COERCE_AS(__typeof__(v12),
@@ -2637,7 +2637,7 @@ void EffectConst_965ec0(__int64 a1)
             v10 = ((__int64)v3 - v8) >> 3;
             v11 = v10 + 1;
             if ((unsigned __int64)(v10 + 1) >> 61 != 0) {
-              GameRoutine_9692a0();
+              std_vector_throw_length_error();
             }
             v12 = v7 - v8;
             if (v12 >> 2 > v11) {

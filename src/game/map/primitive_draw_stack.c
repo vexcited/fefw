@@ -4,9 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD*
-GameRoutine_f533a0_alt1(_QWORD* result, _QWORD*, unsigned __int64, __int64,
-                        signed __int64) __asm__("PrimitiveDrawStack_f533a0");
+_QWORD* PrimitiveDrawStack_f533a0_rt_alt1(
+    _QWORD* result, _QWORD*, unsigned __int64, __int64,
+    signed __int64) __asm__("PrimitiveDrawStack_f533a0");
 __int64 gfxa_1994460(_QWORD);
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
 __int64 PrimitiveDrawManager_19935e0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -39,8 +39,8 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_f52800(void);
-void __attribute__((noreturn)) GameRoutine_f52820(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_f52800(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_f52820(void);
 void PrimitiveDrawStack_Destructor(_QWORD* a1);
 void PrimitiveDrawStack_f51430(__int64 a1, __int64 a2);
 __int64 game_map_PrimitiveDrawStack_EachDrawElementsMultiThread(_QWORD* a1,
@@ -83,10 +83,10 @@ __int64 memmove(_QWORD, _QWORD, _QWORD);
 _QWORD* PrimitiveDrawStack_f533a0_alt1(
     _QWORD* result, _QWORD*, unsigned __int64, __int64,
     signed __int64) __asm__("PrimitiveDrawStack_f533a0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-__int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
+__int64 plt_ZnwmRKSt9nothrow_t_alt1(unsigned __int64,
+                                    __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -94,12 +94,14 @@ __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_f52800_alt1() __asm__("GameRoutine_f52800");
+std_vector_throw_length_error_f52800_alt1() __asm__(
+    "std_vector_throw_length_error_f52800");
 void __attribute__((noreturn))
-GameRoutine_f52820_alt1() __asm__("GameRoutine_f52820");
+std_vector_throw_length_error_f52820_alt1() __asm__(
+    "std_vector_throw_length_error_f52820");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 _QWORD* fw_world_SwapCallables_alt1(_QWORD* result,
@@ -254,7 +256,7 @@ void PrimitiveDrawStack_f51430(__int64 a1, __int64 a2)
       v8 = v4 - v7;
       v9 = 1 - 0x5555555555555555LL * ((__int64)(v4 - v7) >> 4);
       if (v9 > 0x555555555555555LL) {
-        GameRoutine_f52820_alt1();
+        std_vector_throw_length_error_f52820_alt1();
       }
       v10 = fw_memory_g_heap_manager_ptr;
       v11 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v5 - v7) >> 4);
@@ -269,7 +271,7 @@ void PrimitiveDrawStack_f51430(__int64 a1, __int64 a2)
       }
       if (v12 != 0) {
         if (v12 > 0x555555555555555LL) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v13 = a2;
         v14 = fw_memory_HeapManager_Allocate_alt1(
@@ -801,7 +803,7 @@ __int64 PrimitiveDrawStack_f525a0(__int64* a1, __int64 a2)
   v4 = v3 - *a1;
   v5 = 0x6DB6DB6DB6DB6DB7LL * (v4 >> 4) + 1;
   if (v5 > 0x249249249249249LL) {
-    GameRoutine_f52800_alt1();
+    std_vector_throw_length_error_f52800_alt1();
   }
   v8 = fw_memory_g_heap_manager_ptr;
   if (0xDB6DB6DB6DB6DB6ELL * ((a1[2] - v2) >> 4) > v5) {
@@ -816,7 +818,7 @@ __int64 PrimitiveDrawStack_f525a0(__int64* a1, __int64 a2)
   }
   if (v9 != 0) {
     if (v9 > 0x249249249249249LL) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v10 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 112 * v9, 16, 0);
@@ -964,7 +966,7 @@ __int64 game_map_PrimitiveDrawStack_EachDrawElementsMultiThread_lambda0_Invoke(
         v12 = *(_QWORD*)(*(_QWORD*)(v5 + 32) + 32LL);
         if (v12 == 0) {
         LABEL_37:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         result =
             (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v12 + 48LL))(v12, v8);
@@ -1112,7 +1114,7 @@ LABEL_18:
     v14 = 0xAAAAAAAAAAAAAAABLL * ((v6 - v7) >> 4);
     v15 = GameData_212c060;
     while (1) {
-      v16 = GameRoutine_1a09d20_alt1(48 * v14, v15);
+      v16 = plt_ZnwmRKSt9nothrow_t_alt1(48 * v14, v15);
       if (v16 != 0) {
         break;
       }
@@ -1185,7 +1187,7 @@ LABEL_18:
       v29 = 0xAAAAAAAAAAAAAAABLL * ((v21 - v22) >> 4);
       v30 = GameData_212c060;
       while (1) {
-        v31 = GameRoutine_1a09d20_alt1(48 * v29, v30);
+        v31 = plt_ZnwmRKSt9nothrow_t_alt1(48 * v29, v30);
         if (v31 != 0) {
           break;
         }

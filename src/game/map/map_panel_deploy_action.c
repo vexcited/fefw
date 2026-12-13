@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_f256b0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD);
+__attribute__((swiftcall)) void DeployData_f256b0_rt(PSEUDO_X8, _QWORD, _QWORD,
+                                                     _QWORD, _QWORD);
 __int64 GameHr_1049ba0(_QWORD, _QWORD);
 __int64 GameHr_845840(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_f097d0(__int64);
+__int64 MapDrawManager_f097d0(__int64);
 __int64 MassMeshGroup_f16a70(_QWORD);
-__int64 GameHr_f25920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 DeployData_f25920_hr(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MassMeshData_Destructor(_QWORD);
 __int64 MapDrawTargetSelectInfo_Destructor(_QWORD);
 __int64 MassMeshData_f44c80(_QWORD);
@@ -26,7 +26,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212cfd0[8];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 MapPanelDeployAction_Unknown3_alt1(__int64 a1) __asm__(
     "MapPanelDeployAction_Unknown3");
 __int64 MapPanelDeployAction_Destructor(_QWORD* a1);
@@ -37,8 +37,8 @@ __int64* GameHr_fbb8a0(unsigned int, unsigned int, __int64);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 GameRoutine_845840_alt1(_QWORD*, __int16,
                                 __int16) __asm__("GameHr_845840");
-__int64 GameRoutine_f25920_alt1(__int64, int, int, unsigned int,
-                                __int16) __asm__("GameHr_f25920");
+__int64 DeployData_f25920_rt_alt1(__int64, int, int, unsigned int,
+                                  __int16) __asm__("DeployData_f25920_hr");
 __int64 MapPanelDeployAction_1049ba0(__int64, __int64);
 __int64 MassMeshData_f445e0(__int64, int, unsigned int, unsigned int, char,
                             char, __int64, char);
@@ -52,10 +52,10 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 void MassMeshData_f44f60(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_74e1f0_alt1() __asm__("GameRoutine_74e1f0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapPanelDeployAction_Unknown3(__int64 a1);
@@ -371,7 +371,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
                       v63 = (v62 >> 2) + 1;
                       if (v63 >> 62 != 0) {
                       LABEL_185:
-                        GameRoutine_74e1f0_alt1(),
+                        std_vector_throw_length_error_alt1(),
                             v40 = COERCE_AS(__typeof__(v40),
                                             PSEUDO_REGISTER(unsigned long long,
                                                             "x1", "=r")),
@@ -393,7 +393,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
                       }
                       if (v64 >> 62 != 0) {
                       LABEL_184:
-                        GameRoutine_60a210_alt1(),
+                        std_throw_bad_array_new_length_alt1(),
                             v40 = COERCE_AS(__typeof__(v40),
                                             PSEUDO_REGISTER(unsigned long long,
                                                             "x1", "=r")),
@@ -975,7 +975,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
         v29 = *(_QWORD*)(*v3 + 248);
         v30 = *(_QWORD*)(*v3 + 256);
         while (v29 != v30) {
-          v46 = GameHr_f097d0(*v3),
+          v46 = MapDrawManager_f097d0(*v3),
           v40 = COERCE_AS(__typeof__(v40),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v42 = COERCE_AS(__typeof__(v42),
@@ -1006,7 +1006,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
             v34 = *v3;
             v35 = *v32;
             v36 = v32[1];
-            v37 = GameHr_f097d0(*v3),
+            v37 = MapDrawManager_f097d0(*v3),
             v40 = COERCE_AS(__typeof__(v40),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v42 = COERCE_AS(__typeof__(v42),
@@ -1017,7 +1017,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
                 ((*(_DWORD*)(v34 + 4408 + 4LL * ((int)(v35 + 32 * v36) >> 5)) >>
                   v35) &
                  1) == 0) {
-              v38 = GameRoutine_f25920_alt1(v33 + 127472, v35, v36, 0, 0),
+              v38 = DeployData_f25920_rt_alt1(v33 + 127472, v35, v36, 0, 0),
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v42 = COERCE_AS(__typeof__(v42),
@@ -1038,7 +1038,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
                 v39 = (v40 & 0xFFFFFFFE) == 2;
               }
-              v41 = GameRoutine_f25920_alt1(v33 + 127472, v35, v36, 1u, 0),
+              v41 = DeployData_f25920_rt_alt1(v33 + 127472, v35, v36, 1u, 0),
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v42 = COERCE_AS(__typeof__(v42),
@@ -1069,7 +1069,7 @@ void MapPanelDeployAction_Unknown3(__int64 a1)
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
                 }
               }
-              v43 = GameRoutine_f25920_alt1(v33 + 127472, v35, v36, 2u, 0),
+              v43 = DeployData_f25920_rt_alt1(v33 + 127472, v35, v36, 2u, 0),
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v42 = COERCE_AS(__typeof__(v42),

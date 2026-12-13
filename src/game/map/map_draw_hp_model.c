@@ -60,8 +60,8 @@ float powf(float, float);
 int __cxa_guard_acquire(__int64);
 long double GameHr_f0dfe0(__int64, __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_740050();
-void __attribute__((noreturn)) GameRoutine_f816d0();
+void __attribute__((noreturn)) std_vector_throw_length_error_740050();
+void __attribute__((noreturn)) std_vector_throw_length_error_f816d0();
 void __cxa_guard_release(__int64);
 void MapDrawHpModel_Unknown2(_BYTE* a1);
 
@@ -447,7 +447,7 @@ LABEL_51:
   v27 = v26 + 1;
   if ((unsigned __int64)(v26 + 1) >> 61 != 0) {
   LABEL_231:
-    GameRoutine_740050(),
+    std_vector_throw_length_error_740050(),
         v86 = COERCE_AS(__typeof__(v86), PSEUDO_REGISTER(float, "s0", "=w"));
   }
   if ((__int64)(v9 - v24) >> 2 > v27) {
@@ -571,7 +571,7 @@ LABEL_64:
           v54 = ((__int64)v49 - v52) >> 4;
           v55 = v54 + 1;
           if ((unsigned __int64)(v54 + 1) >> 60 != 0) {
-            GameRoutine_f816d0(),
+            std_vector_throw_length_error_f816d0(),
                 v86 = COERCE_AS(__typeof__(v86),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
           }

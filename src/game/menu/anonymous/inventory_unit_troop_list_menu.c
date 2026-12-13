@@ -5,7 +5,7 @@
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameHr_17aad00(_QWORD, __int64);
 __int64 llvm_libcxx_21_libcxx_include___functional_17b1f70(__int64, __int64);
-__int64 GameRoutine_17b6720(_QWORD, _QWORD, _QWORD);
+__int64 InventoryUnitTroopListMenu_17b6720_rt(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -72,7 +72,7 @@ game_menu_anonymous_InventoryUnitTroopListMenu_CreateSubMenu_closure_Invoke_17b6
 __int64
 game_menu_anonymous_InventoryUnitTroopListMenu_CreateSubMenu_closure_Invoke_17b6f10(
     __int64 result, __int64 a2, _BYTE* a3);
-_QWORD* GameRoutine_654050_alt1(_QWORD* result, _QWORD*) __asm__(
+_QWORD* std_function_value_func_swap_alt1(_QWORD* result, _QWORD*) __asm__(
     "_ZNSt3__110__function12__value_"
     "funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_");
 _QWORD* game_menu_UnitTroopListMenu_ApplyChangeUnit(_QWORD* result);
@@ -82,11 +82,12 @@ __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
 __int64 game_menu_BasicMenu_Unknown96_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown96");
-bool GameRoutine_17b6720_alt1(_QWORD*, __int64,
-                              char) __asm__("GameRoutine_17b6720");
-void GameRoutine_17b1f70_alt1(__int64, __int64) __asm__(
-    "llvm_libcxx_21_libcxx_include___functional_17b1f70");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+bool InventoryUnitTroopListMenu_17b6720_rt_alt1(_QWORD*, __int64, char) __asm__(
+    "InventoryUnitTroopListMenu_17b6720_rt");
+void llvm_libcxx_21_libcxx_include_functional_17b1f70_alt1(
+    __int64,
+    __int64) __asm__("llvm_libcxx_21_libcxx_include___functional_17b1f70");
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 _QWORD* InventoryUnitTroopListMenu_17b5ac0(_QWORD* a1);
 unsigned __int8 InventoryUnitTroopListMenu_17b5f20_alt2(_QWORD* a1);
@@ -103,11 +104,11 @@ void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void InventoryUnitTroopListMenu_DeletingDestructor(_QWORD* a1);
 bool InventoryUnitTroopListMenu_17b6720(_QWORD* a1, __int64 a2, char a3);
-_QWORD* GameRoutine_654050_alt2(_QWORD* result, _QWORD*);
+_QWORD* std_function_value_func_swap_alt2(_QWORD* result, _QWORD*);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
 __int64 game_IsVibrationEnabled_alt2(_BYTE*);
-void __attribute__((noreturn)) GameRoutine_60a310_alt2();
+void __attribute__((noreturn)) std_throw_bad_function_call_alt2();
 __int64 InventoryUnitTroopListMenu_17b5f20(_QWORD* a1);
 
 void InventoryUnitTroopListMenu_DeletingDestructor(_QWORD* a1)
@@ -299,7 +300,7 @@ _QWORD* InventoryUnitTroopListMenu_17b5ac0(_QWORD* a1)
       }
       v20 = v15;
       if (v18_.v19 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v6 = COERCE_AS(__typeof__(v6),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v7 = COERCE_AS(__typeof__(v7),
@@ -472,7 +473,7 @@ __int64 InventoryUnitTroopListMenu_17b5cb0(_QWORD* a1)
       return 9;
     }
   }
-  else if ((GameRoutine_17b6720(a1, v4, 0) & 1) != 0) {
+  else if ((InventoryUnitTroopListMenu_17b6720_rt(a1, v4, 0) & 1) != 0) {
     return 10;
   }
   else {
@@ -543,7 +544,7 @@ __int64 InventoryUnitTroopListMenu_17b5f20(_QWORD* a1)
         v23_.v23[0] = v7;
         if (v25_.v26 == nullptr) {
         LABEL_59:
-          GameRoutine_60a310_alt2();
+          std_throw_bad_function_call_alt2();
         }
         if (((*(__int64 (**)(__int64, __int64))(*v25_.v26 + 48LL))(
                  (__int64)v25_.v26, (__int64)v23_.v23) &
@@ -651,7 +652,7 @@ LABEL_45:
     v23_.v24 = v23_.v23;
     v25_.v26 = v25_.v25;
     v25_.v25[0] = GameData_20d7840;
-    GameRoutine_654050_alt2(v25_.v25, a1 + 36);
+    std_function_value_func_swap_alt2(v25_.v25, a1 + 36);
     if (v25_.v26 == v25_.v25) {
       v21 = 32;
     LABEL_51:
@@ -701,7 +702,7 @@ __int64 InventoryUnitTroopListMenu_17b6290(__int64 a1)
   if (v1 == 0) {
     v1 = a1;
   }
-  GameRoutine_17b1f70_alt1(v1, (__int64)v5_.v5),
+  llvm_libcxx_21_libcxx_include_functional_17b1f70_alt1(v1, (__int64)v5_.v5),
       v2 = COERCE_AS(__typeof__(v2),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v5_.v6 == v5_.v5) {
@@ -948,7 +949,7 @@ bool InventoryUnitTroopListMenu_17b6720(_QWORD* a1, __int64 a2, char a3)
         if (v14 != 0) {
           v21_.v21[0] = v14;
           if (v26_.v27 == nullptr) {
-            GameRoutine_60a310_alt1();
+            std_throw_bad_function_call_alt1();
           }
           if (((*(__int64 (**)(_QWORD*, _QWORD*))(*v26_.v27 + 48LL))(v26_.v27,
                                                                      v21_.v21) &
@@ -1083,7 +1084,7 @@ game_menu_anonymous_InventoryUnitTroopListMenu_CreateSubMenu_closure_Invoke_17b6
       }
       v17 = v11;
       if (v15_.v16 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       v12 = (*(__int64 (**)(_QWORD*, __int64*))(*v15_.v16 + 48LL))(v15_.v16,
                                                                    &v17);

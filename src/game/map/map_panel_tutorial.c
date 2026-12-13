@@ -71,7 +71,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void snd_Fade_Fade_10c910(__int64, int);
 void MapPanelTutorial_Unknown4(_QWORD* a1);
-void GameRoutine_f4c840_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f4c840m");
+void GameMapDestroy_f4c840_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f4c840m");
 void MapPanelTutorial_DeletingDestructor(__int64 a1);
 
 void MapPanelTutorial_Unknown3(__int64 a1)
@@ -1083,7 +1083,7 @@ void MapPanelTutorial_DeletingDestructor(__int64 a1)
   __int64 v2;
 
   *(_QWORD*)a1 = game_map_MapPanelTutorial_vtable;
-  GameRoutine_f4c840_alt1(*(_QWORD**)(a1 + 24));
+  GameMapDestroy_f4c840_alt1(*(_QWORD**)(a1 + 24));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

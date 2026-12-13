@@ -28,7 +28,7 @@ __int64 game_gameui_1590740(__int64*, int, int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 GameData_21c9608;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_740050();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_menu_anonymous_ProcCmdBtlEquipUnitSelectMenu_CreateBind_closure_Invoke(
     __int64 a1, __int64* a2);
@@ -253,7 +253,7 @@ void game_menu_anonymous_ProcCmdBtlEquipUnitSelectMenu_CreateBind_closure_Invoke
         v9 = (v6 - (char*)v21_.v21) >> 3;
         v10 = v9 + 1;
         if ((unsigned __int64)(v9 + 1) >> 61 != 0) {
-          GameRoutine_740050();
+          std_vector_throw_length_error();
         }
         v11 = v21_.v23 - (_QWORD)v21_.v21;
         if ((__int64)(v21_.v23 - (_QWORD)v21_.v21) >> 2 > v10) {

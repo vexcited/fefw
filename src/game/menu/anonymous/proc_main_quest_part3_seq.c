@@ -22,13 +22,13 @@ extern __int64 (*game_menu_anonymous_ProcNextSeq_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcMainQuestPart3Seq_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcMainQuestPart3Seq_DeletingDestructor");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcMainQuestPart3Seq_DeletingDestructor(__int64 a1);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -98,7 +98,7 @@ LABEL_16:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v9 = 56;
@@ -206,7 +206,8 @@ __attribute__((swiftcall)) void ProcMainQuestPart3Seq_Unknown19(PSEUDO_X8 x8_,
                 *(_QWORD**)(game_GameModeData_instance_ + 48),
                 (unsigned __int64*)&v16_.v16)) != 0 &&
            *(_DWORD*)(v5 + 32) != 0 && (*(_BYTE*)(a1 + 248) & 1) != 0 ||
-       (GameRoutine_60a020((__int64)v15, "MID_NextSelect_Main_HellGatePeriod"),
+       (fw_text_String_Assign_terminated_text(
+            (__int64)v15, "MID_NextSelect_Main_HellGatePeriod"),
         (v15[0] & 1) == 0) ||
        (v4 = (const char*)v15[2], v15[2] != 0)) &&
       *v4 != 0) {

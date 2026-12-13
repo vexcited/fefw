@@ -88,8 +88,8 @@ __int64 game_map_7b0700();
 __int64 GameHr_7b11a0();
 __int64 GameHr_7b11b0();
 __int64 game_map_7b1220();
-__int64 GameHr_7b13d0();
-__int64 GameHr_7b18a0();
+__int64 ProcMapSeqBattle_7b13d0();
+__int64 ProcMapSeqBattle_7b18a0();
 __int64 GameHr_7b1f30();
 __int64 GameHr_7b20c0();
 __int64 GameHr_7b2860();
@@ -1428,7 +1428,7 @@ float Unit_6c7fa0(__int64, _OWORD*);
 void GameHr_821a20();
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
-void __attribute__((noreturn)) GameRoutine_688200(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 int* game_map_BattleUtil_GetFactorSkill(__int64 a1);
 __int64 BattleUtil_7a9320(int a1);
 __int64 game_map_BattleUtil_GetHealPower(__int64 result, __int64 a2,
@@ -3902,7 +3902,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d6370 = 13;
     GameData_21d7db0 = 13;
     GameData_21d6980 = (__int64)GameHr_7afdf0;
-    GameData_21d6e80 = (__int64)GameHr_7b13d0;
+    GameData_21d6e80 = (__int64)ProcMapSeqBattle_7b13d0;
     GameData_21d6ec0 = (__int64)ProcMapSeqBattle_7b1520;
     GameData_21d7dc0 = (__int64)_Z15GameStub_7b4550v;
     GameData_21d6f40 = (__int64)ProcMapSeqBattle_7b16f0;
@@ -4550,7 +4550,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
     GameData_21d7630 = 12;
     GameData_21d7100 = (__int64)game_map_anonymous_ProcMapSeqBattle_RushEnd;
     GameData_21d7080 = (__int64)game_map_anonymous_ProcMapSeqBattle_RushCommit;
-    GameData_21d7040 = (__int64)GameHr_7b18a0;
+    GameData_21d7040 = (__int64)ProcMapSeqBattle_7b18a0;
     GameData_21d6fd0 = 11;
     GameData_21d7f70 = 13;
     GameData_21d7f80 = (__int64)GameHr_7b4a20;
@@ -5096,7 +5096,7 @@ __int64 BattleUtil_7ac940(__int64 a1, __int64 a2)
   if (v15 > v12 >> 3) {
     if ((v15 & 0x80000000) != 0) {
     LABEL_61:
-      GameRoutine_688200();
+      std_vector_throw_length_error();
     }
     v16 = *(_QWORD*)(v5 + 23016) - v11;
     v17 = fw_memory_HeapManager_Allocate(*v4, 8 * v15, 16, 0);

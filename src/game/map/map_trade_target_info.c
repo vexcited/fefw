@@ -26,14 +26,14 @@ __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64 game_gameui_MenuAnimator_instance_;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874500(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 MapTradeTargetInfo_Unknown57(__int64 a1, __int64* a2);
 __int64 MapTradeTargetInfo_Unknown84_alt1(__int64 a1) __asm__(
     "MapTradeTargetInfo_Unknown84");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
+__int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -58,10 +58,10 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -102,7 +102,7 @@ __int64 MapTradeTargetInfo_Unknown57(__int64 a1, __int64* a2)
     v10 = (signed __int64)v7 - *a2;
     v11 = (v10 >> 3) + 1;
     if (v11 >> 61 != 0) {
-      GameRoutine_874500_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v12 = v6 - v9;
     v13 = fw_memory_g_heap_manager_ptr;
@@ -117,7 +117,7 @@ __int64 MapTradeTargetInfo_Unknown57(__int64 a1, __int64* a2)
     }
     if (v14 != 0) {
       if (v14 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v15 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v14, 16, 0);
@@ -207,7 +207,7 @@ __int64 MapTradeTargetInfo_Unknown84(__int64* a1)
       v10 = std___1___shared_weak_count_lock_alt1(v5);
       if (v10 != 0) {
         v11 = v10;
-        GameRoutine_1572370_alt1((__int64)v6, 0);
+        ui_1572370_rt_alt1((__int64)v6, 0);
         if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);

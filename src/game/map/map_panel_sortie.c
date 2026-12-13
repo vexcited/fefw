@@ -20,7 +20,7 @@ _DWORD** game_map_MapPanelSortie_UpdateSortie_lambda1_Invoke(_DWORD** result,
 _QWORD* MapPanelSortie_fa4540_alt1(_QWORD* a1,
                                    _QWORD* a2) __asm__("MapPanelSortie_fa4540");
 __attribute__((swiftcall)) void game_fcb000(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_fa3d40_alt1(__int64***, __int64) __asm__("game_map_fa3d40");
+__int64 game_map_fa3d40_rt_alt1(__int64***, __int64) __asm__("game_map_fa3d40");
 __int64 PrimitiveDrawStack_f51430(__int64 result, __int64);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -59,7 +59,7 @@ __int64* GameRoutine_64dfe0_alt1(__int64* result,
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 game_map_fa3d40(__int64**, __int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_fa4400_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_fa4400m");
+void GameMapDestroy_fa4400_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_fa4400m");
 void PrimitiveDrawStack_f51430_alt1(__int64, __int64) __asm__(
     "PrimitiveDrawStack_f51430");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -1238,10 +1238,10 @@ void MapPanelSortie_DeletingDestructor(__int64 a1)
   __int64 v2;
 
   *(_QWORD*)a1 = game_map_MapPanelSortie_vtable;
-  GameRoutine_fa4400_alt1(*(_QWORD**)(a1 + 96));
-  GameRoutine_fa4400_alt1(*(_QWORD**)(a1 + 72));
-  GameRoutine_fa4400_alt1(*(_QWORD**)(a1 + 48));
-  GameRoutine_fa4400_alt1(*(_QWORD**)(a1 + 24));
+  GameMapDestroy_fa4400_alt1(*(_QWORD**)(a1 + 96));
+  GameMapDestroy_fa4400_alt1(*(_QWORD**)(a1 + 72));
+  GameMapDestroy_fa4400_alt1(*(_QWORD**)(a1 + 48));
+  GameMapDestroy_fa4400_alt1(*(_QWORD**)(a1 + 24));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

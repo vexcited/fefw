@@ -15,10 +15,11 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
-__n128 GameRoutine_734a80(_QWORD, _QWORD);
+__n128 Cursor_734a80_rt(_QWORD, _QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
-bool GameRoutine_731b80(_QWORD*, __int64, double, double, double, long double,
-                        long double, long double, long double, long double);
+bool game_map_Cursor_Impl_Tick_731b80(_QWORD*, __int64, double, double, double,
+                                      long double, long double, long double,
+                                      long double, long double);
 extern __int64 GameData_21cd0f0;
 extern __int64 GameData_21cd140;
 extern __int64 fw_memory_g_heap_manager;
@@ -37,8 +38,7 @@ void Cursor_7317c0(__int64 a1);
 bool Cursor_7339d0(__int64 a1, double a2, double a3, double a4, long double a5,
                    long double a6, long double a7, long double a8,
                    long double a9);
-__int64 GameRoutine_734a80_alt1(__int64,
-                                __int64*) __asm__("GameRoutine_734a80");
+__int64 Cursor_734a80_rt_alt1(__int64, __int64*) __asm__("Cursor_734a80_rt");
 float Cursor_7340d0(_DWORD* a1, _DWORD* a2, _DWORD* a3);
 float Cursor_734120(int a1, int a2, float a3, float a4, float a5, float a6);
 __int64 game_map_Cursor_Impl_Tick_closure_Invoke(__int64 a1, int* a2, int* a3,
@@ -130,14 +130,14 @@ void Cursor_730b20(__int64 a1, int a2, int a3)
   *(_DWORD*)(v3 + 8) = (int)v5 - 256;
   *(_DWORD*)(v3 + 12) = (int)v6 - 256;
   v17 = v4;
-  GameRoutine_734a80(v3 + 16, &v17);
+  Cursor_734a80_rt(v3 + 16, &v17);
   DWORD1(v7) = 0;
   DWORD3(v7) = 0;
   *(float*)&v7 = (float)((float)((float)(int)v5 * 5.0f) + 2.5f) + -1280.0f;
   *((float*)&v7 + 2) =
       (float)((float)((float)(int)v6 * 5.0f) + 2.5f) + -1280.0f;
   v16 = v7;
-  GameRoutine_734a80(v3 + 80, &v16);
+  Cursor_734a80_rt(v3 + 80, &v16);
   *(_DWORD*)(v3 + 172) = 0;
   *(_QWORD*)(v3 + 176) = 0;
   v8 = GameData_21cd0f0;
@@ -204,14 +204,14 @@ void Cursor_730cb0(__int64 a1, char* a2)
   *(_DWORD*)(v3 + 8) = (int)v5 - 256;
   *(_DWORD*)(v3 + 12) = (int)v6 - 256;
   v17 = v4;
-  GameRoutine_734a80(v3 + 16, &v17);
+  Cursor_734a80_rt(v3 + 16, &v17);
   DWORD1(v7) = 0;
   DWORD3(v7) = 0;
   *(float*)&v7 = (float)((float)((float)(int)v5 * 5.0f) + 2.5f) + -1280.0f;
   *((float*)&v7 + 2) =
       (float)((float)((float)(int)v6 * 5.0f) + 2.5f) + -1280.0f;
   v16 = v7;
-  GameRoutine_734a80(v3 + 80, &v16);
+  Cursor_734a80_rt(v3 + 80, &v16);
   *(_DWORD*)(v3 + 172) = 0;
   *(_QWORD*)(v3 + 176) = 0;
   v8 = GameData_21cd0f0;
@@ -865,11 +865,11 @@ void Cursor_7317c0(__int64 a1)
     v4 = *(_QWORD*)(v3 + 40);
     v24[0] = *(_QWORD*)(v3 + 32);
     v24[1] = v4;
-    GameRoutine_734a80(a1 + 80, v24);
+    Cursor_734a80_rt(a1 + 80, v24);
     v5 = *(_QWORD*)(v3 + 24);
     v23[0] = *(_QWORD*)(v3 + 16);
     v23[1] = v5;
-    GameRoutine_734a80(a1 + 16, v23);
+    Cursor_734a80_rt(a1 + 16, v23);
     *(_DWORD*)(a1 + 144) = *(_DWORD*)(v3 + 48);
     *(_DWORD*)(a1 + 148) = *(_DWORD*)(v3 + 52);
     v6 = *(_OWORD*)(a1 + 144);
@@ -2849,8 +2849,8 @@ bool Cursor_7339d0(__int64 a1, double a2, double a3, double a4, long double a5,
   } v11_;
   _BYTE v12[200];
 
-  v9 = GameRoutine_731b80(*(_QWORD**)(a1 + 48), 0, a2, a3, a4, a5, a6, a7, a8,
-                          a9);
+  v9 = game_map_Cursor_Impl_Tick_731b80(*(_QWORD**)(a1 + 48), 0, a2, a3, a4, a5,
+                                        a6, a7, a8, a9);
   if (v9) {
     snd_Fade_Fade_10c830(v12, 0.0);
     snd_play_ff2d0((void*)(&v11_.v11), "SE_SYS_Cursor_M", "SE_SYS_Cursor_M",
@@ -3697,7 +3697,7 @@ __int64 game_map_Cursor_Impl_Tick_closure_Invoke(__int64 a1, int* a2, int* a3,
   DWORD3(v10) = 0;
   v15 = v10;
   v14 = v10;
-  result = GameRoutine_734a80_alt1(v4 + 16, (__int64*)&v14);
+  result = Cursor_734a80_rt_alt1(v4 + 16, (__int64*)&v14);
   if (v8 != 0 && (v12 = *(_QWORD*)(a1 + 16)) != 0) {
     v13 = *(_DWORD*)(v12 + 592);
   }

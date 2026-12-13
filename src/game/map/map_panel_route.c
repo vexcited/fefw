@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f1cba0(_QWORD);
+__int64 MapPanelRoute_f1cba0_rt(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_map_MapPanelRoute_vtable[])();
@@ -1430,7 +1430,7 @@ __int64 MapPanelRoute_Destructor(_QWORD* a1)
     std___1___shared_weak_count___release_weak(v1);
     a1 = v2;
   }
-  return GameRoutine_f1cba0(a1[3]);
+  return MapPanelRoute_f1cba0_rt(a1[3]);
 }
 
 __int64 MapPanelRoute_DeletingDestructor(_QWORD* a1)
@@ -1445,7 +1445,7 @@ __int64 MapPanelRoute_DeletingDestructor(_QWORD* a1)
     (*(void (**)(__int64))(*(_QWORD*)v1 + 16LL))(v1);
     std___1___shared_weak_count___release_weak(v1);
   }
-  GameRoutine_f1cba0(a1[3]);
+  MapPanelRoute_f1cba0_rt(a1[3]);
   v3 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v3 = 56;

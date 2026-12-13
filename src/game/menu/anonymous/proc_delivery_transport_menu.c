@@ -43,7 +43,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-__n128 GameRoutine_171fd50(__int64);
+__n128 ProcDeliveryTransportMenu_171fd50_rt(__int64);
 extern __int64 (*GameData_20b0a70[])();
 extern __int64 (*GameData_20b0af0[])();
 void game_gameui_15999a0(__int64*, int, int, __int64**);
@@ -61,7 +61,8 @@ extern __int64 (*GameData_20b09f0[])();
 extern __int64* GameData_212e008[9];
 extern __int64 GameData_20b0948;
 __int64 game_menu_anonymous_ProcDeliveryTransportMenu_ACall(__int64* a1);
-__int64 GameRoutine_171fd50_alt1(__int64) __asm__("GameRoutine_171fd50");
+__int64 ProcDeliveryTransportMenu_171fd50_rt_alt1(__int64) __asm__(
+    "ProcDeliveryTransportMenu_171fd50_rt");
 __int64 game_gameui_15999a0_alt1(__int64*, int, int,
                                  __int64**) __asm__("game_gameui_15999a0");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
@@ -158,7 +159,7 @@ __int64 ProcDeliveryTransportMenu_Unknown85(__int64* a1)
     nn_mem_StandardAllocator_Free_alt1(*(_QWORD*)v3 + v13, (__int64)v8);
   }
 LABEL_17:
-  GameRoutine_171fd50_alt1((__int64)a1);
+  ProcDeliveryTransportMenu_171fd50_rt_alt1((__int64)a1);
   return ui_LayoutAccessor_SetPaneVisible_alt1((__int64)(a1 + 106),
                                                "L_EquipPool/L_Num", 0);
 }
@@ -235,7 +236,7 @@ __int64 game_menu_anonymous_ProcDeliveryTransportMenu_ACall(__int64* a1)
     v32_.v33 = v4 | 0x100000000LL;
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         a1 + 135, &v32_.v32);
-    GameRoutine_171fd50((__int64)a1);
+    ProcDeliveryTransportMenu_171fd50_rt((__int64)a1);
     v15 = a1[133];
     if (v15 != 0) {
       v16 = *(unsigned __int8*)(*(_QWORD*)v15 + 368LL);
@@ -355,7 +356,7 @@ __int64 game_menu_anonymous_ProcDeliveryTransportMenu_ACall(__int64* a1)
     memmove(v10, v10 + 16, v11 - (v10 + 16));
   }
   a1[136] = v10 + v14;
-  GameRoutine_171fd50((__int64)a1);
+  ProcDeliveryTransportMenu_171fd50_rt((__int64)a1);
   return 0;
 }
 

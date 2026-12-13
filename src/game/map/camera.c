@@ -52,7 +52,7 @@ extern __int64 GameData_212d0b8[5];
 extern __int64* GameData_212d1d0[4];
 float game_7c2010(void);
 __int64 Camera_7be4c0(__int64 a1, __int64 a2);
-__int64 GameRoutine_7c23c0(_QWORD);
+__int64 Camera_7c23c0_rt(_QWORD);
 extern __int64 GameData_21c9648;
 __int64 game_map_Camera_Impl_Impl_closure0_Invoke(__int64 a1, char* a2);
 __int64 game_map_Camera_Impl_Impl_closure_Invoke_7c25a0(__int64 result,
@@ -64,7 +64,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 Camera_7bfd40(_QWORD, _QWORD, float);
 __int64 Camera_7c23c0_alt1(_QWORD) __asm__("Camera_7c23c0");
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
-__int64 GameRoutine_7c2a10_alt1(__int64) __asm__(
+__int64 llvm_libcxx_21_libcxx_include_functional_7c2a10_alt1(__int64) __asm__(
     "llvm_libcxx_21_libcxx_include___functional_7c2a10");
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -1490,7 +1490,7 @@ LABEL_52:
       }
     }
   }
-  return GameRoutine_7c2a10_alt1(a1);
+  return llvm_libcxx_21_libcxx_include_functional_7c2a10_alt1(a1);
 }
 
 __int64 Camera_7bfc60(__int64 a1, __int128* a2)
@@ -2812,7 +2812,7 @@ __int64 game_map_Camera_Impl_Impl_closure0_Invoke(__int64 a1, char* a2)
   result = *(_QWORD*)(a1 + 8);
   *(_BYTE*)(result + 480) = (*a2 & 1) == 0;
   if ((v2 & 1) != 0) {
-    return GameRoutine_7c23c0(result);
+    return Camera_7c23c0_rt(result);
   }
   return result;
 }

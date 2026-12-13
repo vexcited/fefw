@@ -39,7 +39,7 @@ extern __int64* game_g_empty_item_ptr;
 float game_map_7c05a0(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5a20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 VTarget_778140(__int64 a1, __int64 a2, char a3, __int64 a4);
 __int64 VTarget_778500(__int64 a1);
 __int64 game_map_VTarget_Enumerate(__int64 a1, long double a2);
@@ -66,10 +66,10 @@ __int64 game_map_VTarget_EnumerateSubTarget_lambda0_Invoke_787a80(__int64 a1,
 __int64 game_map_VTarget_EnumerateSubTarget_lambda0_Invoke_787bd0(__int64 a1,
                                                                   __int64 a2);
 __int64* game_UnitPool_Get_alt2(_BYTE*) __asm__("game_UnitPool_Get");
-void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
-void GameRoutine_a17d20_alt1(int*, int*, __int64*, __int64,
+void game_map_a17d20_rt_alt1(int*, int*, __int64*, __int64,
                              char) __asm__("game_map_a17d20");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -1697,7 +1697,7 @@ __int64 VTarget_779940(_DWORD* a1, __int64 a2)
               v13 = v12 + 1;
               if ((unsigned __int64)(v12 + 1) >> 62 != 0) {
               LABEL_88:
-                GameRoutine_6e5a20(result);
+                std_vector_throw_length_error(result);
               }
               if ((__int64)(v8 - (_QWORD)v6) >> 1 > v13) {
                 v13 = (__int64)(v8 - (_QWORD)v6) >> 1;
@@ -1959,7 +1959,7 @@ __int64 VTarget_779e40(_DWORD* a1, __int64 a2)
           v12 = (v9 - v7) >> 2;
           v13 = v12 + 1;
           if ((unsigned __int64)(v12 + 1) >> 62 != 0) {
-            GameRoutine_6e5a20(result);
+            std_vector_throw_length_error(result);
           }
           if ((__int64)(v8 - (_QWORD)v7) >> 1 > v13) {
             v13 = (__int64)(v8 - (_QWORD)v7) >> 1;
@@ -2106,7 +2106,7 @@ __int64 VTarget_77a0c0(__int64 a1, unsigned int a2, char a3, char a4)
   v27_.v27 = nullptr;
   LODWORD(v24_.v24[0]) = 0;
   do {
-    GameRoutine_7d6200_alt1((__int64*)&v27_.v27, v24_.v24),
+    std_vector_push_back_alt1((__int64*)&v27_.v27, v24_.v24),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v11 = COERCE_AS(__typeof__(v11),
@@ -2125,7 +2125,7 @@ __int64 VTarget_77a0c0(__int64 a1, unsigned int a2, char a3, char a4)
       v13 = v24_.v24;
     }
     else {
-      GameRoutine_a17d20_alt1(
+      game_map_a17d20_rt_alt1(
           v27_.v27, v27_.v28, (__int64*)&v30,
           (2 * __clz(((__int64)v27_.v28 - (__int64)v27_.v27) >> 2)) ^ 0x7E, 1),
           v10 = COERCE_AS(__typeof__(v10),
@@ -2298,7 +2298,7 @@ __int64 game_map_VTarget_GetSubDataNextSelect(__int64 a1, unsigned int a2,
   v30_.v30 = nullptr;
   LODWORD(v27_.v27[0]) = 0;
   do {
-    GameRoutine_7d6200_alt1((__int64*)&v30_.v30, v27_.v27),
+    std_vector_push_back_alt1((__int64*)&v30_.v30, v27_.v27),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v11 = COERCE_AS(__typeof__(v11),
@@ -2317,7 +2317,7 @@ __int64 game_map_VTarget_GetSubDataNextSelect(__int64 a1, unsigned int a2,
       v13 = v27_.v27;
     }
     else {
-      GameRoutine_a17d20_alt1(
+      game_map_a17d20_rt_alt1(
           v30_.v30, v30_.v31, (__int64*)&v33,
           (2 * __clz(((__int64)v30_.v31 - (__int64)v30_.v30) >> 2)) ^ 0x7E, 1),
           v10 = COERCE_AS(__typeof__(v10),

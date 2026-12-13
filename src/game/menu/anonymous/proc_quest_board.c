@@ -35,8 +35,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 _BYTE* ProcInst_657a50(__int64, char);
@@ -75,8 +74,8 @@ __int64 ControlCreator_13633c0(__int64 result);
 extern __int64 GameData_20e4358;
 extern __int64* GameData_212e008[9];
 __int64 GameHr_1848fe0_alt1(__int64 a1);
-__int64 GameRoutine_15d4ba0_alt1(__int64, __int64*, char, unsigned __int8,
-                                 char) __asm__("game_gameui_15d4ba0");
+__int64 game_gameui_15d4ba0_rt_alt1(__int64, __int64*, char, unsigned __int8,
+                                    char) __asm__("game_gameui_15d4ba0");
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ProcQuestBoard_1848600(__int64* a1);
@@ -513,8 +512,8 @@ game_menu_anonymous_ProcQuestBoard_OnInit_closure_Invoke(PSEUDO_X8 x8_,
   v3 = (_BYTE*)(*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 1136LL))(
       *(_QWORD*)(a1 + 8));
   if (v3 != nullptr && *v3 != 0) {
-    v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0,
-                                 &tag_);
+    v4 =
+        task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v3, 0, &tag_);
   }
   else {
     v4 = msg_MessageManager_empty_text_;
@@ -613,7 +612,7 @@ __int64 ProcQuestBoard_1848600(__int64* a1)
         if (v6 != 0) {
           v7 = v6;
           if (v18_.v18 != 0) {
-            GameRoutine_15d4ba0_alt1(v18_.v18, v5, 0, 0, 1);
+            game_gameui_15d4ba0_rt_alt1(v18_.v18, v5, 0, 0, 1);
           }
           if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {

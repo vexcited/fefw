@@ -37,7 +37,7 @@ __int64 game_UnitItemList_Find_70f780_alt1(unsigned __int16*, __int64) __asm__(
 extern __int64 (*GameData_20043e8[])();
 extern __int64 (*GameData_2004468[])();
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
                                                            _DWORD* a2);
@@ -307,7 +307,7 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
   for (i = 24; i != 0; --i) {
     if (*v5 != 0) {
       if (v29_.v30 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64*, _WORD*))(*v29_.v30 + 48))(v29_.v30, v5);
     }

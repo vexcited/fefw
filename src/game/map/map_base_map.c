@@ -14,7 +14,7 @@ extern const char GameData_1ad7b01[];
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_705570();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* game_map_MapBaseMap_CreatePersonSkillDataList(__int64 a1, __int64 a2,
                                                       __int64 a3, __int64* a4);
@@ -150,7 +150,7 @@ LABEL_26:
       v25 = (signed __int64)v22 - *a4;
       v26 = (v25 >> 3) + 1;
       if (v26 >> 61 != 0) {
-        GameRoutine_705570(),
+        std_vector_throw_length_error(),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
             v11 = COERCE_AS(__typeof__(v11),

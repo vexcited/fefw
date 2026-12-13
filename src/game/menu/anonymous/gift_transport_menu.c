@@ -32,7 +32,7 @@ __int64 game_menu_anonymous_GiftTransportMenu_AddItemList_closure_Invoke(
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 GiftTransportMenu_Unknown85(__int64 a1)
@@ -186,7 +186,7 @@ _QWORD* GiftTransportMenu_Unknown128(__int64 a1)
     v3 = *(_QWORD*)(v7 + 8) + v9;
     if (*(_WORD*)(v3 + 2) != 0) {
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

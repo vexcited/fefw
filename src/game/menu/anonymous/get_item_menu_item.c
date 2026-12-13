@@ -3,10 +3,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
+__int64 Manager_136a920_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0_rt(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameRoutine_6ed030(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -22,8 +22,8 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 __int64 GetItemMenuItem_Unknown55(__int64 a1);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -36,8 +36,7 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameHr_6ed030(__int64);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 
@@ -81,10 +80,10 @@ __int64 GetItemMenuItem_Unknown55(__int64 a1)
         else {
           v8 = *msg_MessageManager_empty_text__ptr;
         }
-        GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704,
-                                v8);
+        fw_text_String_Assign_terminated_text_alt1(
+            *msg_MessageManager_instance__ptr[0] + 14704, v8);
         GameHr_a51e10(*v7 + 14704, 1u, v6, 0);
-        v9 = GameRoutine_a4dbe0_alt1(*v7, "MID_HonorLvMenu_GetItem", 0, &tag_);
+        v9 = task_a4dbe0_rt_alt1(*v7, "MID_HonorLvMenu_GetItem", 0, &tag_);
         if (v9 != nullptr) {
           v10 = (__int64)v9;
           v11 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");

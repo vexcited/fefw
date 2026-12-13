@@ -13,7 +13,7 @@ void __attribute__((noreturn))
 _ZNSt3__120__throw_length_errorB8nn210108EPKc(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
-void __attribute__((noreturn)) GameRoutine_705570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 MapCombatPrediction_19f2a10(__int64 a1, __int64 a2, __int64* a3);
 _QWORD* MapCombatPrediction_19f34f0_alt1(
     _QWORD* result, __int64 a2,
@@ -26,13 +26,13 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool Unit_6c9ab0(_QWORD*, _DWORD*, unsigned __int16*);
-void GameRoutine_950d50_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm8ELm8EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapCombatPrediction_19f34f0(_QWORD* a1, __int64 a2, __int64 a3);
@@ -188,7 +188,7 @@ void MapCombatPrediction_19f34f0(_QWORD* a1, __int64 a2, __int64 a3)
     }
     if (v13 != 0) {
       if (v13 >> 60 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v14 = a2;
       v15 = a3;
@@ -263,7 +263,7 @@ void MapCombatPrediction_19f3700(__int64* a1)
         v8 = (signed __int64)v5 - *v2;
         v9 = (v8 >> 3) + 1;
         if (v9 >> 61 != 0) {
-          GameRoutine_705570_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v10 = v4 - v7;
         v11 = fw_memory_g_heap_manager_ptr;
@@ -278,7 +278,7 @@ void MapCombatPrediction_19f3700(__int64* a1)
         }
         if (v12 != 0) {
           if (v12 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v13 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);
@@ -319,7 +319,7 @@ void MapCombatPrediction_19f3700(__int64* a1)
       v21 = v19;
       v22 = *v1;
       if (Unit_6c9ab0(v20, &v21, (unsigned __int16*)&v22)) {
-        GameRoutine_950d50_alt1(v2, v17);
+        std_vector_push_back_alt1(v2, v17);
       }
       ++v17;
     }

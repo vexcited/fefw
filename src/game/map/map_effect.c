@@ -10,7 +10,7 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
                                                  _QWORD);
 _QWORD* game_map_MapEffect_Load();
 void GameRoutine_9a3bc0_alt1(int, const char*) __asm__("game_9a3bc0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 _QWORD* game_map_MapEffect_Load()
@@ -40,7 +40,7 @@ _QWORD* game_map_MapEffect_Load()
     if (v3 != 0) {
       v7 = v3;
       if (v5_.v6 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, __int64*))(*v5_.v6 + 48LL))(v5_.v6, &v7);
     }

@@ -47,7 +47,7 @@ __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __attribute__((swiftcall)) void ExchangeUnitMenu_Unknown50(PSEUDO_X8 x8_,
@@ -225,7 +225,7 @@ LABEL_8:
         v34 = v13;
         if (v32_.v33 == nullptr) {
         LABEL_64:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         if (((*(__int64 (**)(_QWORD*, __int64*))(*v32_.v33 + 48LL))(v32_.v33,
                                                                     &v34) &

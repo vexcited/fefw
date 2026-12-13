@@ -75,14 +75,14 @@ extern __int64 GameData_21ca310;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_f14f60(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 void game_map_MapPanelDanger_UpdateMeshDanger(__int64 a1);
 __int64 MapPanelDanger_f14660(__int64** a1, __int64 a2);
 __attribute__((swiftcall)) void
-GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
+game_map_f0ea80_rt_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
                                  __int64*) __asm__("GameHr_64dfe0");
 __int64* GameRoutine_f155c0_alt2(__int64* result, char*, char*,
@@ -97,22 +97,22 @@ __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
+game_map_f54fe0_rt_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 long double game_map_f54d00_alt1(__int64) __asm__("game_map_f54d00");
 unsigned __int64 DangerCursorMeshData_Unknown4_alt1(__int64) __asm__(
     "DangerCursorMeshData_Unknown4");
 void MeshData_f555a0_alt1(float32x4_t*, float32x4_t*, unsigned __int64*,
                           unsigned __int64*) __asm__("MeshData_f555a0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_f14f60_alt1() __asm__("GameRoutine_f14f60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64* game_8224a0(unsigned __int8);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -724,7 +724,7 @@ LABEL_8:
     goto LABEL_103;
   }
 LABEL_60:
-  GameRoutine_f0ea80_alt1((void*)((__int64)&v329_.v329), 4);
+  game_map_f0ea80_rt_alt1((void*)((__int64)&v329_.v329), 4);
   v329_.v329 = v329_.v329 + 0x1.99999a0000000p-11f;
   v329_.v330 = v329_.v330 + 0x1.0000000000000p-10f;
   v329_.v331 = v329_.v331 + -0x1.99999a0000000p-11f;
@@ -1181,7 +1181,7 @@ LABEL_143:
           v116 = 1 - 0x5555555555555555LL * ((__int64)(v108 - v107) >> 4);
           if (v116 > 0x555555555555555LL) {
           LABEL_509:
-            GameRoutine_f14f60_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v322 = *(_BYTE*)(v105 + 584);
           if (0x5555555555555556LL * ((__int64)(v109 - v107) >> 4) > v116) {
@@ -1193,7 +1193,7 @@ LABEL_143:
           }
           if (v116 > 0x555555555555555LL) {
           LABEL_508:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v117 = 3 * v116;
           v118 = fw_memory_HeapManager_Allocate_alt1(
@@ -1515,7 +1515,7 @@ LABEL_143:
         *((_QWORD*)&GameData_21a6120 + 1) = v247;
         __cxa_guard_release_alt1((__int64)&GameData_21a6130);
       }
-      GameRoutine_f0ea80_alt1((void*)((__int64)&v361_.v361), 5);
+      game_map_f0ea80_rt_alt1((void*)((__int64)&v361_.v361), 5);
       v182 = vaddq_f32(COERCE_AS(float32x4_t, GameData_21a6120),
                        COERCE_AS(float32x4_t, GameData_1a836d0));
       v328 = vaddq_f32(COERCE_AS(float32x4_t, GameData_21a6120),
@@ -1968,7 +1968,7 @@ LABEL_370:
       v259 = LANES128(v252[3]).n128_u64[0];
       LANES128(v252[15]).n128_f32[0] = v255 + LANES128(v252[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v259 + 40))(v252 + 3);
-      GameRoutine_f54fe0_alt1(v252 + 3);
+      game_map_f54fe0_rt_alt1(v252 + 3);
       if ((LANES128(v252[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v252[17]).n128_f32[1] > 0x0.0p+0f) {
         v260 = (float32x4_t*)LANES128(*(v252)).n128_u64[1];
@@ -2022,7 +2022,7 @@ LABEL_370:
       v268 = LANES128(v261[3]).n128_u64[0];
       LANES128(v261[15]).n128_f32[0] = v264 + LANES128(v261[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v268 + 40))(v261 + 3);
-      GameRoutine_f54fe0_alt1(v261 + 3);
+      game_map_f54fe0_rt_alt1(v261 + 3);
       if ((LANES128(v261[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v261[17]).n128_f32[1] > 0x0.0p+0f) {
         v269 = (float32x4_t*)LANES128(*(v261)).n128_u64[1];
@@ -2077,7 +2077,7 @@ LABEL_370:
       v279 = LANES128(v270[3]).n128_u64[0];
       LANES128(v270[15]).n128_f32[0] = v275 + LANES128(v270[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v279 + 40))(v270 + 3);
-      GameRoutine_f54fe0_alt1(v270 + 3);
+      game_map_f54fe0_rt_alt1(v270 + 3);
       v280 = (float32x4_t*)LANES128(*(v270)).n128_u64[1];
       if ((LANES128(v270[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v270[17]).n128_f32[1] > 0x0.0p+0f) {
@@ -2206,7 +2206,7 @@ LABEL_370:
       v303 = LANES128(v293[3]).n128_u64[0];
       LANES128(v293[15]).n128_f32[0] = v299 + LANES128(v293[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v303 + 40))(v293 + 3);
-      GameRoutine_f54fe0_alt1(v293 + 3);
+      game_map_f54fe0_rt_alt1(v293 + 3);
       v304 = (float32x4_t*)LANES128(*(v293)).n128_u64[1];
       if ((LANES128(v293[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v293[17]).n128_f32[1] > 0x0.0p+0f) {
@@ -2543,7 +2543,8 @@ void MapPanelDanger_Unknown4(_QWORD* a1)
   v99_.v105 = 0;
   LOWORD(v99_.v106) = 0;
   v99_.v102 = 0x700000000LL;
-  GameRoutine_60a020((__int64)v99_.v99, "MapPanelEnemyRangeWhole");
+  fw_text_String_Assign_terminated_text((__int64)v99_.v99,
+                                        "MapPanelEnemyRangeWhole");
   v32 = *v9;
   v33 = *v20;
   v34 = (*v15)[82];

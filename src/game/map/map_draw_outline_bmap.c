@@ -17,7 +17,7 @@ __int64 GameHr_f155c0(_QWORD, char*, char*, unsigned __int64);
 __int64 GameHr_f59e80(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 MapDrawOutlineBmap_f59960(__int64 a1, __int64 a2);
-void GameRoutine_f59d40_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f59d40m");
+void GameMapDestroy_f59d40_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f59d40m");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapDrawOutlineBmap_DeletingDestructor(__int64 a1);
@@ -1313,7 +1313,7 @@ void MapDrawOutlineBmap_DeletingDestructor(__int64 a1)
   __int64 v2;
 
   *(_QWORD*)a1 = game_map_MapDrawOutlineBmap_vtable;
-  GameRoutine_f59d40_alt1(*(_QWORD**)(a1 + 24));
+  GameMapDestroy_f59d40_alt1(*(_QWORD**)(a1 + 24));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

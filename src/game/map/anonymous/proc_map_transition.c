@@ -21,12 +21,12 @@ void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ProcMapTransition_Destructor_alt1(__int64 a1) __asm__(
     "ProcMapTransition_Destructor");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ProcMapTransition_Unknown2(__int64 a1);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcMapTransition_Destructor(__int64 a1);
@@ -57,7 +57,7 @@ void ProcMapTransition_Destructor(__int64 a1)
       v5 = *(_QWORD*)(a1 + 224);
       v9 = v4;
       if (v5 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64, float*))(*(_QWORD*)v5 + 48LL))(v5, &v9);
     }
@@ -89,7 +89,7 @@ LABEL_15:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 __int64 ProcMapTransition_Unknown2(__int64 a1)
@@ -132,7 +132,7 @@ __int64 ProcMapTransition_Unknown2(__int64 a1)
     v8 = *(_QWORD*)(a1 + 224);
     v14 = v7;
     if (v8 == 0) {
-      GameRoutine_60a310_alt1(),
+      std_throw_bad_function_call_alt1(),
           v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s0", "=w"));
     }
     result = (*(__int64 (**)(__int64, float*))(*(_QWORD*)v8 + 48LL))(v8, &v14),

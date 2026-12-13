@@ -36,7 +36,7 @@ extern __int64 GameData_21ed080;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gameui_MenuAnimator_instance_;
-void __attribute__((noreturn)) GameRoutine_1601ed0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
@@ -2711,7 +2711,7 @@ __int64 MapOnMapInfo_16012a0(__int64 a1)
     v25 = (v4 - v3) >> 3;
     v26 = v25 + 1;
     if ((unsigned __int64)(v25 + 1) >> 61 != 0) {
-      GameRoutine_1601ed0(v22);
+      std_vector_throw_length_error(v22);
     }
     if ((__int64)(v5 - (_QWORD)v3) >> 2 > v26) {
       v26 = (__int64)(v5 - (_QWORD)v3) >> 2;

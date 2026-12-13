@@ -27,7 +27,7 @@ __int64 MapUnitCommandItemMenu_15c0710(_QWORD* a1);
 __int64 MapUnitCommandItemMenu_15c0880(_QWORD* a1);
 __int64 game_menu_BasicMenu_Unknown96_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown96");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
+void ui_1566440_rt_alt1(__int64, char) __asm__("ui_1566440");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -95,7 +95,7 @@ __int64 MapUnitCommandItemMenu_15c0710(_QWORD* a1)
   else {
     v3 = &v12_.v12;
   }
-  GameRoutine_1566440_alt1((__int64)v3, 0);
+  ui_1566440_rt_alt1((__int64)v3, 0);
   if (v12_.v12 != 0) {
     v12_.v13 = v12_.v12;
     v4 = 128;

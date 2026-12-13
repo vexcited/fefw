@@ -35,7 +35,7 @@ float InfoCursorBottomImpl_100e0f0(_QWORD*);
 void GameHr_f28ee0(__int64*, int*);
 void InfoCursorBottomImpl_100d310(__int64);
 void InfoCursorBottomImpl_100dff0(_QWORD*, long double);
-void __attribute__((noreturn)) GameRoutine_101ce30();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void MapDrawSubCursor_Unknown4(__int64 a1);
 
@@ -304,7 +304,7 @@ void MapDrawSubCursor_Unknown4(__int64 a1)
                 v68 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v10 - v11) >> 2) + 1;
                 if (v68 > 0x1555555555555555LL) {
                 LABEL_106:
-                  GameRoutine_101ce30();
+                  std_vector_throw_length_error();
                 }
                 if (0x5555555555555556LL * ((__int64)(v13 - v11) >> 2) > v68) {
                   v68 = 0x5555555555555556LL * ((__int64)(v13 - v11) >> 2);

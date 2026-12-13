@@ -112,7 +112,8 @@ GameRoutine_122c900_alt1(__int64** result) __asm__("GameRoutine_122c900");
 void GameRoutine_1232400_alt1(_QWORD*, __int64,
                               __int64) __asm__("GameHr_1232400");
 int* GameRoutine_74df60_alt1(int* result, __int64) __asm__("GameHr_74df60");
-__int64 GameRoutine_f09600_alt1(__int64) __asm__("GameHr_f09600");
+__int64
+MapDrawManager_f09600_rt_alt1(__int64) __asm__("MapDrawManager_f09600_hr");
 __int64 Stream_Destructor_alt1(__int64, _DWORD*);
 __int64 Trick_7d5160_alt1(__int64, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -2235,7 +2236,7 @@ void Impl_122a7e0(__int64 a1, int a2)
         v50[7700] = 0;
         v50[7701] = 0;
         if (v56 == 1 && GameData_21cd120 != 0) {
-          GameRoutine_f09600_alt1(GameData_21cd120),
+          MapDrawManager_f09600_rt_alt1(GameData_21cd120),
               v40 = COERCE_AS(__typeof__(v40),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v41 = COERCE_AS(__typeof__(v41),

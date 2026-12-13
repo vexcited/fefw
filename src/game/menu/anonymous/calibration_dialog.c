@@ -14,7 +14,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 BasicMenuCursor_16ddaa0(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16ddbe0(_QWORD);
-__int64 GameRoutine_16df7a0(__int64 result);
+__int64 BasicMenu_16df7a0_rt(__int64 result);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -47,7 +47,7 @@ void Dialog_1648c60(__int64, long double);
 __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2);
 _QWORD*
 BasicMenuCursor_16ddbe0_alt1(_QWORD* result) __asm__("BasicMenuCursor_16ddbe0");
-_QWORD* GameRoutine_6680e0_alt1(_QWORD* result, _QWORD*) __asm__(
+_QWORD* std_function_value_func_swap_alt1(_QWORD* result, _QWORD*) __asm__(
     "_ZNSt3__110__function12__value_"
     "funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_");
 __attribute__((swiftcall)) void
@@ -271,7 +271,7 @@ __int64 game_menu_anonymous_CalibrationDialog_Tick(__int64 result)
         else {
           v28_.v30 = nullptr;
         }
-        GameRoutine_6680e0_alt1(&v28_.v28, (_QWORD*)(v21 + 1248));
+        std_function_value_func_swap_alt1(&v28_.v28, (_QWORD*)(v21 + 1248));
         if (v28_.v30 == &v28_.v28) {
           v24 = 32;
         }

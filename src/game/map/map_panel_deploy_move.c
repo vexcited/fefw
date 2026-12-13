@@ -12,7 +12,7 @@ __int64 MapPanelDeployMove_DeletingDestructor_alt1(
     _QWORD* a1,
     long double a2) __asm__("MapPanelDeployMove_DeletingDestructor");
 __int64 GameHr_64dfe0(_QWORD, _QWORD);
-__int64 GameHr_f097d0(_QWORD);
+__int64 MapDrawManager_f097d0_hr(_QWORD);
 extern __int64 GameData_212d020[5];
 extern __int64* GameData_212f8b0[14];
 _QWORD* MapPanelDeployMove_1045c00_alt2(_QWORD* a1, _QWORD* a2) __asm__(
@@ -64,7 +64,7 @@ __int64 game_map_MapPanelDeployMove_UpdateMesh_alt1(__int64 result) __asm__(
     "game_map_MapPanelDeployMove_UpdateMesh");
 __int64 MapPanelDeployMove_10452a0(__int64** a1, __int64 a2);
 __attribute__((swiftcall)) void
-GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
+game_map_f0ea80_rt_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64* GameRoutine_64dfe0_alt1(__int64* result,
                                  __int64*) __asm__("GameHr_64dfe0");
 __int64* GameRoutine_f155c0_alt2(__int64* result, char*, char*,
@@ -72,7 +72,8 @@ __int64* GameRoutine_f155c0_alt2(__int64* result, char*, char*,
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                       __int64);
-__int64 GameRoutine_f097d0_alt1(__int64) __asm__("GameHr_f097d0");
+__int64
+MapDrawManager_f097d0_rt_alt1(__int64) __asm__("MapDrawManager_f097d0_hr");
 __int64 MapDrawConst_fcbcc0_alt1(__int64, int, unsigned __int8, unsigned __int8,
                                  __int64, char) __asm__("MapDrawConst_fcbcc0");
 __int64 MapDrawConst_fcc4f0_alt1(__int64, __int64, int, float32x4_t*, __int64,
@@ -80,17 +81,19 @@ __int64 MapDrawConst_fcc4f0_alt1(__int64, __int64, int, float32x4_t*, __int64,
 __int64 game_Unit_IsImmobile_alt1(__int64) __asm__("game_Unit_IsImmobile");
 float Unit_6c7fa0_alt1(__int64, _OWORD*) __asm__("Unit_6c7fa0");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
+game_map_f54fe0_rt_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_1045980_alt1(_QWORD*) __asm__("_Z22GameMapDestroy_1045980m");
-void GameRoutine_1045ac0_alt1(_QWORD*) __asm__("_Z22GameMapDestroy_1045ac0m");
+void GameMapDestroy_1045980_alt1(_QWORD*) __asm__(
+    "_Z22GameMapDestroy_1045980m");
+void GameMapDestroy_1045ac0_alt1(_QWORD*) __asm__(
+    "_Z22GameMapDestroy_1045ac0m");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1);
 void MapPanelDeployMove_DeletingDestructor(__int64 a1);
 __int64* MapPanelDeployMove_1045c00(__int64** a1, __int64* a2);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
 __int64 game_f313e0(__int64, unsigned int, float32x4_t*, float32x4_t*);
 extern __int64* GameData_212f878;
@@ -392,7 +395,7 @@ void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1)
     *(_QWORD*)(v1 + 96) = *(_QWORD*)(v1 + 88);
     if (((*(__int64 (**)(__int64))(*(_QWORD*)v1 + 48LL))(v1) & 1) != 0) {
       v8 = (__int64*)GameData_212d020[0];
-      v9 = GameRoutine_f097d0_alt1(*(_QWORD*)GameData_212d020[0]);
+      v9 = MapDrawManager_f097d0_rt_alt1(*(_QWORD*)GameData_212d020[0]);
       v10 = v9;
       if (v9 != 0) {
         v11 = *(_DWORD*)(v9 + 592);
@@ -431,7 +434,7 @@ void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1)
           v32 = *v8;
           v33 = *v18;
           v34 = v18[1];
-          v35 = GameRoutine_f097d0_alt1(*v8);
+          v35 = MapDrawManager_f097d0_rt_alt1(*v8);
           if (v35 != 0 && (game_Unit_IsImmobile_alt1(v35) & 1) == 0 &&
               ((*(_DWORD*)(v32 + 4408 + 4LL * ((int)(v33 + 32 * v34) >> 5)) >>
                 v33) &
@@ -466,7 +469,7 @@ void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1)
                               fabsf((float)(int)(*(char*)(v10 + 585) - v34))) +
                       -0x1.0000000000000p+0f;
                 if (v39 >= 0x0.0p+0f) {
-                  GameRoutine_f0ea80_alt1((void*)((__int64)v175), 3);
+                  game_map_f0ea80_rt_alt1((void*)((__int64)v175), 3);
                   game_map_f54910_alt1((__int64)v150_.v150);
                   v150_.v173 = v39;
                   v150_.v150[0] = game_map_DeployEffectMeshData_vtable;
@@ -854,7 +857,7 @@ void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1)
       v106 = LANES128(v98[3]).n128_u64[0];
       LANES128(v98[15]).n128_f32[0] = v102 + LANES128(v98[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v106 + 40))(v98 + 3);
-      GameRoutine_f54fe0_alt1(v98 + 3);
+      game_map_f54fe0_rt_alt1(v98 + 3);
       if ((LANES128(v98[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v98[17]).n128_f32[1] > 0x0.0p+0f) {
         v107 = (__int64*)LANES128(*(v98)).n128_u64[1];
@@ -907,7 +910,7 @@ void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1)
       v115 = LANES128(v108[3]).n128_u64[0];
       LANES128(v108[15]).n128_f32[0] = v111 + LANES128(v108[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v115 + 40))(v108 + 3);
-      GameRoutine_f54fe0_alt1(v108 + 3);
+      game_map_f54fe0_rt_alt1(v108 + 3);
       if ((LANES128(v108[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v108[17]).n128_f32[1] > 0x0.0p+0f) {
         v116 = (__int64*)LANES128(*(v108)).n128_u64[1];
@@ -963,7 +966,7 @@ void game_map_MapPanelDeployMove_UpdateMesh(__int64 a1)
       v128 = LANES128(v117[3]).n128_u64[0];
       LANES128(v117[15]).n128_f32[0] = v124 + LANES128(v117[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v128 + 40))(v117 + 3);
-      GameRoutine_f54fe0_alt1(v117 + 3);
+      game_map_f54fe0_rt_alt1(v117 + 3);
       v129 = (float32x4_t*)LANES128(*(v117)).n128_u64[1];
       if ((LANES128(v117[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v117[17]).n128_f32[1] > 0x0.0p+0f) {
@@ -1177,7 +1180,8 @@ void MapPanelDeployMove_Unknown4(_QWORD* a1)
   v46_.v51 = 0;
   v46_.v52 = 0;
   LOWORD(v46_.v53) = 0;
-  GameRoutine_60a020((__int64)v46_.v46, "MapPanelDeployMoveSelect");
+  fw_text_String_Assign_terminated_text((__int64)v46_.v46,
+                                        "MapPanelDeployMoveSelect");
   v15 = (float32x4_t*)*v6;
   v16 = *v5;
   v46_.v49 = 0x700000000LL;
@@ -1548,9 +1552,9 @@ void MapPanelDeployMove_DeletingDestructor(__int64 a1)
     }
     nn_mem_StandardAllocator_Free_alt2(v4 + v5, v1);
   }
-  GameRoutine_1045980_alt1(*(_QWORD**)(a1 + 72));
-  GameRoutine_1045ac0_alt1(*(_QWORD**)(a1 + 48));
-  GameRoutine_1045ac0_alt1(*(_QWORD**)(a1 + 24));
+  GameMapDestroy_1045980_alt1(*(_QWORD**)(a1 + 72));
+  GameMapDestroy_1045ac0_alt1(*(_QWORD**)(a1 + 48));
+  GameMapDestroy_1045ac0_alt1(*(_QWORD**)(a1 + 24));
   v6 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v6 = 56;
@@ -1656,7 +1660,7 @@ bool game_map_MapPanelDeployMove_UpdateMesh_lambda0_Invoke(__int64 a1, int* a2,
   v3 = *a2;
   v4 = *a3;
   v5 = *(_QWORD*)GameData_212d020[0];
-  return GameHr_f097d0(*(_QWORD*)GameData_212d020[0]) != 0 &&
+  return MapDrawManager_f097d0_hr(*(_QWORD*)GameData_212d020[0]) != 0 &&
          (game_Unit_IsImmobile_alt1(
               PSEUDO_REGISTER(unsigned long long, "x0", "=r")) &
           1) == 0 &&

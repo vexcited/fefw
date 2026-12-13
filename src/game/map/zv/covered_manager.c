@@ -20,7 +20,7 @@ extern __int64 (*GameData_2002f00[])();
 extern __int64 (*game_map_zv_CoveredCharacter_vtable[])();
 extern __int64 GameData_220b6f0;
 extern __int64* GameData_212cfb8[11];
-void __attribute__((noreturn)) GameRoutine_1031560(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_map_zv_CoveredManager_TryBuild(__int64 a1);
@@ -199,7 +199,7 @@ __int64 game_map_zv_CoveredManager_TryBuild_lambda0_Invoke(__int64 a1,
     v17 = ((__int64)v12 - v15) >> 4;
     v18 = v17 + 1;
     if ((unsigned __int64)(v17 + 1) >> 60 != 0) {
-      GameRoutine_1031560(result);
+      std_vector_throw_length_error(result);
     }
     v19 = v13 - v15;
     if (v19 >> 3 > v18) {

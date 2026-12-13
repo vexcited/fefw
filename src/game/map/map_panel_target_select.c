@@ -50,7 +50,7 @@ void MapPanelTargetSelect_Unknown4(__int64 a1);
 __int64 GameRoutine_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                            __int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
-double GameRoutine_f54fe0_alt1(float32x4_t* result);
+double game_map_f54fe0_rt_alt1(float32x4_t* result);
 
 void game_map_MapPanelTargetSelect_UpdateTarget(__int64 a1)
 {
@@ -403,7 +403,7 @@ LABEL_78:
       LANES128(v46[15]).n128_f32[0] = v57;
       (*(void (**)(__int64, float, float))(v56 + 40))((__int64)&v46[3], v57,
                                                       v55);
-      GameRoutine_f54fe0_alt1(v46 + 3);
+      game_map_f54fe0_rt_alt1(v46 + 3);
       if ((LANES128(v46[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v46[17]).n128_f32[1] > 0x0.0p+0f) {
         v58 = (float32x4_t*)LANES128(*(v46)).n128_u64[1];

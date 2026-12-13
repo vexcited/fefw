@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1079580(_QWORD, _QWORD, float, float, float);
-__int64 GameRoutine_1084940(_QWORD, _QWORD, float);
+__int64 CharacterAnimator_1079580_rt(_QWORD, _QWORD, float, float, float);
+__int64 game_character_1084940_rt(_QWORD, _QWORD, float);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -372,8 +372,8 @@ LABEL_34:
   if (*(_QWORD*)(v7 + 8LL * *((int*)v12 + 5)) != 0) {
   LABEL_32:
     v15 = result;
-    GameRoutine_1079580(*(_QWORD*)(*(_QWORD*)(result + 16) + 72LL), a2, -1.0,
-                        -1.0, 1.0);
+    CharacterAnimator_1079580_rt(*(_QWORD*)(*(_QWORD*)(result + 16) + 72LL), a2,
+                                 -1.0, -1.0, 1.0);
     result = v15;
   }
 LABEL_33:
@@ -698,7 +698,7 @@ __int64 game_map_MapCharacter_Create_lambda0_Invoke(__int64 a1, float* a2)
     return 0;
   }
   (void)*(volatile __int64*)(v2 + 8);
-  GameRoutine_1084940(v3, 0, v4);
+  game_character_1084940_rt(v3, 0, v4);
   return 1;
 }
 

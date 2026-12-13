@@ -23,7 +23,7 @@ extern _UNKNOWN* GameData_212c540;
 extern __int64 GameData_2131678;
 extern __int128 GameData_21a6120;
 extern _UNKNOWN GameData_21a6130;
-void GameRoutine_82f300_alt1(__int64*, unsigned __int64) __asm__(
+void void_std_hash_table_do_rehash_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_"
     "typeImPN4game11UnrecoveredILj11EEEEENS_22__unordered_map_hasherImNS_"
     "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
@@ -413,7 +413,7 @@ void Drawer_964ae0(__int64 a1)
   *(_QWORD*)(v26 + 56) = 0;
   *(_QWORD*)(v26 + 64) = 0;
   *(_DWORD*)(v26 + 72) = 1065353216;
-  GameRoutine_82f300_alt1((__int64*)(v26 + 40), 0x400u);
+  void_std_hash_table_do_rehash_alt1((__int64*)(v26 + 40), 0x400u);
   v12 = 0x10000;
   v13 = 0;
   do {

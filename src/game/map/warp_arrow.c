@@ -4,8 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 sprintf(_QWORD, const char*, ...);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD, _QWORD);
@@ -20,7 +21,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
+char* fw_text_String_Assign_terminated_text_alt1(char*, const char*) __asm__(
+    "fw_text_String_Assign_terminated_text");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 __int64 WarpArrow_Setup(__int64 a1, __int64 a2, int a3);
 __int64 LayoutAccessor_155ea30(__int64*);
@@ -57,7 +59,7 @@ __int64 WarpArrow_Setup(__int64 a1, __int64 a2, int a3)
         goto LABEL_15;
       }
       sprintf_alt1((__int64)v13, "L_Warp%d", a3);
-      GameRoutine_60a020_alt1((char*)(a1 + 8), v13);
+      fw_text_String_Assign_terminated_text_alt1((char*)(a1 + 8), v13);
       if (a3 >= 1) {
         LayoutAccessor_1560520(v7, (__int64)"L_Warp0", (__int64)"N_Warp",
                                (__int64)v13);

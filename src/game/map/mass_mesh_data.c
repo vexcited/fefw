@@ -66,11 +66,11 @@ MassMeshData_Destructor_alt1(_QWORD*) __asm__("MassMeshData_Destructor");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
+game_map_f54fe0_rt_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 float32x4_t*
 MassMeshData_f44f60_alt2(float32x4_t* result) __asm__("MassMeshData_f44f60");
 __attribute__((swiftcall)) void
-GameRoutine_f0ea80_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
+game_map_f0ea80_rt_alt1(PSEUDO_X8, int) __asm__("game_map_f0ea80");
 __int64 GameHr_fcabb0(__int64, __int64, int, char, char, __int64, __int64);
 __int64 MassMeshData_f45440_alt1(__int64, _QWORD*,
                                  __int64) __asm__("MassMeshData_f45440");
@@ -313,7 +313,7 @@ __int64 MassMeshData_f445e0(__int64 a1, int a2, unsigned int a3,
   int8x16x2_t v55;
 
   game_map_f54d00(a1 + 112);
-  GameRoutine_f0ea80_alt1((void*)((__int64)v52), a5 & 1);
+  game_map_f0ea80_rt_alt1((void*)((__int64)v52), a5 & 1);
   GameHr_fcabb0(a1, a1 + 112, 1, a3, a4, (__int64)v52,
                 (__int64)GameData_212c958);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
@@ -860,7 +860,7 @@ void MassMeshData_f44f60(__int64 a1)
       v13 = LANES128(v1[3]).n128_u64[0];
       LANES128(v1[15]).n128_f32[0] = v9 + LANES128(v1[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v13 + 40))(v1 + 3);
-      GameRoutine_f54fe0_alt1(v1 + 3);
+      game_map_f54fe0_rt_alt1(v1 + 3);
       v14 = (float32x4_t*)LANES128(*(v1)).n128_u64[1];
       if ((LANES128(v1[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v1[17]).n128_f32[1] > 0x0.0p+0f) {

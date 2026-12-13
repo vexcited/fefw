@@ -44,10 +44,10 @@ extern __int64 GameData_2234698;
 extern __int64 GameData_22346a0;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern unsigned __int8 GameData_1b41abf[17];
-void __attribute__((noreturn)) GameRoutine_103d5a0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_103d5a0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_74e1f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_74e1f0(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1);
 _BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameHr_74e080");
@@ -75,15 +75,18 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_map_f54910_alt1(__int64) __asm__("game_map_f54910");
 float32x4_t*
-GameRoutine_f54fe0_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
+game_map_f54fe0_rt_alt1(float32x4_t* result) __asm__("game_map_f54fe0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_103d5c0_alt1(_QWORD*) __asm__("_Z22GameMapDestroy_103d5c0m");
+void GameMapDestroy_103d5c0_alt1(_QWORD*) __asm__(
+    "_Z22GameMapDestroy_103d5c0m");
 void __attribute__((noreturn))
-GameRoutine_103d5a0_alt1() __asm__("GameRoutine_103d5a0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_103d5a0_alt1() __asm__(
+    "std_vector_throw_length_error_103d5a0");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_74e1f0_alt1() __asm__("GameRoutine_74e1f0");
+std_vector_throw_length_error_74e1f0_alt1() __asm__(
+    "std_vector_throw_length_error_74e1f0");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -451,7 +454,7 @@ void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1)
                           v40 = ((__int64)v20 - v19) >> 3;
                           v41 = 0xAAAAAAAAAAAAAAABLL * v40 + 1;
                           if (v41 > 0xAAAAAAAAAAAAAAALL) {
-                            GameRoutine_103d5a0_alt1();
+                            std_vector_throw_length_error_103d5a0_alt1();
                           }
                           if (0x5555555555555556LL *
                                   ((__int64)(v175 - v19) >> 3) >
@@ -471,7 +474,7 @@ void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1)
                           if (v42 != 0) {
                             if (v42 > 0xAAAAAAAAAAAAAAALL) {
                             LABEL_267:
-                              GameRoutine_60a210_alt1();
+                              std_throw_bad_array_new_length_alt1();
                             }
                             v43 = v179_.v179;
                             v44 = fw_memory_HeapManager_Allocate_alt1(
@@ -489,7 +492,7 @@ void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1)
                           if (v33 != (char*)v32) {
                             if (v34 < 0) {
                             LABEL_266:
-                              GameRoutine_74e1f0_alt1();
+                              std_vector_throw_length_error_74e1f0_alt1();
                             }
                             v46 = v19;
                             v47 = (char*)v32;
@@ -1102,7 +1105,7 @@ void game_map_MapPanelTrickDestroy_UpdateTarget(__int64 a1)
       v153 = LANES128(v141[3]).n128_u64[0];
       LANES128(v141[15]).n128_f32[0] = v149 + LANES128(v141[15]).n128_f32[0];
       (*(void (**)(float32x4_t*))(v153 + 40))(v141 + 3);
-      GameRoutine_f54fe0_alt1(v141 + 3);
+      game_map_f54fe0_rt_alt1(v141 + 3);
       v154 = (float32x4_t*)LANES128(*(v141)).n128_u64[1];
       if ((LANES128(v141[17]).n128_u8[0] & 1) != 0 ||
           LANES128(v141[17]).n128_f32[1] > 0x0.0p+0f) {
@@ -1215,7 +1218,7 @@ void MapPanelTrickDestroy_DeletingDestructor(__int64 a1)
   __int64 v2;
 
   *(_QWORD*)a1 = game_map_MapPanelTrickDestroy_vtable;
-  GameRoutine_103d5c0_alt1(*(_QWORD**)(a1 + 24));
+  GameMapDestroy_103d5c0_alt1(*(_QWORD**)(a1 + 24));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

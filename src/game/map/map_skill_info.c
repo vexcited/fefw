@@ -11,7 +11,7 @@ __int64
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
-__int64 GameRoutine_17cf0c0(_QWORD, _QWORD, _QWORD);
+__int64 MapSkillInfo_17cf0c0_rt(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -27,7 +27,7 @@ extern __int64 GameData_21ed090;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_2265a00;
-void __attribute__((noreturn)) GameRoutine_17cf2d0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 MapSkillInfo_Destructor(_QWORD* a1);
@@ -359,7 +359,7 @@ __int64 MapSkillInfo_17ce320(__int64 result)
           fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 120, 16, 0);
       v45_.v45[0] = v19;
       v45_.v45[1] = v18;
-      GameRoutine_17cf0c0(v20, v45_.v45, v16);
+      MapSkillInfo_17cf0c0_rt(v20, v45_.v45, v16);
       if (v18 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v18 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
@@ -392,7 +392,7 @@ __int64 MapSkillInfo_17ce320(__int64 result)
           fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 120, 16, 0);
       v45_.v45[0] = v26;
       v45_.v45[1] = v25;
-      GameRoutine_17cf0c0(v27, v45_.v45, v23);
+      MapSkillInfo_17cf0c0_rt(v27, v45_.v45, v23);
       if (v25 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v25 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25);
@@ -427,7 +427,7 @@ __int64 MapSkillInfo_17ce320(__int64 result)
                                              0);
         v45_.v45[0] = v35;
         v45_.v45[1] = v34;
-        GameRoutine_17cf0c0(v36, v45_.v45, v32);
+        MapSkillInfo_17cf0c0_rt(v36, v45_.v45, v32);
         v45_.v46 = v36;
         if (v34 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v34 + 8),
                                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -463,7 +463,7 @@ __int64 MapSkillInfo_17ce320(__int64 result)
                                              0);
         v45_.v45[0] = v42;
         v45_.v45[1] = v41;
-        GameRoutine_17cf0c0(v43, v45_.v45, v39);
+        MapSkillInfo_17cf0c0_rt(v43, v45_.v45, v39);
         v45_.v46 = v43;
         if (v41 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v41 + 8),
                                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -628,7 +628,7 @@ __int64* MapSkillInfo_17ceb30(__int64* result, _QWORD* a2)
     v7 = (__int64)v3 - *result;
     v8 = (v7 >> 3) + 1;
     if (v8 >> 61 != 0) {
-      GameRoutine_17cf2d0();
+      std_vector_throw_length_error();
     }
     v9 = v2 - *result;
     v10 = v9 >> 2;

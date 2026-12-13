@@ -22,7 +22,7 @@ __int64 ListMenuItem_16738e0(__int64 a1);
 __int64 ListMenuItem_Unknown70(__int64 a1);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
+__int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -115,7 +115,7 @@ __int64* ListMenuItem_16731f0(__int64 a1)
               if (v10 != 0) {
                 v11 = v10;
                 if (v8 != 0) {
-                  GameRoutine_1572370_alt1(v8, 0);
+                  ui_1572370_rt_alt1(v8, 0);
                 }
                 if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
                                      0xFFFFFFFFFFFFFFFFLL) == 0) {

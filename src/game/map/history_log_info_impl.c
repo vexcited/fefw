@@ -4,7 +4,7 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64* GameData_212e348;
@@ -17,10 +17,9 @@ __int64 HistoryLogInfo_6fc2d0_alt1(__int64 a1) __asm__("HistoryLogInfo_6fc2d0");
 __int64 HistoryLogInfo_9076c0_alt1(__int64 a1) __asm__("HistoryLogInfo_9076c0");
 __int64 HistoryLogInfo_12395a0(__int64 result, __int64 a2);
 __int64 HistoryLogInfo_1239980(__int64 result, __int64 a2);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* HistoryLogInfo_68e240(__int64 a1);
 char* HistoryLogInfo_6fb810(__int64 a1);
 char* HistoryLogInfo_6fc2d0(__int64 a1);
@@ -34,8 +33,8 @@ char* HistoryLogInfo_68e240(__int64 a1)
   msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v1 = *(_BYTE**)(a1 + 32);
   if (v1 != nullptr) {
-    return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
-                                   &tag_);
+    return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
+                               &tag_);
   }
   else {
     return nullptr;
@@ -56,8 +55,8 @@ char* HistoryLogInfo_6fb810(__int64 a1)
   v3 = msg_MessageManager_instance__ptr[0];
   v4 = *msg_MessageManager_instance__ptr[0];
   if (v1 != nullptr) {
-    v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
-                                 &tag_);
+    v5 =
+        task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v1, 0, &tag_);
     v6 = v4 + 14704;
     if (v5 == nullptr) {
       v5 = *msg_MessageManager_empty_text__ptr;
@@ -67,8 +66,8 @@ char* HistoryLogInfo_6fb810(__int64 a1)
     v5 = &GameData_1a9f09e;
     v6 = v4 + 14704;
   }
-  GameRoutine_60a020_alt1(v6, v5);
-  return GameRoutine_a4dbe0_alt1(*v3, *(_BYTE**)(a1 + 32), 0, &tag_);
+  fw_text_String_Assign_terminated_text_alt1(v6, v5);
+  return task_a4dbe0_rt_alt1(*v3, *(_BYTE**)(a1 + 32), 0, &tag_);
 }
 
 char* HistoryLogInfo_6fc2d0(__int64 a1)
@@ -79,8 +78,8 @@ char* HistoryLogInfo_6fc2d0(__int64 a1)
   msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v1 = *(_BYTE**)(a1 + 80);
   if (v1 != nullptr && *v1 != 0) {
-    return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
-                                   &tag_);
+    return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
+                               &tag_);
   }
   else {
     return nullptr;
@@ -91,8 +90,8 @@ char* HistoryLogInfo_9076c0(__int64 a1)
 {
   msg_TagSelector tag_;
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
-  return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                 *(_BYTE**)(a1 + 32), 0, &tag_);
+  return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                             *(_BYTE**)(a1 + 32), 0, &tag_);
 }
 
 __int64 HistoryLogInfo_12395a0(__int64 result, __int64 a2)

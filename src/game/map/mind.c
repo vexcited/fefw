@@ -13,8 +13,8 @@ __int64 GameRoutine_6c6ec0_alt1(__int64) __asm__("game_6c6ec0");
 __int64 Unit_6cc0a0(_QWORD);
 __int64 GameHr_6fcce0(__int64);
 __int64* ProcDispos_744860(__int64);
-__int64 GameRoutine_744b00(_QWORD);
-__int64 GameRoutine_746890(_QWORD);
+__int64 Mind_744b00_rt(_QWORD);
+__int64 Mind_746890_rt(_QWORD);
 __int64 game_map_775580(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_851360(_QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
@@ -74,7 +74,7 @@ _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
                                                  _QWORD);
-void __attribute__((noreturn)) GameRoutine_747270(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 _QWORD* Mind_Destructor_743c00(_QWORD* result);
 bool Mind_743d50(__int64 a1);
 _QWORD* Mind_743dc0(_QWORD* result);
@@ -611,12 +611,12 @@ __int64 Mind_744220(__int64 a1)
     return 1;
   }
   else {
-    while ((GameRoutine_744b00(a1) & 0xFE) == 0xC) {
+    while ((Mind_744b00_rt(a1) & 0xFE) == 0xC) {
       v4 = *(_QWORD*)(a1 + 12688);
       if (v4 == *(_QWORD*)(a1 + 12680) || (*(_BYTE*)(v4 - 40) & 0xFE) != 0xC) {
         break;
       }
-      GameRoutine_744b00(a1);
+      Mind_744b00_rt(a1);
       v1 = *(_QWORD*)(a1 + 12688);
       v2 = *(_QWORD*)(a1 + 12680);
       if (v1 == v2) {
@@ -1162,7 +1162,7 @@ __int64 Mind_744b00(__int64 a1)
             v60 += 40;
           }
         }
-        GameRoutine_747270(v59);
+        std_vector_throw_length_error(v59);
       }
       *(_QWORD*)(a1 + 12688) = v60 - 40;
       if (GameData_21cf840 != 0 && *(int*)(GameData_21cf840 + 16) <= 0) {
@@ -1463,7 +1463,7 @@ LABEL_62:
     v52 = (unsigned __int8*)(v47 - v46);
     v53 = 1 - 0x3333333333333333LL * ((v47 - v46) >> 3);
     if (v53 > 0x666666666666666LL) {
-      GameRoutine_747270(v12);
+      std_vector_throw_length_error(v12);
     }
     v70 = v19;
     v71 = v17;
@@ -2453,7 +2453,7 @@ __int64 Mind_746340(__int64 a1, char a2)
             1) == 0 &&
            (game_Unit_Unknown6c8f90(v7) & 1) != 0;
   case 12:
-    if ((GameRoutine_746890(a1) & 1) != 0) {
+    if ((Mind_746890_rt(a1) & 1) != 0) {
       v18 = *(_BYTE*)(a1 + 8) != 0 ? game_UnitPool_Get(a1 + 8) : 0LL;
       v26 = *(_DWORD*)(a1 + 12);
       v25 = *(_DWORD*)(a1 + 16);
@@ -2471,7 +2471,7 @@ __int64 Mind_746340(__int64 a1, char a2)
     }
     return 0;
   case 13:
-    if ((GameRoutine_746890(a1) & 1) == 0) {
+    if ((Mind_746890_rt(a1) & 1) == 0) {
       return 0;
     }
     v17 = *(_BYTE*)(a1 + 8) != 0 ? game_UnitPool_Get(a1 + 8) : 0LL;

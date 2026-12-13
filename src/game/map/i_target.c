@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_773420(__int64, __int64, long double);
+__int64 ITarget_773420_rt(__int64, __int64, long double);
 __int64 game_map_775580(__int64 (**)(), __int64, _QWORD*, long double);
 __int64 game_map_anonymous_7807a0(__int64, _WORD*, int, int, __int64);
 __int64 GameHr_844d10(_QWORD, _QWORD, _QWORD);
@@ -41,7 +41,7 @@ _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
                                                  _QWORD);
-void __attribute__((noreturn)) GameRoutine_74e1f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 ITarget_772f60(__int64 a1, __int64 a2);
 __int64 ITarget_7730f0(__int64 a1);
 _QWORD* ITarget_773300(__int64 a1);
@@ -107,9 +107,9 @@ extern __int64 (*GameData_1f97510[])();
 extern __int64 (*GameData_1f97890[])();
 extern __int64 (*GameData_1f97910[])();
 extern __int64 (*GameData_1f97990[])();
-void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1(_QWORD) __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_60a310_alt2() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt2() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ITarget_773180(__int64 a1);
 __int64 ITarget_773420_alt1(__int64 a1, __int64 a2, long double a3);
@@ -123,10 +123,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_Unit_GetJob_alt1(__int64) __asm__("game_Unit_GetJob");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_74e1f0_alt1() __asm__("GameRoutine_74e1f0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ITarget_776720(__int64 a1, char a2, char a3, unsigned __int8 a4,
@@ -135,7 +135,7 @@ __int64 game_map_ITarget_EachSelectable(__int64 a1, __int64 a2, __int64 a3);
 __int64* game_UnitPool_Get_alt3(_BYTE*);
 __int64 TargetEnumerator_77c150_alt2(__int64 result, __int64*, int, int);
 __int64 TargetEnumerator_77e300_alt1(__int64, _WORD*, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310_alt3();
+void __attribute__((noreturn)) std_throw_bad_function_call_alt3();
 __int64 MapUtil_753920_alt1(__int64 result, unsigned __int16*, __int64);
 __int64 MapUtil_756c20_alt1(__int64, __int64);
 __int64 TargetEnumerator_77cc80_alt1(__int64, int*, unsigned int, unsigned int,
@@ -2048,7 +2048,7 @@ __int64 ITarget_773420(__int64* a1, __int64 a2)
             goto LABEL_698;
           }
         LABEL_716:
-          GameRoutine_60a310_alt3();
+          std_throw_bad_function_call_alt3();
         }
         v310 = 0;
       LABEL_698:
@@ -2753,7 +2753,7 @@ __int64 game_map_ITarget_Enumerate(__int64 a1, long double a2)
 
   v5_.v5[0] = GameData_1f97a90;
   v5_.v6 = v5_.v5;
-  v2 = GameRoutine_773420(a1, (__int64)v5_.v5, a2);
+  v2 = ITarget_773420_rt(a1, (__int64)v5_.v5, a2);
   if (v5_.v6 == v5_.v5) {
     v3 = 32;
     goto LABEL_5;
@@ -2954,7 +2954,7 @@ void ITarget_776720(__int64 a1, char a2, char a3, unsigned __int8 a4,
   if (v6 != 0) {
     if (v6 < 0) {
     LABEL_262:
-      GameRoutine_74e1f0_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v9 = 4LL * v6;
     v10 = a4;
@@ -3035,7 +3035,7 @@ void ITarget_776720(__int64 a1, char a2, char a3, unsigned __int8 a4,
         }
         if (v31 >> 62 != 0) {
         LABEL_263:
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v32 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v31, 16, 0);
@@ -3613,7 +3613,7 @@ LABEL_156:
           v178 = v157[1];
           v179 = v158;
           if (v159 == 0) {
-            GameRoutine_60a310_alt2();
+            std_throw_bad_function_call_alt2();
           }
           (*(void (**)(__int64, int*, int*))(*(_QWORD*)v159 + 48LL))(
               v159, &v179, &v178);
@@ -3924,7 +3924,7 @@ __int64 game_map_ITarget_EnumerateSubTarget_lambda0_Invoke(__int64 a1, int* a2,
       goto LABEL_43;
     }
   LABEL_44:
-    GameRoutine_60a310_alt2(),
+    std_throw_bad_function_call_alt2(),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
@@ -4106,7 +4106,7 @@ __int64 game_map_ITarget_EnumerateSubTarget_lambda1_Invoke(__int64 a1, int* a2,
       goto LABEL_14;
     }
   LABEL_15:
-    GameRoutine_60a310_alt3();
+    std_throw_bad_function_call_alt3();
   }
   v9 = v14_.v15;
   v14_.v15 |= 8u;
@@ -4281,7 +4281,7 @@ __int64 game_map_ITarget_EachSelectable_lambda1_Invoke(__int64 a1, __int64 a2)
               1) != 0)) {
       v7 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL);
       if (v7 == 0) {
-        GameRoutine_60a310_alt2();
+        std_throw_bad_function_call_alt2();
       }
       return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v7 + 48LL))(v7, a2);
     }

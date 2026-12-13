@@ -10,7 +10,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f8b0[14];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 MapPanelRage_f19700(__int64 result, _QWORD* a2);
 _QWORD* MapPanelRage_f19840(_QWORD* a1, _QWORD* a2);
 __int64 game_map_MapPanelRage_UpdateRage_lambda0_Invoke_f1a670(__int64 a1,
@@ -1085,7 +1085,7 @@ _BYTE* MapPanelRage_f1a700(_QWORD* a1, __int64 a2)
     v9 = v8 >> 2;
     v10 = (v8 >> 2) + 1;
     if (v10 >> 62 != 0) {
-      GameRoutine_74e1f0(a1);
+      std_vector_throw_length_error(a1);
     }
     v11 = v2 - (_QWORD)v7;
     if (v11 >> 1 > v10) {

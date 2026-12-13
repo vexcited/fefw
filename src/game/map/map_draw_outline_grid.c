@@ -49,7 +49,7 @@ __int64* GameHr_f9f5c0(__int64**, __int64*);
 __int64* GameRoutine_f155c0_alt1(__int64* result, char*, char*,
                                  unsigned __int64) __asm__("GameHr_f155c0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_f9f480_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f9f480m");
+void GameMapDestroy_f9f480_alt1(_QWORD*) __asm__("_Z21GameMapDestroy_f9f480m");
 void MeshData_f555a0_alt1(float32x4_t*, float32x4_t*, unsigned __int64*,
                           unsigned __int64*) __asm__("MeshData_f555a0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -827,8 +827,8 @@ void MapDrawOutlineGrid_DeletingDestructor(__int64 a1)
   __int64 v2;
 
   *(_QWORD*)a1 = game_map_MapDrawOutlineGrid_vtable;
-  GameRoutine_f9f480_alt1(*(_QWORD**)(a1 + 48));
-  GameRoutine_f9f480_alt1(*(_QWORD**)(a1 + 24));
+  GameMapDestroy_f9f480_alt1(*(_QWORD**)(a1 + 48));
+  GameMapDestroy_f9f480_alt1(*(_QWORD**)(a1 + 24));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

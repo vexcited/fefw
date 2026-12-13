@@ -11,7 +11,7 @@ __int64 game_map_MapPanelTargetSelectSub_UpdateTarget_lambda1_Invoke(
 _QWORD* MapPanelTargetSelect_f17c00(_QWORD*, _QWORD*);
 _QWORD* game_map_DeployData_TargetEnumerateSubTarget(__int64, __int64*, int);
 __int64 DeployData_f25050(__int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 MapDrawConst_fcbcc0(__int64, int, unsigned __int8, unsigned __int8,
                             __int64, char);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -45,9 +45,9 @@ __int64* MapPanelTargetSelect_f17c00_alt1(__int64**, __int64*) __asm__(
     "MapPanelTargetSelect_f17c00");
 __int64 GameHr_fcacb0(__int64, __int64, __int64, __int64, __int64, __int16,
                       __int64);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_f172c0_alt1(float, __int64, _QWORD*,
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
+__int64 game_map_f172c0_rt_alt1(float, __int64, _QWORD*,
                                 __int64) __asm__("game_map_f172c0");
 __int64 MapPanelTargetSelect_f176c0(__int64**, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -476,7 +476,8 @@ void MapPanelTargetSelectSub_Unknown4(__int64 a1)
   v11_.v18 = 0;
   v11_.v19 = 0;
   v11_.v15 = 0x700000000LL;
-  GameRoutine_60a020_alt1((__int64)v11_.v11, "MapPanelDeployArtsSelect");
+  fw_text_String_Assign_terminated_text_alt1((__int64)v11_.v11,
+                                             "MapPanelDeployArtsSelect");
   v2 = *(unsigned int*)(a1 + 40);
   if ((unsigned int)v2 >= 0x2C) {
     String_60a250("array::at");
@@ -497,7 +498,7 @@ void MapPanelTargetSelectSub_Unknown4(__int64 a1)
   LANES128(v8).n128_u64[1] = LANES128(v6).n128_u64[0];
   v11_.v13 = v8;
   v11_.v14 = v7;
-  GameRoutine_f172c0_alt1(0x1.0000000000000p+0f, a1, (_QWORD*)(a1 + 16),
+  game_map_f172c0_rt_alt1(0x1.0000000000000p+0f, a1, (_QWORD*)(a1 + 16),
                           (__int64)v11_.v11);
   if ((v11_.v11[0] & 1) != 0 && v11_.v12 != 0) {
     v10 = 128;

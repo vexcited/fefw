@@ -42,7 +42,7 @@ extern __int64* GameData_212cff0[4];
 extern __int64* GameData_212d258[2];
 extern __int64* GameData_212da50[3];
 __int64 ProcMapSeqTargetSelect_Destructor(__int64 a1, long double a2);
-__int64 GameRoutine_78e5d0(__int64, long double);
+__int64 ProcMapSeqTargetSelect_78e5d0_rt(__int64, long double);
 __int64 game_map_anonymous_78f220(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MapCombatPrediction_19f3aa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 VTarget_7797e0(_DWORD*, unsigned __int8);
@@ -65,12 +65,12 @@ float game_map_anonymous_ProcMapSeqTargetSelect_UpdateFocus_closure_Invoke(
 __int64 ProcMapSeqTargetSelect_78e3c0(__int64 a1, unsigned __int8 a2);
 __int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2);
 __int64 ProcMapSeqTargetSelect_78f500(__int64 a1);
-__int64 GameRoutine_78d280_alt1(__int64, _BYTE*) __asm__("game_map_78d280");
+__int64 game_map_78d280_rt_alt1(__int64, _BYTE*) __asm__("game_map_78d280");
 float fmodf_alt1(float, float) __asm__("fmodf");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
 __int64 BattleInfo_790b00(__int64, __int64);
 __int64 GameHr_15c5b40(__int64, __int64);
-__int64 GameHr_f09ad0(__int64 result, __int64, char);
+__int64 MapDrawManager_f09ad0(__int64 result, __int64, char);
 __int64 GameHr_7992e0(__int64);
 __int64 VTarget_77a640(__int64);
 __int64 game_map_78d280(__int64, _BYTE*);
@@ -241,7 +241,7 @@ LABEL_20:
   }
   v23 = (_BYTE*)(v21 + v22 + 12LL * v20 + 4);
 LABEL_34:
-  GameRoutine_78d280_alt1(a1, v23);
+  game_map_78d280_rt_alt1(a1, v23);
   return 1;
 }
 
@@ -560,7 +560,7 @@ LABEL_entry:
         game_map_790ba0(a1 + 11600);
         *(_BYTE*)(a1 + 22873) |= 1u;
         if (GameData_21cd120 != 0) {
-          GameHr_f09ad0(GameData_21cd120, a1 + 288, 1);
+          MapDrawManager_f09ad0(GameData_21cd120, a1 + 288, 1);
         }
         goto LABEL_85;
       }
@@ -630,7 +630,7 @@ __int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2)
   LABEL_13:
     *(_BYTE*)(a1 + 23272) =
         *(_QWORD*)(a1 + 22936) - *(_QWORD*)(a1 + 22928) < 0x11u;
-    GameRoutine_78e5d0(a1, a2);
+    ProcMapSeqTargetSelect_78e5d0_rt(a1, a2);
     snd_Fade_Fade_10c830(v18, 0.0);
     snd_play_ff2d0((void*)(&v17_.v17), "SE_SYS_Cursor_Target",
                    "SE_SYS_Cursor_Target", v18, 0, 65537, 0, 0.0, 1.0);

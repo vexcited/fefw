@@ -122,7 +122,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 ProcNextSeq_16b06e0();
 _QWORD* RouteMenuItem_166e450_alt1(__int64, __int64, __int64, __int64,
                                    __int64) __asm__("RouteMenuItem_166e450");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcNextSeq_Destructor(__int64 a1);
@@ -1111,7 +1111,7 @@ LABEL_11:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void __attribute__((noreturn)) ProcNextSeq_DeletingDestructor()

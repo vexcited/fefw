@@ -21,15 +21,14 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64
 ProcHonorMenu_Unknown85_alt1(__int64 a1) __asm__("ProcHonorMenu_Unknown85");
 __int64 ProcHonorMenu_Unknown93(__int64 result);
 __int64 ProcHonorMenu_Unknown139(_BYTE* a1, __int64* a2);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void ProcHonorMenu_Unknown85(__int64 a1);
 
@@ -47,8 +46,7 @@ void ProcHonorMenu_Unknown85(__int64 a1)
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v1 = "MID_SysMenu_Honor_Part3";
   }
-  v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v1, 0,
-                               &tag_);
+  v3 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v1, 0, &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),
@@ -101,7 +99,7 @@ __int64 ProcHonorMenu_Unknown139(_BYTE* a1, __int64* a2)
       v9 = v5 - *a2;
       v10 = 1 - 0x3333333333333333LL * (v9 >> 3);
       if (v10 > 0x666666666666666LL) {
-        GameRoutine_874520(result);
+        std_vector_throw_length_error(result);
       }
       v11 = fw_memory_g_heap_manager_ptr;
       v12 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v6 - v8) >> 3);

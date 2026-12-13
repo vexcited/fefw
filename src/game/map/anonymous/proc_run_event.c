@@ -26,7 +26,7 @@ extern char GameData_21f250c;
 extern char game_script_map_event_g_active_unit;
 extern char* GameData_212db30[15];
 extern int GameData_220b68c;
-void __attribute__((noreturn)) GameRoutine_c8c1e0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 ProcRunEvent_Destructor_c8bd80_alt1(__int64 a1) __asm__(
     "ProcRunEvent_Destructor_c8bd80");
 __int64 ProcRunEvent_DeletingDestructor_c8be80_alt1(__int64 a1) __asm__(
@@ -43,11 +43,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void __attribute__((noreturn))
-GameRoutine_c8c1e0_alt1() __asm__("GameRoutine_c8c1e0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcRunEvent_Destructor_c8bd80(__int64 a1);
@@ -92,7 +92,7 @@ void ProcRunEvent_Destructor_c8bd80(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcRunEvent_DeletingDestructor_c8be80(__int64 a1)
@@ -135,7 +135,7 @@ void ProcRunEvent_DeletingDestructor_c8be80(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v8 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v8 = 56;
@@ -212,7 +212,7 @@ __int64 ProcRunEvent_Unknown20(__int64 a1)
       v10 = v7 - v6;
       if (v7 != v6) {
         if (v10 < 0) {
-          GameRoutine_c8c1e0_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v11 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, v7 - v6, 16, 0);

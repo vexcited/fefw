@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ui_1567590(_QWORD, _QWORD);
-__int64 GameHr_f09ca0(void);
+__int64 MapDrawManager_f09ca0_hr(void);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 GameData_212d020[5];
@@ -15,8 +15,10 @@ extern __int64* GameData_2131a00[7];
 extern __int64* game_g_empty_item_ptr;
 __int64 MapUnitCommandAttackMenu_161eea0(__int64 a1);
 __int64 MapUnitCommandAttackMenu_161eec0(__int64 a1);
-__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
-__int64 GameRoutine_f09ca0_alt1(_QWORD*, __int64) __asm__("GameHr_f09ca0");
+__int64 ui_1567590_rt_alt1(__int64 result, char) __asm__("ui_1567590");
+__int64
+MapDrawManager_f09ca0_rt_alt1(_QWORD*,
+                              __int64) __asm__("MapDrawManager_f09ca0_hr");
 __int64 game_gameui_anonymous_15d2000(__int64, __int64, __int64);
 __int64 game_gameui_anonymous_15d2830(__int64, __int64, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -122,7 +124,7 @@ __int64 MapUnitCommandAttackMenu_161eec0(__int64 a1)
       v23_.v24 = 1;
       strcpy((char*)v23_.v30, ",CommandAttackMenu_Base");
       v23_.v23[1] = v15;
-      GameRoutine_f09ca0_alt1(v11, (__int64)v23_.v23);
+      MapDrawManager_f09ca0_rt_alt1(v11, (__int64)v23_.v23);
       if ((v23_.v30[0] & 1) != 0 && v23_.v30[2] != 0) {
         v16 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -154,7 +156,7 @@ __int64 MapUnitCommandAttackMenu_161eec0(__int64 a1)
   LABEL_31:
     v21 = 1;
   }
-  return GameRoutine_1567590_alt1((__int64)"StatusChange", v21);
+  return ui_1567590_rt_alt1((__int64)"StatusChange", v21);
 }
 
 #pragma GCC visibility pop

@@ -9,7 +9,8 @@ extern __int128 GameData_1a83590;
 extern _UNKNOWN* GameData_212c2f8;
 extern __int128 GameData_21a5670;
 extern _UNKNOWN GameData_21a5680;
-float GameRoutine_1002e20(unsigned __int64 a1, unsigned __int8* a2, int a3);
+float HeightCellMap_1002e20_rt(unsigned __int64 a1, unsigned __int8* a2,
+                               int a3);
 int __cxa_guard_acquire_plt(__int64);
 void __cxa_guard_release_plt(__int64);
 
@@ -41,7 +42,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_fccb90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_fccb90(void);
 __int64 MapDrawConst_fcbcc0_alt2(__int64 a1, int a2, unsigned __int8 a3,
                                  unsigned __int8 a4, __int64 a5,
                                  char a6) __asm__("MapDrawConst_fcbcc0");
@@ -72,9 +73,9 @@ extern __int64 GameData_21a60e0;
 long double game_7a7da0(_QWORD, _QWORD);
 unsigned __int64 HeightCellMap_1002e20(unsigned __int64 result,
                                        unsigned __int8*, int);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_74e1f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_74e1f0();
 void __attribute__((noreturn)) String_60a250(_QWORD);
 void game_map_MapDrawConst_AddCellPlaneMask_alt1(
     __int64 a1, float32x4_t* a2, int a3, int a4, int a5,
@@ -89,7 +90,7 @@ __int64 MapDrawConst_fcc820(__int64 a1, float32x4_t* a2, float32x4_t* a3,
                             unsigned __int8 a6);
 _QWORD* game_10027c0(_QWORD*, char*);
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 MapDrawConst_fcbcc0(__int64 a1, int a2, char a3, char a4, __int64 a5,
                             char a6);
@@ -100,7 +101,8 @@ __int64 MapDrawConst_fcbcc0_alt3(long double, __int64, int, unsigned __int8,
                                  char) __asm__("MapDrawConst_fcbcc0");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __attribute__((noreturn))
-GameRoutine_fccb90_alt1() __asm__("GameRoutine_fccb90");
+std_vector_throw_length_error_fccb90_alt1() __asm__(
+    "std_vector_throw_length_error_fccb90");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -113,7 +115,7 @@ __int64 MapDrawConst_fcbcc0_alt4(long double, __int64, int, unsigned __int8,
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 int __cxa_guard_acquire_alt2(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt2();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt2();
 void __cxa_guard_release_alt2(__int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 
@@ -227,7 +229,7 @@ void game_map_MapDrawConst_AddCellPlaneMask(__int64 a1, float32x4_t* a2, int a3,
           v13 = (__int64)(v8 - v64_.v64) >> 2;
           v14 = v13 + 1;
           if ((unsigned __int64)(v13 + 1) >> 62 != 0) {
-            GameRoutine_74e1f0(),
+            std_vector_throw_length_error_74e1f0(),
                 v43 = COERCE_AS(__typeof__(v43),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
           }
@@ -242,7 +244,7 @@ void game_map_MapDrawConst_AddCellPlaneMask(__int64 a1, float32x4_t* a2, int a3,
             v16 = v14;
           }
           if (v16 >> 62 != 0) {
-            GameRoutine_60a210_alt2(),
+            std_throw_bad_array_new_length_alt2(),
                 v43 = COERCE_AS(__typeof__(v43),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
           }
@@ -812,7 +814,7 @@ void MapDrawConst_fcc360(__int64 a1, __int64 a2)
           v15 = v5;
           v14 = v8;
           if (v9 == 0) {
-            GameRoutine_60a310_alt1();
+            std_throw_bad_function_call_alt1();
           }
           (*(void (**)(__int64, __int64*, float*))(*(_QWORD*)v9 + 48LL))(
               v9, &v15, &v14);
@@ -1005,7 +1007,7 @@ void MapDrawConst_fcc660(__int64* a1, __int64 a2)
     v8 = v3 - *a1;
     v9 = 1 - 0x5555555555555555LL * (v8 >> 4);
     if (v9 > 0x555555555555555LL) {
-      GameRoutine_fccb90_alt1();
+      std_vector_throw_length_error_fccb90_alt1();
     }
     v10 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v2 - v7) >> 4);
     if (2 * v10 > v9) {
@@ -1018,7 +1020,7 @@ void MapDrawConst_fcc660(__int64* a1, __int64 a2)
       v11 = v9;
     }
     if (v11 > 0x555555555555555LL) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v12 = 3 * v11;
     v13 = fw_memory_g_heap_manager_ptr;
@@ -1381,7 +1383,7 @@ __attribute__((swiftcall)) void MapDrawConst_fcb470(PSEUDO_X8 x8_,
     v39_.a2[0] = a1;
     v39_.a2[1] = w2_0;
     v39_.v42 = 0;
-    v9 = GameRoutine_1002e20(v8 + 72, v39_.a2, a3);
+    v9 = HeightCellMap_1002e20_rt(v8 + 72, v39_.a2, a3);
     v11 = v9;
     v12 = v9;
     v13 = v9;

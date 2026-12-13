@@ -4,7 +4,7 @@
 
 __int64 Impl_12439e0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_12adb70(_QWORD, unsigned int);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
         _QWORD);
@@ -20,7 +20,7 @@ extern __int64 GameData_21ca310;
 extern __int64 GameData_2240178;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_12352b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 RecordSerializer_123cfa0(__int64 a1, __int64 a2);
@@ -35,7 +35,7 @@ RecordSerializer_123d810_alt2(__int64* result,
                               __int64* a2) __asm__("RecordSerializer_123d810");
 void RecordSerializer_126ad60(__int64 a1, __int64 a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_660f80_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
     "EEE19__add_back_capacityEv");
 void RecordSerializer_123d810_alt1(__int64*, __int64*) __asm__(
@@ -49,8 +49,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 void __attribute__((noreturn))
-GameRoutine_12352b0_alt1() __asm__("GameRoutine_12352b0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void RecordSerializer_123d810(__int64* a1, __int64* a2);
 
@@ -231,7 +231,7 @@ __int64 RecordSerializer_123d170(__int64 a1)
         v14 = v19;
       }
     }
-    GameRoutine_60a020(v3 + 40, v14);
+    fw_text_String_Assign_terminated_text(v3 + 40, v14);
     v20 = *(int*)(a1 + 20);
     v21 = *(_QWORD*)(a1 + 8);
     v22 = &GameData_1a9f09e;
@@ -248,7 +248,7 @@ __int64 RecordSerializer_123d170(__int64 a1)
         v22 = v27;
       }
     }
-    return GameRoutine_60a020(v3 + 168, v22);
+    return fw_text_String_Assign_terminated_text(v3 + 168, v22);
   }
 }
 
@@ -398,7 +398,7 @@ void RecordSerializer_123d650(__int64 a1, __int64 a2)
   }
   v8 = *(_QWORD*)(a1 + 64) + *(_QWORD*)(a1 + 56);
   if (v7 == v8) {
-    GameRoutine_660f80_alt1((__int64*)(a1 + 24)),
+    std_deque_add_back_capacity_alt1((__int64*)(a1 + 24)),
         v11 = COERCE_AS(__typeof__(v11),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v2 = *(_QWORD*)(a1 + 32);
@@ -488,7 +488,7 @@ void RecordSerializer_123d810(__int64* a1, __int64* a2)
     v8 = v3 - *a1;
     v9 = 1 - 0x5555555555555555LL * (v8 >> 2);
     if (v9 > 0x1555555555555555LL) {
-      GameRoutine_12352b0_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v2 - v7) >> 2);
@@ -503,7 +503,7 @@ void RecordSerializer_123d810(__int64* a1, __int64* a2)
     }
     if (v12 != 0) {
       if (v12 > 0x1555555555555555LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v13 = a2;
       v14 = fw_memory_HeapManager_Allocate_alt1(
@@ -1230,7 +1230,7 @@ void RecordSerializer_126ad60(__int64 a1, __int64 a2)
     }
     v182 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
     if (v181 == v182) {
-      GameRoutine_660f80_alt1((__int64*)(a2 + 24));
+      std_deque_add_back_capacity_alt1((__int64*)(a2 + 24));
       v178 = *(_QWORD*)(a2 + 32);
       v182 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
       v183 = *(_DWORD*)(a2 + 20);

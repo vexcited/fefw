@@ -164,7 +164,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 std___1___next_prime(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_map_anonymous_TrickEntity_EachObject_closure_Invoke(__int64 a1,
                                                                  int* a2,
@@ -190,15 +190,15 @@ _BYTE* game_map_anonymous_TrickEntity_GetTargetPoss_closure_Invoke(__int64 a1,
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void TrickEntity_7d1480_alt1(__int64) __asm__("TrickEntity_7d1480");
-__int64 GameRoutine_6e5dc0_alt1(__int64) __asm__(
+__int64 game_PersonData_const_game_Stream_ReadData_alt1(__int64) __asm__(
     "_ZN4game6Stream8ReadDataINS_10PersonDataEEEPKT_v");
-__int64 GameRoutine_6e9760_alt1(__int64) __asm__(
+__int64 game_ItemData_const_game_Stream_ReadShortData_alt1(__int64) __asm__(
     "_ZN4game6Stream13ReadShortDataINS_8ItemDataEEEPKT_v");
-__int64 GameRoutine_6e98a0_alt1(__int64) __asm__(
+__int64 game_ItemData_const_game_Stream_ReadData_alt1(__int64) __asm__(
     "_ZN4game6Stream8ReadDataINS_8ItemDataEEEPKT_v");
-__int64 GameRoutine_72ca20_alt1(__int64) __asm__(
+__int64 game_TerrainData_const_game_Stream_ReadData_alt1(__int64) __asm__(
     "_ZN4game6Stream8ReadDataINS_11TerrainDataEEEPKT_v");
-__int64 GameRoutine_7c8860_alt1(__int64) __asm__(
+__int64 game_SkillData_const_game_Stream_ReadData_alt1(__int64) __asm__(
     "_ZN4game6Stream8ReadDataINS_9SkillDataEEEPKT_v");
 void game_map_7cb980(__int64, int, int, int, int);
 bool TrickEntity_Unknown85(_QWORD* a1);
@@ -1017,10 +1017,10 @@ __int64 TrickEntity_Unknown92(__int64 a1, __int64 a2)
       v47 = 0;
     }
     else {
-      v47 = GameRoutine_6e98a0_alt1(a2);
+      v47 = game_ItemData_const_game_Stream_ReadData_alt1(a2);
     }
     *(_QWORD*)(a1 + 32) = v47;
-    result = GameRoutine_72ca20_alt1(a2);
+    result = game_TerrainData_const_game_Stream_ReadData_alt1(a2);
     *(_QWORD*)(a1 + 40) = 0;
     *(_QWORD*)(a1 + 48) = result;
     if (v6 != 4) {
@@ -1044,7 +1044,7 @@ __int64 TrickEntity_Unknown92(__int64 a1, __int64 a2)
       goto LABEL_84;
     }
     if (v49 == 3) {
-      result = GameRoutine_6e5dc0_alt1(a2);
+      result = game_PersonData_const_game_Stream_ReadData_alt1(a2);
       if (result != 0) {
       LABEL_26:
         v50 = *(unsigned __int16*)(result + 16);
@@ -1057,7 +1057,7 @@ __int64 TrickEntity_Unknown92(__int64 a1, __int64 a2)
       if (v49 != 4) {
         return result;
       }
-      result = GameRoutine_7c8860_alt1(a2);
+      result = game_SkillData_const_game_Stream_ReadData_alt1(a2);
       if (result != 0) {
         goto LABEL_26;
       }
@@ -1110,7 +1110,7 @@ __int64 TrickEntity_Unknown92(__int64 a1, __int64 a2)
   v24 = v27 | (*(unsigned __int8*)(v26 + v25 + 1) << 8);
 LABEL_9:
   *(_WORD*)(a1 + 18) = v24;
-  result = GameRoutine_6e9760_alt1(a2);
+  result = game_ItemData_const_game_Stream_ReadShortData_alt1(a2);
   *(_QWORD*)(a1 + 32) = result;
   v29 = 0;
   v30 = *(int*)(a2 + 20);
@@ -1281,7 +1281,7 @@ LABEL_70:
     goto LABEL_78;
   }
   if (v76 == 3) {
-    result = GameRoutine_6e5dc0_alt1(a2);
+    result = game_PersonData_const_game_Stream_ReadData_alt1(a2);
     if (result == 0) {
       goto LABEL_77;
     }
@@ -1291,7 +1291,7 @@ LABEL_70:
     *(_DWORD*)(a1 + 28) = v77;
   }
   else if (v76 == 4) {
-    result = GameRoutine_7c8860_alt1(a2);
+    result = game_SkillData_const_game_Stream_ReadData_alt1(a2);
     if (result != 0) {
       goto LABEL_74;
     }
@@ -1494,7 +1494,7 @@ __int64 TrickEntity_Unknown95(__int64 a1, __int64 a2, __int64 a3)
                         v99 = v79;
                         if (v89 == 0) {
                         LABEL_153:
-                          GameRoutine_60a310_alt1();
+                          std_throw_bad_function_call_alt1();
                         }
                         result = (*(__int64 (**)(__int64, int*, unsigned int*))(
                             *(_QWORD*)v89 + 48LL))(v89, &v99, &v98);
@@ -2770,7 +2770,7 @@ __int64 game_map_anonymous_TrickEntity_EachObject_closure_Invoke(__int64 a1,
   LABEL_84:
     v42 = *(_QWORD*)(a1 + 48);
     if (v42 == 0) {
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
     return (*(__int64 (**)(__int64, __int64 (***)(void)))(*(_QWORD*)v42 +
                                                           48LL))(v42, v5);

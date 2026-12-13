@@ -9,7 +9,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_8e5690(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 game_map_BattleSkills_Add_lambda0_Invoke(__int64 result, int* a2);
 
 __int64 game_map_BattleSkills_Add_lambda0_Invoke(__int64 result, int* a2)
@@ -48,7 +48,7 @@ __int64 game_map_BattleSkills_Add_lambda0_Invoke(__int64 result, int* a2)
     v12 = v8 - *v2;
     v13 = 1 - 0x5555555555555555LL * (v12 >> 2);
     if (v13 > 0x1555555555555555LL) {
-      GameRoutine_8e5690();
+      std_vector_throw_length_error();
     }
     v14 = fw_memory_g_heap_manager_ptr;
     v15 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v9 - v11) >> 2);

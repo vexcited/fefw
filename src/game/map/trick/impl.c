@@ -16,7 +16,7 @@ extern __int64* GameData_212ce98[2];
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_7d18f0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64);
 _QWORD* game_map_trick_7cb620(__int64 a1, __int64 a2, int a3);
 
@@ -117,7 +117,7 @@ _QWORD* game_map_trick_7cb620(__int64 a1, __int64 a2, int a3)
                 v23 = ((__int64)v20 - v21) >> 3;
                 v24 = v23 + 1;
                 if ((unsigned __int64)(v23 + 1) >> 61 != 0) {
-                  GameRoutine_7d18f0();
+                  std_vector_throw_length_error();
                 }
                 v25 = v19 - v21;
                 if (v25 >> 2 > v24) {

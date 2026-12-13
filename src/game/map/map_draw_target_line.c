@@ -5,7 +5,7 @@
 __int64 Unit_6c8a80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Unit_6c9cf0(_QWORD, _QWORD);
 __int64 GameHr_752850(void);
-__int64 GameHr_f0a0d0(__int64, int);
+__int64 MapDrawManager_f0a0d0(__int64, int);
 __int64 _Z21GameMapDestroy_f235c0m(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD);
@@ -45,7 +45,7 @@ __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
 bool game_gameui_UnitUtil_CheckDangerCritical(__int64, __int64);
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_740050();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void MapDrawTargetLine_Unknown2(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -341,7 +341,7 @@ LABEL_34:
           v35 = ((__int64)v31 - v33) >> 3;
           v36 = v35 + 1;
           if ((unsigned __int64)(v35 + 1) >> 61 != 0) {
-            GameRoutine_740050();
+            std_vector_throw_length_error();
           }
           v37 = v30 - v33;
           if (v37 >> 2 > v36) {
@@ -2621,7 +2621,7 @@ bool MapDrawTargetLine_Unknown6(__int64 a1)
   v2 = GameData_212d020[0];
   v3 = *(_QWORD*)GameData_212d020[0];
   v4 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 40LL))(a1);
-  if ((GameHr_f0a0d0(v3, v4) & 1) == 0) {
+  if ((MapDrawManager_f0a0d0(v3, v4) & 1) == 0) {
     return false;
   }
   v5 = *(_QWORD*)v2;

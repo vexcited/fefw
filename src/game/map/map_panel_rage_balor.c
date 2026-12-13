@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f19700(_QWORD, _QWORD);
+__int64 MapPanelRage_f19700_rt(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_map_MapPanelRageBalor_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;

@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12UnitInfoClanEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
 __int64 AsyncLoadThumbImage_18ba690(_QWORD, _QWORD);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_158a7c0(_QWORD);
 __int64 EquipUnitSelectMenu_16cd870(void);
 __int64 EquipUnitSelectMenu_16cdee0(_QWORD);
@@ -24,12 +24,14 @@ extern __int64* GameData_212e008[9];
 __int64
 ProcRouteMenu_Unknown84_alt1(__int64 a1) __asm__("ProcRouteMenu_Unknown84");
 __int64 ProcRouteMenu_Unknown88(_QWORD* a1);
-__attribute__((swiftcall)) void
-GameRoutine_1572980_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control12UnitInfoClanEEEN"
-    "St3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
-__int64
-GameRoutine_16cd870_alt1(_DWORD*) __asm__("EquipUnitSelectMenu_16cd870");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "12UnitInfoClanEEEN"
+                      "St3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_"
+                      "11char_traitsIcEEEE");
+__int64 EquipUnitSelectMenu_16cd870_rt_alt1(_DWORD*) __asm__(
+    "EquipUnitSelectMenu_16cd870");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Manager_136afb0(__int64, unsigned int, _BYTE*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -61,7 +63,7 @@ __int64 ProcRouteMenu_Unknown84(_DWORD* a1)
     __int64 v13;
   } v12_;
 
-  result = GameRoutine_16cd870_alt1(a1);
+  result = EquipUnitSelectMenu_16cd870_rt_alt1(a1);
   if (game_GameModeData_instance_ == 0) {
     return result;
   }
@@ -80,7 +82,7 @@ __int64 ProcRouteMenu_Unknown84(_DWORD* a1)
   v5 = (__int64*)(*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 1152LL))(a1);
   v11[0] = (__int64)"L_Clan";
   v11[1] = 6;
-  GameRoutine_1572980_alt1((void*)(&v12_.v12), v5, v11);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v12_.v12), v5, v11);
   if (v12_.v13 != 0) {
     v6 = std___1___shared_weak_count_lock_alt1(v12_.v13);
     v7 = v12_.v12;
@@ -185,8 +187,8 @@ __int64 ProcRouteMenu_Unknown88(_QWORD* a1)
         v9 = result;
         result = Manager_136afb0(ui_Manager_instance_ + 1264, 5, (char*)v8);
         if ((result & 1) != 0) {
-          return GameRoutine_136a920(ui_Manager_instance_ + 1264, v9, 0, 5,
-                                     *(_QWORD*)(v3 + 48));
+          return Manager_136a920_rt(ui_Manager_instance_ + 1264, v9, 0, 5,
+                                    *(_QWORD*)(v3 + 48));
         }
       }
     }

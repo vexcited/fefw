@@ -10,7 +10,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 extern __int64* GameData_212c878[6];
-void __attribute__((noreturn)) GameRoutine_1620920(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64
@@ -30,8 +30,8 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
 extern __int64 (*GameData_206c488[])();
 extern __int64 (*GameData_206c508[])();
 void __attribute__((noreturn))
-GameRoutine_1620920_alt1() __asm__("GameRoutine_1620920");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 _QWORD* game_map_CommandAttackMenu_Base_CreateBindAssistMenu_alt1(
     _QWORD* a1,
@@ -185,7 +185,7 @@ game_map_CommandAttackMenu_Base_CreateBindAttackMenu_lambda0_Invoke(__int64 a1,
     v12 = (__int64)v9 - *v7;
     v13 = (v12 >> 3) + 1;
     if (v13 >> 61 != 0) {
-      GameRoutine_1620920_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v14 = v8 - v11;
     v15 = fw_memory_g_heap_manager_ptr;
@@ -200,7 +200,7 @@ game_map_CommandAttackMenu_Base_CreateBindAttackMenu_lambda0_Invoke(__int64 a1,
     }
     if (v16 != 0) {
       if (v16 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v17 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v16, 16, 0);
@@ -311,7 +311,7 @@ void game_map_CommandAttackMenu_Base_CreateBindAssistMenu_lambda0_Invoke(
         v11 = (signed __int64)v8 - *v6;
         v12 = (v11 >> 3) + 1;
         if (v12 >> 61 != 0) {
-          GameRoutine_1620920_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v13 = v7 - v10;
         v14 = fw_memory_g_heap_manager_ptr;
@@ -326,7 +326,7 @@ void game_map_CommandAttackMenu_Base_CreateBindAssistMenu_lambda0_Invoke(
         }
         if (v15 != 0) {
           if (v15 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v16 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v15, 16, 0);

@@ -19,7 +19,7 @@ extern __int64 (*game_menu_anonymous_ProcNextSeq_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcMainQuestSeq_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcMainQuestSeq_DeletingDestructor");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -79,7 +79,7 @@ LABEL_16:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v9 = 56;

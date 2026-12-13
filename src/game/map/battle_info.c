@@ -4,13 +4,13 @@
 
 __int64 BattleSide_Destructor(_QWORD);
 __int64 UnitUtil_1211e40(__int64);
-__int64 GameRoutine_795d20(_QWORD, _QWORD, _QWORD);
+__int64 BattleInfo_795d20_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_7992e0(_QWORD);
 __int64 GameHr_799880(_QWORD, _QWORD);
 __int64 BattleSide_79e950(_QWORD, _QWORD);
 __int64 BattleSide_79eba0(_QWORD);
 __int64 BattleSide_7a1f40(_QWORD, _QWORD);
-__int64 GameRoutine_7a7840(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BattleScenes_7a7840_rt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_810fc0(_QWORD, _QWORD);
 __int64 GameHr_8e3d20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_97e390(_QWORD, _QWORD);
@@ -63,9 +63,9 @@ __int64 BattleInfo_797c80(__int64 a1);
 __int64 BattleInfo_797e40(__int64 a1, unsigned __int8* a2);
 __int64 BattleInfo_795fc0_alt1(_QWORD, _QWORD,
                                _QWORD) __asm__("BattleInfo_795fc0");
-__int64 GameRoutine_798a60(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_798a60_alt1(__int64, __int64, __int64,
-                                unsigned int) __asm__("GameRoutine_798a60");
+__int64 BattleInfo_798a60_rt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BattleInfo_798a60_rt_alt1(__int64, __int64, __int64,
+                                  unsigned int) __asm__("BattleInfo_798a60_rt");
 __int64 game_UnitPool_Get(_QWORD);
 __int64 game_map_BattleInfo_GiveSkillFromItem_lambda0_Invoke(__int64 a1,
                                                              __int64 a2);
@@ -840,7 +840,7 @@ _QWORD* BattleInfo_795b40(_QWORD* result, __int64 a2, _WORD* a3, __int64 a4)
     v18 = v16[42];
     if (v17 != v18) {
       do {
-        result = (_QWORD*)GameRoutine_795d20(v5, a2, v17);
+        result = (_QWORD*)BattleInfo_795d20_rt(v5, a2, v17);
         v17 += 4;
       } while (v17 != v18);
       v16 = *(_QWORD**)(*(_QWORD*)(*(_QWORD*)(*v6 + 64) +
@@ -1006,7 +1006,7 @@ __int64 BattleInfo_795fc0(__int64 a1, __int64 a2, _DWORD* a3)
       v11 = 17;
       v15 = *(_BYTE*)(v12 + 760LL * v14 + 33);
     }
-    result = GameRoutine_7a7840(v8, v11, v9, v10);
+    result = BattleScenes_7a7840_rt(v8, v11, v9, v10);
     *(_DWORD*)(result + 8) = *a3;
   }
   return result;
@@ -2772,7 +2772,7 @@ __int64 game_map_BattleInfo_TryRelianceBind_lambda0_Invoke(__int64 a1,
   else {
     v7 = 0;
   }
-  result = GameRoutine_798a60(
+  result = BattleInfo_798a60_rt(
       v3, v4, v7, *(unsigned __int8*)(**(_QWORD**)(a1 + 32) + 277LL));
   **(_BYTE**)(a1 + 8) |= result & 1;
   return result;
@@ -2932,7 +2932,7 @@ __int64 game_map_BattleInfo_TryRelianceBind_lambda1_Invoke(__int64 a1,
 {
   __int64 result;
 
-  result = GameRoutine_798a60_alt1(
+  result = BattleInfo_798a60_rt_alt1(
       **(_QWORD**)(a1 + 16), **(_QWORD**)(a1 + 24), *a2,
       *(unsigned __int8*)(**(_QWORD**)(a1 + 32) + 277LL));
   **(_BYTE**)(a1 + 8) |= result & 1;
@@ -2959,7 +2959,7 @@ __int64 game_map_BattleInfo_TryRelianceBind_lambda2_Invoke(__int64 a1,
   else {
     v7 = 0;
   }
-  result = GameRoutine_798a60_alt1(
+  result = BattleInfo_798a60_rt_alt1(
       v3, v4, v7,
       *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                                      8LL * **(unsigned __int16**)(a1 + 32)) +
@@ -2973,7 +2973,7 @@ __int64 game_map_BattleInfo_TryRelianceBind_lambda3_Invoke(__int64 a1,
 {
   __int64 result;
 
-  result = GameRoutine_798a60_alt1(
+  result = BattleInfo_798a60_rt_alt1(
       **(_QWORD**)(a1 + 16), **(_QWORD**)(a1 + 24), *a2,
       *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) +
                                      8LL * **(unsigned __int16**)(a1 + 32)) +
@@ -2987,7 +2987,7 @@ __int64 game_map_BattleInfo_TryRelianceBind_lambda4_Invoke(__int64 a1,
 {
   __int64 result;
 
-  result = GameRoutine_798a60_alt1(
+  result = BattleInfo_798a60_rt_alt1(
       **(_QWORD**)(a1 + 16), **(_QWORD**)(a1 + 24), *a2,
       *(unsigned __int8*)(**(_QWORD**)(a1 + 32) + 91LL));
   **(_BYTE**)(a1 + 8) |= result & 1;

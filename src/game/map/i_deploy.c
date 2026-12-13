@@ -19,7 +19,7 @@ __int64 game_map_IDeploy_FillCannon_lambda0_Invoke(__int64 result, _DWORD* a2,
                                                    _DWORD* a3);
 __int64 game_map_IDeploy_FillRegion_lambda0_Invoke(__int64 result, _DWORD* a2,
                                                    _DWORD* a3);
-__int64* GameRoutine_7fb7c0_alt1(
+__int64* void_std_vector_assign_with_size_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
@@ -91,7 +91,7 @@ __int64 IDeploy_7480e0(__int64 a1, int a2, int a3, int* a4)
   *(_DWORD*)(v10 + 16) = a4[4];
   *(_DWORD*)(v10 + 8) = a4[2];
   if ((int*)v10 != a4) {
-    GameRoutine_7fb7c0_alt1(
+    void_std_vector_assign_with_size_alt1(
         (__int64*)(v10 + 24), *((_QWORD*)a4 + 3), *((_QWORD*)a4 + 4),
         (__int64)(*((_QWORD*)a4 + 4) - *((_QWORD*)a4 + 3)) >> 2);
     v11 = *(unsigned __int8*)(v10 + 5);

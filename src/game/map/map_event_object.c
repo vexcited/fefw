@@ -54,9 +54,10 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 GameRoutine_12274e0_alt1(__int64 result,
                                  unsigned __int64*) __asm__("GameHr_12274e0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -209,7 +210,9 @@ void MapEventObject_c8c4c0(__int64 a1, __int64* a2)
     }
     memmove_alt1((__int64)v20, v15, v13);
     v20[v13] = 0;
-    v21 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v51_.v51, "()", 2u);
+    v21 = (__int64*)
+        plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+            (__int64)&v51_.v51, "()", 2u);
     v23 = *v21;
     v22 = v21[1];
     v24 = v21[2];
@@ -728,7 +731,7 @@ unsigned __int64 MapEventObject_c8c9e0(unsigned __int64 result)
                         v27_.v28 = v23;
                         v26 = *(_QWORD*)(v25 + 32);
                         if (v26 == 0) {
-                          GameRoutine_60a310_alt1();
+                          std_throw_bad_function_call_alt1();
                         }
                         (*(void (**)(__int64, __int64*))(*(_QWORD*)v26 + 48LL))(
                             v26, &v27_.v28);

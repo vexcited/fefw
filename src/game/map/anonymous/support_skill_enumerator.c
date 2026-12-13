@@ -16,7 +16,7 @@ extern __int64 GameData_21ca310;
 extern __int64* GameData_212c880[5];
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1(
     _QWORD, _QWORD, _QWORD,
     _QWORD) __asm__("_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64
@@ -31,7 +31,7 @@ __int64 game_68e4c0(_QWORD, _QWORD);
 __int64 game_68e4c0_alt1(__int64, _QWORD*) __asm__("game_68e4c0");
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64 GameData_21ee1b0;
-void __attribute__((noreturn)) GameRoutine_60a310_alt2(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt2(
     _QWORD, _QWORD,
     _QWORD) __asm__("_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64
@@ -296,7 +296,7 @@ game_map_anonymous_SupportSkillEnumerator_EachImpl_closure_Invoke_72e460(
     v9 = *(_QWORD*)(*(_QWORD*)(v3 + 16) + 32LL);
     v10 = **(_QWORD**)(v3 + 8);
     if (v9 == 0) {
-      GameRoutine_60a310_alt2(0, a2, a3);
+      std_throw_bad_function_call_alt2(0, a2, a3);
     }
     result = (*(__int64 (**)(__int64, __int64*, __int64))(*(_QWORD*)v9 + 48LL))(
         v9, &v10, v7);
@@ -463,7 +463,7 @@ LABEL_17:
       for (i = *(_QWORD*)(v35 + 456); v36 != i; v36 += 4) {
         v38 = *(_QWORD*)(*(_QWORD*)(a1 + 48) + 32LL);
         if (v38 == 0) {
-          GameRoutine_60a310_alt1(0, v5, v6, v7);
+          std_throw_bad_function_call_alt1(0, v5, v6, v7);
         }
         result =
             (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v38 + 48LL))(v38, v36);
@@ -531,7 +531,7 @@ __int64 game_map_anonymous_SupportSkillEnumerator_EachImpl_closure0_Invoke(
       do {
         v8 = *(_QWORD*)(*(_QWORD*)(v7 + 16) + 32LL);
         if (v8 == 0) {
-          GameRoutine_60a310_alt1(0, a2, a3, a4);
+          std_throw_bad_function_call_alt1(0, a2, a3, a4);
         }
         result =
             (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v8 + 48LL))(v8, v5);

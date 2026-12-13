@@ -34,9 +34,9 @@ extern __int64* GameData_212cfd0[8];
 extern __int64* game_g_empty_item_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_705570(_QWORD);
-void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a16a80(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_705570(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_74e1f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 bool game_map_TargetMask_Commit(_QWORD* a1, __int64 a2);
 __int64 game_map_TargetMask_GetNextIndex_lambda0_Invoke(__int64 a1, int* a2);
 __int64*
@@ -315,7 +315,7 @@ bool game_map_TargetMask_Commit(_QWORD* a1, __int64 a2)
   }
   if (v25 == (void (***)(_QWORD))*a1) {
   LABEL_256:
-    GameRoutine_a16a80();
+    std_vector_throw_out_of_range();
   }
   VTarget_778140(v25 - 4637, a2, 4, 0);
   (*(v25 - 4637))[3](v25 - 4637);
@@ -489,7 +489,7 @@ LABEL_51:
         v61 = (__int64)(v57 - (_QWORD)v59) >> 2;
         v62 = v61 + 1;
         if ((unsigned __int64)(v61 + 1) >> 62 != 0) {
-          GameRoutine_74e1f0(v37);
+          std_vector_throw_length_error_74e1f0(v37);
         }
         v63 = v56 - (_QWORD)v59;
         if (v63 >> 1 > v62) {
@@ -614,7 +614,7 @@ LABEL_51:
       v86 = ((__int64)v83 - v84) >> 3;
       v87 = v86 + 1;
       if ((unsigned __int64)(v86 + 1) >> 61 != 0) {
-        GameRoutine_705570(v37);
+        std_vector_throw_length_error_705570(v37);
       }
       v88 = v82 - v84;
       if (v88 >> 2 > v87) {

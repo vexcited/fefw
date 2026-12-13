@@ -3,11 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 llvm_libcxx_21_libcxx_include___functional_18659c0(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_8a5530(_QWORD, _QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(_QWORD, _QWORD);
 __int64 FacilityWeaponMenuItem_Unknown3(__int64 a1, __int64 a2);
 __int64 FacilityWeaponMenuItem_ACall(__int64 a1);
-void GameRoutine_18659c0_alt1(__int64, __int64*) __asm__(
-    "llvm_libcxx_21_libcxx_include___functional_18659c0");
+void llvm_libcxx_21_libcxx_include_functional_18659c0_alt1(
+    __int64,
+    __int64*) __asm__("llvm_libcxx_21_libcxx_include___functional_18659c0");
 
 __int64 FacilityWeaponMenuItem_Unknown3(__int64 a1, __int64 a2)
 {
@@ -22,7 +23,7 @@ __int64 FacilityWeaponMenuItem_Unknown3(__int64 a1, __int64 a2)
   v4 = *(__int64**)(v2 + 40);
   v3 = *v4;
   if (v4[1] == *v4) {
-    GameRoutine_8a5530(a1, a2);
+    std_vector_throw_out_of_range(a1, a2);
   }
   return *(_QWORD*)(*(_QWORD*)v3 + 32LL);
 }
@@ -44,7 +45,7 @@ __int64 FacilityWeaponMenuItem_ACall(__int64 a1)
     v3 = *(_QWORD*)(v3 + 152);
   }
   v5[0] = *(_QWORD*)(a1 + 144);
-  GameRoutine_18659c0_alt1(v3, v5);
+  llvm_libcxx_21_libcxx_include_functional_18659c0_alt1(v3, v5);
   return 9;
 }
 

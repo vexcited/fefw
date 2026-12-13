@@ -17,7 +17,7 @@ __int64 ProcRosterUnitSelectMenu_Unknown128(_QWORD* a1);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 char* Element_1886b50(__int64, int, __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 __int64 game_menu_anonymous_1607ae0(__int64 result, __int64 a2);
 
 __int64 game_menu_anonymous_1607ae0(__int64 result, __int64 a2)
@@ -158,9 +158,10 @@ __int64 game_menu_anonymous_1607ae0(__int64 result, __int64 a2)
                                 (*(unsigned __int8*)0x388LL) = 0;
                               }
                             }
-                            result = (__int64)GameRoutine_60a060(
-                                (char*)((unsigned __int8*)0x388LL),
-                                *(_QWORD*)v18, *(_QWORD*)(v18 + 8));
+                            result =
+                                (__int64)fw_text_String_Assign_explicit_length(
+                                    (char*)((unsigned __int8*)0x388LL),
+                                    *(_QWORD*)v18, *(_QWORD*)(v18 + 8));
                           }
                           else if (((*(unsigned __int8*)0x388LL) & 1) != 0) {
                             *(*(_BYTE**)0x398LL) = 0;
@@ -229,9 +230,10 @@ __int64 game_menu_anonymous_1607ae0(__int64 result, __int64 a2)
                                 (*(unsigned __int8*)0x370LL) = 0;
                               }
                             }
-                            result = (__int64)GameRoutine_60a060(
-                                (char*)((unsigned __int8*)0x370LL),
-                                *(_QWORD*)v25, *(_QWORD*)(v25 + 8));
+                            result =
+                                (__int64)fw_text_String_Assign_explicit_length(
+                                    (char*)((unsigned __int8*)0x370LL),
+                                    *(_QWORD*)v25, *(_QWORD*)(v25 + 8));
                           }
                           else if (((*(unsigned __int8*)0x370LL) & 1) != 0) {
                             *(*(_BYTE**)0x380LL) = 0;

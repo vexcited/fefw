@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void QuestSupport_1030ce0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void GameRoutine_8903a0(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void TimelineFile_8903a0_rt(PSEUDO_X8, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1845b60(_QWORD);
+__int64 game_menu_anonymous_ProcQuestMenu_ShowMap_1845b60(_QWORD);
 __int64 llvm_libcxx_21_libcxx_include___functional_1847710(_QWORD, _QWORD,
                                                            _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -42,7 +42,7 @@ extern char** msg_MessageManager_empty_text__ptr;
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_874520(_QWORD);
 __int64 ProcQuestMenu_Destructor(__int64 a1);
 __int64 ProcQuestMenu_Unknown102(__int64 a1);
 __int64 ProcQuestMenu_Unknown128(_QWORD* a1);
@@ -74,7 +74,8 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 extern __int64 GameData_20e4358;
 unsigned int* game_gmap_SpotMgr_FindSpot_alt1(unsigned int* result) __asm__(
     "game_gmap_SpotMgr_FindSpot");
-void GameRoutine_1845b60_alt1(char*) __asm__("GameRoutine_1845b60");
+void game_menu_anonymous_ProcQuestMenu_ShowMap_1845b60_alt1(char*) __asm__(
+    "game_menu_anonymous_ProcQuestMenu_ShowMap_1845b60");
 __int64 ProcQuestMenu_Unknown88(__int64 a1);
 __int64 game_gameui_1593d90(__int64*, __int64);
 __int64 game_menu_PageTab_SetupLabel(__int64, __int64*, __int64, unsigned int,
@@ -112,8 +113,8 @@ extern __int64 (*GameData_20e4c20[])();
 extern __int64* GameData_212c780;
 extern __int64 GameData_225e7a0;
 void GameHr_167fca0(__int64, __int64, int, __int64);
-void __attribute__((noreturn)) GameRoutine_12680d0();
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_vector_throw_length_error_12680d0();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -347,7 +348,7 @@ __int64 ProcQuestMenu_Unknown88(__int64 a1)
     v3 = 0;
     goto LABEL_4;
   }
-  GameRoutine_1845b60_alt1((char*)a1);
+  game_menu_anonymous_ProcQuestMenu_ShowMap_1845b60_alt1((char*)a1);
   LayoutAccessor_1560070((void*)(&v36_.v36), (__int64*)(a1 + 848), "L_Info");
   if (v36_.v37 == 0) {
     goto LABEL_37;
@@ -623,7 +624,7 @@ LABEL_5:
       GameHr_1846260(a1);
     }
     else {
-      GameRoutine_1845b60(a1);
+      game_menu_anonymous_ProcQuestMenu_ShowMap_1845b60(a1);
     }
     return 13;
   }
@@ -748,7 +749,7 @@ __int64 ProcQuestMenu_Unknown128(_QWORD* a1)
   else {
     v4 = 0;
   }
-  GameRoutine_8903a0((void*)&v65_.v65, v4);
+  TimelineFile_8903a0_rt((void*)&v65_.v65, v4);
   v5 = v65_.v65;
   v6 = v65_.v66;
   if ((__int64*)v65_.v66 == v65_.v65) {
@@ -1128,7 +1129,7 @@ __int64 ProcQuestMenu_Unknown139(__int64 a1, __int64* a2)
       v9 = v5 - *a2;
       v10 = 1 - 0x3333333333333333LL * (v9 >> 3);
       if (v10 > 0x666666666666666LL) {
-        GameRoutine_874520(result);
+        std_vector_throw_length_error_874520(result);
       }
       v11 = fw_memory_g_heap_manager_ptr;
       v12 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v6 - v8) >> 3);
@@ -1443,7 +1444,7 @@ LABEL_21:
           v17 = ((char*)v12 - v54_.v54) >> 3;
           v18 = v17 + 1;
           if ((unsigned __int64)(v17 + 1) >> 61 != 0) {
-            GameRoutine_12680d0();
+            std_vector_throw_length_error_12680d0();
           }
           v19 = v54_.v56 - v54_.v54;
           if ((v54_.v56 - v54_.v54) >> 2 > v18) {
@@ -1457,7 +1458,7 @@ LABEL_21:
           }
           if (v20 != 0) {
             if (v20 >> 61 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v21 = v14;
             v22 = fw_memory_HeapManager_Allocate_alt1(

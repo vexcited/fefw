@@ -75,10 +75,10 @@ __int64 EquipInfoItem_SkillStock_Unknown16(__int64 a1);
 __attribute__((swiftcall)) void
 EquipInfoItem_SkillStock_16cce20_alt2(PSEUDO_X8, __int64, _QWORD**, _QWORD*,
                                       _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*,
-                                                         _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_15dd090_alt1(PSEUDO_X8, __int64,
-                                                         __int64);
+__attribute__((swiftcall)) void
+std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(PSEUDO_X8, __int64*, _QWORD*);
+__attribute__((swiftcall)) void
+std_weak_ptr_ui_Layout_GetControl_alt1(PSEUDO_X8, __int64, __int64);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt2();
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
 __int64 std___1___shared_weak_count_lock_alt2(__int64);
@@ -228,8 +228,8 @@ LABEL_6:
           } while (v19 != &GameData_21f8020 && v19 != nullptr);
           if (v19 != nullptr) {
           LABEL_21:
-            GameRoutine_15dd090_alt1((void*)((__int64*)&v53_.v59_.v59), v15,
-                                     v18);
+            std_weak_ptr_ui_Layout_GetControl_alt1(
+                (void*)((__int64*)&v53_.v59_.v59), v15, v18);
             if (v53_.v59_.v60 != 0) {
               v21 = std___1___shared_weak_count_lock_alt2(v53_.v59_.v60);
               if (v21 != 0) {
@@ -275,8 +275,8 @@ LABEL_6:
             goto LABEL_63;
           }
         }
-        GameRoutine_15d4100_alt1((void*)((__int64*)&v53_.v59_.v59), v13,
-                                 v53_.v54);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+            (void*)((__int64*)&v53_.v59_.v59), v13, v53_.v54);
         if (v53_.v59_.v60 == 0) {
         LABEL_66:
           if (atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),

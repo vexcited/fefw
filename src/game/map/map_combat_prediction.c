@@ -5,7 +5,7 @@
 __int64 MapCombatPrediction_19f2a10(__int64, __int64, __int64*);
 __int64 game_map_19f4d00(_QWORD, _QWORD, _QWORD);
 __int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
-__int64 GameRoutine_a157e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MapCombatPrediction_a157e0_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21c99b0;
 extern __int64 GameData_21c99b8;
 __int64 MapCombatPrediction_Unknown4(__int64 result);
@@ -17,7 +17,7 @@ typedef struct {
 MapCombatPrediction_Value MapCombatPrediction_Unknown5(__int64 a1);
 __int64 MapCombatPrediction_a157e0(_QWORD* a1, int a2, int a3, int a4,
                                    __int64 a5);
-__int64 GameRoutine_19f4d00_alt1(__int64, int*,
+__int64 game_map_19f4d00_rt_alt1(__int64, int*,
                                  _DWORD**) __asm__("game_map_19f4d00");
 
 __int64 MapCombatPrediction_a157e0(_QWORD* a1, int a2, int a3, int a4,
@@ -245,7 +245,7 @@ __int64 MapCombatPrediction_Unknown4(__int64 result)
     v46[0] = v17;
     v46[1] = v16;
     v21 = MapCombatPrediction_19f2a10((__int64)v3, v15, v46);
-    result = GameRoutine_a157e0(v20, v18, v19, v21, v16);
+    result = MapCombatPrediction_a157e0_rt(v20, v18, v19, v21, v16);
     if ((result & 1) == 0) {
       goto LABEL_12;
     }
@@ -579,7 +579,7 @@ MapCombatPrediction_Value MapCombatPrediction_Unknown5(__int64 a1)
                     LABEL_98:
                       v50 = (int*)&v49;
                       return *(
-                          MapCombatPrediction_Value*)(GameRoutine_19f4d00_alt1(
+                          MapCombatPrediction_Value*)(game_map_19f4d00_rt_alt1(
                                                           a1 + 136, (int*)&v49,
                                                           &v50) +
                                                       24);

@@ -36,7 +36,7 @@ __int64 GameRoutine_74d660_alt1(__int64, int, char,
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 bool game_Unit_CanSwitchMount_alt1(__int64) __asm__("game_Unit_CanSwitchMount");
 void GameRoutine_742cc0_alt1(_QWORD*) __asm__("GameHr_742cc0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -216,7 +216,7 @@ void game_map_Dispos_GetSortiePos(_DWORD* a1, _DWORD* a2)
         v51 = v23[1];
         v52 = v25;
         if (v42_.v43 == nullptr) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(_QWORD*, int*, int*))(*v42_.v43 + 48LL))(v42_.v43, &v52,
                                                               &v51);

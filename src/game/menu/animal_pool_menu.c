@@ -24,7 +24,7 @@ extern __int64 GameData_21c99a8;
 extern __int64 GameData_21f1e08;
 extern __int64 game_GameModeData_instance_;
 extern int game_g_shared_system_skills;
-void __attribute__((noreturn)) GameRoutine_1793290(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1793290(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 AnimalPoolMenu_18620f0(__int64 result);
@@ -72,7 +72,8 @@ __attribute__((swiftcall)) void
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 GameHr_1595490(_QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD,
+                                              long double);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_menu_PageTab_SetupImage(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                      _QWORD);
@@ -107,10 +108,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_1864080(__int64 result, _QWORD*, __int64, char);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_1793290_alt1() __asm__("GameRoutine_1793290");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_1793290_alt1() __asm__(
+    "std_vector_throw_length_error_1793290");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -120,7 +122,7 @@ __int64 ProcTransitionAnim_156af20(__int64, int, int, __int64*, const char*,
                                    const char*);
 extern __int64 game_gameui_MenuAnimator_instance_;
 int sprintf(__int64, const char*, ...);
-void __attribute__((noreturn)) GameRoutine_874500();
+void __attribute__((noreturn)) std_vector_throw_length_error_874500();
 void AnimalPoolMenu_1861030(__int64* a1, __int64* a2);
 extern __int64 (*GameData_20f0660[])();
 extern __int64 (*GameData_20f06e0[])();
@@ -301,10 +303,10 @@ void AnimalPoolMenu_1861030(__int64* a1, __int64* a2)
         goto LABEL_50;
       }
     LABEL_63:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_62:
-    GameRoutine_874500();
+    std_vector_throw_length_error_874500();
   }
   if (game_gameui_MenuAnimator_instance_ != 0) {
     sprintf((__int64)v46, "%s%s", "Alpha", "In");
@@ -771,7 +773,8 @@ LABEL_42:
         *(_WORD*)(v142_.v142 + 856) = 0;
       }
     }
-    GameRoutine_60a060(v39 + 856, "L_AnimalInfo/L_MenuItem_Name", 28, v38);
+    fw_text_String_Assign_explicit_length(
+        v39 + 856, "L_AnimalInfo/L_MenuItem_Name", 28, v38);
     if (atomic_fetch_add((atomic_ullong* volatile)(v40 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v40 + 16LL))(v40);
@@ -1045,7 +1048,7 @@ LABEL_130:
         *((_WORD*)v138_.v138 + 440) = 0;
       }
     }
-    GameRoutine_60a060(
+    fw_text_String_Assign_explicit_length(
         v91 + 880, "L_UnitEquipInfo/L_AnimalInfo/L_MenuItem_Morph", 45, v90);
     if (atomic_fetch_add((atomic_ullong* volatile)(v92 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1069,7 +1072,7 @@ LABEL_130:
         *((_WORD*)v136_.v136 + 440) = 0;
       }
     }
-    GameRoutine_60a060(
+    fw_text_String_Assign_explicit_length(
         v97 + 880, "L_UnitEquipInfo/L_AnimalInfo/L_MenuItem_Morph", 45, v96);
     if (atomic_fetch_add((atomic_ullong* volatile)(v98 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1107,7 +1110,8 @@ LABEL_130:
         *((_WORD*)v138_.v138 + 440) = 0;
       }
     }
-    GameRoutine_60a060(v91 + 880, "L_UnitEquipInfo/L_UnitInfo", 26, v90);
+    fw_text_String_Assign_explicit_length(
+        v91 + 880, "L_UnitEquipInfo/L_UnitInfo", 26, v90);
     if (atomic_fetch_add((atomic_ullong* volatile)(v92 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v92 + 16LL))(v92);
@@ -1130,7 +1134,8 @@ LABEL_130:
         *((_WORD*)v136_.v136 + 440) = 0;
       }
     }
-    GameRoutine_60a060(v112 + 880, "L_UnitEquipInfo/L_UnitInfo", 26, v111);
+    fw_text_String_Assign_explicit_length(
+        v112 + 880, "L_UnitEquipInfo/L_UnitInfo", 26, v111);
     if (atomic_fetch_add((atomic_ullong* volatile)(v113 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v113 + 16LL))(v113);
@@ -1157,7 +1162,7 @@ LABEL_130:
     v108 = v117 + 880;
     v109 = 26;
   }
-  GameRoutine_60a060(v108, v107, v109, v102);
+  fw_text_String_Assign_explicit_length(v108, v107, v109, v102);
   if (atomic_fetch_add((atomic_ullong* volatile)(v104 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v104 + 16LL))(v104);
@@ -1803,7 +1808,7 @@ LABEL_20:
     if (v16 != 0) {
       v43 = v16;
       if (v38_.v39 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, __int64*))(*v38_.v39 + 48LL))(v38_.v39, &v43);
     }
@@ -2027,7 +2032,7 @@ void game_menu_AnimalPoolMenu_GetSumReliance_lambda0_Invoke(__int64 a1,
     v18 = v15 - *v2;
     v19 = (v18 >> 4) + 1;
     if (v19 >> 60 != 0) {
-      GameRoutine_1793290_alt1();
+      std_vector_throw_length_error_1793290_alt1();
     }
     v20 = v14 - v17;
     v21 = fw_memory_g_heap_manager_ptr;
@@ -2042,7 +2047,7 @@ void game_menu_AnimalPoolMenu_GetSumReliance_lambda0_Invoke(__int64 a1,
     }
     if (v22 != 0) {
       if (v22 >> 60 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v23 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v22, 16, 0);

@@ -12,7 +12,7 @@ __n128 MeshData_DeletingDestructor_alt1(_QWORD* a1) __asm__(
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64* GameData_212f8a8[15];
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_f15920();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void MeshData_f555a0(float32x4_t* a1, float32x4_t* a2, unsigned __int64* a3,
                      unsigned __int64* a4);
 unsigned __int64 MeshData_f557a0(__int64 a1);
@@ -72,7 +72,7 @@ void MeshData_f555a0(float32x4_t* a1, float32x4_t* a2, unsigned __int64* a3,
     v13 = (__int64)((__int64)v8 - v11) >> 6;
     v14 = v13 + 1;
     if ((unsigned __int64)(v13 + 1) >> 58 != 0) {
-      GameRoutine_f15920();
+      std_vector_throw_length_error();
     }
     v15 = v7 - v11;
     v16 = LANES128(a1[6]).n128_u64[0];

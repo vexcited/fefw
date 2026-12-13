@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_17a1f20(_QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
+__int64 ProcDeliveryMaterialMenu_17a1f20_rt(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown96(__int64);
 __int64 std___1___shared_weak_count___release_weak();
@@ -39,7 +40,7 @@ __int64 game_menu_anonymous_ProcDeliveryMaterialMenu_AddItemList_closure_Invoke(
     __int64 result, unsigned __int16* a2);
 bool game_menu_anonymous_ProcDeliveryMaterialMenu_SortAndFilter_closure_Invoke_17a35f0(
     __int64 a1, __int64 a2);
-__int64 GameRoutine_17a1df0(__int64);
+__int64 ProcDeliveryMaterialMenu_17a1df0_rt(__int64);
 __int64 GameHr_187dc60(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_19ef8e0(_QWORD, _QWORD);
 __int64 GameSubquestData_125ec20(_QWORD, _QWORD);
@@ -108,7 +109,7 @@ extern char GameData_1a9f09e;
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
     __int64, _QWORD*);
-void __attribute__((noreturn)) GameRoutine_1267e70();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_menu_1a06650(__int64, __int64, int);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -262,7 +263,7 @@ __int64 ProcDeliveryMaterialMenu_Unknown85(__int64 a1)
     game_gameui_15999a0((__int64*)(a1 + 848), 1, v17, &v24_.v24);
     v16 = v24_.v24;
     if (v24_.v24 == nullptr) {
-      return GameRoutine_17a1df0(a1);
+      return ProcDeliveryMaterialMenu_17a1df0_rt(a1);
     }
     v24_.v25 = v24_.v24;
     goto LABEL_22;
@@ -272,7 +273,7 @@ __int64 ProcDeliveryMaterialMenu_Unknown85(__int64 a1)
   game_gameui_15999a0((__int64*)(a1 + 848), v14, v15, v23);
   v16 = v23[0];
   if (v23[0] == nullptr) {
-    return GameRoutine_17a1df0(a1);
+    return ProcDeliveryMaterialMenu_17a1df0_rt(a1);
   }
   v23[1] = v23[0];
 LABEL_22:
@@ -281,7 +282,7 @@ LABEL_22:
     v21 = 56;
   }
   nn_mem_StandardAllocator_Free_alt1(*(_QWORD*)v11 + v21, (__int64)v16);
-  return GameRoutine_17a1df0(a1);
+  return ProcDeliveryMaterialMenu_17a1df0_rt(a1);
 }
 
 void ProcDeliveryMaterialMenu_Unknown88(__int64 a1)
@@ -348,7 +349,7 @@ __int64 ProcDeliveryMaterialMenu_Unknown96(_QWORD* a1)
   if ((*(unsigned int (**)(_QWORD*))(*a1 + 168LL))(a1)-8 <= 0xFFFFFFF9) {
     (*(void (**)(_QWORD*))(a1[132] + 96LL))(a1 + 132);
   }
-  return GameRoutine_17a1f20(a1[42], a1[138]);
+  return ProcDeliveryMaterialMenu_17a1f20_rt(a1[42], a1[138]);
 }
 
 __int64 game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog(_QWORD* a1)
@@ -1325,7 +1326,7 @@ game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog_closure_Invoke(
       if ((v9 & 7) == 0) {
       LABEL_16:
         *(_DWORD*)(v4 + 1128) = v12;
-        return GameRoutine_17a1df0(v4);
+        return ProcDeliveryMaterialMenu_17a1df0_rt(v4);
       }
     }
     v16 = v7 + 24 * v11;
@@ -1342,7 +1343,7 @@ game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog_closure_Invoke(
     goto LABEL_16;
   }
   *(_DWORD*)(v4 + 1128) = 0;
-  return GameRoutine_17a1df0(v4);
+  return ProcDeliveryMaterialMenu_17a1df0_rt(v4);
 }
 
 __int64
@@ -1490,7 +1491,7 @@ LABEL_15:
           v26 = (__int64)(v18 - v24) >> 4;
           v27 = v26 + 1;
           if ((unsigned __int64)(v26 + 1) >> 60 != 0) {
-            GameRoutine_1267e70();
+            std_vector_throw_length_error();
           }
           v28 = v23 - v24;
           if (v28 >> 3 > v27) {
@@ -1677,7 +1678,7 @@ game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDeliverDialog_closure0_Invoke
 
   v1 = *(_QWORD*)(a1 + 8);
   *(_QWORD*)(v1 + 1088) -= 16LL;
-  GameRoutine_17a1df0(v1);
+  ProcDeliveryMaterialMenu_17a1df0_rt(v1);
   return 3;
 }
 
@@ -1760,7 +1761,7 @@ game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog_closure0_Invoke(
   }
 LABEL_17:
   *(_DWORD*)(v2 + 1128) = v12;
-  GameRoutine_17a1df0(v2);
+  ProcDeliveryMaterialMenu_17a1df0_rt(v2);
   return 3;
 }
 

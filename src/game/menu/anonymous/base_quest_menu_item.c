@@ -8,7 +8,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64* GameData_212ec18[2];
 __int64
 game_menu_anonymous_BaseQuestMenuItem_JumpCall_closure_Invoke(__int64 a1);
-__int64 GameRoutine_ee2760_alt1(__int64, _QWORD*,
+__int64 game_hub_ee2760_rt_alt1(__int64, _QWORD*,
                                 __int128*) __asm__("game_hub_ee2760");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -52,7 +52,7 @@ game_menu_anonymous_BaseQuestMenuItem_JumpCall_closure_Invoke(__int64 a1)
     *(_QWORD*)&v10_.v10 = *(_QWORD*)(v1 + 128);
     *((_QWORD*)&v10_.v10 + 1) = v8;
     v10_.v11 = 1;
-    GameRoutine_ee2760_alt1(v7, v6, &v10_.v10);
+    game_hub_ee2760_rt_alt1(v7, v6, &v10_.v10);
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {

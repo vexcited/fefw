@@ -48,7 +48,7 @@ __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 AnimCtrlModule_a77840(__int64, _QWORD*, unsigned int);
 __int64 Components_a870e0(__int64*, char);
 __int64 GameHr_f7fd20(__int64, __int64, int*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_a8c380(__int64, _QWORD*);
 __int64 LocatorModule_a7bee0(__int64, const char*);
 __int64 MapAnimModule_c09f40(__int64, _QWORD*);
@@ -58,7 +58,7 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-bool GameHr_ad7390(_QWORD*);
+bool ResFile_ad7390(_QWORD*);
 extern _UNKNOWN* GameData_212df28;
 extern _UNKNOWN* GameData_212ea08;
 extern __int64 (*GameData_20014d0[])();
@@ -72,7 +72,7 @@ void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_E
     __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_map_InfoCursorBottomImpl_CreateModel(__int64* a1, unsigned int a2);
@@ -336,7 +336,7 @@ LABEL_25:
   v57 = v56 + 1;
   if ((unsigned __int64)(v56 + 1) >> 61 != 0) {
   LABEL_95:
-    GameRoutine_98f290();
+    std_vector_throw_length_error();
   }
   v58 = v52 - v54;
   if (v58 >> 2 > v57) {
@@ -381,7 +381,7 @@ LABEL_57:
   nn_os_UnlockMutex((__int64)GameData_212df28);
   a1[4] = v23;
   v65 = *(_QWORD*)(v13 + 24);
-  if (*(_BYTE*)(v65 + 165) == 1 && GameHr_ad7390(*(_QWORD**)(v13 + 24))) {
+  if (*(_BYTE*)(v65 + 165) == 1 && ResFile_ad7390(*(_QWORD**)(v13 + 24))) {
     v66 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v65 + 8) + 592LL));
   }
   else {
@@ -410,7 +410,7 @@ LABEL_57:
   case 1:
     v70 = "UI_Range_CursorPK_Select_R_UP";
   LABEL_72:
-    GameRoutine_60a020((__int64)v76, v70);
+    fw_text_String_Assign_terminated_text((__int64)v76, v70);
     break;
   case 0:
     strcpy((char*)v76, ",UI_Range_CursorPK_R_UP");

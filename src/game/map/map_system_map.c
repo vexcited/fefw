@@ -14,7 +14,7 @@ __attribute__((swiftcall)) void MapSystemMap_1a01880(PSEUDO_X8 x8_,
                                                      __int64 unused_int0,
                                                      unsigned __int8 a1,
                                                      char a2, int a3, int a4);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __attribute__((swiftcall)) void game_map_1a01550(PSEUDO_X8, __int64, __int64,
                                                  char, char);
 __attribute__((swiftcall)) void MapSystemMap_Unknown9(PSEUDO_X8 x8_,
@@ -282,18 +282,18 @@ MapSystemMap_Unknown9(PSEUDO_X8 x8_, __int64 result, __int64 a2, int a3, int a4)
     if (*(_BYTE*)(a2 + 57) == 2 && *(_BYTE*)(a2 + 59) != 0) {
       if ((*(unsigned __int8 (**)(__int64))(*(_QWORD*)v27 + 176LL))(v27) == 1 ||
           (*(unsigned __int8 (**)(__int64))(*(_QWORD*)v27 + 184LL))(v27) == 1) {
-        GameRoutine_60a020((__int64)a5,
-                           "Battle_MiniMapLarge_Object_Device_Red");
+        fw_text_String_Assign_terminated_text(
+            (__int64)a5, "Battle_MiniMapLarge_Object_Device_Red");
       }
       if ((*(unsigned __int8 (**)(__int64))(*(_QWORD*)v27 + 176LL))(v27) == 0) {
-        GameRoutine_60a020((__int64)a5,
-                           "Battle_MiniMapLarge_Object_Device_Blue");
+        fw_text_String_Assign_terminated_text(
+            (__int64)a5, "Battle_MiniMapLarge_Object_Device_Blue");
         return;
       }
       result = (*(__int64 (**)(__int64))(*(_QWORD*)v27 + 184LL))(v27);
       if ((_BYTE)result == 0) {
-        GameRoutine_60a020((__int64)a5,
-                           "Battle_MiniMapLarge_Object_Device_Blue");
+        fw_text_String_Assign_terminated_text(
+            (__int64)a5, "Battle_MiniMapLarge_Object_Device_Blue");
         return;
       }
     }

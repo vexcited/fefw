@@ -40,7 +40,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_GetPartsLayout(__int64*, const char*);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 char* game_util_Format(const char*, ...);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern _UNKNOWN* GameData_212dfd0;
@@ -54,7 +54,7 @@ unsigned __int64 strlen(const char*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_6e3e20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void game_183b740(__int64*, __int64, char*, char*, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -690,7 +690,7 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
                   v113 = v112 + 1;
                   if ((unsigned __int64)(v112 + 1) >> 62 != 0) {
                   LABEL_284:
-                    GameRoutine_6e3e20();
+                    std_vector_throw_length_error();
                   }
                   v114 = v160_.v162 - (_QWORD)v160_.v160;
                   if ((__int64)(v160_.v162 - (_QWORD)v160_.v160) >> 1 > v113) {
@@ -852,8 +852,8 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
                           *((_WORD*)v105 + 428) = 0;
                         }
                       }
-                      GameRoutine_60a060((char*)v105 + 856, (__int64)v106,
-                                         v107);
+                      fw_text_String_Assign_explicit_length(
+                          (char*)v105 + 856, (__int64)v106, v107);
                     }
                     else if ((v108 & 1) != 0) {
                       *(_BYTE*)v105[109] = 0;
@@ -879,7 +879,8 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
                           *(_WORD*)v118 = 0;
                         }
                       }
-                      GameRoutine_60a060((char*)v118, (__int64)v106, v117);
+                      fw_text_String_Assign_explicit_length(
+                          (char*)v118, (__int64)v106, v117);
                       v100 = v150;
                     }
                     else {
@@ -936,8 +937,8 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
                           *((_WORD*)v123 + 428) = 0;
                         }
                       }
-                      GameRoutine_60a060((char*)v123 + 856, (__int64)v124,
-                                         v125);
+                      fw_text_String_Assign_explicit_length(
+                          (char*)v123 + 856, (__int64)v124, v125);
                     }
                     else if ((v126 & 1) != 0) {
                       *(_BYTE*)v123[109] = 0;
@@ -963,7 +964,8 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
                           *(_WORD*)v129 = 0;
                         }
                       }
-                      GameRoutine_60a060((char*)v129, (__int64)v124, v128);
+                      fw_text_String_Assign_explicit_length(
+                          (char*)v129, (__int64)v124, v128);
                       v100 = v150;
                     }
                     else {
@@ -1022,7 +1024,8 @@ void game_map_BattleInfoWindowBase_SetSkillIcons(__int64* a1,
                           *(_WORD*)v137 = 0;
                         }
                       }
-                      GameRoutine_60a060((char*)v137, (__int64)v135, v136);
+                      fw_text_String_Assign_explicit_length(
+                          (char*)v137, (__int64)v135, v136);
                     }
                     else {
                       v25 = v148;

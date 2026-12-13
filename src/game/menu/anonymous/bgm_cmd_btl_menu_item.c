@@ -4,8 +4,8 @@
 
 __int64 game_159e7c0(_QWORD, _QWORD);
 __int64 GameHr_1675d00(__int64*);
-__int64 GameRoutine_1677660(_QWORD);
-__int64 GameRoutine_1677840(_QWORD);
+__int64 BgmCmdBtlMenuItem_1677660_rt(_QWORD);
+__int64 BgmCmdBtlMenuItem_1677840_rt(_QWORD);
 __int64 ListMenuItem_16734f0(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -52,9 +52,9 @@ __int64 BgmCmdBtlMenuItem_BCall(_BYTE* a1);
 __int64 BgmCmdBtlMenuItem_Unknown70(__int64 a1);
 __int64 BgmCmdBtlMenuItem_1677660(__int64 a1);
 __int64 BgmCmdBtlMenuItem_1677840(__int64 a1);
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
-__int64 GameRoutine_16762b0_alt1(__int64, char,
-                                 _BYTE*) __asm__("game_menu_anonymous_16762b0");
+__int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
+__int64 game_menu_anonymous_16762b0_rt_alt1(__int64, char, _BYTE*) __asm__(
+    "game_menu_anonymous_16762b0");
 __int64 GameRoutine_1676790_alt1(__int64) __asm__("GameHr_1676790");
 __int64 GameRoutine_1676880_alt1(__int64) __asm__("GameHr_1676880");
 __int64 snd_BGM_resumeMute_alt1(__int64) __asm__("snd_BGM_resumeMute");
@@ -71,15 +71,16 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
 double ui_LayoutAccessor_GetPaneTranslate_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_GetPaneTranslate");
 float GameRoutine_1675fe0_alt1(_QWORD*) __asm__("GameHr_1675fe0");
-float GameRoutine_1676100_alt1(__int64) __asm__("game_menu_anonymous_1676100");
+float game_menu_anonymous_1676100_rt_alt1(__int64) __asm__(
+    "game_menu_anonymous_1676100");
 float ui_LayoutAccessor_SetPaneTranslate_alt1(
     __int64*, const char*,
     __int64) __asm__("ui_LayoutAccessor_SetPaneTranslate");
 unsigned __int8* snd_fnd_calcCrc32_alt1(unsigned __int8* result,
                                         int) __asm__("snd_fnd_calcCrc32");
 void* snd_data_getMuseumData_alt1(int) __asm__("snd_data_getMuseumData");
-void GameRoutine_1673c10_alt1(__int64*,
-                              char) __asm__("game_menu_anonymous_1673c10");
+void game_menu_anonymous_1673c10_rt_alt1(__int64*, char) __asm__(
+    "game_menu_anonymous_1673c10");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -206,7 +207,7 @@ __int64 BgmCmdBtlMenuItem_OnSelect(__int64 a1)
   else {
     GameHr_1675d00(v4);
   }
-  return GameRoutine_1677660(a1);
+  return BgmCmdBtlMenuItem_1677660_rt(a1);
 }
 
 __int64 BgmCmdBtlMenuItem_OnDeselect(__int64 a1)
@@ -261,7 +262,7 @@ __int64 BgmCmdBtlMenuItem_OnDeselect(__int64 a1)
     if (v6 != 0) {
       v7 = v6;
       if (v4 != 0) {
-        GameRoutine_1572370_alt1(v4, 0);
+        ui_1572370_rt_alt1(v4, 0);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -271,7 +272,7 @@ __int64 BgmCmdBtlMenuItem_OnDeselect(__int64 a1)
     }
     std___1___shared_weak_count___release_weak_alt1(v3);
   }
-  GameRoutine_1673c10_alt1((__int64*)a1, 0);
+  game_menu_anonymous_1673c10_rt_alt1((__int64*)a1, 0);
   v8 = *(_QWORD*)(a1 + 128);
   v24[0] = *(_QWORD*)(a1 + 120);
   v24[1] = v8;
@@ -335,7 +336,7 @@ __int64 BgmCmdBtlMenuItem_OnDeselect(__int64 a1)
     v22 = "MID_Config_Sound_Default";
   }
 LABEL_39:
-  result = GameRoutine_16762b0_alt1((__int64)v25, 1, v22);
+  result = game_menu_anonymous_16762b0_rt_alt1((__int64)v25, 1, v22);
   if (v10 != 0) {
     return std___1___shared_weak_count___release_weak_alt1(v10);
   }
@@ -397,7 +398,7 @@ LABEL_6:
   *((_BYTE*)a1 + 184) = 1;
 
 LABEL_7:
-  GameRoutine_1677840(a1);
+  BgmCmdBtlMenuItem_1677840_rt(a1);
   (*(void (**)(_QWORD*))(*a1 + 440LL))(a1);
   v5 = a1[16];
   if (v5 != 0) {
@@ -419,7 +420,7 @@ LABEL_7:
     }
     std___1___shared_weak_count___release_weak(v5);
   }
-  GameRoutine_1677660(a1);
+  BgmCmdBtlMenuItem_1677660_rt(a1);
   return 1;
 }
 
@@ -448,7 +449,7 @@ __int64 BgmCmdBtlMenuItem_DownCall(__int64 a1, char a2)
       LOBYTE(v4) = 1;
     LABEL_8:
       *(_BYTE*)(a1 + 184) = v4;
-      GameRoutine_1677840(a1);
+      BgmCmdBtlMenuItem_1677840_rt(a1);
       (*(void (**)(__int64))(*(_QWORD*)a1 + 440LL))(a1);
       v5 = *(_QWORD*)(a1 + 128);
       if (v5 != 0) {
@@ -470,7 +471,7 @@ __int64 BgmCmdBtlMenuItem_DownCall(__int64 a1, char a2)
         }
         std___1___shared_weak_count___release_weak(v5);
       }
-      GameRoutine_1677660(a1);
+      BgmCmdBtlMenuItem_1677660_rt(a1);
       return 1;
     }
   }
@@ -635,7 +636,7 @@ __int64 BgmCmdBtlMenuItem_Unknown70(__int64 a1)
         if (v20 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v20 + 16), 1u,
                                     memory_order_relaxed);
-          v21 = GameRoutine_1676100_alt1((__int64)v52),
+          v21 = game_menu_anonymous_1676100_rt_alt1((__int64)v52),
           v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s1", "=w")),
           v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(float, "s2", "=w")),
           v28 = COERCE_AS(__typeof__(v28), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -651,7 +652,7 @@ __int64 BgmCmdBtlMenuItem_Unknown70(__int64 a1)
                               PSEUDO_REGISTER(float, "s2", "=w"));
         }
         else {
-          v21 = GameRoutine_1676100_alt1((__int64)v52),
+          v21 = game_menu_anonymous_1676100_rt_alt1((__int64)v52),
           v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s1", "=w")),
           v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(float, "s2", "=w")),
           v28 = COERCE_AS(__typeof__(v28), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -819,7 +820,7 @@ __int64 BgmCmdBtlMenuItem_Unknown70(__int64 a1)
           v45 = "MID_Config_Sound_Default";
         }
       LABEL_55:
-        GameRoutine_16762b0_alt1((__int64)v53, v32 != a1, v45),
+        game_menu_anonymous_16762b0_rt_alt1((__int64)v53, v32 != a1, v45),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s1", "=w")),
             v27 =

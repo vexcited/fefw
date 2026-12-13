@@ -7,7 +7,7 @@ extern __int64 (*GameData_210fe18[])();
 __int64 GameHr_1566d90(_QWORD, _QWORD);
 __int64 GameHr_1567000(_QWORD, _QWORD);
 __int64 ui_1567980(_QWORD);
-__int64 GameRoutine_17a7290(_QWORD);
+__int64 ProcMouseGuide_17a7290_rt(_QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -28,7 +28,7 @@ extern __int64 game_gameui_Header_instance_;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcMouseGuide_Unknown96(__int64 a1);
 __int64 ProcMouseGuide_Unknown112(__int64 a1);
 __int64 ProcMouseGuide_Unknown140_alt1(__int64 a1, __int64* a2) __asm__(
@@ -84,7 +84,7 @@ game_menu_anonymous_ProcMouseGuide_OnInit_closure_Invoke(PSEUDO_X8 x8_,
                                                          __int64 unused_int0,
                                                          int* a1);
 void ProcMouseGuide_17a8800(__int64 a1, const char* a2, int a3, __int64 a4);
-_QWORD* GameRoutine_6680e0_alt1(_QWORD* result, _QWORD*) __asm__(
+_QWORD* std_function_value_func_swap_alt1(_QWORD* result, _QWORD*) __asm__(
     "_ZNSt3__110__function12__value_"
     "funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_");
 __attribute__((swiftcall)) void
@@ -96,9 +96,9 @@ LayoutAccessor_155fbe0_alt1(__int64*,
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16e8d70(__int64*);
-__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
-__int64 GameRoutine_1593d90_alt1(__int64*,
-                                 __int64) __asm__("game_gameui_1593d90");
+__int64 ui_1567590_rt_alt1(__int64 result, char) __asm__("ui_1567590");
+__int64 game_gameui_1593d90_rt_alt1(__int64*,
+                                    __int64) __asm__("game_gameui_1593d90");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -117,15 +117,14 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -257,7 +256,7 @@ LABEL_11:
   LABEL_15:
     (*(void (**)(_QWORD*, __int64))(*v3 + v5))(v3, v2);
   }
-  return GameRoutine_17a7290(a1);
+  return ProcMouseGuide_17a7290_rt(a1);
 }
 
 __int64 ProcMouseGuide_Unknown112(__int64 a1)
@@ -330,7 +329,7 @@ __int64 ProcMouseGuide_Unknown112(__int64 a1)
     else {
       v13_.v14 = nullptr;
     }
-    GameRoutine_6680e0_alt1(v13_.v13, (_QWORD*)(v6 + 1248)),
+    std_function_value_func_swap_alt1(v13_.v13, (_QWORD*)(v6 + 1248)),
         v5 = COERCE_AS(__typeof__(v5),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (v13_.v14 == v13_.v13) {
@@ -653,7 +652,7 @@ void ProcMouseGuide_Unknown140(__int64 a1, __int64* a2)
   v39 = 1 - 0x3333333333333333LL * (v38 >> 3);
   if (v39 > 0x666666666666666LL) {
   LABEL_50:
-    GameRoutine_874520_alt1();
+    std_vector_throw_length_error_alt1();
   }
   v40 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v35 - v37) >> 3);
   if (2 * v40 > v39) {
@@ -674,7 +673,7 @@ void ProcMouseGuide_Unknown140(__int64 a1, __int64* a2)
       goto LABEL_45;
     }
   LABEL_51:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v43 = 0;
 LABEL_45:
@@ -794,7 +793,7 @@ LABEL_12:
           v19_.v21 = 1;
           v19_.v22 = 11;
           v19_.v23 = v13;
-          GameRoutine_1593d90_alt1(v12, (__int64)&v19_.v19);
+          game_gameui_1593d90_rt_alt1(v12, (__int64)&v19_.v19);
           v14 = LayoutAccessor_155fbe0_alt1(v7, "L_KeyHelp01");
           v15 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 192LL))(a1);
           v19_.v21 = 1;
@@ -804,7 +803,7 @@ LABEL_12:
           v19_.v20 = "MID_KeyHelp_HelpDetail";
           v19_.v22 = 2;
           v19_.v23 = v15;
-          GameRoutine_1593d90_alt1(v14, (__int64)&v19_.v19);
+          game_gameui_1593d90_rt_alt1(v14, (__int64)&v19_.v19);
           v16 = LayoutAccessor_155fbe0_alt1(v7, "L_KeyHelp02");
           v17 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 192LL))(a1);
           v19_.v21 = 1;
@@ -814,7 +813,7 @@ LABEL_12:
           v19_.v20 = "MID_KeyHelp_MouseReset";
           v19_.v22 = 27;
           v19_.v23 = v17;
-          GameRoutine_1593d90_alt1(v16, (__int64)&v19_.v19);
+          game_gameui_1593d90_rt_alt1(v16, (__int64)&v19_.v19);
           Alignment_56b600_alt1(i);
         }
       }
@@ -897,8 +896,8 @@ __int64 ProcMouseGuide_17a7290(__int64 a1)
   }
 LABEL_10:
   if (*(_BYTE*)(a1 + 1065) == 1) {
-    GameRoutine_1567590_alt1((__int64)"MouseCalib", v1 & 1);
-    return GameRoutine_1567590_alt1((__int64)"MouseReset", v1 & 1);
+    ui_1567590_rt_alt1((__int64)"MouseCalib", v1 & 1);
+    return ui_1567590_rt_alt1((__int64)"MouseReset", v1 & 1);
   }
   LayoutAccessor_1560070_alt1((void*)(&v8_.v8), (__int64*)(a1 + 848),
                               "L_Footer");
@@ -949,8 +948,8 @@ game_menu_anonymous_ProcMouseGuide_OnInit_closure_Invoke(PSEUDO_X8 x8_,
   msg_TagSelector_Construct(&tag_, GameData_210fe18);
   v3 = GameData_20d0e40[*a1];
   if (*v3 != 0) {
-    v4 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v3, 0,
-                                 &tag_);
+    v4 =
+        task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v3, 0, &tag_);
   }
   else {
     v4 = msg_MessageManager_empty_text_;

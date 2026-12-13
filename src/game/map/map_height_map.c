@@ -33,7 +33,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 MapHeightMap_f0f740(__int64 a1);
 __int64 game_map_MapHeightMap_TryRefreshBmap_lambda0_Invoke_f10200(__int64 a1,
                                                                    __int64* a2);
@@ -468,7 +468,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
               v47 = v46 + 1;
               if ((unsigned __int64)(v46 + 1) >> 62 != 0) {
               LABEL_98:
-                GameRoutine_74e1f0(v2);
+                std_vector_throw_length_error(v2);
               }
               v48 = v42 - (_QWORD)v44;
               if (v48 >> 1 > v47) {

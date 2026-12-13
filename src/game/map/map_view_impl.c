@@ -10,10 +10,10 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_2130190[17];
 extern __int64* GameData_21301b8[12];
-void __attribute__((noreturn)) GameRoutine_1a02350(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1a02350(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_705570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_705570(void);
 __int64 MapView_1a020c0(__int64* a1, __int64 a2);
 __int64 MapView_1a02440_alt1(__int64 result,
                              _DWORD* a2) __asm__("MapView_1a02440");
@@ -25,11 +25,13 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_1a02350_alt1() __asm__("GameRoutine_1a02350");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_1a02350_alt1() __asm__(
+    "std_vector_throw_length_error_1a02350");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
+std_vector_throw_length_error_705570_alt1() __asm__(
+    "std_vector_throw_length_error_705570");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MapView_1a02440(__int64 a1, _DWORD* a2);
@@ -84,7 +86,7 @@ __int64 MapView_1a020c0(__int64* a1, __int64 a2)
   v4 = (__int64)v2 - *a1;
   v5 = 1 - 0x3333333333333333LL * (v4 >> 4);
   if (v5 > 0x333333333333333LL) {
-    GameRoutine_1a02350_alt1();
+    std_vector_throw_length_error_1a02350_alt1();
   }
   if (0x999999999999999ALL * ((a1[2] - v3) >> 4) > v5) {
     v5 = 0x999999999999999ALL * ((a1[2] - v3) >> 4);
@@ -93,7 +95,7 @@ __int64 MapView_1a020c0(__int64* a1, __int64 a2)
     v5 = 0x333333333333333LL;
   }
   if (v5 > 0x333333333333333LL) {
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v7 = 5 * v5;
   v9 = fw_memory_HeapManager_Allocate_alt1(
@@ -226,7 +228,7 @@ void MapView_1a02440(__int64 a1, _DWORD* a2)
       v8 = (signed __int64)v5 - *v3;
       v9 = (v8 >> 3) + 1;
       if (v9 >> 61 != 0) {
-        GameRoutine_705570_alt1();
+        std_vector_throw_length_error_705570_alt1();
       }
       v10 = v4 - v7;
       v11 = fw_memory_g_heap_manager_ptr;
@@ -241,7 +243,7 @@ void MapView_1a02440(__int64 a1, _DWORD* a2)
       }
       if (v12 != 0) {
         if (v12 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v13 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);

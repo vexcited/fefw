@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcTransitionAnim_156af20_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                      _QWORD);
 __int64 game_map_1827b90(_QWORD);
 __int64 game_map_MapUnitInfo_CloseSimple(__int64, char);
 __int64
@@ -50,7 +51,7 @@ extern __int64* GameData_212d580[5];
 extern int GameData_21ed07c;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_826080(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 MapInfo_Destructor(_QWORD* a1);
 __int64 MapInfo_824950(__int64 result, _BYTE* a2);
 __int64 MapInfo_824f10();
@@ -1234,7 +1235,7 @@ __int64* MapInfo_8258e0(__int64* result, __int64* a2)
     v8 = v3 - *result;
     v9 = 1 - 0x5555555555555555LL * (v8 >> 2);
     if (v9 > 0x1555555555555555LL) {
-      GameRoutine_826080();
+      std_vector_throw_length_error();
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v2 - v7) >> 2);
@@ -1370,7 +1371,7 @@ __int64 MapInfo_Unknown5()
     v5 = game_gameui_MenuAnimator_instance_;
     if (game_gameui_MenuAnimator_instance_ != 0) {
       sprintf(v10, "%s%s", "Alpha", "In");
-      v6 = GameRoutine_156af20(v5, 4, 0, v4 + 40, 0, v10);
+      v6 = ProcTransitionAnim_156af20_rt(v5, 4, 0, v4 + 40, 0, v10);
     }
     else {
       v6 = -1;
@@ -1439,7 +1440,7 @@ __int64 MapInfo_DeletingDestructor()
     v5 = game_gameui_MenuAnimator_instance_;
     if (game_gameui_MenuAnimator_instance_ != 0) {
       sprintf(v10, "%s%s", "Alpha", "In");
-      v6 = GameRoutine_156af20(v5, 4, 0, v4 + 40, 0, v10);
+      v6 = ProcTransitionAnim_156af20_rt(v5, 4, 0, v4 + 40, 0, v10);
     }
     else {
       v6 = -1;

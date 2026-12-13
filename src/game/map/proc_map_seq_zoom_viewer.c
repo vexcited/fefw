@@ -133,7 +133,7 @@ float Unit_6c7fa0(__int64, __int64);
 float fmodf(float, float);
 void CharacterRotate_d519c0(int8x16_t*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a78a90();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a250(const char*);
 void snd_Fade_Fade_10c830(__int64, float);
 void ProcMapSeqZoomViewer_faf660(_QWORD* a1);
@@ -145,10 +145,10 @@ __int64 game_Unit_GetJob_alt1(__int64) __asm__("game_Unit_GetJob");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-bool GameRoutine_175d500_alt1(__int64, __int64, __int64, int,
-                              const char*) __asm__("game_telop_175d500");
+bool game_telop_175d500_rt_alt1(__int64, __int64, __int64, int,
+                                const char*) __asm__("game_telop_175d500");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
+void ui_1566440_rt_alt1(__int64, char) __asm__("ui_1566440");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_cfc7c0(__int64, float*, char, float);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -167,7 +167,7 @@ __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
 double sin_plt(double);
 double cos_plt(double);
 float CharacterAnimator_1079580_alt1(__int64, int, float, float, float);
-void GameRoutine_fb16c0_alt1(__int64*, _DWORD*);
+void std_vector_push_back_alt1(__int64*, _DWORD*);
 void game_zview_d12d30_alt1(__int64, int32x2_t*, char);
 
 __int64 EventFocusCharacter_e5ee20(_QWORD, _QWORD);
@@ -785,7 +785,7 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
         }
         v40 = (int*)&v82;
       LABEL_59:
-        GameRoutine_fb16c0_alt1(a1 + 31, v40),
+        std_vector_push_back_alt1(a1 + 31, v40),
             v12 =
                 COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
             v44 =
@@ -808,7 +808,7 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
   LANES128(v82).n128_u32[0] = 603384300;
   if (GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(a1[30] + 8LL) + 344LL),
                     0x23F6E9ECu)) {
-    GameRoutine_fb16c0_alt1(a1 + 31, &v82),
+    std_vector_push_back_alt1(a1 + 31, &v82),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
         v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
     v42 = a1[30];
@@ -821,7 +821,7 @@ void ProcMapSeqZoomViewer_faf660(_QWORD* a1)
   LANES128(v82).n128_u32[0] = 603384486;
   if (GameHr_d1cdc0(*(_QWORD*)(*(_QWORD*)(v75 + 8) + 344LL), 0x23F6EAA6u)) {
   LABEL_54:
-    GameRoutine_fb16c0_alt1(a1 + 31, &v82),
+    std_vector_push_back_alt1(a1 + 31, &v82),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),
         v44 = COERCE_AS(__typeof__(v44), PSEUDO_REGISTER(float, "s0", "=w"));
     v42 = a1[30];
@@ -1035,7 +1035,7 @@ void ProcMapSeqZoomViewer_fafec0(__int64 a1)
   v3 = game_Unit_GetJob_alt1(v2);
   v4 = *(_QWORD*)GameData_2131d28[0];
   if (*(_QWORD*)GameData_2131d28[0] == 0) {
-    GameRoutine_175d500_alt1(a1, v3, v2, 2, &GameData_1a9f09e);
+    game_telop_175d500_rt_alt1(a1, v3, v2, 2, &GameData_1a9f09e);
   LABEL_6:
     v6 = *(_QWORD*)(v2 + 440);
     if (v6 == 0) {
@@ -1139,7 +1139,7 @@ void ProcMapSeqZoomViewer_fafec0(__int64 a1)
         v17 = GameData_2259020;
         *v14 = GameData_2259018;
         v14[1] = v17;
-        GameRoutine_1566440_alt1((__int64)v19, 0);
+        ui_1566440_rt_alt1((__int64)v19, 0);
         v18 = 128;
         if (*(_QWORD*)(*(_QWORD*)v13 + 200LL) == 0) {
           v18 = 56;
@@ -1366,7 +1366,7 @@ void ProcMapSeqZoomViewer_fb0fc0()
   else {
     if ((v16 & 0x8000000000000000LL) != 0) {
     LABEL_55:
-      GameRoutine_a78a90();
+      std_vector_throw_length_error();
     }
     v19 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, (__int64)v5 - v6, 16, 0);
