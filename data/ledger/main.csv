@@ -51229,7 +51229,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10a0720,532,verified,src/game/unnamed/f001_0.c,GameHr_10a0720
 10a0940,132,verified,src/game/unnamed/b015_0.c,GameHr_10a0940
 10a09d0,280,verified,src/game/unnamed/b015_0.c,GameHr_10a09d0
-10a0b00,1224,verified,src/game/combat/magic_inst.c,game_combat_MagicInst_MagicInst
+10a0b00,4772,verified,src/game/combat/magic_inst.c,game_combat_MagicInst_MagicInst
 10a1fe0,572,verified,src/game/combat/magic_inst.c,MagicInst_Destructor
 10a2230,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x10a2230
 10a2280,1232,verified,src/game/combat/magic_inst.c,MagicInst_Unknown3
