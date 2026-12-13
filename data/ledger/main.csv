@@ -37264,7 +37264,7 @@ c3fae0,3724,verified,src/wld/gfx_loader.c,wld_GfxLoader_loadFogTexture
 c40980,3196,verified,src/wld/unplaced.c,wld_c40980
 c41660,1420,verified,src/game/unnamed/b010_2.c,GameHr_c41660
 c41bf0,1336,verified,src/wld/unplaced_4.c,wld_c41bf0
-c42140,2520,verified,src/game/unnamed/e003_4.c,GameHr_c42140
+c42140,5352,verified,src/game/unnamed/e003_4.c,GameHr_c42140
 c439a0,224,verified,src/world/manager_impl.c,Manager_c439a0
 c43a90,216,verified,src/game/unnamed/b010_1.c,GameHr_c43a90
 c43b70,540,verified,src/game/unnamed/b010_1.c,GameHr_c43b70
@@ -37521,7 +37521,7 @@ c5dc50,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 c5dc60,12,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_c5dc60m
 c5dc70,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::LocalLightBuffers::updateLightBuffer(gfx::render::Scene const*, gfx::render::ICamera const*, std::__1::vector<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>, std::__1::allocator<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>>> const&, std::__1::vector<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>, std::__1::allocator<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>>> const&)::$_0, nn::util::Vector3f (nn::util::Vector3f const&)>::target(std::type_info const&)"
 c5dc90,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::LocalLightBuffers::updateLightBuffer(gfx::render::Scene const*, gfx::render::ICamera const*, std::__1::vector<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>, std::__1::allocator<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>>> const&, std::__1::vector<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>, std::__1::allocator<gfx::flow::ResourceHandle<gfx::flow::TextureResource<gxc::DepthBuffer>, gxc::DepthBuffer>>> const&)::$_0, nn::util::Vector3f (nn::util::Vector3f const&)>::target_type()"
-c5dca0,2888,verified,src/game/unnamed/e003_4.c,GameHr_c5dca0
+c5dca0,3844,verified,src/game/unnamed/e003_4.c,GameHr_c5dca0
 c5ef70,136,verified,src/wld/light_anim_module.c,LightAnimModule_Destructor
 c5f000,176,verified,src/wld/light_anim_module.c,LightAnimModule_DeletingDestructor
 c5f0c0,988,verified,src/wld/light_anim_module.c,LightAnimModule_c5f0c0
