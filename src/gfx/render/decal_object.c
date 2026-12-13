@@ -381,7 +381,7 @@ __int64 DecalObject_Unknown2(__int64 a1)
           .n64_u64[0];
   *(int8x8_t*)&LANES128(v14).n128_i8[8] =
       vqtbl1_s8(v10, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
-  v15 = vsubq_f32(v13, vmulq_f32(vmulq_f32(v8, v12), v14));
+  v15 = vsubq_f32(v13, PSEUDO_FMULQ(vmulq_f32(v8, v12), v14));
   LANES128(v15).n128_u64[0] = LANES128_OF(vpaddq_f32(v15, v15)).n128_u64[0];
   v16 = vaddq_f32(
       vdupq_lane_s32(COERCE_AS(int32x2_t, LANES128(v15).n128_u64[0]), 0),

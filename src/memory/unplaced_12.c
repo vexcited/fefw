@@ -143,15 +143,19 @@ __int64 memory_a60de0(__int64 result)
                             LANES128_OF(vextq_s8(v16, v16, 8u)).n128_u64[0]),
                   COERCE_AS(float32x2_t, LANES128(v16).n128_u64[0])))
               .n64_u64[0];
-      if (LANES64_OF(
-              vpadd_f32(COERCE_AS(float32x2_t, LANES128(v16).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v16).n128_u64[0])))
-              .n64_f32[0] != 0x0.0p+0f) {
-        LANES128(v12[19]).n128_u64[0] = v28_.v29;
-        v17 = v12[19];
-        LANES128(v12[18]).n128_u32[2] |= 1u;
-        LANES128(v17).n128_u64[1] = v13;
-        v12[19] = v17;
+      {
+        float v16_sum =
+            LANES64_OF(vpadd_f32(
+                           COERCE_AS(float32x2_t, LANES128(v16).n128_u64[0]),
+                           COERCE_AS(float32x2_t, LANES128(v16).n128_u64[0])))
+                .n64_f32[0];
+        if (v16_sum < 0x0.0p+0f || v16_sum > 0x0.0p+0f) {
+          LANES128(v12[19]).n128_u64[0] = v28_.v29;
+          v17 = v12[19];
+          LANES128(v12[18]).n128_u32[2] |= 1u;
+          LANES128(v17).n128_u64[1] = v13;
+          v12[19] = v17;
+        }
       }
       v18 = *(_QWORD*)(v1 + 8);
       (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(

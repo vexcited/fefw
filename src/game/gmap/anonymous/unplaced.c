@@ -1046,8 +1046,9 @@ void game_gmap_anonymous_1523820(__int64 a1, char a2)
           v20 = *(_QWORD*)v19;
           if (*(_QWORD*)v19 != 0) {
           LABEL_39:
-            v24 = vaddq_f32(*(float32x4_t*)(*(_QWORD*)(a1 + 152) + 48LL),
-                            *(float32x4_t*)(*(_QWORD*)(a1 + 152) + 64LL));
+            v24 = vaddq_f32(
+                *(volatile float32x4_t*)(*(_QWORD*)(a1 + 152) + 48LL),
+                *(volatile float32x4_t*)(*(_QWORD*)(a1 + 152) + 64LL));
             if (*(_DWORD*)(v20 + 16) == *(_DWORD*)(v19 + 8)) {
               v25 = *(_DWORD*)(v20 + 36);
               if (v25 != 0) {

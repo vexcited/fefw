@@ -25,9 +25,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                unsigned int, int, float, float);
 bool game_map_782c60(_QWORD*, int, int);
 bool game_map_786420(_QWORD*, int, int);
-bool game_map_Cursor_Impl_Tick(__int64*, __int64, double, double, double,
-                               long double, long double, long double,
-                               long double, long double);
+bool game_map_Cursor_Impl_Tick(__int64*, __int64);
 char* _ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEPN4game16UnrecoveredValueILj0ELm4ELm4EEES5_EENS_4pairIT0_S7_EES7_S7_T1_(
     char*, char*, char*);
 extern _UNKNOWN* GameData_212c960;
@@ -64,12 +62,8 @@ __int64 game_map_783be0(__int64 result, int* a2, int* a3, _QWORD* a4,
 __int64 game_map_7873a0(__int64 result, int* a2, int* a3, _QWORD* a4,
                         __int64 a5, __int64 a6, __int64 a7, __int64 a8,
                         long double a9);
-__int64 game_map_7890a0(__int64 a1, double a2, double a3, double a4,
-                        long double a5, long double a6, long double a7,
-                        long double a8, long double a9);
-__int64 game_map_78c350(__int64 a1, double a2, double a3, double a4,
-                        long double a5, long double a6, long double a7,
-                        long double a8, long double a9);
+__int64 game_map_7890a0(__int64 a1);
+__int64 game_map_78c350(__int64 a1);
 __int64 game_map_7c91c0(__int64 a1, int a2, int a3, __int64 a4, __int64 a5);
 void game_map_a17d20(int* a1, int* a2, __int64* a3, __int64 a4, char a5);
 void game_map_a18d30(int* a1, int* a2, int* a3, int* a4, __int64* a5);
@@ -914,9 +908,7 @@ __int64 game_map_7873a0(__int64 result, int* a2, int* a3, _QWORD* a4,
   return result;
 }
 
-__int64 game_map_7890a0(__int64 a1, double a2, double a3, double a4,
-                        long double a5, long double a6, long double a7,
-                        long double a8, long double a9)
+__int64 game_map_7890a0(__int64 a1)
 {
 
 #pragma clang fp contract(off)
@@ -986,11 +978,7 @@ __int64 game_map_7890a0(__int64 a1, double a2, double a3, double a4,
       return result;
     }
   }
-  result = ((__int64 (*)(__int64*, __int64, double, double, double, long double,
-                         long double, long double, long double,
-                         long double))game_map_Cursor_Impl_Tick)(
-      *(__int64**)(*GameData_212cfc0[0] + 48), 0, a2, a3, a4, a5, a6, a7, a8,
-      a9);
+  result = game_map_Cursor_Impl_Tick(*(__int64**)(*GameData_212cfc0[0] + 48), 0);
   if ((result & 1) == 0) {
     return result;
   }
@@ -1040,9 +1028,7 @@ LABEL_30:
   return GameHr_f098f0(GameData_21cd120, v21, v24);
 }
 
-__int64 game_map_78c350(__int64 a1, double a2, double a3, double a4,
-                        long double a5, long double a6, long double a7,
-                        long double a8, long double a9)
+__int64 game_map_78c350(__int64 a1)
 {
 
 #pragma clang fp contract(off)
@@ -1135,11 +1121,8 @@ __int64 game_map_78c350(__int64 a1, double a2, double a3, double a4,
                   a1, (__int64)v36)) &
              1) == 0)) {
     v12 = GameData_212cfc0[0];
-    result = ((__int64 (*)(__int64*, __int64, double, double, double,
-                           long double, long double, long double, long double,
-                           long double))game_map_Cursor_Impl_Tick)(
-        *(__int64**)(*GameData_212cfc0[0] + 48), 0, a2, a3, a4, a5, a6, a7, a8,
-        a9);
+    result =
+        game_map_Cursor_Impl_Tick(*(__int64**)(*GameData_212cfc0[0] + 48), 0);
     if ((result & 1) != 0) {
       snd_Fade_Fade_10c830((__int64)v36, 0x0.0p+0f);
       snd_play_ff2d0((void*)(handle), (__int64)"SE_SYS_Cursor_Target",
@@ -4484,7 +4467,8 @@ void game_map_a18d30(int* a1, int* a2, int* a3, int* a4, __int64* a5)
   if (v14 == 0) {
     goto LABEL_12;
   }
-  if (v12 >= (*(float (**)(__int64, int*))(*(_QWORD*)v14 + 48LL))(v14, &v28)) {
+  if (!(v12 <
+        (*(float (**)(__int64, int*))(*(_QWORD*)v14 + 48LL))(v14, &v28))) {
     return;
   }
   {
@@ -4524,7 +4508,8 @@ void game_map_a18d30(int* a1, int* a2, int* a3, int* a4, __int64* a5)
   if (v20 == 0) {
     goto LABEL_12;
   }
-  if (v18 >= (*(float (**)(__int64, int*))(*(_QWORD*)v20 + 48LL))(v20, &v28)) {
+  if (!(v18 <
+        (*(float (**)(__int64, int*))(*(_QWORD*)v20 + 48LL))(v20, &v28))) {
     return;
   }
   {
@@ -4545,9 +4530,14 @@ void game_map_a18d30(int* a1, int* a2, int* a3, int* a4, __int64* a5)
     v28 = *a2;
     __asm__ volatile("" ::"r"(v28));
   }
-  if (v23 == 0 ||
-      ((*(void (**)(__int64, int*))(*(_QWORD*)v23 + 48LL))(v23, &v28),
-       v25 = *a5, v28 = v22, (v26 = *(_QWORD*)(v25 + 32)) == 0)) {
+  if (v23 == 0) {
+    goto LABEL_12;
+  }
+  v24 = (*(float (**)(__int64, int*))(*(_QWORD*)v23 + 48LL))(v23, &v28);
+  v25 = *a5;
+  v28 = v22;
+  v26 = *(_QWORD*)(v25 + 32);
+  if (v26 == 0) {
   LABEL_12:
     _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s0", "=w")),

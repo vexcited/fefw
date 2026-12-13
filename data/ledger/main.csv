@@ -21396,7 +21396,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 788c60,844,verified,src/game/unnamed/e001_1.c,GameHr_788c60
 788fb0,104,verified,src/game/unnamed/b005_2.c,GameHr_788fb0
 789020,112,verified,src/game/unnamed/b005_2.c,GameHr_789020
-7890a0,708,disputed,src/game/map/unplaced_7.c,game_map_7890a0
+7890a0,708,verified,src/game/map/unplaced_7.c,game_map_7890a0
 789380,364,verified,src/game/proc/proc_singleton.cpp,_ZN4game21ProcJumpableSingletonINS_3map12_GLOBAL__N_122ProcMapSeqTargetSelectENS2_17TargetSelectLabelEE9ApplyJumpEv
 789500,348,verified,src/game/unnamed/b005_2.c,GameHr_789500
 789670,1252,verified,src/game/unnamed/e001_1.c,GameHr_789670
@@ -21407,7 +21407,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 78a0a0,7868,verified,src/game/map/unplaced_3.c,game_map_78a0a0
 78c0d0,24,verified,src/game/unnamed/r001_1.c,GameHr_78c0d0
 78c100,536,verified,src/game/map/unplaced.c,game_map_78c100
-78c350,556,disputed,src/game/map/unplaced_7.c,game_map_78c350
+78c350,924,verified,src/game/map/unplaced_7.c,game_map_78c350
 78c700,572,verified,src/game/map/unplaced.c,game_map_78c700
 78c950,528,verified,src/game/unnamed/e001_1.c,GameHr_78c950
 78cb60,1408,verified,src/game/unnamed/e001_1.c,GameHr_78cb60
@@ -30453,7 +30453,7 @@ a177f0,388,verified,src/game/unnamed/b008_1.c,GameHr_a177f0
 a17980,804,verified,src/game/unnamed/b008_2.c,GameHr_a17980
 a17d20,3240,verified,src/game/map/unplaced_7.c,game_map_a17d20
 a18af0,568,verified,src/game/map/unplaced.c,game_map_a18af0
-a18d30,384,disputed,src/game/map/unplaced_7.c,game_map_a18d30
+a18d30,384,verified,src/game/map/unplaced_7.c,game_map_a18d30
 a18eb0,504,verified,src/game/map/unplaced.c,game_map_a18eb0
 a190c0,644,verified,src/game/map/unplaced_7.c,game_map_a190c0
 a19350,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::TargetMask::GetNextIndex(int, bool, bool) const::$_0, bool (int, int)>::deleting destructor"
@@ -31394,7 +31394,7 @@ a5ef20,1824,verified,src/wld/unplaced.c,wld_a5ef20
 a5f660,3656,verified,src/wld/unplaced.c,wld_a5f660
 a60c70,264,verified,src/wld/rigid_body_module.c,RigidBodyModule_Destructor
 a60d90,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xa60d90
-a60de0,700,disputed,src/memory/unplaced_12.c,memory_a60de0
+a60de0,700,verified,src/memory/unplaced_12.c,memory_a60de0
 a610a0,12,verified,src/wld/modules.cpp,_ZNK3wld15RigidBodyModule7GetNameEv
 a610b0,4,verified,src/memory/new_delete.cpp,complete destructor at 0xa610b0
 a610c0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xa610c0
@@ -31825,7 +31825,7 @@ a90f70,380,verified,src/gfx/render/decal_object.c,gfx_render_DecalObject_DecalOb
 a91100,240,verified,src/gfx/render/decal_object.c,DecalObject_a91100
 a91210,260,verified,src/gfx/render/decal_object.c,DecalObject_Destructor
 a91320,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xa91320
-a91370,712,disputed,src/gfx/render/decal_object.c,DecalObject_Unknown2
+a91370,712,verified,src/gfx/render/decal_object.c,DecalObject_Unknown2
 a91640,280,verified,src/gfx/render/decal_object.c,gfx_render_DecalObject_CollectElements
 a91760,4,verified,src/game/game_trivial.cpp,_Z15GameStub_a91760v
 a91770,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfx::render::DecalObject::DecalObject()::$_0, void (nn::gfx::SamplerInfo&)>::deleting destructor"
@@ -66602,7 +66602,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15234b0,132,verified,src/game/proc/proc_singleton.cpp,_ZN4game4gmap12_GLOBAL__N_112ProcHeroMoveD0Ev
 1523540,564,verified,src/game/gmap/anonymous/proc_hero_move.c,ProcHeroMove_Unknown2
 1523780,132,verified,src/game/unnamed/b020_0.c,GameHr_1523780
-1523820,728,disputed,src/game/gmap/anonymous/unplaced.c,game_gmap_anonymous_1523820
+1523820,728,verified,src/game/gmap/anonymous/unplaced.c,game_gmap_anonymous_1523820
 1523b50,148,verified,src/game/gmap/anonymous/proc_hero_warp.c,ProcHeroWarp_Destructor
 1523bf0,192,verified,src/game/gmap/proc_hero_warp.cpp,_ZN4game4gmap12_GLOBAL__N_112ProcHeroWarpD0Ev
 1523cb0,360,verified,src/game/gmap/anonymous/proc_hero_warp.c,ProcHeroWarp_Unknown2
