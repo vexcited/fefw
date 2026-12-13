@@ -1690,7 +1690,7 @@ a5210,32,verified,src/nn/util/utf8_string.cpp,_ZN2nn4util17IsValidUtf8StringEPKc
 a5240,308,verified,src/nn/util/utf8_string.cpp,_ZN2nn4util29GetCodePointCountOfUtf8StringEPKcm
 a5380,360,verified,src/nn/util/utf8_string.cpp,_ZN2nn4util14CopyUtf8StringEPcmPKcmi
 a54f0,88,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util13VFormatStringEPFvmPKciEmS2_St9__va_list
-a5560,1396,verified,src/nn/util/util_format_string_impl.c,util_format_string_a5560
+a5560,3124,verified,src/nn/util/util_format_string_impl.c,util_format_string_a5560
 a63d0,168,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util12FormatStringEPFvmPKciEmS2_z
 a6480,120,verified,src/nn/util/util_format_string.cpp,_ZN2nn4util9VSNPrintfEPcmPKcSt9__va_list
 a6500,108,verified,src/nn/util/util_format_string_impl.c,util_format_string_a6500
@@ -4667,7 +4667,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 140890,3452,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk14FormatFallbackEPcmPKcSt9__va_list
 141960,216,verified,src/nn/nlibsdk/nlib_printf.cpp,nnmem_nlib_snprintf_fallback
 141a40,164,verified,src/nn/nlibsdk/nlib_printf.cpp,nnmem_nlib_vsnwprintf_fallback
-141af0,1060,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk14FormatFallbackEPwmPKwSt9__va_list
+141af0,2056,verified,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk14FormatFallbackEPwmPKwSt9__va_list
 142bc0,52,verified,src/nn/nlibsdk/nlib_printf.cpp,_ZN2nn7nlibsdk17VsnPrintfFallbackEPcmPKcSt9__va_list
 142c00,52,verified,src/nn/nlibsdk/nlib_printf.cpp,_ZN2nn7nlibsdk17VsnPrintfFallbackEPwmPKwSt9__va_list
 142c40,404,disputed,src/nn/nlibsdk/nlib_printf_engine.cpp,_ZN2nn7nlibsdk17VsnPrintfFallbackEPDsmPKDsSt9__va_list
