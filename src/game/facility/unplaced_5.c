@@ -1098,13 +1098,13 @@ __int64 game_facility_94af40()
   __int64 v16;
   __int16* v17;
   unsigned int v19;
-  struct {
+  int v23;
+  struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     int* v21;
     char gap32_[16];
     __int64* v22;
   } v20_;
-  int v23;
 
   if (*(_BYTE*)(*(_QWORD*)GameData_212c6a0[0] + 304LL) == 1 &&
       (game_gmap_GmapClock_instance_ != 0 &&

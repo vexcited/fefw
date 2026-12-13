@@ -6499,7 +6499,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1a7920,160,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL19AssignFloatToStringfRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
 1a7ac0,116,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL22AddAssignFloatToStringfRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
 1a7c70,688,verified,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a7c70
-1a7f40,636,disputed,src/angelscript/add_on/scriptstdstring/unplaced.c,angelscript_add_on_scriptstdstring_1a7f40
+1a7f40,688,verified,src/angelscript/add_on/scriptstdstring/unplaced.c,angelscript_add_on_scriptstdstring_1a7f40
 1a83b0,112,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL22AddAssignInt64ToStringlRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
 1a8560,120,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL14AddStringInt64RKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEl
 1a8820,120,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL14AddInt64StringlRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
@@ -27785,7 +27785,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 94a820,928,verified,src/game/facility/unplaced_10.c,game_facility_94a820
 94abe0,344,verified,src/game/facility/unplaced.c,game_facility_94abe0
 94ad40,488,verified,src/game/facility/unplaced_3.c,game_facility_94ad40
-94af40,632,disputed,src/game/facility/unplaced_5.c,game_facility_94af40
+94af40,632,verified,src/game/facility/unplaced_5.c,game_facility_94af40
 94b1e0,480,verified,src/game/unnamed/b007_2.c,GameHr_94b1e0
 94b3c0,396,verified,src/game/facility/unplaced_4.c,game_facility_94b3c0
 94b560,696,verified,src/game/facility/unplaced.c,game_facility_94b560
@@ -41317,7 +41317,7 @@ d9b420,964,verified,src/as/manager.c,Manager_d9b420
 d9b810,232,verified,src/as/manager.c,Manager_d9b810
 d9b900,260,verified,src/as/unplaced_4.c,as_d9b900
 d9ba20,580,verified,src/as/manager.c,Manager_d9ba20
-d9bc80,608,disputed,src/as/unplaced_11.c,as_d9bc80
+d9bc80,608,verified,src/as/unplaced_11.c,as_d9bc80
 d9bf20,2004,verified,src/as/unplaced_8.c,as_d9bf20
 d9c8c0,1684,verified,src/as/manager.c,Manager_d9c8c0
 d9cfa0,312,verified,src/as/manager.c,Manager_d9cfa0

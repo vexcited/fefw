@@ -58,6 +58,20 @@ angelscript_add_on_scriptstdstring_1a7f40(PSEUDO_X8 x8_, unsigned __int8* a1,
   char* v25;
   __int64 v26;
   struct {
+    char pre_[8];
+    __int64 v35;
+    __int64 v36;
+    struct {
+      _QWORD v37[7];
+      __int64 v38;
+      __int64 v39;
+      void* v40;
+      __int64 v41;
+      int v42;
+    } v37_;
+    _QWORD v43[19];
+  } f_;
+  struct {
     __int64 v28;
     unsigned __int64 v29;
     __int64 v30;
@@ -70,21 +84,6 @@ angelscript_add_on_scriptstdstring_1a7f40(PSEUDO_X8 x8_, unsigned __int8* a1,
     _QWORD v33[2];
     char* v34;
   } v33_;
-  // The string stream is one object, its ios_base sits behind a virtual base
-  // offset.
-  struct {
-    __int64 v35;
-    __int64 v36;
-    struct {
-      _QWORD v37[7];
-      __int64 v38;
-      __int64 v39;
-      void* v40;
-      __int64 v41;
-      int v42;
-    } v37_;
-    _QWORD v43[20];
-  } f_;
 
   f_.v43[6] = 0;
   v6 = GameData_212f3b0;

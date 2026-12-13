@@ -56,7 +56,8 @@ void as_d9bc80(__int64 a1, __int64* a2, __int64* a3)
     v39[1] = v3;
     v39[2] = v4;
     v8 = 0;
-    for (i = 0; 0xAAAAAAAAAAAAAAABLL * ((a3[1] - *a3) >> 3) > i; ++i) {
+    i = 0;
+    do {
       v10 = (unsigned __int8*)(v5 + v8);
       v11 = *(unsigned __int8*)(v5 + v8);
       v12 = v11 & 1;
@@ -172,7 +173,8 @@ void as_d9bc80(__int64 a1, __int64* a2, __int64* a3)
       }
       v5 = *a3;
       v8 += 24;
-    }
+      ++i;
+    } while (0xAAAAAAAAAAAAAAABULL * (unsigned __int64)((a3[1] - *a3) >> 3) > i);
   }
 }
 
