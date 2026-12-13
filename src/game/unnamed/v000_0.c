@@ -275,13 +275,6 @@ _QWORD* GameHr_291140(_QWORD* result)
   return result;
 }
 
-__int64 GameHr_2940a0(__int64 result, __int64 a2, int a3)
-{
-  *(_QWORD*)(result + 184) = a2;
-  *(_QWORD*)(result + 192) = a2 + a3;
-  return result;
-}
-
 __int64 GameHr_294e70(__int64 result, char a2, float a3)
 {
   *(_BYTE*)(result + 502) = a2;
@@ -750,15 +743,6 @@ __int64 GameHr_5617b0(__int64 a1, _BYTE* a2, __int64 a3)
 }
 
 __int64 GameHr_565730(char a1) { return (unsigned int)(1 << a1); }
-
-__int64 GameHr_565740(__int64 result)
-{
-  *(_DWORD*)(result + 24) = 0;
-  *(_QWORD*)(result + 8) = 0;
-  *(_QWORD*)(result + 16) = 0;
-  *(_QWORD*)result = 0;
-  return result;
-}
 
 __int64 GameHr_566340(__int64 result)
 {

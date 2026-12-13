@@ -5038,20 +5038,6 @@ __int64 GameHr_28db40(__int64 a1)
   return result;
 }
 
-__int64 GameHr_28dca0(_QWORD* a1)
-{
-  __int64* v2;
-
-  v2 = GameData_2135330;
-  *a1 = GameData_2135330 + 2;
-  a1[25] = v2 + 17;
-  a1[28] = v2 + 22;
-  GameHr_28deb0((__int64)a1);
-  _ZN2nn2os24FinalizeReaderWriterLockEPNS0_20ReaderWriterLockTypeE_plt(a1 + 59);
-  *a1 = GameData_2135250 + 2;
-  return _ZN2nn2os13FinalizeEventEPNS0_9EventTypeE_plt(a1 + 1);
-}
-
 __int64 GameHr_28deb0(__int64 a1)
 {
   void* v2;

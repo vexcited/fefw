@@ -104,15 +104,6 @@ void GameHr_599b40(float a1, float a2, __int64 a3, __int64 a4)
   *(_BYTE*)(a4 + 52) = 1;
 }
 
-__int64 GameHr_599ef0(__int64 result, __int64 a2)
-{
-  if (a2 != 0) {
-    *(_QWORD*)(result + 8) = a2;
-    *(_BYTE*)result = -112;
-  }
-  return result;
-}
-
 __int64 GameHr_59e0c0(__int64 result, __int64 a2, char a3)
 {
   *(_QWORD*)result = result;

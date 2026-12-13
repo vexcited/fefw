@@ -7927,10 +7927,4 @@ __int64 GameHr_56a1c0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_56cdd0(__int64 a1, __int64 a2, __int64 a3)
-{
-  GameHr_5fc300(a2);
-  return GameHr_5fc2d0(a3);
-}
-
 #pragma GCC visibility pop

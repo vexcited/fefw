@@ -42,6 +42,10 @@ void FontBuiltinLoader_Destructor(__int64 a1);
 void FontBuiltinLoader_DeletingDestructor(__int64 a1);
 __int64 FontBuiltinLoader_Unknown2(__int64 result, const char* a2, int a3);
 
+void GameHr_a5bc80(__int64 (**a1)());
+__int64 memchr_plt(_QWORD, _QWORD, _QWORD);
+__int64 FontBuiltinLoader_a46540(__int64 a1);
+
 void FontBuiltinLoader_Destructor(__int64 a1)
 {
   __int64 v1;
@@ -192,6 +196,164 @@ __int64 FontBuiltinLoader_Unknown4(__int64 a1)
   else {
     return a1 + 41;
   }
+}
+
+__int64 FontBuiltinLoader_a46540(__int64 a1)
+{
+  char* v1;
+  __int64 v2;
+  char* v3;
+  __int64 v4;
+  char* v5;
+  char* v6;
+  __int64 v8;
+  char* v9;
+  char* v10;
+  __int64 v14;
+  char* v15;
+  char* v16;
+  __int64 v19;
+  char* v20;
+  char* v21;
+  __int64 v25;
+  char* v26;
+  char* v27;
+  char* v31;
+  char* v32;
+
+  if ((*(_BYTE*)a1 & 1) != 0) {
+    v1 = *(char**)(a1 + 16);
+  }
+  else {
+    v1 = (char*)(a1 + 1);
+  }
+  if ((*(_BYTE*)a1 & 1) != 0) {
+    v2 = *(_QWORD*)(a1 + 8);
+  }
+  else {
+    v2 = *(_BYTE*)a1 >> 1;
+  }
+  if (v2 >= 16) {
+    v3 = &v1[v2];
+    v4 = v2;
+    v5 = v1;
+    do {
+      v6 = (char*)memchr_plt(v5, 110, v4 - 15);
+      if (v6 == nullptr) {
+        break;
+      }
+      if (*(_QWORD*)v6 == 0x6F646E65746E696ELL &&
+          *((_QWORD*)v6 + 1) == 0x3330305F7478655FLL) {
+        if (v6 != v3 && v6 - v1 != -1) {
+          return 0;
+        }
+        break;
+      }
+      v5 = v6 + 1;
+      v4 = v3 - v5;
+    } while (v3 - v5 >= 16);
+    if (v2 > 22) {
+      v8 = v2;
+      v9 = v1;
+      do {
+        v10 = (char*)memchr_plt(v9, 110, v8 - 22);
+        if (v10 == nullptr) {
+          break;
+        }
+        if (*(_QWORD*)v10 == 0x6F646E65746E696ELL &&
+            *((_QWORD*)v10 + 1) == 0x5F722D677364755FLL &&
+            *(_QWORD*)(v10 + 15) == 0x3330305F6474735FLL) {
+          if (v10 != v3 && v10 - v1 != -1) {
+            return 1;
+          }
+          break;
+        }
+        v9 = v10 + 1;
+        v8 = v3 - v9;
+      } while (v3 - v9 > 22);
+    }
+    if (v2 >= 22) {
+      v14 = v2;
+      v15 = v1;
+      do {
+        v16 = (char*)memchr_plt(v15, 110, v14 - 21);
+        if (v16 == nullptr) {
+          break;
+        }
+        if (*(_QWORD*)v16 == 0x6F646E65746E696ELL &&
+            *((_QWORD*)v16 + 1) == 0x5F722D677364755FLL &&
+            *(_QWORD*)(v16 + 14) == 0x3330305F6F6B5F72LL) {
+          if (v16 != v3 && v16 - v1 != -1) {
+            return 2;
+          }
+          break;
+        }
+        v15 = v16 + 1;
+        v14 = v3 - v15;
+      } while (v3 - v15 >= 22);
+      if (v2 >= 29) {
+        v19 = v2;
+        v20 = v1;
+        do {
+          v21 = (char*)memchr_plt(v20, 110, v19 - 28);
+          if (v21 == nullptr) {
+            break;
+          }
+          if (*(_QWORD*)v21 == 0x6F646E65746E696ELL &&
+              *((_QWORD*)v21 + 1) == 0x5F722D677364755FLL &&
+              *((_QWORD*)v21 + 2) == 0x632D687A5F67726FLL &&
+              *(_QWORD*)(v21 + 21) == 0x3330305F6E632D68LL) {
+            if (v21 != v3 && v21 - v1 != -1) {
+              return 3;
+            }
+            break;
+          }
+          v20 = v21 + 1;
+          v19 = v3 - v20;
+        } while (v3 - v20 >= 29);
+        v25 = v2;
+        v26 = v1;
+        do {
+          v27 = (char*)memchr_plt(v26, 110, v25 - 28);
+          if (v27 == nullptr) {
+            break;
+          }
+          if (*(_QWORD*)v27 == 0x6F646E65746E696ELL &&
+              *((_QWORD*)v27 + 1) == 0x5F722D677364755FLL &&
+              *((_QWORD*)v27 + 2) == 0x632D687A5F747865LL &&
+              *(_QWORD*)(v27 + 21) == 0x3330305F6E632D68LL) {
+            if (v27 != v3 && v27 - v1 != -1) {
+              return 4;
+            }
+            break;
+          }
+          v26 = v27 + 1;
+          v25 = v3 - v26;
+        } while (v3 - v26 >= 29);
+      }
+      if (v2 >= 27) {
+        v31 = v1;
+        do {
+          v32 = (char*)memchr_plt(v31, 110, v2 - 26);
+          if (v32 == nullptr) {
+            break;
+          }
+          if (*(_QWORD*)v32 == 0x6F646E65746E696ELL &&
+              *((_QWORD*)v32 + 1) == 0x642D68786A64755FLL &&
+              *((_QWORD*)v32 + 2) == 0x5F77742D687A5F62LL &&
+              *(_QWORD*)(v32 + 19) == 0x3330305F77742D68LL) {
+            if (v32 != v3 && v32 - v1 != -1) {
+              return 5;
+            }
+            return 0;
+          }
+          v31 = v32 + 1;
+          v2 = v3 - v31;
+        } while (v3 - v31 >= 27);
+      }
+    }
+  }
+  return 0;
 }
 
 #pragma GCC visibility pop

@@ -205,6 +205,11 @@ __int64 LayoutEx_fn_57a5a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
 __int64 _ZN2nn4util8SNPrintfEPcmPKcz_plt(_QWORD, _QWORD, const char*, ...);
 __int64 LayoutEx_fn_57b830(__int64 a1, const char* a2);
 
+__int64 Pane_5902c0(_QWORD, _QWORD, _QWORD);
+__int64 LayoutEx_57c5a0(__int64 result, __int64 a2, char a3);
+__int64 LayoutEx_57d150(_QWORD** a1, __int64 a2, __int64 a3, const char* a4,
+                        __int64 a5, __int64 a6);
+
 __int64 LayoutEx_579620(__int64 result, __int64 a2)
 {
   __int64 v2;
@@ -2519,6 +2524,42 @@ __int64 LayoutEx_fn_57b830(__int64 a1, const char* a2)
   _ZN2nn4util8SNPrintfEPcmPKcz_plt(v5, 136, "%s_%s.bflan", v2, a2);
   return (*(__int64 (**)(_QWORD, __int64, _QWORD*))(
       **(_QWORD**)(a1 + 64) + 80LL))(*(_QWORD*)(a1 + 64), 1634625901, v5);
+}
+
+__int64 LayoutEx_57c5a0(__int64 result, __int64 a2, char a3)
+{
+  _QWORD** v3;
+  _QWORD v6[5];
+
+  if (*(_QWORD*)(result + 24) != 0) {
+    v3 = (_QWORD**)result;
+    __builtin_memset(v6, 0, sizeof(v6));
+    Pane_5902c0(v6, a2, result);
+    *(_QWORD*)(a2 + 192) = v3;
+    (*(void (**)(_QWORD*, __int64, _QWORD*, _QWORD))(*v3[3] + 208LL))(
+        v3[3], a2, v6, a3 & 1);
+    result = ((__int64 (*)(_QWORD**, __int64))(*v3)[25])(v3, a2);
+    *(_QWORD*)(a2 + 192) = 0;
+  }
+  return result;
+}
+
+__int64 LayoutEx_57d150(_QWORD** a1, __int64 a2, __int64 a3, const char* a4,
+                        __int64 a5, __int64 a6)
+{
+  __int64 v12;
+  __int64 v13;
+  _QWORD v15[9];
+
+  __builtin_memset(v15, 0, sizeof(v15));
+  _ZN2nn4util8SNPrintfEPcmPKcz_plt(v15, 72, "%s.bflyt", a4);
+  v12 = (*(__int64 (**)(_QWORD*, __int64, _QWORD*))(*a1[8] + 80LL))(
+      a1[8], 1651276148, v15);
+  v13 = ((__int64 (*)(_QWORD**, const char*, __int64, __int64))(*a1)[18])(
+      a1, a4, a5, a6);
+  (*(void (**)(__int64, __int64, __int64, __int64, _QWORD*, __int64, __int64))(
+      *(_QWORD*)v13 + 128LL))(v13, a2, a3, v12, a1[8], a6, a5);
+  return v13;
 }
 
 #pragma GCC visibility pop

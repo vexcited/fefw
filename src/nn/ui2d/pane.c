@@ -158,6 +158,11 @@ __int64 GameHr_604e40(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5981c0(_QWORD, _QWORD);
 __int64 Pane_fn_590d80(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4);
 
+__int64 GameHr_5fc2d0(_QWORD);
+__int64 GameHr_5fc300(_QWORD);
+__int64 Pane_56cdd0(__int64 a1, __int64 a2, __int64 a3);
+__int64 Pane_599ef0(__int64 result, __int64 a2);
+
 __int64 Pane_58dc00(__int64 result, __int64 a2)
 {
   int v2;
@@ -3300,6 +3305,21 @@ __int64 Pane_fn_590d80(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4)
     v19 += 4;
     ++v18;
   } while (v19 != 152);
+  return result;
+}
+
+__int64 Pane_56cdd0(__int64 a1, __int64 a2, __int64 a3)
+{
+  GameHr_5fc300(a2);
+  return GameHr_5fc2d0(a3);
+}
+
+__int64 Pane_599ef0(__int64 result, __int64 a2)
+{
+  if (a2 != 0) {
+    *(_QWORD*)(result + 8) = a2;
+    *(_BYTE*)result = -112;
+  }
   return result;
 }
 
