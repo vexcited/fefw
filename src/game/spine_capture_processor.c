@@ -2,6 +2,8 @@
 
 #include "msg/tag_selector.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -91,6 +93,13 @@ __int64 spine_1917400(__int64 result, __int64, unsigned __int64, int8x16_t*,
                       char, char);
 __int64 SpineCaptureProcessor_191ab90(__int64 a1, unsigned __int8* a2,
                                       _DWORD* a3);
+
+void SpineCaptureProcessor_1921e00_alt2(__int64);
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+_QWORD* game_19209f0(_QWORD* result, int*, _QWORD*);
+void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
+__int64 SpineCaptureProcessor_19218c0(_QWORD* a1, int* a2, _QWORD* a3, int a4);
 
 void SpineCaptureProcessor_191e360(_DWORD* a1, unsigned __int64 a2, char a3)
 {
@@ -1492,6 +1501,166 @@ __int64 SpineCaptureProcessor_191ab90(__int64 a1, unsigned __int8* a2,
     }
   }
   return result;
+}
+
+__int64 SpineCaptureProcessor_19218c0(_QWORD* a1, int* a2, _QWORD* a3, int a4)
+{
+  __int64 v4;
+  _QWORD* v5;
+  char v9;
+  __int64 v10;
+  bool v11;
+  bool v12;
+  int v15;
+  unsigned __int64 v16;
+  unsigned __int64 v17;
+  __int64* v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  _QWORD* v23;
+  _QWORD* v24;
+  __int64 v25;
+  _QWORD* i;
+
+  {
+    v4 = a1[6];
+    __asm__ volatile("" ::"r"(v4));
+  }
+  v5 = a1 + 5;
+  if ((_QWORD*)v4 != a1 + 5) {
+    v9 = 0;
+    do {
+      while ((v9 & 1) != 0) {
+        {
+          v4 = *(_QWORD*)(v4 + 8);
+          __asm__ volatile("" ::"r"(v4));
+        }
+        v9 = 1;
+        if ((_QWORD*)v4 == v5) {
+          return 0;
+        }
+      }
+      {
+        v11 = *(_DWORD*)(v4 + 16) == 0;
+        __asm__ volatile("" ::"r"(v11));
+      }
+      {
+        v10 = *(_QWORD*)(v4 + 48);
+        __asm__ volatile("" ::"r"(v10));
+      }
+      {
+        v4 = *(_QWORD*)(v4 + 8);
+        __asm__ volatile("" ::"r"(v4));
+      }
+      v11 = v11 && v10 == 0;
+      v9 = !v11;
+    } while ((_QWORD*)v4 != v5);
+    if ((v9 & 1) != 0) {
+      return 0;
+    }
+  }
+  {
+    v12 = *a2 < 1 || a2[1] < 1;
+    __asm__ volatile("" ::"r"(v12));
+  }
+  if (v12 || *a3 == 0) {
+    return 0;
+  }
+  if (a4 <= 1) {
+    v15 = 1;
+  }
+  else {
+    v15 = a4;
+  }
+  if (v15 >= 16) {
+    v16 = 16;
+  }
+  else {
+    v16 = (unsigned int)v15;
+  }
+  {
+    v17 = a1[7];
+    __asm__ volatile("" ::"r"(v17));
+  }
+  if (v17 >= v16) {
+    if (v17 > v16) {
+      v22 = fw_memory_g_heap_manager_ptr;
+      do {
+        {
+          v23 = (_QWORD*)a1[6];
+          __asm__ volatile("" ::"r"(v23));
+        }
+        {
+          v24 = (_QWORD*)v23[1];
+          __asm__ volatile("" ::"r"(v24));
+        }
+        *(_QWORD*)(*v23 + 8LL) = v24;
+        *v24 = *v23;
+        --a1[7];
+        SpineCaptureProcessor_1921e00_alt2((__int64)(v23 + 2));
+        if (*(_QWORD*)(*(_QWORD*)v22 + 200LL) != 0) {
+          v25 = 128;
+        }
+        else {
+          v25 = 56;
+        }
+        nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v22 + v25, (__int64)v23);
+      } while (a1[7] > v16);
+    }
+  }
+  else {
+    v18 = (__int64*)fw_memory_g_heap_manager_ptr;
+    do {
+      v19 = fw_memory_HeapManager_Allocate_alt2(*v18, 216, 16, 0);
+      *(_QWORD*)(v19 + 16) = 0;
+      *(_QWORD*)(v19 + 56) = 0;
+      *(_QWORD*)(v19 + 64) = 0;
+      *(_QWORD*)(v19 + 72) = 0;
+      *(_QWORD*)(v19 + 80) = 0;
+      *(_QWORD*)(v19 + 88) = 0;
+      *(_QWORD*)(v19 + 96) = 0;
+      *(_QWORD*)(v19 + 104) = 0;
+      *(_QWORD*)(v19 + 112) = 0;
+      *(_QWORD*)(v19 + 120) = 0;
+      *(_QWORD*)(v19 + 128) = 0;
+      *(_QWORD*)(v19 + 136) = 0;
+      *(_QWORD*)(v19 + 144) = 0;
+      *(_QWORD*)(v19 + 24) = 0;
+      *(_QWORD*)(v19 + 32) = v19 + 32;
+      *(_QWORD*)(v19 + 40) = v19 + 32;
+      *(_QWORD*)(v19 + 48) = 0;
+      {
+        v20 = a1[5];
+        __asm__ volatile("" ::"r"(v20));
+      }
+      *(_DWORD*)(v19 + 20) = -1;
+      *(_DWORD*)(v19 + 24) = -1;
+      *(_QWORD*)(v19 + 152) = 0;
+      *(_QWORD*)(v19 + 160) = 0;
+      *(_QWORD*)(v19 + 168) = 0;
+      *(_QWORD*)(v19 + 176) = 0;
+      *(_QWORD*)(v19 + 184) = 0;
+      *(_QWORD*)(v19 + 192) = 0;
+      *(_QWORD*)(v19 + 200) = 0;
+      *(_QWORD*)(v19 + 208) = 0;
+      *(_QWORD*)v19 = v20;
+      *(_QWORD*)(v19 + 8) = v5;
+      *(_QWORD*)(v20 + 8) = v19;
+      {
+        v21 = a1[7] + 1LL;
+        __asm__ volatile("" ::"r"(v21));
+      }
+      a1[5] = v19;
+      a1[7] = v21;
+      game_19209f0((_QWORD*)(v19 + 16), a2, a3);
+    } while (a1[7] < v16);
+  }
+  for (i = (_QWORD*)a1[6]; i != v5; i = (_QWORD*)i[1]) {
+    game_19209f0(i + 2, a2, a3);
+  }
+  return 1;
 }
 
 #pragma GCC visibility pop

@@ -128,6 +128,8 @@ __int64 game_14a3920(__int64 result);
 void game_combat_10a51c0(float32x4_t*, float);
 __int64 MagicInst_Unknown3(__int64 result);
 
+float MagicInst_10a2940(__int64 a1);
+
 void game_combat_MagicInst_MagicInst(__int64 a1, __int64 a2)
 {
 
@@ -3380,6 +3382,56 @@ __int64 MagicInst_Unknown3(__int64 result)
     return result;
   }
   return (__int64)ProcInst_657a50(result, 1);
+}
+
+float MagicInst_10a2940(__int64 a1)
+{
+
+#pragma clang fp contract(off)
+  __int64 v1;
+  float result;
+  __int64 v3;
+  char v4;
+
+  if (GameData_21ec7b0 != 0) {
+    v1 = *(_QWORD*)(GameData_21ec7b0 + 8);
+    if (v1 != 0) {
+      LODWORD(v1) = *(unsigned __int8*)(v1 + 113) >> 7;
+    }
+  }
+  result = -0x1.99999a0000000p-3f;
+  if (((GameData_21ec7b0 != 0) & (unsigned __int8)v1) == 0) {
+    result = -0x1.0000000000000p+0f;
+  }
+  if (*(_DWORD*)(a1 + 232) != 1 ||
+      (*(_WORD*)((v3 = *(_QWORD*)(a1 + 152)) + 80) & 2) != 0) {
+    if ((*(_BYTE*)(a1 + 624) & 1) == 0) {
+      *(_BYTE*)(a1 + 624) = 1;
+      *(_DWORD*)(a1 + 628) = -1131902839;
+    }
+    if ((*(_WORD*)(*(_QWORD*)(a1 + 152) + 80LL) & 1) != 0 &&
+        (*(_BYTE*)(a1 + 648) & 1) == 0) {
+      *(_BYTE*)(a1 + 648) = 1;
+      *(float*)(a1 + 652) = result;
+    }
+  }
+  else {
+    if ((*(_BYTE*)(a1 + 648) & 1) == 0) {
+      if (*(int*)(v3 + 88) < 1) {
+        result = 0x0.0p+0f;
+      }
+      *(_BYTE*)(a1 + 648) = 1;
+      *(float*)(a1 + 652) = result;
+    }
+    v4 = *(_BYTE*)(a1 + 624);
+    *(_BYTE*)(a1 + 625) = 1;
+    if ((v4 & 1) == 0) {
+      *(_BYTE*)(a1 + 624) = 1;
+      *(_DWORD*)(a1 + 628) = -1131902839;
+      return -0x1.1111120000000p-6f;
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

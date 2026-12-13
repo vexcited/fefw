@@ -56,6 +56,11 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1);
 
+__int64 SpotAttachmentFort_151c7c0_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std___1___hash_memory_alt1(_QWORD, _QWORD);
+__attribute__((swiftcall)) void
+GmapSpotInfoSetterForDispatch_165d4a0(PSEUDO_X8 x8_, __int64 a1);
+
 void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
 {
 
@@ -884,5 +889,125 @@ __int64 GmapSpotInfoSetterForDispatch_DeletingDestructor(_QWORD* a1)
 }
 
 double GmapSpotInfoSetterForDispatch_Unknown7() { return 0.0; }
+
+__attribute__((swiftcall)) void
+GmapSpotInfoSetterForDispatch_165d4a0(PSEUDO_X8 x8_, __int64 a1)
+{
+  __int64 a2 = (__int64)PSEUDO_X8_VALUE(x8_);
+  __int64 v2;
+  __int64 result;
+  __int64 v5;
+  __int64 v6;
+  void* v7;
+  unsigned __int64 v8;
+  __int64 v9;
+  unsigned __int64 v11;
+  unsigned __int64 v12;
+  unsigned __int64 v13;
+  _QWORD* v14;
+  _QWORD* v15;
+  unsigned __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  char v19;
+  __int64* v20;
+
+  v2 = *(_QWORD*)(a1 + 24);
+  *(_QWORD*)(a2 + 16) = 0;
+  *(_QWORD*)(a2 + 24) = 0;
+  *(_QWORD*)a2 = 0;
+  *(_QWORD*)(a2 + 8) = 0;
+  *(_DWORD*)(a2 + 32) = 1065353216;
+  if ((*(unsigned __int8 (**)(_QWORD))(**(_QWORD**)(v2 + 280) + 24LL))(
+          *(_QWORD*)(v2 + 280)) == 1) {
+    (*(void (**)(_QWORD))(**(_QWORD**)(v2 + 280) + 112LL))(
+        *(_QWORD*)(v2 + 280));
+  }
+  result = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v2 + 280) + 272LL))(
+      *(_QWORD*)(v2 + 280));
+  v5 = *(_QWORD*)result;
+  v6 = *(_QWORD*)(result + 8);
+  if (*(_QWORD*)result == v6) {
+    result;
+    return;
+  }
+  v7 = std___1_piecewise_construct_ptr;
+  do {
+    v8 = *(_QWORD*)(a2 + 8);
+    v9 = *(_QWORD*)(*(_QWORD*)v5 + 8LL);
+    if (v8 == 0 || *(_QWORD*)(a2 + 24) == 0) {
+      goto LABEL_28;
+    }
+    v20 = *(__int64**)(*(_QWORD*)v5 + 8LL);
+    v11 = std___1___hash_memory_alt1(&v20, 8);
+    v12 = v8 - 1;
+    if ((v8 & (v8 - 1)) != 0) {
+      v13 = v11;
+      if (v11 >= v8) {
+        v13 = v11 % v8;
+      }
+    }
+    else {
+      v13 = v11 & v12;
+    }
+    v14 = *(_QWORD**)(*(_QWORD*)a2 + 8 * v13);
+    if (v14 == nullptr || (v15 = (_QWORD*)*v14) == nullptr) {
+    LABEL_28:
+      v18 = v9;
+      v20 = &v18;
+      result = SpotAttachmentFort_151c7c0_alt1(a2, &v18, v7, &v20, &v19);
+      *(_DWORD*)(result + 24) = 1;
+      goto LABEL_29;
+    }
+    if ((v8 & v12) == 0) {
+      while (1) {
+        v17 = v15[1];
+        if (v11 == v17) {
+          if (v15[2] == v9) {
+            goto LABEL_31;
+          }
+        }
+        else if ((v17 & v12) != v13) {
+          goto LABEL_28;
+        }
+        v15 = (_QWORD*)*v15;
+        if (v15 == nullptr) {
+          goto LABEL_28;
+        }
+      }
+    }
+    while (1) {
+      v16 = v15[1];
+      if (v11 == v16) {
+        break;
+      }
+      if (v16 >= v8) {
+        v16 %= v8;
+      }
+      if (v16 != v13) {
+        goto LABEL_28;
+      }
+    LABEL_18:
+      v15 = (_QWORD*)*v15;
+      if (v15 == nullptr) {
+        goto LABEL_28;
+      }
+    }
+    if (v15[2] != v9) {
+      goto LABEL_18;
+    }
+  LABEL_31:
+    v18 = v9;
+    v20 = &v18;
+    result = SpotAttachmentFort_151c7c0_alt1(a2, &v18, v7, &v20, &v19);
+    ++*(_DWORD*)(result + 24);
+  LABEL_29:
+    v5 += 8;
+  } while (v5 != v6);
+  {
+    result;
+    return;
+  }
+}
 
 #pragma GCC visibility pop

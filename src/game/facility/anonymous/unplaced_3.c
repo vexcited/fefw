@@ -87,8 +87,6 @@ __int64 game_facility_anonymous_16c0960(__int64 a1);
 __int64 game_facility_anonymous_18728d0(__int64 a1, char a2);
 char* game_facility_anonymous_1872c00(__int64* a1);
 __int64 game_facility_anonymous_1930ce0(__int64 a1);
-void game_facility_anonymous_1930f40(__int64 a1, __int64* a2, char a3,
-                                     __int64 a4, char* a5, char a6);
 
 void game_facility_anonymous_19688e0();
 void game_facility_anonymous_196b7d0();
@@ -1064,79 +1062,6 @@ LABEL_6:
     }
   }
   return result;
-}
-
-void game_facility_anonymous_1930f40(__int64 a1, __int64* a2, char a3,
-                                     __int64 a4, char* a5, char a6)
-{
-  const char* v7;
-  const char* v11;
-  __int64 v14;
-  unsigned __int64* v15;
-  __int64 v16;
-  bool v17;
-  unsigned int v18;
-  unsigned __int64* v19;
-  __int64 v20;
-  int v21;
-  char* v22;
-  __int64 v23;
-  msg_TagSelector tag_;
-
-  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
-  v7 = "Num_Off";
-  if (a4 != 0) {
-    v11 = "Num";
-    if ((a6 & 1) != 0) {
-      v11 = "Num_Percent";
-    }
-    if ((a3 & 1) != 0) {
-      v7 = v11;
-    }
-    LayoutAccessor_1562cf0_alt1((__int64)a2, v7);
-    v14 = ui_LayoutAccessor_FindTextBox_alt1(a2, (__int64)"T_Num00");
-    if (v14 != 0) {
-      game_156c5d0(v14, a4, 0);
-    }
-    v15 = (unsigned __int64*)(GameData_21f84b8 +
-                              40LL * *(unsigned __int8*)(a1 + 96));
-    v17 = *v15 == 0 || game_GameModeData_instance_ == 0 ||
-          (v16 = game_GameVariableTable_Find(
-               *(_QWORD**)(game_GameModeData_instance_ + 48), v15)) == 0 ||
-          *(_BYTE*)(v16 + 32) != 1;
-    v18 = *(unsigned __int8*)(a1 + 96);
-    v19 = (unsigned __int64*)(GameData_21f84a0 + 40LL * v18);
-    if (*v19 != 0 && game_GameModeData_instance_ != 0 &&
-        (v20 = game_GameVariableTable_Find(
-             *(_QWORD**)(game_GameModeData_instance_ + 48), v19)) != 0) {
-      v21 = *(_DWORD*)(v20 + 32);
-    }
-    else {
-      v21 = 0;
-    }
-    if ((v17 & (GameHr_9db8a0(v18, v21) != nullptr)) != 0) {
-      v7 = "KeyOn";
-    }
-    else {
-      v7 = "KeyOff";
-    }
-  }
-  LayoutAccessor_1562cf0_alt1((__int64)a2, v7);
-  if (a5 != nullptr) {
-    ui_LayoutAccessor_SetPaneVisible((__int64)a2, (__int64)"T_Num01", a3 & 1);
-    if ((a6 & 1) != 0) {
-      v22 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
-                                "MID_Sys_Percent", 0, &tag_);
-      a5 = game_util_Format("%s%s", a5, v22);
-    }
-    v23 = ui_LayoutAccessor_FindTextBox_alt1(a2, (__int64)"T_Num01");
-    if (v23 != 0) {
-      game_156c5d0(v23, (__int64)a5, 0);
-    }
-  }
-  else {
-    ui_LayoutAccessor_SetPaneVisible((__int64)a2, (__int64)"T_Num01", 0);
-  }
 }
 
 void __attribute__((noreturn)) game_facility_anonymous_19688c0()

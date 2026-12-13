@@ -528,7 +528,6 @@ __int64 game_menu_1669f70(__int64 a1);
 __int64 game_menu_166ed90();
 __int64 game_menu_16a0820(__int64 a1, char a2);
 
-__int64 game_menu_16e7af0(__int64* a1);
 extern _UNKNOWN * GameData_1f50948;
 __int64 GameHr_166eba0();
 __int64 GameHr_166ec90();
@@ -1950,59 +1949,6 @@ __int64 game_menu_16a0820(__int64 a1, char a2)
   result = v4_.v5;
   if (v4_.v5 != 0) {
     return std___1___shared_weak_count___release_weak(v4_.v5);
-  }
-  return result;
-}
-
-__int64 game_menu_16e7af0(__int64* a1)
-{
-
-#pragma clang fp contract(off)
-  __int64 result;
-  __int64 v3;
-  __int64* v4;
-  float v6;
-  float v7;
-  float v8;
-  struct {
-    __int64* v9;
-    __int64 v10;
-  } v9_;
-
-  v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-  LayoutAccessor_1560070((void*)(&v9_.v9), a1, "L_ScrollBar"),
-      v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-  result = v9_.v10;
-  if (v9_.v10 != 0) {
-    v3 = std___1___shared_weak_count_lock(v9_.v10),
-    v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-    v4 = v9_.v9;
-    result = v9_.v10;
-    if (v9_.v10 != 0) {
-      result = std___1___shared_weak_count___release_weak(v9_.v10),
-      v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-    }
-    if (v3 == 0 || v4 == nullptr) {
-      if (v3 == 0) {
-        return result;
-      }
-    }
-    else {
-      ui_LayoutAccessor_GetPaneSize(a1, (__int64)"Viewport"),
-          v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-      v7 = v6;
-      v8 = ui_LayoutAccessor_GetPaneSize(v4, (__int64)"Frm"),
-      v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-      result =
-          ui_LayoutAccessor_SetPaneSize((__int64)v4, (__int64)"Frm", v8, v7),
-      v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-    }
-    if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
-                         0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3),
-          v6 = COERCE_AS(__typeof__(v6), PSEUDO_REGISTER(float, "s1", "=w"));
-      return std___1___shared_weak_count___release_weak(v3);
-    }
   }
   return result;
 }

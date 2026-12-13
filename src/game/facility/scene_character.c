@@ -222,6 +222,14 @@ __int64 SceneCharacterAnimator_1411a00(_QWORD*);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 SceneCharacter_1413100(__int64 a1);
 
+extern const char GameData_1aa9dac_alt1[] __asm__("GameData_1aa9dac");
+__attribute__((swiftcall)) void
+game_facility_14078d0_alt1(PSEUDO_X8, const char**,
+                           float*) __asm__("game_facility_14078d0");
+extern __int64 (*game_facility_SceneCharacterBehaviorBlank_vtable[])();
+char* game_util_Format_alt3(const char*, ...) __asm__("game_util_Format");
+void SceneCharacter_1407780(__int64 a1, __int64 a2, __int64 a3, float a4);
+
 __n128 SceneCharacter_13fed60(__int64 a1, __int64* a2, __int64* a3, __int64* a4)
 {
 
@@ -4127,6 +4135,93 @@ __int64 SceneCharacter_1413100(__int64 a1)
     }
   }
   return result;
+}
+
+void SceneCharacter_1407780(__int64 a1, __int64 a2, __int64 a3, float a4)
+{
+
+#pragma clang fp contract(off)
+  __int64 v5;
+  __int64 v6;
+  _QWORD* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  _QWORD* v12;
+  __int64 v13;
+  _QWORD* v14;
+  char* v15;
+  float v16;
+
+  *(_QWORD*)(a1 + 8) = a2;
+  *(_QWORD*)(a1 + 16) = a3;
+  *(_BYTE*)(a1 + 24) = 0;
+  v16 = a4;
+  *(_QWORD*)a1 = game_facility_SceneCharacterBehaviorBlank_vtable;
+  if ((*(_BYTE*)(a3 + 24) & 1) != 0) {
+    v5 = *(_QWORD*)(a3 + 40);
+  }
+  else {
+    v5 = a3 + 25;
+  }
+  v15 = game_util_Format_alt3(GameData_1aa9dac_alt1, v5);
+  game_facility_14078d0_alt1((void*)((__int64*)(a1 + 32)), (const char**)&v15,
+                             &v16);
+  v6 = *(_QWORD*)(a1 + 32);
+  if ((*(_BYTE*)(v6 + 136) & 1) == 0) {
+    v7 = *(_QWORD**)(v6 + 96);
+    *(_QWORD*)(v6 + 96) = 0;
+    *(_BYTE*)(v6 + 136) = 1;
+    if (v7 == (_QWORD*)(v6 + 64)) {
+      v8 = 32;
+    }
+    else {
+      if (v7 == nullptr) {
+        goto LABEL_10;
+      }
+      v8 = 40;
+    }
+    (*(void (**)(__int64))(*v7 + v8))((__int64)v7);
+  LABEL_10:
+    v9 = *(_QWORD*)(v6 + 112);
+    v10 = *(_QWORD*)(v6 + 120);
+    if (v9 == v10) {
+    LABEL_11:
+      *(_QWORD*)(v6 + 120) = v9;
+      return;
+    }
+    while (1) {
+      v12 = *(_QWORD**)(v10 - 16);
+      *(_QWORD*)(v10 - 16) = 0;
+      if ((_QWORD*)(v10 - 48) == v12) {
+        v13 = 32;
+      }
+      else {
+        if (v12 == nullptr) {
+          goto LABEL_15;
+        }
+        v13 = 40;
+      }
+      (*(void (**)(__int64))(*v12 + v13))((__int64)v12);
+      v14 = *(_QWORD**)(v10 - 16);
+      if ((_QWORD*)(v10 - 48) == v14) {
+        v11 = 32;
+      }
+      else {
+        if (v14 == nullptr) {
+          goto LABEL_15;
+        }
+        v11 = 40;
+      }
+      (*(void (**)(__int64))(*v14 + v11))((__int64)v14);
+    LABEL_15:
+      v10 -= 64;
+      if (v10 == v9) {
+        goto LABEL_11;
+      }
+    }
+  }
 }
 
 #pragma GCC visibility pop

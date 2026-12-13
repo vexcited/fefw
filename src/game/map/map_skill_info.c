@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_155e140(_QWORD);
@@ -58,6 +60,30 @@ extern __int64* GameData_212d1e0[2];
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_21ed098;
 __int64 MapSkillInfo_17ce980(__int64 result, __int64 a2, char a3, __int64 a4);
+
+__int64 Alignment_56b600(__int64 result);
+extern __int64* GameData_212d670[3];
+extern __int64* GameData_212d678[2];
+__int64 GameHr_1562680(__int64 result, const char*, float);
+char* GameHr_6fb960_alt1(__int64, __int64);
+char* HistoryLogInfo_6fb810(__int64);
+__int64 LayoutAccessor_155e830_alt1(__int64 result, char);
+const char* Pane_58fac0(__int64, const char*);
+__int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
+float32x4_t* game_156c240(float32x4_t* result);
+void game_156c5d0(__int64, __int64, char);
+__int64 game_1841930(__int64, __int64);
+__int64 snd_Fade_Destroy_Fade_alt1(_QWORD*);
+void snd_Fade_Fade_10c830_alt1(__int64, float);
+__attribute__((swiftcall)) void
+snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
+                    unsigned int, int, float, float) __asm__("snd_play_ff2d0");
+__int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
+__int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
+__int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
+void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
+__int64 MapSkillInfo_17cece0(__int64 a1, __int64 a2, char a3, char a4,
+                             __int64 a5);
 
 __int64 MapSkillInfo_Destructor(_QWORD* a1)
 {
@@ -744,6 +770,229 @@ __int64 MapSkillInfo_17cf0c0(__int64 a1, _QWORD* a2)
   LayoutAccessor_1562cf0(v2, "Out");
   LayoutAccessor_15636c0(v2, "Out", 0, 0x1.4000000000000p+4f);
   return LayoutAccessor_155e830(v2, 0);
+}
+
+__int64 MapSkillInfo_17cece0(__int64 a1, __int64 a2, char a3, char a4,
+                             __int64 a5)
+{
+
+#pragma clang fp contract(off)
+  // The result handle the callee writes through x8.
+  __int64 x8_handle_[2];
+  char* v7;
+  const char* v8;
+  char* v9;
+  __int64 v10;
+  __int64 v11;
+  const char* v12;
+  __int64 v13;
+  __int64 v14;
+  const char* v15;
+  __int64 v16;
+  const char* v17;
+  const char* v18;
+  __int64 v19;
+  __int64 v20;
+  _QWORD* v21;
+  int v22;
+  int v23;
+  char v24;
+  const char* v25;
+  __int64 v26;
+  const char* v27;
+  __int64 v28;
+  const char* v29;
+  float v30;
+  float v31;
+  const char* v32;
+  __int64 v33;
+  const char* v34;
+  float v35;
+  float v36;
+  _DWORD v38[5];
+  float v39;
+  // The record holds a snd::Fade, which is 0xc8 bytes.
+  struct __attribute__((packed, aligned(8))) {
+    float32x4_t v40;
+    char gap16_[184];
+  } v40_;
+  __int64 v41;
+  __int64 v42;
+  __int64 v43;
+  __int64 v44;
+  __int64 v45;
+
+  *(_BYTE*)(a1 + 116) = a3;
+  if ((a4 & 1) != 0) {
+    if (a5 != 0) {
+      v7 = GameHr_6fb960_alt1(a2, a5);
+      if (v7 == nullptr) {
+        goto LABEL_14;
+      }
+    }
+    else {
+      v7 = HistoryLogInfo_6fb810(a2);
+      if (v7 == nullptr) {
+      LABEL_14:
+        v11 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)"Icon");
+        if (v11 != 0) {
+          v11 =
+              __dynamic_cast(v11, GameData_212d670[0], GameData_212d678[0], 0);
+        }
+        game_1841930(v11, a2);
+        if (*(_BYTE*)(a1 + 116) != 0) {
+          v12 = "R_IO";
+        }
+        else {
+          v12 = "L_IO";
+        }
+        GameHr_1562680(a1 + 8, v12, 0x1.0000000000000p+0f);
+        v13 = ui_LayoutAccessor_FindAlignment((__int64*)(a1 + 8),
+                                              (__int64)"A_Info");
+        if (v13 != 0) {
+          Alignment_56b600(v13);
+        }
+        goto LABEL_64;
+      }
+    }
+    v10 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 8), (__int64)"T_Txt");
+    if (v10 != 0) {
+      game_156c5d0(v10, (__int64)v7, 0);
+    }
+    goto LABEL_14;
+  }
+  if ((a3 & 1) != 0) {
+    v8 = "T_Txt_R";
+  }
+  else {
+    v8 = "T_Txt_L";
+  }
+  if (a5 != 0) {
+    v9 = GameHr_6fb960_alt1(a2, a5);
+    if (v9 == nullptr) {
+      goto LABEL_24;
+    }
+  LABEL_22:
+    v14 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 8), (__int64)v8);
+    if (v14 != 0) {
+      game_156c5d0(v14, (__int64)v9, 0);
+    }
+    goto LABEL_24;
+  }
+  v9 = HistoryLogInfo_6fb810(a2);
+  if (v9 != nullptr) {
+    goto LABEL_22;
+  }
+LABEL_24:
+  if (*(_BYTE*)(a1 + 116) != 0) {
+    v15 = "Icon_R";
+  }
+  else {
+    v15 = "Icon_L";
+  }
+  v16 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)v15);
+  if (v16 != 0) {
+    v16 = __dynamic_cast(v16, GameData_212d670[0], GameData_212d678[0], 0);
+  }
+  game_1841930(v16, a2);
+  if (*(_BYTE*)(a1 + 116) != 0) {
+    v17 = "R_IO";
+  }
+  else {
+    v17 = "L_IO";
+  }
+  GameHr_1562680(a1 + 8, v17, 0x1.0000000000000p+0f);
+  if (*(_BYTE*)(a1 + 116) != 0) {
+    v18 = "T_Txt_R";
+  }
+  else {
+    v18 = "T_Txt_L";
+  }
+  v19 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 8), (__int64)v18);
+  if (v19 != 0) {
+    v20 = v19;
+    v21 = (_QWORD*)ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 8),
+                                                 (__int64)v18);
+    if (v21 != nullptr) {
+      ui_text_190a0c0((float*)&v40_.v40, (__int64)v38, &v39, v21, v21[27]);
+      v22 = v38[0];
+      v23 = v38[1];
+    }
+    else {
+      v22 = 0;
+      v23 = 0;
+    }
+    v24 = *(_BYTE*)(v20 + 88);
+    *(_DWORD*)(v20 + 80) = v22;
+    *(_DWORD*)(v20 + 84) = v23;
+    *(_BYTE*)(v20 + 88) = v24 | 0x10;
+  }
+  if (*(_BYTE*)(a1 + 116) != 0) {
+    v25 = "A_Info_R";
+  }
+  else {
+    v25 = "A_Info_L";
+  }
+  v26 = ui_LayoutAccessor_FindAlignment((__int64*)(a1 + 8), (__int64)v25);
+  if (v26 != 0) {
+    Alignment_56b600(v26);
+  }
+  v44 = 0;
+  v45 = 0;
+  v42 = 0;
+  v43 = 0;
+  v41 = 0;
+  LANES128(v40_.v40).n128_u64[1] =
+      ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)v25);
+  BYTE1(v45) = 1;
+  if (*(_BYTE*)(a1 + 116) != 0) {
+    v27 = "Bg_R";
+  }
+  else {
+    v27 = "Bg_L";
+  }
+  v28 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)v27);
+  if (v28 != 0 && (v29 = Pane_58fac0(v28, "WindowMargin")) != nullptr) {
+    v30 = *(float*)&v29[*((unsigned int*)v29 + 1)];
+    v31 = v30 + v30;
+  }
+  else {
+    v31 = 0x1.e000000000000p+5f;
+  }
+  LANES128(v40_.v40).n128_u64[0] =
+      ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)v27);
+  if (LANES128(v40_.v40).n128_u64[0] != 0) {
+    *(float*)&v43 = v31;
+  }
+  game_156c240(&v40_.v40);
+  if (*(_BYTE*)(a1 + 116) != 0) {
+    v32 = "Glow_R";
+  }
+  else {
+    v32 = "Glow_L";
+  }
+  v33 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)v32);
+  if (v33 != 0 && (v34 = Pane_58fac0(v33, "WindowMargin")) != nullptr) {
+    v35 = *(float*)&v34[*((unsigned int*)v34 + 1)];
+    v36 = v35 + v35;
+  }
+  else {
+    v36 = 0x1.e000000000000p+5f;
+  }
+  LANES128(v40_.v40).n128_u64[0] =
+      ui_LayoutAccessor_FindPane((__int64*)(a1 + 8), (__int64)v32);
+  if (LANES128(v40_.v40).n128_u64[0] != 0) {
+    *(float*)&v43 = v36;
+  }
+  game_156c240(&v40_.v40);
+  snd_Fade_Fade_10c830_alt1((__int64)&v40_.v40, 0x0.0p+0f);
+  snd_play_ff2d0_alt1((void*)x8_handle_, (__int64)"SE_SYS_Telop_SkillActive",
+                      (__int64)"SE_SYS_Telop_SkillActive", (__int64)&v40_.v40,
+                      0, 0x10001u, 0, 0x0.0p+0f, 0x1.0000000000000p+0f);
+  snd_Fade_Destroy_Fade_alt1(&v40_.v40);
+LABEL_64:
+  *(_DWORD*)(a1 + 112) = 1;
+  return LayoutAccessor_155e830_alt1(a1 + 8, 1);
 }
 
 #pragma GCC visibility pop

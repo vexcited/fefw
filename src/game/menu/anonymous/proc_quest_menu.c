@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void QuestSupport_1030ce0(PSEUDO_X8, _QWORD, _QWORD);
@@ -126,6 +128,27 @@ __int64 game_menu_anonymous_ProcQuestMenu_SortAndFilter(__int64 a1);
 _BYTE* ProcInst_657a50(__int64, char);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 __int64 ProcQuestMenu_1846260(__int64 a1);
+
+extern __int64* GameData_212d670[3];
+extern __int64* GameData_212d678[2];
+__int64 LayoutAccessor_155ea30(__int64*);
+__int64* LayoutAccessor_155fbe0(__int64*, const char*);
+__int64 LayoutAccessor_1562060_alt1(__int64 result, __int64,
+                                    __int64) __asm__("LayoutAccessor_1562060");
+__int64
+LayoutAccessor_1562cf0_alt1(__int64 result,
+                            const char*) __asm__("LayoutAccessor_1562cf0");
+__int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
+bool game_menu_anonymous_17afdc0(__int64* a1, __int64* a2,
+                                 __int64 (**a3)(__int64*, __int64*));
+char* game_util_Format(const char*, ...);
+__int64
+ui_LayoutAccessor_FindPane_alt1(__int64*,
+                                __int64) __asm__("ui_LayoutAccessor_FindPane");
+__int64 ui_LayoutAccessor_SetPaneVisible_alt1(
+    __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
+extern __int64 ui_Manager_instance_;
+__int64 ProcQuestMenu_1846100(__int64 a1, __int64* a2, char a3);
 
 __int64 ProcQuestMenu_Destructor(__int64 a1)
 {
@@ -1807,6 +1830,62 @@ LABEL_28:
     return std___1___shared_weak_count___release_weak_alt2(v7);
   }
   return result;
+}
+
+__int64 ProcQuestMenu_1846100(__int64 a1, __int64* a2, char a3)
+{
+  const char* v6;
+  __int64 v7;
+  __int64* v8;
+  __int64* v9;
+  const char* v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  char* v14;
+
+  if ((a3 & 1) != 0) {
+    v6 = "T_Txt";
+  }
+  else {
+    v6 = "T_Title";
+  }
+  if ((*(_BYTE*)(a1 + 16) & 1) != 0) {
+    v7 = *(_QWORD*)(a1 + 32);
+  }
+  else {
+    v7 = a1 + 17;
+  }
+  LayoutAccessor_1562060_alt1((__int64)a2, (__int64)v6, v7);
+  v8 = LayoutAccessor_155fbe0(a2, "L_IconQuest");
+  v9 = v8;
+  if ((*(_BYTE*)(a1 + 160) & 1) != 0) {
+    LayoutAccessor_1562cf0_alt1((__int64)v8, "Status_Default");
+    v10 = "Enable";
+  }
+  else {
+    LayoutAccessor_1562cf0_alt1((__int64)v8, "Status_Complete");
+    if ((a3 & 1) != 0) {
+      v10 = "Disable";
+    }
+    else {
+      v10 = "Enable";
+    }
+  }
+  LayoutAccessor_1562cf0_alt1((__int64)v9, v10);
+  v11 = ui_LayoutAccessor_FindPane_alt1(v9, (__int64)"IconQuest");
+  if (v11 != 0) {
+    v12 = __dynamic_cast(v11, GameData_212d670[0], GameData_212d678[0], 0);
+    if (v12 != 0) {
+      v13 = v12;
+      v14 = game_util_Format("IconQuest_%s", "Main");
+      Manager_136a920(ui_Manager_instance_ + 1264, v13, 0, 7u, v14);
+    }
+  }
+  LayoutAccessor_155e830((__int64)v9, 1);
+  ui_LayoutAccessor_SetPaneVisible_alt1((__int64)a2, (__int64)"IconQuestKind",
+                                        0);
+  return LayoutAccessor_155ea30(v9);
 }
 
 #pragma GCC visibility pop

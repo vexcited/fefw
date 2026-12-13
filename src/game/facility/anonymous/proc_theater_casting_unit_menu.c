@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
@@ -138,6 +140,16 @@ void __attribute__((noreturn))
 std_vector_throw_length_error_874520_alt1() __asm__(
     "std_vector_throw_length_error_874520");
 void ProcTheaterCastingUnitMenu_Unknown139(__int64 a1, __int64* a2);
+__int64 GameHr_13e4ce0(__int64, _QWORD*, int);
+__int64 GameHr_15717a0(__int64*, unsigned __int8);
+__int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
+__attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
+                                                       const char*);
+__int64 LayoutAccessor_1562cf0(__int64 result, const char*);
+char* game_util_Format_alt1(const char*, ...);
+__int64 ui_LayoutAccessor_FindPane_alt1(__int64*, __int64);
+__int64 ProcTheaterCastingUnitMenu_1929960(__int64* a1);
+
 _QWORD*
 
 game_facility_anonymous_ProcTheaterCastingUnitMenu_CreateBind(__int64 a1)
@@ -2261,6 +2273,137 @@ game_facility_anonymous_ProcTheaterCastingUnitMenu_CreateBind_closure_Invoke(
   *(_QWORD*)v5 = game_facility_anonymous_CastingUnitMenuItem_vtable;
   *(_QWORD*)(v5 + 8) = 0;
   return BasicMenuCursor_16e0c00(v4, v5);
+}
+
+__int64 ProcTheaterCastingUnitMenu_1929960(__int64* a1)
+{
+  unsigned __int64 v2;
+  const char* v3;
+  unsigned __int64 v4;
+  char* v5;
+  __int64 result;
+  __int64 v7;
+  __int64* v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  const char* v13;
+  const char* v14;
+  __int64 v15;
+  __int64 v16;
+  const char* v17;
+  unsigned __int8 v18;
+  __int64 v19;
+  unsigned __int8 v20;
+  __int64 v21;
+  struct {
+    __int64 v22;
+    __int64 v23;
+  } v22_;
+  struct {
+    __int64* v24;
+    __int64 v25;
+  } v24_;
+
+  v2 = 0;
+  v3 = "Select";
+  do {
+    v5 = game_util_Format_alt1("L_Cast%02d", v2);
+    LayoutAccessor_1560070((void*)(&v24_.v24), a1 + 106, v5);
+    result = v24_.v25;
+    if (v24_.v25 == 0) {
+      goto LABEL_2;
+    }
+    v7 = std___1___shared_weak_count_lock(v24_.v25);
+    v8 = v24_.v24;
+    result = v24_.v25;
+    if (v24_.v25 != 0) {
+      result = std___1___shared_weak_count___release_weak_alt1(v24_.v25);
+    }
+    if (v7 == 0 || v8 == nullptr) {
+      if (v7 == 0) {
+        goto LABEL_2;
+      }
+      goto LABEL_34;
+    }
+    v9 = a1[149];
+    v10 = a1[148];
+    if (v9 == v10) {
+    LABEL_15:
+      v12 = 0xFFFFFFFFLL;
+    }
+    else {
+      v11 = (v9 - v10) >> 3;
+      v12 = 0;
+      while (*(_QWORD*)(v10 + 8 * v12) != 0) {
+        if (v11 == ++v12) {
+          goto LABEL_15;
+        }
+      }
+      v12 = (unsigned int)v12;
+    }
+    v13 = v3;
+    if (v2 == v12) {
+      goto LABEL_33;
+    }
+    if (*(_QWORD*)(v10 + 8 * v2) != 0) {
+      v14 = "Decide";
+    }
+    else {
+      v14 = "Default";
+    }
+    result = LayoutAccessor_1562cf0((__int64)v8, v14);
+    v15 = *(_QWORD*)(a1[148] + 8 * v2);
+    if (v15 != 0) {
+      v16 = a1[152];
+      v17 = v3;
+      v24_.v24 = *(__int64**)(v15 + 392);
+      v18 = GameHr_13e4ce0(v16, &v24_.v24, v2);
+      if (v18 == 6) {
+        v19 = ui_LayoutAccessor_FindPane_alt1(v8, (__int64)"Face");
+        if (v19 != 0) {
+          v19 =
+              __dynamic_cast(v19, GameData_212d670[0], GameData_212d678[0], 0);
+        }
+        GameHr_1840740(v19, 0, v15, 6u, 1);
+        v13 = "FaceDefault";
+      }
+      else {
+        v20 = v18;
+        LayoutAccessor_1560070((void*)(&v22_.v22), v8, "L_Favor");
+        GameHr_15717a0(&v22_.v22, v20);
+        if (v22_.v23 != 0) {
+          std___1___shared_weak_count___release_weak_alt1(v22_.v23);
+        }
+        v21 = ui_LayoutAccessor_FindPane_alt1(v8, (__int64)"Face");
+        if (v21 != 0) {
+          v21 =
+              __dynamic_cast(v21, GameData_212d670[0], GameData_212d678[0], 0);
+        }
+        GameHr_1840740(v21, 0, v15, v20, 1);
+        v13 = "FaceDefault";
+        v3 = v17;
+      }
+    LABEL_33:
+      result = LayoutAccessor_1562cf0((__int64)v8, v13);
+    }
+  LABEL_34:
+    if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+      result = std___1___shared_weak_count___release_weak_alt1(v7);
+    }
+  LABEL_2:
+    ++v2;
+    if (*(_BYTE*)(a1[152] + 72) == 3) {
+      v4 = 5;
+    }
+    else {
+      v4 = 3;
+    }
+  } while (v2 < v4);
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -171,7 +171,6 @@ __int64 game_map_7857c0(__int64 result, int* a2, int* a3, _QWORD* a4,
                         __int64 a5, __int64 a6, __int64 a7, __int64 a8,
                         long double a9);
 __int64 game_map_78d280(__int64 a1, __int64 a2);
-void game_map_7aa980(_BYTE* a1, __int64 a2);
 
 void game_map_f55a00(__int64 a1, unsigned __int64 a2);
 
@@ -1829,39 +1828,6 @@ LABEL_260:
     v155 = (unsigned int)(*(int*)(v153 + 32) - 5) < 2;
   }
   return MapDrawManager_f098f0(GameData_21cd120, v152, v155);
-}
-
-void game_map_7aa980(_BYTE* a1, __int64 a2)
-{
-
-#pragma clang fp contract(off)
-  // The result handle the callee writes through x8.
-  __int64 x8_handle_[2];
-  int v4;
-  int v5;
-  __int64 v6;
-  float v7;
-  float32x4_t v8;
-  _QWORD v9[25];
-
-  game_map_79ca50_rt((void*)(&v8), a2);
-  if (a1 != nullptr && *a1 != 0) {
-    if (game_ProcGameSkipView_instance_ == 0 ||
-        *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) != 3 ||
-        (((v4 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156)) & 8) != 0
-             ? (v5 = 2)
-             : (v5 = 3),
-         (v5 & v4) != 0)) {
-      v7 = LANES128(v8).n128_f32[0];
-      v6 = *(__int64*)((char*)LANES128(v8).n128_i64 + 4);
-      snd_Fade_Fade_10c830((__int64)v9, 0x0.0p+0f);
-      snd_playAt_ff4e0((void*)x8_handle_, (__int64)&GameData_1a9f09e,
-                       (__int64)a1, (__int64)v9, 0, 0x10001u, 0, v7,
-                       *(float*)&v6, *((float*)&v6 + 1), 0x0.0p+0f,
-                       0x1.0000000000000p+0f);
-      snd_Fade_Destroy_Fade(v9);
-    }
-  }
 }
 
 void game_map_f55a00(__int64 a1, unsigned __int64 a2)

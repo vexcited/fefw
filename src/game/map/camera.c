@@ -156,6 +156,17 @@ __attribute__((swiftcall)) void Camera_7c13a0(PSEUDO_X8 x8_, __int64 a1,
 void game_map_1142240(__int64 (***a1)(), __int64* a2);
 float Camera_7c0910(__int64 a1, __int64 unit, bool flag);
 
+extern __int64 (*GameData_1f9a258[])();
+__int64 Situation_7677a0(__int64*, float, float, float);
+extern __int64 (*game_sound_PlayCameraTurnSe_ptr)();
+__int64 snd_Fade_Destroy_Fade_alt2(_QWORD*);
+void snd_Fade_Fade_10c830_alt2(__int64, float);
+__attribute__((swiftcall)) void snd_play_ff2d0_alt2(PSEUDO_X8, __int64, __int64,
+                                                    float, float, __int64,
+                                                    unsigned int, unsigned int,
+                                                    int);
+_QWORD* Camera_fn_7bfd40(__int64 a1, char a2, float a3);
+
 __int64 Camera_7be4c0(__int64 a1, __int64 a2)
 {
   __int64 v3;
@@ -3097,6 +3108,108 @@ float Camera_7c0910(__int64 a1, __int64 unit, bool flag)
 
   return __builtin_elementwise_fma(vgetq_lane_f32(r, 0), 0x1.0p+10f,
                                    -vgetq_lane_f32(r, 2));
+}
+
+_QWORD* Camera_fn_7bfd40(__int64 a1, char a2, float a3)
+{
+
+#pragma clang fp contract(off)
+  // The result handle the callee writes through x8.
+  __int64 x8_handle_[2];
+  __int64* v3;
+  float v6;
+  float v7;
+  float v8;
+  float v9;
+  float v10;
+  float v11;
+  float v12;
+  _QWORD* result;
+  __int64 v14;
+  __int64 v15;
+  struct {
+    _QWORD v16[4];
+    _QWORD* v17;
+  } v16_;
+  _QWORD v18[25];
+
+  v14 = COERCE_AS(__typeof__(v14),
+                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+  v3 = (__int64*)(a1 + 16);
+  v6 = (*(float (**)(__int64))(*(_QWORD*)(a1 + 16) + 16LL))(a1 + 16),
+  v14 = COERCE_AS(__typeof__(v14),
+                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+  v7 = (*(float (**)(__int64*))(*v3 + 16))(v3),
+  v14 = COERCE_AS(__typeof__(v14),
+                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+  v8 = fmodf(v7, 0x1.6800000000000p+8f),
+  v14 = COERCE_AS(__typeof__(v14),
+                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+  if (!(v6 < 0x0.0p+0f)) {
+    v9 = v8;
+  }
+  else {
+    v9 = v8 + 0x1.6800000000000p+8f;
+  }
+  v10 = fmodf(a3, 0x1.6800000000000p+8f),
+  v14 = COERCE_AS(__typeof__(v14),
+                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+  v11 = v10 + 0x1.6800000000000p+8f;
+  if (!(a3 < 0x0.0p+0f)) {
+    v11 = v10;
+  }
+  if ((float)(v9 + 0x1.6800000000000p+7f) < v11) {
+    v12 = 0x1.6800000000000p+8f;
+  LABEL_10:
+    v9 = v9 + v12;
+    goto LABEL_11;
+  }
+  if ((float)(v9 + -0x1.6800000000000p+7f) > v11) {
+    v12 = -0x1.6800000000000p+8f;
+    goto LABEL_10;
+  }
+LABEL_11:
+  result = (_QWORD*)Situation_7677a0(v3, v9, v11, 0x1.8000000000000p-1f),
+  v14 = COERCE_AS(__typeof__(v14),
+                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+  if ((a2 & 1) == 0) {
+    return result;
+  }
+  result = v16_.v16;
+  v16_.v17 = v16_.v16;
+  v16_.v16[0] = GameData_1f9a258;
+  v16_.v16[1] = game_sound_PlayCameraTurnSe_ptr;
+  if (*GameData_212cfc8[0] != 0) {
+    if (*(int*)(*GameData_212cfc8[0] + 424) > 0) {
+      v15 = 32;
+      result = v16_.v16;
+      return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v15))(result,
+                                                                         v14);
+    }
+    snd_Fade_Fade_10c830_alt2((__int64)v18, 0x0.0p+0f),
+        v14 = COERCE_AS(__typeof__(v14),
+                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+    snd_play_ff2d0_alt2((void*)x8_handle_, (__int64)"SE_SYS_Camera_Turn",
+                        (__int64)"SE_SYS_Camera_Turn", 0x0.0p+0f,
+                        0x1.0000000000000p+0f, (__int64)v18, 0, 0x10001u, 0),
+        v14 = COERCE_AS(__typeof__(v14),
+                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+    snd_Fade_Destroy_Fade_alt2(v18),
+        v14 = COERCE_AS(__typeof__(v14),
+                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
+    result = v16_.v17;
+    if (v16_.v17 != v16_.v16) {
+      if (v16_.v17 == nullptr) {
+        return result;
+      }
+      v15 = 40;
+      return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v15))(result,
+                                                                         v14);
+    }
+  }
+  v15 = 32;
+  return (_QWORD*)(*(__int64 (**)(_QWORD*, __int64))(*result + v15))(result,
+                                                                     v14);
 }
 
 #pragma GCC visibility pop

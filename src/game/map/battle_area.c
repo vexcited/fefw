@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 BattleArea_8bc6c0_alt1(_QWORD) __asm__("BattleArea_8bc6c0");
@@ -189,6 +191,12 @@ void __attribute__((noreturn)) std_throw_bad_function_call_alt1();
 float BattleArea_8bce30_alt1(float32x2_t*);
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_212e358[2])();
+
+void BattleArea_8becc0_alt1(__int64, __int64, __int64, __int64, __int64,
+                            __int64, __int64, __int64, __int64, __int64,
+                            __int64);
+void BattleArea_fn_8be740(char* a1, char* a2, char* a3, _DWORD* a4, __int64 a5,
+                          __int64 a6, char* a7, __int64 a8);
 
 __n128 BattleArea_8b9d00(__int64 a1)
 {
@@ -5948,6 +5956,440 @@ _QWORD* game_map_BattleArea_CreateBorder_lambda0_Invoke(_QWORD* result, int* a2)
     }
   }
   return result;
+}
+
+void BattleArea_fn_8be740(char* a1, char* a2, char* a3, _DWORD* a4, __int64 a5,
+                          __int64 a6, char* a7, __int64 a8)
+{
+  int v13;
+  int v14;
+  __int64 v15;
+  __int64 v16;
+  unsigned int v17;
+  __int64 v18;
+  int v19;
+  int v20;
+  int v21;
+  int v22;
+  int v23;
+  int v24;
+  unsigned int v25;
+  char* v26;
+  int v27;
+  int v28;
+  unsigned int v29;
+  int v30;
+  int v31;
+  int v32;
+  __int64 v33;
+  __int64 v34;
+  char* v35;
+  char* v36;
+  int v37;
+  char* v38;
+  int v39;
+  unsigned __int64 v40;
+  unsigned int v41;
+  int v42;
+  int v43;
+  int v44;
+  unsigned int v45;
+  unsigned __int64 v46;
+  char* v47;
+  int v48;
+  int v49;
+  char* v50;
+  unsigned int v51;
+  int v52;
+  int v53;
+  int v54;
+  __int64 v55;
+  int v56;
+  int v57;
+  unsigned __int64 v58;
+  unsigned int v59;
+  int v60;
+  int v61;
+  int v62;
+  int v63;
+  int v64;
+  unsigned int v65;
+  unsigned __int64 v66;
+  char* v67;
+  int v68;
+  int v69;
+  char* v70;
+  unsigned int v71;
+  int v72;
+  int v73;
+  int v74;
+  char* v75;
+  __int64 v76;
+  __int64 v77;
+  char* v78;
+  char* v79;
+  char* v80;
+  char v81;
+  char* v82;
+  char* v83;
+  char v84;
+  char* v85;
+  char* v86;
+  _DWORD* v87;
+  int v88;
+  int v89;
+  int v90;
+  unsigned int v91;
+  int v92;
+  int v93;
+  int v94;
+  __int64 v95;
+  int v96;
+  int v97;
+  int v98;
+  int v99;
+  unsigned int v100;
+  int v101;
+  unsigned int v102;
+  int v103;
+  int v104;
+  int v105;
+  unsigned int v106;
+  bool v107;
+  char* v108;
+  __int64 v109;
+  int v110;
+  __int64 v111;
+  int v112;
+  __int64 v113;
+  char* v114;
+  __int64 v115;
+  _DWORD* v116;
+  _DWORD* v117;
+
+  if (a6 != 0) {
+    while (a5 > a8 && a6 > a8) {
+      if (a5 == 0) {
+        return;
+      }
+      v13 = *a2;
+      v14 = a2[1];
+      v15 = -a5;
+      v16 = 0;
+      v17 = v13 + 32 * v14;
+      if (v17 >= 0x400) {
+        v17 = 0;
+      }
+      v18 = *(_QWORD*)(*(_QWORD*)a4 + 8LL) + 64LL;
+      v19 = *(unsigned __int8*)(v18 + v17);
+      v20 = a4[2];
+      v21 = a4[3];
+      v22 = v20 - v13;
+      if (v22 < 0) {
+        v22 = -v22;
+      }
+      v23 = v21 - v14;
+      v24 = v22 + (v19 << 16);
+      if (v23 < 0) {
+        v23 = -v23;
+      }
+      v25 = v24 + v23;
+      while (1) {
+        v26 = &a1[v16];
+        v27 = a1[v16];
+        v28 = a1[v16 + 1];
+        v29 = v27 + 32 * v28;
+        if (v29 >= 0x400) {
+          v29 = 0;
+        }
+        v30 = v20 - v27;
+        v31 = *(unsigned __int8*)(v18 + v29);
+        if (v30 < 0) {
+          v30 = -v30;
+        }
+        v32 = v21 - v28;
+        if (v32 < 0) {
+          v32 = -v32;
+        }
+        if (v25 < v32 + v30 + (v31 << 16)) {
+          break;
+        }
+        v107 = __CFADD__(v15++, 1);
+        v16 += 4;
+        if (v107) {
+          return;
+        }
+      }
+      v33 = -v15;
+      v115 = (__int64)a7;
+      v116 = a4;
+      v113 = a8;
+      v114 = a3;
+      if (-v15 >= a6) {
+        if (v15 == -1) {
+          v88 = *(_DWORD*)&a1[v16];
+          *(_DWORD*)&a1[v16] = *(_DWORD*)a2;
+          *(_DWORD*)a2 = v88;
+          return;
+        }
+        v55 = v33 / 2;
+        v38 = &a1[4 * (v33 / 2) + v16];
+        if (a3 == a2) {
+          v35 = a3;
+          v75 = a3;
+        }
+        else {
+          v56 = *v38;
+          v57 = v38[1];
+          v58 = (a3 - a2) >> 2;
+          v35 = a2;
+          v59 = v56 + 32 * v57;
+          v60 = a4[2];
+          v61 = a4[3];
+          if (v59 >= 0x400) {
+            v59 = 0;
+          }
+          v62 = *(unsigned __int8*)(v18 + v59);
+          v63 = v60 - v56;
+          if (v63 < 0) {
+            v63 = -v63;
+          }
+          v64 = v61 - v57;
+          if (v64 < 0) {
+            v64 = -v64;
+          }
+          v65 = v64 + v63 + (v62 << 16);
+          do {
+            v66 = v58 >> 1;
+            v67 = &v35[4 * (v58 >> 1)];
+            v68 = *v67;
+            v69 = v67[1];
+            v70 = v67 + 4;
+            v71 = v68 + 32 * v69;
+            if (v71 >= 0x400) {
+              v71 = 0;
+            }
+            v72 = v60 - v68;
+            v73 = *(unsigned __int8*)(v18 + v71);
+            if (v72 < 0) {
+              v72 = -v72;
+            }
+            v74 = v61 - v69;
+            if (v74 < 0) {
+              v74 = -v74;
+            }
+            v58 += ~v66;
+            if (v74 + v72 + (v73 << 16) < v65) {
+              v35 = v70;
+            }
+            else {
+              v58 = v66;
+            }
+          } while (v58 != 0);
+          v75 = a2;
+        }
+        v34 = (v35 - v75) >> 2;
+      }
+      else {
+        v34 = a6 / 2;
+        v35 = &a2[4 * (a6 / 2)];
+        if (v26 == a2) {
+          v38 = a2;
+          v36 = a2;
+        }
+        else {
+          v36 = &a1[v16];
+          v37 = v35[1];
+          v38 = &a1[v16];
+          v39 = *v35;
+          v40 = (a2 - a1 - v16) >> 2;
+          v41 = v39 + 32 * v37;
+          if (v41 >= 0x400) {
+            v41 = 0;
+          }
+          v42 = v20 - v39;
+          v43 = *(unsigned __int8*)(v18 + v41);
+          if (v42 < 0) {
+            v42 = -v42;
+          }
+          v44 = v21 - v37;
+          if (v44 < 0) {
+            v44 = -v44;
+          }
+          v45 = v44 + v42 + (v43 << 16);
+          do {
+            v46 = v40 >> 1;
+            v47 = &v38[4 * (v40 >> 1)];
+            v48 = *v47;
+            v49 = v47[1];
+            v50 = v47 + 4;
+            v51 = v48 + 32 * v49;
+            if (v51 >= 0x400) {
+              v51 = 0;
+            }
+            v52 = v20 - v48;
+            v53 = *(unsigned __int8*)(v18 + v51);
+            if (v52 < 0) {
+              v52 = -v52;
+            }
+            v54 = v21 - v49;
+            if (v54 < 0) {
+              v54 = -v54;
+            }
+            v40 += ~v46;
+            if (v45 < v54 + v52 + (v53 << 16)) {
+              v40 = v46;
+            }
+            else {
+              v38 = v50;
+            }
+          } while (v40 != 0);
+        }
+        v55 = (v38 - v36) >> 2;
+      }
+      v76 = a6 - v34;
+      v77 = a6;
+      a5 = -(v55 + v15);
+      v78 = game_map_74efc0(v38, a2, v35);
+      a3 = v78;
+      if (v55 + v34 >= v77 - (v55 + v34) - v15) {
+        a7 = (char*)v115;
+        BattleArea_fn_8be740((__int64)v78, v35, (__int64)v114, v116, a5, v76,
+                             v115, v113);
+        v35 = v38;
+        a4 = v116;
+        v76 = v34;
+        a8 = v113;
+        a5 = v55;
+      }
+      else {
+        a7 = (char*)v115;
+        BattleArea_fn_8be740((__int64)v26, v38, (__int64)v78, v116, v55, v34,
+                             v115, v113);
+        v26 = a3;
+        a3 = v114;
+        a8 = v113;
+        a4 = v116;
+      }
+      a6 = v76;
+      a1 = v26;
+      a2 = v35;
+      if (v76 == 0) {
+        return;
+      }
+    }
+    if (a5 <= a6) {
+      v82 = a7;
+      if (a1 != a2) {
+        v82 = a7;
+        v83 = a1;
+        do {
+          *v82 = *v83;
+          v82[1] = v83[1];
+          v82[2] = v83[2];
+          v84 = v83[3];
+          v83 += 4;
+          v82[3] = v84;
+          v82 += 4;
+        } while (v83 != a2);
+      }
+      v85 = a7;
+      v86 = a2;
+      v87 = a1;
+      if (a7 != v82) {
+        while (v86 != a3) {
+          v89 = *v86;
+          v90 = v86[1];
+          v91 = v89 + 32 * v90;
+          v92 = a4[2];
+          v93 = a4[3];
+          if (v91 >= 0x400) {
+            v91 = 0;
+          }
+          v94 = v92 - v89;
+          v95 = *(_QWORD*)(*(_QWORD*)a4 + 8LL) + 64LL;
+          if (v94 < 0) {
+            v94 = -v94;
+          }
+          v96 = v93 - v90;
+          v97 = *(unsigned __int8*)(v95 + v91);
+          if (v96 < 0) {
+            v96 = -v96;
+          }
+          v98 = v94 + (v97 << 16);
+          v99 = v85[1];
+          v100 = v98 + v96;
+          v101 = *v85;
+          v102 = v101 + 32 * v99;
+          if (v102 >= 0x400) {
+            v102 = 0;
+          }
+          v103 = v92 - v101;
+          v104 = *(unsigned __int8*)(v95 + v102);
+          if (v103 < 0) {
+            v103 = -v103;
+          }
+          v105 = v93 - v99;
+          if (v105 < 0) {
+            v105 = -v105;
+          }
+          v106 = v105 + v103 + (v104 << 16);
+          v107 = v100 >= v106;
+          if (v100 >= v106) {
+            v108 = v85;
+          }
+          else {
+            v108 = v86;
+          }
+          if (v107) {
+            v109 = 0;
+          }
+          else {
+            v109 = 4;
+          }
+          v110 = *(_DWORD*)v108;
+          v86 += v109;
+          if (v107) {
+            v111 = 4;
+          }
+          else {
+            v111 = 0;
+          }
+          v85 += v111;
+          *v87++ = v110;
+          if (v85 == v82) {
+            return;
+          }
+        }
+        do {
+          v112 = *(_DWORD*)v85;
+          v85 += 4;
+          *v87++ = v112;
+        } while (v85 != v82);
+      }
+    }
+    else {
+      v79 = a7;
+      if (a2 != a3) {
+        v79 = a7;
+        v80 = a2;
+        do {
+          *v79 = *v80;
+          v79[1] = v80[1];
+          v79[2] = v80[2];
+          v81 = v80[3];
+          v80 += 4;
+          v79[3] = v81;
+          v79 += 4;
+        } while (v80 != a3);
+      }
+      v117 = a4;
+      BattleArea_8becc0_alt1((__int64)v79, (__int64)v79, (__int64)a7,
+                             (__int64)a7, (__int64)a2, (__int64)a2, (__int64)a1,
+                             (__int64)a1, (__int64)a3, (__int64)a3,
+                             (__int64)&v117);
+    }
+  }
 }
 
 #pragma GCC visibility pop

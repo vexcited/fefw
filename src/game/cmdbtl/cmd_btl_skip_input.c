@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_20008b8[])();
@@ -48,6 +50,14 @@ __int64 GameRoutine_ec1530_alt1() __asm__("GameHr_ec1530");
 __int64 GameVariable_828800(__int64, unsigned __int64*, int);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 void CmdBtlSkipInput_1006e20_alt2(__int64) __asm__("CmdBtlSkipInput_1006e20");
+
+extern __int64 GameData_212f510[6];
+extern __int64 GameData_21f4cc0;
+bool GameHr_1011550(unsigned __int8*, int, char);
+__int64 game_809ba0(__int64, float);
+__int64* game_8224a0(unsigned __int8);
+__int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
+__int64 CmdBtlSkipInput_100b330(__int64 result);
 
 __int64 CmdBtlSkipInput_Destructor(_QWORD* a1)
 {
@@ -202,6 +212,141 @@ void CmdBtlSkipInput_1006e20(__int64 a1)
     nn_mem_StandardAllocator_Free_alt1(v9 + v10, (__int64)v8);
     *(_BYTE*)(a1 + 10) = 0;
   }
+}
+
+__int64 CmdBtlSkipInput_100b330(__int64 result)
+{
+
+#pragma clang fp contract(off)
+  __int64 v1;
+  char v2;
+  int v3;
+  int v4;
+  __int64 v5;
+  int v6;
+  int v7;
+  unsigned int v8;
+  int v9;
+  float v10;
+  __int64 v11;
+  int v12;
+  float v13;
+  int v14;
+  float v15;
+
+  if ((*(_BYTE*)(result + 10) & 1) != 0) {
+    return result;
+  }
+  v1 = result;
+  if (game_ProcFadeView_instance_ != 0) {
+    v2 = *(_BYTE*)(game_ProcFadeView_instance_ + 480);
+    *(_BYTE*)(game_ProcFadeView_instance_ + 480) = 2;
+    result = game_ProcFadeView_instance_;
+    if (game_ProcFadeView_instance_ != 0) {
+      result = game_809ba0(game_ProcFadeView_instance_, 0x1.1111120000000p-3f);
+      if (game_ProcFadeView_instance_ != 0) {
+        *(_BYTE*)(game_ProcFadeView_instance_ + 480) = v2;
+      }
+    }
+  }
+  v3 = *(unsigned __int8*)(v1 + 9);
+  *(_BYTE*)(v1 + 8) = 0;
+  if (v3 != 0 && (*(_BYTE*)(v1 + 10) & 1) == 0) {
+    result = GameHr_ec1530(GameData_21f4cc0);
+    if ((result & 1) == 0 && *(int*)(v1 + 24) <= 0) {
+      result = ((__int64 (*)(unsigned __int8*, int, char))GameHr_1011550)(
+          *(unsigned __int8**)GameData_212f510[0], 0, 1);
+      if ((result & 1) != 0) {
+        v4 = *(unsigned __int8*)(v1 + 8);
+        v5 = game_ProcGameSkipView_instance_;
+        *(_BYTE*)(v1 + 9) = v4;
+        if (v4 == 1) {
+          if (v5 != 0) {
+            v6 = *(_DWORD*)(v5 + 156);
+            if ((v6 & 0x10) != 0) {
+              goto LABEL_29;
+            }
+            *(_DWORD*)(v5 + 156) = v6 & 0xFFFFFFEE;
+            result = (__int64)game_8224a0(0x19u);
+            if (game_GameModeData_instance_ != 0 &&
+                (result = game_GameVariableTable_Find(
+                     *(_QWORD**)(game_GameModeData_instance_ + 48),
+                     (unsigned __int64*)result)) != 0) {
+              v7 = *(_DWORD*)(v5 + 156);
+              if (*(_DWORD*)(result + 32) == 1) {
+                if ((v7 & 4) != 0) {
+                  goto LABEL_29;
+                }
+                v8 = v7 | 4;
+                goto LABEL_27;
+              }
+            }
+            else {
+              v7 = *(_DWORD*)(v5 + 156);
+            }
+            if ((v7 & 4) == 0) {
+              goto LABEL_29;
+            }
+            v8 = v7 & 0xFFFFFFFB;
+            goto LABEL_27;
+          }
+        LABEL_41:
+          *(_BYTE*)(v1 + 10) = 1;
+          return result;
+        }
+        if (v5 == 0) {
+          goto LABEL_41;
+        }
+        v9 = *(_DWORD*)(v5 + 156);
+        if (*(_BYTE*)(v5 + 152) != 0) {
+          v9 |= 2u;
+          *(_DWORD*)(v5 + 156) = v9;
+        }
+        if ((v9 & 0x10) == 0) {
+          v8 = v9 & 0xFFFFFFE2 | 1;
+        LABEL_27:
+          v10 = *(float*)(v5 + 224);
+          *(_DWORD*)(v5 + 156) = v8;
+          if (v10 > 0x0.0p+0f) {
+            *(_DWORD*)(v5 + 224) = 0;
+          }
+        }
+      }
+    }
+  }
+LABEL_29:
+  v11 = game_ProcGameSkipView_instance_;
+  if (game_ProcGameSkipView_instance_ == 0) {
+    goto LABEL_41;
+  }
+  v12 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156);
+  if (*(_BYTE*)(game_ProcGameSkipView_instance_ + 152) != 0) {
+    v12 |= 2u;
+    *(_DWORD*)(game_ProcGameSkipView_instance_ + 156) = v12;
+  }
+  if ((v12 & 0x10) == 0) {
+    v13 = *(float*)(v11 + 224);
+    *(_DWORD*)(v11 + 156) = v12 & 0xFFFFFFE2 | 1;
+    if (v13 > 0x0.0p+0f) {
+      *(_DWORD*)(v11 + 224) = 0;
+    }
+  }
+  *(_BYTE*)(v1 + 10) = 1;
+  v14 = *(_DWORD*)(v11 + 156);
+  if ((v14 & 1) == 0) {
+    if (*(_BYTE*)(v11 + 152) != 0) {
+      v14 |= 2u;
+      *(_DWORD*)(v11 + 156) = v14;
+    }
+    if ((v14 & 0x10) == 0) {
+      v15 = *(float*)(v11 + 224);
+      *(_DWORD*)(v11 + 156) = v14 & 0xFFFFFFE2 | 1;
+      if (v15 > 0x0.0p+0f) {
+        *(_DWORD*)(v11 + 224) = 0;
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop
